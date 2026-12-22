@@ -113,11 +113,14 @@ export const quizGame: GameModule<QuizConfig | undefined, QuizState> & { start(s
 
   initialState(config, players: Player[], ctx: Ctx) {
     const themes = config?.themes ?? THEMES;
-    const theme = config?.themeId ? themes.find((t) => t.id === config.themeId) : undefined;
+    const theme = typeof config?.themeId === "string" ? themes.find((t) => t.id === config.themeId) : undefined;
     const pool = (theme ? theme.questions : themes.flatMap((t) => t.questions));
+    if (pool.length === 0) throw new Error("quiz : aucune question disponible");
+    // Réglages venus du client : toute valeur non numérique retombe sur le défaut.
+    const num = (v: unknown, d: number) => (typeof v === "number" && Number.isFinite(v) ? v : d);
     // Plus de réglage du nombre de questions : tout le thème, ou 10 questions pour le mélange (`count` reste possible pour les tests).
-    const count = clamp(Math.floor(config?.count ?? (theme ? pool.length : Math.min(pool.length, 10))), 1, pool.length);
-    const seconds = clamp(Math.floor(config?.seconds ?? DEFAULT_SECONDS), MIN_SECONDS, MAX_SECONDS);
+    const count = clamp(Math.floor(num(config?.count, theme ? pool.length : Math.min(pool.length, 10))), 1, pool.length);
+    const seconds = clamp(Math.floor(num(config?.seconds, DEFAULT_SECONDS)), MIN_SECONDS, MAX_SECONDS);
     const base: QuizState = {
       themeId: theme?.id ?? null, seconds, questions: shuffle(pool, ctx.random).slice(0, count), index: 0,
       phase: "intro", duration: seconds * 1000, startedAt: ctx.now, endsAt: ctx.now + INTRO_MS,
