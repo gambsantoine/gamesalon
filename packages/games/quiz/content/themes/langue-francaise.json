@@ -1,0 +1,1851 @@
+{
+  "id": "langue-francaise",
+  "name": "Langue française",
+  "emoji": "✍️",
+  "hue": 150,
+  "category": "Culture et loisirs",
+  "questions": [
+    {
+      "id": "lf01",
+      "text": "Que signifie « procrastiner » ?",
+      "choices": [
+        {
+          "text": "Remettre à plus tard"
+        },
+        {
+          "text": "Hésiter longtemps"
+        },
+        {
+          "text": "Se dépêcher"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "lf02",
+      "text": "Comment s'écrit le nom de ces petits légumes verts ?",
+      "image": "/quiz/langue-francaise/lf02.svg",
+      "choices": [
+        {
+          "text": "Poix"
+        },
+        {
+          "text": "Pois"
+        },
+        {
+          "text": "Poids"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 17
+    },
+    {
+      "id": "lf03",
+      "text": "Quel mot doit son nom à un préfet de la Seine ?",
+      "choices": [
+        {
+          "text": "Poubelle"
+        },
+        {
+          "text": "Caniveau"
+        },
+        {
+          "text": "Bidon"
+        },
+        {
+          "text": "Trottoir"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "lf04",
+      "text": "Lesquels de ces mots viennent de l'arabe ?",
+      "choices": [
+        {
+          "text": "Pomme"
+        },
+        {
+          "text": "Table"
+        },
+        {
+          "text": "Magasin"
+        },
+        {
+          "text": "Bureau"
+        },
+        {
+          "text": "Sucre"
+        },
+        {
+          "text": "Algèbre"
+        }
+      ],
+      "correct": [
+        2,
+        4,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "lf05",
+      "text": "Le mot « sieste » vient du latin « sexta », la…",
+      "choices": [
+        {
+          "text": "douzième heure"
+        },
+        {
+          "text": "première heure"
+        },
+        {
+          "text": "sixième heure"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "lf06",
+      "text": "Comment s'écrit le mot qui désigne ce liquide vital ?",
+      "image": "/quiz/langue-francaise/lf06.svg",
+      "choices": [
+        {
+          "text": "Sans"
+        },
+        {
+          "text": "Sang"
+        },
+        {
+          "text": "Sent"
+        },
+        {
+          "text": "Cent"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "lf07",
+      "text": "Quel est le participe passé du verbe « résoudre » ?",
+      "choices": [
+        {
+          "text": "Résolu"
+        },
+        {
+          "text": "Résolvé"
+        },
+        {
+          "text": "Résoud"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "lf08",
+      "text": "Quel est le futur de « aller » à la 1re personne du pluriel ?",
+      "choices": [
+        {
+          "text": "Nous allons"
+        },
+        {
+          "text": "Nous allerons"
+        },
+        {
+          "text": "Nous irons"
+        },
+        {
+          "text": "Nous aillons"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "lf09",
+      "text": "Lesquels de ces mots s'écrivent avec cette ligature (le o et le e liés) ?",
+      "image": "/quiz/langue-francaise/lf09.svg",
+      "choices": [
+        {
+          "text": "Poêle"
+        },
+        {
+          "text": "Coexister"
+        },
+        {
+          "text": "Moelle"
+        },
+        {
+          "text": "Vœu"
+        },
+        {
+          "text": "Sœur"
+        },
+        {
+          "text": "Cœur"
+        }
+      ],
+      "correct": [
+        3,
+        4,
+        5
+      ],
+      "multiple": true,
+      "seconds": 30
+    },
+    {
+      "id": "lf10",
+      "text": "Lesquels sont de vrais proverbes ?",
+      "choices": [
+        {
+          "text": "L'habit fait toujours le moine"
+        },
+        {
+          "text": "L'habit ne fait pas le moine"
+        },
+        {
+          "text": "Rira bien qui rira le premier"
+        },
+        {
+          "text": "Rira bien qui rira le dernier"
+        }
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "lf11",
+      "text": "Un essaim est un groupe de…",
+      "choices": [
+        {
+          "text": "Abeilles"
+        },
+        {
+          "text": "Oies"
+        },
+        {
+          "text": "Corbeaux"
+        },
+        {
+          "text": "Poissons"
+        },
+        {
+          "text": "Moutons"
+        },
+        {
+          "text": "Loups"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "lf12",
+      "text": "Comment appelle-t-on une personne qui aime les livres ?",
+      "choices": [
+        {
+          "text": "Un libraire"
+        },
+        {
+          "text": "Un philologue"
+        },
+        {
+          "text": "Un bibliothécaire"
+        },
+        {
+          "text": "Un bibliophile"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "lf13",
+      "text": "Combien de points compte-t-on dans les points de suspension ?",
+      "choices": [
+        {
+          "text": "Quatre"
+        },
+        {
+          "text": "Trois"
+        },
+        {
+          "text": "Deux"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "lf14",
+      "text": "Lesquels sont des synonymes de « rapide » ?",
+      "choices": [
+        {
+          "text": "Lent"
+        },
+        {
+          "text": "Véloce"
+        },
+        {
+          "text": "Prompt"
+        },
+        {
+          "text": "Paisible"
+        }
+      ],
+      "correct": [
+        1,
+        2
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "lf15",
+      "text": "Quelle expression illustre ce dessin ?",
+      "image": "/quiz/langue-francaise/lf15.svg",
+      "choices": [
+        {
+          "text": "Avoir le cœur sur la main"
+        },
+        {
+          "text": "Avoir un cœur d'artichaut"
+        },
+        {
+          "text": "Avoir la main verte"
+        },
+        {
+          "text": "Avoir la main lourde"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "lf16",
+      "text": "Quelle est la bonne orthographe ?",
+      "choices": [
+        {
+          "text": "Rytme"
+        },
+        {
+          "text": "Rithme"
+        },
+        {
+          "text": "Rythme"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "lf17",
+      "text": "« Ne pas être dans son assiette » signifie…",
+      "choices": [
+        {
+          "text": "Se sentir mal"
+        },
+        {
+          "text": "Être très poli"
+        },
+        {
+          "text": "Avoir faim"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "lf18",
+      "text": "Quelle expression illustre ce dessin ?",
+      "image": "/quiz/langue-francaise/lf18.svg",
+      "choices": [
+        {
+          "text": "Avoir un chat dans la gorge"
+        },
+        {
+          "text": "Donner sa langue au chat"
+        },
+        {
+          "text": "Il n'y a pas un chat"
+        },
+        {
+          "text": "Appeler un chat un chat"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "lf19",
+      "text": "Quel est le contraire de « généreux » ?",
+      "choices": [
+        {
+          "text": "Timide"
+        },
+        {
+          "text": "Avare"
+        },
+        {
+          "text": "Jaloux"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "lf20",
+      "text": "Quel mot est correctement orthographié ?",
+      "choices": [
+        {
+          "text": "Dilème"
+        },
+        {
+          "text": "Dilemne"
+        },
+        {
+          "text": "Dilemme"
+        },
+        {
+          "text": "Dillemme"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "lf21",
+      "text": "Lesquels se prononcent comme « vert » ?",
+      "choices": [
+        {
+          "text": "Voir"
+        },
+        {
+          "text": "Verre"
+        },
+        {
+          "text": "Ver"
+        },
+        {
+          "text": "Vers"
+        }
+      ],
+      "correct": [
+        1,
+        2,
+        3
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "lf22",
+      "text": "Cette image illustre « Il a un cœur de pierre ». Quelle figure de style est employée ?",
+      "image": "/quiz/langue-francaise/lf22.svg",
+      "choices": [
+        {
+          "text": "Une comparaison"
+        },
+        {
+          "text": "Une antithèse"
+        },
+        {
+          "text": "Un euphémisme"
+        },
+        {
+          "text": "Une métaphore"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "lf23",
+      "text": "On écrit « quatre-vingts » avec un s dans « quatre-vingt-trois ».",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "lf24",
+      "text": "Quelle institution veille sur la langue française depuis 1635 ?",
+      "choices": [
+        {
+          "text": "L'Académie française"
+        },
+        {
+          "text": "L'Institut Pasteur"
+        },
+        {
+          "text": "Le Collège de France"
+        },
+        {
+          "text": "La Comédie-Française"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "lf25",
+      "text": "Quel dessin représente un « cygne » (et non un « signe ») ?",
+      "choices": [
+        {
+          "image": "/quiz/langue-francaise/lf25-a.svg"
+        },
+        {
+          "image": "/quiz/langue-francaise/lf25-b.svg"
+        },
+        {
+          "image": "/quiz/langue-francaise/lf25-c.svg"
+        },
+        {
+          "image": "/quiz/langue-francaise/lf25-d.svg"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "lf26",
+      "text": "« Cette obscure clarté » est un exemple d'…",
+      "choices": [
+        {
+          "text": "Anaphore"
+        },
+        {
+          "text": "Litote"
+        },
+        {
+          "text": "Oxymore"
+        },
+        {
+          "text": "Hyperbole"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "lf27",
+      "text": "Lesquels de ces mots sont invariables ?",
+      "choices": [
+        {
+          "text": "Très"
+        },
+        {
+          "text": "Mais"
+        },
+        {
+          "text": "Jamais"
+        },
+        {
+          "text": "Belle"
+        },
+        {
+          "text": "Petit"
+        },
+        {
+          "text": "Chanter"
+        }
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "lf28",
+      "text": "Quelle est la nature du mot « vite » dans « Il court vite » ?",
+      "choices": [
+        {
+          "text": "Un verbe"
+        },
+        {
+          "text": "Un adverbe"
+        },
+        {
+          "text": "Un adjectif"
+        },
+        {
+          "text": "Un pronom"
+        },
+        {
+          "text": "Un nom"
+        },
+        {
+          "text": "Une préposition"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "lf29",
+      "text": "Comment appelle-t-on ces signes de ponctuation qui encadrent une citation ?",
+      "image": "/quiz/langue-francaise/lf29.svg",
+      "choices": [
+        {
+          "text": "Des crochets"
+        },
+        {
+          "text": "Des parenthèses"
+        },
+        {
+          "text": "Des accolades"
+        },
+        {
+          "text": "Des guillemets"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "lf30",
+      "text": "« Boire un verre » est un exemple de…",
+      "choices": [
+        {
+          "text": "Comparaison"
+        },
+        {
+          "text": "Antithèse"
+        },
+        {
+          "text": "Métonymie"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "lf31",
+      "text": "Le mot « alphabet » vient des noms de deux lettres grecques.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "lf32",
+      "text": "Lesquels de ces verbes sont du 1er groupe ?",
+      "choices": [
+        {
+          "text": "Chanter"
+        },
+        {
+          "text": "Marcher"
+        },
+        {
+          "text": "Aller"
+        },
+        {
+          "text": "Partir"
+        },
+        {
+          "text": "Danser"
+        },
+        {
+          "text": "Finir"
+        }
+      ],
+      "correct": [
+        0,
+        1,
+        4
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "lf33",
+      "text": "Quel est le féminin de « loup » ?",
+      "choices": [
+        {
+          "text": "Louve"
+        },
+        {
+          "text": "Loupe"
+        },
+        {
+          "text": "Loupine"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "lf34",
+      "text": "Comment s'appelle ce signe qui coiffe parfois une voyelle ?",
+      "image": "/quiz/langue-francaise/lf34.svg",
+      "choices": [
+        {
+          "text": "Un accent circonflexe"
+        },
+        {
+          "text": "Un accent aigu"
+        },
+        {
+          "text": "Un tréma"
+        },
+        {
+          "text": "Une cédille"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "lf35",
+      "text": "Que signifie « un quiproquo » ?",
+      "choices": [
+        {
+          "text": "Un discours"
+        },
+        {
+          "text": "Un malentendu"
+        },
+        {
+          "text": "Une dispute"
+        },
+        {
+          "text": "Un cadeau"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "lf36",
+      "text": "Quel mot correspond à ce dessin ?",
+      "image": "/quiz/langue-francaise/lf36.svg",
+      "choices": [
+        {
+          "text": "La mare"
+        },
+        {
+          "text": "La mère"
+        },
+        {
+          "text": "La mer"
+        },
+        {
+          "text": "Le maire"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "lf37",
+      "text": "« Coûter les yeux de la tête » signifie…",
+      "choices": [
+        {
+          "text": "Être gratuit"
+        },
+        {
+          "text": "Faire pleurer"
+        },
+        {
+          "text": "Être très précieux pour la vue"
+        },
+        {
+          "text": "Être très cher"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "lf38",
+      "text": "Lesquels de ces mots s'écrivent avec un accent circonflexe ?",
+      "choices": [
+        {
+          "text": "Café"
+        },
+        {
+          "text": "Élève"
+        },
+        {
+          "text": "Fenêtre"
+        },
+        {
+          "text": "Théorie"
+        },
+        {
+          "text": "Forêt"
+        },
+        {
+          "text": "Château"
+        }
+      ],
+      "correct": [
+        2,
+        4,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "lf39",
+      "text": "Quelle phrase est correcte ?",
+      "choices": [
+        {
+          "text": "Elle s'est lavée les mains"
+        },
+        {
+          "text": "Elle s'est lavé les mains"
+        },
+        {
+          "text": "Elle s'est lavés les mains"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "lf40",
+      "text": "Quelle est la bonne écriture ?",
+      "choices": [
+        {
+          "text": "Quel que soit le prix"
+        },
+        {
+          "text": "Quel que soient le prix"
+        },
+        {
+          "text": "Quelles que soit le prix"
+        },
+        {
+          "text": "Quelque soit le prix"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "lf41",
+      "text": "Lequel de ces dessins correspond au mot « ver » (de terre) ?",
+      "choices": [
+        {
+          "image": "/quiz/langue-francaise/lf41-a.svg"
+        },
+        {
+          "image": "/quiz/langue-francaise/lf41-b.svg"
+        },
+        {
+          "image": "/quiz/langue-francaise/lf41-c.svg"
+        },
+        {
+          "image": "/quiz/langue-francaise/lf41-d.svg"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "lf42",
+      "text": "Le mot « robot » vient d'une langue slave : laquelle ?",
+      "choices": [
+        {
+          "text": "Le polonais"
+        },
+        {
+          "text": "Le russe"
+        },
+        {
+          "text": "Le tchèque"
+        },
+        {
+          "text": "Le bulgare"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "lf43",
+      "text": "Lesquels se prononcent comme « sans » ?",
+      "choices": [
+        {
+          "text": "Cent"
+        },
+        {
+          "text": "Sain"
+        },
+        {
+          "text": "Saint"
+        },
+        {
+          "text": "Sent"
+        },
+        {
+          "text": "Sang"
+        },
+        {
+          "text": "Son"
+        }
+      ],
+      "correct": [
+        0,
+        3,
+        4
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "lf44",
+      "text": "Comment s'appelle ce signe de ponctuation ?",
+      "image": "/quiz/langue-francaise/lf44.svg",
+      "choices": [
+        {
+          "text": "Les deux-points"
+        },
+        {
+          "text": "Le point d'exclamation"
+        },
+        {
+          "text": "Le point-virgule"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 17
+    },
+    {
+      "id": "lf45",
+      "text": "Un euphémisme est une exagération.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "lf46",
+      "text": "Quel est le temps de « j'aimais » ?",
+      "choices": [
+        {
+          "text": "Le futur simple"
+        },
+        {
+          "text": "Le conditionnel"
+        },
+        {
+          "text": "Le passé simple"
+        },
+        {
+          "text": "L'imparfait"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "lf47",
+      "text": "Combien de lettres compte « anticonstitutionnellement » ?",
+      "choices": [
+        {
+          "text": "25"
+        },
+        {
+          "text": "21"
+        },
+        {
+          "text": "33"
+        },
+        {
+          "text": "29"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "lf48",
+      "text": "Que signifie l'expression imagée illustrée ici ?",
+      "image": "/quiz/langue-francaise/lf48.svg",
+      "choices": [
+        {
+          "text": "Faire un cadeau surprise"
+        },
+        {
+          "text": "Ne pas venir à un rendez-vous"
+        },
+        {
+          "text": "Courir très vite"
+        },
+        {
+          "text": "Plaisanter lourdement"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "lf49",
+      "text": "Lesquels de ces mots sont des palindromes ?",
+      "choices": [
+        {
+          "text": "Ressasser"
+        },
+        {
+          "text": "Merci"
+        },
+        {
+          "text": "Radar"
+        },
+        {
+          "text": "Salut"
+        },
+        {
+          "text": "Bonjour"
+        },
+        {
+          "text": "Kayak"
+        }
+      ],
+      "correct": [
+        0,
+        2,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "lf50",
+      "text": "Quel est l'accord correct ?",
+      "choices": [
+        {
+          "text": "Les fleurs que j'ai cueillis"
+        },
+        {
+          "text": "Les fleurs que j'ai cueillie"
+        },
+        {
+          "text": "Les fleurs que j'ai cueillies"
+        },
+        {
+          "text": "Les fleurs que j'ai cueilli"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "lf51",
+      "text": "« Fort comme un lion » est une…",
+      "choices": [
+        {
+          "text": "Comparaison"
+        },
+        {
+          "text": "Personnification"
+        },
+        {
+          "text": "Métaphore"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "lf52",
+      "text": "Quelle expression illustre ce dessin ?",
+      "image": "/quiz/langue-francaise/lf52.svg",
+      "choices": [
+        {
+          "text": "Être au septième ciel"
+        },
+        {
+          "text": "Avoir la tête sur les épaules"
+        },
+        {
+          "text": "Tomber des nues"
+        },
+        {
+          "text": "Être dans la lune"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "lf53",
+      "text": "Le mot « oiseau » contient les cinq voyelles a, e, i, o, u.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "lf54",
+      "text": "Le mot « hippopotame » s'écrit avec trois p.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "lf55",
+      "text": "Lesquels de ces mots sont féminins ?",
+      "choices": [
+        {
+          "text": "Une oasis"
+        },
+        {
+          "text": "Un astérisque"
+        },
+        {
+          "text": "Un antidote"
+        },
+        {
+          "text": "Une apostrophe"
+        },
+        {
+          "text": "Un tentacule"
+        },
+        {
+          "text": "Une épitaphe"
+        }
+      ],
+      "correct": [
+        0,
+        3,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "lf56",
+      "text": "Complète le proverbe : « Qui vole un œuf vole un… »",
+      "image": "/quiz/langue-francaise/lf56.svg",
+      "choices": [
+        {
+          "text": "Bœuf"
+        },
+        {
+          "text": "Mouton"
+        },
+        {
+          "text": "Âne"
+        },
+        {
+          "text": "Cheval"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "lf57",
+      "text": "Quel groupe de mots est un pléonasme ?",
+      "choices": [
+        {
+          "text": "Monter vite"
+        },
+        {
+          "text": "Monter en haut"
+        },
+        {
+          "text": "Monter doucement"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "lf58",
+      "text": "De quelle langue vient le mot « bouquin » ?",
+      "choices": [
+        {
+          "text": "L'allemand"
+        },
+        {
+          "text": "L'espagnol"
+        },
+        {
+          "text": "Le néerlandais"
+        },
+        {
+          "text": "Le grec"
+        },
+        {
+          "text": "L'arabe"
+        },
+        {
+          "text": "L'italien"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "lf59",
+      "text": "De quelle langue vient le mot « kayak » ?",
+      "image": "/quiz/langue-francaise/lf59.svg",
+      "choices": [
+        {
+          "text": "Le norvégien"
+        },
+        {
+          "text": "L'inuit"
+        },
+        {
+          "text": "Le russe"
+        },
+        {
+          "text": "L'arabe"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "lf60",
+      "text": "Quel est le pluriel de « cheval » ?",
+      "choices": [
+        {
+          "text": "Chevals"
+        },
+        {
+          "text": "Chevaus"
+        },
+        {
+          "text": "Chevaux"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "lf61",
+      "text": "Lesquels de ces noms prennent un x au pluriel ?",
+      "choices": [
+        {
+          "text": "Fou"
+        },
+        {
+          "text": "Clou"
+        },
+        {
+          "text": "Chou"
+        },
+        {
+          "text": "Trou"
+        },
+        {
+          "text": "Bijou"
+        },
+        {
+          "text": "Genou"
+        }
+      ],
+      "correct": [
+        2,
+        4,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "lf62",
+      "text": "Quel verbe désigne le cri du cerf ?",
+      "choices": [
+        {
+          "text": "Miauler"
+        },
+        {
+          "text": "Bêler"
+        },
+        {
+          "text": "Aboyer"
+        },
+        {
+          "text": "Bramer"
+        },
+        {
+          "text": "Coasser"
+        },
+        {
+          "text": "Hennir"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "lf63",
+      "text": "Quelle expression météo illustre ce dessin ?",
+      "image": "/quiz/langue-francaise/lf63.svg",
+      "choices": [
+        {
+          "text": "Il gèle à pierre fendre"
+        },
+        {
+          "text": "Il fait un temps de chien"
+        },
+        {
+          "text": "Il pleut des cordes"
+        },
+        {
+          "text": "Il y a de l'orage dans l'air"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "lf64",
+      "text": "De quel dieu romain vient le mot « mercredi » ?",
+      "choices": [
+        {
+          "text": "Mars"
+        },
+        {
+          "text": "Vénus"
+        },
+        {
+          "text": "Jupiter"
+        },
+        {
+          "text": "Mercure"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "lf65",
+      "text": "Quelle orthographe est correcte ?",
+      "choices": [
+        {
+          "text": "Dévellopper"
+        },
+        {
+          "text": "Dévelopér"
+        },
+        {
+          "text": "Dévéloper"
+        },
+        {
+          "text": "Dévélopper"
+        },
+        {
+          "text": "Développer"
+        },
+        {
+          "text": "Developper"
+        }
+      ],
+      "correct": [
+        4
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "lf66",
+      "text": "Lesquels sont des figures de style ?",
+      "choices": [
+        {
+          "text": "Antithèse"
+        },
+        {
+          "text": "Pronom"
+        },
+        {
+          "text": "Conjonction"
+        },
+        {
+          "text": "Adverbe"
+        },
+        {
+          "text": "Métaphore"
+        },
+        {
+          "text": "Hyperbole"
+        }
+      ],
+      "correct": [
+        0,
+        4,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "lf67",
+      "text": "« Casser les pieds à quelqu'un » signifie…",
+      "choices": [
+        {
+          "text": "L'importuner"
+        },
+        {
+          "text": "Le blesser"
+        },
+        {
+          "text": "Le faire danser"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "lf68",
+      "text": "De quelle langue vient le mot « tsunami » ?",
+      "image": "/quiz/langue-francaise/lf68.svg",
+      "choices": [
+        {
+          "text": "Le japonais"
+        },
+        {
+          "text": "Le coréen"
+        },
+        {
+          "text": "Le malais"
+        },
+        {
+          "text": "Le chinois"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "lf69",
+      "text": "« Tomber dans les pommes » signifie…",
+      "choices": [
+        {
+          "text": "Aller au verger"
+        },
+        {
+          "text": "S'évanouir"
+        },
+        {
+          "text": "Faire une chute"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "lf70",
+      "text": "« Va, je ne te hais point » est une…",
+      "choices": [
+        {
+          "text": "Hyperbole"
+        },
+        {
+          "text": "Litote"
+        },
+        {
+          "text": "Métaphore"
+        },
+        {
+          "text": "Antithèse"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "lf71",
+      "text": "Lesquels de ces mots viennent de l'anglais ?",
+      "choices": [
+        {
+          "text": "Fenêtre"
+        },
+        {
+          "text": "Marché"
+        },
+        {
+          "text": "Parking"
+        },
+        {
+          "text": "Jardin"
+        },
+        {
+          "text": "Sandwich"
+        },
+        {
+          "text": "Week-end"
+        }
+      ],
+      "correct": [
+        2,
+        4,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "lf72",
+      "text": "Lequel de ces signes est une cédille ?",
+      "choices": [
+        {
+          "image": "/quiz/langue-francaise/lf72-a.svg"
+        },
+        {
+          "image": "/quiz/langue-francaise/lf72-b.svg"
+        },
+        {
+          "image": "/quiz/langue-francaise/lf72-c.svg"
+        },
+        {
+          "image": "/quiz/langue-francaise/lf72-d.svg"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "lf73",
+      "text": "Le mot « silhouette » vient du nom d'un…",
+      "choices": [
+        {
+          "text": "Peintre"
+        },
+        {
+          "text": "Général"
+        },
+        {
+          "text": "Tailleur"
+        },
+        {
+          "text": "Contrôleur des finances"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "lf74",
+      "text": "Quel mot vient du turc ?",
+      "choices": [
+        {
+          "text": "Kiosque"
+        },
+        {
+          "text": "Cheval"
+        },
+        {
+          "text": "Jardin"
+        },
+        {
+          "text": "Fenêtre"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "lf75",
+      "text": "Quelle expression illustre ce dessin ?",
+      "image": "/quiz/langue-francaise/lf75.svg",
+      "choices": [
+        {
+          "text": "Avoir un fou rire"
+        },
+        {
+          "text": "Avoir le cafard"
+        },
+        {
+          "text": "Avoir une araignée au plafond"
+        },
+        {
+          "text": "Avoir la puce à l'oreille"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "lf76",
+      "text": "Complète le proverbe : « Qui sème le vent récolte… »",
+      "choices": [
+        {
+          "text": "Le silence"
+        },
+        {
+          "text": "Le blé"
+        },
+        {
+          "text": "La tempête"
+        },
+        {
+          "text": "La pluie"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "lf77",
+      "text": "Lesquels sont des antonymes de « joyeux » ?",
+      "choices": [
+        {
+          "text": "Triste"
+        },
+        {
+          "text": "Maussade"
+        },
+        {
+          "text": "Content"
+        },
+        {
+          "text": "Morose"
+        },
+        {
+          "text": "Gai"
+        },
+        {
+          "text": "Radieux"
+        }
+      ],
+      "correct": [
+        0,
+        1,
+        3
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "lf78",
+      "text": "Quel verbe se conjugue avec l'auxiliaire « être » ?",
+      "choices": [
+        {
+          "text": "Chanter"
+        },
+        {
+          "text": "Courir"
+        },
+        {
+          "text": "Manger"
+        },
+        {
+          "text": "Tomber"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "lf79",
+      "text": "Ce dessin illustre « Un tiens vaut mieux que deux tu l'auras ». Que veut-il dire ?",
+      "image": "/quiz/langue-francaise/lf79.svg",
+      "choices": [
+        {
+          "text": "Mieux vaut ce qu'on tient"
+        },
+        {
+          "text": "Il faut viser plus haut"
+        },
+        {
+          "text": "Chacun son tour"
+        },
+        {
+          "text": "Les oiseaux se cachent"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "lf80",
+      "text": "« Chercher midi à quatorze heures » signifie…",
+      "choices": [
+        {
+          "text": "Être en retard"
+        },
+        {
+          "text": "Compliquer les choses"
+        },
+        {
+          "text": "Perdre du temps au travail"
+        },
+        {
+          "text": "Avoir très faim"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    }
+  ]
+}

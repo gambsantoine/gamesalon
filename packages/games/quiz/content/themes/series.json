@@ -1,0 +1,1765 @@
+{
+  "id": "series",
+  "name": "Séries",
+  "emoji": "📺",
+  "hue": 20,
+  "category": "Populaires",
+  "questions": [
+    {
+      "id": "sr01",
+      "text": "« Friends » se déroule à New York.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "sr02",
+      "text": "« La Casa de Papel » est une série de quel pays ?",
+      "choices": [
+        {
+          "image": "/quiz/series/sr02-1.svg"
+        },
+        {
+          "image": "/quiz/series/sr02-2.svg"
+        },
+        {
+          "image": "/quiz/series/sr02-3.svg"
+        },
+        {
+          "image": "/quiz/series/sr02-4.svg"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sr03",
+      "text": "Lesquelles de ces séries sont des productions originales Netflix ?",
+      "choices": [
+        {
+          "text": "Stranger Things"
+        },
+        {
+          "text": "Breaking Bad"
+        },
+        {
+          "text": "Bridgerton"
+        },
+        {
+          "text": "Friends"
+        },
+        {
+          "text": "Narcos"
+        },
+        {
+          "text": "Game of Thrones"
+        }
+      ],
+      "correct": [
+        0,
+        2,
+        4
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "sr04",
+      "text": "« Game of Thrones » est adaptée de romans de J.R.R. Tolkien.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "sr05",
+      "text": "« Dr House » se déroule dans un hôpital du New Jersey.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "sr06",
+      "text": "La série « Dark » (2017) vient de quel pays ?",
+      "choices": [
+        {
+          "image": "/quiz/series/sr06-1.svg"
+        },
+        {
+          "image": "/quiz/series/sr06-2.svg"
+        },
+        {
+          "image": "/quiz/series/sr06-3.svg"
+        },
+        {
+          "image": "/quiz/series/sr06-4.svg"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sr07",
+      "text": "Dans « Les Simpson », la famille habite à Springfield.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "sr08",
+      "text": "Lesquels de ces personnages sont dans « The Big Bang Theory » ?",
+      "choices": [
+        {
+          "text": "Jim Halpert"
+        },
+        {
+          "text": "Howard Wolowitz"
+        },
+        {
+          "text": "Chandler Bing"
+        },
+        {
+          "text": "Penny"
+        },
+        {
+          "text": "Michael Scott"
+        },
+        {
+          "text": "Raj Koothrappali"
+        }
+      ],
+      "correct": [
+        1,
+        3,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "sr09",
+      "text": "« Breaking Bad » se déroule à Los Angeles.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "sr10",
+      "text": "Dans quel pays se déroule « Downton Abbey » ?",
+      "choices": [
+        {
+          "image": "/quiz/series/sr10-1.svg"
+        },
+        {
+          "image": "/quiz/series/sr10-2.svg"
+        },
+        {
+          "image": "/quiz/series/sr10-3.svg"
+        },
+        {
+          "image": "/quiz/series/sr10-4.svg"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sr11",
+      "text": "« Plus belle la vie » se déroule à Marseille.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "sr12",
+      "text": "Lesquels de ces objets servent à regarder ou produire une série ?",
+      "choices": [
+        {
+          "image": "/quiz/series/sr12-1.svg"
+        },
+        {
+          "image": "/quiz/series/sr12-2.svg"
+        },
+        {
+          "image": "/quiz/series/sr12-3.svg"
+        },
+        {
+          "image": "/quiz/series/sr12-4.svg"
+        },
+        {
+          "image": "/quiz/series/sr12-5.svg"
+        },
+        {
+          "image": "/quiz/series/sr12-6.svg"
+        }
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "seconds": 30
+    },
+    {
+      "id": "sr13",
+      "text": "Dans « Friends », comment s'appelle le café où se retrouvent les amis ?",
+      "choices": [
+        {
+          "text": "Moe's"
+        },
+        {
+          "text": "Central Perk"
+        },
+        {
+          "text": "MacLaren's"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "sr14",
+      "text": "Lesquelles de ces séries sont d'origine britannique ?",
+      "choices": [
+        {
+          "text": "Mad Men"
+        },
+        {
+          "text": "Lost"
+        },
+        {
+          "text": "Friends"
+        },
+        {
+          "text": "Black Mirror"
+        },
+        {
+          "text": "Doctor Who"
+        },
+        {
+          "text": "Sherlock"
+        }
+      ],
+      "correct": [
+        3,
+        4,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "sr15",
+      "text": "Dans quelle série d'espionnage chaque saison raconte-t-elle une seule journée ?",
+      "image": "/quiz/series/sr15.svg",
+      "choices": [
+        {
+          "text": "24 heures chrono"
+        },
+        {
+          "text": "Prison Break"
+        },
+        {
+          "text": "Alias"
+        },
+        {
+          "text": "Homeland"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sr16",
+      "text": "Quel animal est Marcel, le compagnon de Ross dans « Friends » ?",
+      "choices": [
+        {
+          "text": "Un singe"
+        },
+        {
+          "text": "Un chat"
+        },
+        {
+          "text": "Un perroquet"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "sr17",
+      "text": "Quel métier exerce Walter White au début de « Breaking Bad » ?",
+      "choices": [
+        {
+          "text": "Professeur de chimie"
+        },
+        {
+          "text": "Médecin"
+        },
+        {
+          "text": "Avocat"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "sr18",
+      "text": "Ces trois formes rappellent quelle série coréenne de 2021 ?",
+      "image": "/quiz/series/sr18.svg",
+      "choices": [
+        {
+          "text": "Alice in Borderland"
+        },
+        {
+          "text": "Squid Game"
+        },
+        {
+          "text": "Kingdom"
+        },
+        {
+          "text": "Sweet Home"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sr19",
+      "text": "Dans « Les Simpson », quel est le prénom du père de famille ?",
+      "choices": [
+        {
+          "text": "Ned"
+        },
+        {
+          "text": "Homer"
+        },
+        {
+          "text": "Bart"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "sr20",
+      "text": "Lesquelles de ces séries sont des sitcoms ?",
+      "choices": [
+        {
+          "text": "Friends"
+        },
+        {
+          "text": "The Big Bang Theory"
+        },
+        {
+          "text": "Breaking Bad"
+        },
+        {
+          "text": "Lost"
+        }
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "sr21",
+      "text": "Quel animal est l'emblème de la maison Stark dans « Game of Thrones » ?",
+      "choices": [
+        {
+          "text": "Un lion"
+        },
+        {
+          "text": "Un loup"
+        },
+        {
+          "text": "Un dragon"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "sr22",
+      "text": "Quel détective de fiction est associé à ces objets ?",
+      "image": "/quiz/series/sr22.svg",
+      "choices": [
+        {
+          "text": "Columbo"
+        },
+        {
+          "text": "Maigret"
+        },
+        {
+          "text": "Sherlock Holmes"
+        },
+        {
+          "text": "Hercule Poirot"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sr23",
+      "text": "Comment s'appelle la partenaire de Fox Mulder dans « X-Files » ?",
+      "choices": [
+        {
+          "text": "Sarah Connor"
+        },
+        {
+          "text": "Dana Scully"
+        },
+        {
+          "text": "Ellen Ripley"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "sr24",
+      "text": "Comment s'appelle la ville où se déroule « Stranger Things » ?",
+      "choices": [
+        {
+          "text": "Derry"
+        },
+        {
+          "text": "Hawkins"
+        },
+        {
+          "text": "Sunnydale"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "sr25",
+      "text": "Lesquels de ces acteurs ont joué dans « Breaking Bad » ?",
+      "choices": [
+        {
+          "text": "Bob Odenkirk"
+        },
+        {
+          "text": "Giancarlo Esposito"
+        },
+        {
+          "text": "Brad Pitt"
+        },
+        {
+          "text": "Tom Hanks"
+        },
+        {
+          "text": "Sandra Bullock"
+        },
+        {
+          "text": "Aaron Paul"
+        }
+      ],
+      "correct": [
+        0,
+        1,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "sr26",
+      "text": "Quel gentleman cambrioleur de roman a inspiré une série française de 2021 ?",
+      "image": "/quiz/series/sr26.svg",
+      "choices": [
+        {
+          "text": "Arsène Lupin"
+        },
+        {
+          "text": "Rocambole"
+        },
+        {
+          "text": "Vidocq"
+        },
+        {
+          "text": "Fantômas"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sr27",
+      "text": "Dans quelle série trouve-t-on le « Trône de fer » ?",
+      "choices": [
+        {
+          "text": "Merlin"
+        },
+        {
+          "text": "The Witcher"
+        },
+        {
+          "text": "Vikings"
+        },
+        {
+          "text": "Game of Thrones"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "sr28",
+      "text": "Dans quelle série quatre amis geeks vivent-ils à Pasadena ?",
+      "choices": [
+        {
+          "text": "Modern Family"
+        },
+        {
+          "text": "The Big Bang Theory"
+        },
+        {
+          "text": "Friends"
+        },
+        {
+          "text": "Scrubs"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "sr29",
+      "text": "Lesquelles de ces séries se déroulent dans un hôpital ?",
+      "choices": [
+        {
+          "text": "Urgences"
+        },
+        {
+          "text": "Mad Men"
+        },
+        {
+          "text": "Dr House"
+        },
+        {
+          "text": "Dallas"
+        }
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "sr30",
+      "text": "Cette couronne évoque une série Netflix sur la famille royale britannique. Laquelle ?",
+      "image": "/quiz/series/sr30.svg",
+      "choices": [
+        {
+          "text": "Victoria"
+        },
+        {
+          "text": "Bridgerton"
+        },
+        {
+          "text": "Downton Abbey"
+        },
+        {
+          "text": "The Crown"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sr31",
+      "text": "Quel acteur incarne le Dr House ?",
+      "choices": [
+        {
+          "text": "Jude Law"
+        },
+        {
+          "text": "Hugh Laurie"
+        },
+        {
+          "text": "Ewan McGregor"
+        },
+        {
+          "text": "Hugh Grant"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "sr32",
+      "text": "Quelle actrice joue Eleven dans « Stranger Things » ?",
+      "choices": [
+        {
+          "text": "Elle Fanning"
+        },
+        {
+          "text": "Emma Roberts"
+        },
+        {
+          "text": "Dakota Fanning"
+        },
+        {
+          "text": "Millie Bobby Brown"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "sr33",
+      "text": "Quelle icône évoque le mieux une série de science-fiction ?",
+      "choices": [
+        {
+          "image": "/quiz/series/sr33-1.svg"
+        },
+        {
+          "image": "/quiz/series/sr33-2.svg"
+        },
+        {
+          "image": "/quiz/series/sr33-3.svg"
+        },
+        {
+          "image": "/quiz/series/sr33-4.svg"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sr34",
+      "text": "Quel acteur incarne Walter White dans « Breaking Bad » ?",
+      "choices": [
+        {
+          "text": "Bob Odenkirk"
+        },
+        {
+          "text": "Bryan Cranston"
+        },
+        {
+          "text": "Aaron Paul"
+        },
+        {
+          "text": "Giancarlo Esposito"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "sr35",
+      "text": "Lesquelles de ces séries sont des séries d'espionnage ?",
+      "choices": [
+        {
+          "text": "Glee"
+        },
+        {
+          "text": "Homeland"
+        },
+        {
+          "text": "Scrubs"
+        },
+        {
+          "text": "Alias"
+        },
+        {
+          "text": "Modern Family"
+        },
+        {
+          "text": "The Americans"
+        }
+      ],
+      "correct": [
+        1,
+        3,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "sr36",
+      "text": "Comment surnomme-t-on le cerveau de la bande dans « La Casa de Papel » ?",
+      "choices": [
+        {
+          "text": "Le Docteur"
+        },
+        {
+          "text": "Le Professeur"
+        },
+        {
+          "text": "Le Banquier"
+        },
+        {
+          "text": "L'Architecte"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "sr37",
+      "text": "Dans quelle série ces six nombres reviennent-ils sans cesse ?",
+      "image": "/quiz/series/sr37.svg",
+      "choices": [
+        {
+          "text": "Fringe"
+        },
+        {
+          "text": "24 heures chrono"
+        },
+        {
+          "text": "Lost"
+        },
+        {
+          "text": "Heroes"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sr38",
+      "text": "Lesquelles de ces icônes évoquent l'horreur ou le fantastique ?",
+      "choices": [
+        {
+          "image": "/quiz/series/sr38-1.svg"
+        },
+        {
+          "image": "/quiz/series/sr38-2.svg"
+        },
+        {
+          "image": "/quiz/series/sr38-3.svg"
+        },
+        {
+          "image": "/quiz/series/sr38-4.svg"
+        },
+        {
+          "image": "/quiz/series/sr38-5.svg"
+        },
+        {
+          "image": "/quiz/series/sr38-6.svg"
+        }
+      ],
+      "correct": [
+        0,
+        3,
+        4
+      ],
+      "multiple": true,
+      "seconds": 30
+    },
+    {
+      "id": "sr39",
+      "text": "Quel est le métier des héros de « Dix pour cent » ?",
+      "choices": [
+        {
+          "text": "Avocats"
+        },
+        {
+          "text": "Agents d'artistes"
+        },
+        {
+          "text": "Médecins"
+        },
+        {
+          "text": "Policiers"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "sr40",
+      "text": "Quelle maison de « Game of Thrones » a pour devise « L'hiver vient » ?",
+      "choices": [
+        {
+          "text": "Targaryen"
+        },
+        {
+          "text": "Stark"
+        },
+        {
+          "text": "Lannister"
+        },
+        {
+          "text": "Baratheon"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "sr41",
+      "text": "Lesquelles de ces séries sont sorties avant 2000 ?",
+      "choices": [
+        {
+          "text": "X-Files"
+        },
+        {
+          "text": "Lost"
+        },
+        {
+          "text": "Stranger Things"
+        },
+        {
+          "text": "Friends"
+        }
+      ],
+      "correct": [
+        0,
+        3
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "sr42",
+      "text": "Comment appelle-t-on cette image à barres de couleurs diffusée autrefois ?",
+      "image": "/quiz/series/sr42.svg",
+      "choices": [
+        {
+          "text": "Le sommaire"
+        },
+        {
+          "text": "La mire"
+        },
+        {
+          "text": "Le générique"
+        },
+        {
+          "text": "Le clap"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sr43",
+      "text": "Dans quelle série suit-on Don Draper, publicitaire des années 1960 ?",
+      "choices": [
+        {
+          "text": "The Newsroom"
+        },
+        {
+          "text": "Suits"
+        },
+        {
+          "text": "Mad Men"
+        },
+        {
+          "text": "Boardwalk Empire"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "sr44",
+      "text": "Dans quelle série suit-on le chef mafieux Tony Soprano ?",
+      "choices": [
+        {
+          "text": "Les Soprano"
+        },
+        {
+          "text": "Peaky Blinders"
+        },
+        {
+          "text": "Narcos"
+        },
+        {
+          "text": "Boardwalk Empire"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "sr45",
+      "text": "Quel vêtement est indissociable de l'inspecteur Columbo ?",
+      "choices": [
+        {
+          "text": "Un imperméable"
+        },
+        {
+          "text": "Une cape"
+        },
+        {
+          "text": "Un smoking"
+        },
+        {
+          "text": "Un chapeau melon"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "sr46",
+      "text": "Comment appelle-t-on le fait de regarder plusieurs épisodes à la suite ?",
+      "image": "/quiz/series/sr46.svg",
+      "choices": [
+        {
+          "text": "Le zapping"
+        },
+        {
+          "text": "Le teasing"
+        },
+        {
+          "text": "Le replay"
+        },
+        {
+          "text": "Le binge-watching"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sr47",
+      "text": "Lesquelles de ces séries sont adaptées de livres ?",
+      "choices": [
+        {
+          "text": "Game of Thrones"
+        },
+        {
+          "text": "Lost"
+        },
+        {
+          "text": "The Witcher"
+        },
+        {
+          "text": "Friends"
+        },
+        {
+          "text": "Outlander"
+        },
+        {
+          "text": "Breaking Bad"
+        }
+      ],
+      "correct": [
+        0,
+        2,
+        4
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "sr48",
+      "text": "Quel commissaire est incarné par Bruno Cremer à la télévision française ?",
+      "choices": [
+        {
+          "text": "Moulin"
+        },
+        {
+          "text": "Cordier"
+        },
+        {
+          "text": "Navarro"
+        },
+        {
+          "text": "Maigret"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "sr49",
+      "text": "Qui incarne Thomas Shelby dans « Peaky Blinders » ?",
+      "choices": [
+        {
+          "text": "Tom Hardy"
+        },
+        {
+          "text": "Idris Elba"
+        },
+        {
+          "text": "Benedict Cumberbatch"
+        },
+        {
+          "text": "Cillian Murphy"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "sr50",
+      "text": "Quelle série française revisite la légende du roi Arthur ?",
+      "image": "/quiz/series/sr50.svg",
+      "choices": [
+        {
+          "text": "Kaamelott"
+        },
+        {
+          "text": "Hero Corp"
+        },
+        {
+          "text": "Un gars, une fille"
+        },
+        {
+          "text": "Caméra Café"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sr51",
+      "text": "Lesquelles de ces séries sont des séries françaises ?",
+      "choices": [
+        {
+          "text": "Fais pas ci, fais pas ça"
+        },
+        {
+          "text": "Dallas"
+        },
+        {
+          "text": "Dark"
+        },
+        {
+          "text": "Engrenages"
+        },
+        {
+          "text": "Narcos"
+        },
+        {
+          "text": "Un village français"
+        }
+      ],
+      "correct": [
+        0,
+        3,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "sr52",
+      "text": "Dans quel pays se déroule la première saison de « Narcos » ?",
+      "choices": [
+        {
+          "text": "Colombie"
+        },
+        {
+          "text": "Pérou"
+        },
+        {
+          "text": "Brésil"
+        },
+        {
+          "text": "Mexique"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "sr53",
+      "text": "Dans quel univers se déroule « The Mandalorian » ?",
+      "choices": [
+        {
+          "text": "Star Wars"
+        },
+        {
+          "text": "Star Trek"
+        },
+        {
+          "text": "Marvel"
+        },
+        {
+          "text": "Dune"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "sr54",
+      "text": "Que sont ces « rires en boîte » qu'on ajoute à certaines sitcoms ?",
+      "image": "/quiz/series/sr54.svg",
+      "choices": [
+        {
+          "text": "Des sous-titres amusants"
+        },
+        {
+          "text": "Des bruitages d'orchestre"
+        },
+        {
+          "text": "Des rires de comédiens"
+        },
+        {
+          "text": "Des rires préenregistrés"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sr55",
+      "text": "Comment s'appelle la sœur de Ross dans « Friends » ?",
+      "choices": [
+        {
+          "text": "Phoebe"
+        },
+        {
+          "text": "Rachel"
+        },
+        {
+          "text": "Janice"
+        },
+        {
+          "text": "Monica"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "sr56",
+      "text": "Lesquels de ces personnages sont des enquêteurs de fiction ?",
+      "choices": [
+        {
+          "text": "Don Draper"
+        },
+        {
+          "text": "Sheldon Cooper"
+        },
+        {
+          "text": "Kojak"
+        },
+        {
+          "text": "Tony Soprano"
+        },
+        {
+          "text": "Hercule Poirot"
+        },
+        {
+          "text": "Miss Marple"
+        }
+      ],
+      "correct": [
+        2,
+        4,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "sr57",
+      "text": "Quel personnage lance « Bazinga ! » dans « The Big Bang Theory » ?",
+      "choices": [
+        {
+          "text": "Howard Wolowitz"
+        },
+        {
+          "text": "Leonard Hofstadter"
+        },
+        {
+          "text": "Sheldon Cooper"
+        },
+        {
+          "text": "Raj Koothrappali"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "sr58",
+      "text": "Quelle série britannique d'anthologie évoque cet écran noir fissuré ?",
+      "image": "/quiz/series/sr58.svg",
+      "choices": [
+        {
+          "text": "Utopia"
+        },
+        {
+          "text": "Black Mirror"
+        },
+        {
+          "text": "Years and Years"
+        },
+        {
+          "text": "Misfits"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sr59",
+      "text": "Quelle série suit l'agent de la CIA Carrie Mathison ?",
+      "choices": [
+        {
+          "text": "Le Bureau des légendes"
+        },
+        {
+          "text": "Homeland"
+        },
+        {
+          "text": "24 heures chrono"
+        },
+        {
+          "text": "Alias"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "sr60",
+      "text": "Quel service est au cœur du « Bureau des légendes » ?",
+      "choices": [
+        {
+          "text": "Interpol"
+        },
+        {
+          "text": "Le GIGN"
+        },
+        {
+          "text": "La DGSE"
+        },
+        {
+          "text": "Le RAID"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "sr61",
+      "text": "Quelle série se déroule à Birmingham avec des casquettes plates ?",
+      "image": "/quiz/series/sr61.svg",
+      "choices": [
+        {
+          "text": "Sherlock"
+        },
+        {
+          "text": "Downton Abbey"
+        },
+        {
+          "text": "Peaky Blinders"
+        },
+        {
+          "text": "Black Mirror"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sr62",
+      "text": "Lesquels de ces mots désignent des éléments d'une série ?",
+      "choices": [
+        {
+          "text": "Épisode"
+        },
+        {
+          "text": "Penalty"
+        },
+        {
+          "text": "Saison"
+        },
+        {
+          "text": "Mi-temps"
+        }
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "sr63",
+      "text": "Lesquels de ces objets évoquent un western ?",
+      "choices": [
+        {
+          "image": "/quiz/series/sr63-1.svg"
+        },
+        {
+          "image": "/quiz/series/sr63-2.svg"
+        },
+        {
+          "image": "/quiz/series/sr63-3.svg"
+        },
+        {
+          "image": "/quiz/series/sr63-4.svg"
+        },
+        {
+          "image": "/quiz/series/sr63-5.svg"
+        },
+        {
+          "image": "/quiz/series/sr63-6.svg"
+        }
+      ],
+      "correct": [
+        0,
+        2,
+        4
+      ],
+      "multiple": true,
+      "seconds": 30
+    },
+    {
+      "id": "sr64",
+      "text": "Quelle série est adaptée des romans d'Andrzej Sapkowski ?",
+      "choices": [
+        {
+          "text": "Merlin"
+        },
+        {
+          "text": "The Witcher"
+        },
+        {
+          "text": "Shadow and Bone"
+        },
+        {
+          "text": "Vikings"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "sr65",
+      "text": "Quelle chaîne américaine diffuse « Game of Thrones » ?",
+      "choices": [
+        {
+          "text": "HBO"
+        },
+        {
+          "text": "Netflix"
+        },
+        {
+          "text": "AMC"
+        },
+        {
+          "text": "Showtime"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "sr66",
+      "text": "Quelle série de zombies est évoquée par cette main sortant de terre ?",
+      "image": "/quiz/series/sr66.svg",
+      "choices": [
+        {
+          "text": "The Walking Dead"
+        },
+        {
+          "text": "Black Summer"
+        },
+        {
+          "text": "Santa Clarita Diet"
+        },
+        {
+          "text": "Z Nation"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sr67",
+      "text": "Laquelle de ces séries n'est pas une série d'animation ?",
+      "choices": [
+        {
+          "text": "South Park"
+        },
+        {
+          "text": "Les Simpson"
+        },
+        {
+          "text": "Rick et Morty"
+        },
+        {
+          "text": "Futurama"
+        },
+        {
+          "text": "Friends"
+        },
+        {
+          "text": "Bob l'éponge"
+        }
+      ],
+      "correct": [
+        4
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sr68",
+      "text": "Lesquelles de ces plateformes proposent des séries en streaming ?",
+      "choices": [
+        {
+          "text": "Spotify"
+        },
+        {
+          "text": "Shazam"
+        },
+        {
+          "text": "Netflix"
+        },
+        {
+          "text": "Prime Video"
+        },
+        {
+          "text": "Deezer"
+        },
+        {
+          "text": "Disney+"
+        }
+      ],
+      "correct": [
+        2,
+        3,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "sr69",
+      "text": "Quelle série a pour héroïne le docteur Meredith Grey ?",
+      "choices": [
+        {
+          "text": "Urgences"
+        },
+        {
+          "text": "New Amsterdam"
+        },
+        {
+          "text": "Chicago Hope"
+        },
+        {
+          "text": "Scrubs"
+        },
+        {
+          "text": "Dr House"
+        },
+        {
+          "text": "Grey's Anatomy"
+        }
+      ],
+      "correct": [
+        5
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sr70",
+      "text": "Quelle série historique suit le Viking Ragnar Lothbrok ?",
+      "image": "/quiz/series/sr70.svg",
+      "choices": [
+        {
+          "text": "The Last Kingdom"
+        },
+        {
+          "text": "Les Tudors"
+        },
+        {
+          "text": "Vikings"
+        },
+        {
+          "text": "Rome"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sr71",
+      "text": "Qui n'est pas l'un des six amis de « Friends » ?",
+      "choices": [
+        {
+          "text": "Ross Geller"
+        },
+        {
+          "text": "Phoebe Buffay"
+        },
+        {
+          "text": "Monica Geller"
+        },
+        {
+          "text": "Leonard Hofstadter"
+        },
+        {
+          "text": "Chandler Bing"
+        },
+        {
+          "text": "Joey Tribbiani"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sr72",
+      "text": "Laquelle de ces séries est une série française ?",
+      "choices": [
+        {
+          "text": "Sherlock"
+        },
+        {
+          "text": "Les Revenants"
+        },
+        {
+          "text": "Narcos"
+        },
+        {
+          "text": "Mad Men"
+        },
+        {
+          "text": "Dark"
+        },
+        {
+          "text": "Lost"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sr73",
+      "text": "Lesquelles de ces séries se déroulent à New York ?",
+      "choices": [
+        {
+          "text": "Breaking Bad"
+        },
+        {
+          "text": "Gossip Girl"
+        },
+        {
+          "text": "Twin Peaks"
+        },
+        {
+          "text": "Seinfeld"
+        }
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "sr74",
+      "text": "Quelle série suit une lycéenne tueuse de vampires ?",
+      "image": "/quiz/series/sr74.svg",
+      "choices": [
+        {
+          "text": "True Blood"
+        },
+        {
+          "text": "Buffy contre les vampires"
+        },
+        {
+          "text": "Charmed"
+        },
+        {
+          "text": "Vampire Diaries"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sr75",
+      "text": "Quelle série est un spin-off de « Breaking Bad » ?",
+      "choices": [
+        {
+          "text": "Fargo"
+        },
+        {
+          "text": "Narcos"
+        },
+        {
+          "text": "Better Call Saul"
+        },
+        {
+          "text": "Ozark"
+        },
+        {
+          "text": "The Wire"
+        },
+        {
+          "text": "Dexter"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    }
+  ]
+}

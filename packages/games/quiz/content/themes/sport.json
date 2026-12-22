@@ -1,0 +1,1727 @@
+{
+  "id": "sport",
+  "name": "Sport",
+  "emoji": "⚽",
+  "hue": 120,
+  "category": "Culture et loisirs",
+  "questions": [
+    {
+      "id": "sp01",
+      "text": "Combien de sets faut-il gagner pour remporter un match masculin de Grand Chelem ?",
+      "choices": [
+        {
+          "text": "3 sets"
+        },
+        {
+          "text": "2 sets"
+        },
+        {
+          "text": "5 sets"
+        },
+        {
+          "text": "4 sets"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "sp02",
+      "text": "Quelle discipline olympique ce pictogramme représente-t-il ?",
+      "image": "/quiz/sport/sp02.svg",
+      "choices": [
+        {
+          "text": "Le golf"
+        },
+        {
+          "text": "L'haltérophilie"
+        },
+        {
+          "text": "L'escrime"
+        },
+        {
+          "text": "Le tir à l'arc"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sp03",
+      "text": "Un match de rugby à XV dure 80 minutes, hors arrêts de jeu.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "sp04",
+      "text": "Lesquels de ces agrès existent en gymnastique artistique ?",
+      "choices": [
+        {
+          "text": "Javelot"
+        },
+        {
+          "text": "Anneaux"
+        },
+        {
+          "text": "Perche"
+        },
+        {
+          "text": "Haies"
+        },
+        {
+          "text": "Poutre"
+        },
+        {
+          "text": "Barre fixe"
+        }
+      ],
+      "correct": [
+        1,
+        4,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "sp05",
+      "text": "Qu'est-ce qu'un « ace » au tennis ?",
+      "choices": [
+        {
+          "text": "Un service non touché"
+        },
+        {
+          "text": "Une faute de pied"
+        },
+        {
+          "text": "Un lob réussi"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "sp06",
+      "text": "Combien de points rapporte le petit disque rouge central d'une cible de fléchettes ?",
+      "image": "/quiz/sport/sp06.svg",
+      "choices": [
+        {
+          "text": "100"
+        },
+        {
+          "text": "25"
+        },
+        {
+          "text": "50"
+        },
+        {
+          "text": "20"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sp07",
+      "text": "Dans quel pays le basket-ball a-t-il été inventé ?",
+      "choices": [
+        {
+          "text": "En Angleterre"
+        },
+        {
+          "text": "Aux États-Unis"
+        },
+        {
+          "text": "Au Canada"
+        },
+        {
+          "text": "Au Brésil"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "sp08",
+      "text": "Au volley-ball, on peut garder le ballon dans les mains.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "sp09",
+      "text": "Lesquels de ces pays ont déjà accueilli les Jeux olympiques d'été ?",
+      "choices": [
+        {
+          "text": "Argentine"
+        },
+        {
+          "text": "Maroc"
+        },
+        {
+          "text": "Brésil"
+        },
+        {
+          "text": "Japon"
+        },
+        {
+          "text": "France"
+        },
+        {
+          "text": "Égypte"
+        }
+      ],
+      "correct": [
+        2,
+        3,
+        4
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "sp10",
+      "text": "Quelle discipline olympique ce pictogramme représente-t-il ?",
+      "image": "/quiz/sport/sp10.svg",
+      "choices": [
+        {
+          "text": "L'haltérophilie"
+        },
+        {
+          "text": "La boxe"
+        },
+        {
+          "text": "La gymnastique"
+        },
+        {
+          "text": "Le judo"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sp11",
+      "text": "À quel sport associe-t-on le mot japonais « ippon » ?",
+      "choices": [
+        {
+          "text": "Le judo"
+        },
+        {
+          "text": "L'escrime"
+        },
+        {
+          "text": "L'aviron"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "sp12",
+      "text": "Quelle ville a accueilli les Jeux olympiques d'été de 2024 ?",
+      "choices": [
+        {
+          "text": "Londres"
+        },
+        {
+          "text": "Rio de Janeiro"
+        },
+        {
+          "text": "Tokyo"
+        },
+        {
+          "text": "Paris"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "sp13",
+      "text": "Quel est le score maximal d'une partie de bowling ?",
+      "choices": [
+        {
+          "text": "100"
+        },
+        {
+          "text": "300"
+        },
+        {
+          "text": "150"
+        },
+        {
+          "text": "200"
+        },
+        {
+          "text": "250"
+        },
+        {
+          "text": "350"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sp14",
+      "text": "Quelle discipline olympique ce pictogramme représente-t-il ?",
+      "image": "/quiz/sport/sp14.svg",
+      "choices": [
+        {
+          "text": "L'aviron"
+        },
+        {
+          "text": "L'équitation"
+        },
+        {
+          "text": "Le cyclisme"
+        },
+        {
+          "text": "La natation"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sp15",
+      "text": "Lesquelles de ces nages existent en natation sportive ?",
+      "choices": [
+        {
+          "text": "Brasse"
+        },
+        {
+          "text": "Dos crawlé"
+        },
+        {
+          "text": "Papillon"
+        },
+        {
+          "text": "Nage du chien"
+        }
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "sp16",
+      "text": "Sur quelle surface se joue le tournoi de Wimbledon ?",
+      "choices": [
+        {
+          "text": "Le gazon"
+        },
+        {
+          "text": "Le béton"
+        },
+        {
+          "text": "La terre battue"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "sp17",
+      "text": "Quel sport d'hiver associe ski de fond et tir à la carabine ?",
+      "choices": [
+        {
+          "text": "Le slalom"
+        },
+        {
+          "text": "Le biathlon"
+        },
+        {
+          "text": "Le triathlon"
+        },
+        {
+          "text": "Le bobsleigh"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "sp18",
+      "text": "Lesquels de ces objets se frappent avec une raquette ?",
+      "choices": [
+        {
+          "image": "/quiz/sport/sp18c1.svg"
+        },
+        {
+          "image": "/quiz/sport/sp18c2.svg"
+        },
+        {
+          "image": "/quiz/sport/sp18c3.svg"
+        },
+        {
+          "image": "/quiz/sport/sp18c4.svg"
+        },
+        {
+          "image": "/quiz/sport/sp18c5.svg"
+        },
+        {
+          "image": "/quiz/sport/sp18c6.svg"
+        }
+      ],
+      "correct": [
+        3,
+        5
+      ],
+      "multiple": true,
+      "seconds": 30
+    },
+    {
+      "id": "sp19",
+      "text": "Les premiers Jeux olympiques modernes ont eu lieu à Athènes, en 1896.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "sp20",
+      "text": "Dans quel sport utilise-t-on un cheval d'arçons ?",
+      "choices": [
+        {
+          "text": "La gymnastique"
+        },
+        {
+          "text": "L'équitation"
+        },
+        {
+          "text": "Le polo"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "sp21",
+      "text": "Lesquels de ces sports sont des sports de combat ?",
+      "choices": [
+        {
+          "text": "Judo"
+        },
+        {
+          "text": "Golf"
+        },
+        {
+          "text": "Boxe"
+        }
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "sp22",
+      "text": "Dans quelle ville grecque la flamme olympique est-elle allumée avant le relais ?",
+      "image": "/quiz/sport/sp22.svg",
+      "choices": [
+        {
+          "text": "Olympie"
+        },
+        {
+          "text": "Delphes"
+        },
+        {
+          "text": "Athènes"
+        },
+        {
+          "text": "Sparte"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sp23",
+      "text": "Dans quel sport marque-t-on des essais ?",
+      "choices": [
+        {
+          "text": "Le football"
+        },
+        {
+          "text": "Le basket-ball"
+        },
+        {
+          "text": "Le handball"
+        },
+        {
+          "text": "Le rugby"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "sp24",
+      "text": "Dans quel sport joue-t-on des mêlées ?",
+      "choices": [
+        {
+          "text": "Le volley-ball"
+        },
+        {
+          "text": "Le handball"
+        },
+        {
+          "text": "Le football"
+        },
+        {
+          "text": "Le hockey sur glace"
+        },
+        {
+          "text": "Le rugby"
+        },
+        {
+          "text": "Le basket-ball"
+        }
+      ],
+      "correct": [
+        4
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sp25",
+      "text": "Comment appelle-t-on la petite boule que l'on vise à la pétanque ?",
+      "image": "/quiz/sport/sp25.svg",
+      "choices": [
+        {
+          "text": "La mouche"
+        },
+        {
+          "text": "Le jeton"
+        },
+        {
+          "text": "Le cochonnet"
+        },
+        {
+          "text": "La quille"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sp26",
+      "text": "Dans quel pays le sumo est-il le sport traditionnel national ?",
+      "choices": [
+        {
+          "text": "La Chine"
+        },
+        {
+          "text": "Le Japon"
+        },
+        {
+          "text": "La Corée"
+        },
+        {
+          "text": "La Mongolie"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "sp27",
+      "text": "Lesquelles de ces couleurs figurent sur les anneaux olympiques ?",
+      "choices": [
+        {
+          "text": "Marron"
+        },
+        {
+          "text": "Noir"
+        },
+        {
+          "text": "Rouge"
+        },
+        {
+          "text": "Rose"
+        }
+      ],
+      "correct": [
+        1,
+        2
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "sp28",
+      "text": "Combien de joueurs d'une équipe de volley-ball sont sur le terrain ?",
+      "choices": [
+        {
+          "text": "6 joueurs"
+        },
+        {
+          "text": "5 joueurs"
+        },
+        {
+          "text": "9 joueurs"
+        },
+        {
+          "text": "7 joueurs"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "sp29",
+      "text": "Sur ce terrain de football, comment s'appelle la grande zone surlignée devant chaque but ?",
+      "image": "/quiz/sport/sp29.svg",
+      "choices": [
+        {
+          "text": "La zone technique"
+        },
+        {
+          "text": "Le rond central"
+        },
+        {
+          "text": "L'en-but"
+        },
+        {
+          "text": "La surface de réparation"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sp30",
+      "text": "Combien de points rapporte un essai transformé au rugby à XV ?",
+      "choices": [
+        {
+          "text": "6 points"
+        },
+        {
+          "text": "8 points"
+        },
+        {
+          "text": "7 points"
+        },
+        {
+          "text": "5 points"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "sp31",
+      "text": "Combien de joueurs compte une équipe de handball sur le terrain, gardien compris ?",
+      "choices": [
+        {
+          "text": "11 joueurs"
+        },
+        {
+          "text": "7 joueurs"
+        },
+        {
+          "text": "5 joueurs"
+        },
+        {
+          "text": "6 joueurs"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "sp32",
+      "text": "Lesquels de ces sports se jouent par-dessus un filet central ?",
+      "choices": [
+        {
+          "text": "Badminton"
+        },
+        {
+          "text": "Basket-ball"
+        },
+        {
+          "text": "Handball"
+        },
+        {
+          "text": "Volley-ball"
+        },
+        {
+          "text": "Tennis"
+        },
+        {
+          "text": "Rugby"
+        }
+      ],
+      "correct": [
+        0,
+        3,
+        4
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "sp33",
+      "text": "Quel sport utilise ces poteaux en forme de H ?",
+      "image": "/quiz/sport/sp33.svg",
+      "choices": [
+        {
+          "text": "Le rugby à XV"
+        },
+        {
+          "text": "Le basket-ball"
+        },
+        {
+          "text": "Le water-polo"
+        },
+        {
+          "text": "Le handball"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sp34",
+      "text": "Combien de joueurs compte une équipe de basket-ball sur le terrain ?",
+      "choices": [
+        {
+          "text": "6 joueurs"
+        },
+        {
+          "text": "7 joueurs"
+        },
+        {
+          "text": "4 joueurs"
+        },
+        {
+          "text": "5 joueurs"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "sp35",
+      "text": "Au football, le gardien peut saisir à la main une passe volontaire du pied d'un coéquipier.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "sp36",
+      "text": "Lesquels de ces ballons sont parfaitement sphériques ?",
+      "choices": [
+        {
+          "image": "/quiz/sport/sp36c1.svg"
+        },
+        {
+          "image": "/quiz/sport/sp36c2.svg"
+        },
+        {
+          "image": "/quiz/sport/sp36c3.svg"
+        },
+        {
+          "image": "/quiz/sport/sp36c4.svg"
+        }
+      ],
+      "correct": [
+        0,
+        2,
+        3
+      ],
+      "multiple": true,
+      "seconds": 30
+    },
+    {
+      "id": "sp37",
+      "text": "Au bowling, que signifie un « strike » ?",
+      "choices": [
+        {
+          "text": "Les 10 quilles au 1er lancer"
+        },
+        {
+          "text": "Aucune quille abattue"
+        },
+        {
+          "text": "Une seule quille restante"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "sp38",
+      "text": "Comment appelle-t-on un coup de moins que le par au golf ?",
+      "choices": [
+        {
+          "text": "Un drive"
+        },
+        {
+          "text": "Un eagle"
+        },
+        {
+          "text": "Un birdie"
+        },
+        {
+          "text": "Un bogey"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "sp39",
+      "text": "Lesquels de ces mots appartiennent au vocabulaire du football ?",
+      "choices": [
+        {
+          "text": "Penalty"
+        },
+        {
+          "text": "Hors-jeu"
+        },
+        {
+          "text": "Dunk"
+        },
+        {
+          "text": "Corner"
+        },
+        {
+          "text": "Smash"
+        },
+        {
+          "text": "Ace"
+        }
+      ],
+      "correct": [
+        0,
+        1,
+        3
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "sp40",
+      "text": "À quelle distance du but se trouve le point de penalty au football ?",
+      "choices": [
+        {
+          "text": "11 mètres"
+        },
+        {
+          "text": "9 mètres"
+        },
+        {
+          "text": "13 mètres"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "sp41",
+      "text": "À quel sport correspond ce terrain schématique ?",
+      "image": "/quiz/sport/sp41.svg",
+      "choices": [
+        {
+          "text": "Le tennis"
+        },
+        {
+          "text": "Le basket-ball"
+        },
+        {
+          "text": "Le handball"
+        },
+        {
+          "text": "Le volley-ball"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sp42",
+      "text": "En nage libre, quelle nage choisissent presque tous les nageurs ?",
+      "choices": [
+        {
+          "text": "Le crawl"
+        },
+        {
+          "text": "Le dos crawlé"
+        },
+        {
+          "text": "La brasse"
+        },
+        {
+          "text": "Le papillon"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "sp43",
+      "text": "Le judo est un art martial d'origine japonaise.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "sp44",
+      "text": "Que signifie ce carton montré par l'arbitre au football ?",
+      "image": "/quiz/sport/sp44.svg",
+      "choices": [
+        {
+          "text": "Un avertissement"
+        },
+        {
+          "text": "Une exclusion"
+        },
+        {
+          "text": "Un penalty"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 17
+    },
+    {
+      "id": "sp45",
+      "text": "Lesquels de ces sports figurent aux Jeux olympiques d'hiver ?",
+      "choices": [
+        {
+          "text": "Judo"
+        },
+        {
+          "text": "Biathlon"
+        },
+        {
+          "text": "Bobsleigh"
+        },
+        {
+          "text": "Natation"
+        },
+        {
+          "text": "Escrime"
+        },
+        {
+          "text": "Curling"
+        }
+      ],
+      "correct": [
+        1,
+        2,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "sp46",
+      "text": "Quel tournoi de tennis se joue sur terre battue, à Paris ?",
+      "choices": [
+        {
+          "text": "L'Open d'Australie"
+        },
+        {
+          "text": "L'US Open"
+        },
+        {
+          "text": "Wimbledon"
+        },
+        {
+          "text": "Roland-Garros"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "sp47",
+      "text": "Les Jeux olympiques d'été ont lieu tous les deux ans.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "sp48",
+      "text": "Comment appelle-t-on les cordons flottants qui séparent les couloirs d'une piscine ?",
+      "image": "/quiz/sport/sp48.svg",
+      "choices": [
+        {
+          "text": "Les barrières"
+        },
+        {
+          "text": "Les tapis"
+        },
+        {
+          "text": "Les lignes d'eau"
+        },
+        {
+          "text": "Les filets"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sp49",
+      "text": "Un « hat-trick » consiste à marquer trois buts dans le même match.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "sp50",
+      "text": "Lesquelles de ces épreuves appartiennent à l'athlétisme ?",
+      "choices": [
+        {
+          "text": "Plongeon"
+        },
+        {
+          "text": "Lancer du javelot"
+        },
+        {
+          "text": "Aviron"
+        },
+        {
+          "text": "Saut en hauteur"
+        }
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "sp51",
+      "text": "Quelle discipline enchaîne natation, vélo et course à pied ?",
+      "choices": [
+        {
+          "text": "Le triathlon"
+        },
+        {
+          "text": "Le biathlon"
+        },
+        {
+          "text": "Le décathlon"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "sp52",
+      "text": "Comment s'appelle la zone d'herbe très rase, entourée de pointillés, où se trouve le trou ?",
+      "image": "/quiz/sport/sp52.svg",
+      "choices": [
+        {
+          "text": "Le bunker"
+        },
+        {
+          "text": "Le green"
+        },
+        {
+          "text": "Le rough"
+        },
+        {
+          "text": "Le fairway"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sp53",
+      "text": "Que signifie réussir le « grand chelem » au tennis ?",
+      "choices": [
+        {
+          "text": "4 tournois majeurs en un an"
+        },
+        {
+          "text": "Gagner 10 matchs de suite"
+        },
+        {
+          "text": "Jouer sans faire de faute"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "sp54",
+      "text": "Quelle distance mesure un marathon ?",
+      "choices": [
+        {
+          "text": "21,097 km"
+        },
+        {
+          "text": "42,195 km"
+        },
+        {
+          "text": "100 km"
+        },
+        {
+          "text": "30 km"
+        },
+        {
+          "text": "10 km"
+        },
+        {
+          "text": "50 km"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sp55",
+      "text": "Que signifie ce drapeau en course automobile ?",
+      "image": "/quiz/sport/sp55.svg",
+      "choices": [
+        {
+          "text": "La fin de la course"
+        },
+        {
+          "text": "Le départ de la course"
+        },
+        {
+          "text": "Un arrêt aux stands"
+        },
+        {
+          "text": "Un danger sur la piste"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sp56",
+      "text": "Lesquels de ces sports se pratiquent sur l'eau ?",
+      "choices": [
+        {
+          "text": "Aviron"
+        },
+        {
+          "text": "Voile"
+        },
+        {
+          "text": "Canoë-kayak"
+        },
+        {
+          "text": "Équitation"
+        },
+        {
+          "text": "Tir à l'arc"
+        },
+        {
+          "text": "Escalade"
+        }
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "sp57",
+      "text": "Au curling, que lance-t-on sur la glace ?",
+      "choices": [
+        {
+          "text": "Une pierre de granit"
+        },
+        {
+          "text": "Un palet"
+        },
+        {
+          "text": "Une boule en bois"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "sp58",
+      "text": "Dans quel pays les règles du football moderne ont-elles été codifiées en 1863 ?",
+      "choices": [
+        {
+          "text": "Le Brésil"
+        },
+        {
+          "text": "La France"
+        },
+        {
+          "text": "L'Italie"
+        },
+        {
+          "text": "L'Angleterre"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "sp59",
+      "text": "Quelle couleur ne figure PAS parmi ces anneaux olympiques ?",
+      "image": "/quiz/sport/sp59.svg",
+      "choices": [
+        {
+          "text": "Le vert"
+        },
+        {
+          "text": "Le noir"
+        },
+        {
+          "text": "Le violet"
+        },
+        {
+          "text": "Le rouge"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sp60",
+      "text": "Au basket-ball, on peut courir avec le ballon sans dribbler.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "sp61",
+      "text": "À quelle hauteur est fixé le panier de basket-ball ?",
+      "choices": [
+        {
+          "text": "3,05 m"
+        },
+        {
+          "text": "3,50 m"
+        },
+        {
+          "text": "2,60 m"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "sp62",
+      "text": "Lesquels de ces mots appartiennent au vocabulaire du tennis ?",
+      "choices": [
+        {
+          "text": "Hat-trick"
+        },
+        {
+          "text": "Mêlée"
+        },
+        {
+          "text": "Ace"
+        },
+        {
+          "text": "Volée"
+        },
+        {
+          "text": "Birdie"
+        },
+        {
+          "text": "Revers"
+        }
+      ],
+      "correct": [
+        2,
+        3,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "sp63",
+      "text": "Lequel de ces ballons est utilisé au rugby ?",
+      "choices": [
+        {
+          "image": "/quiz/sport/sp63c1.svg"
+        },
+        {
+          "image": "/quiz/sport/sp63c2.svg"
+        },
+        {
+          "image": "/quiz/sport/sp63c3.svg"
+        },
+        {
+          "image": "/quiz/sport/sp63c4.svg"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sp64",
+      "text": "Le hockey sur glace se joue avec une balle.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "sp65",
+      "text": "Au tennis, après 15 puis 30, quel est le score suivant ?",
+      "choices": [
+        {
+          "text": "40"
+        },
+        {
+          "text": "35"
+        },
+        {
+          "text": "45"
+        },
+        {
+          "text": "60"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "sp66",
+      "text": "Dans quel sport joue-t-on avec un palet ?",
+      "choices": [
+        {
+          "text": "Le hockey sur glace"
+        },
+        {
+          "text": "Le baseball"
+        },
+        {
+          "text": "Le water-polo"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "sp67",
+      "text": "Quelle est la longueur d'un tour de piste d'athlétisme standard ?",
+      "image": "/quiz/sport/sp67.svg",
+      "choices": [
+        {
+          "text": "500 mètres"
+        },
+        {
+          "text": "200 mètres"
+        },
+        {
+          "text": "800 mètres"
+        },
+        {
+          "text": "400 mètres"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sp68",
+      "text": "Lesquelles de ces disciplines sont des sports de raquette ?",
+      "choices": [
+        {
+          "text": "Squash"
+        },
+        {
+          "text": "Hockey sur glace"
+        },
+        {
+          "text": "Tennis"
+        },
+        {
+          "text": "Baseball"
+        },
+        {
+          "text": "Golf"
+        },
+        {
+          "text": "Badminton"
+        }
+      ],
+      "correct": [
+        0,
+        2,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "sp69",
+      "text": "Laquelle de ces villes n'a jamais accueilli les Jeux olympiques d'été ?",
+      "choices": [
+        {
+          "text": "Mexico"
+        },
+        {
+          "text": "Tokyo"
+        },
+        {
+          "text": "Sydney"
+        },
+        {
+          "text": "Barcelone"
+        },
+        {
+          "text": "Madrid"
+        },
+        {
+          "text": "Rome"
+        }
+      ],
+      "correct": [
+        4
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sp70",
+      "text": "Quel Français est à l'origine du rétablissement des Jeux olympiques modernes ?",
+      "choices": [
+        {
+          "text": "Georges Carpentier"
+        },
+        {
+          "text": "Jules Rimet"
+        },
+        {
+          "text": "Pierre de Coubertin"
+        },
+        {
+          "text": "Henri Desgrange"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "sp71",
+      "text": "Comment s'appelle la ligne en pointillés orange, à chaque extrémité d'un court de tennis ?",
+      "image": "/quiz/sport/sp71.svg",
+      "choices": [
+        {
+          "text": "La ligne médiane"
+        },
+        {
+          "text": "La ligne de fond"
+        },
+        {
+          "text": "La ligne de service"
+        },
+        {
+          "text": "Le couloir"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sp72",
+      "text": "De quelle couleur est le maillot du leader du Tour de France ?",
+      "choices": [
+        {
+          "text": "Jaune"
+        },
+        {
+          "text": "Vert"
+        },
+        {
+          "text": "Rouge"
+        },
+        {
+          "text": "Bleu"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "sp73",
+      "text": "Lesquels de ces sports se jouent avec un ballon ?",
+      "choices": [
+        {
+          "text": "Escrime"
+        },
+        {
+          "text": "Handball"
+        },
+        {
+          "text": "Judo"
+        },
+        {
+          "text": "Volley-ball"
+        },
+        {
+          "text": "Water-polo"
+        },
+        {
+          "text": "Natation"
+        }
+      ],
+      "correct": [
+        1,
+        3,
+        4
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "sp74",
+      "text": "Combien dure un round en boxe professionnelle ?",
+      "choices": [
+        {
+          "text": "2 minutes"
+        },
+        {
+          "text": "1 minute"
+        },
+        {
+          "text": "5 minutes"
+        },
+        {
+          "text": "3 minutes"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "sp75",
+      "text": "Selon les règles actuelles, une manche de tennis de table se joue en combien de points (2 d'écart) ?",
+      "image": "/quiz/sport/sp75.svg",
+      "choices": [
+        {
+          "text": "21 points"
+        },
+        {
+          "text": "15 points"
+        },
+        {
+          "text": "11 points"
+        },
+        {
+          "text": "30 points"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "sp76",
+      "text": "Quel sport se pratique avec un volant ?",
+      "choices": [
+        {
+          "text": "Le badminton"
+        },
+        {
+          "text": "Le squash"
+        },
+        {
+          "text": "Le tennis de table"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    }
+  ]
+}

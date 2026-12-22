@@ -1,0 +1,1729 @@
+{
+  "id": "corps-humain",
+  "name": "Corps humain",
+  "emoji": "🫀",
+  "hue": 0,
+  "category": "Sciences et nature",
+  "questions": [
+    {
+      "id": "ch01",
+      "text": "Combien de dents compte un adulte, dents de sagesse comprises ?",
+      "choices": [
+        {
+          "text": "36"
+        },
+        {
+          "text": "32"
+        },
+        {
+          "text": "30"
+        },
+        {
+          "text": "28"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ch02",
+      "text": "Lesquels de ces organes font partie de l'appareil urinaire ?",
+      "choices": [
+        {
+          "text": "Les uretères"
+        },
+        {
+          "text": "La vessie"
+        },
+        {
+          "text": "Le foie"
+        },
+        {
+          "text": "La rate"
+        },
+        {
+          "text": "Les reins"
+        },
+        {
+          "text": "L'estomac"
+        }
+      ],
+      "correct": [
+        0,
+        1,
+        4
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "ch03",
+      "text": "Cette double hélice est le schéma de quelle molécule ?",
+      "image": "/quiz/corps-humain/ch03.svg",
+      "choices": [
+        {
+          "text": "L'insuline"
+        },
+        {
+          "text": "L'hémoglobine"
+        },
+        {
+          "text": "La mélanine"
+        },
+        {
+          "text": "L'ADN"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ch04",
+      "text": "Comment s'appelle le pigment qui colore la peau et les cheveux ?",
+      "choices": [
+        {
+          "text": "La mélanine"
+        },
+        {
+          "text": "L'hémoglobine"
+        },
+        {
+          "text": "La kératine"
+        },
+        {
+          "text": "La chlorophylle"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ch05",
+      "text": "Quel organe est coloré en rouge sur ce schéma du torse ?",
+      "image": "/quiz/corps-humain/ch05.svg",
+      "choices": [
+        {
+          "text": "Les reins"
+        },
+        {
+          "text": "L'estomac"
+        },
+        {
+          "text": "Le foie"
+        },
+        {
+          "text": "Le cœur"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ch06",
+      "text": "Où se trouvent principalement les papilles gustatives ?",
+      "choices": [
+        {
+          "text": "Dans l'oreille"
+        },
+        {
+          "text": "Dans le nez"
+        },
+        {
+          "text": "Sur la langue"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "ch07",
+      "text": "L'être humain n'utilise que 10 % de son cerveau.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "ch08",
+      "text": "Lesquels de ces liquides participent à la digestion ?",
+      "choices": [
+        {
+          "text": "Le suc gastrique"
+        },
+        {
+          "text": "La sueur"
+        },
+        {
+          "text": "La bile"
+        },
+        {
+          "text": "La salive"
+        },
+        {
+          "text": "Les larmes"
+        },
+        {
+          "text": "Le cérumen"
+        }
+      ],
+      "correct": [
+        0,
+        2,
+        3
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "ch09",
+      "text": "Quelle glande du cou a la forme d'un papillon ?",
+      "choices": [
+        {
+          "text": "Le thymus"
+        },
+        {
+          "text": "La rate"
+        },
+        {
+          "text": "La thyroïde"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "ch10",
+      "text": "Lesquels de ces organes font partie de l'appareil digestif ?",
+      "choices": [
+        {
+          "image": "/quiz/corps-humain/ch10-1.svg"
+        },
+        {
+          "image": "/quiz/corps-humain/ch10-2.svg"
+        },
+        {
+          "image": "/quiz/corps-humain/ch10-3.svg"
+        },
+        {
+          "image": "/quiz/corps-humain/ch10-4.svg"
+        },
+        {
+          "image": "/quiz/corps-humain/ch10-5.svg"
+        },
+        {
+          "image": "/quiz/corps-humain/ch10-6.svg"
+        }
+      ],
+      "correct": [
+        0,
+        1,
+        4
+      ],
+      "multiple": true,
+      "seconds": 30
+    },
+    {
+      "id": "ch11",
+      "text": "Quel est le constituant principal du corps humain, en masse ?",
+      "choices": [
+        {
+          "text": "L'eau"
+        },
+        {
+          "text": "Les protéines"
+        },
+        {
+          "text": "Les graisses"
+        },
+        {
+          "text": "Les minéraux"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ch12",
+      "text": "Quels organes sont colorés en rouge sur ce schéma du torse ?",
+      "image": "/quiz/corps-humain/ch12.svg",
+      "choices": [
+        {
+          "text": "Les intestins"
+        },
+        {
+          "text": "L'estomac"
+        },
+        {
+          "text": "Les poumons"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 17
+    },
+    {
+      "id": "ch13",
+      "text": "Les ongles sont faits de kératine, comme les cheveux.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "ch14",
+      "text": "Lesquels de ces organes existent en double chez la plupart des gens ?",
+      "choices": [
+        {
+          "text": "Les poumons"
+        },
+        {
+          "text": "L'estomac"
+        },
+        {
+          "text": "Les reins"
+        },
+        {
+          "text": "Le foie"
+        },
+        {
+          "text": "Le pancréas"
+        },
+        {
+          "text": "Le cœur"
+        }
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "ch15",
+      "text": "Les globules rouges transportent l'oxygène dans le sang.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "ch16",
+      "text": "Quelle partie du squelette est colorée en rouge ?",
+      "image": "/quiz/corps-humain/ch16.svg",
+      "choices": [
+        {
+          "text": "Le crâne"
+        },
+        {
+          "text": "Le fémur"
+        },
+        {
+          "text": "Le bassin"
+        },
+        {
+          "text": "Les côtes"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ch17",
+      "text": "Comment appelle-t-on les vaisseaux qui ramènent le sang vers le cœur ?",
+      "choices": [
+        {
+          "text": "Les veines"
+        },
+        {
+          "text": "Les capillaires"
+        },
+        {
+          "text": "Les artères"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "ch18",
+      "text": "Lesquelles de ces parties font partie de l'œil ?",
+      "choices": [
+        {
+          "text": "La cochlée"
+        },
+        {
+          "text": "La rétine"
+        },
+        {
+          "text": "La cornée"
+        },
+        {
+          "text": "L'enclume"
+        },
+        {
+          "text": "Le cristallin"
+        },
+        {
+          "text": "Le tympan"
+        }
+      ],
+      "correct": [
+        1,
+        2,
+        4
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "ch19",
+      "text": "Comment s'appelle l'os rond à l'avant du genou ?",
+      "choices": [
+        {
+          "text": "Le péroné"
+        },
+        {
+          "text": "La rotule"
+        },
+        {
+          "text": "Le fémur"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "ch20",
+      "text": "Lequel de ces schémas représente le cœur ?",
+      "choices": [
+        {
+          "image": "/quiz/corps-humain/ch20-1.svg"
+        },
+        {
+          "image": "/quiz/corps-humain/ch20-2.svg"
+        },
+        {
+          "image": "/quiz/corps-humain/ch20-3.svg"
+        },
+        {
+          "image": "/quiz/corps-humain/ch20-4.svg"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ch21",
+      "text": "Combien d'os compte en général le squelette d'un adulte ?",
+      "choices": [
+        {
+          "text": "206"
+        },
+        {
+          "text": "406"
+        },
+        {
+          "text": "106"
+        },
+        {
+          "text": "306"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ch22",
+      "text": "Le système ABO distingue quatre groupes sanguins : A, B, AB et O.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "ch23",
+      "text": "Quelle partie de l'œil est entourée en rouge ?",
+      "image": "/quiz/corps-humain/ch23.svg",
+      "choices": [
+        {
+          "text": "L'iris"
+        },
+        {
+          "text": "La rétine"
+        },
+        {
+          "text": "La pupille"
+        },
+        {
+          "text": "La cornée"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ch24",
+      "text": "Quel nutriment est la principale source d'énergie rapide du corps ?",
+      "choices": [
+        {
+          "text": "Les glucides"
+        },
+        {
+          "text": "Les vitamines"
+        },
+        {
+          "text": "Les sels minéraux"
+        },
+        {
+          "text": "Les fibres"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ch25",
+      "text": "Lesquels de ces nutriments apportent de l'énergie (des calories) ?",
+      "choices": [
+        {
+          "text": "Les protéines"
+        },
+        {
+          "text": "Les vitamines"
+        },
+        {
+          "text": "Les glucides"
+        },
+        {
+          "text": "L'eau"
+        },
+        {
+          "text": "Les lipides"
+        },
+        {
+          "text": "Les sels minéraux"
+        }
+      ],
+      "correct": [
+        0,
+        2,
+        4
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "ch26",
+      "text": "Combien de chromosomes compte une cellule humaine (hors cellules reproductrices) ?",
+      "choices": [
+        {
+          "text": "64"
+        },
+        {
+          "text": "48"
+        },
+        {
+          "text": "46"
+        },
+        {
+          "text": "23"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ch27",
+      "text": "Quelle partie du squelette est colorée en rouge ?",
+      "image": "/quiz/corps-humain/ch27.svg",
+      "choices": [
+        {
+          "text": "Le bassin"
+        },
+        {
+          "text": "Le sternum"
+        },
+        {
+          "text": "Le crâne"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 17
+    },
+    {
+      "id": "ch28",
+      "text": "Quelle quantité de sang un adulte possède-t-il environ ?",
+      "choices": [
+        {
+          "text": "1 litre"
+        },
+        {
+          "text": "12 litres"
+        },
+        {
+          "text": "5 litres"
+        },
+        {
+          "text": "8 litres"
+        },
+        {
+          "text": "2 litres"
+        },
+        {
+          "text": "20 litres"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ch29",
+      "text": "Lesquels de ces éléments sont des muscles ?",
+      "choices": [
+        {
+          "text": "Le fémur"
+        },
+        {
+          "text": "L'humérus"
+        },
+        {
+          "text": "Le tibia"
+        },
+        {
+          "text": "Le deltoïde"
+        },
+        {
+          "text": "Le biceps"
+        },
+        {
+          "text": "Le quadriceps"
+        }
+      ],
+      "correct": [
+        3,
+        4,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "ch30",
+      "text": "Combien de vertèbres cervicales (dans le cou) l'être humain compte-t-il ?",
+      "choices": [
+        {
+          "text": "12"
+        },
+        {
+          "text": "9"
+        },
+        {
+          "text": "5"
+        },
+        {
+          "text": "7"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ch31",
+      "text": "Quelle partie colorée de l'œil est entourée en rouge ?",
+      "image": "/quiz/corps-humain/ch31.svg",
+      "choices": [
+        {
+          "text": "La cornée"
+        },
+        {
+          "text": "La pupille"
+        },
+        {
+          "text": "L'iris"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 17
+    },
+    {
+      "id": "ch32",
+      "text": "Le sang qui circule dans nos veines est bleu.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "ch33",
+      "text": "Comment appelle-t-on ce type de dent coloré en rouge ?",
+      "image": "/quiz/corps-humain/ch33.svg",
+      "choices": [
+        {
+          "text": "Les molaires"
+        },
+        {
+          "text": "Les incisives"
+        },
+        {
+          "text": "Les canines"
+        },
+        {
+          "text": "Les prémolaires"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ch34",
+      "text": "Quel gaz absorbons-nous en respirant pour que nos cellules produisent de l'énergie ?",
+      "choices": [
+        {
+          "text": "Le gaz carbonique"
+        },
+        {
+          "text": "L'hélium"
+        },
+        {
+          "text": "L'oxygène"
+        },
+        {
+          "text": "L'azote"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ch35",
+      "text": "Lesquels de ces os font partie de la cage thoracique ?",
+      "choices": [
+        {
+          "text": "Le tibia"
+        },
+        {
+          "text": "Le sternum"
+        },
+        {
+          "text": "Les côtes"
+        },
+        {
+          "text": "Le fémur"
+        }
+      ],
+      "correct": [
+        1,
+        2
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "ch36",
+      "text": "Comment s'appelle le tube qui relie la bouche à l'estomac ?",
+      "choices": [
+        {
+          "text": "L'œsophage"
+        },
+        {
+          "text": "L'urètre"
+        },
+        {
+          "text": "L'intestin"
+        },
+        {
+          "text": "La trachée"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ch37",
+      "text": "Quel os est coloré en rouge sur ce squelette ?",
+      "image": "/quiz/corps-humain/ch37.svg",
+      "choices": [
+        {
+          "text": "L'humérus"
+        },
+        {
+          "text": "La clavicule"
+        },
+        {
+          "text": "Le fémur"
+        },
+        {
+          "text": "Le tibia"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ch38",
+      "text": "Dans quelle partie du corps se trouve la cochlée ?",
+      "choices": [
+        {
+          "text": "L'oreille"
+        },
+        {
+          "text": "L'œil"
+        },
+        {
+          "text": "La gorge"
+        },
+        {
+          "text": "Le nez"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ch39",
+      "text": "Quelle est la plus grosse artère du corps ?",
+      "choices": [
+        {
+          "text": "L'aorte"
+        },
+        {
+          "text": "La carotide"
+        },
+        {
+          "text": "La saphène"
+        },
+        {
+          "text": "La jugulaire"
+        },
+        {
+          "text": "La fémorale"
+        },
+        {
+          "text": "La veine cave"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ch40",
+      "text": "Lesquels de ces types de dents existent chez l'humain ?",
+      "choices": [
+        {
+          "text": "Les prémolaires"
+        },
+        {
+          "text": "Les incisives"
+        },
+        {
+          "text": "Les canines"
+        },
+        {
+          "text": "Les molaires"
+        },
+        {
+          "text": "Les défenses"
+        },
+        {
+          "text": "Les crochets"
+        }
+      ],
+      "correct": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "ch41",
+      "text": "Quelle vitamine notre peau fabrique-t-elle grâce au soleil ?",
+      "choices": [
+        {
+          "text": "La vitamine B12"
+        },
+        {
+          "text": "La vitamine D"
+        },
+        {
+          "text": "La vitamine A"
+        },
+        {
+          "text": "La vitamine C"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ch42",
+      "text": "Quel os de la jambe est coloré en rouge, sous le genou ?",
+      "image": "/quiz/corps-humain/ch42.svg",
+      "choices": [
+        {
+          "text": "Le fémur"
+        },
+        {
+          "text": "Le tibia"
+        },
+        {
+          "text": "L'humérus"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 17
+    },
+    {
+      "id": "ch43",
+      "text": "Quelle partie transparente de l'œil forme sa « vitre » à l'avant ?",
+      "choices": [
+        {
+          "text": "La cornée"
+        },
+        {
+          "text": "Le cristallin"
+        },
+        {
+          "text": "La rétine"
+        },
+        {
+          "text": "Le nerf optique"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ch44",
+      "text": "Quelle partie du squelette est colorée en rouge ?",
+      "image": "/quiz/corps-humain/ch44.svg",
+      "choices": [
+        {
+          "text": "Les clavicules"
+        },
+        {
+          "text": "La colonne vertébrale"
+        },
+        {
+          "text": "Les côtes"
+        },
+        {
+          "text": "Le bassin"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ch45",
+      "text": "Quelle partie du cerveau gère surtout l'équilibre et la coordination ?",
+      "choices": [
+        {
+          "text": "Le cervelet"
+        },
+        {
+          "text": "Le corps calleux"
+        },
+        {
+          "text": "L'hypophyse"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "ch46",
+      "text": "Lesquels de ces osselets se trouvent dans l'oreille ?",
+      "choices": [
+        {
+          "text": "La rotule"
+        },
+        {
+          "text": "Le coccyx"
+        },
+        {
+          "text": "L'étrier"
+        },
+        {
+          "text": "Le sternum"
+        },
+        {
+          "text": "Le marteau"
+        },
+        {
+          "text": "L'enclume"
+        }
+      ],
+      "correct": [
+        2,
+        4,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "ch47",
+      "text": "Quel est le rôle principal des globules blancs ?",
+      "choices": [
+        {
+          "text": "Digérer les aliments"
+        },
+        {
+          "text": "Transporter l'oxygène"
+        },
+        {
+          "text": "Fabriquer les os"
+        },
+        {
+          "text": "Défendre contre les infections"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ch48",
+      "text": "Quel organe est coloré en rouge sur ce schéma du torse ?",
+      "image": "/quiz/corps-humain/ch48.svg",
+      "choices": [
+        {
+          "text": "Les poumons"
+        },
+        {
+          "text": "Le foie"
+        },
+        {
+          "text": "Le cœur"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 17
+    },
+    {
+      "id": "ch49",
+      "text": "Combien de cavités (chambres) compte le cœur humain ?",
+      "choices": [
+        {
+          "text": "6"
+        },
+        {
+          "text": "2"
+        },
+        {
+          "text": "3"
+        },
+        {
+          "text": "4"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ch50",
+      "text": "Lesquels font partie du système nerveux ?",
+      "choices": [
+        {
+          "text": "Les tendons"
+        },
+        {
+          "text": "Le cerveau"
+        },
+        {
+          "text": "La moelle épinière"
+        },
+        {
+          "text": "Les artères"
+        }
+      ],
+      "correct": [
+        1,
+        2
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "ch51",
+      "text": "Combien de paires de côtes le thorax humain compte-t-il en général ?",
+      "choices": [
+        {
+          "text": "10"
+        },
+        {
+          "text": "14"
+        },
+        {
+          "text": "12"
+        },
+        {
+          "text": "8"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ch52",
+      "text": "Lequel de ces schémas représente les poumons ?",
+      "choices": [
+        {
+          "image": "/quiz/corps-humain/ch52-1.svg"
+        },
+        {
+          "image": "/quiz/corps-humain/ch52-2.svg"
+        },
+        {
+          "image": "/quiz/corps-humain/ch52-3.svg"
+        },
+        {
+          "image": "/quiz/corps-humain/ch52-4.svg"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ch53",
+      "text": "Quel organe fabrique l'insuline ?",
+      "choices": [
+        {
+          "text": "L'estomac"
+        },
+        {
+          "text": "Les reins"
+        },
+        {
+          "text": "Le pancréas"
+        },
+        {
+          "text": "La rate"
+        },
+        {
+          "text": "Le foie"
+        },
+        {
+          "text": "La vésicule biliaire"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ch54",
+      "text": "Quels organes filtrent le sang et fabriquent l'urine ?",
+      "choices": [
+        {
+          "text": "Le pancréas"
+        },
+        {
+          "text": "Les reins"
+        },
+        {
+          "text": "La rate"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "ch55",
+      "text": "Quels os sont colorés en rouge sur ce squelette (près des épaules) ?",
+      "image": "/quiz/corps-humain/ch55.svg",
+      "choices": [
+        {
+          "text": "Les côtes"
+        },
+        {
+          "text": "Les omoplates"
+        },
+        {
+          "text": "Les clavicules"
+        },
+        {
+          "text": "Les humérus"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ch56",
+      "text": "Quels tissus relient les muscles aux os ?",
+      "choices": [
+        {
+          "text": "Les ligaments"
+        },
+        {
+          "text": "Les cartilages"
+        },
+        {
+          "text": "Les tendons"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "ch57",
+      "text": "Lesquels de ces éléments sont des minéraux utiles au corps ?",
+      "choices": [
+        {
+          "text": "Le calcium"
+        },
+        {
+          "text": "Le fer"
+        },
+        {
+          "text": "La vitamine C"
+        },
+        {
+          "text": "Le magnésium"
+        },
+        {
+          "text": "Le glucose"
+        },
+        {
+          "text": "Le gluten"
+        }
+      ],
+      "correct": [
+        0,
+        1,
+        3
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "ch58",
+      "text": "Quel métal contenu dans l'hémoglobine donne au sang sa couleur rouge ?",
+      "choices": [
+        {
+          "text": "Le cuivre"
+        },
+        {
+          "text": "L'or"
+        },
+        {
+          "text": "Le fer"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "ch59",
+      "text": "Quel organe est coloré en rouge sur ce schéma du torse ?",
+      "image": "/quiz/corps-humain/ch59.svg",
+      "choices": [
+        {
+          "text": "Le pancréas"
+        },
+        {
+          "text": "La vessie"
+        },
+        {
+          "text": "Le foie"
+        },
+        {
+          "text": "L'estomac"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ch60",
+      "text": "Quelles cellules transmettent les messages dans le système nerveux ?",
+      "choices": [
+        {
+          "text": "Les globules rouges"
+        },
+        {
+          "text": "Les cellules osseuses"
+        },
+        {
+          "text": "Les neurones"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "ch61",
+      "text": "Lesquels de ces os se trouvent dans la jambe, sous le genou ?",
+      "choices": [
+        {
+          "text": "Le radius"
+        },
+        {
+          "text": "L'humérus"
+        },
+        {
+          "text": "Le tibia"
+        },
+        {
+          "text": "Le péroné"
+        }
+      ],
+      "correct": [
+        2,
+        3
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "ch62",
+      "text": "Quel est le plus petit os du corps humain ?",
+      "choices": [
+        {
+          "text": "Le coccyx"
+        },
+        {
+          "text": "L'étrier"
+        },
+        {
+          "text": "La rotule"
+        },
+        {
+          "text": "Le marteau"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ch63",
+      "text": "Quel os est coloré en rouge sur ce squelette ?",
+      "image": "/quiz/corps-humain/ch63.svg",
+      "choices": [
+        {
+          "text": "Le radius"
+        },
+        {
+          "text": "L'humérus"
+        },
+        {
+          "text": "Le tibia"
+        },
+        {
+          "text": "Le fémur"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ch64",
+      "text": "Quel organe absorbe l'essentiel des nutriments des aliments ?",
+      "choices": [
+        {
+          "text": "L'intestin grêle"
+        },
+        {
+          "text": "Le gros intestin"
+        },
+        {
+          "text": "L'estomac"
+        },
+        {
+          "text": "L'œsophage"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ch65",
+      "text": "Quel muscle sépare le thorax de l'abdomen et aide à respirer ?",
+      "choices": [
+        {
+          "text": "Le diaphragme"
+        },
+        {
+          "text": "Le biceps"
+        },
+        {
+          "text": "Le deltoïde"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "ch66",
+      "text": "Lequel de ces schémas représente le cerveau ?",
+      "choices": [
+        {
+          "image": "/quiz/corps-humain/ch66-1.svg"
+        },
+        {
+          "image": "/quiz/corps-humain/ch66-2.svg"
+        },
+        {
+          "image": "/quiz/corps-humain/ch66-3.svg"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 17
+    },
+    {
+      "id": "ch67",
+      "text": "Quelle est la température normale du corps humain, environ ?",
+      "choices": [
+        {
+          "text": "37 °C"
+        },
+        {
+          "text": "30 °C"
+        },
+        {
+          "text": "42 °C"
+        },
+        {
+          "text": "25 °C"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ch68",
+      "text": "Lesquels de ces aliments sont riches en protéines ?",
+      "choices": [
+        {
+          "text": "Les lentilles"
+        },
+        {
+          "text": "La confiture"
+        },
+        {
+          "text": "Les œufs"
+        },
+        {
+          "text": "Le poisson"
+        },
+        {
+          "text": "Le sucre"
+        },
+        {
+          "text": "L'huile"
+        }
+      ],
+      "correct": [
+        0,
+        2,
+        3
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "ch69",
+      "text": "Quel nutriment sert surtout à construire et réparer les muscles ?",
+      "choices": [
+        {
+          "text": "Les protéines"
+        },
+        {
+          "text": "Les vitamines"
+        },
+        {
+          "text": "Les glucides"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "ch70",
+      "text": "Lesquels de ces organes se trouvent dans le thorax ?",
+      "choices": [
+        {
+          "image": "/quiz/corps-humain/ch70-1.svg"
+        },
+        {
+          "image": "/quiz/corps-humain/ch70-2.svg"
+        },
+        {
+          "image": "/quiz/corps-humain/ch70-3.svg"
+        },
+        {
+          "image": "/quiz/corps-humain/ch70-4.svg"
+        }
+      ],
+      "correct": [
+        2,
+        3
+      ],
+      "multiple": true,
+      "seconds": 30
+    },
+    {
+      "id": "ch71",
+      "text": "Lequel de ces os se trouve dans l'avant-bras ?",
+      "choices": [
+        {
+          "text": "La clavicule"
+        },
+        {
+          "text": "Le radius"
+        },
+        {
+          "text": "Le sternum"
+        },
+        {
+          "text": "Le tibia"
+        },
+        {
+          "text": "L'humérus"
+        },
+        {
+          "text": "Le fémur"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ch72",
+      "text": "Lesquels de ces éléments sont des composants du sang ?",
+      "choices": [
+        {
+          "text": "Le plasma"
+        },
+        {
+          "text": "La bile"
+        },
+        {
+          "text": "La salive"
+        },
+        {
+          "text": "Les globules blancs"
+        },
+        {
+          "text": "Les plaquettes"
+        },
+        {
+          "text": "Les globules rouges"
+        }
+      ],
+      "correct": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "ch73",
+      "text": "Quel est le plus grand organe du corps humain ?",
+      "choices": [
+        {
+          "text": "Les poumons"
+        },
+        {
+          "text": "L'intestin grêle"
+        },
+        {
+          "text": "La peau"
+        },
+        {
+          "text": "Le foie"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ch74",
+      "text": "Quels organes sont colorés en rouge sur ce schéma du torse ?",
+      "image": "/quiz/corps-humain/ch74.svg",
+      "choices": [
+        {
+          "text": "Les poumons"
+        },
+        {
+          "text": "Les reins"
+        },
+        {
+          "text": "Les intestins"
+        },
+        {
+          "text": "Le foie"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ch75",
+      "text": "Le cœur humain adulte a à peu près la taille d'un poing fermé.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 10
+    }
+  ]
+}

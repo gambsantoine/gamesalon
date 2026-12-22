@@ -1,0 +1,1820 @@
+{
+  "id": "annees-80-90-2000",
+  "name": "Années 80, 90 et 2000",
+  "emoji": "📼",
+  "hue": 310,
+  "category": "Populaires",
+  "questions": [
+    {
+      "id": "ad01",
+      "text": "Quel duo français a sorti l'album « Homework » en 1997 ?",
+      "choices": [
+        {
+          "text": "Daft Punk"
+        },
+        {
+          "text": "Air"
+        },
+        {
+          "text": "Cassius"
+        },
+        {
+          "text": "Justice"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ad02",
+      "text": "Lesquels sont des supports pour regarder des films à la maison ?",
+      "choices": [
+        {
+          "text": "Cassette audio"
+        },
+        {
+          "text": "LaserDisc"
+        },
+        {
+          "text": "CD audio"
+        },
+        {
+          "text": "Disquette"
+        },
+        {
+          "text": "DVD"
+        },
+        {
+          "text": "Cassette VHS"
+        }
+      ],
+      "correct": [
+        1,
+        4,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "ad03",
+      "text": "Dans quelle décennie le CD audio est-il arrivé dans les magasins ?",
+      "image": "/quiz/annees-80-90-2000/ad03.svg",
+      "choices": [
+        {
+          "text": "Années 2000"
+        },
+        {
+          "text": "Années 80"
+        },
+        {
+          "text": "Années 90"
+        },
+        {
+          "text": "Années 70"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ad04",
+      "text": "Quelle coupe de cheveux, courte devant et longue derrière, était à la mode dans les années 80 ?",
+      "choices": [
+        {
+          "text": "La coupe au bol"
+        },
+        {
+          "text": "La queue-de-cheval"
+        },
+        {
+          "text": "Le mulet"
+        },
+        {
+          "text": "La boule à zéro"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ad05",
+      "text": "Quel film de la saga Star Wars contient la révélation « Je suis ton père » ?",
+      "choices": [
+        {
+          "text": "La Menace fantôme"
+        },
+        {
+          "text": "Le Retour du Jedi"
+        },
+        {
+          "text": "Un nouvel espoir"
+        },
+        {
+          "text": "L'Empire contre-attaque"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ad06",
+      "text": "Que faisait-on souvent avec un crayon sur une cassette audio ?",
+      "image": "/quiz/annees-80-90-2000/ad06.svg",
+      "choices": [
+        {
+          "text": "Rembobiner la bande"
+        },
+        {
+          "text": "Effacer la musique"
+        },
+        {
+          "text": "La nettoyer"
+        },
+        {
+          "text": "La coller"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ad07",
+      "text": "Qui a chanté « Voyage, voyage » en 1986 ?",
+      "choices": [
+        {
+          "text": "Vanessa Paradis"
+        },
+        {
+          "text": "Desireless"
+        },
+        {
+          "text": "Mylène Farmer"
+        },
+        {
+          "text": "Sabine Paturel"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ad08",
+      "text": "Lesquelles de ces consoles sont sorties dans les années 90 ?",
+      "choices": [
+        {
+          "text": "Wii"
+        },
+        {
+          "text": "PlayStation"
+        },
+        {
+          "text": "Nintendo 64"
+        },
+        {
+          "text": "Sega Saturn"
+        },
+        {
+          "text": "Xbox 360"
+        },
+        {
+          "text": "Atari 2600"
+        }
+      ],
+      "correct": [
+        1,
+        2,
+        3
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "ad09",
+      "text": "Quel est le Pokémon jaune, compagnon de Sacha ?",
+      "choices": [
+        {
+          "text": "Pikachu"
+        },
+        {
+          "text": "Carapuce"
+        },
+        {
+          "text": "Salamèche"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "ad10",
+      "text": "Quel jeu d'arcade de 1980 met en scène ce personnage jaune glouton ?",
+      "image": "/quiz/annees-80-90-2000/ad10.svg",
+      "choices": [
+        {
+          "text": "Asteroids"
+        },
+        {
+          "text": "Space Invaders"
+        },
+        {
+          "text": "Pac-Man"
+        },
+        {
+          "text": "Donkey Kong"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ad11",
+      "text": "Quelle actrice joue dans « Pretty Woman » (1990) ?",
+      "choices": [
+        {
+          "text": "Julia Roberts"
+        },
+        {
+          "text": "Sigourney Weaver"
+        },
+        {
+          "text": "Sandra Bullock"
+        },
+        {
+          "text": "Demi Moore"
+        },
+        {
+          "text": "Meg Ryan"
+        },
+        {
+          "text": "Whoopi Goldberg"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ad12",
+      "text": "Dolly, la brebis clonée, est née dans les années 2000.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "ad13",
+      "text": "Cet objet est encore le symbole du bouton « Enregistrer ». Quel est-il ?",
+      "image": "/quiz/annees-80-90-2000/ad13.svg",
+      "choices": [
+        {
+          "text": "Un CD"
+        },
+        {
+          "text": "Une carte mémoire"
+        },
+        {
+          "text": "Une cassette"
+        },
+        {
+          "text": "Une disquette"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ad14",
+      "text": "Comment appelait-on la crainte informatique liée au passage à l'an 2000 ?",
+      "choices": [
+        {
+          "text": "Le virus de l'an 2000"
+        },
+        {
+          "text": "Le bug de l'an 2000"
+        },
+        {
+          "text": "Le krach de l'an 2000"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "ad15",
+      "text": "Lesquels ont percé en France dans les années 80 ?",
+      "choices": [
+        {
+          "text": "Indochine"
+        },
+        {
+          "text": "Stromae"
+        },
+        {
+          "text": "Mylène Farmer"
+        },
+        {
+          "text": "Daft Punk"
+        },
+        {
+          "text": "Jean-Jacques Goldman"
+        },
+        {
+          "text": "Zaz"
+        }
+      ],
+      "correct": [
+        0,
+        2,
+        4
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "ad16",
+      "text": "Quelle console de 2006 se jouait avec une télécommande détectant les mouvements ?",
+      "choices": [
+        {
+          "text": "La Wii"
+        },
+        {
+          "text": "La PlayStation 2"
+        },
+        {
+          "text": "La GameCube"
+        },
+        {
+          "text": "La Xbox"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ad17",
+      "text": "En quelle année Disneyland Paris (alors Euro Disney) a-t-il ouvert ?",
+      "choices": [
+        {
+          "text": "2001"
+        },
+        {
+          "text": "1992"
+        },
+        {
+          "text": "1996"
+        },
+        {
+          "text": "1987"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ad18",
+      "text": "Que fallait-il faire pour que ce petit jouet électronique « survive » ?",
+      "image": "/quiz/annees-80-90-2000/ad18.svg",
+      "choices": [
+        {
+          "text": "Le secouer chaque heure"
+        },
+        {
+          "text": "Le plonger dans l'eau"
+        },
+        {
+          "text": "Le nourrir et le soigner"
+        },
+        {
+          "text": "Le recharger au soleil"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ad19",
+      "text": "Lesquels de ces événements ont eu lieu en France dans les années 90 ?",
+      "choices": [
+        {
+          "text": "Coupe du monde de foot (1998)"
+        },
+        {
+          "text": "Ouverture de Disneyland (1992)"
+        },
+        {
+          "text": "Loft Story (2001)"
+        },
+        {
+          "text": "JO d'Albertville (1992)"
+        },
+        {
+          "text": "Passage à l'euro (2002)"
+        },
+        {
+          "text": "Lancement de Facebook (2004)"
+        }
+      ],
+      "correct": [
+        0,
+        1,
+        3
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "ad20",
+      "text": "Quel concert caritatif de 1985 a eu lieu à Londres et à Philadelphie ?",
+      "choices": [
+        {
+          "text": "We Are the World"
+        },
+        {
+          "text": "Live Aid"
+        },
+        {
+          "text": "Band Aid"
+        },
+        {
+          "text": "Sidaction"
+        },
+        {
+          "text": "Les Enfoirés"
+        },
+        {
+          "text": "Woodstock"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ad21",
+      "text": "Quel groupe a sorti l'album « Nevermind » en 1991 ?",
+      "choices": [
+        {
+          "text": "Metallica"
+        },
+        {
+          "text": "Pearl Jam"
+        },
+        {
+          "text": "Nirvana"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "ad22",
+      "text": "Quel accessoire de gym coloré, à la mode dans les années 80, couvre les jambes ?",
+      "image": "/quiz/annees-80-90-2000/ad22.svg",
+      "choices": [
+        {
+          "text": "Des moufles"
+        },
+        {
+          "text": "Un bandeau"
+        },
+        {
+          "text": "Des bretelles"
+        },
+        {
+          "text": "Des jambières"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ad23",
+      "text": "Quel acteur joue Marty McFly dans Retour vers le futur ?",
+      "choices": [
+        {
+          "text": "Matthew Broderick"
+        },
+        {
+          "text": "Patrick Swayze"
+        },
+        {
+          "text": "Michael J. Fox"
+        },
+        {
+          "text": "Keanu Reeves"
+        },
+        {
+          "text": "Charlie Sheen"
+        },
+        {
+          "text": "Tom Cruise"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ad24",
+      "text": "Qui joue Amélie Poulain dans le film de 2001 ?",
+      "choices": [
+        {
+          "text": "Audrey Tautou"
+        },
+        {
+          "text": "Sophie Marceau"
+        },
+        {
+          "text": "Marion Cotillard"
+        },
+        {
+          "text": "Juliette Binoche"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ad25",
+      "text": "Comment appelle-t-on ce type de téléphone portable ?",
+      "image": "/quiz/annees-80-90-2000/ad25.svg",
+      "choices": [
+        {
+          "text": "À clapet"
+        },
+        {
+          "text": "À manivelle"
+        },
+        {
+          "text": "À cadran"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 17
+    },
+    {
+      "id": "ad26",
+      "text": "Lesquels de ces jeux vidéo sont sortis dans les années 80 ?",
+      "choices": [
+        {
+          "text": "Minecraft"
+        },
+        {
+          "text": "Tetris"
+        },
+        {
+          "text": "Fortnite"
+        },
+        {
+          "text": "Pokémon Rouge"
+        },
+        {
+          "text": "The Legend of Zelda"
+        },
+        {
+          "text": "Pac-Man"
+        }
+      ],
+      "correct": [
+        1,
+        4,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "ad27",
+      "text": "Quel jeu télé se tient dans un fort au large de l'île d'Aix depuis 1990 ?",
+      "choices": [
+        {
+          "text": "Le Maillon faible"
+        },
+        {
+          "text": "Fort Boyard"
+        },
+        {
+          "text": "Intervilles"
+        },
+        {
+          "text": "Koh-Lanta"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ad28",
+      "text": "Comment s'appelle le héros de The Legend of Zelda ?",
+      "choices": [
+        {
+          "text": "Samus"
+        },
+        {
+          "text": "Ganon"
+        },
+        {
+          "text": "Kirby"
+        },
+        {
+          "text": "Link"
+        },
+        {
+          "text": "Mario"
+        },
+        {
+          "text": "Zelda"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ad29",
+      "text": "Quel format de cassette vidéo a dominé le marché grand public ?",
+      "image": "/quiz/annees-80-90-2000/ad29.svg",
+      "choices": [
+        {
+          "text": "DVD"
+        },
+        {
+          "text": "Betamax"
+        },
+        {
+          "text": "VHS"
+        },
+        {
+          "text": "Blu-ray"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ad30",
+      "text": "Quelle chanson de Los del Río (1996) a lancé une danse planétaire ?",
+      "choices": [
+        {
+          "text": "Gangnam Style"
+        },
+        {
+          "text": "Macarena"
+        },
+        {
+          "text": "Lambada"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "ad31",
+      "text": "Lesquels de ces films ont été réalisés par Steven Spielberg ?",
+      "choices": [
+        {
+          "text": "E.T. l'extra-terrestre"
+        },
+        {
+          "text": "Matrix"
+        },
+        {
+          "text": "Indiana Jones (1981)"
+        },
+        {
+          "text": "Retour vers le futur"
+        },
+        {
+          "text": "Titanic"
+        },
+        {
+          "text": "Jurassic Park"
+        }
+      ],
+      "correct": [
+        0,
+        2,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "ad32",
+      "text": "Qui a présenté « Qui veut gagner des millions ? » sur TF1 dès 2000 ?",
+      "choices": [
+        {
+          "text": "Christophe Dechavanne"
+        },
+        {
+          "text": "Arthur"
+        },
+        {
+          "text": "Nagui"
+        },
+        {
+          "text": "Jean-Pierre Foucault"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ad33",
+      "text": "Lequel de ces objets est une disquette ?",
+      "choices": [
+        {
+          "image": "/quiz/annees-80-90-2000/ad33-a.svg"
+        },
+        {
+          "image": "/quiz/annees-80-90-2000/ad33-b.svg"
+        },
+        {
+          "image": "/quiz/annees-80-90-2000/ad33-c.svg"
+        },
+        {
+          "image": "/quiz/annees-80-90-2000/ad33-d.svg"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ad34",
+      "text": "En quelle année YouTube est-il né ?",
+      "choices": [
+        {
+          "text": "2008"
+        },
+        {
+          "text": "2005"
+        },
+        {
+          "text": "2010"
+        },
+        {
+          "text": "2002"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ad35",
+      "text": "Lesquels sont des films d'animation Disney des années 90 ?",
+      "choices": [
+        {
+          "text": "L'Âge de glace"
+        },
+        {
+          "text": "Pocahontas"
+        },
+        {
+          "text": "Shrek"
+        },
+        {
+          "text": "Aladdin"
+        },
+        {
+          "text": "Le Roi lion"
+        },
+        {
+          "text": "Kung Fu Panda"
+        }
+      ],
+      "correct": [
+        1,
+        3,
+        4
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "ad36",
+      "text": "En quelle année les pièces et billets en euros ont-ils circulé en France ?",
+      "choices": [
+        {
+          "text": "1999"
+        },
+        {
+          "text": "2000"
+        },
+        {
+          "text": "2002"
+        },
+        {
+          "text": "2005"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ad37",
+      "text": "Que glissait-on dans une cabine téléphonique publique pour payer l'appel ?",
+      "image": "/quiz/annees-80-90-2000/ad37.svg",
+      "choices": [
+        {
+          "text": "Une disquette"
+        },
+        {
+          "text": "Une carte postale"
+        },
+        {
+          "text": "Un ticket de métro"
+        },
+        {
+          "text": "Une télécarte"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ad38",
+      "text": "Quel titre de Gala a été un tube mondial en 1996 ?",
+      "choices": [
+        {
+          "text": "Wannabe"
+        },
+        {
+          "text": "Dancing Queen"
+        },
+        {
+          "text": "Freed from Desire"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "ad39",
+      "text": "En quelle année Google a-t-il été fondé ?",
+      "choices": [
+        {
+          "text": "1998"
+        },
+        {
+          "text": "2001"
+        },
+        {
+          "text": "2004"
+        },
+        {
+          "text": "1994"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ad40",
+      "text": "Quel baladeur numérique, lancé en 2001, a popularisé les fichiers MP3 ?",
+      "image": "/quiz/annees-80-90-2000/ad40.svg",
+      "choices": [
+        {
+          "text": "Le Walkman"
+        },
+        {
+          "text": "L'iPod"
+        },
+        {
+          "text": "Le MiniDisc"
+        },
+        {
+          "text": "Le Discman"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ad41",
+      "text": "En quelle année est sorti le premier film du Seigneur des anneaux ?",
+      "choices": [
+        {
+          "text": "2005"
+        },
+        {
+          "text": "2003"
+        },
+        {
+          "text": "2001"
+        },
+        {
+          "text": "1999"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ad42",
+      "text": "Lesquelles de ces monnaies ont été remplacées par l'euro en 2002 ?",
+      "choices": [
+        {
+          "text": "La peseta"
+        },
+        {
+          "text": "La livre sterling"
+        },
+        {
+          "text": "Le dollar"
+        },
+        {
+          "text": "Le franc suisse"
+        },
+        {
+          "text": "Le mark allemand"
+        },
+        {
+          "text": "La lire"
+        }
+      ],
+      "correct": [
+        0,
+        4,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "ad43",
+      "text": "La console PlayStation est fabriquée par Nintendo.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "ad44",
+      "text": "Le DVD est apparu avant le CD audio.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "ad45",
+      "text": "Quelle console portable à petit écran vert est sortie en 1989 ?",
+      "image": "/quiz/annees-80-90-2000/ad45.svg",
+      "choices": [
+        {
+          "text": "PSP"
+        },
+        {
+          "text": "Game Gear"
+        },
+        {
+          "text": "Atari Lynx"
+        },
+        {
+          "text": "Game Boy"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ad46",
+      "text": "Quel groupe français a chanté « L'Aventurier » en 1982 ?",
+      "choices": [
+        {
+          "text": "Indochine"
+        },
+        {
+          "text": "Téléphone"
+        },
+        {
+          "text": "Noir Désir"
+        },
+        {
+          "text": "Bérurier Noir"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ad47",
+      "text": "Qui a chanté « Aïcha » en 1996 ?",
+      "choices": [
+        {
+          "text": "Faudel"
+        },
+        {
+          "text": "Khaled"
+        },
+        {
+          "text": "Cheb Mami"
+        },
+        {
+          "text": "Idir"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ad48",
+      "text": "Lesquels de ces sites sont nés dans les années 2000 ?",
+      "choices": [
+        {
+          "text": "Google"
+        },
+        {
+          "text": "Facebook"
+        },
+        {
+          "text": "TikTok"
+        },
+        {
+          "text": "Wikipédia"
+        },
+        {
+          "text": "YouTube"
+        },
+        {
+          "text": "Instagram"
+        }
+      ],
+      "correct": [
+        1,
+        3,
+        4
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "ad49",
+      "text": "Quel terminal français servait à consulter l'annuaire et les services en ligne ?",
+      "image": "/quiz/annees-80-90-2000/ad49.svg",
+      "choices": [
+        {
+          "text": "Le fax"
+        },
+        {
+          "text": "Le répondeur"
+        },
+        {
+          "text": "Le Minitel"
+        },
+        {
+          "text": "Le bipeur"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ad50",
+      "text": "Quel pays a organisé la Coupe du monde de football 2002 avec le Japon ?",
+      "choices": [
+        {
+          "text": "Les États-Unis"
+        },
+        {
+          "text": "Le Brésil"
+        },
+        {
+          "text": "La Thaïlande"
+        },
+        {
+          "text": "La Chine"
+        },
+        {
+          "text": "La Corée du Sud"
+        },
+        {
+          "text": "L'Allemagne"
+        }
+      ],
+      "correct": [
+        4
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ad51",
+      "text": "Quel animal est Sonic, la mascotte de Sega née en 1991 ?",
+      "choices": [
+        {
+          "text": "Un hérisson"
+        },
+        {
+          "text": "Un renard"
+        },
+        {
+          "text": "Un lapin"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "ad52",
+      "text": "Comment appelle-t-on ce type d'appareil photo à pellicule ?",
+      "image": "/quiz/annees-80-90-2000/ad52.svg",
+      "choices": [
+        {
+          "text": "Un reflex numérique"
+        },
+        {
+          "text": "Un appareil jetable"
+        },
+        {
+          "text": "Un Polaroid"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 17
+    },
+    {
+      "id": "ad53",
+      "text": "Lesquels sont des jouets de la fin des années 90 et du début des années 2000 ?",
+      "choices": [
+        {
+          "text": "Beyblade"
+        },
+        {
+          "text": "Fidget spinner"
+        },
+        {
+          "text": "Tamagotchi"
+        },
+        {
+          "text": "Furby"
+        },
+        {
+          "text": "Hoverboard"
+        },
+        {
+          "text": "Loom bands"
+        }
+      ],
+      "correct": [
+        0,
+        2,
+        3
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "ad54",
+      "text": "Le mur de Berlin est tombé en 1989.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "ad55",
+      "text": "Quel album de Michael Jackson, sorti en 1982, est l'un des plus vendus au monde ?",
+      "choices": [
+        {
+          "text": "Bad"
+        },
+        {
+          "text": "Off the Wall"
+        },
+        {
+          "text": "Dangerous"
+        },
+        {
+          "text": "Thriller"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ad56",
+      "text": "Combien de petits carrés colorés compte ce casse-tête au total ?",
+      "image": "/quiz/annees-80-90-2000/ad56.svg",
+      "choices": [
+        {
+          "text": "54"
+        },
+        {
+          "text": "36"
+        },
+        {
+          "text": "64"
+        },
+        {
+          "text": "27"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ad57",
+      "text": "Quel film de 1995 est le premier long-métrage entièrement en images de synthèse ?",
+      "choices": [
+        {
+          "text": "Le Roi lion"
+        },
+        {
+          "text": "Toy Story"
+        },
+        {
+          "text": "Les Aventures de Tintin"
+        },
+        {
+          "text": "Shrek"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ad58",
+      "text": "Lesquels de ces films sont sortis dans les années 80 ?",
+      "choices": [
+        {
+          "text": "SOS Fantômes"
+        },
+        {
+          "text": "Retour vers le futur"
+        },
+        {
+          "text": "Titanic"
+        },
+        {
+          "text": "Matrix"
+        },
+        {
+          "text": "E.T. l'extra-terrestre"
+        },
+        {
+          "text": "Jurassic Park"
+        }
+      ],
+      "correct": [
+        0,
+        1,
+        4
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "ad59",
+      "text": "Quelle émission de Canal+ parodiait l'actualité avec des marionnettes ?",
+      "choices": [
+        {
+          "text": "Les Nuls"
+        },
+        {
+          "text": "Le Bigdil"
+        },
+        {
+          "text": "Les Guignols de l'info"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "ad60",
+      "text": "Quel petit objet a progressivement remplacé la disquette pour transporter des fichiers ?",
+      "image": "/quiz/annees-80-90-2000/ad60.svg",
+      "choices": [
+        {
+          "text": "Le fax"
+        },
+        {
+          "text": "La cassette"
+        },
+        {
+          "text": "La clé USB"
+        },
+        {
+          "text": "Le Minitel"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ad61",
+      "text": "Quel véhicule sert de machine à voyager dans le temps dans Retour vers le futur ?",
+      "choices": [
+        {
+          "text": "Une DeLorean"
+        },
+        {
+          "text": "Une Mustang"
+        },
+        {
+          "text": "Une Cadillac"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "ad62",
+      "text": "Quelle marque a lancé les baskets « Air Jordan » en 1985 ?",
+      "choices": [
+        {
+          "text": "Reebok"
+        },
+        {
+          "text": "Puma"
+        },
+        {
+          "text": "Adidas"
+        },
+        {
+          "text": "Nike"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ad63",
+      "text": "Lesquels sont des personnages de la série Friends ?",
+      "choices": [
+        {
+          "text": "Frasier"
+        },
+        {
+          "text": "Phoebe"
+        },
+        {
+          "text": "Ross"
+        },
+        {
+          "text": "Jerry"
+        },
+        {
+          "text": "Elaine"
+        },
+        {
+          "text": "Monica"
+        }
+      ],
+      "correct": [
+        1,
+        2,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "ad64",
+      "text": "De quelle époque viennent les héros des Visiteurs (1993) ?",
+      "choices": [
+        {
+          "text": "Le Moyen Âge"
+        },
+        {
+          "text": "La Renaissance"
+        },
+        {
+          "text": "L'Antiquité"
+        },
+        {
+          "text": "La Préhistoire"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ad65",
+      "text": "Quel jeu culte, créé en 1984, évoquent ces pièces qui tombent ?",
+      "image": "/quiz/annees-80-90-2000/ad65.svg",
+      "choices": [
+        {
+          "text": "Space Invaders"
+        },
+        {
+          "text": "Tetris"
+        },
+        {
+          "text": "Pac-Man"
+        },
+        {
+          "text": "Pong"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ad66",
+      "text": "Quel phénomène a été observé dans le nord de la France en août 1999 ?",
+      "choices": [
+        {
+          "text": "Une aurore boréale"
+        },
+        {
+          "text": "Le passage d'une comète"
+        },
+        {
+          "text": "Une éclipse totale de Soleil"
+        },
+        {
+          "text": "Une pluie d'étoiles filantes"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ad67",
+      "text": "Quelle émission de TF1 a fait découvrir les dessins animés japonais aux jeunes Français ?",
+      "choices": [
+        {
+          "text": "Salut les Musclés"
+        },
+        {
+          "text": "Récré A2"
+        },
+        {
+          "text": "Le Disney Club"
+        },
+        {
+          "text": "Le Club Dorothée"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ad68",
+      "text": "Lequel de ces objets servait à écouter des CD en se promenant ?",
+      "choices": [
+        {
+          "image": "/quiz/annees-80-90-2000/ad68-a.svg"
+        },
+        {
+          "image": "/quiz/annees-80-90-2000/ad68-b.svg"
+        },
+        {
+          "image": "/quiz/annees-80-90-2000/ad68-c.svg"
+        },
+        {
+          "image": "/quiz/annees-80-90-2000/ad68-d.svg"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ad69",
+      "text": "Lesquels de ces groupes sont britanniques ?",
+      "choices": [
+        {
+          "text": "Wham!"
+        },
+        {
+          "text": "a-ha"
+        },
+        {
+          "text": "Spice Girls"
+        },
+        {
+          "text": "Duran Duran"
+        },
+        {
+          "text": "U2"
+        },
+        {
+          "text": "ABBA"
+        }
+      ],
+      "correct": [
+        0,
+        2,
+        3
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "ad70",
+      "text": "Quelle émission de M6 a lancé la télé-réalité en France en 2001 ?",
+      "choices": [
+        {
+          "text": "Koh-Lanta"
+        },
+        {
+          "text": "Loft Story"
+        },
+        {
+          "text": "Star Academy"
+        },
+        {
+          "text": "Fort Boyard"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ad71",
+      "text": "Quel appareil des années 80 est dessiné ici ?",
+      "image": "/quiz/annees-80-90-2000/ad71.svg",
+      "choices": [
+        {
+          "text": "Un lecteur MP3"
+        },
+        {
+          "text": "Un dictaphone numérique"
+        },
+        {
+          "text": "Un baladeur à cassettes"
+        },
+        {
+          "text": "Un lecteur de CD"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ad72",
+      "text": "Quelle ville a accueilli les Jeux olympiques d'été de 2000 ?",
+      "choices": [
+        {
+          "text": "Pékin"
+        },
+        {
+          "text": "Athènes"
+        },
+        {
+          "text": "Barcelone"
+        },
+        {
+          "text": "Londres"
+        },
+        {
+          "text": "Atlanta"
+        },
+        {
+          "text": "Sydney"
+        }
+      ],
+      "correct": [
+        5
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ad73",
+      "text": "Facebook a été lancé avant YouTube.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "ad74",
+      "text": "Qui chantait « Like a Virgin » en 1984 ?",
+      "choices": [
+        {
+          "text": "Whitney Houston"
+        },
+        {
+          "text": "Madonna"
+        },
+        {
+          "text": "Cyndi Lauper"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "ad75",
+      "text": "Lesquels sont des films d'animation Pixar ?",
+      "choices": [
+        {
+          "text": "Le Roi lion"
+        },
+        {
+          "text": "Le Monde de Nemo"
+        },
+        {
+          "text": "Monstres & Cie"
+        },
+        {
+          "text": "Aladdin"
+        },
+        {
+          "text": "Toy Story"
+        },
+        {
+          "text": "Shrek"
+        }
+      ],
+      "correct": [
+        1,
+        2,
+        4
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "ad76",
+      "text": "Quel appareil envoyait une copie de document papier par la ligne téléphonique ?",
+      "image": "/quiz/annees-80-90-2000/ad76.svg",
+      "choices": [
+        {
+          "text": "Le modem"
+        },
+        {
+          "text": "Le scanner"
+        },
+        {
+          "text": "L'imprimante"
+        },
+        {
+          "text": "Le fax"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ad77",
+      "text": "Quel joueur a marqué deux buts de la tête en finale de la Coupe du monde 1998 ?",
+      "choices": [
+        {
+          "text": "Zinédine Zidane"
+        },
+        {
+          "text": "Thierry Henry"
+        },
+        {
+          "text": "Didier Deschamps"
+        },
+        {
+          "text": "Youri Djorkaeff"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    }
+  ]
+}

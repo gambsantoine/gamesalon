@@ -1,0 +1,1807 @@
+{
+  "id": "tech-internet",
+  "name": "Technologie et internet",
+  "emoji": "💻",
+  "hue": 190,
+  "category": "Sciences et nature",
+  "questions": [
+    {
+      "id": "te01",
+      "text": "Le Web et Internet, c'est exactement la même chose.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "te02",
+      "text": "Quelle topologie de réseau est représentée ?",
+      "image": "/quiz/tech-internet/te02.svg",
+      "choices": [
+        {
+          "text": "En bus"
+        },
+        {
+          "text": "En anneau"
+        },
+        {
+          "text": "Maillée"
+        },
+        {
+          "text": "En étoile"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "te03",
+      "text": "Un octet est composé de 8 bits.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "te04",
+      "text": "Lesquels servent à brancher un écran ?",
+      "choices": [
+        {
+          "text": "Un câble HDMI"
+        },
+        {
+          "text": "Un câble Ethernet"
+        },
+        {
+          "text": "Un câble VGA"
+        },
+        {
+          "text": "Un jack audio"
+        }
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "te05",
+      "text": "Un SSD contient des disques magnétiques qui tournent.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "te06",
+      "text": "Que garantit ce cadenas dans la barre d'adresse ?",
+      "image": "/quiz/tech-internet/te06.svg",
+      "choices": [
+        {
+          "text": "Un site français"
+        },
+        {
+          "text": "Un site toujours honnête"
+        },
+        {
+          "text": "Un échange chiffré"
+        },
+        {
+          "text": "L'absence de virus"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "te07",
+      "text": "Linux est un système d'exploitation développé par Microsoft.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "te08",
+      "text": "Lesquels sont des systèmes d'exploitation ?",
+      "choices": [
+        {
+          "text": "Firefox"
+        },
+        {
+          "text": "Linux"
+        },
+        {
+          "text": "HDMI"
+        },
+        {
+          "text": "Windows"
+        },
+        {
+          "text": "Android"
+        },
+        {
+          "text": "Python"
+        }
+      ],
+      "correct": [
+        1,
+        3,
+        4
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "te09",
+      "text": "L'e-mail existait déjà avant l'invention du Web.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "te10",
+      "text": "Que vaut ce nombre binaire en décimal ?",
+      "image": "/quiz/tech-internet/te10.svg",
+      "choices": [
+        {
+          "text": "5"
+        },
+        {
+          "text": "12"
+        },
+        {
+          "text": "8"
+        },
+        {
+          "text": "10"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "te11",
+      "text": "Le protocole HTTPS chiffre les échanges entre le navigateur et le site.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "te12",
+      "text": "Lesquels sont des langages de programmation ?",
+      "choices": [
+        {
+          "text": "JavaScript"
+        },
+        {
+          "text": "Rust"
+        },
+        {
+          "text": "Chrome"
+        },
+        {
+          "text": "Wi-Fi"
+        },
+        {
+          "text": "Linux"
+        },
+        {
+          "text": "Python"
+        }
+      ],
+      "correct": [
+        0,
+        1,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "te13",
+      "text": "Que signifie « CPU » ?",
+      "choices": [
+        {
+          "text": "Control Program Utility"
+        },
+        {
+          "text": "Central Processing Unit"
+        },
+        {
+          "text": "Computer Personal Unit"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "te14",
+      "text": "Comment s'appellent les petits carrés qui composent cette image ?",
+      "image": "/quiz/tech-internet/te14.svg",
+      "choices": [
+        {
+          "text": "Des pixels"
+        },
+        {
+          "text": "Des voxels"
+        },
+        {
+          "text": "Des pings"
+        },
+        {
+          "text": "Des cookies"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "te15",
+      "text": "Quel appareil relie votre réseau domestique à Internet ?",
+      "choices": [
+        {
+          "text": "Le routeur (la box)"
+        },
+        {
+          "text": "Le microphone"
+        },
+        {
+          "text": "Le moniteur"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "te16",
+      "text": "Qu'est-ce qu'un « bug » en informatique ?",
+      "choices": [
+        {
+          "text": "Une marque d'ordinateur"
+        },
+        {
+          "text": "Un type de câble"
+        },
+        {
+          "text": "Une erreur dans un programme"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "te17",
+      "text": "Lesquelles sont des menaces informatiques ?",
+      "choices": [
+        {
+          "text": "Une sauvegarde"
+        },
+        {
+          "text": "Un virus"
+        },
+        {
+          "text": "Un rançongiciel"
+        },
+        {
+          "text": "Un ver"
+        },
+        {
+          "text": "Un antivirus"
+        },
+        {
+          "text": "Un pare-feu"
+        }
+      ],
+      "correct": [
+        1,
+        2,
+        3
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "te18",
+      "text": "Que fait un pare-feu (firewall) ?",
+      "choices": [
+        {
+          "text": "Il filtre les connexions"
+        },
+        {
+          "text": "Il compresse les vidéos"
+        },
+        {
+          "text": "Il nettoie l'écran"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "te19",
+      "text": "Comment s'appelle la partie surlignée de cette adresse e-mail ?",
+      "image": "/quiz/tech-internet/te19.svg",
+      "choices": [
+        {
+          "text": "Le protocole"
+        },
+        {
+          "text": "Le nom de domaine"
+        },
+        {
+          "text": "Le mot de passe"
+        },
+        {
+          "text": "L'extension du fichier"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "te20",
+      "text": "À quoi sert un antivirus ?",
+      "choices": [
+        {
+          "text": "À augmenter la mémoire"
+        },
+        {
+          "text": "À refroidir le processeur"
+        },
+        {
+          "text": "À détecter les malwares"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "te21",
+      "text": "Combien d'octets représente cette série de bits ?",
+      "image": "/quiz/tech-internet/te21.svg",
+      "choices": [
+        {
+          "text": "4"
+        },
+        {
+          "text": "16"
+        },
+        {
+          "text": "2"
+        },
+        {
+          "text": "1"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "te22",
+      "text": "Que mesure le hertz (Hz) ?",
+      "choices": [
+        {
+          "text": "Une tension électrique"
+        },
+        {
+          "text": "Une fréquence"
+        },
+        {
+          "text": "Une quantité de données"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "te23",
+      "text": "Lesquels ont contribué à l'histoire de l'informatique ?",
+      "choices": [
+        {
+          "text": "Ada Lovelace"
+        },
+        {
+          "text": "Charles Babbage"
+        },
+        {
+          "text": "Louis Pasteur"
+        },
+        {
+          "text": "Alan Turing"
+        },
+        {
+          "text": "Johannes Gutenberg"
+        },
+        {
+          "text": "Marie Curie"
+        }
+      ],
+      "correct": [
+        0,
+        1,
+        3
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "te24",
+      "text": "Que désigne une URL ?",
+      "choices": [
+        {
+          "text": "Un câble réseau"
+        },
+        {
+          "text": "Un type de processeur"
+        },
+        {
+          "text": "L'adresse d'une page web"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "te25",
+      "text": "Qu'est-ce qu'un cookie sur le web ?",
+      "choices": [
+        {
+          "text": "Un virus destructeur"
+        },
+        {
+          "text": "Un petit fichier du site"
+        },
+        {
+          "text": "Un câble réseau"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "te26",
+      "text": "Quelle porte logique est représentée ?",
+      "image": "/quiz/tech-internet/te26.svg",
+      "choices": [
+        {
+          "text": "ET (AND)"
+        },
+        {
+          "text": "OU (OR)"
+        },
+        {
+          "text": "OU exclusif (XOR)"
+        },
+        {
+          "text": "NON (NOT)"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "te27",
+      "text": "Que signifie « open source » ?",
+      "choices": [
+        {
+          "text": "Code consultable et modifiable"
+        },
+        {
+          "text": "Logiciel sans mot de passe"
+        },
+        {
+          "text": "Logiciel toujours gratuit"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "te28",
+      "text": "Lesquelles sont des unités d'information ?",
+      "choices": [
+        {
+          "text": "Le hertz"
+        },
+        {
+          "text": "Le watt"
+        },
+        {
+          "text": "Le gigaoctet"
+        },
+        {
+          "text": "L'octet"
+        },
+        {
+          "text": "Le mètre"
+        },
+        {
+          "text": "Le bit"
+        }
+      ],
+      "correct": [
+        2,
+        3,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "te29",
+      "text": "Quel programme se fait passer pour légitime mais cache une menace ?",
+      "choices": [
+        {
+          "text": "Un pare-feu"
+        },
+        {
+          "text": "Un pilote"
+        },
+        {
+          "text": "Un cheval de Troie"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "te30",
+      "text": "À quoi correspond la partie surlignée de cette adresse web ?",
+      "image": "/quiz/tech-internet/te30.svg",
+      "choices": [
+        {
+          "text": "Au port"
+        },
+        {
+          "text": "Au chemin de la page"
+        },
+        {
+          "text": "Au nom de domaine"
+        },
+        {
+          "text": "Au protocole"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "te31",
+      "text": "Combien de valeurs différentes un octet peut-il coder ?",
+      "choices": [
+        {
+          "text": "512"
+        },
+        {
+          "text": "64"
+        },
+        {
+          "text": "256"
+        },
+        {
+          "text": "128"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "te32",
+      "text": "Quel mathématicien britannique a joué un rôle clé dans le décryptage d'Enigma ?",
+      "choices": [
+        {
+          "text": "Alan Turing"
+        },
+        {
+          "text": "Charles Darwin"
+        },
+        {
+          "text": "Isaac Newton"
+        },
+        {
+          "text": "Stephen Hawking"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "te33",
+      "text": "Lesquels sont de bons réflexes pour les mots de passe ?",
+      "choices": [
+        {
+          "text": "Le réutiliser partout"
+        },
+        {
+          "text": "Un mot de passe long et unique"
+        },
+        {
+          "text": "La double authentification"
+        },
+        {
+          "text": "Le noter sur un post-it"
+        },
+        {
+          "text": "Un coffre-fort numérique"
+        },
+        {
+          "text": "Prendre sa date de naissance"
+        }
+      ],
+      "correct": [
+        1,
+        2,
+        4
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "te34",
+      "text": "Que signifie « USB » ?",
+      "choices": [
+        {
+          "text": "Ultra Speed Box"
+        },
+        {
+          "text": "United System Base"
+        },
+        {
+          "text": "Unique Storage Block"
+        },
+        {
+          "text": "Universal Serial Bus"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "te35",
+      "text": "Comment appelle-t-on ce carré que l'on scanne avec un téléphone ?",
+      "image": "/quiz/tech-internet/te35.svg",
+      "choices": [
+        {
+          "text": "Un code ASCII"
+        },
+        {
+          "text": "Un code QR"
+        },
+        {
+          "text": "Un code PIN"
+        },
+        {
+          "text": "Un code Morse"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "te36",
+      "text": "En quelle année a eu lieu le premier échange sur ARPANET, ancêtre d'Internet ?",
+      "choices": [
+        {
+          "text": "1989"
+        },
+        {
+          "text": "1969"
+        },
+        {
+          "text": "1979"
+        },
+        {
+          "text": "1959"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "te37",
+      "text": "Lesquels sont des supports de stockage ?",
+      "choices": [
+        {
+          "text": "Une clé USB"
+        },
+        {
+          "text": "Un clavier"
+        },
+        {
+          "text": "Un routeur"
+        },
+        {
+          "text": "Une carte SD"
+        },
+        {
+          "text": "Un écran"
+        },
+        {
+          "text": "Un disque dur"
+        }
+      ],
+      "correct": [
+        0,
+        3,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "te38",
+      "text": "Qui a écrit au XIXᵉ siècle ce qu'on considère comme le premier programme ?",
+      "choices": [
+        {
+          "text": "Hedy Lamarr"
+        },
+        {
+          "text": "Grace Hopper"
+        },
+        {
+          "text": "Ada Lovelace"
+        },
+        {
+          "text": "Marie Curie"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "te39",
+      "text": "Cette onde fait 3 cycles en une seconde. Quelle est sa fréquence ?",
+      "image": "/quiz/tech-internet/te39.svg",
+      "choices": [
+        {
+          "text": "3 Hz"
+        },
+        {
+          "text": "6 Hz"
+        },
+        {
+          "text": "1 Hz"
+        },
+        {
+          "text": "0,33 Hz"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "te40",
+      "text": "Quel savant français a inventé la Pascaline en 1642 ?",
+      "choices": [
+        {
+          "text": "Louis Pasteur"
+        },
+        {
+          "text": "Blaise Pascal"
+        },
+        {
+          "text": "René Descartes"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "te41",
+      "text": "Qui a inventé le Web au CERN à la fin des années 1980 ?",
+      "choices": [
+        {
+          "text": "Linus Torvalds"
+        },
+        {
+          "text": "Bill Gates"
+        },
+        {
+          "text": "Alan Turing"
+        },
+        {
+          "text": "Tim Berners-Lee"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "te42",
+      "text": "Comment appelle-t-on cette structure de données hiérarchique ?",
+      "image": "/quiz/tech-internet/te42.svg",
+      "choices": [
+        {
+          "text": "Une file"
+        },
+        {
+          "text": "Une pile"
+        },
+        {
+          "text": "Un arbre"
+        },
+        {
+          "text": "Un tableau"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "te43",
+      "text": "Quel préfixe désigne la plus grande quantité ?",
+      "choices": [
+        {
+          "text": "Kilo"
+        },
+        {
+          "text": "Méga"
+        },
+        {
+          "text": "Giga"
+        },
+        {
+          "text": "Téra"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "te44",
+      "text": "Lesquels sont des périphériques d'entrée ?",
+      "choices": [
+        {
+          "text": "Imprimante",
+          "image": "/quiz/tech-internet/te44-1.svg"
+        },
+        {
+          "text": "Microphone",
+          "image": "/quiz/tech-internet/te44-2.svg"
+        },
+        {
+          "text": "Souris",
+          "image": "/quiz/tech-internet/te44-3.svg"
+        },
+        {
+          "text": "Clavier",
+          "image": "/quiz/tech-internet/te44-4.svg"
+        },
+        {
+          "text": "Haut-parleur",
+          "image": "/quiz/tech-internet/te44-5.svg"
+        },
+        {
+          "text": "Écran",
+          "image": "/quiz/tech-internet/te44-6.svg"
+        }
+      ],
+      "correct": [
+        1,
+        2,
+        3
+      ],
+      "multiple": true,
+      "seconds": 30
+    },
+    {
+      "id": "te45",
+      "text": "Quelle est la plus petite unité d'information numérique ?",
+      "choices": [
+        {
+          "text": "Le hertz"
+        },
+        {
+          "text": "Le bit"
+        },
+        {
+          "text": "Le pixel"
+        },
+        {
+          "text": "L'octet"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "te46",
+      "text": "Quel câble se termine par ce type de connecteur ?",
+      "image": "/quiz/tech-internet/te46.svg",
+      "choices": [
+        {
+          "text": "Un câble Ethernet"
+        },
+        {
+          "text": "Un câble jack audio"
+        },
+        {
+          "text": "Un câble HDMI"
+        },
+        {
+          "text": "Un câble USB"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "te47",
+      "text": "Quel terminal français lancé en 1982 donnait accès à des services en ligne ?",
+      "choices": [
+        {
+          "text": "Le Bibop"
+        },
+        {
+          "text": "Le Walkman"
+        },
+        {
+          "text": "Le Minitel"
+        },
+        {
+          "text": "Le Tamagotchi"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "te48",
+      "text": "Lesquelles de ces technologies fonctionnent sans fil ?",
+      "choices": [
+        {
+          "text": "L'Ethernet"
+        },
+        {
+          "text": "La 5G"
+        },
+        {
+          "text": "Le Bluetooth"
+        },
+        {
+          "text": "L'USB filaire"
+        },
+        {
+          "text": "Le Wi-Fi"
+        },
+        {
+          "text": "Le HDMI"
+        }
+      ],
+      "correct": [
+        1,
+        2,
+        4
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "te49",
+      "text": "Quel symbole sépare le nom d'utilisateur du domaine dans un e-mail ?",
+      "choices": [
+        {
+          "text": "#"
+        },
+        {
+          "text": "&"
+        },
+        {
+          "text": "%"
+        },
+        {
+          "text": "@"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "te50",
+      "text": "Que fait ce raccourci clavier courant ?",
+      "image": "/quiz/tech-internet/te50.svg",
+      "choices": [
+        {
+          "text": "Couper"
+        },
+        {
+          "text": "Copier"
+        },
+        {
+          "text": "Annuler"
+        },
+        {
+          "text": "Coller"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "te51",
+      "text": "Quel système traduit un nom de site en adresse IP ?",
+      "choices": [
+        {
+          "text": "Le DNS"
+        },
+        {
+          "text": "Le HTML"
+        },
+        {
+          "text": "Le GPS"
+        },
+        {
+          "text": "Le SSD"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "te52",
+      "text": "Quel langage décrit surtout l'apparence (couleurs, polices) d'une page web ?",
+      "choices": [
+        {
+          "text": "JSON"
+        },
+        {
+          "text": "FTP"
+        },
+        {
+          "text": "CSS"
+        },
+        {
+          "text": "SQL"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "te53",
+      "text": "Lesquelles sont des extensions de fichiers image ?",
+      "choices": [
+        {
+          "text": ".png"
+        },
+        {
+          "text": ".zip"
+        },
+        {
+          "text": ".docx"
+        },
+        {
+          "text": ".gif"
+        },
+        {
+          "text": ".mp3"
+        },
+        {
+          "text": ".jpg"
+        }
+      ],
+      "correct": [
+        0,
+        3,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "te54",
+      "text": "Que faire d'un e-mail inattendu qui vous demande votre mot de passe ?",
+      "choices": [
+        {
+          "text": "Cliquer vite sur le lien"
+        },
+        {
+          "text": "Ne pas répondre, le signaler"
+        },
+        {
+          "text": "Répondre avec le mot de passe"
+        },
+        {
+          "text": "Le transférer à ses amis"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "te55",
+      "text": "Quel composant électronique ce symbole représente-t-il ?",
+      "image": "/quiz/tech-internet/te55.svg",
+      "choices": [
+        {
+          "text": "Une résistance"
+        },
+        {
+          "text": "Un condensateur"
+        },
+        {
+          "text": "Une diode"
+        },
+        {
+          "text": "Une pile"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "te56",
+      "text": "Quelle mémoire est effacée quand on éteint l'ordinateur ?",
+      "choices": [
+        {
+          "text": "La clé USB"
+        },
+        {
+          "text": "Le SSD"
+        },
+        {
+          "text": "Le disque dur"
+        },
+        {
+          "text": "La RAM (mémoire vive)"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "te57",
+      "text": "Qui a lancé le noyau Linux en 1991 ?",
+      "choices": [
+        {
+          "text": "Steve Jobs"
+        },
+        {
+          "text": "Tim Berners-Lee"
+        },
+        {
+          "text": "Linus Torvalds"
+        },
+        {
+          "text": "Ada Lovelace"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "te58",
+      "text": "Quelle technologie ce symbole représente-t-il ?",
+      "image": "/quiz/tech-internet/te58.svg",
+      "choices": [
+        {
+          "text": "Le GPS"
+        },
+        {
+          "text": "Le NFC"
+        },
+        {
+          "text": "Le Bluetooth"
+        },
+        {
+          "text": "Le Wi-Fi"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "te59",
+      "text": "Quel mot-valise a donné « informatique » ?",
+      "choices": [
+        {
+          "text": "Image + numérique"
+        },
+        {
+          "text": "Information + automatique"
+        },
+        {
+          "text": "Ingénierie + mathématique"
+        },
+        {
+          "text": "Internet + électronique"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "te60",
+      "text": "Lesquelles sont les couleurs primaires de la lumière d'un écran (RVB) ?",
+      "choices": [
+        {
+          "text": "Vert"
+        },
+        {
+          "text": "Bleu"
+        },
+        {
+          "text": "Jaune"
+        },
+        {
+          "text": "Noir"
+        },
+        {
+          "text": "Rouge"
+        },
+        {
+          "text": "Orange"
+        }
+      ],
+      "correct": [
+        0,
+        1,
+        4
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "te61",
+      "text": "Comment s'écrit 5 en binaire ?",
+      "choices": [
+        {
+          "text": "101"
+        },
+        {
+          "text": "110"
+        },
+        {
+          "text": "111"
+        },
+        {
+          "text": "011"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "te62",
+      "text": "Comment appelle-t-on ce stockage de fichiers à distance sur Internet ?",
+      "image": "/quiz/tech-internet/te62.svg",
+      "choices": [
+        {
+          "text": "Le cloud"
+        },
+        {
+          "text": "Le boot"
+        },
+        {
+          "text": "Le cache"
+        },
+        {
+          "text": "Le buffer"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "te63",
+      "text": "Quel test imaginé par Alan Turing évalue si une machine se fait passer pour un humain ?",
+      "choices": [
+        {
+          "text": "Le test de Babbage"
+        },
+        {
+          "text": "Le test de Pascal"
+        },
+        {
+          "text": "Le test d'Enigma"
+        },
+        {
+          "text": "Le test de Turing"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "te64",
+      "text": "Lesquelles de ces actions protègent un ordinateur ?",
+      "choices": [
+        {
+          "text": "Des logiciels piratés"
+        },
+        {
+          "text": "Désactiver le pare-feu"
+        },
+        {
+          "text": "Faire des sauvegardes"
+        },
+        {
+          "text": "Mettre à jour le système"
+        },
+        {
+          "text": "Ouvrir toute pièce jointe"
+        },
+        {
+          "text": "Utiliser un antivirus"
+        }
+      ],
+      "correct": [
+        2,
+        3,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "te65",
+      "text": "Quelle invention des laboratoires Bell (1947) a remplacé les tubes à vide ?",
+      "choices": [
+        {
+          "text": "Le laser"
+        },
+        {
+          "text": "Le transistor"
+        },
+        {
+          "text": "La pile"
+        },
+        {
+          "text": "Le microphone"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "te66",
+      "text": "Lequel de ces schémas montre un réseau en étoile ?",
+      "choices": [
+        {
+          "text": "Schéma 2",
+          "image": "/quiz/tech-internet/te66-1.svg"
+        },
+        {
+          "text": "Schéma 4",
+          "image": "/quiz/tech-internet/te66-2.svg"
+        },
+        {
+          "text": "Schéma 1",
+          "image": "/quiz/tech-internet/te66-3.svg"
+        },
+        {
+          "text": "Schéma 3",
+          "image": "/quiz/tech-internet/te66-4.svg"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "te67",
+      "text": "Lequel de ces éléments est un système d'exploitation ?",
+      "choices": [
+        {
+          "text": "HTML"
+        },
+        {
+          "text": "Wi-Fi"
+        },
+        {
+          "text": "USB"
+        },
+        {
+          "text": "Linux"
+        },
+        {
+          "text": "Python"
+        },
+        {
+          "text": "HDMI"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "te68",
+      "text": "Quel type de logiciel malveillant chiffre vos fichiers contre une rançon ?",
+      "choices": [
+        {
+          "text": "Un pare-feu"
+        },
+        {
+          "text": "Un correctif"
+        },
+        {
+          "text": "Un rançongiciel"
+        },
+        {
+          "text": "Un antivirus"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "te69",
+      "text": "Lesquels de ces nombres s'écrivent uniquement avec des 0 et des 1 ?",
+      "choices": [
+        {
+          "text": "1010"
+        },
+        {
+          "text": "2001"
+        },
+        {
+          "text": "1102"
+        },
+        {
+          "text": "0111"
+        }
+      ],
+      "correct": [
+        0,
+        3
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "te70",
+      "text": "Quel jeu d'Atari, sorti en 1972, simule un tennis de table ?",
+      "choices": [
+        {
+          "text": "Pac-Man"
+        },
+        {
+          "text": "Pong"
+        },
+        {
+          "text": "Snake"
+        },
+        {
+          "text": "Tetris"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "te71",
+      "text": "Quel objet, ancien support de stockage, est devenu le symbole « Enregistrer » ?",
+      "image": "/quiz/tech-internet/te71.svg",
+      "choices": [
+        {
+          "text": "La disquette"
+        },
+        {
+          "text": "La carte perforée"
+        },
+        {
+          "text": "Le CD-ROM"
+        },
+        {
+          "text": "La cassette"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "te72",
+      "text": "De combien d'octets est composée une adresse IPv4 ?",
+      "choices": [
+        {
+          "text": "2"
+        },
+        {
+          "text": "6"
+        },
+        {
+          "text": "8"
+        },
+        {
+          "text": "4"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "te73",
+      "text": "Lesquels de ces nombres sont des puissances de 2 ?",
+      "choices": [
+        {
+          "text": "16"
+        },
+        {
+          "text": "256"
+        },
+        {
+          "text": "100"
+        },
+        {
+          "text": "48"
+        },
+        {
+          "text": "200"
+        },
+        {
+          "text": "64"
+        }
+      ],
+      "correct": [
+        0,
+        1,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "te74",
+      "text": "Quel symbole désigne l'unité de fréquence ?",
+      "choices": [
+        {
+          "text": "W"
+        },
+        {
+          "text": "Ω"
+        },
+        {
+          "text": "A"
+        },
+        {
+          "text": "Pa"
+        },
+        {
+          "text": "Hz"
+        },
+        {
+          "text": "V"
+        }
+      ],
+      "correct": [
+        4
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "te75",
+      "text": "Si x vaut 5, que va afficher ce programme ?",
+      "image": "/quiz/tech-internet/te75.svg",
+      "choices": [
+        {
+          "text": "Rien"
+        },
+        {
+          "text": "A et B"
+        },
+        {
+          "text": "B"
+        },
+        {
+          "text": "A"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "te76",
+      "text": "Quelle extension désigne un document en texte brut ?",
+      "choices": [
+        {
+          "text": ".jpg"
+        },
+        {
+          "text": ".txt"
+        },
+        {
+          "text": ".mp3"
+        },
+        {
+          "text": ".exe"
+        },
+        {
+          "text": ".gif"
+        },
+        {
+          "text": ".zip"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "te77",
+      "text": "Avec Ctrl, quelle lettre sélectionne tout le contenu ?",
+      "choices": [
+        {
+          "text": "X"
+        },
+        {
+          "text": "C"
+        },
+        {
+          "text": "V"
+        },
+        {
+          "text": "Z"
+        },
+        {
+          "text": "S"
+        },
+        {
+          "text": "A"
+        }
+      ],
+      "correct": [
+        5
+      ],
+      "seconds": 20
+    }
+  ]
+}

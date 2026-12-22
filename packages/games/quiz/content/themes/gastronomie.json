@@ -1,0 +1,1698 @@
+{
+  "id": "gastronomie",
+  "name": "Gastronomie",
+  "emoji": "🍕",
+  "hue": 25,
+  "category": "Culture et loisirs",
+  "questions": [
+    {
+      "id": "ga01",
+      "text": "De quel pays vient le kimchi ?",
+      "choices": [
+        {
+          "text": "La Corée"
+        },
+        {
+          "text": "Le Japon"
+        },
+        {
+          "text": "Le Vietnam"
+        },
+        {
+          "text": "La Chine"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ga02",
+      "text": "Comment appelle-t-on cette découpe en tout petits dés ?",
+      "image": "/quiz/gastronomie/ga02.svg",
+      "choices": [
+        {
+          "text": "La julienne"
+        },
+        {
+          "text": "L'émincé"
+        },
+        {
+          "text": "Les rondelles"
+        },
+        {
+          "text": "La brunoise"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ga03",
+      "text": "Le wasabi est une spécialité de la cuisine italienne.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "ga04",
+      "text": "Lesquels de ces fromages sont français ?",
+      "choices": [
+        {
+          "text": "Camembert"
+        },
+        {
+          "text": "Roquefort"
+        },
+        {
+          "text": "Feta"
+        },
+        {
+          "text": "Cheddar"
+        },
+        {
+          "text": "Gouda"
+        },
+        {
+          "text": "Comté"
+        }
+      ],
+      "correct": [
+        0,
+        1,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "ga05",
+      "text": "Quel fromage porte le nom d'un village normand ?",
+      "choices": [
+        {
+          "text": "Le comté"
+        },
+        {
+          "text": "Le munster"
+        },
+        {
+          "text": "Le camembert"
+        },
+        {
+          "text": "Le reblochon"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ga06",
+      "text": "Comment appelle-t-on cette découpe de légumes en fins bâtonnets ?",
+      "image": "/quiz/gastronomie/ga06.svg",
+      "choices": [
+        {
+          "text": "La chiffonnade"
+        },
+        {
+          "text": "La julienne"
+        },
+        {
+          "text": "La brunoise"
+        },
+        {
+          "text": "Les rondelles"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ga07",
+      "text": "Le houmous est préparé à partir de pois chiches.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "ga08",
+      "text": "Que fait-on quand on « nappe » un plat ?",
+      "choices": [
+        {
+          "text": "On le recouvre de sauce"
+        },
+        {
+          "text": "On le fait frire"
+        },
+        {
+          "text": "On le coupe en dés"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "ga09",
+      "text": "Lesquels de ces ingrédients entrent dans une pâte à crêpes ?",
+      "choices": [
+        {
+          "text": "Fromage râpé"
+        },
+        {
+          "text": "Lait"
+        },
+        {
+          "text": "Farine"
+        },
+        {
+          "text": "Œufs"
+        },
+        {
+          "text": "Olives"
+        },
+        {
+          "text": "Tomate"
+        }
+      ],
+      "correct": [
+        1,
+        2,
+        3
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "ga10",
+      "text": "De quel fromage s'agit-il ?",
+      "image": "/quiz/gastronomie/ga10.svg",
+      "choices": [
+        {
+          "text": "L'emmental"
+        },
+        {
+          "text": "Le roquefort"
+        },
+        {
+          "text": "Le camembert"
+        },
+        {
+          "text": "Le chèvre frais"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ga11",
+      "text": "Lequel de ces fromages est originaire d'Italie ?",
+      "choices": [
+        {
+          "text": "Le gruyère"
+        },
+        {
+          "text": "La mozzarella"
+        },
+        {
+          "text": "La feta"
+        },
+        {
+          "text": "Le cheddar"
+        },
+        {
+          "text": "Le brie"
+        },
+        {
+          "text": "Le gouda"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ga12",
+      "text": "De quelle région est originaire la moutarde de Dijon ?",
+      "choices": [
+        {
+          "text": "La Provence"
+        },
+        {
+          "text": "La Bretagne"
+        },
+        {
+          "text": "L'Alsace"
+        },
+        {
+          "text": "La Bourgogne"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ga13",
+      "text": "Lesquels de ces aliments sont botaniquement des fruits ?",
+      "choices": [
+        {
+          "image": "/quiz/gastronomie/ga13c1.svg"
+        },
+        {
+          "image": "/quiz/gastronomie/ga13c2.svg"
+        },
+        {
+          "image": "/quiz/gastronomie/ga13c3.svg"
+        },
+        {
+          "image": "/quiz/gastronomie/ga13c4.svg"
+        }
+      ],
+      "correct": [
+        0,
+        3
+      ],
+      "multiple": true,
+      "seconds": 30
+    },
+    {
+      "id": "ga14",
+      "text": "Lequel de ces fruits de mer est un crustacé ?",
+      "choices": [
+        {
+          "text": "La Saint-Jacques"
+        },
+        {
+          "text": "L'huître"
+        },
+        {
+          "text": "Le calamar"
+        },
+        {
+          "text": "Le poulpe"
+        },
+        {
+          "text": "Le homard"
+        },
+        {
+          "text": "La moule"
+        }
+      ],
+      "correct": [
+        4
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ga15",
+      "text": "Lesquels de ces plats sont des spécialités italiennes ?",
+      "choices": [
+        {
+          "text": "Tajine"
+        },
+        {
+          "text": "Sushi"
+        },
+        {
+          "text": "Paella"
+        },
+        {
+          "text": "Lasagnes"
+        },
+        {
+          "text": "Osso buco"
+        },
+        {
+          "text": "Risotto"
+        }
+      ],
+      "correct": [
+        3,
+        4,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "ga16",
+      "text": "De quelle cuisine le curry est-il typique ?",
+      "choices": [
+        {
+          "text": "La cuisine indienne"
+        },
+        {
+          "text": "La cuisine mexicaine"
+        },
+        {
+          "text": "La cuisine norvégienne"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "ga17",
+      "text": "Lequel de ces aliments pousse sous la terre ?",
+      "choices": [
+        {
+          "image": "/quiz/gastronomie/ga17c1.svg"
+        },
+        {
+          "image": "/quiz/gastronomie/ga17c2.svg"
+        },
+        {
+          "image": "/quiz/gastronomie/ga17c3.svg"
+        },
+        {
+          "image": "/quiz/gastronomie/ga17c4.svg"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ga18",
+      "text": "Le gaspacho est une soupe qui se mange traditionnellement très chaude.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "ga19",
+      "text": "Quel fruit est à l'origine de la célèbre tarte Tatin ?",
+      "choices": [
+        {
+          "text": "La pêche"
+        },
+        {
+          "text": "La pomme"
+        },
+        {
+          "text": "L'abricot"
+        },
+        {
+          "text": "La poire"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ga20",
+      "text": "Lesquels de ces produits sont des produits laitiers ?",
+      "choices": [
+        {
+          "text": "Tofu"
+        },
+        {
+          "text": "Beurre"
+        },
+        {
+          "text": "Margarine"
+        },
+        {
+          "text": "Yaourt"
+        }
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "ga21",
+      "text": "Quel fruit est la base du guacamole ?",
+      "choices": [
+        {
+          "text": "L'avocat"
+        },
+        {
+          "text": "Le concombre"
+        },
+        {
+          "text": "La courgette"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "ga22",
+      "text": "À quoi sert cet ustensile ?",
+      "image": "/quiz/gastronomie/ga22.svg",
+      "choices": [
+        {
+          "text": "À égoutter les aliments"
+        },
+        {
+          "text": "À peler un légume"
+        },
+        {
+          "text": "À râper un fromage"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 17
+    },
+    {
+      "id": "ga23",
+      "text": "La choucroute est une spécialité de quelle région ?",
+      "choices": [
+        {
+          "text": "L'Alsace"
+        },
+        {
+          "text": "La Bretagne"
+        },
+        {
+          "text": "La Corse"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "ga24",
+      "text": "Quelle spécialité mange-t-on traditionnellement à la Chandeleur ?",
+      "choices": [
+        {
+          "text": "Des crêpes"
+        },
+        {
+          "text": "Des éclairs"
+        },
+        {
+          "text": "Des madeleines"
+        },
+        {
+          "text": "Des gaufres"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ga25",
+      "text": "Lesquels de ces fruits sont rouges ?",
+      "choices": [
+        {
+          "image": "/quiz/gastronomie/ga25c1.svg"
+        },
+        {
+          "image": "/quiz/gastronomie/ga25c2.svg"
+        },
+        {
+          "image": "/quiz/gastronomie/ga25c3.svg"
+        },
+        {
+          "image": "/quiz/gastronomie/ga25c4.svg"
+        }
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "multiple": true,
+      "seconds": 30
+    },
+    {
+      "id": "ga26",
+      "text": "De quel pays vient le goulasch, ragoût de bœuf au paprika ?",
+      "choices": [
+        {
+          "text": "Le Portugal"
+        },
+        {
+          "text": "La Hongrie"
+        },
+        {
+          "text": "L'Égypte"
+        },
+        {
+          "text": "La Pologne"
+        },
+        {
+          "text": "Le Danemark"
+        },
+        {
+          "text": "La Grèce"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ga27",
+      "text": "Lesquels de ces plats sont des spécialités françaises ?",
+      "choices": [
+        {
+          "text": "Moussaka"
+        },
+        {
+          "text": "Cassoulet"
+        },
+        {
+          "text": "Quiche lorraine"
+        },
+        {
+          "text": "Pad thaï"
+        }
+      ],
+      "correct": [
+        1,
+        2
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "ga28",
+      "text": "Quel gâteau mange-t-on à l'Épiphanie, en janvier ?",
+      "choices": [
+        {
+          "text": "La galette des rois"
+        },
+        {
+          "text": "Le mille-feuille"
+        },
+        {
+          "text": "Le Paris-Brest"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "ga29",
+      "text": "Laquelle de ces pâtes s'appelle « farfalle », c'est-à-dire « papillons » ?",
+      "choices": [
+        {
+          "image": "/quiz/gastronomie/ga29c1.svg"
+        },
+        {
+          "image": "/quiz/gastronomie/ga29c2.svg"
+        },
+        {
+          "image": "/quiz/gastronomie/ga29c3.svg"
+        },
+        {
+          "image": "/quiz/gastronomie/ga29c4.svg"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ga30",
+      "text": "Le tofu est fabriqué à partir de lait de vache.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "ga31",
+      "text": "Qu'est-ce qu'un roux en cuisine ?",
+      "choices": [
+        {
+          "text": "Beurre et farine cuits"
+        },
+        {
+          "text": "Un jaune d'œuf battu"
+        },
+        {
+          "text": "Une sauce tomate"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "ga32",
+      "text": "Lesquels de ces produits sont d'origine animale ?",
+      "choices": [
+        {
+          "text": "Farine"
+        },
+        {
+          "text": "Miel"
+        },
+        {
+          "text": "Huile d'olive"
+        },
+        {
+          "text": "Riz"
+        },
+        {
+          "text": "Beurre"
+        },
+        {
+          "text": "Œufs"
+        }
+      ],
+      "correct": [
+        1,
+        4,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "ga33",
+      "text": "Les couleurs de la pizza Margherita évoquent le drapeau de quel pays ?",
+      "image": "/quiz/gastronomie/ga33.svg",
+      "choices": [
+        {
+          "text": "La Hongrie"
+        },
+        {
+          "text": "Le Mexique"
+        },
+        {
+          "text": "L'Italie"
+        },
+        {
+          "text": "La Bulgarie"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ga34",
+      "text": "Quelle sauce froide est faite d'un jaune d'œuf et d'huile ?",
+      "choices": [
+        {
+          "text": "La béchamel"
+        },
+        {
+          "text": "La mayonnaise"
+        },
+        {
+          "text": "La vinaigrette"
+        },
+        {
+          "text": "Le ketchup"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ga35",
+      "text": "Que fait-on quand on « déglace » une poêle ?",
+      "choices": [
+        {
+          "text": "On ajoute un liquide"
+        },
+        {
+          "text": "On la sort du four"
+        },
+        {
+          "text": "On retire le gras"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "ga36",
+      "text": "Lequel de ces ustensiles sert à servir la soupe ?",
+      "choices": [
+        {
+          "image": "/quiz/gastronomie/ga36c1.svg"
+        },
+        {
+          "image": "/quiz/gastronomie/ga36c2.svg"
+        },
+        {
+          "image": "/quiz/gastronomie/ga36c3.svg"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 17
+    },
+    {
+      "id": "ga37",
+      "text": "Lequel de ces desserts est italien ?",
+      "choices": [
+        {
+          "text": "Le mochi"
+        },
+        {
+          "text": "Le clafoutis"
+        },
+        {
+          "text": "Le strudel"
+        },
+        {
+          "text": "Le baklava"
+        },
+        {
+          "text": "Le tiramisu"
+        },
+        {
+          "text": "Les churros"
+        }
+      ],
+      "correct": [
+        4
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ga38",
+      "text": "Lesquelles de ces pâtes sont de forme longue ?",
+      "choices": [
+        {
+          "text": "Farfalle"
+        },
+        {
+          "text": "Tagliatelles"
+        },
+        {
+          "text": "Spaghetti"
+        },
+        {
+          "text": "Penne"
+        },
+        {
+          "text": "Fusilli"
+        },
+        {
+          "text": "Linguine"
+        }
+      ],
+      "correct": [
+        1,
+        2,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "ga39",
+      "text": "Le café est préparé à partir des graines de quelle plante ?",
+      "choices": [
+        {
+          "text": "Le caféier"
+        },
+        {
+          "text": "Le théier"
+        },
+        {
+          "text": "Le cacaoyer"
+        },
+        {
+          "text": "Le vanillier"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ga40",
+      "text": "Comment s'appelle ce récipient à fondue ?",
+      "image": "/quiz/gastronomie/ga40.svg",
+      "choices": [
+        {
+          "text": "Une cocotte"
+        },
+        {
+          "text": "Un wok"
+        },
+        {
+          "text": "Un tajine"
+        },
+        {
+          "text": "Un caquelon"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ga41",
+      "text": "Quelle épice donne sa couleur jaune au curry ?",
+      "choices": [
+        {
+          "text": "Le poivre"
+        },
+        {
+          "text": "Le paprika"
+        },
+        {
+          "text": "Le curcuma"
+        },
+        {
+          "text": "La cannelle"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ga42",
+      "text": "La ratatouille est une spécialité du nord de la France.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "ga43",
+      "text": "Laquelle de ces images représente une poire ?",
+      "choices": [
+        {
+          "image": "/quiz/gastronomie/ga43c1.svg"
+        },
+        {
+          "image": "/quiz/gastronomie/ga43c2.svg"
+        },
+        {
+          "image": "/quiz/gastronomie/ga43c3.svg"
+        },
+        {
+          "image": "/quiz/gastronomie/ga43c4.svg"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ga44",
+      "text": "Lesquels de ces aliments contiennent habituellement du gluten ?",
+      "choices": [
+        {
+          "text": "Riz"
+        },
+        {
+          "text": "Pâtes"
+        },
+        {
+          "text": "Pain"
+        },
+        {
+          "text": "Semoule"
+        },
+        {
+          "text": "Pommes de terre"
+        },
+        {
+          "text": "Maïs"
+        }
+      ],
+      "correct": [
+        1,
+        2,
+        3
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "ga45",
+      "text": "La paella est une spécialité espagnole.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "ga46",
+      "text": "Quelle herbe est la base du pesto génois ?",
+      "choices": [
+        {
+          "text": "Le basilic"
+        },
+        {
+          "text": "La menthe"
+        },
+        {
+          "text": "Le persil"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "ga47",
+      "text": "Comment s'appelle cette viennoiserie ?",
+      "image": "/quiz/gastronomie/ga47.svg",
+      "choices": [
+        {
+          "text": "Un croissant"
+        },
+        {
+          "text": "Un pain au chocolat"
+        },
+        {
+          "text": "Un chausson aux pommes"
+        },
+        {
+          "text": "Une brioche"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ga48",
+      "text": "Quel fromage français est un célèbre fromage bleu ?",
+      "choices": [
+        {
+          "text": "Le brie"
+        },
+        {
+          "text": "Le comté"
+        },
+        {
+          "text": "Le cantal"
+        },
+        {
+          "text": "Le roquefort"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ga49",
+      "text": "Lesquels de ces fruits ont un noyau ?",
+      "choices": [
+        {
+          "text": "Abricot"
+        },
+        {
+          "text": "Pêche"
+        },
+        {
+          "text": "Cerise"
+        },
+        {
+          "text": "Raisin"
+        },
+        {
+          "text": "Fraise"
+        },
+        {
+          "text": "Pomme"
+        }
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "ga50",
+      "text": "De quelle région vient la bouillabaisse ?",
+      "choices": [
+        {
+          "text": "La Provence"
+        },
+        {
+          "text": "La Bretagne"
+        },
+        {
+          "text": "L'Alsace"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "ga51",
+      "text": "Comment appelle-t-on les entailles faites sur le dessus de la baguette avant cuisson ?",
+      "image": "/quiz/gastronomie/ga51.svg",
+      "choices": [
+        {
+          "text": "Les moulures"
+        },
+        {
+          "text": "Les fêlures"
+        },
+        {
+          "text": "Les grignes"
+        },
+        {
+          "text": "Les sillons"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ga52",
+      "text": "Comment appelle-t-on la cuisson lente, à feu doux, dans un liquide ?",
+      "choices": [
+        {
+          "text": "Flamber"
+        },
+        {
+          "text": "Mijoter"
+        },
+        {
+          "text": "Griller"
+        },
+        {
+          "text": "Frire"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ga53",
+      "text": "L'huile d'olive est extraite de quel fruit ?",
+      "choices": [
+        {
+          "text": "L'olive"
+        },
+        {
+          "text": "La noix"
+        },
+        {
+          "text": "La cacahuète"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "ga54",
+      "text": "Lesquels de ces fruits sont des agrumes ?",
+      "choices": [
+        {
+          "image": "/quiz/gastronomie/ga54c1.svg"
+        },
+        {
+          "image": "/quiz/gastronomie/ga54c2.svg"
+        },
+        {
+          "image": "/quiz/gastronomie/ga54c3.svg"
+        },
+        {
+          "image": "/quiz/gastronomie/ga54c4.svg"
+        },
+        {
+          "image": "/quiz/gastronomie/ga54c5.svg"
+        },
+        {
+          "image": "/quiz/gastronomie/ga54c6.svg"
+        }
+      ],
+      "correct": [
+        0,
+        5
+      ],
+      "multiple": true,
+      "seconds": 30
+    },
+    {
+      "id": "ga55",
+      "text": "Que signifie « blanchir » des légumes ?",
+      "choices": [
+        {
+          "text": "Les ébouillanter brièvement"
+        },
+        {
+          "text": "Les frire dans l'huile"
+        },
+        {
+          "text": "Les cuire au four"
+        },
+        {
+          "text": "Les laver au vinaigre"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ga56",
+      "text": "Lesquels de ces aliments sont des fruits à coque ?",
+      "choices": [
+        {
+          "text": "Noix"
+        },
+        {
+          "text": "Fraise"
+        },
+        {
+          "text": "Amande"
+        },
+        {
+          "text": "Noisette"
+        },
+        {
+          "text": "Pastèque"
+        },
+        {
+          "text": "Cerise"
+        }
+      ],
+      "correct": [
+        0,
+        2,
+        3
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "ga57",
+      "text": "Quel plat japonais associe du riz vinaigré à du poisson cru ou d'autres garnitures ?",
+      "choices": [
+        {
+          "text": "Les takoyaki"
+        },
+        {
+          "text": "Le tempura"
+        },
+        {
+          "text": "Le ramen"
+        },
+        {
+          "text": "Les sushis"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ga58",
+      "text": "Que signifie « al dente » pour des pâtes ?",
+      "choices": [
+        {
+          "text": "Cuites mais encore fermes"
+        },
+        {
+          "text": "Cuites à la vapeur"
+        },
+        {
+          "text": "Très molles"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "ga59",
+      "text": "Comment s'appelle cet ustensile de cuisine ?",
+      "image": "/quiz/gastronomie/ga59.svg",
+      "choices": [
+        {
+          "text": "Un fouet"
+        },
+        {
+          "text": "Une écumoire"
+        },
+        {
+          "text": "Une spatule"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 17
+    },
+    {
+      "id": "ga60",
+      "text": "Quel produit laitier est la base du tzatziki ?",
+      "choices": [
+        {
+          "text": "Le beurre"
+        },
+        {
+          "text": "Le mascarpone"
+        },
+        {
+          "text": "Le yaourt"
+        },
+        {
+          "text": "La mozzarella"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ga61",
+      "text": "Lesquels de ces fromages sont faits avec du lait de chèvre ?",
+      "choices": [
+        {
+          "text": "Comté"
+        },
+        {
+          "text": "Sainte-Maure-de-Touraine"
+        },
+        {
+          "text": "Crottin de Chavignol"
+        },
+        {
+          "text": "Reblochon"
+        }
+      ],
+      "correct": [
+        1,
+        2
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "ga62",
+      "text": "Comment appelle-t-on le plat servi avant le plat principal ?",
+      "choices": [
+        {
+          "text": "L'entrée"
+        },
+        {
+          "text": "Le digestif"
+        },
+        {
+          "text": "Le dessert"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "ga63",
+      "text": "De quel pays ce plat est-il une spécialité ?",
+      "image": "/quiz/gastronomie/ga63.svg",
+      "choices": [
+        {
+          "text": "La Chine"
+        },
+        {
+          "text": "Le Japon"
+        },
+        {
+          "text": "La Corée"
+        },
+        {
+          "text": "La Thaïlande"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ga64",
+      "text": "Quelle sauce blanche se prépare avec beurre, farine et lait ?",
+      "choices": [
+        {
+          "text": "La béchamel"
+        },
+        {
+          "text": "La mayonnaise"
+        },
+        {
+          "text": "La hollandaise"
+        },
+        {
+          "text": "La vinaigrette"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ga65",
+      "text": "Le roquefort est un fromage au lait de brebis.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "ga66",
+      "text": "Lequel de ces couverts sert à couper la viande ?",
+      "choices": [
+        {
+          "image": "/quiz/gastronomie/ga66c1.svg"
+        },
+        {
+          "image": "/quiz/gastronomie/ga66c2.svg"
+        },
+        {
+          "image": "/quiz/gastronomie/ga66c3.svg"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 17
+    },
+    {
+      "id": "ga67",
+      "text": "Lesquelles de ces boissons ne contiennent pas d'alcool ?",
+      "choices": [
+        {
+          "text": "Limonade"
+        },
+        {
+          "text": "Jus d'orange"
+        },
+        {
+          "text": "Vin rouge"
+        },
+        {
+          "text": "Bière"
+        },
+        {
+          "text": "Cidre"
+        },
+        {
+          "text": "Thé glacé"
+        }
+      ],
+      "correct": [
+        0,
+        1,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "ga68",
+      "text": "Dans quel pays le gouda est-il célèbre ?",
+      "choices": [
+        {
+          "text": "La Grèce"
+        },
+        {
+          "text": "La Suisse"
+        },
+        {
+          "text": "L'Espagne"
+        },
+        {
+          "text": "Les Pays-Bas"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ga69",
+      "text": "Combien de temps cuit environ un œuf à la coque ?",
+      "choices": [
+        {
+          "text": "3 minutes"
+        },
+        {
+          "text": "20 minutes"
+        },
+        {
+          "text": "10 minutes"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "ga70",
+      "text": "Quelle partie de l'œuf utilise-t-on pour faire des œufs en neige ?",
+      "image": "/quiz/gastronomie/ga70.svg",
+      "choices": [
+        {
+          "text": "Le blanc"
+        },
+        {
+          "text": "Le jaune"
+        },
+        {
+          "text": "La coquille"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 17
+    },
+    {
+      "id": "ga71",
+      "text": "Le sirop d'érable est fabriqué à partir de la sève d'un arbre.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "ga72",
+      "text": "Lesquels de ces produits sont des épices ?",
+      "choices": [
+        {
+          "text": "Ciboulette"
+        },
+        {
+          "text": "Paprika"
+        },
+        {
+          "text": "Cannelle"
+        },
+        {
+          "text": "Basilic"
+        },
+        {
+          "text": "Cumin"
+        },
+        {
+          "text": "Persil"
+        }
+      ],
+      "correct": [
+        1,
+        2,
+        4
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "ga73",
+      "text": "Quelle épice, tirée d'un crocus, est l'une des plus chères au monde ?",
+      "choices": [
+        {
+          "text": "Le curcuma"
+        },
+        {
+          "text": "Le cumin"
+        },
+        {
+          "text": "Le safran"
+        },
+        {
+          "text": "Le paprika"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "ga74",
+      "text": "Que devient ce fruit une fois séché ?",
+      "image": "/quiz/gastronomie/ga74.svg",
+      "choices": [
+        {
+          "text": "Une datte"
+        },
+        {
+          "text": "Un raisin sec"
+        },
+        {
+          "text": "Un pruneau"
+        },
+        {
+          "text": "Une figue sèche"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "ga75",
+      "text": "Quelle céréale cuit-on pour faire un risotto ?",
+      "choices": [
+        {
+          "text": "Le riz"
+        },
+        {
+          "text": "L'orge"
+        },
+        {
+          "text": "Le blé"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    }
+  ]
+}

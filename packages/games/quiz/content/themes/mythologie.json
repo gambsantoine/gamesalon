@@ -1,0 +1,1767 @@
+{
+  "id": "mythologie",
+  "name": "Mythologie",
+  "emoji": "⚡",
+  "hue": 280,
+  "category": "Culture et loisirs",
+  "questions": [
+    {
+      "id": "my01",
+      "text": "Quel est le nom romain de Zeus ?",
+      "choices": [
+        {
+          "text": "Jupiter"
+        },
+        {
+          "text": "Neptune"
+        },
+        {
+          "text": "Mars"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "my02",
+      "text": "Comment appelle-t-on cet œil protecteur de l'Égypte antique ?",
+      "image": "/quiz/mythologie/my02.svg",
+      "choices": [
+        {
+          "text": "L'œil d'Odin"
+        },
+        {
+          "text": "L'œil d'Horus"
+        },
+        {
+          "text": "L'œil de Zeus"
+        },
+        {
+          "text": "L'œil du Cyclope"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "my03",
+      "text": "Le Minotaure a un corps de taureau et une tête d'homme.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "my04",
+      "text": "Lesquels sont des monstres de la mythologie grecque ?",
+      "choices": [
+        {
+          "text": "Fenrir"
+        },
+        {
+          "text": "L'Hydre de Lerne"
+        },
+        {
+          "text": "Apophis"
+        },
+        {
+          "text": "Jörmungand"
+        },
+        {
+          "text": "Le Minotaure"
+        },
+        {
+          "text": "La Chimère"
+        }
+      ],
+      "correct": [
+        1,
+        4,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "my05",
+      "text": "Hadès est le dieu grec qui règne sur les mers.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "my06",
+      "text": "Orphée charmait les animaux avec cet instrument. Lequel ?",
+      "image": "/quiz/mythologie/my06.svg",
+      "choices": [
+        {
+          "text": "L'accordéon"
+        },
+        {
+          "text": "La trompette"
+        },
+        {
+          "text": "Le violon"
+        },
+        {
+          "text": "La lyre"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "my07",
+      "text": "Dans la mythologie nordique, Odin a perdu un œil.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "my08",
+      "text": "Lesquels sont des Titans ?",
+      "choices": [
+        {
+          "text": "Hadès"
+        },
+        {
+          "text": "Atlas"
+        },
+        {
+          "text": "Prométhée"
+        },
+        {
+          "text": "Poséidon"
+        },
+        {
+          "text": "Cronos"
+        },
+        {
+          "text": "Zeus"
+        }
+      ],
+      "correct": [
+        1,
+        2,
+        4
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "my09",
+      "text": "Dans la mythologie grecque, les Titans ont vaincu les dieux de l'Olympe.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "my10",
+      "text": "Ce trident est l'attribut de quel dieu grec ?",
+      "image": "/quiz/mythologie/my10.svg",
+      "choices": [
+        {
+          "text": "Poséidon"
+        },
+        {
+          "text": "Dionysos"
+        },
+        {
+          "text": "Hadès"
+        },
+        {
+          "text": "Hermès"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "my11",
+      "text": "Dans la mythologie grecque, Zeus est le roi des dieux.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "my12",
+      "text": "Lesquels sont des dieux égyptiens ?",
+      "choices": [
+        {
+          "text": "Freyja"
+        },
+        {
+          "text": "Horus"
+        },
+        {
+          "text": "Hestia"
+        },
+        {
+          "text": "Rê"
+        },
+        {
+          "text": "Mars"
+        },
+        {
+          "text": "Isis"
+        }
+      ],
+      "correct": [
+        1,
+        3,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "my13",
+      "text": "Quelle déesse grecque est la déesse de l'amour ?",
+      "choices": [
+        {
+          "text": "Héra"
+        },
+        {
+          "text": "Artémis"
+        },
+        {
+          "text": "Aphrodite"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "my14",
+      "text": "Quel dieu grec brandit cette arme ?",
+      "image": "/quiz/mythologie/my14.svg",
+      "choices": [
+        {
+          "text": "Hadès"
+        },
+        {
+          "text": "Arès"
+        },
+        {
+          "text": "Zeus"
+        },
+        {
+          "text": "Apollon"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "my15",
+      "text": "Dans l'Égypte antique, Thot est lié à l'écriture et à la sagesse.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "my16",
+      "text": "Lesquels ont combattu pendant la guerre de Troie ?",
+      "choices": [
+        {
+          "text": "Orphée"
+        },
+        {
+          "text": "Jason"
+        },
+        {
+          "text": "Ulysse"
+        },
+        {
+          "text": "Persée"
+        },
+        {
+          "text": "Achille"
+        },
+        {
+          "text": "Hector"
+        }
+      ],
+      "correct": [
+        2,
+        4,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "my17",
+      "text": "Quel dieu égyptien à tête de chacal préside à l'embaumement ?",
+      "choices": [
+        {
+          "text": "Thot"
+        },
+        {
+          "text": "Anubis"
+        },
+        {
+          "text": "Horus"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "my18",
+      "text": "Que symbolise cette croix à anse égyptienne ?",
+      "image": "/quiz/mythologie/my18.svg",
+      "choices": [
+        {
+          "text": "La mort"
+        },
+        {
+          "text": "Le commerce"
+        },
+        {
+          "text": "La guerre"
+        },
+        {
+          "text": "La vie"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "my19",
+      "text": "Quel oiseau accompagne la déesse Athéna ?",
+      "choices": [
+        {
+          "text": "Le cygne"
+        },
+        {
+          "text": "La chouette"
+        },
+        {
+          "text": "Le corbeau"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "my20",
+      "text": "Quel héros grec a rapporté la Toison d'or ?",
+      "choices": [
+        {
+          "text": "Achille"
+        },
+        {
+          "text": "Ulysse"
+        },
+        {
+          "text": "Jason"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "my21",
+      "text": "Quelle déesse grecque est souvent représentée coiffée de ce casque ?",
+      "image": "/quiz/mythologie/my21.svg",
+      "choices": [
+        {
+          "text": "Artémis"
+        },
+        {
+          "text": "Aphrodite"
+        },
+        {
+          "text": "Athéna"
+        },
+        {
+          "text": "Déméter"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "my22",
+      "text": "Qui est le dieu nordique du tonnerre ?",
+      "choices": [
+        {
+          "text": "Thor"
+        },
+        {
+          "text": "Loki"
+        },
+        {
+          "text": "Baldr"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "my23",
+      "text": "Lesquels de ces noms sont ceux de dieux romains ?",
+      "choices": [
+        {
+          "text": "Athéna"
+        },
+        {
+          "text": "Neptune"
+        },
+        {
+          "text": "Poséidon"
+        },
+        {
+          "text": "Zeus"
+        },
+        {
+          "text": "Jupiter"
+        },
+        {
+          "text": "Minerve"
+        }
+      ],
+      "correct": [
+        1,
+        4,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "my24",
+      "text": "Qui a volé le feu aux dieux pour le donner aux hommes ?",
+      "choices": [
+        {
+          "text": "Icare"
+        },
+        {
+          "text": "Orphée"
+        },
+        {
+          "text": "Prométhée"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "my25",
+      "text": "Quel dieu grec porte ce bâton ailé aux deux serpents ?",
+      "image": "/quiz/mythologie/my25.svg",
+      "choices": [
+        {
+          "text": "Arès"
+        },
+        {
+          "text": "Hermès"
+        },
+        {
+          "text": "Hadès"
+        },
+        {
+          "text": "Dionysos"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "my26",
+      "text": "Que signifie « ouvrir la boîte de Pandore » ?",
+      "choices": [
+        {
+          "text": "Faire un cadeau"
+        },
+        {
+          "text": "Déclencher une série de maux"
+        },
+        {
+          "text": "Résoudre une énigme"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "my27",
+      "text": "Lesquels sont des fleuves des Enfers grecs ?",
+      "choices": [
+        {
+          "text": "Le Danube"
+        },
+        {
+          "text": "La Loire"
+        },
+        {
+          "text": "Le Léthé"
+        },
+        {
+          "text": "Le Styx"
+        },
+        {
+          "text": "L'Achéron"
+        },
+        {
+          "text": "Le Nil"
+        }
+      ],
+      "correct": [
+        2,
+        3,
+        4
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "my28",
+      "text": "Qui fait traverser les âmes des morts sur sa barque ?",
+      "choices": [
+        {
+          "text": "Charon"
+        },
+        {
+          "text": "Prométhée"
+        },
+        {
+          "text": "Hermès"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "my29",
+      "text": "Comment s'appelle ce marteau, arme du dieu Thor ?",
+      "image": "/quiz/mythologie/my29.svg",
+      "choices": [
+        {
+          "text": "Mjöllnir"
+        },
+        {
+          "text": "Excalibur"
+        },
+        {
+          "text": "Gungnir"
+        },
+        {
+          "text": "Durandal"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "my30",
+      "text": "Quelle est la déesse romaine de la chasse ?",
+      "choices": [
+        {
+          "text": "Diane"
+        },
+        {
+          "text": "Cérès"
+        },
+        {
+          "text": "Junon"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "my31",
+      "text": "Quel monstre a des serpents pour cheveux et pétrifie du regard ?",
+      "choices": [
+        {
+          "text": "L'Hydre"
+        },
+        {
+          "text": "La Chimère"
+        },
+        {
+          "text": "Méduse"
+        },
+        {
+          "text": "Le Sphinx"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "my32",
+      "text": "Lesquels de ces dieux sont des dieux grecs ?",
+      "choices": [
+        {
+          "text": "Odin"
+        },
+        {
+          "text": "Anubis"
+        },
+        {
+          "text": "Apollon"
+        },
+        {
+          "text": "Zeus"
+        },
+        {
+          "text": "Arès"
+        },
+        {
+          "text": "Thor"
+        }
+      ],
+      "correct": [
+        2,
+        3,
+        4
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "my33",
+      "text": "Que désigne l'expression « le talon d'Achille » ?",
+      "choices": [
+        {
+          "text": "Un secret bien gardé"
+        },
+        {
+          "text": "Une course rapide"
+        },
+        {
+          "text": "Une grande force"
+        },
+        {
+          "text": "Un point faible"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "my34",
+      "text": "Comment s'appelle ce pont multicolore qui mène à Asgard ?",
+      "image": "/quiz/mythologie/my34.svg",
+      "choices": [
+        {
+          "text": "Yggdrasil"
+        },
+        {
+          "text": "Bifröst"
+        },
+        {
+          "text": "Ragnarök"
+        },
+        {
+          "text": "Mjöllnir"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "my35",
+      "text": "Quel dieu nordique chevauche Sleipnir, un cheval à huit pattes ?",
+      "choices": [
+        {
+          "text": "Odin"
+        },
+        {
+          "text": "Loki"
+        },
+        {
+          "text": "Baldr"
+        },
+        {
+          "text": "Thor"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "my36",
+      "text": "Lesquels sont des dieux de la mythologie nordique ?",
+      "choices": [
+        {
+          "text": "Loki"
+        },
+        {
+          "text": "Vénus"
+        },
+        {
+          "text": "Odin"
+        },
+        {
+          "text": "Osiris"
+        },
+        {
+          "text": "Zeus"
+        },
+        {
+          "text": "Thor"
+        }
+      ],
+      "correct": [
+        0,
+        2,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "my37",
+      "text": "Comment s'appelle le monde des humains dans la mythologie nordique ?",
+      "choices": [
+        {
+          "text": "Jötunheim"
+        },
+        {
+          "text": "Asgard"
+        },
+        {
+          "text": "Helheim"
+        },
+        {
+          "text": "Midgard"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "my38",
+      "text": "On pesait le cœur du défunt contre cette plume. Celle de quelle déesse ?",
+      "image": "/quiz/mythologie/my38.svg",
+      "choices": [
+        {
+          "text": "Maât"
+        },
+        {
+          "text": "Hathor"
+        },
+        {
+          "text": "Nout"
+        },
+        {
+          "text": "Isis"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "my39",
+      "text": "Qui est la reine des dieux grecs, épouse de Zeus ?",
+      "choices": [
+        {
+          "text": "Déméter"
+        },
+        {
+          "text": "Héra"
+        },
+        {
+          "text": "Artémis"
+        },
+        {
+          "text": "Aphrodite"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "my40",
+      "text": "Quel dieu égyptien règne sur le royaume des morts ?",
+      "choices": [
+        {
+          "text": "Seth"
+        },
+        {
+          "text": "Horus"
+        },
+        {
+          "text": "Osiris"
+        },
+        {
+          "text": "Rê"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "my41",
+      "text": "À quoi servaient surtout les grandes pyramides d'Égypte ?",
+      "image": "/quiz/mythologie/my41.svg",
+      "choices": [
+        {
+          "text": "Des tombeaux de pharaons"
+        },
+        {
+          "text": "Des greniers à blé"
+        },
+        {
+          "text": "Des phares"
+        },
+        {
+          "text": "Des observatoires"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "my42",
+      "text": "Quel roi transformait en or tout ce qu'il touchait ?",
+      "choices": [
+        {
+          "text": "Crésus"
+        },
+        {
+          "text": "Minos"
+        },
+        {
+          "text": "Midas"
+        },
+        {
+          "text": "Priam"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "my43",
+      "text": "Lesquels font partie des douze travaux d'Héraclès ?",
+      "choices": [
+        {
+          "text": "Le Minotaure"
+        },
+        {
+          "text": "Les écuries d'Augias"
+        },
+        {
+          "text": "La pomme de discorde"
+        },
+        {
+          "text": "Le lion de Némée"
+        },
+        {
+          "text": "La Toison d'or"
+        },
+        {
+          "text": "L'hydre de Lerne"
+        }
+      ],
+      "correct": [
+        1,
+        3,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "my44",
+      "text": "Quel héros a tué Méduse ?",
+      "choices": [
+        {
+          "text": "Thésée"
+        },
+        {
+          "text": "Persée"
+        },
+        {
+          "text": "Bellérophon"
+        },
+        {
+          "text": "Jason"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "my45",
+      "text": "Quel dieu grec est souvent représenté coiffé de cette couronne ?",
+      "image": "/quiz/mythologie/my45.svg",
+      "choices": [
+        {
+          "text": "Arès"
+        },
+        {
+          "text": "Hadès"
+        },
+        {
+          "text": "Poséidon"
+        },
+        {
+          "text": "Apollon"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "my46",
+      "text": "Quel Titan porte la voûte du ciel sur ses épaules ?",
+      "choices": [
+        {
+          "text": "Hypérion"
+        },
+        {
+          "text": "Océan"
+        },
+        {
+          "text": "Atlas"
+        },
+        {
+          "text": "Cronos"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "my47",
+      "text": "Lesquels sont des créatures de la mythologie nordique ?",
+      "choices": [
+        {
+          "text": "Jörmungand"
+        },
+        {
+          "text": "Sleipnir"
+        },
+        {
+          "text": "La Chimère"
+        },
+        {
+          "text": "Cerbère"
+        },
+        {
+          "text": "Pégase"
+        },
+        {
+          "text": "Fenrir"
+        }
+      ],
+      "correct": [
+        0,
+        1,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "my48",
+      "text": "À qui attribue-t-on traditionnellement l'Odyssée ?",
+      "choices": [
+        {
+          "text": "Virgile"
+        },
+        {
+          "text": "Ovide"
+        },
+        {
+          "text": "Sophocle"
+        },
+        {
+          "text": "Homère"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "my49",
+      "text": "Comment s'appelle cet arbre géant qui relie les neuf mondes nordiques ?",
+      "image": "/quiz/mythologie/my49.svg",
+      "choices": [
+        {
+          "text": "Ragnarök"
+        },
+        {
+          "text": "Yggdrasil"
+        },
+        {
+          "text": "Valhalla"
+        },
+        {
+          "text": "Bifröst"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "my50",
+      "text": "Quel dieu grec est le messager des dieux ?",
+      "choices": [
+        {
+          "text": "Hermès"
+        },
+        {
+          "text": "Dionysos"
+        },
+        {
+          "text": "Arès"
+        },
+        {
+          "text": "Hadès"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "my51",
+      "text": "Quel jeune homme est tombé amoureux de son propre reflet ?",
+      "choices": [
+        {
+          "text": "Narcisse"
+        },
+        {
+          "text": "Pâris"
+        },
+        {
+          "text": "Adonis"
+        },
+        {
+          "text": "Icare"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "my52",
+      "text": "Lesquelles sont des Muses ?",
+      "choices": [
+        {
+          "text": "Ariane"
+        },
+        {
+          "text": "Clio"
+        },
+        {
+          "text": "Pandore"
+        },
+        {
+          "text": "Hélène"
+        },
+        {
+          "text": "Érato"
+        },
+        {
+          "text": "Uranie"
+        }
+      ],
+      "correct": [
+        1,
+        4,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "my53",
+      "text": "Qui s'est brûlé les ailes en volant trop près du soleil ?",
+      "choices": [
+        {
+          "text": "Phaéton"
+        },
+        {
+          "text": "Dédale"
+        },
+        {
+          "text": "Thésée"
+        },
+        {
+          "text": "Icare"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "my54",
+      "text": "Quel héros athénien a vaincu le Minotaure dans ce labyrinthe ?",
+      "image": "/quiz/mythologie/my54.svg",
+      "choices": [
+        {
+          "text": "Héraclès"
+        },
+        {
+          "text": "Jason"
+        },
+        {
+          "text": "Thésée"
+        },
+        {
+          "text": "Persée"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "my55",
+      "text": "Quel prince troyen a enlevé la belle Hélène ?",
+      "choices": [
+        {
+          "text": "Hector"
+        },
+        {
+          "text": "Pâris"
+        },
+        {
+          "text": "Énée"
+        },
+        {
+          "text": "Priam"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "my56",
+      "text": "Lesquels sont des attributs de dieux grecs ?",
+      "choices": [
+        {
+          "text": "Trident",
+          "image": "/quiz/mythologie/my56-1.svg"
+        },
+        {
+          "text": "Croix ansée",
+          "image": "/quiz/mythologie/my56-2.svg"
+        },
+        {
+          "text": "Foudre",
+          "image": "/quiz/mythologie/my56-3.svg"
+        },
+        {
+          "text": "Marteau",
+          "image": "/quiz/mythologie/my56-4.svg"
+        }
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "multiple": true,
+      "seconds": 30
+    },
+    {
+      "id": "my57",
+      "text": "Quelle déesse égyptienne est représentée avec une tête de chat ?",
+      "choices": [
+        {
+          "text": "Hathor"
+        },
+        {
+          "text": "Bastet"
+        },
+        {
+          "text": "Nout"
+        },
+        {
+          "text": "Isis"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "my58",
+      "text": "Quelle ville a été prise grâce à cette ruse grecque ?",
+      "image": "/quiz/mythologie/my58.svg",
+      "choices": [
+        {
+          "text": "Sparte"
+        },
+        {
+          "text": "Athènes"
+        },
+        {
+          "text": "Troie"
+        },
+        {
+          "text": "Thèbes"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "my59",
+      "text": "Quel héros met dix ans à rentrer à Ithaque après la guerre de Troie ?",
+      "choices": [
+        {
+          "text": "Énée"
+        },
+        {
+          "text": "Agamemnon"
+        },
+        {
+          "text": "Hector"
+        },
+        {
+          "text": "Ulysse"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "my60",
+      "text": "Quelle déesse grecque de la chasse est associée à cet arc ?",
+      "image": "/quiz/mythologie/my60.svg",
+      "choices": [
+        {
+          "text": "Artémis"
+        },
+        {
+          "text": "Aphrodite"
+        },
+        {
+          "text": "Héra"
+        },
+        {
+          "text": "Déméter"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "my61",
+      "text": "Quel jour de la semaine doit son nom au dieu Mars ?",
+      "choices": [
+        {
+          "text": "Mercredi"
+        },
+        {
+          "text": "Samedi"
+        },
+        {
+          "text": "Mardi"
+        },
+        {
+          "text": "Vendredi"
+        },
+        {
+          "text": "Lundi"
+        },
+        {
+          "text": "Jeudi"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "my62",
+      "text": "Lesquels sont des symboles de l'Égypte antique ?",
+      "choices": [
+        {
+          "text": "Marteau de Thor",
+          "image": "/quiz/mythologie/my62-1.svg"
+        },
+        {
+          "text": "Croix ansée",
+          "image": "/quiz/mythologie/my62-2.svg"
+        },
+        {
+          "text": "Trident",
+          "image": "/quiz/mythologie/my62-3.svg"
+        },
+        {
+          "text": "Pyramide",
+          "image": "/quiz/mythologie/my62-4.svg"
+        },
+        {
+          "text": "Couronne de lauriers",
+          "image": "/quiz/mythologie/my62-5.svg"
+        },
+        {
+          "text": "Œil d'Horus",
+          "image": "/quiz/mythologie/my62-6.svg"
+        }
+      ],
+      "correct": [
+        1,
+        3,
+        5
+      ],
+      "multiple": true,
+      "seconds": 30
+    },
+    {
+      "id": "my63",
+      "text": "Quel est le nom romain d'Hadès, dieu des Enfers ?",
+      "choices": [
+        {
+          "text": "Pluton"
+        },
+        {
+          "text": "Neptune"
+        },
+        {
+          "text": "Saturne"
+        },
+        {
+          "text": "Vulcain"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "my64",
+      "text": "Lequel de ces dieux est égyptien ?",
+      "choices": [
+        {
+          "text": "Odin"
+        },
+        {
+          "text": "Mars"
+        },
+        {
+          "text": "Thor"
+        },
+        {
+          "text": "Horus"
+        },
+        {
+          "text": "Zeus"
+        },
+        {
+          "text": "Poséidon"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "my65",
+      "text": "Ce bâton à un seul serpent est l'emblème de quel dieu de la médecine ?",
+      "image": "/quiz/mythologie/my65.svg",
+      "choices": [
+        {
+          "text": "Hadès"
+        },
+        {
+          "text": "Asclépios"
+        },
+        {
+          "text": "Arès"
+        },
+        {
+          "text": "Dionysos"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "my66",
+      "text": "Quelle planète porte le nom du dieu romain de la guerre ?",
+      "choices": [
+        {
+          "text": "Jupiter"
+        },
+        {
+          "text": "Mars"
+        },
+        {
+          "text": "Vénus"
+        },
+        {
+          "text": "Mercure"
+        },
+        {
+          "text": "Neptune"
+        },
+        {
+          "text": "Saturne"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "my67",
+      "text": "Lesquels de ces mois portent le nom d'un dieu romain ?",
+      "choices": [
+        {
+          "text": "Septembre"
+        },
+        {
+          "text": "Octobre"
+        },
+        {
+          "text": "Janvier"
+        },
+        {
+          "text": "Mars"
+        }
+      ],
+      "correct": [
+        2,
+        3
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "my68",
+      "text": "Du nom de quel dieu vient le mot « panique » ?",
+      "choices": [
+        {
+          "text": "Hermès"
+        },
+        {
+          "text": "Apollon"
+        },
+        {
+          "text": "Pan"
+        },
+        {
+          "text": "Dionysos"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "my69",
+      "text": "Quel dieu égyptien du soleil est souvent coiffé de ce disque ?",
+      "image": "/quiz/mythologie/my69.svg",
+      "choices": [
+        {
+          "text": "Anubis"
+        },
+        {
+          "text": "Thot"
+        },
+        {
+          "text": "Seth"
+        },
+        {
+          "text": "Rê"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "my70",
+      "text": "Quel dieu romain à deux visages a donné son nom à janvier ?",
+      "choices": [
+        {
+          "text": "Janus"
+        },
+        {
+          "text": "Saturne"
+        },
+        {
+          "text": "Mars"
+        },
+        {
+          "text": "Jupiter"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "my71",
+      "text": "Quel dieu grec est associé au vin et à la fête ?",
+      "choices": [
+        {
+          "text": "Arès"
+        },
+        {
+          "text": "Dionysos"
+        },
+        {
+          "text": "Apollon"
+        },
+        {
+          "text": "Hermès"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "my72",
+      "text": "Lesquels sont des fils de Zeus ?",
+      "choices": [
+        {
+          "text": "Poséidon"
+        },
+        {
+          "text": "Hadès"
+        },
+        {
+          "text": "Hermès"
+        },
+        {
+          "text": "Cronos"
+        },
+        {
+          "text": "Apollon"
+        },
+        {
+          "text": "Arès"
+        }
+      ],
+      "correct": [
+        2,
+        4,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "my73",
+      "text": "Que signifie « être dans les bras de Morphée » ?",
+      "choices": [
+        {
+          "text": "Être amoureux"
+        },
+        {
+          "text": "Avoir peur"
+        },
+        {
+          "text": "Être en colère"
+        },
+        {
+          "text": "Dormir"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "my74",
+      "text": "Quelle déesse a lancé cette pomme « à la plus belle » à un banquet ?",
+      "image": "/quiz/mythologie/my74.svg",
+      "choices": [
+        {
+          "text": "Héra"
+        },
+        {
+          "text": "Athéna"
+        },
+        {
+          "text": "Éris"
+        },
+        {
+          "text": "Déméter"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "my75",
+      "text": "Combien de travaux Héraclès a-t-il accomplis ?",
+      "choices": [
+        {
+          "text": "5"
+        },
+        {
+          "text": "10"
+        },
+        {
+          "text": "7"
+        },
+        {
+          "text": "9"
+        },
+        {
+          "text": "3"
+        },
+        {
+          "text": "12"
+        }
+      ],
+      "correct": [
+        5
+      ],
+      "seconds": 20
+    }
+  ]
+}

@@ -1,0 +1,1709 @@
+{
+  "id": "musique",
+  "name": "Musique",
+  "emoji": "🎵",
+  "hue": 40,
+  "category": "Populaires",
+  "questions": [
+    {
+      "id": "mu01",
+      "text": "Une guitare classique possède six cordes.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "mu02",
+      "text": "Combien de notes compte la gamme de do majeur (do, ré, mi…) ?",
+      "choices": [
+        {
+          "text": "Cinq"
+        },
+        {
+          "text": "Six"
+        },
+        {
+          "text": "Sept"
+        },
+        {
+          "text": "Huit"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "mu03",
+      "text": "À quelle famille d'instruments appartient celui-ci ?",
+      "image": "/quiz/musique/mu03.svg",
+      "choices": [
+        {
+          "text": "Les vents"
+        },
+        {
+          "text": "Les cordes"
+        },
+        {
+          "text": "Les percussions"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 17
+    },
+    {
+      "id": "mu04",
+      "text": "Lesquels de ces instruments sont des instruments à vent ?",
+      "choices": [
+        {
+          "text": "Hautbois"
+        },
+        {
+          "text": "Violoncelle"
+        },
+        {
+          "text": "Flûte"
+        },
+        {
+          "text": "Harpe"
+        },
+        {
+          "text": "Trompette"
+        },
+        {
+          "text": "Timbales"
+        }
+      ],
+      "correct": [
+        0,
+        2,
+        4
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "mu05",
+      "text": "Combien de cordes possède un violon ?",
+      "choices": [
+        {
+          "text": "3"
+        },
+        {
+          "text": "4"
+        },
+        {
+          "text": "5"
+        },
+        {
+          "text": "6"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "mu06",
+      "text": "Qui a composé « La Flûte enchantée » ?",
+      "choices": [
+        {
+          "text": "Bach"
+        },
+        {
+          "text": "Beethoven"
+        },
+        {
+          "text": "Mozart"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "mu07",
+      "text": "Comment s'appelle cette note ?",
+      "image": "/quiz/musique/mu07.svg",
+      "choices": [
+        {
+          "text": "Une croche"
+        },
+        {
+          "text": "Une ronde"
+        },
+        {
+          "text": "Une noire"
+        },
+        {
+          "text": "Une blanche"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "mu08",
+      "text": "Dans un piano, des marteaux frappent des cordes pour produire le son.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "mu09",
+      "text": "Quel compositeur a écrit « Les Quatre Saisons » ?",
+      "choices": [
+        {
+          "text": "Ravel"
+        },
+        {
+          "text": "Debussy"
+        },
+        {
+          "text": "Vivaldi"
+        },
+        {
+          "text": "Chopin"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "mu10",
+      "text": "Lesquels de ces groupes sont britanniques ?",
+      "choices": [
+        {
+          "text": "The Rolling Stones"
+        },
+        {
+          "text": "ABBA"
+        },
+        {
+          "text": "Queen"
+        },
+        {
+          "text": "The Beatles"
+        },
+        {
+          "text": "Metallica"
+        },
+        {
+          "text": "Nirvana"
+        }
+      ],
+      "correct": [
+        0,
+        2,
+        3
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "mu11",
+      "text": "Lequel de ces instruments se joue avec un archet ?",
+      "choices": [
+        {
+          "image": "/quiz/musique/mu11-a.svg"
+        },
+        {
+          "image": "/quiz/musique/mu11-b.svg"
+        },
+        {
+          "image": "/quiz/musique/mu11-c.svg"
+        },
+        {
+          "image": "/quiz/musique/mu11-d.svg"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "mu12",
+      "text": "Combien de lignes compte une portée ?",
+      "choices": [
+        {
+          "text": "4"
+        },
+        {
+          "text": "5"
+        },
+        {
+          "text": "6"
+        },
+        {
+          "text": "7"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "mu13",
+      "text": "Comment s'appelle cet ensemble de lignes sur lequel s'écrit la musique ?",
+      "image": "/quiz/musique/mu13.svg",
+      "choices": [
+        {
+          "text": "La mesure"
+        },
+        {
+          "text": "La portée"
+        },
+        {
+          "text": "La gamme"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 17
+    },
+    {
+      "id": "mu14",
+      "text": "Que signifie « forte » sur une partition ?",
+      "choices": [
+        {
+          "text": "Doux"
+        },
+        {
+          "text": "Fort"
+        },
+        {
+          "text": "Vite"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "mu15",
+      "text": "Lesquels de ces mots indiquent une vitesse (un tempo) ?",
+      "choices": [
+        {
+          "text": "Piano"
+        },
+        {
+          "text": "Andante"
+        },
+        {
+          "text": "Crescendo"
+        },
+        {
+          "text": "Forte"
+        },
+        {
+          "text": "Adagio"
+        },
+        {
+          "text": "Allegro"
+        }
+      ],
+      "correct": [
+        1,
+        4,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "mu16",
+      "text": "Quel instrument jouait Louis Armstrong ?",
+      "choices": [
+        {
+          "text": "La clarinette"
+        },
+        {
+          "text": "Le trombone"
+        },
+        {
+          "text": "Le saxophone"
+        },
+        {
+          "text": "La trompette"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "mu17",
+      "text": "Combien de touches noires voit-on sur cette octave de piano ?",
+      "image": "/quiz/musique/mu17.svg",
+      "choices": [
+        {
+          "text": "4"
+        },
+        {
+          "text": "5"
+        },
+        {
+          "text": "6"
+        },
+        {
+          "text": "7"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "mu18",
+      "text": "Mozart est né dans la ville de Salzbourg.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "mu19",
+      "text": "Quel groupe a chanté « Hey Jude » ?",
+      "choices": [
+        {
+          "text": "Pink Floyd"
+        },
+        {
+          "text": "Queen"
+        },
+        {
+          "text": "The Who"
+        },
+        {
+          "text": "Led Zeppelin"
+        },
+        {
+          "text": "ABBA"
+        },
+        {
+          "text": "The Beatles"
+        }
+      ],
+      "correct": [
+        5
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "mu20",
+      "text": "Lesquels de ces artistes sont des compositeurs ?",
+      "choices": [
+        {
+          "text": "Chopin"
+        },
+        {
+          "text": "Molière"
+        },
+        {
+          "text": "Picasso"
+        },
+        {
+          "text": "Vivaldi"
+        }
+      ],
+      "correct": [
+        0,
+        3
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "mu21",
+      "text": "Lesquels de ces instruments sont des percussions ?",
+      "choices": [
+        {
+          "image": "/quiz/musique/mu21-a.svg"
+        },
+        {
+          "image": "/quiz/musique/mu21-b.svg"
+        },
+        {
+          "image": "/quiz/musique/mu21-c.svg"
+        },
+        {
+          "image": "/quiz/musique/mu21-d.svg"
+        }
+      ],
+      "correct": [
+        2,
+        3
+      ],
+      "multiple": true,
+      "seconds": 30
+    },
+    {
+      "id": "mu22",
+      "text": "Quel genre musical est né à La Nouvelle-Orléans ?",
+      "choices": [
+        {
+          "text": "Le jazz"
+        },
+        {
+          "text": "Le reggae"
+        },
+        {
+          "text": "La salsa"
+        },
+        {
+          "text": "La techno"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "mu23",
+      "text": "Quel pays est le berceau de la samba ?",
+      "choices": [
+        {
+          "text": "Le Mexique"
+        },
+        {
+          "text": "Cuba"
+        },
+        {
+          "text": "Le Brésil"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "mu24",
+      "text": "Lesquels de ces artistes sont français ?",
+      "choices": [
+        {
+          "text": "Édith Piaf"
+        },
+        {
+          "text": "Shakira"
+        },
+        {
+          "text": "Adele"
+        },
+        {
+          "text": "Johnny Hallyday"
+        },
+        {
+          "text": "Bob Marley"
+        },
+        {
+          "text": "Daft Punk"
+        }
+      ],
+      "correct": [
+        0,
+        3,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "mu25",
+      "text": "Combien de temps dure cette note dans une mesure à quatre temps ?",
+      "image": "/quiz/musique/mu25.svg",
+      "choices": [
+        {
+          "text": "1 temps"
+        },
+        {
+          "text": "2 temps"
+        },
+        {
+          "text": "3 temps"
+        },
+        {
+          "text": "4 temps"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "mu26",
+      "text": "Combien de touches compte un piano standard ?",
+      "choices": [
+        {
+          "text": "66"
+        },
+        {
+          "text": "76"
+        },
+        {
+          "text": "88"
+        },
+        {
+          "text": "96"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "mu27",
+      "text": "Le violoncelle est plus grand que le violon.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "mu28",
+      "text": "Qui est surnommée « la Môme » ?",
+      "choices": [
+        {
+          "text": "Mireille Mathieu"
+        },
+        {
+          "text": "Dalida"
+        },
+        {
+          "text": "Édith Piaf"
+        },
+        {
+          "text": "Barbara"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "mu29",
+      "text": "Lesquels de ces mots sont des noms de notes ?",
+      "choices": [
+        {
+          "text": "Fa"
+        },
+        {
+          "text": "Ré"
+        },
+        {
+          "text": "Mu"
+        },
+        {
+          "text": "Do"
+        },
+        {
+          "text": "Si"
+        },
+        {
+          "text": "Zi"
+        }
+      ],
+      "correct": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "mu30",
+      "text": "Que fait ce signe placé devant une note ?",
+      "image": "/quiz/musique/mu30.svg",
+      "choices": [
+        {
+          "text": "Il la monte d'un demi-ton"
+        },
+        {
+          "text": "Il la baisse d'un demi-ton"
+        },
+        {
+          "text": "Il la rend plus longue"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 17
+    },
+    {
+      "id": "mu31",
+      "text": "Qui a composé « Le Carnaval des animaux » ?",
+      "choices": [
+        {
+          "text": "Fauré"
+        },
+        {
+          "text": "Ravel"
+        },
+        {
+          "text": "Saint-Saëns"
+        },
+        {
+          "text": "Bizet"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "mu32",
+      "text": "Qui a composé « Le Boléro » ?",
+      "choices": [
+        {
+          "text": "Satie"
+        },
+        {
+          "text": "Ravel"
+        },
+        {
+          "text": "Bizet"
+        },
+        {
+          "text": "Debussy"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "mu33",
+      "text": "Lesquels de ces artistes ont été membres des Beatles ?",
+      "choices": [
+        {
+          "text": "John Lennon"
+        },
+        {
+          "text": "Mick Jagger"
+        },
+        {
+          "text": "Ringo Starr"
+        },
+        {
+          "text": "Freddie Mercury"
+        }
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "mu34",
+      "text": "Comment appelle-t-on ce support sonore à sillons ?",
+      "image": "/quiz/musique/mu34.svg",
+      "choices": [
+        {
+          "text": "Un CD"
+        },
+        {
+          "text": "Un disque vinyle"
+        },
+        {
+          "text": "Une cassette"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 17
+    },
+    {
+      "id": "mu35",
+      "text": "Qui est surnommé « le roi de la pop » ?",
+      "choices": [
+        {
+          "text": "Elvis Presley"
+        },
+        {
+          "text": "Michael Jackson"
+        },
+        {
+          "text": "Justin Timberlake"
+        },
+        {
+          "text": "Prince"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "mu36",
+      "text": "Quel instrument à clavier fonctionne avec des tuyaux ?",
+      "choices": [
+        {
+          "text": "Le clavecin"
+        },
+        {
+          "text": "L'accordéon"
+        },
+        {
+          "text": "L'orgue"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "mu37",
+      "text": "Une voix de soprano est plus grave qu'une voix de basse.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "mu38",
+      "text": "Lesquelles de ces voix existent en chant ?",
+      "choices": [
+        {
+          "text": "Basse"
+        },
+        {
+          "text": "Ténor"
+        },
+        {
+          "text": "Soprano"
+        },
+        {
+          "text": "Ukulélé"
+        },
+        {
+          "text": "Hautbois"
+        },
+        {
+          "text": "Alto"
+        }
+      ],
+      "correct": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "mu39",
+      "text": "Comment s'appelle cet instrument en cuivre ?",
+      "image": "/quiz/musique/mu39.svg",
+      "choices": [
+        {
+          "text": "Un saxophone"
+        },
+        {
+          "text": "Une trompette"
+        },
+        {
+          "text": "Un cor"
+        },
+        {
+          "text": "Une clarinette"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "mu40",
+      "text": "Dans quel pays est né l'opéra, vers 1600 ?",
+      "choices": [
+        {
+          "text": "La France"
+        },
+        {
+          "text": "L'Italie"
+        },
+        {
+          "text": "L'Allemagne"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "mu41",
+      "text": "Lesquels de ces instruments ont un clavier ?",
+      "choices": [
+        {
+          "text": "Harpe"
+        },
+        {
+          "text": "Violoncelle"
+        },
+        {
+          "text": "Clavecin"
+        },
+        {
+          "text": "Orgue"
+        }
+      ],
+      "correct": [
+        2,
+        3
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "mu42",
+      "text": "Combien de musiciens compte un quatuor à cordes ?",
+      "choices": [
+        {
+          "text": "3"
+        },
+        {
+          "text": "4"
+        },
+        {
+          "text": "5"
+        },
+        {
+          "text": "6"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "mu43",
+      "text": "À quoi sert cet objet à balancier ?",
+      "image": "/quiz/musique/mu43.svg",
+      "choices": [
+        {
+          "text": "À accorder les cordes"
+        },
+        {
+          "text": "À amplifier le son"
+        },
+        {
+          "text": "À marquer le tempo"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 17
+    },
+    {
+      "id": "mu44",
+      "text": "Quel instrument à cordes est le plus grave de la famille du violon ?",
+      "choices": [
+        {
+          "text": "Le violon"
+        },
+        {
+          "text": "L'alto"
+        },
+        {
+          "text": "La contrebasse"
+        },
+        {
+          "text": "Le violoncelle"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "mu45",
+      "text": "Lesquels de ces instruments se jouent avec un archet ?",
+      "choices": [
+        {
+          "text": "Harpe"
+        },
+        {
+          "text": "Guitare"
+        },
+        {
+          "text": "Alto"
+        },
+        {
+          "text": "Piano"
+        },
+        {
+          "text": "Violon"
+        },
+        {
+          "text": "Violoncelle"
+        }
+      ],
+      "correct": [
+        2,
+        4,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "mu46",
+      "text": "Dans quel pays est né le flamenco ?",
+      "choices": [
+        {
+          "text": "Le Portugal"
+        },
+        {
+          "text": "L'Espagne"
+        },
+        {
+          "text": "Le Mexique"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "mu47",
+      "text": "Quel est cet instrument à cordes pincées, très grand ?",
+      "image": "/quiz/musique/mu47.svg",
+      "choices": [
+        {
+          "text": "Une harpe"
+        },
+        {
+          "text": "Un accordéon"
+        },
+        {
+          "text": "Un banjo"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 17
+    },
+    {
+      "id": "mu48",
+      "text": "Le saxophone a été inventé par Adolphe Sax.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "mu49",
+      "text": "Qui a composé « L'Ode à la joie » (9e symphonie) ?",
+      "choices": [
+        {
+          "text": "Schubert"
+        },
+        {
+          "text": "Brahms"
+        },
+        {
+          "text": "Mozart"
+        },
+        {
+          "text": "Beethoven"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "mu50",
+      "text": "Lesquels de ces mots désignent des groupes de musiciens ?",
+      "choices": [
+        {
+          "text": "Salade"
+        },
+        {
+          "text": "Bouquet"
+        },
+        {
+          "text": "Orchestre"
+        },
+        {
+          "text": "Trio"
+        },
+        {
+          "text": "Quatuor"
+        },
+        {
+          "text": "Fanfare"
+        }
+      ],
+      "correct": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "mu51",
+      "text": "Comment s'appelle ce silence ?",
+      "image": "/quiz/musique/mu51.svg",
+      "choices": [
+        {
+          "text": "Un soupir"
+        },
+        {
+          "text": "Une pause"
+        },
+        {
+          "text": "Un point d'orgue"
+        },
+        {
+          "text": "Une demi-pause"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "mu52",
+      "text": "Avec quoi un chef d'orchestre dirige-t-il parfois ?",
+      "choices": [
+        {
+          "text": "Un archet"
+        },
+        {
+          "text": "Une baguette"
+        },
+        {
+          "text": "Un plectre"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "mu53",
+      "text": "Lesquels de ces compositeurs sont nés en Allemagne ?",
+      "choices": [
+        {
+          "text": "Chopin"
+        },
+        {
+          "text": "Bach"
+        },
+        {
+          "text": "Beethoven"
+        },
+        {
+          "text": "Debussy"
+        }
+      ],
+      "correct": [
+        1,
+        2
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "mu54",
+      "text": "Que signifie « a cappella » ?",
+      "choices": [
+        {
+          "text": "Avec un orchestre"
+        },
+        {
+          "text": "Très rapidement"
+        },
+        {
+          "text": "Sans instruments"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "mu55",
+      "text": "Lequel de ces instruments se joue en soufflant ?",
+      "choices": [
+        {
+          "image": "/quiz/musique/mu55-a.svg"
+        },
+        {
+          "image": "/quiz/musique/mu55-b.svg"
+        },
+        {
+          "image": "/quiz/musique/mu55-c.svg"
+        },
+        {
+          "image": "/quiz/musique/mu55-d.svg"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "mu56",
+      "text": "Quel est le nom de cet instrument fait de lames de couleurs ?",
+      "image": "/quiz/musique/mu56.svg",
+      "choices": [
+        {
+          "text": "Un xylophone"
+        },
+        {
+          "text": "Un banjo"
+        },
+        {
+          "text": "Une harpe"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 17
+    },
+    {
+      "id": "mu57",
+      "text": "Quel pays est celui du groupe ABBA ?",
+      "choices": [
+        {
+          "text": "Le Danemark"
+        },
+        {
+          "text": "La Norvège"
+        },
+        {
+          "text": "La Finlande"
+        },
+        {
+          "text": "La Suède"
+        },
+        {
+          "text": "Les Pays-Bas"
+        },
+        {
+          "text": "L'Islande"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "mu58",
+      "text": "Le tambour fait partie de la famille des cuivres.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "mu59",
+      "text": "Dans quelle ville se trouve l'Opéra Garnier ?",
+      "choices": [
+        {
+          "text": "Paris"
+        },
+        {
+          "text": "Vienne"
+        },
+        {
+          "text": "Lyon"
+        },
+        {
+          "text": "Milan"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "mu60",
+      "text": "Lesquels de ces instruments sont des cuivres ?",
+      "choices": [
+        {
+          "text": "Flûte"
+        },
+        {
+          "text": "Trombone"
+        },
+        {
+          "text": "Clarinette"
+        },
+        {
+          "text": "Trompette"
+        },
+        {
+          "text": "Hautbois"
+        },
+        {
+          "text": "Cor"
+        }
+      ],
+      "correct": [
+        1,
+        3,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "mu61",
+      "text": "Par rapport à la première note, la seconde dure…",
+      "image": "/quiz/musique/mu61.svg",
+      "choices": [
+        {
+          "text": "Le double"
+        },
+        {
+          "text": "La moitié"
+        },
+        {
+          "text": "Le quart"
+        },
+        {
+          "text": "Le même temps"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "mu62",
+      "text": "Quel genre musical est associé à Bob Marley ?",
+      "choices": [
+        {
+          "text": "L'opéra"
+        },
+        {
+          "text": "Le rock"
+        },
+        {
+          "text": "Le reggae"
+        },
+        {
+          "text": "La country"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "mu63",
+      "text": "Lesquels de ces mots sont des signes de la partition ?",
+      "choices": [
+        {
+          "text": "Dièse"
+        },
+        {
+          "text": "Fenêtre"
+        },
+        {
+          "text": "Poteau"
+        },
+        {
+          "text": "Bémol"
+        }
+      ],
+      "correct": [
+        0,
+        3
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "mu64",
+      "text": "Combien de touches blanches compte une octave de piano ?",
+      "choices": [
+        {
+          "text": "5"
+        },
+        {
+          "text": "7"
+        },
+        {
+          "text": "8"
+        },
+        {
+          "text": "12"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "mu65",
+      "text": "Comment s'appelle ce petit objet qui sert à gratter les cordes ?",
+      "image": "/quiz/musique/mu65.svg",
+      "choices": [
+        {
+          "text": "Une baguette"
+        },
+        {
+          "text": "Un médiator"
+        },
+        {
+          "text": "Un archet"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 17
+    },
+    {
+      "id": "mu66",
+      "text": "Une symphonie est généralement jouée par un orchestre.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "mu67",
+      "text": "Quel est le prénom de Chopin ?",
+      "choices": [
+        {
+          "text": "Wolfgang"
+        },
+        {
+          "text": "Frédéric"
+        },
+        {
+          "text": "Ludwig"
+        },
+        {
+          "text": "Johann"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "mu68",
+      "text": "Lesquels de ces artistes sont américains ?",
+      "choices": [
+        {
+          "text": "Madonna"
+        },
+        {
+          "text": "Elvis Presley"
+        },
+        {
+          "text": "Ed Sheeran"
+        },
+        {
+          "text": "Michael Jackson"
+        },
+        {
+          "text": "Stromae"
+        },
+        {
+          "text": "Adele"
+        }
+      ],
+      "correct": [
+        0,
+        1,
+        3
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "mu69",
+      "text": "Que fait un DJ ?",
+      "choices": [
+        {
+          "text": "Il dirige un orchestre"
+        },
+        {
+          "text": "Il mixe des morceaux"
+        },
+        {
+          "text": "Il fabrique des instruments"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "mu70",
+      "text": "Quel instrument à cordes pincées voit-on ici ?",
+      "image": "/quiz/musique/mu70.svg",
+      "choices": [
+        {
+          "text": "Un violon"
+        },
+        {
+          "text": "Une harpe"
+        },
+        {
+          "text": "Un banjo"
+        },
+        {
+          "text": "Une guitare"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "mu71",
+      "text": "Quelle note donne le diapason ?",
+      "choices": [
+        {
+          "text": "Do"
+        },
+        {
+          "text": "Ré"
+        },
+        {
+          "text": "La"
+        },
+        {
+          "text": "Sol"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "mu72",
+      "text": "Lesquels de ces instruments ont des cordes pincées ?",
+      "choices": [
+        {
+          "text": "Guitare"
+        },
+        {
+          "text": "Trompette"
+        },
+        {
+          "text": "Harpe"
+        },
+        {
+          "text": "Flûte"
+        }
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "mu73",
+      "text": "Qui a chanté « Aux Champs-Élysées » ?",
+      "choices": [
+        {
+          "text": "Joe Dassin"
+        },
+        {
+          "text": "Charles Aznavour"
+        },
+        {
+          "text": "Claude François"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "mu74",
+      "text": "Comment s'appelle cet instrument à jingles ?",
+      "image": "/quiz/musique/mu74.svg",
+      "choices": [
+        {
+          "text": "Un triangle"
+        },
+        {
+          "text": "Des castagnettes"
+        },
+        {
+          "text": "Un tambourin"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 17
+    },
+    {
+      "id": "mu75",
+      "text": "Combien de cordes compte cette guitare basse ?",
+      "image": "/quiz/musique/mu75.svg",
+      "choices": [
+        {
+          "text": "2"
+        },
+        {
+          "text": "4"
+        },
+        {
+          "text": "6"
+        },
+        {
+          "text": "8"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "mu76",
+      "text": "Que veut dire « crescendo » ?",
+      "choices": [
+        {
+          "text": "De plus en plus doux"
+        },
+        {
+          "text": "De plus en plus fort"
+        },
+        {
+          "text": "De plus en plus vite"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 12
+    }
+  ]
+}

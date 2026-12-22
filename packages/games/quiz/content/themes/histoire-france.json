@@ -1,0 +1,1739 @@
+{
+  "id": "histoire-france",
+  "name": "Histoire de France",
+  "emoji": "🏰",
+  "hue": 10,
+  "category": "Culture et loisirs",
+  "questions": [
+    {
+      "id": "hf01",
+      "text": "Vercingétorix a affronté Jules César à Alésia.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "hf02",
+      "text": "Cet emblème doré sur fond bleu ornait les armes de quel régime ?",
+      "image": "/quiz/histoire-france/hf02.svg",
+      "choices": [
+        {
+          "text": "Le Second Empire"
+        },
+        {
+          "text": "La monarchie française"
+        },
+        {
+          "text": "La Ire République"
+        },
+        {
+          "text": "La IIIe République"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "hf03",
+      "text": "Lesquels sont des rois de France ?",
+      "choices": [
+        {
+          "text": "Vercingétorix"
+        },
+        {
+          "text": "Robespierre"
+        },
+        {
+          "text": "Henri IV"
+        },
+        {
+          "text": "Louis XIV"
+        },
+        {
+          "text": "François Ier"
+        },
+        {
+          "text": "Napoléon Ier"
+        }
+      ],
+      "correct": [
+        2,
+        3,
+        4
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "hf04",
+      "text": "Napoléon Ier est né en Corse.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "hf05",
+      "text": "Louis XVI a été guillotiné.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "hf06",
+      "text": "Quel empereur a décidé en 1806 la construction de ce monument parisien ?",
+      "image": "/quiz/histoire-france/hf06.svg",
+      "choices": [
+        {
+          "text": "Napoléon Ier"
+        },
+        {
+          "text": "Louis XIV"
+        },
+        {
+          "text": "Charlemagne"
+        },
+        {
+          "text": "Napoléon III"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "hf07",
+      "text": "Jeanne d'Arc a été brûlée à Rouen.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "hf08",
+      "text": "Lesquels ont été empereurs des Français ?",
+      "choices": [
+        {
+          "text": "Napoléon III"
+        },
+        {
+          "text": "Charles X"
+        },
+        {
+          "text": "Louis-Philippe"
+        },
+        {
+          "text": "Napoléon Ier"
+        }
+      ],
+      "correct": [
+        0,
+        3
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "hf09",
+      "text": "Clovis est le fondateur de la dynastie capétienne.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "hf10",
+      "text": "À quoi servait cet ouvrage romain, comme le pont du Gard ?",
+      "image": "/quiz/histoire-france/hf10.svg",
+      "choices": [
+        {
+          "text": "À surveiller la mer"
+        },
+        {
+          "text": "À stocker le grain"
+        },
+        {
+          "text": "À acheminer l'eau"
+        },
+        {
+          "text": "À défendre un port"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "hf11",
+      "text": "La guerre de Cent Ans a duré exactement cent ans.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "hf12",
+      "text": "Lesquels de ces monuments parisiens datent du XIXe siècle ?",
+      "choices": [
+        {
+          "text": "l'Opéra Garnier"
+        },
+        {
+          "text": "le château de Vincennes"
+        },
+        {
+          "text": "la tour Eiffel"
+        },
+        {
+          "text": "Notre-Dame"
+        },
+        {
+          "text": "le Panthéon"
+        },
+        {
+          "text": "l'Arc de triomphe"
+        }
+      ],
+      "correct": [
+        0,
+        2,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "hf13",
+      "text": "En quelle année a eu lieu la prise de la Bastille ?",
+      "choices": [
+        {
+          "text": "1792"
+        },
+        {
+          "text": "1804"
+        },
+        {
+          "text": "1789"
+        },
+        {
+          "text": "1799"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "hf14",
+      "text": "Quel style d'architecture reconnaît-on à ces arcs brisés ?",
+      "image": "/quiz/histoire-france/hf14.svg",
+      "choices": [
+        {
+          "text": "Le style classique"
+        },
+        {
+          "text": "Le style Art déco"
+        },
+        {
+          "text": "Le style roman"
+        },
+        {
+          "text": "Le style gothique"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "hf15",
+      "text": "Quel roi des Francs a été baptisé à Reims vers 500 ?",
+      "choices": [
+        {
+          "text": "Clovis"
+        },
+        {
+          "text": "Pépin le Bref"
+        },
+        {
+          "text": "Charlemagne"
+        },
+        {
+          "text": "Hugues Capet"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "hf16",
+      "text": "Lesquelles de ces batailles ont eu lieu pendant la Grande Guerre ?",
+      "choices": [
+        {
+          "text": "la Marne"
+        },
+        {
+          "text": "Waterloo"
+        },
+        {
+          "text": "Austerlitz"
+        },
+        {
+          "text": "la Somme"
+        },
+        {
+          "text": "Verdun"
+        },
+        {
+          "text": "Valmy"
+        }
+      ],
+      "correct": [
+        0,
+        3,
+        4
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "hf17",
+      "text": "En quelle année Napoléon s'est-il fait sacrer empereur ?",
+      "choices": [
+        {
+          "text": "1799"
+        },
+        {
+          "text": "1804"
+        },
+        {
+          "text": "1815"
+        },
+        {
+          "text": "1789"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "hf18",
+      "text": "Où Napoléon a-t-il été définitivement battu en 1815 ?",
+      "choices": [
+        {
+          "text": "À Austerlitz"
+        },
+        {
+          "text": "À Iéna"
+        },
+        {
+          "text": "À Trafalgar"
+        },
+        {
+          "text": "À Waterloo"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "hf19",
+      "text": "Comment s'appelle la tour principale d'un château fort ?",
+      "image": "/quiz/histoire-france/hf19.svg",
+      "choices": [
+        {
+          "text": "Le donjon"
+        },
+        {
+          "text": "Le beffroi"
+        },
+        {
+          "text": "Le clocher"
+        },
+        {
+          "text": "La poterne"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "hf20",
+      "text": "Sur quelle île Napoléon est-il mort en 1821 ?",
+      "choices": [
+        {
+          "text": "L'île d'Elbe"
+        },
+        {
+          "text": "La Corse"
+        },
+        {
+          "text": "Sainte-Hélène"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "hf21",
+      "text": "Lesquels étaient des alliés de la France en 1914 ?",
+      "choices": [
+        {
+          "text": "le Royaume-Uni"
+        },
+        {
+          "text": "la Belgique"
+        },
+        {
+          "text": "la Bulgarie"
+        },
+        {
+          "text": "l'Allemagne"
+        },
+        {
+          "text": "l'Autriche-Hongrie"
+        },
+        {
+          "text": "la Russie"
+        }
+      ],
+      "correct": [
+        0,
+        1,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "hf22",
+      "text": "Qui a battu une armée venue d'Espagne à Poitiers en 732 ?",
+      "choices": [
+        {
+          "text": "Charles Martel"
+        },
+        {
+          "text": "Pépin le Bref"
+        },
+        {
+          "text": "Clovis"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "hf23",
+      "text": "Pour quel événement cette tour de fer a-t-elle été bâtie en 1889 ?",
+      "image": "/quiz/histoire-france/hf23.svg",
+      "choices": [
+        {
+          "text": "La fin de la guerre de 1870"
+        },
+        {
+          "text": "Les Jeux olympiques"
+        },
+        {
+          "text": "Le sacre d'un empereur"
+        },
+        {
+          "text": "L'Exposition universelle"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "hf24",
+      "text": "Quelle ville Jeanne d'Arc a-t-elle délivrée en 1429 ?",
+      "choices": [
+        {
+          "text": "Paris"
+        },
+        {
+          "text": "Orléans"
+        },
+        {
+          "text": "Reims"
+        },
+        {
+          "text": "Rouen"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "hf25",
+      "text": "Lesquels de ces symboles évoquent la monarchie française ?",
+      "choices": [
+        {
+          "image": "/quiz/histoire-france/hf25-1.svg"
+        },
+        {
+          "image": "/quiz/histoire-france/hf25-2.svg"
+        },
+        {
+          "image": "/quiz/histoire-france/hf25-3.svg"
+        },
+        {
+          "image": "/quiz/histoire-france/hf25-4.svg"
+        },
+        {
+          "image": "/quiz/histoire-france/hf25-5.svg"
+        },
+        {
+          "image": "/quiz/histoire-france/hf25-6.svg"
+        }
+      ],
+      "correct": [
+        0,
+        3,
+        4
+      ],
+      "multiple": true,
+      "seconds": 30
+    },
+    {
+      "id": "hf26",
+      "text": "En quelle année a débuté la Première Guerre mondiale ?",
+      "choices": [
+        {
+          "text": "1918"
+        },
+        {
+          "text": "1912"
+        },
+        {
+          "text": "1916"
+        },
+        {
+          "text": "1914"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "hf27",
+      "text": "En quelle année s'est terminée la Seconde Guerre mondiale en Europe ?",
+      "choices": [
+        {
+          "text": "1946"
+        },
+        {
+          "text": "1944"
+        },
+        {
+          "text": "1945"
+        },
+        {
+          "text": "1943"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "hf28",
+      "text": "Qui naviguait sur ces bateaux avant de s'installer en Normandie ?",
+      "image": "/quiz/histoire-france/hf28.svg",
+      "choices": [
+        {
+          "text": "Les Sarrasins"
+        },
+        {
+          "text": "Les Vikings"
+        },
+        {
+          "text": "Les Gaulois"
+        },
+        {
+          "text": "Les Romains"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "hf29",
+      "text": "Quel jour célèbre-t-on la fête nationale française ?",
+      "choices": [
+        {
+          "text": "Le 4 juillet"
+        },
+        {
+          "text": "Le 14 juillet"
+        },
+        {
+          "text": "Le 11 novembre"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "hf30",
+      "text": "Lesquels ont été présidents de la Ve République ?",
+      "choices": [
+        {
+          "text": "Georges Pompidou"
+        },
+        {
+          "text": "Raymond Poincaré"
+        },
+        {
+          "text": "Adolphe Thiers"
+        },
+        {
+          "text": "Georges Clemenceau"
+        },
+        {
+          "text": "Jacques Chirac"
+        },
+        {
+          "text": "Charles de Gaulle"
+        }
+      ],
+      "correct": [
+        0,
+        4,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "hf31",
+      "text": "Quelle reine de France a été guillotinée en 1793 ?",
+      "choices": [
+        {
+          "text": "Anne d'Autriche"
+        },
+        {
+          "text": "Catherine de Médicis"
+        },
+        {
+          "text": "Marie-Antoinette"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "hf32",
+      "text": "Ces pierres dressées, comme à Carnac, datent de quelle période ?",
+      "image": "/quiz/histoire-france/hf32.svg",
+      "choices": [
+        {
+          "text": "L'Antiquité romaine"
+        },
+        {
+          "text": "L'époque gauloise"
+        },
+        {
+          "text": "Le Néolithique"
+        },
+        {
+          "text": "Le Moyen Âge"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "hf33",
+      "text": "Quel texte de 1789 proclame les droits des citoyens ?",
+      "choices": [
+        {
+          "text": "La Déclaration des droits"
+        },
+        {
+          "text": "La Magna Carta"
+        },
+        {
+          "text": "Le Code civil"
+        },
+        {
+          "text": "L'édit de Nantes"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "hf34",
+      "text": "Lesquels sont des châteaux de la Loire ?",
+      "choices": [
+        {
+          "text": "Fontainebleau"
+        },
+        {
+          "text": "Chambord"
+        },
+        {
+          "text": "Amboise"
+        },
+        {
+          "text": "Chenonceau"
+        },
+        {
+          "text": "Versailles"
+        },
+        {
+          "text": "Vincennes"
+        }
+      ],
+      "correct": [
+        1,
+        2,
+        3
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "hf35",
+      "text": "Quel roi a signé l'édit de Nantes en 1598 ?",
+      "choices": [
+        {
+          "text": "Louis XIII"
+        },
+        {
+          "text": "Henri IV"
+        },
+        {
+          "text": "François Ier"
+        },
+        {
+          "text": "Henri III"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "hf36",
+      "text": "Ces peintures de la grotte de Lascaux datent de...",
+      "image": "/quiz/histoire-france/hf36.svg",
+      "choices": [
+        {
+          "text": "La Préhistoire"
+        },
+        {
+          "text": "La Renaissance"
+        },
+        {
+          "text": "Le Moyen Âge"
+        },
+        {
+          "text": "L'Antiquité"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "hf37",
+      "text": "Quel roi a remporté la bataille de Marignan en 1515 ?",
+      "choices": [
+        {
+          "text": "Louis XI"
+        },
+        {
+          "text": "Charles VII"
+        },
+        {
+          "text": "Henri II"
+        },
+        {
+          "text": "François Ier"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "hf38",
+      "text": "Lesquels de ces événements ont eu lieu en 1789 ?",
+      "choices": [
+        {
+          "text": "la Déclaration des droits"
+        },
+        {
+          "text": "la bataille de Valmy"
+        },
+        {
+          "text": "la prise de la Bastille"
+        },
+        {
+          "text": "l'exécution de Louis XVI"
+        },
+        {
+          "text": "le sacre de Napoléon"
+        },
+        {
+          "text": "les États généraux"
+        }
+      ],
+      "correct": [
+        0,
+        2,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "hf39",
+      "text": "Quel château de la Loire possède un célèbre escalier à double révolution ?",
+      "choices": [
+        {
+          "text": "Chambord"
+        },
+        {
+          "text": "Chenonceau"
+        },
+        {
+          "text": "Amboise"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "hf40",
+      "text": "Quel roi de France est devenu « Saint Louis » ?",
+      "choices": [
+        {
+          "text": "Louis XI"
+        },
+        {
+          "text": "Louis IX"
+        },
+        {
+          "text": "Louis XVI"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "hf41",
+      "text": "Comment appelle-t-on cette grande fenêtre ronde des cathédrales gothiques ?",
+      "image": "/quiz/histoire-france/hf41.svg",
+      "choices": [
+        {
+          "text": "Une ogive"
+        },
+        {
+          "text": "Une rosace"
+        },
+        {
+          "text": "Un tympan"
+        },
+        {
+          "text": "Un cloître"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "hf42",
+      "text": "Quelle dynastie royale commence avec Hugues Capet en 987 ?",
+      "choices": [
+        {
+          "text": "Les Bourbons"
+        },
+        {
+          "text": "Les Carolingiens"
+        },
+        {
+          "text": "Les Capétiens"
+        },
+        {
+          "text": "Les Mérovingiens"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "hf43",
+      "text": "Lesquels étaient des rois de la dynastie des Bourbons ?",
+      "choices": [
+        {
+          "text": "Hugues Capet"
+        },
+        {
+          "text": "Henri IV"
+        },
+        {
+          "text": "Louis XIV"
+        },
+        {
+          "text": "Charlemagne"
+        }
+      ],
+      "correct": [
+        1,
+        2
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "hf44",
+      "text": "Qui a été couronné empereur à Rome en l'an 800 ?",
+      "choices": [
+        {
+          "text": "Charlemagne"
+        },
+        {
+          "text": "Clovis"
+        },
+        {
+          "text": "Hugues Capet"
+        },
+        {
+          "text": "Pépin le Bref"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "hf45",
+      "text": "Ce symbole solaire était l'emblème de quel roi ?",
+      "image": "/quiz/histoire-france/hf45.svg",
+      "choices": [
+        {
+          "text": "Charlemagne"
+        },
+        {
+          "text": "Louis IX"
+        },
+        {
+          "text": "Henri IV"
+        },
+        {
+          "text": "Louis XIV"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "hf46",
+      "text": "Qui fut le premier président de la Ve République ?",
+      "choices": [
+        {
+          "text": "René Coty"
+        },
+        {
+          "text": "Georges Pompidou"
+        },
+        {
+          "text": "Charles de Gaulle"
+        },
+        {
+          "text": "François Mitterrand"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "hf47",
+      "text": "Lesquels de ces édifices datent de l'Antiquité romaine ?",
+      "choices": [
+        {
+          "text": "le Mont-Saint-Michel"
+        },
+        {
+          "text": "le pont du Gard"
+        },
+        {
+          "text": "les arènes de Nîmes"
+        },
+        {
+          "text": "la Maison Carrée"
+        },
+        {
+          "text": "la cathédrale de Reims"
+        },
+        {
+          "text": "le château de Chambord"
+        }
+      ],
+      "correct": [
+        1,
+        2,
+        3
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "hf48",
+      "text": "En quelle année la Ve République a-t-elle été fondée ?",
+      "choices": [
+        {
+          "text": "1969"
+        },
+        {
+          "text": "1962"
+        },
+        {
+          "text": "1946"
+        },
+        {
+          "text": "1958"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "hf49",
+      "text": "En quelle année est mort Louis XIV ?",
+      "choices": [
+        {
+          "text": "1715"
+        },
+        {
+          "text": "1643"
+        },
+        {
+          "text": "1774"
+        },
+        {
+          "text": "1789"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "hf50",
+      "text": "À quel général associe-t-on cette croix en 1940 ?",
+      "image": "/quiz/histoire-france/hf50.svg",
+      "choices": [
+        {
+          "text": "Georges Clemenceau"
+        },
+        {
+          "text": "Philippe Pétain"
+        },
+        {
+          "text": "Charles de Gaulle"
+        },
+        {
+          "text": "Napoléon Bonaparte"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "hf51",
+      "text": "Quelle ville actuelle s'appelait Lugdunum à l'époque romaine ?",
+      "choices": [
+        {
+          "text": "Paris"
+        },
+        {
+          "text": "Lyon"
+        },
+        {
+          "text": "Marseille"
+        },
+        {
+          "text": "Nîmes"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "hf52",
+      "text": "Lesquels de ces monuments datent du Moyen Âge ?",
+      "choices": [
+        {
+          "image": "/quiz/histoire-france/hf52-1.svg"
+        },
+        {
+          "image": "/quiz/histoire-france/hf52-2.svg"
+        },
+        {
+          "image": "/quiz/histoire-france/hf52-3.svg"
+        },
+        {
+          "image": "/quiz/histoire-france/hf52-4.svg"
+        }
+      ],
+      "correct": [
+        1,
+        2,
+        3
+      ],
+      "multiple": true,
+      "seconds": 30
+    },
+    {
+      "id": "hf53",
+      "text": "Quel nom portait Paris à l'époque gallo-romaine ?",
+      "choices": [
+        {
+          "text": "Massalia"
+        },
+        {
+          "text": "Lugdunum"
+        },
+        {
+          "text": "Lutèce"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "hf54",
+      "text": "Ce bonnet rouge est devenu un symbole de...",
+      "image": "/quiz/histoire-france/hf54.svg",
+      "choices": [
+        {
+          "text": "La monarchie"
+        },
+        {
+          "text": "La Grande Guerre"
+        },
+        {
+          "text": "La Révolution française"
+        },
+        {
+          "text": "Le Moyen Âge"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "hf55",
+      "text": "Quel jour a été signé l'armistice de 1918 ?",
+      "choices": [
+        {
+          "text": "Le 11 novembre"
+        },
+        {
+          "text": "Le 14 juillet"
+        },
+        {
+          "text": "Le 8 mai"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "hf56",
+      "text": "Lesquels sont des figures féminines de l'histoire de France ?",
+      "choices": [
+        {
+          "text": "Catherine de Médicis"
+        },
+        {
+          "text": "Colbert"
+        },
+        {
+          "text": "Clovis"
+        },
+        {
+          "text": "Vercingétorix"
+        },
+        {
+          "text": "Jeanne d'Arc"
+        },
+        {
+          "text": "Aliénor d'Aquitaine"
+        }
+      ],
+      "correct": [
+        0,
+        4,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "hf57",
+      "text": "Dans quelle ville les rois de France étaient-ils sacrés ?",
+      "choices": [
+        {
+          "text": "Rouen"
+        },
+        {
+          "text": "Reims"
+        },
+        {
+          "text": "Amiens"
+        },
+        {
+          "text": "Chartres"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "hf58",
+      "text": "Ce casque adopté en 1915 équipait les soldats de quelle guerre ?",
+      "image": "/quiz/histoire-france/hf58.svg",
+      "choices": [
+        {
+          "text": "La Première Guerre mondiale"
+        },
+        {
+          "text": "La guerre de Cent Ans"
+        },
+        {
+          "text": "La guerre d'Algérie"
+        },
+        {
+          "text": "La guerre de 1870"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "hf59",
+      "text": "En quelle année les Françaises ont-elles voté pour la première fois ?",
+      "choices": [
+        {
+          "text": "1958"
+        },
+        {
+          "text": "1920"
+        },
+        {
+          "text": "1936"
+        },
+        {
+          "text": "1945"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "hf60",
+      "text": "Lesquels de ces événements ont eu lieu sous la IIIe République ?",
+      "choices": [
+        {
+          "text": "l'affaire Dreyfus"
+        },
+        {
+          "text": "la tour Eiffel"
+        },
+        {
+          "text": "la Première Guerre mondiale"
+        },
+        {
+          "text": "le sacre de Napoléon"
+        },
+        {
+          "text": "la prise de la Bastille"
+        },
+        {
+          "text": "l'édit de Nantes"
+        }
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "hf61",
+      "text": "Quel président a fait abolir la peine de mort en 1981 ?",
+      "choices": [
+        {
+          "text": "Georges Pompidou"
+        },
+        {
+          "text": "Jacques Chirac"
+        },
+        {
+          "text": "François Mitterrand"
+        },
+        {
+          "text": "Valéry Giscard d'Estaing"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "hf62",
+      "text": "Quel roi a été assassiné par Ravaillac en 1610 ?",
+      "choices": [
+        {
+          "text": "Henri III"
+        },
+        {
+          "text": "Henri IV"
+        },
+        {
+          "text": "Louis XIII"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "hf63",
+      "text": "Qui a inventé ce ballon, premier vol humain en 1783 ?",
+      "image": "/quiz/histoire-france/hf63.svg",
+      "choices": [
+        {
+          "text": "Louis Blériot"
+        },
+        {
+          "text": "Gustave Eiffel"
+        },
+        {
+          "text": "Les frères Lumière"
+        },
+        {
+          "text": "Les frères Montgolfier"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "hf64",
+      "text": "Qui était le principal ministre de Louis XIII ?",
+      "choices": [
+        {
+          "text": "Necker"
+        },
+        {
+          "text": "Richelieu"
+        },
+        {
+          "text": "Colbert"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "hf65",
+      "text": "Lesquels sont des symboles de la République française ?",
+      "choices": [
+        {
+          "text": "Marianne"
+        },
+        {
+          "text": "l'aigle impérial"
+        },
+        {
+          "text": "La Marseillaise"
+        },
+        {
+          "text": "la fleur de lys"
+        },
+        {
+          "text": "le drapeau tricolore"
+        },
+        {
+          "text": "le sceptre royal"
+        }
+      ],
+      "correct": [
+        0,
+        2,
+        4
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "hf66",
+      "text": "Quel ministre de Louis XIV a développé manufactures et marine ?",
+      "choices": [
+        {
+          "text": "Colbert"
+        },
+        {
+          "text": "Mazarin"
+        },
+        {
+          "text": "Necker"
+        },
+        {
+          "text": "Richelieu"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "hf67",
+      "text": "Sur quelle île de la Seine les Parisii ont-ils fondé Lutèce ?",
+      "image": "/quiz/histoire-france/hf67.svg",
+      "choices": [
+        {
+          "text": "L'île Saint-Louis"
+        },
+        {
+          "text": "L'île de la Cité"
+        },
+        {
+          "text": "L'île d'Yeu"
+        },
+        {
+          "text": "L'île de Ré"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "hf68",
+      "text": "Dans quelle région a eu lieu le débarquement du 6 juin 1944 ?",
+      "choices": [
+        {
+          "text": "La Bretagne"
+        },
+        {
+          "text": "La Normandie"
+        },
+        {
+          "text": "Le Nord"
+        },
+        {
+          "text": "La Provence"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "hf69",
+      "text": "Lesquelles sont des inventions françaises ?",
+      "choices": [
+        {
+          "text": "l'imprimerie de Gutenberg"
+        },
+        {
+          "text": "la pasteurisation"
+        },
+        {
+          "text": "le moteur Diesel"
+        },
+        {
+          "text": "la montgolfière"
+        },
+        {
+          "text": "l'ampoule d'Edison"
+        },
+        {
+          "text": "le cinématographe"
+        }
+      ],
+      "correct": [
+        1,
+        3,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "hf70",
+      "text": "Quelle bataille de 1066 est racontée par la tapisserie de Bayeux ?",
+      "choices": [
+        {
+          "text": "Hastings"
+        },
+        {
+          "text": "Azincourt"
+        },
+        {
+          "text": "Poitiers"
+        },
+        {
+          "text": "Crécy"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "hf71",
+      "text": "Quel neveu de Napoléon Ier est devenu empereur en 1852 ?",
+      "choices": [
+        {
+          "text": "Charles X"
+        },
+        {
+          "text": "Louis-Philippe"
+        },
+        {
+          "text": "Napoléon III"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "hf72",
+      "text": "Lequel de ces drapeaux est celui de la France ?",
+      "choices": [
+        {
+          "image": "/quiz/histoire-france/hf72-1.svg"
+        },
+        {
+          "image": "/quiz/histoire-france/hf72-2.svg"
+        },
+        {
+          "image": "/quiz/histoire-france/hf72-3.svg"
+        },
+        {
+          "image": "/quiz/histoire-france/hf72-4.svg"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "hf73",
+      "text": "Quel régime est proclamé en 1870 après la chute du Second Empire ?",
+      "choices": [
+        {
+          "text": "La monarchie"
+        },
+        {
+          "text": "La Ire République"
+        },
+        {
+          "text": "La IIIe République"
+        },
+        {
+          "text": "La IVe République"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "hf74",
+      "text": "Lesquels étaient des ministres de rois de France ?",
+      "choices": [
+        {
+          "text": "Colbert"
+        },
+        {
+          "text": "Richelieu"
+        },
+        {
+          "text": "Robespierre"
+        },
+        {
+          "text": "Clemenceau"
+        },
+        {
+          "text": "Mazarin"
+        },
+        {
+          "text": "Danton"
+        }
+      ],
+      "correct": [
+        0,
+        1,
+        4
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "hf75",
+      "text": "Quelle ville accueille les papes au XIVe siècle ?",
+      "choices": [
+        {
+          "text": "Lyon"
+        },
+        {
+          "text": "Toulouse"
+        },
+        {
+          "text": "Reims"
+        },
+        {
+          "text": "Avignon"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    }
+  ]
+}
