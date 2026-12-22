@@ -1,4 +1,4 @@
-import { useEffect, useRef, type ReactNode, type RefObject } from "react";
+import { useEffect, useRef, type CSSProperties, type ReactNode, type RefObject } from "react";
 
 const FOCUSABLE = 'a[href],button:not([disabled]),input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])';
 
@@ -36,17 +36,19 @@ export function useDialog<T extends HTMLElement>(onClose: () => void, initial?: 
 
 const u = (n: number) => `calc(${n} * var(--u))`;
 const backdrop = "fixed inset-0 z-50 flex items-center justify-center overflow-y-auto bg-ink/[.78] p-4";
+/** Sur les pages « ordinateur » (/play), l'échelle plafonne : sinon la fenêtre grossit avec l'écran comme sur une TV. */
+const pageScale = { "--u": "max(1px, min(.078125vw, .1388889vh, 1.05px))" } as CSSProperties;
 const dialogStyle = { gap: u(18), borderRadius: u(44), padding: `${u(32)} ${u(36)}`, maxWidth: `min(${u(680)}, 100%)`, maxHeight: "94dvh", boxSizing: "border-box" as const };
 
 /** Fenêtre de confirmation (maquette HostCloture) : Échap ou clic hors de la boîte pour annuler, focus sur « Annuler » par sécurité. */
-export function ConfirmModal({ title, children, confirmLabel, cancelLabel, danger, busy, onConfirm, onCancel }: {
-  title: string; children: ReactNode; confirmLabel: string; cancelLabel: string;
+export function ConfirmModal({ title, children, confirmLabel, cancelLabel, danger, busy, page, onConfirm, onCancel }: {
+  page?: boolean; title: string; children: ReactNode; confirmLabel: string; cancelLabel: string;
   danger?: boolean; busy?: boolean; onConfirm: () => void; onCancel: () => void;
 }) {
   const cancelRef = useRef<HTMLButtonElement>(null);
   const box = useDialog<HTMLDivElement>(onCancel, cancelRef);
   return (
-    <div className={backdrop} onMouseDown={(e) => { if (e.target === e.currentTarget) onCancel(); }}>
+    <div className={backdrop} style={page ? pageScale : undefined} onMouseDown={(e) => { if (e.target === e.currentTarget) onCancel(); }}>
       <div ref={box} tabIndex={-1} role="alertdialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-text" className="grid w-full overflow-y-auto bg-panel ring-[3px] ring-line" style={dialogStyle}>
         <h2 id="modal-title" className="font-display font-extrabold leading-tight" style={{ fontSize: `max(24px, ${u(40)})`, margin: 0 }}>{title}</h2>
         <div id="modal-text" className="grid gap-3 text-left text-soft leading-[1.4]" style={{ fontSize: `max(15px, ${u(20)})` }}>{children}</div>
@@ -60,13 +62,13 @@ export function ConfirmModal({ title, children, confirmLabel, cancelLabel, dange
 }
 
 /** Fenêtre de choix : chaque option est un gros bouton avec son explication. */
-export function ChoiceModal({ title, options, cancelLabel, onCancel }: {
-  title: string; cancelLabel: string; onCancel: () => void;
+export function ChoiceModal({ title, options, cancelLabel, page, onCancel }: {
+  page?: boolean; title: string; cancelLabel: string; onCancel: () => void;
   options: { title: string; text: string; onPick: () => void }[];
 }) {
   const box = useDialog<HTMLDivElement>(onCancel);
   return (
-    <div className={backdrop} onMouseDown={(e) => { if (e.target === e.currentTarget) onCancel(); }}>
+    <div className={backdrop} style={page ? pageScale : undefined} onMouseDown={(e) => { if (e.target === e.currentTarget) onCancel(); }}>
       <div ref={box} tabIndex={-1} role="dialog" aria-modal="true" aria-labelledby="choice-title" className="grid w-full overflow-y-auto bg-panel ring-[3px] ring-line" style={dialogStyle}>
         <h2 id="choice-title" className="font-display font-extrabold leading-tight" style={{ fontSize: `max(24px, ${u(40)})`, margin: 0 }}>{title}</h2>
         {options.map((o, k) => (

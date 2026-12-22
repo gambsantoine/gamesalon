@@ -93,14 +93,14 @@ export function Play({ code }: { code?: string }) {
       </div>
 
       {choosingMode && (
-        <ChoiceModal title={t.chooseModeTitle} cancelLabel={t.cancel} onCancel={() => setChoosingMode(false)}
+        <ChoiceModal page title={t.chooseModeTitle} cancelLabel={t.cancel} onCancel={() => setChoosingMode(false)}
           options={[
             { title: t.modeHostTitle, text: t.modeHostText, onPick: () => create("host") },
             { title: t.modeDistanceTitle, text: t.modeDistanceText, onPick: () => create("distance") },
           ]} />
       )}
       {confirmForget && (
-        <ConfirmModal title={t.forgetTitle} confirmLabel={t.forgetConfirm} cancelLabel={t.cancel} danger busy={forgetting}
+        <ConfirmModal page title={t.forgetTitle} confirmLabel={t.forgetConfirm} cancelLabel={t.cancel} danger busy={forgetting}
           onConfirm={forget} onCancel={() => setConfirmForget(false)}>
           <p>{t.forgetWhat}</p>
           <ul className="list-disc space-y-1 pl-5">{t.forgetItems.map((i) => <li key={i}>{i}</li>)}</ul>
