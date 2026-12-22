@@ -147,7 +147,7 @@ describe("association TV et parcours complet", () => {
     b.send({ t: "emoji", emoji: "🔥" });
     const e = await tv.until((m) => m.t === "emoji");
     expect(e.emoji).toBe("🔥");
-    expect(e.playerId).toBe("dev-bob-00000000");
+    expect(e.playerId).toMatch(/^[0-9a-f]{16}$/); // empreinte de l'identifiant d'appareil entier, pas un préfixe
     b.send({ t: "emoji", emoji: "<script>" });
     expect((await b.until((m) => m.t === "error")).code).toBe("bad_message");
     // anti-spam : au-delà de la rafale, les réactions sont ignorées
@@ -351,6 +351,101 @@ describe("quiz en ligne", () => {
     await bob.until((m) => m.t === "error");
     host.send({ t: "host.cmd", name: "next" });
     await bob.until((m) => m.t === "view" && m.view.game?.view.phase === "summary"); // puis 3 s de récapitulatif avant la question 2
+  });
+
+  it("choix en cours chez l'hôte visible des autres ; passer le récapitulatif enchaîne sur la question suivante", async () => {
+    app = createApp({ games: [demoGame as unknown as GameModule, quizGame as unknown as GameModule] });
+    const port = await app.listen(0);
+    const mk = async () => { const c = new Client(`ws://127.0.0.1:${port}/ws`); await c.open(); return c; };
+    const host = await mk();
+    host.send({ t: "create", mode: "distance", pseudo: "Alice", avatar: "renard", deviceId: "dev-alice-000000001", secret: "sa" });
+    const v = (await host.until((m) => m.t === "view")).view;
+    const bob = await mk();
+    bob.send({ t: "join", code: v.code, pseudo: "Bob", avatar: "panda", deviceId: "dev-bob-00000000001", secret: "sb" });
+    await bob.until((m) => m.t === "welcome");
+    // Seul l'hôte peut ouvrir l'assistant ; les autres voient l'étape et le thème survolé.
+    bob.send({ t: "host.choosing", step: "game" });
+    await bob.until((m) => m.t === "error");
+    host.send({ t: "host.choosing", step: "theme", theme: "sciences" });
+    const seen = await bob.until((m) => m.t === "view" && m.view.choosing?.step === "theme");
+    expect(seen.view.choosing.theme).toBe("sciences");
+    // Lancement : le choix en cours disparaît.
+    host.send({ t: "host.start", game: "quiz", options: { themeId: "sciences" } });
+    const started = await bob.until((m) => m.t === "view" && m.view.game?.id === "quiz");
+    expect(started.view.choosing).toBeNull();
+    host.send({ t: "host.cmd", name: "skip" }); // fin de la lecture
+    await bob.until((m) => m.t === "view" && m.view.game?.view.phase === "question");
+    host.send({ t: "host.cmd", name: "skip" }); // révélation
+    await bob.until((m) => m.t === "view" && m.view.game?.view.phase === "reveal");
+    host.send({ t: "host.cmd", name: "skip" }); // « passer les résultats » : question suivante tout de suite
+    const next = await bob.until((m) => m.t === "view" && m.view.game?.view.index === 1);
+    expect(next.view.game.view.phase).toBe("intro");
+  });
+});
+
+describe("durcissement (relecture de code)", () => {
+  it("deux appareils au même préfixe d'identifiant ne partagent pas le même joueur", async () => {
+    app = createApp({ games: [demoGame as unknown as GameModule] });
+    const port = await app.listen(0);
+    const mk = async () => { const c = new Client(`ws://127.0.0.1:${port}/ws`); await c.open(); return c; };
+    const host = await mk();
+    host.send({ t: "create", mode: "distance", pseudo: "Alice", avatar: "renard", deviceId: "dev-alice-0000000000001", secret: "sa" });
+    const v = (await host.until((m) => m.t === "view")).view;
+    const spy = await mk();
+    // Même préfixe de 16 caractères que l'hôte, autre secret : ce doit être un NOUVEAU joueur, pas l'hôte.
+    spy.send({ t: "join", code: v.code, pseudo: "Mallory", avatar: "panda", deviceId: "dev-alice-0000000000002", secret: "sx" });
+    const w = await spy.until((m) => m.t === "welcome");
+    expect(w.playerId).not.toBe(v.hostId);
+    const view = (await spy.until((m) => m.t === "view" && m.view.players.length === 2)).view;
+    expect(view.you.role).toBe("player");
+  });
+  it("un join qui échoue ne fait pas quitter l'ancienne room", async () => {
+    app = createApp({ games: [demoGame as unknown as GameModule] });
+    const port = await app.listen(0);
+    const mk = async () => { const c = new Client(`ws://127.0.0.1:${port}/ws`); await c.open(); return c; };
+    const a = await mk();
+    a.send({ t: "create", mode: "distance", pseudo: "Alice", avatar: "renard", deviceId: "dev-alice-0000000000011", secret: "sa" });
+    const va = (await a.until((m) => m.t === "view")).view;
+    const b = await mk();
+    b.send({ t: "create", mode: "distance", pseudo: "Alice", avatar: "renard", deviceId: "dev-zoe-000000000000011", secret: "sz" });
+    const vb = (await b.until((m) => m.t === "view")).view;
+    const c = await mk();
+    c.send({ t: "join", code: va.code, pseudo: "Bob", avatar: "panda", deviceId: "dev-bob-0000000000000011", secret: "sb" });
+    await c.until((m) => m.t === "welcome");
+    // Bob tente de rejoindre la room de Zoé avec un pseudo déjà pris par... (Alice est le pseudo de l'hôte de B) → échec.
+    c.send({ t: "join", code: vb.code, pseudo: "Alice", avatar: "panda", deviceId: "dev-bob-0000000000000011", secret: "sb" });
+    await c.until((m) => m.t === "error");
+    // Bob est toujours dans la room d'Alice.
+    expect(app.rooms.hasPlayer(va.roomId, (await c.until((m) => m.t === "welcome")).playerId)).toBe(true);
+  });
+  it("un hôte qui quitte son ancienne room en créant une autre la ferme pour tous", async () => {
+    app = createApp({ games: [demoGame as unknown as GameModule] });
+    const port = await app.listen(0);
+    const mk = async () => { const c = new Client(`ws://127.0.0.1:${port}/ws`); await c.open(); return c; };
+    const a = await mk();
+    a.send({ t: "create", mode: "distance", pseudo: "Alice", avatar: "renard", deviceId: "dev-alice-0000000000021", secret: "sa" });
+    const va = (await a.until((m) => m.t === "view")).view;
+    const b = await mk();
+    b.send({ t: "join", code: va.code, pseudo: "Bob", avatar: "panda", deviceId: "dev-bob-0000000000000021", secret: "sb" });
+    await b.until((m) => m.t === "welcome");
+    const a2 = await mk();
+    a2.send({ t: "create", mode: "distance", pseudo: "Alice", avatar: "renard", deviceId: "dev-alice-0000000000021", secret: "sa" });
+    const closed = await b.until((m) => m.t === "error" && m.code === "room_closed");
+    expect(closed.code).toBe("room_closed");
+    expect(app.rooms.exists(va.roomId)).toBe(false);
+  });
+  it("les options du client ne peuvent pas fournir de banque de questions", async () => {
+    app = createApp({ games: [demoGame as unknown as GameModule, quizGame as unknown as GameModule] });
+    const port = await app.listen(0);
+    const mk = async () => { const c = new Client(`ws://127.0.0.1:${port}/ws`); await c.open(); return c; };
+    const host = await mk();
+    host.send({ t: "create", mode: "distance", pseudo: "Alice", avatar: "renard", deviceId: "dev-alice-0000000000031", secret: "sa" });
+    await host.until((m) => m.t === "view");
+    const evil = [{ id: "x", name: "x", emoji: "x", hue: 1, questions: [{ id: "q", text: "Piégée ?", choices: [{ text: "a" }, { text: "b" }], correct: [0], seconds: 10 }] }];
+    host.send({ t: "host.start", game: "quiz", options: { themes: evil, count: "x" } });
+    const g = (await host.until((m) => m.t === "view" && m.view.game?.id === "quiz")).view.game.view;
+    expect(g.question.text).not.toBe("Piégée ?");
+    expect(g.total).toBeGreaterThan(1);
   });
 });
 

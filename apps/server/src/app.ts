@@ -1,7 +1,7 @@
 import { createServer, type Server } from "node:http";
-import { randomInt } from "node:crypto";
+import { createHash, randomInt } from "node:crypto";
 import { existsSync, readFileSync, statSync } from "node:fs";
-import { extname, join, normalize } from "node:path";
+import { extname, join, normalize, resolve, sep } from "node:path";
 import { Hono } from "hono";
 import { getRequestListener } from "@hono/node-server";
 import { WebSocketServer, type WebSocket } from "ws";
@@ -23,6 +23,15 @@ const MIME: Record<string, string> = {
 };
 /** Pages privées ou éphémères : jamais indexées, même par un robot qui n'exécute pas le JavaScript. */
 const PRIVATE_PATH = /^\/(room|pair|tv|link|play\/)/;
+
+/** Identifiant public d'un joueur dans une room : empreinte de l'identifiant d'appareil entier. */
+const pidOf = (deviceId: string) => createHash("sha256").update(deviceId).digest("hex").slice(0, 16);
+/** Les options de lancement viennent du client : jamais de banque de questions fournie par lui. */
+function sanitizeOptions(o: unknown): unknown {
+  if (!o || typeof o !== "object" || Array.isArray(o)) return undefined;
+  const { themes: _ignored, ...rest } = o as Record<string, unknown>;
+  return rest;
+}
 
 interface Conn {
   ws: WebSocket;
@@ -46,6 +55,8 @@ export interface AppOptions {
 }
 
 export function createApp(opts: AppOptions) {
+  /** Derrière un proxy de confiance (Traefik) : l'IP cliente vient de X-Forwarded-For. À n'activer que si le serveur n'est pas joignable directement. */
+  const trustProxy = process.env.TRUST_PROXY === "1";
   const rooms = new RoomManager(opts.clock);
   opts.games.forEach((g) => rooms.registerGame(g));
   const devices = new Devices(opts.dbPath);
@@ -64,17 +75,20 @@ export function createApp(opts: AppOptions) {
   const app = new Hono();
   app.get("/api/health", (c) => c.json({ ok: true }));
   app.get("/api/room/:code", (c) => {
-    if (!codeLimit.allow(c.req.header("x-forwarded-for") ?? "http")) return c.json({ error: "rate_limited" }, 429);
+    if (!codeLimit.allow(trustProxy ? (c.req.header("x-forwarded-for")?.split(",")[0]?.trim() ?? "http") : "http")) return c.json({ error: "rate_limited" }, 429);
     return c.json({ exists: !!rooms.findByCode(c.req.param("code")) });
   });
   const listener = getRequestListener(async (req) => {
     const res = await app.fetch(req);
     if (res.status !== 404 || !opts.staticDir) return res;
     const url = new URL(req.url);
-    const rel = normalize(decodeURIComponent(url.pathname)).replace(/^([/\\])+/, "");
+    let decoded: string;
+    try { decoded = decodeURIComponent(url.pathname); } catch { return new Response("Bad request", { status: 400 }); }
+    const rel = normalize(decoded).replace(/^([/\\])+/, "");
+    const root = resolve(opts.staticDir) + sep;
     let file = join(opts.staticDir, rel);
     const isFile = (p: string) => existsSync(p) && statSync(p).isFile();
-    if (!file.startsWith(opts.staticDir) || !isFile(file)) {
+    if (!resolve(file).startsWith(root) || !isFile(file)) {
       // Un chemin avec extension qui n'existe pas est un vrai 404 ; les routes de l'application renvoient la page d'entrée.
       if (extname(rel) && rel !== "") return new Response("Not found", { status: 404, headers: { "content-type": "text/plain; charset=utf-8" } });
       file = join(opts.staticDir, "index.html");
@@ -164,6 +178,18 @@ export function createApp(opts: AppOptions) {
     devices.deleteRoom(roomId);
   }
 
+  /** Annule tous les minuteurs de la room (fin de partie, nouvelle partie) : leurs ids (`q0`, `i0`, `s0`) se répètent d'une partie à l'autre. */
+  function cancelRoomTimers(roomId: string) {
+    for (const [key, timer] of timers) if (key.startsWith(`${roomId}:`)) { clearTimeout(timer); timers.delete(key); }
+  }
+  /** Un appareil quitte son ancienne room : l'hôte qui part la ferme pour tous (jamais de room sans hôte), un joueur la quitte seulement. */
+  function leaveOld(oldRoomId: string, playerId: string) {
+    if (!rooms.exists(oldRoomId)) return;
+    if (rooms.isHost(oldRoomId, playerId)) { shutdownRoom(oldRoomId, "L'hôte a quitté la room : elle est fermée."); return; }
+    rooms.leave(oldRoomId, playerId);
+    if (rooms.exists(oldRoomId)) broadcast(oldRoomId);
+  }
+
   // ---- Messages ---------------------------------------------------------
   function handle(c: Conn, msg: ClientMessage) {
     switch (msg.t) {
@@ -192,9 +218,9 @@ export function createApp(opts: AppOptions) {
           return fail(c, "room_not_found", "Code de TV inconnu ou expiré");
         if (!createLimit.allow(c.ip)) return fail(c, "rate_limited", "Trop de créations de room");
         pairings.delete(code); tv.pairingCode = undefined;
-        const playerId = msg.deviceId.slice(0, 16);
+        const playerId = pidOf(msg.deviceId);
         const old = devices.get(msg.deviceId)?.roomId;
-        if (old) { rooms.leave(old, playerId); if (rooms.exists(old)) broadcast(old); }
+        if (old) leaveOld(old, playerId);
         const { roomId } = rooms.createRoom("salon");
         rooms.join(roomId, playerId, msg.pseudo, msg.avatar);
         rooms.claimHost(roomId, playerId);
@@ -212,7 +238,7 @@ export function createApp(opts: AppOptions) {
         // ENTRY-09 : quitte la room, supprime la ligne de l'appareil et révoque son identité.
         if (!devices.authenticate(msg.deviceId, msg.secret)) return fail(c, "forbidden", "Appareil non reconnu");
         const roomId = devices.get(msg.deviceId)?.roomId;
-        if (roomId) { rooms.leave(roomId, msg.deviceId.slice(0, 16)); if (rooms.exists(roomId)) broadcast(roomId); }
+        if (roomId) leaveOld(roomId, pidOf(msg.deviceId));
         devices.forget(msg.deviceId);
         c.roomId = undefined; c.role = null; c.playerId = undefined;
         return;
@@ -220,7 +246,7 @@ export function createApp(opts: AppOptions) {
       case "resume": {
         if (!devices.authenticate(msg.deviceId, msg.secret)) return fail(c, "forbidden", "Appareil non reconnu");
         const roomId = devices.get(msg.deviceId)?.roomId;
-        const playerId = msg.deviceId.slice(0, 16);
+        const playerId = pidOf(msg.deviceId);
         if (!roomId || !rooms.exists(roomId) || !rooms.hasPlayer(roomId, playerId))
           return fail(c, "room_not_found", "Aucune partie à reprendre");
         const dev = devices.get(msg.deviceId);
@@ -236,9 +262,9 @@ export function createApp(opts: AppOptions) {
         if (!devices.authenticate(msg.deviceId, msg.secret)) return fail(c, "forbidden", "Appareil non reconnu");
         if (!createLimit.allow(c.ip)) return fail(c, "rate_limited", "Trop de créations de room");
         const old = devices.get(msg.deviceId)?.roomId;
-        if (old) { rooms.leave(old, msg.deviceId.slice(0, 16)); if (rooms.exists(old)) broadcast(old); }
+        if (old) leaveOld(old, pidOf(msg.deviceId));
         const { roomId } = rooms.createRoom(msg.mode ?? "distance");
-        const playerId = msg.deviceId.slice(0, 16);
+        const playerId = pidOf(msg.deviceId);
         rooms.join(roomId, playerId, msg.pseudo, msg.avatar);
         rooms.claimHost(roomId, playerId);
         devices.setProfile(msg.deviceId, msg.pseudo, msg.avatar);
@@ -254,15 +280,12 @@ export function createApp(opts: AppOptions) {
         if (!devices.authenticate(msg.deviceId, msg.secret)) return fail(c, "forbidden", "Appareil non reconnu");
         const roomId = rooms.findByCode(normalizeCode(msg.code));
         if (!roomId) return fail(c, "room_not_found", "Code inconnu ou expiré");
-        // ROOM-19 : un appareil, une room active.
+        // Le playerId public dérive du hash de l'identifiant d'appareil entier : pas de collision possible par préfixe (ROOM-03).
+        const playerId = pidOf(msg.deviceId);
         const old = devices.get(msg.deviceId)?.roomId;
-        if (old && old !== roomId) {
-          rooms.leave(old, msg.deviceId.slice(0, 16));
-          if (rooms.exists(old)) broadcast(old);
-        }
-        // Le playerId public est l'identifiant d'appareil dans la room (ROOM-03).
-        const playerId = msg.deviceId.slice(0, 16);
-        rooms.join(roomId, playerId, msg.pseudo, msg.avatar);
+        rooms.join(roomId, playerId, msg.pseudo, msg.avatar); // peut échouer (verrouillée, pleine, pseudo pris) : on n'a encore rien quitté
+        // ROOM-19 : un appareil, une room active.
+        if (old && old !== roomId) leaveOld(old, playerId);
         devices.setProfile(msg.deviceId, msg.pseudo, msg.avatar);
         devices.setRoom(msg.deviceId, roomId);
         c.deviceId = msg.deviceId;
@@ -280,6 +303,7 @@ export function createApp(opts: AppOptions) {
       case "host.claim": rooms.claimHost(roomId, needPlayer()); break;
       case "host.transfer": rooms.transferHost(roomId, needPlayer(), msg.to); break;
       case "host.select": rooms.selectGame(roomId, needPlayer(), msg.game); break;
+      case "host.choosing": rooms.setChoosing(roomId, needPlayer(), msg.step, msg.theme); break;
       case "emoji": {
         // Réaction : liste fermée (validée par zod), limitée par joueur, affichée sur l'écran principal.
         const who = needPlayer();
@@ -288,9 +312,9 @@ export function createApp(opts: AppOptions) {
         for (const o of conns) if (o.roomId === roomId) send(o, out);
         return; // pas de nouvelle vue : rien n'a changé dans l'état de la room
       }
-      case "host.start": runEffects(roomId, rooms.startGame(roomId, needPlayer(), msg.game, msg.options)); break;
+      case "host.start": cancelRoomTimers(roomId); runEffects(roomId, rooms.startGame(roomId, needPlayer(), msg.game, sanitizeOptions(msg.options))); break;
       case "host.cmd": runEffects(roomId, rooms.dispatch(roomId, "host", needPlayer(), msg.name, msg.data)); break;
-      case "host.lobby": rooms.backToLobby(roomId, needPlayer()); break;
+      case "host.lobby": rooms.backToLobby(roomId, needPlayer()); cancelRoomTimers(roomId); break;
       case "host.kick": {
         rooms.kick(roomId, needPlayer(), msg.playerId);
         for (const o of conns) if (o.roomId === roomId && o.playerId === msg.playerId) {
@@ -315,7 +339,7 @@ export function createApp(opts: AppOptions) {
   }
 
   wss.on("connection", (ws, req) => {
-    const c: Conn = { ws, ip: req.socket.remoteAddress ?? "?", role: null, invalid: 0, alive: true };
+    const c: Conn = { ws, ip: trustProxy ? (String(req.headers["x-forwarded-for"] ?? "").split(",")[0]?.trim() || req.socket.remoteAddress || "?") : (req.socket.remoteAddress ?? "?"), role: null, invalid: 0, alive: true };
     const key = randomId(6);
     conns.add(c);
     ws.on("pong", () => { c.alive = true; if (c.roomId && c.playerId) rooms.heartbeat(c.roomId, c.playerId); });
@@ -343,7 +367,11 @@ export function createApp(opts: AppOptions) {
 
   // ---- Tâches périodiques ----------------------------------------------
   const pingTimer = setInterval(() => {
-    for (const c of conns) { c.alive = false; if (c.ws.readyState === c.ws.OPEN) c.ws.ping(); }
+    for (const c of conns) {
+      if (!c.alive) { c.ws.terminate(); continue; } // pas de pong depuis le dernier tick : connexion à moitié ouverte
+      c.alive = false;
+      if (c.ws.readyState === c.ws.OPEN) c.ws.ping();
+    }
   }, PING_INTERVAL_MS);
   const sweepTimer = setInterval(() => {
     const { closed, changed } = rooms.sweep();
