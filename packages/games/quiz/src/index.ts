@@ -8,6 +8,8 @@ export { THEMES } from "./themes.js";
 export const MIN_SECONDS = 5;
 export const MAX_SECONDS = 30;
 export const DEFAULT_SECONDS = 20;
+/** Une partie : 15 questions tirées au hasard dans le thème (ou dans le mélange). */
+export const QUESTIONS_PER_GAME = 15;
 export const MAX_POINTS = 1000;
 /** Durée pendant laquelle seuls la question et son image sont affichées, avant les options et le chrono. */
 export const INTRO_MS = 5000;
@@ -118,8 +120,8 @@ export const quizGame: GameModule<QuizConfig | undefined, QuizState> & { start(s
     if (pool.length === 0) throw new Error("quiz : aucune question disponible");
     // Réglages venus du client : toute valeur non numérique retombe sur le défaut.
     const num = (v: unknown, d: number) => (typeof v === "number" && Number.isFinite(v) ? v : d);
-    // Plus de réglage du nombre de questions : tout le thème, ou 10 questions pour le mélange (`count` reste possible pour les tests).
-    const count = clamp(Math.floor(num(config?.count, theme ? pool.length : Math.min(pool.length, 10))), 1, pool.length);
+    // Pas de réglage côté hôte : une partie fait 15 questions tirées au hasard (`count` reste possible pour les tests).
+    const count = clamp(Math.floor(num(config?.count, QUESTIONS_PER_GAME)), 1, pool.length);
     const seconds = clamp(Math.floor(num(config?.seconds, DEFAULT_SECONDS)), MIN_SECONDS, MAX_SECONDS);
     const base: QuizState = {
       themeId: theme?.id ?? null, seconds, questions: shuffle(pool, ctx.random).slice(0, count), index: 0,
