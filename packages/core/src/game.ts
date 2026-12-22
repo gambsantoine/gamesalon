@@ -1,0 +1,43 @@
+export type Role = "display" | "host" | "player";
+
+export interface Player {
+  playerId: string;
+  pseudo: string;
+  avatar: string;
+}
+
+export type Effect =
+  | { type: "timer"; id: string; endsAt: number }
+  | { type: "cancelTimer"; id: string }
+  | { type: "sound"; name: string }
+  | { type: "record"; key: string; value: unknown };
+
+export interface Ctx {
+  now: number;
+  /** Source d'aléa injectable pour les tests. */
+  random: () => number;
+}
+
+export interface GameEvent {
+  /** "host" ou "player" ou "timer" (déclenché par le noyau). */
+  from: "host" | "player" | "timer";
+  playerId?: string;
+  name: string;
+  data?: unknown;
+}
+
+/** Un jeu : logique pure, aucune connaissance du réseau ni de la base. */
+export interface GameModule<Config = unknown, State = unknown> {
+  id: string;
+  initialState(config: Config, players: Player[], ctx: Ctx): State;
+  /** Effets à exécuter dès le lancement (ex. minuteur de la première question). */
+  start?(state: State, ctx: Ctx): Effect[];
+  /** Minuteurs à réarmer quand le serveur redémarre au milieu d'une partie. */
+  resume?(state: State, ctx: Ctx): Effect[];
+  reduce(state: State, event: GameEvent, ctx: Ctx): { state: State; effects: Effect[] };
+  /** Projection par rôle : ce que ce rôle a le droit de voir. */
+  view(state: State, role: Role, playerId?: string): unknown;
+  isFinished(state: State): boolean;
+  /** Points gagnés pendant la partie, ajoutés au score général à la fin. */
+  scores?(state: State): Record<string, number>;
+}

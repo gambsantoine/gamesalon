@@ -1,0 +1,394 @@
+import type { Ctx, Effect, GameEvent, GameModule, Player, Role } from "./game.js";
+import { generateCode, normalizeCode, randomId } from "./codes.js";
+import type { ErrorCode, PlayerInfo, RoomMode, RoomPhase, RoomView } from "./protocol.js";
+import { PSEUDO_MAX, PSEUDO_MIN } from "./protocol.js";
+
+export const ROOM_TTL_MS = 30 * 60 * 1000;
+/** Un joueur sans signe de vie depuis ce délai est marqué « absent » (le serveur ping toutes les 3 s). */
+export const ABSENT_AFTER_MS = 10 * 1000;
+/** Hôte injoignable : en mode host (écran de l'hôte = écran principal) 10 s, sinon 60 s (téléphone verrouillé). */
+export const HOST_GRACE_HOST_MODE_MS = 10 * 1000;
+export const HOST_GRACE_MS = 60 * 1000;
+export const DEFAULT_CAPACITY = 24;
+
+/** Etat d'une room sérialisable (JSON) : base de la reprise après redémarrage du serveur (OPS-01). */
+export interface RoomSnapshot {
+  roomId: string; code: string; mode: RoomMode; phase: RoomPhase; locked: boolean; capacity: number;
+  hostId: string | null; selectedGame: string | null;
+  players: { playerId: string; pseudo: string; avatar: string; score: number; kicked: boolean }[];
+  game?: { id: string; state: unknown };
+}
+
+export class RoomError extends Error {
+  constructor(public code: ErrorCode, message: string) {
+    super(message);
+  }
+}
+
+interface PlayerRec extends Player {
+  score: number;
+  present: boolean;
+  lastSeen: number;
+  kicked: boolean;
+}
+
+interface Room {
+  roomId: string;
+  code: string;
+  mode: RoomMode;
+  phase: RoomPhase;
+  locked: boolean;
+  capacity: number;
+  hostId: string | null;
+  selectedGame: string | null;
+  players: Map<string, PlayerRec>;
+  game?: { module: GameModule; state: unknown };
+  /** Dernière fois qu'au moins une connexion était active. */
+  lastConnected: number;
+  displays: number;
+}
+
+export interface Clock {
+  now(): number;
+  random(): number;
+}
+
+export class RoomManager {
+  private rooms = new Map<string, Room>();
+  private byCode = new Map<string, string>();
+  /** roomId déjà utilisés : jamais réattribués. */
+  private usedRoomIds = new Set<string>();
+  private games = new Map<string, GameModule>();
+
+  constructor(private clock: Clock = { now: () => Date.now(), random: Math.random }) {}
+
+  registerGame(game: GameModule): void {
+    this.games.set(game.id, game);
+  }
+
+  private ctx(): Ctx {
+    return { now: this.clock.now(), random: this.clock.random };
+  }
+
+  /** En mode « host », l'écran de l'admin est l'affichage : l'admin n'est pas un joueur. */
+  private hostPlays(room: Room): boolean {
+    return room.mode !== "host";
+  }
+
+  private isPlayer(room: Room, p: PlayerRec): boolean {
+    return !p.kicked && (this.hostPlays(room) || p.playerId !== room.hostId);
+  }
+
+  private get(roomId: string): Room {
+    const room = this.rooms.get(roomId);
+    if (!room || room.phase === "closed") throw new RoomError("room_not_found", "Room introuvable");
+    return room;
+  }
+
+  createRoom(mode: RoomMode = "salon"): { roomId: string; code: string } {
+    let roomId = randomId(16);
+    while (this.usedRoomIds.has(roomId)) roomId = randomId(16);
+    this.usedRoomIds.add(roomId);
+    let code = generateCode(this.clock.random);
+    while (this.byCode.has(code)) code = generateCode(this.clock.random);
+    this.rooms.set(roomId, {
+      roomId, code, mode, phase: "lobby", locked: false, capacity: DEFAULT_CAPACITY,
+      hostId: null, selectedGame: null, players: new Map(), lastConnected: this.clock.now(), displays: 0,
+    });
+    this.byCode.set(code, roomId);
+    return { roomId, code };
+  }
+
+  findByCode(input: string): string | undefined {
+    const id = this.byCode.get(normalizeCode(input));
+    return id && this.rooms.get(id)?.phase !== "closed" ? id : undefined;
+  }
+
+  exists(roomId: string): boolean {
+    const r = this.rooms.get(roomId);
+    return !!r && r.phase !== "closed";
+  }
+
+  /** Ajoute ou rattache un joueur. Retourne true si c'est une reconnexion. */
+  join(roomId: string, playerId: string, pseudo: string, avatar: string): boolean {
+    const room = this.get(roomId);
+    const existing = room.players.get(playerId);
+    if (existing) {
+      if (existing.kicked) throw new RoomError("kicked", "Tu as été exclu de cette room");
+      existing.present = true;
+      existing.lastSeen = this.clock.now();
+      this.touch(room);
+      return true;
+    }
+    const clean = pseudo.trim();
+    if (clean.length < PSEUDO_MIN || clean.length > PSEUDO_MAX)
+      throw new RoomError("pseudo_invalid", `Pseudo de ${PSEUDO_MIN} à ${PSEUDO_MAX} caractères`);
+    for (const p of room.players.values())
+      if (p.pseudo.toLowerCase() === clean.toLowerCase()) throw new RoomError("pseudo_taken", "Pseudo déjà pris");
+    if (room.locked) throw new RoomError("room_locked", "Room verrouillée");
+    if (room.players.size >= room.capacity) throw new RoomError("room_full", "Room pleine");
+    room.players.set(playerId, {
+      playerId, pseudo: clean, avatar, score: 0, present: true, lastSeen: this.clock.now(), kicked: false,
+    });
+    this.touch(room);
+    return false;
+  }
+
+  hasPlayer(roomId: string, playerId: string): boolean {
+    return this.rooms.get(roomId)?.players.has(playerId) ?? false;
+  }
+
+  isHost(roomId: string, playerId?: string): boolean {
+    return !!playerId && this.rooms.get(roomId)?.hostId === playerId;
+  }
+
+  setDisplayCount(roomId: string, n: number): void {
+    const room = this.rooms.get(roomId);
+    if (room) { room.displays = n; this.touch(room); }
+  }
+
+  /** Premier demandeur d'une room sans hôte. */
+  claimHost(roomId: string, playerId: string): void {
+    const room = this.get(roomId);
+    if (!room.players.has(playerId)) throw new RoomError("forbidden", "Inconnu dans la room");
+    if (room.hostId && room.hostId !== playerId) throw new RoomError("forbidden", "Il y a déjà un hôte");
+    room.hostId = playerId;
+  }
+
+  transferHost(roomId: string, by: string, to: string): void {
+    const room = this.get(roomId);
+    this.requireHost(room, by);
+    if (!room.players.has(to)) throw new RoomError("forbidden", "Joueur inconnu");
+    room.hostId = to;
+  }
+
+  kick(roomId: string, by: string, target: string): void {
+    const room = this.get(roomId);
+    this.requireHost(room, by);
+    const p = room.players.get(target);
+    if (!p || target === by) throw new RoomError("forbidden", "Cible invalide");
+    p.kicked = true;
+    p.present = false;
+  }
+
+  setLocked(roomId: string, by: string, locked: boolean): void {
+    const room = this.get(roomId);
+    this.requireHost(room, by);
+    room.locked = locked;
+  }
+
+  /** ROOM-06 : l'hôte rattache un nouvel appareil à un joueur « absent ». */
+  reattach(roomId: string, by: string, fromPlayerId: string, toPlayerId: string): void {
+    const room = this.get(roomId);
+    this.requireHost(room, by);
+    const old = room.players.get(fromPlayerId);
+    const fresh = room.players.get(toPlayerId);
+    if (!old || old.present || !fresh || fromPlayerId === toPlayerId)
+      throw new RoomError("forbidden", "Rattachement impossible");
+    fresh.score = old.score;
+    room.players.delete(fromPlayerId);
+    if (room.hostId === fromPlayerId) room.hostId = toPlayerId;
+  }
+
+  leave(roomId: string, playerId: string): void {
+    const room = this.rooms.get(roomId);
+    if (!room) return;
+    room.players.delete(playerId);
+    if (room.hostId === playerId) room.hostId = null;
+  }
+
+  private requireHost(room: Room, playerId: string): void {
+    if (room.hostId !== playerId) throw new RoomError("forbidden", "Réservé à l'hôte");
+  }
+
+  private touch(room: Room): void {
+    room.lastConnected = this.clock.now();
+  }
+
+  // ---- Jeu -------------------------------------------------------------
+
+  /** Choix du jeu par l'hôte dans le lobby : visible de tous avant le lancement. */
+  selectGame(roomId: string, by: string, gameId: string): void {
+    const room = this.get(roomId);
+    this.requireHost(room, by);
+    if (room.phase !== "lobby") throw new RoomError("bad_phase", "Le choix se fait dans le lobby");
+    if (!this.games.has(gameId)) throw new RoomError("no_game", "Jeu inconnu");
+    room.selectedGame = gameId;
+  }
+
+  startGame(roomId: string, by: string, gameId: string, options: unknown): Effect[] {
+    const room = this.get(roomId);
+    this.requireHost(room, by);
+    const module = this.games.get(gameId);
+    if (!module) throw new RoomError("no_game", "Jeu inconnu");
+    if (room.game) this.closeGame(room);
+    const players = [...room.players.values()].filter((p) => this.isPlayer(room, p));
+    room.game = { module, state: module.initialState(options as never, players, this.ctx()) };
+    room.selectedGame = gameId;
+    room.phase = "playing";
+    return module.start?.(room.game.state as never, this.ctx()) ?? [];
+  }
+
+  /** Événement hôte, joueur ou minuteur. Retourne les effets à exécuter. */
+  dispatch(roomId: string, from: "host" | "player" | "timer", playerId: string | undefined, name: string, data?: unknown): Effect[] {
+    const room = this.get(roomId);
+    if (from === "host") this.requireHost(room, playerId ?? "");
+    if (from === "player" && (!playerId || !room.players.get(playerId))) throw new RoomError("forbidden", "Joueur inconnu");
+    if (from === "player" && playerId === room.hostId && !this.hostPlays(room))
+      throw new RoomError("forbidden", "L'animateur ne joue pas depuis cet écran : rejoins avec un second appareil");
+    if (!room.game || room.phase !== "playing") throw new RoomError("bad_phase", "Aucune partie en cours");
+    const event: GameEvent = { from, playerId, name, data };
+    const res = room.game.module.reduce(room.game.state, event, this.ctx());
+    room.game.state = res.state;
+    if (room.game.module.isFinished(res.state)) {
+      this.applyScores(room);
+      room.phase = "results";
+    }
+    return res.effects;
+  }
+
+  /** Retour au lobby, à tout moment, par l'hôte (ROOM-09 : scores conservés). */
+  backToLobby(roomId: string, by: string): void {
+    const room = this.get(roomId);
+    this.requireHost(room, by);
+    if (room.game) this.closeGame(room);
+    room.selectedGame = null; // retour au lobby : le choix du jeu est de nouveau en attente
+    room.phase = "lobby";
+  }
+
+  private closeGame(room: Room): void {
+    if (room.game && room.phase === "playing") this.applyScores(room);
+    room.game = undefined;
+  }
+
+  private applyScores(room: Room): void {
+    const g = room.game;
+    if (!g?.module.scores) return;
+    for (const [id, pts] of Object.entries(g.module.scores(g.state))) {
+      const p = room.players.get(id);
+      if (p) p.score += pts;
+    }
+  }
+
+  // ---- Instantanés ----------------------------------------------------------
+
+  snapshotRoom(roomId: string): RoomSnapshot | undefined {
+    const r = this.rooms.get(roomId);
+    if (!r || r.phase === "closed") return undefined;
+    return {
+      roomId: r.roomId, code: r.code, mode: r.mode, phase: r.phase, locked: r.locked, capacity: r.capacity,
+      hostId: r.hostId, selectedGame: r.selectedGame,
+      players: [...r.players.values()].map(({ playerId, pseudo, avatar, score, kicked }) => ({ playerId, pseudo, avatar, score, kicked })),
+      game: r.game ? { id: r.game.module.id, state: r.game.state } : undefined,
+    };
+  }
+
+  /** Recharge des rooms. Tous les joueurs sont « absents » jusqu'à leur reconnexion ; la room garde 30 min de grâce. */
+  /** Après `restore` : minuteurs à réarmer pour les parties en cours (un minuteur échu se déclenche aussitôt). */
+  resumeEffects(): { roomId: string; effects: Effect[] }[] {
+    const out: { roomId: string; effects: Effect[] }[] = [];
+    for (const room of this.rooms.values()) {
+      if (room.phase !== "playing" || !room.game?.module.resume) continue;
+      out.push({ roomId: room.roomId, effects: room.game.module.resume(room.game.state as never, this.ctx()) });
+    }
+    return out;
+  }
+
+  restore(snaps: RoomSnapshot[]): number {
+    let n = 0;
+    for (const sn of snaps) {
+      if (this.rooms.has(sn.roomId)) continue;
+      const module = sn.game ? this.games.get(sn.game.id) : undefined;
+      const now = this.clock.now();
+      const room: Room = {
+        roomId: sn.roomId, code: sn.code, mode: sn.mode, phase: module || !sn.game ? sn.phase : "lobby",
+        locked: sn.locked, capacity: sn.capacity, hostId: sn.hostId, selectedGame: sn.selectedGame,
+        players: new Map(sn.players.map((p) => [p.playerId, { ...p, present: false, lastSeen: now }])),
+        game: sn.game && module ? { module, state: sn.game.state } : undefined,
+        lastConnected: now, displays: 0,
+      };
+      this.rooms.set(sn.roomId, room);
+      this.usedRoomIds.add(sn.roomId);
+      this.byCode.set(sn.code, sn.roomId);
+      n++;
+    }
+    return n;
+  }
+
+  // ---- Présence, expiration ---------------------------------------------
+
+  heartbeat(roomId: string, playerId: string): void {
+    const room = this.rooms.get(roomId);
+    const p = room?.players.get(playerId);
+    if (room && p && !p.kicked) { p.present = true; p.lastSeen = this.clock.now(); this.touch(room); }
+  }
+
+  /** Ferme une room tout de suite : le code est libéré, le roomId reste réservé. */
+  closeRoom(roomId: string): void {
+    const room = this.rooms.get(roomId);
+    if (!room || room.phase === "closed") return;
+    room.phase = "closed";
+    this.byCode.delete(room.code);
+  }
+
+  /**
+   * À appeler périodiquement. Marque les absents, ferme les rooms dont l'hôte ne répond plus
+   * ou qui n'ont plus personne depuis 30 min. `changed` = rooms dont la présence a bougé.
+   */
+  sweep(): { closed: { roomId: string; reason: "host" | "expired" }[]; changed: string[] } {
+    const now = this.clock.now();
+    const closed: { roomId: string; reason: "host" | "expired" }[] = [];
+    const changed: string[] = [];
+    for (const room of this.rooms.values()) {
+      if (room.phase === "closed") continue;
+      let flipped = false;
+      for (const p of room.players.values()) {
+        if (p.present && now - p.lastSeen > ABSENT_AFTER_MS) { p.present = false; flipped = true; }
+      }
+      const host = room.hostId ? room.players.get(room.hostId) : undefined;
+      const grace = room.mode === "host" ? HOST_GRACE_HOST_MODE_MS : HOST_GRACE_MS;
+      if (host && now - host.lastSeen > grace) {
+        this.closeRoom(room.roomId);
+        closed.push({ roomId: room.roomId, reason: "host" });
+        continue;
+      }
+      const anyone = room.displays > 0 || [...room.players.values()].some((p) => p.present);
+      if (anyone) room.lastConnected = now;
+      else if (now - room.lastConnected > ROOM_TTL_MS) {
+        this.closeRoom(room.roomId);
+        closed.push({ roomId: room.roomId, reason: "expired" });
+        continue;
+      }
+      if (flipped) changed.push(room.roomId);
+    }
+    return { closed, changed };
+  }
+
+  // ---- Projection par rôle ------------------------------------------------
+
+  view(roomId: string, role: Role, playerId?: string): RoomView {
+    const room = this.get(roomId);
+    const players: PlayerInfo[] = [...room.players.values()]
+      .filter((p) => this.isPlayer(room, p))
+      .map(({ playerId, pseudo, avatar, score, present }) => ({ playerId, pseudo, avatar, score, present }));
+    const effRole: Role = role === "player" && playerId && room.hostId === playerId ? "host" : role;
+    return {
+      roomId: room.roomId, code: room.code, mode: room.mode, phase: room.phase,
+      locked: room.locked, hostId: room.hostId, selectedGame: room.selectedGame, players,
+      you: { role: effRole, playerId },
+      games: [...this.games.keys()],
+      game: room.game
+        ? {
+            id: room.game.module.id,
+            // Écran de l'animateur = écran public : il reçoit la projection « display » (jamais plus que la TV).
+            view: room.game.module.view(room.game.state, room.mode === "host" && effRole === "host" ? "display" : effRole, playerId),
+            scores: room.game.module.scores?.(room.game.state),
+          }
+        : undefined,
+    };
+  }
+
+  roomPlayerIds(roomId: string): string[] {
+    return [...(this.rooms.get(roomId)?.players.keys() ?? [])];
+  }
+}

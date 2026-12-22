@@ -1,0 +1,243 @@
+import { describe, expect, it } from "vitest";
+import { demoGame } from "../../games/demo/src/index.js";
+import { CODE_ALPHABET, generateCode, normalizeCode } from "./codes.js";
+import { RoomError, RoomManager, ROOM_TTL_MS } from "./rooms.js";
+
+function setup() {
+  let t = 1_000_000;
+  const clock = { now: () => t, random: () => 0.42 };
+  const m = new RoomManager(clock);
+  m.registerGame(demoGame as never);
+  const { roomId, code } = m.createRoom();
+  return { m, roomId, code, advance: (ms: number) => { t += ms; } };
+}
+const code = (fn: () => unknown) => { try { fn(); } catch (e) { return (e as RoomError).code; } return null; };
+
+describe("codes", () => {
+  it("n'utilise aucun caractère ambigu", () => {
+    for (const c of "O0I1L") expect(CODE_ALPHABET).not.toContain(c);
+    expect(generateCode(Math.random, 6)).toMatch(/^[A-Z2-9]{6}$/);
+  });
+  it("normalise casse et espaces", () => expect(normalizeCode(" ab c2 ")).toBe("ABC2"));
+});
+
+describe("rooms", () => {
+  it("refuse un pseudo pris ou invalide", () => {
+    const { m, roomId } = setup();
+    m.join(roomId, "p1", "Alice", "🙂");
+    expect(code(() => m.join(roomId, "p2", "alice", "🙂"))).toBe("pseudo_taken");
+    expect(code(() => m.join(roomId, "p3", "A", "🙂"))).toBe("pseudo_invalid");
+  });
+  it("un seul hôte, transférable", () => {
+    const { m, roomId } = setup();
+    m.join(roomId, "p1", "Alice", "x"); m.join(roomId, "p2", "Bob", "x");
+    m.claimHost(roomId, "p1");
+    expect(code(() => m.claimHost(roomId, "p2"))).toBe("forbidden");
+    m.transferHost(roomId, "p1", "p2");
+    expect(m.isHost(roomId, "p2")).toBe(true);
+  });
+  it("un joueur ne peut pas envoyer d'événement hôte", () => {
+    const { m, roomId } = setup();
+    m.join(roomId, "p1", "Alice", "x"); m.join(roomId, "p2", "Bob", "x");
+    m.claimHost(roomId, "p1");
+    expect(code(() => m.startGame(roomId, "p2", "demo", {}))).toBe("forbidden");
+  });
+  it("reconnexion : score conservé", () => {
+    const { m, roomId } = setup();
+    m.join(roomId, "p1", "Alice", "x");
+    expect(m.join(roomId, "p1", "Alice", "x")).toBe(true);
+  });
+  it("verrouillage et capacité", () => {
+    const { m, roomId } = setup();
+    m.join(roomId, "p1", "Alice", "x"); m.claimHost(roomId, "p1");
+    m.setLocked(roomId, "p1", true);
+    expect(code(() => m.join(roomId, "p2", "Bob", "x"))).toBe("room_locked");
+  });
+  it("exclusion : le joueur ne peut plus revenir", () => {
+    const { m, roomId } = setup();
+    m.join(roomId, "p1", "Alice", "x"); m.join(roomId, "p2", "Bob", "x"); m.claimHost(roomId, "p1");
+    m.kick(roomId, "p1", "p2");
+    expect(code(() => m.join(roomId, "p2", "Bob", "x"))).toBe("kicked");
+  });
+  it("absent après 25 s, room supprimée après 30 min, code libéré, roomId non réutilisé", () => {
+    const { m, roomId, code: c, advance } = setup();
+    m.join(roomId, "p1", "Alice", "x");
+    advance(26_000); m.sweep();
+    expect(m.view(roomId, "display").players[0]!.present).toBe(false);
+    advance(ROOM_TTL_MS + 1000);
+    expect(m.sweep().closed).toEqual([{ roomId, reason: "expired" }]);
+    expect(m.findByCode(c)).toBeUndefined();
+    expect(m.exists(roomId)).toBe(false);
+  });
+  it("une room avec une TV connectée n'expire pas", () => {
+    const { m, roomId, advance } = setup();
+    m.setDisplayCount(roomId, 1);
+    advance(ROOM_TTL_MS * 2); m.sweep();
+    expect(m.exists(roomId)).toBe(true);
+  });
+});
+
+describe("partie demo et projections (SEC-02)", () => {
+  function started() {
+    const s = setup();
+    s.m.join(s.roomId, "p1", "Alice", "x"); s.m.join(s.roomId, "p2", "Bob", "x");
+    s.m.claimHost(s.roomId, "p1");
+    s.m.startGame(s.roomId, "p1", "demo", { rounds: 1 });
+    return s;
+  }
+  it("la vue joueur ne contient jamais le secret", () => {
+    const { m, roomId } = started();
+    const player = JSON.stringify(m.view(roomId, "player", "p2"));
+    expect(player).not.toContain("secret");
+    expect(JSON.stringify(m.view(roomId, "display"))).toContain("secret");
+  });
+  it("buzz, validation, fin de partie, scores cumulés au général", () => {
+    const { m, roomId } = started();
+    m.dispatch(roomId, "player", "p2", "buzz");
+    m.dispatch(roomId, "player", "p1", "buzz"); // ignoré, déjà verrouillé
+    m.dispatch(roomId, "host", "p1", "validate");
+    const v = m.view(roomId, "display");
+    expect(v.phase).toBe("results");
+    expect(v.players.find((p) => p.playerId === "p2")!.score).toBe(1);
+  });
+  it("changer de jeu ou revenir au lobby garde les scores", () => {
+    const { m, roomId } = started();
+    m.dispatch(roomId, "player", "p2", "buzz"); m.dispatch(roomId, "host", "p1", "validate");
+    m.backToLobby(roomId, "p1");
+    expect(m.view(roomId, "display").phase).toBe("lobby");
+    expect(m.view(roomId, "display").players.find((p) => p.playerId === "p2")!.score).toBe(1);
+  });
+  it("refuse une action hors partie", () => {
+    const { m, roomId } = setup();
+    m.join(roomId, "p1", "Alice", "x");
+    expect(code(() => m.dispatch(roomId, "player", "p1", "buzz"))).toBe("bad_phase");
+  });
+});
+
+describe("cycle de la room : choix du jeu, scores local et global", () => {
+  it("choix du jeu en attente, puis visible, puis remis en attente au retour au lobby", () => {
+    const { m, roomId } = setup();
+    m.join(roomId, "p1", "Alice", "x"); m.join(roomId, "p2", "Bob", "x"); m.claimHost(roomId, "p1");
+    expect(m.view(roomId, "display").selectedGame).toBeNull();
+    expect(code(() => m.selectGame(roomId, "p2", "demo"))).toBe("forbidden");
+    expect(code(() => m.selectGame(roomId, "p1", "inconnu"))).toBe("no_game");
+    m.selectGame(roomId, "p1", "demo");
+    expect(m.view(roomId, "player", "p2").selectedGame).toBe("demo");
+    m.startGame(roomId, "p1", "demo", { rounds: 1 });
+    expect(code(() => m.selectGame(roomId, "p1", "demo"))).toBe("bad_phase");
+    m.backToLobby(roomId, "p1");
+    expect(m.view(roomId, "display").selectedGame).toBeNull();
+  });
+  it("le score local repart à zéro à chaque partie, le global s'accumule", () => {
+    const { m, roomId } = setup();
+    m.join(roomId, "p1", "Alice", "x"); m.join(roomId, "p2", "Bob", "x"); m.claimHost(roomId, "p1");
+    for (let i = 0; i < 2; i++) {
+      m.startGame(roomId, "p1", "demo", { rounds: 1 });
+      expect(m.view(roomId, "display").game!.scores).toEqual({ p1: 0, p2: 0 }); // local remis à zéro
+      m.dispatch(roomId, "player", "p2", "buzz"); m.dispatch(roomId, "host", "p1", "validate");
+      expect(m.view(roomId, "display").game!.scores!.p2).toBe(1);
+      m.backToLobby(roomId, "p1");
+    }
+    expect(m.view(roomId, "display").players.find((p) => p.playerId === "p2")!.score).toBe(2);
+  });
+  it("un nouveau joueur peut rejoindre au retour au lobby avec un score global à zéro", () => {
+    const { m, roomId } = setup();
+    m.join(roomId, "p1", "Alice", "x"); m.claimHost(roomId, "p1");
+    m.startGame(roomId, "p1", "demo", { rounds: 1 });
+    m.backToLobby(roomId, "p1");
+    m.join(roomId, "p3", "Carl", "x");
+    expect(m.view(roomId, "display").players.find((p) => p.playerId === "p3")!.score).toBe(0);
+  });
+});
+
+describe("mode host : l'écran de l'animateur est l'affichage", () => {
+  function hostRoom() {
+    // Gestionnaire dédié : l'aléa constant de setup() ne permet pas de créer une 2e room (code déjà pris).
+    const m = new RoomManager({ now: () => 1_000_000, random: Math.random });
+    m.registerGame(demoGame as never);
+    const { roomId } = m.createRoom("host");
+    m.join(roomId, "h", "Anim", "x"); m.claimHost(roomId, "h");
+    m.join(roomId, "p1", "Alice", "x"); m.join(roomId, "p2", "Bob", "x");
+    return { m, roomId };
+  }
+  it("l'animateur n'apparaît pas parmi les joueurs et ne peut pas jouer", () => {
+    const { m, roomId } = hostRoom();
+    expect(m.view(roomId, "display").players.map((p) => p.playerId)).toEqual(["p1", "p2"]);
+    m.startGame(roomId, "h", "demo", { rounds: 1 });
+    expect(m.view(roomId, "display").game!.scores).toEqual({ p1: 0, p2: 0 });
+    expect(code(() => m.dispatch(roomId, "player", "h", "buzz"))).toBe("forbidden");
+    m.dispatch(roomId, "player", "p1", "buzz");
+    m.dispatch(roomId, "host", "h", "validate");
+    expect(m.view(roomId, "display").phase).toBe("results");
+  });
+  it("en mode salon, l'admin joue aussi depuis son téléphone", () => {
+    const { m, roomId } = setup();
+    m.join(roomId, "p1", "Alice", "x"); m.claimHost(roomId, "p1");
+    expect(m.view(roomId, "display").players.map((p) => p.playerId)).toContain("p1");
+    m.startGame(roomId, "p1", "demo", { rounds: 1 });
+    m.dispatch(roomId, "player", "p1", "buzz"); // pas d'erreur
+  });
+});
+
+describe("instantanés : la room survit à un redémarrage", () => {
+  it("restaure joueurs, hôte, scores, partie en cours et choix du jeu", () => {
+    const a = setup();
+    a.m.join(a.roomId, "p1", "Alice", "av:1"); a.m.join(a.roomId, "p2", "Bob", "av:2"); a.m.claimHost(a.roomId, "p1");
+    a.m.startGame(a.roomId, "p1", "demo", { rounds: 2 });
+    a.m.dispatch(a.roomId, "player", "p2", "buzz");
+    const snap = JSON.parse(JSON.stringify(a.m.snapshotRoom(a.roomId))); // aller-retour JSON, comme en base
+
+    const m2 = new RoomManager({ now: () => 2_000_000, random: Math.random });
+    m2.registerGame(demoGame as never);
+    expect(m2.restore([snap])).toBe(1);
+    expect(m2.findByCode(a.code)).toBe(a.roomId);
+    const v = m2.view(a.roomId, "player", "p2");
+    expect(v.phase).toBe("playing");
+    expect(v.hostId).toBe("p1");
+    expect(v.players.map((p) => p.pseudo)).toEqual(["Alice", "Bob"]);
+    expect((v.game!.view as { buzzed: string }).buzzed).toBe("p2");
+    expect(m2.join(a.roomId, "p2", "Bob", "av:2")).toBe(true); // reconnexion d'un joueur connu
+    m2.dispatch(a.roomId, "host", "p1", "validate"); // la partie reprend là où elle était
+    expect(m2.view(a.roomId, "display").game!.scores!.p2).toBe(1);
+  });
+});
+
+describe("hôte injoignable : la room est fermée", () => {
+  function roomOf(mode: "host" | "salon") {
+    let t = 1_000_000;
+    const m = new RoomManager({ now: () => t, random: Math.random });
+    m.registerGame(demoGame as never);
+    const { roomId, code } = m.createRoom(mode);
+    m.join(roomId, "h", "Hôte", "x"); m.claimHost(roomId, "h");
+    m.join(roomId, "p1", "Alice", "x");
+    return { m, roomId, code, advance: (ms: number) => { t += ms; } };
+  }
+  it("mode host : fermée après 10 s sans nouvelles de l'hôte, pas avant", () => {
+    const { m, roomId, code, advance } = roomOf("host");
+    advance(9_000); m.heartbeat(roomId, "p1");
+    expect(m.sweep().closed).toEqual([]);
+    advance(2_000); m.heartbeat(roomId, "p1"); // les joueurs répondent, l'hôte non
+    expect(m.sweep().closed).toEqual([{ roomId, reason: "host" }]);
+    expect(m.exists(roomId)).toBe(false);
+    expect(m.findByCode(code)).toBeUndefined(); // code libéré
+  });
+  it("un signe de vie de l'hôte (ex. F5) repousse l'échéance", () => {
+    const { m, roomId, advance } = roomOf("host");
+    advance(8_000); m.heartbeat(roomId, "h");
+    advance(8_000);
+    expect(m.sweep().closed).toEqual([]);
+  });
+  it("mode salon : l'hôte (un téléphone) a 60 s", () => {
+    const { m, roomId, advance } = roomOf("salon");
+    advance(59_000); m.heartbeat(roomId, "p1");
+    expect(m.sweep().closed).toEqual([]);
+    advance(2_000); m.heartbeat(roomId, "p1");
+    expect(m.sweep().closed).toEqual([{ roomId, reason: "host" }]);
+  });
+  it("closeRoom ferme tout de suite", () => {
+    const { m, roomId } = roomOf("salon");
+    m.closeRoom(roomId);
+    expect(m.exists(roomId)).toBe(false);
+  });
+});
+

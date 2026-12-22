@@ -1,0 +1,105 @@
+import { z } from "zod";
+
+/** Réactions autorisées : liste fermée, jamais de texte libre envoyé à l'écran principal. */
+export const REACTIONS = ["👏", "😂", "🔥", "❤️", "😮", "🎉", "👍", "😭"] as const;
+export type Reaction = (typeof REACTIONS)[number];
+
+export const PSEUDO_MIN = 2;
+export const PSEUDO_MAX = 16;
+
+const pseudo = z.string().trim().min(PSEUDO_MIN).max(PSEUDO_MAX);
+
+export const clientMessage = z.discriminatedUnion("t", [
+  z.object({
+    t: z.literal("join"),
+    code: z.string().max(12),
+    pseudo,
+    avatar: z.string().max(32).default("🙂"),
+    deviceId: z.string().max(64),
+    secret: z.string().max(128),
+  }),
+  z.object({
+    t: z.literal("link"),
+    code: z.string().max(12),
+    pseudo,
+    avatar: z.string().max(32).default("🙂"),
+    deviceId: z.string().max(64),
+    secret: z.string().max(128),
+  }),
+  z.object({ t: z.literal("forget"), deviceId: z.string().max(64), secret: z.string().max(128) }),
+  z.object({ t: z.literal("resume"), deviceId: z.string().max(64), secret: z.string().max(128) }),
+  z.object({
+    t: z.literal("create"),
+    pseudo,
+    avatar: z.string().max(32).default("🙂"),
+    deviceId: z.string().max(64),
+    secret: z.string().max(128),
+    mode: z.enum(["distance", "host"]).optional(),
+  }),
+  z.object({
+    t: z.literal("display"),
+    deviceId: z.string().max(64),
+    secret: z.string().max(128),
+    forceNew: z.boolean().optional(),
+    mode: z.enum(["salon", "host", "distance", "hybride"]).optional(),
+  }),
+  z.object({ t: z.literal("host.claim") }),
+  z.object({ t: z.literal("host.transfer"), to: z.string().max(64) }),
+  z.object({ t: z.literal("host.select"), game: z.string().max(32) }),
+  z.object({ t: z.literal("emoji"), emoji: z.enum(REACTIONS) }),
+  z.object({ t: z.literal("host.start"), game: z.string().max(32), options: z.unknown().optional() }),
+  z.object({ t: z.literal("host.cmd"), name: z.string().max(32), data: z.unknown().optional() }),
+  z.object({ t: z.literal("host.lobby") }),
+  z.object({ t: z.literal("host.kick"), playerId: z.string().max(64) }),
+  z.object({ t: z.literal("host.lock"), locked: z.boolean() }),
+  z.object({ t: z.literal("host.attach"), from: z.string().max(64), to: z.string().max(64) }),
+  z.object({ t: z.literal("play.act"), name: z.string().max(32), data: z.unknown().optional() }),
+  z.object({ t: z.literal("sync.ping"), clientTime: z.number() }),
+  z.object({ t: z.literal("leave") }),
+]);
+export type ClientMessage = z.infer<typeof clientMessage>;
+
+export type ErrorCode =
+  | "bad_message" | "forbidden" | "room_not_found" | "room_locked" | "room_full"
+  | "room_closed" | "pseudo_invalid" | "pseudo_taken" | "no_game" | "bad_phase" | "kicked" | "rate_limited";
+
+/**
+ * salon : une TV affiche, tous jouent sur leur téléphone (le premier joueur est admin).
+ * host : l'écran de l'admin sert d'affichage et de contrôle ; il ne joue pas (il joue depuis un second appareil).
+ * distance : chacun a ses réponses et l'affichage sur son propre écran.
+ */
+export type RoomMode = "salon" | "host" | "distance" | "hybride";
+
+export type RoomPhase = "lobby" | "playing" | "results" | "closed";
+
+export interface PlayerInfo {
+  playerId: string;
+  pseudo: string;
+  avatar: string;
+  score: number;
+  present: boolean;
+}
+
+export interface RoomView {
+  roomId: string;
+  code: string;
+  mode: RoomMode;
+  phase: RoomPhase;
+  locked: boolean;
+  hostId: string | null;
+  /** Jeu choisi par l'hôte (null = choix en attente). */
+  selectedGame: string | null;
+  players: PlayerInfo[];
+  you: { role: "display" | "host" | "player"; playerId?: string };
+  games: string[];
+  /** `scores` = points de la partie en cours (locaux) ; `players[].score` = score global de la room. */
+  game?: { id: string; view: unknown; scores?: Record<string, number> };
+}
+
+export type ServerMessage =
+  | { t: "view"; view: RoomView }
+  | { t: "welcome"; playerId: string; roomId: string }
+  | { t: "pairing"; code: string; expiresAt: number }
+  | { t: "emoji"; id: string; playerId: string; emoji: string }
+  | { t: "sync.pong"; clientTime: number; serverTime: number }
+  | { t: "error"; code: ErrorCode; message: string };
