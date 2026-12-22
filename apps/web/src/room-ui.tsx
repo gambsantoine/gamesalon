@@ -5,8 +5,8 @@ import { THEMES } from "@salon/game-quiz";
 import { Avatar, Crown, hueColor } from "./avatar";
 import { conn } from "./net";
 import { GameView } from "./pages/GameView";
-import { StageRoom, fz, gameLabel, u } from "./display";
-import { useDialog } from "./Modal";
+import { CATEGORIES, StageRoom, fz, gameLabel, u, useChoosing } from "./display";
+import { ConfirmModal, useDialog } from "./Modal";
 import { QuizHostControls, QuizSetup, QuizSettings, quizStatus, tq, useQuizOptions, type QuizViewData } from "./pages/QuizView";
 import { t } from "./i18n";
 
@@ -41,7 +41,11 @@ export function PhaseBanner({ view, big, text }: { view: RoomView; big?: boolean
 export function JoinBanner({ view, size = "tv" }: { view: RoomView; size?: "tv" | "compact" }) {
   const [qr, setQr] = useState("");
   const url = `${location.origin}/play/${view.code}`;
-  useEffect(() => { QRCode.toDataURL(url, { margin: 1, width: 400 }).then(setQr); }, [url]);
+  useEffect(() => {
+    let alive = true;
+    QRCode.toDataURL(url, { margin: 1, width: 400 }).then((d) => { if (alive) setQr(d); }).catch(() => { if (alive) setQr(""); });
+    return () => { alive = false; };
+  }, [url]);
   const big = size === "tv";
   return (
     <header className={`flex shrink-0 items-center justify-between gap-6 bg-panel ${big ? "rounded-[36px] px-[3vmin] py-[1.6vmin]" : "rounded-[28px] px-[2.5vmin] py-[1.2vmin]"}`}>
@@ -135,7 +139,7 @@ export function Results({ view, big }: { view: RoomView; big?: boolean }) {
   const rows = [...view.players].sort((a, b) => (local[b.playerId] ?? 0) - (local[a.playerId] ?? 0) || b.score - a.score);
   const podium = rows.slice(0, 3);
   const podiumOrder = [podium[1], podium[0], podium[2]].map((p, k) => p && { p, rank: [2, 1, 3][k]! });
-  const podiumColor = ["#C6FF3D", "#3DDCFF", "#FFB43D"];
+  const podiumColor = ["#C6FF3D", "#3DDCFF", "#FFB43D"]; // rang 1, 2, 3 (comme le podium du grand écran)
   const podiumH = ["h-[78%]", "h-[100%]", "h-[58%]"];
   const cell = (first: boolean) => (first ? "bg-lime text-ink" : "bg-panel text-[#F6F3FF]");
   return (
@@ -163,7 +167,7 @@ export function Results({ view, big }: { view: RoomView; big?: boolean }) {
             <div key={x.p.playerId} className="flex h-full min-w-0 flex-1 flex-col items-center justify-end gap-1.5">
               <Avatar seed={x.p.avatar} size={72} />
               <span className="max-w-full truncate font-display text-[1em] font-extrabold">{x.p.pseudo}</span>
-              <div className={`flex w-full flex-col items-center rounded-t-3xl pt-3 text-ink ${podiumH[x.rank - 1]}`} style={{ background: podiumColor[x.rank === 1 ? 1 : x.rank === 2 ? 0 : 2] }}>
+              <div className={`flex w-full flex-col items-center rounded-t-3xl pt-3 text-ink ${podiumH[x.rank - 1]}`} style={{ background: podiumColor[x.rank - 1] }}>
                 <span className="font-display text-[2.4em] font-extrabold leading-none">{x.rank}</span>
                 <span className="text-[.7em] font-bold">{x.p.score} pts</span>
               </div>
@@ -178,11 +182,16 @@ export function Results({ view, big }: { view: RoomView; big?: boolean }) {
 /** Réactions flottantes affichées sur l'écran principal (TV ou écran unique). */
 export function EmojiLayer({ players }: { players: PlayerInfo[] }) {
   const [items, setItems] = useState<{ id: string; playerId: string; emoji: string; x: number }[]>([]);
-  useEffect(() => conn.onEmoji((e) => {
-    const item = { ...e, x: 5 + Math.random() * 85 };
-    setItems((l) => [...l.slice(-30), item]);
-    setTimeout(() => setItems((l) => l.filter((i) => i.id !== item.id)), 3000);
-  }), []);
+  useEffect(() => {
+    const timeouts = new Set<ReturnType<typeof setTimeout>>();
+    const off = conn.onEmoji((e) => {
+      const item = { ...e, x: 5 + Math.random() * 85 };
+      setItems((l) => [...l.slice(-30), item]);
+      const id = setTimeout(() => { timeouts.delete(id); setItems((l) => l.filter((i) => i.id !== item.id)); }, 3000);
+      timeouts.add(id);
+    });
+    return () => { off(); timeouts.forEach(clearTimeout); };
+  }, []);
   return (
     <div aria-hidden className="pointer-events-none fixed inset-0 z-40 overflow-hidden">
       {items.map((i) => {
@@ -216,7 +225,9 @@ function HostWizard({ view, quiz, onClose, phone }: { view: RoomView; quiz: Retu
   const [step, setStep] = useState<1 | 2>(1);
   const [pick, setPick] = useState(view.selectedGame ?? view.games[0] ?? "");
   const box = useDialog<HTMLElement>(onClose);
+  const skipClear = useChoosing(step === 1 ? "game" : "theme", quiz.themeId);
   const launch = () => {
+    skipClear.current = true;
     conn.send({ t: "host.select", game: pick });
     conn.send({ t: "host.start", game: pick, options: pick === "quiz" ? quiz.options : { rounds: 3 } });
     onClose();
@@ -235,9 +246,9 @@ function HostWizard({ view, quiz, onClose, phone }: { view: RoomView; quiz: Retu
         {step === 1 ? (
           <>
             <h2 id="wiz-title" className="font-display text-3xl font-extrabold sm:text-4xl">Choisis un jeu</h2>
-            <div role="radiogroup" aria-label="Jeu" className="grid gap-3.5 sm:grid-cols-3">
+            <div role="group" aria-label="Jeu" className="grid gap-3.5 sm:grid-cols-3">
               {view.games.map((g) => (
-                <button key={g} type="button" role="radio" aria-checked={pick === g} onClick={() => setPick(g)}
+                <button key={g} type="button" aria-pressed={pick === g} onClick={() => setPick(g)}
                   className={`grid gap-1 rounded-[28px] bg-card px-6 py-5 text-left ${pick === g ? "ring-[3px] ring-lime" : ""}`}>
                   <span className="font-display text-[1.75rem] font-extrabold">{gameLabel(g)}</span>
                   <span className="text-[17px] text-soft">{g === "quiz" ? "Questions à choix, vite et juste." : "Teste le buzzer sur vos téléphones."}</span>
@@ -270,18 +281,12 @@ function HostWizard({ view, quiz, onClose, phone }: { view: RoomView; quiz: Retu
 }
 
 // ---- Assistant de l'hôte sur grand écran (maquettes HostChoixJeu → HostChoixQuiz → HostReglages) -------------------------
-/** Catégories façon « Netflix » regroupant les thèmes réels du quiz. */
-const CATEGORIES: { name: string; ids: string[] }[] = [
-  { name: "Populaires", ids: ["culture-generale", "culture-pop"] },
-  { name: "Culture et loisirs", ids: ["geographie"] },
-  { name: "Sciences et nature", ids: ["sciences", "animaux"] },
-];
 const norm = (x: string) => x.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 const display: CSSProperties = { fontFamily: "'Bricolage Grotesque', system-ui, sans-serif" };
 
 function ThemeCard({ name, emoji, color, on, onPick }: { name: string; emoji: string; color: string; on: boolean; onPick: () => void }) {
   return (
-    <button type="button" role="radio" aria-checked={on} onClick={onPick}
+    <button type="button" aria-pressed={on} onClick={onPick}
       style={{ position: "relative", boxSizing: "border-box", flex: "none", width: u(186), minWidth: 120, height: u(84), minHeight: 56, borderRadius: u(20), padding: `0 ${u(16)}`, overflow: "hidden", border: 0, cursor: "pointer", display: "flex", flexDirection: "column", justifyContent: "center", textAlign: "left",
         background: on ? "#C6FF3D" : `linear-gradient(135deg, ${color}66 0%, #271E5E 70%)`, color: on ? "#0F0B24" : "#F6F3FF" }}>
       <span aria-hidden style={{ position: "absolute", right: u(-6), bottom: u(-14), fontSize: `max(36px, ${u(64)})`, lineHeight: 1, opacity: 0.95, transform: "rotate(-12deg)", filter: "drop-shadow(0 4px 6px rgba(0,0,0,.35))" }}>{emoji}</span>
@@ -306,13 +311,13 @@ function ThemeStep({ o }: { o: ReturnType<typeof useQuizOptions> }) {
     <>
       <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: u(24) }}>
         <h2 id="wiz-title" tabIndex={-1} style={{ ...display, margin: 0, fontSize: fz(40), lineHeight: 1.1, fontWeight: 800, outline: "none" }}>Quiz : choisis un thème</h2>
-        <label style={{ display: "flex", alignItems: "center", gap: u(10), width: `min(${u(360)}, 100%)`, height: `max(44px, ${u(52)})`, boxSizing: "border-box", padding: `0 ${u(20)}`, borderRadius: 999, background: "#271E5E", border: "2px solid #5B4FA8" }}>
+        <label className="search-wrap" style={{ display: "flex", alignItems: "center", gap: u(10), width: `min(${u(360)}, 100%)`, height: `max(44px, ${u(52)})`, boxSizing: "border-box", padding: `0 ${u(20)}`, borderRadius: 999, background: "#271E5E", border: "2px solid #5B4FA8" }}>
           <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#F6F3FF" strokeWidth="2.4" strokeLinecap="round" aria-hidden style={{ flex: "none" }}><circle cx="11" cy="11" r="7" /><path d="M20 20l-4-4" /></svg>
           <input type="search" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Rechercher un thème" placeholder="Rechercher un thème…"
             style={{ flex: 1, minWidth: 0, background: "transparent", border: 0, outline: 0, color: "#F6F3FF", fontFamily: "inherit", fontSize: fz(18), fontWeight: 500 }} />
         </label>
       </div>
-      <div role="radiogroup" aria-label={tq.theme} style={{ flex: 1, minHeight: 0, display: "flex", flexDirection: "column", gap: u(10), overflowY: "auto", overflowX: "hidden" }}>
+      <div role="group" aria-label={tq.theme} style={{ flex: 1, minHeight: 0, display: "flex", flexDirection: "column", gap: u(10), overflowY: "auto", overflowX: "hidden" }}>
         {list.map((c) => {
           const tiles = c.items.length + (showMix && c.name === "Populaires" ? 1 : 0);
           const expanded = open === c.name;
@@ -339,10 +344,15 @@ function WideWizard({ view, quiz, onClose }: { view: RoomView; quiz: ReturnType<
   const [step, setStep] = useState<1 | 2 | 3>(1);
   const [pick, setPick] = useState(view.selectedGame ?? view.games[0] ?? "");
   const box = useDialog<HTMLElement>(onClose);
+  const skipClear = useChoosing(step === 1 ? "game" : "theme", quiz.themeId); // l'écran principal suit l'assistant
   const first = useRef(true);
-  useEffect(() => { if (first.current) { first.current = false; return; } box.current?.querySelector<HTMLElement>("#wiz-title")?.focus(); }, [step]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => {
+    if (first.current) { first.current = false; box.current?.querySelector<HTMLElement>('[aria-pressed="true"]')?.focus(); return; } // pas sur « Fermer » à l'ouverture
+    box.current?.querySelector<HTMLElement>("#wiz-title")?.focus();
+  }, [step]); // eslint-disable-line react-hooks/exhaustive-deps
   const isQuiz = pick === "quiz";
   const launch = () => {
+    skipClear.current = true; // le noyau remet `choosing` à zéro au lancement
     conn.send({ t: "host.select", game: pick });
     conn.send({ t: "host.start", game: pick, options: isQuiz ? quiz.options : { rounds: 3 } });
     onClose();
@@ -372,9 +382,9 @@ function WideWizard({ view, quiz, onClose }: { view: RoomView; quiz: ReturnType<
         {step === 1 && (
           <>
             <h2 id="wiz-title" tabIndex={-1} style={{ ...display, margin: 0, fontSize: fz(40), fontWeight: 800, outline: "none" }}>Choisis un jeu</h2>
-            <div role="radiogroup" aria-label="Jeu" style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 200px), 1fr))", gap: u(14) }}>
+            <div role="group" aria-label="Jeu" style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 200px), 1fr))", gap: u(14) }}>
               {view.games.map((g) => (
-                <button key={g} type="button" role="radio" aria-checked={pick === g} onClick={() => setPick(g)}
+                <button key={g} type="button" aria-pressed={pick === g} onClick={() => setPick(g)}
                   style={{ display: "grid", gap: u(4), borderRadius: u(28), padding: `${u(20)} ${u(24)}`, background: "#271E5E", border: 0, color: "#F6F3FF", textAlign: "left", cursor: "pointer", boxShadow: pick === g ? "0 0 0 3px #C6FF3D" : "none" }}>
                   <span style={{ ...display, fontSize: fz(28), fontWeight: 800 }}>{gameLabel(g)}{pick === g && <span className="sr-only"> (sélectionné)</span>}</span>
                   <span style={{ fontSize: fz(17), color: "#C4BCEE" }}>{g === "quiz" ? "Questions à choix, vite et juste." : "Teste le buzzer sur vos téléphones."}</span>
@@ -431,7 +441,7 @@ function ReactionsButton() {
   useEffect(() => {
     if (!open) return;
     const onDoc = (e: MouseEvent) => { if (!ref.current?.contains(e.target as Node)) setOpen(false); };
-    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") setOpen(false); };
+    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") { setOpen(false); ref.current?.querySelector("button")?.focus(); } };
     document.addEventListener("mousedown", onDoc);
     document.addEventListener("keydown", onKey);
     return () => { document.removeEventListener("mousedown", onDoc); document.removeEventListener("keydown", onKey); };
@@ -453,11 +463,12 @@ function ReactionsButton() {
 /** Exclure un joueur (compact : une liste dans une fenêtre flottante plutôt qu'un bouton par joueur dans la barre). */
 function KickMenu({ others }: { others: PlayerInfo[] }) {
   const [open, setOpen] = useState(false);
+  const [target, setTarget] = useState<PlayerInfo | null>(null);
   const ref = useRef<HTMLSpanElement>(null);
   useEffect(() => {
     if (!open) return;
     const onDoc = (e: MouseEvent) => { if (!ref.current?.contains(e.target as Node)) setOpen(false); };
-    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") setOpen(false); };
+    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") { setOpen(false); ref.current?.querySelector("button")?.focus(); } };
     document.addEventListener("mousedown", onDoc);
     document.addEventListener("keydown", onKey);
     return () => { document.removeEventListener("mousedown", onDoc); document.removeEventListener("keydown", onKey); };
@@ -471,9 +482,15 @@ function KickMenu({ others }: { others: PlayerInfo[] }) {
       {open && (
         <ul role="group" aria-label={`${t.kick} un joueur`} style={{ position: "absolute", right: 0, bottom: "calc(100% + 10px)", zIndex: 30, margin: 0, listStyle: "none", display: "grid", gap: 4, width: "max-content", maxWidth: "80vw", maxHeight: "50dvh", overflowY: "auto", padding: 8, background: "#271E5E", borderRadius: 24, boxShadow: "0 0 0 3px #3A2F82" }}>
           {others.map((p) => (
-            <li key={p.playerId}><button type="button" onClick={() => { conn.send({ t: "host.kick", playerId: p.playerId }); setOpen(false); }} className="btn-soft w-full justify-start px-4 text-left" style={{ background: "transparent" }}>{t.kick} {p.pseudo}</button></li>
+            <li key={p.playerId}><button type="button" onClick={() => { setTarget(p); setOpen(false); }} className="btn-soft w-full justify-start px-4 text-left" style={{ background: "transparent" }}>{t.kick} {p.pseudo}</button></li>
           ))}
         </ul>
+      )}
+      {target && (
+        <ConfirmModal title={t.kickTitle} confirmLabel={`${t.kick} ${target.pseudo}`} cancelLabel={t.cancel} danger
+          onCancel={() => setTarget(null)} onConfirm={() => { conn.send({ t: "host.kick", playerId: target.playerId }); setTarget(null); }}>
+          <p style={{ margin: 0 }}>{t.kickText.replace("{name}", target.pseudo)}</p>
+        </ConfirmModal>
       )}
     </span>
   );
