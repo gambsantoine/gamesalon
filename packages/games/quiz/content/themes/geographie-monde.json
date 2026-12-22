@@ -1,0 +1,1054 @@
+{
+  "id": "geographie-monde",
+  "name": "Géographie du monde",
+  "emoji": "🌍",
+  "hue": 140,
+  "category": "Culture et loisirs",
+  "questions": [
+    {
+      "id": "gm01",
+      "text": "Le Nil se jette dans la mer Méditerranée.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "gm02",
+      "text": "Quel pays a ce drapeau ?",
+      "image": "/quiz/geographie-monde/gm02.svg",
+      "choices": [
+        {
+          "text": "Le Japon"
+        },
+        {
+          "text": "La Corée du Sud"
+        },
+        {
+          "text": "Le Bangladesh"
+        },
+        {
+          "text": "Le Laos"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "gm03",
+      "text": "Lesquelles de ces villes sont des capitales ?",
+      "choices": [
+        {
+          "text": "Berlin"
+        },
+        {
+          "text": "Munich"
+        },
+        {
+          "text": "Vienne"
+        },
+        {
+          "text": "Zurich"
+        },
+        {
+          "text": "Varsovie"
+        },
+        {
+          "text": "Cracovie"
+        }
+      ],
+      "correct": [
+        0,
+        2,
+        4
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "gm04",
+      "text": "Quelle est la capitale de l'Australie ?",
+      "choices": [
+        {
+          "text": "Sydney"
+        },
+        {
+          "text": "Melbourne"
+        },
+        {
+          "text": "Canberra"
+        },
+        {
+          "text": "Perth"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "gm05",
+      "text": "Quel est le plus grand pays du monde par sa superficie ?",
+      "choices": [
+        {
+          "text": "La Russie"
+        },
+        {
+          "text": "Le Canada"
+        },
+        {
+          "text": "La Chine"
+        },
+        {
+          "text": "Les États-Unis"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "gm06",
+      "text": "À quel pays appartient ce drapeau ?",
+      "image": "/quiz/geographie-monde/gm06.svg",
+      "choices": [
+        {
+          "text": "L'Irlande"
+        },
+        {
+          "text": "L'Italie"
+        },
+        {
+          "text": "La Hongrie"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 17
+    },
+    {
+      "id": "gm07",
+      "text": "Quel fleuve traverse Paris ?",
+      "choices": [
+        {
+          "text": "La Seine"
+        },
+        {
+          "text": "La Loire"
+        },
+        {
+          "text": "Le Rhône"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "gm08",
+      "text": "Par lesquels de ces pays passe l'équateur ?",
+      "choices": [
+        {
+          "text": "Le Kenya"
+        },
+        {
+          "text": "L'Inde"
+        },
+        {
+          "text": "Le Brésil"
+        },
+        {
+          "text": "L'Égypte"
+        }
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "gm09",
+      "text": "Quelle est la plus haute montagne du monde ?",
+      "choices": [
+        {
+          "text": "L'Everest"
+        },
+        {
+          "text": "Le K2"
+        },
+        {
+          "text": "Le mont Blanc"
+        },
+        {
+          "text": "Le Kilimandjaro"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "gm10",
+      "text": "De quel pays est ce drapeau ?",
+      "image": "/quiz/geographie-monde/gm10.svg",
+      "choices": [
+        {
+          "text": "La Norvège"
+        },
+        {
+          "text": "Le Danemark"
+        },
+        {
+          "text": "La Suède"
+        },
+        {
+          "text": "La Finlande"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "gm11",
+      "text": "Quelle ville est la capitale du Japon ?",
+      "choices": [
+        {
+          "text": "Osaka"
+        },
+        {
+          "text": "Kyoto"
+        },
+        {
+          "text": "Tokyo"
+        },
+        {
+          "text": "Hiroshima"
+        },
+        {
+          "text": "Nagoya"
+        },
+        {
+          "text": "Sapporo"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "gm12",
+      "text": "Sur quel continent se trouve le Kenya ?",
+      "choices": [
+        {
+          "text": "L'Asie"
+        },
+        {
+          "text": "L'Amérique du Sud"
+        },
+        {
+          "text": "L'Océanie"
+        },
+        {
+          "text": "L'Afrique"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "gm13",
+      "text": "Lesquels de ces pays n'ont pas d'accès à la mer ?",
+      "choices": [
+        {
+          "text": "Le Portugal"
+        },
+        {
+          "text": "La Suisse"
+        },
+        {
+          "text": "L'Espagne"
+        },
+        {
+          "text": "L'Autriche"
+        },
+        {
+          "text": "La Mongolie"
+        },
+        {
+          "text": "La Bolivie"
+        }
+      ],
+      "correct": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "gm14",
+      "text": "Quel pays a ce drapeau bicolore ?",
+      "image": "/quiz/geographie-monde/gm14.svg",
+      "choices": [
+        {
+          "text": "La Suède"
+        },
+        {
+          "text": "La Pologne"
+        },
+        {
+          "text": "La Roumanie"
+        },
+        {
+          "text": "L'Ukraine"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "gm15",
+      "text": "La capitale de la Turquie est Istanbul.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "gm16",
+      "text": "Quelle est la capitale du Brésil ?",
+      "choices": [
+        {
+          "text": "Rio de Janeiro"
+        },
+        {
+          "text": "Brasilia"
+        },
+        {
+          "text": "São Paulo"
+        },
+        {
+          "text": "Salvador"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "gm17",
+      "text": "Quel océan sépare l'Europe de l'Amérique ?",
+      "choices": [
+        {
+          "text": "L'océan Pacifique"
+        },
+        {
+          "text": "L'océan Atlantique"
+        },
+        {
+          "text": "L'océan Indien"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "gm18",
+      "text": "Lesquelles de ces terres sont des îles ?",
+      "choices": [
+        {
+          "text": "Madagascar"
+        },
+        {
+          "text": "La Bretagne"
+        },
+        {
+          "text": "La Sicile"
+        },
+        {
+          "text": "La Floride"
+        },
+        {
+          "text": "La Corse"
+        },
+        {
+          "text": "Cuba"
+        }
+      ],
+      "correct": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "gm19",
+      "text": "De quel pays est ce drapeau carré ?",
+      "image": "/quiz/geographie-monde/gm19.svg",
+      "choices": [
+        {
+          "text": "La Suisse"
+        },
+        {
+          "text": "Le Danemark"
+        },
+        {
+          "text": "L'Autriche"
+        },
+        {
+          "text": "La Géorgie"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "gm20",
+      "text": "Quelle est la capitale de la Suisse ?",
+      "choices": [
+        {
+          "text": "Zurich"
+        },
+        {
+          "text": "Genève"
+        },
+        {
+          "text": "Bâle"
+        },
+        {
+          "text": "Berne"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "gm21",
+      "text": "Quel détroit sépare l'Europe de l'Afrique à l'ouest ?",
+      "choices": [
+        {
+          "text": "Le détroit de Gibraltar"
+        },
+        {
+          "text": "Le Bosphore"
+        },
+        {
+          "text": "Les Dardanelles"
+        },
+        {
+          "text": "Le détroit d'Ormuz"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "gm22",
+      "text": "Quel pays a ce drapeau à neuf bandes ?",
+      "image": "/quiz/geographie-monde/gm22.svg",
+      "choices": [
+        {
+          "text": "Israël"
+        },
+        {
+          "text": "La Finlande"
+        },
+        {
+          "text": "La Grèce"
+        },
+        {
+          "text": "L'Uruguay"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "gm23",
+      "text": "Lesquels de ces fleuves coulent en Afrique ?",
+      "choices": [
+        {
+          "text": "Le Danube"
+        },
+        {
+          "text": "Le Nil"
+        },
+        {
+          "text": "L'Amazone"
+        },
+        {
+          "text": "Le Congo"
+        },
+        {
+          "text": "Le Mékong"
+        },
+        {
+          "text": "Le Niger"
+        }
+      ],
+      "correct": [
+        1,
+        3,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "gm24",
+      "text": "Dans quel pays se trouve le Machu Picchu ?",
+      "choices": [
+        {
+          "text": "Le Mexique"
+        },
+        {
+          "text": "Le Pérou"
+        },
+        {
+          "text": "La Bolivie"
+        },
+        {
+          "text": "Le Chili"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "gm25",
+      "text": "Quelle est la capitale de la Norvège ?",
+      "choices": [
+        {
+          "text": "Stockholm"
+        },
+        {
+          "text": "Copenhague"
+        },
+        {
+          "text": "Oslo"
+        },
+        {
+          "text": "Helsinki"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "gm26",
+      "text": "Lequel de ces drapeaux est celui de l'Allemagne ?",
+      "choices": [
+        {
+          "image": "/quiz/geographie-monde/gm26-a.svg"
+        },
+        {
+          "image": "/quiz/geographie-monde/gm26-b.svg"
+        },
+        {
+          "image": "/quiz/geographie-monde/gm26-c.svg"
+        },
+        {
+          "image": "/quiz/geographie-monde/gm26-d.svg"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "gm27",
+      "text": "Quel est le plus petit pays du monde par sa superficie ?",
+      "choices": [
+        {
+          "text": "Monaco"
+        },
+        {
+          "text": "Le Vatican"
+        },
+        {
+          "text": "Saint-Marin"
+        },
+        {
+          "text": "Le Liechtenstein"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "gm28",
+      "text": "Lesquels de ces pays sont en Amérique du Sud ?",
+      "choices": [
+        {
+          "text": "Le Mexique"
+        },
+        {
+          "text": "Le Chili"
+        },
+        {
+          "text": "Cuba"
+        },
+        {
+          "text": "Le Pérou"
+        },
+        {
+          "text": "Le Panama"
+        },
+        {
+          "text": "L'Argentine"
+        }
+      ],
+      "correct": [
+        1,
+        3,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "gm29",
+      "text": "Dans quel pays se trouve la ville de Marrakech ?",
+      "choices": [
+        {
+          "text": "Le Maroc"
+        },
+        {
+          "text": "La Tunisie"
+        },
+        {
+          "text": "L'Algérie"
+        },
+        {
+          "text": "L'Égypte"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "gm30",
+      "text": "Quel drapeau est celui de la France ?",
+      "choices": [
+        {
+          "image": "/quiz/geographie-monde/gm30-a.svg"
+        },
+        {
+          "image": "/quiz/geographie-monde/gm30-b.svg"
+        },
+        {
+          "image": "/quiz/geographie-monde/gm30-c.svg"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 17
+    },
+    {
+      "id": "gm31",
+      "text": "Quelle chaîne de montagnes sépare la France de l'Espagne ?",
+      "choices": [
+        {
+          "text": "Les Alpes"
+        },
+        {
+          "text": "Les Vosges"
+        },
+        {
+          "text": "Le Jura"
+        },
+        {
+          "text": "Les Pyrénées"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "gm32",
+      "text": "Quelle est la capitale de l'Argentine ?",
+      "choices": [
+        {
+          "text": "Santiago"
+        },
+        {
+          "text": "Lima"
+        },
+        {
+          "text": "Montevideo"
+        },
+        {
+          "text": "Buenos Aires"
+        },
+        {
+          "text": "Bogota"
+        },
+        {
+          "text": "Asunción"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "gm33",
+      "text": "Lesquels de ces pays sont voisins de la France métropolitaine ?",
+      "choices": [
+        {
+          "text": "L'Espagne"
+        },
+        {
+          "text": "Le Portugal"
+        },
+        {
+          "text": "L'Italie"
+        },
+        {
+          "text": "Le Royaume-Uni"
+        },
+        {
+          "text": "L'Allemagne"
+        },
+        {
+          "text": "L'Autriche"
+        }
+      ],
+      "correct": [
+        0,
+        2,
+        4
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "gm34",
+      "text": "Quel drapeau est celui de l'Irlande ?",
+      "choices": [
+        {
+          "image": "/quiz/geographie-monde/gm34-a.svg"
+        },
+        {
+          "image": "/quiz/geographie-monde/gm34-b.svg"
+        },
+        {
+          "image": "/quiz/geographie-monde/gm34-c.svg"
+        },
+        {
+          "image": "/quiz/geographie-monde/gm34-d.svg"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "gm35",
+      "text": "Le Brésil est le plus grand pays d'Amérique du Sud.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "gm36",
+      "text": "Quel est le plus grand océan du monde ?",
+      "choices": [
+        {
+          "text": "L'océan Atlantique"
+        },
+        {
+          "text": "L'océan Indien"
+        },
+        {
+          "text": "L'océan Pacifique"
+        },
+        {
+          "text": "L'océan Arctique"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "gm37",
+      "text": "Quelle est la capitale de la Grèce ?",
+      "choices": [
+        {
+          "text": "Athènes"
+        },
+        {
+          "text": "Sparte"
+        },
+        {
+          "text": "Thessalonique"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "gm38",
+      "text": "Lesquels de ces noms désignent des océans ?",
+      "choices": [
+        {
+          "text": "L'Atlantique"
+        },
+        {
+          "text": "La Méditerranée"
+        },
+        {
+          "text": "Le Pacifique"
+        },
+        {
+          "text": "La mer Rouge"
+        },
+        {
+          "text": "L'océan Indien"
+        },
+        {
+          "text": "L'océan Arctique"
+        }
+      ],
+      "correct": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "gm39",
+      "text": "Comment s'appelle la ligne rouge tracée au milieu de ce globe ?",
+      "image": "/quiz/geographie-monde/gm39.svg",
+      "choices": [
+        {
+          "text": "Le méridien de Greenwich"
+        },
+        {
+          "text": "L'équateur"
+        },
+        {
+          "text": "Le tropique du Cancer"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 17
+    },
+    {
+      "id": "gm40",
+      "text": "Quelle est la capitale du Canada ?",
+      "choices": [
+        {
+          "text": "Toronto"
+        },
+        {
+          "text": "Ottawa"
+        },
+        {
+          "text": "Montréal"
+        },
+        {
+          "text": "Vancouver"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "gm41",
+      "text": "Quelle est la plus grande île du monde ?",
+      "choices": [
+        {
+          "text": "Madagascar"
+        },
+        {
+          "text": "Bornéo"
+        },
+        {
+          "text": "Le Groenland"
+        },
+        {
+          "text": "La Nouvelle-Guinée"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "gm42",
+      "text": "Comment appelle-t-on une ligne rouge reliant les deux pôles ?",
+      "image": "/quiz/geographie-monde/gm42.svg",
+      "choices": [
+        {
+          "text": "Un parallèle"
+        },
+        {
+          "text": "Un tropique"
+        },
+        {
+          "text": "Un méridien"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 17
+    },
+    {
+      "id": "gm43",
+      "text": "Lesquels de ces lieux sont des déserts ?",
+      "choices": [
+        {
+          "text": "Le Sahara"
+        },
+        {
+          "text": "Les Alpes"
+        },
+        {
+          "text": "Le Gobi"
+        },
+        {
+          "text": "L'Amazonie"
+        },
+        {
+          "text": "L'Atacama"
+        },
+        {
+          "text": "L'Himalaya"
+        }
+      ],
+      "correct": [
+        0,
+        2,
+        4
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "gm44",
+      "text": "Quelle mer borde le sud de la France ?",
+      "choices": [
+        {
+          "text": "La Méditerranée"
+        },
+        {
+          "text": "La mer du Nord"
+        },
+        {
+          "text": "La mer Baltique"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "gm45",
+      "text": "Sur quel continent se trouve le Vietnam ?",
+      "choices": [
+        {
+          "text": "L'Asie"
+        },
+        {
+          "text": "L'Afrique"
+        },
+        {
+          "text": "L'Europe"
+        },
+        {
+          "text": "L'Océanie"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    }
+  ]
+}

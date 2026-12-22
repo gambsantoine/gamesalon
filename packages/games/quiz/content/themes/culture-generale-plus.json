@@ -1,0 +1,1038 @@
+{
+  "id": "culture-generale-plus",
+  "name": "Culture générale",
+  "emoji": "🧠",
+  "hue": 265,
+  "category": "Populaires",
+  "questions": [
+    {
+      "id": "cg01",
+      "text": "Qui a peint la Joconde ?",
+      "choices": [
+        {
+          "text": "Michel-Ange"
+        },
+        {
+          "text": "Léonard de Vinci"
+        },
+        {
+          "text": "Raphaël"
+        },
+        {
+          "text": "Botticelli"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "cg02",
+      "text": "Quel est le nom de cette figure ?",
+      "image": "/quiz/culture-generale-plus/cg02.svg",
+      "choices": [
+        {
+          "text": "Hexagone"
+        },
+        {
+          "text": "Pentagone"
+        },
+        {
+          "text": "Octogone"
+        },
+        {
+          "text": "Décagone"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "cg03",
+      "text": "Lesquelles sont des planètes du système solaire ?",
+      "choices": [
+        {
+          "text": "Mars"
+        },
+        {
+          "text": "Vénus"
+        },
+        {
+          "text": "La Lune"
+        },
+        {
+          "text": "Le Soleil"
+        },
+        {
+          "text": "Neptune"
+        },
+        {
+          "text": "Sirius"
+        }
+      ],
+      "correct": [
+        0,
+        1,
+        4
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "cg04",
+      "text": "Une tomate est botaniquement un fruit.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "cg05",
+      "text": "Combien de joueurs par équipe sur le terrain au football ?",
+      "choices": [
+        {
+          "text": "9"
+        },
+        {
+          "text": "11"
+        },
+        {
+          "text": "13"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "cg06",
+      "text": "Sur un dé classique, quelle face est opposée à ce 6 ?",
+      "image": "/quiz/culture-generale-plus/cg06.svg",
+      "choices": [
+        {
+          "text": "1"
+        },
+        {
+          "text": "2"
+        },
+        {
+          "text": "3"
+        },
+        {
+          "text": "4"
+        },
+        {
+          "text": "5"
+        },
+        {
+          "text": "6"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 25
+    },
+    {
+      "id": "cg07",
+      "text": "Quelle planète est la plus proche du Soleil ?",
+      "choices": [
+        {
+          "text": "Mercure"
+        },
+        {
+          "text": "Vénus"
+        },
+        {
+          "text": "Terre"
+        },
+        {
+          "text": "Mars"
+        },
+        {
+          "text": "Jupiter"
+        },
+        {
+          "text": "Saturne"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "cg08",
+      "text": "Lesquels sont des mammifères ?",
+      "choices": [
+        {
+          "text": "Le dauphin"
+        },
+        {
+          "text": "Le requin"
+        },
+        {
+          "text": "La chauve-souris"
+        },
+        {
+          "text": "Le pingouin"
+        },
+        {
+          "text": "La baleine"
+        },
+        {
+          "text": "Le crocodile"
+        }
+      ],
+      "correct": [
+        0,
+        2,
+        4
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "cg09",
+      "text": "Quel est le symbole chimique de l'or ?",
+      "choices": [
+        {
+          "text": "Ag"
+        },
+        {
+          "text": "Au"
+        },
+        {
+          "text": "Or"
+        },
+        {
+          "text": "Fe"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "cg10",
+      "text": "Quelle fraction du disque est coloriée en rouge ?",
+      "image": "/quiz/culture-generale-plus/cg10.svg",
+      "choices": [
+        {
+          "text": "1/2"
+        },
+        {
+          "text": "1/3"
+        },
+        {
+          "text": "1/4"
+        },
+        {
+          "text": "3/4"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "cg11",
+      "text": "Combien de jours compte une année bissextile ?",
+      "choices": [
+        {
+          "text": "366"
+        },
+        {
+          "text": "365"
+        },
+        {
+          "text": "364"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "cg12",
+      "text": "Quel est le mammifère terrestre le plus lourd ?",
+      "choices": [
+        {
+          "text": "Le rhinocéros blanc"
+        },
+        {
+          "text": "L'éléphant d'Afrique"
+        },
+        {
+          "text": "L'hippopotame"
+        },
+        {
+          "text": "La girafe"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "cg13",
+      "text": "Lesquels sont des instruments à cordes ?",
+      "choices": [
+        {
+          "text": "La flûte"
+        },
+        {
+          "text": "La harpe"
+        },
+        {
+          "text": "La trompette"
+        },
+        {
+          "text": "Le violoncelle"
+        }
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "cg14",
+      "text": "Quelle heure indique cette horloge ?",
+      "image": "/quiz/culture-generale-plus/cg14.svg",
+      "choices": [
+        {
+          "text": "5 h 30"
+        },
+        {
+          "text": "6 h 20"
+        },
+        {
+          "text": "4 h 30"
+        },
+        {
+          "text": "3 h 30"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "cg15",
+      "text": "Qui a écrit « Les Misérables » ?",
+      "choices": [
+        {
+          "text": "Victor Hugo"
+        },
+        {
+          "text": "Émile Zola"
+        },
+        {
+          "text": "Honoré de Balzac"
+        },
+        {
+          "text": "Gustave Flaubert"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "cg16",
+      "text": "La Grande Muraille de Chine est visible à l'œil nu depuis la Lune.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "cg17",
+      "text": "Quel gaz les plantes absorbent-elles pour la photosynthèse ?",
+      "choices": [
+        {
+          "text": "L'oxygène"
+        },
+        {
+          "text": "L'azote"
+        },
+        {
+          "text": "Le dioxyde de carbone"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "cg18",
+      "text": "Lesquels sont des gaz à température ambiante ?",
+      "choices": [
+        {
+          "text": "Le fer"
+        },
+        {
+          "text": "L'hélium"
+        },
+        {
+          "text": "Le mercure"
+        },
+        {
+          "text": "L'azote"
+        },
+        {
+          "text": "L'or"
+        },
+        {
+          "text": "L'oxygène"
+        }
+      ],
+      "correct": [
+        1,
+        3,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "cg19",
+      "text": "Que donne le mélange du bleu et du jaune en peinture ?",
+      "image": "/quiz/culture-generale-plus/cg19.svg",
+      "choices": [
+        {
+          "text": "Du vert"
+        },
+        {
+          "text": "Du violet"
+        },
+        {
+          "text": "De l'orange"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 17
+    },
+    {
+      "id": "cg20",
+      "text": "En quelle année a commencé la Révolution française ?",
+      "choices": [
+        {
+          "text": "1769"
+        },
+        {
+          "text": "1799"
+        },
+        {
+          "text": "1789"
+        },
+        {
+          "text": "1815"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "cg21",
+      "text": "Qui a écrit « Roméo et Juliette » ?",
+      "choices": [
+        {
+          "text": "William Shakespeare"
+        },
+        {
+          "text": "Molière"
+        },
+        {
+          "text": "Charles Dickens"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "cg22",
+      "text": "Combien de cases compte un échiquier ?",
+      "image": "/quiz/culture-generale-plus/cg22.svg",
+      "choices": [
+        {
+          "text": "49"
+        },
+        {
+          "text": "56"
+        },
+        {
+          "text": "64"
+        },
+        {
+          "text": "81"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "cg23",
+      "text": "Lesquels sont des peintres ?",
+      "choices": [
+        {
+          "text": "Mozart"
+        },
+        {
+          "text": "Monet"
+        },
+        {
+          "text": "Debussy"
+        },
+        {
+          "text": "Picasso"
+        },
+        {
+          "text": "Chopin"
+        },
+        {
+          "text": "Rembrandt"
+        }
+      ],
+      "correct": [
+        1,
+        3,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "cg24",
+      "text": "Quel est l'os le plus long du corps humain ?",
+      "choices": [
+        {
+          "text": "Le tibia"
+        },
+        {
+          "text": "Le fémur"
+        },
+        {
+          "text": "L'humérus"
+        },
+        {
+          "text": "Le radius"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "cg25",
+      "text": "Combien de cordes possède un violon ?",
+      "choices": [
+        {
+          "text": "4"
+        },
+        {
+          "text": "5"
+        },
+        {
+          "text": "6"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "cg26",
+      "text": "Quel type de triangle est dessiné ici ?",
+      "image": "/quiz/culture-generale-plus/cg26.svg",
+      "choices": [
+        {
+          "text": "Équilatéral"
+        },
+        {
+          "text": "Rectangle"
+        },
+        {
+          "text": "Obtus"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 17
+    },
+    {
+      "id": "cg27",
+      "text": "Quel est le plus grand organe du corps humain ?",
+      "choices": [
+        {
+          "text": "Le foie"
+        },
+        {
+          "text": "Le cerveau"
+        },
+        {
+          "text": "Les poumons"
+        },
+        {
+          "text": "La peau"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "cg28",
+      "text": "Lesquels sont des nombres premiers ?",
+      "choices": [
+        {
+          "text": "2"
+        },
+        {
+          "text": "9"
+        },
+        {
+          "text": "11"
+        },
+        {
+          "text": "15"
+        },
+        {
+          "text": "17"
+        },
+        {
+          "text": "21"
+        }
+      ],
+      "correct": [
+        0,
+        2,
+        4
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "cg29",
+      "text": "Quelle est la monnaie du Japon ?",
+      "choices": [
+        {
+          "text": "Le won"
+        },
+        {
+          "text": "Le yuan"
+        },
+        {
+          "text": "Le yen"
+        },
+        {
+          "text": "Le dollar"
+        },
+        {
+          "text": "Le baht"
+        },
+        {
+          "text": "La roupie"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "cg30",
+      "text": "Quelle planète est représentée ?",
+      "image": "/quiz/culture-generale-plus/cg30.svg",
+      "choices": [
+        {
+          "text": "Jupiter"
+        },
+        {
+          "text": "Mars"
+        },
+        {
+          "text": "Neptune"
+        },
+        {
+          "text": "Saturne"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "cg31",
+      "text": "Combien de points vaut un essai au rugby à XV ?",
+      "choices": [
+        {
+          "text": "3"
+        },
+        {
+          "text": "4"
+        },
+        {
+          "text": "7"
+        },
+        {
+          "text": "5"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "cg32",
+      "text": "Qui a découvert la pénicilline en 1928 ?",
+      "choices": [
+        {
+          "text": "Alexander Fleming"
+        },
+        {
+          "text": "Louis Pasteur"
+        },
+        {
+          "text": "Marie Curie"
+        },
+        {
+          "text": "Robert Koch"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "cg33",
+      "text": "Lesquels sont des sports des Jeux d'été ?",
+      "choices": [
+        {
+          "text": "Le curling"
+        },
+        {
+          "text": "Le judo"
+        },
+        {
+          "text": "Le biathlon"
+        },
+        {
+          "text": "La natation"
+        }
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "cg34",
+      "text": "Comment s'appelle ce solide ?",
+      "image": "/quiz/culture-generale-plus/cg34.svg",
+      "choices": [
+        {
+          "text": "Pyramide"
+        },
+        {
+          "text": "Cylindre"
+        },
+        {
+          "text": "Cube"
+        },
+        {
+          "text": "Sphère"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "cg35",
+      "text": "Quel est le plus petit nombre premier ?",
+      "choices": [
+        {
+          "text": "0"
+        },
+        {
+          "text": "1"
+        },
+        {
+          "text": "2"
+        },
+        {
+          "text": "3"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "cg36",
+      "text": "Quel peintre a réalisé « La Nuit étoilée » ?",
+      "choices": [
+        {
+          "text": "Claude Monet"
+        },
+        {
+          "text": "Vincent van Gogh"
+        },
+        {
+          "text": "Pablo Picasso"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "cg37",
+      "text": "Dans quel sport utilise-t-on un volant ?",
+      "choices": [
+        {
+          "text": "Le badminton"
+        },
+        {
+          "text": "Le tennis"
+        },
+        {
+          "text": "Le squash"
+        },
+        {
+          "text": "Le tennis de table"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "cg38",
+      "text": "Lesquels sont des écrivains français ?",
+      "choices": [
+        {
+          "text": "Charles Dickens"
+        },
+        {
+          "text": "Victor Hugo"
+        },
+        {
+          "text": "Léon Tolstoï"
+        },
+        {
+          "text": "Albert Camus"
+        },
+        {
+          "text": "Miguel de Cervantès"
+        },
+        {
+          "text": "Molière"
+        }
+      ],
+      "correct": [
+        1,
+        3,
+        5
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "cg39",
+      "text": "Laquelle de ces formes est un pentagone ?",
+      "choices": [
+        {
+          "image": "/quiz/culture-generale-plus/cg39-a.svg"
+        },
+        {
+          "image": "/quiz/culture-generale-plus/cg39-b.svg"
+        },
+        {
+          "image": "/quiz/culture-generale-plus/cg39-c.svg"
+        },
+        {
+          "image": "/quiz/culture-generale-plus/cg39-d.svg"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20
+    },
+    {
+      "id": "cg40",
+      "text": "Les chauves-souris sont des oiseaux.",
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 10
+    },
+    {
+      "id": "cg41",
+      "text": "Combien font 12 × 12 ?",
+      "choices": [
+        {
+          "text": "124"
+        },
+        {
+          "text": "132"
+        },
+        {
+          "text": "144"
+        },
+        {
+          "text": "148"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15
+    },
+    {
+      "id": "cg42",
+      "text": "À quel feu doit-on s'arrêter ?",
+      "choices": [
+        {
+          "image": "/quiz/culture-generale-plus/cg42-a.svg"
+        },
+        {
+          "image": "/quiz/culture-generale-plus/cg42-b.svg"
+        },
+        {
+          "image": "/quiz/culture-generale-plus/cg42-c.svg"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 17
+    },
+    {
+      "id": "cg43",
+      "text": "Lesquels sont des os du corps humain ?",
+      "choices": [
+        {
+          "text": "Le biceps"
+        },
+        {
+          "text": "Le tibia"
+        },
+        {
+          "text": "Le tendon"
+        },
+        {
+          "text": "Le fémur"
+        }
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "multiple": true,
+      "seconds": 25
+    },
+    {
+      "id": "cg44",
+      "text": "Quel pays a offert la statue de la Liberté aux États-Unis ?",
+      "choices": [
+        {
+          "text": "Le Royaume-Uni"
+        },
+        {
+          "text": "La France"
+        },
+        {
+          "text": "L'Espagne"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 12
+    },
+    {
+      "id": "cg45",
+      "text": "Quel instrument à tuyaux et à clavier trône dans les églises ?",
+      "choices": [
+        {
+          "text": "L'orgue"
+        },
+        {
+          "text": "L'accordéon"
+        },
+        {
+          "text": "La harpe"
+        },
+        {
+          "text": "Le clavecin"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15
+    }
+  ]
+}
