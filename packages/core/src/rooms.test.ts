@@ -239,5 +239,20 @@ describe("hôte injoignable : la room est fermée", () => {
     m.closeRoom(roomId);
     expect(m.exists(roomId)).toBe(false);
   });
-});
 
+  it("choix en cours : l'hôte l'expose à l'écran principal, effacé au lancement et au retour lobby", () => {
+    const { m, roomId } = setup();
+    m.join(roomId, "p1", "Alice", "x"); m.join(roomId, "p2", "Bob", "x"); m.claimHost(roomId, "p1");
+    expect(m.view(roomId, "display").choosing).toBeNull();
+    expect(code(() => m.setChoosing(roomId, "p2", "game"))).toBe("forbidden");
+    m.setChoosing(roomId, "p1", "theme", "sciences");
+    expect(m.view(roomId, "display").choosing).toEqual({ step: "theme", theme: "sciences" });
+    expect(m.view(roomId, "player", "p2").choosing?.step).toBe("theme");
+    m.setChoosing(roomId, "p1", null);
+    expect(m.view(roomId, "display").choosing).toBeNull();
+    m.setChoosing(roomId, "p1", "game");
+    m.startGame(roomId, "p1", "demo", undefined);
+    expect(m.view(roomId, "display").choosing).toBeNull();
+    expect(code(() => m.setChoosing(roomId, "p1", "game"))).toBe("bad_phase");
+  });
+});

@@ -46,6 +46,8 @@ export const clientMessage = z.discriminatedUnion("t", [
   z.object({ t: z.literal("host.claim") }),
   z.object({ t: z.literal("host.transfer"), to: z.string().max(64) }),
   z.object({ t: z.literal("host.select"), game: z.string().max(32) }),
+  /** L'hôte ouvre/ferme son assistant de choix : l'écran principal affiche la même étape. `step: null` = fermé. */
+  z.object({ t: z.literal("host.choosing"), step: z.enum(["game", "theme"]).nullable(), theme: z.string().max(64).optional() }),
   z.object({ t: z.literal("emoji"), emoji: z.enum(REACTIONS) }),
   z.object({ t: z.literal("host.start"), game: z.string().max(32), options: z.unknown().optional() }),
   z.object({ t: z.literal("host.cmd"), name: z.string().max(32), data: z.unknown().optional() }),
@@ -89,6 +91,8 @@ export interface RoomView {
   hostId: string | null;
   /** Jeu choisi par l'hôte (null = choix en attente). */
   selectedGame: string | null;
+  /** Étape du choix en cours chez l'hôte (null = aucun choix en cours) et thème survolé le cas échéant. Éphémère. */
+  choosing: { step: "game" | "theme"; theme?: string } | null;
   players: PlayerInfo[];
   you: { role: "display" | "host" | "player"; playerId?: string };
   games: string[];

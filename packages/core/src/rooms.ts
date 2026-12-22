@@ -41,6 +41,8 @@ interface Room {
   capacity: number;
   hostId: string | null;
   selectedGame: string | null;
+  /** Éphémère (non persisté) : étape du choix en cours chez l'hôte. */
+  choosing: { step: "game" | "theme"; theme?: string } | null;
   players: Map<string, PlayerRec>;
   game?: { module: GameModule; state: unknown };
   /** Dernière fois qu'au moins une connexion était active. */
@@ -93,7 +95,7 @@ export class RoomManager {
     while (this.byCode.has(code)) code = generateCode(this.clock.random);
     this.rooms.set(roomId, {
       roomId, code, mode, phase: "lobby", locked: false, capacity: DEFAULT_CAPACITY,
-      hostId: null, selectedGame: null, players: new Map(), lastConnected: this.clock.now(), displays: 0,
+      hostId: null, selectedGame: null, choosing: null, players: new Map(), lastConnected: this.clock.now(), displays: 0,
     });
     this.byCode.set(code, roomId);
     return { roomId, code };
@@ -160,6 +162,7 @@ export class RoomManager {
     this.requireHost(room, by);
     if (!room.players.has(to)) throw new RoomError("forbidden", "Joueur inconnu");
     room.hostId = to;
+    room.choosing = null; // le choix en cours appartenait à l'ancien hôte
   }
 
   kick(roomId: string, by: string, target: string): void {
@@ -181,9 +184,11 @@ export class RoomManager {
   reattach(roomId: string, by: string, fromPlayerId: string, toPlayerId: string): void {
     const room = this.get(roomId);
     this.requireHost(room, by);
+    // Pendant une partie, le jeu garde l'ancien identifiant (joueurs, réponses, points) : on ne rattache qu'au lobby.
+    if (room.phase === "playing") throw new RoomError("bad_phase", "Rattachement impossible pendant une partie");
     const old = room.players.get(fromPlayerId);
     const fresh = room.players.get(toPlayerId);
-    if (!old || old.present || !fresh || fromPlayerId === toPlayerId)
+    if (!old || old.kicked || old.present || !fresh || fromPlayerId === toPlayerId)
       throw new RoomError("forbidden", "Rattachement impossible");
     fresh.score = old.score;
     room.players.delete(fromPlayerId);
@@ -216,15 +221,26 @@ export class RoomManager {
     room.selectedGame = gameId;
   }
 
+  /** L'hôte ouvre ou ferme son assistant de choix (jeu, thème) : visible de l'écran principal. */
+  setChoosing(roomId: string, by: string, step: "game" | "theme" | null, theme?: string): void {
+    const room = this.get(roomId);
+    this.requireHost(room, by);
+    if (room.phase !== "lobby") { if (step === null) return; throw new RoomError("bad_phase", "Le choix se fait dans le lobby"); } // fermer après le lancement : sans effet
+    room.choosing = step ? { step, ...(theme ? { theme } : {}) } : null;
+  }
+
   startGame(roomId: string, by: string, gameId: string, options: unknown): Effect[] {
     const room = this.get(roomId);
     this.requireHost(room, by);
     const module = this.games.get(gameId);
     if (!module) throw new RoomError("no_game", "Jeu inconnu");
-    if (room.game) this.closeGame(room);
     const players = [...room.players.values()].filter((p) => this.isPlayer(room, p));
-    room.game = { module, state: module.initialState(options as never, players, this.ctx()) };
+    // On construit le nouvel état AVANT de fermer l'ancienne partie : une configuration invalide ne laisse pas la room sans jeu.
+    const state = module.initialState(options as never, players, this.ctx());
+    if (room.game) this.closeGame(room);
+    room.game = { module, state };
     room.selectedGame = gameId;
+    room.choosing = null;
     room.phase = "playing";
     return module.start?.(room.game.state as never, this.ctx()) ?? [];
   }
@@ -252,6 +268,7 @@ export class RoomManager {
     const room = this.get(roomId);
     this.requireHost(room, by);
     if (room.game) this.closeGame(room);
+    room.choosing = null;
     room.selectedGame = null; // retour au lobby : le choix du jeu est de nouveau en attente
     room.phase = "lobby";
   }
@@ -302,7 +319,7 @@ export class RoomManager {
       const now = this.clock.now();
       const room: Room = {
         roomId: sn.roomId, code: sn.code, mode: sn.mode, phase: module || !sn.game ? sn.phase : "lobby",
-        locked: sn.locked, capacity: sn.capacity, hostId: sn.hostId, selectedGame: sn.selectedGame,
+        locked: sn.locked, capacity: sn.capacity, hostId: sn.hostId, selectedGame: sn.selectedGame, choosing: null,
         players: new Map(sn.players.map((p) => [p.playerId, { ...p, present: false, lastSeen: now }])),
         game: sn.game && module ? { module, state: sn.game.state } : undefined,
         lastConnected: now, displays: 0,
@@ -374,7 +391,7 @@ export class RoomManager {
     const effRole: Role = role === "player" && playerId && room.hostId === playerId ? "host" : role;
     return {
       roomId: room.roomId, code: room.code, mode: room.mode, phase: room.phase,
-      locked: room.locked, hostId: room.hostId, selectedGame: room.selectedGame, players,
+      locked: room.locked, hostId: room.hostId, selectedGame: room.selectedGame, choosing: room.choosing, players,
       you: { role: effRole, playerId },
       games: [...this.games.keys()],
       game: room.game
