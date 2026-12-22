@@ -1,0 +1,12 @@
+# Remplacer l'hôte du sitemap par l'URL publique réelle (voir apps/web/index.html).
+User-agent: *
+Allow: /
+Disallow: /room/
+Disallow: /tv
+Disallow: /link
+Disallow: /pair/
+Disallow: /play/
+Disallow: /api/
+Disallow: /ws
+
+Sitemap: http://game.localtest.me/sitemap.xml
