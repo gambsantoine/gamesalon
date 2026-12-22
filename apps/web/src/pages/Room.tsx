@@ -1,0 +1,221 @@
+import { useEffect, useRef, useState } from "react";
+import { conn, device, useNet } from "../net";
+import { GameView } from "./GameView";
+import { Avatar, loadProfile, ProfileForm, saveProfile, type Profile } from "../avatar";
+import { NavBar } from "../NavBar";
+import { AdminPanel, DisplayRoom, EmojiBar, PhaseBanner, PlayerGrid, Results } from "../room-ui";
+import { ConfirmModal } from "../Modal";
+import { navigate } from "../main";
+import { t } from "../i18n";
+import type { QuizViewData } from "./QuizView";
+import { HostLobbyActions, HostLobbyBody, HostPicker, type HostStep } from "./PhoneHost";
+
+/** /room/ID : la room en cours. Un appareil n'a qu'une room active ; l'adresse porte le roomId, jamais le code (ROOM-16). */
+export function Room({ id }: { id?: string }) {
+  const { view, error, status } = useNet();
+  const [profile, setProfile] = useState<Profile | null>(loadProfile());
+  const [confirmClose, setConfirmClose] = useState(false);
+  const [sheet, setSheet] = useState(false);
+  const [confirmQuit, setConfirmQuit] = useState(false);
+  const [hostStep, setHostStep] = useState<HostStep>("lobby");
+  const [slot, setSlot] = useState<HTMLElement | null>(null); // emplacement du chrono dans l'en-tête de jeu du téléphone
+
+  useEffect(() => {
+    if (!profile) { navigate("/play"); return; }
+    if (!conn.getSnapshot().view) conn.start({ t: "resume", ...device() }); // rafraîchissement ou lien direct
+  }, []);
+  // Dans une room, le bouton « retour » du navigateur est neutralisé : on ne sort que par « Quitter » ou « Clôturer ».
+  useEffect(() => {
+    history.pushState({ room: true }, "", location.href);
+    const block = (e: Event) => {
+      if (!e.isTrusted || location.pathname.startsWith("/room")) return; // navigate() est non fiable : il passe
+      e.stopImmediatePropagation();
+      history.go(1);
+    };
+    window.addEventListener("popstate", block, true);
+    return () => window.removeEventListener("popstate", block, true);
+  }, []);
+  // La partie a démarré (ou fini) : on quitte le choix du jeu / du thème.
+  useEffect(() => { if (view && view.phase !== "lobby") setHostStep("lobby"); }, [view?.phase]);
+  // L'appareil est dans une autre room que celle de l'adresse : on le ramène dans la sienne.
+  useEffect(() => { if (view && id !== view.roomId) navigate(`/room/${view.roomId}`); }, [view, id]);
+
+  // L'hôte ne répond plus (ou a quitté) : la room est fermée pour tous, on revient à l'entrée avec le message.
+  useEffect(() => { if (error?.code === "room_closed") { localStorage.removeItem("hasRoom"); navigate("/play"); } }, [error]);
+
+  const leave = () => { conn.send({ t: "leave" }); conn.stop(); localStorage.removeItem("hasRoom"); navigate("/play"); };
+  // L'hôte ne « quitte » pas : il clôture la room pour tous (après confirmation). Les autres quittent seulement.
+  const leaveButton = (className: string, icon?: boolean) => view?.you.role === "host" ? (
+    <>
+      {icon ? (
+        <button onClick={() => setConfirmClose(true)} aria-label={t.closeRoom} title={t.closeRoom} className="d-icon">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#FF8FB8" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="M12 3v8" /><path d="M6.6 6.6a8 8 0 1 0 10.8 0" /></svg>
+        </button>
+      ) : <button onClick={() => setConfirmClose(true)} className={className}>{t.closeRoom}</button>}
+      {confirmClose && (
+        <ConfirmModal title={t.closeRoomTitle} confirmLabel={t.closeRoomConfirm} cancelLabel={t.cancel} danger
+          onConfirm={leave} onCancel={() => setConfirmClose(false)}>
+          <p>{t.closeRoomText}</p>
+        </ConfirmModal>
+      )}
+    </>
+  ) : <button onClick={leave} className={className}>{t.leaveRoom}</button>;
+  const shell = (children: React.ReactNode) => (<><NavBar profile={profile} locked />{children}</>);
+
+  if (!profile) {
+    return shell(
+      <main className="mx-auto flex max-w-5xl px-4 py-6">
+        <ProfileForm initial={profile} submitLabel={t.save} onDone={(p) => { saveProfile(p); setProfile(p); }} />
+      </main>,
+    );
+  }
+  if (!view) {
+    return shell(
+      <main className="mx-auto grid max-w-md gap-4 p-6 text-center text-soft">
+        {error?.code === "room_not_found" ? (
+          <>
+            <p role="alert">{t.roomGone}</p>
+            <button onClick={() => navigate("/play")} className="btn-lime px-6 py-3">{t.backToPlay}</button>
+          </>
+        ) : <p>{t.reconnecting}</p>}
+      </main>,
+    );
+  }
+
+  const isHost = view.you.role === "host";
+  // Mode host : l'écran de l'animateur est l'écran principal, avec les contrôles en plus.
+  if (view.mode === "host" && isHost) {
+    return (
+      <DisplayRoom view={view} status={status}>
+        <AdminPanel view={view} wide />
+        {leaveButton("d-pinkline", view.phase !== "results")}
+      </DisplayRoom>
+    );
+  }
+  // Distanciel : chacun a l'affichage plein écran, ses réponses (dans le jeu) et ses réactions.
+  if (view.mode === "distance") {
+    return (
+      <DisplayRoom view={view} status={status}>
+        {isHost ? <AdminPanel view={view} wide /> : <span />}
+        <EmojiBar flat />
+        {leaveButton("d-pinkline", view.phase !== "results")}
+      </DisplayRoom>
+    );
+  }
+  // Salon (TV) : le téléphone ne montre que les choix ; pleine hauteur (dvh), zones sûres, réactions en bas.
+  const playing = view.phase === "playing";
+  const hostLobby = isHost && view.phase === "lobby";
+  const quizPhase = (view.game?.view as QuizViewData | undefined)?.phase;
+  const wrap = (children: React.ReactNode) => (
+    <div className="mx-auto flex h-dvh w-full max-w-xl flex-col"
+      style={{ paddingTop: "env(safe-area-inset-top)", paddingLeft: "env(safe-area-inset-left)", paddingRight: "env(safe-area-inset-right)" }}>
+      {children}
+    </div>
+  );
+  // Hôte : choix du jeu puis du thème en plein écran (maquettes TelChoixJeu / TelChoixQuiz).
+  if (hostLobby && hostStep !== "lobby") {
+    return wrap(<HostPicker view={view} step={hostStep} setStep={setHostStep} error={error?.message} status={status} />);
+  }
+  return wrap(
+    <>
+      {!playing && <NavBar profile={profile} locked />}
+      <main className={`flex min-h-0 flex-1 flex-col overflow-y-auto overflow-x-hidden px-4 ${hostLobby ? "gap-[18px] pt-1" : "gap-3 pt-2"}`}>
+        {playing && (
+          <div className="flex min-h-11 shrink-0 items-center justify-between gap-2">
+            <div className="flex min-w-0 items-center gap-2.5">
+              <span className="shrink-0 rounded-full ring-[3px] ring-lime"><Avatar seed={profile.avatar} size={44} /></span>
+              <span className="chip-room whitespace-nowrap text-sm" style={{ padding: "6px 14px" }}>{t.roomLabel} {view.code}</span>
+            </div>
+            <div className="flex shrink-0 items-center gap-1">
+              <span ref={setSlot} className="inline-flex" />
+              {isHost && <button type="button" onClick={() => setSheet(true)} aria-label="Options de l’hôte" aria-haspopup="dialog" className="grid h-11 w-11 place-items-center rounded-full text-soft hover:bg-card active:bg-card">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden><circle cx="5" cy="12" r="1.6" /><circle cx="12" cy="12" r="1.6" /><circle cx="19" cy="12" r="1.6" /></svg>
+              </button>}
+            </div>
+          </div>
+        )}
+        {status !== "open" && <p role="status" className="shrink-0 rounded-2xl bg-amber/20 p-2 text-center font-bold text-amber">{t.reconnecting}</p>}
+        {error && <p role="alert" className="shrink-0 rounded-2xl bg-pink/20 p-3 text-pink">{error.message}</p>}
+        {hostLobby ? <HostLobbyBody view={view} status={status} /> : (
+          <>
+            {!playing && <PhaseBanner view={view} />}
+            <div className={`flex min-h-0 flex-1 flex-col gap-4 ${playing ? "" : "justify-start"}`}>
+              {view.phase === "lobby" && <PlayerGrid players={view.players} hostId={view.hostId} />}
+              {playing && slot && <GameView view={view} timerSlot={slot} />}
+              {view.phase === "results" && <Results view={view} />}
+            </div>
+            {isHost && !playing && <AdminPanel view={view} />}
+            {!playing && leaveButton("inline-flex min-h-11 items-center justify-self-start text-sm font-bold text-soft hover:text-[#F6F3FF]")}
+          </>
+        )}
+      </main>
+      {sheet && isHost && playing && (
+        <HostSheet quizPhase={view.game?.id === "quiz" ? quizPhase : undefined} onClose={() => setSheet(false)}
+          onSkip={() => conn.send({ t: "host.cmd", name: "skip" })} onQuit={() => setConfirmQuit(true)} onCloseRoom={() => setConfirmClose(true)} />
+      )}
+      {confirmClose && (playing || hostLobby) && (
+        <ConfirmModal title={t.closeRoomTitle} confirmLabel={t.closeRoomConfirm} cancelLabel={t.cancel} danger onConfirm={leave} onCancel={() => setConfirmClose(false)}>
+          <p>{t.closeRoomText}</p>
+        </ConfirmModal>
+      )}
+      {confirmQuit && (
+        <ConfirmModal title="Quitter le jeu ?" confirmLabel="Oui, quitter le jeu" cancelLabel={t.cancel} danger
+          onConfirm={() => { conn.send({ t: "host.lobby" }); setConfirmQuit(false); }} onCancel={() => setConfirmQuit(false)}>
+          <p>Tout le monde revient au lobby et la partie en cours est perdue.</p>
+        </ConfirmModal>
+      )}
+      <div className="shrink-0 border-t-2 border-card px-4 pt-2" style={{ paddingBottom: "max(.5rem, env(safe-area-inset-bottom))" }}>
+        {hostLobby && <div className="pb-3 pt-1.5"><HostLobbyActions view={view} onPickGame={() => setHostStep("games")} onClose={() => setConfirmClose(true)} /></div>}
+        <EmojiBar flat count={playing ? 6 : undefined} />
+      </div>
+    </>,
+  );
+}
+
+const sheetIcons = {
+  skip: "M5 4l10 8-10 8zM19 5v14",
+  back: "M9 14L4 9l5-5M4 9h10a6 6 0 0 1 0 12h-3",
+  power: "M12 3v8M6.5 6.5a8 8 0 1 0 11 0",
+};
+
+/** Options de l'hôte pendant la partie (maquette TelBonneHoteMenu) : feuille du bas, Échap pour fermer, focus rendu au bouton « … ». */
+function HostSheet({ quizPhase, onClose, onSkip, onQuit, onCloseRoom }: {
+  quizPhase?: QuizViewData["phase"]; onClose: () => void; onSkip: () => void; onQuit: () => void; onCloseRoom: () => void;
+}) {
+  const closeRef = useRef<HTMLButtonElement>(null);
+  useEffect(() => {
+    const before = document.activeElement as HTMLElement | null;
+    closeRef.current?.focus();
+    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") onClose(); };
+    window.addEventListener("keydown", onKey);
+    return () => { window.removeEventListener("keydown", onKey); before?.focus?.(); };
+  }, [onClose]);
+  const skip = quizPhase && quizPhase !== "done" ? (
+    quizPhase === "intro" ? ["Afficher les options", "Passe la lecture de la question"]
+      : quizPhase === "question" ? ["Passer le minuteur", "Affiche la réponse tout de suite"]
+        : ["Passer les résultats", "Question suivante tout de suite"]
+  ) : null;
+  const item = (icon: string, title: string, sub: string, onClick: () => void, danger?: boolean) => (
+    <button type="button" onClick={() => { onClose(); onClick(); }}
+      className={`flex min-h-16 w-full items-center gap-3.5 rounded-[22px] bg-card px-4 text-left ${danger ? "text-[#FF9C85]" : ""}`}>
+      <span aria-hidden className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-panel">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><path d={icon} /></svg>
+      </span>
+      <span className="grid"><span className="text-lg font-extrabold">{title}</span><span className="text-sm font-medium text-soft">{sub}</span></span>
+    </button>
+  );
+  return (
+    <div className="fixed inset-0 z-50 flex items-end bg-ink/[.72]" onMouseDown={(e) => { if (e.target === e.currentTarget) onClose(); }}>
+      <section role="dialog" aria-modal="true" aria-labelledby="host-sheet-title" className="mx-auto grid max-h-[92dvh] w-full max-w-xl gap-3 overflow-y-auto rounded-t-[36px] bg-panel px-4 pt-3 shadow-[0_-2px_0_#3A2F82]" style={{ paddingBottom: "max(1.75rem, env(safe-area-inset-bottom))" }}>
+        <span aria-hidden className="mx-auto h-[5px] w-11 rounded-full bg-line2" />
+        <div className="flex items-center justify-between">
+          <h2 id="host-sheet-title" className="font-display text-2xl font-extrabold">Options de l’hôte</h2>
+          <button ref={closeRef} type="button" onClick={onClose} aria-label="Fermer" className="grid h-11 w-11 place-items-center rounded-full bg-card"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden><path d="M6 6l12 12M18 6L6 18" /></svg></button>
+        </div>
+        {skip && item(sheetIcons.skip, skip[0]!, skip[1]!, onSkip)}
+        {item(sheetIcons.back, "Quitter le jeu", "Retour au lobby", onQuit)}
+        {item(sheetIcons.power, t.closeRoom, "Déconnecte tout le monde", onCloseRoom, true)}
+      </section>
+    </div>
+  );
+}

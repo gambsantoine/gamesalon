@@ -1,0 +1,125 @@
+import { useEffect, useState } from "react";
+
+/** Les avatars fournis : PNG 256×256 à fond transparent dans /public/avatars, fond coloré ajouté en CSS. */
+export const AVATARS = [
+  { id: "renard", hue: 24 }, { id: "panda", hue: 200 }, { id: "lion", hue: 42 }, { id: "grenouille", hue: 130 },
+  { id: "pingouin", hue: 215 }, { id: "koala", hue: 260 }, { id: "hibou", hue: 30 }, { id: "lapin", hue: 330 },
+  { id: "tigre", hue: 10 }, { id: "chien", hue: 170 },
+  { id: "chat", hue: 215 }, { id: "ours", hue: 35 }, { id: "elephant", hue: 200 }, { id: "singe", hue: 28 },
+  { id: "girafe", hue: 48 }, { id: "cochon", hue: 330 }, { id: "pieuvre", hue: 175 }, { id: "raton-laveur", hue: 225 },
+  { id: "crabe", hue: 4 }, { id: "toucan", hue: 90 },
+] as const;
+
+function hash(s: string): number {
+  let h = 2166136261;
+  for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); }
+  return h >>> 0;
+}
+
+/** On mémorise l'identifiant d'un avatar (ENTRY-04) ; une valeur inconnue (ancien profil) retombe sur un avatar stable. */
+export const randomSeed = () => AVATARS[Math.floor(Math.random() * AVATARS.length)]!.id;
+/** Fonds proposés (teintes HSL). */
+export const HUES = [4, 24, 45, 90, 140, 175, 200, 225, 265, 300, 330] as const;
+/** Valeur stockée : « renard » (fond par défaut de l'animal) ou « renard.200 » (fond choisi). */
+export const makeSeed = (id: string, hue?: number) => (hue === undefined ? id : `${id}.${hue}`);
+export function resolve(seed: string): { id: string; hue: number; custom: boolean } {
+  const [id = "", h] = seed.split(".");
+  const a = AVATARS.find((x) => x.id === id) ?? AVATARS[hash(seed) % AVATARS.length]!;
+  const hue = h !== undefined && /^\d{1,3}$/.test(h) ? Number(h) % 360 : a.hue;
+  return { id: a.id, hue, custom: h !== undefined };
+}
+
+/** Fonds de la refonte : couleurs franches, une par teinte proposée (HUES). */
+const HUE_COLORS: Record<number, string> = {
+  4: "#FF5C5C", 24: "#FF8A3D", 45: "#FFB43D", 90: "#C6FF3D", 140: "#3DE08A", 175: "#3DFFD9",
+  200: "#3DDCFF", 225: "#7AA2FF", 265: "#8B6BFF", 300: "#D96BFF", 330: "#FF5C9D",
+};
+export const hueColor = (hue: number): string => {
+  let best = 4, d = 999;
+  for (const h of HUES) { const x = Math.min(Math.abs(h - hue), 360 - Math.abs(h - hue)); if (x < d) { d = x; best = h; } }
+  return HUE_COLORS[best]!;
+};
+
+/** Couronne de l'hôte. */
+export function Crown({ size = 24 }: { size?: number }) {
+  return <svg viewBox="0 0 24 24" width={size} height={size} role="img" aria-label="Hôte" className="shrink-0"><path d="M3 19 L2 7 L8 12 L12 4 L16 12 L22 7 L21 19 Z" fill="#FFB43D" /></svg>;
+}
+
+export function Avatar({ seed, size = 40, fill }: { seed: string; size?: number; fill?: boolean }) {
+  const a = resolve(seed);
+  return (
+    <span aria-hidden className="inline-flex shrink-0 overflow-hidden rounded-full"
+      style={fill ? { width: "100%", height: "100%", background: hueColor(a.hue) } : { width: size, height: size, background: hueColor(a.hue) }}>
+      <img src={`/avatars/${a.id}.png`} alt="" width={size} height={size} draggable={false} className="h-full w-full object-cover" />
+    </span>
+  );
+}
+
+export interface Profile { pseudo: string; avatar: string }
+export const loadProfile = (): Profile | null => {
+  try { return JSON.parse(localStorage.getItem("profile") ?? "null"); } catch { return null; }
+};
+export const saveProfile = (p: Profile) => localStorage.setItem("profile", JSON.stringify(p));
+
+/** ENTRY-03/04/05 : fenêtre modale d'édition du profil : avatar, couleur de fond et pseudo.
+ *  Sans `onCancel` (premier passage, aucun profil) elle ne peut pas être fermée. */
+export function ProfileForm({ initial, onDone, onCancel, submitLabel }: {
+  initial?: Profile | null; onDone: (p: Profile) => void; onCancel?: () => void; submitLabel: string;
+}) {
+  const start = resolve(initial?.avatar ?? randomSeed());
+  const [id, setId] = useState(start.id);
+  const [hue, setHue] = useState<number | undefined>(initial?.avatar && start.custom ? start.hue : undefined);
+  const [pseudo, setPseudo] = useState(initial?.pseudo ?? "");
+  const ok = pseudo.trim().length >= 2;
+  const seed = makeSeed(id, hue);
+  useEffect(() => {
+    if (!onCancel) return;
+    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") onCancel(); };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [onCancel]);
+  const ring = (on: boolean) => (on ? "ring-4 ring-lime" : "ring-2 ring-line");
+  return (
+    <div className="fixed inset-0 z-50 flex items-center justify-center overflow-y-auto bg-ink/85 p-4"
+      onMouseDown={(e) => { if (onCancel && e.target === e.currentTarget) onCancel(); }}>
+      <form role="dialog" aria-modal="true" aria-labelledby="profile-title" className="grid w-full max-w-md gap-5 rounded-[36px] bg-panel p-6"
+        onSubmit={(e) => { e.preventDefault(); if (ok) onDone({ pseudo: pseudo.trim(), avatar: seed }); }}>
+        <h2 id="profile-title" className="text-center font-display text-4xl font-extrabold">Ton <span className="text-lime">profil</span></h2>
+        <div className="flex items-center justify-center gap-4">
+          <Avatar seed={seed} size={96} />
+          <span className="max-w-[10rem] truncate text-xl font-bold">{pseudo.trim() || "Ton pseudo"}</span>
+        </div>
+        <div>
+          <p className="mb-2 text-sm font-bold text-soft">Avatar</p>
+          <div className="grid grid-cols-5 justify-items-center gap-2 max-h-[40vh] overflow-y-auto p-1" role="radiogroup" aria-label="Avatar">
+            {AVATARS.map((a) => (
+              <button type="button" key={a.id} role="radio" aria-label={a.id} aria-checked={id === a.id} onClick={() => setId(a.id)}
+                className={`rounded-full p-1 ${ring(id === a.id)}`}><Avatar seed={makeSeed(a.id, hue)} size={52} /></button>
+            ))}
+          </div>
+        </div>
+        <div>
+          <p className="mb-2 text-sm font-bold text-soft">Couleur de fond</p>
+          <div className="flex flex-wrap justify-center gap-2" role="radiogroup" aria-label="Couleur de fond">
+            <button type="button" role="radio" aria-label="Couleur d'origine" aria-checked={hue === undefined} onClick={() => setHue(undefined)}
+              className={`h-11 w-11 rounded-full border-2 border-line2 text-xs ${ring(hue === undefined)}`}>auto</button>
+            {HUES.map((h) => (
+              <button type="button" key={h} role="radio" aria-label={`Couleur ${HUES.indexOf(h) + 1} sur ${HUES.length}`} aria-checked={hue === h} onClick={() => setHue(h)}
+                className={`h-11 w-11 rounded-full ${ring(hue === h)}`} style={{ background: hueColor(h) }} />
+            ))}
+          </div>
+        </div>
+        <label className="grid gap-1 text-left">
+          <span className="font-bold">Ton pseudo</span>
+          <input value={pseudo} onChange={(e) => setPseudo(e.target.value)} maxLength={16} autoComplete="off" autoCapitalize="words" spellCheck={false} enterKeyHint="done" autoFocus required aria-describedby="pseudo-hint"
+            className="field p-4 text-lg" />
+          <span id="pseudo-hint" aria-live="polite" className={`text-sm ${pseudo.length > 0 && !ok ? "text-pink" : "text-soft"}`}>{pseudo.length > 0 && !ok ? "Encore un caractère : 2 à 16 caractères" : "2 à 16 caractères"}</span>
+        </label>
+        <div className="flex justify-end gap-3">
+          {onCancel && <button type="button" onClick={onCancel} className="btn-ghost px-5 py-3">Annuler</button>}
+          <button disabled={!ok} className="btn-lime px-7 py-3 text-lg">{submitLabel}</button>
+        </div>
+      </form>
+    </div>
+  );
+}
