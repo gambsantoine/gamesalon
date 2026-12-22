@@ -1,4 +1,4 @@
-import { StrictMode, useEffect, useLayoutEffect, useState } from "react";
+import { StrictMode, useEffect, useRef, useLayoutEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
 import "./index.css";
 import { Landing } from "./pages/Landing";
@@ -22,6 +22,19 @@ function App() {
   }, []);
   // Meta par défaut selon la route (layout effect : s'exécute AVANT les useDocumentMeta des pages, qui gardent la priorité).
   useLayoutEffect(() => applyMeta(metaForPath(path)), [path]);
+  // Après une navigation interne : le focus passe sur le h1 de la nouvelle page (le lecteur d'écran annonce son titre).
+  // On n'y touche pas au premier chargement, ni si le focus est déjà dans une fenêtre (formulaire de profil) ou sur un champ.
+  const first = useRef(true);
+  useEffect(() => {
+    if (first.current) { first.current = false; return; }
+    const a = document.activeElement;
+    if (a && a !== document.body && (a.closest('[role="dialog"],[role="alertdialog"]') || a.matches("input,textarea,select"))) return;
+    const h = document.querySelector<HTMLElement>("h1");
+    if (!h) return;
+    h.tabIndex = -1;
+    h.focus({ preventScroll: true });
+    window.scrollTo(0, 0);
+  }, [path]);
   if (path === "/tv") return <Tv />;
   if (path === "/link" || path.startsWith("/pair")) return <Link code={path.split("/")[2]} />;
   if (path === "/room" || path.startsWith("/room/")) return <Room id={path.split("/")[2]} />;

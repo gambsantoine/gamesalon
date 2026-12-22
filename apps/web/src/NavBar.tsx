@@ -1,6 +1,28 @@
 import { Avatar, type Profile } from "./avatar";
 import { navigate } from "./main";
+import { conn } from "./net";
 import { t } from "./i18n";
+
+const PSEUDO_ERRORS = new Set(["pseudo_taken", "pseudo_invalid"]);
+export const isPseudoError = (code?: string) => !!code && PSEUDO_ERRORS.has(code);
+
+/** Message d'erreur d'entrée (code inconnu, room verrouillée ou pleine, pseudo pris…), annoncé par les lecteurs d'écran. */
+export function EntryError({ code, message, onEditProfile, linkMode, className = "" }: {
+  code: string; message: string; onEditProfile?: () => void; linkMode?: boolean; className?: string;
+}) {
+  const text = linkMode && code === "room_not_found" ? t.linkInvalid : t.entryErrors[code] ?? message;
+  return (
+    <div role="alert" className={`flex flex-wrap items-center gap-3 rounded-2xl bg-pink/20 p-3 text-pink ${className}`}>
+      <p className="min-w-0 flex-1">{text}</p>
+      {isPseudoError(code) && onEditProfile && <button type="button" onClick={onEditProfile} className="btn-ghost px-4 !border-pink text-sm !text-pink">{t.changePseudo}</button>}
+    </div>
+  );
+}
+
+/** Perte de connexion au serveur : annoncée poliment, la reconnexion est automatique. */
+export function ConnectionBanner({ show }: { show: boolean }) {
+  return show ? <p role="status" className="mx-auto mb-2 w-fit max-w-full rounded-full bg-card px-4 py-2 text-center text-sm text-soft">{t.connectionLost}</p> : null;
+}
 
 export function NavBar({ profile, onEdit, locked }: { profile: Profile | null; onEdit?: () => void; locked?: boolean }) {
   return (
@@ -8,7 +30,7 @@ export function NavBar({ profile, onEdit, locked }: { profile: Profile | null; o
       <nav aria-label="Navigation principale" className="mx-auto flex w-full max-w-5xl items-center justify-between px-4 py-3 sm:px-8 sm:py-5">
         {locked
           ? <span className="inline-flex min-h-11 items-center font-display text-xl font-extrabold sm:text-2xl">{t.appName}</span>
-          : <a href="/" onClick={(e) => { e.preventDefault(); navigate("/"); }} className="inline-flex min-h-11 items-center font-display text-xl font-extrabold sm:text-2xl">{t.appName}</a>}
+          : <a href="/" onClick={(e) => { e.preventDefault(); conn.clearError(); navigate("/"); }} className="inline-flex min-h-11 items-center font-display text-xl font-extrabold sm:text-2xl">{t.appName}</a>}
         {profile && locked && (
           <span className="flex min-h-11 items-center gap-2 rounded-full bg-panel py-1 pl-1 pr-4 text-sm font-bold sm:text-lg">
             <Avatar seed={profile.avatar} size={36} /> <span className="max-w-[8rem] truncate">{profile.pseudo}</span>

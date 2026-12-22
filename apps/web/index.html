@@ -9,7 +9,7 @@
 <html lang="fr">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
     <meta name="theme-color" content="#0F0B24" />
     <meta name="color-scheme" content="dark" />
     <title>%VITE_SITE_NAME% – Jeu de soirée et quiz entre amis sur TV et téléphone</title>
@@ -60,6 +60,64 @@
         "isAccessibleForFree": true,
         "isFamilyFriendly": true,
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
+      }
+    </script>
+    <!-- FAQPage : texte identique à la FAQ visible de l'accueil (src/landing-content.ts) ; à modifier ensemble. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "inLanguage": "fr",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Le jeu est-il gratuit ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui. Jouer est gratuit et il n'y a rien à acheter pour créer ou rejoindre un salon."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Faut-il créer un compte ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Non. Il suffit de choisir un avatar et un pseudo. Ils sont enregistrés sur ton appareil, sans adresse e-mail ni mot de passe."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Combien de joueurs peuvent jouer ensemble ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Un salon accueille jusqu'à 24 joueurs. L'hôte peut aussi le verrouiller pour que plus personne ne puisse entrer."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Sur quels appareils peut-on jouer ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sur tout appareil doté d'un navigateur web récent : téléphone, tablette, ordinateur ou TV. Il n'y a rien à installer."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Le projet est-il open source ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui, le jeu est gratuit et open source."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Quelles données sont stockées ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ton pseudo, ton avatar et un identifiant d'appareil sont enregistrés dans le stockage local de ton navigateur pour te reconnaître et reprendre ta partie. Ils sont aussi mémorisés 12 mois sur nos serveurs. « Oublier cet appareil » (page Jouer) les supprime de l'appareil et des serveurs."
+            }
+          }
+        ]
       }
     </script>
   </head>

@@ -5,17 +5,22 @@ export const PAIR_LEN = 6;
 
 /** Cases du code ; un code collé en entier est réparti, insensible à la casse et aux espaces (ROOM-02).
  *  Les cases se compressent sur petit écran (6 chiffres tiennent à 320 px) mais restent ≥ 44 px de haut. */
-export function CodeBoxes({ onComplete, onChange, length = CODE_LEN, numeric = false, label, describedBy, invalid }: {
+export function CodeBoxes({ onComplete, onChange, length = CODE_LEN, numeric = false, label, describedBy, invalid, initial }: {
   onComplete: (code: string) => void; onChange?: (code: string) => void; length?: number; numeric?: boolean;
-  label?: string; describedBy?: string; invalid?: boolean;
+  label?: string; describedBy?: string; invalid?: boolean; initial?: string;
 }) {
-  const [chars, setChars] = useState<string[]>(Array(length).fill(""));
+  const [chars, setChars] = useState<string[]>(() => Array.from({ length }, (_, i) => (initial ?? "").toUpperCase()[i] ?? ""));
   const refs = useRef<(HTMLInputElement | null)[]>([]);
   const gid = useId();
   const set = (i: number, v: string) => {
     const next = [...chars];
-    const clean = v.replace(/\s+/g, "").toUpperCase().replace(numeric ? /\D/g : /[^A-Z0-9]/g, "");
-    if (clean.length > 1) clean.slice(0, length).split("").forEach((c, k) => { if (i + k < length) next[i + k] = c; });
+    const strip = (x: string) => x.replace(/\s+/g, "").toUpperCase().replace(numeric ? /\D/g : /[^A-Z0-9]/g, "");
+    let clean = strip(v);
+    // Case déjà remplie et on tape un caractère de plus : on garde seulement le nouveau.
+    if (clean.length === 2 && chars[i] && v.length === 2) clean = strip(v.toUpperCase().replace(chars[i]!, "")) || clean.slice(-1);
+    // Code collé en entier : il remplit tout depuis la première case, quelle que soit la case active.
+    const start = clean.length >= length ? 0 : i;
+    if (clean.length > 1) clean.slice(0, length).split("").forEach((c, k) => { if (start + k < length) next[start + k] = c; });
     else next[i] = clean;
     setChars(next);
     onChange?.(next.join(""));
