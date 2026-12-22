@@ -3,9 +3,10 @@ import QRCode from "qrcode";
 import type { PlayerInfo, RoomView } from "@salon/core";
 import { Avatar, Crown } from "../avatar";
 import { conn } from "../net";
-import { t } from "../i18n";
+import { t, tb } from "../i18n";
 import { ConfirmModal } from "../Modal";
 import { QuizSetup, themeLabel, useQuizOptions } from "./QuizView";
+import { BlindSetup, blindThemeLabel, useBlindOptions } from "./BlindTestView";
 import { useChoosing } from "../display";
 
 /** Écrans de l'hôte sur son téléphone en mode salon : lobby (TelHote), choix du jeu (TelChoixJeu), thème du quiz (TelChoixQuiz). */
@@ -185,16 +186,18 @@ export type HostStep = "lobby" | "games" | "theme";
 /** Plein écran de l'hôte : choix du jeu puis, pour le quiz, du thème. Lance la partie (`host.start` n'envoie que `themeId`). */
 export function HostPicker({ view, step, setStep, error, status }: { view: RoomView; step: "games" | "theme"; setStep: (s: HostStep) => void; error?: string; status: string }) {
   const quiz = useQuizOptions();
-  useChoosing(step === "theme" ? "theme" : "game", quiz.themeId); // l'écran principal affiche « L'hôte choisit… »
+  const blind = useBlindOptions();
   const available = GAMES.filter((g) => view.games.includes(g.id));
   const [pick, setPick] = useState(view.selectedGame && view.games.includes(view.selectedGame) ? view.selectedGame : available[0]?.id ?? "");
+  const isBlind = pick === "blindtest";
+  useChoosing(step === "theme" ? "theme" : "game", isBlind ? `bt:${blind.themeId}` : quiz.themeId); // l'écran principal affiche « L'hôte choisit… »
   const [launching, setLaunching] = useState(false);
   useEffect(() => { if (!launching) return; const id = setTimeout(() => setLaunching(false), 4000); return () => clearTimeout(id); }, [launching]); // erreur serveur : on rouvre le bouton
   const launch = (game: string) => {
     if (launching) return; // anti double-appui
     setLaunching(true);
     conn.send({ t: "host.select", game });
-    conn.send({ t: "host.start", game, options: game === "quiz" ? quiz.options : { rounds: 3 } });
+    conn.send({ t: "host.start", game, options: game === "quiz" ? quiz.options : game === "blindtest" ? blind.options : { rounds: 3 } });
   };
   const selected = GAMES.find((g) => g.id === pick);
   const notice = (
@@ -212,12 +215,12 @@ export function HostPicker({ view, step, setStep, error, status }: { view: RoomV
       <div className="flex min-h-0 flex-1 flex-col">
         <header className="flex shrink-0 items-center gap-3 px-4 pb-2 pt-4">
           <BackButton onClick={() => setStep("games")} />
-          <h1 className="font-display text-[26px] font-extrabold leading-[1.1]">Quiz : choisis un thème</h1>
+          <h1 className="font-display text-[26px] font-extrabold leading-[1.1]">{isBlind ? tb.chooseTheme : "Quiz : choisis un thème"}</h1>
         </header>
-        <div className="flex min-h-0 flex-1 flex-col gap-2 px-4">{notice}<QuizSetup o={quiz} full /></div>
+        <div className="flex min-h-0 flex-1 flex-col gap-2 px-4">{notice}{isBlind ? <BlindSetup o={blind} full /> : <QuizSetup o={quiz} full />}</div>
         <footer className={footer} style={footerPad}>
-          <p className="mb-2 text-center text-sm text-soft">Le quiz démarre dès que tu valides.</p>
-          <button type="button" disabled={launching} aria-busy={launching} onClick={() => launch("quiz")} className={cta}>{launching ? t.launching : <>Sélectionner {themeLabel(quiz.themeId)}</>}</button>
+          <p className="mb-2 text-center text-sm text-soft">{isBlind ? tb.startsOnValidate : "Le quiz démarre dès que tu valides."}</p>
+          <button type="button" disabled={launching} aria-busy={launching} onClick={() => launch(isBlind ? "blindtest" : "quiz")} className={cta}>{launching ? t.launching : <>Sélectionner {isBlind ? blindThemeLabel(blind.themeId) : themeLabel(quiz.themeId)}</>}</button>
         </footer>
       </div>
     );
@@ -250,8 +253,8 @@ export function HostPicker({ view, step, setStep, error, status }: { view: RoomV
         </div>
       </div>
       <footer className={footer} style={footerPad}>
-        {pick === "quiz"
-          ? <button type="button" onClick={() => setStep("theme")} className={cta}>Sélectionner Quiz</button>
+        {pick === "quiz" || isBlind
+          ? <button type="button" onClick={() => setStep("theme")} className={cta}>Sélectionner {isBlind ? tb.gameName : "Quiz"}</button>
           : <button type="button" disabled={!pick || launching} aria-busy={launching} onClick={() => launch(pick)} className={cta}>{launching ? t.launching : selected ? `Lancer ${selected.name} ›` : "Choisis un jeu"}</button>}
       </footer>
     </div>

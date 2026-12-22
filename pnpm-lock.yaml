@@ -190,6 +190,9 @@ importers:
       '@salon/core':
         specifier: workspace:*
         version: link:../../packages/core
+      '@salon/game-blindtest':
+        specifier: workspace:*
+        version: link:../../packages/games/blindtest
       '@salon/game-demo':
         specifier: workspace:*
         version: link:../../packages/games/demo
@@ -218,6 +221,9 @@ importers:
       '@salon/core':
         specifier: workspace:*
         version: link:../../packages/core
+      '@salon/game-blindtest':
+        specifier: workspace:*
+        version: link:../../packages/games/blindtest
       '@salon/game-quiz':
         specifier: workspace:*
         version: link:../../packages/games/quiz
@@ -258,6 +264,12 @@ importers:
       zod:
         specifier: ^3.23.0
         version: 3.25.76
+
+  packages/games/blindtest:
+    dependencies:
+      '@salon/core':
+        specifier: workspace:*
+        version: link:../../core
 
   packages/games/demo:
     dependencies:

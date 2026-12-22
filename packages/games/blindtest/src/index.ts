@@ -1,0 +1,263 @@
+import type { Ctx, Effect, GameModule, Player, Role } from "@salon/core";
+import { THEMES } from "./themes.js";
+import { clipWindow, MAX_SECONDS, MIN_SECONDS, type AudioSource, type BlindTheme, type Track } from "./types.js";
+
+export * from "./types.js";
+export { THEMES } from "./themes.js";
+
+/** Une partie : 15 morceaux tirés au hasard dans le thème (ou dans le mélange). */
+export const TRACKS_PER_GAME = 15;
+export const MAX_POINTS = 1000;
+export const SPEED_PENALTY = 500; // répondre à la dernière seconde fait perdre 500 points au plus : score entre 500 et 1000
+/** « Écoute ! » : décompte avant le début du morceau (aucun son, aucun choix). */
+export const INTRO_MS = 4000;
+/** Récapitulatif des vitesses affiché avant de passer au morceau suivant. */
+export const SUMMARY_MS = 3000;
+/** Durée de validité d'un jeton audio à partir de l'ouverture du morceau (les relais l'appliquent aussi). */
+export const AUDIO_TOKEN_TTL_MS = 15 * 60 * 1000;
+export const TOKEN_LENGTH = 24;
+
+export interface BlindConfig {
+  /** Un thème, ou rien pour mélanger tous les thèmes. */
+  themeId?: string;
+  count?: number;
+  /** Banque alternative (tests). */
+  themes?: BlindTheme[];
+  /**
+   * Distanciel : chaque joueur est son propre écran principal, il reçoit donc aussi l'audio.
+   * Réservé au serveur (il pose cette option selon le mode de la room ; le client ne peut pas la fournir).
+   */
+  selfPlay?: boolean;
+  /** Aléa fort fourni par le serveur (≥ 24 caractères hexadécimaux par morceau) pour les jetons audio. */
+  tokenSeed?: string;
+}
+
+interface Answer { choice: number; at: number }
+
+export interface BlindState {
+  themeId: string | null;
+  selfPlay: boolean;
+  tracks: Track[];
+  /** Jeton opaque par morceau : la seule chose que le client voit de l'audio (`/api/audio/<jeton>`). */
+  tokens: string[];
+  index: number;
+  /** intro : « Écoute ! » ; listen : audio + choix + chrono ; reveal : bonne réponse et votes ; summary : 3 s de vitesses ; done. */
+  phase: "intro" | "listen" | "reveal" | "summary" | "done";
+  duration: number;
+  /** Ouverture du morceau (début de l'intro) : point de départ de l'expiration du jeton. */
+  openedAt: number;
+  startedAt: number;
+  endsAt: number;
+  players: string[];
+  answers: Record<string, Answer>;
+  result: { correct: Record<string, boolean>; gain: Record<string, number> } | null;
+  totals: Record<string, number>;
+  rights: Record<string, number>;
+  /** Morceaux sautés faute de source audio (indices). */
+  skipped: number[];
+  finished: boolean;
+}
+
+const clamp = (n: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, n));
+const introId = (i: number) => `i${i}`;
+const listenId = (i: number) => `l${i}`;
+const summaryId = (i: number) => `s${i}`;
+const durationOf = (t: Track) => clamp(Math.floor(t.seconds), MIN_SECONDS, MAX_SECONDS) * 1000;
+
+function shuffle<T>(arr: T[], random: () => number): T[] {
+  const a = [...arr];
+  for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(random() * (i + 1)); [a[i], a[j]] = [a[j]!, a[i]!]; }
+  return a;
+}
+
+function makeTokens(n: number, seed: string | undefined, random: () => number): string[] {
+  const out: string[] = [];
+  for (let i = 0; i < n; i++) {
+    const fromSeed = seed && /^[0-9a-f]+$/i.test(seed) && seed.length >= (i + 1) * TOKEN_LENGTH ? seed.slice(i * TOKEN_LENGTH, (i + 1) * TOKEN_LENGTH) : null;
+    out.push(fromSeed ?? Array.from({ length: TOKEN_LENGTH }, () => Math.floor(random() * 16).toString(16)).join(""));
+  }
+  return out;
+}
+
+function openTrack(state: BlindState, index: number, now: number): BlindState {
+  const t = state.tracks[index]!;
+  return { ...state, index, phase: "intro", duration: durationOf(t), openedAt: now, startedAt: now, endsAt: now + INTRO_MS, answers: {}, result: null };
+}
+
+function beginListening(state: BlindState, now: number): BlindState {
+  return { ...state, phase: "listen", startedAt: now, endsAt: now + state.duration };
+}
+
+function reveal(state: BlindState): BlindState {
+  const t = state.tracks[state.index]!;
+  const correct: Record<string, boolean> = {};
+  const gain: Record<string, number> = {};
+  const totals = { ...state.totals };
+  const rights = { ...state.rights };
+  for (const id of state.players) {
+    const a = state.answers[id];
+    const ok = !!a && t.correct.includes(a.choice);
+    correct[id] = ok;
+    if (ok) rights[id] = (rights[id] ?? 0) + 1;
+    const ratio = a ? clamp((a.at - state.startedAt) / state.duration, 0, 1) : 1;
+    gain[id] = ok ? Math.round(MAX_POINTS - SPEED_PENALTY * ratio) : 0;
+    totals[id] = (totals[id] ?? 0) + gain[id]!;
+  }
+  return { ...state, phase: "reveal", result: { correct, gain }, totals, rights };
+}
+
+const introEffects = (s: BlindState): Effect[] => [{ type: "timer", id: introId(s.index), endsAt: s.endsAt }];
+
+/** Passe au morceau suivant, ou termine la partie. `extra` = minuteurs à annuler. */
+function advance(state: BlindState, now: number, extra: Effect[]): { state: BlindState; effects: Effect[] } {
+  if (state.index + 1 >= state.tracks.length) return { state: { ...state, phase: "done", finished: true }, effects: extra };
+  const next = openTrack(state, state.index + 1, now);
+  return { state: next, effects: [...extra, ...introEffects(next)] };
+}
+
+/** Cadrage de l'audio pour le serveur : jamais envoyé aux clients. */
+export type AudioLookup =
+  | { status: "ok"; index: number; source: AudioSource; title: string; artist: string }
+  | { status: "expired" }
+  | { status: "invalid" };
+
+/**
+ * Le jeton désigne-t-il le morceau en cours, pendant l'écoute ou juste après (révélation, récapitulatif) ?
+ * Un jeton d'un morceau précédent ou trop ancien est « expired », tout autre est « invalid ».
+ */
+export function lookupAudioToken(state: BlindState, token: string, now: number, ttlMs = AUDIO_TOKEN_TTL_MS): AudioLookup {
+  const i = state.tokens.indexOf(token);
+  if (i < 0 || i > state.index) return { status: "invalid" };
+  if (i < state.index || state.phase === "done" || now - state.openedAt > ttlMs) return { status: "expired" };
+  if (state.phase === "intro") return { status: "invalid" }; // jamais avant le début de l'écoute
+  const t = state.tracks[i]!;
+  return { status: "ok", index: i, source: t.source, title: t.title, artist: t.artist };
+}
+
+/** Morceaux à préparer côté serveur : le courant, puis les suivants. */
+export function upcomingSources(state: BlindState, ahead = 2): { index: number; source: AudioSource; title: string; artist: string }[] {
+  if (state.finished) return [];
+  return state.tracks.slice(state.index, state.index + 1 + ahead).map((t, k) => ({ index: state.index + k, source: t.source, title: t.title, artist: t.artist }));
+}
+
+export const blindTestGame: GameModule<BlindConfig | undefined, BlindState> & { start(state: BlindState): Effect[] } = {
+  id: "blindtest",
+
+  initialState(config, players: Player[], ctx: Ctx) {
+    const themes = config?.themes ?? THEMES;
+    const theme = typeof config?.themeId === "string" ? themes.find((t) => t.id === config.themeId) : undefined;
+    const pool = theme ? theme.tracks : themes.flatMap((t) => t.tracks);
+    if (pool.length === 0) throw new Error("blindtest : aucun morceau disponible");
+    const raw = typeof config?.count === "number" && Number.isFinite(config.count) ? config.count : TRACKS_PER_GAME;
+    const count = clamp(Math.floor(raw), 1, pool.length);
+    const tracks = shuffle(pool, ctx.random).slice(0, count);
+    const seed = typeof config?.tokenSeed === "string" ? config.tokenSeed : undefined;
+    const base: BlindState = {
+      themeId: theme?.id ?? null, selfPlay: config?.selfPlay === true, tracks, tokens: makeTokens(tracks.length, seed, ctx.random),
+      index: 0, phase: "intro", duration: durationOf(tracks[0]!), openedAt: ctx.now, startedAt: ctx.now, endsAt: ctx.now + INTRO_MS,
+      players: players.map((p) => p.playerId), answers: {}, result: null,
+      totals: Object.fromEntries(players.map((p) => [p.playerId, 0])),
+      rights: Object.fromEntries(players.map((p) => [p.playerId, 0])), skipped: [], finished: false,
+    };
+    return openTrack(base, 0, ctx.now);
+  },
+
+  start: (state) => introEffects(state),
+
+  resume(state) {
+    if (state.phase === "intro") return introEffects(state);
+    if (state.phase === "listen") return [{ type: "timer", id: listenId(state.index), endsAt: state.endsAt }];
+    if (state.phase === "summary") return [{ type: "timer", id: summaryId(state.index), endsAt: state.endsAt }];
+    return [];
+  },
+
+  reduce(state, event, ctx) {
+    if (state.finished) return { state, effects: [] };
+    const t = state.tracks[state.index]!;
+    const i = state.index;
+
+    if (event.from === "player" && event.name === "answer" && state.phase === "listen" && event.playerId) {
+      const id = event.playerId;
+      if (!state.players.includes(id) || state.answers[id] || ctx.now > state.endsAt + 500) return { state, effects: [] };
+      const raw = (event.data as { choices?: unknown; choice?: unknown } | undefined);
+      const picked = Array.isArray(raw?.choices) && raw.choices.length === 1 ? raw.choices[0] : raw?.choice;
+      if (typeof picked !== "number" || !Number.isInteger(picked) || picked < 0 || picked >= t.choices.length) return { state, effects: [] };
+      const next = { ...state, answers: { ...state.answers, [id]: { choice: picked, at: ctx.now } } };
+      if (state.players.every((p) => next.answers[p])) return { state: reveal(next), effects: [{ type: "cancelTimer", id: listenId(i) }] };
+      return { state: next, effects: [] };
+    }
+
+    // « Écoute ! » terminé : l'audio démarre, les choix apparaissent, le chrono du morceau court.
+    if (event.from === "timer" && event.name === introId(i) && state.phase === "intro") {
+      const next = beginListening(state, ctx.now);
+      return { state: next, effects: [{ type: "timer", id: listenId(i), endsAt: next.endsAt }] };
+    }
+    if (event.from === "host" && event.name === "skip" && state.phase === "intro") {
+      const next = beginListening(state, ctx.now);
+      return { state: next, effects: [{ type: "cancelTimer", id: introId(i) }, { type: "timer", id: listenId(i), endsAt: next.endsAt }] };
+    }
+    if (event.from === "timer" && event.name === listenId(i) && state.phase === "listen") return { state: reveal(state), effects: [] };
+    if (event.from === "host" && event.name === "skip" && state.phase === "listen")
+      return { state: reveal(state), effects: [{ type: "cancelTimer", id: listenId(i) }] };
+
+    if (event.from === "host" && event.name === "next" && state.phase === "reveal") {
+      const next: BlindState = { ...state, phase: "summary", endsAt: ctx.now + SUMMARY_MS };
+      return { state: next, effects: [{ type: "timer", id: summaryId(i), endsAt: next.endsAt }] };
+    }
+    if (event.from === "timer" && event.name === summaryId(i) && state.phase === "summary") return advance(state, ctx.now, []);
+    // « Passer les résultats » : de la révélation ou du récapitulatif, directement au morceau suivant.
+    if (event.from === "host" && event.name === "skip" && state.phase === "summary") return advance(state, ctx.now, [{ type: "cancelTimer", id: summaryId(i) }]);
+    if (event.from === "host" && event.name === "skip" && state.phase === "reveal") return advance(state, ctx.now, []);
+
+    // Source audio introuvable (relais serveur) : le morceau est sauté, sans point pour personne. Jamais accepté d'un client.
+    if (event.from === "timer" && event.name === "unavailable" && (state.phase === "intro" || state.phase === "listen")
+      && (event.data as { index?: unknown } | undefined)?.index === i) {
+      const marked = { ...state, skipped: [...state.skipped, i] };
+      return advance(marked, ctx.now, [{ type: "cancelTimer", id: introId(i) }, { type: "cancelTimer", id: listenId(i) }]);
+    }
+    return { state, effects: [] };
+  },
+
+  view(state, role: Role, playerId?: string) {
+    const t = state.tracks[state.index]!;
+    const intro = state.phase === "intro";
+    const revealed = state.phase === "reveal" || state.phase === "summary" || state.phase === "done";
+    const question = {
+      id: t.id,
+      text: t.ask === "title" ? "Quel est ce morceau ?" : "Qui interprète ce morceau ?",
+      ask: t.ask,
+      choices: intro ? [] : t.choices, choiceCount: t.choices.length, multiple: false,
+      ...(revealed ? { correct: t.correct } : {}),
+    };
+    const counts = revealed ? t.choices.map((_, k) => Object.values(state.answers).filter((a) => a.choice === k).length) : undefined;
+    const base = {
+      index: state.index, total: state.tracks.length, phase: state.phase, seconds: state.duration / 1000, introMs: INTRO_MS,
+      startedAt: state.startedAt, endsAt: state.endsAt, summaryMs: SUMMARY_MS, question, themeId: state.themeId,
+      answered: Object.keys(state.answers).length, players: state.players.length,
+      totals: state.totals, rights: state.rights, finished: state.finished, skipped: state.skipped.length,
+    };
+    // Titre, artiste et pochette : seulement à la révélation. La pochette passe par le relais (jamais d'URL externe).
+    const track = revealed ? {
+      title: t.title, artist: t.artist,
+      cover: t.cover ?? (t.source.type === "itunes" ? `/api/audio/${state.tokens[state.index]}/cover` : null),
+    } : undefined;
+    // L'audio : écran principal seulement (ou chaque joueur en distanciel), à partir du début de l'écoute et jamais avant.
+    const w = clipWindow(t);
+    const audio = state.phase === "listen" && (role === "display" || state.selfPlay)
+      ? { audio: { src: `/api/audio/${state.tokens[state.index]}`, start: w.start, end: w.end } } : {};
+    const speeds = revealed ? state.players.map((id) => {
+      const a = state.answers[id];
+      return { playerId: id, ms: a ? Math.max(0, a.at - state.startedAt) : null, ok: state.result?.correct[id] ?? false };
+    }).sort((x, y) => (x.ms ?? Infinity) - (y.ms ?? Infinity)) : undefined;
+    const me = playerId && state.players.includes(playerId) ? {
+      iAnswered: !!state.answers[playerId], myChoices: state.answers[playerId] ? [state.answers[playerId]!.choice] : [],
+      ...(revealed && state.result ? { correct: state.result.correct[playerId] ?? false, gain: state.result.gain[playerId] ?? 0 } : {}),
+    } : {};
+    const shared = { ...base, ...audio, ...(track ? { track } : {}), ...me, ...(revealed ? { counts, speeds } : {}) };
+    if (role === "player") return shared;
+    return { ...shared, ...(revealed ? { gains: state.result?.gain } : {}), answeredIds: Object.keys(state.answers) };
+  },
+
+  isFinished: (s) => s.finished,
+  scores: (s) => s.totals,
+};

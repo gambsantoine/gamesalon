@@ -7,6 +7,8 @@ import { conn, useNet } from "./net";
 import { t } from "./i18n";
 import { COLORS, INK, SHAPE_PATHS, SHAPE_NAMES, fmtSec, quizStatus, tq, useCountdown, type QuizViewData } from "./pages/QuizView";
 import { GameView } from "./pages/GameView";
+import { BLIND_THEMES } from "@salon/game-blindtest/meta";
+import { blindStatus } from "./pages/BlindTestView";
 
 /**
  * Grand écran (TV, Host, Distanciel sur ordinateur/tablette) : mise en page des maquettes exprimée en « u ».
@@ -27,7 +29,7 @@ function unitPx(tv: boolean): number {
 }
 
 /** Noms affichables des jeux ; un jeu inconnu s'affiche par son identifiant. */
-const GAME_LABELS: Record<string, string> = { demo: "Démo buzz", quiz: "Quiz" };
+const GAME_LABELS: Record<string, string> = { demo: "Démo buzz", quiz: "Quiz", blindtest: "Blind test" };
 export const gameLabel = (id: string) => GAME_LABELS[id] ?? id;
 
 function useQr(url: string, width: number) {
@@ -443,15 +445,19 @@ function Choosing({ view }: { view: RoomView }) {
   );
   const games = [
     { id: "quiz", name: "Quiz", desc: "Des questions par thème, le plus rapide marque.", bg: "#5B3FD6", fg: "#fff", chip: "rgba(255,255,255,.2)", icon: "M9 9a3 3 0 1 1 4.5 2.6c-1 .6-1.5 1.2-1.5 2.4M12 18h.01" },
-    { id: "blind", name: "Blind test", desc: "Retrouve le titre et l’artiste avant les autres.", bg: "#FF5C9D", fg: "#0F0B24", chip: "rgba(15,11,36,.15)", icon: "M9 18V6l10-2v12M6.5 15.5a2.5 2.5 0 1 0 .01 0M16.5 13.5a2.5 2.5 0 1 0 .01 0" },
+    { id: "blindtest", name: "Blind test", desc: "Retrouve le titre et l’artiste avant les autres.", bg: "#FF5C9D", fg: "#0F0B24", chip: "rgba(15,11,36,.15)", icon: "M9 18V6l10-2v12M6.5 15.5a2.5 2.5 0 1 0 .01 0M16.5 13.5a2.5 2.5 0 1 0 .01 0" },
     { id: "uyw", name: "Use Your Words", desc: "Écris ta réponse la plus drôle, le groupe vote.", bg: "#3DDCFF", fg: "#0F0B24", chip: "rgba(15,11,36,.15)", icon: "M4 5h16v11H10l-5 4v-4H4z" },
     { id: "demo", name: "Démo buzz", desc: "Teste le buzzer sur vos téléphones.", bg: "#271E5E", fg: "#F6F3FF", chip: "rgba(255,255,255,.14)", icon: "M12 4a8 8 0 1 0 .01 0M12 9a3 3 0 1 0 .01 0" },
   ];
-  const themeId = c.theme ?? "";
-  const rows = CATEGORIES.map((cat) => ({ name: cat.name, items: THEMES.filter((th) => cat.ids.includes(th.id)) }));
+  const rawTheme = c.theme ?? "";
+  const blind = rawTheme.startsWith("bt:"); // thème d'un blind test (préfixe « bt: » posé par l'assistant de l'hôte)
+  const themeId = blind ? rawTheme.slice(3) : rawTheme;
+  const rows: { name: string; items: { id: string; name: string; emoji: string; hue: number }[] }[] = blind
+    ? [{ name: "Blind test", items: BLIND_THEMES }]
+    : CATEGORIES.map((cat) => ({ name: cat.name, items: THEMES.filter((th) => cat.ids.includes(th.id)) }));
   const known = new Set(CATEGORIES.flatMap((x) => x.ids));
   const other = THEMES.filter((th) => !known.has(th.id));
-  if (other.length) rows.push({ name: "Autres", items: other });
+  if (!blind && other.length) rows.push({ name: "Autres", items: other });
   const tile = (key: string, name: string, emoji: string, color: string, on: boolean) => (
     <li key={key} aria-current={on ? "true" : undefined} style={{ position: "relative", boxSizing: "border-box", flex: "none", width: u(186), minWidth: 120, height: u(84), minHeight: 56, borderRadius: u(20), padding: `0 ${u(16)}`, overflow: "hidden", display: "flex", flexDirection: "column", justifyContent: "center",
       background: on ? "#C6FF3D" : `linear-gradient(135deg, ${color}66 0%, #271E5E 70%)`, color: on ? "#0F0B24" : "#F6F3FF" }}>
@@ -462,10 +468,10 @@ function Choosing({ view }: { view: RoomView }) {
   );
   return (
     <div style={{ position: "fixed", inset: 0, zIndex: 50, display: "flex", alignItems: "center", justifyContent: "center", background: "rgba(15,11,36,.78)", padding: u(12), boxSizing: "border-box" }}>
-      <p role="status" aria-live="polite" className="sr-only">{theme ? `L’hôte choisit le thème : ${THEMES.find((x) => x.id === themeId)?.name ?? tq.allThemes}` : "L’hôte choisit le jeu"}</p>
+      <p role="status" aria-live="polite" className="sr-only">{theme ? `L’hôte choisit le thème : ${(blind ? BLIND_THEMES : THEMES).find((x) => x.id === themeId)?.name ?? tq.allThemes}` : "L’hôte choisit le jeu"}</p>
       <section aria-label="L’hôte choisit" style={{ display: "flex", flexDirection: "column", gap: u(14), boxSizing: "border-box", width: `min(${u(1040)}, 100%)`, height: `min(${u(624)}, 94dvh)`, background: "#1B1540", borderRadius: u(44), padding: `${u(28)} ${u(36)}`, boxShadow: "0 0 0 3px #3A2F82", overflow: "hidden" }}>
         <ol aria-label="Étapes" style={{ display: "flex", gap: u(10), margin: 0, padding: 0, listStyle: "none", flex: "none" }}>{chip(1, "Jeu", theme ? "done" : "active")}{chip(2, "Thème", theme ? "active" : "todo")}</ol>
-        <h2 style={{ ...display, margin: 0, fontSize: fz(theme ? 40 : 44), lineHeight: 1.1, fontWeight: 800, flex: "none" }}>{theme ? "Quiz : choisis un thème" : "Choisis le jeu"}</h2>
+        <h2 style={{ ...display, margin: 0, fontSize: fz(theme ? 40 : 44), lineHeight: 1.1, fontWeight: 800, flex: "none" }}>{theme ? (blind ? "Blind test : choisis un thème" : "Quiz : choisis un thème") : "Choisis le jeu"}</h2>
         {!theme ? (
           <ul style={{ flex: 1, minHeight: 0, margin: 0, padding: 0, listStyle: "none", display: "grid", gridTemplateColumns: "repeat(2,minmax(0,1fr))", gridTemplateRows: "repeat(2,minmax(0,1fr))", gap: u(16) }}>
             {games.map((g) => {
@@ -509,6 +515,7 @@ export function StageRoom({ view, status, children }: { view: RoomView; status: 
   const isHost = view.you.role === "host";
   const tv = view.you.role === "display";
   const quiz = view.game?.id === "quiz";
+  const blind = view.game?.id === "blindtest";
   const g = quiz ? (view.game?.view as QuizViewData | undefined) : undefined;
   const [, bump] = useState(0);
   useEffect(() => {
@@ -517,7 +524,8 @@ export function StageRoom({ view, status, children }: { view: RoomView; status: 
     return () => removeEventListener("resize", on);
   }, []);
   let left: ReactNode;
-  if (view.phase === "playing" && quiz && g) {
+  if (view.phase === "playing" && blind) left = blindStatus(view);
+  else if (view.phase === "playing" && quiz && g) {
     const st = quizStatus(view);
     left = g.phase === "question" ? <Answered view={view} g={g} /> : st;
   } else if (view.phase === "results") left = t.results;

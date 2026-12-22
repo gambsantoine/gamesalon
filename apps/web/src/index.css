@@ -69,3 +69,10 @@ a { color: inherit; }
 @media (prefers-reduced-motion: reduce) { .prog-fill { transition: none !important; } }
 /* Cibles de focus programmatique (titre de page après navigation) : pas de contour, ce n'est pas un contrôle. */
 h1[tabindex="-1"]:focus, h2[tabindex="-1"]:focus { outline: none; }
+
+/* Blind test : équaliseur animé (décoratif ; sans animation si l'utilisateur préfère réduire les mouvements) */
+.eq { display: flex; align-items: flex-end; justify-content: center; gap: 0.8vmin; height: 100%; width: 100%; }
+.eq-bar { flex: 0 1 2.2vmin; max-width: 28px; height: 100%; border-radius: 999px; background: #C6FF3D; transform: scaleY(0.12); transform-origin: bottom; }
+.eq-on .eq-bar { animation: eq-bounce 800ms ease-in-out infinite alternate; }
+@keyframes eq-bounce { from { transform: scaleY(0.12); } to { transform: scaleY(1); } }
+@media (prefers-reduced-motion: reduce) { .eq-on .eq-bar { animation: none; transform: scaleY(0.5); } }

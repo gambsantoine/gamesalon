@@ -405,6 +405,20 @@ export class RoomManager {
     };
   }
 
+  /** Parties en cours d'un jeu (usage serveur : relais audio, jamais envoyé à un client). */
+  activeGames(gameId: string): { roomId: string; mode: RoomMode; state: unknown }[] {
+    const out: { roomId: string; mode: RoomMode; state: unknown }[] = [];
+    for (const r of this.rooms.values())
+      if (r.phase === "playing" && r.game?.module.id === gameId) out.push({ roomId: r.roomId, mode: r.mode, state: r.game.state });
+    return out;
+  }
+
+  /** Mode d'une room (undefined si elle n'existe plus). */
+  modeOf(roomId: string): RoomMode | undefined {
+    const r = this.rooms.get(roomId);
+    return r && r.phase !== "closed" ? r.mode : undefined;
+  }
+
   roomPlayerIds(roomId: string): string[] {
     return [...(this.rooms.get(roomId)?.players.keys() ?? [])];
   }

@@ -6,8 +6,9 @@ import { NavBar } from "../NavBar";
 import { AdminPanel, DisplayRoom, EmojiBar, PhaseBanner, PlayerGrid, Results } from "../room-ui";
 import { ConfirmModal } from "../Modal";
 import { navigate } from "../main";
-import { t } from "../i18n";
+import { t, tb } from "../i18n";
 import type { QuizViewData } from "./QuizView";
+import type { BlindViewData } from "./BlindTestView";
 import { HostLobbyActions, HostLobbyBody, HostPicker, type HostStep } from "./PhoneHost";
 
 /** /room/ID : la room en cours. Un appareil n'a qu'une room active ; l'adresse porte le roomId, jamais le code (ROOM-16). */
@@ -114,6 +115,7 @@ export function Room({ id }: { id?: string }) {
   const playing = view.phase === "playing";
   const hostLobby = isHost && view.phase === "lobby";
   const quizPhase = (view.game?.view as QuizViewData | undefined)?.phase;
+  const blindPhase = (view.game?.view as BlindViewData | undefined)?.phase;
   const wrap = (children: React.ReactNode) => (
     <div className="mx-auto flex h-dvh w-full max-w-xl flex-col"
       style={{ paddingTop: "env(safe-area-inset-top)", paddingLeft: "env(safe-area-inset-left)", paddingRight: "env(safe-area-inset-right)" }}>
@@ -158,7 +160,7 @@ export function Room({ id }: { id?: string }) {
         )}
       </main>
       {sheet && isHost && playing && (
-        <HostSheet quizPhase={view.game?.id === "quiz" ? quizPhase : undefined} onClose={() => setSheet(false)}
+        <HostSheet quizPhase={view.game?.id === "quiz" ? quizPhase : view.game?.id === "blindtest" ? (blindPhase === "listen" ? "question" : blindPhase) : undefined} blind={view.game?.id === "blindtest"} onClose={() => setSheet(false)}
           onSkip={() => conn.send({ t: "host.cmd", name: "skip" })} onQuit={() => setConfirmQuit(true)} onCloseRoom={() => setConfirmClose(true)} />
       )}
       {confirmClose && (playing || hostLobby) && (
@@ -200,8 +202,8 @@ const sheetIcons = {
 };
 
 /** Options de l'hôte pendant la partie (maquette TelBonneHoteMenu) : feuille du bas, Échap pour fermer, focus rendu au bouton « … ». */
-function HostSheet({ quizPhase, onClose, onSkip, onQuit, onCloseRoom }: {
-  quizPhase?: QuizViewData["phase"]; onClose: () => void; onSkip: () => void; onQuit: () => void; onCloseRoom: () => void;
+function HostSheet({ quizPhase, blind, onClose, onSkip, onQuit, onCloseRoom }: {
+  quizPhase?: QuizViewData["phase"]; blind?: boolean; onClose: () => void; onSkip: () => void; onQuit: () => void; onCloseRoom: () => void;
 }) {
   const closeFn = useRef(onClose);
   closeFn.current = onClose;
@@ -223,9 +225,9 @@ function HostSheet({ quizPhase, onClose, onSkip, onQuit, onCloseRoom }: {
     return () => { window.removeEventListener("keydown", onKey); before?.focus?.(); };
   }, []);
   const skip = quizPhase && quizPhase !== "done" ? (
-    quizPhase === "intro" ? [t.skipIntroTitle, t.skipIntroSub]
+    quizPhase === "intro" ? (blind ? [tb.skipIntroTitle, tb.skipIntroSub] : [t.skipIntroTitle, t.skipIntroSub])
       : quizPhase === "question" ? [t.skipTimerTitle, t.skipTimerSub]
-        : [t.skipResultsTitle, t.skipResultsSub]
+        : blind ? [tb.skipResultsTitle, tb.skipResultsSub] : [t.skipResultsTitle, t.skipResultsSub]
   ) : null;
   const item = (icon: string, title: string, sub: string, onClick: () => void, danger?: boolean) => (
     <button type="button" onClick={() => { onClose(); onClick(); }}

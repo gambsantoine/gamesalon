@@ -36,7 +36,7 @@ export const SHAPE_PATHS = [
   <polygon key="h" points="12,2 20.5,7 20.5,17 12,22 3.5,17 3.5,7" />,
 ];
 export const SHAPE_NAMES = ["triangle", "losange", "rond", "carré", "étoile", "hexagone"];
-function ShapeIcon({ i, size }: { i: number; size: number }) {
+export function ShapeIcon({ i, size }: { i: number; size: number }) {
   return (
     <span aria-hidden className="grid shrink-0 place-items-center rounded-full bg-ink/20" style={{ width: size * 1.6, height: size * 1.6 }}>
       <svg viewBox="0 0 24 24" width={size} height={size} fill={INK[i]}>{SHAPE_PATHS[i]}</svg>
@@ -132,8 +132,8 @@ function SpeedSummary({ view, g }: { view: RoomView; g: QuizViewData }) {
 }
 
 // ---- Un choix ---------------------------------------------------------------------------------------------------
-function ChoiceCard({ i, c, g, big, state, onClick, checked, dense }: {
-  i: number; c: Choice; g: QuizViewData; big?: boolean; checked?: boolean; dense?: boolean;
+export function ChoiceCard({ i, c, g, big, state, onClick, checked, dense }: {
+  i: number; c: Choice; g: Pick<QuizViewData, "question" | "myChoices" | "counts">; big?: boolean; checked?: boolean; dense?: boolean;
   state: "open" | "locked" | "reveal"; onClick?: () => void;
 }) {
   const revealed = state === "reveal";

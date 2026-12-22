@@ -1,0 +1,1325 @@
+{
+  "id": "tubes-francais",
+  "name": "Tubes français",
+  "emoji": "🥖",
+  "hue": 215,
+  "category": "Musique",
+  "tracks": [
+    {
+      "id": "fr01",
+      "title": "Alors on danse",
+      "artist": "Stromae",
+      "ask": "title",
+      "choices": [
+        {
+          "text": "Alors on danse"
+        },
+        {
+          "text": "Papaoutai"
+        },
+        {
+          "text": "Formidable"
+        },
+        {
+          "text": "Tous les mêmes"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15,
+      "source": {
+        "type": "itunes",
+        "query": "Alors on danse Stromae"
+      }
+    },
+    {
+      "id": "fr02",
+      "title": "Papaoutai",
+      "artist": "Stromae",
+      "ask": "artist",
+      "choices": [
+        {
+          "text": "Angèle"
+        },
+        {
+          "text": "Christine and the Queens"
+        },
+        {
+          "text": "Orelsan"
+        },
+        {
+          "text": "Stromae"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15,
+      "source": {
+        "type": "itunes",
+        "query": "Papaoutai Stromae"
+      }
+    },
+    {
+      "id": "fr03",
+      "title": "Je veux",
+      "artist": "ZAZ",
+      "ask": "title",
+      "choices": [
+        {
+          "text": "Les Passants"
+        },
+        {
+          "text": "On ira"
+        },
+        {
+          "text": "Je veux"
+        },
+        {
+          "text": "Éblouie par la nuit"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15,
+      "source": {
+        "type": "itunes",
+        "query": "Je veux ZAZ"
+      }
+    },
+    {
+      "id": "fr04",
+      "title": "Dernière danse",
+      "artist": "Indila",
+      "ask": "title",
+      "choices": [
+        {
+          "text": "Love Story"
+        },
+        {
+          "text": "Dernière danse"
+        },
+        {
+          "text": "Tourner dans le vide"
+        },
+        {
+          "text": "S.O.S"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15,
+      "source": {
+        "type": "itunes",
+        "query": "Dernière danse Indila"
+      }
+    },
+    {
+      "id": "fr05",
+      "title": "La Vie en rose",
+      "artist": "Édith Piaf",
+      "ask": "title",
+      "choices": [
+        {
+          "text": "Hymne à l'amour"
+        },
+        {
+          "text": "La Vie en rose"
+        },
+        {
+          "text": "Milord"
+        },
+        {
+          "text": "La Foule"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20,
+      "source": {
+        "type": "itunes",
+        "query": "La Vie en rose Édith Piaf"
+      }
+    },
+    {
+      "id": "fr06",
+      "title": "Non, je ne regrette rien",
+      "artist": "Édith Piaf",
+      "ask": "artist",
+      "choices": [
+        {
+          "text": "Édith Piaf"
+        },
+        {
+          "text": "Dalida"
+        },
+        {
+          "text": "Barbara"
+        },
+        {
+          "text": "Juliette Gréco"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20,
+      "source": {
+        "type": "itunes",
+        "query": "Non, je ne regrette rien Édith Piaf"
+      }
+    },
+    {
+      "id": "fr07",
+      "title": "Ne me quitte pas",
+      "artist": "Jacques Brel",
+      "ask": "title",
+      "choices": [
+        {
+          "text": "Amsterdam"
+        },
+        {
+          "text": "Le Plat Pays"
+        },
+        {
+          "text": "Les Vieux"
+        },
+        {
+          "text": "Ne me quitte pas"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20,
+      "source": {
+        "type": "itunes",
+        "query": "Ne me quitte pas Jacques Brel"
+      }
+    },
+    {
+      "id": "fr08",
+      "title": "La Bohème",
+      "artist": "Charles Aznavour",
+      "ask": "title",
+      "choices": [
+        {
+          "text": "Hier encore"
+        },
+        {
+          "text": "Emmenez-moi"
+        },
+        {
+          "text": "La Bohème"
+        },
+        {
+          "text": "Comme ils disent"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20,
+      "source": {
+        "type": "itunes",
+        "query": "La Bohème Charles Aznavour"
+      }
+    },
+    {
+      "id": "fr09",
+      "title": "Les Champs-Élysées",
+      "artist": "Joe Dassin",
+      "ask": "title",
+      "choices": [
+        {
+          "text": "L'Été indien"
+        },
+        {
+          "text": "Salut les amoureux"
+        },
+        {
+          "text": "Les Champs-Élysées"
+        },
+        {
+          "text": "Si tu t'appelles mélancolie"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15,
+      "source": {
+        "type": "itunes",
+        "query": "Les Champs-Élysées Joe Dassin"
+      }
+    },
+    {
+      "id": "fr10",
+      "title": "L'Été indien",
+      "artist": "Joe Dassin",
+      "ask": "artist",
+      "choices": [
+        {
+          "text": "Michel Delpech"
+        },
+        {
+          "text": "Joe Dassin"
+        },
+        {
+          "text": "Claude François"
+        },
+        {
+          "text": "Gérard Lenorman"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15,
+      "source": {
+        "type": "itunes",
+        "query": "L'Été indien Joe Dassin"
+      }
+    },
+    {
+      "id": "fr11",
+      "title": "Ella, elle l'a",
+      "artist": "France Gall",
+      "ask": "title",
+      "choices": [
+        {
+          "text": "Ella, elle l'a"
+        },
+        {
+          "text": "Résiste"
+        },
+        {
+          "text": "Évidemment"
+        },
+        {
+          "text": "Babacar"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15,
+      "source": {
+        "type": "itunes",
+        "query": "Ella, elle l'a France Gall"
+      }
+    },
+    {
+      "id": "fr12",
+      "title": "Résiste",
+      "artist": "France Gall",
+      "ask": "artist",
+      "choices": [
+        {
+          "text": "Sylvie Vartan"
+        },
+        {
+          "text": "Véronique Sanson"
+        },
+        {
+          "text": "Françoise Hardy"
+        },
+        {
+          "text": "France Gall"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15,
+      "source": {
+        "type": "itunes",
+        "query": "Résiste France Gall"
+      }
+    },
+    {
+      "id": "fr13",
+      "title": "Je t'aime… moi non plus",
+      "artist": "Serge Gainsbourg & Jane Birkin",
+      "ask": "title",
+      "choices": [
+        {
+          "text": "La Javanaise"
+        },
+        {
+          "text": "Bonnie and Clyde"
+        },
+        {
+          "text": "Initials B.B."
+        },
+        {
+          "text": "Je t'aime… moi non plus"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15,
+      "source": {
+        "type": "itunes",
+        "query": "Je t'aime moi non plus Serge Gainsbourg"
+      }
+    },
+    {
+      "id": "fr14",
+      "title": "Le Sud",
+      "artist": "Nino Ferrer",
+      "ask": "title",
+      "choices": [
+        {
+          "text": "Mirza"
+        },
+        {
+          "text": "Les Cornichons"
+        },
+        {
+          "text": "Le Sud"
+        },
+        {
+          "text": "La Maison près de la fontaine"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15,
+      "source": {
+        "type": "itunes",
+        "query": "Le Sud Nino Ferrer"
+      }
+    },
+    {
+      "id": "fr15",
+      "title": "Foule sentimentale",
+      "artist": "Alain Souchon",
+      "ask": "title",
+      "choices": [
+        {
+          "text": "Allo maman bobo"
+        },
+        {
+          "text": "Foule sentimentale"
+        },
+        {
+          "text": "Quand j'serai K.O."
+        },
+        {
+          "text": "J'ai dix ans"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15,
+      "source": {
+        "type": "itunes",
+        "query": "Foule sentimentale Alain Souchon"
+      }
+    },
+    {
+      "id": "fr16",
+      "title": "Mistral gagnant",
+      "artist": "Renaud",
+      "ask": "title",
+      "choices": [
+        {
+          "text": "Mistral gagnant"
+        },
+        {
+          "text": "Dès que le vent soufflera"
+        },
+        {
+          "text": "Manu"
+        },
+        {
+          "text": "Hexagone"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20,
+      "source": {
+        "type": "itunes",
+        "query": "Mistral gagnant Renaud"
+      }
+    },
+    {
+      "id": "fr17",
+      "title": "Les Lacs du Connemara",
+      "artist": "Michel Sardou",
+      "ask": "title",
+      "choices": [
+        {
+          "text": "Les Lacs du Connemara"
+        },
+        {
+          "text": "Je vais t'aimer"
+        },
+        {
+          "text": "La Maladie d'amour"
+        },
+        {
+          "text": "Je suis pour"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20,
+      "source": {
+        "type": "itunes",
+        "query": "Les Lacs du Connemara Michel Sardou"
+      }
+    },
+    {
+      "id": "fr18",
+      "title": "Allumer le feu",
+      "artist": "Johnny Hallyday",
+      "ask": "artist",
+      "choices": [
+        {
+          "text": "Eddy Mitchell"
+        },
+        {
+          "text": "Hugues Aufray"
+        },
+        {
+          "text": "Michel Sardou"
+        },
+        {
+          "text": "Johnny Hallyday"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15,
+      "source": {
+        "type": "itunes",
+        "query": "Allumer le feu Johnny Hallyday"
+      }
+    },
+    {
+      "id": "fr19",
+      "title": "Que je t'aime",
+      "artist": "Johnny Hallyday",
+      "ask": "title",
+      "choices": [
+        {
+          "text": "Je te promets"
+        },
+        {
+          "text": "Gabrielle"
+        },
+        {
+          "text": "Que je t'aime"
+        },
+        {
+          "text": "Le Pénitencier"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15,
+      "source": {
+        "type": "itunes",
+        "query": "Que je t'aime Johnny Hallyday"
+      }
+    },
+    {
+      "id": "fr20",
+      "title": "Comme d'habitude",
+      "artist": "Claude François",
+      "ask": "title",
+      "choices": [
+        {
+          "text": "Cette année-là"
+        },
+        {
+          "text": "Comme d'habitude"
+        },
+        {
+          "text": "Alexandrie Alexandra"
+        },
+        {
+          "text": "Le Téléphone pleure"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15,
+      "source": {
+        "type": "itunes",
+        "query": "Comme d'habitude Claude François"
+      }
+    },
+    {
+      "id": "fr21",
+      "title": "Alexandrie Alexandra",
+      "artist": "Claude François",
+      "ask": "artist",
+      "choices": [
+        {
+          "text": "Joe Dassin"
+        },
+        {
+          "text": "Claude François"
+        },
+        {
+          "text": "Michel Delpech"
+        },
+        {
+          "text": "Sacha Distel"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15,
+      "source": {
+        "type": "itunes",
+        "query": "Alexandrie Alexandra Claude François"
+      }
+    },
+    {
+      "id": "fr22",
+      "title": "Voyage voyage",
+      "artist": "Desireless",
+      "ask": "title",
+      "choices": [
+        {
+          "text": "Voyage voyage"
+        },
+        {
+          "text": "Les Démons de minuit"
+        },
+        {
+          "text": "Besoin de rien, envie de toi"
+        },
+        {
+          "text": "Marcia Baïla"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15,
+      "source": {
+        "type": "itunes",
+        "query": "Voyage voyage Desireless"
+      }
+    },
+    {
+      "id": "fr23",
+      "title": "Les Démons de minuit",
+      "artist": "Images",
+      "ask": "artist",
+      "choices": [
+        {
+          "text": "Début de Soirée"
+        },
+        {
+          "text": "Jacques Higelin"
+        },
+        {
+          "text": "Gold"
+        },
+        {
+          "text": "Images"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15,
+      "source": {
+        "type": "itunes",
+        "query": "Les Démons de minuit Images"
+      }
+    },
+    {
+      "id": "fr24",
+      "title": "Désenchantée",
+      "artist": "Mylène Farmer",
+      "ask": "title",
+      "choices": [
+        {
+          "text": "Libertine"
+        },
+        {
+          "text": "Sans contrefaçon"
+        },
+        {
+          "text": "Désenchantée"
+        },
+        {
+          "text": "Pourvu qu'elles soient douces"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15,
+      "source": {
+        "type": "itunes",
+        "query": "Désenchantée Mylène Farmer"
+      }
+    },
+    {
+      "id": "fr25",
+      "title": "Le Vent nous portera",
+      "artist": "Noir Désir",
+      "ask": "artist",
+      "choices": [
+        {
+          "text": "Indochine"
+        },
+        {
+          "text": "Téléphone"
+        },
+        {
+          "text": "Noir Désir"
+        },
+        {
+          "text": "Louise Attaque"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20,
+      "source": {
+        "type": "itunes",
+        "query": "Le Vent nous portera Noir Désir"
+      }
+    },
+    {
+      "id": "fr26",
+      "title": "L'Aventurier",
+      "artist": "Indochine",
+      "ask": "title",
+      "choices": [
+        {
+          "text": "3e sexe"
+        },
+        {
+          "text": "L'Aventurier"
+        },
+        {
+          "text": "J'ai demandé à la lune"
+        },
+        {
+          "text": "Canary Bay"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15,
+      "source": {
+        "type": "itunes",
+        "query": "L'Aventurier Indochine"
+      }
+    },
+    {
+      "id": "fr27",
+      "title": "Ça (c'est vraiment toi)",
+      "artist": "Téléphone",
+      "ask": "title",
+      "choices": [
+        {
+          "text": "Ça (c'est vraiment toi)"
+        },
+        {
+          "text": "Cendrillon"
+        },
+        {
+          "text": "Un autre monde"
+        },
+        {
+          "text": "Argent trop cher"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15,
+      "source": {
+        "type": "itunes",
+        "query": "Ça c'est vraiment toi Téléphone"
+      }
+    },
+    {
+      "id": "fr28",
+      "title": "Je l'aime à mourir",
+      "artist": "Francis Cabrel",
+      "ask": "title",
+      "choices": [
+        {
+          "text": "Petite Marie"
+        },
+        {
+          "text": "La Corrida"
+        },
+        {
+          "text": "Octobre"
+        },
+        {
+          "text": "Je l'aime à mourir"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20,
+      "source": {
+        "type": "itunes",
+        "query": "Je l'aime à mourir Francis Cabrel"
+      }
+    },
+    {
+      "id": "fr29",
+      "title": "Quand la musique est bonne",
+      "artist": "Jean-Jacques Goldman",
+      "ask": "title",
+      "choices": [
+        {
+          "text": "Je te donne"
+        },
+        {
+          "text": "Au bout de mes rêves"
+        },
+        {
+          "text": "Puisque tu pars"
+        },
+        {
+          "text": "Quand la musique est bonne"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15,
+      "source": {
+        "type": "itunes",
+        "query": "Quand la musique est bonne Jean-Jacques Goldman"
+      }
+    },
+    {
+      "id": "fr30",
+      "title": "Là-bas",
+      "artist": "Jean-Jacques Goldman",
+      "ask": "artist",
+      "choices": [
+        {
+          "text": "Daniel Balavoine"
+        },
+        {
+          "text": "Francis Cabrel"
+        },
+        {
+          "text": "Jean-Jacques Goldman"
+        },
+        {
+          "text": "Michel Berger"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15,
+      "source": {
+        "type": "itunes",
+        "query": "Là-bas Goldman Sirima"
+      }
+    },
+    {
+      "id": "fr31",
+      "title": "SOS d'un terrien en détresse",
+      "artist": "Daniel Balavoine",
+      "ask": "title",
+      "choices": [
+        {
+          "text": "Le Chanteur"
+        },
+        {
+          "text": "SOS d'un terrien en détresse"
+        },
+        {
+          "text": "L'Aziza"
+        },
+        {
+          "text": "Dieu que c'est beau"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 20,
+      "source": {
+        "type": "itunes",
+        "query": "SOS d'un terrien en détresse Balavoine"
+      }
+    },
+    {
+      "id": "fr32",
+      "title": "Gigi l'amoroso",
+      "artist": "Dalida",
+      "ask": "title",
+      "choices": [
+        {
+          "text": "Gigi l'amoroso"
+        },
+        {
+          "text": "Bambino"
+        },
+        {
+          "text": "Paroles, paroles"
+        },
+        {
+          "text": "Salma ya salama"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20,
+      "source": {
+        "type": "itunes",
+        "query": "Gigi l'amoroso Dalida"
+      }
+    },
+    {
+      "id": "fr33",
+      "title": "Santiano",
+      "artist": "Hugues Aufray",
+      "ask": "title",
+      "choices": [
+        {
+          "text": "Santiano"
+        },
+        {
+          "text": "Céline"
+        },
+        {
+          "text": "Stewball"
+        },
+        {
+          "text": "Hasta luego"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 20,
+      "source": {
+        "type": "itunes",
+        "query": "Santiano Hugues Aufray"
+      }
+    },
+    {
+      "id": "fr34",
+      "title": "Moi... Lolita",
+      "artist": "Alizée",
+      "ask": "title",
+      "choices": [
+        {
+          "text": "J'en ai marre !"
+        },
+        {
+          "text": "Gourmandises"
+        },
+        {
+          "text": "J'ai pas vingt ans"
+        },
+        {
+          "text": "Moi... Lolita"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15,
+      "source": {
+        "type": "itunes",
+        "query": "Moi... Lolita Alizée"
+      }
+    },
+    {
+      "id": "fr35",
+      "title": "Bella",
+      "artist": "Maître Gims",
+      "ask": "title",
+      "choices": [
+        {
+          "text": "Sapés comme jamais"
+        },
+        {
+          "text": "Zombie"
+        },
+        {
+          "text": "Bella"
+        },
+        {
+          "text": "Je te pardonne"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15,
+      "source": {
+        "type": "itunes",
+        "query": "Bella Maître Gims"
+      }
+    },
+    {
+      "id": "fr36",
+      "title": "Djadja",
+      "artist": "Aya Nakamura",
+      "ask": "title",
+      "choices": [
+        {
+          "text": "Pookie"
+        },
+        {
+          "text": "Djadja"
+        },
+        {
+          "text": "Copines"
+        },
+        {
+          "text": "Jolie nana"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 12,
+      "source": {
+        "type": "itunes",
+        "query": "Djadja Aya Nakamura"
+      }
+    },
+    {
+      "id": "fr37",
+      "title": "Dommage",
+      "artist": "Bigflo & Oli",
+      "ask": "artist",
+      "choices": [
+        {
+          "text": "Soprano"
+        },
+        {
+          "text": "Bigflo & Oli"
+        },
+        {
+          "text": "Nekfeu"
+        },
+        {
+          "text": "Black M"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15,
+      "source": {
+        "type": "itunes",
+        "query": "Dommage Bigflo & Oli"
+      }
+    },
+    {
+      "id": "fr38",
+      "title": "Balance ton quoi",
+      "artist": "Angèle",
+      "ask": "title",
+      "choices": [
+        {
+          "text": "Balance ton quoi"
+        },
+        {
+          "text": "Tout oublier"
+        },
+        {
+          "text": "Flou"
+        },
+        {
+          "text": "La Thune"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15,
+      "source": {
+        "type": "itunes",
+        "query": "Balance ton quoi Angèle"
+      }
+    },
+    {
+      "id": "fr39",
+      "title": "Jour 1",
+      "artist": "Louane",
+      "ask": "title",
+      "choices": [
+        {
+          "text": "Avenir"
+        },
+        {
+          "text": "Maman"
+        },
+        {
+          "text": "Je vole"
+        },
+        {
+          "text": "Jour 1"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 15,
+      "source": {
+        "type": "itunes",
+        "query": "Jour 1 Louane"
+      }
+    },
+    {
+      "id": "fr40",
+      "title": "Andalouse",
+      "artist": "Kendji Girac",
+      "ask": "title",
+      "choices": [
+        {
+          "text": "Color Gitano"
+        },
+        {
+          "text": "Conmigo"
+        },
+        {
+          "text": "Andalouse"
+        },
+        {
+          "text": "Me quemo"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15,
+      "source": {
+        "type": "itunes",
+        "query": "Andalouse Kendji Girac"
+      }
+    },
+    {
+      "id": "fr41",
+      "title": "Saint Claude",
+      "artist": "Christine and the Queens",
+      "ask": "title",
+      "choices": [
+        {
+          "text": "Tilted"
+        },
+        {
+          "text": "Christine"
+        },
+        {
+          "text": "Saint Claude"
+        },
+        {
+          "text": "Damn, dis-moi"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 15,
+      "source": {
+        "type": "itunes",
+        "query": "Saint Claude Christine and the Queens"
+      }
+    },
+    {
+      "id": "fr42",
+      "title": "Week-end à Rome",
+      "artist": "Étienne Daho",
+      "ask": "title",
+      "choices": [
+        {
+          "text": "Des heures hindoues"
+        },
+        {
+          "text": "Week-end à Rome"
+        },
+        {
+          "text": "Tombé pour la France"
+        },
+        {
+          "text": "Le Premier Jour"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15,
+      "source": {
+        "type": "itunes",
+        "query": "Week-end à Rome Étienne Daho"
+      }
+    },
+    {
+      "id": "fr43",
+      "title": "En apesanteur",
+      "artist": "Calogero",
+      "ask": "title",
+      "choices": [
+        {
+          "text": "En apesanteur"
+        },
+        {
+          "text": "Face à la mer"
+        },
+        {
+          "text": "Pomme C"
+        },
+        {
+          "text": "Yalla"
+        }
+      ],
+      "correct": [
+        0
+      ],
+      "seconds": 15,
+      "source": {
+        "type": "itunes",
+        "query": "En apesanteur Calogero"
+      }
+    },
+    {
+      "id": "fr44",
+      "title": "Et moi, et moi, et moi",
+      "artist": "Jacques Dutronc",
+      "ask": "title",
+      "choices": [
+        {
+          "text": "Les Cactus"
+        },
+        {
+          "text": "Les Playboys"
+        },
+        {
+          "text": "J'aime les filles"
+        },
+        {
+          "text": "Et moi, et moi, et moi"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20,
+      "source": {
+        "type": "itunes",
+        "query": "Et moi, et moi, et moi Jacques Dutronc"
+      }
+    },
+    {
+      "id": "fr45",
+      "title": "La Mer",
+      "artist": "Charles Trenet",
+      "ask": "title",
+      "choices": [
+        {
+          "text": "Douce France"
+        },
+        {
+          "text": "Y'a d'la joie"
+        },
+        {
+          "text": "Boum !"
+        },
+        {
+          "text": "La Mer"
+        }
+      ],
+      "correct": [
+        3
+      ],
+      "seconds": 20,
+      "source": {
+        "type": "itunes",
+        "query": "La Mer Charles Trenet"
+      }
+    },
+    {
+      "id": "fr46",
+      "title": "On ira tous au paradis",
+      "artist": "Michel Polnareff",
+      "ask": "title",
+      "choices": [
+        {
+          "text": "Lettre à France"
+        },
+        {
+          "text": "Goodbye Marylou"
+        },
+        {
+          "text": "On ira tous au paradis"
+        },
+        {
+          "text": "Qui a tué grand'maman ?"
+        }
+      ],
+      "correct": [
+        2
+      ],
+      "seconds": 20,
+      "source": {
+        "type": "itunes",
+        "query": "On ira tous au paradis Michel Polnareff"
+      }
+    },
+    {
+      "id": "fr47",
+      "title": "Joe le taxi",
+      "artist": "Vanessa Paradis",
+      "ask": "artist",
+      "choices": [
+        {
+          "text": "Mylène Farmer"
+        },
+        {
+          "text": "Vanessa Paradis"
+        },
+        {
+          "text": "Alizée"
+        },
+        {
+          "text": "Lio"
+        }
+      ],
+      "correct": [
+        1
+      ],
+      "seconds": 15,
+      "source": {
+        "type": "itunes",
+        "query": "Joe le taxi Vanessa Paradis"
+      }
+    }
+  ]
+}

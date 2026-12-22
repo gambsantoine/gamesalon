@@ -1,7 +1,8 @@
 import { createServer, type Server } from "node:http";
-import { createHash, randomInt } from "node:crypto";
+import { createHash, randomBytes, randomInt } from "node:crypto";
 import { existsSync, readFileSync, statSync } from "node:fs";
 import { extname, join, normalize, resolve, sep } from "node:path";
+import { fileURLToPath } from "node:url";
 import { Hono } from "hono";
 import { getRequestListener } from "@hono/node-server";
 import { WebSocketServer, type WebSocket } from "ws";
@@ -9,6 +10,8 @@ import {
   clientMessage, RoomError, RoomManager, normalizeCode, randomId,
   type ClientMessage, type Clock, type Effect, type ErrorCode, type GameModule, type ServerMessage,
 } from "@salon/core";
+import { lookupAudioToken, upcomingSources, type AudioSource, type BlindState } from "@salon/game-blindtest";
+import { AudioError, AudioRelay, type AudioRelayOptions } from "./audio.js";
 import { Devices } from "./devices.js";
 import { RateLimiter } from "./ratelimit.js";
 
@@ -29,7 +32,8 @@ const pidOf = (deviceId: string) => createHash("sha256").update(deviceId).digest
 /** Les options de lancement viennent du client : jamais de banque de questions fournie par lui. */
 function sanitizeOptions(o: unknown): unknown {
   if (!o || typeof o !== "object" || Array.isArray(o)) return undefined;
-  const { themes: _ignored, ...rest } = o as Record<string, unknown>;
+  // `selfPlay` et `tokenSeed` (blind test) ne viennent jamais d'un client : le serveur les pose lui-même au lancement.
+  const { themes: _ignored, selfPlay: _s, tokenSeed: _t, ...rest } = o as Record<string, unknown>;
   return rest;
 }
 
@@ -52,6 +56,8 @@ export interface AppOptions {
   sweepMs?: number;
   /** Horloge injectable (tests). */
   clock?: Clock;
+  /** Relais audio du blind test (tests : `fetch` simulé, jamais de réseau réel). */
+  audio?: AudioRelayOptions;
 }
 
 export function createApp(opts: AppOptions) {
@@ -59,6 +65,10 @@ export function createApp(opts: AppOptions) {
   const trustProxy = process.env.TRUST_PROXY === "1";
   const rooms = new RoomManager(opts.clock);
   opts.games.forEach((g) => rooms.registerGame(g));
+  const audioDir = opts.audio?.audioDir ?? process.env.BLINDTEST_AUDIO_DIR
+    ?? (opts.staticDir ? join(opts.staticDir, "blindtest", "audio") : fileURLToPath(new URL("../../web/public/blindtest/audio", import.meta.url)));
+  const relay = new AudioRelay({ now: () => (opts.clock ?? { now: () => Date.now() }).now(), ...opts.audio, audioDir });
+  const audioLimit = new RateLimiter(120, 10);
   const devices = new Devices(opts.dbPath);
   // Reprise après redémarrage : les rooms et leurs parties reviennent, les joueurs se reconnectent seuls.
   rooms.restore(devices.loadRooms().map((j) => JSON.parse(j)));
@@ -78,6 +88,45 @@ export function createApp(opts: AppOptions) {
     if (!codeLimit.allow(trustProxy ? (c.req.header("x-forwarded-for")?.split(",")[0]?.trim() ?? "http") : "http")) return c.json({ error: "rate_limited" }, 429);
     return c.json({ exists: !!rooms.findByCode(c.req.param("code")) });
   });
+
+  // ---- Relais audio du blind test ----------------------------------------------------------------------------------
+  const nowMs = () => (opts.clock ? opts.clock.now() : Date.now());
+  const noStore = { "cache-control": "no-store" };
+  /** Jeton opaque -> morceau en cours de la partie qui l'a émis (jamais d'URL d'origine côté client). */
+  async function audioRoute(token: string, ip: string, range: string | undefined, cover: boolean): Promise<Response> {
+    const fail = (status: 403 | 410 | 429 | 502 | 503 | 504 | 413, error: string) => Response.json({ error }, { status, headers: noStore });
+    if (!audioLimit.allow(ip)) return fail(429, "rate_limited");
+    if (!/^[0-9a-f]{24}$/.test(token)) return fail(403, "invalid_token");
+    let found: { roomId: string; source: AudioSource; title: string; artist: string } | null = null;
+    let expired = false;
+    for (const g of rooms.activeGames("blindtest")) {
+      const r = lookupAudioToken(g.state as BlindState, token, nowMs());
+      if (r.status === "ok") { found = { roomId: g.roomId, source: r.source, title: r.title, artist: r.artist }; break; }
+      if (r.status === "expired") expired = true;
+    }
+    if (!found) return expired ? fail(410, "expired_token") : fail(403, "invalid_token");
+    const hint = { title: found.title, artist: found.artist };
+    try {
+      let resolved = await relay.resolve(found.source, hint);
+      if (cover) return (await relay.cover(resolved)) ?? new Response(null, { status: 204, headers: noStore });
+      try { return await relay.stream(resolved, range); }
+      catch (e) {
+        // Lien d'aperçu périmé : une seule nouvelle recherche.
+        if (!(e instanceof AudioError) || e.code !== "source_gone") throw e;
+        relay.forget(found.source);
+        resolved = await relay.resolve(found.source, hint);
+        return await relay.stream(resolved, range);
+      }
+    } catch (e) {
+      const err = e instanceof AudioError ? e : new AudioError(502, "audio_unavailable");
+      if (!cover && err.status !== 503) skipUnavailable(found.roomId, token); // le morceau est sauté proprement
+      return fail(err.status as 413 | 502 | 503 | 504, err.code);
+    }
+  }
+  const clientIpOf = (h: (n: string) => string | undefined) => (trustProxy ? (h("x-forwarded-for")?.split(",")[0]?.trim() ?? "http") : "http");
+  app.get("/api/audio/:token", (c) => audioRoute(c.req.param("token"), clientIpOf((n) => c.req.header(n)), c.req.header("range"), false));
+  app.get("/api/audio/:token/cover", (c) => audioRoute(c.req.param("token"), clientIpOf((n) => c.req.header(n)), undefined, true));
+
   const listener = getRequestListener(async (req) => {
     const res = await app.fetch(req);
     if (res.status !== 404 || !opts.staticDir) return res;
@@ -85,6 +134,8 @@ export function createApp(opts: AppOptions) {
     let decoded: string;
     try { decoded = decodeURIComponent(url.pathname); } catch { return new Response("Bad request", { status: 400 }); }
     const rel = normalize(decoded).replace(/^([/\\])+/, "");
+    // Les fichiers audio locaux du blind test ne sont jamais servis tels quels : seul le relais (jeton) les lit.
+    if (rel.replace(/\\/g, "/").toLowerCase().startsWith("blindtest/audio")) return new Response("Not found", { status: 404, headers: { "content-type": "text/plain; charset=utf-8" } });
     const root = resolve(opts.staticDir) + sep;
     let file = join(opts.staticDir, rel);
     const isFile = (p: string) => existsSync(p) && statSync(p).isFile();
@@ -121,7 +172,34 @@ export function createApp(opts: AppOptions) {
     const snap = rooms.snapshotRoom(roomId);
     if (snap) devices.saveRoom(roomId, JSON.stringify(snap)); else devices.deleteRoom(roomId);
   };
-  const broadcast = (roomId: string) => { persist(roomId); for (const c of conns) if (c.roomId === roomId) pushView(c); };
+  const broadcast = (roomId: string) => { persist(roomId); for (const c of conns) if (c.roomId === roomId) pushView(c); watchAudio(roomId); };
+
+  // ---- Blind test : sources préparées d'avance, morceau sauté si introuvable --------------------------------------------
+  const watched = new Set<string>();
+  /** Le morceau en cours n'a pas de source : on le saute (aucun point), la partie continue. Seul le noyau (« timer ») peut le déclencher. */
+  function skipUnavailable(roomId: string, token: string) {
+    const g = rooms.activeGames("blindtest").find((x) => x.roomId === roomId);
+    const st = g?.state as BlindState | undefined;
+    if (!st || st.tokens[st.index] !== token || (st.phase !== "intro" && st.phase !== "listen")) return;
+    try { runEffects(roomId, rooms.dispatch(roomId, "timer", undefined, "unavailable", { index: st.index })); broadcast(roomId); } catch { /* room fermée */ }
+  }
+  /** Résout la source du morceau courant et des suivants (recherche iTunes, cache) dès que la phase le permet. */
+  function watchAudio(roomId: string) {
+    const g = rooms.activeGames("blindtest").find((x) => x.roomId === roomId);
+    const st = g?.state as BlindState | undefined;
+    if (!st || st.finished) return;
+    if (watched.size > 5000) watched.clear();
+    for (const u of upcomingSources(st, 2)) {
+      const token = st.tokens[u.index]!;
+      if (watched.has(token) || (u.index === st.index && st.phase !== "intro" && st.phase !== "listen")) continue;
+      watched.add(token);
+      relay.resolve(u.source, { title: u.title, artist: u.artist }).catch(() => {
+        // Échec : si ce morceau est devenu le morceau en cours entre-temps, on le saute ; sinon on retentera quand ce sera son tour.
+        watched.delete(token);
+        skipUnavailable(roomId, token);
+      });
+    }
+  }
 
   function runEffects(roomId: string, effects: Effect[]) {
     for (const e of effects) {
@@ -140,6 +218,7 @@ export function createApp(opts: AppOptions) {
 
   // Redémarrage au milieu d'une partie : les minuteurs de jeu repartent (sinon la question resterait bloquée).
   for (const { roomId, effects } of rooms.resumeEffects()) runEffects(roomId, effects);
+  for (const g of rooms.activeGames("blindtest")) watchAudio(g.roomId);
 
   function setDisplays(roomId: string) {
     rooms.setDisplayCount(roomId, [...conns].filter((c) => c.roomId === roomId && c.role === "display").length);
@@ -312,7 +391,14 @@ export function createApp(opts: AppOptions) {
         for (const o of conns) if (o.roomId === roomId) send(o, out);
         return; // pas de nouvelle vue : rien n'a changé dans l'état de la room
       }
-      case "host.start": cancelRoomTimers(roomId); runEffects(roomId, rooms.startGame(roomId, needPlayer(), msg.game, sanitizeOptions(msg.options))); break;
+      case "host.start": {
+        cancelRoomTimers(roomId);
+        let options = sanitizeOptions(msg.options);
+        // Blind test : jetons forts et audio sur chaque écran en distanciel, décidés par le serveur seul.
+        if (msg.game === "blindtest") options = { ...(options as object | undefined), selfPlay: rooms.modeOf(roomId) === "distance", tokenSeed: randomBytes(180).toString("hex") };
+        runEffects(roomId, rooms.startGame(roomId, needPlayer(), msg.game, options));
+        break;
+      }
       case "host.cmd": runEffects(roomId, rooms.dispatch(roomId, "host", needPlayer(), msg.name, msg.data)); break;
       case "host.lobby": rooms.backToLobby(roomId, needPlayer()); cancelRoomTimers(roomId); break;
       case "host.kick": {
