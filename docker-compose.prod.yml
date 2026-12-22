@@ -1,0 +1,9 @@
+# Prod / Plesk (extension Docker) : docker compose -f docker-compose.prod.yml up -d
+services:
+  salon:
+    build: { context: ., target: prod }
+    restart: unless-stopped
+    ports: ["127.0.0.1:3000:3000"]
+    volumes: [salon-data:/data]
+volumes:
+  salon-data:

@@ -1,0 +1,25 @@
+# docker compose -f docker-compose.traefik.yml up -d --build  →  http://game.localtest.me
+# (localtest.me résout toujours vers 127.0.0.1, rien à ajouter dans /etc/hosts)
+services:
+  traefik:
+    image: traefik:v3.6
+    restart: unless-stopped
+    command:
+      - --providers.docker=true
+      - --providers.docker.exposedbydefault=false
+      - --entrypoints.web.address=:80
+      - --api.dashboard=false
+    ports: ["80:80"]
+    volumes: ["/var/run/docker.sock:/var/run/docker.sock:ro"]
+
+  salon:
+    build: { context: ., target: prod }
+    restart: unless-stopped
+    volumes: [salon-data:/data]
+    labels:
+      - traefik.enable=true
+      - traefik.http.routers.salon.rule=Host(`game.localtest.me`)
+      - traefik.http.routers.salon.entrypoints=web
+      - traefik.http.services.salon.loadbalancer.server.port=3000
+volumes:
+  salon-data:

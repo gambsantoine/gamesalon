@@ -1,0 +1,12 @@
+# Dev : docker compose up  →  front http://localhost:5173, serveur http://localhost:3000
+services:
+  dev:
+    build: { context: ., target: dev }
+    ports: ["5173:5173", "3000:3000"]
+    environment: { DATA_DIR: /data }
+    volumes:
+      - .:/app
+      - /app/node_modules
+      - salon-data:/data
+volumes:
+  salon-data:
