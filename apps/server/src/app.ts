@@ -1,0 +1,373 @@
+import { createServer, type Server } from "node:http";
+import { randomInt } from "node:crypto";
+import { existsSync, readFileSync, statSync } from "node:fs";
+import { extname, join, normalize } from "node:path";
+import { Hono } from "hono";
+import { getRequestListener } from "@hono/node-server";
+import { WebSocketServer, type WebSocket } from "ws";
+import {
+  clientMessage, RoomError, RoomManager, normalizeCode, randomId,
+  type ClientMessage, type Clock, type Effect, type ErrorCode, type GameModule, type ServerMessage,
+} from "@salon/core";
+import { Devices } from "./devices.js";
+import { RateLimiter } from "./ratelimit.js";
+
+const MAX_INVALID = 10;
+const PAIRING_TTL_MS = 10 * 60 * 1000;
+const PING_INTERVAL_MS = 3_000; // détecte un appareil mort en quelques secondes (hôte : 10 s de grâce)
+const MIME: Record<string, string> = {
+  ".html": "text/html; charset=utf-8", ".js": "text/javascript", ".css": "text/css",
+  ".svg": "image/svg+xml", ".json": "application/json", ".png": "image/png", ".ico": "image/x-icon",
+  ".txt": "text/plain; charset=utf-8", ".xml": "application/xml; charset=utf-8", ".webmanifest": "application/manifest+json",
+  ".jpg": "image/jpeg", ".webp": "image/webp", ".woff2": "font/woff2",
+};
+/** Pages privées ou éphémères : jamais indexées, même par un robot qui n'exécute pas le JavaScript. */
+const PRIVATE_PATH = /^\/(room|pair|tv|link|play\/)/;
+
+interface Conn {
+  ws: WebSocket;
+  ip: string;
+  role: "display" | "player" | null;
+  roomId?: string;
+  playerId?: string;
+  deviceId?: string;
+  pairingCode?: string;
+  invalid: number;
+  alive: boolean;
+}
+
+export interface AppOptions {
+  dbPath?: string;
+  staticDir?: string;
+  games: GameModule[];
+  sweepMs?: number;
+  /** Horloge injectable (tests). */
+  clock?: Clock;
+}
+
+export function createApp(opts: AppOptions) {
+  const rooms = new RoomManager(opts.clock);
+  opts.games.forEach((g) => rooms.registerGame(g));
+  const devices = new Devices(opts.dbPath);
+  // Reprise après redémarrage : les rooms et leurs parties reviennent, les joueurs se reconnectent seuls.
+  rooms.restore(devices.loadRooms().map((j) => JSON.parse(j)));
+  const conns = new Set<Conn>();
+  const timers = new Map<string, NodeJS.Timeout>();
+  const msgLimit = new RateLimiter(20, 10);
+  const createLimit = new RateLimiter(5, 0.1);
+  const codeLimit = new RateLimiter(10, 0.2);
+  const emojiLimit = new RateLimiter(3, 1.5); // rafale de 3, puis ~1 réaction toutes les 0,7 s par joueur
+  /** ENTRY-11 : codes d'association à 6 chiffres, valables 10 min puis renouvelés. */
+  const pairings = new Map<string, { conn: Conn; expiresAt: number }>();
+
+  // ---- HTTP -------------------------------------------------------------
+  const app = new Hono();
+  app.get("/api/health", (c) => c.json({ ok: true }));
+  app.get("/api/room/:code", (c) => {
+    if (!codeLimit.allow(c.req.header("x-forwarded-for") ?? "http")) return c.json({ error: "rate_limited" }, 429);
+    return c.json({ exists: !!rooms.findByCode(c.req.param("code")) });
+  });
+  const listener = getRequestListener(async (req) => {
+    const res = await app.fetch(req);
+    if (res.status !== 404 || !opts.staticDir) return res;
+    const url = new URL(req.url);
+    const rel = normalize(decodeURIComponent(url.pathname)).replace(/^([/\\])+/, "");
+    let file = join(opts.staticDir, rel);
+    const isFile = (p: string) => existsSync(p) && statSync(p).isFile();
+    if (!file.startsWith(opts.staticDir) || !isFile(file)) {
+      // Un chemin avec extension qui n'existe pas est un vrai 404 ; les routes de l'application renvoient la page d'entrée.
+      if (extname(rel) && rel !== "") return new Response("Not found", { status: 404, headers: { "content-type": "text/plain; charset=utf-8" } });
+      file = join(opts.staticDir, "index.html");
+    }
+    if (!isFile(file)) return res;
+    // Les fichiers de /assets portent leur empreinte dans le nom : cache long. Le reste (index.html) est revalidé à chaque
+    // visite, pour qu'une nouvelle version soit visible sans vider le cache.
+    const headers: Record<string, string> = {
+      "content-type": MIME[extname(file)] ?? "application/octet-stream",
+      "cache-control": file.includes(`${"/"}assets${"/"}`) ? "public, max-age=31536000, immutable" : "no-cache",
+    };
+    if (file.endsWith("index.html") && PRIVATE_PATH.test(url.pathname)) headers["x-robots-tag"] = "noindex, nofollow";
+    return new Response(readFileSync(file), { headers });
+  });
+
+  const server: Server = createServer(listener);
+  const wss = new WebSocketServer({ server, path: "/ws", maxPayload: 16 * 1024 });
+
+  // ---- Envoi ------------------------------------------------------------
+  const send = (c: Conn, m: ServerMessage) => { if (c.ws.readyState === c.ws.OPEN) c.ws.send(JSON.stringify(m)); };
+  const fail = (c: Conn, code: ErrorCode, message: string) => send(c, { t: "error", code, message });
+
+  /** Chaque connexion reçoit SA projection, jamais l'état brut. */
+  function pushView(c: Conn) {
+    if (!c.roomId || !rooms.exists(c.roomId)) return;
+    const role = c.role === "display" ? "display" : "player";
+    send(c, { t: "view", view: rooms.view(c.roomId, role, c.playerId) });
+  }
+  const persist = (roomId: string) => {
+    const snap = rooms.snapshotRoom(roomId);
+    if (snap) devices.saveRoom(roomId, JSON.stringify(snap)); else devices.deleteRoom(roomId);
+  };
+  const broadcast = (roomId: string) => { persist(roomId); for (const c of conns) if (c.roomId === roomId) pushView(c); };
+
+  function runEffects(roomId: string, effects: Effect[]) {
+    for (const e of effects) {
+      const key = `${roomId}:${(e as { id?: string }).id ?? ""}`;
+      if (e.type === "timer") {
+        clearTimeout(timers.get(key));
+        timers.set(key, setTimeout(() => {
+          timers.delete(key);
+          try { runEffects(roomId, rooms.dispatch(roomId, "timer", undefined, e.id)); broadcast(roomId); } catch { /* room fermée */ }
+        }, Math.max(0, e.endsAt - Date.now())));
+      } else if (e.type === "cancelTimer") {
+        clearTimeout(timers.get(key)); timers.delete(key);
+      }
+    }
+  }
+
+  // Redémarrage au milieu d'une partie : les minuteurs de jeu repartent (sinon la question resterait bloquée).
+  for (const { roomId, effects } of rooms.resumeEffects()) runEffects(roomId, effects);
+
+  function setDisplays(roomId: string) {
+    rooms.setDisplayCount(roomId, [...conns].filter((c) => c.roomId === roomId && c.role === "display").length);
+  }
+
+  function attach(c: Conn, roomId: string, role: "display" | "player", playerId?: string) {
+    const prev = c.roomId;
+    c.roomId = roomId; c.role = role; c.playerId = playerId;
+    if (prev && prev !== roomId) setDisplays(prev);
+    setDisplays(roomId);
+  }
+
+  function issuePairing(c: Conn) {
+    if (c.pairingCode) pairings.delete(c.pairingCode);
+    let code: string;
+    do { code = String(randomInt(0, 1_000_000)).padStart(6, "0"); } while (pairings.has(code));
+    const expiresAt = Date.now() + PAIRING_TTL_MS;
+    pairings.set(code, { conn: c, expiresAt });
+    c.pairingCode = code;
+    send(c, { t: "pairing", code, expiresAt });
+  }
+
+  /** Ferme la room et déconnecte tout le monde : les clients reçoivent `room_closed`, les TV redemandent un code. */
+  function shutdownRoom(roomId: string, message: string) {
+    rooms.closeRoom(roomId);
+    for (const [key, timer] of timers) if (key.startsWith(`${roomId}:`)) { clearTimeout(timer); timers.delete(key); }
+    for (const c of conns) {
+      if (c.roomId !== roomId) continue;
+      fail(c, "room_closed", message);
+      if (c.deviceId) devices.setRoom(c.deviceId, null);
+      const wasDisplay = c.role === "display";
+      c.roomId = undefined; c.playerId = undefined;
+      if (wasDisplay) issuePairing(c); else c.role = null;
+    }
+    devices.detachRoom(roomId);
+    devices.deleteRoom(roomId);
+  }
+
+  // ---- Messages ---------------------------------------------------------
+  function handle(c: Conn, msg: ClientMessage) {
+    switch (msg.t) {
+      case "sync.ping":
+        return send(c, { t: "sync.pong", clientTime: msg.clientTime, serverTime: Date.now() });
+      case "display": {
+        // La TV n'est pas un joueur (ENTRY-10) : elle retrouve sa room (ROOM-18) ou affiche un code d'association.
+        if (!devices.authenticate(msg.deviceId, msg.secret)) return fail(c, "forbidden", "Appareil non reconnu");
+        c.deviceId = msg.deviceId;
+        c.role = "display";
+        if (msg.forceNew) devices.setRoom(msg.deviceId, null);
+        const roomId = devices.get(msg.deviceId)?.roomId ?? null;
+        if (roomId && rooms.exists(roomId)) { attach(c, roomId, "display"); broadcast(roomId); return; }
+        devices.setRoom(msg.deviceId, null);
+        issuePairing(c);
+        return;
+      }
+      case "link": {
+        // Le joueur saisit (ou scanne) le code affiché par la TV : la room naît, il en devient l'hôte.
+        if (!codeLimit.allow(c.ip)) return fail(c, "rate_limited", "Trop de tentatives");
+        if (!devices.authenticate(msg.deviceId, msg.secret)) return fail(c, "forbidden", "Appareil non reconnu");
+        const code = msg.code.replace(/\s+/g, "");
+        const pairing = pairings.get(code);
+        const tv = pairing?.conn;
+        if (!pairing || !tv || pairing.expiresAt < Date.now() || tv.ws.readyState !== tv.ws.OPEN || !tv.deviceId)
+          return fail(c, "room_not_found", "Code de TV inconnu ou expiré");
+        if (!createLimit.allow(c.ip)) return fail(c, "rate_limited", "Trop de créations de room");
+        pairings.delete(code); tv.pairingCode = undefined;
+        const playerId = msg.deviceId.slice(0, 16);
+        const old = devices.get(msg.deviceId)?.roomId;
+        if (old) { rooms.leave(old, playerId); if (rooms.exists(old)) broadcast(old); }
+        const { roomId } = rooms.createRoom("salon");
+        rooms.join(roomId, playerId, msg.pseudo, msg.avatar);
+        rooms.claimHost(roomId, playerId);
+        devices.setProfile(msg.deviceId, msg.pseudo, msg.avatar);
+        devices.setRoom(msg.deviceId, roomId);
+        devices.setRoom(tv.deviceId, roomId);
+        c.deviceId = msg.deviceId;
+        attach(tv, roomId, "display");
+        attach(c, roomId, "player", playerId);
+        send(c, { t: "welcome", playerId, roomId });
+        broadcast(roomId);
+        return;
+      }
+      case "forget": {
+        // ENTRY-09 : quitte la room, supprime la ligne de l'appareil et révoque son identité.
+        if (!devices.authenticate(msg.deviceId, msg.secret)) return fail(c, "forbidden", "Appareil non reconnu");
+        const roomId = devices.get(msg.deviceId)?.roomId;
+        if (roomId) { rooms.leave(roomId, msg.deviceId.slice(0, 16)); if (rooms.exists(roomId)) broadcast(roomId); }
+        devices.forget(msg.deviceId);
+        c.roomId = undefined; c.role = null; c.playerId = undefined;
+        return;
+      }
+      case "resume": {
+        if (!devices.authenticate(msg.deviceId, msg.secret)) return fail(c, "forbidden", "Appareil non reconnu");
+        const roomId = devices.get(msg.deviceId)?.roomId;
+        const playerId = msg.deviceId.slice(0, 16);
+        if (!roomId || !rooms.exists(roomId) || !rooms.hasPlayer(roomId, playerId))
+          return fail(c, "room_not_found", "Aucune partie à reprendre");
+        const dev = devices.get(msg.deviceId);
+        rooms.join(roomId, playerId, dev?.pseudo ?? "", dev?.avatar ?? "🙂");
+        c.deviceId = msg.deviceId;
+        attach(c, roomId, "player", playerId);
+        send(c, { t: "welcome", playerId, roomId });
+        broadcast(roomId);
+        return;
+      }
+      case "create": {
+        // Room à distance : le créateur la rejoint et en devient l'hôte.
+        if (!devices.authenticate(msg.deviceId, msg.secret)) return fail(c, "forbidden", "Appareil non reconnu");
+        if (!createLimit.allow(c.ip)) return fail(c, "rate_limited", "Trop de créations de room");
+        const old = devices.get(msg.deviceId)?.roomId;
+        if (old) { rooms.leave(old, msg.deviceId.slice(0, 16)); if (rooms.exists(old)) broadcast(old); }
+        const { roomId } = rooms.createRoom(msg.mode ?? "distance");
+        const playerId = msg.deviceId.slice(0, 16);
+        rooms.join(roomId, playerId, msg.pseudo, msg.avatar);
+        rooms.claimHost(roomId, playerId);
+        devices.setProfile(msg.deviceId, msg.pseudo, msg.avatar);
+        devices.setRoom(msg.deviceId, roomId);
+        c.deviceId = msg.deviceId;
+        attach(c, roomId, "player", playerId);
+        send(c, { t: "welcome", playerId, roomId });
+        broadcast(roomId);
+        return;
+      }
+      case "join": {
+        if (!codeLimit.allow(c.ip)) return fail(c, "rate_limited", "Trop de tentatives");
+        if (!devices.authenticate(msg.deviceId, msg.secret)) return fail(c, "forbidden", "Appareil non reconnu");
+        const roomId = rooms.findByCode(normalizeCode(msg.code));
+        if (!roomId) return fail(c, "room_not_found", "Code inconnu ou expiré");
+        // ROOM-19 : un appareil, une room active.
+        const old = devices.get(msg.deviceId)?.roomId;
+        if (old && old !== roomId) {
+          rooms.leave(old, msg.deviceId.slice(0, 16));
+          if (rooms.exists(old)) broadcast(old);
+        }
+        // Le playerId public est l'identifiant d'appareil dans la room (ROOM-03).
+        const playerId = msg.deviceId.slice(0, 16);
+        rooms.join(roomId, playerId, msg.pseudo, msg.avatar);
+        devices.setProfile(msg.deviceId, msg.pseudo, msg.avatar);
+        devices.setRoom(msg.deviceId, roomId);
+        c.deviceId = msg.deviceId;
+        attach(c, roomId, "player", playerId);
+        send(c, { t: "welcome", playerId, roomId });
+        broadcast(roomId);
+        return;
+      }
+    }
+    if (!c.roomId || !rooms.exists(c.roomId)) return fail(c, "room_not_found", "Pas de room");
+    const roomId = c.roomId;
+    const pid = c.playerId;
+    const needPlayer = () => { if (c.role !== "player" || !pid) throw new RoomError("forbidden", "Réservé aux joueurs"); return pid; };
+    switch (msg.t) {
+      case "host.claim": rooms.claimHost(roomId, needPlayer()); break;
+      case "host.transfer": rooms.transferHost(roomId, needPlayer(), msg.to); break;
+      case "host.select": rooms.selectGame(roomId, needPlayer(), msg.game); break;
+      case "emoji": {
+        // Réaction : liste fermée (validée par zod), limitée par joueur, affichée sur l'écran principal.
+        const who = needPlayer();
+        if (!rooms.hasPlayer(roomId, who) || !emojiLimit.allow(`${roomId}:${who}`)) return;
+        const out: ServerMessage = { t: "emoji", id: randomId(6), playerId: who, emoji: msg.emoji };
+        for (const o of conns) if (o.roomId === roomId) send(o, out);
+        return; // pas de nouvelle vue : rien n'a changé dans l'état de la room
+      }
+      case "host.start": runEffects(roomId, rooms.startGame(roomId, needPlayer(), msg.game, msg.options)); break;
+      case "host.cmd": runEffects(roomId, rooms.dispatch(roomId, "host", needPlayer(), msg.name, msg.data)); break;
+      case "host.lobby": rooms.backToLobby(roomId, needPlayer()); break;
+      case "host.kick": {
+        rooms.kick(roomId, needPlayer(), msg.playerId);
+        for (const o of conns) if (o.roomId === roomId && o.playerId === msg.playerId) {
+          const dev = o.deviceId; if (dev) devices.setRoom(dev, null);
+          o.roomId = undefined; o.playerId = undefined; o.role = null; fail(o, "kicked", "Tu as été exclu");
+        }
+        break;
+      }
+      case "host.lock": rooms.setLocked(roomId, needPlayer(), msg.locked); break;
+      case "host.attach": rooms.reattach(roomId, needPlayer(), msg.from, msg.to); break;
+      case "play.act": runEffects(roomId, rooms.dispatch(roomId, "player", needPlayer(), msg.name, msg.data)); break;
+      case "leave": {
+        if (pid && rooms.isHost(roomId, pid)) { shutdownRoom(roomId, "L'hôte a quitté la room : elle est fermée."); return; }
+        if (pid) rooms.leave(roomId, pid);
+        if (c.deviceId) devices.setRoom(c.deviceId, null);
+        c.roomId = undefined; c.role = null; c.playerId = undefined;
+        broadcast(roomId);
+        return;
+      }
+    }
+    broadcast(roomId);
+  }
+
+  wss.on("connection", (ws, req) => {
+    const c: Conn = { ws, ip: req.socket.remoteAddress ?? "?", role: null, invalid: 0, alive: true };
+    const key = randomId(6);
+    conns.add(c);
+    ws.on("pong", () => { c.alive = true; if (c.roomId && c.playerId) rooms.heartbeat(c.roomId, c.playerId); });
+    ws.on("message", (raw) => {
+      if (c.roomId && c.playerId) rooms.heartbeat(c.roomId, c.playerId);
+      if (!msgLimit.allow(key)) return fail(c, "rate_limited", "Trop de messages");
+      let parsed;
+      try { parsed = clientMessage.safeParse(JSON.parse(raw.toString())); } catch { parsed = { success: false as const }; }
+      if (!parsed.success) {
+        if (++c.invalid > MAX_INVALID) return ws.close(1008, "trop de messages invalides");
+        return fail(c, "bad_message", "Message invalide");
+      }
+      try { handle(c, parsed.data); }
+      catch (e) {
+        if (e instanceof RoomError) fail(c, e.code, e.message);
+        else { console.error(e); fail(c, "bad_message", "Erreur interne"); }
+      }
+    });
+    ws.on("close", () => {
+      conns.delete(c);
+      if (c.pairingCode) pairings.delete(c.pairingCode);
+      if (c.roomId) { setDisplays(c.roomId); }
+    });
+  });
+
+  // ---- Tâches périodiques ----------------------------------------------
+  const pingTimer = setInterval(() => {
+    for (const c of conns) { c.alive = false; if (c.ws.readyState === c.ws.OPEN) c.ws.ping(); }
+  }, PING_INTERVAL_MS);
+  const sweepTimer = setInterval(() => {
+    const { closed, changed } = rooms.sweep();
+    for (const { roomId, reason } of closed)
+      shutdownRoom(roomId, reason === "host" ? "L'hôte ne répond plus : la room est fermée." : "La room a expiré.");
+    for (const roomId of changed) broadcast(roomId); // présence modifiée : « absent » s'affiche
+    for (const [code, p] of pairings) {
+      if (p.expiresAt >= Date.now()) continue;
+      pairings.delete(code);
+      if (p.conn.ws.readyState === p.conn.ws.OPEN && !p.conn.roomId) issuePairing(p.conn); // renouvellement
+    }
+    msgLimit.prune(); createLimit.prune(); codeLimit.prune(); emojiLimit.prune();
+  }, opts.sweepMs ?? 1_000);
+  const purgeTimer = setInterval(() => devices.purgeStale(), 24 * 3600 * 1000);
+  for (const t of [pingTimer, sweepTimer, purgeTimer]) t.unref();
+
+  return {
+    server, rooms, devices,
+    listen: (port: number) => new Promise<number>((res) => server.listen(port, () => res((server.address() as { port: number }).port))),
+    close: () => new Promise<void>((res) => {
+      clearInterval(pingTimer); clearInterval(sweepTimer); clearInterval(purgeTimer);
+      for (const t of timers.values()) clearTimeout(t);
+      for (const c of conns) c.ws.terminate();
+      wss.close(() => server.close(() => res()));
+    }),
+  };
+}
