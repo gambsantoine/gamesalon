@@ -36,9 +36,7 @@ export const SHAPE_PATHS = [
   <polygon key="h" points="12,2 20.5,7 20.5,17 12,22 3.5,17 3.5,7" />,
 ];
 export const SHAPE_NAMES = ["triangle", "losange", "rond", "carré", "étoile", "hexagone"];
-/** Repère du choix : forme (grand écran) ou lettre A, B, C… dans un rond de 44 px (téléphone, maquette TelJeu). */
-function ShapeIcon({ i, size, letter }: { i: number; size: number; letter?: boolean }) {
-  if (letter) return <span aria-hidden className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-ink/20 font-display text-2xl font-extrabold leading-none">{"ABCDEF"[i]}</span>;
+function ShapeIcon({ i, size }: { i: number; size: number }) {
   return (
     <span aria-hidden className="grid shrink-0 place-items-center rounded-full bg-ink/20" style={{ width: size * 1.6, height: size * 1.6 }}>
       <svg viewBox="0 0 24 24" width={size} height={size} fill={INK[i]}>{SHAPE_PATHS[i]}</svg>
@@ -48,15 +46,13 @@ function ShapeIcon({ i, size, letter }: { i: number; size: number; letter?: bool
 
 /** Compte à rebours calé sur l'horloge du serveur (REALTIME) ; 0 une fois la question terminée. */
 export function useCountdown(endsAt: number, active: boolean): number {
-  const [left, setLeft] = useState(() => Math.max(0, endsAt - conn.serverNow()));
+  const [, setTick] = useState(0);
   useEffect(() => {
-    if (!active) { setLeft(0); return; }
-    const tick = () => setLeft(Math.max(0, endsAt - conn.serverNow()));
-    tick();
-    const id = setInterval(tick, 200);
+    if (!active) return;
+    const id = setInterval(() => setTick((n) => n + 1), 200);
     return () => clearInterval(id);
   }, [endsAt, active]);
-  return left;
+  return active ? Math.max(0, endsAt - conn.serverNow()) : 0; // calculé à chaque rendu : jamais d'ancienne valeur
 }
 
 /** Chrono : `full` = barre + pastille (téléphone) ; `circle` = pastille seule ; `bar` = barre seule (lecture, récapitulatif). */
@@ -71,7 +67,7 @@ function TimerBar({ g, big, part = "full" }: { g: QuizViewData; big?: boolean; p
   const white = intro || summary;
   const bar = (
     <div className={`${part === "slim" ? "h-2" : "h-2.5"} flex-1 overflow-hidden rounded-full bg-card ${part === "bar" ? "w-full max-w-[min(36rem,70vw)]" : ""}`}>
-      <div className={`h-full rounded-full ${white ? "bg-white" : "bg-lime"} motion-reduce:transition-none`} style={{ width: `${frac * 100}%`, transition: "width .2s linear" }} />
+      <div className={`h-full rounded-full ${white ? "bg-white" : "bg-lime"} transition-[width] duration-200 ease-linear motion-reduce:transition-none`} style={{ width: `${frac * 100}%` }} />
     </div>
   );
   if (part === "slim") return <div className="w-full" aria-hidden>{bar}</div>;
@@ -136,8 +132,8 @@ function SpeedSummary({ view, g }: { view: RoomView; g: QuizViewData }) {
 }
 
 // ---- Un choix ---------------------------------------------------------------------------------------------------
-function ChoiceCard({ i, c, g, big, state, onClick, checked }: {
-  i: number; c: Choice; g: QuizViewData; big?: boolean; checked?: boolean;
+function ChoiceCard({ i, c, g, big, state, onClick, checked, dense }: {
+  i: number; c: Choice; g: QuizViewData; big?: boolean; checked?: boolean; dense?: boolean;
   state: "open" | "locked" | "reveal"; onClick?: () => void;
 }) {
   const revealed = state === "reveal";
@@ -145,22 +141,22 @@ function ChoiceCard({ i, c, g, big, state, onClick, checked }: {
   const mine = !!g.myChoices?.includes(i);
   const count = g.counts?.[i];
   const dim = revealed && !isRight;
-  const label = `${SHAPE_NAMES[i]} ${c.text ?? ""}`.trim();
+  const label = `Réponse ${i + 1} : ${SHAPE_NAMES[i]}${c.text ? `, ${c.text}` : ""}`;
   const body = (
     <>
-      <ShapeIcon i={i} size={big ? 34 : 22} letter={!big} />
+      <ShapeIcon i={i} size={big ? 34 : dense ? 20 : 27.5} />
       {g.question.multiple && state !== "reveal" && (
         <span aria-hidden className={`grid shrink-0 place-items-center rounded border-[3px] border-current ${big ? "h-9 w-9" : "h-7 w-7"} ${checked ? "bg-ink text-[#F6F3FF]" : ""}`}>{checked ? "✓" : ""}</span>
       )}
       {c.image && <img src={c.image} alt={c.text ?? ""} draggable={false} className={`min-h-0 min-w-0 flex-1 object-contain ${big ? "max-h-full" : "max-h-[min(6rem,11dvh)]"}`} style={{ aspectRatio: "1" }} />}
-      {c.text && <span className={`min-w-0 flex-1 text-left font-bold leading-tight ${big ? "text-[clamp(1.2rem,4.2vmin,3.6rem)]" : "break-words text-[20px]"} ${c.image ? "hidden sm:block" : ""}`}>{c.text}</span>}
+      {c.text && <span className={`min-w-0 flex-1 text-left font-bold leading-tight ${big ? "text-[clamp(1.2rem,4.2vmin,3.6rem)]" : (dense ? "break-words text-[18px]" : "break-words text-[20px]")} ${c.image ? "hidden sm:block" : ""}`}>{c.text}</span>}
       {revealed && isRight && <span aria-label="bonne réponse" className={big ? "text-[clamp(1.5rem,4vmin,3.5rem)]" : "text-2xl"}>✓</span>}
       {revealed && count !== undefined && (
         <span className={`shrink-0 rounded-full bg-ink px-3 py-1 font-extrabold text-[#F6F3FF] tabular-nums ${big ? "text-[clamp(1.1rem,3vmin,2.6rem)]" : "text-base"}`} aria-label={`${count} ${tq.voters}`}>{count}</span>
       )}
     </>
   );
-  const cls = `flex min-h-0 items-center gap-4 rounded-[28px] font-display font-extrabold transition-opacity ${big ? "rounded-[36px] px-[3vmin] py-[1.2vmin]" : "min-h-[clamp(3.5rem,9dvh,4.75rem)] px-[18px] py-2"} ${dim ? "opacity-35" : ""} ${revealed && isRight ? "ring-[6px] ring-[#F6F3FF]" : mine && revealed ? "ring-4 ring-[#F6F3FF]/60" : checked || (mine && state === "locked") ? "ring-4 ring-[#F6F3FF]" : ""}`;
+  const cls = `flex min-h-0 items-center gap-4 rounded-[28px] font-display font-extrabold transition-opacity ${big ? "rounded-[36px] px-[3vmin] py-[1.2vmin]" : (dense ? "min-h-12 px-4 py-1" : "min-h-[clamp(3.5rem,9dvh,4.75rem)] px-[18px] py-2")} ${dim ? "opacity-35" : ""} ${revealed && isRight ? "ring-[6px] ring-[#F6F3FF]" : mine && revealed ? "ring-4 ring-[#F6F3FF]/60" : checked || (mine && state === "locked") ? "ring-4 ring-[#F6F3FF]" : ""}`;
   const style = { background: COLORS[i], color: INK[i] };
   if (onClick) return <button type="button" onClick={onClick} aria-pressed={g.question.multiple ? checked : undefined} aria-label={label} className={`${cls} active:scale-[.98] motion-reduce:active:scale-100 ${big ? "" : "w-full text-left"}`} style={style}>{body}</button>;
   return <div className={cls} style={style} role="img" aria-label={label}>{body}</div>;
@@ -249,9 +245,9 @@ function PhoneQuiz({ view, g, timerSlot }: { view: RoomView; g: QuizViewData; ti
           ? <p className="text-lg font-bold text-soft">Pas de réponse</p>
           : <p className="flex items-baseline justify-center gap-2">
               <span className="font-display text-[32px] font-extrabold leading-none text-lime">{fmtSec(mine.ms)}</span>
-              {rank >= 0 && <span className="text-[15px] font-bold text-soft">{rank === 0 ? "1er" : `${rank + 1}e`} à répondre</span>}
+              {rank >= 0 && <span className="text-base font-bold text-soft">{rank === 0 ? "1er" : `${rank + 1}e`} à répondre</span>}
             </p>)}
-        <p className="text-[15px] text-soft">La réponse s'affiche sur l'écran à la fin du chrono.</p>
+        <p className="text-base text-soft">{g.phase === "reveal" ? "La bonne réponse est sur l’écran principal." : "La réponse s’affiche sur l’écran à la fin du chrono."}</p>
       </div>
     );
   } else if (g.iAnswered || sent) {
@@ -270,7 +266,7 @@ function PhoneQuiz({ view, g, timerSlot }: { view: RoomView; g: QuizViewData; ti
             <span className="text-[17px] font-bold text-soft">pour répondre</span>
           </p>
         )}
-        <p className="text-[15px] text-soft">{tq.waitOthers} {g.answered}/{g.players}</p>
+        <p className="text-base text-soft">{tq.waitOthers} {g.answered}/{g.players}</p>
       </div>
     );
   } else {
@@ -279,7 +275,7 @@ function PhoneQuiz({ view, g, timerSlot }: { view: RoomView; g: QuizViewData; ti
     body = (
       <>
         <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
-          <span className="text-[15px] font-bold text-soft">{counter}</span>
+          <span className="text-base font-bold text-soft">{counter}</span>
           {q.multiple && <span className="rounded-full bg-card px-3 py-1 text-sm font-bold">{tq.multiple}</span>}
         </div>
         <h1 className="break-words font-display text-[clamp(1.25rem,3.6dvh,1.5rem)] font-extrabold leading-[1.15]">{q.text}</h1>
@@ -290,16 +286,16 @@ function PhoneQuiz({ view, g, timerSlot }: { view: RoomView; g: QuizViewData; ti
             <TimerBar g={g} part="circle" />
           </div>
         ) : (
-          <div className="grid min-h-0 flex-1 auto-rows-fr grid-cols-1 content-end gap-[clamp(.5rem,2.6dvh,1.375rem)] landscape:sm:grid-cols-2">
+          <div className="grid min-h-0 flex-1 auto-rows-fr grid-cols-1 content-end gap-[clamp(.5rem,2.6dvh,1.375rem)] landscape:sm:grid-cols-2 [@media(max-height:700px)]:gap-2">
             {q.choices.map((c, i) => (
-              <ChoiceCard key={i} i={i} c={c} g={g} state="open" checked={picked.includes(i)} onClick={open ? () => onPick(i) : undefined} />
+              <ChoiceCard key={i} i={i} c={c} g={g} state="open" dense={q.choices.length > 4} checked={picked.includes(i)} onClick={open ? () => onPick(i) : undefined} />
             ))}
           </div>
         )}
         {open && q.multiple && (
           <>
-            <p className="text-center text-sm text-soft">{tq.pickMany}</p>
-            <button type="button" disabled={picked.length === 0 || sent} onClick={() => send(picked)} className="btn-lime min-h-16 shrink-0 py-4 text-2xl">{tq.validate}</button>
+            <p className="sr-only">{tq.pickMany}</p>
+            <button type="button" disabled={picked.length === 0 || sent} onClick={() => send(picked)} className="btn-lime sticky bottom-0 z-10 min-h-14 shrink-0 py-3 text-2xl">{tq.validate}{picked.length > 0 ? ` (${picked.length})` : ""}</button>
           </>
         )}
       </>

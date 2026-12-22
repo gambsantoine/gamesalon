@@ -6,6 +6,7 @@ import { conn } from "../net";
 import { t } from "../i18n";
 import { ConfirmModal } from "../Modal";
 import { QuizSetup, themeLabel, useQuizOptions } from "./QuizView";
+import { useChoosing } from "../display";
 
 /** Écrans de l'hôte sur son téléphone en mode salon : lobby (TelHote), choix du jeu (TelChoixJeu), thème du quiz (TelChoixQuiz). */
 
@@ -24,20 +25,29 @@ function BackButton({ onClick }: { onClick: () => void }) {
 /** Boîte de dialogue simple : Échap ou touche hors de la boîte pour fermer, focus sur « Fermer ». */
 function Sheet({ title, onClose, children }: { title: string; onClose: () => void; children: ReactNode }) {
   const closeRef = useRef<HTMLButtonElement>(null);
+  const boxRef = useRef<HTMLElement>(null);
   useEffect(() => {
     const before = document.activeElement as HTMLElement | null;
     closeRef.current?.focus();
-    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") onClose(); };
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") onClose();
+      if (e.key !== "Tab") return;
+      const f = Array.from(boxRef.current?.querySelectorAll<HTMLElement>("button:not([disabled])") ?? []);
+      if (!f.length) return;
+      const first = f[0]!, last = f[f.length - 1]!;
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    };
     window.addEventListener("keydown", onKey);
     return () => { window.removeEventListener("keydown", onKey); before?.focus?.(); };
   }, [onClose]);
   return (
     <div className="fixed inset-0 z-50 flex items-end justify-center bg-ink/[.72]" onMouseDown={(e) => { if (e.target === e.currentTarget) onClose(); }}>
-      <section role="dialog" aria-modal="true" aria-label={title} className="grid max-h-[92dvh] w-full max-w-xl gap-3 overflow-y-auto rounded-t-[36px] bg-panel px-4 pt-3 shadow-[0_-2px_0_#3A2F82]" style={{ paddingBottom: "max(1.75rem, env(safe-area-inset-bottom))" }}>
+      <section ref={boxRef} role="dialog" aria-modal="true" aria-label={title} className="grid max-h-[92dvh] w-full max-w-xl gap-3 overflow-y-auto rounded-t-[36px] bg-panel px-4 pt-3 shadow-[0_-2px_0_#3A2F82]" style={{ paddingBottom: "max(1.75rem, env(safe-area-inset-bottom))" }}>
         <span aria-hidden className="mx-auto h-[5px] w-11 rounded-full bg-line2" />
         <div className="flex items-center justify-between gap-3">
           <h2 className="font-display text-2xl font-extrabold">{title}</h2>
-          <button ref={closeRef} type="button" onClick={onClose} aria-label="Fermer" className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-card">
+          <button ref={closeRef} type="button" onClick={onClose} aria-label={t.close} className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-card">
             <svg viewBox="0 0 24 24" width="22" height="22" {...stroke} aria-hidden><path d="M6 6l12 12M18 6L6 18" /></svg>
           </button>
         </div>
@@ -126,11 +136,11 @@ export function HostLobbyBody({ view, status }: { view: RoomView; status: string
           })}
           <li>
             <button type="button" onClick={() => void invite()} className="flex min-h-[68px] w-full items-center justify-center gap-2 rounded-3xl border-[3px] border-dashed border-line p-3 text-[15px] font-bold text-soft">
-              <svg viewBox="0 0 24 24" width="20" height="20" {...stroke} aria-hidden><path d="M12 5v14M5 12h14" /></svg> Invite
+              <svg viewBox="0 0 24 24" width="20" height="20" {...stroke} aria-hidden><path d="M12 5v14M5 12h14" /></svg> {t.invite}
             </button>
           </li>
         </ul>
-        {others.length > 0 && <p className="text-[13px] text-soft">Touche un joueur pour l’exclure.</p>}
+        {others.length > 0 && <p className="text-sm text-soft">Touche un joueur pour l’exclure.</p>}
       </section>
       {qr && <QrSheet code={view.code} onClose={() => setQr(false)} />}
       {kick && (
@@ -175,6 +185,7 @@ export type HostStep = "lobby" | "games" | "theme";
 /** Plein écran de l'hôte : choix du jeu puis, pour le quiz, du thème. Lance la partie (`host.start` n'envoie que `themeId`). */
 export function HostPicker({ view, step, setStep, error, status }: { view: RoomView; step: "games" | "theme"; setStep: (s: HostStep) => void; error?: string; status: string }) {
   const quiz = useQuizOptions();
+  useChoosing(step === "theme" ? "theme" : "game", quiz.themeId); // l'écran principal affiche « L'hôte choisit… »
   const available = GAMES.filter((g) => view.games.includes(g.id));
   const [pick, setPick] = useState(view.selectedGame && view.games.includes(view.selectedGame) ? view.selectedGame : available[0]?.id ?? "");
   const [launching, setLaunching] = useState(false);
@@ -205,8 +216,8 @@ export function HostPicker({ view, step, setStep, error, status }: { view: RoomV
         </header>
         <div className="flex min-h-0 flex-1 flex-col gap-2 px-4">{notice}<QuizSetup o={quiz} full /></div>
         <footer className={footer} style={footerPad}>
-          <p className="mb-2 text-center text-[13px] text-soft">Le quiz démarre dès que tu valides.</p>
-          <button type="button" disabled={launching} onClick={() => launch("quiz")} className={cta}>Sélectionner {themeLabel(quiz.themeId)}</button>
+          <p className="mb-2 text-center text-sm text-soft">Le quiz démarre dès que tu valides.</p>
+          <button type="button" disabled={launching} aria-busy={launching} onClick={() => launch("quiz")} className={cta}>{launching ? t.launching : <>Sélectionner {themeLabel(quiz.themeId)}</>}</button>
         </footer>
       </div>
     );
@@ -231,7 +242,7 @@ export function HostPicker({ view, step, setStep, error, status }: { view: RoomV
                 </span>
                 <span className="grid min-w-0 gap-0.5">
                   <span className="font-display text-[19px] font-extrabold leading-[1.1]">{g.name}{ok ? "" : " · bientôt"}</span>
-                  <span className="text-[13px] leading-tight opacity-90">{g.desc}</span>
+                  <span className="text-sm leading-tight opacity-90">{g.desc}</span>
                 </span>
               </button>
             );
@@ -241,7 +252,7 @@ export function HostPicker({ view, step, setStep, error, status }: { view: RoomV
       <footer className={footer} style={footerPad}>
         {pick === "quiz"
           ? <button type="button" onClick={() => setStep("theme")} className={cta}>Sélectionner Quiz</button>
-          : <button type="button" disabled={!pick || launching} onClick={() => launch(pick)} className={cta}>{selected ? `Lancer ${selected.name} ›` : "Choisis un jeu"}</button>}
+          : <button type="button" disabled={!pick || launching} aria-busy={launching} onClick={() => launch(pick)} className={cta}>{launching ? t.launching : selected ? `Lancer ${selected.name} ›` : "Choisis un jeu"}</button>}
       </footer>
     </div>
   );

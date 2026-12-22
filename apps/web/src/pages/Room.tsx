@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { conn, device, useNet } from "../net";
+import { conn, device, store, useNet } from "../net";
 import { GameView } from "./GameView";
 import { Avatar, loadProfile, ProfileForm, saveProfile, type Profile } from "../avatar";
 import { NavBar } from "../NavBar";
@@ -26,11 +26,12 @@ export function Room({ id }: { id?: string }) {
   }, []);
   // Dans une room, le bouton « retour » du navigateur est neutralisé : on ne sort que par « Quitter » ou « Clôturer ».
   useEffect(() => {
+    const roomPath = location.pathname + location.search; // chemin /room/ID mémorisé au montage
     history.pushState({ room: true }, "", location.href);
     const block = (e: Event) => {
       if (!e.isTrusted || location.pathname.startsWith("/room")) return; // navigate() est non fiable : il passe
       e.stopImmediatePropagation();
-      history.go(1);
+      history.pushState({ room: true }, "", roomPath); // pas d'entrée suivante après F5 / lien direct : on restaure l'URL
     };
     window.addEventListener("popstate", block, true);
     return () => window.removeEventListener("popstate", block, true);
@@ -41,9 +42,11 @@ export function Room({ id }: { id?: string }) {
   useEffect(() => { if (view && id !== view.roomId) navigate(`/room/${view.roomId}`); }, [view, id]);
 
   // L'hôte ne répond plus (ou a quitté) : la room est fermée pour tous, on revient à l'entrée avec le message.
-  useEffect(() => { if (error?.code === "room_closed") { localStorage.removeItem("hasRoom"); navigate("/play"); } }, [error]);
+  useEffect(() => {
+    if (error?.code === "room_closed" || error?.code === "kicked" || error?.code === "room_not_found") { store.remove("hasRoom"); navigate("/play"); }
+  }, [error]);
 
-  const leave = () => { conn.send({ t: "leave" }); conn.stop(); localStorage.removeItem("hasRoom"); navigate("/play"); };
+  const leave = () => { conn.send({ t: "leave" }); conn.stop(); store.remove("hasRoom"); navigate("/play"); };
   // L'hôte ne « quitte » pas : il clôture la room pour tous (après confirmation). Les autres quittent seulement.
   const leaveButton = (className: string, icon?: boolean) => view?.you.role === "host" ? (
     <>
@@ -77,7 +80,12 @@ export function Room({ id }: { id?: string }) {
             <p role="alert">{t.roomGone}</p>
             <button onClick={() => navigate("/play")} className="btn-lime px-6 py-3">{t.backToPlay}</button>
           </>
-        ) : <p>{t.reconnecting}</p>}
+        ) : (
+          <>
+            <p role="status">{t.reconnecting}</p>
+            <OfflineExit />
+          </>
+        )}
       </main>,
     );
   }
@@ -128,7 +136,7 @@ export function Room({ id }: { id?: string }) {
             </div>
             <div className="flex shrink-0 items-center gap-1">
               <span ref={setSlot} className="inline-flex" />
-              {isHost && <button type="button" onClick={() => setSheet(true)} aria-label="Options de l’hôte" aria-haspopup="dialog" className="grid h-11 w-11 place-items-center rounded-full text-soft hover:bg-card active:bg-card">
+              {isHost && <button type="button" onClick={() => setSheet(true)} aria-label={t.hostOptions} aria-haspopup="dialog" className="grid h-11 w-11 place-items-center rounded-full text-soft hover:bg-card active:bg-card">
                 <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden><circle cx="5" cy="12" r="1.6" /><circle cx="12" cy="12" r="1.6" /><circle cx="19" cy="12" r="1.6" /></svg>
               </button>}
             </div>
@@ -145,7 +153,7 @@ export function Room({ id }: { id?: string }) {
               {view.phase === "results" && <Results view={view} />}
             </div>
             {isHost && !playing && <AdminPanel view={view} />}
-            {!playing && leaveButton("inline-flex min-h-11 items-center justify-self-start text-sm font-bold text-soft hover:text-[#F6F3FF]")}
+            {!playing && leaveButton("inline-flex min-h-11 items-center justify-self-start text-base font-bold text-soft hover:text-[#F6F3FF]")}
           </>
         )}
       </main>
@@ -159,9 +167,9 @@ export function Room({ id }: { id?: string }) {
         </ConfirmModal>
       )}
       {confirmQuit && (
-        <ConfirmModal title="Quitter le jeu ?" confirmLabel="Oui, quitter le jeu" cancelLabel={t.cancel} danger
+        <ConfirmModal title={t.quitGameTitle} confirmLabel={t.quitGameConfirm} cancelLabel={t.cancel} danger
           onConfirm={() => { conn.send({ t: "host.lobby" }); setConfirmQuit(false); }} onCancel={() => setConfirmQuit(false)}>
-          <p>Tout le monde revient au lobby et la partie en cours est perdue.</p>
+          <p>{t.quitGameText}</p>
         </ConfirmModal>
       )}
       <div className="shrink-0 border-t-2 border-card px-4 pt-2" style={{ paddingBottom: "max(.5rem, env(safe-area-inset-bottom))" }}>
@@ -169,6 +177,19 @@ export function Room({ id }: { id?: string }) {
         <EmojiBar flat count={playing ? 6 : undefined} />
       </div>
     </>,
+  );
+}
+
+/** Connexion toujours absente après 8 s : on propose de revenir à l'entrée (sinon l'écran reste bloqué). */
+function OfflineExit() {
+  const [late, setLate] = useState(false);
+  useEffect(() => { const id = setTimeout(() => setLate(true), 8000); return () => clearTimeout(id); }, []);
+  if (!late) return null;
+  return (
+    <>
+      <p className="text-base">{t.offlineLeave}</p>
+      <button onClick={() => navigate("/play")} className="btn-ghost px-6 py-3 text-base">{t.backToPlay}</button>
+    </>
   );
 }
 
@@ -182,18 +203,29 @@ const sheetIcons = {
 function HostSheet({ quizPhase, onClose, onSkip, onQuit, onCloseRoom }: {
   quizPhase?: QuizViewData["phase"]; onClose: () => void; onSkip: () => void; onQuit: () => void; onCloseRoom: () => void;
 }) {
+  const closeFn = useRef(onClose);
+  closeFn.current = onClose;
   const closeRef = useRef<HTMLButtonElement>(null);
+  const boxRef = useRef<HTMLElement>(null);
   useEffect(() => {
     const before = document.activeElement as HTMLElement | null;
     closeRef.current?.focus();
-    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") onClose(); };
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") closeFn.current();
+      if (e.key !== "Tab") return;
+      const f = Array.from(boxRef.current?.querySelectorAll<HTMLElement>("button:not([disabled])") ?? []);
+      if (!f.length) return;
+      const first = f[0]!, last = f[f.length - 1]!;
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    };
     window.addEventListener("keydown", onKey);
     return () => { window.removeEventListener("keydown", onKey); before?.focus?.(); };
-  }, [onClose]);
+  }, []);
   const skip = quizPhase && quizPhase !== "done" ? (
-    quizPhase === "intro" ? ["Afficher les options", "Passe la lecture de la question"]
-      : quizPhase === "question" ? ["Passer le minuteur", "Affiche la réponse tout de suite"]
-        : ["Passer les résultats", "Question suivante tout de suite"]
+    quizPhase === "intro" ? [t.skipIntroTitle, t.skipIntroSub]
+      : quizPhase === "question" ? [t.skipTimerTitle, t.skipTimerSub]
+        : [t.skipResultsTitle, t.skipResultsSub]
   ) : null;
   const item = (icon: string, title: string, sub: string, onClick: () => void, danger?: boolean) => (
     <button type="button" onClick={() => { onClose(); onClick(); }}
@@ -206,15 +238,15 @@ function HostSheet({ quizPhase, onClose, onSkip, onQuit, onCloseRoom }: {
   );
   return (
     <div className="fixed inset-0 z-50 flex items-end bg-ink/[.72]" onMouseDown={(e) => { if (e.target === e.currentTarget) onClose(); }}>
-      <section role="dialog" aria-modal="true" aria-labelledby="host-sheet-title" className="mx-auto grid max-h-[92dvh] w-full max-w-xl gap-3 overflow-y-auto rounded-t-[36px] bg-panel px-4 pt-3 shadow-[0_-2px_0_#3A2F82]" style={{ paddingBottom: "max(1.75rem, env(safe-area-inset-bottom))" }}>
+      <section ref={boxRef} role="dialog" aria-modal="true" aria-labelledby="host-sheet-title" className="mx-auto grid max-h-[92dvh] w-full max-w-xl gap-3 overflow-y-auto rounded-t-[36px] bg-panel px-4 pt-3 shadow-[0_-2px_0_#3A2F82]" style={{ paddingBottom: "max(1.75rem, env(safe-area-inset-bottom))" }}>
         <span aria-hidden className="mx-auto h-[5px] w-11 rounded-full bg-line2" />
         <div className="flex items-center justify-between">
-          <h2 id="host-sheet-title" className="font-display text-2xl font-extrabold">Options de l’hôte</h2>
-          <button ref={closeRef} type="button" onClick={onClose} aria-label="Fermer" className="grid h-11 w-11 place-items-center rounded-full bg-card"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden><path d="M6 6l12 12M18 6L6 18" /></svg></button>
+          <h2 id="host-sheet-title" className="font-display text-2xl font-extrabold">{t.hostOptions}</h2>
+          <button ref={closeRef} type="button" onClick={onClose} aria-label={t.close} className="grid h-11 w-11 place-items-center rounded-full bg-card"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden><path d="M6 6l12 12M18 6L6 18" /></svg></button>
         </div>
         {skip && item(sheetIcons.skip, skip[0]!, skip[1]!, onSkip)}
-        {item(sheetIcons.back, "Quitter le jeu", "Retour au lobby", onQuit)}
-        {item(sheetIcons.power, t.closeRoom, "Déconnecte tout le monde", onCloseRoom, true)}
+        {item(sheetIcons.back, t.quitGameTitle.replace(" ?", ""), t.quitGameSub, onQuit)}
+        {item(sheetIcons.power, t.closeRoom, t.closeRoomSub, onCloseRoom, true)}
       </section>
     </div>
   );
