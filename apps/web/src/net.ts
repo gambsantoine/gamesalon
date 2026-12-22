@@ -1,19 +1,27 @@
 import { useSyncExternalStore } from "react";
 import type { ClientMessage, RoomView, ServerMessage } from "@salon/core";
 
+/** localStorage protégé (navigation privée, stockage désactivé) avec repli en mémoire. */
+const mem = new Map<string, string>();
+export const store = {
+  get(k: string): string | null { try { return localStorage.getItem(k); } catch { return mem.get(k) ?? null; } },
+  set(k: string, v: string) { mem.set(k, v); try { localStorage.setItem(k, v); } catch { /* stockage indisponible : repli mémoire */ } },
+  remove(k: string) { mem.delete(k); try { localStorage.removeItem(k); } catch { /* idem */ } },
+};
+
 /** Identité de l'appareil : id public + secret gardé en local (ROOM-03). */
 export function device() {
-  let id = localStorage.getItem("deviceId");
-  let secret = localStorage.getItem("deviceSecret");
+  let id = store.get("deviceId");
+  let secret = store.get("deviceSecret");
   if (!id || !secret) {
     const rnd = () => Array.from(crypto.getRandomValues(new Uint8Array(16)), (b) => b.toString(16).padStart(2, "0")).join("");
     id = rnd(); secret = rnd();
-    localStorage.setItem("deviceId", id); localStorage.setItem("deviceSecret", secret);
+    store.set("deviceId", id); store.set("deviceSecret", secret);
   }
   return { deviceId: id, secret };
 }
 export function forgetDevice() {
-  localStorage.removeItem("deviceId"); localStorage.removeItem("deviceSecret"); localStorage.removeItem("profile");
+  store.remove("deviceId"); store.remove("deviceSecret"); store.remove("profile");
 }
 
 export interface NetState {
@@ -34,6 +42,7 @@ class Connection {
   private offset = 0;
   private timers: ReturnType<typeof setInterval>[] = [];
   private stopped = true;
+  private retry: ReturnType<typeof setTimeout> | null = null;
   private emojiListeners = new Set<(e: { id: string; playerId: string; emoji: string }) => void>();
 
   onEmoji(cb: (e: { id: string; playerId: string; emoji: string }) => void) { this.emojiListeners.add(cb); return () => { this.emojiListeners.delete(cb); }; }
@@ -49,7 +58,12 @@ class Connection {
     if (!this.ws) this.open();
     else if (this.ws.readyState === WebSocket.OPEN) this.ws.send(JSON.stringify(hello));
   }
-  stop() { this.stopped = true; this.ws?.close(); this.ws = null; this.set({ view: null, error: null, pairing: null }); }
+  stop() {
+    this.stopped = true;
+    if (this.retry) { clearTimeout(this.retry); this.retry = null; }
+    this.timers.forEach(clearInterval); this.timers = [];
+    const old = this.ws; this.ws = null; old?.close(); this.set({ view: null, error: null, pairing: null });
+  }
   send(m: ClientMessage) { if (this.ws?.readyState === WebSocket.OPEN) this.ws.send(JSON.stringify(m)); }
   clearError() { this.set({ error: null }); }
 
@@ -58,6 +72,7 @@ class Connection {
     const ws = new WebSocket(`${proto}://${location.host}/ws`);
     this.ws = ws;
     ws.onopen = () => {
+      if (this.ws !== ws) return;
       this.attempt = 0; this.set({ status: "open" });
       if (this.hello) ws.send(JSON.stringify(this.hello)); // récupère la dernière vue (NET-02)
       this.offsets = [];
@@ -66,12 +81,13 @@ class Connection {
       this.timers.push(setInterval(() => this.ping(), 10_000));
     };
     ws.onmessage = (ev) => {
+      if (this.ws !== ws) return;
       const m = JSON.parse(ev.data) as ServerMessage;
       if (m.t === "view") this.set({ view: m.view, error: null, pairing: null });
       else if (m.t === "emoji") this.emojiListeners.forEach((cb) => cb(m))
       else if (m.t === "pairing") this.set({ pairing: { code: m.code, expiresAt: m.expiresAt } });
       else if (m.t === "welcome") this.hello = { t: "resume", ...device() }; // une reconnexion reprend la room, sans rejouer un code périmé
-      else if (m.t === "error") this.set(m.code === "room_closed" ? { view: null, error: { code: m.code, message: m.message } } : { error: { code: m.code, message: m.message } });
+      else if (m.t === "error") this.set(m.code === "room_closed" || m.code === "kicked" ? { view: null, error: { code: m.code, message: m.message } } : { error: { code: m.code, message: m.message } });
       else if (m.t === "sync.pong") {
         const now = Date.now();
         this.offsets.push(m.serverTime + (now - m.clientTime) / 2 - now);
@@ -80,11 +96,12 @@ class Connection {
       }
     };
     ws.onclose = () => {
+      if (this.ws !== ws) return;
       this.timers.forEach(clearInterval); this.timers = [];
       this.ws = null; this.set({ status: "closed" });
       if (this.stopped) return;
       const delay = Math.min(10_000, 500 * 2 ** this.attempt++);
-      setTimeout(() => { if (!this.stopped && !this.ws) this.open(); }, delay);
+      this.retry = setTimeout(() => { this.retry = null; if (!this.stopped && !this.ws) this.open(); }, delay);
     };
   }
   private ping() { this.send({ t: "sync.ping", clientTime: Date.now() }); }

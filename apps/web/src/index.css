@@ -63,3 +63,9 @@ a { color: inherit; }
 .d-pinkline { padding: 0 calc(28 * var(--u)); border: 2px solid #FF8FB8; background: transparent; color: #FF8FB8; font-size: max(15px, calc(18 * var(--u))); font-weight: 700; }
 .d-icon { display: inline-flex; align-items: center; justify-content: center; flex: none; width: max(44px, calc(56 * var(--u))); height: max(44px, calc(56 * var(--u))); border-radius: 50%; border: 0; background: #271E5E; color: #F6F3FF; cursor: pointer; }
 .d-icon svg { width: calc(26 * var(--u)); height: calc(26 * var(--u)); min-width: 20px; min-height: 20px; }
+/* Focus visible sur un champ enveloppé (recherche de thème) et sur les fenêtres ; barres de progression sans animation si demandé. */
+.search-wrap:focus-within { outline: 3px solid #C6FF3D; outline-offset: 2px; }
+[role="dialog"]:focus, [role="alertdialog"]:focus { outline: none; }
+@media (prefers-reduced-motion: reduce) { .prog-fill { transition: none !important; } }
+/* Cibles de focus programmatique (titre de page après navigation) : pas de contour, ce n'est pas un contrôle. */
+h1[tabindex="-1"]:focus, h2[tabindex="-1"]:focus { outline: none; }
