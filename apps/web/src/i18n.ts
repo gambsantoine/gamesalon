@@ -154,6 +154,8 @@ export const tb = {
   answers: "ont répondu",
   correctAnswer: "Bonne réponse",
   revealOnScreen: "La bonne réponse est sur l’écran principal.",
+  answerOnScreen: "La bonne réponse est sur l’écran principal.",
+  answerAtEnd: "La réponse s’affiche sur l’écran à la fin du chrono.",
   noAnswer: "Pas de réponse",
   noReply: "n'a pas répondu",
   speedTitle: "Qui a répondu, et à quelle vitesse ?",

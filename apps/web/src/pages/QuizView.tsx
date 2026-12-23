@@ -173,7 +173,7 @@ const buzz = (ms = 25) => { try { navigator.vibrate?.(ms); } catch { /* non supp
 const HOURGLASS = <path d="M6 3h12M6 21h12M7 3v3.5a5 5 0 0 0 2 4L12 12l-3 1.5a5 5 0 0 0-2 4V21M17 3v3.5a5 5 0 0 1-2 4L12 12l3 1.5a5 5 0 0 1 2 4V21" />;
 
 /** Écran seul « en attente » (maquette TelAttente) : le joueur n'a rien à faire. */
-function PhoneWait() {
+export function PhoneWait() {
   return (
     <div className="flex flex-1 flex-col items-center justify-center gap-5 py-4 text-center">
       <span aria-hidden className="grid h-40 w-40 shrink-0 place-items-center rounded-full bg-card [@media(max-height:560px)]:h-24 [@media(max-height:560px)]:w-24">
@@ -181,6 +181,31 @@ function PhoneWait() {
       </span>
       <h1 className="font-display text-[clamp(1.75rem,9vw,2.25rem)] font-extrabold leading-[1.1]">Aucune action pour le moment</h1>
       <p className="text-lg text-soft">Attends la prochaine question.</p>
+    </div>
+  );
+}
+
+/** Récapitulatif de 3 s sur le téléphone (distanciel) : qui a répondu, et à quelle vitesse. */
+export function PhoneSpeeds({ view, rows, title = "Qui a répondu, et à quelle vitesse ?" }: { view: RoomView; rows: { playerId: string; ms: number | null; ok: boolean }[]; title?: string }) {
+  return (
+    <div className="flex min-h-0 flex-1 flex-col gap-3">
+      <h1 className="font-display text-2xl font-extrabold leading-[1.1]">{title}</h1>
+      <ol className="flex min-h-0 flex-1 flex-col gap-1.5 overflow-y-auto">
+        {rows.map((r, k) => {
+          const p = view.players.find((x) => x.playerId === r.playerId);
+          if (!p) return null;
+          const none = r.ms === null, me = r.playerId === view.you.playerId;
+          return (
+            <li key={r.playerId} className={`flex min-h-11 shrink-0 items-center gap-2.5 rounded-full px-3 text-base font-bold ${k === 0 && !none ? "bg-lime text-ink" : me ? "bg-card ring-2 ring-lime" : "bg-panel"} ${none ? "opacity-60" : ""}`}>
+              <span className="w-[2ch] text-center font-display font-extrabold">{none ? "–" : k + 1}</span>
+              <Avatar seed={p.avatar} size={28} />
+              <span className="min-w-0 flex-1 truncate font-display font-extrabold">{p.pseudo}</span>
+              <span className="tabular-nums">{none ? "—" : fmtSec(r.ms!)}</span>
+              {!none && <span aria-label={r.ok ? "bonne réponse" : "mauvaise réponse"} className={`grid h-6 w-6 shrink-0 place-items-center rounded-full text-sm ${r.ok ? "bg-ink text-lime" : "bg-pink text-ink"}`}>{r.ok ? "✓" : "✗"}</span>}
+            </li>
+          );
+        })}
+      </ol>
     </div>
   );
 }
@@ -200,6 +225,8 @@ function PhoneQuiz({ view, g, timerSlot }: { view: RoomView; g: QuizViewData; ti
   }, [sent, g.iAnswered]);
 
   const isPlayer = view.you.role !== "display" && g.iAnswered !== undefined;
+  const viewerIsDisplay = view.you.role === "display"; // l'animateur du mode Host sur un téléphone
+  const mainScreen = view.mode !== "distance"; // en distanciel, ce téléphone est le seul écran : il montre aussi la bonne réponse après le chrono
   const intro = g.phase === "intro";
   const afterQ = g.phase === "reveal" || g.phase === "summary" || g.phase === "done";
   const open = isPlayer && g.phase === "question" && !g.iAnswered && !sent;
@@ -219,9 +246,57 @@ function PhoneQuiz({ view, g, timerSlot }: { view: RoomView; g: QuizViewData; ti
   const counter = `${tq.question} ${g.index + 1}/${g.total}`;
   let body: React.ReactNode, announce: string;
 
-  if (!isPlayer) {
+  if (!isPlayer && viewerIsDisplay) {
+    // Animateur (mode Host) sur un téléphone : c'est lui l'écran principal. Il suit la question, puis la bonne réponse et les votes.
+    announce = `${counter}. ${q.text}`;
+    body = g.phase === "summary" ? <PhoneSpeeds view={view} rows={g.speeds ?? []} /> : (
+      <>
+        <p className="shrink-0 text-base font-bold text-soft">{counter}</p>
+        <h1 className="shrink-0 break-words font-display text-[clamp(1.25rem,3.6dvh,1.5rem)] font-extrabold leading-[1.15]">{q.text}</h1>
+        {intro ? <p className="text-soft">{tq.reading}</p> : (
+          <div className="grid min-h-0 flex-1 auto-rows-fr grid-cols-1 content-start gap-2 overflow-y-auto landscape:sm:grid-cols-2">
+            {q.choices.map((c, i) => <ChoiceCard key={i} i={i} c={c} g={g} state={afterQ ? "reveal" : "locked"} dense />)}
+          </div>
+        )}
+      </>
+    );
+  } else if (!isPlayer) {
     body = <PhoneWait />;
     announce = "Aucune action pour le moment.";
+  } else if (afterQ && !mainScreen && g.phase === "summary") {
+    // Distanciel : récapitulatif de 3 s (qui a répondu, à quelle vitesse) sur le téléphone.
+    announce = "Qui a répondu, et à quelle vitesse ?";
+    body = <PhoneSpeeds view={view} rows={g.speeds ?? []} />;
+  } else if (afterQ && !mainScreen) {
+    // Distanciel : pas d'écran principal. Après le chrono, le téléphone montre son résultat, la question, la bonne réponse et les votes.
+    const ok = !!g.correct, part = !ok && gain > 0;
+    const mine = (g.speeds ?? []).find((x) => x.playerId === view.you.playerId);
+    const title = ok ? tq.right : part ? tq.partial : tq.wrong;
+    announce = `${title}. ${q.text}`;
+    body = (
+      <>
+        <div className="flex shrink-0 items-center gap-3.5">
+          <span aria-hidden className={`grid h-14 w-14 shrink-0 place-items-center rounded-full ${ok ? "bg-lime" : part ? "bg-amber" : "bg-pink"}`}>
+            <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#0F0B24" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
+              {ok ? <path d="M5 12.5l4.5 4.5L19 7.5" /> : part ? <path d="M5 12h14" /> : <path d="M6 6l12 12M18 6L6 18" />}
+            </svg>
+          </span>
+          <div className="grid min-w-0">
+            <h1 className="font-display text-[28px] font-extrabold leading-[1.05]">{title}</h1>
+            <p className="flex flex-wrap items-baseline gap-x-2 text-base font-bold text-soft">
+              {mine && mine.ms !== null && <span className="font-display text-xl font-extrabold text-lime">{fmtSec(mine.ms)}</span>}
+              {mine && mine.ms === null && <span>Pas de réponse</span>}
+              <span>+{gain} {tq.points}</span>
+            </p>
+          </div>
+        </div>
+        <p className="shrink-0 text-base font-bold text-soft">{counter}</p>
+        <h2 className="shrink-0 break-words font-display text-xl font-extrabold leading-[1.15]">{q.text}</h2>
+        <div className="grid min-h-0 flex-1 auto-rows-fr grid-cols-1 content-start gap-2 overflow-y-auto landscape:sm:grid-cols-2">
+          {q.choices.map((c, i) => <ChoiceCard key={i} i={i} c={c} g={g} state="reveal" dense />)}
+        </div>
+      </>
+    );
   } else if (afterQ) {
     // Résultat seul (maquettes TelBonne / TelFausse) : la bonne réponse s'affiche sur l'écran principal.
     const ok = !!g.correct, part = !ok && gain > 0;
@@ -239,11 +314,11 @@ function PhoneQuiz({ view, g, timerSlot }: { view: RoomView; g: QuizViewData; ti
         </span>
         <h1 className="font-display text-[clamp(2rem,11vw,2.75rem)] font-extrabold leading-[1.05]">{title}</h1>
         {ok && rank === 0 && (
-          <span className="inline-flex items-center gap-2 rounded-full bg-pink px-4 py-1.5 text-base font-extrabold text-ink"><svg viewBox="0 0 24 24" width="18" height="18" fill="#0F0B24" aria-hidden><path d="M13 2L5 13.5h6L10 22l9-12h-6z" /></svg>Premier à répondre</span>
+          <span className="inline-flex items-center gap-2 rounded-full bg-lime px-4 py-1.5 text-base font-extrabold text-ink"><svg viewBox="0 0 24 24" width="18" height="18" fill="#0F0B24" aria-hidden><path d="M13 2L5 13.5h6L10 22l9-12h-6z" /></svg>Premier à répondre</span>
         )}
         {mine && (mine.ms === null
           ? <p className="text-lg font-bold text-soft">Pas de réponse</p>
-          : <p className="flex items-baseline justify-center gap-2">
+          : <p className="flex items-baseline justify-center gap-2 leading-none">
               <span className="font-display text-[32px] font-extrabold leading-none text-lime">{fmtSec(mine.ms)}</span>
               {rank >= 0 && <span className="text-base font-bold text-soft">{rank === 0 ? "1er" : `${rank + 1}e`} à répondre</span>}
             </p>)}
@@ -251,24 +326,9 @@ function PhoneQuiz({ view, g, timerSlot }: { view: RoomView; g: QuizViewData; ti
       </div>
     );
   } else if (g.iAnswered || sent) {
-    // Réponse envoyée : on ne dit rien de la justesse (le serveur ne la révèle pas avant la fin).
-    const ms = answeredAt.current !== null ? Math.max(0, answeredAt.current - g.startedAt) : null;
-    announce = tq.yourAnswer;
-    body = (
-      <div className="flex flex-1 flex-col items-center justify-center gap-[18px] py-4 text-center">
-        <span aria-hidden className="grid h-[104px] w-[104px] shrink-0 place-items-center rounded-full bg-card [@media(max-height:560px)]:h-16 [@media(max-height:560px)]:w-16">
-          <svg viewBox="0 0 24 24" width="52" height="52" fill="none" stroke="#C6FF3D" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" className="[@media(max-height:560px)]:h-8 [@media(max-height:560px)]:w-8">{HOURGLASS}</svg>
-        </span>
-        <h1 className="font-display text-[clamp(2rem,11vw,2.75rem)] font-extrabold leading-[1.05]">{tq.yourAnswer}</h1>
-        {ms !== null && (
-          <p className="flex items-baseline justify-center gap-2">
-            <span className="font-display text-[44px] font-extrabold leading-none text-lime">{fmtSec(ms)}</span>
-            <span className="text-[17px] font-bold text-soft">pour répondre</span>
-          </p>
-        )}
-        <p className="text-base text-soft">{tq.waitOthers} {g.answered}/{g.players}</p>
-      </div>
-    );
+    // Réponse envoyée (maquette TelAttente, sans chrono) : on ne dit rien de la justesse (le serveur ne la révèle pas avant la fin).
+    announce = `${tq.yourAnswer}. ${tq.waitOthers} ${g.answered}/${g.players}`;
+    body = <PhoneWait />;
   } else {
     announce = intro ? `${counter}. Lecture de la question.` : `${counter}. Choisis ta réponse.`;
     const image = q.image && <img src={q.image} alt="" draggable={false} className="mx-auto min-h-0 max-h-[24dvh] shrink rounded-[28px] object-contain" />;
@@ -302,8 +362,10 @@ function PhoneQuiz({ view, g, timerSlot }: { view: RoomView; g: QuizViewData; ti
     );
   }
 
-  const showBar = isPlayer && (intro || g.phase === "question" || g.phase === "summary");
-  const pill = isPlayer && g.phase === "question" ? <TimerBar g={g} part="circle" /> : null;
+  const waiting = isPlayer && g.phase === "question" && (g.iAnswered || sent); // maquette TelAttente : ni chrono ni barre
+  const watching = isPlayer || viewerIsDisplay;
+  const showBar = watching && !waiting && (intro || g.phase === "question" || (g.phase === "summary" && (!mainScreen || viewerIsDisplay)));
+  const pill = watching && !waiting && g.phase === "question" ? <TimerBar g={g} part="circle" /> : null;
   return (
     <div className="flex min-h-full w-full flex-1 flex-col gap-3">
       <p className="sr-only" role="status" aria-live="polite">{announce}</p>
@@ -397,12 +459,9 @@ export function useQuizOptions() {
   return { themeId, setThemeId, options };
 }
 
-/** Catégories façon « Netflix » regroupant les thèmes réels du quiz. */
-const CATEGORIES: { name: string; ids: string[] }[] = [
-  { name: "Populaires", ids: ["culture-generale", "culture-pop"] },
-  { name: "Culture et loisirs", ids: ["geographie"] },
-  { name: "Sciences et nature", ids: ["sciences", "animaux"] },
-];
+/** Catégories d'affichage, dans l'ordre de la maquette ; chaque thème porte la sienne (`category` dans les données). « Pour rire » = le mélange. */
+const CATEGORY_ORDER = ["Populaires", "Culture et loisirs", "Sciences et nature"];
+const CHIP_LABEL: Record<string, string> = { "Culture et loisirs": "Culture", "Sciences et nature": "Sciences" };
 const MIX_NAME = "Mélange";
 const norm = (x: string) => x.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 
@@ -413,7 +472,7 @@ export const themeLabel = (themeId: string) => (themeId ? THEMES.find((th) => th
 function ThemeTile({ name, emoji, color, on, onPick }: { name: string; emoji: string; color: string; on: boolean; onPick: () => void }) {
   return (
     <button type="button" role="radio" aria-checked={on} onClick={onPick}
-      className={`relative flex h-[86px] w-[156px] shrink-0 snap-start flex-col justify-center overflow-hidden rounded-[18px] px-3.5 text-left ${on ? "text-ink ring-2 ring-[#F6F3FF]" : "text-[#F6F3FF]"}`}
+      className={`relative flex h-[86px] w-[156px] shrink-0 snap-start flex-col justify-center overflow-hidden rounded-[18px] px-3.5 text-left ${on ? "text-ink" : "text-[#F6F3FF]"}`}
       style={{ background: on ? "#C6FF3D" : `linear-gradient(135deg, ${color}66 0%, #271E5E 70%)` }}>
       <span aria-hidden className="absolute -bottom-3.5 -right-1.5 -rotate-12 text-[64px] leading-none opacity-95 drop-shadow-[0_4px_6px_rgba(0,0,0,.35)]">{emoji}</span>
       <span className="relative max-w-[70%] font-display text-[18px] font-extrabold leading-[1.1]">{name}</span>
@@ -422,22 +481,28 @@ function ThemeTile({ name, emoji, color, on, onPick }: { name: string; emoji: st
   );
 }
 
-/** Sélecteur de thème : recherche, catégories, rangées de tuiles (le quiz n'a plus de réglage nombre/temps). `full` = plein écran téléphone. */
+/** Sélecteur de thème : recherche, catégories (`category` des données), rangées de tuiles (le quiz n'a plus de réglage nombre/temps). `full` = plein écran téléphone. */
 export function QuizSetup({ o, full }: { o: ReturnType<typeof useQuizOptions>; full?: boolean }) {
   const [q, setQ] = useState("");
   const [cat, setCat] = useState("");
   const needle = norm(q.trim());
-  const rows = CATEGORIES
-    .filter((c) => !cat || c.name === cat)
-    .map((c) => ({ name: c.name, items: THEMES.filter((th) => c.ids.includes(th.id) && (!needle || norm(th.name).includes(needle))) }))
+  const match = (th: { name: string }) => !needle || norm(th.name).includes(needle);
+  // Seuls les thèmes classés (`category`) sont proposés par rangée ; les anciens thèmes sans catégorie ne sont jouables que via « Mélange ».
+  const names = [...CATEGORY_ORDER, ...THEMES.map((th) => th.category ?? "").filter((c, i, a) => c && !CATEGORY_ORDER.includes(c) && a.indexOf(c) === i)];
+  const rows = names
+    .filter((n) => !cat || n === cat)
+    .map((n) => ({ name: n, items: THEMES.filter((th) => th.category === n && match(th)) }))
     .filter((c) => c.items.length > 0);
-  const known = new Set(CATEGORIES.flatMap((c) => c.ids));
-  const other = !cat ? THEMES.filter((th) => !known.has(th.id) && (!needle || norm(th.name).includes(needle))) : [];
-  if (other.length) rows.push({ name: "Autres", items: other });
   const showMix = (!cat || cat === "Pour rire") && (!needle || norm(MIX_NAME).includes(needle) || norm(tq.allThemes).includes(needle));
-  const cats = [...CATEGORIES.map((c) => c.name), "Pour rire"];
+  const cats = [...names, "Pour rire"];
   const chip = (on: boolean) => `inline-flex min-h-11 shrink-0 items-center rounded-full px-4 text-[15px] font-bold ${on ? "bg-violet text-white" : "border-2 border-line2"}`;
-  const row = (expanded: boolean) => `flex gap-2.5 pb-1 ${expanded ? "flex-wrap" : "snap-x overflow-x-auto overscroll-x-contain [scrollbar-width:none]"}`;
+  const row = (expanded: boolean) => `flex gap-2.5 ${expanded ? "flex-wrap px-4" : "snap-x snap-mandatory scroll-pl-4 overflow-x-auto overscroll-x-contain px-4 [scrollbar-width:none]"}`;
+  const head = (name: string) => (
+    <div className="flex items-baseline justify-between px-4">
+      <h2 className="font-display text-xl font-extrabold leading-[1.2]">{name}</h2>
+      {!cat && <button type="button" onClick={() => setCat(name)} className="-my-2.5 inline-flex min-h-11 items-center px-1 text-sm font-bold text-lime">Voir tout ›</button>}
+    </div>
+  );
   const empty = rows.length === 0 && !showMix;
   return (
     <div className={full ? "flex min-h-0 flex-1 flex-col gap-3 text-left" : "grid w-full max-w-3xl gap-3 rounded-[28px] bg-panel p-4 text-left"}>
@@ -449,15 +514,12 @@ export function QuizSetup({ o, full }: { o: ReturnType<typeof useQuizOptions>; f
       </label>
       <div className="flex shrink-0 gap-2 overflow-x-auto [scrollbar-width:none]" role="group" aria-label="Catégories">
         <button type="button" aria-pressed={cat === ""} onClick={() => setCat("")} className={chip(cat === "")}>Tous</button>
-        {cats.map((c) => <button type="button" key={c} aria-pressed={cat === c} onClick={() => setCat(c)} className={chip(cat === c)}>{c}</button>)}
+        {cats.map((c) => <button type="button" key={c} aria-pressed={cat === c} onClick={() => setCat(c)} className={chip(cat === c)}>{CHIP_LABEL[c] ?? c}</button>)}
       </div>
-      <div role="radiogroup" aria-label={tq.theme} className={`grid content-start gap-3.5 overflow-y-auto overflow-x-hidden p-1 ${full ? "min-h-0 flex-1" : "max-h-[40vh]"}`}>
+      <div role="radiogroup" aria-label={tq.theme} className={`grid content-start gap-3.5 overflow-y-auto overflow-x-hidden pt-2 ${full ? "-mx-4 min-h-0 flex-1" : "-mx-4 max-h-[40vh]"}`}>
         {rows.map((c) => (
           <section key={c.name} className="grid gap-1.5">
-            <div className="flex items-baseline justify-between">
-              <h2 className="font-display text-xl font-extrabold">{c.name}</h2>
-              {!cat && <button type="button" onClick={() => setCat(c.name)} className="inline-flex min-h-11 items-center px-1 text-sm font-bold text-lime">Voir tout ›</button>}
-            </div>
+            {head(c.name)}
             <div className={row(!!cat)}>
               {c.items.map((th) => <ThemeTile key={th.id} name={th.name} emoji={th.emoji} color={hueColor(th.hue)} on={o.themeId === th.id} onPick={() => o.setThemeId(th.id)} />)}
             </div>
@@ -465,14 +527,11 @@ export function QuizSetup({ o, full }: { o: ReturnType<typeof useQuizOptions>; f
         ))}
         {showMix && (
           <section className="grid gap-1.5">
-            <div className="flex items-baseline justify-between">
-              <h2 className="font-display text-xl font-extrabold">Pour rire</h2>
-              {!cat && <button type="button" onClick={() => setCat("Pour rire")} className="inline-flex min-h-11 items-center px-1 text-sm font-bold text-lime">Voir tout ›</button>}
-            </div>
+            {head("Pour rire")}
             <div className={row(!!cat)}><ThemeTile name={MIX_NAME} emoji="🎲" color="#C6FF3D" on={o.themeId === ""} onPick={() => o.setThemeId("")} /></div>
           </section>
         )}
-        {empty && <p role="status" className="text-soft">Aucun thème ne correspond à « {q} ».</p>}
+        {empty && <p role="status" className="px-4 text-soft">Aucun thème ne correspond à « {q} ».</p>}
       </div>
     </div>
   );

@@ -3,13 +3,13 @@ import { conn, device, store, useNet } from "../net";
 import { GameView } from "./GameView";
 import { Avatar, loadProfile, ProfileForm, saveProfile, type Profile } from "../avatar";
 import { NavBar } from "../NavBar";
-import { AdminPanel, DisplayRoom, EmojiBar, PhaseBanner, PlayerGrid, Results } from "../room-ui";
+import { AdminPanel, DisplayRoom, EmojiBar, PhaseBanner, Results, useWide } from "../room-ui";
 import { ConfirmModal } from "../Modal";
 import { navigate } from "../main";
 import { t, tb } from "../i18n";
 import type { QuizViewData } from "./QuizView";
 import type { BlindViewData } from "./BlindTestView";
-import { HostLobbyActions, HostLobbyBody, HostPicker, type HostStep } from "./PhoneHost";
+import { HostLobbyActions, HostLobbyBody, HostPicker, PhoneLobbyGrid, PhoneNav, type HostStep } from "./PhoneHost";
 
 /** /room/ID : la room en cours. Un appareil n'a qu'une room active ; l'adresse porte le roomId, jamais le code (ROOM-16). */
 export function Room({ id }: { id?: string }) {
@@ -20,6 +20,7 @@ export function Room({ id }: { id?: string }) {
   const [confirmQuit, setConfirmQuit] = useState(false);
   const [hostStep, setHostStep] = useState<HostStep>("lobby");
   const [slot, setSlot] = useState<HTMLElement | null>(null); // emplacement du chrono dans l'en-tête de jeu du téléphone
+  const wide = useWide(); // le format d'affichage dépend de l'appareil (ordinateur/tablette/TV ou téléphone), pas du mode de la room
 
   useEffect(() => {
     if (!profile) { navigate("/play"); return; }
@@ -92,25 +93,19 @@ export function Room({ id }: { id?: string }) {
   }
 
   const isHost = view.you.role === "host";
-  // Mode host : l'écran de l'animateur est l'écran principal, avec les contrôles en plus.
-  if (view.mode === "host" && isHost) {
-    return (
-      <DisplayRoom view={view} status={status}>
-        <AdminPanel view={view} wide />
-        {leaveButton("d-pinkline", view.phase !== "results")}
-      </DisplayRoom>
-    );
-  }
-  // Distanciel : chacun a l'affichage plein écran, ses réponses (dans le jeu) et ses réactions.
-  if (view.mode === "distance") {
+  // Appareil large (ordinateur, tablette) : affichage « grand écran » des maquettes, quel que soit le mode de la room.
+  // Hôte : les contrôles d'animation sont dans la barre du bas ; les autres joueurs répondent dans le jeu.
+  if (wide) {
+    const animator = view.mode === "host" && isHost; // l'écran de l'animateur est l'écran principal : pas de réactions à envoyer
     return (
       <DisplayRoom view={view} status={status}>
         {isHost ? <AdminPanel view={view} wide /> : <span />}
-        <EmojiBar flat />
+        {animator ? <span /> : <EmojiBar flat />}
         {leaveButton("d-pinkline", view.phase !== "results")}
       </DisplayRoom>
     );
   }
+  // Téléphone (quel que soit le mode) : maquettes « Tel* ».
   // Salon (TV) : le téléphone ne montre que les choix ; pleine hauteur (dvh), zones sûres, réactions en bas.
   const playing = view.phase === "playing";
   const hostLobby = isHost && view.phase === "lobby";
@@ -128,8 +123,8 @@ export function Room({ id }: { id?: string }) {
   }
   return wrap(
     <>
-      {!playing && <NavBar profile={profile} locked />}
-      <main className={`flex min-h-0 flex-1 flex-col overflow-y-auto overflow-x-hidden px-4 ${hostLobby ? "gap-[18px] pt-1" : "gap-3 pt-2"}`}>
+      {!playing && <PhoneNav profile={profile} />}
+      <main className={`flex min-h-0 flex-1 flex-col overflow-x-hidden px-4 ${hostLobby ? "gap-[18px] overflow-y-auto pt-1" : view.phase === "lobby" ? "gap-3.5 overflow-hidden pt-2" : "gap-3 overflow-y-auto pt-2"}`}>
         {playing && (
           <div className="flex min-h-11 shrink-0 items-center justify-between gap-2">
             <div className="flex min-w-0 items-center gap-2.5">
@@ -150,12 +145,12 @@ export function Room({ id }: { id?: string }) {
           <>
             {!playing && <PhaseBanner view={view} />}
             <div className={`flex min-h-0 flex-1 flex-col gap-4 ${playing ? "" : "justify-start"}`}>
-              {view.phase === "lobby" && <PlayerGrid players={view.players} hostId={view.hostId} />}
+              {view.phase === "lobby" && <PhoneLobbyGrid players={view.players} hostId={view.hostId} />}
               {playing && slot && <GameView view={view} timerSlot={slot} />}
               {view.phase === "results" && <Results view={view} />}
             </div>
             {isHost && !playing && <AdminPanel view={view} />}
-            {!playing && leaveButton("inline-flex min-h-11 items-center justify-self-start text-base font-bold text-soft hover:text-[#F6F3FF]")}
+            {!playing && leaveButton("inline-flex min-h-11 shrink-0 items-center self-start text-sm font-bold text-soft underline hover:text-[#F6F3FF]")}
           </>
         )}
       </main>
@@ -174,8 +169,8 @@ export function Room({ id }: { id?: string }) {
           <p>{t.quitGameText}</p>
         </ConfirmModal>
       )}
-      <div className="shrink-0 border-t-2 border-card px-4 pt-2" style={{ paddingBottom: "max(.5rem, env(safe-area-inset-bottom))" }}>
-        {hostLobby && <div className="pb-3 pt-1.5"><HostLobbyActions view={view} onPickGame={() => setHostStep("games")} onClose={() => setConfirmClose(true)} /></div>}
+      <div className={`shrink-0 border-t-2 border-card px-4 ${playing ? "pt-2.5" : "pt-2"}`} style={{ paddingBottom: `max(${playing ? "1rem" : hostLobby ? ".625rem" : ".75rem"}, env(safe-area-inset-bottom))` }}>
+        {hostLobby && <div className="pb-2 pt-1.5"><HostLobbyActions view={view} onPickGame={() => setHostStep("games")} onClose={() => setConfirmClose(true)} /></div>}
         <EmojiBar flat count={playing ? 6 : undefined} />
       </div>
     </>,
