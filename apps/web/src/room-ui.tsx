@@ -6,8 +6,8 @@ import { BLIND_THEMES } from "@salon/game-blindtest/meta";
 import { Avatar, Crown, hueColor } from "./avatar";
 import { conn } from "./net";
 import { GameView } from "./pages/GameView";
-import { CATEGORIES, StageRoom, fz, gameLabel, u, useChoosing } from "./display";
-import { ConfirmModal, useDialog } from "./Modal";
+import { StageRoom, fz, gameLabel, quizThemeRows, u, useChoosing, type ThemeItem } from "./display";
+import { useDialog } from "./Modal";
 import { QuizHostControls, QuizSetup, QuizSettings, quizStatus, tq, useQuizOptions, type QuizViewData } from "./pages/QuizView";
 import { BlindHostControls, BlindSetup, blindStatus, blindThemeCount, blindThemeLabel, useBlindOptions } from "./pages/BlindTestView";
 import { t, tb } from "./i18n";
@@ -225,7 +225,7 @@ export function EmojiBar({ flat, count }: { flat?: boolean; count?: number }) {
 /** Modale de l'hôte en 2 étapes : « 1 Jeu » puis « 2 Réglages » (maquettes HostChoixJeu / HostReglages). */
 function HostWizard({ view, quiz, onClose, phone }: { view: RoomView; quiz: ReturnType<typeof useQuizOptions>; onClose: () => void; phone?: boolean }) {
   const [step, setStep] = useState<1 | 2>(1);
-  const [pick, setPick] = useState(view.selectedGame ?? view.games[0] ?? "");
+  const [pick, setPick] = useState(view.selectedGame && view.selectedGame !== "demo" ? view.selectedGame : "quiz");
   const box = useDialog<HTMLElement>(onClose);
   const blind = useBlindOptions();
   const isBlind = pick === "blindtest";
@@ -251,7 +251,7 @@ function HostWizard({ view, quiz, onClose, phone }: { view: RoomView; quiz: Retu
           <>
             <h2 id="wiz-title" className="font-display text-3xl font-extrabold sm:text-4xl">Choisis un jeu</h2>
             <div role="group" aria-label="Jeu" className="grid gap-3.5 sm:grid-cols-3">
-              {view.games.map((g) => (
+              {view.games.filter((g) => g !== "demo").map((g) => (
                 <button key={g} type="button" aria-pressed={pick === g} onClick={() => setPick(g)}
                   className={`grid gap-1 rounded-[28px] bg-card px-6 py-5 text-left ${pick === g ? "ring-[3px] ring-lime" : ""}`}>
                   <span className="font-display text-[1.75rem] font-extrabold">{gameLabel(g)}</span>
@@ -288,52 +288,54 @@ function HostWizard({ view, quiz, onClose, phone }: { view: RoomView; quiz: Retu
 const norm = (x: string) => x.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 const display: CSSProperties = { fontFamily: "'Bricolage Grotesque', system-ui, sans-serif" };
 
-function ThemeCard({ name, emoji, color, on, onPick }: { name: string; emoji: string; color: string; on: boolean; onPick: () => void }) {
+function ThemeCard({ it, on, onPick }: { it: ThemeItem; on: boolean; onPick: () => void }) {
   return (
     <button type="button" aria-pressed={on} onClick={onPick}
-      style={{ position: "relative", boxSizing: "border-box", flex: "none", width: u(186), minWidth: 120, height: u(84), minHeight: 56, borderRadius: u(20), padding: `0 ${u(16)}`, overflow: "hidden", border: 0, cursor: "pointer", display: "flex", flexDirection: "column", justifyContent: "center", textAlign: "left",
-        background: on ? "#C6FF3D" : `linear-gradient(135deg, ${color}66 0%, #271E5E 70%)`, color: on ? "#0F0B24" : "#F6F3FF" }}>
-      <span aria-hidden style={{ position: "absolute", right: u(-6), bottom: u(-14), fontSize: `max(36px, ${u(64)})`, lineHeight: 1, opacity: 0.95, transform: "rotate(-12deg)", filter: "drop-shadow(0 4px 6px rgba(0,0,0,.35))" }}>{emoji}</span>
-      <span style={{ ...display, position: "relative", maxWidth: "70%", fontSize: fz(22), lineHeight: 1.1, fontWeight: 800, overflowWrap: "anywhere" }}>{name}</span>
-      {on && <span aria-hidden style={{ position: "absolute", left: u(10), top: u(8), width: u(26), height: u(26), minWidth: 18, minHeight: 18, borderRadius: "50%", background: "#0F0B24", color: "#C6FF3D", display: "grid", placeItems: "center", fontSize: fz(16), fontWeight: 800 }}>✓</span>}
+      style={{ position: "relative", boxSizing: "border-box", minWidth: 0, height: u(84), minHeight: 56, borderRadius: u(20), padding: `0 ${u(16)}`, overflow: "hidden", border: 0, cursor: "pointer", display: "flex", flexDirection: "column", justifyContent: "center", textAlign: "left",
+        background: on ? "#C6FF3D" : `linear-gradient(135deg, ${it.color}66 0%, #271E5E 70%)`, color: on ? "#0F0B24" : "#F6F3FF" }}>
+      <span aria-hidden style={{ position: "absolute", right: u(-6), bottom: u(-14), fontSize: `max(36px, ${u(64)})`, lineHeight: 1, opacity: 0.95, transform: "rotate(-12deg)", filter: "drop-shadow(0 4px 6px rgba(0,0,0,.35))" }}>{it.emoji}</span>
+      <span style={{ ...display, position: "relative", maxWidth: "100%", fontSize: fz(20), lineHeight: 1.1, fontWeight: 800, overflowWrap: "break-word" }}>{it.name}</span>
     </button>
   );
 }
 
-function ThemeStep({ o }: { o: ReturnType<typeof useQuizOptions> }) {
+function ThemeStep({ o, blind }: { o: { themeId: string; setThemeId: (id: string) => void }; blind?: boolean }) {
   const [q, setQ] = useState("");
   const [open, setOpen] = useState<string | null>(null);
   const needle = norm(q.trim());
   const match = (n: string) => !needle || norm(n).includes(needle);
-  const known = new Set(CATEGORIES.flatMap((c) => c.ids));
-  const rows = CATEGORIES.map((c) => ({ name: c.name, items: THEMES.filter((th) => c.ids.includes(th.id) && match(th.name)) }));
-  const other = THEMES.filter((th) => !known.has(th.id) && match(th.name));
-  if (other.length) rows.push({ name: "Autres", items: other });
-  const showMix = match(tq.allThemes);
-  const list = rows.filter((c) => c.items.length > 0 || (showMix && c.name === "Populaires"));
+  const blindRows = (() => {
+    const cats = new Map<string, ThemeItem[]>();
+    for (const th of BLIND_THEMES) if (match(th.name)) cats.set(th.category ?? "Playlists", [...(cats.get(th.category ?? "Playlists") ?? []), { id: th.id, name: th.name, emoji: th.emoji, color: hueColor(th.hue) }]);
+    const rows = [...cats].map(([name, items]) => ({ name, items }));
+    if (match(tb.mix) && rows[0]) rows[0] = { ...rows[0], items: [...rows[0].items, { id: "", name: tb.mix, emoji: "🎲", color: "#C6FF3D" }] };
+    return rows;
+  })();
+  const list = blind ? blindRows : quizThemeRows(match);
+  const grid: CSSProperties = { display: "grid", gridTemplateColumns: "repeat(5,minmax(0,1fr))", gap: u(12) };
   return (
     <>
-      <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: u(24) }}>
-        <h2 id="wiz-title" tabIndex={-1} style={{ ...display, margin: 0, fontSize: fz(40), lineHeight: 1.1, fontWeight: 800, outline: "none" }}>Quiz : choisis un thème</h2>
+      <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: u(24), flex: "none" }}>
+        <h2 id="wiz-title" tabIndex={-1} style={{ ...display, margin: 0, fontSize: fz(40), lineHeight: 1.1, fontWeight: 800, outline: "none" }}>{blind ? "Blind test : choisis une playlist" : "Quiz : choisis un thème"}</h2>
         <label className="search-wrap" style={{ display: "flex", alignItems: "center", gap: u(10), width: `min(${u(360)}, 100%)`, height: `max(44px, ${u(52)})`, boxSizing: "border-box", padding: `0 ${u(20)}`, borderRadius: 999, background: "#271E5E", border: "2px solid #5B4FA8" }}>
           <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#F6F3FF" strokeWidth="2.4" strokeLinecap="round" aria-hidden style={{ flex: "none" }}><circle cx="11" cy="11" r="7" /><path d="M20 20l-4-4" /></svg>
-          <input type="search" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Rechercher un thème" placeholder="Rechercher un thème…"
+          <input type="search" value={q} onChange={(e) => setQ(e.target.value)} aria-label={blind ? "Rechercher une playlist" : "Rechercher un thème"} placeholder={blind ? "Rechercher une playlist…" : "Rechercher un thème…"}
             style={{ flex: 1, minWidth: 0, background: "transparent", border: 0, outline: 0, color: "#F6F3FF", fontFamily: "inherit", fontSize: fz(18), fontWeight: 500 }} />
         </label>
       </div>
       <div role="group" aria-label={tq.theme} style={{ flex: 1, minHeight: 0, display: "flex", flexDirection: "column", gap: u(10), overflowY: "auto", overflowX: "hidden" }}>
         {list.map((c) => {
-          const tiles = c.items.length + (showMix && c.name === "Populaires" ? 1 : 0);
-          const expanded = open === c.name;
+          const sel = c.items.findIndex((x) => x.id === o.themeId);
+          const expanded = open === c.name || !!needle;
+          const shown = expanded ? c.items : c.items.slice(sel > 4 ? sel - 4 : 0, (sel > 4 ? sel - 4 : 0) + 5);
           return (
             <section key={c.name} aria-label={c.name} style={{ display: "flex", flexDirection: "column", gap: u(6), flex: "none" }}>
               <div style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between" }}>
-                <h3 style={{ ...display, margin: 0, fontSize: fz(21), fontWeight: 800 }}>{c.name}</h3>
-                {tiles > 4 && <button type="button" aria-expanded={expanded} onClick={() => setOpen(expanded ? null : c.name)} style={{ background: "none", border: 0, minHeight: 44, padding: `0 ${u(8)}`, color: "#C6FF3D", fontSize: fz(15), fontWeight: 700, cursor: "pointer" }}>{expanded ? "Réduire" : "Voir tout ›"}</button>}
+                <h3 style={{ ...display, margin: 0, fontSize: fz(21), lineHeight: 1.2, fontWeight: 800 }}>{c.name}</h3>
+                {c.items.length > 5 && !needle && <button type="button" aria-expanded={expanded} onClick={() => setOpen(expanded ? null : c.name)} style={{ background: "none", border: 0, minHeight: 44, margin: "-12px 0", padding: `0 ${u(4)}`, color: "#C6FF3D", fontSize: fz(15), fontWeight: 700, cursor: "pointer" }}>{expanded ? "Réduire" : "Voir tout ›"}</button>}
               </div>
-              <div style={{ display: "flex", flexWrap: expanded ? "wrap" : "nowrap", gap: u(12), overflowX: expanded ? "hidden" : "auto", paddingBottom: 4 }}>
-                {showMix && c.name === "Populaires" && <ThemeCard name={tq.allThemes} emoji="🎲" color="#C6FF3D" on={o.themeId === ""} onPick={() => o.setThemeId("")} />}
-                {c.items.map((th) => <ThemeCard key={th.id} name={th.name} emoji={th.emoji} color={hueColor(th.hue)} on={o.themeId === th.id} onPick={() => o.setThemeId(th.id)} />)}
+              <div style={grid}>
+                {shown.map((it) => <ThemeCard key={it.id || "mix"} it={it} on={o.themeId === it.id} onPick={() => o.setThemeId(it.id)} />)}
               </div>
             </section>
           );
@@ -346,7 +348,7 @@ function ThemeStep({ o }: { o: ReturnType<typeof useQuizOptions> }) {
 
 function WideWizard({ view, quiz, onClose }: { view: RoomView; quiz: ReturnType<typeof useQuizOptions>; onClose: () => void }) {
   const [step, setStep] = useState<1 | 2 | 3>(1);
-  const [pick, setPick] = useState(view.selectedGame ?? view.games[0] ?? "");
+  const [pick, setPick] = useState(view.selectedGame && view.selectedGame !== "demo" ? view.selectedGame : "quiz");
   const box = useDialog<HTMLElement>(onClose);
   const blind = useBlindOptions();
   const isBlind = pick === "blindtest";
@@ -368,7 +370,7 @@ function WideWizard({ view, quiz, onClose }: { view: RoomView; quiz: ReturnType<
   const themeCount = isBlind ? blindThemeCount(blind.themeId) : theme ? theme.questions.length : THEMES.reduce((n, th) => n + th.questions.length, 0);
   const themeEmoji = isBlind ? (BLIND_THEMES.find((th) => th.id === blind.themeId)?.emoji ?? "🎲") : theme?.emoji ?? "🎲";
   const unit = isBlind ? "morceau" : "question";
-  const steps = isQuiz || isBlind ? ["Jeu", "Thème", "Réglages"] : ["Jeu"];
+  const steps = isQuiz ? ["Jeu", "Thème", "Réglages"] : isBlind ? ["Jeu", "Playlist"] : ["Jeu"];
   const chip = (n: number, label: string) => {
     const active = step === n, done = n < step;
     const st: CSSProperties = { display: "inline-flex", alignItems: "center", gap: u(8), borderRadius: 999, fontSize: fz(16), fontWeight: 800, boxSizing: "border-box",
@@ -381,7 +383,7 @@ function WideWizard({ view, quiz, onClose }: { view: RoomView; quiz: ReturnType<
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center overflow-y-auto bg-ink/[.78] p-3" onMouseDown={(e) => { if (e.target === e.currentTarget) onClose(); }}>
       <section ref={box} role="dialog" aria-modal="true" aria-labelledby="wiz-title"
-        style={{ display: "flex", flexDirection: "column", boxSizing: "border-box", gap: u(wide2 ? 14 : 18), width: `min(${u(wide2 ? 1040 : 900)}, 100%)`, height: wide2 ? `min(${u(624)}, 94dvh)` : undefined, maxHeight: "94dvh", overflowY: "auto",
+        style={{ display: "flex", flexDirection: "column", boxSizing: "border-box", gap: u(wide2 ? 14 : 18), width: `min(${u(wide2 ? 1040 : 900)}, 100%)`, minHeight: wide2 ? `min(${u(624)}, 94dvh)` : undefined, maxHeight: "94dvh", overflowY: "auto",
           background: "#1B1540", borderRadius: u(44), padding: `${u(wide2 ? 28 : 32)} ${u(36)}`, boxShadow: "0 0 0 3px #3A2F82" }}>
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", flex: "none" }}>
           <ol aria-label="Étapes" style={{ display: "flex", gap: u(10), margin: 0, padding: 0, listStyle: "none" }}>{steps.map((l, k) => chip(k + 1, l))}</ol>
@@ -390,18 +392,17 @@ function WideWizard({ view, quiz, onClose }: { view: RoomView; quiz: ReturnType<
         {step === 1 && (
           <>
             <h2 id="wiz-title" tabIndex={-1} style={{ ...display, margin: 0, fontSize: fz(40), fontWeight: 800, outline: "none" }}>Choisis un jeu</h2>
-            <div role="group" aria-label="Jeu" style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 200px), 1fr))", gap: u(14) }}>
-              {view.games.map((g) => (
-                <button key={g} type="button" aria-pressed={pick === g} onClick={() => setPick(g)}
-                  style={{ display: "grid", gap: u(4), borderRadius: u(28), padding: `${u(20)} ${u(24)}`, background: "#271E5E", border: 0, color: "#F6F3FF", textAlign: "left", cursor: "pointer", boxShadow: pick === g ? "0 0 0 3px #C6FF3D" : "none" }}>
-                  <span style={{ ...display, fontSize: fz(28), fontWeight: 800 }}>{gameLabel(g)}{pick === g && <span className="sr-only"> (sélectionné)</span>}</span>
-                  <span style={{ fontSize: fz(17), color: "#C4BCEE" }}>{g === "quiz" ? "Questions à choix, vite et juste." : g === "blindtest" ? tb.gameDescShort : "Teste le buzzer sur vos téléphones."}</span>
-                </button>
-              ))}
-              {soon.map(([n, d]) => (
-                <div key={n} aria-disabled="true" style={{ display: "grid", gap: u(4), borderRadius: u(28), padding: `${u(20)} ${u(24)}`, background: "#271E5E", opacity: 0.5 }}>
-                  <span style={{ ...display, fontSize: fz(28), fontWeight: 800 }}>{n} · bientôt</span><span style={{ fontSize: fz(17), color: "#C4BCEE" }}>{d}</span>
+            <div role="group" aria-label="Jeu" style={{ display: "grid", gridTemplateColumns: "repeat(3,minmax(0,1fr))", gap: u(14) }}>
+              {([["quiz", "Questions à choix, vite et juste."], ["uyw", "Écris, vote, rigole."], ["blindtest", "Devine le morceau."]] as const).map(([g, d]) => g === "uyw" ? (
+                <div key={g} aria-disabled="true" style={{ display: "grid", alignContent: "start", gap: u(4), borderRadius: u(28), padding: `${u(20)} ${u(24)}`, background: "#271E5E", opacity: 0.5 }}>
+                  <span style={{ ...display, fontSize: fz(28), fontWeight: 800, lineHeight: 1.1 }}>Use Your Words · bientôt</span><span style={{ fontSize: fz(17), color: "#C4BCEE" }}>{d}</span>
                 </div>
+              ) : view.games.includes(g) && (
+                <button key={g} type="button" aria-pressed={pick === g} onClick={() => setPick(g)}
+                  style={{ display: "grid", alignContent: "start", gap: u(4), borderRadius: u(28), padding: `${u(20)} ${u(24)}`, background: "#271E5E", border: 0, color: "#F6F3FF", textAlign: "left", cursor: "pointer", boxShadow: pick === g ? "0 0 0 3px #C6FF3D" : "none" }}>
+                  <span style={{ ...display, fontSize: fz(28), fontWeight: 800, lineHeight: 1.1 }}>{gameLabel(g)}{pick === g && <span className="sr-only"> (sélectionné)</span>}</span>
+                  <span style={{ fontSize: fz(17), color: "#C4BCEE" }}>{d}</span>
+                </button>
               ))}
             </div>
             <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", gap: u(12), marginTop: "auto" }}>
@@ -412,15 +413,10 @@ function WideWizard({ view, quiz, onClose }: { view: RoomView; quiz: ReturnType<
         )}
         {step === 2 && (
           <>
-            {isBlind ? (
-              <>
-                <h2 id="wiz-title" tabIndex={-1} style={{ ...display, margin: 0, fontSize: fz(40), lineHeight: 1.1, fontWeight: 800, outline: "none" }}>{tb.chooseTheme}</h2>
-                <div style={{ flex: 1, minHeight: 0, overflowY: "auto" }}><BlindSetup o={blind} full /></div>
-              </>
-            ) : <ThemeStep o={quiz} />}
+            {isBlind ? <ThemeStep o={blind} blind /> : <ThemeStep o={quiz} />}
             <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: u(12), flex: "none" }}>
               <button type="button" onClick={() => setStep(1)} className="d-ghost">‹ Retour</button>
-              <button type="button" onClick={() => setStep(3)} className="d-lime" style={primary}>Sélectionner {themeName} ›</button>
+              <button type="button" onClick={() => (isBlind ? launch() : setStep(3))} className="d-lime" style={primary}>{isBlind ? `${tb.launch} ›` : `Sélectionner ${themeName} ›`}</button>
             </div>
           </>
         )}
@@ -473,42 +469,6 @@ function ReactionsButton() {
   );
 }
 
-/** Exclure un joueur (compact : une liste dans une fenêtre flottante plutôt qu'un bouton par joueur dans la barre). */
-function KickMenu({ others }: { others: PlayerInfo[] }) {
-  const [open, setOpen] = useState(false);
-  const [target, setTarget] = useState<PlayerInfo | null>(null);
-  const ref = useRef<HTMLSpanElement>(null);
-  useEffect(() => {
-    if (!open) return;
-    const onDoc = (e: MouseEvent) => { if (!ref.current?.contains(e.target as Node)) setOpen(false); };
-    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") { setOpen(false); ref.current?.querySelector("button")?.focus(); } };
-    document.addEventListener("mousedown", onDoc);
-    document.addEventListener("keydown", onKey);
-    return () => { document.removeEventListener("mousedown", onDoc); document.removeEventListener("keydown", onKey); };
-  }, [open]);
-  if (others.length === 0) return null;
-  return (
-    <span ref={ref} style={{ position: "relative", order: -1, display: "inline-flex" }}>
-      <button type="button" onClick={() => setOpen((o) => !o)} aria-label={`${t.kick} un joueur`} title={`${t.kick} un joueur`} aria-expanded={open} aria-haspopup="true" className="d-icon">
-        <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#F6F3FF" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden><circle cx="9" cy="8" r="3.5" /><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6" /><path d="M17 8h5" /></svg>
-      </button>
-      {open && (
-        <ul role="group" aria-label={`${t.kick} un joueur`} style={{ position: "absolute", right: 0, bottom: "calc(100% + 10px)", zIndex: 30, margin: 0, listStyle: "none", display: "grid", gap: 4, width: "max-content", maxWidth: "80vw", maxHeight: "50dvh", overflowY: "auto", padding: 8, background: "#271E5E", borderRadius: 24, boxShadow: "0 0 0 3px #3A2F82" }}>
-          {others.map((p) => (
-            <li key={p.playerId}><button type="button" onClick={() => { setTarget(p); setOpen(false); }} className="btn-soft w-full justify-start px-4 text-left" style={{ background: "transparent" }}>{t.kick} {p.pseudo}</button></li>
-          ))}
-        </ul>
-      )}
-      {target && (
-        <ConfirmModal title={t.kickTitle} confirmLabel={`${t.kick} ${target.pseudo}`} cancelLabel={t.cancel} danger
-          onCancel={() => setTarget(null)} onConfirm={() => { conn.send({ t: "host.kick", playerId: target.playerId }); setTarget(null); }}>
-          <p style={{ margin: 0 }}>{t.kickText.replace("{name}", target.pseudo)}</p>
-        </ConfirmModal>
-      )}
-    </span>
-  );
-}
-
 /** Boutons de l'animateur pendant le quiz sur grand écran (HostLecture / HostQuestion / HostReveal). */
 function HostQuizControls({ view }: { view: RoomView }) {
   const g = view.game?.view as QuizViewData | undefined;
@@ -551,12 +511,11 @@ export function AdminPanel({ view, wide }: { view: RoomView; wide?: boolean }) {
         {view.phase === "playing" && view.game?.id === "quiz" && <HostQuizControls view={view} />}
         {view.phase === "playing" && view.game?.id === "blindtest" && <BlindHostControls view={view} wide />}
         {view.phase === "playing" && (
-          <button type="button" onClick={() => conn.send({ t: "host.lobby" })} className="d-ghost" style={{ order: -1 }}>{t.backToLobby}</button>
+          <button type="button" onClick={() => conn.send({ t: "host.lobby" })} aria-label={t.backToLobby} title={t.backToLobby} className="d-icon" style={{ order: -1 }}><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#F6F3FF" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="M4 11l8-7 8 7" /><path d="M6 10v10h12V10" /></svg></button>
         )}
         {view.phase === "results" && (
           <button type="button" onClick={() => conn.send({ t: "host.lobby" })} className="d-lime" style={{ order: 1 }}>{t.backToLobby}</button>
         )}
-        <KickMenu others={others} />
       </div>
     );
   }
@@ -569,7 +528,7 @@ export function AdminPanel({ view, wide }: { view: RoomView; wide?: boolean }) {
             <span className="text-base text-soft">{game ? "Jeu sélectionné" : "Quiz, blind test ou Use Your Words"}</span>
           </div>
           <button onClick={() => setWizard(true)} className="btn-lime min-h-16 text-2xl">{game ? "Changer de jeu" : "Choisir un jeu"} ›</button>
-          {game && <button onClick={() => conn.send({ t: "host.start", game, options: game === "quiz" ? quiz.options : game === "blindtest" ? blind.options : { rounds: 3 } })} className="btn-lime min-h-14 text-xl">{t.launch.replace("{game}", gameLabel(game))} ›</button>}
+          {game && game !== "demo" && <button onClick={() => conn.send({ t: "host.start", game, options: game === "quiz" ? quiz.options : game === "blindtest" ? blind.options : { rounds: 3 } })} className="btn-lime min-h-14 text-xl">{t.launch.replace("{game}", gameLabel(game))} ›</button>}
           <button onClick={() => conn.send({ t: "host.lock", locked: !view.locked })} className="btn-ghost min-h-[52px] px-5">{lockLabel}</button>
           {wizard && <HostWizard view={view} quiz={quiz} phone onClose={() => setWizard(false)} />}
         </>
@@ -593,14 +552,22 @@ export function AdminPanel({ view, wide }: { view: RoomView; wide?: boolean }) {
  * Affichage principal plein écran (toute la hauteur et la largeur) : TV, écran de l'animateur (mode host)
  * ou écran de chacun en distanciel. `children` = contrôles, placés dans la barre du bas (maquettes Host*).
  */
-export function DisplayRoom({ view, status, children }: { view: RoomView; status: string; children?: ReactNode }) {
-  const [wide, setWide] = useState(() => matchMedia("(min-width: 768px) and (min-height: 421px)").matches);
+/** Grand écran (ordinateur, tablette, TV) ou téléphone : décidé par la TAILLE de l'appareil, jamais par le mode de la room. */
+export const WIDE_QUERY = "(min-width: 768px) and (min-height: 421px)";
+export function useWide(): boolean {
+  const [wide, setWide] = useState(() => matchMedia(WIDE_QUERY).matches);
   useEffect(() => {
-    const m = matchMedia("(min-width: 768px) and (min-height: 421px)");
+    const m = matchMedia(WIDE_QUERY);
     const on = () => setWide(m.matches);
+    on();
     m.addEventListener("change", on);
     return () => m.removeEventListener("change", on);
   }, []);
+  return wide;
+}
+
+export function DisplayRoom({ view, status, children }: { view: RoomView; status: string; children?: ReactNode }) {
+  const wide = useWide();
   // Ordinateur, tablette, TV : mise en page des maquettes ; très petit écran (distanciel sur téléphone) : version compacte ci-dessous.
   if (wide) return (<><EmojiLayer players={view.players} /><StageRoom view={view} status={status}>{children}</StageRoom></>);
   const isHost = view.you.role === "host";

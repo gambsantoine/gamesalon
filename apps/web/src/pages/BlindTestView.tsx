@@ -5,7 +5,7 @@ import { BLIND_THEMES } from "@salon/game-blindtest/meta";
 import { conn } from "../net";
 import { t, tb } from "../i18n";
 import { Avatar, hueColor } from "../avatar";
-import { ChoiceCard, fmtSec, useCountdown } from "./QuizView";
+import { ChoiceCard, fmtSec, PhoneSpeeds, PhoneWait, useCountdown } from "./QuizView";
 
 /** Ce que le blind test envoie à chaque rôle (voir `blindTestGame.view`). L'audio n'est présent que sur l'écran principal, pendant l'écoute. */
 export interface BlindViewData {
@@ -204,10 +204,31 @@ function SpeedSummary({ view, g }: { view: RoomView; g: BlindViewData }) {
 
 const buzz = (ms = 25) => { try { navigator.vibrate?.(ms); } catch { /* non supporté */ } };
 
-// ---- Écran principal (TV, Host, Distanciel) -------------------------------------------------------------------------------------------
+// ---- Écran principal (TV, Host, Distanciel) : maquettes TvBtEcoute / TvBtReveal -----------------------------------------------------------
+const EQ_COLORS = ["#C6FF3D", "#FF5C9D", "#3DDCFF", "#FFB43D", "#5B3FD6"];
+const bd: React.CSSProperties = { fontFamily: "'Bricolage Grotesque', system-ui, sans-serif" };
+
+/** Vinyle de la maquette : disque, sillons, étiquette rose et arc de progression de l'écoute. */
+function Vinyl({ size, frac }: { size: string; frac: number }) {
+  const c = 2 * Math.PI * 148;
+  return (
+    <svg aria-hidden viewBox="0 0 320 320" style={{ width: size, height: size, flex: "none" }}>
+      <circle cx="160" cy="160" r="157" fill="#0F0B24" stroke="#3A2F82" strokeWidth="6" />
+      {[138, 124, 110, 96, 82].map((r) => <circle key={r} cx="160" cy="160" r={r} fill="none" stroke="#271E5E" strokeWidth="1.6" />)}
+      <circle cx="160" cy="160" r="148" fill="none" stroke="#3A2F82" strokeWidth="10" strokeLinecap="round" strokeDasharray={`${c * Math.max(0.02, frac) * 0.4} ${c}`} transform="rotate(-80 160 160)" />
+      <circle cx="160" cy="160" r="54" fill="#FF5C9D" />
+      <circle cx="160" cy="160" r="7" fill="#0F0B24" />
+    </svg>
+  );
+}
+
 function BigBlind({ view, g }: { view: RoomView; g: BlindViewData }) {
   const deck = useAudioDeck(g, playsAudio(view));
   const q = g.question;
+  const tv = view.you.role === "display";
+  const k = tv ? 1 : 1.125; // maquettes TV 1280×720, Host 1440×900
+  const U = (n: number) => `calc(${n * k} * var(--u))`;
+  const F = (n: number) => `max(${n * k <= 20 ? 12 : n * k <= 30 ? 15 : n * k <= 50 ? 20 : 26}px, ${U(n)})`;
   const intro = g.phase === "intro", listen = g.phase === "listen", summary = g.phase === "summary";
   const revealed = g.phase === "reveal" || summary || g.phase === "done";
   const isPlayer = view.you.role !== "display" && g.iAnswered !== undefined;
@@ -217,65 +238,109 @@ function BigBlind({ view, g }: { view: RoomView; g: BlindViewData }) {
   const headRef = useRef<HTMLHeadingElement>(null);
   // Focus sur le titre du morceau à chaque nouveau morceau : lecteurs d'écran et clavier suivent le déroulé.
   useEffect(() => { headRef.current?.focus({ preventScroll: true }); }, [g.index]);
-  const left = useCountdown(g.endsAt, intro);
+  const timing = intro || listen || summary;
+  const left = useCountdown(g.endsAt, timing);
+  const total = intro ? g.introMs : summary ? (g.summaryMs ?? 3000) : g.seconds * 1000;
+  const frac = timing ? Math.min(1, left / total) : 0;
+  const secs = timing ? Math.ceil(left / 1000) : 0;
+  const theme = g.themeId ? (BLIND_THEMES.find((x) => x.id === g.themeId)?.name ?? tb.mix) : tb.mix;
+  const chip: React.CSSProperties = { ...bd, background: "#C6FF3D", color: "#0F0B24", borderRadius: 999, padding: `${U(6)} ${U(16)}`, fontSize: F(22), fontWeight: 800, whiteSpace: "nowrap" };
+  const finders = (g.speeds ?? []).filter((r) => r.ok && r.ms !== null);
+  const gains = (g as BlindViewData & { gains?: Record<string, number> }).gains ?? {};
+  const answeredPlayers = (g.answeredIds ?? []).map((id) => view.players.find((p) => p.playerId === id)).filter((p): p is NonNullable<typeof p> => !!p);
+  const squareColor = intro || summary ? "#fff" : frac > 0 ? "#C6FF3D" : "#5B4FA8";
+  const heading = intro ? tb.listen : q.ask === "artist" ? "Trouve l’artiste" : "Trouve le titre";
+  const sub = intro ? `${tb.listenSub} ${Math.max(0, secs)} s` : isPlayer ? "Choisis la bonne réponse ci-dessous. Le premier qui trouve gagne le plus de points." : "Choisis la bonne réponse sur ton téléphone. Le premier qui trouve gagne le plus de points.";
   return (
-    <div className="flex h-full min-h-0 w-full flex-col gap-[1.6vmin]">
+    <div style={{ display: "flex", flexDirection: "column", flex: 1, minHeight: 0, width: "100%", gap: U(12) }}>
       {deck.element}
       <p className="sr-only" role="status" aria-live="polite">
         {intro ? `${tb.track} ${g.index + 1}/${g.total}. ${tb.listen}` : listen ? `${q.text} ${isPlayer ? tb.pickOne : ""}` : g.phase === "reveal" && g.track ? `${tb.correctAnswer} : ${g.track.title}, ${g.track.artist}` : ""}
       </p>
-      <div className="flex shrink-0 items-center justify-between gap-3">
-        <span className="chip-room text-[clamp(1rem,3vmin,2rem)]">{t.roomLabel} {view.code}</span>
-        <Timer g={g} big part="circle" />
+      <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: U(12), flex: "none", position: "relative", minHeight: revealed ? U(48) : U(96) }}>
+        <span style={chip}>{t.roomLabel} {view.code}</span>
+        <span style={{ position: "absolute", left: 0, right: 0, textAlign: "center", fontSize: F(26), fontWeight: 700, color: "#C4BCEE", pointerEvents: "none" }}>{revealed ? `Extrait ${g.index + 1}/${g.total}` : theme}</span>
+        {!revealed && (
+          <span role="timer" aria-label={`${secs} secondes restantes`} style={{ ...bd, display: "flex", alignItems: "center", justifyContent: "center", width: U(96), height: U(96), minWidth: 56, minHeight: 56, borderRadius: U(6), border: `${U(8)} solid ${squareColor}`, boxSizing: "border-box", fontSize: F(44), fontWeight: 800, fontVariantNumeric: "tabular-nums", flex: "none" }}>{secs}</span>
+        )}
       </div>
-      <div className="flex shrink-0 flex-col items-center gap-[.8vmin] text-center">
-        <span className="font-bold text-soft text-[clamp(1rem,3.4vmin,2.2rem)]">{tb.track} {g.index + 1}/{g.total}</span>
-        {!summary && <h2 ref={headRef} tabIndex={-1} className="max-w-[min(72rem,94vw)] font-display text-[clamp(1.5rem,6.6vmin,4.6rem)] font-extrabold leading-[1.05] tracking-[-.02em] outline-none">{intro ? tb.listen : q.text}</h2>}
-        {g.skipped > 0 && <span role="status" className="rounded-full bg-card px-3 py-0.5 text-[clamp(.8rem,2vmin,1.3rem)] text-amber">{tb.skippedNote.replace("{n}", String(g.skipped))}</span>}
-      </div>
+      {g.skipped > 0 && <span role="status" style={{ alignSelf: "center", borderRadius: 999, background: "#271E5E", color: "#FFB43D", padding: `${U(2)} ${U(12)}`, fontSize: F(16) }}>{tb.skippedNote.replace("{n}", String(g.skipped))}</span>}
 
-      {intro && (
-        <div className="flex min-h-0 flex-1 flex-col items-center justify-center gap-[2vmin]">
-          <p className="text-center text-[clamp(1rem,3.2vmin,2.2rem)] text-soft">{tb.listenSub} {Math.max(0, Math.ceil(left / 1000))} s</p>
-          <Timer g={g} big part="bar" />
-          {plays && <SoundControls deck={deck} big />}
+      {summary ? <SpeedSummary view={view} g={g} /> : revealed && g.track ? (
+        <div style={{ flex: 1, minHeight: 0, display: "flex", alignItems: "center", justifyContent: "center", gap: U(56) }}>
+          <BigCover track={g.track} size={U(isPlayer ? 220 : 300)} radius={U(36)} />
+          <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-start", gap: U(8), minWidth: 0, width: `min(${U(520)}, 60%)` }}>
+            <span style={{ ...bd, borderRadius: 999, padding: `${U(4)} ${U(18)}`, fontSize: F(20), fontWeight: 800, background: finders.length ? "#C6FF3D" : "#FF5C9D", color: "#0F0B24" }}>{finders.length ? "Trouvé !" : "Personne n’a trouvé"}</span>
+            <p style={{ margin: 0, fontSize: F(26), fontWeight: 700, color: "#C4BCEE" }}>C’était…</p>
+            <h2 ref={headRef} tabIndex={-1} style={{ ...bd, margin: 0, fontSize: F(isPlayer ? 52 : 72), lineHeight: 1.02, fontWeight: 800, letterSpacing: "-.02em", outline: "none", overflowWrap: "anywhere" }}>{g.track.title}</h2>
+            <p style={{ ...bd, margin: 0, fontSize: F(40), fontWeight: 800, color: "#FF5C9D", overflowWrap: "anywhere" }}>{g.track.artist}</p>
+            {finders.length > 0 && (
+              <ol aria-label="Ceux qui ont trouvé" style={{ listStyle: "none", margin: `${U(8)} 0 0`, padding: 0, width: "100%", display: "grid", gap: U(8) }}>
+                {finders.slice(0, 3).map((r) => {
+                  const p = view.players.find((x) => x.playerId === r.playerId);
+                  if (!p) return null;
+                  return (
+                    <li key={r.playerId} style={{ display: "flex", alignItems: "center", gap: U(12), background: "#1B1540", borderRadius: 999, padding: `${U(8)} ${U(12)} ${U(8)} ${U(10)}`, minWidth: 0 }}>
+                      <Avatar seed={p.avatar} size={Math.round(40 * k * Math.max(0.5, Math.min(innerWidth / (tv ? 1280 : 1440), innerHeight / (tv ? 720 : 900))))} />
+                      <span style={{ ...bd, flex: 1, minWidth: 0, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap", fontSize: F(28), fontWeight: 800 }}>{p.pseudo}</span>
+                      <span style={{ fontSize: F(20), fontWeight: 700, color: "#C4BCEE", whiteSpace: "nowrap" }}>en {fmtSec(r.ms!)}</span>
+                      <span style={{ ...bd, background: "#C6FF3D", color: "#0F0B24", borderRadius: 999, padding: `${U(4)} ${U(14)}`, fontSize: F(22), fontWeight: 800 }}>+{gains[r.playerId] ?? 0}</span>
+                    </li>
+                  );
+                })}
+                {finders.length > 3 && <li style={{ fontSize: F(20), fontWeight: 700, color: "#C4BCEE", paddingLeft: U(12) }}>+ {finders.length - 3} autre{finders.length - 3 > 1 ? "s" : ""}</li>}
+              </ol>
+            )}
+          </div>
         </div>
-      )}
-
-      {listen && (
-        <>
-          <div className="min-h-[8vmin] flex-[0_1_22%]" role="img" aria-label={plays ? tb.listening : tb.listenOnScreen}><Equalizer active={deck.playing || !plays} /></div>
-          {plays && <SoundControls deck={deck} big />}
-        </>
-      )}
-
-      {revealed && !summary && g.track && (
-        <div className="flex shrink-0 items-center justify-center gap-[3vmin]">
-          <Cover track={g.track} size="clamp(7rem,22vmin,16rem)" />
-          <div className="grid min-w-0 gap-[.6vmin] text-left">
-            <p className="font-display text-[clamp(1.6rem,6vmin,4rem)] font-extrabold leading-[1.05]">{g.track.title}</p>
-            <p className="text-[clamp(1.1rem,3.6vmin,2.6rem)] font-bold text-soft">{g.track.artist}</p>
+      ) : (
+        <div style={{ flex: 1, minHeight: 0, display: "flex", alignItems: "center", justifyContent: "center", gap: U(56) }}>
+          <Vinyl size={U(isPlayer ? 220 : 316)} frac={frac} />
+          <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-start", gap: U(14), minWidth: 0, width: `min(${U(560)}, 58%)` }}>
+            <span style={{ ...bd, borderRadius: 999, padding: `${U(4)} ${U(18)}`, fontSize: F(20), fontWeight: 800, background: "#FF5C9D", color: "#0F0B24" }}>Extrait {g.index + 1}/{g.total}</span>
+            <h2 ref={headRef} tabIndex={-1} style={{ ...bd, margin: 0, fontSize: F(isPlayer ? 52 : 72), lineHeight: 1.02, fontWeight: 800, letterSpacing: "-.02em", outline: "none" }}>{heading}</h2>
+            <p style={{ margin: 0, fontSize: F(28), lineHeight: 1.3, color: "#C4BCEE" }}>{sub}</p>
+            {plays && <SoundControls deck={deck} big />}
           </div>
         </div>
       )}
-      {summary && <SpeedSummary view={view} g={g} />}
-      {isPlayer && revealed && !summary && (
-        <p role="status" className={`rounded-3xl p-3 text-center font-display text-xl font-extrabold ${g.correct ? "bg-lime text-ink" : "bg-pink text-ink"}`}>
-          {g.correct ? tb.right : tb.wrong} · +{gain} {tb.points}
-        </p>
+
+      {isPlayer && (listen || (revealed && !summary)) && (
+        <>
+          {revealed && <p role="status" style={{ ...bd, margin: 0, borderRadius: 24, padding: 12, textAlign: "center", fontSize: F(22), fontWeight: 800, background: g.correct ? "#C6FF3D" : "#FF5C9D", color: "#0F0B24", flex: "none" }}>{g.correct ? tb.right : tb.wrong} · +{gain} {tb.points}</p>}
+          <div style={{ flex: "none", height: "32%", display: "grid", gridTemplateColumns: "repeat(2,minmax(0,1fr))", gridAutoRows: "minmax(0,1fr)", gap: U(16) }}>
+            {q.choices.map((c, i) => (
+              <ChoiceCard key={i} i={i} c={c} g={g} big state={revealed ? "reveal" : g.iAnswered ? "locked" : "open"}
+                onClick={canAnswer ? () => { buzz(); conn.send({ t: "play.act", name: "answer", data: { choices: [i] } }); } : undefined} />
+            ))}
+          </div>
+        </>
       )}
-      {(listen || (revealed && !summary)) && (
-        <div className={`grid min-h-0 flex-1 auto-rows-fr gap-[1.6vmin] grid-cols-2`}>
-          {q.choices.map((c, i) => (
-            <ChoiceCard key={i} i={i} c={c} g={g} big state={revealed ? "reveal" : g.iAnswered ? "locked" : "open"}
-              onClick={canAnswer ? () => { buzz(); conn.send({ t: "play.act", name: "answer", data: { choices: [i] } }); } : undefined} />
-          ))}
+      {!isPlayer && listen && (
+        <div style={{ flex: "none", display: "flex", flexDirection: "column", alignItems: "center", gap: U(8) }}>
+          <div role="img" aria-label={plays ? tb.listening : tb.listenOnScreen} style={{ width: `min(${U(940)}, 100%)`, height: U(110) }}>
+            <div aria-hidden className={`eq ${deck.playing || !plays ? "eq-on" : ""}`} style={{ gap: U(8) }}>
+              {Array.from({ length: 28 }, (_, i) => <span key={i} className="eq-bar" style={{ background: EQ_COLORS[i % EQ_COLORS.length], flex: "1 1 0", maxWidth: U(26), animationDelay: `${(i * 97) % 700}ms`, animationDuration: `${520 + ((i * 53) % 480)}ms` }} />)}
+            </div>
+          </div>
+          <div style={{ display: "flex", alignItems: "center", gap: U(14), fontSize: F(22), fontWeight: 700, color: "#C4BCEE", minHeight: U(44) }}>
+            <span>{answeredPlayers.length === 0 ? "Personne n’a encore répondu" : `${g.answered}/${g.players} ${tb.answers}`}</span>
+            <span aria-hidden style={{ display: "flex", gap: U(6) }}>{answeredPlayers.slice(0, 8).map((p) => <Avatar key={p.playerId} seed={p.avatar} size={Math.max(24, Math.round(44 * k * Math.max(0.5, Math.min(innerWidth / (tv ? 1280 : 1440), innerHeight / (tv ? 720 : 900)))))} />)}</span>
+          </div>
         </div>
       )}
-      {isPlayer && g.iAnswered && listen && <p className="text-center text-soft">✓ {tb.yourAnswer} · {tb.waitOthers}</p>}
-      {isPlayer && canAnswer && <p className="text-center text-sm text-soft">{tb.pickOne}</p>}
+      {isPlayer && g.iAnswered && listen && <p style={{ margin: 0, textAlign: "center", color: "#C4BCEE" }}>✓ {tb.yourAnswer} · {tb.waitOthers}</p>}
     </div>
   );
+}
+
+/** Pochette (via le relais du serveur) ou carré neutre, aux dimensions de la maquette. */
+function BigCover({ track, size, radius }: { track: NonNullable<BlindViewData["track"]>; size: string; radius: string }) {
+  const [bad, setBad] = useState(false);
+  useEffect(() => setBad(false), [track.cover]);
+  return track.cover && !bad
+    ? <img src={track.cover} alt={`${tb.cover} : ${track.title}`} draggable={false} onError={() => setBad(true)} style={{ width: size, height: size, borderRadius: radius, objectFit: "cover", flex: "none", boxShadow: "0 0 0 3px #3A2F82" }} />
+    : <span role="img" aria-label={tb.coverNone} style={{ width: size, height: size, borderRadius: radius, background: "#271E5E", boxShadow: "0 0 0 3px #3A2F82", display: "grid", placeItems: "center", fontSize: 48, color: "#C4BCEE", flex: "none" }}>♪</span>;
 }
 
 // ---- Téléphone (salon) : 4 grandes formes, jamais d'audio ni de bonne réponse avant la révélation ------------------------------------
@@ -297,6 +362,7 @@ function PhoneBlind({ view, g, timerSlot }: { view: RoomView; g: BlindViewData; 
   const afterQ = g.phase === "reveal" || g.phase === "summary" || g.phase === "done";
   const open = isPlayer && listen && !g.iAnswered && !sent;
   const plays = playsAudio(view);
+  const mainScreen = view.mode !== "distance"; // en distanciel, ce téléphone est aussi l'écran principal : titre, artiste et votes après le chrono
   const counter = `${tb.track} ${g.index + 1}/${g.total}`;
   const pick = (i: number) => {
     if (!open) return;
@@ -308,8 +374,51 @@ function PhoneBlind({ view, g, timerSlot }: { view: RoomView; g: BlindViewData; 
   const svg = (children: React.ReactNode, stroke: string, w = 58) => <svg viewBox="0 0 24 24" width={w} height={w} fill="none" stroke={stroke} strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" className="[@media(max-height:560px)]:h-8 [@media(max-height:560px)]:w-8">{children}</svg>;
 
   if (!isPlayer) {
+    // Animateur (mode Host) : c'est lui qui joue l'extrait ; après l'écoute il voit le morceau et les votes.
     announce = "Aucune action pour le moment.";
-    body = <div className="flex flex-1 flex-col items-center justify-center gap-5 py-4 text-center"><h1 className="font-display text-[clamp(1.75rem,9vw,2.25rem)] font-extrabold leading-[1.1]">{intro ? tb.listen : counter}</h1><p className="text-lg text-soft">{plays ? tb.listenHere : tb.listenOnScreen}</p></div>;
+    body = (
+      <div className="flex min-h-0 flex-1 flex-col items-center justify-center gap-4 py-2 text-center">
+        <h1 className="font-display text-[clamp(1.75rem,9vw,2.25rem)] font-extrabold leading-[1.1]">{intro ? tb.listen : counter}</h1>
+        {g.track && afterQ && g.phase !== "summary" && <><Cover track={g.track} size="clamp(5rem,16dvh,9rem)" /><p className="break-words font-display text-xl font-extrabold">{g.track.title}</p><p className="font-bold text-pink">{g.track.artist}</p></>}
+        {!afterQ && <p className="text-lg text-soft">{plays ? tb.listenHere : tb.listenOnScreen}</p>}
+        {plays && <SoundControls deck={deck} />}
+      </div>
+    );
+  } else if (afterQ && !mainScreen && g.phase === "summary") {
+    announce = tb.speedTitle;
+    body = <PhoneSpeeds view={view} rows={g.speeds ?? []} title={tb.speedTitle} />;
+  } else if (afterQ && !mainScreen) {
+    const ok = !!g.correct;
+    const mine = (g.speeds ?? []).find((x) => x.playerId === view.you.playerId);
+    announce = `${ok ? tb.right : tb.wrong}${g.track ? ` ${g.track.title}, ${g.track.artist}` : ""}`;
+    body = (
+      <>
+        <div className="flex shrink-0 items-center gap-3.5">
+          {card(`${ok ? "bg-lime" : "bg-pink"} !h-14 !w-14`, svg(ok ? <path d="M5 12.5l4.5 4.5L19 7.5" /> : <path d="M6 6l12 12M18 6L6 18" />, "#0F0B24", 30))}
+          <div className="grid min-w-0">
+            <h1 className="font-display text-[28px] font-extrabold leading-[1.05]">{ok ? tb.right : tb.wrong}</h1>
+            <p className="flex flex-wrap items-baseline gap-x-2 text-base font-bold text-soft">
+              {mine && mine.ms !== null && <span className="font-display text-xl font-extrabold text-lime">{fmtSec(mine.ms)}</span>}
+              {mine && mine.ms === null && <span>{tb.noAnswer}</span>}
+              <span>+{g.gain ?? 0} {tb.points}</span>
+            </p>
+          </div>
+        </div>
+        {g.track && (
+          <div className="flex shrink-0 items-center gap-3.5">
+            <Cover track={g.track} size="clamp(4.5rem,13dvh,7rem)" />
+            <div className="grid min-w-0 gap-0.5">
+              <span className="text-sm font-bold text-soft">C’était…</span>
+              <p className="break-words font-display text-xl font-extrabold leading-[1.1]">{g.track.title}</p>
+              <p className="break-words text-base font-bold text-pink">{g.track.artist}</p>
+            </div>
+          </div>
+        )}
+        <div className="grid min-h-0 flex-1 auto-rows-fr grid-cols-1 content-start gap-2 overflow-y-auto landscape:sm:grid-cols-2">
+          {q.choices.map((c, i) => <ChoiceCard key={i} i={i} c={c} g={g} state="reveal" dense />)}
+        </div>
+      </>
+    );
   } else if (afterQ) {
     const ok = !!g.correct;
     const sp = g.speeds ?? [];
@@ -320,27 +429,19 @@ function PhoneBlind({ view, g, timerSlot }: { view: RoomView; g: BlindViewData; 
       <div className="flex flex-1 flex-col items-center justify-center gap-[18px] py-4 text-center">
         {card(ok ? "bg-lime" : "bg-pink", svg(ok ? <path d="M5 12.5l4.5 4.5L19 7.5" /> : <path d="M6 6l12 12M18 6L6 18" />, "#0F0B24"))}
         <h1 className="font-display text-[clamp(2rem,11vw,2.75rem)] font-extrabold leading-[1.05]">{ok ? tb.right : tb.wrong}</h1>
-        {ok && rank === 0 && <span className="inline-flex items-center gap-2 rounded-full bg-pink px-4 py-1.5 text-base font-extrabold text-ink"><svg viewBox="0 0 24 24" width="18" height="18" fill="#0F0B24" aria-hidden><path d="M13 2L5 13.5h6L10 22l9-12h-6z" /></svg>{tb.first}</span>}
+        {ok && rank === 0 && <span className="inline-flex items-center gap-2 rounded-full bg-lime px-4 py-1.5 text-base font-extrabold text-ink"><svg viewBox="0 0 24 24" width="18" height="18" fill="#0F0B24" aria-hidden><path d="M13 2L5 13.5h6L10 22l9-12h-6z" /></svg>{tb.first}</span>}
         {mine && (mine.ms === null ? <p className="text-lg font-bold text-soft">{tb.noAnswer}</p> : (
-          <p className="flex items-baseline justify-center gap-2">
+          <p className="flex items-baseline justify-center gap-2 leading-none">
             <span className="font-display text-[32px] font-extrabold leading-none text-lime">{fmtSec(mine.ms)}</span>
             {rank >= 0 && <span className="text-base font-bold text-soft">{rank === 0 ? "1er" : `${rank + 1}e`}</span>}
             <span className="text-base font-bold text-soft">+{g.gain ?? 0} {tb.points}</span>
           </p>))}
-        {g.track && <p className="max-w-full break-words text-base"><b className="font-display text-lg">{g.track.title}</b><br /><span className="text-soft">{g.track.artist}</span></p>}
+        <p className="text-base text-soft">{g.phase === "reveal" ? tb.answerOnScreen : tb.answerAtEnd}</p>
       </div>
     );
   } else if (g.iAnswered || sent) {
-    const ms = answeredAt.current !== null ? Math.max(0, answeredAt.current - g.startedAt) : null;
-    announce = tb.yourAnswer;
-    body = (
-      <div className="flex flex-1 flex-col items-center justify-center gap-[18px] py-4 text-center">
-        {card("bg-card", svg(HOURGLASS, "#C6FF3D", 52))}
-        <h1 className="font-display text-[clamp(2rem,11vw,2.75rem)] font-extrabold leading-[1.05]">{tb.yourAnswer}</h1>
-        {ms !== null && <p className="font-display text-[44px] font-extrabold leading-none text-lime">{fmtSec(ms)}</p>}
-        <p className="text-base text-soft">{tb.waitOthers} {g.answered}/{g.players}</p>
-      </div>
-    );
+    announce = `${tb.yourAnswer}. ${tb.waitOthers} ${g.answered}/${g.players}`;
+    body = <PhoneWait />;
   } else if (intro) {
     announce = `${counter}. ${tb.listen}`;
     body = (
@@ -366,13 +467,14 @@ function PhoneBlind({ view, g, timerSlot }: { view: RoomView; g: BlindViewData; 
       </>
     );
   }
-  const pill = isPlayer && listen ? <Timer g={g} part="circle" /> : null;
+  const waiting = isPlayer && listen && (g.iAnswered || sent); // maquette TelAttente : ni chrono ni barre
+  const pill = isPlayer && listen && !waiting ? <Timer g={g} part="circle" /> : null;
   return (
     <div className="flex min-h-full w-full flex-1 flex-col gap-3">
       {deck.element}
       <p className="sr-only" role="status" aria-live="polite">{announce}</p>
       {pill && (timerSlot ? createPortal(pill, timerSlot) : <div className="self-end">{pill}</div>)}
-      {isPlayer && (intro || listen || g.phase === "summary") && <Timer g={g} part="slim" />}
+      {isPlayer && !waiting && (intro || listen || (g.phase === "summary" && !mainScreen)) && <Timer g={g} part="slim" />}
       {body}
     </div>
   );

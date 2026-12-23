@@ -7,6 +7,7 @@ import { conn, useNet } from "./net";
 import { t } from "./i18n";
 import { COLORS, INK, SHAPE_PATHS, SHAPE_NAMES, fmtSec, quizStatus, tq, useCountdown, type QuizViewData } from "./pages/QuizView";
 import { GameView } from "./pages/GameView";
+import { ConfirmModal } from "./Modal";
 import { BLIND_THEMES } from "@salon/game-blindtest/meta";
 import { blindStatus } from "./pages/BlindTestView";
 
@@ -25,7 +26,8 @@ export const useTv = () => useContext(ScaleCtx);
 /** Valeur de `--u` en pixels (pour les calculs d'ajustement), identique à celle de la feuille de style. */
 function unitPx(tv: boolean): number {
   if (innerWidth < 768 || innerHeight <= 420) return 1;
-  return Math.max(0.3, Math.min(innerWidth / (tv ? 1280 : 1440), innerHeight / (tv ? 720 : 900)));
+  const s = Math.min(innerWidth / (tv ? 1280 : 1440), innerHeight / (tv ? 720 : 900));
+  return Math.max(0.3, tv ? s : Math.min(s, 0.18 + 0.82 * s));
 }
 
 /** Noms affichables des jeux ; un jeu inconnu s'affiche par son identifiant. */
@@ -63,8 +65,8 @@ function JoinHeader({ view }: { view: RoomView }) {
   const tv = useTv();
   const qr = useQr(`${location.origin}/play/${view.code}`, 400);
   const z = tv
-    ? { r: 24, pad: [8, 14, 8, 22], gap: 18, p1: 18, p2: 15, m2: 2, tw: 44, th: 56, tr: 12, tf: 38, tg: 6, q: 88, qr: 12, qp: 6 }
-    : { r: 28, pad: [12, 20, 12, 28], gap: 28, p1: 20, p2: 16, m2: 4, tw: 56, th: 70, tr: 14, tf: 48, tg: 10, q: 104, qr: 16, qp: 7 };
+    ? { r: 24, pad: [8, 14, 8, 22], gap: 18, p1: 18, p2: 15, m2: 2, tw: 44, th: 56, tr: 12, tf: 38, tg: 6, q: 64, qr: 10, qp: 4 }
+    : { r: 28, pad: [12, 20, 12, 28], gap: 28, p1: 20, p2: 16, m2: 4, tw: 56, th: 70, tr: 14, tf: 48, tg: 10, q: 80, qr: 14, qp: 5 };
   return (
     <header style={{ alignSelf: "center", maxWidth: "100%", boxSizing: "border-box", display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "center", gap: u(z.gap), background: "#1B1540", borderRadius: u(z.r), padding: z.pad.map((n) => u(n)).join(" "), flex: "none" }}>
       <div style={{ minWidth: 0 }}>
@@ -88,7 +90,12 @@ function Pills({ view }: { view: RoomView }) {
   const [ref, box] = useBox<HTMLUListElement>();
   const n = view.players.length;
   const base = unitPx(tv);
-  const z = tv ? { w: 220, av: 56, f: 28, gap: 12, pad: [8, 20, 8, 8], crown: 24, h: 72 } : { w: 282, av: 96, f: 38, gap: 18, pad: [12, 28, 12, 12], crown: 34, h: 120 };
+  const z0 = tv ? { w: 220, av: 56, f: 28, gap: 12, pad: [8, 20, 8, 8], crown: 24, h: 72 } : { w: 282, av: 90, f: 34, gap: 16, pad: [12, 26, 12, 12], crown: 30, h: 114 };
+  // la pastille s'élargit pour que le plus long pseudo tienne en entier (jamais de « Basti… »)
+  const longest = Math.min(16, Math.max(0, ...view.players.map((p) => p.pseudo.length)));
+  const z = { ...z0, w: Math.max(z0.w, Math.ceil(z0.av + z0.gap + z0.pad[1]! + z0.pad[3]! + longest * z0.f * 0.52)) };
+  const canKick = view.you.role === "host";
+  const [target, setTarget] = useState<{ playerId: string; pseudo: string } | null>(null);
   let k = 1;
   if (box.w && box.h && n) {
     for (k = 1; k > 0.3; k -= 0.05) {
@@ -104,13 +111,20 @@ function Pills({ view }: { view: RoomView }) {
       {n === 0 && <p role="status" style={{ margin: "auto", fontSize: fz(30), color: "#C4BCEE", textAlign: "center" }}>{t.waitingPlayers}</p>}
       <ul ref={ref} aria-label={t.players} style={{ listStyle: "none", margin: 0, padding: 0, flex: n ? 1 : "none", minHeight: 0, overflow: "hidden", display: "flex", flexWrap: "wrap", alignContent: "center", justifyContent: "center", gap: s(20) }}>
         {view.players.map((p) => (
-          <li key={p.playerId} title={p.pseudo} className="pop-in" style={{ display: "flex", alignItems: "center", gap: s(z.gap), width: s(z.w), boxSizing: "border-box", background: "#271E5E", borderRadius: 999, padding: `${s(z.pad[0]!)}px ${s(z.pad[1]!)}px ${s(z.pad[2]!)}px ${s(z.pad[3]!)}px`, minWidth: 0, opacity: p.present ? 1 : 0.75, outline: p.present ? undefined : `2px dashed #8E84D6`, outlineOffset: -2 }}>
+          <li key={p.playerId} title={p.pseudo} className="pop-in" style={{ position: "relative", display: "flex", alignItems: "center", gap: s(z.gap), width: s(z.w), boxSizing: "border-box", background: "#271E5E", borderRadius: 999, padding: `${s(z.pad[0]!)}px ${s(z.pad[1]!)}px ${s(z.pad[2]!)}px ${s(z.pad[3]!)}px`, minWidth: 0, opacity: p.present ? 1 : 0.75, outline: p.present ? undefined : `2px dashed #8E84D6`, outlineOffset: -2 }}>
             <Avatar seed={p.avatar} size={Math.round(s(z.av))} />
             <span style={{ ...display, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap", fontSize: Math.max(12, s(z.f)), fontWeight: 800, minWidth: 0, flex: 1 }}>{p.pseudo}{!p.present && <span className="sr-only"> ({t.absent})</span>}</span>
             {view.hostId === p.playerId && <span role="img" aria-label="Hôte" style={{ display: "flex", flex: "none" }}><Crown size={Math.round(s(z.crown))} /></span>}
+            {canKick && p.playerId !== view.you.playerId && <button type="button" onClick={() => setTarget(p)} aria-label={`${t.kick} ${p.pseudo}`} title={`${t.kick} ${p.pseudo}`} style={{ position: "absolute", inset: 0, borderRadius: 999, border: 0, background: "transparent", cursor: "pointer" }} />}
           </li>
         ))}
       </ul>
+      {target && (
+        <ConfirmModal title={t.kickTitle} confirmLabel={`${t.kick} ${target.pseudo}`} cancelLabel={t.cancel} danger
+          onCancel={() => setTarget(null)} onConfirm={() => { conn.send({ t: "host.kick", playerId: target.playerId }); setTarget(null); }}>
+          <p style={{ margin: 0 }}>{t.kickText.replace("{name}", target.pseudo)}</p>
+        </ConfirmModal>
+      )}
     </div>
   );
 }
@@ -200,10 +214,10 @@ function Choice({ i, n, c, g, state, checked, onClick }: { i: number; n: number;
         <span aria-hidden style={{ width: u(40), height: u(40), minWidth: 22, minHeight: 22, flex: "none", borderRadius: u(8), border: `${u(4)} solid currentColor`, display: "grid", placeItems: "center", background: checked ? "#0F0B24" : "transparent", color: checked ? "#F6F3FF" : "inherit", fontSize: fz(28) }}>{checked ? "✓" : ""}</span>
       )}
       {c.image && <img src={c.image} alt="" draggable={false} style={{ height: "78%", maxWidth: "40%", objectFit: "contain", flex: "none", borderRadius: u(16) }} />}
-      {c.text && <span style={{ minWidth: 0, flex: 1, overflow: "hidden", display: "-webkit-box", WebkitLineClamp: 3, WebkitBoxOrient: "vertical", lineHeight: 1.1, overflowWrap: "anywhere" }}>{c.text}</span>}
+      {c.text && <span style={{ minWidth: 0, flex: revealed ? "0 1 auto" : 1, overflow: "hidden", display: "-webkit-box", WebkitLineClamp: 3, WebkitBoxOrient: "vertical", lineHeight: 1.1, overflowWrap: "anywhere" }}>{c.text}</span>}
       {revealed && right && <span aria-hidden style={{ fontSize: fz(46), flex: "none" }}>✓</span>}
       {revealed && count !== undefined && (
-        <span aria-hidden style={{ marginLeft: "auto", flex: "none", display: "flex", alignItems: "center", justifyContent: "center", minWidth: u(72), height: u(72), borderRadius: 999, background: "rgba(15,11,36,.35)", fontSize: fz(40), padding: `0 ${u(20)}`, color: "#fff", fontVariantNumeric: "tabular-nums" }}>{count}</span>
+        <span aria-hidden style={{ marginLeft: "auto", flex: "none", display: "flex", alignItems: "center", justifyContent: "center", minWidth: u(110), height: u(70), boxSizing: "border-box", borderRadius: 999, background: right ? "rgba(15,11,36,.35)" : "rgba(15,11,36,.35)", fontSize: fz(36), padding: `0 ${u(20)}`, color: "#fff", fontVariantNumeric: "tabular-nums" }}>{count}</span>
       )}
     </>
   );
@@ -328,7 +342,7 @@ function StageResults({ view }: { view: RoomView }) {
   const podium = rows.slice(0, 3);
   const podH = tv ? [250, 330, 190] : [287, 379, 218];
   const pod = [[podium[1], 2, "#3DDCFF", podH[0]!], [podium[0], 1, "#C6FF3D", podH[1]!], [podium[2], 3, "#FFB43D", podH[2]!]] as const;
-  const th: CSSProperties = { fontWeight: 700, textAlign: "right", padding: 0 };
+  const th: CSSProperties = { fontWeight: 700, textAlign: "right", padding: 0, fontSize: fs(17) };
   const slim = cols >= 3; // colonnes étroites : on garde rang, joueur, total
   const chunks = Array.from({ length: cols }, (_, c) => rows.slice(c * perCol, (c + 1) * perCol));
   return (
@@ -339,7 +353,7 @@ function StageResults({ view }: { view: RoomView }) {
           {chunks.map((chunk, c) => (
           <table key={c} style={{ flex: 1, minWidth: 0, width: "100%", tableLayout: "fixed", borderCollapse: "separate", borderSpacing: `0 ${s(8)}px`, textAlign: "left", fontSize: fs(24) }}>
             <colgroup><col style={{ width: s(70) }} /><col />{rights && !slim && <col style={{ width: s(130) }} />}{!slim && <col style={{ width: s(150) }} />}<col style={{ width: s(130) }} /></colgroup>
-            <thead style={{ fontSize: fs(15), color: "#C4BCEE" }}>
+            <thead style={{ color: "#C4BCEE" }}>
               <tr>
                 <th scope="col" style={{ ...th, textAlign: "left", paddingLeft: s(20) }}>Rang</th>
                 <th scope="col"><span className="sr-only">Joueur</span></th>
@@ -362,7 +376,7 @@ function StageResults({ view }: { view: RoomView }) {
                         <span title={p.pseudo} style={{ minWidth: 0, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>{p.pseudo}</span>
                       </span>
                     </td>
-                    {rights && !slim && <td style={{ ...cell, textAlign: "right", opacity: 0.9 }}>{rights[p.playerId] ?? 0}/{qv?.total}</td>}
+                    {rights && !slim && <td style={{ ...cell, textAlign: "right" }}>{rights[p.playerId] ?? 0}/{qv?.total}</td>}
                     {!slim && <td style={{ ...cell, textAlign: "right" }}>+{local[p.playerId] ?? 0}</td>}
                     <td style={{ ...cell, ...display, textAlign: "right", paddingRight: s(24), borderRadius: "0 999px 999px 0", fontSize: fs(30), fontWeight: 800 }}>{p.score}</td>
                   </tr>
@@ -406,12 +420,26 @@ function Answered({ view, g }: { view: RoomView; g: QuizViewData }) {
   );
 }
 
-/** Catégories « Netflix » regroupant les thèmes réels du quiz (assistant de l'hôte et écran principal). */
+/** Catégories « Netflix » regroupant les thèmes réels du quiz (assistant de l'hôte et écran principal). `""` = « Mélange » (tous les thèmes). */
 export const CATEGORIES: { name: string; ids: string[] }[] = [
-  { name: "Populaires", ids: ["culture-generale", "culture-pop"] },
-  { name: "Culture et loisirs", ids: ["geographie"] },
-  { name: "Sciences et nature", ids: ["sciences", "animaux"] },
+  { name: "Populaires", ids: ["culture-generale-plus", "films", "musique", "sport", ""] },
+  { name: "Culture et loisirs", ids: ["histoire-monde", "geographie-monde", "gastronomie", "jeux-video", "litterature", "histoire-france", "geographie", "langue-francaise", "mythologie", "art-peinture", "series", "animes", "annees-80-90-2000", "europe-capitales", "culture-pop"] },
+  { name: "Sciences et nature", ids: ["sciences-nature", "espace", "animaux-monde", "corps-humain", "tech-internet", "sciences", "animaux"] },
 ];
+export interface ThemeItem { id: string; name: string; emoji: string; color: string }
+/** Rangées de thèmes du quiz (la tuile « Mélange » est en dernier de « Populaires », comme la maquette) ; thèmes hors catégorie dans « Autres ». */
+export function quizThemeRows(match: (name: string) => boolean = () => true): { name: string; items: ThemeItem[] }[] {
+  const item = (th: (typeof THEMES)[number]): ThemeItem => ({ id: th.id, name: th.name, emoji: th.emoji, color: hueColor(th.hue) });
+  const mix: ThemeItem = { id: "", name: "Mélange", emoji: "🎲", color: "#C6FF3D" };
+  const rows = CATEGORIES.map((c) => ({
+    name: c.name,
+    items: c.ids.map((id) => (id === "" ? mix : THEMES.find((th) => th.id === id) && item(THEMES.find((th) => th.id === id)!))).filter((x): x is ThemeItem => !!x && match(x.name)),
+  }));
+  const known = new Set(CATEGORIES.flatMap((x) => x.ids));
+  const other = THEMES.filter((th) => !known.has(th.id) && match(th.name)).map(item);
+  if (other.length) rows.push({ name: "Autres", items: other });
+  return rows.filter((r) => r.items.length > 0);
+}
 
 /**
  * Annonce à tout le monde que l'hôte est dans son assistant (jeu / thème) : `host.choosing`, un envoi par changement réel.
@@ -447,42 +475,46 @@ function Choosing({ view }: { view: RoomView }) {
     { id: "quiz", name: "Quiz", desc: "Des questions par thème, le plus rapide marque.", bg: "#5B3FD6", fg: "#fff", chip: "rgba(255,255,255,.2)", icon: "M9 9a3 3 0 1 1 4.5 2.6c-1 .6-1.5 1.2-1.5 2.4M12 18h.01" },
     { id: "blindtest", name: "Blind test", desc: "Retrouve le titre et l’artiste avant les autres.", bg: "#FF5C9D", fg: "#0F0B24", chip: "rgba(15,11,36,.15)", icon: "M9 18V6l10-2v12M6.5 15.5a2.5 2.5 0 1 0 .01 0M16.5 13.5a2.5 2.5 0 1 0 .01 0" },
     { id: "uyw", name: "Use Your Words", desc: "Écris ta réponse la plus drôle, le groupe vote.", bg: "#3DDCFF", fg: "#0F0B24", chip: "rgba(15,11,36,.15)", icon: "M4 5h16v11H10l-5 4v-4H4z" },
-    { id: "demo", name: "Démo buzz", desc: "Teste le buzzer sur vos téléphones.", bg: "#271E5E", fg: "#F6F3FF", chip: "rgba(255,255,255,.14)", icon: "M12 4a8 8 0 1 0 .01 0M12 9a3 3 0 1 0 .01 0" },
   ];
+  const selId = view.selectedGame && view.selectedGame !== "demo" ? view.selectedGame : "quiz"; // la démo n'est jamais présélectionnée
   const rawTheme = c.theme ?? "";
   const blind = rawTheme.startsWith("bt:"); // thème d'un blind test (préfixe « bt: » posé par l'assistant de l'hôte)
   const themeId = blind ? rawTheme.slice(3) : rawTheme;
-  const rows: { name: string; items: { id: string; name: string; emoji: string; hue: number }[] }[] = blind
-    ? [{ name: "Blind test", items: BLIND_THEMES }]
-    : CATEGORIES.map((cat) => ({ name: cat.name, items: THEMES.filter((th) => cat.ids.includes(th.id)) }));
-  const known = new Set(CATEGORIES.flatMap((x) => x.ids));
-  const other = THEMES.filter((th) => !known.has(th.id));
-  if (!blind && other.length) rows.push({ name: "Autres", items: other });
-  const tile = (key: string, name: string, emoji: string, color: string, on: boolean) => (
-    <li key={key} aria-current={on ? "true" : undefined} style={{ position: "relative", boxSizing: "border-box", flex: "none", width: u(186), minWidth: 120, height: u(84), minHeight: 56, borderRadius: u(20), padding: `0 ${u(16)}`, overflow: "hidden", display: "flex", flexDirection: "column", justifyContent: "center",
-      background: on ? "#C6FF3D" : `linear-gradient(135deg, ${color}66 0%, #271E5E 70%)`, color: on ? "#0F0B24" : "#F6F3FF" }}>
-      <span aria-hidden style={{ position: "absolute", right: u(-6), bottom: u(-14), fontSize: `max(36px, ${u(64)})`, lineHeight: 1, opacity: 0.95, transform: "rotate(-12deg)", filter: "drop-shadow(0 4px 6px rgba(0,0,0,.35))" }}>{emoji}</span>
-      {on && <span aria-hidden style={{ position: "absolute", left: u(10), top: u(8), width: u(26), height: u(26), minWidth: 18, minHeight: 18, borderRadius: "50%", background: "#0F0B24", color: "#C6FF3D", display: "grid", placeItems: "center", fontSize: fz(16), fontWeight: 800 }}>✓</span>}
-      <span style={{ ...display, position: "relative", maxWidth: "70%", fontSize: fz(22), lineHeight: 1.1, fontWeight: 800, overflowWrap: "anywhere" }}>{name}{on && <span className="sr-only"> (choisi)</span>}</span>
+  const allRows = blind
+    ? [{ name: "Blind test", items: BLIND_THEMES.map((th): ThemeItem => ({ id: th.id, name: th.name, emoji: th.emoji, color: hueColor(th.hue) })) }]
+    : quizThemeRows();
+  // 3 rangées visibles de 5 tuiles (maquette) : la fenêtre suit le thème choisi par l'hôte
+  const selRow = Math.max(0, allRows.findIndex((r) => r.items.some((x) => x.id === themeId)));
+  const firstRow = Math.max(0, Math.min(selRow - 2, allRows.length - 3));
+  const rows = allRows.slice(firstRow, firstRow + 3).map((r) => {
+    const at = r.items.findIndex((x) => x.id === themeId);
+    const from = at > 4 ? at - 4 : 0;
+    return { name: r.name, items: r.items.slice(from, from + 5) };
+  });
+  const tile = (it: ThemeItem, on: boolean) => (
+    <li key={it.id || "mix"} aria-current={on ? "true" : undefined} style={{ position: "relative", boxSizing: "border-box", minWidth: 0, height: u(84), minHeight: 56, borderRadius: u(20), padding: `0 ${u(16)}`, overflow: "hidden", display: "flex", flexDirection: "column", justifyContent: "center",
+      background: on ? "#C6FF3D" : `linear-gradient(135deg, ${it.color}66 0%, #271E5E 70%)`, color: on ? "#0F0B24" : "#F6F3FF" }}>
+      <span aria-hidden style={{ position: "absolute", right: u(-6), bottom: u(-14), fontSize: `max(36px, ${u(64)})`, lineHeight: 1, opacity: 0.95, transform: "rotate(-12deg)", filter: "drop-shadow(0 4px 6px rgba(0,0,0,.35))" }}>{it.emoji}</span>
+      <span style={{ ...display, position: "relative", maxWidth: "100%", fontSize: fz(20), lineHeight: 1.1, fontWeight: 800, overflowWrap: "break-word" }}>{it.name}{on && <span className="sr-only"> (choisi)</span>}</span>
     </li>
   );
   return (
-    <div style={{ position: "fixed", inset: 0, zIndex: 50, display: "flex", alignItems: "center", justifyContent: "center", background: "rgba(15,11,36,.78)", padding: u(12), boxSizing: "border-box" }}>
+    <div style={{ position: "fixed", inset: 0, zIndex: 50, display: "flex", alignItems: "center", justifyContent: "center", background: "#0F0B24", padding: u(12), boxSizing: "border-box" }}>
       <p role="status" aria-live="polite" className="sr-only">{theme ? `L’hôte choisit le thème : ${(blind ? BLIND_THEMES : THEMES).find((x) => x.id === themeId)?.name ?? tq.allThemes}` : "L’hôte choisit le jeu"}</p>
-      <section aria-label="L’hôte choisit" style={{ display: "flex", flexDirection: "column", gap: u(14), boxSizing: "border-box", width: `min(${u(1040)}, 100%)`, height: `min(${u(624)}, 94dvh)`, background: "#1B1540", borderRadius: u(44), padding: `${u(28)} ${u(36)}`, boxShadow: "0 0 0 3px #3A2F82", overflow: "hidden" }}>
-        <ol aria-label="Étapes" style={{ display: "flex", gap: u(10), margin: 0, padding: 0, listStyle: "none", flex: "none" }}>{chip(1, "Jeu", theme ? "done" : "active")}{chip(2, "Thème", theme ? "active" : "todo")}</ol>
-        <h2 style={{ ...display, margin: 0, fontSize: fz(theme ? 40 : 44), lineHeight: 1.1, fontWeight: 800, flex: "none" }}>{theme ? (blind ? "Blind test : choisis un thème" : "Quiz : choisis un thème") : "Choisis le jeu"}</h2>
+      <section aria-label="L’hôte choisit" style={{ display: "flex", flexDirection: "column", gap: u(14), boxSizing: "border-box", width: `min(${u(1040)}, 100%)`, minHeight: `min(${u(624)}, 94dvh)`, maxHeight: "94dvh", background: "#1B1540", borderRadius: u(44), padding: `${u(28)} ${u(36)}`, boxShadow: "0 0 0 3px #3A2F82", overflow: "hidden" }}>
+        <ol aria-label="Étapes" style={{ display: "flex", gap: u(10), margin: 0, padding: 0, listStyle: "none", flex: "none" }}>{chip(1, "Jeu", theme ? "done" : "active")}{chip(2, blind ? "Playlist" : "Thème", theme ? "active" : "todo")}</ol>
+        {!(theme && blind) && <h2 style={{ ...display, margin: 0, fontSize: fz(theme ? 40 : 44), lineHeight: 1.1, fontWeight: 800, flex: "none" }}>{theme ? "Quiz : choisis un thème" : "Choisis le jeu"}</h2>}
         {!theme ? (
           <ul style={{ flex: 1, minHeight: 0, margin: 0, padding: 0, listStyle: "none", display: "grid", gridTemplateColumns: "repeat(2,minmax(0,1fr))", gridTemplateRows: "repeat(2,minmax(0,1fr))", gap: u(16) }}>
             {games.map((g) => {
-              const sel = view.selectedGame === g.id, avail = view.games.includes(g.id);
+              const sel = selId === g.id;
               return (
-                <li key={g.id} style={{ position: "relative", boxSizing: "border-box", borderRadius: u(32), padding: `${u(22)} ${u(26)}`, display: "flex", alignItems: "center", gap: u(20), background: g.bg, color: g.fg, opacity: avail ? 1 : 0.55, boxShadow: sel ? "0 0 0 5px #C6FF3D" : "none", minHeight: 0, overflow: "hidden" }}>
+                <li key={g.id} style={{ position: "relative", boxSizing: "border-box", borderRadius: u(32), padding: `${u(22)} ${u(26)}`, display: "flex", alignItems: "center", gap: u(20), background: g.bg, color: g.fg, gridColumn: g.id === "uyw" ? "1 / -1" : undefined, boxShadow: sel ? "0 0 0 5px #C6FF3D" : "none", minHeight: 0, overflow: "hidden" }}>
                   <span aria-hidden style={{ width: u(60), height: u(60), minWidth: 36, minHeight: 36, borderRadius: "50%", background: g.chip, display: "flex", alignItems: "center", justifyContent: "center", flex: "none" }}>
                     <svg viewBox="0 0 24 24" fill="none" stroke={g.fg} strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" style={{ width: u(34), height: u(34), minWidth: 18, minHeight: 18 }}><path d={g.icon} /></svg>
                   </span>
                   <div style={{ minWidth: 0 }}>
-                    <div style={{ ...display, fontSize: fz(36), lineHeight: 1.1, fontWeight: 800 }}>{g.name}{!avail && " · bientôt"}{sel && <span className="sr-only"> (choisi)</span>}</div>
+                    <div style={{ ...display, fontSize: fz(36), lineHeight: 1.1, fontWeight: 800 }}>{g.name}{sel && <span className="sr-only"> (choisi)</span>}</div>
                     <div style={{ marginTop: u(4), fontSize: fz(18), lineHeight: 1.3, fontWeight: 500 }}>{g.desc}</div>
                   </div>
                   {sel && <span aria-hidden style={{ position: "absolute", right: u(16), top: u(16), width: u(40), height: u(40), minWidth: 24, minHeight: 24, borderRadius: "50%", background: "#C6FF3D", color: "#0F0B24", display: "grid", placeItems: "center", fontWeight: 800, fontSize: fz(22) }}>✓</span>}
@@ -490,14 +522,45 @@ function Choosing({ view }: { view: RoomView }) {
               );
             })}
           </ul>
+        ) : blind ? (
+          <div style={{ flex: 1, minHeight: 0, display: "flex", flexDirection: "column", gap: u(14), overflow: "hidden" }}>
+            <div style={{ display: "flex", alignItems: "center", gap: u(24) }}>
+              <svg aria-hidden viewBox="0 0 320 320" style={{ width: u(128), height: u(128), flex: "none" }}>
+                <circle cx="160" cy="160" r="157" fill="#0F0B24" stroke="#3A2F82" strokeWidth="6" />
+                {[138, 118, 98, 78].map((r) => <circle key={r} cx="160" cy="160" r={r} fill="none" stroke="#271E5E" strokeWidth="2" />)}
+                <circle cx="160" cy="160" r="54" fill="#FF5C9D" /><circle cx="160" cy="160" r="7" fill="#0F0B24" />
+              </svg>
+              <div style={{ minWidth: 0 }}>
+                <h2 style={{ ...display, margin: 0, fontSize: fz(52), lineHeight: 1.05, fontWeight: 800 }}>Blind test</h2>
+                <p style={{ margin: `${u(6)} 0 0`, fontSize: fz(22), color: "#C4BCEE" }}>{themeId ? (BLIND_THEMES.find((x) => x.id === themeId)?.name ?? tq.allThemes) : "Mélange"} · 15 extraits · trouve la bonne réponse le premier</p>
+              </div>
+            </div>
+            <ul style={{ display: "grid", gridTemplateColumns: "repeat(3,minmax(0,1fr))", gap: u(16), margin: 0, padding: 0, listStyle: "none" }}>
+              {([["15", "extraits par partie", "#C6FF3D"], ["1er", "à trouver gagne le plus", "#FF5C9D"], ["1000", "pts max, jusqu’à 500 pour le plus lent", "#FFB43D"]] as const).map(([big, small, col]) => (
+                <li key={big} style={{ background: "#271E5E", borderRadius: u(24), padding: `${u(14)} ${u(22)}` }}>
+                  <div style={{ ...display, fontSize: fz(48), lineHeight: 1.05, fontWeight: 800, color: col }}>{big}</div>
+                  <div style={{ marginTop: u(4), fontSize: fz(18), fontWeight: 600, color: "#C4BCEE", lineHeight: 1.25 }}>{small}</div>
+                </li>
+              ))}
+            </ul>
+            <p style={{ margin: 0, fontSize: fz(20), fontWeight: 700 }}>Comment les joueurs répondent</p>
+            <div style={{ display: "flex", alignItems: "center", gap: u(16), background: "#C6FF3D", color: "#0F0B24", borderRadius: u(24), padding: `${u(14)} ${u(24)}` }}>
+              <span aria-hidden style={{ width: u(52), height: u(52), minWidth: 32, minHeight: 32, borderRadius: "50%", background: "rgba(15,11,36,.15)", display: "grid", placeItems: "center", flex: "none" }}>
+                <svg viewBox="0 0 24 24" fill="none" stroke="#0F0B24" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" style={{ width: u(28), height: u(28), minWidth: 16, minHeight: 16 }}><rect x="7" y="2" width="10" height="20" rx="2" /><path d="M11 18h2" /></svg>
+              </span>
+              <div>
+                <div style={{ ...display, fontSize: fz(30), lineHeight: 1.1, fontWeight: 800 }}>Sur le téléphone</div>
+                <div style={{ fontSize: fz(18), fontWeight: 500 }}>Choisis le bon titre parmi 4 propositions</div>
+              </div>
+            </div>
+          </div>
         ) : (
           <div style={{ flex: 1, minHeight: 0, display: "flex", flexDirection: "column", gap: u(10), overflow: "hidden" }}>
-            {rows.map((r, k) => (
+            {rows.map((r) => (
               <section key={r.name} aria-label={r.name} style={{ display: "flex", flexDirection: "column", gap: u(6), minHeight: 0 }}>
-                <h3 style={{ ...display, margin: 0, fontSize: fz(21), fontWeight: 800 }}>{r.name}</h3>
-                <ul style={{ display: "flex", gap: u(12), margin: `0 ${u(-36)} 0 0`, padding: 0, listStyle: "none", overflow: "hidden" }}>
-                  {k === 0 && tile("mix", tq.allThemes, "🎲", "#C6FF3D", themeId === "")}
-                  {r.items.map((th) => tile(th.id, th.name, th.emoji, hueColor(th.hue), themeId === th.id))}
+                <h3 style={{ ...display, margin: 0, fontSize: fz(21), lineHeight: 1.2, fontWeight: 800 }}>{r.name}</h3>
+                <ul style={{ display: "grid", gridTemplateColumns: "repeat(5,minmax(0,1fr))", gap: u(12), margin: 0, padding: 0, listStyle: "none" }}>
+                  {r.items.map((it) => tile(it, themeId === it.id))}
                 </ul>
               </section>
             ))}
@@ -524,14 +587,15 @@ export function StageRoom({ view, status, children }: { view: RoomView; status: 
     return () => removeEventListener("resize", on);
   }, []);
   let left: ReactNode;
-  if (view.phase === "playing" && blind) left = blindStatus(view);
+  if (view.phase === "playing" && blind) left = (view.game?.view as { phase?: string } | undefined)?.phase === "reveal" ? "Extrait suivant : l’hôte décide" : blindStatus(view);
   else if (view.phase === "playing" && quiz && g) {
     const st = quizStatus(view);
     left = g.phase === "question" ? <Answered view={view} g={g} /> : st;
   } else if (view.phase === "results") left = t.results;
   else if (view.phase === "playing") left = view.selectedGame ? gameLabel(view.selectedGame) : "";
   else left = view.selectedGame ? `Jeu choisi : ${gameLabel(view.selectedGame)}` : t.waitingForChoice;
-  const tvQuizPlaying = tv && view.phase === "playing" && quiz && !!g; // TvJeu : pas de barre du bas
+  const bphase = blind ? (view.game?.view as { phase?: string } | undefined)?.phase : undefined;
+  const tvQuizPlaying = tv && view.phase === "playing" && ((quiz && !!g) || (blind && bphase !== "reveal")); // TvJeu / TvBtEcoute : pas de barre du bas
   return (
     <ScaleCtx.Provider value={tv}>
       <main className={tv ? undefined : "u-host"} style={{ height: "100dvh", width: "100%", boxSizing: "border-box", display: "flex", flexDirection: "column", gap: u(16), overflow: "hidden", background: "#0F0B24", color: "#F6F3FF",
@@ -541,7 +605,7 @@ export function StageRoom({ view, status, children }: { view: RoomView; status: 
         {view.phase === "playing" && (quiz ? <StageQuiz view={view} /> : <div style={{ flex: 1, minHeight: 0, display: "flex", justifyContent: "center" }}><GameView view={view} big /></div>)}
         {view.phase === "results" && <StageResults view={view} />}
         {view.phase === "lobby" && view.choosing && !isHost && <Choosing view={view} />}
-        {tvQuizPlaying ? <p role="status" aria-live="polite" className="sr-only">{g!.phase === "intro" ? `${tq.question} ${g!.index + 1}/${g!.total} : ${g!.question.text}` : quizStatus(view)}</p>
+        {tvQuizPlaying ? <p role="status" aria-live="polite" className="sr-only">{quiz && g ? (g.phase === "intro" ? `${tq.question} ${g.index + 1}/${g.total} : ${g.question.text}` : quizStatus(view)) : blindStatus(view)}</p>
           : <Bar view={view} left={left} note={tv && view.phase === "results" ? "L’hôte revient au lobby depuis son écran" : undefined}>{children}</Bar>}
       </main>
     </ScaleCtx.Provider>

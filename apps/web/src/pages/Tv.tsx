@@ -39,9 +39,8 @@ export function Tv() {
             <span className="sr-only">{`Code d'association ${pairing.code.split("").join(" ")}`}</span>
             {digits(pairing.code.slice(0, 3))}<span aria-hidden style={{ width: u(20) }} />{digits(pairing.code.slice(3))}
           </p>
-          <p style={{ margin: 0, fontSize: `max(15px, ${u(20)})`, color: "#C4BCEE" }}>{t.tvPairExpires}</p>
         </div>
-        {qr && <img src={qr} alt="QR code d'association" style={{ position: "relative", width: `max(180px, ${u(320)})`, height: `max(180px, ${u(320)})`, imageRendering: "pixelated", flex: "none", transform: "rotate(3deg)", background: "#fff", borderRadius: u(36), padding: u(20), boxSizing: "border-box", boxShadow: `0 0 0 ${u(10)} #0F0B24` }} />}
+        {qr && <img src={qr} alt="QR code d'association" style={{ position: "relative", width: `max(180px, ${u(300)})`, height: `max(180px, ${u(300)})`, imageRendering: "pixelated", flex: "none", transform: "rotate(3deg)", background: "#fff", borderRadius: u(36), padding: u(20), boxSizing: "border-box", boxShadow: `0 0 0 ${u(10)} #0F0B24` }} />}
       </main>
     );
   }
