@@ -5,7 +5,7 @@
 ## Installer
 1. Panneau admin → **Nests** → **Import Egg** → choisir `egg-salon-game.json`.
 2. Créer un serveur avec cet egg et une allocation `IP:port`.
-3. Renseigner `Dépôt Git` (et `Jeton d'accès Git` si privé), ou envoyer les fichiers du projet dans `/home/container` avant l'installation.
+3. `Dépôt Git` pointe par défaut sur `https://github.com/gambsantoine/gamesalon.git` (branche `master`) : rien à renseigner. Pour un fork privé, change l'adresse et ajoute un `Jeton d'accès Git`. Tu peux aussi envoyer les fichiers du projet dans `/home/container` avant l'installation.
 4. Lancer. Le serveur est prêt quand la console affiche `salon-game server on :<port>`.
 
 ## Notes

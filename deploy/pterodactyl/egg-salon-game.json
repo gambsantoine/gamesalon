@@ -30,12 +30,12 @@
   "variables": [
     {
       "name": "Dépôt Git",
-      "description": "Adresse HTTPS du dépôt du projet (laisser vide si tu envoies les fichiers à la main).",
+      "description": "Adresse HTTPS du dépôt (dépôt public par défaut). Laisser tel quel pour installer la dernière version.",
       "env_variable": "GIT_URL",
-      "default_value": "",
+      "default_value": "https://github.com/gambsantoine/gamesalon.git",
       "user_viewable": true,
       "user_editable": true,
-      "rules": "nullable|string|max:300",
+      "rules": "required|string|max:300",
       "field_type": "text"
     },
     {
@@ -50,7 +50,7 @@
     },
     {
       "name": "Jeton d'accès Git",
-      "description": "Jeton pour un dépôt privé (optionnel).",
+      "description": "Inutile avec le dépôt public. À renseigner seulement pour un fork privé.",
       "env_variable": "GIT_TOKEN",
       "default_value": "",
       "user_viewable": true,
