@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>/ Accueil</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:#F6F3FF}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:wght@500;700&display=swap" rel="stylesheet">
+</helmet>
+<div style="width:1920px;height:1080px;box-sizing:border-box;overflow:hidden;position:relative;background:#0F0B24;color:#F6F3FF;font-family:'DM Sans',system-ui,sans-serif">
+<div aria-hidden="true" style="position:absolute;left:1330px;top:270px;width:520px;height:520px;border-radius:50%;background:#5B3FD6"></div>
+<div aria-hidden="true" style="position:absolute;left:1770px;top:220px;width:70px;height:70px;border-radius:50%;background:#C6FF3D"></div>
+<div aria-hidden="true" style="position:absolute;left:1280px;top:700px;width:46px;height:46px;border-radius:50%;border:8px solid #FF5C9D;box-sizing:border-box"></div>
+<sc-for list="{{hero}}" as="p" hint-placeholder-count="4">
+<div style="{{p.pos}}"><svg viewBox="0 0 64 64" style="width:100%;height:100%;display:block" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="{{p.bg}}"></circle><path d="{{p.top}}" fill="{{p.fg}}"></path><circle cx="32" cy="36" r="18" fill="{{p.face}}"></circle><circle cx="25" cy="34" r="2.6" fill="#0F0B24"></circle><circle cx="39" cy="34" r="2.6" fill="#0F0B24"></circle><path d="{{p.mouth}}" stroke="#0F0B24" stroke-width="2.6" stroke-linecap="round" fill="none"></path></svg></div>
+</sc-for>
+<div style="position:absolute;left:1570px;top:728px;transform:rotate(-5deg);background:#FF5C9D;color:#0F0B24;border-radius:20px;padding:10px 24px;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:44px;letter-spacing:.14em">K7M2Q</div>
+<main style="position:absolute;left:72px;top:0;width:600px;height:100%;display:flex;flex-direction:column;justify-content:center;gap:28px">
+<h1 style="margin:0;font-family:'Bricolage Grotesque',sans-serif;font-size:132px;line-height:.92;font-weight:800;letter-spacing:-.03em">Salon Game</h1>
+<p style="margin:0;max-width:480px;font-size:24px;line-height:1.4;color:#C4BCEE">Des jeux de soirée à jouer ensemble, sur la TV et sur vos téléphones.</p>
+<a href="PlayFhd.dc.html" style="align-self:flex-start;display:inline-flex;align-items:center;gap:10px;background:#C6FF3D;color:#0F0B24;border-radius:999px;padding:20px 44px;font-family:'Bricolage Grotesque',sans-serif;font-size:26px;font-weight:800;text-decoration:none;box-shadow:0 6px 0 #7FA600">Jouer ›</a>
+</main>
+<footer style="position:absolute;left:72px;right:72px;bottom:20px;display:flex;align-items:center;gap:8px;font-size:14px;color:#C4BCEE">
+<a href="TvAssociation.dc.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;background:#1B1540;text-decoration:none;font-weight:700">Afficher sur une TV</a>
+<a href="TvAssociation.dc.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;background:#1B1540;text-decoration:none;font-weight:700">Associer une TV</a>
+<span style="margin-left:12px">Cet appareil est reconnu par un identifiant stocké localement.</span>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1920,"height":1080}}'>
+const T={cat:"M14 24 L19 5 L31 17 Z M50 24 L45 5 L33 17 Z",peak:"M21 20 L32 3 L43 20 Z",flop:"M14 26 Q10 8 26 9 L28 22 Z M50 26 Q54 8 38 9 L36 22 Z",ant:"M16 20 h7 v-14 h-7 Z M41 20 h7 v-14 h-7 Z",dome:"M14 28 Q32 -4 50 28 Z"};
+const M={smile:"M25 44 Q32 51 39 44",big:"M23 43 Q32 55 41 43",flat:"M27 46 H37"};
+const AV={
+alice:{bg:'#FF5C9D',fg:'#C2185B',face:'#FFE3D1',top:T.cat,mouth:M.smile},
+bob:{bg:'#3DDCFF',fg:'#1A9CC0',face:'#FFEBD6',top:T.flop,mouth:M.big},
+chloe:{bg:'#C6FF3D',fg:'#8DBF1B',face:'#FFE3D1',top:T.peak,mouth:M.smile},
+dylan:{bg:'#FFB43D',fg:'#D98A0A',face:'#FFEBD6',top:T.ant,mouth:M.flat}};
+function pos(l,t,s){return 'position:absolute;left:'+l+'px;top:'+t+'px;width:'+s+'px;height:'+s+'px;border-radius:50%;box-shadow:0 0 0 8px #0F0B24'}
+class Component extends DCLogic {
+  renderVals() {
+    return { hero: [
+      Object.assign({pos:pos(1385,370,210)},AV.alice),
+      Object.assign({pos:pos(1625,330,170)},AV.bob),
+      Object.assign({pos:pos(1670,550,150)},AV.chloe),
+      Object.assign({pos:pos(1430,620,130)},AV.dylan)
+    ]};
+  }
+}
+</script>
+</body>
+</html>

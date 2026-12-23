@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>/room – Blind test : réponse à la voix</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:#0F0B24}
+button{font-family:inherit}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:wght@500;700&display=swap" rel="stylesheet">
+</helmet>
+<div style="width:390px;height:844px;box-sizing:border-box;overflow:hidden;position:relative;background:#0F0B24;color:#F6F3FF;font-family:'DM Sans',system-ui,sans-serif;display:flex;flex-direction:column"><div style="display:flex;align-items:center;justify-content:space-between;padding:14px 16px 0;min-height:44px"><div style="display:flex;align-items:center;gap:10px"><div style="width:44px;height:44px;flex:none;border-radius:50%;box-shadow:0 0 0 3px #C6FF3D"><svg viewBox="0 0 64 64" style="width:100%;height:100%;display:block" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#FF5C9D"></circle><path d="M14 24 L19 5 L31 17 Z M50 24 L45 5 L33 17 Z" fill="#C2185B"></path><circle cx="32" cy="36" r="18" fill="#FFE3D1"></circle><circle cx="25" cy="34" r="2.6" fill="#0F0B24"></circle><circle cx="39" cy="34" r="2.6" fill="#0F0B24"></circle><path d="M25 44 Q32 51 39 44" stroke="#0F0B24" stroke-width="2.6" stroke-linecap="round" fill="none"></path></svg></div><span style="background:#C6FF3D;color:#0F0B24;border-radius:999px;padding:6px 14px;font-size:14px;font-weight:800">Room K7M2Q</span></div><span style="background:#1B1540;border-radius:999px;padding:6px 14px;font-size:14px;font-weight:800;color:#C4BCEE">Extrait 4/15</span></div><div style="margin:12px 16px 0;height:8px;border-radius:99px;background:#271E5E"><div style="width:62%;height:100%;border-radius:99px;background:#C6FF3D"></div></div><main style="flex:1;min-height:0;box-sizing:border-box;padding:16px;display:flex;flex-direction:column;gap:14px"><div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;text-align:center"><h1 style="margin:0;font-family:'Bricolage Grotesque',sans-serif;font-size:32px;line-height:1.05;font-weight:800">Dis l’artiste ou le titre</h1><div style="width:210px;height:210px;border-radius:50%;background:#C6FF3D;box-shadow:0 8px 0 #7FA600,0 0 0 16px #C6FF3D33,0 0 0 34px #C6FF3D18;display:flex;align-items:center;justify-content:center"><svg viewBox="0 0 24 24" width="92" height="92" fill="#0F0B24" aria-hidden="true"><path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM5 11a7 7 0 0 0 14 0h-2a5 5 0 0 1-10 0zM11 19h2v3h-2z"></path></svg></div><div style="display:flex;align-items:center;gap:6px;height:64px"><span style="width:8px;height:18px;border-radius:6px;background:#C6FF3D"></span><span style="width:8px;height:34px;border-radius:6px;background:#FF5C9D"></span><span style="width:8px;height:52px;border-radius:6px;background:#3DDCFF"></span><span style="width:8px;height:28px;border-radius:6px;background:#FFB43D"></span><span style="width:8px;height:64px;border-radius:6px;background:#C6FF3D"></span><span style="width:8px;height:40px;border-radius:6px;background:#FF5C9D"></span><span style="width:8px;height:22px;border-radius:6px;background:#3DDCFF"></span><span style="width:8px;height:56px;border-radius:6px;background:#FFB43D"></span><span style="width:8px;height:30px;border-radius:6px;background:#C6FF3D"></span><span style="width:8px;height:46px;border-radius:6px;background:#FF5C9D"></span><span style="width:8px;height:20px;border-radius:6px;background:#3DDCFF"></span></div><div style="background:#1B1540;border-radius:22px;padding:14px 22px;max-width:320px"><div style="font-size:13px;font-weight:700;color:#C4BCEE;margin-bottom:4px">J’entends</div><div style="font-family:'Bricolage Grotesque',sans-serif;font-size:26px;font-weight:800">« Étoiles fil… »</div></div></div><div style="display:flex;justify-content:center"><a href="TelBtEcrit.dc.html" style="display:inline-flex;align-items:center;gap:8px;border:2px solid #5B4FA8;border-radius:999px;padding:8px 18px;color:#F6F3FF;font-size:15px;font-weight:700;text-decoration:none"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#F6F3FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="3"></rect><path d="M6.5 10h.01M10 10h.01M14 10h.01M17.5 10h.01M7 14h10"></path></svg>Écrire à la place</a></div></main><div style="display:flex;align-items:center;gap:12px;padding:10px 16px 16px;border-top:2px solid #271E5E"><div style="flex:1;display:flex;justify-content:space-between"><sc-for list="{{reactions}}" as="e" hint-placeholder-count="6"><button type="button" aria-label="{{e.label}}" style="width:44px;height:48px;display:flex;align-items:center;justify-content:center;font-size:26px;background:none;border:0;padding:0;cursor:pointer">{{e.c}}</button></sc-for></div></div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+const R=[['👏','Applaudir'],['😂','Rire'],['🔥','Feu'],['❤️','Coeur'],['😮','Surpris'],['🎉','Fête']];
+class Component extends DCLogic {
+  renderVals() { return { reactions: R.map(r=>({c:r[0],label:r[1]})) }; }
+}
+</script>
+</body>
+</html>

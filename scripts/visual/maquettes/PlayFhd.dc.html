@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>/play</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:#F6F3FF}
+input{font-family:inherit}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:wght@500;700&display=swap" rel="stylesheet">
+</helmet>
+<div style="width:1920px;height:1080px;box-sizing:border-box;overflow:hidden;position:relative;display:flex;flex-direction:column;background:#0F0B24;color:#F6F3FF;font-family:'DM Sans',system-ui,sans-serif">
+<nav style="display:flex;align-items:center;justify-content:space-between;padding:20px 48px">
+<span style="font-family:'Bricolage Grotesque',sans-serif;font-size:26px;font-weight:800">Salon Game</span>
+<span style="display:flex;align-items:center;gap:12px;background:#1B1540;border-radius:999px;padding:6px 20px 6px 6px;font-size:18px;font-weight:700">
+<span style="width:44px;height:44px;flex:none"><svg viewBox="0 0 64 64" style="width:100%;height:100%;display:block" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#FF5C9D"></circle><path d="M14 24 L19 5 L31 17 Z M50 24 L45 5 L33 17 Z" fill="#C2185B"></path><circle cx="32" cy="36" r="18" fill="#FFE3D1"></circle><circle cx="25" cy="34" r="2.6" fill="#0F0B24"></circle><circle cx="39" cy="34" r="2.6" fill="#0F0B24"></circle><path d="M25 44 Q32 51 39 44" stroke="#0F0B24" stroke-width="2.6" stroke-linecap="round" fill="none"></path></svg></span>Alice</span>
+</nav>
+<main style="width:100%;box-sizing:border-box;max-width:1196px;margin:auto;padding:0 48px 84px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px">
+<section style="background:#1B1540;border-radius:36px;padding:40px;display:flex;flex-direction:column;gap:28px;min-height:420px;box-sizing:border-box">
+<h2 style="margin:0;font-family:'Bricolage Grotesque',sans-serif;font-size:44px;line-height:1.05;font-weight:800">Rejoindre une <span style="color:#C6FF3D">room</span></h2>
+<div style="display:flex;gap:10px">
+<sc-for list="{{code}}" as="c" hint-placeholder-count="5">
+<input type="text" maxlength="1" value="{{c.v}}" aria-label="{{c.label}}" style="width:64px;height:84px;box-sizing:border-box;text-align:center;background:#0F0B24;color:#F6F3FF;border:3px solid #3A2F82;border-radius:18px;font-family:'Bricolage Grotesque',sans-serif;font-size:38px;font-weight:800;padding:0">
+</sc-for>
+</div>
+<a href="TelLobby.dc.html" style="margin-top:auto;display:flex;align-items:center;justify-content:center;border:3px solid #C6FF3D;color:#C6FF3D;border-radius:999px;padding:16px;font-size:20px;font-weight:700;text-decoration:none">Rejoindre</a>
+</section>
+<section style="background:#C6FF3D;color:#0F0B24;border-radius:36px;padding:40px;display:flex;flex-direction:column;gap:20px;min-height:420px;box-sizing:border-box">
+<h2 style="margin:0;font-family:'Bricolage Grotesque',sans-serif;font-size:44px;line-height:1.05;font-weight:800">Créer <span style="background:#0F0B24;color:#C6FF3D;border-radius:14px;padding:0 12px">mon salon</span></h2>
+<p style="margin:0;font-size:20px;line-height:1.45;font-weight:500">Choisis un mode : tout sur ton écran (Host) ou chacun chez soi (Distanciel).</p>
+<a href="TvLobby.dc.html" style="margin-top:auto;display:flex;align-items:center;justify-content:center;background:#0F0B24;color:#F6F3FF;border-radius:999px;padding:20px;font-family:'Bricolage Grotesque',sans-serif;font-size:24px;font-weight:800;text-decoration:none">＋ Créer mon salon ›</a>
+</section>
+<div style="grid-column:span 2;display:flex;justify-content:center;gap:12px">
+<a href="TvAssociation.dc.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;background:#1B1540;font-size:15px;font-weight:700;color:#C4BCEE;text-decoration:none">Associer une TV</a>
+<a href="MainFhd.dc.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;background:#1B1540;font-size:15px;font-weight:700;color:#C4BCEE;text-decoration:none">Oublier cet appareil</a>
+</div>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1920,"height":1080}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const v = ['K','7','M','2',''];
+    return { code: v.map((x,i)=>({v:x,label:'Caractère '+(i+1)})) };
+  }
+}
+</script>
+</body>
+</html>

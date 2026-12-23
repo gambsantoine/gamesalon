@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>/room – hôte (TV), lobby</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:#0F0B24}
+button{font-family:inherit}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:wght@500;700&display=swap" rel="stylesheet">
+</helmet>
+<div style="width:360px;height:780px;box-sizing:border-box;overflow:hidden;position:relative;background:#0F0B24;color:#F6F3FF;font-family:'DM Sans',system-ui,sans-serif;display:flex;flex-direction:column">
+<nav style="display:flex;align-items:center;justify-content:space-between;padding:12px 16px">
+<span style="font-family:'Bricolage Grotesque',sans-serif;font-size:20px;font-weight:800">Salon Game</span>
+<span style="display:flex;align-items:center;gap:8px;background:#1B1540;border-radius:999px;padding:4px 14px 4px 4px;font-size:14px;font-weight:700"><span style="width:32px;height:32px;flex:none"><svg viewBox="0 0 64 64" style="width:100%;height:100%;display:block" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#FF5C9D"></circle><path d="M14 24 L19 5 L31 17 Z M50 24 L45 5 L33 17 Z" fill="#C2185B"></path><circle cx="32" cy="36" r="18" fill="#FFE3D1"></circle><circle cx="25" cy="34" r="2.6" fill="#0F0B24"></circle><circle cx="39" cy="34" r="2.6" fill="#0F0B24"></circle><path d="M25 44 Q32 51 39 44" stroke="#0F0B24" stroke-width="2.6" stroke-linecap="round" fill="none"></path></svg></span>Alice<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#C4BCEE" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Avatar verrouillé pendant la room"><rect x="5" y="11" width="14" height="9" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg></span>
+</nav>
+<main style="flex:1;min-height:0;box-sizing:border-box;padding:4px 16px 0;display:flex;flex-direction:column;gap:18px">
+<section style="background:#1B1540;border-radius:32px;padding:18px 20px;display:flex;flex-direction:column;gap:14px">
+<div style="display:flex;align-items:center;justify-content:space-between">
+<span style="font-size:14px;font-weight:700;color:#C4BCEE">Code de la room</span>
+<span style="display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;background:#271E5E;border-radius:999px;padding:4px 12px"><span style="width:8px;height:8px;border-radius:50%;background:#3DFFB4"></span>TV connectée</span>
+</div>
+<div style="display:flex;align-items:center;justify-content:space-between;gap:12px">
+<span style="font-family:'Bricolage Grotesque',sans-serif;font-size:52px;line-height:1;font-weight:800;letter-spacing:.06em;color:#C6FF3D">K7M2Q</span>
+<div style="display:flex;gap:10px">
+<button type="button" aria-label="Copier le lien d’invitation" style="width:48px;height:48px;border-radius:50%;border:0;background:#271E5E;color:#F6F3FF;display:flex;align-items:center;justify-content:center;cursor:pointer"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"></rect><path d="M5 15V5a1 1 0 0 1 1-1h10"></path></svg></button>
+<button type="button" aria-label="Afficher le QR code" style="width:48px;height:48px;border-radius:50%;border:0;background:#271E5E;color:#F6F3FF;display:flex;align-items:center;justify-content:center;cursor:pointer"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 14h2v6h-4M14 18v2"></path></svg></button>
+</div></div>
+</section>
+<section style="flex:1;min-height:0;display:flex;flex-direction:column;gap:10px">
+<div style="display:flex;align-items:baseline;justify-content:space-between"><h2 style="margin:0;font-family:'Bricolage Grotesque',sans-serif;font-size:22px;font-weight:800">Joueurs</h2><span style="font-size:15px;font-weight:700;color:#C4BCEE">3 dans la room</span></div>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px">
+<sc-for list="{{players}}" as="p" hint-placeholder-count="3">
+<div style="display:flex;align-items:center;gap:12px;background:#1B1540;border-radius:24px;padding:12px"><div style="width:44px;height:44px;flex:none"><svg viewBox="0 0 64 64" style="width:100%;height:100%;display:block" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="{{p.ab}}"></circle><path d="{{p.top}}" fill="{{p.fg2}}"></path><circle cx="32" cy="36" r="18" fill="{{p.face}}"></circle><circle cx="25" cy="34" r="2.6" fill="#0F0B24"></circle><circle cx="39" cy="34" r="2.6" fill="#0F0B24"></circle><path d="{{p.mouth}}" stroke="#0F0B24" stroke-width="2.6" stroke-linecap="round" fill="none"></path></svg></div><span style="min-width:0;font-size:17px;font-weight:800;display:flex;align-items:center;gap:6px;overflow:hidden">{{p.name}}<sc-if value="{{p.host}}" hint-placeholder-val="{{ false }}"><svg viewBox="0 0 24 24" width="18" height="18" fill="#FFB43D" aria-hidden="true"><path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 10H5z"></path></svg></sc-if></span></div>
+</sc-for>
+<div style="display:flex;align-items:center;justify-content:center;gap:8px;border:3px dashed #3A2F82;border-radius:24px;padding:12px;min-height:72px;box-sizing:border-box;font-size:15px;font-weight:700;color:#C4BCEE"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg> Invite</div>
+</div>
+</section>
+</main>
+<div style="padding:14px 16px 0;display:flex;flex-direction:column;gap:12px;border-top:2px solid #271E5E;background:#0F0B24">
+<a href="TelChoixJeuS25.dc.html" style="display:flex;align-items:center;justify-content:center;min-height:68px;background:#C6FF3D;color:#0F0B24;border-radius:999px;font-family:'Bricolage Grotesque',sans-serif;font-size:26px;font-weight:800;text-decoration:none;box-shadow:0 5px 0 #7FA600">Choisir un jeu ›</a>
+<div style="display:flex;gap:10px">
+<button type="button" style="flex:1;display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;background:transparent;color:#F6F3FF;border:2px solid #5B4FA8;border-radius:999px;font-size:16px;font-weight:700;cursor:pointer"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg> Verrouiller</button>
+<a href="TvLobby.dc.html" style="flex:1;display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;color:#FF9C85;border:2px solid #5B3A5F;border-radius:999px;font-size:16px;font-weight:700;text-decoration:none"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v8M6.5 6.5a8 8 0 1 0 11 0"></path></svg> Clôturer</a>
+</div>
+<div style="display:flex;justify-content:space-between;padding-bottom:10px">
+<sc-for list="{{reactions}}" as="e" hint-placeholder-count="8">
+<button type="button" aria-label="{{e.label}}" style="width:40px;height:44px;display:flex;align-items:center;justify-content:center;font-size:24px;background:none;border:0;padding:0;cursor:pointer">{{e.c}}</button>
+</sc-for>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":360,"height":780}}'>
+const T={cat:"M14 24 L19 5 L31 17 Z M50 24 L45 5 L33 17 Z",peak:"M21 20 L32 3 L43 20 Z",flop:"M14 26 Q10 8 26 9 L28 22 Z M50 26 Q54 8 38 9 L36 22 Z",ant:"M16 20 h7 v-14 h-7 Z M41 20 h7 v-14 h-7 Z",dome:"M14 28 Q32 -4 50 28 Z"};
+const M={smile:"M25 44 Q32 51 39 44",big:"M23 43 Q32 55 41 43",flat:"M27 46 H37"};
+const D=[
+{name:'Alice',gain:'+30',total:50,ab:'#FF5C9D',fg2:'#C2185B',face:'#FFE3D1',top:T.cat,mouth:M.smile},
+{name:'Bob',gain:'+20',total:40,ab:'#3DDCFF',fg2:'#1A9CC0',face:'#FFEBD6',top:T.flop,mouth:M.big},
+{name:'Chloé',gain:'+20',total:30,ab:'#C6FF3D',fg2:'#8DBF1B',face:'#FFE3D1',top:T.peak,mouth:M.smile},
+{name:'Dylan',gain:'+10',total:20,ab:'#FFB43D',fg2:'#D98A0A',face:'#FFEBD6',top:T.ant,mouth:M.flat},
+{name:'Emma',gain:'+0',total:0,ab:'#8B6BFF',fg2:'#5B3FD6',face:'#FFE3D1',top:T.dome,mouth:M.big}];
+const R=[['👏','Applaudir'],['😂','Rire'],['🔥','Feu'],['❤️','Coeur'],['😮','Surpris'],['🎉','Fête'],['👍','Pouce'],['😭','Pleurer']];
+class Component extends DCLogic {
+  renderVals() { return { players: D.slice(0,3).map((d,i)=>Object.assign({},d,{host:i===0})), reactions: R.map(r=>({c:r[0],label:r[1]})) }; }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>/room – en jeu : bonne réponse</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:#0F0B24}
+button{font-family:inherit}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:wght@500;700&display=swap" rel="stylesheet">
+</helmet>
+<div style="width:360px;height:780px;box-sizing:border-box;overflow:hidden;position:relative;background:#0F0B24;color:#F6F3FF;font-family:'DM Sans',system-ui,sans-serif;display:flex;flex-direction:column">
+<div style="display:flex;align-items:center;justify-content:space-between;padding:14px 16px 0;min-height:44px"><div style="display:flex;align-items:center;gap:10px"><div style="width:44px;height:44px;flex:none;border-radius:50%;box-shadow:0 0 0 3px #C6FF3D"><svg viewBox="0 0 64 64" style="width:100%;height:100%;display:block" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#FF5C9D"></circle><path d="M14 24 L19 5 L31 17 Z M50 24 L45 5 L33 17 Z" fill="#C2185B"></path><circle cx="32" cy="36" r="18" fill="#FFE3D1"></circle><circle cx="25" cy="34" r="2.6" fill="#0F0B24"></circle><circle cx="39" cy="34" r="2.6" fill="#0F0B24"></circle><path d="M25 44 Q32 51 39 44" stroke="#0F0B24" stroke-width="2.6" stroke-linecap="round" fill="none"></path></svg></div><span style="background:#C6FF3D;color:#0F0B24;border-radius:999px;padding:6px 14px;font-size:14px;font-weight:800">Room K7M2Q</span></div></div>
+<main style="flex:1;min-height:0;box-sizing:border-box;padding:16px;display:flex;flex-direction:column;gap:14px">
+<div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;text-align:center">
+<div style="width:104px;height:104px;border-radius:50%;background:#C6FF3D;display:flex;align-items:center;justify-content:center"><svg viewBox="0 0 24 24" width="58" height="58" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#0F0B24"></path></svg></div>
+<h1 style="margin:0;font-family:'Bricolage Grotesque',sans-serif;font-size:44px;line-height:1.05;font-weight:800">Bonne réponse !</h1>
+
+<span style="display:inline-flex;align-items:center;gap:6px;background:#C6FF3D;color:#0F0B24;border-radius:999px;padding:6px 14px;font-size:15px;font-weight:800"><svg viewBox="0 0 24 24" width="16" height="16" fill="#0F0B24" aria-hidden="true"><path d="M13 2L4 14h6l-1 8 9-12h-6z"></path></svg>First</span>
+<div style="display:flex;align-items:baseline;justify-content:center;gap:8px"><span style="font-family:'Bricolage Grotesque',sans-serif;font-size:32px;line-height:1;font-weight:800;color:#C6FF3D">1,4 s</span><span style="font-size:15px;font-weight:700;color:#C4BCEE">1er à répondre</span></div>
+<p style="margin:0;font-size:15px;color:#C4BCEE">La réponse s'affiche sur l'écran à la fin du chrono.</p>
+</div>
+</main>
+<div style="display:flex;align-items:center;gap:12px;padding:10px 16px 16px;border-top:2px solid #271E5E">
+<div style="flex:1;display:flex;justify-content:space-between">
+<sc-for list="{{reactions}}" as="e" hint-placeholder-count="6">
+<button type="button" aria-label="{{e.label}}" style="width:44px;height:48px;display:flex;align-items:center;justify-content:center;font-size:26px;background:none;border:0;padding:0;cursor:pointer">{{e.c}}</button>
+</sc-for>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":360,"height":780}}'>
+const R=[['👏','Applaudir'],['😂','Rire'],['🔥','Feu'],['❤️','Coeur'],['😮','Surpris'],['🎉','Fête']];
+
+class Component extends DCLogic {
+  renderVals() { return Object.assign({ reactions: R.map(r=>({c:r[0],label:r[1]})) }, this.extra ? this.extra() : {}); }
+}
+</script>
+</body>
+</html>

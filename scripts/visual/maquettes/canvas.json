@@ -1,0 +1,976 @@
+{
+ "v": 3,
+ "attachments": {},
+ "boards": {
+  "TvAssociation.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1280,
+   "h": 720,
+   "title": "/tv – association"
+  },
+  "TvLobby.dc.html": {
+   "x": 1360,
+   "y": 0,
+   "w": 1280,
+   "h": 720,
+   "title": "/tv – lobby"
+  },
+  "TvChoixJeu.dc.html": {
+   "x": 2720,
+   "y": 0,
+   "w": 1280,
+   "h": 720,
+   "title": "/tv – choix du jeu"
+  },
+  "TvChoixQuiz.dc.html": {
+   "x": 0,
+   "y": 840,
+   "w": 1280,
+   "h": 720,
+   "title": "/tv – thème du quiz"
+  },
+  "TvChoixUyw.dc.html": {
+   "x": 2720,
+   "y": 840,
+   "w": 1280,
+   "h": 720,
+   "title": "/tv – Use Your Words"
+  },
+  "TvJeu.dc.html": {
+   "x": 0,
+   "y": 1680,
+   "w": 1280,
+   "h": 720,
+   "title": "/tv – en jeu"
+  },
+  "TvResultats.dc.html": {
+   "x": 1360,
+   "y": 1680,
+   "w": 1280,
+   "h": 720,
+   "title": "/tv – résultats"
+  },
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "/ Accueil",
+   "page": "page-desktop"
+  },
+  "MainFhd.dc.html": {
+   "x": 0,
+   "y": 4300,
+   "w": 1920,
+   "h": 1080,
+   "title": "/ Accueil",
+   "page": "page-desktop"
+  },
+  "Play.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "/play",
+   "page": "page-desktop"
+  },
+  "PlayFhd.dc.html": {
+   "x": 2000,
+   "y": 4300,
+   "w": 1920,
+   "h": 1080,
+   "title": "/play",
+   "page": "page-desktop"
+  },
+  "HostMode.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "/play – créer un salon : Host ou Distanciel",
+   "page": "page-desktop",
+   "is_interactive": true
+  },
+  "HostModeFhd.dc.html": {
+   "x": 4000,
+   "y": 4300,
+   "w": 1920,
+   "h": 1080,
+   "title": "/play – créer un salon : Host ou Distanciel",
+   "page": "page-desktop",
+   "is_interactive": true
+  },
+  "HostLobby.dc.html": {
+   "x": 0,
+   "y": 1000,
+   "w": 1440,
+   "h": 900,
+   "title": "/host – lobby",
+   "page": "page-desktop",
+   "is_interactive": true
+  },
+  "HostLobbyFhd.dc.html": {
+   "x": 0,
+   "y": 5460,
+   "w": 1920,
+   "h": 1080,
+   "title": "/host – lobby",
+   "page": "page-desktop",
+   "is_interactive": true
+  },
+  "HostChoixJeu.dc.html": {
+   "x": 1520,
+   "y": 1000,
+   "w": 1440,
+   "h": 900,
+   "title": "/host – choix du jeu",
+   "page": "page-desktop",
+   "is_interactive": true
+  },
+  "HostChoixJeuFhd.dc.html": {
+   "x": 2000,
+   "y": 5460,
+   "w": 1920,
+   "h": 1080,
+   "title": "/host – choix du jeu",
+   "page": "page-desktop",
+   "is_interactive": true
+  },
+  "HostReglages.dc.html": {
+   "x": 3040,
+   "y": 1000,
+   "w": 1440,
+   "h": 900,
+   "title": "/host – réglages du quiz",
+   "page": "page-desktop",
+   "is_interactive": true
+  },
+  "HostReglagesFhd.dc.html": {
+   "x": 4000,
+   "y": 5460,
+   "w": 1920,
+   "h": 1080,
+   "title": "/host – réglages du quiz",
+   "page": "page-desktop",
+   "is_interactive": true
+  },
+  "HostLecture.dc.html": {
+   "x": 0,
+   "y": 2000,
+   "w": 1440,
+   "h": 900,
+   "title": "/host – question : lecture (5 s)",
+   "page": "page-desktop",
+   "is_interactive": true
+  },
+  "HostLectureFhd.dc.html": {
+   "x": 0,
+   "y": 6620,
+   "w": 1920,
+   "h": 1080,
+   "title": "/host – question : lecture (5 s)",
+   "page": "page-desktop",
+   "is_interactive": true
+  },
+  "HostQuestion.dc.html": {
+   "x": 1520,
+   "y": 2000,
+   "w": 1440,
+   "h": 900,
+   "title": "/host – question : options et chrono",
+   "page": "page-desktop",
+   "is_interactive": true
+  },
+  "HostQuestionFhd.dc.html": {
+   "x": 2000,
+   "y": 6620,
+   "w": 1920,
+   "h": 1080,
+   "title": "/host – question : options et chrono",
+   "page": "page-desktop",
+   "is_interactive": true
+  },
+  "HostReveal.dc.html": {
+   "x": 3040,
+   "y": 2000,
+   "w": 1440,
+   "h": 900,
+   "title": "/host – révélation : bonne réponse et votes",
+   "page": "page-desktop",
+   "is_interactive": true
+  },
+  "HostRevealFhd.dc.html": {
+   "x": 4000,
+   "y": 6620,
+   "w": 1920,
+   "h": 1080,
+   "title": "/host – révélation : bonne réponse et votes",
+   "page": "page-desktop",
+   "is_interactive": true
+  },
+  "HostResultats.dc.html": {
+   "x": 0,
+   "y": 3000,
+   "w": 1440,
+   "h": 900,
+   "title": "/host – résultats",
+   "page": "page-desktop",
+   "is_interactive": true
+  },
+  "HostResultatsFhd.dc.html": {
+   "x": 0,
+   "y": 7780,
+   "w": 1920,
+   "h": 1080,
+   "title": "/host – résultats",
+   "page": "page-desktop",
+   "is_interactive": true
+  },
+  "HostCloture.dc.html": {
+   "x": 1520,
+   "y": 3000,
+   "w": 1440,
+   "h": 900,
+   "title": "/host – clôturer la room (confirmation)",
+   "page": "page-desktop",
+   "is_interactive": true
+  },
+  "HostClotureFhd.dc.html": {
+   "x": 2000,
+   "y": 7780,
+   "w": 1920,
+   "h": 1080,
+   "title": "/host – clôturer la room (confirmation)",
+   "page": "page-desktop",
+   "is_interactive": true
+  },
+  "TelLobby.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 402,
+   "h": 874,
+   "title": "/room – joueur, lobby",
+   "page": "page-phone"
+  },
+  "TelLobbyS25.dc.html": {
+   "x": 0,
+   "y": 1300,
+   "w": 360,
+   "h": 780,
+   "title": "/room – joueur, lobby",
+   "page": "page-phone"
+  },
+  "TelJeu.dc.html": {
+   "x": 480,
+   "y": 0,
+   "w": 402,
+   "h": 874,
+   "title": "/room – en jeu : question",
+   "page": "page-phone"
+  },
+  "TelJeuS25.dc.html": {
+   "x": 480,
+   "y": 1300,
+   "w": 360,
+   "h": 780,
+   "title": "/room – en jeu : question",
+   "page": "page-phone"
+  },
+  "TelAttente.dc.html": {
+   "x": 960,
+   "y": 0,
+   "w": 402,
+   "h": 874,
+   "title": "/room – en jeu : attente",
+   "page": "page-phone"
+  },
+  "TelAttenteS25.dc.html": {
+   "x": 960,
+   "y": 1300,
+   "w": 360,
+   "h": 780,
+   "title": "/room – en jeu : attente",
+   "page": "page-phone"
+  },
+  "TelBonne.dc.html": {
+   "x": 1440,
+   "y": 0,
+   "w": 402,
+   "h": 874,
+   "title": "/room – en jeu : bonne réponse",
+   "page": "page-phone"
+  },
+  "TelBonneS25.dc.html": {
+   "x": 1440,
+   "y": 1300,
+   "w": 360,
+   "h": 780,
+   "title": "/room – en jeu : bonne réponse",
+   "page": "page-phone"
+  },
+  "TelFausse.dc.html": {
+   "x": 1920,
+   "y": 0,
+   "w": 402,
+   "h": 874,
+   "title": "/room – en jeu : mauvaise réponse",
+   "page": "page-phone"
+  },
+  "TelFausseS25.dc.html": {
+   "x": 1920,
+   "y": 1300,
+   "w": 360,
+   "h": 780,
+   "title": "/room – en jeu : mauvaise réponse",
+   "page": "page-phone"
+  },
+  "TelHote.dc.html": {
+   "x": 0,
+   "y": 2600,
+   "w": 402,
+   "h": 874,
+   "title": "/room – hôte, lobby",
+   "page": "page-phone"
+  },
+  "TelHoteS25.dc.html": {
+   "x": 0,
+   "y": 3900,
+   "w": 360,
+   "h": 780,
+   "title": "/room – hôte, lobby",
+   "page": "page-phone"
+  },
+  "TelChoixQuiz.dc.html": {
+   "x": 480,
+   "y": 2600,
+   "w": 402,
+   "h": 874,
+   "title": "/room – hôte : thème du quiz",
+   "page": "page-phone",
+   "is_interactive": true
+  },
+  "TelChoixQuizS25.dc.html": {
+   "x": 480,
+   "y": 3900,
+   "w": 360,
+   "h": 780,
+   "title": "/room – hôte : thème du quiz",
+   "page": "page-phone",
+   "is_interactive": true
+  },
+  "TelChoixPlaylist.dc.html": {
+   "x": 960,
+   "y": 2600,
+   "w": 402,
+   "h": 874,
+   "title": "/room – hôte : playlist blind test",
+   "page": "page-phone",
+   "is_interactive": true
+  },
+  "TelChoixPlaylistS25.dc.html": {
+   "x": 960,
+   "y": 3900,
+   "w": 360,
+   "h": 780,
+   "title": "/room – hôte : playlist blind test",
+   "page": "page-phone",
+   "is_interactive": true
+  },
+  "TelChoixJeu.dc.html": {
+   "x": 2400,
+   "y": 2600,
+   "w": 402,
+   "h": 874,
+   "title": "/room – hôte : choix du jeu",
+   "page": "page-phone",
+   "is_interactive": true
+  },
+  "TelChoixJeuS25.dc.html": {
+   "x": 2400,
+   "y": 3900,
+   "w": 360,
+   "h": 780,
+   "title": "/room – hôte : choix du jeu",
+   "page": "page-phone",
+   "is_interactive": true
+  },
+  "HostChoixPlaylist.dc.html": {
+   "x": 3040,
+   "y": 3000,
+   "w": 1440,
+   "h": 900,
+   "title": "/host – playlist blind test",
+   "page": "page-desktop",
+   "is_interactive": true
+  },
+  "HostChoixQuiz.dc.html": {
+   "x": 4560,
+   "y": 1000,
+   "w": 1440,
+   "h": 900,
+   "title": "/host – thème du quiz",
+   "page": "page-desktop",
+   "is_interactive": true
+  },
+  "HostChoixQuizFhd.dc.html": {
+   "x": 6000,
+   "y": 5460,
+   "w": 1920,
+   "h": 1080,
+   "title": "/host – thème du quiz",
+   "page": "page-desktop",
+   "is_interactive": true
+  },
+  "HostChoixPlaylistFhd.dc.html": {
+   "x": 4000,
+   "y": 7780,
+   "w": 1920,
+   "h": 1080,
+   "title": "/host – playlist blind test",
+   "page": "page-desktop",
+   "is_interactive": true
+  },
+  "TelBonneHote.dc.html": {
+   "x": 1440,
+   "y": 2600,
+   "w": 402,
+   "h": 874,
+   "title": "/room – hôte : réponse envoyée",
+   "page": "page-phone"
+  },
+  "TelBonneHoteS25.dc.html": {
+   "x": 1440,
+   "y": 3900,
+   "w": 360,
+   "h": 780,
+   "title": "/room – hôte : réponse envoyée",
+   "page": "page-phone"
+  },
+  "TelBonneHoteMenu.dc.html": {
+   "x": 1920,
+   "y": 2600,
+   "w": 402,
+   "h": 874,
+   "title": "/room – hôte : options (après réponse)",
+   "page": "page-phone"
+  },
+  "TelBonneHoteMenuS25.dc.html": {
+   "x": 1920,
+   "y": 3900,
+   "w": 360,
+   "h": 780,
+   "title": "/room – hôte : options (après réponse)",
+   "page": "page-phone"
+  },
+  "Artboard-e9e5.dc.html": {
+   "h": 600,
+   "handmade": true,
+   "page": "page-8egsh2",
+   "title": "Artboard 1",
+   "w": 800,
+   "x": 0,
+   "y": 0
+  },
+  "TvUywIntro.dc.html": {
+   "x": 920,
+   "y": 2880,
+   "w": 1280,
+   "h": 720,
+   "title": "/tv – Use Your Words : présentation",
+   "page": "page-8egsh2"
+  },
+  "TvUywBlank.dc.html": {
+   "x": 2280,
+   "y": 0,
+   "w": 1280,
+   "h": 720,
+   "title": "/tv – Blank-o-Matic : écriture",
+   "page": "page-8egsh2"
+  },
+  "TvUywSub.dc.html": {
+   "x": 2280,
+   "y": 960,
+   "w": 1280,
+   "h": 720,
+   "title": "/tv – Sub the Title : écriture",
+   "page": "page-8egsh2"
+  },
+  "TvUywExtra.dc.html": {
+   "x": 2280,
+   "y": 1920,
+   "w": 1280,
+   "h": 720,
+   "title": "/tv – Extra, Extra ! : écriture",
+   "page": "page-8egsh2"
+  },
+  "TvUywVoteBlank.dc.html": {
+   "x": 4150,
+   "y": 0,
+   "w": 1280,
+   "h": 720,
+   "title": "/tv – Blank-o-Matic : vote",
+   "page": "page-8egsh2"
+  },
+  "TvUywVoteSub.dc.html": {
+   "x": 4150,
+   "y": 960,
+   "w": 1280,
+   "h": 720,
+   "title": "/tv – Sub the Title : vote",
+   "page": "page-8egsh2"
+  },
+  "TvUywVoteExtra.dc.html": {
+   "x": 4150,
+   "y": 1920,
+   "w": 1280,
+   "h": 720,
+   "title": "/tv – Extra, Extra ! : vote",
+   "page": "page-8egsh2"
+  },
+  "TvUywReveal.dc.html": {
+   "x": 4180,
+   "y": 2880,
+   "w": 1280,
+   "h": 720,
+   "title": "/tv – résultat du duel",
+   "page": "page-8egsh2"
+  },
+  "TelUywBlank.dc.html": {
+   "x": 3640,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "/room – Blank-o-Matic : écriture",
+   "page": "page-8egsh2"
+  },
+  "TelUywSub.dc.html": {
+   "x": 3640,
+   "y": 960,
+   "w": 390,
+   "h": 844,
+   "title": "/room – Sub the Title : écriture",
+   "page": "page-8egsh2"
+  },
+  "TelUywExtra.dc.html": {
+   "x": 3640,
+   "y": 1920,
+   "w": 390,
+   "h": 844,
+   "title": "/room – Extra, Extra ! : écriture",
+   "page": "page-8egsh2"
+  },
+  "TelUywEnvoye.dc.html": {
+   "x": 2280,
+   "y": 2880,
+   "w": 390,
+   "h": 844,
+   "title": "/room – réponse envoyée",
+   "page": "page-8egsh2"
+  },
+  "TelUywVote.dc.html": {
+   "x": 2750,
+   "y": 2880,
+   "w": 390,
+   "h": 844,
+   "title": "/room – vote",
+   "page": "page-8egsh2"
+  },
+  "TelUywVoteFait.dc.html": {
+   "x": 3220,
+   "y": 2880,
+   "w": 390,
+   "h": 844,
+   "title": "/room – vote envoyé",
+   "page": "page-8egsh2"
+  },
+  "TelUywResultat.dc.html": {
+   "x": 3690,
+   "y": 2880,
+   "w": 390,
+   "h": 844,
+   "title": "/room – résultat",
+   "page": "page-8egsh2"
+  },
+  "TvChoixTp.dc.html": {
+   "x": 1360,
+   "y": 0,
+   "w": 1280,
+   "h": 720,
+   "title": "/tv – choix : Tu préfères",
+   "page": "page-tp"
+  },
+  "TvTpQuestion.dc.html": {
+   "x": 2720,
+   "y": 0,
+   "w": 1280,
+   "h": 720,
+   "title": "/tv – Tu préfères : question (10 s)",
+   "page": "page-tp"
+  },
+  "TvTpResultat.dc.html": {
+   "x": 4080,
+   "y": 0,
+   "w": 1280,
+   "h": 720,
+   "title": "/tv – Tu préfères : résultat (+50 pts pour tous)",
+   "page": "page-tp"
+  },
+  "TelTpChoix.dc.html": {
+   "x": 0,
+   "y": 840,
+   "w": 390,
+   "h": 844,
+   "title": "/room – Tu préfères : choix",
+   "page": "page-tp"
+  },
+  "TelTpEnvoye.dc.html": {
+   "x": 470,
+   "y": 840,
+   "w": 390,
+   "h": 844,
+   "title": "/room – Tu préfères : choix envoyé",
+   "page": "page-tp"
+  },
+  "TelTpResultat.dc.html": {
+   "x": 940,
+   "y": 840,
+   "w": 390,
+   "h": 844,
+   "title": "/room – Tu préfères : résultat",
+   "page": "page-tp"
+  },
+  "TvChoixBt.dc.html": {
+   "x": 1360,
+   "y": 0,
+   "w": 1280,
+   "h": 720,
+   "title": "/tv – choix : Blind test",
+   "page": "page-bt"
+  },
+  "TvBtEcoute.dc.html": {
+   "x": 2720,
+   "y": 0,
+   "w": 1280,
+   "h": 720,
+   "title": "/tv – écoute de l’extrait",
+   "page": "page-bt"
+  },
+  "TvBtReveal.dc.html": {
+   "x": 0,
+   "y": 840,
+   "w": 1280,
+   "h": 720,
+   "title": "/tv – révélation : trouvé",
+   "page": "page-bt"
+  },
+  "TvBtRevealNul.dc.html": {
+   "x": 1360,
+   "y": 840,
+   "w": 1280,
+   "h": 720,
+   "title": "/tv – révélation : personne n’a trouvé",
+   "page": "page-bt"
+  },
+  "TvBtScores.dc.html": {
+   "x": 2720,
+   "y": 840,
+   "w": 1280,
+   "h": 720,
+   "title": "/tv – scores après l’extrait",
+   "page": "page-bt"
+  },
+  "TelBtVoix.dc.html": {
+   "x": 0,
+   "y": 1680,
+   "w": 390,
+   "h": 844,
+   "title": "/room – réponse à la voix",
+   "page": "page-bt"
+  },
+  "TelBtEcrit.dc.html": {
+   "x": 470,
+   "y": 1680,
+   "w": 390,
+   "h": 844,
+   "title": "/room – réponse écrite",
+   "page": "page-bt",
+   "is_interactive": true
+  },
+  "TelBtFausse.dc.html": {
+   "x": 940,
+   "y": 1680,
+   "w": 390,
+   "h": 844,
+   "title": "/room – pas ça, réessaie",
+   "page": "page-bt"
+  },
+  "TelBtBonne.dc.html": {
+   "x": 1410,
+   "y": 1680,
+   "w": 390,
+   "h": 844,
+   "title": "/room – trouvé !",
+   "page": "page-bt"
+  },
+  "TelBtReveal.dc.html": {
+   "x": 1880,
+   "y": 1680,
+   "w": 390,
+   "h": 844,
+   "title": "/room – révélation",
+   "page": "page-bt"
+  },
+  "TvUywIntroBlank.dc.html": {
+   "x": 920,
+   "y": 0,
+   "w": 1280,
+   "h": 720,
+   "title": "/tv – Blank-o-Matic : présentation",
+   "page": "page-8egsh2"
+  },
+  "TvUywIntroSub.dc.html": {
+   "x": 920,
+   "y": 960,
+   "w": 1280,
+   "h": 720,
+   "title": "/tv – Sub the Title : présentation",
+   "page": "page-8egsh2"
+  },
+  "TvUywIntroExtra.dc.html": {
+   "x": 920,
+   "y": 1920,
+   "w": 1280,
+   "h": 720,
+   "title": "/tv – Extra, Extra ! : présentation",
+   "page": "page-8egsh2"
+  },
+  "TvTpIntro.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1280,
+   "h": 720,
+   "title": "/tv – Tu préfères : présentation",
+   "page": "page-tp"
+  },
+  "TvBtIntro.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1280,
+   "h": 720,
+   "title": "/tv – Blind test : présentation",
+   "page": "page-bt"
+  }
+ },
+ "createdOnFiles": {
+  "at": "2026-12-21T12:00:00Z",
+  "v": 1
+ },
+ "designSystems": [],
+ "launch": {
+  "view": "canvas"
+ },
+ "notes": {
+  "t1": {
+   "kind": "title1",
+   "maxW": 3840,
+   "text": "TV – affichage seul (1280×720) : rien à toucher, tout le monde regarde",
+   "w": 240,
+   "x": 0,
+   "y": -260
+  },
+  "t3": {
+   "x": 0,
+   "y": -260,
+   "text": "Desktop – accueil, hôte et distanciel · portable 1440×900",
+   "kind": "title1",
+   "maxW": 4400,
+   "page": "page-desktop"
+  },
+  "t8": {
+   "x": 0,
+   "y": 4040,
+   "text": "Desktop – grand écran 1920×1080",
+   "kind": "title1",
+   "maxW": 5800,
+   "page": "page-desktop"
+  },
+  "t6": {
+   "x": 0,
+   "y": -260,
+   "text": "Phone – joueur · iPhone 402×874",
+   "kind": "title1",
+   "maxW": 2400,
+   "page": "page-phone"
+  },
+  "t9": {
+   "x": 0,
+   "y": 1040,
+   "text": "Phone – joueur · Galaxy S25 360×780",
+   "kind": "title1",
+   "maxW": 2400,
+   "page": "page-phone"
+  },
+  "t7": {
+   "x": 0,
+   "y": 2340,
+   "text": "Phone – hôte · iPhone 402×874",
+   "kind": "title1",
+   "maxW": 2400,
+   "page": "page-phone"
+  },
+  "t10": {
+   "x": 0,
+   "y": 3640,
+   "text": "Phone – hôte · Galaxy S25 360×780",
+   "kind": "title1",
+   "maxW": 2400,
+   "page": "page-phone"
+  },
+  "t2": {
+   "x": 920,
+   "y": -260,
+   "text": "Use Your Words – une rangée par mode : accueil, écriture TV, téléphone, vote TV · puis les écrans communs",
+   "kind": "title1",
+   "maxW": 5600,
+   "page": "page-8egsh2"
+  },
+  "t4": {
+   "x": 0,
+   "y": -260,
+   "text": "Tu préfères – présentation, 10 s, 2 choix, la majorité gagne, +50 pts pour tout le monde",
+   "kind": "title1",
+   "maxW": 3960,
+   "page": "page-tp"
+  },
+  "t5": {
+   "x": 0,
+   "y": -260,
+   "text": "Blind test – présentation, la TV joue l’extrait, on répond à la voix ou à l’écrit sur le téléphone",
+   "kind": "title1",
+   "maxW": 3960,
+   "page": "page-bt"
+  }
+ },
+ "order": [
+  "TvAssociation.dc.html",
+  "TvLobby.dc.html",
+  "TvChoixJeu.dc.html",
+  "TvChoixQuiz.dc.html",
+  "TvChoixUyw.dc.html",
+  "TvJeu.dc.html",
+  "TvResultats.dc.html",
+  "Main.dc.html",
+  "MainFhd.dc.html",
+  "Play.dc.html",
+  "PlayFhd.dc.html",
+  "HostMode.dc.html",
+  "HostModeFhd.dc.html",
+  "HostLobby.dc.html",
+  "HostLobbyFhd.dc.html",
+  "HostChoixJeu.dc.html",
+  "HostChoixJeuFhd.dc.html",
+  "HostReglages.dc.html",
+  "HostReglagesFhd.dc.html",
+  "HostLecture.dc.html",
+  "HostLectureFhd.dc.html",
+  "HostQuestion.dc.html",
+  "HostQuestionFhd.dc.html",
+  "HostReveal.dc.html",
+  "HostRevealFhd.dc.html",
+  "HostResultats.dc.html",
+  "HostResultatsFhd.dc.html",
+  "HostCloture.dc.html",
+  "HostClotureFhd.dc.html",
+  "TelLobby.dc.html",
+  "TelLobbyS25.dc.html",
+  "TelJeu.dc.html",
+  "TelJeuS25.dc.html",
+  "TelAttente.dc.html",
+  "TelAttenteS25.dc.html",
+  "TelBonne.dc.html",
+  "TelBonneS25.dc.html",
+  "TelFausse.dc.html",
+  "TelFausseS25.dc.html",
+  "TelHote.dc.html",
+  "TelHoteS25.dc.html",
+  "TelChoixQuiz.dc.html",
+  "TelChoixQuizS25.dc.html",
+  "TelChoixPlaylist.dc.html",
+  "TelChoixPlaylistS25.dc.html",
+  "TelChoixJeu.dc.html",
+  "TelChoixJeuS25.dc.html",
+  "HostChoixPlaylist.dc.html",
+  "HostChoixPlaylistFhd.dc.html",
+  "HostChoixQuiz.dc.html",
+  "HostChoixQuizFhd.dc.html",
+  "TelBonneHote.dc.html",
+  "TelBonneHoteS25.dc.html",
+  "TelBonneHoteMenu.dc.html",
+  "TelBonneHoteMenuS25.dc.html",
+  "Artboard-e9e5.dc.html",
+  "TvUywIntro.dc.html",
+  "TvUywIntroBlank.dc.html",
+  "TvUywIntroSub.dc.html",
+  "TvUywIntroExtra.dc.html",
+  "TvUywBlank.dc.html",
+  "TvUywSub.dc.html",
+  "TvUywExtra.dc.html",
+  "TvUywVoteBlank.dc.html",
+  "TvUywVoteSub.dc.html",
+  "TvUywVoteExtra.dc.html",
+  "TvUywReveal.dc.html",
+  "TelUywBlank.dc.html",
+  "TelUywSub.dc.html",
+  "TelUywExtra.dc.html",
+  "TelUywEnvoye.dc.html",
+  "TelUywVote.dc.html",
+  "TelUywVoteFait.dc.html",
+  "TelUywResultat.dc.html",
+  "TvTpIntro.dc.html",
+  "TvChoixTp.dc.html",
+  "TvTpQuestion.dc.html",
+  "TvTpResultat.dc.html",
+  "TelTpChoix.dc.html",
+  "TelTpEnvoye.dc.html",
+  "TelTpResultat.dc.html",
+  "TvBtIntro.dc.html",
+  "TvChoixBt.dc.html",
+  "TvBtEcoute.dc.html",
+  "TvBtReveal.dc.html",
+  "TvBtRevealNul.dc.html",
+  "TvBtScores.dc.html",
+  "TelBtVoix.dc.html",
+  "TelBtEcrit.dc.html",
+  "TelBtFausse.dc.html",
+  "TelBtBonne.dc.html",
+  "TelBtReveal.dc.html"
+ ],
+ "pages": [
+  {
+   "id": "page-1",
+   "name": "TV"
+  },
+  {
+   "id": "page-desktop",
+   "name": "Desktop"
+  },
+  {
+   "id": "page-phone",
+   "name": "Phone"
+  },
+  {
+   "id": "page-8egsh2",
+   "name": "Use Your Words"
+  },
+  {
+   "id": "page-tp",
+   "name": "Tu préfères"
+  },
+  {
+   "id": "page-bt",
+   "name": "Blind test"
+  }
+ ],
+ "title": "Salon Game – écrans (TV, /play, room) – refonte"
+}

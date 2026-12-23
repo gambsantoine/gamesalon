@@ -1,0 +1,32 @@
+# Banc de captures visuelles (maquettes ↔ rendu réel)
+
+Compare chaque écran de la maquette Claude Design (artifact `b73733b4-…`) au rendu réel de l'app, **à la même résolution**, via Chromium headless (Playwright).
+
+## Lancer
+```bash
+export LD_LIBRARY_PATH=/tmp/claude-1000/s/447540243147/scratchpad/root/usr/lib/x86_64-linux-gnu   # libs système extraites sans root
+node scripts/visual/capture.mjs TelJeu 402x874 mobile      # un scénario, une taille (taille par défaut si omise)
+node scripts/visual/capture.mjs HostQuestion 1920x1080
+node scripts/visual/capture.mjs all                         # tous les scénarios × toutes les tailles (~2 min 30)
+node scripts/visual/capture.mjs all --only Host --nobuild   # filtre par sous-chaîne, sans rebuild
+node scripts/visual/ref.mjs                                 # (re)génère les images de maquette (déjà fait au 1er lancement)
+```
+`capture.mjs` rebuild le front si les sources sont plus récentes que `apps/web/dist` (`--nobuild` pour sauter, `--build` pour forcer), puis lance **un serveur Node éphémère par capture** (port libre, SQLite dans le scratchpad, jamais Docker). `--server URL` réutilise un serveur existant (attention aux limiteurs de débit : 5 créations/10 s). `scripts/visual/serve.sh` lance à la main un serveur persistant sur :3917 (`serve.sh stop` l'arrête).
+Liste des scénarios : `node scripts/visual/capture.mjs nimportequoi`.
+
+## Où sont les images (`/tmp/claude-1000/s/447540243147/scratchpad/`, variable `VISUAL_OUT`)
+- `ref/<Planche>.png` : maquette rendue à sa taille exacte (taille = `maquettes/canvas.json`).
+- `live/<Scénario>_<L>x<H>.png` : rendu réel.
+- `sbs/<Scénario>_<L>x<H>.png` : maquette | rendu côte à côte (à regarder avec Read).
+- `diff/…png` : pixels qui diffèrent en rouge. `capture-results.json` : état et % d'écart par capture.
+
+## Fichiers
+- `maquettes/` : copie des planches `.dc.html` + `support.js` (= `dc-runtime.js`) + `canvas.json` (rendu via un mini-serveur HTTP : le runtime fait un `fetch`, `file://` ne marche pas).
+- `lib.mjs` : serveur éphémère, bots WebSocket (`Bot`, `createWorld` salon/host/distance), pilotage du quiz/blind test, pages Playwright avec profil (`deviceId`, `deviceSecret`, `profile`, `hasRoom` dans localStorage) ; plusieurs sockets du même appareil sont acceptés par le serveur : la page et le bot « contrôleur » partagent la même identité.
+- `scenarios.mjs` : les scénarios ; `compare.mjs` : sbs/diff ; `common.mjs` : chemins.
+
+## Déterminisme du chrono
+Quiz : `seconds: 20`, `count: 5`, 8 bots. Les phases à durée (lecture 5 s, question, récap 3 s) sont **figées côté page** : `Date.now` est remplacé par `endsAt - restant` (lecture 2,5 s, question 12 s, récap 1,5 s) après que la page a reçu la phase ; la révélation et les résultats n'ont pas de chrono. Les codes de room, QR et questions (tirées au hasard) varient d'une capture à l'autre ; les réponses justes/fausses des bots sont pilotées d'après les données du quiz.
+
+## Limites connues
+Pas de police emoji dans ce Chromium : les réactions s'affichent en « tofu » (rectangles), sur la maquette comme sur le rendu : ignorer. Les avatars des maquettes sont des visages placeholders, l'app a de vrais avatars : ignorer. Scénarios « approx » = pas de planche dédiée, comparés à la planche voisine.

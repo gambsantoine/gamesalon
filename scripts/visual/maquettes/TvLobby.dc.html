@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>/tv – lobby</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:wght@500;700&display=swap" rel="stylesheet">
+</helmet>
+<div style="width:1280px;height:720px;box-sizing:border-box;overflow:hidden;position:relative;background:#0F0B24;color:#F6F3FF;font-family:'DM Sans',system-ui,sans-serif">
+<div style="height:100%;box-sizing:border-box;padding:24px;display:flex;flex-direction:column;gap:16px">
+<header style="align-self:center;display:flex;align-items:center;justify-content:center;gap:18px;background:#1B1540;border-radius:24px;padding:8px 14px 8px 22px">
+<div><p style="margin:0;font-size:18px">Rejoins sur <b>game.localtest.me/play</b></p><p style="margin:2px 0 0;font-size:15px;color:#C4BCEE">avec le code</p></div>
+<div style="display:flex;gap:6px">
+<sc-for list="{{code}}" as="c" hint-placeholder-count="5">
+<span style="display:flex;align-items:center;justify-content:center;width:44px;height:56px;border-radius:12px;background:#C6FF3D;color:#0F0B24;font-family:'Bricolage Grotesque',sans-serif;font-size:38px;font-weight:800">{{c}}</span>
+</sc-for>
+</div>
+<div style="width:64px;height:64px;background:#fff;border-radius:12px;padding:6px;box-sizing:border-box;flex:none"><div style="width:100%;height:100%;background:repeating-conic-gradient(#0F0B24 0 25%,#fff 0 50%) 0 0/14px 14px"></div></div>
+</header>
+<section style="flex:1;min-height:0;display:flex;flex-wrap:wrap;align-content:center;justify-content:center;gap:20px">
+<sc-for list="{{players}}" as="p" hint-placeholder-count="8">
+<div style="display:flex;align-items:center;gap:12px;width:220px;box-sizing:border-box;background:#271E5E;border-radius:999px;padding:8px 20px 8px 8px;min-width:0">
+<div style="width:56px;height:56px;flex:none"><svg viewBox="0 0 64 64" style="width:100%;height:100%;display:block" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="{{p.bg}}"></circle><path d="{{p.top}}" fill="{{p.fg}}"></path><circle cx="32" cy="36" r="18" fill="{{p.face}}"></circle><circle cx="25" cy="34" r="2.6" fill="#0F0B24"></circle><circle cx="39" cy="34" r="2.6" fill="#0F0B24"></circle><path d="{{p.mouth}}" stroke="#0F0B24" stroke-width="2.6" stroke-linecap="round" fill="none"></path></svg></div>
+<span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-family:'Bricolage Grotesque',sans-serif;font-size:28px;font-weight:800;min-width:0">{{p.name}}</span>
+<sc-if value="{{p.host}}" hint-placeholder-val="{{ false }}"><svg viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="Hôte" style="flex:none"><path d="M3 19 L2 7 L8 12 L12 4 L16 12 L22 7 L21 19 Z" fill="#FFB43D"></path></svg></sc-if>
+</div>
+</sc-for>
+</section>
+<div style="display:flex;align-items:center;justify-content:center;gap:12px;background:#1B1540;border-radius:999px;padding:6px 20px;font-weight:700;font-size:16px">
+<div style="display:flex;align-items:center;gap:12px;min-width:0">
+<span style="background:#C6FF3D;color:#0F0B24;border-radius:999px;padding:4px 12px;font-size:14px;font-weight:800">Room K7M2Q</span>
+<span style="border:2px solid #5B4FA8;border-radius:999px;padding:2px 10px;font-size:14px;font-weight:700">Host</span>
+<span>Choix du jeu en attente</span>
+</div>
+<div style="display:none">
+<button type="button" aria-label="Verrouiller la room" title="Verrouiller" style="width:44px;height:44px;border-radius:50%;background:#271E5E;border:0;display:flex;align-items:center;justify-content:center;cursor:pointer"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#F6F3FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg></button>
+<button type="button" aria-label="Réactions" title="Réactions" style="width:44px;height:44px;border-radius:50%;background:#271E5E;border:0;display:flex;align-items:center;justify-content:center;cursor:pointer"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#F6F3FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M8 14a4.5 4.5 0 0 0 8 0"></path><path d="M9 9.5h.01M15 9.5h.01"></path></svg></button>
+<button type="button" aria-label="Clôturer la room" title="Clôturer la room" style="width:44px;height:44px;border-radius:50%;background:#271E5E;border:0;display:flex;align-items:center;justify-content:center;cursor:pointer"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#FF8FB8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v8"></path><path d="M6.6 6.6a8 8 0 1 0 10.8 0"></path></svg></button>
+<a href="TvChoixJeu.dc.html" style="display:inline-flex;align-items:center;gap:8px;height:44px;box-sizing:border-box;padding:0 24px;border-radius:999px;background:#C6FF3D;color:#0F0B24;font-family:'Bricolage Grotesque',sans-serif;font-size:17px;font-weight:800;text-decoration:none;box-shadow:0 4px 0 #7FA600">Choisir un jeu ›</a>
+</div>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":720}}'>
+const T={cat:"M14 24 L19 5 L31 17 Z M50 24 L45 5 L33 17 Z",peak:"M21 20 L32 3 L43 20 Z",flop:"M14 26 Q10 8 26 9 L28 22 Z M50 26 Q54 8 38 9 L36 22 Z",ant:"M16 20 h7 v-14 h-7 Z M41 20 h7 v-14 h-7 Z",dome:"M14 28 Q32 -4 50 28 Z"};
+const M={smile:"M25 44 Q32 51 39 44",big:"M23 43 Q32 55 41 43",flat:"M27 46 H37"};
+const AV=[
+{name:'Alice',host:true,bg:'#FF5C9D',fg:'#C2185B',face:'#FFE3D1',top:T.cat,mouth:M.smile},
+{name:'Bob',bg:'#3DDCFF',fg:'#1A9CC0',face:'#FFEBD6',top:T.flop,mouth:M.big},
+{name:'Chloé',bg:'#C6FF3D',fg:'#8DBF1B',face:'#FFE3D1',top:T.peak,mouth:M.smile},
+{name:'Dylan',bg:'#FFB43D',fg:'#D98A0A',face:'#FFEBD6',top:T.ant,mouth:M.flat},
+{name:'Emma',bg:'#8B6BFF',fg:'#5B3FD6',face:'#FFE3D1',top:T.dome,mouth:M.big},
+{name:'Farid',bg:'#FF7A59',fg:'#D4472A',face:'#F5D2B3',top:T.cat,mouth:M.big},
+{name:'Gaëlle',bg:'#3DFFB4',fg:'#17B87C',face:'#FFE3D1',top:T.flop,mouth:M.smile},
+{name:'Hugo',bg:'#7AA2FF',fg:'#3F63D1',face:'#FFEBD6',top:T.ant,mouth:M.smile}];
+class Component extends DCLogic {
+  renderVals() { return { code:['K','7','M','2','Q'], players: AV }; }
+}
+</script>
+</body>
+</html>

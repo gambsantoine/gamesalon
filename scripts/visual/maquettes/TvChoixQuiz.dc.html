@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>/tv – thème du quiz</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:#0F0B24}
+button{font-family:inherit}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:wght@500;700&display=swap" rel="stylesheet">
+</helmet>
+<div style="width:1280px;height:720px;box-sizing:border-box;overflow:hidden;position:relative;background:#0F0B24;color:#F6F3FF;font-family:'DM Sans',system-ui,sans-serif">
+<div aria-hidden="true" style="position:absolute;inset:0;padding:24px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:space-between;opacity:.45"><div style="height:144px;background:#1B1540;border-radius:36px"></div><div style="height:76px;background:#1B1540;border-radius:999px"></div></div>
+<div aria-hidden="true" style="position:absolute;inset:0;background:rgba(15,11,36,.78)"></div>
+<section style="position:absolute;left:120px;top:48px;width:1040px;height:624px;box-sizing:border-box;background:#1B1540;border-radius:44px;padding:28px 36px 28px;display:flex;flex-direction:column;gap:14px;box-shadow:0 0 0 3px #3A2F82">
+<div style="display:flex;align-items:center;justify-content:space-between">
+<div style="display:flex;gap:10px"><span style="display:inline-flex;align-items:center;gap:8px;border-radius:999px;font-size:16px;font-weight:800;background:#5B3FD6;color:#fff;padding:6px 18px"><b style="font-family:'Bricolage Grotesque',sans-serif">1</b>Jeu</span><span style="display:inline-flex;align-items:center;gap:8px;border-radius:999px;font-size:16px;font-weight:800;background:#C6FF3D;color:#0F0B24;padding:6px 18px"><b style="font-family:'Bricolage Grotesque',sans-serif">2</b>Thème</span></div>
+<span></span>
+</div>
+<div style="display:flex;align-items:center;justify-content:space-between;gap:24px"><h2 style="margin:0;font-family:'Bricolage Grotesque',sans-serif;font-size:40px;line-height:1.1;font-weight:800">Quiz : choisis un thème</h2>
+<span></span></div>
+<div style="flex:1;min-height:0;display:flex;flex-direction:column;gap:10px;overflow:hidden">
+<sc-for list="{{cats}}" as="c" hint-placeholder-count="3">
+<section style="display:flex;flex-direction:column;gap:6px;min-height:0">
+<div style="display:flex;align-items:baseline;justify-content:space-between"><h3 style="margin:0;font-family:'Bricolage Grotesque',sans-serif;font-size:21px;font-weight:800">{{c.name}}</h3><span></span></div>
+<div style="display:flex;gap:12px;overflow:hidden;margin-right:-36px">
+<sc-for list="{{c.items}}" as="t" hint-placeholder-count="6">
+<div style="{{t.style}}"><span aria-hidden="true" style="position:absolute;right:-6px;bottom:-14px;font-size:64px;line-height:1;opacity:.95;transform:rotate(-12deg);filter:drop-shadow(0 4px 6px rgba(0,0,0,.35))">{{t.emoji}}</span><span style="font-family:'Bricolage Grotesque',sans-serif;font-size:22px;line-height:1.1;font-weight:800;position:relative;max-width:70%">{{t.name}}</span></div>
+</sc-for>
+</div>
+</section>
+</sc-for>
+</div>
+<div style="display:flex;align-items:center;justify-content:center"><span style="background:#271E5E;border-radius:999px;padding:10px 28px;font-size:20px;font-weight:700;color:#C4BCEE">L’hôte choisit le thème sur son téléphone ou son ordinateur</span></div>
+</section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":720}}'>
+const EM={"Culture générale": "🧠", "Cinéma et séries": "🎬", "Musique": "🎵", "Sport": "⚽", "Mélange": "🎲", "Animaux": "🐾", "Histoire": "🏛️", "Géographie": "🌍", "Gastronomie": "🍕", "Jeux vidéo": "🎮", "Littérature": "📚", "Art": "🎨", "Sciences": "🔬", "Espace": "🚀", "Nature": "🌿", "Corps humain": "🫀", "Technologie": "💻", "Maths": "➗"};
+class Component extends DCLogic {
+  renderVals() {
+    const C=[
+      ['Populaires',[['Culture générale','#FF5C9D',48],['Cinéma et séries','#3DDCFF',36],['Musique','#FFB43D',40],['Sport','#3DFFB4',32],['Mélange','#C6FF3D',120],['Animaux','#FF7A59',28]]],
+      ['Culture et loisirs',[['Histoire','#FF7A59',30],['Géographie','#7AA2FF',34],['Gastronomie','#FFB43D',22],['Jeux vidéo','#8B6BFF',26],['Littérature','#FF5C9D',18],['Art','#3DDCFF',16]]],
+      ['Sciences et nature',[['Sciences','#8B6BFF',38],['Espace','#7AA2FF',20],['Nature','#3DFFB4',24],['Corps humain','#FF5C9D',18],['Technologie','#3DDCFF',22],['Maths','#FFB43D',14]]]
+    ];
+    const base="box-sizing:border-box;flex:none;width:186px;height:84px;border-radius:20px;padding:0 16px;display:flex;flex-direction:column;justify-content:center;gap:4px;position:relative;overflow:hidden;";
+    return { cats: C.map((c)=>({name:c[0],items:c[1].map((n)=>({name:n[0],dot:n[1],emoji:EM[n[0]]||'❓',style:base+(n[0]==='Cinéma et séries'?'background:#C6FF3D;color:#0F0B24':'background:linear-gradient(135deg,'+n[1]+'66 0%,#271E5E 70%);color:#F6F3FF')}))})) };
+  }
+}
+</script>
+</body>
+</html>

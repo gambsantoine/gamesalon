@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>/tv – en jeu</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:#0F0B24}
+button{font-family:inherit}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:wght@500;700&display=swap" rel="stylesheet">
+</helmet>
+<div style="width:1280px;height:720px;box-sizing:border-box;overflow:hidden;position:relative;background:#0F0B24;color:#F6F3FF;font-family:'DM Sans',system-ui,sans-serif">
+<div style="height:100%;box-sizing:border-box;padding:24px;display:flex;flex-direction:column;gap:16px">
+<div style="display:flex;align-items:center;justify-content:space-between">
+<span style="background:#C6FF3D;color:#0F0B24;border-radius:999px;padding:8px 20px;font-size:22px;font-weight:800">Room K7M2Q</span>
+<span style="display:flex;align-items:center;justify-content:center;width:96px;height:96px;border-radius:50%;border:8px solid #C6FF3D;box-sizing:border-box;font-family:'Bricolage Grotesque',sans-serif;font-size:44px;font-weight:800">12</span>
+</div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center">
+<span style="font-size:26px;font-weight:700;color:#C4BCEE">Question 3/10</span>
+<h1 style="margin:0;max-width:1000px;font-family:'Bricolage Grotesque',sans-serif;font-size:72px;line-height:1.05;font-weight:800;letter-spacing:-.02em">Quelle est la capitale de la France ?</h1>
+</div>
+<div style="flex:1;min-height:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:48px">
+<sc-for list="{{answers}}" as="a" hint-placeholder-count="4">
+<div style="{{a.style}}"><span style="width:72px;height:72px;border-radius:50%;background:rgba(15,11,36,.22);display:flex;align-items:center;justify-content:center;font-family:'Bricolage Grotesque',sans-serif;font-size:40px;font-weight:800;flex:none">{{a.l}}</span>{{a.t}}</div>
+</sc-for>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":720}}'>
+const COL=[['#5B3FD6','#fff'],['#FF5C9D','#0F0B24'],['#3DDCFF','#0F0B24'],['#FFB43D','#0F0B24']];
+const TXT=['Paris','Lyon','Marseille','Bordeaux'];
+class Component extends DCLogic {
+  renderVals() { return { answers: TXT.map((t,i)=>({l:'ABCD'[i],t,style:"display:flex;align-items:center;gap:24px;border-radius:36px;padding:0 36px;font-family:'Bricolage Grotesque',sans-serif;font-size:52px;font-weight:800;background:"+COL[i][0]+";color:"+COL[i][1]})) }; }
+}
+</script>
+</body>
+</html>
