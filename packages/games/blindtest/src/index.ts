@@ -11,6 +11,8 @@ export const MAX_POINTS = 1000;
 export const SPEED_PENALTY = 500; // répondre à la dernière seconde fait perdre 500 points au plus : score entre 500 et 1000
 /** « Écoute ! » : décompte avant le début du morceau (aucun son, aucun choix). */
 export const INTRO_MS = 4000;
+/** Entre deux morceaux : un seul court délai, sans récapitulatif ni décompte. */
+export const NEXT_INTRO_MS = 1000;
 /** Récapitulatif des vitesses affiché avant de passer au morceau suivant. */
 export const SUMMARY_MS = 3000;
 /** Durée de validité d'un jeton audio à partir de l'ouverture du morceau (les relais l'appliquent aussi). */
@@ -79,9 +81,9 @@ function makeTokens(n: number, seed: string | undefined, random: () => number): 
   return out;
 }
 
-function openTrack(state: BlindState, index: number, now: number): BlindState {
+function openTrack(state: BlindState, index: number, now: number, introMs = NEXT_INTRO_MS): BlindState {
   const t = state.tracks[index]!;
-  return { ...state, index, phase: "intro", duration: durationOf(t), openedAt: now, startedAt: now, endsAt: now + INTRO_MS, answers: {}, result: null };
+  return { ...state, index, phase: "intro", duration: durationOf(t), openedAt: now, startedAt: now, endsAt: now + introMs, answers: {}, result: null };
 }
 
 function beginListening(state: BlindState, now: number): BlindState {
@@ -159,7 +161,7 @@ export const blindTestGame: GameModule<BlindConfig | undefined, BlindState> & { 
       totals: Object.fromEntries(players.map((p) => [p.playerId, 0])),
       rights: Object.fromEntries(players.map((p) => [p.playerId, 0])), skipped: [], finished: false,
     };
-    return openTrack(base, 0, ctx.now);
+    return openTrack(base, 0, ctx.now, INTRO_MS); // premier morceau : décompte « Écoute ! »
   },
 
   start: (state) => introEffects(state),
@@ -201,8 +203,7 @@ export const blindTestGame: GameModule<BlindConfig | undefined, BlindState> & { 
       return { state: reveal(state), effects: [{ type: "cancelTimer", id: listenId(i) }] };
 
     if (event.from === "host" && event.name === "next" && state.phase === "reveal") {
-      const next: BlindState = { ...state, phase: "summary", endsAt: ctx.now + SUMMARY_MS };
-      return { state: next, effects: [{ type: "timer", id: summaryId(i), endsAt: next.endsAt }] };
+      return advance(state, ctx.now, []); // pas de récapitulatif : 1 s puis le morceau suivant
     }
     if (event.from === "timer" && event.name === summaryId(i) && state.phase === "summary") return advance(state, ctx.now, []);
     // « Passer les résultats » : de la révélation ou du récapitulatif, directement au morceau suivant.
@@ -231,7 +232,7 @@ export const blindTestGame: GameModule<BlindConfig | undefined, BlindState> & { 
     };
     const counts = revealed ? t.choices.map((_, k) => Object.values(state.answers).filter((a) => a.choice === k).length) : undefined;
     const base = {
-      index: state.index, total: state.tracks.length, phase: state.phase, seconds: state.duration / 1000, introMs: INTRO_MS,
+      index: state.index, total: state.tracks.length, phase: state.phase, seconds: state.duration / 1000, introMs: state.phase === "intro" ? state.endsAt - state.startedAt : INTRO_MS,
       startedAt: state.startedAt, endsAt: state.endsAt, summaryMs: SUMMARY_MS, question, themeId: state.themeId,
       answered: Object.keys(state.answers).length, players: state.players.length,
       totals: state.totals, rights: state.rights, finished: state.finished, skipped: state.skipped.length,

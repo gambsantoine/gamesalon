@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import type { Ctx, GameEvent, Player } from "@salon/core";
 import {
-  AUDIO_TOKEN_TTL_MS, INTRO_MS, MAX_POINTS, SPEED_PENALTY, SUMMARY_MS, TRACKS_PER_GAME, THEMES,
+  AUDIO_TOKEN_TTL_MS, INTRO_MS, NEXT_INTRO_MS, MAX_POINTS, SPEED_PENALTY, SUMMARY_MS, TRACKS_PER_GAME, THEMES,
   blindTestGame as g, lookupAudioToken, upcomingSources, validateTrack,
   type BlindState, type BlindTheme, type Track,
 } from "./index.js";
@@ -44,11 +44,9 @@ describe("blindtest : déroulé", () => {
     expect(l.effects).toEqual([{ type: "timer", id: "l0", endsAt: l.state.endsAt }]);
     s = run(l.state, ev("timer", "l0"), l.state.endsAt).state;
     expect(s.phase).toBe("reveal");
-    const sum = run(s, ev("host", "next"), 20000);
-    expect(sum.state.phase).toBe("summary");
-    expect(sum.state.endsAt).toBe(20000 + SUMMARY_MS);
-    const n = run(sum.state, ev("timer", "s0"), 23000);
+    const n = run(s, ev("host", "next"), 20000);
     expect(n.state.phase).toBe("intro");
+    expect(n.state.endsAt).toBe(20000 + NEXT_INTRO_MS); // 1 s entre le résultat et le morceau suivant
     expect(n.state.index).toBe(1);
     expect(n.effects.some((e) => e.type === "timer" && e.id === "i1")).toBe(true);
     let t = listen(n.state, 28000);
@@ -64,10 +62,9 @@ describe("blindtest : déroulé", () => {
     expect(s.phase).toBe("reveal");
     const a = run(s, ev("host", "skip"), 9000);
     expect(a.state.index).toBe(1);
-    const sum = run(s, ev("host", "next"), 9000).state;
-    const b = run(sum, ev("host", "skip"), 9500);
+    const b = run(s, ev("host", "next"), 9000); // « next » mène directement au morceau suivant (1 s), sans récap
     expect(b.state.index).toBe(1);
-    expect(b.effects[0]).toEqual({ type: "cancelTimer", id: "s0" });
+    expect(b.state.phase).toBe("intro");
   });
   it("un joueur ne peut pas piloter la partie ni forger « unavailable »", () => {
     const s = init();
@@ -233,7 +230,7 @@ describe("blindtest : morceau indisponible (repli)", () => {
     expect(r.state.phase).toBe("intro");
     expect(r.state.skipped).toEqual([0]);
     expect(r.effects).toContainEqual({ type: "cancelTimer", id: "i0" });
-    expect(r.effects).toContainEqual({ type: "timer", id: "i1", endsAt: 2000 + INTRO_MS });
+    expect(r.effects).toContainEqual({ type: "timer", id: "i1", endsAt: 2000 + NEXT_INTRO_MS });
     expect(r.state.totals).toEqual({ a: 0, b: 0 });
   });
   it("ignoré si l'index n'est plus le bon ; fin de partie si c'est le dernier morceau", () => {
