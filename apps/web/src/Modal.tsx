@@ -37,7 +37,7 @@ export function useDialog<T extends HTMLElement>(onClose: () => void, initial?: 
 const u = (n: number) => `calc(${n} * var(--u))`;
 const backdrop = "fixed inset-0 z-50 flex items-center justify-center overflow-y-auto bg-ink/[.78] p-4";
 /** Sur les pages « ordinateur » (/play), l'échelle plafonne : sinon la fenêtre grossit avec l'écran comme sur une TV. */
-const pageScale = { "--u": "max(1px, min(.078125vw, .1388889vh, 1.05px))" } as CSSProperties;
+const pageScale = { "--u": "max(1px, min(.078125vw, .1388889vh, 1px))" } as CSSProperties;
 const dialogStyle = { gap: u(18), borderRadius: u(44), padding: `${u(32)} ${u(36)}`, maxWidth: `min(${u(680)}, 100%)`, maxHeight: "94dvh", boxSizing: "border-box" as const };
 
 /** Fenêtre de confirmation (maquette HostCloture) : Échap ou clic hors de la boîte pour annuler, focus sur « Annuler » par sécurité. */
@@ -50,7 +50,7 @@ export function ConfirmModal({ title, children, confirmLabel, cancelLabel, dange
   return (
     <div className={backdrop} style={page ? pageScale : undefined} onMouseDown={(e) => { if (e.target === e.currentTarget) onCancel(); }}>
       <div ref={box} tabIndex={-1} role="alertdialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-text" className="grid w-full overflow-y-auto bg-panel ring-[3px] ring-line" style={dialogStyle}>
-        <h2 id="modal-title" className="font-display font-extrabold leading-tight" style={{ fontSize: `max(24px, ${u(40)})`, margin: 0 }}>{title}</h2>
+        <h2 id="modal-title" className="font-display font-extrabold leading-tight" style={{ fontSize: `max(24px, min(${u(40)}, 8vw))`, margin: 0 }}>{title}</h2>
         <div id="modal-text" className="grid gap-3 text-left text-soft leading-[1.4]" style={{ fontSize: `max(15px, ${u(20)})` }}>{children}</div>
         <div className="flex flex-wrap justify-end" style={{ gap: u(12) }}>
           <button ref={cancelRef} type="button" onClick={onCancel} className="d-ghost">{cancelLabel}</button>
@@ -70,7 +70,7 @@ export function ChoiceModal({ title, options, cancelLabel, page, onCancel }: {
   return (
     <div className={backdrop} style={page ? pageScale : undefined} onMouseDown={(e) => { if (e.target === e.currentTarget) onCancel(); }}>
       <div ref={box} tabIndex={-1} role="dialog" aria-modal="true" aria-labelledby="choice-title" className="grid w-full overflow-y-auto bg-panel ring-[3px] ring-line" style={dialogStyle}>
-        <h2 id="choice-title" className="font-display font-extrabold leading-tight" style={{ fontSize: `max(24px, ${u(40)})`, margin: 0 }}>{title}</h2>
+        <h2 id="choice-title" className="font-display font-extrabold leading-tight" style={{ fontSize: `max(24px, min(${u(40)}, 8vw))`, margin: 0 }}>{title}</h2>
         {options.map((o, k) => (
           <button type="button" key={o.title} onClick={o.onPick} className={`grid min-h-11 gap-1.5 rounded-[28px] bg-card px-6 py-5 text-left hover:ring-[3px] hover:ring-lime ${k === 0 ? "ring-[3px] ring-lime" : ""}`}>
             <span className="font-display text-xl font-extrabold text-lime" style={{ fontSize: `max(18px, ${u(30)})` }}>{o.title}</span>

@@ -10,24 +10,27 @@ export function Landing() {
   return (
     <div className="bg-ink">
       <main>
-      <section aria-label={t.appName} className="relative flex min-h-dvh flex-col overflow-hidden">
-      <div aria-hidden className="absolute -right-[18vmin] top-[10vh] h-[62vmin] w-[62vmin] rounded-full bg-violet" />
-      <div aria-hidden className="absolute right-[6vmin] top-[6vh] h-[9vmin] w-[9vmin] rounded-full bg-lime" />
-      <div aria-hidden className="absolute bottom-[26vh] right-[44vmin] h-[6vmin] w-[6vmin] rounded-full border-[1.1vmin] border-pink" />
-      {[["renard.330", "right-[22vw] top-[18vh] h-[20vmin] w-[20vmin]"], ["panda.200", "right-[6vw] top-[14vh] h-[16vmin] w-[16vmin]"], ["grenouille.90", "right-[4vw] top-[46vh] h-[14vmin] w-[14vmin]"], ["lion.45", "right-[24vw] top-[56vh] h-[12vmin] w-[12vmin]"]].map(([seed, pos]) => (
-        <div key={seed} aria-hidden className={`absolute hidden rounded-full shadow-[0_0_0_.8vmin_#0F0B24] sm:block ${pos}`}><Avatar seed={seed!} size={300} fill /></div>
-      ))}
-      <div aria-hidden className="absolute bottom-[22vh] right-[10vw] hidden -rotate-6 rounded-[20px] bg-pink px-[3vmin] py-[1.2vmin] font-display text-[clamp(1.5rem,6vmin,3.5rem)] font-extrabold tracking-[.14em] text-ink sm:block">K7M2Q</div>
-      <div className="relative z-10 mx-auto flex w-full max-w-6xl flex-1 flex-col justify-center gap-7 px-6 py-10 sm:px-12 lg:px-[6vw]">
-        <h1 className="max-w-[10ch] font-display text-[clamp(3.5rem,15vw,8.25rem)] font-extrabold leading-[.92] tracking-[-.03em]">{t.appName}</h1>
-        <p className="max-w-md text-xl leading-snug text-soft sm:text-2xl">{t.tagline}</p>
-        <a href="/play" onClick={go("/play")} className="btn-lime self-start px-11 py-5 text-[1.625rem] leading-none shadow-[0_6px_0_#7FA600]">{t.playButton} ›</a>
-      </div>
-      <div className="relative z-10 mx-auto flex w-full max-w-6xl flex-wrap items-center gap-2 px-6 pb-5 sm:px-12 lg:px-[6vw]">
-        <a href="/tv" onClick={go("/tv")} className="btn-soft px-4 text-[#F6F3FF]">{t.linkTv}</a>
-        <a href="/link" onClick={go("/link")} className="btn-soft px-4 text-[#F6F3FF]">{t.linkRoom}</a>
-        <a href="#comment-ca-marche" className="btn-soft px-4 text-[#F6F3FF]">Comment ça marche ↓</a>
-      </div>
+      <section aria-label={t.appName} className="lp-hero">
+        <div aria-hidden className="lp-art">
+          <div className="lp-disc" />
+          <div className="lp-dot" />
+          <div className="lp-ring" />
+          {([["renard.330", 55, 100, 210], ["panda.200", 295, 60, 170], ["grenouille.90", 340, 280, 150], ["lion.45", 100, 350, 130]] as const).map(([seed, x, y, sz]) => (
+            <div key={seed} className="lp-av" style={{ left: `calc(${x} * var(--u))`, top: `calc(${y} * var(--u))`, width: `calc(${sz} * var(--u))`, height: `calc(${sz} * var(--u))` }}><Avatar seed={seed} size={300} fill /></div>
+          ))}
+          <div className="lp-tag">K7M2Q</div>
+        </div>
+        <div className="lp-text">
+          <h1 className="lp-title"><span>Salon</span> <span>Game</span></h1>
+          <p className="lp-lead">{t.tagline}</p>
+          <a href="/play" onClick={go("/play")} className="lp-play">{t.playButton} ›</a>
+        </div>
+        <div className="lp-foot">
+          <a href="/tv" onClick={go("/tv")} className="lp-pill">{t.linkTv}</a>
+          <a href="/link" onClick={go("/link")} className="lp-pill">{t.linkRoom}</a>
+          <span className="lp-note">Cet appareil est reconnu par un identifiant stocké localement.</span>
+          <a href="#comment-ca-marche" className="lp-pill lp-more">Comment ça marche ↓</a>
+        </div>
       </section>
 
       <div className="mx-auto grid w-full max-w-6xl gap-16 px-6 py-16 sm:px-12 lg:px-[6vw]">

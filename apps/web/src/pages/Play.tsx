@@ -42,12 +42,12 @@ export function Play({ code }: { code?: string }) {
   useEffect(() => { if (view) { store.set("hasRoom", "1"); navigate(`/room/${view.roomId}`); } }, [view]);
 
   const shell = (children: React.ReactNode) => (
-    <div className="flex min-h-dvh flex-col">
-      <NavBar profile={profile} onEdit={() => setEditing(true)} />
+    <div className="relative flex min-h-dvh flex-col">
+      <NavBar wide profile={profile} onEdit={() => setEditing(true)} />
       <h1 className="sr-only">{t.appName} : {t.playButton}</h1>
       {children}
       {editing && profile && <ProfileForm initial={profile} onCancel={() => setEditing(false)} submitLabel={t.save} onDone={(p) => { saveProfile(p); setProfile(p); setEditing(false); }} />}
-      <LegalFooter />
+      <div className="play-foot"><LegalFooter /></div>
     </div>
   );
 
@@ -63,7 +63,7 @@ export function Play({ code }: { code?: string }) {
   const offline = status === "closed" && (!!code || !!store.get("hasRoom"));
   const showError = !!error && !(error.code === "room_not_found" && !code);
   return shell(
-    <main className="mx-auto my-auto grid w-full max-w-[74.75rem] flex-none gap-6 px-4 pb-10 pt-4 sm:px-12 md:grid-cols-2">
+    <main className="mx-auto my-auto grid w-full max-w-[74.75rem] flex-none gap-6 px-4 pb-10 pt-4 sm:px-12 sm:pb-[84px] sm:pt-0 md:grid-cols-2">
       {(offline || showError) && (
         <div className="md:col-span-2">
           <ConnectionBanner show={offline} />
@@ -75,11 +75,11 @@ export function Play({ code }: { code?: string }) {
       )}
       <section aria-labelledby="join-title" className="flex flex-col gap-7 rounded-[36px] bg-panel p-7 sm:min-h-[26.25rem] sm:p-10">
         <h2 id="join-title" className="font-display text-4xl font-extrabold leading-[1.05] sm:text-[2.75rem]">{t.joinTitle[0]} <span className="text-lime">{t.joinTitle[1]}</span></h2>
-        <CodeBoxes label={t.joinTitle.join(" ")} describedBy="join-help" invalid={!!error && !!code} initial={code}
+        <CodeBoxes label={t.joinTitle.join(" ")} describedBy="join-help" start invalid={!!error && !!code} initial={code}
           onChange={(c) => { setTyped(c); if (error) conn.clearError(); }} onComplete={submitCode} />
-        <p id="join-help" className="text-center text-sm text-soft">{t.joinHelp}</p>
+        <p id="join-help" className="sr-only">{t.joinHelp}</p>
         <button type="button" disabled={typed.length < 5 || joining} aria-busy={joining} onClick={() => submitCode(typed)}
-          className="btn-ghost mt-auto min-h-14 !border-[3px] !border-lime px-6 text-xl !text-lime disabled:opacity-50">{joining ? t.joining : t.join}</button>
+          className="btn-ghost mt-auto min-h-[62px] !border-[3px] !border-lime px-6 text-xl !text-lime disabled:opacity-50">{joining ? t.joining : t.join}</button>
         <p role="status" className="sr-only">{joining ? t.joining : ""}</p>
       </section>
       <section aria-labelledby="create-title" className="flex flex-col gap-5 rounded-[36px] bg-lime p-7 text-ink sm:min-h-[26.25rem] sm:p-10">

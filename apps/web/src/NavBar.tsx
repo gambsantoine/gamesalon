@@ -24,13 +24,13 @@ export function ConnectionBanner({ show }: { show: boolean }) {
   return show ? <p role="status" className="mx-auto mb-2 w-fit max-w-full rounded-full bg-card px-4 py-2 text-center text-sm text-soft">{t.connectionLost}</p> : null;
 }
 
-export function NavBar({ profile, onEdit, locked }: { profile: Profile | null; onEdit?: () => void; locked?: boolean }) {
+export function NavBar({ profile, onEdit, locked, wide }: { profile: Profile | null; onEdit?: () => void; locked?: boolean; wide?: boolean }) {
   return (
     <header>
-      <nav aria-label="Navigation principale" className="mx-auto flex w-full max-w-5xl items-center justify-between px-4 py-3 sm:px-8 sm:py-5">
+      <nav aria-label="Navigation principale" className={`mx-auto flex w-full items-center justify-between px-4 py-3 sm:py-5 ${wide ? "sm:px-12" : "max-w-5xl sm:px-8"}`}>
         {locked
           ? <span className="inline-flex min-h-11 items-center font-display text-xl font-extrabold sm:text-2xl">{t.appName}</span>
-          : <a href="/" onClick={(e) => { e.preventDefault(); conn.clearError(); navigate("/"); }} className="inline-flex min-h-11 items-center font-display text-xl font-extrabold sm:text-2xl">{t.appName}</a>}
+          : <a href="/" onClick={(e) => { e.preventDefault(); conn.clearError(); navigate("/"); }} className="inline-flex min-h-11 items-center font-display text-xl font-extrabold sm:text-[26px]">{t.appName}</a>}
         {profile && locked && (
           <span className="flex min-h-11 items-center gap-2 rounded-full bg-panel py-1 pl-1 pr-4 text-sm font-bold sm:text-lg">
             <Avatar seed={profile.avatar} size={36} /> <span className="max-w-[8rem] truncate">{profile.pseudo}</span>
@@ -38,8 +38,8 @@ export function NavBar({ profile, onEdit, locked }: { profile: Profile | null; o
         )}
         {profile && !locked && (
           <button onClick={() => onEdit?.()} aria-label={`${t.editProfile} (${profile.pseudo})`} title={t.editProfile}
-            className="flex min-h-11 items-center gap-2 rounded-full bg-panel py-1 pl-1 pr-4 text-sm font-bold hover:bg-card sm:text-lg">
-            <Avatar seed={profile.avatar} size={36} /> <span className="max-w-[8rem] truncate">{profile.pseudo}</span>
+            className={`flex min-h-11 items-center gap-2 rounded-full bg-panel pl-1 text-sm font-bold hover:bg-card sm:text-lg ${wide ? "py-1.5 pr-4 sm:gap-3 sm:pr-5" : "py-1 pr-4"}`}>
+            <Avatar seed={profile.avatar} size={wide ? 44 : 36} /> <span className="max-w-[8rem] truncate">{profile.pseudo}</span>
           </button>
         )}
       </nav>
