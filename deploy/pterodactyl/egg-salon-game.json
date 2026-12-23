@@ -1,0 +1,102 @@
+{
+  "_comment": "Egg Pterodactyl pour Salon Game (serveur Node unique : API, WebSocket et front). Importer via Admin > Nests > Import Egg.",
+  "meta": {
+    "version": "PTDL_v2",
+    "update_url": null
+  },
+  "exported_at": "2026-12-24T00:00:00+00:00",
+  "name": "Salon Game",
+  "author": "salon-game@example.com",
+  "description": "Plateforme de jeux de soirée (quiz, blind test) : un seul processus Node sert le site, l'API et les WebSockets sur l'IP et le port alloués.",
+  "features": null,
+  "docker_images": {
+    "Node.js 22": "ghcr.io/parkervcp/yolks:nodejs_22"
+  },
+  "file_denylist": [],
+  "startup": "PORT={{SERVER_PORT}} ./apps/server/node_modules/.bin/tsx apps/server/src/main.ts",
+  "config": {
+    "files": "{}",
+    "startup": "{\"done\": \"salon-game server on\"}",
+    "logs": "{}",
+    "stop": "^C"
+  },
+  "scripts": {
+    "installation": {
+      "script": "#!/bin/bash\n# Installation de Salon Game : récupère le code (git), installe les dépendances et compile le front.\nset -euo pipefail\nexport CI=true DEBIAN_FRONTEND=noninteractive\napt-get update -y && apt-get install -y --no-install-recommends git ca-certificates\ncd /mnt/server\n\nif [ -d .git ]; then\n  echo \"Mise à jour du dépôt existant…\"\n  git pull --ff-only\nelif [ -d apps/server ]; then\n  echo \"Fichiers déjà présents (envoi manuel) : pas de clonage.\"\nelse\n  [ -n \"${GIT_URL:-}\" ] || { echo \"GIT_URL est vide : renseigne l'adresse du dépôt ou envoie les fichiers à la main.\"; exit 1; }\n  URL=\"${GIT_URL}\"\n  if [ -n \"${GIT_TOKEN:-}\" ]; then URL=\"${GIT_URL/https:\\/\\//https://oauth2:${GIT_TOKEN}@}\"; fi\n  git clone --depth 1 --branch \"${GIT_BRANCH:-master}\" \"${URL}\" /tmp/src\n  git -C /tmp/src remote set-url origin \"${GIT_URL}\"   # le jeton ne reste pas dans .git/config\n  cp -a /tmp/src/. /mnt/server/\nfi\n\ncorepack enable\npnpm install --frozen-lockfile\npnpm --filter @salon/web build\nmkdir -p /mnt/server/data\necho \"Installation terminée.\"\n",
+      "container": "node:22-bookworm-slim",
+      "entrypoint": "bash"
+    }
+  },
+  "variables": [
+    {
+      "name": "Dépôt Git",
+      "description": "Adresse HTTPS du dépôt du projet (laisser vide si tu envoies les fichiers à la main).",
+      "env_variable": "GIT_URL",
+      "default_value": "",
+      "user_viewable": true,
+      "user_editable": true,
+      "rules": "nullable|string|max:300",
+      "field_type": "text"
+    },
+    {
+      "name": "Branche",
+      "description": "Branche à récupérer.",
+      "env_variable": "GIT_BRANCH",
+      "default_value": "master",
+      "user_viewable": true,
+      "user_editable": true,
+      "rules": "required|string|max:100",
+      "field_type": "text"
+    },
+    {
+      "name": "Jeton d'accès Git",
+      "description": "Jeton pour un dépôt privé (optionnel).",
+      "env_variable": "GIT_TOKEN",
+      "default_value": "",
+      "user_viewable": true,
+      "user_editable": true,
+      "rules": "nullable|string|max:200",
+      "field_type": "text"
+    },
+    {
+      "name": "Derrière un proxy",
+      "description": "1 si un proxy de confiance (Traefik, Nginx) est devant le serveur : l'IP des joueurs vient alors de X-Forwarded-For. 0 en accès direct.",
+      "env_variable": "TRUST_PROXY",
+      "default_value": "0",
+      "user_viewable": true,
+      "user_editable": true,
+      "rules": "required|in:0,1",
+      "field_type": "text"
+    },
+    {
+      "name": "Dossier de données",
+      "description": "Base SQLite des rooms et des appareils.",
+      "env_variable": "DATA_DIR",
+      "default_value": "/home/container/data",
+      "user_viewable": true,
+      "user_editable": false,
+      "rules": "required|string|max:200",
+      "field_type": "text"
+    },
+    {
+      "name": "Dossier du site",
+      "description": "Front compilé servi par le serveur.",
+      "env_variable": "STATIC_DIR",
+      "default_value": "/home/container/apps/web/dist",
+      "user_viewable": true,
+      "user_editable": false,
+      "rules": "required|string|max:200",
+      "field_type": "text"
+    },
+    {
+      "name": "Environnement",
+      "description": "Mode d'exécution.",
+      "env_variable": "NODE_ENV",
+      "default_value": "production",
+      "user_viewable": true,
+      "user_editable": false,
+      "rules": "required|string|in:production,development",
+      "field_type": "text"
+    }
+  ]
+}
