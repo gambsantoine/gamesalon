@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { quizGame, THEMES, validateQuestion, INTRO_MS, SUMMARY_MS, MAX_SECONDS, MIN_SECONDS, success, type Question, type QuizState } from "./index.js";
+import { quizGame, THEMES, validateQuestion, INTRO_MS, SUMMARY_MS, REVEAL_MS, MAX_SECONDS, MIN_SECONDS, success, type Question, type QuizState } from "./index.js";
 
 const players = [{ playerId: "a", pseudo: "A", avatar: "x" }, { playerId: "b", pseudo: "B", avatar: "x" }, { playerId: "c", pseudo: "C", avatar: "x" }];
 const single: Question = { id: "s", text: "Q ?", choices: [{ text: "1" }, { text: "2" }, { text: "3" }], correct: [1] };
@@ -99,15 +99,15 @@ describe("déroulement", () => {
     let effects: unknown[] = [];
     for (const id of ["a", "b", "c"]) ({ state: s, effects } = quizGame.reduce(s, { from: "player", playerId: id, name: "answer", data: { choices: q.multiple ? q.correct : [q.correct[0]!] } }, ctx(3000)));
     expect(s.phase).toBe("reveal");
-    expect(effects).toEqual([{ type: "cancelTimer", id: "q0" }]);
+    expect(effects).toEqual([{ type: "cancelTimer", id: "q0" }, { type: "timer", id: "r0", endsAt: 3000 + REVEAL_MS }]);
   });
-  it("à la fin du minuteur la révélation donne les points, 1000 au plus vite et 500 à la dernière seconde", () => {
+  it("à la fin du minuteur la révélation donne les points, 100 au plus vite et 50 à la dernière seconde", () => {
     let s = start({ count: 1, themeId: "t", themes: [{ ...theme, questions: [single] }] });
     s = quizGame.reduce(s, { from: "player", playerId: "a", name: "answer", data: { choices: [1] } }, ctx(1000)).state; // instantané
     s = quizGame.reduce(s, { from: "player", playerId: "b", name: "answer", data: { choices: [1] } }, ctx(1000 + 20_000)).state; // dernière seconde
     s = quizGame.reduce(s, { from: "player", playerId: "c", name: "answer", data: { choices: [0] } }, ctx(5000)).state; // faux
     expect(s.phase).toBe("reveal");
-    expect(s.totals).toEqual({ a: 1000, b: 500, c: 0 });
+    expect(s.totals).toEqual({ a: 100, b: 50, c: 0 });
     expect(s.rights).toEqual({ a: 1, b: 1, c: 0 });
   });
   it("le minuteur révèle même sans réponse ; un minuteur périmé est ignoré", () => {
@@ -133,7 +133,7 @@ describe("déroulement", () => {
     expect(s.phase).toBe("reveal");
     const sm = quizGame.reduce(s, { from: "host", name: "next" }, ctx(3000));
     expect(sm.state.phase).toBe("summary"); // 3 s de récapitulatif des vitesses avant la suite
-    expect(sm.effects).toEqual([{ type: "timer", id: "s0", endsAt: 3000 + SUMMARY_MS }]);
+    expect(sm.effects).toEqual([{ type: "cancelTimer", id: "r0" }, { type: "timer", id: "s0", endsAt: 3000 + SUMMARY_MS }]);
     const n = quizGame.reduce(sm.state, { from: "timer", name: "s0" }, ctx(3000 + SUMMARY_MS));
     expect(n.state.index).toBe(1);
     expect(n.state.phase).toBe("intro"); // la question suivante commence par sa lecture
@@ -190,19 +190,31 @@ describe("réponses multiples", () => {
     s = quizGame.reduce(s, { from: "player", playerId: "a", name: "answer", data: { choices: [0, 2] } }, ctx(1000)).state;
     s = quizGame.reduce(s, { from: "player", playerId: "b", name: "answer", data: { choices: [0] } }, ctx(1000)).state;
     s = quizGame.reduce(s, { from: "host", name: "skip" }, ctx(1000)).state;
-    expect(s.totals).toEqual({ a: 1000, b: 500, c: 0 });
+    expect(s.totals).toEqual({ a: 100, b: 50, c: 0 });
     expect(s.rights).toEqual({ a: 1, b: 0, c: 0 });
   });
 });
 
 describe("redémarrage du serveur", () => {
-  it("réarme le minuteur de la phase en cours : lecture, chrono, rien en révélation", () => {
+  it("réarme le minuteur de la phase en cours : lecture, chrono, minuteur de 5 s en révélation", () => {
     const i = intro();
     expect(quizGame.resume!(i, ctx())).toEqual([{ type: "timer", id: "i0", endsAt: i.endsAt }]);
     const q = start();
     expect(quizGame.resume!(q, ctx())).toEqual([{ type: "timer", id: "q0", endsAt: q.endsAt }]);
     const r = quizGame.reduce(q, { from: "host", name: "skip" }, ctx(2000)).state;
-    expect(quizGame.resume!(r, ctx())).toEqual([]);
+    expect(quizGame.resume!(r, ctx())).toEqual([{ type: "timer", id: "r0", endsAt: r.endsAt }]);
+  });
+  it("résultat : 5 s puis récapitulatif tout seul (sans l'hôte) ; l'hôte peut passer avant", () => {
+    let s = start();
+    const r = quizGame.reduce(s, { from: "host", name: "skip" }, ctx(2000));
+    expect(r.state.phase).toBe("reveal");
+    expect(r.state.endsAt).toBe(2000 + REVEAL_MS);
+    expect(r.effects).toContainEqual({ type: "timer", id: "r0", endsAt: 2000 + REVEAL_MS });
+    const auto = quizGame.reduce(r.state, { from: "timer", name: "r0" }, ctx(2000 + REVEAL_MS));
+    expect(auto.state.phase).toBe("summary");
+    expect(auto.effects).toEqual([{ type: "timer", id: "s0", endsAt: 2000 + REVEAL_MS + SUMMARY_MS }]);
+    expect(quizGame.reduce(auto.state, { from: "timer", name: "r0" }, ctx(9000)).state.phase).toBe("summary"); // minuteur périmé ignoré
+    s = r.state;
   });
 });
 

@@ -10,12 +10,14 @@ export const MAX_SECONDS = 30;
 export const DEFAULT_SECONDS = 20;
 /** Une partie : 15 questions tirées au hasard dans le thème (ou dans le mélange). */
 export const QUESTIONS_PER_GAME = 15;
-export const MAX_POINTS = 1000;
+export const MAX_POINTS = 100;
 /** Durée pendant laquelle seuls la question et son image sont affichées, avant les options et le chrono. */
 export const INTRO_MS = 5000;
 /** Récapitulatif (qui a répondu, à quelle vitesse) affiché avant de passer à la suite. */
 export const SUMMARY_MS = 3000;
-export const SPEED_PENALTY = 500; // un joueur qui répond à la dernière seconde perd 500 points au plus
+export const SPEED_PENALTY = 50; // un joueur qui répond à la dernière seconde perd 50 points au plus (une bonne réponse vaut de 50 à 100)
+/** Phase résultat : la bonne réponse reste affichée 5 s, puis le récapitulatif démarre tout seul (l'hôte peut passer avant). */
+export const REVEAL_MS = 5000;
 
 export interface QuizConfig {
   /** Un thème, ou rien pour mélanger tous les thèmes. */
@@ -66,6 +68,7 @@ const clamp = (n: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, n
 const timerId = (i: number) => `q${i}`;
 const introId = (i: number) => `i${i}`;
 const summaryId = (i: number) => `s${i}`;
+const revealId = (i: number) => `r${i}`;
 /** Chrono d'une question : son champ `seconds` (JSON) sinon le réglage de la partie, toujours entre 5 et 30 s. */
 const durationOf = (q: Question, fallback: number) => clamp(Math.floor(q.seconds ?? fallback), MIN_SECONDS, MAX_SECONDS) * 1000;
 
@@ -85,7 +88,7 @@ function beginTimer(state: QuizState, now: number): QuizState {
   return { ...state, phase: "question", startedAt: now, endsAt: now + state.duration };
 }
 
-function reveal(state: QuizState): QuizState {
+function reveal(state: QuizState, now: number): QuizState {
   const q = state.questions[state.index]!;
   const correct: Record<string, boolean> = {};
   const gain: Record<string, number> = {};
@@ -102,7 +105,12 @@ function reveal(state: QuizState): QuizState {
     gain[id] = Math.round(part * (MAX_POINTS - SPEED_PENALTY * ratio));
     totals[id] = (totals[id] ?? 0) + gain[id]!;
   }
-  return { ...state, phase: "reveal", result: { correct, gain }, totals, rights };
+  return { ...state, phase: "reveal", endsAt: now + REVEAL_MS, result: { correct, gain }, totals, rights };
+}
+/** Entrée en phase résultat : état + minuteur de 5 s (plus `extra`, les minuteurs à annuler). */
+function toReveal(state: QuizState, now: number, extra: Effect[] = []): { state: QuizState; effects: Effect[] } {
+  const next = reveal(state, now);
+  return { state: next, effects: [...extra, { type: "timer", id: revealId(state.index), endsAt: next.endsAt }] };
 }
 
 /** Minuteur de la phase de lecture ; celui du chrono est lancé quand elle se termine. */
@@ -140,6 +148,7 @@ export const quizGame: GameModule<QuizConfig | undefined, QuizState> & { start(s
   resume(state) {
     if (state.phase === "intro") return introEffects(state);
     if (state.phase === "question") return [{ type: "timer", id: timerId(state.index), endsAt: state.endsAt }];
+    if (state.phase === "reveal") return [{ type: "timer", id: revealId(state.index), endsAt: state.endsAt }];
     if (state.phase === "summary") return [{ type: "timer", id: summaryId(state.index), endsAt: state.endsAt }];
     return [];
   },
@@ -157,7 +166,7 @@ export const quizGame: GameModule<QuizConfig | undefined, QuizState> & { start(s
       const a: Answer = { choices: picked, at: ctx.now };
       const next = { ...state, answers: { ...state.answers, [id]: a } };
       // Fin anticipée quand tous ont répondu (QZ-05).
-      if (state.players.every((p) => next.answers[p])) return { state: reveal(next), effects: [{ type: "cancelTimer", id: timerId(state.index) }] };
+      if (state.players.every((p) => next.answers[p])) return toReveal(next, ctx.now, [{ type: "cancelTimer", id: timerId(state.index) }]);
       return { state: next, effects: [] };
     }
 
@@ -172,15 +181,17 @@ export const quizGame: GameModule<QuizConfig | undefined, QuizState> & { start(s
     }
 
     if (event.from === "timer" && event.name === timerId(state.index) && state.phase === "question")
-      return { state: reveal(state), effects: [] };
+      return toReveal(state, ctx.now);
 
     if (event.from === "host" && event.name === "skip" && state.phase === "question")
-      return { state: reveal(state), effects: [{ type: "cancelTimer", id: timerId(state.index) }] };
+      return toReveal(state, ctx.now, [{ type: "cancelTimer", id: timerId(state.index) }]);
 
     // « Suivant » : 3 s de récapitulatif des vitesses, puis la question suivante (ou la fin).
-    if (event.from === "host" && event.name === "next" && state.phase === "reveal") {
+    // Fin du résultat (5 s écoulées) ou « Question suivante » de l'hôte : récapitulatif de 3 s.
+    if (((event.from === "host" && event.name === "next") || (event.from === "timer" && event.name === revealId(state.index))) && state.phase === "reveal") {
       const next: QuizState = { ...state, phase: "summary", endsAt: ctx.now + SUMMARY_MS };
-      return { state: next, effects: [{ type: "timer", id: summaryId(state.index), endsAt: next.endsAt }] };
+      const cancel: Effect[] = event.from === "host" ? [{ type: "cancelTimer", id: revealId(state.index) }] : [];
+      return { state: next, effects: [...cancel, { type: "timer", id: summaryId(state.index), endsAt: next.endsAt }] };
     }
     const advance = (extra: Effect[]) => {
       if (state.index + 1 >= state.questions.length) return { state: { ...state, phase: "done" as const, finished: true }, effects: extra };
@@ -190,7 +201,7 @@ export const quizGame: GameModule<QuizConfig | undefined, QuizState> & { start(s
     if (event.from === "timer" && event.name === summaryId(state.index) && state.phase === "summary") return advance([]);
     // L'hôte peut sauter la partie résultats entre deux questions : bonne réponse / récapitulatif → question suivante tout de suite.
     if (event.from === "host" && event.name === "skip" && state.phase === "summary") return advance([{ type: "cancelTimer", id: summaryId(state.index) }]);
-    if (event.from === "host" && event.name === "skip" && state.phase === "reveal") return advance([]);
+    if (event.from === "host" && event.name === "skip" && state.phase === "reveal") return advance([{ type: "cancelTimer", id: revealId(state.index) }]);
     return { state, effects: [] };
   },
 
@@ -204,7 +215,7 @@ export const quizGame: GameModule<QuizConfig | undefined, QuizState> & { start(s
     const counts = revealed ? q.choices.map((_, i) => Object.values(state.answers).filter((a) => a.choices.includes(i)).length) : undefined;
     const base = {
       index: state.index, total: state.questions.length, phase: state.phase, seconds: state.duration / 1000, introMs: INTRO_MS,
-      startedAt: state.startedAt, endsAt: state.endsAt, summaryMs: SUMMARY_MS, question, themeId: state.themeId,
+      startedAt: state.startedAt, endsAt: state.endsAt, summaryMs: SUMMARY_MS, revealMs: REVEAL_MS, question, themeId: state.themeId,
       answered: Object.keys(state.answers).length, players: state.players.length,
       totals: state.totals, rights: state.rights, finished: state.finished,
     };
