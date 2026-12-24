@@ -23,4 +23,5 @@ if [ "${AUTO_UPDATE:-0}" = "1" ] && [ -d .git ]; then
   fi
 fi
 
+export SALON_UPDATED=1 # la mise à jour vient d'être faite : le serveur ne la refait pas
 exec ./apps/server/node_modules/.bin/tsx apps/server/src/main.ts

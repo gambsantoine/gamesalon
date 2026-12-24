@@ -66,7 +66,7 @@ export function PhoneNav({ profile }: { profile: Profile }) {
       <nav aria-label="Navigation principale" className="flex items-center justify-between px-4 py-3">
         <span className="shrink-0 font-display text-xl font-extrabold">{t.appName}</span>
         <span className="flex min-w-0 items-center gap-1">
-        <span className="hidden min-[360px]:inline-flex"><FullscreenButton /></span>
+        <FullscreenButton />
         <span className="flex h-10 min-w-0 items-center gap-2 rounded-full bg-panel py-1 pl-1 pr-3.5 text-sm font-bold">
           <Avatar seed={profile.avatar} size={32} /> <span className="max-w-[8rem] truncate">{profile.pseudo}</span>
           <svg viewBox="0 0 24 24" width="14" height="14" {...stroke} strokeWidth={2.4} className="shrink-0 text-soft" role="img" aria-label="Profil verrouillé dans la room"><rect x="5" y="11" width="14" height="9" rx="2" /><path d="M8 11V8a4 4 0 0 1 8 0v3" /></svg>

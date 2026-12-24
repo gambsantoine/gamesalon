@@ -270,7 +270,7 @@ describe("hôte injoignable", () => {
     return { mk, advance: (ms: number) => { t += ms; } };
   }
 
-  it("mode host : l'hôte disparaît 10 s, tout le monde est déconnecté avec un message clair", async () => {
+  it("mode host : l'hôte disparaît 30 s, tout le monde est déconnecté avec un message clair", async () => {
     const { mk, advance } = await bootClock();
     const h = await mk();
     h.send({ t: "create", mode: "host", pseudo: "Anim", avatar: "x", deviceId: "dev-anim-0000000000", secret: "sa" });
@@ -279,7 +279,7 @@ describe("hôte injoignable", () => {
     p.send({ t: "join", code: v.code, pseudo: "Bob", avatar: "x", deviceId: "dev-bob-00000000000", secret: "sb" });
     await p.until((m) => m.t === "welcome");
     h.ws.terminate(); // l'hôte ne répond plus
-    advance(11_000);
+    advance(31_000);
     const err = await p.until((m) => m.t === "error" && m.code === "room_closed");
     expect(err.message).toContain("hôte");
     expect(app.devices.get("dev-bob-00000000000")!.roomId).toBeNull(); // appareil détaché
@@ -299,7 +299,7 @@ describe("hôte injoignable", () => {
     await tv.until((m) => m.t === "view");
     tv.msgs.length = 0;
     host.ws.terminate();
-    advance(61_000); // salon : l'hôte est un téléphone, 60 s de grâce
+    advance(31_000); // salon : l'hôte est un téléphone, 30 s de grâce
     await tv.until((m) => m.t === "error" && m.code === "room_closed");
     expect((await tv.until((m) => m.t === "pairing")).code).toMatch(/^\d{6}$/);
   });

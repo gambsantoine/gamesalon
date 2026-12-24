@@ -6,9 +6,9 @@ import { PSEUDO_MAX, PSEUDO_MIN } from "./protocol.js";
 export const ROOM_TTL_MS = 30 * 60 * 1000;
 /** Un joueur sans signe de vie depuis ce délai est marqué « absent » (le serveur ping toutes les 3 s). */
 export const ABSENT_AFTER_MS = 10 * 1000;
-/** Hôte injoignable : en mode host (écran de l'hôte = écran principal) 10 s, sinon 60 s (téléphone verrouillé). */
-export const HOST_GRACE_HOST_MODE_MS = 10 * 1000;
-export const HOST_GRACE_MS = 60 * 1000;
+/** Hôte injoignable : la room est fermée après 30 s sans nouvelles (écran de l'hôte ou téléphone). */
+export const HOST_GRACE_HOST_MODE_MS = 30 * 1000;
+export const HOST_GRACE_MS = 30 * 1000;
 export const DEFAULT_CAPACITY = 24;
 
 /** Etat d'une room sérialisable (JSON) : base de la reprise après redémarrage du serveur (OPS-01). */

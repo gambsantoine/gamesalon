@@ -212,9 +212,9 @@ describe("hôte injoignable : la room est fermée", () => {
     m.join(roomId, "p1", "Alice", "x");
     return { m, roomId, code, advance: (ms: number) => { t += ms; } };
   }
-  it("mode host : fermée après 10 s sans nouvelles de l'hôte, pas avant", () => {
+  it("mode host : fermée après 30 s sans nouvelles de l'hôte, pas avant", () => {
     const { m, roomId, code, advance } = roomOf("host");
-    advance(9_000); m.heartbeat(roomId, "p1");
+    advance(29_000); m.heartbeat(roomId, "p1");
     expect(m.sweep().closed).toEqual([]);
     advance(2_000); m.heartbeat(roomId, "p1"); // les joueurs répondent, l'hôte non
     expect(m.sweep().closed).toEqual([{ roomId, reason: "host" }]);
@@ -223,13 +223,13 @@ describe("hôte injoignable : la room est fermée", () => {
   });
   it("un signe de vie de l'hôte (ex. F5) repousse l'échéance", () => {
     const { m, roomId, advance } = roomOf("host");
-    advance(8_000); m.heartbeat(roomId, "h");
-    advance(8_000);
+    advance(25_000); m.heartbeat(roomId, "h");
+    advance(25_000);
     expect(m.sweep().closed).toEqual([]);
   });
-  it("mode salon : l'hôte (un téléphone) a 60 s", () => {
+  it("mode salon : l'hôte (un téléphone) a aussi 30 s", () => {
     const { m, roomId, advance } = roomOf("salon");
-    advance(59_000); m.heartbeat(roomId, "p1");
+    advance(29_000); m.heartbeat(roomId, "p1");
     expect(m.sweep().closed).toEqual([]);
     advance(2_000); m.heartbeat(roomId, "p1");
     expect(m.sweep().closed).toEqual([{ roomId, reason: "host" }]);

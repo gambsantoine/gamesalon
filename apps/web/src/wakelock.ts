@@ -39,22 +39,23 @@ export function useWakeLock(active = true, reacquireKey?: unknown) {
   }, [active, reacquireKey]);
 }
 
-/** Repli « NoSleep » : un <video> muet de 1 px alimenté par un canvas (aucun fichier). Les navigateurs ne s'endorment pas pendant qu'une vidéo joue.
+/** Repli « NoSleep » : un <video> muet quasi invisible alimenté par un canvas (aucun fichier). Les navigateurs ne s'endorment pas pendant qu'une vidéo joue.
  *  Nécessite parfois un geste : on relance la lecture au premier toucher. Retourne la fonction d'arrêt. */
 function startVideoFallback(): () => void {
   try {
     const canvas = document.createElement("canvas");
-    canvas.width = canvas.height = 16;
+    canvas.width = 320; canvas.height = 180;
     const g = canvas.getContext("2d");
     const stream = (canvas as HTMLCanvasElement & { captureStream?: (fps?: number) => MediaStream }).captureStream?.(2);
     if (!g || !stream) return () => {};
     const v = document.createElement("video");
     v.muted = true; v.loop = true; v.playsInline = true; v.setAttribute("playsinline", ""); v.setAttribute("aria-hidden", "true"); v.tabIndex = -1;
     v.srcObject = stream;
-    Object.assign(v.style, { position: "fixed", width: "1px", height: "1px", opacity: "0.01", pointerEvents: "none", left: "0", bottom: "0" });
+    // Taille réelle et dans l'écran (certains navigateurs ignorent une vidéo minuscule ou hors champ), mais quasi invisible et derrière tout.
+    Object.assign(v.style, { position: "fixed", width: "320px", height: "180px", opacity: "0.02", pointerEvents: "none", left: "0", bottom: "0", zIndex: "-1" });
     document.body.appendChild(v);
     let n = 0;
-    const tick = setInterval(() => { g.fillStyle = n++ % 2 ? "#0F0B24" : "#0F0B25"; g.fillRect(0, 0, 16, 16); }, 500);
+    const tick = setInterval(() => { g.fillStyle = n++ % 2 ? "#0F0B24" : "#0F0B25"; g.fillRect(0, 0, 320, 180); }, 500);
     const play = () => { void v.play().catch(() => {}); };
     play();
     window.addEventListener("pointerdown", play, { passive: true });

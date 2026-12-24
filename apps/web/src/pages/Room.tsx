@@ -137,10 +137,10 @@ export function Room({ id }: { id?: string }) {
           <div className="flex min-h-11 shrink-0 items-center justify-between gap-2">
             <div className="flex min-w-0 items-center gap-2.5">
               <span className="shrink-0 rounded-full ring-[3px] ring-lime"><Avatar seed={profile.avatar} size={44} /></span>
-              <span className="chip-room whitespace-nowrap text-sm" style={{ padding: "6px 14px" }}>{t.roomLabel} {view.code}</span>
+              <span className="chip-room min-w-0 truncate whitespace-nowrap text-sm" style={{ padding: "6px 12px" }}>{t.roomLabel} {view.code}</span>
             </div>
             <div className="flex shrink-0 items-center gap-1">
-              <span className="hidden min-[390px]:inline-flex"><FullscreenButton /></span>
+              <FullscreenButton />
               <span ref={setSlot} className="inline-flex" />
               {isHost && <button type="button" onClick={() => setSheet(true)} aria-label={t.hostOptions} aria-haspopup="dialog" className="grid h-11 w-11 place-items-center rounded-full text-soft hover:bg-card active:bg-card">
                 <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden><circle cx="5" cy="12" r="1.6" /><circle cx="12" cy="12" r="1.6" /><circle cx="19" cy="12" r="1.6" /></svg>

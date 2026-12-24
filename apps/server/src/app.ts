@@ -17,7 +17,7 @@ import { RateLimiter } from "./ratelimit.js";
 
 const MAX_INVALID = 10;
 const PAIRING_TTL_MS = 10 * 60 * 1000;
-const PING_INTERVAL_MS = 3_000; // détecte un appareil mort en quelques secondes (hôte : 10 s de grâce)
+const PING_INTERVAL_MS = 3_000; // détecte un appareil mort en quelques secondes (hôte : 30 s de grâce)
 const MIME: Record<string, string> = {
   ".html": "text/html; charset=utf-8", ".js": "text/javascript", ".css": "text/css",
   ".svg": "image/svg+xml", ".json": "application/json", ".png": "image/png", ".ico": "image/x-icon",
