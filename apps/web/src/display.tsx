@@ -5,11 +5,11 @@ import { THEMES } from "@salon/game-quiz";
 import { Avatar, Crown, hueColor } from "./avatar";
 import { conn, useNet } from "./net";
 import { t } from "./i18n";
-import { COLORS, INK, SHAPE_PATHS, SHAPE_NAMES, fmtSec, quizStatus, tq, useCountdown, SoundToggle, type QuizViewData } from "./pages/QuizView";
+import { COLORS, INK, SHAPE_PATHS, SHAPE_NAMES, fmtSec, quizStatus, tq, useCountdown, SoundToggle, SoundUnlock, type QuizViewData } from "./pages/QuizView";
 import { GameView } from "./pages/GameView";
 import { useQuizSounds } from "./sound";
 /** Reste monté pendant toute la partie (y compris les résultats) : joue les sons du quiz sur l'écran principal. */
-function SoundDriver({ view }: { view: RoomView }) { useQuizSounds(view, true); return null; }
+function SoundDriver({ view }: { view: RoomView }) { useQuizSounds(view, true); return <SoundUnlock />; }
 import { ConfirmModal } from "./Modal";
 import { BLIND_THEMES } from "@salon/game-blindtest/meta";
 import { blindStatus } from "./pages/BlindTestView";
@@ -606,7 +606,7 @@ export function StageRoom({ view, status, children }: { view: RoomView; status: 
       <main className={tv ? undefined : "u-host"} style={{ height: "100dvh", width: "100%", boxSizing: "border-box", display: "flex", flexDirection: "column", gap: u(16), overflow: "hidden", background: "#0F0B24", color: "#F6F3FF",
         padding: `max(${u(24)}, env(safe-area-inset-top)) max(${u(24)}, env(safe-area-inset-right)) max(${u(24)}, env(safe-area-inset-bottom)) max(${u(24)}, env(safe-area-inset-left))` }}>
         {status !== "open" && <p role="status" style={{ position: "fixed", top: u(8), left: "50%", transform: "translateX(-50%)", zIndex: 60, margin: 0, maxWidth: "92%", textAlign: "center", fontWeight: 800, background: "#FFB43D", color: "#0F0B24", borderRadius: 999, padding: `${u(6)} ${u(20)}`, fontSize: fz(20) }}>{t.reconnecting}</p>}
-        {quiz && <SoundDriver view={view} />}
+        {(quiz || blind) && <SoundDriver view={view} />}
         {view.phase === "lobby" && <StageLobby view={view} isHost={isHost} />}
         {view.phase === "playing" && (quiz ? <StageQuiz view={view} /> : <div style={{ flex: 1, minHeight: 0, display: "flex", justifyContent: "center" }}><GameView view={view} big /></div>)}
         {view.phase === "results" && <StageResults view={view} />}

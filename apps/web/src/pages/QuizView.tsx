@@ -23,6 +23,7 @@ export const tq = {
   skip: "Passer le minuteur", showOptions: "Afficher les options", reading: "Lis bien la question… les réponses arrivent dans", next: "Question suivante", seeResults: "Voir les résultats",
   theme: "Thème", allThemes: "Tous les thèmes", count: "Nombre de questions", seconds: "Temps par question",
   rights: "Bonnes réponses",
+  touchSound: "Touchez pour activer le son",
 };
 
 // ---- Formes et couleurs des choix : le choix n°i porte la forme n°i -------------------------------------------
@@ -104,6 +105,19 @@ export function SoundToggle({ className = "" }: { className?: string }) {
         <path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" />
         {on ? <path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11" /> : <path d="M16 9.5l5 5M21 9.5l-5 5" />}
       </svg>
+    </button>
+  );
+}
+
+/** Écran principal (TV) sans interaction : le navigateur bloque l'audio tant qu'aucun geste n'a eu lieu. Bandeau bien visible jusqu'au déblocage (aucun son émis). */
+export function SoundUnlock() {
+  const { unlocked, muted } = useSoundState();
+  if (unlocked || muted) return null;
+  return (
+    <button type="button" onClick={() => { unlockAudio(); setMuted(false); }}
+      className="fixed bottom-4 right-4 z-[70] inline-flex min-h-12 items-center gap-2 rounded-full bg-lime px-5 py-2 font-display text-[clamp(1rem,2.4vmin,1.6rem)] font-extrabold text-ink shadow-lg">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11" /></svg>
+      {tq.touchSound}
     </button>
   );
 }

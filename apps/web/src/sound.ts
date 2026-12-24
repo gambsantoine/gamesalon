@@ -48,13 +48,13 @@ export function useSoundState() {
 
 // ---- Synthèse ------------------------------------------------------------------------------------------------------
 interface Note { f: number; at: number; d: number; type?: OscillatorType; g?: number; to?: number }
-function play(notes: Note[], delay = 0, rate = 1) {
+function play(notes: Note[], delay = 0, rate = 1, vol = 1) {
   if (!ctx || !master || ctx.state !== "running" || state.muted) return;
   try {
     const t0 = ctx.currentTime + delay + 0.02;
     for (const n of notes) {
       const o = ctx.createOscillator(), g = ctx.createGain();
-      const s = t0 + n.at, e = s + n.d, peak = n.g ?? 0.25;
+      const s = t0 + n.at, e = s + n.d, peak = (n.g ?? 0.25) * vol;
       o.type = n.type ?? "sine";
       o.frequency.setValueAtTime(n.f * rate, s);
       if (n.to) o.frequency.exponentialRampToValueAtTime(n.to * rate, e);
@@ -83,26 +83,35 @@ const SOUNDS: Record<SoundName, Note[]> = {
     { f: E5, at: 1.0, d: 0.14 }, { f: G5, at: 1.16, d: 0.14 }, { f: C6, at: 1.32, d: 0.65, g: 0.3 }, { f: E5, at: 1.32, d: 0.65, g: 0.15 }, { f: G5, at: 1.32, d: 0.65, g: 0.15 },
   ].map((n) => ({ type: "triangle" as const, ...n })),
 };
-export const playSound = (name: SoundName, delay = 0, rate = 1) => play(SOUNDS[name], delay, rate);
+/** Deux instances du hook montées en même temps (écran principal + vue de jeu) ne doivent jamais doubler un son. */
+const recent = new Map<string, number>();
+export const playSound = (name: SoundName, delay = 0, rate = 1, vol = 1) => {
+  const key = `${name}@${delay}`, now = Date.now();
+  if (now - (recent.get(key) ?? 0) < 300) return;
+  recent.set(key, now);
+  play(SOUNDS[name], delay, rate, vol);
+};
 
 // ---- Quels sons pour quel changement de vue (pure, testée) -----------------------------------------------------
 export interface SoundSnap {
-  quiz: boolean; roomPhase: string; qkey: string; phase: string; endsAt: number; seconds: number;
+  quiz: boolean; kind?: "quiz" | "blind"; roomPhase: string; qkey: string; phase: string; endsAt: number; seconds: number;
   verdict: "right" | "wrong" | "neutral"; first: boolean;
 }
 export interface Cue { sound: SoundName; delay: number }
 
 export function snapOf(view: RoomView): SoundSnap {
-  const g = view.game?.id === "quiz" ? (view.game.view as {
+  const kind = view.game?.id === "quiz" ? "quiz" : view.game?.id === "blindtest" ? "blind" : undefined;
+  const g = kind ? (view.game!.view as {
     index: number; phase: string; endsAt: number; seconds: number; question: { id: string }; correct?: boolean; gain?: number;
     speeds?: { playerId: string; ms: number | null }[]; iAnswered?: boolean;
   } | undefined) : undefined;
   if (!g) return { quiz: false, roomPhase: view.phase, qkey: "", phase: "", endsAt: 0, seconds: 0, verdict: "neutral", first: false };
   const isPlayer = view.you.role !== "display" && g.iAnswered !== undefined;
+  const phase = kind === "blind" && g.phase === "listen" ? "question" : g.phase; // blind « listen » ↔ quiz « question »
   const ok = !!g.correct || (g.gain ?? 0) > 0;
   const firstId = (g.speeds ?? []).find((s) => s.ms !== null)?.playerId;
   return {
-    quiz: true, roomPhase: view.phase, qkey: `${g.question.id}#${g.index}`, phase: g.phase, endsAt: g.endsAt, seconds: g.seconds,
+    quiz: true, kind, roomPhase: view.phase, qkey: `${g.question.id}#${g.index}`, phase, endsAt: g.endsAt, seconds: g.seconds,
     verdict: !isPlayer ? "neutral" : ok ? "right" : "wrong", first: isPlayer && !!g.correct && firstId === view.you.playerId,
   };
 }
@@ -112,10 +121,10 @@ export function soundsFor(prev: SoundSnap | null, next: SoundSnap): Cue[] {
   if (prev.quiz && next.roomPhase === "results" && prev.roomPhase !== "results") return [{ sound: "fanfare", delay: 0 }];
   if (!next.quiz) return [];
   if (next.phase === "done" && prev.phase !== "done") return [{ sound: "fanfare", delay: 0 }];
-  if (!prev.quiz) return []; // arrivée en cours de partie : pas de rattrapage
+  if (!prev.quiz) return next.phase === "intro" ? [{ sound: "intro", delay: 0 }] : []; // depuis le salon : intro du 1er morceau/question ; sinon pas de rattrapage
   if (next.qkey !== prev.qkey) return next.phase === "intro" ? [{ sound: "intro", delay: 0 }] : [];
   if (next.phase === prev.phase) return [];
-  if (prev.phase === "intro" && next.phase === "question") return [{ sound: "go", delay: 0 }];
+  if (prev.phase === "intro" && next.phase === "question") return next.kind === "blind" ? [] : [{ sound: "go", delay: 0 }]; // blind : la musique démarre
   if (prev.phase === "question" && next.phase === "reveal") {
     const cues: Cue[] = [{ sound: "timeUp", delay: 0 }, { sound: next.verdict === "wrong" ? "wrong" : "right", delay: 0.8 }];
     if (next.first) cues.push({ sound: "first", delay: 1.5 });
@@ -144,13 +153,14 @@ export function useQuizSounds(view: RoomView, enabled: boolean): void {
   }, [sig, enabled]);
   // Décompte ludique sur les 5 dernières secondes (bulles de plus en plus aiguës, boing final).
   const running = enabled && snap.quiz && snap.phase === "question";
+  const vol = snap.kind === "blind" ? 0.45 : 1; // blind test : par-dessus la musique, à volume bas
   useEffect(() => {
     if (!running) return;
     let last = -1;
     const id = setInterval(() => {
       if (document.hidden) return;
       const sec = Math.ceil((snap.endsAt - conn.serverNow()) / 1000);
-      if (sec !== last && sec >= 1 && sec <= 5) { playSound(sec === 1 ? "tickLast" : "tick", 0, 1 + (5 - sec) * 0.16); }
+      if (sec !== last && sec >= 1 && sec <= 5) { playSound(sec === 1 ? "tickLast" : "tick", 0, 1 + (5 - sec) * 0.16, vol); }
       last = sec;
     }, 200);
     return () => clearInterval(id);

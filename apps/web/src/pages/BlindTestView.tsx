@@ -5,12 +5,13 @@ import { BLIND_THEMES } from "@salon/game-blindtest/meta";
 import { conn } from "../net";
 import { t, tb } from "../i18n";
 import { Avatar, hueColor } from "../avatar";
-import { ChoiceCard, fmtSec, PhoneSpeeds, PhoneWait, useCountdown } from "./QuizView";
+import { ChoiceCard, fmtSec, PhoneSpeeds, PhoneWait, SoundToggle, useCountdown } from "./QuizView";
+import { unlockAudio, useQuizSounds } from "../sound";
 
 /** Ce que le blind test envoie à chaque rôle (voir `blindTestGame.view`). L'audio n'est présent que sur l'écran principal, pendant l'écoute. */
 export interface BlindViewData {
   index: number; total: number; phase: "intro" | "listen" | "reveal" | "summary" | "done";
-  seconds: number; introMs: number; summaryMs?: number; startedAt: number; endsAt: number; themeId: string | null; skipped: number;
+  seconds: number; introMs: number; summaryMs?: number; revealMs?: number; startedAt: number; endsAt: number; themeId: string | null; skipped: number;
   question: { id: string; text: string; ask: "title" | "artist"; choices: { text?: string }[]; choiceCount: number; multiple: boolean; correct?: number[] };
   audio?: { src: string; start: number; end: number };
   track?: { title: string; artist: string; cover: string | null };
@@ -91,6 +92,7 @@ function useAudioDeck(g: BlindViewData, enabled: boolean) {
   const unlock = () => {
     const el = ref.current;
     if (el) { el.src = SILENT_WAV; el.play().catch(() => {}); }
+    unlockAudio(); // même geste : débloque aussi les effets sonores
     soundUnlocked = true;
     setUnlocked(true);
     setBlocked(false);
@@ -136,13 +138,13 @@ function SoundControls({ deck, big }: { deck: ReturnType<typeof useAudioDeck>; b
 
 // ---- Chrono (barre + pastille) ----------------------------------------------------------------------------------------------------
 function Timer({ g, big, part = "full" }: { g: BlindViewData; big?: boolean; part?: "full" | "circle" | "bar" | "slim" }) {
-  const intro = g.phase === "intro", summary = g.phase === "summary";
-  const running = intro || summary || g.phase === "listen";
+  const intro = g.phase === "intro", summary = g.phase === "summary", reveal = g.phase === "reveal";
+  const running = intro || summary || reveal || g.phase === "listen";
   const left = useCountdown(g.endsAt, running);
-  const total = intro ? g.introMs : summary ? (g.summaryMs ?? 3000) : g.seconds * 1000;
+  const total = intro ? g.introMs : summary ? (g.summaryMs ?? 3000) : reveal ? (g.revealMs ?? 5000) : g.seconds * 1000;
   const frac = running ? Math.min(1, left / total) : 0;
   const secs = running ? Math.ceil(left / 1000) : 0;
-  const white = intro || summary;
+  const white = intro || summary || reveal;
   const bar = (
     <div className={`${part === "slim" ? "h-2" : "h-2.5"} flex-1 overflow-hidden rounded-full bg-card ${part === "bar" ? "w-full max-w-[min(36rem,70vw)]" : ""}`}>
       <div className={`h-full rounded-full ${white ? "bg-white" : "bg-lime"} transition-[width] duration-200 ease-linear motion-reduce:transition-none`} style={{ width: `${frac * 100}%` }} />
@@ -238,9 +240,10 @@ function BigBlind({ view, g }: { view: RoomView; g: BlindViewData }) {
   const headRef = useRef<HTMLHeadingElement>(null);
   // Focus sur le titre du morceau à chaque nouveau morceau : lecteurs d'écran et clavier suivent le déroulé.
   useEffect(() => { headRef.current?.focus({ preventScroll: true }); }, [g.index]);
-  const timing = intro || listen || summary;
+  const reveal = g.phase === "reveal";
+  const timing = intro || listen || summary || reveal;
   const left = useCountdown(g.endsAt, timing);
-  const total = intro ? g.introMs : summary ? (g.summaryMs ?? 3000) : g.seconds * 1000;
+  const total = intro ? g.introMs : summary ? (g.summaryMs ?? 3000) : reveal ? (g.revealMs ?? 5000) : g.seconds * 1000;
   const frac = timing ? Math.min(1, left / total) : 0;
   const secs = timing ? Math.ceil(left / 1000) : 0;
   const theme = g.themeId ? (BLIND_THEMES.find((x) => x.id === g.themeId)?.name ?? tb.mix) : tb.mix;
@@ -248,7 +251,7 @@ function BigBlind({ view, g }: { view: RoomView; g: BlindViewData }) {
   const finders = (g.speeds ?? []).filter((r) => r.ok && r.ms !== null);
   const gains = (g as BlindViewData & { gains?: Record<string, number> }).gains ?? {};
   const answeredPlayers = (g.answeredIds ?? []).map((id) => view.players.find((p) => p.playerId === id)).filter((p): p is NonNullable<typeof p> => !!p);
-  const squareColor = intro || summary ? "#fff" : frac > 0 ? "#C6FF3D" : "#5B4FA8";
+  const squareColor = intro || summary || reveal ? "#fff" : frac > 0 ? "#C6FF3D" : "#5B4FA8";
   const heading = intro ? tb.listen : q.ask === "artist" ? "Trouve l’artiste" : "Trouve le titre";
   const sub = intro ? `${tb.listenSub} ${Math.max(0, secs)} s` : isPlayer ? "Choisis la bonne réponse ci-dessous. Le premier qui trouve gagne le plus de points." : "Choisis la bonne réponse sur ton téléphone. Le premier qui trouve gagne le plus de points.";
   return (
@@ -258,10 +261,10 @@ function BigBlind({ view, g }: { view: RoomView; g: BlindViewData }) {
         {intro ? `${tb.track} ${g.index + 1}/${g.total}. ${tb.listen}` : listen ? `${q.text} ${isPlayer ? tb.pickOne : ""}` : g.phase === "reveal" && g.track ? `${tb.correctAnswer} : ${g.track.title}, ${g.track.artist}` : ""}
       </p>
       <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: U(12), flex: "none", position: "relative", minHeight: revealed ? U(48) : U(96) }}>
-        <span style={chip}>{t.roomLabel} {view.code}</span>
+        <span style={{ display: "flex", alignItems: "center", gap: U(10) }}><span style={chip}>{t.roomLabel} {view.code}</span>{plays && <SoundToggle />}</span>
         <span style={{ position: "absolute", left: 0, right: 0, textAlign: "center", fontSize: F(26), fontWeight: 700, color: "#C4BCEE", pointerEvents: "none" }}>{revealed ? `Extrait ${g.index + 1}/${g.total}` : theme}</span>
-        {!revealed && (
-          <span role="timer" aria-label={`${secs} secondes restantes`} style={{ ...bd, display: "flex", alignItems: "center", justifyContent: "center", width: U(96), height: U(96), minWidth: 56, minHeight: 56, borderRadius: U(6), border: `${U(8)} solid ${squareColor}`, boxSizing: "border-box", fontSize: F(44), fontWeight: 800, fontVariantNumeric: "tabular-nums", flex: "none" }}>{secs}</span>
+        {(!revealed || reveal) && (
+          <span role="timer" aria-label={`${secs} secondes restantes`} style={{ ...bd, display: "flex", alignItems: "center", justifyContent: "center", width: reveal ? U(64) : U(96), height: reveal ? U(64) : U(96), minWidth: 48, minHeight: 48, borderRadius: U(6), border: `${U(reveal ? 6 : 8)} solid ${squareColor}`, boxSizing: "border-box", fontSize: F(reveal ? 30 : 44), fontWeight: 800, fontVariantNumeric: "tabular-nums", flex: "none" }}>{secs}</span>
         )}
       </div>
       {g.skipped > 0 && <span role="status" style={{ alignSelf: "center", borderRadius: 999, background: "#271E5E", color: "#FFB43D", padding: `${U(2)} ${U(12)}`, fontSize: F(16) }}>{tb.skippedNote.replace("{n}", String(g.skipped))}</span>}
@@ -329,6 +332,7 @@ function BigBlind({ view, g }: { view: RoomView; g: BlindViewData }) {
           </div>
         </div>
       )}
+      {reveal && <div style={{ flex: "none", display: "flex", justifyContent: "center" }}><Timer g={g} big part="bar" /></div>}
       {isPlayer && g.iAnswered && listen && <p style={{ margin: 0, textAlign: "center", color: "#C4BCEE" }}>✓ {tb.yourAnswer} · {tb.waitOthers}</p>}
     </div>
   );
@@ -468,13 +472,15 @@ function PhoneBlind({ view, g, timerSlot }: { view: RoomView; g: BlindViewData; 
     );
   }
   const waiting = isPlayer && listen && (g.iAnswered || sent); // maquette TelAttente : ni chrono ni barre
-  const pill = isPlayer && listen && !waiting ? <Timer g={g} part="circle" /> : null;
+  const reveal = g.phase === "reveal";
+  const pill = isPlayer && !waiting && (listen || (reveal && !mainScreen)) ? <Timer g={g} part="circle" /> : null;
   return (
     <div className="flex min-h-full w-full flex-1 flex-col gap-3">
       {deck.element}
       <p className="sr-only" role="status" aria-live="polite">{announce}</p>
+      {!mainScreen && isPlayer && <SoundToggle className="self-end" />}
       {pill && (timerSlot ? createPortal(pill, timerSlot) : <div className="self-end">{pill}</div>)}
-      {isPlayer && !waiting && (intro || listen || (g.phase === "summary" && !mainScreen)) && <Timer g={g} part="slim" />}
+      {isPlayer && !waiting && (intro || listen || reveal || (g.phase === "summary" && !mainScreen)) && <Timer g={g} part="slim" />}
       {body}
     </div>
   );
@@ -483,6 +489,8 @@ function PhoneBlind({ view, g, timerSlot }: { view: RoomView; g: BlindViewData; 
 /** `big` = écran principal (TV, host, distanciel) ; sinon téléphone d'un joueur ou de l'hôte en salon. */
 export function BlindTestView({ view, big, timerSlot }: { view: RoomView; big?: boolean; timerSlot?: HTMLElement | null }) {
   const g = dataOf(view);
+  // Effets sonores : écran principal, et téléphone en distanciel ; jamais sur le téléphone d'un joueur en salon.
+  useQuizSounds(view, !!big || (view.mode === "distance" && view.you.role !== "display"));
   if (!g) return null;
   return big ? <BigBlind view={view} g={g} /> : <PhoneBlind view={view} g={g} timerSlot={timerSlot} />;
 }

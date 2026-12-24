@@ -26,6 +26,21 @@ describe("sons du quiz", () => {
   });
 });
 
+describe("sons du blind test", () => {
+  const b = (o: Partial<SoundSnap> = {}) => s({ kind: "blind", ...o });
+  it("pas de « go » : la musique démarre ; intro seulement au 1er morceau (depuis le salon)", () => {
+    expect(names(b(), b({ phase: "question" }))).toEqual([]);
+    expect(names(s({ quiz: false, phase: "", qkey: "" }), b())).toEqual(["intro"]);
+  });
+  it("reveal → morceau suivant directement en écoute : aucun son d'intro", () => {
+    expect(names(b({ phase: "reveal" }), b({ qkey: "q2#1", phase: "question" }))).toEqual([]);
+  });
+  it("fin de chrono, verdict, fanfare comme le quiz", () => {
+    expect(names(b({ phase: "question" }), b({ phase: "reveal", verdict: "wrong" }))).toEqual(["timeUp", "wrong"]);
+    expect(names(b({ phase: "reveal" }), b({ phase: "done" }))).toEqual(["fanfare"]);
+  });
+});
+
 describe("vibration d'ouverture", () => {
   it("seulement au passage à question, joueur pouvant répondre, jamais au rechargement", () => {
     expect(shouldVibrateOnOpen("intro", "question", true)).toBe(true);
