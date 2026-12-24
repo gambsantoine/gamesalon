@@ -5,8 +5,11 @@ import { THEMES } from "@salon/game-quiz";
 import { Avatar, Crown, hueColor } from "./avatar";
 import { conn, useNet } from "./net";
 import { t } from "./i18n";
-import { COLORS, INK, SHAPE_PATHS, SHAPE_NAMES, fmtSec, quizStatus, tq, useCountdown, type QuizViewData } from "./pages/QuizView";
+import { COLORS, INK, SHAPE_PATHS, SHAPE_NAMES, fmtSec, quizStatus, tq, useCountdown, SoundToggle, type QuizViewData } from "./pages/QuizView";
 import { GameView } from "./pages/GameView";
+import { useQuizSounds } from "./sound";
+/** Reste monté pendant toute la partie (y compris les résultats) : joue les sons du quiz sur l'écran principal. */
+function SoundDriver({ view }: { view: RoomView }) { useQuizSounds(view, true); return null; }
 import { ConfirmModal } from "./Modal";
 import { BLIND_THEMES } from "@salon/game-blindtest/meta";
 import { blindStatus } from "./pages/BlindTestView";
@@ -172,19 +175,20 @@ function StageLobby({ view, isHost }: { view: RoomView; isHost: boolean }) {
 // ---- Quiz ---------------------------------------------------------------------------------------------------------------
 function Circle({ g }: { g: QuizViewData }) {
   const intro = g.phase === "intro", summary = g.phase === "summary";
-  const running = intro || summary || g.phase === "question";
+  const reveal = g.phase === "reveal";
+  const running = intro || summary || reveal || g.phase === "question";
   const left = useCountdown(g.endsAt, running);
   const secs = Math.ceil(left / 1000);
-  const color = intro || summary ? "#fff" : g.phase === "question" ? "#C6FF3D" : "#5B4FA8";
+  const color = intro || summary ? "#fff" : g.phase === "question" ? "#C6FF3D" : reveal ? "#C4BCEE" : "#5B4FA8";
   return (
     <span role="timer" aria-label={`${running ? secs : 0} secondes restantes`} style={{ ...display, display: "flex", alignItems: "center", justifyContent: "center", width: u(96), height: u(96), minWidth: 56, minHeight: 56, borderRadius: "50%", border: `${u(8)} solid ${color}`, boxSizing: "border-box", fontSize: fz(44), fontWeight: 800, flex: "none", fontVariantNumeric: "tabular-nums" }}>{running ? secs : 0}</span>
   );
 }
 function Bar2({ g, width }: { g: QuizViewData; width: number }) {
   const intro = g.phase === "intro";
-  const running = intro || g.phase === "summary";
+  const running = intro || g.phase === "summary" || g.phase === "reveal";
   const left = useCountdown(g.endsAt, running);
-  const total = intro ? g.introMs : (g.summaryMs ?? 3000);
+  const total = intro ? g.introMs : g.phase === "reveal" ? (g.revealMs ?? 5000) : (g.summaryMs ?? 3000);
   return (
     <div aria-hidden style={{ width: `min(${u(width)}, 100%)`, height: u(12), minHeight: 6, borderRadius: 999, background: "#271E5E" }}>
       <div style={{ width: `${running ? Math.min(1, left / total) * 100 : 0}%`, height: "100%", borderRadius: 999, background: "#fff", transition: "width .2s linear" }} className="prog-fill" />
@@ -286,7 +290,7 @@ function StageQuiz({ view }: { view: RoomView }) {
     <>
       <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", flex: "none" }}>
         <span style={chipRoom(22)}>{t.roomLabel} {view.code}</span>
-        <Circle g={g} />
+        <span style={{ display: "flex", alignItems: "center", gap: u(16) }}><SoundToggle /><Circle g={g} /></span>
       </div>
       <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: u(8), textAlign: "center", flex: "none" }}>
         <span style={{ fontSize: fz(26), fontWeight: 700, color: "#C4BCEE" }}>{tq.question} {g.index + 1}/{g.total}{q.multiple ? ` · ${tq.multiple}` : ""}</span>
@@ -308,6 +312,7 @@ function StageQuiz({ view }: { view: RoomView }) {
               <Choice key={i} i={i} n={n} c={c} g={g} state={state} checked={g.iAnswered ? g.myChoices?.includes(i) : picked.includes(i)} onClick={canAnswer ? () => onPick(i) : undefined} />
             ))}
           </div>
+          {g.phase === "reveal" && <div style={{ display: "flex", justifyContent: "center", flex: "none" }}><Bar2 g={g} width={560} /></div>}
           {isPlayer && g.phase === "question" && (
             <p role="status" style={{ margin: 0, textAlign: "center", flex: "none", fontSize: fz(20), fontWeight: 700, color: "#C4BCEE" }}>{g.iAnswered ? `${tq.yourAnswer} · ${tq.waitOthers}` : q.multiple ? tq.pickMany : tq.pickOne}</p>
           )}
@@ -601,6 +606,7 @@ export function StageRoom({ view, status, children }: { view: RoomView; status: 
       <main className={tv ? undefined : "u-host"} style={{ height: "100dvh", width: "100%", boxSizing: "border-box", display: "flex", flexDirection: "column", gap: u(16), overflow: "hidden", background: "#0F0B24", color: "#F6F3FF",
         padding: `max(${u(24)}, env(safe-area-inset-top)) max(${u(24)}, env(safe-area-inset-right)) max(${u(24)}, env(safe-area-inset-bottom)) max(${u(24)}, env(safe-area-inset-left))` }}>
         {status !== "open" && <p role="status" style={{ position: "fixed", top: u(8), left: "50%", transform: "translateX(-50%)", zIndex: 60, margin: 0, maxWidth: "92%", textAlign: "center", fontWeight: 800, background: "#FFB43D", color: "#0F0B24", borderRadius: 999, padding: `${u(6)} ${u(20)}`, fontSize: fz(20) }}>{t.reconnecting}</p>}
+        {quiz && <SoundDriver view={view} />}
         {view.phase === "lobby" && <StageLobby view={view} isHost={isHost} />}
         {view.phase === "playing" && (quiz ? <StageQuiz view={view} /> : <div style={{ flex: 1, minHeight: 0, display: "flex", justifyContent: "center" }}><GameView view={view} big /></div>)}
         {view.phase === "results" && <StageResults view={view} />}
