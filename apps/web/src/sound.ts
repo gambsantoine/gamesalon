@@ -48,7 +48,7 @@ export function useSoundState() {
 
 // ---- Synthèse ------------------------------------------------------------------------------------------------------
 interface Note { f: number; at: number; d: number; type?: OscillatorType; g?: number; to?: number }
-function play(notes: Note[], delay = 0) {
+function play(notes: Note[], delay = 0, rate = 1) {
   if (!ctx || !master || ctx.state !== "running" || state.muted) return;
   try {
     const t0 = ctx.currentTime + delay + 0.02;
@@ -56,8 +56,8 @@ function play(notes: Note[], delay = 0) {
       const o = ctx.createOscillator(), g = ctx.createGain();
       const s = t0 + n.at, e = s + n.d, peak = n.g ?? 0.25;
       o.type = n.type ?? "sine";
-      o.frequency.setValueAtTime(n.f, s);
-      if (n.to) o.frequency.exponentialRampToValueAtTime(n.to, e);
+      o.frequency.setValueAtTime(n.f * rate, s);
+      if (n.to) o.frequency.exponentialRampToValueAtTime(n.to * rate, e);
       g.gain.setValueAtTime(0.0001, s);
       g.gain.exponentialRampToValueAtTime(peak, s + 0.01);
       g.gain.exponentialRampToValueAtTime(0.0001, e);
@@ -69,9 +69,11 @@ const C5 = 523.25, D5 = 587.33, E5 = 659.25, G5 = 783.99, A5 = 880, C6 = 1046.5,
 const SOUNDS: Record<SoundName, Note[]> = {
   intro: [{ f: C5, at: 0, d: 0.18 }, { f: G5, at: 0.14, d: 0.3, g: 0.2 }],
   go: [{ f: E5, at: 0, d: 0.12, type: "triangle" }, { f: A5, at: 0.09, d: 0.2, type: "triangle" }],
-  tick: [{ f: 1100, at: 0, d: 0.04, g: 0.12 }],
-  tickLast: [{ f: 1500, at: 0, d: 0.06, g: 0.18 }],
-  timeUp: [{ f: 330, at: 0, d: 0.45, type: "triangle", to: 196, g: 0.22 }],
+  // Décompte : « bloup » de bulle (le ton monte à chaque seconde, voir `rate`) puis « boing » de ressort sur la dernière seconde.
+  tick: [{ f: 380, at: 0, d: 0.13, to: 760, g: 0.26 }, { f: 1500, at: 0.05, d: 0.06, type: "triangle", g: 0.05 }],
+  tickLast: [{ f: 220, at: 0, d: 0.3, to: 660, g: 0.26 }, { f: 520, at: 0.04, d: 0.24, to: 1250, type: "triangle", g: 0.14 }],
+  // « Wah-wah-waaah » de trombone comique, court et doux.
+  timeUp: [{ f: 392, at: 0, d: 0.15, to: 370, type: "triangle", g: 0.22 }, { f: 370, at: 0.17, d: 0.15, to: 349, type: "triangle", g: 0.22 }, { f: 349, at: 0.34, d: 0.36, to: 262, type: "triangle", g: 0.24 }],
   right: [C5, E5, G5, C6].map((f, i) => ({ f, at: i * 0.08, d: i === 3 ? 0.34 : 0.14, type: "triangle" as const, g: 0.22 })),
   wrong: [{ f: 392, at: 0, d: 0.5, to: 247, g: 0.2 }],
   recap: [{ f: 880, at: 0, d: 0.06, type: "triangle", g: 0.14 }],
@@ -81,7 +83,7 @@ const SOUNDS: Record<SoundName, Note[]> = {
     { f: E5, at: 1.0, d: 0.14 }, { f: G5, at: 1.16, d: 0.14 }, { f: C6, at: 1.32, d: 0.65, g: 0.3 }, { f: E5, at: 1.32, d: 0.65, g: 0.15 }, { f: G5, at: 1.32, d: 0.65, g: 0.15 },
   ].map((n) => ({ type: "triangle" as const, ...n })),
 };
-export const playSound = (name: SoundName, delay = 0) => play(SOUNDS[name], delay);
+export const playSound = (name: SoundName, delay = 0, rate = 1) => play(SOUNDS[name], delay, rate);
 
 // ---- Quels sons pour quel changement de vue (pure, testée) -----------------------------------------------------
 export interface SoundSnap {
@@ -115,8 +117,8 @@ export function soundsFor(prev: SoundSnap | null, next: SoundSnap): Cue[] {
   if (next.phase === prev.phase) return [];
   if (prev.phase === "intro" && next.phase === "question") return [{ sound: "go", delay: 0 }];
   if (prev.phase === "question" && next.phase === "reveal") {
-    const cues: Cue[] = [{ sound: "timeUp", delay: 0 }, { sound: next.verdict === "wrong" ? "wrong" : "right", delay: 0.55 }];
-    if (next.first) cues.push({ sound: "first", delay: 1.25 });
+    const cues: Cue[] = [{ sound: "timeUp", delay: 0 }, { sound: next.verdict === "wrong" ? "wrong" : "right", delay: 0.8 }];
+    if (next.first) cues.push({ sound: "first", delay: 1.5 });
     return cues;
   }
   if (prev.phase === "reveal" && next.phase === "summary") return [{ sound: "recap", delay: 0 }];
@@ -140,7 +142,7 @@ export function useQuizSounds(view: RoomView, enabled: boolean): void {
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [sig, enabled]);
-  // Tic-tac discret sur les 5 dernières secondes de la question.
+  // Décompte ludique sur les 5 dernières secondes (bulles de plus en plus aiguës, boing final).
   const running = enabled && snap.quiz && snap.phase === "question";
   useEffect(() => {
     if (!running) return;
@@ -148,7 +150,7 @@ export function useQuizSounds(view: RoomView, enabled: boolean): void {
     const id = setInterval(() => {
       if (document.hidden) return;
       const sec = Math.ceil((snap.endsAt - conn.serverNow()) / 1000);
-      if (sec !== last && sec >= 1 && sec <= 5) { playSound(sec === 1 ? "tickLast" : "tick"); }
+      if (sec !== last && sec >= 1 && sec <= 5) { playSound(sec === 1 ? "tickLast" : "tick", 0, 1 + (5 - sec) * 0.16); }
       last = sec;
     }, 200);
     return () => clearInterval(id);

@@ -42,7 +42,7 @@ export function Play({ code }: { code?: string }) {
   useEffect(() => { if (view) { store.set("hasRoom", "1"); navigate(`/room/${view.roomId}`); } }, [view]);
 
   const shell = (children: React.ReactNode) => (
-    <div className="relative flex min-h-dvh flex-col">
+    <div className="play-root relative flex min-h-dvh flex-col">
       <NavBar wide profile={profile} onEdit={() => setEditing(true)} />
       <h1 className="sr-only">{t.appName} : {t.playButton}</h1>
       {children}
@@ -63,7 +63,7 @@ export function Play({ code }: { code?: string }) {
   const offline = status === "closed" && (!!code || !!store.get("hasRoom"));
   const showError = !!error && !(error.code === "room_not_found" && !code);
   return shell(
-    <main className="mx-auto my-auto grid w-full max-w-[74.75rem] flex-none gap-6 px-4 pb-10 pt-4 sm:px-12 sm:pb-[84px] sm:pt-0 md:grid-cols-2">
+    <main className="play-main mx-auto my-auto grid w-full max-w-[74.75rem] flex-none grid-cols-[minmax(0,1fr)] gap-6 px-4 pb-10 pt-4 sm:px-12 sm:pb-[84px] sm:pt-0 md:grid-cols-2">
       {(offline || showError) && (
         <div className="md:col-span-2">
           <ConnectionBanner show={offline} />
@@ -85,7 +85,7 @@ export function Play({ code }: { code?: string }) {
       <section aria-labelledby="create-title" className="flex flex-col gap-5 rounded-[36px] bg-lime p-7 text-ink sm:min-h-[26.25rem] sm:p-10">
         <h2 id="create-title" className="font-display text-4xl font-extrabold leading-[1.05] sm:text-[2.75rem]">{t.createTitle[0]} <span className="rounded-[14px] bg-ink px-3 text-lime">{t.createTitle[1]}</span></h2>
         <p className="text-xl font-medium leading-[1.45]">{t.createText}</p>
-        <button onClick={() => setChoosingMode(true)} aria-haspopup="dialog" className="!outline-ink mt-auto flex min-h-14 items-center justify-center rounded-full bg-ink px-6 py-5 font-display text-2xl font-extrabold text-[#F6F3FF]">＋ {t.createButton} ›</button>
+        <button onClick={() => setChoosingMode(true)} aria-haspopup="dialog" className="!outline-ink mt-auto flex min-h-14 items-center justify-center rounded-full bg-ink px-6 py-5 font-display text-2xl font-extrabold text-[#F6F3FF]">+ {t.createButton} ›</button>
       </section>
       <div className="flex flex-wrap justify-center gap-3 md:col-span-2">
         <button onClick={() => navigate("/link")} className="btn-soft px-5 text-[15px]">{t.linkRoom}</button>
