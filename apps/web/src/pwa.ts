@@ -65,3 +65,14 @@ export function useFullscreen() {
   };
   return { supported, on, toggle };
 }
+
+/** Téléphone : plein écran au premier toucher (le navigateur l'exige via un geste), une seule fois ; si on le quitte, on ne le redemande pas. */
+export function autoFullscreenOnFirstTap() {
+  if (typeof document === "undefined" || !document.fullscreenEnabled || isStandalone()) return;
+  const phone = () => matchMedia("(pointer: coarse)").matches && (innerWidth < 768 || innerHeight < 421);
+  const once = () => {
+    removeEventListener("pointerup", once, true);
+    if (phone() && !document.fullscreenElement) void document.documentElement.requestFullscreen({ navigationUI: "hide" }).catch(() => {});
+  };
+  addEventListener("pointerup", once, true);
+}
