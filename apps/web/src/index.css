@@ -141,7 +141,10 @@ html.room-lock input, html.room-lock textarea { -webkit-user-select: text; user-
   .play-root { height: 100dvh; min-height: 0; overflow: hidden; }
   .play-main { flex: 1 1 auto; min-height: 0; max-width: none; margin: 0; overflow-y: auto; overscroll-behavior: contain; padding: .25rem 1.25rem .75rem; gap: .875rem; display: flex; flex-direction: column; }
   .play-main > section { flex: 1 0 auto; min-height: min-content; padding: 1.25rem; border-radius: 28px; gap: .9rem; justify-content: center; }
-  .play-main h2 { font-size: 1.9rem; }
+  .play-main h2 { font-size: 2.1rem; line-height: 1.05; }
+  .play-main > section p:not(.sr-only) { font-size: 1.1rem; line-height: 1.4; }
+  .play-main input.field { height: 4.25rem; }
+  .play-main > section > button { min-height: 3.75rem; }
   .play-foot footer { padding: .25rem 1.25rem max(.6rem, env(safe-area-inset-bottom)); font-size: .75rem; line-height: 1.35; }
 }
 @media (max-height: 420px) {
@@ -160,4 +163,37 @@ html.room-lock input, html.room-lock textarea { -webkit-user-select: text; user-
   .play-main { gap: .6rem; }
   .play-main > section { padding: 1rem; gap: .6rem; }
   .play-main h2 { font-size: 1.6rem; }
+}
+
+/* Clavier ouvert sur téléphone : on ne garde que le champ en cours de saisie. */
+html.kb-open .play-foot { display: none; }
+html.kb-open .play-main > section:not(:focus-within) { display: none; }
+html.kb-open .play-main > :not(section) { display: none; }
+html.kb-open .play-main { justify-content: flex-start; }
+html.kb-open .play-main > section:focus-within { flex: 0 0 auto; }
+
+/* /link sur téléphone : contenu centré, une seule colonne. */
+@media (max-width: 767px), (max-height: 420px) {
+  .link-main { justify-content: center; align-items: stretch; text-align: center; gap: 1rem; }
+  .link-main h1 { font-size: 2rem; line-height: 1.1; }
+  .link-main > p { font-size: 1.05rem; line-height: 1.4; }
+  .link-main input.field { height: 4rem; }
+}
+@media (min-width: 768px) and (min-height: 421px) { .link-foot { position: static; } }
+
+/* Fenêtres de confirmation / de choix sur téléphone : compactes, boutons pleine largeur. */
+@media (max-width: 639px) {
+  .modal-box { padding: 1.25rem !important; gap: .85rem !important; border-radius: 28px !important; max-height: 92dvh !important; }
+  .modal-box h2 { font-size: 1.55rem !important; }
+  .modal-text { font-size: .95rem !important; line-height: 1.35 !important; gap: .6rem !important; }
+  .modal-text ul { padding-left: 1.1rem; }
+  .modal-actions { flex-direction: column-reverse; flex-wrap: nowrap !important; gap: .6rem !important; }
+  .modal-actions > button, .modal-cancel { width: 100%; min-height: 3.25rem; justify-content: center; }
+}
+html.kb-open .link-foot { display: none; }
+@media (max-width: 639px) and (max-height: 640px) {
+  .modal-box { padding: 1rem !important; gap: .6rem !important; }
+  .modal-box h2 { font-size: 1.35rem !important; }
+  .modal-text { font-size: .85rem !important; line-height: 1.3 !important; gap: .4rem !important; }
+  .modal-actions > button, .modal-cancel { min-height: 2.9rem; font-size: 1rem !important; }
 }

@@ -21,7 +21,7 @@ export function Link({ code }: { code?: string }) {
   const onDone = (p: Profile) => { saveProfile(p); setProfile(p); setEditing(false); };
   const linking = !!code && ready && !error && typed === code;
   return (
-    <div className="flex min-h-dvh flex-col">
+    <div className="play-root flex min-h-dvh flex-col">
       <NavBar profile={profile} onEdit={() => setEditing(true)} />
       {!profile ? (
         <main className="mx-auto flex w-full max-w-5xl flex-1 px-4 py-6">
@@ -29,7 +29,7 @@ export function Link({ code }: { code?: string }) {
           <ProfileForm initial={profile} submitLabel={t.continue} onDone={onDone} />
         </main>
       ) : (
-        <main className="mx-auto my-auto grid w-full max-w-lg gap-6 px-4 py-6 text-center">
+        <main className="play-main link-main mx-auto my-auto grid w-full max-w-lg grid-cols-[minmax(0,1fr)] gap-6 px-4 py-6 text-center">
           <h1 className="font-display text-4xl font-extrabold">{t.linkPageTitle}</h1>
           <p id="link-help" className="text-soft">{t.linkPageText}</p>
           <ConnectionBanner show={status === "closed" && !!code} />
@@ -41,7 +41,7 @@ export function Link({ code }: { code?: string }) {
         </main>
       )}
       {editing && profile && <ProfileForm initial={profile} onCancel={() => setEditing(false)} submitLabel={t.save} onDone={onDone} />}
-      <LegalFooter />
+      <div className="play-foot link-foot"><LegalFooter /></div>
     </div>
   );
 }

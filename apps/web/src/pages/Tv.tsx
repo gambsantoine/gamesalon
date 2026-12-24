@@ -3,11 +3,13 @@ import QRCode from "qrcode";
 import { conn, device, useNet } from "../net";
 import { DisplayRoom } from "../room-ui";
 import { t } from "../i18n";
+import { useWakeLock } from "../wakelock";
 import { u } from "../display";
 
 /** Écran principal (/tv) : sans room, il affiche le code d'association ; une fois lié, le code de la room. */
 export function Tv() {
   const { view, pairing, status, error } = useNet();
+  useWakeLock(true, status); // la TV ne doit jamais se mettre en veille
   const [qr, setQr] = useState("");
   useEffect(() => {
     // ROOM-18 : l'écran retrouve sa room via l'identifiant de l'appareil.

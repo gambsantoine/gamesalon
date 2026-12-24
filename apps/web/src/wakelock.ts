@@ -9,7 +9,9 @@ type WakeLockApi = { request(type: "screen"): Promise<Sentinel> };
 export function useWakeLock(active = true, reacquireKey?: unknown) {
   useEffect(() => {
     const api = (navigator as unknown as { wakeLock?: WakeLockApi }).wakeLock;
-    if (!active || !api) return;
+    if (!active) return;
+    // API absente (page en http:// hors localhost, ancien navigateur) : repli par une vidéo muette en boucle, qui empêche aussi la veille.
+    if (!api) return startVideoFallback();
     let stopped = false;
     let sentinel: Sentinel | null = null;
     const acquire = async () => {
@@ -35,4 +37,34 @@ export function useWakeLock(active = true, reacquireKey?: unknown) {
       if (s && !s.released) void s.release().catch(() => {});
     };
   }, [active, reacquireKey]);
+}
+
+/** Repli « NoSleep » : un <video> muet de 1 px alimenté par un canvas (aucun fichier). Les navigateurs ne s'endorment pas pendant qu'une vidéo joue.
+ *  Nécessite parfois un geste : on relance la lecture au premier toucher. Retourne la fonction d'arrêt. */
+function startVideoFallback(): () => void {
+  try {
+    const canvas = document.createElement("canvas");
+    canvas.width = canvas.height = 16;
+    const g = canvas.getContext("2d");
+    const stream = (canvas as HTMLCanvasElement & { captureStream?: (fps?: number) => MediaStream }).captureStream?.(2);
+    if (!g || !stream) return () => {};
+    const v = document.createElement("video");
+    v.muted = true; v.loop = true; v.playsInline = true; v.setAttribute("playsinline", ""); v.setAttribute("aria-hidden", "true"); v.tabIndex = -1;
+    v.srcObject = stream;
+    Object.assign(v.style, { position: "fixed", width: "1px", height: "1px", opacity: "0.01", pointerEvents: "none", left: "0", bottom: "0" });
+    document.body.appendChild(v);
+    let n = 0;
+    const tick = setInterval(() => { g.fillStyle = n++ % 2 ? "#0F0B24" : "#0F0B25"; g.fillRect(0, 0, 16, 16); }, 500);
+    const play = () => { void v.play().catch(() => {}); };
+    play();
+    window.addEventListener("pointerdown", play, { passive: true });
+    document.addEventListener("visibilitychange", play);
+    return () => {
+      clearInterval(tick);
+      window.removeEventListener("pointerdown", play);
+      document.removeEventListener("visibilitychange", play);
+      v.pause(); v.srcObject = null; v.remove();
+      stream.getTracks().forEach((t) => t.stop());
+    };
+  } catch { return () => {}; }
 }

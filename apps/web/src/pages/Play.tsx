@@ -6,10 +6,12 @@ import { ChoiceModal, ConfirmModal } from "../Modal";
 import { CodeBoxes } from "../CodeBoxes";
 import { navigate } from "../main";
 import { t } from "../i18n";
+import { useWakeLock } from "../wakelock";
 
 /** /play : entrée du joueur (profil, rejoindre, créer, associer une TV). Dès qu'une room est ouverte, on passe sur /room/ID. */
 export function Play({ code }: { code?: string }) {
   const { view, error, status } = useNet();
+  useWakeLock(true, status);
   const [profile, setProfile] = useState<Profile | null>(loadProfile());
   const [editing, setEditing] = useState(false);
   const [choosingMode, setChoosingMode] = useState(false);

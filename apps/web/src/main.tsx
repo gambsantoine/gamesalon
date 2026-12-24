@@ -8,6 +8,7 @@ import { Play } from "./pages/Play";
 import { Room } from "./pages/Room";
 import { applyMeta, metaForPath } from "./seo";
 import { initPwa, autoFullscreenOnFirstTap } from "./pwa";
+import { initKeyboardWatch } from "./keyboard";
 
 export function navigate(path: string) {
   history.pushState({}, "", path);
@@ -45,4 +46,5 @@ function App() {
 
 initPwa();
 autoFullscreenOnFirstTap();
+initKeyboardWatch();
 createRoot(document.getElementById("root")!).render(<StrictMode><App /></StrictMode>);

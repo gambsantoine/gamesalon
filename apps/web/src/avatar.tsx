@@ -85,12 +85,12 @@ export function ProfileForm({ initial, onDone, onCancel, submitLabel }: {
       <form ref={box} role="dialog" aria-modal="true" aria-labelledby="profile-title" className="flex h-full max-h-[100dvh] w-full max-w-md flex-col gap-4 overflow-hidden bg-panel px-6 pb-[max(1.5rem,env(safe-area-inset-bottom))] pt-[max(1.5rem,env(safe-area-inset-top))] sm:h-auto sm:max-h-[calc(100dvh-2rem)] sm:gap-4 sm:rounded-[36px] sm:p-6 [@media(max-height:500px)]:grid [@media(max-height:500px)]:max-w-3xl [@media(max-height:500px)]:grid-cols-2 [@media(max-height:500px)]:gap-4 [@media(max-height:500px)]:rounded-none [@media(max-height:500px)]:p-3"
         onSubmit={(e) => { e.preventDefault(); if (ok) onDone({ pseudo: pseudo.trim(), avatar: seed }); }}>
         <div className="contents [@media(max-height:500px)]:flex [@media(max-height:500px)]:min-h-0 [@media(max-height:500px)]:flex-col [@media(max-height:500px)]:gap-2 [@media(max-height:500px)]:overflow-hidden">
-        <h2 id="profile-title" className="shrink-0 text-center font-display text-3xl font-extrabold sm:text-4xl">Ton <span className="text-lime">profil</span></h2>
+        <h2 id="profile-title" className="shrink-0 text-center font-display text-3xl font-extrabold sm:text-4xl [.kb-open_&]:hidden">Ton <span className="text-lime">profil</span></h2>
         <div className="flex shrink-0 items-center justify-center gap-4 [@media(max-height:500px)]:hidden">
           <Avatar seed={seed} size={80} />
           <span className="max-w-[10rem] truncate text-xl font-bold">{pseudo.trim() || "Ton pseudo"}</span>
         </div>
-        <div className="flex min-h-[6rem] flex-1 flex-col">
+        <div className="flex min-h-[6rem] flex-1 flex-col [.kb-open_&]:hidden">
           <p className="mb-2 shrink-0 text-sm font-bold text-soft">Avatar</p>
           <div className="grid min-h-0 flex-1 grid-cols-5 [align-content:space-evenly] justify-items-center gap-x-2 gap-y-3 overflow-y-auto overscroll-contain rounded-2xl p-1 pr-2 [scrollbar-color:#C6FF3D_#271E5E] [scrollbar-width:thin] [&::-webkit-scrollbar]:w-2 [&::-webkit-scrollbar-thumb]:rounded-full [&::-webkit-scrollbar-thumb]:bg-lime/80 [&::-webkit-scrollbar-track]:rounded-full [&::-webkit-scrollbar-track]:bg-line" role="group" aria-label="Avatar">
             {AVATARS.map((a) => (
@@ -101,7 +101,7 @@ export function ProfileForm({ initial, onDone, onCancel, submitLabel }: {
         </div>
         </div>
         <div className="contents [@media(max-height:500px)]:flex [@media(max-height:500px)]:min-h-0 [@media(max-height:500px)]:flex-col [@media(max-height:500px)]:justify-between [@media(max-height:500px)]:gap-2 [@media(max-height:500px)]:overflow-hidden">
-        <div className="shrink-0">
+        <div className="shrink-0 [.kb-open_&]:hidden">
           <p className="mb-2 text-sm font-bold text-soft">Couleur de fond</p>
           <div className="flex flex-wrap justify-center gap-1.5" role="group" aria-label="Couleur de fond">
             <button type="button" aria-label="Couleur d'origine" aria-pressed={hue === undefined} onClick={() => setHue(undefined)}
