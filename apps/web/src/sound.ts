@@ -25,7 +25,7 @@ export function unlockAudio(): void {
       if (!AC) return;
       ctx = new AC();
       master = ctx.createGain();
-      master.gain.value = 0.5; // volume modéré
+      master.gain.value = 0.7; // volume général
       master.connect(ctx.destination);
     }
     if (ctx.state === "suspended") void ctx.resume().then(() => setState({ unlocked: ctx?.state === "running" })).catch(() => undefined);
@@ -70,8 +70,8 @@ const SOUNDS: Record<SoundName, Note[]> = {
   intro: [{ f: C5, at: 0, d: 0.18 }, { f: G5, at: 0.14, d: 0.3, g: 0.2 }],
   go: [{ f: E5, at: 0, d: 0.12, type: "triangle" }, { f: A5, at: 0.09, d: 0.2, type: "triangle" }],
   // Décompte : « bloup » de bulle (le ton monte à chaque seconde, voir `rate`) puis « boing » de ressort sur la dernière seconde.
-  tick: [{ f: 380, at: 0, d: 0.13, to: 760, g: 0.26 }, { f: 1500, at: 0.05, d: 0.06, type: "triangle", g: 0.05 }],
-  tickLast: [{ f: 220, at: 0, d: 0.3, to: 660, g: 0.26 }, { f: 520, at: 0.04, d: 0.24, to: 1250, type: "triangle", g: 0.14 }],
+  tick: [{ f: 380, at: 0, d: 0.16, to: 760, g: 1 }, { f: 760, at: 0, d: 0.16, to: 1520, type: "triangle", g: 0.55 }, { f: 1500, at: 0.05, d: 0.08, type: "triangle", g: 0.25 }],
+  tickLast: [{ f: 220, at: 0, d: 0.34, to: 660, g: 1 }, { f: 520, at: 0.04, d: 0.3, to: 1250, type: "triangle", g: 0.7 }, { f: 1040, at: 0.04, d: 0.3, to: 2500, type: "triangle", g: 0.35 }],
   // « Wah-wah-waaah » de trombone comique, court et doux.
   timeUp: [{ f: 392, at: 0, d: 0.15, to: 370, type: "triangle", g: 0.22 }, { f: 370, at: 0.17, d: 0.15, to: 349, type: "triangle", g: 0.22 }, { f: 349, at: 0.34, d: 0.36, to: 262, type: "triangle", g: 0.24 }],
   right: [C5, E5, G5, C6].map((f, i) => ({ f, at: i * 0.08, d: i === 3 ? 0.34 : 0.14, type: "triangle" as const, g: 0.22 })),
@@ -153,7 +153,7 @@ export function useQuizSounds(view: RoomView, enabled: boolean): void {
   }, [sig, enabled]);
   // Décompte ludique sur les 5 dernières secondes (bulles de plus en plus aiguës, boing final).
   const running = enabled && snap.quiz && snap.phase === "question";
-  const vol = snap.kind === "blind" ? 0.45 : 1; // blind test : par-dessus la musique, à volume bas
+  const vol = snap.kind === "blind" ? 0.8 : 1; // blind test : un peu plus bas pour ne pas écraser la musique
   useEffect(() => {
     if (!running) return;
     let last = -1;
