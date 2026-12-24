@@ -124,3 +124,14 @@ h1[tabindex="-1"]:focus, h2[tabindex="-1"]:focus { outline: none; }
 
 /* /play (planches Play / PlayFhd) : sur grand écran le pied de page légal ne pèse pas sur le centrage vertical du bloc principal. */
 @media (min-width: 768px) and (min-height: 800px) { .play-foot { position: absolute; left: 0; right: 0; bottom: 0; } }
+
+/* ---- Room sur téléphone : plein écran, aucun défilement de la page, pas de rebond ni de sélection (ajout PWA) ---- */
+html.room-lock, html.room-lock body { overscroll-behavior: none; -webkit-tap-highlight-color: transparent; }
+html.room-lock body { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+html.room-lock button, html.room-lock a, html.room-lock [role="button"], html.room-lock [role="radio"] { touch-action: manipulation; }
+html.room-lock input, html.room-lock textarea { -webkit-user-select: text; user-select: text; }
+@media (max-width: 767.98px), (max-height: 420.98px) {
+  html.room-lock, html.room-lock body { height: 100%; overflow: hidden; }
+  html.room-lock body { position: fixed; inset: 0; width: 100%; min-height: 0; }
+  html.room-lock #root { height: 100%; overflow: hidden; }
+}

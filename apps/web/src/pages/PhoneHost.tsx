@@ -8,6 +8,7 @@ import { ConfirmModal } from "../Modal";
 import { QuizSetup, themeLabel, useQuizOptions } from "./QuizView";
 import { BlindSetup, blindThemeLabel, useBlindOptions } from "./BlindTestView";
 import { useChoosing } from "../display";
+import { FullscreenButton } from "../Install";
 
 /** Écrans de l'hôte sur son téléphone en mode salon : lobby (TelHote), choix du jeu (TelChoixJeu), thème du quiz (TelChoixQuiz). */
 
@@ -63,10 +64,13 @@ export function PhoneNav({ profile }: { profile: Profile }) {
   return (
     <header className="shrink-0">
       <nav aria-label="Navigation principale" className="flex items-center justify-between px-4 py-3">
-        <span className="font-display text-xl font-extrabold">{t.appName}</span>
-        <span className="flex h-10 items-center gap-2 rounded-full bg-panel py-1 pl-1 pr-3.5 text-sm font-bold">
+        <span className="shrink-0 font-display text-xl font-extrabold">{t.appName}</span>
+        <span className="flex min-w-0 items-center gap-1">
+        <span className="hidden min-[360px]:inline-flex"><FullscreenButton /></span>
+        <span className="flex h-10 min-w-0 items-center gap-2 rounded-full bg-panel py-1 pl-1 pr-3.5 text-sm font-bold">
           <Avatar seed={profile.avatar} size={32} /> <span className="max-w-[8rem] truncate">{profile.pseudo}</span>
-          <svg viewBox="0 0 24 24" width="14" height="14" {...stroke} strokeWidth={2.4} className="text-soft" role="img" aria-label="Profil verrouillé dans la room"><rect x="5" y="11" width="14" height="9" rx="2" /><path d="M8 11V8a4 4 0 0 1 8 0v3" /></svg>
+          <svg viewBox="0 0 24 24" width="14" height="14" {...stroke} strokeWidth={2.4} className="shrink-0 text-soft" role="img" aria-label="Profil verrouillé dans la room"><rect x="5" y="11" width="14" height="9" rx="2" /><path d="M8 11V8a4 4 0 0 1 8 0v3" /></svg>
+        </span>
         </span>
       </nav>
     </header>

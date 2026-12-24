@@ -7,6 +7,7 @@ import { Link } from "./pages/Link";
 import { Play } from "./pages/Play";
 import { Room } from "./pages/Room";
 import { applyMeta, metaForPath } from "./seo";
+import { initPwa } from "./pwa";
 
 export function navigate(path: string) {
   history.pushState({}, "", path);
@@ -42,4 +43,5 @@ function App() {
   return <Landing />;
 }
 
+initPwa();
 createRoot(document.getElementById("root")!).render(<StrictMode><App /></StrictMode>);

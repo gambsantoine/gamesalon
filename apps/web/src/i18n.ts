@@ -121,6 +121,9 @@ export const fr = {
   kickTitle: "Exclure ce joueur ?",
   kickText: "{name} sera retiré de la room.",
   tvConnecting: "Connexion à la room…",
+  soundLabel: "Son du quiz",
+  soundEnable: "Activer le son",
+  soundMute: "Couper le son",
 };
 /** Textes du blind test. */
 export const tb = {

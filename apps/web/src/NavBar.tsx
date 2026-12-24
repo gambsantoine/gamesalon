@@ -2,6 +2,7 @@ import { Avatar, type Profile } from "./avatar";
 import { navigate } from "./main";
 import { conn } from "./net";
 import { t } from "./i18n";
+import { InstallBanner } from "./Install";
 
 const PSEUDO_ERRORS = new Set(["pseudo_taken", "pseudo_invalid"]);
 export const isPseudoError = (code?: string) => !!code && PSEUDO_ERRORS.has(code);
@@ -43,6 +44,7 @@ export function NavBar({ profile, onEdit, locked, wide }: { profile: Profile | n
           </button>
         )}
       </nav>
+      {!locked && location.pathname.startsWith("/play") && <InstallBanner className="mb-3 px-4 sm:mb-0 sm:w-[calc(100%-6rem)]" />}
     </header>
   );
 }

@@ -1,0 +1,37 @@
+import { describe, expect, it } from "vitest";
+import { shouldVibrateOnOpen, soundsFor, type SoundSnap } from "./sound";
+
+const s = (o: Partial<SoundSnap> = {}): SoundSnap => ({ quiz: true, roomPhase: "playing", qkey: "q1#0", phase: "intro", endsAt: 0, seconds: 20, verdict: "neutral", first: false, ...o });
+const names = (a: SoundSnap | null, b: SoundSnap) => soundsFor(a, b).map((c) => c.sound);
+
+describe("sons du quiz", () => {
+  it("rien au premier rendu ni sans changement", () => {
+    expect(names(null, s())).toEqual([]);
+    expect(names(s(), s())).toEqual([]);
+  });
+  it("intro, go, résultat, récap", () => {
+    expect(names(s({ qkey: "q0#0", phase: "summary" }), s())).toEqual(["intro"]);
+    expect(names(s(), s({ phase: "question" }))).toEqual(["go"]);
+    expect(names(s({ phase: "question" }), s({ phase: "reveal", verdict: "right" }))).toEqual(["timeUp", "right"]);
+    expect(names(s({ phase: "question" }), s({ phase: "reveal", verdict: "wrong" }))).toEqual(["timeUp", "wrong"]);
+    expect(names(s({ phase: "question" }), s({ phase: "reveal", verdict: "right", first: true }))).toEqual(["timeUp", "right", "first"]);
+    expect(names(s({ phase: "reveal" }), s({ phase: "summary" }))).toEqual(["recap"]);
+  });
+  it("pas de rattrapage en arrivant en cours de partie", () => {
+    expect(names(s({ quiz: false, phase: "" }), s({ phase: "question" }))).toEqual([]);
+  });
+  it("fanfare à la fin (phase done ou salle en résultats)", () => {
+    expect(names(s({ phase: "summary" }), s({ phase: "done" }))).toEqual(["fanfare"]);
+    expect(names(s(), s({ quiz: false, roomPhase: "results" }))).toEqual(["fanfare"]);
+  });
+});
+
+describe("vibration d'ouverture", () => {
+  it("seulement au passage à question, joueur pouvant répondre, jamais au rechargement", () => {
+    expect(shouldVibrateOnOpen("intro", "question", true)).toBe(true);
+    expect(shouldVibrateOnOpen("intro", "question", false)).toBe(false);
+    expect(shouldVibrateOnOpen(null, "question", true)).toBe(false);
+    expect(shouldVibrateOnOpen("question", "question", true)).toBe(false);
+    expect(shouldVibrateOnOpen("question", "reveal", true)).toBe(false);
+  });
+});

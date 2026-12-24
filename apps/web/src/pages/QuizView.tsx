@@ -5,10 +5,11 @@ import { THEMES, type Choice } from "@salon/game-quiz";
 import { conn } from "../net";
 import { t } from "../i18n";
 import { Avatar, hueColor } from "../avatar";
+import { setMuted, unlockAudio, useQuizSounds, useSoundState, useVibrateOnOpen } from "../sound";
 
 /** Ce que le quiz envoie à chaque rôle (voir `quizGame.view`). */
 export interface QuizViewData {
-  index: number; total: number; phase: "intro" | "question" | "reveal" | "summary" | "done"; summaryMs?: number; speeds?: { playerId: string; ms: number | null; ok: boolean }[]; seconds: number; introMs: number; startedAt: number; endsAt: number;
+  index: number; total: number; phase: "intro" | "question" | "reveal" | "summary" | "done"; summaryMs?: number; revealMs?: number; speeds?: { playerId: string; ms: number | null; ok: boolean }[]; seconds: number; introMs: number; startedAt: number; endsAt: number;
   question: { id: string; text: string; image?: string; choices: Choice[]; choiceCount: number; multiple: boolean; correct?: number[] };
   answered: number; players: number; rights: Record<string, number>; finished: boolean;
   counts?: number[]; answeredIds?: string[];
@@ -59,12 +60,13 @@ export function useCountdown(endsAt: number, active: boolean): number {
 function TimerBar({ g, big, part = "full" }: { g: QuizViewData; big?: boolean; part?: "full" | "circle" | "bar" | "slim" }) {
   const intro = g.phase === "intro";
   const summary = g.phase === "summary";
-  const running = intro || summary || g.phase === "question";
+  const reveal = g.phase === "reveal";
+  const running = intro || summary || reveal || g.phase === "question";
   const left = useCountdown(g.endsAt, running);
-  const total = intro ? g.introMs : summary ? (g.summaryMs ?? 3000) : g.seconds * 1000;
+  const total = intro ? g.introMs : summary ? (g.summaryMs ?? 3000) : reveal ? (g.revealMs ?? 5000) : g.seconds * 1000;
   const frac = running ? Math.min(1, left / total) : 0;
   const secs = Math.ceil(left / 1000);
-  const white = intro || summary;
+  const white = intro || summary || reveal;
   const bar = (
     <div className={`${part === "slim" ? "h-2" : "h-2.5"} flex-1 overflow-hidden rounded-full bg-card ${part === "bar" ? "w-full max-w-[min(36rem,70vw)]" : ""}`}>
       <div className={`h-full rounded-full ${white ? "bg-white" : "bg-lime"} transition-[width] duration-200 ease-linear motion-reduce:transition-none`} style={{ width: `${frac * 100}%` }} />
@@ -86,6 +88,30 @@ function TimerBar({ g, big, part = "full" }: { g: QuizViewData; big?: boolean; p
       {part !== "bar" && circle}
     </div>
   );
+}
+
+/** Pastille 44 px : active le son (geste utilisateur requis par les navigateurs) puis coupe/remet le son. */
+export function SoundToggle({ className = "" }: { className?: string }) {
+  const { muted, unlocked } = useSoundState();
+  const on = unlocked && !muted;
+  const click = () => {
+    if (!unlocked) { unlockAudio(); setMuted(false); } else setMuted(!muted);
+  };
+  return (
+    <button type="button" onClick={click} aria-pressed={on} aria-label={t.soundLabel} title={on ? t.soundMute : t.soundEnable}
+      className={`grid h-11 w-11 shrink-0 place-items-center rounded-full bg-card text-[#F6F3FF] ${on ? "" : "opacity-70"} ${className}`}>
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+        <path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" />
+        {on ? <path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11" /> : <path d="M16 9.5l5 5M21 9.5l-5 5" />}
+      </svg>
+    </button>
+  );
+}
+
+/** À monter sur l'écran principal (TV) : joue les sons du quiz et affiche la pastille son. */
+export function QuizSounds({ view, className }: { view: RoomView; className?: string }) {
+  useQuizSounds(view, true);
+  return <SoundToggle className={className} />;
 }
 
 /** Texte d'état de la barre du bas pour l'écran principal pendant le quiz. */
@@ -230,6 +256,7 @@ function PhoneQuiz({ view, g, timerSlot }: { view: RoomView; g: QuizViewData; ti
   const intro = g.phase === "intro";
   const afterQ = g.phase === "reveal" || g.phase === "summary" || g.phase === "done";
   const open = isPlayer && g.phase === "question" && !g.iAnswered && !sent;
+  useVibrateOnOpen(q.id, g.phase, open && view.you.role !== "display"); // vibration unique à l'ouverture de la saisie
   const send = (choices: number[]) => {
     if (!open) return;
     setSent(true); answeredAt.current = conn.serverNow(); buzz();
@@ -364,11 +391,12 @@ function PhoneQuiz({ view, g, timerSlot }: { view: RoomView; g: QuizViewData; ti
 
   const waiting = isPlayer && g.phase === "question" && (g.iAnswered || sent); // maquette TelAttente : ni chrono ni barre
   const watching = isPlayer || viewerIsDisplay;
-  const showBar = watching && !waiting && (intro || g.phase === "question" || (g.phase === "summary" && (!mainScreen || viewerIsDisplay)));
-  const pill = watching && !waiting && g.phase === "question" ? <TimerBar g={g} part="circle" /> : null;
+  const showBar = watching && !waiting && (intro || g.phase === "question" || g.phase === "reveal" || (g.phase === "summary" && (!mainScreen || viewerIsDisplay)));
+  const pill = watching && !waiting && (g.phase === "question" || (g.phase === "reveal" && !mainScreen)) ? <TimerBar g={g} part="circle" /> : null;
   return (
     <div className="flex min-h-full w-full flex-1 flex-col gap-3">
       <p className="sr-only" role="status" aria-live="polite">{announce}</p>
+      {!mainScreen && isPlayer && <SoundToggle className="self-end" />}
       {pill && (timerSlot ? createPortal(pill, timerSlot) : <div className="self-end">{pill}</div>)}
       {showBar && <TimerBar g={g} part="slim" />}
       {body}
@@ -382,6 +410,9 @@ export function QuizView({ view, big, timerSlot }: { view: RoomView; big?: boole
   const g = view.game?.view as QuizViewData | undefined;
   const [picked, setPicked] = useState<number[]>([]);
   useEffect(() => setPicked([]), [g?.question.id]); // nouvelle question : on repart de zéro
+  // Sons : l'écran principal, et le téléphone seulement en distanciel (il est alors son propre écran) ; jamais sur le téléphone d'un joueur de salon.
+  const soundHere = !!big || (view.mode === "distance" && view.you.role !== "display");
+  useQuizSounds(view, soundHere);
   if (!g) return null;
   if (!big) return <PhoneQuiz view={view} g={g} timerSlot={timerSlot} />;
   const q = g.question;
@@ -403,7 +434,7 @@ export function QuizView({ view, big, timerSlot }: { view: RoomView; big?: boole
     <>
       <div className="flex shrink-0 items-center justify-between gap-3">
         <span className="chip-room text-[clamp(1rem,3vmin,2rem)]">{t.roomLabel} {view.code}</span>
-        <TimerBar g={g} big part="circle" />
+        <div className="flex items-center gap-3"><SoundToggle /><TimerBar g={g} big part="circle" /></div>
       </div>
       <div className="flex shrink-0 flex-col items-center gap-[.8vmin] text-center">
         <span className="flex items-center gap-3 font-bold text-soft text-[clamp(1rem,3.4vmin,2.2rem)]">{tq.question} {g.index + 1}/{g.total}
@@ -442,6 +473,7 @@ export function QuizView({ view, big, timerSlot }: { view: RoomView; big?: boole
       {canAnswer && q.multiple && (
         <button disabled={picked.length === 0} onClick={() => send(picked)} className="btn-lime min-h-16 py-4 text-2xl">{tq.validate}</button>
       )}
+      {g.phase === "reveal" && <div className="flex shrink-0 justify-center"><TimerBar g={g} big part="bar" /></div>}
       {isPlayer && g.iAnswered && !revealed && <p className="text-center text-soft">✓ {tq.yourAnswer} · {tq.waitOthers}</p>}
       {isPlayer && canAnswer && !q.multiple && <p className="text-center text-sm text-soft">{tq.pickOne}</p>}
       {isPlayer && canAnswer && q.multiple && <p className="text-center text-sm text-soft">{tq.pickMany}</p>}

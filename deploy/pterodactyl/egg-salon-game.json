@@ -22,7 +22,7 @@
   },
   "scripts": {
     "installation": {
-      "script": "#!/bin/bash\n# Installation de Salon Game : récupère le code (git), installe les dépendances et compile le front.\nset -euo pipefail\nexport CI=true DEBIAN_FRONTEND=noninteractive\napt-get update -y && apt-get install -y --no-install-recommends git ca-certificates\ncd /mnt/server\n\nif [ -d .git ]; then\n  echo \"Mise à jour du dépôt existant…\"\n  git pull --ff-only\nelif [ -d apps/server ]; then\n  echo \"Fichiers déjà présents (envoi manuel) : pas de clonage.\"\nelse\n  [ -n \"${GIT_URL:-}\" ] || { echo \"GIT_URL est vide : renseigne l'adresse du dépôt ou envoie les fichiers à la main.\"; exit 1; }\n  URL=\"${GIT_URL}\"\n  if [ -n \"${GIT_TOKEN:-}\" ]; then URL=\"${GIT_URL/https:\\/\\//https://oauth2:${GIT_TOKEN}@}\"; fi\n  git clone --depth 1 --branch \"${GIT_BRANCH:-master}\" \"${URL}\" /tmp/src\n  git -C /tmp/src remote set-url origin \"${GIT_URL}\"   # le jeton ne reste pas dans .git/config\n  cp -a /tmp/src/. /mnt/server/\nfi\n\ncorepack enable\npnpm install --frozen-lockfile\npnpm --filter @salon/web build\nmkdir -p /mnt/server/data\necho \"Installation terminée.\"\n",
+      "script": "#!/bin/bash\n# Installation de Salon Game : récupère le code public (git), installe les dépendances et compile le front.\nset -euo pipefail\nexport CI=true DEBIAN_FRONTEND=noninteractive\nGIT_URL=\"${GIT_URL:-https://github.com/gambsantoine/gamesalon.git}\"\nGIT_BRANCH=\"${GIT_BRANCH:-master}\"\necho \"==> Dépôt : ${GIT_URL} (branche ${GIT_BRANCH})\"\napt-get update -y && apt-get install -y --no-install-recommends git ca-certificates\ncd /mnt/server\n\nif [ -d .git ]; then\n  echo \"==> Mise à jour du dépôt existant\"\n  git pull --ff-only\nelif [ -f apps/server/src/main.ts ]; then\n  echo \"==> Fichiers déjà présents (envoi manuel) : pas de clonage\"\nelse\n  echo \"==> Clonage\"\n  rm -rf /tmp/src\n  GIT_TERMINAL_PROMPT=0 git clone --depth 1 --branch \"${GIT_BRANCH}\" \"${GIT_URL}\" /tmp/src\n  cp -a /tmp/src/. /mnt/server/\nfi\n\necho \"==> Dépendances\"\ncorepack enable\npnpm install --frozen-lockfile\necho \"==> Compilation du site\"\npnpm --filter @salon/web build\nmkdir -p /mnt/server/data\n\ntest -f /mnt/server/apps/server/src/main.ts || { echo \"ERREUR : le code du serveur est absent\"; exit 1; }\ntest -f /mnt/server/apps/web/dist/index.html || { echo \"ERREUR : le site n'a pas été compilé\"; exit 1; }\ntest -x /mnt/server/apps/server/node_modules/.bin/tsx || { echo \"ERREUR : les dépendances ne sont pas installées\"; exit 1; }\necho \"==> Installation terminée\"\n",
       "container": "node:22-bookworm-slim",
       "entrypoint": "bash"
     }
@@ -30,7 +30,7 @@
   "variables": [
     {
       "name": "Dépôt Git",
-      "description": "Adresse HTTPS du dépôt (dépôt public par défaut). Laisser tel quel pour installer la dernière version.",
+      "description": "Dépôt public du projet. Ne change rien : aucune clé ni jeton n'est nécessaire.",
       "env_variable": "GIT_URL",
       "default_value": "https://github.com/gambsantoine/gamesalon.git",
       "user_viewable": true,
@@ -46,16 +46,6 @@
       "user_viewable": true,
       "user_editable": true,
       "rules": "required|string|max:100",
-      "field_type": "text"
-    },
-    {
-      "name": "Jeton d'accès Git",
-      "description": "Inutile avec le dépôt public. À renseigner seulement pour un fork privé.",
-      "env_variable": "GIT_TOKEN",
-      "default_value": "",
-      "user_viewable": true,
-      "user_editable": true,
-      "rules": "nullable|string|max:200",
       "field_type": "text"
     },
     {

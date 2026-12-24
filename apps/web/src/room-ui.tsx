@@ -7,7 +7,7 @@ import { Avatar, Crown, hueColor } from "./avatar";
 import { conn } from "./net";
 import { GameView } from "./pages/GameView";
 import { StageRoom, fz, gameLabel, quizThemeRows, u, useChoosing, type ThemeItem } from "./display";
-import { useDialog } from "./Modal";
+import { ConfirmModal, useDialog } from "./Modal";
 import { QuizHostControls, QuizSetup, QuizSettings, quizStatus, tq, useQuizOptions, type QuizViewData } from "./pages/QuizView";
 import { BlindHostControls, BlindSetup, blindStatus, blindThemeCount, blindThemeLabel, useBlindOptions } from "./pages/BlindTestView";
 import { t, tb } from "./i18n";
@@ -481,6 +481,47 @@ function HostQuizControls({ view }: { view: RoomView }) {
   return <button type="button" onClick={() => conn.send({ t: "host.cmd", name: "next" })} className="d-lime" style={{ order: 1 }}>{last ? tq.seeResults : tq.next} ›</button>;
 }
 
+/** Menu « … » de la barre du bas (en partie et aux résultats) : exclure un joueur, avec confirmation. */
+function MoreMenu({ view }: { view: RoomView }) {
+  const [open, setOpen] = useState(false);
+  const [target, setTarget] = useState<PlayerInfo | null>(null);
+  const ref = useRef<HTMLSpanElement>(null);
+  const others = view.players.filter((p) => p.playerId !== view.you.playerId);
+  useEffect(() => {
+    if (!open) return;
+    const onDoc = (e: MouseEvent) => { if (!ref.current?.contains(e.target as Node)) setOpen(false); };
+    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") { setOpen(false); ref.current?.querySelector("button")?.focus(); } };
+    document.addEventListener("mousedown", onDoc);
+    document.addEventListener("keydown", onKey);
+    return () => { document.removeEventListener("mousedown", onDoc); document.removeEventListener("keydown", onKey); };
+  }, [open]);
+  if (others.length === 0) return null;
+  return (
+    <span ref={ref} style={{ position: "relative", order: -1, display: "inline-flex" }}>
+      <button type="button" onClick={() => setOpen((o) => !o)} aria-label="Plus d’actions" title="Plus d’actions" aria-expanded={open} aria-haspopup="true" className="d-icon">
+        <svg viewBox="0 0 24 24" width="26" height="26" fill="#F6F3FF" aria-hidden><circle cx="5" cy="12" r="2" /><circle cx="12" cy="12" r="2" /><circle cx="19" cy="12" r="2" /></svg>
+      </button>
+      {open && (
+        <div role="group" aria-label={t.kickTitle} style={{ position: "absolute", left: 0, bottom: "calc(100% + 10px)", zIndex: 30, width: "min(320px, 90vw)", maxHeight: "50vh", overflowY: "auto", boxSizing: "border-box", padding: 8, background: "#271E5E", borderRadius: 24, boxShadow: "0 0 0 3px #3A2F82", display: "grid", gap: 4 }}>
+          <p style={{ margin: 0, padding: "6px 12px", fontSize: 15, fontWeight: 700, color: "#C4BCEE" }}>{t.kickTitle}</p>
+          {others.map((p) => (
+            <button key={p.playerId} type="button" onClick={() => { setOpen(false); setTarget(p); }} aria-label={`${t.kick} ${p.pseudo}`}
+              style={{ display: "flex", alignItems: "center", gap: 10, minHeight: 48, padding: "4px 12px 4px 6px", border: 0, borderRadius: 999, background: "transparent", color: "#F6F3FF", fontSize: 18, fontWeight: 700, textAlign: "left", cursor: "pointer" }}>
+              <Avatar seed={p.avatar} size={36} /><span style={{ minWidth: 0, flex: 1, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>{p.pseudo}</span><span aria-hidden style={{ color: "#FF8FB8", fontSize: 15 }}>{t.kick}</span>
+            </button>
+          ))}
+        </div>
+      )}
+      {target && (
+        <ConfirmModal title={t.kickTitle} confirmLabel={`${t.kick} ${target.pseudo}`} cancelLabel={t.cancel} danger
+          onCancel={() => setTarget(null)} onConfirm={() => { conn.send({ t: "host.kick", playerId: target.playerId }); setTarget(null); }}>
+          <p style={{ margin: 0 }}>{t.kickText.replace("{name}", target.pseudo)}</p>
+        </ConfirmModal>
+      )}
+    </span>
+  );
+}
+
 /** Contrôles de l'admin : choix du jeu, lancement, verrouillage, retour au lobby, exclusion. `wide` = barre du bas du grand écran. */
 export function AdminPanel({ view, wide }: { view: RoomView; wide?: boolean }) {
   const game = view.selectedGame;
@@ -510,6 +551,7 @@ export function AdminPanel({ view, wide }: { view: RoomView; wide?: boolean }) {
         )}
         {view.phase === "playing" && view.game?.id === "quiz" && <HostQuizControls view={view} />}
         {view.phase === "playing" && view.game?.id === "blindtest" && <BlindHostControls view={view} wide />}
+        {view.phase !== "lobby" && <MoreMenu view={view} />}
         {view.phase === "playing" && (
           <button type="button" onClick={() => conn.send({ t: "host.lobby" })} aria-label={t.backToLobby} title={t.backToLobby} className="d-icon" style={{ order: -1 }}><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#F6F3FF" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="M4 11l8-7 8 7" /><path d="M6 10v10h12V10" /></svg></button>
         )}

@@ -30,3 +30,9 @@ Quiz : `seconds: 20`, `count: 5`, 8 bots. Les phases à durée (lecture 5 s, que
 
 ## Limites connues
 Pas de police emoji dans ce Chromium : les réactions s'affichent en « tofu » (rectangles), sur la maquette comme sur le rendu : ignorer. Les avatars des maquettes sont des visages placeholders, l'app a de vrais avatars : ignorer. Scénarios « approx » = pas de planche dédiée, comparés à la planche voisine.
+
+## PWA / plein écran / veille
+- **Sans défilement sur téléphone** : dans `/room`, `<html>` reçoit la classe `room-lock` (index.css) ; sous 768 px de large ou 421 px de haut le corps est figé (`position: fixed`, `overscroll-behavior: none`), seules les listes internes (joueurs > 8, thèmes, classement) défilent. Contrôle : `node scripts/visual/scroll-check.mjs [Scénarios] [LxH,…]` (scrollHeight ≤ innerHeight, scrollY reste 0, par défaut 8 scénarios × 5 tailles).
+- **Écran allumé** : `src/wakelock.ts` (`useWakeLock`) — Screen Wake Lock, réacquis au retour de visibilité / réseau / reconnexion, libéré en quittant la room, silencieux si non supporté.
+- **Plein écran** : bouton 44 px dans l'en-tête de la room (téléphone), `src/Install.tsx` + `src/pwa.ts` ; absent sur iPhone Safari (pas d'API) et en app installée.
+- **PWA** : `public/manifest.webmanifest` (display fullscreen), `public/sw.js` (navigations réseau d'abord → `/offline.html` ; `/assets/*` cache d'abord ; jamais `/ws`, `/api`, audio ; enregistré seulement en production), bannière « Installer l'app » sur `/play` (refus mémorisé 14 jours, aide « Partager → Sur l'écran d'accueil » sur iPhone). Icônes : `node scripts/make-icons.mjs` régénère `icon-maskable-512.png`. Contrôle automatisé : `node scripts/visual/pwa-check.mjs` (manifeste, SW, hors-ligne, bannière, wake lock simulé, plein écran).

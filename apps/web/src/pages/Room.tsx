@@ -7,6 +7,8 @@ import { AdminPanel, DisplayRoom, EmojiBar, PhaseBanner, Results, useWide } from
 import { ConfirmModal } from "../Modal";
 import { navigate } from "../main";
 import { t, tb } from "../i18n";
+import { useWakeLock } from "../wakelock";
+import { FullscreenButton } from "../Install";
 import type { QuizViewData } from "./QuizView";
 import type { BlindViewData } from "./BlindTestView";
 import { HostLobbyActions, HostLobbyBody, HostPicker, PhoneLobbyGrid, PhoneNav, type HostStep } from "./PhoneHost";
@@ -22,6 +24,12 @@ export function Room({ id }: { id?: string }) {
   const [slot, setSlot] = useState<HTMLElement | null>(null); // emplacement du chrono dans l'en-tête de jeu du téléphone
   const wide = useWide(); // le format d'affichage dépend de l'appareil (ordinateur/tablette/TV ou téléphone), pas du mode de la room
 
+  // Écran allumé pendant toute la room (réacquis à la reconnexion) ; la page ne défile jamais (cf. .room-lock dans index.css).
+  useWakeLock(true, status);
+  useEffect(() => {
+    document.documentElement.classList.add("room-lock");
+    return () => document.documentElement.classList.remove("room-lock");
+  }, []);
   useEffect(() => {
     if (!profile) { navigate("/play"); return; }
     if (!conn.getSnapshot().view) conn.start({ t: "resume", ...device() }); // rafraîchissement ou lien direct
@@ -132,6 +140,7 @@ export function Room({ id }: { id?: string }) {
               <span className="chip-room whitespace-nowrap text-sm" style={{ padding: "6px 14px" }}>{t.roomLabel} {view.code}</span>
             </div>
             <div className="flex shrink-0 items-center gap-1">
+              <span className="hidden min-[390px]:inline-flex"><FullscreenButton /></span>
               <span ref={setSlot} className="inline-flex" />
               {isHost && <button type="button" onClick={() => setSheet(true)} aria-label={t.hostOptions} aria-haspopup="dialog" className="grid h-11 w-11 place-items-center rounded-full text-soft hover:bg-card active:bg-card">
                 <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden><circle cx="5" cy="12" r="1.6" /><circle cx="12" cy="12" r="1.6" /><circle cx="19" cy="12" r="1.6" /></svg>

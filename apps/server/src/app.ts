@@ -152,6 +152,9 @@ export function createApp(opts: AppOptions) {
       "cache-control": file.includes(`${"/"}assets${"/"}`) ? "public, max-age=31536000, immutable" : "no-cache",
     };
     if (file.endsWith("index.html") && PRIVATE_PATH.test(url.pathname)) headers["x-robots-tag"] = "noindex, nofollow";
+    // Service worker : toujours revalidé (mises à jour rapides), portée racine explicite ; page hors-ligne jamais indexée.
+    if (file.endsWith(`${sep}sw.js`) && resolve(file) === resolve(opts.staticDir, "sw.js")) { headers["cache-control"] = "no-cache"; headers["service-worker-allowed"] = "/"; }
+    if (file.endsWith("offline.html")) headers["x-robots-tag"] = "noindex, nofollow";
     return new Response(readFileSync(file), { headers });
   });
 

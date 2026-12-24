@@ -80,44 +80,48 @@ export function ProfileForm({ initial, onDone, onCancel, submitLabel }: {
   const box = useDialog<HTMLFormElement>(() => onCancel?.(), pseudoRef);
   const ring = (on: boolean) => (on ? "ring-4 ring-lime" : "ring-2 ring-line");
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center overflow-y-auto bg-ink/85 p-4"
+    <div className="fixed inset-0 z-50 flex h-[100dvh] items-stretch justify-center overflow-hidden bg-ink/85 p-0 sm:items-center sm:p-4"
       onMouseDown={(e) => { if (onCancel && e.target === e.currentTarget) onCancel(); }}>
-      <form ref={box} role="dialog" aria-modal="true" aria-labelledby="profile-title" className="grid w-full max-w-md gap-5 rounded-[36px] bg-panel p-6"
+      <form ref={box} role="dialog" aria-modal="true" aria-labelledby="profile-title" className="flex h-full max-h-[100dvh] w-full max-w-md flex-col gap-3 overflow-hidden bg-panel p-4 pb-[max(1rem,env(safe-area-inset-bottom))] pt-[max(1rem,env(safe-area-inset-top))] sm:h-auto sm:max-h-[calc(100dvh-2rem)] sm:gap-4 sm:rounded-[36px] sm:p-6 [@media(max-height:500px)]:grid [@media(max-height:500px)]:max-w-3xl [@media(max-height:500px)]:grid-cols-2 [@media(max-height:500px)]:gap-4 [@media(max-height:500px)]:rounded-none [@media(max-height:500px)]:p-3"
         onSubmit={(e) => { e.preventDefault(); if (ok) onDone({ pseudo: pseudo.trim(), avatar: seed }); }}>
-        <h2 id="profile-title" className="text-center font-display text-4xl font-extrabold">Ton <span className="text-lime">profil</span></h2>
-        <div className="flex items-center justify-center gap-4">
-          <Avatar seed={seed} size={96} />
+        <div className="contents [@media(max-height:500px)]:flex [@media(max-height:500px)]:min-h-0 [@media(max-height:500px)]:flex-col [@media(max-height:500px)]:gap-2 [@media(max-height:500px)]:overflow-hidden">
+        <h2 id="profile-title" className="shrink-0 text-center font-display text-3xl font-extrabold sm:text-4xl">Ton <span className="text-lime">profil</span></h2>
+        <div className="flex shrink-0 items-center justify-center gap-4 [@media(max-height:500px)]:hidden">
+          <Avatar seed={seed} size={72} />
           <span className="max-w-[10rem] truncate text-xl font-bold">{pseudo.trim() || "Ton pseudo"}</span>
         </div>
-        <div>
-          <p className="mb-2 text-sm font-bold text-soft">Avatar</p>
-          <div className="grid grid-cols-5 justify-items-center gap-2 max-h-[40vh] overflow-y-auto p-1" role="group" aria-label="Avatar">
+        <div className="flex min-h-[6rem] flex-1 flex-col">
+          <p className="mb-1 shrink-0 text-sm font-bold text-soft">Avatar</p>
+          <div className="grid min-h-0 flex-1 grid-cols-5 content-start justify-items-center gap-2 overflow-y-auto overscroll-contain rounded-2xl p-1 pr-2 [scrollbar-color:#C6FF3D_#271E5E] [scrollbar-width:thin] [&::-webkit-scrollbar]:w-2 [&::-webkit-scrollbar-thumb]:rounded-full [&::-webkit-scrollbar-thumb]:bg-lime/80 [&::-webkit-scrollbar-track]:rounded-full [&::-webkit-scrollbar-track]:bg-line" role="group" aria-label="Avatar">
             {AVATARS.map((a) => (
               <button type="button" key={a.id} aria-label={a.id} aria-pressed={id === a.id} onClick={() => setId(a.id)}
-                className={`rounded-full p-1 ${ring(id === a.id)}`}><Avatar seed={makeSeed(a.id, hue)} size={52} /></button>
+                className={`rounded-full p-1 ${ring(id === a.id)}`}><Avatar seed={makeSeed(a.id, hue)} size={48} /></button>
             ))}
           </div>
         </div>
-        <div>
-          <p className="mb-2 text-sm font-bold text-soft">Couleur de fond</p>
-          <div className="flex flex-wrap justify-center gap-2" role="group" aria-label="Couleur de fond">
+        </div>
+        <div className="contents [@media(max-height:500px)]:flex [@media(max-height:500px)]:min-h-0 [@media(max-height:500px)]:flex-col [@media(max-height:500px)]:justify-between [@media(max-height:500px)]:gap-2 [@media(max-height:500px)]:overflow-hidden">
+        <div className="shrink-0">
+          <p className="mb-1 text-sm font-bold text-soft">Couleur de fond</p>
+          <div className="flex flex-wrap justify-center gap-1" role="group" aria-label="Couleur de fond">
             <button type="button" aria-label="Couleur d'origine" aria-pressed={hue === undefined} onClick={() => setHue(undefined)}
-              className={`h-11 w-11 rounded-full border-2 border-line2 text-xs ${ring(hue === undefined)}`}>auto</button>
+              className={`h-10 w-10 rounded-full border-2 border-line2 text-xs ${ring(hue === undefined)}`}>auto</button>
             {HUES.map((h) => (
               <button type="button" key={h} aria-label={HUE_NAMES[h] ?? `Couleur ${h}`} aria-pressed={hue === h} onClick={() => setHue(h)}
-                className={`h-11 w-11 rounded-full ${ring(hue === h)}`} style={{ background: hueColor(h) }} />
+                className={`h-10 w-10 rounded-full ${ring(hue === h)}`} style={{ background: hueColor(h) }} />
             ))}
           </div>
         </div>
-        <label className="grid gap-1 text-left">
+        <label className="grid shrink-0 gap-1 text-left">
           <span className="font-bold">Ton pseudo</span>
           <input value={pseudo} onChange={(e) => setPseudo(e.target.value)} maxLength={16} autoComplete="off" autoCapitalize="words" spellCheck={false} enterKeyHint="done" ref={pseudoRef} required aria-describedby="pseudo-hint" aria-invalid={pseudo.length > 0 && !ok ? true : undefined}
-            className="field p-4 text-lg" />
+            className="field p-3 text-lg" />
           <span id="pseudo-hint" aria-live="polite" className={`text-sm ${pseudo.length > 0 && !ok ? "text-pink" : "text-soft"}`}>{pseudo.length > 0 && !ok ? "Encore un caractère : 2 à 16 caractères" : "2 à 16 caractères"}</span>
         </label>
-        <div className="flex justify-end gap-3">
+        <div className="flex shrink-0 justify-end gap-3">
           {onCancel && <button type="button" onClick={onCancel} className="btn-ghost px-5 py-3">Annuler</button>}
           <button disabled={!ok} className="btn-lime px-7 py-3 text-lg">{submitLabel}</button>
+        </div>
         </div>
       </form>
     </div>
