@@ -141,10 +141,9 @@ describe("blind test : vues par rôle et relais audio (intégration)", () => {
     expect((await fetch(base + first)).status).toBe(200);
     // Passe au morceau suivant : l'ancien jeton est périmé (410) et le nouveau n'existe pas encore avant l'écoute.
     host.send({ t: "host.cmd", name: "skip" }); await phase(tv, "reveal", 0);
-    host.send({ t: "host.cmd", name: "skip" }); await phase(tv, "intro", 1);
-    expect((await fetch(base + first)).status).toBe(410);
     host.send({ t: "host.cmd", name: "skip" });
-    const second = (await phase(tv, "listen", 1)).view.game.view.audio.src as string;
+    const second = (await phase(tv, "listen", 1)).view.game.view.audio.src as string; // plus d'intro entre deux morceaux
+    expect((await fetch(base + first)).status).toBe(410);
     expect(second).not.toBe(first);
     expect((await fetch(base + second)).status).toBe(200);
     // Trop ancien : expiré.
@@ -195,7 +194,7 @@ describe("blind test : vues par rôle et relais audio (intégration)", () => {
     expect(r.status).toBe(502);
     expect(r.headers.get("cache-control")).toBe("no-store");
     expect((await r.json()).error).toBe("fetch_failed");
-    expect((await phase(tv, "intro", 1)).view.game.view.skipped).toBe(1);
+    expect((await phase(tv, "listen", 1)).view.game.view.skipped).toBe(1);
   });
 
   it("les fichiers audio locaux ne sont jamais servis directement (seul le relais les lit)", async () => {

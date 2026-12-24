@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import type { Ctx, GameEvent, Player } from "@salon/core";
 import {
-  AUDIO_TOKEN_TTL_MS, INTRO_MS, NEXT_INTRO_MS, MAX_POINTS, SPEED_PENALTY, SUMMARY_MS, TRACKS_PER_GAME, THEMES,
+  AUDIO_TOKEN_TTL_MS, INTRO_MS, REVEAL_MS, MAX_POINTS, SPEED_PENALTY, SUMMARY_MS, TRACKS_PER_GAME, THEMES,
   blindTestGame as g, lookupAudioToken, upcomingSources, validateTrack,
   type BlindState, type BlindTheme, type Track,
 } from "./index.js";
@@ -45,14 +45,14 @@ describe("blindtest : déroulé", () => {
     s = run(l.state, ev("timer", "l0"), l.state.endsAt).state;
     expect(s.phase).toBe("reveal");
     const n = run(s, ev("host", "next"), 20000);
-    expect(n.state.phase).toBe("intro");
-    expect(n.state.endsAt).toBe(20000 + NEXT_INTRO_MS); // 1 s entre le résultat et le morceau suivant
+    expect(n.state.phase).toBe("listen"); // aucune attente entre le résultat et le morceau suivant
+    expect(n.state.startedAt).toBe(20000);
     expect(n.state.index).toBe(1);
-    expect(n.effects.some((e) => e.type === "timer" && e.id === "i1")).toBe(true);
-    let t = listen(n.state, 28000);
-    t = run(t, ev("timer", "l1"), t.endsAt).state;
-    t = run(t, ev("host", "next"), 40000).state;
-    const done = run(t, ev("timer", "s1"), 43000).state;
+    expect(n.effects.some((e) => e.type === "timer" && e.id === "l1")).toBe(true);
+    let t = run(n.state, ev("timer", "l1"), n.state.endsAt).state;
+    expect(t.endsAt).toBe(n.state.endsAt + REVEAL_MS); // résultat : 5 s au plus
+    const done = run(t, ev("timer", "r1"), t.endsAt).state; // fin du minuteur : la partie se termine toute seule
+    t = done;
     expect(done.phase).toBe("done");
     expect(g.isFinished(done)).toBe(true);
   });
@@ -62,9 +62,9 @@ describe("blindtest : déroulé", () => {
     expect(s.phase).toBe("reveal");
     const a = run(s, ev("host", "skip"), 9000);
     expect(a.state.index).toBe(1);
-    const b = run(s, ev("host", "next"), 9000); // « next » mène directement au morceau suivant (1 s), sans récap
+    const b = run(s, ev("host", "next"), 9000); // « next » mène directement au morceau suivant, sans attente
     expect(b.state.index).toBe(1);
-    expect(b.state.phase).toBe("intro");
+    expect(b.state.phase).toBe("listen");
   });
   it("un joueur ne peut pas piloter la partie ni forger « unavailable »", () => {
     const s = init();
@@ -105,7 +105,7 @@ describe("blindtest : réponses et scores", () => {
     s = run(s, ev("player", "answer", "a", { choices: [0] }), s.startedAt + 10).state;
     const r = run(s, ev("player", "answer", "b", { choices: [0] }), s.startedAt + 20);
     expect(r.state.phase).toBe("reveal");
-    expect(r.effects).toEqual([{ type: "cancelTimer", id: "l0" }]);
+    expect(r.effects).toEqual([{ type: "cancelTimer", id: "l0" }, { type: "timer", id: "r0", endsAt: r.state.endsAt }]);
   });
 });
 
@@ -227,10 +227,10 @@ describe("blindtest : morceau indisponible (repli)", () => {
     const s = init();
     const r = run(s, ev("timer", "unavailable", undefined, { index: 0 }), 2000);
     expect(r.state.index).toBe(1);
-    expect(r.state.phase).toBe("intro");
+    expect(r.state.phase).toBe("listen");
     expect(r.state.skipped).toEqual([0]);
     expect(r.effects).toContainEqual({ type: "cancelTimer", id: "i0" });
-    expect(r.effects).toContainEqual({ type: "timer", id: "i1", endsAt: 2000 + NEXT_INTRO_MS });
+    expect(r.effects).toContainEqual({ type: "timer", id: "l1", endsAt: r.state.endsAt });
     expect(r.state.totals).toEqual({ a: 0, b: 0 });
   });
   it("ignoré si l'index n'est plus le bon ; fin de partie si c'est le dernier morceau", () => {

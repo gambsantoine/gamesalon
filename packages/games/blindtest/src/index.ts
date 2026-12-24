@@ -12,7 +12,9 @@ export const SPEED_PENALTY = 500; // répondre à la dernière seconde fait perd
 /** « Écoute ! » : décompte avant le début du morceau (aucun son, aucun choix). */
 export const INTRO_MS = 4000;
 /** Entre deux morceaux : un seul court délai, sans récapitulatif ni décompte. */
-export const NEXT_INTRO_MS = 1000;
+export const NEXT_INTRO_MS = 0; // plus d'attente entre deux morceaux : le suivant démarre directement
+/** Écran de résultat : 5 s au plus, puis le morceau suivant démarre tout de suite (l'hôte peut passer avant). */
+export const REVEAL_MS = 5000;
 /** Récapitulatif des vitesses affiché avant de passer au morceau suivant. */
 export const SUMMARY_MS = 3000;
 /** Durée de validité d'un jeton audio à partir de l'ouverture du morceau (les relais l'appliquent aussi). */
@@ -64,6 +66,7 @@ const clamp = (n: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, n
 const introId = (i: number) => `i${i}`;
 const listenId = (i: number) => `l${i}`;
 const summaryId = (i: number) => `s${i}`;
+const revealId = (i: number) => `r${i}`;
 const durationOf = (t: Track) => clamp(Math.floor(t.seconds), MIN_SECONDS, MAX_SECONDS) * 1000;
 
 function shuffle<T>(arr: T[], random: () => number): T[] {
@@ -90,7 +93,7 @@ function beginListening(state: BlindState, now: number): BlindState {
   return { ...state, phase: "listen", startedAt: now, endsAt: now + state.duration };
 }
 
-function reveal(state: BlindState): BlindState {
+function reveal(state: BlindState, now: number): BlindState {
   const t = state.tracks[state.index]!;
   const correct: Record<string, boolean> = {};
   const gain: Record<string, number> = {};
@@ -105,7 +108,12 @@ function reveal(state: BlindState): BlindState {
     gain[id] = ok ? Math.round(MAX_POINTS - SPEED_PENALTY * ratio) : 0;
     totals[id] = (totals[id] ?? 0) + gain[id]!;
   }
-  return { ...state, phase: "reveal", result: { correct, gain }, totals, rights };
+  return { ...state, phase: "reveal", endsAt: now + REVEAL_MS, result: { correct, gain }, totals, rights };
+}
+/** Entrée en phase résultat : état + minuteur de 5 s (plus `extra`, les minuteurs à annuler). */
+function toReveal(state: BlindState, now: number, extra: Effect[] = []): { state: BlindState; effects: Effect[] } {
+  const next = reveal(state, now);
+  return { state: next, effects: [...extra, { type: "timer", id: revealId(state.index), endsAt: next.endsAt }] };
 }
 
 const introEffects = (s: BlindState): Effect[] => [{ type: "timer", id: introId(s.index), endsAt: s.endsAt }];
@@ -113,8 +121,9 @@ const introEffects = (s: BlindState): Effect[] => [{ type: "timer", id: introId(
 /** Passe au morceau suivant, ou termine la partie. `extra` = minuteurs à annuler. */
 function advance(state: BlindState, now: number, extra: Effect[]): { state: BlindState; effects: Effect[] } {
   if (state.index + 1 >= state.tracks.length) return { state: { ...state, phase: "done", finished: true }, effects: extra };
-  const next = openTrack(state, state.index + 1, now);
-  return { state: next, effects: [...extra, ...introEffects(next)] };
+  // Pas d'attente : on passe directement à l'écoute du morceau suivant.
+  const next = beginListening(openTrack(state, state.index + 1, now), now);
+  return { state: next, effects: [...extra, { type: "timer", id: listenId(next.index), endsAt: next.endsAt }] };
 }
 
 /** Cadrage de l'audio pour le serveur : jamais envoyé aux clients. */
@@ -169,6 +178,7 @@ export const blindTestGame: GameModule<BlindConfig | undefined, BlindState> & { 
   resume(state) {
     if (state.phase === "intro") return introEffects(state);
     if (state.phase === "listen") return [{ type: "timer", id: listenId(state.index), endsAt: state.endsAt }];
+    if (state.phase === "reveal") return [{ type: "timer", id: revealId(state.index), endsAt: state.endsAt }];
     if (state.phase === "summary") return [{ type: "timer", id: summaryId(state.index), endsAt: state.endsAt }];
     return [];
   },
@@ -185,7 +195,7 @@ export const blindTestGame: GameModule<BlindConfig | undefined, BlindState> & { 
       const picked = Array.isArray(raw?.choices) && raw.choices.length === 1 ? raw.choices[0] : raw?.choice;
       if (typeof picked !== "number" || !Number.isInteger(picked) || picked < 0 || picked >= t.choices.length) return { state, effects: [] };
       const next = { ...state, answers: { ...state.answers, [id]: { choice: picked, at: ctx.now } } };
-      if (state.players.every((p) => next.answers[p])) return { state: reveal(next), effects: [{ type: "cancelTimer", id: listenId(i) }] };
+      if (state.players.every((p) => next.answers[p])) return toReveal(next, ctx.now, [{ type: "cancelTimer", id: listenId(i) }]);
       return { state: next, effects: [] };
     }
 
@@ -198,17 +208,17 @@ export const blindTestGame: GameModule<BlindConfig | undefined, BlindState> & { 
       const next = beginListening(state, ctx.now);
       return { state: next, effects: [{ type: "cancelTimer", id: introId(i) }, { type: "timer", id: listenId(i), endsAt: next.endsAt }] };
     }
-    if (event.from === "timer" && event.name === listenId(i) && state.phase === "listen") return { state: reveal(state), effects: [] };
+    if (event.from === "timer" && event.name === listenId(i) && state.phase === "listen") return toReveal(state, ctx.now);
     if (event.from === "host" && event.name === "skip" && state.phase === "listen")
-      return { state: reveal(state), effects: [{ type: "cancelTimer", id: listenId(i) }] };
+      return toReveal(state, ctx.now, [{ type: "cancelTimer", id: listenId(i) }]);
 
-    if (event.from === "host" && event.name === "next" && state.phase === "reveal") {
-      return advance(state, ctx.now, []); // pas de récapitulatif : 1 s puis le morceau suivant
-    }
+    // Fin du résultat (5 s) ou « Suivant » de l'hôte : morceau suivant, sans attente.
+    if (state.phase === "reveal" && ((event.from === "timer" && event.name === revealId(i)) || (event.from === "host" && event.name === "next")))
+      return advance(state, ctx.now, event.from === "host" ? [{ type: "cancelTimer", id: revealId(i) }] : []);
     if (event.from === "timer" && event.name === summaryId(i) && state.phase === "summary") return advance(state, ctx.now, []);
     // « Passer les résultats » : de la révélation ou du récapitulatif, directement au morceau suivant.
     if (event.from === "host" && event.name === "skip" && state.phase === "summary") return advance(state, ctx.now, [{ type: "cancelTimer", id: summaryId(i) }]);
-    if (event.from === "host" && event.name === "skip" && state.phase === "reveal") return advance(state, ctx.now, []);
+    if (event.from === "host" && event.name === "skip" && state.phase === "reveal") return advance(state, ctx.now, [{ type: "cancelTimer", id: revealId(i) }]);
 
     // Source audio introuvable (relais serveur) : le morceau est sauté, sans point pour personne. Jamais accepté d'un client.
     if (event.from === "timer" && event.name === "unavailable" && (state.phase === "intro" || state.phase === "listen")
@@ -233,7 +243,7 @@ export const blindTestGame: GameModule<BlindConfig | undefined, BlindState> & { 
     const counts = revealed ? t.choices.map((_, k) => Object.values(state.answers).filter((a) => a.choice === k).length) : undefined;
     const base = {
       index: state.index, total: state.tracks.length, phase: state.phase, seconds: state.duration / 1000, introMs: state.phase === "intro" ? state.endsAt - state.startedAt : INTRO_MS,
-      startedAt: state.startedAt, endsAt: state.endsAt, summaryMs: SUMMARY_MS, question, themeId: state.themeId,
+      startedAt: state.startedAt, endsAt: state.endsAt, summaryMs: SUMMARY_MS, revealMs: REVEAL_MS, question, themeId: state.themeId,
       answered: Object.keys(state.answers).length, players: state.players.length,
       totals: state.totals, rights: state.rights, finished: state.finished, skipped: state.skipped.length,
     };
