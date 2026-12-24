@@ -13,7 +13,7 @@
     "Node.js 22": "ghcr.io/parkervcp/yolks:nodejs_22"
   },
   "file_denylist": [],
-  "startup": "PORT={{SERVER_PORT}} ./apps/server/node_modules/.bin/tsx apps/server/src/main.ts",
+  "startup": "PORT={{SERVER_PORT}} bash deploy/pterodactyl/start.sh",
   "config": {
     "files": "{}",
     "startup": "{\"done\": \"salon-game server on\"}",
@@ -46,6 +46,16 @@
       "user_viewable": true,
       "user_editable": true,
       "rules": "required|string|max:100",
+      "field_type": "text"
+    },
+    {
+      "name": "Mise à jour au démarrage",
+      "description": "1 = au démarrage, récupère la dernière version sur GitHub (git pull), puis réinstalle et recompile seulement s'il y a du nouveau. 0 = ne jamais mettre à jour tout seul.",
+      "env_variable": "AUTO_UPDATE",
+      "default_value": "1",
+      "user_viewable": true,
+      "user_editable": true,
+      "rules": "required|in:0,1",
       "field_type": "text"
     },
     {
