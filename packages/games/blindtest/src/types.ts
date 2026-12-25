@@ -5,12 +5,15 @@ export type Ask = "title" | "artist";
  * D'où vient l'audio. Jamais envoyée à un client : seul le serveur la lit (relais `/api/audio/:token`).
  *  - itunes : extrait de 30 s trouvé par recherche iTunes (`query` = titre + artiste) ;
  *  - url : lien direct vers un fichier .mp3 / .m4a / .ogg ;
- *  - file : fichier local, relatif à `apps/web/public/blindtest/audio/`.
+ *  - file : fichier local, relatif à `apps/web/public/blindtest/audio/` ;
+ *  - youtube : morceau entier, identifiant YouTube (11 caractères). Le serveur le cherche d'abord dans la bibliothèque locale
+ *    (`<DATA_DIR>/music/<id>.m4a`), sinon le télécharge avec yt-dlp (préparé d'avance pendant le morceau précédent).
  */
 export type AudioSource =
   | { type: "itunes"; query: string }
   | { type: "url"; url: string }
-  | { type: "file"; path: string };
+  | { type: "file"; path: string }
+  | { type: "youtube"; id: string };
 
 export interface TrackChoice { text: string }
 
@@ -35,6 +38,10 @@ export interface Track {
   /** Début et fin dans l'extrait, en secondes (par défaut 0 et `start + seconds`). */
   start?: number;
   end?: number;
+  /** Refrain : position (secondes) où l'hôte peut faire sauter l'écoute (bouton « Aller au refrain »). */
+  chorus?: number;
+  /** Texte de la question à la place de « Quel est ce morceau ? » / « Qui interprète ce morceau ? » (ex. « De quel film vient ce morceau ? »). */
+  question?: string;
   /** Pochette locale (chemin commençant par « / ») ; pour iTunes, la pochette vient du relais. */
   cover?: string;
 }
@@ -49,10 +56,12 @@ export interface BlindTheme {
 }
 
 /** Fenêtre d'écoute effective d'un morceau, en secondes dans l'extrait. */
-export function clipWindow(t: Pick<Track, "seconds" | "start" | "end">): { start: number; end: number } {
+export function clipWindow(t: Pick<Track, "seconds" | "start" | "end"> & { source?: AudioSource }): { start: number; end: number } {
   const start = t.start ?? 0;
-  return { start, end: t.end ?? Math.min(CLIP_MAX, start + t.seconds) };
+  // Un extrait iTunes dure 30 s ; un morceau entier (YouTube) n'a pas ce plafond.
+  return { start, end: t.end ?? (t.source?.type === "youtube" ? start + t.seconds : Math.min(CLIP_MAX, start + t.seconds)) };
 }
+export const YOUTUBE_ID = /^[\w-]{11}$/;
 
 const AUDIO_EXT = /\.(mp3|m4a|ogg)$/i;
 
@@ -79,7 +88,7 @@ export function validateTrack(t: Track): string[] {
     else if (t.end !== undefined && !(Number.isFinite(t.end) && t.end > start)) errs.push("end > start");
     else {
       const { end } = clipWindow(t);
-      if (end > CLIP_MAX) errs.push(`fin de l'extrait > ${CLIP_MAX} s`);
+      if (end > CLIP_MAX && t.source?.type !== "youtube") errs.push(`fin de l'extrait > ${CLIP_MAX} s`);
       if (end - start < t.seconds) errs.push("l'extrait (end - start) est plus court que le chrono (seconds)");
     }
   }
@@ -87,9 +96,12 @@ export function validateTrack(t: Track): string[] {
   if (!s || typeof s !== "object") errs.push("source manquante");
   else if (s.type === "itunes") { if (!s.query?.trim()) errs.push("source itunes : requête vide"); }
   else if (s.type === "url") { if (!/^https?:\/\//i.test(s.url ?? "") || !AUDIO_EXT.test((s.url ?? "").split(/[?#]/)[0]!)) errs.push("source url : http(s) vers .mp3/.m4a/.ogg"); }
+  else if (s.type === "youtube") { if (!YOUTUBE_ID.test(s.id ?? "")) errs.push("source youtube : identifiant de 11 caractères"); }
   else if (s.type === "file") {
     if (!s.path || s.path.startsWith("/") || s.path.includes("..") || s.path.includes("\\") || !AUDIO_EXT.test(s.path)) errs.push("source file : chemin relatif en .mp3/.m4a/.ogg, sans « .. »");
   } else errs.push("source : type inconnu");
+  if (t.chorus !== undefined && !(Number.isFinite(t.chorus) && t.chorus >= 0)) errs.push("chorus >= 0");
+  if (t.question !== undefined && !(t.question.trim() && t.question.length <= 80)) errs.push("question : 1 à 80 caractères");
   if (t.cover !== undefined && !(t.cover.startsWith("/") && !t.cover.startsWith("//") && !t.cover.includes(".."))) errs.push("cover : chemin local commençant par /");
   return errs;
 }

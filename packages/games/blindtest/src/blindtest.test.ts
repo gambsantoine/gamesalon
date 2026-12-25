@@ -247,3 +247,49 @@ describe("blindtest : morceau indisponible (repli)", () => {
     expect(g.resume!(l, ctx(1))).toEqual([{ type: "timer", id: "l0", endsAt: l.endsAt }]);
   });
 });
+
+describe("blindtest : saut automatique et refrain", () => {
+  const withChorus = { ...theme, tracks: theme.tracks.map((t, i) => ({ ...t, chorus: 40 + i, start: 5, source: { type: "youtube" as const, id: `abcdefghi${String(i).padStart(2, "0")}` } })) };
+  const start = (cfg: object = {}) => listen(g.initialState({ themes: [withChorus], ...cfg }, players, ctx(1000)));
+
+  it("saut automatique désactivé par défaut : une bonne réponse n'arrête pas l'écoute", () => {
+    const s = start();
+    expect(s.autoSkip).toBe(false);
+    const r = run(s, ev("player", "answer", "a", { choices: [rightIdx(s)] }), 6000);
+    expect(r.state.phase).toBe("listen");
+  });
+  it("saut automatique activé : la première bonne réponse passe tout de suite à la révélation, une mauvaise non", () => {
+    const s = start({ autoSkip: true });
+    const bad = run(s, ev("player", "answer", "a", { choices: [wrongIdx(s)] }), 6000);
+    expect(bad.state.phase).toBe("listen");
+    const ok = run(bad.state, ev("player", "answer", "b", { choices: [rightIdx(s)] }), 7000);
+    expect(ok.state.phase).toBe("reveal");
+    expect(ok.effects).toContainEqual({ type: "cancelTimer", id: `l${s.index}` });
+  });
+  it("l'hôte (seulement) bascule le saut automatique en cours de partie", () => {
+    const s = start();
+    expect(run(s, ev("host", "autoskip", undefined, { on: true }), 6000).state.autoSkip).toBe(true);
+    expect(run(s, ev("host", "autoskip"), 6000).state.autoSkip).toBe(true); // sans donnée : bascule
+    expect(run(s, ev("player", "autoskip", "a", { on: true }), 6000).state.autoSkip).toBe(false);
+  });
+  it("« Aller au refrain » : l'audio repart du refrain et couvre le temps restant ; sans refrain, rien ne se passe", () => {
+    const s = start();
+    const t = s.tracks[s.index]!;
+    const r = run(s, ev("host", "chorus"), 8000).state;
+    expect(r.jump).toMatchObject({ n: 1, pos: t.chorus, at: 8000 });
+    const view = g.view(r, "display") as { audio: { start: number; end: number; at: number; jump: number }; hasChorus: boolean };
+    expect(view.hasChorus).toBe(true);
+    expect(view.audio).toMatchObject({ start: t.chorus, at: 8000, jump: 1 });
+    expect(view.audio.end).toBeCloseTo(t.chorus! + (s.endsAt - 8000) / 1000, 5);
+    expect(run(r, ev("player", "chorus", "a"), 9000).state.jump?.n).toBe(1);
+    const noChorus = listen(g.initialState({ themes: [theme] }, players, ctx(1000)));
+    expect(run(noChorus, ev("host", "chorus"), 8000).state.jump).toBeNull();
+  });
+  it("morceau YouTube : l'extrait n'est pas plafonné à 30 s ; chorus et question valides ou refusés", () => {
+    const t = withChorus.tracks[0]!;
+    expect(validateTrack({ ...t, start: 100, end: undefined }).filter((e) => /extrait|fin|start|end/.test(e))).toEqual([]);
+    expect(validateTrack({ ...t, source: { type: "itunes", query: "a b" }, start: 0, end: 50, seconds: 10 })).toContain("fin de l'extrait > 30 s");
+    expect(validateTrack({ ...t, source: { type: "youtube", id: "court" } })).toContain("source youtube : identifiant de 11 caractères");
+    expect(validateTrack({ ...t, chorus: -1 })).toContain("chorus >= 0");
+  });
+});

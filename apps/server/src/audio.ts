@@ -33,6 +33,17 @@ export interface AudioRelayOptions {
   maxCoverBytes?: number;
   /** Flux simultanés au plus. */
   maxStreams?: number;
+  /** Bibliothèque des sources `youtube` : renvoie le fichier local du morceau (trouvé ou téléchargé par yt-dlp). */
+  youtube?: YoutubeSources;
+}
+
+/** Ce que le relais attend de la bibliothèque YouTube (voir ytlibrary.ts). */
+export interface YoutubeSources {
+  mode: "stream" | "download";
+  find(id: string): Promise<string | null>;
+  ensure(id: string): Promise<string>;
+  stream(id: string, force?: boolean): Promise<{ url: string; headers: Record<string, string> }>;
+  forget(id: string): void;
 }
 
 export interface Resolved {
@@ -41,13 +52,15 @@ export interface Resolved {
   target: string;
   /** Pochette distante (iTunes seulement). */
   artwork?: string;
+  /** En-têtes à envoyer à la source (flux YouTube résolu par yt-dlp). */
+  headers?: Record<string, string>;
   /** Mode de validation de l'URL (hôtes Apple ou adresses publiques). */
   origin: "itunes" | "url";
 }
 
 const ITUNES_SEARCH = "https://itunes.apple.com/search";
 const AUDIO_EXT = /\.(mp3|m4a|ogg)$/i;
-const MIME_BY_EXT: Record<string, string> = { ".mp3": "audio/mpeg", ".m4a": "audio/mp4", ".ogg": "audio/ogg" };
+const MIME_BY_EXT: Record<string, string> = { ".mp3": "audio/mpeg", ".m4a": "audio/mp4", ".ogg": "audio/ogg", ".opus": "audio/ogg", ".webm": "audio/webm" };
 const MAX_REDIRECTS = 3;
 
 /** Hôtes autorisés pour les sources `itunes` : recherche, aperçus audio (audio-ssl) et pochettes (mzstatic). */
@@ -93,6 +106,7 @@ export class AudioRelay {
   private maxCoverBytes: number;
   private maxStreams: number;
   private audioDir?: string;
+  private youtube?: YoutubeSources;
   private cache = new Map<string, { value: Resolved; exp: number }>();
   private inflight = new Map<string, Promise<Resolved>>();
   private streams = 0;
@@ -107,6 +121,7 @@ export class AudioRelay {
     this.maxCoverBytes = o.maxCoverBytes ?? 2 * 1024 * 1024;
     this.maxStreams = o.maxStreams ?? 16;
     this.audioDir = o.audioDir ? resolve(o.audioDir) : undefined;
+    this.youtube = o.youtube;
   }
 
   // ---- Validation des adresses (anti-SSRF) -----------------------------------------------------------------------
@@ -170,7 +185,10 @@ export class AudioRelay {
     this.inflight.set(key, p);
     return p;
   }
-  forget(source: AudioSource) { this.cache.delete(JSON.stringify(source)); }
+  forget(source: AudioSource) {
+    this.cache.delete(JSON.stringify(source));
+    if (source.type === "youtube") this.youtube?.forget(source.id); // adresse de flux expirée : on la résoudra à nouveau
+  }
 
   private async doResolve(source: AudioSource, hint: { title: string; artist: string }): Promise<Resolved> {
     if (source.type === "file") {
@@ -181,6 +199,17 @@ export class AudioRelay {
       const st = await stat(file).catch(() => null);
       if (!st?.isFile()) throw new AudioError(502, "file_missing");
       return { kind: "file", target: file, origin: "url" };
+    }
+    if (source.type === "youtube") {
+      if (!this.youtube) throw new AudioError(502, "youtube_unavailable");
+      // 1) fichier de la bibliothèque locale ; 2) sinon yt-dlp : flux relayé en direct (défaut) ou fichier téléchargé (SALON_YT_MODE=download).
+      try {
+        const local = await this.youtube.find(source.id);
+        if (local) return { kind: "file", target: local, origin: "url" };
+        if (this.youtube.mode === "download") return { kind: "file", target: await this.youtube.ensure(source.id), origin: "url" };
+        const s = await this.youtube.stream(source.id);
+        return { kind: "remote", target: s.url, headers: s.headers, origin: "url" };
+      } catch { throw new AudioError(502, "youtube_unavailable"); }
     }
     if (source.type === "url") {
       let u: URL;
@@ -291,7 +320,7 @@ export class AudioRelay {
 
   private async streamRemote(r: Resolved, rangeHeader: string | null | undefined, release: () => void): Promise<Response> {
     const range = this.parseRange(rangeHeader);
-    const up = await this.safeFetch(new URL(r.target), { headers: { accept: "audio/*,*/*;q=0.5", ...(range ? { range: rangeHeader! } : {}) } }, r.origin);
+    const up = await this.safeFetch(new URL(r.target), { headers: { ...(r.headers ?? {}), accept: "audio/*,*/*;q=0.5", ...(range ? { range: rangeHeader! } : {}) } }, r.origin);
     if (up.status !== 200 && up.status !== 206) {
       await up.body?.cancel().catch(() => {});
       throw new AudioError(502, up.status === 403 || up.status === 404 || up.status === 410 ? "source_gone" : "upstream_status");

@@ -1,7 +1,7 @@
 import { createServer, type Server } from "node:http";
 import { createHash, randomBytes, randomInt } from "node:crypto";
 import { existsSync, readFileSync, statSync } from "node:fs";
-import { extname, join, normalize, resolve, sep } from "node:path";
+import { dirname, extname, join, normalize, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 import { Hono } from "hono";
 import { getRequestListener } from "@hono/node-server";
@@ -12,6 +12,7 @@ import {
 } from "@salon/core";
 import { lookupAudioToken, upcomingSources, type AudioSource, type BlindState } from "@salon/game-blindtest";
 import { AudioError, AudioRelay, type AudioRelayOptions } from "./audio.js";
+import { YoutubeLibrary } from "./ytlibrary.js";
 import { resolveYoutube, youtubeId, ytdlpVersion, YtError } from "./devyt.js";
 import { Devices } from "./devices.js";
 import { RateLimiter } from "./ratelimit.js";
@@ -68,7 +69,10 @@ export function createApp(opts: AppOptions) {
   opts.games.forEach((g) => rooms.registerGame(g));
   const audioDir = opts.audio?.audioDir ?? process.env.BLINDTEST_AUDIO_DIR
     ?? (opts.staticDir ? join(opts.staticDir, "blindtest", "audio") : fileURLToPath(new URL("../../web/public/blindtest/audio", import.meta.url)));
-  const relay = new AudioRelay({ now: () => (opts.clock ?? { now: () => Date.now() }).now(), ...opts.audio, audioDir });
+  // Bibliothèque musicale locale (sources `youtube`) : <MUSIC_DIR> ou <DATA_DIR>/music ; yt-dlp ne sert que pour ce qui y manque.
+  const musicDir = process.env.MUSIC_DIR ?? join(process.env.DATA_DIR ?? "data", "music");
+  const library = new YoutubeLibrary({ musicDir, binDir: join(dirname(musicDir), "bin") });
+  const relay = new AudioRelay({ now: () => (opts.clock ?? { now: () => Date.now() }).now(), youtube: library, ...opts.audio, audioDir });
   const audioLimit = new RateLimiter(120, 10);
   const devices = new Devices(opts.dbPath);
   // Reprise après redémarrage : les rooms et leurs parties reviennent, les joueurs se reconnectent seuls.

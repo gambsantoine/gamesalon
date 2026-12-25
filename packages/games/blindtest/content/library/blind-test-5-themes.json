@@ -1,0 +1,1189 @@
+{
+  "themes": [
+    {
+      "theme": "Disney",
+      "emoji": "🏰",
+      "hue": 215,
+      "categorie": "Films & séries",
+      "musiques": [
+        {
+          "titre": "Libérée, délivrée",
+          "film": "La Reine des Neiges",
+          "youtube": "https://www.youtube.com/watch?v=vzgInDxzyGU"
+        },
+        {
+          "titre": "L'histoire de la vie",
+          "film": "Le Roi Lion",
+          "youtube": "https://www.youtube.com/watch?v=V6HRvViYk8o"
+        },
+        {
+          "titre": "Hakuna Matata",
+          "film": "Le Roi Lion",
+          "youtube": "https://www.youtube.com/watch?v=D6h-RxIP7wM"
+        },
+        {
+          "titre": "Je voudrais déjà être roi",
+          "film": "Le Roi Lion",
+          "youtube": "https://www.youtube.com/watch?v=6_Ra4UZadJ0"
+        },
+        {
+          "titre": "Soyez prêtes",
+          "film": "Le Roi Lion",
+          "youtube": "https://www.youtube.com/watch?v=spdM2-8koKs"
+        },
+        {
+          "titre": "Ce rêve bleu",
+          "film": "Aladdin",
+          "youtube": "https://www.youtube.com/watch?v=g6GnyHc9qNs"
+        },
+        {
+          "titre": "Prince Ali",
+          "film": "Aladdin",
+          "youtube": "https://www.youtube.com/watch?v=HAbm3AafwH4"
+        },
+        {
+          "titre": "Je suis ton meilleur ami",
+          "film": "Aladdin",
+          "youtube": "https://www.youtube.com/watch?v=cBGfV9R-KDE"
+        },
+        {
+          "titre": "Sous l'océan",
+          "film": "La Petite Sirène",
+          "youtube": "https://www.youtube.com/watch?v=bGZSc0l1BBw"
+        },
+        {
+          "titre": "Partir là-bas",
+          "film": "La Petite Sirène",
+          "youtube": "https://www.youtube.com/watch?v=Dx4KBUHznyA"
+        },
+        {
+          "titre": "Embrasse-la",
+          "film": "La Petite Sirène",
+          "youtube": "https://www.youtube.com/watch?v=ujCXdQaRRkQ"
+        },
+        {
+          "titre": "C'est la fête",
+          "film": "La Belle et la Bête",
+          "youtube": "https://www.youtube.com/watch?v=uyFhYyz--zg"
+        },
+        {
+          "titre": "Histoire éternelle",
+          "film": "La Belle et la Bête",
+          "youtube": "https://www.youtube.com/watch?v=rQgjzwBkSeo"
+        },
+        {
+          "titre": "Belle",
+          "film": "La Belle et la Bête",
+          "youtube": "https://www.youtube.com/watch?v=HUvmH822dZM"
+        },
+        {
+          "titre": "Il en faut peu pour être heureux",
+          "film": "Le Livre de la Jungle",
+          "youtube": "https://www.youtube.com/watch?v=0GVwDMOIPAY"
+        },
+        {
+          "titre": "Être un homme comme vous",
+          "film": "Le Livre de la Jungle",
+          "youtube": "https://www.youtube.com/watch?v=JtIXCCEvFEM"
+        },
+        {
+          "titre": "Comme un homme",
+          "film": "Mulan",
+          "youtube": "https://www.youtube.com/watch?v=Gm3nVrFol_Q"
+        },
+        {
+          "titre": "Réflexion",
+          "film": "Mulan",
+          "youtube": "https://www.youtube.com/watch?v=X6-zIh5wPNk"
+        },
+        {
+          "titre": "L'air du vent",
+          "film": "Pocahontas",
+          "youtube": "https://www.youtube.com/watch?v=0crhNTBDphA"
+        },
+        {
+          "titre": "Toujours dans mon cœur",
+          "film": "Tarzan",
+          "youtube": "https://www.youtube.com/watch?v=4OcWeTkqM-U"
+        },
+        {
+          "titre": "Entre deux mondes",
+          "film": "Tarzan",
+          "youtube": "https://www.youtube.com/watch?v=2XkOArg1TDs"
+        },
+        {
+          "titre": "De zéro en héros",
+          "film": "Hercule",
+          "youtube": "https://www.youtube.com/watch?v=MuivsaOvHhs"
+        },
+        {
+          "titre": "Jamais je n'avouerai",
+          "film": "Hercule",
+          "youtube": "https://www.youtube.com/watch?v=neO2uOzPNT8"
+        },
+        {
+          "titre": "Les bannis ont droit d'amour",
+          "film": "Le Bossu de Notre-Dame",
+          "youtube": "https://www.youtube.com/watch?v=pkY-UYQRUbg"
+        },
+        {
+          "titre": "Tout le monde veut devenir un cat",
+          "film": "Les Aristochats",
+          "youtube": "https://www.youtube.com/watch?v=_IXSKwujXdw"
+        },
+        {
+          "titre": "Supercalifragilisticexpialidocious",
+          "film": "Mary Poppins",
+          "youtube": "https://www.youtube.com/watch?v=DYacXAd3eAo"
+        },
+        {
+          "titre": "Heigh-ho",
+          "film": "Blanche-Neige et les Sept Nains",
+          "youtube": "https://www.youtube.com/watch?v=5efO0e_ft3w"
+        },
+        {
+          "titre": "Bibbidi-Bobbidi-Boo",
+          "film": "Cendrillon",
+          "youtube": "https://www.youtube.com/watch?v=4wAAoO-zJNg"
+        },
+        {
+          "titre": "J'en ai rêvé",
+          "film": "La Belle au bois dormant",
+          "youtube": "https://www.youtube.com/watch?v=UuLDbA3S36k"
+        },
+        {
+          "titre": "Je suis ton ami",
+          "film": "Toy Story",
+          "youtube": "https://www.youtube.com/watch?v=BTPTKOoMX24"
+        },
+        {
+          "titre": "J'ai un rêve",
+          "film": "Raiponce",
+          "youtube": "https://www.youtube.com/watch?v=HGS-gLEPuNA"
+        },
+        {
+          "titre": "Je veux y croire",
+          "film": "Raiponce",
+          "youtube": "https://www.youtube.com/watch?v=wJFfy_WhE78"
+        },
+        {
+          "titre": "Où est la vraie vie",
+          "film": "Raiponce",
+          "youtube": "https://www.youtube.com/watch?v=mI5UHZdz-oU"
+        },
+        {
+          "titre": "Le bleu lumière",
+          "film": "Vaiana",
+          "youtube": "https://www.youtube.com/watch?v=0j0lMSMBZ6I"
+        },
+        {
+          "titre": "Pour les hommes",
+          "film": "Vaiana",
+          "youtube": "https://www.youtube.com/watch?v=FjIrqHunmfU"
+        },
+        {
+          "titre": "Le renouveau",
+          "film": "La Reine des Neiges",
+          "youtube": "https://www.youtube.com/watch?v=5_6w9jdUAU0"
+        },
+        {
+          "titre": "Dans un autre monde",
+          "film": "La Reine des Neiges 2",
+          "youtube": "https://www.youtube.com/watch?v=AJ5SbhJKxu0"
+        },
+        {
+          "titre": "Ne m'oublie pas",
+          "film": "Coco",
+          "youtube": "https://www.youtube.com/watch?v=7G93QfoOAkk"
+        },
+        {
+          "titre": "Un poco loco",
+          "film": "Coco",
+          "youtube": "https://www.youtube.com/watch?v=nDRCOf-o8VY"
+        },
+        {
+          "titre": "Ne parlons pas de Bruno",
+          "film": "Encanto",
+          "youtube": "https://www.youtube.com/watch?v=h74mTuZvRxc"
+        },
+        {
+          "titre": "La famille Madrigal",
+          "film": "Encanto",
+          "youtube": "https://www.youtube.com/watch?v=AS_8aArpYw8"
+        },
+        {
+          "titre": "Au bout du rêve",
+          "film": "La Princesse et la Grenouille",
+          "youtube": "https://www.youtube.com/watch?v=YRBpiMWVJqU"
+        },
+        {
+          "titre": "Cruella d'enfer",
+          "film": "Les 101 Dalmatiens",
+          "youtube": "https://www.youtube.com/watch?v=zGA4SpiuGOg"
+        },
+        {
+          "titre": "Bella notte",
+          "film": "La Belle et le Clochard",
+          "youtube": "https://www.youtube.com/watch?v=j_RQW8YcCo4"
+        },
+        {
+          "titre": "Quand on prie la bonne étoile",
+          "film": "Pinocchio",
+          "youtube": "https://www.youtube.com/watch?v=ELqtVvoJbvQ"
+        },
+        {
+          "titre": "En été",
+          "film": "La Reine des Neiges",
+          "youtube": "https://www.youtube.com/watch?v=6iKiLZy5MGA"
+        }
+      ]
+    },
+    {
+      "theme": "Dessins animés",
+      "emoji": "🐭",
+      "hue": 45,
+      "categorie": "Films & séries",
+      "musiques": [
+        {
+          "titre": "Générique",
+          "dessin_anime": "Pokémon",
+          "youtube": "https://www.youtube.com/watch?v=jVm1NbrXaXc"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "Dragon Ball Z",
+          "youtube": "https://www.youtube.com/watch?v=KUBnnrvTC2o"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "Olive et Tom",
+          "youtube": "https://www.youtube.com/watch?v=juQl2UbcD7w"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "Les Chevaliers du Zodiaque",
+          "youtube": "https://www.youtube.com/watch?v=234a0963oVw"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "Nicky Larson",
+          "youtube": "https://www.youtube.com/watch?v=EV_aHdpj23g"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "Inspecteur Gadget",
+          "youtube": "https://www.youtube.com/watch?v=i0mlC026Wwk"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "Les Mystérieuses Cités d'or",
+          "youtube": "https://www.youtube.com/watch?v=uRgyvYXLDx4"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "Ulysse 31",
+          "youtube": "https://www.youtube.com/watch?v=OizdCGc8b8M"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "Goldorak",
+          "youtube": "https://www.youtube.com/watch?v=4wVZp158lDY"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "Capitaine Flam",
+          "youtube": "https://www.youtube.com/watch?v=_ciu7z4ELHE"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "Albator",
+          "youtube": "https://www.youtube.com/watch?v=AMIrFNHAGyE"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "Candy",
+          "youtube": "https://www.youtube.com/watch?v=wVcXDbRJ79w"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "Code Lyoko",
+          "youtube": "https://www.youtube.com/watch?v=DYL_R340B4w"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "Totally Spies",
+          "youtube": "https://www.youtube.com/watch?v=-tlDSnc5dmo"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "Titeuf",
+          "youtube": "https://www.youtube.com/watch?v=uy_qlAbdXtc"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "Oggy et les Cafards",
+          "youtube": "https://www.youtube.com/watch?v=2apJXX46ce0"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "Les Schtroumpfs",
+          "youtube": "https://www.youtube.com/watch?v=PUn4n-nGraM"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "Tom-Tom et Nana",
+          "youtube": "https://www.youtube.com/watch?v=dGMx-GCtn9c"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "Foot 2 Rue",
+          "youtube": "https://www.youtube.com/watch?v=PF-TLI173Oo"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "Yu-Gi-Oh!",
+          "youtube": "https://www.youtube.com/watch?v=puObZPagWUU"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "Beyblade",
+          "youtube": "https://www.youtube.com/watch?v=TGgUbDoPj3w"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "Digimon",
+          "youtube": "https://www.youtube.com/watch?v=a5c_YLOBxEs"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "Sailor Moon",
+          "youtube": "https://www.youtube.com/watch?v=EFSt0B5SoBw"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "Winx Club",
+          "youtube": "https://www.youtube.com/watch?v=0L4wXoPKvYA"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "Miraculous Ladybug",
+          "youtube": "https://www.youtube.com/watch?v=cMXW7CAGHNg"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "Bob l'éponge",
+          "youtube": "https://www.youtube.com/watch?v=0wGq5gpkBC0"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "Les Simpson",
+          "youtube": "https://www.youtube.com/watch?v=aPzS3QYb868"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "Scooby-Doo",
+          "youtube": "https://www.youtube.com/watch?v=Af9azB7r3TY"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "Les Tortues Ninja",
+          "youtube": "https://www.youtube.com/watch?v=MJ9rbA3S7IY"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "La Bande à Picsou",
+          "youtube": "https://www.youtube.com/watch?v=xV00y9FM9Y8"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "Tic et Tac, les rangers du risque",
+          "youtube": "https://www.youtube.com/watch?v=-BV3W5YL8lA"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "Les Gummi",
+          "youtube": "https://www.youtube.com/watch?v=XoTiyKMSrzw"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "Babar",
+          "youtube": "https://www.youtube.com/watch?v=NmIqWvPvt0o"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "Franklin",
+          "youtube": "https://www.youtube.com/watch?v=XdqJa5z0ja4"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "T'choupi",
+          "youtube": "https://www.youtube.com/watch?v=BtZ6tX41eUA"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "Dora l'exploratrice",
+          "youtube": "https://www.youtube.com/watch?v=MvLcDeFty_c"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "Oui-Oui",
+          "youtube": "https://www.youtube.com/watch?v=qjBwLhc5s7I"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "Maya l'abeille",
+          "youtube": "https://www.youtube.com/watch?v=l5igWxSPDaI"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "Il était une fois... la vie",
+          "youtube": "https://www.youtube.com/watch?v=kNnpHAszq64"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "Les Razmoket",
+          "youtube": "https://www.youtube.com/watch?v=3Hbi9ajKOy8"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "Phinéas et Ferb",
+          "youtube": "https://www.youtube.com/watch?v=cRlHqkzjTIM"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "Kim Possible",
+          "youtube": "https://www.youtube.com/watch?v=GkKx5fz31w8"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "One Piece",
+          "youtube": "https://www.youtube.com/watch?v=8emFHDYsWcs"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "Naruto",
+          "youtube": "https://www.youtube.com/watch?v=q1aq9GEHR8Q"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "Princesse Sarah",
+          "youtube": "https://www.youtube.com/watch?v=mYhfXzBTdy8"
+        },
+        {
+          "titre": "Générique",
+          "dessin_anime": "Jeanne et Serge",
+          "youtube": "https://www.youtube.com/watch?v=A99lNsZRtg8"
+        }
+      ]
+    },
+    {
+      "theme": "Films",
+      "emoji": "🎬",
+      "hue": 4,
+      "categorie": "Films & séries",
+      "musiques": [
+        {
+          "titre": "Thème principal",
+          "film": "Star Wars",
+          "youtube": "https://www.youtube.com/watch?v=54hoKbTWon4"
+        },
+        {
+          "titre": "La Marche impériale",
+          "film": "Star Wars",
+          "youtube": "https://www.youtube.com/watch?v=vsMWVW4xtwI"
+        },
+        {
+          "titre": "Hedwig's Theme",
+          "film": "Harry Potter",
+          "youtube": "https://www.youtube.com/watch?v=wtHra9tFISY"
+        },
+        {
+          "titre": "Thème",
+          "film": "Indiana Jones",
+          "youtube": "https://www.youtube.com/watch?v=-bTpp8PQSog"
+        },
+        {
+          "titre": "Thème",
+          "film": "Jurassic Park",
+          "youtube": "https://www.youtube.com/watch?v=-NqaupGcCpw"
+        },
+        {
+          "titre": "Thème",
+          "film": "Les Dents de la mer",
+          "youtube": "https://www.youtube.com/watch?v=g18907r3w7A"
+        },
+        {
+          "titre": "Thème",
+          "film": "E.T.",
+          "youtube": "https://www.youtube.com/watch?v=BYrgHuV9rAE"
+        },
+        {
+          "titre": "Thème",
+          "film": "Retour vers le futur",
+          "youtube": "https://www.youtube.com/watch?v=Lsi1KUfIkBE"
+        },
+        {
+          "titre": "He's a Pirate",
+          "film": "Pirates des Caraïbes",
+          "youtube": "https://www.youtube.com/watch?v=zcQmM0HjMH8"
+        },
+        {
+          "titre": "Concerning Hobbits",
+          "film": "Le Seigneur des anneaux",
+          "youtube": "https://www.youtube.com/watch?v=CL_3mlOPnGI"
+        },
+        {
+          "titre": "Gonna Fly Now",
+          "film": "Rocky",
+          "youtube": "https://www.youtube.com/watch?v=LOyHMftfbGA"
+        },
+        {
+          "titre": "Eye of the Tiger",
+          "film": "Rocky III",
+          "youtube": "https://www.youtube.com/watch?v=ob8TNqQw2hY"
+        },
+        {
+          "titre": "My Heart Will Go On",
+          "film": "Titanic",
+          "youtube": "https://www.youtube.com/watch?v=F2RnxZnubCM"
+        },
+        {
+          "titre": "I Will Always Love You",
+          "film": "Bodyguard",
+          "youtube": "https://www.youtube.com/watch?v=3JWTaaS7LdU"
+        },
+        {
+          "titre": "(I've Had) The Time of My Life",
+          "film": "Dirty Dancing",
+          "youtube": "https://www.youtube.com/watch?v=XINddkzfTzM"
+        },
+        {
+          "titre": "Ghostbusters",
+          "film": "SOS Fantômes",
+          "youtube": "https://www.youtube.com/watch?v=Fe93CLbHjxQ"
+        },
+        {
+          "titre": "Thème",
+          "film": "Mission: Impossible",
+          "youtube": "https://www.youtube.com/watch?v=XAYhNHhxN0A"
+        },
+        {
+          "titre": "James Bond Theme",
+          "film": "James Bond",
+          "youtube": "https://www.youtube.com/watch?v=U9FzgsF2T-s"
+        },
+        {
+          "titre": "Skyfall",
+          "film": "Skyfall",
+          "youtube": "https://www.youtube.com/watch?v=DeumyOzKqgI"
+        },
+        {
+          "titre": "Thème",
+          "film": "Le Bon, la Brute et le Truand",
+          "youtube": "https://www.youtube.com/watch?v=KvE1AzktGMY"
+        },
+        {
+          "titre": "Thème",
+          "film": "Le Parrain",
+          "youtube": "https://www.youtube.com/watch?v=m6ZCnVHTu1w"
+        },
+        {
+          "titre": "Now We Are Free",
+          "film": "Gladiator",
+          "youtube": "https://www.youtube.com/watch?v=mQQKZ5cgybU"
+        },
+        {
+          "titre": "Thème",
+          "film": "Interstellar",
+          "youtube": "https://www.youtube.com/watch?v=UDVtMYqUAyw"
+        },
+        {
+          "titre": "Time",
+          "film": "Inception",
+          "youtube": "https://www.youtube.com/watch?v=RxabLA7UQ9k"
+        },
+        {
+          "titre": "Comptine d'un autre été",
+          "film": "Le Fabuleux Destin d'Amélie Poulain",
+          "youtube": "https://www.youtube.com/watch?v=znfYwABeSZ0"
+        },
+        {
+          "titre": "Vois sur ton chemin",
+          "film": "Les Choristes",
+          "youtube": "https://www.youtube.com/watch?v=aSO5fQTmHNY"
+        },
+        {
+          "titre": "Reality",
+          "film": "La Boum",
+          "youtube": "https://www.youtube.com/watch?v=8ejtIwBpqK4"
+        },
+        {
+          "titre": "Una mattina",
+          "film": "Intouchables",
+          "youtube": "https://www.youtube.com/watch?v=1yIqFufb664"
+        },
+        {
+          "titre": "Chi Mai",
+          "film": "Le Professionnel",
+          "youtube": "https://www.youtube.com/watch?v=m6Ic5gFpqC8"
+        },
+        {
+          "titre": "Thème",
+          "film": "Les Aventures de Rabbi Jacob",
+          "youtube": "https://www.youtube.com/watch?v=NU3cLoe4KkY"
+        },
+        {
+          "titre": "Danger Zone",
+          "film": "Top Gun",
+          "youtube": "https://www.youtube.com/watch?v=lzXbTfgoMac"
+        },
+        {
+          "titre": "Footloose",
+          "film": "Footloose",
+          "youtube": "https://www.youtube.com/watch?v=ltrMfT4Qz5Y"
+        },
+        {
+          "titre": "What a Feeling",
+          "film": "Flashdance",
+          "youtube": "https://www.youtube.com/watch?v=miax0Jpe5mA"
+        },
+        {
+          "titre": "Oh, Pretty Woman",
+          "film": "Pretty Woman",
+          "youtube": "https://www.youtube.com/watch?v=D3a8Seh3Cp4"
+        },
+        {
+          "titre": "You're the One That I Want",
+          "film": "Grease",
+          "youtube": "https://www.youtube.com/watch?v=e__Pp4FxsjU"
+        },
+        {
+          "titre": "Stayin' Alive",
+          "film": "La Fièvre du samedi soir",
+          "youtube": "https://www.youtube.com/watch?v=fNFzfwLM72c"
+        },
+        {
+          "titre": "Men in Black",
+          "film": "Men in Black",
+          "youtube": "https://www.youtube.com/watch?v=fiBLgEx6svA"
+        },
+        {
+          "titre": "Gangsta's Paradise",
+          "film": "Esprits rebelles",
+          "youtube": "https://www.youtube.com/watch?v=fPO76Jlnz6c"
+        },
+        {
+          "titre": "Lose Yourself",
+          "film": "8 Mile",
+          "youtube": "https://www.youtube.com/watch?v=xFYQQPAOz7Y"
+        },
+        {
+          "titre": "Shallow",
+          "film": "A Star Is Born",
+          "youtube": "https://www.youtube.com/watch?v=bo_efYhYU2A"
+        },
+        {
+          "titre": "City of Stars",
+          "film": "La La Land",
+          "youtube": "https://www.youtube.com/watch?v=GTWqwSNQCcg"
+        },
+        {
+          "titre": "Happy",
+          "film": "Moi, moche et méchant 2",
+          "youtube": "https://www.youtube.com/watch?v=ZbZSe6N_BXs"
+        },
+        {
+          "titre": "See You Again",
+          "film": "Fast and Furious 7",
+          "youtube": "https://www.youtube.com/watch?v=RgKAFK5djSk"
+        },
+        {
+          "titre": "Thème",
+          "film": "Avengers",
+          "youtube": "https://www.youtube.com/watch?v=XNCQZ0wxphY"
+        },
+        {
+          "titre": "The Greatest Show",
+          "film": "The Greatest Showman",
+          "youtube": "https://www.youtube.com/watch?v=NyVYXRD1Ans"
+        },
+        {
+          "titre": "What Was I Made For?",
+          "film": "Barbie",
+          "youtube": "https://www.youtube.com/watch?v=ML0zd8UAuq8"
+        }
+      ]
+    },
+    {
+      "theme": "Séries TV",
+      "emoji": "📺",
+      "hue": 265,
+      "categorie": "Films & séries",
+      "musiques": [
+        {
+          "titre": "I'll Be There for You",
+          "serie": "Friends",
+          "youtube": "https://www.youtube.com/watch?v=q-9kPks0IfE"
+        },
+        {
+          "titre": "Générique",
+          "serie": "Game of Thrones",
+          "youtube": "https://www.youtube.com/watch?v=y1PXs74F11A"
+        },
+        {
+          "titre": "Générique",
+          "serie": "Stranger Things",
+          "youtube": "https://www.youtube.com/watch?v=-RcPZdihrp4"
+        },
+        {
+          "titre": "My Life Is Going On",
+          "serie": "La Casa de Papel",
+          "youtube": "https://www.youtube.com/watch?v=9KKqFjCpPL4"
+        },
+        {
+          "titre": "Bella Ciao",
+          "serie": "La Casa de Papel",
+          "youtube": "https://www.youtube.com/watch?v=9ao4FEaDGhQ"
+        },
+        {
+          "titre": "Générique",
+          "serie": "Breaking Bad",
+          "youtube": "https://www.youtube.com/watch?v=JNaNCatORCk"
+        },
+        {
+          "titre": "Générique",
+          "serie": "Le Prince de Bel-Air",
+          "youtube": "https://www.youtube.com/watch?v=1nCqRmx3Dnw"
+        },
+        {
+          "titre": "Boss of Me",
+          "serie": "Malcolm",
+          "youtube": "https://www.youtube.com/watch?v=wuv7msJAwHA"
+        },
+        {
+          "titre": "Générique",
+          "serie": "How I Met Your Mother",
+          "youtube": "https://www.youtube.com/watch?v=-mbn6eXb4yo"
+        },
+        {
+          "titre": "Générique",
+          "serie": "The Big Bang Theory",
+          "youtube": "https://www.youtube.com/watch?v=hQjF0-T45dQ"
+        },
+        {
+          "titre": "Générique",
+          "serie": "Desperate Housewives",
+          "youtube": "https://www.youtube.com/watch?v=bHjKxETaQzo"
+        },
+        {
+          "titre": "Teardrop",
+          "serie": "Dr House",
+          "youtube": "https://www.youtube.com/watch?v=u7K72X4eo_s"
+        },
+        {
+          "titre": "Who Are You",
+          "serie": "Les Experts",
+          "youtube": "https://www.youtube.com/watch?v=2ysZk_KMXUE"
+        },
+        {
+          "titre": "Générique",
+          "serie": "NCIS",
+          "youtube": "https://www.youtube.com/watch?v=pB4D0TEIFLQ"
+        },
+        {
+          "titre": "Générique",
+          "serie": "Prison Break",
+          "youtube": "https://www.youtube.com/watch?v=xB6OQZRgl-E"
+        },
+        {
+          "titre": "Générique",
+          "serie": "Lost",
+          "youtube": "https://www.youtube.com/watch?v=9LDh8DefWpI"
+        },
+        {
+          "titre": "Générique",
+          "serie": "Grey's Anatomy",
+          "youtube": "https://www.youtube.com/watch?v=H3J3qbsLXGo"
+        },
+        {
+          "titre": "Générique",
+          "serie": "Dexter",
+          "youtube": "https://www.youtube.com/watch?v=35iyETTPhiU"
+        },
+        {
+          "titre": "Générique",
+          "serie": "The Walking Dead",
+          "youtube": "https://www.youtube.com/watch?v=cyIhK6IqdZQ"
+        },
+        {
+          "titre": "Red Right Hand",
+          "serie": "Peaky Blinders",
+          "youtube": "https://www.youtube.com/watch?v=hKAMpFRkMiA"
+        },
+        {
+          "titre": "Tuyo",
+          "serie": "Narcos",
+          "youtube": "https://www.youtube.com/watch?v=zNPXnAVyAUA"
+        },
+        {
+          "titre": "Pink Soldiers",
+          "serie": "Squid Game",
+          "youtube": "https://www.youtube.com/watch?v=q7uTnxYFDSw"
+        },
+        {
+          "titre": "Bloody Mary",
+          "serie": "Mercredi",
+          "youtube": "https://www.youtube.com/watch?v=VFwmKL5OL-Q"
+        },
+        {
+          "titre": "If I Had a Heart",
+          "serie": "Vikings",
+          "youtube": "https://www.youtube.com/watch?v=USOsp5yQhZY"
+        },
+        {
+          "titre": "Toss a Coin to Your Witcher",
+          "serie": "The Witcher",
+          "youtube": "https://www.youtube.com/watch?v=DXV9ue1Mpgw"
+        },
+        {
+          "titre": "Générique",
+          "serie": "X-Files",
+          "youtube": "https://www.youtube.com/watch?v=-1bCbsP1ZoI"
+        },
+        {
+          "titre": "Générique",
+          "serie": "Magnum",
+          "youtube": "https://www.youtube.com/watch?v=LBIgXhiOpeQ"
+        },
+        {
+          "titre": "Générique",
+          "serie": "K2000",
+          "youtube": "https://www.youtube.com/watch?v=jNQKHzXP14Y"
+        },
+        {
+          "titre": "Générique",
+          "serie": "L'Agence tous risques",
+          "youtube": "https://www.youtube.com/watch?v=_-tUoCjOjk4"
+        },
+        {
+          "titre": "Générique",
+          "serie": "MacGyver",
+          "youtube": "https://www.youtube.com/watch?v=lc8RFPZUkiQ"
+        },
+        {
+          "titre": "Générique",
+          "serie": "Alerte à Malibu",
+          "youtube": "https://www.youtube.com/watch?v=qYudHmienFc"
+        },
+        {
+          "titre": "Générique",
+          "serie": "Buffy contre les vampires",
+          "youtube": "https://www.youtube.com/watch?v=6stIFV34uMc"
+        },
+        {
+          "titre": "Générique",
+          "serie": "Charmed",
+          "youtube": "https://www.youtube.com/watch?v=OVoERU5W3Hs"
+        },
+        {
+          "titre": "I Don't Want to Wait",
+          "serie": "Dawson",
+          "youtube": "https://www.youtube.com/watch?v=rB6ZUagzLAU"
+        },
+        {
+          "titre": "Générique",
+          "serie": "Beverly Hills 90210",
+          "youtube": "https://www.youtube.com/watch?v=QvnSZurSATo"
+        },
+        {
+          "titre": "Générique",
+          "serie": "Hélène et les Garçons",
+          "youtube": "https://www.youtube.com/watch?v=uEobMNGI2pU"
+        },
+        {
+          "titre": "Générique",
+          "serie": "Plus belle la vie",
+          "youtube": "https://www.youtube.com/watch?v=jPFNEmbbI5o"
+        },
+        {
+          "titre": "Générique",
+          "serie": "Kaamelott",
+          "youtube": "https://www.youtube.com/watch?v=vuQtzGvAxLY"
+        },
+        {
+          "titre": "Générique",
+          "serie": "Sous le soleil",
+          "youtube": "https://www.youtube.com/watch?v=cYgs9tifePY"
+        },
+        {
+          "titre": "Générique",
+          "serie": "Une nounou d'enfer",
+          "youtube": "https://www.youtube.com/watch?v=LW-E13joiA8"
+        },
+        {
+          "titre": "Don't Stop Believin'",
+          "serie": "Glee",
+          "youtube": "https://www.youtube.com/watch?v=1FaJshIWdpU"
+        },
+        {
+          "titre": "I Don't Want to Be",
+          "serie": "Les Frères Scott",
+          "youtube": "https://www.youtube.com/watch?v=TAAcPoXejVI"
+        },
+        {
+          "titre": "Save Me",
+          "serie": "Smallville",
+          "youtube": "https://www.youtube.com/watch?v=kXKIncnU48g"
+        },
+        {
+          "titre": "Générique",
+          "serie": "Zorro",
+          "youtube": "https://www.youtube.com/watch?v=XOAiHsFVvtw"
+        },
+        {
+          "titre": "Générique",
+          "serie": "Amicalement vôtre",
+          "youtube": "https://www.youtube.com/watch?v=BwxP5ebNV9k"
+        }
+      ]
+    },
+    {
+      "theme": "Top hits 2025",
+      "emoji": "🔥",
+      "hue": 330,
+      "categorie": "Musique",
+      "musiques": [
+        {
+          "titre": "Die with a Smile",
+          "artiste": "Lady Gaga & Bruno Mars",
+          "youtube": "https://www.youtube.com/watch?v=kPa7bsKwL-c"
+        },
+        {
+          "titre": "APT.",
+          "artiste": "ROSÉ & Bruno Mars",
+          "youtube": "https://www.youtube.com/watch?v=ekr2nIex040"
+        },
+        {
+          "titre": "Ordinary",
+          "artiste": "Alex Warren",
+          "youtube": "https://www.youtube.com/watch?v=u2ah9tWTkmk"
+        },
+        {
+          "titre": "Luther",
+          "artiste": "Kendrick Lamar & SZA",
+          "youtube": "https://www.youtube.com/watch?v=sNY_2TEmzho"
+        },
+        {
+          "titre": "Birds of a Feather",
+          "artiste": "Billie Eilish",
+          "youtube": "https://www.youtube.com/watch?v=V9PVRfjEBTI"
+        },
+        {
+          "titre": "Beautiful Things",
+          "artiste": "Benson Boone",
+          "youtube": "https://www.youtube.com/watch?v=Oa_RSwwpPaA"
+        },
+        {
+          "titre": "Lose Control",
+          "artiste": "Teddy Swims",
+          "youtube": "https://www.youtube.com/watch?v=FkOpwodhROI"
+        },
+        {
+          "titre": "Espresso",
+          "artiste": "Sabrina Carpenter",
+          "youtube": "https://www.youtube.com/watch?v=eVli-tstM5E"
+        },
+        {
+          "titre": "Manchild",
+          "artiste": "Sabrina Carpenter",
+          "youtube": "https://www.youtube.com/watch?v=aSugSGCC12I"
+        },
+        {
+          "titre": "That's So True",
+          "artiste": "Gracie Abrams",
+          "youtube": "https://www.youtube.com/watch?v=BDHM8cyJQa8"
+        },
+        {
+          "titre": "Pink Pony Club",
+          "artiste": "Chappell Roan",
+          "youtube": "https://www.youtube.com/watch?v=GR3Liudev18"
+        },
+        {
+          "titre": "Messy",
+          "artiste": "Lola Young",
+          "youtube": "https://www.youtube.com/watch?v=k-k2_Liofy8"
+        },
+        {
+          "titre": "Abracadabra",
+          "artiste": "Lady Gaga",
+          "youtube": "https://www.youtube.com/watch?v=vBynw9Isr28"
+        },
+        {
+          "titre": "Golden",
+          "artiste": "HUNTR/X (KPop Demon Hunters)",
+          "youtube": "https://www.youtube.com/watch?v=yebNIHKAC4A"
+        },
+        {
+          "titre": "Soda Pop",
+          "artiste": "Saja Boys (KPop Demon Hunters)",
+          "youtube": "https://www.youtube.com/watch?v=983bBbJx0Mk"
+        },
+        {
+          "titre": "Anxiety",
+          "artiste": "Doechii",
+          "youtube": "https://www.youtube.com/watch?v=riCP9x31Kuk"
+        },
+        {
+          "titre": "DtMF",
+          "artiste": "Bad Bunny",
+          "youtube": "https://www.youtube.com/watch?v=4X4uckVyk9o"
+        },
+        {
+          "titre": "Not Like Us",
+          "artiste": "Kendrick Lamar",
+          "youtube": "https://www.youtube.com/watch?v=H58vbez_m4E"
+        },
+        {
+          "titre": "Timeless",
+          "artiste": "The Weeknd & Playboi Carti",
+          "youtube": "https://www.youtube.com/watch?v=5EpyN_6dqyk"
+        },
+        {
+          "titre": "Sports Car",
+          "artiste": "Tate McRae",
+          "youtube": "https://www.youtube.com/watch?v=7InTkBxPtK4"
+        },
+        {
+          "titre": "Stargazing",
+          "artiste": "Myles Smith",
+          "youtube": "https://www.youtube.com/watch?v=9p9EauIOPm8"
+        },
+        {
+          "titre": "Love Me Not",
+          "artiste": "Ravyn Lenae",
+          "youtube": "https://www.youtube.com/watch?v=cswfR85D7jM"
+        },
+        {
+          "titre": "Back to Friends",
+          "artiste": "sombr",
+          "youtube": "https://www.youtube.com/watch?v=c8zq4kAn_O0"
+        },
+        {
+          "titre": "Undressed",
+          "artiste": "sombr",
+          "youtube": "https://www.youtube.com/watch?v=z0wT6CrEGYg"
+        },
+        {
+          "titre": "Daisies",
+          "artiste": "Justin Bieber",
+          "youtube": "https://www.youtube.com/watch?v=msGuqelopMA"
+        },
+        {
+          "titre": "The Fate of Ophelia",
+          "artiste": "Taylor Swift",
+          "youtube": "https://www.youtube.com/watch?v=ko70cExuzZM"
+        },
+        {
+          "titre": "Azizam",
+          "artiste": "Ed Sheeran",
+          "youtube": "https://www.youtube.com/watch?v=MI9ZpIKgyf0"
+        },
+        {
+          "titre": "Sapphire",
+          "artiste": "Ed Sheeran",
+          "youtube": "https://www.youtube.com/watch?v=JgDNFQ2RaLQ"
+        },
+        {
+          "titre": "Man I Need",
+          "artiste": "Olivia Dean",
+          "youtube": "https://www.youtube.com/watch?v=oIv_Y2RPQ_A"
+        },
+        {
+          "titre": "Where Is My Husband!",
+          "artiste": "RAYE",
+          "youtube": "https://www.youtube.com/watch?v=rK5TyISxZ_M"
+        },
+        {
+          "titre": "Ciel",
+          "artiste": "GIMS",
+          "youtube": "https://www.youtube.com/watch?v=KG6ft_YDp5k"
+        },
+        {
+          "titre": "Ninao",
+          "artiste": "GIMS",
+          "youtube": "https://www.youtube.com/watch?v=VT2qF97pQNw"
+        },
+        {
+          "titre": "Parisienne",
+          "artiste": "GIMS & La Mano 1.9",
+          "youtube": "https://www.youtube.com/watch?v=7CGKeID7nRc"
+        },
+        {
+          "titre": "Sois pas timide",
+          "artiste": "GIMS",
+          "youtube": "https://www.youtube.com/watch?v=Sq5EDI7JktA"
+        },
+        {
+          "titre": "Feel Good",
+          "artiste": "Charlotte Cardin",
+          "youtube": "https://www.youtube.com/watch?v=_eUYB7M4EDE"
+        },
+        {
+          "titre": "Melodrama",
+          "artiste": "disiz & Theodora",
+          "youtube": "https://www.youtube.com/watch?v=ll5uAeEanjY"
+        },
+        {
+          "titre": "Kongolese sous BBL",
+          "artiste": "Theodora",
+          "youtube": "https://www.youtube.com/watch?v=d2tnwgcBfoA"
+        },
+        {
+          "titre": "Cœur maladroit",
+          "artiste": "Marine",
+          "youtube": "https://www.youtube.com/watch?v=VFvDwn2r5RI"
+        },
+        {
+          "titre": "Ma faute",
+          "artiste": "Marine",
+          "youtube": "https://www.youtube.com/watch?v=M4Jjd3pV2t0"
+        },
+        {
+          "titre": "Mauvais garçon",
+          "artiste": "Helena",
+          "youtube": "https://www.youtube.com/watch?v=ltISht2ab9M"
+        },
+        {
+          "titre": "Soleil bleu",
+          "artiste": "Bleu Soleil & Luiza",
+          "youtube": "https://www.youtube.com/watch?v=nd8RD3tjNQE"
+        },
+        {
+          "titre": "Melrose Place",
+          "artiste": "KeBlack & Guy2Bezbar",
+          "youtube": "https://www.youtube.com/watch?v=dxnacr0NriQ"
+        },
+        {
+          "titre": "Popcorn salé",
+          "artiste": "Santa",
+          "youtube": "https://www.youtube.com/watch?v=5RM8GCD6xQM"
+        },
+        {
+          "titre": "Born with a Broken Heart",
+          "artiste": "Damiano David",
+          "youtube": "https://www.youtube.com/watch?v=Z4-g8UXa944"
+        },
+        {
+          "titre": "Nanani Nanana",
+          "artiste": "Gazo",
+          "youtube": "https://www.youtube.com/watch?v=8Bkgi6yB6P8"
+        },
+        {
+          "titre": "Spider",
+          "artiste": "GIMS & DYSTINCT",
+          "youtube": "https://www.youtube.com/watch?v=NLXiGXbxl6Q"
+        }
+      ]
+    }
+  ]
+}

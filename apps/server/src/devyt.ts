@@ -47,14 +47,16 @@ export async function ytdlpVersion(): Promise<{ version: string; runtimes: strin
   }
 }
 
-export async function resolveYoutube(id: string, force = false, now = Date.now()): Promise<YtStream> {
+export const forgetYoutube = (id: string) => { cache.delete(id); };
+
+export async function resolveYoutube(id: string, force = false, now = Date.now(), binPath: string = bin()): Promise<YtStream> {
   if (!ID_RE.test(id)) throw new YtError(400, "identifiant invalide");
   const hit = cache.get(id);
   if (hit && !force && hit.exp > now) return hit;
   let out: string;
   try {
     // `--js-runtimes node` : YouTube exige un moteur JavaScript, Node est déjà là. `-j` : métadonnées + adresse du flux, sans téléchargement.
-    out = (await run(bin(), ["--no-playlist", "--no-warnings", "-f", "bestaudio[ext=m4a]/bestaudio", "--js-runtimes", "node", "-j", `https://www.youtube.com/watch?v=${id}`], { timeout: 60_000, maxBuffer: 20 * 1024 * 1024 })).stdout;
+    out = (await run(binPath, ["--no-playlist", "--no-warnings", "-f", "bestaudio[ext=m4a]/bestaudio", "--js-runtimes", "node", "-j", `https://www.youtube.com/watch?v=${id}`], { timeout: 60_000, maxBuffer: 20 * 1024 * 1024 })).stdout;
   } catch (e) {
     const err = e as NodeJS.ErrnoException & { stderr?: string };
     if (err.code === "ENOENT") throw new YtError(503, "yt-dlp introuvable sur le serveur (ARG INSTALL_YTDLP=1 dans le Dockerfile, ou SALON_YTDLP)");

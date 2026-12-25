@@ -34,6 +34,8 @@ export interface BlindConfig {
   selfPlay?: boolean;
   /** Aléa fort fourni par le serveur (≥ 24 caractères hexadécimaux par morceau) pour les jetons audio. */
   tokenSeed?: string;
+  /** Passe tout de suite à la révélation dès qu'un joueur trouve le morceau (sinon : l'hôte passe à la main). L'hôte peut le changer en cours de partie. */
+  autoSkip?: boolean;
 }
 
 interface Answer { choice: number; at: number }
@@ -57,6 +59,10 @@ export interface BlindState {
   result: { correct: Record<string, boolean>; gain: Record<string, number> } | null;
   totals: Record<string, number>;
   rights: Record<string, number>;
+  /** Saut automatique dès que le morceau est trouvé (réglable par l'hôte pendant la partie). */
+  autoSkip: boolean;
+  /** Saut au refrain demandé par l'hôte : `n` compte les sauts, `pos` = position dans l'audio (s), `at` = instant du saut. */
+  jump: { n: number; pos: number; at: number } | null;
   /** Morceaux sautés faute de source audio (indices). */
   skipped: number[];
   finished: boolean;
@@ -86,7 +92,7 @@ function makeTokens(n: number, seed: string | undefined, random: () => number): 
 
 function openTrack(state: BlindState, index: number, now: number, introMs = NEXT_INTRO_MS): BlindState {
   const t = state.tracks[index]!;
-  return { ...state, index, phase: "intro", duration: durationOf(t), openedAt: now, startedAt: now, endsAt: now + introMs, answers: {}, result: null };
+  return { ...state, index, phase: "intro", duration: durationOf(t), openedAt: now, startedAt: now, endsAt: now + introMs, answers: {}, result: null, jump: null };
 }
 
 function beginListening(state: BlindState, now: number): BlindState {
@@ -169,6 +175,7 @@ export const blindTestGame: GameModule<BlindConfig | undefined, BlindState> & { 
       players: players.map((p) => p.playerId), answers: {}, result: null,
       totals: Object.fromEntries(players.map((p) => [p.playerId, 0])),
       rights: Object.fromEntries(players.map((p) => [p.playerId, 0])), skipped: [], finished: false,
+      autoSkip: config?.autoSkip === true, jump: null,
     };
     return openTrack(base, 0, ctx.now, INTRO_MS); // premier morceau : décompte « Écoute ! »
   },
@@ -195,7 +202,8 @@ export const blindTestGame: GameModule<BlindConfig | undefined, BlindState> & { 
       const picked = Array.isArray(raw?.choices) && raw.choices.length === 1 ? raw.choices[0] : raw?.choice;
       if (typeof picked !== "number" || !Number.isInteger(picked) || picked < 0 || picked >= t.choices.length) return { state, effects: [] };
       const next = { ...state, answers: { ...state.answers, [id]: { choice: picked, at: ctx.now } } };
-      if (state.players.every((p) => next.answers[p])) return toReveal(next, ctx.now, [{ type: "cancelTimer", id: listenId(i) }]);
+      // Tout le monde a répondu, ou (saut automatique) quelqu'un a trouvé le morceau : résultat tout de suite.
+      if (state.players.every((p) => next.answers[p]) || (state.autoSkip && t.correct.includes(picked))) return toReveal(next, ctx.now, [{ type: "cancelTimer", id: listenId(i) }]);
       return { state: next, effects: [] };
     }
 
@@ -208,6 +216,13 @@ export const blindTestGame: GameModule<BlindConfig | undefined, BlindState> & { 
       const next = beginListening(state, ctx.now);
       return { state: next, effects: [{ type: "cancelTimer", id: introId(i) }, { type: "timer", id: listenId(i), endsAt: next.endsAt }] };
     }
+    // Réglages de l'hôte en cours de partie : saut automatique oui/non, saut au refrain du morceau en cours.
+    if (event.from === "host" && event.name === "autoskip") {
+      const on = (event.data as { on?: unknown } | undefined)?.on;
+      return { state: { ...state, autoSkip: typeof on === "boolean" ? on : !state.autoSkip }, effects: [] };
+    }
+    if (event.from === "host" && event.name === "chorus" && state.phase === "listen" && t.chorus !== undefined)
+      return { state: { ...state, jump: { n: (state.jump?.n ?? 0) + 1, pos: t.chorus, at: ctx.now } }, effects: [] };
     if (event.from === "timer" && event.name === listenId(i) && state.phase === "listen") return toReveal(state, ctx.now);
     if (event.from === "host" && event.name === "skip" && state.phase === "listen")
       return toReveal(state, ctx.now, [{ type: "cancelTimer", id: listenId(i) }]);
@@ -235,7 +250,7 @@ export const blindTestGame: GameModule<BlindConfig | undefined, BlindState> & { 
     const revealed = state.phase === "reveal" || state.phase === "summary" || state.phase === "done";
     const question = {
       id: t.id,
-      text: t.ask === "title" ? "Quel est ce morceau ?" : "Qui interprète ce morceau ?",
+      text: t.question ?? (t.ask === "title" ? "Quel est ce morceau ?" : "Qui interprète ce morceau ?"),
       ask: t.ask,
       choices: intro ? [] : t.choices, choiceCount: t.choices.length, multiple: false,
       ...(revealed ? { correct: t.correct } : {}),
@@ -246,6 +261,7 @@ export const blindTestGame: GameModule<BlindConfig | undefined, BlindState> & { 
       startedAt: state.startedAt, endsAt: state.endsAt, summaryMs: SUMMARY_MS, revealMs: REVEAL_MS, question, themeId: state.themeId,
       answered: Object.keys(state.answers).length, players: state.players.length,
       totals: state.totals, rights: state.rights, finished: state.finished, skipped: state.skipped.length,
+      autoSkip: state.autoSkip, hasChorus: t.chorus !== undefined,
     };
     // Titre, artiste et pochette : seulement à la révélation. La pochette passe par le relais (jamais d'URL externe).
     const track = revealed ? {
@@ -254,8 +270,12 @@ export const blindTestGame: GameModule<BlindConfig | undefined, BlindState> & { 
     } : undefined;
     // L'audio : écran principal seulement (ou chaque joueur en distanciel), à partir du début de l'écoute et jamais avant.
     const w = clipWindow(t);
+    // Saut au refrain : l'audio repart de `pos` à l'instant `at`, et se prolonge pour couvrir le temps qui reste.
+    const j = state.jump;
     const audio = state.phase === "listen" && (role === "display" || state.selfPlay)
-      ? { audio: { src: `/api/audio/${state.tokens[state.index]}`, start: w.start, end: w.end } } : {};
+      ? { audio: j
+        ? { src: `/api/audio/${state.tokens[state.index]}`, start: j.pos, end: j.pos + Math.max(1, (state.endsAt - j.at) / 1000), at: j.at, jump: j.n }
+        : { src: `/api/audio/${state.tokens[state.index]}`, start: w.start, end: w.end } } : {};
     const speeds = revealed ? state.players.map((id) => {
       const a = state.answers[id];
       return { playerId: id, ms: a ? Math.max(0, a.at - state.startedAt) : null, ok: state.result?.correct[id] ?? false };

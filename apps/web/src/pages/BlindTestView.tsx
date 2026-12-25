@@ -14,7 +14,9 @@ export interface BlindViewData {
   index: number; total: number; phase: "intro" | "listen" | "reveal" | "summary" | "done";
   seconds: number; introMs: number; summaryMs?: number; revealMs?: number; startedAt: number; endsAt: number; themeId: string | null; skipped: number;
   question: { id: string; text: string; ask: "title" | "artist"; choices: { text?: string }[]; choiceCount: number; multiple: boolean; correct?: number[] };
-  audio?: { src: string; start: number; end: number };
+  audio?: { src: string; start: number; end: number; at?: number; jump?: number };
+  /** Saut automatique dès que le morceau est trouvé (réglable par l'hôte) ; le morceau en cours a-t-il un refrain défini ? */
+  autoSkip?: boolean; hasChorus?: boolean;
   track?: { title: string; artist: string; cover: string | null };
   answered: number; players: number; rights: Record<string, number>; finished: boolean;
   counts?: number[]; speeds?: { playerId: string; ms: number | null; ok: boolean }[]; answeredIds?: string[];
@@ -52,7 +54,7 @@ function useAudioDeck(g: BlindViewData, enabled: boolean) {
   const [unlocked, setUnlocked] = useState(soundUnlocked);
   const [retry, setRetry] = useState(0);
   const src = enabled ? g.audio?.src : undefined;
-  const start = g.audio?.start ?? 0, end = g.audio?.end ?? 0, startedAt = g.startedAt;
+  const start = g.audio?.start ?? 0, end = g.audio?.end ?? 0, startedAt = g.audio?.at ?? g.startedAt; // `at` : instant du saut au refrain
 
   useEffect(() => {
     const el = ref.current;
@@ -71,14 +73,15 @@ function useAudioDeck(g: BlindViewData, enabled: boolean) {
     const onTime = () => { if (el.currentTime >= end) { el.pause(); setPlaying(false); } };
     const onEnd = () => setPlaying(false);
     const onErr = () => { if (live) { setFailed(true); setPlaying(false); } };
-    el.addEventListener("loadedmetadata", begin, { once: true });
+    // Saut au refrain (même morceau déjà chargé) : on se replace sans recharger l'audio.
+    const sameLoaded = el.dataset.src === src && el.readyState >= 1;
+    if (sameLoaded) begin(); else el.addEventListener("loadedmetadata", begin, { once: true });
     el.addEventListener("timeupdate", onTime);
     el.addEventListener("ended", onEnd);
     el.addEventListener("error", onErr);
     el.preload = "auto";
     el.volume = 1; // plein volume (le réglage système reste au joueur)
-    el.src = src;
-    el.load();
+    if (!sameLoaded) { el.dataset.src = src; el.src = src; el.load(); }
     return () => {
       live = false;
       el.removeEventListener("loadedmetadata", begin);
@@ -529,12 +532,21 @@ export function BlindHostControls({ view, wide }: { view: RoomView; wide?: boole
   const ghost = wide ? "d-ghost" : "btn-ghost px-5 py-3 text-lg", lime = wide ? "d-lime" : "btn-lime px-5 py-3 text-lg";
   const order = wide ? { order: 1 } : undefined;
   const cmd = (name: string) => () => conn.send({ t: "host.cmd", name });
+  // Saut automatique dès que le morceau est trouvé, ou saut à la main : réglage de l'hôte, valable pour toute la partie.
+  const toggle = (
+    <button key="auto" type="button" role="switch" aria-checked={!!g.autoSkip} onClick={() => conn.send({ t: "host.cmd", name: "autoskip", data: { on: !g.autoSkip } })} className={ghost} style={order}>
+      {g.autoSkip ? tb.autoSkipOn : tb.autoSkipOff}
+    </button>
+  );
+  const chorus = g.phase === "listen" && g.hasChorus
+    ? <button key="chorus" type="button" onClick={cmd("chorus")} className={lime} style={order}>{tb.chorus}</button> : null;
   if (g.phase === "summary") return <button type="button" onClick={cmd("skip")} className={ghost} style={order}>{tb.skipResults}</button>;
-  if (g.phase === "intro") return <button type="button" onClick={cmd("skip")} className={lime} style={order}>{tb.skipIntro} ›</button>;
-  if (g.phase === "listen") return <button type="button" onClick={cmd("skip")} className={ghost} style={order}>{tb.skipTimer}</button>;
+  if (g.phase === "intro") return <><button type="button" onClick={cmd("skip")} className={lime} style={order}>{tb.skipIntro} ›</button>{toggle}</>;
+  if (g.phase === "listen") return <>{chorus}<button type="button" onClick={cmd("skip")} className={ghost} style={order}>{tb.skipTimer}</button>{toggle}</>;
   const last = g.index + 1 >= g.total;
   return (
     <>
+      {toggle}
       <button type="button" onClick={cmd("skip")} className={ghost} style={order}>{tb.skipResults}</button>
       <button type="button" onClick={cmd("next")} className={lime} style={order}>{last ? tb.seeResults : tb.next} ›</button>
     </>
