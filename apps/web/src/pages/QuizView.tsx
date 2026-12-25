@@ -165,22 +165,28 @@ export function ChoiceCard({ i, c, g, big, state, onClick, checked, dense }: {
   const mine = !!g.myChoices?.includes(i);
   const count = g.counts?.[i];
   const dim = revealed && !isRight;
+  // Téléphone : hauteur = contenu, texte aussi gros que possible selon le nombre et la longueur des choix.
+  const n = g.question.choices.length;
+  const longest = Math.max(0, ...g.question.choices.map((x) => x.text?.length ?? 0));
+  const tier: "roomy" | "six" | "long" = longest > 40 ? "long" : n > 4 ? "six" : "roomy";
+  const phoneText = tier === "roomy" ? "text-[1.45rem]" : tier === "six" ? "text-[1.25rem]" : "line-clamp-3 text-[1.05rem]";
+  const phoneMin = tier === "roomy" ? "min-h-[5.25rem]" : tier === "six" ? "min-h-[3.875rem]" : "min-h-[4.5rem]";
   const label = `Réponse ${i + 1} : ${SHAPE_NAMES[i]}${c.text ? `, ${c.text}` : ""}`;
   const body = (
     <>
-      <ShapeIcon i={i} size={big ? 34 : dense ? 20 : 27.5} />
+      <ShapeIcon i={i} size={big ? 34 : tier === "roomy" ? 27.5 : 22} />
       {g.question.multiple && state !== "reveal" && (
         <span aria-hidden className={`grid shrink-0 place-items-center rounded border-[3px] border-current ${big ? "h-9 w-9" : dense ? "h-6 w-6 text-sm" : "h-7 w-7"} ${checked ? "bg-ink text-[#F6F3FF]" : ""}`}>{checked ? "✓" : ""}</span>
       )}
       {c.image && <img src={c.image} alt={c.text ?? ""} draggable={false} className={`min-h-0 min-w-0 flex-1 object-contain ${big ? "max-h-full" : "max-h-[min(6rem,10dvh)]"}`} style={{ aspectRatio: "1" }} />}
-      {c.text && <span className={`min-w-0 flex-1 text-left font-bold leading-tight ${big ? "text-[clamp(1.2rem,4.2vmin,3.6rem)]" : (dense ? "break-words text-[1rem]" : "break-words text-[1.25rem]")} ${c.image ? "hidden sm:block" : ""}`}>{c.text}</span>}
+      {c.text && <span className={`min-w-0 flex-1 text-left font-bold leading-tight ${big ? "text-[clamp(1.2rem,4.2vmin,3.6rem)]" : `break-words ${phoneText}`} ${c.image ? "hidden sm:block" : ""}`}>{c.text}</span>}
       {revealed && isRight && <span aria-label="bonne réponse" className={big ? "text-[clamp(1.5rem,4vmin,3.5rem)]" : "text-2xl"}>✓</span>}
       {revealed && count !== undefined && (
         <span className={`shrink-0 rounded-full bg-ink px-3 py-1 font-extrabold text-[#F6F3FF] tabular-nums ${big ? "text-[clamp(1.1rem,3vmin,2.6rem)]" : "text-base"}`} aria-label={`${count} ${tq.voters}`}>{count}</span>
       )}
     </>
   );
-  const cls = `flex min-h-0 items-center ${dense && !big ? "gap-2.5" : "gap-4"} rounded-[28px] font-display font-extrabold transition-opacity ${big ? "rounded-[36px] px-[3vmin] py-[1.2vmin]" : (dense ? "min-h-11 px-4 py-1" : "min-h-[max(44px,min(4.75rem,8dvh))] px-[1.125rem] py-2")} ${dim ? "opacity-35" : ""} ${revealed && isRight ? "ring-[6px] ring-[#F6F3FF]" : mine && revealed ? "ring-4 ring-[#F6F3FF]/60" : checked || (mine && state === "locked") ? "ring-4 ring-[#F6F3FF]" : ""}`;
+  const cls = `flex min-h-0 items-center ${!big ? "gap-3" : "gap-4"} rounded-[28px] font-display font-extrabold transition-opacity ${big ? "rounded-[36px] px-[3vmin] py-[1.2vmin]" : `${phoneMin} px-4 py-2`} ${dim ? "opacity-35" : ""} ${revealed && isRight ? "ring-[6px] ring-[#F6F3FF]" : mine && revealed ? "ring-4 ring-[#F6F3FF]/60" : checked || (mine && state === "locked") ? "ring-4 ring-[#F6F3FF]" : ""}`;
   const style = { background: COLORS[i], color: INK[i] };
   if (onClick) return <button type="button" onClick={onClick} aria-pressed={g.question.multiple ? checked : undefined} aria-label={label} className={`${cls} active:scale-[.98] motion-reduce:active:scale-100 ${big ? "" : "w-full text-left"}`} style={style}>{body}</button>;
   return <div className={cls} style={style} role="img" aria-label={label}>{body}</div>;
@@ -277,9 +283,9 @@ function PhoneQuiz({ view, g, timerSlot }: { view: RoomView; g: QuizViewData; ti
     body = g.phase === "summary" ? <PhoneSpeeds view={view} rows={g.speeds ?? []} /> : (
       <>
         <p className="shrink-0 text-base font-bold text-soft">{counter}</p>
-        <h1 className={`shrink-0 break-words font-display ${q.text.length > 80 ? "text-[clamp(1rem,2.7dvh,1.2rem)]" : "text-[clamp(1.25rem,3.6dvh,1.5rem)]"} font-extrabold leading-[1.15]`}>{q.text}</h1>
+        <h1 className={`shrink-0 break-words font-display ${q.text.length > 80 ? "text-[clamp(1rem,2.7dvh,1.2rem)]" : q.text.length > 45 ? "text-[clamp(1.25rem,3.6dvh,1.5rem)]" : "text-[clamp(1.5rem,4.2dvh,1.9rem)]"} font-extrabold leading-[1.15]`}>{q.text}</h1>
         {intro ? <p className="text-soft">{tq.reading}</p> : (
-          <div className={`grid min-h-0 flex-1 auto-rows-fr ${q.choices.length > 4 ? "grid-cols-2" : "grid-cols-1"} content-start gap-2 overflow-y-auto landscape:sm:grid-cols-2`}>
+          <div className={`flex min-h-0 flex-1 flex-col justify-end gap-[clamp(.4rem,1.4dvh,.75rem)] overflow-y-auto landscape:sm:grid landscape:sm:grid-cols-2 landscape:sm:content-start`}>
             {q.choices.map((c, i) => <ChoiceCard key={i} i={i} c={c} g={g} state={afterQ ? "reveal" : "locked"} dense />)}
           </div>
         )}
@@ -317,7 +323,7 @@ function PhoneQuiz({ view, g, timerSlot }: { view: RoomView; g: QuizViewData; ti
         </div>
         <p className="shrink-0 text-base font-bold text-soft">{counter}</p>
         <h2 className="shrink-0 break-words font-display text-xl font-extrabold leading-[1.15]">{q.text}</h2>
-        <div className={`grid min-h-0 flex-1 auto-rows-fr ${q.choices.length > 4 ? "grid-cols-2" : "grid-cols-1"} content-start gap-2 overflow-y-auto landscape:sm:grid-cols-2`}>
+        <div className={`flex min-h-0 flex-1 flex-col justify-end gap-[clamp(.4rem,1.4dvh,.75rem)] overflow-y-auto landscape:sm:grid landscape:sm:grid-cols-2 landscape:sm:content-start`}>
           {q.choices.map((c, i) => <ChoiceCard key={i} i={i} c={c} g={g} state="reveal" dense />)}
         </div>
       </>
@@ -364,7 +370,7 @@ function PhoneQuiz({ view, g, timerSlot }: { view: RoomView; g: QuizViewData; ti
           <span className="text-base font-bold text-soft">{counter}</span>
           {q.multiple && <span className="rounded-full bg-card px-3 py-1 text-sm font-bold">{tq.multiple}</span>}
         </div>
-        <h1 className={`break-words font-display ${q.text.length > 80 ? "text-[clamp(1rem,2.7dvh,1.2rem)]" : "text-[clamp(1.25rem,3.6dvh,1.5rem)]"} font-extrabold leading-[1.15]`}>{q.text}</h1>
+        <h1 className={`break-words font-display ${q.text.length > 80 ? "text-[clamp(1rem,2.7dvh,1.2rem)]" : q.text.length > 45 ? "text-[clamp(1.25rem,3.6dvh,1.5rem)]" : "text-[clamp(1.5rem,4.2dvh,1.9rem)]"} font-extrabold leading-[1.15]`}>{q.text}</h1>
         {image}
         {intro ? (
           <div className="flex flex-1 flex-col items-center justify-center gap-3 text-center">
@@ -372,7 +378,7 @@ function PhoneQuiz({ view, g, timerSlot }: { view: RoomView; g: QuizViewData; ti
             <TimerBar g={g} part="circle" />
           </div>
         ) : (
-          <div className={`grid min-h-0 flex-1 auto-rows-fr grid-cols-1 content-end gap-[clamp(.35rem,1.6dvh,1.375rem)] landscape:sm:grid-cols-2`}>
+          <div className={`flex min-h-0 flex-1 flex-col justify-end gap-[clamp(.4rem,1.4dvh,.75rem)] landscape:sm:grid landscape:sm:grid-cols-2 landscape:sm:content-start`}>
             {q.choices.map((c, i) => (
               <ChoiceCard key={i} i={i} c={c} g={g} state="open" dense={q.choices.length > 4} checked={picked.includes(i)} onClick={open ? () => onPick(i) : undefined} />
             ))}
