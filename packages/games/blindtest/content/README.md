@@ -38,10 +38,11 @@ Après toute modification : `corepack pnpm --filter @salon/game-blindtest gen:th
 ### Où est la musique ? (bibliothèque locale, puis yt-dlp)
 
 1. **Bibliothèque locale** : `<DATA_DIR>/music/<identifiant YouTube>.m4a` (ou `.mp3`, `.ogg`, `.opus`, `.webm`) — dossier modifiable avec `MUSIC_DIR`. Un fichier déposé là est lu tel quel, sans réseau.
-2. **Sinon yt-dlp** télécharge le morceau dans ce dossier, **une seule fois**. Pendant un morceau, le serveur prépare déjà les deux suivants : ils sont prêts quand ils arrivent. Le binaire est cherché (`SALON_YTDLP`, puis le `PATH`) ou téléchargé tout seul dans `<DATA_DIR>/bin`.
-3. Pour ne pas attendre au premier morceau d'une partie : `corepack pnpm --filter @salon/server music:fill [id-de-thème…]` remplit la bibliothèque à l'avance.
+2. **Sinon le flux direct** : yt-dlp résout l'adresse du flux audio et le serveur le relaie en direct, sans rien écrire (comme sur `/dev/music`). Pendant un morceau, le serveur prépare déjà les deux suivants. Le binaire est cherché (`SALON_YTDLP`, puis le `PATH`) ou téléchargé tout seul dans `<DATA_DIR>/bin`.
+3. **En dernier recours seulement**, si YouTube refuse le flux (403, fréquent), yt-dlp **télécharge** le morceau dans la bibliothèque, une seule fois : les parties suivantes le trouvent déjà là.
+4. Pour ne pas attendre au premier morceau d'une partie : `corepack pnpm --filter @salon/server music:fill [id-de-thème…]` remplit la bibliothèque à l'avance.
 
-`SALON_YT_MODE=stream` (expérimental) relaie le flux sans rien écrire, mais YouTube refuse (403) l'adresse de beaucoup de vidéos : le défaut est `download`.
+`SALON_YT_MODE` : `auto` (défaut, l'ordre ci-dessus), `stream` (flux direct seulement) ou `download` (téléchargement seulement).
 
 Réglages de l'hôte pendant la partie : **saut automatique** (la première bonne réponse passe tout de suite au résultat) ou saut à la main, et **Aller au refrain**.
 

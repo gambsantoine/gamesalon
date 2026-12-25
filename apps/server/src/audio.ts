@@ -39,10 +39,10 @@ export interface AudioRelayOptions {
 
 /** Ce que le relais attend de la bibliothèque YouTube (voir ytlibrary.ts). */
 export interface YoutubeSources {
-  mode: "stream" | "download";
+  mode: "auto" | "stream" | "download";
   find(id: string): Promise<string | null>;
   ensure(id: string): Promise<string>;
-  stream(id: string, force?: boolean): Promise<{ url: string; headers: Record<string, string> }>;
+  stream(id: string, force?: boolean, attempts?: number): Promise<{ url: string; headers: Record<string, string> }>;
   forget(id: string): void;
 }
 
@@ -107,6 +107,8 @@ export class AudioRelay {
   private maxStreams: number;
   private audioDir?: string;
   private youtube?: YoutubeSources;
+  /** Morceaux YouTube dont le flux direct a été refusé en cours de lecture : on les télécharge. */
+  private noStream = new Set<string>();
   private cache = new Map<string, { value: Resolved; exp: number }>();
   private inflight = new Map<string, Promise<Resolved>>();
   private streams = 0;
@@ -187,7 +189,7 @@ export class AudioRelay {
   }
   forget(source: AudioSource) {
     this.cache.delete(JSON.stringify(source));
-    if (source.type === "youtube") this.youtube?.forget(source.id); // adresse de flux expirée : on la résoudra à nouveau
+    if (source.type === "youtube") { this.youtube?.forget(source.id); this.noStream.add(source.id); } // flux refusé en cours de lecture : prochaine fois, téléchargement
   }
 
   private async doResolve(source: AudioSource, hint: { title: string; artist: string }): Promise<Resolved> {
@@ -202,13 +204,17 @@ export class AudioRelay {
     }
     if (source.type === "youtube") {
       if (!this.youtube) throw new AudioError(502, "youtube_unavailable");
-      // 1) fichier de la bibliothèque locale ; 2) sinon yt-dlp : flux relayé en direct (défaut) ou fichier téléchargé (SALON_YT_MODE=download).
+      // 1) fichier de la bibliothèque locale ; 2) flux direct résolu par yt-dlp ; 3) en dernier recours, téléchargement dans la bibliothèque.
       try {
         const local = await this.youtube.find(source.id);
         if (local) return { kind: "file", target: local, origin: "url" };
-        if (this.youtube.mode === "download") return { kind: "file", target: await this.youtube.ensure(source.id), origin: "url" };
-        const s = await this.youtube.stream(source.id);
-        return { kind: "remote", target: s.url, headers: s.headers, origin: "url" };
+        if (this.youtube.mode !== "download" && !(this.youtube.mode === "auto" && this.noStream.has(source.id))) {
+          try {
+            const s = await this.youtube.stream(source.id, false, this.youtube.mode === "auto" ? 2 : 3);
+            return { kind: "remote", target: s.url, headers: s.headers, origin: "url" };
+          } catch (e) { if (this.youtube.mode === "stream") throw e; }
+        }
+        return { kind: "file", target: await this.youtube.ensure(source.id), origin: "url" };
       } catch { throw new AudioError(502, "youtube_unavailable"); }
     }
     if (source.type === "url") {

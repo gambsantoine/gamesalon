@@ -67,9 +67,23 @@ describe("bibliothèque musicale YouTube", () => {
     expect(await relay2.resolve({ type: "youtube", id: ID }, { title: "t", artist: "a" })).toMatchObject({ kind: "file", target: join(d.musicDir, `${ID}.m4a`) });
   });
 
+  it("mode auto : flux direct d'abord ; s'il est refusé, téléchargement en dernier recours", async () => {
+    const d = dirs();
+    const calls: string[] = [];
+    const lib = new YoutubeLibrary({ ...d, bin: "yt-dlp", exec: fakeDownload([]) });
+    const ok = { stream: async () => { calls.push("stream"); return { url: "https://rr1---sn-x.googlevideo.com/v", headers: {} }; } };
+    const refused = { stream: async (): Promise<never> => { calls.push("stream-refusé"); throw new YtLibraryError("resolve_failed", "403"); } };
+    const mk = (s: typeof ok | typeof refused) => new AudioRelay({ youtube: { mode: "auto", find: (id) => lib.find(id), ensure: (id) => { calls.push("download"); return lib.ensure(id); }, forget: () => {}, ...s } });
+    expect(await mk(ok).resolve({ type: "youtube", id: ID }, { title: "t", artist: "a" })).toMatchObject({ kind: "remote" });
+    expect(calls).toEqual(["stream"]);
+    calls.length = 0;
+    expect(await mk(refused).resolve({ type: "youtube", id: ID }, { title: "t", artist: "a" })).toMatchObject({ kind: "file" });
+    expect(calls).toEqual(["stream-refusé", "download"]);
+  });
+
   it("mode « stream » (expérimental) : rien n'est téléchargé, le flux résolu est relayé avec ses en-têtes", async () => {
     const d = dirs();
-    expect(new YoutubeLibrary({ ...d, bin: "yt-dlp" }).mode).toBe("download");
+    expect(new YoutubeLibrary({ ...d, bin: "yt-dlp" }).mode).toBe("auto");
     const fake = {
       mode: "stream" as const, find: async () => null, ensure: async (): Promise<string> => { throw new Error("ne doit pas télécharger"); },
       stream: async () => ({ url: "https://rr1---sn-x.googlevideo.com/videoplayback?id=1", headers: { "user-agent": "ua" } }), forget: () => {},

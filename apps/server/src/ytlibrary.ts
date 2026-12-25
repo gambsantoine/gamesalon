@@ -8,9 +8,9 @@ import { forgetYoutube, resolveYoutube } from "./devyt.js";
  * Bibliothèque de musique du blind test pour les sources `{ type: "youtube", id }` :
  *  1. si `<musicDir>/<id>.(m4a|mp3|ogg|webm|opus)` existe, c'est ce fichier local (aucun réseau) ;
  *  2. sinon yt-dlp le télécharge dans ce dossier (une seule fois : les parties suivantes le trouvent déjà là).
- * Deux modes pour ce qui manque (SALON_YT_MODE) : « download » (défaut) : yt-dlp télécharge le fichier une fois dans la bibliothèque,
- * ce qui permet de se placer n'importe où (début de l'extrait, refrain) avec `Range` et de rejouer sans réseau ; « stream » (expérimental) :
- * le serveur relaie l'adresse de flux résolue par yt-dlp, sans rien écrire, mais YouTube la refuse (403) pour beaucoup de vidéos.
+ * Ordre par défaut (SALON_YT_MODE=auto) : fichier local, puis FLUX DIRECT (yt-dlp résout l'adresse, le serveur relaie avec `Range`, rien n'est
+ * écrit : même principe que /dev/music), puis, en dernier recours seulement, TÉLÉCHARGEMENT dans la bibliothèque (YouTube refuse parfois
+ * l'adresse du flux : 403). `stream` ou `download` forcent un seul des deux.
  * Le serveur résout (ou télécharge) le morceau en cours ET les suivants dès que la phase le permet : le morceau d'après est donc
  * prêt pendant que le précédent joue. Les téléchargements sont dédoublonnés et limités en nombre (file d'attente).
  * Le binaire yt-dlp vient de `SALON_YTDLP`, sinon du PATH, sinon il est téléchargé une fois dans `<binDir>`.
@@ -18,6 +18,9 @@ import { forgetYoutube, resolveYoutube } from "./devyt.js";
 
 const execP = promisify(execFile);
 export type Exec = (file: string, args: string[], opts?: { timeout?: number; maxBuffer?: number }) => Promise<{ stdout: string }>;
+
+/** auto : fichier local, puis flux direct (comme /dev/music), puis téléchargement en dernier recours ; stream / download : un seul des deux. */
+export type YtMode = "auto" | "stream" | "download";
 
 export class YtLibraryError extends Error { constructor(readonly code: string, message?: string) { super(message ?? code); } }
 
@@ -37,12 +40,12 @@ export interface YtLibraryOptions {
   bin?: string;
   platform?: NodeJS.Platform;
   arch?: string;
-  mode?: "stream" | "download";
+  mode?: YtMode;
 }
 
 export class YoutubeLibrary {
   readonly musicDir: string;
-  readonly mode: "stream" | "download";
+  readonly mode: YtMode;
   private binDir: string;
   private exec: Exec;
   private fetchImpl: typeof fetch;
@@ -58,7 +61,7 @@ export class YoutubeLibrary {
 
   constructor(o: YtLibraryOptions) {
     this.musicDir = o.musicDir;
-    this.mode = o.mode ?? (process.env.SALON_YT_MODE === "stream" ? "stream" : "download");
+    this.mode = o.mode ?? (process.env.SALON_YT_MODE === "stream" || process.env.SALON_YT_MODE === "download" ? process.env.SALON_YT_MODE : "auto");
     this.binDir = o.binDir ?? join(o.musicDir, "..", "bin");
     this.exec = o.exec ?? ((f, a, opts) => execP(f, a, { ...opts, encoding: "utf8" }) as Promise<{ stdout: string }>);
     this.fetchImpl = o.fetch ?? ((...a) => fetch(...a));
@@ -81,14 +84,14 @@ export class YoutubeLibrary {
   }
 
   /** Mode « stream » : adresse du flux audio de la vidéo (résolue par yt-dlp, gardée 15 min), relayée par le serveur. Aucun fichier écrit. */
-  async stream(id: string, force = false): Promise<{ url: string; headers: Record<string, string> }> {
+  async stream(id: string, force = false, attempts = 3): Promise<{ url: string; headers: Record<string, string> }> {
     if (!YT_ID.test(id)) throw new YtLibraryError("bad_id");
     await this.slot();
     try {
       const bin = await this.binary();
       // YouTube renvoie parfois une adresse de flux refusée (403) : on la teste d'une requête d'un octet et on la résout à nouveau (3 essais).
       let last = "resolve_failed";
-      for (let attempt = 0; attempt < 3; attempt++) {
+      for (let attempt = 0; attempt < attempts; attempt++) {
         const v = await resolveYoutube(id, force || attempt > 0, Date.now(), bin);
         try {
           const probe = await this.fetchImpl(v.url, { headers: { ...v.headers, range: "bytes=0-0" }, signal: AbortSignal.timeout(15_000) });
