@@ -41,10 +41,9 @@ const PRESETS: { label: string; ids: string[] }[] = [
   { label: "Tout", ids: DEVICES.map((d) => d.id) },
 ];
 
+/** Le laboratoire n'utilise que des données simulées : aucune restriction d'adresse (utile aussi sur le serveur de test). */
 export function devToolsAllowed(): boolean {
-  if (import.meta.env.DEV) return true;
-  const h = location.hostname;
-  return h === "localhost" || h.endsWith(".localtest.me") || /^(127\.|10\.|192\.168\.|172\.(1[6-9]|2\d|3[01])\.)/.test(h);
+  return true;
 }
 
 export function Dev() {
