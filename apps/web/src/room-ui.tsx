@@ -9,6 +9,7 @@ import { GameView } from "./pages/GameView";
 import { StageRoom, fz, gameLabel, quizThemeRows, u, useChoosing, type ThemeItem } from "./display";
 import { ConfirmModal, useDialog } from "./Modal";
 import { QuizHostControls, QuizSetup, QuizSettings, quizStatus, tq, useQuizOptions, type QuizViewData } from "./pages/QuizView";
+import { WhoHostControls } from "./pages/WhoIsMostView";
 import { BlindHostControls, BlindSetup, blindStatus, blindThemeCount, blindThemeLabel, useBlindOptions } from "./pages/BlindTestView";
 import { t, tb } from "./i18n";
 
@@ -582,6 +583,7 @@ export function AdminPanel({ view, wide }: { view: RoomView; wide?: boolean }) {
         )}
         {view.phase === "playing" && view.game?.id === "quiz" && <HostQuizControls view={view} />}
         {view.phase === "playing" && view.game?.id === "blindtest" && <BlindHostControls view={view} wide />}
+        {view.phase === "playing" && view.game?.id === "whoismost" && <WhoHostControls view={view} wide />}
         {view.phase !== "lobby" && <MoreMenu view={view} />}
         {view.phase === "playing" && (
           <button type="button" onClick={() => conn.send({ t: "host.lobby" })} aria-label={t.backToLobby} title={t.backToLobby} className="d-icon" style={{ order: -1 }}><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#F6F3FF" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="M4 11l8-7 8 7" /><path d="M6 10v10h12V10" /></svg></button>
@@ -608,6 +610,7 @@ export function AdminPanel({ view, wide }: { view: RoomView; wide?: boolean }) {
       )}
       {view.phase === "playing" && view.game?.id === "quiz" && <QuizHostControls view={view} />}
       {view.phase === "playing" && view.game?.id === "blindtest" && <BlindHostControls view={view} />}
+      {view.phase === "playing" && view.game?.id === "whoismost" && <WhoHostControls view={view} />}
       {view.phase === "playing" && (
         <button onClick={() => conn.send({ t: "host.lobby" })} className={`btn-ghost ${btn}`}>{t.backToLobby}</button>
       )}

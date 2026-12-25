@@ -199,6 +199,9 @@ importers:
       '@salon/game-quiz':
         specifier: workspace:*
         version: link:../../packages/games/quiz
+      '@salon/game-whoismost':
+        specifier: workspace:*
+        version: link:../../packages/games/whoismost
       hono:
         specifier: ^4.6.0
         version: 4.13.27
@@ -227,6 +230,9 @@ importers:
       '@salon/game-quiz':
         specifier: workspace:*
         version: link:../../packages/games/quiz
+      '@salon/game-whoismost':
+        specifier: workspace:*
+        version: link:../../packages/games/whoismost
       qrcode:
         specifier: ^1.5.4
         version: 1.5.4
@@ -278,6 +284,12 @@ importers:
         version: link:../../core
 
   packages/games/quiz:
+    dependencies:
+      '@salon/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/games/whoismost:
     dependencies:
       '@salon/core':
         specifier: workspace:*

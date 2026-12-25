@@ -1,0 +1,231 @@
+import { useState } from "react";
+import type { RoomView } from "@salon/core";
+import { conn } from "../net";
+import { tw } from "../i18n";
+import { Avatar } from "../avatar";
+import { Timer } from "../Timer";
+import { PhoneWait } from "./QuizView";
+
+/** Ce que « Qui est le plus… ? » envoie à chaque rôle (voir `whoIsMostGame.view`). Jamais les votes individuels. */
+export interface WhoViewData {
+  phase: "vote" | "results" | "done";
+  index: number; mode: "kids" | "normal" | "spicy"; question: string;
+  startedAt: number; endsAt: number; voteSeconds: number; allowSkip: boolean;
+  skips: number; voted: number; total: number; candidates: string[];
+  top?: { rank: number; playerId: string; votes: number }[];
+  iVoted?: boolean; myVote?: string | null; iSkipped?: boolean;
+  votedIds?: string[];
+}
+
+const dataOf = (view: RoomView) => view.game?.view as WhoViewData | undefined;
+const display: React.CSSProperties = { fontFamily: "'Bricolage Grotesque', system-ui, sans-serif" };
+const MEDAL = ["#FFD23D", "#C9D1E8", "#E49B5B"];
+const nameOf = (view: RoomView, id: string) => view.players.find((p) => p.playerId === id);
+const votesLabel = (n: number) => (n === 1 ? tw.votesOne : tw.votesMany).replace("{n}", String(n));
+const buzz = (ms = 25) => { try { navigator.vibrate?.(ms); } catch { /* non supporté */ } };
+
+/** Texte d'état (barre du bas de l'écran principal, annonces). */
+export function whoStatus(view: RoomView): string | null {
+  const g = dataOf(view);
+  if (!g) return null;
+  if (g.phase === "vote") return tw.waitVotes.replace("{n}", String(g.voted)).replace("{total}", String(g.total));
+  if (g.phase === "results") return tw.statusResults;
+  return null;
+}
+
+function WhoTimer({ g, variant }: { g: WhoViewData; variant: "ring" | "pill" | "bar" }) {
+  if (g.phase === "vote" && g.endsAt <= 0) return null; // sans limite de temps
+  const total = g.phase === "results" ? Math.max(1, g.endsAt - g.startedAt) : g.voteSeconds * 1000;
+  return <Timer endsAt={g.endsAt} totalMs={total} active={g.phase !== "done"} tone={g.phase === "vote" ? "active" : "passive"} variant={variant} />;
+}
+
+/** Top 3 : podium (écran principal) ou liste (téléphone). Seulement rang, joueur et nombre de votes. */
+function TopList({ view, g, big }: { view: RoomView; g: WhoViewData; big?: boolean }) {
+  const top = g.top ?? [];
+  if (top.length === 0) return <p className="font-display text-2xl font-extrabold text-soft" role="status">{tw.nobody}</p>;
+  return (
+    <ol className="m-0 flex w-full list-none flex-col items-stretch gap-[min(1rem,2dvh)] p-0" style={{ maxWidth: big ? "min(46rem,90vw)" : undefined }} aria-label={tw.results}>
+      {top.map((r) => {
+        const p = nameOf(view, r.playerId);
+        const mine = r.playerId === view.you.playerId;
+        return (
+          <li key={r.playerId} className="flex items-center gap-4 rounded-[1.25rem] bg-card px-4 py-3" style={{ borderLeft: `.6rem solid ${MEDAL[r.rank - 1]}`, minHeight: big ? "clamp(4.5rem,11vh,8rem)" : undefined }}>
+            <span aria-hidden className="grid shrink-0 place-items-center rounded-full font-display text-xl font-extrabold text-ink" style={{ ...display, width: big ? "clamp(2.5rem,6vh,4.5rem)" : "2.25rem", height: big ? "clamp(2.5rem,6vh,4.5rem)" : "2.25rem", background: MEDAL[r.rank - 1], fontSize: big ? "clamp(1.25rem,3.4vh,2.4rem)" : undefined }}>{r.rank}</span>
+            <Avatar seed={p?.avatar ?? r.playerId} size={big ? 64 : 44} />
+            <span className="min-w-0 flex-1 truncate font-display font-extrabold" style={{ ...display, fontSize: big ? "clamp(1.4rem,4vh,3rem)" : "1.25rem" }}>{p?.pseudo ?? "?"}{mine && <span className="ml-2 text-base font-bold text-soft">({tw.you})</span>}</span>
+            <span className="shrink-0 font-display font-extrabold text-lime" style={{ ...display, fontSize: big ? "clamp(1.2rem,3.4vh,2.4rem)" : "1.125rem" }}>{votesLabel(r.votes)}</span>
+          </li>
+        );
+      })}
+    </ol>
+  );
+}
+
+function PhoneWho({ view, g }: { view: RoomView; g: WhoViewData }) {
+  const me = view.you.playerId;
+  const isPlayer = g.iVoted !== undefined;
+  const [sent, setSent] = useState<string | null>(null); // anti double-appui
+  const open = isPlayer && g.phase === "vote" && !g.iVoted && !sent;
+  const counter = `${tw.question} ${g.index + 1}`;
+  const pickTarget = (id: string) => {
+    if (!open) return;
+    setSent(id); buzz();
+    conn.send({ t: "play.act", name: "vote", data: { target: id } });
+  };
+  const header = <><p className="text-base font-bold text-soft">{counter}</p><h1 className="break-words font-display text-[clamp(1.4rem,4.2dvh,1.9rem)] font-extrabold leading-[1.15]">{g.question}</h1></>;
+  let body: React.ReactNode, announce = g.question;
+  if (g.phase === "results") {
+    announce = `${tw.results}. ${g.question}`;
+    body = <><p className="font-display text-xl font-extrabold text-lime">{tw.results}</p><TopList view={view} g={g} /></>;
+  } else if (!isPlayer) {
+    body = <PhoneWait />;
+  } else if (g.iVoted || sent) {
+    announce = tw.voted;
+    body = (
+      <div className="flex min-h-0 flex-1 flex-col items-center justify-center gap-3 text-center">
+        <Avatar seed={nameOf(view, g.myVote ?? sent ?? "")?.avatar ?? "x"} size={96} />
+        <h2 className="font-display text-3xl font-extrabold text-lime">{tw.voted}</h2>
+        <p className="text-lg text-soft">{tw.votedSub}</p>
+        <p className="font-bold">{tw.waitVotes.replace("{n}", String(g.voted)).replace("{total}", String(g.total))}</p>
+      </div>
+    );
+  } else {
+    body = (
+      <>
+        <p className="text-sm text-soft">{tw.voteFor}</p>
+        <div className="grid min-h-0 flex-1 auto-rows-min grid-cols-2 content-start gap-[clamp(.4rem,1.6dvh,.9rem)] overflow-y-auto p-1" role="group" aria-label={tw.voteFor}>
+          {g.candidates.filter((id) => id !== me).map((id) => {
+            const p = nameOf(view, id);
+            return (
+              <button key={id} type="button" disabled={!open} onClick={() => pickTarget(id)} className="flex min-h-[3.75rem] items-center gap-2.5 rounded-[1.1rem] bg-card px-2.5 py-2 text-left font-bold active:scale-[.98] disabled:opacity-50">
+                <Avatar seed={p?.avatar ?? id} size={44} />
+                <span className="min-w-0 flex-1 truncate font-display text-lg font-extrabold">{p?.pseudo ?? "?"}</span>
+              </button>
+            );
+          })}
+        </div>
+      </>
+    );
+  }
+  const canSkip = isPlayer && g.phase === "vote" && g.allowSkip && !g.iVoted && !sent;
+  return (
+    <div className="flex min-h-full w-full flex-1 flex-col gap-3">
+      <p className="sr-only" role="status" aria-live="polite">{announce}</p>
+      {g.phase === "vote" && isPlayer && !g.iVoted && !sent && <WhoTimer g={g} variant="bar" />}
+      {header}
+      {body}
+      {canSkip && (g.iSkipped
+        ? <p className="text-center text-sm text-soft">{tw.passed.replace("{n}", String(g.skips)).replace("{total}", String(g.total))}</p>
+        : <button type="button" className="btn-ghost shrink-0 self-center px-5 py-2.5" onClick={() => conn.send({ t: "play.act", name: "skip" })}>{tw.pass}</button>)}
+    </div>
+  );
+}
+
+function BigWho({ view, g }: { view: RoomView; g: WhoViewData }) {
+  const voted = new Set(g.votedIds ?? []);
+  return (
+    <div className="flex min-h-full w-full flex-1 flex-col items-center justify-center gap-[2.5vh] px-[4vw] text-center">
+      <p className="sr-only" role="status" aria-live="polite">{g.phase === "vote" ? g.question : `${tw.results}. ${g.question}`}</p>
+      <p className="m-0 font-display font-bold text-soft" style={{ ...display, fontSize: "clamp(1rem,2.6vh,2rem)" }}>{tw.question} {g.index + 1}</p>
+      <h1 className="m-0 max-w-[min(90vw,70rem)] font-extrabold leading-[1.1]" style={{ ...display, fontSize: g.phase === "vote" ? "clamp(2rem,7.5vh,6rem)" : "clamp(1.5rem,4.5vh,3.5rem)" }}>{g.question}</h1>
+      {g.phase === "vote" && (
+        <>
+          <WhoTimer g={g} variant="ring" />
+          <ul className="m-0 flex max-w-[92vw] list-none flex-wrap items-start justify-center gap-[2vh] p-0" aria-label={tw.waitVotes.replace("{n}", String(g.voted)).replace("{total}", String(g.total))}>
+            {g.candidates.map((id) => {
+              const p = nameOf(view, id);
+              const done = voted.has(id);
+              return (
+                <li key={id} className="flex flex-col items-center gap-1" style={{ opacity: done ? 1 : .55, width: "clamp(5rem,11vh,9rem)" }}>
+                  <span className="relative"><Avatar seed={p?.avatar ?? id} size={72} />{done && <span aria-hidden className="absolute -right-1 -top-1 grid h-7 w-7 place-items-center rounded-full bg-lime text-sm font-extrabold text-ink">✓</span>}</span>
+                  <span className="w-full truncate font-bold" style={{ fontSize: "clamp(.9rem,2.2vh,1.6rem)" }}>{p?.pseudo ?? "?"}</span>
+                </li>
+              );
+            })}
+          </ul>
+          <p className="m-0 font-display font-extrabold text-lime" style={{ ...display, fontSize: "clamp(1.1rem,3vh,2.4rem)" }}>{tw.waitVotes.replace("{n}", String(g.voted)).replace("{total}", String(g.total))} · {tw.anonymous}</p>
+        </>
+      )}
+      {g.phase === "results" && <><TopList view={view} g={g} big /><WhoTimer g={g} variant="bar" /></>}
+    </div>
+  );
+}
+
+/** `big` = écran principal ; sinon téléphone. */
+export function WhoIsMostView({ view, big }: { view: RoomView; big?: boolean; timerSlot?: HTMLElement | null }) {
+  const g = dataOf(view);
+  if (!g) return null;
+  return big ? <BigWho view={view} g={g} /> : <PhoneWho view={view} g={g} />;
+}
+
+// ---- Réglages avant le lancement (hôte) ----------------------------------------------------------------------------------------------
+export interface WhoOptions { mode: "kids" | "normal" | "spicy"; voteSeconds: number; allowSkip: boolean }
+
+export function useWhoOptions() {
+  const [mode, setMode] = useState<WhoOptions["mode"]>("normal");
+  const [voteSeconds, setVoteSeconds] = useState(20);
+  const [allowSkip, setAllowSkip] = useState(true);
+  const options: WhoOptions = { mode, voteSeconds, allowSkip };
+  return { mode, setMode, voteSeconds, setVoteSeconds, allowSkip, setAllowSkip, options };
+}
+
+export const whoModeLabel = (m: WhoOptions["mode"]) => (m === "kids" ? tw.kids : m === "spicy" ? tw.spicy : tw.normal);
+
+const MODES: { id: WhoOptions["mode"]; name: string; sub: string; emoji: string; color: string }[] = [
+  { id: "kids", name: tw.kids, sub: tw.kidsSub, emoji: "🧸", color: "#3DDCFF" },
+  { id: "normal", name: tw.normal, sub: tw.normalSub, emoji: "😄", color: "#FFB43D" },
+  { id: "spicy", name: tw.spicy, sub: tw.spicySub, emoji: "🌶️", color: "#FF5C9D" },
+];
+
+/** Mode, durée du vote et option « passer » (tuiles). `full` = plein écran téléphone. */
+export function WhoSetup({ o, full, players }: { o: ReturnType<typeof useWhoOptions>; full?: boolean; players?: number }) {
+  const chip = (on: boolean) => `min-h-11 rounded-full px-4 py-2 font-bold ${on ? "bg-lime text-ink" : "bg-card text-[#F6F3FF]"}`;
+  return (
+    <div className={full ? "flex min-h-0 flex-1 flex-col gap-4 overflow-y-auto text-left" : "grid w-full max-w-3xl gap-4 text-left"}>
+      <div role="radiogroup" aria-label={tw.mode} className="flex flex-wrap gap-3 p-1">
+        {MODES.map((m) => (
+          <button key={m.id} type="button" role="radio" aria-checked={o.mode === m.id} onClick={() => o.setMode(m.id)}
+            className={`relative flex h-[86px] w-[156px] shrink-0 flex-col justify-center overflow-hidden rounded-[18px] px-3.5 text-left ${o.mode === m.id ? "text-ink ring-2 ring-[#F6F3FF]" : "text-[#F6F3FF]"}`}
+            style={{ background: o.mode === m.id ? "#C6FF3D" : `linear-gradient(135deg, ${m.color}66 0%, #271E5E 70%)` }}>
+            <span aria-hidden className="absolute -bottom-3.5 -right-1.5 -rotate-12 text-[60px] leading-none opacity-95">{m.emoji}</span>
+            <span className="relative max-w-[70%] font-display text-[18px] font-extrabold leading-[1.1]">{m.name}</span>
+            <span className="relative max-w-[75%] text-xs font-bold opacity-80">{m.sub}</span>
+          </button>
+        ))}
+      </div>
+      {o.mode === "spicy" && <p role="note" className="text-base font-bold text-pink">{tw.spicyWarn}</p>}
+      <div className="flex flex-col gap-2">
+        <span className="font-bold text-soft">{tw.voteTime}</span>
+        <div role="radiogroup" aria-label={tw.voteTime} className="flex flex-wrap gap-2">
+          {[10, 20, 30, 0].map((n) => <button key={n} type="button" role="radio" aria-checked={o.voteSeconds === n} onClick={() => o.setVoteSeconds(n)} className={chip(o.voteSeconds === n)}>{n === 0 ? tw.noLimit : tw.seconds.replace("{n}", String(n))}</button>)}
+        </div>
+      </div>
+      <label className="flex min-h-11 items-center gap-3 font-bold">
+        <input type="checkbox" checked={o.allowSkip} onChange={(e) => o.setAllowSkip(e.target.checked)} className="h-5 w-5 accent-[#C6FF3D]" />
+        {tw.allowSkip}
+      </label>
+      {players !== undefined && players < 3 && <p role="status" className="font-bold text-orange-300">{tw.minPlayers}</p>}
+    </div>
+  );
+}
+
+/** Boutons de l'hôte pendant la partie : clore le vote, autre question, question suivante, terminer. */
+export function WhoHostControls({ view, wide }: { view: RoomView; wide?: boolean }) {
+  const g = dataOf(view);
+  if (!g || g.phase === "done") return null;
+  const ghost = wide ? "d-ghost" : "btn-ghost px-5 py-3 text-lg", lime = wide ? "d-lime" : "btn-lime px-5 py-3 text-lg";
+  const order = wide ? { order: 1 } : undefined;
+  const cmd = (name: string) => () => conn.send({ t: "host.cmd", name });
+  return g.phase === "vote" ? (
+    <>
+      <button type="button" onClick={cmd("skip")} className={lime} style={order}>{tw.closeVote} ›</button>
+      <button type="button" onClick={cmd("newquestion")} className={ghost} style={order}>{tw.otherQuestion}</button>
+      <button type="button" onClick={cmd("end")} className={ghost} style={order}>{tw.endGame}</button>
+    </>
+  ) : (
+    <>
+      <button type="button" onClick={cmd("skip")} className={lime} style={order}>{tw.nextQuestion} ›</button>
+      <button type="button" onClick={cmd("end")} className={ghost} style={order}>{tw.endGame}</button>
+    </>
+  );
+}
