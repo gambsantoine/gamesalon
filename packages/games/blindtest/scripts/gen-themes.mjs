@@ -22,7 +22,7 @@ const themes = files.map((f) => {
 const slug = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
 const hash = (s) => { let h = 2166136261; for (const c of s) { h ^= c.codePointAt(0); h = Math.imul(h, 16777619); } return h >>> 0; };
 const rngOf = (seed) => { let a = hash(seed) || 1; return () => { a = (a + 0x6d2b79f5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; };
-const RESERVED = new Set(["id", "titre", "youtube", "refrain", "debut", "duree", "question"]);
+const RESERVED = new Set(["id", "titre", "youtube", "refrain", "debut", "duree", "question", "demande", "reponse", "fausses"]);
 const QUESTIONS = {
   film: "De quel film vient ce morceau ?", dessin_anime: "De quel dessin animé vient ce morceau ?", serie: "De quelle série vient ce morceau ?",
   jeu: "De quel jeu vient ce morceau ?", album: "De quel album vient ce morceau ?",
@@ -55,7 +55,7 @@ function fromLibrary(entry, file) {
     if (!m.titre) throw new Error(`${where} : "titre" manquant`);
     const key = Object.keys(m).find((k) => !RESERVED.has(k));
     const second = key ? String(m[key]).trim() : "";
-    return { n, where, key, title: String(m.titre).trim(), second, id: ytId(m.youtube, where), start: timecode(m.debut, where), chorus: timecode(m.refrain, where), seconds: timecode(m.duree, where), question: m.question };
+    return { n, where, key, title: String(m.titre).trim(), second, id: ytId(m.youtube, where), start: timecode(m.debut, where), chorus: timecode(m.refrain, where), seconds: timecode(m.duree, where), question: m.question, demande: m.demande, reponse: m.reponse, fausses: m.fausses };
   });
   const tracks = [];
   for (const it of items) {
@@ -67,18 +67,29 @@ function fromLibrary(entry, file) {
     const titleOk = fits(it.title) && items.filter((o) => o.title.toLowerCase() === it.title.toLowerCase()).length === 1;
     const secondOk = fits(it.second);
     let ask = wantSecond ? "artist" : "title";
+    if (it.demande !== undefined) {
+      if (!["titre", "info"].includes(it.demande)) throw new Error(`${it.where} : "demande" vaut "titre" ou "info"`);
+      ask = it.demande === "titre" ? "title" : "artist";
+    } else
     if (ask === "artist" && !secondOk) ask = "title";
-    if (ask === "title" && !titleOk) ask = "artist";
-    if (ask === "artist" && !secondOk) ask = "title";
-    const answer = ask === "title" ? it.title : it.second;
+    if (it.demande === undefined) {
+      if (ask === "title" && !titleOk) ask = "artist";
+      if (ask === "artist" && !secondOk) ask = "title";
+    }
+    const answer = String(it.reponse ?? (ask === "title" ? it.title : it.second)).trim();
     if (!fits(answer)) { warnings.push(`${it.where} : ignoré (titre et 2e information dépassent ${CHOICE_MAX} caractères)`); continue; }
     const pool = [...new Set(items.filter((o) => o !== it).map((o) => (ask === "title" ? o.title : o.second)).filter((s) => fits(s) && s.toLowerCase() !== answer.toLowerCase()))];
-    if (pool.length < 3) { warnings.push(`${it.where} : ignoré (pas assez de mauvaises réponses possibles)`); continue; }
+    // Fausses réponses écrites à la main (« fausses ») : utilisées d'abord ; le reste est tiré parmi les autres morceaux du thème.
+    const given = [...new Set((Array.isArray(it.fausses) ? it.fausses : []).map((x) => String(x).trim()).filter((x) => x && x.toLowerCase() !== answer.toLowerCase()))];
+    for (const g of given) if (!fits(g)) throw new Error(`${it.where} : fausse réponse « ${g} » trop longue (> ${CHOICE_MAX} caractères)`);
     const wrong = [];
-    while (wrong.length < 3) wrong.push(pool.splice(Math.floor(rnd() * pool.length), 1)[0]);
+    while (wrong.length < 3 && given.length) wrong.push(given.splice(Math.floor(rnd() * given.length), 1)[0]);
+    const rest = pool.filter((x) => !wrong.some((w) => w.toLowerCase() === x.toLowerCase()));
+    if (wrong.length + rest.length < 3) { warnings.push(`${it.where} : ignoré (pas assez de mauvaises réponses possibles)`); continue; }
+    while (wrong.length < 3) wrong.push(rest.splice(Math.floor(rnd() * rest.length), 1)[0]);
     const pos = Math.floor(rnd() * 4);
     const choices = [...wrong]; choices.splice(pos, 0, answer);
-    const q = ask === "artist" ? (it.question ?? entry.question ?? (it.key === "artiste" || it.key === "groupe" ? undefined : QUESTIONS[it.key] ?? "De quoi vient ce morceau ?")) : undefined;
+    const q = it.question ?? (ask === "artist" ? (entry.question ?? (it.key === "artiste" || it.key === "groupe" ? undefined : QUESTIONS[it.key] ?? "De quoi vient ce morceau ?")) : undefined);
     const start = it.start ?? DEFAULT_START;
     const seconds = Math.min(30, Math.max(5, Math.round(it.seconds ?? DEFAULT_SECONDS)));
     tracks.push({

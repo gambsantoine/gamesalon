@@ -30,7 +30,17 @@ Deux formats, assemblés par la même commande :
 - **`youtube`** : lien (`watch?v=`, `youtu.be/`, `shorts/`…) ou identifiant de 11 caractères.
 - **`refrain`** (optionnel) : position du refrain, `"1:05"`, `"0:01:05"` ou `65`. L'hôte a alors le bouton **Aller au refrain** pendant l'écoute.
 - **`debut`** (optionnel, 15 s par défaut) : d'où commence l'écoute. **`duree`** (optionnel, 15 s par défaut, 5 à 30) : durée de l'écoute et du chrono.
-- Les 3 mauvaises réponses sont tirées des autres morceaux du thème (au moins 4 morceaux différents, textes de 30 caractères au plus). Un titre qui revient plusieurs fois (« Générique ») n'est jamais demandé : on demande l'autre information. Les morceaux inutilisables sont signalés à la génération.
+- **Tout contrôler à la main** (tous optionnels, par morceau) :
+
+| Champ | Rôle |
+|---|---|
+| `demande` | `"titre"` ou `"info"` : ce que la question demande (sinon alterné automatiquement) |
+| `question` | texte exact de la question (80 caractères max) |
+| `reponse` | bonne réponse affichée (30 caractères max ; sinon le titre ou la 2e information) |
+| `fausses` | tes mauvaises réponses (30 caractères max) ; s'il en manque pour arriver à 3, elles sont complétées au hasard |
+
+  Au niveau du thème : `categorie`, `emoji`, `hue`, `question` (question par défaut). Un exemple qui utilise **tous** les champs : `content/exemples/exemple-complet.json` ; le schéma `content/schema.json` donne l'autocomplétion dans l'éditeur (`"$schema": "../schema.json"`).
+- Sinon, les 3 mauvaises réponses sont tirées des autres morceaux du thème (au moins 4 morceaux différents, textes de 30 caractères au plus). Un titre qui revient plusieurs fois (« Générique ») n'est jamais demandé : on demande l'autre information. Les morceaux inutilisables sont signalés à la génération.
 - Le fichier d'origine `{ "theme", "nombre"?, "musiques": [{ "id"?, "titre", "film", "youtube" }] }` fonctionne tel quel.
 
 Après toute modification : `corepack pnpm --filter @salon/game-blindtest gen:themes` puis `corepack pnpm exec vitest run`.

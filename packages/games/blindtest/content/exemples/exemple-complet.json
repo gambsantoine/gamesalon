@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema.json",
+  "themes": [
+    {
+      "theme": "Exemple complet",
+      "emoji": "🧪",
+      "hue": 150,
+      "categorie": "Exemples",
+      "question": "De quel film vient ce morceau ?",
+      "musiques": [
+        {
+          "titre": "Hakuna Matata",
+          "film": "Le Roi Lion",
+          "youtube": "https://youtu.be/D6h-RxIP7wM",
+          "debut": "0:20",
+          "duree": 20,
+          "refrain": "0:52",
+          "demande": "info",
+          "question": "Dans quel film chante-t-on Hakuna Matata ?",
+          "reponse": "Le Roi Lion",
+          "fausses": ["Tarzan", "Mulan", "Aladdin"]
+        }
+      ]
+    }
+  ]
+}
