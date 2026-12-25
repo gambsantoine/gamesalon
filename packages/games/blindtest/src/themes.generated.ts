@@ -2278,6 +2278,36 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "question": "De quel dessin animé vient ce morceau ?"
       },
       {
+        "id": "des031",
+        "title": "Générique",
+        "artist": "Tic et Tac",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Les Chevaliers du Zodiaque"
+          },
+          {
+            "text": "Tic et Tac"
+          },
+          {
+            "text": "Dora l'exploratrice"
+          },
+          {
+            "text": "Yu-Gi-Oh!"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "-BV3W5YL8lA"
+        },
+        "start": 15,
+        "question": "De quel dessin animé vient ce morceau ?"
+      },
+      {
         "id": "des032",
         "title": "Générique",
         "artist": "Les Gummi",

@@ -15,7 +15,7 @@ export const THEME_META: { id: string; name: string; emoji: string; hue: number;
     "emoji": "🐭",
     "hue": 45,
     "category": "Films & séries",
-    "count": 45
+    "count": 46
   },
   {
     "id": "films",

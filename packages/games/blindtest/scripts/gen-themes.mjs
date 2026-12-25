@@ -69,7 +69,7 @@ function fromLibrary(entry, file) {
     const wantSecond = it.n % 2 === 1;
     // Un titre qui revient plusieurs fois dans le thème (ex. « Générique ») ne peut pas être une bonne réponse : on demande la 2e information.
     const titleOk = fits(it.title) && items.filter((o) => o.title.toLowerCase() === it.title.toLowerCase()).length === 1;
-    const secondOk = fits(it.second);
+    const secondOk = fits(it.reponse ?? it.second); // « reponse » écrite à la main : valable même si la 2e information est trop longue
     let ask = wantSecond ? "artist" : "title";
     if (it.demande !== undefined) {
       if (!["titre", "info"].includes(it.demande)) throw new Error(`${it.where} : "demande" vaut "titre" ou "info"`);
@@ -98,7 +98,7 @@ function fromLibrary(entry, file) {
     const seconds = Math.min(30, Math.max(5, Math.round(it.seconds ?? DEFAULT_SECONDS)));
     tracks.push({
       id: `${id.slice(0, 3)}${String(it.n + 1).padStart(3, "0")}`,
-      title: it.title, artist: it.second || it.title, ask,
+      title: ask === "title" ? answer : it.title, artist: ask === "artist" ? answer : it.second || it.title, ask, // la bonne réponse écrite à la main est aussi ce qui s'affiche à la révélation
       choices: choices.map((text) => ({ text })), correct: [pos], seconds,
       source: it.source, ...(start ? { start } : {}), ...(it.chorus !== undefined ? { chorus: it.chorus } : {}), ...(q ? { question: q } : {}),
     });
