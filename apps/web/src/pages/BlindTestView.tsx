@@ -76,6 +76,7 @@ function useAudioDeck(g: BlindViewData, enabled: boolean) {
     el.addEventListener("ended", onEnd);
     el.addEventListener("error", onErr);
     el.preload = "auto";
+    el.volume = 1; // plein volume (le réglage système reste au joueur)
     el.src = src;
     el.load();
     return () => {

@@ -1,4 +1,4 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 import { shouldVibrateOnOpen, soundsFor, type SoundSnap } from "./sound";
 
 const s = (o: Partial<SoundSnap> = {}): SoundSnap => ({ quiz: true, roomPhase: "playing", qkey: "q1#0", phase: "intro", endsAt: 0, seconds: 20, verdict: "neutral", first: false, ...o });
@@ -48,5 +48,28 @@ describe("vibration d'ouverture", () => {
     expect(shouldVibrateOnOpen(null, "question", true)).toBe(false);
     expect(shouldVibrateOnOpen("question", "question", true)).toBe(false);
     expect(shouldVibrateOnOpen("question", "reveal", true)).toBe(false);
+  });
+});
+
+describe("bus audio maître", () => {
+  it("gain maître élevé + limiteur réglé, relié à la sortie", async () => {
+    const { createMasterBus, BUS, SOUNDS } = await import("./soundSynth");
+    const param = () => ({ value: 0 });
+    const node = () => ({ connect: vi.fn() });
+    const ctx = {
+      destination: {},
+      createBiquadFilter: () => ({ ...node(), type: "", frequency: param() }),
+      createGain: () => ({ ...node(), gain: param() }),
+      createDynamicsCompressor: () => ({ ...node(), threshold: param(), knee: param(), ratio: param(), attack: param(), release: param() }),
+    } as unknown as BaseAudioContext;
+    const bus = createMasterBus(ctx);
+    expect(bus.master.gain.value).toBe(BUS.masterGain);
+    expect(BUS.masterGain).toBeGreaterThan(1);
+    expect(bus.limiter.threshold.value).toBeLessThanOrEqual(-3);
+    expect(bus.limiter.ratio.value).toBeGreaterThanOrEqual(12);
+    expect(bus.limiter.knee.value).toBe(0);
+    expect(bus.limiter.connect).toHaveBeenCalled();
+    expect(BUS.ceiling).toBeLessThan(1);
+    for (const notes of Object.values(SOUNDS)) for (const n of notes) expect(n.f).toBeGreaterThanOrEqual(600);
   });
 });
