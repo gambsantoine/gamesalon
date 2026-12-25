@@ -222,6 +222,37 @@ export function EmojiBar({ flat, count }: { flat?: boolean; count?: number }) {
   );
 }
 
+/** Téléphone : un seul bouton « Réactions » (au lieu du bandeau d'emojis) qui ouvre toutes les réactions dans une bulle. */
+export function ReactionsMenu() {
+  const [open, setOpen] = useState(false);
+  const ref = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!open) return;
+    const onDoc = (e: Event) => { if (!ref.current?.contains(e.target as Node)) setOpen(false); };
+    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") { setOpen(false); ref.current?.querySelector("button")?.focus(); } };
+    document.addEventListener("pointerdown", onDoc);
+    document.addEventListener("keydown", onKey);
+    return () => { document.removeEventListener("pointerdown", onDoc); document.removeEventListener("keydown", onKey); };
+  }, [open]);
+  return (
+    <div ref={ref} className="relative flex justify-end">
+      <button type="button" onClick={() => setOpen((o) => !o)} aria-expanded={open} aria-haspopup="true"
+        className="flex h-11 items-center gap-2 rounded-full bg-card px-4 text-[15px] font-bold active:scale-95">
+        <span aria-hidden className="text-[22px] leading-none">😊</span>{t.reactions}
+      </button>
+      {open && (
+        <div role="group" aria-label={t.reactions}
+          className="absolute bottom-[calc(100%+.5rem)] right-0 z-40 grid w-[min(20rem,92vw)] grid-cols-5 gap-1 rounded-3xl bg-[#271E5E] p-2 shadow-[0_0_0_3px_#3A2F82]">
+          {REACTIONS.map((e) => (
+            <button key={e} type="button" aria-label={`${t.react} ${e}`} onClick={() => { conn.send({ t: "emoji", emoji: e }); setOpen(false); }}
+              className="h-12 rounded-xl text-[26px] hover:bg-card active:scale-90">{e}</button>
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}
+
 /** Modale de l'hôte en 2 étapes : « 1 Jeu » puis « 2 Réglages » (maquettes HostChoixJeu / HostReglages). */
 function HostWizard({ view, quiz, onClose, phone }: { view: RoomView; quiz: ReturnType<typeof useQuizOptions>; onClose: () => void; phone?: boolean }) {
   const [step, setStep] = useState<1 | 2>(1);

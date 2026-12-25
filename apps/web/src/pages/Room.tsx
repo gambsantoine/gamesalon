@@ -3,7 +3,7 @@ import { conn, device, store, useNet } from "../net";
 import { GameView } from "./GameView";
 import { Avatar, loadProfile, ProfileForm, saveProfile, type Profile } from "../avatar";
 import { NavBar } from "../NavBar";
-import { AdminPanel, DisplayRoom, EmojiBar, PhaseBanner, Results, useWide } from "../room-ui";
+import { AdminPanel, DisplayRoom, PhaseBanner, ReactionsMenu, Results, useWide } from "../room-ui";
 import { ConfirmModal } from "../Modal";
 import { navigate } from "../main";
 import { t, tb } from "../i18n";
@@ -108,7 +108,7 @@ export function Room({ id }: { id?: string }) {
     return (
       <DisplayRoom view={view} status={status}>
         {isHost ? <AdminPanel view={view} wide /> : <span />}
-        {animator ? <span /> : <EmojiBar flat />}
+        {animator ? <span /> : <ReactionsMenu />}
         {leaveButton("d-pinkline", view.phase !== "results")}
       </DisplayRoom>
     );
@@ -136,7 +136,7 @@ export function Room({ id }: { id?: string }) {
         {playing && (
           <div className="flex min-h-11 shrink-0 items-center justify-between gap-2">
             <div className="flex min-w-0 items-center gap-2.5">
-              <span className="shrink-0 rounded-full ring-[3px] ring-lime"><Avatar seed={profile.avatar} size={44} /></span>
+              <span className="inline-flex shrink-0 overflow-hidden rounded-full leading-none ring-[3px] ring-lime"><Avatar seed={profile.avatar} size={44} /></span>
               <span className="chip-room min-w-0 truncate whitespace-nowrap text-sm" style={{ padding: "6px 12px" }}>{t.roomLabel} {view.code}</span>
             </div>
             <div className="flex shrink-0 items-center gap-1">
@@ -178,9 +178,9 @@ export function Room({ id }: { id?: string }) {
           <p>{t.quitGameText}</p>
         </ConfirmModal>
       )}
-      <div className={`shrink-0 border-t-2 border-card px-4 ${playing ? "pt-2.5" : "pt-2"}`} style={{ paddingBottom: `max(${playing ? "1rem" : hostLobby ? ".625rem" : ".75rem"}, env(safe-area-inset-bottom))` }}>
+      <div className="shrink-0 border-t-2 border-card px-4 pt-1.5" style={{ paddingBottom: "max(.5rem, env(safe-area-inset-bottom))" }}>
         {hostLobby && <div className="pb-2 pt-1.5"><HostLobbyActions view={view} onPickGame={() => setHostStep("games")} onClose={() => setConfirmClose(true)} /></div>}
-        <EmojiBar flat count={playing ? 6 : undefined} />
+        <ReactionsMenu />
       </div>
     </>,
   );

@@ -55,7 +55,7 @@ export function Avatar({ seed, size = 40, fill }: { seed: string; size?: number;
   return (
     <span aria-hidden className="inline-flex shrink-0 overflow-hidden rounded-full"
       style={fill ? { width: "100%", height: "100%", background: hueColor(a.hue) } : { width: au(size), height: au(size), background: hueColor(a.hue) }}>
-      <img src={`/avatars/${a.id}.png`} alt="" width={size} height={size} draggable={false} className="h-full w-full object-cover" />
+      <img src={`/avatars/${a.id}.png`} alt="" width={size} height={size} draggable={false} className="h-full w-full object-contain p-[7%]" />
     </span>
   );
 }

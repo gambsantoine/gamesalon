@@ -170,7 +170,7 @@ export function ChoiceCard({ i, c, g, big, state, onClick, checked, dense }: {
     <>
       <ShapeIcon i={i} size={big ? 34 : dense ? 20 : 27.5} />
       {g.question.multiple && state !== "reveal" && (
-        <span aria-hidden className={`grid shrink-0 place-items-center rounded border-[3px] border-current ${big ? "h-9 w-9" : "h-7 w-7"} ${checked ? "bg-ink text-[#F6F3FF]" : ""}`}>{checked ? "✓" : ""}</span>
+        <span aria-hidden className={`grid shrink-0 place-items-center rounded border-[3px] border-current ${big ? "h-9 w-9" : dense ? "h-6 w-6 text-sm" : "h-7 w-7"} ${checked ? "bg-ink text-[#F6F3FF]" : ""}`}>{checked ? "✓" : ""}</span>
       )}
       {c.image && <img src={c.image} alt={c.text ?? ""} draggable={false} className={`min-h-0 min-w-0 flex-1 object-contain ${big ? "max-h-full" : "max-h-[min(6rem,10dvh)]"}`} style={{ aspectRatio: "1" }} />}
       {c.text && <span className={`min-w-0 flex-1 text-left font-bold leading-tight ${big ? "text-[clamp(1.2rem,4.2vmin,3.6rem)]" : (dense ? "break-words text-[1rem]" : "break-words text-[1.25rem]")} ${c.image ? "hidden sm:block" : ""}`}>{c.text}</span>}
@@ -356,7 +356,8 @@ function PhoneQuiz({ view, g, timerSlot }: { view: RoomView; g: QuizViewData; ti
     body = <PhoneWait />;
   } else {
     announce = intro ? `${counter}. Lecture de la question.` : `${counter}. Choisis ta réponse.`;
-    const image = q.image && <img src={q.image} alt="" draggable={false} className={`mx-auto min-h-0 ${q.choices.length > 4 ? "max-h-[min(13dvh,9rem)]" : "max-h-[min(24dvh,16rem)]"} shrink rounded-[1.75rem] object-contain`} />;
+    // Pas d'image de question sur téléphone : elle mange la place des réponses (elle reste sur l'écran principal).
+    const image = null;
     body = (
       <>
         <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
@@ -371,7 +372,7 @@ function PhoneQuiz({ view, g, timerSlot }: { view: RoomView; g: QuizViewData; ti
             <TimerBar g={g} part="circle" />
           </div>
         ) : (
-          <div className={`grid min-h-0 flex-1 auto-rows-fr ${q.choices.length > 4 ? "grid-cols-2" : "grid-cols-1"} content-end gap-[clamp(.4rem,2dvh,1.375rem)] landscape:sm:grid-cols-2`}>
+          <div className={`grid min-h-0 flex-1 auto-rows-fr grid-cols-1 content-end gap-[clamp(.35rem,1.6dvh,1.375rem)] landscape:sm:grid-cols-2`}>
             {q.choices.map((c, i) => (
               <ChoiceCard key={i} i={i} c={c} g={g} state="open" dense={q.choices.length > 4} checked={picked.includes(i)} onClick={open ? () => onPick(i) : undefined} />
             ))}
@@ -392,7 +393,7 @@ function PhoneQuiz({ view, g, timerSlot }: { view: RoomView; g: QuizViewData; ti
   const showBar = watching && !waiting && (intro || g.phase === "question" || g.phase === "reveal" || (g.phase === "summary" && (!mainScreen || viewerIsDisplay)));
   const pill = watching && !waiting && (g.phase === "question" || (g.phase === "reveal" && !mainScreen)) ? <TimerBar g={g} part="circle" /> : null;
   return (
-    <div className="flex min-h-full w-full flex-1 flex-col gap-3">
+    <div className="flex min-h-full w-full flex-1 flex-col gap-3 pb-[max(.75rem,env(safe-area-inset-bottom))]">
       <p className="sr-only" role="status" aria-live="polite">{announce}</p>
       {!mainScreen && isPlayer && <SoundToggle className="self-end" />}
       {pill && (timerSlot ? createPortal(pill, timerSlot) : <div className="self-end">{pill}</div>)}

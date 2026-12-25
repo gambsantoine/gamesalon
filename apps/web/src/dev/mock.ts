@@ -64,7 +64,11 @@ export function pickQuestion(seed: number, mode: TextMode): { q: Question; theme
   const r = rng(seed);
   const theme = pick(r, THEMES);
   const base = pick(r, theme.questions);
-  const q: Question = { ...base, choices: base.choices.map((c) => ({ ...c })) };
+  // ?qid=ge5 force une question précise de la banque (ex. à réponses multiples) ; ignoré hors navigateur.
+  const forced = typeof location !== "undefined" ? new URLSearchParams(location.search).get("qid") : null;
+  const forcedQ = forced ? THEMES.flatMap((t) => t.questions).find((x) => x.id === forced) : undefined;
+  const src = forcedQ ?? base;
+  const q: Question = { ...src, choices: src.choices.map((c) => ({ ...c })) };
   if (mode !== "normal") {
     q.text = trunc(`${q.text.replace(/\s*\?$/, "")} ${pick(r, EXTRA)} ?`, mode === "max" ? QUESTION_TEXT_MAX : 110);
     q.choices = q.choices.map((c, i) => c.text !== undefined && (mode === "max" || i % 2 === 0)
