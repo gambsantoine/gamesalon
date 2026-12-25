@@ -134,6 +134,9 @@ export const SCENARIOS = {
   DistPhoneBtReveal: S(PHONE, "TelBtReveal", async (c) => { const w = await distWorld(c, 1); await startBlind(w); await toListen(w); await sleep(200); w.admin.hostCmd("skip"); await waitPhase(w, "reveal"); await sleep(500); return w.screen; }, { mobile: true, approx: true }),
   TelBtReveal: S(PHONE, "TelBtReveal", async (c) => { const w = await salonWorld(c, 1); await startBlind(w); await toListen(w); await sleep(200); w.admin.hostCmd("skip"); await waitPhase(w, "reveal"); await sleep(500); return w.screen; }, { mobile: true, approx: true }),
   DistPhoneResultats: S(PHONE, "TelLobby", async (c) => { const w = await distWorld(c, 1); await steps.results(w); return w.screen; }, { mobile: true, approx: true }),
+  // Résultats téléphone (salon : joueur 1 = écran ; salon 0 = hôte) et question à drapeau (image haute)
+  TelResultats: S(PHONE, "TelLobby", async (c) => { const w = await salonWorld(c, 1); await steps.results(w); return w.screen; }, { mobile: true, approx: true }),
+  TelResultatsHote: S(PHONE, "TelLobby", async (c) => { const w = await salonWorld(c, 0); await steps.results(w); return w.screen; }, { mobile: true, approx: true }),
 };
 
 /** Nom de la planche de référence pour un scénario et une taille donnés. */

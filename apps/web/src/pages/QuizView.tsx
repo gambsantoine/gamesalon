@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import type { RoomView } from "@salon/core";
 import { THEMES, type Choice } from "@salon/game-quiz";
+import { Timer } from "../Timer";
 import { conn } from "../net";
 import { t } from "../i18n";
 import { Avatar, hueColor } from "../avatar";
@@ -40,8 +41,8 @@ export const SHAPE_PATHS = [
 export const SHAPE_NAMES = ["triangle", "losange", "rond", "carré", "étoile", "hexagone"];
 export function ShapeIcon({ i, size }: { i: number; size: number }) {
   return (
-    <span aria-hidden className="grid shrink-0 place-items-center rounded-full bg-ink/20" style={{ width: size * 1.6, height: size * 1.6 }}>
-      <svg viewBox="0 0 24 24" width={size} height={size} fill={INK[i]}>{SHAPE_PATHS[i]}</svg>
+    <span aria-hidden className="grid shrink-0 place-items-center rounded-full bg-ink/20" style={{ width: `calc(${size * 1.6} * var(--au, 1px))`, height: `calc(${size * 1.6} * var(--au, 1px))` }}>
+      <svg viewBox="0 0 24 24" width={size} height={size} style={{ width: `calc(${size} * var(--au, 1px))`, height: `calc(${size} * var(--au, 1px))` }} fill={INK[i]}>{SHAPE_PATHS[i]}</svg>
     </span>
   );
 }
@@ -57,36 +58,19 @@ export function useCountdown(endsAt: number, active: boolean): number {
   return active ? Math.max(0, endsAt - conn.serverNow()) : 0; // calculé à chaque rendu : jamais d'ancienne valeur
 }
 
-/** Chrono : `full` = barre + pastille (téléphone) ; `circle` = pastille seule ; `bar` = barre seule (lecture, récapitulatif). */
+/** Chrono : `full` = barre + pastille (téléphone) ; `circle` = anneau (grand écran) ou pastille (téléphone) ; `bar` = barre seule ; `slim` = barre fine. Voir Timer.tsx. */
 function TimerBar({ g, big, part = "full" }: { g: QuizViewData; big?: boolean; part?: "full" | "circle" | "bar" | "slim" }) {
-  const intro = g.phase === "intro";
-  const summary = g.phase === "summary";
-  const reveal = g.phase === "reveal";
+  const intro = g.phase === "intro", summary = g.phase === "summary", reveal = g.phase === "reveal";
   const running = intro || summary || reveal || g.phase === "question";
-  const left = useCountdown(g.endsAt, running);
   const total = intro ? g.introMs : summary ? (g.summaryMs ?? 3000) : reveal ? (g.revealMs ?? 5000) : g.seconds * 1000;
-  const frac = running ? Math.min(1, left / total) : 0;
-  const secs = Math.ceil(left / 1000);
-  const white = intro || summary || reveal;
-  const bar = (
-    <div className={`${part === "slim" ? "h-2" : "h-2.5"} flex-1 overflow-hidden rounded-full bg-card ${part === "bar" ? "w-full max-w-[min(36rem,70vw)]" : ""}`}>
-      <div className={`h-full rounded-full ${white ? "bg-white" : "bg-lime"} transition-[width] duration-200 ease-linear motion-reduce:transition-none`} style={{ width: `${frac * 100}%` }} />
-    </div>
-  );
-  if (part === "slim") return <div className="w-full" aria-hidden>{bar}</div>;
-  const pill = (
-    <span className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-panel px-3.5 py-1.5 font-display text-xl font-extrabold tabular-nums">
-      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke={white ? "#fff" : "#C6FF3D"} strokeWidth="2.4" strokeLinecap="round" aria-hidden><circle cx="12" cy="13" r="8" /><path d="M12 9v4l2.5 2M9 3h6" /></svg>{running ? secs : 0} s
-    </span>
-  );
-  const circle = !big ? pill : (
-    <span className={`flex shrink-0 items-center justify-center rounded-full border-[.18em] font-display font-extrabold tabular-nums ${white ? "border-white" : frac > 0 ? "border-lime" : "border-line2"} ${big ? "h-[clamp(3.25rem,13vmin,7rem)] w-[clamp(3.25rem,13vmin,7rem)] text-[clamp(1.4rem,5.5vmin,3.2rem)]" : "h-12 w-12 text-xl"}`}>{running ? secs : "0"}</span>
-  );
+  const tp = { endsAt: g.endsAt, totalMs: total, active: running, tone: g.phase === "question" ? "active" : "passive" } as const;
+  if (part === "slim") return <div className="w-full" aria-hidden><Timer {...tp} variant="bar" className="!h-2" /></div>;
+  if (part === "circle") return <Timer {...tp} variant={big ? "ring" : "pill"} />;
   return (
-    <div className={`flex items-center gap-3 ${part === "bar" ? "justify-center" : ""}`} role="timer" aria-label={`${secs} secondes restantes`}>
-      {part !== "circle" && intro && <span className={`shrink-0 text-soft ${big ? "text-[clamp(.9rem,2.8vmin,1.9rem)]" : "text-sm"}`}>{tq.reading}</span>}
-      {part !== "circle" && bar}
-      {part !== "bar" && circle}
+    <div className={`flex items-center gap-3 ${part === "bar" ? "justify-center" : ""}`}>
+      {intro && <span className={`shrink-0 text-soft ${big ? "text-[clamp(.9rem,2.8vmin,1.9rem)]" : "text-sm"}`}>{tq.reading}</span>}
+      <Timer {...tp} variant="bar" className={part === "bar" ? "max-w-[min(36rem,70vw)]" : "flex-1"} />
+      {part !== "bar" && <Timer {...tp} variant={big ? "ring" : "pill"} />}
     </div>
   );
 }
@@ -115,7 +99,7 @@ export function SoundUnlock() {
   if (unlocked || muted) return null;
   return (
     <button type="button" onClick={() => { unlockAudio(); setMuted(false); }}
-      className="fixed bottom-4 right-4 z-[70] inline-flex min-h-12 items-center gap-2 rounded-full bg-lime px-5 py-2 font-display text-[clamp(1rem,2.4vmin,1.6rem)] font-extrabold text-ink shadow-lg">
+      className="fixed left-1/2 top-1 z-[70] -translate-x-1/2 inline-flex min-h-11 items-center gap-2 rounded-full bg-lime px-5 py-1 font-display text-[clamp(1rem,2.4vmin,2.6rem)] font-extrabold text-ink shadow-lg">
       <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11" /></svg>
       {tq.touchSound}
     </button>
@@ -188,15 +172,15 @@ export function ChoiceCard({ i, c, g, big, state, onClick, checked, dense }: {
       {g.question.multiple && state !== "reveal" && (
         <span aria-hidden className={`grid shrink-0 place-items-center rounded border-[3px] border-current ${big ? "h-9 w-9" : "h-7 w-7"} ${checked ? "bg-ink text-[#F6F3FF]" : ""}`}>{checked ? "✓" : ""}</span>
       )}
-      {c.image && <img src={c.image} alt={c.text ?? ""} draggable={false} className={`min-h-0 min-w-0 flex-1 object-contain ${big ? "max-h-full" : "max-h-[min(6rem,11dvh)]"}`} style={{ aspectRatio: "1" }} />}
-      {c.text && <span className={`min-w-0 flex-1 text-left font-bold leading-tight ${big ? "text-[clamp(1.2rem,4.2vmin,3.6rem)]" : (dense ? "break-words text-[18px]" : "break-words text-[20px]")} ${c.image ? "hidden sm:block" : ""}`}>{c.text}</span>}
+      {c.image && <img src={c.image} alt={c.text ?? ""} draggable={false} className={`min-h-0 min-w-0 flex-1 object-contain ${big ? "max-h-full" : "max-h-[min(6rem,10dvh)]"}`} style={{ aspectRatio: "1" }} />}
+      {c.text && <span className={`min-w-0 flex-1 text-left font-bold leading-tight ${big ? "text-[clamp(1.2rem,4.2vmin,3.6rem)]" : (dense ? "break-words text-[1rem]" : "break-words text-[1.25rem]")} ${c.image ? "hidden sm:block" : ""}`}>{c.text}</span>}
       {revealed && isRight && <span aria-label="bonne réponse" className={big ? "text-[clamp(1.5rem,4vmin,3.5rem)]" : "text-2xl"}>✓</span>}
       {revealed && count !== undefined && (
         <span className={`shrink-0 rounded-full bg-ink px-3 py-1 font-extrabold text-[#F6F3FF] tabular-nums ${big ? "text-[clamp(1.1rem,3vmin,2.6rem)]" : "text-base"}`} aria-label={`${count} ${tq.voters}`}>{count}</span>
       )}
     </>
   );
-  const cls = `flex min-h-0 items-center gap-4 rounded-[28px] font-display font-extrabold transition-opacity ${big ? "rounded-[36px] px-[3vmin] py-[1.2vmin]" : (dense ? "min-h-12 px-4 py-1" : "min-h-[clamp(3.5rem,9dvh,4.75rem)] px-[18px] py-2")} ${dim ? "opacity-35" : ""} ${revealed && isRight ? "ring-[6px] ring-[#F6F3FF]" : mine && revealed ? "ring-4 ring-[#F6F3FF]/60" : checked || (mine && state === "locked") ? "ring-4 ring-[#F6F3FF]" : ""}`;
+  const cls = `flex min-h-0 items-center ${dense && !big ? "gap-2.5" : "gap-4"} rounded-[28px] font-display font-extrabold transition-opacity ${big ? "rounded-[36px] px-[3vmin] py-[1.2vmin]" : (dense ? "min-h-11 px-4 py-1" : "min-h-[max(44px,min(4.75rem,8dvh))] px-[1.125rem] py-2")} ${dim ? "opacity-35" : ""} ${revealed && isRight ? "ring-[6px] ring-[#F6F3FF]" : mine && revealed ? "ring-4 ring-[#F6F3FF]/60" : checked || (mine && state === "locked") ? "ring-4 ring-[#F6F3FF]" : ""}`;
   const style = { background: COLORS[i], color: INK[i] };
   if (onClick) return <button type="button" onClick={onClick} aria-pressed={g.question.multiple ? checked : undefined} aria-label={label} className={`${cls} active:scale-[.98] motion-reduce:active:scale-100 ${big ? "" : "w-full text-left"}`} style={style}>{body}</button>;
   return <div className={cls} style={style} role="img" aria-label={label}>{body}</div>;
@@ -215,9 +199,9 @@ const HOURGLASS = <path d="M6 3h12M6 21h12M7 3v3.5a5 5 0 0 0 2 4L12 12l-3 1.5a5 
 /** Écran seul « en attente » (maquette TelAttente) : le joueur n'a rien à faire. */
 export function PhoneWait() {
   return (
-    <div className="flex flex-1 flex-col items-center justify-center gap-5 py-4 text-center">
-      <span aria-hidden className="grid h-40 w-40 shrink-0 place-items-center rounded-full bg-card [@media(max-height:560px)]:h-24 [@media(max-height:560px)]:w-24">
-        <svg viewBox="0 0 24 24" width="72" height="72" fill="none" stroke="#C6FF3D" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" className="[@media(max-height:560px)]:h-10 [@media(max-height:560px)]:w-10">{HOURGLASS}</svg>
+    <div className="flex flex-1 flex-col items-center justify-center gap-[min(1.25rem,2.5dvh)] py-4 text-center">
+      <span aria-hidden className="grid h-[min(10rem,26dvh)] w-[min(10rem,26dvh)] shrink-0 place-items-center rounded-full bg-card">
+        <svg viewBox="0 0 24 24" width="72" height="72" fill="none" stroke="#C6FF3D" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" className="h-[45%] w-[45%]">{HOURGLASS}</svg>
       </span>
       <h1 className="font-display text-[clamp(1.75rem,9vw,2.25rem)] font-extrabold leading-[1.1]">Aucune action pour le moment</h1>
       <p className="text-lg text-soft">Attends la prochaine question.</p>
@@ -293,9 +277,9 @@ function PhoneQuiz({ view, g, timerSlot }: { view: RoomView; g: QuizViewData; ti
     body = g.phase === "summary" ? <PhoneSpeeds view={view} rows={g.speeds ?? []} /> : (
       <>
         <p className="shrink-0 text-base font-bold text-soft">{counter}</p>
-        <h1 className="shrink-0 break-words font-display text-[clamp(1.25rem,3.6dvh,1.5rem)] font-extrabold leading-[1.15]">{q.text}</h1>
+        <h1 className={`shrink-0 break-words font-display ${q.text.length > 80 ? "text-[clamp(1rem,2.7dvh,1.2rem)]" : "text-[clamp(1.25rem,3.6dvh,1.5rem)]"} font-extrabold leading-[1.15]`}>{q.text}</h1>
         {intro ? <p className="text-soft">{tq.reading}</p> : (
-          <div className="grid min-h-0 flex-1 auto-rows-fr grid-cols-1 content-start gap-2 overflow-y-auto landscape:sm:grid-cols-2">
+          <div className={`grid min-h-0 flex-1 auto-rows-fr ${q.choices.length > 4 ? "grid-cols-2" : "grid-cols-1"} content-start gap-2 overflow-y-auto landscape:sm:grid-cols-2`}>
             {q.choices.map((c, i) => <ChoiceCard key={i} i={i} c={c} g={g} state={afterQ ? "reveal" : "locked"} dense />)}
           </div>
         )}
@@ -323,7 +307,7 @@ function PhoneQuiz({ view, g, timerSlot }: { view: RoomView; g: QuizViewData; ti
             </svg>
           </span>
           <div className="grid min-w-0">
-            <h1 className="font-display text-[28px] font-extrabold leading-[1.05]">{title}</h1>
+            <h1 className="font-display text-[1.75rem] font-extrabold leading-[1.05]">{title}</h1>
             <p className="flex flex-wrap items-baseline gap-x-2 text-base font-bold text-soft">
               {mine && mine.ms !== null && <span className="font-display text-xl font-extrabold text-lime">{fmtSec(mine.ms)}</span>}
               {mine && mine.ms === null && <span>Pas de réponse</span>}
@@ -333,7 +317,7 @@ function PhoneQuiz({ view, g, timerSlot }: { view: RoomView; g: QuizViewData; ti
         </div>
         <p className="shrink-0 text-base font-bold text-soft">{counter}</p>
         <h2 className="shrink-0 break-words font-display text-xl font-extrabold leading-[1.15]">{q.text}</h2>
-        <div className="grid min-h-0 flex-1 auto-rows-fr grid-cols-1 content-start gap-2 overflow-y-auto landscape:sm:grid-cols-2">
+        <div className={`grid min-h-0 flex-1 auto-rows-fr ${q.choices.length > 4 ? "grid-cols-2" : "grid-cols-1"} content-start gap-2 overflow-y-auto landscape:sm:grid-cols-2`}>
           {q.choices.map((c, i) => <ChoiceCard key={i} i={i} c={c} g={g} state="reveal" dense />)}
         </div>
       </>
@@ -347,20 +331,20 @@ function PhoneQuiz({ view, g, timerSlot }: { view: RoomView; g: QuizViewData; ti
     const title = ok ? tq.right : part ? tq.partial : tq.wrong;
     announce = title;
     body = (
-      <div className="flex flex-1 flex-col items-center justify-center gap-[18px] py-4 text-center">
-        <span aria-hidden className={`grid h-[104px] w-[104px] shrink-0 place-items-center rounded-full [@media(max-height:560px)]:h-16 [@media(max-height:560px)]:w-16 ${ok ? "bg-lime" : part ? "bg-amber" : "bg-pink"}`}>
-          <svg viewBox="0 0 24 24" width="58" height="58" fill="none" stroke="#0F0B24" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" className="[@media(max-height:560px)]:h-8 [@media(max-height:560px)]:w-8">
+      <div className="flex flex-1 flex-col items-center justify-center gap-[min(1.125rem,2.5dvh)] py-4 text-center">
+        <span aria-hidden className={`grid h-[min(6.5rem,16dvh)] w-[min(6.5rem,16dvh)] shrink-0 place-items-center rounded-full ${ok ? "bg-lime" : part ? "bg-amber" : "bg-pink"}`}>
+          <svg viewBox="0 0 24 24" width="58" height="58" fill="none" stroke="#0F0B24" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" className="h-[56%] w-[56%]">
             {ok ? <path d="M5 12.5l4.5 4.5L19 7.5" /> : part ? <path d="M5 12h14" /> : <path d="M6 6l12 12M18 6L6 18" />}
           </svg>
         </span>
-        <h1 className="font-display text-[clamp(2rem,11vw,2.75rem)] font-extrabold leading-[1.05]">{title}</h1>
+        <h1 className="font-display text-[clamp(1.75rem,min(11vw,6dvh),2.75rem)] font-extrabold leading-[1.05]">{title}</h1>
         {ok && rank === 0 && (
           <span className="inline-flex items-center gap-2 rounded-full bg-lime px-4 py-1.5 text-base font-extrabold text-ink"><svg viewBox="0 0 24 24" width="18" height="18" fill="#0F0B24" aria-hidden><path d="M13 2L5 13.5h6L10 22l9-12h-6z" /></svg>Premier à répondre</span>
         )}
         {mine && (mine.ms === null
           ? <p className="text-lg font-bold text-soft">Pas de réponse</p>
           : <p className="flex items-baseline justify-center gap-2 leading-none">
-              <span className="font-display text-[32px] font-extrabold leading-none text-lime">{fmtSec(mine.ms)}</span>
+              <span className="font-display text-[2rem] font-extrabold leading-none text-lime">{fmtSec(mine.ms)}</span>
               {rank >= 0 && <span className="text-base font-bold text-soft">{rank === 0 ? "1er" : `${rank + 1}e`} à répondre</span>}
             </p>)}
         <p className="text-base text-soft">{g.phase === "reveal" ? "La bonne réponse est sur l’écran principal." : "La réponse s’affiche sur l’écran à la fin du chrono."}</p>
@@ -372,14 +356,14 @@ function PhoneQuiz({ view, g, timerSlot }: { view: RoomView; g: QuizViewData; ti
     body = <PhoneWait />;
   } else {
     announce = intro ? `${counter}. Lecture de la question.` : `${counter}. Choisis ta réponse.`;
-    const image = q.image && <img src={q.image} alt="" draggable={false} className="mx-auto min-h-0 max-h-[24dvh] shrink rounded-[28px] object-contain" />;
+    const image = q.image && <img src={q.image} alt="" draggable={false} className={`mx-auto min-h-0 ${q.choices.length > 4 ? "max-h-[min(13dvh,9rem)]" : "max-h-[min(24dvh,16rem)]"} shrink rounded-[1.75rem] object-contain`} />;
     body = (
       <>
         <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
           <span className="text-base font-bold text-soft">{counter}</span>
           {q.multiple && <span className="rounded-full bg-card px-3 py-1 text-sm font-bold">{tq.multiple}</span>}
         </div>
-        <h1 className="break-words font-display text-[clamp(1.25rem,3.6dvh,1.5rem)] font-extrabold leading-[1.15]">{q.text}</h1>
+        <h1 className={`break-words font-display ${q.text.length > 80 ? "text-[clamp(1rem,2.7dvh,1.2rem)]" : "text-[clamp(1.25rem,3.6dvh,1.5rem)]"} font-extrabold leading-[1.15]`}>{q.text}</h1>
         {image}
         {intro ? (
           <div className="flex flex-1 flex-col items-center justify-center gap-3 text-center">
@@ -387,7 +371,7 @@ function PhoneQuiz({ view, g, timerSlot }: { view: RoomView; g: QuizViewData; ti
             <TimerBar g={g} part="circle" />
           </div>
         ) : (
-          <div className="grid min-h-0 flex-1 auto-rows-fr grid-cols-1 content-end gap-[clamp(.5rem,2.6dvh,1.375rem)] landscape:sm:grid-cols-2 [@media(max-height:700px)]:gap-2">
+          <div className={`grid min-h-0 flex-1 auto-rows-fr ${q.choices.length > 4 ? "grid-cols-2" : "grid-cols-1"} content-end gap-[clamp(.4rem,2dvh,1.375rem)] landscape:sm:grid-cols-2`}>
             {q.choices.map((c, i) => (
               <ChoiceCard key={i} i={i} c={c} g={g} state="open" dense={q.choices.length > 4} checked={picked.includes(i)} onClick={open ? () => onPick(i) : undefined} />
             ))}
@@ -518,10 +502,10 @@ export const themeLabel = (themeId: string) => (themeId ? THEMES.find((th) => th
 function ThemeTile({ name, emoji, color, on, onPick }: { name: string; emoji: string; color: string; on: boolean; onPick: () => void }) {
   return (
     <button type="button" role="radio" aria-checked={on} onClick={onPick}
-      className={`relative flex h-[86px] w-[156px] shrink-0 snap-start flex-col justify-center overflow-hidden rounded-[18px] px-3.5 text-left ${on ? "text-ink" : "text-[#F6F3FF]"}`}
+      className={`relative flex h-[5.375rem] w-[9.75rem] shrink-0 snap-start flex-col justify-center overflow-hidden rounded-[18px] px-3.5 text-left ${on ? "text-ink" : "text-[#F6F3FF]"}`}
       style={{ background: on ? "#C6FF3D" : `linear-gradient(135deg, ${color}66 0%, #271E5E 70%)` }}>
-      <span aria-hidden className="absolute -bottom-3.5 -right-1.5 -rotate-12 text-[64px] leading-none opacity-95 drop-shadow-[0_4px_6px_rgba(0,0,0,.35)]">{emoji}</span>
-      <span className="relative max-w-[70%] font-display text-[18px] font-extrabold leading-[1.1]">{name}</span>
+      <span aria-hidden className="absolute -bottom-3.5 -right-1.5 -rotate-12 text-[4rem] leading-none opacity-95 drop-shadow-[0_4px_6px_rgba(0,0,0,.35)]">{emoji}</span>
+      <span className="relative max-w-[70%] font-display text-[1.125rem] font-extrabold leading-[1.1]">{name}</span>
       {on && <span aria-hidden className="absolute right-2 top-2 grid h-6 w-6 place-items-center rounded-full bg-ink text-xs text-lime">✓</span>}
     </button>
   );
@@ -541,7 +525,7 @@ export function QuizSetup({ o, full }: { o: ReturnType<typeof useQuizOptions>; f
     .filter((c) => c.items.length > 0);
   const showMix = (!cat || cat === "Pour rire") && (!needle || norm(MIX_NAME).includes(needle) || norm(tq.allThemes).includes(needle));
   const cats = [...names, "Pour rire"];
-  const chip = (on: boolean) => `inline-flex min-h-11 shrink-0 items-center rounded-full px-4 text-[15px] font-bold ${on ? "bg-violet text-white" : "border-2 border-line2"}`;
+  const chip = (on: boolean) => `inline-flex min-h-11 shrink-0 items-center rounded-full px-4 text-[max(12px,.9375rem)] font-bold ${on ? "bg-violet text-white" : "border-2 border-line2"}`;
   const row = (expanded: boolean) => `flex gap-2.5 ${expanded ? "flex-wrap px-4" : "snap-x snap-mandatory scroll-pl-4 overflow-x-auto overscroll-x-contain px-4 [scrollbar-width:none]"}`;
   const head = (name: string) => (
     <div className="flex items-baseline justify-between px-4">
@@ -553,10 +537,10 @@ export function QuizSetup({ o, full }: { o: ReturnType<typeof useQuizOptions>; f
   return (
     <div className={full ? "flex min-h-0 flex-1 flex-col gap-3 text-left" : "grid w-full max-w-3xl gap-3 rounded-[28px] bg-panel p-4 text-left"}>
       {!full && <h3 className="font-display text-2xl font-extrabold">Quiz : choisis un thème</h3>}
-      <label className="flex h-12 shrink-0 items-center gap-2.5 rounded-full border-2 border-line2 bg-card px-[18px] focus-within:border-lime">
+      <label className="flex h-12 min-h-11 shrink-0 items-center gap-2.5 rounded-full border-2 border-line2 bg-card px-[1.125rem] focus-within:border-lime">
         <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#F6F3FF" strokeWidth="2.4" strokeLinecap="round" aria-hidden><circle cx="11" cy="11" r="7" /><path d="M20 20l-4-4" /></svg>
         <input type="search" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Rechercher un thème" placeholder="Rechercher un thème…" enterKeyHint="search" autoComplete="off"
-          className="min-w-0 flex-1 bg-transparent text-[17px] font-medium text-[#F6F3FF] outline-none placeholder:text-soft" />
+          className="min-w-0 flex-1 bg-transparent text-[max(16px,1.0625rem)] font-medium text-[#F6F3FF] outline-none placeholder:text-soft" />
       </label>
       <div className="flex shrink-0 gap-2 overflow-x-auto [scrollbar-width:none]" role="group" aria-label="Catégories">
         <button type="button" aria-pressed={cat === ""} onClick={() => setCat("")} className={chip(cat === "")}>Tous</button>

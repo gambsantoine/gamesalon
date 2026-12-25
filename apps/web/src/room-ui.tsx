@@ -291,10 +291,10 @@ const display: CSSProperties = { fontFamily: "'Bricolage Grotesque', system-ui, 
 function ThemeCard({ it, on, onPick }: { it: ThemeItem; on: boolean; onPick: () => void }) {
   return (
     <button type="button" aria-pressed={on} onClick={onPick}
-      style={{ position: "relative", boxSizing: "border-box", minWidth: 0, height: u(84), minHeight: 56, borderRadius: u(20), padding: `0 ${u(16)}`, overflow: "hidden", border: 0, cursor: "pointer", display: "flex", flexDirection: "column", justifyContent: "center", textAlign: "left",
+      style={{ position: "relative", boxSizing: "border-box", minWidth: 0, height: u(84), minHeight: 56, borderRadius: u(20), padding: `0 ${u(12)} 0 ${u(16)}`, overflow: "hidden", border: 0, cursor: "pointer", display: "flex", flexDirection: "column", justifyContent: "center", textAlign: "left",
         background: on ? "#C6FF3D" : `linear-gradient(135deg, ${it.color}66 0%, #271E5E 70%)`, color: on ? "#0F0B24" : "#F6F3FF" }}>
       <span aria-hidden style={{ position: "absolute", right: u(-6), bottom: u(-14), fontSize: `max(36px, ${u(64)})`, lineHeight: 1, opacity: 0.95, transform: "rotate(-12deg)", filter: "drop-shadow(0 4px 6px rgba(0,0,0,.35))" }}>{it.emoji}</span>
-      <span style={{ ...display, position: "relative", maxWidth: "100%", fontSize: fz(20), lineHeight: 1.1, fontWeight: 800, overflowWrap: "break-word" }}>{it.name}</span>
+      <span style={{ ...display, position: "relative", maxWidth: "100%", paddingRight: u(6), boxSizing: "border-box", fontSize: `max(11px, ${u(18)})`, lineHeight: 1.1, fontWeight: 800, overflowWrap: "break-word", hyphens: "auto" }}>{it.name}</span>
     </button>
   );
 }

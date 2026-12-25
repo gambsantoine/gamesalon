@@ -46,7 +46,7 @@ function Sheet({ title, onClose, children }: { title: string; onClose: () => voi
   return (
     <div className="fixed inset-0 z-50 flex items-end justify-center bg-ink/[.72]" onMouseDown={(e) => { if (e.target === e.currentTarget) onClose(); }}>
       <section ref={boxRef} role="dialog" aria-modal="true" aria-label={title} className="grid max-h-[92dvh] w-full max-w-xl gap-3 overflow-y-auto rounded-t-[36px] bg-panel px-4 pt-3 shadow-[0_-2px_0_#3A2F82]" style={{ paddingBottom: "max(1.75rem, env(safe-area-inset-bottom))" }}>
-        <span aria-hidden className="mx-auto h-[5px] w-11 rounded-full bg-line2" />
+        <span aria-hidden className="mx-auto h-[0.3125rem] w-11 rounded-full bg-line2" />
         <div className="flex items-center justify-between gap-3">
           <h2 className="font-display text-2xl font-extrabold">{title}</h2>
           <button ref={closeRef} type="button" onClick={onClose} aria-label={t.close} className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-card">
@@ -80,13 +80,14 @@ export function PhoneNav({ profile }: { profile: Profile }) {
 /** Grille des joueurs du lobby (maquette TelLobby : 2 colonnes, tuiles 150 px). La hauteur des tuiles s'adapte pour que 8 joueurs tiennent ; au-delà, défilement. */
 export function PhoneLobbyGrid({ players, hostId }: { players: PlayerInfo[]; hostId: string | null }) {
   const ref = useRef<HTMLDivElement>(null);
-  const [h, setH] = useState(0);
+  const [h, setH] = useState(0); // hauteur disponible en unités de maquette (px ÷ unité fluide)
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
-    const ro = new ResizeObserver(() => setH(el.clientHeight));
+    const measure = () => setH(el.clientHeight / (parseFloat(getComputedStyle(document.documentElement).fontSize) / 16 || 1));
+    const ro = new ResizeObserver(measure);
     ro.observe(el);
-    setH(el.clientHeight);
+    measure();
     return () => ro.disconnect();
   }, []);
   const rows = Math.max(1, Math.ceil(players.length / 2));
@@ -94,16 +95,17 @@ export function PhoneLobbyGrid({ players, hostId }: { players: PlayerInfo[]; hos
   const rowH = h ? Math.max(92, Math.min(150, Math.floor((h - gap * (rows - 1)) / rows))) : 150;
   const k = rowH / 150;
   const avatar = Math.round(80 * k), font = Math.max(17, Math.round(22 * k));
+  const uu = (n: number) => `calc(${n} * var(--u))`;
   return (
     <div ref={ref} className="min-h-0 flex-1 overflow-y-auto overflow-x-hidden">
       {players.length === 0
         ? <p className="grid h-full place-items-center text-center text-soft">{t.waitingPlayers}</p>
         : (
-          <ul aria-label={t.players} className="grid grid-cols-2 content-start" style={{ gap }}>
+          <ul aria-label={t.players} className="grid grid-cols-2 content-start" style={{ gap: uu(gap) }}>
             {players.map((p) => (
-              <li key={p.playerId} className={`pop-in flex min-w-0 flex-col items-center justify-center rounded-[28px] bg-card px-2 ${p.present ? "" : "opacity-50"}`} style={{ height: rowH, gap: Math.round(10 * k) }}>
+              <li key={p.playerId} className={`pop-in flex min-w-0 flex-col items-center justify-center rounded-[28px] bg-card px-2 ${p.present ? "" : "opacity-50"}`} style={{ height: uu(rowH), gap: uu(Math.round(10 * k)) }}>
                 <Avatar seed={p.avatar} size={avatar} />
-                <span className="flex max-w-full items-center gap-1.5 font-display font-extrabold leading-none" style={{ fontSize: font }}>
+                <span className="flex max-w-full items-center gap-1.5 font-display font-extrabold leading-none" style={{ fontSize: uu(font) }}>
                   <span className="truncate">{p.pseudo}</span>{hostId === p.playerId && <Crown size={font} />}
                 </span>
               </li>
@@ -146,10 +148,10 @@ export function HostLobbyBody({ view, status }: { view: RoomView; status: string
   const online = status === "open";
   return (
     <>
-      <section aria-label="Code de la room" className="grid shrink-0 gap-3.5 rounded-[32px] bg-panel px-5 py-[18px] [@media(max-height:640px)]:gap-2 [@media(max-height:640px)]:py-3">
+      <section aria-label="Code de la room" className="grid shrink-0 gap-3.5 rounded-[32px] bg-panel px-5 py-[1.125rem] [@media(max-height:640px)]:gap-2 [@media(max-height:640px)]:py-3">
         <div className="flex items-center justify-between gap-2">
           <span className="text-sm font-bold text-soft">Code de la room</span>
-          <span role="status" className="inline-flex items-center gap-1.5 rounded-full bg-card px-3 py-1 text-[13px] font-bold">
+          <span role="status" className="inline-flex items-center gap-1.5 rounded-full bg-card px-3 py-1 text-sm font-bold">
             <span aria-hidden className={`h-2 w-2 rounded-full ${online ? "bg-[#3DFFB4]" : "bg-amber"}`} />{online ? "Connecté" : "Reconnexion…"}
           </span>
         </div>
@@ -171,8 +173,8 @@ export function HostLobbyBody({ view, status }: { view: RoomView; status: string
 
       <section aria-labelledby="hl-players" className="grid min-h-0 content-start gap-2.5">
         <div className="flex items-baseline justify-between gap-2">
-          <h2 id="hl-players" className="font-display text-[22px] font-extrabold">{t.players}</h2>
-          <span aria-live="polite" className="text-[15px] font-bold text-soft">{view.players.length} dans la room</span>
+          <h2 id="hl-players" className="font-display text-[1.375rem] font-extrabold">{t.players}</h2>
+          <span aria-live="polite" className="text-[0.9375rem] font-bold text-soft">{view.players.length} dans la room</span>
         </div>
         <ul className="grid grid-cols-2 gap-3">
           {view.players.map((p) => {
@@ -180,19 +182,19 @@ export function HostLobbyBody({ view, status }: { view: RoomView; status: string
             const inner = (
               <>
                 <Avatar seed={p.avatar} size={44} />
-                <span className="flex min-w-0 items-center gap-1.5 text-[17px] font-extrabold"><span className="truncate">{p.pseudo}</span>{view.hostId === p.playerId && <Crown size={18} />}</span>
+                <span className="flex min-w-0 items-center gap-1.5 text-[1.0625rem] font-extrabold"><span className="truncate">{p.pseudo}</span>{view.hostId === p.playerId && <Crown size={18} />}</span>
               </>
             );
             return (
               <li key={p.playerId} className={`pop-in min-w-0 ${p.present ? "" : "opacity-50"}`}>
                 {mine
-                  ? <div className="flex min-h-[68px] items-center gap-3 rounded-3xl bg-panel p-3">{inner}</div>
-                  : <button type="button" onClick={() => setKick(p)} aria-label={`${p.pseudo}${p.present ? "" : ` (${t.absent})`} : exclure de la room`} className="flex min-h-[68px] w-full items-center gap-3 rounded-3xl bg-panel p-3 text-left active:bg-card">{inner}</button>}
+                  ? <div className="flex min-h-[4.25rem] items-center gap-3 rounded-3xl bg-panel p-3">{inner}</div>
+                  : <button type="button" onClick={() => setKick(p)} aria-label={`${p.pseudo}${p.present ? "" : ` (${t.absent})`} : exclure de la room`} className="flex min-h-[4.25rem] w-full items-center gap-3 rounded-3xl bg-panel p-3 text-left active:bg-card">{inner}</button>}
               </li>
             );
           })}
           <li>
-            <button type="button" onClick={() => void invite()} className="flex min-h-[68px] w-full items-center justify-center gap-2 rounded-3xl border-[3px] border-dashed border-line p-3 text-[15px] font-bold text-soft">
+            <button type="button" onClick={() => void invite()} className="flex min-h-[4.25rem] w-full items-center justify-center gap-2 rounded-3xl border-[3px] border-dashed border-line p-3 text-[0.9375rem] font-bold text-soft">
               <svg viewBox="0 0 24 24" width="20" height="20" {...stroke} aria-hidden><path d="M12 5v14M5 12h14" /></svg> {t.invite}
             </button>
           </li>
@@ -215,7 +217,7 @@ export function HostLobbyActions({ view, onPickGame, onClose }: { view: RoomView
   const lockLabel = view.locked ? t.unlock : t.lock;
   return (
     <div className="grid gap-3 pb-1 [@media(max-height:500px)]:grid-cols-[1.2fr_1fr] [@media(max-height:500px)]:items-center [@media(max-height:500px)]:gap-2 [@media(max-height:500px)]:pb-0">
-      <button type="button" onClick={onPickGame} className="btn-lime !min-h-[clamp(2.75rem,7.8dvh,4.25rem)] text-[clamp(1.25rem,3dvh,1.625rem)] shadow-[0_5px_0_#7FA600]">Choisir un jeu ›</button>
+      <button type="button" onClick={onPickGame} className="btn-lime !min-h-[max(44px,clamp(2.75rem,7.8dvh,4.25rem))] text-[clamp(1.25rem,3dvh,1.625rem)] shadow-[0_5px_0_#7FA600]">Choisir un jeu ›</button>
       <div className="flex gap-2.5">
         <button type="button" onClick={() => conn.send({ t: "host.lock", locked: !view.locked })} aria-pressed={view.locked}
           className={`btn-ghost min-h-12 flex-1 gap-2 text-base ${view.locked ? "ring-2 ring-lime" : ""}`}>
@@ -264,14 +266,14 @@ export function HostPicker({ view, step, setStep, error, status }: { view: RoomV
   );
   const footer = "shrink-0 border-t border-card bg-ink px-4 pt-3";
   const footerPad = { paddingBottom: "max(1.25rem, env(safe-area-inset-bottom))" };
-  const cta = "btn-lime !min-h-14 w-full text-[21px] shadow-[0_4px_0_#7FA600]";
+  const cta = "btn-lime !min-h-14 w-full text-[1.3125rem] shadow-[0_4px_0_#7FA600]";
 
   if (step === "theme") {
     return (
       <div className="flex min-h-0 flex-1 flex-col">
         <header className="flex shrink-0 items-center gap-3 px-4 pb-2 pt-4">
           <BackButton onClick={() => setStep("games")} />
-          <h1 className="font-display text-[26px] font-extrabold leading-[1.1]">{isBlind ? tb.chooseTheme : "Quiz : choisis un thème"}</h1>
+          <h1 className="font-display text-[1.625rem] font-extrabold leading-[1.1]">{isBlind ? tb.chooseTheme : "Quiz : choisis un thème"}</h1>
         </header>
         <div className="flex min-h-0 flex-1 flex-col gap-2 px-4">{notice}{isBlind ? <BlindSetup o={blind} full /> : <QuizSetup o={quiz} full />}</div>
         <footer className={footer} style={footerPad}>
@@ -285,7 +287,7 @@ export function HostPicker({ view, step, setStep, error, status }: { view: RoomV
     <div className="flex min-h-0 flex-1 flex-col">
       <header className="flex shrink-0 items-center gap-3 px-4 pb-2 pt-4">
         <BackButton onClick={() => setStep("lobby")} />
-        <h1 className="font-display text-[28px] font-extrabold leading-[1.1]">Choisis le jeu</h1>
+        <h1 className="font-display text-[1.75rem] font-extrabold leading-[1.1]">Choisis le jeu</h1>
       </header>
       <div className="flex min-h-0 flex-1 flex-col gap-3 px-4 pt-3">
         {notice}
@@ -294,13 +296,13 @@ export function HostPicker({ view, step, setStep, error, status }: { view: RoomV
             const ok = view.games.includes(g.id), on = pick === g.id;
             return (
               <button key={g.id} type="button" role="radio" aria-checked={on} aria-disabled={!ok} onClick={() => ok && setPick(g.id)}
-                className={`flex max-h-[150px] min-h-[4.5rem] flex-1 items-center gap-4 rounded-[28px] px-5 text-left ${on ? "ring-[5px] ring-lime" : ""}`}
+                className={`flex max-h-[9.375rem] min-h-[4.5rem] flex-1 items-center gap-4 rounded-[28px] px-5 text-left ${on ? "ring-[5px] ring-lime" : ""}`}
                 style={{ background: g.bg, color: g.fg }}>
-                <span aria-hidden className="grid h-[52px] w-[52px] shrink-0 place-items-center rounded-full" style={{ background: g.chip }}>
+                <span aria-hidden className="grid h-[3.25rem] w-[3.25rem] shrink-0 place-items-center rounded-full" style={{ background: g.chip }}>
                   <svg viewBox="0 0 24 24" width="26" height="26" {...stroke} strokeWidth={2.4} aria-hidden><path d={g.icon} /></svg>
                 </span>
                 <span className="grid min-w-0 gap-0.5">
-                  <span className="font-display text-[19px] font-extrabold leading-[1.1]">{g.name}{ok ? "" : <span className="sr-only"> (bientôt disponible)</span>}</span>
+                  <span className="font-display text-[1.1875rem] font-extrabold leading-[1.1]">{g.name}{ok ? "" : <span className="sr-only"> (bientôt disponible)</span>}</span>
                   <span className="text-sm leading-tight opacity-90">{g.desc}</span>
                 </span>
               </button>

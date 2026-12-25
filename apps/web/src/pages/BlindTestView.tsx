@@ -5,6 +5,7 @@ import { BLIND_THEMES } from "@salon/game-blindtest/meta";
 import { conn } from "../net";
 import { t, tb } from "../i18n";
 import { Avatar, hueColor } from "../avatar";
+import { Timer } from "../Timer";
 import { ChoiceCard, fmtSec, PhoneSpeeds, PhoneWait, SoundToggle, useCountdown } from "./QuizView";
 import { unlockAudio, useQuizSounds } from "../sound";
 
@@ -137,31 +138,17 @@ function SoundControls({ deck, big }: { deck: ReturnType<typeof useAudioDeck>; b
 }
 
 // ---- Chrono (barre + pastille) ----------------------------------------------------------------------------------------------------
-function Timer({ g, big, part = "full" }: { g: BlindViewData; big?: boolean; part?: "full" | "circle" | "bar" | "slim" }) {
+function BlindTimer({ g, big, part = "full" }: { g: BlindViewData; big?: boolean; part?: "full" | "circle" | "bar" | "slim" }) {
   const intro = g.phase === "intro", summary = g.phase === "summary", reveal = g.phase === "reveal";
   const running = intro || summary || reveal || g.phase === "listen";
-  const left = useCountdown(g.endsAt, running);
   const total = intro ? g.introMs : summary ? (g.summaryMs ?? 3000) : reveal ? (g.revealMs ?? 5000) : g.seconds * 1000;
-  const frac = running ? Math.min(1, left / total) : 0;
-  const secs = running ? Math.ceil(left / 1000) : 0;
-  const white = intro || summary || reveal;
-  const bar = (
-    <div className={`${part === "slim" ? "h-2" : "h-2.5"} flex-1 overflow-hidden rounded-full bg-card ${part === "bar" ? "w-full max-w-[min(36rem,70vw)]" : ""}`}>
-      <div className={`h-full rounded-full ${white ? "bg-white" : "bg-lime"} transition-[width] duration-200 ease-linear motion-reduce:transition-none`} style={{ width: `${frac * 100}%` }} />
-    </div>
-  );
-  if (part === "slim") return <div className="w-full" aria-hidden>{bar}</div>;
-  const circle = big ? (
-    <span className={`flex shrink-0 items-center justify-center rounded-full border-[.18em] font-display font-extrabold tabular-nums ${white ? "border-white" : frac > 0 ? "border-lime" : "border-line2"} h-[clamp(3.25rem,13vmin,7rem)] w-[clamp(3.25rem,13vmin,7rem)] text-[clamp(1.4rem,5.5vmin,3.2rem)]`}>{secs}</span>
-  ) : (
-    <span className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-panel px-3.5 py-1.5 font-display text-xl font-extrabold tabular-nums">
-      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke={white ? "#fff" : "#C6FF3D"} strokeWidth="2.4" strokeLinecap="round" aria-hidden><circle cx="12" cy="13" r="8" /><path d="M12 9v4l2.5 2M9 3h6" /></svg>{secs} s
-    </span>
-  );
+  const tp = { endsAt: g.endsAt, totalMs: total, active: running, tone: g.phase === "listen" ? "active" : "passive" } as const;
+  if (part === "slim") return <div className="w-full" aria-hidden><Timer {...tp} variant="bar" className="!h-2" /></div>;
+  if (part === "circle") return <Timer {...tp} variant={big ? "ring" : "pill"} />;
   return (
-    <div className={`flex items-center gap-3 ${part === "bar" ? "justify-center" : ""}`} role="timer" aria-label={`${secs} secondes restantes`}>
-      {part !== "circle" && bar}
-      {part !== "bar" && circle}
+    <div className={`flex items-center gap-3 ${part === "bar" ? "justify-center" : ""}`}>
+      <Timer {...tp} variant="bar" className={part === "bar" ? "max-w-[min(36rem,70vw)]" : "flex-1"} />
+      {part !== "bar" && <Timer {...tp} variant={big ? "ring" : "pill"} />}
     </div>
   );
 }
@@ -199,7 +186,7 @@ function SpeedSummary({ view, g }: { view: RoomView; g: BlindViewData }) {
           );
         })}
       </ol>
-      <Timer g={g} big part="bar" />
+      <BlindTimer g={g} big part="bar" />
     </div>
   );
 }
@@ -251,7 +238,6 @@ function BigBlind({ view, g }: { view: RoomView; g: BlindViewData }) {
   const finders = (g.speeds ?? []).filter((r) => r.ok && r.ms !== null);
   const gains = (g as BlindViewData & { gains?: Record<string, number> }).gains ?? {};
   const answeredPlayers = (g.answeredIds ?? []).map((id) => view.players.find((p) => p.playerId === id)).filter((p): p is NonNullable<typeof p> => !!p);
-  const squareColor = intro || summary || reveal ? "#fff" : frac > 0 ? "#C6FF3D" : "#5B4FA8";
   const heading = intro ? tb.listen : q.ask === "artist" ? "Trouve l’artiste" : "Trouve le titre";
   const sub = intro ? `${tb.listenSub} ${Math.max(0, secs)} s` : isPlayer ? "Choisis la bonne réponse ci-dessous. Le premier qui trouve gagne le plus de points." : "Choisis la bonne réponse sur ton téléphone. Le premier qui trouve gagne le plus de points.";
   return (
@@ -262,9 +248,9 @@ function BigBlind({ view, g }: { view: RoomView; g: BlindViewData }) {
       </p>
       <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: U(12), flex: "none", position: "relative", minHeight: revealed ? U(48) : U(96) }}>
         <span style={{ display: "flex", alignItems: "center", gap: U(10) }}><span style={chip}>{t.roomLabel} {view.code}</span>{plays && <SoundToggle />}</span>
-        <span style={{ position: "absolute", left: 0, right: 0, textAlign: "center", fontSize: F(26), fontWeight: 700, color: "#C4BCEE", pointerEvents: "none" }}>{revealed ? `Extrait ${g.index + 1}/${g.total}` : theme}</span>
+        <span style={{ position: "absolute", left: 0, right: 0, top: U(40), textAlign: "center", fontSize: F(26), fontWeight: 700, color: "#C4BCEE", pointerEvents: "none" }}>{revealed ? `Extrait ${g.index + 1}/${g.total}` : theme}</span>
         {(!revealed || reveal) && (
-          <span role="timer" aria-label={`${secs} secondes restantes`} style={{ ...bd, display: "flex", alignItems: "center", justifyContent: "center", width: reveal ? U(64) : U(96), height: reveal ? U(64) : U(96), minWidth: 48, minHeight: 48, borderRadius: U(6), border: `${U(reveal ? 6 : 8)} solid ${squareColor}`, boxSizing: "border-box", fontSize: F(reveal ? 30 : 44), fontWeight: 800, fontVariantNumeric: "tabular-nums", flex: "none" }}>{secs}</span>
+          <Timer endsAt={g.endsAt} totalMs={total} active={timing} tone={listen ? "active" : "passive"} variant="ring" size={`max(3rem, ${U(reveal ? 64 : 96)})`} />
         )}
       </div>
       {g.skipped > 0 && <span role="status" style={{ alignSelf: "center", borderRadius: 999, background: "#271E5E", color: "#FFB43D", padding: `${U(2)} ${U(12)}`, fontSize: F(16) }}>{tb.skippedNote.replace("{n}", String(g.skipped))}</span>}
@@ -332,7 +318,7 @@ function BigBlind({ view, g }: { view: RoomView; g: BlindViewData }) {
           </div>
         </div>
       )}
-      {reveal && <div style={{ flex: "none", display: "flex", justifyContent: "center" }}><Timer g={g} big part="bar" /></div>}
+      {reveal && <div aria-hidden style={{ flex: "none", display: "flex", justifyContent: "center" }}><div style={{ width: `min(${U(560)}, 100%)` }}><Timer endsAt={g.endsAt} totalMs={g.revealMs ?? 5000} active tone="passive" variant="bar" /></div></div>}
       {isPlayer && g.iAnswered && listen && <p style={{ margin: 0, textAlign: "center", color: "#C4BCEE" }}>✓ {tb.yourAnswer} · {tb.waitOthers}</p>}
     </div>
   );
@@ -374,8 +360,8 @@ function PhoneBlind({ view, g, timerSlot }: { view: RoomView; g: BlindViewData; 
     conn.send({ t: "play.act", name: "answer", data: { choices: [i] } });
   };
   let body: React.ReactNode, announce: string;
-  const card = (cls: string, icon: React.ReactNode) => <span aria-hidden className={`grid h-[104px] w-[104px] shrink-0 place-items-center rounded-full [@media(max-height:560px)]:h-16 [@media(max-height:560px)]:w-16 ${cls}`}>{icon}</span>;
-  const svg = (children: React.ReactNode, stroke: string, w = 58) => <svg viewBox="0 0 24 24" width={w} height={w} fill="none" stroke={stroke} strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" className="[@media(max-height:560px)]:h-8 [@media(max-height:560px)]:w-8">{children}</svg>;
+  const card = (cls: string, icon: React.ReactNode) => <span aria-hidden className={`grid h-[min(6.5rem,16dvh)] w-[min(6.5rem,16dvh)] shrink-0 place-items-center rounded-full ${cls}`}>{icon}</span>;
+  const svg = (children: React.ReactNode, stroke: string, w = 58) => <svg viewBox="0 0 24 24" width={w} height={w} fill="none" stroke={stroke} strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" className="h-[56%] w-[56%]">{children}</svg>;
 
   if (!isPlayer) {
     // Animateur (mode Host) : c'est lui qui joue l'extrait ; après l'écoute il voit le morceau et les votes.
@@ -400,7 +386,7 @@ function PhoneBlind({ view, g, timerSlot }: { view: RoomView; g: BlindViewData; 
         <div className="flex shrink-0 items-center gap-3.5">
           {card(`${ok ? "bg-lime" : "bg-pink"} !h-14 !w-14`, svg(ok ? <path d="M5 12.5l4.5 4.5L19 7.5" /> : <path d="M6 6l12 12M18 6L6 18" />, "#0F0B24", 30))}
           <div className="grid min-w-0">
-            <h1 className="font-display text-[28px] font-extrabold leading-[1.05]">{ok ? tb.right : tb.wrong}</h1>
+            <h1 className="font-display text-[1.75rem] font-extrabold leading-[1.05]">{ok ? tb.right : tb.wrong}</h1>
             <p className="flex flex-wrap items-baseline gap-x-2 text-base font-bold text-soft">
               {mine && mine.ms !== null && <span className="font-display text-xl font-extrabold text-lime">{fmtSec(mine.ms)}</span>}
               {mine && mine.ms === null && <span>{tb.noAnswer}</span>}
@@ -418,7 +404,7 @@ function PhoneBlind({ view, g, timerSlot }: { view: RoomView; g: BlindViewData; 
             </div>
           </div>
         )}
-        <div className="grid min-h-0 flex-1 auto-rows-fr grid-cols-1 content-start gap-2 overflow-y-auto landscape:sm:grid-cols-2">
+        <div className={`grid min-h-0 flex-1 auto-rows-fr ${q.choices.length > 4 ? "grid-cols-2" : "grid-cols-1"} content-start gap-2 overflow-y-auto landscape:sm:grid-cols-2`}>
           {q.choices.map((c, i) => <ChoiceCard key={i} i={i} c={c} g={g} state="reveal" dense />)}
         </div>
       </>
@@ -430,13 +416,13 @@ function PhoneBlind({ view, g, timerSlot }: { view: RoomView; g: BlindViewData; 
     const mine = sp.find((x) => x.playerId === view.you.playerId);
     announce = `${ok ? tb.right : tb.wrong}${g.track ? ` ${g.track.title}, ${g.track.artist}` : ""}`;
     body = (
-      <div className="flex flex-1 flex-col items-center justify-center gap-[18px] py-4 text-center">
+      <div className="flex flex-1 flex-col items-center justify-center gap-[min(1.125rem,2.5dvh)] py-4 text-center">
         {card(ok ? "bg-lime" : "bg-pink", svg(ok ? <path d="M5 12.5l4.5 4.5L19 7.5" /> : <path d="M6 6l12 12M18 6L6 18" />, "#0F0B24"))}
         <h1 className="font-display text-[clamp(2rem,11vw,2.75rem)] font-extrabold leading-[1.05]">{ok ? tb.right : tb.wrong}</h1>
         {ok && rank === 0 && <span className="inline-flex items-center gap-2 rounded-full bg-lime px-4 py-1.5 text-base font-extrabold text-ink"><svg viewBox="0 0 24 24" width="18" height="18" fill="#0F0B24" aria-hidden><path d="M13 2L5 13.5h6L10 22l9-12h-6z" /></svg>{tb.first}</span>}
         {mine && (mine.ms === null ? <p className="text-lg font-bold text-soft">{tb.noAnswer}</p> : (
           <p className="flex items-baseline justify-center gap-2 leading-none">
-            <span className="font-display text-[32px] font-extrabold leading-none text-lime">{fmtSec(mine.ms)}</span>
+            <span className="font-display text-[2rem] font-extrabold leading-none text-lime">{fmtSec(mine.ms)}</span>
             {rank >= 0 && <span className="text-base font-bold text-soft">{rank === 0 ? "1er" : `${rank + 1}e`}</span>}
             <span className="text-base font-bold text-soft">+{g.gain ?? 0} {tb.points}</span>
           </p>))}
@@ -453,7 +439,7 @@ function PhoneBlind({ view, g, timerSlot }: { view: RoomView; g: BlindViewData; 
         <p className="text-base font-bold text-soft">{counter}</p>
         <h1 className="font-display text-[clamp(2.2rem,12vw,3rem)] font-extrabold leading-[1.05]">{tb.listen}</h1>
         <p className="text-soft">{plays ? tb.listenHere : tb.listenOnScreen}</p>
-        <Timer g={g} part="circle" />
+        <BlindTimer g={g} part="circle" />
         {plays && <SoundControls deck={deck} />}
       </div>
     );
@@ -462,10 +448,10 @@ function PhoneBlind({ view, g, timerSlot }: { view: RoomView; g: BlindViewData; 
     body = (
       <>
         <p className="text-base font-bold text-soft">{counter}</p>
-        <h1 className="break-words font-display text-[clamp(1.25rem,3.6dvh,1.5rem)] font-extrabold leading-[1.15]">{q.text}</h1>
+        <h1 className={`break-words font-display ${q.text.length > 80 ? "text-[clamp(1rem,2.7dvh,1.2rem)]" : "text-[clamp(1.25rem,3.6dvh,1.5rem)]"} font-extrabold leading-[1.15]`}>{q.text}</h1>
         <p className="text-sm text-soft">{plays ? tb.listenHere : tb.listenOnScreen}</p>
-        {plays && <><div className="h-14 shrink-0" role="img" aria-label={tb.listening}><Equalizer active={deck.playing} bars={20} /></div><SoundControls deck={deck} /></>}
-        <div className="grid min-h-0 flex-1 auto-rows-fr grid-cols-1 content-end gap-[clamp(.5rem,2.6dvh,1.375rem)] landscape:sm:grid-cols-2 [@media(max-height:700px)]:gap-2">
+        {plays && <><div className="h-[min(3.5rem,6dvh)] shrink-0" role="img" aria-label={tb.listening}><Equalizer active={deck.playing} bars={20} /></div><SoundControls deck={deck} /></>}
+        <div className={`grid min-h-0 flex-1 auto-rows-fr ${q.choices.length > 4 ? "grid-cols-2" : "grid-cols-1"} content-end gap-[clamp(.4rem,2dvh,1.375rem)] landscape:sm:grid-cols-2`}>
           {q.choices.map((c, i) => <ChoiceCard key={i} i={i} c={c} g={g} state="open" onClick={open ? () => pick(i) : undefined} />)}
         </div>
       </>
@@ -473,14 +459,14 @@ function PhoneBlind({ view, g, timerSlot }: { view: RoomView; g: BlindViewData; 
   }
   const waiting = isPlayer && listen && (g.iAnswered || sent); // maquette TelAttente : ni chrono ni barre
   const reveal = g.phase === "reveal";
-  const pill = isPlayer && !waiting && (listen || (reveal && !mainScreen)) ? <Timer g={g} part="circle" /> : null;
+  const pill = isPlayer && !waiting && (listen || (reveal && !mainScreen)) ? <BlindTimer g={g} part="circle" /> : null;
   return (
     <div className="flex min-h-full w-full flex-1 flex-col gap-3">
       {deck.element}
       <p className="sr-only" role="status" aria-live="polite">{announce}</p>
       {!mainScreen && isPlayer && <SoundToggle className="self-end" />}
       {pill && (timerSlot ? createPortal(pill, timerSlot) : <div className="self-end">{pill}</div>)}
-      {isPlayer && !waiting && (intro || listen || reveal || (g.phase === "summary" && !mainScreen)) && <Timer g={g} part="slim" />}
+      {isPlayer && !waiting && (intro || listen || reveal || (g.phase === "summary" && !mainScreen)) && <BlindTimer g={g} part="slim" />}
       {body}
     </div>
   );

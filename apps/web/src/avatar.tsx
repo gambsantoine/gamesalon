@@ -45,14 +45,16 @@ export const hueColor = (hue: number): string => {
 
 /** Couronne de l'hôte. */
 export function Crown({ size = 24 }: { size?: number }) {
-  return <svg viewBox="0 0 24 24" width={size} height={size} role="img" aria-label="Hôte" className="shrink-0"><path d="M3 19 L2 7 L8 12 L12 4 L16 12 L22 7 L21 19 Z" fill="#FFB43D" /></svg>;
+  return <svg viewBox="0 0 24 24" width={size} height={size} style={{ width: au(size), height: au(size) }} role="img" aria-label="Hôte" className="shrink-0"><path d="M3 19 L2 7 L8 12 L12 4 L16 12 L22 7 L21 19 Z" fill="#FFB43D" /></svg>;
 }
 
+/** Taille en « px de maquette » : suit `--au` (= l'unité fluide du téléphone ; 1 px partout ailleurs, donc grands écrans inchangés). */
+const au = (n: number) => `calc(${n} * var(--au, 1px))`;
 export function Avatar({ seed, size = 40, fill }: { seed: string; size?: number; fill?: boolean }) {
   const a = resolve(seed);
   return (
     <span aria-hidden className="inline-flex shrink-0 overflow-hidden rounded-full"
-      style={fill ? { width: "100%", height: "100%", background: hueColor(a.hue) } : { width: size, height: size, background: hueColor(a.hue) }}>
+      style={fill ? { width: "100%", height: "100%", background: hueColor(a.hue) } : { width: au(size), height: au(size), background: hueColor(a.hue) }}>
       <img src={`/avatars/${a.id}.png`} alt="" width={size} height={size} draggable={false} className="h-full w-full object-cover" />
     </span>
   );

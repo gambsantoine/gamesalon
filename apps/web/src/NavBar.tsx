@@ -31,7 +31,7 @@ export function NavBar({ profile, onEdit, locked, wide }: { profile: Profile | n
       <nav aria-label="Navigation principale" className={`mx-auto flex w-full items-center justify-between px-4 py-3 sm:py-5 ${wide ? "sm:px-12" : "max-w-5xl sm:px-8"}`}>
         {locked
           ? <span className="inline-flex min-h-11 items-center font-display text-xl font-extrabold sm:text-2xl">{t.appName}</span>
-          : <a href="/" onClick={(e) => { e.preventDefault(); conn.clearError(); navigate("/"); }} className="inline-flex min-h-11 items-center font-display text-xl font-extrabold sm:text-[26px]">{t.appName}</a>}
+          : <a href="/" onClick={(e) => { e.preventDefault(); conn.clearError(); navigate("/"); }} className="inline-flex min-h-11 items-center font-display text-xl font-extrabold sm:text-[1.625rem]">{t.appName}</a>}
         {profile && locked && (
           <span className="flex min-h-11 items-center gap-2 rounded-full bg-panel py-1 pl-1 pr-4 text-sm font-bold sm:text-lg">
             <Avatar seed={profile.avatar} size={36} /> <span className="max-w-[8rem] truncate">{profile.pseudo}</span>

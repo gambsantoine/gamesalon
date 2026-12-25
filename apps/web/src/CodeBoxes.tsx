@@ -42,7 +42,7 @@ export function CodeBoxes({ onComplete, onChange, length = CODE_LEN, numeric = f
             else if (e.key === "ArrowLeft" && i > 0) { e.preventDefault(); refs.current[i - 1]?.focus(); }
             else if (e.key === "ArrowRight" && i < length - 1) { e.preventDefault(); refs.current[i + 1]?.focus(); }
           }}
-          className="field h-[4.5rem] min-w-0 max-w-16 flex-1 px-0 text-center font-display text-3xl font-extrabold uppercase sm:h-[5.25rem] sm:text-[38px]" />
+          className="field h-[4.5rem] min-w-0 max-w-16 flex-1 px-0 text-center font-display text-3xl font-extrabold uppercase sm:h-[5.25rem] sm:text-[2.375rem]" />
       ))}
     </div>
   );

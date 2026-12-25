@@ -49,12 +49,13 @@ a { color: inherit; }
 @media (prefers-reduced-motion: reduce) { .emoji-float { animation: none; opacity: 1; } .pop-in { animation: none; } .btn-lime:active { transform: none; } }
 
 /* Unité fluide « maquette » : 1u = 1 px d'une maquette 1280×720, mise à l'échelle sur l'écran réel (sans cadre fixe ni bandes). */
-:root { --u: min(.078125vw, .1388889vh); }
-@media (max-width: 767px), (max-height: 420px) { :root { --u: 1px; } }
+:root { --u: min(.078125vw, .1388889vh); --au: 1px; }
+/* Téléphone : unité fluide (≈ 1 px à 390×844, taille des maquettes Tel*), bornée .82–1,3 px ; la hauteur plafonne l'échelle (paysage). Le rem suit : tout le Tailwind s'adapte à l'écran réel. */
+@media (max-width: 767px), (max-height: 420px) { :root { --u: clamp(.82px, min(.2564vw, .1185vh), 1.3px); --au: var(--u); } html { font-size: calc(16 * var(--u)); } }
 /* Host / Distanciel : maquettes 1440×900 (la TV reste sur 1280×720). */
 /* Au-delà de 1440×900 l'échelle croît un peu moins vite que l'écran (×1,16 à 1920×1080, comme la planche Fhd) ; en dessous elle reste proportionnelle. */
 .u-host { --u: min(min(.0694444vw, .1111111vh), calc(.18px + .82 * min(.0694444vw, .1111111vh))); }
-@media (max-width: 767px), (max-height: 420px) { .u-host { --u: 1px; } }
+@media (max-width: 767px), (max-height: 420px) { .u-host { --u: clamp(.82px, min(.2564vw, .1185vh), 1.3px); } }
 .d-danger { display: inline-flex; align-items: center; justify-content: center; height: max(44px, calc(56 * var(--u))); box-sizing: border-box; padding: 0 calc(32 * var(--u)); border: 0; border-radius: 999px; background: #FF5C9D; color: #0F0B24; font-family: "Bricolage Grotesque", system-ui, sans-serif; font-size: max(16px, calc(20 * var(--u))); font-weight: 800; cursor: pointer; }
 .d-danger:disabled { opacity: .5; }
 .d-lime, .d-ghost, .d-pinkline { display: inline-flex; align-items: center; justify-content: center; gap: calc(8 * var(--u)); height: max(44px, calc(56 * var(--u))); box-sizing: border-box; border-radius: 999px; white-space: nowrap; cursor: pointer; }
@@ -196,4 +197,41 @@ html.kb-open .link-foot { display: none; }
   .modal-box h2 { font-size: 1.35rem !important; }
   .modal-text { font-size: .85rem !important; line-height: 1.3 !important; gap: .4rem !important; }
   .modal-actions > button, .modal-cancel { min-height: 2.9rem; font-size: 1rem !important; }
+}
+
+/* Minuteur : pulsation douce sous 5 s (supprimée si l'utilisateur réduit les animations). */
+@keyframes timer-pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.08); } }
+.timer-urgent { animation: timer-pulse 1s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .timer-urgent { animation: none; } }
+
+/* ===== Téléphone : planchers de lisibilité et cibles tactiles (le rem suit l'unité fluide, qui descend à .82 sur petit écran) ===== */
+@media (max-width: 767px), (max-height: 420px) {
+  /* Texte jamais sous 12 px réels (text-xs / text-sm de Tailwind) ; champs de saisie ≥ 16 px (pas de zoom iOS). */
+  .text-xs, .text-sm { font-size: max(12px, .875rem); }
+  input:not([type="checkbox"]):not([type="radio"]), textarea, select { font-size: max(16px, 1em); }
+  /* Cibles tactiles ≥ 44 px réels pour tout contrôle visible. */
+  button:not(.sr-only), [role="button"], [role="radio"], select, input[type="search"], input[type="text"] { min-height: 44px; }
+  button:not(.sr-only) { min-width: 44px; }
+  .chip-room, .chip-mode { font-size: max(12px, .75rem) !important; }
+  /* Barre de réactions : 8 boutons de 44 px ne tiennent pas sous 384 px de large → défilement horizontal plutôt que cibles écrasées. */
+  [role="group"]:has(> button[aria-label^="Réagir"]) { overflow-x: auto; scrollbar-width: none; justify-content: safe center; }
+  [role="group"]:has(> button[aria-label^="Réagir"]) > button { flex: 1 0 44px; }
+  /* Classement de fin de partie (composant partagé room-ui) : colonnes séparées, chiffres tabulaires, en-têtes lisibles. */
+  html.room-lock table { table-layout: auto; }
+  html.room-lock thead th { font-size: max(12px, .75rem) !important; line-height: 1.15; white-space: normal; vertical-align: bottom; padding: 0 .35rem .15rem; }
+  html.room-lock thead th:first-child { font-size: 0 !important; padding: 0 !important; width: 1px; }
+  html.room-lock tbody td:first-child { padding-left: .9rem !important; padding-right: .25rem; width: 1px; }
+  html.room-lock thead th:last-child { padding-right: .9rem !important; }
+  html.room-lock tbody td { font-variant-numeric: tabular-nums; white-space: nowrap; padding-left: .5rem; padding-right: .25rem; }
+  html.room-lock tbody td:nth-child(2) { white-space: normal; max-width: 0; width: 100%; padding-left: .25rem; }
+  html.room-lock tbody td:last-child { min-width: 4.2ch; padding-right: .9rem !important; padding-left: .75rem; }
+  html.room-lock tbody td:nth-last-child(2):not(:nth-child(2)) { padding-left: .6rem; }
+}
+
+/* /play en paysage (568×320 … 932×430) : les deux cartes côte à côte (min-width:0 pour que la saisie du code rétrécisse), actions dessous. */
+@media (max-height: 420px) and (min-width: 560px) {
+  .play-main { align-content: flex-start; gap: .5rem; padding-bottom: .25rem; }
+  .play-main > section { flex: 1 1 40%; min-width: 0; min-height: 0; justify-content: center; padding: .6rem .9rem; gap: .5rem; }
+  .play-main > :not(section) { flex: 1 1 100%; display: flex; justify-content: center; gap: .5rem; }
+  .play-main > :not(section) > * { min-height: 44px; }
 }

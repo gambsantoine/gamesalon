@@ -132,7 +132,7 @@ export function Room({ id }: { id?: string }) {
   return wrap(
     <>
       {!playing && <PhoneNav profile={profile} />}
-      <main className={`flex min-h-0 flex-1 flex-col overflow-x-hidden px-4 ${hostLobby ? "gap-[18px] overflow-y-auto pt-1" : view.phase === "lobby" ? "gap-3.5 overflow-hidden pt-2" : "gap-3 overflow-y-auto pt-2"}`}>
+      <main className={`flex min-h-0 flex-1 flex-col overflow-x-hidden px-4 ${hostLobby ? "gap-[1.125rem] overflow-y-auto pt-1" : view.phase === "lobby" ? "gap-3.5 overflow-hidden pt-2" : "gap-3 overflow-y-auto pt-2"}`}>
         {playing && (
           <div className="flex min-h-11 shrink-0 items-center justify-between gap-2">
             <div className="flex min-w-0 items-center gap-2.5">
@@ -153,7 +153,7 @@ export function Room({ id }: { id?: string }) {
         {hostLobby ? <HostLobbyBody view={view} status={status} /> : (
           <>
             {!playing && <PhaseBanner view={view} />}
-            <div className={`flex min-h-0 flex-1 flex-col gap-4 ${playing ? "" : "justify-start"}`}>
+            <div className={`flex min-h-0 flex-1 flex-col gap-4 ${playing ? "" : "justify-start"} ${view.phase === "results" ? "!flex-none" : ""}`}>
               {view.phase === "lobby" && <PhoneLobbyGrid players={view.players} hostId={view.hostId} />}
               {playing && slot && <GameView view={view} timerSlot={slot} />}
               {view.phase === "results" && <Results view={view} />}
@@ -245,7 +245,7 @@ function HostSheet({ quizPhase, blind, onClose, onSkip, onQuit, onCloseRoom }: {
   return (
     <div className="fixed inset-0 z-50 flex items-end bg-ink/[.72]" onMouseDown={(e) => { if (e.target === e.currentTarget) onClose(); }}>
       <section ref={boxRef} role="dialog" aria-modal="true" aria-labelledby="host-sheet-title" className="mx-auto grid max-h-[92dvh] w-full max-w-xl gap-3 overflow-y-auto rounded-t-[36px] bg-panel px-4 pt-3 shadow-[0_-2px_0_#3A2F82]" style={{ paddingBottom: "max(1.75rem, env(safe-area-inset-bottom))" }}>
-        <span aria-hidden className="mx-auto h-[5px] w-11 rounded-full bg-line2" />
+        <span aria-hidden className="mx-auto h-[0.3125rem] w-11 rounded-full bg-line2" />
         <div className="flex items-center justify-between">
           <h2 id="host-sheet-title" className="font-display text-2xl font-extrabold">{t.hostOptions}</h2>
           <button ref={closeRef} type="button" onClick={onClose} aria-label={t.close} className="grid h-11 w-11 place-items-center rounded-full bg-card"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden><path d="M6 6l12 12M18 6L6 18" /></svg></button>

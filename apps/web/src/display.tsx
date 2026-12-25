@@ -7,6 +7,7 @@ import { conn, useNet } from "./net";
 import { t } from "./i18n";
 import { COLORS, INK, SHAPE_PATHS, SHAPE_NAMES, fmtSec, quizStatus, tq, useCountdown, SoundToggle, SoundUnlock, type QuizViewData } from "./pages/QuizView";
 import { GameView } from "./pages/GameView";
+import { Timer } from "./Timer";
 import { useQuizSounds } from "./sound";
 /** Reste monté pendant toute la partie (y compris les résultats) : joue les sons du quiz sur l'écran principal. */
 function SoundDriver({ view }: { view: RoomView }) { useQuizSounds(view, true); return <SoundUnlock />; }
@@ -28,7 +29,8 @@ export const ScaleCtx = createContext(false);
 export const useTv = () => useContext(ScaleCtx);
 /** Valeur de `--u` en pixels (pour les calculs d'ajustement), identique à celle de la feuille de style. */
 function unitPx(tv: boolean): number {
-  if (innerWidth < 768 || innerHeight <= 420) return 1;
+  // Téléphone : même formule que `--u` dans index.css (clamp(.82px, min(.2564vw, .1185vh), 1.3px)).
+  if (innerWidth < 768 || innerHeight <= 420) return Math.min(1.3, Math.max(0.82, Math.min(innerWidth * 0.002564, innerHeight * 0.001185)));
   const s = Math.min(innerWidth / (tv ? 1280 : 1440), innerHeight / (tv ? 720 : 900));
   return Math.max(0.3, tv ? s : Math.min(s, 0.18 + 0.82 * s));
 }
@@ -67,9 +69,11 @@ const chipRoom = (size: number, pad: [number, number] = [6, 16]): CSSProperties 
 function JoinHeader({ view }: { view: RoomView }) {
   const tv = useTv();
   const qr = useQr(`${location.origin}/play/${view.code}`, 400);
-  const z = tv
+  const hk = !tv && innerWidth >= 1600 ? 0.86 : 1; // la planche Fhd garde le bandeau ≈ 15 % plus petit que l'échelle du reste
+  const z0 = tv
     ? { r: 24, pad: [8, 14, 8, 22], gap: 18, p1: 18, p2: 15, m2: 2, tw: 44, th: 56, tr: 12, tf: 38, tg: 6, q: 64, qr: 10, qp: 4 }
     : { r: 28, pad: [12, 20, 12, 28], gap: 28, p1: 20, p2: 16, m2: 4, tw: 56, th: 70, tr: 14, tf: 48, tg: 10, q: 80, qr: 14, qp: 5 };
+  const z = { ...z0, r: z0.r * hk, pad: z0.pad.map((n) => n * hk), gap: z0.gap * hk, p1: z0.p1 * hk, p2: z0.p2 * hk, tw: z0.tw * hk, th: z0.th * hk, tr: z0.tr * hk, tf: z0.tf * hk, tg: z0.tg * hk, q: z0.q * hk };
   return (
     <header style={{ alignSelf: "center", maxWidth: "100%", boxSizing: "border-box", display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "center", gap: u(z.gap), background: "#1B1540", borderRadius: u(z.r), padding: z.pad.map((n) => u(n)).join(" "), flex: "none" }}>
       <div style={{ minWidth: 0 }}>
@@ -92,7 +96,8 @@ function Pills({ view }: { view: RoomView }) {
   const tv = useTv();
   const [ref, box] = useBox<HTMLUListElement>();
   const n = view.players.length;
-  const base = unitPx(tv);
+  // pastilles : pleine échelle de la maquette (la planche Fhd les agrandit comme l'écran), contrairement au reste de l'interface Host plafonné
+  const base = innerWidth < 768 || innerHeight <= 420 ? 1 : Math.max(0.3, Math.min(innerWidth / (tv ? 1280 : 1440), innerHeight / (tv ? 720 : 900)));
   const z0 = tv ? { w: 220, av: 56, f: 28, gap: 12, pad: [8, 20, 8, 8], crown: 24, h: 72 } : { w: 282, av: 90, f: 34, gap: 16, pad: [12, 26, 12, 12], crown: 30, h: 114 };
   // la pastille s'élargit pour que le plus long pseudo tienne en entier (jamais de « Basti… »)
   const longest = Math.min(16, Math.max(0, ...view.players.map((p) => p.pseudo.length)));
@@ -174,27 +179,22 @@ function StageLobby({ view, isHost }: { view: RoomView; isHost: boolean }) {
 
 // ---- Quiz ---------------------------------------------------------------------------------------------------------------
 function Circle({ g }: { g: QuizViewData }) {
-  const intro = g.phase === "intro", summary = g.phase === "summary";
-  const reveal = g.phase === "reveal";
+  const intro = g.phase === "intro", summary = g.phase === "summary", reveal = g.phase === "reveal";
   const running = intro || summary || reveal || g.phase === "question";
-  const left = useCountdown(g.endsAt, running);
-  const secs = Math.ceil(left / 1000);
-  const color = intro || summary ? "#fff" : g.phase === "question" ? "#C6FF3D" : reveal ? "#C4BCEE" : "#5B4FA8";
-  return (
-    <span role="timer" aria-label={`${running ? secs : 0} secondes restantes`} style={{ ...display, display: "flex", alignItems: "center", justifyContent: "center", width: u(96), height: u(96), minWidth: 56, minHeight: 56, borderRadius: "50%", border: `${u(8)} solid ${color}`, boxSizing: "border-box", fontSize: fz(44), fontWeight: 800, flex: "none", fontVariantNumeric: "tabular-nums" }}>{running ? secs : 0}</span>
-  );
+  const total = intro ? g.introMs : summary ? (g.summaryMs ?? 3000) : reveal ? (g.revealMs ?? 5000) : g.seconds * 1000;
+  return <Timer endsAt={g.endsAt} totalMs={total} active={running} tone={g.phase === "question" ? "active" : "passive"} variant="ring" size={`max(3.5rem, ${u(96)})`} />;
 }
 function Bar2({ g, width }: { g: QuizViewData; width: number }) {
   const intro = g.phase === "intro";
   const running = intro || g.phase === "summary" || g.phase === "reveal";
-  const left = useCountdown(g.endsAt, running);
   const total = intro ? g.introMs : g.phase === "reveal" ? (g.revealMs ?? 5000) : (g.summaryMs ?? 3000);
-  return (
-    <div aria-hidden style={{ width: `min(${u(width)}, 100%)`, height: u(12), minHeight: 6, borderRadius: 999, background: "#271E5E" }}>
-      <div style={{ width: `${running ? Math.min(1, left / total) * 100 : 0}%`, height: "100%", borderRadius: 999, background: "#fff", transition: "width .2s linear" }} className="prog-fill" />
-    </div>
-  );
+  return <div aria-hidden style={{ width: `min(${u(width)}, 100%)` }}><Timer endsAt={g.endsAt} totalMs={total} active={running} tone="passive" variant="bar" /></div>;
 }
+
+/** Réduction par palier de la taille d'un texte selon sa longueur (questions de 140 caractères, choix de 30+ caractères). */
+const lenScale = (len: number, tiers: [number, number][]) => { for (const [max, k] of tiers) if (len <= max) return k; return tiers[tiers.length - 1]![1] * 0.85; };
+const TITLE_TIERS: [number, number][] = [[40, 1], [70, 0.82], [100, 0.68], [140, 0.56], [200, 0.48]];
+const CHOICE_TIERS: [number, number][] = [[14, 1], [24, 0.8], [36, 0.62], [60, 0.5]];
 
 function Choice({ i, n, c, g, state, checked, onClick }: { i: number; n: number; c: { text?: string; image?: string }; g: QuizViewData; state: "open" | "locked" | "reveal"; checked?: boolean; onClick?: () => void }) {
   const tv = useTv();
@@ -202,17 +202,18 @@ function Choice({ i, n, c, g, state, checked, onClick }: { i: number; n: number;
   const right = !!g.question.correct?.includes(i);
   const mine = !!g.myChoices?.includes(i);
   const count = g.counts?.[i];
-  const font = (tv ? 52 : 46) * (n >= 5 ? 0.75 : 1);
+  const longest = Math.max(0, ...g.question.choices.map((x) => (x.text ?? "").length));
+  const font = (tv ? 52 : 46) * (n >= 5 ? 0.75 : 1) * lenScale(longest, CHOICE_TIERS) * (n === 2 && longest <= 14 ? 1.15 : 1);
   const style: CSSProperties = {
     ...display, display: "flex", alignItems: "center", gap: u(24), borderRadius: u(36), padding: `0 ${u(tv ? 36 : 32)}`, minHeight: 0, minWidth: 0,
     fontSize: fz(font), fontWeight: 800, textAlign: "left", border: 0, background: COLORS[i], color: INK[i],
     opacity: revealed && !right ? 0.35 : 1, boxShadow: revealed && right ? `0 0 0 ${u(6)} #F6F3FF` : checked || (mine && state === "locked") ? `0 0 0 ${u(5)} #F6F3FF` : "none",
-    cursor: onClick ? "pointer" : "default",
+    cursor: onClick ? "pointer" : "default", gridColumn: n === 3 && i === 2 ? "1 / -1" : undefined,
   };
   const body = (
     <>
-      <span aria-hidden style={{ width: u(72), height: u(72), minWidth: 36, minHeight: 36, borderRadius: "50%", background: "rgba(15,11,36,.22)", display: "flex", alignItems: "center", justifyContent: "center", flex: "none" }}>
-        <svg viewBox="0 0 24 24" fill={INK[i]} style={{ width: u(tv ? 40 : 38), height: u(tv ? 40 : 38), minWidth: 18, minHeight: 18 }}>{SHAPE_PATHS[i]}</svg>
+      <span aria-hidden style={{ height: `min(${u(72)}, 78%)`, aspectRatio: "1", minHeight: 28, borderRadius: "50%", background: "rgba(15,11,36,.22)", display: "flex", alignItems: "center", justifyContent: "center", flex: "none" }}>
+        <svg viewBox="0 0 24 24" fill={INK[i]} style={{ width: "55%", height: "55%" }}>{SHAPE_PATHS[i]}</svg>
       </span>
       {g.question.multiple && !revealed && (
         <span aria-hidden style={{ width: u(40), height: u(40), minWidth: 22, minHeight: 22, flex: "none", borderRadius: u(8), border: `${u(4)} solid currentColor`, display: "grid", placeItems: "center", background: checked ? "#0F0B24" : "transparent", color: checked ? "#F6F3FF" : "inherit", fontSize: fz(28) }}>{checked ? "✓" : ""}</span>
@@ -221,7 +222,7 @@ function Choice({ i, n, c, g, state, checked, onClick }: { i: number; n: number;
       {c.text && <span style={{ minWidth: 0, flex: revealed ? "0 1 auto" : 1, overflow: "hidden", display: "-webkit-box", WebkitLineClamp: 3, WebkitBoxOrient: "vertical", lineHeight: 1.1, overflowWrap: "anywhere" }}>{c.text}</span>}
       {revealed && right && <span aria-hidden style={{ fontSize: fz(46), flex: "none" }}>✓</span>}
       {revealed && count !== undefined && (
-        <span aria-hidden style={{ marginLeft: "auto", flex: "none", display: "flex", alignItems: "center", justifyContent: "center", minWidth: u(110), height: u(70), boxSizing: "border-box", borderRadius: 999, background: right ? "rgba(15,11,36,.35)" : "rgba(15,11,36,.35)", fontSize: fz(36), padding: `0 ${u(20)}`, color: "#fff", fontVariantNumeric: "tabular-nums" }}>{count}</span>
+        <span aria-hidden style={{ marginLeft: "auto", flex: "none", display: "flex", alignItems: "center", justifyContent: "center", minWidth: u(110), height: `min(${u(70)}, 74%)`, boxSizing: "border-box", borderRadius: 999, background: right ? "rgba(15,11,36,.35)" : "rgba(15,11,36,.35)", fontSize: fz(36), padding: `0 ${u(20)}`, color: "#fff", fontVariantNumeric: "tabular-nums" }}>{count}</span>
       )}
     </>
   );
@@ -239,7 +240,7 @@ function Summary({ view, g }: { view: RoomView; g: QuizViewData }) {
   const cols = rows.length > 24 ? 3 : rows.length > 12 ? 2 : 1;
   const perCol = Math.max(1, Math.ceil(rows.length / cols));
   let k = 1;
-  if (box.h && rows.length) for (k = 1; k > 0.35; k -= 0.05) if (perCol * 64 * base * k + (perCol - 1) * 8 * base * k <= box.h) break;
+  if (box.h && rows.length) for (k = 1; k > 0.35; k -= 0.05) if (perCol * 72 * base * k + (perCol - 1) * 8 * base * k <= box.h) break;
   const s = (v: number) => v * base * k;
   return (
     <div style={{ flex: 1, minHeight: 0, display: "flex", flexDirection: "column", alignItems: "center", gap: u(14) }}>
@@ -292,22 +293,22 @@ function StageQuiz({ view }: { view: RoomView }) {
         <span style={chipRoom(22)}>{t.roomLabel} {view.code}</span>
         <span style={{ display: "flex", alignItems: "center", gap: u(16) }}><SoundToggle /><Circle g={g} /></span>
       </div>
-      <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: u(8), textAlign: "center", flex: "none" }}>
+      <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: u(8), textAlign: "center", flex: "0 1 auto", minHeight: 0, maxWidth: "100%" }}>
         <span style={{ fontSize: fz(26), fontWeight: 700, color: "#C4BCEE" }}>{tq.question} {g.index + 1}/{g.total}{q.multiple ? ` · ${tq.multiple}` : ""}</span>
-        {!summary && <h1 style={{ ...display, margin: 0, maxWidth: u(tv ? 1000 : 1100), fontSize: fz(tv ? 72 : 60), lineHeight: 1.05, fontWeight: 800, letterSpacing: "-.02em", overflowWrap: "anywhere" }}>{q.text}</h1>}
+        {!summary && <h1 style={{ ...display, margin: 0, maxWidth: u(tv ? 1000 : 1100), fontSize: fz((tv ? 72 : 60) * lenScale(q.text.length, TITLE_TIERS) * (q.image ? 0.85 : 1)), lineHeight: 1.05, fontWeight: 800, letterSpacing: "-.02em", overflowWrap: "anywhere", display: "-webkit-box", WebkitBoxOrient: "vertical", WebkitLineClamp: 4, overflow: "hidden" }}>{q.text}</h1>}
       </div>
       {intro && (
         <div style={{ flex: 1, minHeight: 0, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: u(18) }}>
           {q.image && <img src={q.image} alt="" draggable={false} style={{ minHeight: 0, maxHeight: `min(55%, ${u(340)})`, maxWidth: `min(${u(640)}, 100%)`, objectFit: "contain", borderRadius: u(36) }} />}
-          <p style={{ margin: 0, fontSize: fz(24), color: "#C4BCEE", textAlign: "center" }}>{tq.reading} {Math.max(0, Math.ceil(readLeft / 1000))} s</p>
+          <p style={{ margin: 0, fontSize: fz(28), color: "#C4BCEE", textAlign: "center" }}>{tq.reading} {Math.max(0, Math.ceil(readLeft / 1000))} s</p>
           <Bar2 g={g} width={560} />
         </div>
       )}
       {summary && <Summary view={view} g={g} />}
       {!intro && !summary && (
         <>
-          {q.image && <img src={q.image} alt="" draggable={false} style={{ alignSelf: "center", minHeight: 0, maxHeight: "22%", objectFit: "contain", borderRadius: u(24), flex: "0 1 auto" }} />}
-          <div style={{ flex: 1, minHeight: 0, display: "grid", gap: u(n >= 5 ? 24 : 48), gridTemplateColumns: n <= 3 ? "minmax(0,1fr)" : "repeat(2,minmax(0,1fr))", gridAutoRows: "minmax(0,1fr)" }}>
+          {q.image && <img src={q.image} alt="" draggable={false} style={{ alignSelf: "center", minHeight: 0, maxHeight: "20%", maxWidth: "100%", objectFit: "contain", borderRadius: u(24), flex: "0 1 auto" }} />}
+          <div style={{ flex: 1, minHeight: 0, display: "grid", gap: u(n >= 5 ? 24 : 48), gridTemplateColumns: n <= 1 ? "minmax(0,1fr)" : "repeat(2,minmax(0,1fr))", gridAutoRows: "minmax(0,1fr)" }}>
             {q.choices.map((c, i) => (
               <Choice key={i} i={i} n={n} c={c} g={g} state={state} checked={g.iAnswered ? g.myChoices?.includes(i) : picked.includes(i)} onClick={canAnswer ? () => onPick(i) : undefined} />
             ))}
@@ -337,17 +338,21 @@ function StageResults({ view }: { view: RoomView }) {
   // Beaucoup de joueurs : plus de podium, le tableau se répartit en 2 à 4 colonnes pour rester lisible sans défiler.
   const many = rows.length > 12;
   let cols = many ? 2 : 1;
-  if (many && box.h) for (cols = 2; cols < 4; cols++) if ((Math.ceil(rows.length / cols) * 80 + 30) * base * 0.6 <= box.h) break;
+  if (many && box.h) for (cols = 2; cols < 4; cols++) if ((Math.ceil(rows.length / cols) * 80 + 44) * base * 0.6 <= box.h) break;
   const perCol = Math.ceil(rows.length / cols);
   let k = 1;
   // chaque ligne ≈ 72 u + 8 u d'espacement, l'en-tête ≈ 30 u : tout tient dans la hauteur disponible
-  if (box.h && rows.length) for (k = 1; k > 0.3; k -= 0.05) if ((perCol * 80 + 30) * base * k <= box.h) break;
+  if (box.h && rows.length) for (k = 1; k > 0.3; k -= 0.05) if ((perCol * 80 + 44) * base * k <= box.h) break;
   const s = (v: number) => v * base * k;
   const fs = (v: number) => Math.max(12, s(v));
   const podium = rows.slice(0, 3);
   const podH = tv ? [250, 330, 190] : [287, 379, 218];
   const pod = [[podium[1], 2, "#3DDCFF", podH[0]!], [podium[0], 1, "#C6FF3D", podH[1]!], [podium[2], 3, "#FFB43D", podH[2]!]] as const;
-  const th: CSSProperties = { fontWeight: 700, textAlign: "right", padding: 0, fontSize: fs(17) };
+  const th: CSSProperties = { fontWeight: 700, textAlign: "right", padding: 0, fontSize: fs(17), whiteSpace: "nowrap" };
+  // colonnes de chiffres dimensionnées sur le plus long nombre affiché (scores à 5-6 chiffres) : jamais collées
+  const maxTotal = Math.max(1, ...rows.map((p) => String(p.score).length));
+  const maxLocal = Math.max(1, ...rows.map((p) => String(local[p.playerId] ?? 0).length + 1));
+  const wTotal = Math.max(130, maxTotal * 21 + 48), wLocal = Math.max(150, maxLocal * 17 + 56);
   const slim = cols >= 3; // colonnes étroites : on garde rang, joueur, total
   const chunks = Array.from({ length: cols }, (_, c) => rows.slice(c * perCol, (c + 1) * perCol));
   return (
@@ -357,13 +362,13 @@ function StageResults({ view }: { view: RoomView }) {
         <div ref={ref} style={{ flex: 1, minHeight: 0, overflow: "auto", display: "flex", gap: s(16), alignItems: "flex-start" }}>
           {chunks.map((chunk, c) => (
           <table key={c} style={{ flex: 1, minWidth: 0, width: "100%", tableLayout: "fixed", borderCollapse: "separate", borderSpacing: `0 ${s(8)}px`, textAlign: "left", fontSize: fs(24) }}>
-            <colgroup><col style={{ width: s(70) }} /><col />{rights && !slim && <col style={{ width: s(130) }} />}{!slim && <col style={{ width: s(150) }} />}<col style={{ width: s(130) }} /></colgroup>
+            <colgroup><col style={{ width: s(70) }} /><col />{rights && !slim && <col style={{ width: s(130) }} />}{!slim && <col style={{ width: s(wLocal) }} />}<col style={{ width: s(wTotal) }} /></colgroup>
             <thead style={{ color: "#C4BCEE" }}>
               <tr>
                 <th scope="col" style={{ ...th, textAlign: "left", paddingLeft: s(20) }}>Rang</th>
                 <th scope="col"><span className="sr-only">Joueur</span></th>
-                {rights && !slim && <th scope="col" style={th}>Bonnes</th>}
-                {!slim && <th scope="col" style={th}>{t.localScore}</th>}
+                {rights && !slim && <th scope="col" style={{ ...th, paddingRight: s(16) }}>Bonnes</th>}
+                {!slim && <th scope="col" style={{ ...th, paddingRight: s(16) }}>{t.localScore}</th>}
                 <th scope="col" style={{ ...th, paddingRight: s(24) }}>Total</th>
               </tr>
             </thead>
@@ -381,9 +386,9 @@ function StageResults({ view }: { view: RoomView }) {
                         <span title={p.pseudo} style={{ minWidth: 0, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>{p.pseudo}</span>
                       </span>
                     </td>
-                    {rights && !slim && <td style={{ ...cell, textAlign: "right" }}>{rights[p.playerId] ?? 0}/{qv?.total}</td>}
-                    {!slim && <td style={{ ...cell, textAlign: "right" }}>+{local[p.playerId] ?? 0}</td>}
-                    <td style={{ ...cell, ...display, textAlign: "right", paddingRight: s(24), borderRadius: "0 999px 999px 0", fontSize: fs(30), fontWeight: 800 }}>{p.score}</td>
+                    {rights && !slim && <td style={{ ...cell, textAlign: "right", whiteSpace: "nowrap", paddingRight: s(16) }}>{rights[p.playerId] ?? 0}/{qv?.total}</td>}
+                    {!slim && <td style={{ ...cell, textAlign: "right", fontVariantNumeric: "tabular-nums", whiteSpace: "nowrap", paddingRight: s(16) }}>+{local[p.playerId] ?? 0}</td>}
+                    <td style={{ ...cell, ...display, textAlign: "right", paddingRight: s(24), borderRadius: "0 999px 999px 0", fontSize: fs(30), fontWeight: 800, fontVariantNumeric: "tabular-nums", whiteSpace: "nowrap" }}>{p.score}</td>
                   </tr>
                 );
               })}
@@ -497,10 +502,10 @@ function Choosing({ view }: { view: RoomView }) {
     return { name: r.name, items: r.items.slice(from, from + 5) };
   });
   const tile = (it: ThemeItem, on: boolean) => (
-    <li key={it.id || "mix"} aria-current={on ? "true" : undefined} style={{ position: "relative", boxSizing: "border-box", minWidth: 0, height: u(84), minHeight: 56, borderRadius: u(20), padding: `0 ${u(16)}`, overflow: "hidden", display: "flex", flexDirection: "column", justifyContent: "center",
+    <li key={it.id || "mix"} aria-current={on ? "true" : undefined} style={{ position: "relative", boxSizing: "border-box", minWidth: 0, height: u(84), minHeight: 56, borderRadius: u(20), padding: `0 ${u(12)} 0 ${u(16)}`, overflow: "hidden", display: "flex", flexDirection: "column", justifyContent: "center",
       background: on ? "#C6FF3D" : `linear-gradient(135deg, ${it.color}66 0%, #271E5E 70%)`, color: on ? "#0F0B24" : "#F6F3FF" }}>
       <span aria-hidden style={{ position: "absolute", right: u(-6), bottom: u(-14), fontSize: `max(36px, ${u(64)})`, lineHeight: 1, opacity: 0.95, transform: "rotate(-12deg)", filter: "drop-shadow(0 4px 6px rgba(0,0,0,.35))" }}>{it.emoji}</span>
-      <span style={{ ...display, position: "relative", maxWidth: "100%", fontSize: fz(20), lineHeight: 1.1, fontWeight: 800, overflowWrap: "break-word" }}>{it.name}{on && <span className="sr-only"> (choisi)</span>}</span>
+      <span style={{ ...display, position: "relative", maxWidth: "100%", paddingRight: u(6), boxSizing: "border-box", fontSize: `max(11px, ${u(18)})`, lineHeight: 1.1, fontWeight: 800, overflowWrap: "break-word", hyphens: "auto" }}>{it.name}{on && <span className="sr-only"> (choisi)</span>}</span>
     </li>
   );
   return (

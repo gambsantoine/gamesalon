@@ -42,6 +42,9 @@ class Connection {
   private offset = 0;
   private timers: ReturnType<typeof setInterval>[] = [];
   private stopped = true;
+  /** Mode simulé (/dev/screen) : aucune connexion, vue injectée, horloge figée. */
+  private mocked = false;
+  private frozen: number | null = null;
   private retry: ReturnType<typeof setTimeout> | null = null;
   private emojiListeners = new Set<(e: { id: string; playerId: string; emoji: string }) => void>();
 
@@ -51,14 +54,23 @@ class Connection {
   private set(p: Partial<NetState>) { this.state = { ...this.state, ...p }; this.listeners.forEach((l) => l()); }
 
   /** Heure serveur estimée (NET-01) : sert aux comptes à rebours. */
-  serverNow() { return Date.now() + this.offset; }
+  serverNow() { return this.frozen ?? Date.now() + this.offset; }
+  /** Vrai en mode simulé : les minuteurs restent figés à leur valeur. */
+  isFrozen() { return this.frozen !== null; }
+  /** Outil de développement : remplace l'état de la connexion par des données simulées (aucun WebSocket ouvert). */
+  mock(p: Partial<NetState>, frozenNow: number | null = Date.now()) {
+    this.mocked = true; this.stopped = true; this.frozen = frozenNow;
+    this.set({ status: "open", ...p });
+  }
 
   start(hello: ClientMessage) {
+    if (this.mocked) return;
     this.hello = hello; this.stopped = false;
     if (!this.ws) this.open();
     else if (this.ws.readyState === WebSocket.OPEN) this.ws.send(JSON.stringify(hello));
   }
   stop() {
+    if (this.mocked) return;
     this.stopped = true;
     if (this.retry) { clearTimeout(this.retry); this.retry = null; }
     this.timers.forEach(clearInterval); this.timers = [];

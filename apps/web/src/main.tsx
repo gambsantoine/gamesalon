@@ -6,6 +6,8 @@ import { Tv } from "./pages/Tv";
 import { Link } from "./pages/Link";
 import { Play } from "./pages/Play";
 import { Room } from "./pages/Room";
+import { Dev, devToolsAllowed } from "./pages/Dev";
+import { DevScreen } from "./pages/DevScreen";
 import { applyMeta, metaForPath } from "./seo";
 import { initPwa, autoFullscreenOnFirstTap } from "./pwa";
 import { initKeyboardWatch } from "./keyboard";
@@ -37,6 +39,8 @@ function App() {
     h.focus({ preventScroll: true });
     window.scrollTo(0, 0);
   }, [path]);
+  if (path === "/dev" && devToolsAllowed()) return <Dev />;
+  if (path === "/dev/screen" && devToolsAllowed()) return <DevScreen />;
   if (path === "/tv") return <Tv />;
   if (path === "/link" || path.startsWith("/pair")) return <Link code={path.split("/")[2]} />;
   if (path === "/room" || path.startsWith("/room/")) return <Room id={path.split("/")[2]} />;

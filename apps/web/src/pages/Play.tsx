@@ -65,7 +65,7 @@ export function Play({ code }: { code?: string }) {
   const offline = status === "closed" && (!!code || !!store.get("hasRoom"));
   const showError = !!error && !(error.code === "room_not_found" && !code);
   return shell(
-    <main className="play-main mx-auto my-auto grid w-full max-w-[74.75rem] flex-none grid-cols-[minmax(0,1fr)] gap-6 px-4 pb-10 pt-4 sm:px-12 sm:pb-[84px] sm:pt-0 md:grid-cols-2">
+    <main className="play-main mx-auto my-auto grid w-full max-w-[74.75rem] flex-none grid-cols-[minmax(0,1fr)] gap-6 px-4 pb-10 pt-4 sm:px-12 sm:pb-[5.25rem] sm:pt-0 md:grid-cols-2">
       {(offline || showError) && (
         <div className="md:col-span-2">
           <ConnectionBanner show={offline} />
@@ -81,7 +81,7 @@ export function Play({ code }: { code?: string }) {
           onChange={(c) => { setTyped(c); if (error) conn.clearError(); }} onComplete={submitCode} />
         <p id="join-help" className="sr-only">{t.joinHelp}</p>
         <button type="button" disabled={typed.length < 5 || joining} aria-busy={joining} onClick={() => submitCode(typed)}
-          className="btn-ghost mt-auto min-h-[62px] !border-[3px] !border-lime px-6 text-xl !text-lime disabled:opacity-50">{joining ? t.joining : t.join}</button>
+          className="btn-ghost mt-auto min-h-[3.875rem] !border-[3px] !border-lime px-6 text-xl !text-lime disabled:opacity-50">{joining ? t.joining : t.join}</button>
         <p role="status" className="sr-only">{joining ? t.joining : ""}</p>
       </section>
       <section aria-labelledby="create-title" className="flex flex-col gap-5 rounded-[36px] bg-lime p-7 text-ink sm:min-h-[26.25rem] sm:p-10">
@@ -90,8 +90,8 @@ export function Play({ code }: { code?: string }) {
         <button onClick={() => setChoosingMode(true)} aria-haspopup="dialog" className="!outline-ink mt-auto flex min-h-14 items-center justify-center rounded-full bg-ink px-6 py-5 font-display text-2xl font-extrabold text-[#F6F3FF]">+ {t.createButton} ›</button>
       </section>
       <div className="flex flex-wrap justify-center gap-3 md:col-span-2">
-        <button onClick={() => navigate("/link")} className="btn-soft px-5 text-[15px]">{t.linkRoom}</button>
-        <button onClick={() => setConfirmForget(true)} className="btn-soft px-5 text-[15px]">{t.forget}</button>
+        <button onClick={() => navigate("/link")} className="btn-soft px-5 text-[0.9375rem]">{t.linkRoom}</button>
+        <button onClick={() => setConfirmForget(true)} className="btn-soft px-5 text-[0.9375rem]">{t.forget}</button>
       </div>
 
       {choosingMode && (

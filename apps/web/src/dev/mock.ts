@@ -1,0 +1,159 @@
+import { THEMES, QUESTION_TEXT_MAX, CHOICE_TEXT_MAX, type Question } from "@salon/game-quiz";
+import type { PlayerInfo, RoomView } from "@salon/core";
+import { AVATARS } from "../avatar";
+import type { QuizViewData } from "../pages/QuizView";
+import type { BlindViewData } from "../pages/BlindTestView";
+
+/**
+ * Données simulées pour /dev : fabrique une RoomView complète (lobby, quiz, blind test, résultats) sans serveur.
+ * Tout est déterminé par la graine (`seed`) : la même graine redonne exactement le même écran, une nouvelle graine change
+ * la question, les choix, les joueurs, les scores. Le mode de texte pousse les limites (textes longs, pseudos de 16 caractères,
+ * scores à 5 chiffres, 24 joueurs…) pour éprouver les mises en page.
+ */
+export type Scenario =
+  | "lobby" | "lobby-full" | "choosing-game" | "choosing-theme"
+  | "quiz-intro" | "quiz-question" | "quiz-answered" | "quiz-reveal" | "quiz-summary"
+  | "blind-intro" | "blind-listen" | "blind-reveal" | "results";
+export type Role = "tv" | "host" | "player" | "distance";
+export type TextMode = "normal" | "long" | "max";
+
+export const SCENARIOS: { id: Scenario; label: string }[] = [
+  { id: "lobby", label: "Lobby" }, { id: "lobby-full", label: "Lobby plein (24 joueurs)" },
+  { id: "choosing-game", label: "Choix du jeu" }, { id: "choosing-theme", label: "Choix du thème" },
+  { id: "quiz-intro", label: "Quiz · lecture" }, { id: "quiz-question", label: "Quiz · question" },
+  { id: "quiz-answered", label: "Quiz · réponse envoyée" }, { id: "quiz-reveal", label: "Quiz · résultat" },
+  { id: "quiz-summary", label: "Quiz · récap vitesse" },
+  { id: "blind-intro", label: "Blind · intro" }, { id: "blind-listen", label: "Blind · écoute" }, { id: "blind-reveal", label: "Blind · résultat" },
+  { id: "results", label: "Résultats finaux" },
+];
+export const ROLES: { id: Role; label: string }[] = [
+  { id: "tv", label: "TV (écran principal)" }, { id: "host", label: "Hôte (mode Host)" },
+  { id: "player", label: "Joueur (téléphone)" }, { id: "distance", label: "Distanciel" },
+];
+export const TEXT_MODES: { id: TextMode; label: string }[] = [
+  { id: "normal", label: "Textes normaux" }, { id: "long", label: "Textes longs" }, { id: "max", label: "Limites maximales" },
+];
+
+export function rng(seed: number) {
+  let a = seed >>> 0;
+  return () => {
+    a = (a + 0x6d2b79f5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+const NAMES = ["Antoine", "Léa", "Maximilien", "Zoé", "Jean-Christophe", "Yasmine", "Théo", "Capucine", "Bastien", "Mélodie", "Alexandre-Louis", "Inès", "Hugo", "Élisabeth", "Noé", "Anaïs", "Valentin", "Clémentine", "Raphaël", "Océane", "Gaspard", "Marie-Charlotte", "Sacha", "Jdhdjd"];
+const LONG_NAMES = ["Maximiliano_123456", "Jean-Christophe_99", "Anne-Sophie la Grande", "Xx_DarkKiller_xX_2000", "Wolfgang Amadeus M.", "ÉlisabethDeLaRochelle", "Bartholomé le Brave", "Pneumonoultram"];
+const EXTRA = ["et surtout dans quel pays se trouve exactement la ville concernée par cette question sur plusieurs lignes", "parmi toutes les propositions suivantes qui sont toutes assez longues"];
+const LONG_CHOICES = ["La République démocratique du Congo", "Les îles Sandwich du Sud et Géorgie", "Saint-Vincent-et-les-Grenadines", "Antoine Laurent de Lavoisier", "Charles-Louis de Secondat", "Un éléphant d'Afrique adulte", "Le théorème de Pythagore généralisé"];
+const BLIND_TITLES = ["Bohemian Rhapsody", "Là-bas (feat. Jean-Jacques Goldman)", "Smells Like Teen Spirit", "Je te promets", "Don't Stop Believin'", "Désenchantée", "Sweet Dreams (Are Made of This)", "Alors on danse"];
+const BLIND_ARTISTS = ["Queen", "Jean-Jacques Goldman & Michael Jones", "Nirvana", "Johnny Hallyday", "Journey", "Mylène Farmer", "Eurythmics", "Stromae", "Earth, Wind & Fire"];
+
+const trunc = (s: string, n: number) => (s.length <= n ? s : s.slice(0, n - 1).trimEnd() + "…");
+const pick = <T,>(r: () => number, a: readonly T[]): T => a[Math.floor(r() * a.length)]!;
+const stripes = (r: () => number) => {
+  const c = Array.from({ length: 3 }, () => `hsl(${Math.floor(r() * 360)} 70% 50%)`);
+  return `data:image/svg+xml;utf8,${encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200'><rect width='100' height='200' fill='${c[0]}'/><rect x='100' width='100' height='200' fill='${c[1]}'/><rect x='200' width='100' height='200' fill='${c[2]}'/></svg>`)}`;
+};
+
+/** Question réelle tirée au hasard de la banque (22 thèmes), puis étirée selon le mode de texte (jamais au-delà des limites de l'éditeur). */
+export function pickQuestion(seed: number, mode: TextMode): { q: Question; theme: string } {
+  const r = rng(seed);
+  const theme = pick(r, THEMES);
+  const base = pick(r, theme.questions);
+  const q: Question = { ...base, choices: base.choices.map((c) => ({ ...c })) };
+  if (mode !== "normal") {
+    q.text = trunc(`${q.text.replace(/\s*\?$/, "")} ${pick(r, EXTRA)} ?`, mode === "max" ? QUESTION_TEXT_MAX : 110);
+    q.choices = q.choices.map((c, i) => c.text !== undefined && (mode === "max" || i % 2 === 0)
+      ? { ...c, text: trunc(mode === "max" ? `${pick(r, LONG_CHOICES)} ${c.text}`.padEnd(CHOICE_TEXT_MAX, "W") : `${c.text} ${pick(r, LONG_CHOICES)}`, CHOICE_TEXT_MAX) } : c);
+  }
+  if (r() < 0.35 && !q.image) q.image = stripes(r);
+  return { q, theme: mode === "max" ? "Géographie, monuments & civilisations du monde" : theme.name };
+}
+
+function makePlayers(r: () => number, n: number, mode: TextMode, bigScores: boolean): PlayerInfo[] {
+  const names = mode === "normal" ? NAMES : [...LONG_NAMES, ...NAMES];
+  return Array.from({ length: n }, (_, i) => ({
+    playerId: `p${i}`,
+    pseudo: mode === "max" && i < 4 ? "M".repeat(16) : trunc(names[(i + Math.floor(r() * 5)) % names.length]!, 16),
+    avatar: AVATARS[Math.floor(r() * AVATARS.length)]!.id,
+    score: Math.floor((bigScores ? 20000 : 3000) * r() ** 1.5) + (mode === "max" && i === 0 ? 99999 : 0),
+    present: r() > 0.1,
+  })).sort((a, b) => b.score - a.score);
+}
+
+export interface Mock { view: RoomView; status: string }
+
+export function buildMock(scenario: Scenario, role: Role, seed: number, mode: TextMode, now = Date.now()): Mock {
+  const r = rng(seed * 7919 + 13);
+  const full = scenario === "lobby-full" || mode === "max";
+  const count = scenario === "lobby-full" ? 24 : scenario === "lobby" ? 1 + Math.floor(r() * 6) : 3 + Math.floor(r() * (full ? 20 : 6));
+  const players = makePlayers(r, Math.max(2, count), mode, mode === "max" || scenario === "results");
+  const mine = players[Math.floor(r() * players.length)]!;
+  const isGame = scenario.startsWith("quiz") || scenario.startsWith("blind");
+  const blind = scenario.startsWith("blind");
+  const phase: RoomView["phase"] = scenario === "results" ? "results" : isGame ? "playing" : "lobby";
+  const roomMode: RoomView["mode"] = role === "distance" ? "distance" : role === "host" ? "host" : "salon";
+
+  const view: RoomView = {
+    roomId: "MOCK", code: "4F5U4", mode: roomMode, phase, locked: false,
+    hostId: role === "player" ? players[0]!.playerId : mine.playerId,
+    selectedGame: isGame || scenario === "results" ? (blind ? "blindtest" : "quiz") : null,
+    choosing: scenario === "choosing-game" ? { step: "game" } : scenario === "choosing-theme" ? { step: "theme", theme: pick(r, THEMES).name } : null,
+    players,
+    you: role === "tv" ? { role: "display" } : role === "host" ? { role: "host", playerId: mine.playerId } : { role: "player", playerId: mine.playerId },
+    games: ["quiz", "blindtest"],
+  };
+
+  const total = 15, index = 2 + Math.floor(r() * 10);
+  const qd = pickQuestion(seed, mode);
+  const seconds = 20;
+  const set = <P extends string>(ph: P, remainMs: number, totalMs: number) => ({ phase: ph, endsAt: now + remainMs, startedAt: now + remainMs - totalMs });
+  const answered = Math.floor(players.length * (0.3 + r() * 0.6));
+  const correctIdx = qd.q.correct;
+  const rights = Object.fromEntries(players.map((p) => [p.playerId, Math.floor(r() * index)]));
+  const revealed = scenario === "quiz-reveal" || scenario === "quiz-summary";
+  const counts = qd.q.choices.map((_, i) => (correctIdx.includes(i) ? Math.ceil(players.length * 0.5) : Math.floor(r() * players.length * 0.3)));
+  const iAnswered = (role === "player" || role === "distance") && scenario !== "quiz-question" && scenario !== "blind-listen" && scenario !== "quiz-intro" && scenario !== "blind-intro";
+  const myChoices = iAnswered ? [Math.floor(r() * qd.q.choices.length)] : undefined;
+  const iCorrect = myChoices ? correctIdx.includes(myChoices[0]!) : undefined;
+  const speeds = players.slice(0, 8).map((p) => ({ playerId: p.playerId, ms: r() < 0.15 ? null : Math.floor(1500 + r() * 15000), ok: r() > 0.3 }));
+  const common = {
+    index, total, question: { id: qd.q.id, text: qd.q.text, image: qd.q.image, choices: qd.q.choices, choiceCount: qd.q.choices.length, multiple: !!qd.q.multiple, correct: revealed ? qd.q.correct : undefined },
+    answered, players: players.length, rights, finished: false, answeredIds: players.slice(0, answered).map((p) => p.playerId),
+  };
+
+  if (scenario.startsWith("quiz")) {
+    const ph = scenario === "quiz-intro" ? set("intro", 3000, 5000) : scenario === "quiz-reveal" ? set("reveal", 3500, 5000) : scenario === "quiz-summary" ? set("summary", 1500, 3000) : set("question" as const, 12000, seconds * 1000);
+    const g: QuizViewData = {
+      ...common, ...ph, seconds, introMs: 5000, summaryMs: 3000, revealMs: 5000,
+      counts: revealed ? counts : undefined, speeds: scenario === "quiz-summary" ? speeds : undefined,
+      iAnswered: role === "player" || role === "distance" ? iAnswered : undefined, myChoices, correct: revealed ? iCorrect : undefined, gain: revealed && iCorrect ? 50 + Math.floor(r() * 51) : revealed && myChoices ? 0 : undefined,
+    };
+    view.game = { id: "quiz", view: g, scores: Object.fromEntries(players.map((p) => [p.playerId, Math.floor(r() * 1500)])) };
+  } else if (blind) {
+    const ask: "title" | "artist" = r() < 0.5 ? "title" : "artist";
+    const title = pick(r, BLIND_TITLES), artist = pick(r, BLIND_ARTISTS);
+    const pool = ask === "title" ? BLIND_TITLES : BLIND_ARTISTS;
+    const correct = Math.floor(r() * 4);
+    const choices = Array.from({ length: 4 }, (_, i) => ({ text: trunc(i === correct ? (ask === "title" ? title : artist) : pick(r, pool), CHOICE_TEXT_MAX) }));
+    const ph = scenario === "blind-intro" ? set("intro", 2500, 4000) : scenario === "blind-reveal" ? set("reveal", 3500, 5000) : set("listen" as const, 14000, 20000);
+    const rv = scenario === "blind-reveal";
+    const g: BlindViewData = {
+      index, total, ...ph, seconds: 20, introMs: 4000, summaryMs: 3000, revealMs: 5000, themeId: null, skipped: 0,
+      question: { id: "b1", text: ask === "title" ? "Quel est le titre de ce morceau ?" : "Qui interprète ce morceau ?", ask, choices, choiceCount: 4, multiple: false, correct: rv ? [correct] : undefined },
+      track: rv ? { title: mode === "normal" ? title : "Je ne suis pas un héros (version longue)", artist: mode === "normal" ? artist : "Jean-Jacques Goldman & Michael Jones", cover: null } : undefined,
+      answered, players: players.length, rights, finished: false, counts: rv ? choices.map((_, i) => (i === correct ? Math.ceil(players.length / 2) : 1)) : undefined,
+      answeredIds: common.answeredIds, iAnswered: iAnswered || undefined, myChoices,
+      correct: rv && myChoices ? myChoices[0] === correct : undefined,
+      gain: rv && myChoices && myChoices[0] === correct ? 500 + Math.floor(r() * 500) : undefined,
+    };
+    view.game = { id: "blindtest", view: g, scores: Object.fromEntries(players.map((p) => [p.playerId, Math.floor(r() * 9000)])) };
+  } else if (scenario === "results") {
+    view.game = { id: "quiz", view: undefined, scores: Object.fromEntries(players.map((p) => [p.playerId, Math.floor(100 + r() * (mode === "max" ? 12000 : 1400))])) };
+  }
+  return { view, status: "open" };
+}
