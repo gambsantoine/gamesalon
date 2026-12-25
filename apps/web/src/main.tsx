@@ -8,6 +8,7 @@ import { Play } from "./pages/Play";
 import { Room } from "./pages/Room";
 import { Dev, devToolsAllowed } from "./pages/Dev";
 import { DevScreen } from "./pages/DevScreen";
+import { DevMusic } from "./pages/DevAudio";
 import { applyMeta, metaForPath } from "./seo";
 import { initPwa, autoFullscreenOnFirstTap } from "./pwa";
 import { initKeyboardWatch } from "./keyboard";
@@ -41,6 +42,7 @@ function App() {
   }, [path]);
   if (path === "/dev" && devToolsAllowed()) return <Dev />;
   if (path === "/dev/screen" && devToolsAllowed()) return <DevScreen />;
+  if (path === "/dev/music" && devToolsAllowed()) return <DevMusic />;
   if (path === "/tv") return <Tv />;
   if (path === "/link" || path.startsWith("/pair")) return <Link code={path.split("/")[2]} />;
   if (path === "/room" || path.startsWith("/room/")) return <Room id={path.split("/")[2]} />;

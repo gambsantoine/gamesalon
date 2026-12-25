@@ -17,6 +17,7 @@ services:
     restart: unless-stopped
     volumes: [salon-data:/data]
     environment:
+      SALON_DEV_AUDIO: "1" # test local : active /api/dev/audio (page /dev/music)
       TRUST_PROXY: "1" # le serveur n'est joignable que par Traefik : l'IP cliente vient de X-Forwarded-For
     labels:
       - traefik.enable=true

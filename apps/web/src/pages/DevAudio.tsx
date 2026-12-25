@@ -1,0 +1,156 @@
+import { useEffect, useRef, useState } from "react";
+import { playSound, setMuted, unlockAudio, useSoundState, type SoundName } from "../sound";
+
+/**
+ * Outils de test audio du laboratoire /dev :
+ *  - `DevSounds`  : panneau pour réécouter chaque son du jeu (bips, alarme, fanfare…), dans /dev ;
+ *  - `DevMusic`   : page /dev/music, chargement d'une musique par URL et saut à 1:00 (même principe que stream_v2.py :
+ *                   le navigateur demande des plages d'octets `Range`, la source doit les accepter pour pouvoir se placer à 1:00).
+ */
+
+const SOUNDS: { name: SoundName; label: string; rate?: number }[] = [
+  { name: "intro", label: "Intro" },
+  { name: "go", label: "Go" },
+  { name: "tick", label: "Bip décompte" },
+  { name: "tick", label: "Bip décompte (rapide ×1,64)", rate: 1.64 },
+  { name: "tickLast", label: "Dernier bip ×1,64", rate: 1.64 },
+  { name: "timeUp", label: "Alarme fin du chrono" },
+  { name: "right", label: "Bonne réponse" },
+  { name: "wrong", label: "Mauvaise réponse" },
+  { name: "recap", label: "Récap" },
+  { name: "first", label: "Premier" },
+  { name: "fanfare", label: "Fanfare" },
+];
+
+const btn = "min-h-11 rounded-xl bg-[#271E5E] px-4 py-2 text-left font-bold active:scale-95";
+
+export function DevSounds() {
+  const { muted } = useSoundState();
+  const [last, setLast] = useState("");
+  const play = (name: SoundName, label: string, rate = 1) => {
+    unlockAudio();
+    // L'AudioContext démarre au premier geste : on laisse un instant avant de jouer.
+    setTimeout(() => { playSound(name, 0, rate); setLast(`${label} · ${new Date().toLocaleTimeString()}`); }, 60);
+  };
+  const countdown = () => {
+    unlockAudio();
+    setTimeout(() => {
+      [5, 4, 3, 2, 1].forEach((n, i) => playSound(n === 1 ? "tickLast" : "tick", i * 1, 1 + (4 - i) * 0.16));
+      playSound("timeUp", 5);
+      setLast("Décompte 5→1 puis alarme");
+    }, 60);
+  };
+  return (
+    <section aria-label="Test des sons" className="mt-3 rounded-2xl bg-[#1B1540] p-4">
+      <h2 className="font-display text-xl font-extrabold">Sons du jeu</h2>
+      <p className="text-sm text-soft">Chaque bouton joue le son réel du jeu (bus maître + limiteur). Le volume de l’appareil reste réglé de votre côté.</p>
+      <div className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-4">
+        {SOUNDS.map((s) => <button key={s.label} type="button" onClick={() => play(s.name, s.label, s.rate)} className={btn}>{s.label}</button>)}
+        <button type="button" onClick={countdown} className={`${btn} bg-lime text-ink`}>Décompte 5 → 1 + alarme</button>
+      </div>
+      <label className="mt-3 flex items-center gap-2 font-bold"><input type="checkbox" checked={muted} onChange={(e) => setMuted(e.target.checked)} /> Son coupé (muet)</label>
+      <p role="status" className="mt-2 min-h-5 text-sm text-soft">{last && `Dernier son : ${last}`}</p>
+      <a href="/dev/music" className="mt-1 inline-block font-bold underline">Tester le chargement d’une musique par URL →</a>
+    </section>
+  );
+}
+
+type Mode = "direct" | "relay" | "itunes";
+const fmt = (s: number) => (Number.isFinite(s) ? `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}` : "—");
+const ranges = (r: TimeRanges) => Array.from({ length: r.length }, (_, i) => `${fmt(r.start(i))}–${fmt(r.end(i))}`).join(", ") || "aucune";
+const SKIP = 60;
+
+export function DevMusic() {
+  const [mode, setMode] = useState<Mode>("direct");
+  const [input, setInput] = useState("");
+  const [src, setSrc] = useState("");
+  const [log, setLog] = useState<string[]>([]);
+  const [tick, setTick] = useState(0);
+  const player = useRef<HTMLAudioElement>(null);
+  const add = (m: string) => setLog((l) => [`${new Date().toLocaleTimeString()} · ${m}`, ...l].slice(0, 40));
+
+  useEffect(() => {
+    const a = player.current;
+    if (!a) return;
+    const names = ["loadstart", "loadedmetadata", "canplay", "playing", "pause", "seeking", "seeked", "waiting", "stalled", "ended", "error"] as const;
+    const on = (e: Event) => {
+      const err = a.error ? ` (code ${a.error.code}${a.error.message ? ` : ${a.error.message}` : ""})` : "";
+      add(e.type + (e.type === "error" ? err : e.type === "seeked" ? ` → ${fmt(a.currentTime)}` : ""));
+      setTick((t) => t + 1);
+    };
+    const refresh = () => setTick((t) => t + 1);
+    const soft = ["timeupdate", "progress", "durationchange"];
+    names.forEach((n) => a.addEventListener(n, on));
+    soft.forEach((n) => a.addEventListener(n, refresh));
+    return () => { names.forEach((n) => a.removeEventListener(n, on)); soft.forEach((n) => a.removeEventListener(n, refresh)); };
+  }, []);
+
+  const urlFor = (m: Mode, v: string) => (m === "direct" ? v : m === "relay" ? `/api/dev/audio?url=${encodeURIComponent(v)}` : `/api/dev/audio?q=${encodeURIComponent(v)}`);
+  const load = () => {
+    const v = input.trim();
+    if (!v) return;
+    const u = urlFor(mode, v);
+    setSrc(u);
+    add(`chargement (${mode}) : ${mode === "direct" ? v : u}`);
+  };
+  // Même logique que stream_v2.py : si la musique est plus courte, on va juste avant la fin.
+  const jump = () => {
+    const a = player.current;
+    if (!a || !a.getAttribute("src")) return;
+    const go = () => {
+      const max = Number.isFinite(a.duration) ? Math.max(a.duration - 1, 0) : SKIP;
+      a.currentTime = Math.min(SKIP, max);
+      add(`saut demandé → ${fmt(a.currentTime)}`);
+    };
+    if (a.readyState >= 1) go(); else a.addEventListener("loadedmetadata", go, { once: true });
+    a.play().catch((e) => add(`lecture refusée : ${e?.name ?? e}`));
+  };
+  const nudge = (d: number) => { const a = player.current; if (a) a.currentTime = Math.max(0, a.currentTime + d); };
+  const probe = async () => {
+    if (!src) return;
+    try {
+      const r = await fetch(src, { headers: { Range: "bytes=0-0" } });
+      add(`Range 0-0 → HTTP ${r.status} · Content-Range ${r.headers.get("content-range") ?? "—"} · Accept-Ranges ${r.headers.get("accept-ranges") ?? "—"} · ${r.headers.get("content-type") ?? "?"}`);
+      await r.body?.cancel();
+    } catch (e) { add(`sonde Range impossible (${mode === "direct" ? "CORS probable : utilisez le mode relais" : String(e)})`); }
+  };
+
+  const a = player.current;
+  void tick;
+  return (
+    <div className="min-h-screen bg-[#0F0B24] p-4 text-white" style={{ overflow: "auto" }}>
+      <a href="/dev" className="text-sm underline">← Laboratoire /dev</a>
+      <h1 className="mt-1 font-display text-2xl font-extrabold">Test de chargement musique par URL</h1>
+      <p className="text-sm text-soft">Se placer à 1:00 demande une source qui accepte les plages d’octets (<code>Range</code>), comme le relais du blind test. Les modes « relais » et « iTunes » passent par le serveur (<code>SALON_DEV_AUDIO=1</code>).</p>
+      <div className="mt-3 flex max-w-3xl flex-col gap-2">
+        <fieldset className="flex flex-wrap gap-4 font-bold">
+          <legend className="sr-only">Mode de chargement</legend>
+          {([["direct", "Direct (navigateur)"], ["relay", "Relais serveur (URL)"], ["itunes", "Recherche iTunes (aperçu 30 s)"]] as [Mode, string][]).map(([m, l]) => (
+            <label key={m} className="flex items-center gap-2"><input type="radio" name="mode" checked={mode === m} onChange={() => setMode(m)} />{l}</label>
+          ))}
+        </fieldset>
+        <input value={input} onChange={(e) => setInput(e.target.value)} onKeyDown={(e) => e.key === "Enter" && load()} aria-label="Adresse de la musique"
+          placeholder={mode === "itunes" ? "Artiste titre (ex. Daft Punk Get Lucky)" : "https://exemple.com/musique.mp3"} className="min-h-11 rounded-xl bg-[#271E5E] px-4 text-base text-white placeholder:text-soft" />
+        <div className="flex flex-wrap gap-2">
+          <button type="button" onClick={load} className="min-h-11 rounded-xl bg-lime px-5 font-extrabold text-ink">Charger</button>
+          <button type="button" onClick={jump} className={btn}>Aller à 1:00</button>
+          <button type="button" onClick={() => nudge(-10)} className={btn}>−10 s</button>
+          <button type="button" onClick={() => nudge(10)} className={btn}>+10 s</button>
+          <button type="button" onClick={probe} className={btn}>Sonde Range</button>
+        </div>
+        <audio ref={player} src={src || undefined} controls preload="metadata" className="w-full" />
+        <dl className="grid grid-cols-[auto_1fr] gap-x-4 gap-y-1 rounded-2xl bg-[#1B1540] p-3 text-sm">
+          <dt className="text-soft">Position</dt><dd>{a ? `${fmt(a.currentTime)} (${a.currentTime.toFixed(1)} s)` : "—"}</dd>
+          <dt className="text-soft">Durée</dt><dd>{a ? fmt(a.duration) : "—"}</dd>
+          <dt className="text-soft">Déplaçable (seekable)</dt><dd>{a ? ranges(a.seekable) : "—"}</dd>
+          <dt className="text-soft">Tampon (buffered)</dt><dd>{a ? ranges(a.buffered) : "—"}</dd>
+          <dt className="text-soft">readyState / réseau</dt><dd>{a ? `${a.readyState} / ${a.networkState}` : "—"}</dd>
+        </dl>
+        <h2 className="font-display text-lg font-extrabold">Journal</h2>
+        <ul className="max-h-72 overflow-auto rounded-2xl bg-[#1B1540] p-3 font-mono text-xs">
+          {log.length === 0 ? <li className="text-soft">Rien pour l’instant.</li> : log.map((l, i) => <li key={i}>{l}</li>)}
+        </ul>
+      </div>
+    </div>
+  );
+}

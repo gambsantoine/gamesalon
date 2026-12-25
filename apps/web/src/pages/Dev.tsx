@@ -1,3 +1,4 @@
+import { DevSounds } from "./DevAudio";
 import { useMemo, useState } from "react";
 import { ROLES, SCENARIOS, TEXT_MODES, type Role, type Scenario, type TextMode } from "../dev/mock";
 
@@ -70,6 +71,7 @@ export function Dev() {
   return (
     <div className="min-h-screen bg-[#0F0B24] p-4 text-white" style={{ overflow: "auto" }}>
       <h1 className="font-display text-2xl font-extrabold">Laboratoire d’écrans <span className="text-sm font-normal text-soft">— rendu réel à la taille exacte de chaque appareil</span></h1>
+      <details className="mt-2"><summary className="cursor-pointer font-bold">Sons et musique (panneau de test)</summary><DevSounds /></details>
       <div className="mt-3 flex flex-wrap items-end gap-3 rounded-2xl bg-panel p-3 text-sm">
         <label className="flex items-center gap-2 font-bold"><input type="checkbox" checked={sim} onChange={(e) => setSim(e.target.checked)} /> Écran simulé (fausses données)</label>
         {sim && (<>

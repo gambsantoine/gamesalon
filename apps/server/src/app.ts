@@ -126,6 +126,23 @@ export function createApp(opts: AppOptions) {
   const clientIpOf = (h: (n: string) => string | undefined) => (trustProxy ? (h("x-forwarded-for")?.split(",")[0]?.trim() ?? "http") : "http");
   app.get("/api/audio/:token", (c) => audioRoute(c.req.param("token"), clientIpOf((n) => c.req.header(n)), c.req.header("range"), false));
   app.get("/api/audio/:token/cover", (c) => audioRoute(c.req.param("token"), clientIpOf((n) => c.req.header(n)), undefined, true));
+  // Outil de test (page /dev/music) : relaie une URL directe ou une recherche iTunes avec `Range`, sans jeton de partie.
+  // Désactivé par défaut : à activer explicitement avec SALON_DEV_AUDIO=1 (mêmes protections que le relais : hôtes publics, taille, débit).
+  if (process.env.SALON_DEV_AUDIO === "1") {
+    app.get("/api/dev/audio", async (c) => {
+      if (!audioLimit.allow(clientIpOf((n) => c.req.header(n)))) return Response.json({ error: "rate_limited" }, { status: 429, headers: noStore });
+      const url = c.req.query("url"), q = c.req.query("q");
+      const source: AudioSource | null = url ? { type: "url", url } : q ? { type: "itunes", query: q.slice(0, 120) } : null;
+      if (!source) return Response.json({ error: "missing_source" }, { status: 400, headers: noStore });
+      try {
+        const resolved = await relay.resolve(source, { title: q ?? "", artist: "" });
+        return await relay.stream(resolved, c.req.header("range"));
+      } catch (e) {
+        const err = e instanceof AudioError ? e : new AudioError(502, "audio_unavailable");
+        return Response.json({ error: err.code }, { status: err.status, headers: noStore });
+      }
+    });
+  }
 
   const listener = getRequestListener(async (req) => {
     const res = await app.fetch(req);
