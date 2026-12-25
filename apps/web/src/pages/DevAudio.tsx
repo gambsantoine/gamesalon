@@ -55,7 +55,7 @@ export function DevSounds() {
   );
 }
 
-type Mode = "direct" | "relay" | "itunes";
+type Mode = "direct" | "relay" | "itunes" | "youtube";
 const fmt = (s: number) => (Number.isFinite(s) ? `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}` : "—");
 const ranges = (r: TimeRanges) => Array.from({ length: r.length }, (_, i) => `${fmt(r.start(i))}–${fmt(r.end(i))}`).join(", ") || "aucune";
 const SKIP = 60;
@@ -86,9 +86,20 @@ export function DevMusic() {
   }, []);
 
   const urlFor = (m: Mode, v: string) => (m === "direct" ? v : m === "relay" ? `/api/dev/audio?url=${encodeURIComponent(v)}` : `/api/dev/audio?q=${encodeURIComponent(v)}`);
-  const load = () => {
+  const load = async () => {
     const v = input.trim();
     if (!v) return;
+    if (mode === "youtube") {
+      add("yt-dlp : résolution du lien…");
+      try {
+        const r = await fetch(`/api/dev/yt/info?url=${encodeURIComponent(v)}`);
+        const d = await r.json();
+        if (!r.ok) { add(`yt-dlp : ${d.error ?? `erreur ${r.status}`}`); return; }
+        setSrc(`/api/dev/yt/audio/${d.id}`);
+        add(`yt-dlp OK : « ${d.title} » · ${fmt(d.duration)} → lecture par /api/dev/yt/audio/${d.id}`);
+      } catch (e) { add(`yt-dlp : ${String(e)}`); }
+      return;
+    }
     const u = urlFor(mode, v);
     setSrc(u);
     add(`chargement (${mode}) : ${mode === "direct" ? v : u}`);
@@ -104,6 +115,10 @@ export function DevMusic() {
     };
     if (a.readyState >= 1) go(); else a.addEventListener("loadedmetadata", go, { once: true });
     a.play().catch((e) => add(`lecture refusée : ${e?.name ?? e}`));
+  };
+  const ytVersion = async () => {
+    try { const r = await fetch("/api/dev/yt/version"); const d = await r.json(); add(r.ok ? `yt-dlp ${d.version} · ${d.runtimes}` : `yt-dlp : ${d.error}`); }
+    catch (e) { add(`yt-dlp : ${String(e)}`); }
   };
   const nudge = (d: number) => { const a = player.current; if (a) a.currentTime = Math.max(0, a.currentTime + d); };
   const probe = async () => {
@@ -121,22 +136,23 @@ export function DevMusic() {
     <div className="min-h-screen bg-[#0F0B24] p-4 text-white" style={{ overflow: "auto" }}>
       <a href="/dev" className="text-sm underline">← Laboratoire /dev</a>
       <h1 className="mt-1 font-display text-2xl font-extrabold">Test de chargement musique par URL</h1>
-      <p className="text-sm text-soft">Se placer à 1:00 demande une source qui accepte les plages d’octets (<code>Range</code>), comme le relais du blind test. Les modes « relais » et « iTunes » passent par le serveur (<code>SALON_DEV_AUDIO=1</code>).</p>
+      <p className="text-sm text-soft">Se placer à 1:00 demande une source qui accepte les plages d’octets (<code>Range</code>), comme le relais du blind test. Les modes « relais », « iTunes » et « YouTube » passent par le serveur (<code>SALON_DEV_AUDIO=1</code>) ; YouTube utilise <code>yt-dlp</code> installé sur le serveur : outil de test uniquement, hors du jeu.</p>
       <div className="mt-3 flex max-w-3xl flex-col gap-2">
         <fieldset className="flex flex-wrap gap-4 font-bold">
           <legend className="sr-only">Mode de chargement</legend>
-          {([["direct", "Direct (navigateur)"], ["relay", "Relais serveur (URL)"], ["itunes", "Recherche iTunes (aperçu 30 s)"]] as [Mode, string][]).map(([m, l]) => (
+          {([["direct", "Direct (navigateur)"], ["relay", "Relais serveur (URL)"], ["itunes", "Recherche iTunes (aperçu 30 s)"], ["youtube", "Lien YouTube (yt-dlp)"]] as [Mode, string][]).map(([m, l]) => (
             <label key={m} className="flex items-center gap-2"><input type="radio" name="mode" checked={mode === m} onChange={() => setMode(m)} />{l}</label>
           ))}
         </fieldset>
         <input value={input} onChange={(e) => setInput(e.target.value)} onKeyDown={(e) => e.key === "Enter" && load()} aria-label="Adresse de la musique"
-          placeholder={mode === "itunes" ? "Artiste titre (ex. Daft Punk Get Lucky)" : "https://exemple.com/musique.mp3"} className="min-h-11 rounded-xl bg-[#271E5E] px-4 text-base text-white placeholder:text-soft" />
+          placeholder={mode === "itunes" ? "Artiste titre (ex. Daft Punk Get Lucky)" : mode === "youtube" ? "https://www.youtube.com/watch?v=…" : "https://exemple.com/musique.mp3"} className="min-h-11 rounded-xl bg-[#271E5E] px-4 text-base text-white placeholder:text-soft" />
         <div className="flex flex-wrap gap-2">
           <button type="button" onClick={load} className="min-h-11 rounded-xl bg-lime px-5 font-extrabold text-ink">Charger</button>
           <button type="button" onClick={jump} className={btn}>Aller à 1:00</button>
           <button type="button" onClick={() => nudge(-10)} className={btn}>−10 s</button>
           <button type="button" onClick={() => nudge(10)} className={btn}>+10 s</button>
           <button type="button" onClick={probe} className={btn}>Sonde Range</button>
+          <button type="button" onClick={ytVersion} className={btn}>Tester yt-dlp</button>
         </div>
         <audio ref={player} src={src || undefined} controls preload="metadata" className="w-full" />
         <dl className="grid grid-cols-[auto_1fr] gap-x-4 gap-y-1 rounded-2xl bg-[#1B1540] p-3 text-sm">

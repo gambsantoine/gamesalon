@@ -12,6 +12,7 @@ import {
 } from "@salon/core";
 import { lookupAudioToken, upcomingSources, type AudioSource, type BlindState } from "@salon/game-blindtest";
 import { AudioError, AudioRelay, type AudioRelayOptions } from "./audio.js";
+import { resolveYoutube, youtubeId, ytdlpVersion, YtError } from "./devyt.js";
 import { Devices } from "./devices.js";
 import { RateLimiter } from "./ratelimit.js";
 
@@ -141,6 +142,32 @@ export function createApp(opts: AppOptions) {
         const err = e instanceof AudioError ? e : new AudioError(502, "audio_unavailable");
         return Response.json({ error: err.code }, { status: err.status, headers: noStore });
       }
+    });
+    // Test de yt-dlp (voir devyt.ts) : version, résolution d'un lien YouTube, relais du flux avec Range.
+    const ytFail = (e: unknown) => { const err = e instanceof YtError ? e : new YtError(502, "yt-dlp : erreur inattendue"); return Response.json({ error: err.message }, { status: err.status, headers: noStore }); };
+    app.get("/api/dev/yt/version", async () => { try { return Response.json(await ytdlpVersion(), { headers: noStore }); } catch (e) { return ytFail(e); } });
+    app.get("/api/dev/yt/info", async (c) => {
+      if (!audioLimit.allow(clientIpOf((n) => c.req.header(n)))) return Response.json({ error: "rate_limited" }, { status: 429, headers: noStore });
+      const id = youtubeId(c.req.query("url") ?? "");
+      if (!id) return Response.json({ error: "Lien YouTube invalide" }, { status: 400, headers: noStore });
+      try { const v = await resolveYoutube(id); return Response.json({ id, title: v.title, duration: v.duration }, { headers: noStore }); } catch (e) { return ytFail(e); }
+    });
+    app.get("/api/dev/yt/audio/:id", async (c) => {
+      if (!audioLimit.allow(clientIpOf((n) => c.req.header(n)))) return Response.json({ error: "rate_limited" }, { status: 429, headers: noStore });
+      const id = c.req.param("id");
+      for (let attempt = 0; attempt < 3; attempt++) {
+        let v;
+        try { v = await resolveYoutube(id, attempt > 0); } catch (e) { return ytFail(e); }
+        let up: Response;
+        try { up = await fetch(v.url, { headers: { ...v.headers, range: c.req.header("range") ?? "bytes=0-" } }); }
+        catch { return Response.json({ error: "YouTube injoignable" }, { status: 502, headers: noStore }); }
+        if ((up.status === 403 || up.status === 410) && attempt < 2) { await up.body?.cancel().catch(() => {}); continue; } // adresse refusée ou expirée : on la résout à nouveau
+        const h = new Headers({ "cache-control": "no-store", "accept-ranges": "bytes", "content-type": up.headers.get("content-type") ?? "audio/mp4" });
+        for (const k of ["content-length", "content-range"]) { const x = up.headers.get(k); if (x) h.set(k, x); }
+        if (up.status !== 200 && up.status !== 206 && up.status !== 416) { await up.body?.cancel().catch(() => {}); return Response.json({ error: `YouTube a répondu ${up.status}` }, { status: 502, headers: noStore }); }
+        return new Response(up.status === 416 ? null : up.body, { status: up.status, headers: h });
+      }
+      return Response.json({ error: "flux refusé" }, { status: 502, headers: noStore });
     });
   }
 
