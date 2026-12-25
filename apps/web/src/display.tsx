@@ -206,7 +206,7 @@ function Choice({ i, n, c, g, state, checked, onClick }: { i: number; n: number;
   const font = (tv ? 52 : 46) * (n >= 5 ? 0.75 : 1) * lenScale(longest, CHOICE_TIERS) * (n === 2 && longest <= 14 ? 1.15 : 1);
   const style: CSSProperties = {
     ...display, display: "flex", alignItems: "center", gap: u(24), borderRadius: u(36), padding: `0 ${u(tv ? 36 : 32)}`, minHeight: 0, minWidth: 0,
-    fontSize: fz(font), fontWeight: 800, textAlign: "left", border: 0, background: COLORS[i], color: INK[i],
+    fontSize: `max(${n <= 4 && longest <= 40 ? 24 : 18}px, ${u(font)})`, fontWeight: 800, textAlign: "left", border: 0, background: COLORS[i], color: INK[i],
     opacity: revealed && !right ? 0.35 : 1, boxShadow: revealed && right ? `0 0 0 ${u(6)} #F6F3FF` : checked || (mine && state === "locked") ? `0 0 0 ${u(5)} #F6F3FF` : "none",
     cursor: onClick ? "pointer" : "default", gridColumn: n === 3 && i === 2 ? "1 / -1" : undefined,
   };
@@ -308,10 +308,13 @@ function StageQuiz({ view }: { view: RoomView }) {
       {!intro && !summary && (
         <>
           {q.image && <img src={q.image} alt="" draggable={false} style={{ alignSelf: "center", minHeight: 0, maxHeight: "20%", maxWidth: "100%", objectFit: "contain", borderRadius: u(24), flex: "0 1 auto" }} />}
-          <div style={{ flex: 1, minHeight: 0, display: "grid", gap: u(n >= 5 ? 24 : 48), gridTemplateColumns: n <= 1 ? "minmax(0,1fr)" : "repeat(2,minmax(0,1fr))", gridAutoRows: "minmax(0,1fr)" }}>
-            {q.choices.map((c, i) => (
-              <Choice key={i} i={i} n={n} c={c} g={g} state={state} checked={g.iAnswered ? g.myChoices?.includes(i) : picked.includes(i)} onClick={canAnswer ? () => onPick(i) : undefined} />
-            ))}
+          {/* Choix groupés en bas, centrés : hauteur des cartes plafonnée (jamais de grandes cartes vides sur tablette/PC). */}
+          <div style={{ flex: 1, minHeight: 0, display: "flex", alignItems: "flex-end", justifyContent: "center" }}>
+            <div style={{ width: "100%", maxWidth: u(1500), height: `min(100%, calc(${Math.ceil(Math.max(n, 1) / 2)} * ${n <= 2 ? "clamp(5rem, 30vmin, " + u(300) + ")" : "clamp(4.5rem, 19vmin, " + u(230) + ")"} + ${Math.ceil(Math.max(n, 1) / 2) - 1} * ${u(n >= 5 ? 24 : 32)}))`, display: "grid", gap: u(n >= 5 ? 24 : 32), gridTemplateColumns: n <= 1 ? "minmax(0,1fr)" : "repeat(2,minmax(0,1fr))", gridAutoRows: "minmax(0,1fr)" }}>
+              {q.choices.map((c, i) => (
+                <Choice key={i} i={i} n={n} c={c} g={g} state={state} checked={g.iAnswered ? g.myChoices?.includes(i) : picked.includes(i)} onClick={canAnswer ? () => onPick(i) : undefined} />
+              ))}
+            </div>
           </div>
           {g.phase === "reveal" && <div style={{ display: "flex", justifyContent: "center", flex: "none" }}><Bar2 g={g} width={560} /></div>}
           {isPlayer && g.phase === "question" && (
