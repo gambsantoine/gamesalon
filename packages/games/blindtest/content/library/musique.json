@@ -1,0 +1,1230 @@
+{
+  "$schema": "../schema.json",
+  "themes": [
+    {
+      "theme": "Pop internationale",
+      "emoji": "🌍",
+      "hue": 330,
+      "categorie": "Musique",
+      "musiques": [
+        {
+          "titre": "Billie Jean",
+          "artiste": "Michael Jackson",
+          "itunes": "Billie Jean Michael Jackson",
+          "duree": 15,
+          "demande": "titre",
+          "reponse": "Billie Jean",
+          "fausses": [
+            "Beat It",
+            "Smooth Criminal",
+            "Bad"
+          ]
+        },
+        {
+          "titre": "Thriller",
+          "artiste": "Michael Jackson",
+          "itunes": "Thriller Michael Jackson",
+          "duree": 12,
+          "demande": "info",
+          "reponse": "Michael Jackson",
+          "fausses": [
+            "Prince",
+            "Stevie Wonder",
+            "Lionel Richie"
+          ]
+        },
+        {
+          "titre": "Like a Prayer",
+          "artiste": "Madonna",
+          "itunes": "Like a Prayer Madonna",
+          "duree": 20,
+          "demande": "titre",
+          "reponse": "Like a Prayer",
+          "fausses": [
+            "Vogue",
+            "Hung Up",
+            "Material Girl"
+          ]
+        },
+        {
+          "titre": "Girls Just Want to Have Fun",
+          "artiste": "Cyndi Lauper",
+          "itunes": "Girls Just Want to Have Fun Cyndi Lauper",
+          "duree": 15,
+          "demande": "titre",
+          "reponse": "Girls Just Want to Have Fun",
+          "fausses": [
+            "Time After Time",
+            "True Colors",
+            "She Bop"
+          ]
+        },
+        {
+          "titre": "Take On Me",
+          "artiste": "a-ha",
+          "itunes": "Take On Me a-ha",
+          "duree": 10,
+          "demande": "info",
+          "reponse": "a-ha",
+          "fausses": [
+            "Duran Duran",
+            "Depeche Mode",
+            "Spandau Ballet"
+          ]
+        },
+        {
+          "titre": "Sweet Dreams",
+          "artiste": "Eurythmics",
+          "itunes": "Sweet Dreams Are Made of This Eurythmics",
+          "duree": 18,
+          "demande": "info",
+          "reponse": "Eurythmics",
+          "fausses": [
+            "Culture Club",
+            "Soft Cell",
+            "Tears for Fears"
+          ]
+        },
+        {
+          "titre": "Every Breath You Take",
+          "artiste": "The Police",
+          "itunes": "Every Breath You Take The Police",
+          "duree": 15,
+          "demande": "titre",
+          "reponse": "Every Breath You Take",
+          "fausses": [
+            "Roxanne",
+            "Message in a Bottle",
+            "Don't Stand So Close to Me"
+          ]
+        },
+        {
+          "titre": "Wake Me Up Before You Go-Go",
+          "artiste": "Wham!",
+          "itunes": "Wake Me Up Before You Go-Go Wham!",
+          "duree": 12,
+          "demande": "titre",
+          "reponse": "Wake Me Up Before You Go-Go",
+          "fausses": [
+            "Last Christmas",
+            "Club Tropicana",
+            "The Edge of Heaven"
+          ]
+        },
+        {
+          "titre": "Dancing Queen",
+          "artiste": "ABBA",
+          "itunes": "Dancing Queen ABBA",
+          "duree": 20,
+          "demande": "titre",
+          "reponse": "Dancing Queen",
+          "fausses": [
+            "Mamma Mia",
+            "Waterloo",
+            "Fernando"
+          ]
+        },
+        {
+          "titre": "Careless Whisper",
+          "artiste": "George Michael",
+          "itunes": "Careless Whisper George Michael",
+          "duree": 20,
+          "demande": "titre",
+          "reponse": "Careless Whisper",
+          "fausses": [
+            "Faith",
+            "Freedom! '90",
+            "Fastlove"
+          ]
+        },
+        {
+          "titre": "...Baby One More Time",
+          "artiste": "Britney Spears",
+          "itunes": "Baby One More Time Britney Spears",
+          "duree": 10,
+          "demande": "titre",
+          "reponse": "...Baby One More Time",
+          "fausses": [
+            "Toxic",
+            "Oops!... I Did It Again",
+            "Stronger"
+          ]
+        },
+        {
+          "titre": "Toxic",
+          "artiste": "Britney Spears",
+          "itunes": "Toxic Britney Spears",
+          "duree": 18,
+          "demande": "info",
+          "reponse": "Britney Spears",
+          "fausses": [
+            "Christina Aguilera",
+            "Kylie Minogue",
+            "Jessica Simpson"
+          ]
+        },
+        {
+          "titre": "Wannabe",
+          "artiste": "Spice Girls",
+          "itunes": "Wannabe Spice Girls",
+          "duree": 15,
+          "demande": "titre",
+          "reponse": "Wannabe",
+          "fausses": [
+            "Stop",
+            "Spice Up Your Life",
+            "2 Become 1"
+          ]
+        },
+        {
+          "titre": "I Want It That Way",
+          "artiste": "Backstreet Boys",
+          "itunes": "I Want It That Way Backstreet Boys",
+          "duree": 12,
+          "demande": "titre",
+          "reponse": "I Want It That Way",
+          "fausses": [
+            "Everybody (Backstreet's Back)",
+            "Larger than Life",
+            "As Long as You Love Me"
+          ]
+        },
+        {
+          "titre": "Umbrella",
+          "artiste": "Rihanna",
+          "itunes": "Umbrella Rihanna",
+          "duree": 20,
+          "demande": "titre",
+          "reponse": "Umbrella",
+          "fausses": [
+            "Diamonds",
+            "Only Girl (In the World)",
+            "Work"
+          ]
+        },
+        {
+          "titre": "Poker Face",
+          "artiste": "Lady Gaga",
+          "itunes": "Poker Face Lady Gaga",
+          "duree": 15,
+          "demande": "titre",
+          "reponse": "Poker Face",
+          "fausses": [
+            "Bad Romance",
+            "Just Dance",
+            "Paparazzi"
+          ]
+        },
+        {
+          "titre": "Bad Romance",
+          "artiste": "Lady Gaga",
+          "itunes": "Bad Romance Lady Gaga",
+          "duree": 10,
+          "demande": "info",
+          "reponse": "Lady Gaga",
+          "fausses": [
+            "Katy Perry",
+            "Rihanna",
+            "Kesha"
+          ]
+        },
+        {
+          "titre": "Firework",
+          "artiste": "Katy Perry",
+          "itunes": "Firework Katy Perry",
+          "duree": 18,
+          "demande": "info",
+          "reponse": "Katy Perry",
+          "fausses": [
+            "Taylor Swift",
+            "Demi Lovato",
+            "Selena Gomez"
+          ]
+        },
+        {
+          "titre": "Shake It Off",
+          "artiste": "Taylor Swift",
+          "itunes": "Shake It Off Taylor Swift",
+          "duree": 15,
+          "demande": "titre",
+          "reponse": "Shake It Off",
+          "fausses": [
+            "Blank Space",
+            "Love Story",
+            "Bad Blood"
+          ]
+        },
+        {
+          "titre": "Anti-Hero",
+          "artiste": "Taylor Swift",
+          "itunes": "Anti-Hero Taylor Swift",
+          "duree": 12,
+          "demande": "titre",
+          "reponse": "Anti-Hero",
+          "fausses": [
+            "Cruel Summer",
+            "Lavender Haze",
+            "Karma"
+          ]
+        },
+        {
+          "titre": "Rolling in the Deep",
+          "artiste": "Adele",
+          "itunes": "Rolling in the Deep Adele",
+          "duree": 20,
+          "demande": "titre",
+          "reponse": "Rolling in the Deep",
+          "fausses": [
+            "Someone Like You",
+            "Hello",
+            "Set Fire to the Rain"
+          ]
+        },
+        {
+          "titre": "Hello",
+          "artiste": "Adele",
+          "itunes": "Hello Adele",
+          "duree": 15,
+          "demande": "info",
+          "reponse": "Adele",
+          "fausses": [
+            "Sia",
+            "Lana Del Rey",
+            "Amy Winehouse"
+          ]
+        },
+        {
+          "titre": "Shape of You",
+          "artiste": "Ed Sheeran",
+          "itunes": "Shape of You Ed Sheeran",
+          "duree": 10,
+          "demande": "titre",
+          "reponse": "Shape of You",
+          "fausses": [
+            "Perfect",
+            "Thinking Out Loud",
+            "Photograph"
+          ]
+        },
+        {
+          "titre": "Uptown Funk",
+          "artiste": "Mark Ronson ft. Bruno Mars",
+          "itunes": "Uptown Funk Mark Ronson",
+          "duree": 18,
+          "demande": "info",
+          "reponse": "Mark Ronson ft. Bruno Mars",
+          "fausses": [
+            "Pharrell Williams",
+            "Justin Timberlake",
+            "Jason Derulo"
+          ]
+        },
+        {
+          "titre": "Happy",
+          "artiste": "Pharrell Williams",
+          "itunes": "Happy Pharrell Williams",
+          "duree": 15,
+          "demande": "titre",
+          "reponse": "Happy",
+          "fausses": [
+            "Get Lucky",
+            "Blurred Lines",
+            "Moves Like Jagger"
+          ]
+        },
+        {
+          "titre": "Blinding Lights",
+          "artiste": "The Weeknd",
+          "itunes": "Blinding Lights The Weeknd",
+          "duree": 12,
+          "demande": "titre",
+          "reponse": "Blinding Lights",
+          "fausses": [
+            "Starboy",
+            "Save Your Tears",
+            "Can't Feel My Face"
+          ]
+        },
+        {
+          "titre": "Bad Guy",
+          "artiste": "Billie Eilish",
+          "itunes": "Bad Guy Billie Eilish",
+          "duree": 20,
+          "demande": "titre",
+          "reponse": "Bad Guy",
+          "fausses": [
+            "Ocean Eyes",
+            "Lovely",
+            "Everything I Wanted"
+          ]
+        },
+        {
+          "titre": "Levitating",
+          "artiste": "Dua Lipa",
+          "itunes": "Levitating Dua Lipa",
+          "duree": 15,
+          "demande": "titre",
+          "reponse": "Levitating",
+          "fausses": [
+            "Don't Start Now",
+            "New Rules",
+            "Physical"
+          ]
+        },
+        {
+          "titre": "As It Was",
+          "artiste": "Harry Styles",
+          "itunes": "As It Was Harry Styles",
+          "duree": 10,
+          "demande": "titre",
+          "reponse": "As It Was",
+          "fausses": [
+            "Watermelon Sugar",
+            "Adore You",
+            "Sign of the Times"
+          ]
+        },
+        {
+          "titre": "Dance Monkey",
+          "artiste": "Tones and I",
+          "itunes": "Dance Monkey Tones and I",
+          "duree": 18,
+          "demande": "info",
+          "reponse": "Tones and I",
+          "fausses": [
+            "Lewis Capaldi",
+            "Sam Smith",
+            "Shawn Mendes"
+          ]
+        },
+        {
+          "titre": "Despacito",
+          "artiste": "Luis Fonsi",
+          "itunes": "Despacito Luis Fonsi",
+          "duree": 15,
+          "demande": "titre",
+          "reponse": "Despacito",
+          "fausses": [
+            "Échame la culpa",
+            "Con calma",
+            "Hawái"
+          ]
+        },
+        {
+          "titre": "Hips Don't Lie",
+          "artiste": "Shakira",
+          "itunes": "Hips Don't Lie Shakira",
+          "duree": 12,
+          "demande": "titre",
+          "reponse": "Hips Don't Lie",
+          "fausses": [
+            "Waka Waka",
+            "La Tortura",
+            "Whenever, Wherever"
+          ]
+        },
+        {
+          "titre": "Gangnam Style",
+          "artiste": "PSY",
+          "itunes": "Gangnam Style PSY",
+          "duree": 20,
+          "demande": "titre",
+          "reponse": "Gangnam Style",
+          "fausses": [
+            "Gentleman",
+            "Daddy",
+            "Hangover"
+          ]
+        },
+        {
+          "titre": "Can't Stop the Feeling!",
+          "artiste": "Justin Timberlake",
+          "itunes": "Can't Stop the Feeling! Justin Timberlake",
+          "duree": 15,
+          "demande": "titre",
+          "reponse": "Can't Stop the Feeling!",
+          "fausses": [
+            "SexyBack",
+            "Mirrors",
+            "Rock Your Body"
+          ]
+        },
+        {
+          "titre": "Sorry",
+          "artiste": "Justin Bieber",
+          "itunes": "Sorry Justin Bieber",
+          "duree": 10,
+          "demande": "titre",
+          "reponse": "Sorry",
+          "fausses": [
+            "Baby",
+            "Love Yourself",
+            "What Do You Mean?"
+          ]
+        },
+        {
+          "titre": "Flowers",
+          "artiste": "Miley Cyrus",
+          "itunes": "Flowers Miley Cyrus",
+          "duree": 18,
+          "demande": "titre",
+          "reponse": "Flowers",
+          "fausses": [
+            "Wrecking Ball",
+            "Party in the U.S.A.",
+            "Midnight Sky"
+          ]
+        },
+        {
+          "titre": "Hung Up",
+          "artiste": "Madonna",
+          "itunes": "Hung Up Madonna",
+          "duree": 15,
+          "demande": "info",
+          "reponse": "Madonna",
+          "fausses": [
+            "Kylie Minogue",
+            "Cher",
+            "Janet Jackson"
+          ]
+        },
+        {
+          "titre": "Love Me Like You Do",
+          "artiste": "Ellie Goulding",
+          "itunes": "Love Me Like You Do Ellie Goulding",
+          "duree": 12,
+          "demande": "titre",
+          "reponse": "Love Me Like You Do",
+          "fausses": [
+            "Burn",
+            "Lights",
+            "Starry Eyed"
+          ]
+        },
+        {
+          "titre": "Someone You Loved",
+          "artiste": "Lewis Capaldi",
+          "itunes": "Someone You Loved Lewis Capaldi",
+          "duree": 20,
+          "demande": "titre",
+          "reponse": "Someone You Loved",
+          "fausses": [
+            "Before You Go",
+            "Bruises",
+            "Hold Me While You Wait"
+          ]
+        },
+        {
+          "titre": "Stay with Me",
+          "artiste": "Sam Smith",
+          "itunes": "Stay with Me Sam Smith",
+          "duree": 15,
+          "demande": "titre",
+          "reponse": "Stay with Me",
+          "fausses": [
+            "I'm Not the Only One",
+            "Too Good at Goodbyes",
+            "Lay Me Down"
+          ]
+        },
+        {
+          "titre": "Believe",
+          "artiste": "Cher",
+          "itunes": "Believe Cher",
+          "duree": 20,
+          "demande": "titre",
+          "reponse": "Believe",
+          "fausses": [
+            "If I Could Turn Back Time",
+            "Strong Enough",
+            "Dov'è l'amore"
+          ]
+        },
+        {
+          "titre": "Cheap Thrills",
+          "artiste": "Sia",
+          "itunes": "Cheap Thrills Sia",
+          "duree": 18,
+          "demande": "titre",
+          "reponse": "Cheap Thrills",
+          "fausses": [
+            "Chandelier",
+            "Elastic Heart",
+            "The Greatest"
+          ]
+        },
+        {
+          "titre": "Wake Me Up",
+          "artiste": "Avicii",
+          "itunes": "Wake Me Up Avicii",
+          "duree": 15,
+          "demande": "titre",
+          "reponse": "Wake Me Up",
+          "fausses": [
+            "Levels",
+            "Hey Brother",
+            "The Nights"
+          ]
+        },
+        {
+          "titre": "Counting Stars",
+          "artiste": "OneRepublic",
+          "itunes": "Counting Stars OneRepublic",
+          "duree": 12,
+          "demande": "titre",
+          "reponse": "Counting Stars",
+          "fausses": [
+            "Apologize",
+            "Good Life",
+            "I Lived"
+          ]
+        },
+        {
+          "titre": "Single Ladies",
+          "artiste": "Beyoncé",
+          "itunes": "Single Ladies Put a Ring on It Beyoncé",
+          "duree": 20,
+          "demande": "titre",
+          "reponse": "Single Ladies",
+          "fausses": [
+            "Halo",
+            "Crazy in Love",
+            "Irreplaceable"
+          ]
+        },
+        {
+          "titre": "Locked Out of Heaven",
+          "artiste": "Bruno Mars",
+          "itunes": "Locked Out of Heaven Bruno Mars",
+          "duree": 15,
+          "demande": "titre",
+          "reponse": "Locked Out of Heaven",
+          "fausses": [
+            "Treasure",
+            "Grenade",
+            "Just the Way You Are"
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "Tubes français",
+      "emoji": "🥖",
+      "hue": 215,
+      "categorie": "Musique",
+      "musiques": [
+        {
+          "titre": "Alors on danse",
+          "artiste": "Stromae",
+          "itunes": "Alors on danse Stromae",
+          "duree": 15,
+          "demande": "titre",
+          "reponse": "Alors on danse",
+          "fausses": [
+            "Papaoutai",
+            "Formidable",
+            "Tous les mêmes"
+          ]
+        },
+        {
+          "titre": "Papaoutai",
+          "artiste": "Stromae",
+          "itunes": "Papaoutai Stromae",
+          "duree": 15,
+          "demande": "info",
+          "reponse": "Stromae",
+          "fausses": [
+            "Angèle",
+            "Christine and the Queens",
+            "Orelsan"
+          ]
+        },
+        {
+          "titre": "Je veux",
+          "artiste": "ZAZ",
+          "itunes": "Je veux ZAZ",
+          "duree": 15,
+          "demande": "titre",
+          "reponse": "Je veux",
+          "fausses": [
+            "Les Passants",
+            "On ira",
+            "Éblouie par la nuit"
+          ]
+        },
+        {
+          "titre": "Dernière danse",
+          "artiste": "Indila",
+          "itunes": "Dernière danse Indila",
+          "duree": 15,
+          "demande": "titre",
+          "reponse": "Dernière danse",
+          "fausses": [
+            "Love Story",
+            "Tourner dans le vide",
+            "S.O.S"
+          ]
+        },
+        {
+          "titre": "La Vie en rose",
+          "artiste": "Édith Piaf",
+          "itunes": "La Vie en rose Édith Piaf",
+          "duree": 20,
+          "demande": "titre",
+          "reponse": "La Vie en rose",
+          "fausses": [
+            "Hymne à l'amour",
+            "Milord",
+            "La Foule"
+          ]
+        },
+        {
+          "titre": "Non, je ne regrette rien",
+          "artiste": "Édith Piaf",
+          "itunes": "Non, je ne regrette rien Édith Piaf",
+          "duree": 20,
+          "demande": "info",
+          "reponse": "Édith Piaf",
+          "fausses": [
+            "Dalida",
+            "Barbara",
+            "Juliette Gréco"
+          ]
+        },
+        {
+          "titre": "Ne me quitte pas",
+          "artiste": "Jacques Brel",
+          "itunes": "Ne me quitte pas Jacques Brel",
+          "duree": 20,
+          "demande": "titre",
+          "reponse": "Ne me quitte pas",
+          "fausses": [
+            "Amsterdam",
+            "Le Plat Pays",
+            "Les Vieux"
+          ]
+        },
+        {
+          "titre": "La Bohème",
+          "artiste": "Charles Aznavour",
+          "itunes": "La Bohème Charles Aznavour",
+          "duree": 20,
+          "demande": "titre",
+          "reponse": "La Bohème",
+          "fausses": [
+            "Hier encore",
+            "Emmenez-moi",
+            "Comme ils disent"
+          ]
+        },
+        {
+          "titre": "Les Champs-Élysées",
+          "artiste": "Joe Dassin",
+          "itunes": "Les Champs-Élysées Joe Dassin",
+          "duree": 15,
+          "demande": "titre",
+          "reponse": "Les Champs-Élysées",
+          "fausses": [
+            "L'Été indien",
+            "Salut les amoureux",
+            "Si tu t'appelles mélancolie"
+          ]
+        },
+        {
+          "titre": "L'Été indien",
+          "artiste": "Joe Dassin",
+          "itunes": "L'Été indien Joe Dassin",
+          "duree": 15,
+          "demande": "info",
+          "reponse": "Joe Dassin",
+          "fausses": [
+            "Michel Delpech",
+            "Claude François",
+            "Gérard Lenorman"
+          ]
+        },
+        {
+          "titre": "Ella, elle l'a",
+          "artiste": "France Gall",
+          "itunes": "Ella, elle l'a France Gall",
+          "duree": 15,
+          "demande": "titre",
+          "reponse": "Ella, elle l'a",
+          "fausses": [
+            "Résiste",
+            "Évidemment",
+            "Babacar"
+          ]
+        },
+        {
+          "titre": "Résiste",
+          "artiste": "France Gall",
+          "itunes": "Résiste France Gall",
+          "duree": 15,
+          "demande": "info",
+          "reponse": "France Gall",
+          "fausses": [
+            "Sylvie Vartan",
+            "Véronique Sanson",
+            "Françoise Hardy"
+          ]
+        },
+        {
+          "titre": "Je t'aime… moi non plus",
+          "artiste": "Serge Gainsbourg & Jane Birkin",
+          "itunes": "Je t'aime moi non plus Serge Gainsbourg",
+          "duree": 15,
+          "demande": "titre",
+          "reponse": "Je t'aime… moi non plus",
+          "fausses": [
+            "La Javanaise",
+            "Bonnie and Clyde",
+            "Initials B.B."
+          ]
+        },
+        {
+          "titre": "Le Sud",
+          "artiste": "Nino Ferrer",
+          "itunes": "Le Sud Nino Ferrer",
+          "duree": 15,
+          "demande": "titre",
+          "reponse": "Le Sud",
+          "fausses": [
+            "Mirza",
+            "Les Cornichons",
+            "La Maison près de la fontaine"
+          ]
+        },
+        {
+          "titre": "Foule sentimentale",
+          "artiste": "Alain Souchon",
+          "itunes": "Foule sentimentale Alain Souchon",
+          "duree": 15,
+          "demande": "titre",
+          "reponse": "Foule sentimentale",
+          "fausses": [
+            "Allo maman bobo",
+            "Quand j'serai K.O.",
+            "J'ai dix ans"
+          ]
+        },
+        {
+          "titre": "Mistral gagnant",
+          "artiste": "Renaud",
+          "itunes": "Mistral gagnant Renaud",
+          "duree": 20,
+          "demande": "titre",
+          "reponse": "Mistral gagnant",
+          "fausses": [
+            "Dès que le vent soufflera",
+            "Manu",
+            "Hexagone"
+          ]
+        },
+        {
+          "titre": "Les Lacs du Connemara",
+          "artiste": "Michel Sardou",
+          "itunes": "Les Lacs du Connemara Michel Sardou",
+          "duree": 20,
+          "demande": "titre",
+          "reponse": "Les Lacs du Connemara",
+          "fausses": [
+            "Je vais t'aimer",
+            "La Maladie d'amour",
+            "Je suis pour"
+          ]
+        },
+        {
+          "titre": "Allumer le feu",
+          "artiste": "Johnny Hallyday",
+          "itunes": "Allumer le feu Johnny Hallyday",
+          "duree": 15,
+          "demande": "info",
+          "reponse": "Johnny Hallyday",
+          "fausses": [
+            "Eddy Mitchell",
+            "Hugues Aufray",
+            "Michel Sardou"
+          ]
+        },
+        {
+          "titre": "Que je t'aime",
+          "artiste": "Johnny Hallyday",
+          "itunes": "Que je t'aime Johnny Hallyday",
+          "duree": 15,
+          "demande": "titre",
+          "reponse": "Que je t'aime",
+          "fausses": [
+            "Je te promets",
+            "Gabrielle",
+            "Le Pénitencier"
+          ]
+        },
+        {
+          "titre": "Comme d'habitude",
+          "artiste": "Claude François",
+          "itunes": "Comme d'habitude Claude François",
+          "duree": 15,
+          "demande": "titre",
+          "reponse": "Comme d'habitude",
+          "fausses": [
+            "Cette année-là",
+            "Alexandrie Alexandra",
+            "Le Téléphone pleure"
+          ]
+        },
+        {
+          "titre": "Alexandrie Alexandra",
+          "artiste": "Claude François",
+          "itunes": "Alexandrie Alexandra Claude François",
+          "duree": 15,
+          "demande": "info",
+          "reponse": "Claude François",
+          "fausses": [
+            "Joe Dassin",
+            "Michel Delpech",
+            "Sacha Distel"
+          ]
+        },
+        {
+          "titre": "Voyage voyage",
+          "artiste": "Desireless",
+          "itunes": "Voyage voyage Desireless",
+          "duree": 15,
+          "demande": "titre",
+          "reponse": "Voyage voyage",
+          "fausses": [
+            "Les Démons de minuit",
+            "Besoin de rien, envie de toi",
+            "Marcia Baïla"
+          ]
+        },
+        {
+          "titre": "Les Démons de minuit",
+          "artiste": "Images",
+          "itunes": "Les Démons de minuit Images",
+          "duree": 15,
+          "demande": "info",
+          "reponse": "Images",
+          "fausses": [
+            "Début de Soirée",
+            "Jacques Higelin",
+            "Gold"
+          ]
+        },
+        {
+          "titre": "Désenchantée",
+          "artiste": "Mylène Farmer",
+          "itunes": "Désenchantée Mylène Farmer",
+          "duree": 15,
+          "demande": "titre",
+          "reponse": "Désenchantée",
+          "fausses": [
+            "Libertine",
+            "Sans contrefaçon",
+            "Pourvu qu'elles soient douces"
+          ]
+        },
+        {
+          "titre": "Le Vent nous portera",
+          "artiste": "Noir Désir",
+          "itunes": "Le Vent nous portera Noir Désir",
+          "duree": 20,
+          "demande": "info",
+          "reponse": "Noir Désir",
+          "fausses": [
+            "Indochine",
+            "Téléphone",
+            "Louise Attaque"
+          ]
+        },
+        {
+          "titre": "L'Aventurier",
+          "artiste": "Indochine",
+          "itunes": "L'Aventurier Indochine",
+          "duree": 15,
+          "demande": "titre",
+          "reponse": "L'Aventurier",
+          "fausses": [
+            "3e sexe",
+            "J'ai demandé à la lune",
+            "Canary Bay"
+          ]
+        },
+        {
+          "titre": "Ça (c'est vraiment toi)",
+          "artiste": "Téléphone",
+          "itunes": "Ça c'est vraiment toi Téléphone",
+          "duree": 15,
+          "demande": "titre",
+          "reponse": "Ça (c'est vraiment toi)",
+          "fausses": [
+            "Cendrillon",
+            "Un autre monde",
+            "Argent trop cher"
+          ]
+        },
+        {
+          "titre": "Je l'aime à mourir",
+          "artiste": "Francis Cabrel",
+          "itunes": "Je l'aime à mourir Francis Cabrel",
+          "duree": 20,
+          "demande": "titre",
+          "reponse": "Je l'aime à mourir",
+          "fausses": [
+            "Petite Marie",
+            "La Corrida",
+            "Octobre"
+          ]
+        },
+        {
+          "titre": "Quand la musique est bonne",
+          "artiste": "Jean-Jacques Goldman",
+          "itunes": "Quand la musique est bonne Jean-Jacques Goldman",
+          "duree": 15,
+          "demande": "titre",
+          "reponse": "Quand la musique est bonne",
+          "fausses": [
+            "Je te donne",
+            "Au bout de mes rêves",
+            "Puisque tu pars"
+          ]
+        },
+        {
+          "titre": "Là-bas",
+          "artiste": "Jean-Jacques Goldman",
+          "itunes": "Là-bas Goldman Sirima",
+          "duree": 15,
+          "demande": "info",
+          "reponse": "Jean-Jacques Goldman",
+          "fausses": [
+            "Daniel Balavoine",
+            "Francis Cabrel",
+            "Michel Berger"
+          ]
+        },
+        {
+          "titre": "SOS d'un terrien en détresse",
+          "artiste": "Daniel Balavoine",
+          "itunes": "SOS d'un terrien en détresse Balavoine",
+          "duree": 20,
+          "demande": "titre",
+          "reponse": "SOS d'un terrien en détresse",
+          "fausses": [
+            "Le Chanteur",
+            "L'Aziza",
+            "Dieu que c'est beau"
+          ]
+        },
+        {
+          "titre": "Gigi l'amoroso",
+          "artiste": "Dalida",
+          "itunes": "Gigi l'amoroso Dalida",
+          "duree": 20,
+          "demande": "titre",
+          "reponse": "Gigi l'amoroso",
+          "fausses": [
+            "Bambino",
+            "Paroles, paroles",
+            "Salma ya salama"
+          ]
+        },
+        {
+          "titre": "Santiano",
+          "artiste": "Hugues Aufray",
+          "itunes": "Santiano Hugues Aufray",
+          "duree": 20,
+          "demande": "titre",
+          "reponse": "Santiano",
+          "fausses": [
+            "Céline",
+            "Stewball",
+            "Hasta luego"
+          ]
+        },
+        {
+          "titre": "Moi... Lolita",
+          "artiste": "Alizée",
+          "itunes": "Moi... Lolita Alizée",
+          "duree": 15,
+          "demande": "titre",
+          "reponse": "Moi... Lolita",
+          "fausses": [
+            "J'en ai marre !",
+            "Gourmandises",
+            "J'ai pas vingt ans"
+          ]
+        },
+        {
+          "titre": "Bella",
+          "artiste": "Maître Gims",
+          "itunes": "Bella Maître Gims",
+          "duree": 15,
+          "demande": "titre",
+          "reponse": "Bella",
+          "fausses": [
+            "Sapés comme jamais",
+            "Zombie",
+            "Je te pardonne"
+          ]
+        },
+        {
+          "titre": "Djadja",
+          "artiste": "Aya Nakamura",
+          "itunes": "Djadja Aya Nakamura",
+          "duree": 12,
+          "demande": "titre",
+          "reponse": "Djadja",
+          "fausses": [
+            "Pookie",
+            "Copines",
+            "Jolie nana"
+          ]
+        },
+        {
+          "titre": "Dommage",
+          "artiste": "Bigflo & Oli",
+          "itunes": "Dommage Bigflo & Oli",
+          "duree": 15,
+          "demande": "info",
+          "reponse": "Bigflo & Oli",
+          "fausses": [
+            "Soprano",
+            "Nekfeu",
+            "Black M"
+          ]
+        },
+        {
+          "titre": "Balance ton quoi",
+          "artiste": "Angèle",
+          "itunes": "Balance ton quoi Angèle",
+          "duree": 15,
+          "demande": "titre",
+          "reponse": "Balance ton quoi",
+          "fausses": [
+            "Tout oublier",
+            "Flou",
+            "La Thune"
+          ]
+        },
+        {
+          "titre": "Jour 1",
+          "artiste": "Louane",
+          "itunes": "Jour 1 Louane",
+          "duree": 15,
+          "demande": "titre",
+          "reponse": "Jour 1",
+          "fausses": [
+            "Avenir",
+            "Maman",
+            "Je vole"
+          ]
+        },
+        {
+          "titre": "Andalouse",
+          "artiste": "Kendji Girac",
+          "itunes": "Andalouse Kendji Girac",
+          "duree": 15,
+          "demande": "titre",
+          "reponse": "Andalouse",
+          "fausses": [
+            "Color Gitano",
+            "Conmigo",
+            "Me quemo"
+          ]
+        },
+        {
+          "titre": "Saint Claude",
+          "artiste": "Christine and the Queens",
+          "itunes": "Saint Claude Christine and the Queens",
+          "duree": 15,
+          "demande": "titre",
+          "reponse": "Saint Claude",
+          "fausses": [
+            "Tilted",
+            "Christine",
+            "Damn, dis-moi"
+          ]
+        },
+        {
+          "titre": "Week-end à Rome",
+          "artiste": "Étienne Daho",
+          "itunes": "Week-end à Rome Étienne Daho",
+          "duree": 15,
+          "demande": "titre",
+          "reponse": "Week-end à Rome",
+          "fausses": [
+            "Des heures hindoues",
+            "Tombé pour la France",
+            "Le Premier Jour"
+          ]
+        },
+        {
+          "titre": "En apesanteur",
+          "artiste": "Calogero",
+          "itunes": "En apesanteur Calogero",
+          "duree": 15,
+          "demande": "titre",
+          "reponse": "En apesanteur",
+          "fausses": [
+            "Face à la mer",
+            "Pomme C",
+            "Yalla"
+          ]
+        },
+        {
+          "titre": "Et moi, et moi, et moi",
+          "artiste": "Jacques Dutronc",
+          "itunes": "Et moi, et moi, et moi Jacques Dutronc",
+          "duree": 20,
+          "demande": "titre",
+          "reponse": "Et moi, et moi, et moi",
+          "fausses": [
+            "Les Cactus",
+            "Les Playboys",
+            "J'aime les filles"
+          ]
+        },
+        {
+          "titre": "La Mer",
+          "artiste": "Charles Trenet",
+          "itunes": "La Mer Charles Trenet",
+          "duree": 20,
+          "demande": "titre",
+          "reponse": "La Mer",
+          "fausses": [
+            "Douce France",
+            "Y'a d'la joie",
+            "Boum !"
+          ]
+        },
+        {
+          "titre": "On ira tous au paradis",
+          "artiste": "Michel Polnareff",
+          "itunes": "On ira tous au paradis Michel Polnareff",
+          "duree": 20,
+          "demande": "titre",
+          "reponse": "On ira tous au paradis",
+          "fausses": [
+            "Lettre à France",
+            "Goodbye Marylou",
+            "Qui a tué grand'maman ?"
+          ]
+        },
+        {
+          "titre": "Joe le taxi",
+          "artiste": "Vanessa Paradis",
+          "itunes": "Joe le taxi Vanessa Paradis",
+          "duree": 15,
+          "demande": "info",
+          "reponse": "Vanessa Paradis",
+          "fausses": [
+            "Mylène Farmer",
+            "Alizée",
+            "Lio"
+          ]
+        }
+      ]
+    }
+  ]
+}

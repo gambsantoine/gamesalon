@@ -1,28 +1,21 @@
-// Assemble content/themes/*.json (format complet) ET content/library/*.json (format simple, voir content/README.md)
+// Assemble content/library/*.json (format unique, voir content/README.md)
 // en src/themes.generated.ts (serveur) et src/themes.meta.generated.ts (navigateur : sans réponses).
 import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
-const dir = join(root, "content", "themes");
 const libDir = join(root, "content", "library");
 const CHOICE_MAX = 30;
 const warnings = [];
 
-const files = readdirSync(dir).filter((f) => f.endsWith(".json")).sort();
-const themes = files.map((f) => {
-  const t = JSON.parse(readFileSync(join(dir, f), "utf8"));
-  const id = f.replace(/\.json$/, "");
-  if (t.id !== id) throw new Error(`${f} : "id" doit valoir "${id}"`);
-  return t;
-});
+const themes = [];
 
-// ---- Format simple : { "themes": [ { "theme", "musiques": [ { "titre", "<film|serie|artiste|…>", "youtube", "refrain"?, "debut"?, "duree"? } ] } ] } ----
+// ---- Format : { "themes": [ { "theme", "musiques": [ { "titre", "<film|serie|artiste|…>", "youtube"|"itunes"|"url"|"fichier", … } ] } ] } ----
 const slug = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
 const hash = (s) => { let h = 2166136261; for (const c of s) { h ^= c.codePointAt(0); h = Math.imul(h, 16777619); } return h >>> 0; };
 const rngOf = (seed) => { let a = hash(seed) || 1; return () => { a = (a + 0x6d2b79f5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; };
-const RESERVED = new Set(["id", "titre", "youtube", "refrain", "debut", "duree", "question", "demande", "reponse", "fausses"]);
+const RESERVED = new Set(["id", "titre", "youtube", "refrain", "debut", "duree", "question", "demande", "reponse", "fausses", "itunes", "url", "fichier"]);
 const QUESTIONS = {
   film: "De quel film vient ce morceau ?", dessin_anime: "De quel dessin animé vient ce morceau ?", serie: "De quelle série vient ce morceau ?",
   jeu: "De quel jeu vient ce morceau ?", album: "De quel album vient ce morceau ?",
@@ -46,6 +39,17 @@ const ytId = (u, where) => {
   return m[1];
 };
 
+/** Une seule source par morceau : youtube (lien ou identifiant), itunes (« titre artiste »), url (https) ou fichier (dossier des musiques). */
+function sourceOf(m, where) {
+  const given = ["youtube", "itunes", "url", "fichier"].filter((k) => m[k] !== undefined);
+  if (given.length !== 1) throw new Error(`${where} : exactement une source parmi youtube, itunes, url, fichier (trouvé : ${given.join(", ") || "aucune"})`);
+  const k = given[0];
+  if (k === "youtube") return { type: "youtube", id: ytId(m.youtube, where) };
+  if (k === "itunes") return { type: "itunes", query: String(m.itunes).trim() };
+  if (k === "url") return { type: "url", url: String(m.url).trim() };
+  return { type: "file", path: String(m.fichier).trim() };
+}
+
 function fromLibrary(entry, file) {
   const name = String(entry.theme ?? "").trim();
   if (!name) throw new Error(`${file} : un thème sans "theme"`);
@@ -55,11 +59,11 @@ function fromLibrary(entry, file) {
     if (!m.titre) throw new Error(`${where} : "titre" manquant`);
     const key = Object.keys(m).find((k) => !RESERVED.has(k));
     const second = key ? String(m[key]).trim() : "";
-    return { n, where, key, title: String(m.titre).trim(), second, id: ytId(m.youtube, where), start: timecode(m.debut, where), chorus: timecode(m.refrain, where), seconds: timecode(m.duree, where), question: m.question, demande: m.demande, reponse: m.reponse, fausses: m.fausses };
+    return { n, where, key, title: String(m.titre).trim(), second, source: sourceOf(m, where), start: timecode(m.debut, where), chorus: timecode(m.refrain, where), seconds: timecode(m.duree, where), question: m.question, demande: m.demande, reponse: m.reponse, fausses: m.fausses };
   });
   const tracks = [];
   for (const it of items) {
-    const rnd = rngOf(`${id}:${it.id}`);
+    const rnd = rngOf(`${id}:${it.n}:${it.title}`);
     // Qu'est-ce qui est demandé ? Le titre ou la 2e information (film, série, artiste…), en alternance quand les deux tiennent dans 30 caractères.
     const fits = (s) => s && s.length <= CHOICE_MAX;
     const wantSecond = it.n % 2 === 1;
@@ -90,13 +94,13 @@ function fromLibrary(entry, file) {
     const pos = Math.floor(rnd() * 4);
     const choices = [...wrong]; choices.splice(pos, 0, answer);
     const q = it.question ?? (ask === "artist" ? (entry.question ?? (it.key === "artiste" || it.key === "groupe" ? undefined : QUESTIONS[it.key] ?? "De quoi vient ce morceau ?")) : undefined);
-    const start = it.start ?? DEFAULT_START;
+    const start = it.start ?? (it.source.type === "youtube" ? DEFAULT_START : 0); // un morceau YouTube entier : on saute l'ouverture ; un extrait de 30 s part du début
     const seconds = Math.min(30, Math.max(5, Math.round(it.seconds ?? DEFAULT_SECONDS)));
     tracks.push({
       id: `${id.slice(0, 3)}${String(it.n + 1).padStart(3, "0")}`,
       title: it.title, artist: it.second || it.title, ask,
       choices: choices.map((text) => ({ text })), correct: [pos], seconds,
-      source: { type: "youtube", id: it.id }, start, ...(it.chorus !== undefined ? { chorus: it.chorus } : {}), ...(q ? { question: q } : {}),
+      source: it.source, ...(start ? { start } : {}), ...(it.chorus !== undefined ? { chorus: it.chorus } : {}), ...(q ? { question: q } : {}),
     });
   }
   const hue = Number.isFinite(entry.hue) ? entry.hue : hash(name) % 360;

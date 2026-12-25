@@ -3,2628 +3,6 @@ import type { BlindTheme } from "./types.js";
 
 export const GENERATED_THEMES: BlindTheme[] = [
   {
-    "id": "pop-internationale",
-    "name": "Pop internationale",
-    "emoji": "🌍",
-    "hue": 330,
-    "category": "Musique",
-    "tracks": [
-      {
-        "id": "po01",
-        "title": "Billie Jean",
-        "artist": "Michael Jackson",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Billie Jean"
-          },
-          {
-            "text": "Beat It"
-          },
-          {
-            "text": "Smooth Criminal"
-          },
-          {
-            "text": "Bad"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Billie Jean Michael Jackson"
-        }
-      },
-      {
-        "id": "po02",
-        "title": "Thriller",
-        "artist": "Michael Jackson",
-        "ask": "artist",
-        "choices": [
-          {
-            "text": "Prince"
-          },
-          {
-            "text": "Stevie Wonder"
-          },
-          {
-            "text": "Lionel Richie"
-          },
-          {
-            "text": "Michael Jackson"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 12,
-        "source": {
-          "type": "itunes",
-          "query": "Thriller Michael Jackson"
-        }
-      },
-      {
-        "id": "po03",
-        "title": "Like a Prayer",
-        "artist": "Madonna",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Vogue"
-          },
-          {
-            "text": "Hung Up"
-          },
-          {
-            "text": "Like a Prayer"
-          },
-          {
-            "text": "Material Girl"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 20,
-        "source": {
-          "type": "itunes",
-          "query": "Like a Prayer Madonna"
-        }
-      },
-      {
-        "id": "po04",
-        "title": "Girls Just Want to Have Fun",
-        "artist": "Cyndi Lauper",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Time After Time"
-          },
-          {
-            "text": "Girls Just Want to Have Fun"
-          },
-          {
-            "text": "True Colors"
-          },
-          {
-            "text": "She Bop"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Girls Just Want to Have Fun Cyndi Lauper"
-        }
-      },
-      {
-        "id": "po05",
-        "title": "Take On Me",
-        "artist": "a-ha",
-        "ask": "artist",
-        "choices": [
-          {
-            "text": "Duran Duran"
-          },
-          {
-            "text": "a-ha"
-          },
-          {
-            "text": "Depeche Mode"
-          },
-          {
-            "text": "Spandau Ballet"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 10,
-        "source": {
-          "type": "itunes",
-          "query": "Take On Me a-ha"
-        }
-      },
-      {
-        "id": "po06",
-        "title": "Sweet Dreams",
-        "artist": "Eurythmics",
-        "ask": "artist",
-        "choices": [
-          {
-            "text": "Eurythmics"
-          },
-          {
-            "text": "Culture Club"
-          },
-          {
-            "text": "Soft Cell"
-          },
-          {
-            "text": "Tears for Fears"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 18,
-        "source": {
-          "type": "itunes",
-          "query": "Sweet Dreams Are Made of This Eurythmics"
-        }
-      },
-      {
-        "id": "po07",
-        "title": "Every Breath You Take",
-        "artist": "The Police",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Roxanne"
-          },
-          {
-            "text": "Message in a Bottle"
-          },
-          {
-            "text": "Don't Stand So Close to Me"
-          },
-          {
-            "text": "Every Breath You Take"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Every Breath You Take The Police"
-        }
-      },
-      {
-        "id": "po08",
-        "title": "Wake Me Up Before You Go-Go",
-        "artist": "Wham!",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Last Christmas"
-          },
-          {
-            "text": "Club Tropicana"
-          },
-          {
-            "text": "Wake Me Up Before You Go-Go"
-          },
-          {
-            "text": "The Edge of Heaven"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 12,
-        "source": {
-          "type": "itunes",
-          "query": "Wake Me Up Before You Go-Go Wham!"
-        }
-      },
-      {
-        "id": "po09",
-        "title": "Dancing Queen",
-        "artist": "ABBA",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Mamma Mia"
-          },
-          {
-            "text": "Waterloo"
-          },
-          {
-            "text": "Dancing Queen"
-          },
-          {
-            "text": "Fernando"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 20,
-        "source": {
-          "type": "itunes",
-          "query": "Dancing Queen ABBA"
-        }
-      },
-      {
-        "id": "po10",
-        "title": "Careless Whisper",
-        "artist": "George Michael",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Faith"
-          },
-          {
-            "text": "Careless Whisper"
-          },
-          {
-            "text": "Freedom! '90"
-          },
-          {
-            "text": "Fastlove"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 20,
-        "source": {
-          "type": "itunes",
-          "query": "Careless Whisper George Michael"
-        }
-      },
-      {
-        "id": "po11",
-        "title": "...Baby One More Time",
-        "artist": "Britney Spears",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "...Baby One More Time"
-          },
-          {
-            "text": "Toxic"
-          },
-          {
-            "text": "Oops!... I Did It Again"
-          },
-          {
-            "text": "Stronger"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 10,
-        "source": {
-          "type": "itunes",
-          "query": "Baby One More Time Britney Spears"
-        }
-      },
-      {
-        "id": "po12",
-        "title": "Toxic",
-        "artist": "Britney Spears",
-        "ask": "artist",
-        "choices": [
-          {
-            "text": "Christina Aguilera"
-          },
-          {
-            "text": "Kylie Minogue"
-          },
-          {
-            "text": "Jessica Simpson"
-          },
-          {
-            "text": "Britney Spears"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 18,
-        "source": {
-          "type": "itunes",
-          "query": "Toxic Britney Spears"
-        }
-      },
-      {
-        "id": "po13",
-        "title": "Wannabe",
-        "artist": "Spice Girls",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Stop"
-          },
-          {
-            "text": "Spice Up Your Life"
-          },
-          {
-            "text": "2 Become 1"
-          },
-          {
-            "text": "Wannabe"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Wannabe Spice Girls"
-        }
-      },
-      {
-        "id": "po14",
-        "title": "I Want It That Way",
-        "artist": "Backstreet Boys",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Everybody (Backstreet's Back)"
-          },
-          {
-            "text": "Larger than Life"
-          },
-          {
-            "text": "I Want It That Way"
-          },
-          {
-            "text": "As Long as You Love Me"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 12,
-        "source": {
-          "type": "itunes",
-          "query": "I Want It That Way Backstreet Boys"
-        }
-      },
-      {
-        "id": "po15",
-        "title": "Umbrella",
-        "artist": "Rihanna",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Diamonds"
-          },
-          {
-            "text": "Umbrella"
-          },
-          {
-            "text": "Only Girl (In the World)"
-          },
-          {
-            "text": "Work"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 20,
-        "source": {
-          "type": "itunes",
-          "query": "Umbrella Rihanna"
-        }
-      },
-      {
-        "id": "po16",
-        "title": "Poker Face",
-        "artist": "Lady Gaga",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Poker Face"
-          },
-          {
-            "text": "Bad Romance"
-          },
-          {
-            "text": "Just Dance"
-          },
-          {
-            "text": "Paparazzi"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Poker Face Lady Gaga"
-        }
-      },
-      {
-        "id": "po17",
-        "title": "Bad Romance",
-        "artist": "Lady Gaga",
-        "ask": "artist",
-        "choices": [
-          {
-            "text": "Lady Gaga"
-          },
-          {
-            "text": "Katy Perry"
-          },
-          {
-            "text": "Rihanna"
-          },
-          {
-            "text": "Kesha"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 10,
-        "source": {
-          "type": "itunes",
-          "query": "Bad Romance Lady Gaga"
-        }
-      },
-      {
-        "id": "po18",
-        "title": "Firework",
-        "artist": "Katy Perry",
-        "ask": "artist",
-        "choices": [
-          {
-            "text": "Taylor Swift"
-          },
-          {
-            "text": "Demi Lovato"
-          },
-          {
-            "text": "Selena Gomez"
-          },
-          {
-            "text": "Katy Perry"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 18,
-        "source": {
-          "type": "itunes",
-          "query": "Firework Katy Perry"
-        }
-      },
-      {
-        "id": "po19",
-        "title": "Shake It Off",
-        "artist": "Taylor Swift",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Blank Space"
-          },
-          {
-            "text": "Love Story"
-          },
-          {
-            "text": "Shake It Off"
-          },
-          {
-            "text": "Bad Blood"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Shake It Off Taylor Swift"
-        }
-      },
-      {
-        "id": "po20",
-        "title": "Anti-Hero",
-        "artist": "Taylor Swift",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Cruel Summer"
-          },
-          {
-            "text": "Anti-Hero"
-          },
-          {
-            "text": "Lavender Haze"
-          },
-          {
-            "text": "Karma"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 12,
-        "source": {
-          "type": "itunes",
-          "query": "Anti-Hero Taylor Swift"
-        }
-      },
-      {
-        "id": "po21",
-        "title": "Rolling in the Deep",
-        "artist": "Adele",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Someone Like You"
-          },
-          {
-            "text": "Rolling in the Deep"
-          },
-          {
-            "text": "Hello"
-          },
-          {
-            "text": "Set Fire to the Rain"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 20,
-        "source": {
-          "type": "itunes",
-          "query": "Rolling in the Deep Adele"
-        }
-      },
-      {
-        "id": "po22",
-        "title": "Hello",
-        "artist": "Adele",
-        "ask": "artist",
-        "choices": [
-          {
-            "text": "Adele"
-          },
-          {
-            "text": "Sia"
-          },
-          {
-            "text": "Lana Del Rey"
-          },
-          {
-            "text": "Amy Winehouse"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Hello Adele"
-        }
-      },
-      {
-        "id": "po23",
-        "title": "Shape of You",
-        "artist": "Ed Sheeran",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Perfect"
-          },
-          {
-            "text": "Thinking Out Loud"
-          },
-          {
-            "text": "Photograph"
-          },
-          {
-            "text": "Shape of You"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 10,
-        "source": {
-          "type": "itunes",
-          "query": "Shape of You Ed Sheeran"
-        }
-      },
-      {
-        "id": "po24",
-        "title": "Uptown Funk",
-        "artist": "Mark Ronson ft. Bruno Mars",
-        "ask": "artist",
-        "choices": [
-          {
-            "text": "Pharrell Williams"
-          },
-          {
-            "text": "Justin Timberlake"
-          },
-          {
-            "text": "Mark Ronson ft. Bruno Mars"
-          },
-          {
-            "text": "Jason Derulo"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 18,
-        "source": {
-          "type": "itunes",
-          "query": "Uptown Funk Mark Ronson"
-        }
-      },
-      {
-        "id": "po25",
-        "title": "Happy",
-        "artist": "Pharrell Williams",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Get Lucky"
-          },
-          {
-            "text": "Blurred Lines"
-          },
-          {
-            "text": "Happy"
-          },
-          {
-            "text": "Moves Like Jagger"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Happy Pharrell Williams"
-        }
-      },
-      {
-        "id": "po26",
-        "title": "Blinding Lights",
-        "artist": "The Weeknd",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Starboy"
-          },
-          {
-            "text": "Blinding Lights"
-          },
-          {
-            "text": "Save Your Tears"
-          },
-          {
-            "text": "Can't Feel My Face"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 12,
-        "source": {
-          "type": "itunes",
-          "query": "Blinding Lights The Weeknd"
-        }
-      },
-      {
-        "id": "po27",
-        "title": "Bad Guy",
-        "artist": "Billie Eilish",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Bad Guy"
-          },
-          {
-            "text": "Ocean Eyes"
-          },
-          {
-            "text": "Lovely"
-          },
-          {
-            "text": "Everything I Wanted"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 20,
-        "source": {
-          "type": "itunes",
-          "query": "Bad Guy Billie Eilish"
-        }
-      },
-      {
-        "id": "po28",
-        "title": "Levitating",
-        "artist": "Dua Lipa",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Don't Start Now"
-          },
-          {
-            "text": "New Rules"
-          },
-          {
-            "text": "Physical"
-          },
-          {
-            "text": "Levitating"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Levitating Dua Lipa"
-        }
-      },
-      {
-        "id": "po29",
-        "title": "As It Was",
-        "artist": "Harry Styles",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Watermelon Sugar"
-          },
-          {
-            "text": "Adore You"
-          },
-          {
-            "text": "Sign of the Times"
-          },
-          {
-            "text": "As It Was"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 10,
-        "source": {
-          "type": "itunes",
-          "query": "As It Was Harry Styles"
-        }
-      },
-      {
-        "id": "po30",
-        "title": "Dance Monkey",
-        "artist": "Tones and I",
-        "ask": "artist",
-        "choices": [
-          {
-            "text": "Lewis Capaldi"
-          },
-          {
-            "text": "Sam Smith"
-          },
-          {
-            "text": "Tones and I"
-          },
-          {
-            "text": "Shawn Mendes"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 18,
-        "source": {
-          "type": "itunes",
-          "query": "Dance Monkey Tones and I"
-        }
-      },
-      {
-        "id": "po31",
-        "title": "Despacito",
-        "artist": "Luis Fonsi",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Échame la culpa"
-          },
-          {
-            "text": "Despacito"
-          },
-          {
-            "text": "Con calma"
-          },
-          {
-            "text": "Hawái"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Despacito Luis Fonsi"
-        }
-      },
-      {
-        "id": "po32",
-        "title": "Hips Don't Lie",
-        "artist": "Shakira",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Hips Don't Lie"
-          },
-          {
-            "text": "Waka Waka"
-          },
-          {
-            "text": "La Tortura"
-          },
-          {
-            "text": "Whenever, Wherever"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 12,
-        "source": {
-          "type": "itunes",
-          "query": "Hips Don't Lie Shakira"
-        }
-      },
-      {
-        "id": "po33",
-        "title": "Gangnam Style",
-        "artist": "PSY",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Gangnam Style"
-          },
-          {
-            "text": "Gentleman"
-          },
-          {
-            "text": "Daddy"
-          },
-          {
-            "text": "Hangover"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 20,
-        "source": {
-          "type": "itunes",
-          "query": "Gangnam Style PSY"
-        }
-      },
-      {
-        "id": "po34",
-        "title": "Can't Stop the Feeling!",
-        "artist": "Justin Timberlake",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "SexyBack"
-          },
-          {
-            "text": "Mirrors"
-          },
-          {
-            "text": "Rock Your Body"
-          },
-          {
-            "text": "Can't Stop the Feeling!"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Can't Stop the Feeling! Justin Timberlake"
-        }
-      },
-      {
-        "id": "po35",
-        "title": "Sorry",
-        "artist": "Justin Bieber",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Baby"
-          },
-          {
-            "text": "Love Yourself"
-          },
-          {
-            "text": "Sorry"
-          },
-          {
-            "text": "What Do You Mean?"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 10,
-        "source": {
-          "type": "itunes",
-          "query": "Sorry Justin Bieber"
-        }
-      },
-      {
-        "id": "po36",
-        "title": "Flowers",
-        "artist": "Miley Cyrus",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Wrecking Ball"
-          },
-          {
-            "text": "Flowers"
-          },
-          {
-            "text": "Party in the U.S.A."
-          },
-          {
-            "text": "Midnight Sky"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 18,
-        "source": {
-          "type": "itunes",
-          "query": "Flowers Miley Cyrus"
-        }
-      },
-      {
-        "id": "po37",
-        "title": "Hung Up",
-        "artist": "Madonna",
-        "ask": "artist",
-        "choices": [
-          {
-            "text": "Kylie Minogue"
-          },
-          {
-            "text": "Madonna"
-          },
-          {
-            "text": "Cher"
-          },
-          {
-            "text": "Janet Jackson"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Hung Up Madonna"
-        }
-      },
-      {
-        "id": "po38",
-        "title": "Love Me Like You Do",
-        "artist": "Ellie Goulding",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Love Me Like You Do"
-          },
-          {
-            "text": "Burn"
-          },
-          {
-            "text": "Lights"
-          },
-          {
-            "text": "Starry Eyed"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 12,
-        "source": {
-          "type": "itunes",
-          "query": "Love Me Like You Do Ellie Goulding"
-        }
-      },
-      {
-        "id": "po39",
-        "title": "Someone You Loved",
-        "artist": "Lewis Capaldi",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Before You Go"
-          },
-          {
-            "text": "Bruises"
-          },
-          {
-            "text": "Hold Me While You Wait"
-          },
-          {
-            "text": "Someone You Loved"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 20,
-        "source": {
-          "type": "itunes",
-          "query": "Someone You Loved Lewis Capaldi"
-        }
-      },
-      {
-        "id": "po40",
-        "title": "Stay with Me",
-        "artist": "Sam Smith",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "I'm Not the Only One"
-          },
-          {
-            "text": "Too Good at Goodbyes"
-          },
-          {
-            "text": "Stay with Me"
-          },
-          {
-            "text": "Lay Me Down"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Stay with Me Sam Smith"
-        }
-      },
-      {
-        "id": "po41",
-        "title": "Believe",
-        "artist": "Cher",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "If I Could Turn Back Time"
-          },
-          {
-            "text": "Strong Enough"
-          },
-          {
-            "text": "Believe"
-          },
-          {
-            "text": "Dov'è l'amore"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 20,
-        "source": {
-          "type": "itunes",
-          "query": "Believe Cher"
-        }
-      },
-      {
-        "id": "po42",
-        "title": "Cheap Thrills",
-        "artist": "Sia",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Chandelier"
-          },
-          {
-            "text": "Cheap Thrills"
-          },
-          {
-            "text": "Elastic Heart"
-          },
-          {
-            "text": "The Greatest"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 18,
-        "source": {
-          "type": "itunes",
-          "query": "Cheap Thrills Sia"
-        }
-      },
-      {
-        "id": "po43",
-        "title": "Wake Me Up",
-        "artist": "Avicii",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Wake Me Up"
-          },
-          {
-            "text": "Levels"
-          },
-          {
-            "text": "Hey Brother"
-          },
-          {
-            "text": "The Nights"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Wake Me Up Avicii"
-        }
-      },
-      {
-        "id": "po44",
-        "title": "Counting Stars",
-        "artist": "OneRepublic",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Apologize"
-          },
-          {
-            "text": "Good Life"
-          },
-          {
-            "text": "I Lived"
-          },
-          {
-            "text": "Counting Stars"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 12,
-        "source": {
-          "type": "itunes",
-          "query": "Counting Stars OneRepublic"
-        }
-      },
-      {
-        "id": "po45",
-        "title": "Single Ladies",
-        "artist": "Beyoncé",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Halo"
-          },
-          {
-            "text": "Crazy in Love"
-          },
-          {
-            "text": "Irreplaceable"
-          },
-          {
-            "text": "Single Ladies"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 20,
-        "source": {
-          "type": "itunes",
-          "query": "Single Ladies Put a Ring on It Beyoncé"
-        }
-      },
-      {
-        "id": "po46",
-        "title": "Locked Out of Heaven",
-        "artist": "Bruno Mars",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Treasure"
-          },
-          {
-            "text": "Grenade"
-          },
-          {
-            "text": "Locked Out of Heaven"
-          },
-          {
-            "text": "Just the Way You Are"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Locked Out of Heaven Bruno Mars"
-        }
-      }
-    ]
-  },
-  {
-    "id": "tubes-francais",
-    "name": "Tubes français",
-    "emoji": "🥖",
-    "hue": 215,
-    "category": "Musique",
-    "tracks": [
-      {
-        "id": "fr01",
-        "title": "Alors on danse",
-        "artist": "Stromae",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Alors on danse"
-          },
-          {
-            "text": "Papaoutai"
-          },
-          {
-            "text": "Formidable"
-          },
-          {
-            "text": "Tous les mêmes"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Alors on danse Stromae"
-        }
-      },
-      {
-        "id": "fr02",
-        "title": "Papaoutai",
-        "artist": "Stromae",
-        "ask": "artist",
-        "choices": [
-          {
-            "text": "Angèle"
-          },
-          {
-            "text": "Christine and the Queens"
-          },
-          {
-            "text": "Orelsan"
-          },
-          {
-            "text": "Stromae"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Papaoutai Stromae"
-        }
-      },
-      {
-        "id": "fr03",
-        "title": "Je veux",
-        "artist": "ZAZ",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Les Passants"
-          },
-          {
-            "text": "On ira"
-          },
-          {
-            "text": "Je veux"
-          },
-          {
-            "text": "Éblouie par la nuit"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Je veux ZAZ"
-        }
-      },
-      {
-        "id": "fr04",
-        "title": "Dernière danse",
-        "artist": "Indila",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Love Story"
-          },
-          {
-            "text": "Dernière danse"
-          },
-          {
-            "text": "Tourner dans le vide"
-          },
-          {
-            "text": "S.O.S"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Dernière danse Indila"
-        }
-      },
-      {
-        "id": "fr05",
-        "title": "La Vie en rose",
-        "artist": "Édith Piaf",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Hymne à l'amour"
-          },
-          {
-            "text": "La Vie en rose"
-          },
-          {
-            "text": "Milord"
-          },
-          {
-            "text": "La Foule"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 20,
-        "source": {
-          "type": "itunes",
-          "query": "La Vie en rose Édith Piaf"
-        }
-      },
-      {
-        "id": "fr06",
-        "title": "Non, je ne regrette rien",
-        "artist": "Édith Piaf",
-        "ask": "artist",
-        "choices": [
-          {
-            "text": "Édith Piaf"
-          },
-          {
-            "text": "Dalida"
-          },
-          {
-            "text": "Barbara"
-          },
-          {
-            "text": "Juliette Gréco"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 20,
-        "source": {
-          "type": "itunes",
-          "query": "Non, je ne regrette rien Édith Piaf"
-        }
-      },
-      {
-        "id": "fr07",
-        "title": "Ne me quitte pas",
-        "artist": "Jacques Brel",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Amsterdam"
-          },
-          {
-            "text": "Le Plat Pays"
-          },
-          {
-            "text": "Les Vieux"
-          },
-          {
-            "text": "Ne me quitte pas"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 20,
-        "source": {
-          "type": "itunes",
-          "query": "Ne me quitte pas Jacques Brel"
-        }
-      },
-      {
-        "id": "fr08",
-        "title": "La Bohème",
-        "artist": "Charles Aznavour",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Hier encore"
-          },
-          {
-            "text": "Emmenez-moi"
-          },
-          {
-            "text": "La Bohème"
-          },
-          {
-            "text": "Comme ils disent"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 20,
-        "source": {
-          "type": "itunes",
-          "query": "La Bohème Charles Aznavour"
-        }
-      },
-      {
-        "id": "fr09",
-        "title": "Les Champs-Élysées",
-        "artist": "Joe Dassin",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "L'Été indien"
-          },
-          {
-            "text": "Salut les amoureux"
-          },
-          {
-            "text": "Les Champs-Élysées"
-          },
-          {
-            "text": "Si tu t'appelles mélancolie"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Les Champs-Élysées Joe Dassin"
-        }
-      },
-      {
-        "id": "fr10",
-        "title": "L'Été indien",
-        "artist": "Joe Dassin",
-        "ask": "artist",
-        "choices": [
-          {
-            "text": "Michel Delpech"
-          },
-          {
-            "text": "Joe Dassin"
-          },
-          {
-            "text": "Claude François"
-          },
-          {
-            "text": "Gérard Lenorman"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "L'Été indien Joe Dassin"
-        }
-      },
-      {
-        "id": "fr11",
-        "title": "Ella, elle l'a",
-        "artist": "France Gall",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Ella, elle l'a"
-          },
-          {
-            "text": "Résiste"
-          },
-          {
-            "text": "Évidemment"
-          },
-          {
-            "text": "Babacar"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Ella, elle l'a France Gall"
-        }
-      },
-      {
-        "id": "fr12",
-        "title": "Résiste",
-        "artist": "France Gall",
-        "ask": "artist",
-        "choices": [
-          {
-            "text": "Sylvie Vartan"
-          },
-          {
-            "text": "Véronique Sanson"
-          },
-          {
-            "text": "Françoise Hardy"
-          },
-          {
-            "text": "France Gall"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Résiste France Gall"
-        }
-      },
-      {
-        "id": "fr13",
-        "title": "Je t'aime… moi non plus",
-        "artist": "Serge Gainsbourg & Jane Birkin",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "La Javanaise"
-          },
-          {
-            "text": "Bonnie and Clyde"
-          },
-          {
-            "text": "Initials B.B."
-          },
-          {
-            "text": "Je t'aime… moi non plus"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Je t'aime moi non plus Serge Gainsbourg"
-        }
-      },
-      {
-        "id": "fr14",
-        "title": "Le Sud",
-        "artist": "Nino Ferrer",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Mirza"
-          },
-          {
-            "text": "Les Cornichons"
-          },
-          {
-            "text": "Le Sud"
-          },
-          {
-            "text": "La Maison près de la fontaine"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Le Sud Nino Ferrer"
-        }
-      },
-      {
-        "id": "fr15",
-        "title": "Foule sentimentale",
-        "artist": "Alain Souchon",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Allo maman bobo"
-          },
-          {
-            "text": "Foule sentimentale"
-          },
-          {
-            "text": "Quand j'serai K.O."
-          },
-          {
-            "text": "J'ai dix ans"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Foule sentimentale Alain Souchon"
-        }
-      },
-      {
-        "id": "fr16",
-        "title": "Mistral gagnant",
-        "artist": "Renaud",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Mistral gagnant"
-          },
-          {
-            "text": "Dès que le vent soufflera"
-          },
-          {
-            "text": "Manu"
-          },
-          {
-            "text": "Hexagone"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 20,
-        "source": {
-          "type": "itunes",
-          "query": "Mistral gagnant Renaud"
-        }
-      },
-      {
-        "id": "fr17",
-        "title": "Les Lacs du Connemara",
-        "artist": "Michel Sardou",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Les Lacs du Connemara"
-          },
-          {
-            "text": "Je vais t'aimer"
-          },
-          {
-            "text": "La Maladie d'amour"
-          },
-          {
-            "text": "Je suis pour"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 20,
-        "source": {
-          "type": "itunes",
-          "query": "Les Lacs du Connemara Michel Sardou"
-        }
-      },
-      {
-        "id": "fr18",
-        "title": "Allumer le feu",
-        "artist": "Johnny Hallyday",
-        "ask": "artist",
-        "choices": [
-          {
-            "text": "Eddy Mitchell"
-          },
-          {
-            "text": "Hugues Aufray"
-          },
-          {
-            "text": "Michel Sardou"
-          },
-          {
-            "text": "Johnny Hallyday"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Allumer le feu Johnny Hallyday"
-        }
-      },
-      {
-        "id": "fr19",
-        "title": "Que je t'aime",
-        "artist": "Johnny Hallyday",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Je te promets"
-          },
-          {
-            "text": "Gabrielle"
-          },
-          {
-            "text": "Que je t'aime"
-          },
-          {
-            "text": "Le Pénitencier"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Que je t'aime Johnny Hallyday"
-        }
-      },
-      {
-        "id": "fr20",
-        "title": "Comme d'habitude",
-        "artist": "Claude François",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Cette année-là"
-          },
-          {
-            "text": "Comme d'habitude"
-          },
-          {
-            "text": "Alexandrie Alexandra"
-          },
-          {
-            "text": "Le Téléphone pleure"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Comme d'habitude Claude François"
-        }
-      },
-      {
-        "id": "fr21",
-        "title": "Alexandrie Alexandra",
-        "artist": "Claude François",
-        "ask": "artist",
-        "choices": [
-          {
-            "text": "Joe Dassin"
-          },
-          {
-            "text": "Claude François"
-          },
-          {
-            "text": "Michel Delpech"
-          },
-          {
-            "text": "Sacha Distel"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Alexandrie Alexandra Claude François"
-        }
-      },
-      {
-        "id": "fr22",
-        "title": "Voyage voyage",
-        "artist": "Desireless",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Voyage voyage"
-          },
-          {
-            "text": "Les Démons de minuit"
-          },
-          {
-            "text": "Besoin de rien, envie de toi"
-          },
-          {
-            "text": "Marcia Baïla"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Voyage voyage Desireless"
-        }
-      },
-      {
-        "id": "fr23",
-        "title": "Les Démons de minuit",
-        "artist": "Images",
-        "ask": "artist",
-        "choices": [
-          {
-            "text": "Début de Soirée"
-          },
-          {
-            "text": "Jacques Higelin"
-          },
-          {
-            "text": "Gold"
-          },
-          {
-            "text": "Images"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Les Démons de minuit Images"
-        }
-      },
-      {
-        "id": "fr24",
-        "title": "Désenchantée",
-        "artist": "Mylène Farmer",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Libertine"
-          },
-          {
-            "text": "Sans contrefaçon"
-          },
-          {
-            "text": "Désenchantée"
-          },
-          {
-            "text": "Pourvu qu'elles soient douces"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Désenchantée Mylène Farmer"
-        }
-      },
-      {
-        "id": "fr25",
-        "title": "Le Vent nous portera",
-        "artist": "Noir Désir",
-        "ask": "artist",
-        "choices": [
-          {
-            "text": "Indochine"
-          },
-          {
-            "text": "Téléphone"
-          },
-          {
-            "text": "Noir Désir"
-          },
-          {
-            "text": "Louise Attaque"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 20,
-        "source": {
-          "type": "itunes",
-          "query": "Le Vent nous portera Noir Désir"
-        }
-      },
-      {
-        "id": "fr26",
-        "title": "L'Aventurier",
-        "artist": "Indochine",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "3e sexe"
-          },
-          {
-            "text": "L'Aventurier"
-          },
-          {
-            "text": "J'ai demandé à la lune"
-          },
-          {
-            "text": "Canary Bay"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "L'Aventurier Indochine"
-        }
-      },
-      {
-        "id": "fr27",
-        "title": "Ça (c'est vraiment toi)",
-        "artist": "Téléphone",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Ça (c'est vraiment toi)"
-          },
-          {
-            "text": "Cendrillon"
-          },
-          {
-            "text": "Un autre monde"
-          },
-          {
-            "text": "Argent trop cher"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Ça c'est vraiment toi Téléphone"
-        }
-      },
-      {
-        "id": "fr28",
-        "title": "Je l'aime à mourir",
-        "artist": "Francis Cabrel",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Petite Marie"
-          },
-          {
-            "text": "La Corrida"
-          },
-          {
-            "text": "Octobre"
-          },
-          {
-            "text": "Je l'aime à mourir"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 20,
-        "source": {
-          "type": "itunes",
-          "query": "Je l'aime à mourir Francis Cabrel"
-        }
-      },
-      {
-        "id": "fr29",
-        "title": "Quand la musique est bonne",
-        "artist": "Jean-Jacques Goldman",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Je te donne"
-          },
-          {
-            "text": "Au bout de mes rêves"
-          },
-          {
-            "text": "Puisque tu pars"
-          },
-          {
-            "text": "Quand la musique est bonne"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Quand la musique est bonne Jean-Jacques Goldman"
-        }
-      },
-      {
-        "id": "fr30",
-        "title": "Là-bas",
-        "artist": "Jean-Jacques Goldman",
-        "ask": "artist",
-        "choices": [
-          {
-            "text": "Daniel Balavoine"
-          },
-          {
-            "text": "Francis Cabrel"
-          },
-          {
-            "text": "Jean-Jacques Goldman"
-          },
-          {
-            "text": "Michel Berger"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Là-bas Goldman Sirima"
-        }
-      },
-      {
-        "id": "fr31",
-        "title": "SOS d'un terrien en détresse",
-        "artist": "Daniel Balavoine",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Le Chanteur"
-          },
-          {
-            "text": "SOS d'un terrien en détresse"
-          },
-          {
-            "text": "L'Aziza"
-          },
-          {
-            "text": "Dieu que c'est beau"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 20,
-        "source": {
-          "type": "itunes",
-          "query": "SOS d'un terrien en détresse Balavoine"
-        }
-      },
-      {
-        "id": "fr32",
-        "title": "Gigi l'amoroso",
-        "artist": "Dalida",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Gigi l'amoroso"
-          },
-          {
-            "text": "Bambino"
-          },
-          {
-            "text": "Paroles, paroles"
-          },
-          {
-            "text": "Salma ya salama"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 20,
-        "source": {
-          "type": "itunes",
-          "query": "Gigi l'amoroso Dalida"
-        }
-      },
-      {
-        "id": "fr33",
-        "title": "Santiano",
-        "artist": "Hugues Aufray",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Santiano"
-          },
-          {
-            "text": "Céline"
-          },
-          {
-            "text": "Stewball"
-          },
-          {
-            "text": "Hasta luego"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 20,
-        "source": {
-          "type": "itunes",
-          "query": "Santiano Hugues Aufray"
-        }
-      },
-      {
-        "id": "fr34",
-        "title": "Moi... Lolita",
-        "artist": "Alizée",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "J'en ai marre !"
-          },
-          {
-            "text": "Gourmandises"
-          },
-          {
-            "text": "J'ai pas vingt ans"
-          },
-          {
-            "text": "Moi... Lolita"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Moi... Lolita Alizée"
-        }
-      },
-      {
-        "id": "fr35",
-        "title": "Bella",
-        "artist": "Maître Gims",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Sapés comme jamais"
-          },
-          {
-            "text": "Zombie"
-          },
-          {
-            "text": "Bella"
-          },
-          {
-            "text": "Je te pardonne"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Bella Maître Gims"
-        }
-      },
-      {
-        "id": "fr36",
-        "title": "Djadja",
-        "artist": "Aya Nakamura",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Pookie"
-          },
-          {
-            "text": "Djadja"
-          },
-          {
-            "text": "Copines"
-          },
-          {
-            "text": "Jolie nana"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 12,
-        "source": {
-          "type": "itunes",
-          "query": "Djadja Aya Nakamura"
-        }
-      },
-      {
-        "id": "fr37",
-        "title": "Dommage",
-        "artist": "Bigflo & Oli",
-        "ask": "artist",
-        "choices": [
-          {
-            "text": "Soprano"
-          },
-          {
-            "text": "Bigflo & Oli"
-          },
-          {
-            "text": "Nekfeu"
-          },
-          {
-            "text": "Black M"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Dommage Bigflo & Oli"
-        }
-      },
-      {
-        "id": "fr38",
-        "title": "Balance ton quoi",
-        "artist": "Angèle",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Balance ton quoi"
-          },
-          {
-            "text": "Tout oublier"
-          },
-          {
-            "text": "Flou"
-          },
-          {
-            "text": "La Thune"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Balance ton quoi Angèle"
-        }
-      },
-      {
-        "id": "fr39",
-        "title": "Jour 1",
-        "artist": "Louane",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Avenir"
-          },
-          {
-            "text": "Maman"
-          },
-          {
-            "text": "Je vole"
-          },
-          {
-            "text": "Jour 1"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Jour 1 Louane"
-        }
-      },
-      {
-        "id": "fr40",
-        "title": "Andalouse",
-        "artist": "Kendji Girac",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Color Gitano"
-          },
-          {
-            "text": "Conmigo"
-          },
-          {
-            "text": "Andalouse"
-          },
-          {
-            "text": "Me quemo"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Andalouse Kendji Girac"
-        }
-      },
-      {
-        "id": "fr41",
-        "title": "Saint Claude",
-        "artist": "Christine and the Queens",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Tilted"
-          },
-          {
-            "text": "Christine"
-          },
-          {
-            "text": "Saint Claude"
-          },
-          {
-            "text": "Damn, dis-moi"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Saint Claude Christine and the Queens"
-        }
-      },
-      {
-        "id": "fr42",
-        "title": "Week-end à Rome",
-        "artist": "Étienne Daho",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Des heures hindoues"
-          },
-          {
-            "text": "Week-end à Rome"
-          },
-          {
-            "text": "Tombé pour la France"
-          },
-          {
-            "text": "Le Premier Jour"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Week-end à Rome Étienne Daho"
-        }
-      },
-      {
-        "id": "fr43",
-        "title": "En apesanteur",
-        "artist": "Calogero",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "En apesanteur"
-          },
-          {
-            "text": "Face à la mer"
-          },
-          {
-            "text": "Pomme C"
-          },
-          {
-            "text": "Yalla"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "En apesanteur Calogero"
-        }
-      },
-      {
-        "id": "fr44",
-        "title": "Et moi, et moi, et moi",
-        "artist": "Jacques Dutronc",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Les Cactus"
-          },
-          {
-            "text": "Les Playboys"
-          },
-          {
-            "text": "J'aime les filles"
-          },
-          {
-            "text": "Et moi, et moi, et moi"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 20,
-        "source": {
-          "type": "itunes",
-          "query": "Et moi, et moi, et moi Jacques Dutronc"
-        }
-      },
-      {
-        "id": "fr45",
-        "title": "La Mer",
-        "artist": "Charles Trenet",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Douce France"
-          },
-          {
-            "text": "Y'a d'la joie"
-          },
-          {
-            "text": "Boum !"
-          },
-          {
-            "text": "La Mer"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 20,
-        "source": {
-          "type": "itunes",
-          "query": "La Mer Charles Trenet"
-        }
-      },
-      {
-        "id": "fr46",
-        "title": "On ira tous au paradis",
-        "artist": "Michel Polnareff",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Lettre à France"
-          },
-          {
-            "text": "Goodbye Marylou"
-          },
-          {
-            "text": "On ira tous au paradis"
-          },
-          {
-            "text": "Qui a tué grand'maman ?"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 20,
-        "source": {
-          "type": "itunes",
-          "query": "On ira tous au paradis Michel Polnareff"
-        }
-      },
-      {
-        "id": "fr47",
-        "title": "Joe le taxi",
-        "artist": "Vanessa Paradis",
-        "ask": "artist",
-        "choices": [
-          {
-            "text": "Mylène Farmer"
-          },
-          {
-            "text": "Vanessa Paradis"
-          },
-          {
-            "text": "Alizée"
-          },
-          {
-            "text": "Lio"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "itunes",
-          "query": "Joe le taxi Vanessa Paradis"
-        }
-      }
-    ]
-  },
-  {
     "id": "disney",
     "name": "Disney",
     "emoji": "🏰",
@@ -2638,20 +16,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Entre deux mondes"
+            "text": "Bibbidi-Bobbidi-Boo"
+          },
+          {
+            "text": "Dans un autre monde"
           },
           {
             "text": "Libérée, délivrée"
           },
           {
-            "text": "Réflexion"
-          },
-          {
-            "text": "Ne parlons pas de Bruno"
+            "text": "Prince Ali"
           }
         ],
         "correct": [
-          1
+          2
         ],
         "seconds": 15,
         "source": {
@@ -2667,20 +45,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "La Reine des Neiges 2"
+            "text": "Toy Story"
           },
           {
-            "text": "Le Livre de la Jungle"
+            "text": "Les 101 Dalmatiens"
+          },
+          {
+            "text": "La Princesse et la Grenouille"
           },
           {
             "text": "Le Roi Lion"
-          },
-          {
-            "text": "Cendrillon"
           }
         ],
         "correct": [
-          2
+          3
         ],
         "seconds": 15,
         "source": {
@@ -2697,20 +75,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
+            "text": "Le bleu lumière"
+          },
+          {
+            "text": "Ne m'oublie pas"
+          },
+          {
+            "text": "Être un homme comme vous"
+          },
+          {
             "text": "Hakuna Matata"
-          },
-          {
-            "text": "Je suis ton ami"
-          },
-          {
-            "text": "Embrasse-la"
-          },
-          {
-            "text": "Je veux y croire"
           }
         ],
         "correct": [
-          0
+          3
         ],
         "seconds": 15,
         "source": {
@@ -2726,16 +104,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Raiponce"
+            "text": "Hercule"
           },
           {
-            "text": "Encanto"
+            "text": "Mary Poppins"
           },
           {
             "text": "Le Roi Lion"
           },
           {
-            "text": "Tarzan"
+            "text": "La Belle et le Clochard"
           }
         ],
         "correct": [
@@ -2756,20 +134,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Un poco loco"
+            "text": "L'histoire de la vie"
+          },
+          {
+            "text": "Partir là-bas"
           },
           {
             "text": "Soyez prêtes"
           },
           {
-            "text": "J'ai un rêve"
-          },
-          {
-            "text": "Dans un autre monde"
+            "text": "Bella notte"
           }
         ],
         "correct": [
-          1
+          2
         ],
         "seconds": 15,
         "source": {
@@ -2785,20 +163,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "La Belle au bois dormant"
-          },
-          {
             "text": "Aladdin"
           },
           {
-            "text": "Le Roi Lion"
+            "text": "Coco"
           },
           {
-            "text": "La Belle et la Bête"
+            "text": "Encanto"
+          },
+          {
+            "text": "La Reine des Neiges"
           }
         ],
         "correct": [
-          1
+          0
         ],
         "seconds": 15,
         "source": {
@@ -2815,20 +193,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Bella notte"
-          },
-          {
-            "text": "Entre deux mondes"
-          },
-          {
             "text": "Prince Ali"
           },
           {
-            "text": "Au bout du rêve"
+            "text": "Embrasse-la"
+          },
+          {
+            "text": "J'en ai rêvé"
+          },
+          {
+            "text": "Un poco loco"
           }
         ],
         "correct": [
-          2
+          0
         ],
         "seconds": 15,
         "source": {
@@ -2844,20 +222,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Mulan"
-          },
-          {
             "text": "Tarzan"
           },
           {
-            "text": "Encanto"
+            "text": "Mulan"
           },
           {
             "text": "Aladdin"
+          },
+          {
+            "text": "Mary Poppins"
           }
         ],
         "correct": [
-          3
+          2
         ],
         "seconds": 15,
         "source": {
@@ -2874,20 +252,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Ne m'oublie pas"
-          },
-          {
-            "text": "Je suis ton ami"
-          },
-          {
             "text": "Sous l'océan"
           },
           {
-            "text": "Soyez prêtes"
+            "text": "Réflexion"
+          },
+          {
+            "text": "Je suis ton meilleur ami"
+          },
+          {
+            "text": "Entre deux mondes"
           }
         ],
         "correct": [
-          2
+          0
         ],
         "seconds": 15,
         "source": {
@@ -2903,20 +281,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Hercule"
+            "text": "Le Roi Lion"
           },
           {
-            "text": "Tarzan"
+            "text": "Cendrillon"
+          },
+          {
+            "text": "La Reine des Neiges"
           },
           {
             "text": "La Petite Sirène"
-          },
-          {
-            "text": "Coco"
           }
         ],
         "correct": [
-          2
+          3
         ],
         "seconds": 15,
         "source": {
@@ -2933,20 +311,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Prince Ali"
-          },
-          {
-            "text": "Je veux y croire"
+            "text": "Ne m'oublie pas"
           },
           {
             "text": "Embrasse-la"
           },
           {
-            "text": "Le renouveau"
+            "text": "Bibbidi-Bobbidi-Boo"
+          },
+          {
+            "text": "Ne parlons pas de Bruno"
           }
         ],
         "correct": [
-          2
+          1
         ],
         "seconds": 15,
         "source": {
@@ -2962,20 +340,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Encanto"
-          },
-          {
-            "text": "La Reine des Neiges"
+            "text": "Le Livre de la Jungle"
           },
           {
             "text": "La Belle et la Bête"
           },
           {
-            "text": "Tarzan"
+            "text": "La Petite Sirène"
+          },
+          {
+            "text": "Raiponce"
           }
         ],
         "correct": [
-          2
+          1
         ],
         "seconds": 15,
         "source": {
@@ -2992,20 +370,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Pour les hommes"
-          },
-          {
-            "text": "En été"
-          },
-          {
             "text": "J'en ai rêvé"
           },
           {
+            "text": "Je suis ton ami"
+          },
+          {
             "text": "Histoire éternelle"
+          },
+          {
+            "text": "Les bannis ont droit d'amour"
           }
         ],
         "correct": [
-          3
+          2
         ],
         "seconds": 15,
         "source": {
@@ -3021,20 +399,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Le Roi Lion"
-          },
-          {
-            "text": "Hercule"
+            "text": "La Belle au bois dormant"
           },
           {
             "text": "Les 101 Dalmatiens"
           },
           {
             "text": "La Belle et la Bête"
+          },
+          {
+            "text": "Raiponce"
           }
         ],
         "correct": [
-          3
+          2
         ],
         "seconds": 15,
         "source": {
@@ -3051,13 +429,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Vaiana"
+            "text": "Tarzan"
+          },
+          {
+            "text": "Raiponce"
           },
           {
             "text": "Mary Poppins"
-          },
-          {
-            "text": "Cendrillon"
           },
           {
             "text": "Le Livre de la Jungle"
@@ -3081,20 +459,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Toy Story"
+            "text": "Hercule"
+          },
+          {
+            "text": "La Belle et le Clochard"
           },
           {
             "text": "Le Livre de la Jungle"
           },
           {
-            "text": "Pinocchio"
-          },
-          {
-            "text": "Les 101 Dalmatiens"
+            "text": "Cendrillon"
           }
         ],
         "correct": [
-          1
+          2
         ],
         "seconds": 15,
         "source": {
@@ -3111,16 +489,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Je voudrais déjà être roi"
+            "text": "Bella notte"
           },
           {
-            "text": "Je suis ton meilleur ami"
+            "text": "Entre deux mondes"
           },
           {
             "text": "Comme un homme"
           },
           {
-            "text": "Dans un autre monde"
+            "text": "Belle"
           }
         ],
         "correct": [
@@ -3140,20 +518,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
+            "text": "La Belle et le Clochard"
+          },
+          {
+            "text": "Le Roi Lion"
+          },
+          {
+            "text": "Aladdin"
+          },
+          {
             "text": "Mulan"
-          },
-          {
-            "text": "Le Livre de la Jungle"
-          },
-          {
-            "text": "La Reine des Neiges 2"
-          },
-          {
-            "text": "Coco"
           }
         ],
         "correct": [
-          0
+          3
         ],
         "seconds": 15,
         "source": {
@@ -3170,20 +548,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "La famille Madrigal"
-          },
-          {
-            "text": "Jamais je n'avouerai"
-          },
-          {
             "text": "L'air du vent"
           },
           {
-            "text": "L'histoire de la vie"
+            "text": "Belle"
+          },
+          {
+            "text": "Les bannis ont droit d'amour"
+          },
+          {
+            "text": "Le bleu lumière"
           }
         ],
         "correct": [
-          2
+          0
         ],
         "seconds": 15,
         "source": {
@@ -3199,20 +577,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Pinocchio"
+            "text": "La Belle au bois dormant"
           },
           {
-            "text": "Mary Poppins"
+            "text": "Coco"
+          },
+          {
+            "text": "Pocahontas"
           },
           {
             "text": "Tarzan"
-          },
-          {
-            "text": "La Petite Sirène"
           }
         ],
         "correct": [
-          2
+          3
         ],
         "seconds": 15,
         "source": {
@@ -3229,20 +607,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Je suis ton ami"
-          },
-          {
-            "text": "La famille Madrigal"
-          },
-          {
-            "text": "Toujours dans mon cœur"
-          },
-          {
             "text": "Entre deux mondes"
+          },
+          {
+            "text": "Bella notte"
+          },
+          {
+            "text": "Au bout du rêve"
+          },
+          {
+            "text": "L'histoire de la vie"
           }
         ],
         "correct": [
-          3
+          0
         ],
         "seconds": 15,
         "source": {
@@ -3258,16 +636,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Raiponce"
+            "text": "Tarzan"
           },
           {
             "text": "Hercule"
           },
           {
-            "text": "Coco"
+            "text": "Cendrillon"
           },
           {
-            "text": "La Petite Sirène"
+            "text": "La Princesse et la Grenouille"
           }
         ],
         "correct": [
@@ -3288,16 +666,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Embrasse-la"
+            "text": "Hakuna Matata"
           },
           {
-            "text": "Pour les hommes"
+            "text": "Entre deux mondes"
           },
           {
             "text": "Jamais je n'avouerai"
           },
           {
-            "text": "J'ai un rêve"
+            "text": "Les bannis ont droit d'amour"
           }
         ],
         "correct": [
@@ -3317,20 +695,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Encanto"
-          },
-          {
-            "text": "La Belle et le Clochard"
-          },
-          {
             "text": "Le Bossu de Notre-Dame"
           },
           {
-            "text": "Mary Poppins"
+            "text": "Les 101 Dalmatiens"
+          },
+          {
+            "text": "Le Roi Lion"
+          },
+          {
+            "text": "La Belle et la Bête"
           }
         ],
         "correct": [
-          2
+          0
         ],
         "seconds": 15,
         "source": {
@@ -3347,20 +725,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Encanto"
-          },
-          {
-            "text": "La Petite Sirène"
+            "text": "Mary Poppins"
           },
           {
             "text": "Les Aristochats"
           },
           {
-            "text": "Aladdin"
+            "text": "Le Roi Lion"
+          },
+          {
+            "text": "La Reine des Neiges 2"
           }
         ],
         "correct": [
-          2
+          1
         ],
         "seconds": 15,
         "source": {
@@ -3377,7 +755,7 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Pocahontas"
+            "text": "Tarzan"
           },
           {
             "text": "Mary Poppins"
@@ -3386,7 +764,7 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "La Belle au bois dormant"
           },
           {
-            "text": "La Belle et le Clochard"
+            "text": "Vaiana"
           }
         ],
         "correct": [
@@ -3407,20 +785,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
+            "text": "De zéro en héros"
+          },
+          {
+            "text": "Je suis ton meilleur ami"
+          },
+          {
+            "text": "Le bleu lumière"
+          },
+          {
             "text": "Heigh-ho"
-          },
-          {
-            "text": "Ce rêve bleu"
-          },
-          {
-            "text": "Dans un autre monde"
-          },
-          {
-            "text": "Prince Ali"
           }
         ],
         "correct": [
-          0
+          3
         ],
         "seconds": 15,
         "source": {
@@ -3436,20 +814,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Le Livre de la Jungle"
-          },
-          {
             "text": "Les Aristochats"
           },
           {
-            "text": "Cendrillon"
+            "text": "La Belle et la Bête"
           },
           {
-            "text": "Le Bossu de Notre-Dame"
+            "text": "Aladdin"
+          },
+          {
+            "text": "Cendrillon"
           }
         ],
         "correct": [
-          2
+          3
         ],
         "seconds": 15,
         "source": {
@@ -3469,13 +847,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "J'en ai rêvé"
           },
           {
-            "text": "Je suis ton meilleur ami"
-          },
-          {
-            "text": "Heigh-ho"
+            "text": "Soyez prêtes"
           },
           {
             "text": "Comme un homme"
+          },
+          {
+            "text": "La famille Madrigal"
           }
         ],
         "correct": [
@@ -3495,20 +873,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Aladdin"
+            "text": "La Princesse et la Grenouille"
           },
           {
-            "text": "La Reine des Neiges"
-          },
-          {
-            "text": "Le Bossu de Notre-Dame"
+            "text": "Le Livre de la Jungle"
           },
           {
             "text": "Toy Story"
+          },
+          {
+            "text": "Vaiana"
           }
         ],
         "correct": [
-          3
+          2
         ],
         "seconds": 15,
         "source": {
@@ -3525,20 +903,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "De zéro en héros"
+            "text": "Pour les hommes"
+          },
+          {
+            "text": "C'est la fête"
           },
           {
             "text": "J'ai un rêve"
           },
           {
-            "text": "Hakuna Matata"
-          },
-          {
-            "text": "Je suis ton ami"
+            "text": "Jamais je n'avouerai"
           }
         ],
         "correct": [
-          1
+          2
         ],
         "seconds": 15,
         "source": {
@@ -3554,20 +932,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Raiponce"
-          },
-          {
-            "text": "Cendrillon"
-          },
-          {
-            "text": "La Belle et le Clochard"
+            "text": "Le Livre de la Jungle"
           },
           {
             "text": "Vaiana"
+          },
+          {
+            "text": "Toy Story"
+          },
+          {
+            "text": "Raiponce"
           }
         ],
         "correct": [
-          0
+          3
         ],
         "seconds": 15,
         "source": {
@@ -3584,16 +962,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Bibbidi-Bobbidi-Boo"
+            "text": "Sous l'océan"
           },
           {
-            "text": "Belle"
+            "text": "Soyez prêtes"
           },
           {
             "text": "Où est la vraie vie"
           },
           {
-            "text": "L'histoire de la vie"
+            "text": "Histoire éternelle"
           }
         ],
         "correct": [
@@ -3613,20 +991,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Raiponce"
+            "text": "Toy Story"
           },
           {
-            "text": "La Belle et le Clochard"
-          },
-          {
-            "text": "La Petite Sirène"
+            "text": "Aladdin"
           },
           {
             "text": "Vaiana"
+          },
+          {
+            "text": "Raiponce"
           }
         ],
         "correct": [
-          3
+          2
         ],
         "seconds": 15,
         "source": {
@@ -3646,10 +1024,10 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Je veux y croire"
           },
           {
-            "text": "Réflexion"
+            "text": "Le bleu lumière"
           },
           {
-            "text": "Le bleu lumière"
+            "text": "Les bannis ont droit d'amour"
           },
           {
             "text": "Pour les hommes"
@@ -3672,20 +1050,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "La Petite Sirène"
-          },
-          {
-            "text": "Hercule"
+            "text": "Le Roi Lion"
           },
           {
             "text": "La Reine des Neiges"
           },
           {
-            "text": "Pocahontas"
+            "text": "Tarzan"
+          },
+          {
+            "text": "Mulan"
           }
         ],
         "correct": [
-          2
+          1
         ],
         "seconds": 15,
         "source": {
@@ -3702,20 +1080,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Dans un autre monde"
+            "text": "Un poco loco"
           },
           {
             "text": "Pour les hommes"
           },
           {
-            "text": "Un poco loco"
+            "text": "Dans un autre monde"
           },
           {
-            "text": "Quand on prie la bonne étoile"
+            "text": "Prince Ali"
           }
         ],
         "correct": [
-          0
+          2
         ],
         "seconds": 15,
         "source": {
@@ -3731,20 +1109,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "La Princesse et la Grenouille"
+            "text": "Le Bossu de Notre-Dame"
           },
           {
             "text": "Le Roi Lion"
           },
           {
-            "text": "Coco"
+            "text": "Les 101 Dalmatiens"
           },
           {
-            "text": "La Belle et la Bête"
+            "text": "Coco"
           }
         ],
         "correct": [
-          2
+          3
         ],
         "seconds": 15,
         "source": {
@@ -3761,20 +1139,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Ne parlons pas de Bruno"
-          },
-          {
-            "text": "C'est la fête"
-          },
-          {
             "text": "Un poco loco"
           },
           {
-            "text": "Pour les hommes"
+            "text": "Dans un autre monde"
+          },
+          {
+            "text": "Ne m'oublie pas"
+          },
+          {
+            "text": "Toujours dans mon cœur"
           }
         ],
         "correct": [
-          2
+          0
         ],
         "seconds": 15,
         "source": {
@@ -3790,20 +1168,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Tarzan"
-          },
-          {
-            "text": "Le Bossu de Notre-Dame"
-          },
-          {
             "text": "Encanto"
           },
           {
-            "text": "La Princesse et la Grenouille"
+            "text": "Les Aristochats"
+          },
+          {
+            "text": "Aladdin"
+          },
+          {
+            "text": "La Reine des Neiges 2"
           }
         ],
         "correct": [
-          2
+          0
         ],
         "seconds": 15,
         "source": {
@@ -3823,13 +1201,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "La famille Madrigal"
           },
           {
-            "text": "Hakuna Matata"
+            "text": "Entre deux mondes"
           },
           {
-            "text": "Réflexion"
+            "text": "Bibbidi-Bobbidi-Boo"
           },
           {
-            "text": "Partir là-bas"
+            "text": "J'en ai rêvé"
           }
         ],
         "correct": [
@@ -3849,20 +1227,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Toy Story"
+            "text": "La Belle et la Bête"
+          },
+          {
+            "text": "La Reine des Neiges"
           },
           {
             "text": "La Princesse et la Grenouille"
           },
           {
-            "text": "Pocahontas"
-          },
-          {
-            "text": "La Petite Sirène"
+            "text": "Tarzan"
           }
         ],
         "correct": [
-          1
+          2
         ],
         "seconds": 15,
         "source": {
@@ -3879,20 +1257,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "J'en ai rêvé"
-          },
-          {
-            "text": "Comme un homme"
-          },
-          {
             "text": "Cruella d'enfer"
           },
           {
-            "text": "Bibbidi-Bobbidi-Boo"
+            "text": "Réflexion"
+          },
+          {
+            "text": "Libérée, délivrée"
+          },
+          {
+            "text": "Embrasse-la"
           }
         ],
         "correct": [
-          2
+          0
         ],
         "seconds": 15,
         "source": {
@@ -3908,20 +1286,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Les 101 Dalmatiens"
+            "text": "Cendrillon"
+          },
+          {
+            "text": "Les Aristochats"
           },
           {
             "text": "La Belle et le Clochard"
           },
           {
-            "text": "Coco"
-          },
-          {
-            "text": "La Belle au bois dormant"
+            "text": "Mulan"
           }
         ],
         "correct": [
-          1
+          2
         ],
         "seconds": 15,
         "source": {
@@ -3938,16 +1316,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Le bleu lumière"
+            "text": "Sous l'océan"
           },
           {
-            "text": "Belle"
+            "text": "C'est la fête"
           },
           {
             "text": "Quand on prie la bonne étoile"
           },
           {
-            "text": "Entre deux mondes"
+            "text": "La famille Madrigal"
           }
         ],
         "correct": [
@@ -3967,20 +1345,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
+            "text": "La Belle et le Clochard"
+          },
+          {
+            "text": "Encanto"
+          },
+          {
             "text": "La Reine des Neiges"
           },
           {
-            "text": "Tarzan"
-          },
-          {
-            "text": "Hercule"
-          },
-          {
-            "text": "Raiponce"
+            "text": "Le Livre de la Jungle"
           }
         ],
         "correct": [
-          0
+          2
         ],
         "seconds": 15,
         "source": {
@@ -4006,16 +1384,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Il était une fois... la vie"
+            "text": "Les Chevaliers du Zodiaque"
           },
           {
-            "text": "One Piece"
+            "text": "Tom-Tom et Nana"
           },
           {
             "text": "Pokémon"
           },
           {
-            "text": "Ulysse 31"
+            "text": "Albator"
           }
         ],
         "correct": [
@@ -4036,20 +1414,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Inspecteur Gadget"
+            "text": "Yu-Gi-Oh!"
+          },
+          {
+            "text": "Dora l'exploratrice"
+          },
+          {
+            "text": "Capitaine Flam"
           },
           {
             "text": "Dragon Ball Z"
-          },
-          {
-            "text": "Princesse Sarah"
-          },
-          {
-            "text": "Jeanne et Serge"
           }
         ],
         "correct": [
-          1
+          3
         ],
         "seconds": 15,
         "source": {
@@ -4066,20 +1444,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
+            "text": "Il était une fois... la vie"
+          },
+          {
             "text": "Olive et Tom"
           },
           {
-            "text": "Les Simpson"
+            "text": "Les Razmoket"
           },
           {
-            "text": "Kim Possible"
-          },
-          {
-            "text": "Oui-Oui"
+            "text": "Ulysse 31"
           }
         ],
         "correct": [
-          0
+          1
         ],
         "seconds": 15,
         "source": {
@@ -4096,20 +1474,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
+            "text": "Princesse Sarah"
+          },
+          {
+            "text": "Albator"
+          },
+          {
             "text": "Les Chevaliers du Zodiaque"
           },
           {
-            "text": "Yu-Gi-Oh!"
-          },
-          {
-            "text": "Tom-Tom et Nana"
-          },
-          {
-            "text": "T'choupi"
+            "text": "Franklin"
           }
         ],
         "correct": [
-          0
+          2
         ],
         "seconds": 15,
         "source": {
@@ -4126,20 +1504,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
+            "text": "Babar"
+          },
+          {
+            "text": "Pokémon"
+          },
+          {
+            "text": "La Bande à Picsou"
+          },
+          {
             "text": "Nicky Larson"
-          },
-          {
-            "text": "Ulysse 31"
-          },
-          {
-            "text": "Les Tortues Ninja"
-          },
-          {
-            "text": "Beyblade"
           }
         ],
         "correct": [
-          0
+          3
         ],
         "seconds": 15,
         "source": {
@@ -4156,20 +1534,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
+            "text": "Ulysse 31"
+          },
+          {
+            "text": "Princesse Sarah"
+          },
+          {
             "text": "Inspecteur Gadget"
           },
           {
-            "text": "Sailor Moon"
-          },
-          {
-            "text": "Goldorak"
-          },
-          {
-            "text": "Les Razmoket"
+            "text": "Les Mystérieuses Cités d'or"
           }
         ],
         "correct": [
-          0
+          2
         ],
         "seconds": 15,
         "source": {
@@ -4189,13 +1567,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Les Mystérieuses Cités d'or"
           },
           {
-            "text": "Titeuf"
+            "text": "Digimon"
           },
           {
-            "text": "Les Razmoket"
+            "text": "Les Tortues Ninja"
           },
           {
-            "text": "Foot 2 Rue"
+            "text": "Les Schtroumpfs"
           }
         ],
         "correct": [
@@ -4216,20 +1594,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
+            "text": "Dora l'exploratrice"
+          },
+          {
             "text": "Code Lyoko"
           },
           {
             "text": "Ulysse 31"
           },
           {
-            "text": "One Piece"
-          },
-          {
-            "text": "Digimon"
+            "text": "Les Gummi"
           }
         ],
         "correct": [
-          1
+          2
         ],
         "seconds": 15,
         "source": {
@@ -4246,20 +1624,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Les Razmoket"
+            "text": "Princesse Sarah"
+          },
+          {
+            "text": "Code Lyoko"
+          },
+          {
+            "text": "Titeuf"
           },
           {
             "text": "Goldorak"
-          },
-          {
-            "text": "Nicky Larson"
-          },
-          {
-            "text": "Oui-Oui"
           }
         ],
         "correct": [
-          1
+          3
         ],
         "seconds": 15,
         "source": {
@@ -4276,20 +1654,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
+            "text": "Nicky Larson"
+          },
+          {
             "text": "Capitaine Flam"
           },
           {
-            "text": "Totally Spies"
+            "text": "Les Simpson"
           },
           {
-            "text": "Oggy et les Cafards"
-          },
-          {
-            "text": "Winx Club"
+            "text": "Franklin"
           }
         ],
         "correct": [
-          0
+          1
         ],
         "seconds": 15,
         "source": {
@@ -4306,20 +1684,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
+            "text": "Winx Club"
+          },
+          {
             "text": "Albator"
           },
           {
-            "text": "Tom-Tom et Nana"
+            "text": "Les Schtroumpfs"
           },
           {
-            "text": "Titeuf"
-          },
-          {
-            "text": "Les Mystérieuses Cités d'or"
+            "text": "Code Lyoko"
           }
         ],
         "correct": [
-          0
+          1
         ],
         "seconds": 15,
         "source": {
@@ -4336,20 +1714,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Phinéas et Ferb"
-          },
-          {
-            "text": "Foot 2 Rue"
-          },
-          {
-            "text": "Franklin"
-          },
-          {
             "text": "Candy"
+          },
+          {
+            "text": "Les Razmoket"
+          },
+          {
+            "text": "Digimon"
+          },
+          {
+            "text": "Tom-Tom et Nana"
           }
         ],
         "correct": [
-          3
+          0
         ],
         "seconds": 15,
         "source": {
@@ -4366,13 +1744,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "T'choupi"
+            "text": "Oui-Oui"
           },
           {
-            "text": "Kim Possible"
+            "text": "Totally Spies"
           },
           {
-            "text": "Foot 2 Rue"
+            "text": "Les Tortues Ninja"
           },
           {
             "text": "Code Lyoko"
@@ -4396,20 +1774,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Oggy et les Cafards"
-          },
-          {
-            "text": "Sailor Moon"
+            "text": "Scooby-Doo"
           },
           {
             "text": "Totally Spies"
           },
           {
-            "text": "Bob l'éponge"
+            "text": "Digimon"
+          },
+          {
+            "text": "Albator"
           }
         ],
         "correct": [
-          2
+          1
         ],
         "seconds": 15,
         "source": {
@@ -4426,20 +1804,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Franklin"
+            "text": "One Piece"
           },
           {
-            "text": "Les Tortues Ninja"
+            "text": "Les Gummi"
+          },
+          {
+            "text": "Naruto"
           },
           {
             "text": "Titeuf"
-          },
-          {
-            "text": "Tom-Tom et Nana"
           }
         ],
         "correct": [
-          2
+          3
         ],
         "seconds": 15,
         "source": {
@@ -4456,20 +1834,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Goldorak"
+            "text": "Maya l'abeille"
+          },
+          {
+            "text": "Dora l'exploratrice"
           },
           {
             "text": "Oggy et les Cafards"
           },
           {
-            "text": "Digimon"
-          },
-          {
-            "text": "Beyblade"
+            "text": "Olive et Tom"
           }
         ],
         "correct": [
-          1
+          2
         ],
         "seconds": 15,
         "source": {
@@ -4486,20 +1864,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
+            "text": "Goldorak"
+          },
+          {
+            "text": "Dragon Ball Z"
+          },
+          {
             "text": "Les Schtroumpfs"
           },
           {
-            "text": "Maya l'abeille"
-          },
-          {
-            "text": "Jeanne et Serge"
-          },
-          {
-            "text": "Code Lyoko"
+            "text": "Nicky Larson"
           }
         ],
         "correct": [
-          0
+          2
         ],
         "seconds": 15,
         "source": {
@@ -4516,16 +1894,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Totally Spies"
+            "text": "Code Lyoko"
           },
           {
             "text": "Tom-Tom et Nana"
           },
           {
-            "text": "Beyblade"
+            "text": "Kim Possible"
           },
           {
-            "text": "Les Chevaliers du Zodiaque"
+            "text": "Titeuf"
           }
         ],
         "correct": [
@@ -4546,20 +1924,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Maya l'abeille"
+            "text": "Les Chevaliers du Zodiaque"
           },
           {
-            "text": "Les Tortues Ninja"
+            "text": "Jeanne et Serge"
+          },
+          {
+            "text": "Les Gummi"
           },
           {
             "text": "Foot 2 Rue"
-          },
-          {
-            "text": "Totally Spies"
           }
         ],
         "correct": [
-          2
+          3
         ],
         "seconds": 15,
         "source": {
@@ -4579,13 +1957,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Yu-Gi-Oh!"
           },
           {
-            "text": "Digimon"
+            "text": "Les Schtroumpfs"
           },
           {
-            "text": "Babar"
+            "text": "Il était une fois... la vie"
           },
           {
-            "text": "Beyblade"
+            "text": "Olive et Tom"
           }
         ],
         "correct": [
@@ -4606,20 +1984,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
+            "text": "T'choupi"
+          },
+          {
+            "text": "Maya l'abeille"
+          },
+          {
+            "text": "Les Schtroumpfs"
+          },
+          {
             "text": "Beyblade"
-          },
-          {
-            "text": "Olive et Tom"
-          },
-          {
-            "text": "Les Simpson"
-          },
-          {
-            "text": "Phinéas et Ferb"
           }
         ],
         "correct": [
-          0
+          3
         ],
         "seconds": 15,
         "source": {
@@ -4636,20 +2014,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
+            "text": "Phinéas et Ferb"
+          },
+          {
+            "text": "Les Schtroumpfs"
+          },
+          {
             "text": "Digimon"
           },
           {
-            "text": "Les Chevaliers du Zodiaque"
-          },
-          {
-            "text": "Bob l'éponge"
-          },
-          {
-            "text": "Beyblade"
+            "text": "Sailor Moon"
           }
         ],
         "correct": [
-          0
+          2
         ],
         "seconds": 15,
         "source": {
@@ -4666,13 +2044,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Les Tortues Ninja"
+            "text": "Ulysse 31"
           },
           {
-            "text": "Princesse Sarah"
+            "text": "Code Lyoko"
           },
           {
-            "text": "Oggy et les Cafards"
+            "text": "Nicky Larson"
           },
           {
             "text": "Sailor Moon"
@@ -4696,20 +2074,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
+            "text": "Scooby-Doo"
+          },
+          {
+            "text": "Babar"
+          },
+          {
             "text": "Winx Club"
           },
           {
-            "text": "Capitaine Flam"
-          },
-          {
-            "text": "Jeanne et Serge"
-          },
-          {
-            "text": "Digimon"
+            "text": "La Bande à Picsou"
           }
         ],
         "correct": [
-          0
+          2
         ],
         "seconds": 15,
         "source": {
@@ -4726,20 +2104,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "One Piece"
-          },
-          {
-            "text": "Capitaine Flam"
-          },
-          {
             "text": "Miraculous Ladybug"
           },
           {
-            "text": "Winx Club"
+            "text": "Les Chevaliers du Zodiaque"
+          },
+          {
+            "text": "One Piece"
+          },
+          {
+            "text": "Totally Spies"
           }
         ],
         "correct": [
-          2
+          0
         ],
         "seconds": 15,
         "source": {
@@ -4759,13 +2137,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Bob l'éponge"
           },
           {
-            "text": "Naruto"
+            "text": "Phinéas et Ferb"
           },
           {
-            "text": "Princesse Sarah"
+            "text": "Nicky Larson"
           },
           {
-            "text": "Franklin"
+            "text": "Totally Spies"
           }
         ],
         "correct": [
@@ -4786,20 +2164,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Titeuf"
+            "text": "Les Schtroumpfs"
           },
           {
-            "text": "Nicky Larson"
+            "text": "Dora l'exploratrice"
+          },
+          {
+            "text": "Les Tortues Ninja"
           },
           {
             "text": "Les Simpson"
-          },
-          {
-            "text": "La Bande à Picsou"
           }
         ],
         "correct": [
-          2
+          3
         ],
         "seconds": 15,
         "source": {
@@ -4816,20 +2194,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
+            "text": "Inspecteur Gadget"
+          },
+          {
+            "text": "Princesse Sarah"
+          },
+          {
+            "text": "Titeuf"
+          },
+          {
             "text": "Scooby-Doo"
-          },
-          {
-            "text": "Phinéas et Ferb"
-          },
-          {
-            "text": "Les Razmoket"
-          },
-          {
-            "text": "Jeanne et Serge"
           }
         ],
         "correct": [
-          0
+          3
         ],
         "seconds": 15,
         "source": {
@@ -4846,20 +2224,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Les Razmoket"
+            "text": "Dora l'exploratrice"
+          },
+          {
+            "text": "Phinéas et Ferb"
           },
           {
             "text": "Les Tortues Ninja"
           },
           {
-            "text": "Ulysse 31"
-          },
-          {
-            "text": "Miraculous Ladybug"
+            "text": "Les Simpson"
           }
         ],
         "correct": [
-          1
+          2
         ],
         "seconds": 15,
         "source": {
@@ -4876,20 +2254,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "One Piece"
-          },
-          {
-            "text": "Scooby-Doo"
+            "text": "Capitaine Flam"
           },
           {
             "text": "La Bande à Picsou"
           },
           {
-            "text": "Les Gummi"
+            "text": "T'choupi"
+          },
+          {
+            "text": "Dora l'exploratrice"
           }
         ],
         "correct": [
-          2
+          1
         ],
         "seconds": 15,
         "source": {
@@ -4906,20 +2284,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Les Chevaliers du Zodiaque"
-          },
-          {
-            "text": "Oui-Oui"
-          },
-          {
             "text": "Les Gummi"
+          },
+          {
+            "text": "Albator"
+          },
+          {
+            "text": "Beyblade"
           },
           {
             "text": "Princesse Sarah"
           }
         ],
         "correct": [
-          2
+          0
         ],
         "seconds": 15,
         "source": {
@@ -4936,20 +2314,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Les Gummi"
+            "text": "Kim Possible"
+          },
+          {
+            "text": "Les Tortues Ninja"
+          },
+          {
+            "text": "Les Razmoket"
           },
           {
             "text": "Babar"
-          },
-          {
-            "text": "Dragon Ball Z"
-          },
-          {
-            "text": "Foot 2 Rue"
           }
         ],
         "correct": [
-          1
+          3
         ],
         "seconds": 15,
         "source": {
@@ -4966,20 +2344,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Totally Spies"
-          },
-          {
-            "text": "Capitaine Flam"
-          },
-          {
             "text": "Franklin"
           },
           {
-            "text": "Kim Possible"
+            "text": "Pokémon"
+          },
+          {
+            "text": "Beyblade"
+          },
+          {
+            "text": "Goldorak"
           }
         ],
         "correct": [
-          2
+          0
         ],
         "seconds": 15,
         "source": {
@@ -4996,20 +2374,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Ulysse 31"
-          },
-          {
             "text": "T'choupi"
           },
           {
-            "text": "Sailor Moon"
+            "text": "Franklin"
           },
           {
-            "text": "Bob l'éponge"
+            "text": "Yu-Gi-Oh!"
+          },
+          {
+            "text": "Sailor Moon"
           }
         ],
         "correct": [
-          1
+          0
         ],
         "seconds": 15,
         "source": {
@@ -5026,20 +2404,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
+            "text": "Code Lyoko"
+          },
+          {
+            "text": "Inspecteur Gadget"
+          },
+          {
             "text": "Dora l'exploratrice"
           },
           {
-            "text": "Winx Club"
-          },
-          {
-            "text": "Les Razmoket"
-          },
-          {
-            "text": "Les Gummi"
+            "text": "Les Mystérieuses Cités d'or"
           }
         ],
         "correct": [
-          0
+          2
         ],
         "seconds": 15,
         "source": {
@@ -5056,20 +2434,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
+            "text": "Phinéas et Ferb"
+          },
+          {
             "text": "Oui-Oui"
           },
           {
-            "text": "Dragon Ball Z"
+            "text": "Digimon"
           },
           {
-            "text": "Winx Club"
-          },
-          {
-            "text": "Bob l'éponge"
+            "text": "Les Razmoket"
           }
         ],
         "correct": [
-          0
+          1
         ],
         "seconds": 15,
         "source": {
@@ -5086,20 +2464,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Maya l'abeille"
-          },
-          {
-            "text": "Oggy et les Cafards"
+            "text": "Yu-Gi-Oh!"
           },
           {
             "text": "Inspecteur Gadget"
           },
           {
-            "text": "Beyblade"
+            "text": "Maya l'abeille"
+          },
+          {
+            "text": "Miraculous Ladybug"
           }
         ],
         "correct": [
-          0
+          2
         ],
         "seconds": 15,
         "source": {
@@ -5116,20 +2494,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Titeuf"
+            "text": "Les Mystérieuses Cités d'or"
           },
           {
-            "text": "Babar"
-          },
-          {
-            "text": "Il était une fois... la vie"
+            "text": "Winx Club"
           },
           {
             "text": "Dragon Ball Z"
+          },
+          {
+            "text": "Il était une fois... la vie"
           }
         ],
         "correct": [
-          2
+          3
         ],
         "seconds": 15,
         "source": {
@@ -5146,20 +2524,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Oui-Oui"
+            "text": "Sailor Moon"
           },
           {
-            "text": "Nicky Larson"
+            "text": "Les Razmoket"
           },
           {
             "text": "One Piece"
           },
           {
-            "text": "Les Razmoket"
+            "text": "Beyblade"
           }
         ],
         "correct": [
-          3
+          1
         ],
         "seconds": 15,
         "source": {
@@ -5176,20 +2554,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Kim Possible"
-          },
-          {
-            "text": "Princesse Sarah"
-          },
-          {
-            "text": "Tom-Tom et Nana"
+            "text": "Dora l'exploratrice"
           },
           {
             "text": "Phinéas et Ferb"
+          },
+          {
+            "text": "Les Schtroumpfs"
+          },
+          {
+            "text": "Il était une fois... la vie"
           }
         ],
         "correct": [
-          3
+          1
         ],
         "seconds": 15,
         "source": {
@@ -5206,16 +2584,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Titeuf"
+            "text": "Candy"
           },
           {
             "text": "Kim Possible"
           },
           {
-            "text": "Les Simpson"
+            "text": "Babar"
           },
           {
-            "text": "Inspecteur Gadget"
+            "text": "Oggy et les Cafards"
           }
         ],
         "correct": [
@@ -5236,20 +2614,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Princesse Sarah"
+            "text": "One Piece"
           },
           {
-            "text": "Beyblade"
+            "text": "Code Lyoko"
           },
           {
             "text": "Winx Club"
           },
           {
-            "text": "One Piece"
+            "text": "Les Mystérieuses Cités d'or"
           }
         ],
         "correct": [
-          3
+          0
         ],
         "seconds": 15,
         "source": {
@@ -5269,13 +2647,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Naruto"
           },
           {
-            "text": "Princesse Sarah"
+            "text": "Oui-Oui"
           },
           {
-            "text": "Les Tortues Ninja"
+            "text": "Les Razmoket"
           },
           {
-            "text": "Les Simpson"
+            "text": "Franklin"
           }
         ],
         "correct": [
@@ -5296,13 +2674,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Totally Spies"
+            "text": "Maya l'abeille"
           },
           {
-            "text": "Ulysse 31"
+            "text": "Oggy et les Cafards"
           },
           {
-            "text": "Bob l'éponge"
+            "text": "Olive et Tom"
           },
           {
             "text": "Princesse Sarah"
@@ -5326,20 +2704,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "La Bande à Picsou"
-          },
-          {
-            "text": "Il était une fois... la vie"
+            "text": "Tom-Tom et Nana"
           },
           {
             "text": "Jeanne et Serge"
           },
           {
-            "text": "Dora l'exploratrice"
+            "text": "Sailor Moon"
+          },
+          {
+            "text": "Capitaine Flam"
           }
         ],
         "correct": [
-          2
+          1
         ],
         "seconds": 15,
         "source": {
@@ -5365,13 +2743,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Shallow"
+            "text": "Time"
           },
           {
-            "text": "Eye of the Tiger"
+            "text": "La Marche impériale"
           },
           {
-            "text": "My Heart Will Go On"
+            "text": "Men in Black"
           },
           {
             "text": "Thème principal"
@@ -5394,20 +2772,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Pirates des Caraïbes"
+            "text": "Les Choristes"
+          },
+          {
+            "text": "Star Wars"
           },
           {
             "text": "Titanic"
           },
           {
-            "text": "Footloose"
-          },
-          {
-            "text": "Star Wars"
+            "text": "Rocky III"
           }
         ],
         "correct": [
-          3
+          1
         ],
         "seconds": 15,
         "source": {
@@ -5424,20 +2802,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "My Heart Will Go On"
-          },
-          {
-            "text": "James Bond Theme"
+            "text": "Gonna Fly Now"
           },
           {
             "text": "Hedwig's Theme"
           },
           {
-            "text": "The Greatest Show"
+            "text": "James Bond Theme"
+          },
+          {
+            "text": "Shallow"
           }
         ],
         "correct": [
-          2
+          1
         ],
         "seconds": 15,
         "source": {
@@ -5453,20 +2831,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Le Professionnel"
-          },
-          {
             "text": "Indiana Jones"
           },
           {
-            "text": "Bodyguard"
+            "text": "SOS Fantômes"
           },
           {
-            "text": "Top Gun"
+            "text": "Barbie"
+          },
+          {
+            "text": "Bodyguard"
           }
         ],
         "correct": [
-          1
+          0
         ],
         "seconds": 15,
         "source": {
@@ -5483,20 +2861,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Les Aventures de Rabbi Jacob"
-          },
-          {
-            "text": "Men in Black"
-          },
-          {
             "text": "Jurassic Park"
           },
           {
-            "text": "Les Choristes"
+            "text": "Le Professionnel"
+          },
+          {
+            "text": "8 Mile"
+          },
+          {
+            "text": "Dirty Dancing"
           }
         ],
         "correct": [
-          2
+          0
         ],
         "seconds": 15,
         "source": {
@@ -5513,20 +2891,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
+            "text": "Intouchables"
+          },
+          {
+            "text": "Footloose"
+          },
+          {
+            "text": "Le Professionnel"
+          },
+          {
             "text": "Les Dents de la mer"
-          },
-          {
-            "text": "Gladiator"
-          },
-          {
-            "text": "James Bond"
-          },
-          {
-            "text": "8 Mile"
           }
         ],
         "correct": [
-          0
+          3
         ],
         "seconds": 15,
         "source": {
@@ -5543,20 +2921,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Moi, moche et méchant 2"
-          },
-          {
-            "text": "Les Aventures de Rabbi Jacob"
-          },
-          {
             "text": "E.T."
           },
           {
-            "text": "Intouchables"
+            "text": "Le Bon, la Brute et le Truand"
+          },
+          {
+            "text": "Bodyguard"
+          },
+          {
+            "text": "La Boum"
           }
         ],
         "correct": [
-          2
+          0
         ],
         "seconds": 15,
         "source": {
@@ -5573,20 +2951,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
+            "text": "La La Land"
+          },
+          {
             "text": "Retour vers le futur"
           },
           {
-            "text": "The Greatest Showman"
+            "text": "Indiana Jones"
           },
           {
-            "text": "A Star Is Born"
-          },
-          {
-            "text": "Top Gun"
+            "text": "Rocky III"
           }
         ],
         "correct": [
-          0
+          1
         ],
         "seconds": 15,
         "source": {
@@ -5603,20 +2981,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "You're the One That I Want"
+            "text": "Skyfall"
+          },
+          {
+            "text": "The Greatest Show"
+          },
+          {
+            "text": "Concerning Hobbits"
           },
           {
             "text": "He's a Pirate"
-          },
-          {
-            "text": "Men in Black"
-          },
-          {
-            "text": "What Was I Made For?"
           }
         ],
         "correct": [
-          1
+          3
         ],
         "seconds": 15,
         "source": {
@@ -5632,20 +3010,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
+            "text": "Fast and Furious 7"
+          },
+          {
             "text": "A Star Is Born"
           },
           {
+            "text": "La La Land"
+          },
+          {
             "text": "Le Seigneur des anneaux"
-          },
-          {
-            "text": "Rocky III"
-          },
-          {
-            "text": "Interstellar"
           }
         ],
         "correct": [
-          1
+          3
         ],
         "seconds": 15,
         "source": {
@@ -5662,20 +3040,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
+            "text": "The Greatest Show"
+          },
+          {
             "text": "Gonna Fly Now"
           },
           {
-            "text": "What a Feeling"
+            "text": "(I've Had) The Time of My Life"
           },
           {
-            "text": "Chi Mai"
-          },
-          {
-            "text": "Hedwig's Theme"
+            "text": "Now We Are Free"
           }
         ],
         "correct": [
-          0
+          1
         ],
         "seconds": 15,
         "source": {
@@ -5691,20 +3069,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Pretty Woman"
+            "text": "Titanic"
           },
           {
-            "text": "La La Land"
-          },
-          {
-            "text": "Le Seigneur des anneaux"
+            "text": "E.T."
           },
           {
             "text": "Rocky III"
+          },
+          {
+            "text": "Avengers"
           }
         ],
         "correct": [
-          3
+          2
         ],
         "seconds": 15,
         "source": {
@@ -5721,10 +3099,10 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "The Greatest Show"
+            "text": "Happy"
           },
           {
-            "text": "Time"
+            "text": "Concerning Hobbits"
           },
           {
             "text": "My Heart Will Go On"
@@ -5750,20 +3128,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Mission: Impossible"
-          },
-          {
-            "text": "Le Parrain"
-          },
-          {
-            "text": "Bodyguard"
+            "text": "Fast and Furious 7"
           },
           {
             "text": "La La Land"
+          },
+          {
+            "text": "Barbie"
+          },
+          {
+            "text": "Bodyguard"
           }
         ],
         "correct": [
-          2
+          3
         ],
         "seconds": 15,
         "source": {
@@ -5780,20 +3158,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
+            "text": "Reality"
+          },
+          {
+            "text": "He's a Pirate"
+          },
+          {
+            "text": "Danger Zone"
+          },
+          {
             "text": "(I've Had) The Time of My Life"
-          },
-          {
-            "text": "What a Feeling"
-          },
-          {
-            "text": "My Heart Will Go On"
-          },
-          {
-            "text": "Hedwig's Theme"
           }
         ],
         "correct": [
-          0
+          3
         ],
         "seconds": 15,
         "source": {
@@ -5809,20 +3187,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "A Star Is Born"
-          },
-          {
-            "text": "Les Dents de la mer"
-          },
-          {
             "text": "SOS Fantômes"
           },
           {
-            "text": "Mission: Impossible"
+            "text": "Fast and Furious 7"
+          },
+          {
+            "text": "The Greatest Showman"
+          },
+          {
+            "text": "La Boum"
           }
         ],
         "correct": [
-          2
+          0
         ],
         "seconds": 15,
         "source": {
@@ -5839,20 +3217,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
+            "text": "Rocky"
+          },
+          {
+            "text": "8 Mile"
+          },
+          {
             "text": "Mission: Impossible"
           },
           {
-            "text": "Flashdance"
-          },
-          {
-            "text": "Retour vers le futur"
-          },
-          {
-            "text": "Pretty Woman"
+            "text": "E.T."
           }
         ],
         "correct": [
-          0
+          2
         ],
         "seconds": 15,
         "source": {
@@ -5872,17 +3250,17 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "A Star Is Born"
           },
           {
+            "text": "SOS Fantômes"
+          },
+          {
+            "text": "Star Wars"
+          },
+          {
             "text": "James Bond"
-          },
-          {
-            "text": "8 Mile"
-          },
-          {
-            "text": "E.T."
           }
         ],
         "correct": [
-          1
+          3
         ],
         "seconds": 15,
         "source": {
@@ -5899,20 +3277,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Gangsta's Paradise"
-          },
-          {
-            "text": "Ghostbusters"
+            "text": "My Heart Will Go On"
           },
           {
             "text": "Skyfall"
           },
           {
-            "text": "(I've Had) The Time of My Life"
+            "text": "Comptine d'un autre été"
+          },
+          {
+            "text": "Time"
           }
         ],
         "correct": [
-          2
+          1
         ],
         "seconds": 15,
         "source": {
@@ -5928,20 +3306,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "La Boum"
-          },
-          {
             "text": "Le Bon, la Brute et le Truand"
           },
           {
-            "text": "Mission: Impossible"
+            "text": "Pretty Woman"
           },
           {
-            "text": "La Fièvre du samedi soir"
+            "text": "Indiana Jones"
+          },
+          {
+            "text": "Grease"
           }
         ],
         "correct": [
-          1
+          0
         ],
         "seconds": 15,
         "source": {
@@ -5958,20 +3336,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
+            "text": "Le Bon, la Brute et le Truand"
+          },
+          {
+            "text": "La La Land"
+          },
+          {
+            "text": "Men in Black"
+          },
+          {
             "text": "Le Parrain"
-          },
-          {
-            "text": "A Star Is Born"
-          },
-          {
-            "text": "Mission: Impossible"
-          },
-          {
-            "text": "Le Seigneur des anneaux"
           }
         ],
         "correct": [
-          0
+          3
         ],
         "seconds": 15,
         "source": {
@@ -5988,20 +3366,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
+            "text": "Le Professionnel"
+          },
+          {
+            "text": "Top Gun"
+          },
+          {
+            "text": "Jurassic Park"
+          },
+          {
             "text": "Gladiator"
-          },
-          {
-            "text": "A Star Is Born"
-          },
-          {
-            "text": "Moi, moche et méchant 2"
-          },
-          {
-            "text": "Les Dents de la mer"
           }
         ],
         "correct": [
-          0
+          3
         ],
         "seconds": 15,
         "source": {
@@ -6018,20 +3396,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Harry Potter"
-          },
-          {
-            "text": "Interstellar"
-          },
-          {
-            "text": "Les Dents de la mer"
+            "text": "Indiana Jones"
           },
           {
             "text": "Gladiator"
+          },
+          {
+            "text": "Moi, moche et méchant 2"
+          },
+          {
+            "text": "Interstellar"
           }
         ],
         "correct": [
-          1
+          3
         ],
         "seconds": 15,
         "source": {
@@ -6048,16 +3426,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Moi, moche et méchant 2"
+            "text": "Jurassic Park"
           },
           {
-            "text": "Harry Potter"
+            "text": "Pretty Woman"
           },
           {
             "text": "Inception"
           },
           {
-            "text": "E.T."
+            "text": "Le Bon, la Brute et le Truand"
           }
         ],
         "correct": [
@@ -6078,20 +3456,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
+            "text": "Oh, Pretty Woman"
+          },
+          {
+            "text": "What Was I Made For?"
+          },
+          {
             "text": "Comptine d'un autre été"
           },
           {
-            "text": "See You Again"
-          },
-          {
-            "text": "Stayin' Alive"
-          },
-          {
-            "text": "You're the One That I Want"
+            "text": "Chi Mai"
           }
         ],
         "correct": [
-          0
+          2
         ],
         "seconds": 15,
         "source": {
@@ -6107,20 +3485,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "James Bond"
+            "text": "The Greatest Showman"
+          },
+          {
+            "text": "E.T."
+          },
+          {
+            "text": "SOS Fantômes"
           },
           {
             "text": "Les Choristes"
-          },
-          {
-            "text": "La La Land"
-          },
-          {
-            "text": "Star Wars"
           }
         ],
         "correct": [
-          1
+          3
         ],
         "seconds": 15,
         "source": {
@@ -6137,13 +3515,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "See You Again"
+            "text": "Una mattina"
           },
           {
-            "text": "Stayin' Alive"
+            "text": "City of Stars"
           },
           {
-            "text": "Thème principal"
+            "text": "Gangsta's Paradise"
           },
           {
             "text": "Reality"
@@ -6166,20 +3544,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Le Bon, la Brute et le Truand"
-          },
-          {
-            "text": "Les Choristes"
-          },
-          {
             "text": "Intouchables"
           },
           {
-            "text": "Indiana Jones"
+            "text": "Le Bon, la Brute et le Truand"
+          },
+          {
+            "text": "Star Wars"
+          },
+          {
+            "text": "Men in Black"
           }
         ],
         "correct": [
-          2
+          0
         ],
         "seconds": 15,
         "source": {
@@ -6196,20 +3574,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Shallow"
+            "text": "Una mattina"
           },
           {
-            "text": "Eye of the Tiger"
+            "text": "Danger Zone"
+          },
+          {
+            "text": "Skyfall"
           },
           {
             "text": "Chi Mai"
-          },
-          {
-            "text": "Gangsta's Paradise"
           }
         ],
         "correct": [
-          2
+          3
         ],
         "seconds": 15,
         "source": {
@@ -6225,20 +3603,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Les Choristes"
-          },
-          {
-            "text": "Les Dents de la mer"
-          },
-          {
             "text": "Les Aventures de Rabbi Jacob"
           },
           {
-            "text": "Interstellar"
+            "text": "James Bond"
+          },
+          {
+            "text": "Star Wars"
+          },
+          {
+            "text": "A Star Is Born"
           }
         ],
         "correct": [
-          2
+          0
         ],
         "seconds": 15,
         "source": {
@@ -6255,13 +3633,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "What Was I Made For?"
+            "text": "My Heart Will Go On"
           },
           {
-            "text": "Now We Are Free"
+            "text": "Gangsta's Paradise"
           },
           {
-            "text": "Footloose"
+            "text": "Ghostbusters"
           },
           {
             "text": "Danger Zone"
@@ -6284,16 +3662,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Skyfall"
+            "text": "Titanic"
           },
           {
-            "text": "Fast and Furious 7"
+            "text": "E.T."
           },
           {
             "text": "Footloose"
           },
           {
-            "text": "A Star Is Born"
+            "text": "8 Mile"
           }
         ],
         "correct": [
@@ -6314,20 +3692,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Gonna Fly Now"
-          },
-          {
             "text": "What a Feeling"
           },
           {
-            "text": "Now We Are Free"
+            "text": "Vois sur ton chemin"
           },
           {
-            "text": "La Marche impériale"
+            "text": "You're the One That I Want"
+          },
+          {
+            "text": "(I've Had) The Time of My Life"
           }
         ],
         "correct": [
-          1
+          0
         ],
         "seconds": 15,
         "source": {
@@ -6343,16 +3721,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Flashdance"
+            "text": "Harry Potter"
           },
           {
-            "text": "Grease"
+            "text": "Inception"
           },
           {
             "text": "Pretty Woman"
           },
           {
-            "text": "La Fièvre du samedi soir"
+            "text": "Intouchables"
           }
         ],
         "correct": [
@@ -6373,13 +3751,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Skyfall"
+            "text": "Concerning Hobbits"
           },
           {
-            "text": "Thème"
+            "text": "Hedwig's Theme"
           },
           {
-            "text": "See You Again"
+            "text": "Footloose"
           },
           {
             "text": "You're the One That I Want"
@@ -6402,20 +3780,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Skyfall"
+            "text": "Retour vers le futur"
           },
           {
-            "text": "Star Wars"
+            "text": "Mission: Impossible"
+          },
+          {
+            "text": "Flashdance"
           },
           {
             "text": "La Fièvre du samedi soir"
-          },
-          {
-            "text": "Bodyguard"
           }
         ],
         "correct": [
-          2
+          3
         ],
         "seconds": 15,
         "source": {
@@ -6432,20 +3810,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
+            "text": "(I've Had) The Time of My Life"
+          },
+          {
+            "text": "Eye of the Tiger"
+          },
+          {
             "text": "Men in Black"
           },
           {
-            "text": "Reality"
-          },
-          {
-            "text": "Gonna Fly Now"
-          },
-          {
-            "text": "Shallow"
+            "text": "Footloose"
           }
         ],
         "correct": [
-          0
+          2
         ],
         "seconds": 15,
         "source": {
@@ -6461,20 +3839,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Bodyguard"
-          },
-          {
             "text": "Esprits rebelles"
           },
           {
-            "text": "Les Dents de la mer"
+            "text": "Moi, moche et méchant 2"
           },
           {
-            "text": "Indiana Jones"
+            "text": "Rocky III"
+          },
+          {
+            "text": "Harry Potter"
           }
         ],
         "correct": [
-          1
+          0
         ],
         "seconds": 15,
         "source": {
@@ -6491,20 +3869,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Vois sur ton chemin"
+            "text": "See You Again"
           },
           {
-            "text": "Thème principal"
-          },
-          {
-            "text": "Stayin' Alive"
+            "text": "The Greatest Show"
           },
           {
             "text": "Lose Yourself"
+          },
+          {
+            "text": "Comptine d'un autre été"
           }
         ],
         "correct": [
-          3
+          2
         ],
         "seconds": 15,
         "source": {
@@ -6520,13 +3898,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "La Fièvre du samedi soir"
+            "text": "Gladiator"
           },
           {
-            "text": "SOS Fantômes"
+            "text": "Le Seigneur des anneaux"
           },
           {
-            "text": "Indiana Jones"
+            "text": "Esprits rebelles"
           },
           {
             "text": "A Star Is Born"
@@ -6550,20 +3928,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "What Was I Made For?"
-          },
-          {
-            "text": "My Heart Will Go On"
-          },
-          {
-            "text": "Ghostbusters"
+            "text": "Time"
           },
           {
             "text": "City of Stars"
+          },
+          {
+            "text": "You're the One That I Want"
+          },
+          {
+            "text": "Gangsta's Paradise"
           }
         ],
         "correct": [
-          3
+          1
         ],
         "seconds": 15,
         "source": {
@@ -6579,16 +3957,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Le Bon, la Brute et le Truand"
+            "text": "Le Professionnel"
           },
           {
             "text": "Moi, moche et méchant 2"
           },
           {
-            "text": "Footloose"
+            "text": "A Star Is Born"
           },
           {
-            "text": "Dirty Dancing"
+            "text": "La Fièvre du samedi soir"
           }
         ],
         "correct": [
@@ -6609,16 +3987,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Happy"
+            "text": "Gonna Fly Now"
           },
           {
-            "text": "Vois sur ton chemin"
+            "text": "What a Feeling"
           },
           {
             "text": "See You Again"
           },
           {
-            "text": "What Was I Made For?"
+            "text": "My Heart Will Go On"
           }
         ],
         "correct": [
@@ -6638,20 +4016,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "James Bond"
-          },
-          {
-            "text": "La Boum"
-          },
-          {
             "text": "Avengers"
           },
           {
-            "text": "Retour vers le futur"
+            "text": "8 Mile"
+          },
+          {
+            "text": "Le Parrain"
+          },
+          {
+            "text": "Intouchables"
           }
         ],
         "correct": [
-          2
+          0
         ],
         "seconds": 15,
         "source": {
@@ -6668,20 +4046,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "James Bond Theme"
-          },
-          {
-            "text": "Una mattina"
-          },
-          {
-            "text": "See You Again"
-          },
-          {
             "text": "The Greatest Show"
+          },
+          {
+            "text": "He's a Pirate"
+          },
+          {
+            "text": "Happy"
+          },
+          {
+            "text": "Chi Mai"
           }
         ],
         "correct": [
-          3
+          0
         ],
         "seconds": 15,
         "source": {
@@ -6703,10 +4081,10 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Barbie"
           },
           {
-            "text": "Moi, moche et méchant 2"
+            "text": "Bodyguard"
           },
           {
-            "text": "8 Mile"
+            "text": "Men in Black"
           }
         ],
         "correct": [
@@ -6736,20 +4114,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Red Right Hand"
+            "text": "Don't Stop Believin'"
           },
           {
-            "text": "My Life Is Going On"
-          },
-          {
-            "text": "Teardrop"
+            "text": "If I Had a Heart"
           },
           {
             "text": "I'll Be There for You"
+          },
+          {
+            "text": "Bloody Mary"
           }
         ],
         "correct": [
-          3
+          2
         ],
         "seconds": 15,
         "source": {
@@ -6765,20 +4143,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
+            "text": "Narcos"
+          },
+          {
+            "text": "L'Agence tous risques"
+          },
+          {
+            "text": "Amicalement vôtre"
+          },
+          {
             "text": "Game of Thrones"
-          },
-          {
-            "text": "Kaamelott"
-          },
-          {
-            "text": "Une nounou d'enfer"
-          },
-          {
-            "text": "Charmed"
           }
         ],
         "correct": [
-          0
+          3
         ],
         "seconds": 15,
         "source": {
@@ -6795,20 +4173,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Alerte à Malibu"
-          },
-          {
-            "text": "Amicalement vôtre"
+            "text": "Game of Thrones"
           },
           {
             "text": "Stranger Things"
           },
           {
-            "text": "Charmed"
+            "text": "Vikings"
+          },
+          {
+            "text": "Breaking Bad"
           }
         ],
         "correct": [
-          2
+          1
         ],
         "seconds": 15,
         "source": {
@@ -6825,20 +4203,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Buffy contre les vampires"
-          },
-          {
-            "text": "Zorro"
+            "text": "La Casa de Papel"
           },
           {
             "text": "Magnum"
           },
           {
-            "text": "La Casa de Papel"
+            "text": "Game of Thrones"
+          },
+          {
+            "text": "Vikings"
           }
         ],
         "correct": [
-          3
+          0
         ],
         "seconds": 15,
         "source": {
@@ -6855,20 +4233,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Tuyo"
+            "text": "I Don't Want to Be"
           },
           {
-            "text": "Who Are You"
+            "text": "Générique"
+          },
+          {
+            "text": "Don't Stop Believin'"
           },
           {
             "text": "Bella Ciao"
-          },
-          {
-            "text": "I Don't Want to Be"
           }
         ],
         "correct": [
-          2
+          3
         ],
         "seconds": 15,
         "source": {
@@ -6884,16 +4262,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Narcos"
+            "text": "Beverly Hills 90210"
           },
           {
             "text": "Breaking Bad"
           },
           {
-            "text": "MacGyver"
+            "text": "Prison Break"
           },
           {
-            "text": "Les Experts"
+            "text": "Friends"
           }
         ],
         "correct": [
@@ -6914,20 +4292,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Prison Break"
-          },
-          {
             "text": "Le Prince de Bel-Air"
           },
           {
-            "text": "NCIS"
+            "text": "Grey's Anatomy"
           },
           {
             "text": "Buffy contre les vampires"
+          },
+          {
+            "text": "Narcos"
           }
         ],
         "correct": [
-          1
+          0
         ],
         "seconds": 15,
         "source": {
@@ -6944,20 +4322,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "The Big Bang Theory"
-          },
-          {
-            "text": "Dawson"
+            "text": "Les Frères Scott"
           },
           {
             "text": "Malcolm"
           },
           {
-            "text": "Plus belle la vie"
+            "text": "L'Agence tous risques"
+          },
+          {
+            "text": "Friends"
           }
         ],
         "correct": [
-          2
+          1
         ],
         "seconds": 15,
         "source": {
@@ -6974,20 +4352,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "X-Files"
-          },
-          {
-            "text": "NCIS"
-          },
-          {
-            "text": "Mercredi"
-          },
-          {
             "text": "How I Met Your Mother"
+          },
+          {
+            "text": "Desperate Housewives"
+          },
+          {
+            "text": "Game of Thrones"
+          },
+          {
+            "text": "Friends"
           }
         ],
         "correct": [
-          3
+          0
         ],
         "seconds": 15,
         "source": {
@@ -7004,20 +4382,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Vikings"
-          },
-          {
             "text": "The Big Bang Theory"
           },
           {
-            "text": "Narcos"
+            "text": "Zorro"
           },
           {
-            "text": "Glee"
+            "text": "Mercredi"
+          },
+          {
+            "text": "Lost"
           }
         ],
         "correct": [
-          1
+          0
         ],
         "seconds": 15,
         "source": {
@@ -7034,20 +4412,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Beverly Hills 90210"
+            "text": "Sous le soleil"
+          },
+          {
+            "text": "X-Files"
+          },
+          {
+            "text": "Charmed"
           },
           {
             "text": "Desperate Housewives"
-          },
-          {
-            "text": "Les Experts"
-          },
-          {
-            "text": "Glee"
           }
         ],
         "correct": [
-          1
+          3
         ],
         "seconds": 15,
         "source": {
@@ -7064,20 +4442,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Squid Game"
+            "text": "The Big Bang Theory"
+          },
+          {
+            "text": "Les Experts"
+          },
+          {
+            "text": "Charmed"
           },
           {
             "text": "Dr House"
-          },
-          {
-            "text": "Glee"
-          },
-          {
-            "text": "Vikings"
           }
         ],
         "correct": [
-          1
+          3
         ],
         "seconds": 15,
         "source": {
@@ -7094,13 +4472,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Bloody Mary"
-          },
-          {
-            "text": "Red Right Hand"
-          },
-          {
             "text": "If I Had a Heart"
+          },
+          {
+            "text": "Save Me"
+          },
+          {
+            "text": "Pink Soldiers"
           },
           {
             "text": "Who Are You"
@@ -7123,20 +4501,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Magnum"
-          },
-          {
             "text": "NCIS"
           },
           {
-            "text": "Alerte à Malibu"
+            "text": "X-Files"
           },
           {
-            "text": "Lost"
+            "text": "Une nounou d'enfer"
+          },
+          {
+            "text": "Squid Game"
           }
         ],
         "correct": [
-          1
+          0
         ],
         "seconds": 15,
         "source": {
@@ -7153,20 +4531,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
+            "text": "Vikings"
+          },
+          {
+            "text": "Friends"
+          },
+          {
             "text": "Prison Break"
           },
           {
-            "text": "Squid Game"
-          },
-          {
-            "text": "How I Met Your Mother"
-          },
-          {
-            "text": "Dr House"
+            "text": "Peaky Blinders"
           }
         ],
         "correct": [
-          0
+          2
         ],
         "seconds": 15,
         "source": {
@@ -7183,20 +4561,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Dawson"
-          },
-          {
-            "text": "Une nounou d'enfer"
+            "text": "Kaamelott"
           },
           {
             "text": "Lost"
           },
           {
-            "text": "Game of Thrones"
+            "text": "L'Agence tous risques"
+          },
+          {
+            "text": "The Walking Dead"
           }
         ],
         "correct": [
-          2
+          1
         ],
         "seconds": 15,
         "source": {
@@ -7213,20 +4591,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
+            "text": "MacGyver"
+          },
+          {
             "text": "Grey's Anatomy"
           },
           {
+            "text": "Magnum"
+          },
+          {
             "text": "Game of Thrones"
-          },
-          {
-            "text": "Zorro"
-          },
-          {
-            "text": "Buffy contre les vampires"
           }
         ],
         "correct": [
-          0
+          1
         ],
         "seconds": 15,
         "source": {
@@ -7243,20 +4621,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Kaamelott"
-          },
-          {
-            "text": "The Witcher"
-          },
-          {
-            "text": "Les Experts"
+            "text": "La Casa de Papel"
           },
           {
             "text": "Dexter"
+          },
+          {
+            "text": "Charmed"
+          },
+          {
+            "text": "Malcolm"
           }
         ],
         "correct": [
-          3
+          1
         ],
         "seconds": 15,
         "source": {
@@ -7273,16 +4651,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "X-Files"
+            "text": "Vikings"
           },
           {
             "text": "The Walking Dead"
           },
           {
-            "text": "Plus belle la vie"
+            "text": "How I Met Your Mother"
           },
           {
-            "text": "The Big Bang Theory"
+            "text": "Squid Game"
           }
         ],
         "correct": [
@@ -7306,13 +4684,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Peaky Blinders"
           },
           {
-            "text": "Amicalement vôtre"
+            "text": "Charmed"
           },
           {
-            "text": "Desperate Housewives"
+            "text": "Les Frères Scott"
           },
           {
-            "text": "Dexter"
+            "text": "Dr House"
           }
         ],
         "correct": [
@@ -7333,20 +4711,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Toss a Coin to Your Witcher"
+            "text": "My Life Is Going On"
+          },
+          {
+            "text": "Teardrop"
+          },
+          {
+            "text": "Who Are You"
           },
           {
             "text": "Tuyo"
-          },
-          {
-            "text": "Red Right Hand"
-          },
-          {
-            "text": "My Life Is Going On"
           }
         ],
         "correct": [
-          1
+          3
         ],
         "seconds": 15,
         "source": {
@@ -7362,20 +4740,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
+            "text": "Zorro"
+          },
+          {
+            "text": "Alerte à Malibu"
+          },
+          {
             "text": "Squid Game"
           },
           {
-            "text": "Lost"
-          },
-          {
-            "text": "Les Frères Scott"
-          },
-          {
-            "text": "Une nounou d'enfer"
+            "text": "Mercredi"
           }
         ],
         "correct": [
-          0
+          2
         ],
         "seconds": 15,
         "source": {
@@ -7392,20 +4770,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Toss a Coin to Your Witcher"
-          },
-          {
-            "text": "Red Right Hand"
-          },
-          {
-            "text": "I Don't Want to Wait"
+            "text": "If I Had a Heart"
           },
           {
             "text": "Bloody Mary"
+          },
+          {
+            "text": "My Life Is Going On"
+          },
+          {
+            "text": "Red Right Hand"
           }
         ],
         "correct": [
-          3
+          1
         ],
         "seconds": 15,
         "source": {
@@ -7421,20 +4799,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Vikings"
-          },
-          {
-            "text": "Magnum"
-          },
-          {
-            "text": "Breaking Bad"
+            "text": "L'Agence tous risques"
           },
           {
             "text": "Le Prince de Bel-Air"
+          },
+          {
+            "text": "Smallville"
+          },
+          {
+            "text": "Vikings"
           }
         ],
         "correct": [
-          0
+          3
         ],
         "seconds": 15,
         "source": {
@@ -7451,20 +4829,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
+            "text": "My Life Is Going On"
+          },
+          {
+            "text": "Red Right Hand"
+          },
+          {
+            "text": "Pink Soldiers"
+          },
+          {
             "text": "Toss a Coin to Your Witcher"
-          },
-          {
-            "text": "Bella Ciao"
-          },
-          {
-            "text": "I Don't Want to Be"
-          },
-          {
-            "text": "If I Had a Heart"
           }
         ],
         "correct": [
-          0
+          3
         ],
         "seconds": 15,
         "source": {
@@ -7480,16 +4858,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Grey's Anatomy"
+            "text": "Prison Break"
           },
           {
             "text": "X-Files"
           },
           {
-            "text": "Malcolm"
+            "text": "Une nounou d'enfer"
           },
           {
-            "text": "Vikings"
+            "text": "The Witcher"
           }
         ],
         "correct": [
@@ -7510,20 +4888,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Dawson"
+            "text": "Game of Thrones"
           },
           {
-            "text": "Vikings"
-          },
-          {
-            "text": "Kaamelott"
+            "text": "Hélène et les Garçons"
           },
           {
             "text": "Magnum"
+          },
+          {
+            "text": "Lost"
           }
         ],
         "correct": [
-          3
+          2
         ],
         "seconds": 15,
         "source": {
@@ -7540,20 +4918,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
+            "text": "Narcos"
+          },
+          {
+            "text": "Smallville"
+          },
+          {
             "text": "K2000"
           },
           {
-            "text": "NCIS"
-          },
-          {
-            "text": "Breaking Bad"
-          },
-          {
-            "text": "Stranger Things"
+            "text": "Grey's Anatomy"
           }
         ],
         "correct": [
-          0
+          2
         ],
         "seconds": 15,
         "source": {
@@ -7570,13 +4948,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Lost"
+            "text": "Amicalement vôtre"
           },
           {
-            "text": "Grey's Anatomy"
+            "text": "Stranger Things"
           },
           {
-            "text": "Mercredi"
+            "text": "How I Met Your Mother"
           },
           {
             "text": "L'Agence tous risques"
@@ -7600,20 +4978,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Grey's Anatomy"
+            "text": "Dawson"
           },
           {
-            "text": "Amicalement vôtre"
-          },
-          {
-            "text": "The Walking Dead"
+            "text": "Dexter"
           },
           {
             "text": "MacGyver"
+          },
+          {
+            "text": "Hélène et les Garçons"
           }
         ],
         "correct": [
-          3
+          2
         ],
         "seconds": 15,
         "source": {
@@ -7630,20 +5008,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Malcolm"
+            "text": "Game of Thrones"
           },
           {
-            "text": "Squid Game"
+            "text": "Hélène et les Garçons"
+          },
+          {
+            "text": "Le Prince de Bel-Air"
           },
           {
             "text": "Alerte à Malibu"
-          },
-          {
-            "text": "Kaamelott"
           }
         ],
         "correct": [
-          2
+          3
         ],
         "seconds": 15,
         "source": {
@@ -7660,20 +5038,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Mercredi"
+            "text": "X-Files"
           },
           {
-            "text": "Lost"
-          },
-          {
-            "text": "Grey's Anatomy"
+            "text": "Plus belle la vie"
           },
           {
             "text": "Buffy contre les vampires"
+          },
+          {
+            "text": "Une nounou d'enfer"
           }
         ],
         "correct": [
-          3
+          2
         ],
         "seconds": 15,
         "source": {
@@ -7690,20 +5068,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
+            "text": "Malcolm"
+          },
+          {
+            "text": "The Big Bang Theory"
+          },
+          {
             "text": "Charmed"
           },
           {
-            "text": "Dexter"
-          },
-          {
-            "text": "X-Files"
-          },
-          {
-            "text": "NCIS"
+            "text": "Une nounou d'enfer"
           }
         ],
         "correct": [
-          0
+          2
         ],
         "seconds": 15,
         "source": {
@@ -7723,13 +5101,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Amicalement vôtre"
           },
           {
-            "text": "Peaky Blinders"
+            "text": "Magnum"
           },
           {
             "text": "Dawson"
           },
           {
-            "text": "Une nounou d'enfer"
+            "text": "La Casa de Papel"
           }
         ],
         "correct": [
@@ -7750,13 +5128,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "L'Agence tous risques"
+            "text": "Smallville"
           },
           {
-            "text": "How I Met Your Mother"
+            "text": "Desperate Housewives"
           },
           {
-            "text": "Mercredi"
+            "text": "Vikings"
           },
           {
             "text": "Beverly Hills 90210"
@@ -7780,20 +5158,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Amicalement vôtre"
+            "text": "How I Met Your Mother"
+          },
+          {
+            "text": "MacGyver"
+          },
+          {
+            "text": "X-Files"
           },
           {
             "text": "Hélène et les Garçons"
-          },
-          {
-            "text": "Alerte à Malibu"
-          },
-          {
-            "text": "Charmed"
           }
         ],
         "correct": [
-          1
+          3
         ],
         "seconds": 15,
         "source": {
@@ -7810,20 +5188,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Zorro"
-          },
-          {
             "text": "Plus belle la vie"
           },
           {
-            "text": "Mercredi"
+            "text": "Grey's Anatomy"
           },
           {
-            "text": "Sous le soleil"
+            "text": "Kaamelott"
+          },
+          {
+            "text": "How I Met Your Mother"
           }
         ],
         "correct": [
-          1
+          0
         ],
         "seconds": 15,
         "source": {
@@ -7840,20 +5218,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Breaking Bad"
+            "text": "Glee"
           },
           {
-            "text": "K2000"
-          },
-          {
-            "text": "X-Files"
+            "text": "MacGyver"
           },
           {
             "text": "Kaamelott"
+          },
+          {
+            "text": "Grey's Anatomy"
           }
         ],
         "correct": [
-          3
+          2
         ],
         "seconds": 15,
         "source": {
@@ -7870,20 +5248,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Malcolm"
+            "text": "Charmed"
           },
           {
-            "text": "Stranger Things"
+            "text": "Peaky Blinders"
+          },
+          {
+            "text": "La Casa de Papel"
           },
           {
             "text": "Sous le soleil"
-          },
-          {
-            "text": "Kaamelott"
           }
         ],
         "correct": [
-          2
+          3
         ],
         "seconds": 15,
         "source": {
@@ -7900,20 +5278,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Game of Thrones"
-          },
-          {
             "text": "Une nounou d'enfer"
           },
           {
-            "text": "Smallville"
+            "text": "Le Prince de Bel-Air"
+          },
+          {
+            "text": "Les Experts"
           },
           {
             "text": "Grey's Anatomy"
           }
         ],
         "correct": [
-          1
+          0
         ],
         "seconds": 15,
         "source": {
@@ -7930,20 +5308,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "I Don't Want to Be"
-          },
-          {
-            "text": "Save Me"
-          },
-          {
-            "text": "Tuyo"
-          },
-          {
             "text": "Don't Stop Believin'"
+          },
+          {
+            "text": "If I Had a Heart"
+          },
+          {
+            "text": "Teardrop"
+          },
+          {
+            "text": "I Don't Want to Be"
           }
         ],
         "correct": [
-          3
+          0
         ],
         "seconds": 15,
         "source": {
@@ -7959,20 +5337,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Dawson"
-          },
-          {
-            "text": "Une nounou d'enfer"
-          },
-          {
-            "text": "Charmed"
+            "text": "La Casa de Papel"
           },
           {
             "text": "Les Frères Scott"
+          },
+          {
+            "text": "Plus belle la vie"
+          },
+          {
+            "text": "Mercredi"
           }
         ],
         "correct": [
-          3
+          1
         ],
         "seconds": 15,
         "source": {
@@ -7989,20 +5367,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
+            "text": "Red Right Hand"
+          },
+          {
+            "text": "Toss a Coin to Your Witcher"
+          },
+          {
             "text": "Save Me"
           },
           {
-            "text": "Who Are You"
-          },
-          {
-            "text": "Tuyo"
-          },
-          {
-            "text": "Teardrop"
+            "text": "Bella Ciao"
           }
         ],
         "correct": [
-          0
+          2
         ],
         "seconds": 15,
         "source": {
@@ -8018,20 +5396,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Dr House"
-          },
-          {
             "text": "Zorro"
           },
           {
-            "text": "X-Files"
+            "text": "Les Frères Scott"
+          },
+          {
+            "text": "Beverly Hills 90210"
           },
           {
             "text": "Glee"
           }
         ],
         "correct": [
-          1
+          0
         ],
         "seconds": 15,
         "source": {
@@ -8048,20 +5426,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Friends"
+            "text": "Prison Break"
           },
           {
-            "text": "Plus belle la vie"
-          },
-          {
-            "text": "Desperate Housewives"
+            "text": "Glee"
           },
           {
             "text": "Amicalement vôtre"
+          },
+          {
+            "text": "L'Agence tous risques"
           }
         ],
         "correct": [
-          3
+          2
         ],
         "seconds": 15,
         "source": {
@@ -8087,13 +5465,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Love Me Not"
+            "text": "Luther"
+          },
+          {
+            "text": "Parisienne"
           },
           {
             "text": "Nanani Nanana"
-          },
-          {
-            "text": "Mauvais garçon"
           },
           {
             "text": "Die with a Smile"
@@ -8116,13 +5494,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Bad Bunny"
+            "text": "Ed Sheeran"
           },
           {
-            "text": "Lady Gaga"
+            "text": "Gazo"
           },
           {
-            "text": "Kendrick Lamar & SZA"
+            "text": "Doechii"
           },
           {
             "text": "ROSÉ & Bruno Mars"
@@ -8148,13 +5526,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Ordinary"
           },
           {
-            "text": "Anxiety"
+            "text": "Sports Car"
           },
           {
-            "text": "Love Me Not"
+            "text": "Beautiful Things"
           },
           {
-            "text": "Ciel"
+            "text": "Born with a Broken Heart"
           }
         ],
         "correct": [
@@ -8174,20 +5552,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
+            "text": "Myles Smith"
+          },
+          {
+            "text": "HUNTR/X (KPop Demon Hunters)"
+          },
+          {
+            "text": "Billie Eilish"
+          },
+          {
             "text": "Kendrick Lamar & SZA"
-          },
-          {
-            "text": "Santa"
-          },
-          {
-            "text": "Doechii"
-          },
-          {
-            "text": "Sabrina Carpenter"
           }
         ],
         "correct": [
-          0
+          3
         ],
         "seconds": 15,
         "source": {
@@ -8203,20 +5581,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Sois pas timide"
+            "text": "Soda Pop"
+          },
+          {
+            "text": "Daisies"
           },
           {
             "text": "Birds of a Feather"
           },
           {
-            "text": "Pink Pony Club"
-          },
-          {
-            "text": "Feel Good"
+            "text": "Love Me Not"
           }
         ],
         "correct": [
-          1
+          2
         ],
         "seconds": 15,
         "source": {
@@ -8232,20 +5610,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Lady Gaga & Bruno Mars"
-          },
-          {
-            "text": "Marine"
-          },
-          {
-            "text": "HUNTR/X (KPop Demon Hunters)"
-          },
-          {
             "text": "Benson Boone"
+          },
+          {
+            "text": "Santa"
+          },
+          {
+            "text": "Lola Young"
+          },
+          {
+            "text": "Billie Eilish"
           }
         ],
         "correct": [
-          3
+          0
         ],
         "seconds": 15,
         "source": {
@@ -8261,20 +5639,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Cœur maladroit"
+            "text": "Ciel"
           },
           {
-            "text": "Luther"
+            "text": "Soleil bleu"
+          },
+          {
+            "text": "Not Like Us"
           },
           {
             "text": "Lose Control"
-          },
-          {
-            "text": "Melrose Place"
           }
         ],
         "correct": [
-          2
+          3
         ],
         "seconds": 15,
         "source": {
@@ -8290,20 +5668,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Chappell Roan"
+            "text": "Doechii"
           },
           {
-            "text": "Kendrick Lamar"
+            "text": "Teddy Swims"
+          },
+          {
+            "text": "GIMS"
           },
           {
             "text": "Sabrina Carpenter"
-          },
-          {
-            "text": "Alex Warren"
           }
         ],
         "correct": [
-          2
+          3
         ],
         "seconds": 15,
         "source": {
@@ -8322,10 +5700,10 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Manchild"
           },
           {
-            "text": "Azizam"
+            "text": "Where Is My Husband!"
           },
           {
-            "text": "Lose Control"
+            "text": "The Fate of Ophelia"
           },
           {
             "text": "Sports Car"
@@ -8348,20 +5726,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
+            "text": "Olivia Dean"
+          },
+          {
+            "text": "Charlotte Cardin"
+          },
+          {
+            "text": "ROSÉ & Bruno Mars"
+          },
+          {
             "text": "Gracie Abrams"
-          },
-          {
-            "text": "Benson Boone"
-          },
-          {
-            "text": "Gazo"
-          },
-          {
-            "text": "GIMS"
           }
         ],
         "correct": [
-          0
+          3
         ],
         "seconds": 15,
         "source": {
@@ -8377,20 +5755,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Not Like Us"
+            "text": "Manchild"
           },
           {
-            "text": "Sports Car"
+            "text": "Ninao"
+          },
+          {
+            "text": "Espresso"
           },
           {
             "text": "Pink Pony Club"
-          },
-          {
-            "text": "Undressed"
           }
         ],
         "correct": [
-          2
+          3
         ],
         "seconds": 15,
         "source": {
@@ -8406,20 +5784,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Doechii"
-          },
-          {
-            "text": "Santa"
-          },
-          {
             "text": "Lola Young"
           },
           {
-            "text": "GIMS & La Mano 1.9"
+            "text": "Ed Sheeran"
+          },
+          {
+            "text": "Damiano David"
+          },
+          {
+            "text": "ROSÉ & Bruno Mars"
           }
         ],
         "correct": [
-          2
+          0
         ],
         "seconds": 15,
         "source": {
@@ -8435,20 +5813,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
+            "text": "Daisies"
+          },
+          {
             "text": "Abracadabra"
           },
           {
-            "text": "Melrose Place"
+            "text": "Parisienne"
           },
           {
-            "text": "Ninao"
-          },
-          {
-            "text": "APT."
+            "text": "Sois pas timide"
           }
         ],
         "correct": [
-          0
+          1
         ],
         "seconds": 15,
         "source": {
@@ -8467,13 +5845,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "HUNTR/X (KPop Demon Hunters)"
           },
           {
-            "text": "The Weeknd & Playboi Carti"
+            "text": "Charlotte Cardin"
           },
           {
-            "text": "disiz & Theodora"
+            "text": "GIMS & La Mano 1.9"
           },
           {
-            "text": "Myles Smith"
+            "text": "Theodora"
           }
         ],
         "correct": [
@@ -8493,20 +5871,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Nanani Nanana"
-          },
-          {
-            "text": "Azizam"
-          },
-          {
-            "text": "Timeless"
+            "text": "Cœur maladroit"
           },
           {
             "text": "Soda Pop"
+          },
+          {
+            "text": "Anxiety"
+          },
+          {
+            "text": "Not Like Us"
           }
         ],
         "correct": [
-          3
+          1
         ],
         "seconds": 15,
         "source": {
@@ -8522,16 +5900,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Alex Warren"
+            "text": "Sabrina Carpenter"
           },
           {
-            "text": "The Weeknd & Playboi Carti"
+            "text": "RAYE"
           },
           {
             "text": "Doechii"
           },
           {
-            "text": "Kendrick Lamar"
+            "text": "Tate McRae"
           }
         ],
         "correct": [
@@ -8551,20 +5929,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Not Like Us"
-          },
-          {
             "text": "DtMF"
           },
           {
-            "text": "Ma faute"
+            "text": "Beautiful Things"
           },
           {
-            "text": "Man I Need"
+            "text": "Soleil bleu"
+          },
+          {
+            "text": "Messy"
           }
         ],
         "correct": [
-          1
+          0
         ],
         "seconds": 15,
         "source": {
@@ -8580,20 +5958,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Sabrina Carpenter"
-          },
-          {
             "text": "Kendrick Lamar"
           },
           {
-            "text": "Damiano David"
+            "text": "RAYE"
           },
           {
-            "text": "Justin Bieber"
+            "text": "Ed Sheeran"
+          },
+          {
+            "text": "Gracie Abrams"
           }
         ],
         "correct": [
-          1
+          0
         ],
         "seconds": 15,
         "source": {
@@ -8609,20 +5987,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
+            "text": "Manchild"
+          },
+          {
+            "text": "Feel Good"
+          },
+          {
             "text": "Timeless"
           },
           {
-            "text": "Stargazing"
-          },
-          {
-            "text": "Melrose Place"
-          },
-          {
-            "text": "Born with a Broken Heart"
+            "text": "Messy"
           }
         ],
         "correct": [
-          0
+          2
         ],
         "seconds": 15,
         "source": {
@@ -8638,20 +6016,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "ROSÉ & Bruno Mars"
-          },
-          {
-            "text": "disiz & Theodora"
-          },
-          {
             "text": "Tate McRae"
           },
           {
-            "text": "Sabrina Carpenter"
+            "text": "Chappell Roan"
+          },
+          {
+            "text": "Charlotte Cardin"
+          },
+          {
+            "text": "Taylor Swift"
           }
         ],
         "correct": [
-          2
+          0
         ],
         "seconds": 15,
         "source": {
@@ -8667,16 +6045,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Ordinary"
+            "text": "Back to Friends"
           },
           {
-            "text": "Manchild"
+            "text": "Birds of a Feather"
           },
           {
             "text": "Stargazing"
           },
           {
-            "text": "The Fate of Ophelia"
+            "text": "DtMF"
           }
         ],
         "correct": [
@@ -8696,20 +6074,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Damiano David"
-          },
-          {
-            "text": "GIMS & DYSTINCT"
-          },
-          {
-            "text": "Saja Boys (KPop Demon Hunters)"
+            "text": "GIMS"
           },
           {
             "text": "Ravyn Lenae"
+          },
+          {
+            "text": "Theodora"
+          },
+          {
+            "text": "sombr"
           }
         ],
         "correct": [
-          3
+          1
         ],
         "seconds": 15,
         "source": {
@@ -8725,20 +6103,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Anxiety"
-          },
-          {
-            "text": "Parisienne"
-          },
-          {
-            "text": "Feel Good"
-          },
-          {
             "text": "Back to Friends"
+          },
+          {
+            "text": "Born with a Broken Heart"
+          },
+          {
+            "text": "Ordinary"
+          },
+          {
+            "text": "Pink Pony Club"
           }
         ],
         "correct": [
-          3
+          0
         ],
         "seconds": 15,
         "source": {
@@ -8754,20 +6132,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
+            "text": "Justin Bieber"
+          },
+          {
             "text": "sombr"
           },
           {
-            "text": "Ed Sheeran"
+            "text": "The Weeknd & Playboi Carti"
           },
           {
-            "text": "Chappell Roan"
-          },
-          {
-            "text": "Alex Warren"
+            "text": "Benson Boone"
           }
         ],
         "correct": [
-          0
+          1
         ],
         "seconds": 15,
         "source": {
@@ -8783,20 +6161,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Undressed"
-          },
-          {
-            "text": "Timeless"
-          },
-          {
-            "text": "Parisienne"
+            "text": "Born with a Broken Heart"
           },
           {
             "text": "Daisies"
+          },
+          {
+            "text": "Ninao"
+          },
+          {
+            "text": "Parisienne"
           }
         ],
         "correct": [
-          3
+          1
         ],
         "seconds": 15,
         "source": {
@@ -8815,13 +6193,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Taylor Swift"
           },
           {
-            "text": "GIMS & La Mano 1.9"
+            "text": "Lady Gaga"
           },
           {
-            "text": "Bad Bunny"
+            "text": "Benson Boone"
           },
           {
-            "text": "Teddy Swims"
+            "text": "Myles Smith"
           }
         ],
         "correct": [
@@ -8841,20 +6219,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Cœur maladroit"
+            "text": "Undressed"
           },
           {
-            "text": "Nanani Nanana"
+            "text": "That's So True"
+          },
+          {
+            "text": "Abracadabra"
           },
           {
             "text": "Azizam"
-          },
-          {
-            "text": "Lose Control"
           }
         ],
         "correct": [
-          2
+          3
         ],
         "seconds": 15,
         "source": {
@@ -8870,20 +6248,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Justin Bieber"
-          },
-          {
-            "text": "Kendrick Lamar & SZA"
-          },
-          {
             "text": "Ed Sheeran"
           },
           {
-            "text": "Alex Warren"
+            "text": "RAYE"
+          },
+          {
+            "text": "Kendrick Lamar"
+          },
+          {
+            "text": "Saja Boys (KPop Demon Hunters)"
           }
         ],
         "correct": [
-          2
+          0
         ],
         "seconds": 15,
         "source": {
@@ -8899,20 +6277,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Parisienne"
-          },
-          {
-            "text": "Man I Need"
-          },
-          {
             "text": "Melrose Place"
           },
           {
-            "text": "Luther"
+            "text": "Popcorn salé"
+          },
+          {
+            "text": "Die with a Smile"
+          },
+          {
+            "text": "Man I Need"
           }
         ],
         "correct": [
-          1
+          3
         ],
         "seconds": 15,
         "source": {
@@ -8928,20 +6306,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Lady Gaga & Bruno Mars"
-          },
-          {
             "text": "RAYE"
           },
           {
-            "text": "ROSÉ & Bruno Mars"
+            "text": "HUNTR/X (KPop Demon Hunters)"
           },
           {
-            "text": "Taylor Swift"
+            "text": "The Weeknd & Playboi Carti"
+          },
+          {
+            "text": "GIMS"
           }
         ],
         "correct": [
-          1
+          0
         ],
         "seconds": 15,
         "source": {
@@ -8957,20 +6335,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
+            "text": "Ciel"
+          },
+          {
+            "text": "Golden"
+          },
+          {
             "text": "Luther"
           },
           {
-            "text": "Abracadabra"
-          },
-          {
-            "text": "Melrose Place"
-          },
-          {
-            "text": "Ciel"
+            "text": "Undressed"
           }
         ],
         "correct": [
-          3
+          0
         ],
         "seconds": 15,
         "source": {
@@ -8986,20 +6364,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Saja Boys (KPop Demon Hunters)"
+            "text": "GIMS & La Mano 1.9"
+          },
+          {
+            "text": "Teddy Swims"
           },
           {
             "text": "GIMS"
           },
           {
-            "text": "Bad Bunny"
-          },
-          {
-            "text": "GIMS & La Mano 1.9"
+            "text": "Gracie Abrams"
           }
         ],
         "correct": [
-          1
+          2
         ],
         "seconds": 15,
         "source": {
@@ -9015,20 +6393,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Luther"
+            "text": "Back to Friends"
+          },
+          {
+            "text": "Melrose Place"
+          },
+          {
+            "text": "Abracadabra"
           },
           {
             "text": "Parisienne"
-          },
-          {
-            "text": "Ninao"
-          },
-          {
-            "text": "Not Like Us"
           }
         ],
         "correct": [
-          1
+          3
         ],
         "seconds": 15,
         "source": {
@@ -9044,13 +6422,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Taylor Swift"
+            "text": "Charlotte Cardin"
           },
           {
-            "text": "Tate McRae"
+            "text": "Doechii"
           },
           {
-            "text": "Theodora"
+            "text": "Marine"
           },
           {
             "text": "GIMS"
@@ -9073,20 +6451,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Born with a Broken Heart"
-          },
-          {
             "text": "Feel Good"
           },
           {
-            "text": "Ninao"
+            "text": "Daisies"
           },
           {
-            "text": "Pink Pony Club"
+            "text": "Not Like Us"
+          },
+          {
+            "text": "Stargazing"
           }
         ],
         "correct": [
-          1
+          0
         ],
         "seconds": 15,
         "source": {
@@ -9102,20 +6480,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "GIMS & DYSTINCT"
-          },
-          {
-            "text": "Kendrick Lamar & SZA"
-          },
-          {
-            "text": "The Weeknd & Playboi Carti"
+            "text": "Alex Warren"
           },
           {
             "text": "disiz & Theodora"
+          },
+          {
+            "text": "ROSÉ & Bruno Mars"
+          },
+          {
+            "text": "RAYE"
           }
         ],
         "correct": [
-          3
+          1
         ],
         "seconds": 15,
         "source": {
@@ -9134,13 +6512,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Kongolese sous BBL"
           },
           {
-            "text": "Cœur maladroit"
+            "text": "Born with a Broken Heart"
           },
           {
-            "text": "Ciel"
+            "text": "Sois pas timide"
           },
           {
-            "text": "Stargazing"
+            "text": "Soleil bleu"
           }
         ],
         "correct": [
@@ -9160,20 +6538,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Lola Young"
-          },
-          {
-            "text": "sombr"
-          },
-          {
             "text": "Marine"
           },
           {
-            "text": "Chappell Roan"
+            "text": "GIMS"
+          },
+          {
+            "text": "Bad Bunny"
+          },
+          {
+            "text": "Taylor Swift"
           }
         ],
         "correct": [
-          2
+          0
         ],
         "seconds": 15,
         "source": {
@@ -9189,20 +6567,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Cœur maladroit"
+            "text": "Die with a Smile"
+          },
+          {
+            "text": "Golden"
+          },
+          {
+            "text": "DtMF"
           },
           {
             "text": "Ma faute"
-          },
-          {
-            "text": "Feel Good"
-          },
-          {
-            "text": "Manchild"
           }
         ],
         "correct": [
-          1
+          3
         ],
         "seconds": 15,
         "source": {
@@ -9218,20 +6596,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Charlotte Cardin"
-          },
-          {
-            "text": "Bad Bunny"
+            "text": "Kendrick Lamar & SZA"
           },
           {
             "text": "Helena"
           },
           {
-            "text": "Alex Warren"
+            "text": "Bad Bunny"
+          },
+          {
+            "text": "Lola Young"
           }
         ],
         "correct": [
-          2
+          1
         ],
         "seconds": 15,
         "source": {
@@ -9247,20 +6625,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Die with a Smile"
+            "text": "Azizam"
+          },
+          {
+            "text": "Anxiety"
+          },
+          {
+            "text": "Man I Need"
           },
           {
             "text": "Soleil bleu"
-          },
-          {
-            "text": "Ordinary"
-          },
-          {
-            "text": "Sapphire"
           }
         ],
         "correct": [
-          1
+          3
         ],
         "seconds": 15,
         "source": {
@@ -9276,13 +6654,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Kendrick Lamar"
+            "text": "Olivia Dean"
           },
           {
             "text": "KeBlack & Guy2Bezbar"
           },
           {
-            "text": "Bleu Soleil & Luiza"
+            "text": "Tate McRae"
           },
           {
             "text": "Billie Eilish"
@@ -9305,20 +6683,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Kongolese sous BBL"
-          },
-          {
             "text": "Popcorn salé"
           },
           {
-            "text": "Soda Pop"
+            "text": "Manchild"
           },
           {
-            "text": "Manchild"
+            "text": "Abracadabra"
+          },
+          {
+            "text": "Lose Control"
           }
         ],
         "correct": [
-          1
+          0
         ],
         "seconds": 15,
         "source": {
@@ -9334,20 +6712,20 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
+            "text": "Billie Eilish"
+          },
+          {
             "text": "Damiano David"
           },
           {
-            "text": "Theodora"
+            "text": "Bleu Soleil & Luiza"
           },
           {
-            "text": "Marine"
-          },
-          {
-            "text": "GIMS & DYSTINCT"
+            "text": "Kendrick Lamar & SZA"
           }
         ],
         "correct": [
-          0
+          1
         ],
         "seconds": 15,
         "source": {
@@ -9363,16 +6741,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Ciel"
+            "text": "Daisies"
           },
           {
             "text": "Nanani Nanana"
           },
           {
-            "text": "Manchild"
+            "text": "Luther"
           },
           {
-            "text": "Born with a Broken Heart"
+            "text": "Ciel"
           }
         ],
         "correct": [
@@ -9395,13 +6773,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "GIMS & DYSTINCT"
           },
           {
-            "text": "Lady Gaga & Bruno Mars"
-          },
-          {
-            "text": "Ravyn Lenae"
-          },
-          {
             "text": "Billie Eilish"
+          },
+          {
+            "text": "Myles Smith"
+          },
+          {
+            "text": "Lola Young"
           }
         ],
         "correct": [
@@ -9413,6 +6791,2628 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "id": "NLXiGXbxl6Q"
         },
         "start": 15
+      }
+    ]
+  },
+  {
+    "id": "pop-internationale",
+    "name": "Pop internationale",
+    "emoji": "🌍",
+    "hue": 330,
+    "category": "Musique",
+    "tracks": [
+      {
+        "id": "pop001",
+        "title": "Billie Jean",
+        "artist": "Michael Jackson",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Beat It"
+          },
+          {
+            "text": "Billie Jean"
+          },
+          {
+            "text": "Bad"
+          },
+          {
+            "text": "Smooth Criminal"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Billie Jean Michael Jackson"
+        }
+      },
+      {
+        "id": "pop002",
+        "title": "Thriller",
+        "artist": "Michael Jackson",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Stevie Wonder"
+          },
+          {
+            "text": "Lionel Richie"
+          },
+          {
+            "text": "Prince"
+          },
+          {
+            "text": "Michael Jackson"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 12,
+        "source": {
+          "type": "itunes",
+          "query": "Thriller Michael Jackson"
+        }
+      },
+      {
+        "id": "pop003",
+        "title": "Like a Prayer",
+        "artist": "Madonna",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Material Girl"
+          },
+          {
+            "text": "Hung Up"
+          },
+          {
+            "text": "Like a Prayer"
+          },
+          {
+            "text": "Vogue"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 20,
+        "source": {
+          "type": "itunes",
+          "query": "Like a Prayer Madonna"
+        }
+      },
+      {
+        "id": "pop004",
+        "title": "Girls Just Want to Have Fun",
+        "artist": "Cyndi Lauper",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Girls Just Want to Have Fun"
+          },
+          {
+            "text": "Time After Time"
+          },
+          {
+            "text": "She Bop"
+          },
+          {
+            "text": "True Colors"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Girls Just Want to Have Fun Cyndi Lauper"
+        }
+      },
+      {
+        "id": "pop005",
+        "title": "Take On Me",
+        "artist": "a-ha",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Depeche Mode"
+          },
+          {
+            "text": "Spandau Ballet"
+          },
+          {
+            "text": "Duran Duran"
+          },
+          {
+            "text": "a-ha"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 10,
+        "source": {
+          "type": "itunes",
+          "query": "Take On Me a-ha"
+        }
+      },
+      {
+        "id": "pop006",
+        "title": "Sweet Dreams",
+        "artist": "Eurythmics",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Soft Cell"
+          },
+          {
+            "text": "Tears for Fears"
+          },
+          {
+            "text": "Culture Club"
+          },
+          {
+            "text": "Eurythmics"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 18,
+        "source": {
+          "type": "itunes",
+          "query": "Sweet Dreams Are Made of This Eurythmics"
+        }
+      },
+      {
+        "id": "pop007",
+        "title": "Every Breath You Take",
+        "artist": "The Police",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Message in a Bottle"
+          },
+          {
+            "text": "Don't Stand So Close to Me"
+          },
+          {
+            "text": "Every Breath You Take"
+          },
+          {
+            "text": "Roxanne"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Every Breath You Take The Police"
+        }
+      },
+      {
+        "id": "pop008",
+        "title": "Wake Me Up Before You Go-Go",
+        "artist": "Wham!",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "The Edge of Heaven"
+          },
+          {
+            "text": "Last Christmas"
+          },
+          {
+            "text": "Wake Me Up Before You Go-Go"
+          },
+          {
+            "text": "Club Tropicana"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 12,
+        "source": {
+          "type": "itunes",
+          "query": "Wake Me Up Before You Go-Go Wham!"
+        }
+      },
+      {
+        "id": "pop009",
+        "title": "Dancing Queen",
+        "artist": "ABBA",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Waterloo"
+          },
+          {
+            "text": "Dancing Queen"
+          },
+          {
+            "text": "Mamma Mia"
+          },
+          {
+            "text": "Fernando"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 20,
+        "source": {
+          "type": "itunes",
+          "query": "Dancing Queen ABBA"
+        }
+      },
+      {
+        "id": "pop010",
+        "title": "Careless Whisper",
+        "artist": "George Michael",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Faith"
+          },
+          {
+            "text": "Fastlove"
+          },
+          {
+            "text": "Careless Whisper"
+          },
+          {
+            "text": "Freedom! '90"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 20,
+        "source": {
+          "type": "itunes",
+          "query": "Careless Whisper George Michael"
+        }
+      },
+      {
+        "id": "pop011",
+        "title": "...Baby One More Time",
+        "artist": "Britney Spears",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Oops!... I Did It Again"
+          },
+          {
+            "text": "Stronger"
+          },
+          {
+            "text": "...Baby One More Time"
+          },
+          {
+            "text": "Toxic"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 10,
+        "source": {
+          "type": "itunes",
+          "query": "Baby One More Time Britney Spears"
+        }
+      },
+      {
+        "id": "pop012",
+        "title": "Toxic",
+        "artist": "Britney Spears",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Britney Spears"
+          },
+          {
+            "text": "Kylie Minogue"
+          },
+          {
+            "text": "Christina Aguilera"
+          },
+          {
+            "text": "Jessica Simpson"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 18,
+        "source": {
+          "type": "itunes",
+          "query": "Toxic Britney Spears"
+        }
+      },
+      {
+        "id": "pop013",
+        "title": "Wannabe",
+        "artist": "Spice Girls",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Stop"
+          },
+          {
+            "text": "Spice Up Your Life"
+          },
+          {
+            "text": "Wannabe"
+          },
+          {
+            "text": "2 Become 1"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Wannabe Spice Girls"
+        }
+      },
+      {
+        "id": "pop014",
+        "title": "I Want It That Way",
+        "artist": "Backstreet Boys",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Everybody (Backstreet's Back)"
+          },
+          {
+            "text": "Larger than Life"
+          },
+          {
+            "text": "I Want It That Way"
+          },
+          {
+            "text": "As Long as You Love Me"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 12,
+        "source": {
+          "type": "itunes",
+          "query": "I Want It That Way Backstreet Boys"
+        }
+      },
+      {
+        "id": "pop015",
+        "title": "Umbrella",
+        "artist": "Rihanna",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Work"
+          },
+          {
+            "text": "Only Girl (In the World)"
+          },
+          {
+            "text": "Diamonds"
+          },
+          {
+            "text": "Umbrella"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 20,
+        "source": {
+          "type": "itunes",
+          "query": "Umbrella Rihanna"
+        }
+      },
+      {
+        "id": "pop016",
+        "title": "Poker Face",
+        "artist": "Lady Gaga",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Just Dance"
+          },
+          {
+            "text": "Paparazzi"
+          },
+          {
+            "text": "Poker Face"
+          },
+          {
+            "text": "Bad Romance"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Poker Face Lady Gaga"
+        }
+      },
+      {
+        "id": "pop017",
+        "title": "Bad Romance",
+        "artist": "Lady Gaga",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Rihanna"
+          },
+          {
+            "text": "Katy Perry"
+          },
+          {
+            "text": "Kesha"
+          },
+          {
+            "text": "Lady Gaga"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 10,
+        "source": {
+          "type": "itunes",
+          "query": "Bad Romance Lady Gaga"
+        }
+      },
+      {
+        "id": "pop018",
+        "title": "Firework",
+        "artist": "Katy Perry",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Taylor Swift"
+          },
+          {
+            "text": "Selena Gomez"
+          },
+          {
+            "text": "Demi Lovato"
+          },
+          {
+            "text": "Katy Perry"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 18,
+        "source": {
+          "type": "itunes",
+          "query": "Firework Katy Perry"
+        }
+      },
+      {
+        "id": "pop019",
+        "title": "Shake It Off",
+        "artist": "Taylor Swift",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Bad Blood"
+          },
+          {
+            "text": "Blank Space"
+          },
+          {
+            "text": "Love Story"
+          },
+          {
+            "text": "Shake It Off"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Shake It Off Taylor Swift"
+        }
+      },
+      {
+        "id": "pop020",
+        "title": "Anti-Hero",
+        "artist": "Taylor Swift",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Anti-Hero"
+          },
+          {
+            "text": "Karma"
+          },
+          {
+            "text": "Lavender Haze"
+          },
+          {
+            "text": "Cruel Summer"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 12,
+        "source": {
+          "type": "itunes",
+          "query": "Anti-Hero Taylor Swift"
+        }
+      },
+      {
+        "id": "pop021",
+        "title": "Rolling in the Deep",
+        "artist": "Adele",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Someone Like You"
+          },
+          {
+            "text": "Hello"
+          },
+          {
+            "text": "Set Fire to the Rain"
+          },
+          {
+            "text": "Rolling in the Deep"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 20,
+        "source": {
+          "type": "itunes",
+          "query": "Rolling in the Deep Adele"
+        }
+      },
+      {
+        "id": "pop022",
+        "title": "Hello",
+        "artist": "Adele",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Adele"
+          },
+          {
+            "text": "Amy Winehouse"
+          },
+          {
+            "text": "Sia"
+          },
+          {
+            "text": "Lana Del Rey"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Hello Adele"
+        }
+      },
+      {
+        "id": "pop023",
+        "title": "Shape of You",
+        "artist": "Ed Sheeran",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Shape of You"
+          },
+          {
+            "text": "Thinking Out Loud"
+          },
+          {
+            "text": "Photograph"
+          },
+          {
+            "text": "Perfect"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 10,
+        "source": {
+          "type": "itunes",
+          "query": "Shape of You Ed Sheeran"
+        }
+      },
+      {
+        "id": "pop024",
+        "title": "Uptown Funk",
+        "artist": "Mark Ronson ft. Bruno Mars",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Jason Derulo"
+          },
+          {
+            "text": "Pharrell Williams"
+          },
+          {
+            "text": "Justin Timberlake"
+          },
+          {
+            "text": "Mark Ronson ft. Bruno Mars"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 18,
+        "source": {
+          "type": "itunes",
+          "query": "Uptown Funk Mark Ronson"
+        }
+      },
+      {
+        "id": "pop025",
+        "title": "Happy",
+        "artist": "Pharrell Williams",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Happy"
+          },
+          {
+            "text": "Blurred Lines"
+          },
+          {
+            "text": "Moves Like Jagger"
+          },
+          {
+            "text": "Get Lucky"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Happy Pharrell Williams"
+        }
+      },
+      {
+        "id": "pop026",
+        "title": "Blinding Lights",
+        "artist": "The Weeknd",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Starboy"
+          },
+          {
+            "text": "Save Your Tears"
+          },
+          {
+            "text": "Blinding Lights"
+          },
+          {
+            "text": "Can't Feel My Face"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 12,
+        "source": {
+          "type": "itunes",
+          "query": "Blinding Lights The Weeknd"
+        }
+      },
+      {
+        "id": "pop027",
+        "title": "Bad Guy",
+        "artist": "Billie Eilish",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Ocean Eyes"
+          },
+          {
+            "text": "Lovely"
+          },
+          {
+            "text": "Bad Guy"
+          },
+          {
+            "text": "Everything I Wanted"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 20,
+        "source": {
+          "type": "itunes",
+          "query": "Bad Guy Billie Eilish"
+        }
+      },
+      {
+        "id": "pop028",
+        "title": "Levitating",
+        "artist": "Dua Lipa",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Physical"
+          },
+          {
+            "text": "Levitating"
+          },
+          {
+            "text": "New Rules"
+          },
+          {
+            "text": "Don't Start Now"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Levitating Dua Lipa"
+        }
+      },
+      {
+        "id": "pop029",
+        "title": "As It Was",
+        "artist": "Harry Styles",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Watermelon Sugar"
+          },
+          {
+            "text": "Sign of the Times"
+          },
+          {
+            "text": "As It Was"
+          },
+          {
+            "text": "Adore You"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 10,
+        "source": {
+          "type": "itunes",
+          "query": "As It Was Harry Styles"
+        }
+      },
+      {
+        "id": "pop030",
+        "title": "Dance Monkey",
+        "artist": "Tones and I",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Lewis Capaldi"
+          },
+          {
+            "text": "Shawn Mendes"
+          },
+          {
+            "text": "Sam Smith"
+          },
+          {
+            "text": "Tones and I"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 18,
+        "source": {
+          "type": "itunes",
+          "query": "Dance Monkey Tones and I"
+        }
+      },
+      {
+        "id": "pop031",
+        "title": "Despacito",
+        "artist": "Luis Fonsi",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Échame la culpa"
+          },
+          {
+            "text": "Despacito"
+          },
+          {
+            "text": "Con calma"
+          },
+          {
+            "text": "Hawái"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Despacito Luis Fonsi"
+        }
+      },
+      {
+        "id": "pop032",
+        "title": "Hips Don't Lie",
+        "artist": "Shakira",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Hips Don't Lie"
+          },
+          {
+            "text": "La Tortura"
+          },
+          {
+            "text": "Whenever, Wherever"
+          },
+          {
+            "text": "Waka Waka"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 12,
+        "source": {
+          "type": "itunes",
+          "query": "Hips Don't Lie Shakira"
+        }
+      },
+      {
+        "id": "pop033",
+        "title": "Gangnam Style",
+        "artist": "PSY",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Hangover"
+          },
+          {
+            "text": "Gangnam Style"
+          },
+          {
+            "text": "Gentleman"
+          },
+          {
+            "text": "Daddy"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 20,
+        "source": {
+          "type": "itunes",
+          "query": "Gangnam Style PSY"
+        }
+      },
+      {
+        "id": "pop034",
+        "title": "Can't Stop the Feeling!",
+        "artist": "Justin Timberlake",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Can't Stop the Feeling!"
+          },
+          {
+            "text": "Rock Your Body"
+          },
+          {
+            "text": "Mirrors"
+          },
+          {
+            "text": "SexyBack"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Can't Stop the Feeling! Justin Timberlake"
+        }
+      },
+      {
+        "id": "pop035",
+        "title": "Sorry",
+        "artist": "Justin Bieber",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Sorry"
+          },
+          {
+            "text": "What Do You Mean?"
+          },
+          {
+            "text": "Baby"
+          },
+          {
+            "text": "Love Yourself"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 10,
+        "source": {
+          "type": "itunes",
+          "query": "Sorry Justin Bieber"
+        }
+      },
+      {
+        "id": "pop036",
+        "title": "Flowers",
+        "artist": "Miley Cyrus",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Wrecking Ball"
+          },
+          {
+            "text": "Party in the U.S.A."
+          },
+          {
+            "text": "Midnight Sky"
+          },
+          {
+            "text": "Flowers"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 18,
+        "source": {
+          "type": "itunes",
+          "query": "Flowers Miley Cyrus"
+        }
+      },
+      {
+        "id": "pop037",
+        "title": "Hung Up",
+        "artist": "Madonna",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Madonna"
+          },
+          {
+            "text": "Janet Jackson"
+          },
+          {
+            "text": "Kylie Minogue"
+          },
+          {
+            "text": "Cher"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Hung Up Madonna"
+        }
+      },
+      {
+        "id": "pop038",
+        "title": "Love Me Like You Do",
+        "artist": "Ellie Goulding",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Love Me Like You Do"
+          },
+          {
+            "text": "Burn"
+          },
+          {
+            "text": "Lights"
+          },
+          {
+            "text": "Starry Eyed"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 12,
+        "source": {
+          "type": "itunes",
+          "query": "Love Me Like You Do Ellie Goulding"
+        }
+      },
+      {
+        "id": "pop039",
+        "title": "Someone You Loved",
+        "artist": "Lewis Capaldi",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Before You Go"
+          },
+          {
+            "text": "Bruises"
+          },
+          {
+            "text": "Hold Me While You Wait"
+          },
+          {
+            "text": "Someone You Loved"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 20,
+        "source": {
+          "type": "itunes",
+          "query": "Someone You Loved Lewis Capaldi"
+        }
+      },
+      {
+        "id": "pop040",
+        "title": "Stay with Me",
+        "artist": "Sam Smith",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Stay with Me"
+          },
+          {
+            "text": "Too Good at Goodbyes"
+          },
+          {
+            "text": "Lay Me Down"
+          },
+          {
+            "text": "I'm Not the Only One"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Stay with Me Sam Smith"
+        }
+      },
+      {
+        "id": "pop041",
+        "title": "Believe",
+        "artist": "Cher",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Strong Enough"
+          },
+          {
+            "text": "If I Could Turn Back Time"
+          },
+          {
+            "text": "Dov'è l'amore"
+          },
+          {
+            "text": "Believe"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 20,
+        "source": {
+          "type": "itunes",
+          "query": "Believe Cher"
+        }
+      },
+      {
+        "id": "pop042",
+        "title": "Cheap Thrills",
+        "artist": "Sia",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Cheap Thrills"
+          },
+          {
+            "text": "Elastic Heart"
+          },
+          {
+            "text": "Chandelier"
+          },
+          {
+            "text": "The Greatest"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 18,
+        "source": {
+          "type": "itunes",
+          "query": "Cheap Thrills Sia"
+        }
+      },
+      {
+        "id": "pop043",
+        "title": "Wake Me Up",
+        "artist": "Avicii",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Wake Me Up"
+          },
+          {
+            "text": "Hey Brother"
+          },
+          {
+            "text": "The Nights"
+          },
+          {
+            "text": "Levels"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Wake Me Up Avicii"
+        }
+      },
+      {
+        "id": "pop044",
+        "title": "Counting Stars",
+        "artist": "OneRepublic",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Apologize"
+          },
+          {
+            "text": "Counting Stars"
+          },
+          {
+            "text": "Good Life"
+          },
+          {
+            "text": "I Lived"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 12,
+        "source": {
+          "type": "itunes",
+          "query": "Counting Stars OneRepublic"
+        }
+      },
+      {
+        "id": "pop045",
+        "title": "Single Ladies",
+        "artist": "Beyoncé",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Crazy in Love"
+          },
+          {
+            "text": "Irreplaceable"
+          },
+          {
+            "text": "Single Ladies"
+          },
+          {
+            "text": "Halo"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 20,
+        "source": {
+          "type": "itunes",
+          "query": "Single Ladies Put a Ring on It Beyoncé"
+        }
+      },
+      {
+        "id": "pop046",
+        "title": "Locked Out of Heaven",
+        "artist": "Bruno Mars",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Just the Way You Are"
+          },
+          {
+            "text": "Locked Out of Heaven"
+          },
+          {
+            "text": "Treasure"
+          },
+          {
+            "text": "Grenade"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Locked Out of Heaven Bruno Mars"
+        }
+      }
+    ]
+  },
+  {
+    "id": "tubes-francais",
+    "name": "Tubes français",
+    "emoji": "🥖",
+    "hue": 215,
+    "category": "Musique",
+    "tracks": [
+      {
+        "id": "tub001",
+        "title": "Alors on danse",
+        "artist": "Stromae",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Papaoutai"
+          },
+          {
+            "text": "Formidable"
+          },
+          {
+            "text": "Alors on danse"
+          },
+          {
+            "text": "Tous les mêmes"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Alors on danse Stromae"
+        }
+      },
+      {
+        "id": "tub002",
+        "title": "Papaoutai",
+        "artist": "Stromae",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Stromae"
+          },
+          {
+            "text": "Christine and the Queens"
+          },
+          {
+            "text": "Orelsan"
+          },
+          {
+            "text": "Angèle"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Papaoutai Stromae"
+        }
+      },
+      {
+        "id": "tub003",
+        "title": "Je veux",
+        "artist": "ZAZ",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Les Passants"
+          },
+          {
+            "text": "On ira"
+          },
+          {
+            "text": "Éblouie par la nuit"
+          },
+          {
+            "text": "Je veux"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Je veux ZAZ"
+        }
+      },
+      {
+        "id": "tub004",
+        "title": "Dernière danse",
+        "artist": "Indila",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "S.O.S"
+          },
+          {
+            "text": "Tourner dans le vide"
+          },
+          {
+            "text": "Love Story"
+          },
+          {
+            "text": "Dernière danse"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Dernière danse Indila"
+        }
+      },
+      {
+        "id": "tub005",
+        "title": "La Vie en rose",
+        "artist": "Édith Piaf",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "La Foule"
+          },
+          {
+            "text": "Hymne à l'amour"
+          },
+          {
+            "text": "Milord"
+          },
+          {
+            "text": "La Vie en rose"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 20,
+        "source": {
+          "type": "itunes",
+          "query": "La Vie en rose Édith Piaf"
+        }
+      },
+      {
+        "id": "tub006",
+        "title": "Non, je ne regrette rien",
+        "artist": "Édith Piaf",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Dalida"
+          },
+          {
+            "text": "Barbara"
+          },
+          {
+            "text": "Juliette Gréco"
+          },
+          {
+            "text": "Édith Piaf"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 20,
+        "source": {
+          "type": "itunes",
+          "query": "Non, je ne regrette rien Édith Piaf"
+        }
+      },
+      {
+        "id": "tub007",
+        "title": "Ne me quitte pas",
+        "artist": "Jacques Brel",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Les Vieux"
+          },
+          {
+            "text": "Le Plat Pays"
+          },
+          {
+            "text": "Amsterdam"
+          },
+          {
+            "text": "Ne me quitte pas"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 20,
+        "source": {
+          "type": "itunes",
+          "query": "Ne me quitte pas Jacques Brel"
+        }
+      },
+      {
+        "id": "tub008",
+        "title": "La Bohème",
+        "artist": "Charles Aznavour",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Comme ils disent"
+          },
+          {
+            "text": "Emmenez-moi"
+          },
+          {
+            "text": "La Bohème"
+          },
+          {
+            "text": "Hier encore"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 20,
+        "source": {
+          "type": "itunes",
+          "query": "La Bohème Charles Aznavour"
+        }
+      },
+      {
+        "id": "tub009",
+        "title": "Les Champs-Élysées",
+        "artist": "Joe Dassin",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "L'Été indien"
+          },
+          {
+            "text": "Si tu t'appelles mélancolie"
+          },
+          {
+            "text": "Salut les amoureux"
+          },
+          {
+            "text": "Les Champs-Élysées"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Les Champs-Élysées Joe Dassin"
+        }
+      },
+      {
+        "id": "tub010",
+        "title": "L'Été indien",
+        "artist": "Joe Dassin",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Michel Delpech"
+          },
+          {
+            "text": "Claude François"
+          },
+          {
+            "text": "Joe Dassin"
+          },
+          {
+            "text": "Gérard Lenorman"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "L'Été indien Joe Dassin"
+        }
+      },
+      {
+        "id": "tub011",
+        "title": "Ella, elle l'a",
+        "artist": "France Gall",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Ella, elle l'a"
+          },
+          {
+            "text": "Résiste"
+          },
+          {
+            "text": "Évidemment"
+          },
+          {
+            "text": "Babacar"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Ella, elle l'a France Gall"
+        }
+      },
+      {
+        "id": "tub012",
+        "title": "Résiste",
+        "artist": "France Gall",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Sylvie Vartan"
+          },
+          {
+            "text": "France Gall"
+          },
+          {
+            "text": "Françoise Hardy"
+          },
+          {
+            "text": "Véronique Sanson"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Résiste France Gall"
+        }
+      },
+      {
+        "id": "tub013",
+        "title": "Je t'aime… moi non plus",
+        "artist": "Serge Gainsbourg & Jane Birkin",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Je t'aime… moi non plus"
+          },
+          {
+            "text": "Bonnie and Clyde"
+          },
+          {
+            "text": "La Javanaise"
+          },
+          {
+            "text": "Initials B.B."
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Je t'aime moi non plus Serge Gainsbourg"
+        }
+      },
+      {
+        "id": "tub014",
+        "title": "Le Sud",
+        "artist": "Nino Ferrer",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Le Sud"
+          },
+          {
+            "text": "Mirza"
+          },
+          {
+            "text": "Les Cornichons"
+          },
+          {
+            "text": "La Maison près de la fontaine"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Le Sud Nino Ferrer"
+        }
+      },
+      {
+        "id": "tub015",
+        "title": "Foule sentimentale",
+        "artist": "Alain Souchon",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Foule sentimentale"
+          },
+          {
+            "text": "Allo maman bobo"
+          },
+          {
+            "text": "J'ai dix ans"
+          },
+          {
+            "text": "Quand j'serai K.O."
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Foule sentimentale Alain Souchon"
+        }
+      },
+      {
+        "id": "tub016",
+        "title": "Mistral gagnant",
+        "artist": "Renaud",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Dès que le vent soufflera"
+          },
+          {
+            "text": "Mistral gagnant"
+          },
+          {
+            "text": "Hexagone"
+          },
+          {
+            "text": "Manu"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 20,
+        "source": {
+          "type": "itunes",
+          "query": "Mistral gagnant Renaud"
+        }
+      },
+      {
+        "id": "tub017",
+        "title": "Les Lacs du Connemara",
+        "artist": "Michel Sardou",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Je suis pour"
+          },
+          {
+            "text": "La Maladie d'amour"
+          },
+          {
+            "text": "Je vais t'aimer"
+          },
+          {
+            "text": "Les Lacs du Connemara"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 20,
+        "source": {
+          "type": "itunes",
+          "query": "Les Lacs du Connemara Michel Sardou"
+        }
+      },
+      {
+        "id": "tub018",
+        "title": "Allumer le feu",
+        "artist": "Johnny Hallyday",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Eddy Mitchell"
+          },
+          {
+            "text": "Michel Sardou"
+          },
+          {
+            "text": "Hugues Aufray"
+          },
+          {
+            "text": "Johnny Hallyday"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Allumer le feu Johnny Hallyday"
+        }
+      },
+      {
+        "id": "tub019",
+        "title": "Que je t'aime",
+        "artist": "Johnny Hallyday",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Que je t'aime"
+          },
+          {
+            "text": "Le Pénitencier"
+          },
+          {
+            "text": "Je te promets"
+          },
+          {
+            "text": "Gabrielle"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Que je t'aime Johnny Hallyday"
+        }
+      },
+      {
+        "id": "tub020",
+        "title": "Comme d'habitude",
+        "artist": "Claude François",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Alexandrie Alexandra"
+          },
+          {
+            "text": "Le Téléphone pleure"
+          },
+          {
+            "text": "Cette année-là"
+          },
+          {
+            "text": "Comme d'habitude"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Comme d'habitude Claude François"
+        }
+      },
+      {
+        "id": "tub021",
+        "title": "Alexandrie Alexandra",
+        "artist": "Claude François",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Michel Delpech"
+          },
+          {
+            "text": "Joe Dassin"
+          },
+          {
+            "text": "Claude François"
+          },
+          {
+            "text": "Sacha Distel"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Alexandrie Alexandra Claude François"
+        }
+      },
+      {
+        "id": "tub022",
+        "title": "Voyage voyage",
+        "artist": "Desireless",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Besoin de rien, envie de toi"
+          },
+          {
+            "text": "Les Démons de minuit"
+          },
+          {
+            "text": "Voyage voyage"
+          },
+          {
+            "text": "Marcia Baïla"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Voyage voyage Desireless"
+        }
+      },
+      {
+        "id": "tub023",
+        "title": "Les Démons de minuit",
+        "artist": "Images",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Images"
+          },
+          {
+            "text": "Jacques Higelin"
+          },
+          {
+            "text": "Début de Soirée"
+          },
+          {
+            "text": "Gold"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Les Démons de minuit Images"
+        }
+      },
+      {
+        "id": "tub024",
+        "title": "Désenchantée",
+        "artist": "Mylène Farmer",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Pourvu qu'elles soient douces"
+          },
+          {
+            "text": "Sans contrefaçon"
+          },
+          {
+            "text": "Libertine"
+          },
+          {
+            "text": "Désenchantée"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Désenchantée Mylène Farmer"
+        }
+      },
+      {
+        "id": "tub025",
+        "title": "Le Vent nous portera",
+        "artist": "Noir Désir",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Indochine"
+          },
+          {
+            "text": "Noir Désir"
+          },
+          {
+            "text": "Téléphone"
+          },
+          {
+            "text": "Louise Attaque"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 20,
+        "source": {
+          "type": "itunes",
+          "query": "Le Vent nous portera Noir Désir"
+        }
+      },
+      {
+        "id": "tub026",
+        "title": "L'Aventurier",
+        "artist": "Indochine",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "L'Aventurier"
+          },
+          {
+            "text": "3e sexe"
+          },
+          {
+            "text": "J'ai demandé à la lune"
+          },
+          {
+            "text": "Canary Bay"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "L'Aventurier Indochine"
+        }
+      },
+      {
+        "id": "tub027",
+        "title": "Ça (c'est vraiment toi)",
+        "artist": "Téléphone",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Un autre monde"
+          },
+          {
+            "text": "Argent trop cher"
+          },
+          {
+            "text": "Cendrillon"
+          },
+          {
+            "text": "Ça (c'est vraiment toi)"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Ça c'est vraiment toi Téléphone"
+        }
+      },
+      {
+        "id": "tub028",
+        "title": "Je l'aime à mourir",
+        "artist": "Francis Cabrel",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "La Corrida"
+          },
+          {
+            "text": "Je l'aime à mourir"
+          },
+          {
+            "text": "Octobre"
+          },
+          {
+            "text": "Petite Marie"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 20,
+        "source": {
+          "type": "itunes",
+          "query": "Je l'aime à mourir Francis Cabrel"
+        }
+      },
+      {
+        "id": "tub029",
+        "title": "Quand la musique est bonne",
+        "artist": "Jean-Jacques Goldman",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Je te donne"
+          },
+          {
+            "text": "Au bout de mes rêves"
+          },
+          {
+            "text": "Puisque tu pars"
+          },
+          {
+            "text": "Quand la musique est bonne"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Quand la musique est bonne Jean-Jacques Goldman"
+        }
+      },
+      {
+        "id": "tub030",
+        "title": "Là-bas",
+        "artist": "Jean-Jacques Goldman",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Michel Berger"
+          },
+          {
+            "text": "Daniel Balavoine"
+          },
+          {
+            "text": "Jean-Jacques Goldman"
+          },
+          {
+            "text": "Francis Cabrel"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Là-bas Goldman Sirima"
+        }
+      },
+      {
+        "id": "tub031",
+        "title": "SOS d'un terrien en détresse",
+        "artist": "Daniel Balavoine",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "L'Aziza"
+          },
+          {
+            "text": "SOS d'un terrien en détresse"
+          },
+          {
+            "text": "Le Chanteur"
+          },
+          {
+            "text": "Dieu que c'est beau"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 20,
+        "source": {
+          "type": "itunes",
+          "query": "SOS d'un terrien en détresse Balavoine"
+        }
+      },
+      {
+        "id": "tub032",
+        "title": "Gigi l'amoroso",
+        "artist": "Dalida",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Bambino"
+          },
+          {
+            "text": "Paroles, paroles"
+          },
+          {
+            "text": "Gigi l'amoroso"
+          },
+          {
+            "text": "Salma ya salama"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 20,
+        "source": {
+          "type": "itunes",
+          "query": "Gigi l'amoroso Dalida"
+        }
+      },
+      {
+        "id": "tub033",
+        "title": "Santiano",
+        "artist": "Hugues Aufray",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Hasta luego"
+          },
+          {
+            "text": "Céline"
+          },
+          {
+            "text": "Stewball"
+          },
+          {
+            "text": "Santiano"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 20,
+        "source": {
+          "type": "itunes",
+          "query": "Santiano Hugues Aufray"
+        }
+      },
+      {
+        "id": "tub034",
+        "title": "Moi... Lolita",
+        "artist": "Alizée",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Gourmandises"
+          },
+          {
+            "text": "J'ai pas vingt ans"
+          },
+          {
+            "text": "Moi... Lolita"
+          },
+          {
+            "text": "J'en ai marre !"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Moi... Lolita Alizée"
+        }
+      },
+      {
+        "id": "tub035",
+        "title": "Bella",
+        "artist": "Maître Gims",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Bella"
+          },
+          {
+            "text": "Je te pardonne"
+          },
+          {
+            "text": "Zombie"
+          },
+          {
+            "text": "Sapés comme jamais"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Bella Maître Gims"
+        }
+      },
+      {
+        "id": "tub036",
+        "title": "Djadja",
+        "artist": "Aya Nakamura",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Pookie"
+          },
+          {
+            "text": "Djadja"
+          },
+          {
+            "text": "Jolie nana"
+          },
+          {
+            "text": "Copines"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 12,
+        "source": {
+          "type": "itunes",
+          "query": "Djadja Aya Nakamura"
+        }
+      },
+      {
+        "id": "tub037",
+        "title": "Dommage",
+        "artist": "Bigflo & Oli",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Nekfeu"
+          },
+          {
+            "text": "Bigflo & Oli"
+          },
+          {
+            "text": "Black M"
+          },
+          {
+            "text": "Soprano"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Dommage Bigflo & Oli"
+        }
+      },
+      {
+        "id": "tub038",
+        "title": "Balance ton quoi",
+        "artist": "Angèle",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Flou"
+          },
+          {
+            "text": "La Thune"
+          },
+          {
+            "text": "Balance ton quoi"
+          },
+          {
+            "text": "Tout oublier"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Balance ton quoi Angèle"
+        }
+      },
+      {
+        "id": "tub039",
+        "title": "Jour 1",
+        "artist": "Louane",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Avenir"
+          },
+          {
+            "text": "Maman"
+          },
+          {
+            "text": "Je vole"
+          },
+          {
+            "text": "Jour 1"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Jour 1 Louane"
+        }
+      },
+      {
+        "id": "tub040",
+        "title": "Andalouse",
+        "artist": "Kendji Girac",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Me quemo"
+          },
+          {
+            "text": "Andalouse"
+          },
+          {
+            "text": "Color Gitano"
+          },
+          {
+            "text": "Conmigo"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Andalouse Kendji Girac"
+        }
+      },
+      {
+        "id": "tub041",
+        "title": "Saint Claude",
+        "artist": "Christine and the Queens",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Saint Claude"
+          },
+          {
+            "text": "Christine"
+          },
+          {
+            "text": "Tilted"
+          },
+          {
+            "text": "Damn, dis-moi"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Saint Claude Christine and the Queens"
+        }
+      },
+      {
+        "id": "tub042",
+        "title": "Week-end à Rome",
+        "artist": "Étienne Daho",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Tombé pour la France"
+          },
+          {
+            "text": "Week-end à Rome"
+          },
+          {
+            "text": "Le Premier Jour"
+          },
+          {
+            "text": "Des heures hindoues"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Week-end à Rome Étienne Daho"
+        }
+      },
+      {
+        "id": "tub043",
+        "title": "En apesanteur",
+        "artist": "Calogero",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "En apesanteur"
+          },
+          {
+            "text": "Face à la mer"
+          },
+          {
+            "text": "Pomme C"
+          },
+          {
+            "text": "Yalla"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "En apesanteur Calogero"
+        }
+      },
+      {
+        "id": "tub044",
+        "title": "Et moi, et moi, et moi",
+        "artist": "Jacques Dutronc",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Et moi, et moi, et moi"
+          },
+          {
+            "text": "Les Playboys"
+          },
+          {
+            "text": "Les Cactus"
+          },
+          {
+            "text": "J'aime les filles"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 20,
+        "source": {
+          "type": "itunes",
+          "query": "Et moi, et moi, et moi Jacques Dutronc"
+        }
+      },
+      {
+        "id": "tub045",
+        "title": "La Mer",
+        "artist": "Charles Trenet",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "La Mer"
+          },
+          {
+            "text": "Boum !"
+          },
+          {
+            "text": "Douce France"
+          },
+          {
+            "text": "Y'a d'la joie"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 20,
+        "source": {
+          "type": "itunes",
+          "query": "La Mer Charles Trenet"
+        }
+      },
+      {
+        "id": "tub046",
+        "title": "On ira tous au paradis",
+        "artist": "Michel Polnareff",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Lettre à France"
+          },
+          {
+            "text": "Qui a tué grand'maman ?"
+          },
+          {
+            "text": "On ira tous au paradis"
+          },
+          {
+            "text": "Goodbye Marylou"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 20,
+        "source": {
+          "type": "itunes",
+          "query": "On ira tous au paradis Michel Polnareff"
+        }
+      },
+      {
+        "id": "tub047",
+        "title": "Joe le taxi",
+        "artist": "Vanessa Paradis",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Lio"
+          },
+          {
+            "text": "Mylène Farmer"
+          },
+          {
+            "text": "Vanessa Paradis"
+          },
+          {
+            "text": "Alizée"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Joe le taxi Vanessa Paradis"
+        }
       }
     ]
   }

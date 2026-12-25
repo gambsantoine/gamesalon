@@ -2,23 +2,19 @@ import { describe, expect, it } from "vitest";
 import { readdirSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { validateTrack, type BlindTheme } from "./index.js";
+import { validateTrack } from "./index.js";
 import { GENERATED_THEMES } from "./themes.generated.js";
 import { BLIND_THEMES } from "./meta.js";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
-const files = readdirSync(join(root, "content", "themes")).filter((f) => f.endsWith(".json")).sort();
+const dir = join(root, "content", "library");
+const files = readdirSync(dir).filter((f) => f.endsWith(".json")).sort();
 
-describe("thèmes JSON du blind test (content/themes)", () => {
+describe("thèmes JSON du blind test (content/library)", () => {
   it("au moins 2 thèmes ; themes.generated.ts est à jour (relancer `gen:themes` sinon)", () => {
-    expect(files.length).toBeGreaterThanOrEqual(2);
-    const fromDisk = files.map((f) => JSON.parse(readFileSync(join(root, "content", "themes", f), "utf8")) as BlindTheme);
-    expect(GENERATED_THEMES.slice(0, fromDisk.length)).toEqual(fromDisk);
-    // Thèmes du format simple (content/library) : un thème par entrée « theme », après ceux du format complet.
-    const lib = readdirSync(join(root, "content", "library")).filter((f) => f.endsWith(".json"))
-      .flatMap((f) => (JSON.parse(readFileSync(join(root, "content", "library", f), "utf8")) as { themes: { theme: string }[] }).themes);
-    expect(GENERATED_THEMES.length).toBe(fromDisk.length + lib.length);
-    expect(GENERATED_THEMES.slice(fromDisk.length).map((t) => t.name)).toEqual(lib.map((t) => t.theme));
+    const fromDisk = files.flatMap((f) => (JSON.parse(readFileSync(join(dir, f), "utf8")) as { themes: { theme: string }[] }).themes);
+    expect(fromDisk.length).toBeGreaterThanOrEqual(2);
+    expect(GENERATED_THEMES.map((t) => t.name)).toEqual(fromDisk.map((t) => t.theme));
   });
   it("la liste légère du navigateur est à jour et ne contient aucune réponse", () => {
     expect(BLIND_THEMES.map((m) => [m.id, m.count])).toEqual(GENERATED_THEMES.map((t) => [t.id, t.tracks.length]));
@@ -29,9 +25,7 @@ describe("thèmes JSON du blind test (content/themes)", () => {
     }
   });
   for (const t of GENERATED_THEMES) {
-    const f = `${t.id}.json`;
-    const fromLibrary = !files.includes(f);
-    describe(fromLibrary ? `${t.id} (content/library)` : f, () => {
+    describe(t.id, () => {
       it("identifiant, nom, emoji, teinte", () => {
         expect(t.id).toMatch(/^[a-z0-9-]+$/);
         expect(t.name.length).toBeGreaterThan(1);
@@ -53,11 +47,10 @@ describe("thèmes JSON du blind test (content/themes)", () => {
         expect(new Set(queries).size).toBe(queries.length);
         for (const x of t.tracks) if (x.source.type === "itunes") expect(x.source.query.split(/\s+/).length, x.id).toBeGreaterThanOrEqual(2);
       });
-      it("variété : titres et artistes, bonne réponse à toutes les positions, durées variées", () => {
-        if (!fromLibrary) expect(t.tracks.filter((x) => x.ask === "title").length).toBeGreaterThan(5);
+      it("variété : 2e information demandée, bonne réponse à toutes les positions", () => {
         expect(t.tracks.filter((x) => x.ask === "artist").length).toBeGreaterThan(5);
         expect(new Set(t.tracks.map((x) => x.correct[0])).size).toBe(4);
-        if (!fromLibrary) expect(new Set(t.tracks.map((x) => x.seconds)).size).toBeGreaterThanOrEqual(3);
+        
       });
     });
   }

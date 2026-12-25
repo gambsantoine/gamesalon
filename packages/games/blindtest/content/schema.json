@@ -1,39 +1,165 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "Blind test : fichier de musiques (content/library/*.json)",
+  "title": "Blind test : fichier de musiques (content/library/*.json), format unique",
   "type": "object",
-  "required": ["themes"],
+  "required": [
+    "themes"
+  ],
   "properties": {
     "themes": {
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["theme", "musiques"],
+        "required": [
+          "theme",
+          "musiques"
+        ],
         "properties": {
-          "theme": { "type": "string", "description": "Nom du thème (l'identifiant en est déduit)." },
-          "emoji": { "type": "string", "description": "Emoji de la tuile (🎵 par défaut)." },
-          "hue": { "type": "number", "minimum": 0, "maximum": 360, "description": "Teinte de la tuile (automatique par défaut)." },
-          "categorie": { "type": "string", "description": "Catégorie dans laquelle le thème est rangé (ex. « Musique », « Films & séries »)." },
-          "question": { "type": "string", "description": "Question par défaut quand on demande la 2e information (sinon déduite : « De quel film… »)." },
+          "theme": {
+            "type": "string",
+            "description": "Nom du thème (l'identifiant en est déduit)."
+          },
+          "emoji": {
+            "type": "string",
+            "description": "Emoji de la tuile (🎵 par défaut)."
+          },
+          "hue": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 360,
+            "description": "Teinte de la tuile (automatique par défaut)."
+          },
+          "categorie": {
+            "type": "string",
+            "description": "Catégorie dans laquelle le thème est rangé (ex. « Musique », « Films & séries »)."
+          },
+          "question": {
+            "type": "string",
+            "description": "Question par défaut quand on demande la 2e information (sinon déduite : « De quel film… »)."
+          },
           "musiques": {
             "type": "array",
             "items": {
               "type": "object",
-              "required": ["titre", "youtube"],
+              "required": [
+                "titre"
+              ],
               "properties": {
-                "titre": { "type": "string", "description": "Titre du morceau (affiché à la révélation)." },
-                "film": { "type": "string" }, "dessin_anime": { "type": "string" }, "serie": { "type": "string" },
-                "jeu": { "type": "string" }, "album": { "type": "string" }, "artiste": { "type": "string" }, "groupe": { "type": "string" },
-                "youtube": { "type": "string", "description": "Lien YouTube ou identifiant de 11 caractères." },
-                "debut": { "type": ["string", "number"], "description": "Début de l'écoute : 20, \"0:20\" ou \"0:00:20\" (15 s par défaut)." },
-                "duree": { "type": ["string", "number"], "description": "Durée de l'écoute et du chrono, de 5 à 30 s (15 par défaut)." },
-                "refrain": { "type": ["string", "number"], "description": "Position du refrain : l'hôte a le bouton « Aller au refrain »." },
-                "demande": { "enum": ["titre", "info"], "description": "Ce que la question demande : le titre, ou la 2e information (film, série, artiste…). Alterné automatiquement par défaut." },
-                "question": { "type": "string", "maxLength": 80, "description": "Texte de la question (déduit par défaut)." },
-                "reponse": { "type": "string", "maxLength": 30, "description": "Bonne réponse affichée (le titre ou la 2e information par défaut)." },
-                "fausses": { "type": "array", "items": { "type": "string", "maxLength": 30 }, "maxItems": 6, "description": "Mauvaises réponses écrites à la main ; complétées au hasard avec les autres morceaux du thème si moins de 3." }
+                "titre": {
+                  "type": "string",
+                  "description": "Titre du morceau (affiché à la révélation)."
+                },
+                "film": {
+                  "type": "string"
+                },
+                "dessin_anime": {
+                  "type": "string"
+                },
+                "serie": {
+                  "type": "string"
+                },
+                "jeu": {
+                  "type": "string"
+                },
+                "album": {
+                  "type": "string"
+                },
+                "artiste": {
+                  "type": "string"
+                },
+                "groupe": {
+                  "type": "string"
+                },
+                "youtube": {
+                  "type": "string",
+                  "description": "Source : lien YouTube ou identifiant de 11 caractères (une seule source par morceau)."
+                },
+                "debut": {
+                  "type": [
+                    "string",
+                    "number"
+                  ],
+                  "description": "Début de l'écoute : 20, \"0:20\" ou \"0:00:20\" (15 s par défaut)."
+                },
+                "duree": {
+                  "type": [
+                    "string",
+                    "number"
+                  ],
+                  "description": "Durée de l'écoute et du chrono, de 5 à 30 s (15 par défaut)."
+                },
+                "refrain": {
+                  "type": [
+                    "string",
+                    "number"
+                  ],
+                  "description": "Position du refrain : l'hôte a le bouton « Aller au refrain »."
+                },
+                "demande": {
+                  "enum": [
+                    "titre",
+                    "info"
+                  ],
+                  "description": "Ce que la question demande : le titre, ou la 2e information (film, série, artiste…). Alterné automatiquement par défaut."
+                },
+                "question": {
+                  "type": "string",
+                  "maxLength": 80,
+                  "description": "Texte de la question (déduit par défaut)."
+                },
+                "reponse": {
+                  "type": "string",
+                  "maxLength": 30,
+                  "description": "Bonne réponse affichée (le titre ou la 2e information par défaut)."
+                },
+                "fausses": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "maxLength": 30
+                  },
+                  "maxItems": 6,
+                  "description": "Mauvaises réponses écrites à la main ; complétées au hasard avec les autres morceaux du thème si moins de 3."
+                },
+                "itunes": {
+                  "type": "string",
+                  "description": "Source : recherche iTunes « titre artiste » (extrait de 30 s)."
+                },
+                "url": {
+                  "type": "string",
+                  "description": "Source : adresse https d'un fichier audio."
+                },
+                "fichier": {
+                  "type": "string",
+                  "description": "Source : fichier du dossier des musiques (.mp3, .m4a, .ogg)."
+                }
               },
-              "additionalProperties": { "type": "string", "description": "Une 2e information au nom libre (film, serie, artiste, jeu…)." }
+              "additionalProperties": {
+                "type": "string",
+                "description": "Une 2e information au nom libre (film, serie, artiste, jeu…)."
+              },
+              "oneOf": [
+                {
+                  "required": [
+                    "youtube"
+                  ]
+                },
+                {
+                  "required": [
+                    "itunes"
+                  ]
+                },
+                {
+                  "required": [
+                    "url"
+                  ]
+                },
+                {
+                  "required": [
+                    "fichier"
+                  ]
+                }
+              ]
             }
           }
         }
