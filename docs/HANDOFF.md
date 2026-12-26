@@ -35,6 +35,7 @@ Ordre de lecture : fichier local `<DATA_DIR>/music/<id>.m4a` → flux direct yt-
 ## Correctifs du 27/12/2026
 - Blind test : YouTube bloque le client par défaut (« not a bot ») → clients `default,web_embedded,web_music`, format 18 en secours, puis extrait iTunes ; le chrono attend que le son soit prêt (`waitAudio` / évènement `ready`).
 - Hôte-joueur : `view` reçoit le rôle « host » (pas « player ») ; tester `role !== "display" && players.includes(playerId)` dans tout nouveau jeu.
+- `uyw` : présentation du jeu (15 s) puis annonce de chaque manche (phase `intro`). Menu hôte du téléphone complété (`uyw`, `whoismost`). Sons : style « Plateau TV » (autres styles et fond de suspense sur `/dev/sons`).
 - TV `uyw` / `whoismost` : cadre commun `apps/web/src/Stage.tsx`. Spicy : vote pour soi autorisé. QR code agrandi.
 
 ## Points d'attention techniques

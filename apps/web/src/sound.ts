@@ -7,7 +7,7 @@ import { conn, store } from "./net";
  * Un seul AudioContext partagé, créé/repris sur un geste utilisateur (autoplay bloqué sinon) ;
  * sans geste préalable, aucun son n'est tenté.
  */
-import { createMasterBus, scheduleNotes, SOUNDS, type Note, type SoundName } from "./soundSynth";
+import { createMasterBus, PACKS, scheduleNotes, SOUNDS, suspenseLoop, type Note, type PackName, type SoundName } from "./soundSynth";
 export type { SoundName };
 
 // ---- État partagé (muet mémorisé, contexte audio débloqué ?) ------------------------------------------------------
@@ -52,6 +52,15 @@ function play(notes: Note[], delay = 0, rate = 1, vol = 1) {
   if (!ctx || !bus || ctx.state !== "running" || state.muted) return;
   try { scheduleNotes(ctx, bus, notes, ctx.currentTime + delay + 0.02, rate, vol); } catch { /* silence */ }
 }
+/** Page /dev/sons : joue un son d'un autre style, ou le fond sonore proposé (renvoie de quoi l'arrêter). */
+export const previewSound = (pack: PackName, name: SoundName, delay = 0, rate = 1) => play(PACKS[pack][name], delay, rate);
+export function previewLoop(seconds: number): () => void {
+  if (!ctx || !bus || ctx.state !== "running" || state.muted) return () => {};
+  const out = ctx.createGain();
+  out.connect(bus);
+  scheduleNotes(ctx, out, suspenseLoop(seconds), ctx.currentTime + 0.02);
+  return () => out.disconnect();
+}
 /** Deux instances du hook montées en même temps (écran principal + vue de jeu) ne doivent jamais doubler un son. */
 const recent = new Map<string, number>();
 export const playSound = (name: SoundName, delay = 0, rate = 1, vol = 1) => {
@@ -68,7 +77,20 @@ export interface SoundSnap {
 }
 export interface Cue { sound: SoundName; delay: number }
 
+/** Jeux sans « question » : leurs phases sont ramenées à celles du quiz (saisie ou vote = question, résultat = reveal). */
+function partySnap(view: RoomView): SoundSnap | null {
+  const id = view.game?.id;
+  if (id !== "uyw" && id !== "whoismost") return null;
+  const g = view.game!.view as { phase: string; endsAt: number; round?: number; pos?: number; index?: number; voteSeconds?: number } | undefined;
+  if (!g) return null;
+  const phase = g.phase === "write" || g.phase === "vote" ? "question" : g.phase === "results" ? "reveal" : g.phase;
+  const qkey = id === "uyw" ? `r${g.round}${g.pos === undefined ? "" : `.${g.pos}`}` : `q${g.index}`;
+  return { quiz: true, roomPhase: view.phase, qkey, phase, endsAt: g.endsAt, seconds: 0, verdict: "neutral", first: false };
+}
+
 export function snapOf(view: RoomView): SoundSnap {
+  const party = partySnap(view);
+  if (party) return party;
   const kind = view.game?.id === "quiz" ? "quiz" : view.game?.id === "blindtest" ? "blind" : undefined;
   const g = kind ? (view.game!.view as {
     index: number; phase: string; endsAt: number; seconds: number; question: { id: string }; correct?: boolean; gain?: number;

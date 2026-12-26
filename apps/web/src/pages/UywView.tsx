@@ -10,7 +10,7 @@ import { PhoneWait } from "./QuizView";
 
 /** Ce que « Use Your Words » envoie à chaque rôle (voir `uywGame.view`). Les auteurs ne sont connus qu'à la révélation. */
 export interface UywViewData {
-  phase: "write" | "vote" | "reveal" | "done";
+  phase: "intro" | "write" | "vote" | "reveal" | "done";
   round: number; rounds: number; startedAt: number; endsAt: number; writeSeconds: number; maxLen: number;
   totals: Record<string, number>; players: string[];
   // écriture
@@ -37,6 +37,7 @@ const COLORS = ["#3DDCFF", "#FF5C9D"];
 export function uywStatus(view: RoomView): string | null {
   const g = dataOf(view);
   if (!g) return null;
+  if (g.phase === "intro") return fill(tu.introTitle, { n: g.round + 1 });
   if (g.phase === "write") return fill(tu.statusWrite, { n: g.given ?? 0, total: g.expected ?? 0 });
   if (g.phase === "vote") return fill(tu.statusVote, { n: (g.pos ?? 0) + 1, total: g.count ?? 0 });
   if (g.phase === "reveal") return tu.statusReveal;
@@ -49,6 +50,12 @@ function UywTimer({ g, variant }: { g: UywViewData; variant: "ring" | "pill" | "
 }
 
 const roundLabel = (g: UywViewData) => fill(tu.round, { n: g.round + 1, total: g.rounds });
+
+const STEPS = [
+  { n: 1, title: tu.step1, sub: tu.step1Sub, color: "#3DDCFF" },
+  { n: 2, title: tu.step2, sub: tu.step2Sub, color: "#FF5C9D" },
+  { n: 3, title: tu.step3, sub: tu.step3Sub, color: "#FFB43D" },
+];
 
 /** Une saisie : zone de texte, compteur de caractères, bouton Envoyer (anti double-appui). */
 function AnswerForm({ g, task, index }: { g: UywViewData; task: { duel: number; prompt: string; mine: string | null; generated?: boolean }; index: number }) {
@@ -96,7 +103,31 @@ function PhoneUyw({ view, g }: { view: RoomView; g: UywViewData }) {
   const [sent, setSent] = useState<0 | 1 | null>(null); // anti double-appui du vote
   useEffect(() => { setSent(null); }, [g.pos, g.round, g.phase]);
   let body: React.ReactNode, announce = "";
-  if (g.phase === "write") {
+  if (g.phase === "intro" && g.round === 0) {
+    announce = `${tu.gameName}. ${tu.gameTagline}`;
+    body = (
+      <div className="flex flex-1 flex-col justify-center gap-3">
+        <h1 className="m-0 text-center font-display text-4xl font-extrabold text-lime">{tu.gameName}</h1>
+        <p className="m-0 text-center text-lg text-soft">{tu.gameTagline}</p>
+        <ol className="m-0 flex list-none flex-col gap-2.5 p-0">
+          {STEPS.map((s) => (
+            <li key={s.n} className="rounded-[1.25rem] px-4 py-3 text-ink" style={{ background: s.color }}>
+              <p className="m-0 font-display text-xl font-extrabold">{s.n}. {s.title}</p>
+              <p className="m-0 font-bold">{s.sub}</p>
+            </li>
+          ))}
+        </ol>
+      </div>
+    );
+  } else if (g.phase === "intro") {
+    announce = fill(tu.introTitle, { n: g.round + 1 });
+    body = (
+      <div className="flex flex-1 flex-col items-center justify-center gap-3 text-center">
+        <h1 className="m-0 font-display text-5xl font-extrabold text-lime">{announce}</h1>
+        <p className="m-0 text-lg text-soft">{tu.introSub}</p>
+      </div>
+    );
+  } else if (g.phase === "write") {
     const tasks = g.tasks ?? [];
     const allDone = tasks.length > 0 && tasks.every((x) => x.mine !== null);
     announce = allDone ? tu.writeDone : tu.writeTitle;
@@ -208,13 +239,36 @@ function Ranking({ view, g, big }: { view: RoomView; g: UywViewData; big?: boole
 }
 
 function BigUyw({ view, g }: { view: RoomView; g: UywViewData }) {
-  const label = g.phase === "done" ? null : <>{roundLabel(g)}{g.phase !== "write" && ` · ${fill(tu.duel, { n: (g.pos ?? 0) + 1, total: g.count ?? 0 })}`}</>;
-  const sr = <p className="sr-only" role="status" aria-live="polite">{g.phase === "write" ? tu.writeTitle : g.phase === "done" ? tu.finalRanking : g.prompt}</p>;
+  const label = g.phase === "done" ? null : <>{roundLabel(g)}{(g.phase === "vote" || g.phase === "reveal") && ` · ${fill(tu.duel, { n: (g.pos ?? 0) + 1, total: g.count ?? 0 })}`}</>;
+  const sr = <p className="sr-only" role="status" aria-live="polite">{g.phase === "intro" ? fill(tu.introTitle, { n: g.round + 1 }) : g.phase === "write" ? tu.writeTitle : g.phase === "done" ? tu.finalRanking : g.prompt}</p>;
   const ring = g.phase === "done" ? null : <Timer endsAt={g.endsAt} totalMs={Math.max(1, g.endsAt - g.startedAt)} active tone={g.phase === "reveal" ? "passive" : "active"} variant="ring" size={`max(3.5rem, ${u(96)})`} />;
   const title = (text: string, size: number) => <h1 style={{ ...display, margin: 0, maxWidth: u(1100), fontSize: fz(size), lineHeight: 1.08, fontWeight: 800, letterSpacing: "-.02em", overflowWrap: "anywhere" }}>{text}</h1>;
   const counter = (text: string) => <p style={{ ...display, margin: 0, fontSize: fz(34), fontWeight: 800, color: "#C6FF3D" }}>{text}</p>;
   let body: React.ReactNode;
-  if (g.phase === "write") {
+  if (g.phase === "intro" && g.round === 0) {
+    body = (
+      <>
+        <h1 className="pop-in" style={{ ...display, margin: 0, fontSize: fz(110), lineHeight: 1, fontWeight: 800, color: "#C6FF3D" }}>{tu.gameName}</h1>
+        <p style={{ margin: 0, fontSize: fz(36), color: "#C4BCEE" }}>{tu.gameTagline}</p>
+        <ol className="m-0 grid w-full list-none grid-cols-3 p-0" style={{ gap: u(28), maxWidth: u(1180) }}>
+          {STEPS.map((s) => (
+            <li key={s.n} className="text-ink" style={{ background: s.color, borderRadius: u(36), padding: `${u(28)} ${u(24)}` }}>
+              <p style={{ ...display, margin: 0, fontSize: fz(72), lineHeight: 1, fontWeight: 800 }}>{s.n}</p>
+              <p style={{ ...display, margin: `${u(8)} 0`, fontSize: fz(40), fontWeight: 800 }}>{s.title}</p>
+              <p style={{ margin: 0, fontSize: fz(26), fontWeight: 700, lineHeight: 1.3 }}>{s.sub}</p>
+            </li>
+          ))}
+        </ol>
+      </>
+    );
+  } else if (g.phase === "intro") {
+    body = (
+      <>
+        <h1 className="pop-in" style={{ ...display, margin: 0, fontSize: fz(160), lineHeight: 1, fontWeight: 800, color: "#C6FF3D" }}>{fill(tu.introTitle, { n: g.round + 1 })}</h1>
+        <p style={{ margin: 0, maxWidth: u(900), fontSize: fz(40), color: "#C4BCEE" }}>{tu.introSub}</p>
+      </>
+    );
+  } else if (g.phase === "write") {
     const done = new Set(g.doneIds ?? []);
     body = (
       <>
@@ -264,7 +318,7 @@ export function UywView({ view, big }: { view: RoomView; big?: boolean; timerSlo
   if (!big) return <PhoneUyw view={view} g={g} />;
   // Joueur sur grand écran (PC, tablette, distanciel) : il écrit et vote ici, la saisie reprend donc la mise en page téléphone.
   const mustAct = view.you.role !== "display" && ((g.phase === "write" && g.tasks !== undefined) || (g.phase === "vote" && g.isAuthor !== undefined));
-  return mustAct ? <div className="flex min-h-0 w-full max-w-2xl flex-1 flex-col overflow-y-auto"><PhoneUyw view={view} g={g} /></div> : <BigUyw view={view} g={g} />;
+  return mustAct ? <div className="flex min-h-0 w-full max-w-2xl flex-1 flex-col overflow-y-auto pt-10"><PhoneUyw view={view} g={g} /></div> : <BigUyw view={view} g={g} />;
 }
 
 // ---- Réglages avant le lancement (hôte) ----------------------------------------------------------------------------------------------
@@ -306,7 +360,7 @@ export function UywHostControls({ view, wide }: { view: RoomView; wide?: boolean
   const ghost = wide ? "d-ghost" : "btn-ghost px-5 py-3 text-lg", lime = wide ? "d-lime" : "btn-lime px-5 py-3 text-lg";
   const order = wide ? { order: 1 } : undefined;
   const cmd = (name: string) => () => conn.send({ t: "host.cmd", name });
-  const label = g.phase === "write" ? tu.skipWrite : g.phase === "vote" ? tu.skipVote : tu.next;
+  const label = g.phase === "intro" ? tu.introSkip : g.phase === "write" ? tu.skipWrite : g.phase === "vote" ? tu.skipVote : tu.next;
   return (
     <>
       <button type="button" onClick={cmd("skip")} className={lime} style={order}>{label} ›</button>

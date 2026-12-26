@@ -146,6 +146,8 @@ export function Results({ view, big }: { view: RoomView; big?: boolean }) {
   const podiumColor = ["#C6FF3D", "#3DDCFF", "#FFB43D"]; // rang 1, 2, 3 (comme le podium du grand écran)
   const podiumH = ["h-[78%]", "h-[100%]", "h-[58%]"];
   const cell = (first: boolean) => (first ? "bg-lime text-ink" : "bg-panel text-[#F6F3FF]");
+  // « Qui est le plus… ? » ne compte pas de points : pas de classement à zéro.
+  if (view.game?.id === "whoismost") return <p className="m-0 rounded-[1.25rem] bg-card p-4 text-center font-display text-2xl font-extrabold">Partie terminée</p>;
   return (
     <section className={`mx-auto grid w-full content-start ${big ? "h-full max-w-[110rem] grid-cols-[minmax(0,1fr)_minmax(0,.7fr)] gap-[2vmin] text-[clamp(1rem,2.6vmin,2.2rem)]" : "gap-4"}`}>
       <div className="min-w-0">

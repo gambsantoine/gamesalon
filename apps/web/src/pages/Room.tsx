@@ -11,6 +11,8 @@ import { useWakeLock } from "../wakelock";
 import { FullscreenButton } from "../Install";
 import type { QuizViewData } from "./QuizView";
 import type { BlindViewData } from "./BlindTestView";
+import { UywHostControls } from "./UywView";
+import { WhoHostControls } from "./WhoIsMostView";
 import { HostLobbyActions, HostLobbyBody, HostPicker, PhoneLobbyGrid, PhoneNav, type HostStep } from "./PhoneHost";
 
 /** /room/ID : la room en cours. Un appareil n'a qu'une room active ; l'adresse porte le roomId, jamais le code (ROOM-16). */
@@ -165,6 +167,7 @@ export function Room({ id }: { id?: string }) {
       </main>
       {sheet && isHost && playing && (
         <HostSheet quizPhase={view.game?.id === "quiz" ? quizPhase : view.game?.id === "blindtest" ? (blindPhase === "listen" ? "question" : blindPhase) : undefined} blind={view.game?.id === "blindtest"} onClose={() => setSheet(false)}
+          controls={view.game?.id === "whoismost" ? <WhoHostControls view={view} /> : view.game?.id === "uyw" ? <UywHostControls view={view} /> : null}
           onSkip={() => conn.send({ t: "host.cmd", name: "skip" })} onQuit={() => setConfirmQuit(true)} onCloseRoom={() => setConfirmClose(true)} />
       )}
       {confirmClose && (playing || hostLobby) && (
@@ -206,8 +209,8 @@ const sheetIcons = {
 };
 
 /** Options de l'hôte pendant la partie (maquette TelBonneHoteMenu) : feuille du bas, Échap pour fermer, focus rendu au bouton « … ». */
-function HostSheet({ quizPhase, blind, onClose, onSkip, onQuit, onCloseRoom }: {
-  quizPhase?: QuizViewData["phase"]; blind?: boolean; onClose: () => void; onSkip: () => void; onQuit: () => void; onCloseRoom: () => void;
+function HostSheet({ quizPhase, blind, controls, onClose, onSkip, onQuit, onCloseRoom }: {
+  quizPhase?: QuizViewData["phase"]; blind?: boolean; controls?: React.ReactNode; onClose: () => void; onSkip: () => void; onQuit: () => void; onCloseRoom: () => void;
 }) {
   const closeFn = useRef(onClose);
   closeFn.current = onClose;
@@ -250,6 +253,8 @@ function HostSheet({ quizPhase, blind, onClose, onSkip, onQuit, onCloseRoom }: {
           <h2 id="host-sheet-title" className="font-display text-2xl font-extrabold">{t.hostOptions}</h2>
           <button ref={closeRef} type="button" onClick={onClose} aria-label={t.close} className="grid h-11 w-11 place-items-center rounded-full bg-card"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden><path d="M6 6l12 12M18 6L6 18" /></svg></button>
         </div>
+        {/* « Qui est le plus » et « Use Your Words » : leurs propres boutons ; la feuille se ferme après l'action. */}
+        {controls && <div className="grid gap-2" onClick={onClose}>{controls}</div>}
         {skip && item(sheetIcons.skip, skip[0]!, skip[1]!, onSkip)}
         {item(sheetIcons.back, t.quitGameTitle.replace(" ?", ""), t.quitGameSub, onQuit)}
         {item(sheetIcons.power, t.closeRoom, t.closeRoomSub, onCloseRoom, true)}

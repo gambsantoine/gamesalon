@@ -162,7 +162,7 @@ export function WhoIsMostView({ view, big }: { view: RoomView; big?: boolean; ti
   if (!big) return <PhoneWho view={view} g={g} />;
   // Joueur sur grand écran (PC, tablette, distanciel) : il vote ici.
   const mustAct = view.you.role !== "display" && g.phase === "vote" && g.iVoted !== undefined;
-  return mustAct ? <div className="flex min-h-0 w-full max-w-2xl flex-1 flex-col overflow-y-auto"><PhoneWho view={view} g={g} /></div> : <BigWho view={view} g={g} />;
+  return mustAct ? <div className="flex min-h-0 w-full max-w-2xl flex-1 flex-col overflow-y-auto pt-10"><PhoneWho view={view} g={g} /></div> : <BigWho view={view} g={g} />;
 }
 
 // ---- Réglages avant le lancement (hôte) ----------------------------------------------------------------------------------------------

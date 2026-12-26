@@ -87,7 +87,7 @@ function useAudioDeck(g: BlindViewData, enabled: boolean) {
     el.addEventListener("ended", onEnd);
     el.addEventListener("error", onErr);
     el.preload = "auto";
-    el.volume = 1; // plein volume (le réglage système reste au joueur)
+    el.volume = 0.7; // un peu en retrait (le réglage système reste au joueur ; iPhone ignore cette valeur)
     if (!sameLoaded) { el.dataset.src = src; el.src = src; el.load(); }
     return () => {
       live = false;
