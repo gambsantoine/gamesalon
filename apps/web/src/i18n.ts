@@ -231,6 +231,10 @@ export const tw = {
 /** Use Your Words : écris la réponse la plus drôle, le groupe vote. */
 export const tu = {
   gameName: "Use Your Words",
+  stuck: "Je sèche : réponse de l'ordinateur",
+  stuckNote: "Si on vote pour elle, tu ne gagnes que la moitié des points, et ceux qui la choisissent en perdent.",
+  computerTag: "ordinateur",
+  penalized: "Ont voté pour l'ordinateur",
   gameDesc: "Écris ta réponse la plus drôle, le groupe vote.",
   gameDescShort: "Écris, vote, rigole.",
   settings: "Use Your Words : réglages",

@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { Ctx, GameEvent, Player } from "@salon/core";
-import { cleanAnswer, MAX_ANSWER, PROMPTS, REVEAL_MS, VOTE_MS, uywGame as g, type UywState } from "./index.js";
+import { cleanAnswer, COMPUTER_VOTE_PENALTY, DUELS_PER_ROUND, MAX_ANSWER, POOL, PROMPTS, REVEAL_MS, VOTE_MS, uywGame as g, type UywState } from "./index.js";
 
 const ids = ["a", "b", "c", "d", "e"];
 const mk = (n: number): Player[] => ids.slice(0, n).map((id) => ({ playerId: id, pseudo: id.toUpperCase(), avatar: "x" }));
@@ -26,14 +26,15 @@ describe("uyw : contenu", () => {
 });
 
 describe("uyw : saisie", () => {
-  it("chaque joueur reçoit 2 amorces, chaque amorce est donnée à 2 joueurs", () => {
+  it("4 duels par manche quel que soit le nombre de joueurs, deux auteurs distincts par duel, amorces toutes différentes", () => {
     for (const n of [3, 4, 5]) {
       const s = init({}, n);
-      expect(s.duels).toHaveLength(n);
-      for (const p of ids.slice(0, n)) expect(tasksOf(s, p)).toHaveLength(2);
-      for (const d of s.duels) expect(new Set(d.authors).size).toBe(2);
-      expect(new Set(s.duels.map((d) => d.prompt)).size).toBe(n);
+      expect(s.duels).toHaveLength(DUELS_PER_ROUND);
+      for (const d of s.duels) { expect(new Set(d.authors).size).toBe(2); expect(n - 2).toBeGreaterThan(0); }
+      expect(new Set(s.duels.map((d) => d.prompt)).size).toBe(DUELS_PER_ROUND);
+      for (const p of ids.slice(0, n)) expect(tasksOf(s, p).length).toBeGreaterThan(0);
     }
+    expect(init().rounds).toBe(3);
   });
   it("démarre avec son minuteur d'écriture (60 s par défaut, réglable)", () => {
     const s = init();
@@ -73,21 +74,70 @@ describe("uyw : saisie", () => {
     expect(ok.duels[0]!.answers[b]).toBe("autre chose");
     expect((g.view(ok, "player", b) as { rejected: unknown }).rejected).toBeNull();
   });
-  it("tout le monde a écrit → passage immédiat au vote ; sinon le chrono ferme l'écriture", () => {
+  it("tout le monde a écrit → passage immédiat au vote ; au bout du chrono, les absents reçoivent une réponse de l'ordinateur", () => {
     let s = init();
-    const all = fillAll(s);
-    expect(all.phase).toBe("vote");
+    expect(fillAll(s).phase).toBe("vote");
     s = answer(s, s.duels[0]!.authors[0], 0, "seule").state;
     expect(s.phase).toBe("write");
     const t = run(s, ev("timer", "w0"), 61000);
-    expect(t.state.round).toBe(1); // aucun duel complet : manche suivante (3 manches par défaut)
+    expect(t.state.phase).toBe("vote");
+    expect(t.state.queue).toHaveLength(DUELS_PER_ROUND); // plus aucun duel sauté
+    const d0 = t.state.duels[0]!;
+    expect(d0.generated[d0.authors[0]]).toBeUndefined(); // celui qui a écrit garde sa réponse
+    expect(d0.answers[d0.authors[0]]).toBe("seule");
+    expect(d0.generated[d0.authors[1]]).toBe(true);
+    expect(POOL).toContain(d0.answers[d0.authors[1]]);
   });
-  it("duels incomplets exclus du vote ; aucun duel complet → manche suivante", () => {
-    const s = init({ rounds: 2 });
-    const t = run(s, ev("timer", "w0"), 61000);
-    expect(t.state.phase).toBe("write");
-    expect(t.state.round).toBe(1);
-    expect(t.effects).toContainEqual({ type: "timer", id: "w1", endsAt: 61000 + 60000 });
+});
+
+describe("uyw : réponse de l'ordinateur", () => {
+  it("le joueur qui sèche reçoit une réponse du pool, une seule fois, jamais celle de l'adversaire", () => {
+    const s = init({ pool: ["Alpha", "Beta"] });
+    const [a, b] = s.duels[0]!.authors;
+    const one = run(s, ev("player", "computer", a, { duel: 0 })).state;
+    expect(["Alpha", "Beta"]).toContain(one.duels[0]!.answers[a]);
+    expect(one.duels[0]!.generated[a]).toBe(true);
+    expect((g.view(one, "player", a) as { tasks: { duel: number; mine: string; generated: boolean }[] }).tasks.find((t) => t.duel === 0)).toMatchObject({ generated: true });
+    expect(run(one, ev("player", "computer", a, { duel: 0 })).state).toBe(one); // déjà répondu
+    const two = run(one, ev("player", "computer", b, { duel: 0 })).state;
+    expect(two.duels[0]!.answers[b]).not.toBe(two.duels[0]!.answers[a]);
+    expect(run(s, ev("player", "computer", "zzz", { duel: 0 })).state).toBe(s);
+    expect(run(s, ev("host", "computer")).state).toBe(s);
+  });
+  it("barème : l'auteur de la réponse de l'ordinateur gagne la moitié ; chaque votant de cette réponse perd 500", () => {
+    let s = init({ pool: ["Alpha", "Beta"] }, 5);
+    const [a, b] = s.duels[0]!.authors;
+    s = answer(s, a, 0, "Humaine").state;
+    s = run(s, ev("player", "computer", b, { duel: 0 })).state;
+    s = fillAll(s);
+    // les 4 duels sont complets : vote du duel 0 ; les 3 votants choisissent la réponse de l'ordinateur (b)
+    const idx = s.queue[0]!;
+    const voters = ids.slice(0, 5).filter((x) => !s.duels[idx]!.authors.includes(x));
+    const pos = s.duels[idx]!.authors.indexOf(b) as 0 | 1;
+    s = { ...s, points: Object.fromEntries(voters.map((v) => [v, 2000])) };
+    for (const v of voters) s = run(s, ev("player", "vote", v, { choice: pos })).state;
+    expect(s.phase).toBe("reveal");
+    expect(s.duels[idx]!.generated[b]).toBe(true);
+    // unanimité : 1000 + 500 = 1500, moitié pour l'ordinateur = 750 ; l'auteur humain n'a rien
+    expect(s.points[b]).toBe(750);
+    expect(s.points[a] ?? 0).toBe(0);
+    for (const v of voters) expect(s.points[v]).toBe(2000 - COMPUTER_VOTE_PENALTY);
+    const view = g.view(s, "display") as { reveal: { playerId: string; generated: boolean }[]; penalties: { playerId: string; points: number }[] };
+    expect(view.reveal.find((r) => r.playerId === b)!.generated).toBe(true);
+    expect(view.penalties).toEqual(voters.map((v) => ({ playerId: v, points: -COMPUTER_VOTE_PENALTY })).sort((x, y) => 0));
+  });
+  it("voter pour une réponse humaine ne coûte rien ; le score ne descend jamais sous 0", () => {
+    let s = init({ pool: ["Alpha", "Beta"] }, 5);
+    const [a, b] = s.duels[0]!.authors;
+    s = run(answer(s, a, 0, "Humaine").state, ev("player", "computer", b, { duel: 0 })).state;
+    s = fillAll(s);
+    const idx = s.queue[0]!;
+    const voters = ids.slice(0, 5).filter((x) => !s.duels[idx]!.authors.includes(x));
+    const hum = s.duels[idx]!.authors.indexOf(a) as 0 | 1;
+    for (const v of voters) s = run(s, ev("player", "vote", v, { choice: hum })).state;
+    expect(s.points[a]).toBe(1500);
+    for (const v of voters) expect(s.points[v] ?? 0).toBe(0);
+    expect(Object.values(g.scores!(s)).every((x) => x >= 0)).toBe(true);
   });
 });
 
@@ -228,12 +278,11 @@ describe("uyw : manches, hôte, reprise", () => {
   });
   it("l'hôte peut passer l'écriture, le vote, la révélation, ou terminer", () => {
     let s = init();
-    s = answer(s, s.duels[0]!.authors[0], 0, "a").state;
-    s = answer(s, s.duels[0]!.authors[1], 0, "b").state;
-    s = run(s, ev("host", "skip")).state;
+    s = run(s, ev("host", "skip")).state; // les réponses manquantes viennent du pool
     expect(s.phase).toBe("vote");
     s = run(s, ev("host", "skip")).state;
     expect(s.phase).toBe("reveal");
+    for (let k = 0; k < 2 * DUELS_PER_ROUND - 2; k++) s = run(s, ev("host", "skip")).state; // les 3 autres duels (vote + révélation)
     s = run(s, ev("host", "skip")).state;
     expect(s.phase).toBe("write");
     expect(s.round).toBe(1);

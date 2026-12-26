@@ -3,6 +3,8 @@ import bank from "../content/prompts.json";
 
 /** Banque d'amorces (français, tout public). */
 export const PROMPTS: string[] = bank.prompts;
+/** Réponses « de l'ordinateur » (côté admin : à compléter dans content/prompts.json, clé `pool`). Tirées au hasard quand un joueur sèche ou n'écrit rien. */
+export const POOL: string[] = bank.pool;
 
 export const MIN_PLAYERS = 3;
 export const MAX_ANSWER = 80;
@@ -15,12 +17,19 @@ export const VOTE_MS = 20000;
 export const REVEAL_MS = 7000;
 export const BASE_POINTS = 1000;
 export const UNANIMITY_BONUS = 500;
+/** Duels (questions) par manche : fixe, quel que soit le nombre de joueurs. */
+export const DUELS_PER_ROUND = 4;
+/** Réponse de l'ordinateur : son « auteur » ne gagne que la moitié des points ; chaque joueur qui vote pour elle perd la moitié d'une bonne réponse. */
+export const COMPUTER_SHARE = 0.5;
+export const COMPUTER_VOTE_PENALTY = BASE_POINTS / 2;
 
 export interface UywConfig {
   rounds?: number;
   writeSeconds?: number;
   /** Banque alternative (tests uniquement : le serveur retire cette option des lancements client). */
   prompts?: string[];
+  /** Pool de réponses de l'ordinateur alternatif (tests uniquement). */
+  pool?: string[];
 }
 
 export interface UywDuel {
@@ -32,6 +41,10 @@ export interface UywDuel {
   votes: Record<string, 0 | 1>;
   points: [number, number];
   bonus: boolean;
+  /** Auteurs dont la réponse vient du pool de l'ordinateur (bouton « je sèche » ou temps écoulé). */
+  generated: Record<string, boolean>;
+  /** Points perdus par les votants de la réponse de l'ordinateur. */
+  penalty: Record<string, number>;
 }
 
 export type UywPhase = "write" | "vote" | "reveal" | "done";
@@ -42,6 +55,7 @@ export interface UywState {
   round: number;
   writeSeconds: number;
   bank: string[];
+  pool: string[];
   players: string[];
   used: string[];
   duels: UywDuel[];
@@ -90,20 +104,28 @@ function takePrompt(s: UywState, used: string[], random: () => number): string {
   return q;
 }
 
-/** Une manche : les joueurs en anneau, chaque duel oppose deux voisins → chacun écrit exactement 2 réponses. */
+/** Une manche : 4 duels. Les joueurs, mélangés, passent à tour de rôle deux par deux (3 joueurs minimum : un duel a toujours au moins un votant). */
 function openWrite(s: UywState, ctx: Ctx, round: number): { state: UywState; effects: Effect[] } {
   const order = shuffle(s.players, ctx.random);
   const used = [...s.used];
-  const duels: UywDuel[] = order.map((p, i) => {
-    const a = p, b = order[(i + 1) % order.length]!;
+  const duels: UywDuel[] = Array.from({ length: DUELS_PER_ROUND }, (_, i) => {
+    const a = order[(2 * i) % order.length]!, b = order[(2 * i + 1) % order.length]!;
     const authors: [string, string] = ctx.random() < 0.5 ? [a, b] : [b, a];
-    return { prompt: takePrompt(s, used, ctx.random), authors, answers: {}, votes: {}, points: [0, 0] as [number, number], bonus: false };
+    return { prompt: takePrompt(s, used, ctx.random), authors, answers: {}, votes: {}, points: [0, 0] as [number, number], bonus: false, generated: {}, penalty: {} };
   }).filter((d) => d.authors[0] !== d.authors[1]);
   const endsAt = ctx.now + s.writeSeconds * 1000;
   return {
     state: { ...s, phase: "write", round, duels, used, queue: [], pos: 0, rejected: {}, startedAt: ctx.now, endsAt },
     effects: [{ type: "timer", id: wId(round), endsAt }],
   };
+}
+
+/** Réponse tirée dans le pool : jamais la même (à la casse près) que celle de l'adversaire. */
+function computerAnswer(s: UywState, d: UywDuel, random: () => number): string {
+  const taken = Object.values(d.answers).map(sameKey);
+  const free = s.pool.filter((x) => !taken.includes(sameKey(x)));
+  const from = free.length > 0 ? free : s.pool;
+  return from[Math.min(from.length - 1, Math.floor(random() * from.length))]!;
 }
 
 function finish(s: UywState, cancel: string[]): { state: UywState; effects: Effect[] } {
@@ -124,7 +146,13 @@ function openVote(s: UywState, ctx: Ctx, pos: number, cancel: string[]): { state
   };
 }
 
-function closeWrite(s: UywState, ctx: Ctx): { state: UywState; effects: Effect[] } {
+function closeWrite(s0: UywState, ctx: Ctx): { state: UywState; effects: Effect[] } {
+  // Temps écoulé : celui qui n'a rien écrit reçoit une réponse de l'ordinateur (plus aucun duel sauté).
+  const s: UywState = { ...s0, duels: s0.duels.map((d) => {
+    const answers = { ...d.answers }, generated = { ...d.generated };
+    for (const a of d.authors) if (answers[a] === undefined) { answers[a] = computerAnswer(s0, { ...d, answers }, ctx.random); generated[a] = true; }
+    return { ...d, answers, generated };
+  }) };
   const queue = s.duels.map((d, i) => ({ d, i })).filter(({ d }) => d.authors.every((a) => d.answers[a] !== undefined) && voters(s, d).length > 0).map(({ i }) => i);
   const next = { ...s, queue };
   const cancel = [wId(s.round)];
@@ -138,10 +166,15 @@ function closeVote(s: UywState, ctx: Ctx): { state: UywState; effects: Effect[] 
   const n0 = cast.filter((v) => v === 0).length, n1 = cast.length - n0;
   const pts = (n: number) => (cast.length > 0 ? Math.round((BASE_POINTS * n) / cast.length) : 0);
   const bonus = cast.length >= 2 && (n0 === 0 || n1 === 0);
-  const points: [number, number] = [pts(n0) + (bonus && n0 > 0 ? UNANIMITY_BONUS : 0), pts(n1) + (bonus && n1 > 0 ? UNANIMITY_BONUS : 0)];
+  const raw: [number, number] = [pts(n0) + (bonus && n0 > 0 ? UNANIMITY_BONUS : 0), pts(n1) + (bonus && n1 > 0 ? UNANIMITY_BONUS : 0)];
+  // Réponse de l'ordinateur : son « auteur » ne touche que la moitié ; ceux qui ont voté pour elle perdent la moitié d'une bonne réponse.
+  const points: [number, number] = [0, 1].map((k) => Math.round(raw[k]! * (d.generated[d.authors[k]!] ? COMPUTER_SHARE : 1))) as [number, number];
+  const penalty: Record<string, number> = {};
+  for (const [voter, v] of Object.entries(d.votes)) if (d.generated[d.authors[v]!]) penalty[voter] = COMPUTER_VOTE_PENALTY;
   const total = { ...s.points };
   d.authors.forEach((a, k) => { total[a] = (total[a] ?? 0) + points[k]!; });
-  const duels = s.duels.map((x, i) => (i === idx ? { ...x, points, bonus } : x));
+  for (const [voter, lost] of Object.entries(penalty)) total[voter] = Math.max(0, (total[voter] ?? 0) - lost);
+  const duels = s.duels.map((x, i) => (i === idx ? { ...x, points, bonus, penalty } : x));
   const endsAt = ctx.now + REVEAL_MS;
   return {
     state: { ...s, phase: "reveal", duels, points: total, startedAt: ctx.now, endsAt },
@@ -169,7 +202,7 @@ export const uywGame: GameModule<UywConfig | undefined, UywState> = {
     const writeSeconds = WRITE_CHOICES.includes(config?.writeSeconds as 45) ? config!.writeSeconds! : DEFAULT_WRITE_SECONDS;
     const custom = Array.isArray(config?.prompts) ? config!.prompts.filter((p) => typeof p === "string" && p.trim()) : [];
     const base: UywState = {
-      phase: "write", rounds, round: 0, writeSeconds, bank: custom.length > 0 ? custom : PROMPTS, players: players.map((p) => p.playerId),
+      phase: "write", rounds, round: 0, writeSeconds, bank: custom.length > 0 ? custom : PROMPTS, pool: Array.isArray(config?.pool) && config!.pool.length > 0 ? config!.pool : POOL, players: players.map((p) => p.playerId),
       used: [], duels: [], queue: [], pos: 0, rejected: {}, points: {}, startedAt: ctx.now, endsAt: 0, finished: false,
     };
     return openWrite(base, ctx, 0).state;
@@ -206,6 +239,19 @@ export const uywGame: GameModule<UywConfig | undefined, UywState> = {
         if (d.answers[other] !== undefined && sameKey(d.answers[other]!) === sameKey(text)) return reject("dup");
         const { [pid]: _gone, ...rejected } = state.rejected;
         const duels = state.duels.map((x, k) => (k === i ? { ...x, answers: { ...x.answers, [pid]: text } } : x));
+        const next = { ...state, duels, rejected };
+        const complete = duels.every((x) => x.authors.every((a) => x.answers[a] !== undefined));
+        return complete ? closeWrite(next, ctx) : { state: next, effects: [] };
+      }
+
+      if (event.name === "computer" && state.phase === "write") {
+        const i = data.duel;
+        if (typeof i !== "number" || !Number.isInteger(i)) return none;
+        const d = state.duels[i];
+        if (!d || !d.authors.includes(pid) || d.answers[pid] !== undefined) return none;
+        const text = computerAnswer(state, d, ctx.random);
+        const { [pid]: _gone, ...rejected } = state.rejected;
+        const duels = state.duels.map((x, k) => (k === i ? { ...x, answers: { ...x.answers, [pid]: text }, generated: { ...x.generated, [pid]: true } } : x));
         const next = { ...state, duels, rejected };
         const complete = duels.every((x) => x.authors.every((a) => x.answers[a] !== undefined));
         return complete ? closeWrite(next, ctx) : { state: next, effects: [] };
@@ -250,7 +296,7 @@ export const uywGame: GameModule<UywConfig | undefined, UywState> = {
       const common = { ...base, expected, given, doneIds: finishedIds };
       if (role !== "player") return common;
       // Un joueur ne voit que ses propres amorces et ses propres réponses.
-      const tasks = state.duels.flatMap((d, i) => (playerId && d.authors.includes(playerId) ? [{ duel: i, prompt: d.prompt, mine: d.answers[playerId] ?? null }] : []));
+      const tasks = state.duels.flatMap((d, i) => (playerId && d.authors.includes(playerId) ? [{ duel: i, prompt: d.prompt, mine: d.answers[playerId] ?? null, generated: !!d.generated[playerId] }] : []));
       return { ...common, tasks, rejected: playerId ? state.rejected[playerId] ?? null : null };
     }
     if (state.phase === "vote" || state.phase === "reveal") {
@@ -267,7 +313,8 @@ export const uywGame: GameModule<UywConfig | undefined, UywState> = {
       const counts = [0, 1].map((k) => Object.values(d.votes).filter((v) => v === k).length);
       return {
         ...head, bonus: d.bonus,
-        reveal: d.authors.map((a, k) => ({ playerId: a, text: d.answers[a]!, votes: counts[k]!, points: d.points[k]! })),
+        reveal: d.authors.map((a, k) => ({ playerId: a, text: d.answers[a]!, votes: counts[k]!, points: d.points[k]!, generated: !!d.generated[a] })),
+        penalties: Object.entries(d.penalty).map(([playerId, points]) => ({ playerId, points: -points })),
       };
     }
     // Fin de partie : classement.

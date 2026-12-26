@@ -13,12 +13,12 @@ export interface UywViewData {
   totals: Record<string, number>; players: string[];
   // écriture
   expected?: number; given?: number; doneIds?: string[];
-  tasks?: { duel: number; prompt: string; mine: string | null }[];
+  tasks?: { duel: number; prompt: string; mine: string | null; generated?: boolean }[];
   rejected?: { duel: number; reason: "dup" | "empty"; n: number } | null;
   // vote / révélation
   pos?: number; count?: number; prompt?: string; eligible?: number; voted?: number;
   answers?: string[]; isAuthor?: boolean; iVoted?: boolean; myChoice?: 0 | 1 | null; votedIds?: string[];
-  bonus?: boolean; reveal?: { playerId: string; text: string; votes: number; points: number }[];
+  bonus?: boolean; reveal?: { playerId: string; text: string; votes: number; points: number; generated?: boolean }[]; penalties?: { playerId: string; points: number }[];
   ranking?: { playerId: string; points: number }[];
 }
 
@@ -49,7 +49,7 @@ function UywTimer({ g, variant }: { g: UywViewData; variant: "ring" | "pill" | "
 const roundLabel = (g: UywViewData) => fill(tu.round, { n: g.round + 1, total: g.rounds });
 
 /** Une saisie : zone de texte, compteur de caractères, bouton Envoyer (anti double-appui). */
-function AnswerForm({ g, task, index }: { g: UywViewData; task: { duel: number; prompt: string; mine: string | null }; index: number }) {
+function AnswerForm({ g, task, index }: { g: UywViewData; task: { duel: number; prompt: string; mine: string | null; generated?: boolean }; index: number }) {
   const [text, setText] = useState("");
   const [sending, setSending] = useState(false);
   const rej = g.rejected && g.rejected.duel === task.duel ? g.rejected : null;
@@ -69,7 +69,7 @@ function AnswerForm({ g, task, index }: { g: UywViewData; task: { duel: number; 
       <p className="m-0 text-sm font-bold text-soft">{index + 1}/2</p>
       <h2 id={`${id}-q`} className="m-0 break-words font-display text-[clamp(1.15rem,3.6dvh,1.5rem)] font-extrabold leading-[1.15]">{task.prompt}</h2>
       {done ? (
-        <p className="m-0 flex min-h-11 items-center gap-2 rounded-xl bg-panel px-3 py-2 font-bold text-lime" role="status"><span aria-hidden>✓</span><span className="min-w-0 break-words text-[#F6F3FF]">{task.mine}</span><span className="sr-only">{tu.sent}</span></p>
+        <p className="m-0 flex min-h-11 items-center gap-2 rounded-xl bg-panel px-3 py-2 font-bold text-lime" role="status"><span aria-hidden>✓</span><span className="min-w-0 break-words text-[#F6F3FF]">{task.mine}</span>{task.generated && <span className="shrink-0 rounded-full bg-violet px-2 py-0.5 text-xs font-extrabold text-white">🤖 {tu.computerTag}</span>}<span className="sr-only">{tu.sent}</span></p>
       ) : (
         <>
           <textarea id={id} value={text} maxLength={g.maxLen} rows={2} enterKeyHint="send" autoComplete="off" aria-label={task.prompt} aria-describedby={`${id}-c`} aria-invalid={!!rej}
@@ -80,6 +80,8 @@ function AnswerForm({ g, task, index }: { g: UywViewData; task: { duel: number; 
             <span id={`${id}-c`} className={`text-sm font-bold ${left <= 10 ? "text-amber" : "text-soft"}`} aria-live="polite">{fill(tu.charsLeft, { n: left })}</span>
             <button type="button" className="btn-lime min-h-11 px-6 py-2 text-lg" disabled={sending || !text.trim()} aria-busy={sending} onClick={send}>{tu.send}</button>
           </div>
+          <button type="button" className="btn-ghost min-h-11 self-start px-4 py-2 text-base" disabled={sending} onClick={() => { setSending(true); buzz(); setTimeout(() => setSending(false), 4000); conn.send({ t: "play.act", name: "computer", data: { duel: task.duel } }); }}>🤖 {tu.stuck}</button>
+          <p className="m-0 text-xs text-soft">{tu.stuckNote}</p>
           {rej && <p role="alert" className="m-0 text-sm font-bold text-pink">{rej.reason === "dup" ? tu.rejectDup : tu.rejectEmpty}</p>}
         </>
       )}
@@ -167,13 +169,18 @@ function RevealList({ view, g, big }: { view: RoomView; g: UywViewData; big?: bo
             <p className="m-0 break-words font-display font-extrabold leading-tight" style={{ ...display, fontSize: big ? "clamp(1.4rem,4.2vh,3.2rem)" : "1.3rem", overflowWrap: "anywhere" }}>{r.text}</p>
             <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
               <Avatar seed={p?.avatar ?? r.playerId} size={big ? 56 : 36} />
-              <span className="min-w-0 flex-1 truncate font-bold" style={{ fontSize: big ? "clamp(1.1rem,3vh,2.2rem)" : "1.05rem" }}>{p?.pseudo ?? "?"}{r.playerId === view.you.playerId && <span className="ml-2 text-soft">({tu.you})</span>}</span>
+              <span className="min-w-0 flex-1 truncate font-bold" style={{ fontSize: big ? "clamp(1.1rem,3vh,2.2rem)" : "1.05rem" }}>{p?.pseudo ?? "?"}{r.playerId === view.you.playerId && <span className="ml-2 text-soft">({tu.you})</span>}{r.generated && <span className="ml-2 rounded-full bg-violet px-2 py-0.5 text-xs font-extrabold text-white">🤖 {tu.computerTag}</span>}</span>
               <span className="font-bold text-soft" style={{ fontSize: big ? "clamp(1rem,2.8vh,2rem)" : "1rem" }}>{votesLabel(r.votes)}</span>
               <span className="font-display font-extrabold text-lime" style={{ ...display, fontSize: big ? "clamp(1.2rem,3.4vh,2.6rem)" : "1.2rem" }}>{fill(tu.points, { n: r.points })}</span>
             </div>
           </li>
         );
       })}
+      {(g.penalties ?? []).length > 0 && (
+        <li className="list-none text-center font-bold text-pink" style={{ fontSize: big ? "clamp(1rem,2.8vh,2rem)" : "1rem" }}>
+          🤖 {tu.penalized} : {(g.penalties ?? []).map((x) => `${nameOf(view, x.playerId)?.pseudo ?? "?"} (${x.points})`).join(", ")}
+        </li>
+      )}
       {g.bonus && <li className="list-none text-center font-display font-extrabold text-amber" style={{ ...display, fontSize: big ? "clamp(1.1rem,3vh,2.2rem)" : "1.1rem" }}>★ {tu.unanimity}</li>}
     </ul>
   );
