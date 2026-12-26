@@ -121,7 +121,9 @@ function takePrompt(s: UywState, used: string[], random: () => number): string {
 function openRound(s: UywState, ctx: Ctx, round: number): { state: UywState; effects: Effect[] } {
   const order = shuffle(s.players, ctx.random);
   const used = [...s.used];
-  const duels: UywDuel[] = Array.from({ length: DUELS_PER_ROUND }, (_, i) => {
+  // Au-delà de 8 joueurs, on ajoute des duels : chacun doit écrire à chaque manche.
+  const count = Math.max(DUELS_PER_ROUND, Math.ceil(s.players.length / 2));
+  const duels: UywDuel[] = Array.from({ length: count }, (_, i) => {
     const a = order[(2 * i) % order.length]!, b = order[(2 * i + 1) % order.length]!;
     const authors: [string, string] = ctx.random() < 0.5 ? [a, b] : [b, a];
     return { prompt: takePrompt(s, used, ctx.random), authors, answers: {}, votes: {}, points: [0, 0] as [number, number], bonus: false, generated: {}, penalty: {} };
@@ -220,6 +222,7 @@ const timerFor = (s: UywState): Effect[] => {
 
 export const uywGame: GameModule<UywConfig | undefined, UywState> = {
   id: "uyw",
+  hostPlays: true,
 
   initialState(config, players: Player[], ctx) {
     const rounds = ROUND_CHOICES.includes(config?.rounds as 1) ? config!.rounds! : DEFAULT_ROUNDS;

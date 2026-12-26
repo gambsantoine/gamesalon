@@ -264,6 +264,7 @@ function HostWizard({ view, quiz, onClose, phone }: { view: RoomView; quiz: Retu
   const box = useDialog<HTMLElement>(onClose);
   const blind = useBlindOptions();
   const who = useWhoOptions();
+  const groupSize = view.players.length + (view.mode === "host" ? 1 : 0); // dans ces jeux, l'hôte joue aussi
   const uyw = useUywOptions();
   const isBlind = pick === "blindtest", isWho = pick === "whoismost", isUyw = pick === "uyw";
   const skipClear = useChoosing(step === 1 ? "game" : "theme", isBlind ? `bt:${blind.themeId}` : quiz.themeId);
@@ -303,10 +304,10 @@ function HostWizard({ view, quiz, onClose, phone }: { view: RoomView; quiz: Retu
         ) : (
           <>
             <h2 id="wiz-title" className="font-display text-3xl font-extrabold sm:text-4xl">{isBlind ? tb.settings : isUyw ? tu.settings : isWho ? tw.settings : "Quiz : réglages"}</h2>
-            {isUyw ? <UywSetup o={uyw} players={view.players.length} /> : isWho ? <WhoSetup o={who} players={view.players.length} /> : isBlind ? <BlindSetup o={blind} /> : phone ? <QuizSetup o={quiz} /> : <QuizSettings o={quiz} />}
+            {isUyw ? <UywSetup o={uyw} players={groupSize} /> : isWho ? <WhoSetup o={who} players={groupSize} /> : isBlind ? <BlindSetup o={blind} /> : phone ? <QuizSetup o={quiz} /> : <QuizSettings o={quiz} />}
             <div className="flex flex-wrap justify-between gap-3">
               <button type="button" onClick={() => setStep(1)} className="btn-ghost px-7 text-lg">‹ Retour</button>
-              <button type="button" onClick={launch} disabled={(isWho || isUyw) && view.players.length < 3} className="btn-lime px-10 py-3 text-[1.4rem]">{isBlind ? `${tb.launch} ›` : isUyw ? `${tu.launch} ›` : isWho ? `${tw.launch} ›` : "Lancer le quiz ›"}</button>
+              <button type="button" onClick={launch} disabled={(isWho || isUyw) && groupSize < 3} className="btn-lime px-10 py-3 text-[1.4rem]">{isBlind ? `${tb.launch} ›` : isUyw ? `${tu.launch} ›` : isWho ? `${tw.launch} ›` : "Lancer le quiz ›"}</button>
             </div>
           </>
         )}
@@ -385,6 +386,7 @@ function WideWizard({ view, quiz, onClose }: { view: RoomView; quiz: ReturnType<
   const who = useWhoOptions();
   const uyw = useUywOptions();
   const isBlind = pick === "blindtest", isWho = pick === "whoismost", isUyw = pick === "uyw";
+  const groupSize = view.players.length + (view.mode === "host" ? 1 : 0); // dans ces jeux, l'hôte joue aussi
   const skipClear = useChoosing(step === 1 ? "game" : "theme", isBlind ? `bt:${blind.themeId}` : quiz.themeId); // l'écran principal suit l'assistant
   const first = useRef(true);
   useEffect(() => {
@@ -441,10 +443,10 @@ function WideWizard({ view, quiz, onClose }: { view: RoomView; quiz: ReturnType<
         )}
         {step === 2 && (
           <>
-            {isUyw ? <><h2 id="wiz-title" tabIndex={-1} style={{ ...display, margin: 0, fontSize: fz(40), fontWeight: 800, outline: "none" }}>{tu.settings}</h2><UywSetup o={uyw} players={view.players.length} /></> : isWho ? <><h2 id="wiz-title" tabIndex={-1} style={{ ...display, margin: 0, fontSize: fz(40), fontWeight: 800, outline: "none" }}>{tw.chooseMode}</h2><WhoSetup o={who} players={view.players.length} /></> : isBlind ? <ThemeStep o={blind} blind /> : <ThemeStep o={quiz} />}
+            {isUyw ? <><h2 id="wiz-title" tabIndex={-1} style={{ ...display, margin: 0, fontSize: fz(40), fontWeight: 800, outline: "none" }}>{tu.settings}</h2><UywSetup o={uyw} players={groupSize} /></> : isWho ? <><h2 id="wiz-title" tabIndex={-1} style={{ ...display, margin: 0, fontSize: fz(40), fontWeight: 800, outline: "none" }}>{tw.chooseMode}</h2><WhoSetup o={who} players={groupSize} /></> : isBlind ? <ThemeStep o={blind} blind /> : <ThemeStep o={quiz} />}
             <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: u(12), flex: "none" }}>
               <button type="button" onClick={() => setStep(1)} className="d-ghost">‹ Retour</button>
-              <button type="button" disabled={(isWho || isUyw) && view.players.length < 3} onClick={() => (isBlind || isWho || isUyw ? launch() : setStep(3))} className="d-lime" style={primary}>{isBlind ? `${tb.launch} ›` : isUyw ? `${tu.launch} ›` : isWho ? `${tw.launch} ›` : `Sélectionner ${themeName} ›`}</button>
+              <button type="button" disabled={(isWho || isUyw) && groupSize < 3} onClick={() => (isBlind || isWho || isUyw ? launch() : setStep(3))} className="d-lime" style={primary}>{isBlind ? `${tb.launch} ›` : isUyw ? `${tu.launch} ›` : isWho ? `${tw.launch} ›` : `Sélectionner ${themeName} ›`}</button>
             </div>
           </>
         )}

@@ -102,6 +102,7 @@ function closeVote(s: WhoState, ctx: Ctx): { state: WhoState; effects: Effect[] 
 
 export const whoIsMostGame: GameModule<WhoConfig | undefined, WhoState> = {
   id: "whoismost",
+  hostPlays: true,
 
   initialState(config, players: Player[], ctx) {
     const mode: WhoMode = config?.mode && MODES.includes(config.mode) ? config.mode : "normal";

@@ -29,6 +29,8 @@ export interface GameEvent {
 /** Un jeu : logique pure, aucune connaissance du réseau ni de la base. */
 export interface GameModule<Config = unknown, State = unknown> {
   id: string;
+  /** L'hôte joue aussi en mode « host » (jeux de groupe) ; sinon il n'y est qu'animateur. */
+  hostPlays?: boolean;
   initialState(config: Config, players: Player[], ctx: Ctx): State;
   /** Effets à exécuter dès le lancement (ex. minuteur de la première question). */
   start?(state: State, ctx: Ctx): Effect[];

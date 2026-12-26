@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import type { RoomView } from "@salon/core";
 import { conn } from "../net";
 import { tw } from "../i18n";
@@ -24,6 +24,8 @@ const display: React.CSSProperties = { fontFamily: "'Bricolage Grotesque', syste
 const MEDAL = ["#FFD23D", "#C9D1E8", "#E49B5B"];
 const nameOf = (view: RoomView, id: string) => view.players.find((p) => p.playerId === id);
 const votesLabel = (n: number) => (n === 1 ? tw.votesOne : tw.votesMany).replace("{n}", String(n));
+/** Au-delà, les tuiles ne tiennent plus sur un téléphone : liste déroulante. */
+const SELECT_ABOVE = 6;
 const buzz = (ms = 25) => { try { navigator.vibrate?.(ms); } catch { /* non supporté */ } };
 
 /** Texte d'état (barre du bas de l'écran principal, annonces). */
@@ -68,6 +70,10 @@ function PhoneWho({ view, g }: { view: RoomView; g: WhoViewData }) {
   const isPlayer = g.iVoted !== undefined;
   const [sent, setSent] = useState<string | null>(null); // anti double-appui
   const open = isPlayer && g.phase === "vote" && !g.iVoted && !sent;
+  const [choice, setChoice] = useState("");
+  // Nouvelle question sur le même écran : on repart de zéro.
+  useEffect(() => { setSent(null); setChoice(""); }, [g.index]);
+  const targets = g.candidates.filter((id) => g.selfVote || id !== me);
   const counter = `${tw.question} ${g.index + 1}`;
   const pickTarget = (id: string) => {
     if (!open) return;
@@ -91,12 +97,24 @@ function PhoneWho({ view, g }: { view: RoomView; g: WhoViewData }) {
         <p className="font-bold">{tw.waitVotes.replace("{n}", String(g.voted)).replace("{total}", String(g.total))}</p>
       </div>
     );
+  } else if (g.candidates.length > SELECT_ABOVE) {
+    body = (
+      <div className="flex flex-col gap-3">
+        <label htmlFor="who-target" className="text-sm text-soft">{tw.voteFor}</label>
+        <select id="who-target" value={choice} onChange={(e) => setChoice(e.target.value)} className="min-h-14 w-full rounded-[1.1rem] border-2 border-line2 bg-card px-3 text-lg font-bold text-[#F6F3FF] outline-none focus:border-lime">
+          <option value="" disabled>{tw.choose}</option>
+          {targets.map((id) => <option key={id} value={id}>{nameOf(view, id)?.pseudo ?? "?"}{id === me ? ` (${tw.you})` : ""}</option>)}
+        </select>
+        {choice && <span className="self-center"><Avatar seed={nameOf(view, choice)?.avatar ?? choice} size={96} /></span>}
+        <button type="button" disabled={!open || !choice} onClick={() => pickTarget(choice)} className="btn-lime min-h-14 px-6 py-3 text-xl">{tw.confirmVote}</button>
+      </div>
+    );
   } else {
     body = (
       <>
         <p className="text-sm text-soft">{tw.voteFor}</p>
         <div className="grid min-h-0 flex-1 auto-rows-min grid-cols-2 content-start gap-[clamp(.4rem,1.6dvh,.9rem)] overflow-y-auto p-1" role="group" aria-label={tw.voteFor}>
-          {g.candidates.filter((id) => g.selfVote || id !== me).map((id) => {
+          {targets.map((id) => {
             const p = nameOf(view, id);
             return (
               <button key={id} type="button" disabled={!open} onClick={() => pickTarget(id)} className="flex min-h-[3.75rem] items-center gap-2.5 rounded-[1.1rem] bg-card px-2.5 py-2 text-left font-bold active:scale-[.98] disabled:opacity-50">

@@ -213,6 +213,8 @@ export const tw = {
   minPlayers: "Il faut au moins 3 joueurs pour jouer.",
   launch: "Lancer",
   voteFor: "Vote pour la personne qui correspond le mieux",
+  choose: "Choisis un joueur…",
+  confirmVote: "Voter",
   voted: "Vote envoyé !",
   votedSub: "Les votes restent anonymes. Résultats dans un instant…",
   waitVotes: "{n}/{total} ont voté",

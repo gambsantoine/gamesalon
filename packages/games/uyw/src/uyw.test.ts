@@ -351,3 +351,11 @@ describe("uyw : annonce de manche", () => {
     expect(run(s, ev("host", "skip"), 2000).state.phase).toBe("write");
   });
 });
+
+describe("uyw : tout le monde joue", () => {
+  it("chaque joueur a au moins une amorce à chaque manche, même à 12", () => {
+    const players = Array.from({ length: 12 }, (_, i) => ({ playerId: `p${i}`, pseudo: `P${i}`, avatar: "x" }));
+    const s = g.initialState({}, players, ctx(1000));
+    expect(new Set(s.duels.flatMap((d) => d.authors)).size).toBe(12);
+  });
+});
