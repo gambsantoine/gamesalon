@@ -35,7 +35,7 @@ const pidOf = (deviceId: string) => createHash("sha256").update(deviceId).digest
 function sanitizeOptions(o: unknown): unknown {
   if (!o || typeof o !== "object" || Array.isArray(o)) return undefined;
   // `selfPlay` et `tokenSeed` (blind test) ne viennent jamais d'un client : le serveur les pose lui-même au lancement.
-  const { themes: _ignored, selfPlay: _s, tokenSeed: _t, ...rest } = o as Record<string, unknown>;
+  const { themes: _ignored, prompts: _p, selfPlay: _s, tokenSeed: _t, ...rest } = o as Record<string, unknown>;
   return rest;
 }
 

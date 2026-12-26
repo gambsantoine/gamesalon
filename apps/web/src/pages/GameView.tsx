@@ -5,12 +5,14 @@ import { Avatar, Crown } from "../avatar";
 import { QuizView } from "./QuizView";
 import { BlindTestView } from "./BlindTestView";
 import { WhoIsMostView } from "./WhoIsMostView";
+import { UywView } from "./UywView";
 
 /** Vue du jeu `demo`. Chaque jeu futur fournira DisplayView / HostView / PlayerView. */
 export function GameView({ view, big, timerSlot }: { view: RoomView; big?: boolean; timerSlot?: HTMLElement | null }) {
   if (view.game?.id === "quiz") return <QuizView view={view} big={big} timerSlot={timerSlot} />;
   if (view.game?.id === "blindtest") return <BlindTestView view={view} big={big} timerSlot={timerSlot} />;
   if (view.game?.id === "whoismost") return <WhoIsMostView view={view} big={big} timerSlot={timerSlot} />;
+  if (view.game?.id === "uyw") return <UywView view={view} big={big} timerSlot={timerSlot} />;
   const g = view.game?.view as { round: number; rounds: number; buzzed: string | null; secret?: number; canBuzz?: boolean } | undefined;
   if (!g) return null;
   const name = (id: string | null) => view.players.find((p) => p.playerId === id)?.pseudo ?? "—";

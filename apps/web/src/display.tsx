@@ -15,6 +15,7 @@ import { ConfirmModal } from "./Modal";
 import { BLIND_THEMES } from "@salon/game-blindtest/meta";
 import { blindStatus } from "./pages/BlindTestView";
 import { whoStatus } from "./pages/WhoIsMostView";
+import { uywStatus } from "./pages/UywView";
 
 /**
  * Grand écran (TV, Host, Distanciel sur ordinateur/tablette) : mise en page des maquettes exprimée en « u ».
@@ -37,7 +38,7 @@ function unitPx(tv: boolean): number {
 }
 
 /** Noms affichables des jeux ; un jeu inconnu s'affiche par son identifiant. */
-const GAME_LABELS: Record<string, string> = { demo: "Démo buzz", quiz: "Quiz", blindtest: "Blind test", whoismost: "Qui est le plus…" };
+const GAME_LABELS: Record<string, string> = { demo: "Démo buzz", quiz: "Quiz", blindtest: "Blind test", whoismost: "Qui est le plus…", uyw: "Use Your Words" };
 export const gameLabel = (id: string) => GAME_LABELS[id] ?? id;
 
 function useQr(url: string, width: number) {
@@ -603,6 +604,7 @@ export function StageRoom({ view, status, children }: { view: RoomView; status: 
   let left: ReactNode;
   if (view.phase === "playing" && blind) left = (view.game?.view as { phase?: string } | undefined)?.phase === "reveal" ? "Extrait suivant : l’hôte décide" : blindStatus(view);
   else if (view.phase === "playing" && view.game?.id === "whoismost") left = whoStatus(view);
+  else if (view.phase === "playing" && view.game?.id === "uyw") left = uywStatus(view);
   else if (view.phase === "playing" && quiz && g) {
     const st = quizStatus(view);
     left = g.phase === "question" ? <Answered view={view} g={g} /> : st;

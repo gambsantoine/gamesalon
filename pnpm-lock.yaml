@@ -199,6 +199,9 @@ importers:
       '@salon/game-quiz':
         specifier: workspace:*
         version: link:../../packages/games/quiz
+      '@salon/game-uyw':
+        specifier: workspace:*
+        version: link:../../packages/games/uyw
       '@salon/game-whoismost':
         specifier: workspace:*
         version: link:../../packages/games/whoismost
@@ -230,6 +233,9 @@ importers:
       '@salon/game-quiz':
         specifier: workspace:*
         version: link:../../packages/games/quiz
+      '@salon/game-uyw':
+        specifier: workspace:*
+        version: link:../../packages/games/uyw
       '@salon/game-whoismost':
         specifier: workspace:*
         version: link:../../packages/games/whoismost
@@ -284,6 +290,12 @@ importers:
         version: link:../../core
 
   packages/games/quiz:
+    dependencies:
+      '@salon/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/games/uyw:
     dependencies:
       '@salon/core':
         specifier: workspace:*
