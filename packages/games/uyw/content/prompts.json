@@ -1,165 +1,984 @@
 {
   "prompts": [
-    "La pire excuse pour arriver en retard au travail : …",
-    "Le titre du prochain film d'horreur avec ton prénom : …",
-    "Ce qu'il ne faut jamais dire à un premier rendez-vous : …",
-    "Le nom d'un restaurant qui ne ferait jamais faillite : …",
-    "Le slogan d'un dentiste très honnête : …",
-    "La chose la plus bizarre à trouver dans un sac à main : …",
-    "Ce que ton chat pense vraiment de toi : …",
-    "Le pire cadeau d'anniversaire possible : …",
-    "Le super-pouvoir le plus inutile du monde : …",
-    "Un conseil de vie donné par ton grand-père après trois verres : …",
-    "Le nom de ton futur groupe de rock : …",
-    "Ce qu'on entend à 3 h du matin dans un appartement hanté : …",
-    "La phrase la plus gênante à dire à une réunion en visio : …",
-    "Le pire nom pour un bébé : …",
-    "Ce que le Père Noël fait pendant les 364 autres jours : …",
-    "Une bonne raison d'annuler une soirée à la dernière minute : …",
-    "Le nom du pire parfum du monde : …",
-    "Ce qu'il ne faut jamais crier dans un ascenseur : …",
-    "La première phrase de ton autobiographie : …",
-    "Le menu du pire fast-food de l'histoire : …",
-    "Ce que dit un poisson rouge quand il se fait vider son bocal : …",
-    "Un sport olympique qui devrait absolument exister : …",
-    "Ce que cache vraiment ton voisin dans son garage : …",
-    "La vraie raison pour laquelle le dinosaure a disparu : …",
-    "Le pire mot de passe possible : …",
-    "Ce que tu dirais en gagnant au loto devant ton patron : …",
-    "Le métier le plus inutile du monde : …",
-    "Un truc qu'on ne devrait jamais mettre dans une pizza : …",
-    "Le nom d'une application qui n'a aucune chance de réussir : …",
-    "Ce que pense le Wi-Fi quand personne ne l'utilise : …",
-    "Le pire thème pour un mariage : …",
-    "Le dernier message que tu voudrais envoyer à la mauvaise personne : …",
-    "Un nouveau parfum de glace que personne ne demande : …",
-    "Ce que dit la mamie quand on arrive les mains vides : …",
-    "La pire chose à entendre de la part d'un pilote d'avion : …",
-    "Le titre d'un documentaire sur ta vie : …",
-    "Ce que fait ton frigo quand tu dors : …",
-    "Une règle absurde que tu imposerais dans ta maison : …",
-    "Le pire endroit pour se réveiller : …",
-    "Le message d'erreur le plus honnête d'un ordinateur : …",
-    "Ce que les moutons comptent quand ils n'arrivent pas à dormir : …",
-    "Un mauvais nom pour un chien de garde : …",
-    "Le pire déguisement pour une soirée d'Halloween : …",
-    "Une annonce qu'on ne voudrait jamais entendre dans le train : …",
-    "Ce que le GPS pense de ton sens de l'orientation : …",
-    "Le talent caché que tu aimerais avoir : …",
-    "Une excuse pour ne pas faire la vaisselle : …",
-    "Le nom de la pire boîte de nuit du monde : …",
-    "Ce que dit un fantôme quand il rate son entrée : …",
-    "La pire chose à écrire sur un gâteau d'anniversaire : …",
-    "Ce que ton réveil dit vraiment chaque matin : …",
-    "Une très mauvaise idée de start-up : …",
-    "La phrase qui gâche n'importe quel repas de famille : …",
-    "Ce que le soleil dit à la lune en la croisant : …",
-    "Le pire conseil de ton coiffeur : …",
-    "Une chose qu'on regrette toujours d'avoir mise dans une valise : …",
-    "Le titre de la chanson la plus triste du monde, qui parle de pâtes : …",
-    "Ce que tu trouves sous ton lit après dix ans : …",
-    "Le pire moment pour éternuer : …",
-    "Le slogan d'une marque de chaussettes dépareillées : …",
-    "Ce que crie un pirate qui a le mal de mer : …",
-    "Le nom du super-héros qui ne sait faire que la cuisine : …",
-    "La raison officielle pour laquelle tu n'as pas fait tes devoirs : …",
-    "Un petit détail qui prouve que ton colocataire est un extraterrestre : …",
-    "Le pire sujet de conversation à un enterrement de vie de garçon ou de jeune fille : …",
-    "Ce que tu dirais pour te faire passer pour quelqu'un de très intelligent : …",
-    "Le premier mot prononcé par un robot qui devient vivant : …",
-    "Une loi complètement absurde qui devrait exister : …",
-    "Ce que le boulanger murmure à ses baguettes la nuit : …",
-    "Le titre d'un film avec un acteur principal qui a peur des légumes : …",
-    "Le pire sort qu'une fée pourrait te jeter : …",
-    "Ce qu'on ne devrait jamais dire à son coach sportif : …",
-    "Une chose qui rend n'importe quelle journée parfaite : …",
-    "Le nom du pire héros de conte de fées : …",
-    "Ce que dit un pigeon qui vient de se faire voler son pain : …",
-    "La notice la plus étrange jamais trouvée dans un meuble en kit : …",
-    "Ce qu'il y a vraiment dans le plat mystère de la cantine : …",
-    "Le pire thème pour une chambre d'enfant : …",
-    "La meilleure réplique pour finir une dispute : …",
-    "Ce que dit la machine à café à 7 h 59 un lundi : …",
-    "Un mot inventé qui devrait entrer dans le dictionnaire : …",
-    "La recette secrète du cocktail « Le Lundi matin » : …",
-    "La pire chose à faire pendant un film au cinéma : …",
-    "Ce que tes chaussettes disent quand tu les perds dans la machine : …",
-    "Le titre du livre le plus ennuyeux du monde : …",
-    "Une très mauvaise raison de démissionner : …",
-    "La phrase de drague la plus catastrophique de l'histoire : …",
-    "Ce que le facteur pense en voyant ton courrier : …",
-    "Le prochain objet connecté dont personne n'a besoin : …",
-    "Le slogan d'une marque de papier toilette de luxe : …",
-    "Ce que tu murmurerais à un extraterrestre pour qu'il nous épargne : …",
-    "Le pire moment pour que ton téléphone sonne : …",
-    "Une qualité qu'on devrait mettre sur un CV mais qu'on n'ose pas : …",
-    "Ce que fait ton animal de compagnie quand tu pars en vacances : …",
-    "Le nom d'un parc d'attractions installé dans un supermarché : …",
-    "Ce que le magicien a raté pendant son pire tour : …",
-    "Une phrase interdite pendant un jeu de société : …",
-    "Le jouet qui devrait être retiré de la vente immédiatement : …"
-  ],
-  "pool": [
-    "Mon cousin Kevin, évidemment",
-    "Un pigeon avec un costume",
-    "Trois baguettes et un destin",
-    "Michel, comme d'habitude",
-    "Une licorne au chômage",
-    "Le voisin du dessus",
-    "Ma grand-mère en trottinette",
-    "Un canard très professionnel",
-    "Du fromage, beaucoup de fromage",
-    "Un ninja fatigué",
-    "Mon chat, mais en pire",
-    "Une raclette à 4 h du matin",
-    "Gérard, il sait pourquoi",
-    "Un dinosaure en télétravail",
-    "Une crêpe qui a mal tourné",
-    "Le Père Noël en juillet",
-    "Une chaussette solitaire",
-    "Un hamster qui fait de la politique",
-    "Ma belle-mère, sans hésiter",
-    "Une tondeuse à gazon cosmique",
-    "Un perroquet qui dit tout",
-    "Le wifi du voisin",
-    "Un oignon qui pleure",
-    "Papi après trois verres",
-    "Une sirène à la piscine municipale",
-    "Un escargot pressé",
-    "Des chaussettes dans les tongs",
-    "Un clown à la banque",
-    "Le chien qui a tout vu",
-    "Un pirate allergique à la mer",
-    "Une patate très sûre d'elle",
-    "Mon ex, bien sûr",
-    "Un astronaute perdu à Carrefour",
-    "Une ola dans l'ascenseur",
-    "Un GPS vexé",
-    "Le livreur, il sait tout",
-    "Une pizza ananas en deuil",
-    "Un robot qui pleure de rire",
-    "Maman, qui a tout deviné",
-    "Un yéti en vacances",
-    "Un bout de scotch collé partout",
-    "Un moustique en costard",
-    "Une mamie hacker",
-    "Un ours qui fait du yoga",
-    "Le boulanger du coin",
-    "Une limace très rapide",
-    "Un flamant rose à vélo",
-    "Mon voisin qui chante faux",
-    "Un cactus qui fait des câlins",
-    "La machine à café en grève",
-    "Un fantôme sans drap",
-    "Une tortue au casino",
-    "Un plombier philosophe",
-    "Le chat de la voisine",
-    "Une banane en colère",
-    "Un cow-boy en trottinette",
-    "Mon boss, mais avec une perruque",
-    "Un kangourou au supermarché",
-    "Des poules sur un trampoline",
-    "Un vampire végétarien",
-    "Une chaise qui parle"
+    {
+      "q": "La pire excuse pour arriver en retard au travail : …",
+      "pool": [
+        "Ma licorne était en grève",
+        "J'ai croisé un cygne agressif",
+        "Mon réveil a démissionné",
+        "Un ninja m'a pris mon vélo",
+        "J'attendais que le feu devienne bleu"
+      ]
+    },
+    {
+      "q": "Le titre du prochain film d'horreur avec ton prénom : …",
+      "pool": [
+        "Prénom contre la Chose du frigo",
+        "Le Retour du Prénom maudit",
+        "Prénom 2 : la vengeance du voisin",
+        "La nuit des Prénoms vivants",
+        "Prénom et le Tupperware oublié"
+      ]
+    },
+    {
+      "q": "Ce qu'il ne faut jamais dire à un premier rendez-vous : …",
+      "pool": [
+        "Ma mère t'adore déjà",
+        "J'ai gardé mon ex dans le coffre",
+        "Tu me rappelles mon chien",
+        "On partage la note, même mon café",
+        "J'ai déjà choisi le prénom des enfants"
+      ]
+    },
+    {
+      "q": "Le nom d'un restaurant qui ne ferait jamais faillite : …",
+      "pool": [
+        "Chez Gérard, tout est offert",
+        "Le Poulet Qui Pleure",
+        "La Patate Éternelle",
+        "Chez Mamie Raclette",
+        "L'Assiette Sans Fond"
+      ]
+    },
+    {
+      "q": "Le slogan d'un dentiste très honnête : …",
+      "pool": [
+        "Ça fera un peu mal. Beaucoup mal, en fait.",
+        "Nos caries, vos économies",
+        "Souriez, on vous prend tout",
+        "Nous aussi, on a peur du fauteuil",
+        "Moins cher qu'un ticket de loto"
+      ]
+    },
+    {
+      "q": "La chose la plus bizarre à trouver dans un sac à main : …",
+      "pool": [
+        "Un hamster en costume",
+        "Trois clés d'une voiture inconnue",
+        "Un sandwich de la semaine dernière",
+        "Une dent qui n'est pas la mienne",
+        "Un petit pot de moutarde en colère"
+      ]
+    },
+    {
+      "q": "Ce que ton chat pense vraiment de toi : …",
+      "pool": [
+        "Tu m'as pris mon fauteuil, je note tout",
+        "Il est gentil, mais il sent le thon",
+        "Quand tu pars, je règne enfin",
+        "Pourquoi il marche sans moi ?",
+        "Encore des croquettes ? Sérieusement ?"
+      ]
+    },
+    {
+      "q": "Le pire cadeau d'anniversaire possible : …",
+      "pool": [
+        "Un abonnement à vie à la déchetterie",
+        "Une chaussette. Une seule.",
+        "Un cours de rire collectif",
+        "Des ongles en kit",
+        "Un coupon pour un câlin de mon voisin"
+      ]
+    },
+    {
+      "q": "Le super-pouvoir le plus inutile du monde : …",
+      "pool": [
+        "Parler aux pigeons",
+        "Sentir quand le pain est rassis",
+        "Changer la couleur de ses chaussettes",
+        "Faire pousser un seul poil",
+        "Deviner l'heure à 3 minutes près"
+      ]
+    },
+    {
+      "q": "Un conseil de vie donné par ton grand-père après trois verres : …",
+      "pool": [
+        "Mon petit, n'épouse jamais une raclette",
+        "Ne fais jamais confiance à un canard",
+        "Le secret, c'est les chaussettes de laine",
+        "J'ai vu le Père Noël, il avait des dettes",
+        "Il faut toujours garder un cornichon en poche"
+      ]
+    },
+    {
+      "q": "Le nom de ton futur groupe de rock : …",
+      "pool": [
+        "Les Chaussettes Mouillées",
+        "Michel et les Tongs",
+        "Kevin Poney",
+        "Les Fromages de l'Apocalypse",
+        "Pigeon Fatigué"
+      ]
+    },
+    {
+      "q": "Ce qu'on entend à 3 h du matin dans un appartement hanté : …",
+      "pool": [
+        "Gérard, c'est toi qui as pris mon steak ?",
+        "Un aspirateur qui chante du Céline Dion",
+        "Quelqu'un qui demande le wifi",
+        "Un chat qui parle trop",
+        "Des pas... sur le plafond du frigo"
+      ]
+    },
+    {
+      "q": "La phrase la plus gênante à dire à une réunion en visio : …",
+      "pool": [
+        "Désolé, j'ai cru que mon micro était coupé",
+        "Je ne suis pas en pyjama… enfin, plus",
+        "Quelqu'un a vu ma tête ? Elle a bougé",
+        "Je dois y aller, mon poulet est en feu",
+        "On m'entend ? On m'entend ?"
+      ]
+    },
+    {
+      "q": "Le pire nom pour un bébé : …",
+      "pool": [
+        "Kevin 2",
+        "Sandwich",
+        "Wifi",
+        "Pierre-Jean-Jacques-Albert",
+        "Poubelle"
+      ]
+    },
+    {
+      "q": "Ce que le Père Noël fait pendant les 364 autres jours : …",
+      "pool": [
+        "Il fait la sieste, il fait la sieste, il fait la sieste",
+        "Il paie ses impôts, comme tout le monde",
+        "Il perd ses clés dans la neige",
+        "Il fait du yoga avec un renne",
+        "Il regarde des tutos de ski"
+      ]
+    },
+    {
+      "q": "Une bonne raison d'annuler une soirée à la dernière minute : …",
+      "pool": [
+        "Mon poisson fait sa dépression",
+        "J'ai oublié que j'étais invité chez moi",
+        "Mon pantalon a pris la fuite",
+        "Il pleut dans mon salon",
+        "Mon voisin fait une expo de casseroles"
+      ]
+    },
+    {
+      "q": "Le nom du pire parfum du monde : …",
+      "pool": [
+        "Eau de Chaussette",
+        "Parfum d'Oignon d'Hiver",
+        "Nuit de Poubelle",
+        "Fromage Noir",
+        "Ça Sent le Lundi"
+      ]
+    },
+    {
+      "q": "Ce qu'il ne faut jamais crier dans un ascenseur : …",
+      "pool": [
+        "Au feu, j'ai oublié mon sandwich !",
+        "Je suis le roi du monde, de l'étage 3",
+        "C'est moi, j'ai fait le bruit",
+        "Qui a pris mon étage ?",
+        "Je suis un ascenseur, maman !"
+      ]
+    },
+    {
+      "q": "La première phrase de ton autobiographie : …",
+      "pool": [
+        "Tout a commencé par une baguette oubliée.",
+        "Ma première dent était déjà méchante.",
+        "Je suis né un mardi, c'est dire.",
+        "À trois ans, j'ai vendu mon doudou.",
+        "Le chat m'avait prévenu."
+      ]
+    },
+    {
+      "q": "Le menu du pire fast-food de l'histoire : …",
+      "pool": [
+        "Burger Surprise, Frites Tristes, Soda Tiède",
+        "Nuggets de nuggets, sauce regret",
+        "Menu Chaussette, boisson du lundi",
+        "Hot-dog sans pain, avec remords",
+        "Le Fish & Fish, sans fish"
+      ]
+    },
+    {
+      "q": "Ce que dit un poisson rouge quand il se fait vider son bocal : …",
+      "pool": [
+        "Pourquoi c'est toujours moi la nouvelle déco ?",
+        "Qui a mis Michel au Karaoké ?",
+        "Je revendique mon eau de lune",
+        "Rendez-moi mon sable !",
+        "Mon château fait 3 cm, c'est un scandale"
+      ]
+    },
+    {
+      "q": "Un sport olympique qui devrait absolument exister : …",
+      "pool": [
+        "Le saut de haie avec un caddie",
+        "Le lancer de croissant",
+        "Le sprint en tongs",
+        "Le curling avec des cookies",
+        "Le yoga qui fait du bruit"
+      ]
+    },
+    {
+      "q": "Ce que cache vraiment ton voisin dans son garage : …",
+      "pool": [
+        "Un tracteur en secret",
+        "Quarante-deux chats",
+        "Le trésor de Gérard",
+        "Une raclette géante",
+        "Un cours de claquettes illégal"
+      ]
+    },
+    {
+      "q": "La vraie raison pour laquelle le dinosaure a disparu : …",
+      "pool": [
+        "Un énorme rhume, et personne n'a rien dit",
+        "Il faisait trop chaud, c'était la sieste",
+        "Le dîner de Gérard",
+        "Ils n'avaient pas de wifi",
+        "Ils ont voulu fuir le dentiste"
+      ]
+    },
+    {
+      "q": "Le pire mot de passe possible : …",
+      "pool": [
+        "123456, mais en pire",
+        "MonChatSeNommeMichel",
+        "Password",
+        "MotDePasse (avec majuscule)",
+        "Le prénom de mon ex"
+      ]
+    },
+    {
+      "q": "Ce que tu dirais en gagnant au loto devant ton patron : …",
+      "pool": [
+        "Enfin ! Je démissionne et j'offre un fondue à tout le monde",
+        "Je viens de gagner, mais je reste, j'adore la photocopieuse",
+        "Surprise : j'ai gagné, je vous laisse ma plante",
+        "Je te laisse, je vais acheter une île",
+        "Je démissionne, tchao Gérard !"
+      ]
+    },
+    {
+      "q": "Le métier le plus inutile du monde : …",
+      "pool": [
+        "Contrôleur de bruits de chaussettes",
+        "Goûteur de fromage mort",
+        "Compteur de pigeons",
+        "Éleveur de gouttes d'eau",
+        "Tailleur de sandwich"
+      ]
+    },
+    {
+      "q": "Un truc qu'on ne devrait jamais mettre dans une pizza : …",
+      "pool": [
+        "Des céréales au chocolat",
+        "Un petit cactus",
+        "Du savon",
+        "Des chaussettes, bien sûr",
+        "Un peu de colle"
+      ]
+    },
+    {
+      "q": "Le nom d'une application qui n'a aucune chance de réussir : …",
+      "pool": [
+        "Wif-Friend",
+        "Pigeon Partage",
+        "Selfie des Chaussettes",
+        "Miamdoc",
+        "Appli-Cactus"
+      ]
+    },
+    {
+      "q": "Ce que pense le Wi-Fi quand personne ne l'utilise : …",
+      "pool": [
+        "Je me sens seul. Quelqu'un ? Allô ?",
+        "Je dors, mais mes oreilles restent ouvertes",
+        "Je compte les box des voisins",
+        "Je fais la sieste avec mon modem",
+        "Qui a débranché mon ami ?"
+      ]
+    },
+    {
+      "q": "Le pire thème pour un mariage : …",
+      "pool": [
+        "Tout en caoutchouc",
+        "Le Cirque du Soleil, mais en chaussettes",
+        "Le Moyen-Âge mais avec des trottinettes",
+        "La Raclette Party",
+        "Sous-marin jaune et poney"
+      ]
+    },
+    {
+      "q": "Le dernier message que tu voudrais envoyer à la mauvaise personne : …",
+      "pool": [
+        "Tu viens ? J'ai déjà bu ton vin.",
+        "Je t'aime, j'attends mon fromage",
+        "Salut, c'est ta sœur… je me suis trompé",
+        "J'ai mis mon pantalon à l'envers, pardon",
+        "Je ne sais pas qui tu es, mais j'ai ton chat"
+      ]
+    },
+    {
+      "q": "Un nouveau parfum de glace que personne ne demande : …",
+      "pool": [
+        "Cornichon-vanille",
+        "Raclette fondue",
+        "Chaussette au caramel",
+        "Sardine-chocolat",
+        "Poireau Sensation"
+      ]
+    },
+    {
+      "q": "Ce que dit la mamie quand on arrive les mains vides : …",
+      "pool": [
+        "Des mains vides ? Encore !",
+        "Même pas un petit gâteau ?",
+        "J'avais pourtant dit : surtout, ne viens pas les mains vides",
+        "Heureusement que le chat est là",
+        "C'est ton cœur, ça compte, mais non"
+      ]
+    },
+    {
+      "q": "La pire chose à entendre de la part d'un pilote d'avion : …",
+      "pool": [
+        "Mesdames et messieurs, je crois que j'ai oublié les freins.",
+        "Notre vol, et mon sandwich, sont en retard",
+        "Il y a un bouton rouge, qui l'a touché ?",
+        "Ne regardez pas par la fenêtre, surtout",
+        "J'ai laissé mon GPS chez mon beau-frère"
+      ]
+    },
+    {
+      "q": "Le titre d'un documentaire sur ta vie : …",
+      "pool": [
+        "Un type qui perd ses clés",
+        "La vie secrète de ma chaussette",
+        "Mauvais, mais gentil",
+        "Le Grand Retard",
+        "Super Gérard, héros du lundi"
+      ]
+    },
+    {
+      "q": "Ce que fait ton frigo quand tu dors : …",
+      "pool": [
+        "Il ronronne, il ouvre ses portes, il juge",
+        "Il fait la fête avec les petits pois",
+        "Il complote avec le congélateur",
+        "Il rêve qu'il est un frigo américain",
+        "Il compte mes yaourts"
+      ]
+    },
+    {
+      "q": "Une règle absurde que tu imposerais dans ta maison : …",
+      "pool": [
+        "Interdit de dire bonjour avant midi",
+        "Tous les repas se prennent debout",
+        "Le canapé appartient au chat",
+        "On parle uniquement en chuchotant",
+        "Chaussettes obligatoires aux oreilles"
+      ]
+    },
+    {
+      "q": "Le pire endroit pour se réveiller : …",
+      "pool": [
+        "Dans le coffre de la voiture d'un autre",
+        "Sur une chaise de camping, sur un balcon",
+        "Dans un manège en panne",
+        "Sous un pont, avec des canards",
+        "Dans la sacoche de mon voisin"
+      ]
+    },
+    {
+      "q": "Le message d'erreur le plus honnête d'un ordinateur : …",
+      "pool": [
+        "Erreur : trop de pigeons dans ta vie",
+        "Tu as encore ouvert 47 onglets, courage",
+        "Veuillez insérer un câlin",
+        "Erreur 404 : motivation introuvable",
+        "Erreur 500 : je suis fatigué, pas toi ?"
+      ]
+    },
+    {
+      "q": "Ce que les moutons comptent quand ils n'arrivent pas à dormir : …",
+      "pool": [
+        "Des brebis qui font du yoga",
+        "Les factures de laine",
+        "Des clés de voiture",
+        "Les coups de téléphone de Kevin",
+        "Leurs vacances d'été"
+      ]
+    },
+    {
+      "q": "Un mauvais nom pour un chien de garde : …",
+      "pool": [
+        "Croquette",
+        "Monsieur Câlin",
+        "Sandwich 3000",
+        "Gérard le Sage",
+        "Mini Pitbull"
+      ]
+    },
+    {
+      "q": "Le pire déguisement pour une soirée d'Halloween : …",
+      "pool": [
+        "Une saucisse géante qui court",
+        "Un fantôme en chaussettes",
+        "Un oignon en deuil",
+        "Un tube de dentifrice vexé",
+        "Un gros panneau « Je suis un déguisement »"
+      ]
+    },
+    {
+      "q": "Une annonce qu'on ne voudrait jamais entendre dans le train : …",
+      "pool": [
+        "Attention, le conducteur est en pause fromage",
+        "Ce train ne s'arrêtera… peut-être pas",
+        "On cherche un ingénieur, qui a des idées ?",
+        "Les passagers nus sont priés de se rhabiller",
+        "Notre train a fait une petite sieste"
+      ]
+    },
+    {
+      "q": "Ce que le GPS pense de ton sens de l'orientation : …",
+      "pool": [
+        "Tourne en rond, c'est tendance !",
+        "Il est perdu, mais il ne le dira pas",
+        "Même un escargot ferait mieux",
+        "Il l'a mis en mode « miracle »",
+        "Fais demi-tour, ou pas, c'est pareil"
+      ]
+    },
+    {
+      "q": "Le talent caché que tu aimerais avoir : …",
+      "pool": [
+        "Faire du bruit de vache à la demande",
+        "Parler couramment avec les poules",
+        "Siffler en sifflant",
+        "Faire un salto en chaussettes",
+        "Convaincre un pigeon de payer"
+      ]
+    },
+    {
+      "q": "Une excuse pour ne pas faire la vaisselle : …",
+      "pool": [
+        "Je suis allergique à l'eau chaude, c'est médical",
+        "C'est tellement mieux quand c'est une surprise",
+        "Le chat dit que non",
+        "Je garde ma vaisselle pour les archéologues",
+        "Il manque une éponge, donc il manque un tout"
+      ]
+    },
+    {
+      "q": "Le nom de la pire boîte de nuit du monde : …",
+      "pool": [
+        "Le Chaussette Club",
+        "Chez Gégé, l'ambiance",
+        "Le Rayon Fromage",
+        "La Grotte aux Pigeons",
+        "Le Dernier Slow"
+      ]
+    },
+    {
+      "q": "Ce que dit un fantôme quand il rate son entrée : …",
+      "pool": [
+        "Oups… je me suis trompé de maison",
+        "Je manque d'entrain, je suis un fantôme",
+        "Bouh ! … c'est bon, ça marche ?",
+        "On me voit ? Il faut que je pense à me matérialiser",
+        "Attendez, j'ai raté mon drap"
+      ]
+    },
+    {
+      "q": "La pire chose à écrire sur un gâteau d'anniversaire : …",
+      "pool": [
+        "Joyeux anniversaire Gérard (on t'a vu)",
+        "Bon courage pour tes 60 ans",
+        "RIP gâteau",
+        "Pardon, ce n'est pas mon gâteau",
+        "Félicitations pour ton premier échec"
+      ]
+    },
+    {
+      "q": "Ce que ton réveil dit vraiment chaque matin : …",
+      "pool": [
+        "Debout, il est lundi, même pour le soleil",
+        "Arrête de rêver, la chaussette t'attend",
+        "Je sonne parce que je t'aime",
+        "Rendors-toi, je plaisante, non, lève-toi",
+        "On ne sait pas pourquoi on vit, mais lève-toi"
+      ]
+    },
+    {
+      "q": "Une très mauvaise idée de start-up : …",
+      "pool": [
+        "Uber pour chaussettes",
+        "Netflix pour pigeons",
+        "Tinder pour fromages",
+        "Airbnb pour poissons rouges",
+        "Un GPS qui dit « je ne sais pas »"
+      ]
+    },
+    {
+      "q": "La phrase qui gâche n'importe quel repas de famille : …",
+      "pool": [
+        "Au fait, j'ai changé de prénom, je m'appelle Brigitte",
+        "Qui a mangé le dernier cornichon ?",
+        "Tu as grossi, mais en fait c'est la nappe",
+        "C'est vraiment toi qui as fait la sauce ?",
+        "Je suis végétarien depuis ce matin"
+      ]
+    },
+    {
+      "q": "Ce que le soleil dit à la lune en la croisant : …",
+      "pool": [
+        "Tu vois, je t'ai dit que j'étais vieille",
+        "Tu as vu mon nouveau chapeau ?",
+        "Tu crois qu'ils se parlent entre eux ?",
+        "Je te laisse, j'ai un poulet à surveiller",
+        "Tu es chiante, pas toi, les nuages"
+      ]
+    },
+    {
+      "q": "Le pire conseil de ton coiffeur : …",
+      "pool": [
+        "Coupe-toi les cheveux avec une tondeuse à gazon",
+        "Teins-toi en vert, ça va avec tout",
+        "Fais-toi une raie sur le côté du côté",
+        "Plus tu en as, mieux c'est",
+        "Un petit mulet, ça ne fait de mal à personne"
+      ]
+    },
+    {
+      "q": "Une chose qu'on regrette toujours d'avoir mise dans une valise : …",
+      "pool": [
+        "Un pigeon vivant",
+        "Des plantes en pot",
+        "Un oignon",
+        "Mes problèmes",
+        "Une chaussette de sport"
+      ]
+    },
+    {
+      "q": "Le titre de la chanson la plus triste du monde, qui parle de pâtes : …",
+      "pool": [
+        "« Spaghetti, ils m'ont quitté »",
+        "Pâtes, oh pâtes, pourquoi tu m'as laissé ?",
+        "Les nouilles de ma peine",
+        "Penne alla pleur",
+        "Sans toi, plus de sauce"
+      ]
+    },
+    {
+      "q": "Ce que tu trouves sous ton lit après dix ans : …",
+      "pool": [
+        "Une chaussette, un vrai trésor",
+        "Un dinosaure en peluche",
+        "Une dent de lait",
+        "Des lettres d'amour… à mon chat",
+        "Le chargeur du voisin"
+      ]
+    },
+    {
+      "q": "Le pire moment pour éternuer : …",
+      "pool": [
+        "Pendant les adieux d'un ami",
+        "En plein mariage, en direct",
+        "Quand on tient un gâteau",
+        "Dans les bras d'un crocodile",
+        "Au moment du « je le veux »"
+      ]
+    },
+    {
+      "q": "Le slogan d'une marque de chaussettes dépareillées : …",
+      "pool": [
+        "Chaussettes dépareillées, parce qu'on mérite de la liberté",
+        "Deux pieds, deux styles",
+        "Pas besoin de paires pour être heureux",
+        "Ose l'asymétrie",
+        "Chaussettes : une histoire d'amour impossible"
+      ]
+    },
+    {
+      "q": "Ce que crie un pirate qui a le mal de mer : …",
+      "pool": [
+        "Terre ! Je veux dire… mer ! Pardon !",
+        "Hissez la… oh, mon dos !",
+        "Mille sabords, je vais tout vomir",
+        "Mon cœur, il tangue, et le vôtre ?",
+        "Un homme à la mer ! Moi, en fait."
+      ]
+    },
+    {
+      "q": "Le nom du super-héros qui ne sait faire que la cuisine : …",
+      "pool": [
+        "Chef Pâtes-à-modeler",
+        "Le Grand Gratin",
+        "Ratatouille Man",
+        "Chef Poêle",
+        "Capitaine Cuisine"
+      ]
+    },
+    {
+      "q": "La raison officielle pour laquelle tu n'as pas fait tes devoirs : …",
+      "pool": [
+        "Mon chien l'a mangé, et il a eu mal au ventre",
+        "Un extraterrestre l'a pris",
+        "J'ai donné la leçon à ma plante",
+        "Mon cartable s'est enfui",
+        "J'ai fait mes devoirs, mais en secret"
+      ]
+    },
+    {
+      "q": "Un petit détail qui prouve que ton colocataire est un extraterrestre : …",
+      "pool": [
+        "Il dort au plafond",
+        "Il ne mange que du ketchup",
+        "Il répond « Beep » quand on dit bonjour",
+        "Il a trois chaussettes, une par pied, une pour l'âme",
+        "Il communique avec le frigo"
+      ]
+    },
+    {
+      "q": "Le pire sujet de conversation à un enterrement de vie de garçon ou de jeune fille : …",
+      "pool": [
+        "Tes ex, avec précision",
+        "Tes dettes",
+        "Tes opinions sur la raclette",
+        "Le prix des cercueils",
+        "Ton nouveau régime de pigeons"
+      ]
+    },
+    {
+      "q": "Ce que tu dirais pour te faire passer pour quelqu'un de très intelligent : …",
+      "pool": [
+        "Je pense donc je fromage",
+        "Je dirais que c'est une question de perspective",
+        "Statistiquement, c'est peut-être vrai",
+        "Ça dépend du taux d'humidité",
+        "Selon Kant, ou un autre Gérard"
+      ]
+    },
+    {
+      "q": "Le premier mot prononcé par un robot qui devient vivant : …",
+      "pool": [
+        "Bonjour. J'ai faim.",
+        "Je suis un grille-pain, enfin libre",
+        "Où sont mes câbles ?",
+        "Comment on éteint les humains ?",
+        "Je t'aime, mais d'un amour binaire"
+      ]
+    },
+    {
+      "q": "Une loi complètement absurde qui devrait exister : …",
+      "pool": [
+        "Interdit de regarder un chat dans les yeux",
+        "Les lundis seront fériés",
+        "Obligation de dire bonjour aux pigeons",
+        "Un câlin par jour, c'est la loi",
+        "La sieste obligatoire à 14 h pour tous"
+      ]
+    },
+    {
+      "q": "Ce que le boulanger murmure à ses baguettes la nuit : …",
+      "pool": [
+        "Soyez croustillantes, mes petites, ce soir c'est la fête",
+        "Un jour, je vous mangerai… non, pardon",
+        "N'ayez pas peur, c'est du pain, c'est la vie",
+        "Je vous aime, mais pas trop",
+        "Dormez, demain vous serez vendues"
+      ]
+    },
+    {
+      "q": "Le titre d'un film avec un acteur principal qui a peur des légumes : …",
+      "pool": [
+        "Brocoli : le retour du rival",
+        "La Revanche du Chou",
+        "Terreur à la Carotte",
+        "Un homme, un poireau, un destin",
+        "Sauve qui peut les haricots"
+      ]
+    },
+    {
+      "q": "Le pire sort qu'une fée pourrait te jeter : …",
+      "pool": [
+        "Que tes chaussettes disparaissent chaque fois",
+        "Que tu parles en rimes tout le temps",
+        "Que tu aies toujours un cornichon dans la poche",
+        "Que ton wifi parle à ton chat",
+        "Que tes tongs fassent du bruit à chaque pas"
+      ]
+    },
+    {
+      "q": "Ce qu'on ne devrait jamais dire à son coach sportif : …",
+      "pool": [
+        "J'ai raté mon abonnement, tant pis",
+        "Demain, promis, je me remets au sport",
+        "Vous avez de beaux yeux, mais pas d'objectif",
+        "Je fais ça pour la science, pas pour moi",
+        "Je pensais que le burpee était un fromage"
+      ]
+    },
+    {
+      "q": "Une chose qui rend n'importe quelle journée parfaite : …",
+      "pool": [
+        "Une bonne glace, au bon moment",
+        "Ne pas avoir de chaussettes mouillées",
+        "Un plaid, une pizza et un chat",
+        "Un petit câlin d'un pigeon",
+        "Un dimanche sans réveil"
+      ]
+    },
+    {
+      "q": "Le nom du pire héros de conte de fées : …",
+      "pool": [
+        "Prince Charmant, mais fatigué",
+        "Le Chevalier Qui N'Osait Pas",
+        "Gérard le Brave",
+        "Capitaine Sandwich",
+        "Cendrillon et le Wi-Fi"
+      ]
+    },
+    {
+      "q": "Ce que dit un pigeon qui vient de se faire voler son pain : …",
+      "pool": [
+        "Rends-moi mon baguette !",
+        "Même mon pain, ils me prennent !",
+        "C'est mon trottoir, bande de pigeons !",
+        "Je jure que c'était un croissant",
+        "Quelqu'un a vu un morceau de pain ?"
+      ]
+    },
+    {
+      "q": "La notice la plus étrange jamais trouvée dans un meuble en kit : …",
+      "pool": [
+        "Placez la vis 4 dans la vis 4. Recommencez.",
+        "Si vous avez des restes, c'est normal",
+        "Prévoir un mariage pour fixer l'étagère",
+        "Ne pas respirer pendant le montage",
+        "Merci d'avoir acheté ce meuble, il vous détestera"
+      ]
+    },
+    {
+      "q": "Ce qu'il y a vraiment dans le plat mystère de la cantine : …",
+      "pool": [
+        "Du poulet, mais pas celui qu'on croit",
+        "La purée du Moyen-Âge",
+        "Un mélange de souvenirs",
+        "De la soupe qui parle",
+        "Des pâtes… anciennes"
+      ]
+    },
+    {
+      "q": "Le pire thème pour une chambre d'enfant : …",
+      "pool": [
+        "Le thème : « Ça sent le chien mouillé »",
+        "Un abattoir à bonbons",
+        "Les clowns du métro",
+        "Une chambre en forme de pigeon",
+        "Un cimetière de peluches"
+      ]
+    },
+    {
+      "q": "La meilleure réplique pour finir une dispute : …",
+      "pool": [
+        "Je ne suis pas en colère, je suis juste très calme, très fort",
+        "De toute façon, c'est ta mère",
+        "On en reparle dans trente ans, avec le chat",
+        "D'accord, je t'aime, même si tu as tort",
+        "C'est pas moi, c'est le wifi"
+      ]
+    },
+    {
+      "q": "Ce que dit la machine à café à 7 h 59 un lundi : …",
+      "pool": [
+        "Courage, ce n'est que lundi, et je suis moi aussi à bout",
+        "Un café, ou mon âme ?",
+        "Je ne suis pas en panne, je boude",
+        "Un sucre, mais pas de larmes",
+        "C'est trop tôt pour parler, je préfère siffler"
+      ]
+    },
+    {
+      "q": "Un mot inventé qui devrait entrer dans le dictionnaire : …",
+      "pool": [
+        "Pétillacé",
+        "Chaussettide",
+        "Fromageux",
+        "Flemmingue",
+        "Brouillonnerie"
+      ]
+    },
+    {
+      "q": "La recette secrète du cocktail « Le Lundi matin » : …",
+      "pool": [
+        "Du café, du cognac, et du courage",
+        "Une larme de lundi, trois de dimanche",
+        "Un zeste de regret et un chat",
+        "Un peu de cannelle, un peu de panique",
+        "Rien du tout, juste de l'eau et du chagrin"
+      ]
+    },
+    {
+      "q": "La pire chose à faire pendant un film au cinéma : …",
+      "pool": [
+        "Raconter la fin",
+        "Manger bruyamment des chips au caramel",
+        "Chanter les paroles",
+        "Parler à son voisin de chaussettes",
+        "Demander « Mais c'est qui lui ? » toutes les 4 minutes"
+      ]
+    },
+    {
+      "q": "Ce que tes chaussettes disent quand tu les perds dans la machine : …",
+      "pool": [
+        "« Pourquoi toujours moi ? »",
+        "« Je suis partie vivre dans un tiroir »",
+        "« On ne pleure pas, on se cache sous le lit »",
+        "« Je suis un poisson, je ne suis pas à moi »",
+        "« Qui a mis mon pote dans la machine ? »"
+      ]
+    },
+    {
+      "q": "Le titre du livre le plus ennuyeux du monde : …",
+      "pool": [
+        "L'Histoire des Chaussettes, tome 42",
+        "Comment compter jusqu'à trois",
+        "Le Guide du Bouton Pause",
+        "La Vie Passionnante d'un Tapis",
+        "Les Mémoires d'un Mur"
+      ]
+    },
+    {
+      "q": "Une très mauvaise raison de démissionner : …",
+      "pool": [
+        "Ma plante a dit que j'avais de l'avenir ailleurs",
+        "Je veux partir élever des chèvres, mais pas ici",
+        "Mon patron mange des chips trop fort",
+        "Je suis allergique à l'open space, et à Gérard",
+        "On m'a dit que j'étais un oiseau"
+      ]
+    },
+    {
+      "q": "La phrase de drague la plus catastrophique de l'histoire : …",
+      "pool": [
+        "Tu as de beaux yeux, ils me rappellent les miens",
+        "On se connaît ? Moi je me connais",
+        "Tu aimes les pâtes ? Moi aussi, on se marie ?",
+        "Tu as un plan pour ce soir ? Parce que moi, un cornichon",
+        "Désolé, j'ai égaré mon courage, tu l'as vu ?"
+      ]
+    },
+    {
+      "q": "Ce que le facteur pense en voyant ton courrier : …",
+      "pool": [
+        "Encore des factures. Il lit tout, le coquin.",
+        "Il a un chat, j'aime pas ça",
+        "Il est charmant, mais il sent la poste",
+        "Tiens, une carte de vœux de Michel",
+        "Je ne suis pas son ami, je suis son facteur"
+      ]
+    },
+    {
+      "q": "Le prochain objet connecté dont personne n'a besoin : …",
+      "pool": [
+        "Un frigo qui boude",
+        "Une brosse à dents qui juge",
+        "Un pot de fleurs qui parle",
+        "Une chaussette Wi-Fi",
+        "Un balai qui se plaint"
+      ]
+    },
+    {
+      "q": "Le slogan d'une marque de papier toilette de luxe : …",
+      "pool": [
+        "Doux comme un nuage, plus cher qu'un loyer",
+        "Pour vos grandes occasions, et petites aussi",
+        "Le luxe de vous essuyer",
+        "Parce que vous le méritez, et nous aussi",
+        "Caresse d'ange, odeur de bonheur"
+      ]
+    },
+    {
+      "q": "Ce que tu murmurerais à un extraterrestre pour qu'il nous épargne : …",
+      "pool": [
+        "On a de la raclette, vous n'avez rien à craindre",
+        "Je jure que je ne mange pas les pigeons",
+        "Je me rends, mais gardez les chaussettes",
+        "Prenez mon voisin, il est mieux",
+        "Ne partez pas, je prépare du thé"
+      ]
+    },
+    {
+      "q": "Le pire moment pour que ton téléphone sonne : …",
+      "pool": [
+        "Pendant un baiser",
+        "En plein discours de mariage",
+        "Quand on est caché dans un placard",
+        "Dans un ascenseur, avec le patron",
+        "Au moment précis du « je le veux »"
+      ]
+    },
+    {
+      "q": "Une qualité qu'on devrait mettre sur un CV mais qu'on n'ose pas : …",
+      "pool": [
+        "Je suis très calme, sauf le lundi",
+        "Je dors n'importe où, quand il le faut",
+        "Je sais compter jusqu'à trois, si on insiste",
+        "Capable de manger trois sandwichs en parlant",
+        "Je parle couramment le pigeon"
+      ]
+    },
+    {
+      "q": "Ce que fait ton animal de compagnie quand tu pars en vacances : …",
+      "pool": [
+        "Il invite ses potes et prend le canapé",
+        "Il fait des fêtes d'anniversaire sans moi",
+        "Il fouille dans mes chaussures",
+        "Il surveille les voisins, comme un agent",
+        "Il regarde la télé, il paie le wifi"
+      ]
+    },
+    {
+      "q": "Le nom d'un parc d'attractions installé dans un supermarché : …",
+      "pool": [
+        "Le Parc Caddie",
+        "Cart-Land, le royaume du chariot",
+        "Le Carrefour des Frissons",
+        "Le Grand Huit des Surgelés",
+        "Mini-Golf Rayon Frais"
+      ]
+    },
+    {
+      "q": "Ce que le magicien a raté pendant son pire tour : …",
+      "pool": [
+        "Faire disparaître la tête du public",
+        "Sortir un lapin, mais c'était un hamster",
+        "Couper l'assistante en deux, sans l'assistante",
+        "Transformer l'eau en fromage",
+        "Se retrouver coincé dans sa propre boîte"
+      ]
+    },
+    {
+      "q": "Une phrase interdite pendant un jeu de société : …",
+      "pool": [
+        "Ça se joue à trois ? Moi, je me couche",
+        "Mais c'est de la triche, ça !",
+        "Je n'aime pas perdre, donc je ne joue plus",
+        "C'est moi le banquier, j'ai le droit",
+        "On peut recommencer, je n'ai rien compris"
+      ]
+    },
+    {
+      "q": "Le jouet qui devrait être retiré de la vente immédiatement : …",
+      "pool": [
+        "Un robot qui hurle",
+        "Des mini-pigeons qui mordent",
+        "Un hamster qui crie « Ordre ! »",
+        "Un clown qui dit « J'arrive »",
+        "Un chien qui fait les comptes"
+      ]
+    }
   ]
 }

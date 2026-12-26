@@ -2,9 +2,14 @@ import type { Ctx, Effect, GameModule, Player, Role } from "@salon/core";
 import bank from "../content/prompts.json";
 
 /** Banque d'amorces (français, tout public). */
-export const PROMPTS: string[] = bank.prompts;
-/** Réponses « de l'ordinateur » (côté admin : à compléter dans content/prompts.json, clé `pool`). Tirées au hasard quand un joueur sèche ou n'écrit rien. */
-export const POOL: string[] = bank.pool;
+export const PROMPTS: string[] = bank.prompts.map((p) => p.q);
+/**
+ * Réponses « de l'ordinateur », PROPRES À CHAQUE AMORCE (côté admin : `pool` de chaque amorce dans content/prompts.json).
+ * Tirées au hasard quand un joueur sèche ou n'écrit rien.
+ */
+/** Dernier recours (amorce sans pool) : réponses neutres qui vont avec presque tout. */
+const FALLBACK_POOL = ["Mon cousin Kevin, évidemment", "Un pigeon avec un costume", "Michel, comme d'habitude", "Du fromage, beaucoup de fromage", "Le chat de la voisine"];
+export const POOLS: Record<string, string[]> = Object.fromEntries(bank.prompts.map((p) => [p.q, p.pool]));
 
 export const MIN_PLAYERS = 3;
 export const MAX_ANSWER = 80;
@@ -28,8 +33,9 @@ export interface UywConfig {
   writeSeconds?: number;
   /** Banque alternative (tests uniquement : le serveur retire cette option des lancements client). */
   prompts?: string[];
-  /** Pool de réponses de l'ordinateur alternatif (tests uniquement). */
+  /** Réponses de l'ordinateur pour les amorces sans pool propre, ou banque alternative (tests uniquement). */
   pool?: string[];
+  pools?: Record<string, string[]>;
 }
 
 export interface UywDuel {
@@ -55,7 +61,9 @@ export interface UywState {
   round: number;
   writeSeconds: number;
   bank: string[];
+  /** Pool de repli pour une amorce qui n'en a pas (banque de test). */
   pool: string[];
+  pools: Record<string, string[]>;
   players: string[];
   used: string[];
   duels: UywDuel[];
@@ -123,8 +131,9 @@ function openWrite(s: UywState, ctx: Ctx, round: number): { state: UywState; eff
 /** Réponse tirée dans le pool : jamais la même (à la casse près) que celle de l'adversaire. */
 function computerAnswer(s: UywState, d: UywDuel, random: () => number): string {
   const taken = Object.values(d.answers).map(sameKey);
-  const free = s.pool.filter((x) => !taken.includes(sameKey(x)));
-  const from = free.length > 0 ? free : s.pool;
+  const own = s.pools[d.prompt] ?? s.pool;
+  const free = own.filter((x) => !taken.includes(sameKey(x)));
+  const from = free.length > 0 ? free : own;
   return from[Math.min(from.length - 1, Math.floor(random() * from.length))]!;
 }
 
@@ -202,7 +211,7 @@ export const uywGame: GameModule<UywConfig | undefined, UywState> = {
     const writeSeconds = WRITE_CHOICES.includes(config?.writeSeconds as 45) ? config!.writeSeconds! : DEFAULT_WRITE_SECONDS;
     const custom = Array.isArray(config?.prompts) ? config!.prompts.filter((p) => typeof p === "string" && p.trim()) : [];
     const base: UywState = {
-      phase: "write", rounds, round: 0, writeSeconds, bank: custom.length > 0 ? custom : PROMPTS, pool: Array.isArray(config?.pool) && config!.pool.length > 0 ? config!.pool : POOL, players: players.map((p) => p.playerId),
+      phase: "write", rounds, round: 0, writeSeconds, bank: custom.length > 0 ? custom : PROMPTS, pool: Array.isArray(config?.pool) && config!.pool.length > 0 ? config!.pool : FALLBACK_POOL, pools: custom.length > 0 ? (config?.pools ?? {}) : POOLS, players: players.map((p) => p.playerId),
       used: [], duels: [], queue: [], pos: 0, rejected: {}, points: {}, startedAt: ctx.now, endsAt: 0, finished: false,
     };
     return openWrite(base, ctx, 0).state;

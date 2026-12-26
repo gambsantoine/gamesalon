@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { Ctx, GameEvent, Player } from "@salon/core";
-import { cleanAnswer, COMPUTER_VOTE_PENALTY, DUELS_PER_ROUND, MAX_ANSWER, POOL, PROMPTS, REVEAL_MS, VOTE_MS, uywGame as g, type UywState } from "./index.js";
+import { cleanAnswer, COMPUTER_VOTE_PENALTY, DUELS_PER_ROUND, MAX_ANSWER, POOLS, PROMPTS, REVEAL_MS, VOTE_MS, uywGame as g, type UywState } from "./index.js";
 
 const ids = ["a", "b", "c", "d", "e"];
 const mk = (n: number): Player[] => ids.slice(0, n).map((id) => ({ playerId: id, pseudo: id.toUpperCase(), avatar: "x" }));
@@ -86,13 +86,37 @@ describe("uyw : saisie", () => {
     expect(d0.generated[d0.authors[0]]).toBeUndefined(); // celui qui a écrit garde sa réponse
     expect(d0.answers[d0.authors[0]]).toBe("seule");
     expect(d0.generated[d0.authors[1]]).toBe(true);
-    expect(POOL).toContain(d0.answers[d0.authors[1]]);
+    expect(POOLS[d0.prompt]).toContain(d0.answers[d0.authors[1]]); // le pool de CETTE amorce
+  });
+});
+
+describe("uyw : pools propres à chaque amorce", () => {
+  it("chaque amorce a son pool : au moins 5 réponses distinctes de 80 caractères au plus, pas partagées entre amorces", () => {
+    const seen = new Map<string, string>();
+    for (const q of PROMPTS) {
+      const pool = POOLS[q]!;
+      expect(pool.length, q).toBeGreaterThanOrEqual(5);
+      expect(new Set(pool.map((x) => x.toLowerCase())).size, q).toBe(pool.length);
+      for (const x of pool) {
+        expect(x.length, x).toBeLessThanOrEqual(MAX_ANSWER);
+        expect(seen.get(x.toLowerCase()), `« ${x} » déjà dans une autre amorce`).toBeUndefined();
+        seen.set(x.toLowerCase(), q);
+      }
+    }
+  });
+  it("la réponse de l'ordinateur vient du pool de l'amorce du duel, jamais d'une autre", () => {
+    for (let k = 0; k < 30; k++) {
+      const s = init();
+      const [a] = s.duels[0]!.authors;
+      const r = run(s, ev("player", "computer", a, { duel: 0 })).state;
+      expect(POOLS[s.duels[0]!.prompt]).toContain(r.duels[0]!.answers[a]);
+    }
   });
 });
 
 describe("uyw : réponse de l'ordinateur", () => {
   it("le joueur qui sèche reçoit une réponse du pool, une seule fois, jamais celle de l'adversaire", () => {
-    const s = init({ pool: ["Alpha", "Beta"] });
+    const s = init({ prompts: PROMPTS.slice(0, 12), pool: ["Alpha", "Beta"] });
     const [a, b] = s.duels[0]!.authors;
     const one = run(s, ev("player", "computer", a, { duel: 0 })).state;
     expect(["Alpha", "Beta"]).toContain(one.duels[0]!.answers[a]);
@@ -105,7 +129,7 @@ describe("uyw : réponse de l'ordinateur", () => {
     expect(run(s, ev("host", "computer")).state).toBe(s);
   });
   it("barème : l'auteur de la réponse de l'ordinateur gagne la moitié ; chaque votant de cette réponse perd 500", () => {
-    let s = init({ pool: ["Alpha", "Beta"] }, 5);
+    let s = init({ prompts: PROMPTS.slice(0, 12), pool: ["Alpha", "Beta"] }, 5);
     const [a, b] = s.duels[0]!.authors;
     s = answer(s, a, 0, "Humaine").state;
     s = run(s, ev("player", "computer", b, { duel: 0 })).state;
@@ -127,7 +151,7 @@ describe("uyw : réponse de l'ordinateur", () => {
     expect(view.penalties).toEqual(voters.map((v) => ({ playerId: v, points: -COMPUTER_VOTE_PENALTY })).sort((x, y) => 0));
   });
   it("voter pour une réponse humaine ne coûte rien ; le score ne descend jamais sous 0", () => {
-    let s = init({ pool: ["Alpha", "Beta"] }, 5);
+    let s = init({ prompts: PROMPTS.slice(0, 12), pool: ["Alpha", "Beta"] }, 5);
     const [a, b] = s.duels[0]!.authors;
     s = run(answer(s, a, 0, "Humaine").state, ev("player", "computer", b, { duel: 0 })).state;
     s = fillAll(s);
