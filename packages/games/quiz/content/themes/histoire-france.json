@@ -23,8 +23,7 @@
     },
     {
       "id": "hf02",
-      "text": "Cet emblème doré sur fond bleu ornait les armes de quel régime ?",
-      "image": "/quiz/histoire-france/hf02.svg",
+      "text": "La fleur de lys ornait les armes de quel régime ?",
       "choices": [
         {
           "text": "Le Second Empire"
@@ -110,7 +109,7 @@
     {
       "id": "hf06",
       "text": "Quel empereur a décidé en 1806 la construction de ce monument parisien ?",
-      "image": "/quiz/histoire-france/hf06.svg",
+      "image": "/quiz/histoire-france/hf06.jpg",
       "choices": [
         {
           "text": "Napoléon Ier"
@@ -188,8 +187,8 @@
     },
     {
       "id": "hf10",
-      "text": "À quoi servait cet ouvrage romain, comme le pont du Gard ?",
-      "image": "/quiz/histoire-france/hf10.svg",
+      "text": "À quoi servait cet ouvrage romain, le pont du Gard ?",
+      "image": "/quiz/histoire-france/hf10.jpg",
       "choices": [
         {
           "text": "À surveiller la mer"
@@ -281,7 +280,7 @@
     {
       "id": "hf14",
       "text": "Quel style d'architecture reconnaît-on à ces arcs brisés ?",
-      "image": "/quiz/histoire-france/hf14.svg",
+      "image": "/quiz/histoire-france/hf14.jpg",
       "choices": [
         {
           "text": "Le style classique"
@@ -401,7 +400,7 @@
     {
       "id": "hf19",
       "text": "Comment s'appelle la tour principale d'un château fort ?",
-      "image": "/quiz/histoire-france/hf19.svg",
+      "image": "/quiz/histoire-france/hf19.jpg",
       "choices": [
         {
           "text": "Le donjon"
@@ -493,7 +492,7 @@
     {
       "id": "hf23",
       "text": "Pour quel événement cette tour de fer a-t-elle été bâtie en 1889 ?",
-      "image": "/quiz/histoire-france/hf23.svg",
+      "image": "/quiz/histoire-france/hf23.jpg",
       "choices": [
         {
           "text": "La fin de la guerre de 1870"
@@ -534,37 +533,6 @@
         1
       ],
       "seconds": 15
-    },
-    {
-      "id": "hf25",
-      "text": "Lesquels de ces symboles évoquent la monarchie française ?",
-      "choices": [
-        {
-          "image": "/quiz/histoire-france/hf25-1.svg"
-        },
-        {
-          "image": "/quiz/histoire-france/hf25-2.svg"
-        },
-        {
-          "image": "/quiz/histoire-france/hf25-3.svg"
-        },
-        {
-          "image": "/quiz/histoire-france/hf25-4.svg"
-        },
-        {
-          "image": "/quiz/histoire-france/hf25-5.svg"
-        },
-        {
-          "image": "/quiz/histoire-france/hf25-6.svg"
-        }
-      ],
-      "correct": [
-        0,
-        3,
-        4
-      ],
-      "multiple": true,
-      "seconds": 30
     },
     {
       "id": "hf26",
@@ -613,7 +581,7 @@
     {
       "id": "hf28",
       "text": "Qui naviguait sur ces bateaux avant de s'installer en Normandie ?",
-      "image": "/quiz/histoire-france/hf28.svg",
+      "image": "/quiz/histoire-france/hf28.png",
       "choices": [
         {
           "text": "Les Sarrasins"
@@ -705,7 +673,7 @@
     {
       "id": "hf32",
       "text": "Ces pierres dressées, comme à Carnac, datent de quelle période ?",
-      "image": "/quiz/histoire-france/hf32.svg",
+      "image": "/quiz/histoire-france/hf32.jpg",
       "choices": [
         {
           "text": "L'Antiquité romaine"
@@ -803,7 +771,7 @@
     {
       "id": "hf36",
       "text": "Ces peintures de la grotte de Lascaux datent de...",
-      "image": "/quiz/histoire-france/hf36.svg",
+      "image": "/quiz/histoire-france/hf36.jpg",
       "choices": [
         {
           "text": "La Préhistoire"
@@ -917,7 +885,7 @@
     {
       "id": "hf41",
       "text": "Comment appelle-t-on cette grande fenêtre ronde des cathédrales gothiques ?",
-      "image": "/quiz/histoire-france/hf41.svg",
+      "image": "/quiz/histoire-france/hf41.jpg",
       "choices": [
         {
           "text": "Une ogive"
@@ -1007,8 +975,7 @@
     },
     {
       "id": "hf45",
-      "text": "Ce symbole solaire était l'emblème de quel roi ?",
-      "image": "/quiz/histoire-france/hf45.svg",
+      "text": "Quel roi était surnommé le Roi-Soleil ?",
       "choices": [
         {
           "text": "Charlemagne"
@@ -1128,7 +1095,7 @@
     {
       "id": "hf50",
       "text": "À quel général associe-t-on cette croix en 1940 ?",
-      "image": "/quiz/histoire-france/hf50.svg",
+      "image": "/quiz/histoire-france/hf50.png",
       "choices": [
         {
           "text": "Georges Clemenceau"
@@ -1171,31 +1138,6 @@
       "seconds": 15
     },
     {
-      "id": "hf52",
-      "text": "Lesquels de ces monuments datent du Moyen Âge ?",
-      "choices": [
-        {
-          "image": "/quiz/histoire-france/hf52-1.svg"
-        },
-        {
-          "image": "/quiz/histoire-france/hf52-2.svg"
-        },
-        {
-          "image": "/quiz/histoire-france/hf52-3.svg"
-        },
-        {
-          "image": "/quiz/histoire-france/hf52-4.svg"
-        }
-      ],
-      "correct": [
-        1,
-        2,
-        3
-      ],
-      "multiple": true,
-      "seconds": 30
-    },
-    {
       "id": "hf53",
       "text": "Quel nom portait Paris à l'époque gallo-romaine ?",
       "choices": [
@@ -1216,8 +1158,7 @@
     },
     {
       "id": "hf54",
-      "text": "Ce bonnet rouge est devenu un symbole de...",
-      "image": "/quiz/histoire-france/hf54.svg",
+      "text": "Le bonnet phrygien rouge est devenu un symbole de...",
       "choices": [
         {
           "text": "La monarchie"
@@ -1312,7 +1253,7 @@
     {
       "id": "hf58",
       "text": "Ce casque adopté en 1915 équipait les soldats de quelle guerre ?",
-      "image": "/quiz/histoire-france/hf58.svg",
+      "image": "/quiz/histoire-france/hf58.jpg",
       "choices": [
         {
           "text": "La Première Guerre mondiale"
@@ -1428,8 +1369,7 @@
     },
     {
       "id": "hf63",
-      "text": "Qui a inventé ce ballon, premier vol humain en 1783 ?",
-      "image": "/quiz/histoire-france/hf63.svg",
+      "text": "Qui a inventé la montgolfière, ballon du premier vol humain en 1783 ?",
       "choices": [
         {
           "text": "Louis Blériot"
@@ -1524,7 +1464,7 @@
     {
       "id": "hf67",
       "text": "Sur quelle île de la Seine les Parisii ont-ils fondé Lutèce ?",
-      "image": "/quiz/histoire-france/hf67.svg",
+      "image": "/quiz/histoire-france/hf67.jpg",
       "choices": [
         {
           "text": "L'île Saint-Louis"
@@ -1637,28 +1577,6 @@
         2
       ],
       "seconds": 12
-    },
-    {
-      "id": "hf72",
-      "text": "Lequel de ces drapeaux est celui de la France ?",
-      "choices": [
-        {
-          "image": "/quiz/histoire-france/hf72-1.svg"
-        },
-        {
-          "image": "/quiz/histoire-france/hf72-2.svg"
-        },
-        {
-          "image": "/quiz/histoire-france/hf72-3.svg"
-        },
-        {
-          "image": "/quiz/histoire-france/hf72-4.svg"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
     },
     {
       "id": "hf73",

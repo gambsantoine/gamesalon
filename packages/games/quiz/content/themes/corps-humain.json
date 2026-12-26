@@ -60,8 +60,7 @@
     },
     {
       "id": "ch03",
-      "text": "Cette double hélice est le schéma de quelle molécule ?",
-      "image": "/quiz/corps-humain/ch03.svg",
+      "text": "Quelle molécule a la forme d'une double hélice ?",
       "choices": [
         {
           "text": "L'insuline"
@@ -105,8 +104,7 @@
     },
     {
       "id": "ch05",
-      "text": "Quel organe est coloré en rouge sur ce schéma du torse ?",
-      "image": "/quiz/corps-humain/ch05.svg",
+      "text": "Quel est le plus gros organe interne du corps humain, situé en haut à droite de l'abdomen ?",
       "choices": [
         {
           "text": "Les reins"
@@ -212,37 +210,6 @@
       "seconds": 12
     },
     {
-      "id": "ch10",
-      "text": "Lesquels de ces organes font partie de l'appareil digestif ?",
-      "choices": [
-        {
-          "image": "/quiz/corps-humain/ch10-1.svg"
-        },
-        {
-          "image": "/quiz/corps-humain/ch10-2.svg"
-        },
-        {
-          "image": "/quiz/corps-humain/ch10-3.svg"
-        },
-        {
-          "image": "/quiz/corps-humain/ch10-4.svg"
-        },
-        {
-          "image": "/quiz/corps-humain/ch10-5.svg"
-        },
-        {
-          "image": "/quiz/corps-humain/ch10-6.svg"
-        }
-      ],
-      "correct": [
-        0,
-        1,
-        4
-      ],
-      "multiple": true,
-      "seconds": 30
-    },
-    {
       "id": "ch11",
       "text": "Quel est le constituant principal du corps humain, en masse ?",
       "choices": [
@@ -266,8 +233,7 @@
     },
     {
       "id": "ch12",
-      "text": "Quels organes sont colorés en rouge sur ce schéma du torse ?",
-      "image": "/quiz/corps-humain/ch12.svg",
+      "text": "Quels organes comprennent l'intestin grêle et le côlon ?",
       "choices": [
         {
           "text": "Les intestins"
@@ -348,8 +314,7 @@
     },
     {
       "id": "ch16",
-      "text": "Quelle partie du squelette est colorée en rouge ?",
-      "image": "/quiz/corps-humain/ch16.svg",
+      "text": "Quel os relie la colonne vertébrale aux fémurs, à la base du tronc ?",
       "choices": [
         {
           "text": "Le crâne"
@@ -439,28 +404,6 @@
       "seconds": 12
     },
     {
-      "id": "ch20",
-      "text": "Lequel de ces schémas représente le cœur ?",
-      "choices": [
-        {
-          "image": "/quiz/corps-humain/ch20-1.svg"
-        },
-        {
-          "image": "/quiz/corps-humain/ch20-2.svg"
-        },
-        {
-          "image": "/quiz/corps-humain/ch20-3.svg"
-        },
-        {
-          "image": "/quiz/corps-humain/ch20-4.svg"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
-    },
-    {
       "id": "ch21",
       "text": "Combien d'os compte en général le squelette d'un adulte ?",
       "choices": [
@@ -500,8 +443,7 @@
     },
     {
       "id": "ch23",
-      "text": "Quelle partie de l'œil est entourée en rouge ?",
-      "image": "/quiz/corps-humain/ch23.svg",
+      "text": "Comment s'appelle le trou noir au centre de l'œil, qui laisse passer la lumière ?",
       "choices": [
         {
           "text": "L'iris"
@@ -598,8 +540,7 @@
     },
     {
       "id": "ch27",
-      "text": "Quelle partie du squelette est colorée en rouge ?",
-      "image": "/quiz/corps-humain/ch27.svg",
+      "text": "Quelle partie du squelette protège le cerveau ?",
       "choices": [
         {
           "text": "Le bassin"
@@ -699,8 +640,7 @@
     },
     {
       "id": "ch31",
-      "text": "Quelle partie colorée de l'œil est entourée en rouge ?",
-      "image": "/quiz/corps-humain/ch31.svg",
+      "text": "Comment s'appelle la partie colorée de l'œil, qui entoure la pupille ?",
       "choices": [
         {
           "text": "La cornée"
@@ -735,8 +675,7 @@
     },
     {
       "id": "ch33",
-      "text": "Comment appelle-t-on ce type de dent coloré en rouge ?",
-      "image": "/quiz/corps-humain/ch33.svg",
+      "text": "Comment appelle-t-on les dents pointues qui servent à déchirer les aliments ?",
       "choices": [
         {
           "text": "Les molaires"
@@ -826,8 +765,7 @@
     },
     {
       "id": "ch37",
-      "text": "Quel os est coloré en rouge sur ce squelette ?",
-      "image": "/quiz/corps-humain/ch37.svg",
+      "text": "Comment s'appelle l'os du bras, entre l'épaule et le coude ?",
       "choices": [
         {
           "text": "L'humérus"
@@ -953,8 +891,7 @@
     },
     {
       "id": "ch42",
-      "text": "Quel os de la jambe est coloré en rouge, sous le genou ?",
-      "image": "/quiz/corps-humain/ch42.svg",
+      "text": "Quel os de la jambe est situé sous le genou, à l'avant du mollet ?",
       "choices": [
         {
           "text": "Le fémur"
@@ -995,8 +932,7 @@
     },
     {
       "id": "ch44",
-      "text": "Quelle partie du squelette est colorée en rouge ?",
-      "image": "/quiz/corps-humain/ch44.svg",
+      "text": "Quels os forment la cage thoracique qui protège le cœur et les poumons ?",
       "choices": [
         {
           "text": "Les clavicules"
@@ -1090,8 +1026,7 @@
     },
     {
       "id": "ch48",
-      "text": "Quel organe est coloré en rouge sur ce schéma du torse ?",
-      "image": "/quiz/corps-humain/ch48.svg",
+      "text": "Quel organe pompe le sang dans tout le corps ?",
       "choices": [
         {
           "text": "Les poumons"
@@ -1177,28 +1112,6 @@
       "seconds": 15
     },
     {
-      "id": "ch52",
-      "text": "Lequel de ces schémas représente les poumons ?",
-      "choices": [
-        {
-          "image": "/quiz/corps-humain/ch52-1.svg"
-        },
-        {
-          "image": "/quiz/corps-humain/ch52-2.svg"
-        },
-        {
-          "image": "/quiz/corps-humain/ch52-3.svg"
-        },
-        {
-          "image": "/quiz/corps-humain/ch52-4.svg"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
-    },
-    {
       "id": "ch53",
       "text": "Quel organe fabrique l'insuline ?",
       "choices": [
@@ -1247,8 +1160,7 @@
     },
     {
       "id": "ch55",
-      "text": "Quels os sont colorés en rouge sur ce squelette (près des épaules) ?",
-      "image": "/quiz/corps-humain/ch55.svg",
+      "text": "Quels os relient le sternum aux épaules ?",
       "choices": [
         {
           "text": "Les côtes"
@@ -1339,8 +1251,7 @@
     },
     {
       "id": "ch59",
-      "text": "Quel organe est coloré en rouge sur ce schéma du torse ?",
-      "image": "/quiz/corps-humain/ch59.svg",
+      "text": "Quel organe en forme de poche digère les aliments grâce à l'acide gastrique ?",
       "choices": [
         {
           "text": "Le pancréas"
@@ -1427,8 +1338,7 @@
     },
     {
       "id": "ch63",
-      "text": "Quel os est coloré en rouge sur ce squelette ?",
-      "image": "/quiz/corps-humain/ch63.svg",
+      "text": "Quel est le plus long os du corps humain ?",
       "choices": [
         {
           "text": "Le radius"
@@ -1488,25 +1398,6 @@
         0
       ],
       "seconds": 12
-    },
-    {
-      "id": "ch66",
-      "text": "Lequel de ces schémas représente le cerveau ?",
-      "choices": [
-        {
-          "image": "/quiz/corps-humain/ch66-1.svg"
-        },
-        {
-          "image": "/quiz/corps-humain/ch66-2.svg"
-        },
-        {
-          "image": "/quiz/corps-humain/ch66-3.svg"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 17
     },
     {
       "id": "ch67",
@@ -1579,30 +1470,6 @@
         0
       ],
       "seconds": 12
-    },
-    {
-      "id": "ch70",
-      "text": "Lesquels de ces organes se trouvent dans le thorax ?",
-      "choices": [
-        {
-          "image": "/quiz/corps-humain/ch70-1.svg"
-        },
-        {
-          "image": "/quiz/corps-humain/ch70-2.svg"
-        },
-        {
-          "image": "/quiz/corps-humain/ch70-3.svg"
-        },
-        {
-          "image": "/quiz/corps-humain/ch70-4.svg"
-        }
-      ],
-      "correct": [
-        2,
-        3
-      ],
-      "multiple": true,
-      "seconds": 30
     },
     {
       "id": "ch71",
@@ -1688,8 +1555,7 @@
     },
     {
       "id": "ch74",
-      "text": "Quels organes sont colorés en rouge sur ce schéma du torse ?",
-      "image": "/quiz/corps-humain/ch74.svg",
+      "text": "Quels organes permettent de respirer et d'échanger l'oxygène avec le sang ?",
       "choices": [
         {
           "text": "Les poumons"

@@ -7,8 +7,7 @@
   "questions": [
     {
       "id": "an01",
-      "text": "Quelle étape manque dans la vie du papillon ?",
-      "image": "/quiz/animaux-monde/an01.svg",
+      "text": "Quelle étape se trouve entre la chenille et le papillon adulte ?",
       "choices": [
         {
           "text": "La graine"
@@ -199,8 +198,8 @@
     },
     {
       "id": "an10",
-      "text": "Combien de pattes a l'animal dessiné ?",
-      "image": "/quiz/animaux-monde/an10.svg",
+      "text": "Combien de pattes a l'animal photographié ?",
+      "image": "/quiz/animaux-monde/an10.jpg",
       "choices": [
         {
           "text": "8"
@@ -327,29 +326,6 @@
       "seconds": 15
     },
     {
-      "id": "an15",
-      "text": "Quel animal a laissé ces traces ?",
-      "image": "/quiz/animaux-monde/an15.svg",
-      "choices": [
-        {
-          "text": "Un oiseau"
-        },
-        {
-          "text": "Un cerf"
-        },
-        {
-          "text": "Un serpent"
-        },
-        {
-          "text": "Un chat"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
-    },
-    {
       "id": "an16",
       "text": "Quel animal de nos régions hiberne en hiver ?",
       "choices": [
@@ -441,29 +417,6 @@
       "seconds": 10
     },
     {
-      "id": "an20",
-      "text": "À quel groupe appartient l'animal dessiné ?",
-      "image": "/quiz/animaux-monde/an20.svg",
-      "choices": [
-        {
-          "text": "Les crustacés"
-        },
-        {
-          "text": "Les reptiles"
-        },
-        {
-          "text": "Les mollusques"
-        },
-        {
-          "text": "Les insectes"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
-    },
-    {
       "id": "an21",
       "text": "Lequel de ces animaux est un reptile ?",
       "choices": [
@@ -543,28 +496,6 @@
         0
       ],
       "seconds": 15
-    },
-    {
-      "id": "an24",
-      "text": "Quelle forme ont les alvéoles d'une ruche d'abeilles ?",
-      "choices": [
-        {
-          "image": "/quiz/animaux-monde/an24-2.svg"
-        },
-        {
-          "image": "/quiz/animaux-monde/an24-1.svg"
-        },
-        {
-          "image": "/quiz/animaux-monde/an24-4.svg"
-        },
-        {
-          "image": "/quiz/animaux-monde/an24-3.svg"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
     },
     {
       "id": "an25",
@@ -769,29 +700,6 @@
       "seconds": 15
     },
     {
-      "id": "an34",
-      "text": "Quel type d'animal est dessiné ici ?",
-      "image": "/quiz/animaux-monde/an34.svg",
-      "choices": [
-        {
-          "text": "Un mollusque"
-        },
-        {
-          "text": "Un insecte"
-        },
-        {
-          "text": "Un crustacé"
-        },
-        {
-          "text": "Un arachnide"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
-    },
-    {
       "id": "an35",
       "text": "Quel animal est un mammifère marin ?",
       "choices": [
@@ -812,28 +720,6 @@
         3
       ],
       "seconds": 15
-    },
-    {
-      "id": "an36",
-      "text": "Dans quel milieu vit le lion ?",
-      "choices": [
-        {
-          "image": "/quiz/animaux-monde/an36-3.svg"
-        },
-        {
-          "image": "/quiz/animaux-monde/an36-4.svg"
-        },
-        {
-          "image": "/quiz/animaux-monde/an36-1.svg"
-        },
-        {
-          "image": "/quiz/animaux-monde/an36-2.svg"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
     },
     {
       "id": "an37",
@@ -1052,28 +938,6 @@
       "seconds": 15
     },
     {
-      "id": "an46",
-      "text": "Dans quel milieu vit l'ours polaire ?",
-      "choices": [
-        {
-          "image": "/quiz/animaux-monde/an46-3.svg"
-        },
-        {
-          "image": "/quiz/animaux-monde/an46-4.svg"
-        },
-        {
-          "image": "/quiz/animaux-monde/an46-2.svg"
-        },
-        {
-          "image": "/quiz/animaux-monde/an46-1.svg"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 20
-    },
-    {
       "id": "an47",
       "text": "Quel est le plus grand oiseau du monde ?",
       "choices": [
@@ -1188,8 +1052,7 @@
     },
     {
       "id": "an52",
-      "text": "Quel animal a laissé ces traces à deux sabots ?",
-      "image": "/quiz/animaux-monde/an52.svg",
+      "text": "Quel animal laisse des traces à deux sabots ?",
       "choices": [
         {
           "text": "Un oiseau"
@@ -1252,28 +1115,6 @@
         3
       ],
       "seconds": 15
-    },
-    {
-      "id": "an55",
-      "text": "Dans quel milieu vit le dromadaire ?",
-      "choices": [
-        {
-          "image": "/quiz/animaux-monde/an55-1.svg"
-        },
-        {
-          "image": "/quiz/animaux-monde/an55-3.svg"
-        },
-        {
-          "image": "/quiz/animaux-monde/an55-4.svg"
-        },
-        {
-          "image": "/quiz/animaux-monde/an55-2.svg"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
     },
     {
       "id": "an56",
@@ -1550,29 +1391,6 @@
         1
       ],
       "seconds": 10
-    },
-    {
-      "id": "an68",
-      "text": "Quel animal a laissé ces traces de pattes ?",
-      "image": "/quiz/animaux-monde/an68.svg",
-      "choices": [
-        {
-          "text": "Un oiseau"
-        },
-        {
-          "text": "Un cerf"
-        },
-        {
-          "text": "Un cheval"
-        },
-        {
-          "text": "Un chat"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 20
     },
     {
       "id": "an69",

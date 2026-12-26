@@ -27,7 +27,7 @@
     {
       "id": "jv02",
       "text": "Comment appelle-t-on ce levier à boule des bornes d'arcade ?",
-      "image": "/quiz/jeux-video/jv02.svg",
+      "image": "/quiz/jeux-video/jv02.jpg",
       "choices": [
         {
           "text": "Un volant"
@@ -111,8 +111,7 @@
     },
     {
       "id": "jv06",
-      "text": "Ce viseur au centre de l'écran est typique de quel type de jeu ?",
-      "image": "/quiz/jeux-video/jv06.svg",
+      "text": "Un viseur au centre de l'écran est typique de quel type de jeu ?",
       "choices": [
         {
           "text": "Jeu de rythme"
@@ -206,8 +205,7 @@
     },
     {
       "id": "jv10",
-      "text": "Ce circuit vu du dessus est typique de quel genre de jeu ?",
-      "image": "/quiz/jeux-video/jv10.svg",
+      "text": "Un circuit vu du dessus est typique de quel genre de jeu ?",
       "choices": [
         {
           "text": "Rythme"
@@ -264,29 +262,6 @@
         0
       ],
       "seconds": 12
-    },
-    {
-      "id": "jv13",
-      "text": "Combien de cœurs sont encore pleins ?",
-      "image": "/quiz/jeux-video/jv13.svg",
-      "choices": [
-        {
-          "text": "2"
-        },
-        {
-          "text": "5"
-        },
-        {
-          "text": "4"
-        },
-        {
-          "text": "3"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 20
     },
     {
       "id": "jv14",
@@ -378,8 +353,7 @@
     },
     {
       "id": "jv18",
-      "text": "Comment appelle-t-on l'élément de la manette entouré en orange ?",
-      "image": "/quiz/jeux-video/jv18.svg",
+      "text": "Quel élément de la manette, manipulé au pouce, détecte l'inclinaison dans toutes les directions ?",
       "choices": [
         {
           "text": "Le stick analogique"
@@ -467,8 +441,7 @@
     },
     {
       "id": "jv22",
-      "text": "Comment appelle-t-on ce petit plan encadré dans un coin de l'écran ?",
-      "image": "/quiz/jeux-video/jv22.svg",
+      "text": "Comment appelle-t-on le petit plan, dans un coin de l'écran, qui montre les alentours du joueur ?",
       "choices": [
         {
           "text": "Une minicarte"
@@ -528,8 +501,7 @@
     },
     {
       "id": "jv25",
-      "text": "Comment appelle-t-on l'élément de la manette entouré en orange ?",
-      "image": "/quiz/jeux-video/jv25.svg",
+      "text": "Comment appelle-t-on les boutons A, B, X et Y d'une manette ?",
       "choices": [
         {
           "text": "La croix directionnelle"
@@ -653,30 +625,6 @@
       "seconds": 15
     },
     {
-      "id": "jv30",
-      "text": "Lesquelles de ces images sont des supports de jeu ?",
-      "choices": [
-        {
-          "image": "/quiz/jeux-video/jv30-1.svg"
-        },
-        {
-          "image": "/quiz/jeux-video/jv30-2.svg"
-        },
-        {
-          "image": "/quiz/jeux-video/jv30-3.svg"
-        },
-        {
-          "image": "/quiz/jeux-video/jv30-4.svg"
-        }
-      ],
-      "correct": [
-        1,
-        2
-      ],
-      "multiple": true,
-      "seconds": 30
-    },
-    {
       "id": "jv31",
       "text": "Quelle société édite la série Grand Theft Auto ?",
       "choices": [
@@ -750,8 +698,7 @@
     },
     {
       "id": "jv34",
-      "text": "Ces pièces de quatre carrés viennent de quel jeu de puzzle ?",
-      "image": "/quiz/jeux-video/jv34.svg",
+      "text": "Quel jeu de puzzle fait tomber des pièces de quatre carrés ?",
       "choices": [
         {
           "text": "Pong"
@@ -796,28 +743,6 @@
       ],
       "correct": [
         0
-      ],
-      "seconds": 20
-    },
-    {
-      "id": "jv36",
-      "text": "Quelle icône représente le bouton « Pause » ?",
-      "choices": [
-        {
-          "image": "/quiz/jeux-video/jv36-1.svg"
-        },
-        {
-          "image": "/quiz/jeux-video/jv36-2.svg"
-        },
-        {
-          "image": "/quiz/jeux-video/jv36-3.svg"
-        },
-        {
-          "image": "/quiz/jeux-video/jv36-4.svg"
-        }
-      ],
-      "correct": [
-        3
       ],
       "seconds": 20
     },
@@ -925,30 +850,6 @@
       "seconds": 20
     },
     {
-      "id": "jv41",
-      "text": "Lesquelles de ces formes sont composées d'exactement 4 carrés ?",
-      "choices": [
-        {
-          "image": "/quiz/jeux-video/jv41-1.svg"
-        },
-        {
-          "image": "/quiz/jeux-video/jv41-2.svg"
-        },
-        {
-          "image": "/quiz/jeux-video/jv41-3.svg"
-        },
-        {
-          "image": "/quiz/jeux-video/jv41-4.svg"
-        }
-      ],
-      "correct": [
-        1,
-        2
-      ],
-      "multiple": true,
-      "seconds": 30
-    },
-    {
       "id": "jv42",
       "text": "En quelle année est sortie la Game Boy ?",
       "choices": [
@@ -1047,8 +948,7 @@
     },
     {
       "id": "jv46",
-      "text": "Quel jeu d'arcade de 1972 ce schéma évoque-t-il ?",
-      "image": "/quiz/jeux-video/jv46.svg",
+      "text": "Quel jeu d'arcade de 1972 simule un tennis de table avec deux raquettes et une balle ?",
       "choices": [
         {
           "text": "Space Invaders"
@@ -1145,8 +1045,7 @@
     },
     {
       "id": "jv50",
-      "text": "Quel jeu de construction, sorti en 2011, est fait de blocs comme ceux-ci ?",
-      "image": "/quiz/jeux-video/jv50.svg",
+      "text": "Quel jeu de construction, sorti en 2011, est fait de blocs cubiques ?",
       "choices": [
         {
           "text": "Portal"
@@ -1215,8 +1114,7 @@
     },
     {
       "id": "jv53",
-      "text": "Quel jeu classique des vieux téléphones portables évoque cette image ?",
-      "image": "/quiz/jeux-video/jv53.svg",
+      "text": "Quel jeu classique des vieux téléphones portables fait grandir un serpent qui mange des pommes ?",
       "choices": [
         {
           "text": "Snake"
@@ -1313,8 +1211,7 @@
     },
     {
       "id": "jv57",
-      "text": "Ce niveau de sauts, de plateformes et de pièces est typique de quel genre ?",
-      "image": "/quiz/jeux-video/jv57.svg",
+      "text": "Un niveau de sauts, de plateformes et de pièces à ramasser est typique de quel genre ?",
       "choices": [
         {
           "text": "Jeu de cartes"
@@ -1428,7 +1325,7 @@
     {
       "id": "jv62",
       "text": "Comment appelle-t-on ce support de jeu à puces, qu'on enfiche dans la console ?",
-      "image": "/quiz/jeux-video/jv62.svg",
+      "image": "/quiz/jeux-video/jv62.jpg",
       "choices": [
         {
           "text": "Un disque"
@@ -1488,8 +1385,7 @@
     },
     {
       "id": "jv65",
-      "text": "Que mesure généralement la barre verte en haut à gauche de l'écran ?",
-      "image": "/quiz/jeux-video/jv65.svg",
+      "text": "Que mesure généralement la barre verte en haut à gauche de l'écran dans un jeu ?",
       "choices": [
         {
           "text": "Le temps restant"
@@ -1583,8 +1479,7 @@
     },
     {
       "id": "jv69",
-      "text": "Comment appelle-t-on l'élément de la manette entouré en orange ?",
-      "image": "/quiz/jeux-video/jv69.svg",
+      "text": "Comment appelle-t-on la pièce en forme de croix d'une manette, qui sert à se déplacer dans quatre directions ?",
       "choices": [
         {
           "text": "Le stick analogique"
@@ -1696,8 +1591,7 @@
     },
     {
       "id": "jv74",
-      "text": "Comment appelle-t-on chacun des petits carrés qui forment ce dessin ?",
-      "image": "/quiz/jeux-video/jv74.svg",
+      "text": "Comment appelle-t-on chacun des petits carrés colorés qui composent une image numérique ?",
       "choices": [
         {
           "text": "Des vecteurs"

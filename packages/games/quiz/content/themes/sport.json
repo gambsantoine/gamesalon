@@ -29,8 +29,8 @@
     },
     {
       "id": "sp02",
-      "text": "Quelle discipline olympique ce pictogramme représente-t-il ?",
-      "image": "/quiz/sport/sp02.svg",
+      "text": "Quelle discipline olympique cette photo représente-t-elle ?",
+      "image": "/quiz/sport/sp02.jpg",
       "choices": [
         {
           "text": "Le golf"
@@ -119,7 +119,6 @@
     {
       "id": "sp06",
       "text": "Combien de points rapporte le petit disque rouge central d'une cible de fléchettes ?",
-      "image": "/quiz/sport/sp06.svg",
       "choices": [
         {
           "text": "100"
@@ -210,8 +209,7 @@
     },
     {
       "id": "sp10",
-      "text": "Quelle discipline olympique ce pictogramme représente-t-il ?",
-      "image": "/quiz/sport/sp10.svg",
+      "text": "Quelle discipline olympique consiste à soulever une barre chargée de disques ?",
       "choices": [
         {
           "text": "L'haltérophilie"
@@ -302,8 +300,8 @@
     },
     {
       "id": "sp14",
-      "text": "Quelle discipline olympique ce pictogramme représente-t-il ?",
-      "image": "/quiz/sport/sp14.svg",
+      "text": "Quelle discipline olympique cette photo représente-t-elle ?",
+      "image": "/quiz/sport/sp14.jpg",
       "choices": [
         {
           "text": "L'aviron"
@@ -390,36 +388,6 @@
       "seconds": 15
     },
     {
-      "id": "sp18",
-      "text": "Lesquels de ces objets se frappent avec une raquette ?",
-      "choices": [
-        {
-          "image": "/quiz/sport/sp18c1.svg"
-        },
-        {
-          "image": "/quiz/sport/sp18c2.svg"
-        },
-        {
-          "image": "/quiz/sport/sp18c3.svg"
-        },
-        {
-          "image": "/quiz/sport/sp18c4.svg"
-        },
-        {
-          "image": "/quiz/sport/sp18c5.svg"
-        },
-        {
-          "image": "/quiz/sport/sp18c6.svg"
-        }
-      ],
-      "correct": [
-        3,
-        5
-      ],
-      "multiple": true,
-      "seconds": 30
-    },
-    {
       "id": "sp19",
       "text": "Les premiers Jeux olympiques modernes ont eu lieu à Athènes, en 1896.",
       "choices": [
@@ -478,7 +446,6 @@
     {
       "id": "sp22",
       "text": "Dans quelle ville grecque la flamme olympique est-elle allumée avant le relais ?",
-      "image": "/quiz/sport/sp22.svg",
       "choices": [
         {
           "text": "Olympie"
@@ -551,7 +518,7 @@
     {
       "id": "sp25",
       "text": "Comment appelle-t-on la petite boule que l'on vise à la pétanque ?",
-      "image": "/quiz/sport/sp25.svg",
+      "image": "/quiz/sport/sp25.jpg",
       "choices": [
         {
           "text": "La mouche"
@@ -641,8 +608,7 @@
     },
     {
       "id": "sp29",
-      "text": "Sur ce terrain de football, comment s'appelle la grande zone surlignée devant chaque but ?",
-      "image": "/quiz/sport/sp29.svg",
+      "text": "Au football, comment s'appelle la grande zone rectangulaire devant chaque but, où le gardien peut prendre le ballon à la main ?",
       "choices": [
         {
           "text": "La zone technique"
@@ -739,8 +705,7 @@
     },
     {
       "id": "sp33",
-      "text": "Quel sport utilise ces poteaux en forme de H ?",
-      "image": "/quiz/sport/sp33.svg",
+      "text": "Quel sport utilise des poteaux en forme de H ?",
       "choices": [
         {
           "text": "Le rugby à XV"
@@ -797,31 +762,6 @@
         1
       ],
       "seconds": 10
-    },
-    {
-      "id": "sp36",
-      "text": "Lesquels de ces ballons sont parfaitement sphériques ?",
-      "choices": [
-        {
-          "image": "/quiz/sport/sp36c1.svg"
-        },
-        {
-          "image": "/quiz/sport/sp36c2.svg"
-        },
-        {
-          "image": "/quiz/sport/sp36c3.svg"
-        },
-        {
-          "image": "/quiz/sport/sp36c4.svg"
-        }
-      ],
-      "correct": [
-        0,
-        2,
-        3
-      ],
-      "multiple": true,
-      "seconds": 30
     },
     {
       "id": "sp37",
@@ -915,29 +855,6 @@
       "seconds": 12
     },
     {
-      "id": "sp41",
-      "text": "À quel sport correspond ce terrain schématique ?",
-      "image": "/quiz/sport/sp41.svg",
-      "choices": [
-        {
-          "text": "Le tennis"
-        },
-        {
-          "text": "Le basket-ball"
-        },
-        {
-          "text": "Le handball"
-        },
-        {
-          "text": "Le volley-ball"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
-    },
-    {
       "id": "sp42",
       "text": "En nage libre, quelle nage choisissent presque tous les nageurs ?",
       "choices": [
@@ -977,8 +894,7 @@
     },
     {
       "id": "sp44",
-      "text": "Que signifie ce carton montré par l'arbitre au football ?",
-      "image": "/quiz/sport/sp44.svg",
+      "text": "Que signifie un carton jaune montré par l'arbitre au football ?",
       "choices": [
         {
           "text": "Un avertissement"
@@ -1067,7 +983,6 @@
     {
       "id": "sp48",
       "text": "Comment appelle-t-on les cordons flottants qui séparent les couloirs d'une piscine ?",
-      "image": "/quiz/sport/sp48.svg",
       "choices": [
         {
           "text": "Les barrières"
@@ -1148,8 +1063,7 @@
     },
     {
       "id": "sp52",
-      "text": "Comment s'appelle la zone d'herbe très rase, entourée de pointillés, où se trouve le trou ?",
-      "image": "/quiz/sport/sp52.svg",
+      "text": "Comment s'appelle la zone d'herbe très rase où se trouve le trou, au golf ?",
       "choices": [
         {
           "text": "Le bunker"
@@ -1218,8 +1132,7 @@
     },
     {
       "id": "sp55",
-      "text": "Que signifie ce drapeau en course automobile ?",
-      "image": "/quiz/sport/sp55.svg",
+      "text": "Que signifie le drapeau à damier en course automobile ?",
       "choices": [
         {
           "text": "La fin de la course"
@@ -1313,8 +1226,7 @@
     },
     {
       "id": "sp59",
-      "text": "Quelle couleur ne figure PAS parmi ces anneaux olympiques ?",
-      "image": "/quiz/sport/sp59.svg",
+      "text": "Quelle couleur ne figure PAS parmi les anneaux olympiques ?",
       "choices": [
         {
           "text": "Le vert"
@@ -1401,28 +1313,6 @@
       "seconds": 25
     },
     {
-      "id": "sp63",
-      "text": "Lequel de ces ballons est utilisé au rugby ?",
-      "choices": [
-        {
-          "image": "/quiz/sport/sp63c1.svg"
-        },
-        {
-          "image": "/quiz/sport/sp63c2.svg"
-        },
-        {
-          "image": "/quiz/sport/sp63c3.svg"
-        },
-        {
-          "image": "/quiz/sport/sp63c4.svg"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
-    },
-    {
       "id": "sp64",
       "text": "Le hockey sur glace se joue avec une balle.",
       "choices": [
@@ -1482,7 +1372,6 @@
     {
       "id": "sp67",
       "text": "Quelle est la longueur d'un tour de piste d'athlétisme standard ?",
-      "image": "/quiz/sport/sp67.svg",
       "choices": [
         {
           "text": "500 mètres"
@@ -1585,8 +1474,7 @@
     },
     {
       "id": "sp71",
-      "text": "Comment s'appelle la ligne en pointillés orange, à chaque extrémité d'un court de tennis ?",
-      "image": "/quiz/sport/sp71.svg",
+      "text": "Comment s'appelle la ligne située à chaque extrémité d'un court de tennis, derrière laquelle on sert ?",
       "choices": [
         {
           "text": "La ligne médiane"
@@ -1684,7 +1572,6 @@
     {
       "id": "sp75",
       "text": "Selon les règles actuelles, une manche de tennis de table se joue en combien de points (2 d'écart) ?",
-      "image": "/quiz/sport/sp75.svg",
       "choices": [
         {
           "text": "21 points"

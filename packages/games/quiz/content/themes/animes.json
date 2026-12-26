@@ -46,7 +46,7 @@
     {
       "id": "an03",
       "text": "Comment s'appelle ce portique, très présent dans la culture japonaise ?",
-      "image": "/quiz/animes/an03.svg",
+      "image": "/quiz/animes/an03.jpg",
       "choices": [
         {
           "text": "Une pagode"
@@ -163,7 +163,7 @@
     {
       "id": "an08",
       "text": "Quel art japonais consiste à plier du papier, sans colle ni ciseaux ?",
-      "image": "/quiz/animes/an08.svg",
+      "image": "/quiz/animes/an08.jpg",
       "choices": [
         {
           "text": "L'ikebana"
@@ -277,7 +277,6 @@
     {
       "id": "an13",
       "text": "Dans quel sens lit-on un manga japonais traditionnel ?",
-      "image": "/quiz/animes/an13.svg",
       "choices": [
         {
           "text": "De droite à gauche"
@@ -349,8 +348,7 @@
     },
     {
       "id": "an16",
-      "text": "Que signifie cette veine en croix sur le front d'un personnage de manga ?",
-      "image": "/quiz/animes/an16.svg",
+      "text": "Que signifie la veine en croix qui apparaît sur le front d'un personnage de manga ?",
       "choices": [
         {
           "text": "La colère"
@@ -412,31 +410,6 @@
       "seconds": 15
     },
     {
-      "id": "an19",
-      "text": "Lesquels de ces éléments évoquent le Japon ?",
-      "choices": [
-        {
-          "image": "/quiz/animes/an19-a.svg"
-        },
-        {
-          "image": "/quiz/animes/an19-b.svg"
-        },
-        {
-          "image": "/quiz/animes/an19-c.svg"
-        },
-        {
-          "image": "/quiz/animes/an19-d.svg"
-        }
-      ],
-      "correct": [
-        0,
-        2,
-        3
-      ],
-      "multiple": true,
-      "seconds": 30
-    },
-    {
       "id": "an20",
       "text": "Quel studio a produit « Dragon Ball », « One Piece » et « Sailor Moon » ?",
       "choices": [
@@ -496,7 +469,7 @@
     {
       "id": "an23",
       "text": "Comment s'appelle cette étoile de lancer associée aux ninjas ?",
-      "image": "/quiz/animes/an23.svg",
+      "image": "/quiz/animes/an23.jpg",
       "choices": [
         {
           "text": "Un nunchaku"
@@ -581,7 +554,7 @@
     {
       "id": "an27",
       "text": "Quel est ce volcan sacré, point culminant du Japon ?",
-      "image": "/quiz/animes/an27.svg",
+      "image": "/quiz/animes/an27.jpg",
       "choices": [
         {
           "text": "Le Sakurajima"
@@ -695,7 +668,7 @@
     {
       "id": "an32",
       "text": "Comment s'appelle cette boulette de riz triangulaire ?",
-      "image": "/quiz/animes/an32.svg",
+      "image": "/quiz/animes/an32.jpg",
       "choices": [
         {
           "text": "Un mochi"
@@ -854,7 +827,7 @@
     {
       "id": "an39",
       "text": "Quelle est cette fleur dont la floraison est fêtée au printemps au Japon ?",
-      "image": "/quiz/animes/an39.svg",
+      "image": "/quiz/animes/an39.jpg",
       "choices": [
         {
           "text": "Le lotus"
@@ -962,7 +935,7 @@
     {
       "id": "an44",
       "text": "Comment s'appelle ce chat porte-bonheur japonais à la patte levée ?",
-      "image": "/quiz/animes/an44.svg",
+      "image": "/quiz/animes/an44.jpg",
       "choices": [
         {
           "text": "Kokeshi"
@@ -1110,7 +1083,7 @@
     {
       "id": "an50",
       "text": "Quel surnom porte le pays dont voici le drapeau ?",
-      "image": "/quiz/animes/an50.svg",
+      "image": "/quiz/animes/an50.png",
       "choices": [
         {
           "text": "Pays du Matin calme"
@@ -1222,28 +1195,6 @@
       "seconds": 15
     },
     {
-      "id": "an55",
-      "text": "Laquelle de ces silhouettes est un sabre japonais (katana) ?",
-      "choices": [
-        {
-          "image": "/quiz/animes/an55-a.svg"
-        },
-        {
-          "image": "/quiz/animes/an55-b.svg"
-        },
-        {
-          "image": "/quiz/animes/an55-c.svg"
-        },
-        {
-          "image": "/quiz/animes/an55-d.svg"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
-    },
-    {
       "id": "an56",
       "text": "Dans « L'Attaque des Titans », qu'est-ce qui protège l'humanité au début ?",
       "choices": [
@@ -1286,8 +1237,7 @@
     },
     {
       "id": "an58",
-      "text": "Comment appelle-t-on ce style de dessin à grosse tête et petit corps ?",
-      "image": "/quiz/animes/an58.svg",
+      "text": "Comment appelle-t-on le style de dessin à grosse tête et petit corps, version mignonne d'un personnage ?",
       "choices": [
         {
           "text": "Chibi"
@@ -1341,7 +1291,7 @@
     {
       "id": "an60",
       "text": "Quel plat de nouilles en bouillon voit-on ici ?",
-      "image": "/quiz/animes/an60.svg",
+      "image": "/quiz/animes/an60.jpg",
       "choices": [
         {
           "text": "Un ramen"
@@ -1407,28 +1357,6 @@
       "seconds": 25
     },
     {
-      "id": "an63",
-      "text": "Laquelle de ces images est une pagode ?",
-      "choices": [
-        {
-          "image": "/quiz/animes/an63-a.svg"
-        },
-        {
-          "image": "/quiz/animes/an63-b.svg"
-        },
-        {
-          "image": "/quiz/animes/an63-c.svg"
-        },
-        {
-          "image": "/quiz/animes/an63-d.svg"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
-    },
-    {
       "id": "an64",
       "text": "Quel personnage est un chat-robot venu du futur ?",
       "choices": [
@@ -1459,7 +1387,7 @@
     {
       "id": "an65",
       "text": "Quel est ce poisson de bassin, symbole de persévérance au Japon ?",
-      "image": "/quiz/animes/an65.svg",
+      "image": "/quiz/animes/an65.jpg",
       "choices": [
         {
           "text": "Le saumon"
@@ -1532,7 +1460,6 @@
     {
       "id": "an68",
       "text": "Comment s'appelle cet éventail pliant japonais ?",
-      "image": "/quiz/animes/an68.svg",
       "choices": [
         {
           "text": "Un sensu"
@@ -1590,7 +1517,7 @@
     {
       "id": "an71",
       "text": "Comment s'appelle ce repas en boîte typiquement japonais ?",
-      "image": "/quiz/animes/an71.svg",
+      "image": "/quiz/animes/an71.jpg",
       "choices": [
         {
           "text": "Un bento"
@@ -1654,7 +1581,7 @@
     {
       "id": "an74",
       "text": "Quelle pâtisserie japonaise fourrée de haricots rouges est faite de deux pancakes ?",
-      "image": "/quiz/animes/an74.svg",
+      "image": "/quiz/animes/an74.jpg",
       "choices": [
         {
           "text": "Le mochi"

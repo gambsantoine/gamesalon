@@ -22,29 +22,6 @@
       "seconds": 10
     },
     {
-      "id": "te02",
-      "text": "Quelle topologie de réseau est représentée ?",
-      "image": "/quiz/tech-internet/te02.svg",
-      "choices": [
-        {
-          "text": "En bus"
-        },
-        {
-          "text": "En anneau"
-        },
-        {
-          "text": "Maillée"
-        },
-        {
-          "text": "En étoile"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
-    },
-    {
       "id": "te03",
       "text": "Un octet est composé de 8 bits.",
       "choices": [
@@ -102,8 +79,7 @@
     },
     {
       "id": "te06",
-      "text": "Que garantit ce cadenas dans la barre d'adresse ?",
-      "image": "/quiz/tech-internet/te06.svg",
+      "text": "Que garantit le cadenas affiché dans la barre d'adresse d'un navigateur ?",
       "choices": [
         {
           "text": "Un site français"
@@ -187,29 +163,6 @@
       "seconds": 10
     },
     {
-      "id": "te10",
-      "text": "Que vaut ce nombre binaire en décimal ?",
-      "image": "/quiz/tech-internet/te10.svg",
-      "choices": [
-        {
-          "text": "5"
-        },
-        {
-          "text": "12"
-        },
-        {
-          "text": "8"
-        },
-        {
-          "text": "10"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 20
-    },
-    {
       "id": "te11",
       "text": "Le protocole HTTPS chiffre les échanges entre le navigateur et le site.",
       "choices": [
@@ -277,8 +230,7 @@
     },
     {
       "id": "te14",
-      "text": "Comment s'appellent les petits carrés qui composent cette image ?",
-      "image": "/quiz/tech-internet/te14.svg",
+      "text": "Comment s'appellent les petits carrés qui composent une image numérique ?",
       "choices": [
         {
           "text": "Des pixels"
@@ -388,8 +340,7 @@
     },
     {
       "id": "te19",
-      "text": "Comment s'appelle la partie surlignée de cette adresse e-mail ?",
-      "image": "/quiz/tech-internet/te19.svg",
+      "text": "Dans l'adresse e-mail nom@exemple.fr, comment s'appelle la partie « exemple.fr » ?",
       "choices": [
         {
           "text": "Le protocole"
@@ -430,8 +381,7 @@
     },
     {
       "id": "te21",
-      "text": "Combien d'octets représente cette série de bits ?",
-      "image": "/quiz/tech-internet/te21.svg",
+      "text": "Combien d'octets représente une série de 16 bits ?",
       "choices": [
         {
           "text": "4"
@@ -540,29 +490,6 @@
       "seconds": 12
     },
     {
-      "id": "te26",
-      "text": "Quelle porte logique est représentée ?",
-      "image": "/quiz/tech-internet/te26.svg",
-      "choices": [
-        {
-          "text": "ET (AND)"
-        },
-        {
-          "text": "OU (OR)"
-        },
-        {
-          "text": "OU exclusif (XOR)"
-        },
-        {
-          "text": "NON (NOT)"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
-    },
-    {
       "id": "te27",
       "text": "Que signifie « open source » ?",
       "choices": [
@@ -633,8 +560,7 @@
     },
     {
       "id": "te30",
-      "text": "À quoi correspond la partie surlignée de cette adresse web ?",
-      "image": "/quiz/tech-internet/te30.svg",
+      "text": "Dans l'adresse https://www.exemple.fr, à quoi correspond « https » ?",
       "choices": [
         {
           "text": "Au port"
@@ -754,7 +680,7 @@
     {
       "id": "te35",
       "text": "Comment appelle-t-on ce carré que l'on scanne avec un téléphone ?",
-      "image": "/quiz/tech-internet/te35.svg",
+      "image": "/quiz/tech-internet/te35.png",
       "choices": [
         {
           "text": "Un code ASCII"
@@ -850,29 +776,6 @@
       "seconds": 15
     },
     {
-      "id": "te39",
-      "text": "Cette onde fait 3 cycles en une seconde. Quelle est sa fréquence ?",
-      "image": "/quiz/tech-internet/te39.svg",
-      "choices": [
-        {
-          "text": "3 Hz"
-        },
-        {
-          "text": "6 Hz"
-        },
-        {
-          "text": "1 Hz"
-        },
-        {
-          "text": "0,33 Hz"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
-    },
-    {
       "id": "te40",
       "text": "Quel savant français a inventé la Pascaline en 1642 ?",
       "choices": [
@@ -915,8 +818,7 @@
     },
     {
       "id": "te42",
-      "text": "Comment appelle-t-on cette structure de données hiérarchique ?",
-      "image": "/quiz/tech-internet/te42.svg",
+      "text": "Comment appelle-t-on une structure de données hiérarchique avec une racine et des branches ?",
       "choices": [
         {
           "text": "Une file"
@@ -963,28 +865,22 @@
       "text": "Lesquels sont des périphériques d'entrée ?",
       "choices": [
         {
-          "text": "Imprimante",
-          "image": "/quiz/tech-internet/te44-1.svg"
+          "text": "Imprimante"
         },
         {
-          "text": "Microphone",
-          "image": "/quiz/tech-internet/te44-2.svg"
+          "text": "Microphone"
         },
         {
-          "text": "Souris",
-          "image": "/quiz/tech-internet/te44-3.svg"
+          "text": "Souris"
         },
         {
-          "text": "Clavier",
-          "image": "/quiz/tech-internet/te44-4.svg"
+          "text": "Clavier"
         },
         {
-          "text": "Haut-parleur",
-          "image": "/quiz/tech-internet/te44-5.svg"
+          "text": "Haut-parleur"
         },
         {
-          "text": "Écran",
-          "image": "/quiz/tech-internet/te44-6.svg"
+          "text": "Écran"
         }
       ],
       "correct": [
@@ -1020,7 +916,7 @@
     {
       "id": "te46",
       "text": "Quel câble se termine par ce type de connecteur ?",
-      "image": "/quiz/tech-internet/te46.svg",
+      "image": "/quiz/tech-internet/te46.jpg",
       "choices": [
         {
           "text": "Un câble Ethernet"
@@ -1117,8 +1013,7 @@
     },
     {
       "id": "te50",
-      "text": "Que fait ce raccourci clavier courant ?",
-      "image": "/quiz/tech-internet/te50.svg",
+      "text": "Que fait le raccourci clavier Ctrl + C ?",
       "choices": [
         {
           "text": "Couper"
@@ -1236,29 +1131,6 @@
       "seconds": 15
     },
     {
-      "id": "te55",
-      "text": "Quel composant électronique ce symbole représente-t-il ?",
-      "image": "/quiz/tech-internet/te55.svg",
-      "choices": [
-        {
-          "text": "Une résistance"
-        },
-        {
-          "text": "Un condensateur"
-        },
-        {
-          "text": "Une diode"
-        },
-        {
-          "text": "Une pile"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
-    },
-    {
       "id": "te56",
       "text": "Quelle mémoire est effacée quand on éteint l'ordinateur ?",
       "choices": [
@@ -1304,8 +1176,7 @@
     },
     {
       "id": "te58",
-      "text": "Quelle technologie ce symbole représente-t-il ?",
-      "image": "/quiz/tech-internet/te58.svg",
+      "text": "Quelle technologie sans fil permet de connecter ses appareils à la box Internet de la maison ?",
       "choices": [
         {
           "text": "Le GPS"
@@ -1402,8 +1273,7 @@
     },
     {
       "id": "te62",
-      "text": "Comment appelle-t-on ce stockage de fichiers à distance sur Internet ?",
-      "image": "/quiz/tech-internet/te62.svg",
+      "text": "Comment appelle-t-on le stockage de fichiers à distance sur Internet ?",
       "choices": [
         {
           "text": "Le cloud"
@@ -1497,32 +1367,6 @@
         1
       ],
       "seconds": 15
-    },
-    {
-      "id": "te66",
-      "text": "Lequel de ces schémas montre un réseau en étoile ?",
-      "choices": [
-        {
-          "text": "Schéma 2",
-          "image": "/quiz/tech-internet/te66-1.svg"
-        },
-        {
-          "text": "Schéma 4",
-          "image": "/quiz/tech-internet/te66-2.svg"
-        },
-        {
-          "text": "Schéma 1",
-          "image": "/quiz/tech-internet/te66-3.svg"
-        },
-        {
-          "text": "Schéma 3",
-          "image": "/quiz/tech-internet/te66-4.svg"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
     },
     {
       "id": "te67",
@@ -1623,7 +1467,6 @@
     {
       "id": "te71",
       "text": "Quel objet, ancien support de stockage, est devenu le symbole « Enregistrer » ?",
-      "image": "/quiz/tech-internet/te71.svg",
       "choices": [
         {
           "text": "La disquette"
@@ -1721,29 +1564,6 @@
       ],
       "correct": [
         4
-      ],
-      "seconds": 20
-    },
-    {
-      "id": "te75",
-      "text": "Si x vaut 5, que va afficher ce programme ?",
-      "image": "/quiz/tech-internet/te75.svg",
-      "choices": [
-        {
-          "text": "Rien"
-        },
-        {
-          "text": "A et B"
-        },
-        {
-          "text": "B"
-        },
-        {
-          "text": "A"
-        }
-      ],
-      "correct": [
-        3
       ],
       "seconds": 20
     },

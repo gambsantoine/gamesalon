@@ -7,7 +7,7 @@ corepack pnpm --filter @salon/game-quiz gen:themes   # régénère src/themes.ge
 corepack pnpm exec vitest run                          # valide chaque thème
 ```
 
-Images : à placer dans `apps/web/public/quiz/<id>/` et référencées par `/quiz/<id>/fichier.svg` (ou .png/.webp/.jpg).
+Images : uniquement des **images réelles libres de droits** (Wikimedia Commons : domaine public, CC0, CC BY, CC BY-SA), **800 px de large maximum**, idéalement moins de 150 Ko. À placer dans `apps/web/public/quiz/<id>/` et référencées par `/quiz/<id>/fichier.jpg` (ou .png/.webp). Aucune image générée automatiquement (pas de schémas ou de SVG dessinés par script), aucune affiche, capture de film/jeu ou logo. Chaque image doit être créditée dans `apps/web/public/quiz/CREDITS.md` (fichier, titre Commons, auteur, licence, page source). Une image ne doit jamais révéler la réponse par un texte écrit dessus.
 
 ## Format
 
@@ -22,7 +22,7 @@ Images : à placer dans `apps/web/public/quiz/<id>/` et référencées par `/qui
     {
       "id": "gm01",                   // unique dans le thème
       "text": "Quelle est la capitale du Canada ?",   // obligatoire, 140 car. max
-      "image": "/quiz/geographie-monde/gm01.svg",      // optionnel
+      "image": "/quiz/geographie-monde/gm01.png",      // optionnel
       "choices": [ { "text": "Toronto" }, { "text": "Ottawa" }, { "text": "Montréal" } ],
       "correct": [1],                 // indices des bons choix
       "multiple": false,              // true = cases à cocher + « Valider »
@@ -37,5 +37,5 @@ Images : à placer dans `apps/web/public/quiz/<id>/` et référencées par `/qui
 - Au moins **40 questions** par thème, `id` uniques.
 - 2, 3, 4 ou 6 choix. Texte de choix : 30 caractères max. Un choix peut être `{ "image": "..." }`.
 - Réponse unique : exactement 1 bonne réponse. Réponse multiple : au moins 2 bonnes réponses et au moins 1 mauvaise.
-- Alternance : environ 25 % de questions avec image (question ou choix), 20 à 35 % à réponse multiple, le reste à réponse unique ; mélanger 2, 3, 4 et 6 choix.
+- Alternance : **25 % de questions avec image au plus** (question ou choix ; une question sans image valide vaut mieux qu'une mauvaise image), 20 à 35 % à réponse multiple, le reste à réponse unique ; mélanger 2, 3, 4 et 6 choix.
 - `seconds` : 10 s (vrai/faux) à 30 s (réponse multiple longue). Aucune bonne réponse n'est affichée aux joueurs avant la fin du chrono.

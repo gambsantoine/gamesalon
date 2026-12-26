@@ -24,7 +24,7 @@
     {
       "id": "fi02",
       "text": "Comment s'appelle cet accessoire de tournage ?",
-      "image": "/quiz/films/fi02.svg",
+      "image": "/quiz/films/fi02.png",
       "choices": [
         {
           "text": "Un clap"
@@ -125,8 +125,8 @@
     },
     {
       "id": "fi07",
-      "text": "Quel film de Steven Spielberg (1975) cette image évoque-t-elle ?",
-      "image": "/quiz/films/fi07.svg",
+      "text": "Quel film de Steven Spielberg (1975) met en scène un requin géant ?",
+      "image": "/quiz/films/fi07.jpg",
       "choices": [
         {
           "text": "E.T."
@@ -207,8 +207,7 @@
     },
     {
       "id": "fi11",
-      "text": "Quel film de 1997, signé James Cameron, évoque cette scène ?",
-      "image": "/quiz/films/fi11.svg",
+      "text": "Quel film de 1997, signé James Cameron, raconte le naufrage d'un célèbre paquebot ?",
       "choices": [
         {
           "text": "Terminator 2"
@@ -246,37 +245,6 @@
         1
       ],
       "seconds": 12
-    },
-    {
-      "id": "fi13",
-      "text": "Lesquelles de ces icônes évoquent la science-fiction ?",
-      "choices": [
-        {
-          "image": "/quiz/films/fi13-1.svg"
-        },
-        {
-          "image": "/quiz/films/fi13-2.svg"
-        },
-        {
-          "image": "/quiz/films/fi13-3.svg"
-        },
-        {
-          "image": "/quiz/films/fi13-4.svg"
-        },
-        {
-          "image": "/quiz/films/fi13-5.svg"
-        },
-        {
-          "image": "/quiz/films/fi13-6.svg"
-        }
-      ],
-      "correct": [
-        0,
-        1,
-        4
-      ],
-      "multiple": true,
-      "seconds": 30
     },
     {
       "id": "fi14",
@@ -327,28 +295,6 @@
         1
       ],
       "seconds": 12
-    },
-    {
-      "id": "fi16",
-      "text": "Quelle icône représente le mieux le genre « western » ?",
-      "choices": [
-        {
-          "image": "/quiz/films/fi16-1.svg"
-        },
-        {
-          "image": "/quiz/films/fi16-2.svg"
-        },
-        {
-          "image": "/quiz/films/fi16-3.svg"
-        },
-        {
-          "image": "/quiz/films/fi16-4.svg"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
     },
     {
       "id": "fi17",
@@ -434,7 +380,6 @@
     {
       "id": "fi21",
       "text": "Combien d'images par seconde défilent dans un film de cinéma classique ?",
-      "image": "/quiz/films/fi21.svg",
       "choices": [
         {
           "text": "100"
@@ -528,8 +473,7 @@
     },
     {
       "id": "fi25",
-      "text": "Quelle technique de projection exige ces lunettes ?",
-      "image": "/quiz/films/fi25.svg",
+      "text": "Quelle technique de projection exige de porter des lunettes spéciales ?",
       "choices": [
         {
           "text": "Le cinémascope"
@@ -614,8 +558,7 @@
     },
     {
       "id": "fi29",
-      "text": "Cet anneau et ce volcan évoquent quelle célèbre trilogie fantasy ?",
-      "image": "/quiz/films/fi29.svg",
+      "text": "Quelle trilogie fantasy de Peter Jackson suit Frodon, chargé de détruire un anneau dans un volcan ?",
       "choices": [
         {
           "text": "Star Wars"
@@ -704,28 +647,6 @@
       "seconds": 15
     },
     {
-      "id": "fi33",
-      "text": "Quel objet sert à capter le son d'une scène pendant une prise ?",
-      "choices": [
-        {
-          "image": "/quiz/films/fi33-1.svg"
-        },
-        {
-          "image": "/quiz/films/fi33-2.svg"
-        },
-        {
-          "image": "/quiz/films/fi33-3.svg"
-        },
-        {
-          "image": "/quiz/films/fi33-4.svg"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 20
-    },
-    {
       "id": "fi34",
       "text": "Dans quel film entend-on la réplique « Je suis ton père » ?",
       "choices": [
@@ -795,8 +716,7 @@
     },
     {
       "id": "fi37",
-      "text": "Quel film d'Alfred Hitchcock (1958) cette spirale évoque-t-elle ?",
-      "image": "/quiz/films/fi37.svg",
+      "text": "Quel film d'Alfred Hitchcock (1958), avec James Stewart et Kim Novak, se déroule à San Francisco ?",
       "choices": [
         {
           "text": "La Mort aux trousses"
@@ -815,37 +735,6 @@
         3
       ],
       "seconds": 20
-    },
-    {
-      "id": "fi38",
-      "text": "Lesquels de ces objets se trouvent sur un tournage ?",
-      "choices": [
-        {
-          "image": "/quiz/films/fi38-1.svg"
-        },
-        {
-          "image": "/quiz/films/fi38-2.svg"
-        },
-        {
-          "image": "/quiz/films/fi38-3.svg"
-        },
-        {
-          "image": "/quiz/films/fi38-4.svg"
-        },
-        {
-          "image": "/quiz/films/fi38-5.svg"
-        },
-        {
-          "image": "/quiz/films/fi38-6.svg"
-        }
-      ],
-      "correct": [
-        3,
-        4,
-        5
-      ],
-      "multiple": true,
-      "seconds": 30
     },
     {
       "id": "fi39",
@@ -939,8 +828,7 @@
     },
     {
       "id": "fi43",
-      "text": "Quel film de 1993 évoque cette empreinte de dinosaure ?",
-      "image": "/quiz/films/fi43.svg",
+      "text": "Quel film de 1993, réalisé par Steven Spielberg, met en scène des dinosaures clonés dans un parc ?",
       "choices": [
         {
           "text": "Jurassic Park"
@@ -1038,7 +926,6 @@
     {
       "id": "fi47",
       "text": "Comment appelle-t-on ces films tournés sans dialogues enregistrés ?",
-      "image": "/quiz/films/fi47.svg",
       "choices": [
         {
           "text": "Des films muets"
@@ -1126,8 +1013,8 @@
     },
     {
       "id": "fi51",
-      "text": "Quel acteur de films muets est connu pour ce chapeau melon, cette canne et cette moustache ?",
-      "image": "/quiz/films/fi51.svg",
+      "text": "Quel acteur de films muets est connu pour son chapeau melon, sa canne et sa moustache ?",
+      "image": "/quiz/films/fi51.jpg",
       "choices": [
         {
           "text": "Bourvil"
@@ -1227,20 +1114,20 @@
       "text": "Sergio Leone, maître du western des années 1960, était originaire de quel pays ?",
       "choices": [
         {
-          "image": "/quiz/films/fi55-1.svg"
+          "text": "Le Mexique"
         },
         {
-          "image": "/quiz/films/fi55-2.svg"
+          "text": "Les États-Unis"
         },
         {
-          "image": "/quiz/films/fi55-3.svg"
+          "text": "L'Espagne"
         },
         {
-          "image": "/quiz/films/fi55-4.svg"
+          "text": "L'Italie"
         }
       ],
       "correct": [
-        0
+        3
       ],
       "seconds": 20
     },
@@ -1317,16 +1204,16 @@
       "text": "Les frères Lumière, inventeurs du cinématographe, venaient de quel pays ?",
       "choices": [
         {
-          "image": "/quiz/films/fi59-1.svg"
+          "text": "Les États-Unis"
         },
         {
-          "image": "/quiz/films/fi59-2.svg"
+          "text": "La France"
         },
         {
-          "image": "/quiz/films/fi59-3.svg"
+          "text": "Le Royaume-Uni"
         },
         {
-          "image": "/quiz/films/fi59-4.svg"
+          "text": "L'Italie"
         }
       ],
       "correct": [
@@ -1410,37 +1297,6 @@
       "seconds": 25
     },
     {
-      "id": "fi63",
-      "text": "Lesquelles de ces icônes évoquent un film policier ?",
-      "choices": [
-        {
-          "image": "/quiz/films/fi63-1.svg"
-        },
-        {
-          "image": "/quiz/films/fi63-2.svg"
-        },
-        {
-          "image": "/quiz/films/fi63-3.svg"
-        },
-        {
-          "image": "/quiz/films/fi63-4.svg"
-        },
-        {
-          "image": "/quiz/films/fi63-5.svg"
-        },
-        {
-          "image": "/quiz/films/fi63-6.svg"
-        }
-      ],
-      "correct": [
-        1,
-        4,
-        5
-      ],
-      "multiple": true,
-      "seconds": 30
-    },
-    {
       "id": "fi64",
       "text": "Quel studio a pour logo une montagne entourée d'étoiles ?",
       "choices": [
@@ -1465,7 +1321,7 @@
     {
       "id": "fi65",
       "text": "Quelle céréale sert à fabriquer le pop-corn des salles de cinéma ?",
-      "image": "/quiz/films/fi65.svg",
+      "image": "/quiz/films/fi65.jpg",
       "choices": [
         {
           "text": "Le riz"
@@ -1561,8 +1417,7 @@
     },
     {
       "id": "fi69",
-      "text": "À quelle profession ce siège emblématique est-il associé ?",
-      "image": "/quiz/films/fi69.svg",
+      "text": "À quelle profession est associé le fauteuil pliant en toile, avec son nom écrit au dos, sur un tournage ?",
       "choices": [
         {
           "text": "Le cascadeur"
@@ -1700,7 +1555,7 @@
     {
       "id": "fi74",
       "text": "Quel pionnier français du cinéma a réalisé « Le Voyage dans la Lune » (1902) ?",
-      "image": "/quiz/films/fi74.svg",
+      "image": "/quiz/films/fi74.png",
       "choices": [
         {
           "text": "Louis Lumière"

@@ -24,7 +24,7 @@
     {
       "id": "gm02",
       "text": "Quel pays a ce drapeau ?",
-      "image": "/quiz/geographie-monde/gm02.svg",
+      "image": "/quiz/geographie-monde/gm02.png",
       "choices": [
         {
           "text": "Le Japon"
@@ -122,7 +122,7 @@
     {
       "id": "gm06",
       "text": "À quel pays appartient ce drapeau ?",
-      "image": "/quiz/geographie-monde/gm06.svg",
+      "image": "/quiz/geographie-monde/gm06.png",
       "choices": [
         {
           "text": "L'Irlande"
@@ -207,7 +207,7 @@
     {
       "id": "gm10",
       "text": "De quel pays est ce drapeau ?",
-      "image": "/quiz/geographie-monde/gm10.svg",
+      "image": "/quiz/geographie-monde/gm10.png",
       "choices": [
         {
           "text": "La Norvège"
@@ -312,7 +312,7 @@
     {
       "id": "gm14",
       "text": "Quel pays a ce drapeau bicolore ?",
-      "image": "/quiz/geographie-monde/gm14.svg",
+      "image": "/quiz/geographie-monde/gm14.png",
       "choices": [
         {
           "text": "La Suède"
@@ -424,7 +424,7 @@
     {
       "id": "gm19",
       "text": "De quel pays est ce drapeau carré ?",
-      "image": "/quiz/geographie-monde/gm19.svg",
+      "image": "/quiz/geographie-monde/gm19.png",
       "choices": [
         {
           "text": "La Suisse"
@@ -491,7 +491,7 @@
     {
       "id": "gm22",
       "text": "Quel pays a ce drapeau à neuf bandes ?",
-      "image": "/quiz/geographie-monde/gm22.svg",
+      "image": "/quiz/geographie-monde/gm22.png",
       "choices": [
         {
           "text": "Israël"
@@ -588,23 +588,24 @@
     },
     {
       "id": "gm26",
-      "text": "Lequel de ces drapeaux est celui de l'Allemagne ?",
+      "text": "À quel pays appartient ce drapeau ?",
+      "image": "/quiz/geographie-monde/gm26.png",
       "choices": [
         {
-          "image": "/quiz/geographie-monde/gm26-a.svg"
+          "text": "La Belgique"
         },
         {
-          "image": "/quiz/geographie-monde/gm26-b.svg"
+          "text": "L'Allemagne"
         },
         {
-          "image": "/quiz/geographie-monde/gm26-c.svg"
+          "text": "L'Autriche"
         },
         {
-          "image": "/quiz/geographie-monde/gm26-d.svg"
+          "text": "Les Pays-Bas"
         }
       ],
       "correct": [
-        2
+        1
       ],
       "seconds": 20
     },
@@ -685,20 +686,24 @@
     },
     {
       "id": "gm30",
-      "text": "Quel drapeau est celui de la France ?",
+      "text": "À quel pays appartient ce drapeau ?",
+      "image": "/quiz/geographie-monde/gm30.png",
       "choices": [
         {
-          "image": "/quiz/geographie-monde/gm30-a.svg"
+          "text": "Les Pays-Bas"
         },
         {
-          "image": "/quiz/geographie-monde/gm30-b.svg"
+          "text": "La Russie"
         },
         {
-          "image": "/quiz/geographie-monde/gm30-c.svg"
+          "text": "La France"
+        },
+        {
+          "text": "Le Luxembourg"
         }
       ],
       "correct": [
-        1
+        2
       ],
       "seconds": 17
     },
@@ -785,19 +790,20 @@
     },
     {
       "id": "gm34",
-      "text": "Quel drapeau est celui de l'Irlande ?",
+      "text": "À quel pays appartient ce drapeau ?",
+      "image": "/quiz/geographie-monde/gm34.png",
       "choices": [
         {
-          "image": "/quiz/geographie-monde/gm34-a.svg"
+          "text": "L'Irlande"
         },
         {
-          "image": "/quiz/geographie-monde/gm34-b.svg"
+          "text": "L'Italie"
         },
         {
-          "image": "/quiz/geographie-monde/gm34-c.svg"
+          "text": "La Côte d'Ivoire"
         },
         {
-          "image": "/quiz/geographie-monde/gm34-d.svg"
+          "text": "L'Inde"
         }
       ],
       "correct": [
@@ -896,8 +902,7 @@
     },
     {
       "id": "gm39",
-      "text": "Comment s'appelle la ligne rouge tracée au milieu de ce globe ?",
-      "image": "/quiz/geographie-monde/gm39.svg",
+      "text": "Comment s'appelle la ligne imaginaire qui fait le tour de la Terre à égale distance des deux pôles ?",
       "choices": [
         {
           "text": "Le méridien de Greenwich"
@@ -960,8 +965,7 @@
     },
     {
       "id": "gm42",
-      "text": "Comment appelle-t-on une ligne rouge reliant les deux pôles ?",
-      "image": "/quiz/geographie-monde/gm42.svg",
+      "text": "Comment appelle-t-on une ligne imaginaire reliant les deux pôles ?",
       "choices": [
         {
           "text": "Un parallèle"
@@ -1069,7 +1073,7 @@
     {
       "id": "gm47",
       "text": "Quel pays a ce drapeau ?",
-      "image": "/quiz/geographie-monde/gm47.svg",
+      "image": "/quiz/geographie-monde/gm47.png",
       "choices": [
         {
           "text": "La Pologne"
@@ -1145,7 +1149,7 @@
     {
       "id": "gm50",
       "text": "De quel pays est ce drapeau ?",
-      "image": "/quiz/geographie-monde/gm50.svg",
+      "image": "/quiz/geographie-monde/gm50.png",
       "choices": [
         {
           "text": "La Grèce"
@@ -1245,20 +1249,24 @@
     },
     {
       "id": "gm54",
-      "text": "Quel drapeau est celui de la Pologne ?",
+      "text": "À quel pays appartient ce drapeau ?",
+      "image": "/quiz/geographie-monde/gm54.png",
       "choices": [
         {
-          "image": "/quiz/geographie-monde/gm54-a.svg"
+          "text": "L'Indonésie"
         },
         {
-          "image": "/quiz/geographie-monde/gm54-b.svg"
+          "text": "Monaco"
         },
         {
-          "image": "/quiz/geographie-monde/gm54-c.svg"
+          "text": "La Pologne"
+        },
+        {
+          "text": "L'Autriche"
         }
       ],
       "correct": [
-        1
+        2
       ],
       "seconds": 17
     },
@@ -1319,7 +1327,7 @@
     {
       "id": "gm58",
       "text": "Quel pays a ce drapeau vert, blanc, vert ?",
-      "image": "/quiz/geographie-monde/gm58.svg",
+      "image": "/quiz/geographie-monde/gm58.png",
       "choices": [
         {
           "text": "Le Ghana"
@@ -1435,7 +1443,7 @@
     {
       "id": "gm63",
       "text": "Quel pays a ce drapeau ?",
-      "image": "/quiz/geographie-monde/gm63.svg",
+      "image": "/quiz/geographie-monde/gm63.png",
       "choices": [
         {
           "text": "Le Japon"
@@ -1520,7 +1528,7 @@
     {
       "id": "gm67",
       "text": "Quel pays a ce drapeau rouge, blanc et vert ?",
-      "image": "/quiz/geographie-monde/gm67.svg",
+      "image": "/quiz/geographie-monde/gm67.png",
       "choices": [
         {
           "text": "L'Italie"
@@ -1618,7 +1626,7 @@
     {
       "id": "gm71",
       "text": "Quel pays a ce drapeau rouge à croix blanche ?",
-      "image": "/quiz/geographie-monde/gm71.svg",
+      "image": "/quiz/geographie-monde/gm71.png",
       "choices": [
         {
           "text": "La Norvège"

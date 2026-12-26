@@ -44,26 +44,6 @@
       "seconds": 15
     },
     {
-      "id": "mu03",
-      "text": "À quelle famille d'instruments appartient celui-ci ?",
-      "image": "/quiz/musique/mu03.svg",
-      "choices": [
-        {
-          "text": "Les vents"
-        },
-        {
-          "text": "Les cordes"
-        },
-        {
-          "text": "Les percussions"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 17
-    },
-    {
       "id": "mu04",
       "text": "Lesquels de ces instruments sont des instruments à vent ?",
       "choices": [
@@ -136,29 +116,6 @@
       "seconds": 12
     },
     {
-      "id": "mu07",
-      "text": "Comment s'appelle cette note ?",
-      "image": "/quiz/musique/mu07.svg",
-      "choices": [
-        {
-          "text": "Une croche"
-        },
-        {
-          "text": "Une ronde"
-        },
-        {
-          "text": "Une noire"
-        },
-        {
-          "text": "Une blanche"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
-    },
-    {
       "id": "mu08",
       "text": "Dans un piano, des marteaux frappent des cordes pour produire le son.",
       "choices": [
@@ -228,28 +185,6 @@
       "seconds": 25
     },
     {
-      "id": "mu11",
-      "text": "Lequel de ces instruments se joue avec un archet ?",
-      "choices": [
-        {
-          "image": "/quiz/musique/mu11-a.svg"
-        },
-        {
-          "image": "/quiz/musique/mu11-b.svg"
-        },
-        {
-          "image": "/quiz/musique/mu11-c.svg"
-        },
-        {
-          "image": "/quiz/musique/mu11-d.svg"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
-    },
-    {
       "id": "mu12",
       "text": "Combien de lignes compte une portée ?",
       "choices": [
@@ -274,7 +209,7 @@
     {
       "id": "mu13",
       "text": "Comment s'appelle cet ensemble de lignes sur lequel s'écrit la musique ?",
-      "image": "/quiz/musique/mu13.svg",
+      "image": "/quiz/musique/mu13.png",
       "choices": [
         {
           "text": "La mesure"
@@ -365,8 +300,7 @@
     },
     {
       "id": "mu17",
-      "text": "Combien de touches noires voit-on sur cette octave de piano ?",
-      "image": "/quiz/musique/mu17.svg",
+      "text": "Combien de touches noires compte une octave de piano ?",
       "choices": [
         {
           "text": "4"
@@ -455,30 +389,6 @@
       "seconds": 25
     },
     {
-      "id": "mu21",
-      "text": "Lesquels de ces instruments sont des percussions ?",
-      "choices": [
-        {
-          "image": "/quiz/musique/mu21-a.svg"
-        },
-        {
-          "image": "/quiz/musique/mu21-b.svg"
-        },
-        {
-          "image": "/quiz/musique/mu21-c.svg"
-        },
-        {
-          "image": "/quiz/musique/mu21-d.svg"
-        }
-      ],
-      "correct": [
-        2,
-        3
-      ],
-      "multiple": true,
-      "seconds": 30
-    },
-    {
       "id": "mu22",
       "text": "Quel genre musical est né à La Nouvelle-Orléans ?",
       "choices": [
@@ -549,29 +459,6 @@
       ],
       "multiple": true,
       "seconds": 25
-    },
-    {
-      "id": "mu25",
-      "text": "Combien de temps dure cette note dans une mesure à quatre temps ?",
-      "image": "/quiz/musique/mu25.svg",
-      "choices": [
-        {
-          "text": "1 temps"
-        },
-        {
-          "text": "2 temps"
-        },
-        {
-          "text": "3 temps"
-        },
-        {
-          "text": "4 temps"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 20
     },
     {
       "id": "mu26",
@@ -667,8 +554,7 @@
     },
     {
       "id": "mu30",
-      "text": "Que fait ce signe placé devant une note ?",
-      "image": "/quiz/musique/mu30.svg",
+      "text": "Que fait un dièse (♯) placé devant une note ?",
       "choices": [
         {
           "text": "Il la monte d'un demi-ton"
@@ -756,7 +642,7 @@
     {
       "id": "mu34",
       "text": "Comment appelle-t-on ce support sonore à sillons ?",
-      "image": "/quiz/musique/mu34.svg",
+      "image": "/quiz/musique/mu34.jpg",
       "choices": [
         {
           "text": "Un CD"
@@ -865,7 +751,7 @@
     {
       "id": "mu39",
       "text": "Comment s'appelle cet instrument en cuivre ?",
-      "image": "/quiz/musique/mu39.svg",
+      "image": "/quiz/musique/mu39.jpg",
       "choices": [
         {
           "text": "Un saxophone"
@@ -953,7 +839,7 @@
     {
       "id": "mu43",
       "text": "À quoi sert cet objet à balancier ?",
-      "image": "/quiz/musique/mu43.svg",
+      "image": "/quiz/musique/mu43.jpg",
       "choices": [
         {
           "text": "À accorder les cordes"
@@ -1045,7 +931,7 @@
     {
       "id": "mu47",
       "text": "Quel est cet instrument à cordes pincées, très grand ?",
-      "image": "/quiz/musique/mu47.svg",
+      "image": "/quiz/musique/mu47.png",
       "choices": [
         {
           "text": "Une harpe"
@@ -1134,8 +1020,7 @@
     },
     {
       "id": "mu51",
-      "text": "Comment s'appelle ce silence ?",
-      "image": "/quiz/musique/mu51.svg",
+      "text": "Comment s'appelle le silence qui dure toute une mesure à quatre temps ?",
       "choices": [
         {
           "text": "Un soupir"
@@ -1218,31 +1103,9 @@
       "seconds": 12
     },
     {
-      "id": "mu55",
-      "text": "Lequel de ces instruments se joue en soufflant ?",
-      "choices": [
-        {
-          "image": "/quiz/musique/mu55-a.svg"
-        },
-        {
-          "image": "/quiz/musique/mu55-b.svg"
-        },
-        {
-          "image": "/quiz/musique/mu55-c.svg"
-        },
-        {
-          "image": "/quiz/musique/mu55-d.svg"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
-    },
-    {
       "id": "mu56",
       "text": "Quel est le nom de cet instrument fait de lames de couleurs ?",
-      "image": "/quiz/musique/mu56.svg",
+      "image": "/quiz/musique/mu56.jpg",
       "choices": [
         {
           "text": "Un xylophone"
@@ -1357,29 +1220,6 @@
       "seconds": 25
     },
     {
-      "id": "mu61",
-      "text": "Par rapport à la première note, la seconde dure…",
-      "image": "/quiz/musique/mu61.svg",
-      "choices": [
-        {
-          "text": "Le double"
-        },
-        {
-          "text": "La moitié"
-        },
-        {
-          "text": "Le quart"
-        },
-        {
-          "text": "Le même temps"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
-    },
-    {
       "id": "mu62",
       "text": "Quel genre musical est associé à Bob Marley ?",
       "choices": [
@@ -1450,7 +1290,7 @@
     {
       "id": "mu65",
       "text": "Comment s'appelle ce petit objet qui sert à gratter les cordes ?",
-      "image": "/quiz/musique/mu65.svg",
+      "image": "/quiz/musique/mu65.jpg",
       "choices": [
         {
           "text": "Une baguette"
@@ -1558,7 +1398,7 @@
     {
       "id": "mu70",
       "text": "Quel instrument à cordes pincées voit-on ici ?",
-      "image": "/quiz/musique/mu70.svg",
+      "image": "/quiz/musique/mu70.jpg",
       "choices": [
         {
           "text": "Un violon"
@@ -1646,7 +1486,7 @@
     {
       "id": "mu74",
       "text": "Comment s'appelle cet instrument à jingles ?",
-      "image": "/quiz/musique/mu74.svg",
+      "image": "/quiz/musique/mu74.jpg",
       "choices": [
         {
           "text": "Un triangle"
@@ -1666,7 +1506,7 @@
     {
       "id": "mu75",
       "text": "Combien de cordes compte cette guitare basse ?",
-      "image": "/quiz/musique/mu75.svg",
+      "image": "/quiz/musique/mu75.jpg",
       "choices": [
         {
           "text": "2"

@@ -61,7 +61,6 @@
     {
       "id": "ad03",
       "text": "Dans quelle décennie le CD audio est-il arrivé dans les magasins ?",
-      "image": "/quiz/annees-80-90-2000/ad03.svg",
       "choices": [
         {
           "text": "Années 2000"
@@ -128,7 +127,6 @@
     {
       "id": "ad06",
       "text": "Que faisait-on souvent avec un crayon sur une cassette audio ?",
-      "image": "/quiz/annees-80-90-2000/ad06.svg",
       "choices": [
         {
           "text": "Rembobiner la bande"
@@ -222,8 +220,7 @@
     },
     {
       "id": "ad10",
-      "text": "Quel jeu d'arcade de 1980 met en scène ce personnage jaune glouton ?",
-      "image": "/quiz/annees-80-90-2000/ad10.svg",
+      "text": "Quel jeu d'arcade de 1980 met en scène un personnage jaune glouton qui mange des gommes dans un labyrinthe ?",
       "choices": [
         {
           "text": "Asteroids"
@@ -290,7 +287,7 @@
     {
       "id": "ad13",
       "text": "Cet objet est encore le symbole du bouton « Enregistrer ». Quel est-il ?",
-      "image": "/quiz/annees-80-90-2000/ad13.svg",
+      "image": "/quiz/annees-80-90-2000/ad13.jpg",
       "choices": [
         {
           "text": "Un CD"
@@ -406,8 +403,8 @@
     },
     {
       "id": "ad18",
-      "text": "Que fallait-il faire pour que ce petit jouet électronique « survive » ?",
-      "image": "/quiz/annees-80-90-2000/ad18.svg",
+      "text": "Que fallait-il faire pour que ce petit jouet électronique de 1996 « survive » ?",
+      "image": "/quiz/annees-80-90-2000/ad18.jpg",
       "choices": [
         {
           "text": "Le secouer chaque heure"
@@ -508,7 +505,7 @@
     {
       "id": "ad22",
       "text": "Quel accessoire de gym coloré, à la mode dans les années 80, couvre les jambes ?",
-      "image": "/quiz/annees-80-90-2000/ad22.svg",
+      "image": "/quiz/annees-80-90-2000/ad22.jpg",
       "choices": [
         {
           "text": "Des moufles"
@@ -581,7 +578,7 @@
     {
       "id": "ad25",
       "text": "Comment appelle-t-on ce type de téléphone portable ?",
-      "image": "/quiz/annees-80-90-2000/ad25.svg",
+      "image": "/quiz/annees-80-90-2000/ad25.png",
       "choices": [
         {
           "text": "À clapet"
@@ -682,7 +679,7 @@
     {
       "id": "ad29",
       "text": "Quel format de cassette vidéo a dominé le marché grand public ?",
-      "image": "/quiz/annees-80-90-2000/ad29.svg",
+      "image": "/quiz/annees-80-90-2000/ad29.jpg",
       "choices": [
         {
           "text": "DVD"
@@ -775,28 +772,6 @@
       "seconds": 15
     },
     {
-      "id": "ad33",
-      "text": "Lequel de ces objets est une disquette ?",
-      "choices": [
-        {
-          "image": "/quiz/annees-80-90-2000/ad33-a.svg"
-        },
-        {
-          "image": "/quiz/annees-80-90-2000/ad33-b.svg"
-        },
-        {
-          "image": "/quiz/annees-80-90-2000/ad33-c.svg"
-        },
-        {
-          "image": "/quiz/annees-80-90-2000/ad33-d.svg"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
-    },
-    {
       "id": "ad34",
       "text": "En quelle année YouTube est-il né ?",
       "choices": [
@@ -874,7 +849,6 @@
     {
       "id": "ad37",
       "text": "Que glissait-on dans une cabine téléphonique publique pour payer l'appel ?",
-      "image": "/quiz/annees-80-90-2000/ad37.svg",
       "choices": [
         {
           "text": "Une disquette"
@@ -937,8 +911,7 @@
     },
     {
       "id": "ad40",
-      "text": "Quel baladeur numérique, lancé en 2001, a popularisé les fichiers MP3 ?",
-      "image": "/quiz/annees-80-90-2000/ad40.svg",
+      "text": "Quel baladeur numérique, lancé en 2001 par Apple, a popularisé les fichiers MP3 ?",
       "choices": [
         {
           "text": "Le Walkman"
@@ -1046,7 +1019,7 @@
     {
       "id": "ad45",
       "text": "Quelle console portable à petit écran vert est sortie en 1989 ?",
-      "image": "/quiz/annees-80-90-2000/ad45.svg",
+      "image": "/quiz/annees-80-90-2000/ad45.png",
       "choices": [
         {
           "text": "PSP"
@@ -1144,7 +1117,7 @@
     {
       "id": "ad49",
       "text": "Quel terminal français servait à consulter l'annuaire et les services en ligne ?",
-      "image": "/quiz/annees-80-90-2000/ad49.svg",
+      "image": "/quiz/annees-80-90-2000/ad49.jpg",
       "choices": [
         {
           "text": "Le fax"
@@ -1214,7 +1187,7 @@
     {
       "id": "ad52",
       "text": "Comment appelle-t-on ce type d'appareil photo à pellicule ?",
-      "image": "/quiz/annees-80-90-2000/ad52.svg",
+      "image": "/quiz/annees-80-90-2000/ad52.jpg",
       "choices": [
         {
           "text": "Un reflex numérique"
@@ -1302,8 +1275,8 @@
     },
     {
       "id": "ad56",
-      "text": "Combien de petits carrés colorés compte ce casse-tête au total ?",
-      "image": "/quiz/annees-80-90-2000/ad56.svg",
+      "text": "Combien de petits carrés colorés compte au total un Rubik's Cube 3×3 ?",
+      "image": "/quiz/annees-80-90-2000/ad56.jpg",
       "choices": [
         {
           "text": "54"
@@ -1398,7 +1371,7 @@
     {
       "id": "ad60",
       "text": "Quel petit objet a progressivement remplacé la disquette pour transporter des fichiers ?",
-      "image": "/quiz/annees-80-90-2000/ad60.svg",
+      "image": "/quiz/annees-80-90-2000/ad60.jpg",
       "choices": [
         {
           "text": "Le fax"
@@ -1514,8 +1487,7 @@
     },
     {
       "id": "ad65",
-      "text": "Quel jeu culte, créé en 1984, évoquent ces pièces qui tombent ?",
-      "image": "/quiz/annees-80-90-2000/ad65.svg",
+      "text": "Quel jeu culte, créé en 1984 par Alexeï Pajitnov, fait tomber des pièces géométriques ?",
       "choices": [
         {
           "text": "Space Invaders"
@@ -1580,28 +1552,6 @@
       "seconds": 15
     },
     {
-      "id": "ad68",
-      "text": "Lequel de ces objets servait à écouter des CD en se promenant ?",
-      "choices": [
-        {
-          "image": "/quiz/annees-80-90-2000/ad68-a.svg"
-        },
-        {
-          "image": "/quiz/annees-80-90-2000/ad68-b.svg"
-        },
-        {
-          "image": "/quiz/annees-80-90-2000/ad68-c.svg"
-        },
-        {
-          "image": "/quiz/annees-80-90-2000/ad68-d.svg"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
-    },
-    {
       "id": "ad69",
       "text": "Lesquels de ces groupes sont britanniques ?",
       "choices": [
@@ -1656,8 +1606,8 @@
     },
     {
       "id": "ad71",
-      "text": "Quel appareil des années 80 est dessiné ici ?",
-      "image": "/quiz/annees-80-90-2000/ad71.svg",
+      "text": "Quel appareil des années 80 voit-on ici ?",
+      "image": "/quiz/annees-80-90-2000/ad71.jpg",
       "choices": [
         {
           "text": "Un lecteur MP3"
@@ -1774,7 +1724,6 @@
     {
       "id": "ad76",
       "text": "Quel appareil envoyait une copie de document papier par la ligne téléphonique ?",
-      "image": "/quiz/annees-80-90-2000/ad76.svg",
       "choices": [
         {
           "text": "Le modem"

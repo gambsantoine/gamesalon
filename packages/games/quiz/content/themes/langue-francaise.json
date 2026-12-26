@@ -27,7 +27,7 @@
     {
       "id": "lf02",
       "text": "Comment s'écrit le nom de ces petits légumes verts ?",
-      "image": "/quiz/langue-francaise/lf02.svg",
+      "image": "/quiz/langue-francaise/lf02.jpg",
       "choices": [
         {
           "text": "Poix"
@@ -118,8 +118,7 @@
     },
     {
       "id": "lf06",
-      "text": "Comment s'écrit le mot qui désigne ce liquide vital ?",
-      "image": "/quiz/langue-francaise/lf06.svg",
+      "text": "Comment s'écrit le mot qui désigne le liquide rouge qui circule dans les veines ?",
       "choices": [
         {
           "text": "Sans"
@@ -182,8 +181,7 @@
     },
     {
       "id": "lf09",
-      "text": "Lesquels de ces mots s'écrivent avec cette ligature (le o et le e liés) ?",
-      "image": "/quiz/langue-francaise/lf09.svg",
+      "text": "Lesquels de ces mots s'écrivent avec la ligature « œ » (le o et le e liés) ?",
       "choices": [
         {
           "text": "Poêle"
@@ -331,8 +329,7 @@
     },
     {
       "id": "lf15",
-      "text": "Quelle expression illustre ce dessin ?",
-      "image": "/quiz/langue-francaise/lf15.svg",
+      "text": "Quelle expression signifie être très généreux ?",
       "choices": [
         {
           "text": "Avoir le cœur sur la main"
@@ -392,8 +389,7 @@
     },
     {
       "id": "lf18",
-      "text": "Quelle expression illustre ce dessin ?",
-      "image": "/quiz/langue-francaise/lf18.svg",
+      "text": "Quelle expression signifie renoncer à deviner la réponse ?",
       "choices": [
         {
           "text": "Avoir un chat dans la gorge"
@@ -481,8 +477,7 @@
     },
     {
       "id": "lf22",
-      "text": "Cette image illustre « Il a un cœur de pierre ». Quelle figure de style est employée ?",
-      "image": "/quiz/langue-francaise/lf22.svg",
+      "text": "Dans « Il a un cœur de pierre », quelle figure de style est employée ?",
       "choices": [
         {
           "text": "Une comparaison"
@@ -539,28 +534,6 @@
         0
       ],
       "seconds": 15
-    },
-    {
-      "id": "lf25",
-      "text": "Quel dessin représente un « cygne » (et non un « signe ») ?",
-      "choices": [
-        {
-          "image": "/quiz/langue-francaise/lf25-a.svg"
-        },
-        {
-          "image": "/quiz/langue-francaise/lf25-b.svg"
-        },
-        {
-          "image": "/quiz/langue-francaise/lf25-c.svg"
-        },
-        {
-          "image": "/quiz/langue-francaise/lf25-d.svg"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
     },
     {
       "id": "lf26",
@@ -645,8 +618,7 @@
     },
     {
       "id": "lf29",
-      "text": "Comment appelle-t-on ces signes de ponctuation qui encadrent une citation ?",
-      "image": "/quiz/langue-francaise/lf29.svg",
+      "text": "Comment appelle-t-on les signes « » qui encadrent une citation ?",
       "choices": [
         {
           "text": "Des crochets"
@@ -753,8 +725,7 @@
     },
     {
       "id": "lf34",
-      "text": "Comment s'appelle ce signe qui coiffe parfois une voyelle ?",
-      "image": "/quiz/langue-francaise/lf34.svg",
+      "text": "Comment s'appelle le signe « ^ » qui coiffe parfois une voyelle ?",
       "choices": [
         {
           "text": "Un accent circonflexe"
@@ -798,8 +769,7 @@
     },
     {
       "id": "lf36",
-      "text": "Quel mot correspond à ce dessin ?",
-      "image": "/quiz/langue-francaise/lf36.svg",
+      "text": "Quel mot désigne la vaste étendue d'eau salée qui borde les continents ?",
       "choices": [
         {
           "text": "La mare"
@@ -914,28 +884,6 @@
       "seconds": 15
     },
     {
-      "id": "lf41",
-      "text": "Lequel de ces dessins correspond au mot « ver » (de terre) ?",
-      "choices": [
-        {
-          "image": "/quiz/langue-francaise/lf41-a.svg"
-        },
-        {
-          "image": "/quiz/langue-francaise/lf41-b.svg"
-        },
-        {
-          "image": "/quiz/langue-francaise/lf41-c.svg"
-        },
-        {
-          "image": "/quiz/langue-francaise/lf41-d.svg"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
-    },
-    {
       "id": "lf42",
       "text": "Le mot « robot » vient d'une langue slave : laquelle ?",
       "choices": [
@@ -990,8 +938,7 @@
     },
     {
       "id": "lf44",
-      "text": "Comment s'appelle ce signe de ponctuation ?",
-      "image": "/quiz/langue-francaise/lf44.svg",
+      "text": "Comment s'appelle le signe de ponctuation « ; » ?",
       "choices": [
         {
           "text": "Les deux-points"
@@ -1070,8 +1017,7 @@
     },
     {
       "id": "lf48",
-      "text": "Que signifie l'expression imagée illustrée ici ?",
-      "image": "/quiz/langue-francaise/lf48.svg",
+      "text": "Que signifie l'expression « poser un lapin » ?",
       "choices": [
         {
           "text": "Faire un cadeau surprise"
@@ -1165,8 +1111,7 @@
     },
     {
       "id": "lf52",
-      "text": "Quelle expression illustre ce dessin ?",
-      "image": "/quiz/langue-francaise/lf52.svg",
+      "text": "Quelle expression signifie être distrait, rêveur ?",
       "choices": [
         {
           "text": "Être au septième ciel"
@@ -1252,7 +1197,6 @@
     {
       "id": "lf56",
       "text": "Complète le proverbe : « Qui vole un œuf vole un… »",
-      "image": "/quiz/langue-francaise/lf56.svg",
       "choices": [
         {
           "text": "Bœuf"
@@ -1322,7 +1266,6 @@
     {
       "id": "lf59",
       "text": "De quelle langue vient le mot « kayak » ?",
-      "image": "/quiz/langue-francaise/lf59.svg",
       "choices": [
         {
           "text": "Le norvégien"
@@ -1422,8 +1365,7 @@
     },
     {
       "id": "lf63",
-      "text": "Quelle expression météo illustre ce dessin ?",
-      "image": "/quiz/langue-francaise/lf63.svg",
+      "text": "Quelle expression météo désigne une très forte pluie ?",
       "choices": [
         {
           "text": "Il gèle à pierre fendre"
@@ -1546,7 +1488,6 @@
     {
       "id": "lf68",
       "text": "De quelle langue vient le mot « tsunami » ?",
-      "image": "/quiz/langue-francaise/lf68.svg",
       "choices": [
         {
           "text": "Le japonais"
@@ -1639,28 +1580,6 @@
       "seconds": 25
     },
     {
-      "id": "lf72",
-      "text": "Lequel de ces signes est une cédille ?",
-      "choices": [
-        {
-          "image": "/quiz/langue-francaise/lf72-a.svg"
-        },
-        {
-          "image": "/quiz/langue-francaise/lf72-b.svg"
-        },
-        {
-          "image": "/quiz/langue-francaise/lf72-c.svg"
-        },
-        {
-          "image": "/quiz/langue-francaise/lf72-d.svg"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
-    },
-    {
       "id": "lf73",
       "text": "Le mot « silhouette » vient du nom d'un…",
       "choices": [
@@ -1706,8 +1625,7 @@
     },
     {
       "id": "lf75",
-      "text": "Quelle expression illustre ce dessin ?",
-      "image": "/quiz/langue-francaise/lf75.svg",
+      "text": "Quelle expression signifie avoir des idées noires, être déprimé ?",
       "choices": [
         {
           "text": "Avoir un fou rire"
@@ -1804,8 +1722,7 @@
     },
     {
       "id": "lf79",
-      "text": "Ce dessin illustre « Un tiens vaut mieux que deux tu l'auras ». Que veut-il dire ?",
-      "image": "/quiz/langue-francaise/lf79.svg",
+      "text": "Que signifie le proverbe « Un tiens vaut mieux que deux tu l'auras » ?",
       "choices": [
         {
           "text": "Mieux vaut ce qu'on tient"

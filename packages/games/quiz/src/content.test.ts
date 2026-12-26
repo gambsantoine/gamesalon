@@ -35,7 +35,7 @@ describe("thèmes JSON (content/themes)", () => {
         const n = t.questions.length;
         const withImage = t.questions.filter((q) => q.image || q.choices.some((c) => c.image)).length;
         const multiple = t.questions.filter((q) => q.multiple).length;
-        expect(withImage / n).toBeGreaterThanOrEqual(0.2);
+        expect(withImage / n).toBeLessThanOrEqual(0.3); // images réelles seulement, 25 % au plus
         expect(multiple / n).toBeGreaterThanOrEqual(0.15);
         expect(multiple / n).toBeLessThanOrEqual(0.4);
         expect(new Set(t.questions.map((q) => q.choices.length)).size).toBeGreaterThanOrEqual(3);
@@ -43,6 +43,7 @@ describe("thèmes JSON (content/themes)", () => {
       it("les images référencées existent dans apps/web/public", () => {
         for (const q of t.questions) for (const src of [q.image, ...q.choices.map((c) => c.image)]) {
           if (src && src.startsWith("/")) expect(existsSync(join(publicDir, src)), `${t.id}/${q.id} : ${src}`).toBe(true);
+          if (src && src.startsWith("/quiz/")) expect(src, `${t.id}/${q.id} : image réelle (jpg/png/webp), pas de SVG généré`).toMatch(/\.(jpe?g|png|webp)$/i);
         }
       });
     });

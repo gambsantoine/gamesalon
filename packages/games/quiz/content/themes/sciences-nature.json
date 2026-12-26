@@ -26,8 +26,7 @@
     },
     {
       "id": "sn02",
-      "text": "Comment s'appellent les petites boules bleues qui tournent autour du noyau ?",
-      "image": "/quiz/sciences-nature/sn02.svg",
+      "text": "Comment s'appellent les particules de charge négative qui tournent autour du noyau d'un atome ?",
       "choices": [
         {
           "text": "Les ions"
@@ -86,25 +85,6 @@
       "seconds": 15
     },
     {
-      "id": "sn05",
-      "text": "Lequel de ces schémas représente un gaz (particules très espacées) ?",
-      "choices": [
-        {
-          "image": "/quiz/sciences-nature/sn05-a.svg"
-        },
-        {
-          "image": "/quiz/sciences-nature/sn05-b.svg"
-        },
-        {
-          "image": "/quiz/sciences-nature/sn05-c.svg"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 17
-    },
-    {
       "id": "sn06",
       "text": "Quel gaz les plantes absorbent-elles pour la photosynthèse ?",
       "choices": [
@@ -128,8 +108,7 @@
     },
     {
       "id": "sn07",
-      "text": "Comment s'appelle le passage de l'eau liquide à la vapeur, montré par les flèches ?",
-      "image": "/quiz/sciences-nature/sn07.svg",
+      "text": "Comment s'appelle le passage de l'eau liquide à l'état de vapeur ?",
       "choices": [
         {
           "text": "La congélation"
@@ -185,23 +164,6 @@
       "seconds": 10
     },
     {
-      "id": "sn10",
-      "text": "La lampe de ce circuit est-elle allumée ?",
-      "image": "/quiz/sciences-nature/sn10.svg",
-      "choices": [
-        {
-          "text": "Oui, elle brille"
-        },
-        {
-          "text": "Non, le circuit est ouvert"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
-    },
-    {
       "id": "sn11",
       "text": "Quel est le symbole chimique de l'or ?",
       "choices": [
@@ -247,8 +209,7 @@
     },
     {
       "id": "sn13",
-      "text": "Quelle force est représentée par la flèche noire dirigée vers le bas ?",
-      "image": "/quiz/sciences-nature/sn13.svg",
+      "text": "Quelle force attire les objets vers le sol, dirigée vers le bas ?",
       "choices": [
         {
           "text": "Le frottement"
@@ -292,8 +253,7 @@
     },
     {
       "id": "sn15",
-      "text": "Comment s'appelle la partie violette de cette cellule, qui contient l'ADN ?",
-      "image": "/quiz/sciences-nature/sn15.svg",
+      "text": "Comment s'appelle la partie de la cellule qui contient l'ADN ?",
       "choices": [
         {
           "text": "La membrane"
@@ -315,8 +275,7 @@
     },
     {
       "id": "sn16",
-      "text": "Quelle planète est marquée en rouge sur ce schéma (3e orbite) ?",
-      "image": "/quiz/sciences-nature/sn16.svg",
+      "text": "Quelle est la troisième planète à partir du Soleil ?",
       "choices": [
         {
           "text": "Jupiter"
@@ -388,8 +347,7 @@
     },
     {
       "id": "sn19",
-      "text": "Que se passe-t-il sur Terre quand la Lune est placée comme sur ce schéma ?",
-      "image": "/quiz/sciences-nature/sn19.svg",
+      "text": "Que se passe-t-il sur Terre quand la Lune passe exactement entre la Terre et le Soleil ?",
       "choices": [
         {
           "text": "Une éclipse de Lune"
@@ -411,8 +369,7 @@
     },
     {
       "id": "sn20",
-      "text": "Comment s'appelle la couche rouge, tout au centre de la Terre ?",
-      "image": "/quiz/sciences-nature/sn20.svg",
+      "text": "Comment s'appelle la couche tout au centre de la Terre ?",
       "choices": [
         {
           "text": "Le noyau"
@@ -649,26 +606,6 @@
       "seconds": 15
     },
     {
-      "id": "sn30",
-      "text": "Quel animal peut occuper la case « ? » de cette chaîne alimentaire ?",
-      "image": "/quiz/sciences-nature/sn30.svg",
-      "choices": [
-        {
-          "text": "Un pingouin"
-        },
-        {
-          "text": "Un lapin"
-        },
-        {
-          "text": "Un requin"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 17
-    },
-    {
       "id": "sn31",
       "text": "Qui a formulé la loi de la gravitation universelle ?",
       "choices": [
@@ -692,8 +629,7 @@
     },
     {
       "id": "sn32",
-      "text": "Ces deux aimants vont-ils s'attirer ou se repousser ?",
-      "image": "/quiz/sciences-nature/sn32.svg",
+      "text": "Que se passe-t-il quand on rapproche deux pôles nord de deux aimants ?",
       "choices": [
         {
           "text": "Rien ne se passera"
@@ -818,8 +754,7 @@
     },
     {
       "id": "sn37",
-      "text": "Quel phénomène montre ce schéma quand la lumière blanche traverse le prisme ?",
-      "image": "/quiz/sciences-nature/sn37.svg",
+      "text": "Quel phénomène sépare la lumière blanche en arc-en-ciel quand elle traverse un prisme ?",
       "choices": [
         {
           "text": "La réflexion"
@@ -836,29 +771,6 @@
       ],
       "correct": [
         2
-      ],
-      "seconds": 20
-    },
-    {
-      "id": "sn38",
-      "text": "Selon la loi de la réflexion, que vaut l'angle « ? » du rayon réfléchi ?",
-      "image": "/quiz/sciences-nature/sn38.svg",
-      "choices": [
-        {
-          "text": "60°"
-        },
-        {
-          "text": "15°"
-        },
-        {
-          "text": "90°"
-        },
-        {
-          "text": "30°"
-        }
-      ],
-      "correct": [
-        3
       ],
       "seconds": 20
     },
@@ -908,8 +820,7 @@
     },
     {
       "id": "sn41",
-      "text": "Quel gaz la plante rejette-t-elle (flèche « ? ») lors de la photosynthèse ?",
-      "image": "/quiz/sciences-nature/sn41.svg",
+      "text": "Quel gaz la plante rejette-t-elle lors de la photosynthèse ?",
       "choices": [
         {
           "text": "Le CO2"
@@ -955,8 +866,7 @@
     },
     {
       "id": "sn43",
-      "text": "Comment appelle-t-on la forme de la molécule d'ADN dessinée ici ?",
-      "image": "/quiz/sciences-nature/sn43.svg",
+      "text": "Quelle forme a la molécule d'ADN ?",
       "choices": [
         {
           "text": "Un cercle"
@@ -1165,8 +1075,7 @@
     },
     {
       "id": "sn51",
-      "text": "Quelle est la formule de cette molécule (un carbone gris, deux oxygènes rouges) ?",
-      "image": "/quiz/sciences-nature/sn51.svg",
+      "text": "Quelle est la formule chimique du dioxyde de carbone ?",
       "choices": [
         {
           "text": "H2O"
@@ -1210,8 +1119,7 @@
     },
     {
       "id": "sn53",
-      "text": "Comment s'appelle la roche en fusion qui s'écoule hors du volcan (flèche) ?",
-      "image": "/quiz/sciences-nature/sn53.svg",
+      "text": "Comment s'appelle la roche en fusion qui s'écoule d'un volcan en éruption ?",
       "choices": [
         {
           "text": "La pierre ponce"
@@ -1299,25 +1207,6 @@
         0
       ],
       "seconds": 10
-    },
-    {
-      "id": "sn57",
-      "text": "Lequel de ces symboles électriques représente une lampe ?",
-      "choices": [
-        {
-          "image": "/quiz/sciences-nature/sn57-a.svg"
-        },
-        {
-          "image": "/quiz/sciences-nature/sn57-b.svg"
-        },
-        {
-          "image": "/quiz/sciences-nature/sn57-c.svg"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 17
     },
     {
       "id": "sn58",
@@ -1514,26 +1403,6 @@
       "seconds": 10
     },
     {
-      "id": "sn66",
-      "text": "Quel stade manque dans le cycle de vie de ce papillon ?",
-      "image": "/quiz/sciences-nature/sn66.svg",
-      "choices": [
-        {
-          "text": "Un nouvel œuf"
-        },
-        {
-          "text": "Le papillon adulte"
-        },
-        {
-          "text": "Un têtard"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 17
-    },
-    {
       "id": "sn67",
       "text": "Quelle particule porte une charge électrique négative ?",
       "choices": [
@@ -1560,26 +1429,6 @@
         1
       ],
       "seconds": 20
-    },
-    {
-      "id": "sn68",
-      "text": "Dans ce circuit, comment sont montées les deux lampes ?",
-      "image": "/quiz/sciences-nature/sn68.svg",
-      "choices": [
-        {
-          "text": "En dérivation"
-        },
-        {
-          "text": "En série"
-        },
-        {
-          "text": "En court-circuit"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 17
     },
     {
       "id": "sn69",
@@ -1655,29 +1504,6 @@
         3
       ],
       "seconds": 15
-    },
-    {
-      "id": "sn72",
-      "text": "Quel volume d'eau lit-on sur cette éprouvette graduée ?",
-      "image": "/quiz/sciences-nature/sn72.svg",
-      "choices": [
-        {
-          "text": "40 mL"
-        },
-        {
-          "text": "4 mL"
-        },
-        {
-          "text": "36 mL"
-        },
-        {
-          "text": "44 mL"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
     },
     {
       "id": "sn73",

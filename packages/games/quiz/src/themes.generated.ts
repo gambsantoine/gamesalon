@@ -11,8 +11,7 @@ export const GENERATED_THEMES: Theme[] = [
     "questions": [
       {
         "id": "an01",
-        "text": "Quelle étape manque dans la vie du papillon ?",
-        "image": "/quiz/animaux-monde/an01.svg",
+        "text": "Quelle étape se trouve entre la chenille et le papillon adulte ?",
         "choices": [
           {
             "text": "La graine"
@@ -203,8 +202,8 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "an10",
-        "text": "Combien de pattes a l'animal dessiné ?",
-        "image": "/quiz/animaux-monde/an10.svg",
+        "text": "Combien de pattes a l'animal photographié ?",
+        "image": "/quiz/animaux-monde/an10.jpg",
         "choices": [
           {
             "text": "8"
@@ -331,29 +330,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 15
       },
       {
-        "id": "an15",
-        "text": "Quel animal a laissé ces traces ?",
-        "image": "/quiz/animaux-monde/an15.svg",
-        "choices": [
-          {
-            "text": "Un oiseau"
-          },
-          {
-            "text": "Un cerf"
-          },
-          {
-            "text": "Un serpent"
-          },
-          {
-            "text": "Un chat"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 20
-      },
-      {
         "id": "an16",
         "text": "Quel animal de nos régions hiberne en hiver ?",
         "choices": [
@@ -445,29 +421,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 10
       },
       {
-        "id": "an20",
-        "text": "À quel groupe appartient l'animal dessiné ?",
-        "image": "/quiz/animaux-monde/an20.svg",
-        "choices": [
-          {
-            "text": "Les crustacés"
-          },
-          {
-            "text": "Les reptiles"
-          },
-          {
-            "text": "Les mollusques"
-          },
-          {
-            "text": "Les insectes"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 20
-      },
-      {
         "id": "an21",
         "text": "Lequel de ces animaux est un reptile ?",
         "choices": [
@@ -547,28 +500,6 @@ export const GENERATED_THEMES: Theme[] = [
           0
         ],
         "seconds": 15
-      },
-      {
-        "id": "an24",
-        "text": "Quelle forme ont les alvéoles d'une ruche d'abeilles ?",
-        "choices": [
-          {
-            "image": "/quiz/animaux-monde/an24-2.svg"
-          },
-          {
-            "image": "/quiz/animaux-monde/an24-1.svg"
-          },
-          {
-            "image": "/quiz/animaux-monde/an24-4.svg"
-          },
-          {
-            "image": "/quiz/animaux-monde/an24-3.svg"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 20
       },
       {
         "id": "an25",
@@ -773,29 +704,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 15
       },
       {
-        "id": "an34",
-        "text": "Quel type d'animal est dessiné ici ?",
-        "image": "/quiz/animaux-monde/an34.svg",
-        "choices": [
-          {
-            "text": "Un mollusque"
-          },
-          {
-            "text": "Un insecte"
-          },
-          {
-            "text": "Un crustacé"
-          },
-          {
-            "text": "Un arachnide"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 20
-      },
-      {
         "id": "an35",
         "text": "Quel animal est un mammifère marin ?",
         "choices": [
@@ -816,28 +724,6 @@ export const GENERATED_THEMES: Theme[] = [
           3
         ],
         "seconds": 15
-      },
-      {
-        "id": "an36",
-        "text": "Dans quel milieu vit le lion ?",
-        "choices": [
-          {
-            "image": "/quiz/animaux-monde/an36-3.svg"
-          },
-          {
-            "image": "/quiz/animaux-monde/an36-4.svg"
-          },
-          {
-            "image": "/quiz/animaux-monde/an36-1.svg"
-          },
-          {
-            "image": "/quiz/animaux-monde/an36-2.svg"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 20
       },
       {
         "id": "an37",
@@ -1056,28 +942,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 15
       },
       {
-        "id": "an46",
-        "text": "Dans quel milieu vit l'ours polaire ?",
-        "choices": [
-          {
-            "image": "/quiz/animaux-monde/an46-3.svg"
-          },
-          {
-            "image": "/quiz/animaux-monde/an46-4.svg"
-          },
-          {
-            "image": "/quiz/animaux-monde/an46-2.svg"
-          },
-          {
-            "image": "/quiz/animaux-monde/an46-1.svg"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 20
-      },
-      {
         "id": "an47",
         "text": "Quel est le plus grand oiseau du monde ?",
         "choices": [
@@ -1192,8 +1056,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "an52",
-        "text": "Quel animal a laissé ces traces à deux sabots ?",
-        "image": "/quiz/animaux-monde/an52.svg",
+        "text": "Quel animal laisse des traces à deux sabots ?",
         "choices": [
           {
             "text": "Un oiseau"
@@ -1256,28 +1119,6 @@ export const GENERATED_THEMES: Theme[] = [
           3
         ],
         "seconds": 15
-      },
-      {
-        "id": "an55",
-        "text": "Dans quel milieu vit le dromadaire ?",
-        "choices": [
-          {
-            "image": "/quiz/animaux-monde/an55-1.svg"
-          },
-          {
-            "image": "/quiz/animaux-monde/an55-3.svg"
-          },
-          {
-            "image": "/quiz/animaux-monde/an55-4.svg"
-          },
-          {
-            "image": "/quiz/animaux-monde/an55-2.svg"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 20
       },
       {
         "id": "an56",
@@ -1556,29 +1397,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 10
       },
       {
-        "id": "an68",
-        "text": "Quel animal a laissé ces traces de pattes ?",
-        "image": "/quiz/animaux-monde/an68.svg",
-        "choices": [
-          {
-            "text": "Un oiseau"
-          },
-          {
-            "text": "Un cerf"
-          },
-          {
-            "text": "Un cheval"
-          },
-          {
-            "text": "Un chat"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 20
-      },
-      {
         "id": "an69",
         "text": "Combien de bosses a un dromadaire ?",
         "choices": [
@@ -1766,7 +1584,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "an03",
         "text": "Comment s'appelle ce portique, très présent dans la culture japonaise ?",
-        "image": "/quiz/animes/an03.svg",
+        "image": "/quiz/animes/an03.jpg",
         "choices": [
           {
             "text": "Une pagode"
@@ -1883,7 +1701,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "an08",
         "text": "Quel art japonais consiste à plier du papier, sans colle ni ciseaux ?",
-        "image": "/quiz/animes/an08.svg",
+        "image": "/quiz/animes/an08.jpg",
         "choices": [
           {
             "text": "L'ikebana"
@@ -1997,7 +1815,6 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "an13",
         "text": "Dans quel sens lit-on un manga japonais traditionnel ?",
-        "image": "/quiz/animes/an13.svg",
         "choices": [
           {
             "text": "De droite à gauche"
@@ -2069,8 +1886,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "an16",
-        "text": "Que signifie cette veine en croix sur le front d'un personnage de manga ?",
-        "image": "/quiz/animes/an16.svg",
+        "text": "Que signifie la veine en croix qui apparaît sur le front d'un personnage de manga ?",
         "choices": [
           {
             "text": "La colère"
@@ -2132,31 +1948,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 15
       },
       {
-        "id": "an19",
-        "text": "Lesquels de ces éléments évoquent le Japon ?",
-        "choices": [
-          {
-            "image": "/quiz/animes/an19-a.svg"
-          },
-          {
-            "image": "/quiz/animes/an19-b.svg"
-          },
-          {
-            "image": "/quiz/animes/an19-c.svg"
-          },
-          {
-            "image": "/quiz/animes/an19-d.svg"
-          }
-        ],
-        "correct": [
-          0,
-          2,
-          3
-        ],
-        "multiple": true,
-        "seconds": 30
-      },
-      {
         "id": "an20",
         "text": "Quel studio a produit « Dragon Ball », « One Piece » et « Sailor Moon » ?",
         "choices": [
@@ -2216,7 +2007,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "an23",
         "text": "Comment s'appelle cette étoile de lancer associée aux ninjas ?",
-        "image": "/quiz/animes/an23.svg",
+        "image": "/quiz/animes/an23.jpg",
         "choices": [
           {
             "text": "Un nunchaku"
@@ -2301,7 +2092,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "an27",
         "text": "Quel est ce volcan sacré, point culminant du Japon ?",
-        "image": "/quiz/animes/an27.svg",
+        "image": "/quiz/animes/an27.jpg",
         "choices": [
           {
             "text": "Le Sakurajima"
@@ -2415,7 +2206,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "an32",
         "text": "Comment s'appelle cette boulette de riz triangulaire ?",
-        "image": "/quiz/animes/an32.svg",
+        "image": "/quiz/animes/an32.jpg",
         "choices": [
           {
             "text": "Un mochi"
@@ -2574,7 +2365,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "an39",
         "text": "Quelle est cette fleur dont la floraison est fêtée au printemps au Japon ?",
-        "image": "/quiz/animes/an39.svg",
+        "image": "/quiz/animes/an39.jpg",
         "choices": [
           {
             "text": "Le lotus"
@@ -2682,7 +2473,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "an44",
         "text": "Comment s'appelle ce chat porte-bonheur japonais à la patte levée ?",
-        "image": "/quiz/animes/an44.svg",
+        "image": "/quiz/animes/an44.jpg",
         "choices": [
           {
             "text": "Kokeshi"
@@ -2830,7 +2621,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "an50",
         "text": "Quel surnom porte le pays dont voici le drapeau ?",
-        "image": "/quiz/animes/an50.svg",
+        "image": "/quiz/animes/an50.png",
         "choices": [
           {
             "text": "Pays du Matin calme"
@@ -2942,28 +2733,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 15
       },
       {
-        "id": "an55",
-        "text": "Laquelle de ces silhouettes est un sabre japonais (katana) ?",
-        "choices": [
-          {
-            "image": "/quiz/animes/an55-a.svg"
-          },
-          {
-            "image": "/quiz/animes/an55-b.svg"
-          },
-          {
-            "image": "/quiz/animes/an55-c.svg"
-          },
-          {
-            "image": "/quiz/animes/an55-d.svg"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 20
-      },
-      {
         "id": "an56",
         "text": "Dans « L'Attaque des Titans », qu'est-ce qui protège l'humanité au début ?",
         "choices": [
@@ -3006,8 +2775,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "an58",
-        "text": "Comment appelle-t-on ce style de dessin à grosse tête et petit corps ?",
-        "image": "/quiz/animes/an58.svg",
+        "text": "Comment appelle-t-on le style de dessin à grosse tête et petit corps, version mignonne d'un personnage ?",
         "choices": [
           {
             "text": "Chibi"
@@ -3061,7 +2829,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "an60",
         "text": "Quel plat de nouilles en bouillon voit-on ici ?",
-        "image": "/quiz/animes/an60.svg",
+        "image": "/quiz/animes/an60.jpg",
         "choices": [
           {
             "text": "Un ramen"
@@ -3127,28 +2895,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 25
       },
       {
-        "id": "an63",
-        "text": "Laquelle de ces images est une pagode ?",
-        "choices": [
-          {
-            "image": "/quiz/animes/an63-a.svg"
-          },
-          {
-            "image": "/quiz/animes/an63-b.svg"
-          },
-          {
-            "image": "/quiz/animes/an63-c.svg"
-          },
-          {
-            "image": "/quiz/animes/an63-d.svg"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 20
-      },
-      {
         "id": "an64",
         "text": "Quel personnage est un chat-robot venu du futur ?",
         "choices": [
@@ -3179,7 +2925,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "an65",
         "text": "Quel est ce poisson de bassin, symbole de persévérance au Japon ?",
-        "image": "/quiz/animes/an65.svg",
+        "image": "/quiz/animes/an65.jpg",
         "choices": [
           {
             "text": "Le saumon"
@@ -3252,7 +2998,6 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "an68",
         "text": "Comment s'appelle cet éventail pliant japonais ?",
-        "image": "/quiz/animes/an68.svg",
         "choices": [
           {
             "text": "Un sensu"
@@ -3310,7 +3055,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "an71",
         "text": "Comment s'appelle ce repas en boîte typiquement japonais ?",
-        "image": "/quiz/animes/an71.svg",
+        "image": "/quiz/animes/an71.jpg",
         "choices": [
           {
             "text": "Un bento"
@@ -3374,7 +3119,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "an74",
         "text": "Quelle pâtisserie japonaise fourrée de haricots rouges est faite de deux pancakes ?",
-        "image": "/quiz/animes/an74.svg",
+        "image": "/quiz/animes/an74.jpg",
         "choices": [
           {
             "text": "Le mochi"
@@ -3456,7 +3201,6 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "ad03",
         "text": "Dans quelle décennie le CD audio est-il arrivé dans les magasins ?",
-        "image": "/quiz/annees-80-90-2000/ad03.svg",
         "choices": [
           {
             "text": "Années 2000"
@@ -3523,7 +3267,6 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "ad06",
         "text": "Que faisait-on souvent avec un crayon sur une cassette audio ?",
-        "image": "/quiz/annees-80-90-2000/ad06.svg",
         "choices": [
           {
             "text": "Rembobiner la bande"
@@ -3617,8 +3360,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "ad10",
-        "text": "Quel jeu d'arcade de 1980 met en scène ce personnage jaune glouton ?",
-        "image": "/quiz/annees-80-90-2000/ad10.svg",
+        "text": "Quel jeu d'arcade de 1980 met en scène un personnage jaune glouton qui mange des gommes dans un labyrinthe ?",
         "choices": [
           {
             "text": "Asteroids"
@@ -3685,7 +3427,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "ad13",
         "text": "Cet objet est encore le symbole du bouton « Enregistrer ». Quel est-il ?",
-        "image": "/quiz/annees-80-90-2000/ad13.svg",
+        "image": "/quiz/annees-80-90-2000/ad13.jpg",
         "choices": [
           {
             "text": "Un CD"
@@ -3801,8 +3543,8 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "ad18",
-        "text": "Que fallait-il faire pour que ce petit jouet électronique « survive » ?",
-        "image": "/quiz/annees-80-90-2000/ad18.svg",
+        "text": "Que fallait-il faire pour que ce petit jouet électronique de 1996 « survive » ?",
+        "image": "/quiz/annees-80-90-2000/ad18.jpg",
         "choices": [
           {
             "text": "Le secouer chaque heure"
@@ -3903,7 +3645,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "ad22",
         "text": "Quel accessoire de gym coloré, à la mode dans les années 80, couvre les jambes ?",
-        "image": "/quiz/annees-80-90-2000/ad22.svg",
+        "image": "/quiz/annees-80-90-2000/ad22.jpg",
         "choices": [
           {
             "text": "Des moufles"
@@ -3976,7 +3718,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "ad25",
         "text": "Comment appelle-t-on ce type de téléphone portable ?",
-        "image": "/quiz/annees-80-90-2000/ad25.svg",
+        "image": "/quiz/annees-80-90-2000/ad25.png",
         "choices": [
           {
             "text": "À clapet"
@@ -4077,7 +3819,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "ad29",
         "text": "Quel format de cassette vidéo a dominé le marché grand public ?",
-        "image": "/quiz/annees-80-90-2000/ad29.svg",
+        "image": "/quiz/annees-80-90-2000/ad29.jpg",
         "choices": [
           {
             "text": "DVD"
@@ -4170,28 +3912,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 15
       },
       {
-        "id": "ad33",
-        "text": "Lequel de ces objets est une disquette ?",
-        "choices": [
-          {
-            "image": "/quiz/annees-80-90-2000/ad33-a.svg"
-          },
-          {
-            "image": "/quiz/annees-80-90-2000/ad33-b.svg"
-          },
-          {
-            "image": "/quiz/annees-80-90-2000/ad33-c.svg"
-          },
-          {
-            "image": "/quiz/annees-80-90-2000/ad33-d.svg"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 20
-      },
-      {
         "id": "ad34",
         "text": "En quelle année YouTube est-il né ?",
         "choices": [
@@ -4269,7 +3989,6 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "ad37",
         "text": "Que glissait-on dans une cabine téléphonique publique pour payer l'appel ?",
-        "image": "/quiz/annees-80-90-2000/ad37.svg",
         "choices": [
           {
             "text": "Une disquette"
@@ -4332,8 +4051,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "ad40",
-        "text": "Quel baladeur numérique, lancé en 2001, a popularisé les fichiers MP3 ?",
-        "image": "/quiz/annees-80-90-2000/ad40.svg",
+        "text": "Quel baladeur numérique, lancé en 2001 par Apple, a popularisé les fichiers MP3 ?",
         "choices": [
           {
             "text": "Le Walkman"
@@ -4441,7 +4159,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "ad45",
         "text": "Quelle console portable à petit écran vert est sortie en 1989 ?",
-        "image": "/quiz/annees-80-90-2000/ad45.svg",
+        "image": "/quiz/annees-80-90-2000/ad45.png",
         "choices": [
           {
             "text": "PSP"
@@ -4539,7 +4257,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "ad49",
         "text": "Quel terminal français servait à consulter l'annuaire et les services en ligne ?",
-        "image": "/quiz/annees-80-90-2000/ad49.svg",
+        "image": "/quiz/annees-80-90-2000/ad49.jpg",
         "choices": [
           {
             "text": "Le fax"
@@ -4609,7 +4327,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "ad52",
         "text": "Comment appelle-t-on ce type d'appareil photo à pellicule ?",
-        "image": "/quiz/annees-80-90-2000/ad52.svg",
+        "image": "/quiz/annees-80-90-2000/ad52.jpg",
         "choices": [
           {
             "text": "Un reflex numérique"
@@ -4697,8 +4415,8 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "ad56",
-        "text": "Combien de petits carrés colorés compte ce casse-tête au total ?",
-        "image": "/quiz/annees-80-90-2000/ad56.svg",
+        "text": "Combien de petits carrés colorés compte au total un Rubik's Cube 3×3 ?",
+        "image": "/quiz/annees-80-90-2000/ad56.jpg",
         "choices": [
           {
             "text": "54"
@@ -4793,7 +4511,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "ad60",
         "text": "Quel petit objet a progressivement remplacé la disquette pour transporter des fichiers ?",
-        "image": "/quiz/annees-80-90-2000/ad60.svg",
+        "image": "/quiz/annees-80-90-2000/ad60.jpg",
         "choices": [
           {
             "text": "Le fax"
@@ -4909,8 +4627,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "ad65",
-        "text": "Quel jeu culte, créé en 1984, évoquent ces pièces qui tombent ?",
-        "image": "/quiz/annees-80-90-2000/ad65.svg",
+        "text": "Quel jeu culte, créé en 1984 par Alexeï Pajitnov, fait tomber des pièces géométriques ?",
         "choices": [
           {
             "text": "Space Invaders"
@@ -4975,28 +4692,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 15
       },
       {
-        "id": "ad68",
-        "text": "Lequel de ces objets servait à écouter des CD en se promenant ?",
-        "choices": [
-          {
-            "image": "/quiz/annees-80-90-2000/ad68-a.svg"
-          },
-          {
-            "image": "/quiz/annees-80-90-2000/ad68-b.svg"
-          },
-          {
-            "image": "/quiz/annees-80-90-2000/ad68-c.svg"
-          },
-          {
-            "image": "/quiz/annees-80-90-2000/ad68-d.svg"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 20
-      },
-      {
         "id": "ad69",
         "text": "Lesquels de ces groupes sont britanniques ?",
         "choices": [
@@ -5051,8 +4746,8 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "ad71",
-        "text": "Quel appareil des années 80 est dessiné ici ?",
-        "image": "/quiz/annees-80-90-2000/ad71.svg",
+        "text": "Quel appareil des années 80 voit-on ici ?",
+        "image": "/quiz/annees-80-90-2000/ad71.jpg",
         "choices": [
           {
             "text": "Un lecteur MP3"
@@ -5169,7 +4864,6 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "ad76",
         "text": "Quel appareil envoyait une copie de document papier par la ligne téléphonique ?",
-        "image": "/quiz/annees-80-90-2000/ad76.svg",
         "choices": [
           {
             "text": "Le modem"
@@ -5239,7 +4933,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "ap02",
         "text": "Comment s'appelle cet objet sur lequel le peintre mélange ses couleurs ?",
-        "image": "/quiz/art-peinture/ap02.svg",
+        "image": "/quiz/art-peinture/ap02.jpg",
         "choices": [
           {
             "text": "Un tableau"
@@ -5332,29 +5026,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 15
       },
       {
-        "id": "ap06",
-        "text": "Quelle couleur manque à cette roue chromatique (case grise) ?",
-        "image": "/quiz/art-peinture/ap06.svg",
-        "choices": [
-          {
-            "text": "Rose"
-          },
-          {
-            "text": "Orange"
-          },
-          {
-            "text": "Violet"
-          },
-          {
-            "text": "Vert"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 20
-      },
-      {
         "id": "ap07",
         "text": "Pablo Picasso est né en France.",
         "choices": [
@@ -5422,8 +5093,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "ap10",
-        "text": "Quelle couleur obtient-on au centre en mélangeant le jaune et le bleu ?",
-        "image": "/quiz/art-peinture/ap10.svg",
+        "text": "Quelle couleur obtient-on en mélangeant le jaune et le bleu ?",
         "choices": [
           {
             "text": "Vert"
@@ -5489,8 +5159,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "ap13",
-        "text": "Quelle couleur obtient-on au centre en mélangeant le rouge et le blanc ?",
-        "image": "/quiz/art-peinture/ap13.svg",
+        "text": "Quelle couleur obtient-on en mélangeant le rouge et le blanc ?",
         "choices": [
           {
             "text": "Violet"
@@ -5581,8 +5250,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "ap17",
-        "text": "Quel mouvement décompose les objets en formes géométriques, comme dans ce schéma ?",
-        "image": "/quiz/art-peinture/ap17.svg",
+        "text": "Quel mouvement de Picasso et Braque décompose les objets en formes géométriques ?",
         "choices": [
           {
             "text": "Le baroque"
@@ -5627,7 +5295,6 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "ap19",
         "text": "Quelle technique forme l'image avec de petits points de couleur pure ?",
-        "image": "/quiz/art-peinture/ap19.svg",
         "choices": [
           {
             "text": "Le collage"
@@ -5744,7 +5411,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "ap24",
         "text": "Quel peintre néerlandais est célèbre pour ce style : lignes noires et aplats de couleurs primaires ?",
-        "image": "/quiz/art-peinture/ap24.svg",
+        "image": "/quiz/art-peinture/ap24.jpg",
         "choices": [
           {
             "text": "Rembrandt"
@@ -5835,8 +5502,8 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "ap28",
-        "text": "Quel mouvement doit son nom à un tableau de Monet montrant un paysage comme celui-ci ?",
-        "image": "/quiz/art-peinture/ap28.svg",
+        "text": "Quel mouvement doit son nom à ce tableau de Monet ?",
+        "image": "/quiz/art-peinture/ap28.jpg",
         "choices": [
           {
             "text": "L'impressionnisme"
@@ -5881,7 +5548,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "ap30",
         "text": "Cet arc en pointe est typique de quel style d'architecture ?",
-        "image": "/quiz/art-peinture/ap30.svg",
+        "image": "/quiz/art-peinture/ap30.jpg",
         "choices": [
           {
             "text": "Le baroque"
@@ -5976,7 +5643,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "ap34",
         "text": "Cet arc en demi-cercle est typique de quel style médiéval ?",
-        "image": "/quiz/art-peinture/ap34.svg",
+        "image": "/quiz/art-peinture/ap34.jpg",
         "choices": [
           {
             "text": "Le gothique"
@@ -6071,7 +5738,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "ap38",
         "text": "Quel ordre grec est reconnaissable à ses deux grandes volutes en haut des colonnes ?",
-        "image": "/quiz/art-peinture/ap38.svg",
+        "image": "/quiz/art-peinture/ap38.jpg",
         "choices": [
           {
             "text": "L'ordre toscan"
@@ -6138,7 +5805,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "ap41",
         "text": "Quelle technique donne l'illusion de profondeur grâce à des lignes qui convergent ?",
-        "image": "/quiz/art-peinture/ap41.svg",
+        "image": "/quiz/art-peinture/ap41.jpg",
         "choices": [
           {
             "text": "La fresque"
@@ -6233,7 +5900,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "ap45",
         "text": "Comment appelle-t-on ce fort contraste entre ombre et lumière, cher à Caravage et Rembrandt ?",
-        "image": "/quiz/art-peinture/ap45.svg",
+        "image": "/quiz/art-peinture/ap45.jpg",
         "choices": [
           {
             "text": "Le clair-obscur"
@@ -6293,23 +5960,6 @@ export const GENERATED_THEMES: Theme[] = [
           2
         ],
         "seconds": 12
-      },
-      {
-        "id": "ap48",
-        "text": "Comment appelle-t-on les couleurs de la moitié gauche (rouge, orange, jaune) ?",
-        "image": "/quiz/art-peinture/ap48.svg",
-        "choices": [
-          {
-            "text": "Les couleurs chaudes"
-          },
-          {
-            "text": "Les couleurs froides"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 15
       },
       {
         "id": "ap49",
@@ -6383,7 +6033,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "ap52",
         "text": "Comment appelle-t-on une œuvre composée de trois panneaux, comme ici ?",
-        "image": "/quiz/art-peinture/ap52.svg",
+        "image": "/quiz/art-peinture/ap52.jpg",
         "choices": [
           {
             "text": "Un triptyque"
@@ -6478,7 +6128,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "ap56",
         "text": "Quel art assemble de petits cubes de pierre ou de verre collés sur un support ?",
-        "image": "/quiz/art-peinture/ap56.svg",
+        "image": "/quiz/art-peinture/ap56.jpg",
         "choices": [
           {
             "text": "La gravure"
@@ -6541,8 +6191,8 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "ap59",
-        "text": "Cette rosace de verre coloré, sertie de plomb, orne les cathédrales : c'est un…",
-        "image": "/quiz/art-peinture/ap59.svg",
+        "text": "Ce panneau de verre coloré, serti de plomb, orne les cathédrales : c'est un…",
+        "image": "/quiz/art-peinture/ap59.jpg",
         "choices": [
           {
             "text": "Tapisserie"
@@ -6640,7 +6290,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "ap63",
         "text": "Comment appelle-t-on cette voûte arrondie qui couronne certains bâtiments ?",
-        "image": "/quiz/art-peinture/ap63.svg",
+        "image": "/quiz/art-peinture/ap63.jpg",
         "choices": [
           {
             "text": "Un clocher"
@@ -6706,16 +6356,16 @@ export const GENERATED_THEMES: Theme[] = [
         "text": "Quel outil le sculpteur utilise-t-il pour tailler la pierre ?",
         "choices": [
           {
-            "image": "/quiz/art-peinture/c-chisel.svg"
+            "text": "Un ciseau de sculpteur"
           },
           {
-            "image": "/quiz/art-peinture/c-brush.svg"
+            "text": "Un pinceau"
           },
           {
-            "image": "/quiz/art-peinture/c-roller.svg"
+            "text": "Un rouleau"
           },
           {
-            "image": "/quiz/art-peinture/c-palette.svg"
+            "text": "Une palette"
           }
         ],
         "correct": [
@@ -6800,22 +6450,22 @@ export const GENERATED_THEMES: Theme[] = [
         "text": "Lesquelles de ces paires de couleurs sont complémentaires ?",
         "choices": [
           {
-            "image": "/quiz/art-peinture/c-pair-bleu-vert.svg"
+            "text": "Bleu et vert"
           },
           {
-            "image": "/quiz/art-peinture/c-pair-jaune-violet.svg"
+            "text": "Jaune et violet"
           },
           {
-            "image": "/quiz/art-peinture/c-pair-jaune-orange.svg"
+            "text": "Jaune et orange"
           },
           {
-            "image": "/quiz/art-peinture/c-pair-rouge-orange.svg"
+            "text": "Rouge et orange"
           },
           {
-            "image": "/quiz/art-peinture/c-pair-bleu-orange.svg"
+            "text": "Bleu et orange"
           },
           {
-            "image": "/quiz/art-peinture/c-pair-rouge-vert.svg"
+            "text": "Rouge et vert"
           }
         ],
         "correct": [
@@ -6918,28 +6568,22 @@ export const GENERATED_THEMES: Theme[] = [
         "text": "Dans la roue traditionnelle du peintre, quelles sont les couleurs primaires ?",
         "choices": [
           {
-            "text": "Bleu",
-            "image": "/quiz/art-peinture/c-sw-bleu.svg"
+            "text": "Bleu"
           },
           {
-            "text": "Violet",
-            "image": "/quiz/art-peinture/c-sw-violet.svg"
+            "text": "Violet"
           },
           {
-            "text": "Rouge",
-            "image": "/quiz/art-peinture/c-sw-rouge.svg"
+            "text": "Rouge"
           },
           {
-            "text": "Orange",
-            "image": "/quiz/art-peinture/c-sw-orange.svg"
+            "text": "Orange"
           },
           {
-            "text": "Vert",
-            "image": "/quiz/art-peinture/c-sw-vert.svg"
+            "text": "Vert"
           },
           {
-            "text": "Jaune",
-            "image": "/quiz/art-peinture/c-sw-jaune.svg"
+            "text": "Jaune"
           }
         ],
         "correct": [
@@ -7042,8 +6686,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "ch03",
-        "text": "Cette double hélice est le schéma de quelle molécule ?",
-        "image": "/quiz/corps-humain/ch03.svg",
+        "text": "Quelle molécule a la forme d'une double hélice ?",
         "choices": [
           {
             "text": "L'insuline"
@@ -7087,8 +6730,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "ch05",
-        "text": "Quel organe est coloré en rouge sur ce schéma du torse ?",
-        "image": "/quiz/corps-humain/ch05.svg",
+        "text": "Quel est le plus gros organe interne du corps humain, situé en haut à droite de l'abdomen ?",
         "choices": [
           {
             "text": "Les reins"
@@ -7194,37 +6836,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 12
       },
       {
-        "id": "ch10",
-        "text": "Lesquels de ces organes font partie de l'appareil digestif ?",
-        "choices": [
-          {
-            "image": "/quiz/corps-humain/ch10-1.svg"
-          },
-          {
-            "image": "/quiz/corps-humain/ch10-2.svg"
-          },
-          {
-            "image": "/quiz/corps-humain/ch10-3.svg"
-          },
-          {
-            "image": "/quiz/corps-humain/ch10-4.svg"
-          },
-          {
-            "image": "/quiz/corps-humain/ch10-5.svg"
-          },
-          {
-            "image": "/quiz/corps-humain/ch10-6.svg"
-          }
-        ],
-        "correct": [
-          0,
-          1,
-          4
-        ],
-        "multiple": true,
-        "seconds": 30
-      },
-      {
         "id": "ch11",
         "text": "Quel est le constituant principal du corps humain, en masse ?",
         "choices": [
@@ -7248,8 +6859,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "ch12",
-        "text": "Quels organes sont colorés en rouge sur ce schéma du torse ?",
-        "image": "/quiz/corps-humain/ch12.svg",
+        "text": "Quels organes comprennent l'intestin grêle et le côlon ?",
         "choices": [
           {
             "text": "Les intestins"
@@ -7330,8 +6940,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "ch16",
-        "text": "Quelle partie du squelette est colorée en rouge ?",
-        "image": "/quiz/corps-humain/ch16.svg",
+        "text": "Quel os relie la colonne vertébrale aux fémurs, à la base du tronc ?",
         "choices": [
           {
             "text": "Le crâne"
@@ -7421,28 +7030,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 12
       },
       {
-        "id": "ch20",
-        "text": "Lequel de ces schémas représente le cœur ?",
-        "choices": [
-          {
-            "image": "/quiz/corps-humain/ch20-1.svg"
-          },
-          {
-            "image": "/quiz/corps-humain/ch20-2.svg"
-          },
-          {
-            "image": "/quiz/corps-humain/ch20-3.svg"
-          },
-          {
-            "image": "/quiz/corps-humain/ch20-4.svg"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 20
-      },
-      {
         "id": "ch21",
         "text": "Combien d'os compte en général le squelette d'un adulte ?",
         "choices": [
@@ -7482,8 +7069,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "ch23",
-        "text": "Quelle partie de l'œil est entourée en rouge ?",
-        "image": "/quiz/corps-humain/ch23.svg",
+        "text": "Comment s'appelle le trou noir au centre de l'œil, qui laisse passer la lumière ?",
         "choices": [
           {
             "text": "L'iris"
@@ -7580,8 +7166,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "ch27",
-        "text": "Quelle partie du squelette est colorée en rouge ?",
-        "image": "/quiz/corps-humain/ch27.svg",
+        "text": "Quelle partie du squelette protège le cerveau ?",
         "choices": [
           {
             "text": "Le bassin"
@@ -7681,8 +7266,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "ch31",
-        "text": "Quelle partie colorée de l'œil est entourée en rouge ?",
-        "image": "/quiz/corps-humain/ch31.svg",
+        "text": "Comment s'appelle la partie colorée de l'œil, qui entoure la pupille ?",
         "choices": [
           {
             "text": "La cornée"
@@ -7717,8 +7301,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "ch33",
-        "text": "Comment appelle-t-on ce type de dent coloré en rouge ?",
-        "image": "/quiz/corps-humain/ch33.svg",
+        "text": "Comment appelle-t-on les dents pointues qui servent à déchirer les aliments ?",
         "choices": [
           {
             "text": "Les molaires"
@@ -7808,8 +7391,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "ch37",
-        "text": "Quel os est coloré en rouge sur ce squelette ?",
-        "image": "/quiz/corps-humain/ch37.svg",
+        "text": "Comment s'appelle l'os du bras, entre l'épaule et le coude ?",
         "choices": [
           {
             "text": "L'humérus"
@@ -7935,8 +7517,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "ch42",
-        "text": "Quel os de la jambe est coloré en rouge, sous le genou ?",
-        "image": "/quiz/corps-humain/ch42.svg",
+        "text": "Quel os de la jambe est situé sous le genou, à l'avant du mollet ?",
         "choices": [
           {
             "text": "Le fémur"
@@ -7977,8 +7558,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "ch44",
-        "text": "Quelle partie du squelette est colorée en rouge ?",
-        "image": "/quiz/corps-humain/ch44.svg",
+        "text": "Quels os forment la cage thoracique qui protège le cœur et les poumons ?",
         "choices": [
           {
             "text": "Les clavicules"
@@ -8072,8 +7652,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "ch48",
-        "text": "Quel organe est coloré en rouge sur ce schéma du torse ?",
-        "image": "/quiz/corps-humain/ch48.svg",
+        "text": "Quel organe pompe le sang dans tout le corps ?",
         "choices": [
           {
             "text": "Les poumons"
@@ -8159,28 +7738,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 15
       },
       {
-        "id": "ch52",
-        "text": "Lequel de ces schémas représente les poumons ?",
-        "choices": [
-          {
-            "image": "/quiz/corps-humain/ch52-1.svg"
-          },
-          {
-            "image": "/quiz/corps-humain/ch52-2.svg"
-          },
-          {
-            "image": "/quiz/corps-humain/ch52-3.svg"
-          },
-          {
-            "image": "/quiz/corps-humain/ch52-4.svg"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 20
-      },
-      {
         "id": "ch53",
         "text": "Quel organe fabrique l'insuline ?",
         "choices": [
@@ -8229,8 +7786,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "ch55",
-        "text": "Quels os sont colorés en rouge sur ce squelette (près des épaules) ?",
-        "image": "/quiz/corps-humain/ch55.svg",
+        "text": "Quels os relient le sternum aux épaules ?",
         "choices": [
           {
             "text": "Les côtes"
@@ -8321,8 +7877,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "ch59",
-        "text": "Quel organe est coloré en rouge sur ce schéma du torse ?",
-        "image": "/quiz/corps-humain/ch59.svg",
+        "text": "Quel organe en forme de poche digère les aliments grâce à l'acide gastrique ?",
         "choices": [
           {
             "text": "Le pancréas"
@@ -8409,8 +7964,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "ch63",
-        "text": "Quel os est coloré en rouge sur ce squelette ?",
-        "image": "/quiz/corps-humain/ch63.svg",
+        "text": "Quel est le plus long os du corps humain ?",
         "choices": [
           {
             "text": "Le radius"
@@ -8470,25 +8024,6 @@ export const GENERATED_THEMES: Theme[] = [
           0
         ],
         "seconds": 12
-      },
-      {
-        "id": "ch66",
-        "text": "Lequel de ces schémas représente le cerveau ?",
-        "choices": [
-          {
-            "image": "/quiz/corps-humain/ch66-1.svg"
-          },
-          {
-            "image": "/quiz/corps-humain/ch66-2.svg"
-          },
-          {
-            "image": "/quiz/corps-humain/ch66-3.svg"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 17
       },
       {
         "id": "ch67",
@@ -8561,30 +8096,6 @@ export const GENERATED_THEMES: Theme[] = [
           0
         ],
         "seconds": 12
-      },
-      {
-        "id": "ch70",
-        "text": "Lesquels de ces organes se trouvent dans le thorax ?",
-        "choices": [
-          {
-            "image": "/quiz/corps-humain/ch70-1.svg"
-          },
-          {
-            "image": "/quiz/corps-humain/ch70-2.svg"
-          },
-          {
-            "image": "/quiz/corps-humain/ch70-3.svg"
-          },
-          {
-            "image": "/quiz/corps-humain/ch70-4.svg"
-          }
-        ],
-        "correct": [
-          2,
-          3
-        ],
-        "multiple": true,
-        "seconds": 30
       },
       {
         "id": "ch71",
@@ -8670,8 +8181,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "ch74",
-        "text": "Quels organes sont colorés en rouge sur ce schéma du torse ?",
-        "image": "/quiz/corps-humain/ch74.svg",
+        "text": "Quels organes permettent de respirer et d'échanger l'oxygène avec le sang ?",
         "choices": [
           {
             "text": "Les poumons"
@@ -8740,8 +8250,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "cg02",
-        "text": "Quel est le nom de cette figure ?",
-        "image": "/quiz/culture-generale-plus/cg02.svg",
+        "text": "Comment s'appelle un polygone à huit côtés ?",
         "choices": [
           {
             "text": "Hexagone"
@@ -8829,8 +8338,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "cg06",
-        "text": "Sur un dé classique, quelle face est opposée à ce 6 ?",
-        "image": "/quiz/culture-generale-plus/cg06.svg",
+        "text": "Sur un dé classique, quelle face est opposée au 6 ?",
         "choices": [
           {
             "text": "1"
@@ -8938,29 +8446,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 15
       },
       {
-        "id": "cg10",
-        "text": "Quelle fraction du disque est coloriée en rouge ?",
-        "image": "/quiz/culture-generale-plus/cg10.svg",
-        "choices": [
-          {
-            "text": "1/2"
-          },
-          {
-            "text": "1/3"
-          },
-          {
-            "text": "1/4"
-          },
-          {
-            "text": "3/4"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 20
-      },
-      {
         "id": "cg11",
         "text": "Combien de jours compte une année bissextile ?",
         "choices": [
@@ -9024,29 +8509,6 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "multiple": true,
         "seconds": 25
-      },
-      {
-        "id": "cg14",
-        "text": "Quelle heure indique cette horloge ?",
-        "image": "/quiz/culture-generale-plus/cg14.svg",
-        "choices": [
-          {
-            "text": "5 h 30"
-          },
-          {
-            "text": "6 h 20"
-          },
-          {
-            "text": "4 h 30"
-          },
-          {
-            "text": "3 h 30"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 20
       },
       {
         "id": "cg15",
@@ -9139,7 +8601,6 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "cg19",
         "text": "Que donne le mélange du bleu et du jaune en peinture ?",
-        "image": "/quiz/culture-generale-plus/cg19.svg",
         "choices": [
           {
             "text": "Du vert"
@@ -9200,7 +8661,6 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "cg22",
         "text": "Combien de cases compte un échiquier ?",
-        "image": "/quiz/culture-generale-plus/cg22.svg",
         "choices": [
           {
             "text": "49"
@@ -9294,8 +8754,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "cg26",
-        "text": "Quel type de triangle est dessiné ici ?",
-        "image": "/quiz/culture-generale-plus/cg26.svg",
+        "text": "Quel triangle possède un angle droit ?",
         "choices": [
           {
             "text": "Équilatéral"
@@ -9396,7 +8855,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "cg30",
         "text": "Quelle planète est représentée ?",
-        "image": "/quiz/culture-generale-plus/cg30.svg",
+        "image": "/quiz/culture-generale-plus/cg30.png",
         "choices": [
           {
             "text": "Jupiter"
@@ -9486,8 +8945,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "cg34",
-        "text": "Comment s'appelle ce solide ?",
-        "image": "/quiz/culture-generale-plus/cg34.svg",
+        "text": "Comment s'appelle le solide à six faces carrées identiques ?",
         "choices": [
           {
             "text": "Pyramide"
@@ -9602,28 +9060,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 25
       },
       {
-        "id": "cg39",
-        "text": "Laquelle de ces formes est un pentagone ?",
-        "choices": [
-          {
-            "image": "/quiz/culture-generale-plus/cg39-a.svg"
-          },
-          {
-            "image": "/quiz/culture-generale-plus/cg39-b.svg"
-          },
-          {
-            "image": "/quiz/culture-generale-plus/cg39-c.svg"
-          },
-          {
-            "image": "/quiz/culture-generale-plus/cg39-d.svg"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 20
-      },
-      {
         "id": "cg40",
         "text": "Les chauves-souris sont des oiseaux.",
         "choices": [
@@ -9660,25 +9096,6 @@ export const GENERATED_THEMES: Theme[] = [
           2
         ],
         "seconds": 15
-      },
-      {
-        "id": "cg42",
-        "text": "À quel feu doit-on s'arrêter ?",
-        "choices": [
-          {
-            "image": "/quiz/culture-generale-plus/cg42-a.svg"
-          },
-          {
-            "image": "/quiz/culture-generale-plus/cg42-b.svg"
-          },
-          {
-            "image": "/quiz/culture-generale-plus/cg42-c.svg"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 17
       },
       {
         "id": "cg43",
@@ -9763,8 +9180,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "cg47",
-        "text": "Combien de côtés a cette figure ?",
-        "image": "/quiz/culture-generale-plus/cg47.svg",
+        "text": "Combien de côtés a un hexagone ?",
         "choices": [
           {
             "text": "5"
@@ -9836,35 +9252,6 @@ export const GENERATED_THEMES: Theme[] = [
           1
         ],
         "seconds": 15
-      },
-      {
-        "id": "cg50",
-        "text": "Combien d'étoiles voyez-vous ?",
-        "image": "/quiz/culture-generale-plus/cg50.svg",
-        "choices": [
-          {
-            "text": "5"
-          },
-          {
-            "text": "6"
-          },
-          {
-            "text": "7"
-          },
-          {
-            "text": "8"
-          },
-          {
-            "text": "9"
-          },
-          {
-            "text": "10"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 25
       },
       {
         "id": "cg51",
@@ -9977,8 +9364,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "cg56",
-        "text": "Comment s'appelle ce quadrilatère ?",
-        "image": "/quiz/culture-generale-plus/cg56.svg",
+        "text": "Comment s'appelle le quadrilatère aux quatre côtés égaux, comme un carré penché ?",
         "choices": [
           {
             "text": "Un rectangle"
@@ -10071,28 +9457,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 15
       },
       {
-        "id": "cg60",
-        "text": "Laquelle de ces horloges indique 3 heures pile ?",
-        "choices": [
-          {
-            "image": "/quiz/culture-generale-plus/cg60-a.svg"
-          },
-          {
-            "image": "/quiz/culture-generale-plus/cg60-b.svg"
-          },
-          {
-            "image": "/quiz/culture-generale-plus/cg60-c.svg"
-          },
-          {
-            "image": "/quiz/culture-generale-plus/cg60-d.svg"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 20
-      },
-      {
         "id": "cg61",
         "text": "Que donne le mélange de lumières rouge, verte et bleue ?",
         "choices": [
@@ -10113,8 +9477,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "cg62",
-        "text": "Comment s'appelle cette note de musique ?",
-        "image": "/quiz/culture-generale-plus/cg62.svg",
+        "text": "Quelle note vaut un temps dans une mesure à quatre temps ?",
         "choices": [
           {
             "text": "Une ronde"
@@ -10179,29 +9542,6 @@ export const GENERATED_THEMES: Theme[] = [
           2
         ],
         "seconds": 15
-      },
-      {
-        "id": "cg65",
-        "text": "Quelle fraction de la grille est coloriée en rouge ?",
-        "image": "/quiz/culture-generale-plus/cg65.svg",
-        "choices": [
-          {
-            "text": "1/3"
-          },
-          {
-            "text": "5/9"
-          },
-          {
-            "text": "4/9"
-          },
-          {
-            "text": "1/2"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 20
       },
       {
         "id": "cg66",
@@ -10292,8 +9632,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "cg70",
-        "text": "Comment s'appelle le segment rouge qui passe par le centre du cercle ?",
-        "image": "/quiz/culture-generale-plus/cg70.svg",
+        "text": "Comment s'appelle le segment qui passe par le centre d'un cercle et relie deux de ses points ?",
         "choices": [
           {
             "text": "Un rayon"
@@ -10478,29 +9817,24 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "es03",
-        "text": "Laquelle de ces images montre Jupiter ?",
+        "text": "Quelle planète montre cette image ?",
+        "image": "/quiz/espace/es03.png",
         "choices": [
           {
-            "image": "/quiz/espace/es03-4.svg"
+            "text": "Mars"
           },
           {
-            "image": "/quiz/espace/es03-3.svg"
+            "text": "Jupiter"
           },
           {
-            "image": "/quiz/espace/es03-2.svg"
+            "text": "Saturne"
           },
           {
-            "image": "/quiz/espace/es03-1.svg"
-          },
-          {
-            "image": "/quiz/espace/es03-5.svg"
-          },
-          {
-            "image": "/quiz/espace/es03-6.svg"
+            "text": "Neptune"
           }
         ],
         "correct": [
-          3
+          1
         ],
         "seconds": 25
       },
@@ -10587,8 +9921,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "es08",
-        "text": "Comment s'appelle cette constellation, aussi surnommée la Casserole ?",
-        "image": "/quiz/espace/es08.svg",
+        "text": "Quelle constellation est aussi surnommée la Casserole ?",
         "choices": [
           {
             "text": "Cassiopée"
@@ -10684,28 +10017,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 15
       },
       {
-        "id": "es12",
-        "text": "Laquelle de ces images montre une galaxie spirale ?",
-        "choices": [
-          {
-            "image": "/quiz/espace/es12-4.svg"
-          },
-          {
-            "image": "/quiz/espace/es12-2.svg"
-          },
-          {
-            "image": "/quiz/espace/es12-3.svg"
-          },
-          {
-            "image": "/quiz/espace/es12-1.svg"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 20
-      },
-      {
         "id": "es13",
         "text": "Quelle planète est surnommée la « planète rouge » ?",
         "choices": [
@@ -10725,38 +10036,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 12
       },
       {
-        "id": "es14",
-        "text": "Lesquels de ces objets voit-on sur le dessin ?",
-        "image": "/quiz/espace/es14.svg",
-        "choices": [
-          {
-            "text": "Un croissant de Lune"
-          },
-          {
-            "text": "Un satellite"
-          },
-          {
-            "text": "Un trou noir"
-          },
-          {
-            "text": "Une fusée"
-          },
-          {
-            "text": "Une planète à anneaux"
-          },
-          {
-            "text": "Une comète"
-          }
-        ],
-        "correct": [
-          0,
-          4,
-          5
-        ],
-        "multiple": true,
-        "seconds": 30
-      },
-      {
         "id": "es15",
         "text": "Dans l'espace vide, le son ne se propage pas.",
         "choices": [
@@ -10774,8 +10053,8 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "es16",
-        "text": "Que représente ce dessin ?",
-        "image": "/quiz/espace/es16.svg",
+        "text": "Quel objet cosmique cette image de 2019 montre-t-elle pour la première fois ?",
+        "image": "/quiz/espace/es16.jpg",
         "choices": [
           {
             "text": "Une nébuleuse"
@@ -10895,7 +10174,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "es21",
         "text": "Que représente ce dessin ?",
-        "image": "/quiz/espace/es21.svg",
+        "image": "/quiz/espace/es21.jpg",
         "choices": [
           {
             "text": "Une comète"
@@ -10970,8 +10249,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "es24",
-        "text": "Quelle constellation en forme de W est dessinée ?",
-        "image": "/quiz/espace/es24.svg",
+        "text": "Quelle constellation en forme de W est visible dans le ciel de l'hémisphère nord ?",
         "choices": [
           {
             "text": "Le Scorpion"
@@ -11065,49 +10343,6 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "multiple": true,
         "seconds": 25
-      },
-      {
-        "id": "es28",
-        "text": "Lesquels de ces astres brillent par eux-mêmes ?",
-        "choices": [
-          {
-            "image": "/quiz/espace/es28-4.svg"
-          },
-          {
-            "image": "/quiz/espace/es28-1.svg"
-          },
-          {
-            "image": "/quiz/espace/es28-2.svg"
-          },
-          {
-            "image": "/quiz/espace/es28-3.svg"
-          }
-        ],
-        "correct": [
-          1,
-          2
-        ],
-        "multiple": true,
-        "seconds": 30
-      },
-      {
-        "id": "es29",
-        "text": "Quelle étoile est la plus chaude ?",
-        "choices": [
-          {
-            "image": "/quiz/espace/es29-1.svg"
-          },
-          {
-            "image": "/quiz/espace/es29-3.svg"
-          },
-          {
-            "image": "/quiz/espace/es29-2.svg"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 17
       },
       {
         "id": "es30",
@@ -11218,8 +10453,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "es35",
-        "text": "Quelle est la planète marquée du « ? » ?",
-        "image": "/quiz/espace/es35.svg",
+        "text": "Quelle planète, la septième à partir du Soleil, tourne couchée sur le côté ?",
         "choices": [
           {
             "text": "Neptune"
@@ -11319,28 +10553,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 15
       },
       {
-        "id": "es40",
-        "text": "Quelle forme a l'orbite d'une planète autour du Soleil ?",
-        "choices": [
-          {
-            "image": "/quiz/espace/es40-4.svg"
-          },
-          {
-            "image": "/quiz/espace/es40-2.svg"
-          },
-          {
-            "image": "/quiz/espace/es40-1.svg"
-          },
-          {
-            "image": "/quiz/espace/es40-3.svg"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 20
-      },
-      {
         "id": "es41",
         "text": "Lesquelles de ces missions ont emmené des humains dans l'espace ?",
         "choices": [
@@ -11388,8 +10600,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "es43",
-        "text": "Que montre ce schéma ?",
-        "image": "/quiz/espace/es43.svg",
+        "text": "Que se passe-t-il quand la Terre se place entre le Soleil et la Lune ?",
         "choices": [
           {
             "text": "Une éclipse de Lune"
@@ -11454,28 +10665,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 15
       },
       {
-        "id": "es46",
-        "text": "Laquelle de ces images montre la pleine Lune ?",
-        "choices": [
-          {
-            "image": "/quiz/espace/es46-1.svg"
-          },
-          {
-            "image": "/quiz/espace/es46-4.svg"
-          },
-          {
-            "image": "/quiz/espace/es46-2.svg"
-          },
-          {
-            "image": "/quiz/espace/es46-3.svg"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 20
-      },
-      {
         "id": "es47",
         "text": "Lesquelles de ces affirmations sur la Lune sont vraies ?",
         "choices": [
@@ -11498,38 +10687,6 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "multiple": true,
         "seconds": 25
-      },
-      {
-        "id": "es48",
-        "text": "Lesquels de ces objets voit-on sur le dessin ?",
-        "image": "/quiz/espace/es48.svg",
-        "choices": [
-          {
-            "text": "Une comète"
-          },
-          {
-            "text": "Une pleine Lune"
-          },
-          {
-            "text": "Une fusée"
-          },
-          {
-            "text": "Un astronaute"
-          },
-          {
-            "text": "La Terre"
-          },
-          {
-            "text": "Une planète à anneaux"
-          }
-        ],
-        "correct": [
-          1,
-          2,
-          4
-        ],
-        "multiple": true,
-        "seconds": 30
       },
       {
         "id": "es49",
@@ -11593,8 +10750,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "es52",
-        "text": "Quelle est la planète marquée du « ? » (le Soleil est à gauche) ?",
-        "image": "/quiz/espace/es52.svg",
+        "text": "Quelle est la plus grosse planète du système solaire ?",
         "choices": [
           {
             "text": "Saturne"
@@ -11703,8 +10859,8 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "es57",
-        "text": "Quelle planète est dessinée ici ?",
-        "image": "/quiz/espace/es57.svg",
+        "text": "Quelle planète est photographiée ici ?",
+        "image": "/quiz/espace/es57.jpg",
         "choices": [
           {
             "text": "Jupiter"
@@ -11798,8 +10954,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "es61",
-        "text": "Que montre ce schéma ?",
-        "image": "/quiz/espace/es61.svg",
+        "text": "Que se passe-t-il quand la Lune se place entre le Soleil et la Terre ?",
         "choices": [
           {
             "text": "La pleine Lune"
@@ -11859,8 +11014,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "es64",
-        "text": "Quelle est la planète marquée du « ? » (le Soleil est à gauche) ?",
-        "image": "/quiz/espace/es64.svg",
+        "text": "Quelle planète, la deuxième à partir du Soleil, est la plus chaude du système solaire ?",
         "choices": [
           {
             "text": "Mercure"
@@ -11879,38 +11033,6 @@ export const GENERATED_THEMES: Theme[] = [
           1
         ],
         "seconds": 20
-      },
-      {
-        "id": "es65",
-        "text": "Lesquels de ces objets voit-on sur le dessin ?",
-        "image": "/quiz/espace/es65.svg",
-        "choices": [
-          {
-            "text": "Un croissant de Lune"
-          },
-          {
-            "text": "Un trou noir"
-          },
-          {
-            "text": "Une planète à anneaux"
-          },
-          {
-            "text": "Un satellite"
-          },
-          {
-            "text": "Le Soleil"
-          },
-          {
-            "text": "Une fusée"
-          }
-        ],
-        "correct": [
-          1,
-          3,
-          4
-        ],
-        "multiple": true,
-        "seconds": 30
       },
       {
         "id": "es66",
@@ -12011,8 +11133,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "es70",
-        "text": "Quelle constellation, avec sa ceinture de trois étoiles, est dessinée ?",
-        "image": "/quiz/espace/es70.svg",
+        "text": "Quelle constellation célèbre est reconnaissable à sa ceinture de trois étoiles ?",
         "choices": [
           {
             "text": "Orion"
@@ -12069,26 +11190,6 @@ export const GENERATED_THEMES: Theme[] = [
           1
         ],
         "seconds": 10
-      },
-      {
-        "id": "es73",
-        "text": "Quel moment de la journée est-il au point rouge de la Terre ?",
-        "image": "/quiz/espace/es73.svg",
-        "choices": [
-          {
-            "text": "Minuit"
-          },
-          {
-            "text": "Midi"
-          },
-          {
-            "text": "Le lever du Soleil"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 17
       },
       {
         "id": "es74",
@@ -12193,7 +11294,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "eu02",
         "text": "À quel pays appartient ce drapeau ?",
-        "image": "/quiz/europe-capitales/eu02.svg",
+        "image": "/quiz/europe-capitales/eu02.png",
         "choices": [
           {
             "text": "La Belgique"
@@ -12263,7 +11364,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "eu05",
         "text": "À quel pays appartient ce drapeau ?",
-        "image": "/quiz/europe-capitales/eu05.svg",
+        "image": "/quiz/europe-capitales/eu05.png",
         "choices": [
           {
             "text": "La Belgique"
@@ -12365,7 +11466,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "eu10",
         "text": "Quel pays a ce drapeau bleu à croix jaune ?",
-        "image": "/quiz/europe-capitales/eu10.svg",
+        "image": "/quiz/europe-capitales/eu10.png",
         "choices": [
           {
             "text": "L'Estonie"
@@ -12408,37 +11509,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 10
       },
       {
-        "id": "eu12",
-        "text": "Lesquels de ces drapeaux comportent une croix ?",
-        "choices": [
-          {
-            "image": "/quiz/europe-capitales/eu12-1.svg"
-          },
-          {
-            "image": "/quiz/europe-capitales/eu12-2.svg"
-          },
-          {
-            "image": "/quiz/europe-capitales/eu12-3.svg"
-          },
-          {
-            "image": "/quiz/europe-capitales/eu12-4.svg"
-          },
-          {
-            "image": "/quiz/europe-capitales/eu12-5.svg"
-          },
-          {
-            "image": "/quiz/europe-capitales/eu12-6.svg"
-          }
-        ],
-        "correct": [
-          0,
-          2,
-          3
-        ],
-        "multiple": true,
-        "seconds": 30
-      },
-      {
         "id": "eu13",
         "text": "Quelle est la capitale de la Suède ?",
         "choices": [
@@ -12463,7 +11533,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "eu14",
         "text": "À quel pays appartient ce drapeau ?",
-        "image": "/quiz/europe-capitales/eu14.svg",
+        "image": "/quiz/europe-capitales/eu14.png",
         "choices": [
           {
             "text": "La Grèce"
@@ -12555,7 +11625,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "eu18",
         "text": "À quel pays appartient ce drapeau ?",
-        "image": "/quiz/europe-capitales/eu18.svg",
+        "image": "/quiz/europe-capitales/eu18.png",
         "choices": [
           {
             "text": "La Pologne"
@@ -12665,7 +11735,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "eu23",
         "text": "À quel pays appartient ce drapeau ?",
-        "image": "/quiz/europe-capitales/eu23.svg",
+        "image": "/quiz/europe-capitales/eu23.png",
         "choices": [
           {
             "text": "La Pologne"
@@ -12708,37 +11778,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 15
       },
       {
-        "id": "eu25",
-        "text": "Lesquels de ces drapeaux ont trois bandes horizontales ?",
-        "choices": [
-          {
-            "image": "/quiz/europe-capitales/eu25-1.svg"
-          },
-          {
-            "image": "/quiz/europe-capitales/eu25-2.svg"
-          },
-          {
-            "image": "/quiz/europe-capitales/eu25-3.svg"
-          },
-          {
-            "image": "/quiz/europe-capitales/eu25-4.svg"
-          },
-          {
-            "image": "/quiz/europe-capitales/eu25-5.svg"
-          },
-          {
-            "image": "/quiz/europe-capitales/eu25-6.svg"
-          }
-        ],
-        "correct": [
-          2,
-          3,
-          5
-        ],
-        "multiple": true,
-        "seconds": 30
-      },
-      {
         "id": "eu26",
         "text": "Quelle est la capitale de la Norvège ?",
         "choices": [
@@ -12763,7 +11802,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "eu27",
         "text": "À quel pays appartient ce drapeau ?",
-        "image": "/quiz/europe-capitales/eu27.svg",
+        "image": "/quiz/europe-capitales/eu27.png",
         "choices": [
           {
             "text": "L'Italie"
@@ -12889,7 +11928,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "eu32",
         "text": "À quel pays appartient ce drapeau ?",
-        "image": "/quiz/europe-capitales/eu32.svg",
+        "image": "/quiz/europe-capitales/eu32.png",
         "choices": [
           {
             "text": "La Pologne"
@@ -12990,7 +12029,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "eu36",
         "text": "À quel pays appartient ce drapeau ?",
-        "image": "/quiz/europe-capitales/eu36.svg",
+        "image": "/quiz/europe-capitales/eu36.png",
         "choices": [
           {
             "text": "L'Italie"
@@ -13057,7 +12096,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "eu39",
         "text": "À quel pays appartient ce drapeau ?",
-        "image": "/quiz/europe-capitales/eu39.svg",
+        "image": "/quiz/europe-capitales/eu39.png",
         "choices": [
           {
             "text": "La Bulgarie"
@@ -13100,30 +12139,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 15
       },
       {
-        "id": "eu41",
-        "text": "Lesquels de ces drapeaux ont des bandes verticales ?",
-        "choices": [
-          {
-            "image": "/quiz/europe-capitales/eu41-1.svg"
-          },
-          {
-            "image": "/quiz/europe-capitales/eu41-2.svg"
-          },
-          {
-            "image": "/quiz/europe-capitales/eu41-3.svg"
-          },
-          {
-            "image": "/quiz/europe-capitales/eu41-4.svg"
-          }
-        ],
-        "correct": [
-          0,
-          3
-        ],
-        "multiple": true,
-        "seconds": 30
-      },
-      {
         "id": "eu42",
         "text": "Quel fleuve traverse Varsovie ?",
         "choices": [
@@ -13148,7 +12163,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "eu43",
         "text": "À quel pays appartient ce drapeau ?",
-        "image": "/quiz/europe-capitales/eu43.svg",
+        "image": "/quiz/europe-capitales/eu43.png",
         "choices": [
           {
             "text": "L'Allemagne"
@@ -13239,7 +12254,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "eu47",
         "text": "À quel pays appartient ce drapeau ?",
-        "image": "/quiz/europe-capitales/eu47.svg",
+        "image": "/quiz/europe-capitales/eu47.png",
         "choices": [
           {
             "text": "La Norvège"
@@ -13356,7 +12371,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "eu52",
         "text": "À quel pays appartient ce drapeau ?",
-        "image": "/quiz/europe-capitales/eu52.svg",
+        "image": "/quiz/europe-capitales/eu52.png",
         "choices": [
           {
             "text": "La Suède"
@@ -13396,37 +12411,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 12
       },
       {
-        "id": "eu54",
-        "text": "Lesquels de ces drapeaux sont ceux de pays baltes ?",
-        "choices": [
-          {
-            "image": "/quiz/europe-capitales/eu54-1.svg"
-          },
-          {
-            "image": "/quiz/europe-capitales/eu54-2.svg"
-          },
-          {
-            "image": "/quiz/europe-capitales/eu54-3.svg"
-          },
-          {
-            "image": "/quiz/europe-capitales/eu54-4.svg"
-          },
-          {
-            "image": "/quiz/europe-capitales/eu54-5.svg"
-          },
-          {
-            "image": "/quiz/europe-capitales/eu54-6.svg"
-          }
-        ],
-        "correct": [
-          0,
-          3,
-          5
-        ],
-        "multiple": true,
-        "seconds": 30
-      },
-      {
         "id": "eu55",
         "text": "Quelle est la plus grande île de la Méditerranée ?",
         "choices": [
@@ -13448,7 +12432,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "eu56",
         "text": "Quel pays a ce drapeau rouge à croix blanche carrée ?",
-        "image": "/quiz/europe-capitales/eu56.svg",
+        "image": "/quiz/europe-capitales/eu56.png",
         "choices": [
           {
             "text": "Le Danemark"
@@ -13538,19 +12522,20 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "eu60",
-        "text": "Lequel de ces drapeaux est celui de l'Italie ?",
+        "text": "À quel pays appartient ce drapeau ?",
+        "image": "/quiz/europe-capitales/eu60.png",
         "choices": [
           {
-            "image": "/quiz/europe-capitales/eu60-1.svg"
+            "text": "La Hongrie"
           },
           {
-            "image": "/quiz/europe-capitales/eu60-2.svg"
+            "text": "L'Italie"
           },
           {
-            "image": "/quiz/europe-capitales/eu60-3.svg"
+            "text": "L'Irlande"
           },
           {
-            "image": "/quiz/europe-capitales/eu60-4.svg"
+            "text": "Le Mexique"
           }
         ],
         "correct": [
@@ -13647,19 +12632,20 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "eu65",
-        "text": "Lequel de ces drapeaux est celui de l'Islande ?",
+        "text": "À quel pays appartient ce drapeau ?",
+        "image": "/quiz/europe-capitales/eu65.png",
         "choices": [
           {
-            "image": "/quiz/europe-capitales/eu65-1.svg"
+            "text": "L'Islande"
           },
           {
-            "image": "/quiz/europe-capitales/eu65-2.svg"
+            "text": "La Norvège"
           },
           {
-            "image": "/quiz/europe-capitales/eu65-3.svg"
+            "text": "Le Danemark"
           },
           {
-            "image": "/quiz/europe-capitales/eu65-4.svg"
+            "text": "La Finlande"
           }
         ],
         "correct": [
@@ -13745,20 +12731,24 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "eu69",
-        "text": "Lequel de ces drapeaux est celui de l'Ukraine ?",
+        "text": "À quel pays appartient ce drapeau ?",
+        "image": "/quiz/europe-capitales/eu69.png",
         "choices": [
           {
-            "image": "/quiz/europe-capitales/eu69-1.svg"
+            "text": "La Suède"
           },
           {
-            "image": "/quiz/europe-capitales/eu69-2.svg"
+            "text": "La Pologne"
           },
           {
-            "image": "/quiz/europe-capitales/eu69-3.svg"
+            "text": "L'Ukraine"
+          },
+          {
+            "text": "Le Kazakhstan"
           }
         ],
         "correct": [
-          0
+          2
         ],
         "seconds": 17
       },
@@ -13861,29 +12851,24 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "eu74",
-        "text": "Lequel de ces drapeaux est celui de l'Estonie ?",
+        "text": "À quel pays appartient ce drapeau ?",
+        "image": "/quiz/europe-capitales/eu74.png",
         "choices": [
           {
-            "image": "/quiz/europe-capitales/eu74-1.svg"
+            "text": "La Lituanie"
           },
           {
-            "image": "/quiz/europe-capitales/eu74-2.svg"
+            "text": "La Lettonie"
           },
           {
-            "image": "/quiz/europe-capitales/eu74-3.svg"
+            "text": "La Finlande"
           },
           {
-            "image": "/quiz/europe-capitales/eu74-4.svg"
-          },
-          {
-            "image": "/quiz/europe-capitales/eu74-5.svg"
-          },
-          {
-            "image": "/quiz/europe-capitales/eu74-6.svg"
+            "text": "L'Estonie"
           }
         ],
         "correct": [
-          2
+          3
         ],
         "seconds": 25
       },
@@ -13931,7 +12916,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "fi02",
         "text": "Comment s'appelle cet accessoire de tournage ?",
-        "image": "/quiz/films/fi02.svg",
+        "image": "/quiz/films/fi02.png",
         "choices": [
           {
             "text": "Un clap"
@@ -14032,8 +13017,8 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "fi07",
-        "text": "Quel film de Steven Spielberg (1975) cette image évoque-t-elle ?",
-        "image": "/quiz/films/fi07.svg",
+        "text": "Quel film de Steven Spielberg (1975) met en scène un requin géant ?",
+        "image": "/quiz/films/fi07.jpg",
         "choices": [
           {
             "text": "E.T."
@@ -14114,8 +13099,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "fi11",
-        "text": "Quel film de 1997, signé James Cameron, évoque cette scène ?",
-        "image": "/quiz/films/fi11.svg",
+        "text": "Quel film de 1997, signé James Cameron, raconte le naufrage d'un célèbre paquebot ?",
         "choices": [
           {
             "text": "Terminator 2"
@@ -14153,37 +13137,6 @@ export const GENERATED_THEMES: Theme[] = [
           1
         ],
         "seconds": 12
-      },
-      {
-        "id": "fi13",
-        "text": "Lesquelles de ces icônes évoquent la science-fiction ?",
-        "choices": [
-          {
-            "image": "/quiz/films/fi13-1.svg"
-          },
-          {
-            "image": "/quiz/films/fi13-2.svg"
-          },
-          {
-            "image": "/quiz/films/fi13-3.svg"
-          },
-          {
-            "image": "/quiz/films/fi13-4.svg"
-          },
-          {
-            "image": "/quiz/films/fi13-5.svg"
-          },
-          {
-            "image": "/quiz/films/fi13-6.svg"
-          }
-        ],
-        "correct": [
-          0,
-          1,
-          4
-        ],
-        "multiple": true,
-        "seconds": 30
       },
       {
         "id": "fi14",
@@ -14234,28 +13187,6 @@ export const GENERATED_THEMES: Theme[] = [
           1
         ],
         "seconds": 12
-      },
-      {
-        "id": "fi16",
-        "text": "Quelle icône représente le mieux le genre « western » ?",
-        "choices": [
-          {
-            "image": "/quiz/films/fi16-1.svg"
-          },
-          {
-            "image": "/quiz/films/fi16-2.svg"
-          },
-          {
-            "image": "/quiz/films/fi16-3.svg"
-          },
-          {
-            "image": "/quiz/films/fi16-4.svg"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 20
       },
       {
         "id": "fi17",
@@ -14341,7 +13272,6 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "fi21",
         "text": "Combien d'images par seconde défilent dans un film de cinéma classique ?",
-        "image": "/quiz/films/fi21.svg",
         "choices": [
           {
             "text": "100"
@@ -14435,8 +13365,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "fi25",
-        "text": "Quelle technique de projection exige ces lunettes ?",
-        "image": "/quiz/films/fi25.svg",
+        "text": "Quelle technique de projection exige de porter des lunettes spéciales ?",
         "choices": [
           {
             "text": "Le cinémascope"
@@ -14521,8 +13450,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "fi29",
-        "text": "Cet anneau et ce volcan évoquent quelle célèbre trilogie fantasy ?",
-        "image": "/quiz/films/fi29.svg",
+        "text": "Quelle trilogie fantasy de Peter Jackson suit Frodon, chargé de détruire un anneau dans un volcan ?",
         "choices": [
           {
             "text": "Star Wars"
@@ -14611,28 +13539,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 15
       },
       {
-        "id": "fi33",
-        "text": "Quel objet sert à capter le son d'une scène pendant une prise ?",
-        "choices": [
-          {
-            "image": "/quiz/films/fi33-1.svg"
-          },
-          {
-            "image": "/quiz/films/fi33-2.svg"
-          },
-          {
-            "image": "/quiz/films/fi33-3.svg"
-          },
-          {
-            "image": "/quiz/films/fi33-4.svg"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 20
-      },
-      {
         "id": "fi34",
         "text": "Dans quel film entend-on la réplique « Je suis ton père » ?",
         "choices": [
@@ -14702,8 +13608,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "fi37",
-        "text": "Quel film d'Alfred Hitchcock (1958) cette spirale évoque-t-elle ?",
-        "image": "/quiz/films/fi37.svg",
+        "text": "Quel film d'Alfred Hitchcock (1958), avec James Stewart et Kim Novak, se déroule à San Francisco ?",
         "choices": [
           {
             "text": "La Mort aux trousses"
@@ -14722,37 +13627,6 @@ export const GENERATED_THEMES: Theme[] = [
           3
         ],
         "seconds": 20
-      },
-      {
-        "id": "fi38",
-        "text": "Lesquels de ces objets se trouvent sur un tournage ?",
-        "choices": [
-          {
-            "image": "/quiz/films/fi38-1.svg"
-          },
-          {
-            "image": "/quiz/films/fi38-2.svg"
-          },
-          {
-            "image": "/quiz/films/fi38-3.svg"
-          },
-          {
-            "image": "/quiz/films/fi38-4.svg"
-          },
-          {
-            "image": "/quiz/films/fi38-5.svg"
-          },
-          {
-            "image": "/quiz/films/fi38-6.svg"
-          }
-        ],
-        "correct": [
-          3,
-          4,
-          5
-        ],
-        "multiple": true,
-        "seconds": 30
       },
       {
         "id": "fi39",
@@ -14846,8 +13720,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "fi43",
-        "text": "Quel film de 1993 évoque cette empreinte de dinosaure ?",
-        "image": "/quiz/films/fi43.svg",
+        "text": "Quel film de 1993, réalisé par Steven Spielberg, met en scène des dinosaures clonés dans un parc ?",
         "choices": [
           {
             "text": "Jurassic Park"
@@ -14945,7 +13818,6 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "fi47",
         "text": "Comment appelle-t-on ces films tournés sans dialogues enregistrés ?",
-        "image": "/quiz/films/fi47.svg",
         "choices": [
           {
             "text": "Des films muets"
@@ -15033,8 +13905,8 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "fi51",
-        "text": "Quel acteur de films muets est connu pour ce chapeau melon, cette canne et cette moustache ?",
-        "image": "/quiz/films/fi51.svg",
+        "text": "Quel acteur de films muets est connu pour son chapeau melon, sa canne et sa moustache ?",
+        "image": "/quiz/films/fi51.jpg",
         "choices": [
           {
             "text": "Bourvil"
@@ -15134,20 +14006,20 @@ export const GENERATED_THEMES: Theme[] = [
         "text": "Sergio Leone, maître du western des années 1960, était originaire de quel pays ?",
         "choices": [
           {
-            "image": "/quiz/films/fi55-1.svg"
+            "text": "Le Mexique"
           },
           {
-            "image": "/quiz/films/fi55-2.svg"
+            "text": "Les États-Unis"
           },
           {
-            "image": "/quiz/films/fi55-3.svg"
+            "text": "L'Espagne"
           },
           {
-            "image": "/quiz/films/fi55-4.svg"
+            "text": "L'Italie"
           }
         ],
         "correct": [
-          0
+          3
         ],
         "seconds": 20
       },
@@ -15224,16 +14096,16 @@ export const GENERATED_THEMES: Theme[] = [
         "text": "Les frères Lumière, inventeurs du cinématographe, venaient de quel pays ?",
         "choices": [
           {
-            "image": "/quiz/films/fi59-1.svg"
+            "text": "Les États-Unis"
           },
           {
-            "image": "/quiz/films/fi59-2.svg"
+            "text": "La France"
           },
           {
-            "image": "/quiz/films/fi59-3.svg"
+            "text": "Le Royaume-Uni"
           },
           {
-            "image": "/quiz/films/fi59-4.svg"
+            "text": "L'Italie"
           }
         ],
         "correct": [
@@ -15317,37 +14189,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 25
       },
       {
-        "id": "fi63",
-        "text": "Lesquelles de ces icônes évoquent un film policier ?",
-        "choices": [
-          {
-            "image": "/quiz/films/fi63-1.svg"
-          },
-          {
-            "image": "/quiz/films/fi63-2.svg"
-          },
-          {
-            "image": "/quiz/films/fi63-3.svg"
-          },
-          {
-            "image": "/quiz/films/fi63-4.svg"
-          },
-          {
-            "image": "/quiz/films/fi63-5.svg"
-          },
-          {
-            "image": "/quiz/films/fi63-6.svg"
-          }
-        ],
-        "correct": [
-          1,
-          4,
-          5
-        ],
-        "multiple": true,
-        "seconds": 30
-      },
-      {
         "id": "fi64",
         "text": "Quel studio a pour logo une montagne entourée d'étoiles ?",
         "choices": [
@@ -15372,7 +14213,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "fi65",
         "text": "Quelle céréale sert à fabriquer le pop-corn des salles de cinéma ?",
-        "image": "/quiz/films/fi65.svg",
+        "image": "/quiz/films/fi65.jpg",
         "choices": [
           {
             "text": "Le riz"
@@ -15468,8 +14309,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "fi69",
-        "text": "À quelle profession ce siège emblématique est-il associé ?",
-        "image": "/quiz/films/fi69.svg",
+        "text": "À quelle profession est associé le fauteuil pliant en toile, avec son nom écrit au dos, sur un tournage ?",
         "choices": [
           {
             "text": "Le cascadeur"
@@ -15607,7 +14447,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "fi74",
         "text": "Quel pionnier français du cinéma a réalisé « Le Voyage dans la Lune » (1902) ?",
-        "image": "/quiz/films/fi74.svg",
+        "image": "/quiz/films/fi74.png",
         "choices": [
           {
             "text": "Louis Lumière"
@@ -15689,7 +14529,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "ga02",
         "text": "Comment appelle-t-on cette découpe en tout petits dés ?",
-        "image": "/quiz/gastronomie/ga02.svg",
+        "image": "/quiz/gastronomie/ga02.jpg",
         "choices": [
           {
             "text": "La julienne"
@@ -15781,7 +14621,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "ga06",
         "text": "Comment appelle-t-on cette découpe de légumes en fins bâtonnets ?",
-        "image": "/quiz/gastronomie/ga06.svg",
+        "image": "/quiz/gastronomie/ga06.jpg",
         "choices": [
           {
             "text": "La chiffonnade"
@@ -15870,7 +14710,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "ga10",
         "text": "De quel fromage s'agit-il ?",
-        "image": "/quiz/gastronomie/ga10.svg",
+        "image": "/quiz/gastronomie/ga10.jpg",
         "choices": [
           {
             "text": "L'emmental"
@@ -15939,30 +14779,6 @@ export const GENERATED_THEMES: Theme[] = [
           3
         ],
         "seconds": 15
-      },
-      {
-        "id": "ga13",
-        "text": "Lesquels de ces aliments sont botaniquement des fruits ?",
-        "choices": [
-          {
-            "image": "/quiz/gastronomie/ga13c1.svg"
-          },
-          {
-            "image": "/quiz/gastronomie/ga13c2.svg"
-          },
-          {
-            "image": "/quiz/gastronomie/ga13c3.svg"
-          },
-          {
-            "image": "/quiz/gastronomie/ga13c4.svg"
-          }
-        ],
-        "correct": [
-          0,
-          3
-        ],
-        "multiple": true,
-        "seconds": 30
       },
       {
         "id": "ga14",
@@ -16041,28 +14857,6 @@ export const GENERATED_THEMES: Theme[] = [
           0
         ],
         "seconds": 12
-      },
-      {
-        "id": "ga17",
-        "text": "Lequel de ces aliments pousse sous la terre ?",
-        "choices": [
-          {
-            "image": "/quiz/gastronomie/ga17c1.svg"
-          },
-          {
-            "image": "/quiz/gastronomie/ga17c2.svg"
-          },
-          {
-            "image": "/quiz/gastronomie/ga17c3.svg"
-          },
-          {
-            "image": "/quiz/gastronomie/ga17c4.svg"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 20
       },
       {
         "id": "ga18",
@@ -16148,7 +14942,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "ga22",
         "text": "À quoi sert cet ustensile ?",
-        "image": "/quiz/gastronomie/ga22.svg",
+        "image": "/quiz/gastronomie/ga22.jpg",
         "choices": [
           {
             "text": "À égoutter les aliments"
@@ -16205,30 +14999,6 @@ export const GENERATED_THEMES: Theme[] = [
           0
         ],
         "seconds": 15
-      },
-      {
-        "id": "ga25",
-        "text": "Lesquels de ces fruits sont rouges ?",
-        "choices": [
-          {
-            "image": "/quiz/gastronomie/ga25c1.svg"
-          },
-          {
-            "image": "/quiz/gastronomie/ga25c2.svg"
-          },
-          {
-            "image": "/quiz/gastronomie/ga25c3.svg"
-          },
-          {
-            "image": "/quiz/gastronomie/ga25c4.svg"
-          }
-        ],
-        "correct": [
-          0,
-          2
-        ],
-        "multiple": true,
-        "seconds": 30
       },
       {
         "id": "ga26",
@@ -16302,28 +15072,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 12
       },
       {
-        "id": "ga29",
-        "text": "Laquelle de ces pâtes s'appelle « farfalle », c'est-à-dire « papillons » ?",
-        "choices": [
-          {
-            "image": "/quiz/gastronomie/ga29c1.svg"
-          },
-          {
-            "image": "/quiz/gastronomie/ga29c2.svg"
-          },
-          {
-            "image": "/quiz/gastronomie/ga29c3.svg"
-          },
-          {
-            "image": "/quiz/gastronomie/ga29c4.svg"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 20
-      },
-      {
         "id": "ga30",
         "text": "Le tofu est fabriqué à partir de lait de vache.",
         "choices": [
@@ -16392,7 +15140,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "ga33",
         "text": "Les couleurs de la pizza Margherita évoquent le drapeau de quel pays ?",
-        "image": "/quiz/gastronomie/ga33.svg",
+        "image": "/quiz/gastronomie/ga33.jpg",
         "choices": [
           {
             "text": "La Hongrie"
@@ -16452,25 +15200,6 @@ export const GENERATED_THEMES: Theme[] = [
           0
         ],
         "seconds": 12
-      },
-      {
-        "id": "ga36",
-        "text": "Lequel de ces ustensiles sert à servir la soupe ?",
-        "choices": [
-          {
-            "image": "/quiz/gastronomie/ga36c1.svg"
-          },
-          {
-            "image": "/quiz/gastronomie/ga36c2.svg"
-          },
-          {
-            "image": "/quiz/gastronomie/ga36c3.svg"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 17
       },
       {
         "id": "ga37",
@@ -16556,7 +15285,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "ga40",
         "text": "Comment s'appelle ce récipient à fondue ?",
-        "image": "/quiz/gastronomie/ga40.svg",
+        "image": "/quiz/gastronomie/ga40.jpg",
         "choices": [
           {
             "text": "Une cocotte"
@@ -16613,28 +15342,6 @@ export const GENERATED_THEMES: Theme[] = [
           1
         ],
         "seconds": 10
-      },
-      {
-        "id": "ga43",
-        "text": "Laquelle de ces images représente une poire ?",
-        "choices": [
-          {
-            "image": "/quiz/gastronomie/ga43c1.svg"
-          },
-          {
-            "image": "/quiz/gastronomie/ga43c2.svg"
-          },
-          {
-            "image": "/quiz/gastronomie/ga43c3.svg"
-          },
-          {
-            "image": "/quiz/gastronomie/ga43c4.svg"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 20
       },
       {
         "id": "ga44",
@@ -16705,7 +15412,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "ga47",
         "text": "Comment s'appelle cette viennoiserie ?",
-        "image": "/quiz/gastronomie/ga47.svg",
+        "image": "/quiz/gastronomie/ga47.jpg",
         "choices": [
           {
             "text": "Un croissant"
@@ -16800,7 +15507,6 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "ga51",
         "text": "Comment appelle-t-on les entailles faites sur le dessus de la baguette avant cuisson ?",
-        "image": "/quiz/gastronomie/ga51.svg",
         "choices": [
           {
             "text": "Les moulures"
@@ -16860,36 +15566,6 @@ export const GENERATED_THEMES: Theme[] = [
           0
         ],
         "seconds": 12
-      },
-      {
-        "id": "ga54",
-        "text": "Lesquels de ces fruits sont des agrumes ?",
-        "choices": [
-          {
-            "image": "/quiz/gastronomie/ga54c1.svg"
-          },
-          {
-            "image": "/quiz/gastronomie/ga54c2.svg"
-          },
-          {
-            "image": "/quiz/gastronomie/ga54c3.svg"
-          },
-          {
-            "image": "/quiz/gastronomie/ga54c4.svg"
-          },
-          {
-            "image": "/quiz/gastronomie/ga54c5.svg"
-          },
-          {
-            "image": "/quiz/gastronomie/ga54c6.svg"
-          }
-        ],
-        "correct": [
-          0,
-          5
-        ],
-        "multiple": true,
-        "seconds": 30
       },
       {
         "id": "ga55",
@@ -16988,7 +15664,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "ga59",
         "text": "Comment s'appelle cet ustensile de cuisine ?",
-        "image": "/quiz/gastronomie/ga59.svg",
+        "image": "/quiz/gastronomie/ga59.jpg",
         "choices": [
           {
             "text": "Un fouet"
@@ -17072,8 +15748,8 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "ga63",
-        "text": "De quel pays ce plat est-il une spécialité ?",
-        "image": "/quiz/gastronomie/ga63.svg",
+        "text": "De quel pays le sushi est-il une spécialité ?",
+        "image": "/quiz/gastronomie/ga63.jpg",
         "choices": [
           {
             "text": "La Chine"
@@ -17130,25 +15806,6 @@ export const GENERATED_THEMES: Theme[] = [
           0
         ],
         "seconds": 10
-      },
-      {
-        "id": "ga66",
-        "text": "Lequel de ces couverts sert à couper la viande ?",
-        "choices": [
-          {
-            "image": "/quiz/gastronomie/ga66c1.svg"
-          },
-          {
-            "image": "/quiz/gastronomie/ga66c2.svg"
-          },
-          {
-            "image": "/quiz/gastronomie/ga66c3.svg"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 17
       },
       {
         "id": "ga67",
@@ -17225,7 +15882,6 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "ga70",
         "text": "Quelle partie de l'œuf utilise-t-on pour faire des œufs en neige ?",
-        "image": "/quiz/gastronomie/ga70.svg",
         "choices": [
           {
             "text": "Le blanc"
@@ -17314,7 +15970,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "ga74",
         "text": "Que devient ce fruit une fois séché ?",
-        "image": "/quiz/gastronomie/ga74.svg",
+        "image": "/quiz/gastronomie/ga74.jpg",
         "choices": [
           {
             "text": "Une datte"
@@ -17381,7 +16037,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "gm02",
         "text": "Quel pays a ce drapeau ?",
-        "image": "/quiz/geographie-monde/gm02.svg",
+        "image": "/quiz/geographie-monde/gm02.png",
         "choices": [
           {
             "text": "Le Japon"
@@ -17479,7 +16135,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "gm06",
         "text": "À quel pays appartient ce drapeau ?",
-        "image": "/quiz/geographie-monde/gm06.svg",
+        "image": "/quiz/geographie-monde/gm06.png",
         "choices": [
           {
             "text": "L'Irlande"
@@ -17564,7 +16220,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "gm10",
         "text": "De quel pays est ce drapeau ?",
-        "image": "/quiz/geographie-monde/gm10.svg",
+        "image": "/quiz/geographie-monde/gm10.png",
         "choices": [
           {
             "text": "La Norvège"
@@ -17669,7 +16325,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "gm14",
         "text": "Quel pays a ce drapeau bicolore ?",
-        "image": "/quiz/geographie-monde/gm14.svg",
+        "image": "/quiz/geographie-monde/gm14.png",
         "choices": [
           {
             "text": "La Suède"
@@ -17781,7 +16437,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "gm19",
         "text": "De quel pays est ce drapeau carré ?",
-        "image": "/quiz/geographie-monde/gm19.svg",
+        "image": "/quiz/geographie-monde/gm19.png",
         "choices": [
           {
             "text": "La Suisse"
@@ -17848,7 +16504,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "gm22",
         "text": "Quel pays a ce drapeau à neuf bandes ?",
-        "image": "/quiz/geographie-monde/gm22.svg",
+        "image": "/quiz/geographie-monde/gm22.png",
         "choices": [
           {
             "text": "Israël"
@@ -17945,23 +16601,24 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "gm26",
-        "text": "Lequel de ces drapeaux est celui de l'Allemagne ?",
+        "text": "À quel pays appartient ce drapeau ?",
+        "image": "/quiz/geographie-monde/gm26.png",
         "choices": [
           {
-            "image": "/quiz/geographie-monde/gm26-a.svg"
+            "text": "La Belgique"
           },
           {
-            "image": "/quiz/geographie-monde/gm26-b.svg"
+            "text": "L'Allemagne"
           },
           {
-            "image": "/quiz/geographie-monde/gm26-c.svg"
+            "text": "L'Autriche"
           },
           {
-            "image": "/quiz/geographie-monde/gm26-d.svg"
+            "text": "Les Pays-Bas"
           }
         ],
         "correct": [
-          2
+          1
         ],
         "seconds": 20
       },
@@ -18042,20 +16699,24 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "gm30",
-        "text": "Quel drapeau est celui de la France ?",
+        "text": "À quel pays appartient ce drapeau ?",
+        "image": "/quiz/geographie-monde/gm30.png",
         "choices": [
           {
-            "image": "/quiz/geographie-monde/gm30-a.svg"
+            "text": "Les Pays-Bas"
           },
           {
-            "image": "/quiz/geographie-monde/gm30-b.svg"
+            "text": "La Russie"
           },
           {
-            "image": "/quiz/geographie-monde/gm30-c.svg"
+            "text": "La France"
+          },
+          {
+            "text": "Le Luxembourg"
           }
         ],
         "correct": [
-          1
+          2
         ],
         "seconds": 17
       },
@@ -18142,19 +16803,20 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "gm34",
-        "text": "Quel drapeau est celui de l'Irlande ?",
+        "text": "À quel pays appartient ce drapeau ?",
+        "image": "/quiz/geographie-monde/gm34.png",
         "choices": [
           {
-            "image": "/quiz/geographie-monde/gm34-a.svg"
+            "text": "L'Irlande"
           },
           {
-            "image": "/quiz/geographie-monde/gm34-b.svg"
+            "text": "L'Italie"
           },
           {
-            "image": "/quiz/geographie-monde/gm34-c.svg"
+            "text": "La Côte d'Ivoire"
           },
           {
-            "image": "/quiz/geographie-monde/gm34-d.svg"
+            "text": "L'Inde"
           }
         ],
         "correct": [
@@ -18253,8 +16915,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "gm39",
-        "text": "Comment s'appelle la ligne rouge tracée au milieu de ce globe ?",
-        "image": "/quiz/geographie-monde/gm39.svg",
+        "text": "Comment s'appelle la ligne imaginaire qui fait le tour de la Terre à égale distance des deux pôles ?",
         "choices": [
           {
             "text": "Le méridien de Greenwich"
@@ -18317,8 +16978,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "gm42",
-        "text": "Comment appelle-t-on une ligne rouge reliant les deux pôles ?",
-        "image": "/quiz/geographie-monde/gm42.svg",
+        "text": "Comment appelle-t-on une ligne imaginaire reliant les deux pôles ?",
         "choices": [
           {
             "text": "Un parallèle"
@@ -18426,7 +17086,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "gm47",
         "text": "Quel pays a ce drapeau ?",
-        "image": "/quiz/geographie-monde/gm47.svg",
+        "image": "/quiz/geographie-monde/gm47.png",
         "choices": [
           {
             "text": "La Pologne"
@@ -18502,7 +17162,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "gm50",
         "text": "De quel pays est ce drapeau ?",
-        "image": "/quiz/geographie-monde/gm50.svg",
+        "image": "/quiz/geographie-monde/gm50.png",
         "choices": [
           {
             "text": "La Grèce"
@@ -18602,20 +17262,24 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "gm54",
-        "text": "Quel drapeau est celui de la Pologne ?",
+        "text": "À quel pays appartient ce drapeau ?",
+        "image": "/quiz/geographie-monde/gm54.png",
         "choices": [
           {
-            "image": "/quiz/geographie-monde/gm54-a.svg"
+            "text": "L'Indonésie"
           },
           {
-            "image": "/quiz/geographie-monde/gm54-b.svg"
+            "text": "Monaco"
           },
           {
-            "image": "/quiz/geographie-monde/gm54-c.svg"
+            "text": "La Pologne"
+          },
+          {
+            "text": "L'Autriche"
           }
         ],
         "correct": [
-          1
+          2
         ],
         "seconds": 17
       },
@@ -18676,7 +17340,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "gm58",
         "text": "Quel pays a ce drapeau vert, blanc, vert ?",
-        "image": "/quiz/geographie-monde/gm58.svg",
+        "image": "/quiz/geographie-monde/gm58.png",
         "choices": [
           {
             "text": "Le Ghana"
@@ -18792,7 +17456,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "gm63",
         "text": "Quel pays a ce drapeau ?",
-        "image": "/quiz/geographie-monde/gm63.svg",
+        "image": "/quiz/geographie-monde/gm63.png",
         "choices": [
           {
             "text": "Le Japon"
@@ -18877,7 +17541,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "gm67",
         "text": "Quel pays a ce drapeau rouge, blanc et vert ?",
-        "image": "/quiz/geographie-monde/gm67.svg",
+        "image": "/quiz/geographie-monde/gm67.png",
         "choices": [
           {
             "text": "L'Italie"
@@ -18975,7 +17639,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "gm71",
         "text": "Quel pays a ce drapeau rouge à croix blanche ?",
-        "image": "/quiz/geographie-monde/gm71.svg",
+        "image": "/quiz/geographie-monde/gm71.png",
         "choices": [
           {
             "text": "La Norvège"
@@ -19128,8 +17792,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "hf02",
-        "text": "Cet emblème doré sur fond bleu ornait les armes de quel régime ?",
-        "image": "/quiz/histoire-france/hf02.svg",
+        "text": "La fleur de lys ornait les armes de quel régime ?",
         "choices": [
           {
             "text": "Le Second Empire"
@@ -19215,7 +17878,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "hf06",
         "text": "Quel empereur a décidé en 1806 la construction de ce monument parisien ?",
-        "image": "/quiz/histoire-france/hf06.svg",
+        "image": "/quiz/histoire-france/hf06.jpg",
         "choices": [
           {
             "text": "Napoléon Ier"
@@ -19293,8 +17956,8 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "hf10",
-        "text": "À quoi servait cet ouvrage romain, comme le pont du Gard ?",
-        "image": "/quiz/histoire-france/hf10.svg",
+        "text": "À quoi servait cet ouvrage romain, le pont du Gard ?",
+        "image": "/quiz/histoire-france/hf10.jpg",
         "choices": [
           {
             "text": "À surveiller la mer"
@@ -19386,7 +18049,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "hf14",
         "text": "Quel style d'architecture reconnaît-on à ces arcs brisés ?",
-        "image": "/quiz/histoire-france/hf14.svg",
+        "image": "/quiz/histoire-france/hf14.jpg",
         "choices": [
           {
             "text": "Le style classique"
@@ -19506,7 +18169,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "hf19",
         "text": "Comment s'appelle la tour principale d'un château fort ?",
-        "image": "/quiz/histoire-france/hf19.svg",
+        "image": "/quiz/histoire-france/hf19.jpg",
         "choices": [
           {
             "text": "Le donjon"
@@ -19598,7 +18261,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "hf23",
         "text": "Pour quel événement cette tour de fer a-t-elle été bâtie en 1889 ?",
-        "image": "/quiz/histoire-france/hf23.svg",
+        "image": "/quiz/histoire-france/hf23.jpg",
         "choices": [
           {
             "text": "La fin de la guerre de 1870"
@@ -19639,37 +18302,6 @@ export const GENERATED_THEMES: Theme[] = [
           1
         ],
         "seconds": 15
-      },
-      {
-        "id": "hf25",
-        "text": "Lesquels de ces symboles évoquent la monarchie française ?",
-        "choices": [
-          {
-            "image": "/quiz/histoire-france/hf25-1.svg"
-          },
-          {
-            "image": "/quiz/histoire-france/hf25-2.svg"
-          },
-          {
-            "image": "/quiz/histoire-france/hf25-3.svg"
-          },
-          {
-            "image": "/quiz/histoire-france/hf25-4.svg"
-          },
-          {
-            "image": "/quiz/histoire-france/hf25-5.svg"
-          },
-          {
-            "image": "/quiz/histoire-france/hf25-6.svg"
-          }
-        ],
-        "correct": [
-          0,
-          3,
-          4
-        ],
-        "multiple": true,
-        "seconds": 30
       },
       {
         "id": "hf26",
@@ -19718,7 +18350,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "hf28",
         "text": "Qui naviguait sur ces bateaux avant de s'installer en Normandie ?",
-        "image": "/quiz/histoire-france/hf28.svg",
+        "image": "/quiz/histoire-france/hf28.png",
         "choices": [
           {
             "text": "Les Sarrasins"
@@ -19810,7 +18442,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "hf32",
         "text": "Ces pierres dressées, comme à Carnac, datent de quelle période ?",
-        "image": "/quiz/histoire-france/hf32.svg",
+        "image": "/quiz/histoire-france/hf32.jpg",
         "choices": [
           {
             "text": "L'Antiquité romaine"
@@ -19908,7 +18540,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "hf36",
         "text": "Ces peintures de la grotte de Lascaux datent de...",
-        "image": "/quiz/histoire-france/hf36.svg",
+        "image": "/quiz/histoire-france/hf36.jpg",
         "choices": [
           {
             "text": "La Préhistoire"
@@ -20022,7 +18654,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "hf41",
         "text": "Comment appelle-t-on cette grande fenêtre ronde des cathédrales gothiques ?",
-        "image": "/quiz/histoire-france/hf41.svg",
+        "image": "/quiz/histoire-france/hf41.jpg",
         "choices": [
           {
             "text": "Une ogive"
@@ -20112,8 +18744,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "hf45",
-        "text": "Ce symbole solaire était l'emblème de quel roi ?",
-        "image": "/quiz/histoire-france/hf45.svg",
+        "text": "Quel roi était surnommé le Roi-Soleil ?",
         "choices": [
           {
             "text": "Charlemagne"
@@ -20233,7 +18864,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "hf50",
         "text": "À quel général associe-t-on cette croix en 1940 ?",
-        "image": "/quiz/histoire-france/hf50.svg",
+        "image": "/quiz/histoire-france/hf50.png",
         "choices": [
           {
             "text": "Georges Clemenceau"
@@ -20276,31 +18907,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 15
       },
       {
-        "id": "hf52",
-        "text": "Lesquels de ces monuments datent du Moyen Âge ?",
-        "choices": [
-          {
-            "image": "/quiz/histoire-france/hf52-1.svg"
-          },
-          {
-            "image": "/quiz/histoire-france/hf52-2.svg"
-          },
-          {
-            "image": "/quiz/histoire-france/hf52-3.svg"
-          },
-          {
-            "image": "/quiz/histoire-france/hf52-4.svg"
-          }
-        ],
-        "correct": [
-          1,
-          2,
-          3
-        ],
-        "multiple": true,
-        "seconds": 30
-      },
-      {
         "id": "hf53",
         "text": "Quel nom portait Paris à l'époque gallo-romaine ?",
         "choices": [
@@ -20321,8 +18927,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "hf54",
-        "text": "Ce bonnet rouge est devenu un symbole de...",
-        "image": "/quiz/histoire-france/hf54.svg",
+        "text": "Le bonnet phrygien rouge est devenu un symbole de...",
         "choices": [
           {
             "text": "La monarchie"
@@ -20417,7 +19022,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "hf58",
         "text": "Ce casque adopté en 1915 équipait les soldats de quelle guerre ?",
-        "image": "/quiz/histoire-france/hf58.svg",
+        "image": "/quiz/histoire-france/hf58.jpg",
         "choices": [
           {
             "text": "La Première Guerre mondiale"
@@ -20533,8 +19138,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "hf63",
-        "text": "Qui a inventé ce ballon, premier vol humain en 1783 ?",
-        "image": "/quiz/histoire-france/hf63.svg",
+        "text": "Qui a inventé la montgolfière, ballon du premier vol humain en 1783 ?",
         "choices": [
           {
             "text": "Louis Blériot"
@@ -20629,7 +19233,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "hf67",
         "text": "Sur quelle île de la Seine les Parisii ont-ils fondé Lutèce ?",
-        "image": "/quiz/histoire-france/hf67.svg",
+        "image": "/quiz/histoire-france/hf67.jpg",
         "choices": [
           {
             "text": "L'île Saint-Louis"
@@ -20742,28 +19346,6 @@ export const GENERATED_THEMES: Theme[] = [
           2
         ],
         "seconds": 12
-      },
-      {
-        "id": "hf72",
-        "text": "Lequel de ces drapeaux est celui de la France ?",
-        "choices": [
-          {
-            "image": "/quiz/histoire-france/hf72-1.svg"
-          },
-          {
-            "image": "/quiz/histoire-france/hf72-2.svg"
-          },
-          {
-            "image": "/quiz/histoire-france/hf72-3.svg"
-          },
-          {
-            "image": "/quiz/histoire-france/hf72-4.svg"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 20
       },
       {
         "id": "hf73",
@@ -20950,29 +19532,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 25
       },
       {
-        "id": "hm05",
-        "text": "Comment appelle-t-on la grande tour centrale, en rouge, d'un château fort ?",
-        "image": "/quiz/histoire-monde/hm05.svg",
-        "choices": [
-          {
-            "text": "Le beffroi"
-          },
-          {
-            "text": "La herse"
-          },
-          {
-            "text": "La poterne"
-          },
-          {
-            "text": "Le donjon"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 20
-      },
-      {
         "id": "hm06",
         "text": "En quelle année Christophe Colomb atteint-il l'Amérique ?",
         "choices": [
@@ -21068,8 +19627,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "hm10",
-        "text": "Quel nombre cette écriture romaine représente-t-elle ?",
-        "image": "/quiz/histoire-monde/hm10.svg",
+        "text": "Quel nombre l'écriture romaine XLII représente-t-elle ?",
         "choices": [
           {
             "text": "62"
@@ -21108,7 +19666,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "hm12",
         "text": "Comment s'appelle cette construction romaine à arches qui transportait l'eau ?",
-        "image": "/quiz/histoire-monde/hm12.svg",
+        "image": "/quiz/histoire-monde/hm12.jpg",
         "choices": [
           {
             "text": "Un viaduc"
@@ -21173,29 +19731,8 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 15
       },
       {
-        "id": "hm15",
-        "text": "Quelle période occupe la case « ? » de cette frise ?",
-        "image": "/quiz/histoire-monde/hm15.svg",
-        "choices": [
-          {
-            "text": "La Préhistoire"
-          },
-          {
-            "text": "L'Antiquité"
-          },
-          {
-            "text": "Le Moyen Âge"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 17
-      },
-      {
         "id": "hm16",
-        "text": "Quel savant polonais a défendu en 1543 ce modèle, avec le Soleil au centre ?",
-        "image": "/quiz/histoire-monde/hm16.svg",
+        "text": "Quel savant polonais a défendu en 1543 un modèle avec le Soleil au centre de l'Univers ?",
         "choices": [
           {
             "text": "Galilée"
@@ -21257,25 +19794,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 12
       },
       {
-        "id": "hm19",
-        "text": "Lequel de ces arcs est un arc brisé, typique de l'art gothique ?",
-        "choices": [
-          {
-            "image": "/quiz/histoire-monde/hm19-a.svg"
-          },
-          {
-            "image": "/quiz/histoire-monde/hm19-b.svg"
-          },
-          {
-            "image": "/quiz/histoire-monde/hm19-c.svg"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 17
-      },
-      {
         "id": "hm20",
         "text": "Lesquels ont combattu du côté des Alliés pendant la Seconde Guerre mondiale ?",
         "choices": [
@@ -21324,7 +19842,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "hm22",
         "text": "À quoi sert cet instrument, répandu en Europe à la fin du Moyen Âge ?",
-        "image": "/quiz/histoire-monde/hm22.svg",
+        "image": "/quiz/histoire-monde/hm22.jpg",
         "choices": [
           {
             "text": "À mesurer le temps"
@@ -21378,7 +19896,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "hm24",
         "text": "Comment appelle-t-on ce cadre ovale qui entourait le nom d'un pharaon ?",
-        "image": "/quiz/histoire-monde/hm24.svg",
+        "image": "/quiz/histoire-monde/hm24.jpg",
         "choices": [
           {
             "text": "Un cartouche"
@@ -21418,29 +19936,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 15
       },
       {
-        "id": "hm26",
-        "text": "Qui occupe le sommet (case « ? ») de la pyramide de la société féodale ?",
-        "image": "/quiz/histoire-monde/hm26.svg",
-        "choices": [
-          {
-            "text": "Le roi"
-          },
-          {
-            "text": "Le marchand"
-          },
-          {
-            "text": "Le moine"
-          },
-          {
-            "text": "Le chevalier"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 20
-      },
-      {
         "id": "hm27",
         "text": "La Première Guerre mondiale s'est terminée en 1918.",
         "choices": [
@@ -21459,7 +19954,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "hm28",
         "text": "Ces caractères mobiles sont à l'origine de quelle invention vers 1450 ?",
-        "image": "/quiz/histoire-monde/hm28.svg",
+        "image": "/quiz/histoire-monde/hm28.jpg",
         "choices": [
           {
             "text": "L'imprimerie"
@@ -21532,7 +20027,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "hm31",
         "text": "Quelle énergie faisait avancer cette machine du XIXe siècle ?",
-        "image": "/quiz/histoire-monde/hm31.svg",
+        "image": "/quiz/histoire-monde/hm31.jpg",
         "choices": [
           {
             "text": "Le vent"
@@ -21592,26 +20087,6 @@ export const GENERATED_THEMES: Theme[] = [
           2
         ],
         "seconds": 12
-      },
-      {
-        "id": "hm34",
-        "text": "Quelle période, de 1492 à 1789, occupe la case « ? » de cette frise ?",
-        "image": "/quiz/histoire-monde/hm34.svg",
-        "choices": [
-          {
-            "text": "L'Époque contemporaine"
-          },
-          {
-            "text": "Le Moyen Âge"
-          },
-          {
-            "text": "Les Temps modernes"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 17
       },
       {
         "id": "hm35",
@@ -21726,25 +20201,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 25
       },
       {
-        "id": "hm39",
-        "text": "Laquelle de ces colonnes grecques a un chapiteau à volutes (style ionique) ?",
-        "choices": [
-          {
-            "image": "/quiz/histoire-monde/hm39-a.svg"
-          },
-          {
-            "image": "/quiz/histoire-monde/hm39-b.svg"
-          },
-          {
-            "image": "/quiz/histoire-monde/hm39-c.svg"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 17
-      },
-      {
         "id": "hm40",
         "text": "Les Vikings sont originaires d'Amérique du Sud.",
         "choices": [
@@ -21785,7 +20241,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "hm42",
         "text": "Quel peuple naviguait sur ces bateaux, les drakkars ?",
-        "image": "/quiz/histoire-monde/hm42.svg",
+        "image": "/quiz/histoire-monde/hm42.jpg",
         "choices": [
           {
             "text": "Les Romains"
@@ -21883,7 +20339,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "hm46",
         "text": "Comment s'appelle cet édifice romain en ellipse, où s'affrontaient les gladiateurs ?",
-        "image": "/quiz/histoire-monde/hm46.svg",
+        "image": "/quiz/histoire-monde/hm46.jpg",
         "choices": [
           {
             "text": "Un théâtre"
@@ -21972,7 +20428,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "hm50",
         "text": "Quelle est la forme de la base de la grande pyramide de Gizeh ?",
-        "image": "/quiz/histoire-monde/hm50.svg",
+        "image": "/quiz/histoire-monde/hm50.jpg",
         "choices": [
           {
             "text": "Un carré"
@@ -22016,8 +20472,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "hm52",
-        "text": "Que signifie ce célèbre signal en code Morse ?",
-        "image": "/quiz/histoire-monde/hm52.svg",
+        "text": "Que signifie le célèbre signal « ··· −−− ··· » en code Morse ?",
         "choices": [
           {
             "text": "Le mot « merci »"
@@ -22196,7 +20651,6 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "hm59",
         "text": "Sur quel support les Sumériens écrivaient-ils en cunéiforme ?",
-        "image": "/quiz/histoire-monde/hm59.svg",
         "choices": [
           {
             "text": "Du parchemin"
@@ -22324,7 +20778,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "hm64",
         "text": "Comment s'appelle ce temple d'Athènes, dédié à la déesse Athéna ?",
-        "image": "/quiz/histoire-monde/hm64.svg",
+        "image": "/quiz/histoire-monde/hm64.jpg",
         "choices": [
           {
             "text": "Le Colisée"
@@ -22568,8 +21022,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "hm74",
-        "text": "Quel savant antique a défendu ce modèle avec la Terre au centre ?",
-        "image": "/quiz/histoire-monde/hm74.svg",
+        "text": "Quel savant antique a défendu un modèle avec la Terre au centre de l'Univers ?",
         "choices": [
           {
             "text": "Ptolémée"
@@ -22620,7 +21073,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "jv02",
         "text": "Comment appelle-t-on ce levier à boule des bornes d'arcade ?",
-        "image": "/quiz/jeux-video/jv02.svg",
+        "image": "/quiz/jeux-video/jv02.jpg",
         "choices": [
           {
             "text": "Un volant"
@@ -22704,8 +21157,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "jv06",
-        "text": "Ce viseur au centre de l'écran est typique de quel type de jeu ?",
-        "image": "/quiz/jeux-video/jv06.svg",
+        "text": "Un viseur au centre de l'écran est typique de quel type de jeu ?",
         "choices": [
           {
             "text": "Jeu de rythme"
@@ -22799,8 +21251,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "jv10",
-        "text": "Ce circuit vu du dessus est typique de quel genre de jeu ?",
-        "image": "/quiz/jeux-video/jv10.svg",
+        "text": "Un circuit vu du dessus est typique de quel genre de jeu ?",
         "choices": [
           {
             "text": "Rythme"
@@ -22857,29 +21308,6 @@ export const GENERATED_THEMES: Theme[] = [
           0
         ],
         "seconds": 12
-      },
-      {
-        "id": "jv13",
-        "text": "Combien de cœurs sont encore pleins ?",
-        "image": "/quiz/jeux-video/jv13.svg",
-        "choices": [
-          {
-            "text": "2"
-          },
-          {
-            "text": "5"
-          },
-          {
-            "text": "4"
-          },
-          {
-            "text": "3"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 20
       },
       {
         "id": "jv14",
@@ -22971,8 +21399,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "jv18",
-        "text": "Comment appelle-t-on l'élément de la manette entouré en orange ?",
-        "image": "/quiz/jeux-video/jv18.svg",
+        "text": "Quel élément de la manette, manipulé au pouce, détecte l'inclinaison dans toutes les directions ?",
         "choices": [
           {
             "text": "Le stick analogique"
@@ -23060,8 +21487,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "jv22",
-        "text": "Comment appelle-t-on ce petit plan encadré dans un coin de l'écran ?",
-        "image": "/quiz/jeux-video/jv22.svg",
+        "text": "Comment appelle-t-on le petit plan, dans un coin de l'écran, qui montre les alentours du joueur ?",
         "choices": [
           {
             "text": "Une minicarte"
@@ -23121,8 +21547,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "jv25",
-        "text": "Comment appelle-t-on l'élément de la manette entouré en orange ?",
-        "image": "/quiz/jeux-video/jv25.svg",
+        "text": "Comment appelle-t-on les boutons A, B, X et Y d'une manette ?",
         "choices": [
           {
             "text": "La croix directionnelle"
@@ -23246,30 +21671,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 15
       },
       {
-        "id": "jv30",
-        "text": "Lesquelles de ces images sont des supports de jeu ?",
-        "choices": [
-          {
-            "image": "/quiz/jeux-video/jv30-1.svg"
-          },
-          {
-            "image": "/quiz/jeux-video/jv30-2.svg"
-          },
-          {
-            "image": "/quiz/jeux-video/jv30-3.svg"
-          },
-          {
-            "image": "/quiz/jeux-video/jv30-4.svg"
-          }
-        ],
-        "correct": [
-          1,
-          2
-        ],
-        "multiple": true,
-        "seconds": 30
-      },
-      {
         "id": "jv31",
         "text": "Quelle société édite la série Grand Theft Auto ?",
         "choices": [
@@ -23343,8 +21744,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "jv34",
-        "text": "Ces pièces de quatre carrés viennent de quel jeu de puzzle ?",
-        "image": "/quiz/jeux-video/jv34.svg",
+        "text": "Quel jeu de puzzle fait tomber des pièces de quatre carrés ?",
         "choices": [
           {
             "text": "Pong"
@@ -23389,28 +21789,6 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
-      },
-      {
-        "id": "jv36",
-        "text": "Quelle icône représente le bouton « Pause » ?",
-        "choices": [
-          {
-            "image": "/quiz/jeux-video/jv36-1.svg"
-          },
-          {
-            "image": "/quiz/jeux-video/jv36-2.svg"
-          },
-          {
-            "image": "/quiz/jeux-video/jv36-3.svg"
-          },
-          {
-            "image": "/quiz/jeux-video/jv36-4.svg"
-          }
-        ],
-        "correct": [
-          3
         ],
         "seconds": 20
       },
@@ -23518,30 +21896,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 20
       },
       {
-        "id": "jv41",
-        "text": "Lesquelles de ces formes sont composées d'exactement 4 carrés ?",
-        "choices": [
-          {
-            "image": "/quiz/jeux-video/jv41-1.svg"
-          },
-          {
-            "image": "/quiz/jeux-video/jv41-2.svg"
-          },
-          {
-            "image": "/quiz/jeux-video/jv41-3.svg"
-          },
-          {
-            "image": "/quiz/jeux-video/jv41-4.svg"
-          }
-        ],
-        "correct": [
-          1,
-          2
-        ],
-        "multiple": true,
-        "seconds": 30
-      },
-      {
         "id": "jv42",
         "text": "En quelle année est sortie la Game Boy ?",
         "choices": [
@@ -23640,8 +21994,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "jv46",
-        "text": "Quel jeu d'arcade de 1972 ce schéma évoque-t-il ?",
-        "image": "/quiz/jeux-video/jv46.svg",
+        "text": "Quel jeu d'arcade de 1972 simule un tennis de table avec deux raquettes et une balle ?",
         "choices": [
           {
             "text": "Space Invaders"
@@ -23738,8 +22091,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "jv50",
-        "text": "Quel jeu de construction, sorti en 2011, est fait de blocs comme ceux-ci ?",
-        "image": "/quiz/jeux-video/jv50.svg",
+        "text": "Quel jeu de construction, sorti en 2011, est fait de blocs cubiques ?",
         "choices": [
           {
             "text": "Portal"
@@ -23808,8 +22160,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "jv53",
-        "text": "Quel jeu classique des vieux téléphones portables évoque cette image ?",
-        "image": "/quiz/jeux-video/jv53.svg",
+        "text": "Quel jeu classique des vieux téléphones portables fait grandir un serpent qui mange des pommes ?",
         "choices": [
           {
             "text": "Snake"
@@ -23906,8 +22257,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "jv57",
-        "text": "Ce niveau de sauts, de plateformes et de pièces est typique de quel genre ?",
-        "image": "/quiz/jeux-video/jv57.svg",
+        "text": "Un niveau de sauts, de plateformes et de pièces à ramasser est typique de quel genre ?",
         "choices": [
           {
             "text": "Jeu de cartes"
@@ -24021,7 +22371,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "jv62",
         "text": "Comment appelle-t-on ce support de jeu à puces, qu'on enfiche dans la console ?",
-        "image": "/quiz/jeux-video/jv62.svg",
+        "image": "/quiz/jeux-video/jv62.jpg",
         "choices": [
           {
             "text": "Un disque"
@@ -24081,8 +22431,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "jv65",
-        "text": "Que mesure généralement la barre verte en haut à gauche de l'écran ?",
-        "image": "/quiz/jeux-video/jv65.svg",
+        "text": "Que mesure généralement la barre verte en haut à gauche de l'écran dans un jeu ?",
         "choices": [
           {
             "text": "Le temps restant"
@@ -24176,8 +22525,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "jv69",
-        "text": "Comment appelle-t-on l'élément de la manette entouré en orange ?",
-        "image": "/quiz/jeux-video/jv69.svg",
+        "text": "Comment appelle-t-on la pièce en forme de croix d'une manette, qui sert à se déplacer dans quatre directions ?",
         "choices": [
           {
             "text": "Le stick analogique"
@@ -24289,8 +22637,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "jv74",
-        "text": "Comment appelle-t-on chacun des petits carrés qui forment ce dessin ?",
-        "image": "/quiz/jeux-video/jv74.svg",
+        "text": "Comment appelle-t-on chacun des petits carrés colorés qui composent une image numérique ?",
         "choices": [
           {
             "text": "Des vecteurs"
@@ -24360,7 +22707,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "lf02",
         "text": "Comment s'écrit le nom de ces petits légumes verts ?",
-        "image": "/quiz/langue-francaise/lf02.svg",
+        "image": "/quiz/langue-francaise/lf02.jpg",
         "choices": [
           {
             "text": "Poix"
@@ -24451,8 +22798,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "lf06",
-        "text": "Comment s'écrit le mot qui désigne ce liquide vital ?",
-        "image": "/quiz/langue-francaise/lf06.svg",
+        "text": "Comment s'écrit le mot qui désigne le liquide rouge qui circule dans les veines ?",
         "choices": [
           {
             "text": "Sans"
@@ -24515,8 +22861,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "lf09",
-        "text": "Lesquels de ces mots s'écrivent avec cette ligature (le o et le e liés) ?",
-        "image": "/quiz/langue-francaise/lf09.svg",
+        "text": "Lesquels de ces mots s'écrivent avec la ligature « œ » (le o et le e liés) ?",
         "choices": [
           {
             "text": "Poêle"
@@ -24664,8 +23009,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "lf15",
-        "text": "Quelle expression illustre ce dessin ?",
-        "image": "/quiz/langue-francaise/lf15.svg",
+        "text": "Quelle expression signifie être très généreux ?",
         "choices": [
           {
             "text": "Avoir le cœur sur la main"
@@ -24725,8 +23069,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "lf18",
-        "text": "Quelle expression illustre ce dessin ?",
-        "image": "/quiz/langue-francaise/lf18.svg",
+        "text": "Quelle expression signifie renoncer à deviner la réponse ?",
         "choices": [
           {
             "text": "Avoir un chat dans la gorge"
@@ -24814,8 +23157,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "lf22",
-        "text": "Cette image illustre « Il a un cœur de pierre ». Quelle figure de style est employée ?",
-        "image": "/quiz/langue-francaise/lf22.svg",
+        "text": "Dans « Il a un cœur de pierre », quelle figure de style est employée ?",
         "choices": [
           {
             "text": "Une comparaison"
@@ -24872,28 +23214,6 @@ export const GENERATED_THEMES: Theme[] = [
           0
         ],
         "seconds": 15
-      },
-      {
-        "id": "lf25",
-        "text": "Quel dessin représente un « cygne » (et non un « signe ») ?",
-        "choices": [
-          {
-            "image": "/quiz/langue-francaise/lf25-a.svg"
-          },
-          {
-            "image": "/quiz/langue-francaise/lf25-b.svg"
-          },
-          {
-            "image": "/quiz/langue-francaise/lf25-c.svg"
-          },
-          {
-            "image": "/quiz/langue-francaise/lf25-d.svg"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 20
       },
       {
         "id": "lf26",
@@ -24978,8 +23298,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "lf29",
-        "text": "Comment appelle-t-on ces signes de ponctuation qui encadrent une citation ?",
-        "image": "/quiz/langue-francaise/lf29.svg",
+        "text": "Comment appelle-t-on les signes « » qui encadrent une citation ?",
         "choices": [
           {
             "text": "Des crochets"
@@ -25086,8 +23405,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "lf34",
-        "text": "Comment s'appelle ce signe qui coiffe parfois une voyelle ?",
-        "image": "/quiz/langue-francaise/lf34.svg",
+        "text": "Comment s'appelle le signe « ^ » qui coiffe parfois une voyelle ?",
         "choices": [
           {
             "text": "Un accent circonflexe"
@@ -25131,8 +23449,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "lf36",
-        "text": "Quel mot correspond à ce dessin ?",
-        "image": "/quiz/langue-francaise/lf36.svg",
+        "text": "Quel mot désigne la vaste étendue d'eau salée qui borde les continents ?",
         "choices": [
           {
             "text": "La mare"
@@ -25247,28 +23564,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 15
       },
       {
-        "id": "lf41",
-        "text": "Lequel de ces dessins correspond au mot « ver » (de terre) ?",
-        "choices": [
-          {
-            "image": "/quiz/langue-francaise/lf41-a.svg"
-          },
-          {
-            "image": "/quiz/langue-francaise/lf41-b.svg"
-          },
-          {
-            "image": "/quiz/langue-francaise/lf41-c.svg"
-          },
-          {
-            "image": "/quiz/langue-francaise/lf41-d.svg"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 20
-      },
-      {
         "id": "lf42",
         "text": "Le mot « robot » vient d'une langue slave : laquelle ?",
         "choices": [
@@ -25323,8 +23618,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "lf44",
-        "text": "Comment s'appelle ce signe de ponctuation ?",
-        "image": "/quiz/langue-francaise/lf44.svg",
+        "text": "Comment s'appelle le signe de ponctuation « ; » ?",
         "choices": [
           {
             "text": "Les deux-points"
@@ -25403,8 +23697,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "lf48",
-        "text": "Que signifie l'expression imagée illustrée ici ?",
-        "image": "/quiz/langue-francaise/lf48.svg",
+        "text": "Que signifie l'expression « poser un lapin » ?",
         "choices": [
           {
             "text": "Faire un cadeau surprise"
@@ -25498,8 +23791,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "lf52",
-        "text": "Quelle expression illustre ce dessin ?",
-        "image": "/quiz/langue-francaise/lf52.svg",
+        "text": "Quelle expression signifie être distrait, rêveur ?",
         "choices": [
           {
             "text": "Être au septième ciel"
@@ -25585,7 +23877,6 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "lf56",
         "text": "Complète le proverbe : « Qui vole un œuf vole un… »",
-        "image": "/quiz/langue-francaise/lf56.svg",
         "choices": [
           {
             "text": "Bœuf"
@@ -25655,7 +23946,6 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "lf59",
         "text": "De quelle langue vient le mot « kayak » ?",
-        "image": "/quiz/langue-francaise/lf59.svg",
         "choices": [
           {
             "text": "Le norvégien"
@@ -25755,8 +24045,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "lf63",
-        "text": "Quelle expression météo illustre ce dessin ?",
-        "image": "/quiz/langue-francaise/lf63.svg",
+        "text": "Quelle expression météo désigne une très forte pluie ?",
         "choices": [
           {
             "text": "Il gèle à pierre fendre"
@@ -25879,7 +24168,6 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "lf68",
         "text": "De quelle langue vient le mot « tsunami » ?",
-        "image": "/quiz/langue-francaise/lf68.svg",
         "choices": [
           {
             "text": "Le japonais"
@@ -25972,28 +24260,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 25
       },
       {
-        "id": "lf72",
-        "text": "Lequel de ces signes est une cédille ?",
-        "choices": [
-          {
-            "image": "/quiz/langue-francaise/lf72-a.svg"
-          },
-          {
-            "image": "/quiz/langue-francaise/lf72-b.svg"
-          },
-          {
-            "image": "/quiz/langue-francaise/lf72-c.svg"
-          },
-          {
-            "image": "/quiz/langue-francaise/lf72-d.svg"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 20
-      },
-      {
         "id": "lf73",
         "text": "Le mot « silhouette » vient du nom d'un…",
         "choices": [
@@ -26039,8 +24305,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "lf75",
-        "text": "Quelle expression illustre ce dessin ?",
-        "image": "/quiz/langue-francaise/lf75.svg",
+        "text": "Quelle expression signifie avoir des idées noires, être déprimé ?",
         "choices": [
           {
             "text": "Avoir un fou rire"
@@ -26137,8 +24402,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "lf79",
-        "text": "Ce dessin illustre « Un tiens vaut mieux que deux tu l'auras ». Que veut-il dire ?",
-        "image": "/quiz/langue-francaise/lf79.svg",
+        "text": "Que signifie le proverbe « Un tiens vaut mieux que deux tu l'auras » ?",
         "choices": [
           {
             "text": "Mieux vaut ce qu'on tient"
@@ -26208,7 +24472,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "li02",
         "text": "Avec quel objet les écrivains d'autrefois écrivaient-ils à l'encre, comme sur l'image ?",
-        "image": "/quiz/litterature/li02.svg",
+        "image": "/quiz/litterature/li02.jpg",
         "choices": [
           {
             "text": "Une plume d'oie"
@@ -26311,8 +24575,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "li07",
-        "text": "Ce pantin au long nez est le héros d'un roman de quel auteur italien ?",
-        "image": "/quiz/litterature/li07.svg",
+        "text": "Quel auteur italien a écrit l'histoire de Pinocchio, le pantin au long nez ?",
         "choices": [
           {
             "text": "Jacob Grimm"
@@ -26406,8 +24669,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "li11",
-        "text": "Quel conte de Perrault met en scène une pantoufle de vair comme celle-ci ?",
-        "image": "/quiz/litterature/li11.svg",
+        "text": "Quel conte de Perrault met en scène une pantoufle de vair ?",
         "choices": [
           {
             "text": "Le Petit Poucet"
@@ -26504,16 +24766,16 @@ export const GENERATED_THEMES: Theme[] = [
         "text": "Contre quoi Don Quichotte se bat-il dans un célèbre épisode ?",
         "choices": [
           {
-            "image": "/quiz/litterature/c-windmill.svg"
+            "text": "Des moulins à vent"
           },
           {
-            "image": "/quiz/litterature/c-ship.svg"
+            "text": "Des navires"
           },
           {
-            "image": "/quiz/litterature/c-tree.svg"
+            "text": "Des arbres"
           },
           {
-            "image": "/quiz/litterature/c-castle.svg"
+            "text": "Des châteaux"
           }
         ],
         "correct": [
@@ -26564,16 +24826,16 @@ export const GENERATED_THEMES: Theme[] = [
         "text": "Quelle fleur le Petit Prince soigne-t-il sur sa planète ?",
         "choices": [
           {
-            "image": "/quiz/litterature/c-sunflower.svg"
+            "text": "Un tournesol"
           },
           {
-            "image": "/quiz/litterature/c-rose.svg"
+            "text": "Une rose"
           },
           {
-            "image": "/quiz/litterature/c-tulip.svg"
+            "text": "Une tulipe"
           },
           {
-            "image": "/quiz/litterature/c-daisy.svg"
+            "text": "Une marguerite"
           }
         ],
         "correct": [
@@ -26677,8 +24939,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "li23",
-        "text": "Quelle forme poétique à forme fixe a cette disposition (quatrains puis tercets) ?",
-        "image": "/quiz/litterature/li23.svg",
+        "text": "Quelle forme poétique à forme fixe est composée de deux quatrains suivis de deux tercets ?",
         "choices": [
           {
             "text": "Le haïku"
@@ -26764,29 +25025,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 15
       },
       {
-        "id": "li27",
-        "text": "Comment appelle-t-on la bande rouge, à gauche du texte de cette page ?",
-        "image": "/quiz/litterature/li27.svg",
-        "choices": [
-          {
-            "text": "L'index"
-          },
-          {
-            "text": "Le sommaire"
-          },
-          {
-            "text": "La marge"
-          },
-          {
-            "text": "L'épigraphe"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 20
-      },
-      {
         "id": "li28",
         "text": "Un haïku est un poème de quatre vers.",
         "choices": [
@@ -26855,7 +25093,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "li31",
         "text": "Ces deux masques sont l'emblème de quel art ?",
-        "image": "/quiz/litterature/li31.svg",
+        "image": "/quiz/litterature/li31.jpg",
         "choices": [
           {
             "text": "Le théâtre"
@@ -26921,8 +25159,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "li34",
-        "text": "À quel gentleman-cambrioleur de Maurice Leblanc ces accessoires font-ils penser ?",
-        "image": "/quiz/litterature/li34.svg",
+        "text": "Quel gentleman-cambrioleur est le héros de romans de Maurice Leblanc ?",
         "choices": [
           {
             "text": "Hercule Poirot"
@@ -27031,8 +25268,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "li39",
-        "text": "Quel personnage de Lewis Carroll a pour emblème ce symbole ?",
-        "image": "/quiz/litterature/li39.svg",
+        "text": "Quel personnage de Lewis Carroll crie « Qu'on lui coupe la tête ! » ?",
         "choices": [
           {
             "text": "Le Chat du Cheshire"
@@ -27151,13 +25387,13 @@ export const GENERATED_THEMES: Theme[] = [
         "text": "Dans « Les Trois Petits Cochons », quelle maison résiste au loup ?",
         "choices": [
           {
-            "image": "/quiz/litterature/c-house-wood.svg"
+            "text": "La maison de bois"
           },
           {
-            "image": "/quiz/litterature/c-house-straw.svg"
+            "text": "La maison de paille"
           },
           {
-            "image": "/quiz/litterature/c-house-brick.svg"
+            "text": "La maison de briques"
           }
         ],
         "correct": [
@@ -27203,7 +25439,6 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "li47",
         "text": "Dans quel conte de Perrault une petite clé révèle-t-elle un terrible secret ?",
-        "image": "/quiz/litterature/li47.svg",
         "choices": [
           {
             "text": "Le Petit Poucet"
@@ -27297,8 +25532,8 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "li51",
-        "text": "Quelle héroïne de conte se pique le doigt sur le fuseau d'un rouet comme celui-ci ?",
-        "image": "/quiz/litterature/li51.svg",
+        "text": "Quelle héroïne de conte se pique le doigt sur le fuseau d'un rouet ?",
+        "image": "/quiz/litterature/li51.jpg",
         "choices": [
           {
             "text": "Blanche-Neige"
@@ -27395,8 +25630,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "li55",
-        "text": "Dans quelle fable de La Fontaine cet aliment est-il au cœur de l'histoire ?",
-        "image": "/quiz/litterature/li55.svg",
+        "text": "Dans quelle fable de La Fontaine un fromage est-il au cœur de l'histoire ?",
         "choices": [
           {
             "text": "Le Corbeau et le Renard"
@@ -27512,8 +25746,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "li60",
-        "text": "Quel roman de Stevenson tourne autour d'une carte comme celle-ci ?",
-        "image": "/quiz/litterature/li60.svg",
+        "text": "Quel roman de Stevenson raconte la chasse à un trésor grâce à une carte ?",
         "choices": [
           {
             "text": "Le Tour du monde en 80 jours"
@@ -27580,7 +25813,6 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "li63",
         "text": "Qui est le capitaine du Nautilus, sous-marin des romans de Jules Verne ?",
-        "image": "/quiz/litterature/li63.svg",
         "choices": [
           {
             "text": "Le capitaine Achab"
@@ -27671,8 +25903,8 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "li67",
-        "text": "Quel romancier américain a écrit l'histoire de ce cétacé blanc, poursuivi par Achab ?",
-        "image": "/quiz/litterature/li67.svg",
+        "text": "Quel romancier américain a écrit l'histoire du cachalot blanc Moby Dick, poursuivi par Achab ?",
+        "image": "/quiz/litterature/li67.jpg",
         "choices": [
           {
             "text": "Mark Twain"
@@ -27791,22 +26023,22 @@ export const GENERATED_THEMES: Theme[] = [
         "text": "Lesquels de ces objets apparaissent dans « Cendrillon » ?",
         "choices": [
           {
-            "image": "/quiz/litterature/c-apple.svg"
+            "text": "Une pomme"
           },
           {
-            "image": "/quiz/litterature/c-pumpkin.svg"
+            "text": "Une citrouille"
           },
           {
-            "image": "/quiz/litterature/c-mirror.svg"
+            "text": "Un miroir"
           },
           {
-            "image": "/quiz/litterature/c-slipper.svg"
+            "text": "Une pantoufle"
           },
           {
-            "image": "/quiz/litterature/c-rouet.svg"
+            "text": "Un rouet"
           },
           {
-            "image": "/quiz/litterature/c-clock.svg"
+            "text": "Une horloge"
           }
         ],
         "correct": [
@@ -27902,16 +26134,16 @@ export const GENERATED_THEMES: Theme[] = [
         "text": "Lesquels de ces objets servent à écrire ou à dessiner ?",
         "choices": [
           {
-            "image": "/quiz/litterature/c-scissors.svg"
+            "text": "Des ciseaux"
           },
           {
-            "image": "/quiz/litterature/c-hammer.svg"
+            "text": "Un marteau"
           },
           {
-            "image": "/quiz/litterature/c-quill.svg"
+            "text": "Une plume"
           },
           {
-            "image": "/quiz/litterature/c-pencil.svg"
+            "text": "Un crayon"
           }
         ],
         "correct": [
@@ -27997,26 +26229,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 15
       },
       {
-        "id": "mu03",
-        "text": "À quelle famille d'instruments appartient celui-ci ?",
-        "image": "/quiz/musique/mu03.svg",
-        "choices": [
-          {
-            "text": "Les vents"
-          },
-          {
-            "text": "Les cordes"
-          },
-          {
-            "text": "Les percussions"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 17
-      },
-      {
         "id": "mu04",
         "text": "Lesquels de ces instruments sont des instruments à vent ?",
         "choices": [
@@ -28089,29 +26301,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 12
       },
       {
-        "id": "mu07",
-        "text": "Comment s'appelle cette note ?",
-        "image": "/quiz/musique/mu07.svg",
-        "choices": [
-          {
-            "text": "Une croche"
-          },
-          {
-            "text": "Une ronde"
-          },
-          {
-            "text": "Une noire"
-          },
-          {
-            "text": "Une blanche"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 20
-      },
-      {
         "id": "mu08",
         "text": "Dans un piano, des marteaux frappent des cordes pour produire le son.",
         "choices": [
@@ -28181,28 +26370,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 25
       },
       {
-        "id": "mu11",
-        "text": "Lequel de ces instruments se joue avec un archet ?",
-        "choices": [
-          {
-            "image": "/quiz/musique/mu11-a.svg"
-          },
-          {
-            "image": "/quiz/musique/mu11-b.svg"
-          },
-          {
-            "image": "/quiz/musique/mu11-c.svg"
-          },
-          {
-            "image": "/quiz/musique/mu11-d.svg"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 20
-      },
-      {
         "id": "mu12",
         "text": "Combien de lignes compte une portée ?",
         "choices": [
@@ -28227,7 +26394,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "mu13",
         "text": "Comment s'appelle cet ensemble de lignes sur lequel s'écrit la musique ?",
-        "image": "/quiz/musique/mu13.svg",
+        "image": "/quiz/musique/mu13.png",
         "choices": [
           {
             "text": "La mesure"
@@ -28318,8 +26485,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "mu17",
-        "text": "Combien de touches noires voit-on sur cette octave de piano ?",
-        "image": "/quiz/musique/mu17.svg",
+        "text": "Combien de touches noires compte une octave de piano ?",
         "choices": [
           {
             "text": "4"
@@ -28408,30 +26574,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 25
       },
       {
-        "id": "mu21",
-        "text": "Lesquels de ces instruments sont des percussions ?",
-        "choices": [
-          {
-            "image": "/quiz/musique/mu21-a.svg"
-          },
-          {
-            "image": "/quiz/musique/mu21-b.svg"
-          },
-          {
-            "image": "/quiz/musique/mu21-c.svg"
-          },
-          {
-            "image": "/quiz/musique/mu21-d.svg"
-          }
-        ],
-        "correct": [
-          2,
-          3
-        ],
-        "multiple": true,
-        "seconds": 30
-      },
-      {
         "id": "mu22",
         "text": "Quel genre musical est né à La Nouvelle-Orléans ?",
         "choices": [
@@ -28502,29 +26644,6 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "multiple": true,
         "seconds": 25
-      },
-      {
-        "id": "mu25",
-        "text": "Combien de temps dure cette note dans une mesure à quatre temps ?",
-        "image": "/quiz/musique/mu25.svg",
-        "choices": [
-          {
-            "text": "1 temps"
-          },
-          {
-            "text": "2 temps"
-          },
-          {
-            "text": "3 temps"
-          },
-          {
-            "text": "4 temps"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 20
       },
       {
         "id": "mu26",
@@ -28620,8 +26739,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "mu30",
-        "text": "Que fait ce signe placé devant une note ?",
-        "image": "/quiz/musique/mu30.svg",
+        "text": "Que fait un dièse (♯) placé devant une note ?",
         "choices": [
           {
             "text": "Il la monte d'un demi-ton"
@@ -28709,7 +26827,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "mu34",
         "text": "Comment appelle-t-on ce support sonore à sillons ?",
-        "image": "/quiz/musique/mu34.svg",
+        "image": "/quiz/musique/mu34.jpg",
         "choices": [
           {
             "text": "Un CD"
@@ -28818,7 +26936,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "mu39",
         "text": "Comment s'appelle cet instrument en cuivre ?",
-        "image": "/quiz/musique/mu39.svg",
+        "image": "/quiz/musique/mu39.jpg",
         "choices": [
           {
             "text": "Un saxophone"
@@ -28906,7 +27024,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "mu43",
         "text": "À quoi sert cet objet à balancier ?",
-        "image": "/quiz/musique/mu43.svg",
+        "image": "/quiz/musique/mu43.jpg",
         "choices": [
           {
             "text": "À accorder les cordes"
@@ -28998,7 +27116,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "mu47",
         "text": "Quel est cet instrument à cordes pincées, très grand ?",
-        "image": "/quiz/musique/mu47.svg",
+        "image": "/quiz/musique/mu47.png",
         "choices": [
           {
             "text": "Une harpe"
@@ -29087,8 +27205,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "mu51",
-        "text": "Comment s'appelle ce silence ?",
-        "image": "/quiz/musique/mu51.svg",
+        "text": "Comment s'appelle le silence qui dure toute une mesure à quatre temps ?",
         "choices": [
           {
             "text": "Un soupir"
@@ -29171,31 +27288,9 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 12
       },
       {
-        "id": "mu55",
-        "text": "Lequel de ces instruments se joue en soufflant ?",
-        "choices": [
-          {
-            "image": "/quiz/musique/mu55-a.svg"
-          },
-          {
-            "image": "/quiz/musique/mu55-b.svg"
-          },
-          {
-            "image": "/quiz/musique/mu55-c.svg"
-          },
-          {
-            "image": "/quiz/musique/mu55-d.svg"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 20
-      },
-      {
         "id": "mu56",
         "text": "Quel est le nom de cet instrument fait de lames de couleurs ?",
-        "image": "/quiz/musique/mu56.svg",
+        "image": "/quiz/musique/mu56.jpg",
         "choices": [
           {
             "text": "Un xylophone"
@@ -29310,29 +27405,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 25
       },
       {
-        "id": "mu61",
-        "text": "Par rapport à la première note, la seconde dure…",
-        "image": "/quiz/musique/mu61.svg",
-        "choices": [
-          {
-            "text": "Le double"
-          },
-          {
-            "text": "La moitié"
-          },
-          {
-            "text": "Le quart"
-          },
-          {
-            "text": "Le même temps"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 20
-      },
-      {
         "id": "mu62",
         "text": "Quel genre musical est associé à Bob Marley ?",
         "choices": [
@@ -29403,7 +27475,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "mu65",
         "text": "Comment s'appelle ce petit objet qui sert à gratter les cordes ?",
-        "image": "/quiz/musique/mu65.svg",
+        "image": "/quiz/musique/mu65.jpg",
         "choices": [
           {
             "text": "Une baguette"
@@ -29511,7 +27583,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "mu70",
         "text": "Quel instrument à cordes pincées voit-on ici ?",
-        "image": "/quiz/musique/mu70.svg",
+        "image": "/quiz/musique/mu70.jpg",
         "choices": [
           {
             "text": "Un violon"
@@ -29599,7 +27671,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "mu74",
         "text": "Comment s'appelle cet instrument à jingles ?",
-        "image": "/quiz/musique/mu74.svg",
+        "image": "/quiz/musique/mu74.jpg",
         "choices": [
           {
             "text": "Un triangle"
@@ -29619,7 +27691,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "mu75",
         "text": "Combien de cordes compte cette guitare basse ?",
-        "image": "/quiz/musique/mu75.svg",
+        "image": "/quiz/musique/mu75.jpg",
         "choices": [
           {
             "text": "2"
@@ -29689,7 +27761,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "my02",
         "text": "Comment appelle-t-on cet œil protecteur de l'Égypte antique ?",
-        "image": "/quiz/mythologie/my02.svg",
+        "image": "/quiz/mythologie/my02.png",
         "choices": [
           {
             "text": "L'œil d'Odin"
@@ -29775,7 +27847,6 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "my06",
         "text": "Orphée charmait les animaux avec cet instrument. Lequel ?",
-        "image": "/quiz/mythologie/my06.svg",
         "choices": [
           {
             "text": "L'accordéon"
@@ -29860,8 +27931,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "my10",
-        "text": "Ce trident est l'attribut de quel dieu grec ?",
-        "image": "/quiz/mythologie/my10.svg",
+        "text": "Quel dieu grec porte un trident ?",
         "choices": [
           {
             "text": "Poséidon"
@@ -29949,8 +28019,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "my14",
-        "text": "Quel dieu grec brandit cette arme ?",
-        "image": "/quiz/mythologie/my14.svg",
+        "text": "Quel dieu grec brandit la foudre ?",
         "choices": [
           {
             "text": "Hadès"
@@ -30039,7 +28108,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "my18",
         "text": "Que symbolise cette croix à anse égyptienne ?",
-        "image": "/quiz/mythologie/my18.svg",
+        "image": "/quiz/mythologie/my18.png",
         "choices": [
           {
             "text": "La mort"
@@ -30099,8 +28168,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "my21",
-        "text": "Quelle déesse grecque est souvent représentée coiffée de ce casque ?",
-        "image": "/quiz/mythologie/my21.svg",
+        "text": "Quelle déesse grecque, née de la tête de Zeus, est coiffée d'un casque et armée d'une lance ?",
         "choices": [
           {
             "text": "Artémis"
@@ -30192,7 +28260,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "my25",
         "text": "Quel dieu grec porte ce bâton ailé aux deux serpents ?",
-        "image": "/quiz/mythologie/my25.svg",
+        "image": "/quiz/mythologie/my25.png",
         "choices": [
           {
             "text": "Arès"
@@ -30283,8 +28351,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "my29",
-        "text": "Comment s'appelle ce marteau, arme du dieu Thor ?",
-        "image": "/quiz/mythologie/my29.svg",
+        "text": "Comment s'appelle le marteau du dieu Thor ?",
         "choices": [
           {
             "text": "Mjöllnir"
@@ -30400,8 +28467,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "my34",
-        "text": "Comment s'appelle ce pont multicolore qui mène à Asgard ?",
-        "image": "/quiz/mythologie/my34.svg",
+        "text": "Comment s'appelle le pont arc-en-ciel qui mène à Asgard ?",
         "choices": [
           {
             "text": "Yggdrasil"
@@ -30498,8 +28564,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "my38",
-        "text": "On pesait le cœur du défunt contre cette plume. Celle de quelle déesse ?",
-        "image": "/quiz/mythologie/my38.svg",
+        "text": "On pesait le cœur du défunt contre une plume. Celle de quelle déesse ?",
         "choices": [
           {
             "text": "Maât"
@@ -30566,7 +28631,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "my41",
         "text": "À quoi servaient surtout les grandes pyramides d'Égypte ?",
-        "image": "/quiz/mythologie/my41.svg",
+        "image": "/quiz/mythologie/my41.jpg",
         "choices": [
           {
             "text": "Des tombeaux de pharaons"
@@ -30663,8 +28728,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "my45",
-        "text": "Quel dieu grec est souvent représenté coiffé de cette couronne ?",
-        "image": "/quiz/mythologie/my45.svg",
+        "text": "Quel dieu grec est le dieu de la lumière, de la musique et de la poésie ?",
         "choices": [
           {
             "text": "Arès"
@@ -30761,8 +28825,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "my49",
-        "text": "Comment s'appelle cet arbre géant qui relie les neuf mondes nordiques ?",
-        "image": "/quiz/mythologie/my49.svg",
+        "text": "Comment s'appelle l'arbre géant qui relie les neuf mondes nordiques ?",
         "choices": [
           {
             "text": "Ragnarök"
@@ -30881,8 +28944,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "my54",
-        "text": "Quel héros athénien a vaincu le Minotaure dans ce labyrinthe ?",
-        "image": "/quiz/mythologie/my54.svg",
+        "text": "Quel héros athénien a vaincu le Minotaure dans le labyrinthe ?",
         "choices": [
           {
             "text": "Héraclès"
@@ -30929,20 +28991,16 @@ export const GENERATED_THEMES: Theme[] = [
         "text": "Lesquels sont des attributs de dieux grecs ?",
         "choices": [
           {
-            "text": "Trident",
-            "image": "/quiz/mythologie/my56-1.svg"
+            "text": "Trident"
           },
           {
-            "text": "Croix ansée",
-            "image": "/quiz/mythologie/my56-2.svg"
+            "text": "Croix ansée"
           },
           {
-            "text": "Foudre",
-            "image": "/quiz/mythologie/my56-3.svg"
+            "text": "Foudre"
           },
           {
-            "text": "Marteau",
-            "image": "/quiz/mythologie/my56-4.svg"
+            "text": "Marteau"
           }
         ],
         "correct": [
@@ -30976,8 +29034,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "my58",
-        "text": "Quelle ville a été prise grâce à cette ruse grecque ?",
-        "image": "/quiz/mythologie/my58.svg",
+        "text": "Quelle ville a été prise grâce à la ruse du cheval de bois ?",
         "choices": [
           {
             "text": "Sparte"
@@ -31021,8 +29078,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "my60",
-        "text": "Quelle déesse grecque de la chasse est associée à cet arc ?",
-        "image": "/quiz/mythologie/my60.svg",
+        "text": "Quelle déesse grecque de la chasse est la sœur jumelle d'Apollon ?",
         "choices": [
           {
             "text": "Artémis"
@@ -31075,28 +29131,22 @@ export const GENERATED_THEMES: Theme[] = [
         "text": "Lesquels sont des symboles de l'Égypte antique ?",
         "choices": [
           {
-            "text": "Marteau de Thor",
-            "image": "/quiz/mythologie/my62-1.svg"
+            "text": "Marteau de Thor"
           },
           {
-            "text": "Croix ansée",
-            "image": "/quiz/mythologie/my62-2.svg"
+            "text": "Croix ansée"
           },
           {
-            "text": "Trident",
-            "image": "/quiz/mythologie/my62-3.svg"
+            "text": "Trident"
           },
           {
-            "text": "Pyramide",
-            "image": "/quiz/mythologie/my62-4.svg"
+            "text": "Pyramide"
           },
           {
-            "text": "Couronne de lauriers",
-            "image": "/quiz/mythologie/my62-5.svg"
+            "text": "Couronne de lauriers"
           },
           {
-            "text": "Œil d'Horus",
-            "image": "/quiz/mythologie/my62-6.svg"
+            "text": "Œil d'Horus"
           }
         ],
         "correct": [
@@ -31159,8 +29209,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "my65",
-        "text": "Ce bâton à un seul serpent est l'emblème de quel dieu de la médecine ?",
-        "image": "/quiz/mythologie/my65.svg",
+        "text": "Quel dieu de la médecine a pour emblème un bâton autour duquel s'enroule un seul serpent ?",
         "choices": [
           {
             "text": "Hadès"
@@ -31256,8 +29305,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "my69",
-        "text": "Quel dieu égyptien du soleil est souvent coiffé de ce disque ?",
-        "image": "/quiz/mythologie/my69.svg",
+        "text": "Quel dieu égyptien du soleil est coiffé d'un disque solaire ?",
         "choices": [
           {
             "text": "Anubis"
@@ -31376,8 +29424,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "my74",
-        "text": "Quelle déesse a lancé cette pomme « à la plus belle » à un banquet ?",
-        "image": "/quiz/mythologie/my74.svg",
+        "text": "Quelle déesse a lancé la pomme « à la plus belle » lors d'un banquet ?",
         "choices": [
           {
             "text": "Héra"
@@ -31455,8 +29502,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "sn02",
-        "text": "Comment s'appellent les petites boules bleues qui tournent autour du noyau ?",
-        "image": "/quiz/sciences-nature/sn02.svg",
+        "text": "Comment s'appellent les particules de charge négative qui tournent autour du noyau d'un atome ?",
         "choices": [
           {
             "text": "Les ions"
@@ -31515,25 +29561,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 15
       },
       {
-        "id": "sn05",
-        "text": "Lequel de ces schémas représente un gaz (particules très espacées) ?",
-        "choices": [
-          {
-            "image": "/quiz/sciences-nature/sn05-a.svg"
-          },
-          {
-            "image": "/quiz/sciences-nature/sn05-b.svg"
-          },
-          {
-            "image": "/quiz/sciences-nature/sn05-c.svg"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 17
-      },
-      {
         "id": "sn06",
         "text": "Quel gaz les plantes absorbent-elles pour la photosynthèse ?",
         "choices": [
@@ -31557,8 +29584,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "sn07",
-        "text": "Comment s'appelle le passage de l'eau liquide à la vapeur, montré par les flèches ?",
-        "image": "/quiz/sciences-nature/sn07.svg",
+        "text": "Comment s'appelle le passage de l'eau liquide à l'état de vapeur ?",
         "choices": [
           {
             "text": "La congélation"
@@ -31614,23 +29640,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 10
       },
       {
-        "id": "sn10",
-        "text": "La lampe de ce circuit est-elle allumée ?",
-        "image": "/quiz/sciences-nature/sn10.svg",
-        "choices": [
-          {
-            "text": "Oui, elle brille"
-          },
-          {
-            "text": "Non, le circuit est ouvert"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 15
-      },
-      {
         "id": "sn11",
         "text": "Quel est le symbole chimique de l'or ?",
         "choices": [
@@ -31676,8 +29685,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "sn13",
-        "text": "Quelle force est représentée par la flèche noire dirigée vers le bas ?",
-        "image": "/quiz/sciences-nature/sn13.svg",
+        "text": "Quelle force attire les objets vers le sol, dirigée vers le bas ?",
         "choices": [
           {
             "text": "Le frottement"
@@ -31721,8 +29729,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "sn15",
-        "text": "Comment s'appelle la partie violette de cette cellule, qui contient l'ADN ?",
-        "image": "/quiz/sciences-nature/sn15.svg",
+        "text": "Comment s'appelle la partie de la cellule qui contient l'ADN ?",
         "choices": [
           {
             "text": "La membrane"
@@ -31744,8 +29751,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "sn16",
-        "text": "Quelle planète est marquée en rouge sur ce schéma (3e orbite) ?",
-        "image": "/quiz/sciences-nature/sn16.svg",
+        "text": "Quelle est la troisième planète à partir du Soleil ?",
         "choices": [
           {
             "text": "Jupiter"
@@ -31817,8 +29823,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "sn19",
-        "text": "Que se passe-t-il sur Terre quand la Lune est placée comme sur ce schéma ?",
-        "image": "/quiz/sciences-nature/sn19.svg",
+        "text": "Que se passe-t-il sur Terre quand la Lune passe exactement entre la Terre et le Soleil ?",
         "choices": [
           {
             "text": "Une éclipse de Lune"
@@ -31840,8 +29845,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "sn20",
-        "text": "Comment s'appelle la couche rouge, tout au centre de la Terre ?",
-        "image": "/quiz/sciences-nature/sn20.svg",
+        "text": "Comment s'appelle la couche tout au centre de la Terre ?",
         "choices": [
           {
             "text": "Le noyau"
@@ -32078,26 +30082,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 15
       },
       {
-        "id": "sn30",
-        "text": "Quel animal peut occuper la case « ? » de cette chaîne alimentaire ?",
-        "image": "/quiz/sciences-nature/sn30.svg",
-        "choices": [
-          {
-            "text": "Un pingouin"
-          },
-          {
-            "text": "Un lapin"
-          },
-          {
-            "text": "Un requin"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 17
-      },
-      {
         "id": "sn31",
         "text": "Qui a formulé la loi de la gravitation universelle ?",
         "choices": [
@@ -32121,8 +30105,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "sn32",
-        "text": "Ces deux aimants vont-ils s'attirer ou se repousser ?",
-        "image": "/quiz/sciences-nature/sn32.svg",
+        "text": "Que se passe-t-il quand on rapproche deux pôles nord de deux aimants ?",
         "choices": [
           {
             "text": "Rien ne se passera"
@@ -32247,8 +30230,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "sn37",
-        "text": "Quel phénomène montre ce schéma quand la lumière blanche traverse le prisme ?",
-        "image": "/quiz/sciences-nature/sn37.svg",
+        "text": "Quel phénomène sépare la lumière blanche en arc-en-ciel quand elle traverse un prisme ?",
         "choices": [
           {
             "text": "La réflexion"
@@ -32265,29 +30247,6 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
-      },
-      {
-        "id": "sn38",
-        "text": "Selon la loi de la réflexion, que vaut l'angle « ? » du rayon réfléchi ?",
-        "image": "/quiz/sciences-nature/sn38.svg",
-        "choices": [
-          {
-            "text": "60°"
-          },
-          {
-            "text": "15°"
-          },
-          {
-            "text": "90°"
-          },
-          {
-            "text": "30°"
-          }
-        ],
-        "correct": [
-          3
         ],
         "seconds": 20
       },
@@ -32337,8 +30296,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "sn41",
-        "text": "Quel gaz la plante rejette-t-elle (flèche « ? ») lors de la photosynthèse ?",
-        "image": "/quiz/sciences-nature/sn41.svg",
+        "text": "Quel gaz la plante rejette-t-elle lors de la photosynthèse ?",
         "choices": [
           {
             "text": "Le CO2"
@@ -32384,8 +30342,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "sn43",
-        "text": "Comment appelle-t-on la forme de la molécule d'ADN dessinée ici ?",
-        "image": "/quiz/sciences-nature/sn43.svg",
+        "text": "Quelle forme a la molécule d'ADN ?",
         "choices": [
           {
             "text": "Un cercle"
@@ -32594,8 +30551,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "sn51",
-        "text": "Quelle est la formule de cette molécule (un carbone gris, deux oxygènes rouges) ?",
-        "image": "/quiz/sciences-nature/sn51.svg",
+        "text": "Quelle est la formule chimique du dioxyde de carbone ?",
         "choices": [
           {
             "text": "H2O"
@@ -32639,8 +30595,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "sn53",
-        "text": "Comment s'appelle la roche en fusion qui s'écoule hors du volcan (flèche) ?",
-        "image": "/quiz/sciences-nature/sn53.svg",
+        "text": "Comment s'appelle la roche en fusion qui s'écoule d'un volcan en éruption ?",
         "choices": [
           {
             "text": "La pierre ponce"
@@ -32728,25 +30683,6 @@ export const GENERATED_THEMES: Theme[] = [
           0
         ],
         "seconds": 10
-      },
-      {
-        "id": "sn57",
-        "text": "Lequel de ces symboles électriques représente une lampe ?",
-        "choices": [
-          {
-            "image": "/quiz/sciences-nature/sn57-a.svg"
-          },
-          {
-            "image": "/quiz/sciences-nature/sn57-b.svg"
-          },
-          {
-            "image": "/quiz/sciences-nature/sn57-c.svg"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 17
       },
       {
         "id": "sn58",
@@ -32943,26 +30879,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 10
       },
       {
-        "id": "sn66",
-        "text": "Quel stade manque dans le cycle de vie de ce papillon ?",
-        "image": "/quiz/sciences-nature/sn66.svg",
-        "choices": [
-          {
-            "text": "Un nouvel œuf"
-          },
-          {
-            "text": "Le papillon adulte"
-          },
-          {
-            "text": "Un têtard"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 17
-      },
-      {
         "id": "sn67",
         "text": "Quelle particule porte une charge électrique négative ?",
         "choices": [
@@ -32989,26 +30905,6 @@ export const GENERATED_THEMES: Theme[] = [
           1
         ],
         "seconds": 20
-      },
-      {
-        "id": "sn68",
-        "text": "Dans ce circuit, comment sont montées les deux lampes ?",
-        "image": "/quiz/sciences-nature/sn68.svg",
-        "choices": [
-          {
-            "text": "En dérivation"
-          },
-          {
-            "text": "En série"
-          },
-          {
-            "text": "En court-circuit"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 17
       },
       {
         "id": "sn69",
@@ -33084,29 +30980,6 @@ export const GENERATED_THEMES: Theme[] = [
           3
         ],
         "seconds": 15
-      },
-      {
-        "id": "sn72",
-        "text": "Quel volume d'eau lit-on sur cette éprouvette graduée ?",
-        "image": "/quiz/sciences-nature/sn72.svg",
-        "choices": [
-          {
-            "text": "40 mL"
-          },
-          {
-            "text": "4 mL"
-          },
-          {
-            "text": "36 mL"
-          },
-          {
-            "text": "44 mL"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 20
       },
       {
         "id": "sn73",
@@ -33213,20 +31086,20 @@ export const GENERATED_THEMES: Theme[] = [
         "text": "« La Casa de Papel » est une série de quel pays ?",
         "choices": [
           {
-            "image": "/quiz/series/sr02-1.svg"
+            "text": "Le Mexique"
           },
           {
-            "image": "/quiz/series/sr02-2.svg"
+            "text": "L'Italie"
           },
           {
-            "image": "/quiz/series/sr02-3.svg"
+            "text": "La Colombie"
           },
           {
-            "image": "/quiz/series/sr02-4.svg"
+            "text": "L'Espagne"
           }
         ],
         "correct": [
-          2
+          3
         ],
         "seconds": 20
       },
@@ -33298,16 +31171,16 @@ export const GENERATED_THEMES: Theme[] = [
         "text": "La série « Dark » (2017) vient de quel pays ?",
         "choices": [
           {
-            "image": "/quiz/series/sr06-1.svg"
+            "text": "La Suède"
           },
           {
-            "image": "/quiz/series/sr06-2.svg"
+            "text": "L'Allemagne"
           },
           {
-            "image": "/quiz/series/sr06-3.svg"
+            "text": "Le Danemark"
           },
           {
-            "image": "/quiz/series/sr06-4.svg"
+            "text": "La Norvège"
           }
         ],
         "correct": [
@@ -33383,16 +31256,16 @@ export const GENERATED_THEMES: Theme[] = [
         "text": "Dans quel pays se déroule « Downton Abbey » ?",
         "choices": [
           {
-            "image": "/quiz/series/sr10-1.svg"
+            "text": "La France"
           },
           {
-            "image": "/quiz/series/sr10-2.svg"
+            "text": "L'Irlande"
           },
           {
-            "image": "/quiz/series/sr10-3.svg"
+            "text": "Les États-Unis"
           },
           {
-            "image": "/quiz/series/sr10-4.svg"
+            "text": "Le Royaume-Uni"
           }
         ],
         "correct": [
@@ -33415,37 +31288,6 @@ export const GENERATED_THEMES: Theme[] = [
           0
         ],
         "seconds": 10
-      },
-      {
-        "id": "sr12",
-        "text": "Lesquels de ces objets servent à regarder ou produire une série ?",
-        "choices": [
-          {
-            "image": "/quiz/series/sr12-1.svg"
-          },
-          {
-            "image": "/quiz/series/sr12-2.svg"
-          },
-          {
-            "image": "/quiz/series/sr12-3.svg"
-          },
-          {
-            "image": "/quiz/series/sr12-4.svg"
-          },
-          {
-            "image": "/quiz/series/sr12-5.svg"
-          },
-          {
-            "image": "/quiz/series/sr12-6.svg"
-          }
-        ],
-        "correct": [
-          0,
-          1,
-          2
-        ],
-        "multiple": true,
-        "seconds": 30
       },
       {
         "id": "sr13",
@@ -33500,7 +31342,6 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "sr15",
         "text": "Dans quelle série d'espionnage chaque saison raconte-t-elle une seule journée ?",
-        "image": "/quiz/series/sr15.svg",
         "choices": [
           {
             "text": "24 heures chrono"
@@ -33560,8 +31401,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "sr18",
-        "text": "Ces trois formes rappellent quelle série coréenne de 2021 ?",
-        "image": "/quiz/series/sr18.svg",
+        "text": "Quelle série coréenne de 2021 met en scène des jeux d'enfants mortels ?",
         "choices": [
           {
             "text": "Alice in Borderland"
@@ -33645,8 +31485,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "sr22",
-        "text": "Quel détective de fiction est associé à ces objets ?",
-        "image": "/quiz/series/sr22.svg",
+        "text": "Quel détective de fiction vit au 221B Baker Street ?",
         "choices": [
           {
             "text": "Columbo"
@@ -33738,7 +31577,6 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "sr26",
         "text": "Quel gentleman cambrioleur de roman a inspiré une série française de 2021 ?",
-        "image": "/quiz/series/sr26.svg",
         "choices": [
           {
             "text": "Arsène Lupin"
@@ -33828,8 +31666,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "sr30",
-        "text": "Cette couronne évoque une série Netflix sur la famille royale britannique. Laquelle ?",
-        "image": "/quiz/series/sr30.svg",
+        "text": "Quelle série Netflix suit le règne d'Elizabeth II et la famille royale britannique ?",
         "choices": [
           {
             "text": "Victoria"
@@ -33892,28 +31729,6 @@ export const GENERATED_THEMES: Theme[] = [
           3
         ],
         "seconds": 15
-      },
-      {
-        "id": "sr33",
-        "text": "Quelle icône évoque le mieux une série de science-fiction ?",
-        "choices": [
-          {
-            "image": "/quiz/series/sr33-1.svg"
-          },
-          {
-            "image": "/quiz/series/sr33-2.svg"
-          },
-          {
-            "image": "/quiz/series/sr33-3.svg"
-          },
-          {
-            "image": "/quiz/series/sr33-4.svg"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 20
       },
       {
         "id": "sr34",
@@ -33992,8 +31807,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "sr37",
-        "text": "Dans quelle série ces six nombres reviennent-ils sans cesse ?",
-        "image": "/quiz/series/sr37.svg",
+        "text": "Dans quelle série les nombres 4, 8, 15, 16, 23 et 42 reviennent-ils sans cesse ?",
         "choices": [
           {
             "text": "Fringe"
@@ -34012,37 +31826,6 @@ export const GENERATED_THEMES: Theme[] = [
           2
         ],
         "seconds": 20
-      },
-      {
-        "id": "sr38",
-        "text": "Lesquelles de ces icônes évoquent l'horreur ou le fantastique ?",
-        "choices": [
-          {
-            "image": "/quiz/series/sr38-1.svg"
-          },
-          {
-            "image": "/quiz/series/sr38-2.svg"
-          },
-          {
-            "image": "/quiz/series/sr38-3.svg"
-          },
-          {
-            "image": "/quiz/series/sr38-4.svg"
-          },
-          {
-            "image": "/quiz/series/sr38-5.svg"
-          },
-          {
-            "image": "/quiz/series/sr38-6.svg"
-          }
-        ],
-        "correct": [
-          0,
-          3,
-          4
-        ],
-        "multiple": true,
-        "seconds": 30
       },
       {
         "id": "sr39",
@@ -34115,7 +31898,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "sr42",
         "text": "Comment appelle-t-on cette image à barres de couleurs diffusée autrefois ?",
-        "image": "/quiz/series/sr42.svg",
+        "image": "/quiz/series/sr42.png",
         "choices": [
           {
             "text": "Le sommaire"
@@ -34204,7 +31987,6 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "sr46",
         "text": "Comment appelle-t-on le fait de regarder plusieurs épisodes à la suite ?",
-        "image": "/quiz/series/sr46.svg",
         "choices": [
           {
             "text": "Le zapping"
@@ -34302,7 +32084,6 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "sr50",
         "text": "Quelle série française revisite la légende du roi Arthur ?",
-        "image": "/quiz/series/sr50.svg",
         "choices": [
           {
             "text": "Kaamelott"
@@ -34400,7 +32181,6 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "sr54",
         "text": "Que sont ces « rires en boîte » qu'on ajoute à certaines sitcoms ?",
-        "image": "/quiz/series/sr54.svg",
         "choices": [
           {
             "text": "Des sous-titres amusants"
@@ -34497,8 +32277,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "sr58",
-        "text": "Quelle série britannique d'anthologie évoque cet écran noir fissuré ?",
-        "image": "/quiz/series/sr58.svg",
+        "text": "Quelle série britannique d'anthologie imagine les dérives des nouvelles technologies ?",
         "choices": [
           {
             "text": "Utopia"
@@ -34565,7 +32344,6 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "sr61",
         "text": "Quelle série se déroule à Birmingham avec des casquettes plates ?",
-        "image": "/quiz/series/sr61.svg",
         "choices": [
           {
             "text": "Sherlock"
@@ -34608,37 +32386,6 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "multiple": true,
         "seconds": 25
-      },
-      {
-        "id": "sr63",
-        "text": "Lesquels de ces objets évoquent un western ?",
-        "choices": [
-          {
-            "image": "/quiz/series/sr63-1.svg"
-          },
-          {
-            "image": "/quiz/series/sr63-2.svg"
-          },
-          {
-            "image": "/quiz/series/sr63-3.svg"
-          },
-          {
-            "image": "/quiz/series/sr63-4.svg"
-          },
-          {
-            "image": "/quiz/series/sr63-5.svg"
-          },
-          {
-            "image": "/quiz/series/sr63-6.svg"
-          }
-        ],
-        "correct": [
-          0,
-          2,
-          4
-        ],
-        "multiple": true,
-        "seconds": 30
       },
       {
         "id": "sr64",
@@ -34686,8 +32433,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "sr66",
-        "text": "Quelle série de zombies est évoquée par cette main sortant de terre ?",
-        "image": "/quiz/series/sr66.svg",
+        "text": "Quelle série de zombies, adaptée d'un comics, suit le shérif Rick Grimes ?",
         "choices": [
           {
             "text": "The Walking Dead"
@@ -34797,7 +32543,6 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "sr70",
         "text": "Quelle série historique suit le Viking Ragnar Lothbrok ?",
-        "image": "/quiz/series/sr70.svg",
         "choices": [
           {
             "text": "The Last Kingdom"
@@ -34900,7 +32645,6 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "sr74",
         "text": "Quelle série suit une lycéenne tueuse de vampires ?",
-        "image": "/quiz/series/sr74.svg",
         "choices": [
           {
             "text": "True Blood"
@@ -34981,8 +32725,8 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "sp02",
-        "text": "Quelle discipline olympique ce pictogramme représente-t-il ?",
-        "image": "/quiz/sport/sp02.svg",
+        "text": "Quelle discipline olympique cette photo représente-t-elle ?",
+        "image": "/quiz/sport/sp02.jpg",
         "choices": [
           {
             "text": "Le golf"
@@ -35071,7 +32815,6 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "sp06",
         "text": "Combien de points rapporte le petit disque rouge central d'une cible de fléchettes ?",
-        "image": "/quiz/sport/sp06.svg",
         "choices": [
           {
             "text": "100"
@@ -35162,8 +32905,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "sp10",
-        "text": "Quelle discipline olympique ce pictogramme représente-t-il ?",
-        "image": "/quiz/sport/sp10.svg",
+        "text": "Quelle discipline olympique consiste à soulever une barre chargée de disques ?",
         "choices": [
           {
             "text": "L'haltérophilie"
@@ -35254,8 +32996,8 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "sp14",
-        "text": "Quelle discipline olympique ce pictogramme représente-t-il ?",
-        "image": "/quiz/sport/sp14.svg",
+        "text": "Quelle discipline olympique cette photo représente-t-elle ?",
+        "image": "/quiz/sport/sp14.jpg",
         "choices": [
           {
             "text": "L'aviron"
@@ -35342,36 +33084,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 15
       },
       {
-        "id": "sp18",
-        "text": "Lesquels de ces objets se frappent avec une raquette ?",
-        "choices": [
-          {
-            "image": "/quiz/sport/sp18c1.svg"
-          },
-          {
-            "image": "/quiz/sport/sp18c2.svg"
-          },
-          {
-            "image": "/quiz/sport/sp18c3.svg"
-          },
-          {
-            "image": "/quiz/sport/sp18c4.svg"
-          },
-          {
-            "image": "/quiz/sport/sp18c5.svg"
-          },
-          {
-            "image": "/quiz/sport/sp18c6.svg"
-          }
-        ],
-        "correct": [
-          3,
-          5
-        ],
-        "multiple": true,
-        "seconds": 30
-      },
-      {
         "id": "sp19",
         "text": "Les premiers Jeux olympiques modernes ont eu lieu à Athènes, en 1896.",
         "choices": [
@@ -35430,7 +33142,6 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "sp22",
         "text": "Dans quelle ville grecque la flamme olympique est-elle allumée avant le relais ?",
-        "image": "/quiz/sport/sp22.svg",
         "choices": [
           {
             "text": "Olympie"
@@ -35503,7 +33214,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "sp25",
         "text": "Comment appelle-t-on la petite boule que l'on vise à la pétanque ?",
-        "image": "/quiz/sport/sp25.svg",
+        "image": "/quiz/sport/sp25.jpg",
         "choices": [
           {
             "text": "La mouche"
@@ -35593,8 +33304,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "sp29",
-        "text": "Sur ce terrain de football, comment s'appelle la grande zone surlignée devant chaque but ?",
-        "image": "/quiz/sport/sp29.svg",
+        "text": "Au football, comment s'appelle la grande zone rectangulaire devant chaque but, où le gardien peut prendre le ballon à la main ?",
         "choices": [
           {
             "text": "La zone technique"
@@ -35691,8 +33401,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "sp33",
-        "text": "Quel sport utilise ces poteaux en forme de H ?",
-        "image": "/quiz/sport/sp33.svg",
+        "text": "Quel sport utilise des poteaux en forme de H ?",
         "choices": [
           {
             "text": "Le rugby à XV"
@@ -35749,31 +33458,6 @@ export const GENERATED_THEMES: Theme[] = [
           1
         ],
         "seconds": 10
-      },
-      {
-        "id": "sp36",
-        "text": "Lesquels de ces ballons sont parfaitement sphériques ?",
-        "choices": [
-          {
-            "image": "/quiz/sport/sp36c1.svg"
-          },
-          {
-            "image": "/quiz/sport/sp36c2.svg"
-          },
-          {
-            "image": "/quiz/sport/sp36c3.svg"
-          },
-          {
-            "image": "/quiz/sport/sp36c4.svg"
-          }
-        ],
-        "correct": [
-          0,
-          2,
-          3
-        ],
-        "multiple": true,
-        "seconds": 30
       },
       {
         "id": "sp37",
@@ -35867,29 +33551,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 12
       },
       {
-        "id": "sp41",
-        "text": "À quel sport correspond ce terrain schématique ?",
-        "image": "/quiz/sport/sp41.svg",
-        "choices": [
-          {
-            "text": "Le tennis"
-          },
-          {
-            "text": "Le basket-ball"
-          },
-          {
-            "text": "Le handball"
-          },
-          {
-            "text": "Le volley-ball"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 20
-      },
-      {
         "id": "sp42",
         "text": "En nage libre, quelle nage choisissent presque tous les nageurs ?",
         "choices": [
@@ -35929,8 +33590,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "sp44",
-        "text": "Que signifie ce carton montré par l'arbitre au football ?",
-        "image": "/quiz/sport/sp44.svg",
+        "text": "Que signifie un carton jaune montré par l'arbitre au football ?",
         "choices": [
           {
             "text": "Un avertissement"
@@ -36019,7 +33679,6 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "sp48",
         "text": "Comment appelle-t-on les cordons flottants qui séparent les couloirs d'une piscine ?",
-        "image": "/quiz/sport/sp48.svg",
         "choices": [
           {
             "text": "Les barrières"
@@ -36100,8 +33759,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "sp52",
-        "text": "Comment s'appelle la zone d'herbe très rase, entourée de pointillés, où se trouve le trou ?",
-        "image": "/quiz/sport/sp52.svg",
+        "text": "Comment s'appelle la zone d'herbe très rase où se trouve le trou, au golf ?",
         "choices": [
           {
             "text": "Le bunker"
@@ -36170,8 +33828,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "sp55",
-        "text": "Que signifie ce drapeau en course automobile ?",
-        "image": "/quiz/sport/sp55.svg",
+        "text": "Que signifie le drapeau à damier en course automobile ?",
         "choices": [
           {
             "text": "La fin de la course"
@@ -36265,8 +33922,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "sp59",
-        "text": "Quelle couleur ne figure PAS parmi ces anneaux olympiques ?",
-        "image": "/quiz/sport/sp59.svg",
+        "text": "Quelle couleur ne figure PAS parmi les anneaux olympiques ?",
         "choices": [
           {
             "text": "Le vert"
@@ -36353,28 +34009,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 25
       },
       {
-        "id": "sp63",
-        "text": "Lequel de ces ballons est utilisé au rugby ?",
-        "choices": [
-          {
-            "image": "/quiz/sport/sp63c1.svg"
-          },
-          {
-            "image": "/quiz/sport/sp63c2.svg"
-          },
-          {
-            "image": "/quiz/sport/sp63c3.svg"
-          },
-          {
-            "image": "/quiz/sport/sp63c4.svg"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 20
-      },
-      {
         "id": "sp64",
         "text": "Le hockey sur glace se joue avec une balle.",
         "choices": [
@@ -36434,7 +34068,6 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "sp67",
         "text": "Quelle est la longueur d'un tour de piste d'athlétisme standard ?",
-        "image": "/quiz/sport/sp67.svg",
         "choices": [
           {
             "text": "500 mètres"
@@ -36537,8 +34170,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "sp71",
-        "text": "Comment s'appelle la ligne en pointillés orange, à chaque extrémité d'un court de tennis ?",
-        "image": "/quiz/sport/sp71.svg",
+        "text": "Comment s'appelle la ligne située à chaque extrémité d'un court de tennis, derrière laquelle on sert ?",
         "choices": [
           {
             "text": "La ligne médiane"
@@ -36636,7 +34268,6 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "sp75",
         "text": "Selon les règles actuelles, une manche de tennis de table se joue en combien de points (2 d'écart) ?",
-        "image": "/quiz/sport/sp75.svg",
         "choices": [
           {
             "text": "21 points"
@@ -36701,29 +34332,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 10
       },
       {
-        "id": "te02",
-        "text": "Quelle topologie de réseau est représentée ?",
-        "image": "/quiz/tech-internet/te02.svg",
-        "choices": [
-          {
-            "text": "En bus"
-          },
-          {
-            "text": "En anneau"
-          },
-          {
-            "text": "Maillée"
-          },
-          {
-            "text": "En étoile"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 20
-      },
-      {
         "id": "te03",
         "text": "Un octet est composé de 8 bits.",
         "choices": [
@@ -36781,8 +34389,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "te06",
-        "text": "Que garantit ce cadenas dans la barre d'adresse ?",
-        "image": "/quiz/tech-internet/te06.svg",
+        "text": "Que garantit le cadenas affiché dans la barre d'adresse d'un navigateur ?",
         "choices": [
           {
             "text": "Un site français"
@@ -36866,29 +34473,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 10
       },
       {
-        "id": "te10",
-        "text": "Que vaut ce nombre binaire en décimal ?",
-        "image": "/quiz/tech-internet/te10.svg",
-        "choices": [
-          {
-            "text": "5"
-          },
-          {
-            "text": "12"
-          },
-          {
-            "text": "8"
-          },
-          {
-            "text": "10"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 20
-      },
-      {
         "id": "te11",
         "text": "Le protocole HTTPS chiffre les échanges entre le navigateur et le site.",
         "choices": [
@@ -36956,8 +34540,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "te14",
-        "text": "Comment s'appellent les petits carrés qui composent cette image ?",
-        "image": "/quiz/tech-internet/te14.svg",
+        "text": "Comment s'appellent les petits carrés qui composent une image numérique ?",
         "choices": [
           {
             "text": "Des pixels"
@@ -37067,8 +34650,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "te19",
-        "text": "Comment s'appelle la partie surlignée de cette adresse e-mail ?",
-        "image": "/quiz/tech-internet/te19.svg",
+        "text": "Dans l'adresse e-mail nom@exemple.fr, comment s'appelle la partie « exemple.fr » ?",
         "choices": [
           {
             "text": "Le protocole"
@@ -37109,8 +34691,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "te21",
-        "text": "Combien d'octets représente cette série de bits ?",
-        "image": "/quiz/tech-internet/te21.svg",
+        "text": "Combien d'octets représente une série de 16 bits ?",
         "choices": [
           {
             "text": "4"
@@ -37219,29 +34800,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 12
       },
       {
-        "id": "te26",
-        "text": "Quelle porte logique est représentée ?",
-        "image": "/quiz/tech-internet/te26.svg",
-        "choices": [
-          {
-            "text": "ET (AND)"
-          },
-          {
-            "text": "OU (OR)"
-          },
-          {
-            "text": "OU exclusif (XOR)"
-          },
-          {
-            "text": "NON (NOT)"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 20
-      },
-      {
         "id": "te27",
         "text": "Que signifie « open source » ?",
         "choices": [
@@ -37312,8 +34870,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "te30",
-        "text": "À quoi correspond la partie surlignée de cette adresse web ?",
-        "image": "/quiz/tech-internet/te30.svg",
+        "text": "Dans l'adresse https://www.exemple.fr, à quoi correspond « https » ?",
         "choices": [
           {
             "text": "Au port"
@@ -37433,7 +34990,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "te35",
         "text": "Comment appelle-t-on ce carré que l'on scanne avec un téléphone ?",
-        "image": "/quiz/tech-internet/te35.svg",
+        "image": "/quiz/tech-internet/te35.png",
         "choices": [
           {
             "text": "Un code ASCII"
@@ -37529,29 +35086,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 15
       },
       {
-        "id": "te39",
-        "text": "Cette onde fait 3 cycles en une seconde. Quelle est sa fréquence ?",
-        "image": "/quiz/tech-internet/te39.svg",
-        "choices": [
-          {
-            "text": "3 Hz"
-          },
-          {
-            "text": "6 Hz"
-          },
-          {
-            "text": "1 Hz"
-          },
-          {
-            "text": "0,33 Hz"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 20
-      },
-      {
         "id": "te40",
         "text": "Quel savant français a inventé la Pascaline en 1642 ?",
         "choices": [
@@ -37594,8 +35128,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "te42",
-        "text": "Comment appelle-t-on cette structure de données hiérarchique ?",
-        "image": "/quiz/tech-internet/te42.svg",
+        "text": "Comment appelle-t-on une structure de données hiérarchique avec une racine et des branches ?",
         "choices": [
           {
             "text": "Une file"
@@ -37642,28 +35175,22 @@ export const GENERATED_THEMES: Theme[] = [
         "text": "Lesquels sont des périphériques d'entrée ?",
         "choices": [
           {
-            "text": "Imprimante",
-            "image": "/quiz/tech-internet/te44-1.svg"
+            "text": "Imprimante"
           },
           {
-            "text": "Microphone",
-            "image": "/quiz/tech-internet/te44-2.svg"
+            "text": "Microphone"
           },
           {
-            "text": "Souris",
-            "image": "/quiz/tech-internet/te44-3.svg"
+            "text": "Souris"
           },
           {
-            "text": "Clavier",
-            "image": "/quiz/tech-internet/te44-4.svg"
+            "text": "Clavier"
           },
           {
-            "text": "Haut-parleur",
-            "image": "/quiz/tech-internet/te44-5.svg"
+            "text": "Haut-parleur"
           },
           {
-            "text": "Écran",
-            "image": "/quiz/tech-internet/te44-6.svg"
+            "text": "Écran"
           }
         ],
         "correct": [
@@ -37699,7 +35226,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "te46",
         "text": "Quel câble se termine par ce type de connecteur ?",
-        "image": "/quiz/tech-internet/te46.svg",
+        "image": "/quiz/tech-internet/te46.jpg",
         "choices": [
           {
             "text": "Un câble Ethernet"
@@ -37796,8 +35323,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "te50",
-        "text": "Que fait ce raccourci clavier courant ?",
-        "image": "/quiz/tech-internet/te50.svg",
+        "text": "Que fait le raccourci clavier Ctrl + C ?",
         "choices": [
           {
             "text": "Couper"
@@ -37915,29 +35441,6 @@ export const GENERATED_THEMES: Theme[] = [
         "seconds": 15
       },
       {
-        "id": "te55",
-        "text": "Quel composant électronique ce symbole représente-t-il ?",
-        "image": "/quiz/tech-internet/te55.svg",
-        "choices": [
-          {
-            "text": "Une résistance"
-          },
-          {
-            "text": "Un condensateur"
-          },
-          {
-            "text": "Une diode"
-          },
-          {
-            "text": "Une pile"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 20
-      },
-      {
         "id": "te56",
         "text": "Quelle mémoire est effacée quand on éteint l'ordinateur ?",
         "choices": [
@@ -37983,8 +35486,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "te58",
-        "text": "Quelle technologie ce symbole représente-t-il ?",
-        "image": "/quiz/tech-internet/te58.svg",
+        "text": "Quelle technologie sans fil permet de connecter ses appareils à la box Internet de la maison ?",
         "choices": [
           {
             "text": "Le GPS"
@@ -38081,8 +35583,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "te62",
-        "text": "Comment appelle-t-on ce stockage de fichiers à distance sur Internet ?",
-        "image": "/quiz/tech-internet/te62.svg",
+        "text": "Comment appelle-t-on le stockage de fichiers à distance sur Internet ?",
         "choices": [
           {
             "text": "Le cloud"
@@ -38176,32 +35677,6 @@ export const GENERATED_THEMES: Theme[] = [
           1
         ],
         "seconds": 15
-      },
-      {
-        "id": "te66",
-        "text": "Lequel de ces schémas montre un réseau en étoile ?",
-        "choices": [
-          {
-            "text": "Schéma 2",
-            "image": "/quiz/tech-internet/te66-1.svg"
-          },
-          {
-            "text": "Schéma 4",
-            "image": "/quiz/tech-internet/te66-2.svg"
-          },
-          {
-            "text": "Schéma 1",
-            "image": "/quiz/tech-internet/te66-3.svg"
-          },
-          {
-            "text": "Schéma 3",
-            "image": "/quiz/tech-internet/te66-4.svg"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 20
       },
       {
         "id": "te67",
@@ -38302,7 +35777,6 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "te71",
         "text": "Quel objet, ancien support de stockage, est devenu le symbole « Enregistrer » ?",
-        "image": "/quiz/tech-internet/te71.svg",
         "choices": [
           {
             "text": "La disquette"
@@ -38400,29 +35874,6 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           4
-        ],
-        "seconds": 20
-      },
-      {
-        "id": "te75",
-        "text": "Si x vaut 5, que va afficher ce programme ?",
-        "image": "/quiz/tech-internet/te75.svg",
-        "choices": [
-          {
-            "text": "Rien"
-          },
-          {
-            "text": "A et B"
-          },
-          {
-            "text": "B"
-          },
-          {
-            "text": "A"
-          }
-        ],
-        "correct": [
-          3
         ],
         "seconds": 20
       },

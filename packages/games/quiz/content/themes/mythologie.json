@@ -27,7 +27,7 @@
     {
       "id": "my02",
       "text": "Comment appelle-t-on cet œil protecteur de l'Égypte antique ?",
-      "image": "/quiz/mythologie/my02.svg",
+      "image": "/quiz/mythologie/my02.png",
       "choices": [
         {
           "text": "L'œil d'Odin"
@@ -113,7 +113,6 @@
     {
       "id": "my06",
       "text": "Orphée charmait les animaux avec cet instrument. Lequel ?",
-      "image": "/quiz/mythologie/my06.svg",
       "choices": [
         {
           "text": "L'accordéon"
@@ -198,8 +197,7 @@
     },
     {
       "id": "my10",
-      "text": "Ce trident est l'attribut de quel dieu grec ?",
-      "image": "/quiz/mythologie/my10.svg",
+      "text": "Quel dieu grec porte un trident ?",
       "choices": [
         {
           "text": "Poséidon"
@@ -287,8 +285,7 @@
     },
     {
       "id": "my14",
-      "text": "Quel dieu grec brandit cette arme ?",
-      "image": "/quiz/mythologie/my14.svg",
+      "text": "Quel dieu grec brandit la foudre ?",
       "choices": [
         {
           "text": "Hadès"
@@ -377,7 +374,7 @@
     {
       "id": "my18",
       "text": "Que symbolise cette croix à anse égyptienne ?",
-      "image": "/quiz/mythologie/my18.svg",
+      "image": "/quiz/mythologie/my18.png",
       "choices": [
         {
           "text": "La mort"
@@ -437,8 +434,7 @@
     },
     {
       "id": "my21",
-      "text": "Quelle déesse grecque est souvent représentée coiffée de ce casque ?",
-      "image": "/quiz/mythologie/my21.svg",
+      "text": "Quelle déesse grecque, née de la tête de Zeus, est coiffée d'un casque et armée d'une lance ?",
       "choices": [
         {
           "text": "Artémis"
@@ -530,7 +526,7 @@
     {
       "id": "my25",
       "text": "Quel dieu grec porte ce bâton ailé aux deux serpents ?",
-      "image": "/quiz/mythologie/my25.svg",
+      "image": "/quiz/mythologie/my25.png",
       "choices": [
         {
           "text": "Arès"
@@ -621,8 +617,7 @@
     },
     {
       "id": "my29",
-      "text": "Comment s'appelle ce marteau, arme du dieu Thor ?",
-      "image": "/quiz/mythologie/my29.svg",
+      "text": "Comment s'appelle le marteau du dieu Thor ?",
       "choices": [
         {
           "text": "Mjöllnir"
@@ -738,8 +733,7 @@
     },
     {
       "id": "my34",
-      "text": "Comment s'appelle ce pont multicolore qui mène à Asgard ?",
-      "image": "/quiz/mythologie/my34.svg",
+      "text": "Comment s'appelle le pont arc-en-ciel qui mène à Asgard ?",
       "choices": [
         {
           "text": "Yggdrasil"
@@ -836,8 +830,7 @@
     },
     {
       "id": "my38",
-      "text": "On pesait le cœur du défunt contre cette plume. Celle de quelle déesse ?",
-      "image": "/quiz/mythologie/my38.svg",
+      "text": "On pesait le cœur du défunt contre une plume. Celle de quelle déesse ?",
       "choices": [
         {
           "text": "Maât"
@@ -904,7 +897,7 @@
     {
       "id": "my41",
       "text": "À quoi servaient surtout les grandes pyramides d'Égypte ?",
-      "image": "/quiz/mythologie/my41.svg",
+      "image": "/quiz/mythologie/my41.jpg",
       "choices": [
         {
           "text": "Des tombeaux de pharaons"
@@ -1001,8 +994,7 @@
     },
     {
       "id": "my45",
-      "text": "Quel dieu grec est souvent représenté coiffé de cette couronne ?",
-      "image": "/quiz/mythologie/my45.svg",
+      "text": "Quel dieu grec est le dieu de la lumière, de la musique et de la poésie ?",
       "choices": [
         {
           "text": "Arès"
@@ -1099,8 +1091,7 @@
     },
     {
       "id": "my49",
-      "text": "Comment s'appelle cet arbre géant qui relie les neuf mondes nordiques ?",
-      "image": "/quiz/mythologie/my49.svg",
+      "text": "Comment s'appelle l'arbre géant qui relie les neuf mondes nordiques ?",
       "choices": [
         {
           "text": "Ragnarök"
@@ -1219,8 +1210,7 @@
     },
     {
       "id": "my54",
-      "text": "Quel héros athénien a vaincu le Minotaure dans ce labyrinthe ?",
-      "image": "/quiz/mythologie/my54.svg",
+      "text": "Quel héros athénien a vaincu le Minotaure dans le labyrinthe ?",
       "choices": [
         {
           "text": "Héraclès"
@@ -1267,20 +1257,16 @@
       "text": "Lesquels sont des attributs de dieux grecs ?",
       "choices": [
         {
-          "text": "Trident",
-          "image": "/quiz/mythologie/my56-1.svg"
+          "text": "Trident"
         },
         {
-          "text": "Croix ansée",
-          "image": "/quiz/mythologie/my56-2.svg"
+          "text": "Croix ansée"
         },
         {
-          "text": "Foudre",
-          "image": "/quiz/mythologie/my56-3.svg"
+          "text": "Foudre"
         },
         {
-          "text": "Marteau",
-          "image": "/quiz/mythologie/my56-4.svg"
+          "text": "Marteau"
         }
       ],
       "correct": [
@@ -1314,8 +1300,7 @@
     },
     {
       "id": "my58",
-      "text": "Quelle ville a été prise grâce à cette ruse grecque ?",
-      "image": "/quiz/mythologie/my58.svg",
+      "text": "Quelle ville a été prise grâce à la ruse du cheval de bois ?",
       "choices": [
         {
           "text": "Sparte"
@@ -1359,8 +1344,7 @@
     },
     {
       "id": "my60",
-      "text": "Quelle déesse grecque de la chasse est associée à cet arc ?",
-      "image": "/quiz/mythologie/my60.svg",
+      "text": "Quelle déesse grecque de la chasse est la sœur jumelle d'Apollon ?",
       "choices": [
         {
           "text": "Artémis"
@@ -1413,28 +1397,22 @@
       "text": "Lesquels sont des symboles de l'Égypte antique ?",
       "choices": [
         {
-          "text": "Marteau de Thor",
-          "image": "/quiz/mythologie/my62-1.svg"
+          "text": "Marteau de Thor"
         },
         {
-          "text": "Croix ansée",
-          "image": "/quiz/mythologie/my62-2.svg"
+          "text": "Croix ansée"
         },
         {
-          "text": "Trident",
-          "image": "/quiz/mythologie/my62-3.svg"
+          "text": "Trident"
         },
         {
-          "text": "Pyramide",
-          "image": "/quiz/mythologie/my62-4.svg"
+          "text": "Pyramide"
         },
         {
-          "text": "Couronne de lauriers",
-          "image": "/quiz/mythologie/my62-5.svg"
+          "text": "Couronne de lauriers"
         },
         {
-          "text": "Œil d'Horus",
-          "image": "/quiz/mythologie/my62-6.svg"
+          "text": "Œil d'Horus"
         }
       ],
       "correct": [
@@ -1497,8 +1475,7 @@
     },
     {
       "id": "my65",
-      "text": "Ce bâton à un seul serpent est l'emblème de quel dieu de la médecine ?",
-      "image": "/quiz/mythologie/my65.svg",
+      "text": "Quel dieu de la médecine a pour emblème un bâton autour duquel s'enroule un seul serpent ?",
       "choices": [
         {
           "text": "Hadès"
@@ -1594,8 +1571,7 @@
     },
     {
       "id": "my69",
-      "text": "Quel dieu égyptien du soleil est souvent coiffé de ce disque ?",
-      "image": "/quiz/mythologie/my69.svg",
+      "text": "Quel dieu égyptien du soleil est coiffé d'un disque solaire ?",
       "choices": [
         {
           "text": "Anubis"
@@ -1714,8 +1690,7 @@
     },
     {
       "id": "my74",
-      "text": "Quelle déesse a lancé cette pomme « à la plus belle » à un banquet ?",
-      "image": "/quiz/mythologie/my74.svg",
+      "text": "Quelle déesse a lancé la pomme « à la plus belle » lors d'un banquet ?",
       "choices": [
         {
           "text": "Héra"

@@ -30,7 +30,7 @@
     {
       "id": "ga02",
       "text": "Comment appelle-t-on cette découpe en tout petits dés ?",
-      "image": "/quiz/gastronomie/ga02.svg",
+      "image": "/quiz/gastronomie/ga02.jpg",
       "choices": [
         {
           "text": "La julienne"
@@ -122,7 +122,7 @@
     {
       "id": "ga06",
       "text": "Comment appelle-t-on cette découpe de légumes en fins bâtonnets ?",
-      "image": "/quiz/gastronomie/ga06.svg",
+      "image": "/quiz/gastronomie/ga06.jpg",
       "choices": [
         {
           "text": "La chiffonnade"
@@ -211,7 +211,7 @@
     {
       "id": "ga10",
       "text": "De quel fromage s'agit-il ?",
-      "image": "/quiz/gastronomie/ga10.svg",
+      "image": "/quiz/gastronomie/ga10.jpg",
       "choices": [
         {
           "text": "L'emmental"
@@ -280,30 +280,6 @@
         3
       ],
       "seconds": 15
-    },
-    {
-      "id": "ga13",
-      "text": "Lesquels de ces aliments sont botaniquement des fruits ?",
-      "choices": [
-        {
-          "image": "/quiz/gastronomie/ga13c1.svg"
-        },
-        {
-          "image": "/quiz/gastronomie/ga13c2.svg"
-        },
-        {
-          "image": "/quiz/gastronomie/ga13c3.svg"
-        },
-        {
-          "image": "/quiz/gastronomie/ga13c4.svg"
-        }
-      ],
-      "correct": [
-        0,
-        3
-      ],
-      "multiple": true,
-      "seconds": 30
     },
     {
       "id": "ga14",
@@ -382,28 +358,6 @@
         0
       ],
       "seconds": 12
-    },
-    {
-      "id": "ga17",
-      "text": "Lequel de ces aliments pousse sous la terre ?",
-      "choices": [
-        {
-          "image": "/quiz/gastronomie/ga17c1.svg"
-        },
-        {
-          "image": "/quiz/gastronomie/ga17c2.svg"
-        },
-        {
-          "image": "/quiz/gastronomie/ga17c3.svg"
-        },
-        {
-          "image": "/quiz/gastronomie/ga17c4.svg"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
     },
     {
       "id": "ga18",
@@ -489,7 +443,7 @@
     {
       "id": "ga22",
       "text": "À quoi sert cet ustensile ?",
-      "image": "/quiz/gastronomie/ga22.svg",
+      "image": "/quiz/gastronomie/ga22.jpg",
       "choices": [
         {
           "text": "À égoutter les aliments"
@@ -546,30 +500,6 @@
         0
       ],
       "seconds": 15
-    },
-    {
-      "id": "ga25",
-      "text": "Lesquels de ces fruits sont rouges ?",
-      "choices": [
-        {
-          "image": "/quiz/gastronomie/ga25c1.svg"
-        },
-        {
-          "image": "/quiz/gastronomie/ga25c2.svg"
-        },
-        {
-          "image": "/quiz/gastronomie/ga25c3.svg"
-        },
-        {
-          "image": "/quiz/gastronomie/ga25c4.svg"
-        }
-      ],
-      "correct": [
-        0,
-        2
-      ],
-      "multiple": true,
-      "seconds": 30
     },
     {
       "id": "ga26",
@@ -643,28 +573,6 @@
       "seconds": 12
     },
     {
-      "id": "ga29",
-      "text": "Laquelle de ces pâtes s'appelle « farfalle », c'est-à-dire « papillons » ?",
-      "choices": [
-        {
-          "image": "/quiz/gastronomie/ga29c1.svg"
-        },
-        {
-          "image": "/quiz/gastronomie/ga29c2.svg"
-        },
-        {
-          "image": "/quiz/gastronomie/ga29c3.svg"
-        },
-        {
-          "image": "/quiz/gastronomie/ga29c4.svg"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 20
-    },
-    {
       "id": "ga30",
       "text": "Le tofu est fabriqué à partir de lait de vache.",
       "choices": [
@@ -733,7 +641,7 @@
     {
       "id": "ga33",
       "text": "Les couleurs de la pizza Margherita évoquent le drapeau de quel pays ?",
-      "image": "/quiz/gastronomie/ga33.svg",
+      "image": "/quiz/gastronomie/ga33.jpg",
       "choices": [
         {
           "text": "La Hongrie"
@@ -793,25 +701,6 @@
         0
       ],
       "seconds": 12
-    },
-    {
-      "id": "ga36",
-      "text": "Lequel de ces ustensiles sert à servir la soupe ?",
-      "choices": [
-        {
-          "image": "/quiz/gastronomie/ga36c1.svg"
-        },
-        {
-          "image": "/quiz/gastronomie/ga36c2.svg"
-        },
-        {
-          "image": "/quiz/gastronomie/ga36c3.svg"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 17
     },
     {
       "id": "ga37",
@@ -897,7 +786,7 @@
     {
       "id": "ga40",
       "text": "Comment s'appelle ce récipient à fondue ?",
-      "image": "/quiz/gastronomie/ga40.svg",
+      "image": "/quiz/gastronomie/ga40.jpg",
       "choices": [
         {
           "text": "Une cocotte"
@@ -954,28 +843,6 @@
         1
       ],
       "seconds": 10
-    },
-    {
-      "id": "ga43",
-      "text": "Laquelle de ces images représente une poire ?",
-      "choices": [
-        {
-          "image": "/quiz/gastronomie/ga43c1.svg"
-        },
-        {
-          "image": "/quiz/gastronomie/ga43c2.svg"
-        },
-        {
-          "image": "/quiz/gastronomie/ga43c3.svg"
-        },
-        {
-          "image": "/quiz/gastronomie/ga43c4.svg"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
     },
     {
       "id": "ga44",
@@ -1046,7 +913,7 @@
     {
       "id": "ga47",
       "text": "Comment s'appelle cette viennoiserie ?",
-      "image": "/quiz/gastronomie/ga47.svg",
+      "image": "/quiz/gastronomie/ga47.jpg",
       "choices": [
         {
           "text": "Un croissant"
@@ -1141,7 +1008,6 @@
     {
       "id": "ga51",
       "text": "Comment appelle-t-on les entailles faites sur le dessus de la baguette avant cuisson ?",
-      "image": "/quiz/gastronomie/ga51.svg",
       "choices": [
         {
           "text": "Les moulures"
@@ -1201,36 +1067,6 @@
         0
       ],
       "seconds": 12
-    },
-    {
-      "id": "ga54",
-      "text": "Lesquels de ces fruits sont des agrumes ?",
-      "choices": [
-        {
-          "image": "/quiz/gastronomie/ga54c1.svg"
-        },
-        {
-          "image": "/quiz/gastronomie/ga54c2.svg"
-        },
-        {
-          "image": "/quiz/gastronomie/ga54c3.svg"
-        },
-        {
-          "image": "/quiz/gastronomie/ga54c4.svg"
-        },
-        {
-          "image": "/quiz/gastronomie/ga54c5.svg"
-        },
-        {
-          "image": "/quiz/gastronomie/ga54c6.svg"
-        }
-      ],
-      "correct": [
-        0,
-        5
-      ],
-      "multiple": true,
-      "seconds": 30
     },
     {
       "id": "ga55",
@@ -1329,7 +1165,7 @@
     {
       "id": "ga59",
       "text": "Comment s'appelle cet ustensile de cuisine ?",
-      "image": "/quiz/gastronomie/ga59.svg",
+      "image": "/quiz/gastronomie/ga59.jpg",
       "choices": [
         {
           "text": "Un fouet"
@@ -1413,8 +1249,8 @@
     },
     {
       "id": "ga63",
-      "text": "De quel pays ce plat est-il une spécialité ?",
-      "image": "/quiz/gastronomie/ga63.svg",
+      "text": "De quel pays le sushi est-il une spécialité ?",
+      "image": "/quiz/gastronomie/ga63.jpg",
       "choices": [
         {
           "text": "La Chine"
@@ -1471,25 +1307,6 @@
         0
       ],
       "seconds": 10
-    },
-    {
-      "id": "ga66",
-      "text": "Lequel de ces couverts sert à couper la viande ?",
-      "choices": [
-        {
-          "image": "/quiz/gastronomie/ga66c1.svg"
-        },
-        {
-          "image": "/quiz/gastronomie/ga66c2.svg"
-        },
-        {
-          "image": "/quiz/gastronomie/ga66c3.svg"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 17
     },
     {
       "id": "ga67",
@@ -1566,7 +1383,6 @@
     {
       "id": "ga70",
       "text": "Quelle partie de l'œuf utilise-t-on pour faire des œufs en neige ?",
-      "image": "/quiz/gastronomie/ga70.svg",
       "choices": [
         {
           "text": "Le blanc"
@@ -1655,7 +1471,7 @@
     {
       "id": "ga74",
       "text": "Que devient ce fruit une fois séché ?",
-      "image": "/quiz/gastronomie/ga74.svg",
+      "image": "/quiz/gastronomie/ga74.jpg",
       "choices": [
         {
           "text": "Une datte"

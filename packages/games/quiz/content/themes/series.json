@@ -26,20 +26,20 @@
       "text": "« La Casa de Papel » est une série de quel pays ?",
       "choices": [
         {
-          "image": "/quiz/series/sr02-1.svg"
+          "text": "Le Mexique"
         },
         {
-          "image": "/quiz/series/sr02-2.svg"
+          "text": "L'Italie"
         },
         {
-          "image": "/quiz/series/sr02-3.svg"
+          "text": "La Colombie"
         },
         {
-          "image": "/quiz/series/sr02-4.svg"
+          "text": "L'Espagne"
         }
       ],
       "correct": [
-        2
+        3
       ],
       "seconds": 20
     },
@@ -111,16 +111,16 @@
       "text": "La série « Dark » (2017) vient de quel pays ?",
       "choices": [
         {
-          "image": "/quiz/series/sr06-1.svg"
+          "text": "La Suède"
         },
         {
-          "image": "/quiz/series/sr06-2.svg"
+          "text": "L'Allemagne"
         },
         {
-          "image": "/quiz/series/sr06-3.svg"
+          "text": "Le Danemark"
         },
         {
-          "image": "/quiz/series/sr06-4.svg"
+          "text": "La Norvège"
         }
       ],
       "correct": [
@@ -196,16 +196,16 @@
       "text": "Dans quel pays se déroule « Downton Abbey » ?",
       "choices": [
         {
-          "image": "/quiz/series/sr10-1.svg"
+          "text": "La France"
         },
         {
-          "image": "/quiz/series/sr10-2.svg"
+          "text": "L'Irlande"
         },
         {
-          "image": "/quiz/series/sr10-3.svg"
+          "text": "Les États-Unis"
         },
         {
-          "image": "/quiz/series/sr10-4.svg"
+          "text": "Le Royaume-Uni"
         }
       ],
       "correct": [
@@ -228,37 +228,6 @@
         0
       ],
       "seconds": 10
-    },
-    {
-      "id": "sr12",
-      "text": "Lesquels de ces objets servent à regarder ou produire une série ?",
-      "choices": [
-        {
-          "image": "/quiz/series/sr12-1.svg"
-        },
-        {
-          "image": "/quiz/series/sr12-2.svg"
-        },
-        {
-          "image": "/quiz/series/sr12-3.svg"
-        },
-        {
-          "image": "/quiz/series/sr12-4.svg"
-        },
-        {
-          "image": "/quiz/series/sr12-5.svg"
-        },
-        {
-          "image": "/quiz/series/sr12-6.svg"
-        }
-      ],
-      "correct": [
-        0,
-        1,
-        2
-      ],
-      "multiple": true,
-      "seconds": 30
     },
     {
       "id": "sr13",
@@ -313,7 +282,6 @@
     {
       "id": "sr15",
       "text": "Dans quelle série d'espionnage chaque saison raconte-t-elle une seule journée ?",
-      "image": "/quiz/series/sr15.svg",
       "choices": [
         {
           "text": "24 heures chrono"
@@ -373,8 +341,7 @@
     },
     {
       "id": "sr18",
-      "text": "Ces trois formes rappellent quelle série coréenne de 2021 ?",
-      "image": "/quiz/series/sr18.svg",
+      "text": "Quelle série coréenne de 2021 met en scène des jeux d'enfants mortels ?",
       "choices": [
         {
           "text": "Alice in Borderland"
@@ -458,8 +425,7 @@
     },
     {
       "id": "sr22",
-      "text": "Quel détective de fiction est associé à ces objets ?",
-      "image": "/quiz/series/sr22.svg",
+      "text": "Quel détective de fiction vit au 221B Baker Street ?",
       "choices": [
         {
           "text": "Columbo"
@@ -551,7 +517,6 @@
     {
       "id": "sr26",
       "text": "Quel gentleman cambrioleur de roman a inspiré une série française de 2021 ?",
-      "image": "/quiz/series/sr26.svg",
       "choices": [
         {
           "text": "Arsène Lupin"
@@ -641,8 +606,7 @@
     },
     {
       "id": "sr30",
-      "text": "Cette couronne évoque une série Netflix sur la famille royale britannique. Laquelle ?",
-      "image": "/quiz/series/sr30.svg",
+      "text": "Quelle série Netflix suit le règne d'Elizabeth II et la famille royale britannique ?",
       "choices": [
         {
           "text": "Victoria"
@@ -705,28 +669,6 @@
         3
       ],
       "seconds": 15
-    },
-    {
-      "id": "sr33",
-      "text": "Quelle icône évoque le mieux une série de science-fiction ?",
-      "choices": [
-        {
-          "image": "/quiz/series/sr33-1.svg"
-        },
-        {
-          "image": "/quiz/series/sr33-2.svg"
-        },
-        {
-          "image": "/quiz/series/sr33-3.svg"
-        },
-        {
-          "image": "/quiz/series/sr33-4.svg"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
     },
     {
       "id": "sr34",
@@ -805,8 +747,7 @@
     },
     {
       "id": "sr37",
-      "text": "Dans quelle série ces six nombres reviennent-ils sans cesse ?",
-      "image": "/quiz/series/sr37.svg",
+      "text": "Dans quelle série les nombres 4, 8, 15, 16, 23 et 42 reviennent-ils sans cesse ?",
       "choices": [
         {
           "text": "Fringe"
@@ -825,37 +766,6 @@
         2
       ],
       "seconds": 20
-    },
-    {
-      "id": "sr38",
-      "text": "Lesquelles de ces icônes évoquent l'horreur ou le fantastique ?",
-      "choices": [
-        {
-          "image": "/quiz/series/sr38-1.svg"
-        },
-        {
-          "image": "/quiz/series/sr38-2.svg"
-        },
-        {
-          "image": "/quiz/series/sr38-3.svg"
-        },
-        {
-          "image": "/quiz/series/sr38-4.svg"
-        },
-        {
-          "image": "/quiz/series/sr38-5.svg"
-        },
-        {
-          "image": "/quiz/series/sr38-6.svg"
-        }
-      ],
-      "correct": [
-        0,
-        3,
-        4
-      ],
-      "multiple": true,
-      "seconds": 30
     },
     {
       "id": "sr39",
@@ -928,7 +838,7 @@
     {
       "id": "sr42",
       "text": "Comment appelle-t-on cette image à barres de couleurs diffusée autrefois ?",
-      "image": "/quiz/series/sr42.svg",
+      "image": "/quiz/series/sr42.png",
       "choices": [
         {
           "text": "Le sommaire"
@@ -1017,7 +927,6 @@
     {
       "id": "sr46",
       "text": "Comment appelle-t-on le fait de regarder plusieurs épisodes à la suite ?",
-      "image": "/quiz/series/sr46.svg",
       "choices": [
         {
           "text": "Le zapping"
@@ -1115,7 +1024,6 @@
     {
       "id": "sr50",
       "text": "Quelle série française revisite la légende du roi Arthur ?",
-      "image": "/quiz/series/sr50.svg",
       "choices": [
         {
           "text": "Kaamelott"
@@ -1213,7 +1121,6 @@
     {
       "id": "sr54",
       "text": "Que sont ces « rires en boîte » qu'on ajoute à certaines sitcoms ?",
-      "image": "/quiz/series/sr54.svg",
       "choices": [
         {
           "text": "Des sous-titres amusants"
@@ -1310,8 +1217,7 @@
     },
     {
       "id": "sr58",
-      "text": "Quelle série britannique d'anthologie évoque cet écran noir fissuré ?",
-      "image": "/quiz/series/sr58.svg",
+      "text": "Quelle série britannique d'anthologie imagine les dérives des nouvelles technologies ?",
       "choices": [
         {
           "text": "Utopia"
@@ -1378,7 +1284,6 @@
     {
       "id": "sr61",
       "text": "Quelle série se déroule à Birmingham avec des casquettes plates ?",
-      "image": "/quiz/series/sr61.svg",
       "choices": [
         {
           "text": "Sherlock"
@@ -1421,37 +1326,6 @@
       ],
       "multiple": true,
       "seconds": 25
-    },
-    {
-      "id": "sr63",
-      "text": "Lesquels de ces objets évoquent un western ?",
-      "choices": [
-        {
-          "image": "/quiz/series/sr63-1.svg"
-        },
-        {
-          "image": "/quiz/series/sr63-2.svg"
-        },
-        {
-          "image": "/quiz/series/sr63-3.svg"
-        },
-        {
-          "image": "/quiz/series/sr63-4.svg"
-        },
-        {
-          "image": "/quiz/series/sr63-5.svg"
-        },
-        {
-          "image": "/quiz/series/sr63-6.svg"
-        }
-      ],
-      "correct": [
-        0,
-        2,
-        4
-      ],
-      "multiple": true,
-      "seconds": 30
     },
     {
       "id": "sr64",
@@ -1499,8 +1373,7 @@
     },
     {
       "id": "sr66",
-      "text": "Quelle série de zombies est évoquée par cette main sortant de terre ?",
-      "image": "/quiz/series/sr66.svg",
+      "text": "Quelle série de zombies, adaptée d'un comics, suit le shérif Rick Grimes ?",
       "choices": [
         {
           "text": "The Walking Dead"
@@ -1610,7 +1483,6 @@
     {
       "id": "sr70",
       "text": "Quelle série historique suit le Viking Ragnar Lothbrok ?",
-      "image": "/quiz/series/sr70.svg",
       "choices": [
         {
           "text": "The Last Kingdom"
@@ -1713,7 +1585,6 @@
     {
       "id": "sr74",
       "text": "Quelle série suit une lycéenne tueuse de vampires ?",
-      "image": "/quiz/series/sr74.svg",
       "choices": [
         {
           "text": "True Blood"

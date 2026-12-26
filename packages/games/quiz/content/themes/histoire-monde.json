@@ -106,29 +106,6 @@
       "seconds": 25
     },
     {
-      "id": "hm05",
-      "text": "Comment appelle-t-on la grande tour centrale, en rouge, d'un château fort ?",
-      "image": "/quiz/histoire-monde/hm05.svg",
-      "choices": [
-        {
-          "text": "Le beffroi"
-        },
-        {
-          "text": "La herse"
-        },
-        {
-          "text": "La poterne"
-        },
-        {
-          "text": "Le donjon"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 20
-    },
-    {
       "id": "hm06",
       "text": "En quelle année Christophe Colomb atteint-il l'Amérique ?",
       "choices": [
@@ -224,8 +201,7 @@
     },
     {
       "id": "hm10",
-      "text": "Quel nombre cette écriture romaine représente-t-elle ?",
-      "image": "/quiz/histoire-monde/hm10.svg",
+      "text": "Quel nombre l'écriture romaine XLII représente-t-elle ?",
       "choices": [
         {
           "text": "62"
@@ -264,7 +240,7 @@
     {
       "id": "hm12",
       "text": "Comment s'appelle cette construction romaine à arches qui transportait l'eau ?",
-      "image": "/quiz/histoire-monde/hm12.svg",
+      "image": "/quiz/histoire-monde/hm12.jpg",
       "choices": [
         {
           "text": "Un viaduc"
@@ -329,29 +305,8 @@
       "seconds": 15
     },
     {
-      "id": "hm15",
-      "text": "Quelle période occupe la case « ? » de cette frise ?",
-      "image": "/quiz/histoire-monde/hm15.svg",
-      "choices": [
-        {
-          "text": "La Préhistoire"
-        },
-        {
-          "text": "L'Antiquité"
-        },
-        {
-          "text": "Le Moyen Âge"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 17
-    },
-    {
       "id": "hm16",
-      "text": "Quel savant polonais a défendu en 1543 ce modèle, avec le Soleil au centre ?",
-      "image": "/quiz/histoire-monde/hm16.svg",
+      "text": "Quel savant polonais a défendu en 1543 un modèle avec le Soleil au centre de l'Univers ?",
       "choices": [
         {
           "text": "Galilée"
@@ -413,25 +368,6 @@
       "seconds": 12
     },
     {
-      "id": "hm19",
-      "text": "Lequel de ces arcs est un arc brisé, typique de l'art gothique ?",
-      "choices": [
-        {
-          "image": "/quiz/histoire-monde/hm19-a.svg"
-        },
-        {
-          "image": "/quiz/histoire-monde/hm19-b.svg"
-        },
-        {
-          "image": "/quiz/histoire-monde/hm19-c.svg"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 17
-    },
-    {
       "id": "hm20",
       "text": "Lesquels ont combattu du côté des Alliés pendant la Seconde Guerre mondiale ?",
       "choices": [
@@ -480,7 +416,7 @@
     {
       "id": "hm22",
       "text": "À quoi sert cet instrument, répandu en Europe à la fin du Moyen Âge ?",
-      "image": "/quiz/histoire-monde/hm22.svg",
+      "image": "/quiz/histoire-monde/hm22.jpg",
       "choices": [
         {
           "text": "À mesurer le temps"
@@ -534,7 +470,7 @@
     {
       "id": "hm24",
       "text": "Comment appelle-t-on ce cadre ovale qui entourait le nom d'un pharaon ?",
-      "image": "/quiz/histoire-monde/hm24.svg",
+      "image": "/quiz/histoire-monde/hm24.jpg",
       "choices": [
         {
           "text": "Un cartouche"
@@ -574,29 +510,6 @@
       "seconds": 15
     },
     {
-      "id": "hm26",
-      "text": "Qui occupe le sommet (case « ? ») de la pyramide de la société féodale ?",
-      "image": "/quiz/histoire-monde/hm26.svg",
-      "choices": [
-        {
-          "text": "Le roi"
-        },
-        {
-          "text": "Le marchand"
-        },
-        {
-          "text": "Le moine"
-        },
-        {
-          "text": "Le chevalier"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
-    },
-    {
       "id": "hm27",
       "text": "La Première Guerre mondiale s'est terminée en 1918.",
       "choices": [
@@ -615,7 +528,7 @@
     {
       "id": "hm28",
       "text": "Ces caractères mobiles sont à l'origine de quelle invention vers 1450 ?",
-      "image": "/quiz/histoire-monde/hm28.svg",
+      "image": "/quiz/histoire-monde/hm28.jpg",
       "choices": [
         {
           "text": "L'imprimerie"
@@ -688,7 +601,7 @@
     {
       "id": "hm31",
       "text": "Quelle énergie faisait avancer cette machine du XIXe siècle ?",
-      "image": "/quiz/histoire-monde/hm31.svg",
+      "image": "/quiz/histoire-monde/hm31.jpg",
       "choices": [
         {
           "text": "Le vent"
@@ -748,26 +661,6 @@
         2
       ],
       "seconds": 12
-    },
-    {
-      "id": "hm34",
-      "text": "Quelle période, de 1492 à 1789, occupe la case « ? » de cette frise ?",
-      "image": "/quiz/histoire-monde/hm34.svg",
-      "choices": [
-        {
-          "text": "L'Époque contemporaine"
-        },
-        {
-          "text": "Le Moyen Âge"
-        },
-        {
-          "text": "Les Temps modernes"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 17
     },
     {
       "id": "hm35",
@@ -882,25 +775,6 @@
       "seconds": 25
     },
     {
-      "id": "hm39",
-      "text": "Laquelle de ces colonnes grecques a un chapiteau à volutes (style ionique) ?",
-      "choices": [
-        {
-          "image": "/quiz/histoire-monde/hm39-a.svg"
-        },
-        {
-          "image": "/quiz/histoire-monde/hm39-b.svg"
-        },
-        {
-          "image": "/quiz/histoire-monde/hm39-c.svg"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 17
-    },
-    {
       "id": "hm40",
       "text": "Les Vikings sont originaires d'Amérique du Sud.",
       "choices": [
@@ -941,7 +815,7 @@
     {
       "id": "hm42",
       "text": "Quel peuple naviguait sur ces bateaux, les drakkars ?",
-      "image": "/quiz/histoire-monde/hm42.svg",
+      "image": "/quiz/histoire-monde/hm42.jpg",
       "choices": [
         {
           "text": "Les Romains"
@@ -1039,7 +913,7 @@
     {
       "id": "hm46",
       "text": "Comment s'appelle cet édifice romain en ellipse, où s'affrontaient les gladiateurs ?",
-      "image": "/quiz/histoire-monde/hm46.svg",
+      "image": "/quiz/histoire-monde/hm46.jpg",
       "choices": [
         {
           "text": "Un théâtre"
@@ -1128,7 +1002,7 @@
     {
       "id": "hm50",
       "text": "Quelle est la forme de la base de la grande pyramide de Gizeh ?",
-      "image": "/quiz/histoire-monde/hm50.svg",
+      "image": "/quiz/histoire-monde/hm50.jpg",
       "choices": [
         {
           "text": "Un carré"
@@ -1172,8 +1046,7 @@
     },
     {
       "id": "hm52",
-      "text": "Que signifie ce célèbre signal en code Morse ?",
-      "image": "/quiz/histoire-monde/hm52.svg",
+      "text": "Que signifie le célèbre signal « ··· −−− ··· » en code Morse ?",
       "choices": [
         {
           "text": "Le mot « merci »"
@@ -1352,7 +1225,6 @@
     {
       "id": "hm59",
       "text": "Sur quel support les Sumériens écrivaient-ils en cunéiforme ?",
-      "image": "/quiz/histoire-monde/hm59.svg",
       "choices": [
         {
           "text": "Du parchemin"
@@ -1480,7 +1352,7 @@
     {
       "id": "hm64",
       "text": "Comment s'appelle ce temple d'Athènes, dédié à la déesse Athéna ?",
-      "image": "/quiz/histoire-monde/hm64.svg",
+      "image": "/quiz/histoire-monde/hm64.jpg",
       "choices": [
         {
           "text": "Le Colisée"
@@ -1724,8 +1596,7 @@
     },
     {
       "id": "hm74",
-      "text": "Quel savant antique a défendu ce modèle avec la Terre au centre ?",
-      "image": "/quiz/histoire-monde/hm74.svg",
+      "text": "Quel savant antique a défendu un modèle avec la Terre au centre de l'Univers ?",
       "choices": [
         {
           "text": "Ptolémée"

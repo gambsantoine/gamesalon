@@ -24,7 +24,7 @@
     {
       "id": "ap02",
       "text": "Comment s'appelle cet objet sur lequel le peintre mélange ses couleurs ?",
-      "image": "/quiz/art-peinture/ap02.svg",
+      "image": "/quiz/art-peinture/ap02.jpg",
       "choices": [
         {
           "text": "Un tableau"
@@ -117,29 +117,6 @@
       "seconds": 15
     },
     {
-      "id": "ap06",
-      "text": "Quelle couleur manque à cette roue chromatique (case grise) ?",
-      "image": "/quiz/art-peinture/ap06.svg",
-      "choices": [
-        {
-          "text": "Rose"
-        },
-        {
-          "text": "Orange"
-        },
-        {
-          "text": "Violet"
-        },
-        {
-          "text": "Vert"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
-    },
-    {
       "id": "ap07",
       "text": "Pablo Picasso est né en France.",
       "choices": [
@@ -207,8 +184,7 @@
     },
     {
       "id": "ap10",
-      "text": "Quelle couleur obtient-on au centre en mélangeant le jaune et le bleu ?",
-      "image": "/quiz/art-peinture/ap10.svg",
+      "text": "Quelle couleur obtient-on en mélangeant le jaune et le bleu ?",
       "choices": [
         {
           "text": "Vert"
@@ -274,8 +250,7 @@
     },
     {
       "id": "ap13",
-      "text": "Quelle couleur obtient-on au centre en mélangeant le rouge et le blanc ?",
-      "image": "/quiz/art-peinture/ap13.svg",
+      "text": "Quelle couleur obtient-on en mélangeant le rouge et le blanc ?",
       "choices": [
         {
           "text": "Violet"
@@ -366,8 +341,7 @@
     },
     {
       "id": "ap17",
-      "text": "Quel mouvement décompose les objets en formes géométriques, comme dans ce schéma ?",
-      "image": "/quiz/art-peinture/ap17.svg",
+      "text": "Quel mouvement de Picasso et Braque décompose les objets en formes géométriques ?",
       "choices": [
         {
           "text": "Le baroque"
@@ -412,7 +386,6 @@
     {
       "id": "ap19",
       "text": "Quelle technique forme l'image avec de petits points de couleur pure ?",
-      "image": "/quiz/art-peinture/ap19.svg",
       "choices": [
         {
           "text": "Le collage"
@@ -529,7 +502,7 @@
     {
       "id": "ap24",
       "text": "Quel peintre néerlandais est célèbre pour ce style : lignes noires et aplats de couleurs primaires ?",
-      "image": "/quiz/art-peinture/ap24.svg",
+      "image": "/quiz/art-peinture/ap24.jpg",
       "choices": [
         {
           "text": "Rembrandt"
@@ -620,8 +593,8 @@
     },
     {
       "id": "ap28",
-      "text": "Quel mouvement doit son nom à un tableau de Monet montrant un paysage comme celui-ci ?",
-      "image": "/quiz/art-peinture/ap28.svg",
+      "text": "Quel mouvement doit son nom à ce tableau de Monet ?",
+      "image": "/quiz/art-peinture/ap28.jpg",
       "choices": [
         {
           "text": "L'impressionnisme"
@@ -666,7 +639,7 @@
     {
       "id": "ap30",
       "text": "Cet arc en pointe est typique de quel style d'architecture ?",
-      "image": "/quiz/art-peinture/ap30.svg",
+      "image": "/quiz/art-peinture/ap30.jpg",
       "choices": [
         {
           "text": "Le baroque"
@@ -761,7 +734,7 @@
     {
       "id": "ap34",
       "text": "Cet arc en demi-cercle est typique de quel style médiéval ?",
-      "image": "/quiz/art-peinture/ap34.svg",
+      "image": "/quiz/art-peinture/ap34.jpg",
       "choices": [
         {
           "text": "Le gothique"
@@ -856,7 +829,7 @@
     {
       "id": "ap38",
       "text": "Quel ordre grec est reconnaissable à ses deux grandes volutes en haut des colonnes ?",
-      "image": "/quiz/art-peinture/ap38.svg",
+      "image": "/quiz/art-peinture/ap38.jpg",
       "choices": [
         {
           "text": "L'ordre toscan"
@@ -923,7 +896,7 @@
     {
       "id": "ap41",
       "text": "Quelle technique donne l'illusion de profondeur grâce à des lignes qui convergent ?",
-      "image": "/quiz/art-peinture/ap41.svg",
+      "image": "/quiz/art-peinture/ap41.jpg",
       "choices": [
         {
           "text": "La fresque"
@@ -1018,7 +991,7 @@
     {
       "id": "ap45",
       "text": "Comment appelle-t-on ce fort contraste entre ombre et lumière, cher à Caravage et Rembrandt ?",
-      "image": "/quiz/art-peinture/ap45.svg",
+      "image": "/quiz/art-peinture/ap45.jpg",
       "choices": [
         {
           "text": "Le clair-obscur"
@@ -1078,23 +1051,6 @@
         2
       ],
       "seconds": 12
-    },
-    {
-      "id": "ap48",
-      "text": "Comment appelle-t-on les couleurs de la moitié gauche (rouge, orange, jaune) ?",
-      "image": "/quiz/art-peinture/ap48.svg",
-      "choices": [
-        {
-          "text": "Les couleurs chaudes"
-        },
-        {
-          "text": "Les couleurs froides"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
     },
     {
       "id": "ap49",
@@ -1168,7 +1124,7 @@
     {
       "id": "ap52",
       "text": "Comment appelle-t-on une œuvre composée de trois panneaux, comme ici ?",
-      "image": "/quiz/art-peinture/ap52.svg",
+      "image": "/quiz/art-peinture/ap52.jpg",
       "choices": [
         {
           "text": "Un triptyque"
@@ -1263,7 +1219,7 @@
     {
       "id": "ap56",
       "text": "Quel art assemble de petits cubes de pierre ou de verre collés sur un support ?",
-      "image": "/quiz/art-peinture/ap56.svg",
+      "image": "/quiz/art-peinture/ap56.jpg",
       "choices": [
         {
           "text": "La gravure"
@@ -1326,8 +1282,8 @@
     },
     {
       "id": "ap59",
-      "text": "Cette rosace de verre coloré, sertie de plomb, orne les cathédrales : c'est un…",
-      "image": "/quiz/art-peinture/ap59.svg",
+      "text": "Ce panneau de verre coloré, serti de plomb, orne les cathédrales : c'est un…",
+      "image": "/quiz/art-peinture/ap59.jpg",
       "choices": [
         {
           "text": "Tapisserie"
@@ -1425,7 +1381,7 @@
     {
       "id": "ap63",
       "text": "Comment appelle-t-on cette voûte arrondie qui couronne certains bâtiments ?",
-      "image": "/quiz/art-peinture/ap63.svg",
+      "image": "/quiz/art-peinture/ap63.jpg",
       "choices": [
         {
           "text": "Un clocher"
@@ -1491,16 +1447,16 @@
       "text": "Quel outil le sculpteur utilise-t-il pour tailler la pierre ?",
       "choices": [
         {
-          "image": "/quiz/art-peinture/c-chisel.svg"
+          "text": "Un ciseau de sculpteur"
         },
         {
-          "image": "/quiz/art-peinture/c-brush.svg"
+          "text": "Un pinceau"
         },
         {
-          "image": "/quiz/art-peinture/c-roller.svg"
+          "text": "Un rouleau"
         },
         {
-          "image": "/quiz/art-peinture/c-palette.svg"
+          "text": "Une palette"
         }
       ],
       "correct": [
@@ -1585,22 +1541,22 @@
       "text": "Lesquelles de ces paires de couleurs sont complémentaires ?",
       "choices": [
         {
-          "image": "/quiz/art-peinture/c-pair-bleu-vert.svg"
+          "text": "Bleu et vert"
         },
         {
-          "image": "/quiz/art-peinture/c-pair-jaune-violet.svg"
+          "text": "Jaune et violet"
         },
         {
-          "image": "/quiz/art-peinture/c-pair-jaune-orange.svg"
+          "text": "Jaune et orange"
         },
         {
-          "image": "/quiz/art-peinture/c-pair-rouge-orange.svg"
+          "text": "Rouge et orange"
         },
         {
-          "image": "/quiz/art-peinture/c-pair-bleu-orange.svg"
+          "text": "Bleu et orange"
         },
         {
-          "image": "/quiz/art-peinture/c-pair-rouge-vert.svg"
+          "text": "Rouge et vert"
         }
       ],
       "correct": [
@@ -1703,28 +1659,22 @@
       "text": "Dans la roue traditionnelle du peintre, quelles sont les couleurs primaires ?",
       "choices": [
         {
-          "text": "Bleu",
-          "image": "/quiz/art-peinture/c-sw-bleu.svg"
+          "text": "Bleu"
         },
         {
-          "text": "Violet",
-          "image": "/quiz/art-peinture/c-sw-violet.svg"
+          "text": "Violet"
         },
         {
-          "text": "Rouge",
-          "image": "/quiz/art-peinture/c-sw-rouge.svg"
+          "text": "Rouge"
         },
         {
-          "text": "Orange",
-          "image": "/quiz/art-peinture/c-sw-orange.svg"
+          "text": "Orange"
         },
         {
-          "text": "Vert",
-          "image": "/quiz/art-peinture/c-sw-vert.svg"
+          "text": "Vert"
         },
         {
-          "text": "Jaune",
-          "image": "/quiz/art-peinture/c-sw-jaune.svg"
+          "text": "Jaune"
         }
       ],
       "correct": [

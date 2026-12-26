@@ -24,7 +24,7 @@
     {
       "id": "eu02",
       "text": "À quel pays appartient ce drapeau ?",
-      "image": "/quiz/europe-capitales/eu02.svg",
+      "image": "/quiz/europe-capitales/eu02.png",
       "choices": [
         {
           "text": "La Belgique"
@@ -94,7 +94,7 @@
     {
       "id": "eu05",
       "text": "À quel pays appartient ce drapeau ?",
-      "image": "/quiz/europe-capitales/eu05.svg",
+      "image": "/quiz/europe-capitales/eu05.png",
       "choices": [
         {
           "text": "La Belgique"
@@ -196,7 +196,7 @@
     {
       "id": "eu10",
       "text": "Quel pays a ce drapeau bleu à croix jaune ?",
-      "image": "/quiz/europe-capitales/eu10.svg",
+      "image": "/quiz/europe-capitales/eu10.png",
       "choices": [
         {
           "text": "L'Estonie"
@@ -239,37 +239,6 @@
       "seconds": 10
     },
     {
-      "id": "eu12",
-      "text": "Lesquels de ces drapeaux comportent une croix ?",
-      "choices": [
-        {
-          "image": "/quiz/europe-capitales/eu12-1.svg"
-        },
-        {
-          "image": "/quiz/europe-capitales/eu12-2.svg"
-        },
-        {
-          "image": "/quiz/europe-capitales/eu12-3.svg"
-        },
-        {
-          "image": "/quiz/europe-capitales/eu12-4.svg"
-        },
-        {
-          "image": "/quiz/europe-capitales/eu12-5.svg"
-        },
-        {
-          "image": "/quiz/europe-capitales/eu12-6.svg"
-        }
-      ],
-      "correct": [
-        0,
-        2,
-        3
-      ],
-      "multiple": true,
-      "seconds": 30
-    },
-    {
       "id": "eu13",
       "text": "Quelle est la capitale de la Suède ?",
       "choices": [
@@ -294,7 +263,7 @@
     {
       "id": "eu14",
       "text": "À quel pays appartient ce drapeau ?",
-      "image": "/quiz/europe-capitales/eu14.svg",
+      "image": "/quiz/europe-capitales/eu14.png",
       "choices": [
         {
           "text": "La Grèce"
@@ -386,7 +355,7 @@
     {
       "id": "eu18",
       "text": "À quel pays appartient ce drapeau ?",
-      "image": "/quiz/europe-capitales/eu18.svg",
+      "image": "/quiz/europe-capitales/eu18.png",
       "choices": [
         {
           "text": "La Pologne"
@@ -496,7 +465,7 @@
     {
       "id": "eu23",
       "text": "À quel pays appartient ce drapeau ?",
-      "image": "/quiz/europe-capitales/eu23.svg",
+      "image": "/quiz/europe-capitales/eu23.png",
       "choices": [
         {
           "text": "La Pologne"
@@ -539,37 +508,6 @@
       "seconds": 15
     },
     {
-      "id": "eu25",
-      "text": "Lesquels de ces drapeaux ont trois bandes horizontales ?",
-      "choices": [
-        {
-          "image": "/quiz/europe-capitales/eu25-1.svg"
-        },
-        {
-          "image": "/quiz/europe-capitales/eu25-2.svg"
-        },
-        {
-          "image": "/quiz/europe-capitales/eu25-3.svg"
-        },
-        {
-          "image": "/quiz/europe-capitales/eu25-4.svg"
-        },
-        {
-          "image": "/quiz/europe-capitales/eu25-5.svg"
-        },
-        {
-          "image": "/quiz/europe-capitales/eu25-6.svg"
-        }
-      ],
-      "correct": [
-        2,
-        3,
-        5
-      ],
-      "multiple": true,
-      "seconds": 30
-    },
-    {
       "id": "eu26",
       "text": "Quelle est la capitale de la Norvège ?",
       "choices": [
@@ -594,7 +532,7 @@
     {
       "id": "eu27",
       "text": "À quel pays appartient ce drapeau ?",
-      "image": "/quiz/europe-capitales/eu27.svg",
+      "image": "/quiz/europe-capitales/eu27.png",
       "choices": [
         {
           "text": "L'Italie"
@@ -720,7 +658,7 @@
     {
       "id": "eu32",
       "text": "À quel pays appartient ce drapeau ?",
-      "image": "/quiz/europe-capitales/eu32.svg",
+      "image": "/quiz/europe-capitales/eu32.png",
       "choices": [
         {
           "text": "La Pologne"
@@ -821,7 +759,7 @@
     {
       "id": "eu36",
       "text": "À quel pays appartient ce drapeau ?",
-      "image": "/quiz/europe-capitales/eu36.svg",
+      "image": "/quiz/europe-capitales/eu36.png",
       "choices": [
         {
           "text": "L'Italie"
@@ -888,7 +826,7 @@
     {
       "id": "eu39",
       "text": "À quel pays appartient ce drapeau ?",
-      "image": "/quiz/europe-capitales/eu39.svg",
+      "image": "/quiz/europe-capitales/eu39.png",
       "choices": [
         {
           "text": "La Bulgarie"
@@ -931,30 +869,6 @@
       "seconds": 15
     },
     {
-      "id": "eu41",
-      "text": "Lesquels de ces drapeaux ont des bandes verticales ?",
-      "choices": [
-        {
-          "image": "/quiz/europe-capitales/eu41-1.svg"
-        },
-        {
-          "image": "/quiz/europe-capitales/eu41-2.svg"
-        },
-        {
-          "image": "/quiz/europe-capitales/eu41-3.svg"
-        },
-        {
-          "image": "/quiz/europe-capitales/eu41-4.svg"
-        }
-      ],
-      "correct": [
-        0,
-        3
-      ],
-      "multiple": true,
-      "seconds": 30
-    },
-    {
       "id": "eu42",
       "text": "Quel fleuve traverse Varsovie ?",
       "choices": [
@@ -979,7 +893,7 @@
     {
       "id": "eu43",
       "text": "À quel pays appartient ce drapeau ?",
-      "image": "/quiz/europe-capitales/eu43.svg",
+      "image": "/quiz/europe-capitales/eu43.png",
       "choices": [
         {
           "text": "L'Allemagne"
@@ -1070,7 +984,7 @@
     {
       "id": "eu47",
       "text": "À quel pays appartient ce drapeau ?",
-      "image": "/quiz/europe-capitales/eu47.svg",
+      "image": "/quiz/europe-capitales/eu47.png",
       "choices": [
         {
           "text": "La Norvège"
@@ -1187,7 +1101,7 @@
     {
       "id": "eu52",
       "text": "À quel pays appartient ce drapeau ?",
-      "image": "/quiz/europe-capitales/eu52.svg",
+      "image": "/quiz/europe-capitales/eu52.png",
       "choices": [
         {
           "text": "La Suède"
@@ -1227,37 +1141,6 @@
       "seconds": 12
     },
     {
-      "id": "eu54",
-      "text": "Lesquels de ces drapeaux sont ceux de pays baltes ?",
-      "choices": [
-        {
-          "image": "/quiz/europe-capitales/eu54-1.svg"
-        },
-        {
-          "image": "/quiz/europe-capitales/eu54-2.svg"
-        },
-        {
-          "image": "/quiz/europe-capitales/eu54-3.svg"
-        },
-        {
-          "image": "/quiz/europe-capitales/eu54-4.svg"
-        },
-        {
-          "image": "/quiz/europe-capitales/eu54-5.svg"
-        },
-        {
-          "image": "/quiz/europe-capitales/eu54-6.svg"
-        }
-      ],
-      "correct": [
-        0,
-        3,
-        5
-      ],
-      "multiple": true,
-      "seconds": 30
-    },
-    {
       "id": "eu55",
       "text": "Quelle est la plus grande île de la Méditerranée ?",
       "choices": [
@@ -1279,7 +1162,7 @@
     {
       "id": "eu56",
       "text": "Quel pays a ce drapeau rouge à croix blanche carrée ?",
-      "image": "/quiz/europe-capitales/eu56.svg",
+      "image": "/quiz/europe-capitales/eu56.png",
       "choices": [
         {
           "text": "Le Danemark"
@@ -1369,19 +1252,20 @@
     },
     {
       "id": "eu60",
-      "text": "Lequel de ces drapeaux est celui de l'Italie ?",
+      "text": "À quel pays appartient ce drapeau ?",
+      "image": "/quiz/europe-capitales/eu60.png",
       "choices": [
         {
-          "image": "/quiz/europe-capitales/eu60-1.svg"
+          "text": "La Hongrie"
         },
         {
-          "image": "/quiz/europe-capitales/eu60-2.svg"
+          "text": "L'Italie"
         },
         {
-          "image": "/quiz/europe-capitales/eu60-3.svg"
+          "text": "L'Irlande"
         },
         {
-          "image": "/quiz/europe-capitales/eu60-4.svg"
+          "text": "Le Mexique"
         }
       ],
       "correct": [
@@ -1478,19 +1362,20 @@
     },
     {
       "id": "eu65",
-      "text": "Lequel de ces drapeaux est celui de l'Islande ?",
+      "text": "À quel pays appartient ce drapeau ?",
+      "image": "/quiz/europe-capitales/eu65.png",
       "choices": [
         {
-          "image": "/quiz/europe-capitales/eu65-1.svg"
+          "text": "L'Islande"
         },
         {
-          "image": "/quiz/europe-capitales/eu65-2.svg"
+          "text": "La Norvège"
         },
         {
-          "image": "/quiz/europe-capitales/eu65-3.svg"
+          "text": "Le Danemark"
         },
         {
-          "image": "/quiz/europe-capitales/eu65-4.svg"
+          "text": "La Finlande"
         }
       ],
       "correct": [
@@ -1576,20 +1461,24 @@
     },
     {
       "id": "eu69",
-      "text": "Lequel de ces drapeaux est celui de l'Ukraine ?",
+      "text": "À quel pays appartient ce drapeau ?",
+      "image": "/quiz/europe-capitales/eu69.png",
       "choices": [
         {
-          "image": "/quiz/europe-capitales/eu69-1.svg"
+          "text": "La Suède"
         },
         {
-          "image": "/quiz/europe-capitales/eu69-2.svg"
+          "text": "La Pologne"
         },
         {
-          "image": "/quiz/europe-capitales/eu69-3.svg"
+          "text": "L'Ukraine"
+        },
+        {
+          "text": "Le Kazakhstan"
         }
       ],
       "correct": [
-        0
+        2
       ],
       "seconds": 17
     },
@@ -1692,29 +1581,24 @@
     },
     {
       "id": "eu74",
-      "text": "Lequel de ces drapeaux est celui de l'Estonie ?",
+      "text": "À quel pays appartient ce drapeau ?",
+      "image": "/quiz/europe-capitales/eu74.png",
       "choices": [
         {
-          "image": "/quiz/europe-capitales/eu74-1.svg"
+          "text": "La Lituanie"
         },
         {
-          "image": "/quiz/europe-capitales/eu74-2.svg"
+          "text": "La Lettonie"
         },
         {
-          "image": "/quiz/europe-capitales/eu74-3.svg"
+          "text": "La Finlande"
         },
         {
-          "image": "/quiz/europe-capitales/eu74-4.svg"
-        },
-        {
-          "image": "/quiz/europe-capitales/eu74-5.svg"
-        },
-        {
-          "image": "/quiz/europe-capitales/eu74-6.svg"
+          "text": "L'Estonie"
         }
       ],
       "correct": [
-        2
+        3
       ],
       "seconds": 25
     },

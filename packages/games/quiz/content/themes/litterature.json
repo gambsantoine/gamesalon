@@ -24,7 +24,7 @@
     {
       "id": "li02",
       "text": "Avec quel objet les écrivains d'autrefois écrivaient-ils à l'encre, comme sur l'image ?",
-      "image": "/quiz/litterature/li02.svg",
+      "image": "/quiz/litterature/li02.jpg",
       "choices": [
         {
           "text": "Une plume d'oie"
@@ -127,8 +127,7 @@
     },
     {
       "id": "li07",
-      "text": "Ce pantin au long nez est le héros d'un roman de quel auteur italien ?",
-      "image": "/quiz/litterature/li07.svg",
+      "text": "Quel auteur italien a écrit l'histoire de Pinocchio, le pantin au long nez ?",
       "choices": [
         {
           "text": "Jacob Grimm"
@@ -222,8 +221,7 @@
     },
     {
       "id": "li11",
-      "text": "Quel conte de Perrault met en scène une pantoufle de vair comme celle-ci ?",
-      "image": "/quiz/litterature/li11.svg",
+      "text": "Quel conte de Perrault met en scène une pantoufle de vair ?",
       "choices": [
         {
           "text": "Le Petit Poucet"
@@ -320,16 +318,16 @@
       "text": "Contre quoi Don Quichotte se bat-il dans un célèbre épisode ?",
       "choices": [
         {
-          "image": "/quiz/litterature/c-windmill.svg"
+          "text": "Des moulins à vent"
         },
         {
-          "image": "/quiz/litterature/c-ship.svg"
+          "text": "Des navires"
         },
         {
-          "image": "/quiz/litterature/c-tree.svg"
+          "text": "Des arbres"
         },
         {
-          "image": "/quiz/litterature/c-castle.svg"
+          "text": "Des châteaux"
         }
       ],
       "correct": [
@@ -380,16 +378,16 @@
       "text": "Quelle fleur le Petit Prince soigne-t-il sur sa planète ?",
       "choices": [
         {
-          "image": "/quiz/litterature/c-sunflower.svg"
+          "text": "Un tournesol"
         },
         {
-          "image": "/quiz/litterature/c-rose.svg"
+          "text": "Une rose"
         },
         {
-          "image": "/quiz/litterature/c-tulip.svg"
+          "text": "Une tulipe"
         },
         {
-          "image": "/quiz/litterature/c-daisy.svg"
+          "text": "Une marguerite"
         }
       ],
       "correct": [
@@ -493,8 +491,7 @@
     },
     {
       "id": "li23",
-      "text": "Quelle forme poétique à forme fixe a cette disposition (quatrains puis tercets) ?",
-      "image": "/quiz/litterature/li23.svg",
+      "text": "Quelle forme poétique à forme fixe est composée de deux quatrains suivis de deux tercets ?",
       "choices": [
         {
           "text": "Le haïku"
@@ -580,29 +577,6 @@
       "seconds": 15
     },
     {
-      "id": "li27",
-      "text": "Comment appelle-t-on la bande rouge, à gauche du texte de cette page ?",
-      "image": "/quiz/litterature/li27.svg",
-      "choices": [
-        {
-          "text": "L'index"
-        },
-        {
-          "text": "Le sommaire"
-        },
-        {
-          "text": "La marge"
-        },
-        {
-          "text": "L'épigraphe"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
-    },
-    {
       "id": "li28",
       "text": "Un haïku est un poème de quatre vers.",
       "choices": [
@@ -671,7 +645,7 @@
     {
       "id": "li31",
       "text": "Ces deux masques sont l'emblème de quel art ?",
-      "image": "/quiz/litterature/li31.svg",
+      "image": "/quiz/litterature/li31.jpg",
       "choices": [
         {
           "text": "Le théâtre"
@@ -737,8 +711,7 @@
     },
     {
       "id": "li34",
-      "text": "À quel gentleman-cambrioleur de Maurice Leblanc ces accessoires font-ils penser ?",
-      "image": "/quiz/litterature/li34.svg",
+      "text": "Quel gentleman-cambrioleur est le héros de romans de Maurice Leblanc ?",
       "choices": [
         {
           "text": "Hercule Poirot"
@@ -847,8 +820,7 @@
     },
     {
       "id": "li39",
-      "text": "Quel personnage de Lewis Carroll a pour emblème ce symbole ?",
-      "image": "/quiz/litterature/li39.svg",
+      "text": "Quel personnage de Lewis Carroll crie « Qu'on lui coupe la tête ! » ?",
       "choices": [
         {
           "text": "Le Chat du Cheshire"
@@ -967,13 +939,13 @@
       "text": "Dans « Les Trois Petits Cochons », quelle maison résiste au loup ?",
       "choices": [
         {
-          "image": "/quiz/litterature/c-house-wood.svg"
+          "text": "La maison de bois"
         },
         {
-          "image": "/quiz/litterature/c-house-straw.svg"
+          "text": "La maison de paille"
         },
         {
-          "image": "/quiz/litterature/c-house-brick.svg"
+          "text": "La maison de briques"
         }
       ],
       "correct": [
@@ -1019,7 +991,6 @@
     {
       "id": "li47",
       "text": "Dans quel conte de Perrault une petite clé révèle-t-elle un terrible secret ?",
-      "image": "/quiz/litterature/li47.svg",
       "choices": [
         {
           "text": "Le Petit Poucet"
@@ -1113,8 +1084,8 @@
     },
     {
       "id": "li51",
-      "text": "Quelle héroïne de conte se pique le doigt sur le fuseau d'un rouet comme celui-ci ?",
-      "image": "/quiz/litterature/li51.svg",
+      "text": "Quelle héroïne de conte se pique le doigt sur le fuseau d'un rouet ?",
+      "image": "/quiz/litterature/li51.jpg",
       "choices": [
         {
           "text": "Blanche-Neige"
@@ -1211,8 +1182,7 @@
     },
     {
       "id": "li55",
-      "text": "Dans quelle fable de La Fontaine cet aliment est-il au cœur de l'histoire ?",
-      "image": "/quiz/litterature/li55.svg",
+      "text": "Dans quelle fable de La Fontaine un fromage est-il au cœur de l'histoire ?",
       "choices": [
         {
           "text": "Le Corbeau et le Renard"
@@ -1328,8 +1298,7 @@
     },
     {
       "id": "li60",
-      "text": "Quel roman de Stevenson tourne autour d'une carte comme celle-ci ?",
-      "image": "/quiz/litterature/li60.svg",
+      "text": "Quel roman de Stevenson raconte la chasse à un trésor grâce à une carte ?",
       "choices": [
         {
           "text": "Le Tour du monde en 80 jours"
@@ -1396,7 +1365,6 @@
     {
       "id": "li63",
       "text": "Qui est le capitaine du Nautilus, sous-marin des romans de Jules Verne ?",
-      "image": "/quiz/litterature/li63.svg",
       "choices": [
         {
           "text": "Le capitaine Achab"
@@ -1487,8 +1455,8 @@
     },
     {
       "id": "li67",
-      "text": "Quel romancier américain a écrit l'histoire de ce cétacé blanc, poursuivi par Achab ?",
-      "image": "/quiz/litterature/li67.svg",
+      "text": "Quel romancier américain a écrit l'histoire du cachalot blanc Moby Dick, poursuivi par Achab ?",
+      "image": "/quiz/litterature/li67.jpg",
       "choices": [
         {
           "text": "Mark Twain"
@@ -1607,22 +1575,22 @@
       "text": "Lesquels de ces objets apparaissent dans « Cendrillon » ?",
       "choices": [
         {
-          "image": "/quiz/litterature/c-apple.svg"
+          "text": "Une pomme"
         },
         {
-          "image": "/quiz/litterature/c-pumpkin.svg"
+          "text": "Une citrouille"
         },
         {
-          "image": "/quiz/litterature/c-mirror.svg"
+          "text": "Un miroir"
         },
         {
-          "image": "/quiz/litterature/c-slipper.svg"
+          "text": "Une pantoufle"
         },
         {
-          "image": "/quiz/litterature/c-rouet.svg"
+          "text": "Un rouet"
         },
         {
-          "image": "/quiz/litterature/c-clock.svg"
+          "text": "Une horloge"
         }
       ],
       "correct": [
@@ -1718,16 +1686,16 @@
       "text": "Lesquels de ces objets servent à écrire ou à dessiner ?",
       "choices": [
         {
-          "image": "/quiz/litterature/c-scissors.svg"
+          "text": "Des ciseaux"
         },
         {
-          "image": "/quiz/litterature/c-hammer.svg"
+          "text": "Un marteau"
         },
         {
-          "image": "/quiz/litterature/c-quill.svg"
+          "text": "Une plume"
         },
         {
-          "image": "/quiz/litterature/c-pencil.svg"
+          "text": "Un crayon"
         }
       ],
       "correct": [
