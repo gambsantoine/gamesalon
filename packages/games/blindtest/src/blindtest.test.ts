@@ -293,3 +293,22 @@ describe("blindtest : saut automatique et refrain", () => {
     expect(validateTrack({ ...t, chorus: -1 })).toContain("chorus >= 0");
   });
 });
+
+describe("blindtest : attente du son (waitAudio)", () => {
+  const ready = (s: BlindState, index: number, now: number) => run(s, ev("timer", "ready", undefined, { index }), now);
+  it("le premier morceau attend le son, avec au moins le décompte « Écoute ! »", () => {
+    const s = init({ waitAudio: true });
+    expect((g.view(s, "display") as { loading: boolean }).loading).toBe(true);
+    const early = ready(s, 0, 2000).state;
+    expect(early).toMatchObject({ phase: "intro", endsAt: 1000 + INTRO_MS });
+    expect(ready(s, 0, 20_000).state).toMatchObject({ phase: "listen", startedAt: 20_000 });
+  });
+  it("le morceau suivant démarre tout de suite s'il est prêt, sinon il attend", () => {
+    const start = ready(init({ waitAudio: true, count: 2 }), 0, 20_000).state;
+    const revealed = run(start, ev("host", "skip"), 21_000).state;
+    expect(run(ready(revealed, 1, 21_500).state, ev("host", "next"), 22_000).state).toMatchObject({ index: 1, phase: "listen" });
+    const waiting = run(revealed, ev("host", "next"), 22_000).state;
+    expect(waiting).toMatchObject({ index: 1, phase: "intro" });
+    expect(ready(waiting, 1, 25_000).state).toMatchObject({ phase: "listen", startedAt: 25_000 });
+  });
+});

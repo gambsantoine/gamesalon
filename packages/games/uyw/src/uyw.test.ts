@@ -325,3 +325,12 @@ describe("uyw : manches, hôte, reprise", () => {
     expect(g.resume!(run(r, ev("host", "end")).state, ctx(5000))).toEqual([]);
   });
 });
+
+describe("uyw : hôte qui joue", () => {
+  it("l'hôte-joueur (rôle « host ») reçoit ses amorces", () => {
+    const players = ["a", "b", "c"].map((id) => ({ playerId: id, pseudo: id, avatar: "x" }));
+    const s = g.initialState(undefined, players, { now: 0, random: Math.random });
+    expect((g.view(s, "host", "a") as { tasks?: unknown[] }).tasks?.length).toBeGreaterThan(0);
+    expect((g.view(s, "display") as { tasks?: unknown[] }).tasks).toBeUndefined();
+  });
+});

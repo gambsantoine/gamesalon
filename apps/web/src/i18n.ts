@@ -133,6 +133,8 @@ export const tb = {
   track: "Morceau",
   listen: "Écoute !",
   listenSub: "Le morceau démarre dans",
+  loading: "Chargement du morceau…",
+  loadingSub: "Le chrono démarrera dès que le son sera prêt.",
   listening: "Écoute en cours…",
   listenOnScreen: "Écoute le morceau sur l’écran principal.",
   listenHere: "Écoute le morceau sur ton écran.",

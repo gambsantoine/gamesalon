@@ -72,6 +72,9 @@ function pick(bank: string[], used: string[], random: () => number): { question:
   return { question, used: fresh.length > 0 ? [...used, question] : [question] };
 }
 
+/** En Spicy, on peut aussi voter pour soi ; en Kids et Normal, seulement pour les autres. */
+const selfVote = (s: WhoState) => s.mode === "spicy";
+
 const voteTimer = (s: WhoState): Effect[] => (s.endsAt > 0 ? [{ type: "timer", id: voteId(s.index), endsAt: s.endsAt }] : []);
 
 function openQuestion(s: WhoState, ctx: Ctx, index: number): { state: WhoState; effects: Effect[] } {
@@ -135,7 +138,7 @@ export const whoIsMostGame: GameModule<WhoConfig | undefined, WhoState> = {
       if (state.phase !== "vote" || !pid || !state.players.includes(pid)) return none;
       if (event.name === "vote") {
         const target = (event.data as { target?: unknown } | undefined)?.target;
-        if (typeof target !== "string" || !state.players.includes(target) || target === pid || state.votes[pid] !== undefined) return none;
+        if (typeof target !== "string" || !state.players.includes(target) || (target === pid && !selfVote(state)) || state.votes[pid] !== undefined) return none;
         const votes = { ...state.votes, [pid]: target };
         const next = { ...state, votes };
         return Object.keys(votes).length >= state.players.length ? closeVote(next, ctx) : { state: next, effects: [] };
@@ -164,12 +167,13 @@ export const whoIsMostGame: GameModule<WhoConfig | undefined, WhoState> = {
       phase: state.phase, index: state.index, mode: state.mode, question: state.question,
       startedAt: state.startedAt, endsAt: state.endsAt, voteSeconds: state.voteSeconds,
       allowSkip: state.allowSkip, skips: state.skips.length, voted: Object.keys(state.votes).length, total: state.players.length,
-      candidates: state.players,
+      candidates: state.players, selfVote: selfVote(state),
       ...(state.phase === "results" ? { top: state.top } : {}),
     };
-    if (role === "player") {
+    // L'hôte qui joue reçoit le rôle « host » : il vote comme les autres.
+    if (role !== "display" && playerId && state.players.includes(playerId)) {
       // Chacun ne voit que son propre vote ; jamais celui des autres.
-      return { ...base, iVoted: !!playerId && state.votes[playerId] !== undefined, myVote: playerId ? state.votes[playerId] ?? null : null, iSkipped: !!playerId && state.skips.includes(playerId) };
+      return { ...base, iVoted: state.votes[playerId] !== undefined, myVote: state.votes[playerId] ?? null, iSkipped: state.skips.includes(playerId) };
     }
     // Écran principal et hôte : qui a voté (pas pour qui).
     return { ...base, votedIds: Object.keys(state.votes) };

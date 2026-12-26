@@ -32,6 +32,11 @@ Ordre de lecture : fichier local `<DATA_DIR>/music/<id>.m4a` → flux direct yt-
 6. **SFD** (Claude Doc `https://claude.ai/artifact/SBoSA2oNbzWynEobmsZ18o`, slug `cbf6851e-72d1-4c69-8ae8-ed0abab819e4`, rev 115) : à mettre à jour (quiz 15 questions, blind test YouTube/format JSON/saut auto/refrain, whoismost, uyw, layout selon la taille d'écran).
 7. Anciens points : réimporter l'egg Pterodactyl (mise à jour auto) ; couleurs en dur dans `display.tsx`/`room-ui.tsx` ; `SoundToggle` minuscule en 4K ; sons jamais écoutés par un humain ; iPhone/Safari non testés ; tablette portrait : grand vide entre titre et cartes.
 
+## Correctifs du 27/12/2026
+- Blind test : YouTube bloque le client par défaut (« not a bot ») → clients `default,web_embedded,web_music`, format 18 en secours, puis extrait iTunes ; le chrono attend que le son soit prêt (`waitAudio` / évènement `ready`).
+- Hôte-joueur : `view` reçoit le rôle « host » (pas « player ») ; tester `role !== "display" && players.includes(playerId)` dans tout nouveau jeu.
+- TV `uyw` / `whoismost` : cadre commun `apps/web/src/Stage.tsx`. Spicy : vote pour soi autorisé. QR code agrandi.
+
 ## Points d'attention techniques
 - Layout par taille d'appareil : `WIDE_QUERY = "(min-width: 768px) and (min-height: 421px)"` ; téléphone = unité fluide `--u` ; grand écran = helpers `u(n)`/`fz(n)` de `display.tsx`.
 - Un jeu = `GameModule` pur (`packages/core/src/game.ts`) : `initialState/start/resume/reduce/view/isFinished/scores` ; la `view` ne doit jamais fuiter ce que le rôle n'a pas le droit de voir ; ne pas appeler `ctx.random` deux fois pour un même changement d'état.

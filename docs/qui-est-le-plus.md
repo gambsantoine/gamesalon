@@ -11,7 +11,7 @@ Une question est posée au groupe ; chaque joueur vote **anonymement** pour la p
 Choix du mode → affichage d'une question → chaque joueur vote → clôture (tous ont voté **ou** temps écoulé) → calcul des votes par joueur → **Top 3** → révélation → « Continuer ? » (oui : question suivante, non : fin de partie).
 
 ### Règles essentielles
-- Vote anonyme ; **un seul vote** par joueur et par question ; **jamais pour soi-même**.
+- Vote anonyme ; **un seul vote** par joueur et par question ; jamais pour soi-même en Kids et Normal ; **en Spicy on peut voter pour tout le monde, soi compris**.
 - Aucun joueur ne voit les votes individuels (même après) : on n'affiche que le nombre de votes reçus.
 - Résultats : **Top 3 uniquement** (rang, joueur, nombre de votes) ; ex æquo = même rang ; les autres joueurs ne sont pas affichés ; révélation simultanée pour tous.
 - Option « passer la question » (activable) ; une question validée = tous ont voté ou temps imparti écoulé.

@@ -2,7 +2,7 @@ import { execFile } from "node:child_process";
 import { chmod, mkdir, readdir, rename, stat, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { promisify } from "node:util";
-import { forgetYoutube, resolveYoutube } from "./devyt.js";
+import { forgetYoutube, resolveYoutube, YT_CLIENT_ARGS } from "./devyt.js";
 
 /**
  * Bibliothèque de musique du blind test pour les sources `{ type: "youtube", id }` :
@@ -25,7 +25,9 @@ export type YtMode = "auto" | "stream" | "download";
 export class YtLibraryError extends Error { constructor(readonly code: string, message?: string) { super(message ?? code); } }
 
 export const YT_ID = /^[\w-]{11}$/;
-export const MUSIC_EXT = /\.(m4a|mp3|ogg|opus|webm)$/i;
+export const MUSIC_EXT = /\.(m4a|mp3|ogg|opus|webm|mp4)$/i;
+/** YouTube change souvent : le binaire téléchargé par le serveur est renouvelé au-delà de cet âge. */
+const BIN_MAX_AGE_MS = 3 * 24 * 60 * 60 * 1000;
 
 export interface YtLibraryOptions {
   musicDir: string;
@@ -139,8 +141,8 @@ export class YoutubeLibrary {
     await mkdir(this.musicDir, { recursive: true });
     try {
       await this.exec(bin, [
-        "--no-playlist", "--no-warnings", "--no-progress", "--js-runtimes", "node",
-        "-f", "bestaudio[ext=m4a]/bestaudio", "-o", join(this.musicDir, `${id}.%(ext)s`),
+        "--no-playlist", "--no-warnings", "--no-progress", ...YT_CLIENT_ARGS,
+        "-f", "bestaudio[ext=m4a]/bestaudio/18/worst[acodec!=none]", "-o", join(this.musicDir, `${id}.%(ext)s`),
         `https://www.youtube.com/watch?v=${id}`,
       ], { timeout: this.timeoutMs, maxBuffer: 10 * 1024 * 1024 });
     } catch (e) {
@@ -161,7 +163,12 @@ export class YoutubeLibrary {
     if (this.forcedBin) return this.forcedBin;
     try { await this.exec("yt-dlp", ["--version"], { timeout: 10_000 }); return "yt-dlp"; } catch { /* pas dans le PATH */ }
     const local = join(this.binDir, "yt-dlp");
-    if ((await stat(local).catch(() => null))?.isFile()) return local;
+    const have = await stat(local).catch(() => null);
+    if (have?.isFile() && Date.now() - have.mtimeMs < BIN_MAX_AGE_MS) return local;
+    // Trop ancien : on le renouvelle ; si le renouvellement échoue, l'ancien reste utilisé.
+    try { return await this.fetchBinary(local); } catch (e) { if (have?.isFile()) return local; throw e; }
+  }
+  private async fetchBinary(local: string): Promise<string> {
     if (this.platform !== "linux" && this.platform !== "darwin") throw new YtLibraryError("ytdlp_missing", "yt-dlp introuvable : installez-le ou définissez SALON_YTDLP");
     const asset = this.platform === "darwin" ? "yt-dlp_macos" : this.arch === "arm64" ? "yt-dlp_linux_aarch64" : "yt-dlp_linux";
     let res: Response;

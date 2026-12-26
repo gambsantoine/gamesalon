@@ -294,6 +294,8 @@ export const uywGame: GameModule<UywConfig | undefined, UywState> = {
   },
 
   view(state, role: Role, playerId?: string) {
+    // L'hôte qui joue reçoit le rôle « host » : il doit voir ses amorces et pouvoir voter comme les autres.
+    const playing = role !== "display" && !!playerId && state.players.includes(playerId);
     const base = {
       phase: state.phase, round: state.round, rounds: state.rounds, startedAt: state.startedAt, endsAt: state.endsAt,
       writeSeconds: state.writeSeconds, maxLen: MAX_ANSWER, totals: state.points, players: state.players,
@@ -303,10 +305,10 @@ export const uywGame: GameModule<UywConfig | undefined, UywState> = {
       const expected = state.duels.length * 2;
       const given = state.duels.reduce((n, d) => n + Object.keys(d.answers).length, 0);
       const common = { ...base, expected, given, doneIds: finishedIds };
-      if (role !== "player") return common;
+      if (!playing) return common;
       // Un joueur ne voit que ses propres amorces et ses propres réponses.
-      const tasks = state.duels.flatMap((d, i) => (playerId && d.authors.includes(playerId) ? [{ duel: i, prompt: d.prompt, mine: d.answers[playerId] ?? null, generated: !!d.generated[playerId] }] : []));
-      return { ...common, tasks, rejected: playerId ? state.rejected[playerId] ?? null : null };
+      const tasks = state.duels.flatMap((d, i) => (d.authors.includes(playerId!) ? [{ duel: i, prompt: d.prompt, mine: d.answers[playerId] ?? null, generated: !!d.generated[playerId] }] : []));
+      return { ...common, tasks, rejected: state.rejected[playerId!] ?? null };
     }
     if (state.phase === "vote" || state.phase === "reveal") {
       const idx = state.queue[state.pos]!;
@@ -315,8 +317,7 @@ export const uywGame: GameModule<UywConfig | undefined, UywState> = {
       if (state.phase === "vote") {
         // Réponses anonymes (A / B) : ni auteurs, ni votes de personne.
         const answers = d.authors.map((a) => d.answers[a]!);
-        const mine = role === "player" && playerId ? d.authors.includes(playerId) : false;
-        if (role === "player") return { ...head, answers, isAuthor: mine, iVoted: !!playerId && d.votes[playerId] !== undefined, myChoice: playerId ? d.votes[playerId] ?? null : null };
+        if (playing) return { ...head, answers, isAuthor: d.authors.includes(playerId!), iVoted: d.votes[playerId!] !== undefined, myChoice: d.votes[playerId!] ?? null };
         return { ...head, answers, votedIds: Object.keys(d.votes) };
       }
       const counts = [0, 1].map((k) => Object.values(d.votes).filter((v) => v === k).length);

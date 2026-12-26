@@ -67,13 +67,21 @@ describe("bibliothèque musicale YouTube", () => {
     expect(await relay2.resolve({ type: "youtube", id: ID }, { title: "t", artist: "a" })).toMatchObject({ kind: "file", target: join(d.musicDir, `${ID}.m4a`) });
   });
 
-  it("mode auto : flux direct d'abord ; s'il est refusé, téléchargement en dernier recours", async () => {
+  it("mode auto : flux refusé (YouTube bloque) : l'extrait iTunes du même morceau prend le relais, sans télécharger", async () => {
+    const refused = { mode: "auto" as const, find: async () => null, ensure: async (): Promise<string> => { throw new Error("ne doit pas télécharger"); }, stream: async (): Promise<never> => { throw new YtLibraryError("resolve_failed", "bot"); }, forget: () => {} };
+    const fetchItunes = (async () => new Response(JSON.stringify({ results: [{ trackName: "Bohemian Rhapsody", artistName: "Queen", previewUrl: "https://audio-ssl.itunes.apple.com/a.m4a" }] }))) as typeof fetch;
+    const relay = new AudioRelay({ youtube: refused, fetch: fetchItunes });
+    expect(await relay.resolve({ type: "youtube", id: ID }, { title: "Bohemian Rhapsody", artist: "Queen" })).toMatchObject({ kind: "remote", target: "https://audio-ssl.itunes.apple.com/a.m4a", origin: "itunes" });
+  });
+
+  it("mode auto : flux direct d'abord ; s'il est refusé et qu'iTunes n'a rien, téléchargement en dernier recours", async () => {
     const d = dirs();
     const calls: string[] = [];
     const lib = new YoutubeLibrary({ ...d, bin: "yt-dlp", exec: fakeDownload([]) });
     const ok = { stream: async () => { calls.push("stream"); return { url: "https://rr1---sn-x.googlevideo.com/v", headers: {} }; } };
     const refused = { stream: async (): Promise<never> => { calls.push("stream-refusé"); throw new YtLibraryError("resolve_failed", "403"); } };
-    const mk = (s: typeof ok | typeof refused) => new AudioRelay({ youtube: { mode: "auto", find: (id) => lib.find(id), ensure: (id) => { calls.push("download"); return lib.ensure(id); }, forget: () => {}, ...s } });
+    const noItunes = (async () => new Response(JSON.stringify({ results: [] }))) as typeof fetch;
+    const mk = (s: typeof ok | typeof refused) => new AudioRelay({ fetch: noItunes, youtube: { mode: "auto", find: (id) => lib.find(id), ensure: (id) => { calls.push("download"); return lib.ensure(id); }, forget: () => {}, ...s } });
     expect(await mk(ok).resolve({ type: "youtube", id: ID }, { title: "t", artist: "a" })).toMatchObject({ kind: "remote" });
     expect(calls).toEqual(["stream"]);
     calls.length = 0;

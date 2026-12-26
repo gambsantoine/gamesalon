@@ -35,7 +35,7 @@ const pidOf = (deviceId: string) => createHash("sha256").update(deviceId).digest
 function sanitizeOptions(o: unknown): unknown {
   if (!o || typeof o !== "object" || Array.isArray(o)) return undefined;
   // `selfPlay` et `tokenSeed` (blind test) ne viennent jamais d'un client : le serveur les pose lui-même au lancement.
-  const { themes: _ignored, prompts: _p, selfPlay: _s, tokenSeed: _t, ...rest } = o as Record<string, unknown>;
+  const { themes: _ignored, prompts: _p, selfPlay: _s, tokenSeed: _t, waitAudio: _w, ...rest } = o as Record<string, unknown>;
   return rest;
 }
 
@@ -244,12 +244,20 @@ export function createApp(opts: AppOptions) {
       const token = st.tokens[u.index]!;
       if (watched.has(token) || (u.index === st.index && st.phase !== "intro" && st.phase !== "listen")) continue;
       watched.add(token);
-      relay.resolve(u.source, { title: u.title, artist: u.artist }).catch(() => {
+      relay.resolve(u.source, { title: u.title, artist: u.artist }).then(() => markReady(roomId, token), () => {
         // Échec : si ce morceau est devenu le morceau en cours entre-temps, on le saute ; sinon on retentera quand ce sera son tour.
         watched.delete(token);
         skipUnavailable(roomId, token);
       });
     }
+  }
+
+  /** Le son de ce morceau est prêt : le jeu peut lancer son chrono. */
+  function markReady(roomId: string, token: string) {
+    const st = rooms.activeGames("blindtest").find((x) => x.roomId === roomId)?.state as BlindState | undefined;
+    const index = st?.tokens.indexOf(token) ?? -1;
+    if (index < 0) return;
+    try { runEffects(roomId, rooms.dispatch(roomId, "timer", undefined, "ready", { index })); broadcast(roomId); } catch { /* room fermée */ }
   }
 
   function runEffects(roomId: string, effects: Effect[]) {
@@ -446,7 +454,7 @@ export function createApp(opts: AppOptions) {
         cancelRoomTimers(roomId);
         let options = sanitizeOptions(msg.options);
         // Blind test : jetons forts et audio sur chaque écran en distanciel, décidés par le serveur seul.
-        if (msg.game === "blindtest") options = { ...(options as object | undefined), selfPlay: rooms.modeOf(roomId) === "distance", tokenSeed: randomBytes(180).toString("hex") };
+        if (msg.game === "blindtest") options = { ...(options as object | undefined), selfPlay: rooms.modeOf(roomId) === "distance", tokenSeed: randomBytes(180).toString("hex"), waitAudio: true };
         runEffects(roomId, rooms.startGame(roomId, needPlayer(), msg.game, options));
         break;
       }

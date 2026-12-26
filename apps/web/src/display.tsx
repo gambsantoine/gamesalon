@@ -10,7 +10,7 @@ import { GameView } from "./pages/GameView";
 import { Timer } from "./Timer";
 import { useQuizSounds } from "./sound";
 /** Reste monté pendant toute la partie (y compris les résultats) : joue les sons du quiz sur l'écran principal. */
-function SoundDriver({ view }: { view: RoomView }) { useQuizSounds(view, true); return <SoundUnlock />; }
+function SoundDriver({ view }: { view: RoomView }) { useQuizSounds(view, true); return view.game?.id === "blindtest" ? null : <SoundUnlock />; } // blind test : son activé par le bouton de l’écran (un seul bouton)
 import { ConfirmModal } from "./Modal";
 import { BLIND_THEMES } from "@salon/game-blindtest/meta";
 import { blindStatus } from "./pages/BlindTestView";
@@ -70,11 +70,11 @@ const chipRoom = (size: number, pad: [number, number] = [6, 16]): CSSProperties 
 /** En-tête « Rejoins sur … avec le code » + tuiles du code + QR (HostLobby / TvLobby) : compact et centré. */
 function JoinHeader({ view }: { view: RoomView }) {
   const tv = useTv();
-  const qr = useQr(`${location.origin}/play/${view.code}`, 400);
+  const qr = useQr(`${location.origin}/play/${view.code}`, 600);
   const hk = !tv && innerWidth >= 1600 ? 0.86 : 1; // la planche Fhd garde le bandeau ≈ 15 % plus petit que l'échelle du reste
   const z0 = tv
-    ? { r: 24, pad: [8, 14, 8, 22], gap: 18, p1: 18, p2: 15, m2: 2, tw: 44, th: 56, tr: 12, tf: 38, tg: 6, q: 64, qr: 10, qp: 4 }
-    : { r: 28, pad: [12, 20, 12, 28], gap: 28, p1: 20, p2: 16, m2: 4, tw: 56, th: 70, tr: 14, tf: 48, tg: 10, q: 80, qr: 14, qp: 5 };
+    ? { r: 24, pad: [8, 14, 8, 22], gap: 18, p1: 18, p2: 15, m2: 2, tw: 44, th: 56, tr: 12, tf: 38, tg: 6, q: 176, qr: 16, qp: 8 }
+    : { r: 28, pad: [12, 20, 12, 28], gap: 28, p1: 20, p2: 16, m2: 4, tw: 56, th: 70, tr: 14, tf: 48, tg: 10, q: 200, qr: 18, qp: 9 };
   const z = { ...z0, r: z0.r * hk, pad: z0.pad.map((n) => n * hk), gap: z0.gap * hk, p1: z0.p1 * hk, p2: z0.p2 * hk, tw: z0.tw * hk, th: z0.th * hk, tr: z0.tr * hk, tf: z0.tf * hk, tg: z0.tg * hk, q: z0.q * hk };
   return (
     <header style={{ alignSelf: "center", maxWidth: "100%", boxSizing: "border-box", display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "center", gap: u(z.gap), background: "#1B1540", borderRadius: u(z.r), padding: z.pad.map((n) => u(n)).join(" "), flex: "none" }}>
@@ -88,7 +88,7 @@ function JoinHeader({ view }: { view: RoomView }) {
           <span key={i} aria-hidden style={{ ...display, display: "flex", alignItems: "center", justifyContent: "center", width: `max(30px, ${u(z.tw)})`, height: `max(40px, ${u(z.th)})`, borderRadius: u(z.tr), background: "#C6FF3D", color: "#0F0B24", fontSize: `max(26px, ${u(z.tf)})`, fontWeight: 800 }}>{c}</span>
         ))}
       </p>
-      {qr && <img src={qr} alt={`QR code de la room ${view.code}`} style={{ width: u(z.q), height: u(z.q), flex: "none", background: "#fff", borderRadius: u(z.qr), padding: u(z.qp), boxSizing: "border-box", imageRendering: "pixelated" }} />}
+      {qr && <img src={qr} alt={`QR code de la room ${view.code}`} style={{ width: `max(96px, ${u(z.q)})`, height: `max(96px, ${u(z.q)})`, flex: "none", background: "#fff", borderRadius: u(z.qr), padding: u(z.qp), boxSizing: "border-box", imageRendering: "pixelated" }} />}
     </header>
   );
 }
@@ -360,6 +360,13 @@ function StageResults({ view }: { view: RoomView }) {
   const wTotal = Math.max(130, maxTotal * 21 + 48), wLocal = Math.max(150, maxLocal * 17 + 56);
   const slim = cols >= 3; // colonnes étroites : on garde rang, joueur, total
   const chunks = Array.from({ length: cols }, (_, c) => rows.slice(c * perCol, (c + 1) * perCol));
+  // « Qui est le plus… ? » ne compte pas de points : pas de classement à zéro.
+  if (view.game?.id === "whoismost") return (
+    <div style={{ flex: 1, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: u(20), textAlign: "center" }}>
+      <h1 style={{ ...display, margin: 0, fontSize: fz(72), fontWeight: 800 }}>Partie terminée</h1>
+      <p style={{ margin: 0, fontSize: fz(30), color: "#C4BCEE" }}>L’hôte peut relancer un jeu depuis son écran.</p>
+    </div>
+  );
   return (
     <div style={{ flex: 1, minHeight: 0, display: "grid", gridTemplateColumns: many ? "minmax(0,1fr)" : `minmax(0,1fr) minmax(0,${u(tv ? 500 : 560)})`, gap: u(16) }}>
       <div style={{ minWidth: 0, minHeight: 0, display: "flex", flexDirection: "column", gap: u(2) }}>
@@ -489,6 +496,7 @@ function Choosing({ view }: { view: RoomView }) {
   const games = [
     { id: "quiz", name: "Quiz", desc: "Des questions par thème, le plus rapide marque.", bg: "#5B3FD6", fg: "#fff", chip: "rgba(255,255,255,.2)", icon: "M9 9a3 3 0 1 1 4.5 2.6c-1 .6-1.5 1.2-1.5 2.4M12 18h.01" },
     { id: "blindtest", name: "Blind test", desc: "Retrouve le titre et l’artiste avant les autres.", bg: "#FF5C9D", fg: "#0F0B24", chip: "rgba(15,11,36,.15)", icon: "M9 18V6l10-2v12M6.5 15.5a2.5 2.5 0 1 0 .01 0M16.5 13.5a2.5 2.5 0 1 0 .01 0" },
+    { id: "whoismost", name: "Qui est le plus…", desc: "Le groupe désigne le joueur qui colle le mieux.", bg: "#FFB43D", fg: "#0F0B24", chip: "rgba(15,11,36,.15)", icon: "M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM3 19c0-3 2-5 5-5s5 2 5 5M13 15c3-2 8-1 8 4" },
     { id: "uyw", name: "Use Your Words", desc: "Écris ta réponse la plus drôle, le groupe vote.", bg: "#3DDCFF", fg: "#0F0B24", chip: "rgba(15,11,36,.15)", icon: "M4 5h16v11H10l-5 4v-4H4z" },
   ];
   const selId = view.selectedGame && view.selectedGame !== "demo" ? view.selectedGame : "quiz"; // la démo n'est jamais présélectionnée
@@ -524,7 +532,7 @@ function Choosing({ view }: { view: RoomView }) {
             {games.map((g) => {
               const sel = selId === g.id;
               return (
-                <li key={g.id} style={{ position: "relative", boxSizing: "border-box", borderRadius: u(32), padding: `${u(22)} ${u(26)}`, display: "flex", alignItems: "center", gap: u(20), background: g.bg, color: g.fg, gridColumn: g.id === "uyw" ? "1 / -1" : undefined, boxShadow: sel ? "0 0 0 5px #C6FF3D" : "none", minHeight: 0, overflow: "hidden" }}>
+                <li key={g.id} style={{ position: "relative", boxSizing: "border-box", borderRadius: u(32), padding: `${u(22)} ${u(26)}`, display: "flex", alignItems: "center", gap: u(20), background: g.bg, color: g.fg, boxShadow: sel ? "0 0 0 5px #C6FF3D" : "none", minHeight: 0, overflow: "hidden" }}>
                   <span aria-hidden style={{ width: u(60), height: u(60), minWidth: 36, minHeight: 36, borderRadius: "50%", background: g.chip, display: "flex", alignItems: "center", justifyContent: "center", flex: "none" }}>
                     <svg viewBox="0 0 24 24" fill="none" stroke={g.fg} strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" style={{ width: u(34), height: u(34), minWidth: 18, minHeight: 18 }}><path d={g.icon} /></svg>
                   </span>
@@ -602,7 +610,7 @@ export function StageRoom({ view, status, children }: { view: RoomView; status: 
     return () => removeEventListener("resize", on);
   }, []);
   let left: ReactNode;
-  if (view.phase === "playing" && blind) left = (view.game?.view as { phase?: string } | undefined)?.phase === "reveal" ? "Extrait suivant : l’hôte décide" : blindStatus(view);
+  if (view.phase === "playing" && blind) left = blindStatus(view);
   else if (view.phase === "playing" && view.game?.id === "whoismost") left = whoStatus(view);
   else if (view.phase === "playing" && view.game?.id === "uyw") left = uywStatus(view);
   else if (view.phase === "playing" && quiz && g) {
@@ -612,7 +620,7 @@ export function StageRoom({ view, status, children }: { view: RoomView; status: 
   else if (view.phase === "playing") left = view.selectedGame ? gameLabel(view.selectedGame) : "";
   else left = view.selectedGame ? `Jeu choisi : ${gameLabel(view.selectedGame)}` : t.waitingForChoice;
   const bphase = blind ? (view.game?.view as { phase?: string } | undefined)?.phase : undefined;
-  const tvQuizPlaying = tv && view.phase === "playing" && ((quiz && !!g) || (blind && bphase !== "reveal")); // TvJeu / TvBtEcoute : pas de barre du bas
+  const tvQuizPlaying = tv && view.phase === "playing" && (view.game?.id === "uyw" || view.game?.id === "whoismost" || (quiz && !!g) || (blind && bphase !== "reveal")); // TvJeu / TvBtEcoute : pas de barre du bas
   return (
     <ScaleCtx.Provider value={tv}>
       <main className={tv ? undefined : "u-host"} style={{ height: "100dvh", width: "100%", boxSizing: "border-box", display: "flex", flexDirection: "column", gap: u(16), overflow: "hidden", background: "#0F0B24", color: "#F6F3FF",
