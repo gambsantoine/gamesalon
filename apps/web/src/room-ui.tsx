@@ -9,9 +9,9 @@ import { GameView } from "./pages/GameView";
 import { StageRoom, fz, gameLabel, quizThemeRows, u, useChoosing, type ThemeItem } from "./display";
 import { ConfirmModal, useDialog } from "./Modal";
 import { QuizHostControls, QuizSetup, QuizSettings, quizStatus, tq, useQuizOptions, type QuizViewData } from "./pages/QuizView";
-import { WhoHostControls } from "./pages/WhoIsMostView";
+import { WhoHostControls, WhoSetup, useWhoOptions } from "./pages/WhoIsMostView";
 import { BlindHostControls, BlindSetup, blindStatus, blindThemeCount, blindThemeLabel, useBlindOptions } from "./pages/BlindTestView";
-import { t, tb } from "./i18n";
+import { t, tb, tw } from "./i18n";
 
 export { gameLabel };
 const fmt = (s: string, game: string) => s.replace("{game}", gameLabel(game));
@@ -260,12 +260,13 @@ function HostWizard({ view, quiz, onClose, phone }: { view: RoomView; quiz: Retu
   const [pick, setPick] = useState(view.selectedGame && view.selectedGame !== "demo" ? view.selectedGame : "quiz");
   const box = useDialog<HTMLElement>(onClose);
   const blind = useBlindOptions();
-  const isBlind = pick === "blindtest";
+  const who = useWhoOptions();
+  const isBlind = pick === "blindtest", isWho = pick === "whoismost";
   const skipClear = useChoosing(step === 1 ? "game" : "theme", isBlind ? `bt:${blind.themeId}` : quiz.themeId);
   const launch = () => {
     skipClear.current = true;
     conn.send({ t: "host.select", game: pick });
-    conn.send({ t: "host.start", game: pick, options: pick === "quiz" ? quiz.options : isBlind ? blind.options : { rounds: 3 } });
+    conn.send({ t: "host.start", game: pick, options: pick === "quiz" ? quiz.options : isBlind ? blind.options : isWho ? who.options : { rounds: 3 } });
     onClose();
   };
   const stepChip = (n: 1 | 2, label: string) => (
@@ -287,7 +288,7 @@ function HostWizard({ view, quiz, onClose, phone }: { view: RoomView; quiz: Retu
                 <button key={g} type="button" aria-pressed={pick === g} onClick={() => setPick(g)}
                   className={`grid gap-1 rounded-[28px] bg-card px-6 py-5 text-left ${pick === g ? "ring-[3px] ring-lime" : ""}`}>
                   <span className="font-display text-[1.75rem] font-extrabold">{gameLabel(g)}</span>
-                  <span className="text-[17px] text-soft">{g === "quiz" ? "Questions à choix, vite et juste." : g === "blindtest" ? tb.gameDescShort : "Teste le buzzer sur vos téléphones."}</span>
+                  <span className="text-[17px] text-soft">{g === "quiz" ? "Questions à choix, vite et juste." : g === "blindtest" ? tb.gameDescShort : g === "whoismost" ? tw.gameDescShort : "Teste le buzzer sur vos téléphones."}</span>
                 </button>
               ))}
               {soon.map(([n, d]) => (
@@ -298,16 +299,16 @@ function HostWizard({ view, quiz, onClose, phone }: { view: RoomView; quiz: Retu
             </div>
             <div className="flex flex-wrap justify-between gap-3">
               <button type="button" onClick={onClose} className="btn-ghost px-7 text-lg">‹ Retour</button>
-              <button type="button" disabled={!pick} onClick={() => (pick === "quiz" || isBlind ? setStep(2) : launch())} className="btn-lime px-10 py-3 text-[1.4rem]">{pick === "quiz" || isBlind ? `Sélectionner ${gameLabel(pick)}` : `Lancer ${gameLabel(pick)} ›`}</button>
+              <button type="button" disabled={!pick} onClick={() => (pick === "quiz" || isBlind || isWho ? setStep(2) : launch())} className="btn-lime px-10 py-3 text-[1.4rem]">{pick === "quiz" || isBlind || isWho ? `Sélectionner ${gameLabel(pick)}` : `Lancer ${gameLabel(pick)} ›`}</button>
             </div>
           </>
         ) : (
           <>
-            <h2 id="wiz-title" className="font-display text-3xl font-extrabold sm:text-4xl">{isBlind ? tb.settings : "Quiz : réglages"}</h2>
-            {isBlind ? <BlindSetup o={blind} /> : phone ? <QuizSetup o={quiz} /> : <QuizSettings o={quiz} />}
+            <h2 id="wiz-title" className="font-display text-3xl font-extrabold sm:text-4xl">{isBlind ? tb.settings : isWho ? tw.settings : "Quiz : réglages"}</h2>
+            {isWho ? <WhoSetup o={who} players={view.players.length} /> : isBlind ? <BlindSetup o={blind} /> : phone ? <QuizSetup o={quiz} /> : <QuizSettings o={quiz} />}
             <div className="flex flex-wrap justify-between gap-3">
               <button type="button" onClick={() => setStep(1)} className="btn-ghost px-7 text-lg">‹ Retour</button>
-              <button type="button" onClick={launch} className="btn-lime px-10 py-3 text-[1.4rem]">{isBlind ? `${tb.launch} ›` : "Lancer le quiz ›"}</button>
+              <button type="button" onClick={launch} disabled={isWho && view.players.length < 3} className="btn-lime px-10 py-3 text-[1.4rem]">{isBlind ? `${tb.launch} ›` : isWho ? `${tw.launch} ›` : "Lancer le quiz ›"}</button>
             </div>
           </>
         )}
@@ -383,7 +384,8 @@ function WideWizard({ view, quiz, onClose }: { view: RoomView; quiz: ReturnType<
   const [pick, setPick] = useState(view.selectedGame && view.selectedGame !== "demo" ? view.selectedGame : "quiz");
   const box = useDialog<HTMLElement>(onClose);
   const blind = useBlindOptions();
-  const isBlind = pick === "blindtest";
+  const who = useWhoOptions();
+  const isBlind = pick === "blindtest", isWho = pick === "whoismost";
   const skipClear = useChoosing(step === 1 ? "game" : "theme", isBlind ? `bt:${blind.themeId}` : quiz.themeId); // l'écran principal suit l'assistant
   const first = useRef(true);
   useEffect(() => {
@@ -394,7 +396,7 @@ function WideWizard({ view, quiz, onClose }: { view: RoomView; quiz: ReturnType<
   const launch = () => {
     skipClear.current = true; // le noyau remet `choosing` à zéro au lancement
     conn.send({ t: "host.select", game: pick });
-    conn.send({ t: "host.start", game: pick, options: isQuiz ? quiz.options : isBlind ? blind.options : { rounds: 3 } });
+    conn.send({ t: "host.start", game: pick, options: isQuiz ? quiz.options : isBlind ? blind.options : isWho ? who.options : { rounds: 3 } });
     onClose();
   };
   const theme = THEMES.find((th) => th.id === quiz.themeId);
@@ -402,7 +404,7 @@ function WideWizard({ view, quiz, onClose }: { view: RoomView; quiz: ReturnType<
   const themeCount = isBlind ? blindThemeCount(blind.themeId) : theme ? theme.questions.length : THEMES.reduce((n, th) => n + th.questions.length, 0);
   const themeEmoji = isBlind ? (BLIND_THEMES.find((th) => th.id === blind.themeId)?.emoji ?? "🎲") : theme?.emoji ?? "🎲";
   const unit = isBlind ? "morceau" : "question";
-  const steps = isQuiz ? ["Jeu", "Thème", "Réglages"] : isBlind ? ["Jeu", "Playlist"] : ["Jeu"];
+  const steps = isQuiz ? ["Jeu", "Thème", "Réglages"] : isBlind ? ["Jeu", "Playlist"] : isWho ? ["Jeu", "Mode"] : ["Jeu"];
   const chip = (n: number, label: string) => {
     const active = step === n, done = n < step;
     const st: CSSProperties = { display: "inline-flex", alignItems: "center", gap: u(8), borderRadius: 999, fontSize: fz(16), fontWeight: 800, boxSizing: "border-box",
@@ -425,7 +427,7 @@ function WideWizard({ view, quiz, onClose }: { view: RoomView; quiz: ReturnType<
           <>
             <h2 id="wiz-title" tabIndex={-1} style={{ ...display, margin: 0, fontSize: fz(40), fontWeight: 800, outline: "none" }}>Choisis un jeu</h2>
             <div role="group" aria-label="Jeu" style={{ display: "grid", gridTemplateColumns: "repeat(3,minmax(0,1fr))", gap: u(14) }}>
-              {([["quiz", "Questions à choix, vite et juste."], ["uyw", "Écris, vote, rigole."], ["blindtest", "Devine le morceau."]] as const).map(([g, d]) => g === "uyw" ? (
+              {([["quiz", "Questions à choix, vite et juste."], ["uyw", "Écris, vote, rigole."], ["blindtest", "Devine le morceau."], ["whoismost", "Vote pour qui correspond le mieux."]] as const).map(([g, d]) => g === "uyw" ? (
                 <div key={g} aria-disabled="true" style={{ display: "grid", alignContent: "start", gap: u(4), borderRadius: u(28), padding: `${u(20)} ${u(24)}`, background: "#271E5E", opacity: 0.5 }}>
                   <span style={{ ...display, fontSize: fz(28), fontWeight: 800, lineHeight: 1.1 }}>Use Your Words · bientôt</span><span style={{ fontSize: fz(17), color: "#C4BCEE" }}>{d}</span>
                 </div>
@@ -439,16 +441,16 @@ function WideWizard({ view, quiz, onClose }: { view: RoomView; quiz: ReturnType<
             </div>
             <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", gap: u(12), marginTop: "auto" }}>
               <button type="button" onClick={onClose} className="d-ghost">‹ Retour</button>
-              <button type="button" disabled={!pick} onClick={() => (isQuiz || isBlind ? setStep(2) : launch())} className="d-lime" style={primary}>{isQuiz || isBlind ? `Sélectionner ${gameLabel(pick)}` : `Lancer ${gameLabel(pick)} ›`}</button>
+              <button type="button" disabled={!pick} onClick={() => (isQuiz || isBlind || isWho ? setStep(2) : launch())} className="d-lime" style={primary}>{isQuiz || isBlind || isWho ? `Sélectionner ${gameLabel(pick)}` : `Lancer ${gameLabel(pick)} ›`}</button>
             </div>
           </>
         )}
         {step === 2 && (
           <>
-            {isBlind ? <ThemeStep o={blind} blind /> : <ThemeStep o={quiz} />}
+            {isWho ? <><h2 id="wiz-title" tabIndex={-1} style={{ ...display, margin: 0, fontSize: fz(40), fontWeight: 800, outline: "none" }}>{tw.chooseMode}</h2><WhoSetup o={who} players={view.players.length} /></> : isBlind ? <ThemeStep o={blind} blind /> : <ThemeStep o={quiz} />}
             <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: u(12), flex: "none" }}>
               <button type="button" onClick={() => setStep(1)} className="d-ghost">‹ Retour</button>
-              <button type="button" onClick={() => (isBlind ? launch() : setStep(3))} className="d-lime" style={primary}>{isBlind ? `${tb.launch} ›` : `Sélectionner ${themeName} ›`}</button>
+              <button type="button" disabled={isWho && view.players.length < 3} onClick={() => (isBlind || isWho ? launch() : setStep(3))} className="d-lime" style={primary}>{isBlind ? `${tb.launch} ›` : isWho ? `${tw.launch} ›` : `Sélectionner ${themeName} ›`}</button>
             </div>
           </>
         )}
