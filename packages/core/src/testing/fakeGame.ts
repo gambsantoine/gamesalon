@@ -1,6 +1,6 @@
-import type { GameModule, Player } from "@salon/core";
+import type { GameModule, Player } from "../index.js";
 
-export interface DemoState {
+export interface FakeState {
   players: string[];
   scores: Record<string, number>;
   /** Réservé à l'hôte et à la TV tant que le tour n'est pas révélé. */
@@ -11,9 +11,9 @@ export interface DemoState {
   finished: boolean;
 }
 
-/** Jeu de buzz minimal : sert à valider le contrat GameModule. */
-export const demoGame: GameModule<{ rounds?: number } | undefined, DemoState> = {
-  id: "demo",
+/** Jeu factice pour les tests (hors API publique) : un buzz par manche, vue différente selon le rôle. */
+export const fakeGame: GameModule<{ rounds?: number } | undefined, FakeState> = {
+  id: "fake",
   initialState(config, players: Player[], ctx) {
     return {
       players: players.map((p) => p.playerId),
@@ -43,7 +43,7 @@ export const demoGame: GameModule<{ rounds?: number } | undefined, DemoState> = 
   scores: (s) => s.scores,
 };
 
-function next(state: DemoState, random: () => number) {
+function next(state: FakeState, random: () => number) {
   const done = state.round >= state.rounds;
   return {
     state: { ...state, buzzed: null, round: done ? state.round : state.round + 1, secret: Math.floor(random() * 100), finished: done },

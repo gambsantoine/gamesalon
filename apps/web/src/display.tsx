@@ -24,7 +24,7 @@ import { uywStatus } from "./pages/UywView";
 import { undercoverEnd, undercoverStatus } from "./pages/UndercoverView";
 
 /** Noms affichables des jeux ; un jeu inconnu s'affiche par son identifiant. */
-const GAME_LABELS: Record<string, string> = { demo: "Démo buzz", quiz: "Quiz", blindtest: "Blind test", whoismost: "Le Grand Vote", uyw: "Use Your Words", undercover: "Undercover" };
+const GAME_LABELS: Record<string, string> = { quiz: "Quiz", blindtest: "Blind test", whoismost: "Le Grand Vote", uyw: "Use Your Words", undercover: "Undercover" };
 export const gameLabel = (id: string) => GAME_LABELS[id] ?? id;
 
 /** Barre du bas : mode + statut du lobby à gauche, actions de l'hôte / réactions à droite. Le code de room est dans l'en-tête, jamais ici. */
@@ -190,7 +190,7 @@ export function useChoosing(step: "game" | "theme" | "settings", theme?: string)
 function Choosing({ view }: { view: RoomView }) {
   const c = view.choosing!;
   const theme = c.step === "theme", settings = c.step === "settings";
-  const selId = c.game ?? (view.selectedGame && view.selectedGame !== "demo" ? view.selectedGame : "quiz"); // le jeu survolé par l'hôte, sinon le dernier choisi (la démo n'est jamais présélectionnée)
+  const selId = c.game ?? (view.selectedGame ? view.selectedGame : "quiz"); // le jeu survolé par l'hôte, sinon le dernier choisi
   const needle = (c.q ?? "").trim().normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
   const match = (n: string) => !needle || n.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().includes(needle);
   const noTheme = c.game === "whoismost"; // pas de thème : « Jeu » puis « Réglages »
@@ -213,7 +213,7 @@ function Choosing({ view }: { view: RoomView }) {
       <Wizard mirror steps={stepLabels} now={stepNow} title={title}
         note={`L’hôte ${settings ? "règle la partie" : theme ? "choisit le thème" : "choisit le jeu"} sur son téléphone ou son ordinateur`}>
         {!theme && !settings ? (
-          <Games>{GAMES.filter((g) => g.id !== "demo" && view.games.includes(g.id)).map((g) => <GameCard key={g.id} g={g} on={selId === g.id} />)}</Games>
+          <Games>{GAMES.filter((g) => view.games.includes(g.id)).map((g) => <GameCard key={g.id} g={g} on={selId === g.id} />)}</Games>
         ) : settings && noTheme ? (
           <div inert aria-label="Réglages">
             <WhoSetup o={{ mode: (c.opts?.mode as "kids" | "normal" | "spicy") ?? "normal", setMode: noop, voteSeconds: Number(c.opts?.voteSeconds ?? 20), setVoteSeconds: noop, allowSkip: c.opts?.allowSkip !== false, setAllowSkip: noop, categories: String(c.opts?.categories ?? "").split(",").filter(Boolean), setCategories: noop, options: {} as never }} players={view.players.length + (view.mode === "host" ? 1 : 0)} />

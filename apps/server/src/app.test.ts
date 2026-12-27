@@ -3,7 +3,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
 import WebSocket from "ws";
-import { demoGame } from "@salon/game-demo";
+import { fakeGame } from "../../../packages/core/src/testing/fakeGame.js";
 import { quizGame } from "@salon/game-quiz";
 import type { GameModule } from "@salon/core";
 import { createApp, devToolsEnabled } from "./app.js";
@@ -25,7 +25,7 @@ let app: ReturnType<typeof createApp>;
 afterEach(() => app.close());
 
 async function boot() {
-  app = createApp({ games: [demoGame as unknown as GameModule] });
+  app = createApp({ games: [fakeGame as unknown as GameModule] });
   const port = await app.listen(0);
   const url = `ws://127.0.0.1:${port}/ws`;
   const mk = async () => { const c = new Client(url); await c.open(); return c; };
@@ -58,7 +58,7 @@ describe("association TV et parcours complet", () => {
     const b = await mk();
     b.send({ t: "join", code: view.code.toLowerCase(), pseudo: "Bob", avatar: "av:2", deviceId: "dev-bob-00000000000", secret: "sb" });
     await b.until((m) => m.t === "welcome");
-    a.send({ t: "host.start", game: "demo", options: { rounds: 1 } });
+    a.send({ t: "host.start", game: "fake", options: { rounds: 1 } });
     await b.until((m) => m.t === "view" && m.view.game);
     expect(JSON.stringify(b.lastView())).not.toContain("secret");
     expect(JSON.stringify(tv.lastView())).toContain("secret");
@@ -131,11 +131,11 @@ describe("association TV et parcours complet", () => {
     const b = await mk();
     b.send({ t: "join", code: view.code, pseudo: "Bob", avatar: "x", deviceId: "dev-bob-00000000000", secret: "sb" });
     await b.until((m) => m.t === "welcome");
-    b.send({ t: "host.select", game: "demo" });
+    b.send({ t: "host.select", game: "fake" });
     await b.until((m) => m.t === "error" && m.code === "forbidden");
-    host.send({ t: "host.select", game: "demo" });
-    await tv.until((m) => m.t === "view" && m.view.selectedGame === "demo");
-    await b.until((m) => m.t === "view" && m.view.selectedGame === "demo");
+    host.send({ t: "host.select", game: "fake" });
+    await tv.until((m) => m.t === "view" && m.view.selectedGame === "fake");
+    await b.until((m) => m.t === "view" && m.view.selectedGame === "fake");
   });
 
   it("les réactions emoji atteignent l'écran ; un emoji hors liste est rejeté", async () => {
@@ -198,7 +198,7 @@ describe("actualisation (F5) et redémarrage du serveur", () => {
     const b = await mk();
     b.send({ t: "join", code: view.code, pseudo: "Bob", avatar: "x", deviceId: "dev-bob-00000000000", secret: "sb" });
     await b.until((m) => m.t === "welcome");
-    host.send({ t: "host.start", game: "demo", options: { rounds: 2 } });
+    host.send({ t: "host.start", game: "fake", options: { rounds: 2 } });
     await b.until((m) => m.t === "view" && m.view.phase === "playing");
     b.send({ t: "play.act", name: "buzz" });
     await host.until((m) => m.t === "view" && m.view.game?.view.buzzed);
@@ -234,7 +234,7 @@ describe("actualisation (F5) et redémarrage du serveur", () => {
   it("redémarrage du serveur : la room est restaurée depuis la base et chacun la reprend", async () => {
     const dbPath = join(mkdtempSync(join(tmpdir(), "salon-")), "salon.sqlite");
     const start = async () => {
-      app = createApp({ dbPath, games: [demoGame as unknown as GameModule] });
+      app = createApp({ dbPath, games: [fakeGame as unknown as GameModule] });
       const port = await app.listen(0);
       return async () => { const c = new Client(`ws://127.0.0.1:${port}/ws`); await c.open(); return c; };
     };
@@ -245,8 +245,8 @@ describe("actualisation (F5) et redémarrage du serveur", () => {
     const b = await mk();
     b.send({ t: "join", code: before.code, pseudo: "Bob", avatar: "av:2", deviceId: "dev-bob-00000000000", secret: "sb" });
     await b.until((m) => m.t === "welcome");
-    a.send({ t: "host.select", game: "demo" });
-    await a.until((m) => m.t === "view" && m.view.selectedGame === "demo");
+    a.send({ t: "host.select", game: "fake" });
+    await a.until((m) => m.t === "view" && m.view.selectedGame === "fake");
     await app.close();
 
     mk = await start(); // « docker restart » : mémoire vide, même base
@@ -256,7 +256,7 @@ describe("actualisation (F5) et redémarrage du serveur", () => {
     expect(after.roomId).toBe(before.roomId);
     expect(after.code).toBe(before.code);
     expect(after.you.role).toBe("host");
-    expect(after.selectedGame).toBe("demo");
+    expect(after.selectedGame).toBe("fake");
     expect(after.players.map((p: Msg) => p.pseudo).sort()).toEqual(["Alice", "Bob"]);
   });
 });
@@ -264,7 +264,7 @@ describe("actualisation (F5) et redémarrage du serveur", () => {
 describe("hôte injoignable", () => {
   async function bootClock() {
     let t = 5_000_000;
-    app = createApp({ games: [demoGame as unknown as GameModule], sweepMs: 20, clock: { now: () => t, random: Math.random } });
+    app = createApp({ games: [fakeGame as unknown as GameModule], sweepMs: 20, clock: { now: () => t, random: Math.random } });
     const port = await app.listen(0);
     const mk = async () => { const c = new Client(`ws://127.0.0.1:${port}/ws`); await c.open(); return c; };
     return { mk, advance: (ms: number) => { t += ms; } };
@@ -319,7 +319,7 @@ describe("hôte injoignable", () => {
 
 describe("quiz en ligne", () => {
   it("lancement avec minuteur, réponses des joueurs, bonnes réponses cachées puis révélées avec les votes", async () => {
-    app = createApp({ games: [demoGame as unknown as GameModule, quizGame as unknown as GameModule] });
+    app = createApp({ games: [fakeGame as unknown as GameModule, quizGame as unknown as GameModule] });
     const port = await app.listen(0);
     const mk = async () => { const c = new Client(`ws://127.0.0.1:${port}/ws`); await c.open(); return c; };
     const host = await mk();
@@ -354,7 +354,7 @@ describe("quiz en ligne", () => {
   });
 
   it("choix en cours chez l'hôte visible des autres ; passer le récapitulatif enchaîne sur la question suivante", async () => {
-    app = createApp({ games: [demoGame as unknown as GameModule, quizGame as unknown as GameModule] });
+    app = createApp({ games: [fakeGame as unknown as GameModule, quizGame as unknown as GameModule] });
     const port = await app.listen(0);
     const mk = async () => { const c = new Client(`ws://127.0.0.1:${port}/ws`); await c.open(); return c; };
     const host = await mk();
@@ -385,7 +385,7 @@ describe("quiz en ligne", () => {
 
 describe("durcissement (relecture de code)", () => {
   it("deux appareils au même préfixe d'identifiant ne partagent pas le même joueur", async () => {
-    app = createApp({ games: [demoGame as unknown as GameModule] });
+    app = createApp({ games: [fakeGame as unknown as GameModule] });
     const port = await app.listen(0);
     const mk = async () => { const c = new Client(`ws://127.0.0.1:${port}/ws`); await c.open(); return c; };
     const host = await mk();
@@ -400,7 +400,7 @@ describe("durcissement (relecture de code)", () => {
     expect(view.you.role).toBe("player");
   });
   it("un join qui échoue ne fait pas quitter l'ancienne room", async () => {
-    app = createApp({ games: [demoGame as unknown as GameModule] });
+    app = createApp({ games: [fakeGame as unknown as GameModule] });
     const port = await app.listen(0);
     const mk = async () => { const c = new Client(`ws://127.0.0.1:${port}/ws`); await c.open(); return c; };
     const a = await mk();
@@ -419,7 +419,7 @@ describe("durcissement (relecture de code)", () => {
     expect(app.rooms.hasPlayer(va.roomId, (await c.until((m) => m.t === "welcome")).playerId)).toBe(true);
   });
   it("un hôte qui quitte son ancienne room en créant une autre la ferme pour tous", async () => {
-    app = createApp({ games: [demoGame as unknown as GameModule] });
+    app = createApp({ games: [fakeGame as unknown as GameModule] });
     const port = await app.listen(0);
     const mk = async () => { const c = new Client(`ws://127.0.0.1:${port}/ws`); await c.open(); return c; };
     const a = await mk();
@@ -435,7 +435,7 @@ describe("durcissement (relecture de code)", () => {
     expect(app.rooms.exists(va.roomId)).toBe(false);
   });
   it("les options du client ne peuvent pas fournir de banque de questions", async () => {
-    app = createApp({ games: [demoGame as unknown as GameModule, quizGame as unknown as GameModule] });
+    app = createApp({ games: [fakeGame as unknown as GameModule, quizGame as unknown as GameModule] });
     const port = await app.listen(0);
     const mk = async () => { const c = new Client(`ws://127.0.0.1:${port}/ws`); await c.open(); return c; };
     const host = await mk();
@@ -455,7 +455,7 @@ describe("/api/dev/audio (outil de test, désactivé par défaut)", () => {
     const old = process.env.SALON_DEV_TOOLS;
     if (env === undefined) delete process.env.SALON_DEV_TOOLS; else process.env.SALON_DEV_TOOLS = env;
     try {
-      app = createApp({ games: [demoGame as unknown as GameModule] });
+      app = createApp({ games: [fakeGame as unknown as GameModule] });
       const port = await app.listen(0);
       return await fetch(`http://127.0.0.1:${port}${path}`);
     } finally { if (old === undefined) delete process.env.SALON_DEV_TOOLS; else process.env.SALON_DEV_TOOLS = old; }

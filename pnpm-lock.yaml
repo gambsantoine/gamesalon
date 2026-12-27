@@ -193,9 +193,6 @@ importers:
       '@salon/game-blindtest':
         specifier: workspace:*
         version: link:../../packages/games/blindtest
-      '@salon/game-demo':
-        specifier: workspace:*
-        version: link:../../packages/games/demo
       '@salon/game-quiz':
         specifier: workspace:*
         version: link:../../packages/games/quiz
@@ -284,12 +281,6 @@ importers:
         version: 3.25.76
 
   packages/games/blindtest:
-    dependencies:
-      '@salon/core':
-        specifier: workspace:*
-        version: link:../../core
-
-  packages/games/demo:
     dependencies:
       '@salon/core':
         specifier: workspace:*

@@ -9,7 +9,6 @@ export const GAMES = [
   { id: "whoismost", name: "Le Grand Vote", desc: "Le groupe désigne le joueur qui colle le mieux.", bg: "#FFB43D", fg: "#0F0B24", chip: "rgba(15,11,36,.15)", icon: "M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM3 19c0-3 2-5 5-5s5 2 5 5M13 15c3-2 8-1 8 4" },
   { id: "uyw", name: "Use Your Words", desc: "3 jeux d’écriture et une finale, la réponse la plus drôle gagne.", bg: "#3DDCFF", fg: "#0F0B24", chip: "rgba(15,11,36,.15)", icon: "M4 5h16v11H10l-5 4v-4H4z" },
   { id: "undercover", name: "Undercover", desc: "Un mot secret pour chacun : trouve l’intrus.", bg: "#FF6B8B", fg: "#0F0B24", chip: "rgba(15,11,36,.15)", icon: "M12 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM4 21c0-4 3.6-7 8-7s8 3 8 7M9 7.5h6" },
-  { id: "demo", name: "Démo buzz", desc: "Teste le buzzer sur vos téléphones.", bg: "#271E5E", fg: "#F6F3FF", chip: "rgba(255,255,255,.14)", icon: "M12 4a8 8 0 1 0 .01 0M12 9a3 3 0 1 0 .01 0" },
 ];
 
 /**

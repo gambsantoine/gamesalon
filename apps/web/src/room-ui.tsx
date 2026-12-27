@@ -111,7 +111,7 @@ export function ReactionsMenu({ down }: { down?: boolean }) {
 /** Assistant de l'hôte (fenêtre sur grand écran, plein écran sur téléphone) : jeu → thème / playlist / mode → récapitulatif (quiz, blind test). */
 function WideWizard({ view, quiz, onClose }: { view: RoomView; quiz: ReturnType<typeof useQuizOptions>; onClose: () => void }) {
   const [step, setStep] = useState<1 | 2 | 3>(1);
-  const [pick, setPick] = useState(view.selectedGame && view.selectedGame !== "demo" ? view.selectedGame : "quiz");
+  const [pick, setPick] = useState(view.selectedGame ? view.selectedGame : "quiz");
   const box = useDialog<HTMLElement>(onClose);
   const blind = useBlindOptions();
   const who = useWhoOptions();
@@ -145,7 +145,7 @@ function WideWizard({ view, quiz, onClose }: { view: RoomView; quiz: ReturnType<
       : <Button onClick={launch}>{isBlind ? `${tb.launch} ›` : "Lancer le quiz ›"}</Button>;
   return (
     <Wizard boxRef={box} steps={steps} now={step - 1} title={title} onClose={onClose} onBack={step === 1 ? onClose : () => setStep((step - 1) as 1 | 2)} next={next}>
-      {step === 1 && <Games>{GAMES.filter((g) => g.id !== "demo" && view.games.includes(g.id)).map((g) => <GameCard key={g.id} g={g} on={pick === g.id} onPick={() => setPick(g.id)} />)}</Games>}
+      {step === 1 && <Games>{GAMES.filter((g) => view.games.includes(g.id)).map((g) => <GameCard key={g.id} g={g} on={pick === g.id} onPick={() => setPick(g.id)} />)}</Games>}
       {step === 2 && (isWho ? <WhoSetup o={who} players={groupSize} /> : isBlind ? <BlindSetup o={blind} /> : <QuizSetup o={quiz} />)}
       {step === 3 && (
         <>

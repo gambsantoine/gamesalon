@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { demoGame } from "../../games/demo/src/index.js";
+import { fakeGame } from "./testing/fakeGame.js";
 import { CODE_ALPHABET, generateCode, normalizeCode } from "./codes.js";
 import { RoomError, RoomManager, ROOM_TTL_MS } from "./rooms.js";
 import type { GameModule } from "./game.js";
@@ -8,7 +8,7 @@ function setup() {
   let t = 1_000_000;
   const clock = { now: () => t, random: () => 0.42 };
   const m = new RoomManager(clock);
-  m.registerGame(demoGame as never);
+  m.registerGame(fakeGame as never);
   const { roomId, code } = m.createRoom();
   return { m, roomId, code, advance: (ms: number) => { t += ms; } };
 }
@@ -41,7 +41,7 @@ describe("rooms", () => {
     const { m, roomId } = setup();
     m.join(roomId, "p1", "Alice", "x"); m.join(roomId, "p2", "Bob", "x");
     m.claimHost(roomId, "p1");
-    expect(code(() => m.startGame(roomId, "p2", "demo", {}))).toBe("forbidden");
+    expect(code(() => m.startGame(roomId, "p2", "fake", {}))).toBe("forbidden");
   });
   it("reconnexion : score conservé", () => {
     const { m, roomId } = setup();
@@ -78,12 +78,12 @@ describe("rooms", () => {
   });
 });
 
-describe("partie demo et projections (SEC-02)", () => {
+describe("partie fake et projections (SEC-02)", () => {
   function started() {
     const s = setup();
     s.m.join(s.roomId, "p1", "Alice", "x"); s.m.join(s.roomId, "p2", "Bob", "x");
     s.m.claimHost(s.roomId, "p1");
-    s.m.startGame(s.roomId, "p1", "demo", { rounds: 1 });
+    s.m.startGame(s.roomId, "p1", "fake", { rounds: 1 });
     return s;
   }
   it("la vue joueur ne contient jamais le secret", () => {
@@ -120,12 +120,12 @@ describe("cycle de la room : choix du jeu, scores local et global", () => {
     const { m, roomId } = setup();
     m.join(roomId, "p1", "Alice", "x"); m.join(roomId, "p2", "Bob", "x"); m.claimHost(roomId, "p1");
     expect(m.view(roomId, "display").selectedGame).toBeNull();
-    expect(code(() => m.selectGame(roomId, "p2", "demo"))).toBe("forbidden");
+    expect(code(() => m.selectGame(roomId, "p2", "fake"))).toBe("forbidden");
     expect(code(() => m.selectGame(roomId, "p1", "inconnu"))).toBe("no_game");
-    m.selectGame(roomId, "p1", "demo");
-    expect(m.view(roomId, "player", "p2").selectedGame).toBe("demo");
-    m.startGame(roomId, "p1", "demo", { rounds: 1 });
-    expect(code(() => m.selectGame(roomId, "p1", "demo"))).toBe("bad_phase");
+    m.selectGame(roomId, "p1", "fake");
+    expect(m.view(roomId, "player", "p2").selectedGame).toBe("fake");
+    m.startGame(roomId, "p1", "fake", { rounds: 1 });
+    expect(code(() => m.selectGame(roomId, "p1", "fake"))).toBe("bad_phase");
     m.backToLobby(roomId, "p1");
     expect(m.view(roomId, "display").selectedGame).toBeNull();
   });
@@ -133,7 +133,7 @@ describe("cycle de la room : choix du jeu, scores local et global", () => {
     const { m, roomId } = setup();
     m.join(roomId, "p1", "Alice", "x"); m.join(roomId, "p2", "Bob", "x"); m.claimHost(roomId, "p1");
     for (let i = 0; i < 2; i++) {
-      m.startGame(roomId, "p1", "demo", { rounds: 1 });
+      m.startGame(roomId, "p1", "fake", { rounds: 1 });
       expect(m.view(roomId, "display").game!.scores).toEqual({ p1: 0, p2: 0 }); // local remis à zéro
       m.dispatch(roomId, "player", "p2", "buzz"); m.dispatch(roomId, "host", "p1", "validate");
       expect(m.view(roomId, "display").game!.scores!.p2).toBe(1);
@@ -144,7 +144,7 @@ describe("cycle de la room : choix du jeu, scores local et global", () => {
   it("un nouveau joueur peut rejoindre au retour au lobby avec un score global à zéro", () => {
     const { m, roomId } = setup();
     m.join(roomId, "p1", "Alice", "x"); m.claimHost(roomId, "p1");
-    m.startGame(roomId, "p1", "demo", { rounds: 1 });
+    m.startGame(roomId, "p1", "fake", { rounds: 1 });
     m.backToLobby(roomId, "p1");
     m.join(roomId, "p3", "Carl", "x");
     expect(m.view(roomId, "display").players.find((p) => p.playerId === "p3")!.score).toBe(0);
@@ -155,7 +155,7 @@ describe("mode host : l'écran de l'animateur est l'affichage", () => {
   function hostRoom() {
     // Gestionnaire dédié : l'aléa constant de setup() ne permet pas de créer une 2e room (code déjà pris).
     const m = new RoomManager({ now: () => 1_000_000, random: Math.random });
-    m.registerGame(demoGame as never);
+    m.registerGame(fakeGame as never);
     const { roomId } = m.createRoom("host");
     m.join(roomId, "h", "Anim", "x"); m.claimHost(roomId, "h");
     m.join(roomId, "p1", "Alice", "x"); m.join(roomId, "p2", "Bob", "x");
@@ -164,7 +164,7 @@ describe("mode host : l'écran de l'animateur est l'affichage", () => {
   it("l'animateur n'apparaît pas parmi les joueurs et ne peut pas jouer", () => {
     const { m, roomId } = hostRoom();
     expect(m.view(roomId, "display").players.map((p) => p.playerId)).toEqual(["p1", "p2"]);
-    m.startGame(roomId, "h", "demo", { rounds: 1 });
+    m.startGame(roomId, "h", "fake", { rounds: 1 });
     expect(m.view(roomId, "display").game!.scores).toEqual({ p1: 0, p2: 0 });
     expect(code(() => m.dispatch(roomId, "player", "h", "buzz"))).toBe("forbidden");
     m.dispatch(roomId, "player", "p1", "buzz");
@@ -175,7 +175,7 @@ describe("mode host : l'écran de l'animateur est l'affichage", () => {
     const { m, roomId } = setup();
     m.join(roomId, "p1", "Alice", "x"); m.claimHost(roomId, "p1");
     expect(m.view(roomId, "display").players.map((p) => p.playerId)).toContain("p1");
-    m.startGame(roomId, "p1", "demo", { rounds: 1 });
+    m.startGame(roomId, "p1", "fake", { rounds: 1 });
     m.dispatch(roomId, "player", "p1", "buzz"); // pas d'erreur
   });
 });
@@ -184,12 +184,12 @@ describe("instantanés : la room survit à un redémarrage", () => {
   it("restaure joueurs, hôte, scores, partie en cours et choix du jeu", () => {
     const a = setup();
     a.m.join(a.roomId, "p1", "Alice", "av:1"); a.m.join(a.roomId, "p2", "Bob", "av:2"); a.m.claimHost(a.roomId, "p1");
-    a.m.startGame(a.roomId, "p1", "demo", { rounds: 2 });
+    a.m.startGame(a.roomId, "p1", "fake", { rounds: 2 });
     a.m.dispatch(a.roomId, "player", "p2", "buzz");
     const snap = JSON.parse(JSON.stringify(a.m.snapshotRoom(a.roomId))); // aller-retour JSON, comme en base
 
     const m2 = new RoomManager({ now: () => 2_000_000, random: Math.random });
-    m2.registerGame(demoGame as never);
+    m2.registerGame(fakeGame as never);
     expect(m2.restore([snap])).toBe(1);
     expect(m2.findByCode(a.code)).toBe(a.roomId);
     const v = m2.view(a.roomId, "player", "p2");
@@ -207,7 +207,7 @@ describe("hôte injoignable : la room est fermée", () => {
   function roomOf(mode: "host" | "salon") {
     let t = 1_000_000;
     const m = new RoomManager({ now: () => t, random: Math.random });
-    m.registerGame(demoGame as never);
+    m.registerGame(fakeGame as never);
     const { roomId, code } = m.createRoom(mode);
     m.join(roomId, "h", "Hôte", "x"); m.claimHost(roomId, "h");
     m.join(roomId, "p1", "Alice", "x");
@@ -250,7 +250,7 @@ describe("hôte injoignable : la room est fermée", () => {
     expect(code(() => m.setProfile(roomId, "p2", "alice", "d"))).toBe("pseudo_taken");
     expect(code(() => m.setProfile(roomId, "p2", "x", "d"))).toBe("pseudo_invalid");
     expect(code(() => m.setProfile(roomId, "inconnu", "Zed", "d"))).toBe("forbidden");
-    m.startGame(roomId, "p1", "demo", undefined);
+    m.startGame(roomId, "p1", "fake", undefined);
     expect(code(() => m.setProfile(roomId, "p2", "Robert", "d"))).toBe("bad_phase");
   });
 
@@ -267,7 +267,7 @@ describe("hôte injoignable : la room est fermée", () => {
     m.suggest(roomId, "p2", "Qui oublie toujours ses clés ?");
     expect(code(() => m.suggest(roomId, "p2", "Qui mange le plus de pizza ?"))).toBe("bad_message"); // 2 par joueur
     expect(code(() => m.suggest(roomId, "inconnu", "Qui chante le plus faux ?"))).toBe("forbidden");
-    m.startGame(roomId, "p1", "demo", undefined);
+    m.startGame(roomId, "p1", "fake", undefined);
     expect(m.suggestionsOf(roomId)).toEqual([]);
     expect(code(() => m.suggest(roomId, "p2", "Qui chante le plus faux ?"))).toBe("bad_phase");
   });
@@ -286,7 +286,7 @@ describe("hôte injoignable : la room est fermée", () => {
     m.setChoosing(roomId, "p1", null);
     expect(m.view(roomId, "display").choosing).toBeNull();
     m.setChoosing(roomId, "p1", "game");
-    m.startGame(roomId, "p1", "demo", undefined);
+    m.startGame(roomId, "p1", "fake", undefined);
     expect(m.view(roomId, "display").choosing).toBeNull();
     expect(code(() => m.setChoosing(roomId, "p1", "game"))).toBe("bad_phase");
   });
