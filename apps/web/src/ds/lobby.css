@@ -1,0 +1,65 @@
+/* Lobby, joueurs, fenêtres (profil, confirmation) : tout en --s, aucun mode paysage (le téléphone paysage est couvert par « Tourne ton téléphone »). */
+
+/* ---- Lobby grand écran ---- */
+.lob { flex: 1; min-height: 0; width: 100%; max-width: var(--ds-content); margin-inline: auto; display: flex; flex-direction: column; gap: calc(16 * var(--s)); color: var(--ds-text); }
+.lob-main { flex: 1; min-height: 0; display: flex; align-items: center; gap: calc(32 * var(--s)); }
+.lob-col { flex: 1; min-width: 0; height: 100%; display: flex; flex-direction: column; gap: calc(16 * var(--s)); }
+.lob-join { align-self: center; max-width: 100%; box-sizing: border-box; flex: none; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: calc(24 * var(--s)); padding: calc(12 * var(--s)) calc(24 * var(--s)); border-radius: calc(28 * var(--s)); background: var(--ds-panel); }
+.lob-join p { margin: 0; }
+.lob-code { display: flex; gap: calc(8 * var(--s)); }
+.lob-code span { display: flex; align-items: center; justify-content: center; width: max(30px, calc(52 * var(--s))); height: max(40px, calc(66 * var(--s))); border-radius: calc(14 * var(--s)); background: var(--ds-lime); color: var(--ds-ink); font-family: "Bricolage Grotesque", system-ui, sans-serif; font-size: max(26px, calc(46 * var(--s))); font-weight: 800; }
+.lob-qr { margin: 0; flex: none; display: flex; flex-direction: column; align-items: center; gap: calc(12 * var(--s)); }
+.lob-qr img, .lob-qr-btn img { display: block; box-sizing: border-box; background: #fff; image-rendering: pixelated; border-radius: calc(16 * var(--s)); padding: calc(8 * var(--s)); }
+.lob-qr img { width: max(170px, min(calc(320 * var(--s)), 50dvh, 28vw)); height: max(170px, min(calc(320 * var(--s)), 50dvh, 28vw)); border-radius: calc(28 * var(--s)); padding: calc(16 * var(--s)); }
+.lob-qr-btn { flex: none; padding: 0; border: 0; background: transparent; cursor: zoom-in; line-height: 0; }
+.lob-qr-btn img { width: max(72px, calc(120 * var(--s))); height: max(72px, calc(120 * var(--s))); }
+.lob-note { margin: 0; align-self: center; display: flex; align-items: center; justify-content: center; gap: calc(12 * var(--s)); flex: none; max-width: 100%; box-sizing: border-box; padding: calc(8 * var(--s)) calc(24 * var(--s)); border-radius: calc(28 * var(--s)); background: var(--ds-card); color: var(--ds-soft); text-align: center; }
+.lob-note svg { flex: none; width: max(18px, calc(24 * var(--s))); height: max(18px, calc(24 * var(--s))); }
+.lob-note[data-warn="true"] { background: #FFB43D; color: var(--ds-ink); font-weight: 800; }
+.lob-list { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: safe center; }
+.lob-list .ds-players { min-height: 0; }
+.lob-empty { margin: auto; color: var(--ds-soft); text-align: center; }
+.lob-kick { padding: 0; border: 0; background: transparent; color: inherit; font: inherit; cursor: pointer; max-width: 100%; border-radius: 999px; }
+.lob-kick:focus-visible { outline: 3px solid var(--ds-lime); outline-offset: 2px; }
+
+/* ---- Liste de joueurs du téléphone : 2 colonnes, tuiles qui grandissent avec le pseudo, la liste défile ---- */
+.lob-scroll { flex: 1; min-height: 0; overflow-y: auto; overflow-x: hidden; scrollbar-width: thin; scrollbar-color: var(--ds-lime) var(--ds-card); }
+.lob-tiles { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-content: start; gap: calc(12 * var(--s)); }
+.lob-tiles li { display: grid; align-content: center; justify-items: stretch; gap: calc(8 * var(--s)); min-width: 0; min-height: max(var(--ds-tap), calc(120 * var(--s))); box-sizing: border-box; padding: calc(12 * var(--s)) calc(8 * var(--s)); border-radius: calc(28 * var(--s)); background: var(--ds-card); font-family: "Bricolage Grotesque", system-ui, sans-serif; font-size: max(15px, calc(21 * var(--s))); font-weight: 800; text-align: center; overflow-wrap: anywhere; line-height: 1.15; }
+.lob-tiles li > :first-child { justify-self: center; }
+.lob-tiles li[data-off="true"] { opacity: .5; }
+
+/* ---- Fenêtres : fond, boîte, titre, texte, boutons ---- */
+.dlg-back { position: fixed; inset: 0; z-index: 50; display: flex; overflow-y: auto; box-sizing: border-box; padding: max(12px, calc(16 * var(--s))); background: rgba(15, 11, 36, .8); }
+.dlg { margin: auto; width: min(100%, max(320px, calc(680 * var(--s)))); box-sizing: border-box; display: grid; gap: calc(18 * var(--s)); padding: max(20px, calc(32 * var(--s))); border-radius: max(24px, calc(40 * var(--s))); background: var(--ds-panel); box-shadow: 0 0 0 3px var(--ds-line); color: var(--ds-text); text-align: left; }
+.dlg h2 { margin: 0; font-family: "Bricolage Grotesque", system-ui, sans-serif; overflow-wrap: anywhere; }
+.dlg-text { display: grid; gap: calc(10 * var(--s)); color: var(--ds-soft); }
+.dlg-text p { margin: 0; }
+.dlg-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: calc(12 * var(--s)); }
+.dlg-opt { display: grid; gap: calc(6 * var(--s)); min-height: var(--ds-tap); padding: calc(18 * var(--s)) calc(24 * var(--s)); border: 0; border-radius: calc(28 * var(--s)); background: var(--ds-card); color: var(--ds-text); font: inherit; text-align: left; cursor: pointer; }
+.dlg-opt:hover, .dlg-opt[data-first="true"] { box-shadow: 0 0 0 3px var(--ds-lime); }
+.dlg-opt b { color: var(--ds-lime); font-family: "Bricolage Grotesque", system-ui, sans-serif; font-size: max(18px, calc(28 * var(--s))); }
+.dlg-opt span { color: var(--ds-soft); }
+.dlg-qr { justify-items: center; text-align: center; }
+.dlg-qr img { width: min(78vmin, 640px); height: min(78vmin, 640px); background: #fff; border-radius: 24px; padding: 20px; box-sizing: border-box; image-rendering: pixelated; }
+
+/* ---- Fenêtre de profil : plein écran sur téléphone, boîte centrée sinon ; elle défile si l'écran est court ---- */
+.prof { display: flex; flex-direction: column; gap: calc(14 * var(--s)); width: min(100%, max(360px, calc(560 * var(--s)))); min-height: 100%; box-sizing: border-box; margin-inline: auto; padding: max(16px, calc(24 * var(--s))); background: var(--ds-panel); color: var(--ds-text); }
+.prof-back { align-items: flex-start; padding: 0; }
+.prof h2 { margin: 0; text-align: center; font-family: "Bricolage Grotesque", system-ui, sans-serif; }
+.prof-me { display: flex; justify-content: center; }
+.prof-label { margin: 0 0 calc(8 * var(--s)); font-weight: 700; color: var(--ds-soft); }
+.prof-avatars { display: grid; grid-template-columns: repeat(5, 1fr); justify-items: center; gap: calc(10 * var(--s)); }
+.prof-colors { display: flex; flex-wrap: wrap; justify-content: center; gap: calc(8 * var(--s)); }
+.prof-pick { display: grid; place-items: center; padding: 0; border: 0; border-radius: 50%; background: transparent; cursor: pointer; min-width: var(--ds-tap); min-height: var(--ds-tap); box-shadow: 0 0 0 2px var(--ds-line); color: var(--ds-text); font-size: max(12px, calc(14 * var(--s))); }
+.prof-pick[aria-pressed="true"] { box-shadow: 0 0 0 4px var(--ds-lime); }
+.prof-pick.sw { width: var(--ds-tap); height: var(--ds-tap); }
+.prof-pick.sw[data-auto] { border: 2px solid var(--ds-line2); background: transparent; }
+.prof-field { display: grid; gap: calc(6 * var(--s)); text-align: left; font-weight: 700; }
+.prof-hint { font-weight: 400; color: var(--ds-soft); }
+.prof-hint[data-bad="true"] { color: var(--ds-pink); }
+.prof-actions { display: flex; gap: calc(12 * var(--s)); justify-content: flex-end; margin-top: auto; }
+.prof-actions .ds-btn { flex: 1; }
+@media (min-width: 768px) { .prof-actions .ds-btn { flex: none; } }
+.kb-open .prof-hide { display: none; }
+@media (min-width: 768px) { .prof-back { padding: 16px; } .prof { width: min(100%, max(660px, calc(680 * var(--s)))); min-height: 0; margin-block: auto; border-radius: max(24px, calc(36 * var(--s))); } .prof-avatars { grid-template-columns: repeat(10, 1fr); } }

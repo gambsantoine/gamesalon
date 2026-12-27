@@ -4,8 +4,8 @@ import type { RoomView } from "@salon/core";
 import { BLIND_THEMES } from "@salon/game-blindtest/meta";
 import { conn } from "../net";
 import { t, tb } from "../i18n";
-import { hueColor } from "../avatar";
 import { Timer } from "../Timer";
+import { ThemePicker } from "../ThemeGallery";
 import { fmtSec, SoundToggle } from "./QuizView";
 import { unlockAudio, useQuizSounds } from "../sound";
 import { Button, Choices, ChoiceCard, PlayerList, Prompt, Screen, StatusBar, useAutoScroll, type ChoiceState } from "../ds";
@@ -345,57 +345,34 @@ export function useBlindOptions() {
 export const blindThemeLabel = (themeId: string) => (themeId ? BLIND_THEMES.find((th) => th.id === themeId)?.name ?? tb.mix : tb.mix);
 export const blindThemeCount = (themeId: string) => (themeId ? BLIND_THEMES.find((th) => th.id === themeId)?.count : undefined) ?? BLIND_THEMES.reduce((n, th) => n + th.count, 0);
 
-function Tile({ name, emoji, color, on, sub, onPick }: { name: string; emoji: string; color: string; on: boolean; sub?: string; onPick: () => void }) {
-  return (
-    <button type="button" role="radio" aria-checked={on} onClick={onPick}
-      className={`relative flex h-[86px] w-[156px] shrink-0 flex-col justify-center overflow-hidden rounded-[18px] px-3.5 text-left ${on ? "text-ink ring-2 ring-[#F6F3FF]" : "text-[#F6F3FF]"}`}
-      style={{ background: on ? "#C6FF3D" : `linear-gradient(135deg, ${color}66 0%, #271E5E 70%)` }}>
-      <span aria-hidden className="absolute -bottom-3.5 -right-1.5 -rotate-12 text-[64px] leading-none opacity-95 drop-shadow-[0_4px_6px_rgba(0,0,0,.35)]">{emoji}</span>
-      <span className="relative max-w-[70%] font-display text-[18px] font-extrabold leading-[1.1]">{name}</span>
-      {sub && <span className="relative max-w-[70%] text-xs font-bold opacity-80">{sub}</span>}
-      {on && <span aria-hidden className="absolute right-2 top-2 grid h-6 w-6 place-items-center rounded-full bg-ink text-xs text-lime">✓</span>}
-    </button>
-  );
-}
-
-/** Sélecteur de thème du blind test (tuiles). `full` = plein écran téléphone. */
-export function BlindSetup({ o, full }: { o: ReturnType<typeof useBlindOptions>; full?: boolean }) {
-  return (
-    <div className={full ? "flex min-h-0 flex-1 flex-col gap-3 text-left" : "grid w-full max-w-3xl gap-3 text-left"}>
-      <div role="radiogroup" aria-label={tb.theme} className={`flex flex-wrap content-start gap-3 overflow-y-auto overflow-x-hidden p-1 ${full ? "min-h-0 flex-1" : "max-h-[46vh]"}`}>
-        {BLIND_THEMES.map((th) => <Tile key={th.id} name={th.name} emoji={th.emoji} color={hueColor(th.hue)} sub={tb.trackCount.replace("{n}", String(th.count))} on={o.themeId === th.id} onPick={() => o.setThemeId(th.id)} />)}
-        <Tile name={tb.mix} emoji="🎲" color="#C6FF3D" on={o.themeId === ""} onPick={() => o.setThemeId("")} sub={tb.allThemes} />
-        {BLIND_THEMES.length === 0 && <p role="status" className="text-soft">{tb.noTheme}</p>}
-      </div>
-      <p className="text-base text-soft">{tb.settingsNote}</p>
-    </div>
-  );
+/** Sélecteur de playlist du blind test : recherche + galerie par catégorie. */
+export function BlindSetup({ o }: { o: ReturnType<typeof useBlindOptions> }) {
+  return <ThemePicker blind o={o} label={tb.theme} />;
 }
 
 /** Boutons de l'hôte pendant le blind test (petits écrans) : passer, suivant, passer les résultats. */
 export function BlindHostControls({ view, wide }: { view: RoomView; wide?: boolean }) {
   const g = dataOf(view);
   if (!g || g.phase === "done") return null;
-  const ghost = wide ? "d-ghost" : "btn-ghost px-5 py-3 text-lg", lime = wide ? "d-lime" : "btn-lime px-5 py-3 text-lg";
   const order = wide ? { order: 1 } : undefined;
   const cmd = (name: string) => () => conn.send({ t: "host.cmd", name });
   // Saut automatique dès que le morceau est trouvé, ou saut à la main : réglage de l'hôte, valable pour toute la partie.
   const toggle = (
-    <button key="auto" type="button" role="switch" aria-checked={!!g.autoSkip} onClick={() => conn.send({ t: "host.cmd", name: "autoskip", data: { on: !g.autoSkip } })} className={ghost} style={order}>
+    <Button key="auto" variant="ghost" role="switch" aria-checked={!!g.autoSkip} onClick={() => conn.send({ t: "host.cmd", name: "autoskip", data: { on: !g.autoSkip } })} style={order}>
       {g.autoSkip ? tb.autoSkipOn : tb.autoSkipOff}
-    </button>
+    </Button>
   );
   const chorus = g.phase === "listen" && g.hasChorus
-    ? <button key="chorus" type="button" onClick={cmd("chorus")} className={lime} style={order}>{tb.chorus}</button> : null;
-  if (g.phase === "summary") return <button type="button" onClick={cmd("skip")} className={ghost} style={order}>{tb.skipResults}</button>;
-  if (g.phase === "intro") return <><button type="button" onClick={cmd("skip")} className={lime} style={order}>{tb.skipIntro} ›</button>{toggle}</>;
-  if (g.phase === "listen") return <>{chorus}<button type="button" onClick={cmd("skip")} className={ghost} style={order}>{tb.skipTimer}</button>{toggle}</>;
+    ? <Button key="chorus" onClick={cmd("chorus")} style={order}>{tb.chorus}</Button> : null;
+  if (g.phase === "summary") return <Button variant="ghost" onClick={cmd("skip")} style={order}>{tb.skipResults}</Button>;
+  if (g.phase === "intro") return <><Button onClick={cmd("skip")} style={order}>{tb.skipIntro} ›</Button>{toggle}</>;
+  if (g.phase === "listen") return <>{chorus}<Button variant="ghost" onClick={cmd("skip")} style={order}>{tb.skipTimer}</Button>{toggle}</>;
   const last = g.index + 1 >= g.total;
   return (
     <>
       {toggle}
-      <button type="button" onClick={cmd("skip")} className={ghost} style={order}>{tb.skipResults}</button>
-      <button type="button" onClick={cmd("next")} className={lime} style={order}>{last ? tb.seeResults : tb.next} ›</button>
+      <Button variant="ghost" onClick={cmd("skip")} style={order}>{tb.skipResults}</Button>
+      <Button onClick={cmd("next")} style={order}>{last ? tb.seeResults : tb.next} ›</Button>
     </>
   );
 }

@@ -34,6 +34,7 @@ const DEVICES: Device[] = [
 ];
 const PAGES: [string, string][] = [
   ["/", "Accueil"], ["/play", "/play (rejoindre)"], ["/link", "/link (associer une TV)"], ["/tv", "/tv (écran de salon)"],
+  ["/dev/screen?page=tv-pair", "/tv : code d’association (simulé)"], ["/dev/screen?page=tv-wait", "/tv : connexion en cours (simulé)"],
 ];
 const PRESETS: { label: string; ids: string[] }[] = [
   { label: "Téléphones", ids: ["se1", "a360", "s25", "se", "i14", "i16", "p7", "i16m"] },

@@ -1,4 +1,6 @@
 import { useInstall, useFullscreen } from "./pwa";
+import { Button } from "./ds";
+import "./ds/entry.css";
 
 const txt = {
   title: "Installer l’app",
@@ -9,22 +11,20 @@ const txt = {
 };
 
 /** Invitation à installer la PWA (page /play uniquement, hors room) ; refusable, mémorisé 14 jours. */
-export function InstallBanner({ className = "" }: { className?: string }) {
+export function InstallBanner() {
   const { kind, install, later } = useInstall();
   if (!kind) return null;
   return (
-    <section aria-labelledby="install-title" className={`mx-auto flex w-full max-w-[74.75rem] flex-wrap items-center gap-3 rounded-[28px] bg-panel px-5 py-3 ${className}`}>
-      <span aria-hidden className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-lime text-ink">
-        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14" /></svg>
+    <section aria-labelledby="install-title" className="en-install ds-t-body">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="M12 4v11M7 10l5 5 5-5M5 20h14" /></svg>
+      <div>
+        <h2 id="install-title" className="ds-t-sub ds-display">{txt.title}</h2>
+        <p>{kind === "ios" ? txt.ios : txt.prompt}</p>
+      </div>
+      <span>
+        {kind === "prompt" && <Button onClick={() => void install()}>{txt.install}</Button>}
+        <Button variant="ghost" onClick={later}>{kind === "ios" ? txt.gotIt : txt.later}</Button>
       </span>
-      <div className="min-w-0 flex-1 basis-56">
-        <h2 id="install-title" className="font-display text-lg font-extrabold leading-tight">{txt.title}</h2>
-        <p className="text-sm text-soft">{kind === "ios" ? txt.ios : txt.prompt}</p>
-      </div>
-      <div className="flex shrink-0 items-center gap-2">
-        {kind === "prompt" && <button type="button" onClick={() => void install()} className="btn-lime px-5 text-base">{txt.install}</button>}
-        <button type="button" onClick={later} className="btn-soft px-4 text-base">{kind === "ios" ? txt.gotIt : txt.later}</button>
-      </div>
     </section>
   );
 }

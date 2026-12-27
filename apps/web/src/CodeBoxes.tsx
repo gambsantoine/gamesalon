@@ -1,13 +1,14 @@
 import { useId, useRef, useState } from "react";
+import "./ds/entry.css";
 
 export const CODE_LEN = 5;
 export const PAIR_LEN = 6;
 
 /** Cases du code ; un code collé en entier est réparti, insensible à la casse et aux espaces (ROOM-02).
- *  Les cases se compressent sur petit écran (6 chiffres tiennent à 320 px) mais restent ≥ 44 px de haut. */
-export function CodeBoxes({ onComplete, onChange, length = CODE_LEN, numeric = false, label, describedBy, invalid, initial, start }: {
+ *  Les cases se serrent avant de déborder (6 chiffres tiennent à 320 px) mais restent ≥ 44 px. */
+export function CodeBoxes({ onComplete, onChange, length = CODE_LEN, numeric = false, label, describedBy, invalid, initial }: {
   onComplete: (code: string) => void; onChange?: (code: string) => void; length?: number; numeric?: boolean;
-  label?: string; describedBy?: string; invalid?: boolean; initial?: string; start?: boolean;
+  label?: string; describedBy?: string; invalid?: boolean; initial?: string;
 }) {
   const [chars, setChars] = useState<string[]>(() => Array.from({ length }, (_, i) => (initial ?? "").toUpperCase()[i] ?? ""));
   const refs = useRef<(HTMLInputElement | null)[]>([]);
@@ -29,7 +30,7 @@ export function CodeBoxes({ onComplete, onChange, length = CODE_LEN, numeric = f
     else refs.current[first]?.focus();
   };
   return (
-    <div role="group" aria-labelledby={label ? `${gid}-l` : undefined} aria-describedby={describedBy} className={`flex w-full max-w-[26rem] gap-1.5 sm:gap-2.5 ${start ? "justify-center sm:justify-start sm:self-start" : "justify-center self-center"}`}>
+    <div role="group" aria-labelledby={label ? `${gid}-l` : undefined} aria-describedby={describedBy} className="en-code">
       {label && <span id={`${gid}-l`} className="sr-only">{label}</span>}
       {chars.map((c, i) => (
         <input key={i} ref={(el) => { refs.current[i] = el; }} value={c} type="text" inputMode={numeric ? "numeric" : "text"} pattern={numeric ? "[0-9]*" : undefined}
@@ -41,8 +42,7 @@ export function CodeBoxes({ onComplete, onChange, length = CODE_LEN, numeric = f
             if (e.key === "Backspace" && !c && i > 0) refs.current[i - 1]?.focus();
             else if (e.key === "ArrowLeft" && i > 0) { e.preventDefault(); refs.current[i - 1]?.focus(); }
             else if (e.key === "ArrowRight" && i < length - 1) { e.preventDefault(); refs.current[i + 1]?.focus(); }
-          }}
-          className="field h-[4.5rem] min-w-0 max-w-16 flex-1 px-0 text-center font-display text-3xl font-extrabold uppercase sm:h-[5.25rem] sm:text-[2.375rem]" />
+          }} />
       ))}
     </div>
   );

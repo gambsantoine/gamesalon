@@ -12,6 +12,12 @@ import { Tv } from "./Tv";
 export function DevScreen() {
   const [mock] = useState(() => {
     const q = new URLSearchParams(location.search);
+    // Écrans /tv avant room : `page=tv-pair` (code d'association) ou `page=tv-wait` (connexion en cours, avec erreur).
+    const page = q.get("page");
+    if (page) {
+      conn.mock({ view: null, status: page === "tv-pair" ? "open" : "connecting", error: page === "tv-wait" ? { code: "x", message: "Serveur injoignable : nouvelle tentative…" } : null, pairing: page === "tv-pair" ? { code: "482913", expiresAt: Date.now() + 6e5 } : null });
+      return { role: "tv" as Role, seed: 0 };
+    }
     const seed = Number(q.get("seed")) || Math.floor(Math.random() * 1e6);
     const role = (q.get("role") ?? "player") as Role;
     const m = buildMock((q.get("scenario") ?? "quiz-question") as Scenario, role, seed, (q.get("text") ?? "normal") as TextMode);

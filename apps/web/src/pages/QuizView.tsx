@@ -5,9 +5,9 @@ import { THEMES, type Choice } from "@salon/game-quiz";
 import { Timer } from "../Timer";
 import { conn } from "../net";
 import { t } from "../i18n";
-import { hueColor } from "../avatar";
 import { setMuted, unlockAudio, useQuizSounds, useSoundState, useVibrateOnOpen } from "../sound";
 import { Button, Prompt, useLayout } from "../ds";
+import { ThemePicker } from "../ThemeGallery";
 import { AnswerCard, AnswerGrid, QuizMeta, QuizNote, RankList, Verdict, WaitPanel, type AnswerState } from "../ds/quiz";
 
 /** Ce que le quiz envoie à chaque rôle (voir `quizGame.view`). */
@@ -26,7 +26,6 @@ export const tq = {
   skip: "Passer le minuteur", showOptions: "Afficher les options", reading: "Lis bien la question… les réponses arrivent", next: "Question suivante", seeResults: "Voir les résultats",
   theme: "Thème", allThemes: "Tous les thèmes", count: "Nombre de questions", seconds: "Temps par question",
   rights: "Bonnes réponses", speedTitle: "Qui a répondu, et à quelle vitesse ?", noReply: "n'a pas répondu",
-  touchSound: "Touchez pour activer le son",
 };
 
 /** Compte à rebours calé sur l'horloge du serveur (REALTIME) ; 0 une fois la question terminée. */
@@ -63,19 +62,6 @@ export function SoundToggle({ className = "" }: { className?: string }) {
         {on ? <path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11" /> : <path d="M16 9.5l5 5M21 9.5l-5 5" />}
       </svg>
     </Button>
-  );
-}
-
-/** Écran principal (TV) sans interaction : le navigateur bloque l'audio tant qu'aucun geste n'a eu lieu. Bandeau bien visible jusqu'au déblocage (aucun son émis). */
-export function SoundUnlock() {
-  const { unlocked, muted } = useSoundState();
-  if (unlocked || muted) return null;
-  return (
-    <button type="button" onClick={() => { unlockAudio(); setMuted(false); }}
-      className="fixed left-1/2 top-1 z-[70] -translate-x-1/2 inline-flex min-h-11 items-center gap-2 rounded-full bg-lime px-5 py-1 font-display text-[clamp(1rem,2.4vmin,2.6rem)] font-extrabold text-ink shadow-lg">
-      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11" /></svg>
-      {tq.touchSound}
-    </button>
   );
 }
 
@@ -288,114 +274,10 @@ export function useQuizOptions() {
   return { themeId, setThemeId, options };
 }
 
-/** Catégories d'affichage, dans l'ordre de la maquette ; chaque thème porte la sienne (`category` dans les données). « Pour rire » = le mélange. */
-const CATEGORY_ORDER = ["Populaires", "Culture et loisirs", "Sciences et nature"];
-const CHIP_LABEL: Record<string, string> = { "Culture et loisirs": "Culture", "Sciences et nature": "Sciences" };
-const MIX_NAME = "Mélange";
-const norm = (x: string) => x.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
-
 /** Nom du thème choisi (« Mélange » = tous les thèmes), pour le bouton « Sélectionner … ». */
-export const themeLabel = (themeId: string) => (themeId ? THEMES.find((th) => th.id === themeId)?.name ?? MIX_NAME : MIX_NAME);
+export const themeLabel = (themeId: string) => (themeId ? THEMES.find((th) => th.id === themeId)?.name ?? "Mélange" : "Mélange");
 
-/** Tuile 156×86 (maquette TelChoixQuiz) : dégradé sombre teinté, emoji penché à droite ; la tuile choisie passe en lime. */
-function ThemeTile({ name, emoji, color, on, onPick }: { name: string; emoji: string; color: string; on: boolean; onPick: () => void }) {
-  return (
-    <button type="button" role="radio" aria-checked={on} onClick={onPick}
-      className={`relative flex h-[5.375rem] w-[9.75rem] shrink-0 snap-start flex-col justify-center overflow-hidden rounded-[18px] px-3.5 text-left ${on ? "text-ink" : "text-[#F6F3FF]"}`}
-      style={{ background: on ? "#C6FF3D" : `linear-gradient(135deg, ${color}66 0%, #271E5E 70%)` }}>
-      <span aria-hidden className="absolute -bottom-3.5 -right-1.5 -rotate-12 text-[4rem] leading-none opacity-95 drop-shadow-[0_4px_6px_rgba(0,0,0,.35)]">{emoji}</span>
-      <span className="relative max-w-[70%] font-display text-[1.125rem] font-extrabold leading-[1.1]">{name}</span>
-      {on && <span aria-hidden className="absolute right-2 top-2 grid h-6 w-6 place-items-center rounded-full bg-ink text-xs text-lime">✓</span>}
-    </button>
-  );
-}
-
-/** Sélecteur de thème : recherche, catégories (`category` des données), rangées de tuiles (le quiz n'a plus de réglage nombre/temps). `full` = plein écran téléphone. */
-export function QuizSetup({ o, full }: { o: ReturnType<typeof useQuizOptions>; full?: boolean }) {
-  const [q, setQ] = useState("");
-  const [cat, setCat] = useState("");
-  const needle = norm(q.trim());
-  const match = (th: { name: string }) => !needle || norm(th.name).includes(needle);
-  // Seuls les thèmes classés (`category`) sont proposés par rangée ; les anciens thèmes sans catégorie ne sont jouables que via « Mélange ».
-  const names = [...CATEGORY_ORDER, ...THEMES.map((th) => th.category ?? "").filter((c, i, a) => c && !CATEGORY_ORDER.includes(c) && a.indexOf(c) === i)];
-  const rows = names
-    .filter((n) => !cat || n === cat)
-    .map((n) => ({ name: n, items: THEMES.filter((th) => th.category === n && match(th)) }))
-    .filter((c) => c.items.length > 0);
-  const showMix = (!cat || cat === "Pour rire") && (!needle || norm(MIX_NAME).includes(needle) || norm(tq.allThemes).includes(needle));
-  const cats = [...names, "Pour rire"];
-  const chip = (on: boolean) => `inline-flex min-h-11 shrink-0 items-center rounded-full px-4 text-[max(12px,.9375rem)] font-bold ${on ? "bg-violet text-white" : "border-2 border-line2"}`;
-  const row = (expanded: boolean) => `flex gap-2.5 ${expanded ? "flex-wrap px-4" : "snap-x snap-mandatory scroll-pl-4 overflow-x-auto overscroll-x-contain px-4 [scrollbar-width:none]"}`;
-  const head = (name: string) => (
-    <div className="flex items-baseline justify-between px-4">
-      <h2 className="font-display text-xl font-extrabold leading-[1.2]">{name}</h2>
-      {!cat && <button type="button" onClick={() => setCat(name)} className="-my-2.5 inline-flex min-h-11 items-center px-1 text-sm font-bold text-lime">Voir tout ›</button>}
-    </div>
-  );
-  const empty = rows.length === 0 && !showMix;
-  return (
-    <div className={full ? "flex min-h-0 flex-1 flex-col gap-3 text-left" : "grid w-full max-w-3xl gap-3 rounded-[28px] bg-panel p-4 text-left"}>
-      {!full && <h3 className="font-display text-2xl font-extrabold">Quiz : choisis un thème</h3>}
-      <label className="flex h-12 min-h-11 shrink-0 items-center gap-2.5 rounded-full border-2 border-line2 bg-card px-[1.125rem] focus-within:border-lime">
-        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#F6F3FF" strokeWidth="2.4" strokeLinecap="round" aria-hidden><circle cx="11" cy="11" r="7" /><path d="M20 20l-4-4" /></svg>
-        <input type="search" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Rechercher un thème" placeholder="Rechercher un thème…" enterKeyHint="search" autoComplete="off"
-          className="min-w-0 flex-1 bg-transparent text-[max(16px,1.0625rem)] font-medium text-[#F6F3FF] outline-none placeholder:text-soft" />
-      </label>
-      <div className="flex shrink-0 gap-2 overflow-x-auto [scrollbar-width:none]" role="group" aria-label="Catégories">
-        <button type="button" aria-pressed={cat === ""} onClick={() => setCat("")} className={chip(cat === "")}>Tous</button>
-        {cats.map((c) => <button type="button" key={c} aria-pressed={cat === c} onClick={() => setCat(c)} className={chip(cat === c)}>{CHIP_LABEL[c] ?? c}</button>)}
-      </div>
-      <div role="radiogroup" aria-label={tq.theme} className={`grid content-start gap-3.5 overflow-y-auto overflow-x-hidden pt-2 ${full ? "-mx-4 min-h-0 flex-1" : "-mx-4 max-h-[40vh]"}`}>
-        {rows.map((c) => (
-          <section key={c.name} className="grid gap-1.5">
-            {head(c.name)}
-            <div className={row(!!cat)}>
-              {c.items.map((th) => <ThemeTile key={th.id} name={th.name} emoji={th.emoji} color={hueColor(th.hue)} on={o.themeId === th.id} onPick={() => o.setThemeId(th.id)} />)}
-            </div>
-          </section>
-        ))}
-        {showMix && (
-          <section className="grid gap-1.5">
-            {head("Pour rire")}
-            <div className={row(!!cat)}><ThemeTile name={MIX_NAME} emoji="🎲" color="#C6FF3D" on={o.themeId === ""} onPick={() => o.setThemeId("")} /></div>
-          </section>
-        )}
-        {empty && <p role="status" className="px-4 text-soft">Aucun thème ne correspond à « {q} ».</p>}
-      </div>
-    </div>
-  );
-}
-
-/** Réglages du quiz en une seule vue (modale hôte) : thèmes en pastilles. */
-export function QuizSettings({ o }: { o: ReturnType<typeof useQuizOptions> }) {
-  const chip = (on: boolean) => `inline-flex min-h-11 items-center rounded-full px-5 text-lg font-bold ${on ? "bg-lime text-ink" : "border-2 border-line2"}`;
-  return (
-    <div className="grid gap-4">
-      <div role="radiogroup" aria-label={tq.theme} className="flex flex-wrap gap-2.5">
-        <button type="button" role="radio" aria-checked={o.themeId === ""} onClick={() => o.setThemeId("")} className={chip(o.themeId === "")}>🎲 {tq.allThemes}</button>
-        {THEMES.map((th) => (
-          <button type="button" key={th.id} role="radio" aria-checked={o.themeId === th.id} onClick={() => o.setThemeId(th.id)} className={chip(o.themeId === th.id)}>{th.emoji} {th.name}</button>
-        ))}
-      </div>
-      <p className="text-base text-soft">Chaque question s'affiche 5 s seule, puis les options apparaissent et le chrono démarre.</p>
-    </div>
-  );
-}
-
-/** Boutons de l'hôte pendant le quiz : passer le minuteur, question suivante. */
-export function QuizHostControls({ view, wide }: { view: RoomView; wide?: boolean }) {
-  const g = view.game?.view as QuizViewData | undefined;
-  if (!g || g.phase === "done") return null;
-  const ghost = wide ? "d-ghost" : "btn-ghost px-5 py-3 text-lg", lime = wide ? "d-lime" : "btn-lime px-5 py-3 text-lg";
-  const skipResults = <button onClick={() => conn.send({ t: "host.cmd", name: "skip" })} className={ghost}>Passer les résultats</button>;
-  if (g.phase === "summary") return skipResults;
-  if (g.phase === "intro" || g.phase === "question")
-    return <button onClick={() => conn.send({ t: "host.cmd", name: "skip" })} className={ghost}>{g.phase === "intro" ? tq.showOptions : tq.skip}</button>;
-  const last = g.index + 1 >= g.total;
-  return (
-    <>
-      {skipResults}
-      <button onClick={() => conn.send({ t: "host.cmd", name: "next" })} className={lime}>{last ? tq.seeResults : tq.next} ›</button>
-    </>
-  );
+/** Sélecteur de thème du quiz : recherche + galerie par catégorie (le temps vient de chaque question, le nombre = toutes celles du thème). */
+export function QuizSetup({ o }: { o: ReturnType<typeof useQuizOptions> }) {
+  return <ThemePicker o={o} label={tq.theme} />;
 }

@@ -4,6 +4,8 @@ import { GameView } from "./GameView";
 import { Avatar, loadProfile, ProfileForm, saveProfile, type Profile } from "../avatar";
 import { NavBar } from "../NavBar";
 import { AdminPanel, DisplayRoom, PhaseBanner, ReactionsMenu, Results, useWide } from "../room-ui";
+import { Button } from "../ds";
+import { ExitIcon, hasLock, Icon, IconButton, LockIcon, PowerIcon } from "../ds/shell";
 import { ConfirmModal } from "../Modal";
 import { navigate } from "../main";
 import { t, tb } from "../i18n";
@@ -67,25 +69,21 @@ export function Room({ id }: { id?: string }) {
 
   const leave = () => { conn.send({ t: "leave" }); conn.stop(); store.remove("hasRoom"); navigate("/play"); };
   // L'hôte ne « quitte » pas : il clôture la room pour tous (après confirmation). Les autres quittent seulement.
-  const leaveButton = (className: string, icon?: boolean) => view?.you.role === "host" ? (
+  // `icon` = icône d'angle (grand écran) ; sinon bouton texte (téléphone).
+  const isHostRole = view?.you.role === "host";
+  const leaveButton = (icon?: boolean) => (
     <>
-      {icon ? (
-        <button onClick={() => setConfirmClose(true)} aria-label={t.closeRoom} title={t.closeRoom} className="d-icon">
-          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#FF8FB8" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="M12 3v8" /><path d="M6.6 6.6a8 8 0 1 0 10.8 0" /></svg>
-        </button>
-      ) : <button onClick={() => setConfirmClose(true)} className={className}>{t.closeRoom}</button>}
-      {confirmClose && (
+      {icon
+        ? <IconButton label={isHostRole ? t.closeRoom : t.leaveRoom} onClick={isHostRole ? () => setConfirmClose(true) : leave}>{isHostRole ? <PowerIcon color="var(--ds-pink-soft)" /> : <ExitIcon color="var(--ds-pink-soft)" />}</IconButton>
+        : <Button variant={isHostRole ? "danger" : "ghost"} onClick={isHostRole ? () => setConfirmClose(true) : leave}>{isHostRole ? t.closeRoom : t.leaveRoom}</Button>}
+      {isHostRole && confirmClose && (
         <ConfirmModal title={t.closeRoomTitle} confirmLabel={t.closeRoomConfirm} cancelLabel={t.cancel} danger
           onConfirm={leave} onCancel={() => setConfirmClose(false)}>
           <p>{t.closeRoomText}</p>
         </ConfirmModal>
       )}
     </>
-  ) : icon ? (
-    <button onClick={leave} aria-label={t.leaveRoom} title={t.leaveRoom} className="d-icon">
-      <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#FF8FB8" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="M10 4H5v16h5" /><path d="M16 8l4 4-4 4" /><path d="M20 12H9" /></svg>
-    </button>
-  ) : <button onClick={leave} className={className}>{t.leaveRoom}</button>;
+  );
   const shell = (children: React.ReactNode) => (<><NavBar profile={profile} locked />{children}</>);
 
   if (!profile) {
@@ -101,7 +99,7 @@ export function Room({ id }: { id?: string }) {
         {error?.code === "room_not_found" ? (
           <>
             <p role="alert">{t.roomGone}</p>
-            <button onClick={() => navigate("/play")} className="btn-lime px-6 py-3">{t.backToPlay}</button>
+            <Button onClick={() => navigate("/play")}>{t.backToPlay}</Button>
           </>
         ) : (
           <>
@@ -121,11 +119,11 @@ export function Room({ id }: { id?: string }) {
   if (wide) {
     const animator = view.mode === "host" && isHost; // l'écran de l'animateur est l'écran principal : pas de réactions à envoyer
     return (
-      <DisplayRoom view={view} status={status}>
-        {canEdit && <button type="button" onClick={() => setEditing(true)} aria-label={t.editProfile} title={t.editProfile} className="d-icon" style={{ order: -3 }}><Avatar seed={profile.avatar} size={36} /></button>}
-        {isHost ? <AdminPanel view={view} wide /> : <span />}
-        {animator ? <span /> : <ReactionsMenu />}
-        <span className="corner corner-1">{leaveButton("d-pinkline", view.phase !== "results")}</span>
+      <DisplayRoom view={view} status={status}
+        corners={<>{leaveButton(true)}{hasLock(view) && <IconButton label={`${t.lock} la room`} aria-pressed={view.locked} onClick={() => conn.send({ t: "host.lock", locked: !view.locked })}><LockIcon locked={view.locked} /></IconButton>}</>}>
+        {canEdit && <IconButton label={t.editProfile} onClick={() => setEditing(true)}><Avatar seed={profile.avatar} size={36} /></IconButton>}
+        {!animator && <ReactionsMenu />}
+        {isHost && <AdminPanel view={view} wide />}
         {editor}
       </DisplayRoom>
     );
@@ -153,18 +151,19 @@ export function Room({ id }: { id?: string }) {
       {!playing && <PhoneNav profile={profile} onEdit={canEdit ? () => setEditing(true) : undefined} />}
       <main className={`flex min-h-0 flex-1 flex-col overflow-x-hidden px-4 ${hostLobby ? "gap-[1.125rem] overflow-y-auto pt-1" : view.phase === "lobby" ? "gap-3.5 overflow-hidden pt-2" : "gap-3 overflow-y-auto pt-2"}`}>
         {playing && (
-          <div className="flex min-h-11 shrink-0 items-center justify-between gap-2">
-            <div className="flex min-w-0 items-center gap-2.5">
-              <span className="inline-flex shrink-0 overflow-hidden rounded-full leading-none ring-[3px] ring-lime"><Avatar seed={profile.avatar} size={44} /></span>
-              <span className="chip-room min-w-0 truncate whitespace-nowrap text-sm" style={{ padding: "6px 12px" }}>{t.roomLabel} {view.code}</span>
-            </div>
-            <div className="flex shrink-0 items-center gap-1">
+          <div className="sh-phonebar">
+            <span className="sh-phonebar-id">
+              <span className="sh-me"><Avatar seed={profile.avatar} size={44} /></span>
+              <span className="ds-chip-room">{t.roomLabel} {view.code}</span>
+            </span>
+            <span className="sh-phonebar-tools">
               <FullscreenButton />
               <span ref={setSlot} className="inline-flex" />
-              {isHost && <button type="button" onClick={() => setSheet(true)} aria-label={t.hostOptions} aria-haspopup="dialog" className="grid h-11 w-11 place-items-center rounded-full text-soft hover:bg-card active:bg-card">
-                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden><circle cx="5" cy="12" r="1.6" /><circle cx="12" cy="12" r="1.6" /><circle cx="19" cy="12" r="1.6" /></svg>
-              </button>}
-            </div>
+              <ReactionsMenu down />
+              {isHost && <IconButton label={t.hostOptions} onClick={() => setSheet(true)} aria-haspopup="dialog">
+                <Icon fill="currentColor"><circle cx="5" cy="12" r="1.6" /><circle cx="12" cy="12" r="1.6" /><circle cx="19" cy="12" r="1.6" /></Icon>
+              </IconButton>}
+            </span>
           </div>
         )}
         {status !== "open" && <p role="status" className="shrink-0 rounded-2xl bg-amber/20 p-2 text-center font-bold text-amber">{t.reconnecting}</p>}
@@ -179,7 +178,7 @@ export function Room({ id }: { id?: string }) {
             </div>
             {suggestBox}
             {isHost && !playing && <AdminPanel view={view} />}
-            {!playing && leaveButton("inline-flex min-h-11 shrink-0 items-center self-start text-sm font-bold text-soft underline hover:text-[#F6F3FF]")}
+            {!playing && <div className="sh-row">{leaveButton()}<ReactionsMenu /></div>}
           </>
         )}
       </main>
@@ -200,10 +199,12 @@ export function Room({ id }: { id?: string }) {
         </ConfirmModal>
       )}
       {editor}
-      <div className="shrink-0 border-t-2 border-card px-4 pt-1.5" style={{ paddingBottom: "max(.5rem, env(safe-area-inset-bottom))" }}>
-        {hostLobby && <div className="pb-2 pt-1.5"><HostLobbyActions view={view} onPickGame={() => setHostStep("games")} onClose={() => setConfirmClose(true)} /></div>}
-        <ReactionsMenu />
-      </div>
+      {hostLobby && (
+        <div className="sh-phone-foot" style={{ paddingBottom: "max(.5rem, env(safe-area-inset-bottom))" }}>
+          <HostLobbyActions view={view} onPickGame={() => setHostStep("games")} onClose={() => setConfirmClose(true)} />
+          <ReactionsMenu />
+        </div>
+      )}
     </>,
   );
 }
@@ -216,7 +217,7 @@ function OfflineExit() {
   return (
     <>
       <p className="text-base">{t.offlineLeave}</p>
-      <button onClick={() => navigate("/play")} className="btn-ghost px-6 py-3 text-base">{t.backToPlay}</button>
+      <Button variant="ghost" onClick={() => navigate("/play")}>{t.backToPlay}</Button>
     </>
   );
 }

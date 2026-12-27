@@ -1,0 +1,25 @@
+/* Résultats finaux : podium du Top 3 + liste du reste. Unité unique --s, planchers lisibles. */
+@media (min-width: 768px) { .res { padding-top: calc(56 * var(--s)); } } /* place du bandeau « activer le son » */
+.res { display: flex; flex-direction: column; flex: 1; min-height: 0; width: 100%; max-width: var(--ds-content); margin-inline: auto; gap: calc(14 * var(--s)); color: var(--ds-text); }
+.res ol { list-style: none; margin: 0; padding: 0; }
+.res-name { min-width: 0; overflow-wrap: anywhere; font-family: "Bricolage Grotesque", system-ui, sans-serif; font-weight: 800; line-height: 1.12; }
+
+.res-podium { flex: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: end; gap: calc(12 * var(--s)); }
+.res-podium[data-n="1"] { grid-template-columns: minmax(0, 1fr); max-width: calc(420 * var(--s)); min-width: 50%; margin-inline: auto; }
+.res-podium[data-n="2"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.res-podium > li { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: calc(6 * var(--s)); min-width: 0; text-align: center; }
+.res-podium .res-name { font-size: max(14px, calc(26 * var(--s) * var(--fk, 1))); }
+.res-block { display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%; box-sizing: border-box; padding: calc(10 * var(--s)) 4px; border-radius: calc(24 * var(--s)) calc(24 * var(--s)) 0 0; background: var(--rank); color: var(--ds-ink); min-height: calc(120 * var(--s)); }
+[data-rank="1"] .res-block { min-height: calc(190 * var(--s)); }
+[data-rank="3"] .res-block { min-height: calc(90 * var(--s)); }
+.res-rank { font-size: max(24px, calc(56 * var(--s) * var(--fk, 1))); line-height: 1; }
+.res-total { font-size: max(16px, calc(30 * var(--s) * var(--fk, 1))); line-height: 1.1; white-space: nowrap; }
+.res-block small { font-size: max(12px, calc(18 * var(--s))); font-weight: 700; white-space: nowrap; }
+.res-gap { display: none; }
+
+.res-list { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: calc(8 * var(--s)); scrollbar-width: thin; scrollbar-color: var(--ds-lime) var(--ds-card); }
+.res-list > li { flex: none; display: flex; align-items: center; gap: max(8px, calc(14 * var(--s))); box-sizing: border-box; min-height: max(var(--ds-tap), calc(64 * var(--s))); padding: calc(6 * var(--s)) max(12px, calc(20 * var(--s))); border-radius: 999px; background: var(--ds-panel); }
+.res-n { flex: none; min-width: 2ch; text-align: center; font-size: max(15px, calc(26 * var(--s) * var(--fk, 1))); }
+.res-list .res-name { flex: 1; font-size: max(15px, calc(24 * var(--s) * var(--fk, 1))); }
+.res-sum { flex: none; color: var(--ds-lime); white-space: nowrap; text-align: right; font-size: max(16px, calc(28 * var(--s) * var(--fk, 1))); }
+.res-name small { display: block; margin-top: 2px; color: var(--ds-soft); font-family: system-ui, sans-serif; font-weight: 700; font-size: max(12px, calc(16 * var(--s))); }

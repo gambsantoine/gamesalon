@@ -12,7 +12,7 @@ import { PARTY_SCENARIOS, buildParty, partyGameId, type PartyScenario } from "./
  * scores à 5 chiffres, 24 joueurs…) pour éprouver les mises en page.
  */
 export type Scenario =
-  | "lobby" | "lobby-full" | "choosing-game" | "choosing-theme"
+  | "lobby" | "lobby-full" | "choosing-game" | "choosing-theme" | "choosing-settings"
   | "quiz-intro" | "quiz-question" | "quiz-answered" | "quiz-reveal" | "quiz-summary"
   | "blind-intro" | "blind-listen" | "blind-reveal" | "results" | PartyScenario;
 export type Role = "tv" | "host" | "player" | "distance";
@@ -20,7 +20,7 @@ export type TextMode = "normal" | "long" | "max";
 
 export const SCENARIOS: { id: Scenario; label: string }[] = [
   { id: "lobby", label: "Lobby" }, { id: "lobby-full", label: "Lobby plein (24 joueurs)" },
-  { id: "choosing-game", label: "Choix du jeu" }, { id: "choosing-theme", label: "Choix du thème" },
+  { id: "choosing-game", label: "Choix du jeu" }, { id: "choosing-theme", label: "Choix du thème" }, { id: "choosing-settings", label: "Réglages (récap)" },
   { id: "quiz-intro", label: "Quiz · lecture" }, { id: "quiz-question", label: "Quiz · question" },
   { id: "quiz-answered", label: "Quiz · réponse envoyée" }, { id: "quiz-reveal", label: "Quiz · résultat" },
   { id: "quiz-summary", label: "Quiz · récap vitesse" },
@@ -111,7 +111,7 @@ export function buildMock(scenario: Scenario, role: Role, seed: number, mode: Te
     roomId: "MOCK", code: "4F5U4", mode: roomMode, phase, locked: false,
     hostId: role === "player" ? players[0]!.playerId : mine.playerId,
     selectedGame: isGame || scenario === "results" ? (party ?? (blind ? "blindtest" : "quiz")) : null,
-    choosing: scenario === "choosing-game" ? { step: "game" } : scenario === "choosing-theme" ? { step: "theme", theme: pick(r, THEMES).name } : null,
+    choosing: scenario === "choosing-game" ? { step: "game" } : scenario === "choosing-theme" ? { step: "theme", theme: pick(r, THEMES).id } : scenario === "choosing-settings" ? { step: "settings", theme: pick(r, THEMES).id } : null,
     players,
     you: role === "tv" ? { role: "display" } : role === "host" ? { role: "host", playerId: mine.playerId } : { role: "player", playerId: mine.playerId },
     games: ["quiz", "blindtest", "whoismost", "undercover"],

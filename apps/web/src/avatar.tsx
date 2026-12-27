@@ -1,5 +1,8 @@
 import { useRef, useState } from "react";
 import { useDialog } from "./Modal";
+import { Button } from "./ds";
+import "./ds/who.css";
+import "./ds/lobby.css";
 import { store } from "./net";
 
 /** Les avatars fournis : PNG 256×256 à fond transparent dans /public/avatars, fond coloré ajouté en CSS. */
@@ -66,7 +69,7 @@ export const loadProfile = (): Profile | null => {
 };
 export const saveProfile = (p: Profile) => store.set("profile", JSON.stringify(p));
 
-/** ENTRY-03/04/05 : fenêtre modale d'édition du profil : avatar, couleur de fond et pseudo.
+/** ENTRY-03/04/05 : fenêtre modale d'édition du profil : avatar, couleur de fond et pseudo. Portrait uniquement ; elle défile si l'écran est court.
  *  Sans `onCancel` (premier passage, aucun profil) elle ne peut pas être fermée. */
 export function ProfileForm({ initial, onDone, onCancel, submitLabel }: {
   initial?: Profile | null; onDone: (p: Profile) => void; onCancel?: () => void; submitLabel: string;
@@ -80,50 +83,37 @@ export function ProfileForm({ initial, onDone, onCancel, submitLabel }: {
   const pseudoRef = useRef<HTMLInputElement>(null);
   // Focus piégé dans la fenêtre, Échap pour annuler (si possible), focus rendu à l'élément d'origine à la fermeture.
   const box = useDialog<HTMLFormElement>(() => onCancel?.(), pseudoRef);
-  const ring = (on: boolean) => (on ? "ring-4 ring-lime" : "ring-2 ring-line");
   return (
-    <div className="fixed inset-0 z-50 flex h-[100dvh] items-stretch justify-center overflow-hidden bg-ink/85 p-0 sm:items-center sm:p-4"
-      onMouseDown={(e) => { if (onCancel && e.target === e.currentTarget) onCancel(); }}>
-      <form ref={box} role="dialog" aria-modal="true" aria-labelledby="profile-title" className="flex h-full max-h-[100dvh] w-full max-w-md flex-col gap-4 overflow-y-auto bg-panel px-6 pb-[max(1.5rem,env(safe-area-inset-bottom))] pt-[max(1.5rem,env(safe-area-inset-top))] sm:h-auto sm:max-h-[calc(100dvh-2rem)] sm:gap-4 sm:rounded-[36px] sm:p-6 [@media(max-height:500px)]:grid [@media(max-height:500px)]:max-w-3xl [@media(max-height:500px)]:grid-cols-2 [@media(max-height:500px)]:gap-4 [@media(max-height:500px)]:rounded-none [@media(max-height:500px)]:p-3"
+    <div className="dlg-back prof-back" onMouseDown={(e) => { if (onCancel && e.target === e.currentTarget) onCancel(); }}>
+      <form ref={box} role="dialog" aria-modal="true" aria-labelledby="profile-title" className="prof"
         onSubmit={(e) => { e.preventDefault(); if (ok) onDone({ pseudo: pseudo.trim(), avatar: seed }); }}>
-        <div className="contents [@media(max-height:500px)]:flex [@media(max-height:500px)]:min-h-0 [@media(max-height:500px)]:flex-col [@media(max-height:500px)]:gap-2 [@media(max-height:500px)]:overflow-hidden">
-        <h2 id="profile-title" className="shrink-0 text-center font-display text-3xl font-extrabold sm:text-4xl [.kb-open_&]:hidden">Ton <span className="text-lime">profil</span></h2>
-        <div className="flex shrink-0 items-center justify-center gap-4 [@media(max-height:500px)]:hidden">
-          <Avatar seed={seed} size={80} />
-          <span className="max-w-[10rem] truncate text-xl font-bold">{pseudo.trim() || "Ton pseudo"}</span>
-        </div>
-        <div className="flex min-h-[11rem] flex-1 flex-col [.kb-open_&]:hidden">
-          <p className="mb-2 shrink-0 text-sm font-bold text-soft">Avatar</p>
-          <div className="grid min-h-0 flex-1 grid-cols-5 content-start justify-items-center gap-x-2 gap-y-3 overflow-y-auto overscroll-contain rounded-2xl p-1 pr-2 [scrollbar-color:#C6FF3D_#271E5E] [scrollbar-width:thin] [&::-webkit-scrollbar]:w-2 [&::-webkit-scrollbar-thumb]:rounded-full [&::-webkit-scrollbar-thumb]:bg-lime/80 [&::-webkit-scrollbar-track]:rounded-full [&::-webkit-scrollbar-track]:bg-line" role="group" aria-label="Avatar">
+        <h2 id="profile-title" className="ds-t-title prof-hide">Ton <span style={{ color: "var(--ds-lime)" }}>profil</span></h2>
+        <div className="prof-me prof-hide"><Avatar seed={seed} size={80} /></div>
+        <div className="prof-hide">
+          <p className="prof-label ds-t-small">Avatar</p>
+          <div className="prof-avatars" role="group" aria-label="Avatar">
             {AVATARS.map((a) => (
-              <button type="button" key={a.id} aria-label={a.id} aria-pressed={id === a.id} onClick={() => setId(a.id)}
-                className={`rounded-full p-1 ${ring(id === a.id)}`}><Avatar seed={makeSeed(a.id, hue)} size={54} /></button>
+              <button type="button" key={a.id} aria-label={a.id} aria-pressed={id === a.id} onClick={() => setId(a.id)} className="prof-pick"><Avatar seed={makeSeed(a.id, hue)} size={54} /></button>
             ))}
           </div>
         </div>
-        </div>
-        <div className="contents [@media(max-height:500px)]:flex [@media(max-height:500px)]:min-h-0 [@media(max-height:500px)]:flex-col [@media(max-height:500px)]:justify-between [@media(max-height:500px)]:gap-2 [@media(max-height:500px)]:overflow-hidden">
-        <div className="shrink-0 [.kb-open_&]:hidden">
-          <p className="mb-2 text-sm font-bold text-soft">Couleur de fond</p>
-          <div className="flex flex-wrap justify-center gap-1.5" role="group" aria-label="Couleur de fond">
-            <button type="button" aria-label="Couleur d'origine" aria-pressed={hue === undefined} onClick={() => setHue(undefined)}
-              className={`h-10 w-10 rounded-full border-2 border-line2 text-xs ${ring(hue === undefined)}`}>auto</button>
+        <div className="prof-hide">
+          <p className="prof-label ds-t-small">Couleur de fond</p>
+          <div className="prof-colors" role="group" aria-label="Couleur de fond">
+            <button type="button" aria-label="Couleur d'origine" aria-pressed={hue === undefined} onClick={() => setHue(undefined)} className="prof-pick sw" data-auto>auto</button>
             {HUES.map((h) => (
-              <button type="button" key={h} aria-label={HUE_NAMES[h] ?? `Couleur ${h}`} aria-pressed={hue === h} onClick={() => setHue(h)}
-                className={`h-10 w-10 rounded-full ${ring(hue === h)}`} style={{ background: hueColor(h) }} />
+              <button type="button" key={h} aria-label={HUE_NAMES[h] ?? `Couleur ${h}`} aria-pressed={hue === h} onClick={() => setHue(h)} className="prof-pick sw" style={{ background: hueColor(h) }} />
             ))}
           </div>
         </div>
-        <label className="grid shrink-0 gap-1 text-left">
-          <span className="font-bold">Ton pseudo</span>
-          <input value={pseudo} onChange={(e) => setPseudo(e.target.value)} maxLength={15} autoComplete="off" autoCapitalize="words" spellCheck={false} enterKeyHint="done" ref={pseudoRef} required aria-describedby="pseudo-hint" aria-invalid={pseudo.length > 0 && !ok ? true : undefined}
-            className="field p-4 text-lg" />
-          <span id="pseudo-hint" aria-live="polite" className={`text-sm ${pseudo.length > 0 && !ok ? "text-pink" : "text-soft"}`}>{pseudo.length > 0 && !ok ? "Encore un caractère : 2 à 15 caractères" : "2 à 15 caractères"}</span>
+        <label className="prof-field ds-t-body">
+          Ton pseudo
+          <input className="who-field" value={pseudo} onChange={(e) => setPseudo(e.target.value)} maxLength={15} autoComplete="off" autoCapitalize="words" spellCheck={false} enterKeyHint="done" ref={pseudoRef} required aria-describedby="pseudo-hint" aria-invalid={pseudo.length > 0 && !ok ? true : undefined} />
+          <span id="pseudo-hint" aria-live="polite" className="prof-hint ds-t-small" data-bad={pseudo.length > 0 && !ok ? "true" : undefined}>{pseudo.length > 0 && !ok ? "Encore un caractère : 2 à 15 caractères" : "2 à 15 caractères"}</span>
         </label>
-        <div className="flex shrink-0 justify-end gap-3 pt-1 max-sm:[&>button]:flex-1">
-          {onCancel && <button type="button" onClick={onCancel} className="btn-ghost px-5 py-4">Annuler</button>}
-          <button disabled={!ok} className="btn-lime px-7 py-4 text-lg">{submitLabel}</button>
-        </div>
+        <div className="prof-actions">
+          {onCancel && <Button variant="ghost" onClick={onCancel}>Annuler</Button>}
+          <Button type="submit" disabled={!ok}>{submitLabel}</Button>
         </div>
       </form>
     </div>

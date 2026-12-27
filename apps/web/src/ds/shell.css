@@ -1,0 +1,45 @@
+/* Coque de la salle (grand écran) : cadre, coins, barre du bas. Unité --s uniquement (cf. tokens.css). */
+.sh-room { position: relative; box-sizing: border-box; height: 100dvh; width: 100%; display: flex; flex-direction: column; gap: calc(16 * var(--s)); overflow: hidden; background: var(--ds-ink); color: var(--ds-text);
+  --sh-pad: max(12px, calc(24 * var(--s)));
+  padding: max(var(--sh-pad), env(safe-area-inset-top)) max(var(--sh-pad), env(safe-area-inset-right)) max(var(--sh-pad), env(safe-area-inset-bottom)) max(var(--sh-pad), env(safe-area-inset-left)); }
+/* UNE seule valeur du nombre d'icônes d'angle : posée par la salle (--sh-corners), elle remplace le `corners` de chaque jeu. */
+.ds-screen { --ds-corners: var(--sh-corners, 1) !important; }
+/* Emplacement des icônes d’angle (verrou, quitter) : en haut à droite, sur la place que `.ds-head` leur réserve. */
+.sh-corners { position: absolute; z-index: 20; top: var(--sh-pad); right: var(--sh-pad); display: flex; flex-direction: row-reverse; gap: 10px; }
+.sh-ico { width: max(20px, calc(26 * var(--s))); height: max(20px, calc(26 * var(--s))); }
+.sh-offline { flex: none; align-self: center; margin: 0; padding: calc(6 * var(--s)) max(14px, calc(20 * var(--s))); border-radius: 999px; background: #FFB43D; color: var(--ds-ink); font-weight: 800; font-size: max(14px, calc(20 * var(--s))); text-align: center; }
+
+/* Barre du bas : mode + statut du lobby à gauche, actions de l'hôte / réactions à droite. Jamais le code de room (en-tête). */
+.sh-bar { flex: none; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: calc(10 * var(--s)) calc(16 * var(--s)); box-sizing: border-box; width: 100%; padding: calc(10 * var(--s)) calc(14 * var(--s)) calc(10 * var(--s)) calc(26 * var(--s)); border-radius: calc(40 * var(--s)); background: var(--ds-panel); }
+.sh-bar-left { display: flex; flex-wrap: wrap; align-items: center; gap: calc(12 * var(--s)); min-width: 0; font-size: max(14px, calc(20 * var(--s))); font-weight: 700; }
+.sh-mode { border: 2px solid var(--ds-line2); border-radius: 999px; padding: calc(4 * var(--s)) max(10px, calc(14 * var(--s))); font-size: max(13px, calc(18 * var(--s))); font-weight: 700; white-space: nowrap; }
+.sh-bar-right { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: calc(10 * var(--s)); margin-left: auto; min-width: 0; }
+.sh-note { padding-right: calc(16 * var(--s)); color: var(--ds-soft); font-size: max(14px, calc(18 * var(--s))); font-weight: 700; }
+
+/* Fenêtres flottantes ouvertes depuis la barre (réactions, exclure un joueur). */
+.sh-pop { position: absolute; bottom: calc(100% + 10px); z-index: 30; box-sizing: border-box; padding: 8px; border-radius: 24px; background: var(--ds-card); box-shadow: 0 0 0 3px var(--ds-line); }
+.sh-pop[data-up="false"] { bottom: auto; top: calc(100% + 8px); }
+.sh-pop-title { margin: 0; padding: 6px 12px; font-weight: 700; color: var(--ds-soft); }
+.sh-pop-row { display: flex; align-items: center; gap: 10px; width: 100%; box-sizing: border-box; min-height: 48px; padding: 4px 12px 4px 6px; border: 0; border-radius: 999px; background: transparent; color: var(--ds-text); font: inherit; font-weight: 700; text-align: left; cursor: pointer; }
+.sh-pop-row:hover { background: var(--ds-panel); }
+.sh-pop-row > span:nth-child(2) { min-width: 0; flex: 1; overflow-wrap: anywhere; }
+.sh-emojis { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; width: min(20rem, 88vw); }
+.sh-emojis button { height: 48px; border: 0; border-radius: 12px; background: transparent; font-size: 26px; cursor: pointer; }
+.sh-emojis button:hover { background: var(--ds-panel); }
+.sh-anchor { position: relative; display: inline-flex; }
+.sh-pop { right: 0; }
+.sh-kick { width: min(320px, 90vw); max-height: 50dvh; overflow-y: auto; display: grid; gap: 4px; }
+.sh-stack { display: grid; gap: calc(12 * var(--s)); width: 100%; }
+/* Téléphone : bandeau « code · mode · où en est la room » (hors partie). */
+.sh-phase { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 12px; box-sizing: border-box; width: 100%; padding: 12px 16px; border-radius: 24px; background: var(--ds-panel); font-weight: 700; text-align: center; }
+/* Téléphone, en partie : en-tête de la salle (avatar + code à gauche, outils à droite), puis le jeu en plein cadre. */
+.sh-phonebar { display: flex; flex: none; align-items: center; justify-content: space-between; gap: 4px 8px; min-height: var(--ds-tap); }
+.sh-phonebar-id, .sh-phonebar-tools { display: flex; align-items: center; gap: 8px; }
+.sh-phonebar-tools { gap: 2px; flex-wrap: wrap; justify-content: flex-end; }
+.sh-me { display: inline-flex; flex: none; overflow: hidden; border-radius: 50%; line-height: 0; box-shadow: 0 0 0 3px var(--ds-lime); }
+/* Téléphone, hors partie : réactions (et actions du lobby de l'hôte) sous le contenu. */
+.sh-phone-foot { flex: none; display: grid; gap: 8px; padding: 6px 16px 0; border-top: 2px solid var(--ds-card); }
+.sh-phone-foot > .sh-anchor { justify-self: end; }
+.sh-row { display: flex; flex: none; align-items: center; justify-content: space-between; gap: 8px; }
+.sh-bar[data-solo="true"] { width: fit-content; margin-left: auto; padding-left: calc(14 * var(--s)); }
+@media (max-width: 359px) { .sh-me { display: none; } }

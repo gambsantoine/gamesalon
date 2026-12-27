@@ -2,7 +2,8 @@
 // Contrôle automatique de l'affichage : tous les écrans du mock /dev/screen × rôles × tailles, textes aux limites.
 // Détecte : défilement horizontal/vertical de la page, texte tronqué (ellipse / rogné), élément hors écran ou sous un bouton d'angle,
 // police < 12 px, cible tactile < 44 px, écran vide, et vérifie l'écran « Tourne ton téléphone » en paysage.
-// Usage : node scripts/visual/screens-check.mjs [--base URL] [--only sous-chaîne] [--roles tv,host,player,distance] [--text max|normal|both] [--sizes 390x844,1366x650] [--jobs 4] [--shots]
+// Pages d'entrée (/, /play, /link, /pair, /tv simulée) : scénarios « entry-* » × 6 tailles ; `--pages off` les désactive.
+// Usage : node scripts/visual/screens-check.mjs [--base URL] [--pages off] [--only sous-chaîne] [--roles tv,host,player,distance] [--text max|normal|both] [--sizes 390x844,1366x650] [--jobs 4] [--shots]
 //   --base  serveur de dev servant /dev/screen (défaut : VISUAL_BASE ou http://game.localtest.me)
 //   --shots enregistre une capture de chaque échec dans VISUAL_OUT (défaut : /tmp/salon-visual)
 // Code de sortie 1 s'il reste au moins un échec.
@@ -28,6 +29,7 @@ const SIZES_BY_ROLE = {
   distance: ["768x1024", "1366x650", "1920x1080"],
   player: ["320x568", "390x844", "768x1024"],
 };
+const withPages = arg("pages", "on") !== "off";
 const roles = String(arg("roles", "tv,host,player,distance")).split(",");
 const sizeFilter = arg("sizes", null)?.split(",");
 
@@ -40,29 +42,51 @@ for (const sc of ids) for (const role of roles) for (const sz of SIZES_BY_ROLE[r
   for (const text of texts) cases.push({ sc, role, sz, text });
 }
 
+// Pages d'entrée : profil = pseudo de 15 « M » ; `scroll` = la page peut défiler (accueil) ; `install` = bannière « Installer l'app » ;
+// `click` = bouton à ouvrir (texte) avant contrôle.
+const PROFILE_MAX = JSON.stringify({ pseudo: "M".repeat(15), avatar: "renard.330" });
+const PAGE_SIZES = ["320x568", "390x844", "768x1024", "1366x650", "1920x1080", "2560x1440"];
+const PAGES = [
+  { id: "entry-home", path: "/", scroll: true },
+  { id: "entry-play-new", path: "/play" },
+  { id: "entry-play", path: "/play", profile: true },
+  { id: "entry-play-install", path: "/play", profile: true, install: true },
+  { id: "entry-play-modes", path: "/play", profile: true, click: "Créer" },
+  { id: "entry-play-forget", path: "/play", profile: true, click: "Oublier" },
+  { id: "entry-play-edit", path: "/play", profile: true, click: "MMMMMMMMMMMMMMM" },
+  { id: "entry-play-code", path: "/play/ABCDE", profile: true },
+  { id: "entry-link-new", path: "/link" },
+  { id: "entry-link", path: "/link", profile: true },
+  { id: "entry-pair", path: "/pair/123456", profile: true },
+  { id: "entry-tv-pair", path: "/dev/screen?page=tv-pair" },
+  { id: "entry-tv-wait", path: "/dev/screen?page=tv-wait" },
+].filter((p) => p.id.includes(only));
+for (const pg of withPages ? PAGES : []) for (const sz of PAGE_SIZES) if (!sizeFilter || sizeFilter.includes(sz)) cases.push({ sc: pg.id, role: "page", sz, text: "-", page: pg });
+
 /** Exécuté dans la page : renvoie la liste des problèmes détectés. */
-function inspect() {
+function inspect(o = {}) {
   const issues = [];
   const vw = innerWidth, vh = innerHeight;
   const de = document.documentElement;
   if (de.scrollWidth > vw + 1) issues.push(`hscroll:${de.scrollWidth}>${vw}`);
-  if (de.scrollHeight > vh + 1) issues.push(`vscroll:${de.scrollHeight}>${vh}`);
+  if (!o.scroll && de.scrollHeight > vh + 1) issues.push(`vscroll:${de.scrollHeight}>${vh}`);
   const label = (e) => `${e.tagName.toLowerCase()}${e.className && typeof e.className === "string" ? "." + e.className.split(" ")[0] : ""}«${(e.textContent || e.getAttribute("aria-label") || "").trim().slice(0, 22)}»`;
-  const visible = (e) => { const r = e.getBoundingClientRect(); if (!r.width || !r.height) return false; const cs = getComputedStyle(e); return cs.visibility !== "hidden" && cs.display !== "none" && +cs.opacity > 0.05 && !e.closest("[aria-hidden=true],.sr-only,.emoji-float"); };
+  const visible = (e) => { const r = e.getBoundingClientRect(); if (!r.width || !r.height) return false; const cs = getComputedStyle(e); return cs.visibility !== "hidden" && cs.display !== "none" && +cs.opacity > 0.05 && !e.closest("[aria-hidden=true],.sr-only,.emoji-float") && !(e.closest("details:not([open])") && !e.closest("summary")); };
   const ownText = (e) => [...e.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim());
   const scrollParent = (e) => { for (let p = e.parentElement; p && p !== document.body; p = p.parentElement) { const o = getComputedStyle(p); if (/(auto|scroll|hidden|clip)/.test(o.overflowY) || /(auto|scroll|hidden|clip)/.test(o.overflowX)) return p; } return null; };
-  const corners = [...document.querySelectorAll(".corner")].filter(visible).map((e) => e.getBoundingClientRect());
+  const corners = [...document.querySelectorAll(".sh-corners > *")].filter(visible).map((e) => e.getBoundingClientRect());
   const seen = new Set();
   const add = (k, e) => { const s = `${k}:${label(e)}`; if (!seen.has(s) && issues.length < 14) { seen.add(s); issues.push(s); } };
   for (const e of document.body.querySelectorAll("*")) {
     if (!visible(e)) continue;
     const cs = getComputedStyle(e), r = e.getBoundingClientRect(), txt = ownText(e);
+    if (o.zones && /(auto|scroll)/.test(cs.overflowX) && e.scrollWidth > e.clientWidth + 1) add("zone-hscroll", e); // pages d'entrée : une zone ne défile jamais à l'horizontale
     if (txt) {
       if (parseFloat(cs.fontSize) < 11.95) add(`font<12(${parseFloat(cs.fontSize).toFixed(1)})`, e);
       if (cs.textOverflow === "ellipsis" && e.scrollWidth > e.clientWidth + 1) add("ellipse", e);
       if (/(hidden|clip)/.test(cs.overflowX + cs.overflowY) && (e.scrollWidth > e.clientWidth + 1 || e.scrollHeight > e.clientHeight + 1) && cs.textOverflow !== "ellipsis") add("rogné", e);
       const sp = scrollParent(e);
-      if (!sp && (r.right > vw + 1 || r.left < -1 || r.bottom > vh + 1 || r.top < -1)) add("hors-écran", e);
+      if (!sp && (r.right > vw + 1 || r.left < -1 || (!o.scroll && (r.bottom > vh + 1 || r.top < -1)))) add("hors-écran", e);
       if (sp && !/(auto|scroll)/.test(getComputedStyle(sp).overflowY + getComputedStyle(sp).overflowX)) {
         const p = sp.getBoundingClientRect();
         if (r.right > p.right + 1 || r.left < p.left - 1 || r.bottom > p.bottom + 1 || r.top < p.top - 1) add("débord-conteneur", e);
@@ -89,13 +113,17 @@ async function worker() {
     let ctx = byViewport.get(c.sz);
     if (!ctx) { ctx = await browser.newContext({ viewport: { width: w, height: h }, ...(phone ? { hasTouch: true, isMobile: true } : {}) }); byViewport.set(c.sz, ctx); }
     const page = await ctx.newPage();
-    const url = `${BASE}/dev/screen?scenario=${c.sc}&role=${c.role}&text=${c.text}&seed=3`;
+    const pg = c.page;
+    const url = pg ? `${BASE}${pg.path}` : `${BASE}/dev/screen?scenario=${c.sc}&role=${c.role}&text=${c.text}&seed=3`;
     let issues;
     try {
+      if (pg) await page.addInitScript((p) => { localStorage.clear(); if (p) localStorage.setItem("profile", p); }, pg.profile ? PROFILE_MAX : null);
       await page.goto(url, { waitUntil: "load" });
+      if (pg?.install) await page.evaluate(() => { const e = new Event("beforeinstallprompt", { cancelable: true }); window.dispatchEvent(e); });
+      if (pg?.click) await page.getByRole("button", { name: pg.click }).first().click({ timeout: 3000 });
       await page.waitForFunction(() => (document.body.innerText || "").trim().length > 2, null, { timeout: 4000 }).catch(() => {});
       await page.waitForTimeout(350);
-      issues = await page.evaluate(inspect);
+      issues = await page.evaluate(inspect, { scroll: !!pg?.scroll, zones: !!pg });
       if (issues.length && shots) await page.screenshot({ path: `${OUT}/${c.sc}_${c.role}_${c.text}_${c.sz}.png` });
     } catch (e) { issues = [`erreur:${String(e).slice(0, 80)}`]; }
     await page.close();
