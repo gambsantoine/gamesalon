@@ -4,7 +4,7 @@ import { promisify } from "node:util";
 /**
  * OUTIL DE TEST (page /dev/music), jamais utilisé par les jeux : résout le flux audio d'une vidéo YouTube avec `yt-dlp`
  * (binaire installé à part, voir Dockerfile `INSTALL_YTDLP`), comme le script `stream_v2.py`. Actif seulement avec
- * SALON_DEV_AUDIO=1. Rien n'est écrit sur disque : on garde l'adresse du flux en mémoire et le serveur la relaie avec `Range`.
+ * SALON_DEV_TOOLS=1. Rien n'est écrit sur disque : on garde l'adresse du flux en mémoire et le serveur la relaie avec `Range`.
  */
 
 const run = promisify(execFile);

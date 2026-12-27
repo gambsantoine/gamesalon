@@ -276,6 +276,8 @@ export class RoomManager {
     const module = this.games.get(gameId);
     if (!module) throw new RoomError("no_game", "Jeu inconnu");
     const players = [...room.players.values()].filter((p) => this.isPlayer(room, p, module));
+    if (module.maxPlayers && players.length > module.maxPlayers) throw new RoomError("bad_message", `${module.maxPlayers} joueurs maximum pour ce jeu`);
+    if (module.minPlayers && players.length < module.minPlayers) throw new RoomError("bad_message", `Il faut au moins ${module.minPlayers} joueurs pour ce jeu`);
     // On construit le nouvel état AVANT de fermer l'ancienne partie : une configuration invalide ne laisse pas la room sans jeu.
     const state = module.initialState(options as never, players, this.ctx());
     if (room.game) this.closeGame(room);

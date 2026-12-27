@@ -63,6 +63,9 @@ export interface AppOptions {
   audio?: AudioRelayOptions;
 }
 
+/** Outils de test (/dev) : demandés explicitement (SALON_DEV_TOOLS=1) ET jamais en production (NODE_ENV=production, posé par l'image prod). */
+export const devToolsEnabled = (env: Record<string, string | undefined> = process.env): boolean => env.SALON_DEV_TOOLS === "1" && env.NODE_ENV !== "production";
+
 export function createApp(opts: AppOptions) {
   /** Derrière un proxy de confiance (Traefik) : l'IP cliente vient de X-Forwarded-For. À n'activer que si le serveur n'est pas joignable directement. */
   const trustProxy = process.env.TRUST_PROXY === "1";
@@ -95,6 +98,8 @@ export function createApp(opts: AppOptions) {
   // ---- HTTP -------------------------------------------------------------
   const app = new Hono();
   app.get("/api/health", (c) => c.json({ ok: true }));
+  // Laboratoire /dev : le client demande ici s'il a le droit de s'afficher (la décision reste côté serveur).
+  app.get("/api/dev/enabled", (c) => c.json({ enabled: devToolsEnabled() }, 200, noStore));
   app.get("/api/room/:code", (c) => {
     if (!codeLimit.allow(trustProxy ? (c.req.header("x-forwarded-for")?.split(",")[0]?.trim() ?? "http") : "http")) return c.json({ error: "rate_limited" }, 429);
     return c.json({ exists: !!rooms.findByCode(c.req.param("code")) });
@@ -138,8 +143,8 @@ export function createApp(opts: AppOptions) {
   app.get("/api/audio/:token", (c) => audioRoute(c.req.param("token"), clientIpOf((n) => c.req.header(n)), c.req.header("range"), false));
   app.get("/api/audio/:token/cover", (c) => audioRoute(c.req.param("token"), clientIpOf((n) => c.req.header(n)), undefined, true));
   // Outil de test (page /dev/music) : relaie une URL directe ou une recherche iTunes avec `Range`, sans jeton de partie.
-  // Désactivé par défaut : à activer explicitement avec SALON_DEV_AUDIO=1 (mêmes protections que le relais : hôtes publics, taille, débit).
-  if (process.env.SALON_DEV_AUDIO === "1") {
+  // Désactivé par défaut : à activer explicitement avec SALON_DEV_TOOLS=1 (mêmes protections que le relais : hôtes publics, taille, débit).
+  if (devToolsEnabled()) {
     app.get("/api/dev/audio", async (c) => {
       if (!audioLimit.allow(clientIpOf((n) => c.req.header(n)))) return Response.json({ error: "rate_limited" }, { status: 429, headers: noStore });
       const url = c.req.query("url"), q = c.req.query("q");

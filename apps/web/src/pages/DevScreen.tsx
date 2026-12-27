@@ -7,7 +7,7 @@ import { Tv } from "./Tv";
 /**
  * /dev/screen?scenario=quiz-question&role=player&seed=42&text=long : un écran réel de l'application nourri de fausses données
  * (aucun serveur, aucune connexion). Sans `seed`, une graine aléatoire est tirée à chaque chargement (diversité à chaque refresh).
- * Les minuteurs sont figés (`conn.mock`). Mêmes garde-fous que /dev (voir devToolsAllowed).
+ * Les minuteurs sont figés (`conn.mock`). Mêmes garde-fous que /dev (voir DevGate).
  */
 export function DevScreen() {
   const [mock] = useState(() => {

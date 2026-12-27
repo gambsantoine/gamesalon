@@ -6,7 +6,7 @@ import WebSocket from "ws";
 import { demoGame } from "@salon/game-demo";
 import { quizGame } from "@salon/game-quiz";
 import type { GameModule } from "@salon/core";
-import { createApp } from "./app.js";
+import { createApp, devToolsEnabled } from "./app.js";
 
 type Msg = Record<string, any>;
 class Client {
@@ -452,18 +452,28 @@ describe("durcissement (relecture de code)", () => {
 
 describe("/api/dev/audio (outil de test, désactivé par défaut)", () => {
   const call = async (env: string | undefined, path: string) => {
-    const old = process.env.SALON_DEV_AUDIO;
-    if (env === undefined) delete process.env.SALON_DEV_AUDIO; else process.env.SALON_DEV_AUDIO = env;
+    const old = process.env.SALON_DEV_TOOLS;
+    if (env === undefined) delete process.env.SALON_DEV_TOOLS; else process.env.SALON_DEV_TOOLS = env;
     try {
       app = createApp({ games: [demoGame as unknown as GameModule] });
       const port = await app.listen(0);
       return await fetch(`http://127.0.0.1:${port}${path}`);
-    } finally { if (old === undefined) delete process.env.SALON_DEV_AUDIO; else process.env.SALON_DEV_AUDIO = old; }
+    } finally { if (old === undefined) delete process.env.SALON_DEV_TOOLS; else process.env.SALON_DEV_TOOLS = old; }
   };
   it("absent par défaut", async () => { expect((await call(undefined, "/api/dev/audio?url=https://exemple.com/a.mp3")).status).toBe(404); });
   it("actif : source manquante = 400, adresse locale refusée", async () => {
     expect((await call("1", "/api/dev/audio")).status).toBe(400);
     await app.close();
     expect((await call("1", "/api/dev/audio?url=" + encodeURIComponent("http://127.0.0.1/a.mp3"))).status).toBe(502);
+  });
+});
+
+describe("outils de test /dev", () => {
+  it("actifs seulement avec SALON_DEV_TOOLS=1 et jamais en production", () => {
+    expect(devToolsEnabled({})).toBe(false);
+    expect(devToolsEnabled({ SALON_DEV_TOOLS: "1" })).toBe(true);
+    expect(devToolsEnabled({ SALON_DEV_TOOLS: "1", NODE_ENV: "development" })).toBe(true);
+    expect(devToolsEnabled({ SALON_DEV_TOOLS: "1", NODE_ENV: "production" })).toBe(false);
+    expect(devToolsEnabled({ SALON_DEV_TOOLS: "true" })).toBe(false);
   });
 });

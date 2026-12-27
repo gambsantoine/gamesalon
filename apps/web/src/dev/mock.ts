@@ -3,6 +3,7 @@ import type { PlayerInfo, RoomView } from "@salon/core";
 import { AVATARS } from "../avatar";
 import type { QuizViewData } from "../pages/QuizView";
 import type { BlindViewData } from "../pages/BlindTestView";
+import { PARTY_SCENARIOS, buildParty, partyGameId, type PartyScenario } from "./mock-party";
 
 /**
  * Données simulées pour /dev : fabrique une RoomView complète (lobby, quiz, blind test, résultats) sans serveur.
@@ -13,7 +14,7 @@ import type { BlindViewData } from "../pages/BlindTestView";
 export type Scenario =
   | "lobby" | "lobby-full" | "choosing-game" | "choosing-theme"
   | "quiz-intro" | "quiz-question" | "quiz-answered" | "quiz-reveal" | "quiz-summary"
-  | "blind-intro" | "blind-listen" | "blind-reveal" | "results";
+  | "blind-intro" | "blind-listen" | "blind-reveal" | "results" | PartyScenario;
 export type Role = "tv" | "host" | "player" | "distance";
 export type TextMode = "normal" | "long" | "max";
 
@@ -25,6 +26,7 @@ export const SCENARIOS: { id: Scenario; label: string }[] = [
   { id: "quiz-summary", label: "Quiz · récap vitesse" },
   { id: "blind-intro", label: "Blind · intro" }, { id: "blind-listen", label: "Blind · écoute" }, { id: "blind-reveal", label: "Blind · résultat" },
   { id: "results", label: "Résultats finaux" },
+  ...PARTY_SCENARIOS,
 ];
 export const ROLES: { id: Role; label: string }[] = [
   { id: "tv", label: "TV (écran principal)" }, { id: "host", label: "Hôte (mode Host)" },
@@ -97,7 +99,8 @@ export function buildMock(scenario: Scenario, role: Role, seed: number, mode: Te
   const count = scenario === "lobby-full" ? 24 : scenario === "lobby" ? 1 + Math.floor(r() * 6) : 3 + Math.floor(r() * (full ? 20 : 6));
   const players = makePlayers(r, Math.max(2, count), mode, mode === "max" || scenario === "results");
   const mine = players[Math.floor(r() * players.length)]!;
-  const isGame = scenario.startsWith("quiz") || scenario.startsWith("blind");
+  const party = partyGameId(scenario);
+  const isGame = scenario.startsWith("quiz") || scenario.startsWith("blind") || !!party;
   const blind = scenario.startsWith("blind");
   const phase: RoomView["phase"] = scenario === "results" ? "results" : isGame ? "playing" : "lobby";
   const roomMode: RoomView["mode"] = role === "distance" ? "distance" : role === "host" ? "host" : "salon";
@@ -105,11 +108,11 @@ export function buildMock(scenario: Scenario, role: Role, seed: number, mode: Te
   const view: RoomView = {
     roomId: "MOCK", code: "4F5U4", mode: roomMode, phase, locked: false,
     hostId: role === "player" ? players[0]!.playerId : mine.playerId,
-    selectedGame: isGame || scenario === "results" ? (blind ? "blindtest" : "quiz") : null,
+    selectedGame: isGame || scenario === "results" ? (party ?? (blind ? "blindtest" : "quiz")) : null,
     choosing: scenario === "choosing-game" ? { step: "game" } : scenario === "choosing-theme" ? { step: "theme", theme: pick(r, THEMES).name } : null,
     players,
     you: role === "tv" ? { role: "display" } : role === "host" ? { role: "host", playerId: mine.playerId } : { role: "player", playerId: mine.playerId },
-    games: ["quiz", "blindtest"],
+    games: ["quiz", "blindtest", "whoismost", "undercover"],
   };
 
   const total = 15, index = 2 + Math.floor(r() * 10);
@@ -130,7 +133,9 @@ export function buildMock(scenario: Scenario, role: Role, seed: number, mode: Te
     answered, players: players.length, rights, finished: false, answeredIds: players.slice(0, answered).map((p) => p.playerId),
   };
 
-  if (scenario.startsWith("quiz")) {
+  if (party) {
+    view.game = buildParty({ scenario: scenario as PartyScenario, players, mine, isPlayer: role !== "tv", r, now, mode });
+  } else if (scenario.startsWith("quiz")) {
     const ph = scenario === "quiz-intro" ? set("intro", 3000, 5000) : scenario === "quiz-reveal" ? set("reveal", 3500, 5000) : scenario === "quiz-summary" ? set("summary", 1500, 3000) : set("question" as const, 12000, seconds * 1000);
     const g: QuizViewData = {
       ...common, ...ph, seconds, introMs: 5000, summaryMs: 3000, revealMs: 5000,

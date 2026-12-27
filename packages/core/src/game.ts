@@ -31,6 +31,9 @@ export interface GameModule<Config = unknown, State = unknown> {
   id: string;
   /** L'hôte joue aussi en mode « host » (jeux de groupe) ; sinon il n'y est qu'animateur. */
   hostPlays?: boolean;
+  /** Effectif accepté (joueurs, hôte compris s'il joue). Au-delà ou en dessous, le lancement est refusé. */
+  minPlayers?: number;
+  maxPlayers?: number;
   initialState(config: Config, players: Player[], ctx: Ctx): State;
   /** Effets à exécuter dès le lancement (ex. minuteur de la première question). */
   start?(state: State, ctx: Ctx): Effect[];

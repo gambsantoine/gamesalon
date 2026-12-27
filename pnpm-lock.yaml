@@ -199,6 +199,9 @@ importers:
       '@salon/game-quiz':
         specifier: workspace:*
         version: link:../../packages/games/quiz
+      '@salon/game-undercover':
+        specifier: workspace:*
+        version: link:../../packages/games/undercover
       '@salon/game-uyw':
         specifier: workspace:*
         version: link:../../packages/games/uyw
@@ -233,6 +236,9 @@ importers:
       '@salon/game-quiz':
         specifier: workspace:*
         version: link:../../packages/games/quiz
+      '@salon/game-undercover':
+        specifier: workspace:*
+        version: link:../../packages/games/undercover
       '@salon/game-uyw':
         specifier: workspace:*
         version: link:../../packages/games/uyw
@@ -290,6 +296,12 @@ importers:
         version: link:../../core
 
   packages/games/quiz:
+    dependencies:
+      '@salon/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/games/undercover:
     dependencies:
       '@salon/core':
         specifier: workspace:*

@@ -1,5 +1,5 @@
 import { DevSounds } from "./DevAudio";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { ROLES, SCENARIOS, TEXT_MODES, type Role, type Scenario, type TextMode } from "../dev/mock";
 
 /**
@@ -42,9 +42,46 @@ const PRESETS: { label: string; ids: string[] }[] = [
   { label: "Tout", ids: DEVICES.map((d) => d.id) },
 ];
 
-/** Le laboratoire n'utilise que des données simulées : aucune restriction d'adresse (utile aussi sur le serveur de test). */
-export function devToolsAllowed(): boolean {
-  return true;
+/** Le serveur décide (SALON_DEV_TOOLS=1 et pas de production) : sans son accord, les pages /dev n'existent pas. */
+export function DevGate({ children, fallback }: { children: ReactNode; fallback: ReactNode }) {
+  const [ok, setOk] = useState<boolean | null>(null);
+  useEffect(() => {
+    fetch("/api/dev/enabled").then((r) => r.json()).then((j: { enabled?: boolean }) => setOk(j.enabled === true), () => setOk(false));
+  }, []);
+  return <>{ok === null ? null : ok ? children : fallback}</>;
+}
+
+const GROUPS: [string, (id: string) => boolean][] = [
+  ["Lobby et choix", (id) => id.startsWith("lobby") || id.startsWith("choosing") || id === "results"], ["Quiz", (id) => id.startsWith("quiz")],
+  ["Blind test", (id) => id.startsWith("blind")], ["Le Grand Vote", (id) => id.startsWith("who-")],
+  ["Use Your Words (en veille)", (id) => id.startsWith("uyw-")], ["Undercover", (id) => id.startsWith("uc-")],
+];
+
+/** Tous les liens de test au même endroit : outils, puis chaque écran de chaque jeu en plein écran, par rôle. */
+function TestLinks() {
+  const link = "rounded-full bg-[#271E5E] px-3 py-1 font-bold hover:bg-violet";
+  return (
+    <details open className="mt-3 rounded-2xl bg-panel p-3 text-sm">
+      <summary className="cursor-pointer font-bold">Liens de test</summary>
+      <p className="mb-1 mt-2 font-bold text-soft">Outils</p>
+      <div className="flex flex-wrap gap-2">
+        {([["/dev/sons", "Sons"], ["/dev/music", "Musique (YouTube / iTunes)"], ["/tv", "TV (écran de salon)"], ["/play", "Rejoindre"], ["/link", "Associer une TV"], ["/", "Accueil"]] as const).map(([h, l]) => <a key={h} href={h} className={link}>{l}</a>)}
+      </div>
+      {GROUPS.map(([name, match]) => (
+        <div key={name}>
+          <p className="mb-1 mt-3 font-bold text-soft">{name}</p>
+          <ul className="m-0 grid list-none gap-1 p-0">
+            {SCENARIOS.filter((x) => match(x.id)).map((x) => (
+              <li key={x.id} className="flex flex-wrap items-center gap-2">
+                <span className="w-64">{x.label}</span>
+                {ROLES.map((r) => <a key={r.id} href={`/dev/screen?${new URLSearchParams({ scenario: x.id, role: r.id })}`} target="_blank" rel="noreferrer" className={link}>{r.label.split(" (")[0]}</a>)}
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </details>
+  );
 }
 
 export function Dev() {
@@ -71,6 +108,7 @@ export function Dev() {
   return (
     <div className="min-h-screen bg-[#0F0B24] p-4 text-white" style={{ overflow: "auto" }}>
       <h1 className="font-display text-2xl font-extrabold">Laboratoire d’écrans <span className="text-sm font-normal text-soft">— rendu réel à la taille exacte de chaque appareil</span></h1>
+      <TestLinks />
       <details className="mt-2"><summary className="cursor-pointer font-bold">Sons et musique (panneau de test)</summary><DevSounds /></details>
       <div className="mt-3 flex flex-wrap items-end gap-3 rounded-2xl bg-panel p-3 text-sm">
         <label className="flex items-center gap-2 font-bold"><input type="checkbox" checked={sim} onChange={(e) => setSim(e.target.checked)} /> Écran simulé (fausses données)</label>

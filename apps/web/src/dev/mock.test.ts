@@ -19,6 +19,9 @@ describe("données simulées de /dev", () => {
       if (r.id !== "tv") expect(view.players.some((p) => p.playerId === view.you.playerId)).toBe(true);
       if (s.id.startsWith("quiz")) expect(view.game?.id).toBe("quiz");
       if (s.id.startsWith("blind")) expect(view.game?.id).toBe("blindtest");
+      if (s.id.startsWith("who-")) expect(view.game?.id).toBe("whoismost");
+      if (s.id.startsWith("uyw-")) expect(view.game?.id).toBe("uyw");
+      if (s.id.startsWith("uc-")) expect(view.game?.id).toBe("undercover");
     }
   });
   it("les textes extrêmes restent dans les limites de l'éditeur (140 / 30 caractères)", () => {
@@ -26,6 +29,13 @@ describe("données simulées de /dev", () => {
       const { q } = pickQuestion(seed, "max");
       expect(q.text.length).toBeLessThanOrEqual(QUESTION_TEXT_MAX);
       for (const c of q.choices) expect((c.text ?? "").length).toBeLessThanOrEqual(CHOICE_TEXT_MAX);
+    }
+  });
+  it("Undercover : la TV ne reçoit jamais de mot secret avant la révélation", () => {
+    for (const sc of ["uc-roles", "uc-clues", "uc-discussion", "uc-vote"] as const) {
+      const g = buildMock(sc, "tv", 3, "normal").view.game?.view as { me?: unknown; eliminated: unknown };
+      expect(g.me).toBeUndefined();
+      expect(g.eliminated).toBeNull();
     }
   });
   it("la bonne réponse n'est jamais envoyée avant la révélation", () => {

@@ -8,7 +8,6 @@ import { ConfirmModal } from "../Modal";
 import { QuizSetup, themeLabel, useQuizOptions } from "./QuizView";
 import { BlindSetup, blindThemeLabel, useBlindOptions } from "./BlindTestView";
 import { WhoSetup, useWhoOptions } from "./WhoIsMostView";
-import { UywSetup, useUywOptions } from "./UywView";
 import { useChoosing, useDraftSync } from "../display";
 import { FullscreenButton } from "../Install";
 
@@ -245,7 +244,8 @@ const GAMES = [
   { id: "quiz", name: "Quiz", desc: "Des questions par thème, le plus rapide marque.", bg: "#5B3FD6", fg: "#fff", chip: "rgba(255,255,255,.2)", icon: "M9 9a3 3 0 1 1 4.5 2.6c-1 .6-1.5 1.2-1.5 2.4M12 18h.01" },
   { id: "blindtest", name: "Blind test", desc: "Retrouve le titre et l’artiste avant les autres.", bg: "#FF5C9D", fg: "#0F0B24", chip: "rgba(15,11,36,.15)", icon: "M9 18V6l10-2v12M6.5 15.5a2.5 2.5 0 1 0 .01 0M16.5 13.5a2.5 2.5 0 1 0 .01 0" },
   { id: "whoismost", name: "Le Grand Vote", desc: "Vote pour la personne qui correspond le mieux.", bg: "#FFB43D", fg: "#0F0B24", chip: "rgba(15,11,36,.15)", icon: "M12 4a4 4 0 1 0 .01 0M5 20a7 7 0 0 1 14 0" },
-  { id: "uyw", name: "Use Your Words", desc: "Écris ta réponse la plus drôle, le groupe vote.", bg: "#3DDCFF", fg: "#0F0B24", chip: "rgba(15,11,36,.15)", icon: "M4 5h16v11H10l-5 4v-4H4z" },
+  { id: "uyw", name: "Use Your Words", desc: "3 jeux d’écriture et une finale, la réponse la plus drôle gagne.", bg: "#3DDCFF", fg: "#0F0B24", chip: "rgba(15,11,36,.15)", icon: "M4 5h16v11H10l-5 4v-4H4z" },
+  { id: "undercover", name: "Undercover", desc: "Un mot secret pour chacun : trouve l’intrus.", bg: "#FF6B8B", fg: "#0F0B24", chip: "rgba(15,11,36,.15)", icon: "M12 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM4 21c0-4 3.6-7 8-7s8 3 8 7M9 7.5h6" },
   { id: "demo", name: "Démo buzz", desc: "Teste le buzzer sur vos téléphones.", bg: "#271E5E", fg: "#F6F3FF", chip: "rgba(255,255,255,.14)", icon: "M12 4a8 8 0 1 0 .01 0M12 9a3 3 0 1 0 .01 0" },
 ];
 
@@ -257,19 +257,18 @@ export function HostPicker({ view, step, setStep, error, status }: { view: RoomV
   const blind = useBlindOptions();
   const who = useWhoOptions();
   const groupSize = view.players.length + (view.mode === "host" ? 1 : 0); // dans ces jeux, l'hôte joue aussi
-  const uyw = useUywOptions();
   const available = GAMES.filter((g) => view.games.includes(g.id));
   const [pick, setPick] = useState(view.selectedGame && view.games.includes(view.selectedGame) ? view.selectedGame : available[0]?.id ?? "");
-  const isBlind = pick === "blindtest", isWho = pick === "whoismost", isUyw = pick === "uyw";
-  useChoosing(step === "theme" ? (isWho || isUyw ? "settings" : "theme") : "game", isBlind ? `bt:${blind.themeId}` : quiz.themeId); // l'écran principal affiche « L'hôte choisit… »
-  useDraftSync(pick, pick === "quiz" ? quiz.options : isBlind ? blind.options : isWho ? who.options : isUyw ? uyw.options : {});
+  const isBlind = pick === "blindtest", isWho = pick === "whoismost", isUyw = pick === "uyw", isUc = pick === "undercover";
+  useChoosing(step === "theme" ? (isWho ? "settings" : "theme") : "game", isBlind ? `bt:${blind.themeId}` : quiz.themeId); // l'écran principal affiche « L'hôte choisit… »
+  useDraftSync(pick, pick === "quiz" ? quiz.options : isBlind ? blind.options : isWho ? who.options : {});
   const [launching, setLaunching] = useState(false);
   useEffect(() => { if (!launching) return; const id = setTimeout(() => setLaunching(false), 4000); return () => clearTimeout(id); }, [launching]); // erreur serveur : on rouvre le bouton
   const launch = (game: string) => {
     if (launching) return; // anti double-appui
     setLaunching(true);
     conn.send({ t: "host.select", game });
-    conn.send({ t: "host.start", game, options: game === "quiz" ? quiz.options : game === "blindtest" ? blind.options : game === "whoismost" ? who.options : game === "uyw" ? uyw.options : { rounds: 3 } });
+    conn.send({ t: "host.start", game, options: game === "quiz" ? quiz.options : game === "blindtest" ? blind.options : game === "whoismost" ? who.options : { rounds: 3 } });
   };
   const selected = GAMES.find((g) => g.id === pick);
   const notice = (
@@ -287,12 +286,12 @@ export function HostPicker({ view, step, setStep, error, status }: { view: RoomV
       <div className="flex min-h-0 flex-1 flex-col">
         <header className="flex shrink-0 items-center gap-3 px-4 pb-2 pt-4">
           <BackButton onClick={() => setStep("games")} />
-          <h1 className="font-display text-[1.625rem] font-extrabold leading-[1.1]">{isUyw ? tu.settings : isWho ? tw.chooseMode : isBlind ? tb.chooseTheme : "Quiz : choisis un thème"}</h1>
+          <h1 className="font-display text-[1.625rem] font-extrabold leading-[1.1]">{isWho ? tw.chooseMode : isBlind ? tb.chooseTheme : "Quiz : choisis un thème"}</h1>
         </header>
-        <div className="flex min-h-0 flex-1 flex-col gap-2 px-4">{notice}{isUyw ? <UywSetup o={uyw} full players={groupSize} /> : isWho ? <WhoSetup o={who} full players={groupSize} /> : isBlind ? <BlindSetup o={blind} full /> : <QuizSetup o={quiz} full />}</div>
+        <div className="flex min-h-0 flex-1 flex-col gap-2 px-4">{notice}{isWho ? <WhoSetup o={who} full players={groupSize} /> : isBlind ? <BlindSetup o={blind} full /> : <QuizSetup o={quiz} full />}</div>
         <footer className={footer} style={footerPad}>
           {isBlind && <p className="mb-2 text-center text-sm text-soft">{tb.startsOnValidate}</p>}
-          <button type="button" disabled={launching || ((isWho || isUyw) && groupSize < 3)} aria-busy={launching} onClick={() => launch(isUyw ? "uyw" : isWho ? "whoismost" : isBlind ? "blindtest" : "quiz")} className={cta}>{launching ? t.launching : isUyw ? `${tu.launch} ›` : isWho ? `${tw.launch} ›` : <>Sélectionner {isBlind ? blindThemeLabel(blind.themeId) : themeLabel(quiz.themeId)}</>}</button>
+          <button type="button" disabled={launching || (isWho && groupSize < 3)} aria-busy={launching} onClick={() => launch(isWho ? "whoismost" : isBlind ? "blindtest" : "quiz")} className={cta}>{launching ? t.launching : isWho ? `${tw.launch} ›` : <>Sélectionner {isBlind ? blindThemeLabel(blind.themeId) : themeLabel(quiz.themeId)}</>}</button>
         </footer>
       </div>
     );
@@ -325,9 +324,9 @@ export function HostPicker({ view, step, setStep, error, status }: { view: RoomV
         </div>
       </div>
       <footer className={footer} style={footerPad}>
-        {pick === "quiz" || isBlind || isWho || isUyw
-          ? <button type="button" onClick={() => setStep("theme")} className={cta}>Sélectionner {isUyw ? tu.gameName : isWho ? tw.gameName : isBlind ? tb.gameName : "Quiz"}</button>
-          : <button type="button" disabled={!pick || launching} aria-busy={launching} onClick={() => launch(pick)} className={cta}>{launching ? t.launching : selected ? `Lancer ${selected.name} ›` : "Choisis un jeu"}</button>}
+        {pick === "quiz" || isBlind || isWho
+          ? <button type="button" onClick={() => setStep("theme")} className={cta}>Sélectionner {isWho ? tw.gameName : isBlind ? tb.gameName : "Quiz"}</button>
+          : <button type="button" disabled={!pick || launching || ((isUyw && (groupSize < 3 || groupSize > 10)) || (isUc && (groupSize < 3 || groupSize > 12)))} aria-busy={launching} onClick={() => launch(pick)} className={cta}>{launching ? t.launching : selected ? `Lancer ${selected.name} ›` : "Choisis un jeu"}</button>}
       </footer>
     </div>
   );

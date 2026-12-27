@@ -16,7 +16,8 @@ import { ConfirmModal } from "./Modal";
 import { BLIND_THEMES } from "@salon/game-blindtest/meta";
 import { blindStatus } from "./pages/BlindTestView";
 import { WhoSetup, whoStatus } from "./pages/WhoIsMostView";
-import { UywSetup, uywStatus } from "./pages/UywView";
+import { uywStatus } from "./pages/UywView";
+import { undercoverStatus } from "./pages/UndercoverView";
 
 /**
  * Grand écran (TV, Host, Distanciel sur ordinateur/tablette) : mise en page des maquettes exprimée en « u ».
@@ -39,7 +40,7 @@ function unitPx(tv: boolean): number {
 }
 
 /** Noms affichables des jeux ; un jeu inconnu s'affiche par son identifiant. */
-const GAME_LABELS: Record<string, string> = { demo: "Démo buzz", quiz: "Quiz", blindtest: "Blind test", whoismost: "Le Grand Vote", uyw: "Use Your Words" };
+const GAME_LABELS: Record<string, string> = { demo: "Démo buzz", quiz: "Quiz", blindtest: "Blind test", whoismost: "Le Grand Vote", uyw: "Use Your Words", undercover: "Undercover" };
 export const gameLabel = (id: string) => GAME_LABELS[id] ?? id;
 
 function useQr(url: string, width: number) {
@@ -587,12 +588,13 @@ function Choosing({ view }: { view: RoomView }) {
     { id: "quiz", name: "Quiz", desc: "Des questions par thème, le plus rapide marque.", bg: "#5B3FD6", fg: "#fff", chip: "rgba(255,255,255,.2)", icon: "M9 9a3 3 0 1 1 4.5 2.6c-1 .6-1.5 1.2-1.5 2.4M12 18h.01" },
     { id: "blindtest", name: "Blind test", desc: "Retrouve le titre et l’artiste avant les autres.", bg: "#FF5C9D", fg: "#0F0B24", chip: "rgba(15,11,36,.15)", icon: "M9 18V6l10-2v12M6.5 15.5a2.5 2.5 0 1 0 .01 0M16.5 13.5a2.5 2.5 0 1 0 .01 0" },
     { id: "whoismost", name: "Le Grand Vote", desc: "Le groupe désigne le joueur qui colle le mieux.", bg: "#FFB43D", fg: "#0F0B24", chip: "rgba(15,11,36,.15)", icon: "M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM3 19c0-3 2-5 5-5s5 2 5 5M13 15c3-2 8-1 8 4" },
-    { id: "uyw", name: "Use Your Words", desc: "Écris ta réponse la plus drôle, le groupe vote.", bg: "#3DDCFF", fg: "#0F0B24", chip: "rgba(15,11,36,.15)", icon: "M4 5h16v11H10l-5 4v-4H4z" },
+    { id: "uyw", name: "Use Your Words", desc: "3 jeux d’écriture et une finale, la réponse la plus drôle gagne.", bg: "#3DDCFF", fg: "#0F0B24", chip: "rgba(15,11,36,.15)", icon: "M4 5h16v11H10l-5 4v-4H4z" },
+    { id: "undercover", name: "Undercover", desc: "Un mot secret pour chacun : trouve l’intrus.", bg: "#FF6B8B", fg: "#0F0B24", chip: "rgba(15,11,36,.15)", icon: "M12 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM4 21c0-4 3.6-7 8-7s8 3 8 7M9 7.5h6" },
   ].filter((g) => view.games.includes(g.id)); // un jeu non enregistré par le serveur (ex. Use Your Words, suspendu) n'apparaît pas
   const selId = c.game ?? (view.selectedGame && view.selectedGame !== "demo" ? view.selectedGame : "quiz"); // le jeu survolé par l'hôte, sinon le dernier choisi (la démo n'est jamais présélectionnée)
   const needle = (c.q ?? "").trim().normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
   const match = (n: string) => !needle || n.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().includes(needle);
-  const noTheme = c.game === "uyw" || c.game === "whoismost"; // pas de thème : « Jeu » puis « Réglages »
+  const noTheme = c.game === "whoismost"; // pas de thème : « Jeu » puis « Réglages »
   const noop = () => {};
   const rawTheme = c.theme ?? "";
   const stepLabels = noTheme ? ["Jeu", "Réglages"] : ["Jeu", rawTheme.startsWith("bt:") || c.game === "blindtest" ? "Playlist" : "Thème", "Réglages"];
@@ -610,7 +612,7 @@ function Choosing({ view }: { view: RoomView }) {
       <p role="status" aria-live="polite" className="sr-only">{settings ? "L’hôte règle la partie" : theme ? `L’hôte choisit le thème : ${(blind ? BLIND_THEMES : THEMES).find((x) => x.id === themeId)?.name ?? tq.allThemes}` : "L’hôte choisit le jeu"}</p>
       <section aria-label="L’hôte choisit" style={{ display: "flex", flexDirection: "column", gap: u(14), boxSizing: "border-box", width: `min(${u(1040)}, 100%)`, minHeight: `min(${u(624)}, 94dvh)`, maxHeight: "94dvh", background: "#1B1540", borderRadius: u(44), padding: `${u(28)} ${u(36)}`, boxShadow: "0 0 0 3px #3A2F82", overflow: "hidden" }}>
         <ol aria-label="Étapes" style={{ display: "flex", gap: u(10), margin: 0, padding: 0, listStyle: "none", flex: "none" }}>{stepLabels.map((l, k) => chip(k + 1, l, k < stepNow ? "done" : k === stepNow ? "active" : "todo"))}</ol>
-        <h2 style={{ ...display, margin: 0, fontSize: fz(theme || settings ? 40 : 44), lineHeight: 1.1, fontWeight: 800, flex: "none" }}>{settings ? (c.game === "uyw" ? tu.settings : c.game === "whoismost" ? tw.chooseMode : c.game === "blindtest" ? tb.settings : "Quiz : réglages") : theme ? (blind ? "Blind test : choisis une playlist" : "Quiz : choisis un thème") : "Choisis le jeu"}</h2>
+        <h2 style={{ ...display, margin: 0, fontSize: fz(theme || settings ? 40 : 44), lineHeight: 1.1, fontWeight: 800, flex: "none" }}>{settings ? (c.game === "whoismost" ? tw.chooseMode : c.game === "blindtest" ? tb.settings : "Quiz : réglages") : theme ? (blind ? "Blind test : choisis une playlist" : "Quiz : choisis un thème") : "Choisis le jeu"}</h2>
         {theme && c.q && <p aria-label="Recherche" style={{ ...display, margin: 0, alignSelf: "flex-start", background: "#271E5E", border: "2px solid #5B4FA8", borderRadius: 999, padding: `${u(6)} ${u(20)}`, fontSize: fz(20), fontWeight: 700, flex: "none" }}>🔍 {c.q}</p>}
         {!theme && !settings ? (
           <ul style={{ flex: 1, minHeight: 0, margin: 0, padding: 0, listStyle: "none", display: "grid", gridTemplateColumns: "repeat(2,minmax(0,1fr))", gridTemplateRows: "repeat(2,minmax(0,1fr))", gap: u(16) }}>
@@ -632,9 +634,7 @@ function Choosing({ view }: { view: RoomView }) {
           </ul>
         ) : settings && noTheme ? (
           <div inert aria-label="Réglages" style={{ flex: 1, minHeight: 0, pointerEvents: "none", overflow: "hidden" }}>
-            {c.game === "uyw"
-              ? <UywSetup o={{ rounds: Number(c.opts?.rounds ?? 3), setRounds: noop, writeSeconds: Number(c.opts?.writeSeconds ?? 60), setWriteSeconds: noop, options: {} as never }} players={view.players.length + (view.mode === "host" ? 1 : 0)} />
-              : <WhoSetup o={{ mode: (c.opts?.mode as "kids" | "normal" | "spicy") ?? "normal", setMode: noop, voteSeconds: Number(c.opts?.voteSeconds ?? 20), setVoteSeconds: noop, allowSkip: c.opts?.allowSkip !== false, setAllowSkip: noop, categories: String(c.opts?.categories ?? "").split(",").filter(Boolean), setCategories: noop, options: {} as never }} players={view.players.length + (view.mode === "host" ? 1 : 0)} />}
+            {<WhoSetup o={{ mode: (c.opts?.mode as "kids" | "normal" | "spicy") ?? "normal", setMode: noop, voteSeconds: Number(c.opts?.voteSeconds ?? 20), setVoteSeconds: noop, allowSkip: c.opts?.allowSkip !== false, setAllowSkip: noop, categories: String(c.opts?.categories ?? "").split(",").filter(Boolean), setCategories: noop, options: {} as never }} players={view.players.length + (view.mode === "host" ? 1 : 0)} />}
           </div>
         ) : settings ? (
           <div style={{ flex: 1, minHeight: 0, display: "flex", flexDirection: "column", gap: u(16) }}>
@@ -677,6 +677,7 @@ export function StageRoom({ view, status, children }: { view: RoomView; status: 
   if (view.phase === "playing" && blind) left = blindStatus(view);
   else if (view.phase === "playing" && view.game?.id === "whoismost") left = whoStatus(view);
   else if (view.phase === "playing" && view.game?.id === "uyw") left = uywStatus(view);
+  else if (view.phase === "playing" && view.game?.id === "undercover") left = undercoverStatus(view);
   else if (view.phase === "playing" && quiz && g) {
     const st = quizStatus(view);
     left = g.phase === "question" ? <Answered view={view} g={g} /> : st;
@@ -684,7 +685,7 @@ export function StageRoom({ view, status, children }: { view: RoomView; status: 
   else if (view.phase === "playing") left = view.selectedGame ? gameLabel(view.selectedGame) : "";
   else left = view.selectedGame ? `Jeu choisi : ${gameLabel(view.selectedGame)}` : t.waitingForChoice;
   const bphase = blind ? (view.game?.view as { phase?: string } | undefined)?.phase : undefined;
-  const tvQuizPlaying = tv && view.phase === "playing" && (view.game?.id === "uyw" || view.game?.id === "whoismost" || (quiz && !!g) || (blind && bphase !== "reveal")); // TvJeu / TvBtEcoute : pas de barre du bas
+  const tvQuizPlaying = tv && view.phase === "playing" && (view.game?.id === "uyw" || view.game?.id === "undercover" || view.game?.id === "whoismost" || (quiz && !!g) || (blind && bphase !== "reveal")); // TvJeu / TvBtEcoute : pas de barre du bas
   return (
     <ScaleCtx.Provider value={tv}>
       <main className={tv ? undefined : "u-host"} style={{ height: "100dvh", width: "100%", boxSizing: "border-box", display: "flex", flexDirection: "column", gap: u(16), overflow: "hidden", background: "#0F0B24", color: "#F6F3FF",

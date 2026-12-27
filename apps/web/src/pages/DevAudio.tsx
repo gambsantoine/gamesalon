@@ -200,7 +200,7 @@ export function DevMusic() {
     <div className="min-h-screen bg-[#0F0B24] p-4 text-white" style={{ overflow: "auto" }}>
       <a href="/dev" className="text-sm underline">← Laboratoire /dev</a>
       <h1 className="mt-1 font-display text-2xl font-extrabold">Test de chargement musique par URL</h1>
-      <p className="text-sm text-soft">Se placer à 1:00 demande une source qui accepte les plages d’octets (<code>Range</code>), comme le relais du blind test. Les modes « relais », « iTunes » et « YouTube » passent par le serveur (<code>SALON_DEV_AUDIO=1</code>) ; YouTube utilise <code>yt-dlp</code> installé sur le serveur : outil de test uniquement, hors du jeu.</p>
+      <p className="text-sm text-soft">Se placer à 1:00 demande une source qui accepte les plages d’octets (<code>Range</code>), comme le relais du blind test. Les modes « relais », « iTunes » et « YouTube » passent par le serveur (<code>SALON_DEV_TOOLS=1</code>) ; YouTube utilise <code>yt-dlp</code> installé sur le serveur : outil de test uniquement, hors du jeu.</p>
       <div className="mt-3 flex max-w-3xl flex-col gap-2">
         <fieldset className="flex flex-wrap gap-4 font-bold">
           <legend className="sr-only">Mode de chargement</legend>

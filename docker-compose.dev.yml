@@ -19,7 +19,7 @@ services:
     restart: unless-stopped
     environment:
       DATA_DIR: /data
-      SALON_DEV_AUDIO: "1"
+      SALON_DEV_TOOLS: "1" # active /dev (laboratoire d'écrans, tous les jeux simulés) ; jamais en production
       SALON_PREFETCH: "1" # télécharge les morceaux des thèmes en arrière-plan (jamais deux fois le même)
       CHOKIDAR_USEPOLLING: "1" # fiable sur les montages Docker/WSL
     volumes:

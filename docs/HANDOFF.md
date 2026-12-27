@@ -18,10 +18,11 @@ Plateforme de jeux de salon : monorepo pnpm TypeScript (`packages/core` noyau, `
 | Quiz | `quiz` | `packages/games/quiz` | `pages/QuizView.tsx` | OK ; images réelles (138, Commons) + `apps/web/public/quiz/CREDITS.md` |
 | Blind test | `blindtest` | `packages/games/blindtest` | `pages/BlindTestView.tsx` | OK ; format JSON unique `content/library/*.json` (schéma `content/schema.json`, README), sources youtube/itunes/url/fichier, saut auto, bouton refrain |
 | Le Grand Vote (ex « Qui est le plus… ? ») | `whoismost` | `packages/games/whoismost` | `pages/WhoIsMostView.tsx` | module + 17 tests + vue + assistants de lancement faits ; **jamais vu à l'écran** ; suivi : `docs/qui-est-le-plus.md` |
-| Use Your Words (SUSPENDU : retiré de `server.ts` et des listes, code conservé ; à refaire) | `uyw` | `packages/games/uyw` | `pages/UywView.tsx` | module + 23 tests + vue ; 3 manches × 4 duels ; réponse de l'ordinateur (bouton « Je sèche », pool PROPRE à chaque amorce dans `content/prompts.json`, auteur = ½ points, votants −500) ; **jamais vu à l'écran** ; suivi : `docs/use-your-words.md` |
+| Use Your Words (EN VEILLE : non enregistré dans `server.ts`, code conservé ; moteur + Sub the Title faits, reste 2 jeux + finale + vidéos) | `uyw` | `packages/games/uyw` | `pages/UywView.tsx` | module + 23 tests + vue ; 3 manches × 4 duels ; réponse de l'ordinateur (bouton « Je sèche », pool PROPRE à chaque amorce dans `content/prompts.json`, auteur = ½ points, votants −500) ; **jamais vu à l'écran** ; suivi : `docs/use-your-words.md` |
+| Undercover (nouveau) | `undercover` | `packages/games/undercover` | `pages/UndercoverView.tsx` | moteur + 9 tests ; 3–12 joueurs, rôles auto, indices au téléphone, vote, Mr White ; **reste** : mock `/dev`, sons (aucun), test WS, captures, essai réel |
 
 ### YouTube / blind test
-Ordre de lecture : fichier local `<DATA_DIR>/music/<id>.m4a` → flux direct yt-dlp relayé (Range) → téléchargement en dernier recours (YouTube renvoie souvent 403 sur le flux). `SALON_YT_MODE=auto|stream|download`, `SALON_YTDLP`, `MUSIC_DIR`. Préparer à l'avance : `corepack pnpm --filter @salon/server music:fill [id-thème]`. Dev : `/dev/music` (`SALON_DEV_AUDIO=1`). Usage privé (CGU YouTube).
+Ordre de lecture : fichier local `<DATA_DIR>/music/<id>.m4a` → flux direct yt-dlp relayé (Range) → téléchargement en dernier recours (YouTube renvoie souvent 403 sur le flux). `SALON_YT_MODE=auto|stream|download`, `SALON_YTDLP`, `MUSIC_DIR`. Préparer à l'avance : `corepack pnpm --filter @salon/server music:fill [id-thème]`. Dev : `/dev/music` (`SALON_DEV_TOOLS=1`). Usage privé (CGU YouTube).
 
 ## À faire (par priorité)
 1. **Pousser `649acb8`** si l'utilisateur le demande.
