@@ -33,6 +33,38 @@ export function botMove(gameId: string, v: V, me: string, rnd: () => number = Ma
       }
       return v.phase === "guess" && v.iGuess ? { name: "guess", data: { text: pick(CLUES, rnd) } } : null;
     }
+    case "werewolf": {
+      const p = v.me?.prompt;
+      if (!p) {
+        const w = v.me?.chats?.wolves;
+        return w?.canWrite && rnd() < 0.2 ? { name: "quick", data: { channel: "wolves", id: pick(w.quick as string[], rnd) } } : null;
+      }
+      const others = (ids: string[]) => ids.filter((id) => id !== me);
+      switch (p.kind) {
+        case "ready": return { name: "ready" };
+        case "pick": {
+          const c: string[] = [...p.candidates];
+          if (c.length < p.count) return null;
+          const targets: string[] = [];
+          while (targets.length < p.count) targets.push(c.splice(Math.floor(rnd() * c.length), 1)[0]!);
+          return { name: "act", data: { id: p.id, targets } };
+        }
+        case "potions": {
+          if (p.life && p.single !== "death" && rnd() < 0.5) return { name: "act", data: { id: "witch", choice: "life" } };
+          const alive = others((v.seats as { playerId: string; alive: boolean }[]).filter((x) => x.alive).map((x) => x.playerId));
+          return p.death && alive.length && rnd() < 0.25 ? { name: "act", data: { id: "witch", choice: "death", targets: [pick(alive, rnd)] } } : { name: "act", data: { id: "witch", choice: "none" } };
+        }
+        case "power": {
+          const c = others(p.candidates);
+          return { name: "act", data: { id: p.id, targets: c.length && rnd() < 0.8 ? [pick(c, rnd)] : [] } };
+        }
+        case "vote": return p.candidates.length ? { name: "vote", data: { target: pick(p.candidates as string[], rnd) } } : null;
+        case "mayor":
+          if (!p.running && rnd() < 0.3) return { name: "run" };
+          return p.candidates.length ? { name: "vote", data: { target: pick(p.candidates as string[], rnd) } } : null;
+        default: return null;
+      }
+    }
     case "uyw": {
       if (v.phase === "action" && !v.iAnswered) return { name: "answer", data: { text: pick(LINES, rnd).slice(0, v.game?.maxAnswer ?? 80) } };
       if (v.phase === "vote" && !v.iVoted) {

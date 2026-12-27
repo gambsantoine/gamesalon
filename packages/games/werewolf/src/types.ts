@@ -115,6 +115,8 @@ export interface WwMe {
   /** Indicatifs visibles de moi seul : loups connus, amoureux, contaminés. */
   marks: { wolves: string[]; lovers: string[]; infected: string[] };
   chats: { wolves?: WwChat; lovers?: WwChat; dead?: WwChat };
+  /** Loups vivants, étape des loups : cible actuelle de chaque loup (marques de cible dans le chat). */
+  wolfTargets?: Record<string, string>;
   /** Loup Bavard : mot ; Loup Lettré : lettre interdite ; l'hôte confirme. */
   word?: { text: string; kind: "say" | "avoid" };
   /** Mentaliste : indice reçu 30 s avant la fin du vote. */

@@ -1,1 +1,39 @@
+import type { Ctx, GameModule, Player } from "@salon/core";
+import { newState, reduceEvent, timerFor } from "./core.js";
+import type { WwOptions } from "./types.js";
+import { view } from "./view.js";
+import type { WwState } from "./state.js";
+
+export const MIN_PLAYERS = 6, MAX_PLAYERS = 20;
+/** Points de salle : camp vainqueur, puis bonus de survie. */
+export const POINTS_WIN = 100, POINTS_SURVIVOR = 50;
+
+export const werewolfGame: GameModule<WwOptions, WwState> = {
+  id: "werewolf",
+  hostPlays: true,
+  requiresDisplay: true,
+  minPlayers: MIN_PLAYERS,
+  maxPlayers: MAX_PLAYERS,
+  initialState: (config: WwOptions, players: Player[], ctx: Ctx) => newState(config, players, ctx),
+  start: (s) => timerFor(s),
+  resume: (s) => timerFor(s),
+  reduce: reduceEvent,
+  view,
+  isFinished: (s) => s.finished,
+  scores(s) {
+    const out: Record<string, number> = {};
+    if (!s.winner) return out;
+    for (const p of s.players) {
+      const pts = (s.winner.players.includes(p) ? POINTS_WIN : 0) + (s.dead.includes(p) ? 0 : POINTS_SURVIVOR);
+      if (pts) out[p] = pts;
+    }
+    return out;
+  },
+};
+
 export * from "./types.js";
+export { suggestComposition, validateComposition, ROLE_LABELS } from "./compose.js";
+export type { CompositionCheck, Composition } from "./compose.js";
+export { ROLES, roleDef } from "./roles/index.js";
+export { campOf, auraOf } from "./camps.js";
+export type { WwState } from "./state.js";

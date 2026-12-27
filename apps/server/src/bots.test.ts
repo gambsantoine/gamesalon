@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { werewolfGame as ww, type WwState } from "@salon/game-werewolf";
 import { botMove } from "./bots.js";
 
 describe("botMove", () => {
@@ -27,5 +28,33 @@ describe("botMove", () => {
     const vote = { phase: "vote", iVoted: false, mine: ["c0"], cards: [{ id: "c0" }, { id: "c1" }] };
     expect(botMove("uyw", vote, "b")).toEqual({ name: "vote", data: { card: "c1" } });
     expect(botMove("uyw", { ...vote, iVoted: true }, "b")).toBeNull();
+  });
+  it("Loup-Garou : 8 bots jouent une partie complète jusqu'à la fin, sans blocage (plusieurs graines)", () => {
+    for (let seed = 1; seed <= 5; seed++) {
+      let x = seed * 7919;
+      const rnd = () => { x = (x * 1103515245 + 12345) % 2147483648; return x / 2147483648; };
+      let now = 1000;
+      const ctx = () => ({ now, random: rnd });
+      const ids = Array.from({ length: 8 }, (_, i) => `b${i}`);
+      let s = ww.initialState(undefined as never, ids.map((playerId) => ({ playerId, pseudo: playerId, avatar: "a" })), ctx()) as WwState;
+      let moves = 0;
+      for (let i = 0; i < 20000 && !ww.isFinished(s); i++) {
+        let moved = false;
+        for (const id of ids) {
+          const m = botMove("werewolf", ww.view(s, "player", id) as Record<string, unknown>, id, rnd);
+          if (!m) continue;
+          const r = ww.reduce(s, { from: "player", playerId: id, name: m.name, data: m.data }, ctx());
+          if (r.state !== s) { s = r.state; moved = true; moves++; }
+        }
+        now += 2000;
+        if (!moved) { // plus rien à jouer : l'échéance du minuteur arrive
+          const t = ww.resume!(s, ctx())[0];
+          if (t?.type === "timer") { now = Math.max(now, t.endsAt); s = ww.reduce(s, { from: "timer", name: t.id }, ctx()).state; }
+        }
+      }
+      expect(ww.isFinished(s), `graine ${seed}`).toBe(true);
+      expect(moves).toBeGreaterThan(8);
+      expect((ww.view(s, "display") as { phase: string }).phase).toBe("done");
+    }
   });
 });
