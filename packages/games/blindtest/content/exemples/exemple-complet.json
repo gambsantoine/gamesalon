@@ -10,15 +10,10 @@
       "musiques": [
         {
           "titre": "Hakuna Matata",
-          "film": "Le Roi Lion",
-          "youtube": "https://youtu.be/D6h-RxIP7wM",
-          "debut": "0:20",
-          "duree": 20,
-          "refrain": "0:52",
-          "demande": "info",
-          "question": "Dans quel film chante-t-on Hakuna Matata ?",
-          "reponse": "Le Roi Lion",
-          "fausses": ["Tarzan", "Mulan", "Aladdin"]
+          "info": {"type": "film", "valeur": "Le Roi Lion"},
+          "source": {"youtube": "https://youtu.be/D6h-RxIP7wM"},
+          "ecoute": {"debut": "0:20", "duree": 20, "refrain": "0:52"},
+          "question": {"demande": "info", "texte": "Dans quel film chante-t-on Hakuna Matata ?", "reponse": "Le Roi Lion", "fausses": ["Tarzan", "Mulan", "Aladdin"]}
         }
       ]
     }

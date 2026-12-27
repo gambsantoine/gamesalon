@@ -8,1588 +8,1112 @@
     {
       "id": "ch01",
       "text": "Combien de dents compte un adulte, dents de sagesse comprises ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "36"
-        },
-        {
-          "text": "32"
-        },
-        {
-          "text": "30"
-        },
-        {
-          "text": "28"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "36"},
+        {"text": "32", "correct": true},
+        {"text": "30"},
+        {"text": "28"}
+      ]
     },
     {
       "id": "ch02",
       "text": "Lesquels de ces organes font partie de l'appareil urinaire ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Les uretères"
-        },
-        {
-          "text": "La vessie"
-        },
-        {
-          "text": "Le foie"
-        },
-        {
-          "text": "La rate"
-        },
-        {
-          "text": "Les reins"
-        },
-        {
-          "text": "L'estomac"
-        }
-      ],
-      "correct": [
-        0,
-        1,
-        4
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Les uretères", "correct": true},
+        {"text": "La vessie", "correct": true},
+        {"text": "Le foie"},
+        {"text": "La rate"},
+        {"text": "Les reins", "correct": true},
+        {"text": "L'estomac"}
+      ]
     },
     {
       "id": "ch03",
       "text": "Quelle molécule a la forme d'une double hélice ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "L'insuline"
-        },
-        {
-          "text": "L'hémoglobine"
-        },
-        {
-          "text": "La mélanine"
-        },
-        {
-          "text": "L'ADN"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 20
+        {"text": "L'insuline"},
+        {"text": "L'hémoglobine"},
+        {"text": "La mélanine"},
+        {"text": "L'ADN", "correct": true}
+      ]
     },
     {
       "id": "ch04",
       "text": "Comment s'appelle le pigment qui colore la peau et les cheveux ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "La mélanine"
-        },
-        {
-          "text": "L'hémoglobine"
-        },
-        {
-          "text": "La kératine"
-        },
-        {
-          "text": "La chlorophylle"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "La mélanine", "correct": true},
+        {"text": "L'hémoglobine"},
+        {"text": "La kératine"},
+        {"text": "La chlorophylle"}
+      ]
     },
     {
       "id": "ch05",
       "text": "Quel est le plus gros organe interne du corps humain, situé en haut à droite de l'abdomen ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Les reins"
-        },
-        {
-          "text": "L'estomac"
-        },
-        {
-          "text": "Le foie"
-        },
-        {
-          "text": "Le cœur"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"text": "Les reins"},
+        {"text": "L'estomac"},
+        {"text": "Le foie", "correct": true},
+        {"text": "Le cœur"}
+      ]
     },
     {
       "id": "ch06",
       "text": "Où se trouvent principalement les papilles gustatives ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Dans l'oreille"
-        },
-        {
-          "text": "Dans le nez"
-        },
-        {
-          "text": "Sur la langue"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 12
+        {"text": "Dans l'oreille"},
+        {"text": "Dans le nez"},
+        {"text": "Sur la langue", "correct": true}
+      ]
     },
     {
       "id": "ch07",
       "text": "L'être humain n'utilise que 10 % de son cerveau.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 10
+        {"text": "Vrai"},
+        {"text": "Faux", "correct": true}
+      ]
     },
     {
       "id": "ch08",
       "text": "Lesquels de ces liquides participent à la digestion ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Le suc gastrique"
-        },
-        {
-          "text": "La sueur"
-        },
-        {
-          "text": "La bile"
-        },
-        {
-          "text": "La salive"
-        },
-        {
-          "text": "Les larmes"
-        },
-        {
-          "text": "Le cérumen"
-        }
-      ],
-      "correct": [
-        0,
-        2,
-        3
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Le suc gastrique", "correct": true},
+        {"text": "La sueur"},
+        {"text": "La bile", "correct": true},
+        {"text": "La salive", "correct": true},
+        {"text": "Les larmes"},
+        {"text": "Le cérumen"}
+      ]
     },
     {
       "id": "ch09",
       "text": "Quelle glande du cou a la forme d'un papillon ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Le thymus"
-        },
-        {
-          "text": "La rate"
-        },
-        {
-          "text": "La thyroïde"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 12
+        {"text": "Le thymus"},
+        {"text": "La rate"},
+        {"text": "La thyroïde", "correct": true}
+      ]
     },
     {
       "id": "ch11",
       "text": "Quel est le constituant principal du corps humain, en masse ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "L'eau"
-        },
-        {
-          "text": "Les protéines"
-        },
-        {
-          "text": "Les graisses"
-        },
-        {
-          "text": "Les minéraux"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "L'eau", "correct": true},
+        {"text": "Les protéines"},
+        {"text": "Les graisses"},
+        {"text": "Les minéraux"}
+      ]
     },
     {
       "id": "ch12",
       "text": "Quels organes comprennent l'intestin grêle et le côlon ?",
+      "seconds": 17,
       "choices": [
-        {
-          "text": "Les intestins"
-        },
-        {
-          "text": "L'estomac"
-        },
-        {
-          "text": "Les poumons"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 17
+        {"text": "Les intestins", "correct": true},
+        {"text": "L'estomac"},
+        {"text": "Les poumons"}
+      ]
     },
     {
       "id": "ch13",
       "text": "Les ongles sont faits de kératine, comme les cheveux.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
     },
     {
       "id": "ch14",
       "text": "Lesquels de ces organes existent en double chez la plupart des gens ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Les poumons"
-        },
-        {
-          "text": "L'estomac"
-        },
-        {
-          "text": "Les reins"
-        },
-        {
-          "text": "Le foie"
-        },
-        {
-          "text": "Le pancréas"
-        },
-        {
-          "text": "Le cœur"
-        }
-      ],
-      "correct": [
-        0,
-        2
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Les poumons", "correct": true},
+        {"text": "L'estomac"},
+        {"text": "Les reins", "correct": true},
+        {"text": "Le foie"},
+        {"text": "Le pancréas"},
+        {"text": "Le cœur"}
+      ]
     },
     {
       "id": "ch15",
       "text": "Les globules rouges transportent l'oxygène dans le sang.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
     },
     {
       "id": "ch16",
       "text": "Quel os relie la colonne vertébrale aux fémurs, à la base du tronc ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Le crâne"
-        },
-        {
-          "text": "Le fémur"
-        },
-        {
-          "text": "Le bassin"
-        },
-        {
-          "text": "Les côtes"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"text": "Le crâne"},
+        {"text": "Le fémur"},
+        {"text": "Le bassin", "correct": true},
+        {"text": "Les côtes"}
+      ]
     },
     {
       "id": "ch17",
       "text": "Comment appelle-t-on les vaisseaux qui ramènent le sang vers le cœur ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Les veines"
-        },
-        {
-          "text": "Les capillaires"
-        },
-        {
-          "text": "Les artères"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 12
+        {"text": "Les veines", "correct": true},
+        {"text": "Les capillaires"},
+        {"text": "Les artères"}
+      ]
     },
     {
       "id": "ch18",
       "text": "Lesquelles de ces parties font partie de l'œil ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "La cochlée"
-        },
-        {
-          "text": "La rétine"
-        },
-        {
-          "text": "La cornée"
-        },
-        {
-          "text": "L'enclume"
-        },
-        {
-          "text": "Le cristallin"
-        },
-        {
-          "text": "Le tympan"
-        }
-      ],
-      "correct": [
-        1,
-        2,
-        4
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "La cochlée"},
+        {"text": "La rétine", "correct": true},
+        {"text": "La cornée", "correct": true},
+        {"text": "L'enclume"},
+        {"text": "Le cristallin", "correct": true},
+        {"text": "Le tympan"}
+      ]
     },
     {
       "id": "ch19",
       "text": "Comment s'appelle l'os rond à l'avant du genou ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Le péroné"
-        },
-        {
-          "text": "La rotule"
-        },
-        {
-          "text": "Le fémur"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 12
+        {"text": "Le péroné"},
+        {"text": "La rotule", "correct": true},
+        {"text": "Le fémur"}
+      ]
     },
     {
       "id": "ch21",
       "text": "Combien d'os compte en général le squelette d'un adulte ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "206"
-        },
-        {
-          "text": "406"
-        },
-        {
-          "text": "106"
-        },
-        {
-          "text": "306"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "206", "correct": true},
+        {"text": "406"},
+        {"text": "106"},
+        {"text": "306"}
+      ]
     },
     {
       "id": "ch22",
       "text": "Le système ABO distingue quatre groupes sanguins : A, B, AB et O.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
     },
     {
       "id": "ch23",
       "text": "Comment s'appelle le trou noir au centre de l'œil, qui laisse passer la lumière ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "L'iris"
-        },
-        {
-          "text": "La rétine"
-        },
-        {
-          "text": "La pupille"
-        },
-        {
-          "text": "La cornée"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"text": "L'iris"},
+        {"text": "La rétine"},
+        {"text": "La pupille", "correct": true},
+        {"text": "La cornée"}
+      ]
     },
     {
       "id": "ch24",
       "text": "Quel nutriment est la principale source d'énergie rapide du corps ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Les glucides"
-        },
-        {
-          "text": "Les vitamines"
-        },
-        {
-          "text": "Les sels minéraux"
-        },
-        {
-          "text": "Les fibres"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "Les glucides", "correct": true},
+        {"text": "Les vitamines"},
+        {"text": "Les sels minéraux"},
+        {"text": "Les fibres"}
+      ]
     },
     {
       "id": "ch25",
       "text": "Lesquels de ces nutriments apportent de l'énergie (des calories) ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Les protéines"
-        },
-        {
-          "text": "Les vitamines"
-        },
-        {
-          "text": "Les glucides"
-        },
-        {
-          "text": "L'eau"
-        },
-        {
-          "text": "Les lipides"
-        },
-        {
-          "text": "Les sels minéraux"
-        }
-      ],
-      "correct": [
-        0,
-        2,
-        4
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Les protéines", "correct": true},
+        {"text": "Les vitamines"},
+        {"text": "Les glucides", "correct": true},
+        {"text": "L'eau"},
+        {"text": "Les lipides", "correct": true},
+        {"text": "Les sels minéraux"}
+      ]
     },
     {
       "id": "ch26",
       "text": "Combien de chromosomes compte une cellule humaine (hors cellules reproductrices) ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "64"
-        },
-        {
-          "text": "48"
-        },
-        {
-          "text": "46"
-        },
-        {
-          "text": "23"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "64"},
+        {"text": "48"},
+        {"text": "46", "correct": true},
+        {"text": "23"}
+      ]
     },
     {
       "id": "ch27",
       "text": "Quelle partie du squelette protège le cerveau ?",
+      "seconds": 17,
       "choices": [
-        {
-          "text": "Le bassin"
-        },
-        {
-          "text": "Le sternum"
-        },
-        {
-          "text": "Le crâne"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 17
+        {"text": "Le bassin"},
+        {"text": "Le sternum"},
+        {"text": "Le crâne", "correct": true}
+      ]
     },
     {
       "id": "ch28",
       "text": "Quelle quantité de sang un adulte possède-t-il environ ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "1 litre"
-        },
-        {
-          "text": "12 litres"
-        },
-        {
-          "text": "5 litres"
-        },
-        {
-          "text": "8 litres"
-        },
-        {
-          "text": "2 litres"
-        },
-        {
-          "text": "20 litres"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"text": "1 litre"},
+        {"text": "12 litres"},
+        {"text": "5 litres", "correct": true},
+        {"text": "8 litres"},
+        {"text": "2 litres"},
+        {"text": "20 litres"}
+      ]
     },
     {
       "id": "ch29",
       "text": "Lesquels de ces éléments sont des muscles ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Le fémur"
-        },
-        {
-          "text": "L'humérus"
-        },
-        {
-          "text": "Le tibia"
-        },
-        {
-          "text": "Le deltoïde"
-        },
-        {
-          "text": "Le biceps"
-        },
-        {
-          "text": "Le quadriceps"
-        }
-      ],
-      "correct": [
-        3,
-        4,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Le fémur"},
+        {"text": "L'humérus"},
+        {"text": "Le tibia"},
+        {"text": "Le deltoïde", "correct": true},
+        {"text": "Le biceps", "correct": true},
+        {"text": "Le quadriceps", "correct": true}
+      ]
     },
     {
       "id": "ch30",
       "text": "Combien de vertèbres cervicales (dans le cou) l'être humain compte-t-il ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "12"
-        },
-        {
-          "text": "9"
-        },
-        {
-          "text": "5"
-        },
-        {
-          "text": "7"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "12"},
+        {"text": "9"},
+        {"text": "5"},
+        {"text": "7", "correct": true}
+      ]
     },
     {
       "id": "ch31",
       "text": "Comment s'appelle la partie colorée de l'œil, qui entoure la pupille ?",
+      "seconds": 17,
       "choices": [
-        {
-          "text": "La cornée"
-        },
-        {
-          "text": "La pupille"
-        },
-        {
-          "text": "L'iris"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 17
+        {"text": "La cornée"},
+        {"text": "La pupille"},
+        {"text": "L'iris", "correct": true}
+      ]
     },
     {
       "id": "ch32",
       "text": "Le sang qui circule dans nos veines est bleu.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 10
+        {"text": "Vrai"},
+        {"text": "Faux", "correct": true}
+      ]
     },
     {
       "id": "ch33",
       "text": "Comment appelle-t-on les dents pointues qui servent à déchirer les aliments ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Les molaires"
-        },
-        {
-          "text": "Les incisives"
-        },
-        {
-          "text": "Les canines"
-        },
-        {
-          "text": "Les prémolaires"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"text": "Les molaires"},
+        {"text": "Les incisives"},
+        {"text": "Les canines", "correct": true},
+        {"text": "Les prémolaires"}
+      ]
     },
     {
       "id": "ch34",
       "text": "Quel gaz absorbons-nous en respirant pour que nos cellules produisent de l'énergie ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Le gaz carbonique"
-        },
-        {
-          "text": "L'hélium"
-        },
-        {
-          "text": "L'oxygène"
-        },
-        {
-          "text": "L'azote"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "Le gaz carbonique"},
+        {"text": "L'hélium"},
+        {"text": "L'oxygène", "correct": true},
+        {"text": "L'azote"}
+      ]
     },
     {
       "id": "ch35",
       "text": "Lesquels de ces os font partie de la cage thoracique ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Le tibia"
-        },
-        {
-          "text": "Le sternum"
-        },
-        {
-          "text": "Les côtes"
-        },
-        {
-          "text": "Le fémur"
-        }
-      ],
-      "correct": [
-        1,
-        2
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Le tibia"},
+        {"text": "Le sternum", "correct": true},
+        {"text": "Les côtes", "correct": true},
+        {"text": "Le fémur"}
+      ]
     },
     {
       "id": "ch36",
       "text": "Comment s'appelle le tube qui relie la bouche à l'estomac ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "L'œsophage"
-        },
-        {
-          "text": "L'urètre"
-        },
-        {
-          "text": "L'intestin"
-        },
-        {
-          "text": "La trachée"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "L'œsophage", "correct": true},
+        {"text": "L'urètre"},
+        {"text": "L'intestin"},
+        {"text": "La trachée"}
+      ]
     },
     {
       "id": "ch37",
       "text": "Comment s'appelle l'os du bras, entre l'épaule et le coude ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "L'humérus"
-        },
-        {
-          "text": "La clavicule"
-        },
-        {
-          "text": "Le fémur"
-        },
-        {
-          "text": "Le tibia"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
+        {"text": "L'humérus", "correct": true},
+        {"text": "La clavicule"},
+        {"text": "Le fémur"},
+        {"text": "Le tibia"}
+      ]
     },
     {
       "id": "ch38",
       "text": "Dans quelle partie du corps se trouve la cochlée ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "L'oreille"
-        },
-        {
-          "text": "L'œil"
-        },
-        {
-          "text": "La gorge"
-        },
-        {
-          "text": "Le nez"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "L'oreille", "correct": true},
+        {"text": "L'œil"},
+        {"text": "La gorge"},
+        {"text": "Le nez"}
+      ]
     },
     {
       "id": "ch39",
       "text": "Quelle est la plus grosse artère du corps ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "L'aorte"
-        },
-        {
-          "text": "La carotide"
-        },
-        {
-          "text": "La saphène"
-        },
-        {
-          "text": "La jugulaire"
-        },
-        {
-          "text": "La fémorale"
-        },
-        {
-          "text": "La veine cave"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
+        {"text": "L'aorte", "correct": true},
+        {"text": "La carotide"},
+        {"text": "La saphène"},
+        {"text": "La jugulaire"},
+        {"text": "La fémorale"},
+        {"text": "La veine cave"}
+      ]
     },
     {
       "id": "ch40",
       "text": "Lesquels de ces types de dents existent chez l'humain ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Les prémolaires"
-        },
-        {
-          "text": "Les incisives"
-        },
-        {
-          "text": "Les canines"
-        },
-        {
-          "text": "Les molaires"
-        },
-        {
-          "text": "Les défenses"
-        },
-        {
-          "text": "Les crochets"
-        }
-      ],
-      "correct": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Les prémolaires", "correct": true},
+        {"text": "Les incisives", "correct": true},
+        {"text": "Les canines", "correct": true},
+        {"text": "Les molaires", "correct": true},
+        {"text": "Les défenses"},
+        {"text": "Les crochets"}
+      ]
     },
     {
       "id": "ch41",
       "text": "Quelle vitamine notre peau fabrique-t-elle grâce au soleil ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "La vitamine B12"
-        },
-        {
-          "text": "La vitamine D"
-        },
-        {
-          "text": "La vitamine A"
-        },
-        {
-          "text": "La vitamine C"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "La vitamine B12"},
+        {"text": "La vitamine D", "correct": true},
+        {"text": "La vitamine A"},
+        {"text": "La vitamine C"}
+      ]
     },
     {
       "id": "ch42",
       "text": "Quel os de la jambe est situé sous le genou, à l'avant du mollet ?",
+      "seconds": 17,
       "choices": [
-        {
-          "text": "Le fémur"
-        },
-        {
-          "text": "Le tibia"
-        },
-        {
-          "text": "L'humérus"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 17
+        {"text": "Le fémur"},
+        {"text": "Le tibia", "correct": true},
+        {"text": "L'humérus"}
+      ]
     },
     {
       "id": "ch43",
       "text": "Quelle partie transparente de l'œil forme sa « vitre » à l'avant ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "La cornée"
-        },
-        {
-          "text": "Le cristallin"
-        },
-        {
-          "text": "La rétine"
-        },
-        {
-          "text": "Le nerf optique"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "La cornée", "correct": true},
+        {"text": "Le cristallin"},
+        {"text": "La rétine"},
+        {"text": "Le nerf optique"}
+      ]
     },
     {
       "id": "ch44",
       "text": "Quels os forment la cage thoracique qui protège le cœur et les poumons ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Les clavicules"
-        },
-        {
-          "text": "La colonne vertébrale"
-        },
-        {
-          "text": "Les côtes"
-        },
-        {
-          "text": "Le bassin"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"text": "Les clavicules"},
+        {"text": "La colonne vertébrale"},
+        {"text": "Les côtes", "correct": true},
+        {"text": "Le bassin"}
+      ]
     },
     {
       "id": "ch45",
       "text": "Quelle partie du cerveau gère surtout l'équilibre et la coordination ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Le cervelet"
-        },
-        {
-          "text": "Le corps calleux"
-        },
-        {
-          "text": "L'hypophyse"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 12
+        {"text": "Le cervelet", "correct": true},
+        {"text": "Le corps calleux"},
+        {"text": "L'hypophyse"}
+      ]
     },
     {
       "id": "ch46",
       "text": "Lesquels de ces osselets se trouvent dans l'oreille ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "La rotule"
-        },
-        {
-          "text": "Le coccyx"
-        },
-        {
-          "text": "L'étrier"
-        },
-        {
-          "text": "Le sternum"
-        },
-        {
-          "text": "Le marteau"
-        },
-        {
-          "text": "L'enclume"
-        }
-      ],
-      "correct": [
-        2,
-        4,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "La rotule"},
+        {"text": "Le coccyx"},
+        {"text": "L'étrier", "correct": true},
+        {"text": "Le sternum"},
+        {"text": "Le marteau", "correct": true},
+        {"text": "L'enclume", "correct": true}
+      ]
     },
     {
       "id": "ch47",
       "text": "Quel est le rôle principal des globules blancs ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Digérer les aliments"
-        },
-        {
-          "text": "Transporter l'oxygène"
-        },
-        {
-          "text": "Fabriquer les os"
-        },
-        {
-          "text": "Défendre contre les infections"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Digérer les aliments"},
+        {"text": "Transporter l'oxygène"},
+        {"text": "Fabriquer les os"},
+        {"text": "Défendre contre les infections", "correct": true}
+      ]
     },
     {
       "id": "ch48",
       "text": "Quel organe pompe le sang dans tout le corps ?",
+      "seconds": 17,
       "choices": [
-        {
-          "text": "Les poumons"
-        },
-        {
-          "text": "Le foie"
-        },
-        {
-          "text": "Le cœur"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 17
+        {"text": "Les poumons"},
+        {"text": "Le foie"},
+        {"text": "Le cœur", "correct": true}
+      ]
     },
     {
       "id": "ch49",
       "text": "Combien de cavités (chambres) compte le cœur humain ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "6"
-        },
-        {
-          "text": "2"
-        },
-        {
-          "text": "3"
-        },
-        {
-          "text": "4"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "6"},
+        {"text": "2"},
+        {"text": "3"},
+        {"text": "4", "correct": true}
+      ]
     },
     {
       "id": "ch50",
       "text": "Lesquels font partie du système nerveux ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Les tendons"
-        },
-        {
-          "text": "Le cerveau"
-        },
-        {
-          "text": "La moelle épinière"
-        },
-        {
-          "text": "Les artères"
-        }
-      ],
-      "correct": [
-        1,
-        2
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Les tendons"},
+        {"text": "Le cerveau", "correct": true},
+        {"text": "La moelle épinière", "correct": true},
+        {"text": "Les artères"}
+      ]
     },
     {
       "id": "ch51",
       "text": "Combien de paires de côtes le thorax humain compte-t-il en général ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "10"
-        },
-        {
-          "text": "14"
-        },
-        {
-          "text": "12"
-        },
-        {
-          "text": "8"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "10"},
+        {"text": "14"},
+        {"text": "12", "correct": true},
+        {"text": "8"}
+      ]
     },
     {
       "id": "ch53",
       "text": "Quel organe fabrique l'insuline ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "L'estomac"
-        },
-        {
-          "text": "Les reins"
-        },
-        {
-          "text": "Le pancréas"
-        },
-        {
-          "text": "La rate"
-        },
-        {
-          "text": "Le foie"
-        },
-        {
-          "text": "La vésicule biliaire"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"text": "L'estomac"},
+        {"text": "Les reins"},
+        {"text": "Le pancréas", "correct": true},
+        {"text": "La rate"},
+        {"text": "Le foie"},
+        {"text": "La vésicule biliaire"}
+      ]
     },
     {
       "id": "ch54",
       "text": "Quels organes filtrent le sang et fabriquent l'urine ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Le pancréas"
-        },
-        {
-          "text": "Les reins"
-        },
-        {
-          "text": "La rate"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 12
+        {"text": "Le pancréas"},
+        {"text": "Les reins", "correct": true},
+        {"text": "La rate"}
+      ]
     },
     {
       "id": "ch55",
       "text": "Quels os relient le sternum aux épaules ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Les côtes"
-        },
-        {
-          "text": "Les omoplates"
-        },
-        {
-          "text": "Les clavicules"
-        },
-        {
-          "text": "Les humérus"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"text": "Les côtes"},
+        {"text": "Les omoplates"},
+        {"text": "Les clavicules", "correct": true},
+        {"text": "Les humérus"}
+      ]
     },
     {
       "id": "ch56",
       "text": "Quels tissus relient les muscles aux os ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Les ligaments"
-        },
-        {
-          "text": "Les cartilages"
-        },
-        {
-          "text": "Les tendons"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 12
+        {"text": "Les ligaments"},
+        {"text": "Les cartilages"},
+        {"text": "Les tendons", "correct": true}
+      ]
     },
     {
       "id": "ch57",
       "text": "Lesquels de ces éléments sont des minéraux utiles au corps ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Le calcium"
-        },
-        {
-          "text": "Le fer"
-        },
-        {
-          "text": "La vitamine C"
-        },
-        {
-          "text": "Le magnésium"
-        },
-        {
-          "text": "Le glucose"
-        },
-        {
-          "text": "Le gluten"
-        }
-      ],
-      "correct": [
-        0,
-        1,
-        3
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Le calcium", "correct": true},
+        {"text": "Le fer", "correct": true},
+        {"text": "La vitamine C"},
+        {"text": "Le magnésium", "correct": true},
+        {"text": "Le glucose"},
+        {"text": "Le gluten"}
+      ]
     },
     {
       "id": "ch58",
       "text": "Quel métal contenu dans l'hémoglobine donne au sang sa couleur rouge ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Le cuivre"
-        },
-        {
-          "text": "L'or"
-        },
-        {
-          "text": "Le fer"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 12
+        {"text": "Le cuivre"},
+        {"text": "L'or"},
+        {"text": "Le fer", "correct": true}
+      ]
     },
     {
       "id": "ch59",
       "text": "Quel organe en forme de poche digère les aliments grâce à l'acide gastrique ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Le pancréas"
-        },
-        {
-          "text": "La vessie"
-        },
-        {
-          "text": "Le foie"
-        },
-        {
-          "text": "L'estomac"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 20
+        {"text": "Le pancréas"},
+        {"text": "La vessie"},
+        {"text": "Le foie"},
+        {"text": "L'estomac", "correct": true}
+      ]
     },
     {
       "id": "ch60",
       "text": "Quelles cellules transmettent les messages dans le système nerveux ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Les globules rouges"
-        },
-        {
-          "text": "Les cellules osseuses"
-        },
-        {
-          "text": "Les neurones"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 12
+        {"text": "Les globules rouges"},
+        {"text": "Les cellules osseuses"},
+        {"text": "Les neurones", "correct": true}
+      ]
     },
     {
       "id": "ch61",
       "text": "Lesquels de ces os se trouvent dans la jambe, sous le genou ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Le radius"
-        },
-        {
-          "text": "L'humérus"
-        },
-        {
-          "text": "Le tibia"
-        },
-        {
-          "text": "Le péroné"
-        }
-      ],
-      "correct": [
-        2,
-        3
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Le radius"},
+        {"text": "L'humérus"},
+        {"text": "Le tibia", "correct": true},
+        {"text": "Le péroné", "correct": true}
+      ]
     },
     {
       "id": "ch62",
       "text": "Quel est le plus petit os du corps humain ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Le coccyx"
-        },
-        {
-          "text": "L'étrier"
-        },
-        {
-          "text": "La rotule"
-        },
-        {
-          "text": "Le marteau"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Le coccyx"},
+        {"text": "L'étrier", "correct": true},
+        {"text": "La rotule"},
+        {"text": "Le marteau"}
+      ]
     },
     {
       "id": "ch63",
       "text": "Quel est le plus long os du corps humain ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Le radius"
-        },
-        {
-          "text": "L'humérus"
-        },
-        {
-          "text": "Le tibia"
-        },
-        {
-          "text": "Le fémur"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 20
+        {"text": "Le radius"},
+        {"text": "L'humérus"},
+        {"text": "Le tibia"},
+        {"text": "Le fémur", "correct": true}
+      ]
     },
     {
       "id": "ch64",
       "text": "Quel organe absorbe l'essentiel des nutriments des aliments ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "L'intestin grêle"
-        },
-        {
-          "text": "Le gros intestin"
-        },
-        {
-          "text": "L'estomac"
-        },
-        {
-          "text": "L'œsophage"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "L'intestin grêle", "correct": true},
+        {"text": "Le gros intestin"},
+        {"text": "L'estomac"},
+        {"text": "L'œsophage"}
+      ]
     },
     {
       "id": "ch65",
       "text": "Quel muscle sépare le thorax de l'abdomen et aide à respirer ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Le diaphragme"
-        },
-        {
-          "text": "Le biceps"
-        },
-        {
-          "text": "Le deltoïde"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 12
+        {"text": "Le diaphragme", "correct": true},
+        {"text": "Le biceps"},
+        {"text": "Le deltoïde"}
+      ]
     },
     {
       "id": "ch67",
       "text": "Quelle est la température normale du corps humain, environ ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "37 °C"
-        },
-        {
-          "text": "30 °C"
-        },
-        {
-          "text": "42 °C"
-        },
-        {
-          "text": "25 °C"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "37 °C", "correct": true},
+        {"text": "30 °C"},
+        {"text": "42 °C"},
+        {"text": "25 °C"}
+      ]
     },
     {
       "id": "ch68",
       "text": "Lesquels de ces aliments sont riches en protéines ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Les lentilles"
-        },
-        {
-          "text": "La confiture"
-        },
-        {
-          "text": "Les œufs"
-        },
-        {
-          "text": "Le poisson"
-        },
-        {
-          "text": "Le sucre"
-        },
-        {
-          "text": "L'huile"
-        }
-      ],
-      "correct": [
-        0,
-        2,
-        3
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Les lentilles", "correct": true},
+        {"text": "La confiture"},
+        {"text": "Les œufs", "correct": true},
+        {"text": "Le poisson", "correct": true},
+        {"text": "Le sucre"},
+        {"text": "L'huile"}
+      ]
     },
     {
       "id": "ch69",
       "text": "Quel nutriment sert surtout à construire et réparer les muscles ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Les protéines"
-        },
-        {
-          "text": "Les vitamines"
-        },
-        {
-          "text": "Les glucides"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 12
+        {"text": "Les protéines", "correct": true},
+        {"text": "Les vitamines"},
+        {"text": "Les glucides"}
+      ]
     },
     {
       "id": "ch71",
       "text": "Lequel de ces os se trouve dans l'avant-bras ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "La clavicule"
-        },
-        {
-          "text": "Le radius"
-        },
-        {
-          "text": "Le sternum"
-        },
-        {
-          "text": "Le tibia"
-        },
-        {
-          "text": "L'humérus"
-        },
-        {
-          "text": "Le fémur"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
+        {"text": "La clavicule"},
+        {"text": "Le radius", "correct": true},
+        {"text": "Le sternum"},
+        {"text": "Le tibia"},
+        {"text": "L'humérus"},
+        {"text": "Le fémur"}
+      ]
     },
     {
       "id": "ch72",
       "text": "Lesquels de ces éléments sont des composants du sang ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Le plasma"
-        },
-        {
-          "text": "La bile"
-        },
-        {
-          "text": "La salive"
-        },
-        {
-          "text": "Les globules blancs"
-        },
-        {
-          "text": "Les plaquettes"
-        },
-        {
-          "text": "Les globules rouges"
-        }
-      ],
-      "correct": [
-        0,
-        3,
-        4,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Le plasma", "correct": true},
+        {"text": "La bile"},
+        {"text": "La salive"},
+        {"text": "Les globules blancs", "correct": true},
+        {"text": "Les plaquettes", "correct": true},
+        {"text": "Les globules rouges", "correct": true}
+      ]
     },
     {
       "id": "ch73",
       "text": "Quel est le plus grand organe du corps humain ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Les poumons"
-        },
-        {
-          "text": "L'intestin grêle"
-        },
-        {
-          "text": "La peau"
-        },
-        {
-          "text": "Le foie"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "Les poumons"},
+        {"text": "L'intestin grêle"},
+        {"text": "La peau", "correct": true},
+        {"text": "Le foie"}
+      ]
     },
     {
       "id": "ch74",
       "text": "Quels organes permettent de respirer et d'échanger l'oxygène avec le sang ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Les poumons"
-        },
-        {
-          "text": "Les reins"
-        },
-        {
-          "text": "Les intestins"
-        },
-        {
-          "text": "Le foie"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
+        {"text": "Les poumons", "correct": true},
+        {"text": "Les reins"},
+        {"text": "Les intestins"},
+        {"text": "Le foie"}
+      ]
     },
     {
       "id": "ch75",
       "text": "Le cœur humain adulte a à peu près la taille d'un poing fermé.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
+    },
+    {
+      "id": "ch76",
+      "text": "Le foie est capable de se régénérer en partie.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
+    },
+    {
+      "id": "ch77",
+      "text": "Un nouveau-né a plus d'os qu'un adulte.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
+    },
+    {
+      "id": "ch78",
+      "text": "L'insuline est fabriquée par le foie.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai"},
+        {"text": "Faux", "correct": true}
+      ]
+    },
+    {
+      "id": "ch79",
+      "text": "La salive commence la digestion des aliments.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
+    },
+    {
+      "id": "ch80",
+      "text": "Le cœur est un muscle.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
+    },
+    {
+      "id": "ch81",
+      "text": "Quel organe fabrique la bile ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Le foie", "correct": true},
+        {"text": "Le pancréas"},
+        {"text": "L'estomac"},
+        {"text": "La rate"}
+      ]
+    },
+    {
+      "id": "ch82",
+      "text": "Quel est le plus grand muscle du corps humain ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Le biceps"},
+        {"text": "Le quadriceps"},
+        {"text": "Le deltoïde"},
+        {"text": "Le grand fessier", "correct": true}
+      ]
+    },
+    {
+      "id": "ch83",
+      "text": "Comment s'appelle l'os de la mâchoire inférieure ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Le maxillaire"},
+        {"text": "L'os frontal"},
+        {"text": "La mandibule", "correct": true},
+        {"text": "L'occipital"}
+      ]
+    },
+    {
+      "id": "ch84",
+      "text": "Quelle vitamine prévient le scorbut ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "La vitamine A"},
+        {"text": "La vitamine C", "correct": true},
+        {"text": "La vitamine D"},
+        {"text": "La vitamine K"}
+      ]
+    },
+    {
+      "id": "ch85",
+      "text": "Comment s'appelle la couche la plus externe de la peau ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "L'épiderme", "correct": true},
+        {"text": "Le derme"},
+        {"text": "L'hypoderme"},
+        {"text": "Le cuir chevelu"}
+      ]
+    },
+    {
+      "id": "ch86",
+      "text": "Quelle couche de la peau contient les vaisseaux sanguins et les glandes sudoripares ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "L'épiderme"},
+        {"text": "L'hypoderme"},
+        {"text": "La kératine"},
+        {"text": "Le derme", "correct": true}
+      ]
+    },
+    {
+      "id": "ch87",
+      "text": "Quelle glande sécrète la mélatonine, hormone du sommeil ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "La thyroïde"},
+        {"text": "L'hypophyse"},
+        {"text": "L'épiphyse", "correct": true},
+        {"text": "Les surrénales"}
+      ]
+    },
+    {
+      "id": "ch88",
+      "text": "Quelle maladie est liée à un défaut d'insuline ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "L'asthme"},
+        {"text": "Le diabète", "correct": true},
+        {"text": "L'anémie"},
+        {"text": "L'arthrose"}
+      ]
+    },
+    {
+      "id": "ch89",
+      "text": "Quelle hormone des surrénales prépare le corps à l'effort ou au danger ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "L'adrénaline", "correct": true},
+        {"text": "La mélatonine"},
+        {"text": "L'insuline"},
+        {"text": "La thyroxine"}
+      ]
+    },
+    {
+      "id": "ch90",
+      "text": "Quel os forme l'avant-bras avec le radius ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "L'humérus"},
+        {"text": "Le péroné"},
+        {"text": "La clavicule"},
+        {"text": "Le cubitus", "correct": true}
+      ]
+    },
+    {
+      "id": "ch91",
+      "text": "Comment s'appelle le tendon situé à l'arrière de la cheville ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Le tendon rotulien"},
+        {"text": "Le ligament croisé"},
+        {"text": "Le tendon d'Achille", "correct": true},
+        {"text": "Le tendon d'Hector"}
+      ]
+    },
+    {
+      "id": "ch92",
+      "text": "Environ combien de mois dure une grossesse humaine ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "6 mois"},
+        {"text": "9 mois", "correct": true},
+        {"text": "7 mois"},
+        {"text": "12 mois"}
+      ]
+    },
+    {
+      "id": "ch93",
+      "text": "Quelle est la fréquence cardiaque normale d'un adulte au repos ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "60 à 100 battements/min", "correct": true},
+        {"text": "20 à 40 battements/min"},
+        {"text": "120 à 160 battements/min"},
+        {"text": "150 à 200 battements/min"}
+      ]
+    },
+    {
+      "id": "ch94",
+      "text": "Quel groupe sanguin est appelé « donneur universel » ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "AB positif"},
+        {"text": "A positif"},
+        {"text": "B négatif"},
+        {"text": "O négatif", "correct": true}
+      ]
+    },
+    {
+      "id": "ch95",
+      "text": "Quelle est la partie la plus dure de la dent ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "La dentine"},
+        {"text": "La pulpe"},
+        {"text": "L'émail", "correct": true},
+        {"text": "Le cément"}
+      ]
+    },
+    {
+      "id": "ch96",
+      "text": "Quelle est la durée de vie d'un globule rouge, environ ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "24 heures"},
+        {"text": "120 jours", "correct": true},
+        {"text": "7 jours"},
+        {"text": "10 ans"}
+      ]
+    },
+    {
+      "id": "ch97",
+      "text": "Lesquels sont des os du crâne ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Le pariétal", "correct": true},
+        {"text": "L'occipital", "correct": true},
+        {"text": "Le tibia"},
+        {"text": "Le fémur"},
+        {"text": "Le frontal", "correct": true},
+        {"text": "Le radius"}
+      ]
+    },
+    {
+      "id": "ch98",
+      "text": "Lesquels font partie de l'appareil digestif ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "L'estomac", "correct": true},
+        {"text": "Les poumons"},
+        {"text": "L'œsophage", "correct": true},
+        {"text": "L'intestin grêle", "correct": true},
+        {"text": "Le cœur"},
+        {"text": "Les reins"}
+      ]
+    },
+    {
+      "id": "ch99",
+      "text": "Lesquels font partie de l'appareil respiratoire ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Les poumons", "correct": true},
+        {"text": "L'œsophage"},
+        {"text": "Le pancréas"},
+        {"text": "L'aorte"},
+        {"text": "La trachée", "correct": true},
+        {"text": "Les bronches", "correct": true}
+      ]
+    },
+    {
+      "id": "ch100",
+      "text": "Lesquelles sont des glandes ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "La thyroïde", "correct": true},
+        {"text": "L'aorte"},
+        {"text": "La rotule"},
+        {"text": "L'hypophyse", "correct": true},
+        {"text": "La cornée"},
+        {"text": "Le pancréas", "correct": true}
+      ]
+    },
+    {
+      "id": "ch101",
+      "text": "Lesquels sont des sens ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "La circulation"},
+        {"text": "La digestion"},
+        {"text": "La respiration"},
+        {"text": "L'ouïe", "correct": true},
+        {"text": "L'odorat", "correct": true},
+        {"text": "Le toucher", "correct": true}
+      ]
+    },
+    {
+      "id": "ch102",
+      "text": "Lesquelles sont des vitamines ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Le fer"},
+        {"text": "Le calcium"},
+        {"text": "La vitamine B12", "correct": true},
+        {"text": "Le magnésium"},
+        {"text": "La vitamine K", "correct": true},
+        {"text": "La vitamine A", "correct": true}
+      ]
+    },
+    {
+      "id": "ch103",
+      "text": "Lesquels sont des os du membre supérieur ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Le cubitus", "correct": true},
+        {"text": "Le péroné"},
+        {"text": "Le fémur"},
+        {"text": "Le tibia"},
+        {"text": "Le radius", "correct": true},
+        {"text": "L'humérus", "correct": true}
+      ]
+    },
+    {
+      "id": "ch104",
+      "text": "Lesquelles sont des couches de la peau ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Le derme", "correct": true},
+        {"text": "L'épiderme", "correct": true},
+        {"text": "L'hypoderme", "correct": true},
+        {"text": "Le plasma"},
+        {"text": "Le cortex"},
+        {"text": "L'iris"}
+      ]
+    },
+    {
+      "id": "ch105",
+      "text": "Lesquels sont des vaisseaux sanguins ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Les veines", "correct": true},
+        {"text": "Les artères", "correct": true},
+        {"text": "Les ligaments"},
+        {"text": "Les nerfs"},
+        {"text": "Les tendons"},
+        {"text": "Les capillaires", "correct": true}
+      ]
     }
   ]
 }

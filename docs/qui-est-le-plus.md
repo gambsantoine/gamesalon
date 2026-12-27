@@ -1,4 +1,4 @@
-# Jeu « Qui est le plus… ? » : spec, plan d'intégration et suivi
+# Jeu « Le Grand Vote » (ex « Qui est le plus… ? ») : spec, plan d'intégration et suivi
 
 > Document de travail local. **Mettre à jour la section « Suivi » à chaque étape** : la reprise doit pouvoir se faire depuis ce seul fichier.
 > Identifiant de jeu : `whoismost` (module `packages/games/whoismost`, paquet `@salon/game-whoismost`).

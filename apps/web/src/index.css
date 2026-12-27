@@ -64,6 +64,10 @@ a { color: inherit; }
 .d-ghost { padding: 0 calc(28 * var(--u)); border: 2px solid #5B4FA8; background: transparent; color: #F6F3FF; font-size: max(15px, calc(18 * var(--u))); font-weight: 700; }
 .d-pinkline { padding: 0 calc(28 * var(--u)); border: 2px solid #FF8FB8; background: transparent; color: #FF8FB8; font-size: max(15px, calc(18 * var(--u))); font-weight: 700; }
 .d-icon { display: inline-flex; align-items: center; justify-content: center; flex: none; width: max(44px, calc(56 * var(--u))); height: max(44px, calc(56 * var(--u))); border-radius: 50%; border: 0; background: #271E5E; color: #F6F3FF; cursor: pointer; }
+/* Ordinateur / tablette : verrouiller et quitter la room dans le coin haut droit (rang 1 = tout à droite). */
+.corner { position: fixed; top: max(12px, calc(14 * var(--u))); z-index: 20; display: inline-flex; }
+.corner-1 { right: max(12px, calc(20 * var(--u))); }
+.corner-2 { right: calc(max(12px, calc(20 * var(--u))) + max(44px, calc(56 * var(--u))) + 10px); }
 .d-icon svg { width: calc(26 * var(--u)); height: calc(26 * var(--u)); min-width: 20px; min-height: 20px; }
 /* Focus visible sur un champ enveloppé (recherche de thème) et sur les fenêtres ; barres de progression sans animation si demandé. */
 .search-wrap:focus-within { outline: 3px solid #C6FF3D; outline-offset: 2px; }

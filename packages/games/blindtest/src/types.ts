@@ -42,6 +42,8 @@ export interface Track {
   chorus?: number;
   /** Texte de la question à la place de « Quel est ce morceau ? » / « Qui interprète ce morceau ? » (ex. « De quel film vient ce morceau ? »). */
   question?: string;
+  /** Ce que désigne la 2e information quand elle est demandée (« le film », « la série », « l’artiste »…) : titre de l'écran « Trouve … ». */
+  kind?: string;
   /** Pochette locale (chemin commençant par « / ») ; pour iTunes, la pochette vient du relais. */
   cover?: string;
 }

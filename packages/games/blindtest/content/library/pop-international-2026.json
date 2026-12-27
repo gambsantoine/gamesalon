@@ -1,0 +1,513 @@
+{
+  "$schema": "../schema.json",
+  "themes": [
+    {
+      "theme": "Pop international 2026",
+      "emoji": "🌍",
+      "hue": 195,
+      "categorie": "Musique",
+      "musiques": [
+        {
+          "titre": "Man I Need",
+          "info": {"type": "artiste", "valeur": "Olivia Dean"},
+          "source": {"youtube": "oIv_Y2RPQ_A"}
+        },
+        {
+          "titre": "Dance The Night",
+          "info": {"type": "artiste", "valeur": "Dua Lipa"},
+          "source": {"youtube": "BRbLRizJEDs"}
+        },
+        {
+          "titre": "As It Was",
+          "info": {"type": "artiste", "valeur": "Harry Styles"},
+          "source": {"youtube": "H5v3kku4y6Q"}
+        },
+        {
+          "titre": "Love Yourself",
+          "info": {"type": "artiste", "valeur": "Justin Bieber"},
+          "source": {"youtube": "WJUe3mr2gNM"}
+        },
+        {
+          "titre": "The Fate of Ophelia",
+          "info": {"type": "artiste", "valeur": "Taylor Swift"},
+          "source": {"youtube": "ko70cExuzZM"}
+        },
+        {
+          "titre": "End of Beginning",
+          "info": {"type": "artiste", "valeur": "Djo"},
+          "source": {"youtube": "xy3AcmW0lrQ"}
+        },
+        {
+          "titre": "Treat You Better",
+          "info": {"type": "artiste", "valeur": "Shawn Mendes"},
+          "source": {"youtube": "eiG_DUXD8YQ"}
+        },
+        {
+          "titre": "So Easy (To Fall In Love)",
+          "info": {"type": "artiste", "valeur": "Olivia Dean"},
+          "source": {"youtube": "3sur4BmjQt8"}
+        },
+        {
+          "titre": "BIRDS OF A FEATHER",
+          "info": {"type": "artiste", "valeur": "Billie Eilish"},
+          "source": {"youtube": "ZFUANtR97L0"}
+        },
+        {
+          "titre": "back to friends",
+          "info": {"type": "artiste", "valeur": "sombr"},
+          "source": {"youtube": "fOQ_-gZsnYQ"}
+        },
+        {
+          "titre": "Locked out of Heaven",
+          "info": {"type": "artiste", "valeur": "Bruno Mars"},
+          "source": {"youtube": "e-fA-gBCkj0"}
+        },
+        {
+          "titre": "One Dance",
+          "info": {"type": "artiste", "valeur": "Drake & Wizkid"},
+          "source": {"youtube": "FOqKN-ouAUE"}
+        },
+        {
+          "titre": "Shape of You",
+          "info": {"type": "artiste", "valeur": "Ed Sheeran"},
+          "source": {"youtube": "JGwWNGJdvx8"}
+        },
+        {
+          "titre": "Blinding Lights",
+          "info": {"type": "artiste", "valeur": "The Weeknd"},
+          "source": {"youtube": "fHI8X4OXluQ"}
+        },
+        {
+          "titre": "Counting Stars",
+          "info": {"type": "artiste", "valeur": "OneRepublic"},
+          "source": {"youtube": "l6XRz-P1buM"}
+        },
+        {
+          "titre": "There's Nothing Holdin' Me Back",
+          "info": {"type": "artiste", "valeur": "Shawn Mendes"},
+          "source": {"youtube": "A2QT8LW0zKI"}
+        },
+        {
+          "titre": "That’s So True",
+          "info": {"type": "artiste", "valeur": "Gracie Abrams"},
+          "source": {"youtube": "W_YOJWZIjxo"}
+        },
+        {
+          "titre": "Let Me Love You",
+          "info": {"type": "artiste", "valeur": "DJ Snake & Justin Bieber"},
+          "source": {"youtube": "euCqAq6BRa4"}
+        },
+        {
+          "titre": "Give Me Everything",
+          "info": {"type": "artiste", "valeur": "Pitbull & AFROJACK"},
+          "source": {"youtube": "VLGbfEf7o7c"}
+        },
+        {
+          "titre": "Ordinary",
+          "info": {"type": "artiste", "valeur": "Alex Warren"},
+          "source": {"youtube": "u2ah9tWTkmk"}
+        },
+        {
+          "titre": "Perfect",
+          "info": {"type": "artiste", "valeur": "Ed Sheeran"},
+          "source": {"youtube": "CWG-GDfejmY"}
+        },
+        {
+          "titre": "Closer",
+          "info": {"type": "artiste", "valeur": "The Chainsmokers & Halsey"},
+          "source": {"youtube": "0zGcUoRlhmw"}
+        },
+        {
+          "titre": "Timeless",
+          "info": {"type": "artiste", "valeur": "The Weeknd & Playboi Carti"},
+          "source": {"youtube": "rVORdn4Xpzk"}
+        },
+        {
+          "titre": "Love On The Brain",
+          "info": {"type": "artiste", "valeur": "Rihanna"},
+          "source": {"youtube": "QMP-o8WXSPM"}
+        },
+        {
+          "titre": "Die With A Smile",
+          "info": {"type": "artiste", "valeur": "Lady Gaga & Bruno Mars"},
+          "source": {"youtube": "kPa7bsKwL-c"}
+        },
+        {
+          "titre": "Golden",
+          "info": {"type": "artiste", "valeur": "HUNTR/X & EJAE"},
+          "source": {"youtube": "81_5M8YRsRc"}
+        },
+        {
+          "titre": "Good Luck, Babe!",
+          "info": {"type": "artiste", "valeur": "Chappell Roan"},
+          "source": {"youtube": "U_Lz_MG35hM"}
+        },
+        {
+          "titre": "Another Love",
+          "info": {"type": "artiste", "valeur": "Tom Odell"},
+          "source": {"youtube": "MwpMEbgC7DA"}
+        },
+        {
+          "titre": "Stressed Out",
+          "info": {"type": "artiste", "valeur": "Twenty One Pilots"},
+          "source": {"youtube": "Gc4sY98Jn9I"}
+        },
+        {
+          "titre": "Outside",
+          "info": {"type": "artiste", "valeur": "Calvin Harris & Ellie Goulding"},
+          "source": {"youtube": "J9NQFACZYEU"}
+        },
+        {
+          "titre": "Save Your Tears",
+          "info": {"type": "artiste", "valeur": "The Weeknd"},
+          "source": {"youtube": "u6lihZAcy4s"}
+        },
+        {
+          "titre": "A Sky Full of Stars",
+          "info": {"type": "artiste", "valeur": "Coldplay"},
+          "source": {"youtube": "zp7NtW_hKJI"}
+        },
+        {
+          "titre": "Something Just Like This",
+          "info": {"type": "artiste", "valeur": "The Chainsmokers & Coldplay"},
+          "source": {"youtube": "ERoE5lXt2tw"}
+        },
+        {
+          "titre": "All of Me",
+          "info": {"type": "artiste", "valeur": "John Legend"},
+          "source": {"youtube": "jYV1dRYitFU"}
+        },
+        {
+          "titre": "Someone You Loved",
+          "info": {"type": "artiste", "valeur": "Lewis Capaldi"},
+          "source": {"youtube": "xrcMgO2fgpA"}
+        },
+        {
+          "titre": "Uptown Funk",
+          "info": {"type": "artiste", "valeur": "Mark Ronson & Bruno Mars"},
+          "source": {"youtube": "OPf0YbXqDm0"}
+        },
+        {
+          "titre": "Wake Me Up",
+          "info": {"type": "artiste", "valeur": "Avicii"},
+          "source": {"youtube": "fE96CxPls5A"}
+        },
+        {
+          "titre": "Believer",
+          "info": {"type": "artiste", "valeur": "Imagine Dragons"},
+          "source": {"youtube": "IhP3J0j9JmY"}
+        },
+        {
+          "titre": "Rude",
+          "info": {"type": "artiste", "valeur": "MAGIC!"},
+          "source": {"youtube": "PIh2xe4jnpk"}
+        },
+        {
+          "titre": "Beggin'",
+          "info": {"type": "artiste", "valeur": "Måneskin"},
+          "source": {"youtube": "Xg72z08aTXY"}
+        },
+        {
+          "titre": "Titanium",
+          "info": {"type": "artiste", "valeur": "David Guetta & Sia"},
+          "source": {"youtube": "JRfuAukYTKg"}
+        },
+        {
+          "titre": "vampire",
+          "info": {"type": "artiste", "valeur": "Olivia Rodrigo"},
+          "source": {"youtube": "RXdABv5O4qc"}
+        },
+        {
+          "titre": "Thunder",
+          "info": {"type": "artiste", "valeur": "Imagine Dragons"},
+          "source": {"youtube": "4AqjqOqNrjw"}
+        },
+        {
+          "titre": "Feel So Close",
+          "info": {"type": "artiste", "valeur": "Calvin Harris"},
+          "source": {"youtube": "KtqQYPUJk8E"}
+        },
+        {
+          "titre": "What Makes You Beautiful",
+          "info": {"type": "artiste", "valeur": "One Direction"},
+          "source": {"youtube": "QJO3ROT-A4E"}
+        },
+        {
+          "titre": "DJ Got Us Fallin' In Love",
+          "info": {"type": "artiste", "valeur": "USHER & Pitbull"},
+          "source": {"youtube": "tV05iSxDd2c"}
+        },
+        {
+          "titre": "ICONIC BY MISTAKE",
+          "info": {"type": "artiste", "valeur": "LE SSERAFIM & ILLIT"},
+          "source": {"youtube": "QY7ISFr-GGc"}
+        },
+        {
+          "titre": "Heather",
+          "info": {"type": "artiste", "valeur": "Conan Gray"},
+          "source": {"youtube": "24u3NoPvgMw"}
+        },
+        {
+          "titre": "Summer",
+          "info": {"type": "artiste", "valeur": "Calvin Harris"},
+          "source": {"youtube": "NF_BiW05Rtw"}
+        },
+        {
+          "titre": "I'm Good (Blue)",
+          "info": {"type": "artiste", "valeur": "David Guetta & Bebe Rexha"},
+          "source": {"youtube": "90RLzVUuXe4"}
+        },
+        {
+          "titre": "See You Again",
+          "info": {"type": "artiste", "valeur": "Wiz Khalifa & Charlie Puth"},
+          "source": {"youtube": "RgKAFK5djSk"}
+        },
+        {
+          "titre": "Fame is a Gun",
+          "info": {"type": "artiste", "valeur": "Addison Rae"},
+          "source": {"youtube": "TkwZ2uQu2hE"}
+        },
+        {
+          "titre": "WHERE IS MY HUSBAND!",
+          "info": {"type": "artiste", "valeur": "RAYE"},
+          "source": {"youtube": "rK5TyISxZ_M"}
+        },
+        {
+          "titre": "Watermelon Sugar",
+          "info": {"type": "artiste", "valeur": "Harry Styles"},
+          "source": {"youtube": "7-x3uD5z1bQ"}
+        },
+        {
+          "titre": "Shallow",
+          "info": {"type": "artiste", "valeur": "Lady Gaga & Bradley Cooper"},
+          "source": {"youtube": "bo_efYhYU2A"}
+        },
+        {
+          "titre": "Paradise",
+          "info": {"type": "artiste", "valeur": "Coldplay"},
+          "source": {"youtube": "J6ZWlDks0nQ"}
+        },
+        {
+          "titre": "Take Me To Church",
+          "info": {"type": "artiste", "valeur": "Hozier"},
+          "source": {"youtube": "MYSVMgRr6pw"}
+        },
+        {
+          "titre": "Call Me Maybe",
+          "info": {"type": "artiste", "valeur": "Carly Rae Jepsen"},
+          "source": {"youtube": "fWNaR-rxAic"}
+        },
+        {
+          "titre": "Kiss Me More",
+          "info": {"type": "artiste", "valeur": "Doja Cat & SZA"},
+          "source": {"youtube": "Ejz6DXd4ZOc"}
+        },
+        {
+          "titre": "Havana",
+          "info": {"type": "artiste", "valeur": "Camila Cabello & Young Thug"},
+          "source": {"youtube": "HCjNJDNzw8Y"}
+        },
+        {
+          "titre": "Hymn for the Weekend",
+          "info": {"type": "artiste", "valeur": "Coldplay"},
+          "source": {"youtube": "YykjpeuMNEk"}
+        },
+        {
+          "titre": "Locked Away",
+          "info": {"type": "artiste", "valeur": "R. City & Adam Levine"},
+          "source": {"youtube": "YQY9BZBrZds"}
+        },
+        {
+          "titre": "Set Fire to the Rain",
+          "info": {"type": "artiste", "valeur": "Adele"},
+          "source": {"youtube": "a2giXO6eyuI"}
+        },
+        {
+          "titre": "APT.",
+          "info": {"type": "artiste", "valeur": "ROSÉ & Bruno Mars"},
+          "source": {"youtube": "ekr2nIex040"}
+        },
+        {
+          "titre": "Wrecking Ball",
+          "info": {"type": "artiste", "valeur": "Miley Cyrus"},
+          "source": {"youtube": "My2FRPA3Gf8"}
+        },
+        {
+          "titre": "I Took A Pill In Ibiza",
+          "info": {"type": "artiste", "valeur": "Mike Posner & Seeb"},
+          "source": {"youtube": "7eIp1XonfsQ"}
+        },
+        {
+          "titre": "Side To Side",
+          "info": {"type": "artiste", "valeur": "Ariana Grande & Nicki Minaj"},
+          "source": {"youtube": "h0JrKnBE3nI"}
+        },
+        {
+          "titre": "Someone Like You",
+          "info": {"type": "artiste", "valeur": "Adele"},
+          "source": {"youtube": "22c3_LoIfZQ"}
+        },
+        {
+          "titre": "Beautiful Things",
+          "info": {"type": "artiste", "valeur": "Benson Boone"},
+          "source": {"youtube": "Oa_RSwwpPaA"}
+        },
+        {
+          "titre": "Die On This Hill",
+          "info": {"type": "artiste", "valeur": "SIENNA SPIRO"},
+          "source": {"youtube": "otzXtiodkEE"}
+        },
+        {
+          "titre": "Levitating",
+          "info": {"type": "artiste", "valeur": "Dua Lipa & DaBaby"},
+          "source": {"youtube": "N000qglmmY0"}
+        },
+        {
+          "titre": "Moves Like Jagger",
+          "info": {"type": "artiste", "valeur": "Maroon 5 & Christina Aguilera"},
+          "source": {"youtube": "suRsxpoAc5w"}
+        },
+        {
+          "titre": "We Are Young",
+          "info": {"type": "artiste", "valeur": "fun. & Janelle Monáe"},
+          "source": {"youtube": "Sv6dMFF_yts"}
+        },
+        {
+          "titre": "Shivers",
+          "info": {"type": "artiste", "valeur": "Ed Sheeran"},
+          "source": {"youtube": "TQGkZ5oGmuw"}
+        },
+        {
+          "titre": "Cheerleader",
+          "info": {"type": "artiste", "valeur": "OMI & felix jaehn"},
+          "source": {"youtube": "P82bHxqG1FA"}
+        },
+        {
+          "titre": "Levels",
+          "info": {"type": "artiste", "valeur": "Avicii"},
+          "source": {"youtube": "_ovdm2yX4MA"}
+        },
+        {
+          "titre": "Don't Start Now",
+          "info": {"type": "artiste", "valeur": "Dua Lipa"},
+          "source": {"youtube": "oygrmJFKYZY"}
+        },
+        {
+          "titre": "Carry You Home",
+          "info": {"type": "artiste", "valeur": "Alex Warren"},
+          "source": {"youtube": "LD24ridA9Zs"}
+        },
+        {
+          "titre": "Water",
+          "info": {"type": "artiste", "valeur": "Tyla"},
+          "source": {"youtube": "wlmUnWLaeog"}
+        },
+        {
+          "titre": "I Feel It Coming",
+          "info": {"type": "artiste", "valeur": "The Weeknd & Daft Punk"},
+          "source": {"youtube": "iIWoYaJRryw"}
+        },
+        {
+          "titre": "Just the Way You Are",
+          "info": {"type": "artiste", "valeur": "Bruno Mars"},
+          "source": {"youtube": "LjhCEhWiKXk"}
+        },
+        {
+          "titre": "In the Name of Love",
+          "info": {"type": "artiste", "valeur": "Martin Garrix & Bebe Rexha"},
+          "source": {"youtube": "RnBT9uUYb1w"}
+        },
+        {
+          "titre": "Chandelier",
+          "info": {"type": "artiste", "valeur": "Sia"},
+          "source": {"youtube": "bZ0ZMLQSAWU"}
+        },
+        {
+          "titre": "Peaches",
+          "info": {"type": "artiste", "valeur": "Justin Bieber & Daniel Caesar"},
+          "source": {"youtube": "tQ0yjYUFKAE"}
+        },
+        {
+          "titre": "Bad Habits",
+          "info": {"type": "artiste", "valeur": "Ed Sheeran"},
+          "source": {"youtube": "orJSJGHjBLI"}
+        },
+        {
+          "titre": "The Lazy Song",
+          "info": {"type": "artiste", "valeur": "Bruno Mars"},
+          "source": {"youtube": "fLexgOxsZu0"}
+        },
+        {
+          "titre": "Espresso",
+          "info": {"type": "artiste", "valeur": "Sabrina Carpenter"},
+          "source": {"youtube": "51zjlMhdSTE"}
+        },
+        {
+          "titre": "Feel It Still",
+          "info": {"type": "artiste", "valeur": "Portugal. The Man"},
+          "source": {"youtube": "pBkHHoOIIn8"}
+        },
+        {
+          "titre": "Good Feeling",
+          "info": {"type": "artiste", "valeur": "Flo Rida"},
+          "source": {"youtube": "3OnnDqH6Wj8"}
+        },
+        {
+          "titre": "bad guy",
+          "info": {"type": "artiste", "valeur": "Billie Eilish"},
+          "source": {"youtube": "YD4utuFiexw"}
+        },
+        {
+          "titre": "Get Lucky",
+          "info": {"type": "artiste", "valeur": "Daft Punk & Pharrell Williams"},
+          "source": {"youtube": "5NV6Rdv1a3I"}
+        },
+        {
+          "titre": "Roar",
+          "info": {"type": "artiste", "valeur": "Katy Perry"},
+          "source": {"youtube": "zoJAcgmOS4Q"}
+        },
+        {
+          "titre": "Move",
+          "info": {"type": "artiste", "valeur": "Adam Port & Stryv"},
+          "source": {"youtube": "si6Ox8IuZeU"}
+        },
+        {
+          "titre": "Little Talks",
+          "info": {"type": "artiste", "valeur": "Of Monsters and Men"},
+          "source": {"youtube": "ghb6eDopW8I"}
+        },
+        {
+          "titre": "Starships",
+          "info": {"type": "artiste", "valeur": "Nicki Minaj"},
+          "source": {"youtube": "xAFXISkSz-o"}
+        },
+        {
+          "titre": "STAY",
+          "info": {"type": "artiste", "valeur": "The Kid LAROI & Justin Bieber"},
+          "source": {"youtube": "rkYlZnIbe2E"}
+        },
+        {
+          "titre": "Am I Wrong",
+          "info": {"type": "artiste", "valeur": "Nico & Vinz"},
+          "source": {"youtube": "KnMh_ryGVC4"}
+        },
+        {
+          "titre": "Riptide",
+          "info": {"type": "artiste", "valeur": "Vance Joy"},
+          "source": {"youtube": "TL_oroU9eN8"}
+        },
+        {
+          "titre": "Hey Brother",
+          "info": {"type": "artiste", "valeur": "Avicii"},
+          "source": {"youtube": "6Cp6mKbRTQY"}
+        },
+        {
+          "titre": "Whistle",
+          "info": {"type": "artiste", "valeur": "Flo Rida"},
+          "source": {"youtube": "tUEqnzSvCr4"}
+        }
+      ]
+    }
+  ]
+}

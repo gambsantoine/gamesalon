@@ -128,7 +128,7 @@ describe("blind test : vues par rôle et relais audio (intégration)", () => {
   it("le jeton est refusé s'il est invalide, inconnu, périmé ou d'un morceau passé ; erreurs sans cache", async () => {
     const { base, salon } = await boot();
     const { tv, host } = await salon();
-    host.send({ t: "host.start", game: "blindtest", options: { themeId: "pop-internationale" } });
+    host.send({ t: "host.start", game: "blindtest", options: { themeId: "tubes-francais" } });
     await phase(tv, "intro");
     host.send({ t: "host.cmd", name: "skip" });
     const first = (await phase(tv, "listen")).view.game.view.audio.src as string;

@@ -8,1527 +8,1117 @@
     {
       "id": "an01",
       "text": "Quelle étape se trouve entre la chenille et le papillon adulte ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "La graine"
-        },
-        {
-          "text": "Le têtard"
-        },
-        {
-          "text": "Le poussin"
-        },
-        {
-          "text": "La chrysalide"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 20
+        {"text": "La graine"},
+        {"text": "Le têtard"},
+        {"text": "Le poussin"},
+        {"text": "La chrysalide", "correct": true}
+      ]
     },
     {
       "id": "an02",
       "text": "Que mange principalement le panda géant ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Du bambou"
-        },
-        {
-          "text": "Des fruits"
-        },
-        {
-          "text": "De la viande"
-        },
-        {
-          "text": "Du poisson"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "Du bambou", "correct": true},
+        {"text": "Des fruits"},
+        {"text": "De la viande"},
+        {"text": "Du poisson"}
+      ]
     },
     {
       "id": "an03",
       "text": "Lesquels vivent dans les forêts de France ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Le lion"
-        },
-        {
-          "text": "Le sanglier"
-        },
-        {
-          "text": "Le panda"
-        },
-        {
-          "text": "Le renard"
-        }
-      ],
-      "correct": [
-        1,
-        3
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Le lion"},
+        {"text": "Le sanglier", "correct": true},
+        {"text": "Le panda"},
+        {"text": "Le renard", "correct": true}
+      ]
     },
     {
       "id": "an04",
       "text": "La baleine bleue est un poisson.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 10
+        {"text": "Vrai"},
+        {"text": "Faux", "correct": true}
+      ]
     },
     {
       "id": "an05",
       "text": "Avec quel lait fabrique-t-on le roquefort ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Le lait de bufflonne"
-        },
-        {
-          "text": "Le lait de brebis"
-        },
-        {
-          "text": "Le lait de chèvre"
-        },
-        {
-          "text": "Le lait de vache"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Le lait de bufflonne"},
+        {"text": "Le lait de brebis", "correct": true},
+        {"text": "Le lait de chèvre"},
+        {"text": "Le lait de vache"}
+      ]
     },
     {
       "id": "an06",
       "text": "Quel verbe désigne le cri de la grenouille ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Coasser"
-        },
-        {
-          "text": "Hennir"
-        },
-        {
-          "text": "Glousser"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 12
+        {"text": "Coasser", "correct": true},
+        {"text": "Hennir"},
+        {"text": "Glousser"}
+      ]
     },
     {
       "id": "an07",
       "text": "Quel mammifère pond des œufs ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Le kangourou"
-        },
-        {
-          "text": "Le dauphin"
-        },
-        {
-          "text": "L'ornithorynque"
-        },
-        {
-          "text": "Le hérisson"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "Le kangourou"},
+        {"text": "Le dauphin"},
+        {"text": "L'ornithorynque", "correct": true},
+        {"text": "Le hérisson"}
+      ]
     },
     {
       "id": "an08",
       "text": "Lequel de ces animaux est un marsupial ?",
+      "seconds": 20,
       "choices": [
-        {
-          "image": "/avatars/lapin.png"
-        },
-        {
-          "image": "/avatars/chat.png"
-        },
-        {
-          "image": "/avatars/chien.png"
-        },
-        {
-          "image": "/avatars/koala.png"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 20
+        {"image": "/avatars/lapin.png"},
+        {"image": "/avatars/chat.png"},
+        {"image": "/avatars/chien.png"},
+        {"image": "/avatars/koala.png", "correct": true}
+      ]
     },
     {
       "id": "an09",
       "text": "Quel poisson remonte les rivières pour se reproduire ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Le thon"
-        },
-        {
-          "text": "Le saumon"
-        },
-        {
-          "text": "Le requin"
-        },
-        {
-          "text": "La sardine"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Le thon"},
+        {"text": "Le saumon", "correct": true},
+        {"text": "Le requin"},
+        {"text": "La sardine"}
+      ]
     },
     {
       "id": "an10",
       "text": "Combien de pattes a l'animal photographié ?",
       "image": "/quiz/animaux-monde/an10.jpg",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "8"
-        },
-        {
-          "text": "10"
-        },
-        {
-          "text": "4"
-        },
-        {
-          "text": "6"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
+        {"text": "8", "correct": true},
+        {"text": "10"},
+        {"text": "4"},
+        {"text": "6"}
+      ]
     },
     {
       "id": "an11",
       "text": "Quel animal de nos forêts perd ses bois chaque année ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Le blaireau"
-        },
-        {
-          "text": "Le sanglier"
-        },
-        {
-          "text": "Le cerf"
-        },
-        {
-          "text": "Le renard"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "Le blaireau"},
+        {"text": "Le sanglier"},
+        {"text": "Le cerf", "correct": true},
+        {"text": "Le renard"}
+      ]
     },
     {
       "id": "an12",
       "text": "Lesquels pondent des œufs ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "La tortue"
-        },
-        {
-          "text": "La poule"
-        },
-        {
-          "text": "Le chien"
-        },
-        {
-          "text": "La vache"
-        },
-        {
-          "text": "Le dauphin"
-        },
-        {
-          "text": "Le crocodile"
-        }
-      ],
-      "correct": [
-        0,
-        1,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "La tortue", "correct": true},
+        {"text": "La poule", "correct": true},
+        {"text": "Le chien"},
+        {"text": "La vache"},
+        {"text": "Le dauphin"},
+        {"text": "Le crocodile", "correct": true}
+      ]
     },
     {
       "id": "an13",
       "text": "Lesquels sont des oiseaux ?",
+      "seconds": 30,
       "choices": [
-        {
-          "image": "/avatars/toucan.png"
-        },
-        {
-          "image": "/avatars/hibou.png"
-        },
-        {
-          "image": "/avatars/panda.png"
-        },
-        {
-          "image": "/avatars/pingouin.png"
-        },
-        {
-          "image": "/avatars/lapin.png"
-        },
-        {
-          "image": "/avatars/crabe.png"
-        }
-      ],
-      "correct": [
-        0,
-        1,
-        3
-      ],
-      "multiple": true,
-      "seconds": 30
+        {"image": "/avatars/toucan.png", "correct": true},
+        {"image": "/avatars/hibou.png", "correct": true},
+        {"image": "/avatars/panda.png"},
+        {"image": "/avatars/pingouin.png", "correct": true},
+        {"image": "/avatars/lapin.png"},
+        {"image": "/avatars/crabe.png"}
+      ]
     },
     {
       "id": "an14",
       "text": "Comment s'appelle le petit du cerf ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "L'éléphanteau"
-        },
-        {
-          "text": "Le faon"
-        },
-        {
-          "text": "Le levraut"
-        },
-        {
-          "text": "Le marcassin"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "L'éléphanteau"},
+        {"text": "Le faon", "correct": true},
+        {"text": "Le levraut"},
+        {"text": "Le marcassin"}
+      ]
     },
     {
       "id": "an16",
       "text": "Quel animal de nos régions hiberne en hiver ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Le sanglier"
-        },
-        {
-          "text": "Le renard"
-        },
-        {
-          "text": "Le chevreuil"
-        },
-        {
-          "text": "Le hérisson"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Le sanglier"},
+        {"text": "Le renard"},
+        {"text": "Le chevreuil"},
+        {"text": "Le hérisson", "correct": true}
+      ]
     },
     {
       "id": "an17",
       "text": "Lesquels vivent toute leur vie dans l'eau ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Le crocodile"
-        },
-        {
-          "text": "Le requin"
-        },
-        {
-          "text": "La grenouille"
-        },
-        {
-          "text": "Le phoque"
-        },
-        {
-          "text": "Le thon"
-        },
-        {
-          "text": "La méduse"
-        }
-      ],
-      "correct": [
-        1,
-        4,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Le crocodile"},
+        {"text": "Le requin", "correct": true},
+        {"text": "La grenouille"},
+        {"text": "Le phoque"},
+        {"text": "Le thon", "correct": true},
+        {"text": "La méduse", "correct": true}
+      ]
     },
     {
       "id": "an18",
       "text": "Combien de cœurs possède une pieuvre ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "1"
-        },
-        {
-          "text": "8"
-        },
-        {
-          "text": "3"
-        },
-        {
-          "text": "2"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "1"},
+        {"text": "8"},
+        {"text": "3", "correct": true},
+        {"text": "2"}
+      ]
     },
     {
       "id": "an19",
       "text": "Un têtard devient une grenouille.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
     },
     {
       "id": "an21",
       "text": "Lequel de ces animaux est un reptile ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Le crocodile"
-        },
-        {
-          "text": "La chauve-souris"
-        },
-        {
-          "text": "La grenouille"
-        },
-        {
-          "text": "Le manchot"
-        },
-        {
-          "text": "Le requin"
-        },
-        {
-          "text": "Le dauphin"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
+        {"text": "Le crocodile", "correct": true},
+        {"text": "La chauve-souris"},
+        {"text": "La grenouille"},
+        {"text": "Le manchot"},
+        {"text": "Le requin"},
+        {"text": "Le dauphin"}
+      ]
     },
     {
       "id": "an22",
       "text": "Lesquels sont des insectes ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "La fourmi"
-        },
-        {
-          "text": "L'escargot"
-        },
-        {
-          "text": "L'araignée"
-        },
-        {
-          "text": "Le scorpion"
-        },
-        {
-          "text": "La coccinelle"
-        },
-        {
-          "text": "La libellule"
-        }
-      ],
-      "correct": [
-        0,
-        4,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "La fourmi", "correct": true},
+        {"text": "L'escargot"},
+        {"text": "L'araignée"},
+        {"text": "Le scorpion"},
+        {"text": "La coccinelle", "correct": true},
+        {"text": "La libellule", "correct": true}
+      ]
     },
     {
       "id": "an23",
       "text": "Quel pays est célèbre pour ses kangourous ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "L'Australie"
-        },
-        {
-          "text": "L'Inde"
-        },
-        {
-          "text": "Le Canada"
-        },
-        {
-          "text": "Le Brésil"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "L'Australie", "correct": true},
+        {"text": "L'Inde"},
+        {"text": "Le Canada"},
+        {"text": "Le Brésil"}
+      ]
     },
     {
       "id": "an25",
       "text": "Comment appelle-t-on un animal qui ne mange que de la viande ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Un herbivore"
-        },
-        {
-          "text": "Un insectivore"
-        },
-        {
-          "text": "Un omnivore"
-        },
-        {
-          "text": "Un carnivore"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Un herbivore"},
+        {"text": "Un insectivore"},
+        {"text": "Un omnivore"},
+        {"text": "Un carnivore", "correct": true}
+      ]
     },
     {
       "id": "an26",
       "text": "Comment s'appelle la maison du castor ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Un terrier"
-        },
-        {
-          "text": "Une tanière"
-        },
-        {
-          "text": "Une hutte"
-        },
-        {
-          "text": "Un nid"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "Un terrier"},
+        {"text": "Une tanière"},
+        {"text": "Une hutte", "correct": true},
+        {"text": "Un nid"}
+      ]
     },
     {
       "id": "an27",
       "text": "Lequel de ces animaux est un mollusque ?",
+      "seconds": 20,
       "choices": [
-        {
-          "image": "/avatars/grenouille.png"
-        },
-        {
-          "image": "/avatars/pieuvre.png"
-        },
-        {
-          "image": "/avatars/crabe.png"
-        },
-        {
-          "image": "/avatars/ours.png"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
+        {"image": "/avatars/grenouille.png"},
+        {"image": "/avatars/pieuvre.png", "correct": true},
+        {"image": "/avatars/crabe.png"},
+        {"image": "/avatars/ours.png"}
+      ]
     },
     {
       "id": "an28",
       "text": "Les araignées sont des insectes.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 10
+        {"text": "Vrai"},
+        {"text": "Faux", "correct": true}
+      ]
     },
     {
       "id": "an29",
       "text": "Lesquels n'ont pas de colonne vertébrale ?",
+      "seconds": 30,
       "choices": [
-        {
-          "image": "/avatars/pieuvre.png"
-        },
-        {
-          "image": "/avatars/lion.png"
-        },
-        {
-          "image": "/avatars/grenouille.png"
-        },
-        {
-          "image": "/avatars/crabe.png"
-        }
-      ],
-      "correct": [
-        0,
-        3
-      ],
-      "multiple": true,
-      "seconds": 30
+        {"image": "/avatars/pieuvre.png", "correct": true},
+        {"image": "/avatars/lion.png"},
+        {"image": "/avatars/grenouille.png"},
+        {"image": "/avatars/crabe.png", "correct": true}
+      ]
     },
     {
       "id": "an30",
       "text": "Lesquels hibernent en hiver ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Le hérisson"
-        },
-        {
-          "text": "La marmotte"
-        },
-        {
-          "text": "Le lapin"
-        },
-        {
-          "text": "Le cheval"
-        }
-      ],
-      "correct": [
-        0,
-        1
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Le hérisson", "correct": true},
+        {"text": "La marmotte", "correct": true},
+        {"text": "Le lapin"},
+        {"text": "Le cheval"}
+      ]
     },
     {
       "id": "an31",
       "text": "Quel animal peut laisser sa queue pour échapper à un prédateur ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Le chat"
-        },
-        {
-          "text": "Le cheval"
-        },
-        {
-          "text": "Le chien"
-        },
-        {
-          "text": "Le lézard"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Le chat"},
+        {"text": "Le cheval"},
+        {"text": "Le chien"},
+        {"text": "Le lézard", "correct": true}
+      ]
     },
     {
       "id": "an32",
       "text": "Lequel de ces animaux est un insecte ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Le scorpion"
-        },
-        {
-          "text": "Le cloporte"
-        },
-        {
-          "text": "Le mille-pattes"
-        },
-        {
-          "text": "L'araignée"
-        },
-        {
-          "text": "La coccinelle"
-        },
-        {
-          "text": "L'escargot"
-        }
-      ],
-      "correct": [
-        4
-      ],
-      "seconds": 20
+        {"text": "Le scorpion"},
+        {"text": "Le cloporte"},
+        {"text": "Le mille-pattes"},
+        {"text": "L'araignée"},
+        {"text": "La coccinelle", "correct": true},
+        {"text": "L'escargot"}
+      ]
     },
     {
       "id": "an33",
       "text": "Quel oiseau est un rapace nocturne ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "La chouette"
-        },
-        {
-          "text": "Le faucon"
-        },
-        {
-          "text": "L'aigle"
-        },
-        {
-          "text": "Le vautour"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "La chouette", "correct": true},
+        {"text": "Le faucon"},
+        {"text": "L'aigle"},
+        {"text": "Le vautour"}
+      ]
     },
     {
       "id": "an35",
       "text": "Quel animal est un mammifère marin ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "La raie"
-        },
-        {
-          "text": "Le thon"
-        },
-        {
-          "text": "Le requin"
-        },
-        {
-          "text": "Le phoque"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "La raie"},
+        {"text": "Le thon"},
+        {"text": "Le requin"},
+        {"text": "Le phoque", "correct": true}
+      ]
     },
     {
       "id": "an37",
       "text": "Lesquels sont des félins ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Le lynx"
-        },
-        {
-          "text": "La hyène"
-        },
-        {
-          "text": "Le lion"
-        },
-        {
-          "text": "L'ours"
-        },
-        {
-          "text": "Le guépard"
-        },
-        {
-          "text": "Le loup"
-        }
-      ],
-      "correct": [
-        0,
-        2,
-        4
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Le lynx", "correct": true},
+        {"text": "La hyène"},
+        {"text": "Le lion", "correct": true},
+        {"text": "L'ours"},
+        {"text": "Le guépard", "correct": true},
+        {"text": "Le loup"}
+      ]
     },
     {
       "id": "an38",
       "text": "Quel petit mammifère vole la nuit grâce à l'écholocation ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "La chauve-souris"
-        },
-        {
-          "text": "Le moineau"
-        },
-        {
-          "text": "Le hibou"
-        },
-        {
-          "text": "Le papillon"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "La chauve-souris", "correct": true},
+        {"text": "Le moineau"},
+        {"text": "Le hibou"},
+        {"text": "Le papillon"}
+      ]
     },
     {
       "id": "an39",
       "text": "Quel animal est un marsupial ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Le kangourou"
-        },
-        {
-          "text": "Le lièvre"
-        },
-        {
-          "text": "L'écureuil"
-        },
-        {
-          "text": "Le lapin"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "Le kangourou", "correct": true},
+        {"text": "Le lièvre"},
+        {"text": "L'écureuil"},
+        {"text": "Le lapin"}
+      ]
     },
     {
       "id": "an40",
       "text": "Le koala est un marsupial.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
     },
     {
       "id": "an41",
       "text": "Quel est le plus grand des félins ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "La panthère"
-        },
-        {
-          "text": "Le lion"
-        },
-        {
-          "text": "Le tigre"
-        },
-        {
-          "text": "Le jaguar"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "La panthère"},
+        {"text": "Le lion"},
+        {"text": "Le tigre", "correct": true},
+        {"text": "Le jaguar"}
+      ]
     },
     {
       "id": "an42",
       "text": "Lequel de ces oiseaux ne sait pas voler ?",
+      "seconds": 17,
       "choices": [
-        {
-          "image": "/avatars/toucan.png"
-        },
-        {
-          "image": "/avatars/hibou.png"
-        },
-        {
-          "image": "/avatars/pingouin.png"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 17
+        {"image": "/avatars/toucan.png"},
+        {"image": "/avatars/hibou.png"},
+        {"image": "/avatars/pingouin.png", "correct": true}
+      ]
     },
     {
       "id": "an43",
       "text": "Lesquels sont herbivores ?",
+      "seconds": 30,
       "choices": [
-        {
-          "image": "/avatars/elephant.png"
-        },
-        {
-          "image": "/avatars/lapin.png"
-        },
-        {
-          "image": "/avatars/tigre.png"
-        },
-        {
-          "image": "/avatars/girafe.png"
-        },
-        {
-          "image": "/avatars/lion.png"
-        },
-        {
-          "image": "/avatars/hibou.png"
-        }
-      ],
-      "correct": [
-        0,
-        1,
-        3
-      ],
-      "multiple": true,
-      "seconds": 30
+        {"image": "/avatars/elephant.png", "correct": true},
+        {"image": "/avatars/lapin.png", "correct": true},
+        {"image": "/avatars/tigre.png"},
+        {"image": "/avatars/girafe.png", "correct": true},
+        {"image": "/avatars/lion.png"},
+        {"image": "/avatars/hibou.png"}
+      ]
     },
     {
       "id": "an44",
       "text": "Lesquels sont des reptiles ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "La grenouille"
-        },
-        {
-          "text": "Le serpent"
-        },
-        {
-          "text": "La tortue"
-        },
-        {
-          "text": "La salamandre"
-        },
-        {
-          "text": "Le triton"
-        },
-        {
-          "text": "Le lézard"
-        }
-      ],
-      "correct": [
-        1,
-        2,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "La grenouille"},
+        {"text": "Le serpent", "correct": true},
+        {"text": "La tortue", "correct": true},
+        {"text": "La salamandre"},
+        {"text": "Le triton"},
+        {"text": "Le lézard", "correct": true}
+      ]
     },
     {
       "id": "an45",
       "text": "Quel animal marin a huit bras ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "La seiche"
-        },
-        {
-          "text": "La pieuvre"
-        },
-        {
-          "text": "Le calmar"
-        },
-        {
-          "text": "La méduse"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "La seiche"},
+        {"text": "La pieuvre", "correct": true},
+        {"text": "Le calmar"},
+        {"text": "La méduse"}
+      ]
     },
     {
       "id": "an47",
       "text": "Quel est le plus grand oiseau du monde ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "L'autruche"
-        },
-        {
-          "text": "Le cygne"
-        },
-        {
-          "text": "L'albatros"
-        },
-        {
-          "text": "L'aigle royal"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "L'autruche", "correct": true},
+        {"text": "Le cygne"},
+        {"text": "L'albatros"},
+        {"text": "L'aigle royal"}
+      ]
     },
     {
       "id": "an48",
       "text": "Quel est le plus grand animal de la planète ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "L'éléphant"
-        },
-        {
-          "text": "Le calmar géant"
-        },
-        {
-          "text": "La baleine bleue"
-        },
-        {
-          "text": "Le requin-baleine"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "L'éléphant"},
+        {"text": "Le calmar géant"},
+        {"text": "La baleine bleue", "correct": true},
+        {"text": "Le requin-baleine"}
+      ]
     },
     {
       "id": "an49",
       "text": "Lesquels sont des mammifères ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Le crocodile"
-        },
-        {
-          "text": "Le requin"
-        },
-        {
-          "text": "Le dauphin"
-        },
-        {
-          "text": "La chauve-souris"
-        },
-        {
-          "text": "Le manchot"
-        },
-        {
-          "text": "Le phoque"
-        }
-      ],
-      "correct": [
-        2,
-        3,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Le crocodile"},
+        {"text": "Le requin"},
+        {"text": "Le dauphin", "correct": true},
+        {"text": "La chauve-souris", "correct": true},
+        {"text": "Le manchot"},
+        {"text": "Le phoque", "correct": true}
+      ]
     },
     {
       "id": "an50",
       "text": "Quel insecte produit de la lumière ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Le moustique"
-        },
-        {
-          "text": "Le criquet"
-        },
-        {
-          "text": "La coccinelle"
-        },
-        {
-          "text": "La luciole"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Le moustique"},
+        {"text": "Le criquet"},
+        {"text": "La coccinelle"},
+        {"text": "La luciole", "correct": true}
+      ]
     },
     {
       "id": "an51",
       "text": "Les chauves-souris sont des mammifères.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
     },
     {
       "id": "an52",
       "text": "Quel animal laisse des traces à deux sabots ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Un oiseau"
-        },
-        {
-          "text": "Un cerf ou un sanglier"
-        },
-        {
-          "text": "Un chat"
-        },
-        {
-          "text": "Un cheval"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
+        {"text": "Un oiseau"},
+        {"text": "Un cerf ou un sanglier", "correct": true},
+        {"text": "Un chat"},
+        {"text": "Un cheval"}
+      ]
     },
     {
       "id": "an53",
       "text": "Combien de pattes a un insecte ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "4"
-        },
-        {
-          "text": "10"
-        },
-        {
-          "text": "6"
-        },
-        {
-          "text": "8"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "4"},
+        {"text": "10"},
+        {"text": "6", "correct": true},
+        {"text": "8"}
+      ]
     },
     {
       "id": "an54",
       "text": "Comment appelle-t-on un groupe de loups ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Un essaim"
-        },
-        {
-          "text": "Une volée"
-        },
-        {
-          "text": "Un banc"
-        },
-        {
-          "text": "Une meute"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Un essaim"},
+        {"text": "Une volée"},
+        {"text": "Un banc"},
+        {"text": "Une meute", "correct": true}
+      ]
     },
     {
       "id": "an56",
       "text": "Quel est l'animal terrestre le plus haut ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "L'autruche"
-        },
-        {
-          "text": "La girafe"
-        },
-        {
-          "text": "L'éléphant"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 12
+        {"text": "L'autruche"},
+        {"text": "La girafe", "correct": true},
+        {"text": "L'éléphant"}
+      ]
     },
     {
       "id": "an57",
       "text": "Le chameau stocke de l'eau dans sa bosse.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 10
+        {"text": "Vrai"},
+        {"text": "Faux", "correct": true}
+      ]
     },
     {
       "id": "an58",
       "text": "Lesquels vivent en Afrique à l'état sauvage ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Le lion"
-        },
-        {
-          "text": "La girafe"
-        },
-        {
-          "text": "L'ours polaire"
-        },
-        {
-          "text": "Le koala"
-        },
-        {
-          "text": "Le panda"
-        },
-        {
-          "text": "Le zèbre"
-        }
-      ],
-      "correct": [
-        0,
-        1,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Le lion", "correct": true},
+        {"text": "La girafe", "correct": true},
+        {"text": "L'ours polaire"},
+        {"text": "Le koala"},
+        {"text": "Le panda"},
+        {"text": "Le zèbre", "correct": true}
+      ]
     },
     {
       "id": "an59",
       "text": "Lequel de ces animaux est un amphibien ?",
+      "seconds": 20,
       "choices": [
-        {
-          "image": "/avatars/cochon.png"
-        },
-        {
-          "image": "/avatars/grenouille.png"
-        },
-        {
-          "image": "/avatars/lion.png"
-        },
-        {
-          "image": "/avatars/singe.png"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
+        {"image": "/avatars/cochon.png"},
+        {"image": "/avatars/grenouille.png", "correct": true},
+        {"image": "/avatars/lion.png"},
+        {"image": "/avatars/singe.png"}
+      ]
     },
     {
       "id": "an60",
       "text": "Quel est le plus grand animal terrestre ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "L'éléphant d'Afrique"
-        },
-        {
-          "text": "Le rhinocéros blanc"
-        },
-        {
-          "text": "La girafe"
-        },
-        {
-          "text": "L'hippopotame"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "L'éléphant d'Afrique", "correct": true},
+        {"text": "Le rhinocéros blanc"},
+        {"text": "La girafe"},
+        {"text": "L'hippopotame"}
+      ]
     },
     {
       "id": "an61",
       "text": "Quel oiseau est l'emblème de la France ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "La colombe"
-        },
-        {
-          "text": "Le coq"
-        },
-        {
-          "text": "Le faucon"
-        },
-        {
-          "text": "L'aigle"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "La colombe"},
+        {"text": "Le coq", "correct": true},
+        {"text": "Le faucon"},
+        {"text": "L'aigle"}
+      ]
     },
     {
       "id": "an62",
       "text": "Quel oiseau marcheur vit en Antarctique ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Le flamant rose"
-        },
-        {
-          "text": "Le perroquet"
-        },
-        {
-          "text": "Le toucan"
-        },
-        {
-          "text": "Le manchot empereur"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Le flamant rose"},
+        {"text": "Le perroquet"},
+        {"text": "Le toucan"},
+        {"text": "Le manchot empereur", "correct": true}
+      ]
     },
     {
       "id": "an63",
       "text": "Lequel de ces animaux a une trompe ?",
+      "seconds": 20,
       "choices": [
-        {
-          "image": "/avatars/girafe.png"
-        },
-        {
-          "image": "/avatars/ours.png"
-        },
-        {
-          "image": "/avatars/elephant.png"
-        },
-        {
-          "image": "/avatars/cochon.png"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"image": "/avatars/girafe.png"},
+        {"image": "/avatars/ours.png"},
+        {"image": "/avatars/elephant.png", "correct": true},
+        {"image": "/avatars/cochon.png"}
+      ]
     },
     {
       "id": "an64",
       "text": "Lesquels sont des mammifères ?",
+      "seconds": 30,
       "choices": [
-        {
-          "image": "/avatars/grenouille.png"
-        },
-        {
-          "image": "/avatars/lion.png"
-        },
-        {
-          "image": "/avatars/toucan.png"
-        },
-        {
-          "image": "/avatars/elephant.png"
-        },
-        {
-          "image": "/avatars/pieuvre.png"
-        },
-        {
-          "image": "/avatars/koala.png"
-        }
-      ],
-      "correct": [
-        1,
-        3,
-        5
-      ],
-      "multiple": true,
-      "seconds": 30
+        {"image": "/avatars/grenouille.png"},
+        {"image": "/avatars/lion.png", "correct": true},
+        {"image": "/avatars/toucan.png"},
+        {"image": "/avatars/elephant.png", "correct": true},
+        {"image": "/avatars/pieuvre.png"},
+        {"image": "/avatars/koala.png", "correct": true}
+      ]
     },
     {
       "id": "an65",
       "text": "Lesquels sont des rapaces ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "L'aigle"
-        },
-        {
-          "text": "Le canard"
-        },
-        {
-          "text": "Le moineau"
-        },
-        {
-          "text": "La chouette"
-        },
-        {
-          "text": "Le pigeon"
-        },
-        {
-          "text": "Le faucon"
-        }
-      ],
-      "correct": [
-        0,
-        3,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "L'aigle", "correct": true},
+        {"text": "Le canard"},
+        {"text": "Le moineau"},
+        {"text": "La chouette", "correct": true},
+        {"text": "Le pigeon"},
+        {"text": "Le faucon", "correct": true}
+      ]
     },
     {
       "id": "an66",
       "text": "Quel insecte produit le miel ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "L'abeille"
-        },
-        {
-          "text": "La mouche"
-        },
-        {
-          "text": "Le frelon"
-        },
-        {
-          "text": "La guêpe"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "L'abeille", "correct": true},
+        {"text": "La mouche"},
+        {"text": "Le frelon"},
+        {"text": "La guêpe"}
+      ]
     },
     {
       "id": "an67",
       "text": "Les manchots vivent près du pôle Nord.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 10
+        {"text": "Vrai"},
+        {"text": "Faux", "correct": true}
+      ]
     },
     {
       "id": "an69",
       "text": "Combien de bosses a un dromadaire ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Aucune"
-        },
-        {
-          "text": "Deux"
-        },
-        {
-          "text": "Une"
-        },
-        {
-          "text": "Trois"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "Aucune"},
+        {"text": "Deux"},
+        {"text": "Une", "correct": true},
+        {"text": "Trois"}
+      ]
     },
     {
       "id": "an70",
       "text": "Quel reptile est célèbre pour changer de couleur ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Le crocodile"
-        },
-        {
-          "text": "Le caméléon"
-        },
-        {
-          "text": "La tortue"
-        },
-        {
-          "text": "L'iguane"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Le crocodile"},
+        {"text": "Le caméléon", "correct": true},
+        {"text": "La tortue"},
+        {"text": "L'iguane"}
+      ]
     },
     {
       "id": "an71",
       "text": "D'où vient la soie ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "D'un lin"
-        },
-        {
-          "text": "D'un mouton"
-        },
-        {
-          "text": "D'une araignée"
-        },
-        {
-          "text": "D'un ver à soie"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "D'un lin"},
+        {"text": "D'un mouton"},
+        {"text": "D'une araignée"},
+        {"text": "D'un ver à soie", "correct": true}
+      ]
     },
     {
       "id": "an72",
       "text": "Lesquels sont des crustacés ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "La moule"
-        },
-        {
-          "text": "Le poulpe"
-        },
-        {
-          "text": "Le homard"
-        },
-        {
-          "text": "Le crabe"
-        },
-        {
-          "text": "L'escargot"
-        },
-        {
-          "text": "La crevette"
-        }
-      ],
-      "correct": [
-        2,
-        3,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "La moule"},
+        {"text": "Le poulpe"},
+        {"text": "Le homard", "correct": true},
+        {"text": "Le crabe", "correct": true},
+        {"text": "L'escargot"},
+        {"text": "La crevette", "correct": true}
+      ]
     },
     {
       "id": "an73",
       "text": "Lequel de ces animaux n'est pas un félin ?",
+      "seconds": 20,
       "choices": [
-        {
-          "image": "/avatars/chien.png"
-        },
-        {
-          "image": "/avatars/chat.png"
-        },
-        {
-          "image": "/avatars/lion.png"
-        },
-        {
-          "image": "/avatars/tigre.png"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
+        {"image": "/avatars/chien.png", "correct": true},
+        {"image": "/avatars/chat.png"},
+        {"image": "/avatars/lion.png"},
+        {"image": "/avatars/tigre.png"}
+      ]
     },
     {
       "id": "an74",
       "text": "Quel est le plus rapide des animaux terrestres ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Le lion"
-        },
-        {
-          "text": "La gazelle"
-        },
-        {
-          "text": "Le guépard"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 12
+        {"text": "Le lion"},
+        {"text": "La gazelle"},
+        {"text": "Le guépard", "correct": true}
+      ]
+    },
+    {
+      "id": "an75",
+      "text": "Le dauphin est un poisson.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai"},
+        {"text": "Faux", "correct": true}
+      ]
+    },
+    {
+      "id": "an76",
+      "text": "La girafe possède sept vertèbres cervicales, comme l'être humain.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
+    },
+    {
+      "id": "an77",
+      "text": "Le requin-baleine est le plus grand poisson du monde.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
+    },
+    {
+      "id": "an78",
+      "text": "Le kiwi est un oiseau qui ne sait pas voler.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
+    },
+    {
+      "id": "an79",
+      "text": "L'escargot est un insecte.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai"},
+        {"text": "Faux", "correct": true}
+      ]
+    },
+    {
+      "id": "an80",
+      "text": "Le colibri est le seul oiseau capable de voler en marche arrière.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai"},
+        {"text": "Faux", "correct": true}
+      ]
+    },
+    {
+      "id": "an81",
+      "text": "Comment appelle-t-on le petit de la chèvre ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "L'agneau"},
+        {"text": "Le faon"},
+        {"text": "Le poulain"},
+        {"text": "Le chevreau", "correct": true}
+      ]
+    },
+    {
+      "id": "an82",
+      "text": "Quel verbe désigne le cri de l'âne ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Aboyer"},
+        {"text": "Hennir"},
+        {"text": "Braire", "correct": true},
+        {"text": "Meugler"}
+      ]
+    },
+    {
+      "id": "an83",
+      "text": "Quel est le plus grand reptile actuel ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Le dragon de Komodo"},
+        {"text": "Le crocodile marin", "correct": true},
+        {"text": "L'anaconda vert"},
+        {"text": "La tortue luth"}
+      ]
+    },
+    {
+      "id": "an84",
+      "text": "Quel est le plus grand rongeur du monde ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Le capybara", "correct": true},
+        {"text": "Le castor"},
+        {"text": "Le porc-épic"},
+        {"text": "La marmotte"}
+      ]
+    },
+    {
+      "id": "an85",
+      "text": "Quel est le plus grand primate ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "L'orang-outan"},
+        {"text": "Le chimpanzé"},
+        {"text": "Le babouin"},
+        {"text": "Le gorille", "correct": true}
+      ]
+    },
+    {
+      "id": "an86",
+      "text": "Quel animal est un cétacé ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Le phoque"},
+        {"text": "Le morse"},
+        {"text": "Le cachalot", "correct": true},
+        {"text": "Le lamantin"}
+      ]
+    },
+    {
+      "id": "an87",
+      "text": "Quel animal se nourrit presque uniquement de feuilles d'eucalyptus ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Le wombat"},
+        {"text": "Le koala", "correct": true},
+        {"text": "Le paresseux"},
+        {"text": "Le kangourou"}
+      ]
+    },
+    {
+      "id": "an88",
+      "text": "Quel animal est un arachnide ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Le scorpion", "correct": true},
+        {"text": "Le criquet"},
+        {"text": "Le mille-pattes"},
+        {"text": "Le cafard"}
+      ]
+    },
+    {
+      "id": "an89",
+      "text": "Comment s'appelle l'abeille mâle ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "La reine"},
+        {"text": "L'ouvrière"},
+        {"text": "Le frelon"},
+        {"text": "Le faux-bourdon", "correct": true}
+      ]
+    },
+    {
+      "id": "an90",
+      "text": "Quel animal est le plus rapide en vol piqué ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "L'aigle royal"},
+        {"text": "Le martinet"},
+        {"text": "Le faucon pèlerin", "correct": true},
+        {"text": "Le pigeon"}
+      ]
+    },
+    {
+      "id": "an91",
+      "text": "Quel est le plus grand carnivore terrestre ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Le lion"},
+        {"text": "L'ours polaire", "correct": true},
+        {"text": "Le tigre"},
+        {"text": "Le loup"}
+      ]
+    },
+    {
+      "id": "an92",
+      "text": "Où vit l'ours polaire ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Dans l'Arctique", "correct": true},
+        {"text": "En Antarctique"},
+        {"text": "Dans les Alpes"},
+        {"text": "En Amazonie"}
+      ]
+    },
+    {
+      "id": "an93",
+      "text": "Quel mammifère est célèbre pour sa lenteur et vit dans les arbres tropicaux ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Le tatou"},
+        {"text": "Le tapir"},
+        {"text": "Le fourmilier"},
+        {"text": "Le paresseux", "correct": true}
+      ]
+    },
+    {
+      "id": "an94",
+      "text": "Comment appelle-t-on le petit de la brebis ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Le chevreau"},
+        {"text": "Le veau"},
+        {"text": "L'agneau", "correct": true},
+        {"text": "Le poulain"}
+      ]
+    },
+    {
+      "id": "an95",
+      "text": "Quel animal a des rayures noires et blanches ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Le gnou"},
+        {"text": "Le zèbre", "correct": true},
+        {"text": "Le tapir"},
+        {"text": "L'antilope"}
+      ]
+    },
+    {
+      "id": "an96",
+      "text": "Quel animal marin a une coquille et se déplace de côté ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Le crabe", "correct": true},
+        {"text": "La crevette"},
+        {"text": "Le homard"},
+        {"text": "L'oursin"}
+      ]
+    },
+    {
+      "id": "an97",
+      "text": "Combien de pattes possède un crabe (pinces comprises) ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "6"},
+        {"text": "8"},
+        {"text": "12"},
+        {"text": "10", "correct": true}
+      ]
+    },
+    {
+      "id": "an98",
+      "text": "Quel poisson est célèbre pour son aileron dorsal et ses dents acérées ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "La raie"},
+        {"text": "Le thon"},
+        {"text": "Le requin", "correct": true},
+        {"text": "L'espadon"}
+      ]
+    },
+    {
+      "id": "an99",
+      "text": "Quel animal est le symbole du WWF ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Le tigre"},
+        {"text": "Le panda géant", "correct": true},
+        {"text": "L'éléphant"},
+        {"text": "Le koala"}
+      ]
+    },
+    {
+      "id": "an100",
+      "text": "Quel animal hiberne en France et siffle pour alerter ses congénères ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "La marmotte", "correct": true},
+        {"text": "Le blaireau"},
+        {"text": "Le lièvre"},
+        {"text": "L'écureuil"}
+      ]
+    },
+    {
+      "id": "an101",
+      "text": "Lesquels sont des primates ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Le koala"},
+        {"text": "L'orang-outan", "correct": true},
+        {"text": "Le babouin", "correct": true},
+        {"text": "Le gorille", "correct": true},
+        {"text": "L'ours"},
+        {"text": "Le panda"}
+      ]
+    },
+    {
+      "id": "an102",
+      "text": "Lesquels sont des poissons ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "L'anguille", "correct": true},
+        {"text": "Le phoque"},
+        {"text": "La raie", "correct": true},
+        {"text": "L'hippocampe", "correct": true},
+        {"text": "Le dauphin"},
+        {"text": "La méduse"}
+      ]
+    },
+    {
+      "id": "an103",
+      "text": "Lesquels vivent à l'état sauvage en Australie ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Le zèbre"},
+        {"text": "Le wombat", "correct": true},
+        {"text": "Le tapir"},
+        {"text": "Le kangourou", "correct": true},
+        {"text": "Le lémurien"},
+        {"text": "Le koala", "correct": true}
+      ]
+    },
+    {
+      "id": "an104",
+      "text": "Lesquels sont des arachnides ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "L'araignée", "correct": true},
+        {"text": "La fourmi"},
+        {"text": "La coccinelle"},
+        {"text": "Le scorpion", "correct": true},
+        {"text": "La tique", "correct": true},
+        {"text": "La crevette"}
+      ]
+    },
+    {
+      "id": "an105",
+      "text": "Lesquels sont des oiseaux marins ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Le perroquet"},
+        {"text": "L'albatros", "correct": true},
+        {"text": "L'autruche"},
+        {"text": "Le fou de Bassan", "correct": true},
+        {"text": "Le moineau"},
+        {"text": "La mouette", "correct": true}
+      ]
+    },
+    {
+      "id": "an106",
+      "text": "Lesquels sont des amphibiens ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "La grenouille", "correct": true},
+        {"text": "Le triton", "correct": true},
+        {"text": "Le lézard"},
+        {"text": "La salamandre", "correct": true},
+        {"text": "Le serpent"},
+        {"text": "La tortue"}
+      ]
+    },
+    {
+      "id": "an107",
+      "text": "Lesquels vivent à l'état sauvage en Asie ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "L'éléphant d'Asie", "correct": true},
+        {"text": "La girafe"},
+        {"text": "Le panda géant", "correct": true},
+        {"text": "Le zèbre"},
+        {"text": "Le tigre", "correct": true},
+        {"text": "Le gorille"}
+      ]
+    },
+    {
+      "id": "an108",
+      "text": "Lesquels sont des mammifères marins ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "L'orque", "correct": true},
+        {"text": "Le phoque", "correct": true},
+        {"text": "Le lamantin", "correct": true},
+        {"text": "Le poulpe"},
+        {"text": "Le requin"},
+        {"text": "La raie"}
+      ]
     }
   ]
 }

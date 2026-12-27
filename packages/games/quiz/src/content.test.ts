@@ -4,6 +4,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { validateQuestion, type Theme } from "./index.js";
 import { GENERATED_THEMES } from "./themes.generated.js";
+import { toTheme } from "../scripts/format.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const files = readdirSync(join(root, "content", "themes")).filter((f) => f.endsWith(".json"));
@@ -11,11 +12,11 @@ const publicDir = join(root, "..", "..", "..", "apps", "web", "public");
 
 describe("thèmes JSON (content/themes)", () => {
   it("themes.generated.ts est à jour (relancer `gen:themes` sinon)", () => {
-    const fromDisk = files.sort().map((f) => JSON.parse(readFileSync(join(root, "content", "themes", f), "utf8")) as Theme);
+    const fromDisk = files.sort().map((f) => toTheme(JSON.parse(readFileSync(join(root, "content", "themes", f), "utf8"))));
     expect(GENERATED_THEMES).toEqual(fromDisk);
   });
   for (const f of files) {
-    const t = JSON.parse(readFileSync(join(root, "content", "themes", f), "utf8")) as Theme;
+    const t: Theme = toTheme(JSON.parse(readFileSync(join(root, "content", "themes", f), "utf8")));
     describe(f, () => {
       it("identifiant, nom, emoji, teinte", () => {
         expect(t.id).toBe(f.replace(/\.json$/, ""));

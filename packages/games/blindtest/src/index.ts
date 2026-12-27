@@ -280,6 +280,7 @@ export const blindTestGame: GameModule<BlindConfig | undefined, BlindState> & { 
       id: t.id,
       text: t.question ?? (t.ask === "title" ? "Quel est ce morceau ?" : "Qui interprète ce morceau ?"),
       ask: t.ask,
+      kind: t.ask === "artist" ? t.kind ?? "l’artiste" : "le titre",
       choices: intro ? [] : t.choices, choiceCount: t.choices.length, multiple: false,
       ...(revealed ? { correct: t.correct } : {}),
     };

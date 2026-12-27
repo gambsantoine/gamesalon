@@ -46,7 +46,7 @@ export const fr = {
     room_full: "Cette room est pleine. Demande à l'hôte de faire de la place.",
     room_closed: "Cette room est fermée : l'hôte l'a quittée ou elle a expiré.",
     pseudo_taken: "Ce pseudo est déjà pris dans cette room. Choisis-en un autre.",
-    pseudo_invalid: "Ton pseudo n'est pas valide : 2 à 16 caractères.",
+    pseudo_invalid: "Ton pseudo n'est pas valide : 2 à 15 caractères.",
     kicked: "L'hôte t'a exclu de cette room.",
     rate_limited: "Trop de tentatives. Patiente quelques secondes puis réessaie.",
   } as Record<string, string>,
@@ -193,14 +193,14 @@ export const tb = {
   coverNone: "Pochette indisponible",
   trackCount: "{n} morceaux",
 };
-/** Qui est le plus… ? */
+/** Le Grand Vote (id « whoismost ») */
 export const tw = {
-  gameName: "Qui est le plus…",
+  gameName: "Le Grand Vote",
   gameDesc: "Vote pour la personne qui correspond le mieux.",
   gameDescShort: "Vote anonyme pour qui correspond le mieux.",
   question: "Question",
-  chooseMode: "Qui est le plus… : choisis un mode",
-  settings: "Qui est le plus… : réglages",
+  chooseMode: "Le Grand Vote : choisis un mode",
+  settings: "Le Grand Vote : réglages",
   mode: "Mode",
   kids: "Kids", kidsSub: "Amusant, pour les enfants",
   normal: "Normal", normalSub: "Humour, amis, crushs",

@@ -8,1541 +8,1108 @@
     {
       "id": "cg01",
       "text": "Qui a peint la Joconde ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Michel-Ange"
-        },
-        {
-          "text": "Léonard de Vinci"
-        },
-        {
-          "text": "Raphaël"
-        },
-        {
-          "text": "Botticelli"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Michel-Ange"},
+        {"text": "Léonard de Vinci", "correct": true},
+        {"text": "Raphaël"},
+        {"text": "Botticelli"}
+      ]
     },
     {
       "id": "cg02",
       "text": "Comment s'appelle un polygone à huit côtés ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Hexagone"
-        },
-        {
-          "text": "Pentagone"
-        },
-        {
-          "text": "Octogone"
-        },
-        {
-          "text": "Décagone"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"text": "Hexagone"},
+        {"text": "Pentagone"},
+        {"text": "Octogone", "correct": true},
+        {"text": "Décagone"}
+      ]
     },
     {
       "id": "cg03",
       "text": "Lesquelles sont des planètes du système solaire ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Mars"
-        },
-        {
-          "text": "Vénus"
-        },
-        {
-          "text": "La Lune"
-        },
-        {
-          "text": "Le Soleil"
-        },
-        {
-          "text": "Neptune"
-        },
-        {
-          "text": "Sirius"
-        }
-      ],
-      "correct": [
-        0,
-        1,
-        4
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Mars", "correct": true},
+        {"text": "Vénus", "correct": true},
+        {"text": "La Lune"},
+        {"text": "Le Soleil"},
+        {"text": "Neptune", "correct": true},
+        {"text": "Sirius"}
+      ]
     },
     {
       "id": "cg04",
       "text": "Une tomate est botaniquement un fruit.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
     },
     {
       "id": "cg05",
       "text": "Combien de joueurs par équipe sur le terrain au football ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "9"
-        },
-        {
-          "text": "11"
-        },
-        {
-          "text": "13"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 12
+        {"text": "9"},
+        {"text": "11", "correct": true},
+        {"text": "13"}
+      ]
     },
     {
       "id": "cg06",
       "text": "Sur un dé classique, quelle face est opposée au 6 ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "1"
-        },
-        {
-          "text": "2"
-        },
-        {
-          "text": "3"
-        },
-        {
-          "text": "4"
-        },
-        {
-          "text": "5"
-        },
-        {
-          "text": "6"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 25
+        {"text": "1", "correct": true},
+        {"text": "2"},
+        {"text": "3"},
+        {"text": "4"},
+        {"text": "5"},
+        {"text": "6"}
+      ]
     },
     {
       "id": "cg07",
       "text": "Quelle planète est la plus proche du Soleil ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Mercure"
-        },
-        {
-          "text": "Vénus"
-        },
-        {
-          "text": "Terre"
-        },
-        {
-          "text": "Mars"
-        },
-        {
-          "text": "Jupiter"
-        },
-        {
-          "text": "Saturne"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
+        {"text": "Mercure", "correct": true},
+        {"text": "Vénus"},
+        {"text": "Terre"},
+        {"text": "Mars"},
+        {"text": "Jupiter"},
+        {"text": "Saturne"}
+      ]
     },
     {
       "id": "cg08",
       "text": "Lesquels sont des mammifères ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Le dauphin"
-        },
-        {
-          "text": "Le requin"
-        },
-        {
-          "text": "La chauve-souris"
-        },
-        {
-          "text": "Le pingouin"
-        },
-        {
-          "text": "La baleine"
-        },
-        {
-          "text": "Le crocodile"
-        }
-      ],
-      "correct": [
-        0,
-        2,
-        4
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Le dauphin", "correct": true},
+        {"text": "Le requin"},
+        {"text": "La chauve-souris", "correct": true},
+        {"text": "Le pingouin"},
+        {"text": "La baleine", "correct": true},
+        {"text": "Le crocodile"}
+      ]
     },
     {
       "id": "cg09",
       "text": "Quel est le symbole chimique de l'or ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Ag"
-        },
-        {
-          "text": "Au"
-        },
-        {
-          "text": "Or"
-        },
-        {
-          "text": "Fe"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Ag"},
+        {"text": "Au", "correct": true},
+        {"text": "Or"},
+        {"text": "Fe"}
+      ]
     },
     {
       "id": "cg11",
       "text": "Combien de jours compte une année bissextile ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "366"
-        },
-        {
-          "text": "365"
-        },
-        {
-          "text": "364"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 12
+        {"text": "366", "correct": true},
+        {"text": "365"},
+        {"text": "364"}
+      ]
     },
     {
       "id": "cg12",
       "text": "Quel est le mammifère terrestre le plus lourd ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Le rhinocéros blanc"
-        },
-        {
-          "text": "L'éléphant d'Afrique"
-        },
-        {
-          "text": "L'hippopotame"
-        },
-        {
-          "text": "La girafe"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Le rhinocéros blanc"},
+        {"text": "L'éléphant d'Afrique", "correct": true},
+        {"text": "L'hippopotame"},
+        {"text": "La girafe"}
+      ]
     },
     {
       "id": "cg13",
       "text": "Lesquels sont des instruments à cordes ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "La flûte"
-        },
-        {
-          "text": "La harpe"
-        },
-        {
-          "text": "La trompette"
-        },
-        {
-          "text": "Le violoncelle"
-        }
-      ],
-      "correct": [
-        1,
-        3
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "La flûte"},
+        {"text": "La harpe", "correct": true},
+        {"text": "La trompette"},
+        {"text": "Le violoncelle", "correct": true}
+      ]
     },
     {
       "id": "cg15",
       "text": "Qui a écrit « Les Misérables » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Victor Hugo"
-        },
-        {
-          "text": "Émile Zola"
-        },
-        {
-          "text": "Honoré de Balzac"
-        },
-        {
-          "text": "Gustave Flaubert"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "Victor Hugo", "correct": true},
+        {"text": "Émile Zola"},
+        {"text": "Honoré de Balzac"},
+        {"text": "Gustave Flaubert"}
+      ]
     },
     {
       "id": "cg16",
       "text": "La Grande Muraille de Chine est visible à l'œil nu depuis la Lune.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 10
+        {"text": "Vrai"},
+        {"text": "Faux", "correct": true}
+      ]
     },
     {
       "id": "cg17",
       "text": "Quel gaz les plantes absorbent-elles pour la photosynthèse ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "L'oxygène"
-        },
-        {
-          "text": "L'azote"
-        },
-        {
-          "text": "Le dioxyde de carbone"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 12
+        {"text": "L'oxygène"},
+        {"text": "L'azote"},
+        {"text": "Le dioxyde de carbone", "correct": true}
+      ]
     },
     {
       "id": "cg18",
       "text": "Lesquels sont des gaz à température ambiante ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Le fer"
-        },
-        {
-          "text": "L'hélium"
-        },
-        {
-          "text": "Le mercure"
-        },
-        {
-          "text": "L'azote"
-        },
-        {
-          "text": "L'or"
-        },
-        {
-          "text": "L'oxygène"
-        }
-      ],
-      "correct": [
-        1,
-        3,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Le fer"},
+        {"text": "L'hélium", "correct": true},
+        {"text": "Le mercure"},
+        {"text": "L'azote", "correct": true},
+        {"text": "L'or"},
+        {"text": "L'oxygène", "correct": true}
+      ]
     },
     {
       "id": "cg19",
       "text": "Que donne le mélange du bleu et du jaune en peinture ?",
+      "seconds": 17,
       "choices": [
-        {
-          "text": "Du vert"
-        },
-        {
-          "text": "Du violet"
-        },
-        {
-          "text": "De l'orange"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 17
+        {"text": "Du vert", "correct": true},
+        {"text": "Du violet"},
+        {"text": "De l'orange"}
+      ]
     },
     {
       "id": "cg20",
       "text": "En quelle année a commencé la Révolution française ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "1769"
-        },
-        {
-          "text": "1799"
-        },
-        {
-          "text": "1789"
-        },
-        {
-          "text": "1815"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "1769"},
+        {"text": "1799"},
+        {"text": "1789", "correct": true},
+        {"text": "1815"}
+      ]
     },
     {
       "id": "cg21",
       "text": "Qui a écrit « Roméo et Juliette » ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "William Shakespeare"
-        },
-        {
-          "text": "Molière"
-        },
-        {
-          "text": "Charles Dickens"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 12
+        {"text": "William Shakespeare", "correct": true},
+        {"text": "Molière"},
+        {"text": "Charles Dickens"}
+      ]
     },
     {
       "id": "cg22",
       "text": "Combien de cases compte un échiquier ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "49"
-        },
-        {
-          "text": "56"
-        },
-        {
-          "text": "64"
-        },
-        {
-          "text": "81"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"text": "49"},
+        {"text": "56"},
+        {"text": "64", "correct": true},
+        {"text": "81"}
+      ]
     },
     {
       "id": "cg23",
       "text": "Lesquels sont des peintres ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Mozart"
-        },
-        {
-          "text": "Monet"
-        },
-        {
-          "text": "Debussy"
-        },
-        {
-          "text": "Picasso"
-        },
-        {
-          "text": "Chopin"
-        },
-        {
-          "text": "Rembrandt"
-        }
-      ],
-      "correct": [
-        1,
-        3,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Mozart"},
+        {"text": "Monet", "correct": true},
+        {"text": "Debussy"},
+        {"text": "Picasso", "correct": true},
+        {"text": "Chopin"},
+        {"text": "Rembrandt", "correct": true}
+      ]
     },
     {
       "id": "cg24",
       "text": "Quel est l'os le plus long du corps humain ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Le tibia"
-        },
-        {
-          "text": "Le fémur"
-        },
-        {
-          "text": "L'humérus"
-        },
-        {
-          "text": "Le radius"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Le tibia"},
+        {"text": "Le fémur", "correct": true},
+        {"text": "L'humérus"},
+        {"text": "Le radius"}
+      ]
     },
     {
       "id": "cg25",
       "text": "Combien de cordes possède un violon ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "4"
-        },
-        {
-          "text": "5"
-        },
-        {
-          "text": "6"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 12
+        {"text": "4", "correct": true},
+        {"text": "5"},
+        {"text": "6"}
+      ]
     },
     {
       "id": "cg26",
       "text": "Quel triangle possède un angle droit ?",
+      "seconds": 17,
       "choices": [
-        {
-          "text": "Équilatéral"
-        },
-        {
-          "text": "Rectangle"
-        },
-        {
-          "text": "Obtus"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 17
+        {"text": "Équilatéral"},
+        {"text": "Rectangle", "correct": true},
+        {"text": "Obtus"}
+      ]
     },
     {
       "id": "cg27",
       "text": "Quel est le plus grand organe du corps humain ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Le foie"
-        },
-        {
-          "text": "Le cerveau"
-        },
-        {
-          "text": "Les poumons"
-        },
-        {
-          "text": "La peau"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Le foie"},
+        {"text": "Le cerveau"},
+        {"text": "Les poumons"},
+        {"text": "La peau", "correct": true}
+      ]
     },
     {
       "id": "cg28",
       "text": "Lesquels sont des nombres premiers ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "2"
-        },
-        {
-          "text": "9"
-        },
-        {
-          "text": "11"
-        },
-        {
-          "text": "15"
-        },
-        {
-          "text": "17"
-        },
-        {
-          "text": "21"
-        }
-      ],
-      "correct": [
-        0,
-        2,
-        4
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "2", "correct": true},
+        {"text": "9"},
+        {"text": "11", "correct": true},
+        {"text": "15"},
+        {"text": "17", "correct": true},
+        {"text": "21"}
+      ]
     },
     {
       "id": "cg29",
       "text": "Quelle est la monnaie du Japon ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Le won"
-        },
-        {
-          "text": "Le yuan"
-        },
-        {
-          "text": "Le yen"
-        },
-        {
-          "text": "Le dollar"
-        },
-        {
-          "text": "Le baht"
-        },
-        {
-          "text": "La roupie"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"text": "Le won"},
+        {"text": "Le yuan"},
+        {"text": "Le yen", "correct": true},
+        {"text": "Le dollar"},
+        {"text": "Le baht"},
+        {"text": "La roupie"}
+      ]
     },
     {
       "id": "cg30",
       "text": "Quelle planète est représentée ?",
       "image": "/quiz/culture-generale-plus/cg30.png",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Jupiter"
-        },
-        {
-          "text": "Mars"
-        },
-        {
-          "text": "Neptune"
-        },
-        {
-          "text": "Saturne"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 20
+        {"text": "Jupiter"},
+        {"text": "Mars"},
+        {"text": "Neptune"},
+        {"text": "Saturne", "correct": true}
+      ]
     },
     {
       "id": "cg31",
       "text": "Combien de points vaut un essai au rugby à XV ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "3"
-        },
-        {
-          "text": "4"
-        },
-        {
-          "text": "7"
-        },
-        {
-          "text": "5"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "3"},
+        {"text": "4"},
+        {"text": "7"},
+        {"text": "5", "correct": true}
+      ]
     },
     {
       "id": "cg32",
       "text": "Qui a découvert la pénicilline en 1928 ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Alexander Fleming"
-        },
-        {
-          "text": "Louis Pasteur"
-        },
-        {
-          "text": "Marie Curie"
-        },
-        {
-          "text": "Robert Koch"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "Alexander Fleming", "correct": true},
+        {"text": "Louis Pasteur"},
+        {"text": "Marie Curie"},
+        {"text": "Robert Koch"}
+      ]
     },
     {
       "id": "cg33",
       "text": "Lesquels sont des sports des Jeux d'été ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Le curling"
-        },
-        {
-          "text": "Le judo"
-        },
-        {
-          "text": "Le biathlon"
-        },
-        {
-          "text": "La natation"
-        }
-      ],
-      "correct": [
-        1,
-        3
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Le curling"},
+        {"text": "Le judo", "correct": true},
+        {"text": "Le biathlon"},
+        {"text": "La natation", "correct": true}
+      ]
     },
     {
       "id": "cg34",
       "text": "Comment s'appelle le solide à six faces carrées identiques ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Pyramide"
-        },
-        {
-          "text": "Cylindre"
-        },
-        {
-          "text": "Cube"
-        },
-        {
-          "text": "Sphère"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"text": "Pyramide"},
+        {"text": "Cylindre"},
+        {"text": "Cube", "correct": true},
+        {"text": "Sphère"}
+      ]
     },
     {
       "id": "cg35",
       "text": "Quel est le plus petit nombre premier ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "0"
-        },
-        {
-          "text": "1"
-        },
-        {
-          "text": "2"
-        },
-        {
-          "text": "3"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "0"},
+        {"text": "1"},
+        {"text": "2", "correct": true},
+        {"text": "3"}
+      ]
     },
     {
       "id": "cg36",
       "text": "Quel peintre a réalisé « La Nuit étoilée » ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Claude Monet"
-        },
-        {
-          "text": "Vincent van Gogh"
-        },
-        {
-          "text": "Pablo Picasso"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 12
+        {"text": "Claude Monet"},
+        {"text": "Vincent van Gogh", "correct": true},
+        {"text": "Pablo Picasso"}
+      ]
     },
     {
       "id": "cg37",
       "text": "Dans quel sport utilise-t-on un volant ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Le badminton"
-        },
-        {
-          "text": "Le tennis"
-        },
-        {
-          "text": "Le squash"
-        },
-        {
-          "text": "Le tennis de table"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "Le badminton", "correct": true},
+        {"text": "Le tennis"},
+        {"text": "Le squash"},
+        {"text": "Le tennis de table"}
+      ]
     },
     {
       "id": "cg38",
       "text": "Lesquels sont des écrivains français ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Charles Dickens"
-        },
-        {
-          "text": "Victor Hugo"
-        },
-        {
-          "text": "Léon Tolstoï"
-        },
-        {
-          "text": "Albert Camus"
-        },
-        {
-          "text": "Miguel de Cervantès"
-        },
-        {
-          "text": "Molière"
-        }
-      ],
-      "correct": [
-        1,
-        3,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Charles Dickens"},
+        {"text": "Victor Hugo", "correct": true},
+        {"text": "Léon Tolstoï"},
+        {"text": "Albert Camus", "correct": true},
+        {"text": "Miguel de Cervantès"},
+        {"text": "Molière", "correct": true}
+      ]
     },
     {
       "id": "cg40",
       "text": "Les chauves-souris sont des oiseaux.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 10
+        {"text": "Vrai"},
+        {"text": "Faux", "correct": true}
+      ]
     },
     {
       "id": "cg41",
       "text": "Combien font 12 × 12 ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "124"
-        },
-        {
-          "text": "132"
-        },
-        {
-          "text": "144"
-        },
-        {
-          "text": "148"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "124"},
+        {"text": "132"},
+        {"text": "144", "correct": true},
+        {"text": "148"}
+      ]
     },
     {
       "id": "cg43",
       "text": "Lesquels sont des os du corps humain ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Le biceps"
-        },
-        {
-          "text": "Le tibia"
-        },
-        {
-          "text": "Le tendon"
-        },
-        {
-          "text": "Le fémur"
-        }
-      ],
-      "correct": [
-        1,
-        3
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Le biceps"},
+        {"text": "Le tibia", "correct": true},
+        {"text": "Le tendon"},
+        {"text": "Le fémur", "correct": true}
+      ]
     },
     {
       "id": "cg44",
       "text": "Quel pays a offert la statue de la Liberté aux États-Unis ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Le Royaume-Uni"
-        },
-        {
-          "text": "La France"
-        },
-        {
-          "text": "L'Espagne"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 12
+        {"text": "Le Royaume-Uni"},
+        {"text": "La France", "correct": true},
+        {"text": "L'Espagne"}
+      ]
     },
     {
       "id": "cg45",
       "text": "Quel instrument à tuyaux et à clavier trône dans les églises ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "L'orgue"
-        },
-        {
-          "text": "L'accordéon"
-        },
-        {
-          "text": "La harpe"
-        },
-        {
-          "text": "Le clavecin"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "L'orgue", "correct": true},
+        {"text": "L'accordéon"},
+        {"text": "La harpe"},
+        {"text": "Le clavecin"}
+      ]
     },
     {
       "id": "cg46",
       "text": "Le Soleil est une étoile.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
     },
     {
       "id": "cg47",
       "text": "Combien de côtés a un hexagone ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "5"
-        },
-        {
-          "text": "6"
-        },
-        {
-          "text": "7"
-        },
-        {
-          "text": "8"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
+        {"text": "5"},
+        {"text": "6", "correct": true},
+        {"text": "7"},
+        {"text": "8"}
+      ]
     },
     {
       "id": "cg48",
       "text": "Lesquels sont des métaux ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Verre"
-        },
-        {
-          "text": "Fer"
-        },
-        {
-          "text": "Plastique"
-        },
-        {
-          "text": "Cuivre"
-        },
-        {
-          "text": "Bois"
-        },
-        {
-          "text": "Argent"
-        }
-      ],
-      "correct": [
-        1,
-        3,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Verre"},
+        {"text": "Fer", "correct": true},
+        {"text": "Plastique"},
+        {"text": "Cuivre", "correct": true},
+        {"text": "Bois"},
+        {"text": "Argent", "correct": true}
+      ]
     },
     {
       "id": "cg49",
       "text": "Qui a écrit « Le Petit Prince » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Jules Verne"
-        },
-        {
-          "text": "Antoine de Saint-Exupéry"
-        },
-        {
-          "text": "Victor Hugo"
-        },
-        {
-          "text": "Albert Camus"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Jules Verne"},
+        {"text": "Antoine de Saint-Exupéry", "correct": true},
+        {"text": "Victor Hugo"},
+        {"text": "Albert Camus"}
+      ]
     },
     {
       "id": "cg51",
       "text": "Quelle est la formule chimique de l'eau ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "CO2"
-        },
-        {
-          "text": "H2O"
-        },
-        {
-          "text": "O2"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 12
+        {"text": "CO2"},
+        {"text": "H2O", "correct": true},
+        {"text": "O2"}
+      ]
     },
     {
       "id": "cg52",
       "text": "Quel animal est le plus rapide sur terre ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Le lion"
-        },
-        {
-          "text": "Le cheval"
-        },
-        {
-          "text": "L'autruche"
-        },
-        {
-          "text": "Le guépard"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Le lion"},
+        {"text": "Le cheval"},
+        {"text": "L'autruche"},
+        {"text": "Le guépard", "correct": true}
+      ]
     },
     {
       "id": "cg53",
       "text": "Lesquels sont des animaux marins ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Le chameau"
-        },
-        {
-          "text": "Le dauphin"
-        },
-        {
-          "text": "La girafe"
-        },
-        {
-          "text": "Le requin"
-        }
-      ],
-      "correct": [
-        1,
-        3
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Le chameau"},
+        {"text": "Le dauphin", "correct": true},
+        {"text": "La girafe"},
+        {"text": "Le requin", "correct": true}
+      ]
     },
     {
       "id": "cg54",
       "text": "Quel est le plus petit continent par sa superficie ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "L'Europe"
-        },
-        {
-          "text": "L'Antarctique"
-        },
-        {
-          "text": "L'Océanie"
-        },
-        {
-          "text": "L'Afrique"
-        },
-        {
-          "text": "L'Asie"
-        },
-        {
-          "text": "L'Amérique du Nord"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"text": "L'Europe"},
+        {"text": "L'Antarctique"},
+        {"text": "L'Océanie", "correct": true},
+        {"text": "L'Afrique"},
+        {"text": "L'Asie"},
+        {"text": "L'Amérique du Nord"}
+      ]
     },
     {
       "id": "cg55",
       "text": "Les araignées sont des insectes.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 10
+        {"text": "Vrai"},
+        {"text": "Faux", "correct": true}
+      ]
     },
     {
       "id": "cg56",
       "text": "Comment s'appelle le quadrilatère aux quatre côtés égaux, comme un carré penché ?",
+      "seconds": 17,
       "choices": [
-        {
-          "text": "Un rectangle"
-        },
-        {
-          "text": "Un losange"
-        },
-        {
-          "text": "Un trapèze"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 17
+        {"text": "Un rectangle"},
+        {"text": "Un losange", "correct": true},
+        {"text": "Un trapèze"}
+      ]
     },
     {
       "id": "cg57",
       "text": "Qui a composé la « Neuvième Symphonie » et l'« Ode à la joie » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Beethoven"
-        },
-        {
-          "text": "Mozart"
-        },
-        {
-          "text": "Bach"
-        },
-        {
-          "text": "Chopin"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "Beethoven", "correct": true},
+        {"text": "Mozart"},
+        {"text": "Bach"},
+        {"text": "Chopin"}
+      ]
     },
     {
       "id": "cg58",
       "text": "Lesquels sont des instruments à vent ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "La flûte"
-        },
-        {
-          "text": "Le violon"
-        },
-        {
-          "text": "La trompette"
-        },
-        {
-          "text": "La harpe"
-        },
-        {
-          "text": "Le piano"
-        },
-        {
-          "text": "La clarinette"
-        }
-      ],
-      "correct": [
-        0,
-        2,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "La flûte", "correct": true},
+        {"text": "Le violon"},
+        {"text": "La trompette", "correct": true},
+        {"text": "La harpe"},
+        {"text": "Le piano"},
+        {"text": "La clarinette", "correct": true}
+      ]
     },
     {
       "id": "cg59",
       "text": "Combien de côtés a un octogone ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "6"
-        },
-        {
-          "text": "7"
-        },
-        {
-          "text": "8"
-        },
-        {
-          "text": "9"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "6"},
+        {"text": "7"},
+        {"text": "8", "correct": true},
+        {"text": "9"}
+      ]
     },
     {
       "id": "cg61",
       "text": "Que donne le mélange de lumières rouge, verte et bleue ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "De la lumière noire"
-        },
-        {
-          "text": "De la lumière blanche"
-        },
-        {
-          "text": "De la lumière grise"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 12
+        {"text": "De la lumière noire"},
+        {"text": "De la lumière blanche", "correct": true},
+        {"text": "De la lumière grise"}
+      ]
     },
     {
       "id": "cg62",
       "text": "Quelle note vaut un temps dans une mesure à quatre temps ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Une ronde"
-        },
-        {
-          "text": "Une blanche"
-        },
-        {
-          "text": "Une noire"
-        },
-        {
-          "text": "Une croche"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"text": "Une ronde"},
+        {"text": "Une blanche"},
+        {"text": "Une noire", "correct": true},
+        {"text": "Une croche"}
+      ]
     },
     {
       "id": "cg63",
       "text": "Lesquels sont des nombres pairs ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "14"
-        },
-        {
-          "text": "9"
-        },
-        {
-          "text": "26"
-        },
-        {
-          "text": "31"
-        }
-      ],
-      "correct": [
-        0,
-        2
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "14", "correct": true},
+        {"text": "9"},
+        {"text": "26", "correct": true},
+        {"text": "31"}
+      ]
     },
     {
       "id": "cg64",
       "text": "Combien de lettres compte l'alphabet français ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "24"
-        },
-        {
-          "text": "25"
-        },
-        {
-          "text": "26"
-        },
-        {
-          "text": "27"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "24"},
+        {"text": "25"},
+        {"text": "26", "correct": true},
+        {"text": "27"}
+      ]
     },
     {
       "id": "cg66",
       "text": "Qui était surnommé « le Roi-Soleil » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Louis XIII"
-        },
-        {
-          "text": "Louis XIV"
-        },
-        {
-          "text": "Louis XV"
-        },
-        {
-          "text": "Louis XVI"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Louis XIII"},
+        {"text": "Louis XIV", "correct": true},
+        {"text": "Louis XV"},
+        {"text": "Louis XVI"}
+      ]
     },
     {
       "id": "cg67",
       "text": "Lequel de ces animaux pond des œufs ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Le lapin"
-        },
-        {
-          "text": "La vache"
-        },
-        {
-          "text": "La poule"
-        },
-        {
-          "text": "Le chien"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "Le lapin"},
+        {"text": "La vache"},
+        {"text": "La poule", "correct": true},
+        {"text": "Le chien"}
+      ]
     },
     {
       "id": "cg68",
       "text": "Lesquels sont des sports de raquette ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Le rugby"
-        },
-        {
-          "text": "Le tennis"
-        },
-        {
-          "text": "Le badminton"
-        },
-        {
-          "text": "La natation"
-        }
-      ],
-      "correct": [
-        1,
-        2
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Le rugby"},
+        {"text": "Le tennis", "correct": true},
+        {"text": "Le badminton", "correct": true},
+        {"text": "La natation"}
+      ]
     },
     {
       "id": "cg69",
       "text": "Combien de joueurs une équipe de basket aligne-t-elle sur le terrain ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "5"
-        },
-        {
-          "text": "6"
-        },
-        {
-          "text": "7"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 12
+        {"text": "5", "correct": true},
+        {"text": "6"},
+        {"text": "7"}
+      ]
     },
     {
       "id": "cg70",
       "text": "Comment s'appelle le segment qui passe par le centre d'un cercle et relie deux de ses points ?",
+      "seconds": 17,
       "choices": [
-        {
-          "text": "Un rayon"
-        },
-        {
-          "text": "Un diamètre"
-        },
-        {
-          "text": "Une corde"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 17
+        {"text": "Un rayon"},
+        {"text": "Un diamètre", "correct": true},
+        {"text": "Une corde"}
+      ]
     },
     {
       "id": "cg71",
       "text": "Quel est le plus grand animal du monde ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "La baleine bleue"
-        },
-        {
-          "text": "L'éléphant d'Afrique"
-        },
-        {
-          "text": "Le requin-baleine"
-        },
-        {
-          "text": "La girafe"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "La baleine bleue", "correct": true},
+        {"text": "L'éléphant d'Afrique"},
+        {"text": "Le requin-baleine"},
+        {"text": "La girafe"}
+      ]
     },
     {
       "id": "cg72",
       "text": "Quel instrument sert à mesurer la température ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Un baromètre"
-        },
-        {
-          "text": "Un thermomètre"
-        },
-        {
-          "text": "Un chronomètre"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 12
+        {"text": "Un baromètre"},
+        {"text": "Un thermomètre", "correct": true},
+        {"text": "Un chronomètre"}
+      ]
     },
     {
       "id": "cg73",
       "text": "Lesquels sont des organes du corps humain ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Le foie"
-        },
-        {
-          "text": "L'humérus"
-        },
-        {
-          "text": "Le cœur"
-        },
-        {
-          "text": "Le crâne"
-        },
-        {
-          "text": "Le rein"
-        },
-        {
-          "text": "Le radius"
-        }
-      ],
-      "correct": [
-        0,
-        2,
-        4
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Le foie", "correct": true},
+        {"text": "L'humérus"},
+        {"text": "Le cœur", "correct": true},
+        {"text": "Le crâne"},
+        {"text": "Le rein", "correct": true},
+        {"text": "Le radius"}
+      ]
     },
     {
       "id": "cg74",
       "text": "L'eau bout à 100 °C au niveau de la mer.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
     },
     {
       "id": "cg75",
       "text": "Quel métal est liquide à température ambiante ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Le fer"
-        },
-        {
-          "text": "Le mercure"
-        },
-        {
-          "text": "Le cuivre"
-        },
-        {
-          "text": "Le plomb"
-        },
-        {
-          "text": "Le zinc"
-        },
-        {
-          "text": "L'étain"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
+        {"text": "Le fer"},
+        {"text": "Le mercure", "correct": true},
+        {"text": "Le cuivre"},
+        {"text": "Le plomb"},
+        {"text": "Le zinc"},
+        {"text": "L'étain"}
+      ]
+    },
+    {
+      "id": "cg76",
+      "text": "Le mont Blanc est le plus haut sommet des Alpes.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
+    },
+    {
+      "id": "cg77",
+      "text": "Le Nil est le plus long fleuve de France.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai"},
+        {"text": "Faux", "correct": true}
+      ]
+    },
+    {
+      "id": "cg78",
+      "text": "Sydney est la capitale de l'Australie.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai"},
+        {"text": "Faux", "correct": true}
+      ]
+    },
+    {
+      "id": "cg79",
+      "text": "Le diamant est composé de carbone.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
+    },
+    {
+      "id": "cg80",
+      "text": "Les baleines respirent grâce à des branchies.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai"},
+        {"text": "Faux", "correct": true}
+      ]
+    },
+    {
+      "id": "cg81",
+      "text": "L'or est plus dense que l'argent.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
+    },
+    {
+      "id": "cg82",
+      "text": "Quelle est la capitale de l'Australie ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Sydney"},
+        {"text": "Melbourne"},
+        {"text": "Perth"},
+        {"text": "Canberra", "correct": true}
+      ]
+    },
+    {
+      "id": "cg83",
+      "text": "Quel est le plus grand océan du monde ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "L'océan Atlantique"},
+        {"text": "L'océan Indien"},
+        {"text": "L'océan Pacifique", "correct": true},
+        {"text": "L'océan Arctique"}
+      ]
+    },
+    {
+      "id": "cg84",
+      "text": "Quel est le plus long fleuve de France ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "La Seine"},
+        {"text": "La Loire", "correct": true},
+        {"text": "Le Rhône"},
+        {"text": "La Garonne"}
+      ]
+    },
+    {
+      "id": "cg85",
+      "text": "Quel est le plus haut sommet du monde ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "L'Everest", "correct": true},
+        {"text": "Le K2"},
+        {"text": "Le mont Blanc"},
+        {"text": "Le Kilimandjaro"}
+      ]
+    },
+    {
+      "id": "cg86",
+      "text": "Qui a écrit « Les Trois Mousquetaires » ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Victor Hugo"},
+        {"text": "Honoré de Balzac"},
+        {"text": "Jules Verne"},
+        {"text": "Alexandre Dumas", "correct": true}
+      ]
+    },
+    {
+      "id": "cg87",
+      "text": "Quel est le plus petit pays du monde ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Monaco"},
+        {"text": "Saint-Marin"},
+        {"text": "Le Vatican", "correct": true},
+        {"text": "Le Liechtenstein"}
+      ]
+    },
+    {
+      "id": "cg88",
+      "text": "Quel est le symbole chimique du fer ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Fr"},
+        {"text": "Fe", "correct": true},
+        {"text": "F"},
+        {"text": "Ir"}
+      ]
+    },
+    {
+      "id": "cg89",
+      "text": "Combien y a-t-il de secondes dans une heure ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "3 600", "correct": true},
+        {"text": "360"},
+        {"text": "6 000"},
+        {"text": "1 440"}
+      ]
+    },
+    {
+      "id": "cg90",
+      "text": "En quelle année l'être humain a-t-il marché sur la Lune pour la première fois ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "1961"},
+        {"text": "1972"},
+        {"text": "1957"},
+        {"text": "1969", "correct": true}
+      ]
+    },
+    {
+      "id": "cg91",
+      "text": "Qui a introduit l'imprimerie à caractères mobiles en Europe ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Léonard de Vinci"},
+        {"text": "Christophe Colomb"},
+        {"text": "Johannes Gutenberg", "correct": true},
+        {"text": "Galilée"}
+      ]
+    },
+    {
+      "id": "cg92",
+      "text": "Quelle langue compte le plus de locuteurs natifs ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "L'anglais"},
+        {"text": "Le mandarin", "correct": true},
+        {"text": "L'espagnol"},
+        {"text": "Le hindi"}
+      ]
+    },
+    {
+      "id": "cg93",
+      "text": "Quelle est la capitale de la Turquie ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Ankara", "correct": true},
+        {"text": "Istanbul"},
+        {"text": "Izmir"},
+        {"text": "Bursa"}
+      ]
+    },
+    {
+      "id": "cg94",
+      "text": "Qui a écrit « 1984 » ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Aldous Huxley"},
+        {"text": "Ray Bradbury"},
+        {"text": "Franz Kafka"},
+        {"text": "George Orwell", "correct": true}
+      ]
+    },
+    {
+      "id": "cg95",
+      "text": "Qui a formulé la théorie de la relativité ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Isaac Newton"},
+        {"text": "Niels Bohr"},
+        {"text": "Albert Einstein", "correct": true},
+        {"text": "Max Planck"}
+      ]
+    },
+    {
+      "id": "cg96",
+      "text": "Combien de degrés mesure un angle droit ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "45°"},
+        {"text": "90°", "correct": true},
+        {"text": "100°"},
+        {"text": "180°"}
+      ]
+    },
+    {
+      "id": "cg97",
+      "text": "Dans quel pays se trouve le Machu Picchu ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Le Pérou", "correct": true},
+        {"text": "La Bolivie"},
+        {"text": "Le Mexique"},
+        {"text": "La Colombie"}
+      ]
+    },
+    {
+      "id": "cg98",
+      "text": "Combien de touches compte un piano standard ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "76"},
+        {"text": "92"},
+        {"text": "100"},
+        {"text": "88", "correct": true}
+      ]
+    },
+    {
+      "id": "cg99",
+      "text": "Quel est le plus grand désert chaud du monde ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Le Gobi"},
+        {"text": "Le Kalahari"},
+        {"text": "Le Sahara", "correct": true},
+        {"text": "L'Atacama"}
+      ]
+    },
+    {
+      "id": "cg100",
+      "text": "Lesquels sont des fleuves ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Les Alpes"},
+        {"text": "Le Danube", "correct": true},
+        {"text": "Le Léman"},
+        {"text": "L'Amazone", "correct": true},
+        {"text": "Le Sahara"},
+        {"text": "La Seine", "correct": true}
+      ]
+    },
+    {
+      "id": "cg101",
+      "text": "Lesquels sont des pays d'Afrique ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Le Népal"},
+        {"text": "Le Pérou"},
+        {"text": "Le Laos"},
+        {"text": "Le Ghana", "correct": true},
+        {"text": "Le Maroc", "correct": true},
+        {"text": "Le Kenya", "correct": true}
+      ]
+    },
+    {
+      "id": "cg102",
+      "text": "Lesquels sont des gaz rares (nobles) ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "L'argon", "correct": true},
+        {"text": "Le néon", "correct": true},
+        {"text": "L'oxygène"},
+        {"text": "L'hélium", "correct": true},
+        {"text": "Le chlore"},
+        {"text": "L'azote"}
+      ]
+    },
+    {
+      "id": "cg103",
+      "text": "Lesquels sont des écrivains britanniques ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Victor Hugo"},
+        {"text": "Jane Austen", "correct": true},
+        {"text": "Charles Dickens", "correct": true},
+        {"text": "Léon Tolstoï"},
+        {"text": "George Orwell", "correct": true},
+        {"text": "Goethe"}
+      ]
+    },
+    {
+      "id": "cg104",
+      "text": "Lesquels sont des multiples de 5 ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "40", "correct": true},
+        {"text": "25", "correct": true},
+        {"text": "52"},
+        {"text": "105", "correct": true},
+        {"text": "12"},
+        {"text": "33"}
+      ]
+    },
+    {
+      "id": "cg105",
+      "text": "Lesquels sont des océans ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "La Méditerranée"},
+        {"text": "L'Atlantique", "correct": true},
+        {"text": "La mer Rouge"},
+        {"text": "L'océan Indien", "correct": true},
+        {"text": "La Caspienne"},
+        {"text": "L'Arctique", "correct": true}
+      ]
+    },
+    {
+      "id": "cg106",
+      "text": "Lesquels sont des sports de balle ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Le water-polo", "correct": true},
+        {"text": "Le volley-ball", "correct": true},
+        {"text": "La natation"},
+        {"text": "Le handball", "correct": true},
+        {"text": "L'escrime"},
+        {"text": "Le judo"}
+      ]
+    },
+    {
+      "id": "cg107",
+      "text": "Lesquels sont des compositeurs ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Debussy", "correct": true},
+        {"text": "Bach", "correct": true},
+        {"text": "Hugo"},
+        {"text": "Mozart", "correct": true},
+        {"text": "Rodin"},
+        {"text": "Monet"}
+      ]
     }
   ]
 }

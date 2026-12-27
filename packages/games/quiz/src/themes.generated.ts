@@ -12,6 +12,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "an01",
         "text": "Quelle étape se trouve entre la chenille et le papillon adulte ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "La graine"
@@ -28,12 +29,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "an02",
         "text": "Que mange principalement le panda géant ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Du bambou"
@@ -50,12 +51,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an03",
         "text": "Lesquels vivent dans les forêts de France ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le lion"
@@ -74,12 +75,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "an04",
         "text": "La baleine bleue est un poisson.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -90,12 +91,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "an05",
         "text": "Avec quel lait fabrique-t-on le roquefort ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le lait de bufflonne"
@@ -112,12 +113,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an06",
         "text": "Quel verbe désigne le cri de la grenouille ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Coasser"
@@ -131,12 +132,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "an07",
         "text": "Quel mammifère pond des œufs ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le kangourou"
@@ -153,12 +154,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an08",
         "text": "Lequel de ces animaux est un marsupial ?",
+        "seconds": 20,
         "choices": [
           {
             "image": "/avatars/lapin.png"
@@ -175,12 +176,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "an09",
         "text": "Quel poisson remonte les rivières pour se reproduire ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le thon"
@@ -197,13 +198,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an10",
         "text": "Combien de pattes a l'animal photographié ?",
         "image": "/quiz/animaux-monde/an10.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "8"
@@ -220,12 +221,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "an11",
         "text": "Quel animal de nos forêts perd ses bois chaque année ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le blaireau"
@@ -242,12 +243,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an12",
         "text": "Lesquels pondent des œufs ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "La tortue"
@@ -273,12 +274,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "an13",
         "text": "Lesquels sont des oiseaux ?",
+        "seconds": 30,
         "choices": [
           {
             "image": "/avatars/toucan.png"
@@ -304,12 +305,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           3
         ],
-        "multiple": true,
-        "seconds": 30
+        "multiple": true
       },
       {
         "id": "an14",
         "text": "Comment s'appelle le petit du cerf ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "L'éléphanteau"
@@ -326,12 +327,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an16",
         "text": "Quel animal de nos régions hiberne en hiver ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le sanglier"
@@ -348,12 +349,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an17",
         "text": "Lesquels vivent toute leur vie dans l'eau ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le crocodile"
@@ -379,12 +380,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "an18",
         "text": "Combien de cœurs possède une pieuvre ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "1"
@@ -401,12 +402,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an19",
         "text": "Un têtard devient une grenouille.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -417,12 +418,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "an21",
         "text": "Lequel de ces animaux est un reptile ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le crocodile"
@@ -445,12 +446,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "an22",
         "text": "Lesquels sont des insectes ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "La fourmi"
@@ -476,12 +477,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "an23",
         "text": "Quel pays est célèbre pour ses kangourous ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "L'Australie"
@@ -498,12 +499,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an25",
         "text": "Comment appelle-t-on un animal qui ne mange que de la viande ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Un herbivore"
@@ -520,12 +521,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an26",
         "text": "Comment s'appelle la maison du castor ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Un terrier"
@@ -542,12 +543,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an27",
         "text": "Lequel de ces animaux est un mollusque ?",
+        "seconds": 20,
         "choices": [
           {
             "image": "/avatars/grenouille.png"
@@ -564,12 +565,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "an28",
         "text": "Les araignées sont des insectes.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -580,12 +581,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "an29",
         "text": "Lesquels n'ont pas de colonne vertébrale ?",
+        "seconds": 30,
         "choices": [
           {
             "image": "/avatars/pieuvre.png"
@@ -604,12 +605,12 @@ export const GENERATED_THEMES: Theme[] = [
           0,
           3
         ],
-        "multiple": true,
-        "seconds": 30
+        "multiple": true
       },
       {
         "id": "an30",
         "text": "Lesquels hibernent en hiver ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le hérisson"
@@ -628,12 +629,12 @@ export const GENERATED_THEMES: Theme[] = [
           0,
           1
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "an31",
         "text": "Quel animal peut laisser sa queue pour échapper à un prédateur ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le chat"
@@ -650,12 +651,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an32",
         "text": "Lequel de ces animaux est un insecte ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le scorpion"
@@ -678,12 +679,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           4
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "an33",
         "text": "Quel oiseau est un rapace nocturne ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "La chouette"
@@ -700,12 +701,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an35",
         "text": "Quel animal est un mammifère marin ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "La raie"
@@ -722,12 +723,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an37",
         "text": "Lesquels sont des félins ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le lynx"
@@ -753,12 +754,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "an38",
         "text": "Quel petit mammifère vole la nuit grâce à l'écholocation ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "La chauve-souris"
@@ -775,12 +776,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an39",
         "text": "Quel animal est un marsupial ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le kangourou"
@@ -797,12 +798,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an40",
         "text": "Le koala est un marsupial.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -813,12 +814,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "an41",
         "text": "Quel est le plus grand des félins ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "La panthère"
@@ -835,12 +836,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an42",
         "text": "Lequel de ces oiseaux ne sait pas voler ?",
+        "seconds": 17,
         "choices": [
           {
             "image": "/avatars/toucan.png"
@@ -854,12 +855,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "an43",
         "text": "Lesquels sont herbivores ?",
+        "seconds": 30,
         "choices": [
           {
             "image": "/avatars/elephant.png"
@@ -885,12 +886,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           3
         ],
-        "multiple": true,
-        "seconds": 30
+        "multiple": true
       },
       {
         "id": "an44",
         "text": "Lesquels sont des reptiles ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "La grenouille"
@@ -916,12 +917,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "an45",
         "text": "Quel animal marin a huit bras ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "La seiche"
@@ -938,12 +939,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an47",
         "text": "Quel est le plus grand oiseau du monde ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "L'autruche"
@@ -960,12 +961,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an48",
         "text": "Quel est le plus grand animal de la planète ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "L'éléphant"
@@ -982,12 +983,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an49",
         "text": "Lesquels sont des mammifères ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le crocodile"
@@ -1013,12 +1014,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "an50",
         "text": "Quel insecte produit de la lumière ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le moustique"
@@ -1035,12 +1036,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an51",
         "text": "Les chauves-souris sont des mammifères.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -1051,12 +1052,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "an52",
         "text": "Quel animal laisse des traces à deux sabots ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Un oiseau"
@@ -1073,12 +1074,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "an53",
         "text": "Combien de pattes a un insecte ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "4"
@@ -1095,12 +1096,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an54",
         "text": "Comment appelle-t-on un groupe de loups ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Un essaim"
@@ -1117,12 +1118,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an56",
         "text": "Quel est l'animal terrestre le plus haut ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "L'autruche"
@@ -1136,12 +1137,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "an57",
         "text": "Le chameau stocke de l'eau dans sa bosse.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -1152,12 +1153,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "an58",
         "text": "Lesquels vivent en Afrique à l'état sauvage ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le lion"
@@ -1183,12 +1184,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "an59",
         "text": "Lequel de ces animaux est un amphibien ?",
+        "seconds": 20,
         "choices": [
           {
             "image": "/avatars/cochon.png"
@@ -1205,12 +1206,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "an60",
         "text": "Quel est le plus grand animal terrestre ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "L'éléphant d'Afrique"
@@ -1227,12 +1228,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an61",
         "text": "Quel oiseau est l'emblème de la France ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "La colombe"
@@ -1249,12 +1250,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an62",
         "text": "Quel oiseau marcheur vit en Antarctique ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le flamant rose"
@@ -1271,12 +1272,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an63",
         "text": "Lequel de ces animaux a une trompe ?",
+        "seconds": 20,
         "choices": [
           {
             "image": "/avatars/girafe.png"
@@ -1293,12 +1294,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "an64",
         "text": "Lesquels sont des mammifères ?",
+        "seconds": 30,
         "choices": [
           {
             "image": "/avatars/grenouille.png"
@@ -1324,12 +1325,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 30
+        "multiple": true
       },
       {
         "id": "an65",
         "text": "Lesquels sont des rapaces ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "L'aigle"
@@ -1355,12 +1356,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "an66",
         "text": "Quel insecte produit le miel ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "L'abeille"
@@ -1377,12 +1378,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an67",
         "text": "Les manchots vivent près du pôle Nord.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -1393,12 +1394,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "an69",
         "text": "Combien de bosses a un dromadaire ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Aucune"
@@ -1415,12 +1416,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an70",
         "text": "Quel reptile est célèbre pour changer de couleur ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le crocodile"
@@ -1437,12 +1438,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an71",
         "text": "D'où vient la soie ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "D'un lin"
@@ -1459,12 +1460,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an72",
         "text": "Lesquels sont des crustacés ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "La moule"
@@ -1490,12 +1491,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "an73",
         "text": "Lequel de ces animaux n'est pas un félin ?",
+        "seconds": 20,
         "choices": [
           {
             "image": "/avatars/chien.png"
@@ -1512,12 +1513,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "an74",
         "text": "Quel est le plus rapide des animaux terrestres ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Le lion"
@@ -1531,8 +1532,791 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
+        ]
+      },
+      {
+        "id": "an75",
+        "text": "Le dauphin est un poisson.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
         ],
-        "seconds": 12
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "an76",
+        "text": "La girafe possède sept vertèbres cervicales, comme l'être humain.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "an77",
+        "text": "Le requin-baleine est le plus grand poisson du monde.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "an78",
+        "text": "Le kiwi est un oiseau qui ne sait pas voler.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "an79",
+        "text": "L'escargot est un insecte.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "an80",
+        "text": "Le colibri est le seul oiseau capable de voler en marche arrière.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "an81",
+        "text": "Comment appelle-t-on le petit de la chèvre ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "L'agneau"
+          },
+          {
+            "text": "Le faon"
+          },
+          {
+            "text": "Le poulain"
+          },
+          {
+            "text": "Le chevreau"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "an82",
+        "text": "Quel verbe désigne le cri de l'âne ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Aboyer"
+          },
+          {
+            "text": "Hennir"
+          },
+          {
+            "text": "Braire"
+          },
+          {
+            "text": "Meugler"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "an83",
+        "text": "Quel est le plus grand reptile actuel ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le dragon de Komodo"
+          },
+          {
+            "text": "Le crocodile marin"
+          },
+          {
+            "text": "L'anaconda vert"
+          },
+          {
+            "text": "La tortue luth"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "an84",
+        "text": "Quel est le plus grand rongeur du monde ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le capybara"
+          },
+          {
+            "text": "Le castor"
+          },
+          {
+            "text": "Le porc-épic"
+          },
+          {
+            "text": "La marmotte"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "an85",
+        "text": "Quel est le plus grand primate ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "L'orang-outan"
+          },
+          {
+            "text": "Le chimpanzé"
+          },
+          {
+            "text": "Le babouin"
+          },
+          {
+            "text": "Le gorille"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "an86",
+        "text": "Quel animal est un cétacé ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le phoque"
+          },
+          {
+            "text": "Le morse"
+          },
+          {
+            "text": "Le cachalot"
+          },
+          {
+            "text": "Le lamantin"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "an87",
+        "text": "Quel animal se nourrit presque uniquement de feuilles d'eucalyptus ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le wombat"
+          },
+          {
+            "text": "Le koala"
+          },
+          {
+            "text": "Le paresseux"
+          },
+          {
+            "text": "Le kangourou"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "an88",
+        "text": "Quel animal est un arachnide ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le scorpion"
+          },
+          {
+            "text": "Le criquet"
+          },
+          {
+            "text": "Le mille-pattes"
+          },
+          {
+            "text": "Le cafard"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "an89",
+        "text": "Comment s'appelle l'abeille mâle ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "La reine"
+          },
+          {
+            "text": "L'ouvrière"
+          },
+          {
+            "text": "Le frelon"
+          },
+          {
+            "text": "Le faux-bourdon"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "an90",
+        "text": "Quel animal est le plus rapide en vol piqué ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "L'aigle royal"
+          },
+          {
+            "text": "Le martinet"
+          },
+          {
+            "text": "Le faucon pèlerin"
+          },
+          {
+            "text": "Le pigeon"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "an91",
+        "text": "Quel est le plus grand carnivore terrestre ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le lion"
+          },
+          {
+            "text": "L'ours polaire"
+          },
+          {
+            "text": "Le tigre"
+          },
+          {
+            "text": "Le loup"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "an92",
+        "text": "Où vit l'ours polaire ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Dans l'Arctique"
+          },
+          {
+            "text": "En Antarctique"
+          },
+          {
+            "text": "Dans les Alpes"
+          },
+          {
+            "text": "En Amazonie"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "an93",
+        "text": "Quel mammifère est célèbre pour sa lenteur et vit dans les arbres tropicaux ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le tatou"
+          },
+          {
+            "text": "Le tapir"
+          },
+          {
+            "text": "Le fourmilier"
+          },
+          {
+            "text": "Le paresseux"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "an94",
+        "text": "Comment appelle-t-on le petit de la brebis ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le chevreau"
+          },
+          {
+            "text": "Le veau"
+          },
+          {
+            "text": "L'agneau"
+          },
+          {
+            "text": "Le poulain"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "an95",
+        "text": "Quel animal a des rayures noires et blanches ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le gnou"
+          },
+          {
+            "text": "Le zèbre"
+          },
+          {
+            "text": "Le tapir"
+          },
+          {
+            "text": "L'antilope"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "an96",
+        "text": "Quel animal marin a une coquille et se déplace de côté ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le crabe"
+          },
+          {
+            "text": "La crevette"
+          },
+          {
+            "text": "Le homard"
+          },
+          {
+            "text": "L'oursin"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "an97",
+        "text": "Combien de pattes possède un crabe (pinces comprises) ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "6"
+          },
+          {
+            "text": "8"
+          },
+          {
+            "text": "12"
+          },
+          {
+            "text": "10"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "an98",
+        "text": "Quel poisson est célèbre pour son aileron dorsal et ses dents acérées ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "La raie"
+          },
+          {
+            "text": "Le thon"
+          },
+          {
+            "text": "Le requin"
+          },
+          {
+            "text": "L'espadon"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "an99",
+        "text": "Quel animal est le symbole du WWF ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le tigre"
+          },
+          {
+            "text": "Le panda géant"
+          },
+          {
+            "text": "L'éléphant"
+          },
+          {
+            "text": "Le koala"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "an100",
+        "text": "Quel animal hiberne en France et siffle pour alerter ses congénères ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "La marmotte"
+          },
+          {
+            "text": "Le blaireau"
+          },
+          {
+            "text": "Le lièvre"
+          },
+          {
+            "text": "L'écureuil"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "an101",
+        "text": "Lesquels sont des primates ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Le koala"
+          },
+          {
+            "text": "L'orang-outan"
+          },
+          {
+            "text": "Le babouin"
+          },
+          {
+            "text": "Le gorille"
+          },
+          {
+            "text": "L'ours"
+          },
+          {
+            "text": "Le panda"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "an102",
+        "text": "Lesquels sont des poissons ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "L'anguille"
+          },
+          {
+            "text": "Le phoque"
+          },
+          {
+            "text": "La raie"
+          },
+          {
+            "text": "L'hippocampe"
+          },
+          {
+            "text": "Le dauphin"
+          },
+          {
+            "text": "La méduse"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "an103",
+        "text": "Lesquels vivent à l'état sauvage en Australie ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Le zèbre"
+          },
+          {
+            "text": "Le wombat"
+          },
+          {
+            "text": "Le tapir"
+          },
+          {
+            "text": "Le kangourou"
+          },
+          {
+            "text": "Le lémurien"
+          },
+          {
+            "text": "Le koala"
+          }
+        ],
+        "correct": [
+          1,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "an104",
+        "text": "Lesquels sont des arachnides ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "L'araignée"
+          },
+          {
+            "text": "La fourmi"
+          },
+          {
+            "text": "La coccinelle"
+          },
+          {
+            "text": "Le scorpion"
+          },
+          {
+            "text": "La tique"
+          },
+          {
+            "text": "La crevette"
+          }
+        ],
+        "correct": [
+          0,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "an105",
+        "text": "Lesquels sont des oiseaux marins ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Le perroquet"
+          },
+          {
+            "text": "L'albatros"
+          },
+          {
+            "text": "L'autruche"
+          },
+          {
+            "text": "Le fou de Bassan"
+          },
+          {
+            "text": "Le moineau"
+          },
+          {
+            "text": "La mouette"
+          }
+        ],
+        "correct": [
+          1,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "an106",
+        "text": "Lesquels sont des amphibiens ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "La grenouille"
+          },
+          {
+            "text": "Le triton"
+          },
+          {
+            "text": "Le lézard"
+          },
+          {
+            "text": "La salamandre"
+          },
+          {
+            "text": "Le serpent"
+          },
+          {
+            "text": "La tortue"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "an107",
+        "text": "Lesquels vivent à l'état sauvage en Asie ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "L'éléphant d'Asie"
+          },
+          {
+            "text": "La girafe"
+          },
+          {
+            "text": "Le panda géant"
+          },
+          {
+            "text": "Le zèbre"
+          },
+          {
+            "text": "Le tigre"
+          },
+          {
+            "text": "Le gorille"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "an108",
+        "text": "Lesquels sont des mammifères marins ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "L'orque"
+          },
+          {
+            "text": "Le phoque"
+          },
+          {
+            "text": "Le lamantin"
+          },
+          {
+            "text": "Le poulpe"
+          },
+          {
+            "text": "Le requin"
+          },
+          {
+            "text": "La raie"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "multiple": true
       }
     ]
   },
@@ -1546,6 +2330,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "an01",
         "text": "Le mot « manga » désigne une bande dessinée japonaise.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -1556,12 +2341,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "an02",
         "text": "Comment appelle-t-on l'auteur d'un manga ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Un cosplayeur"
@@ -1578,13 +2363,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an03",
         "text": "Comment s'appelle ce portique, très présent dans la culture japonaise ?",
         "image": "/quiz/animes/an03.jpg",
+        "seconds": 17,
         "choices": [
           {
             "text": "Une pagode"
@@ -1598,12 +2383,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "an04",
         "text": "Lesquels de ces mots désignent un public visé par un manga ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Mecha"
@@ -1629,12 +2414,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "an05",
         "text": "À quel public s'adresse traditionnellement un manga « shojo » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Aux adultes uniquement"
@@ -1651,12 +2436,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an06",
         "text": "Quel auteur est surnommé « le dieu du manga » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Eiichiro Oda"
@@ -1673,12 +2458,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an07",
         "text": "Quel studio a produit « Le Voyage de Chihiro » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Madhouse"
@@ -1695,13 +2480,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an08",
         "text": "Quel art japonais consiste à plier du papier, sans colle ni ciseaux ?",
         "image": "/quiz/animes/an08.jpg",
+        "seconds": 17,
         "choices": [
           {
             "text": "L'ikebana"
@@ -1715,12 +2500,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "an09",
         "text": "« Dragon Ball » a été créé par Eiichiro Oda.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -1731,12 +2516,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "an10",
         "text": "Quel manga raconte l'histoire de Luffy, un pirate au corps élastique ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Bleach"
@@ -1759,12 +2544,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "an11",
         "text": "Lesquels de ces films ont été réalisés par Hayao Miyazaki ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Princesse Mononoké"
@@ -1790,12 +2575,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "an12",
         "text": "Que désigne le mot « otaku » en France ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Un cuisinier de sushis"
@@ -1809,12 +2594,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "an13",
         "text": "Dans quel sens lit-on un manga japonais traditionnel ?",
+        "seconds": 17,
         "choices": [
           {
             "text": "De droite à gauche"
@@ -1828,12 +2613,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "an14",
         "text": "Lesquels de ces mangas sont des shonen ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Sailor Moon"
@@ -1859,12 +2644,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "an15",
         "text": "Dans quelle ville se trouve Akihabara, haut lieu de la culture otaku ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Osaka"
@@ -1881,12 +2666,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an16",
         "text": "Que signifie la veine en croix qui apparaît sur le front d'un personnage de manga ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "La colère"
@@ -1903,12 +2688,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "an17",
         "text": "Comment appelle-t-on les fans qui se déguisent en personnages ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Des cosplayeurs"
@@ -1922,12 +2707,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "an18",
         "text": "Dans quel manga un lycéen trouve-t-il un cahier qui donne la mort ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Death Note"
@@ -1944,12 +2729,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an20",
         "text": "Quel studio a produit « Dragon Ball », « One Piece » et « Sailor Moon » ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Kyoto Animation"
@@ -1963,12 +2748,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "an21",
         "text": "Le manga « Naruto » a été créé par Masashi Kishimoto.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -1979,12 +2764,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "an22",
         "text": "Que signifie le mot japonais « kawaii » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Courageux"
@@ -2001,13 +2786,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an23",
         "text": "Comment s'appelle cette étoile de lancer associée aux ninjas ?",
         "image": "/quiz/animes/an23.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Un nunchaku"
@@ -2024,12 +2809,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "an24",
         "text": "Lesquels de ces films ont été produits par le Studio Ghibli ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Ponyo sur la falaise"
@@ -2048,12 +2833,12 @@ export const GENERATED_THEMES: Theme[] = [
           0,
           1
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "an25",
         "text": "Comment appelle-t-on un doubleur de voix d'anime au Japon ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Un sensei"
@@ -2070,12 +2855,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an26",
         "text": "Le dessin animé « Heidi » (1974) a été réalisé par un studio japonais.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -2086,13 +2871,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "an27",
         "text": "Quel est ce volcan sacré, point culminant du Japon ?",
         "image": "/quiz/animes/an27.jpg",
+        "seconds": 17,
         "choices": [
           {
             "text": "Le Sakurajima"
@@ -2106,12 +2891,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "an28",
         "text": "Quel genre met en scène un héros transporté dans un autre monde ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Isekai"
@@ -2128,12 +2913,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an29",
         "text": "Comment appelle-t-on un manga humoristique en quatre cases verticales ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Un doujinshi"
@@ -2150,12 +2935,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an30",
         "text": "Qu'est-ce qu'un « tankōbon » ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Le volume relié d'un manga"
@@ -2169,12 +2954,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "an31",
         "text": "Lesquels de ces mots viennent du japonais ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Karaoké"
@@ -2200,13 +2985,13 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           2
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "an32",
         "text": "Comment s'appelle cette boulette de riz triangulaire ?",
         "image": "/quiz/animes/an32.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Un mochi"
@@ -2223,12 +3008,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "an33",
         "text": "Quel fruit adore le shinigami Ryuk dans « Death Note » ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "La pomme"
@@ -2242,12 +3027,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "an34",
         "text": "Combien de Dragon Balls faut-il réunir pour invoquer le dragon Shenron ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Cinq"
@@ -2264,12 +3049,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an35",
         "text": "Lesquels de ces plats sont japonais ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Tempura"
@@ -2296,12 +3081,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "an36",
         "text": "Quel manga de sport met en scène des lycéens joueurs de volley-ball ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Slam Dunk"
@@ -2318,12 +3103,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an37",
         "text": "Quel sport pratique-t-on dans « Olive et Tom » ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Le basket"
@@ -2337,12 +3122,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "an38",
         "text": "Sur quelle chaîne était diffusé le « Club Dorothée » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "TF1"
@@ -2359,13 +3144,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an39",
         "text": "Quelle est cette fleur dont la floraison est fêtée au printemps au Japon ?",
         "image": "/quiz/animes/an39.jpg",
+        "seconds": 17,
         "choices": [
           {
             "text": "Le lotus"
@@ -2379,12 +3164,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "an40",
         "text": "Quel sport traditionnel oppose deux lutteurs dans un cercle de sable ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le karaté"
@@ -2401,12 +3186,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an41",
         "text": "Lesquels de ces sports sont des arts martiaux japonais ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Aïkido"
@@ -2432,12 +3217,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "an42",
         "text": "Comment appelle-t-on un manga amateur publié à compte d'auteur ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Un yonkoma"
@@ -2451,12 +3236,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "an43",
         "text": "Un épisode d'anime de série TV dure en général environ 24 minutes.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -2467,13 +3252,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "an44",
         "text": "Comment s'appelle ce chat porte-bonheur japonais à la patte levée ?",
         "image": "/quiz/animes/an44.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Kokeshi"
@@ -2490,12 +3275,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "an45",
         "text": "Quel film d'animation japonais a reçu l'Oscar du meilleur film d'animation en 2003 ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Le Voyage de Chihiro"
@@ -2509,12 +3294,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "an46",
         "text": "Quel Pokémon accompagne Sacha dans l'anime ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Pikachu"
@@ -2531,12 +3316,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an47",
         "text": "Lesquelles de ces séries sont des animes de sport ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Slam Dunk"
@@ -2562,12 +3347,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           2
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "an48",
         "text": "Lesquels de ces mots désignent des personnes ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Kōhai"
@@ -2593,12 +3378,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "an49",
         "text": "Comment appelle-t-on un robot géant piloté dans un anime ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Un ninja"
@@ -2615,13 +3400,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an50",
         "text": "Quel surnom porte le pays dont voici le drapeau ?",
         "image": "/quiz/animes/an50.png",
+        "seconds": 17,
         "choices": [
           {
             "text": "Pays du Matin calme"
@@ -2635,12 +3420,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "an51",
         "text": "Quelle écriture japonaise sert surtout à écrire les mots d'origine étrangère ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le romaji"
@@ -2657,12 +3442,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an52",
         "text": "Lesquels de ces systèmes d'écriture sont utilisés au Japon ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Hiragana"
@@ -2688,12 +3473,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "an53",
         "text": "Quel anime suit des chasseurs de primes de l'espace sur fond de jazz ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Cowboy Bebop"
@@ -2707,12 +3492,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "an54",
         "text": "Quelle série met en scène les frères alchimistes Edward et Alphonse Elric ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Inuyasha"
@@ -2729,12 +3514,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an56",
         "text": "Dans « L'Attaque des Titans », qu'est-ce qui protège l'humanité au début ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Des murs"
@@ -2748,12 +3533,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "an57",
         "text": "Qui a réalisé le film d'animation « Akira » (1988) ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Hayao Miyazaki"
@@ -2770,12 +3555,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an58",
         "text": "Comment appelle-t-on le style de dessin à grosse tête et petit corps, version mignonne d'un personnage ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Chibi"
@@ -2792,12 +3577,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "an59",
         "text": "Lesquels de ces auteurs sont des mangaka japonais ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Peyo"
@@ -2823,13 +3608,13 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "an60",
         "text": "Quel plat de nouilles en bouillon voit-on ici ?",
         "image": "/quiz/animes/an60.jpg",
+        "seconds": 17,
         "choices": [
           {
             "text": "Un ramen"
@@ -2843,12 +3628,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "an61",
         "text": "Hayao Miyazaki a cofondé le Studio Ghibli.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -2859,12 +3644,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "an62",
         "text": "Lesquelles de ces îles font partie des quatre grandes îles du Japon ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Shikoku"
@@ -2891,12 +3676,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "an64",
         "text": "Quel personnage est un chat-robot venu du futur ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Totoro"
@@ -2919,13 +3704,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           5
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "an65",
         "text": "Quel est ce poisson de bassin, symbole de persévérance au Japon ?",
         "image": "/quiz/animes/an65.jpg",
+        "seconds": 17,
         "choices": [
           {
             "text": "Le saumon"
@@ -2939,12 +3724,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "an66",
         "text": "Lesquelles de ces créatures viennent du folklore japonais ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Tanuki"
@@ -2970,12 +3755,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "an67",
         "text": "Qui a réalisé « Your Name » (2016) ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Hayao Miyazaki"
@@ -2992,12 +3777,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an68",
         "text": "Comment s'appelle cet éventail pliant japonais ?",
+        "seconds": 17,
         "choices": [
           {
             "text": "Un sensu"
@@ -3011,12 +3796,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "an69",
         "text": "Combien de syllabes (mores) compte un haïku classique japonais ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "12"
@@ -3033,12 +3818,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an70",
         "text": "Au Japon, on enlève ses chaussures avant d'entrer dans une maison.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -3049,13 +3834,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "an71",
         "text": "Comment s'appelle ce repas en boîte typiquement japonais ?",
         "image": "/quiz/animes/an71.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Un bento"
@@ -3072,12 +3857,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "an72",
         "text": "Quelle héroïne se nomme Usagi et se transforme en guerrière lunaire ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Sailor Moon"
@@ -3091,12 +3876,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "an73",
         "text": "Quel est le rêve de Naruto Uzumaki ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Devenir Hokage"
@@ -3113,13 +3898,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "an74",
         "text": "Quelle pâtisserie japonaise fourrée de haricots rouges est faite de deux pancakes ?",
         "image": "/quiz/animes/an74.jpg",
+        "seconds": 17,
         "choices": [
           {
             "text": "Le mochi"
@@ -3133,8 +3918,687 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
+        ]
+      },
+      {
+        "id": "an75",
+        "text": "« Pokémon » a été créé par Satoshi Tajiri.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
         ],
-        "seconds": 17
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "an76",
+        "text": "« L'Attaque des Titans » est un manga de Hajime Isayama.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "an77",
+        "text": "« Sailor Moon » a été créé par Naoko Takeuchi.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "an78",
+        "text": "Le Studio Ghibli a été fondé dans les années 1980.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "an79",
+        "text": "Le héros de « Dragon Ball » s'appelle Vegeta.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "an80",
+        "text": "Quel manga suit Tanjiro Kamado, chasseur de démons ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Demon Slayer"
+          },
+          {
+            "text": "Bleach"
+          },
+          {
+            "text": "Black Clover"
+          },
+          {
+            "text": "Fairy Tail"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "an81",
+        "text": "Quel est le nom du lycéen qui trouve le cahier dans « Death Note » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Ryuk"
+          },
+          {
+            "text": "Near"
+          },
+          {
+            "text": "Mello"
+          },
+          {
+            "text": "Light Yagami"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "an82",
+        "text": "Comment s'appelle le héros de « My Hero Academia » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Katsuki Bakugo"
+          },
+          {
+            "text": "Shoto Todoroki"
+          },
+          {
+            "text": "Izuku Midoriya"
+          },
+          {
+            "text": "Tenya Iida"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "an83",
+        "text": "Quel est le nom du renard à neuf queues scellé en Naruto ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Shukaku"
+          },
+          {
+            "text": "Kyūbi"
+          },
+          {
+            "text": "Gyūki"
+          },
+          {
+            "text": "Matatabi"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "an84",
+        "text": "Comment appelle-t-on la transformation dorée de Goku ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Super Saiyan"
+          },
+          {
+            "text": "Ultra Instinct"
+          },
+          {
+            "text": "Kaioken"
+          },
+          {
+            "text": "Mode Sage"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "an85",
+        "text": "Comment s'appelle le chat noir qui accompagne Sailor Moon ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Artemis"
+          },
+          {
+            "text": "Salem"
+          },
+          {
+            "text": "Jiji"
+          },
+          {
+            "text": "Luna"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "an86",
+        "text": "Quel est le héros de « Hunter x Hunter » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Killua Zoldyck"
+          },
+          {
+            "text": "Kurapika"
+          },
+          {
+            "text": "Gon Freecss"
+          },
+          {
+            "text": "Leorio"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "an87",
+        "text": "Quel film de Ghibli (1988) raconte l'histoire de deux orphelins pendant la guerre ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Porco Rosso"
+          },
+          {
+            "text": "Le Tombeau des lucioles"
+          },
+          {
+            "text": "Ponyo"
+          },
+          {
+            "text": "Le Château dans le ciel"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "an88",
+        "text": "Quel réalisateur a signé le thriller d'animation « Perfect Blue » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Satoshi Kon"
+          },
+          {
+            "text": "Mamoru Hosoda"
+          },
+          {
+            "text": "Isao Takahata"
+          },
+          {
+            "text": "Hideaki Anno"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "an89",
+        "text": "Quelle ancienne capitale impériale du Japon est célèbre pour ses temples ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Osaka"
+          },
+          {
+            "text": "Nagoya"
+          },
+          {
+            "text": "Sapporo"
+          },
+          {
+            "text": "Kyoto"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "an90",
+        "text": "Quelle boisson est au cœur de la cérémonie du thé japonaise ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le saké"
+          },
+          {
+            "text": "Le thé noir"
+          },
+          {
+            "text": "Le matcha"
+          },
+          {
+            "text": "Le café"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "an91",
+        "text": "Comment s'appelle le vêtement japonais d'été en coton léger ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le hakama"
+          },
+          {
+            "text": "Le yukata"
+          },
+          {
+            "text": "L'obi"
+          },
+          {
+            "text": "Le geta"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "an92",
+        "text": "Quel jeu de plateau japonais ressemble aux échecs ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le shogi"
+          },
+          {
+            "text": "Le go"
+          },
+          {
+            "text": "Le mahjong"
+          },
+          {
+            "text": "Le hanafuda"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "an93",
+        "text": "Quelle est la monnaie du Japon ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le won"
+          },
+          {
+            "text": "Le yuan"
+          },
+          {
+            "text": "Le baht"
+          },
+          {
+            "text": "Le yen"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "an94",
+        "text": "Quel anime met en scène des adolescents pilotes d'Eva ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Cowboy Bebop"
+          },
+          {
+            "text": "Bleach"
+          },
+          {
+            "text": "Neon Genesis Evangelion"
+          },
+          {
+            "text": "Gundam Seed"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "an95",
+        "text": "En quoi évolue Salamèche ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Dracaufeu"
+          },
+          {
+            "text": "Reptincel"
+          },
+          {
+            "text": "Carabaffe"
+          },
+          {
+            "text": "Herbizarre"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "an96",
+        "text": "Lesquels sont des personnages de « Dragon Ball » ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Krilin"
+          },
+          {
+            "text": "Sasuke"
+          },
+          {
+            "text": "Zoro"
+          },
+          {
+            "text": "Light"
+          },
+          {
+            "text": "Vegeta"
+          },
+          {
+            "text": "Piccolo"
+          }
+        ],
+        "correct": [
+          0,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "an97",
+        "text": "Lesquels sont des personnages de « Naruto » ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Sakura"
+          },
+          {
+            "text": "Sasuke"
+          },
+          {
+            "text": "Kakashi"
+          },
+          {
+            "text": "Ryuk"
+          },
+          {
+            "text": "Vegeta"
+          },
+          {
+            "text": "Zoro"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "multiple": true
+      },
+      {
+        "id": "an98",
+        "text": "Lesquels sont des personnages de « One Piece » ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Sanji"
+          },
+          {
+            "text": "Zoro"
+          },
+          {
+            "text": "Kakashi"
+          },
+          {
+            "text": "Krilin"
+          },
+          {
+            "text": "Nami"
+          },
+          {
+            "text": "Ryuk"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "an99",
+        "text": "Lesquels sont les Pokémon de départ de « Rouge » et « Bleu » ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Carapuce"
+          },
+          {
+            "text": "Salamèche"
+          },
+          {
+            "text": "Mew"
+          },
+          {
+            "text": "Évoli"
+          },
+          {
+            "text": "Bulbizarre"
+          },
+          {
+            "text": "Pikachu"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "an100",
+        "text": "Lesquels sont des animes de robots géants ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Gurren Lagann"
+          },
+          {
+            "text": "Death Note"
+          },
+          {
+            "text": "One Piece"
+          },
+          {
+            "text": "Naruto"
+          },
+          {
+            "text": "Mobile Suit Gundam"
+          },
+          {
+            "text": "Evangelion"
+          }
+        ],
+        "correct": [
+          0,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "an101",
+        "text": "Lesquels sont des vêtements traditionnels japonais ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Le kimono"
+          },
+          {
+            "text": "Le sari"
+          },
+          {
+            "text": "Le qipao"
+          },
+          {
+            "text": "Le hanbok"
+          },
+          {
+            "text": "Le yukata"
+          },
+          {
+            "text": "Le hakama"
+          }
+        ],
+        "correct": [
+          0,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "an102",
+        "text": "Lesquelles de ces villes sont japonaises ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Pékin"
+          },
+          {
+            "text": "Hiroshima"
+          },
+          {
+            "text": "Kyoto"
+          },
+          {
+            "text": "Bangkok"
+          },
+          {
+            "text": "Séoul"
+          },
+          {
+            "text": "Osaka"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "an103",
+        "text": "Lesquelles sont des boissons japonaises ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Le lassi"
+          },
+          {
+            "text": "L'ouzo"
+          },
+          {
+            "text": "Le saké"
+          },
+          {
+            "text": "Le matcha"
+          },
+          {
+            "text": "La ramune"
+          },
+          {
+            "text": "Le maté"
+          }
+        ],
+        "correct": [
+          2,
+          3,
+          4
+        ],
+        "multiple": true
       }
     ]
   },
@@ -3148,6 +4612,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "ad01",
         "text": "Quel duo français a sorti l'album « Homework » en 1997 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Daft Punk"
@@ -3164,12 +4629,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ad02",
         "text": "Lesquels sont des supports pour regarder des films à la maison ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Cassette audio"
@@ -3195,12 +4660,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ad03",
         "text": "Dans quelle décennie le CD audio est-il arrivé dans les magasins ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Années 2000"
@@ -3217,12 +4682,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ad04",
         "text": "Quelle coupe de cheveux, courte devant et longue derrière, était à la mode dans les années 80 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "La coupe au bol"
@@ -3239,12 +4704,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ad05",
         "text": "Quel film de la saga Star Wars contient la révélation « Je suis ton père » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "La Menace fantôme"
@@ -3261,12 +4726,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ad06",
         "text": "Que faisait-on souvent avec un crayon sur une cassette audio ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Rembobiner la bande"
@@ -3283,12 +4748,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ad07",
         "text": "Qui a chanté « Voyage, voyage » en 1986 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Vanessa Paradis"
@@ -3305,12 +4770,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ad08",
         "text": "Lesquelles de ces consoles sont sorties dans les années 90 ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Wii"
@@ -3336,12 +4801,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ad09",
         "text": "Quel est le Pokémon jaune, compagnon de Sacha ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Pikachu"
@@ -3355,12 +4820,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ad10",
         "text": "Quel jeu d'arcade de 1980 met en scène un personnage jaune glouton qui mange des gommes dans un labyrinthe ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Asteroids"
@@ -3377,12 +4842,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ad11",
         "text": "Quelle actrice joue dans « Pretty Woman » (1990) ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Julia Roberts"
@@ -3405,12 +4870,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ad12",
         "text": "Dolly, la brebis clonée, est née dans les années 2000.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -3421,13 +4886,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "ad13",
         "text": "Cet objet est encore le symbole du bouton « Enregistrer ». Quel est-il ?",
         "image": "/quiz/annees-80-90-2000/ad13.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Un CD"
@@ -3444,12 +4909,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ad14",
         "text": "Comment appelait-on la crainte informatique liée au passage à l'an 2000 ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Le virus de l'an 2000"
@@ -3463,12 +4928,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ad15",
         "text": "Lesquels ont percé en France dans les années 80 ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Indochine"
@@ -3494,12 +4959,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ad16",
         "text": "Quelle console de 2006 se jouait avec une télécommande détectant les mouvements ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "La Wii"
@@ -3516,12 +4981,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ad17",
         "text": "En quelle année Disneyland Paris (alors Euro Disney) a-t-il ouvert ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "2001"
@@ -3538,13 +5003,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ad18",
         "text": "Que fallait-il faire pour que ce petit jouet électronique de 1996 « survive » ?",
         "image": "/quiz/annees-80-90-2000/ad18.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le secouer chaque heure"
@@ -3561,12 +5026,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ad19",
         "text": "Lesquels de ces événements ont eu lieu en France dans les années 90 ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Coupe du monde de foot (1998)"
@@ -3592,12 +5057,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ad20",
         "text": "Quel concert caritatif de 1985 a eu lieu à Londres et à Philadelphie ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "We Are the World"
@@ -3620,12 +5085,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ad21",
         "text": "Quel groupe a sorti l'album « Nevermind » en 1991 ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Metallica"
@@ -3639,13 +5104,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ad22",
         "text": "Quel accessoire de gym coloré, à la mode dans les années 80, couvre les jambes ?",
         "image": "/quiz/annees-80-90-2000/ad22.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Des moufles"
@@ -3662,12 +5127,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ad23",
         "text": "Quel acteur joue Marty McFly dans Retour vers le futur ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Matthew Broderick"
@@ -3690,12 +5155,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ad24",
         "text": "Qui joue Amélie Poulain dans le film de 2001 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Audrey Tautou"
@@ -3712,13 +5177,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ad25",
         "text": "Comment appelle-t-on ce type de téléphone portable ?",
         "image": "/quiz/annees-80-90-2000/ad25.png",
+        "seconds": 17,
         "choices": [
           {
             "text": "À clapet"
@@ -3732,12 +5197,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "ad26",
         "text": "Lesquels de ces jeux vidéo sont sortis dans les années 80 ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Minecraft"
@@ -3763,12 +5228,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ad27",
         "text": "Quel jeu télé se tient dans un fort au large de l'île d'Aix depuis 1990 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le Maillon faible"
@@ -3785,12 +5250,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ad28",
         "text": "Comment s'appelle le héros de The Legend of Zelda ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Samus"
@@ -3813,13 +5278,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ad29",
         "text": "Quel format de cassette vidéo a dominé le marché grand public ?",
         "image": "/quiz/annees-80-90-2000/ad29.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "DVD"
@@ -3836,12 +5301,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ad30",
         "text": "Quelle chanson de Los del Río (1996) a lancé une danse planétaire ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Gangnam Style"
@@ -3855,12 +5320,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ad31",
         "text": "Lesquels de ces films ont été réalisés par Steven Spielberg ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "E.T. l'extra-terrestre"
@@ -3886,12 +5351,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ad32",
         "text": "Qui a présenté « Qui veut gagner des millions ? » sur TF1 dès 2000 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Christophe Dechavanne"
@@ -3908,12 +5373,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ad34",
         "text": "En quelle année YouTube est-il né ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "2008"
@@ -3930,12 +5395,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ad35",
         "text": "Lesquels sont des films d'animation Disney des années 90 ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "L'Âge de glace"
@@ -3961,12 +5426,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ad36",
         "text": "En quelle année les pièces et billets en euros ont-ils circulé en France ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "1999"
@@ -3983,12 +5448,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ad37",
         "text": "Que glissait-on dans une cabine téléphonique publique pour payer l'appel ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Une disquette"
@@ -4005,12 +5470,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ad38",
         "text": "Quel titre de Gala a été un tube mondial en 1996 ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Wannabe"
@@ -4024,12 +5489,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ad39",
         "text": "En quelle année Google a-t-il été fondé ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "1998"
@@ -4046,12 +5511,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ad40",
         "text": "Quel baladeur numérique, lancé en 2001 par Apple, a popularisé les fichiers MP3 ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le Walkman"
@@ -4068,12 +5533,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ad41",
         "text": "En quelle année est sorti le premier film du Seigneur des anneaux ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "2005"
@@ -4090,12 +5555,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ad42",
         "text": "Lesquelles de ces monnaies ont été remplacées par l'euro en 2002 ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "La peseta"
@@ -4121,12 +5586,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ad43",
         "text": "La console PlayStation est fabriquée par Nintendo.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -4137,12 +5602,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "ad44",
         "text": "Le DVD est apparu avant le CD audio.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -4153,13 +5618,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "ad45",
         "text": "Quelle console portable à petit écran vert est sortie en 1989 ?",
         "image": "/quiz/annees-80-90-2000/ad45.png",
+        "seconds": 20,
         "choices": [
           {
             "text": "PSP"
@@ -4176,12 +5641,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ad46",
         "text": "Quel groupe français a chanté « L'Aventurier » en 1982 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Indochine"
@@ -4198,12 +5663,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ad47",
         "text": "Qui a chanté « Aïcha » en 1996 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Faudel"
@@ -4220,12 +5685,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ad48",
         "text": "Lesquels de ces sites sont nés dans les années 2000 ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Google"
@@ -4251,13 +5716,13 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ad49",
         "text": "Quel terminal français servait à consulter l'annuaire et les services en ligne ?",
         "image": "/quiz/annees-80-90-2000/ad49.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le fax"
@@ -4274,12 +5739,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ad50",
         "text": "Quel pays a organisé la Coupe du monde de football 2002 avec le Japon ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Les États-Unis"
@@ -4302,12 +5767,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           4
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ad51",
         "text": "Quel animal est Sonic, la mascotte de Sega née en 1991 ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Un hérisson"
@@ -4321,13 +5786,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ad52",
         "text": "Comment appelle-t-on ce type d'appareil photo à pellicule ?",
         "image": "/quiz/annees-80-90-2000/ad52.jpg",
+        "seconds": 17,
         "choices": [
           {
             "text": "Un reflex numérique"
@@ -4341,12 +5806,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "ad53",
         "text": "Lesquels sont des jouets de la fin des années 90 et du début des années 2000 ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Beyblade"
@@ -4372,12 +5837,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ad54",
         "text": "Le mur de Berlin est tombé en 1989.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -4388,12 +5853,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "ad55",
         "text": "Quel album de Michael Jackson, sorti en 1982, est l'un des plus vendus au monde ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Bad"
@@ -4410,13 +5875,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ad56",
         "text": "Combien de petits carrés colorés compte au total un Rubik's Cube 3×3 ?",
         "image": "/quiz/annees-80-90-2000/ad56.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "54"
@@ -4433,12 +5898,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ad57",
         "text": "Quel film de 1995 est le premier long-métrage entièrement en images de synthèse ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le Roi lion"
@@ -4455,12 +5920,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ad58",
         "text": "Lesquels de ces films sont sortis dans les années 80 ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "SOS Fantômes"
@@ -4486,12 +5951,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ad59",
         "text": "Quelle émission de Canal+ parodiait l'actualité avec des marionnettes ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Les Nuls"
@@ -4505,13 +5970,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ad60",
         "text": "Quel petit objet a progressivement remplacé la disquette pour transporter des fichiers ?",
         "image": "/quiz/annees-80-90-2000/ad60.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le fax"
@@ -4528,12 +5993,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ad61",
         "text": "Quel véhicule sert de machine à voyager dans le temps dans Retour vers le futur ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Une DeLorean"
@@ -4547,12 +6012,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ad62",
         "text": "Quelle marque a lancé les baskets « Air Jordan » en 1985 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Reebok"
@@ -4569,12 +6034,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ad63",
         "text": "Lesquels sont des personnages de la série Friends ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Frasier"
@@ -4600,12 +6065,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ad64",
         "text": "De quelle époque viennent les héros des Visiteurs (1993) ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le Moyen Âge"
@@ -4622,12 +6087,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ad65",
         "text": "Quel jeu culte, créé en 1984 par Alexeï Pajitnov, fait tomber des pièces géométriques ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Space Invaders"
@@ -4644,12 +6109,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ad66",
         "text": "Quel phénomène a été observé dans le nord de la France en août 1999 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Une aurore boréale"
@@ -4666,12 +6131,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ad67",
         "text": "Quelle émission de TF1 a fait découvrir les dessins animés japonais aux jeunes Français ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Salut les Musclés"
@@ -4688,12 +6153,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ad69",
         "text": "Lesquels de ces groupes sont britanniques ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Wham!"
@@ -4719,12 +6184,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ad70",
         "text": "Quelle émission de M6 a lancé la télé-réalité en France en 2001 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Koh-Lanta"
@@ -4741,13 +6206,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ad71",
         "text": "Quel appareil des années 80 voit-on ici ?",
         "image": "/quiz/annees-80-90-2000/ad71.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Un lecteur MP3"
@@ -4764,12 +6229,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ad72",
         "text": "Quelle ville a accueilli les Jeux olympiques d'été de 2000 ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Pékin"
@@ -4792,12 +6257,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           5
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ad73",
         "text": "Facebook a été lancé avant YouTube.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -4808,12 +6273,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "ad74",
         "text": "Qui chantait « Like a Virgin » en 1984 ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Whitney Houston"
@@ -4827,12 +6292,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ad75",
         "text": "Lesquels sont des films d'animation Pixar ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le Roi lion"
@@ -4858,12 +6323,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ad76",
         "text": "Quel appareil envoyait une copie de document papier par la ligne téléphonique ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le modem"
@@ -4880,12 +6345,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ad77",
         "text": "Quel joueur a marqué deux buts de la tête en finale de la Coupe du monde 1998 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Zinédine Zidane"
@@ -4902,8 +6367,572 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
+        ]
+      },
+      {
+        "id": "ad78",
+        "text": "Shrek est sorti au cinéma en 2001.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
         ],
-        "seconds": 15
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ad79",
+        "text": "Windows 95 est sorti en 1995.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ad80",
+        "text": "Le Walkman, baladeur à cassettes, a été lancé par Sony.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ad81",
+        "text": "L'iPhone est sorti en 2007.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ad82",
+        "text": "La Coupe du monde de football 1998 a été remportée par le Brésil.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ad83",
+        "text": "Qui a chanté « Billie Jean » en 1983 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Michael Jackson"
+          },
+          {
+            "text": "Prince"
+          },
+          {
+            "text": "Lionel Richie"
+          },
+          {
+            "text": "Stevie Wonder"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ad84",
+        "text": "Quel groupe a chanté « I Want It That Way » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Take That"
+          },
+          {
+            "text": "Westlife"
+          },
+          {
+            "text": "Les 2Be3"
+          },
+          {
+            "text": "Backstreet Boys"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "ad85",
+        "text": "Quel acteur joue Jack Dawson dans « Titanic » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Brad Pitt"
+          },
+          {
+            "text": "Matt Damon"
+          },
+          {
+            "text": "Leonardo DiCaprio"
+          },
+          {
+            "text": "Tom Cruise"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "ad86",
+        "text": "Quelle famille jaune est apparue en série télé en 1989 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Les Pierrafeu"
+          },
+          {
+            "text": "Les Simpson"
+          },
+          {
+            "text": "Les Griffin"
+          },
+          {
+            "text": "Les Jetson"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ad87",
+        "text": "Qui a réalisé « Pulp Fiction » (1994) ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Quentin Tarantino"
+          },
+          {
+            "text": "Martin Scorsese"
+          },
+          {
+            "text": "David Fincher"
+          },
+          {
+            "text": "Oliver Stone"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ad88",
+        "text": "Quel logiciel de messagerie instantanée était très populaire dans les années 2000 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "WhatsApp"
+          },
+          {
+            "text": "Snapchat"
+          },
+          {
+            "text": "Telegram"
+          },
+          {
+            "text": "MSN Messenger"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "ad89",
+        "text": "Quelle console Sony est sortie en 2000 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "La Xbox"
+          },
+          {
+            "text": "La GameCube"
+          },
+          {
+            "text": "La PlayStation 2"
+          },
+          {
+            "text": "La Dreamcast"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "ad90",
+        "text": "Quelle console Microsoft est sortie en 2001 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "La Wii"
+          },
+          {
+            "text": "La Xbox"
+          },
+          {
+            "text": "La PSP"
+          },
+          {
+            "text": "La Dreamcast"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ad91",
+        "text": "Qui a chanté « ...Baby One More Time » en 1998 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Britney Spears"
+          },
+          {
+            "text": "Christina Aguilera"
+          },
+          {
+            "text": "Shakira"
+          },
+          {
+            "text": "Mariah Carey"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ad92",
+        "text": "Quelle série suit des maîtres-nageurs sur les plages californiennes ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Santa Barbara"
+          },
+          {
+            "text": "Beverly Hills"
+          },
+          {
+            "text": "Dallas"
+          },
+          {
+            "text": "Alerte à Malibu"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "ad93",
+        "text": "Quel film de 1999 a pour héros le hacker Neo ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Blade"
+          },
+          {
+            "text": "Existenz"
+          },
+          {
+            "text": "Matrix"
+          },
+          {
+            "text": "Dark City"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "ad94",
+        "text": "Quel pays a remporté la Coupe du monde de football 2006 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "La France"
+          },
+          {
+            "text": "L'Italie"
+          },
+          {
+            "text": "L'Allemagne"
+          },
+          {
+            "text": "Le Brésil"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ad95",
+        "text": "Qui a réalisé et joué dans « Bienvenue chez les Ch'tis » (2008) ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Dany Boon"
+          },
+          {
+            "text": "Kad Merad"
+          },
+          {
+            "text": "Gad Elmaleh"
+          },
+          {
+            "text": "Jamel Debbouze"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ad96",
+        "text": "Quel groupe a chanté « Dragostea Din Tei » en 2003 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Aqua"
+          },
+          {
+            "text": "Vengaboys"
+          },
+          {
+            "text": "Eiffel 65"
+          },
+          {
+            "text": "O-Zone"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "ad97",
+        "text": "Lesquels sont des albums de Michael Jackson ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Purple Rain"
+          },
+          {
+            "text": "Like a Virgin"
+          },
+          {
+            "text": "Bad"
+          },
+          {
+            "text": "Dangerous"
+          },
+          {
+            "text": "Thriller"
+          },
+          {
+            "text": "Nevermind"
+          }
+        ],
+        "correct": [
+          2,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ad98",
+        "text": "Lesquelles sont sorties dans les années 2000 ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "La Xbox"
+          },
+          {
+            "text": "La Mega Drive"
+          },
+          {
+            "text": "La GameCube"
+          },
+          {
+            "text": "La PlayStation 2"
+          },
+          {
+            "text": "L'Atari 2600"
+          },
+          {
+            "text": "La Super Nintendo"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ad99",
+        "text": "Lesquelles de ces séries ont débuté dans les années 90 ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Miami Vice"
+          },
+          {
+            "text": "Urgences"
+          },
+          {
+            "text": "Dallas"
+          },
+          {
+            "text": "Game of Thrones"
+          },
+          {
+            "text": "X-Files"
+          },
+          {
+            "text": "Buffy contre les vampires"
+          }
+        ],
+        "correct": [
+          1,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ad100",
+        "text": "Lesquels sont sortis au cinéma dans les années 2000 ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Titanic"
+          },
+          {
+            "text": "Shrek"
+          },
+          {
+            "text": "Le Seigneur des anneaux"
+          },
+          {
+            "text": "Jurassic Park"
+          },
+          {
+            "text": "Retour vers le futur"
+          },
+          {
+            "text": "Gladiator"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ad101",
+        "text": "Lesquels étaient diffusés dans le Club Dorothée ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Scooby-Doo"
+          },
+          {
+            "text": "Les Chevaliers du Zodiaque"
+          },
+          {
+            "text": "Bob l'éponge"
+          },
+          {
+            "text": "Nicky Larson"
+          },
+          {
+            "text": "Les Simpson"
+          },
+          {
+            "text": "Dragon Ball"
+          }
+        ],
+        "correct": [
+          1,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ad102",
+        "text": "Quel groupe a chanté « Wonderwall » en 1995 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Blur"
+          },
+          {
+            "text": "Oasis"
+          },
+          {
+            "text": "Pulp"
+          },
+          {
+            "text": "Radiohead"
+          }
+        ],
+        "correct": [
+          1
+        ]
       }
     ]
   },
@@ -4917,6 +6946,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "ap01",
         "text": "La Joconde est exposée au musée du Louvre.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -4927,13 +6957,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "ap02",
         "text": "Comment s'appelle cet objet sur lequel le peintre mélange ses couleurs ?",
         "image": "/quiz/art-peinture/ap02.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Un tableau"
@@ -4950,12 +6980,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ap03",
         "text": "Lesquelles de ces couleurs sont des couleurs secondaires ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Vert"
@@ -4981,12 +7011,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ap04",
         "text": "Qui a peint « La Joconde » ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Raphaël"
@@ -5000,12 +7030,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ap05",
         "text": "Quel peintre a réalisé « La Nuit étoilée » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Vincent van Gogh"
@@ -5022,12 +7052,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ap07",
         "text": "Pablo Picasso est né en France.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -5038,12 +7068,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "ap08",
         "text": "Lesquels de ces peintres sont impressionnistes ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Salvador Dalí"
@@ -5069,12 +7099,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ap09",
         "text": "Qui a sculpté « Le Penseur » ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Camille Claudel"
@@ -5088,12 +7118,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ap10",
         "text": "Quelle couleur obtient-on en mélangeant le jaune et le bleu ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Vert"
@@ -5110,12 +7140,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ap11",
         "text": "Quel peintre a réalisé la série des « Nymphéas » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Camille Pissarro"
@@ -5132,12 +7162,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ap12",
         "text": "Qui a peint le plafond de la chapelle Sixtine ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Raphaël"
@@ -5154,12 +7184,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ap13",
         "text": "Quelle couleur obtient-on en mélangeant le rouge et le blanc ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Violet"
@@ -5176,12 +7206,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ap14",
         "text": "Vincent van Gogh était un peintre néerlandais.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -5192,12 +7222,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "ap15",
         "text": "Lesquels de ces artistes sont des sculpteurs ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Alberto Giacometti"
@@ -5223,12 +7253,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ap16",
         "text": "Quelle est la couleur complémentaire du rouge ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "L'orange"
@@ -5245,12 +7275,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ap17",
         "text": "Quel mouvement de Picasso et Braque décompose les objets en formes géométriques ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le baroque"
@@ -5267,12 +7297,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ap18",
         "text": "Quel musée parisien est installé dans une ancienne gare ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le musée d'Orsay"
@@ -5289,12 +7319,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ap19",
         "text": "Quelle technique forme l'image avec de petits points de couleur pure ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le collage"
@@ -5311,12 +7341,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ap20",
         "text": "Qui a peint « Guernica » ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Pablo Picasso"
@@ -5330,12 +7360,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ap21",
         "text": "Lesquels de ces tableaux sont de Léonard de Vinci ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "La Joconde"
@@ -5361,12 +7391,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           2
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ap22",
         "text": "Quel peintre surréaliste est célèbre pour ses « montres molles » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "René Magritte"
@@ -5383,12 +7413,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ap23",
         "text": "Dans quelle ville se trouve la galerie des Offices ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Venise"
@@ -5405,13 +7435,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ap24",
         "text": "Quel peintre néerlandais est célèbre pour ce style : lignes noires et aplats de couleurs primaires ?",
         "image": "/quiz/art-peinture/ap24.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Rembrandt"
@@ -5428,12 +7458,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ap25",
         "text": "En peinture, le vert est une couleur primaire.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -5444,12 +7474,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "ap26",
         "text": "Lesquels de ces artistes sont espagnols ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Pablo Picasso"
@@ -5475,12 +7505,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ap27",
         "text": "Comment appelle-t-on le portrait qu'un artiste fait de lui-même ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Une silhouette"
@@ -5497,13 +7527,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ap28",
         "text": "Quel mouvement doit son nom à ce tableau de Monet ?",
         "image": "/quiz/art-peinture/ap28.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "L'impressionnisme"
@@ -5520,12 +7550,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ap29",
         "text": "Quel peintre a cofondé le cubisme avec Pablo Picasso ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Marc Chagall"
@@ -5542,13 +7572,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ap30",
         "text": "Cet arc en pointe est typique de quel style d'architecture ?",
         "image": "/quiz/art-peinture/ap30.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le baroque"
@@ -5565,12 +7595,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ap31",
         "text": "Quelle technique utilise des pigments dilués dans l'eau sur du papier ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "La fresque"
@@ -5584,12 +7614,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ap32",
         "text": "Lesquels de ces musées se trouvent à Paris ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Les Offices"
@@ -5615,12 +7645,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ap33",
         "text": "Quel peintre norvégien a réalisé « Le Cri » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Gustav Klimt"
@@ -5637,13 +7667,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ap34",
         "text": "Cet arc en demi-cercle est typique de quel style médiéval ?",
         "image": "/quiz/art-peinture/ap34.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le gothique"
@@ -5660,12 +7690,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ap35",
         "text": "Comment appelle-t-on un tableau représentant des fruits, des fleurs ou des objets ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Un portrait"
@@ -5682,12 +7712,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ap36",
         "text": "Quel sculpteur français a conçu la statue de la Liberté ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Gustave Eiffel"
@@ -5701,12 +7731,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ap37",
         "text": "Lesquels de ces monuments se trouvent à Rome ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le Panthéon"
@@ -5732,13 +7762,13 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ap38",
         "text": "Quel ordre grec est reconnaissable à ses deux grandes volutes en haut des colonnes ?",
         "image": "/quiz/art-peinture/ap38.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "L'ordre toscan"
@@ -5755,12 +7785,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ap39",
         "text": "Quel peintre a réalisé « La Naissance de Vénus » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Sandro Botticelli"
@@ -5777,12 +7807,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ap40",
         "text": "Que représente « La Cène » de Léonard de Vinci ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le Jugement dernier"
@@ -5799,13 +7829,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ap41",
         "text": "Quelle technique donne l'illusion de profondeur grâce à des lignes qui convergent ?",
         "image": "/quiz/art-peinture/ap41.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "La fresque"
@@ -5822,12 +7852,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ap42",
         "text": "Quel artiste a popularisé les boîtes de soupe Campbell's ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Andy Warhol"
@@ -5841,12 +7871,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ap43",
         "text": "Lesquels de ces peintres sont néerlandais ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Sandro Botticelli"
@@ -5872,12 +7902,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ap44",
         "text": "Dans quelle matière est sculptée la Vénus de Milo ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le bois"
@@ -5894,13 +7924,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ap45",
         "text": "Comment appelle-t-on ce fort contraste entre ombre et lumière, cher à Caravage et Rembrandt ?",
         "image": "/quiz/art-peinture/ap45.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le clair-obscur"
@@ -5917,12 +7947,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ap46",
         "text": "Quel peintre a réalisé « La Jeune Fille à la perle » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Johannes Vermeer"
@@ -5939,12 +7969,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ap47",
         "text": "Quel architecte a dessiné la pyramide de verre du Louvre ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Le Corbusier"
@@ -5958,12 +7988,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ap49",
         "text": "Quel mouvement, né en 1905, doit son nom aux « fauves » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le cubisme"
@@ -5980,12 +8010,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ap50",
         "text": "Lesquelles de ces techniques utilisent de la peinture ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "La peinture à l'huile"
@@ -6011,12 +8041,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ap51",
         "text": "La statue de la Liberté a été offerte aux États-Unis par la France.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -6027,13 +8057,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "ap52",
         "text": "Comment appelle-t-on une œuvre composée de trois panneaux, comme ici ?",
         "image": "/quiz/art-peinture/ap52.jpg",
+        "seconds": 17,
         "choices": [
           {
             "text": "Un triptyque"
@@ -6047,12 +8077,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "ap53",
         "text": "En quelle année la tour Eiffel a-t-elle été achevée ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "1889"
@@ -6069,12 +8099,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ap54",
         "text": "Quelle artiste mexicaine est célèbre pour ses autoportraits ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Frida Kahlo"
@@ -6091,12 +8121,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ap55",
         "text": "Lesquels de ces mouvements sont apparus au XXe siècle ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le pop art"
@@ -6122,13 +8152,13 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ap56",
         "text": "Quel art assemble de petits cubes de pierre ou de verre collés sur un support ?",
         "image": "/quiz/art-peinture/ap56.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "La gravure"
@@ -6145,12 +8175,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ap57",
         "text": "Quel musée d'Amsterdam abrite « La Ronde de nuit » de Rembrandt ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le musée Van Gogh"
@@ -6167,12 +8197,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ap58",
         "text": "Quel peintre a réalisé « La Liberté guidant le peuple » ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Eugène Delacroix"
@@ -6186,13 +8216,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ap59",
         "text": "Ce panneau de verre coloré, serti de plomb, orne les cathédrales : c'est un…",
         "image": "/quiz/art-peinture/ap59.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Tapisserie"
@@ -6209,12 +8239,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ap60",
         "text": "Quel architecte a conçu la Sagrada Família, à Barcelone ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Oscar Niemeyer"
@@ -6231,12 +8261,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ap61",
         "text": "Lesquels de ces monuments se trouvent en France ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Notre-Dame de Paris"
@@ -6262,12 +8292,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ap62",
         "text": "Dans quelle ville indienne se trouve le Taj Mahal ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Jaipur"
@@ -6284,13 +8314,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ap63",
         "text": "Comment appelle-t-on cette voûte arrondie qui couronne certains bâtiments ?",
         "image": "/quiz/art-peinture/ap63.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Un clocher"
@@ -6307,12 +8337,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ap64",
         "text": "Que sont les gargouilles des cathédrales gothiques ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Des clochers"
@@ -6326,12 +8356,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ap65",
         "text": "Quel peintre a réalisé « Le Radeau de la Méduse » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Édouard Manet"
@@ -6348,12 +8378,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ap66",
         "text": "Quel outil le sculpteur utilise-t-il pour tailler la pierre ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Un ciseau de sculpteur"
@@ -6370,12 +8400,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ap67",
         "text": "Lesquels de ces peintres sont surréalistes ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Georges Seurat"
@@ -6401,12 +8431,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ap68",
         "text": "Quel peintre autrichien a peint « Le Baiser » aux ors étincelants ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Gustav Klimt"
@@ -6423,12 +8453,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ap69",
         "text": "Quel peintre a réalisé « Le Sacre de Napoléon » ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Jean-Auguste Ingres"
@@ -6442,12 +8472,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ap70",
         "text": "Lesquelles de ces paires de couleurs sont complémentaires ?",
+        "seconds": 30,
         "choices": [
           {
             "text": "Bleu et vert"
@@ -6473,12 +8503,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 30
+        "multiple": true
       },
       {
         "id": "ap71",
         "text": "Quel peintre belge est célèbre pour « Ceci n'est pas une pipe » ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Paul Delvaux"
@@ -6501,12 +8531,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ap72",
         "text": "Lesquels de ces matériaux servent aux sculpteurs ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "La gouache"
@@ -6532,12 +8562,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ap73",
         "text": "Quel peintre a réalisé « Le Bal du moulin de la Galette » ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Édouard Manet"
@@ -6560,12 +8590,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           5
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ap74",
         "text": "Dans la roue traditionnelle du peintre, quelles sont les couleurs primaires ?",
+        "seconds": 30,
         "choices": [
           {
             "text": "Bleu"
@@ -6591,12 +8621,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           5
         ],
-        "multiple": true,
-        "seconds": 30
+        "multiple": true
       },
       {
         "id": "ap75",
         "text": "Quel peintre baroque a réalisé « Les Ménines » ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "José de Ribera"
@@ -6619,8 +8649,643 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           4
+        ]
+      },
+      {
+        "id": "ap76",
+        "text": "Johannes Vermeer est un peintre italien.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
         ],
-        "seconds": 20
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ap77",
+        "text": "Rembrandt est un peintre français.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ap78",
+        "text": "Michel-Ange a sculpté le « David » de Florence.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ap79",
+        "text": "Andy Warhol est une figure majeure du pop art.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ap80",
+        "text": "Le Colisée se trouve à Athènes.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ap81",
+        "text": "Qui a peint « Le Déjeuner sur l'herbe » (1863) ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Édouard Manet"
+          },
+          {
+            "text": "Claude Monet"
+          },
+          {
+            "text": "Gustave Courbet"
+          },
+          {
+            "text": "Edgar Degas"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ap82",
+        "text": "Quel peintre est célèbre pour ses danseuses de l'Opéra ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Auguste Renoir"
+          },
+          {
+            "text": "Paul Cézanne"
+          },
+          {
+            "text": "Camille Pissarro"
+          },
+          {
+            "text": "Edgar Degas"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "ap83",
+        "text": "Qui a peint « Le Jardin des délices » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Pieter Bruegel"
+          },
+          {
+            "text": "Jan van Eyck"
+          },
+          {
+            "text": "Jérôme Bosch"
+          },
+          {
+            "text": "Albrecht Dürer"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "ap84",
+        "text": "Quel peintre a souvent représenté la montagne Sainte-Victoire ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Paul Gauguin"
+          },
+          {
+            "text": "Paul Cézanne"
+          },
+          {
+            "text": "Georges Seurat"
+          },
+          {
+            "text": "Henri Matisse"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ap85",
+        "text": "Quel peintre est parti vivre à Tahiti ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Paul Gauguin"
+          },
+          {
+            "text": "Paul Cézanne"
+          },
+          {
+            "text": "Édouard Manet"
+          },
+          {
+            "text": "Henri Rousseau"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ap86",
+        "text": "Qui a peint « Un dimanche après-midi à l'île de la Grande Jatte » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Paul Signac"
+          },
+          {
+            "text": "Claude Monet"
+          },
+          {
+            "text": "Camille Pissarro"
+          },
+          {
+            "text": "Georges Seurat"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "ap87",
+        "text": "Quel artiste est célèbre pour ses affiches du Moulin Rouge ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Alphonse Mucha"
+          },
+          {
+            "text": "Jules Chéret"
+          },
+          {
+            "text": "Henri de Toulouse-Lautrec"
+          },
+          {
+            "text": "Édouard Vuillard"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "ap88",
+        "text": "Quel peintre russe est un pionnier de l'art abstrait ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Kazimir Malevitch"
+          },
+          {
+            "text": "Vassily Kandinsky"
+          },
+          {
+            "text": "Marc Chagall"
+          },
+          {
+            "text": "Ilya Répine"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ap89",
+        "text": "Quel architecte a conçu le musée Guggenheim de Bilbao ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Frank Gehry"
+          },
+          {
+            "text": "Norman Foster"
+          },
+          {
+            "text": "Renzo Piano"
+          },
+          {
+            "text": "Zaha Hadid"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ap90",
+        "text": "Dans quelle ville se trouve le musée du Prado ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Barcelone"
+          },
+          {
+            "text": "Séville"
+          },
+          {
+            "text": "Lisbonne"
+          },
+          {
+            "text": "Madrid"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "ap91",
+        "text": "Comment appelle-t-on la peinture réalisée sur un enduit mural frais ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "La gouache"
+          },
+          {
+            "text": "Le pastel"
+          },
+          {
+            "text": "La fresque"
+          },
+          {
+            "text": "Le fusain"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "ap92",
+        "text": "Quel peintre américain est célèbre pour ses « drippings » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Mark Rothko"
+          },
+          {
+            "text": "Jackson Pollock"
+          },
+          {
+            "text": "Willem de Kooning"
+          },
+          {
+            "text": "Edward Hopper"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ap93",
+        "text": "Quel artiste a exposé un urinoir intitulé « Fontaine » en 1917 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Marcel Duchamp"
+          },
+          {
+            "text": "Man Ray"
+          },
+          {
+            "text": "Max Ernst"
+          },
+          {
+            "text": "Jean Arp"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ap94",
+        "text": "Quel peintre a traversé une « période bleue » au début du XXe siècle ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Henri Matisse"
+          },
+          {
+            "text": "Amedeo Modigliani"
+          },
+          {
+            "text": "Marc Chagall"
+          },
+          {
+            "text": "Pablo Picasso"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "ap95",
+        "text": "Lesquels sont des peintres de la Renaissance italienne ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Sandro Botticelli"
+          },
+          {
+            "text": "Claude Monet"
+          },
+          {
+            "text": "Francisco de Goya"
+          },
+          {
+            "text": "Titien"
+          },
+          {
+            "text": "Salvador Dalí"
+          },
+          {
+            "text": "Raphaël"
+          }
+        ],
+        "correct": [
+          0,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ap96",
+        "text": "Lesquels sont des peintres post-impressionnistes ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Salvador Dalí"
+          },
+          {
+            "text": "Georges Seurat"
+          },
+          {
+            "text": "Gustave Courbet"
+          },
+          {
+            "text": "Paul Cézanne"
+          },
+          {
+            "text": "Paul Gauguin"
+          },
+          {
+            "text": "Andy Warhol"
+          }
+        ],
+        "correct": [
+          1,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ap97",
+        "text": "Lesquels sont des artistes du pop art ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Auguste Rodin"
+          },
+          {
+            "text": "Claude Monet"
+          },
+          {
+            "text": "Andy Warhol"
+          },
+          {
+            "text": "Roy Lichtenstein"
+          },
+          {
+            "text": "Claes Oldenburg"
+          },
+          {
+            "text": "Sandro Botticelli"
+          }
+        ],
+        "correct": [
+          2,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ap98",
+        "text": "Lesquels sont des musées ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Les Offices"
+          },
+          {
+            "text": "L'Alhambra"
+          },
+          {
+            "text": "Le Prado"
+          },
+          {
+            "text": "Le Colisée"
+          },
+          {
+            "text": "L'Ermitage"
+          },
+          {
+            "text": "Le Panthéon"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ap99",
+        "text": "Lesquels sont des peintres français ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Eugène Delacroix"
+          },
+          {
+            "text": "Gustave Courbet"
+          },
+          {
+            "text": "Ingres"
+          },
+          {
+            "text": "Rubens"
+          },
+          {
+            "text": "Francisco de Goya"
+          },
+          {
+            "text": "Johannes Vermeer"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ap100",
+        "text": "Lesquelles sont des œuvres de Picasso ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Les Demoiselles d'Avignon"
+          },
+          {
+            "text": "Le Baiser"
+          },
+          {
+            "text": "La Nuit étoilée"
+          },
+          {
+            "text": "Le Rêve"
+          },
+          {
+            "text": "Le Cri"
+          },
+          {
+            "text": "Guernica"
+          }
+        ],
+        "correct": [
+          0,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ap101",
+        "text": "Lesquels sont des architectes ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Le Corbusier"
+          },
+          {
+            "text": "Antoni Gaudí"
+          },
+          {
+            "text": "Auguste Rodin"
+          },
+          {
+            "text": "Frank Gehry"
+          },
+          {
+            "text": "Claude Monet"
+          },
+          {
+            "text": "Salvador Dalí"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ap102",
+        "text": "Lesquels sont des outils de sculpteur ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "La palette"
+          },
+          {
+            "text": "Le chevalet"
+          },
+          {
+            "text": "Le pinceau"
+          },
+          {
+            "text": "Le maillet"
+          },
+          {
+            "text": "Le ciseau"
+          },
+          {
+            "text": "La gouge"
+          }
+        ],
+        "correct": [
+          3,
+          4,
+          5
+        ],
+        "multiple": true
       }
     ]
   },
@@ -6634,6 +9299,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "ch01",
         "text": "Combien de dents compte un adulte, dents de sagesse comprises ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "36"
@@ -6650,12 +9316,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ch02",
         "text": "Lesquels de ces organes font partie de l'appareil urinaire ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Les uretères"
@@ -6681,12 +9347,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ch03",
         "text": "Quelle molécule a la forme d'une double hélice ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "L'insuline"
@@ -6703,12 +9369,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ch04",
         "text": "Comment s'appelle le pigment qui colore la peau et les cheveux ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "La mélanine"
@@ -6725,12 +9391,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ch05",
         "text": "Quel est le plus gros organe interne du corps humain, situé en haut à droite de l'abdomen ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Les reins"
@@ -6747,12 +9413,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ch06",
         "text": "Où se trouvent principalement les papilles gustatives ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Dans l'oreille"
@@ -6766,12 +9432,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ch07",
         "text": "L'être humain n'utilise que 10 % de son cerveau.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -6782,12 +9448,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "ch08",
         "text": "Lesquels de ces liquides participent à la digestion ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le suc gastrique"
@@ -6813,12 +9479,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ch09",
         "text": "Quelle glande du cou a la forme d'un papillon ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Le thymus"
@@ -6832,12 +9498,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ch11",
         "text": "Quel est le constituant principal du corps humain, en masse ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "L'eau"
@@ -6854,12 +9520,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ch12",
         "text": "Quels organes comprennent l'intestin grêle et le côlon ?",
+        "seconds": 17,
         "choices": [
           {
             "text": "Les intestins"
@@ -6873,12 +9539,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "ch13",
         "text": "Les ongles sont faits de kératine, comme les cheveux.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -6889,12 +9555,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "ch14",
         "text": "Lesquels de ces organes existent en double chez la plupart des gens ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Les poumons"
@@ -6919,12 +9585,12 @@ export const GENERATED_THEMES: Theme[] = [
           0,
           2
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ch15",
         "text": "Les globules rouges transportent l'oxygène dans le sang.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -6935,12 +9601,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "ch16",
         "text": "Quel os relie la colonne vertébrale aux fémurs, à la base du tronc ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le crâne"
@@ -6957,12 +9623,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ch17",
         "text": "Comment appelle-t-on les vaisseaux qui ramènent le sang vers le cœur ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Les veines"
@@ -6976,12 +9642,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ch18",
         "text": "Lesquelles de ces parties font partie de l'œil ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "La cochlée"
@@ -7007,12 +9673,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ch19",
         "text": "Comment s'appelle l'os rond à l'avant du genou ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Le péroné"
@@ -7026,12 +9692,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ch21",
         "text": "Combien d'os compte en général le squelette d'un adulte ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "206"
@@ -7048,12 +9714,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ch22",
         "text": "Le système ABO distingue quatre groupes sanguins : A, B, AB et O.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -7064,12 +9730,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "ch23",
         "text": "Comment s'appelle le trou noir au centre de l'œil, qui laisse passer la lumière ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "L'iris"
@@ -7086,12 +9752,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ch24",
         "text": "Quel nutriment est la principale source d'énergie rapide du corps ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Les glucides"
@@ -7108,12 +9774,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ch25",
         "text": "Lesquels de ces nutriments apportent de l'énergie (des calories) ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Les protéines"
@@ -7139,12 +9805,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ch26",
         "text": "Combien de chromosomes compte une cellule humaine (hors cellules reproductrices) ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "64"
@@ -7161,12 +9827,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ch27",
         "text": "Quelle partie du squelette protège le cerveau ?",
+        "seconds": 17,
         "choices": [
           {
             "text": "Le bassin"
@@ -7180,12 +9846,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "ch28",
         "text": "Quelle quantité de sang un adulte possède-t-il environ ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "1 litre"
@@ -7208,12 +9874,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ch29",
         "text": "Lesquels de ces éléments sont des muscles ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le fémur"
@@ -7239,12 +9905,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ch30",
         "text": "Combien de vertèbres cervicales (dans le cou) l'être humain compte-t-il ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "12"
@@ -7261,12 +9927,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ch31",
         "text": "Comment s'appelle la partie colorée de l'œil, qui entoure la pupille ?",
+        "seconds": 17,
         "choices": [
           {
             "text": "La cornée"
@@ -7280,12 +9946,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "ch32",
         "text": "Le sang qui circule dans nos veines est bleu.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -7296,12 +9962,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "ch33",
         "text": "Comment appelle-t-on les dents pointues qui servent à déchirer les aliments ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Les molaires"
@@ -7318,12 +9984,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ch34",
         "text": "Quel gaz absorbons-nous en respirant pour que nos cellules produisent de l'énergie ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le gaz carbonique"
@@ -7340,12 +10006,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ch35",
         "text": "Lesquels de ces os font partie de la cage thoracique ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le tibia"
@@ -7364,12 +10030,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           2
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ch36",
         "text": "Comment s'appelle le tube qui relie la bouche à l'estomac ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "L'œsophage"
@@ -7386,12 +10052,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ch37",
         "text": "Comment s'appelle l'os du bras, entre l'épaule et le coude ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "L'humérus"
@@ -7408,12 +10074,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ch38",
         "text": "Dans quelle partie du corps se trouve la cochlée ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "L'oreille"
@@ -7430,12 +10096,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ch39",
         "text": "Quelle est la plus grosse artère du corps ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "L'aorte"
@@ -7458,12 +10124,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ch40",
         "text": "Lesquels de ces types de dents existent chez l'humain ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Les prémolaires"
@@ -7490,12 +10156,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ch41",
         "text": "Quelle vitamine notre peau fabrique-t-elle grâce au soleil ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "La vitamine B12"
@@ -7512,12 +10178,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ch42",
         "text": "Quel os de la jambe est situé sous le genou, à l'avant du mollet ?",
+        "seconds": 17,
         "choices": [
           {
             "text": "Le fémur"
@@ -7531,12 +10197,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "ch43",
         "text": "Quelle partie transparente de l'œil forme sa « vitre » à l'avant ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "La cornée"
@@ -7553,12 +10219,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ch44",
         "text": "Quels os forment la cage thoracique qui protège le cœur et les poumons ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Les clavicules"
@@ -7575,12 +10241,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ch45",
         "text": "Quelle partie du cerveau gère surtout l'équilibre et la coordination ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Le cervelet"
@@ -7594,12 +10260,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ch46",
         "text": "Lesquels de ces osselets se trouvent dans l'oreille ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "La rotule"
@@ -7625,12 +10291,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ch47",
         "text": "Quel est le rôle principal des globules blancs ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Digérer les aliments"
@@ -7647,12 +10313,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ch48",
         "text": "Quel organe pompe le sang dans tout le corps ?",
+        "seconds": 17,
         "choices": [
           {
             "text": "Les poumons"
@@ -7666,12 +10332,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "ch49",
         "text": "Combien de cavités (chambres) compte le cœur humain ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "6"
@@ -7688,12 +10354,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ch50",
         "text": "Lesquels font partie du système nerveux ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Les tendons"
@@ -7712,12 +10378,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           2
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ch51",
         "text": "Combien de paires de côtes le thorax humain compte-t-il en général ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "10"
@@ -7734,12 +10400,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ch53",
         "text": "Quel organe fabrique l'insuline ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "L'estomac"
@@ -7762,12 +10428,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ch54",
         "text": "Quels organes filtrent le sang et fabriquent l'urine ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Le pancréas"
@@ -7781,12 +10447,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ch55",
         "text": "Quels os relient le sternum aux épaules ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Les côtes"
@@ -7803,12 +10469,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ch56",
         "text": "Quels tissus relient les muscles aux os ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Les ligaments"
@@ -7822,12 +10488,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ch57",
         "text": "Lesquels de ces éléments sont des minéraux utiles au corps ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le calcium"
@@ -7853,12 +10519,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ch58",
         "text": "Quel métal contenu dans l'hémoglobine donne au sang sa couleur rouge ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Le cuivre"
@@ -7872,12 +10538,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ch59",
         "text": "Quel organe en forme de poche digère les aliments grâce à l'acide gastrique ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le pancréas"
@@ -7894,12 +10560,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ch60",
         "text": "Quelles cellules transmettent les messages dans le système nerveux ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Les globules rouges"
@@ -7913,12 +10579,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ch61",
         "text": "Lesquels de ces os se trouvent dans la jambe, sous le genou ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le radius"
@@ -7937,12 +10603,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ch62",
         "text": "Quel est le plus petit os du corps humain ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le coccyx"
@@ -7959,12 +10625,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ch63",
         "text": "Quel est le plus long os du corps humain ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le radius"
@@ -7981,12 +10647,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ch64",
         "text": "Quel organe absorbe l'essentiel des nutriments des aliments ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "L'intestin grêle"
@@ -8003,12 +10669,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ch65",
         "text": "Quel muscle sépare le thorax de l'abdomen et aide à respirer ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Le diaphragme"
@@ -8022,12 +10688,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ch67",
         "text": "Quelle est la température normale du corps humain, environ ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "37 °C"
@@ -8044,12 +10710,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ch68",
         "text": "Lesquels de ces aliments sont riches en protéines ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Les lentilles"
@@ -8075,12 +10741,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ch69",
         "text": "Quel nutriment sert surtout à construire et réparer les muscles ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Les protéines"
@@ -8094,12 +10760,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ch71",
         "text": "Lequel de ces os se trouve dans l'avant-bras ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "La clavicule"
@@ -8122,12 +10788,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ch72",
         "text": "Lesquels de ces éléments sont des composants du sang ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le plasma"
@@ -8154,12 +10820,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ch73",
         "text": "Quel est le plus grand organe du corps humain ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Les poumons"
@@ -8176,12 +10842,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ch74",
         "text": "Quels organes permettent de respirer et d'échanger l'oxygène avec le sang ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Les poumons"
@@ -8198,12 +10864,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ch75",
         "text": "Le cœur humain adulte a à peu près la taille d'un poing fermé.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -8214,8 +10880,718 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
+        ]
+      },
+      {
+        "id": "ch76",
+        "text": "Le foie est capable de se régénérer en partie.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
         ],
-        "seconds": 10
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ch77",
+        "text": "Un nouveau-né a plus d'os qu'un adulte.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ch78",
+        "text": "L'insuline est fabriquée par le foie.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ch79",
+        "text": "La salive commence la digestion des aliments.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ch80",
+        "text": "Le cœur est un muscle.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ch81",
+        "text": "Quel organe fabrique la bile ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le foie"
+          },
+          {
+            "text": "Le pancréas"
+          },
+          {
+            "text": "L'estomac"
+          },
+          {
+            "text": "La rate"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ch82",
+        "text": "Quel est le plus grand muscle du corps humain ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le biceps"
+          },
+          {
+            "text": "Le quadriceps"
+          },
+          {
+            "text": "Le deltoïde"
+          },
+          {
+            "text": "Le grand fessier"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "ch83",
+        "text": "Comment s'appelle l'os de la mâchoire inférieure ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le maxillaire"
+          },
+          {
+            "text": "L'os frontal"
+          },
+          {
+            "text": "La mandibule"
+          },
+          {
+            "text": "L'occipital"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "ch84",
+        "text": "Quelle vitamine prévient le scorbut ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "La vitamine A"
+          },
+          {
+            "text": "La vitamine C"
+          },
+          {
+            "text": "La vitamine D"
+          },
+          {
+            "text": "La vitamine K"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ch85",
+        "text": "Comment s'appelle la couche la plus externe de la peau ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "L'épiderme"
+          },
+          {
+            "text": "Le derme"
+          },
+          {
+            "text": "L'hypoderme"
+          },
+          {
+            "text": "Le cuir chevelu"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ch86",
+        "text": "Quelle couche de la peau contient les vaisseaux sanguins et les glandes sudoripares ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "L'épiderme"
+          },
+          {
+            "text": "L'hypoderme"
+          },
+          {
+            "text": "La kératine"
+          },
+          {
+            "text": "Le derme"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "ch87",
+        "text": "Quelle glande sécrète la mélatonine, hormone du sommeil ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "La thyroïde"
+          },
+          {
+            "text": "L'hypophyse"
+          },
+          {
+            "text": "L'épiphyse"
+          },
+          {
+            "text": "Les surrénales"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "ch88",
+        "text": "Quelle maladie est liée à un défaut d'insuline ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "L'asthme"
+          },
+          {
+            "text": "Le diabète"
+          },
+          {
+            "text": "L'anémie"
+          },
+          {
+            "text": "L'arthrose"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ch89",
+        "text": "Quelle hormone des surrénales prépare le corps à l'effort ou au danger ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "L'adrénaline"
+          },
+          {
+            "text": "La mélatonine"
+          },
+          {
+            "text": "L'insuline"
+          },
+          {
+            "text": "La thyroxine"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ch90",
+        "text": "Quel os forme l'avant-bras avec le radius ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "L'humérus"
+          },
+          {
+            "text": "Le péroné"
+          },
+          {
+            "text": "La clavicule"
+          },
+          {
+            "text": "Le cubitus"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "ch91",
+        "text": "Comment s'appelle le tendon situé à l'arrière de la cheville ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le tendon rotulien"
+          },
+          {
+            "text": "Le ligament croisé"
+          },
+          {
+            "text": "Le tendon d'Achille"
+          },
+          {
+            "text": "Le tendon d'Hector"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "ch92",
+        "text": "Environ combien de mois dure une grossesse humaine ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "6 mois"
+          },
+          {
+            "text": "9 mois"
+          },
+          {
+            "text": "7 mois"
+          },
+          {
+            "text": "12 mois"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ch93",
+        "text": "Quelle est la fréquence cardiaque normale d'un adulte au repos ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "60 à 100 battements/min"
+          },
+          {
+            "text": "20 à 40 battements/min"
+          },
+          {
+            "text": "120 à 160 battements/min"
+          },
+          {
+            "text": "150 à 200 battements/min"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ch94",
+        "text": "Quel groupe sanguin est appelé « donneur universel » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "AB positif"
+          },
+          {
+            "text": "A positif"
+          },
+          {
+            "text": "B négatif"
+          },
+          {
+            "text": "O négatif"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "ch95",
+        "text": "Quelle est la partie la plus dure de la dent ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "La dentine"
+          },
+          {
+            "text": "La pulpe"
+          },
+          {
+            "text": "L'émail"
+          },
+          {
+            "text": "Le cément"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "ch96",
+        "text": "Quelle est la durée de vie d'un globule rouge, environ ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "24 heures"
+          },
+          {
+            "text": "120 jours"
+          },
+          {
+            "text": "7 jours"
+          },
+          {
+            "text": "10 ans"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ch97",
+        "text": "Lesquels sont des os du crâne ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Le pariétal"
+          },
+          {
+            "text": "L'occipital"
+          },
+          {
+            "text": "Le tibia"
+          },
+          {
+            "text": "Le fémur"
+          },
+          {
+            "text": "Le frontal"
+          },
+          {
+            "text": "Le radius"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ch98",
+        "text": "Lesquels font partie de l'appareil digestif ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "L'estomac"
+          },
+          {
+            "text": "Les poumons"
+          },
+          {
+            "text": "L'œsophage"
+          },
+          {
+            "text": "L'intestin grêle"
+          },
+          {
+            "text": "Le cœur"
+          },
+          {
+            "text": "Les reins"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ch99",
+        "text": "Lesquels font partie de l'appareil respiratoire ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Les poumons"
+          },
+          {
+            "text": "L'œsophage"
+          },
+          {
+            "text": "Le pancréas"
+          },
+          {
+            "text": "L'aorte"
+          },
+          {
+            "text": "La trachée"
+          },
+          {
+            "text": "Les bronches"
+          }
+        ],
+        "correct": [
+          0,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ch100",
+        "text": "Lesquelles sont des glandes ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "La thyroïde"
+          },
+          {
+            "text": "L'aorte"
+          },
+          {
+            "text": "La rotule"
+          },
+          {
+            "text": "L'hypophyse"
+          },
+          {
+            "text": "La cornée"
+          },
+          {
+            "text": "Le pancréas"
+          }
+        ],
+        "correct": [
+          0,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ch101",
+        "text": "Lesquels sont des sens ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "La circulation"
+          },
+          {
+            "text": "La digestion"
+          },
+          {
+            "text": "La respiration"
+          },
+          {
+            "text": "L'ouïe"
+          },
+          {
+            "text": "L'odorat"
+          },
+          {
+            "text": "Le toucher"
+          }
+        ],
+        "correct": [
+          3,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ch102",
+        "text": "Lesquelles sont des vitamines ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Le fer"
+          },
+          {
+            "text": "Le calcium"
+          },
+          {
+            "text": "La vitamine B12"
+          },
+          {
+            "text": "Le magnésium"
+          },
+          {
+            "text": "La vitamine K"
+          },
+          {
+            "text": "La vitamine A"
+          }
+        ],
+        "correct": [
+          2,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ch103",
+        "text": "Lesquels sont des os du membre supérieur ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Le cubitus"
+          },
+          {
+            "text": "Le péroné"
+          },
+          {
+            "text": "Le fémur"
+          },
+          {
+            "text": "Le tibia"
+          },
+          {
+            "text": "Le radius"
+          },
+          {
+            "text": "L'humérus"
+          }
+        ],
+        "correct": [
+          0,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ch104",
+        "text": "Lesquelles sont des couches de la peau ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Le derme"
+          },
+          {
+            "text": "L'épiderme"
+          },
+          {
+            "text": "L'hypoderme"
+          },
+          {
+            "text": "Le plasma"
+          },
+          {
+            "text": "Le cortex"
+          },
+          {
+            "text": "L'iris"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ch105",
+        "text": "Lesquels sont des vaisseaux sanguins ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Les veines"
+          },
+          {
+            "text": "Les artères"
+          },
+          {
+            "text": "Les ligaments"
+          },
+          {
+            "text": "Les nerfs"
+          },
+          {
+            "text": "Les tendons"
+          },
+          {
+            "text": "Les capillaires"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          5
+        ],
+        "multiple": true
       }
     ]
   },
@@ -8229,6 +11605,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "cg01",
         "text": "Qui a peint la Joconde ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Michel-Ange"
@@ -8245,12 +11622,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "cg02",
         "text": "Comment s'appelle un polygone à huit côtés ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Hexagone"
@@ -8267,12 +11644,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "cg03",
         "text": "Lesquelles sont des planètes du système solaire ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Mars"
@@ -8298,12 +11675,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "cg04",
         "text": "Une tomate est botaniquement un fruit.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -8314,12 +11691,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "cg05",
         "text": "Combien de joueurs par équipe sur le terrain au football ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "9"
@@ -8333,12 +11710,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "cg06",
         "text": "Sur un dé classique, quelle face est opposée au 6 ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "1"
@@ -8361,12 +11738,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 25
+        ]
       },
       {
         "id": "cg07",
         "text": "Quelle planète est la plus proche du Soleil ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Mercure"
@@ -8389,12 +11766,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "cg08",
         "text": "Lesquels sont des mammifères ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le dauphin"
@@ -8420,12 +11797,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "cg09",
         "text": "Quel est le symbole chimique de l'or ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Ag"
@@ -8442,12 +11819,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "cg11",
         "text": "Combien de jours compte une année bissextile ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "366"
@@ -8461,12 +11838,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "cg12",
         "text": "Quel est le mammifère terrestre le plus lourd ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le rhinocéros blanc"
@@ -8483,12 +11860,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "cg13",
         "text": "Lesquels sont des instruments à cordes ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "La flûte"
@@ -8507,12 +11884,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "cg15",
         "text": "Qui a écrit « Les Misérables » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Victor Hugo"
@@ -8529,12 +11906,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "cg16",
         "text": "La Grande Muraille de Chine est visible à l'œil nu depuis la Lune.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -8545,12 +11922,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "cg17",
         "text": "Quel gaz les plantes absorbent-elles pour la photosynthèse ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "L'oxygène"
@@ -8564,12 +11941,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "cg18",
         "text": "Lesquels sont des gaz à température ambiante ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le fer"
@@ -8595,12 +11972,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "cg19",
         "text": "Que donne le mélange du bleu et du jaune en peinture ?",
+        "seconds": 17,
         "choices": [
           {
             "text": "Du vert"
@@ -8614,12 +11991,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "cg20",
         "text": "En quelle année a commencé la Révolution française ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "1769"
@@ -8636,12 +12013,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "cg21",
         "text": "Qui a écrit « Roméo et Juliette » ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "William Shakespeare"
@@ -8655,12 +12032,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "cg22",
         "text": "Combien de cases compte un échiquier ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "49"
@@ -8677,12 +12054,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "cg23",
         "text": "Lesquels sont des peintres ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Mozart"
@@ -8708,12 +12085,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "cg24",
         "text": "Quel est l'os le plus long du corps humain ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le tibia"
@@ -8730,12 +12107,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "cg25",
         "text": "Combien de cordes possède un violon ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "4"
@@ -8749,12 +12126,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "cg26",
         "text": "Quel triangle possède un angle droit ?",
+        "seconds": 17,
         "choices": [
           {
             "text": "Équilatéral"
@@ -8768,12 +12145,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "cg27",
         "text": "Quel est le plus grand organe du corps humain ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le foie"
@@ -8790,12 +12167,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "cg28",
         "text": "Lesquels sont des nombres premiers ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "2"
@@ -8821,12 +12198,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "cg29",
         "text": "Quelle est la monnaie du Japon ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le won"
@@ -8849,13 +12226,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "cg30",
         "text": "Quelle planète est représentée ?",
         "image": "/quiz/culture-generale-plus/cg30.png",
+        "seconds": 20,
         "choices": [
           {
             "text": "Jupiter"
@@ -8872,12 +12249,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "cg31",
         "text": "Combien de points vaut un essai au rugby à XV ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "3"
@@ -8894,12 +12271,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "cg32",
         "text": "Qui a découvert la pénicilline en 1928 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Alexander Fleming"
@@ -8916,12 +12293,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "cg33",
         "text": "Lesquels sont des sports des Jeux d'été ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le curling"
@@ -8940,12 +12317,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "cg34",
         "text": "Comment s'appelle le solide à six faces carrées identiques ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Pyramide"
@@ -8962,12 +12339,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "cg35",
         "text": "Quel est le plus petit nombre premier ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "0"
@@ -8984,12 +12361,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "cg36",
         "text": "Quel peintre a réalisé « La Nuit étoilée » ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Claude Monet"
@@ -9003,12 +12380,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "cg37",
         "text": "Dans quel sport utilise-t-on un volant ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le badminton"
@@ -9025,12 +12402,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "cg38",
         "text": "Lesquels sont des écrivains français ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Charles Dickens"
@@ -9056,12 +12433,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "cg40",
         "text": "Les chauves-souris sont des oiseaux.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -9072,12 +12449,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "cg41",
         "text": "Combien font 12 × 12 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "124"
@@ -9094,12 +12471,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "cg43",
         "text": "Lesquels sont des os du corps humain ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le biceps"
@@ -9118,12 +12495,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "cg44",
         "text": "Quel pays a offert la statue de la Liberté aux États-Unis ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Le Royaume-Uni"
@@ -9137,12 +12514,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "cg45",
         "text": "Quel instrument à tuyaux et à clavier trône dans les églises ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "L'orgue"
@@ -9159,12 +12536,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "cg46",
         "text": "Le Soleil est une étoile.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -9175,12 +12552,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "cg47",
         "text": "Combien de côtés a un hexagone ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "5"
@@ -9197,12 +12574,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "cg48",
         "text": "Lesquels sont des métaux ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Verre"
@@ -9228,12 +12605,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "cg49",
         "text": "Qui a écrit « Le Petit Prince » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Jules Verne"
@@ -9250,12 +12627,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "cg51",
         "text": "Quelle est la formule chimique de l'eau ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "CO2"
@@ -9269,12 +12646,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "cg52",
         "text": "Quel animal est le plus rapide sur terre ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le lion"
@@ -9291,12 +12668,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "cg53",
         "text": "Lesquels sont des animaux marins ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le chameau"
@@ -9315,12 +12692,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "cg54",
         "text": "Quel est le plus petit continent par sa superficie ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "L'Europe"
@@ -9343,12 +12720,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "cg55",
         "text": "Les araignées sont des insectes.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -9359,12 +12736,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "cg56",
         "text": "Comment s'appelle le quadrilatère aux quatre côtés égaux, comme un carré penché ?",
+        "seconds": 17,
         "choices": [
           {
             "text": "Un rectangle"
@@ -9378,12 +12755,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "cg57",
         "text": "Qui a composé la « Neuvième Symphonie » et l'« Ode à la joie » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Beethoven"
@@ -9400,12 +12777,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "cg58",
         "text": "Lesquels sont des instruments à vent ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "La flûte"
@@ -9431,12 +12808,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "cg59",
         "text": "Combien de côtés a un octogone ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "6"
@@ -9453,12 +12830,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "cg61",
         "text": "Que donne le mélange de lumières rouge, verte et bleue ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "De la lumière noire"
@@ -9472,12 +12849,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "cg62",
         "text": "Quelle note vaut un temps dans une mesure à quatre temps ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Une ronde"
@@ -9494,12 +12871,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "cg63",
         "text": "Lesquels sont des nombres pairs ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "14"
@@ -9518,12 +12895,12 @@ export const GENERATED_THEMES: Theme[] = [
           0,
           2
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "cg64",
         "text": "Combien de lettres compte l'alphabet français ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "24"
@@ -9540,12 +12917,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "cg66",
         "text": "Qui était surnommé « le Roi-Soleil » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Louis XIII"
@@ -9562,12 +12939,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "cg67",
         "text": "Lequel de ces animaux pond des œufs ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le lapin"
@@ -9584,12 +12961,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "cg68",
         "text": "Lesquels sont des sports de raquette ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le rugby"
@@ -9608,12 +12985,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           2
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "cg69",
         "text": "Combien de joueurs une équipe de basket aligne-t-elle sur le terrain ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "5"
@@ -9627,12 +13004,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "cg70",
         "text": "Comment s'appelle le segment qui passe par le centre d'un cercle et relie deux de ses points ?",
+        "seconds": 17,
         "choices": [
           {
             "text": "Un rayon"
@@ -9646,12 +13023,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "cg71",
         "text": "Quel est le plus grand animal du monde ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "La baleine bleue"
@@ -9668,12 +13045,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "cg72",
         "text": "Quel instrument sert à mesurer la température ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Un baromètre"
@@ -9687,12 +13064,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "cg73",
         "text": "Lesquels sont des organes du corps humain ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le foie"
@@ -9718,12 +13095,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "cg74",
         "text": "L'eau bout à 100 °C au niveau de la mer.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -9734,12 +13111,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "cg75",
         "text": "Quel métal est liquide à température ambiante ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le fer"
@@ -9762,8 +13139,747 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
+        ]
+      },
+      {
+        "id": "cg76",
+        "text": "Le mont Blanc est le plus haut sommet des Alpes.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
         ],
-        "seconds": 20
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "cg77",
+        "text": "Le Nil est le plus long fleuve de France.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "cg78",
+        "text": "Sydney est la capitale de l'Australie.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "cg79",
+        "text": "Le diamant est composé de carbone.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "cg80",
+        "text": "Les baleines respirent grâce à des branchies.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "cg81",
+        "text": "L'or est plus dense que l'argent.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "cg82",
+        "text": "Quelle est la capitale de l'Australie ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Sydney"
+          },
+          {
+            "text": "Melbourne"
+          },
+          {
+            "text": "Perth"
+          },
+          {
+            "text": "Canberra"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "cg83",
+        "text": "Quel est le plus grand océan du monde ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "L'océan Atlantique"
+          },
+          {
+            "text": "L'océan Indien"
+          },
+          {
+            "text": "L'océan Pacifique"
+          },
+          {
+            "text": "L'océan Arctique"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "cg84",
+        "text": "Quel est le plus long fleuve de France ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "La Seine"
+          },
+          {
+            "text": "La Loire"
+          },
+          {
+            "text": "Le Rhône"
+          },
+          {
+            "text": "La Garonne"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "cg85",
+        "text": "Quel est le plus haut sommet du monde ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "L'Everest"
+          },
+          {
+            "text": "Le K2"
+          },
+          {
+            "text": "Le mont Blanc"
+          },
+          {
+            "text": "Le Kilimandjaro"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "cg86",
+        "text": "Qui a écrit « Les Trois Mousquetaires » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Victor Hugo"
+          },
+          {
+            "text": "Honoré de Balzac"
+          },
+          {
+            "text": "Jules Verne"
+          },
+          {
+            "text": "Alexandre Dumas"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "cg87",
+        "text": "Quel est le plus petit pays du monde ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Monaco"
+          },
+          {
+            "text": "Saint-Marin"
+          },
+          {
+            "text": "Le Vatican"
+          },
+          {
+            "text": "Le Liechtenstein"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "cg88",
+        "text": "Quel est le symbole chimique du fer ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Fr"
+          },
+          {
+            "text": "Fe"
+          },
+          {
+            "text": "F"
+          },
+          {
+            "text": "Ir"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "cg89",
+        "text": "Combien y a-t-il de secondes dans une heure ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "3 600"
+          },
+          {
+            "text": "360"
+          },
+          {
+            "text": "6 000"
+          },
+          {
+            "text": "1 440"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "cg90",
+        "text": "En quelle année l'être humain a-t-il marché sur la Lune pour la première fois ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "1961"
+          },
+          {
+            "text": "1972"
+          },
+          {
+            "text": "1957"
+          },
+          {
+            "text": "1969"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "cg91",
+        "text": "Qui a introduit l'imprimerie à caractères mobiles en Europe ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Léonard de Vinci"
+          },
+          {
+            "text": "Christophe Colomb"
+          },
+          {
+            "text": "Johannes Gutenberg"
+          },
+          {
+            "text": "Galilée"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "cg92",
+        "text": "Quelle langue compte le plus de locuteurs natifs ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "L'anglais"
+          },
+          {
+            "text": "Le mandarin"
+          },
+          {
+            "text": "L'espagnol"
+          },
+          {
+            "text": "Le hindi"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "cg93",
+        "text": "Quelle est la capitale de la Turquie ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Ankara"
+          },
+          {
+            "text": "Istanbul"
+          },
+          {
+            "text": "Izmir"
+          },
+          {
+            "text": "Bursa"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "cg94",
+        "text": "Qui a écrit « 1984 » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Aldous Huxley"
+          },
+          {
+            "text": "Ray Bradbury"
+          },
+          {
+            "text": "Franz Kafka"
+          },
+          {
+            "text": "George Orwell"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "cg95",
+        "text": "Qui a formulé la théorie de la relativité ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Isaac Newton"
+          },
+          {
+            "text": "Niels Bohr"
+          },
+          {
+            "text": "Albert Einstein"
+          },
+          {
+            "text": "Max Planck"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "cg96",
+        "text": "Combien de degrés mesure un angle droit ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "45°"
+          },
+          {
+            "text": "90°"
+          },
+          {
+            "text": "100°"
+          },
+          {
+            "text": "180°"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "cg97",
+        "text": "Dans quel pays se trouve le Machu Picchu ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le Pérou"
+          },
+          {
+            "text": "La Bolivie"
+          },
+          {
+            "text": "Le Mexique"
+          },
+          {
+            "text": "La Colombie"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "cg98",
+        "text": "Combien de touches compte un piano standard ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "76"
+          },
+          {
+            "text": "92"
+          },
+          {
+            "text": "100"
+          },
+          {
+            "text": "88"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "cg99",
+        "text": "Quel est le plus grand désert chaud du monde ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le Gobi"
+          },
+          {
+            "text": "Le Kalahari"
+          },
+          {
+            "text": "Le Sahara"
+          },
+          {
+            "text": "L'Atacama"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "cg100",
+        "text": "Lesquels sont des fleuves ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Les Alpes"
+          },
+          {
+            "text": "Le Danube"
+          },
+          {
+            "text": "Le Léman"
+          },
+          {
+            "text": "L'Amazone"
+          },
+          {
+            "text": "Le Sahara"
+          },
+          {
+            "text": "La Seine"
+          }
+        ],
+        "correct": [
+          1,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "cg101",
+        "text": "Lesquels sont des pays d'Afrique ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Le Népal"
+          },
+          {
+            "text": "Le Pérou"
+          },
+          {
+            "text": "Le Laos"
+          },
+          {
+            "text": "Le Ghana"
+          },
+          {
+            "text": "Le Maroc"
+          },
+          {
+            "text": "Le Kenya"
+          }
+        ],
+        "correct": [
+          3,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "cg102",
+        "text": "Lesquels sont des gaz rares (nobles) ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "L'argon"
+          },
+          {
+            "text": "Le néon"
+          },
+          {
+            "text": "L'oxygène"
+          },
+          {
+            "text": "L'hélium"
+          },
+          {
+            "text": "Le chlore"
+          },
+          {
+            "text": "L'azote"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "cg103",
+        "text": "Lesquels sont des écrivains britanniques ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Victor Hugo"
+          },
+          {
+            "text": "Jane Austen"
+          },
+          {
+            "text": "Charles Dickens"
+          },
+          {
+            "text": "Léon Tolstoï"
+          },
+          {
+            "text": "George Orwell"
+          },
+          {
+            "text": "Goethe"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "cg104",
+        "text": "Lesquels sont des multiples de 5 ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "40"
+          },
+          {
+            "text": "25"
+          },
+          {
+            "text": "52"
+          },
+          {
+            "text": "105"
+          },
+          {
+            "text": "12"
+          },
+          {
+            "text": "33"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "cg105",
+        "text": "Lesquels sont des océans ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "La Méditerranée"
+          },
+          {
+            "text": "L'Atlantique"
+          },
+          {
+            "text": "La mer Rouge"
+          },
+          {
+            "text": "L'océan Indien"
+          },
+          {
+            "text": "La Caspienne"
+          },
+          {
+            "text": "L'Arctique"
+          }
+        ],
+        "correct": [
+          1,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "cg106",
+        "text": "Lesquels sont des sports de balle ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Le water-polo"
+          },
+          {
+            "text": "Le volley-ball"
+          },
+          {
+            "text": "La natation"
+          },
+          {
+            "text": "Le handball"
+          },
+          {
+            "text": "L'escrime"
+          },
+          {
+            "text": "Le judo"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "cg107",
+        "text": "Lesquels sont des compositeurs ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Debussy"
+          },
+          {
+            "text": "Bach"
+          },
+          {
+            "text": "Hugo"
+          },
+          {
+            "text": "Mozart"
+          },
+          {
+            "text": "Rodin"
+          },
+          {
+            "text": "Monet"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "multiple": true
       }
     ]
   },
@@ -9777,6 +13893,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "es01",
         "text": "Que sont les étoiles filantes ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Des débris qui brûlent"
@@ -9790,12 +13907,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "es02",
         "text": "Où se trouve la principale ceinture d'astéroïdes ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Entre Mars et Jupiter"
@@ -9812,13 +13929,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "es03",
         "text": "Quelle planète montre cette image ?",
         "image": "/quiz/espace/es03.png",
+        "seconds": 25,
         "choices": [
           {
             "text": "Mars"
@@ -9835,12 +13952,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 25
+        ]
       },
       {
         "id": "es04",
         "text": "Saturne est la seule planète à avoir des anneaux.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -9851,12 +13968,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "es05",
         "text": "Lesquelles sont vraies à propos de Mars ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Elle a deux petites lunes"
@@ -9875,12 +13992,12 @@ export const GENERATED_THEMES: Theme[] = [
           0,
           2
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "es06",
         "text": "Qui a été le premier Français dans l'espace, en 1982 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Patrick Baudry"
@@ -9897,12 +14014,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "es07",
         "text": "Combien de temps la Terre met-elle pour faire le tour du Soleil ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Environ 24 heures"
@@ -9916,12 +14033,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "es08",
         "text": "Quelle constellation est aussi surnommée la Casserole ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Cassiopée"
@@ -9938,12 +14055,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "es09",
         "text": "Qui a posé le premier le pied sur la Lune ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Youri Gagarine"
@@ -9960,12 +14077,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "es10",
         "text": "Lesquelles ont des anneaux ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Mercure"
@@ -9991,12 +14108,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "es11",
         "text": "Sur quelle planète se trouve le volcan Olympus Mons ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Jupiter"
@@ -10013,12 +14130,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "es13",
         "text": "Quelle planète est surnommée la « planète rouge » ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Jupiter"
@@ -10032,12 +14149,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "es15",
         "text": "Dans l'espace vide, le son ne se propage pas.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -10048,13 +14165,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "es16",
         "text": "Quel objet cosmique cette image de 2019 montre-t-elle pour la première fois ?",
         "image": "/quiz/espace/es16.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Une nébuleuse"
@@ -10071,12 +14188,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "es17",
         "text": "Lesquels sont des étoiles ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Mars"
@@ -10102,12 +14219,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "es18",
         "text": "Quel est le sigle de l'Agence spatiale européenne ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "ESA"
@@ -10124,12 +14241,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "es19",
         "text": "Comment s'appelle la force qui nous retient au sol ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "L'inertie"
@@ -10146,12 +14263,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "es20",
         "text": "Quelle est l'étoile la plus proche de la Terre ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Sirius"
@@ -10168,13 +14285,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "es21",
         "text": "Que représente ce dessin ?",
         "image": "/quiz/espace/es21.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Une comète"
@@ -10191,12 +14308,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "es22",
         "text": "Lesquels sont des satellites naturels ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Phobos"
@@ -10222,12 +14339,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "es23",
         "text": "Dans quel territoire français se trouve le port spatial de Kourou ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "La Corse"
@@ -10244,12 +14361,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "es24",
         "text": "Quelle constellation en forme de W est visible dans le ciel de l'hémisphère nord ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le Scorpion"
@@ -10266,12 +14383,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "es25",
         "text": "Qu'est-ce qu'une année-lumière ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Une distance"
@@ -10288,12 +14405,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "es26",
         "text": "Combien de temps la lumière du Soleil met-elle pour atteindre la Terre ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Environ 8 heures"
@@ -10310,12 +14427,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "es27",
         "text": "Lesquels sont des agences spatiales ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "ESA"
@@ -10341,12 +14458,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "es30",
         "text": "Quelle est la planète la plus chaude ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Mercure"
@@ -10360,12 +14477,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "es31",
         "text": "Le Soleil est une étoile.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -10376,12 +14493,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "es32",
         "text": "Quelle planète explorent les rovers Curiosity et Perseverance ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Vénus"
@@ -10395,12 +14512,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "es33",
         "text": "Qui a été le premier humain dans l'espace, en 1961 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Buzz Aldrin"
@@ -10417,12 +14534,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "es34",
         "text": "Lesquelles sont des planètes du système solaire ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Sirius"
@@ -10448,12 +14565,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "es35",
         "text": "Quelle planète, la septième à partir du Soleil, tourne couchée sur le côté ?",
+        "seconds": 17,
         "choices": [
           {
             "text": "Neptune"
@@ -10467,12 +14584,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "es36",
         "text": "Quelle est la planète la plus proche du Soleil ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Mercure"
@@ -10489,12 +14606,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "es37",
         "text": "Neptune est la planète la plus éloignée du Soleil.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -10505,12 +14622,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "es38",
         "text": "Quelle est l'étoile la plus brillante de notre ciel nocturne ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Vega"
@@ -10527,12 +14644,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "es39",
         "text": "Quelle est la plus grosse planète du système solaire ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Neptune"
@@ -10549,12 +14666,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "es41",
         "text": "Lesquelles de ces missions ont emmené des humains dans l'espace ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Vostok 1"
@@ -10573,12 +14690,12 @@ export const GENERATED_THEMES: Theme[] = [
           0,
           2
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "es42",
         "text": "Quel animal a été envoyé en orbite en 1957 à bord de Spoutnik 2 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Félicette, une chatte"
@@ -10595,12 +14712,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "es43",
         "text": "Que se passe-t-il quand la Terre se place entre le Soleil et la Lune ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Une éclipse de Lune"
@@ -10617,12 +14734,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "es44",
         "text": "Comment s'appelle le robot européen posé sur une comète en 2014 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Curiosity"
@@ -10639,12 +14756,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "es45",
         "text": "Quelle planète possède la Grande Tache rouge ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Saturne"
@@ -10661,12 +14778,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "es47",
         "text": "Lesquelles de ces affirmations sur la Lune sont vraies ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Elle tourne autour de la Terre"
@@ -10685,12 +14802,12 @@ export const GENERATED_THEMES: Theme[] = [
           0,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "es49",
         "text": "En quelle année l'humain a-t-il marché sur la Lune ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "1975"
@@ -10707,12 +14824,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "es50",
         "text": "La Terre tourne sur elle-même en environ un jour.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -10723,12 +14840,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "es51",
         "text": "Quel télescope spatial a été lancé en 1990 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Planck"
@@ -10745,12 +14862,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "es52",
         "text": "Quelle est la plus grosse planète du système solaire ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Saturne"
@@ -10767,12 +14884,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "es53",
         "text": "Comment appelle-t-on un astronaute chinois ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Un spationaute"
@@ -10789,12 +14906,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "es54",
         "text": "Lesquelles sont des planètes géantes ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Mars"
@@ -10813,12 +14930,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "es55",
         "text": "Comment s'appelle le premier satellite artificiel (1957) ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Spoutnik 1"
@@ -10835,12 +14952,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "es56",
         "text": "Qu'est-ce qu'une supernova ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Une pluie de météorites"
@@ -10854,13 +14971,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "es57",
         "text": "Quelle planète est photographiée ici ?",
         "image": "/quiz/espace/es57.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Jupiter"
@@ -10877,12 +14994,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "es58",
         "text": "Qui a été la première femme dans l'espace, en 1963 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Sally Ride"
@@ -10899,12 +15016,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "es59",
         "text": "Quelle direction indique à peu près l'étoile Polaire ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Le nord"
@@ -10918,12 +15035,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "es60",
         "text": "Lesquelles sont des planètes rocheuses (telluriques) ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Mars"
@@ -10949,12 +15066,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "es61",
         "text": "Que se passe-t-il quand la Lune se place entre le Soleil et la Terre ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "La pleine Lune"
@@ -10971,12 +15088,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "es62",
         "text": "Vénus est la planète la plus proche du Soleil.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -10987,12 +15104,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "es63",
         "text": "Qu'est-ce qu'une comète ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Glace et poussière agglomérées"
@@ -11009,12 +15126,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "es64",
         "text": "Quelle planète, la deuxième à partir du Soleil, est la plus chaude du système solaire ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Mercure"
@@ -11031,12 +15148,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "es66",
         "text": "De quoi sont faits surtout les anneaux de Saturne ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "De gaz"
@@ -11053,12 +15170,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "es67",
         "text": "Combien de planètes compte le système solaire ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "10"
@@ -11075,12 +15192,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "es68",
         "text": "Lesquels ont marché sur la Lune ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Neil Armstrong"
@@ -11106,12 +15223,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "es69",
         "text": "Quelle planète tourne « couchée » sur le côté ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Mercure"
@@ -11128,12 +15245,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "es70",
         "text": "Quelle constellation célèbre est reconnaissable à sa ceinture de trois étoiles ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Orion"
@@ -11150,12 +15267,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "es71",
         "text": "Quel gaz est le plus abondant dans le Soleil ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "L'azote"
@@ -11172,12 +15289,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "es72",
         "text": "La Lune est plus grosse que la Terre.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -11188,12 +15305,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "es74",
         "text": "Qu'est-ce qui provoque les saisons sur Terre ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Les taches solaires"
@@ -11210,12 +15327,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "es75",
         "text": "Lesquelles sont des constellations ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Cassiopée"
@@ -11241,12 +15358,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "es76",
         "text": "Comment s'appelle notre galaxie ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Sirius"
@@ -11263,8 +15380,760 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
+        ]
+      },
+      {
+        "id": "es77",
+        "text": "Pluton est classée planète naine depuis 2006.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
         ],
-        "seconds": 15
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "es78",
+        "text": "Sur Vénus, un jour dure plus longtemps qu'une année.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "es79",
+        "text": "Mars est plus proche du Soleil que la Terre.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "es80",
+        "text": "Le télescope James Webb observe surtout en infrarouge.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "es81",
+        "text": "Titan est une lune de Saturne.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "es82",
+        "text": "La Lune possède une atmosphère épaisse.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "es83",
+        "text": "Quelle est la plus grande lune de Jupiter ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Io"
+          },
+          {
+            "text": "Europe"
+          },
+          {
+            "text": "Callisto"
+          },
+          {
+            "text": "Ganymède"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "es84",
+        "text": "Quelle lune de Saturne possède une atmosphère épaisse ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Encelade"
+          },
+          {
+            "text": "Mimas"
+          },
+          {
+            "text": "Titan"
+          },
+          {
+            "text": "Rhéa"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "es85",
+        "text": "Quelle galaxie spirale est la plus proche de la Voie lactée ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le Triangle"
+          },
+          {
+            "text": "Andromède"
+          },
+          {
+            "text": "Le Tourbillon"
+          },
+          {
+            "text": "Le Sombrero"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "es86",
+        "text": "Quel télescope spatial a été lancé fin 2021 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "James Webb"
+          },
+          {
+            "text": "Hubble"
+          },
+          {
+            "text": "Kepler"
+          },
+          {
+            "text": "Spitzer"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "es87",
+        "text": "Quelles sondes lancées en 1977 explorent les confins du système solaire ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Pioneer 10 et 11"
+          },
+          {
+            "text": "Mariner 4 et 5"
+          },
+          {
+            "text": "Viking 1 et 2"
+          },
+          {
+            "text": "Voyager 1 et 2"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "es88",
+        "text": "Quelle mission lunaire a connu l'explosion d'un réservoir en 1970 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Apollo 11"
+          },
+          {
+            "text": "Apollo 12"
+          },
+          {
+            "text": "Apollo 13"
+          },
+          {
+            "text": "Apollo 17"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "es89",
+        "text": "Quel nom porte la fusée européenne lancée depuis Kourou ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Soyouz"
+          },
+          {
+            "text": "Ariane"
+          },
+          {
+            "text": "Atlas"
+          },
+          {
+            "text": "Vega-Falcon"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "es90",
+        "text": "Quel est le nom de la station orbitale occupée en permanence depuis 2000 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "L'ISS"
+          },
+          {
+            "text": "Mir"
+          },
+          {
+            "text": "Skylab"
+          },
+          {
+            "text": "Tiangong"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "es91",
+        "text": "Quel savant a observé les quatre grandes lunes de Jupiter en 1610 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Kepler"
+          },
+          {
+            "text": "Newton"
+          },
+          {
+            "text": "Copernic"
+          },
+          {
+            "text": "Galilée"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "es92",
+        "text": "Quel astronome a proposé le modèle héliocentrique ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Ptolémée"
+          },
+          {
+            "text": "Tycho Brahe"
+          },
+          {
+            "text": "Copernic"
+          },
+          {
+            "text": "Aristote"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "es93",
+        "text": "Quelle sonde a survolé Pluton en 2015 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Voyager 2"
+          },
+          {
+            "text": "New Horizons"
+          },
+          {
+            "text": "Cassini"
+          },
+          {
+            "text": "Juno"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "es94",
+        "text": "Quel petit hélicoptère a volé sur Mars en 2021 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Ingenuity"
+          },
+          {
+            "text": "Perseverance"
+          },
+          {
+            "text": "Curiosity"
+          },
+          {
+            "text": "Opportunity"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "es95",
+        "text": "Comment appelle-t-on le point de l'orbite le plus proche du Soleil ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "L'aphélie"
+          },
+          {
+            "text": "L'apogée"
+          },
+          {
+            "text": "Le périgée"
+          },
+          {
+            "text": "Le périhélie"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "es96",
+        "text": "Quelle est l'étoile la plus proche du Soleil ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Sirius"
+          },
+          {
+            "text": "Bételgeuse"
+          },
+          {
+            "text": "Proxima du Centaure"
+          },
+          {
+            "text": "Rigel"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "es97",
+        "text": "Qui est le deuxième homme à avoir marché sur la Lune ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Michael Collins"
+          },
+          {
+            "text": "Buzz Aldrin"
+          },
+          {
+            "text": "Pete Conrad"
+          },
+          {
+            "text": "Alan Shepard"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "es98",
+        "text": "Quel astronaute français a séjourné dans l'ISS en 2021 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Thomas Pesquet"
+          },
+          {
+            "text": "Jean-François Clervoy"
+          },
+          {
+            "text": "Claudie Haigneré"
+          },
+          {
+            "text": "Léopold Eyharts"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "es99",
+        "text": "Où se situe la ceinture de Kuiper ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Entre Mars et Jupiter"
+          },
+          {
+            "text": "Autour de la Terre"
+          },
+          {
+            "text": "Près du Soleil"
+          },
+          {
+            "text": "Au-delà de Neptune"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "es100",
+        "text": "Quelle planète est surnommée la « planète bleue » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Neptune"
+          },
+          {
+            "text": "Uranus"
+          },
+          {
+            "text": "La Terre"
+          },
+          {
+            "text": "Vénus"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "es101",
+        "text": "Quelle unité sert à mesurer la distance Terre-Soleil ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le parsec"
+          },
+          {
+            "text": "L'unité astronomique"
+          },
+          {
+            "text": "L'année-lumière"
+          },
+          {
+            "text": "Le kilomètre"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "es102",
+        "text": "Qu'est-ce qui est à l'origine des aurores boréales ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Des particules solaires"
+          },
+          {
+            "text": "Des éclairs"
+          },
+          {
+            "text": "Le reflet de la Lune"
+          },
+          {
+            "text": "Des comètes"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "es103",
+        "text": "Lesquelles sont des planètes naines ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Mercure"
+          },
+          {
+            "text": "Pluton"
+          },
+          {
+            "text": "Mars"
+          },
+          {
+            "text": "Neptune"
+          },
+          {
+            "text": "Éris"
+          },
+          {
+            "text": "Cérès"
+          }
+        ],
+        "correct": [
+          1,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "es104",
+        "text": "Lesquelles sont des lunes de Jupiter ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Phobos"
+          },
+          {
+            "text": "Triton"
+          },
+          {
+            "text": "Titan"
+          },
+          {
+            "text": "Europe"
+          },
+          {
+            "text": "Callisto"
+          },
+          {
+            "text": "Io"
+          }
+        ],
+        "correct": [
+          3,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "es105",
+        "text": "Lesquelles sont des galaxies ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Orion"
+          },
+          {
+            "text": "La Voie lactée"
+          },
+          {
+            "text": "Andromède"
+          },
+          {
+            "text": "Sirius"
+          },
+          {
+            "text": "Cassiopée"
+          },
+          {
+            "text": "Le Triangle"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "es106",
+        "text": "Lesquels sont des lanceurs spatiaux ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Philae"
+          },
+          {
+            "text": "Falcon 9"
+          },
+          {
+            "text": "Saturn V"
+          },
+          {
+            "text": "Hubble"
+          },
+          {
+            "text": "Ariane 5"
+          },
+          {
+            "text": "Curiosity"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "es107",
+        "text": "Lesquels sont des rovers martiens ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Opportunity"
+          },
+          {
+            "text": "Voyager"
+          },
+          {
+            "text": "Hubble"
+          },
+          {
+            "text": "Curiosity"
+          },
+          {
+            "text": "Perseverance"
+          },
+          {
+            "text": "Philae"
+          }
+        ],
+        "correct": [
+          0,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "es108",
+        "text": "Lesquels sont des termes liés aux trous noirs ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "L'aphélie"
+          },
+          {
+            "text": "Le disque d'accrétion"
+          },
+          {
+            "text": "L'horizon des événements"
+          },
+          {
+            "text": "L'équinoxe"
+          },
+          {
+            "text": "La singularité"
+          },
+          {
+            "text": "La ceinture de Kuiper"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "es109",
+        "text": "Lesquelles sont des constellations du zodiaque ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Cassiopée"
+          },
+          {
+            "text": "La Grande Ourse"
+          },
+          {
+            "text": "Orion"
+          },
+          {
+            "text": "Le Lion"
+          },
+          {
+            "text": "Le Bélier"
+          },
+          {
+            "text": "La Balance"
+          }
+        ],
+        "correct": [
+          3,
+          4,
+          5
+        ],
+        "multiple": true
       }
     ]
   },
@@ -11278,6 +16147,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "eu01",
         "text": "Le Danube traverse la ville de Vienne.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -11288,13 +16158,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "eu02",
         "text": "À quel pays appartient ce drapeau ?",
         "image": "/quiz/europe-capitales/eu02.png",
+        "seconds": 20,
         "choices": [
           {
             "text": "La Belgique"
@@ -11311,12 +16181,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "eu03",
         "text": "Dans lesquels de ces pays le français est-il langue officielle ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "l'Autriche"
@@ -11342,12 +16212,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "eu04",
         "text": "Lisbonne est la capitale de l'Espagne.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -11358,13 +16228,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "eu05",
         "text": "À quel pays appartient ce drapeau ?",
         "image": "/quiz/europe-capitales/eu05.png",
+        "seconds": 20,
         "choices": [
           {
             "text": "La Belgique"
@@ -11381,12 +16251,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "eu06",
         "text": "La Suisse compte quatre langues nationales.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -11397,12 +16267,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "eu07",
         "text": "Lesquels de ces pays n'ont aucun accès à la mer ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "la Hongrie"
@@ -11428,12 +16298,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           2
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "eu08",
         "text": "Le Vatican est le plus petit État du monde.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -11444,12 +16314,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "eu09",
         "text": "Le Tage traverse la ville de Lisbonne.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -11460,13 +16330,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "eu10",
         "text": "Quel pays a ce drapeau bleu à croix jaune ?",
         "image": "/quiz/europe-capitales/eu10.png",
+        "seconds": 25,
         "choices": [
           {
             "text": "L'Estonie"
@@ -11489,12 +16359,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 25
+        ]
       },
       {
         "id": "eu11",
         "text": "L'Islande est située dans l'océan Atlantique.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -11505,12 +16375,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "eu13",
         "text": "Quelle est la capitale de la Suède ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Copenhague"
@@ -11527,13 +16397,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "eu14",
         "text": "À quel pays appartient ce drapeau ?",
         "image": "/quiz/europe-capitales/eu14.png",
+        "seconds": 17,
         "choices": [
           {
             "text": "La Grèce"
@@ -11547,12 +16417,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "eu15",
         "text": "Quelle est la capitale de la Pologne ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Varsovie"
@@ -11566,12 +16436,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "eu16",
         "text": "Lesquels de ces pays sont des îles ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Malte"
@@ -11597,12 +16467,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "eu17",
         "text": "Quelle est la capitale de l'Autriche ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Vienne"
@@ -11619,13 +16489,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "eu18",
         "text": "À quel pays appartient ce drapeau ?",
         "image": "/quiz/europe-capitales/eu18.png",
+        "seconds": 20,
         "choices": [
           {
             "text": "La Pologne"
@@ -11642,12 +16512,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "eu19",
         "text": "Quelle est la capitale de la Hongrie ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Szeged"
@@ -11664,12 +16534,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "eu20",
         "text": "Quelle est la capitale de l'Irlande ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Galway"
@@ -11686,12 +16556,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "eu21",
         "text": "Lesquels de ces pays sont des pays nordiques ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "l'Allemagne"
@@ -11710,12 +16580,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           2
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "eu22",
         "text": "Quelle est la capitale de la Grèce ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Thessalonique"
@@ -11729,13 +16599,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "eu23",
         "text": "À quel pays appartient ce drapeau ?",
         "image": "/quiz/europe-capitales/eu23.png",
+        "seconds": 20,
         "choices": [
           {
             "text": "La Pologne"
@@ -11752,12 +16622,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "eu24",
         "text": "Quelle est la capitale de la Finlande ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Tallinn"
@@ -11774,12 +16644,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "eu26",
         "text": "Quelle est la capitale de la Norvège ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Stavanger"
@@ -11796,13 +16666,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "eu27",
         "text": "À quel pays appartient ce drapeau ?",
         "image": "/quiz/europe-capitales/eu27.png",
+        "seconds": 20,
         "choices": [
           {
             "text": "L'Italie"
@@ -11819,12 +16689,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "eu28",
         "text": "Quelle est la capitale de la République tchèque ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Prague"
@@ -11841,12 +16711,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "eu29",
         "text": "Quelle est la capitale de la Roumanie ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Sofia"
@@ -11863,12 +16733,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "eu30",
         "text": "Lesquelles de ces villes sont traversées par le Danube ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Berlin"
@@ -11894,12 +16764,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "eu31",
         "text": "Quelle est la capitale de la Lituanie ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Riga"
@@ -11922,13 +16792,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           5
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "eu32",
         "text": "À quel pays appartient ce drapeau ?",
         "image": "/quiz/europe-capitales/eu32.png",
+        "seconds": 20,
         "choices": [
           {
             "text": "La Pologne"
@@ -11945,12 +16815,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "eu33",
         "text": "Quelle est la capitale de la Slovaquie ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Bratislava"
@@ -11973,12 +16843,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "eu34",
         "text": "Lesquels de ces pays bordent la mer Baltique ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "la Suède"
@@ -12004,12 +16874,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "eu35",
         "text": "Quel fleuve traverse Londres ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "la Severn"
@@ -12023,13 +16893,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "eu36",
         "text": "À quel pays appartient ce drapeau ?",
         "image": "/quiz/europe-capitales/eu36.png",
+        "seconds": 20,
         "choices": [
           {
             "text": "L'Italie"
@@ -12046,12 +16916,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "eu37",
         "text": "Quel fleuve traverse Rome ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "le Tibre"
@@ -12068,12 +16938,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "eu38",
         "text": "Quel fleuve traverse Berlin ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "l'Oder"
@@ -12090,13 +16960,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "eu39",
         "text": "À quel pays appartient ce drapeau ?",
         "image": "/quiz/europe-capitales/eu39.png",
+        "seconds": 20,
         "choices": [
           {
             "text": "La Bulgarie"
@@ -12113,12 +16983,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "eu40",
         "text": "Quel fleuve traverse Prague ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "l'Elbe"
@@ -12135,12 +17005,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "eu42",
         "text": "Quel fleuve traverse Varsovie ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "le Niémen"
@@ -12157,13 +17027,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "eu43",
         "text": "À quel pays appartient ce drapeau ?",
         "image": "/quiz/europe-capitales/eu43.png",
+        "seconds": 20,
         "choices": [
           {
             "text": "L'Allemagne"
@@ -12180,12 +17050,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "eu44",
         "text": "Quel fleuve naît dans les Alpes suisses et se jette dans la mer du Nord ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "la Loire"
@@ -12202,12 +17072,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "eu45",
         "text": "Lesquels de ces pays bordent la Méditerranée ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "le Portugal"
@@ -12226,12 +17096,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "eu46",
         "text": "Quel est le plus long fleuve d'Europe ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "la Volga"
@@ -12248,13 +17118,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "eu47",
         "text": "À quel pays appartient ce drapeau ?",
         "image": "/quiz/europe-capitales/eu47.png",
+        "seconds": 20,
         "choices": [
           {
             "text": "La Norvège"
@@ -12271,12 +17141,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "eu48",
         "text": "Quelle mer sépare l'Italie des Balkans ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "la mer du Nord"
@@ -12293,12 +17163,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "eu49",
         "text": "Lesquelles de ces villes sont des capitales ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Barcelone"
@@ -12324,12 +17194,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "eu50",
         "text": "Quelle mer se trouve entre la Grèce et la Turquie ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "l'Adriatique"
@@ -12343,12 +17213,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "eu51",
         "text": "Quelle mer borde les côtes de la Pologne et de la Lituanie ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "l'Adriatique"
@@ -12365,13 +17235,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "eu52",
         "text": "À quel pays appartient ce drapeau ?",
         "image": "/quiz/europe-capitales/eu52.png",
+        "seconds": 20,
         "choices": [
           {
             "text": "La Suède"
@@ -12388,12 +17258,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "eu53",
         "text": "Quel détroit sépare l'Espagne du Maroc ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Gibraltar"
@@ -12407,12 +17277,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "eu55",
         "text": "Quelle est la plus grande île de la Méditerranée ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "la Sardaigne"
@@ -12426,13 +17296,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "eu56",
         "text": "Quel pays a ce drapeau rouge à croix blanche carrée ?",
         "image": "/quiz/europe-capitales/eu56.png",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le Danemark"
@@ -12449,12 +17319,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "eu57",
         "text": "Dans quelle ville se trouve la Sagrada Família ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Barcelone"
@@ -12471,12 +17341,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "eu58",
         "text": "Lesquels de ces pays sont des micro-États ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Andorre"
@@ -12495,12 +17365,12 @@ export const GENERATED_THEMES: Theme[] = [
           0,
           2
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "eu59",
         "text": "Dans quelle ville se trouve la statue de la Petite Sirène ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Stockholm"
@@ -12517,13 +17387,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "eu60",
         "text": "À quel pays appartient ce drapeau ?",
         "image": "/quiz/europe-capitales/eu60.png",
+        "seconds": 20,
         "choices": [
           {
             "text": "La Hongrie"
@@ -12540,12 +17410,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "eu61",
         "text": "Dans quelle ville se trouve la porte de Brandebourg ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Munich"
@@ -12562,12 +17432,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "eu62",
         "text": "Dans quelle ville se trouve le pont Charles ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Budapest"
@@ -12584,12 +17454,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "eu63",
         "text": "Lesquelles de ces chaînes de montagnes sont en Europe ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "les Andes"
@@ -12608,12 +17478,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "eu64",
         "text": "Dans quelle ville se trouve le Parthénon ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Istanbul"
@@ -12627,13 +17497,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "eu65",
         "text": "À quel pays appartient ce drapeau ?",
         "image": "/quiz/europe-capitales/eu65.png",
+        "seconds": 20,
         "choices": [
           {
             "text": "L'Islande"
@@ -12650,12 +17520,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "eu66",
         "text": "Quelle chaîne de montagnes sépare la France de l'Espagne ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "les Pyrénées"
@@ -12672,12 +17542,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "eu67",
         "text": "Lesquels de ces pays ont une frontière avec l'Italie ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "l'Espagne"
@@ -12704,12 +17574,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "eu68",
         "text": "Quel volcan actif domine la Sicile ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "le Vésuve"
@@ -12726,13 +17596,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "eu69",
         "text": "À quel pays appartient ce drapeau ?",
         "image": "/quiz/europe-capitales/eu69.png",
+        "seconds": 17,
         "choices": [
           {
             "text": "La Suède"
@@ -12749,12 +17619,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "eu70",
         "text": "Quel lac est partagé entre la France et la Suisse ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "le lac de Garde"
@@ -12771,12 +17641,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "eu71",
         "text": "Quelle grande ville est située à la fois en Europe et en Asie ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Sofia"
@@ -12793,12 +17663,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "eu72",
         "text": "Lesquelles de ces villes sont situées sur le Rhin ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Prague"
@@ -12824,12 +17694,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "eu73",
         "text": "Quel alphabet utilise la langue bulgare ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "l'alphabet latin"
@@ -12846,13 +17716,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "eu74",
         "text": "À quel pays appartient ce drapeau ?",
         "image": "/quiz/europe-capitales/eu74.png",
+        "seconds": 25,
         "choices": [
           {
             "text": "La Lituanie"
@@ -12869,12 +17739,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 25
+        ]
       },
       {
         "id": "eu75",
         "text": "Quelle capitale est la plus au nord ?",
+        "seconds": 10,
         "choices": [
           {
             "text": "Helsinki"
@@ -12885,8 +17755,687 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
+        ]
+      },
+      {
+        "id": "eu76",
+        "text": "La Belgique compte trois langues officielles.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
         ],
-        "seconds": 10
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "eu77",
+        "text": "Le Portugal partage une frontière avec la France.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "eu78",
+        "text": "L'Espagne et le Portugal se trouvent dans la péninsule Ibérique.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "eu79",
+        "text": "La Croatie est membre de l'Union européenne.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "eu80",
+        "text": "Le Danube se jette dans la mer Baltique.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "eu81",
+        "text": "Quelle est la capitale de la Bulgarie ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Sofia"
+          },
+          {
+            "text": "Bucarest"
+          },
+          {
+            "text": "Belgrade"
+          },
+          {
+            "text": "Skopje"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "eu82",
+        "text": "Quelle est la capitale de la Serbie ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Zagreb"
+          },
+          {
+            "text": "Sarajevo"
+          },
+          {
+            "text": "Sofia"
+          },
+          {
+            "text": "Belgrade"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "eu83",
+        "text": "Quelle est la capitale de la Lettonie ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Tallinn"
+          },
+          {
+            "text": "Vilnius"
+          },
+          {
+            "text": "Riga"
+          },
+          {
+            "text": "Minsk"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "eu84",
+        "text": "Quelle est la capitale de l'Estonie ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Riga"
+          },
+          {
+            "text": "Tallinn"
+          },
+          {
+            "text": "Helsinki"
+          },
+          {
+            "text": "Vilnius"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "eu85",
+        "text": "Quelle est la capitale de la Slovénie ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Ljubljana"
+          },
+          {
+            "text": "Zagreb"
+          },
+          {
+            "text": "Bratislava"
+          },
+          {
+            "text": "Maribor"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "eu86",
+        "text": "Quelle est la capitale de la Suisse ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Zurich"
+          },
+          {
+            "text": "Genève"
+          },
+          {
+            "text": "Lausanne"
+          },
+          {
+            "text": "Berne"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "eu87",
+        "text": "Quelle est la capitale de l'Ukraine ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Kharkiv"
+          },
+          {
+            "text": "Odessa"
+          },
+          {
+            "text": "Kiev"
+          },
+          {
+            "text": "Lviv"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "eu88",
+        "text": "Quelle est la capitale de l'Albanie ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Podgorica"
+          },
+          {
+            "text": "Tirana"
+          },
+          {
+            "text": "Skopje"
+          },
+          {
+            "text": "Pristina"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "eu89",
+        "text": "Quelle est la capitale de la Bosnie-Herzégovine ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Sarajevo"
+          },
+          {
+            "text": "Mostar"
+          },
+          {
+            "text": "Belgrade"
+          },
+          {
+            "text": "Banja Luka"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "eu90",
+        "text": "Quelle est la capitale des Pays-Bas ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "La Haye"
+          },
+          {
+            "text": "Rotterdam"
+          },
+          {
+            "text": "Utrecht"
+          },
+          {
+            "text": "Amsterdam"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "eu91",
+        "text": "Quel fleuve traverse Florence ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le Pô"
+          },
+          {
+            "text": "Le Tibre"
+          },
+          {
+            "text": "L'Arno"
+          },
+          {
+            "text": "L'Adige"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "eu92",
+        "text": "Quel est le plus haut sommet des Pyrénées ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le Mont-Perdu"
+          },
+          {
+            "text": "L'Aneto"
+          },
+          {
+            "text": "Le Vignemale"
+          },
+          {
+            "text": "Le Canigou"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "eu93",
+        "text": "Quel est le plus grand pays d'Europe par la superficie, Russie exceptée ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "L'Ukraine"
+          },
+          {
+            "text": "La France"
+          },
+          {
+            "text": "L'Espagne"
+          },
+          {
+            "text": "L'Allemagne"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "eu94",
+        "text": "Quel détroit traverse Istanbul et relie la mer Noire à la mer de Marmara ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Les Dardanelles"
+          },
+          {
+            "text": "Gibraltar"
+          },
+          {
+            "text": "Messine"
+          },
+          {
+            "text": "Le Bosphore"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "eu95",
+        "text": "Dans quelle ville italienne se trouve une célèbre tour penchée ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Florence"
+          },
+          {
+            "text": "Sienne"
+          },
+          {
+            "text": "Pise"
+          },
+          {
+            "text": "Vérone"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "eu96",
+        "text": "Dans quelle ville espagnole se trouve l'Alhambra ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Séville"
+          },
+          {
+            "text": "Grenade"
+          },
+          {
+            "text": "Cordoue"
+          },
+          {
+            "text": "Tolède"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "eu97",
+        "text": "Lesquels sont des pays scandinaves ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "L'Estonie"
+          },
+          {
+            "text": "Le Danemark"
+          },
+          {
+            "text": "L'Allemagne"
+          },
+          {
+            "text": "La Pologne"
+          },
+          {
+            "text": "La Suède"
+          },
+          {
+            "text": "La Norvège"
+          }
+        ],
+        "correct": [
+          1,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "eu98",
+        "text": "Lesquels sont des pays baltes ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "La Pologne"
+          },
+          {
+            "text": "La Lettonie"
+          },
+          {
+            "text": "L'Estonie"
+          },
+          {
+            "text": "La Biélorussie"
+          },
+          {
+            "text": "La Finlande"
+          },
+          {
+            "text": "La Lituanie"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "eu99",
+        "text": "Lesquels sont des pays des Balkans ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Le Portugal"
+          },
+          {
+            "text": "L'Albanie"
+          },
+          {
+            "text": "La Pologne"
+          },
+          {
+            "text": "La Bulgarie"
+          },
+          {
+            "text": "La Serbie"
+          },
+          {
+            "text": "Le Danemark"
+          }
+        ],
+        "correct": [
+          1,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "eu100",
+        "text": "Lesquels ont une façade sur l'océan Atlantique ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "L'Irlande"
+          },
+          {
+            "text": "La Hongrie"
+          },
+          {
+            "text": "La France"
+          },
+          {
+            "text": "Le Portugal"
+          },
+          {
+            "text": "La Suisse"
+          },
+          {
+            "text": "L'Autriche"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "eu101",
+        "text": "Lesquels sont des fleuves européens ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "L'Elbe"
+          },
+          {
+            "text": "L'Oder"
+          },
+          {
+            "text": "Le Nil"
+          },
+          {
+            "text": "Le Niger"
+          },
+          {
+            "text": "Le Mékong"
+          },
+          {
+            "text": "Le Tage"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "eu102",
+        "text": "Lesquelles sont des mers bordant l'Europe ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "La mer de Chine"
+          },
+          {
+            "text": "La mer du Nord"
+          },
+          {
+            "text": "La mer Noire"
+          },
+          {
+            "text": "La mer Baltique"
+          },
+          {
+            "text": "La mer Rouge"
+          },
+          {
+            "text": "La mer des Caraïbes"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "eu103",
+        "text": "Lesquelles sont des îles grecques ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Rhodes"
+          },
+          {
+            "text": "Majorque"
+          },
+          {
+            "text": "La Crète"
+          },
+          {
+            "text": "La Sardaigne"
+          },
+          {
+            "text": "Malte"
+          },
+          {
+            "text": "Corfou"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "eu104",
+        "text": "Lesquels de ces pays sont des monarchies ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "L'Allemagne"
+          },
+          {
+            "text": "L'Italie"
+          },
+          {
+            "text": "La Norvège"
+          },
+          {
+            "text": "La France"
+          },
+          {
+            "text": "L'Espagne"
+          },
+          {
+            "text": "La Belgique"
+          }
+        ],
+        "correct": [
+          2,
+          4,
+          5
+        ],
+        "multiple": true
       }
     ]
   },
@@ -12900,6 +18449,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "fi01",
         "text": "« Avatar » (2009) a été réalisé par James Cameron.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -12910,13 +18460,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "fi02",
         "text": "Comment s'appelle cet accessoire de tournage ?",
         "image": "/quiz/films/fi02.png",
+        "seconds": 20,
         "choices": [
           {
             "text": "Un clap"
@@ -12933,12 +18483,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "fi03",
         "text": "Lesquels de ces films sont réalisés par Tim Burton ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Big Fish"
@@ -12964,12 +18514,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "fi04",
         "text": "« Le Roi Lion » est un film d'animation de Pixar.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -12980,12 +18530,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "fi05",
         "text": "« Toy Story » (1995) est le premier long métrage entièrement en images de synthèse.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -12996,12 +18546,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "fi06",
         "text": "« Le Parrain » a été réalisé par Steven Spielberg.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -13012,13 +18562,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "fi07",
         "text": "Quel film de Steven Spielberg (1975) met en scène un requin géant ?",
         "image": "/quiz/films/fi07.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "E.T."
@@ -13035,12 +18585,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "fi08",
         "text": "Lesquels de ces films sont des films Pixar ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Là-haut"
@@ -13059,12 +18609,12 @@ export const GENERATED_THEMES: Theme[] = [
           0,
           2
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "fi09",
         "text": "« Gladiator » (2000) a été réalisé par Ridley Scott.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -13075,12 +18625,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "fi10",
         "text": "Qui a réalisé « Inception » ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Steven Spielberg"
@@ -13094,12 +18644,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "fi11",
         "text": "Quel film de 1997, signé James Cameron, raconte le naufrage d'un célèbre paquebot ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Terminator 2"
@@ -13116,12 +18666,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "fi12",
         "text": "Quel animal est le héros de « Babe » ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Un mouton"
@@ -13135,12 +18685,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "fi14",
         "text": "Lesquels de ces acteurs ont déjà remporté l'Oscar du meilleur acteur ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Tom Cruise"
@@ -13166,12 +18716,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "fi15",
         "text": "Quel acteur incarne Jack Sparrow dans « Pirates des Caraïbes » ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Brad Pitt"
@@ -13185,12 +18735,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "fi17",
         "text": "Dans « Matrix », de quelle couleur est la pilule que choisit Néo ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Verte"
@@ -13204,12 +18754,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "fi18",
         "text": "Bollywood désigne le cinéma de quel pays ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "La Chine"
@@ -13223,12 +18773,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "fi19",
         "text": "Lesquels de ces films appartiennent à l'univers Marvel (MCU) ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Iron Man"
@@ -13247,12 +18797,12 @@ export const GENERATED_THEMES: Theme[] = [
           0,
           1
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "fi20",
         "text": "Dans « Le Magicien d'Oz », de quelle couleur est la route de briques ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Verte"
@@ -13266,12 +18816,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "fi21",
         "text": "Combien d'images par seconde défilent dans un film de cinéma classique ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "100"
@@ -13288,12 +18838,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "fi22",
         "text": "Combien d'Oscars « Ben-Hur », « Titanic » et « Le Retour du roi » ont-ils chacun remporté ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "11"
@@ -13307,12 +18857,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "fi23",
         "text": "Qui a réalisé « Pulp Fiction » (1994) ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Martin Scorsese"
@@ -13329,12 +18879,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "fi24",
         "text": "Lesquels de ces films ont remporté la Palme d'or ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Amélie Poulain"
@@ -13360,12 +18910,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "fi25",
         "text": "Quelle technique de projection exige de porter des lunettes spéciales ?",
+        "seconds": 17,
         "choices": [
           {
             "text": "Le cinémascope"
@@ -13379,12 +18929,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "fi26",
         "text": "Quel studio a produit « Toy Story » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Blue Sky"
@@ -13401,12 +18951,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "fi27",
         "text": "Quel est le sous-titre du premier film « Harry Potter » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "À l'école des sorciers"
@@ -13423,12 +18973,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "fi28",
         "text": "Quel acteur joue Jack Dawson dans « Titanic » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Brad Pitt"
@@ -13445,12 +18995,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "fi29",
         "text": "Quelle trilogie fantasy de Peter Jackson suit Frodon, chargé de détruire un anneau dans un volcan ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Star Wars"
@@ -13467,12 +19017,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "fi30",
         "text": "Lesquels de ces films sont des films d'animation ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Gladiator"
@@ -13491,12 +19041,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           2
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "fi31",
         "text": "Quel film a reçu la Palme d'or du Festival de Cannes en 2019 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Joker"
@@ -13513,12 +19063,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "fi32",
         "text": "Quel acteur incarne Néo dans « Matrix » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Brad Pitt"
@@ -13535,12 +19085,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "fi34",
         "text": "Dans quel film entend-on la réplique « Je suis ton père » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Un nouvel espoir"
@@ -13557,12 +19107,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "fi35",
         "text": "Lesquels de ces réalisateurs sont français ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Agnès Varda"
@@ -13581,12 +19131,12 @@ export const GENERATED_THEMES: Theme[] = [
           0,
           1
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "fi36",
         "text": "« I'll be back » est la réplique culte de quel acteur ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Arnold Schwarzenegger"
@@ -13603,12 +19153,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "fi37",
         "text": "Quel film d'Alfred Hitchcock (1958), avec James Stewart et Kim Novak, se déroule à San Francisco ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "La Mort aux trousses"
@@ -13625,12 +19175,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "fi39",
         "text": "Quel acteur joue Driss dans « Intouchables » (2011) ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Jamel Debbouze"
@@ -13647,12 +19197,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "fi40",
         "text": "Qui a réalisé « Le Fabuleux Destin d'Amélie Poulain » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Luc Besson"
@@ -13669,12 +19219,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "fi41",
         "text": "Lesquels de ces films se déroulent en partie dans l'espace ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Interstellar"
@@ -13693,12 +19243,12 @@ export const GENERATED_THEMES: Theme[] = [
           0,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "fi42",
         "text": "Qui a réalisé « Le Cinquième Élément » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Jacques Audiard"
@@ -13715,12 +19265,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "fi43",
         "text": "Quel film de 1993, réalisé par Steven Spielberg, met en scène des dinosaures clonés dans un parc ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Jurassic Park"
@@ -13737,12 +19287,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "fi44",
         "text": "Quel film muet de Michel Hazanavicius a reçu l'Oscar du meilleur film en 2012 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Hugo Cabret"
@@ -13759,12 +19309,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "fi45",
         "text": "Dans quelle ville se tient le festival de cinéma qui décerne la Palme d'or ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Biarritz"
@@ -13781,12 +19331,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "fi46",
         "text": "Lesquels de ces acteurs jouent dans « Le Seigneur des anneaux » ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Johnny Depp"
@@ -13812,12 +19362,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "fi47",
         "text": "Comment appelle-t-on ces films tournés sans dialogues enregistrés ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Des films muets"
@@ -13834,12 +19384,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "fi48",
         "text": "Comment s'appelle le père de Simba dans « Le Roi Lion » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Nala"
@@ -13856,12 +19406,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "fi49",
         "text": "Quel animal accompagne Shrek dans le premier film ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Un chat"
@@ -13878,12 +19428,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "fi50",
         "text": "Qui a réalisé « Le Voyage de Chihiro » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Mamoru Hosoda"
@@ -13900,13 +19450,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "fi51",
         "text": "Quel acteur de films muets est connu pour son chapeau melon, sa canne et sa moustache ?",
         "image": "/quiz/films/fi51.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Bourvil"
@@ -13923,12 +19473,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "fi52",
         "text": "Lesquels de ces métiers font partie d'une équipe de tournage ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Chef opérateur"
@@ -13954,12 +19504,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           2
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "fi53",
         "text": "Quelle actrice joue Hermione Granger dans les films « Harry Potter » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Emma Stone"
@@ -13976,12 +19526,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "fi54",
         "text": "Quel acteur joue le Joker dans « The Dark Knight » (2008) ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Jack Nicholson"
@@ -13998,12 +19548,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "fi55",
         "text": "Sergio Leone, maître du western des années 1960, était originaire de quel pays ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le Mexique"
@@ -14020,12 +19570,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "fi56",
         "text": "Quelle actrice joue Mary Poppins en 1964 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Julie Andrews"
@@ -14042,12 +19592,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "fi57",
         "text": "Lesquels de ces films Disney sont sortis avant 1960 ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Dumbo"
@@ -14066,12 +19616,12 @@ export const GENERATED_THEMES: Theme[] = [
           0,
           1
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "fi58",
         "text": "Dans « Forrest Gump », la vie est comme une boîte de quoi ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Bonbons"
@@ -14088,12 +19638,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "fi59",
         "text": "Les frères Lumière, inventeurs du cinématographe, venaient de quel pays ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Les États-Unis"
@@ -14110,12 +19660,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "fi60",
         "text": "Dans quelle ville américaine se déroule l'histoire de « Rocky » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "New York"
@@ -14132,12 +19682,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "fi61",
         "text": "Qui joue avec Bourvil dans « La Grande Vadrouille » (1966) ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Fernandel"
@@ -14154,12 +19704,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "fi62",
         "text": "Lesquels de ces films sont des westerns ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Alien"
@@ -14185,12 +19735,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "fi64",
         "text": "Quel studio a pour logo une montagne entourée d'étoiles ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Warner Bros."
@@ -14207,13 +19757,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "fi65",
         "text": "Quelle céréale sert à fabriquer le pop-corn des salles de cinéma ?",
         "image": "/quiz/films/fi65.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le riz"
@@ -14230,12 +19780,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "fi66",
         "text": "Quel acteur incarne Iron Man dans les films Marvel ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Chris Hemsworth"
@@ -14252,12 +19802,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "fi67",
         "text": "Lequel de ces films est une comédie musicale ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Gladiator"
@@ -14280,12 +19830,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "fi68",
         "text": "Lesquels de ces films sont sortis dans les années 1980 ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Titanic"
@@ -14304,12 +19854,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           2
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "fi69",
         "text": "À quelle profession est associé le fauteuil pliant en toile, avec son nom écrit au dos, sur un tournage ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le cascadeur"
@@ -14326,12 +19876,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "fi70",
         "text": "Quel acteur n'a jamais incarné James Bond ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Sean Connery"
@@ -14354,12 +19904,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           5
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "fi71",
         "text": "Dans quelle ville se tient la cérémonie des Oscars ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Las Vegas"
@@ -14382,12 +19932,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "fi72",
         "text": "Quel est le premier long métrage d'animation de Disney (1937) ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Bambi"
@@ -14410,12 +19960,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "fi73",
         "text": "Lesquels de ces mots désignent des techniques de cinéma ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Penalty"
@@ -14441,13 +19991,13 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "fi74",
         "text": "Quel pionnier français du cinéma a réalisé « Le Voyage dans la Lune » (1902) ?",
         "image": "/quiz/films/fi74.png",
+        "seconds": 20,
         "choices": [
           {
             "text": "Louis Lumière"
@@ -14464,12 +20014,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "fi75",
         "text": "Quel film de la saga « Star Wars » est sorti en premier, en 1977 ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "La Menace fantôme"
@@ -14492,8 +20042,709 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           4
+        ]
+      },
+      {
+        "id": "fi76",
+        "text": "« E.T. l'extra-terrestre » a été réalisé par George Lucas.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
         ],
-        "seconds": 20
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "fi77",
+        "text": "George Lucas est le créateur de la saga « Star Wars ».",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "fi78",
+        "text": "« Shrek » est un film d'animation du studio DreamWorks.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "fi79",
+        "text": "« Jurassic Park » est adapté d'un roman de Michael Crichton.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "fi80",
+        "text": "Dans le film « Casablanca » (1942), l'action se déroule à Paris.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "fi81",
+        "text": "Qui a réalisé « Le Silence des agneaux » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Jonathan Demme"
+          },
+          {
+            "text": "David Fincher"
+          },
+          {
+            "text": "Brian De Palma"
+          },
+          {
+            "text": "Oliver Stone"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "fi82",
+        "text": "Quel acteur joue Forrest Gump ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Kevin Costner"
+          },
+          {
+            "text": "Tom Cruise"
+          },
+          {
+            "text": "Bill Murray"
+          },
+          {
+            "text": "Tom Hanks"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "fi83",
+        "text": "Qui a réalisé « Shining » (1980) ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "John Carpenter"
+          },
+          {
+            "text": "Wes Craven"
+          },
+          {
+            "text": "Stanley Kubrick"
+          },
+          {
+            "text": "Roman Polanski"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "fi84",
+        "text": "Quel film Pixar met en scène un petit robot nettoyeur de déchets ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Cars"
+          },
+          {
+            "text": "WALL·E"
+          },
+          {
+            "text": "Ratatouille"
+          },
+          {
+            "text": "Rebelle"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "fi85",
+        "text": "Quel film Pixar suit un poisson-clown parti retrouver son fils ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le Monde de Nemo"
+          },
+          {
+            "text": "Le Monde de Dory"
+          },
+          {
+            "text": "Vaiana"
+          },
+          {
+            "text": "Shark Tale"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "fi86",
+        "text": "Quel film Disney de 2013 met en scène deux sœurs, Elsa et Anna ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Raiponce"
+          },
+          {
+            "text": "Vaiana"
+          },
+          {
+            "text": "Encanto"
+          },
+          {
+            "text": "La Reine des neiges"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "fi87",
+        "text": "Quelle actrice joue Katniss Everdeen dans « Hunger Games » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Emma Stone"
+          },
+          {
+            "text": "Shailene Woodley"
+          },
+          {
+            "text": "Jennifer Lawrence"
+          },
+          {
+            "text": "Kristen Stewart"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "fi88",
+        "text": "Quel acteur incarne Thor dans les films Marvel ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Chris Evans"
+          },
+          {
+            "text": "Chris Hemsworth"
+          },
+          {
+            "text": "Chris Pratt"
+          },
+          {
+            "text": "Tom Hiddleston"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "fi89",
+        "text": "Quel acteur français joue le héros d'« OSS 117 » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Jean Dujardin"
+          },
+          {
+            "text": "Gad Elmaleh"
+          },
+          {
+            "text": "Vincent Cassel"
+          },
+          {
+            "text": "Omar Sy"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "fi90",
+        "text": "Quel film de 1939 se déroule pendant la guerre de Sécession ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Casablanca"
+          },
+          {
+            "text": "Citizen Kane"
+          },
+          {
+            "text": "Le Magicien d'Oz"
+          },
+          {
+            "text": "Autant en emporte le vent"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "fi91",
+        "text": "Dans quel film entend-on le mot « Rosebud » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Casablanca"
+          },
+          {
+            "text": "Sueurs froides"
+          },
+          {
+            "text": "Citizen Kane"
+          },
+          {
+            "text": "Psychose"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "fi92",
+        "text": "Qui a réalisé « Les 400 coups » (1959) ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Jean-Luc Godard"
+          },
+          {
+            "text": "François Truffaut"
+          },
+          {
+            "text": "Éric Rohmer"
+          },
+          {
+            "text": "Claude Chabrol"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "fi93",
+        "text": "Qui a réalisé « À bout de souffle » (1960) ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Jean-Luc Godard"
+          },
+          {
+            "text": "François Truffaut"
+          },
+          {
+            "text": "Jean Renoir"
+          },
+          {
+            "text": "Louis Malle"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "fi94",
+        "text": "Qui a réalisé le film muet « Metropolis » (1927) ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Friedrich Murnau"
+          },
+          {
+            "text": "Charlie Chaplin"
+          },
+          {
+            "text": "Georges Méliès"
+          },
+          {
+            "text": "Fritz Lang"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "fi95",
+        "text": "Quel film de Christopher Nolan a remporté l'Oscar du meilleur film en 2024 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Dunkerque"
+          },
+          {
+            "text": "Inception"
+          },
+          {
+            "text": "Oppenheimer"
+          },
+          {
+            "text": "Tenet"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "fi96",
+        "text": "Quel acteur joue le Joker dans « Joker » (2019) ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Jared Leto"
+          },
+          {
+            "text": "Joaquin Phoenix"
+          },
+          {
+            "text": "Jack Nicholson"
+          },
+          {
+            "text": "Heath Ledger"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "fi97",
+        "text": "Quelle saga met en scène Dominic Toretto et ses voitures ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Fast & Furious"
+          },
+          {
+            "text": "Taxi"
+          },
+          {
+            "text": "Need for Speed"
+          },
+          {
+            "text": "Cars"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "fi98",
+        "text": "Lesquels sont des films de Christopher Nolan ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Prisoners"
+          },
+          {
+            "text": "Tenet"
+          },
+          {
+            "text": "Dunkerque"
+          },
+          {
+            "text": "Arrival"
+          },
+          {
+            "text": "Gravity"
+          },
+          {
+            "text": "Memento"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "fi99",
+        "text": "Lesquels sont des films de Quentin Tarantino ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Jackie Brown"
+          },
+          {
+            "text": "Heat"
+          },
+          {
+            "text": "Django Unchained"
+          },
+          {
+            "text": "Fight Club"
+          },
+          {
+            "text": "Seven"
+          },
+          {
+            "text": "Kill Bill"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "fi100",
+        "text": "Lesquels sont des films de la saga « Harry Potter » ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Le Retour du roi"
+          },
+          {
+            "text": "Le Prisonnier d'Azkaban"
+          },
+          {
+            "text": "Les Deux Tours"
+          },
+          {
+            "text": "La Coupe de feu"
+          },
+          {
+            "text": "Le Prince de sang-mêlé"
+          },
+          {
+            "text": "Le Hobbit"
+          }
+        ],
+        "correct": [
+          1,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "fi101",
+        "text": "Lesquels sont des films de Ridley Scott ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Blade Runner"
+          },
+          {
+            "text": "Terminator"
+          },
+          {
+            "text": "Rambo"
+          },
+          {
+            "text": "Thelma & Louise"
+          },
+          {
+            "text": "Alien"
+          },
+          {
+            "text": "Predator"
+          }
+        ],
+        "correct": [
+          0,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "fi102",
+        "text": "Lesquels sont des films de James Cameron ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Terminator"
+          },
+          {
+            "text": "Total Recall"
+          },
+          {
+            "text": "Predator"
+          },
+          {
+            "text": "Aliens"
+          },
+          {
+            "text": "Abyss"
+          },
+          {
+            "text": "Robocop"
+          }
+        ],
+        "correct": [
+          0,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "fi103",
+        "text": "Lesquels sont des films avec Tom Hanks ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Gladiator"
+          },
+          {
+            "text": "Seul au monde"
+          },
+          {
+            "text": "Seven"
+          },
+          {
+            "text": "Philadelphia"
+          },
+          {
+            "text": "Titanic"
+          },
+          {
+            "text": "Apollo 13"
+          }
+        ],
+        "correct": [
+          1,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "fi104",
+        "text": "Lesquels ont remporté l'Oscar du meilleur film ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Gladiator"
+          },
+          {
+            "text": "Pulp Fiction"
+          },
+          {
+            "text": "Forrest Gump"
+          },
+          {
+            "text": "Parasite"
+          },
+          {
+            "text": "Avatar"
+          },
+          {
+            "text": "Inception"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "fi105",
+        "text": "Lesquels sont des films d'animation DreamWorks ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Toy Story"
+          },
+          {
+            "text": "Là-haut"
+          },
+          {
+            "text": "Madagascar"
+          },
+          {
+            "text": "Kung Fu Panda"
+          },
+          {
+            "text": "Shrek"
+          },
+          {
+            "text": "Cars"
+          }
+        ],
+        "correct": [
+          2,
+          3,
+          4
+        ],
+        "multiple": true
       }
     ]
   },
@@ -14507,6 +20758,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "ga01",
         "text": "De quel pays vient le kimchi ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "La Corée"
@@ -14523,13 +20775,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ga02",
         "text": "Comment appelle-t-on cette découpe en tout petits dés ?",
         "image": "/quiz/gastronomie/ga02.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "La julienne"
@@ -14546,12 +20798,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ga03",
         "text": "Le wasabi est une spécialité de la cuisine italienne.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -14562,12 +20814,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "ga04",
         "text": "Lesquels de ces fromages sont français ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Camembert"
@@ -14593,12 +20845,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ga05",
         "text": "Quel fromage porte le nom d'un village normand ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le comté"
@@ -14615,13 +20867,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ga06",
         "text": "Comment appelle-t-on cette découpe de légumes en fins bâtonnets ?",
         "image": "/quiz/gastronomie/ga06.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "La chiffonnade"
@@ -14638,12 +20890,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ga07",
         "text": "Le houmous est préparé à partir de pois chiches.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -14654,12 +20906,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "ga08",
         "text": "Que fait-on quand on « nappe » un plat ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "On le recouvre de sauce"
@@ -14673,12 +20925,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ga09",
         "text": "Lesquels de ces ingrédients entrent dans une pâte à crêpes ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Fromage râpé"
@@ -14704,13 +20956,13 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ga10",
         "text": "De quel fromage s'agit-il ?",
         "image": "/quiz/gastronomie/ga10.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "L'emmental"
@@ -14727,12 +20979,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ga11",
         "text": "Lequel de ces fromages est originaire d'Italie ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le gruyère"
@@ -14755,12 +21007,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ga12",
         "text": "De quelle région est originaire la moutarde de Dijon ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "La Provence"
@@ -14777,12 +21029,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ga14",
         "text": "Lequel de ces fruits de mer est un crustacé ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "La Saint-Jacques"
@@ -14805,12 +21057,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           4
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ga15",
         "text": "Lesquels de ces plats sont des spécialités italiennes ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Tajine"
@@ -14836,12 +21088,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ga16",
         "text": "De quelle cuisine le curry est-il typique ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "La cuisine indienne"
@@ -14855,12 +21107,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ga18",
         "text": "Le gaspacho est une soupe qui se mange traditionnellement très chaude.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -14871,12 +21123,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "ga19",
         "text": "Quel fruit est à l'origine de la célèbre tarte Tatin ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "La pêche"
@@ -14893,12 +21145,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ga20",
         "text": "Lesquels de ces produits sont des produits laitiers ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Tofu"
@@ -14917,12 +21169,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ga21",
         "text": "Quel fruit est la base du guacamole ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "L'avocat"
@@ -14936,13 +21188,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ga22",
         "text": "À quoi sert cet ustensile ?",
         "image": "/quiz/gastronomie/ga22.jpg",
+        "seconds": 17,
         "choices": [
           {
             "text": "À égoutter les aliments"
@@ -14956,12 +21208,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "ga23",
         "text": "La choucroute est une spécialité de quelle région ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "L'Alsace"
@@ -14975,12 +21227,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ga24",
         "text": "Quelle spécialité mange-t-on traditionnellement à la Chandeleur ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Des crêpes"
@@ -14997,12 +21249,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ga26",
         "text": "De quel pays vient le goulasch, ragoût de bœuf au paprika ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le Portugal"
@@ -15025,12 +21277,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ga27",
         "text": "Lesquels de ces plats sont des spécialités françaises ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Moussaka"
@@ -15049,12 +21301,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           2
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ga28",
         "text": "Quel gâteau mange-t-on à l'Épiphanie, en janvier ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "La galette des rois"
@@ -15068,12 +21320,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ga30",
         "text": "Le tofu est fabriqué à partir de lait de vache.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -15084,12 +21336,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "ga31",
         "text": "Qu'est-ce qu'un roux en cuisine ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Beurre et farine cuits"
@@ -15103,12 +21355,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ga32",
         "text": "Lesquels de ces produits sont d'origine animale ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Farine"
@@ -15134,13 +21386,13 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ga33",
         "text": "Les couleurs de la pizza Margherita évoquent le drapeau de quel pays ?",
         "image": "/quiz/gastronomie/ga33.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "La Hongrie"
@@ -15157,12 +21409,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ga34",
         "text": "Quelle sauce froide est faite d'un jaune d'œuf et d'huile ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "La béchamel"
@@ -15179,12 +21431,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ga35",
         "text": "Que fait-on quand on « déglace » une poêle ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "On ajoute un liquide"
@@ -15198,12 +21450,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ga37",
         "text": "Lequel de ces desserts est italien ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le mochi"
@@ -15226,12 +21478,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           4
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ga38",
         "text": "Lesquelles de ces pâtes sont de forme longue ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Farfalle"
@@ -15257,12 +21509,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ga39",
         "text": "Le café est préparé à partir des graines de quelle plante ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le caféier"
@@ -15279,13 +21531,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ga40",
         "text": "Comment s'appelle ce récipient à fondue ?",
         "image": "/quiz/gastronomie/ga40.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Une cocotte"
@@ -15302,12 +21554,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ga41",
         "text": "Quelle épice donne sa couleur jaune au curry ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le poivre"
@@ -15324,12 +21576,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ga42",
         "text": "La ratatouille est une spécialité du nord de la France.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -15340,12 +21592,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "ga44",
         "text": "Lesquels de ces aliments contiennent habituellement du gluten ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Riz"
@@ -15371,12 +21623,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ga45",
         "text": "La paella est une spécialité espagnole.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -15387,12 +21639,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "ga46",
         "text": "Quelle herbe est la base du pesto génois ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Le basilic"
@@ -15406,13 +21658,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ga47",
         "text": "Comment s'appelle cette viennoiserie ?",
         "image": "/quiz/gastronomie/ga47.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Un croissant"
@@ -15429,12 +21681,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ga48",
         "text": "Quel fromage français est un célèbre fromage bleu ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le brie"
@@ -15451,12 +21703,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ga49",
         "text": "Lesquels de ces fruits ont un noyau ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Abricot"
@@ -15482,12 +21734,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           2
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ga50",
         "text": "De quelle région vient la bouillabaisse ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "La Provence"
@@ -15501,12 +21753,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ga51",
         "text": "Comment appelle-t-on les entailles faites sur le dessus de la baguette avant cuisson ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Les moulures"
@@ -15523,12 +21775,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ga52",
         "text": "Comment appelle-t-on la cuisson lente, à feu doux, dans un liquide ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Flamber"
@@ -15545,12 +21797,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ga53",
         "text": "L'huile d'olive est extraite de quel fruit ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "L'olive"
@@ -15564,12 +21816,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ga55",
         "text": "Que signifie « blanchir » des légumes ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Les ébouillanter brièvement"
@@ -15586,12 +21838,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ga56",
         "text": "Lesquels de ces aliments sont des fruits à coque ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Noix"
@@ -15617,12 +21869,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ga57",
         "text": "Quel plat japonais associe du riz vinaigré à du poisson cru ou d'autres garnitures ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Les takoyaki"
@@ -15639,12 +21891,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ga58",
         "text": "Que signifie « al dente » pour des pâtes ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Cuites mais encore fermes"
@@ -15658,13 +21910,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ga59",
         "text": "Comment s'appelle cet ustensile de cuisine ?",
         "image": "/quiz/gastronomie/ga59.jpg",
+        "seconds": 17,
         "choices": [
           {
             "text": "Un fouet"
@@ -15678,12 +21930,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "ga60",
         "text": "Quel produit laitier est la base du tzatziki ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le beurre"
@@ -15700,12 +21952,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ga61",
         "text": "Lesquels de ces fromages sont faits avec du lait de chèvre ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Comté"
@@ -15724,12 +21976,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           2
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ga62",
         "text": "Comment appelle-t-on le plat servi avant le plat principal ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "L'entrée"
@@ -15743,13 +21995,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ga63",
         "text": "De quel pays le sushi est-il une spécialité ?",
         "image": "/quiz/gastronomie/ga63.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "La Chine"
@@ -15766,12 +22018,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ga64",
         "text": "Quelle sauce blanche se prépare avec beurre, farine et lait ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "La béchamel"
@@ -15788,12 +22040,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ga65",
         "text": "Le roquefort est un fromage au lait de brebis.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -15804,12 +22056,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "ga67",
         "text": "Lesquelles de ces boissons ne contiennent pas d'alcool ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Limonade"
@@ -15835,12 +22087,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ga68",
         "text": "Dans quel pays le gouda est-il célèbre ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "La Grèce"
@@ -15857,12 +22109,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ga69",
         "text": "Combien de temps cuit environ un œuf à la coque ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "3 minutes"
@@ -15876,12 +22128,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "ga70",
         "text": "Quelle partie de l'œuf utilise-t-on pour faire des œufs en neige ?",
+        "seconds": 17,
         "choices": [
           {
             "text": "Le blanc"
@@ -15895,12 +22147,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "ga71",
         "text": "Le sirop d'érable est fabriqué à partir de la sève d'un arbre.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -15911,12 +22163,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "ga72",
         "text": "Lesquels de ces produits sont des épices ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Ciboulette"
@@ -15942,12 +22194,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "ga73",
         "text": "Quelle épice, tirée d'un crocus, est l'une des plus chères au monde ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le curcuma"
@@ -15964,13 +22216,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "ga74",
         "text": "Que devient ce fruit une fois séché ?",
         "image": "/quiz/gastronomie/ga74.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Une datte"
@@ -15987,12 +22239,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "ga75",
         "text": "Quelle céréale cuit-on pour faire un risotto ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Le riz"
@@ -16006,8 +22258,769 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
+        ]
+      },
+      {
+        "id": "ga76",
+        "text": "La feta est un fromage originaire de Grèce.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
         ],
-        "seconds": 12
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ga77",
+        "text": "Le champagne est produit exclusivement en Bourgogne.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ga78",
+        "text": "Le couscous est une spécialité d'Afrique du Nord.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ga79",
+        "text": "Le parmesan est un fromage espagnol.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ga80",
+        "text": "Le chorizo est une charcuterie espagnole.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ga81",
+        "text": "La tequila est fabriquée à partir d'agave.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ga82",
+        "text": "Quel plat marocain cuit dans un récipient conique en terre cuite ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le couscous"
+          },
+          {
+            "text": "La pastilla"
+          },
+          {
+            "text": "La harira"
+          },
+          {
+            "text": "Le tajine"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "ga83",
+        "text": "De quel pays viennent les tacos ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "L'Espagne"
+          },
+          {
+            "text": "Le Pérou"
+          },
+          {
+            "text": "Le Mexique"
+          },
+          {
+            "text": "Le Brésil"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "ga84",
+        "text": "De quel pays vient la moussaka ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "La Turquie"
+          },
+          {
+            "text": "La Grèce"
+          },
+          {
+            "text": "L'Italie"
+          },
+          {
+            "text": "Le Liban"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ga85",
+        "text": "De quel pays vient le pad thaï ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "La Thaïlande"
+          },
+          {
+            "text": "Le Vietnam"
+          },
+          {
+            "text": "La Chine"
+          },
+          {
+            "text": "Le Japon"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ga86",
+        "text": "De quel pays vient la soupe pho ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "La Thaïlande"
+          },
+          {
+            "text": "Le Cambodge"
+          },
+          {
+            "text": "La Corée"
+          },
+          {
+            "text": "Le Vietnam"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "ga87",
+        "text": "De quel pays vient la poutine ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Les États-Unis"
+          },
+          {
+            "text": "La Suisse"
+          },
+          {
+            "text": "Le Canada"
+          },
+          {
+            "text": "La Russie"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "ga88",
+        "text": "De quel pays vient la feijoada ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le Portugal"
+          },
+          {
+            "text": "Le Brésil"
+          },
+          {
+            "text": "L'Argentine"
+          },
+          {
+            "text": "Le Mexique"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ga89",
+        "text": "De quel pays vient la Sachertorte, un gâteau au chocolat ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "L'Autriche"
+          },
+          {
+            "text": "La Suisse"
+          },
+          {
+            "text": "L'Allemagne"
+          },
+          {
+            "text": "La Hongrie"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ga90",
+        "text": "Quel pays est célèbre pour le haggis ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "L'Irlande"
+          },
+          {
+            "text": "Le Pays de Galles"
+          },
+          {
+            "text": "L'Angleterre"
+          },
+          {
+            "text": "L'Écosse"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "ga91",
+        "text": "Quel dessert se reconnaît à sa couche de sucre caramélisé à la surface ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le flan"
+          },
+          {
+            "text": "La panna cotta"
+          },
+          {
+            "text": "La crème brûlée"
+          },
+          {
+            "text": "L'île flottante"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "ga92",
+        "text": "Quelle pâtisserie est un chou allongé garni de crème et glacé ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "La religieuse"
+          },
+          {
+            "text": "L'éclair"
+          },
+          {
+            "text": "Le Paris-Brest"
+          },
+          {
+            "text": "Le mille-feuille"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ga93",
+        "text": "Quelle pâtisserie en forme de couronne est garnie de crème pralinée ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le Paris-Brest"
+          },
+          {
+            "text": "La tarte Tatin"
+          },
+          {
+            "text": "Le saint-honoré"
+          },
+          {
+            "text": "Le far breton"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ga94",
+        "text": "Quel légume est à la base de la choucroute ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le navet"
+          },
+          {
+            "text": "La betterave"
+          },
+          {
+            "text": "Le poireau"
+          },
+          {
+            "text": "Le chou"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "ga95",
+        "text": "De quelle région vient le piment d'Espelette ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "La Bretagne"
+          },
+          {
+            "text": "La Corse"
+          },
+          {
+            "text": "Le Pays basque"
+          },
+          {
+            "text": "L'Alsace"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "ga96",
+        "text": "De quelle région vient le comté ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "La Normandie"
+          },
+          {
+            "text": "La Franche-Comté"
+          },
+          {
+            "text": "L'Auvergne"
+          },
+          {
+            "text": "La Savoie"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ga97",
+        "text": "Quelle boisson est obtenue à partir de raisin fermenté ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le vin"
+          },
+          {
+            "text": "Le cidre"
+          },
+          {
+            "text": "La bière"
+          },
+          {
+            "text": "Le sirop"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ga98",
+        "text": "Quel animal fournit le foie utilisé pour le foie gras ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le porc"
+          },
+          {
+            "text": "Le veau"
+          },
+          {
+            "text": "Le lapin"
+          },
+          {
+            "text": "Le canard ou l'oie"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "ga99",
+        "text": "Lesquels entrent traditionnellement dans une fondue savoyarde ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Le beaufort"
+          },
+          {
+            "text": "Le comté"
+          },
+          {
+            "text": "Le munster"
+          },
+          {
+            "text": "L'emmental"
+          },
+          {
+            "text": "Le cantal"
+          },
+          {
+            "text": "Le roquefort"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ga100",
+        "text": "Lesquels entrent dans la ratatouille ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "L'aubergine"
+          },
+          {
+            "text": "La courgette"
+          },
+          {
+            "text": "Le navet"
+          },
+          {
+            "text": "Le poivron"
+          },
+          {
+            "text": "Le brocoli"
+          },
+          {
+            "text": "Le chou"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ga101",
+        "text": "Lesquels sont des fromages italiens ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "La mozzarella"
+          },
+          {
+            "text": "Le gorgonzola"
+          },
+          {
+            "text": "Le parmesan"
+          },
+          {
+            "text": "Le brie"
+          },
+          {
+            "text": "Le gouda"
+          },
+          {
+            "text": "Le cantal"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ga102",
+        "text": "Lesquels sont des plats asiatiques ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Le pad thaï"
+          },
+          {
+            "text": "Le bibimbap"
+          },
+          {
+            "text": "Le ramen"
+          },
+          {
+            "text": "La moussaka"
+          },
+          {
+            "text": "La paella"
+          },
+          {
+            "text": "Les lasagnes"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ga103",
+        "text": "Lesquels sont des fruits rouges ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Le citron"
+          },
+          {
+            "text": "La banane"
+          },
+          {
+            "text": "La poire"
+          },
+          {
+            "text": "La framboise"
+          },
+          {
+            "text": "La fraise"
+          },
+          {
+            "text": "La groseille"
+          }
+        ],
+        "correct": [
+          3,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ga104",
+        "text": "Lesquels sont des légumes-racines ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "La betterave"
+          },
+          {
+            "text": "La tomate"
+          },
+          {
+            "text": "Le panais"
+          },
+          {
+            "text": "Le poivron"
+          },
+          {
+            "text": "La carotte"
+          },
+          {
+            "text": "La courgette"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ga105",
+        "text": "Lesquelles sont des herbes aromatiques ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Le romarin"
+          },
+          {
+            "text": "Le persil"
+          },
+          {
+            "text": "Le paprika"
+          },
+          {
+            "text": "Le cumin"
+          },
+          {
+            "text": "La cannelle"
+          },
+          {
+            "text": "Le thym"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ga106",
+        "text": "Lesquels sont des desserts français ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Le mille-feuille"
+          },
+          {
+            "text": "La tarte Tatin"
+          },
+          {
+            "text": "Le clafoutis"
+          },
+          {
+            "text": "Le baklava"
+          },
+          {
+            "text": "Le cheesecake"
+          },
+          {
+            "text": "Le tiramisu"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ga107",
+        "text": "Quel pays est célèbre pour ses gaufres et ses frites ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Les Pays-Bas"
+          },
+          {
+            "text": "La Belgique"
+          },
+          {
+            "text": "L'Allemagne"
+          },
+          {
+            "text": "La Suisse"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ga108",
+        "text": "Quel est l'ingrédient de base du pain ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "La farine"
+          },
+          {
+            "text": "Le riz"
+          },
+          {
+            "text": "Le maïs"
+          },
+          {
+            "text": "La pomme de terre"
+          }
+        ],
+        "correct": [
+          0
+        ]
       }
     ]
   },
@@ -16021,6 +23034,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "gm01",
         "text": "Le Nil se jette dans la mer Méditerranée.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -16031,13 +23045,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "gm02",
         "text": "Quel pays a ce drapeau ?",
         "image": "/quiz/geographie-monde/gm02.png",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le Japon"
@@ -16054,12 +23068,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "gm03",
         "text": "Lesquelles de ces villes sont des capitales ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Berlin"
@@ -16085,12 +23099,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "gm04",
         "text": "Quelle est la capitale de l'Australie ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Sydney"
@@ -16107,12 +23121,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "gm05",
         "text": "Quel est le plus grand pays du monde par sa superficie ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "La Russie"
@@ -16129,13 +23143,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "gm06",
         "text": "À quel pays appartient ce drapeau ?",
         "image": "/quiz/geographie-monde/gm06.png",
+        "seconds": 17,
         "choices": [
           {
             "text": "L'Irlande"
@@ -16149,12 +23163,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "gm07",
         "text": "Quel fleuve traverse Paris ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "La Seine"
@@ -16168,12 +23182,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "gm08",
         "text": "Par lesquels de ces pays passe l'équateur ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le Kenya"
@@ -16192,12 +23206,12 @@ export const GENERATED_THEMES: Theme[] = [
           0,
           2
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "gm09",
         "text": "Quelle est la plus haute montagne du monde ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "L'Everest"
@@ -16214,13 +23228,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "gm10",
         "text": "De quel pays est ce drapeau ?",
         "image": "/quiz/geographie-monde/gm10.png",
+        "seconds": 20,
         "choices": [
           {
             "text": "La Norvège"
@@ -16237,12 +23251,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "gm11",
         "text": "Quelle ville est la capitale du Japon ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Osaka"
@@ -16265,12 +23279,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "gm12",
         "text": "Sur quel continent se trouve le Kenya ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "L'Asie"
@@ -16287,12 +23301,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "gm13",
         "text": "Lesquels de ces pays n'ont pas d'accès à la mer ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le Portugal"
@@ -16319,13 +23333,13 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "gm14",
         "text": "Quel pays a ce drapeau bicolore ?",
         "image": "/quiz/geographie-monde/gm14.png",
+        "seconds": 20,
         "choices": [
           {
             "text": "La Suède"
@@ -16342,12 +23356,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "gm15",
         "text": "La capitale de la Turquie est Istanbul.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -16358,12 +23372,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "gm16",
         "text": "Quelle est la capitale du Brésil ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Rio de Janeiro"
@@ -16380,12 +23394,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "gm17",
         "text": "Quel océan sépare l'Europe de l'Amérique ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "L'océan Pacifique"
@@ -16399,12 +23413,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "gm18",
         "text": "Lesquelles de ces terres sont des îles ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Madagascar"
@@ -16431,13 +23445,13 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "gm19",
         "text": "De quel pays est ce drapeau carré ?",
         "image": "/quiz/geographie-monde/gm19.png",
+        "seconds": 20,
         "choices": [
           {
             "text": "La Suisse"
@@ -16454,12 +23468,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "gm20",
         "text": "Quelle est la capitale de la Suisse ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Zurich"
@@ -16476,12 +23490,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "gm21",
         "text": "Quel détroit sépare l'Europe de l'Afrique à l'ouest ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le détroit de Gibraltar"
@@ -16498,13 +23512,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "gm22",
         "text": "Quel pays a ce drapeau à neuf bandes ?",
         "image": "/quiz/geographie-monde/gm22.png",
+        "seconds": 20,
         "choices": [
           {
             "text": "Israël"
@@ -16521,12 +23535,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "gm23",
         "text": "Lesquels de ces fleuves coulent en Afrique ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le Danube"
@@ -16552,12 +23566,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "gm24",
         "text": "Dans quel pays se trouve le Machu Picchu ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le Mexique"
@@ -16574,12 +23588,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "gm25",
         "text": "Quelle est la capitale de la Norvège ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Stockholm"
@@ -16596,13 +23610,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "gm26",
         "text": "À quel pays appartient ce drapeau ?",
         "image": "/quiz/geographie-monde/gm26.png",
+        "seconds": 20,
         "choices": [
           {
             "text": "La Belgique"
@@ -16619,12 +23633,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "gm27",
         "text": "Quel est le plus petit pays du monde par sa superficie ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Monaco"
@@ -16641,12 +23655,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "gm28",
         "text": "Lesquels de ces pays sont en Amérique du Sud ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le Mexique"
@@ -16672,12 +23686,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "gm29",
         "text": "Dans quel pays se trouve la ville de Marrakech ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le Maroc"
@@ -16694,13 +23708,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "gm30",
         "text": "À quel pays appartient ce drapeau ?",
         "image": "/quiz/geographie-monde/gm30.png",
+        "seconds": 17,
         "choices": [
           {
             "text": "Les Pays-Bas"
@@ -16717,12 +23731,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "gm31",
         "text": "Quelle chaîne de montagnes sépare la France de l'Espagne ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Les Alpes"
@@ -16739,12 +23753,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "gm32",
         "text": "Quelle est la capitale de l'Argentine ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Santiago"
@@ -16767,12 +23781,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "gm33",
         "text": "Lesquels de ces pays sont voisins de la France métropolitaine ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "L'Espagne"
@@ -16798,13 +23812,13 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "gm34",
         "text": "À quel pays appartient ce drapeau ?",
         "image": "/quiz/geographie-monde/gm34.png",
+        "seconds": 20,
         "choices": [
           {
             "text": "L'Irlande"
@@ -16821,12 +23835,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "gm35",
         "text": "Le Brésil est le plus grand pays d'Amérique du Sud.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -16837,12 +23851,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "gm36",
         "text": "Quel est le plus grand océan du monde ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "L'océan Atlantique"
@@ -16859,12 +23873,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "gm37",
         "text": "Quelle est la capitale de la Grèce ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Athènes"
@@ -16878,12 +23892,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "gm38",
         "text": "Lesquels de ces noms désignent des océans ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "L'Atlantique"
@@ -16910,12 +23924,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "gm39",
         "text": "Comment s'appelle la ligne imaginaire qui fait le tour de la Terre à égale distance des deux pôles ?",
+        "seconds": 17,
         "choices": [
           {
             "text": "Le méridien de Greenwich"
@@ -16929,12 +23943,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "gm40",
         "text": "Quelle est la capitale du Canada ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Toronto"
@@ -16951,12 +23965,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "gm41",
         "text": "Quelle est la plus grande île du monde ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Madagascar"
@@ -16973,12 +23987,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "gm42",
         "text": "Comment appelle-t-on une ligne imaginaire reliant les deux pôles ?",
+        "seconds": 17,
         "choices": [
           {
             "text": "Un parallèle"
@@ -16992,12 +24006,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "gm43",
         "text": "Lesquels de ces lieux sont des déserts ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le Sahara"
@@ -17023,12 +24037,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "gm44",
         "text": "Quelle mer borde le sud de la France ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "La Méditerranée"
@@ -17042,12 +24056,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "gm45",
         "text": "Sur quel continent se trouve le Vietnam ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "L'Asie"
@@ -17064,12 +24078,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "gm46",
         "text": "Le Sahara est le plus grand désert chaud du monde.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -17080,13 +24094,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "gm47",
         "text": "Quel pays a ce drapeau ?",
         "image": "/quiz/geographie-monde/gm47.png",
+        "seconds": 20,
         "choices": [
           {
             "text": "La Pologne"
@@ -17103,12 +24117,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "gm48",
         "text": "Lesquelles de ces villes sont en Italie ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Lyon"
@@ -17134,12 +24148,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "gm49",
         "text": "Quelle est la capitale du Portugal ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Porto"
@@ -17156,13 +24170,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "gm50",
         "text": "De quel pays est ce drapeau ?",
         "image": "/quiz/geographie-monde/gm50.png",
+        "seconds": 17,
         "choices": [
           {
             "text": "La Grèce"
@@ -17176,12 +24190,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "gm51",
         "text": "Quelle est la capitale de l'Égypte ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Alexandrie"
@@ -17204,12 +24218,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "gm52",
         "text": "Lesquels de ces pays sont en Asie ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le Népal"
@@ -17235,12 +24249,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "gm53",
         "text": "Quel est le plus long fleuve d'Europe ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le Danube"
@@ -17257,13 +24271,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "gm54",
         "text": "À quel pays appartient ce drapeau ?",
         "image": "/quiz/geographie-monde/gm54.png",
+        "seconds": 17,
         "choices": [
           {
             "text": "L'Indonésie"
@@ -17280,12 +24294,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "gm55",
         "text": "Quel pays est surnommé « le pays du Soleil-Levant » ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "La Chine"
@@ -17299,12 +24313,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "gm56",
         "text": "Barcelone est la capitale de l'Espagne.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -17315,12 +24329,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "gm57",
         "text": "Quelle est la capitale de la Pologne ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Cracovie"
@@ -17334,13 +24348,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "gm58",
         "text": "Quel pays a ce drapeau vert, blanc, vert ?",
         "image": "/quiz/geographie-monde/gm58.png",
+        "seconds": 17,
         "choices": [
           {
             "text": "Le Ghana"
@@ -17354,12 +24368,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "gm59",
         "text": "Lesquels de ces fleuves coulent en Asie ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le Gange"
@@ -17378,12 +24392,12 @@ export const GENERATED_THEMES: Theme[] = [
           0,
           2
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "gm60",
         "text": "Quel désert couvre une partie de la Mongolie et du nord de la Chine ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le désert de Gobi"
@@ -17400,12 +24414,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "gm61",
         "text": "Quelle est la capitale de la Thaïlande ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Hanoï"
@@ -17428,12 +24442,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "gm62",
         "text": "Quel est le plus grand pays d'Afrique par sa superficie ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "La R. D. du Congo"
@@ -17450,13 +24464,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "gm63",
         "text": "Quel pays a ce drapeau ?",
         "image": "/quiz/geographie-monde/gm63.png",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le Japon"
@@ -17473,12 +24487,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "gm64",
         "text": "Lesquels de ces pays sont traversés par le Danube ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "La Hongrie"
@@ -17497,12 +24511,12 @@ export const GENERATED_THEMES: Theme[] = [
           0,
           2
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "gm65",
         "text": "Le Danube traverse la ville de Budapest.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -17513,12 +24527,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "gm66",
         "text": "Quelle est la capitale de la Corée du Sud ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Busan"
@@ -17535,13 +24549,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "gm67",
         "text": "Quel pays a ce drapeau rouge, blanc et vert ?",
         "image": "/quiz/geographie-monde/gm67.png",
+        "seconds": 20,
         "choices": [
           {
             "text": "L'Italie"
@@ -17558,12 +24572,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "gm68",
         "text": "Quel pays compte plus de 17 000 îles et a Jakarta pour capitale ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "L'Indonésie"
@@ -17580,12 +24594,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "gm69",
         "text": "Lesquels de ces pays sont en Afrique ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Cuba"
@@ -17611,12 +24625,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "gm70",
         "text": "Quel est le plus haut sommet d'Afrique ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le mont Kenya"
@@ -17633,13 +24647,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "gm71",
         "text": "Quel pays a ce drapeau rouge à croix blanche ?",
         "image": "/quiz/geographie-monde/gm71.png",
+        "seconds": 25,
         "choices": [
           {
             "text": "La Norvège"
@@ -17662,12 +24676,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 25
+        ]
       },
       {
         "id": "gm72",
         "text": "Quelle est la capitale de la Belgique ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Anvers"
@@ -17690,12 +24704,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "gm73",
         "text": "Lesquels de ces pays sont voisins de l'Allemagne ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "L'Italie"
@@ -17721,12 +24735,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "gm74",
         "text": "Quel fleuve traverse Londres ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "La Tamise"
@@ -17740,12 +24754,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "gm75",
         "text": "Quel pays a la forme d'une botte ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "L'Italie"
@@ -17762,8 +24776,575 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
+        ]
+      },
+      {
+        "id": "gm76",
+        "text": "L'Antarctique est un continent.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
         ],
-        "seconds": 15
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "gm77",
+        "text": "La Russie s'étend sur deux continents.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "gm78",
+        "text": "Le Canada est plus grand que les États-Unis par sa superficie.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "gm79",
+        "text": "Quelle est la capitale du Pérou ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Quito"
+          },
+          {
+            "text": "Bogota"
+          },
+          {
+            "text": "Lima"
+          },
+          {
+            "text": "La Paz"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "gm80",
+        "text": "Quelle est la capitale du Maroc ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Casablanca"
+          },
+          {
+            "text": "Rabat"
+          },
+          {
+            "text": "Marrakech"
+          },
+          {
+            "text": "Tanger"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "gm81",
+        "text": "Quelle est la capitale de la Nouvelle-Zélande ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Wellington"
+          },
+          {
+            "text": "Auckland"
+          },
+          {
+            "text": "Christchurch"
+          },
+          {
+            "text": "Sydney"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "gm82",
+        "text": "Quelle est la capitale du Vietnam ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Hô Chi Minh-Ville"
+          },
+          {
+            "text": "Da Nang"
+          },
+          {
+            "text": "Hué"
+          },
+          {
+            "text": "Hanoï"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "gm83",
+        "text": "Quelle est la capitale de la Colombie ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Medellín"
+          },
+          {
+            "text": "Cali"
+          },
+          {
+            "text": "Bogota"
+          },
+          {
+            "text": "Caracas"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "gm84",
+        "text": "Quelle est la capitale du Kenya ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Mombasa"
+          },
+          {
+            "text": "Nairobi"
+          },
+          {
+            "text": "Kampala"
+          },
+          {
+            "text": "Dar es Salaam"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "gm85",
+        "text": "Quel est le plus grand lac d'Afrique ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le lac Victoria"
+          },
+          {
+            "text": "Le lac Tanganyika"
+          },
+          {
+            "text": "Le lac Tchad"
+          },
+          {
+            "text": "Le lac Malawi"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "gm86",
+        "text": "Quel lac de Sibérie est le plus profond du monde ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le Ladoga"
+          },
+          {
+            "text": "Le Léman"
+          },
+          {
+            "text": "Le Titicaca"
+          },
+          {
+            "text": "Le Baïkal"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "gm87",
+        "text": "Quelle mer est célèbre pour sa très forte salinité ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "La mer Rouge"
+          },
+          {
+            "text": "La mer Noire"
+          },
+          {
+            "text": "La mer Morte"
+          },
+          {
+            "text": "La mer Caspienne"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "gm88",
+        "text": "Quel canal relie l'Atlantique au Pacifique ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le canal de Suez"
+          },
+          {
+            "text": "Le canal de Panama"
+          },
+          {
+            "text": "Le canal du Midi"
+          },
+          {
+            "text": "Le canal de Kiel"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "gm89",
+        "text": "Quel canal relie la Méditerranée à la mer Rouge ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le canal de Suez"
+          },
+          {
+            "text": "Le canal de Panama"
+          },
+          {
+            "text": "Le canal de Corinthe"
+          },
+          {
+            "text": "Le canal Érié"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "gm90",
+        "text": "Dans quel pays se trouve la Grande Barrière de corail ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Les Philippines"
+          },
+          {
+            "text": "Le Mexique"
+          },
+          {
+            "text": "L'Indonésie"
+          },
+          {
+            "text": "L'Australie"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "gm91",
+        "text": "Dans quel pays se trouve la cité antique de Pétra ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "L'Égypte"
+          },
+          {
+            "text": "La Syrie"
+          },
+          {
+            "text": "La Jordanie"
+          },
+          {
+            "text": "Le Liban"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "gm92",
+        "text": "Quelle chaîne de montagnes longe l'ouest de l'Amérique du Sud ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Les Rocheuses"
+          },
+          {
+            "text": "Les Andes"
+          },
+          {
+            "text": "L'Himalaya"
+          },
+          {
+            "text": "L'Atlas"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "gm93",
+        "text": "Quelle chaîne de montagnes abrite l'Everest ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "L'Himalaya"
+          },
+          {
+            "text": "Les Andes"
+          },
+          {
+            "text": "L'Oural"
+          },
+          {
+            "text": "Le Caucase"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "gm94",
+        "text": "Quel fleuve est le plus puissant d'Amérique du Sud ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "L'Orénoque"
+          },
+          {
+            "text": "Le Paraná"
+          },
+          {
+            "text": "Le São Francisco"
+          },
+          {
+            "text": "L'Amazone"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "gm95",
+        "text": "Quel pays est surnommé « le pays des mille lacs » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "La Suède"
+          },
+          {
+            "text": "Le Canada"
+          },
+          {
+            "text": "La Finlande"
+          },
+          {
+            "text": "La Norvège"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "gm96",
+        "text": "Quel pays est surnommé « le pays du cèdre » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "La Syrie"
+          },
+          {
+            "text": "Le Liban"
+          },
+          {
+            "text": "La Jordanie"
+          },
+          {
+            "text": "Chypre"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "gm97",
+        "text": "Lesquels sont des pays d'Amérique centrale ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Le Venezuela"
+          },
+          {
+            "text": "Le Panama"
+          },
+          {
+            "text": "Le Pérou"
+          },
+          {
+            "text": "Le Guatemala"
+          },
+          {
+            "text": "La Colombie"
+          },
+          {
+            "text": "Le Costa Rica"
+          }
+        ],
+        "correct": [
+          1,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "gm98",
+        "text": "Lesquels sont des États des États-Unis ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "L'Alberta"
+          },
+          {
+            "text": "Le Québec"
+          },
+          {
+            "text": "L'Ontario"
+          },
+          {
+            "text": "L'Ohio"
+          },
+          {
+            "text": "La Floride"
+          },
+          {
+            "text": "Le Texas"
+          }
+        ],
+        "correct": [
+          3,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "gm99",
+        "text": "Lesquels sont des pays d'Océanie ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "La Malaisie"
+          },
+          {
+            "text": "Les Philippines"
+          },
+          {
+            "text": "La Nouvelle-Zélande"
+          },
+          {
+            "text": "Les Fidji"
+          },
+          {
+            "text": "Taïwan"
+          },
+          {
+            "text": "La Papouasie-N.-Guinée"
+          }
+        ],
+        "correct": [
+          2,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "gm100",
+        "text": "Lesquelles de ces villes sont en Amérique du Nord ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Lima"
+          },
+          {
+            "text": "Mexico"
+          },
+          {
+            "text": "Bogota"
+          },
+          {
+            "text": "Santiago"
+          },
+          {
+            "text": "Toronto"
+          },
+          {
+            "text": "Chicago"
+          }
+        ],
+        "correct": [
+          1,
+          4,
+          5
+        ],
+        "multiple": true
       }
     ]
   },
@@ -17777,6 +25358,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "hf01",
         "text": "Vercingétorix a affronté Jules César à Alésia.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -17787,12 +25369,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "hf02",
         "text": "La fleur de lys ornait les armes de quel régime ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le Second Empire"
@@ -17809,12 +25391,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "hf03",
         "text": "Lesquels sont des rois de France ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Vercingétorix"
@@ -17840,12 +25422,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "hf04",
         "text": "Napoléon Ier est né en Corse.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -17856,12 +25438,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "hf05",
         "text": "Louis XVI a été guillotiné.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -17872,13 +25454,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "hf06",
         "text": "Quel empereur a décidé en 1806 la construction de ce monument parisien ?",
         "image": "/quiz/histoire-france/hf06.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Napoléon Ier"
@@ -17895,12 +25477,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "hf07",
         "text": "Jeanne d'Arc a été brûlée à Rouen.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -17911,12 +25493,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "hf08",
         "text": "Lesquels ont été empereurs des Français ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Napoléon III"
@@ -17935,12 +25517,12 @@ export const GENERATED_THEMES: Theme[] = [
           0,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "hf09",
         "text": "Clovis est le fondateur de la dynastie capétienne.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -17951,13 +25533,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "hf10",
         "text": "À quoi servait cet ouvrage romain, le pont du Gard ?",
         "image": "/quiz/histoire-france/hf10.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "À surveiller la mer"
@@ -17974,12 +25556,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "hf11",
         "text": "La guerre de Cent Ans a duré exactement cent ans.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -17990,12 +25572,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "hf12",
         "text": "Lesquels de ces monuments parisiens datent du XIXe siècle ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "l'Opéra Garnier"
@@ -18021,12 +25603,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "hf13",
         "text": "En quelle année a eu lieu la prise de la Bastille ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "1792"
@@ -18043,13 +25625,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hf14",
         "text": "Quel style d'architecture reconnaît-on à ces arcs brisés ?",
         "image": "/quiz/histoire-france/hf14.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le style classique"
@@ -18066,12 +25648,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "hf15",
         "text": "Quel roi des Francs a été baptisé à Reims vers 500 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Clovis"
@@ -18088,12 +25670,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hf16",
         "text": "Lesquelles de ces batailles ont eu lieu pendant la Grande Guerre ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "la Marne"
@@ -18119,12 +25701,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "hf17",
         "text": "En quelle année Napoléon s'est-il fait sacrer empereur ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "1799"
@@ -18141,12 +25723,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hf18",
         "text": "Où Napoléon a-t-il été définitivement battu en 1815 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "À Austerlitz"
@@ -18163,13 +25745,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hf19",
         "text": "Comment s'appelle la tour principale d'un château fort ?",
         "image": "/quiz/histoire-france/hf19.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le donjon"
@@ -18186,12 +25768,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "hf20",
         "text": "Sur quelle île Napoléon est-il mort en 1821 ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "L'île d'Elbe"
@@ -18205,12 +25787,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "hf21",
         "text": "Lesquels étaient des alliés de la France en 1914 ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "le Royaume-Uni"
@@ -18236,12 +25818,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "hf22",
         "text": "Qui a battu une armée venue d'Espagne à Poitiers en 732 ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Charles Martel"
@@ -18255,13 +25837,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "hf23",
         "text": "Pour quel événement cette tour de fer a-t-elle été bâtie en 1889 ?",
         "image": "/quiz/histoire-france/hf23.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "La fin de la guerre de 1870"
@@ -18278,12 +25860,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "hf24",
         "text": "Quelle ville Jeanne d'Arc a-t-elle délivrée en 1429 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Paris"
@@ -18300,12 +25882,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hf26",
         "text": "En quelle année a débuté la Première Guerre mondiale ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "1918"
@@ -18322,12 +25904,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hf27",
         "text": "En quelle année s'est terminée la Seconde Guerre mondiale en Europe ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "1946"
@@ -18344,13 +25926,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hf28",
         "text": "Qui naviguait sur ces bateaux avant de s'installer en Normandie ?",
         "image": "/quiz/histoire-france/hf28.png",
+        "seconds": 20,
         "choices": [
           {
             "text": "Les Sarrasins"
@@ -18367,12 +25949,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "hf29",
         "text": "Quel jour célèbre-t-on la fête nationale française ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Le 4 juillet"
@@ -18386,12 +25968,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "hf30",
         "text": "Lesquels ont été présidents de la Ve République ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Georges Pompidou"
@@ -18417,12 +25999,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "hf31",
         "text": "Quelle reine de France a été guillotinée en 1793 ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Anne d'Autriche"
@@ -18436,13 +26018,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "hf32",
         "text": "Ces pierres dressées, comme à Carnac, datent de quelle période ?",
         "image": "/quiz/histoire-france/hf32.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "L'Antiquité romaine"
@@ -18459,12 +26041,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "hf33",
         "text": "Quel texte de 1789 proclame les droits des citoyens ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "La Déclaration des droits"
@@ -18481,12 +26063,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hf34",
         "text": "Lesquels sont des châteaux de la Loire ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Fontainebleau"
@@ -18512,12 +26094,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "hf35",
         "text": "Quel roi a signé l'édit de Nantes en 1598 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Louis XIII"
@@ -18534,13 +26116,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hf36",
         "text": "Ces peintures de la grotte de Lascaux datent de...",
         "image": "/quiz/histoire-france/hf36.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "La Préhistoire"
@@ -18557,12 +26139,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "hf37",
         "text": "Quel roi a remporté la bataille de Marignan en 1515 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Louis XI"
@@ -18579,12 +26161,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hf38",
         "text": "Lesquels de ces événements ont eu lieu en 1789 ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "la Déclaration des droits"
@@ -18610,12 +26192,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "hf39",
         "text": "Quel château de la Loire possède un célèbre escalier à double révolution ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Chambord"
@@ -18629,12 +26211,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "hf40",
         "text": "Quel roi de France est devenu « Saint Louis » ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Louis XI"
@@ -18648,13 +26230,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "hf41",
         "text": "Comment appelle-t-on cette grande fenêtre ronde des cathédrales gothiques ?",
         "image": "/quiz/histoire-france/hf41.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Une ogive"
@@ -18671,12 +26253,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "hf42",
         "text": "Quelle dynastie royale commence avec Hugues Capet en 987 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Les Bourbons"
@@ -18693,12 +26275,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hf43",
         "text": "Lesquels étaient des rois de la dynastie des Bourbons ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Hugues Capet"
@@ -18717,12 +26299,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           2
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "hf44",
         "text": "Qui a été couronné empereur à Rome en l'an 800 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Charlemagne"
@@ -18739,12 +26321,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hf45",
         "text": "Quel roi était surnommé le Roi-Soleil ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Charlemagne"
@@ -18761,12 +26343,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "hf46",
         "text": "Qui fut le premier président de la Ve République ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "René Coty"
@@ -18783,12 +26365,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hf47",
         "text": "Lesquels de ces édifices datent de l'Antiquité romaine ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "le Mont-Saint-Michel"
@@ -18814,12 +26396,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "hf48",
         "text": "En quelle année la Ve République a-t-elle été fondée ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "1969"
@@ -18836,12 +26418,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hf49",
         "text": "En quelle année est mort Louis XIV ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "1715"
@@ -18858,13 +26440,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hf50",
         "text": "À quel général associe-t-on cette croix en 1940 ?",
         "image": "/quiz/histoire-france/hf50.png",
+        "seconds": 20,
         "choices": [
           {
             "text": "Georges Clemenceau"
@@ -18881,12 +26463,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "hf51",
         "text": "Quelle ville actuelle s'appelait Lugdunum à l'époque romaine ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Paris"
@@ -18903,12 +26485,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hf53",
         "text": "Quel nom portait Paris à l'époque gallo-romaine ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Massalia"
@@ -18922,12 +26504,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "hf54",
         "text": "Le bonnet phrygien rouge est devenu un symbole de...",
+        "seconds": 20,
         "choices": [
           {
             "text": "La monarchie"
@@ -18944,12 +26526,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "hf55",
         "text": "Quel jour a été signé l'armistice de 1918 ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Le 11 novembre"
@@ -18963,12 +26545,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "hf56",
         "text": "Lesquels sont des figures féminines de l'histoire de France ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Catherine de Médicis"
@@ -18994,12 +26576,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "hf57",
         "text": "Dans quelle ville les rois de France étaient-ils sacrés ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Rouen"
@@ -19016,13 +26598,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hf58",
         "text": "Ce casque adopté en 1915 équipait les soldats de quelle guerre ?",
         "image": "/quiz/histoire-france/hf58.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "La Première Guerre mondiale"
@@ -19039,12 +26621,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "hf59",
         "text": "En quelle année les Françaises ont-elles voté pour la première fois ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "1958"
@@ -19061,12 +26643,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hf60",
         "text": "Lesquels de ces événements ont eu lieu sous la IIIe République ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "l'affaire Dreyfus"
@@ -19092,12 +26674,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           2
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "hf61",
         "text": "Quel président a fait abolir la peine de mort en 1981 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Georges Pompidou"
@@ -19114,12 +26696,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hf62",
         "text": "Quel roi a été assassiné par Ravaillac en 1610 ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Henri III"
@@ -19133,12 +26715,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "hf63",
         "text": "Qui a inventé la montgolfière, ballon du premier vol humain en 1783 ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Louis Blériot"
@@ -19155,12 +26737,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "hf64",
         "text": "Qui était le principal ministre de Louis XIII ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Necker"
@@ -19174,12 +26756,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "hf65",
         "text": "Lesquels sont des symboles de la République française ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Marianne"
@@ -19205,12 +26787,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "hf66",
         "text": "Quel ministre de Louis XIV a développé manufactures et marine ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Colbert"
@@ -19227,13 +26809,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hf67",
         "text": "Sur quelle île de la Seine les Parisii ont-ils fondé Lutèce ?",
         "image": "/quiz/histoire-france/hf67.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "L'île Saint-Louis"
@@ -19250,12 +26832,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "hf68",
         "text": "Dans quelle région a eu lieu le débarquement du 6 juin 1944 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "La Bretagne"
@@ -19272,12 +26854,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hf69",
         "text": "Lesquelles sont des inventions françaises ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "l'imprimerie de Gutenberg"
@@ -19303,12 +26885,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "hf70",
         "text": "Quelle bataille de 1066 est racontée par la tapisserie de Bayeux ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Hastings"
@@ -19325,12 +26907,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hf71",
         "text": "Quel neveu de Napoléon Ier est devenu empereur en 1852 ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Charles X"
@@ -19344,12 +26926,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "hf73",
         "text": "Quel régime est proclamé en 1870 après la chute du Second Empire ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "La monarchie"
@@ -19366,12 +26948,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hf74",
         "text": "Lesquels étaient des ministres de rois de France ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Colbert"
@@ -19397,12 +26979,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "hf75",
         "text": "Quelle ville accueille les papes au XIVe siècle ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Lyon"
@@ -19419,8 +27001,647 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
+        ]
+      },
+      {
+        "id": "hf76",
+        "text": "La bataille de Valmy a eu lieu en 1792.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
         ],
-        "seconds": 15
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hf77",
+        "text": "Charlemagne est mort en l'an 814.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hf78",
+        "text": "Le Front populaire est arrivé au pouvoir en 1936.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hf79",
+        "text": "Napoléon Ier a été exilé sur l'île d'Elbe avant Sainte-Hélène.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hf80",
+        "text": "Henri IV est le premier roi de France de la dynastie des Bourbons.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hf81",
+        "text": "Quelle bataille de 1214 a vu Philippe Auguste l'emporter ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Bouvines"
+          },
+          {
+            "text": "Poitiers"
+          },
+          {
+            "text": "Crécy"
+          },
+          {
+            "text": "Azincourt"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hf82",
+        "text": "Quel traité de 1919 a mis fin à la guerre avec l'Allemagne ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le traité de Verdun"
+          },
+          {
+            "text": "Le traité de Paris"
+          },
+          {
+            "text": "Le traité de Rome"
+          },
+          {
+            "text": "Le traité de Versailles"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "hf83",
+        "text": "Quel homme politique était surnommé « le Tigre » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Raymond Poincaré"
+          },
+          {
+            "text": "Léon Blum"
+          },
+          {
+            "text": "Georges Clemenceau"
+          },
+          {
+            "text": "Aristide Briand"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "hf84",
+        "text": "Quel maréchal a dirigé l'État français à Vichy ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Maxime Weygand"
+          },
+          {
+            "text": "Philippe Pétain"
+          },
+          {
+            "text": "Alphonse Juin"
+          },
+          {
+            "text": "Philippe Leclerc"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "hf85",
+        "text": "Qui a unifié la Résistance intérieure en 1943 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Jean Moulin"
+          },
+          {
+            "text": "Lucie Aubrac"
+          },
+          {
+            "text": "Pierre Brossolette"
+          },
+          {
+            "text": "Henri Frenay"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hf86",
+        "text": "Quel roi de France était surnommé « le Bien-Aimé » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Louis XIV"
+          },
+          {
+            "text": "Louis XVI"
+          },
+          {
+            "text": "Louis XIII"
+          },
+          {
+            "text": "Louis XV"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "hf87",
+        "text": "Qui a été le dernier roi des Français, de 1830 à 1848 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Charles X"
+          },
+          {
+            "text": "Louis XVIII"
+          },
+          {
+            "text": "Louis-Philippe Ier"
+          },
+          {
+            "text": "Napoléon III"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "hf88",
+        "text": "Quel président a succédé à de Gaulle en 1969 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Valéry Giscard d'Estaing"
+          },
+          {
+            "text": "Georges Pompidou"
+          },
+          {
+            "text": "François Mitterrand"
+          },
+          {
+            "text": "Alain Poher"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "hf89",
+        "text": "Quel président a été élu en 1974 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Valéry Giscard d'Estaing"
+          },
+          {
+            "text": "Georges Pompidou"
+          },
+          {
+            "text": "Jacques Chirac"
+          },
+          {
+            "text": "François Mitterrand"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hf90",
+        "text": "Quel est le premier président de la République française, élu en 1848 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Adolphe Thiers"
+          },
+          {
+            "text": "Patrice de Mac Mahon"
+          },
+          {
+            "text": "Jules Grévy"
+          },
+          {
+            "text": "Louis-Napoléon Bonaparte"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "hf91",
+        "text": "Quel événement a eu lieu à Londres le 18 juin 1940 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "L'armistice"
+          },
+          {
+            "text": "Le Débarquement"
+          },
+          {
+            "text": "L'appel du général de Gaulle"
+          },
+          {
+            "text": "La Libération de Paris"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "hf92",
+        "text": "Quelle victoire de Napoléon date du 2 décembre 1805 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Waterloo"
+          },
+          {
+            "text": "Austerlitz"
+          },
+          {
+            "text": "Iéna"
+          },
+          {
+            "text": "Wagram"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "hf93",
+        "text": "Qui a écrit « J'accuse » en 1898 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Émile Zola"
+          },
+          {
+            "text": "Victor Hugo"
+          },
+          {
+            "text": "Alfred Dreyfus"
+          },
+          {
+            "text": "Jean Jaurès"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hf94",
+        "text": "Quelle région a été annexée par l'Allemagne en 1871 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "La Savoie"
+          },
+          {
+            "text": "La Bretagne"
+          },
+          {
+            "text": "La Champagne"
+          },
+          {
+            "text": "L'Alsace-Lorraine"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "hf95",
+        "text": "Quel traité de 843 a partagé l'empire carolingien ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le traité de Troyes"
+          },
+          {
+            "text": "Le traité de Westphalie"
+          },
+          {
+            "text": "Le traité de Verdun"
+          },
+          {
+            "text": "Le traité d'Utrecht"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "hf96",
+        "text": "Quel massacre de protestants a eu lieu à Paris en 1572 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "La Fronde"
+          },
+          {
+            "text": "La Saint-Barthélemy"
+          },
+          {
+            "text": "La Terreur"
+          },
+          {
+            "text": "Les Dragonnades"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "hf97",
+        "text": "Qui a fondé l'Académie française en 1635 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Richelieu"
+          },
+          {
+            "text": "Colbert"
+          },
+          {
+            "text": "Mazarin"
+          },
+          {
+            "text": "Louis XIV"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hf98",
+        "text": "Lesquels sont des peuples ayant occupé la Gaule ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Les Francs"
+          },
+          {
+            "text": "Les Mayas"
+          },
+          {
+            "text": "Les Romains"
+          },
+          {
+            "text": "Les Incas"
+          },
+          {
+            "text": "Les Aztèques"
+          },
+          {
+            "text": "Les Wisigoths"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "hf99",
+        "text": "Lesquels étaient des maréchaux de Napoléon ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Murat"
+          },
+          {
+            "text": "Foch"
+          },
+          {
+            "text": "Ney"
+          },
+          {
+            "text": "Pétain"
+          },
+          {
+            "text": "Joffre"
+          },
+          {
+            "text": "Davout"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "hf100",
+        "text": "Lesquels sont des philosophes des Lumières ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Victor Hugo"
+          },
+          {
+            "text": "Rousseau"
+          },
+          {
+            "text": "Diderot"
+          },
+          {
+            "text": "Émile Zola"
+          },
+          {
+            "text": "Voltaire"
+          },
+          {
+            "text": "Balzac"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "hf101",
+        "text": "Lesquelles sont des batailles napoléoniennes ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Wagram"
+          },
+          {
+            "text": "Valmy"
+          },
+          {
+            "text": "Marignan"
+          },
+          {
+            "text": "Verdun"
+          },
+          {
+            "text": "Austerlitz"
+          },
+          {
+            "text": "Iéna"
+          }
+        ],
+        "correct": [
+          0,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "hf102",
+        "text": "Lesquels ont été construits sous Louis XIV ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "L'Arc de triomphe"
+          },
+          {
+            "text": "La colonnade du Louvre"
+          },
+          {
+            "text": "La tour Eiffel"
+          },
+          {
+            "text": "Les Invalides"
+          },
+          {
+            "text": "Le Sacré-Cœur"
+          },
+          {
+            "text": "Le château de Versailles"
+          }
+        ],
+        "correct": [
+          1,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "hf103",
+        "text": "Lesquels ont été des résistants ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Lucie Aubrac"
+          },
+          {
+            "text": "Jean Moulin"
+          },
+          {
+            "text": "Joseph Darnand"
+          },
+          {
+            "text": "Pierre Laval"
+          },
+          {
+            "text": "Honoré d'Estienne d'Orves"
+          },
+          {
+            "text": "Philippe Pétain"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          4
+        ],
+        "multiple": true
       }
     ]
   },
@@ -19434,6 +27655,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "hm01",
         "text": "Les pyramides de Gizeh ont été bâties par les Romains.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Faux"
@@ -19444,12 +27666,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "hm02",
         "text": "Lesquelles de ces villes étaient des cités grecques de l'Antiquité ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Athènes"
@@ -19475,12 +27697,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "hm03",
         "text": "Qui fut le premier empereur romain ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Caligula"
@@ -19497,12 +27719,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hm04",
         "text": "Lesquels de ces monuments sont des Sept Merveilles du monde antique ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "La grande pyramide de Gizeh"
@@ -19528,12 +27750,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "hm06",
         "text": "En quelle année Christophe Colomb atteint-il l'Amérique ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "1519"
@@ -19550,12 +27772,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hm07",
         "text": "Quel peuple a bâti la cité de Machu Picchu ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Les Aztèques"
@@ -19569,12 +27791,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "hm08",
         "text": "Lesquels de ces personnages ont été rois de France ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Henri IV"
@@ -19600,12 +27822,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           2
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "hm09",
         "text": "En quelle année commence la Révolution française ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "1789"
@@ -19622,12 +27844,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hm10",
         "text": "Quel nombre l'écriture romaine XLII représente-t-elle ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "62"
@@ -19644,12 +27866,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "hm11",
         "text": "Napoléon Bonaparte est né en Corse.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -19660,13 +27882,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "hm12",
         "text": "Comment s'appelle cette construction romaine à arches qui transportait l'eau ?",
         "image": "/quiz/histoire-monde/hm12.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Un viaduc"
@@ -19683,12 +27905,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "hm13",
         "text": "Quelle cité grecque était célèbre pour ses guerriers ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Sparte"
@@ -19705,12 +27927,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hm14",
         "text": "Qui a levé le siège d'Orléans en 1429 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Catherine de Médicis"
@@ -19727,12 +27949,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hm16",
         "text": "Quel savant polonais a défendu en 1543 un modèle avec le Soleil au centre de l'Univers ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Galilée"
@@ -19749,12 +27971,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "hm17",
         "text": "Quel général carthaginois a franchi les Alpes avec des éléphants ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Hannibal"
@@ -19771,12 +27993,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hm18",
         "text": "Quel empire était dirigé par un tsar ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "L'Empire des Incas"
@@ -19790,12 +28012,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "hm20",
         "text": "Lesquels ont combattu du côté des Alliés pendant la Seconde Guerre mondiale ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Les États-Unis"
@@ -19814,12 +28036,12 @@ export const GENERATED_THEMES: Theme[] = [
           0,
           2
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "hm21",
         "text": "Quelle guerre a opposé la France et l'Angleterre de 1337 à 1453 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "La guerre de Sept Ans"
@@ -19836,13 +28058,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hm22",
         "text": "À quoi sert cet instrument, répandu en Europe à la fin du Moyen Âge ?",
         "image": "/quiz/histoire-monde/hm22.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "À mesurer le temps"
@@ -19859,12 +28081,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "hm23",
         "text": "Lesquels de ces artistes sont de la Renaissance italienne ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Monet"
@@ -19890,13 +28112,13 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "hm24",
         "text": "Comment appelle-t-on ce cadre ovale qui entourait le nom d'un pharaon ?",
         "image": "/quiz/histoire-monde/hm24.jpg",
+        "seconds": 17,
         "choices": [
           {
             "text": "Un cartouche"
@@ -19910,12 +28132,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "hm25",
         "text": "Quel roi de France était surnommé le Roi-Soleil ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Louis XVI"
@@ -19932,12 +28154,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hm27",
         "text": "La Première Guerre mondiale s'est terminée en 1918.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -19948,13 +28170,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "hm28",
         "text": "Ces caractères mobiles sont à l'origine de quelle invention vers 1450 ?",
         "image": "/quiz/histoire-monde/hm28.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "L'imprimerie"
@@ -19971,12 +28193,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "hm29",
         "text": "Quel navigateur a atteint l'Inde par mer en 1498 en contournant l'Afrique ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Jacques Cartier"
@@ -19993,12 +28215,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hm30",
         "text": "Quelle était la capitale de l'Empire byzantin ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Constantinople"
@@ -20021,13 +28243,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "hm31",
         "text": "Quelle énergie faisait avancer cette machine du XIXe siècle ?",
         "image": "/quiz/histoire-monde/hm31.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le vent"
@@ -20044,12 +28266,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "hm32",
         "text": "Quel traité de 1919 a mis fin officiellement à la guerre avec l'Allemagne ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le traité de Versailles"
@@ -20066,12 +28288,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hm33",
         "text": "Quel pharaon a vu son tombeau découvert presque intact en 1922 ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Khéops"
@@ -20085,12 +28307,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "hm35",
         "text": "Quelle civilisation a inventé l'écriture cunéiforme ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Les Phéniciens"
@@ -20107,12 +28329,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hm36",
         "text": "Lesquelles de ces civilisations se sont développées en Amérique avant Colomb ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Les Phéniciens"
@@ -20138,12 +28360,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "hm37",
         "text": "Quelle expédition lancée en 1519 a réalisé le premier tour du monde ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Celle de Magellan"
@@ -20166,12 +28388,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "hm38",
         "text": "Lesquelles de ces inventions viennent de Chine ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "La poudre à canon"
@@ -20197,12 +28419,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "hm40",
         "text": "Les Vikings sont originaires d'Amérique du Sud.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Faux"
@@ -20213,12 +28435,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "hm41",
         "text": "Quel mur, construit en 1961, a été ouvert le 9 novembre 1989 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le mur d'Hadrien"
@@ -20235,13 +28457,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hm42",
         "text": "Quel peuple naviguait sur ces bateaux, les drakkars ?",
         "image": "/quiz/histoire-monde/hm42.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Les Romains"
@@ -20258,12 +28480,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "hm43",
         "text": "Lesquels de ces dirigeants ont été empereurs romains ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Auguste"
@@ -20289,12 +28511,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "hm44",
         "text": "À quel siècle Constantinople est-elle prise par les Ottomans (1453) ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Au XIIIe siècle"
@@ -20311,12 +28533,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hm45",
         "text": "Quelle bataille de 1815 marque la défaite finale de Napoléon ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Waterloo"
@@ -20333,13 +28555,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hm46",
         "text": "Comment s'appelle cet édifice romain en ellipse, où s'affrontaient les gladiateurs ?",
         "image": "/quiz/histoire-monde/hm46.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Un théâtre"
@@ -20356,12 +28578,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "hm47",
         "text": "Lesquelles de ces batailles ont eu lieu pendant les guerres napoléoniennes ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Waterloo"
@@ -20387,12 +28609,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "hm48",
         "text": "Quel peuple a fondé la ville de Carthage ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Les Romains"
@@ -20406,12 +28628,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "hm49",
         "text": "Alexandre le Grand était roi de Macédoine.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -20422,13 +28644,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "hm50",
         "text": "Quelle est la forme de la base de la grande pyramide de Gizeh ?",
         "image": "/quiz/histoire-monde/hm50.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Un carré"
@@ -20445,12 +28667,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "hm51",
         "text": "Quel texte anglais de 1215 a limité le pouvoir du roi ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le Code civil"
@@ -20467,12 +28689,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hm52",
         "text": "Que signifie le célèbre signal « ··· −−− ··· » en code Morse ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le mot « merci »"
@@ -20489,12 +28711,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "hm53",
         "text": "Quel empire fut fondé par Gengis Khan ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "L'Empire ottoman"
@@ -20511,12 +28733,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hm54",
         "text": "Lesquels de ces événements ont eu lieu au XXe siècle ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "L'armistice de 1918"
@@ -20542,12 +28764,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "hm55",
         "text": "En quelle année la chute de l'Empire romain d'Occident est-elle datée ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "1204"
@@ -20570,12 +28792,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "hm56",
         "text": "Lesquels de ces monuments ont été construits par les Romains ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le Parthénon"
@@ -20601,12 +28823,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "hm57",
         "text": "Quelle bataille de 1066 a fait de Guillaume roi d'Angleterre ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Hastings"
@@ -20623,12 +28845,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hm58",
         "text": "Quel philosophe grec fut le précepteur d'Alexandre le Grand ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Aristote"
@@ -20645,12 +28867,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hm59",
         "text": "Sur quel support les Sumériens écrivaient-ils en cunéiforme ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Du parchemin"
@@ -20667,12 +28889,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "hm60",
         "text": "Quel pays a vu naître la Renaissance au XVe siècle ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "L'Allemagne"
@@ -20689,12 +28911,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hm61",
         "text": "Lesquelles de ces révolutions ont eu lieu au XVIIIe siècle ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le Printemps des peuples"
@@ -20713,12 +28935,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "hm62",
         "text": "Lesquels de ces personnages sont des explorateurs ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Louis Pasteur"
@@ -20744,12 +28966,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "hm63",
         "text": "Quel peintre a réalisé le plafond de la chapelle Sixtine ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Michel-Ange"
@@ -20772,13 +28994,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "hm64",
         "text": "Comment s'appelle ce temple d'Athènes, dédié à la déesse Athéna ?",
         "image": "/quiz/histoire-monde/hm64.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le Colisée"
@@ -20795,12 +29017,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "hm65",
         "text": "Quel roi de France a été guillotiné en 1793 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Louis XVIII"
@@ -20817,12 +29039,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hm66",
         "text": "En quelle année les États-Unis proclament-ils leur indépendance ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "1776"
@@ -20839,12 +29061,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hm67",
         "text": "Lesquels de ces mots désignent des périodes de la Préhistoire ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le Paléolithique"
@@ -20870,12 +29092,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "hm68",
         "text": "Qui est le premier homme à avoir marché sur la Lune, en 1969 ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Youri Gagarine"
@@ -20889,12 +29111,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "hm69",
         "text": "Quelle ville fut ensevelie par l'éruption du Vésuve en 79 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Athènes"
@@ -20911,12 +29133,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hm70",
         "text": "Lesquels de ces hommes ont été présidents des États-Unis ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Franklin Roosevelt"
@@ -20942,12 +29164,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "hm71",
         "text": "Lesquels formaient les trois ordres de l'Ancien Régime en France ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "L'armée"
@@ -20973,12 +29195,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "hm72",
         "text": "Quel souverain fut couronné empereur à Rome en l'an 800 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Hugues Capet"
@@ -20995,12 +29217,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hm73",
         "text": "Quel événement débute en 1914 après l'attentat de Sarajevo ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "La guerre de Sécession"
@@ -21017,12 +29239,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "hm74",
         "text": "Quel savant antique a défendu un modèle avec la Terre au centre de l'Univers ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Ptolémée"
@@ -21039,8 +29261,738 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
+        ]
+      },
+      {
+        "id": "hm75",
+        "text": "Le Titanic a coulé en 1912.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
         ],
-        "seconds": 20
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hm76",
+        "text": "L'Union soviétique a été dissoute en 1991.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hm77",
+        "text": "Nelson Mandela a été président de l'Afrique du Sud.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hm78",
+        "text": "Cléopâtre VII appartenait à une dynastie d'origine grecque.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hm79",
+        "text": "Les Aztèques vivaient en Amérique du Sud.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "hm80",
+        "text": "Selon la légende, Rome a été fondée par Romulus.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hm81",
+        "text": "Quel dirigeant soviétique a succédé à Lénine ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Léon Trotski"
+          },
+          {
+            "text": "Nikita Khrouchtchev"
+          },
+          {
+            "text": "Léonid Brejnev"
+          },
+          {
+            "text": "Joseph Staline"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "hm82",
+        "text": "Quel roi d'Angleterre a eu six épouses ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Édouard VI"
+          },
+          {
+            "text": "Richard III"
+          },
+          {
+            "text": "Henri VIII"
+          },
+          {
+            "text": "Georges III"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "hm83",
+        "text": "Quelle reine a régné sur le Royaume-Uni de 1837 à 1901 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Élisabeth Ire"
+          },
+          {
+            "text": "Victoria"
+          },
+          {
+            "text": "Anne"
+          },
+          {
+            "text": "Marie Tudor"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "hm84",
+        "text": "Quel conquistador a vaincu l'Empire aztèque ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Hernán Cortés"
+          },
+          {
+            "text": "Francisco Pizarro"
+          },
+          {
+            "text": "Vasco Núñez de Balboa"
+          },
+          {
+            "text": "Pedro de Alvarado"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hm85",
+        "text": "Quel conquistador a mis fin à l'Empire inca ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Hernán Cortés"
+          },
+          {
+            "text": "Diego de Almagro"
+          },
+          {
+            "text": "Juan Ponce de León"
+          },
+          {
+            "text": "Francisco Pizarro"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "hm86",
+        "text": "Comment s'appelle la guerre civile américaine de 1861 à 1865 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "La guerre d'Indépendance"
+          },
+          {
+            "text": "La guerre de Corée"
+          },
+          {
+            "text": "La guerre de Sécession"
+          },
+          {
+            "text": "La guerre de Sept Ans"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "hm87",
+        "text": "Quel événement boursier déclenche la crise économique de 1929 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "La faillite de Ford"
+          },
+          {
+            "text": "Le krach de Wall Street"
+          },
+          {
+            "text": "L'abolition de l'or"
+          },
+          {
+            "text": "La crise du pétrole"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "hm88",
+        "text": "Quelle ville japonaise a été frappée par la première bombe atomique en 1945 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Hiroshima"
+          },
+          {
+            "text": "Nagasaki"
+          },
+          {
+            "text": "Tokyo"
+          },
+          {
+            "text": "Osaka"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hm89",
+        "text": "Quel événement déclenche la Seconde Guerre mondiale en 1939 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "L'attaque de Pearl Harbor"
+          },
+          {
+            "text": "L'annexion de l'Autriche"
+          },
+          {
+            "text": "Le siège de Stalingrad"
+          },
+          {
+            "text": "L'invasion de la Pologne"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "hm90",
+        "text": "Quel nom de code désigne l'opération du Débarquement en Normandie ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Barbarossa"
+          },
+          {
+            "text": "Torch"
+          },
+          {
+            "text": "Overlord"
+          },
+          {
+            "text": "Market Garden"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "hm91",
+        "text": "Quel empire était dirigé par Soliman le Magnifique ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "L'Empire perse"
+          },
+          {
+            "text": "L'Empire ottoman"
+          },
+          {
+            "text": "L'Empire byzantin"
+          },
+          {
+            "text": "L'Empire mongol"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "hm92",
+        "text": "Quel empereur romain est traditionnellement associé à l'incendie de Rome en 64 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Néron"
+          },
+          {
+            "text": "Caligula"
+          },
+          {
+            "text": "Commode"
+          },
+          {
+            "text": "Tibère"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hm93",
+        "text": "Quel général romain a conquis la Gaule ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Pompée"
+          },
+          {
+            "text": "Marc Antoine"
+          },
+          {
+            "text": "Scipion"
+          },
+          {
+            "text": "Jules César"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "hm94",
+        "text": "Quel philosophe grec a été condamné à boire la ciguë ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Platon"
+          },
+          {
+            "text": "Aristote"
+          },
+          {
+            "text": "Socrate"
+          },
+          {
+            "text": "Diogène"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "hm95",
+        "text": "Dans quelle cité grecque se tenaient les Jeux olympiques antiques ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Delphes"
+          },
+          {
+            "text": "Olympie"
+          },
+          {
+            "text": "Corinthe"
+          },
+          {
+            "text": "Athènes"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "hm96",
+        "text": "Qui a dirigé la révolution bolchevique de 1917 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Lénine"
+          },
+          {
+            "text": "Staline"
+          },
+          {
+            "text": "Trotski"
+          },
+          {
+            "text": "Kerenski"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hm97",
+        "text": "Qui a proclamé la République populaire de Chine en 1949 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Deng Xiaoping"
+          },
+          {
+            "text": "Sun Yat-sen"
+          },
+          {
+            "text": "Chiang Kai-shek"
+          },
+          {
+            "text": "Mao Zedong"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "hm98",
+        "text": "Quelle épidémie a ravagé l'Europe au XIVe siècle ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le choléra"
+          },
+          {
+            "text": "La variole"
+          },
+          {
+            "text": "La peste noire"
+          },
+          {
+            "text": "La grippe espagnole"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "hm99",
+        "text": "Quel chef des Huns a menacé l'Empire romain au Ve siècle ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Alaric"
+          },
+          {
+            "text": "Attila"
+          },
+          {
+            "text": "Gengis Khan"
+          },
+          {
+            "text": "Clovis"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "hm100",
+        "text": "Lesquels sont des pharaons d'Égypte ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Khéops"
+          },
+          {
+            "text": "Nabuchodonosor"
+          },
+          {
+            "text": "Akhenaton"
+          },
+          {
+            "text": "Hammourabi"
+          },
+          {
+            "text": "Ramsès II"
+          },
+          {
+            "text": "Darius"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "hm101",
+        "text": "Lesquels étaient des dirigeants alliés pendant la Seconde Guerre mondiale ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Bismarck"
+          },
+          {
+            "text": "Roosevelt"
+          },
+          {
+            "text": "Clemenceau"
+          },
+          {
+            "text": "Churchill"
+          },
+          {
+            "text": "Lénine"
+          },
+          {
+            "text": "Staline"
+          }
+        ],
+        "correct": [
+          1,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "hm102",
+        "text": "Lesquelles sont des civilisations de Mésopotamie ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Les Mayas"
+          },
+          {
+            "text": "Sumer"
+          },
+          {
+            "text": "Akkad"
+          },
+          {
+            "text": "Carthage"
+          },
+          {
+            "text": "Les Incas"
+          },
+          {
+            "text": "Babylone"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "hm103",
+        "text": "Lesquelles sont des inventions du XIXe siècle ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "La poudre à canon"
+          },
+          {
+            "text": "L'ampoule électrique"
+          },
+          {
+            "text": "L'imprimerie"
+          },
+          {
+            "text": "La photographie"
+          },
+          {
+            "text": "La boussole"
+          },
+          {
+            "text": "Le téléphone"
+          }
+        ],
+        "correct": [
+          1,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "hm104",
+        "text": "Lesquelles sont des guerres du XXe siècle ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "La guerre de Trente Ans"
+          },
+          {
+            "text": "La guerre de Corée"
+          },
+          {
+            "text": "La guerre du Vietnam"
+          },
+          {
+            "text": "La guerre de Cent Ans"
+          },
+          {
+            "text": "La guerre de Sécession"
+          },
+          {
+            "text": "La guerre d'Algérie"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "hm105",
+        "text": "Lesquels sont des navigateurs portugais ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Vasco de Gama"
+          },
+          {
+            "text": "Bartolomeu Dias"
+          },
+          {
+            "text": "Pedro Álvares Cabral"
+          },
+          {
+            "text": "Jacques Cartier"
+          },
+          {
+            "text": "James Cook"
+          },
+          {
+            "text": "Christophe Colomb"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "multiple": true
+      },
+      {
+        "id": "hm106",
+        "text": "Lesquels ont été Premiers ministres britanniques ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Ronald Reagan"
+          },
+          {
+            "text": "Tony Blair"
+          },
+          {
+            "text": "Benjamin Disraeli"
+          },
+          {
+            "text": "Margaret Thatcher"
+          },
+          {
+            "text": "Helmut Kohl"
+          },
+          {
+            "text": "Angela Merkel"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ],
+        "multiple": true
       }
     ]
   },
@@ -21054,6 +30006,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "jv01",
         "text": "Quel studio a créé Half-Life et la plateforme Steam ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Ubisoft"
@@ -21067,13 +30020,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "jv02",
         "text": "Comment appelle-t-on ce levier à boule des bornes d'arcade ?",
         "image": "/quiz/jeux-video/jv02.jpg",
+        "seconds": 17,
         "choices": [
           {
             "text": "Un volant"
@@ -21087,12 +30040,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "jv03",
         "text": "Que désigne le « lag » en ligne ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Un bonus caché"
@@ -21106,12 +30059,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "jv04",
         "text": "Lesquels de ces jeux sont des jeux de tir à la première personne ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Halo"
@@ -21130,12 +30083,12 @@ export const GENERATED_THEMES: Theme[] = [
           0,
           1
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "jv05",
         "text": "Sonic est la mascotte historique de quelle entreprise ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Nintendo"
@@ -21152,12 +30105,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "jv06",
         "text": "Un viseur au centre de l'écran est typique de quel type de jeu ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Jeu de rythme"
@@ -21174,12 +30127,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "jv07",
         "text": "Quelle entreprise japonaise a sorti Pac-Man en 1980 ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Capcom"
@@ -21193,12 +30146,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "jv08",
         "text": "Lesquels de ces jeux sont des jeux de rôle ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "The Witcher 3"
@@ -21224,12 +30177,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "jv09",
         "text": "Un jeu de tir à la première personne s'appelle en abrégé…",
+        "seconds": 15,
         "choices": [
           {
             "text": "RTS"
@@ -21246,12 +30199,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "jv10",
         "text": "Un circuit vu du dessus est typique de quel genre de jeu ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Rythme"
@@ -21268,12 +30221,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "jv11",
         "text": "Que signifie « respawn » ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Changer de niveau"
@@ -21287,12 +30240,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "jv12",
         "text": "Quelle entreprise a lancé la console PlayStation en 1994 au Japon ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Sony"
@@ -21306,12 +30259,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "jv14",
         "text": "Un « easter egg » est un secret volontairement caché par les développeurs.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -21322,12 +30275,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "jv15",
         "text": "Lesquels de ces sigles désignent des genres de jeux ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "RPG"
@@ -21353,12 +30306,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "jv16",
         "text": "Dans quel pays se trouve le siège de Nintendo ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "La Corée du Sud"
@@ -21372,12 +30325,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "jv17",
         "text": "En quelle année la PlayStation est-elle sortie en Europe ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "1991"
@@ -21394,12 +30347,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "jv18",
         "text": "Quel élément de la manette, manipulé au pouce, détecte l'inclinaison dans toutes les directions ?",
+        "seconds": 17,
         "choices": [
           {
             "text": "Le stick analogique"
@@ -21413,12 +30366,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "jv19",
         "text": "Dans The Legend of Zelda, comment s'appelle le héros que l'on incarne ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Epona"
@@ -21435,12 +30388,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "jv20",
         "text": "Lesquels de ces jeux sont édités par Nintendo ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Halo"
@@ -21466,12 +30419,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "jv21",
         "text": "Le premier Game Boy affichait des images en couleur.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -21482,12 +30435,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "jv22",
         "text": "Comment appelle-t-on le petit plan, dans un coin de l'écran, qui montre les alentours du joueur ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Une minicarte"
@@ -21504,12 +30457,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "jv23",
         "text": "En jeu vidéo, un « bug » est une erreur de programmation.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -21520,12 +30473,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "jv24",
         "text": "Comment appelle-t-on l'ennemi puissant qui conclut souvent un niveau ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Un noob"
@@ -21542,12 +30495,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "jv25",
         "text": "Comment appelle-t-on les boutons A, B, X et Y d'une manette ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "La croix directionnelle"
@@ -21564,12 +30517,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "jv26",
         "text": "Quel studio a créé League of Legends ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Valve"
@@ -21586,12 +30539,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "jv27",
         "text": "Lesquels de ces jeux sont des jeux de course ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Gran Turismo"
@@ -21617,12 +30570,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "jv28",
         "text": "À quel genre appartient la série FIFA ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Combat"
@@ -21645,12 +30598,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           5
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "jv29",
         "text": "Quelle entreprise a créé Fortnite ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Valve"
@@ -21667,12 +30620,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "jv31",
         "text": "Quelle société édite la série Grand Theft Auto ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Ubisoft"
@@ -21686,12 +30639,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "jv32",
         "text": "Lesquels de ces jeux ont été créés par Valve ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Portal"
@@ -21717,12 +30670,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "jv33",
         "text": "En quelle année est sortie la Nintendo Switch ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "2012"
@@ -21739,12 +30692,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "jv34",
         "text": "Quel jeu de puzzle fait tomber des pièces de quatre carrés ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Pong"
@@ -21761,12 +30714,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "jv35",
         "text": "Que veut dire « NPC » ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Personnage non-joueur"
@@ -21789,12 +30742,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "jv37",
         "text": "Que signifie « DLC » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Mode difficile"
@@ -21811,12 +30764,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "jv38",
         "text": "Lesquels de ces jeux sont des « battle royale » ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Apex Legends"
@@ -21842,12 +30795,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "jv39",
         "text": "Comment commence le célèbre code Konami ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Gauche, droite, gauche, droite"
@@ -21864,12 +30817,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "jv40",
         "text": "À quel genre appartient Street Fighter ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Course"
@@ -21892,12 +30845,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "jv42",
         "text": "En quelle année est sortie la Game Boy ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "1983"
@@ -21914,12 +30867,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "jv43",
         "text": "Lesquels de ces jeux sont sortis avant l'an 2000 ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Fortnite"
@@ -21945,12 +30898,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "jv44",
         "text": "Que fait un « speedrunner » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Construit des consoles"
@@ -21967,12 +30920,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "jv45",
         "text": "Que signifie « RPG » dans le monde du jeu vidéo ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Jeu de plateforme"
@@ -21989,12 +30942,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "jv46",
         "text": "Quel jeu d'arcade de 1972 simule un tennis de table avec deux raquettes et une balle ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Space Invaders"
@@ -22011,12 +30964,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "jv47",
         "text": "Que veut dire « PvP » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Joueur contre joueur"
@@ -22033,12 +30986,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "jv48",
         "text": "Lesquels de ces studios sont installés en France ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Blizzard"
@@ -22064,12 +31017,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "jv49",
         "text": "Quelle entreprise a créé la console portable Game Boy ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Sony"
@@ -22086,12 +31039,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "jv50",
         "text": "Quel jeu de construction, sorti en 2011, est fait de blocs cubiques ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Portal"
@@ -22108,12 +31061,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "jv51",
         "text": "Que signifie « Game Over » ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Niveau suivant"
@@ -22127,12 +31080,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "jv52",
         "text": "Quel est le prénom du frère de Mario ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Yoshi"
@@ -22155,12 +31108,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           5
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "jv53",
         "text": "Quel jeu classique des vieux téléphones portables fait grandir un serpent qui mange des pommes ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Snake"
@@ -22177,12 +31130,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "jv54",
         "text": "Quel créateur japonais est à l'origine de Mario et de Zelda ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Satoru Iwata"
@@ -22199,12 +31152,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "jv55",
         "text": "Lesquelles de ces entreprises ont fabriqué des consoles de salon ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Ubisoft"
@@ -22230,12 +31183,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "jv56",
         "text": "Que désigne le mot « noob » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Un joueur très fort"
@@ -22252,12 +31205,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "jv57",
         "text": "Un niveau de sauts, de plateformes et de pièces à ramasser est typique de quel genre ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Jeu de cartes"
@@ -22274,12 +31227,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "jv58",
         "text": "Que mesurent les « XP » dans un jeu ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "La vitesse"
@@ -22293,12 +31246,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "jv59",
         "text": "En quelle année est sorti Super Mario Bros. au Japon ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "1992"
@@ -22315,12 +31268,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "jv60",
         "text": "Lesquelles de ces consoles sont portables ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Dreamcast"
@@ -22346,12 +31299,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "jv61",
         "text": "Quelle entreprise a créé Pokémon GO en 2016 ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Niantic"
@@ -22365,13 +31318,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "jv62",
         "text": "Comment appelle-t-on ce support de jeu à puces, qu'on enfiche dans la console ?",
         "image": "/quiz/jeux-video/jv62.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Un disque"
@@ -22388,12 +31341,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "jv63",
         "text": "Quelle entreprise a créé World of Warcraft ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Blizzard"
@@ -22410,12 +31363,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "jv64",
         "text": "Doom est un jeu de tir à la première personne.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -22426,12 +31379,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "jv65",
         "text": "Que mesure généralement la barre verte en haut à gauche de l'écran dans un jeu ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le temps restant"
@@ -22448,12 +31401,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "jv66",
         "text": "Dans quel pays Ubisoft est-il né ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "La France"
@@ -22467,12 +31420,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "jv67",
         "text": "Lesquels de ces objets servent à jouer aux jeux vidéo ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Un aspirateur"
@@ -22498,12 +31451,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "jv68",
         "text": "Quelle console portable à deux écrans Nintendo a-t-elle sortie en 2004 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "La Dreamcast"
@@ -22520,12 +31473,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "jv69",
         "text": "Comment appelle-t-on la pièce en forme de croix d'une manette, qui sert à se déplacer dans quatre directions ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le stick analogique"
@@ -22542,12 +31495,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "jv70",
         "text": "En quelle année est sortie la console Wii ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "2001"
@@ -22564,12 +31517,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "jv71",
         "text": "En quelle année l'Atari 2600 est-il apparu ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "1992"
@@ -22586,12 +31539,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "jv72",
         "text": "Lesquels désignent des personnages contrôlés par l'ordinateur ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Un bot"
@@ -22610,12 +31563,12 @@ export const GENERATED_THEMES: Theme[] = [
           0,
           1
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "jv73",
         "text": "Quelle entreprise a créé la console Xbox ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Nintendo"
@@ -22632,12 +31585,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "jv74",
         "text": "Comment appelle-t-on chacun des petits carrés colorés qui composent une image numérique ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Des vecteurs"
@@ -22654,12 +31607,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "jv75",
         "text": "Quel studio japonais a créé la série Pokémon ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Sega"
@@ -22673,8 +31626,678 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
+        ]
+      },
+      {
+        "id": "jv76",
+        "text": "Dans « Donkey Kong » (1981), Mario est un charpentier.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
         ],
-        "seconds": 12
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "jv77",
+        "text": "Dans la série « Zelda », le héros que l'on incarne s'appelle Zelda.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "jv78",
+        "text": "Minecraft a été créé par Markus « Notch » Persson.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "jv79",
+        "text": "Pikachu porte le numéro 25 dans le Pokédex national.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "jv80",
+        "text": "« Grand Theft Auto V » est sorti en 2013.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "jv81",
+        "text": "Comment s'appelle la princesse que Mario cherche à sauver ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Peach"
+          },
+          {
+            "text": "Daisy"
+          },
+          {
+            "text": "Rosalina"
+          },
+          {
+            "text": "Zelda"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "jv82",
+        "text": "Comment s'appelle le dinosaure vert, ami de Mario ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Bowser"
+          },
+          {
+            "text": "Toad"
+          },
+          {
+            "text": "Wario"
+          },
+          {
+            "text": "Yoshi"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "jv83",
+        "text": "Quel studio polonais a créé « The Witcher 3 » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Techland"
+          },
+          {
+            "text": "11 bit studios"
+          },
+          {
+            "text": "CD Projekt RED"
+          },
+          {
+            "text": "People Can Fly"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "jv84",
+        "text": "Quel studio a développé « The Elder Scrolls V: Skyrim » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "BioWare"
+          },
+          {
+            "text": "Bethesda"
+          },
+          {
+            "text": "Obsidian"
+          },
+          {
+            "text": "Ubisoft"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "jv85",
+        "text": "Quel studio japonais a créé « Dark Souls » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "FromSoftware"
+          },
+          {
+            "text": "Capcom"
+          },
+          {
+            "text": "Square Enix"
+          },
+          {
+            "text": "Konami"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "jv86",
+        "text": "Dans quel jeu rencontre-t-on le monstre explosif nommé Creeper ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Terraria"
+          },
+          {
+            "text": "Roblox"
+          },
+          {
+            "text": "Fortnite"
+          },
+          {
+            "text": "Minecraft"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "jv87",
+        "text": "Dans quelle série incarne-t-on le Spartan Master Chief ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Gears of War"
+          },
+          {
+            "text": "Destiny"
+          },
+          {
+            "text": "Halo"
+          },
+          {
+            "text": "Doom"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "jv88",
+        "text": "Dans quelle série incarne-t-on le guerrier Kratos ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Devil May Cry"
+          },
+          {
+            "text": "God of War"
+          },
+          {
+            "text": "Bayonetta"
+          },
+          {
+            "text": "Darksiders"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "jv89",
+        "text": "Dans quelle série incarne-t-on le chasseur de trésors Nathan Drake ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Uncharted"
+          },
+          {
+            "text": "Tomb Raider"
+          },
+          {
+            "text": "Assassin's Creed"
+          },
+          {
+            "text": "Far Cry"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "jv90",
+        "text": "Dans quelle série incarne-t-on l'archéologue Lara Croft ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Uncharted"
+          },
+          {
+            "text": "Indiana Jones"
+          },
+          {
+            "text": "Prince of Persia"
+          },
+          {
+            "text": "Tomb Raider"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "jv91",
+        "text": "Quel jeu « Zelda » est sorti avec la Nintendo Switch en 2017 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Skyward Sword"
+          },
+          {
+            "text": "Twilight Princess"
+          },
+          {
+            "text": "Breath of the Wild"
+          },
+          {
+            "text": "Link's Awakening"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "jv92",
+        "text": "Quel jeu de Rockstar sorti en 2018 se déroule dans l'Ouest américain ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Grand Theft Auto V"
+          },
+          {
+            "text": "Red Dead Redemption 2"
+          },
+          {
+            "text": "L.A. Noire"
+          },
+          {
+            "text": "Bully"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "jv93",
+        "text": "Dans quel jeu s'installe-t-on sur une île avec Tom Nook ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Animal Crossing"
+          },
+          {
+            "text": "Stardew Valley"
+          },
+          {
+            "text": "Les Sims"
+          },
+          {
+            "text": "Harvest Moon"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "jv94",
+        "text": "Comment s'appelle le compagnon à deux queues de Sonic ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Knuckles"
+          },
+          {
+            "text": "Shadow"
+          },
+          {
+            "text": "Amy"
+          },
+          {
+            "text": "Tails"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "jv95",
+        "text": "Comment s'appelle la ville fictive de « GTA V » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Vice City"
+          },
+          {
+            "text": "Liberty City"
+          },
+          {
+            "text": "Los Santos"
+          },
+          {
+            "text": "San Fierro"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "jv96",
+        "text": "Quelle série d'Ubisoft met en scène la Confrérie des Assassins ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Far Cry"
+          },
+          {
+            "text": "Assassin's Creed"
+          },
+          {
+            "text": "Watch Dogs"
+          },
+          {
+            "text": "Prince of Persia"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "jv97",
+        "text": "Quelle console Sega est sortie en 1998 au Japon ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "La Dreamcast"
+          },
+          {
+            "text": "La Saturn"
+          },
+          {
+            "text": "La Mega Drive"
+          },
+          {
+            "text": "La Game Gear"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "jv98",
+        "text": "Lesquels sont des personnages de l'univers de Mario ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Kirby"
+          },
+          {
+            "text": "Wario"
+          },
+          {
+            "text": "Link"
+          },
+          {
+            "text": "Sonic"
+          },
+          {
+            "text": "Toad"
+          },
+          {
+            "text": "Peach"
+          }
+        ],
+        "correct": [
+          1,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "jv99",
+        "text": "Lesquels sont des jeux de FromSoftware ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Cyberpunk 2077"
+          },
+          {
+            "text": "Skyrim"
+          },
+          {
+            "text": "Sekiro"
+          },
+          {
+            "text": "Elden Ring"
+          },
+          {
+            "text": "Bloodborne"
+          },
+          {
+            "text": "Fallout 4"
+          }
+        ],
+        "correct": [
+          2,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "jv100",
+        "text": "Lesquelles sont des consoles de Sony ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "La Xbox 360"
+          },
+          {
+            "text": "La Wii"
+          },
+          {
+            "text": "La Dreamcast"
+          },
+          {
+            "text": "La PS Vita"
+          },
+          {
+            "text": "La PlayStation 2"
+          },
+          {
+            "text": "La PSP"
+          }
+        ],
+        "correct": [
+          3,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "jv101",
+        "text": "Lesquels sont des jeux d'Ubisoft ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Halo"
+          },
+          {
+            "text": "God of War"
+          },
+          {
+            "text": "Doom"
+          },
+          {
+            "text": "Rayman"
+          },
+          {
+            "text": "Assassin's Creed"
+          },
+          {
+            "text": "Far Cry"
+          }
+        ],
+        "correct": [
+          3,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "jv102",
+        "text": "Lesquels sont des jeux de plateformes ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Tetris"
+          },
+          {
+            "text": "Super Mario Bros."
+          },
+          {
+            "text": "FIFA"
+          },
+          {
+            "text": "Rayman"
+          },
+          {
+            "text": "Call of Duty"
+          },
+          {
+            "text": "Crash Bandicoot"
+          }
+        ],
+        "correct": [
+          1,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "jv103",
+        "text": "Lesquels sont des jeux de stratégie ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Age of Empires"
+          },
+          {
+            "text": "Tetris"
+          },
+          {
+            "text": "StarCraft"
+          },
+          {
+            "text": "Civilization"
+          },
+          {
+            "text": "FIFA"
+          },
+          {
+            "text": "Pong"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "jv104",
+        "text": "Lesquels sont des jeux de la série « Zelda » ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Twilight Princess"
+          },
+          {
+            "text": "Star Fox"
+          },
+          {
+            "text": "Majora's Mask"
+          },
+          {
+            "text": "Ocarina of Time"
+          },
+          {
+            "text": "Metroid Prime"
+          },
+          {
+            "text": "Kirby"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ],
+        "multiple": true
       }
     ]
   },
@@ -22688,6 +32311,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "lf01",
         "text": "Que signifie « procrastiner » ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Remettre à plus tard"
@@ -22701,13 +32325,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "lf02",
         "text": "Comment s'écrit le nom de ces petits légumes verts ?",
         "image": "/quiz/langue-francaise/lf02.jpg",
+        "seconds": 17,
         "choices": [
           {
             "text": "Poix"
@@ -22721,12 +32345,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "lf03",
         "text": "Quel mot doit son nom à un préfet de la Seine ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Poubelle"
@@ -22743,12 +32367,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "lf04",
         "text": "Lesquels de ces mots viennent de l'arabe ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Pomme"
@@ -22774,12 +32398,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "lf05",
         "text": "Le mot « sieste » vient du latin « sexta », la…",
+        "seconds": 12,
         "choices": [
           {
             "text": "douzième heure"
@@ -22793,12 +32417,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "lf06",
         "text": "Comment s'écrit le mot qui désigne le liquide rouge qui circule dans les veines ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Sans"
@@ -22815,12 +32439,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "lf07",
         "text": "Quel est le participe passé du verbe « résoudre » ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Résolu"
@@ -22834,12 +32458,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "lf08",
         "text": "Quel est le futur de « aller » à la 1re personne du pluriel ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Nous allons"
@@ -22856,12 +32480,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "lf09",
         "text": "Lesquels de ces mots s'écrivent avec la ligature « œ » (le o et le e liés) ?",
+        "seconds": 30,
         "choices": [
           {
             "text": "Poêle"
@@ -22887,12 +32511,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 30
+        "multiple": true
       },
       {
         "id": "lf10",
         "text": "Lesquels sont de vrais proverbes ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "L'habit fait toujours le moine"
@@ -22911,12 +32535,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "lf11",
         "text": "Un essaim est un groupe de…",
+        "seconds": 20,
         "choices": [
           {
             "text": "Abeilles"
@@ -22939,12 +32563,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "lf12",
         "text": "Comment appelle-t-on une personne qui aime les livres ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Un libraire"
@@ -22961,12 +32585,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "lf13",
         "text": "Combien de points compte-t-on dans les points de suspension ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Quatre"
@@ -22980,12 +32604,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "lf14",
         "text": "Lesquels sont des synonymes de « rapide » ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Lent"
@@ -23004,12 +32628,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           2
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "lf15",
         "text": "Quelle expression signifie être très généreux ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Avoir le cœur sur la main"
@@ -23026,12 +32650,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "lf16",
         "text": "Quelle est la bonne orthographe ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Rytme"
@@ -23045,12 +32669,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "lf17",
         "text": "« Ne pas être dans son assiette » signifie…",
+        "seconds": 12,
         "choices": [
           {
             "text": "Se sentir mal"
@@ -23064,12 +32688,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "lf18",
         "text": "Quelle expression signifie renoncer à deviner la réponse ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Avoir un chat dans la gorge"
@@ -23086,12 +32710,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "lf19",
         "text": "Quel est le contraire de « généreux » ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Timide"
@@ -23105,12 +32729,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "lf20",
         "text": "Quel mot est correctement orthographié ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Dilème"
@@ -23127,12 +32751,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "lf21",
         "text": "Lesquels se prononcent comme « vert » ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Voir"
@@ -23152,12 +32776,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "lf22",
         "text": "Dans « Il a un cœur de pierre », quelle figure de style est employée ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Une comparaison"
@@ -23174,12 +32798,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "lf23",
         "text": "On écrit « quatre-vingts » avec un s dans « quatre-vingt-trois ».",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -23190,12 +32814,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "lf24",
         "text": "Quelle institution veille sur la langue française depuis 1635 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "L'Académie française"
@@ -23212,12 +32836,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "lf26",
         "text": "« Cette obscure clarté » est un exemple d'…",
+        "seconds": 15,
         "choices": [
           {
             "text": "Anaphore"
@@ -23234,12 +32858,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "lf27",
         "text": "Lesquels de ces mots sont invariables ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Très"
@@ -23265,12 +32889,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           2
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "lf28",
         "text": "Quelle est la nature du mot « vite » dans « Il court vite » ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Un verbe"
@@ -23293,12 +32917,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "lf29",
         "text": "Comment appelle-t-on les signes « » qui encadrent une citation ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Des crochets"
@@ -23315,12 +32939,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "lf30",
         "text": "« Boire un verre » est un exemple de…",
+        "seconds": 12,
         "choices": [
           {
             "text": "Comparaison"
@@ -23334,12 +32958,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "lf31",
         "text": "Le mot « alphabet » vient des noms de deux lettres grecques.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -23350,12 +32974,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "lf32",
         "text": "Lesquels de ces verbes sont du 1er groupe ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Chanter"
@@ -23381,12 +33005,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "lf33",
         "text": "Quel est le féminin de « loup » ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Louve"
@@ -23400,12 +33024,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "lf34",
         "text": "Comment s'appelle le signe « ^ » qui coiffe parfois une voyelle ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Un accent circonflexe"
@@ -23422,12 +33046,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "lf35",
         "text": "Que signifie « un quiproquo » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Un discours"
@@ -23444,12 +33068,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "lf36",
         "text": "Quel mot désigne la vaste étendue d'eau salée qui borde les continents ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "La mare"
@@ -23466,12 +33090,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "lf37",
         "text": "« Coûter les yeux de la tête » signifie…",
+        "seconds": 15,
         "choices": [
           {
             "text": "Être gratuit"
@@ -23488,12 +33112,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "lf38",
         "text": "Lesquels de ces mots s'écrivent avec un accent circonflexe ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Café"
@@ -23519,12 +33143,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "lf39",
         "text": "Quelle phrase est correcte ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Elle s'est lavée les mains"
@@ -23538,12 +33162,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "lf40",
         "text": "Quelle est la bonne écriture ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Quel que soit le prix"
@@ -23560,12 +33184,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "lf42",
         "text": "Le mot « robot » vient d'une langue slave : laquelle ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le polonais"
@@ -23582,12 +33206,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "lf43",
         "text": "Lesquels se prononcent comme « sans » ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Cent"
@@ -23613,12 +33237,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "lf44",
         "text": "Comment s'appelle le signe de ponctuation « ; » ?",
+        "seconds": 17,
         "choices": [
           {
             "text": "Les deux-points"
@@ -23632,12 +33256,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "lf45",
         "text": "Un euphémisme est une exagération.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -23648,12 +33272,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "lf46",
         "text": "Quel est le temps de « j'aimais » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le futur simple"
@@ -23670,12 +33294,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "lf47",
         "text": "Combien de lettres compte « anticonstitutionnellement » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "25"
@@ -23692,12 +33316,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "lf48",
         "text": "Que signifie l'expression « poser un lapin » ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Faire un cadeau surprise"
@@ -23714,12 +33338,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "lf49",
         "text": "Lesquels de ces mots sont des palindromes ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Ressasser"
@@ -23745,12 +33369,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "lf50",
         "text": "Quel est l'accord correct ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Les fleurs que j'ai cueillis"
@@ -23767,12 +33391,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "lf51",
         "text": "« Fort comme un lion » est une…",
+        "seconds": 12,
         "choices": [
           {
             "text": "Comparaison"
@@ -23786,12 +33410,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "lf52",
         "text": "Quelle expression signifie être distrait, rêveur ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Être au septième ciel"
@@ -23808,12 +33432,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "lf53",
         "text": "Le mot « oiseau » contient les cinq voyelles a, e, i, o, u.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -23824,12 +33448,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "lf54",
         "text": "Le mot « hippopotame » s'écrit avec trois p.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -23840,12 +33464,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "lf55",
         "text": "Lesquels de ces mots sont féminins ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Une oasis"
@@ -23871,12 +33495,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "lf56",
         "text": "Complète le proverbe : « Qui vole un œuf vole un… »",
+        "seconds": 20,
         "choices": [
           {
             "text": "Bœuf"
@@ -23893,12 +33517,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "lf57",
         "text": "Quel groupe de mots est un pléonasme ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Monter vite"
@@ -23912,12 +33536,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "lf58",
         "text": "De quelle langue vient le mot « bouquin » ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "L'allemand"
@@ -23940,12 +33564,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "lf59",
         "text": "De quelle langue vient le mot « kayak » ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le norvégien"
@@ -23962,12 +33586,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "lf60",
         "text": "Quel est le pluriel de « cheval » ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Chevals"
@@ -23981,12 +33605,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "lf61",
         "text": "Lesquels de ces noms prennent un x au pluriel ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Fou"
@@ -24012,12 +33636,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "lf62",
         "text": "Quel verbe désigne le cri du cerf ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Miauler"
@@ -24040,12 +33664,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "lf63",
         "text": "Quelle expression météo désigne une très forte pluie ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Il gèle à pierre fendre"
@@ -24062,12 +33686,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "lf64",
         "text": "De quel dieu romain vient le mot « mercredi » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Mars"
@@ -24084,12 +33708,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "lf65",
         "text": "Quelle orthographe est correcte ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Dévellopper"
@@ -24112,12 +33736,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           4
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "lf66",
         "text": "Lesquels sont des figures de style ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Antithèse"
@@ -24143,12 +33767,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "lf67",
         "text": "« Casser les pieds à quelqu'un » signifie…",
+        "seconds": 12,
         "choices": [
           {
             "text": "L'importuner"
@@ -24162,12 +33786,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "lf68",
         "text": "De quelle langue vient le mot « tsunami » ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le japonais"
@@ -24184,12 +33808,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "lf69",
         "text": "« Tomber dans les pommes » signifie…",
+        "seconds": 12,
         "choices": [
           {
             "text": "Aller au verger"
@@ -24203,12 +33827,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "lf70",
         "text": "« Va, je ne te hais point » est une…",
+        "seconds": 15,
         "choices": [
           {
             "text": "Hyperbole"
@@ -24225,12 +33849,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "lf71",
         "text": "Lesquels de ces mots viennent de l'anglais ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Fenêtre"
@@ -24256,12 +33880,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "lf73",
         "text": "Le mot « silhouette » vient du nom d'un…",
+        "seconds": 15,
         "choices": [
           {
             "text": "Peintre"
@@ -24278,12 +33902,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "lf74",
         "text": "Quel mot vient du turc ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Kiosque"
@@ -24300,12 +33924,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "lf75",
         "text": "Quelle expression signifie avoir des idées noires, être déprimé ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Avoir un fou rire"
@@ -24322,12 +33946,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "lf76",
         "text": "Complète le proverbe : « Qui sème le vent récolte… »",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le silence"
@@ -24344,12 +33968,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "lf77",
         "text": "Lesquels sont des antonymes de « joyeux » ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Triste"
@@ -24375,12 +33999,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "lf78",
         "text": "Quel verbe se conjugue avec l'auxiliaire « être » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Chanter"
@@ -24397,12 +34021,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "lf79",
         "text": "Que signifie le proverbe « Un tiens vaut mieux que deux tu l'auras » ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Mieux vaut ce qu'on tient"
@@ -24419,12 +34043,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "lf80",
         "text": "« Chercher midi à quatorze heures » signifie…",
+        "seconds": 15,
         "choices": [
           {
             "text": "Être en retard"
@@ -24441,8 +34065,528 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
+        ]
+      },
+      {
+        "id": "lf81",
+        "text": "Le pluriel de « un œil » est « des yeux ».",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
         ],
-        "seconds": 15
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "lf82",
+        "text": "Le mot « hiver » s'écrit avec un accent circonflexe.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "lf83",
+        "text": "Le pluriel de « bonhomme » est « bonshommes ».",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "lf84",
+        "text": "Des homophones sont des mots qui se prononcent de la même façon.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "lf85",
+        "text": "Le verbe « être » appartient au premier groupe.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "lf86",
+        "text": "Quel est le pluriel de « un travail » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Des travaux"
+          },
+          {
+            "text": "Des travails"
+          },
+          {
+            "text": "Des travaulx"
+          },
+          {
+            "text": "Des travals"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "lf87",
+        "text": "Quel est le féminin de « acteur » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Acteuse"
+          },
+          {
+            "text": "Acteure"
+          },
+          {
+            "text": "Actrisse"
+          },
+          {
+            "text": "Actrice"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "lf88",
+        "text": "Quel est le féminin de « empereur » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Empereuse"
+          },
+          {
+            "text": "Emperière"
+          },
+          {
+            "text": "Impératrice"
+          },
+          {
+            "text": "Empératrice"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "lf89",
+        "text": "Que signifie le mot « ubiquité » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Être très ancien"
+          },
+          {
+            "text": "Être partout à la fois"
+          },
+          {
+            "text": "Être invisible"
+          },
+          {
+            "text": "Être éternel"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "lf90",
+        "text": "Que signifie « avoir un chat dans la gorge » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Être enroué"
+          },
+          {
+            "text": "Avoir faim"
+          },
+          {
+            "text": "Être malade"
+          },
+          {
+            "text": "Avoir peur"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "lf91",
+        "text": "Que signifie « mettre son grain de sel » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Saler un plat"
+          },
+          {
+            "text": "Se vanter"
+          },
+          {
+            "text": "Faire des économies"
+          },
+          {
+            "text": "Intervenir sans être invité"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "lf92",
+        "text": "Que signifie « prendre la mouche » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Se cacher"
+          },
+          {
+            "text": "S'amuser"
+          },
+          {
+            "text": "Se vexer"
+          },
+          {
+            "text": "Partir vite"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "lf93",
+        "text": "Que signifie « faire le pied de grue » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Danser"
+          },
+          {
+            "text": "Attendre longtemps"
+          },
+          {
+            "text": "Courir"
+          },
+          {
+            "text": "Se reposer"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "lf94",
+        "text": "Quelle est la nature du mot « le » dans « le chat » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Un article défini"
+          },
+          {
+            "text": "Un pronom"
+          },
+          {
+            "text": "Un adjectif"
+          },
+          {
+            "text": "Un adverbe"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "lf95",
+        "text": "Comment appelle-t-on deux mots de sens proche ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Des antonymes"
+          },
+          {
+            "text": "Des homonymes"
+          },
+          {
+            "text": "Des paronymes"
+          },
+          {
+            "text": "Des synonymes"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "lf96",
+        "text": "Quel mot se prononce comme « chant » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Chat"
+          },
+          {
+            "text": "Chaud"
+          },
+          {
+            "text": "Champ"
+          },
+          {
+            "text": "Cheval"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "lf97",
+        "text": "Que signifie l'adjectif « éphémère » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Qui dure toujours"
+          },
+          {
+            "text": "Qui dure très peu de temps"
+          },
+          {
+            "text": "Qui est très rapide"
+          },
+          {
+            "text": "Qui est transparent"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "lf98",
+        "text": "Comment appelle-t-on une personne qui parle plusieurs langues ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Un polyglotte"
+          },
+          {
+            "text": "Un polygame"
+          },
+          {
+            "text": "Un polémiste"
+          },
+          {
+            "text": "Un polytechnicien"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "lf99",
+        "text": "Lesquels se prononcent comme « père » ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Pair"
+          },
+          {
+            "text": "Perd"
+          },
+          {
+            "text": "Peur"
+          },
+          {
+            "text": "Pierre"
+          },
+          {
+            "text": "Pare"
+          },
+          {
+            "text": "Paire"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "lf100",
+        "text": "Lesquels sont des préfixes ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "-ment"
+          },
+          {
+            "text": "Re-"
+          },
+          {
+            "text": "Anti-"
+          },
+          {
+            "text": "-able"
+          },
+          {
+            "text": "-tion"
+          },
+          {
+            "text": "Pré-"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "lf101",
+        "text": "Lesquels sont des adjectifs ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Très"
+          },
+          {
+            "text": "Vite"
+          },
+          {
+            "text": "Rapide"
+          },
+          {
+            "text": "Grand"
+          },
+          {
+            "text": "Mais"
+          },
+          {
+            "text": "Joli"
+          }
+        ],
+        "correct": [
+          2,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "lf102",
+        "text": "Lesquels sont des signes de ponctuation ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Le point d'exclamation"
+          },
+          {
+            "text": "La cédille"
+          },
+          {
+            "text": "La virgule"
+          },
+          {
+            "text": "Les deux-points"
+          },
+          {
+            "text": "L'accent grave"
+          },
+          {
+            "text": "Le tréma"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "lf103",
+        "text": "Lesquels sont des verbes du troisième groupe ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Finir"
+          },
+          {
+            "text": "Chanter"
+          },
+          {
+            "text": "Faire"
+          },
+          {
+            "text": "Prendre"
+          },
+          {
+            "text": "Aimer"
+          },
+          {
+            "text": "Venir"
+          }
+        ],
+        "correct": [
+          2,
+          3,
+          5
+        ],
+        "multiple": true
       }
     ]
   },
@@ -24456,6 +34600,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "li01",
         "text": "Victor Hugo est l'auteur des « Misérables ».",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -24466,13 +34611,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "li02",
         "text": "Avec quel objet les écrivains d'autrefois écrivaient-ils à l'encre, comme sur l'image ?",
         "image": "/quiz/litterature/li02.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Une plume d'oie"
@@ -24489,12 +34634,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "li03",
         "text": "Qui est l'auteur des fables « La Cigale et la Fourmi » et « Le Corbeau et le Renard » ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Charles Perrault"
@@ -24508,12 +34653,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "li04",
         "text": "Lesquels de ces romans sont de Victor Hugo ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Germinal"
@@ -24532,12 +34677,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "li05",
         "text": "Qui a écrit « Les Trois Mousquetaires » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Honoré de Balzac"
@@ -24554,12 +34699,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "li06",
         "text": "« Le Petit Prince » est un roman de Jules Verne.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -24570,12 +34715,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "li07",
         "text": "Quel auteur italien a écrit l'histoire de Pinocchio, le pantin au long nez ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Jacob Grimm"
@@ -24592,12 +34737,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "li08",
         "text": "Comment s'appelle l'écuyer de Don Quichotte ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Sancho Panza"
@@ -24611,12 +34756,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "li09",
         "text": "Lesquels de ces auteurs ont écrit pour le théâtre au XVIIe siècle ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Flaubert"
@@ -24642,12 +34787,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "li10",
         "text": "Qui a créé le détective Sherlock Holmes ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Edgar Allan Poe"
@@ -24664,12 +34809,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "li11",
         "text": "Quel conte de Perrault met en scène une pantoufle de vair ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le Petit Poucet"
@@ -24686,12 +34831,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "li12",
         "text": "Qui a écrit les romans « Harry Potter » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "J. K. Rowling"
@@ -24708,12 +34853,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "li13",
         "text": "Qui a écrit « Roméo et Juliette » ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Charles Dickens"
@@ -24727,12 +34872,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "li14",
         "text": "Lesquels de ces contes sont de Charles Perrault ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Hansel et Gretel"
@@ -24758,12 +34903,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "li15",
         "text": "Contre quoi Don Quichotte se bat-il dans un célèbre épisode ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Des moulins à vent"
@@ -24780,12 +34925,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "li16",
         "text": "Un alexandrin est un vers de douze syllabes.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -24796,12 +34941,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "li17",
         "text": "Quel dessinateur belge a créé Tintin ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Franquin"
@@ -24818,12 +34963,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "li18",
         "text": "Quelle fleur le Petit Prince soigne-t-il sur sa planète ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Un tournesol"
@@ -24840,12 +34985,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "li19",
         "text": "Qui est tombé dans la marmite de potion magique quand il était petit ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Panoramix"
@@ -24859,12 +35004,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "li20",
         "text": "Comment s'appelle le sonneur de cloches bossu de « Notre-Dame de Paris » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Quasimodo"
@@ -24881,12 +35026,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "li21",
         "text": "Lesquels de ces écrivains ont reçu le prix Nobel de littérature ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Émile Zola"
@@ -24912,12 +35057,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "li22",
         "text": "Quels petits personnages bleus ont été imaginés par Peyo ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Les Minipouces"
@@ -24934,12 +35079,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "li23",
         "text": "Quelle forme poétique à forme fixe est composée de deux quatrains suivis de deux tercets ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le haïku"
@@ -24956,12 +35101,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "li24",
         "text": "Quel dramaturge a écrit « L'Avare » ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Molière"
@@ -24975,12 +35120,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "li25",
         "text": "Lesquels de ces personnages sont des créations de Molière ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Tartuffe"
@@ -24999,12 +35144,12 @@ export const GENERATED_THEMES: Theme[] = [
           0,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "li26",
         "text": "Dans quelle ville vivent Roméo et Juliette ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Venise"
@@ -25021,12 +35166,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "li28",
         "text": "Un haïku est un poème de quatre vers.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -25037,12 +35182,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "li29",
         "text": "Que répond la fourmi à la cigale qui a chanté tout l'été ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Chantez encore, je vous prie"
@@ -25056,12 +35201,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "li30",
         "text": "Lesquelles de ces œuvres sont de Jules Verne ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "L'Île au trésor"
@@ -25087,13 +35232,13 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "li31",
         "text": "Ces deux masques sont l'emblème de quel art ?",
         "image": "/quiz/litterature/li31.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le théâtre"
@@ -25110,12 +35255,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "li32",
         "text": "Qui a écrit « Germinal » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Stendhal"
@@ -25132,12 +35277,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "li33",
         "text": "Comment appelle-t-on un texte où l'auteur raconte sa propre vie ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Une autobiographie"
@@ -25154,12 +35299,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "li34",
         "text": "Quel gentleman-cambrioleur est le héros de romans de Maurice Leblanc ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Hercule Poirot"
@@ -25176,12 +35321,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "li35",
         "text": "Quelle pièce de Molière met en scène un faux dévot ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Les Précieuses ridicules"
@@ -25195,12 +35340,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "li36",
         "text": "Lesquels de ces personnages apparaissent dans « Les Trois Mousquetaires » ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Cosette"
@@ -25219,12 +35364,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "li37",
         "text": "Quelle particularité physique rend Cyrano de Bergerac célèbre ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Sa grande taille"
@@ -25241,12 +35386,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "li38",
         "text": "Qui a écrit « Oliver Twist » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Jane Austen"
@@ -25263,12 +35408,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "li39",
         "text": "Quel personnage de Lewis Carroll crie « Qu'on lui coupe la tête ! » ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le Chat du Cheshire"
@@ -25285,12 +35430,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "li40",
         "text": "Quel prix littéraire français porte le nom de deux frères écrivains ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Le prix Goncourt"
@@ -25304,12 +35449,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "li41",
         "text": "Comment s'appelle le forçat au grand cœur des « Misérables » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Edmond Dantès"
@@ -25326,12 +35471,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "li42",
         "text": "Lesquels de ces personnages ont été créés par Hergé ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Capitaine Haddock"
@@ -25357,12 +35502,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "li43",
         "text": "Qui a écrit « Les Fleurs du mal » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Alfred de Musset"
@@ -25379,12 +35524,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "li44",
         "text": "Dans « Les Trois Petits Cochons », quelle maison résiste au loup ?",
+        "seconds": 17,
         "choices": [
           {
             "text": "La maison de bois"
@@ -25398,12 +35543,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "li45",
         "text": "Dans quel pays est né Hans Christian Andersen, auteur de « La Petite Sirène » ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "En Allemagne"
@@ -25417,12 +35562,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "li46",
         "text": "« Le Rouge et le Noir » est un roman de Stendhal.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -25433,12 +35578,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "li47",
         "text": "Dans quel conte de Perrault une petite clé révèle-t-elle un terrible secret ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le Petit Poucet"
@@ -25455,12 +35600,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "li48",
         "text": "Lesquels de ces écrivains sont surtout connus comme poètes ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Balzac"
@@ -25486,12 +35631,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "li49",
         "text": "Qui a écrit la tragédie « Phèdre » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Jean Racine"
@@ -25508,12 +35653,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "li50",
         "text": "Qui a créé le personnage de Peter Pan ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Lewis Carroll"
@@ -25527,13 +35672,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "li51",
         "text": "Quelle héroïne de conte se pique le doigt sur le fuseau d'un rouet ?",
         "image": "/quiz/litterature/li51.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Blanche-Neige"
@@ -25550,12 +35695,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "li52",
         "text": "Quel est le vrai nom du héros du « Comte de Monte-Cristo » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Rastignac"
@@ -25572,12 +35717,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "li53",
         "text": "Lesquelles de ces œuvres sont écrites en vers ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Madame Bovary"
@@ -25603,12 +35748,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "li54",
         "text": "Quel détective belge est le héros de nombreux romans d'Agatha Christie ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Miss Marple"
@@ -25625,12 +35770,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "li55",
         "text": "Dans quelle fable de La Fontaine un fromage est-il au cœur de l'histoire ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le Corbeau et le Renard"
@@ -25647,12 +35792,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "li56",
         "text": "Qui a écrit « L'Étranger », dont le héros s'appelle Meursault ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "André Gide"
@@ -25666,12 +35811,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "li57",
         "text": "Comment appelle-t-on un long discours d'un personnage seul en scène ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Un alexandrin"
@@ -25688,12 +35833,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "li58",
         "text": "Lesquelles de ces pièces sont de Shakespeare ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Candide"
@@ -25719,12 +35864,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "li59",
         "text": "Quel cardinal a fondé l'Académie française en 1635 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Retz"
@@ -25741,12 +35886,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "li60",
         "text": "Quel roman de Stevenson raconte la chasse à un trésor grâce à une carte ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le Tour du monde en 80 jours"
@@ -25763,12 +35908,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "li61",
         "text": "Combien de membres compte l'Académie française ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "40"
@@ -25785,12 +35930,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "li62",
         "text": "Quel auteur anglais a écrit « 1984 » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "George Orwell"
@@ -25807,12 +35952,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "li63",
         "text": "Qui est le capitaine du Nautilus, sous-marin des romans de Jules Verne ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le capitaine Achab"
@@ -25829,12 +35974,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "li64",
         "text": "Qui a écrit « À la recherche du temps perdu » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "André Gide"
@@ -25851,12 +35996,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "li65",
         "text": "Lesquels de ces écrivains sont britanniques ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "George Orwell"
@@ -25882,12 +36027,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "li66",
         "text": "Molière est un auteur du XIXe siècle.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -25898,13 +36043,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "li67",
         "text": "Quel romancier américain a écrit l'histoire du cachalot blanc Moby Dick, poursuivi par Achab ?",
         "image": "/quiz/litterature/li67.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Mark Twain"
@@ -25921,12 +36066,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "li68",
         "text": "Quel mouvement André Breton a-t-il lancé avec son Manifeste de 1924 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le romantisme"
@@ -25943,12 +36088,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "li69",
         "text": "Lesquels de ces contes ont été recueillis par les frères Grimm ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "La Reine des neiges"
@@ -25974,12 +36119,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "li70",
         "text": "« Candide » est un conte philosophique de quel auteur ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Rousseau"
@@ -25996,12 +36141,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "li71",
         "text": "Quel écrivain français a refusé le prix Nobel de littérature en 1964 ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Jean-Paul Sartre"
@@ -26015,12 +36160,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "li72",
         "text": "Lesquels de ces objets apparaissent dans « Cendrillon » ?",
+        "seconds": 30,
         "choices": [
           {
             "text": "Une pomme"
@@ -26046,12 +36191,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 30
+        "multiple": true
       },
       {
         "id": "li73",
         "text": "Qui a écrit « Les Liaisons dangereuses » ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Montesquieu"
@@ -26074,12 +36219,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           5
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "li74",
         "text": "Lesquelles de ces fables de La Fontaine mettent en scène un renard ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le Renard et la Cigogne"
@@ -26098,12 +36243,12 @@ export const GENERATED_THEMES: Theme[] = [
           0,
           1
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "li75",
         "text": "Lequel de ces romans n'est PAS de Victor Hugo ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Les Travailleurs de la mer"
@@ -26126,12 +36271,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "li76",
         "text": "Lesquels de ces objets servent à écrire ou à dessiner ?",
+        "seconds": 30,
         "choices": [
           {
             "text": "Des ciseaux"
@@ -26150,12 +36295,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           3
         ],
-        "multiple": true,
-        "seconds": 30
+        "multiple": true
       },
       {
         "id": "li77",
         "text": "Quel poète a écrit le recueil « Alcools » ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Guillaume Apollinaire"
@@ -26178,8 +36323,556 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
+        ]
+      },
+      {
+        "id": "li78",
+        "text": "« Madame Bovary » est un roman de Gustave Flaubert.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
         ],
-        "seconds": 20
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "li79",
+        "text": "« Les Fleurs du mal » est un roman de Charles Baudelaire.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "li80",
+        "text": "Jules Verne est né à Nantes.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "li81",
+        "text": "Antoine de Saint-Exupéry était aviateur.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "li82",
+        "text": "Qui a écrit « Le Père Goriot » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Stendhal"
+          },
+          {
+            "text": "Honoré de Balzac"
+          },
+          {
+            "text": "Gustave Flaubert"
+          },
+          {
+            "text": "Émile Zola"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "li83",
+        "text": "Qui a écrit « Bel-Ami » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Guy de Maupassant"
+          },
+          {
+            "text": "Émile Zola"
+          },
+          {
+            "text": "Alphonse Daudet"
+          },
+          {
+            "text": "Marcel Pagnol"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "li84",
+        "text": "Qui est le scénariste d'« Astérix » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Albert Uderzo"
+          },
+          {
+            "text": "Hergé"
+          },
+          {
+            "text": "Peyo"
+          },
+          {
+            "text": "René Goscinny"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "li85",
+        "text": "Qui a écrit « Le Seigneur des anneaux » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "C. S. Lewis"
+          },
+          {
+            "text": "J. K. Rowling"
+          },
+          {
+            "text": "J. R. R. Tolkien"
+          },
+          {
+            "text": "George R. R. Martin"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "li86",
+        "text": "Qui a écrit « Orgueil et Préjugés » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Emily Brontë"
+          },
+          {
+            "text": "Jane Austen"
+          },
+          {
+            "text": "Charlotte Brontë"
+          },
+          {
+            "text": "Mary Shelley"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "li87",
+        "text": "Qui a écrit « Don Quichotte » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Miguel de Cervantès"
+          },
+          {
+            "text": "Lope de Vega"
+          },
+          {
+            "text": "Federico García Lorca"
+          },
+          {
+            "text": "Calderón"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "li88",
+        "text": "Qui a écrit « La Divine Comédie » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Pétrarque"
+          },
+          {
+            "text": "Boccace"
+          },
+          {
+            "text": "Machiavel"
+          },
+          {
+            "text": "Dante Alighieri"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "li89",
+        "text": "Qui a écrit « Crime et Châtiment » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Léon Tolstoï"
+          },
+          {
+            "text": "Anton Tchekhov"
+          },
+          {
+            "text": "Fiodor Dostoïevski"
+          },
+          {
+            "text": "Ivan Tourgueniev"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "li90",
+        "text": "Qui a écrit « Guerre et Paix » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Fiodor Dostoïevski"
+          },
+          {
+            "text": "Léon Tolstoï"
+          },
+          {
+            "text": "Nikolaï Gogol"
+          },
+          {
+            "text": "Maxime Gorki"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "li91",
+        "text": "Qui a écrit « Les Aventures de Tom Sawyer » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Mark Twain"
+          },
+          {
+            "text": "Jack London"
+          },
+          {
+            "text": "Herman Melville"
+          },
+          {
+            "text": "Edgar Poe"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "li92",
+        "text": "Qui a écrit « Robinson Crusoé » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Jonathan Swift"
+          },
+          {
+            "text": "Robert Stevenson"
+          },
+          {
+            "text": "Walter Scott"
+          },
+          {
+            "text": "Daniel Defoe"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "li93",
+        "text": "Qui a écrit « Frankenstein » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Bram Stoker"
+          },
+          {
+            "text": "Edgar Allan Poe"
+          },
+          {
+            "text": "Mary Shelley"
+          },
+          {
+            "text": "Oscar Wilde"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "li94",
+        "text": "Qui a écrit « Dracula » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Mary Shelley"
+          },
+          {
+            "text": "Bram Stoker"
+          },
+          {
+            "text": "Stephen King"
+          },
+          {
+            "text": "Anne Rice"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "li95",
+        "text": "Comment s'appelle le fidèle ami de Sherlock Holmes ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Docteur Watson"
+          },
+          {
+            "text": "Inspecteur Lestrade"
+          },
+          {
+            "text": "Mycroft"
+          },
+          {
+            "text": "Moriarty"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "li96",
+        "text": "Comment s'appelle l'école de sorcellerie de Harry Potter ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Beauxbâtons"
+          },
+          {
+            "text": "Durmstrang"
+          },
+          {
+            "text": "Serdaigle"
+          },
+          {
+            "text": "Poudlard"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "li97",
+        "text": "Lesquels sont des romans de Balzac ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "L'Assommoir"
+          },
+          {
+            "text": "Eugénie Grandet"
+          },
+          {
+            "text": "Illusions perdues"
+          },
+          {
+            "text": "Nana"
+          },
+          {
+            "text": "Germinal"
+          },
+          {
+            "text": "Le Père Goriot"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "li98",
+        "text": "Lesquelles sont des pièces de Molière ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Andromaque"
+          },
+          {
+            "text": "Dom Juan"
+          },
+          {
+            "text": "Le Cid"
+          },
+          {
+            "text": "Le Malade imaginaire"
+          },
+          {
+            "text": "Le Bourgeois gentilhomme"
+          },
+          {
+            "text": "Phèdre"
+          }
+        ],
+        "correct": [
+          1,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "li99",
+        "text": "Lesquels sont des romans de Zola ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Madame Bovary"
+          },
+          {
+            "text": "Le Père Goriot"
+          },
+          {
+            "text": "La Bête humaine"
+          },
+          {
+            "text": "Nana"
+          },
+          {
+            "text": "L'Assommoir"
+          },
+          {
+            "text": "Bel-Ami"
+          }
+        ],
+        "correct": [
+          2,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "li100",
+        "text": "Lesquels sont des romans de Stephen King ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Ça"
+          },
+          {
+            "text": "Frankenstein"
+          },
+          {
+            "text": "Le Fantôme de l'Opéra"
+          },
+          {
+            "text": "Dracula"
+          },
+          {
+            "text": "Shining"
+          },
+          {
+            "text": "Misery"
+          }
+        ],
+        "correct": [
+          0,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "li101",
+        "text": "Lesquels sont des personnages du « Seigneur des anneaux » ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Hagrid"
+          },
+          {
+            "text": "Frodon"
+          },
+          {
+            "text": "Dumbledore"
+          },
+          {
+            "text": "Gandalf"
+          },
+          {
+            "text": "Aragorn"
+          },
+          {
+            "text": "Snape"
+          }
+        ],
+        "correct": [
+          1,
+          3,
+          4
+        ],
+        "multiple": true
       }
     ]
   },
@@ -26193,6 +36886,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "mu01",
         "text": "Une guitare classique possède six cordes.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -26203,12 +36897,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "mu02",
         "text": "Combien de notes compte la gamme de do majeur (do, ré, mi…) ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Cinq"
@@ -26225,12 +36919,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "mu04",
         "text": "Lesquels de ces instruments sont des instruments à vent ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Hautbois"
@@ -26256,12 +36950,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "mu05",
         "text": "Combien de cordes possède un violon ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "3"
@@ -26278,12 +36972,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "mu06",
         "text": "Qui a composé « La Flûte enchantée » ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Bach"
@@ -26297,12 +36991,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "mu08",
         "text": "Dans un piano, des marteaux frappent des cordes pour produire le son.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -26313,12 +37007,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "mu09",
         "text": "Quel compositeur a écrit « Les Quatre Saisons » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Ravel"
@@ -26335,12 +37029,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "mu10",
         "text": "Lesquels de ces groupes sont britanniques ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "The Rolling Stones"
@@ -26366,12 +37060,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "mu12",
         "text": "Combien de lignes compte une portée ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "4"
@@ -26388,13 +37082,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "mu13",
         "text": "Comment s'appelle cet ensemble de lignes sur lequel s'écrit la musique ?",
         "image": "/quiz/musique/mu13.png",
+        "seconds": 17,
         "choices": [
           {
             "text": "La mesure"
@@ -26408,12 +37102,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "mu14",
         "text": "Que signifie « forte » sur une partition ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Doux"
@@ -26427,12 +37121,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "mu15",
         "text": "Lesquels de ces mots indiquent une vitesse (un tempo) ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Piano"
@@ -26458,12 +37152,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "mu16",
         "text": "Quel instrument jouait Louis Armstrong ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "La clarinette"
@@ -26480,12 +37174,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "mu17",
         "text": "Combien de touches noires compte une octave de piano ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "4"
@@ -26502,12 +37196,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "mu18",
         "text": "Mozart est né dans la ville de Salzbourg.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -26518,12 +37212,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "mu19",
         "text": "Quel groupe a chanté « Hey Jude » ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Pink Floyd"
@@ -26546,12 +37240,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           5
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "mu20",
         "text": "Lesquels de ces artistes sont des compositeurs ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Chopin"
@@ -26570,12 +37264,12 @@ export const GENERATED_THEMES: Theme[] = [
           0,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "mu22",
         "text": "Quel genre musical est né à La Nouvelle-Orléans ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le jazz"
@@ -26592,12 +37286,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "mu23",
         "text": "Quel pays est le berceau de la samba ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Le Mexique"
@@ -26611,12 +37305,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "mu24",
         "text": "Lesquels de ces artistes sont français ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Édith Piaf"
@@ -26642,12 +37336,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "mu26",
         "text": "Combien de touches compte un piano standard ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "66"
@@ -26664,12 +37358,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "mu27",
         "text": "Le violoncelle est plus grand que le violon.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -26680,12 +37374,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "mu28",
         "text": "Qui est surnommée « la Môme » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Mireille Mathieu"
@@ -26702,12 +37396,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "mu29",
         "text": "Lesquels de ces mots sont des noms de notes ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Fa"
@@ -26734,12 +37428,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "mu30",
         "text": "Que fait un dièse (♯) placé devant une note ?",
+        "seconds": 17,
         "choices": [
           {
             "text": "Il la monte d'un demi-ton"
@@ -26753,12 +37447,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "mu31",
         "text": "Qui a composé « Le Carnaval des animaux » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Fauré"
@@ -26775,12 +37469,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "mu32",
         "text": "Qui a composé « Le Boléro » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Satie"
@@ -26797,12 +37491,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "mu33",
         "text": "Lesquels de ces artistes ont été membres des Beatles ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "John Lennon"
@@ -26821,13 +37515,13 @@ export const GENERATED_THEMES: Theme[] = [
           0,
           2
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "mu34",
         "text": "Comment appelle-t-on ce support sonore à sillons ?",
         "image": "/quiz/musique/mu34.jpg",
+        "seconds": 17,
         "choices": [
           {
             "text": "Un CD"
@@ -26841,12 +37535,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "mu35",
         "text": "Qui est surnommé « le roi de la pop » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Elvis Presley"
@@ -26863,12 +37557,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "mu36",
         "text": "Quel instrument à clavier fonctionne avec des tuyaux ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Le clavecin"
@@ -26882,12 +37576,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "mu37",
         "text": "Une voix de soprano est plus grave qu'une voix de basse.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -26898,12 +37592,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "mu38",
         "text": "Lesquelles de ces voix existent en chant ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Basse"
@@ -26930,13 +37624,13 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "mu39",
         "text": "Comment s'appelle cet instrument en cuivre ?",
         "image": "/quiz/musique/mu39.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Un saxophone"
@@ -26953,12 +37647,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "mu40",
         "text": "Dans quel pays est né l'opéra, vers 1600 ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "La France"
@@ -26972,12 +37666,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "mu41",
         "text": "Lesquels de ces instruments ont un clavier ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Harpe"
@@ -26996,12 +37690,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "mu42",
         "text": "Combien de musiciens compte un quatuor à cordes ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "3"
@@ -27018,13 +37712,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "mu43",
         "text": "À quoi sert cet objet à balancier ?",
         "image": "/quiz/musique/mu43.jpg",
+        "seconds": 17,
         "choices": [
           {
             "text": "À accorder les cordes"
@@ -27038,12 +37732,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "mu44",
         "text": "Quel instrument à cordes est le plus grave de la famille du violon ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le violon"
@@ -27060,12 +37754,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "mu45",
         "text": "Lesquels de ces instruments se jouent avec un archet ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Harpe"
@@ -27091,12 +37785,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "mu46",
         "text": "Dans quel pays est né le flamenco ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Le Portugal"
@@ -27110,13 +37804,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "mu47",
         "text": "Quel est cet instrument à cordes pincées, très grand ?",
         "image": "/quiz/musique/mu47.png",
+        "seconds": 17,
         "choices": [
           {
             "text": "Une harpe"
@@ -27130,12 +37824,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "mu48",
         "text": "Le saxophone a été inventé par Adolphe Sax.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -27146,12 +37840,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "mu49",
         "text": "Qui a composé « L'Ode à la joie » (9e symphonie) ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Schubert"
@@ -27168,12 +37862,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "mu50",
         "text": "Lesquels de ces mots désignent des groupes de musiciens ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Salade"
@@ -27200,12 +37894,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "mu51",
         "text": "Comment s'appelle le silence qui dure toute une mesure à quatre temps ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Un soupir"
@@ -27222,12 +37916,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "mu52",
         "text": "Avec quoi un chef d'orchestre dirige-t-il parfois ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Un archet"
@@ -27241,12 +37935,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "mu53",
         "text": "Lesquels de ces compositeurs sont nés en Allemagne ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Chopin"
@@ -27265,12 +37959,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           2
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "mu54",
         "text": "Que signifie « a cappella » ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Avec un orchestre"
@@ -27284,13 +37978,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "mu56",
         "text": "Quel est le nom de cet instrument fait de lames de couleurs ?",
         "image": "/quiz/musique/mu56.jpg",
+        "seconds": 17,
         "choices": [
           {
             "text": "Un xylophone"
@@ -27304,12 +37998,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "mu57",
         "text": "Quel pays est celui du groupe ABBA ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le Danemark"
@@ -27332,12 +38026,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "mu58",
         "text": "Le tambour fait partie de la famille des cuivres.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -27348,12 +38042,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "mu59",
         "text": "Dans quelle ville se trouve l'Opéra Garnier ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Paris"
@@ -27370,12 +38064,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "mu60",
         "text": "Lesquels de ces instruments sont des cuivres ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Flûte"
@@ -27401,12 +38095,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "mu62",
         "text": "Quel genre musical est associé à Bob Marley ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "L'opéra"
@@ -27423,12 +38117,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "mu63",
         "text": "Lesquels de ces mots sont des signes de la partition ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Dièse"
@@ -27447,12 +38141,12 @@ export const GENERATED_THEMES: Theme[] = [
           0,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "mu64",
         "text": "Combien de touches blanches compte une octave de piano ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "5"
@@ -27469,13 +38163,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "mu65",
         "text": "Comment s'appelle ce petit objet qui sert à gratter les cordes ?",
         "image": "/quiz/musique/mu65.jpg",
+        "seconds": 17,
         "choices": [
           {
             "text": "Une baguette"
@@ -27489,12 +38183,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "mu66",
         "text": "Une symphonie est généralement jouée par un orchestre.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -27505,12 +38199,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "mu67",
         "text": "Quel est le prénom de Chopin ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Wolfgang"
@@ -27527,12 +38221,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "mu68",
         "text": "Lesquels de ces artistes sont américains ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Madonna"
@@ -27558,12 +38252,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "mu69",
         "text": "Que fait un DJ ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Il dirige un orchestre"
@@ -27577,13 +38271,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "mu70",
         "text": "Quel instrument à cordes pincées voit-on ici ?",
         "image": "/quiz/musique/mu70.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Un violon"
@@ -27600,12 +38294,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "mu71",
         "text": "Quelle note donne le diapason ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Do"
@@ -27622,12 +38316,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "mu72",
         "text": "Lesquels de ces instruments ont des cordes pincées ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Guitare"
@@ -27646,12 +38340,12 @@ export const GENERATED_THEMES: Theme[] = [
           0,
           2
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "mu73",
         "text": "Qui a chanté « Aux Champs-Élysées » ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Joe Dassin"
@@ -27665,13 +38359,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "mu74",
         "text": "Comment s'appelle cet instrument à jingles ?",
         "image": "/quiz/musique/mu74.jpg",
+        "seconds": 17,
         "choices": [
           {
             "text": "Un triangle"
@@ -27685,13 +38379,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "mu75",
         "text": "Combien de cordes compte cette guitare basse ?",
         "image": "/quiz/musique/mu75.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "2"
@@ -27708,12 +38402,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "mu76",
         "text": "Que veut dire « crescendo » ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "De plus en plus doux"
@@ -27727,8 +38421,716 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
+        ]
+      },
+      {
+        "id": "mu77",
+        "text": "« Imagine » est une chanson de John Lennon.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
         ],
-        "seconds": 12
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "mu78",
+        "text": "Johann Sebastian Bach est un compositeur de l'époque baroque.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "mu79",
+        "text": "La clarinette est un instrument à cordes.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "mu80",
+        "text": "Beethoven est devenu sourd.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "mu81",
+        "text": "Céline Dion est une chanteuse canadienne.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "mu82",
+        "text": "Le piano a été inventé avant le clavecin.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "mu83",
+        "text": "Qui a chanté « Like a Rolling Stone » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Bruce Springsteen"
+          },
+          {
+            "text": "Neil Young"
+          },
+          {
+            "text": "Leonard Cohen"
+          },
+          {
+            "text": "Bob Dylan"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "mu84",
+        "text": "Quel groupe a chanté « Bohemian Rhapsody » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Pink Floyd"
+          },
+          {
+            "text": "Genesis"
+          },
+          {
+            "text": "Queen"
+          },
+          {
+            "text": "Supertramp"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "mu85",
+        "text": "Qui a chanté « Respect » en 1967 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Diana Ross"
+          },
+          {
+            "text": "Aretha Franklin"
+          },
+          {
+            "text": "Tina Turner"
+          },
+          {
+            "text": "Whitney Houston"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "mu86",
+        "text": "Qui a chanté « La Bohème » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Charles Aznavour"
+          },
+          {
+            "text": "Jacques Brel"
+          },
+          {
+            "text": "Serge Gainsbourg"
+          },
+          {
+            "text": "Yves Montand"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "mu87",
+        "text": "Qui a chanté « Ne me quitte pas » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Georges Brassens"
+          },
+          {
+            "text": "Léo Ferré"
+          },
+          {
+            "text": "Charles Trenet"
+          },
+          {
+            "text": "Jacques Brel"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "mu88",
+        "text": "Qui a chanté « Hello » en 2015 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Rihanna"
+          },
+          {
+            "text": "Lana Del Rey"
+          },
+          {
+            "text": "Adele"
+          },
+          {
+            "text": "Dua Lipa"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "mu89",
+        "text": "Qui a chanté « Shape of You » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Justin Bieber"
+          },
+          {
+            "text": "Ed Sheeran"
+          },
+          {
+            "text": "Sam Smith"
+          },
+          {
+            "text": "Shawn Mendes"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "mu90",
+        "text": "Quel groupe a chanté « Smoke on the Water » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Deep Purple"
+          },
+          {
+            "text": "Black Sabbath"
+          },
+          {
+            "text": "AC/DC"
+          },
+          {
+            "text": "Scorpions"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "mu91",
+        "text": "Quel groupe a chanté « Stairway to Heaven » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "The Who"
+          },
+          {
+            "text": "The Doors"
+          },
+          {
+            "text": "Kiss"
+          },
+          {
+            "text": "Led Zeppelin"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "mu92",
+        "text": "Qui a composé « Le Lac des cygnes » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Prokofiev"
+          },
+          {
+            "text": "Stravinsky"
+          },
+          {
+            "text": "Tchaïkovski"
+          },
+          {
+            "text": "Rachmaninov"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "mu93",
+        "text": "Qui a composé l'opéra « Carmen » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Giuseppe Verdi"
+          },
+          {
+            "text": "Georges Bizet"
+          },
+          {
+            "text": "Jacques Offenbach"
+          },
+          {
+            "text": "Charles Gounod"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "mu94",
+        "text": "Qui a composé « Clair de lune » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Claude Debussy"
+          },
+          {
+            "text": "Maurice Ravel"
+          },
+          {
+            "text": "Erik Satie"
+          },
+          {
+            "text": "Gabriel Fauré"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "mu95",
+        "text": "Dans quel pays est né le fado ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "L'Espagne"
+          },
+          {
+            "text": "L'Italie"
+          },
+          {
+            "text": "Le Brésil"
+          },
+          {
+            "text": "Le Portugal"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "mu96",
+        "text": "Dans quel pays est né le tango ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le Chili"
+          },
+          {
+            "text": "Le Mexique"
+          },
+          {
+            "text": "L'Argentine"
+          },
+          {
+            "text": "Cuba"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "mu97",
+        "text": "Quel instrument est emblématique de l'Écosse ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le violon"
+          },
+          {
+            "text": "La cornemuse"
+          },
+          {
+            "text": "L'accordéon"
+          },
+          {
+            "text": "Le banjo"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "mu98",
+        "text": "Quel chanteur est surnommé « The Boss » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Bruce Springsteen"
+          },
+          {
+            "text": "Bob Dylan"
+          },
+          {
+            "text": "Billy Joel"
+          },
+          {
+            "text": "Elton John"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "mu99",
+        "text": "Quel groupe a sorti l'album « The Dark Side of the Moon » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Led Zeppelin"
+          },
+          {
+            "text": "Genesis"
+          },
+          {
+            "text": "Yes"
+          },
+          {
+            "text": "Pink Floyd"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "mu100",
+        "text": "Quel duo a sorti « Get Lucky » en 2013 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Justice"
+          },
+          {
+            "text": "Air"
+          },
+          {
+            "text": "Daft Punk"
+          },
+          {
+            "text": "Cassius"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "mu101",
+        "text": "Lesquels sont des albums des Beatles ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Help!"
+          },
+          {
+            "text": "Revolver"
+          },
+          {
+            "text": "Nevermind"
+          },
+          {
+            "text": "Thriller"
+          },
+          {
+            "text": "Abbey Road"
+          },
+          {
+            "text": "Rumours"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "mu102",
+        "text": "Lesquelles sont des chanteuses ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Ed Sheeran"
+          },
+          {
+            "text": "Shakira"
+          },
+          {
+            "text": "Usher"
+          },
+          {
+            "text": "Rihanna"
+          },
+          {
+            "text": "Bruno Mars"
+          },
+          {
+            "text": "Beyoncé"
+          }
+        ],
+        "correct": [
+          1,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "mu103",
+        "text": "Lesquels sont des instruments à percussion ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Le violon"
+          },
+          {
+            "text": "Le hautbois"
+          },
+          {
+            "text": "Le trombone"
+          },
+          {
+            "text": "Le triangle"
+          },
+          {
+            "text": "La timbale"
+          },
+          {
+            "text": "Le xylophone"
+          }
+        ],
+        "correct": [
+          3,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "mu104",
+        "text": "Lesquels sont des genres musicaux ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "L'andante"
+          },
+          {
+            "text": "Le soprano"
+          },
+          {
+            "text": "Le funk"
+          },
+          {
+            "text": "La techno"
+          },
+          {
+            "text": "L'archet"
+          },
+          {
+            "text": "Le blues"
+          }
+        ],
+        "correct": [
+          2,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "mu105",
+        "text": "Lesquels sont des compositeurs romantiques ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Vivaldi"
+          },
+          {
+            "text": "Schumann"
+          },
+          {
+            "text": "Bach"
+          },
+          {
+            "text": "Liszt"
+          },
+          {
+            "text": "Lully"
+          },
+          {
+            "text": "Brahms"
+          }
+        ],
+        "correct": [
+          1,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "mu106",
+        "text": "Lesquels étaient membres du groupe Queen ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Robert Plant"
+          },
+          {
+            "text": "Mick Jagger"
+          },
+          {
+            "text": "Ozzy Osbourne"
+          },
+          {
+            "text": "Roger Taylor"
+          },
+          {
+            "text": "Brian May"
+          },
+          {
+            "text": "Freddie Mercury"
+          }
+        ],
+        "correct": [
+          3,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "mu107",
+        "text": "Lesquelles sont des chansons de Michael Jackson ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Beat It"
+          },
+          {
+            "text": "Like a Prayer"
+          },
+          {
+            "text": "Purple Rain"
+          },
+          {
+            "text": "Hello"
+          },
+          {
+            "text": "Smooth Criminal"
+          },
+          {
+            "text": "Billie Jean"
+          }
+        ],
+        "correct": [
+          0,
+          4,
+          5
+        ],
+        "multiple": true
       }
     ]
   },
@@ -27742,6 +39144,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "my01",
         "text": "Quel est le nom romain de Zeus ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Jupiter"
@@ -27755,13 +39158,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "my02",
         "text": "Comment appelle-t-on cet œil protecteur de l'Égypte antique ?",
         "image": "/quiz/mythologie/my02.png",
+        "seconds": 20,
         "choices": [
           {
             "text": "L'œil d'Odin"
@@ -27778,12 +39181,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "my03",
         "text": "Le Minotaure a un corps de taureau et une tête d'homme.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -27794,12 +39197,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "my04",
         "text": "Lesquels sont des monstres de la mythologie grecque ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Fenrir"
@@ -27825,12 +39228,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "my05",
         "text": "Hadès est le dieu grec qui règne sur les mers.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -27841,12 +39244,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "my06",
         "text": "Orphée charmait les animaux avec cet instrument. Lequel ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "L'accordéon"
@@ -27863,12 +39266,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "my07",
         "text": "Dans la mythologie nordique, Odin a perdu un œil.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -27879,12 +39282,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "my08",
         "text": "Lesquels sont des Titans ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Hadès"
@@ -27910,12 +39313,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "my09",
         "text": "Dans la mythologie grecque, les Titans ont vaincu les dieux de l'Olympe.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -27926,12 +39329,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "my10",
         "text": "Quel dieu grec porte un trident ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Poséidon"
@@ -27948,12 +39351,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "my11",
         "text": "Dans la mythologie grecque, Zeus est le roi des dieux.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -27964,12 +39367,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "my12",
         "text": "Lesquels sont des dieux égyptiens ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Freyja"
@@ -27995,12 +39398,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "my13",
         "text": "Quelle déesse grecque est la déesse de l'amour ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Héra"
@@ -28014,12 +39417,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "my14",
         "text": "Quel dieu grec brandit la foudre ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Hadès"
@@ -28036,12 +39439,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "my15",
         "text": "Dans l'Égypte antique, Thot est lié à l'écriture et à la sagesse.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -28052,12 +39455,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "my16",
         "text": "Lesquels ont combattu pendant la guerre de Troie ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Orphée"
@@ -28083,12 +39486,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "my17",
         "text": "Quel dieu égyptien à tête de chacal préside à l'embaumement ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Thot"
@@ -28102,13 +39505,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "my18",
         "text": "Que symbolise cette croix à anse égyptienne ?",
         "image": "/quiz/mythologie/my18.png",
+        "seconds": 20,
         "choices": [
           {
             "text": "La mort"
@@ -28125,12 +39528,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "my19",
         "text": "Quel oiseau accompagne la déesse Athéna ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Le cygne"
@@ -28144,12 +39547,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "my20",
         "text": "Quel héros grec a rapporté la Toison d'or ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Achille"
@@ -28163,12 +39566,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "my21",
         "text": "Quelle déesse grecque, née de la tête de Zeus, est coiffée d'un casque et armée d'une lance ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Artémis"
@@ -28185,12 +39588,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "my22",
         "text": "Qui est le dieu nordique du tonnerre ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Thor"
@@ -28204,12 +39607,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "my23",
         "text": "Lesquels de ces noms sont ceux de dieux romains ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Athéna"
@@ -28235,12 +39638,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "my24",
         "text": "Qui a volé le feu aux dieux pour le donner aux hommes ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Icare"
@@ -28254,13 +39657,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "my25",
         "text": "Quel dieu grec porte ce bâton ailé aux deux serpents ?",
         "image": "/quiz/mythologie/my25.png",
+        "seconds": 20,
         "choices": [
           {
             "text": "Arès"
@@ -28277,12 +39680,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "my26",
         "text": "Que signifie « ouvrir la boîte de Pandore » ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Faire un cadeau"
@@ -28296,12 +39699,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "my27",
         "text": "Lesquels sont des fleuves des Enfers grecs ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le Danube"
@@ -28327,12 +39730,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "my28",
         "text": "Qui fait traverser les âmes des morts sur sa barque ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Charon"
@@ -28346,12 +39749,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "my29",
         "text": "Comment s'appelle le marteau du dieu Thor ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Mjöllnir"
@@ -28368,12 +39771,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "my30",
         "text": "Quelle est la déesse romaine de la chasse ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Diane"
@@ -28387,12 +39790,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "my31",
         "text": "Quel monstre a des serpents pour cheveux et pétrifie du regard ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "L'Hydre"
@@ -28409,12 +39812,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "my32",
         "text": "Lesquels de ces dieux sont des dieux grecs ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Odin"
@@ -28440,12 +39843,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "my33",
         "text": "Que désigne l'expression « le talon d'Achille » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Un secret bien gardé"
@@ -28462,12 +39865,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "my34",
         "text": "Comment s'appelle le pont arc-en-ciel qui mène à Asgard ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Yggdrasil"
@@ -28484,12 +39887,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "my35",
         "text": "Quel dieu nordique chevauche Sleipnir, un cheval à huit pattes ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Odin"
@@ -28506,12 +39909,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "my36",
         "text": "Lesquels sont des dieux de la mythologie nordique ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Loki"
@@ -28537,12 +39940,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "my37",
         "text": "Comment s'appelle le monde des humains dans la mythologie nordique ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Jötunheim"
@@ -28559,12 +39962,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "my38",
         "text": "On pesait le cœur du défunt contre une plume. Celle de quelle déesse ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Maât"
@@ -28581,12 +39984,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "my39",
         "text": "Qui est la reine des dieux grecs, épouse de Zeus ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Déméter"
@@ -28603,12 +40006,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "my40",
         "text": "Quel dieu égyptien règne sur le royaume des morts ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Seth"
@@ -28625,13 +40028,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "my41",
         "text": "À quoi servaient surtout les grandes pyramides d'Égypte ?",
         "image": "/quiz/mythologie/my41.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Des tombeaux de pharaons"
@@ -28648,12 +40051,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "my42",
         "text": "Quel roi transformait en or tout ce qu'il touchait ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Crésus"
@@ -28670,12 +40073,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "my43",
         "text": "Lesquels font partie des douze travaux d'Héraclès ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le Minotaure"
@@ -28701,12 +40104,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "my44",
         "text": "Quel héros a tué Méduse ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Thésée"
@@ -28723,12 +40126,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "my45",
         "text": "Quel dieu grec est le dieu de la lumière, de la musique et de la poésie ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Arès"
@@ -28745,12 +40148,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "my46",
         "text": "Quel Titan porte la voûte du ciel sur ses épaules ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Hypérion"
@@ -28767,12 +40170,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "my47",
         "text": "Lesquels sont des créatures de la mythologie nordique ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Jörmungand"
@@ -28798,12 +40201,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "my48",
         "text": "À qui attribue-t-on traditionnellement l'Odyssée ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Virgile"
@@ -28820,12 +40223,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "my49",
         "text": "Comment s'appelle l'arbre géant qui relie les neuf mondes nordiques ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Ragnarök"
@@ -28842,12 +40245,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "my50",
         "text": "Quel dieu grec est le messager des dieux ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Hermès"
@@ -28864,12 +40267,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "my51",
         "text": "Quel jeune homme est tombé amoureux de son propre reflet ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Narcisse"
@@ -28886,12 +40289,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "my52",
         "text": "Lesquelles sont des Muses ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Ariane"
@@ -28917,12 +40320,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "my53",
         "text": "Qui s'est brûlé les ailes en volant trop près du soleil ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Phaéton"
@@ -28939,12 +40342,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "my54",
         "text": "Quel héros athénien a vaincu le Minotaure dans le labyrinthe ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Héraclès"
@@ -28961,12 +40364,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "my55",
         "text": "Quel prince troyen a enlevé la belle Hélène ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Hector"
@@ -28983,12 +40386,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "my56",
         "text": "Lesquels sont des attributs de dieux grecs ?",
+        "seconds": 30,
         "choices": [
           {
             "text": "Trident"
@@ -29007,12 +40410,12 @@ export const GENERATED_THEMES: Theme[] = [
           0,
           2
         ],
-        "multiple": true,
-        "seconds": 30
+        "multiple": true
       },
       {
         "id": "my57",
         "text": "Quelle déesse égyptienne est représentée avec une tête de chat ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Hathor"
@@ -29029,12 +40432,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "my58",
         "text": "Quelle ville a été prise grâce à la ruse du cheval de bois ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Sparte"
@@ -29051,12 +40454,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "my59",
         "text": "Quel héros met dix ans à rentrer à Ithaque après la guerre de Troie ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Énée"
@@ -29073,12 +40476,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "my60",
         "text": "Quelle déesse grecque de la chasse est la sœur jumelle d'Apollon ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Artémis"
@@ -29095,12 +40498,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "my61",
         "text": "Quel jour de la semaine doit son nom au dieu Mars ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Mercredi"
@@ -29123,12 +40526,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "my62",
         "text": "Lesquels sont des symboles de l'Égypte antique ?",
+        "seconds": 30,
         "choices": [
           {
             "text": "Marteau de Thor"
@@ -29154,12 +40557,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 30
+        "multiple": true
       },
       {
         "id": "my63",
         "text": "Quel est le nom romain d'Hadès, dieu des Enfers ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Pluton"
@@ -29176,12 +40579,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "my64",
         "text": "Lequel de ces dieux est égyptien ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Odin"
@@ -29204,12 +40607,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "my65",
         "text": "Quel dieu de la médecine a pour emblème un bâton autour duquel s'enroule un seul serpent ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Hadès"
@@ -29226,12 +40629,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "my66",
         "text": "Quelle planète porte le nom du dieu romain de la guerre ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Jupiter"
@@ -29254,12 +40657,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "my67",
         "text": "Lesquels de ces mois portent le nom d'un dieu romain ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Septembre"
@@ -29278,12 +40681,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "my68",
         "text": "Du nom de quel dieu vient le mot « panique » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Hermès"
@@ -29300,12 +40703,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "my69",
         "text": "Quel dieu égyptien du soleil est coiffé d'un disque solaire ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Anubis"
@@ -29322,12 +40725,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "my70",
         "text": "Quel dieu romain à deux visages a donné son nom à janvier ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Janus"
@@ -29344,12 +40747,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "my71",
         "text": "Quel dieu grec est associé au vin et à la fête ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Arès"
@@ -29366,12 +40769,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "my72",
         "text": "Lesquels sont des fils de Zeus ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Poséidon"
@@ -29397,12 +40800,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "my73",
         "text": "Que signifie « être dans les bras de Morphée » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Être amoureux"
@@ -29419,12 +40822,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "my74",
         "text": "Quelle déesse a lancé la pomme « à la plus belle » lors d'un banquet ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Héra"
@@ -29441,12 +40844,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "my75",
         "text": "Combien de travaux Héraclès a-t-il accomplis ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "5"
@@ -29469,8 +40872,578 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           5
+        ]
+      },
+      {
+        "id": "my76",
+        "text": "Cerbère est un chien à trois têtes qui garde les Enfers.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
         ],
-        "seconds": 20
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "my77",
+        "text": "Vénus est le nom romain d'Aphrodite.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "my78",
+        "text": "Ulysse est le roi de Sparte.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "my79",
+        "text": "Dans la mythologie nordique, Thor est le fils d'Odin.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "my80",
+        "text": "Quel est le nom romain d'Héra ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Minerve"
+          },
+          {
+            "text": "Junon"
+          },
+          {
+            "text": "Vénus"
+          },
+          {
+            "text": "Cérès"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "my81",
+        "text": "Quel est le nom romain d'Hermès ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Mercure"
+          },
+          {
+            "text": "Mars"
+          },
+          {
+            "text": "Apollon"
+          },
+          {
+            "text": "Vulcain"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "my82",
+        "text": "Quel est le nom romain du Titan Cronos ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Jupiter"
+          },
+          {
+            "text": "Neptune"
+          },
+          {
+            "text": "Pluton"
+          },
+          {
+            "text": "Saturne"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "my83",
+        "text": "Quelle déesse grecque préside aux moissons ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Hestia"
+          },
+          {
+            "text": "Héra"
+          },
+          {
+            "text": "Déméter"
+          },
+          {
+            "text": "Artémis"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "my84",
+        "text": "Quel dieu grec est le dieu du feu et de la forge ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Arès"
+          },
+          {
+            "text": "Héphaïstos"
+          },
+          {
+            "text": "Apollon"
+          },
+          {
+            "text": "Dionysos"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "my85",
+        "text": "Quel dieu grec est le dieu de la guerre ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Arès"
+          },
+          {
+            "text": "Hermès"
+          },
+          {
+            "text": "Poséidon"
+          },
+          {
+            "text": "Héphaïstos"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "my86",
+        "text": "Quelle déesse, fille de Déméter, est enlevée par Hadès ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Hestia"
+          },
+          {
+            "text": "Ariane"
+          },
+          {
+            "text": "Pandore"
+          },
+          {
+            "text": "Perséphone"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "my87",
+        "text": "Quelle déesse grecque protège le foyer ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Héra"
+          },
+          {
+            "text": "Athéna"
+          },
+          {
+            "text": "Hestia"
+          },
+          {
+            "text": "Aphrodite"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "my88",
+        "text": "Qui est le père de Zeus ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Hadès"
+          },
+          {
+            "text": "Cronos"
+          },
+          {
+            "text": "Uranus"
+          },
+          {
+            "text": "Atlas"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "my89",
+        "text": "Quel héros grec est le fils de Zeus et d'Alcmène ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Héraclès"
+          },
+          {
+            "text": "Persée"
+          },
+          {
+            "text": "Thésée"
+          },
+          {
+            "text": "Achille"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "my90",
+        "text": "Comment s'appelle le cheval ailé de la mythologie grecque ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Sleipnir"
+          },
+          {
+            "text": "Bucéphale"
+          },
+          {
+            "text": "Arion"
+          },
+          {
+            "text": "Pégase"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "my91",
+        "text": "Quelle créature à moitié oiseau attire les marins par son chant dans l'Odyssée ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "La harpie"
+          },
+          {
+            "text": "La gorgone"
+          },
+          {
+            "text": "La sirène"
+          },
+          {
+            "text": "La nymphe"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "my92",
+        "text": "Comment s'appelle le palais des guerriers morts au combat chez les Vikings ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Asgard"
+          },
+          {
+            "text": "Le Valhalla"
+          },
+          {
+            "text": "Midgard"
+          },
+          {
+            "text": "Helheim"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "my93",
+        "text": "Quel dieu égyptien a une tête de crocodile ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Sobek"
+          },
+          {
+            "text": "Anubis"
+          },
+          {
+            "text": "Horus"
+          },
+          {
+            "text": "Thot"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "my94",
+        "text": "Quelle créature a un buste d'homme et un corps de cheval ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le satyre"
+          },
+          {
+            "text": "Le faune"
+          },
+          {
+            "text": "Le minotaure"
+          },
+          {
+            "text": "Le centaure"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "my95",
+        "text": "Quel dieu aztèque est représenté en serpent à plumes ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Huitzilopochtli"
+          },
+          {
+            "text": "Tlaloc"
+          },
+          {
+            "text": "Quetzalcoatl"
+          },
+          {
+            "text": "Mictlantecuhtli"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "my96",
+        "text": "Lesquelles sont des déesses grecques ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Vénus"
+          },
+          {
+            "text": "Athéna"
+          },
+          {
+            "text": "Minerve"
+          },
+          {
+            "text": "Héra"
+          },
+          {
+            "text": "Junon"
+          },
+          {
+            "text": "Déméter"
+          }
+        ],
+        "correct": [
+          1,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "my97",
+        "text": "Lesquels sont des héros grecs ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Mars"
+          },
+          {
+            "text": "Anubis"
+          },
+          {
+            "text": "Persée"
+          },
+          {
+            "text": "Odin"
+          },
+          {
+            "text": "Bellérophon"
+          },
+          {
+            "text": "Thésée"
+          }
+        ],
+        "correct": [
+          2,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "my98",
+        "text": "Lesquelles sont des créatures de la mythologie grecque ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Les Harpies"
+          },
+          {
+            "text": "Fenrir"
+          },
+          {
+            "text": "Sleipnir"
+          },
+          {
+            "text": "Pégase"
+          },
+          {
+            "text": "Jörmungand"
+          },
+          {
+            "text": "Le Cyclope"
+          }
+        ],
+        "correct": [
+          0,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "my99",
+        "text": "Lesquels sont des dieux hindous ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Zeus"
+          },
+          {
+            "text": "Thor"
+          },
+          {
+            "text": "Osiris"
+          },
+          {
+            "text": "Shiva"
+          },
+          {
+            "text": "Brahma"
+          },
+          {
+            "text": "Vishnou"
+          }
+        ],
+        "correct": [
+          3,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "my100",
+        "text": "Lesquels sont des jours dont le nom vient d'un dieu romain ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Lundi"
+          },
+          {
+            "text": "Jeudi"
+          },
+          {
+            "text": "Mercredi"
+          },
+          {
+            "text": "Mardi"
+          },
+          {
+            "text": "Samedi"
+          },
+          {
+            "text": "Dimanche"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ],
+        "multiple": true
       }
     ]
   },
@@ -29484,6 +41457,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "sn01",
         "text": "Que mesure un thermomètre ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "La température"
@@ -29497,12 +41471,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "sn02",
         "text": "Comment s'appellent les particules de charge négative qui tournent autour du noyau d'un atome ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Les ions"
@@ -29519,12 +41493,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sn03",
         "text": "Le Soleil est une étoile.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -29535,12 +41509,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "sn04",
         "text": "Quelle planète est la plus proche du Soleil ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Vénus"
@@ -29557,12 +41531,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sn06",
         "text": "Quel gaz les plantes absorbent-elles pour la photosynthèse ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le dioxyde de carbone"
@@ -29579,12 +41553,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sn07",
         "text": "Comment s'appelle le passage de l'eau liquide à l'état de vapeur ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "La congélation"
@@ -29601,12 +41575,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sn08",
         "text": "Combien de pattes a un insecte ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "8"
@@ -29620,12 +41594,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "sn09",
         "text": "L'eau bout à 100 °C au niveau de la mer.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -29636,12 +41610,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "sn11",
         "text": "Quel est le symbole chimique de l'or ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Au"
@@ -29658,12 +41632,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sn12",
         "text": "Quel organe pompe le sang dans le corps ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le rein"
@@ -29680,12 +41654,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sn13",
         "text": "Quelle force attire les objets vers le sol, dirigée vers le bas ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le frottement"
@@ -29702,12 +41676,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sn14",
         "text": "Quelle unité mesure la longueur dans le Système international ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le newton"
@@ -29724,12 +41698,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sn15",
         "text": "Comment s'appelle la partie de la cellule qui contient l'ADN ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "La membrane"
@@ -29746,12 +41720,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sn16",
         "text": "Quelle est la troisième planète à partir du Soleil ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Jupiter"
@@ -29768,12 +41742,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sn17",
         "text": "Lesquels de ces éléments sont des gaz à température ambiante ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "L'hélium"
@@ -29799,12 +41773,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sn18",
         "text": "Quel est le plus grand océan de la Terre ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "L'océan Indien"
@@ -29818,12 +41792,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "sn19",
         "text": "Que se passe-t-il sur Terre quand la Lune passe exactement entre la Terre et le Soleil ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Une éclipse de Lune"
@@ -29840,12 +41814,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sn20",
         "text": "Comment s'appelle la couche tout au centre de la Terre ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le noyau"
@@ -29862,12 +41836,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sn21",
         "text": "Les baleines sont des poissons.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Faux"
@@ -29878,12 +41852,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "sn22",
         "text": "Quelle est la formule chimique de l'eau ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "NaCl"
@@ -29900,12 +41874,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sn23",
         "text": "Lesquelles de ces planètes sont des planètes telluriques (rocheuses) ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Vénus"
@@ -29931,12 +41905,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sn24",
         "text": "Lesquels de ces animaux sont des mammifères ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le requin"
@@ -29962,12 +41936,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sn25",
         "text": "Combien de planètes compte le système solaire ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "7"
@@ -29984,12 +41958,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sn26",
         "text": "Quel métal est liquide à température ambiante ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le mercure"
@@ -30006,12 +41980,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sn27",
         "text": "Lesquelles de ces unités mesurent une énergie ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le newton"
@@ -30037,12 +42011,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sn28",
         "text": "Quel organe des plantes réalise surtout la photosynthèse ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Les feuilles"
@@ -30056,12 +42030,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "sn29",
         "text": "Quelle est l'unité de la puissance électrique ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le joule"
@@ -30078,12 +42052,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sn31",
         "text": "Qui a formulé la loi de la gravitation universelle ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Isaac Newton"
@@ -30100,12 +42074,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sn32",
         "text": "Que se passe-t-il quand on rapproche deux pôles nord de deux aimants ?",
+        "seconds": 17,
         "choices": [
           {
             "text": "Rien ne se passera"
@@ -30119,12 +42093,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "sn33",
         "text": "Quel scientifique a découvert la pénicilline en 1928 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Alexander Fleming"
@@ -30141,12 +42115,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sn34",
         "text": "Lesquelles de ces roches sont sédimentaires ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le granit"
@@ -30172,12 +42146,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sn35",
         "text": "Lesquels de ces matériaux conduisent bien l'électricité ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le cuivre"
@@ -30203,12 +42177,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sn36",
         "text": "Quelle est la plus petite unité du vivant ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le tissu"
@@ -30225,12 +42199,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sn37",
         "text": "Quel phénomène sépare la lumière blanche en arc-en-ciel quand elle traverse un prisme ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "La réflexion"
@@ -30247,12 +42221,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sn39",
         "text": "Le son se propage dans le vide.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Faux"
@@ -30263,12 +42237,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "sn40",
         "text": "Quel est le gaz le plus abondant dans l'atmosphère ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "L'hélium"
@@ -30291,12 +42265,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           5
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sn41",
         "text": "Quel gaz la plante rejette-t-elle lors de la photosynthèse ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le CO2"
@@ -30313,12 +42287,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sn42",
         "text": "Lesquelles de ces particules se trouvent dans le noyau d'un atome ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Les protons"
@@ -30337,12 +42311,12 @@ export const GENERATED_THEMES: Theme[] = [
           0,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sn43",
         "text": "Quelle forme a la molécule d'ADN ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Un cercle"
@@ -30359,12 +42333,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sn44",
         "text": "Lesquels de ces scientifiques ont reçu un prix Nobel ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Galilée"
@@ -30390,12 +42364,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sn45",
         "text": "Lesquels de ces êtres vivants fabriquent leur nourriture par photosynthèse ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "L'algue verte"
@@ -30421,12 +42395,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sn46",
         "text": "Quelle est l'unité de la fréquence ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Le hertz"
@@ -30440,12 +42414,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "sn47",
         "text": "Comment appelle-t-on le passage de l'état solide à l'état liquide ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "La fusion"
@@ -30462,12 +42436,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sn48",
         "text": "Lesquelles de ces énergies sont renouvelables ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le gaz naturel"
@@ -30493,12 +42467,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sn49",
         "text": "Quel savant a élaboré la théorie de la relativité ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Max Planck"
@@ -30515,12 +42489,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sn50",
         "text": "Lesquels de ces gaz contribuent à l'effet de serre ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "L'hélium"
@@ -30546,12 +42520,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sn51",
         "text": "Quelle est la formule chimique du dioxyde de carbone ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "H2O"
@@ -30568,12 +42542,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sn52",
         "text": "Comment s'appelle la galaxie qui contient notre Système solaire ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le Sombrero"
@@ -30590,12 +42564,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sn53",
         "text": "Comment s'appelle la roche en fusion qui s'écoule d'un volcan en éruption ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "La pierre ponce"
@@ -30612,12 +42586,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sn54",
         "text": "Quelle est la vitesse de la lumière dans le vide, environ ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "3 000 km/s"
@@ -30634,12 +42608,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sn55",
         "text": "Lesquels de ces animaux sont des insectes ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "L'escargot"
@@ -30665,12 +42639,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sn56",
         "text": "Un litre correspond à un décimètre cube.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -30681,12 +42655,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "sn58",
         "text": "Quel est l'os le plus long du corps humain ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "La clavicule"
@@ -30709,12 +42683,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sn59",
         "text": "Quel est le pH d'une solution neutre à 25 °C ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "0"
@@ -30731,12 +42705,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sn60",
         "text": "Lesquels de ces organes font partie de l'appareil digestif ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le cœur"
@@ -30762,12 +42736,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sn61",
         "text": "Quel élément a pour numéro atomique 1 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "L'hélium"
@@ -30784,12 +42758,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sn62",
         "text": "Qui a mis au point le vaccin contre la rage en 1885 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Louis Pasteur"
@@ -30806,12 +42780,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sn63",
         "text": "Lesquelles de ces unités sont des unités de base du Système international ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le litre"
@@ -30837,12 +42811,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sn64",
         "text": "Quelle couche de l'atmosphère contient la plupart des nuages ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "La troposphère"
@@ -30859,12 +42833,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sn65",
         "text": "Marie Curie a reçu des prix Nobel dans deux disciplines différentes.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -30875,12 +42849,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "sn67",
         "text": "Quelle particule porte une charge électrique négative ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le positon"
@@ -30903,12 +42877,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sn69",
         "text": "Qui a découvert la radioactivité en 1896 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Pierre Curie"
@@ -30925,12 +42899,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sn70",
         "text": "Lesquelles de ces couleurs font partie des sept de l'arc-en-ciel ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "L'orange"
@@ -30956,12 +42930,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sn71",
         "text": "Quelle échelle sert à mesurer la dureté des minéraux ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "L'échelle de Beaufort"
@@ -30978,12 +42952,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sn73",
         "text": "Quelle famille de roches naît du refroidissement du magma ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Les roches magmatiques"
@@ -31000,12 +42974,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sn74",
         "text": "Lesquels de ces astres sont des satellites naturels ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "La Lune"
@@ -31031,12 +43005,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sn75",
         "text": "Quelle est l'unité de la quantité de matière ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le gramme"
@@ -31053,8 +43027,769 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
+        ]
+      },
+      {
+        "id": "sn76",
+        "text": "Le diamant est le matériau naturel le plus dur.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
         ],
-        "seconds": 15
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "sn77",
+        "text": "Les champignons sont des végétaux.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "sn78",
+        "text": "Un virus est une cellule vivante.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "sn79",
+        "text": "On mesure les séismes avec un sismographe.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "sn80",
+        "text": "Le fer est attiré par un aimant.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "sn81",
+        "text": "La couche d'ozone protège la Terre d'une partie des rayons ultraviolets.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "sn82",
+        "text": "Quels chercheurs ont décrit la structure de l'ADN en 1953 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Pasteur et Curie"
+          },
+          {
+            "text": "Mendel et Darwin"
+          },
+          {
+            "text": "Fleming et Salk"
+          },
+          {
+            "text": "Watson et Crick"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "sn83",
+        "text": "Qui a proposé la théorie de l'évolution par sélection naturelle ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Gregor Mendel"
+          },
+          {
+            "text": "Louis Pasteur"
+          },
+          {
+            "text": "Charles Darwin"
+          },
+          {
+            "text": "Jean-Baptiste Lamarck"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "sn84",
+        "text": "Qui est considéré comme le père de la génétique, grâce à ses pois ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Charles Darwin"
+          },
+          {
+            "text": "Gregor Mendel"
+          },
+          {
+            "text": "Louis Pasteur"
+          },
+          {
+            "text": "Carl von Linné"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "sn85",
+        "text": "Qui a inventé la pile électrique en 1800 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Alessandro Volta"
+          },
+          {
+            "text": "Thomas Edison"
+          },
+          {
+            "text": "Nikola Tesla"
+          },
+          {
+            "text": "Michael Faraday"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "sn86",
+        "text": "Quel savant grec aurait crié « Eurêka ! » dans son bain ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Euclide"
+          },
+          {
+            "text": "Pythagore"
+          },
+          {
+            "text": "Thalès"
+          },
+          {
+            "text": "Archimède"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "sn87",
+        "text": "Quelle est l'unité de la tension électrique ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "L'ampère"
+          },
+          {
+            "text": "L'ohm"
+          },
+          {
+            "text": "Le volt"
+          },
+          {
+            "text": "Le watt"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "sn88",
+        "text": "Quelle est l'unité de la résistance électrique ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le volt"
+          },
+          {
+            "text": "L'ohm"
+          },
+          {
+            "text": "Le watt"
+          },
+          {
+            "text": "Le farad"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "sn89",
+        "text": "Quelle est l'unité de la pression dans le Système international ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le pascal"
+          },
+          {
+            "text": "Le newton"
+          },
+          {
+            "text": "Le joule"
+          },
+          {
+            "text": "Le bar"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "sn90",
+        "text": "Quel est le symbole chimique du sodium ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "So"
+          },
+          {
+            "text": "S"
+          },
+          {
+            "text": "N"
+          },
+          {
+            "text": "Na"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "sn91",
+        "text": "Quelle est la formule chimique du sel de table ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "KCl"
+          },
+          {
+            "text": "CaCO3"
+          },
+          {
+            "text": "NaCl"
+          },
+          {
+            "text": "NaOH"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "sn92",
+        "text": "Quel type de roche est le marbre ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Une roche volcanique"
+          },
+          {
+            "text": "Une roche métamorphique"
+          },
+          {
+            "text": "Une roche sédimentaire"
+          },
+          {
+            "text": "Une roche magmatique"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "sn93",
+        "text": "Quel organe de la plante absorbe l'eau du sol ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Les racines"
+          },
+          {
+            "text": "Les feuilles"
+          },
+          {
+            "text": "La tige"
+          },
+          {
+            "text": "Les fleurs"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "sn94",
+        "text": "Comment s'appelle le pigment vert des plantes ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "La mélanine"
+          },
+          {
+            "text": "L'hémoglobine"
+          },
+          {
+            "text": "La kératine"
+          },
+          {
+            "text": "La chlorophylle"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "sn95",
+        "text": "Comment appelle-t-on un animal qui mange des plantes et de la viande ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Un carnivore"
+          },
+          {
+            "text": "Un herbivore"
+          },
+          {
+            "text": "Un omnivore"
+          },
+          {
+            "text": "Un insectivore"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "sn96",
+        "text": "Quelle science étudie les fossiles ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "L'entomologie"
+          },
+          {
+            "text": "La paléontologie"
+          },
+          {
+            "text": "La géologie"
+          },
+          {
+            "text": "L'ornithologie"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "sn97",
+        "text": "Qu'est-ce qui provoque les marées ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "L'attraction de la Lune"
+          },
+          {
+            "text": "Les vents"
+          },
+          {
+            "text": "Les courants"
+          },
+          {
+            "text": "La rotation du Soleil"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "sn98",
+        "text": "Comment s'appelle l'échelle qui mesure la magnitude d'un séisme ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "L'échelle de Beaufort"
+          },
+          {
+            "text": "L'échelle de Mohs"
+          },
+          {
+            "text": "L'échelle de Kelvin"
+          },
+          {
+            "text": "L'échelle de Richter"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "sn99",
+        "text": "Quel instrument mesure la pression atmosphérique ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Un thermomètre"
+          },
+          {
+            "text": "Un anémomètre"
+          },
+          {
+            "text": "Un baromètre"
+          },
+          {
+            "text": "Un hygromètre"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "sn100",
+        "text": "Qui a créé le tableau périodique des éléments en 1869 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Antoine Lavoisier"
+          },
+          {
+            "text": "Dmitri Mendeleïev"
+          },
+          {
+            "text": "Marie Curie"
+          },
+          {
+            "text": "John Dalton"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "sn101",
+        "text": "Lesquels sont des états de la matière ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Sonore"
+          },
+          {
+            "text": "Électrique"
+          },
+          {
+            "text": "Solide"
+          },
+          {
+            "text": "Magnétique"
+          },
+          {
+            "text": "Liquide"
+          },
+          {
+            "text": "Gazeux"
+          }
+        ],
+        "correct": [
+          2,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "sn102",
+        "text": "Lesquels sont des halogènes ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Le fluor"
+          },
+          {
+            "text": "Le sodium"
+          },
+          {
+            "text": "Le néon"
+          },
+          {
+            "text": "Le chlore"
+          },
+          {
+            "text": "L'azote"
+          },
+          {
+            "text": "L'iode"
+          }
+        ],
+        "correct": [
+          0,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "sn103",
+        "text": "Lesquels sont des organes d'une plante ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "La racine"
+          },
+          {
+            "text": "La plume"
+          },
+          {
+            "text": "La tige"
+          },
+          {
+            "text": "La feuille"
+          },
+          {
+            "text": "La nageoire"
+          },
+          {
+            "text": "La branchie"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "sn104",
+        "text": "Lesquels sont des invertébrés ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "La salamandre"
+          },
+          {
+            "text": "L'escargot"
+          },
+          {
+            "text": "L'étoile de mer"
+          },
+          {
+            "text": "Le requin"
+          },
+          {
+            "text": "La méduse"
+          },
+          {
+            "text": "La grenouille"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "sn105",
+        "text": "Lesquelles sont des couches de l'atmosphère ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "L'hydrosphère"
+          },
+          {
+            "text": "La lithosphère"
+          },
+          {
+            "text": "La thermosphère"
+          },
+          {
+            "text": "La stratosphère"
+          },
+          {
+            "text": "La mésosphère"
+          },
+          {
+            "text": "La biosphère"
+          }
+        ],
+        "correct": [
+          2,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "sn106",
+        "text": "Lesquels sont des scientifiques français ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Antoine Lavoisier"
+          },
+          {
+            "text": "Charles Darwin"
+          },
+          {
+            "text": "Galilée"
+          },
+          {
+            "text": "Henri Becquerel"
+          },
+          {
+            "text": "Louis Pasteur"
+          },
+          {
+            "text": "Isaac Newton"
+          }
+        ],
+        "correct": [
+          0,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "sn107",
+        "text": "Lesquels sont des phénomènes météorologiques ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Le séisme"
+          },
+          {
+            "text": "L'éruption"
+          },
+          {
+            "text": "Le tsunami"
+          },
+          {
+            "text": "La grêle"
+          },
+          {
+            "text": "Le brouillard"
+          },
+          {
+            "text": "L'orage"
+          }
+        ],
+        "correct": [
+          3,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "sn108",
+        "text": "Lesquelles sont des sources d'énergie fossile ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Le pétrole"
+          },
+          {
+            "text": "L'éolien"
+          },
+          {
+            "text": "La géothermie"
+          },
+          {
+            "text": "Le solaire"
+          },
+          {
+            "text": "Le charbon"
+          },
+          {
+            "text": "Le gaz naturel"
+          }
+        ],
+        "correct": [
+          0,
+          4,
+          5
+        ],
+        "multiple": true
       }
     ]
   },
@@ -31068,6 +43803,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "sr01",
         "text": "« Friends » se déroule à New York.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -31078,12 +43814,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "sr02",
         "text": "« La Casa de Papel » est une série de quel pays ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le Mexique"
@@ -31100,12 +43836,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sr03",
         "text": "Lesquelles de ces séries sont des productions originales Netflix ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Stranger Things"
@@ -31131,12 +43867,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sr04",
         "text": "« Game of Thrones » est adaptée de romans de J.R.R. Tolkien.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -31147,12 +43883,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "sr05",
         "text": "« Dr House » se déroule dans un hôpital du New Jersey.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -31163,12 +43899,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "sr06",
         "text": "La série « Dark » (2017) vient de quel pays ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "La Suède"
@@ -31185,12 +43921,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sr07",
         "text": "Dans « Les Simpson », la famille habite à Springfield.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -31201,12 +43937,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "sr08",
         "text": "Lesquels de ces personnages sont dans « The Big Bang Theory » ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Jim Halpert"
@@ -31232,12 +43968,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sr09",
         "text": "« Breaking Bad » se déroule à Los Angeles.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -31248,12 +43984,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "sr10",
         "text": "Dans quel pays se déroule « Downton Abbey » ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "La France"
@@ -31270,12 +44006,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sr11",
         "text": "« Plus belle la vie » se déroule à Marseille.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -31286,12 +44022,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "sr13",
         "text": "Dans « Friends », comment s'appelle le café où se retrouvent les amis ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Moe's"
@@ -31305,12 +44041,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "sr14",
         "text": "Lesquelles de ces séries sont d'origine britannique ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Mad Men"
@@ -31336,12 +44072,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sr15",
         "text": "Dans quelle série d'espionnage chaque saison raconte-t-elle une seule journée ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "24 heures chrono"
@@ -31358,12 +44094,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sr16",
         "text": "Quel animal est Marcel, le compagnon de Ross dans « Friends » ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Un singe"
@@ -31377,12 +44113,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "sr17",
         "text": "Quel métier exerce Walter White au début de « Breaking Bad » ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Professeur de chimie"
@@ -31396,12 +44132,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "sr18",
         "text": "Quelle série coréenne de 2021 met en scène des jeux d'enfants mortels ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Alice in Borderland"
@@ -31418,12 +44154,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sr19",
         "text": "Dans « Les Simpson », quel est le prénom du père de famille ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Ned"
@@ -31437,12 +44173,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "sr20",
         "text": "Lesquelles de ces séries sont des sitcoms ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Friends"
@@ -31461,12 +44197,12 @@ export const GENERATED_THEMES: Theme[] = [
           0,
           1
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sr21",
         "text": "Quel animal est l'emblème de la maison Stark dans « Game of Thrones » ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Un lion"
@@ -31480,12 +44216,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "sr22",
         "text": "Quel détective de fiction vit au 221B Baker Street ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Columbo"
@@ -31502,12 +44238,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sr23",
         "text": "Comment s'appelle la partenaire de Fox Mulder dans « X-Files » ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Sarah Connor"
@@ -31521,12 +44257,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "sr24",
         "text": "Comment s'appelle la ville où se déroule « Stranger Things » ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Derry"
@@ -31540,12 +44276,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "sr25",
         "text": "Lesquels de ces acteurs ont joué dans « Breaking Bad » ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Bob Odenkirk"
@@ -31571,12 +44307,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sr26",
         "text": "Quel gentleman cambrioleur de roman a inspiré une série française de 2021 ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Arsène Lupin"
@@ -31593,12 +44329,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sr27",
         "text": "Dans quelle série trouve-t-on le « Trône de fer » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Merlin"
@@ -31615,12 +44351,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sr28",
         "text": "Dans quelle série quatre amis geeks vivent-ils à Pasadena ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Modern Family"
@@ -31637,12 +44373,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sr29",
         "text": "Lesquelles de ces séries se déroulent dans un hôpital ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Urgences"
@@ -31661,12 +44397,12 @@ export const GENERATED_THEMES: Theme[] = [
           0,
           2
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sr30",
         "text": "Quelle série Netflix suit le règne d'Elizabeth II et la famille royale britannique ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Victoria"
@@ -31683,12 +44419,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sr31",
         "text": "Quel acteur incarne le Dr House ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Jude Law"
@@ -31705,12 +44441,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sr32",
         "text": "Quelle actrice joue Eleven dans « Stranger Things » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Elle Fanning"
@@ -31727,12 +44463,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sr34",
         "text": "Quel acteur incarne Walter White dans « Breaking Bad » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Bob Odenkirk"
@@ -31749,12 +44485,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sr35",
         "text": "Lesquelles de ces séries sont des séries d'espionnage ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Glee"
@@ -31780,12 +44516,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sr36",
         "text": "Comment surnomme-t-on le cerveau de la bande dans « La Casa de Papel » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le Docteur"
@@ -31802,12 +44538,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sr37",
         "text": "Dans quelle série les nombres 4, 8, 15, 16, 23 et 42 reviennent-ils sans cesse ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Fringe"
@@ -31824,12 +44560,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sr39",
         "text": "Quel est le métier des héros de « Dix pour cent » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Avocats"
@@ -31846,12 +44582,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sr40",
         "text": "Quelle maison de « Game of Thrones » a pour devise « L'hiver vient » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Targaryen"
@@ -31868,12 +44604,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sr41",
         "text": "Lesquelles de ces séries sont sorties avant 2000 ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "X-Files"
@@ -31892,13 +44628,13 @@ export const GENERATED_THEMES: Theme[] = [
           0,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sr42",
         "text": "Comment appelle-t-on cette image à barres de couleurs diffusée autrefois ?",
         "image": "/quiz/series/sr42.png",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le sommaire"
@@ -31915,12 +44651,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sr43",
         "text": "Dans quelle série suit-on Don Draper, publicitaire des années 1960 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "The Newsroom"
@@ -31937,12 +44673,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sr44",
         "text": "Dans quelle série suit-on le chef mafieux Tony Soprano ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Les Soprano"
@@ -31959,12 +44695,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sr45",
         "text": "Quel vêtement est indissociable de l'inspecteur Columbo ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Un imperméable"
@@ -31981,12 +44717,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sr46",
         "text": "Comment appelle-t-on le fait de regarder plusieurs épisodes à la suite ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le zapping"
@@ -32003,12 +44739,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sr47",
         "text": "Lesquelles de ces séries sont adaptées de livres ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Game of Thrones"
@@ -32034,12 +44770,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sr48",
         "text": "Quel commissaire est incarné par Bruno Cremer à la télévision française ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Moulin"
@@ -32056,12 +44792,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sr49",
         "text": "Qui incarne Thomas Shelby dans « Peaky Blinders » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Tom Hardy"
@@ -32078,12 +44814,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sr50",
         "text": "Quelle série française revisite la légende du roi Arthur ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Kaamelott"
@@ -32100,12 +44836,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sr51",
         "text": "Lesquelles de ces séries sont des séries françaises ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Fais pas ci, fais pas ça"
@@ -32131,12 +44867,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sr52",
         "text": "Dans quel pays se déroule la première saison de « Narcos » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Colombie"
@@ -32153,12 +44889,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sr53",
         "text": "Dans quel univers se déroule « The Mandalorian » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Star Wars"
@@ -32175,12 +44911,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sr54",
         "text": "Que sont ces « rires en boîte » qu'on ajoute à certaines sitcoms ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Des sous-titres amusants"
@@ -32197,12 +44933,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sr55",
         "text": "Comment s'appelle la sœur de Ross dans « Friends » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Phoebe"
@@ -32219,12 +44955,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sr56",
         "text": "Lesquels de ces personnages sont des enquêteurs de fiction ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Don Draper"
@@ -32250,12 +44986,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sr57",
         "text": "Quel personnage lance « Bazinga ! » dans « The Big Bang Theory » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Howard Wolowitz"
@@ -32272,12 +45008,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sr58",
         "text": "Quelle série britannique d'anthologie imagine les dérives des nouvelles technologies ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Utopia"
@@ -32294,12 +45030,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sr59",
         "text": "Quelle série suit l'agent de la CIA Carrie Mathison ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le Bureau des légendes"
@@ -32316,12 +45052,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sr60",
         "text": "Quel service est au cœur du « Bureau des légendes » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Interpol"
@@ -32338,12 +45074,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sr61",
         "text": "Quelle série se déroule à Birmingham avec des casquettes plates ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Sherlock"
@@ -32360,12 +45096,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sr62",
         "text": "Lesquels de ces mots désignent des éléments d'une série ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Épisode"
@@ -32384,12 +45120,12 @@ export const GENERATED_THEMES: Theme[] = [
           0,
           2
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sr64",
         "text": "Quelle série est adaptée des romans d'Andrzej Sapkowski ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Merlin"
@@ -32406,12 +45142,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sr65",
         "text": "Quelle chaîne américaine diffuse « Game of Thrones » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "HBO"
@@ -32428,12 +45164,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sr66",
         "text": "Quelle série de zombies, adaptée d'un comics, suit le shérif Rick Grimes ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "The Walking Dead"
@@ -32450,12 +45186,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sr67",
         "text": "Laquelle de ces séries n'est pas une série d'animation ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "South Park"
@@ -32478,12 +45214,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           4
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sr68",
         "text": "Lesquelles de ces plateformes proposent des séries en streaming ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Spotify"
@@ -32509,12 +45245,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sr69",
         "text": "Quelle série a pour héroïne le docteur Meredith Grey ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Urgences"
@@ -32537,12 +45273,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           5
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sr70",
         "text": "Quelle série historique suit le Viking Ragnar Lothbrok ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "The Last Kingdom"
@@ -32559,12 +45295,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sr71",
         "text": "Qui n'est pas l'un des six amis de « Friends » ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Ross Geller"
@@ -32587,12 +45323,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sr72",
         "text": "Laquelle de ces séries est une série française ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Sherlock"
@@ -32615,12 +45351,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sr73",
         "text": "Lesquelles de ces séries se déroulent à New York ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Breaking Bad"
@@ -32639,12 +45375,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sr74",
         "text": "Quelle série suit une lycéenne tueuse de vampires ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "True Blood"
@@ -32661,12 +45397,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sr75",
         "text": "Quelle série est un spin-off de « Breaking Bad » ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Fargo"
@@ -32689,8 +45425,678 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
+        ]
+      },
+      {
+        "id": "sr76",
+        "text": "« Friends » compte dix saisons.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
         ],
-        "seconds": 20
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "sr77",
+        "text": "« Kaamelott » a été créée par Alexandre Astier.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "sr78",
+        "text": "L'action de « Stranger Things » se déroule dans les années 1980.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "sr79",
+        "text": "« Les Soprano » se déroule dans le New Jersey.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "sr80",
+        "text": "« Game of Thrones » est une série originale Netflix.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "sr81",
+        "text": "Comment s'appelle le partenaire de Walter White, joué par Aaron Paul ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Jesse Pinkman"
+          },
+          {
+            "text": "Hank Schrader"
+          },
+          {
+            "text": "Saul Goodman"
+          },
+          {
+            "text": "Gus Fring"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "sr82",
+        "text": "Comment s'appelle la mère de la famille dans « Les Simpson » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Patty"
+          },
+          {
+            "text": "Lois"
+          },
+          {
+            "text": "Wilma"
+          },
+          {
+            "text": "Marge"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "sr83",
+        "text": "Quel personnage de « How I Met Your Mother » est célèbre pour son « Légen... attendez... daire » ?",
+        "seconds": 20,
+        "choices": [
+          {
+            "text": "Ted Mosby"
+          },
+          {
+            "text": "Marshall Eriksen"
+          },
+          {
+            "text": "Barney Stinson"
+          },
+          {
+            "text": "Robin Scherbatsky"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "sr84",
+        "text": "Comment s'appelle le patron dans la version américaine de « The Office » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Dwight Schrute"
+          },
+          {
+            "text": "Michael Scott"
+          },
+          {
+            "text": "Jim Halpert"
+          },
+          {
+            "text": "David Brent"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "sr85",
+        "text": "Quel acteur joue Sherlock Holmes dans la série « Sherlock » de la BBC ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Benedict Cumberbatch"
+          },
+          {
+            "text": "Martin Freeman"
+          },
+          {
+            "text": "Jonny Lee Miller"
+          },
+          {
+            "text": "Robert Downey Jr."
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "sr86",
+        "text": "Quel personnage de « Game of Thrones » est surnommé « le Lutin » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Jaime Lannister"
+          },
+          {
+            "text": "Jon Snow"
+          },
+          {
+            "text": "Samwell Tarly"
+          },
+          {
+            "text": "Tyrion Lannister"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "sr87",
+        "text": "Comment s'appelle la « mère des dragons » dans « Game of Thrones » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Cersei Lannister"
+          },
+          {
+            "text": "Sansa Stark"
+          },
+          {
+            "text": "Daenerys Targaryen"
+          },
+          {
+            "text": "Arya Stark"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "sr88",
+        "text": "À quel jeu de rôle jouent les enfants dans « Stranger Things » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Warhammer"
+          },
+          {
+            "text": "Donjons & Dragons"
+          },
+          {
+            "text": "Magic"
+          },
+          {
+            "text": "Pokémon"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "sr89",
+        "text": "Quel numéro porte le joueur principal dans « Squid Game » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "456"
+          },
+          {
+            "text": "067"
+          },
+          {
+            "text": "218"
+          },
+          {
+            "text": "001"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "sr90",
+        "text": "Quelle série Netflix de 2022 met en scène une jeune Addams ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Riverdale"
+          },
+          {
+            "text": "Sabrina"
+          },
+          {
+            "text": "Lucifer"
+          },
+          {
+            "text": "Mercredi"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "sr91",
+        "text": "Quel acteur joue Jon Snow dans « Game of Thrones » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Richard Madden"
+          },
+          {
+            "text": "Peter Dinklage"
+          },
+          {
+            "text": "Kit Harington"
+          },
+          {
+            "text": "Emilia Clarke"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "sr92",
+        "text": "Quelle actrice joue Rachel Green dans « Friends » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Courteney Cox"
+          },
+          {
+            "text": "Jennifer Aniston"
+          },
+          {
+            "text": "Lisa Kudrow"
+          },
+          {
+            "text": "Reese Witherspoon"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "sr93",
+        "text": "Comment s'appelle la petite dernière de la famille dans « Les Simpson » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Maggie"
+          },
+          {
+            "text": "Lisa"
+          },
+          {
+            "text": "Patty"
+          },
+          {
+            "text": "Selma"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "sr94",
+        "text": "Comment s'appelle le patron de la centrale nucléaire dans « Les Simpson » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Moe"
+          },
+          {
+            "text": "Ned Flanders"
+          },
+          {
+            "text": "Krusty"
+          },
+          {
+            "text": "Monsieur Burns"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "sr95",
+        "text": "Comment s'appelle le petit être vert de « The Mandalorian » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Yoda"
+          },
+          {
+            "text": "Chewbacca"
+          },
+          {
+            "text": "Grogu"
+          },
+          {
+            "text": "Ewok"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "sr96",
+        "text": "Quelle série suit les luttes de pouvoir au sein d'une famille de milliardaires des médias ?",
+        "seconds": 20,
+        "choices": [
+          {
+            "text": "Billions"
+          },
+          {
+            "text": "Succession"
+          },
+          {
+            "text": "Mad Men"
+          },
+          {
+            "text": "House of Cards"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "sr97",
+        "text": "Quel politicien est incarné par Kevin Spacey dans « House of Cards » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Frank Underwood"
+          },
+          {
+            "text": "Francis Urquhart"
+          },
+          {
+            "text": "Josiah Bartlet"
+          },
+          {
+            "text": "Selina Meyer"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "sr98",
+        "text": "Lesquelles sont des grandes maisons de « Game of Thrones » ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Stark"
+          },
+          {
+            "text": "Corleone"
+          },
+          {
+            "text": "Weasley"
+          },
+          {
+            "text": "Skywalker"
+          },
+          {
+            "text": "Lannister"
+          },
+          {
+            "text": "Targaryen"
+          }
+        ],
+        "correct": [
+          0,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "sr99",
+        "text": "Lesquelles sont des séries produites par HBO ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Breaking Bad"
+          },
+          {
+            "text": "Sex and the City"
+          },
+          {
+            "text": "Succession"
+          },
+          {
+            "text": "Friends"
+          },
+          {
+            "text": "Les Soprano"
+          },
+          {
+            "text": "Lost"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "sr100",
+        "text": "Lesquelles sont des séries de super-héros ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Daredevil"
+          },
+          {
+            "text": "Narcos"
+          },
+          {
+            "text": "Mad Men"
+          },
+          {
+            "text": "Homeland"
+          },
+          {
+            "text": "Arrow"
+          },
+          {
+            "text": "The Boys"
+          }
+        ],
+        "correct": [
+          0,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "sr101",
+        "text": "Lesquelles sont des séries policières ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Les Experts"
+          },
+          {
+            "text": "Mentalist"
+          },
+          {
+            "text": "Grey's Anatomy"
+          },
+          {
+            "text": "NCIS"
+          },
+          {
+            "text": "Gossip Girl"
+          },
+          {
+            "text": "Friends"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "sr102",
+        "text": "Lesquelles sont des séries de science-fiction ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Mad Men"
+          },
+          {
+            "text": "Westworld"
+          },
+          {
+            "text": "Seinfeld"
+          },
+          {
+            "text": "Dexter"
+          },
+          {
+            "text": "Fringe"
+          },
+          {
+            "text": "Star Trek"
+          }
+        ],
+        "correct": [
+          1,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "sr103",
+        "text": "Lesquelles sont des séries d'animation ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Vikings"
+          },
+          {
+            "text": "South Park"
+          },
+          {
+            "text": "Futurama"
+          },
+          {
+            "text": "Friends"
+          },
+          {
+            "text": "Lost"
+          },
+          {
+            "text": "Les Simpson"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "sr104",
+        "text": "Lesquels sont des personnages des « Simpson » ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Stan Smith"
+          },
+          {
+            "text": "Peter Griffin"
+          },
+          {
+            "text": "Ned Flanders"
+          },
+          {
+            "text": "Fry"
+          },
+          {
+            "text": "Moe"
+          },
+          {
+            "text": "Homer"
+          }
+        ],
+        "correct": [
+          2,
+          4,
+          5
+        ],
+        "multiple": true
       }
     ]
   },
@@ -32704,6 +46110,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "sp01",
         "text": "Combien de sets faut-il gagner pour remporter un match masculin de Grand Chelem ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "3 sets"
@@ -32720,13 +46127,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sp02",
         "text": "Quelle discipline olympique cette photo représente-t-elle ?",
         "image": "/quiz/sport/sp02.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le golf"
@@ -32743,12 +46150,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sp03",
         "text": "Un match de rugby à XV dure 80 minutes, hors arrêts de jeu.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -32759,12 +46166,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "sp04",
         "text": "Lesquels de ces agrès existent en gymnastique artistique ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Javelot"
@@ -32790,12 +46197,12 @@ export const GENERATED_THEMES: Theme[] = [
           4,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sp05",
         "text": "Qu'est-ce qu'un « ace » au tennis ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Un service non touché"
@@ -32809,12 +46216,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "sp06",
         "text": "Combien de points rapporte le petit disque rouge central d'une cible de fléchettes ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "100"
@@ -32831,12 +46238,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sp07",
         "text": "Dans quel pays le basket-ball a-t-il été inventé ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "En Angleterre"
@@ -32853,12 +46260,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sp08",
         "text": "Au volley-ball, on peut garder le ballon dans les mains.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -32869,12 +46276,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "sp09",
         "text": "Lesquels de ces pays ont déjà accueilli les Jeux olympiques d'été ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Argentine"
@@ -32900,12 +46307,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sp10",
         "text": "Quelle discipline olympique consiste à soulever une barre chargée de disques ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "L'haltérophilie"
@@ -32922,12 +46329,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sp11",
         "text": "À quel sport associe-t-on le mot japonais « ippon » ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Le judo"
@@ -32941,12 +46348,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "sp12",
         "text": "Quelle ville a accueilli les Jeux olympiques d'été de 2024 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Londres"
@@ -32963,12 +46370,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sp13",
         "text": "Quel est le score maximal d'une partie de bowling ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "100"
@@ -32991,13 +46398,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sp14",
         "text": "Quelle discipline olympique cette photo représente-t-elle ?",
         "image": "/quiz/sport/sp14.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "L'aviron"
@@ -33014,12 +46421,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sp15",
         "text": "Lesquelles de ces nages existent en natation sportive ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Brasse"
@@ -33039,12 +46446,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           2
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sp16",
         "text": "Sur quelle surface se joue le tournoi de Wimbledon ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Le gazon"
@@ -33058,12 +46465,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "sp17",
         "text": "Quel sport d'hiver associe ski de fond et tir à la carabine ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le slalom"
@@ -33080,12 +46487,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sp19",
         "text": "Les premiers Jeux olympiques modernes ont eu lieu à Athènes, en 1896.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -33096,12 +46503,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "sp20",
         "text": "Dans quel sport utilise-t-on un cheval d'arçons ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "La gymnastique"
@@ -33115,12 +46522,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "sp21",
         "text": "Lesquels de ces sports sont des sports de combat ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Judo"
@@ -33136,12 +46543,12 @@ export const GENERATED_THEMES: Theme[] = [
           0,
           2
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sp22",
         "text": "Dans quelle ville grecque la flamme olympique est-elle allumée avant le relais ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Olympie"
@@ -33158,12 +46565,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sp23",
         "text": "Dans quel sport marque-t-on des essais ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le football"
@@ -33180,12 +46587,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sp24",
         "text": "Dans quel sport joue-t-on des mêlées ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le volley-ball"
@@ -33208,13 +46615,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           4
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sp25",
         "text": "Comment appelle-t-on la petite boule que l'on vise à la pétanque ?",
         "image": "/quiz/sport/sp25.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "La mouche"
@@ -33231,12 +46638,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sp26",
         "text": "Dans quel pays le sumo est-il le sport traditionnel national ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "La Chine"
@@ -33253,12 +46660,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sp27",
         "text": "Lesquelles de ces couleurs figurent sur les anneaux olympiques ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Marron"
@@ -33277,12 +46684,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           2
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sp28",
         "text": "Combien de joueurs d'une équipe de volley-ball sont sur le terrain ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "6 joueurs"
@@ -33299,12 +46706,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sp29",
         "text": "Au football, comment s'appelle la grande zone rectangulaire devant chaque but, où le gardien peut prendre le ballon à la main ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "La zone technique"
@@ -33321,12 +46728,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sp30",
         "text": "Combien de points rapporte un essai transformé au rugby à XV ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "6 points"
@@ -33343,12 +46750,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sp31",
         "text": "Combien de joueurs compte une équipe de handball sur le terrain, gardien compris ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "11 joueurs"
@@ -33365,12 +46772,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sp32",
         "text": "Lesquels de ces sports se jouent par-dessus un filet central ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Badminton"
@@ -33396,12 +46803,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sp33",
         "text": "Quel sport utilise des poteaux en forme de H ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le rugby à XV"
@@ -33418,12 +46825,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sp34",
         "text": "Combien de joueurs compte une équipe de basket-ball sur le terrain ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "6 joueurs"
@@ -33440,12 +46847,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sp35",
         "text": "Au football, le gardien peut saisir à la main une passe volontaire du pied d'un coéquipier.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -33456,12 +46863,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "sp37",
         "text": "Au bowling, que signifie un « strike » ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Les 10 quilles au 1er lancer"
@@ -33475,12 +46882,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "sp38",
         "text": "Comment appelle-t-on un coup de moins que le par au golf ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Un drive"
@@ -33497,12 +46904,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sp39",
         "text": "Lesquels de ces mots appartiennent au vocabulaire du football ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Penalty"
@@ -33528,12 +46935,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sp40",
         "text": "À quelle distance du but se trouve le point de penalty au football ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "11 mètres"
@@ -33547,12 +46954,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "sp42",
         "text": "En nage libre, quelle nage choisissent presque tous les nageurs ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le crawl"
@@ -33569,12 +46976,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sp43",
         "text": "Le judo est un art martial d'origine japonaise.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -33585,12 +46992,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "sp44",
         "text": "Que signifie un carton jaune montré par l'arbitre au football ?",
+        "seconds": 17,
         "choices": [
           {
             "text": "Un avertissement"
@@ -33604,12 +47011,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 17
+        ]
       },
       {
         "id": "sp45",
         "text": "Lesquels de ces sports figurent aux Jeux olympiques d'hiver ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Judo"
@@ -33635,12 +47042,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sp46",
         "text": "Quel tournoi de tennis se joue sur terre battue, à Paris ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "L'Open d'Australie"
@@ -33657,12 +47064,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sp47",
         "text": "Les Jeux olympiques d'été ont lieu tous les deux ans.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -33673,12 +47080,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "sp48",
         "text": "Comment appelle-t-on les cordons flottants qui séparent les couloirs d'une piscine ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Les barrières"
@@ -33695,12 +47102,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sp49",
         "text": "Un « hat-trick » consiste à marquer trois buts dans le même match.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -33711,12 +47118,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "sp50",
         "text": "Lesquelles de ces épreuves appartiennent à l'athlétisme ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Plongeon"
@@ -33735,12 +47142,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sp51",
         "text": "Quelle discipline enchaîne natation, vélo et course à pied ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Le triathlon"
@@ -33754,12 +47161,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "sp52",
         "text": "Comment s'appelle la zone d'herbe très rase où se trouve le trou, au golf ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le bunker"
@@ -33776,12 +47183,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sp53",
         "text": "Que signifie réussir le « grand chelem » au tennis ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "4 tournois majeurs en un an"
@@ -33795,12 +47202,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "sp54",
         "text": "Quelle distance mesure un marathon ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "21,097 km"
@@ -33823,12 +47230,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sp55",
         "text": "Que signifie le drapeau à damier en course automobile ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "La fin de la course"
@@ -33845,12 +47252,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sp56",
         "text": "Lesquels de ces sports se pratiquent sur l'eau ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Aviron"
@@ -33876,12 +47283,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           2
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sp57",
         "text": "Au curling, que lance-t-on sur la glace ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Une pierre de granit"
@@ -33895,12 +47302,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "sp58",
         "text": "Dans quel pays les règles du football moderne ont-elles été codifiées en 1863 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le Brésil"
@@ -33917,12 +47324,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sp59",
         "text": "Quelle couleur ne figure PAS parmi les anneaux olympiques ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le vert"
@@ -33939,12 +47346,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sp60",
         "text": "Au basket-ball, on peut courir avec le ballon sans dribbler.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -33955,12 +47362,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "sp61",
         "text": "À quelle hauteur est fixé le panier de basket-ball ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "3,05 m"
@@ -33974,12 +47381,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "sp62",
         "text": "Lesquels de ces mots appartiennent au vocabulaire du tennis ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Hat-trick"
@@ -34005,12 +47412,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sp64",
         "text": "Le hockey sur glace se joue avec une balle.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -34021,12 +47428,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "sp65",
         "text": "Au tennis, après 15 puis 30, quel est le score suivant ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "40"
@@ -34043,12 +47450,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sp66",
         "text": "Dans quel sport joue-t-on avec un palet ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Le hockey sur glace"
@@ -34062,12 +47469,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "sp67",
         "text": "Quelle est la longueur d'un tour de piste d'athlétisme standard ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "500 mètres"
@@ -34084,12 +47491,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sp68",
         "text": "Lesquelles de ces disciplines sont des sports de raquette ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Squash"
@@ -34115,12 +47522,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sp69",
         "text": "Laquelle de ces villes n'a jamais accueilli les Jeux olympiques d'été ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Mexico"
@@ -34143,12 +47550,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           4
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sp70",
         "text": "Quel Français est à l'origine du rétablissement des Jeux olympiques modernes ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Georges Carpentier"
@@ -34165,12 +47572,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sp71",
         "text": "Comment s'appelle la ligne située à chaque extrémité d'un court de tennis, derrière laquelle on sert ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "La ligne médiane"
@@ -34187,12 +47594,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sp72",
         "text": "De quelle couleur est le maillot du leader du Tour de France ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Jaune"
@@ -34209,12 +47616,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sp73",
         "text": "Lesquels de ces sports se jouent avec un ballon ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Escrime"
@@ -34240,12 +47647,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "sp74",
         "text": "Combien dure un round en boxe professionnelle ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "2 minutes"
@@ -34262,12 +47669,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "sp75",
         "text": "Selon les règles actuelles, une manche de tennis de table se joue en combien de points (2 d'écart) ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "21 points"
@@ -34284,12 +47691,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "sp76",
         "text": "Quel sport se pratique avec un volant ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Le badminton"
@@ -34303,8 +47710,647 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
+        ]
+      },
+      {
+        "id": "sp77",
+        "text": "Michael Phelps est le nageur le plus médaillé de l'histoire des Jeux olympiques.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
         ],
-        "seconds": 12
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "sp78",
+        "text": "La Coupe du monde de football masculine a lieu tous les quatre ans.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "sp79",
+        "text": "Pelé a remporté trois Coupes du monde de football avec le Brésil.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "sp80",
+        "text": "Le nom du marathon fait référence à une bataille de l'Antiquité.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "sp81",
+        "text": "Une équipe de rugby à XIII compte 13 joueurs sur le terrain.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "sp82",
+        "text": "Quel pays a remporté la Coupe du monde de football en 2010 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "L'Espagne"
+          },
+          {
+            "text": "Les Pays-Bas"
+          },
+          {
+            "text": "L'Allemagne"
+          },
+          {
+            "text": "L'Italie"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "sp83",
+        "text": "Quel pays a remporté la Coupe du monde de football en 2022 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "La France"
+          },
+          {
+            "text": "La Croatie"
+          },
+          {
+            "text": "Le Brésil"
+          },
+          {
+            "text": "L'Argentine"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "sp84",
+        "text": "Quel pays a remporté le plus de Coupes du monde de football ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "L'Allemagne"
+          },
+          {
+            "text": "L'Italie"
+          },
+          {
+            "text": "Le Brésil"
+          },
+          {
+            "text": "L'Argentine"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "sp85",
+        "text": "Quel club a remporté le plus de Ligues des champions ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le FC Barcelone"
+          },
+          {
+            "text": "Le Real Madrid"
+          },
+          {
+            "text": "Le Bayern Munich"
+          },
+          {
+            "text": "L'AC Milan"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "sp86",
+        "text": "Comment s'appelle le stade du FC Barcelone ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le Camp Nou"
+          },
+          {
+            "text": "Le Bernabéu"
+          },
+          {
+            "text": "Le San Siro"
+          },
+          {
+            "text": "L'Allianz Arena"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "sp87",
+        "text": "Quel pilote français est surnommé « le Professeur » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Didier Pironi"
+          },
+          {
+            "text": "Jean Alesi"
+          },
+          {
+            "text": "René Arnoux"
+          },
+          {
+            "text": "Alain Prost"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "sp88",
+        "text": "Quelle écurie de Formule 1 est basée à Maranello ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "McLaren"
+          },
+          {
+            "text": "Williams"
+          },
+          {
+            "text": "Ferrari"
+          },
+          {
+            "text": "Mercedes"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "sp89",
+        "text": "Quel judoka français est multiple champion olympique et du monde ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Lucie Décosse"
+          },
+          {
+            "text": "Teddy Riner"
+          },
+          {
+            "text": "Clarisse Agbégnénou"
+          },
+          {
+            "text": "David Douillet"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "sp90",
+        "text": "Quel nageur français a remporté quatre titres olympiques à Paris 2024 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Léon Marchand"
+          },
+          {
+            "text": "Florent Manaudou"
+          },
+          {
+            "text": "Yannick Agnel"
+          },
+          {
+            "text": "Antoine Dupont"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "sp91",
+        "text": "Quel Français a été choisi en premier à la draft NBA 2023 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Rudy Gobert"
+          },
+          {
+            "text": "Evan Fournier"
+          },
+          {
+            "text": "Nicolas Batum"
+          },
+          {
+            "text": "Victor Wembanyama"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "sp92",
+        "text": "Quel footballeur est surnommé « CR7 » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Karim Benzema"
+          },
+          {
+            "text": "Kylian Mbappé"
+          },
+          {
+            "text": "Cristiano Ronaldo"
+          },
+          {
+            "text": "Neymar"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "sp93",
+        "text": "Quel gardien a soulevé la Coupe du monde 2018 comme capitaine de la France ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Fabien Barthez"
+          },
+          {
+            "text": "Hugo Lloris"
+          },
+          {
+            "text": "Olivier Giroud"
+          },
+          {
+            "text": "Raphaël Varane"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "sp94",
+        "text": "Combien dure un match de football, hors arrêts de jeu ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "90 minutes"
+          },
+          {
+            "text": "80 minutes"
+          },
+          {
+            "text": "100 minutes"
+          },
+          {
+            "text": "120 minutes"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "sp95",
+        "text": "Combien de joueurs compte une équipe de rugby à XV sur le terrain ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "13"
+          },
+          {
+            "text": "11"
+          },
+          {
+            "text": "12"
+          },
+          {
+            "text": "15"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "sp96",
+        "text": "Combien de trous compte un parcours de golf standard ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "9"
+          },
+          {
+            "text": "12"
+          },
+          {
+            "text": "18"
+          },
+          {
+            "text": "24"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "sp97",
+        "text": "Quel sport se joue lors du Super Bowl ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le base-ball"
+          },
+          {
+            "text": "Le football américain"
+          },
+          {
+            "text": "Le rugby"
+          },
+          {
+            "text": "Le basket-ball"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "sp98",
+        "text": "Quel sport est le plus populaire en Inde ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le cricket"
+          },
+          {
+            "text": "Le hockey sur gazon"
+          },
+          {
+            "text": "Le football"
+          },
+          {
+            "text": "Le kabaddi"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "sp99",
+        "text": "Lesquels participent au Tournoi des Six Nations ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "La France"
+          },
+          {
+            "text": "L'Écosse"
+          },
+          {
+            "text": "L'Argentine"
+          },
+          {
+            "text": "La Nouvelle-Zélande"
+          },
+          {
+            "text": "L'Italie"
+          },
+          {
+            "text": "L'Afrique du Sud"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "sp100",
+        "text": "Lesquels sont des tournois du Grand Chelem de tennis ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "L'Open d'Australie"
+          },
+          {
+            "text": "Wimbledon"
+          },
+          {
+            "text": "L'US Open"
+          },
+          {
+            "text": "La Coupe Davis"
+          },
+          {
+            "text": "Le tournoi de Doha"
+          },
+          {
+            "text": "Le Masters de Monte-Carlo"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "multiple": true
+      },
+      {
+        "id": "sp101",
+        "text": "Lesquels sont des sports collectifs ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Le judo"
+          },
+          {
+            "text": "La natation"
+          },
+          {
+            "text": "L'escrime"
+          },
+          {
+            "text": "Le handball"
+          },
+          {
+            "text": "Le rugby"
+          },
+          {
+            "text": "Le hockey sur glace"
+          }
+        ],
+        "correct": [
+          3,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "sp102",
+        "text": "Lesquelles sont des disciplines de l'athlétisme ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Le tir à l'arc"
+          },
+          {
+            "text": "Le relais 4 × 100 m"
+          },
+          {
+            "text": "Le saut à la perche"
+          },
+          {
+            "text": "Le plongeon"
+          },
+          {
+            "text": "L'aviron"
+          },
+          {
+            "text": "Le lancer du poids"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "sp103",
+        "text": "Lesquels ont remporté la Coupe du monde 2018 avec la France ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Kylian Mbappé"
+          },
+          {
+            "text": "Karim Benzema"
+          },
+          {
+            "text": "Franck Ribéry"
+          },
+          {
+            "text": "Paul Pogba"
+          },
+          {
+            "text": "Antoine Griezmann"
+          },
+          {
+            "text": "Éric Cantona"
+          }
+        ],
+        "correct": [
+          0,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "sp104",
+        "text": "Lesquels sont des clubs de football français ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "L'Olympique de Marseille"
+          },
+          {
+            "text": "Le Stade Rennais"
+          },
+          {
+            "text": "Le Celtic"
+          },
+          {
+            "text": "L'AS Monaco"
+          },
+          {
+            "text": "Benfica"
+          },
+          {
+            "text": "L'Ajax"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "multiple": true
       }
     ]
   },
@@ -34318,6 +48364,7 @@ export const GENERATED_THEMES: Theme[] = [
       {
         "id": "te01",
         "text": "Le Web et Internet, c'est exactement la même chose.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -34328,12 +48375,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "te03",
         "text": "Un octet est composé de 8 bits.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -34344,12 +48391,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "te04",
         "text": "Lesquels servent à brancher un écran ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Un câble HDMI"
@@ -34368,12 +48415,12 @@ export const GENERATED_THEMES: Theme[] = [
           0,
           2
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "te05",
         "text": "Un SSD contient des disques magnétiques qui tournent.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -34384,12 +48431,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "te06",
         "text": "Que garantit le cadenas affiché dans la barre d'adresse d'un navigateur ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Un site français"
@@ -34406,12 +48453,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "te07",
         "text": "Linux est un système d'exploitation développé par Microsoft.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -34422,12 +48469,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "te08",
         "text": "Lesquels sont des systèmes d'exploitation ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Firefox"
@@ -34453,12 +48500,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "te09",
         "text": "L'e-mail existait déjà avant l'invention du Web.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -34469,12 +48516,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "te11",
         "text": "Le protocole HTTPS chiffre les échanges entre le navigateur et le site.",
+        "seconds": 10,
         "choices": [
           {
             "text": "Vrai"
@@ -34485,12 +48532,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 10
+        ]
       },
       {
         "id": "te12",
         "text": "Lesquels sont des langages de programmation ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "JavaScript"
@@ -34516,12 +48563,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "te13",
         "text": "Que signifie « CPU » ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Control Program Utility"
@@ -34535,12 +48582,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "te14",
         "text": "Comment s'appellent les petits carrés qui composent une image numérique ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Des pixels"
@@ -34557,12 +48604,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "te15",
         "text": "Quel appareil relie votre réseau domestique à Internet ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Le routeur (la box)"
@@ -34576,12 +48623,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "te16",
         "text": "Qu'est-ce qu'un « bug » en informatique ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Une marque d'ordinateur"
@@ -34595,12 +48642,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "te17",
         "text": "Lesquelles sont des menaces informatiques ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Une sauvegarde"
@@ -34626,12 +48673,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "te18",
         "text": "Que fait un pare-feu (firewall) ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Il filtre les connexions"
@@ -34645,12 +48692,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "te19",
         "text": "Dans l'adresse e-mail nom@exemple.fr, comment s'appelle la partie « exemple.fr » ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le protocole"
@@ -34667,12 +48714,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "te20",
         "text": "À quoi sert un antivirus ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "À augmenter la mémoire"
@@ -34686,12 +48733,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "te21",
         "text": "Combien d'octets représente une série de 16 bits ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "4"
@@ -34708,12 +48755,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "te22",
         "text": "Que mesure le hertz (Hz) ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Une tension électrique"
@@ -34727,12 +48774,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "te23",
         "text": "Lesquels ont contribué à l'histoire de l'informatique ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Ada Lovelace"
@@ -34758,12 +48805,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "te24",
         "text": "Que désigne une URL ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Un câble réseau"
@@ -34777,12 +48824,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "te25",
         "text": "Qu'est-ce qu'un cookie sur le web ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Un virus destructeur"
@@ -34796,12 +48843,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "te27",
         "text": "Que signifie « open source » ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Code consultable et modifiable"
@@ -34815,12 +48862,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "te28",
         "text": "Lesquelles sont des unités d'information ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le hertz"
@@ -34846,12 +48893,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "te29",
         "text": "Quel programme se fait passer pour légitime mais cache une menace ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Un pare-feu"
@@ -34865,12 +48912,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "te30",
         "text": "Dans l'adresse https://www.exemple.fr, à quoi correspond « https » ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Au port"
@@ -34887,12 +48934,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "te31",
         "text": "Combien de valeurs différentes un octet peut-il coder ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "512"
@@ -34909,12 +48956,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "te32",
         "text": "Quel mathématicien britannique a joué un rôle clé dans le décryptage d'Enigma ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Alan Turing"
@@ -34931,12 +48978,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "te33",
         "text": "Lesquels sont de bons réflexes pour les mots de passe ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Le réutiliser partout"
@@ -34962,12 +49009,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "te34",
         "text": "Que signifie « USB » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Ultra Speed Box"
@@ -34984,13 +49031,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "te35",
         "text": "Comment appelle-t-on ce carré que l'on scanne avec un téléphone ?",
         "image": "/quiz/tech-internet/te35.png",
+        "seconds": 20,
         "choices": [
           {
             "text": "Un code ASCII"
@@ -35007,12 +49054,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "te36",
         "text": "En quelle année a eu lieu le premier échange sur ARPANET, ancêtre d'Internet ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "1989"
@@ -35029,12 +49076,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "te37",
         "text": "Lesquels sont des supports de stockage ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Une clé USB"
@@ -35060,12 +49107,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "te38",
         "text": "Qui a écrit au XIXᵉ siècle ce qu'on considère comme le premier programme ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Hedy Lamarr"
@@ -35082,12 +49129,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "te40",
         "text": "Quel savant français a inventé la Pascaline en 1642 ?",
+        "seconds": 12,
         "choices": [
           {
             "text": "Louis Pasteur"
@@ -35101,12 +49148,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 12
+        ]
       },
       {
         "id": "te41",
         "text": "Qui a inventé le Web au CERN à la fin des années 1980 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Linus Torvalds"
@@ -35123,12 +49170,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "te42",
         "text": "Comment appelle-t-on une structure de données hiérarchique avec une racine et des branches ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Une file"
@@ -35145,12 +49192,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "te43",
         "text": "Quel préfixe désigne la plus grande quantité ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Kilo"
@@ -35167,12 +49214,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "te44",
         "text": "Lesquels sont des périphériques d'entrée ?",
+        "seconds": 30,
         "choices": [
           {
             "text": "Imprimante"
@@ -35198,12 +49245,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           3
         ],
-        "multiple": true,
-        "seconds": 30
+        "multiple": true
       },
       {
         "id": "te45",
         "text": "Quelle est la plus petite unité d'information numérique ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le hertz"
@@ -35220,13 +49267,13 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "te46",
         "text": "Quel câble se termine par ce type de connecteur ?",
         "image": "/quiz/tech-internet/te46.jpg",
+        "seconds": 20,
         "choices": [
           {
             "text": "Un câble Ethernet"
@@ -35243,12 +49290,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "te47",
         "text": "Quel terminal français lancé en 1982 donnait accès à des services en ligne ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le Bibop"
@@ -35265,12 +49312,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "te48",
         "text": "Lesquelles de ces technologies fonctionnent sans fil ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "L'Ethernet"
@@ -35296,12 +49343,12 @@ export const GENERATED_THEMES: Theme[] = [
           2,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "te49",
         "text": "Quel symbole sépare le nom d'utilisateur du domaine dans un e-mail ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "#"
@@ -35318,12 +49365,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "te50",
         "text": "Que fait le raccourci clavier Ctrl + C ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Couper"
@@ -35340,12 +49387,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "te51",
         "text": "Quel système traduit un nom de site en adresse IP ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le DNS"
@@ -35362,12 +49409,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "te52",
         "text": "Quel langage décrit surtout l'apparence (couleurs, polices) d'une page web ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "JSON"
@@ -35384,12 +49431,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "te53",
         "text": "Lesquelles sont des extensions de fichiers image ?",
+        "seconds": 25,
         "choices": [
           {
             "text": ".png"
@@ -35415,12 +49462,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "te54",
         "text": "Que faire d'un e-mail inattendu qui vous demande votre mot de passe ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Cliquer vite sur le lien"
@@ -35437,12 +49484,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "te56",
         "text": "Quelle mémoire est effacée quand on éteint l'ordinateur ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "La clé USB"
@@ -35459,12 +49506,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "te57",
         "text": "Qui a lancé le noyau Linux en 1991 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Steve Jobs"
@@ -35481,12 +49528,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "te58",
         "text": "Quelle technologie sans fil permet de connecter ses appareils à la box Internet de la maison ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le GPS"
@@ -35503,12 +49550,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "te59",
         "text": "Quel mot-valise a donné « informatique » ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Image + numérique"
@@ -35525,12 +49572,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "te60",
         "text": "Lesquelles sont les couleurs primaires de la lumière d'un écran (RVB) ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Vert"
@@ -35556,12 +49603,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           4
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "te61",
         "text": "Comment s'écrit 5 en binaire ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "101"
@@ -35578,12 +49625,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "te62",
         "text": "Comment appelle-t-on le stockage de fichiers à distance sur Internet ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "Le cloud"
@@ -35600,12 +49647,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "te63",
         "text": "Quel test imaginé par Alan Turing évalue si une machine se fait passer pour un humain ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le test de Babbage"
@@ -35622,12 +49669,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "te64",
         "text": "Lesquelles de ces actions protègent un ordinateur ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "Des logiciels piratés"
@@ -35653,12 +49700,12 @@ export const GENERATED_THEMES: Theme[] = [
           3,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "te65",
         "text": "Quelle invention des laboratoires Bell (1947) a remplacé les tubes à vide ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Le laser"
@@ -35675,12 +49722,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "te67",
         "text": "Lequel de ces éléments est un système d'exploitation ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "HTML"
@@ -35703,12 +49750,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "te68",
         "text": "Quel type de logiciel malveillant chiffre vos fichiers contre une rançon ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Un pare-feu"
@@ -35725,12 +49772,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           2
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "te69",
         "text": "Lesquels de ces nombres s'écrivent uniquement avec des 0 et des 1 ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "1010"
@@ -35749,12 +49796,12 @@ export const GENERATED_THEMES: Theme[] = [
           0,
           3
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "te70",
         "text": "Quel jeu d'Atari, sorti en 1972, simule un tennis de table ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "Pac-Man"
@@ -35771,12 +49818,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "te71",
         "text": "Quel objet, ancien support de stockage, est devenu le symbole « Enregistrer » ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "La disquette"
@@ -35793,12 +49840,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           0
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "te72",
         "text": "De combien d'octets est composée une adresse IPv4 ?",
+        "seconds": 15,
         "choices": [
           {
             "text": "2"
@@ -35815,12 +49862,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           3
-        ],
-        "seconds": 15
+        ]
       },
       {
         "id": "te73",
         "text": "Lesquels de ces nombres sont des puissances de 2 ?",
+        "seconds": 25,
         "choices": [
           {
             "text": "16"
@@ -35846,12 +49893,12 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           5
         ],
-        "multiple": true,
-        "seconds": 25
+        "multiple": true
       },
       {
         "id": "te74",
         "text": "Quel symbole désigne l'unité de fréquence ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "W"
@@ -35874,12 +49921,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           4
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "te76",
         "text": "Quelle extension désigne un document en texte brut ?",
+        "seconds": 20,
         "choices": [
           {
             "text": ".jpg"
@@ -35902,12 +49949,12 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
-        ],
-        "seconds": 20
+        ]
       },
       {
         "id": "te77",
         "text": "Avec Ctrl, quelle lettre sélectionne tout le contenu ?",
+        "seconds": 20,
         "choices": [
           {
             "text": "X"
@@ -35930,8 +49977,694 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           5
+        ]
+      },
+      {
+        "id": "te78",
+        "text": "Wikipédia est une encyclopédie en ligne collaborative.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
         ],
-        "seconds": 20
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "te79",
+        "text": "Le Wi-Fi est une technologie qui fonctionne avec des câbles.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "te80",
+        "text": "Un mégaoctet est plus grand qu'un gigaoctet.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "te81",
+        "text": "Le langage Python doit son nom à un serpent.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "te82",
+        "text": "Le premier site web a été mis en ligne au CERN.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "te83",
+        "text": "Java et JavaScript sont le même langage de programmation.",
+        "seconds": 10,
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "te84",
+        "text": "Que signifie « HTML » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "High Text Machine Link"
+          },
+          {
+            "text": "Home Tool Markup Language"
+          },
+          {
+            "text": "Hyper Transfer Mail Line"
+          },
+          {
+            "text": "HyperText Markup Language"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "te85",
+        "text": "Que signifie le sigle « PDF » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Printable Data File"
+          },
+          {
+            "text": "Personal Disk Folder"
+          },
+          {
+            "text": "Portable Document Format"
+          },
+          {
+            "text": "Public Document Form"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "te86",
+        "text": "Que signifie « GPS » ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "General Phone Service"
+          },
+          {
+            "text": "Global Positioning System"
+          },
+          {
+            "text": "Global Press System"
+          },
+          {
+            "text": "Geo Path Signal"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "te87",
+        "text": "Quel est le moteur de recherche de Microsoft ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Bing"
+          },
+          {
+            "text": "Yahoo"
+          },
+          {
+            "text": "Qwant"
+          },
+          {
+            "text": "Ecosia"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "te88",
+        "text": "Qui a cofondé Apple avec Steve Jobs ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Bill Gates"
+          },
+          {
+            "text": "Paul Allen"
+          },
+          {
+            "text": "Larry Ellison"
+          },
+          {
+            "text": "Steve Wozniak"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "te89",
+        "text": "Qui a cofondé Microsoft avec Paul Allen ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Steve Jobs"
+          },
+          {
+            "text": "Jeff Bezos"
+          },
+          {
+            "text": "Bill Gates"
+          },
+          {
+            "text": "Elon Musk"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "te90",
+        "text": "Quel langage sert à interroger les bases de données ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "CSS"
+          },
+          {
+            "text": "SQL"
+          },
+          {
+            "text": "HTML"
+          },
+          {
+            "text": "PHP"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "te91",
+        "text": "Quel langage a été créé par Guido van Rossum ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Python"
+          },
+          {
+            "text": "Java"
+          },
+          {
+            "text": "Ruby"
+          },
+          {
+            "text": "C++"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "te92",
+        "text": "Quelle est l'extension par défaut des documents Word récents ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": ".xlsx"
+          },
+          {
+            "text": ".pptx"
+          },
+          {
+            "text": ".odt"
+          },
+          {
+            "text": ".docx"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "te93",
+        "text": "Que fait le raccourci clavier Ctrl + V ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Copier"
+          },
+          {
+            "text": "Couper"
+          },
+          {
+            "text": "Coller"
+          },
+          {
+            "text": "Annuler"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "te94",
+        "text": "Que fait le raccourci clavier Ctrl + Z ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Enregistrer"
+          },
+          {
+            "text": "Annuler la dernière action"
+          },
+          {
+            "text": "Tout sélectionner"
+          },
+          {
+            "text": "Imprimer"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "te95",
+        "text": "Quelle touche permet généralement d'actualiser une page web ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "F5"
+          },
+          {
+            "text": "F1"
+          },
+          {
+            "text": "F8"
+          },
+          {
+            "text": "F12"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "te96",
+        "text": "Quel navigateur a pour emblème un renard roux ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Chrome"
+          },
+          {
+            "text": "Safari"
+          },
+          {
+            "text": "Opera"
+          },
+          {
+            "text": "Firefox"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "te97",
+        "text": "Comment s'appelle le programme qui explore le web pour indexer les pages ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Un pare-feu"
+          },
+          {
+            "text": "Un cookie"
+          },
+          {
+            "text": "Un robot d'indexation"
+          },
+          {
+            "text": "Un routeur"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "te98",
+        "text": "Quel est le système d'exploitation mobile d'Apple ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Android"
+          },
+          {
+            "text": "iOS"
+          },
+          {
+            "text": "HarmonyOS"
+          },
+          {
+            "text": "Symbian"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "te99",
+        "text": "Qui a fondé Facebook en 2004 ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Mark Zuckerberg"
+          },
+          {
+            "text": "Jack Dorsey"
+          },
+          {
+            "text": "Larry Page"
+          },
+          {
+            "text": "Evan Spiegel"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "te100",
+        "text": "Comment appelle-t-on une tentative d'arnaque par faux e-mails imitant une banque ?",
+        "seconds": 15,
+        "choices": [
+          {
+            "text": "Le piratage"
+          },
+          {
+            "text": "Le spam"
+          },
+          {
+            "text": "Le cookie"
+          },
+          {
+            "text": "Le hameçonnage"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "te101",
+        "text": "Lesquels sont des navigateurs web ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Safari"
+          },
+          {
+            "text": "Photoshop"
+          },
+          {
+            "text": "Excel"
+          },
+          {
+            "text": "Firefox"
+          },
+          {
+            "text": "Chrome"
+          },
+          {
+            "text": "Outlook"
+          }
+        ],
+        "correct": [
+          0,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "te102",
+        "text": "Lesquels sont des moteurs de recherche ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Bing"
+          },
+          {
+            "text": "Gmail"
+          },
+          {
+            "text": "Dropbox"
+          },
+          {
+            "text": "Google"
+          },
+          {
+            "text": "DuckDuckGo"
+          },
+          {
+            "text": "Skype"
+          }
+        ],
+        "correct": [
+          0,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "te103",
+        "text": "Lesquels sont des réseaux sociaux ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Amazon"
+          },
+          {
+            "text": "Facebook"
+          },
+          {
+            "text": "LinkedIn"
+          },
+          {
+            "text": "Wikipédia"
+          },
+          {
+            "text": "Spotify"
+          },
+          {
+            "text": "Instagram"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "te104",
+        "text": "Lesquels sont des fabricants de processeurs ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Qualcomm"
+          },
+          {
+            "text": "Logitech"
+          },
+          {
+            "text": "AMD"
+          },
+          {
+            "text": "Intel"
+          },
+          {
+            "text": "Epson"
+          },
+          {
+            "text": "Canon"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "te105",
+        "text": "Lesquels sont des logiciels de bureautique ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Photoshop"
+          },
+          {
+            "text": "Word"
+          },
+          {
+            "text": "PowerPoint"
+          },
+          {
+            "text": "Zoom"
+          },
+          {
+            "text": "Linux"
+          },
+          {
+            "text": "Excel"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "te106",
+        "text": "Lesquels sont des formats de fichiers audio ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "FLAC"
+          },
+          {
+            "text": "ZIP"
+          },
+          {
+            "text": "JPEG"
+          },
+          {
+            "text": "WAV"
+          },
+          {
+            "text": "MP3"
+          },
+          {
+            "text": "PDF"
+          }
+        ],
+        "correct": [
+          0,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "te107",
+        "text": "Lesquels sont des périphériques de sortie ?",
+        "seconds": 25,
+        "choices": [
+          {
+            "text": "Le haut-parleur"
+          },
+          {
+            "text": "Le clavier"
+          },
+          {
+            "text": "L'écran"
+          },
+          {
+            "text": "Le scanner"
+          },
+          {
+            "text": "L'imprimante"
+          },
+          {
+            "text": "La souris"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          4
+        ],
+        "multiple": true
       }
     ]
   }

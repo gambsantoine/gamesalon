@@ -6,6 +6,14 @@ WORKDIR /app
 
 # ---- dev : serveur + Vite avec rechargement (docker compose up) ----
 FROM base AS dev
+# yt-dlp pour le blind test YouTube (docker-compose.dev.yml : INSTALL_YTDLP=1)
+ARG INSTALL_YTDLP=0
+RUN if [ "$INSTALL_YTDLP" = "1" ]; then \
+      apt-get update && apt-get install -y --no-install-recommends curl ca-certificates \
+      && case "$(uname -m)" in aarch64|arm64) f=yt-dlp_linux_aarch64 ;; *) f=yt-dlp_linux ;; esac \
+      && curl -fsSL "https://github.com/yt-dlp/yt-dlp/releases/latest/download/$f" -o /usr/local/bin/yt-dlp \
+      && chmod +x /usr/local/bin/yt-dlp; \
+    fi
 COPY . .
 RUN pnpm install --frozen-lockfile
 EXPOSE 3000 5173

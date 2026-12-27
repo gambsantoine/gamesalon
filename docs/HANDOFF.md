@@ -17,7 +17,7 @@ Plateforme de jeux de salon : monorepo pnpm TypeScript (`packages/core` noyau, `
 |---|---|---|---|---|
 | Quiz | `quiz` | `packages/games/quiz` | `pages/QuizView.tsx` | OK ; images réelles (138, Commons) + `apps/web/public/quiz/CREDITS.md` |
 | Blind test | `blindtest` | `packages/games/blindtest` | `pages/BlindTestView.tsx` | OK ; format JSON unique `content/library/*.json` (schéma `content/schema.json`, README), sources youtube/itunes/url/fichier, saut auto, bouton refrain |
-| Qui est le plus… ? | `whoismost` | `packages/games/whoismost` | `pages/WhoIsMostView.tsx` | module + 17 tests + vue + assistants de lancement faits ; **jamais vu à l'écran** ; suivi : `docs/qui-est-le-plus.md` |
+| Le Grand Vote (ex « Qui est le plus… ? ») | `whoismost` | `packages/games/whoismost` | `pages/WhoIsMostView.tsx` | module + 17 tests + vue + assistants de lancement faits ; **jamais vu à l'écran** ; suivi : `docs/qui-est-le-plus.md` |
 | Use Your Words | `uyw` | `packages/games/uyw` | `pages/UywView.tsx` | module + 23 tests + vue ; 3 manches × 4 duels ; réponse de l'ordinateur (bouton « Je sèche », pool PROPRE à chaque amorce dans `content/prompts.json`, auteur = ½ points, votants −500) ; **jamais vu à l'écran** ; suivi : `docs/use-your-words.md` |
 
 ### YouTube / blind test

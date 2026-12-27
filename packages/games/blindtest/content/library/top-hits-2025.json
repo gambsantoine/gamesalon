@@ -1,0 +1,243 @@
+{
+  "$schema": "../schema.json",
+  "themes": [
+    {
+      "theme": "Top hits 2025",
+      "emoji": "🔥",
+      "hue": 330,
+      "categorie": "Musique",
+      "musiques": [
+        {
+          "titre": "Die with a Smile",
+          "info": {"type": "artiste", "valeur": "Lady Gaga & Bruno Mars"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=kPa7bsKwL-c"}
+        },
+        {
+          "titre": "APT.",
+          "info": {"type": "artiste", "valeur": "ROSÉ & Bruno Mars"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=ekr2nIex040"}
+        },
+        {
+          "titre": "Ordinary",
+          "info": {"type": "artiste", "valeur": "Alex Warren"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=u2ah9tWTkmk"}
+        },
+        {
+          "titre": "Luther",
+          "info": {"type": "artiste", "valeur": "Kendrick Lamar & SZA"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=sNY_2TEmzho"}
+        },
+        {
+          "titre": "Birds of a Feather",
+          "info": {"type": "artiste", "valeur": "Billie Eilish"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=V9PVRfjEBTI"}
+        },
+        {
+          "titre": "Beautiful Things",
+          "info": {"type": "artiste", "valeur": "Benson Boone"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=Oa_RSwwpPaA"}
+        },
+        {
+          "titre": "Lose Control",
+          "info": {"type": "artiste", "valeur": "Teddy Swims"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=FkOpwodhROI"}
+        },
+        {
+          "titre": "Espresso",
+          "info": {"type": "artiste", "valeur": "Sabrina Carpenter"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=eVli-tstM5E"}
+        },
+        {
+          "titre": "Manchild",
+          "info": {"type": "artiste", "valeur": "Sabrina Carpenter"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=aSugSGCC12I"}
+        },
+        {
+          "titre": "That's So True",
+          "info": {"type": "artiste", "valeur": "Gracie Abrams"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=BDHM8cyJQa8"}
+        },
+        {
+          "titre": "Pink Pony Club",
+          "info": {"type": "artiste", "valeur": "Chappell Roan"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=GR3Liudev18"}
+        },
+        {
+          "titre": "Messy",
+          "info": {"type": "artiste", "valeur": "Lola Young"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=k-k2_Liofy8"}
+        },
+        {
+          "titre": "Abracadabra",
+          "info": {"type": "artiste", "valeur": "Lady Gaga"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=vBynw9Isr28"}
+        },
+        {
+          "titre": "Golden",
+          "info": {"type": "artiste", "valeur": "HUNTR/X (KPop Demon Hunters)"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=yebNIHKAC4A"}
+        },
+        {
+          "titre": "Soda Pop",
+          "info": {"type": "artiste", "valeur": "Saja Boys (KPop Demon Hunters)"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=983bBbJx0Mk"}
+        },
+        {
+          "titre": "Anxiety",
+          "info": {"type": "artiste", "valeur": "Doechii"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=riCP9x31Kuk"}
+        },
+        {
+          "titre": "DtMF",
+          "info": {"type": "artiste", "valeur": "Bad Bunny"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=4X4uckVyk9o"}
+        },
+        {
+          "titre": "Not Like Us",
+          "info": {"type": "artiste", "valeur": "Kendrick Lamar"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=H58vbez_m4E"}
+        },
+        {
+          "titre": "Timeless",
+          "info": {"type": "artiste", "valeur": "The Weeknd & Playboi Carti"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=5EpyN_6dqyk"}
+        },
+        {
+          "titre": "Sports Car",
+          "info": {"type": "artiste", "valeur": "Tate McRae"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=7InTkBxPtK4"}
+        },
+        {
+          "titre": "Stargazing",
+          "info": {"type": "artiste", "valeur": "Myles Smith"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=9p9EauIOPm8"}
+        },
+        {
+          "titre": "Love Me Not",
+          "info": {"type": "artiste", "valeur": "Ravyn Lenae"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=cswfR85D7jM"}
+        },
+        {
+          "titre": "Back to Friends",
+          "info": {"type": "artiste", "valeur": "sombr"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=c8zq4kAn_O0"}
+        },
+        {
+          "titre": "Undressed",
+          "info": {"type": "artiste", "valeur": "sombr"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=z0wT6CrEGYg"}
+        },
+        {
+          "titre": "Daisies",
+          "info": {"type": "artiste", "valeur": "Justin Bieber"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=msGuqelopMA"}
+        },
+        {
+          "titre": "The Fate of Ophelia",
+          "info": {"type": "artiste", "valeur": "Taylor Swift"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=ko70cExuzZM"}
+        },
+        {
+          "titre": "Azizam",
+          "info": {"type": "artiste", "valeur": "Ed Sheeran"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=MI9ZpIKgyf0"}
+        },
+        {
+          "titre": "Sapphire",
+          "info": {"type": "artiste", "valeur": "Ed Sheeran"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=JgDNFQ2RaLQ"}
+        },
+        {
+          "titre": "Man I Need",
+          "info": {"type": "artiste", "valeur": "Olivia Dean"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=oIv_Y2RPQ_A"}
+        },
+        {
+          "titre": "Where Is My Husband!",
+          "info": {"type": "artiste", "valeur": "RAYE"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=rK5TyISxZ_M"}
+        },
+        {
+          "titre": "Ciel",
+          "info": {"type": "artiste", "valeur": "GIMS"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=KG6ft_YDp5k"}
+        },
+        {
+          "titre": "Ninao",
+          "info": {"type": "artiste", "valeur": "GIMS"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=VT2qF97pQNw"}
+        },
+        {
+          "titre": "Parisienne",
+          "info": {"type": "artiste", "valeur": "GIMS & La Mano 1.9"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=7CGKeID7nRc"}
+        },
+        {
+          "titre": "Sois pas timide",
+          "info": {"type": "artiste", "valeur": "GIMS"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=Sq5EDI7JktA"}
+        },
+        {
+          "titre": "Feel Good",
+          "info": {"type": "artiste", "valeur": "Charlotte Cardin"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=_eUYB7M4EDE"}
+        },
+        {
+          "titre": "Melodrama",
+          "info": {"type": "artiste", "valeur": "disiz & Theodora"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=ll5uAeEanjY"}
+        },
+        {
+          "titre": "Kongolese sous BBL",
+          "info": {"type": "artiste", "valeur": "Theodora"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=d2tnwgcBfoA"}
+        },
+        {
+          "titre": "Cœur maladroit",
+          "info": {"type": "artiste", "valeur": "Marine"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=VFvDwn2r5RI"}
+        },
+        {
+          "titre": "Ma faute",
+          "info": {"type": "artiste", "valeur": "Marine"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=M4Jjd3pV2t0"}
+        },
+        {
+          "titre": "Mauvais garçon",
+          "info": {"type": "artiste", "valeur": "Helena"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=ltISht2ab9M"}
+        },
+        {
+          "titre": "Soleil bleu",
+          "info": {"type": "artiste", "valeur": "Bleu Soleil & Luiza"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=nd8RD3tjNQE"}
+        },
+        {
+          "titre": "Melrose Place",
+          "info": {"type": "artiste", "valeur": "KeBlack & Guy2Bezbar"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=dxnacr0NriQ"}
+        },
+        {
+          "titre": "Popcorn salé",
+          "info": {"type": "artiste", "valeur": "Santa"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=5RM8GCD6xQM"}
+        },
+        {
+          "titre": "Born with a Broken Heart",
+          "info": {"type": "artiste", "valeur": "Damiano David"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=Z4-g8UXa944"}
+        },
+        {
+          "titre": "Nanani Nanana",
+          "info": {"type": "artiste", "valeur": "Gazo"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=8Bkgi6yB6P8"}
+        },
+        {
+          "titre": "Spider",
+          "info": {"type": "artiste", "valeur": "GIMS & DYSTINCT"},
+          "source": {"youtube": "https://www.youtube.com/watch?v=NLXiGXbxl6Q"}
+        }
+      ]
+    }
+  ]
+}

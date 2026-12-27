@@ -23,14 +23,18 @@ Images : uniquement des **images réelles libres de droits** (Wikimedia Commons 
       "id": "gm01",                   // unique dans le thème
       "text": "Quelle est la capitale du Canada ?",   // obligatoire, 140 car. max
       "image": "/quiz/geographie-monde/gm01.png",      // optionnel
-      "choices": [ { "text": "Toronto" }, { "text": "Ottawa" }, { "text": "Montréal" } ],
-      "correct": [1],                 // indices des bons choix
-      "multiple": false,              // true = cases à cocher + « Valider »
-      "seconds": 15                   // 5 à 30 : le temps est défini par la question
+      "seconds": 15,                  // 5 à 30 : le temps est défini par la question
+      "choices": [
+        { "text": "Toronto" },
+        { "text": "Ottawa", "correct": true },
+        { "text": "Montréal" }
+      ]
     }
   ]
 }
 ```
+
+Une bonne réponse est marquée **sur le choix lui-même** (`"correct": true`). Plusieurs bonnes réponses = question à réponses multiples (cases à cocher + « Valider ») : il n'y a pas de champ `multiple`. Un choix peut être `{ "image": "…", "correct": true }`. Un champ inconnu fait échouer la génération avec la question concernée.
 
 ## Règles (vérifiées par les tests)
 

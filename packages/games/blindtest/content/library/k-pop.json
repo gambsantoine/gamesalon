@@ -1,0 +1,508 @@
+{
+  "$schema": "../schema.json",
+  "themes": [
+    {
+      "theme": "K-pop",
+      "emoji": "💜",
+      "hue": 310,
+      "categorie": "Musique",
+      "musiques": [
+        {
+          "titre": "Dynamite",
+          "info": {"type": "artiste", "valeur": "BTS"},
+          "source": {"youtube": "gdZLi9oWNZg"}
+        },
+        {
+          "titre": "Butter",
+          "info": {"type": "artiste", "valeur": "BTS"},
+          "source": {"youtube": "WMweEpGlu_U"}
+        },
+        {
+          "titre": "Boy With Luv",
+          "info": {"type": "artiste", "valeur": "BTS"},
+          "source": {"youtube": "XsX3ATc3FbA"}
+        },
+        {
+          "titre": "Fake Love",
+          "info": {"type": "artiste", "valeur": "BTS"},
+          "source": {"youtube": "7C2z4GqqS5E"}
+        },
+        {
+          "titre": "DNA",
+          "info": {"type": "artiste", "valeur": "BTS"},
+          "source": {"youtube": "MBdVXkSdhwU"}
+        },
+        {
+          "titre": "Spring Day",
+          "info": {"type": "artiste", "valeur": "BTS"},
+          "source": {"youtube": "hgrZguqIglU"}
+        },
+        {
+          "titre": "Life Goes On",
+          "info": {"type": "artiste", "valeur": "BTS"},
+          "source": {"youtube": "-5q5mZbe3V8"}
+        },
+        {
+          "titre": "Permission to Dance",
+          "info": {"type": "artiste", "valeur": "BTS"},
+          "source": {"youtube": "CuklIb9d3fI"}
+        },
+        {
+          "titre": "Dope",
+          "info": {"type": "artiste", "valeur": "BTS"},
+          "source": {"youtube": "BVwAVbKYYeM"}
+        },
+        {
+          "titre": "Fire",
+          "info": {"type": "artiste", "valeur": "BTS"},
+          "source": {"youtube": "4ujQOR2DMFM"}
+        },
+        {
+          "titre": "How You Like That",
+          "info": {"type": "artiste", "valeur": "BLACKPINK"},
+          "source": {"youtube": "ioNng23DkIM"}
+        },
+        {
+          "titre": "Kill This Love",
+          "info": {"type": "artiste", "valeur": "BLACKPINK"},
+          "source": {"youtube": "2S24-y0Ij3Y"}
+        },
+        {
+          "titre": "DDU-DU DDU-DU",
+          "info": {"type": "artiste", "valeur": "BLACKPINK"},
+          "source": {"youtube": "IHNzOHi8sJs"}
+        },
+        {
+          "titre": "Boombayah",
+          "info": {"type": "artiste", "valeur": "BLACKPINK"},
+          "source": {"youtube": "bwmSjveL3Lc"}
+        },
+        {
+          "titre": "Pink Venom",
+          "info": {"type": "artiste", "valeur": "BLACKPINK"},
+          "source": {"youtube": "gQlMMD8auMs"}
+        },
+        {
+          "titre": "Shut Down",
+          "info": {"type": "artiste", "valeur": "BLACKPINK"},
+          "source": {"youtube": "POe9SOEKotk"}
+        },
+        {
+          "titre": "Lovesick Girls",
+          "info": {"type": "artiste", "valeur": "BLACKPINK"},
+          "source": {"youtube": "dyRsYk0LyA8"}
+        },
+        {
+          "titre": "As If It's Your Last",
+          "info": {"type": "artiste", "valeur": "BLACKPINK"},
+          "source": {"youtube": "Amq-qlqbjYA"}
+        },
+        {
+          "titre": "Ice Cream",
+          "info": {"type": "artiste", "valeur": "BLACKPINK"},
+          "source": {"youtube": "vRXZj0DzXIA"}
+        },
+        {
+          "titre": "Gangnam Style",
+          "info": {"type": "artiste", "valeur": "PSY"},
+          "source": {"youtube": "9bZkp7q19f0"}
+        },
+        {
+          "titre": "Gentleman",
+          "info": {"type": "artiste", "valeur": "PSY"},
+          "source": {"youtube": "DxBm-P9f0k0"}
+        },
+        {
+          "titre": "Gee",
+          "info": {"type": "artiste", "valeur": "Girls' Generation"},
+          "source": {"youtube": "ICqWk9cl9Is"}
+        },
+        {
+          "titre": "Genie",
+          "info": {"type": "artiste", "valeur": "Girls' Generation"},
+          "source": {"youtube": "6SwiSpudKWI"}
+        },
+        {
+          "titre": "Fantastic Baby",
+          "info": {"type": "artiste", "valeur": "BIGBANG"},
+          "source": {"youtube": "AAbokV76tkU"}
+        },
+        {
+          "titre": "Bang Bang Bang",
+          "info": {"type": "artiste", "valeur": "BIGBANG"},
+          "source": {"youtube": "2ips2mM7Zqw"}
+        },
+        {
+          "titre": "Sorry Sorry",
+          "info": {"type": "artiste", "valeur": "Super Junior"},
+          "source": {"youtube": "x6QA3m58DQw"}
+        },
+        {
+          "titre": "Ring Ding Dong",
+          "info": {"type": "artiste", "valeur": "SHINee"},
+          "source": {"youtube": "roughtzsCDI"}
+        },
+        {
+          "titre": "Growl",
+          "info": {"type": "artiste", "valeur": "EXO"},
+          "source": {"youtube": "I3dezFzsNss"}
+        },
+        {
+          "titre": "Love Shot",
+          "info": {"type": "artiste", "valeur": "EXO"},
+          "source": {"youtube": "pSudEWBAYRE"}
+        },
+        {
+          "titre": "Call Me Baby",
+          "info": {"type": "artiste", "valeur": "EXO"},
+          "source": {"youtube": "N__h40wm4tY"}
+        },
+        {
+          "titre": "Fancy",
+          "info": {"type": "artiste", "valeur": "TWICE"},
+          "source": {"youtube": "A97dqdfbDdA"}
+        },
+        {
+          "titre": "Cheer Up",
+          "info": {"type": "artiste", "valeur": "TWICE"},
+          "source": {"youtube": "8tgs9Oq-7a4"}
+        },
+        {
+          "titre": "Feel Special",
+          "info": {"type": "artiste", "valeur": "TWICE"},
+          "source": {"youtube": "3ymwOvzhwHs"}
+        },
+        {
+          "titre": "What is Love",
+          "info": {"type": "artiste", "valeur": "TWICE"},
+          "source": {"youtube": "WhHEQ-W3x5Y"}
+        },
+        {
+          "titre": "Likey",
+          "info": {"type": "artiste", "valeur": "TWICE"},
+          "source": {"youtube": "aHN1dK2UxE4"}
+        },
+        {
+          "titre": "Psycho",
+          "info": {"type": "artiste", "valeur": "Red Velvet"},
+          "source": {"youtube": "uR8Mrt1IpXg"}
+        },
+        {
+          "titre": "Red Flavor",
+          "info": {"type": "artiste", "valeur": "Red Velvet"},
+          "source": {"youtube": "WyiIGEHQP8o"}
+        },
+        {
+          "titre": "Dumb Dumb",
+          "info": {"type": "artiste", "valeur": "Red Velvet"},
+          "source": {"youtube": "Qov319PkmcM"}
+        },
+        {
+          "titre": "Love Dive",
+          "info": {"type": "artiste", "valeur": "IVE"},
+          "source": {"youtube": "Y8JFxS1HlDo"}
+        },
+        {
+          "titre": "After LIKE",
+          "info": {"type": "artiste", "valeur": "IVE"},
+          "source": {"youtube": "F0B7HDiY-10"}
+        },
+        {
+          "titre": "Eleven",
+          "info": {"type": "artiste", "valeur": "IVE"},
+          "source": {"youtube": "--FmExEAsM8"}
+        },
+        {
+          "titre": "Super Shy",
+          "info": {"type": "artiste", "valeur": "NewJeans"},
+          "source": {"youtube": "ArmDp-zijuc"}
+        },
+        {
+          "titre": "Hype Boy",
+          "info": {"type": "artiste", "valeur": "NewJeans"},
+          "source": {"youtube": "9wUKhEgnllc"}
+        },
+        {
+          "titre": "Ditto",
+          "info": {"type": "artiste", "valeur": "NewJeans"},
+          "source": {"youtube": "pSUydWEqKwE"}
+        },
+        {
+          "titre": "OMG",
+          "info": {"type": "artiste", "valeur": "NewJeans"},
+          "source": {"youtube": "_ZAgIHmHLdc"}
+        },
+        {
+          "titre": "Attention",
+          "info": {"type": "artiste", "valeur": "NewJeans"},
+          "source": {"youtube": "js1CtxSY38I"}
+        },
+        {
+          "titre": "Antifragile",
+          "info": {"type": "artiste", "valeur": "LE SSERAFIM"},
+          "source": {"youtube": "pyf8cbqyfPs"}
+        },
+        {
+          "titre": "God's Menu",
+          "info": {"type": "artiste", "valeur": "Stray Kids"},
+          "source": {"youtube": "TQTlCHxyuu8"}
+        },
+        {
+          "titre": "Back Door",
+          "info": {"type": "artiste", "valeur": "Stray Kids"},
+          "source": {"youtube": "X-uJtV8ScYk"}
+        },
+        {
+          "titre": "Thunderous",
+          "info": {"type": "artiste", "valeur": "Stray Kids"},
+          "source": {"youtube": "EaswWiwMVs8"}
+        },
+        {
+          "titre": "MANIAC",
+          "info": {"type": "artiste", "valeur": "Stray Kids"},
+          "source": {"youtube": "OvioeS1ZZ7o"}
+        },
+        {
+          "titre": "Sticker",
+          "info": {"type": "artiste", "valeur": "NCT 127"},
+          "source": {"youtube": "1oYWnbTSang"}
+        },
+        {
+          "titre": "Candy",
+          "info": {"type": "artiste", "valeur": "NCT Dream"},
+          "source": {"youtube": "zuoSn3ObMz4"}
+        },
+        {
+          "titre": "Hello Future",
+          "info": {"type": "artiste", "valeur": "NCT Dream"},
+          "source": {"youtube": "QPUjV7epJqE"}
+        },
+        {
+          "titre": "Lalisa",
+          "info": {"type": "artiste", "valeur": "Lisa"},
+          "source": {"youtube": "awkkyBH2zEo"}
+        },
+        {
+          "titre": "Money",
+          "info": {"type": "artiste", "valeur": "Lisa"},
+          "source": {"youtube": "5uh7vYf89Pk"}
+        },
+        {
+          "titre": "On the Ground",
+          "info": {"type": "artiste", "valeur": "Rosé"},
+          "source": {"youtube": "CKZvWhCqx1s"}
+        },
+        {
+          "titre": "Gone",
+          "info": {"type": "artiste", "valeur": "Rosé"},
+          "source": {"youtube": "rsI4fKW-HZc"}
+        },
+        {
+          "titre": "Next Level",
+          "info": {"type": "artiste", "valeur": "aespa"},
+          "source": {"youtube": "4TWR90KJl84"}
+        },
+        {
+          "titre": "Supernova",
+          "info": {"type": "artiste", "valeur": "aespa"},
+          "source": {"youtube": "phuiiNCxRMg"}
+        },
+        {
+          "titre": "Black Mamba",
+          "info": {"type": "artiste", "valeur": "aespa"},
+          "source": {"youtube": "ZeerrnuLi5E"}
+        },
+        {
+          "titre": "Savage",
+          "info": {"type": "artiste", "valeur": "aespa"},
+          "source": {"youtube": "kZlLTnE1y1Q"}
+        },
+        {
+          "titre": "Drama",
+          "info": {"type": "artiste", "valeur": "aespa"},
+          "source": {"youtube": "D8VEhcPeSlc"}
+        },
+        {
+          "titre": "Mantra",
+          "info": {"type": "artiste", "valeur": "Jennie"},
+          "source": {"youtube": "bB3-CUMERIU"}
+        },
+        {
+          "titre": "Solo",
+          "info": {"type": "artiste", "valeur": "Jennie"},
+          "source": {"youtube": "b73BI9eUkjM"}
+        },
+        {
+          "titre": "Spicy",
+          "info": {"type": "artiste", "valeur": "aespa"},
+          "source": {"youtube": "Os_heh8vPfs"}
+        },
+        {
+          "titre": "Love Me Like This",
+          "info": {"type": "artiste", "valeur": "NMIXX"},
+          "source": {"youtube": "EDnwWcFpObo"}
+        },
+        {
+          "titre": "Wannabe",
+          "info": {"type": "artiste", "valeur": "ITZY"},
+          "source": {"youtube": "fE2h3lGlOsk"}
+        },
+        {
+          "titre": "Dalla Dalla",
+          "info": {"type": "artiste", "valeur": "ITZY"},
+          "source": {"youtube": "pNfTK39k55U"}
+        },
+        {
+          "titre": "Miroh",
+          "info": {"type": "artiste", "valeur": "Stray Kids"},
+          "source": {"youtube": "Dab4EENTW5I"}
+        },
+        {
+          "titre": "Touch",
+          "info": {"type": "artiste", "valeur": "KATSEYE"},
+          "source": {"youtube": "l9CZykYZkOQ"}
+        },
+        {
+          "titre": "Gnarly",
+          "info": {"type": "artiste", "valeur": "KATSEYE"},
+          "source": {"youtube": "R2-yomhYAj4"}
+        },
+        {
+          "titre": "Magnetic",
+          "info": {"type": "artiste", "valeur": "ILLIT"},
+          "source": {"youtube": "Vk5-c_v4gMU"}
+        },
+        {
+          "titre": "Cherish",
+          "info": {"type": "artiste", "valeur": "ILLIT"},
+          "source": {"youtube": "tbDGl7jEazA"}
+        },
+        {
+          "titre": "Daechwita",
+          "info": {"type": "artiste", "valeur": "Agust D"},
+          "source": {"youtube": "45DnJBCWGc0"}
+        },
+        {
+          "titre": "Seven",
+          "info": {"type": "artiste", "valeur": "Jungkook"},
+          "source": {"youtube": "QU9c0053UAU"}
+        },
+        {
+          "titre": "Standing Next to You",
+          "info": {"type": "artiste", "valeur": "Jungkook"},
+          "source": {"youtube": "UNo0TG9LwwI"}
+        },
+        {
+          "titre": "Left and Right",
+          "info": {"type": "artiste", "valeur": "Charlie Puth Jungkook"},
+          "source": {"youtube": "a7GITgqwDVg"}
+        },
+        {
+          "titre": "Still With You",
+          "info": {"type": "artiste", "valeur": "Jungkook"},
+          "source": {"youtube": "GFQ-un6qhZw"}
+        },
+        {
+          "titre": "Like Crazy",
+          "info": {"type": "artiste", "valeur": "Jimin"},
+          "source": {"youtube": "i2hE4R2Tmig"}
+        },
+        {
+          "titre": "Euphoria",
+          "info": {"type": "artiste", "valeur": "BTS"},
+          "source": {"youtube": "oRgzdwQVPRg"}
+        },
+        {
+          "titre": "Mic Drop",
+          "info": {"type": "artiste", "valeur": "BTS"},
+          "source": {"youtube": "WEkt5v666yU"}
+        },
+        {
+          "titre": "Idol",
+          "info": {"type": "artiste", "valeur": "BTS"},
+          "source": {"youtube": "pBuZEGYXA6E"}
+        },
+        {
+          "titre": "Black Swan",
+          "info": {"type": "artiste", "valeur": "BTS"},
+          "source": {"youtube": "0lapF4DQPKQ"}
+        },
+        {
+          "titre": "Run BTS",
+          "info": {"type": "artiste", "valeur": "BTS"},
+          "source": {"youtube": "hFjVZiKJHzI"}
+        },
+        {
+          "titre": "Take Two",
+          "info": {"type": "artiste", "valeur": "BTS"},
+          "source": {"youtube": "G_N9yem56NQ"}
+        },
+        {
+          "titre": "Yet To Come",
+          "info": {"type": "artiste", "valeur": "BTS"},
+          "source": {"youtube": "kXpOEzNZ8hQ"}
+        },
+        {
+          "titre": "Blood Sweat and Tears",
+          "info": {"type": "artiste", "valeur": "BTS"},
+          "source": {"youtube": "yysr2YvaDhI"}
+        },
+        {
+          "titre": "Not Today",
+          "info": {"type": "artiste", "valeur": "BTS"},
+          "source": {"youtube": "EW5ZLyPyVlA"}
+        },
+        {
+          "titre": "Palette",
+          "info": {"type": "artiste", "valeur": "IU"},
+          "source": {"youtube": "d9IxdwEFk1c"}
+        },
+        {
+          "titre": "Celebrity",
+          "info": {"type": "artiste", "valeur": "IU"},
+          "source": {"youtube": "0-q1KafFCLU"}
+        },
+        {
+          "titre": "Good Day",
+          "info": {"type": "artiste", "valeur": "IU"},
+          "source": {"youtube": "jeqdYqsrsA0"}
+        },
+        {
+          "titre": "Lilac",
+          "info": {"type": "artiste", "valeur": "IU"},
+          "source": {"youtube": "dDL9d5KL6aA"}
+        },
+        {
+          "titre": "Hot Sauce",
+          "info": {"type": "artiste", "valeur": "NCT Dream"},
+          "source": {"youtube": "7zUqvCAJ7po"}
+        },
+        {
+          "titre": "Golden",
+          "info": {"type": "artiste", "valeur": "HUNTR/X"},
+          "source": {"youtube": "hohuFW0zQUw"}
+        },
+        {
+          "titre": "Soda Pop",
+          "info": {"type": "artiste", "valeur": "Saja Boys"},
+          "source": {"youtube": "y2prmubAic4"}
+        },
+        {
+          "titre": "Your Idol",
+          "info": {"type": "artiste", "valeur": "Saja Boys"},
+          "source": {"youtube": "cWppAbqm9I8"}
+        },
+        {
+          "titre": "How It's Done",
+          "info": {"type": "artiste", "valeur": "HUNTR/X"},
+          "source": {"youtube": "IT-BiepMSF8"}
+        },
+        {
+          "titre": "Takedown",
+          "info": {"type": "artiste", "valeur": "HUNTR/X"},
+          "source": {"youtube": "2L_SvoDGTQc"}
+        }
+      ]
+    }
+  ]
+}

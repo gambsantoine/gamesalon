@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import QRCode from "qrcode";
 import type { PlayerInfo, RoomView } from "@salon/core";
-import { Avatar, Crown, type Profile } from "../avatar";
+import { Avatar, type Profile } from "../avatar";
 import { conn } from "../net";
 import { t, tb, tu, tw } from "../i18n";
 import { ConfirmModal } from "../Modal";
@@ -9,7 +9,7 @@ import { QuizSetup, themeLabel, useQuizOptions } from "./QuizView";
 import { BlindSetup, blindThemeLabel, useBlindOptions } from "./BlindTestView";
 import { WhoSetup, useWhoOptions } from "./WhoIsMostView";
 import { UywSetup, useUywOptions } from "./UywView";
-import { useChoosing } from "../display";
+import { useChoosing, useDraftSync } from "../display";
 import { FullscreenButton } from "../Install";
 
 /** Écrans de l'hôte sur son téléphone en mode salon : lobby (TelHote), choix du jeu (TelChoixJeu), thème du quiz (TelChoixQuiz). */
@@ -62,17 +62,24 @@ function Sheet({ title, onClose, children }: { title: string; onClose: () => voi
 }
 
 /** En-tête du téléphone (maquettes Tel*) : « Salon Game » et pastille du profil verrouillé (on ne change pas de profil dans une room). */
-export function PhoneNav({ profile }: { profile: Profile }) {
+export function PhoneNav({ profile, onEdit }: { profile: Profile; onEdit?: () => void }) {
   return (
     <header className="shrink-0">
       <nav aria-label="Navigation principale" className="flex items-center justify-between px-4 py-3">
         <span className="shrink-0 font-display text-xl font-extrabold">{t.appName}</span>
         <span className="flex min-w-0 items-center gap-1">
         <FullscreenButton />
+        {onEdit ? (
+          <button type="button" onClick={onEdit} aria-label={`${t.editProfile} (${profile.pseudo})`} title={t.editProfile} className="flex h-10 min-w-0 items-center gap-2 rounded-full bg-panel py-1 pl-1 pr-3.5 text-sm font-bold active:scale-95">
+            <Avatar seed={profile.avatar} size={32} /> <span className="max-w-[8rem] truncate">{profile.pseudo}</span>
+            <svg viewBox="0 0 24 24" width="14" height="14" {...stroke} strokeWidth={2.4} className="shrink-0 text-soft" aria-hidden><path d="M4 20h4L19 9l-4-4L4 16z" /><path d="M13.5 6.5l4 4" /></svg>
+          </button>
+        ) : (
         <span className="flex h-10 min-w-0 items-center gap-2 rounded-full bg-panel py-1 pl-1 pr-3.5 text-sm font-bold">
           <Avatar seed={profile.avatar} size={32} /> <span className="max-w-[8rem] truncate">{profile.pseudo}</span>
           <svg viewBox="0 0 24 24" width="14" height="14" {...stroke} strokeWidth={2.4} className="shrink-0 text-soft" role="img" aria-label="Profil verrouillé dans la room"><rect x="5" y="11" width="14" height="9" rx="2" /><path d="M8 11V8a4 4 0 0 1 8 0v3" /></svg>
         </span>
+        )}
         </span>
       </nav>
     </header>
@@ -108,7 +115,7 @@ export function PhoneLobbyGrid({ players, hostId }: { players: PlayerInfo[]; hos
               <li key={p.playerId} className={`pop-in flex min-w-0 flex-col items-center justify-center rounded-[28px] bg-card px-2 ${p.present ? "" : "opacity-50"}`} style={{ height: uu(rowH), gap: uu(Math.round(10 * k)) }}>
                 <Avatar seed={p.avatar} size={avatar} />
                 <span className="flex max-w-full items-center gap-1.5 font-display font-extrabold leading-none" style={{ fontSize: uu(font) }}>
-                  <span className="truncate">{p.pseudo}</span>{hostId === p.playerId && <Crown size={font} />}
+                  <span className="truncate">{p.pseudo}</span>
                 </span>
               </li>
             ))}
@@ -184,7 +191,7 @@ export function HostLobbyBody({ view, status }: { view: RoomView; status: string
             const inner = (
               <>
                 <Avatar seed={p.avatar} size={44} />
-                <span className="flex min-w-0 items-center gap-1.5 text-[1.0625rem] font-extrabold"><span className="truncate">{p.pseudo}</span>{view.hostId === p.playerId && <Crown size={18} />}</span>
+                <span className="flex min-w-0 items-center gap-1.5 text-[1.0625rem] font-extrabold"><span className="truncate">{p.pseudo}</span></span>
               </>
             );
             return (
@@ -237,7 +244,7 @@ export function HostLobbyActions({ view, onPickGame, onClose }: { view: RoomView
 const GAMES = [
   { id: "quiz", name: "Quiz", desc: "Des questions par thème, le plus rapide marque.", bg: "#5B3FD6", fg: "#fff", chip: "rgba(255,255,255,.2)", icon: "M9 9a3 3 0 1 1 4.5 2.6c-1 .6-1.5 1.2-1.5 2.4M12 18h.01" },
   { id: "blindtest", name: "Blind test", desc: "Retrouve le titre et l’artiste avant les autres.", bg: "#FF5C9D", fg: "#0F0B24", chip: "rgba(15,11,36,.15)", icon: "M9 18V6l10-2v12M6.5 15.5a2.5 2.5 0 1 0 .01 0M16.5 13.5a2.5 2.5 0 1 0 .01 0" },
-  { id: "whoismost", name: "Qui est le plus…", desc: "Vote pour la personne qui correspond le mieux.", bg: "#FFB43D", fg: "#0F0B24", chip: "rgba(15,11,36,.15)", icon: "M12 4a4 4 0 1 0 .01 0M5 20a7 7 0 0 1 14 0" },
+  { id: "whoismost", name: "Le Grand Vote", desc: "Vote pour la personne qui correspond le mieux.", bg: "#FFB43D", fg: "#0F0B24", chip: "rgba(15,11,36,.15)", icon: "M12 4a4 4 0 1 0 .01 0M5 20a7 7 0 0 1 14 0" },
   { id: "uyw", name: "Use Your Words", desc: "Écris ta réponse la plus drôle, le groupe vote.", bg: "#3DDCFF", fg: "#0F0B24", chip: "rgba(15,11,36,.15)", icon: "M4 5h16v11H10l-5 4v-4H4z" },
   { id: "demo", name: "Démo buzz", desc: "Teste le buzzer sur vos téléphones.", bg: "#271E5E", fg: "#F6F3FF", chip: "rgba(255,255,255,.14)", icon: "M12 4a8 8 0 1 0 .01 0M12 9a3 3 0 1 0 .01 0" },
 ];
@@ -254,7 +261,8 @@ export function HostPicker({ view, step, setStep, error, status }: { view: RoomV
   const available = GAMES.filter((g) => view.games.includes(g.id));
   const [pick, setPick] = useState(view.selectedGame && view.games.includes(view.selectedGame) ? view.selectedGame : available[0]?.id ?? "");
   const isBlind = pick === "blindtest", isWho = pick === "whoismost", isUyw = pick === "uyw";
-  useChoosing(step === "theme" ? "theme" : "game", isBlind ? `bt:${blind.themeId}` : quiz.themeId); // l'écran principal affiche « L'hôte choisit… »
+  useChoosing(step === "theme" ? (isWho || isUyw ? "settings" : "theme") : "game", isBlind ? `bt:${blind.themeId}` : quiz.themeId); // l'écran principal affiche « L'hôte choisit… »
+  useDraftSync(pick, pick === "quiz" ? quiz.options : isBlind ? blind.options : isWho ? who.options : isUyw ? uyw.options : {});
   const [launching, setLaunching] = useState(false);
   useEffect(() => { if (!launching) return; const id = setTimeout(() => setLaunching(false), 4000); return () => clearTimeout(id); }, [launching]); // erreur serveur : on rouvre le bouton
   const launch = (game: string) => {

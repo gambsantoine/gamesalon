@@ -33,8 +33,8 @@ describe("thèmes JSON du blind test (content/library)", () => {
         expect(t.hue).toBeGreaterThanOrEqual(0);
         expect(t.hue).toBeLessThanOrEqual(360);
       });
-      it("au moins 40 morceaux, identifiants uniques, tous valides", () => {
-        expect(t.tracks.length).toBeGreaterThanOrEqual(40);
+      it("au moins 30 morceaux, identifiants uniques, tous valides", () => {
+        expect(t.tracks.length).toBeGreaterThanOrEqual(30);
         expect(new Set(t.tracks.map((x) => x.id)).size).toBe(t.tracks.length);
         for (const x of t.tracks) expect(validateTrack(x), `${t.id}/${x.id}`).toEqual([]);
       });

@@ -8,1577 +8,1124 @@
     {
       "id": "sn01",
       "text": "Que mesure un thermomètre ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "La température"
-        },
-        {
-          "text": "La pression"
-        },
-        {
-          "text": "L'humidité"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 12
+        {"text": "La température", "correct": true},
+        {"text": "La pression"},
+        {"text": "L'humidité"}
+      ]
     },
     {
       "id": "sn02",
       "text": "Comment s'appellent les particules de charge négative qui tournent autour du noyau d'un atome ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Les ions"
-        },
-        {
-          "text": "Les électrons"
-        },
-        {
-          "text": "Les protons"
-        },
-        {
-          "text": "Les neutrons"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
+        {"text": "Les ions"},
+        {"text": "Les électrons", "correct": true},
+        {"text": "Les protons"},
+        {"text": "Les neutrons"}
+      ]
     },
     {
       "id": "sn03",
       "text": "Le Soleil est une étoile.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
     },
     {
       "id": "sn04",
       "text": "Quelle planète est la plus proche du Soleil ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Vénus"
-        },
-        {
-          "text": "Mercure"
-        },
-        {
-          "text": "Mars"
-        },
-        {
-          "text": "La Terre"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Vénus"},
+        {"text": "Mercure", "correct": true},
+        {"text": "Mars"},
+        {"text": "La Terre"}
+      ]
     },
     {
       "id": "sn06",
       "text": "Quel gaz les plantes absorbent-elles pour la photosynthèse ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Le dioxyde de carbone"
-        },
-        {
-          "text": "L'azote"
-        },
-        {
-          "text": "L'oxygène"
-        },
-        {
-          "text": "L'hélium"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "Le dioxyde de carbone", "correct": true},
+        {"text": "L'azote"},
+        {"text": "L'oxygène"},
+        {"text": "L'hélium"}
+      ]
     },
     {
       "id": "sn07",
       "text": "Comment s'appelle le passage de l'eau liquide à l'état de vapeur ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "La congélation"
-        },
-        {
-          "text": "L'évaporation"
-        },
-        {
-          "text": "La condensation"
-        },
-        {
-          "text": "La fusion"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
+        {"text": "La congélation"},
+        {"text": "L'évaporation", "correct": true},
+        {"text": "La condensation"},
+        {"text": "La fusion"}
+      ]
     },
     {
       "id": "sn08",
       "text": "Combien de pattes a un insecte ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "8"
-        },
-        {
-          "text": "6"
-        },
-        {
-          "text": "10"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 12
+        {"text": "8"},
+        {"text": "6", "correct": true},
+        {"text": "10"}
+      ]
     },
     {
       "id": "sn09",
       "text": "L'eau bout à 100 °C au niveau de la mer.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
     },
     {
       "id": "sn11",
       "text": "Quel est le symbole chimique de l'or ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Au"
-        },
-        {
-          "text": "Go"
-        },
-        {
-          "text": "Ag"
-        },
-        {
-          "text": "Or"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "Au", "correct": true},
+        {"text": "Go"},
+        {"text": "Ag"},
+        {"text": "Or"}
+      ]
     },
     {
       "id": "sn12",
       "text": "Quel organe pompe le sang dans le corps ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Le rein"
-        },
-        {
-          "text": "Le cœur"
-        },
-        {
-          "text": "Les poumons"
-        },
-        {
-          "text": "Le foie"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Le rein"},
+        {"text": "Le cœur", "correct": true},
+        {"text": "Les poumons"},
+        {"text": "Le foie"}
+      ]
     },
     {
       "id": "sn13",
       "text": "Quelle force attire les objets vers le sol, dirigée vers le bas ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Le frottement"
-        },
-        {
-          "text": "La tension"
-        },
-        {
-          "text": "La poussée d'Archimède"
-        },
-        {
-          "text": "Le poids"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 20
+        {"text": "Le frottement"},
+        {"text": "La tension"},
+        {"text": "La poussée d'Archimède"},
+        {"text": "Le poids", "correct": true}
+      ]
     },
     {
       "id": "sn14",
       "text": "Quelle unité mesure la longueur dans le Système international ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Le newton"
-        },
-        {
-          "text": "Le litre"
-        },
-        {
-          "text": "Le mètre"
-        },
-        {
-          "text": "Le kilogramme"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "Le newton"},
+        {"text": "Le litre"},
+        {"text": "Le mètre", "correct": true},
+        {"text": "Le kilogramme"}
+      ]
     },
     {
       "id": "sn15",
       "text": "Comment s'appelle la partie de la cellule qui contient l'ADN ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "La membrane"
-        },
-        {
-          "text": "Le cytoplasme"
-        },
-        {
-          "text": "Le ribosome"
-        },
-        {
-          "text": "Le noyau"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 20
+        {"text": "La membrane"},
+        {"text": "Le cytoplasme"},
+        {"text": "Le ribosome"},
+        {"text": "Le noyau", "correct": true}
+      ]
     },
     {
       "id": "sn16",
       "text": "Quelle est la troisième planète à partir du Soleil ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Jupiter"
-        },
-        {
-          "text": "Vénus"
-        },
-        {
-          "text": "La Terre"
-        },
-        {
-          "text": "Mars"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"text": "Jupiter"},
+        {"text": "Vénus"},
+        {"text": "La Terre", "correct": true},
+        {"text": "Mars"}
+      ]
     },
     {
       "id": "sn17",
       "text": "Lesquels de ces éléments sont des gaz à température ambiante ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "L'hélium"
-        },
-        {
-          "text": "L'oxygène"
-        },
-        {
-          "text": "Le fer"
-        },
-        {
-          "text": "L'azote"
-        },
-        {
-          "text": "L'or"
-        },
-        {
-          "text": "Le mercure"
-        }
-      ],
-      "correct": [
-        0,
-        1,
-        3
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "L'hélium", "correct": true},
+        {"text": "L'oxygène", "correct": true},
+        {"text": "Le fer"},
+        {"text": "L'azote", "correct": true},
+        {"text": "L'or"},
+        {"text": "Le mercure"}
+      ]
     },
     {
       "id": "sn18",
       "text": "Quel est le plus grand océan de la Terre ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "L'océan Indien"
-        },
-        {
-          "text": "L'océan Pacifique"
-        },
-        {
-          "text": "L'océan Atlantique"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 12
+        {"text": "L'océan Indien"},
+        {"text": "L'océan Pacifique", "correct": true},
+        {"text": "L'océan Atlantique"}
+      ]
     },
     {
       "id": "sn19",
       "text": "Que se passe-t-il sur Terre quand la Lune passe exactement entre la Terre et le Soleil ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Une éclipse de Lune"
-        },
-        {
-          "text": "Un lever de Soleil"
-        },
-        {
-          "text": "Une aurore boréale"
-        },
-        {
-          "text": "Une éclipse de Soleil"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 20
+        {"text": "Une éclipse de Lune"},
+        {"text": "Un lever de Soleil"},
+        {"text": "Une aurore boréale"},
+        {"text": "Une éclipse de Soleil", "correct": true}
+      ]
     },
     {
       "id": "sn20",
       "text": "Comment s'appelle la couche tout au centre de la Terre ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Le noyau"
-        },
-        {
-          "text": "La croûte"
-        },
-        {
-          "text": "L'atmosphère"
-        },
-        {
-          "text": "Le manteau"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
+        {"text": "Le noyau", "correct": true},
+        {"text": "La croûte"},
+        {"text": "L'atmosphère"},
+        {"text": "Le manteau"}
+      ]
     },
     {
       "id": "sn21",
       "text": "Les baleines sont des poissons.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Faux"
-        },
-        {
-          "text": "Vrai"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Faux", "correct": true},
+        {"text": "Vrai"}
+      ]
     },
     {
       "id": "sn22",
       "text": "Quelle est la formule chimique de l'eau ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "NaCl"
-        },
-        {
-          "text": "CO2"
-        },
-        {
-          "text": "O2"
-        },
-        {
-          "text": "H2O"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "NaCl"},
+        {"text": "CO2"},
+        {"text": "O2"},
+        {"text": "H2O", "correct": true}
+      ]
     },
     {
       "id": "sn23",
       "text": "Lesquelles de ces planètes sont des planètes telluriques (rocheuses) ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Vénus"
-        },
-        {
-          "text": "Jupiter"
-        },
-        {
-          "text": "Saturne"
-        },
-        {
-          "text": "Neptune"
-        },
-        {
-          "text": "Mercure"
-        },
-        {
-          "text": "Mars"
-        }
-      ],
-      "correct": [
-        0,
-        4,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Vénus", "correct": true},
+        {"text": "Jupiter"},
+        {"text": "Saturne"},
+        {"text": "Neptune"},
+        {"text": "Mercure", "correct": true},
+        {"text": "Mars", "correct": true}
+      ]
     },
     {
       "id": "sn24",
       "text": "Lesquels de ces animaux sont des mammifères ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Le requin"
-        },
-        {
-          "text": "Le crocodile"
-        },
-        {
-          "text": "Le pingouin"
-        },
-        {
-          "text": "Le dauphin"
-        },
-        {
-          "text": "La chauve-souris"
-        },
-        {
-          "text": "L'ornithorynque"
-        }
-      ],
-      "correct": [
-        3,
-        4,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Le requin"},
+        {"text": "Le crocodile"},
+        {"text": "Le pingouin"},
+        {"text": "Le dauphin", "correct": true},
+        {"text": "La chauve-souris", "correct": true},
+        {"text": "L'ornithorynque", "correct": true}
+      ]
     },
     {
       "id": "sn25",
       "text": "Combien de planètes compte le système solaire ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "7"
-        },
-        {
-          "text": "9"
-        },
-        {
-          "text": "10"
-        },
-        {
-          "text": "8"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "7"},
+        {"text": "9"},
+        {"text": "10"},
+        {"text": "8", "correct": true}
+      ]
     },
     {
       "id": "sn26",
       "text": "Quel métal est liquide à température ambiante ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Le mercure"
-        },
-        {
-          "text": "Le fer"
-        },
-        {
-          "text": "Le cuivre"
-        },
-        {
-          "text": "Le plomb"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "Le mercure", "correct": true},
+        {"text": "Le fer"},
+        {"text": "Le cuivre"},
+        {"text": "Le plomb"}
+      ]
     },
     {
       "id": "sn27",
       "text": "Lesquelles de ces unités mesurent une énergie ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Le newton"
-        },
-        {
-          "text": "Le watt"
-        },
-        {
-          "text": "Le joule"
-        },
-        {
-          "text": "Le volt"
-        },
-        {
-          "text": "Le kilowattheure"
-        },
-        {
-          "text": "La calorie"
-        }
-      ],
-      "correct": [
-        2,
-        4,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Le newton"},
+        {"text": "Le watt"},
+        {"text": "Le joule", "correct": true},
+        {"text": "Le volt"},
+        {"text": "Le kilowattheure", "correct": true},
+        {"text": "La calorie", "correct": true}
+      ]
     },
     {
       "id": "sn28",
       "text": "Quel organe des plantes réalise surtout la photosynthèse ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Les feuilles"
-        },
-        {
-          "text": "Les racines"
-        },
-        {
-          "text": "Les fleurs"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 12
+        {"text": "Les feuilles", "correct": true},
+        {"text": "Les racines"},
+        {"text": "Les fleurs"}
+      ]
     },
     {
       "id": "sn29",
       "text": "Quelle est l'unité de la puissance électrique ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Le joule"
-        },
-        {
-          "text": "Le volt"
-        },
-        {
-          "text": "L'ampère"
-        },
-        {
-          "text": "Le watt"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Le joule"},
+        {"text": "Le volt"},
+        {"text": "L'ampère"},
+        {"text": "Le watt", "correct": true}
+      ]
     },
     {
       "id": "sn31",
       "text": "Qui a formulé la loi de la gravitation universelle ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Isaac Newton"
-        },
-        {
-          "text": "Albert Einstein"
-        },
-        {
-          "text": "Galilée"
-        },
-        {
-          "text": "Marie Curie"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "Isaac Newton", "correct": true},
+        {"text": "Albert Einstein"},
+        {"text": "Galilée"},
+        {"text": "Marie Curie"}
+      ]
     },
     {
       "id": "sn32",
       "text": "Que se passe-t-il quand on rapproche deux pôles nord de deux aimants ?",
+      "seconds": 17,
       "choices": [
-        {
-          "text": "Rien ne se passera"
-        },
-        {
-          "text": "Ils vont se repousser"
-        },
-        {
-          "text": "Ils vont s'attirer"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 17
+        {"text": "Rien ne se passera"},
+        {"text": "Ils vont se repousser", "correct": true},
+        {"text": "Ils vont s'attirer"}
+      ]
     },
     {
       "id": "sn33",
       "text": "Quel scientifique a découvert la pénicilline en 1928 ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Alexander Fleming"
-        },
-        {
-          "text": "Louis Pasteur"
-        },
-        {
-          "text": "Pierre Curie"
-        },
-        {
-          "text": "Robert Koch"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "Alexander Fleming", "correct": true},
+        {"text": "Louis Pasteur"},
+        {"text": "Pierre Curie"},
+        {"text": "Robert Koch"}
+      ]
     },
     {
       "id": "sn34",
       "text": "Lesquelles de ces roches sont sédimentaires ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Le granit"
-        },
-        {
-          "text": "Le calcaire"
-        },
-        {
-          "text": "Le grès"
-        },
-        {
-          "text": "Le marbre"
-        },
-        {
-          "text": "La craie"
-        },
-        {
-          "text": "Le basalte"
-        }
-      ],
-      "correct": [
-        1,
-        2,
-        4
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Le granit"},
+        {"text": "Le calcaire", "correct": true},
+        {"text": "Le grès", "correct": true},
+        {"text": "Le marbre"},
+        {"text": "La craie", "correct": true},
+        {"text": "Le basalte"}
+      ]
     },
     {
       "id": "sn35",
       "text": "Lesquels de ces matériaux conduisent bien l'électricité ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Le cuivre"
-        },
-        {
-          "text": "Le verre"
-        },
-        {
-          "text": "Le bois sec"
-        },
-        {
-          "text": "Le caoutchouc"
-        },
-        {
-          "text": "L'aluminium"
-        },
-        {
-          "text": "L'argent"
-        }
-      ],
-      "correct": [
-        0,
-        4,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Le cuivre", "correct": true},
+        {"text": "Le verre"},
+        {"text": "Le bois sec"},
+        {"text": "Le caoutchouc"},
+        {"text": "L'aluminium", "correct": true},
+        {"text": "L'argent", "correct": true}
+      ]
     },
     {
       "id": "sn36",
       "text": "Quelle est la plus petite unité du vivant ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Le tissu"
-        },
-        {
-          "text": "La cellule"
-        },
-        {
-          "text": "L'atome"
-        },
-        {
-          "text": "L'organe"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Le tissu"},
+        {"text": "La cellule", "correct": true},
+        {"text": "L'atome"},
+        {"text": "L'organe"}
+      ]
     },
     {
       "id": "sn37",
       "text": "Quel phénomène sépare la lumière blanche en arc-en-ciel quand elle traverse un prisme ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "La réflexion"
-        },
-        {
-          "text": "La diffraction"
-        },
-        {
-          "text": "La dispersion de la lumière"
-        },
-        {
-          "text": "L'absorption"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"text": "La réflexion"},
+        {"text": "La diffraction"},
+        {"text": "La dispersion de la lumière", "correct": true},
+        {"text": "L'absorption"}
+      ]
     },
     {
       "id": "sn39",
       "text": "Le son se propage dans le vide.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Faux"
-        },
-        {
-          "text": "Vrai"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Faux", "correct": true},
+        {"text": "Vrai"}
+      ]
     },
     {
       "id": "sn40",
       "text": "Quel est le gaz le plus abondant dans l'atmosphère ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "L'hélium"
-        },
-        {
-          "text": "L'hydrogène"
-        },
-        {
-          "text": "L'argon"
-        },
-        {
-          "text": "Le CO2"
-        },
-        {
-          "text": "L'oxygène"
-        },
-        {
-          "text": "L'azote"
-        }
-      ],
-      "correct": [
-        5
-      ],
-      "seconds": 20
+        {"text": "L'hélium"},
+        {"text": "L'hydrogène"},
+        {"text": "L'argon"},
+        {"text": "Le CO2"},
+        {"text": "L'oxygène"},
+        {"text": "L'azote", "correct": true}
+      ]
     },
     {
       "id": "sn41",
       "text": "Quel gaz la plante rejette-t-elle lors de la photosynthèse ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Le CO2"
-        },
-        {
-          "text": "L'hydrogène"
-        },
-        {
-          "text": "L'azote"
-        },
-        {
-          "text": "L'oxygène"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 20
+        {"text": "Le CO2"},
+        {"text": "L'hydrogène"},
+        {"text": "L'azote"},
+        {"text": "L'oxygène", "correct": true}
+      ]
     },
     {
       "id": "sn42",
       "text": "Lesquelles de ces particules se trouvent dans le noyau d'un atome ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Les protons"
-        },
-        {
-          "text": "Les photons"
-        },
-        {
-          "text": "Les électrons"
-        },
-        {
-          "text": "Les neutrons"
-        }
-      ],
-      "correct": [
-        0,
-        3
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Les protons", "correct": true},
+        {"text": "Les photons"},
+        {"text": "Les électrons"},
+        {"text": "Les neutrons", "correct": true}
+      ]
     },
     {
       "id": "sn43",
       "text": "Quelle forme a la molécule d'ADN ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Un cercle"
-        },
-        {
-          "text": "Une simple spirale"
-        },
-        {
-          "text": "Une double hélice"
-        },
-        {
-          "text": "Une étoile"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"text": "Un cercle"},
+        {"text": "Une simple spirale"},
+        {"text": "Une double hélice", "correct": true},
+        {"text": "Une étoile"}
+      ]
     },
     {
       "id": "sn44",
       "text": "Lesquels de ces scientifiques ont reçu un prix Nobel ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Galilée"
-        },
-        {
-          "text": "Isaac Newton"
-        },
-        {
-          "text": "Charles Darwin"
-        },
-        {
-          "text": "Niels Bohr"
-        },
-        {
-          "text": "Albert Einstein"
-        },
-        {
-          "text": "Marie Curie"
-        }
-      ],
-      "correct": [
-        3,
-        4,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Galilée"},
+        {"text": "Isaac Newton"},
+        {"text": "Charles Darwin"},
+        {"text": "Niels Bohr", "correct": true},
+        {"text": "Albert Einstein", "correct": true},
+        {"text": "Marie Curie", "correct": true}
+      ]
     },
     {
       "id": "sn45",
       "text": "Lesquels de ces êtres vivants fabriquent leur nourriture par photosynthèse ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "L'algue verte"
-        },
-        {
-          "text": "Le chêne"
-        },
-        {
-          "text": "Le champignon"
-        },
-        {
-          "text": "L'araignée"
-        },
-        {
-          "text": "L'escargot"
-        },
-        {
-          "text": "La fougère"
-        }
-      ],
-      "correct": [
-        0,
-        1,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "L'algue verte", "correct": true},
+        {"text": "Le chêne", "correct": true},
+        {"text": "Le champignon"},
+        {"text": "L'araignée"},
+        {"text": "L'escargot"},
+        {"text": "La fougère", "correct": true}
+      ]
     },
     {
       "id": "sn46",
       "text": "Quelle est l'unité de la fréquence ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Le hertz"
-        },
-        {
-          "text": "Le newton"
-        },
-        {
-          "text": "Le pascal"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 12
+        {"text": "Le hertz", "correct": true},
+        {"text": "Le newton"},
+        {"text": "Le pascal"}
+      ]
     },
     {
       "id": "sn47",
       "text": "Comment appelle-t-on le passage de l'état solide à l'état liquide ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "La fusion"
-        },
-        {
-          "text": "La condensation"
-        },
-        {
-          "text": "La sublimation"
-        },
-        {
-          "text": "La solidification"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "La fusion", "correct": true},
+        {"text": "La condensation"},
+        {"text": "La sublimation"},
+        {"text": "La solidification"}
+      ]
     },
     {
       "id": "sn48",
       "text": "Lesquelles de ces énergies sont renouvelables ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Le gaz naturel"
-        },
-        {
-          "text": "L'énergie éolienne"
-        },
-        {
-          "text": "Le charbon"
-        },
-        {
-          "text": "L'énergie hydraulique"
-        },
-        {
-          "text": "L'énergie solaire"
-        },
-        {
-          "text": "Le pétrole"
-        }
-      ],
-      "correct": [
-        1,
-        3,
-        4
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Le gaz naturel"},
+        {"text": "L'énergie éolienne", "correct": true},
+        {"text": "Le charbon"},
+        {"text": "L'énergie hydraulique", "correct": true},
+        {"text": "L'énergie solaire", "correct": true},
+        {"text": "Le pétrole"}
+      ]
     },
     {
       "id": "sn49",
       "text": "Quel savant a élaboré la théorie de la relativité ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Max Planck"
-        },
-        {
-          "text": "Isaac Newton"
-        },
-        {
-          "text": "Albert Einstein"
-        },
-        {
-          "text": "Niels Bohr"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "Max Planck"},
+        {"text": "Isaac Newton"},
+        {"text": "Albert Einstein", "correct": true},
+        {"text": "Niels Bohr"}
+      ]
     },
     {
       "id": "sn50",
       "text": "Lesquels de ces gaz contribuent à l'effet de serre ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "L'hélium"
-        },
-        {
-          "text": "Le méthane"
-        },
-        {
-          "text": "La vapeur d'eau"
-        },
-        {
-          "text": "Le néon"
-        },
-        {
-          "text": "L'argon"
-        },
-        {
-          "text": "Le dioxyde de carbone"
-        }
-      ],
-      "correct": [
-        1,
-        2,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "L'hélium"},
+        {"text": "Le méthane", "correct": true},
+        {"text": "La vapeur d'eau", "correct": true},
+        {"text": "Le néon"},
+        {"text": "L'argon"},
+        {"text": "Le dioxyde de carbone", "correct": true}
+      ]
     },
     {
       "id": "sn51",
       "text": "Quelle est la formule chimique du dioxyde de carbone ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "H2O"
-        },
-        {
-          "text": "CH4"
-        },
-        {
-          "text": "CO"
-        },
-        {
-          "text": "CO2"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 20
+        {"text": "H2O"},
+        {"text": "CH4"},
+        {"text": "CO"},
+        {"text": "CO2", "correct": true}
+      ]
     },
     {
       "id": "sn52",
       "text": "Comment s'appelle la galaxie qui contient notre Système solaire ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Le Sombrero"
-        },
-        {
-          "text": "Andromède"
-        },
-        {
-          "text": "La Voie lactée"
-        },
-        {
-          "text": "Le Grand Nuage"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "Le Sombrero"},
+        {"text": "Andromède"},
+        {"text": "La Voie lactée", "correct": true},
+        {"text": "Le Grand Nuage"}
+      ]
     },
     {
       "id": "sn53",
       "text": "Comment s'appelle la roche en fusion qui s'écoule d'un volcan en éruption ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "La pierre ponce"
-        },
-        {
-          "text": "Le magma"
-        },
-        {
-          "text": "La lave"
-        },
-        {
-          "text": "La cendre"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"text": "La pierre ponce"},
+        {"text": "Le magma"},
+        {"text": "La lave", "correct": true},
+        {"text": "La cendre"}
+      ]
     },
     {
       "id": "sn54",
       "text": "Quelle est la vitesse de la lumière dans le vide, environ ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "3 000 km/s"
-        },
-        {
-          "text": "30 000 km/s"
-        },
-        {
-          "text": "300 000 km/h"
-        },
-        {
-          "text": "300 000 km/s"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "3 000 km/s"},
+        {"text": "30 000 km/s"},
+        {"text": "300 000 km/h"},
+        {"text": "300 000 km/s", "correct": true}
+      ]
     },
     {
       "id": "sn55",
       "text": "Lesquels de ces animaux sont des insectes ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "L'escargot"
-        },
-        {
-          "text": "La libellule"
-        },
-        {
-          "text": "La coccinelle"
-        },
-        {
-          "text": "Le scorpion"
-        },
-        {
-          "text": "La fourmi"
-        },
-        {
-          "text": "L'araignée"
-        }
-      ],
-      "correct": [
-        1,
-        2,
-        4
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "L'escargot"},
+        {"text": "La libellule", "correct": true},
+        {"text": "La coccinelle", "correct": true},
+        {"text": "Le scorpion"},
+        {"text": "La fourmi", "correct": true},
+        {"text": "L'araignée"}
+      ]
     },
     {
       "id": "sn56",
       "text": "Un litre correspond à un décimètre cube.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
     },
     {
       "id": "sn58",
       "text": "Quel est l'os le plus long du corps humain ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "La clavicule"
-        },
-        {
-          "text": "Le fémur"
-        },
-        {
-          "text": "Le tibia"
-        },
-        {
-          "text": "Le péroné"
-        },
-        {
-          "text": "Le radius"
-        },
-        {
-          "text": "L'humérus"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
+        {"text": "La clavicule"},
+        {"text": "Le fémur", "correct": true},
+        {"text": "Le tibia"},
+        {"text": "Le péroné"},
+        {"text": "Le radius"},
+        {"text": "L'humérus"}
+      ]
     },
     {
       "id": "sn59",
       "text": "Quel est le pH d'une solution neutre à 25 °C ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "0"
-        },
-        {
-          "text": "7"
-        },
-        {
-          "text": "10"
-        },
-        {
-          "text": "14"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "0"},
+        {"text": "7", "correct": true},
+        {"text": "10"},
+        {"text": "14"}
+      ]
     },
     {
       "id": "sn60",
       "text": "Lesquels de ces organes font partie de l'appareil digestif ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Le cœur"
-        },
-        {
-          "text": "Le poumon"
-        },
-        {
-          "text": "L'œsophage"
-        },
-        {
-          "text": "L'intestin grêle"
-        },
-        {
-          "text": "Le rein"
-        },
-        {
-          "text": "L'estomac"
-        }
-      ],
-      "correct": [
-        2,
-        3,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Le cœur"},
+        {"text": "Le poumon"},
+        {"text": "L'œsophage", "correct": true},
+        {"text": "L'intestin grêle", "correct": true},
+        {"text": "Le rein"},
+        {"text": "L'estomac", "correct": true}
+      ]
     },
     {
       "id": "sn61",
       "text": "Quel élément a pour numéro atomique 1 ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "L'hélium"
-        },
-        {
-          "text": "L'oxygène"
-        },
-        {
-          "text": "Le carbone"
-        },
-        {
-          "text": "L'hydrogène"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "L'hélium"},
+        {"text": "L'oxygène"},
+        {"text": "Le carbone"},
+        {"text": "L'hydrogène", "correct": true}
+      ]
     },
     {
       "id": "sn62",
       "text": "Qui a mis au point le vaccin contre la rage en 1885 ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Louis Pasteur"
-        },
-        {
-          "text": "Edward Jenner"
-        },
-        {
-          "text": "Alexander Fleming"
-        },
-        {
-          "text": "Robert Koch"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "Louis Pasteur", "correct": true},
+        {"text": "Edward Jenner"},
+        {"text": "Alexander Fleming"},
+        {"text": "Robert Koch"}
+      ]
     },
     {
       "id": "sn63",
       "text": "Lesquelles de ces unités sont des unités de base du Système international ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Le litre"
-        },
-        {
-          "text": "Le kilogramme"
-        },
-        {
-          "text": "Le degré Celsius"
-        },
-        {
-          "text": "La seconde"
-        },
-        {
-          "text": "Le newton"
-        },
-        {
-          "text": "Le mètre"
-        }
-      ],
-      "correct": [
-        1,
-        3,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Le litre"},
+        {"text": "Le kilogramme", "correct": true},
+        {"text": "Le degré Celsius"},
+        {"text": "La seconde", "correct": true},
+        {"text": "Le newton"},
+        {"text": "Le mètre", "correct": true}
+      ]
     },
     {
       "id": "sn64",
       "text": "Quelle couche de l'atmosphère contient la plupart des nuages ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "La troposphère"
-        },
-        {
-          "text": "L'exosphère"
-        },
-        {
-          "text": "La stratosphère"
-        },
-        {
-          "text": "La mésosphère"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "La troposphère", "correct": true},
+        {"text": "L'exosphère"},
+        {"text": "La stratosphère"},
+        {"text": "La mésosphère"}
+      ]
     },
     {
       "id": "sn65",
       "text": "Marie Curie a reçu des prix Nobel dans deux disciplines différentes.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
     },
     {
       "id": "sn67",
       "text": "Quelle particule porte une charge électrique négative ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Le positon"
-        },
-        {
-          "text": "L'électron"
-        },
-        {
-          "text": "Le proton"
-        },
-        {
-          "text": "Le neutron"
-        },
-        {
-          "text": "Le noyau"
-        },
-        {
-          "text": "Le photon"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
+        {"text": "Le positon"},
+        {"text": "L'électron", "correct": true},
+        {"text": "Le proton"},
+        {"text": "Le neutron"},
+        {"text": "Le noyau"},
+        {"text": "Le photon"}
+      ]
     },
     {
       "id": "sn69",
       "text": "Qui a découvert la radioactivité en 1896 ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Pierre Curie"
-        },
-        {
-          "text": "Ernest Rutherford"
-        },
-        {
-          "text": "Henri Becquerel"
-        },
-        {
-          "text": "Marie Curie"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "Pierre Curie"},
+        {"text": "Ernest Rutherford"},
+        {"text": "Henri Becquerel", "correct": true},
+        {"text": "Marie Curie"}
+      ]
     },
     {
       "id": "sn70",
       "text": "Lesquelles de ces couleurs font partie des sept de l'arc-en-ciel ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "L'orange"
-        },
-        {
-          "text": "L'indigo"
-        },
-        {
-          "text": "Le gris"
-        },
-        {
-          "text": "Le violet"
-        },
-        {
-          "text": "Le rose"
-        },
-        {
-          "text": "Le marron"
-        }
-      ],
-      "correct": [
-        0,
-        1,
-        3
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "L'orange", "correct": true},
+        {"text": "L'indigo", "correct": true},
+        {"text": "Le gris"},
+        {"text": "Le violet", "correct": true},
+        {"text": "Le rose"},
+        {"text": "Le marron"}
+      ]
     },
     {
       "id": "sn71",
       "text": "Quelle échelle sert à mesurer la dureté des minéraux ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "L'échelle de Beaufort"
-        },
-        {
-          "text": "L'échelle de Celsius"
-        },
-        {
-          "text": "L'échelle de Richter"
-        },
-        {
-          "text": "L'échelle de Mohs"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "L'échelle de Beaufort"},
+        {"text": "L'échelle de Celsius"},
+        {"text": "L'échelle de Richter"},
+        {"text": "L'échelle de Mohs", "correct": true}
+      ]
     },
     {
       "id": "sn73",
       "text": "Quelle famille de roches naît du refroidissement du magma ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Les roches magmatiques"
-        },
-        {
-          "text": "Les roches calcaires"
-        },
-        {
-          "text": "Les roches métamorphiques"
-        },
-        {
-          "text": "Les roches sédimentaires"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "Les roches magmatiques", "correct": true},
+        {"text": "Les roches calcaires"},
+        {"text": "Les roches métamorphiques"},
+        {"text": "Les roches sédimentaires"}
+      ]
     },
     {
       "id": "sn74",
       "text": "Lesquels de ces astres sont des satellites naturels ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "La Lune"
-        },
-        {
-          "text": "Vénus"
-        },
-        {
-          "text": "Io"
-        },
-        {
-          "text": "Sirius"
-        },
-        {
-          "text": "Titan"
-        },
-        {
-          "text": "La comète de Halley"
-        }
-      ],
-      "correct": [
-        0,
-        2,
-        4
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "La Lune", "correct": true},
+        {"text": "Vénus"},
+        {"text": "Io", "correct": true},
+        {"text": "Sirius"},
+        {"text": "Titan", "correct": true},
+        {"text": "La comète de Halley"}
+      ]
     },
     {
       "id": "sn75",
       "text": "Quelle est l'unité de la quantité de matière ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Le gramme"
-        },
-        {
-          "text": "Le kelvin"
-        },
-        {
-          "text": "Le candela"
-        },
-        {
-          "text": "La mole"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Le gramme"},
+        {"text": "Le kelvin"},
+        {"text": "Le candela"},
+        {"text": "La mole", "correct": true}
+      ]
+    },
+    {
+      "id": "sn76",
+      "text": "Le diamant est le matériau naturel le plus dur.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
+    },
+    {
+      "id": "sn77",
+      "text": "Les champignons sont des végétaux.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai"},
+        {"text": "Faux", "correct": true}
+      ]
+    },
+    {
+      "id": "sn78",
+      "text": "Un virus est une cellule vivante.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai"},
+        {"text": "Faux", "correct": true}
+      ]
+    },
+    {
+      "id": "sn79",
+      "text": "On mesure les séismes avec un sismographe.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
+    },
+    {
+      "id": "sn80",
+      "text": "Le fer est attiré par un aimant.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
+    },
+    {
+      "id": "sn81",
+      "text": "La couche d'ozone protège la Terre d'une partie des rayons ultraviolets.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
+    },
+    {
+      "id": "sn82",
+      "text": "Quels chercheurs ont décrit la structure de l'ADN en 1953 ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Pasteur et Curie"},
+        {"text": "Mendel et Darwin"},
+        {"text": "Fleming et Salk"},
+        {"text": "Watson et Crick", "correct": true}
+      ]
+    },
+    {
+      "id": "sn83",
+      "text": "Qui a proposé la théorie de l'évolution par sélection naturelle ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Gregor Mendel"},
+        {"text": "Louis Pasteur"},
+        {"text": "Charles Darwin", "correct": true},
+        {"text": "Jean-Baptiste Lamarck"}
+      ]
+    },
+    {
+      "id": "sn84",
+      "text": "Qui est considéré comme le père de la génétique, grâce à ses pois ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Charles Darwin"},
+        {"text": "Gregor Mendel", "correct": true},
+        {"text": "Louis Pasteur"},
+        {"text": "Carl von Linné"}
+      ]
+    },
+    {
+      "id": "sn85",
+      "text": "Qui a inventé la pile électrique en 1800 ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Alessandro Volta", "correct": true},
+        {"text": "Thomas Edison"},
+        {"text": "Nikola Tesla"},
+        {"text": "Michael Faraday"}
+      ]
+    },
+    {
+      "id": "sn86",
+      "text": "Quel savant grec aurait crié « Eurêka ! » dans son bain ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Euclide"},
+        {"text": "Pythagore"},
+        {"text": "Thalès"},
+        {"text": "Archimède", "correct": true}
+      ]
+    },
+    {
+      "id": "sn87",
+      "text": "Quelle est l'unité de la tension électrique ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "L'ampère"},
+        {"text": "L'ohm"},
+        {"text": "Le volt", "correct": true},
+        {"text": "Le watt"}
+      ]
+    },
+    {
+      "id": "sn88",
+      "text": "Quelle est l'unité de la résistance électrique ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Le volt"},
+        {"text": "L'ohm", "correct": true},
+        {"text": "Le watt"},
+        {"text": "Le farad"}
+      ]
+    },
+    {
+      "id": "sn89",
+      "text": "Quelle est l'unité de la pression dans le Système international ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Le pascal", "correct": true},
+        {"text": "Le newton"},
+        {"text": "Le joule"},
+        {"text": "Le bar"}
+      ]
+    },
+    {
+      "id": "sn90",
+      "text": "Quel est le symbole chimique du sodium ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "So"},
+        {"text": "S"},
+        {"text": "N"},
+        {"text": "Na", "correct": true}
+      ]
+    },
+    {
+      "id": "sn91",
+      "text": "Quelle est la formule chimique du sel de table ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "KCl"},
+        {"text": "CaCO3"},
+        {"text": "NaCl", "correct": true},
+        {"text": "NaOH"}
+      ]
+    },
+    {
+      "id": "sn92",
+      "text": "Quel type de roche est le marbre ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Une roche volcanique"},
+        {"text": "Une roche métamorphique", "correct": true},
+        {"text": "Une roche sédimentaire"},
+        {"text": "Une roche magmatique"}
+      ]
+    },
+    {
+      "id": "sn93",
+      "text": "Quel organe de la plante absorbe l'eau du sol ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Les racines", "correct": true},
+        {"text": "Les feuilles"},
+        {"text": "La tige"},
+        {"text": "Les fleurs"}
+      ]
+    },
+    {
+      "id": "sn94",
+      "text": "Comment s'appelle le pigment vert des plantes ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "La mélanine"},
+        {"text": "L'hémoglobine"},
+        {"text": "La kératine"},
+        {"text": "La chlorophylle", "correct": true}
+      ]
+    },
+    {
+      "id": "sn95",
+      "text": "Comment appelle-t-on un animal qui mange des plantes et de la viande ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Un carnivore"},
+        {"text": "Un herbivore"},
+        {"text": "Un omnivore", "correct": true},
+        {"text": "Un insectivore"}
+      ]
+    },
+    {
+      "id": "sn96",
+      "text": "Quelle science étudie les fossiles ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "L'entomologie"},
+        {"text": "La paléontologie", "correct": true},
+        {"text": "La géologie"},
+        {"text": "L'ornithologie"}
+      ]
+    },
+    {
+      "id": "sn97",
+      "text": "Qu'est-ce qui provoque les marées ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "L'attraction de la Lune", "correct": true},
+        {"text": "Les vents"},
+        {"text": "Les courants"},
+        {"text": "La rotation du Soleil"}
+      ]
+    },
+    {
+      "id": "sn98",
+      "text": "Comment s'appelle l'échelle qui mesure la magnitude d'un séisme ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "L'échelle de Beaufort"},
+        {"text": "L'échelle de Mohs"},
+        {"text": "L'échelle de Kelvin"},
+        {"text": "L'échelle de Richter", "correct": true}
+      ]
+    },
+    {
+      "id": "sn99",
+      "text": "Quel instrument mesure la pression atmosphérique ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Un thermomètre"},
+        {"text": "Un anémomètre"},
+        {"text": "Un baromètre", "correct": true},
+        {"text": "Un hygromètre"}
+      ]
+    },
+    {
+      "id": "sn100",
+      "text": "Qui a créé le tableau périodique des éléments en 1869 ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Antoine Lavoisier"},
+        {"text": "Dmitri Mendeleïev", "correct": true},
+        {"text": "Marie Curie"},
+        {"text": "John Dalton"}
+      ]
+    },
+    {
+      "id": "sn101",
+      "text": "Lesquels sont des états de la matière ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Sonore"},
+        {"text": "Électrique"},
+        {"text": "Solide", "correct": true},
+        {"text": "Magnétique"},
+        {"text": "Liquide", "correct": true},
+        {"text": "Gazeux", "correct": true}
+      ]
+    },
+    {
+      "id": "sn102",
+      "text": "Lesquels sont des halogènes ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Le fluor", "correct": true},
+        {"text": "Le sodium"},
+        {"text": "Le néon"},
+        {"text": "Le chlore", "correct": true},
+        {"text": "L'azote"},
+        {"text": "L'iode", "correct": true}
+      ]
+    },
+    {
+      "id": "sn103",
+      "text": "Lesquels sont des organes d'une plante ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "La racine", "correct": true},
+        {"text": "La plume"},
+        {"text": "La tige", "correct": true},
+        {"text": "La feuille", "correct": true},
+        {"text": "La nageoire"},
+        {"text": "La branchie"}
+      ]
+    },
+    {
+      "id": "sn104",
+      "text": "Lesquels sont des invertébrés ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "La salamandre"},
+        {"text": "L'escargot", "correct": true},
+        {"text": "L'étoile de mer", "correct": true},
+        {"text": "Le requin"},
+        {"text": "La méduse", "correct": true},
+        {"text": "La grenouille"}
+      ]
+    },
+    {
+      "id": "sn105",
+      "text": "Lesquelles sont des couches de l'atmosphère ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "L'hydrosphère"},
+        {"text": "La lithosphère"},
+        {"text": "La thermosphère", "correct": true},
+        {"text": "La stratosphère", "correct": true},
+        {"text": "La mésosphère", "correct": true},
+        {"text": "La biosphère"}
+      ]
+    },
+    {
+      "id": "sn106",
+      "text": "Lesquels sont des scientifiques français ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Antoine Lavoisier", "correct": true},
+        {"text": "Charles Darwin"},
+        {"text": "Galilée"},
+        {"text": "Henri Becquerel", "correct": true},
+        {"text": "Louis Pasteur", "correct": true},
+        {"text": "Isaac Newton"}
+      ]
+    },
+    {
+      "id": "sn107",
+      "text": "Lesquels sont des phénomènes météorologiques ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Le séisme"},
+        {"text": "L'éruption"},
+        {"text": "Le tsunami"},
+        {"text": "La grêle", "correct": true},
+        {"text": "Le brouillard", "correct": true},
+        {"text": "L'orage", "correct": true}
+      ]
+    },
+    {
+      "id": "sn108",
+      "text": "Lesquelles sont des sources d'énergie fossile ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Le pétrole", "correct": true},
+        {"text": "L'éolien"},
+        {"text": "La géothermie"},
+        {"text": "Le solaire"},
+        {"text": "Le charbon", "correct": true},
+        {"text": "Le gaz naturel", "correct": true}
+      ]
     }
   ]
 }

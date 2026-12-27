@@ -8,1494 +8,1102 @@
     {
       "id": "es01",
       "text": "Que sont les étoiles filantes ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Des débris qui brûlent"
-        },
-        {
-          "text": "Des étoiles qui tombent"
-        },
-        {
-          "text": "Des satellites en panne"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 12
+        {"text": "Des débris qui brûlent", "correct": true},
+        {"text": "Des étoiles qui tombent"},
+        {"text": "Des satellites en panne"}
+      ]
     },
     {
       "id": "es02",
       "text": "Où se trouve la principale ceinture d'astéroïdes ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Entre Mars et Jupiter"
-        },
-        {
-          "text": "Entre Vénus et la Terre"
-        },
-        {
-          "text": "Au-delà de Neptune"
-        },
-        {
-          "text": "Entre la Terre et Mars"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "Entre Mars et Jupiter", "correct": true},
+        {"text": "Entre Vénus et la Terre"},
+        {"text": "Au-delà de Neptune"},
+        {"text": "Entre la Terre et Mars"}
+      ]
     },
     {
       "id": "es03",
       "text": "Quelle planète montre cette image ?",
       "image": "/quiz/espace/es03.png",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Mars"
-        },
-        {
-          "text": "Jupiter"
-        },
-        {
-          "text": "Saturne"
-        },
-        {
-          "text": "Neptune"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 25
+        {"text": "Mars"},
+        {"text": "Jupiter", "correct": true},
+        {"text": "Saturne"},
+        {"text": "Neptune"}
+      ]
     },
     {
       "id": "es04",
       "text": "Saturne est la seule planète à avoir des anneaux.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 10
+        {"text": "Vrai"},
+        {"text": "Faux", "correct": true}
+      ]
     },
     {
       "id": "es05",
       "text": "Lesquelles sont vraies à propos de Mars ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Elle a deux petites lunes"
-        },
-        {
-          "text": "Elle est plus près du Soleil"
-        },
-        {
-          "text": "On l'appelle planète rouge"
-        },
-        {
-          "text": "Elle a de grands anneaux"
-        }
-      ],
-      "correct": [
-        0,
-        2
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Elle a deux petites lunes", "correct": true},
+        {"text": "Elle est plus près du Soleil"},
+        {"text": "On l'appelle planète rouge", "correct": true},
+        {"text": "Elle a de grands anneaux"}
+      ]
     },
     {
       "id": "es06",
       "text": "Qui a été le premier Français dans l'espace, en 1982 ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Patrick Baudry"
-        },
-        {
-          "text": "Thomas Pesquet"
-        },
-        {
-          "text": "Claudie Haigneré"
-        },
-        {
-          "text": "Jean-Loup Chrétien"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Patrick Baudry"},
+        {"text": "Thomas Pesquet"},
+        {"text": "Claudie Haigneré"},
+        {"text": "Jean-Loup Chrétien", "correct": true}
+      ]
     },
     {
       "id": "es07",
       "text": "Combien de temps la Terre met-elle pour faire le tour du Soleil ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Environ 24 heures"
-        },
-        {
-          "text": "Environ 365 jours"
-        },
-        {
-          "text": "Environ 30 jours"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 12
+        {"text": "Environ 24 heures"},
+        {"text": "Environ 365 jours", "correct": true},
+        {"text": "Environ 30 jours"}
+      ]
     },
     {
       "id": "es08",
       "text": "Quelle constellation est aussi surnommée la Casserole ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Cassiopée"
-        },
-        {
-          "text": "La Grande Ourse"
-        },
-        {
-          "text": "Orion"
-        },
-        {
-          "text": "Le Lion"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
+        {"text": "Cassiopée"},
+        {"text": "La Grande Ourse", "correct": true},
+        {"text": "Orion"},
+        {"text": "Le Lion"}
+      ]
     },
     {
       "id": "es09",
       "text": "Qui a posé le premier le pied sur la Lune ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Youri Gagarine"
-        },
-        {
-          "text": "Buzz Aldrin"
-        },
-        {
-          "text": "Neil Armstrong"
-        },
-        {
-          "text": "Michael Collins"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "Youri Gagarine"},
+        {"text": "Buzz Aldrin"},
+        {"text": "Neil Armstrong", "correct": true},
+        {"text": "Michael Collins"}
+      ]
     },
     {
       "id": "es10",
       "text": "Lesquelles ont des anneaux ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Mercure"
-        },
-        {
-          "text": "Neptune"
-        },
-        {
-          "text": "Mars"
-        },
-        {
-          "text": "Vénus"
-        },
-        {
-          "text": "Saturne"
-        },
-        {
-          "text": "Uranus"
-        }
-      ],
-      "correct": [
-        1,
-        4,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Mercure"},
+        {"text": "Neptune", "correct": true},
+        {"text": "Mars"},
+        {"text": "Vénus"},
+        {"text": "Saturne", "correct": true},
+        {"text": "Uranus", "correct": true}
+      ]
     },
     {
       "id": "es11",
       "text": "Sur quelle planète se trouve le volcan Olympus Mons ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Jupiter"
-        },
-        {
-          "text": "Mercure"
-        },
-        {
-          "text": "Mars"
-        },
-        {
-          "text": "Vénus"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "Jupiter"},
+        {"text": "Mercure"},
+        {"text": "Mars", "correct": true},
+        {"text": "Vénus"}
+      ]
     },
     {
       "id": "es13",
       "text": "Quelle planète est surnommée la « planète rouge » ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Jupiter"
-        },
-        {
-          "text": "Mercure"
-        },
-        {
-          "text": "Mars"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 12
+        {"text": "Jupiter"},
+        {"text": "Mercure"},
+        {"text": "Mars", "correct": true}
+      ]
     },
     {
       "id": "es15",
       "text": "Dans l'espace vide, le son ne se propage pas.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
     },
     {
       "id": "es16",
       "text": "Quel objet cosmique cette image de 2019 montre-t-elle pour la première fois ?",
       "image": "/quiz/espace/es16.jpg",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Une nébuleuse"
-        },
-        {
-          "text": "Un trou noir"
-        },
-        {
-          "text": "Une comète"
-        },
-        {
-          "text": "Une éclipse"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
+        {"text": "Une nébuleuse"},
+        {"text": "Un trou noir", "correct": true},
+        {"text": "Une comète"},
+        {"text": "Une éclipse"}
+      ]
     },
     {
       "id": "es17",
       "text": "Lesquels sont des étoiles ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Mars"
-        },
-        {
-          "text": "Le Soleil"
-        },
-        {
-          "text": "Vénus"
-        },
-        {
-          "text": "Bételgeuse"
-        },
-        {
-          "text": "Sirius"
-        },
-        {
-          "text": "La Lune"
-        }
-      ],
-      "correct": [
-        1,
-        3,
-        4
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Mars"},
+        {"text": "Le Soleil", "correct": true},
+        {"text": "Vénus"},
+        {"text": "Bételgeuse", "correct": true},
+        {"text": "Sirius", "correct": true},
+        {"text": "La Lune"}
+      ]
     },
     {
       "id": "es18",
       "text": "Quel est le sigle de l'Agence spatiale européenne ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "ESA"
-        },
-        {
-          "text": "NASA"
-        },
-        {
-          "text": "ISRO"
-        },
-        {
-          "text": "JAXA"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "ESA", "correct": true},
+        {"text": "NASA"},
+        {"text": "ISRO"},
+        {"text": "JAXA"}
+      ]
     },
     {
       "id": "es19",
       "text": "Comment s'appelle la force qui nous retient au sol ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "L'inertie"
-        },
-        {
-          "text": "Le magnétisme"
-        },
-        {
-          "text": "La gravité"
-        },
-        {
-          "text": "La friction"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "L'inertie"},
+        {"text": "Le magnétisme"},
+        {"text": "La gravité", "correct": true},
+        {"text": "La friction"}
+      ]
     },
     {
       "id": "es20",
       "text": "Quelle est l'étoile la plus proche de la Terre ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Sirius"
-        },
-        {
-          "text": "L'étoile Polaire"
-        },
-        {
-          "text": "Proxima du Centaure"
-        },
-        {
-          "text": "Le Soleil"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Sirius"},
+        {"text": "L'étoile Polaire"},
+        {"text": "Proxima du Centaure"},
+        {"text": "Le Soleil", "correct": true}
+      ]
     },
     {
       "id": "es21",
       "text": "Que représente ce dessin ?",
       "image": "/quiz/espace/es21.jpg",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Une comète"
-        },
-        {
-          "text": "Une supernova"
-        },
-        {
-          "text": "Une planète"
-        },
-        {
-          "text": "Un satellite"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
+        {"text": "Une comète", "correct": true},
+        {"text": "Une supernova"},
+        {"text": "Une planète"},
+        {"text": "Un satellite"}
+      ]
     },
     {
       "id": "es22",
       "text": "Lesquels sont des satellites naturels ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Phobos"
-        },
-        {
-          "text": "Spoutnik"
-        },
-        {
-          "text": "Ganymède"
-        },
-        {
-          "text": "Sirius"
-        },
-        {
-          "text": "Hubble"
-        },
-        {
-          "text": "Titan"
-        }
-      ],
-      "correct": [
-        0,
-        2,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Phobos", "correct": true},
+        {"text": "Spoutnik"},
+        {"text": "Ganymède", "correct": true},
+        {"text": "Sirius"},
+        {"text": "Hubble"},
+        {"text": "Titan", "correct": true}
+      ]
     },
     {
       "id": "es23",
       "text": "Dans quel territoire français se trouve le port spatial de Kourou ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "La Corse"
-        },
-        {
-          "text": "La Guyane"
-        },
-        {
-          "text": "La Martinique"
-        },
-        {
-          "text": "La Réunion"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "La Corse"},
+        {"text": "La Guyane", "correct": true},
+        {"text": "La Martinique"},
+        {"text": "La Réunion"}
+      ]
     },
     {
       "id": "es24",
       "text": "Quelle constellation en forme de W est visible dans le ciel de l'hémisphère nord ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Le Scorpion"
-        },
-        {
-          "text": "Orion"
-        },
-        {
-          "text": "La Grande Ourse"
-        },
-        {
-          "text": "Cassiopée"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 20
+        {"text": "Le Scorpion"},
+        {"text": "Orion"},
+        {"text": "La Grande Ourse"},
+        {"text": "Cassiopée", "correct": true}
+      ]
     },
     {
       "id": "es25",
       "text": "Qu'est-ce qu'une année-lumière ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Une distance"
-        },
-        {
-          "text": "Une vitesse"
-        },
-        {
-          "text": "Une durée"
-        },
-        {
-          "text": "Une masse"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "Une distance", "correct": true},
+        {"text": "Une vitesse"},
+        {"text": "Une durée"},
+        {"text": "Une masse"}
+      ]
     },
     {
       "id": "es26",
       "text": "Combien de temps la lumière du Soleil met-elle pour atteindre la Terre ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Environ 8 heures"
-        },
-        {
-          "text": "Environ 8 minutes"
-        },
-        {
-          "text": "Environ 1 seconde"
-        },
-        {
-          "text": "Environ 8 jours"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Environ 8 heures"},
+        {"text": "Environ 8 minutes", "correct": true},
+        {"text": "Environ 1 seconde"},
+        {"text": "Environ 8 jours"}
+      ]
     },
     {
       "id": "es27",
       "text": "Lesquels sont des agences spatiales ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "ESA"
-        },
-        {
-          "text": "UNESCO"
-        },
-        {
-          "text": "OMS"
-        },
-        {
-          "text": "NASA"
-        },
-        {
-          "text": "CERN"
-        },
-        {
-          "text": "CNES"
-        }
-      ],
-      "correct": [
-        0,
-        3,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "ESA", "correct": true},
+        {"text": "UNESCO"},
+        {"text": "OMS"},
+        {"text": "NASA", "correct": true},
+        {"text": "CERN"},
+        {"text": "CNES", "correct": true}
+      ]
     },
     {
       "id": "es30",
       "text": "Quelle est la planète la plus chaude ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Mercure"
-        },
-        {
-          "text": "Mars"
-        },
-        {
-          "text": "Vénus"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 12
+        {"text": "Mercure"},
+        {"text": "Mars"},
+        {"text": "Vénus", "correct": true}
+      ]
     },
     {
       "id": "es31",
       "text": "Le Soleil est une étoile.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
     },
     {
       "id": "es32",
       "text": "Quelle planète explorent les rovers Curiosity et Perseverance ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Vénus"
-        },
-        {
-          "text": "Mars"
-        },
-        {
-          "text": "Jupiter"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 12
+        {"text": "Vénus"},
+        {"text": "Mars", "correct": true},
+        {"text": "Jupiter"}
+      ]
     },
     {
       "id": "es33",
       "text": "Qui a été le premier humain dans l'espace, en 1961 ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Buzz Aldrin"
-        },
-        {
-          "text": "Alan Shepard"
-        },
-        {
-          "text": "Youri Gagarine"
-        },
-        {
-          "text": "Neil Armstrong"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "Buzz Aldrin"},
+        {"text": "Alan Shepard"},
+        {"text": "Youri Gagarine", "correct": true},
+        {"text": "Neil Armstrong"}
+      ]
     },
     {
       "id": "es34",
       "text": "Lesquelles sont des planètes du système solaire ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Sirius"
-        },
-        {
-          "text": "Neptune"
-        },
-        {
-          "text": "Mars"
-        },
-        {
-          "text": "Phobos"
-        },
-        {
-          "text": "Titan"
-        },
-        {
-          "text": "Vénus"
-        }
-      ],
-      "correct": [
-        1,
-        2,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Sirius"},
+        {"text": "Neptune", "correct": true},
+        {"text": "Mars", "correct": true},
+        {"text": "Phobos"},
+        {"text": "Titan"},
+        {"text": "Vénus", "correct": true}
+      ]
     },
     {
       "id": "es35",
       "text": "Quelle planète, la septième à partir du Soleil, tourne couchée sur le côté ?",
+      "seconds": 17,
       "choices": [
-        {
-          "text": "Neptune"
-        },
-        {
-          "text": "Uranus"
-        },
-        {
-          "text": "Saturne"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 17
+        {"text": "Neptune"},
+        {"text": "Uranus", "correct": true},
+        {"text": "Saturne"}
+      ]
     },
     {
       "id": "es36",
       "text": "Quelle est la planète la plus proche du Soleil ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Mercure"
-        },
-        {
-          "text": "Vénus"
-        },
-        {
-          "text": "La Terre"
-        },
-        {
-          "text": "Mars"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "Mercure", "correct": true},
+        {"text": "Vénus"},
+        {"text": "La Terre"},
+        {"text": "Mars"}
+      ]
     },
     {
       "id": "es37",
       "text": "Neptune est la planète la plus éloignée du Soleil.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
     },
     {
       "id": "es38",
       "text": "Quelle est l'étoile la plus brillante de notre ciel nocturne ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Vega"
-        },
-        {
-          "text": "Sirius"
-        },
-        {
-          "text": "L'étoile Polaire"
-        },
-        {
-          "text": "Bételgeuse"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Vega"},
+        {"text": "Sirius", "correct": true},
+        {"text": "L'étoile Polaire"},
+        {"text": "Bételgeuse"}
+      ]
     },
     {
       "id": "es39",
       "text": "Quelle est la plus grosse planète du système solaire ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Neptune"
-        },
-        {
-          "text": "Saturne"
-        },
-        {
-          "text": "La Terre"
-        },
-        {
-          "text": "Jupiter"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Neptune"},
+        {"text": "Saturne"},
+        {"text": "La Terre"},
+        {"text": "Jupiter", "correct": true}
+      ]
     },
     {
       "id": "es41",
       "text": "Lesquelles de ces missions ont emmené des humains dans l'espace ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Vostok 1"
-        },
-        {
-          "text": "Philae"
-        },
-        {
-          "text": "Apollo 11"
-        },
-        {
-          "text": "Spoutnik 1"
-        }
-      ],
-      "correct": [
-        0,
-        2
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Vostok 1", "correct": true},
+        {"text": "Philae"},
+        {"text": "Apollo 11", "correct": true},
+        {"text": "Spoutnik 1"}
+      ]
     },
     {
       "id": "es42",
       "text": "Quel animal a été envoyé en orbite en 1957 à bord de Spoutnik 2 ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Félicette, une chatte"
-        },
-        {
-          "text": "Laïka, une chienne"
-        },
-        {
-          "text": "Ham, un chimpanzé"
-        },
-        {
-          "text": "Belka, une lapine"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Félicette, une chatte"},
+        {"text": "Laïka, une chienne", "correct": true},
+        {"text": "Ham, un chimpanzé"},
+        {"text": "Belka, une lapine"}
+      ]
     },
     {
       "id": "es43",
       "text": "Que se passe-t-il quand la Terre se place entre le Soleil et la Lune ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Une éclipse de Lune"
-        },
-        {
-          "text": "Une éclipse de Soleil"
-        },
-        {
-          "text": "Une comète"
-        },
-        {
-          "text": "Une nouvelle Lune"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
+        {"text": "Une éclipse de Lune", "correct": true},
+        {"text": "Une éclipse de Soleil"},
+        {"text": "Une comète"},
+        {"text": "Une nouvelle Lune"}
+      ]
     },
     {
       "id": "es44",
       "text": "Comment s'appelle le robot européen posé sur une comète en 2014 ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Curiosity"
-        },
-        {
-          "text": "Huygens"
-        },
-        {
-          "text": "Philae"
-        },
-        {
-          "text": "Spoutnik"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "Curiosity"},
+        {"text": "Huygens"},
+        {"text": "Philae", "correct": true},
+        {"text": "Spoutnik"}
+      ]
     },
     {
       "id": "es45",
       "text": "Quelle planète possède la Grande Tache rouge ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Saturne"
-        },
-        {
-          "text": "Neptune"
-        },
-        {
-          "text": "Mars"
-        },
-        {
-          "text": "Jupiter"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Saturne"},
+        {"text": "Neptune"},
+        {"text": "Mars"},
+        {"text": "Jupiter", "correct": true}
+      ]
     },
     {
       "id": "es47",
       "text": "Lesquelles de ces affirmations sur la Lune sont vraies ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Elle tourne autour de la Terre"
-        },
-        {
-          "text": "Elle est faite de gaz"
-        },
-        {
-          "text": "Elle produit sa propre lumière"
-        },
-        {
-          "text": "Elle reflète le Soleil"
-        }
-      ],
-      "correct": [
-        0,
-        3
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Elle tourne autour de la Terre", "correct": true},
+        {"text": "Elle est faite de gaz"},
+        {"text": "Elle produit sa propre lumière"},
+        {"text": "Elle reflète le Soleil", "correct": true}
+      ]
     },
     {
       "id": "es49",
       "text": "En quelle année l'humain a-t-il marché sur la Lune ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "1975"
-        },
-        {
-          "text": "1969"
-        },
-        {
-          "text": "1959"
-        },
-        {
-          "text": "1981"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "1975"},
+        {"text": "1969", "correct": true},
+        {"text": "1959"},
+        {"text": "1981"}
+      ]
     },
     {
       "id": "es50",
       "text": "La Terre tourne sur elle-même en environ un jour.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
     },
     {
       "id": "es51",
       "text": "Quel télescope spatial a été lancé en 1990 ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Planck"
-        },
-        {
-          "text": "Kepler"
-        },
-        {
-          "text": "Hubble"
-        },
-        {
-          "text": "James Webb"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "Planck"},
+        {"text": "Kepler"},
+        {"text": "Hubble", "correct": true},
+        {"text": "James Webb"}
+      ]
     },
     {
       "id": "es52",
       "text": "Quelle est la plus grosse planète du système solaire ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Saturne"
-        },
-        {
-          "text": "Mars"
-        },
-        {
-          "text": "Vénus"
-        },
-        {
-          "text": "Jupiter"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 20
+        {"text": "Saturne"},
+        {"text": "Mars"},
+        {"text": "Vénus"},
+        {"text": "Jupiter", "correct": true}
+      ]
     },
     {
       "id": "es53",
       "text": "Comment appelle-t-on un astronaute chinois ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Un spationaute"
-        },
-        {
-          "text": "Un taïkonaute"
-        },
-        {
-          "text": "Un pilote lunaire"
-        },
-        {
-          "text": "Un cosmonaute"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Un spationaute"},
+        {"text": "Un taïkonaute", "correct": true},
+        {"text": "Un pilote lunaire"},
+        {"text": "Un cosmonaute"}
+      ]
     },
     {
       "id": "es54",
       "text": "Lesquelles sont des planètes géantes ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Mars"
-        },
-        {
-          "text": "Vénus"
-        },
-        {
-          "text": "Jupiter"
-        },
-        {
-          "text": "Neptune"
-        }
-      ],
-      "correct": [
-        2,
-        3
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Mars"},
+        {"text": "Vénus"},
+        {"text": "Jupiter", "correct": true},
+        {"text": "Neptune", "correct": true}
+      ]
     },
     {
       "id": "es55",
       "text": "Comment s'appelle le premier satellite artificiel (1957) ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Spoutnik 1"
-        },
-        {
-          "text": "Hubble"
-        },
-        {
-          "text": "Apollo 1"
-        },
-        {
-          "text": "Explorer 1"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "Spoutnik 1", "correct": true},
+        {"text": "Hubble"},
+        {"text": "Apollo 1"},
+        {"text": "Explorer 1"}
+      ]
     },
     {
       "id": "es56",
       "text": "Qu'est-ce qu'une supernova ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Une pluie de météorites"
-        },
-        {
-          "text": "La naissance d'une planète"
-        },
-        {
-          "text": "L'explosion d'une étoile"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 12
+        {"text": "Une pluie de météorites"},
+        {"text": "La naissance d'une planète"},
+        {"text": "L'explosion d'une étoile", "correct": true}
+      ]
     },
     {
       "id": "es57",
       "text": "Quelle planète est photographiée ici ?",
       "image": "/quiz/espace/es57.jpg",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Jupiter"
-        },
-        {
-          "text": "Mars"
-        },
-        {
-          "text": "Uranus"
-        },
-        {
-          "text": "Saturne"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 20
+        {"text": "Jupiter"},
+        {"text": "Mars"},
+        {"text": "Uranus"},
+        {"text": "Saturne", "correct": true}
+      ]
     },
     {
       "id": "es58",
       "text": "Qui a été la première femme dans l'espace, en 1963 ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Sally Ride"
-        },
-        {
-          "text": "Claudie Haigneré"
-        },
-        {
-          "text": "Valentina Terechkova"
-        },
-        {
-          "text": "Christa McAuliffe"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "Sally Ride"},
+        {"text": "Claudie Haigneré"},
+        {"text": "Valentina Terechkova", "correct": true},
+        {"text": "Christa McAuliffe"}
+      ]
     },
     {
       "id": "es59",
       "text": "Quelle direction indique à peu près l'étoile Polaire ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Le nord"
-        },
-        {
-          "text": "L'est"
-        },
-        {
-          "text": "Le sud"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 12
+        {"text": "Le nord", "correct": true},
+        {"text": "L'est"},
+        {"text": "Le sud"}
+      ]
     },
     {
       "id": "es60",
       "text": "Lesquelles sont des planètes rocheuses (telluriques) ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Mars"
-        },
-        {
-          "text": "La Terre"
-        },
-        {
-          "text": "Jupiter"
-        },
-        {
-          "text": "Mercure"
-        },
-        {
-          "text": "Uranus"
-        },
-        {
-          "text": "Saturne"
-        }
-      ],
-      "correct": [
-        0,
-        1,
-        3
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Mars", "correct": true},
+        {"text": "La Terre", "correct": true},
+        {"text": "Jupiter"},
+        {"text": "Mercure", "correct": true},
+        {"text": "Uranus"},
+        {"text": "Saturne"}
+      ]
     },
     {
       "id": "es61",
       "text": "Que se passe-t-il quand la Lune se place entre le Soleil et la Terre ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "La pleine Lune"
-        },
-        {
-          "text": "Le changement de saison"
-        },
-        {
-          "text": "Une éclipse de Soleil"
-        },
-        {
-          "text": "Une éclipse de Lune"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"text": "La pleine Lune"},
+        {"text": "Le changement de saison"},
+        {"text": "Une éclipse de Soleil", "correct": true},
+        {"text": "Une éclipse de Lune"}
+      ]
     },
     {
       "id": "es62",
       "text": "Vénus est la planète la plus proche du Soleil.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 10
+        {"text": "Vrai"},
+        {"text": "Faux", "correct": true}
+      ]
     },
     {
       "id": "es63",
       "text": "Qu'est-ce qu'une comète ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Glace et poussière agglomérées"
-        },
-        {
-          "text": "Une étoile morte"
-        },
-        {
-          "text": "Un satellite artificiel"
-        },
-        {
-          "text": "Un morceau de Soleil"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "Glace et poussière agglomérées", "correct": true},
+        {"text": "Une étoile morte"},
+        {"text": "Un satellite artificiel"},
+        {"text": "Un morceau de Soleil"}
+      ]
     },
     {
       "id": "es64",
       "text": "Quelle planète, la deuxième à partir du Soleil, est la plus chaude du système solaire ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Mercure"
-        },
-        {
-          "text": "Vénus"
-        },
-        {
-          "text": "Mars"
-        },
-        {
-          "text": "La Terre"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
+        {"text": "Mercure"},
+        {"text": "Vénus", "correct": true},
+        {"text": "Mars"},
+        {"text": "La Terre"}
+      ]
     },
     {
       "id": "es66",
       "text": "De quoi sont faits surtout les anneaux de Saturne ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "De gaz"
-        },
-        {
-          "text": "De métal"
-        },
-        {
-          "text": "De lave"
-        },
-        {
-          "text": "De glace"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "De gaz"},
+        {"text": "De métal"},
+        {"text": "De lave"},
+        {"text": "De glace", "correct": true}
+      ]
     },
     {
       "id": "es67",
       "text": "Combien de planètes compte le système solaire ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "10"
-        },
-        {
-          "text": "8"
-        },
-        {
-          "text": "6"
-        },
-        {
-          "text": "9"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "10"},
+        {"text": "8", "correct": true},
+        {"text": "6"},
+        {"text": "9"}
+      ]
     },
     {
       "id": "es68",
       "text": "Lesquels ont marché sur la Lune ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Neil Armstrong"
-        },
-        {
-          "text": "Valentina Terechkova"
-        },
-        {
-          "text": "Buzz Aldrin"
-        },
-        {
-          "text": "Youri Gagarine"
-        },
-        {
-          "text": "Thomas Pesquet"
-        },
-        {
-          "text": "Eugene Cernan"
-        }
-      ],
-      "correct": [
-        0,
-        2,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Neil Armstrong", "correct": true},
+        {"text": "Valentina Terechkova"},
+        {"text": "Buzz Aldrin", "correct": true},
+        {"text": "Youri Gagarine"},
+        {"text": "Thomas Pesquet"},
+        {"text": "Eugene Cernan", "correct": true}
+      ]
     },
     {
       "id": "es69",
       "text": "Quelle planète tourne « couchée » sur le côté ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Mercure"
-        },
-        {
-          "text": "Jupiter"
-        },
-        {
-          "text": "Mars"
-        },
-        {
-          "text": "Uranus"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Mercure"},
+        {"text": "Jupiter"},
+        {"text": "Mars"},
+        {"text": "Uranus", "correct": true}
+      ]
     },
     {
       "id": "es70",
       "text": "Quelle constellation célèbre est reconnaissable à sa ceinture de trois étoiles ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Orion"
-        },
-        {
-          "text": "Le Cygne"
-        },
-        {
-          "text": "Cassiopée"
-        },
-        {
-          "text": "La Grande Ourse"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
+        {"text": "Orion", "correct": true},
+        {"text": "Le Cygne"},
+        {"text": "Cassiopée"},
+        {"text": "La Grande Ourse"}
+      ]
     },
     {
       "id": "es71",
       "text": "Quel gaz est le plus abondant dans le Soleil ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "L'azote"
-        },
-        {
-          "text": "L'oxygène"
-        },
-        {
-          "text": "L'hydrogène"
-        },
-        {
-          "text": "Le carbone"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "L'azote"},
+        {"text": "L'oxygène"},
+        {"text": "L'hydrogène", "correct": true},
+        {"text": "Le carbone"}
+      ]
     },
     {
       "id": "es72",
       "text": "La Lune est plus grosse que la Terre.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 10
+        {"text": "Vrai"},
+        {"text": "Faux", "correct": true}
+      ]
     },
     {
       "id": "es74",
       "text": "Qu'est-ce qui provoque les saisons sur Terre ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Les taches solaires"
-        },
-        {
-          "text": "La distance Terre-Soleil"
-        },
-        {
-          "text": "L'inclinaison de la Terre"
-        },
-        {
-          "text": "Les phases de la Lune"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "Les taches solaires"},
+        {"text": "La distance Terre-Soleil"},
+        {"text": "L'inclinaison de la Terre", "correct": true},
+        {"text": "Les phases de la Lune"}
+      ]
     },
     {
       "id": "es75",
       "text": "Lesquelles sont des constellations ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Cassiopée"
-        },
-        {
-          "text": "Titan"
-        },
-        {
-          "text": "La Grande Ourse"
-        },
-        {
-          "text": "Sirius"
-        },
-        {
-          "text": "Hubble"
-        },
-        {
-          "text": "Orion"
-        }
-      ],
-      "correct": [
-        0,
-        2,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Cassiopée", "correct": true},
+        {"text": "Titan"},
+        {"text": "La Grande Ourse", "correct": true},
+        {"text": "Sirius"},
+        {"text": "Hubble"},
+        {"text": "Orion", "correct": true}
+      ]
     },
     {
       "id": "es76",
       "text": "Comment s'appelle notre galaxie ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Sirius"
-        },
-        {
-          "text": "La Voie lactée"
-        },
-        {
-          "text": "Orion"
-        },
-        {
-          "text": "Andromède"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Sirius"},
+        {"text": "La Voie lactée", "correct": true},
+        {"text": "Orion"},
+        {"text": "Andromède"}
+      ]
+    },
+    {
+      "id": "es77",
+      "text": "Pluton est classée planète naine depuis 2006.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
+    },
+    {
+      "id": "es78",
+      "text": "Sur Vénus, un jour dure plus longtemps qu'une année.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
+    },
+    {
+      "id": "es79",
+      "text": "Mars est plus proche du Soleil que la Terre.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai"},
+        {"text": "Faux", "correct": true}
+      ]
+    },
+    {
+      "id": "es80",
+      "text": "Le télescope James Webb observe surtout en infrarouge.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
+    },
+    {
+      "id": "es81",
+      "text": "Titan est une lune de Saturne.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
+    },
+    {
+      "id": "es82",
+      "text": "La Lune possède une atmosphère épaisse.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai"},
+        {"text": "Faux", "correct": true}
+      ]
+    },
+    {
+      "id": "es83",
+      "text": "Quelle est la plus grande lune de Jupiter ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Io"},
+        {"text": "Europe"},
+        {"text": "Callisto"},
+        {"text": "Ganymède", "correct": true}
+      ]
+    },
+    {
+      "id": "es84",
+      "text": "Quelle lune de Saturne possède une atmosphère épaisse ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Encelade"},
+        {"text": "Mimas"},
+        {"text": "Titan", "correct": true},
+        {"text": "Rhéa"}
+      ]
+    },
+    {
+      "id": "es85",
+      "text": "Quelle galaxie spirale est la plus proche de la Voie lactée ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Le Triangle"},
+        {"text": "Andromède", "correct": true},
+        {"text": "Le Tourbillon"},
+        {"text": "Le Sombrero"}
+      ]
+    },
+    {
+      "id": "es86",
+      "text": "Quel télescope spatial a été lancé fin 2021 ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "James Webb", "correct": true},
+        {"text": "Hubble"},
+        {"text": "Kepler"},
+        {"text": "Spitzer"}
+      ]
+    },
+    {
+      "id": "es87",
+      "text": "Quelles sondes lancées en 1977 explorent les confins du système solaire ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Pioneer 10 et 11"},
+        {"text": "Mariner 4 et 5"},
+        {"text": "Viking 1 et 2"},
+        {"text": "Voyager 1 et 2", "correct": true}
+      ]
+    },
+    {
+      "id": "es88",
+      "text": "Quelle mission lunaire a connu l'explosion d'un réservoir en 1970 ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Apollo 11"},
+        {"text": "Apollo 12"},
+        {"text": "Apollo 13", "correct": true},
+        {"text": "Apollo 17"}
+      ]
+    },
+    {
+      "id": "es89",
+      "text": "Quel nom porte la fusée européenne lancée depuis Kourou ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Soyouz"},
+        {"text": "Ariane", "correct": true},
+        {"text": "Atlas"},
+        {"text": "Vega-Falcon"}
+      ]
+    },
+    {
+      "id": "es90",
+      "text": "Quel est le nom de la station orbitale occupée en permanence depuis 2000 ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "L'ISS", "correct": true},
+        {"text": "Mir"},
+        {"text": "Skylab"},
+        {"text": "Tiangong"}
+      ]
+    },
+    {
+      "id": "es91",
+      "text": "Quel savant a observé les quatre grandes lunes de Jupiter en 1610 ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Kepler"},
+        {"text": "Newton"},
+        {"text": "Copernic"},
+        {"text": "Galilée", "correct": true}
+      ]
+    },
+    {
+      "id": "es92",
+      "text": "Quel astronome a proposé le modèle héliocentrique ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Ptolémée"},
+        {"text": "Tycho Brahe"},
+        {"text": "Copernic", "correct": true},
+        {"text": "Aristote"}
+      ]
+    },
+    {
+      "id": "es93",
+      "text": "Quelle sonde a survolé Pluton en 2015 ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Voyager 2"},
+        {"text": "New Horizons", "correct": true},
+        {"text": "Cassini"},
+        {"text": "Juno"}
+      ]
+    },
+    {
+      "id": "es94",
+      "text": "Quel petit hélicoptère a volé sur Mars en 2021 ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Ingenuity", "correct": true},
+        {"text": "Perseverance"},
+        {"text": "Curiosity"},
+        {"text": "Opportunity"}
+      ]
+    },
+    {
+      "id": "es95",
+      "text": "Comment appelle-t-on le point de l'orbite le plus proche du Soleil ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "L'aphélie"},
+        {"text": "L'apogée"},
+        {"text": "Le périgée"},
+        {"text": "Le périhélie", "correct": true}
+      ]
+    },
+    {
+      "id": "es96",
+      "text": "Quelle est l'étoile la plus proche du Soleil ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Sirius"},
+        {"text": "Bételgeuse"},
+        {"text": "Proxima du Centaure", "correct": true},
+        {"text": "Rigel"}
+      ]
+    },
+    {
+      "id": "es97",
+      "text": "Qui est le deuxième homme à avoir marché sur la Lune ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Michael Collins"},
+        {"text": "Buzz Aldrin", "correct": true},
+        {"text": "Pete Conrad"},
+        {"text": "Alan Shepard"}
+      ]
+    },
+    {
+      "id": "es98",
+      "text": "Quel astronaute français a séjourné dans l'ISS en 2021 ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Thomas Pesquet", "correct": true},
+        {"text": "Jean-François Clervoy"},
+        {"text": "Claudie Haigneré"},
+        {"text": "Léopold Eyharts"}
+      ]
+    },
+    {
+      "id": "es99",
+      "text": "Où se situe la ceinture de Kuiper ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Entre Mars et Jupiter"},
+        {"text": "Autour de la Terre"},
+        {"text": "Près du Soleil"},
+        {"text": "Au-delà de Neptune", "correct": true}
+      ]
+    },
+    {
+      "id": "es100",
+      "text": "Quelle planète est surnommée la « planète bleue » ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Neptune"},
+        {"text": "Uranus"},
+        {"text": "La Terre", "correct": true},
+        {"text": "Vénus"}
+      ]
+    },
+    {
+      "id": "es101",
+      "text": "Quelle unité sert à mesurer la distance Terre-Soleil ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Le parsec"},
+        {"text": "L'unité astronomique", "correct": true},
+        {"text": "L'année-lumière"},
+        {"text": "Le kilomètre"}
+      ]
+    },
+    {
+      "id": "es102",
+      "text": "Qu'est-ce qui est à l'origine des aurores boréales ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Des particules solaires", "correct": true},
+        {"text": "Des éclairs"},
+        {"text": "Le reflet de la Lune"},
+        {"text": "Des comètes"}
+      ]
+    },
+    {
+      "id": "es103",
+      "text": "Lesquelles sont des planètes naines ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Mercure"},
+        {"text": "Pluton", "correct": true},
+        {"text": "Mars"},
+        {"text": "Neptune"},
+        {"text": "Éris", "correct": true},
+        {"text": "Cérès", "correct": true}
+      ]
+    },
+    {
+      "id": "es104",
+      "text": "Lesquelles sont des lunes de Jupiter ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Phobos"},
+        {"text": "Triton"},
+        {"text": "Titan"},
+        {"text": "Europe", "correct": true},
+        {"text": "Callisto", "correct": true},
+        {"text": "Io", "correct": true}
+      ]
+    },
+    {
+      "id": "es105",
+      "text": "Lesquelles sont des galaxies ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Orion"},
+        {"text": "La Voie lactée", "correct": true},
+        {"text": "Andromède", "correct": true},
+        {"text": "Sirius"},
+        {"text": "Cassiopée"},
+        {"text": "Le Triangle", "correct": true}
+      ]
+    },
+    {
+      "id": "es106",
+      "text": "Lesquels sont des lanceurs spatiaux ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Philae"},
+        {"text": "Falcon 9", "correct": true},
+        {"text": "Saturn V", "correct": true},
+        {"text": "Hubble"},
+        {"text": "Ariane 5", "correct": true},
+        {"text": "Curiosity"}
+      ]
+    },
+    {
+      "id": "es107",
+      "text": "Lesquels sont des rovers martiens ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Opportunity", "correct": true},
+        {"text": "Voyager"},
+        {"text": "Hubble"},
+        {"text": "Curiosity", "correct": true},
+        {"text": "Perseverance", "correct": true},
+        {"text": "Philae"}
+      ]
+    },
+    {
+      "id": "es108",
+      "text": "Lesquels sont des termes liés aux trous noirs ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "L'aphélie"},
+        {"text": "Le disque d'accrétion", "correct": true},
+        {"text": "L'horizon des événements", "correct": true},
+        {"text": "L'équinoxe"},
+        {"text": "La singularité", "correct": true},
+        {"text": "La ceinture de Kuiper"}
+      ]
+    },
+    {
+      "id": "es109",
+      "text": "Lesquelles sont des constellations du zodiaque ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Cassiopée"},
+        {"text": "La Grande Ourse"},
+        {"text": "Orion"},
+        {"text": "Le Lion", "correct": true},
+        {"text": "Le Bélier", "correct": true},
+        {"text": "La Balance", "correct": true}
+      ]
     }
   ]
 }

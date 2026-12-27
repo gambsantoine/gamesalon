@@ -13,6 +13,7 @@ import {
 import { lookupAudioToken, upcomingSources, type AudioSource, type BlindState } from "@salon/game-blindtest";
 import { AudioError, AudioRelay, type AudioRelayOptions } from "./audio.js";
 import { YoutubeLibrary } from "./ytlibrary.js";
+import { prefetchMusic } from "./prefetch.js";
 import { resolveYoutube, youtubeId, ytdlpVersion, YtError } from "./devyt.js";
 import { Devices } from "./devices.js";
 import { RateLimiter } from "./ratelimit.js";
@@ -72,6 +73,11 @@ export function createApp(opts: AppOptions) {
   // Bibliothèque musicale locale (sources `youtube`) : <MUSIC_DIR> ou <DATA_DIR>/music ; yt-dlp ne sert que pour ce qui y manque.
   const musicDir = process.env.MUSIC_DIR ?? join(process.env.DATA_DIR ?? "data", "music");
   const library = new YoutubeLibrary({ musicDir, binDir: join(dirname(musicDir), "bin") });
+  // Préchargement des morceaux en arrière-plan (SALON_PREFETCH=1) : le serveur reste utilisable pendant ce temps.
+  if (process.env.SALON_PREFETCH === "1") {
+    const filler = new YoutubeLibrary({ musicDir, binDir: join(dirname(musicDir), "bin"), mode: "download" });
+    void prefetchMusic(filler, [], (m) => console.log(`[musique] ${m}`)).catch((e) => console.warn(`[musique] préchargement interrompu : ${(e as Error).message}`));
+  }
   const relay = new AudioRelay({ now: () => (opts.clock ?? { now: () => Date.now() }).now(), youtube: library, ...opts.audio, audioDir });
   const audioLimit = new RateLimiter(120, 10);
   const devices = new Devices(opts.dbPath);
@@ -438,10 +444,16 @@ export function createApp(opts: AppOptions) {
     const pid = c.playerId;
     const needPlayer = () => { if (c.role !== "player" || !pid) throw new RoomError("forbidden", "Réservé aux joueurs"); return pid; };
     switch (msg.t) {
+      case "profile": {
+        const who = needPlayer();
+        rooms.setProfile(roomId, who, msg.pseudo, msg.avatar);
+        if (c.deviceId) devices.setProfile(c.deviceId, msg.pseudo.trim(), msg.avatar);
+        break;
+      }
       case "host.claim": rooms.claimHost(roomId, needPlayer()); break;
       case "host.transfer": rooms.transferHost(roomId, needPlayer(), msg.to); break;
       case "host.select": rooms.selectGame(roomId, needPlayer(), msg.game); break;
-      case "host.choosing": rooms.setChoosing(roomId, needPlayer(), msg.step, msg.theme); break;
+      case "host.choosing": rooms.setChoosing(roomId, needPlayer(), msg.step, msg.theme, { game: msg.game, q: msg.q, more: msg.more, opts: msg.opts }); break;
       case "emoji": {
         // Réaction : liste fermée (validée par zod), limitée par joueur, affichée sur l'écran principal.
         const who = needPlayer();

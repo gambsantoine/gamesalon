@@ -8,1595 +8,1113 @@
     {
       "id": "an01",
       "text": "Le mot « manga » désigne une bande dessinée japonaise.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
     },
     {
       "id": "an02",
       "text": "Comment appelle-t-on l'auteur d'un manga ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Un cosplayeur"
-        },
-        {
-          "text": "Un sensei"
-        },
-        {
-          "text": "Un mangaka"
-        },
-        {
-          "text": "Un otaku"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "Un cosplayeur"},
+        {"text": "Un sensei"},
+        {"text": "Un mangaka", "correct": true},
+        {"text": "Un otaku"}
+      ]
     },
     {
       "id": "an03",
       "text": "Comment s'appelle ce portique, très présent dans la culture japonaise ?",
       "image": "/quiz/animes/an03.jpg",
+      "seconds": 17,
       "choices": [
-        {
-          "text": "Une pagode"
-        },
-        {
-          "text": "Un dojo"
-        },
-        {
-          "text": "Un torii"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 17
+        {"text": "Une pagode"},
+        {"text": "Un dojo"},
+        {"text": "Un torii", "correct": true}
+      ]
     },
     {
       "id": "an04",
       "text": "Lesquels de ces mots désignent un public visé par un manga ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Mecha"
-        },
-        {
-          "text": "Isekai"
-        },
-        {
-          "text": "Shonen"
-        },
-        {
-          "text": "Slice of life"
-        },
-        {
-          "text": "Shojo"
-        },
-        {
-          "text": "Seinen"
-        }
-      ],
-      "correct": [
-        2,
-        4,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Mecha"},
+        {"text": "Isekai"},
+        {"text": "Shonen", "correct": true},
+        {"text": "Slice of life"},
+        {"text": "Shojo", "correct": true},
+        {"text": "Seinen", "correct": true}
+      ]
     },
     {
       "id": "an05",
       "text": "À quel public s'adresse traditionnellement un manga « shojo » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Aux adultes uniquement"
-        },
-        {
-          "text": "Aux tout-petits"
-        },
-        {
-          "text": "Aux jeunes filles"
-        },
-        {
-          "text": "Aux jeunes garçons"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "Aux adultes uniquement"},
+        {"text": "Aux tout-petits"},
+        {"text": "Aux jeunes filles", "correct": true},
+        {"text": "Aux jeunes garçons"}
+      ]
     },
     {
       "id": "an06",
       "text": "Quel auteur est surnommé « le dieu du manga » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Eiichiro Oda"
-        },
-        {
-          "text": "Osamu Tezuka"
-        },
-        {
-          "text": "Hayao Miyazaki"
-        },
-        {
-          "text": "Akira Toriyama"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Eiichiro Oda"},
+        {"text": "Osamu Tezuka", "correct": true},
+        {"text": "Hayao Miyazaki"},
+        {"text": "Akira Toriyama"}
+      ]
     },
     {
       "id": "an07",
       "text": "Quel studio a produit « Le Voyage de Chihiro » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Madhouse"
-        },
-        {
-          "text": "Toei Animation"
-        },
-        {
-          "text": "Sunrise"
-        },
-        {
-          "text": "Studio Ghibli"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Madhouse"},
+        {"text": "Toei Animation"},
+        {"text": "Sunrise"},
+        {"text": "Studio Ghibli", "correct": true}
+      ]
     },
     {
       "id": "an08",
       "text": "Quel art japonais consiste à plier du papier, sans colle ni ciseaux ?",
       "image": "/quiz/animes/an08.jpg",
+      "seconds": 17,
       "choices": [
-        {
-          "text": "L'ikebana"
-        },
-        {
-          "text": "Le bonsaï"
-        },
-        {
-          "text": "L'origami"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 17
+        {"text": "L'ikebana"},
+        {"text": "Le bonsaï"},
+        {"text": "L'origami", "correct": true}
+      ]
     },
     {
       "id": "an09",
       "text": "« Dragon Ball » a été créé par Eiichiro Oda.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 10
+        {"text": "Vrai"},
+        {"text": "Faux", "correct": true}
+      ]
     },
     {
       "id": "an10",
       "text": "Quel manga raconte l'histoire de Luffy, un pirate au corps élastique ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Bleach"
-        },
-        {
-          "text": "One Piece"
-        },
-        {
-          "text": "Hunter x Hunter"
-        },
-        {
-          "text": "Fullmetal Alchemist"
-        },
-        {
-          "text": "Naruto"
-        },
-        {
-          "text": "Fairy Tail"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
+        {"text": "Bleach"},
+        {"text": "One Piece", "correct": true},
+        {"text": "Hunter x Hunter"},
+        {"text": "Fullmetal Alchemist"},
+        {"text": "Naruto"},
+        {"text": "Fairy Tail"}
+      ]
     },
     {
       "id": "an11",
       "text": "Lesquels de ces films ont été réalisés par Hayao Miyazaki ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Princesse Mononoké"
-        },
-        {
-          "text": "Le Château ambulant"
-        },
-        {
-          "text": "Your Name"
-        },
-        {
-          "text": "Le Tombeau des lucioles"
-        },
-        {
-          "text": "Les Enfants loups"
-        },
-        {
-          "text": "Mon voisin Totoro"
-        }
-      ],
-      "correct": [
-        0,
-        1,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Princesse Mononoké", "correct": true},
+        {"text": "Le Château ambulant", "correct": true},
+        {"text": "Your Name"},
+        {"text": "Le Tombeau des lucioles"},
+        {"text": "Les Enfants loups"},
+        {"text": "Mon voisin Totoro", "correct": true}
+      ]
     },
     {
       "id": "an12",
       "text": "Que désigne le mot « otaku » en France ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Un cuisinier de sushis"
-        },
-        {
-          "text": "Un fan de manga et d'anime"
-        },
-        {
-          "text": "Un maître d'arts martiaux"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 12
+        {"text": "Un cuisinier de sushis"},
+        {"text": "Un fan de manga et d'anime", "correct": true},
+        {"text": "Un maître d'arts martiaux"}
+      ]
     },
     {
       "id": "an13",
       "text": "Dans quel sens lit-on un manga japonais traditionnel ?",
+      "seconds": 17,
       "choices": [
-        {
-          "text": "De droite à gauche"
-        },
-        {
-          "text": "De bas en haut"
-        },
-        {
-          "text": "De gauche à droite"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 17
+        {"text": "De droite à gauche", "correct": true},
+        {"text": "De bas en haut"},
+        {"text": "De gauche à droite"}
+      ]
     },
     {
       "id": "an14",
       "text": "Lesquels de ces mangas sont des shonen ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Sailor Moon"
-        },
-        {
-          "text": "Dragon Ball"
-        },
-        {
-          "text": "Naruto"
-        },
-        {
-          "text": "Bleach"
-        },
-        {
-          "text": "Fruits Basket"
-        },
-        {
-          "text": "Candy Candy"
-        }
-      ],
-      "correct": [
-        1,
-        2,
-        3
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Sailor Moon"},
+        {"text": "Dragon Ball", "correct": true},
+        {"text": "Naruto", "correct": true},
+        {"text": "Bleach", "correct": true},
+        {"text": "Fruits Basket"},
+        {"text": "Candy Candy"}
+      ]
     },
     {
       "id": "an15",
       "text": "Dans quelle ville se trouve Akihabara, haut lieu de la culture otaku ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Osaka"
-        },
-        {
-          "text": "Tokyo"
-        },
-        {
-          "text": "Kyoto"
-        },
-        {
-          "text": "Hiroshima"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Osaka"},
+        {"text": "Tokyo", "correct": true},
+        {"text": "Kyoto"},
+        {"text": "Hiroshima"}
+      ]
     },
     {
       "id": "an16",
       "text": "Que signifie la veine en croix qui apparaît sur le front d'un personnage de manga ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "La colère"
-        },
-        {
-          "text": "La fatigue"
-        },
-        {
-          "text": "La peur"
-        },
-        {
-          "text": "La joie"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
+        {"text": "La colère", "correct": true},
+        {"text": "La fatigue"},
+        {"text": "La peur"},
+        {"text": "La joie"}
+      ]
     },
     {
       "id": "an17",
       "text": "Comment appelle-t-on les fans qui se déguisent en personnages ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Des cosplayeurs"
-        },
-        {
-          "text": "Des doubleurs"
-        },
-        {
-          "text": "Des mangakas"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 12
+        {"text": "Des cosplayeurs", "correct": true},
+        {"text": "Des doubleurs"},
+        {"text": "Des mangakas"}
+      ]
     },
     {
       "id": "an18",
       "text": "Dans quel manga un lycéen trouve-t-il un cahier qui donne la mort ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Death Note"
-        },
-        {
-          "text": "Bleach"
-        },
-        {
-          "text": "Black Clover"
-        },
-        {
-          "text": "Tokyo Ghoul"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "Death Note", "correct": true},
+        {"text": "Bleach"},
+        {"text": "Black Clover"},
+        {"text": "Tokyo Ghoul"}
+      ]
     },
     {
       "id": "an20",
       "text": "Quel studio a produit « Dragon Ball », « One Piece » et « Sailor Moon » ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Kyoto Animation"
-        },
-        {
-          "text": "Toei Animation"
-        },
-        {
-          "text": "Studio Ghibli"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 12
+        {"text": "Kyoto Animation"},
+        {"text": "Toei Animation", "correct": true},
+        {"text": "Studio Ghibli"}
+      ]
     },
     {
       "id": "an21",
       "text": "Le manga « Naruto » a été créé par Masashi Kishimoto.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
     },
     {
       "id": "an22",
       "text": "Que signifie le mot japonais « kawaii » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Courageux"
-        },
-        {
-          "text": "Mignon"
-        },
-        {
-          "text": "Effrayant"
-        },
-        {
-          "text": "Rapide"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Courageux"},
+        {"text": "Mignon", "correct": true},
+        {"text": "Effrayant"},
+        {"text": "Rapide"}
+      ]
     },
     {
       "id": "an23",
       "text": "Comment s'appelle cette étoile de lancer associée aux ninjas ?",
       "image": "/quiz/animes/an23.jpg",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Un nunchaku"
-        },
-        {
-          "text": "Un katana"
-        },
-        {
-          "text": "Un kunai"
-        },
-        {
-          "text": "Un shuriken"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 20
+        {"text": "Un nunchaku"},
+        {"text": "Un katana"},
+        {"text": "Un kunai"},
+        {"text": "Un shuriken", "correct": true}
+      ]
     },
     {
       "id": "an24",
       "text": "Lesquels de ces films ont été produits par le Studio Ghibli ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Ponyo sur la falaise"
-        },
-        {
-          "text": "Kiki la petite sorcière"
-        },
-        {
-          "text": "Akira"
-        },
-        {
-          "text": "Your Name"
-        }
-      ],
-      "correct": [
-        0,
-        1
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Ponyo sur la falaise", "correct": true},
+        {"text": "Kiki la petite sorcière", "correct": true},
+        {"text": "Akira"},
+        {"text": "Your Name"}
+      ]
     },
     {
       "id": "an25",
       "text": "Comment appelle-t-on un doubleur de voix d'anime au Japon ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Un sensei"
-        },
-        {
-          "text": "Un seiyū"
-        },
-        {
-          "text": "Un shogun"
-        },
-        {
-          "text": "Un mangaka"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Un sensei"},
+        {"text": "Un seiyū", "correct": true},
+        {"text": "Un shogun"},
+        {"text": "Un mangaka"}
+      ]
     },
     {
       "id": "an26",
       "text": "Le dessin animé « Heidi » (1974) a été réalisé par un studio japonais.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
     },
     {
       "id": "an27",
       "text": "Quel est ce volcan sacré, point culminant du Japon ?",
       "image": "/quiz/animes/an27.jpg",
+      "seconds": 17,
       "choices": [
-        {
-          "text": "Le Sakurajima"
-        },
-        {
-          "text": "Le mont Fuji"
-        },
-        {
-          "text": "Le mont Aso"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 17
+        {"text": "Le Sakurajima"},
+        {"text": "Le mont Fuji", "correct": true},
+        {"text": "Le mont Aso"}
+      ]
     },
     {
       "id": "an28",
       "text": "Quel genre met en scène un héros transporté dans un autre monde ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Isekai"
-        },
-        {
-          "text": "Yonkoma"
-        },
-        {
-          "text": "Mecha"
-        },
-        {
-          "text": "Kodomo"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "Isekai", "correct": true},
+        {"text": "Yonkoma"},
+        {"text": "Mecha"},
+        {"text": "Kodomo"}
+      ]
     },
     {
       "id": "an29",
       "text": "Comment appelle-t-on un manga humoristique en quatre cases verticales ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Un doujinshi"
-        },
-        {
-          "text": "Un yonkoma"
-        },
-        {
-          "text": "Un kamishibai"
-        },
-        {
-          "text": "Un tankōbon"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Un doujinshi"},
+        {"text": "Un yonkoma", "correct": true},
+        {"text": "Un kamishibai"},
+        {"text": "Un tankōbon"}
+      ]
     },
     {
       "id": "an30",
       "text": "Qu'est-ce qu'un « tankōbon » ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Le volume relié d'un manga"
-        },
-        {
-          "text": "Un robot géant"
-        },
-        {
-          "text": "Un sabre de samouraï"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 12
+        {"text": "Le volume relié d'un manga", "correct": true},
+        {"text": "Un robot géant"},
+        {"text": "Un sabre de samouraï"}
+      ]
     },
     {
       "id": "an31",
       "text": "Lesquels de ces mots viennent du japonais ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Karaoké"
-        },
-        {
-          "text": "Émoji"
-        },
-        {
-          "text": "Tsunami"
-        },
-        {
-          "text": "Boomerang"
-        },
-        {
-          "text": "Safari"
-        },
-        {
-          "text": "Pizza"
-        }
-      ],
-      "correct": [
-        0,
-        1,
-        2
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Karaoké", "correct": true},
+        {"text": "Émoji", "correct": true},
+        {"text": "Tsunami", "correct": true},
+        {"text": "Boomerang"},
+        {"text": "Safari"},
+        {"text": "Pizza"}
+      ]
     },
     {
       "id": "an32",
       "text": "Comment s'appelle cette boulette de riz triangulaire ?",
       "image": "/quiz/animes/an32.jpg",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Un mochi"
-        },
-        {
-          "text": "Un onigiri"
-        },
-        {
-          "text": "Un gyoza"
-        },
-        {
-          "text": "Un takoyaki"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
+        {"text": "Un mochi"},
+        {"text": "Un onigiri", "correct": true},
+        {"text": "Un gyoza"},
+        {"text": "Un takoyaki"}
+      ]
     },
     {
       "id": "an33",
       "text": "Quel fruit adore le shinigami Ryuk dans « Death Note » ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "La pomme"
-        },
-        {
-          "text": "Le raisin"
-        },
-        {
-          "text": "La banane"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 12
+        {"text": "La pomme", "correct": true},
+        {"text": "Le raisin"},
+        {"text": "La banane"}
+      ]
     },
     {
       "id": "an34",
       "text": "Combien de Dragon Balls faut-il réunir pour invoquer le dragon Shenron ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Cinq"
-        },
-        {
-          "text": "Sept"
-        },
-        {
-          "text": "Neuf"
-        },
-        {
-          "text": "Douze"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Cinq"},
+        {"text": "Sept", "correct": true},
+        {"text": "Neuf"},
+        {"text": "Douze"}
+      ]
     },
     {
       "id": "an35",
       "text": "Lesquels de ces plats sont japonais ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Tempura"
-        },
-        {
-          "text": "Takoyaki"
-        },
-        {
-          "text": "Ramen"
-        },
-        {
-          "text": "Paëlla"
-        },
-        {
-          "text": "Couscous"
-        },
-        {
-          "text": "Okonomiyaki"
-        }
-      ],
-      "correct": [
-        0,
-        1,
-        2,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Tempura", "correct": true},
+        {"text": "Takoyaki", "correct": true},
+        {"text": "Ramen", "correct": true},
+        {"text": "Paëlla"},
+        {"text": "Couscous"},
+        {"text": "Okonomiyaki", "correct": true}
+      ]
     },
     {
       "id": "an36",
       "text": "Quel manga de sport met en scène des lycéens joueurs de volley-ball ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Slam Dunk"
-        },
-        {
-          "text": "Haikyū!!"
-        },
-        {
-          "text": "Le Prince du tennis"
-        },
-        {
-          "text": "Captain Tsubasa"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Slam Dunk"},
+        {"text": "Haikyū!!", "correct": true},
+        {"text": "Le Prince du tennis"},
+        {"text": "Captain Tsubasa"}
+      ]
     },
     {
       "id": "an37",
       "text": "Quel sport pratique-t-on dans « Olive et Tom » ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Le basket"
-        },
-        {
-          "text": "Le football"
-        },
-        {
-          "text": "Le baseball"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 12
+        {"text": "Le basket"},
+        {"text": "Le football", "correct": true},
+        {"text": "Le baseball"}
+      ]
     },
     {
       "id": "an38",
       "text": "Sur quelle chaîne était diffusé le « Club Dorothée » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "TF1"
-        },
-        {
-          "text": "M6"
-        },
-        {
-          "text": "Antenne 2"
-        },
-        {
-          "text": "Canal+"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "TF1", "correct": true},
+        {"text": "M6"},
+        {"text": "Antenne 2"},
+        {"text": "Canal+"}
+      ]
     },
     {
       "id": "an39",
       "text": "Quelle est cette fleur dont la floraison est fêtée au printemps au Japon ?",
       "image": "/quiz/animes/an39.jpg",
+      "seconds": 17,
       "choices": [
-        {
-          "text": "Le lotus"
-        },
-        {
-          "text": "La pivoine"
-        },
-        {
-          "text": "La fleur de cerisier"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 17
+        {"text": "Le lotus"},
+        {"text": "La pivoine"},
+        {"text": "La fleur de cerisier", "correct": true}
+      ]
     },
     {
       "id": "an40",
       "text": "Quel sport traditionnel oppose deux lutteurs dans un cercle de sable ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Le karaté"
-        },
-        {
-          "text": "Le kendo"
-        },
-        {
-          "text": "Le sumo"
-        },
-        {
-          "text": "Le judo"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "Le karaté"},
+        {"text": "Le kendo"},
+        {"text": "Le sumo", "correct": true},
+        {"text": "Le judo"}
+      ]
     },
     {
       "id": "an41",
       "text": "Lesquels de ces sports sont des arts martiaux japonais ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Aïkido"
-        },
-        {
-          "text": "Capoeira"
-        },
-        {
-          "text": "Taekwondo"
-        },
-        {
-          "text": "Kung-fu"
-        },
-        {
-          "text": "Judo"
-        },
-        {
-          "text": "Kendo"
-        }
-      ],
-      "correct": [
-        0,
-        4,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Aïkido", "correct": true},
+        {"text": "Capoeira"},
+        {"text": "Taekwondo"},
+        {"text": "Kung-fu"},
+        {"text": "Judo", "correct": true},
+        {"text": "Kendo", "correct": true}
+      ]
     },
     {
       "id": "an42",
       "text": "Comment appelle-t-on un manga amateur publié à compte d'auteur ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Un yonkoma"
-        },
-        {
-          "text": "Un doujinshi"
-        },
-        {
-          "text": "Un tankōbon"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 12
+        {"text": "Un yonkoma"},
+        {"text": "Un doujinshi", "correct": true},
+        {"text": "Un tankōbon"}
+      ]
     },
     {
       "id": "an43",
       "text": "Un épisode d'anime de série TV dure en général environ 24 minutes.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
     },
     {
       "id": "an44",
       "text": "Comment s'appelle ce chat porte-bonheur japonais à la patte levée ?",
       "image": "/quiz/animes/an44.jpg",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Kokeshi"
-        },
-        {
-          "text": "Maneki-neko"
-        },
-        {
-          "text": "Tanuki"
-        },
-        {
-          "text": "Daruma"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
+        {"text": "Kokeshi"},
+        {"text": "Maneki-neko", "correct": true},
+        {"text": "Tanuki"},
+        {"text": "Daruma"}
+      ]
     },
     {
       "id": "an45",
       "text": "Quel film d'animation japonais a reçu l'Oscar du meilleur film d'animation en 2003 ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Le Voyage de Chihiro"
-        },
-        {
-          "text": "Le Tombeau des lucioles"
-        },
-        {
-          "text": "Princesse Mononoké"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 12
+        {"text": "Le Voyage de Chihiro", "correct": true},
+        {"text": "Le Tombeau des lucioles"},
+        {"text": "Princesse Mononoké"}
+      ]
     },
     {
       "id": "an46",
       "text": "Quel Pokémon accompagne Sacha dans l'anime ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Pikachu"
-        },
-        {
-          "text": "Évoli"
-        },
-        {
-          "text": "Salamèche"
-        },
-        {
-          "text": "Rondoudou"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "Pikachu", "correct": true},
+        {"text": "Évoli"},
+        {"text": "Salamèche"},
+        {"text": "Rondoudou"}
+      ]
     },
     {
       "id": "an47",
       "text": "Lesquelles de ces séries sont des animes de sport ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Slam Dunk"
-        },
-        {
-          "text": "Le Prince du tennis"
-        },
-        {
-          "text": "Olive et Tom"
-        },
-        {
-          "text": "One Piece"
-        },
-        {
-          "text": "Death Note"
-        },
-        {
-          "text": "Naruto"
-        }
-      ],
-      "correct": [
-        0,
-        1,
-        2
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Slam Dunk", "correct": true},
+        {"text": "Le Prince du tennis", "correct": true},
+        {"text": "Olive et Tom", "correct": true},
+        {"text": "One Piece"},
+        {"text": "Death Note"},
+        {"text": "Naruto"}
+      ]
     },
     {
       "id": "an48",
       "text": "Lesquels de ces mots désignent des personnes ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Kōhai"
-        },
-        {
-          "text": "Sensei"
-        },
-        {
-          "text": "Onigiri"
-        },
-        {
-          "text": "Senpai"
-        },
-        {
-          "text": "Tatami"
-        },
-        {
-          "text": "Sakura"
-        }
-      ],
-      "correct": [
-        0,
-        1,
-        3
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Kōhai", "correct": true},
+        {"text": "Sensei", "correct": true},
+        {"text": "Onigiri"},
+        {"text": "Senpai", "correct": true},
+        {"text": "Tatami"},
+        {"text": "Sakura"}
+      ]
     },
     {
       "id": "an49",
       "text": "Comment appelle-t-on un robot géant piloté dans un anime ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Un ninja"
-        },
-        {
-          "text": "Un kaiju"
-        },
-        {
-          "text": "Un samouraï"
-        },
-        {
-          "text": "Un mecha"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Un ninja"},
+        {"text": "Un kaiju"},
+        {"text": "Un samouraï"},
+        {"text": "Un mecha", "correct": true}
+      ]
     },
     {
       "id": "an50",
       "text": "Quel surnom porte le pays dont voici le drapeau ?",
       "image": "/quiz/animes/an50.png",
+      "seconds": 17,
       "choices": [
-        {
-          "text": "Pays du Matin calme"
-        },
-        {
-          "text": "Pays du Soleil-Levant"
-        },
-        {
-          "text": "Pays du Soleil de minuit"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 17
+        {"text": "Pays du Matin calme"},
+        {"text": "Pays du Soleil-Levant", "correct": true},
+        {"text": "Pays du Soleil de minuit"}
+      ]
     },
     {
       "id": "an51",
       "text": "Quelle écriture japonaise sert surtout à écrire les mots d'origine étrangère ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Le romaji"
-        },
-        {
-          "text": "Le katakana"
-        },
-        {
-          "text": "Le cyrillique"
-        },
-        {
-          "text": "Le hiragana"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Le romaji"},
+        {"text": "Le katakana", "correct": true},
+        {"text": "Le cyrillique"},
+        {"text": "Le hiragana"}
+      ]
     },
     {
       "id": "an52",
       "text": "Lesquels de ces systèmes d'écriture sont utilisés au Japon ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Hiragana"
-        },
-        {
-          "text": "Hangul"
-        },
-        {
-          "text": "Cyrillique"
-        },
-        {
-          "text": "Katakana"
-        },
-        {
-          "text": "Kanji"
-        },
-        {
-          "text": "Devanagari"
-        }
-      ],
-      "correct": [
-        0,
-        3,
-        4
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Hiragana", "correct": true},
+        {"text": "Hangul"},
+        {"text": "Cyrillique"},
+        {"text": "Katakana", "correct": true},
+        {"text": "Kanji", "correct": true},
+        {"text": "Devanagari"}
+      ]
     },
     {
       "id": "an53",
       "text": "Quel anime suit des chasseurs de primes de l'espace sur fond de jazz ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Cowboy Bebop"
-        },
-        {
-          "text": "Naruto"
-        },
-        {
-          "text": "Bleach"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 12
+        {"text": "Cowboy Bebop", "correct": true},
+        {"text": "Naruto"},
+        {"text": "Bleach"}
+      ]
     },
     {
       "id": "an54",
       "text": "Quelle série met en scène les frères alchimistes Edward et Alphonse Elric ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Inuyasha"
-        },
-        {
-          "text": "Black Clover"
-        },
-        {
-          "text": "Soul Eater"
-        },
-        {
-          "text": "Fullmetal Alchemist"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Inuyasha"},
+        {"text": "Black Clover"},
+        {"text": "Soul Eater"},
+        {"text": "Fullmetal Alchemist", "correct": true}
+      ]
     },
     {
       "id": "an56",
       "text": "Dans « L'Attaque des Titans », qu'est-ce qui protège l'humanité au début ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Des murs"
-        },
-        {
-          "text": "Des tours"
-        },
-        {
-          "text": "Des tunnels"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 12
+        {"text": "Des murs", "correct": true},
+        {"text": "Des tours"},
+        {"text": "Des tunnels"}
+      ]
     },
     {
       "id": "an57",
       "text": "Qui a réalisé le film d'animation « Akira » (1988) ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Hayao Miyazaki"
-        },
-        {
-          "text": "Isao Takahata"
-        },
-        {
-          "text": "Katsuhiro Ōtomo"
-        },
-        {
-          "text": "Akira Toriyama"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "Hayao Miyazaki"},
+        {"text": "Isao Takahata"},
+        {"text": "Katsuhiro Ōtomo", "correct": true},
+        {"text": "Akira Toriyama"}
+      ]
     },
     {
       "id": "an58",
       "text": "Comment appelle-t-on le style de dessin à grosse tête et petit corps, version mignonne d'un personnage ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Chibi"
-        },
-        {
-          "text": "Kawaii"
-        },
-        {
-          "text": "Shonen"
-        },
-        {
-          "text": "Mecha"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
+        {"text": "Chibi", "correct": true},
+        {"text": "Kawaii"},
+        {"text": "Shonen"},
+        {"text": "Mecha"}
+      ]
     },
     {
       "id": "an59",
       "text": "Lesquels de ces auteurs sont des mangaka japonais ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Peyo"
-        },
-        {
-          "text": "Rumiko Takahashi"
-        },
-        {
-          "text": "Hergé"
-        },
-        {
-          "text": "Akira Toriyama"
-        },
-        {
-          "text": "Uderzo"
-        },
-        {
-          "text": "Eiichiro Oda"
-        }
-      ],
-      "correct": [
-        1,
-        3,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Peyo"},
+        {"text": "Rumiko Takahashi", "correct": true},
+        {"text": "Hergé"},
+        {"text": "Akira Toriyama", "correct": true},
+        {"text": "Uderzo"},
+        {"text": "Eiichiro Oda", "correct": true}
+      ]
     },
     {
       "id": "an60",
       "text": "Quel plat de nouilles en bouillon voit-on ici ?",
       "image": "/quiz/animes/an60.jpg",
+      "seconds": 17,
       "choices": [
-        {
-          "text": "Un ramen"
-        },
-        {
-          "text": "Un couscous"
-        },
-        {
-          "text": "Une paëlla"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 17
+        {"text": "Un ramen", "correct": true},
+        {"text": "Un couscous"},
+        {"text": "Une paëlla"}
+      ]
     },
     {
       "id": "an61",
       "text": "Hayao Miyazaki a cofondé le Studio Ghibli.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
     },
     {
       "id": "an62",
       "text": "Lesquelles de ces îles font partie des quatre grandes îles du Japon ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Shikoku"
-        },
-        {
-          "text": "Hokkaidō"
-        },
-        {
-          "text": "Okinawa"
-        },
-        {
-          "text": "Honshū"
-        },
-        {
-          "text": "Kyūshū"
-        },
-        {
-          "text": "Sakhaline"
-        }
-      ],
-      "correct": [
-        0,
-        1,
-        3,
-        4
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Shikoku", "correct": true},
+        {"text": "Hokkaidō", "correct": true},
+        {"text": "Okinawa"},
+        {"text": "Honshū", "correct": true},
+        {"text": "Kyūshū", "correct": true},
+        {"text": "Sakhaline"}
+      ]
     },
     {
       "id": "an64",
       "text": "Quel personnage est un chat-robot venu du futur ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Totoro"
-        },
-        {
-          "text": "Hello Kitty"
-        },
-        {
-          "text": "Sailor Moon"
-        },
-        {
-          "text": "Astro Boy"
-        },
-        {
-          "text": "Kirby"
-        },
-        {
-          "text": "Doraemon"
-        }
-      ],
-      "correct": [
-        5
-      ],
-      "seconds": 20
+        {"text": "Totoro"},
+        {"text": "Hello Kitty"},
+        {"text": "Sailor Moon"},
+        {"text": "Astro Boy"},
+        {"text": "Kirby"},
+        {"text": "Doraemon", "correct": true}
+      ]
     },
     {
       "id": "an65",
       "text": "Quel est ce poisson de bassin, symbole de persévérance au Japon ?",
       "image": "/quiz/animes/an65.jpg",
+      "seconds": 17,
       "choices": [
-        {
-          "text": "Le saumon"
-        },
-        {
-          "text": "La truite"
-        },
-        {
-          "text": "La carpe koï"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 17
+        {"text": "Le saumon"},
+        {"text": "La truite"},
+        {"text": "La carpe koï", "correct": true}
+      ]
     },
     {
       "id": "an66",
       "text": "Lesquelles de ces créatures viennent du folklore japonais ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Tanuki"
-        },
-        {
-          "text": "Vampire"
-        },
-        {
-          "text": "Golem"
-        },
-        {
-          "text": "Licorne"
-        },
-        {
-          "text": "Kitsune"
-        },
-        {
-          "text": "Kappa"
-        }
-      ],
-      "correct": [
-        0,
-        4,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Tanuki", "correct": true},
+        {"text": "Vampire"},
+        {"text": "Golem"},
+        {"text": "Licorne"},
+        {"text": "Kitsune", "correct": true},
+        {"text": "Kappa", "correct": true}
+      ]
     },
     {
       "id": "an67",
       "text": "Qui a réalisé « Your Name » (2016) ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Hayao Miyazaki"
-        },
-        {
-          "text": "Isao Takahata"
-        },
-        {
-          "text": "Makoto Shinkai"
-        },
-        {
-          "text": "Mamoru Hosoda"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "Hayao Miyazaki"},
+        {"text": "Isao Takahata"},
+        {"text": "Makoto Shinkai", "correct": true},
+        {"text": "Mamoru Hosoda"}
+      ]
     },
     {
       "id": "an68",
       "text": "Comment s'appelle cet éventail pliant japonais ?",
+      "seconds": 17,
       "choices": [
-        {
-          "text": "Un sensu"
-        },
-        {
-          "text": "Un obi"
-        },
-        {
-          "text": "Un geta"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 17
+        {"text": "Un sensu", "correct": true},
+        {"text": "Un obi"},
+        {"text": "Un geta"}
+      ]
     },
     {
       "id": "an69",
       "text": "Combien de syllabes (mores) compte un haïku classique japonais ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "12"
-        },
-        {
-          "text": "14"
-        },
-        {
-          "text": "17"
-        },
-        {
-          "text": "20"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "12"},
+        {"text": "14"},
+        {"text": "17", "correct": true},
+        {"text": "20"}
+      ]
     },
     {
       "id": "an70",
       "text": "Au Japon, on enlève ses chaussures avant d'entrer dans une maison.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
     },
     {
       "id": "an71",
       "text": "Comment s'appelle ce repas en boîte typiquement japonais ?",
       "image": "/quiz/animes/an71.jpg",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Un bento"
-        },
-        {
-          "text": "Un tatami"
-        },
-        {
-          "text": "Un katana"
-        },
-        {
-          "text": "Un obi"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
+        {"text": "Un bento", "correct": true},
+        {"text": "Un tatami"},
+        {"text": "Un katana"},
+        {"text": "Un obi"}
+      ]
     },
     {
       "id": "an72",
       "text": "Quelle héroïne se nomme Usagi et se transforme en guerrière lunaire ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Sailor Moon"
-        },
-        {
-          "text": "Heidi"
-        },
-        {
-          "text": "Candy Candy"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 12
+        {"text": "Sailor Moon", "correct": true},
+        {"text": "Heidi"},
+        {"text": "Candy Candy"}
+      ]
     },
     {
       "id": "an73",
       "text": "Quel est le rêve de Naruto Uzumaki ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Devenir Hokage"
-        },
-        {
-          "text": "Devenir roi des pirates"
-        },
-        {
-          "text": "Trouver les Dragon Balls"
-        },
-        {
-          "text": "Détruire les Titans"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "Devenir Hokage", "correct": true},
+        {"text": "Devenir roi des pirates"},
+        {"text": "Trouver les Dragon Balls"},
+        {"text": "Détruire les Titans"}
+      ]
     },
     {
       "id": "an74",
       "text": "Quelle pâtisserie japonaise fourrée de haricots rouges est faite de deux pancakes ?",
       "image": "/quiz/animes/an74.jpg",
+      "seconds": 17,
       "choices": [
-        {
-          "text": "Le mochi"
-        },
-        {
-          "text": "Le dorayaki"
-        },
-        {
-          "text": "Le taiyaki"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 17
+        {"text": "Le mochi"},
+        {"text": "Le dorayaki", "correct": true},
+        {"text": "Le taiyaki"}
+      ]
+    },
+    {
+      "id": "an75",
+      "text": "« Pokémon » a été créé par Satoshi Tajiri.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
+    },
+    {
+      "id": "an76",
+      "text": "« L'Attaque des Titans » est un manga de Hajime Isayama.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
+    },
+    {
+      "id": "an77",
+      "text": "« Sailor Moon » a été créé par Naoko Takeuchi.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
+    },
+    {
+      "id": "an78",
+      "text": "Le Studio Ghibli a été fondé dans les années 1980.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
+    },
+    {
+      "id": "an79",
+      "text": "Le héros de « Dragon Ball » s'appelle Vegeta.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai"},
+        {"text": "Faux", "correct": true}
+      ]
+    },
+    {
+      "id": "an80",
+      "text": "Quel manga suit Tanjiro Kamado, chasseur de démons ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Demon Slayer", "correct": true},
+        {"text": "Bleach"},
+        {"text": "Black Clover"},
+        {"text": "Fairy Tail"}
+      ]
+    },
+    {
+      "id": "an81",
+      "text": "Quel est le nom du lycéen qui trouve le cahier dans « Death Note » ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Ryuk"},
+        {"text": "Near"},
+        {"text": "Mello"},
+        {"text": "Light Yagami", "correct": true}
+      ]
+    },
+    {
+      "id": "an82",
+      "text": "Comment s'appelle le héros de « My Hero Academia » ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Katsuki Bakugo"},
+        {"text": "Shoto Todoroki"},
+        {"text": "Izuku Midoriya", "correct": true},
+        {"text": "Tenya Iida"}
+      ]
+    },
+    {
+      "id": "an83",
+      "text": "Quel est le nom du renard à neuf queues scellé en Naruto ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Shukaku"},
+        {"text": "Kyūbi", "correct": true},
+        {"text": "Gyūki"},
+        {"text": "Matatabi"}
+      ]
+    },
+    {
+      "id": "an84",
+      "text": "Comment appelle-t-on la transformation dorée de Goku ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Super Saiyan", "correct": true},
+        {"text": "Ultra Instinct"},
+        {"text": "Kaioken"},
+        {"text": "Mode Sage"}
+      ]
+    },
+    {
+      "id": "an85",
+      "text": "Comment s'appelle le chat noir qui accompagne Sailor Moon ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Artemis"},
+        {"text": "Salem"},
+        {"text": "Jiji"},
+        {"text": "Luna", "correct": true}
+      ]
+    },
+    {
+      "id": "an86",
+      "text": "Quel est le héros de « Hunter x Hunter » ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Killua Zoldyck"},
+        {"text": "Kurapika"},
+        {"text": "Gon Freecss", "correct": true},
+        {"text": "Leorio"}
+      ]
+    },
+    {
+      "id": "an87",
+      "text": "Quel film de Ghibli (1988) raconte l'histoire de deux orphelins pendant la guerre ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Porco Rosso"},
+        {"text": "Le Tombeau des lucioles", "correct": true},
+        {"text": "Ponyo"},
+        {"text": "Le Château dans le ciel"}
+      ]
+    },
+    {
+      "id": "an88",
+      "text": "Quel réalisateur a signé le thriller d'animation « Perfect Blue » ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Satoshi Kon", "correct": true},
+        {"text": "Mamoru Hosoda"},
+        {"text": "Isao Takahata"},
+        {"text": "Hideaki Anno"}
+      ]
+    },
+    {
+      "id": "an89",
+      "text": "Quelle ancienne capitale impériale du Japon est célèbre pour ses temples ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Osaka"},
+        {"text": "Nagoya"},
+        {"text": "Sapporo"},
+        {"text": "Kyoto", "correct": true}
+      ]
+    },
+    {
+      "id": "an90",
+      "text": "Quelle boisson est au cœur de la cérémonie du thé japonaise ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Le saké"},
+        {"text": "Le thé noir"},
+        {"text": "Le matcha", "correct": true},
+        {"text": "Le café"}
+      ]
+    },
+    {
+      "id": "an91",
+      "text": "Comment s'appelle le vêtement japonais d'été en coton léger ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Le hakama"},
+        {"text": "Le yukata", "correct": true},
+        {"text": "L'obi"},
+        {"text": "Le geta"}
+      ]
+    },
+    {
+      "id": "an92",
+      "text": "Quel jeu de plateau japonais ressemble aux échecs ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Le shogi", "correct": true},
+        {"text": "Le go"},
+        {"text": "Le mahjong"},
+        {"text": "Le hanafuda"}
+      ]
+    },
+    {
+      "id": "an93",
+      "text": "Quelle est la monnaie du Japon ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Le won"},
+        {"text": "Le yuan"},
+        {"text": "Le baht"},
+        {"text": "Le yen", "correct": true}
+      ]
+    },
+    {
+      "id": "an94",
+      "text": "Quel anime met en scène des adolescents pilotes d'Eva ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Cowboy Bebop"},
+        {"text": "Bleach"},
+        {"text": "Neon Genesis Evangelion", "correct": true},
+        {"text": "Gundam Seed"}
+      ]
+    },
+    {
+      "id": "an95",
+      "text": "En quoi évolue Salamèche ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Dracaufeu"},
+        {"text": "Reptincel", "correct": true},
+        {"text": "Carabaffe"},
+        {"text": "Herbizarre"}
+      ]
+    },
+    {
+      "id": "an96",
+      "text": "Lesquels sont des personnages de « Dragon Ball » ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Krilin", "correct": true},
+        {"text": "Sasuke"},
+        {"text": "Zoro"},
+        {"text": "Light"},
+        {"text": "Vegeta", "correct": true},
+        {"text": "Piccolo", "correct": true}
+      ]
+    },
+    {
+      "id": "an97",
+      "text": "Lesquels sont des personnages de « Naruto » ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Sakura", "correct": true},
+        {"text": "Sasuke", "correct": true},
+        {"text": "Kakashi", "correct": true},
+        {"text": "Ryuk"},
+        {"text": "Vegeta"},
+        {"text": "Zoro"}
+      ]
+    },
+    {
+      "id": "an98",
+      "text": "Lesquels sont des personnages de « One Piece » ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Sanji", "correct": true},
+        {"text": "Zoro", "correct": true},
+        {"text": "Kakashi"},
+        {"text": "Krilin"},
+        {"text": "Nami", "correct": true},
+        {"text": "Ryuk"}
+      ]
+    },
+    {
+      "id": "an99",
+      "text": "Lesquels sont les Pokémon de départ de « Rouge » et « Bleu » ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Carapuce", "correct": true},
+        {"text": "Salamèche", "correct": true},
+        {"text": "Mew"},
+        {"text": "Évoli"},
+        {"text": "Bulbizarre", "correct": true},
+        {"text": "Pikachu"}
+      ]
+    },
+    {
+      "id": "an100",
+      "text": "Lesquels sont des animes de robots géants ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Gurren Lagann", "correct": true},
+        {"text": "Death Note"},
+        {"text": "One Piece"},
+        {"text": "Naruto"},
+        {"text": "Mobile Suit Gundam", "correct": true},
+        {"text": "Evangelion", "correct": true}
+      ]
+    },
+    {
+      "id": "an101",
+      "text": "Lesquels sont des vêtements traditionnels japonais ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Le kimono", "correct": true},
+        {"text": "Le sari"},
+        {"text": "Le qipao"},
+        {"text": "Le hanbok"},
+        {"text": "Le yukata", "correct": true},
+        {"text": "Le hakama", "correct": true}
+      ]
+    },
+    {
+      "id": "an102",
+      "text": "Lesquelles de ces villes sont japonaises ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Pékin"},
+        {"text": "Hiroshima", "correct": true},
+        {"text": "Kyoto", "correct": true},
+        {"text": "Bangkok"},
+        {"text": "Séoul"},
+        {"text": "Osaka", "correct": true}
+      ]
+    },
+    {
+      "id": "an103",
+      "text": "Lesquelles sont des boissons japonaises ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Le lassi"},
+        {"text": "L'ouzo"},
+        {"text": "Le saké", "correct": true},
+        {"text": "Le matcha", "correct": true},
+        {"text": "La ramune", "correct": true},
+        {"text": "Le maté"}
+      ]
     }
   ]
 }

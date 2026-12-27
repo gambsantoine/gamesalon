@@ -241,6 +241,19 @@ describe("hôte injoignable : la room est fermée", () => {
     expect(m.exists(roomId)).toBe(false);
   });
 
+  it("profil : pseudo et avatar modifiables au lobby seulement, pseudo unique", () => {
+    const { m, roomId } = setup();
+    m.join(roomId, "p1", "Alice", "a"); m.join(roomId, "p2", "Bob", "b"); m.claimHost(roomId, "p1");
+    m.setProfile(roomId, "p2", "Bobby", "c");
+    expect(m.view(roomId, "display").players.find((p) => p.playerId === "p2")).toMatchObject({ pseudo: "Bobby", avatar: "c" });
+    m.setProfile(roomId, "p2", "bobby", "d"); // son propre pseudo (casse) : permis
+    expect(code(() => m.setProfile(roomId, "p2", "alice", "d"))).toBe("pseudo_taken");
+    expect(code(() => m.setProfile(roomId, "p2", "x", "d"))).toBe("pseudo_invalid");
+    expect(code(() => m.setProfile(roomId, "inconnu", "Zed", "d"))).toBe("forbidden");
+    m.startGame(roomId, "p1", "demo", undefined);
+    expect(code(() => m.setProfile(roomId, "p2", "Robert", "d"))).toBe("bad_phase");
+  });
+
   it("choix en cours : l'hôte l'expose à l'écran principal, effacé au lancement et au retour lobby", () => {
     const { m, roomId } = setup();
     m.join(roomId, "p1", "Alice", "x"); m.join(roomId, "p2", "Bob", "x"); m.claimHost(roomId, "p1");
@@ -248,6 +261,9 @@ describe("hôte injoignable : la room est fermée", () => {
     expect(code(() => m.setChoosing(roomId, "p2", "game"))).toBe("forbidden");
     m.setChoosing(roomId, "p1", "theme", "sciences");
     expect(m.view(roomId, "display").choosing).toEqual({ step: "theme", theme: "sciences" });
+    m.setChoosing(roomId, "p1", "theme", "", { game: "uyw", q: "ci", opts: { rounds: 4 } });
+    expect(m.view(roomId, "display").choosing).toEqual({ step: "theme", game: "uyw", q: "ci", opts: { rounds: 4 } });
+    m.setChoosing(roomId, "p1", "theme", "sciences");
     expect(m.view(roomId, "player", "p2").choosing?.step).toBe("theme");
     m.setChoosing(roomId, "p1", null);
     expect(m.view(roomId, "display").choosing).toBeNull();

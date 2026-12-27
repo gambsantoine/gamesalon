@@ -13,7 +13,7 @@ import { unlockAudio, useQuizSounds } from "../sound";
 export interface BlindViewData {
   index: number; total: number; phase: "intro" | "listen" | "reveal" | "summary" | "done";
   seconds: number; introMs: number; summaryMs?: number; revealMs?: number; startedAt: number; endsAt: number; themeId: string | null; skipped: number;
-  question: { id: string; text: string; ask: "title" | "artist"; choices: { text?: string }[]; choiceCount: number; multiple: boolean; correct?: number[] };
+  question: { id: string; text: string; ask: "title" | "artist"; kind?: string; choices: { text?: string }[]; choiceCount: number; multiple: boolean; correct?: number[] };
   audio?: { src: string; start: number; end: number; at?: number; jump?: number };
   /** Saut automatique dès que le morceau est trouvé (réglable par l'hôte) ; le morceau en cours a-t-il un refrain défini ? */
   autoSkip?: boolean; hasChorus?: boolean;
@@ -249,7 +249,7 @@ function BigBlind({ view, g }: { view: RoomView; g: BlindViewData }) {
   const finders = (g.speeds ?? []).filter((r) => r.ok && r.ms !== null);
   const gains = (g as BlindViewData & { gains?: Record<string, number> }).gains ?? {};
   const answeredPlayers = (g.answeredIds ?? []).map((id) => view.players.find((p) => p.playerId === id)).filter((p): p is NonNullable<typeof p> => !!p);
-  const heading = intro ? (g.loading ? tb.loading : tb.listen) : q.ask === "artist" ? "Trouve l’artiste" : "Trouve le titre";
+  const heading = intro ? (g.loading ? tb.loading : tb.listen) : `Trouve ${q.kind ?? (q.ask === "artist" ? "l’artiste" : "le titre")}`;
   const sub = intro ? (g.loading ? tb.loadingSub : `${tb.listenSub} ${Math.max(0, secs)} s`) : isPlayer ? "Choisis la bonne réponse ci-dessous. Le premier qui trouve gagne le plus de points." : "Choisis la bonne réponse sur ton téléphone. Le premier qui trouve gagne le plus de points.";
   return (
     <div style={{ display: "flex", flexDirection: "column", flex: 1, minHeight: 0, width: "100%", gap: U(12) }}>

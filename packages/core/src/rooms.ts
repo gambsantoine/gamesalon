@@ -1,6 +1,6 @@
 import type { Ctx, Effect, GameEvent, GameModule, Player, Role } from "./game.js";
 import { generateCode, normalizeCode, randomId } from "./codes.js";
-import type { ErrorCode, PlayerInfo, RoomMode, RoomPhase, RoomView } from "./protocol.js";
+import type { ChoosingState, ErrorCode, PlayerInfo, RoomMode, RoomPhase, RoomView } from "./protocol.js";
 import { PSEUDO_MAX, PSEUDO_MIN } from "./protocol.js";
 
 export const ROOM_TTL_MS = 30 * 60 * 1000;
@@ -42,7 +42,7 @@ interface Room {
   hostId: string | null;
   selectedGame: string | null;
   /** Éphémère (non persisté) : étape du choix en cours chez l'hôte. */
-  choosing: { step: "game" | "theme"; theme?: string } | null;
+  choosing: ChoosingState | null;
   players: Map<string, PlayerRec>;
   game?: { module: GameModule; state: unknown };
   /** Dernière fois qu'au moins une connexion était active. */
@@ -136,6 +136,22 @@ export class RoomManager {
     return false;
   }
 
+  /** Change le pseudo et l'avatar d'un joueur : seulement tant que la partie n'est pas lancée (lobby). */
+  setProfile(roomId: string, playerId: string, pseudo: string, avatar: string): void {
+    const room = this.get(roomId);
+    const p = room.players.get(playerId);
+    if (!p || p.kicked) throw new RoomError("forbidden", "Réservé aux joueurs");
+    if (room.phase !== "lobby") throw new RoomError("bad_phase", "Le profil se change dans le lobby");
+    const clean = pseudo.trim();
+    if (clean.length < PSEUDO_MIN || clean.length > PSEUDO_MAX)
+      throw new RoomError("pseudo_invalid", `Pseudo de ${PSEUDO_MIN} à ${PSEUDO_MAX} caractères`);
+    for (const o of room.players.values())
+      if (o !== p && o.pseudo.toLowerCase() === clean.toLowerCase()) throw new RoomError("pseudo_taken", "Pseudo déjà pris");
+    p.pseudo = clean;
+    p.avatar = avatar;
+    this.touch(room);
+  }
+
   hasPlayer(roomId: string, playerId: string): boolean {
     return this.rooms.get(roomId)?.players.has(playerId) ?? false;
   }
@@ -222,11 +238,11 @@ export class RoomManager {
   }
 
   /** L'hôte ouvre ou ferme son assistant de choix (jeu, thème) : visible de l'écran principal. */
-  setChoosing(roomId: string, by: string, step: "game" | "theme" | null, theme?: string): void {
+  setChoosing(roomId: string, by: string, step: "game" | "theme" | "settings" | null, theme?: string, extra: Omit<ChoosingState, "step" | "theme"> = {}): void {
     const room = this.get(roomId);
     this.requireHost(room, by);
     if (room.phase !== "lobby") { if (step === null) return; throw new RoomError("bad_phase", "Le choix se fait dans le lobby"); } // fermer après le lancement : sans effet
-    room.choosing = step ? { step, ...(theme ? { theme } : {}) } : null;
+    room.choosing = step ? { step, ...(theme ? { theme } : {}), ...(extra.game ? { game: extra.game } : {}), ...(extra.q ? { q: extra.q } : {}), ...(extra.more ? { more: extra.more } : {}), ...(extra.opts ? { opts: extra.opts } : {}) } : null;
   }
 
   startGame(roomId: string, by: string, gameId: string, options: unknown): Effect[] {

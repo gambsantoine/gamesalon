@@ -1,0 +1,263 @@
+{
+  "$schema": "../schema.json",
+  "themes": [
+    {
+      "theme": "Top hits 2026",
+      "emoji": "🔥",
+      "hue": 15,
+      "categorie": "Musique",
+      "musiques": [
+        {
+          "titre": "BbY WOW",
+          "info": {"type": "artiste", "valeur": "KAROL G"},
+          "source": {"youtube": "fRIhCiUVaKs"}
+        },
+        {
+          "titre": "Stop The Wedding!",
+          "info": {"type": "artiste", "valeur": "Ashe"},
+          "source": {"youtube": "DLV8FpyxZPQ"}
+        },
+        {
+          "titre": "Housewife",
+          "info": {"type": "artiste", "valeur": "Tate McRae"},
+          "source": {"youtube": "DPEodkHzH-s"}
+        },
+        {
+          "titre": "Flower In A Hurricane",
+          "info": {"type": "artiste", "valeur": "Justice"},
+          "source": {"youtube": "5dPwBWvmcbQ"}
+        },
+        {
+          "titre": "Nicole Kidman",
+          "info": {"type": "artiste", "valeur": "ADÉLA"},
+          "source": {"youtube": "IXA6bQsVNjs"}
+        },
+        {
+          "titre": "VOGUE",
+          "info": {"type": "artiste", "valeur": "Don Toliver"},
+          "source": {"youtube": "GgyS2xBpSXg"}
+        },
+        {
+          "titre": "the cure",
+          "info": {"type": "artiste", "valeur": "Olivia Rodrigo"},
+          "source": {"youtube": "LuxizOvIbog"}
+        },
+        {
+          "titre": "Coming Up Roses",
+          "info": {"type": "artiste", "valeur": "Harry Styles"},
+          "source": {"youtube": "M4qX5wzx-wY"}
+        },
+        {
+          "titre": "Babydoll",
+          "info": {"type": "artiste", "valeur": "Jamie Miller"},
+          "source": {"youtube": "G_FNGJeAWlk"}
+        },
+        {
+          "titre": "Earrings",
+          "info": {"type": "artiste", "valeur": "Malcolm Todd"},
+          "source": {"youtube": "a4tdS3IB294"}
+        },
+        {
+          "titre": "The End Of The World",
+          "info": {"type": "artiste", "valeur": "SIENNA SPIRO"},
+          "source": {"youtube": "_e2zsZGYQ_g"}
+        },
+        {
+          "titre": "Loser",
+          "info": {"type": "artiste", "valeur": "Tame Impala"},
+          "source": {"youtube": "MX7FSAnRPug"}
+        },
+        {
+          "titre": "hate that i made you love me",
+          "info": {"type": "artiste", "valeur": "Ariana Grande"},
+          "source": {"youtube": "8dVWVqoVQxo"}
+        },
+        {
+          "titre": "Go Easy",
+          "info": {"type": "artiste", "valeur": "Dua Lipa"},
+          "source": {"youtube": "oOkk8T1WoEk"}
+        },
+        {
+          "titre": "Man I Need",
+          "info": {"type": "artiste", "valeur": "Olivia Dean"},
+          "source": {"youtube": "oIv_Y2RPQ_A"}
+        },
+        {
+          "titre": "Choosin' Texas",
+          "info": {"type": "artiste", "valeur": "Ella Langley"},
+          "source": {"youtube": "mrTdVjvf0rk"}
+        },
+        {
+          "titre": "Patient Zero",
+          "info": {"type": "artiste", "valeur": "Taylor Swift"},
+          "source": {"youtube": "ccNYRquRQsQ"}
+        },
+        {
+          "titre": "DtMF",
+          "info": {"type": "artiste", "valeur": "Bad Bunny"},
+          "source": {"youtube": "v9T_MGfzq7I"}
+        },
+        {
+          "titre": "My Moon My Man",
+          "info": {"type": "artiste", "valeur": "FINNEAS"},
+          "source": {"youtube": "W-87miXZXPg"}
+        },
+        {
+          "titre": "Self Aware",
+          "info": {"type": "artiste", "valeur": "Temper City"},
+          "source": {"youtube": "mh4AQkw4Jjc"}
+        },
+        {
+          "titre": "My Only Vice",
+          "info": {"type": "artiste", "valeur": "Justice"},
+          "source": {"youtube": "8HbTVEnDTAU"}
+        },
+        {
+          "titre": "Great Expectation",
+          "info": {"type": "artiste", "valeur": "SIENNA SPIRO"},
+          "source": {"youtube": "B452TVVco2Q"}
+        },
+        {
+          "titre": "Ain't In LA",
+          "info": {"type": "artiste", "valeur": "ADÉLA"},
+          "source": {"youtube": "K0CLc_zOWYc"}
+        },
+        {
+          "titre": "Babydoll",
+          "info": {"type": "artiste", "valeur": "Dominic Fike"},
+          "source": {"youtube": "nb8CnIo_-_A"}
+        },
+        {
+          "titre": "stupid song",
+          "info": {"type": "artiste", "valeur": "Olivia Rodrigo"},
+          "source": {"youtube": "Rt9tW3cMLhI"}
+        },
+        {
+          "titre": "Rein Me In",
+          "info": {"type": "artiste", "valeur": "Sam Fender"},
+          "source": {"youtube": "3triLkS0nq4"}
+        },
+        {
+          "titre": "brand new chanel$",
+          "info": {"type": "artiste", "valeur": "Slayyyter"},
+          "source": {"youtube": "oQfWa3WQXqg"}
+        },
+        {
+          "titre": "Risk It All",
+          "info": {"type": "artiste", "valeur": "Bruno Mars"},
+          "source": {"youtube": "lY5V4hSLWY8"}
+        },
+        {
+          "titre": "UNETHICAL",
+          "info": {"type": "artiste", "valeur": "Faouzia"},
+          "source": {"youtube": "iTBkt5yiraM"}
+        },
+        {
+          "titre": "Dai Dai",
+          "info": {"type": "artiste", "valeur": "Shakira"},
+          "source": {"youtube": "X9CsK_nuqdE"}
+        },
+        {
+          "titre": "WHERE IS MY HUSBAND!",
+          "info": {"type": "artiste", "valeur": "RAYE"},
+          "source": {"youtube": "rK5TyISxZ_M"}
+        },
+        {
+          "titre": "nothing",
+          "info": {"type": "artiste", "valeur": "Steve Lacy"},
+          "source": {"youtube": "PbD5tyvPycw"}
+        },
+        {
+          "titre": "ATRAVESAO",
+          "info": {"type": "artiste", "valeur": "Rey Quinto"},
+          "source": {"youtube": "oaJ2VndfY40"}
+        },
+        {
+          "titre": "Burn This Shit Down",
+          "info": {"type": "artiste", "valeur": "Travis Scott"},
+          "source": {"youtube": "qaqgEjj077U"}
+        },
+        {
+          "titre": "Orbiter",
+          "info": {"type": "artiste", "valeur": "Noah Kahan"},
+          "source": {"youtube": "-edZDJVHWG8"}
+        },
+        {
+          "titre": "My Body Isn't Ready",
+          "info": {"type": "artiste", "valeur": "sombr"},
+          "source": {"youtube": "Yt9qMsNE1Hc"}
+        },
+        {
+          "titre": "Raindance",
+          "info": {"type": "artiste", "valeur": "Dave"},
+          "source": {"youtube": "SOJpE1KMUbo"}
+        },
+        {
+          "titre": "Jamaican (Bam Bam)",
+          "info": {"type": "artiste", "valeur": "HUGEL"},
+          "source": {"youtube": "QB3135rfnOs"}
+        },
+        {
+          "titre": "So Easy (To Fall In Love)",
+          "info": {"type": "artiste", "valeur": "Olivia Dean"},
+          "source": {"youtube": "3sur4BmjQt8"}
+        },
+        {
+          "titre": "Music All Over Her Body",
+          "info": {"type": "artiste", "valeur": "Finn Askew"},
+          "source": {"youtube": "eQpy3yEQDq0"}
+        },
+        {
+          "titre": "Animal",
+          "info": {"type": "artiste", "valeur": "KATSEYE"},
+          "source": {"youtube": "amhIeGCuPPA"}
+        },
+        {
+          "titre": "expectations",
+          "info": {"type": "artiste", "valeur": "Olivia Rodrigo"},
+          "source": {"youtube": "XbPVltWt7gA"}
+        },
+        {
+          "titre": "Janice STFU",
+          "info": {"type": "artiste", "valeur": "Drake"},
+          "source": {"youtube": "h5u4dKq8C2w"}
+        },
+        {
+          "titre": "You’re Under Arrest",
+          "info": {"type": "artiste", "valeur": "ILLIT"},
+          "source": {"youtube": "UVHz23YE1nY"}
+        },
+        {
+          "titre": "Suzuki",
+          "info": {"type": "artiste", "valeur": "Fuerza Regida"},
+          "source": {"youtube": "eHeZ354hKsE"}
+        },
+        {
+          "titre": "Stateside + Zara Larsson",
+          "info": {"type": "artiste", "valeur": "PinkPantheress"},
+          "source": {"youtube": "lIxQe1R5hs0"}
+        },
+        {
+          "titre": "Boston",
+          "info": {"type": "artiste", "valeur": "STELLA LEFTY"},
+          "source": {"youtube": "Xh0GyxWgKPs"}
+        },
+        {
+          "titre": "Blood In Your Eyes",
+          "info": {"type": "artiste", "valeur": "Tove Lo"},
+          "source": {"youtube": "1Q5GFFlW6_U"}
+        },
+        {
+          "titre": "bloodstream",
+          "info": {"type": "artiste", "valeur": "Alyssa Grace"},
+          "source": {"youtube": "FOJ4A4wixDg"}
+        },
+        {
+          "titre": "IMPULSIVE",
+          "info": {"type": "artiste", "valeur": "Thekidszn"},
+          "source": {"youtube": "fo2IXZ9G13w"}
+        }
+      ]
+    }
+  ]
+}

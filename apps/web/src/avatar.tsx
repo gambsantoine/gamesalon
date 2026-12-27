@@ -116,9 +116,9 @@ export function ProfileForm({ initial, onDone, onCancel, submitLabel }: {
         </div>
         <label className="grid shrink-0 gap-1 text-left">
           <span className="font-bold">Ton pseudo</span>
-          <input value={pseudo} onChange={(e) => setPseudo(e.target.value)} maxLength={16} autoComplete="off" autoCapitalize="words" spellCheck={false} enterKeyHint="done" ref={pseudoRef} required aria-describedby="pseudo-hint" aria-invalid={pseudo.length > 0 && !ok ? true : undefined}
+          <input value={pseudo} onChange={(e) => setPseudo(e.target.value)} maxLength={15} autoComplete="off" autoCapitalize="words" spellCheck={false} enterKeyHint="done" ref={pseudoRef} required aria-describedby="pseudo-hint" aria-invalid={pseudo.length > 0 && !ok ? true : undefined}
             className="field p-4 text-lg" />
-          <span id="pseudo-hint" aria-live="polite" className={`text-sm ${pseudo.length > 0 && !ok ? "text-pink" : "text-soft"}`}>{pseudo.length > 0 && !ok ? "Encore un caractère : 2 à 16 caractères" : "2 à 16 caractères"}</span>
+          <span id="pseudo-hint" aria-live="polite" className={`text-sm ${pseudo.length > 0 && !ok ? "text-pink" : "text-soft"}`}>{pseudo.length > 0 && !ok ? "Encore un caractère : 2 à 15 caractères" : "2 à 15 caractères"}</span>
         </label>
         <div className="flex shrink-0 justify-end gap-3 pt-1 max-sm:[&>button]:flex-1">
           {onCancel && <button type="button" onClick={onCancel} className="btn-ghost px-5 py-4">Annuler</button>}

@@ -8,1627 +8,1116 @@
     {
       "id": "jv01",
       "text": "Quel studio a créé Half-Life et la plateforme Steam ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Ubisoft"
-        },
-        {
-          "text": "Blizzard"
-        },
-        {
-          "text": "Valve"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 12
+        {"text": "Ubisoft"},
+        {"text": "Blizzard"},
+        {"text": "Valve", "correct": true}
+      ]
     },
     {
       "id": "jv02",
       "text": "Comment appelle-t-on ce levier à boule des bornes d'arcade ?",
       "image": "/quiz/jeux-video/jv02.jpg",
+      "seconds": 17,
       "choices": [
-        {
-          "text": "Un volant"
-        },
-        {
-          "text": "Un pavé tactile"
-        },
-        {
-          "text": "Un joystick"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 17
+        {"text": "Un volant"},
+        {"text": "Un pavé tactile"},
+        {"text": "Un joystick", "correct": true}
+      ]
     },
     {
       "id": "jv03",
       "text": "Que désigne le « lag » en ligne ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Un bonus caché"
-        },
-        {
-          "text": "Un retard de réponse"
-        },
-        {
-          "text": "Une victoire facile"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 12
+        {"text": "Un bonus caché"},
+        {"text": "Un retard de réponse", "correct": true},
+        {"text": "Une victoire facile"}
+      ]
     },
     {
       "id": "jv04",
       "text": "Lesquels de ces jeux sont des jeux de tir à la première personne ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Halo"
-        },
-        {
-          "text": "Doom"
-        },
-        {
-          "text": "Tetris"
-        },
-        {
-          "text": "The Sims"
-        }
-      ],
-      "correct": [
-        0,
-        1
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Halo", "correct": true},
+        {"text": "Doom", "correct": true},
+        {"text": "Tetris"},
+        {"text": "The Sims"}
+      ]
     },
     {
       "id": "jv05",
       "text": "Sonic est la mascotte historique de quelle entreprise ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Nintendo"
-        },
-        {
-          "text": "Capcom"
-        },
-        {
-          "text": "Atari"
-        },
-        {
-          "text": "Sega"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Nintendo"},
+        {"text": "Capcom"},
+        {"text": "Atari"},
+        {"text": "Sega", "correct": true}
+      ]
     },
     {
       "id": "jv06",
       "text": "Un viseur au centre de l'écran est typique de quel type de jeu ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Jeu de rythme"
-        },
-        {
-          "text": "Jeu de cartes"
-        },
-        {
-          "text": "Jeu de tir à la 1re personne"
-        },
-        {
-          "text": "Jeu de gestion"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"text": "Jeu de rythme"},
+        {"text": "Jeu de cartes"},
+        {"text": "Jeu de tir à la 1re personne", "correct": true},
+        {"text": "Jeu de gestion"}
+      ]
     },
     {
       "id": "jv07",
       "text": "Quelle entreprise japonaise a sorti Pac-Man en 1980 ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Capcom"
-        },
-        {
-          "text": "Konami"
-        },
-        {
-          "text": "Namco"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 12
+        {"text": "Capcom"},
+        {"text": "Konami"},
+        {"text": "Namco", "correct": true}
+      ]
     },
     {
       "id": "jv08",
       "text": "Lesquels de ces jeux sont des jeux de rôle ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "The Witcher 3"
-        },
-        {
-          "text": "Final Fantasy"
-        },
-        {
-          "text": "FIFA"
-        },
-        {
-          "text": "Skyrim"
-        },
-        {
-          "text": "Tetris"
-        },
-        {
-          "text": "Pong"
-        }
-      ],
-      "correct": [
-        0,
-        1,
-        3
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "The Witcher 3", "correct": true},
+        {"text": "Final Fantasy", "correct": true},
+        {"text": "FIFA"},
+        {"text": "Skyrim", "correct": true},
+        {"text": "Tetris"},
+        {"text": "Pong"}
+      ]
     },
     {
       "id": "jv09",
       "text": "Un jeu de tir à la première personne s'appelle en abrégé…",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "RTS"
-        },
-        {
-          "text": "FPS"
-        },
-        {
-          "text": "RPG"
-        },
-        {
-          "text": "MMO"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "RTS"},
+        {"text": "FPS", "correct": true},
+        {"text": "RPG"},
+        {"text": "MMO"}
+      ]
     },
     {
       "id": "jv10",
       "text": "Un circuit vu du dessus est typique de quel genre de jeu ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Rythme"
-        },
-        {
-          "text": "Course"
-        },
-        {
-          "text": "Puzzle"
-        },
-        {
-          "text": "Plateforme"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
+        {"text": "Rythme"},
+        {"text": "Course", "correct": true},
+        {"text": "Puzzle"},
+        {"text": "Plateforme"}
+      ]
     },
     {
       "id": "jv11",
       "text": "Que signifie « respawn » ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Changer de niveau"
-        },
-        {
-          "text": "Réapparaître dans le jeu"
-        },
-        {
-          "text": "Sauvegarder la partie"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 12
+        {"text": "Changer de niveau"},
+        {"text": "Réapparaître dans le jeu", "correct": true},
+        {"text": "Sauvegarder la partie"}
+      ]
     },
     {
       "id": "jv12",
       "text": "Quelle entreprise a lancé la console PlayStation en 1994 au Japon ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Sony"
-        },
-        {
-          "text": "Nintendo"
-        },
-        {
-          "text": "Microsoft"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 12
+        {"text": "Sony", "correct": true},
+        {"text": "Nintendo"},
+        {"text": "Microsoft"}
+      ]
     },
     {
       "id": "jv14",
       "text": "Un « easter egg » est un secret volontairement caché par les développeurs.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
     },
     {
       "id": "jv15",
       "text": "Lesquels de ces sigles désignent des genres de jeux ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "RPG"
-        },
-        {
-          "text": "HDMI"
-        },
-        {
-          "text": "GPU"
-        },
-        {
-          "text": "USB"
-        },
-        {
-          "text": "FPS"
-        },
-        {
-          "text": "RTS"
-        }
-      ],
-      "correct": [
-        0,
-        4,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "RPG", "correct": true},
+        {"text": "HDMI"},
+        {"text": "GPU"},
+        {"text": "USB"},
+        {"text": "FPS", "correct": true},
+        {"text": "RTS", "correct": true}
+      ]
     },
     {
       "id": "jv16",
       "text": "Dans quel pays se trouve le siège de Nintendo ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "La Corée du Sud"
-        },
-        {
-          "text": "Le Japon"
-        },
-        {
-          "text": "Les États-Unis"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 12
+        {"text": "La Corée du Sud"},
+        {"text": "Le Japon", "correct": true},
+        {"text": "Les États-Unis"}
+      ]
     },
     {
       "id": "jv17",
       "text": "En quelle année la PlayStation est-elle sortie en Europe ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "1991"
-        },
-        {
-          "text": "1999"
-        },
-        {
-          "text": "2003"
-        },
-        {
-          "text": "1995"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "1991"},
+        {"text": "1999"},
+        {"text": "2003"},
+        {"text": "1995", "correct": true}
+      ]
     },
     {
       "id": "jv18",
       "text": "Quel élément de la manette, manipulé au pouce, détecte l'inclinaison dans toutes les directions ?",
+      "seconds": 17,
       "choices": [
-        {
-          "text": "Le stick analogique"
-        },
-        {
-          "text": "Les boutons d'action"
-        },
-        {
-          "text": "La croix directionnelle"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 17
+        {"text": "Le stick analogique", "correct": true},
+        {"text": "Les boutons d'action"},
+        {"text": "La croix directionnelle"}
+      ]
     },
     {
       "id": "jv19",
       "text": "Dans The Legend of Zelda, comment s'appelle le héros que l'on incarne ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Epona"
-        },
-        {
-          "text": "Link"
-        },
-        {
-          "text": "Ganon"
-        },
-        {
-          "text": "Zelda"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Epona"},
+        {"text": "Link", "correct": true},
+        {"text": "Ganon"},
+        {"text": "Zelda"}
+      ]
     },
     {
       "id": "jv20",
       "text": "Lesquels de ces jeux sont édités par Nintendo ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Halo"
-        },
-        {
-          "text": "Fortnite"
-        },
-        {
-          "text": "Mario Kart"
-        },
-        {
-          "text": "Zelda"
-        },
-        {
-          "text": "Sonic"
-        },
-        {
-          "text": "Animal Crossing"
-        }
-      ],
-      "correct": [
-        2,
-        3,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Halo"},
+        {"text": "Fortnite"},
+        {"text": "Mario Kart", "correct": true},
+        {"text": "Zelda", "correct": true},
+        {"text": "Sonic"},
+        {"text": "Animal Crossing", "correct": true}
+      ]
     },
     {
       "id": "jv21",
       "text": "Le premier Game Boy affichait des images en couleur.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 10
+        {"text": "Vrai"},
+        {"text": "Faux", "correct": true}
+      ]
     },
     {
       "id": "jv22",
       "text": "Comment appelle-t-on le petit plan, dans un coin de l'écran, qui montre les alentours du joueur ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Une minicarte"
-        },
-        {
-          "text": "Un viseur"
-        },
-        {
-          "text": "Un inventaire"
-        },
-        {
-          "text": "Un menu pause"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
+        {"text": "Une minicarte", "correct": true},
+        {"text": "Un viseur"},
+        {"text": "Un inventaire"},
+        {"text": "Un menu pause"}
+      ]
     },
     {
       "id": "jv23",
       "text": "En jeu vidéo, un « bug » est une erreur de programmation.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
     },
     {
       "id": "jv24",
       "text": "Comment appelle-t-on l'ennemi puissant qui conclut souvent un niveau ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Un noob"
-        },
-        {
-          "text": "Un boss"
-        },
-        {
-          "text": "Un bot"
-        },
-        {
-          "text": "Un avatar"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Un noob"},
+        {"text": "Un boss", "correct": true},
+        {"text": "Un bot"},
+        {"text": "Un avatar"}
+      ]
     },
     {
       "id": "jv25",
       "text": "Comment appelle-t-on les boutons A, B, X et Y d'une manette ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "La croix directionnelle"
-        },
-        {
-          "text": "Le stick analogique"
-        },
-        {
-          "text": "Le pavé tactile"
-        },
-        {
-          "text": "Les boutons d'action"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 20
+        {"text": "La croix directionnelle"},
+        {"text": "Le stick analogique"},
+        {"text": "Le pavé tactile"},
+        {"text": "Les boutons d'action", "correct": true}
+      ]
     },
     {
       "id": "jv26",
       "text": "Quel studio a créé League of Legends ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Valve"
-        },
-        {
-          "text": "Blizzard"
-        },
-        {
-          "text": "Riot Games"
-        },
-        {
-          "text": "Epic Games"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "Valve"},
+        {"text": "Blizzard"},
+        {"text": "Riot Games", "correct": true},
+        {"text": "Epic Games"}
+      ]
     },
     {
       "id": "jv27",
       "text": "Lesquels de ces jeux sont des jeux de course ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Gran Turismo"
-        },
-        {
-          "text": "Tetris"
-        },
-        {
-          "text": "Portal"
-        },
-        {
-          "text": "Need for Speed"
-        },
-        {
-          "text": "Pac-Man"
-        },
-        {
-          "text": "Mario Kart"
-        }
-      ],
-      "correct": [
-        0,
-        3,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Gran Turismo", "correct": true},
+        {"text": "Tetris"},
+        {"text": "Portal"},
+        {"text": "Need for Speed", "correct": true},
+        {"text": "Pac-Man"},
+        {"text": "Mario Kart", "correct": true}
+      ]
     },
     {
       "id": "jv28",
       "text": "À quel genre appartient la série FIFA ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Combat"
-        },
-        {
-          "text": "Aventure"
-        },
-        {
-          "text": "Puzzle"
-        },
-        {
-          "text": "Rythme"
-        },
-        {
-          "text": "Course"
-        },
-        {
-          "text": "Sport"
-        }
-      ],
-      "correct": [
-        5
-      ],
-      "seconds": 20
+        {"text": "Combat"},
+        {"text": "Aventure"},
+        {"text": "Puzzle"},
+        {"text": "Rythme"},
+        {"text": "Course"},
+        {"text": "Sport", "correct": true}
+      ]
     },
     {
       "id": "jv29",
       "text": "Quelle entreprise a créé Fortnite ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Valve"
-        },
-        {
-          "text": "Ubisoft"
-        },
-        {
-          "text": "Sega"
-        },
-        {
-          "text": "Epic Games"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Valve"},
+        {"text": "Ubisoft"},
+        {"text": "Sega"},
+        {"text": "Epic Games", "correct": true}
+      ]
     },
     {
       "id": "jv31",
       "text": "Quelle société édite la série Grand Theft Auto ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Ubisoft"
-        },
-        {
-          "text": "Rockstar Games"
-        },
-        {
-          "text": "Capcom"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 12
+        {"text": "Ubisoft"},
+        {"text": "Rockstar Games", "correct": true},
+        {"text": "Capcom"}
+      ]
     },
     {
       "id": "jv32",
       "text": "Lesquels de ces jeux ont été créés par Valve ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Portal"
-        },
-        {
-          "text": "Halo"
-        },
-        {
-          "text": "Doom"
-        },
-        {
-          "text": "Diablo"
-        },
-        {
-          "text": "Half-Life"
-        },
-        {
-          "text": "Dota 2"
-        }
-      ],
-      "correct": [
-        0,
-        4,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Portal", "correct": true},
+        {"text": "Halo"},
+        {"text": "Doom"},
+        {"text": "Diablo"},
+        {"text": "Half-Life", "correct": true},
+        {"text": "Dota 2", "correct": true}
+      ]
     },
     {
       "id": "jv33",
       "text": "En quelle année est sortie la Nintendo Switch ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "2012"
-        },
-        {
-          "text": "2017"
-        },
-        {
-          "text": "2014"
-        },
-        {
-          "text": "2020"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "2012"},
+        {"text": "2017", "correct": true},
+        {"text": "2014"},
+        {"text": "2020"}
+      ]
     },
     {
       "id": "jv34",
       "text": "Quel jeu de puzzle fait tomber des pièces de quatre carrés ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Pong"
-        },
-        {
-          "text": "Tetris"
-        },
-        {
-          "text": "Pac-Man"
-        },
-        {
-          "text": "Doom"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
+        {"text": "Pong"},
+        {"text": "Tetris", "correct": true},
+        {"text": "Pac-Man"},
+        {"text": "Doom"}
+      ]
     },
     {
       "id": "jv35",
       "text": "Que veut dire « NPC » ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Personnage non-joueur"
-        },
-        {
-          "text": "Niveau presque complet"
-        },
-        {
-          "text": "Nouveau pack complet"
-        },
-        {
-          "text": "Niveau pour casual"
-        },
-        {
-          "text": "Nom de profil créé"
-        },
-        {
-          "text": "Pilote numérique central"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
+        {"text": "Personnage non-joueur", "correct": true},
+        {"text": "Niveau presque complet"},
+        {"text": "Nouveau pack complet"},
+        {"text": "Niveau pour casual"},
+        {"text": "Nom de profil créé"},
+        {"text": "Pilote numérique central"}
+      ]
     },
     {
       "id": "jv37",
       "text": "Que signifie « DLC » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Mode difficile"
-        },
-        {
-          "text": "Jeu en ligne gratuit"
-        },
-        {
-          "text": "Contenu téléchargeable"
-        },
-        {
-          "text": "Carte de sauvegarde"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "Mode difficile"},
+        {"text": "Jeu en ligne gratuit"},
+        {"text": "Contenu téléchargeable", "correct": true},
+        {"text": "Carte de sauvegarde"}
+      ]
     },
     {
       "id": "jv38",
       "text": "Lesquels de ces jeux sont des « battle royale » ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Apex Legends"
-        },
-        {
-          "text": "Minecraft"
-        },
-        {
-          "text": "PUBG"
-        },
-        {
-          "text": "FIFA"
-        },
-        {
-          "text": "Tetris"
-        },
-        {
-          "text": "Fortnite"
-        }
-      ],
-      "correct": [
-        0,
-        2,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Apex Legends", "correct": true},
+        {"text": "Minecraft"},
+        {"text": "PUBG", "correct": true},
+        {"text": "FIFA"},
+        {"text": "Tetris"},
+        {"text": "Fortnite", "correct": true}
+      ]
     },
     {
       "id": "jv39",
       "text": "Comment commence le célèbre code Konami ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Gauche, droite, gauche, droite"
-        },
-        {
-          "text": "Haut, haut, bas, bas"
-        },
-        {
-          "text": "A, B, A, B"
-        },
-        {
-          "text": "Bas, bas, haut, haut"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Gauche, droite, gauche, droite"},
+        {"text": "Haut, haut, bas, bas", "correct": true},
+        {"text": "A, B, A, B"},
+        {"text": "Bas, bas, haut, haut"}
+      ]
     },
     {
       "id": "jv40",
       "text": "À quel genre appartient Street Fighter ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Course"
-        },
-        {
-          "text": "Puzzle"
-        },
-        {
-          "text": "Combat"
-        },
-        {
-          "text": "Sport"
-        },
-        {
-          "text": "Rythme"
-        },
-        {
-          "text": "Plateforme"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"text": "Course"},
+        {"text": "Puzzle"},
+        {"text": "Combat", "correct": true},
+        {"text": "Sport"},
+        {"text": "Rythme"},
+        {"text": "Plateforme"}
+      ]
     },
     {
       "id": "jv42",
       "text": "En quelle année est sortie la Game Boy ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "1983"
-        },
-        {
-          "text": "1989"
-        },
-        {
-          "text": "1994"
-        },
-        {
-          "text": "1999"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "1983"},
+        {"text": "1989", "correct": true},
+        {"text": "1994"},
+        {"text": "1999"}
+      ]
     },
     {
       "id": "jv43",
       "text": "Lesquels de ces jeux sont sortis avant l'an 2000 ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Fortnite"
-        },
-        {
-          "text": "Pac-Man"
-        },
-        {
-          "text": "Minecraft"
-        },
-        {
-          "text": "Tetris"
-        },
-        {
-          "text": "Doom"
-        },
-        {
-          "text": "Portal"
-        }
-      ],
-      "correct": [
-        1,
-        3,
-        4
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Fortnite"},
+        {"text": "Pac-Man", "correct": true},
+        {"text": "Minecraft"},
+        {"text": "Tetris", "correct": true},
+        {"text": "Doom", "correct": true},
+        {"text": "Portal"}
+      ]
     },
     {
       "id": "jv44",
       "text": "Que fait un « speedrunner » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Construit des consoles"
-        },
-        {
-          "text": "Crée des niveaux"
-        },
-        {
-          "text": "Teste les jeux avant sortie"
-        },
-        {
-          "text": "Finit un jeu au plus vite"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Construit des consoles"},
+        {"text": "Crée des niveaux"},
+        {"text": "Teste les jeux avant sortie"},
+        {"text": "Finit un jeu au plus vite", "correct": true}
+      ]
     },
     {
       "id": "jv45",
       "text": "Que signifie « RPG » dans le monde du jeu vidéo ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Jeu de plateforme"
-        },
-        {
-          "text": "Jeu de course"
-        },
-        {
-          "text": "Jeu de combat"
-        },
-        {
-          "text": "Jeu de rôle"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Jeu de plateforme"},
+        {"text": "Jeu de course"},
+        {"text": "Jeu de combat"},
+        {"text": "Jeu de rôle", "correct": true}
+      ]
     },
     {
       "id": "jv46",
       "text": "Quel jeu d'arcade de 1972 simule un tennis de table avec deux raquettes et une balle ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Space Invaders"
-        },
-        {
-          "text": "Tetris"
-        },
-        {
-          "text": "Pong"
-        },
-        {
-          "text": "Pac-Man"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"text": "Space Invaders"},
+        {"text": "Tetris"},
+        {"text": "Pong", "correct": true},
+        {"text": "Pac-Man"}
+      ]
     },
     {
       "id": "jv47",
       "text": "Que veut dire « PvP » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Joueur contre joueur"
-        },
-        {
-          "text": "Pause virtuelle"
-        },
-        {
-          "text": "Pack vidéo premium"
-        },
-        {
-          "text": "Points de vie perdus"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "Joueur contre joueur", "correct": true},
+        {"text": "Pause virtuelle"},
+        {"text": "Pack vidéo premium"},
+        {"text": "Points de vie perdus"}
+      ]
     },
     {
       "id": "jv48",
       "text": "Lesquels de ces studios sont installés en France ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Blizzard"
-        },
-        {
-          "text": "Capcom"
-        },
-        {
-          "text": "Valve"
-        },
-        {
-          "text": "Ubisoft"
-        },
-        {
-          "text": "Don't Nod"
-        },
-        {
-          "text": "Quantic Dream"
-        }
-      ],
-      "correct": [
-        3,
-        4,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Blizzard"},
+        {"text": "Capcom"},
+        {"text": "Valve"},
+        {"text": "Ubisoft", "correct": true},
+        {"text": "Don't Nod", "correct": true},
+        {"text": "Quantic Dream", "correct": true}
+      ]
     },
     {
       "id": "jv49",
       "text": "Quelle entreprise a créé la console portable Game Boy ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Sony"
-        },
-        {
-          "text": "Atari"
-        },
-        {
-          "text": "Sega"
-        },
-        {
-          "text": "Nintendo"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Sony"},
+        {"text": "Atari"},
+        {"text": "Sega"},
+        {"text": "Nintendo", "correct": true}
+      ]
     },
     {
       "id": "jv50",
       "text": "Quel jeu de construction, sorti en 2011, est fait de blocs cubiques ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Portal"
-        },
-        {
-          "text": "Rayman"
-        },
-        {
-          "text": "Tetris"
-        },
-        {
-          "text": "Minecraft"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 20
+        {"text": "Portal"},
+        {"text": "Rayman"},
+        {"text": "Tetris"},
+        {"text": "Minecraft", "correct": true}
+      ]
     },
     {
       "id": "jv51",
       "text": "Que signifie « Game Over » ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Niveau suivant"
-        },
-        {
-          "text": "Bonus gagné"
-        },
-        {
-          "text": "Partie terminée"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 12
+        {"text": "Niveau suivant"},
+        {"text": "Bonus gagné"},
+        {"text": "Partie terminée", "correct": true}
+      ]
     },
     {
       "id": "jv52",
       "text": "Quel est le prénom du frère de Mario ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Yoshi"
-        },
-        {
-          "text": "Wario"
-        },
-        {
-          "text": "Toad"
-        },
-        {
-          "text": "Bowser"
-        },
-        {
-          "text": "Peach"
-        },
-        {
-          "text": "Luigi"
-        }
-      ],
-      "correct": [
-        5
-      ],
-      "seconds": 20
+        {"text": "Yoshi"},
+        {"text": "Wario"},
+        {"text": "Toad"},
+        {"text": "Bowser"},
+        {"text": "Peach"},
+        {"text": "Luigi", "correct": true}
+      ]
     },
     {
       "id": "jv53",
       "text": "Quel jeu classique des vieux téléphones portables fait grandir un serpent qui mange des pommes ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Snake"
-        },
-        {
-          "text": "Sudoku"
-        },
-        {
-          "text": "Pong"
-        },
-        {
-          "text": "Tetris"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
+        {"text": "Snake", "correct": true},
+        {"text": "Sudoku"},
+        {"text": "Pong"},
+        {"text": "Tetris"}
+      ]
     },
     {
       "id": "jv54",
       "text": "Quel créateur japonais est à l'origine de Mario et de Zelda ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Satoru Iwata"
-        },
-        {
-          "text": "Hideo Kojima"
-        },
-        {
-          "text": "Shigeru Miyamoto"
-        },
-        {
-          "text": "Yu Suzuki"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "Satoru Iwata"},
+        {"text": "Hideo Kojima"},
+        {"text": "Shigeru Miyamoto", "correct": true},
+        {"text": "Yu Suzuki"}
+      ]
     },
     {
       "id": "jv55",
       "text": "Lesquelles de ces entreprises ont fabriqué des consoles de salon ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Ubisoft"
-        },
-        {
-          "text": "Nintendo"
-        },
-        {
-          "text": "Blizzard"
-        },
-        {
-          "text": "Sega"
-        },
-        {
-          "text": "Capcom"
-        },
-        {
-          "text": "Sony"
-        }
-      ],
-      "correct": [
-        1,
-        3,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Ubisoft"},
+        {"text": "Nintendo", "correct": true},
+        {"text": "Blizzard"},
+        {"text": "Sega", "correct": true},
+        {"text": "Capcom"},
+        {"text": "Sony", "correct": true}
+      ]
     },
     {
       "id": "jv56",
       "text": "Que désigne le mot « noob » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Un joueur très fort"
-        },
-        {
-          "text": "Un code secret"
-        },
-        {
-          "text": "Un ennemi final"
-        },
-        {
-          "text": "Un joueur débutant"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Un joueur très fort"},
+        {"text": "Un code secret"},
+        {"text": "Un ennemi final"},
+        {"text": "Un joueur débutant", "correct": true}
+      ]
     },
     {
       "id": "jv57",
       "text": "Un niveau de sauts, de plateformes et de pièces à ramasser est typique de quel genre ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Jeu de cartes"
-        },
-        {
-          "text": "Course"
-        },
-        {
-          "text": "Combat"
-        },
-        {
-          "text": "Plateforme"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 20
+        {"text": "Jeu de cartes"},
+        {"text": "Course"},
+        {"text": "Combat"},
+        {"text": "Plateforme", "correct": true}
+      ]
     },
     {
       "id": "jv58",
       "text": "Que mesurent les « XP » dans un jeu ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "La vitesse"
-        },
-        {
-          "text": "La puissance de la console"
-        },
-        {
-          "text": "L'expérience"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 12
+        {"text": "La vitesse"},
+        {"text": "La puissance de la console"},
+        {"text": "L'expérience", "correct": true}
+      ]
     },
     {
       "id": "jv59",
       "text": "En quelle année est sorti Super Mario Bros. au Japon ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "1992"
-        },
-        {
-          "text": "2001"
-        },
-        {
-          "text": "1975"
-        },
-        {
-          "text": "1985"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "1992"},
+        {"text": "2001"},
+        {"text": "1975"},
+        {"text": "1985", "correct": true}
+      ]
     },
     {
       "id": "jv60",
       "text": "Lesquelles de ces consoles sont portables ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Dreamcast"
-        },
-        {
-          "text": "Game Boy"
-        },
-        {
-          "text": "PSP"
-        },
-        {
-          "text": "Nintendo DS"
-        },
-        {
-          "text": "PlayStation 2"
-        },
-        {
-          "text": "Xbox 360"
-        }
-      ],
-      "correct": [
-        1,
-        2,
-        3
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Dreamcast"},
+        {"text": "Game Boy", "correct": true},
+        {"text": "PSP", "correct": true},
+        {"text": "Nintendo DS", "correct": true},
+        {"text": "PlayStation 2"},
+        {"text": "Xbox 360"}
+      ]
     },
     {
       "id": "jv61",
       "text": "Quelle entreprise a créé Pokémon GO en 2016 ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Niantic"
-        },
-        {
-          "text": "Nintendo"
-        },
-        {
-          "text": "Game Freak"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 12
+        {"text": "Niantic", "correct": true},
+        {"text": "Nintendo"},
+        {"text": "Game Freak"}
+      ]
     },
     {
       "id": "jv62",
       "text": "Comment appelle-t-on ce support de jeu à puces, qu'on enfiche dans la console ?",
       "image": "/quiz/jeux-video/jv62.jpg",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Un disque"
-        },
-        {
-          "text": "Une cassette audio"
-        },
-        {
-          "text": "Une cartouche"
-        },
-        {
-          "text": "Une carte SD"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"text": "Un disque"},
+        {"text": "Une cassette audio"},
+        {"text": "Une cartouche", "correct": true},
+        {"text": "Une carte SD"}
+      ]
     },
     {
       "id": "jv63",
       "text": "Quelle entreprise a créé World of Warcraft ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Blizzard"
-        },
-        {
-          "text": "Epic Games"
-        },
-        {
-          "text": "Riot Games"
-        },
-        {
-          "text": "Valve"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "Blizzard", "correct": true},
+        {"text": "Epic Games"},
+        {"text": "Riot Games"},
+        {"text": "Valve"}
+      ]
     },
     {
       "id": "jv64",
       "text": "Doom est un jeu de tir à la première personne.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
     },
     {
       "id": "jv65",
       "text": "Que mesure généralement la barre verte en haut à gauche de l'écran dans un jeu ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Le temps restant"
-        },
-        {
-          "text": "La vitesse"
-        },
-        {
-          "text": "La vie du personnage"
-        },
-        {
-          "text": "Le volume sonore"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"text": "Le temps restant"},
+        {"text": "La vitesse"},
+        {"text": "La vie du personnage", "correct": true},
+        {"text": "Le volume sonore"}
+      ]
     },
     {
       "id": "jv66",
       "text": "Dans quel pays Ubisoft est-il né ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "La France"
-        },
-        {
-          "text": "Le Canada"
-        },
-        {
-          "text": "Le Japon"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 12
+        {"text": "La France", "correct": true},
+        {"text": "Le Canada"},
+        {"text": "Le Japon"}
+      ]
     },
     {
       "id": "jv67",
       "text": "Lesquels de ces objets servent à jouer aux jeux vidéo ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Un aspirateur"
-        },
-        {
-          "text": "Un grille-pain"
-        },
-        {
-          "text": "Un volant de course"
-        },
-        {
-          "text": "Une manette"
-        },
-        {
-          "text": "Un casque de réalité virtuelle"
-        },
-        {
-          "text": "Une imprimante"
-        }
-      ],
-      "correct": [
-        2,
-        3,
-        4
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Un aspirateur"},
+        {"text": "Un grille-pain"},
+        {"text": "Un volant de course", "correct": true},
+        {"text": "Une manette", "correct": true},
+        {"text": "Un casque de réalité virtuelle", "correct": true},
+        {"text": "Une imprimante"}
+      ]
     },
     {
       "id": "jv68",
       "text": "Quelle console portable à deux écrans Nintendo a-t-elle sortie en 2004 ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "La Dreamcast"
-        },
-        {
-          "text": "La Nintendo DS"
-        },
-        {
-          "text": "La Game Boy Color"
-        },
-        {
-          "text": "La PSP"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "La Dreamcast"},
+        {"text": "La Nintendo DS", "correct": true},
+        {"text": "La Game Boy Color"},
+        {"text": "La PSP"}
+      ]
     },
     {
       "id": "jv69",
       "text": "Comment appelle-t-on la pièce en forme de croix d'une manette, qui sert à se déplacer dans quatre directions ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Le stick analogique"
-        },
-        {
-          "text": "Les boutons d'action"
-        },
-        {
-          "text": "La croix directionnelle"
-        },
-        {
-          "text": "La gâchette"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"text": "Le stick analogique"},
+        {"text": "Les boutons d'action"},
+        {"text": "La croix directionnelle", "correct": true},
+        {"text": "La gâchette"}
+      ]
     },
     {
       "id": "jv70",
       "text": "En quelle année est sortie la console Wii ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "2001"
-        },
-        {
-          "text": "2006"
-        },
-        {
-          "text": "1998"
-        },
-        {
-          "text": "2010"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "2001"},
+        {"text": "2006", "correct": true},
+        {"text": "1998"},
+        {"text": "2010"}
+      ]
     },
     {
       "id": "jv71",
       "text": "En quelle année l'Atari 2600 est-il apparu ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "1992"
-        },
-        {
-          "text": "1985"
-        },
-        {
-          "text": "1977"
-        },
-        {
-          "text": "1969"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "1992"},
+        {"text": "1985"},
+        {"text": "1977", "correct": true},
+        {"text": "1969"}
+      ]
     },
     {
       "id": "jv72",
       "text": "Lesquels désignent des personnages contrôlés par l'ordinateur ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Un bot"
-        },
-        {
-          "text": "Un NPC"
-        },
-        {
-          "text": "Un avatar"
-        },
-        {
-          "text": "Un streamer"
-        }
-      ],
-      "correct": [
-        0,
-        1
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Un bot", "correct": true},
+        {"text": "Un NPC", "correct": true},
+        {"text": "Un avatar"},
+        {"text": "Un streamer"}
+      ]
     },
     {
       "id": "jv73",
       "text": "Quelle entreprise a créé la console Xbox ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Nintendo"
-        },
-        {
-          "text": "Microsoft"
-        },
-        {
-          "text": "Sega"
-        },
-        {
-          "text": "Sony"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Nintendo"},
+        {"text": "Microsoft", "correct": true},
+        {"text": "Sega"},
+        {"text": "Sony"}
+      ]
     },
     {
       "id": "jv74",
       "text": "Comment appelle-t-on chacun des petits carrés colorés qui composent une image numérique ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Des vecteurs"
-        },
-        {
-          "text": "Des pixels"
-        },
-        {
-          "text": "Des sprites"
-        },
-        {
-          "text": "Des voxels"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
+        {"text": "Des vecteurs"},
+        {"text": "Des pixels", "correct": true},
+        {"text": "Des sprites"},
+        {"text": "Des voxels"}
+      ]
     },
     {
       "id": "jv75",
       "text": "Quel studio japonais a créé la série Pokémon ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Sega"
-        },
-        {
-          "text": "Capcom"
-        },
-        {
-          "text": "Game Freak"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 12
+        {"text": "Sega"},
+        {"text": "Capcom"},
+        {"text": "Game Freak", "correct": true}
+      ]
+    },
+    {
+      "id": "jv76",
+      "text": "Dans « Donkey Kong » (1981), Mario est un charpentier.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
+    },
+    {
+      "id": "jv77",
+      "text": "Dans la série « Zelda », le héros que l'on incarne s'appelle Zelda.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai"},
+        {"text": "Faux", "correct": true}
+      ]
+    },
+    {
+      "id": "jv78",
+      "text": "Minecraft a été créé par Markus « Notch » Persson.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
+    },
+    {
+      "id": "jv79",
+      "text": "Pikachu porte le numéro 25 dans le Pokédex national.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
+    },
+    {
+      "id": "jv80",
+      "text": "« Grand Theft Auto V » est sorti en 2013.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
+    },
+    {
+      "id": "jv81",
+      "text": "Comment s'appelle la princesse que Mario cherche à sauver ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Peach", "correct": true},
+        {"text": "Daisy"},
+        {"text": "Rosalina"},
+        {"text": "Zelda"}
+      ]
+    },
+    {
+      "id": "jv82",
+      "text": "Comment s'appelle le dinosaure vert, ami de Mario ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Bowser"},
+        {"text": "Toad"},
+        {"text": "Wario"},
+        {"text": "Yoshi", "correct": true}
+      ]
+    },
+    {
+      "id": "jv83",
+      "text": "Quel studio polonais a créé « The Witcher 3 » ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Techland"},
+        {"text": "11 bit studios"},
+        {"text": "CD Projekt RED", "correct": true},
+        {"text": "People Can Fly"}
+      ]
+    },
+    {
+      "id": "jv84",
+      "text": "Quel studio a développé « The Elder Scrolls V: Skyrim » ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "BioWare"},
+        {"text": "Bethesda", "correct": true},
+        {"text": "Obsidian"},
+        {"text": "Ubisoft"}
+      ]
+    },
+    {
+      "id": "jv85",
+      "text": "Quel studio japonais a créé « Dark Souls » ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "FromSoftware", "correct": true},
+        {"text": "Capcom"},
+        {"text": "Square Enix"},
+        {"text": "Konami"}
+      ]
+    },
+    {
+      "id": "jv86",
+      "text": "Dans quel jeu rencontre-t-on le monstre explosif nommé Creeper ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Terraria"},
+        {"text": "Roblox"},
+        {"text": "Fortnite"},
+        {"text": "Minecraft", "correct": true}
+      ]
+    },
+    {
+      "id": "jv87",
+      "text": "Dans quelle série incarne-t-on le Spartan Master Chief ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Gears of War"},
+        {"text": "Destiny"},
+        {"text": "Halo", "correct": true},
+        {"text": "Doom"}
+      ]
+    },
+    {
+      "id": "jv88",
+      "text": "Dans quelle série incarne-t-on le guerrier Kratos ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Devil May Cry"},
+        {"text": "God of War", "correct": true},
+        {"text": "Bayonetta"},
+        {"text": "Darksiders"}
+      ]
+    },
+    {
+      "id": "jv89",
+      "text": "Dans quelle série incarne-t-on le chasseur de trésors Nathan Drake ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Uncharted", "correct": true},
+        {"text": "Tomb Raider"},
+        {"text": "Assassin's Creed"},
+        {"text": "Far Cry"}
+      ]
+    },
+    {
+      "id": "jv90",
+      "text": "Dans quelle série incarne-t-on l'archéologue Lara Croft ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Uncharted"},
+        {"text": "Indiana Jones"},
+        {"text": "Prince of Persia"},
+        {"text": "Tomb Raider", "correct": true}
+      ]
+    },
+    {
+      "id": "jv91",
+      "text": "Quel jeu « Zelda » est sorti avec la Nintendo Switch en 2017 ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Skyward Sword"},
+        {"text": "Twilight Princess"},
+        {"text": "Breath of the Wild", "correct": true},
+        {"text": "Link's Awakening"}
+      ]
+    },
+    {
+      "id": "jv92",
+      "text": "Quel jeu de Rockstar sorti en 2018 se déroule dans l'Ouest américain ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Grand Theft Auto V"},
+        {"text": "Red Dead Redemption 2", "correct": true},
+        {"text": "L.A. Noire"},
+        {"text": "Bully"}
+      ]
+    },
+    {
+      "id": "jv93",
+      "text": "Dans quel jeu s'installe-t-on sur une île avec Tom Nook ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Animal Crossing", "correct": true},
+        {"text": "Stardew Valley"},
+        {"text": "Les Sims"},
+        {"text": "Harvest Moon"}
+      ]
+    },
+    {
+      "id": "jv94",
+      "text": "Comment s'appelle le compagnon à deux queues de Sonic ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Knuckles"},
+        {"text": "Shadow"},
+        {"text": "Amy"},
+        {"text": "Tails", "correct": true}
+      ]
+    },
+    {
+      "id": "jv95",
+      "text": "Comment s'appelle la ville fictive de « GTA V » ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Vice City"},
+        {"text": "Liberty City"},
+        {"text": "Los Santos", "correct": true},
+        {"text": "San Fierro"}
+      ]
+    },
+    {
+      "id": "jv96",
+      "text": "Quelle série d'Ubisoft met en scène la Confrérie des Assassins ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Far Cry"},
+        {"text": "Assassin's Creed", "correct": true},
+        {"text": "Watch Dogs"},
+        {"text": "Prince of Persia"}
+      ]
+    },
+    {
+      "id": "jv97",
+      "text": "Quelle console Sega est sortie en 1998 au Japon ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "La Dreamcast", "correct": true},
+        {"text": "La Saturn"},
+        {"text": "La Mega Drive"},
+        {"text": "La Game Gear"}
+      ]
+    },
+    {
+      "id": "jv98",
+      "text": "Lesquels sont des personnages de l'univers de Mario ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Kirby"},
+        {"text": "Wario", "correct": true},
+        {"text": "Link"},
+        {"text": "Sonic"},
+        {"text": "Toad", "correct": true},
+        {"text": "Peach", "correct": true}
+      ]
+    },
+    {
+      "id": "jv99",
+      "text": "Lesquels sont des jeux de FromSoftware ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Cyberpunk 2077"},
+        {"text": "Skyrim"},
+        {"text": "Sekiro", "correct": true},
+        {"text": "Elden Ring", "correct": true},
+        {"text": "Bloodborne", "correct": true},
+        {"text": "Fallout 4"}
+      ]
+    },
+    {
+      "id": "jv100",
+      "text": "Lesquelles sont des consoles de Sony ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "La Xbox 360"},
+        {"text": "La Wii"},
+        {"text": "La Dreamcast"},
+        {"text": "La PS Vita", "correct": true},
+        {"text": "La PlayStation 2", "correct": true},
+        {"text": "La PSP", "correct": true}
+      ]
+    },
+    {
+      "id": "jv101",
+      "text": "Lesquels sont des jeux d'Ubisoft ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Halo"},
+        {"text": "God of War"},
+        {"text": "Doom"},
+        {"text": "Rayman", "correct": true},
+        {"text": "Assassin's Creed", "correct": true},
+        {"text": "Far Cry", "correct": true}
+      ]
+    },
+    {
+      "id": "jv102",
+      "text": "Lesquels sont des jeux de plateformes ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Tetris"},
+        {"text": "Super Mario Bros.", "correct": true},
+        {"text": "FIFA"},
+        {"text": "Rayman", "correct": true},
+        {"text": "Call of Duty"},
+        {"text": "Crash Bandicoot", "correct": true}
+      ]
+    },
+    {
+      "id": "jv103",
+      "text": "Lesquels sont des jeux de stratégie ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Age of Empires", "correct": true},
+        {"text": "Tetris"},
+        {"text": "StarCraft", "correct": true},
+        {"text": "Civilization", "correct": true},
+        {"text": "FIFA"},
+        {"text": "Pong"}
+      ]
+    },
+    {
+      "id": "jv104",
+      "text": "Lesquels sont des jeux de la série « Zelda » ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Twilight Princess", "correct": true},
+        {"text": "Star Fox"},
+        {"text": "Majora's Mask", "correct": true},
+        {"text": "Ocarina of Time", "correct": true},
+        {"text": "Metroid Prime"},
+        {"text": "Kirby"}
+      ]
     }
   ]
 }

@@ -20,6 +20,7 @@ const QUESTIONS = {
   film: "De quel film vient ce morceau ?", dessin_anime: "De quel dessin animé vient ce morceau ?", serie: "De quelle série vient ce morceau ?",
   jeu: "De quel jeu vient ce morceau ?", album: "De quel album vient ce morceau ?",
 };
+const KINDS = { film: "le film", dessin_anime: "le dessin animé", serie: "la série", jeu: "le jeu", album: "l’album", artiste: "l’artiste", groupe: "le groupe" };
 const DEFAULT_START = 15; // sans « debut » : on saute les 15 premières secondes (silences, dialogues d'ouverture)
 const DEFAULT_SECONDS = 15;
 
@@ -50,13 +51,33 @@ function sourceOf(m, where) {
   return { type: "file", path: String(m.fichier).trim() };
 }
 
+const TRACK_KEYS = new Set(["titre", "info", "source", "ecoute", "question"]);
+/** Morceau du fichier (objets : info, source, ecoute, question) → champs plats lus par le reste du générateur. */
+function flatTrack(m, where) {
+  for (const k of Object.keys(m)) if (!TRACK_KEYS.has(k)) throw new Error(`${where} : champ inconnu « ${k} » (attendu : ${[...TRACK_KEYS].join(", ")})`);
+  const obj = (v, name, keys) => {
+    if (v === undefined) return {};
+    if (typeof v !== "object" || v === null || Array.isArray(v)) throw new Error(`${where} : "${name}" doit être un objet`);
+    for (const k of Object.keys(v)) if (!keys.includes(k)) throw new Error(`${where} : ${name}.${k} inconnu (attendu : ${keys.join(", ")})`);
+    return v;
+  };
+  const info = obj(m.info, "info", ["type", "valeur"]);
+  if (m.info !== undefined && (!info.type || info.valeur === undefined)) throw new Error(`${where} : "info" demande { "type": "film", "valeur": "…" }`);
+  if (info.type && RESERVED.has(info.type)) throw new Error(`${where} : info.type « ${info.type} » est réservé`);
+  const source = obj(m.source, "source", ["youtube", "itunes", "url", "fichier"]);
+  const ecoute = obj(m.ecoute, "ecoute", ["debut", "duree", "refrain"]);
+  const q = obj(m.question, "question", ["demande", "texte", "reponse", "fausses"]);
+  return { titre: m.titre, ...(info.type ? { [info.type]: info.valeur } : {}), ...source, ...ecoute, demande: q.demande, question: q.texte, reponse: q.reponse, fausses: q.fausses };
+}
+
 function fromLibrary(entry, file) {
   const name = String(entry.theme ?? "").trim();
   if (!name) throw new Error(`${file} : un thème sans "theme"`);
   const id = slug(name);
-  const items = (entry.musiques ?? []).map((m, n) => {
-    const where = `${file} › ${name} › #${n + 1} « ${m.titre ?? "?"} »`;
-    if (!m.titre) throw new Error(`${where} : "titre" manquant`);
+  const items = (entry.musiques ?? []).map((raw, n) => {
+    const where = `${file} › ${name} › #${n + 1} « ${raw.titre ?? "?"} »`;
+    if (!raw.titre) throw new Error(`${where} : "titre" manquant`);
+    const m = flatTrack(raw, where);
     const key = Object.keys(m).find((k) => !RESERVED.has(k));
     const second = key ? String(m[key]).trim() : "";
     return { n, where, key, title: String(m.titre).trim(), second, source: sourceOf(m, where), start: timecode(m.debut, where), chorus: timecode(m.refrain, where), seconds: timecode(m.duree, where), question: m.question, demande: m.demande, reponse: m.reponse, fausses: m.fausses };
@@ -100,7 +121,7 @@ function fromLibrary(entry, file) {
       id: `${id.slice(0, 3)}${String(it.n + 1).padStart(3, "0")}`,
       title: ask === "title" ? answer : it.title, artist: ask === "artist" ? answer : it.second || it.title, ask, // la bonne réponse écrite à la main est aussi ce qui s'affiche à la révélation
       choices: choices.map((text) => ({ text })), correct: [pos], seconds,
-      source: it.source, ...(start ? { start } : {}), ...(it.chorus !== undefined ? { chorus: it.chorus } : {}), ...(q ? { question: q } : {}),
+      source: it.source, ...(start ? { start } : {}), ...(it.chorus !== undefined ? { chorus: it.chorus } : {}), ...(q ? { question: q } : {}), ...(ask === "artist" ? { kind: KINDS[it.key] ?? "la réponse" } : {}),
     });
   }
   const hue = Number.isFinite(entry.hue) ? entry.hue : hash(name) % 360;

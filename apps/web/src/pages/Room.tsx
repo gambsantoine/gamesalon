@@ -22,6 +22,7 @@ export function Room({ id }: { id?: string }) {
   const [confirmClose, setConfirmClose] = useState(false);
   const [sheet, setSheet] = useState(false);
   const [confirmQuit, setConfirmQuit] = useState(false);
+  const [editing, setEditing] = useState(false);
   const [hostStep, setHostStep] = useState<HostStep>("lobby");
   const [slot, setSlot] = useState<HTMLElement | null>(null); // emplacement du chrono dans l'en-tête de jeu du téléphone
   const wide = useWide(); // le format d'affichage dépend de l'appareil (ordinateur/tablette/TV ou téléphone), pas du mode de la room
@@ -48,6 +49,11 @@ export function Room({ id }: { id?: string }) {
     window.addEventListener("popstate", block, true);
     return () => window.removeEventListener("popstate", block, true);
   }, []);
+  // Le profil affiché est celui du serveur (pseudo refusé = on garde l'ancien) ; mémorisé pour les prochaines rooms.
+  useEffect(() => {
+    const me = view?.players.find((p) => p.playerId === view.you.playerId);
+    if (me && profile && (me.pseudo !== profile.pseudo || me.avatar !== profile.avatar)) { const p = { pseudo: me.pseudo, avatar: me.avatar }; saveProfile(p); setProfile(p); }
+  }, [view]); // eslint-disable-line react-hooks/exhaustive-deps
   // La partie a démarré (ou fini) : on quitte le choix du jeu / du thème.
   useEffect(() => { if (view && view.phase !== "lobby") setHostStep("lobby"); }, [view?.phase]);
   // L'appareil est dans une autre room que celle de l'adresse : on le ramène dans la sienne.
@@ -103,15 +109,19 @@ export function Room({ id }: { id?: string }) {
   }
 
   const isHost = view.you.role === "host";
+  const canEdit = view.phase === "lobby" && !!view.you.playerId; // pseudo et avatar : modifiables tant que la partie n'est pas lancée
+  const editor = editing && canEdit && <ProfileForm initial={profile} submitLabel={t.save} onCancel={() => setEditing(false)} onDone={(p) => { conn.send({ t: "profile", ...p }); setEditing(false); }} />;
   // Appareil large (ordinateur, tablette) : affichage « grand écran » des maquettes, quel que soit le mode de la room.
   // Hôte : les contrôles d'animation sont dans la barre du bas ; les autres joueurs répondent dans le jeu.
   if (wide) {
     const animator = view.mode === "host" && isHost; // l'écran de l'animateur est l'écran principal : pas de réactions à envoyer
     return (
       <DisplayRoom view={view} status={status}>
+        {canEdit && <button type="button" onClick={() => setEditing(true)} aria-label={t.editProfile} title={t.editProfile} className="d-icon" style={{ order: -3 }}><Avatar seed={profile.avatar} size={36} /></button>}
         {isHost ? <AdminPanel view={view} wide /> : <span />}
         {animator ? <span /> : <ReactionsMenu />}
-        {leaveButton("d-pinkline", view.phase !== "results")}
+        <span className="corner corner-1">{leaveButton("d-pinkline", view.phase !== "results")}</span>
+        {editor}
       </DisplayRoom>
     );
   }
@@ -133,7 +143,7 @@ export function Room({ id }: { id?: string }) {
   }
   return wrap(
     <>
-      {!playing && <PhoneNav profile={profile} />}
+      {!playing && <PhoneNav profile={profile} onEdit={canEdit ? () => setEditing(true) : undefined} />}
       <main className={`flex min-h-0 flex-1 flex-col overflow-x-hidden px-4 ${hostLobby ? "gap-[1.125rem] overflow-y-auto pt-1" : view.phase === "lobby" ? "gap-3.5 overflow-hidden pt-2" : "gap-3 overflow-y-auto pt-2"}`}>
         {playing && (
           <div className="flex min-h-11 shrink-0 items-center justify-between gap-2">
@@ -181,6 +191,7 @@ export function Room({ id }: { id?: string }) {
           <p>{t.quitGameText}</p>
         </ConfirmModal>
       )}
+      {editor}
       <div className="shrink-0 border-t-2 border-card px-4 pt-1.5" style={{ paddingBottom: "max(.5rem, env(safe-area-inset-bottom))" }}>
         {hostLobby && <div className="pb-2 pt-1.5"><HostLobbyActions view={view} onPickGame={() => setHostStep("games")} onClose={() => setConfirmClose(true)} /></div>}
         <ReactionsMenu />

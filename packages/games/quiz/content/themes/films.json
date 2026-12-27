@@ -8,1600 +8,1119 @@
     {
       "id": "fi01",
       "text": "« Avatar » (2009) a été réalisé par James Cameron.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
     },
     {
       "id": "fi02",
       "text": "Comment s'appelle cet accessoire de tournage ?",
       "image": "/quiz/films/fi02.png",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Un clap"
-        },
-        {
-          "text": "Un moniteur"
-        },
-        {
-          "text": "Une perche"
-        },
-        {
-          "text": "Un travelling"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
+        {"text": "Un clap", "correct": true},
+        {"text": "Un moniteur"},
+        {"text": "Une perche"},
+        {"text": "Un travelling"}
+      ]
     },
     {
       "id": "fi03",
       "text": "Lesquels de ces films sont réalisés par Tim Burton ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Big Fish"
-        },
-        {
-          "text": "Jumanji"
-        },
-        {
-          "text": "Edward aux mains d'argent"
-        },
-        {
-          "text": "Beetlejuice"
-        },
-        {
-          "text": "Gladiator"
-        },
-        {
-          "text": "Forrest Gump"
-        }
-      ],
-      "correct": [
-        0,
-        2,
-        3
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Big Fish", "correct": true},
+        {"text": "Jumanji"},
+        {"text": "Edward aux mains d'argent", "correct": true},
+        {"text": "Beetlejuice", "correct": true},
+        {"text": "Gladiator"},
+        {"text": "Forrest Gump"}
+      ]
     },
     {
       "id": "fi04",
       "text": "« Le Roi Lion » est un film d'animation de Pixar.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 10
+        {"text": "Vrai"},
+        {"text": "Faux", "correct": true}
+      ]
     },
     {
       "id": "fi05",
       "text": "« Toy Story » (1995) est le premier long métrage entièrement en images de synthèse.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
     },
     {
       "id": "fi06",
       "text": "« Le Parrain » a été réalisé par Steven Spielberg.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 10
+        {"text": "Vrai"},
+        {"text": "Faux", "correct": true}
+      ]
     },
     {
       "id": "fi07",
       "text": "Quel film de Steven Spielberg (1975) met en scène un requin géant ?",
       "image": "/quiz/films/fi07.jpg",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "E.T."
-        },
-        {
-          "text": "La Liste de Schindler"
-        },
-        {
-          "text": "Les Dents de la mer"
-        },
-        {
-          "text": "Duel"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"text": "E.T."},
+        {"text": "La Liste de Schindler"},
+        {"text": "Les Dents de la mer", "correct": true},
+        {"text": "Duel"}
+      ]
     },
     {
       "id": "fi08",
       "text": "Lesquels de ces films sont des films Pixar ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Là-haut"
-        },
-        {
-          "text": "L'Âge de glace"
-        },
-        {
-          "text": "Monstres & Cie"
-        },
-        {
-          "text": "Shrek"
-        }
-      ],
-      "correct": [
-        0,
-        2
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Là-haut", "correct": true},
+        {"text": "L'Âge de glace"},
+        {"text": "Monstres & Cie", "correct": true},
+        {"text": "Shrek"}
+      ]
     },
     {
       "id": "fi09",
       "text": "« Gladiator » (2000) a été réalisé par Ridley Scott.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
     },
     {
       "id": "fi10",
       "text": "Qui a réalisé « Inception » ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Steven Spielberg"
-        },
-        {
-          "text": "Christopher Nolan"
-        },
-        {
-          "text": "Ridley Scott"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 12
+        {"text": "Steven Spielberg"},
+        {"text": "Christopher Nolan", "correct": true},
+        {"text": "Ridley Scott"}
+      ]
     },
     {
       "id": "fi11",
       "text": "Quel film de 1997, signé James Cameron, raconte le naufrage d'un célèbre paquebot ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Terminator 2"
-        },
-        {
-          "text": "Titanic"
-        },
-        {
-          "text": "Abyss"
-        },
-        {
-          "text": "Avatar"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
+        {"text": "Terminator 2"},
+        {"text": "Titanic", "correct": true},
+        {"text": "Abyss"},
+        {"text": "Avatar"}
+      ]
     },
     {
       "id": "fi12",
       "text": "Quel animal est le héros de « Babe » ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Un mouton"
-        },
-        {
-          "text": "Un cochon"
-        },
-        {
-          "text": "Un chien"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 12
+        {"text": "Un mouton"},
+        {"text": "Un cochon", "correct": true},
+        {"text": "Un chien"}
+      ]
     },
     {
       "id": "fi14",
       "text": "Lesquels de ces acteurs ont déjà remporté l'Oscar du meilleur acteur ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Tom Cruise"
-        },
-        {
-          "text": "Leonardo DiCaprio"
-        },
-        {
-          "text": "Harrison Ford"
-        },
-        {
-          "text": "Tom Hanks"
-        },
-        {
-          "text": "Johnny Depp"
-        },
-        {
-          "text": "Anthony Hopkins"
-        }
-      ],
-      "correct": [
-        1,
-        3,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Tom Cruise"},
+        {"text": "Leonardo DiCaprio", "correct": true},
+        {"text": "Harrison Ford"},
+        {"text": "Tom Hanks", "correct": true},
+        {"text": "Johnny Depp"},
+        {"text": "Anthony Hopkins", "correct": true}
+      ]
     },
     {
       "id": "fi15",
       "text": "Quel acteur incarne Jack Sparrow dans « Pirates des Caraïbes » ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Brad Pitt"
-        },
-        {
-          "text": "Johnny Depp"
-        },
-        {
-          "text": "Orlando Bloom"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 12
+        {"text": "Brad Pitt"},
+        {"text": "Johnny Depp", "correct": true},
+        {"text": "Orlando Bloom"}
+      ]
     },
     {
       "id": "fi17",
       "text": "Dans « Matrix », de quelle couleur est la pilule que choisit Néo ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Verte"
-        },
-        {
-          "text": "Rouge"
-        },
-        {
-          "text": "Bleue"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 12
+        {"text": "Verte"},
+        {"text": "Rouge", "correct": true},
+        {"text": "Bleue"}
+      ]
     },
     {
       "id": "fi18",
       "text": "Bollywood désigne le cinéma de quel pays ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "La Chine"
-        },
-        {
-          "text": "L'Inde"
-        },
-        {
-          "text": "L'Égypte"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 12
+        {"text": "La Chine"},
+        {"text": "L'Inde", "correct": true},
+        {"text": "L'Égypte"}
+      ]
     },
     {
       "id": "fi19",
       "text": "Lesquels de ces films appartiennent à l'univers Marvel (MCU) ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Iron Man"
-        },
-        {
-          "text": "Black Panther"
-        },
-        {
-          "text": "Batman Begins"
-        },
-        {
-          "text": "Superman Returns"
-        }
-      ],
-      "correct": [
-        0,
-        1
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Iron Man", "correct": true},
+        {"text": "Black Panther", "correct": true},
+        {"text": "Batman Begins"},
+        {"text": "Superman Returns"}
+      ]
     },
     {
       "id": "fi20",
       "text": "Dans « Le Magicien d'Oz », de quelle couleur est la route de briques ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Verte"
-        },
-        {
-          "text": "Jaune"
-        },
-        {
-          "text": "Rouge"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 12
+        {"text": "Verte"},
+        {"text": "Jaune", "correct": true},
+        {"text": "Rouge"}
+      ]
     },
     {
       "id": "fi21",
       "text": "Combien d'images par seconde défilent dans un film de cinéma classique ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "100"
-        },
-        {
-          "text": "24"
-        },
-        {
-          "text": "12"
-        },
-        {
-          "text": "48"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
+        {"text": "100"},
+        {"text": "24", "correct": true},
+        {"text": "12"},
+        {"text": "48"}
+      ]
     },
     {
       "id": "fi22",
       "text": "Combien d'Oscars « Ben-Hur », « Titanic » et « Le Retour du roi » ont-ils chacun remporté ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "11"
-        },
-        {
-          "text": "9"
-        },
-        {
-          "text": "13"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 12
+        {"text": "11", "correct": true},
+        {"text": "9"},
+        {"text": "13"}
+      ]
     },
     {
       "id": "fi23",
       "text": "Qui a réalisé « Pulp Fiction » (1994) ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Martin Scorsese"
-        },
-        {
-          "text": "Oliver Stone"
-        },
-        {
-          "text": "David Fincher"
-        },
-        {
-          "text": "Quentin Tarantino"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Martin Scorsese"},
+        {"text": "Oliver Stone"},
+        {"text": "David Fincher"},
+        {"text": "Quentin Tarantino", "correct": true}
+      ]
     },
     {
       "id": "fi24",
       "text": "Lesquels de ces films ont remporté la Palme d'or ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Amélie Poulain"
-        },
-        {
-          "text": "Le Parrain"
-        },
-        {
-          "text": "Pulp Fiction"
-        },
-        {
-          "text": "Le Pianiste"
-        },
-        {
-          "text": "Taxi Driver"
-        },
-        {
-          "text": "Titanic"
-        }
-      ],
-      "correct": [
-        2,
-        3,
-        4
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Amélie Poulain"},
+        {"text": "Le Parrain"},
+        {"text": "Pulp Fiction", "correct": true},
+        {"text": "Le Pianiste", "correct": true},
+        {"text": "Taxi Driver", "correct": true},
+        {"text": "Titanic"}
+      ]
     },
     {
       "id": "fi25",
       "text": "Quelle technique de projection exige de porter des lunettes spéciales ?",
+      "seconds": 17,
       "choices": [
-        {
-          "text": "Le cinémascope"
-        },
-        {
-          "text": "Le noir et blanc"
-        },
-        {
-          "text": "Le relief (3D)"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 17
+        {"text": "Le cinémascope"},
+        {"text": "Le noir et blanc"},
+        {"text": "Le relief (3D)", "correct": true}
+      ]
     },
     {
       "id": "fi26",
       "text": "Quel studio a produit « Toy Story » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Blue Sky"
-        },
-        {
-          "text": "Illumination"
-        },
-        {
-          "text": "Pixar"
-        },
-        {
-          "text": "DreamWorks"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "Blue Sky"},
+        {"text": "Illumination"},
+        {"text": "Pixar", "correct": true},
+        {"text": "DreamWorks"}
+      ]
     },
     {
       "id": "fi27",
       "text": "Quel est le sous-titre du premier film « Harry Potter » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "À l'école des sorciers"
-        },
-        {
-          "text": "Le Prisonnier d'Azkaban"
-        },
-        {
-          "text": "La Chambre des secrets"
-        },
-        {
-          "text": "La Coupe de feu"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "À l'école des sorciers", "correct": true},
+        {"text": "Le Prisonnier d'Azkaban"},
+        {"text": "La Chambre des secrets"},
+        {"text": "La Coupe de feu"}
+      ]
     },
     {
       "id": "fi28",
       "text": "Quel acteur joue Jack Dawson dans « Titanic » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Brad Pitt"
-        },
-        {
-          "text": "Johnny Depp"
-        },
-        {
-          "text": "Leonardo DiCaprio"
-        },
-        {
-          "text": "Matt Damon"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "Brad Pitt"},
+        {"text": "Johnny Depp"},
+        {"text": "Leonardo DiCaprio", "correct": true},
+        {"text": "Matt Damon"}
+      ]
     },
     {
       "id": "fi29",
       "text": "Quelle trilogie fantasy de Peter Jackson suit Frodon, chargé de détruire un anneau dans un volcan ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Star Wars"
-        },
-        {
-          "text": "Le Seigneur des anneaux"
-        },
-        {
-          "text": "Harry Potter"
-        },
-        {
-          "text": "Matrix"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
+        {"text": "Star Wars"},
+        {"text": "Le Seigneur des anneaux", "correct": true},
+        {"text": "Harry Potter"},
+        {"text": "Matrix"}
+      ]
     },
     {
       "id": "fi30",
       "text": "Lesquels de ces films sont des films d'animation ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Gladiator"
-        },
-        {
-          "text": "Coco"
-        },
-        {
-          "text": "Raiponce"
-        },
-        {
-          "text": "Matrix"
-        }
-      ],
-      "correct": [
-        1,
-        2
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Gladiator"},
+        {"text": "Coco", "correct": true},
+        {"text": "Raiponce", "correct": true},
+        {"text": "Matrix"}
+      ]
     },
     {
       "id": "fi31",
       "text": "Quel film a reçu la Palme d'or du Festival de Cannes en 2019 ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Joker"
-        },
-        {
-          "text": "Roma"
-        },
-        {
-          "text": "Parasite"
-        },
-        {
-          "text": "Dolor y gloria"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "Joker"},
+        {"text": "Roma"},
+        {"text": "Parasite", "correct": true},
+        {"text": "Dolor y gloria"}
+      ]
     },
     {
       "id": "fi32",
       "text": "Quel acteur incarne Néo dans « Matrix » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Brad Pitt"
-        },
-        {
-          "text": "Keanu Reeves"
-        },
-        {
-          "text": "Hugo Weaving"
-        },
-        {
-          "text": "Nicolas Cage"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Brad Pitt"},
+        {"text": "Keanu Reeves", "correct": true},
+        {"text": "Hugo Weaving"},
+        {"text": "Nicolas Cage"}
+      ]
     },
     {
       "id": "fi34",
       "text": "Dans quel film entend-on la réplique « Je suis ton père » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Un nouvel espoir"
-        },
-        {
-          "text": "Le Retour du Jedi"
-        },
-        {
-          "text": "L'Empire contre-attaque"
-        },
-        {
-          "text": "La Menace fantôme"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "Un nouvel espoir"},
+        {"text": "Le Retour du Jedi"},
+        {"text": "L'Empire contre-attaque", "correct": true},
+        {"text": "La Menace fantôme"}
+      ]
     },
     {
       "id": "fi35",
       "text": "Lesquels de ces réalisateurs sont français ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Agnès Varda"
-        },
-        {
-          "text": "Claude Lelouch"
-        },
-        {
-          "text": "Pedro Almodóvar"
-        },
-        {
-          "text": "Ken Loach"
-        }
-      ],
-      "correct": [
-        0,
-        1
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Agnès Varda", "correct": true},
+        {"text": "Claude Lelouch", "correct": true},
+        {"text": "Pedro Almodóvar"},
+        {"text": "Ken Loach"}
+      ]
     },
     {
       "id": "fi36",
       "text": "« I'll be back » est la réplique culte de quel acteur ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Arnold Schwarzenegger"
-        },
-        {
-          "text": "Bruce Willis"
-        },
-        {
-          "text": "Jean-Claude Van Damme"
-        },
-        {
-          "text": "Sylvester Stallone"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "Arnold Schwarzenegger", "correct": true},
+        {"text": "Bruce Willis"},
+        {"text": "Jean-Claude Van Damme"},
+        {"text": "Sylvester Stallone"}
+      ]
     },
     {
       "id": "fi37",
       "text": "Quel film d'Alfred Hitchcock (1958), avec James Stewart et Kim Novak, se déroule à San Francisco ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "La Mort aux trousses"
-        },
-        {
-          "text": "Les Oiseaux"
-        },
-        {
-          "text": "Psychose"
-        },
-        {
-          "text": "Sueurs froides (Vertigo)"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 20
+        {"text": "La Mort aux trousses"},
+        {"text": "Les Oiseaux"},
+        {"text": "Psychose"},
+        {"text": "Sueurs froides (Vertigo)", "correct": true}
+      ]
     },
     {
       "id": "fi39",
       "text": "Quel acteur joue Driss dans « Intouchables » (2011) ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Jamel Debbouze"
-        },
-        {
-          "text": "Gad Elmaleh"
-        },
-        {
-          "text": "Franck Dubosc"
-        },
-        {
-          "text": "Omar Sy"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Jamel Debbouze"},
+        {"text": "Gad Elmaleh"},
+        {"text": "Franck Dubosc"},
+        {"text": "Omar Sy", "correct": true}
+      ]
     },
     {
       "id": "fi40",
       "text": "Qui a réalisé « Le Fabuleux Destin d'Amélie Poulain » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Luc Besson"
-        },
-        {
-          "text": "Jean-Pierre Jeunet"
-        },
-        {
-          "text": "Michel Gondry"
-        },
-        {
-          "text": "Jacques Audiard"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Luc Besson"},
+        {"text": "Jean-Pierre Jeunet", "correct": true},
+        {"text": "Michel Gondry"},
+        {"text": "Jacques Audiard"}
+      ]
     },
     {
       "id": "fi41",
       "text": "Lesquels de ces films se déroulent en partie dans l'espace ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Interstellar"
-        },
-        {
-          "text": "Rocky"
-        },
-        {
-          "text": "Gladiator"
-        },
-        {
-          "text": "Gravity"
-        }
-      ],
-      "correct": [
-        0,
-        3
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Interstellar", "correct": true},
+        {"text": "Rocky"},
+        {"text": "Gladiator"},
+        {"text": "Gravity", "correct": true}
+      ]
     },
     {
       "id": "fi42",
       "text": "Qui a réalisé « Le Cinquième Élément » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Jacques Audiard"
-        },
-        {
-          "text": "Luc Besson"
-        },
-        {
-          "text": "Jean-Pierre Jeunet"
-        },
-        {
-          "text": "Michel Hazanavicius"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Jacques Audiard"},
+        {"text": "Luc Besson", "correct": true},
+        {"text": "Jean-Pierre Jeunet"},
+        {"text": "Michel Hazanavicius"}
+      ]
     },
     {
       "id": "fi43",
       "text": "Quel film de 1993, réalisé par Steven Spielberg, met en scène des dinosaures clonés dans un parc ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Jurassic Park"
-        },
-        {
-          "text": "Le Monde perdu"
-        },
-        {
-          "text": "Godzilla"
-        },
-        {
-          "text": "King Kong"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
+        {"text": "Jurassic Park", "correct": true},
+        {"text": "Le Monde perdu"},
+        {"text": "Godzilla"},
+        {"text": "King Kong"}
+      ]
     },
     {
       "id": "fi44",
       "text": "Quel film muet de Michel Hazanavicius a reçu l'Oscar du meilleur film en 2012 ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Hugo Cabret"
-        },
-        {
-          "text": "Le Discours d'un roi"
-        },
-        {
-          "text": "Intouchables"
-        },
-        {
-          "text": "The Artist"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Hugo Cabret"},
+        {"text": "Le Discours d'un roi"},
+        {"text": "Intouchables"},
+        {"text": "The Artist", "correct": true}
+      ]
     },
     {
       "id": "fi45",
       "text": "Dans quelle ville se tient le festival de cinéma qui décerne la Palme d'or ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Biarritz"
-        },
-        {
-          "text": "Cannes"
-        },
-        {
-          "text": "Deauville"
-        },
-        {
-          "text": "Nice"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Biarritz"},
+        {"text": "Cannes", "correct": true},
+        {"text": "Deauville"},
+        {"text": "Nice"}
+      ]
     },
     {
       "id": "fi46",
       "text": "Lesquels de ces acteurs jouent dans « Le Seigneur des anneaux » ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Johnny Depp"
-        },
-        {
-          "text": "Daniel Radcliffe"
-        },
-        {
-          "text": "Viggo Mortensen"
-        },
-        {
-          "text": "Ian McKellen"
-        },
-        {
-          "text": "Hugh Jackman"
-        },
-        {
-          "text": "Elijah Wood"
-        }
-      ],
-      "correct": [
-        2,
-        3,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Johnny Depp"},
+        {"text": "Daniel Radcliffe"},
+        {"text": "Viggo Mortensen", "correct": true},
+        {"text": "Ian McKellen", "correct": true},
+        {"text": "Hugh Jackman"},
+        {"text": "Elijah Wood", "correct": true}
+      ]
     },
     {
       "id": "fi47",
       "text": "Comment appelle-t-on ces films tournés sans dialogues enregistrés ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Des films muets"
-        },
-        {
-          "text": "Des films cultes"
-        },
-        {
-          "text": "Des films d'auteur"
-        },
-        {
-          "text": "Des films noirs"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
+        {"text": "Des films muets", "correct": true},
+        {"text": "Des films cultes"},
+        {"text": "Des films d'auteur"},
+        {"text": "Des films noirs"}
+      ]
     },
     {
       "id": "fi48",
       "text": "Comment s'appelle le père de Simba dans « Le Roi Lion » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Nala"
-        },
-        {
-          "text": "Mufasa"
-        },
-        {
-          "text": "Timon"
-        },
-        {
-          "text": "Scar"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Nala"},
+        {"text": "Mufasa", "correct": true},
+        {"text": "Timon"},
+        {"text": "Scar"}
+      ]
     },
     {
       "id": "fi49",
       "text": "Quel animal accompagne Shrek dans le premier film ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Un chat"
-        },
-        {
-          "text": "Un âne"
-        },
-        {
-          "text": "Un chien"
-        },
-        {
-          "text": "Un cheval"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Un chat"},
+        {"text": "Un âne", "correct": true},
+        {"text": "Un chien"},
+        {"text": "Un cheval"}
+      ]
     },
     {
       "id": "fi50",
       "text": "Qui a réalisé « Le Voyage de Chihiro » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Mamoru Hosoda"
-        },
-        {
-          "text": "Hayao Miyazaki"
-        },
-        {
-          "text": "Makoto Shinkai"
-        },
-        {
-          "text": "Isao Takahata"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Mamoru Hosoda"},
+        {"text": "Hayao Miyazaki", "correct": true},
+        {"text": "Makoto Shinkai"},
+        {"text": "Isao Takahata"}
+      ]
     },
     {
       "id": "fi51",
       "text": "Quel acteur de films muets est connu pour son chapeau melon, sa canne et sa moustache ?",
       "image": "/quiz/films/fi51.jpg",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Bourvil"
-        },
-        {
-          "text": "Charlie Chaplin"
-        },
-        {
-          "text": "Fernandel"
-        },
-        {
-          "text": "Buster Keaton"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
+        {"text": "Bourvil"},
+        {"text": "Charlie Chaplin", "correct": true},
+        {"text": "Fernandel"},
+        {"text": "Buster Keaton"}
+      ]
     },
     {
       "id": "fi52",
       "text": "Lesquels de ces métiers font partie d'une équipe de tournage ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Chef opérateur"
-        },
-        {
-          "text": "Scripte"
-        },
-        {
-          "text": "Ingénieur du son"
-        },
-        {
-          "text": "Sommelier"
-        },
-        {
-          "text": "Boulanger"
-        },
-        {
-          "text": "Notaire"
-        }
-      ],
-      "correct": [
-        0,
-        1,
-        2
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Chef opérateur", "correct": true},
+        {"text": "Scripte", "correct": true},
+        {"text": "Ingénieur du son", "correct": true},
+        {"text": "Sommelier"},
+        {"text": "Boulanger"},
+        {"text": "Notaire"}
+      ]
     },
     {
       "id": "fi53",
       "text": "Quelle actrice joue Hermione Granger dans les films « Harry Potter » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Emma Stone"
-        },
-        {
-          "text": "Keira Knightley"
-        },
-        {
-          "text": "Emma Watson"
-        },
-        {
-          "text": "Natalie Portman"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "Emma Stone"},
+        {"text": "Keira Knightley"},
+        {"text": "Emma Watson", "correct": true},
+        {"text": "Natalie Portman"}
+      ]
     },
     {
       "id": "fi54",
       "text": "Quel acteur joue le Joker dans « The Dark Knight » (2008) ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Jack Nicholson"
-        },
-        {
-          "text": "Joaquin Phoenix"
-        },
-        {
-          "text": "Jared Leto"
-        },
-        {
-          "text": "Heath Ledger"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Jack Nicholson"},
+        {"text": "Joaquin Phoenix"},
+        {"text": "Jared Leto"},
+        {"text": "Heath Ledger", "correct": true}
+      ]
     },
     {
       "id": "fi55",
       "text": "Sergio Leone, maître du western des années 1960, était originaire de quel pays ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Le Mexique"
-        },
-        {
-          "text": "Les États-Unis"
-        },
-        {
-          "text": "L'Espagne"
-        },
-        {
-          "text": "L'Italie"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 20
+        {"text": "Le Mexique"},
+        {"text": "Les États-Unis"},
+        {"text": "L'Espagne"},
+        {"text": "L'Italie", "correct": true}
+      ]
     },
     {
       "id": "fi56",
       "text": "Quelle actrice joue Mary Poppins en 1964 ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Julie Andrews"
-        },
-        {
-          "text": "Judy Garland"
-        },
-        {
-          "text": "Audrey Hepburn"
-        },
-        {
-          "text": "Grace Kelly"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "Julie Andrews", "correct": true},
+        {"text": "Judy Garland"},
+        {"text": "Audrey Hepburn"},
+        {"text": "Grace Kelly"}
+      ]
     },
     {
       "id": "fi57",
       "text": "Lesquels de ces films Disney sont sortis avant 1960 ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Dumbo"
-        },
-        {
-          "text": "Pinocchio"
-        },
-        {
-          "text": "La Reine des neiges"
-        },
-        {
-          "text": "Aladdin"
-        }
-      ],
-      "correct": [
-        0,
-        1
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Dumbo", "correct": true},
+        {"text": "Pinocchio", "correct": true},
+        {"text": "La Reine des neiges"},
+        {"text": "Aladdin"}
+      ]
     },
     {
       "id": "fi58",
       "text": "Dans « Forrest Gump », la vie est comme une boîte de quoi ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Bonbons"
-        },
-        {
-          "text": "Biscuits"
-        },
-        {
-          "text": "Bijoux"
-        },
-        {
-          "text": "Chocolats"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Bonbons"},
+        {"text": "Biscuits"},
+        {"text": "Bijoux"},
+        {"text": "Chocolats", "correct": true}
+      ]
     },
     {
       "id": "fi59",
       "text": "Les frères Lumière, inventeurs du cinématographe, venaient de quel pays ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Les États-Unis"
-        },
-        {
-          "text": "La France"
-        },
-        {
-          "text": "Le Royaume-Uni"
-        },
-        {
-          "text": "L'Italie"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
+        {"text": "Les États-Unis"},
+        {"text": "La France", "correct": true},
+        {"text": "Le Royaume-Uni"},
+        {"text": "L'Italie"}
+      ]
     },
     {
       "id": "fi60",
       "text": "Dans quelle ville américaine se déroule l'histoire de « Rocky » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "New York"
-        },
-        {
-          "text": "Boston"
-        },
-        {
-          "text": "Philadelphie"
-        },
-        {
-          "text": "Chicago"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "New York"},
+        {"text": "Boston"},
+        {"text": "Philadelphie", "correct": true},
+        {"text": "Chicago"}
+      ]
     },
     {
       "id": "fi61",
       "text": "Qui joue avec Bourvil dans « La Grande Vadrouille » (1966) ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Fernandel"
-        },
-        {
-          "text": "Jean Gabin"
-        },
-        {
-          "text": "Jean-Paul Belmondo"
-        },
-        {
-          "text": "Louis de Funès"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Fernandel"},
+        {"text": "Jean Gabin"},
+        {"text": "Jean-Paul Belmondo"},
+        {"text": "Louis de Funès", "correct": true}
+      ]
     },
     {
       "id": "fi62",
       "text": "Lesquels de ces films sont des westerns ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Alien"
-        },
-        {
-          "text": "La Chevauchée fantastique"
-        },
-        {
-          "text": "Rio Bravo"
-        },
-        {
-          "text": "Impitoyable"
-        },
-        {
-          "text": "Heat"
-        },
-        {
-          "text": "Seven"
-        }
-      ],
-      "correct": [
-        1,
-        2,
-        3
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Alien"},
+        {"text": "La Chevauchée fantastique", "correct": true},
+        {"text": "Rio Bravo", "correct": true},
+        {"text": "Impitoyable", "correct": true},
+        {"text": "Heat"},
+        {"text": "Seven"}
+      ]
     },
     {
       "id": "fi64",
       "text": "Quel studio a pour logo une montagne entourée d'étoiles ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Warner Bros."
-        },
-        {
-          "text": "20th Century Fox"
-        },
-        {
-          "text": "Universal"
-        },
-        {
-          "text": "Paramount"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Warner Bros."},
+        {"text": "20th Century Fox"},
+        {"text": "Universal"},
+        {"text": "Paramount", "correct": true}
+      ]
     },
     {
       "id": "fi65",
       "text": "Quelle céréale sert à fabriquer le pop-corn des salles de cinéma ?",
       "image": "/quiz/films/fi65.jpg",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Le riz"
-        },
-        {
-          "text": "Le maïs"
-        },
-        {
-          "text": "Le blé"
-        },
-        {
-          "text": "L'orge"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
+        {"text": "Le riz"},
+        {"text": "Le maïs", "correct": true},
+        {"text": "Le blé"},
+        {"text": "L'orge"}
+      ]
     },
     {
       "id": "fi66",
       "text": "Quel acteur incarne Iron Man dans les films Marvel ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Chris Hemsworth"
-        },
-        {
-          "text": "Chris Evans"
-        },
-        {
-          "text": "Mark Ruffalo"
-        },
-        {
-          "text": "Robert Downey Jr."
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Chris Hemsworth"},
+        {"text": "Chris Evans"},
+        {"text": "Mark Ruffalo"},
+        {"text": "Robert Downey Jr.", "correct": true}
+      ]
     },
     {
       "id": "fi67",
       "text": "Lequel de ces films est une comédie musicale ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Gladiator"
-        },
-        {
-          "text": "Seven"
-        },
-        {
-          "text": "Psychose"
-        },
-        {
-          "text": "La La Land"
-        },
-        {
-          "text": "Heat"
-        },
-        {
-          "text": "Alien"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 20
+        {"text": "Gladiator"},
+        {"text": "Seven"},
+        {"text": "Psychose"},
+        {"text": "La La Land", "correct": true},
+        {"text": "Heat"},
+        {"text": "Alien"}
+      ]
     },
     {
       "id": "fi68",
       "text": "Lesquels de ces films sont sortis dans les années 1980 ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Titanic"
-        },
-        {
-          "text": "Top Gun"
-        },
-        {
-          "text": "E.T."
-        },
-        {
-          "text": "Matrix"
-        }
-      ],
-      "correct": [
-        1,
-        2
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Titanic"},
+        {"text": "Top Gun", "correct": true},
+        {"text": "E.T.", "correct": true},
+        {"text": "Matrix"}
+      ]
     },
     {
       "id": "fi69",
       "text": "À quelle profession est associé le fauteuil pliant en toile, avec son nom écrit au dos, sur un tournage ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Le cascadeur"
-        },
-        {
-          "text": "Le projectionniste"
-        },
-        {
-          "text": "Le réalisateur"
-        },
-        {
-          "text": "Le maquilleur"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"text": "Le cascadeur"},
+        {"text": "Le projectionniste"},
+        {"text": "Le réalisateur", "correct": true},
+        {"text": "Le maquilleur"}
+      ]
     },
     {
       "id": "fi70",
       "text": "Quel acteur n'a jamais incarné James Bond ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Sean Connery"
-        },
-        {
-          "text": "Timothy Dalton"
-        },
-        {
-          "text": "Pierce Brosnan"
-        },
-        {
-          "text": "Roger Moore"
-        },
-        {
-          "text": "Daniel Craig"
-        },
-        {
-          "text": "Hugh Jackman"
-        }
-      ],
-      "correct": [
-        5
-      ],
-      "seconds": 20
+        {"text": "Sean Connery"},
+        {"text": "Timothy Dalton"},
+        {"text": "Pierce Brosnan"},
+        {"text": "Roger Moore"},
+        {"text": "Daniel Craig"},
+        {"text": "Hugh Jackman", "correct": true}
+      ]
     },
     {
       "id": "fi71",
       "text": "Dans quelle ville se tient la cérémonie des Oscars ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Las Vegas"
-        },
-        {
-          "text": "Los Angeles"
-        },
-        {
-          "text": "Miami"
-        },
-        {
-          "text": "San Francisco"
-        },
-        {
-          "text": "New York"
-        },
-        {
-          "text": "Chicago"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
+        {"text": "Las Vegas"},
+        {"text": "Los Angeles", "correct": true},
+        {"text": "Miami"},
+        {"text": "San Francisco"},
+        {"text": "New York"},
+        {"text": "Chicago"}
+      ]
     },
     {
       "id": "fi72",
       "text": "Quel est le premier long métrage d'animation de Disney (1937) ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Bambi"
-        },
-        {
-          "text": "Cendrillon"
-        },
-        {
-          "text": "Pinocchio"
-        },
-        {
-          "text": "Blanche-Neige"
-        },
-        {
-          "text": "Fantasia"
-        },
-        {
-          "text": "Dumbo"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 20
+        {"text": "Bambi"},
+        {"text": "Cendrillon"},
+        {"text": "Pinocchio"},
+        {"text": "Blanche-Neige", "correct": true},
+        {"text": "Fantasia"},
+        {"text": "Dumbo"}
+      ]
     },
     {
       "id": "fi73",
       "text": "Lesquels de ces mots désignent des techniques de cinéma ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Penalty"
-        },
-        {
-          "text": "Fondu enchaîné"
-        },
-        {
-          "text": "Contre-plongée"
-        },
-        {
-          "text": "Travelling"
-        },
-        {
-          "text": "Mi-temps"
-        },
-        {
-          "text": "Hors-jeu"
-        }
-      ],
-      "correct": [
-        1,
-        2,
-        3
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Penalty"},
+        {"text": "Fondu enchaîné", "correct": true},
+        {"text": "Contre-plongée", "correct": true},
+        {"text": "Travelling", "correct": true},
+        {"text": "Mi-temps"},
+        {"text": "Hors-jeu"}
+      ]
     },
     {
       "id": "fi74",
       "text": "Quel pionnier français du cinéma a réalisé « Le Voyage dans la Lune » (1902) ?",
       "image": "/quiz/films/fi74.png",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Louis Lumière"
-        },
-        {
-          "text": "Georges Méliès"
-        },
-        {
-          "text": "Abel Gance"
-        },
-        {
-          "text": "Jean Renoir"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
+        {"text": "Louis Lumière"},
+        {"text": "Georges Méliès", "correct": true},
+        {"text": "Abel Gance"},
+        {"text": "Jean Renoir"}
+      ]
     },
     {
       "id": "fi75",
       "text": "Quel film de la saga « Star Wars » est sorti en premier, en 1977 ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "La Menace fantôme"
-        },
-        {
-          "text": "L'Attaque des clones"
-        },
-        {
-          "text": "La Revanche des Sith"
-        },
-        {
-          "text": "Le Retour du Jedi"
-        },
-        {
-          "text": "Un nouvel espoir"
-        },
-        {
-          "text": "L'Empire contre-attaque"
-        }
-      ],
-      "correct": [
-        4
-      ],
-      "seconds": 20
+        {"text": "La Menace fantôme"},
+        {"text": "L'Attaque des clones"},
+        {"text": "La Revanche des Sith"},
+        {"text": "Le Retour du Jedi"},
+        {"text": "Un nouvel espoir", "correct": true},
+        {"text": "L'Empire contre-attaque"}
+      ]
+    },
+    {
+      "id": "fi76",
+      "text": "« E.T. l'extra-terrestre » a été réalisé par George Lucas.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai"},
+        {"text": "Faux", "correct": true}
+      ]
+    },
+    {
+      "id": "fi77",
+      "text": "George Lucas est le créateur de la saga « Star Wars ».",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
+    },
+    {
+      "id": "fi78",
+      "text": "« Shrek » est un film d'animation du studio DreamWorks.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
+    },
+    {
+      "id": "fi79",
+      "text": "« Jurassic Park » est adapté d'un roman de Michael Crichton.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
+    },
+    {
+      "id": "fi80",
+      "text": "Dans le film « Casablanca » (1942), l'action se déroule à Paris.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai"},
+        {"text": "Faux", "correct": true}
+      ]
+    },
+    {
+      "id": "fi81",
+      "text": "Qui a réalisé « Le Silence des agneaux » ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Jonathan Demme", "correct": true},
+        {"text": "David Fincher"},
+        {"text": "Brian De Palma"},
+        {"text": "Oliver Stone"}
+      ]
+    },
+    {
+      "id": "fi82",
+      "text": "Quel acteur joue Forrest Gump ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Kevin Costner"},
+        {"text": "Tom Cruise"},
+        {"text": "Bill Murray"},
+        {"text": "Tom Hanks", "correct": true}
+      ]
+    },
+    {
+      "id": "fi83",
+      "text": "Qui a réalisé « Shining » (1980) ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "John Carpenter"},
+        {"text": "Wes Craven"},
+        {"text": "Stanley Kubrick", "correct": true},
+        {"text": "Roman Polanski"}
+      ]
+    },
+    {
+      "id": "fi84",
+      "text": "Quel film Pixar met en scène un petit robot nettoyeur de déchets ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Cars"},
+        {"text": "WALL·E", "correct": true},
+        {"text": "Ratatouille"},
+        {"text": "Rebelle"}
+      ]
+    },
+    {
+      "id": "fi85",
+      "text": "Quel film Pixar suit un poisson-clown parti retrouver son fils ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Le Monde de Nemo", "correct": true},
+        {"text": "Le Monde de Dory"},
+        {"text": "Vaiana"},
+        {"text": "Shark Tale"}
+      ]
+    },
+    {
+      "id": "fi86",
+      "text": "Quel film Disney de 2013 met en scène deux sœurs, Elsa et Anna ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Raiponce"},
+        {"text": "Vaiana"},
+        {"text": "Encanto"},
+        {"text": "La Reine des neiges", "correct": true}
+      ]
+    },
+    {
+      "id": "fi87",
+      "text": "Quelle actrice joue Katniss Everdeen dans « Hunger Games » ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Emma Stone"},
+        {"text": "Shailene Woodley"},
+        {"text": "Jennifer Lawrence", "correct": true},
+        {"text": "Kristen Stewart"}
+      ]
+    },
+    {
+      "id": "fi88",
+      "text": "Quel acteur incarne Thor dans les films Marvel ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Chris Evans"},
+        {"text": "Chris Hemsworth", "correct": true},
+        {"text": "Chris Pratt"},
+        {"text": "Tom Hiddleston"}
+      ]
+    },
+    {
+      "id": "fi89",
+      "text": "Quel acteur français joue le héros d'« OSS 117 » ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Jean Dujardin", "correct": true},
+        {"text": "Gad Elmaleh"},
+        {"text": "Vincent Cassel"},
+        {"text": "Omar Sy"}
+      ]
+    },
+    {
+      "id": "fi90",
+      "text": "Quel film de 1939 se déroule pendant la guerre de Sécession ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Casablanca"},
+        {"text": "Citizen Kane"},
+        {"text": "Le Magicien d'Oz"},
+        {"text": "Autant en emporte le vent", "correct": true}
+      ]
+    },
+    {
+      "id": "fi91",
+      "text": "Dans quel film entend-on le mot « Rosebud » ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Casablanca"},
+        {"text": "Sueurs froides"},
+        {"text": "Citizen Kane", "correct": true},
+        {"text": "Psychose"}
+      ]
+    },
+    {
+      "id": "fi92",
+      "text": "Qui a réalisé « Les 400 coups » (1959) ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Jean-Luc Godard"},
+        {"text": "François Truffaut", "correct": true},
+        {"text": "Éric Rohmer"},
+        {"text": "Claude Chabrol"}
+      ]
+    },
+    {
+      "id": "fi93",
+      "text": "Qui a réalisé « À bout de souffle » (1960) ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Jean-Luc Godard", "correct": true},
+        {"text": "François Truffaut"},
+        {"text": "Jean Renoir"},
+        {"text": "Louis Malle"}
+      ]
+    },
+    {
+      "id": "fi94",
+      "text": "Qui a réalisé le film muet « Metropolis » (1927) ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Friedrich Murnau"},
+        {"text": "Charlie Chaplin"},
+        {"text": "Georges Méliès"},
+        {"text": "Fritz Lang", "correct": true}
+      ]
+    },
+    {
+      "id": "fi95",
+      "text": "Quel film de Christopher Nolan a remporté l'Oscar du meilleur film en 2024 ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Dunkerque"},
+        {"text": "Inception"},
+        {"text": "Oppenheimer", "correct": true},
+        {"text": "Tenet"}
+      ]
+    },
+    {
+      "id": "fi96",
+      "text": "Quel acteur joue le Joker dans « Joker » (2019) ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Jared Leto"},
+        {"text": "Joaquin Phoenix", "correct": true},
+        {"text": "Jack Nicholson"},
+        {"text": "Heath Ledger"}
+      ]
+    },
+    {
+      "id": "fi97",
+      "text": "Quelle saga met en scène Dominic Toretto et ses voitures ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Fast & Furious", "correct": true},
+        {"text": "Taxi"},
+        {"text": "Need for Speed"},
+        {"text": "Cars"}
+      ]
+    },
+    {
+      "id": "fi98",
+      "text": "Lesquels sont des films de Christopher Nolan ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Prisoners"},
+        {"text": "Tenet", "correct": true},
+        {"text": "Dunkerque", "correct": true},
+        {"text": "Arrival"},
+        {"text": "Gravity"},
+        {"text": "Memento", "correct": true}
+      ]
+    },
+    {
+      "id": "fi99",
+      "text": "Lesquels sont des films de Quentin Tarantino ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Jackie Brown", "correct": true},
+        {"text": "Heat"},
+        {"text": "Django Unchained", "correct": true},
+        {"text": "Fight Club"},
+        {"text": "Seven"},
+        {"text": "Kill Bill", "correct": true}
+      ]
+    },
+    {
+      "id": "fi100",
+      "text": "Lesquels sont des films de la saga « Harry Potter » ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Le Retour du roi"},
+        {"text": "Le Prisonnier d'Azkaban", "correct": true},
+        {"text": "Les Deux Tours"},
+        {"text": "La Coupe de feu", "correct": true},
+        {"text": "Le Prince de sang-mêlé", "correct": true},
+        {"text": "Le Hobbit"}
+      ]
+    },
+    {
+      "id": "fi101",
+      "text": "Lesquels sont des films de Ridley Scott ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Blade Runner", "correct": true},
+        {"text": "Terminator"},
+        {"text": "Rambo"},
+        {"text": "Thelma & Louise", "correct": true},
+        {"text": "Alien", "correct": true},
+        {"text": "Predator"}
+      ]
+    },
+    {
+      "id": "fi102",
+      "text": "Lesquels sont des films de James Cameron ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Terminator", "correct": true},
+        {"text": "Total Recall"},
+        {"text": "Predator"},
+        {"text": "Aliens", "correct": true},
+        {"text": "Abyss", "correct": true},
+        {"text": "Robocop"}
+      ]
+    },
+    {
+      "id": "fi103",
+      "text": "Lesquels sont des films avec Tom Hanks ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Gladiator"},
+        {"text": "Seul au monde", "correct": true},
+        {"text": "Seven"},
+        {"text": "Philadelphia", "correct": true},
+        {"text": "Titanic"},
+        {"text": "Apollo 13", "correct": true}
+      ]
+    },
+    {
+      "id": "fi104",
+      "text": "Lesquels ont remporté l'Oscar du meilleur film ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Gladiator", "correct": true},
+        {"text": "Pulp Fiction"},
+        {"text": "Forrest Gump", "correct": true},
+        {"text": "Parasite", "correct": true},
+        {"text": "Avatar"},
+        {"text": "Inception"}
+      ]
+    },
+    {
+      "id": "fi105",
+      "text": "Lesquels sont des films d'animation DreamWorks ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Toy Story"},
+        {"text": "Là-haut"},
+        {"text": "Madagascar", "correct": true},
+        {"text": "Kung Fu Panda", "correct": true},
+        {"text": "Shrek", "correct": true},
+        {"text": "Cars"}
+      ]
     }
   ]
 }

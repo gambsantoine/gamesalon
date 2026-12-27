@@ -8,1613 +8,1133 @@
     {
       "id": "hm01",
       "text": "Les pyramides de Gizeh ont été bâties par les Romains.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Faux"
-        },
-        {
-          "text": "Vrai"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Faux", "correct": true},
+        {"text": "Vrai"}
+      ]
     },
     {
       "id": "hm02",
       "text": "Lesquelles de ces villes étaient des cités grecques de l'Antiquité ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Athènes"
-        },
-        {
-          "text": "Babylone"
-        },
-        {
-          "text": "Sparte"
-        },
-        {
-          "text": "Thèbes"
-        },
-        {
-          "text": "Memphis"
-        },
-        {
-          "text": "Carthage"
-        }
-      ],
-      "correct": [
-        0,
-        2,
-        3
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Athènes", "correct": true},
+        {"text": "Babylone"},
+        {"text": "Sparte", "correct": true},
+        {"text": "Thèbes", "correct": true},
+        {"text": "Memphis"},
+        {"text": "Carthage"}
+      ]
     },
     {
       "id": "hm03",
       "text": "Qui fut le premier empereur romain ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Caligula"
-        },
-        {
-          "text": "Jules César"
-        },
-        {
-          "text": "Néron"
-        },
-        {
-          "text": "Auguste"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Caligula"},
+        {"text": "Jules César"},
+        {"text": "Néron"},
+        {"text": "Auguste", "correct": true}
+      ]
     },
     {
       "id": "hm04",
       "text": "Lesquels de ces monuments sont des Sept Merveilles du monde antique ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "La grande pyramide de Gizeh"
-        },
-        {
-          "text": "Le colosse de Rhodes"
-        },
-        {
-          "text": "Le Colisée"
-        },
-        {
-          "text": "Le Parthénon"
-        },
-        {
-          "text": "Machu Picchu"
-        },
-        {
-          "text": "Le phare d'Alexandrie"
-        }
-      ],
-      "correct": [
-        0,
-        1,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "La grande pyramide de Gizeh", "correct": true},
+        {"text": "Le colosse de Rhodes", "correct": true},
+        {"text": "Le Colisée"},
+        {"text": "Le Parthénon"},
+        {"text": "Machu Picchu"},
+        {"text": "Le phare d'Alexandrie", "correct": true}
+      ]
     },
     {
       "id": "hm06",
       "text": "En quelle année Christophe Colomb atteint-il l'Amérique ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "1519"
-        },
-        {
-          "text": "1607"
-        },
-        {
-          "text": "1415"
-        },
-        {
-          "text": "1492"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "1519"},
+        {"text": "1607"},
+        {"text": "1415"},
+        {"text": "1492", "correct": true}
+      ]
     },
     {
       "id": "hm07",
       "text": "Quel peuple a bâti la cité de Machu Picchu ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Les Aztèques"
-        },
-        {
-          "text": "Les Mayas"
-        },
-        {
-          "text": "Les Incas"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 12
+        {"text": "Les Aztèques"},
+        {"text": "Les Mayas"},
+        {"text": "Les Incas", "correct": true}
+      ]
     },
     {
       "id": "hm08",
       "text": "Lesquels de ces personnages ont été rois de France ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Henri IV"
-        },
-        {
-          "text": "François Ier"
-        },
-        {
-          "text": "Louis XIV"
-        },
-        {
-          "text": "Charles Quint"
-        },
-        {
-          "text": "Guillaume le Conquérant"
-        },
-        {
-          "text": "Frédéric II"
-        }
-      ],
-      "correct": [
-        0,
-        1,
-        2
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Henri IV", "correct": true},
+        {"text": "François Ier", "correct": true},
+        {"text": "Louis XIV", "correct": true},
+        {"text": "Charles Quint"},
+        {"text": "Guillaume le Conquérant"},
+        {"text": "Frédéric II"}
+      ]
     },
     {
       "id": "hm09",
       "text": "En quelle année commence la Révolution française ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "1789"
-        },
-        {
-          "text": "1776"
-        },
-        {
-          "text": "1804"
-        },
-        {
-          "text": "1815"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "1789", "correct": true},
+        {"text": "1776"},
+        {"text": "1804"},
+        {"text": "1815"}
+      ]
     },
     {
       "id": "hm10",
       "text": "Quel nombre l'écriture romaine XLII représente-t-elle ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "62"
-        },
-        {
-          "text": "42"
-        },
-        {
-          "text": "52"
-        },
-        {
-          "text": "38"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
+        {"text": "62"},
+        {"text": "42", "correct": true},
+        {"text": "52"},
+        {"text": "38"}
+      ]
     },
     {
       "id": "hm11",
       "text": "Napoléon Bonaparte est né en Corse.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
     },
     {
       "id": "hm12",
       "text": "Comment s'appelle cette construction romaine à arches qui transportait l'eau ?",
       "image": "/quiz/histoire-monde/hm12.jpg",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Un viaduc"
-        },
-        {
-          "text": "Un amphithéâtre"
-        },
-        {
-          "text": "Un aqueduc"
-        },
-        {
-          "text": "Un phare"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"text": "Un viaduc"},
+        {"text": "Un amphithéâtre"},
+        {"text": "Un aqueduc", "correct": true},
+        {"text": "Un phare"}
+      ]
     },
     {
       "id": "hm13",
       "text": "Quelle cité grecque était célèbre pour ses guerriers ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Sparte"
-        },
-        {
-          "text": "Delphes"
-        },
-        {
-          "text": "Corinthe"
-        },
-        {
-          "text": "Athènes"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "Sparte", "correct": true},
+        {"text": "Delphes"},
+        {"text": "Corinthe"},
+        {"text": "Athènes"}
+      ]
     },
     {
       "id": "hm14",
       "text": "Qui a levé le siège d'Orléans en 1429 ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Catherine de Médicis"
-        },
-        {
-          "text": "Aliénor d'Aquitaine"
-        },
-        {
-          "text": "Blanche de Castille"
-        },
-        {
-          "text": "Jeanne d'Arc"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Catherine de Médicis"},
+        {"text": "Aliénor d'Aquitaine"},
+        {"text": "Blanche de Castille"},
+        {"text": "Jeanne d'Arc", "correct": true}
+      ]
     },
     {
       "id": "hm16",
       "text": "Quel savant polonais a défendu en 1543 un modèle avec le Soleil au centre de l'Univers ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Galilée"
-        },
-        {
-          "text": "Newton"
-        },
-        {
-          "text": "Copernic"
-        },
-        {
-          "text": "Ptolémée"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"text": "Galilée"},
+        {"text": "Newton"},
+        {"text": "Copernic", "correct": true},
+        {"text": "Ptolémée"}
+      ]
     },
     {
       "id": "hm17",
       "text": "Quel général carthaginois a franchi les Alpes avec des éléphants ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Hannibal"
-        },
-        {
-          "text": "Scipion"
-        },
-        {
-          "text": "Hamilcar"
-        },
-        {
-          "text": "Spartacus"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "Hannibal", "correct": true},
+        {"text": "Scipion"},
+        {"text": "Hamilcar"},
+        {"text": "Spartacus"}
+      ]
     },
     {
       "id": "hm18",
       "text": "Quel empire était dirigé par un tsar ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "L'Empire des Incas"
-        },
-        {
-          "text": "L'Empire russe"
-        },
-        {
-          "text": "L'Empire ottoman"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 12
+        {"text": "L'Empire des Incas"},
+        {"text": "L'Empire russe", "correct": true},
+        {"text": "L'Empire ottoman"}
+      ]
     },
     {
       "id": "hm20",
       "text": "Lesquels ont combattu du côté des Alliés pendant la Seconde Guerre mondiale ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Les États-Unis"
-        },
-        {
-          "text": "Le Japon"
-        },
-        {
-          "text": "Le Royaume-Uni"
-        },
-        {
-          "text": "L'Allemagne"
-        }
-      ],
-      "correct": [
-        0,
-        2
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Les États-Unis", "correct": true},
+        {"text": "Le Japon"},
+        {"text": "Le Royaume-Uni", "correct": true},
+        {"text": "L'Allemagne"}
+      ]
     },
     {
       "id": "hm21",
       "text": "Quelle guerre a opposé la France et l'Angleterre de 1337 à 1453 ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "La guerre de Sept Ans"
-        },
-        {
-          "text": "La guerre de Crimée"
-        },
-        {
-          "text": "La guerre de Cent Ans"
-        },
-        {
-          "text": "La guerre de Trente Ans"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "La guerre de Sept Ans"},
+        {"text": "La guerre de Crimée"},
+        {"text": "La guerre de Cent Ans", "correct": true},
+        {"text": "La guerre de Trente Ans"}
+      ]
     },
     {
       "id": "hm22",
       "text": "À quoi sert cet instrument, répandu en Europe à la fin du Moyen Âge ?",
       "image": "/quiz/histoire-monde/hm22.jpg",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "À mesurer le temps"
-        },
-        {
-          "text": "À peser"
-        },
-        {
-          "text": "À s'orienter"
-        },
-        {
-          "text": "À calculer"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"text": "À mesurer le temps"},
+        {"text": "À peser"},
+        {"text": "À s'orienter", "correct": true},
+        {"text": "À calculer"}
+      ]
     },
     {
       "id": "hm23",
       "text": "Lesquels de ces artistes sont de la Renaissance italienne ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Monet"
-        },
-        {
-          "text": "Rembrandt"
-        },
-        {
-          "text": "Léonard de Vinci"
-        },
-        {
-          "text": "Raphaël"
-        },
-        {
-          "text": "Michel-Ange"
-        },
-        {
-          "text": "Picasso"
-        }
-      ],
-      "correct": [
-        2,
-        3,
-        4
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Monet"},
+        {"text": "Rembrandt"},
+        {"text": "Léonard de Vinci", "correct": true},
+        {"text": "Raphaël", "correct": true},
+        {"text": "Michel-Ange", "correct": true},
+        {"text": "Picasso"}
+      ]
     },
     {
       "id": "hm24",
       "text": "Comment appelle-t-on ce cadre ovale qui entourait le nom d'un pharaon ?",
       "image": "/quiz/histoire-monde/hm24.jpg",
+      "seconds": 17,
       "choices": [
-        {
-          "text": "Un cartouche"
-        },
-        {
-          "text": "Un sarcophage"
-        },
-        {
-          "text": "Une stèle"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 17
+        {"text": "Un cartouche", "correct": true},
+        {"text": "Un sarcophage"},
+        {"text": "Une stèle"}
+      ]
     },
     {
       "id": "hm25",
       "text": "Quel roi de France était surnommé le Roi-Soleil ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Louis XVI"
-        },
-        {
-          "text": "Louis XIII"
-        },
-        {
-          "text": "Louis XV"
-        },
-        {
-          "text": "Louis XIV"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Louis XVI"},
+        {"text": "Louis XIII"},
+        {"text": "Louis XV"},
+        {"text": "Louis XIV", "correct": true}
+      ]
     },
     {
       "id": "hm27",
       "text": "La Première Guerre mondiale s'est terminée en 1918.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
     },
     {
       "id": "hm28",
       "text": "Ces caractères mobiles sont à l'origine de quelle invention vers 1450 ?",
       "image": "/quiz/histoire-monde/hm28.jpg",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "L'imprimerie"
-        },
-        {
-          "text": "Le télescope"
-        },
-        {
-          "text": "La boussole"
-        },
-        {
-          "text": "Le papier"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
+        {"text": "L'imprimerie", "correct": true},
+        {"text": "Le télescope"},
+        {"text": "La boussole"},
+        {"text": "Le papier"}
+      ]
     },
     {
       "id": "hm29",
       "text": "Quel navigateur a atteint l'Inde par mer en 1498 en contournant l'Afrique ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Jacques Cartier"
-        },
-        {
-          "text": "James Cook"
-        },
-        {
-          "text": "Vasco de Gama"
-        },
-        {
-          "text": "Magellan"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "Jacques Cartier"},
+        {"text": "James Cook"},
+        {"text": "Vasco de Gama", "correct": true},
+        {"text": "Magellan"}
+      ]
     },
     {
       "id": "hm30",
       "text": "Quelle était la capitale de l'Empire byzantin ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Constantinople"
-        },
-        {
-          "text": "Athènes"
-        },
-        {
-          "text": "Alexandrie"
-        },
-        {
-          "text": "Carthage"
-        },
-        {
-          "text": "Damas"
-        },
-        {
-          "text": "Rome"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
+        {"text": "Constantinople", "correct": true},
+        {"text": "Athènes"},
+        {"text": "Alexandrie"},
+        {"text": "Carthage"},
+        {"text": "Damas"},
+        {"text": "Rome"}
+      ]
     },
     {
       "id": "hm31",
       "text": "Quelle énergie faisait avancer cette machine du XIXe siècle ?",
       "image": "/quiz/histoire-monde/hm31.jpg",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Le vent"
-        },
-        {
-          "text": "L'électricité"
-        },
-        {
-          "text": "La vapeur"
-        },
-        {
-          "text": "Le pétrole"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"text": "Le vent"},
+        {"text": "L'électricité"},
+        {"text": "La vapeur", "correct": true},
+        {"text": "Le pétrole"}
+      ]
     },
     {
       "id": "hm32",
       "text": "Quel traité de 1919 a mis fin officiellement à la guerre avec l'Allemagne ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Le traité de Versailles"
-        },
-        {
-          "text": "Le traité de Westphalie"
-        },
-        {
-          "text": "Le traité de Rome"
-        },
-        {
-          "text": "Le traité de Vienne"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "Le traité de Versailles", "correct": true},
+        {"text": "Le traité de Westphalie"},
+        {"text": "Le traité de Rome"},
+        {"text": "Le traité de Vienne"}
+      ]
     },
     {
       "id": "hm33",
       "text": "Quel pharaon a vu son tombeau découvert presque intact en 1922 ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Khéops"
-        },
-        {
-          "text": "Ramsès II"
-        },
-        {
-          "text": "Toutânkhamon"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 12
+        {"text": "Khéops"},
+        {"text": "Ramsès II"},
+        {"text": "Toutânkhamon", "correct": true}
+      ]
     },
     {
       "id": "hm35",
       "text": "Quelle civilisation a inventé l'écriture cunéiforme ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Les Phéniciens"
-        },
-        {
-          "text": "Les Grecs"
-        },
-        {
-          "text": "Les Sumériens"
-        },
-        {
-          "text": "Les Égyptiens"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "Les Phéniciens"},
+        {"text": "Les Grecs"},
+        {"text": "Les Sumériens", "correct": true},
+        {"text": "Les Égyptiens"}
+      ]
     },
     {
       "id": "hm36",
       "text": "Lesquelles de ces civilisations se sont développées en Amérique avant Colomb ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Les Phéniciens"
-        },
-        {
-          "text": "Les Mayas"
-        },
-        {
-          "text": "Les Aztèques"
-        },
-        {
-          "text": "Les Sumériens"
-        },
-        {
-          "text": "Les Hittites"
-        },
-        {
-          "text": "Les Incas"
-        }
-      ],
-      "correct": [
-        1,
-        2,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Les Phéniciens"},
+        {"text": "Les Mayas", "correct": true},
+        {"text": "Les Aztèques", "correct": true},
+        {"text": "Les Sumériens"},
+        {"text": "Les Hittites"},
+        {"text": "Les Incas", "correct": true}
+      ]
     },
     {
       "id": "hm37",
       "text": "Quelle expédition lancée en 1519 a réalisé le premier tour du monde ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Celle de Magellan"
-        },
-        {
-          "text": "Celle de Colomb"
-        },
-        {
-          "text": "Celle de Marco Polo"
-        },
-        {
-          "text": "Celle de Vasco de Gama"
-        },
-        {
-          "text": "Celle de Cook"
-        },
-        {
-          "text": "Celle de Cartier"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
+        {"text": "Celle de Magellan", "correct": true},
+        {"text": "Celle de Colomb"},
+        {"text": "Celle de Marco Polo"},
+        {"text": "Celle de Vasco de Gama"},
+        {"text": "Celle de Cook"},
+        {"text": "Celle de Cartier"}
+      ]
     },
     {
       "id": "hm38",
       "text": "Lesquelles de ces inventions viennent de Chine ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "La poudre à canon"
-        },
-        {
-          "text": "Le chemin de fer"
-        },
-        {
-          "text": "La machine à écrire"
-        },
-        {
-          "text": "La boussole"
-        },
-        {
-          "text": "Le téléphone"
-        },
-        {
-          "text": "Le papier"
-        }
-      ],
-      "correct": [
-        0,
-        3,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "La poudre à canon", "correct": true},
+        {"text": "Le chemin de fer"},
+        {"text": "La machine à écrire"},
+        {"text": "La boussole", "correct": true},
+        {"text": "Le téléphone"},
+        {"text": "Le papier", "correct": true}
+      ]
     },
     {
       "id": "hm40",
       "text": "Les Vikings sont originaires d'Amérique du Sud.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Faux"
-        },
-        {
-          "text": "Vrai"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Faux", "correct": true},
+        {"text": "Vrai"}
+      ]
     },
     {
       "id": "hm41",
       "text": "Quel mur, construit en 1961, a été ouvert le 9 novembre 1989 ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Le mur d'Hadrien"
-        },
-        {
-          "text": "Le mur de Berlin"
-        },
-        {
-          "text": "La Grande Muraille"
-        },
-        {
-          "text": "Le mur de l'Atlantique"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Le mur d'Hadrien"},
+        {"text": "Le mur de Berlin", "correct": true},
+        {"text": "La Grande Muraille"},
+        {"text": "Le mur de l'Atlantique"}
+      ]
     },
     {
       "id": "hm42",
       "text": "Quel peuple naviguait sur ces bateaux, les drakkars ?",
       "image": "/quiz/histoire-monde/hm42.jpg",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Les Romains"
-        },
-        {
-          "text": "Les Vikings"
-        },
-        {
-          "text": "Les Égyptiens"
-        },
-        {
-          "text": "Les Phéniciens"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
+        {"text": "Les Romains"},
+        {"text": "Les Vikings", "correct": true},
+        {"text": "Les Égyptiens"},
+        {"text": "Les Phéniciens"}
+      ]
     },
     {
       "id": "hm43",
       "text": "Lesquels de ces dirigeants ont été empereurs romains ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Auguste"
-        },
-        {
-          "text": "Trajan"
-        },
-        {
-          "text": "Périclès"
-        },
-        {
-          "text": "Hannibal"
-        },
-        {
-          "text": "Constantin"
-        },
-        {
-          "text": "Ramsès II"
-        }
-      ],
-      "correct": [
-        0,
-        1,
-        4
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Auguste", "correct": true},
+        {"text": "Trajan", "correct": true},
+        {"text": "Périclès"},
+        {"text": "Hannibal"},
+        {"text": "Constantin", "correct": true},
+        {"text": "Ramsès II"}
+      ]
     },
     {
       "id": "hm44",
       "text": "À quel siècle Constantinople est-elle prise par les Ottomans (1453) ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Au XIIIe siècle"
-        },
-        {
-          "text": "Au XVe siècle"
-        },
-        {
-          "text": "Au XVIe siècle"
-        },
-        {
-          "text": "Au XIVe siècle"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Au XIIIe siècle"},
+        {"text": "Au XVe siècle", "correct": true},
+        {"text": "Au XVIe siècle"},
+        {"text": "Au XIVe siècle"}
+      ]
     },
     {
       "id": "hm45",
       "text": "Quelle bataille de 1815 marque la défaite finale de Napoléon ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Waterloo"
-        },
-        {
-          "text": "Austerlitz"
-        },
-        {
-          "text": "Trafalgar"
-        },
-        {
-          "text": "Wagram"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "Waterloo", "correct": true},
+        {"text": "Austerlitz"},
+        {"text": "Trafalgar"},
+        {"text": "Wagram"}
+      ]
     },
     {
       "id": "hm46",
       "text": "Comment s'appelle cet édifice romain en ellipse, où s'affrontaient les gladiateurs ?",
       "image": "/quiz/histoire-monde/hm46.jpg",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Un théâtre"
-        },
-        {
-          "text": "Un forum"
-        },
-        {
-          "text": "Un amphithéâtre"
-        },
-        {
-          "text": "Des thermes"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"text": "Un théâtre"},
+        {"text": "Un forum"},
+        {"text": "Un amphithéâtre", "correct": true},
+        {"text": "Des thermes"}
+      ]
     },
     {
       "id": "hm47",
       "text": "Lesquelles de ces batailles ont eu lieu pendant les guerres napoléoniennes ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Waterloo"
-        },
-        {
-          "text": "Austerlitz"
-        },
-        {
-          "text": "Marignan"
-        },
-        {
-          "text": "Trafalgar"
-        },
-        {
-          "text": "Hastings"
-        },
-        {
-          "text": "Verdun"
-        }
-      ],
-      "correct": [
-        0,
-        1,
-        3
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Waterloo", "correct": true},
+        {"text": "Austerlitz", "correct": true},
+        {"text": "Marignan"},
+        {"text": "Trafalgar", "correct": true},
+        {"text": "Hastings"},
+        {"text": "Verdun"}
+      ]
     },
     {
       "id": "hm48",
       "text": "Quel peuple a fondé la ville de Carthage ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Les Romains"
-        },
-        {
-          "text": "Les Grecs"
-        },
-        {
-          "text": "Les Phéniciens"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 12
+        {"text": "Les Romains"},
+        {"text": "Les Grecs"},
+        {"text": "Les Phéniciens", "correct": true}
+      ]
     },
     {
       "id": "hm49",
       "text": "Alexandre le Grand était roi de Macédoine.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
     },
     {
       "id": "hm50",
       "text": "Quelle est la forme de la base de la grande pyramide de Gizeh ?",
       "image": "/quiz/histoire-monde/hm50.jpg",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Un carré"
-        },
-        {
-          "text": "Un cercle"
-        },
-        {
-          "text": "Un triangle"
-        },
-        {
-          "text": "Un hexagone"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
+        {"text": "Un carré", "correct": true},
+        {"text": "Un cercle"},
+        {"text": "Un triangle"},
+        {"text": "Un hexagone"}
+      ]
     },
     {
       "id": "hm51",
       "text": "Quel texte anglais de 1215 a limité le pouvoir du roi ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Le Code civil"
-        },
-        {
-          "text": "La Magna Carta"
-        },
-        {
-          "text": "Le Domesday Book"
-        },
-        {
-          "text": "La Bill of Rights"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Le Code civil"},
+        {"text": "La Magna Carta", "correct": true},
+        {"text": "Le Domesday Book"},
+        {"text": "La Bill of Rights"}
+      ]
     },
     {
       "id": "hm52",
       "text": "Que signifie le célèbre signal « ··· −−− ··· » en code Morse ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Le mot « merci »"
-        },
-        {
-          "text": "SOS, un appel de détresse"
-        },
-        {
-          "text": "Le mot « bonjour »"
-        },
-        {
-          "text": "Le chiffre 9"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
+        {"text": "Le mot « merci »"},
+        {"text": "SOS, un appel de détresse", "correct": true},
+        {"text": "Le mot « bonjour »"},
+        {"text": "Le chiffre 9"}
+      ]
     },
     {
       "id": "hm53",
       "text": "Quel empire fut fondé par Gengis Khan ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "L'Empire ottoman"
-        },
-        {
-          "text": "L'Empire mongol"
-        },
-        {
-          "text": "L'Empire perse"
-        },
-        {
-          "text": "L'Empire moghol"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "L'Empire ottoman"},
+        {"text": "L'Empire mongol", "correct": true},
+        {"text": "L'Empire perse"},
+        {"text": "L'Empire moghol"}
+      ]
     },
     {
       "id": "hm54",
       "text": "Lesquels de ces événements ont eu lieu au XXe siècle ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "L'armistice de 1918"
-        },
-        {
-          "text": "Le sacre de Charlemagne"
-        },
-        {
-          "text": "La prise de la Bastille"
-        },
-        {
-          "text": "La découverte de l'Amérique"
-        },
-        {
-          "text": "Les premiers pas sur la Lune"
-        },
-        {
-          "text": "La chute du mur de Berlin"
-        }
-      ],
-      "correct": [
-        0,
-        4,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "L'armistice de 1918", "correct": true},
+        {"text": "Le sacre de Charlemagne"},
+        {"text": "La prise de la Bastille"},
+        {"text": "La découverte de l'Amérique"},
+        {"text": "Les premiers pas sur la Lune", "correct": true},
+        {"text": "La chute du mur de Berlin", "correct": true}
+      ]
     },
     {
       "id": "hm55",
       "text": "En quelle année la chute de l'Empire romain d'Occident est-elle datée ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "1204"
-        },
-        {
-          "text": "1066"
-        },
-        {
-          "text": "330"
-        },
-        {
-          "text": "476"
-        },
-        {
-          "text": "962"
-        },
-        {
-          "text": "800"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 20
+        {"text": "1204"},
+        {"text": "1066"},
+        {"text": "330"},
+        {"text": "476", "correct": true},
+        {"text": "962"},
+        {"text": "800"}
+      ]
     },
     {
       "id": "hm56",
       "text": "Lesquels de ces monuments ont été construits par les Romains ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Le Parthénon"
-        },
-        {
-          "text": "Le Colisée"
-        },
-        {
-          "text": "L'Alhambra"
-        },
-        {
-          "text": "Le Panthéon de Rome"
-        },
-        {
-          "text": "La pyramide de Khéops"
-        },
-        {
-          "text": "Le pont du Gard"
-        }
-      ],
-      "correct": [
-        1,
-        3,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Le Parthénon"},
+        {"text": "Le Colisée", "correct": true},
+        {"text": "L'Alhambra"},
+        {"text": "Le Panthéon de Rome", "correct": true},
+        {"text": "La pyramide de Khéops"},
+        {"text": "Le pont du Gard", "correct": true}
+      ]
     },
     {
       "id": "hm57",
       "text": "Quelle bataille de 1066 a fait de Guillaume roi d'Angleterre ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Hastings"
-        },
-        {
-          "text": "Azincourt"
-        },
-        {
-          "text": "Poitiers"
-        },
-        {
-          "text": "Crécy"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "Hastings", "correct": true},
+        {"text": "Azincourt"},
+        {"text": "Poitiers"},
+        {"text": "Crécy"}
+      ]
     },
     {
       "id": "hm58",
       "text": "Quel philosophe grec fut le précepteur d'Alexandre le Grand ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Aristote"
-        },
-        {
-          "text": "Platon"
-        },
-        {
-          "text": "Socrate"
-        },
-        {
-          "text": "Diogène"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "Aristote", "correct": true},
+        {"text": "Platon"},
+        {"text": "Socrate"},
+        {"text": "Diogène"}
+      ]
     },
     {
       "id": "hm59",
       "text": "Sur quel support les Sumériens écrivaient-ils en cunéiforme ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Du parchemin"
-        },
-        {
-          "text": "Des feuilles de bananier"
-        },
-        {
-          "text": "Des tablettes d'argile"
-        },
-        {
-          "text": "Du papyrus"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"text": "Du parchemin"},
+        {"text": "Des feuilles de bananier"},
+        {"text": "Des tablettes d'argile", "correct": true},
+        {"text": "Du papyrus"}
+      ]
     },
     {
       "id": "hm60",
       "text": "Quel pays a vu naître la Renaissance au XVe siècle ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "L'Allemagne"
-        },
-        {
-          "text": "La Pologne"
-        },
-        {
-          "text": "L'Espagne"
-        },
-        {
-          "text": "L'Italie"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "L'Allemagne"},
+        {"text": "La Pologne"},
+        {"text": "L'Espagne"},
+        {"text": "L'Italie", "correct": true}
+      ]
     },
     {
       "id": "hm61",
       "text": "Lesquelles de ces révolutions ont eu lieu au XVIIIe siècle ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Le Printemps des peuples"
-        },
-        {
-          "text": "La révolution française"
-        },
-        {
-          "text": "La révolution russe"
-        },
-        {
-          "text": "La révolution américaine"
-        }
-      ],
-      "correct": [
-        1,
-        3
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Le Printemps des peuples"},
+        {"text": "La révolution française", "correct": true},
+        {"text": "La révolution russe"},
+        {"text": "La révolution américaine", "correct": true}
+      ]
     },
     {
       "id": "hm62",
       "text": "Lesquels de ces personnages sont des explorateurs ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Louis Pasteur"
-        },
-        {
-          "text": "James Cook"
-        },
-        {
-          "text": "Gutenberg"
-        },
-        {
-          "text": "Machiavel"
-        },
-        {
-          "text": "Marco Polo"
-        },
-        {
-          "text": "Jacques Cartier"
-        }
-      ],
-      "correct": [
-        1,
-        4,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Louis Pasteur"},
+        {"text": "James Cook", "correct": true},
+        {"text": "Gutenberg"},
+        {"text": "Machiavel"},
+        {"text": "Marco Polo", "correct": true},
+        {"text": "Jacques Cartier", "correct": true}
+      ]
     },
     {
       "id": "hm63",
       "text": "Quel peintre a réalisé le plafond de la chapelle Sixtine ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Michel-Ange"
-        },
-        {
-          "text": "Donatello"
-        },
-        {
-          "text": "Léonard de Vinci"
-        },
-        {
-          "text": "Raphaël"
-        },
-        {
-          "text": "Botticelli"
-        },
-        {
-          "text": "Titien"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
+        {"text": "Michel-Ange", "correct": true},
+        {"text": "Donatello"},
+        {"text": "Léonard de Vinci"},
+        {"text": "Raphaël"},
+        {"text": "Botticelli"},
+        {"text": "Titien"}
+      ]
     },
     {
       "id": "hm64",
       "text": "Comment s'appelle ce temple d'Athènes, dédié à la déesse Athéna ?",
       "image": "/quiz/histoire-monde/hm64.jpg",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Le Colisée"
-        },
-        {
-          "text": "Le Louvre"
-        },
-        {
-          "text": "Le Panthéon"
-        },
-        {
-          "text": "Le Parthénon"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 20
+        {"text": "Le Colisée"},
+        {"text": "Le Louvre"},
+        {"text": "Le Panthéon"},
+        {"text": "Le Parthénon", "correct": true}
+      ]
     },
     {
       "id": "hm65",
       "text": "Quel roi de France a été guillotiné en 1793 ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Louis XVIII"
-        },
-        {
-          "text": "Charles X"
-        },
-        {
-          "text": "Louis XV"
-        },
-        {
-          "text": "Louis XVI"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Louis XVIII"},
+        {"text": "Charles X"},
+        {"text": "Louis XV"},
+        {"text": "Louis XVI", "correct": true}
+      ]
     },
     {
       "id": "hm66",
       "text": "En quelle année les États-Unis proclament-ils leur indépendance ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "1776"
-        },
-        {
-          "text": "1812"
-        },
-        {
-          "text": "1789"
-        },
-        {
-          "text": "1783"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "1776", "correct": true},
+        {"text": "1812"},
+        {"text": "1789"},
+        {"text": "1783"}
+      ]
     },
     {
       "id": "hm67",
       "text": "Lesquels de ces mots désignent des périodes de la Préhistoire ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Le Paléolithique"
-        },
-        {
-          "text": "Le Mésolithique"
-        },
-        {
-          "text": "Le Romantisme"
-        },
-        {
-          "text": "L'Antiquité"
-        },
-        {
-          "text": "Le Néolithique"
-        },
-        {
-          "text": "La Renaissance"
-        }
-      ],
-      "correct": [
-        0,
-        1,
-        4
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Le Paléolithique", "correct": true},
+        {"text": "Le Mésolithique", "correct": true},
+        {"text": "Le Romantisme"},
+        {"text": "L'Antiquité"},
+        {"text": "Le Néolithique", "correct": true},
+        {"text": "La Renaissance"}
+      ]
     },
     {
       "id": "hm68",
       "text": "Qui est le premier homme à avoir marché sur la Lune, en 1969 ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Youri Gagarine"
-        },
-        {
-          "text": "Neil Armstrong"
-        },
-        {
-          "text": "Buzz Aldrin"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 12
+        {"text": "Youri Gagarine"},
+        {"text": "Neil Armstrong", "correct": true},
+        {"text": "Buzz Aldrin"}
+      ]
     },
     {
       "id": "hm69",
       "text": "Quelle ville fut ensevelie par l'éruption du Vésuve en 79 ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Athènes"
-        },
-        {
-          "text": "Rome"
-        },
-        {
-          "text": "Carthage"
-        },
-        {
-          "text": "Pompéi"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Athènes"},
+        {"text": "Rome"},
+        {"text": "Carthage"},
+        {"text": "Pompéi", "correct": true}
+      ]
     },
     {
       "id": "hm70",
       "text": "Lesquels de ces hommes ont été présidents des États-Unis ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Franklin Roosevelt"
-        },
-        {
-          "text": "George Washington"
-        },
-        {
-          "text": "Winston Churchill"
-        },
-        {
-          "text": "Charles de Gaulle"
-        },
-        {
-          "text": "Abraham Lincoln"
-        },
-        {
-          "text": "Simón Bolívar"
-        }
-      ],
-      "correct": [
-        0,
-        1,
-        4
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Franklin Roosevelt", "correct": true},
+        {"text": "George Washington", "correct": true},
+        {"text": "Winston Churchill"},
+        {"text": "Charles de Gaulle"},
+        {"text": "Abraham Lincoln", "correct": true},
+        {"text": "Simón Bolívar"}
+      ]
     },
     {
       "id": "hm71",
       "text": "Lesquels formaient les trois ordres de l'Ancien Régime en France ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "L'armée"
-        },
-        {
-          "text": "Les ministres"
-        },
-        {
-          "text": "Le clergé"
-        },
-        {
-          "text": "Le roi"
-        },
-        {
-          "text": "Le tiers état"
-        },
-        {
-          "text": "La noblesse"
-        }
-      ],
-      "correct": [
-        2,
-        4,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "L'armée"},
+        {"text": "Les ministres"},
+        {"text": "Le clergé", "correct": true},
+        {"text": "Le roi"},
+        {"text": "Le tiers état", "correct": true},
+        {"text": "La noblesse", "correct": true}
+      ]
     },
     {
       "id": "hm72",
       "text": "Quel souverain fut couronné empereur à Rome en l'an 800 ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Hugues Capet"
-        },
-        {
-          "text": "Clovis"
-        },
-        {
-          "text": "Napoléon"
-        },
-        {
-          "text": "Charlemagne"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Hugues Capet"},
+        {"text": "Clovis"},
+        {"text": "Napoléon"},
+        {"text": "Charlemagne", "correct": true}
+      ]
     },
     {
       "id": "hm73",
       "text": "Quel événement débute en 1914 après l'attentat de Sarajevo ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "La guerre de Sécession"
-        },
-        {
-          "text": "La guerre de Cent Ans"
-        },
-        {
-          "text": "La Première Guerre mondiale"
-        },
-        {
-          "text": "La guerre de Crimée"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "La guerre de Sécession"},
+        {"text": "La guerre de Cent Ans"},
+        {"text": "La Première Guerre mondiale", "correct": true},
+        {"text": "La guerre de Crimée"}
+      ]
     },
     {
       "id": "hm74",
       "text": "Quel savant antique a défendu un modèle avec la Terre au centre de l'Univers ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Ptolémée"
-        },
-        {
-          "text": "Copernic"
-        },
-        {
-          "text": "Pythagore"
-        },
-        {
-          "text": "Newton"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
+        {"text": "Ptolémée", "correct": true},
+        {"text": "Copernic"},
+        {"text": "Pythagore"},
+        {"text": "Newton"}
+      ]
+    },
+    {
+      "id": "hm75",
+      "text": "Le Titanic a coulé en 1912.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
+    },
+    {
+      "id": "hm76",
+      "text": "L'Union soviétique a été dissoute en 1991.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
+    },
+    {
+      "id": "hm77",
+      "text": "Nelson Mandela a été président de l'Afrique du Sud.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
+    },
+    {
+      "id": "hm78",
+      "text": "Cléopâtre VII appartenait à une dynastie d'origine grecque.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
+    },
+    {
+      "id": "hm79",
+      "text": "Les Aztèques vivaient en Amérique du Sud.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai"},
+        {"text": "Faux", "correct": true}
+      ]
+    },
+    {
+      "id": "hm80",
+      "text": "Selon la légende, Rome a été fondée par Romulus.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
+    },
+    {
+      "id": "hm81",
+      "text": "Quel dirigeant soviétique a succédé à Lénine ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Léon Trotski"},
+        {"text": "Nikita Khrouchtchev"},
+        {"text": "Léonid Brejnev"},
+        {"text": "Joseph Staline", "correct": true}
+      ]
+    },
+    {
+      "id": "hm82",
+      "text": "Quel roi d'Angleterre a eu six épouses ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Édouard VI"},
+        {"text": "Richard III"},
+        {"text": "Henri VIII", "correct": true},
+        {"text": "Georges III"}
+      ]
+    },
+    {
+      "id": "hm83",
+      "text": "Quelle reine a régné sur le Royaume-Uni de 1837 à 1901 ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Élisabeth Ire"},
+        {"text": "Victoria", "correct": true},
+        {"text": "Anne"},
+        {"text": "Marie Tudor"}
+      ]
+    },
+    {
+      "id": "hm84",
+      "text": "Quel conquistador a vaincu l'Empire aztèque ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Hernán Cortés", "correct": true},
+        {"text": "Francisco Pizarro"},
+        {"text": "Vasco Núñez de Balboa"},
+        {"text": "Pedro de Alvarado"}
+      ]
+    },
+    {
+      "id": "hm85",
+      "text": "Quel conquistador a mis fin à l'Empire inca ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Hernán Cortés"},
+        {"text": "Diego de Almagro"},
+        {"text": "Juan Ponce de León"},
+        {"text": "Francisco Pizarro", "correct": true}
+      ]
+    },
+    {
+      "id": "hm86",
+      "text": "Comment s'appelle la guerre civile américaine de 1861 à 1865 ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "La guerre d'Indépendance"},
+        {"text": "La guerre de Corée"},
+        {"text": "La guerre de Sécession", "correct": true},
+        {"text": "La guerre de Sept Ans"}
+      ]
+    },
+    {
+      "id": "hm87",
+      "text": "Quel événement boursier déclenche la crise économique de 1929 ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "La faillite de Ford"},
+        {"text": "Le krach de Wall Street", "correct": true},
+        {"text": "L'abolition de l'or"},
+        {"text": "La crise du pétrole"}
+      ]
+    },
+    {
+      "id": "hm88",
+      "text": "Quelle ville japonaise a été frappée par la première bombe atomique en 1945 ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Hiroshima", "correct": true},
+        {"text": "Nagasaki"},
+        {"text": "Tokyo"},
+        {"text": "Osaka"}
+      ]
+    },
+    {
+      "id": "hm89",
+      "text": "Quel événement déclenche la Seconde Guerre mondiale en 1939 ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "L'attaque de Pearl Harbor"},
+        {"text": "L'annexion de l'Autriche"},
+        {"text": "Le siège de Stalingrad"},
+        {"text": "L'invasion de la Pologne", "correct": true}
+      ]
+    },
+    {
+      "id": "hm90",
+      "text": "Quel nom de code désigne l'opération du Débarquement en Normandie ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Barbarossa"},
+        {"text": "Torch"},
+        {"text": "Overlord", "correct": true},
+        {"text": "Market Garden"}
+      ]
+    },
+    {
+      "id": "hm91",
+      "text": "Quel empire était dirigé par Soliman le Magnifique ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "L'Empire perse"},
+        {"text": "L'Empire ottoman", "correct": true},
+        {"text": "L'Empire byzantin"},
+        {"text": "L'Empire mongol"}
+      ]
+    },
+    {
+      "id": "hm92",
+      "text": "Quel empereur romain est traditionnellement associé à l'incendie de Rome en 64 ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Néron", "correct": true},
+        {"text": "Caligula"},
+        {"text": "Commode"},
+        {"text": "Tibère"}
+      ]
+    },
+    {
+      "id": "hm93",
+      "text": "Quel général romain a conquis la Gaule ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Pompée"},
+        {"text": "Marc Antoine"},
+        {"text": "Scipion"},
+        {"text": "Jules César", "correct": true}
+      ]
+    },
+    {
+      "id": "hm94",
+      "text": "Quel philosophe grec a été condamné à boire la ciguë ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Platon"},
+        {"text": "Aristote"},
+        {"text": "Socrate", "correct": true},
+        {"text": "Diogène"}
+      ]
+    },
+    {
+      "id": "hm95",
+      "text": "Dans quelle cité grecque se tenaient les Jeux olympiques antiques ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Delphes"},
+        {"text": "Olympie", "correct": true},
+        {"text": "Corinthe"},
+        {"text": "Athènes"}
+      ]
+    },
+    {
+      "id": "hm96",
+      "text": "Qui a dirigé la révolution bolchevique de 1917 ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Lénine", "correct": true},
+        {"text": "Staline"},
+        {"text": "Trotski"},
+        {"text": "Kerenski"}
+      ]
+    },
+    {
+      "id": "hm97",
+      "text": "Qui a proclamé la République populaire de Chine en 1949 ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Deng Xiaoping"},
+        {"text": "Sun Yat-sen"},
+        {"text": "Chiang Kai-shek"},
+        {"text": "Mao Zedong", "correct": true}
+      ]
+    },
+    {
+      "id": "hm98",
+      "text": "Quelle épidémie a ravagé l'Europe au XIVe siècle ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Le choléra"},
+        {"text": "La variole"},
+        {"text": "La peste noire", "correct": true},
+        {"text": "La grippe espagnole"}
+      ]
+    },
+    {
+      "id": "hm99",
+      "text": "Quel chef des Huns a menacé l'Empire romain au Ve siècle ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Alaric"},
+        {"text": "Attila", "correct": true},
+        {"text": "Gengis Khan"},
+        {"text": "Clovis"}
+      ]
+    },
+    {
+      "id": "hm100",
+      "text": "Lesquels sont des pharaons d'Égypte ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Khéops", "correct": true},
+        {"text": "Nabuchodonosor"},
+        {"text": "Akhenaton", "correct": true},
+        {"text": "Hammourabi"},
+        {"text": "Ramsès II", "correct": true},
+        {"text": "Darius"}
+      ]
+    },
+    {
+      "id": "hm101",
+      "text": "Lesquels étaient des dirigeants alliés pendant la Seconde Guerre mondiale ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Bismarck"},
+        {"text": "Roosevelt", "correct": true},
+        {"text": "Clemenceau"},
+        {"text": "Churchill", "correct": true},
+        {"text": "Lénine"},
+        {"text": "Staline", "correct": true}
+      ]
+    },
+    {
+      "id": "hm102",
+      "text": "Lesquelles sont des civilisations de Mésopotamie ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Les Mayas"},
+        {"text": "Sumer", "correct": true},
+        {"text": "Akkad", "correct": true},
+        {"text": "Carthage"},
+        {"text": "Les Incas"},
+        {"text": "Babylone", "correct": true}
+      ]
+    },
+    {
+      "id": "hm103",
+      "text": "Lesquelles sont des inventions du XIXe siècle ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "La poudre à canon"},
+        {"text": "L'ampoule électrique", "correct": true},
+        {"text": "L'imprimerie"},
+        {"text": "La photographie", "correct": true},
+        {"text": "La boussole"},
+        {"text": "Le téléphone", "correct": true}
+      ]
+    },
+    {
+      "id": "hm104",
+      "text": "Lesquelles sont des guerres du XXe siècle ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "La guerre de Trente Ans"},
+        {"text": "La guerre de Corée", "correct": true},
+        {"text": "La guerre du Vietnam", "correct": true},
+        {"text": "La guerre de Cent Ans"},
+        {"text": "La guerre de Sécession"},
+        {"text": "La guerre d'Algérie", "correct": true}
+      ]
+    },
+    {
+      "id": "hm105",
+      "text": "Lesquels sont des navigateurs portugais ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Vasco de Gama", "correct": true},
+        {"text": "Bartolomeu Dias", "correct": true},
+        {"text": "Pedro Álvares Cabral", "correct": true},
+        {"text": "Jacques Cartier"},
+        {"text": "James Cook"},
+        {"text": "Christophe Colomb"}
+      ]
+    },
+    {
+      "id": "hm106",
+      "text": "Lesquels ont été Premiers ministres britanniques ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Ronald Reagan"},
+        {"text": "Tony Blair", "correct": true},
+        {"text": "Benjamin Disraeli", "correct": true},
+        {"text": "Margaret Thatcher", "correct": true},
+        {"text": "Helmut Kohl"},
+        {"text": "Angela Merkel"}
+      ]
     }
   ]
 }

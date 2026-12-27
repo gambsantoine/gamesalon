@@ -5,7 +5,7 @@ export const REACTIONS = ["👏", "😂", "🔥", "❤️", "😮", "🎉", "�
 export type Reaction = (typeof REACTIONS)[number];
 
 export const PSEUDO_MIN = 2;
-export const PSEUDO_MAX = 16;
+export const PSEUDO_MAX = 15;
 
 const pseudo = z.string().trim().min(PSEUDO_MIN).max(PSEUDO_MAX);
 
@@ -47,7 +47,13 @@ export const clientMessage = z.discriminatedUnion("t", [
   z.object({ t: z.literal("host.transfer"), to: z.string().max(64) }),
   z.object({ t: z.literal("host.select"), game: z.string().max(32) }),
   /** L'hôte ouvre/ferme son assistant de choix : l'écran principal affiche la même étape. `step: null` = fermé. */
-  z.object({ t: z.literal("host.choosing"), step: z.enum(["game", "theme"]).nullable(), theme: z.string().max(64).optional() }),
+  z.object({
+    t: z.literal("host.choosing"), step: z.enum(["game", "theme", "settings"]).nullable(), theme: z.string().max(64).optional(),
+    game: z.string().max(32).optional(), q: z.string().max(40).optional(), more: z.string().max(64).optional(),
+    opts: z.record(z.string().max(24), z.union([z.string().max(40), z.number(), z.boolean()])).refine((o) => Object.keys(o).length <= 12).optional(),
+  }),
+  /** Le joueur change son pseudo et son avatar (lobby seulement). */
+  z.object({ t: z.literal("profile"), pseudo, avatar: z.string().max(32) }),
   z.object({ t: z.literal("emoji"), emoji: z.enum(REACTIONS) }),
   z.object({ t: z.literal("host.start"), game: z.string().max(32), options: z.unknown().optional() }),
   z.object({ t: z.literal("host.cmd"), name: z.string().max(32), data: z.unknown().optional() }),
@@ -92,13 +98,16 @@ export interface RoomView {
   /** Jeu choisi par l'hôte (null = choix en attente). */
   selectedGame: string | null;
   /** Étape du choix en cours chez l'hôte (null = aucun choix en cours) et thème survolé le cas échéant. Éphémère. */
-  choosing: { step: "game" | "theme"; theme?: string } | null;
+  choosing: ChoosingState | null;
   players: PlayerInfo[];
   you: { role: "display" | "host" | "player"; playerId?: string };
   games: string[];
   /** `scores` = points de la partie en cours (locaux) ; `players[].score` = score global de la room. */
   game?: { id: string; view: unknown; scores?: Record<string, number> };
 }
+
+/** Brouillon de l'assistant de l'hôte, recopié à l'écran principal : jeu survolé, thème, recherche en cours et réglages. */
+export interface ChoosingState { step: "game" | "theme" | "settings"; theme?: string; game?: string; q?: string; more?: string; opts?: Record<string, string | number | boolean> }
 
 export type ServerMessage =
   | { t: "view"; view: RoomView }

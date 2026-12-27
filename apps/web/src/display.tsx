@@ -2,9 +2,10 @@ import { createContext, useContext, useEffect, useRef, useState, type CSSPropert
 import QRCode from "qrcode";
 import type { RoomView } from "@salon/core";
 import { THEMES } from "@salon/game-quiz";
-import { Avatar, Crown, hueColor } from "./avatar";
+import { Avatar, hueColor } from "./avatar";
 import { conn, useNet } from "./net";
-import { t } from "./i18n";
+import { t, tb, tu, tw } from "./i18n";
+import { ThemeGallery } from "./ThemeGallery";
 import { COLORS, INK, SHAPE_PATHS, SHAPE_NAMES, fmtSec, quizStatus, tq, useCountdown, SoundToggle, SoundUnlock, type QuizViewData } from "./pages/QuizView";
 import { GameView } from "./pages/GameView";
 import { Timer } from "./Timer";
@@ -14,8 +15,8 @@ function SoundDriver({ view }: { view: RoomView }) { useQuizSounds(view, true); 
 import { ConfirmModal } from "./Modal";
 import { BLIND_THEMES } from "@salon/game-blindtest/meta";
 import { blindStatus } from "./pages/BlindTestView";
-import { whoStatus } from "./pages/WhoIsMostView";
-import { uywStatus } from "./pages/UywView";
+import { WhoSetup, whoStatus } from "./pages/WhoIsMostView";
+import { UywSetup, uywStatus } from "./pages/UywView";
 
 /**
  * Grand écran (TV, Host, Distanciel sur ordinateur/tablette) : mise en page des maquettes exprimée en « u ».
@@ -38,7 +39,7 @@ function unitPx(tv: boolean): number {
 }
 
 /** Noms affichables des jeux ; un jeu inconnu s'affiche par son identifiant. */
-const GAME_LABELS: Record<string, string> = { demo: "Démo buzz", quiz: "Quiz", blindtest: "Blind test", whoismost: "Qui est le plus…", uyw: "Use Your Words" };
+const GAME_LABELS: Record<string, string> = { demo: "Démo buzz", quiz: "Quiz", blindtest: "Blind test", whoismost: "Le Grand Vote", uyw: "Use Your Words" };
 export const gameLabel = (id: string) => GAME_LABELS[id] ?? id;
 
 function useQr(url: string, width: number) {
@@ -68,13 +69,14 @@ const display: CSSProperties = { fontFamily: "'Bricolage Grotesque', system-ui, 
 const chipRoom = (size: number, pad: [number, number] = [6, 16]): CSSProperties => ({ ...display, background: "#C6FF3D", color: "#0F0B24", borderRadius: 999, padding: `${u(pad[0])} ${u(pad[1])}`, fontSize: fz(size), fontWeight: 800, whiteSpace: "nowrap" });
 
 /** En-tête « Rejoins sur … avec le code » + tuiles du code + QR (HostLobby / TvLobby) : compact et centré. */
-function JoinHeader({ view }: { view: RoomView }) {
+function JoinHeader({ view, noQr }: { view: RoomView; noQr?: boolean }) {
   const tv = useTv();
-  const qr = useQr(`${location.origin}/play/${view.code}`, 600);
+  const qr = useQr(`${location.origin}/play/${view.code}`, 900);
+  const [big, setBig] = useState(false);
   const hk = !tv && innerWidth >= 1600 ? 0.86 : 1; // la planche Fhd garde le bandeau ≈ 15 % plus petit que l'échelle du reste
   const z0 = tv
     ? { r: 24, pad: [8, 14, 8, 22], gap: 18, p1: 18, p2: 15, m2: 2, tw: 44, th: 56, tr: 12, tf: 38, tg: 6, q: 176, qr: 16, qp: 8 }
-    : { r: 28, pad: [12, 20, 12, 28], gap: 28, p1: 20, p2: 16, m2: 4, tw: 56, th: 70, tr: 14, tf: 48, tg: 10, q: 200, qr: 18, qp: 9 };
+    : { r: 28, pad: [12, 20, 12, 28], gap: 28, p1: 20, p2: 16, m2: 4, tw: 56, th: 70, tr: 14, tf: 48, tg: 10, q: 120, qr: 14, qp: 6 };
   const z = { ...z0, r: z0.r * hk, pad: z0.pad.map((n) => n * hk), gap: z0.gap * hk, p1: z0.p1 * hk, p2: z0.p2 * hk, tw: z0.tw * hk, th: z0.th * hk, tr: z0.tr * hk, tf: z0.tf * hk, tg: z0.tg * hk, q: z0.q * hk };
   return (
     <header style={{ alignSelf: "center", maxWidth: "100%", boxSizing: "border-box", display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "center", gap: u(z.gap), background: "#1B1540", borderRadius: u(z.r), padding: z.pad.map((n) => u(n)).join(" "), flex: "none" }}>
@@ -88,7 +90,12 @@ function JoinHeader({ view }: { view: RoomView }) {
           <span key={i} aria-hidden style={{ ...display, display: "flex", alignItems: "center", justifyContent: "center", width: `max(30px, ${u(z.tw)})`, height: `max(40px, ${u(z.th)})`, borderRadius: u(z.tr), background: "#C6FF3D", color: "#0F0B24", fontSize: `max(26px, ${u(z.tf)})`, fontWeight: 800 }}>{c}</span>
         ))}
       </p>
-      {qr && <img src={qr} alt={`QR code de la room ${view.code}`} style={{ width: `max(96px, ${u(z.q)})`, height: `max(96px, ${u(z.q)})`, flex: "none", background: "#fff", borderRadius: u(z.qr), padding: u(z.qp), boxSizing: "border-box", imageRendering: "pixelated" }} />}
+      {qr && !noQr && (
+        <button type="button" onClick={() => setBig(true)} aria-haspopup="dialog" aria-label={`Agrandir le QR code de la room ${view.code}`} title="Agrandir le QR code" style={{ flex: "none", padding: 0, border: 0, background: "transparent", cursor: "zoom-in", lineHeight: 0 }}>
+          <img src={qr} alt="" style={{ width: `max(72px, ${u(z.q)})`, height: `max(72px, ${u(z.q)})`, background: "#fff", borderRadius: u(z.qr), padding: u(z.qp), boxSizing: "border-box", imageRendering: "pixelated" }} />
+        </button>
+      )}
+      {big && qr && <QrModal src={qr} code={view.code} onClose={() => setBig(false)} />}
     </header>
   );
 }
@@ -102,7 +109,7 @@ function Pills({ view }: { view: RoomView }) {
   const base = innerWidth < 768 || innerHeight <= 420 ? 1 : Math.max(0.3, Math.min(innerWidth / (tv ? 1280 : 1440), innerHeight / (tv ? 720 : 900)));
   const z0 = tv ? { w: 220, av: 56, f: 28, gap: 12, pad: [8, 20, 8, 8], crown: 24, h: 72 } : { w: 282, av: 90, f: 34, gap: 16, pad: [12, 26, 12, 12], crown: 30, h: 114 };
   // la pastille s'élargit pour que le plus long pseudo tienne en entier (jamais de « Basti… »)
-  const longest = Math.min(16, Math.max(0, ...view.players.map((p) => p.pseudo.length)));
+  const longest = Math.min(15, Math.max(0, ...view.players.map((p) => p.pseudo.length)));
   const z = { ...z0, w: Math.max(z0.w, Math.ceil(z0.av + z0.gap + z0.pad[1]! + z0.pad[3]! + longest * z0.f * 0.52)) };
   const canKick = view.you.role === "host";
   const [target, setTarget] = useState<{ playerId: string; pseudo: string } | null>(null);
@@ -124,7 +131,6 @@ function Pills({ view }: { view: RoomView }) {
           <li key={p.playerId} title={p.pseudo} className="pop-in" style={{ position: "relative", display: "flex", alignItems: "center", gap: s(z.gap), width: s(z.w), boxSizing: "border-box", background: "#271E5E", borderRadius: 999, padding: `${s(z.pad[0]!)}px ${s(z.pad[1]!)}px ${s(z.pad[2]!)}px ${s(z.pad[3]!)}px`, minWidth: 0, opacity: p.present ? 1 : 0.75, outline: p.present ? undefined : `2px dashed #8E84D6`, outlineOffset: -2 }}>
             <Avatar seed={p.avatar} size={Math.round(s(z.av))} />
             <span style={{ ...display, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap", fontSize: Math.max(12, s(z.f)), fontWeight: 800, minWidth: 0, flex: 1 }}>{p.pseudo}{!p.present && <span className="sr-only"> ({t.absent})</span>}</span>
-            {view.hostId === p.playerId && <span role="img" aria-label="Hôte" style={{ display: "flex", flex: "none" }}><Crown size={Math.round(s(z.crown))} /></span>}
             {canKick && p.playerId !== view.you.playerId && <button type="button" onClick={() => setTarget(p)} aria-label={`${t.kick} ${p.pseudo}`} title={`${t.kick} ${p.pseudo}`} style={{ position: "absolute", inset: 0, borderRadius: 999, border: 0, background: "transparent", cursor: "pointer" }} />}
           </li>
         ))}
@@ -162,11 +168,44 @@ function Bar({ view, left, note, children }: { view: RoomView; left: ReactNode; 
   );
 }
 
-function StageLobby({ view, isHost }: { view: RoomView; isHost: boolean }) {
+/** QR code en grand dans une fenêtre (clic sur le petit QR du bureau) : Échap, clic dehors ou « Fermer » pour fermer. */
+function QrModal({ src, code, onClose }: { src: string; code: string; onClose: () => void }) {
+  const ref = useRef<HTMLButtonElement>(null);
+  useEffect(() => {
+    ref.current?.focus();
+    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") onClose(); };
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, [onClose]);
   return (
+    <div onMouseDown={(e) => { if (e.target === e.currentTarget) onClose(); }} style={{ position: "fixed", inset: 0, zIndex: 60, display: "flex", alignItems: "center", justifyContent: "center", background: "rgba(15,11,36,.85)", padding: 16 }}>
+      <section role="dialog" aria-modal="true" aria-label={`QR code de la room ${code}`} style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 16, background: "#1B1540", borderRadius: 36, padding: 28, boxShadow: "0 0 0 3px #3A2F82", maxHeight: "96dvh", boxSizing: "border-box" }}>
+        <img src={src} alt={`QR code de la room ${code}`} style={{ width: "min(78vmin, 640px)", height: "min(78vmin, 640px)", background: "#fff", borderRadius: 24, padding: 20, boxSizing: "border-box", imageRendering: "pixelated" }} />
+        <p style={{ margin: 0, fontSize: 22, fontWeight: 700 }}>{location.host}/play · code <b style={{ color: "#C6FF3D" }}>{code}</b></p>
+        <button ref={ref} type="button" onClick={onClose} className="d-ghost">Fermer</button>
+      </section>
+    </div>
+  );
+}
+
+/** QR code de la TV : grand, à gauche, au milieu de la hauteur (scan facile de loin). */
+function TvQr({ view }: { view: RoomView }) {
+  const qr = useQr(`${location.origin}/play/${view.code}`, 900);
+  const size = `max(170px, min(${u(320)}, 50dvh, 28vw))`;
+  if (!qr) return null;
+  return (
+    <figure style={{ margin: 0, flex: "none", display: "flex", flexDirection: "column", alignItems: "center", gap: u(12) }}>
+      <img src={qr} alt={`QR code de la room ${view.code}`} style={{ width: size, height: size, background: "#fff", borderRadius: u(28), padding: u(16), boxSizing: "border-box", imageRendering: "pixelated" }} />
+      <figcaption style={{ fontSize: fz(20), fontWeight: 700, color: "#C4BCEE" }}>Scanne pour rejoindre</figcaption>
+    </figure>
+  );
+}
+
+function StageLobby({ view, isHost }: { view: RoomView; isHost: boolean }) {
+  const tv = useTv();
+  const body = (
     <>
-      <h1 className="sr-only">{t.roomLabel} {view.code} · lobby</h1>
-      <JoinHeader view={view} />
+      {!tv && <JoinHeader view={view} />}
       {view.locked && <p role="status" style={{ margin: 0, alignSelf: "center", display: "flex", alignItems: "center", gap: u(10), background: "#FFB43D", color: "#0F0B24", borderRadius: 999, padding: `${u(6)} ${u(20)}`, fontSize: fz(18), fontWeight: 800, flex: "none", textAlign: "center", maxWidth: "100%", boxSizing: "border-box" }}><span aria-hidden>🔒</span>{t.roomLockedBanner}</p>}
       <Pills view={view} />
       {view.mode === "host" && isHost && (
@@ -175,6 +214,20 @@ function StageLobby({ view, isHost }: { view: RoomView; isHost: boolean }) {
           <span>Tu es l’animateur : pour jouer aussi, rejoins avec ton téléphone et le code <b style={{ color: "#F6F3FF" }}>{view.code}</b>.</span>
         </p>
       )}
+    </>
+  );
+  return (
+    <>
+      <h1 className="sr-only">{t.roomLabel} {view.code} · lobby</h1>
+      {tv ? (
+        <>
+          <JoinHeader view={view} noQr /> {/* centré en haut, sur toute la largeur */}
+          <div style={{ flex: 1, minHeight: 0, display: "flex", alignItems: "center", gap: u(32) }}>
+            <TvQr view={view} />
+            <div style={{ flex: 1, minWidth: 0, height: "100%", display: "flex", flexDirection: "column", gap: u(16) }}>{body}</div>
+          </div>
+        </>
+      ) : body}
     </>
   );
 }
@@ -450,6 +503,15 @@ export const CATEGORIES: { name: string; ids: string[] }[] = [
 ];
 export interface ThemeItem { id: string; name: string; emoji: string; color: string }
 /** Rangées de thèmes du quiz (la tuile « Mélange » est en dernier de « Populaires », comme la maquette) ; thèmes hors catégorie dans « Autres ». */
+/** Rangées de la galerie du blind test (catégories des playlists + « Mélange » à la fin de la première). */
+export function blindThemeRows(match: (name: string) => boolean = () => true): { name: string; items: ThemeItem[] }[] {
+  const cats = new Map<string, ThemeItem[]>();
+  for (const th of BLIND_THEMES) if (match(th.name)) cats.set(th.category ?? "Playlists", [...(cats.get(th.category ?? "Playlists") ?? []), { id: th.id, name: th.name, emoji: th.emoji, color: hueColor(th.hue) }]);
+  const rows = [...cats].map(([name, items]) => ({ name, items }));
+  if (match(tb.mix) && rows[0]) rows[0] = { ...rows[0], items: [...rows[0].items, { id: "", name: tb.mix, emoji: "🎲", color: "#C6FF3D" }] };
+  return rows;
+}
+
 export function quizThemeRows(match: (name: string) => boolean = () => true): { name: string; items: ThemeItem[] }[] {
   const item = (th: (typeof THEMES)[number]): ThemeItem => ({ id: th.id, name: th.name, emoji: th.emoji, color: hueColor(th.hue) });
   const mix: ThemeItem = { id: "", name: "Mélange", emoji: "🎲", color: "#C6FF3D" };
@@ -467,19 +529,47 @@ export function quizThemeRows(match: (name: string) => boolean = () => true): { 
  * Annonce à tout le monde que l'hôte est dans son assistant (jeu / thème) : `host.choosing`, un envoi par changement réel.
  * `step:null` au démontage (sauf si la partie a démarré : le noyau remet l'état à zéro). Renvoie un drapeau « ne pas effacer ».
  */
-export function useChoosing(step: "game" | "theme", theme?: string) {
+export type ChoosingDraft = { game?: string; q?: string; more?: string; opts?: Record<string, string | number | boolean> };
+let draft: ChoosingDraft = {};
+const draftListeners = new Set<() => void>();
+/** Brouillon de l'assistant (jeu survolé, recherche, réglages) : alimenté par les écrans de l'hôte, recopié à la TV par `useChoosing`. */
+export function setChoosingDraft(patch: ChoosingDraft) {
+  const next = { ...draft, ...patch };
+  if (JSON.stringify(next) === JSON.stringify(draft)) return;
+  draft = next;
+  draftListeners.forEach((f) => f());
+}
+/** Réglages d'un jeu → valeurs simples seulement (nombres, textes, booléens) : ce que la TV peut afficher. */
+export const flatOpts = (o: object): Record<string, string | number | boolean> =>
+  Object.fromEntries(Object.entries(o).filter(([, v]) => ["string", "number", "boolean"].includes(typeof v)).slice(0, 12)) as Record<string, string | number | boolean>;
+
+/** Recopie à la TV le jeu survolé et ses réglages (à appeler là où `pick` et les options sont connus). */
+export function useDraftSync(game: string, options: object) {
+  const key = JSON.stringify(options);
+  useEffect(() => { setChoosingDraft({ game, opts: flatOpts(options) }); }, [game, key]); // eslint-disable-line react-hooks/exhaustive-deps
+}
+
+export function useChoosing(step: "game" | "theme" | "settings", theme?: string) {
   const skip = useRef(false);
   const last = useRef("");
   const { status } = useNet();
+  const [d, setD] = useState(draft);
   useEffect(() => {
-    const key = `${step}|${step === "theme" ? theme ?? "" : ""}`;
+    const f = () => setD(draft);
+    draftListeners.add(f); f();
+    return () => { draftListeners.delete(f); };
+  }, []);
+  useEffect(() => {
     if (status !== "open") { last.current = ""; return; } // conn.send ignore les messages hors connexion : on renverra à la réouverture
+    const msg = { t: "host.choosing" as const, step, ...(step !== "game" ? { theme: theme ?? "" } : {}), ...(d.game ? { game: d.game } : {}), ...(d.q ? { q: d.q.slice(0, 40) } : {}), ...(d.more ? { more: d.more } : {}), ...(d.opts ? { opts: d.opts } : {}) };
+    const key = JSON.stringify(msg);
     if (key === last.current) return;
-    last.current = key;
-    conn.send(step === "theme" ? { t: "host.choosing", step, theme: theme ?? "" } : { t: "host.choosing", step });
-  }, [step, theme, status]);
+    // la frappe dans la recherche est groupée (un envoi toutes les 150 ms au plus)
+    const id = setTimeout(() => { last.current = key; conn.send(msg); }, d.q ? 150 : 0);
+    return () => clearTimeout(id);
+  }, [step, theme, status, d]);
   useEffect(() => () => {
-    last.current = "";
+    last.current = ""; draft = {};
     if (!skip.current && conn.getSnapshot().view?.phase === "lobby") conn.send({ t: "host.choosing", step: null });
   }, []);
   return skip;
@@ -488,7 +578,7 @@ export function useChoosing(step: "game" | "theme", theme?: string) {
 /** Fenêtre en lecture seule « L'hôte choisit… » (maquettes TvChoixJeu / TvChoixQuiz), vue par la TV et par les non-hôtes. */
 function Choosing({ view }: { view: RoomView }) {
   const c = view.choosing!;
-  const theme = c.step === "theme";
+  const theme = c.step === "theme", settings = c.step === "settings";
   const chip = (n: number, label: string, st: "active" | "done" | "todo") => (
     <li key={n} aria-current={st === "active" ? "step" : undefined} style={{ display: "inline-flex", alignItems: "center", gap: u(8), borderRadius: 999, fontSize: fz(16), fontWeight: 800, boxSizing: "border-box",
       ...(st === "active" ? { background: "#C6FF3D", color: "#0F0B24", padding: `${u(6)} ${u(18)}` } : st === "done" ? { background: "#5B3FD6", color: "#fff", padding: `${u(6)} ${u(18)}` } : { border: "2px solid #5B4FA8", color: "#C4BCEE", padding: `${u(4)} ${u(16)}` }) }}><b style={display}>{n}</b>{label}</li>
@@ -496,38 +586,33 @@ function Choosing({ view }: { view: RoomView }) {
   const games = [
     { id: "quiz", name: "Quiz", desc: "Des questions par thème, le plus rapide marque.", bg: "#5B3FD6", fg: "#fff", chip: "rgba(255,255,255,.2)", icon: "M9 9a3 3 0 1 1 4.5 2.6c-1 .6-1.5 1.2-1.5 2.4M12 18h.01" },
     { id: "blindtest", name: "Blind test", desc: "Retrouve le titre et l’artiste avant les autres.", bg: "#FF5C9D", fg: "#0F0B24", chip: "rgba(15,11,36,.15)", icon: "M9 18V6l10-2v12M6.5 15.5a2.5 2.5 0 1 0 .01 0M16.5 13.5a2.5 2.5 0 1 0 .01 0" },
-    { id: "whoismost", name: "Qui est le plus…", desc: "Le groupe désigne le joueur qui colle le mieux.", bg: "#FFB43D", fg: "#0F0B24", chip: "rgba(15,11,36,.15)", icon: "M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM3 19c0-3 2-5 5-5s5 2 5 5M13 15c3-2 8-1 8 4" },
+    { id: "whoismost", name: "Le Grand Vote", desc: "Le groupe désigne le joueur qui colle le mieux.", bg: "#FFB43D", fg: "#0F0B24", chip: "rgba(15,11,36,.15)", icon: "M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM3 19c0-3 2-5 5-5s5 2 5 5M13 15c3-2 8-1 8 4" },
     { id: "uyw", name: "Use Your Words", desc: "Écris ta réponse la plus drôle, le groupe vote.", bg: "#3DDCFF", fg: "#0F0B24", chip: "rgba(15,11,36,.15)", icon: "M4 5h16v11H10l-5 4v-4H4z" },
   ];
-  const selId = view.selectedGame && view.selectedGame !== "demo" ? view.selectedGame : "quiz"; // la démo n'est jamais présélectionnée
+  const selId = c.game ?? (view.selectedGame && view.selectedGame !== "demo" ? view.selectedGame : "quiz"); // le jeu survolé par l'hôte, sinon le dernier choisi (la démo n'est jamais présélectionnée)
+  const needle = (c.q ?? "").trim().normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  const match = (n: string) => !needle || n.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().includes(needle);
+  const noTheme = c.game === "uyw" || c.game === "whoismost"; // pas de thème : « Jeu » puis « Réglages »
+  const noop = () => {};
   const rawTheme = c.theme ?? "";
+  const stepLabels = noTheme ? ["Jeu", "Réglages"] : ["Jeu", rawTheme.startsWith("bt:") || c.game === "blindtest" ? "Playlist" : "Thème", "Réglages"];
+  const stepNow = c.step === "game" ? 0 : c.step === "theme" ? 1 : stepLabels.length - 1;
   const blind = rawTheme.startsWith("bt:"); // thème d'un blind test (préfixe « bt: » posé par l'assistant de l'hôte)
   const themeId = blind ? rawTheme.slice(3) : rawTheme;
-  const allRows = blind
-    ? [{ name: "Blind test", items: BLIND_THEMES.map((th): ThemeItem => ({ id: th.id, name: th.name, emoji: th.emoji, color: hueColor(th.hue) })) }]
-    : quizThemeRows();
-  // 3 rangées visibles de 5 tuiles (maquette) : la fenêtre suit le thème choisi par l'hôte
-  const selRow = Math.max(0, allRows.findIndex((r) => r.items.some((x) => x.id === themeId)));
-  const firstRow = Math.max(0, Math.min(selRow - 2, allRows.length - 3));
-  const rows = allRows.slice(firstRow, firstRow + 3).map((r) => {
-    const at = r.items.findIndex((x) => x.id === themeId);
-    const from = at > 4 ? at - 4 : 0;
-    return { name: r.name, items: r.items.slice(from, from + 5) };
-  });
-  const tile = (it: ThemeItem, on: boolean) => (
-    <li key={it.id || "mix"} aria-current={on ? "true" : undefined} style={{ position: "relative", boxSizing: "border-box", minWidth: 0, height: u(84), minHeight: 56, borderRadius: u(20), padding: `0 ${u(12)} 0 ${u(16)}`, overflow: "hidden", display: "flex", flexDirection: "column", justifyContent: "center",
-      background: on ? "#C6FF3D" : `linear-gradient(135deg, ${it.color}66 0%, #271E5E 70%)`, color: on ? "#0F0B24" : "#F6F3FF" }}>
-      <span aria-hidden style={{ position: "absolute", right: u(-6), bottom: u(-14), fontSize: `max(36px, ${u(64)})`, lineHeight: 1, opacity: 0.95, transform: "rotate(-12deg)", filter: "drop-shadow(0 4px 6px rgba(0,0,0,.35))" }}>{it.emoji}</span>
-      <span style={{ ...display, position: "relative", maxWidth: "100%", paddingRight: u(6), boxSizing: "border-box", fontSize: `max(11px, ${u(18)})`, lineHeight: 1.1, fontWeight: 800, overflowWrap: "break-word", hyphens: "auto" }}>{it.name}{on && <span className="sr-only"> (choisi)</span>}</span>
-    </li>
-  );
+  const qTheme = THEMES.find((x) => x.id === (rawTheme.startsWith("bt:") ? "" : rawTheme));
+  const bTheme = BLIND_THEMES.find((x) => x.id === rawTheme.slice(3));
+  const recapEmoji = blind ? bTheme?.emoji ?? "🎲" : qTheme?.emoji ?? "🎲";
+  const recapName = blind ? bTheme?.name ?? tb.mix : qTheme?.name ?? tq.allThemes;
+  const recapCount = blind ? (bTheme?.count ?? BLIND_THEMES.reduce((n, x) => n + x.count, 0)) : qTheme ? qTheme.questions.length : THEMES.reduce((n, x) => n + x.questions.length, 0);
+  const allRows = blind ? blindThemeRows(match) : quizThemeRows(match);
   return (
     <div style={{ position: "fixed", inset: 0, zIndex: 50, display: "flex", alignItems: "center", justifyContent: "center", background: "#0F0B24", padding: u(12), boxSizing: "border-box" }}>
-      <p role="status" aria-live="polite" className="sr-only">{theme ? `L’hôte choisit le thème : ${(blind ? BLIND_THEMES : THEMES).find((x) => x.id === themeId)?.name ?? tq.allThemes}` : "L’hôte choisit le jeu"}</p>
+      <p role="status" aria-live="polite" className="sr-only">{settings ? "L’hôte règle la partie" : theme ? `L’hôte choisit le thème : ${(blind ? BLIND_THEMES : THEMES).find((x) => x.id === themeId)?.name ?? tq.allThemes}` : "L’hôte choisit le jeu"}</p>
       <section aria-label="L’hôte choisit" style={{ display: "flex", flexDirection: "column", gap: u(14), boxSizing: "border-box", width: `min(${u(1040)}, 100%)`, minHeight: `min(${u(624)}, 94dvh)`, maxHeight: "94dvh", background: "#1B1540", borderRadius: u(44), padding: `${u(28)} ${u(36)}`, boxShadow: "0 0 0 3px #3A2F82", overflow: "hidden" }}>
-        <ol aria-label="Étapes" style={{ display: "flex", gap: u(10), margin: 0, padding: 0, listStyle: "none", flex: "none" }}>{chip(1, "Jeu", theme ? "done" : "active")}{chip(2, blind ? "Playlist" : "Thème", theme ? "active" : "todo")}</ol>
-        {!(theme && blind) && <h2 style={{ ...display, margin: 0, fontSize: fz(theme ? 40 : 44), lineHeight: 1.1, fontWeight: 800, flex: "none" }}>{theme ? "Quiz : choisis un thème" : "Choisis le jeu"}</h2>}
-        {!theme ? (
+        <ol aria-label="Étapes" style={{ display: "flex", gap: u(10), margin: 0, padding: 0, listStyle: "none", flex: "none" }}>{stepLabels.map((l, k) => chip(k + 1, l, k < stepNow ? "done" : k === stepNow ? "active" : "todo"))}</ol>
+        <h2 style={{ ...display, margin: 0, fontSize: fz(theme || settings ? 40 : 44), lineHeight: 1.1, fontWeight: 800, flex: "none" }}>{settings ? (c.game === "uyw" ? tu.settings : c.game === "whoismost" ? tw.chooseMode : c.game === "blindtest" ? tb.settings : "Quiz : réglages") : theme ? (blind ? "Blind test : choisis une playlist" : "Quiz : choisis un thème") : "Choisis le jeu"}</h2>
+        {theme && c.q && <p aria-label="Recherche" style={{ ...display, margin: 0, alignSelf: "flex-start", background: "#271E5E", border: "2px solid #5B4FA8", borderRadius: 999, padding: `${u(6)} ${u(20)}`, fontSize: fz(20), fontWeight: 700, flex: "none" }}>🔍 {c.q}</p>}
+        {!theme && !settings ? (
           <ul style={{ flex: 1, minHeight: 0, margin: 0, padding: 0, listStyle: "none", display: "grid", gridTemplateColumns: "repeat(2,minmax(0,1fr))", gridTemplateRows: "repeat(2,minmax(0,1fr))", gap: u(16) }}>
             {games.map((g) => {
               const sel = selId === g.id;
@@ -545,52 +630,31 @@ function Choosing({ view }: { view: RoomView }) {
               );
             })}
           </ul>
-        ) : blind ? (
-          <div style={{ flex: 1, minHeight: 0, display: "flex", flexDirection: "column", gap: u(14), overflow: "hidden" }}>
-            <div style={{ display: "flex", alignItems: "center", gap: u(24) }}>
-              <svg aria-hidden viewBox="0 0 320 320" style={{ width: u(128), height: u(128), flex: "none" }}>
-                <circle cx="160" cy="160" r="157" fill="#0F0B24" stroke="#3A2F82" strokeWidth="6" />
-                {[138, 118, 98, 78].map((r) => <circle key={r} cx="160" cy="160" r={r} fill="none" stroke="#271E5E" strokeWidth="2" />)}
-                <circle cx="160" cy="160" r="54" fill="#FF5C9D" /><circle cx="160" cy="160" r="7" fill="#0F0B24" />
-              </svg>
+        ) : settings && noTheme ? (
+          <div inert aria-label="Réglages" style={{ flex: 1, minHeight: 0, pointerEvents: "none", overflow: "hidden" }}>
+            {c.game === "uyw"
+              ? <UywSetup o={{ rounds: Number(c.opts?.rounds ?? 3), setRounds: noop, writeSeconds: Number(c.opts?.writeSeconds ?? 60), setWriteSeconds: noop, options: {} as never }} players={view.players.length + (view.mode === "host" ? 1 : 0)} />
+              : <WhoSetup o={{ mode: (c.opts?.mode as "kids" | "normal" | "spicy") ?? "normal", setMode: noop, voteSeconds: Number(c.opts?.voteSeconds ?? 20), setVoteSeconds: noop, allowSkip: c.opts?.allowSkip !== false, setAllowSkip: noop, options: {} as never }} players={view.players.length + (view.mode === "host" ? 1 : 0)} />}
+          </div>
+        ) : settings ? (
+          <div style={{ flex: 1, minHeight: 0, display: "flex", flexDirection: "column", gap: u(16) }}>
+            <div style={{ display: "flex", alignItems: "center", gap: u(20), background: "#271E5E", borderRadius: u(28), padding: `${u(18)} ${u(28)}` }}>
+              <span aria-hidden style={{ fontSize: `max(36px, ${u(64)})`, lineHeight: 1 }}>{recapEmoji}</span>
               <div style={{ minWidth: 0 }}>
-                <h2 style={{ ...display, margin: 0, fontSize: fz(52), lineHeight: 1.05, fontWeight: 800 }}>Blind test</h2>
-                <p style={{ margin: `${u(6)} 0 0`, fontSize: fz(22), color: "#C4BCEE" }}>{themeId ? (BLIND_THEMES.find((x) => x.id === themeId)?.name ?? tq.allThemes) : "Mélange"} · 15 extraits · trouve la bonne réponse le premier</p>
+                <p style={{ margin: 0, fontSize: fz(18), color: "#C4BCEE" }}>{blind ? "Playlist" : "Thème"}</p>
+                <p style={{ ...display, margin: 0, fontSize: fz(40), fontWeight: 800, overflowWrap: "anywhere" }}>{recapName} · {recapCount} {blind ? "morceau" : "question"}{recapCount > 1 ? "s" : ""}</p>
               </div>
             </div>
-            <ul style={{ display: "grid", gridTemplateColumns: "repeat(3,minmax(0,1fr))", gap: u(16), margin: 0, padding: 0, listStyle: "none" }}>
-              {([["15", "extraits par partie", "#C6FF3D"], ["1er", "à trouver gagne le plus", "#FF5C9D"], ["1000", "pts max, jusqu’à 500 pour le plus lent", "#FFB43D"]] as const).map(([big, small, col]) => (
-                <li key={big} style={{ background: "#271E5E", borderRadius: u(24), padding: `${u(14)} ${u(22)}` }}>
-                  <div style={{ ...display, fontSize: fz(48), lineHeight: 1.05, fontWeight: 800, color: col }}>{big}</div>
-                  <div style={{ marginTop: u(4), fontSize: fz(18), fontWeight: 600, color: "#C4BCEE", lineHeight: 1.25 }}>{small}</div>
-                </li>
-              ))}
-            </ul>
-            <p style={{ margin: 0, fontSize: fz(20), fontWeight: 700 }}>Comment les joueurs répondent</p>
-            <div style={{ display: "flex", alignItems: "center", gap: u(16), background: "#C6FF3D", color: "#0F0B24", borderRadius: u(24), padding: `${u(14)} ${u(24)}` }}>
-              <span aria-hidden style={{ width: u(52), height: u(52), minWidth: 32, minHeight: 32, borderRadius: "50%", background: "rgba(15,11,36,.15)", display: "grid", placeItems: "center", flex: "none" }}>
-                <svg viewBox="0 0 24 24" fill="none" stroke="#0F0B24" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" style={{ width: u(28), height: u(28), minWidth: 16, minHeight: 16 }}><rect x="7" y="2" width="10" height="20" rx="2" /><path d="M11 18h2" /></svg>
-              </span>
-              <div>
-                <div style={{ ...display, fontSize: fz(30), lineHeight: 1.1, fontWeight: 800 }}>Sur le téléphone</div>
-                <div style={{ fontSize: fz(18), fontWeight: 500 }}>Choisis le bon titre parmi 4 propositions</div>
-              </div>
-            </div>
+            <p style={{ margin: 0, fontSize: fz(22), color: "#C4BCEE" }}>{blind ? "Chaque morceau est joué quelques secondes, le plus rapide à trouver marque le plus de points." : "Chaque question s’affiche 5 s seule, puis les options apparaissent et le chrono démarre."}</p>
           </div>
         ) : (
-          <div style={{ flex: 1, minHeight: 0, display: "flex", flexDirection: "column", gap: u(10), overflow: "hidden" }}>
-            {rows.map((r) => (
-              <section key={r.name} aria-label={r.name} style={{ display: "flex", flexDirection: "column", gap: u(6), minHeight: 0 }}>
-                <h3 style={{ ...display, margin: 0, fontSize: fz(21), lineHeight: 1.2, fontWeight: 800 }}>{r.name}</h3>
-                <ul style={{ display: "grid", gridTemplateColumns: "repeat(5,minmax(0,1fr))", gap: u(12), margin: 0, padding: 0, listStyle: "none" }}>
-                  {r.items.map((it) => tile(it, themeId === it.id))}
-                </ul>
-              </section>
-            ))}
-          </div>
+          <ThemeGallery rows={allRows} selectedId={themeId} expanded={c.more || null} expandAll={!!needle} windowRows={3} label={blind ? "Playlists" : tq.theme} emptyText={`Aucun thème ne correspond à « ${c.q} ».`} />
         )}
-        <div style={{ display: "flex", alignItems: "center", justifyContent: "center", flex: "none" }}>
-          <span style={{ background: "#271E5E", borderRadius: 999, padding: `${u(10)} ${u(28)}`, fontSize: fz(20), fontWeight: 700, color: "#C4BCEE", textAlign: "center" }}>{theme ? "L’hôte choisit le thème sur son téléphone ou son ordinateur" : "L’hôte choisit le jeu sur son téléphone ou son ordinateur"}</span>
+        {/* Pied de fenêtre : mêmes boutons que sur l'ordinateur de l'hôte (Retour à gauche, action à droite), non cliquables ici. */}
+        <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: u(12), flex: "none", marginTop: "auto" }}>
+          <button type="button" tabIndex={-1} aria-hidden className="d-ghost" style={{ pointerEvents: "none" }}>‹ Retour</button>
+          <span style={{ background: "#271E5E", borderRadius: 999, padding: `${u(10)} ${u(28)}`, fontSize: fz(20), fontWeight: 700, color: "#C4BCEE", textAlign: "center" }}>{settings ? "L’hôte règle la partie sur son téléphone ou son ordinateur" : theme ? "L’hôte choisit le thème sur son téléphone ou son ordinateur" : "L’hôte choisit le jeu sur son téléphone ou son ordinateur"}</span>
+          <button type="button" tabIndex={-1} aria-hidden className="d-lime" style={{ pointerEvents: "none", padding: `0 ${u(40)}` }}>{settings ? "Lancer ›" : `Sélectionner ${theme ? recapName : gameLabel(selId)} ›`}</button>
         </div>
       </section>
     </div>

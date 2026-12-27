@@ -8,1730 +8,1111 @@
     {
       "id": "li01",
       "text": "Victor Hugo est l'auteur des « Misérables ».",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
     },
     {
       "id": "li02",
       "text": "Avec quel objet les écrivains d'autrefois écrivaient-ils à l'encre, comme sur l'image ?",
       "image": "/quiz/litterature/li02.jpg",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Une plume d'oie"
-        },
-        {
-          "text": "Un burin"
-        },
-        {
-          "text": "Un crayon à mine"
-        },
-        {
-          "text": "Un fusain"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
+        {"text": "Une plume d'oie", "correct": true},
+        {"text": "Un burin"},
+        {"text": "Un crayon à mine"},
+        {"text": "Un fusain"}
+      ]
     },
     {
       "id": "li03",
       "text": "Qui est l'auteur des fables « La Cigale et la Fourmi » et « Le Corbeau et le Renard » ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Charles Perrault"
-        },
-        {
-          "text": "Jean de La Fontaine"
-        },
-        {
-          "text": "Molière"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 12
+        {"text": "Charles Perrault"},
+        {"text": "Jean de La Fontaine", "correct": true},
+        {"text": "Molière"}
+      ]
     },
     {
       "id": "li04",
       "text": "Lesquels de ces romans sont de Victor Hugo ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Germinal"
-        },
-        {
-          "text": "Madame Bovary"
-        },
-        {
-          "text": "Notre-Dame de Paris"
-        },
-        {
-          "text": "Les Misérables"
-        }
-      ],
-      "correct": [
-        2,
-        3
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Germinal"},
+        {"text": "Madame Bovary"},
+        {"text": "Notre-Dame de Paris", "correct": true},
+        {"text": "Les Misérables", "correct": true}
+      ]
     },
     {
       "id": "li05",
       "text": "Qui a écrit « Les Trois Mousquetaires » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Honoré de Balzac"
-        },
-        {
-          "text": "Victor Hugo"
-        },
-        {
-          "text": "Émile Zola"
-        },
-        {
-          "text": "Alexandre Dumas"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Honoré de Balzac"},
+        {"text": "Victor Hugo"},
+        {"text": "Émile Zola"},
+        {"text": "Alexandre Dumas", "correct": true}
+      ]
     },
     {
       "id": "li06",
       "text": "« Le Petit Prince » est un roman de Jules Verne.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 10
+        {"text": "Vrai"},
+        {"text": "Faux", "correct": true}
+      ]
     },
     {
       "id": "li07",
       "text": "Quel auteur italien a écrit l'histoire de Pinocchio, le pantin au long nez ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Jacob Grimm"
-        },
-        {
-          "text": "Hans Christian Andersen"
-        },
-        {
-          "text": "Carlo Collodi"
-        },
-        {
-          "text": "Italo Calvino"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"text": "Jacob Grimm"},
+        {"text": "Hans Christian Andersen"},
+        {"text": "Carlo Collodi", "correct": true},
+        {"text": "Italo Calvino"}
+      ]
     },
     {
       "id": "li08",
       "text": "Comment s'appelle l'écuyer de Don Quichotte ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Sancho Panza"
-        },
-        {
-          "text": "Sganarelle"
-        },
-        {
-          "text": "Passepartout"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 12
+        {"text": "Sancho Panza", "correct": true},
+        {"text": "Sganarelle"},
+        {"text": "Passepartout"}
+      ]
     },
     {
       "id": "li09",
       "text": "Lesquels de ces auteurs ont écrit pour le théâtre au XVIIe siècle ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Flaubert"
-        },
-        {
-          "text": "Corneille"
-        },
-        {
-          "text": "Baudelaire"
-        },
-        {
-          "text": "Zola"
-        },
-        {
-          "text": "Molière"
-        },
-        {
-          "text": "Racine"
-        }
-      ],
-      "correct": [
-        1,
-        4,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Flaubert"},
+        {"text": "Corneille", "correct": true},
+        {"text": "Baudelaire"},
+        {"text": "Zola"},
+        {"text": "Molière", "correct": true},
+        {"text": "Racine", "correct": true}
+      ]
     },
     {
       "id": "li10",
       "text": "Qui a créé le détective Sherlock Holmes ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Edgar Allan Poe"
-        },
-        {
-          "text": "Agatha Christie"
-        },
-        {
-          "text": "Arthur Conan Doyle"
-        },
-        {
-          "text": "Georges Simenon"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "Edgar Allan Poe"},
+        {"text": "Agatha Christie"},
+        {"text": "Arthur Conan Doyle", "correct": true},
+        {"text": "Georges Simenon"}
+      ]
     },
     {
       "id": "li11",
       "text": "Quel conte de Perrault met en scène une pantoufle de vair ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Le Petit Poucet"
-        },
-        {
-          "text": "Riquet à la houppe"
-        },
-        {
-          "text": "Cendrillon"
-        },
-        {
-          "text": "La Barbe bleue"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"text": "Le Petit Poucet"},
+        {"text": "Riquet à la houppe"},
+        {"text": "Cendrillon", "correct": true},
+        {"text": "La Barbe bleue"}
+      ]
     },
     {
       "id": "li12",
       "text": "Qui a écrit les romans « Harry Potter » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "J. K. Rowling"
-        },
-        {
-          "text": "J. R. R. Tolkien"
-        },
-        {
-          "text": "Roald Dahl"
-        },
-        {
-          "text": "C. S. Lewis"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "J. K. Rowling", "correct": true},
+        {"text": "J. R. R. Tolkien"},
+        {"text": "Roald Dahl"},
+        {"text": "C. S. Lewis"}
+      ]
     },
     {
       "id": "li13",
       "text": "Qui a écrit « Roméo et Juliette » ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Charles Dickens"
-        },
-        {
-          "text": "Molière"
-        },
-        {
-          "text": "William Shakespeare"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 12
+        {"text": "Charles Dickens"},
+        {"text": "Molière"},
+        {"text": "William Shakespeare", "correct": true}
+      ]
     },
     {
       "id": "li14",
       "text": "Lesquels de ces contes sont de Charles Perrault ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Hansel et Gretel"
-        },
-        {
-          "text": "La Belle au bois dormant"
-        },
-        {
-          "text": "La Petite Sirène"
-        },
-        {
-          "text": "Cendrillon"
-        },
-        {
-          "text": "Le Chat botté"
-        },
-        {
-          "text": "Blanche-Neige"
-        }
-      ],
-      "correct": [
-        1,
-        3,
-        4
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Hansel et Gretel"},
+        {"text": "La Belle au bois dormant", "correct": true},
+        {"text": "La Petite Sirène"},
+        {"text": "Cendrillon", "correct": true},
+        {"text": "Le Chat botté", "correct": true},
+        {"text": "Blanche-Neige"}
+      ]
     },
     {
       "id": "li15",
       "text": "Contre quoi Don Quichotte se bat-il dans un célèbre épisode ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Des moulins à vent"
-        },
-        {
-          "text": "Des navires"
-        },
-        {
-          "text": "Des arbres"
-        },
-        {
-          "text": "Des châteaux"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
+        {"text": "Des moulins à vent", "correct": true},
+        {"text": "Des navires"},
+        {"text": "Des arbres"},
+        {"text": "Des châteaux"}
+      ]
     },
     {
       "id": "li16",
       "text": "Un alexandrin est un vers de douze syllabes.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
     },
     {
       "id": "li17",
       "text": "Quel dessinateur belge a créé Tintin ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Franquin"
-        },
-        {
-          "text": "Hergé"
-        },
-        {
-          "text": "Peyo"
-        },
-        {
-          "text": "Morris"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Franquin"},
+        {"text": "Hergé", "correct": true},
+        {"text": "Peyo"},
+        {"text": "Morris"}
+      ]
     },
     {
       "id": "li18",
       "text": "Quelle fleur le Petit Prince soigne-t-il sur sa planète ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Un tournesol"
-        },
-        {
-          "text": "Une rose"
-        },
-        {
-          "text": "Une tulipe"
-        },
-        {
-          "text": "Une marguerite"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
+        {"text": "Un tournesol"},
+        {"text": "Une rose", "correct": true},
+        {"text": "Une tulipe"},
+        {"text": "Une marguerite"}
+      ]
     },
     {
       "id": "li19",
       "text": "Qui est tombé dans la marmite de potion magique quand il était petit ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Panoramix"
-        },
-        {
-          "text": "Obélix"
-        },
-        {
-          "text": "Astérix"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 12
+        {"text": "Panoramix"},
+        {"text": "Obélix", "correct": true},
+        {"text": "Astérix"}
+      ]
     },
     {
       "id": "li20",
       "text": "Comment s'appelle le sonneur de cloches bossu de « Notre-Dame de Paris » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Quasimodo"
-        },
-        {
-          "text": "Phœbus"
-        },
-        {
-          "text": "Esmeralda"
-        },
-        {
-          "text": "Jean Valjean"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "Quasimodo", "correct": true},
+        {"text": "Phœbus"},
+        {"text": "Esmeralda"},
+        {"text": "Jean Valjean"}
+      ]
     },
     {
       "id": "li21",
       "text": "Lesquels de ces écrivains ont reçu le prix Nobel de littérature ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Émile Zola"
-        },
-        {
-          "text": "Victor Hugo"
-        },
-        {
-          "text": "Albert Camus"
-        },
-        {
-          "text": "Ernest Hemingway"
-        },
-        {
-          "text": "Honoré de Balzac"
-        },
-        {
-          "text": "Rudyard Kipling"
-        }
-      ],
-      "correct": [
-        2,
-        3,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Émile Zola"},
+        {"text": "Victor Hugo"},
+        {"text": "Albert Camus", "correct": true},
+        {"text": "Ernest Hemingway", "correct": true},
+        {"text": "Honoré de Balzac"},
+        {"text": "Rudyard Kipling", "correct": true}
+      ]
     },
     {
       "id": "li22",
       "text": "Quels petits personnages bleus ont été imaginés par Peyo ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Les Minipouces"
-        },
-        {
-          "text": "Les Schtroumpfs"
-        },
-        {
-          "text": "Les Gnomes"
-        },
-        {
-          "text": "Les Barbapapas"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Les Minipouces"},
+        {"text": "Les Schtroumpfs", "correct": true},
+        {"text": "Les Gnomes"},
+        {"text": "Les Barbapapas"}
+      ]
     },
     {
       "id": "li23",
       "text": "Quelle forme poétique à forme fixe est composée de deux quatrains suivis de deux tercets ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Le haïku"
-        },
-        {
-          "text": "La ballade"
-        },
-        {
-          "text": "L'ode"
-        },
-        {
-          "text": "Le sonnet"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 20
+        {"text": "Le haïku"},
+        {"text": "La ballade"},
+        {"text": "L'ode"},
+        {"text": "Le sonnet", "correct": true}
+      ]
     },
     {
       "id": "li24",
       "text": "Quel dramaturge a écrit « L'Avare » ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Molière"
-        },
-        {
-          "text": "Marivaux"
-        },
-        {
-          "text": "Racine"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 12
+        {"text": "Molière", "correct": true},
+        {"text": "Marivaux"},
+        {"text": "Racine"}
+      ]
     },
     {
       "id": "li25",
       "text": "Lesquels de ces personnages sont des créations de Molière ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Tartuffe"
-        },
-        {
-          "text": "Cyrano"
-        },
-        {
-          "text": "Quasimodo"
-        },
-        {
-          "text": "Harpagon"
-        }
-      ],
-      "correct": [
-        0,
-        3
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Tartuffe", "correct": true},
+        {"text": "Cyrano"},
+        {"text": "Quasimodo"},
+        {"text": "Harpagon", "correct": true}
+      ]
     },
     {
       "id": "li26",
       "text": "Dans quelle ville vivent Roméo et Juliette ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Venise"
-        },
-        {
-          "text": "Rome"
-        },
-        {
-          "text": "Florence"
-        },
-        {
-          "text": "Vérone"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Venise"},
+        {"text": "Rome"},
+        {"text": "Florence"},
+        {"text": "Vérone", "correct": true}
+      ]
     },
     {
       "id": "li28",
       "text": "Un haïku est un poème de quatre vers.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 10
+        {"text": "Vrai"},
+        {"text": "Faux", "correct": true}
+      ]
     },
     {
       "id": "li29",
       "text": "Que répond la fourmi à la cigale qui a chanté tout l'été ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Chantez encore, je vous prie"
-        },
-        {
-          "text": "Je vous prête volontiers"
-        },
-        {
-          "text": "Eh bien ! dansez maintenant"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 12
+        {"text": "Chantez encore, je vous prie"},
+        {"text": "Je vous prête volontiers"},
+        {"text": "Eh bien ! dansez maintenant", "correct": true}
+      ]
     },
     {
       "id": "li30",
       "text": "Lesquelles de ces œuvres sont de Jules Verne ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "L'Île au trésor"
-        },
-        {
-          "text": "Le Tour du monde en 80 jours"
-        },
-        {
-          "text": "20 000 lieues sous les mers"
-        },
-        {
-          "text": "Voyage au centre de la Terre"
-        },
-        {
-          "text": "Robinson Crusoé"
-        },
-        {
-          "text": "Moby Dick"
-        }
-      ],
-      "correct": [
-        1,
-        2,
-        3
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "L'Île au trésor"},
+        {"text": "Le Tour du monde en 80 jours", "correct": true},
+        {"text": "20 000 lieues sous les mers", "correct": true},
+        {"text": "Voyage au centre de la Terre", "correct": true},
+        {"text": "Robinson Crusoé"},
+        {"text": "Moby Dick"}
+      ]
     },
     {
       "id": "li31",
       "text": "Ces deux masques sont l'emblème de quel art ?",
       "image": "/quiz/litterature/li31.jpg",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Le théâtre"
-        },
-        {
-          "text": "La danse"
-        },
-        {
-          "text": "Le cirque"
-        },
-        {
-          "text": "Le cinéma"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
+        {"text": "Le théâtre", "correct": true},
+        {"text": "La danse"},
+        {"text": "Le cirque"},
+        {"text": "Le cinéma"}
+      ]
     },
     {
       "id": "li32",
       "text": "Qui a écrit « Germinal » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Stendhal"
-        },
-        {
-          "text": "Gustave Flaubert"
-        },
-        {
-          "text": "Émile Zola"
-        },
-        {
-          "text": "Guy de Maupassant"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "Stendhal"},
+        {"text": "Gustave Flaubert"},
+        {"text": "Émile Zola", "correct": true},
+        {"text": "Guy de Maupassant"}
+      ]
     },
     {
       "id": "li33",
       "text": "Comment appelle-t-on un texte où l'auteur raconte sa propre vie ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Une autobiographie"
-        },
-        {
-          "text": "Une biographie"
-        },
-        {
-          "text": "Une épopée"
-        },
-        {
-          "text": "Une fable"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "Une autobiographie", "correct": true},
+        {"text": "Une biographie"},
+        {"text": "Une épopée"},
+        {"text": "Une fable"}
+      ]
     },
     {
       "id": "li34",
       "text": "Quel gentleman-cambrioleur est le héros de romans de Maurice Leblanc ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Hercule Poirot"
-        },
-        {
-          "text": "Arsène Lupin"
-        },
-        {
-          "text": "Fantômas"
-        },
-        {
-          "text": "Rocambole"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
+        {"text": "Hercule Poirot"},
+        {"text": "Arsène Lupin", "correct": true},
+        {"text": "Fantômas"},
+        {"text": "Rocambole"}
+      ]
     },
     {
       "id": "li35",
       "text": "Quelle pièce de Molière met en scène un faux dévot ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Les Précieuses ridicules"
-        },
-        {
-          "text": "Tartuffe"
-        },
-        {
-          "text": "Le Malade imaginaire"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 12
+        {"text": "Les Précieuses ridicules"},
+        {"text": "Tartuffe", "correct": true},
+        {"text": "Le Malade imaginaire"}
+      ]
     },
     {
       "id": "li36",
       "text": "Lesquels de ces personnages apparaissent dans « Les Trois Mousquetaires » ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Cosette"
-        },
-        {
-          "text": "Jean Valjean"
-        },
-        {
-          "text": "Milady de Winter"
-        },
-        {
-          "text": "Athos"
-        }
-      ],
-      "correct": [
-        2,
-        3
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Cosette"},
+        {"text": "Jean Valjean"},
+        {"text": "Milady de Winter", "correct": true},
+        {"text": "Athos", "correct": true}
+      ]
     },
     {
       "id": "li37",
       "text": "Quelle particularité physique rend Cyrano de Bergerac célèbre ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Sa grande taille"
-        },
-        {
-          "text": "Un œil de verre"
-        },
-        {
-          "text": "Une jambe de bois"
-        },
-        {
-          "text": "Son très grand nez"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Sa grande taille"},
+        {"text": "Un œil de verre"},
+        {"text": "Une jambe de bois"},
+        {"text": "Son très grand nez", "correct": true}
+      ]
     },
     {
       "id": "li38",
       "text": "Qui a écrit « Oliver Twist » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Jane Austen"
-        },
-        {
-          "text": "Charles Dickens"
-        },
-        {
-          "text": "Oscar Wilde"
-        },
-        {
-          "text": "Daniel Defoe"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Jane Austen"},
+        {"text": "Charles Dickens", "correct": true},
+        {"text": "Oscar Wilde"},
+        {"text": "Daniel Defoe"}
+      ]
     },
     {
       "id": "li39",
       "text": "Quel personnage de Lewis Carroll crie « Qu'on lui coupe la tête ! » ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Le Chat du Cheshire"
-        },
-        {
-          "text": "Le Chapelier fou"
-        },
-        {
-          "text": "Le Lapin blanc"
-        },
-        {
-          "text": "La Reine de cœur"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 20
+        {"text": "Le Chat du Cheshire"},
+        {"text": "Le Chapelier fou"},
+        {"text": "Le Lapin blanc"},
+        {"text": "La Reine de cœur", "correct": true}
+      ]
     },
     {
       "id": "li40",
       "text": "Quel prix littéraire français porte le nom de deux frères écrivains ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Le prix Goncourt"
-        },
-        {
-          "text": "Le prix Médicis"
-        },
-        {
-          "text": "Le prix Renaudot"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 12
+        {"text": "Le prix Goncourt", "correct": true},
+        {"text": "Le prix Médicis"},
+        {"text": "Le prix Renaudot"}
+      ]
     },
     {
       "id": "li41",
       "text": "Comment s'appelle le forçat au grand cœur des « Misérables » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Edmond Dantès"
-        },
-        {
-          "text": "Javert"
-        },
-        {
-          "text": "Jean Valjean"
-        },
-        {
-          "text": "Gavroche"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "Edmond Dantès"},
+        {"text": "Javert"},
+        {"text": "Jean Valjean", "correct": true},
+        {"text": "Gavroche"}
+      ]
     },
     {
       "id": "li42",
       "text": "Lesquels de ces personnages ont été créés par Hergé ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Capitaine Haddock"
-        },
-        {
-          "text": "Spirou"
-        },
-        {
-          "text": "Gaston Lagaffe"
-        },
-        {
-          "text": "Tournesol"
-        },
-        {
-          "text": "Bianca Castafiore"
-        },
-        {
-          "text": "Obélix"
-        }
-      ],
-      "correct": [
-        0,
-        3,
-        4
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Capitaine Haddock", "correct": true},
+        {"text": "Spirou"},
+        {"text": "Gaston Lagaffe"},
+        {"text": "Tournesol", "correct": true},
+        {"text": "Bianca Castafiore", "correct": true},
+        {"text": "Obélix"}
+      ]
     },
     {
       "id": "li43",
       "text": "Qui a écrit « Les Fleurs du mal » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Alfred de Musset"
-        },
-        {
-          "text": "Paul Verlaine"
-        },
-        {
-          "text": "Charles Baudelaire"
-        },
-        {
-          "text": "Arthur Rimbaud"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "Alfred de Musset"},
+        {"text": "Paul Verlaine"},
+        {"text": "Charles Baudelaire", "correct": true},
+        {"text": "Arthur Rimbaud"}
+      ]
     },
     {
       "id": "li44",
       "text": "Dans « Les Trois Petits Cochons », quelle maison résiste au loup ?",
+      "seconds": 17,
       "choices": [
-        {
-          "text": "La maison de bois"
-        },
-        {
-          "text": "La maison de paille"
-        },
-        {
-          "text": "La maison de briques"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 17
+        {"text": "La maison de bois"},
+        {"text": "La maison de paille"},
+        {"text": "La maison de briques", "correct": true}
+      ]
     },
     {
       "id": "li45",
       "text": "Dans quel pays est né Hans Christian Andersen, auteur de « La Petite Sirène » ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "En Allemagne"
-        },
-        {
-          "text": "En Suède"
-        },
-        {
-          "text": "Au Danemark"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 12
+        {"text": "En Allemagne"},
+        {"text": "En Suède"},
+        {"text": "Au Danemark", "correct": true}
+      ]
     },
     {
       "id": "li46",
       "text": "« Le Rouge et le Noir » est un roman de Stendhal.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
     },
     {
       "id": "li47",
       "text": "Dans quel conte de Perrault une petite clé révèle-t-elle un terrible secret ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Le Petit Poucet"
-        },
-        {
-          "text": "La Barbe bleue"
-        },
-        {
-          "text": "La Belle au bois dormant"
-        },
-        {
-          "text": "Cendrillon"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
+        {"text": "Le Petit Poucet"},
+        {"text": "La Barbe bleue", "correct": true},
+        {"text": "La Belle au bois dormant"},
+        {"text": "Cendrillon"}
+      ]
     },
     {
       "id": "li48",
       "text": "Lesquels de ces écrivains sont surtout connus comme poètes ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Balzac"
-        },
-        {
-          "text": "Maupassant"
-        },
-        {
-          "text": "Rimbaud"
-        },
-        {
-          "text": "Verlaine"
-        },
-        {
-          "text": "Baudelaire"
-        },
-        {
-          "text": "Zola"
-        }
-      ],
-      "correct": [
-        2,
-        3,
-        4
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Balzac"},
+        {"text": "Maupassant"},
+        {"text": "Rimbaud", "correct": true},
+        {"text": "Verlaine", "correct": true},
+        {"text": "Baudelaire", "correct": true},
+        {"text": "Zola"}
+      ]
     },
     {
       "id": "li49",
       "text": "Qui a écrit la tragédie « Phèdre » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Jean Racine"
-        },
-        {
-          "text": "Molière"
-        },
-        {
-          "text": "Voltaire"
-        },
-        {
-          "text": "Pierre Corneille"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "Jean Racine", "correct": true},
+        {"text": "Molière"},
+        {"text": "Voltaire"},
+        {"text": "Pierre Corneille"}
+      ]
     },
     {
       "id": "li50",
       "text": "Qui a créé le personnage de Peter Pan ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Lewis Carroll"
-        },
-        {
-          "text": "J. M. Barrie"
-        },
-        {
-          "text": "Roald Dahl"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 12
+        {"text": "Lewis Carroll"},
+        {"text": "J. M. Barrie", "correct": true},
+        {"text": "Roald Dahl"}
+      ]
     },
     {
       "id": "li51",
       "text": "Quelle héroïne de conte se pique le doigt sur le fuseau d'un rouet ?",
       "image": "/quiz/litterature/li51.jpg",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Blanche-Neige"
-        },
-        {
-          "text": "Raiponce"
-        },
-        {
-          "text": "Cendrillon"
-        },
-        {
-          "text": "La Belle au bois dormant"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 20
+        {"text": "Blanche-Neige"},
+        {"text": "Raiponce"},
+        {"text": "Cendrillon"},
+        {"text": "La Belle au bois dormant", "correct": true}
+      ]
     },
     {
       "id": "li52",
       "text": "Quel est le vrai nom du héros du « Comte de Monte-Cristo » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Rastignac"
-        },
-        {
-          "text": "Jean Valjean"
-        },
-        {
-          "text": "Julien Sorel"
-        },
-        {
-          "text": "Edmond Dantès"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Rastignac"},
+        {"text": "Jean Valjean"},
+        {"text": "Julien Sorel"},
+        {"text": "Edmond Dantès", "correct": true}
+      ]
     },
     {
       "id": "li53",
       "text": "Lesquelles de ces œuvres sont écrites en vers ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Madame Bovary"
-        },
-        {
-          "text": "Phèdre de Racine"
-        },
-        {
-          "text": "Les Fleurs du mal"
-        },
-        {
-          "text": "Les Misérables"
-        },
-        {
-          "text": "Le Petit Prince"
-        },
-        {
-          "text": "Les Fables de La Fontaine"
-        }
-      ],
-      "correct": [
-        1,
-        2,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Madame Bovary"},
+        {"text": "Phèdre de Racine", "correct": true},
+        {"text": "Les Fleurs du mal", "correct": true},
+        {"text": "Les Misérables"},
+        {"text": "Le Petit Prince"},
+        {"text": "Les Fables de La Fontaine", "correct": true}
+      ]
     },
     {
       "id": "li54",
       "text": "Quel détective belge est le héros de nombreux romans d'Agatha Christie ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Miss Marple"
-        },
-        {
-          "text": "Hercule Poirot"
-        },
-        {
-          "text": "Maigret"
-        },
-        {
-          "text": "Arsène Lupin"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Miss Marple"},
+        {"text": "Hercule Poirot", "correct": true},
+        {"text": "Maigret"},
+        {"text": "Arsène Lupin"}
+      ]
     },
     {
       "id": "li55",
       "text": "Dans quelle fable de La Fontaine un fromage est-il au cœur de l'histoire ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Le Corbeau et le Renard"
-        },
-        {
-          "text": "Le Loup et l'Agneau"
-        },
-        {
-          "text": "La Cigale et la Fourmi"
-        },
-        {
-          "text": "Le Lièvre et la Tortue"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
+        {"text": "Le Corbeau et le Renard", "correct": true},
+        {"text": "Le Loup et l'Agneau"},
+        {"text": "La Cigale et la Fourmi"},
+        {"text": "Le Lièvre et la Tortue"}
+      ]
     },
     {
       "id": "li56",
       "text": "Qui a écrit « L'Étranger », dont le héros s'appelle Meursault ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "André Gide"
-        },
-        {
-          "text": "Jean-Paul Sartre"
-        },
-        {
-          "text": "Albert Camus"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 12
+        {"text": "André Gide"},
+        {"text": "Jean-Paul Sartre"},
+        {"text": "Albert Camus", "correct": true}
+      ]
     },
     {
       "id": "li57",
       "text": "Comment appelle-t-on un long discours d'un personnage seul en scène ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Un alexandrin"
-        },
-        {
-          "text": "Un dialogue"
-        },
-        {
-          "text": "Un monologue"
-        },
-        {
-          "text": "Un prologue"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "Un alexandrin"},
+        {"text": "Un dialogue"},
+        {"text": "Un monologue", "correct": true},
+        {"text": "Un prologue"}
+      ]
     },
     {
       "id": "li58",
       "text": "Lesquelles de ces pièces sont de Shakespeare ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Candide"
-        },
-        {
-          "text": "Othello"
-        },
-        {
-          "text": "Dom Juan"
-        },
-        {
-          "text": "Macbeth"
-        },
-        {
-          "text": "Hamlet"
-        },
-        {
-          "text": "Phèdre"
-        }
-      ],
-      "correct": [
-        1,
-        3,
-        4
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Candide"},
+        {"text": "Othello", "correct": true},
+        {"text": "Dom Juan"},
+        {"text": "Macbeth", "correct": true},
+        {"text": "Hamlet", "correct": true},
+        {"text": "Phèdre"}
+      ]
     },
     {
       "id": "li59",
       "text": "Quel cardinal a fondé l'Académie française en 1635 ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Retz"
-        },
-        {
-          "text": "Richelieu"
-        },
-        {
-          "text": "Fleury"
-        },
-        {
-          "text": "Mazarin"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Retz"},
+        {"text": "Richelieu", "correct": true},
+        {"text": "Fleury"},
+        {"text": "Mazarin"}
+      ]
     },
     {
       "id": "li60",
       "text": "Quel roman de Stevenson raconte la chasse à un trésor grâce à une carte ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Le Tour du monde en 80 jours"
-        },
-        {
-          "text": "Moby Dick"
-        },
-        {
-          "text": "L'Île au trésor"
-        },
-        {
-          "text": "Robinson Crusoé"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"text": "Le Tour du monde en 80 jours"},
+        {"text": "Moby Dick"},
+        {"text": "L'Île au trésor", "correct": true},
+        {"text": "Robinson Crusoé"}
+      ]
     },
     {
       "id": "li61",
       "text": "Combien de membres compte l'Académie française ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "40"
-        },
-        {
-          "text": "30"
-        },
-        {
-          "text": "50"
-        },
-        {
-          "text": "60"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "40", "correct": true},
+        {"text": "30"},
+        {"text": "50"},
+        {"text": "60"}
+      ]
     },
     {
       "id": "li62",
       "text": "Quel auteur anglais a écrit « 1984 » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "George Orwell"
-        },
-        {
-          "text": "H. G. Wells"
-        },
-        {
-          "text": "Aldous Huxley"
-        },
-        {
-          "text": "Ray Bradbury"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "George Orwell", "correct": true},
+        {"text": "H. G. Wells"},
+        {"text": "Aldous Huxley"},
+        {"text": "Ray Bradbury"}
+      ]
     },
     {
       "id": "li63",
       "text": "Qui est le capitaine du Nautilus, sous-marin des romans de Jules Verne ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Le capitaine Achab"
-        },
-        {
-          "text": "Le capitaine Crochet"
-        },
-        {
-          "text": "Le capitaine Nemo"
-        },
-        {
-          "text": "Le capitaine Haddock"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"text": "Le capitaine Achab"},
+        {"text": "Le capitaine Crochet"},
+        {"text": "Le capitaine Nemo", "correct": true},
+        {"text": "Le capitaine Haddock"}
+      ]
     },
     {
       "id": "li64",
       "text": "Qui a écrit « À la recherche du temps perdu » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "André Gide"
-        },
-        {
-          "text": "Gustave Flaubert"
-        },
-        {
-          "text": "Marcel Pagnol"
-        },
-        {
-          "text": "Marcel Proust"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "André Gide"},
+        {"text": "Gustave Flaubert"},
+        {"text": "Marcel Pagnol"},
+        {"text": "Marcel Proust", "correct": true}
+      ]
     },
     {
       "id": "li65",
       "text": "Lesquels de ces écrivains sont britanniques ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "George Orwell"
-        },
-        {
-          "text": "Léon Tolstoï"
-        },
-        {
-          "text": "Jane Austen"
-        },
-        {
-          "text": "Franz Kafka"
-        },
-        {
-          "text": "Ernest Hemingway"
-        },
-        {
-          "text": "Charles Dickens"
-        }
-      ],
-      "correct": [
-        0,
-        2,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "George Orwell", "correct": true},
+        {"text": "Léon Tolstoï"},
+        {"text": "Jane Austen", "correct": true},
+        {"text": "Franz Kafka"},
+        {"text": "Ernest Hemingway"},
+        {"text": "Charles Dickens", "correct": true}
+      ]
     },
     {
       "id": "li66",
       "text": "Molière est un auteur du XIXe siècle.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 10
+        {"text": "Vrai"},
+        {"text": "Faux", "correct": true}
+      ]
     },
     {
       "id": "li67",
       "text": "Quel romancier américain a écrit l'histoire du cachalot blanc Moby Dick, poursuivi par Achab ?",
       "image": "/quiz/litterature/li67.jpg",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Mark Twain"
-        },
-        {
-          "text": "Herman Melville"
-        },
-        {
-          "text": "Ernest Hemingway"
-        },
-        {
-          "text": "Jack London"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
+        {"text": "Mark Twain"},
+        {"text": "Herman Melville", "correct": true},
+        {"text": "Ernest Hemingway"},
+        {"text": "Jack London"}
+      ]
     },
     {
       "id": "li68",
       "text": "Quel mouvement André Breton a-t-il lancé avec son Manifeste de 1924 ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Le romantisme"
-        },
-        {
-          "text": "Le classicisme"
-        },
-        {
-          "text": "Le symbolisme"
-        },
-        {
-          "text": "Le surréalisme"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Le romantisme"},
+        {"text": "Le classicisme"},
+        {"text": "Le symbolisme"},
+        {"text": "Le surréalisme", "correct": true}
+      ]
     },
     {
       "id": "li69",
       "text": "Lesquels de ces contes ont été recueillis par les frères Grimm ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "La Reine des neiges"
-        },
-        {
-          "text": "Blanche-Neige"
-        },
-        {
-          "text": "Raiponce"
-        },
-        {
-          "text": "Hansel et Gretel"
-        },
-        {
-          "text": "Le Vilain Petit Canard"
-        },
-        {
-          "text": "La Petite Sirène"
-        }
-      ],
-      "correct": [
-        1,
-        2,
-        3
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "La Reine des neiges"},
+        {"text": "Blanche-Neige", "correct": true},
+        {"text": "Raiponce", "correct": true},
+        {"text": "Hansel et Gretel", "correct": true},
+        {"text": "Le Vilain Petit Canard"},
+        {"text": "La Petite Sirène"}
+      ]
     },
     {
       "id": "li70",
       "text": "« Candide » est un conte philosophique de quel auteur ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Rousseau"
-        },
-        {
-          "text": "Voltaire"
-        },
-        {
-          "text": "Diderot"
-        },
-        {
-          "text": "Montesquieu"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Rousseau"},
+        {"text": "Voltaire", "correct": true},
+        {"text": "Diderot"},
+        {"text": "Montesquieu"}
+      ]
     },
     {
       "id": "li71",
       "text": "Quel écrivain français a refusé le prix Nobel de littérature en 1964 ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Jean-Paul Sartre"
-        },
-        {
-          "text": "Albert Camus"
-        },
-        {
-          "text": "André Malraux"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 12
+        {"text": "Jean-Paul Sartre", "correct": true},
+        {"text": "Albert Camus"},
+        {"text": "André Malraux"}
+      ]
     },
     {
       "id": "li72",
       "text": "Lesquels de ces objets apparaissent dans « Cendrillon » ?",
+      "seconds": 30,
       "choices": [
-        {
-          "text": "Une pomme"
-        },
-        {
-          "text": "Une citrouille"
-        },
-        {
-          "text": "Un miroir"
-        },
-        {
-          "text": "Une pantoufle"
-        },
-        {
-          "text": "Un rouet"
-        },
-        {
-          "text": "Une horloge"
-        }
-      ],
-      "correct": [
-        1,
-        3,
-        5
-      ],
-      "multiple": true,
-      "seconds": 30
+        {"text": "Une pomme"},
+        {"text": "Une citrouille", "correct": true},
+        {"text": "Un miroir"},
+        {"text": "Une pantoufle", "correct": true},
+        {"text": "Un rouet"},
+        {"text": "Une horloge", "correct": true}
+      ]
     },
     {
       "id": "li73",
       "text": "Qui a écrit « Les Liaisons dangereuses » ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Montesquieu"
-        },
-        {
-          "text": "Rousseau"
-        },
-        {
-          "text": "Diderot"
-        },
-        {
-          "text": "Marivaux"
-        },
-        {
-          "text": "Voltaire"
-        },
-        {
-          "text": "Choderlos de Laclos"
-        }
-      ],
-      "correct": [
-        5
-      ],
-      "seconds": 20
+        {"text": "Montesquieu"},
+        {"text": "Rousseau"},
+        {"text": "Diderot"},
+        {"text": "Marivaux"},
+        {"text": "Voltaire"},
+        {"text": "Choderlos de Laclos", "correct": true}
+      ]
     },
     {
       "id": "li74",
       "text": "Lesquelles de ces fables de La Fontaine mettent en scène un renard ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Le Renard et la Cigogne"
-        },
-        {
-          "text": "Le Corbeau et le Renard"
-        },
-        {
-          "text": "Le Loup et l'Agneau"
-        },
-        {
-          "text": "La Cigale et la Fourmi"
-        }
-      ],
-      "correct": [
-        0,
-        1
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Le Renard et la Cigogne", "correct": true},
+        {"text": "Le Corbeau et le Renard", "correct": true},
+        {"text": "Le Loup et l'Agneau"},
+        {"text": "La Cigale et la Fourmi"}
+      ]
     },
     {
       "id": "li75",
       "text": "Lequel de ces romans n'est PAS de Victor Hugo ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Les Travailleurs de la mer"
-        },
-        {
-          "text": "Germinal"
-        },
-        {
-          "text": "Les Misérables"
-        },
-        {
-          "text": "Quatrevingt-treize"
-        },
-        {
-          "text": "L'Homme qui rit"
-        },
-        {
-          "text": "Notre-Dame de Paris"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
+        {"text": "Les Travailleurs de la mer"},
+        {"text": "Germinal", "correct": true},
+        {"text": "Les Misérables"},
+        {"text": "Quatrevingt-treize"},
+        {"text": "L'Homme qui rit"},
+        {"text": "Notre-Dame de Paris"}
+      ]
     },
     {
       "id": "li76",
       "text": "Lesquels de ces objets servent à écrire ou à dessiner ?",
+      "seconds": 30,
       "choices": [
-        {
-          "text": "Des ciseaux"
-        },
-        {
-          "text": "Un marteau"
-        },
-        {
-          "text": "Une plume"
-        },
-        {
-          "text": "Un crayon"
-        }
-      ],
-      "correct": [
-        2,
-        3
-      ],
-      "multiple": true,
-      "seconds": 30
+        {"text": "Des ciseaux"},
+        {"text": "Un marteau"},
+        {"text": "Une plume", "correct": true},
+        {"text": "Un crayon", "correct": true}
+      ]
     },
     {
       "id": "li77",
       "text": "Quel poète a écrit le recueil « Alcools » ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Guillaume Apollinaire"
-        },
-        {
-          "text": "Paul Éluard"
-        },
-        {
-          "text": "Paul Verlaine"
-        },
-        {
-          "text": "Louis Aragon"
-        },
-        {
-          "text": "Arthur Rimbaud"
-        },
-        {
-          "text": "Jacques Prévert"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
+        {"text": "Guillaume Apollinaire", "correct": true},
+        {"text": "Paul Éluard"},
+        {"text": "Paul Verlaine"},
+        {"text": "Louis Aragon"},
+        {"text": "Arthur Rimbaud"},
+        {"text": "Jacques Prévert"}
+      ]
+    },
+    {
+      "id": "li78",
+      "text": "« Madame Bovary » est un roman de Gustave Flaubert.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
+    },
+    {
+      "id": "li79",
+      "text": "« Les Fleurs du mal » est un roman de Charles Baudelaire.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai"},
+        {"text": "Faux", "correct": true}
+      ]
+    },
+    {
+      "id": "li80",
+      "text": "Jules Verne est né à Nantes.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
+    },
+    {
+      "id": "li81",
+      "text": "Antoine de Saint-Exupéry était aviateur.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
+    },
+    {
+      "id": "li82",
+      "text": "Qui a écrit « Le Père Goriot » ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Stendhal"},
+        {"text": "Honoré de Balzac", "correct": true},
+        {"text": "Gustave Flaubert"},
+        {"text": "Émile Zola"}
+      ]
+    },
+    {
+      "id": "li83",
+      "text": "Qui a écrit « Bel-Ami » ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Guy de Maupassant", "correct": true},
+        {"text": "Émile Zola"},
+        {"text": "Alphonse Daudet"},
+        {"text": "Marcel Pagnol"}
+      ]
+    },
+    {
+      "id": "li84",
+      "text": "Qui est le scénariste d'« Astérix » ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Albert Uderzo"},
+        {"text": "Hergé"},
+        {"text": "Peyo"},
+        {"text": "René Goscinny", "correct": true}
+      ]
+    },
+    {
+      "id": "li85",
+      "text": "Qui a écrit « Le Seigneur des anneaux » ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "C. S. Lewis"},
+        {"text": "J. K. Rowling"},
+        {"text": "J. R. R. Tolkien", "correct": true},
+        {"text": "George R. R. Martin"}
+      ]
+    },
+    {
+      "id": "li86",
+      "text": "Qui a écrit « Orgueil et Préjugés » ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Emily Brontë"},
+        {"text": "Jane Austen", "correct": true},
+        {"text": "Charlotte Brontë"},
+        {"text": "Mary Shelley"}
+      ]
+    },
+    {
+      "id": "li87",
+      "text": "Qui a écrit « Don Quichotte » ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Miguel de Cervantès", "correct": true},
+        {"text": "Lope de Vega"},
+        {"text": "Federico García Lorca"},
+        {"text": "Calderón"}
+      ]
+    },
+    {
+      "id": "li88",
+      "text": "Qui a écrit « La Divine Comédie » ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Pétrarque"},
+        {"text": "Boccace"},
+        {"text": "Machiavel"},
+        {"text": "Dante Alighieri", "correct": true}
+      ]
+    },
+    {
+      "id": "li89",
+      "text": "Qui a écrit « Crime et Châtiment » ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Léon Tolstoï"},
+        {"text": "Anton Tchekhov"},
+        {"text": "Fiodor Dostoïevski", "correct": true},
+        {"text": "Ivan Tourgueniev"}
+      ]
+    },
+    {
+      "id": "li90",
+      "text": "Qui a écrit « Guerre et Paix » ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Fiodor Dostoïevski"},
+        {"text": "Léon Tolstoï", "correct": true},
+        {"text": "Nikolaï Gogol"},
+        {"text": "Maxime Gorki"}
+      ]
+    },
+    {
+      "id": "li91",
+      "text": "Qui a écrit « Les Aventures de Tom Sawyer » ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Mark Twain", "correct": true},
+        {"text": "Jack London"},
+        {"text": "Herman Melville"},
+        {"text": "Edgar Poe"}
+      ]
+    },
+    {
+      "id": "li92",
+      "text": "Qui a écrit « Robinson Crusoé » ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Jonathan Swift"},
+        {"text": "Robert Stevenson"},
+        {"text": "Walter Scott"},
+        {"text": "Daniel Defoe", "correct": true}
+      ]
+    },
+    {
+      "id": "li93",
+      "text": "Qui a écrit « Frankenstein » ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Bram Stoker"},
+        {"text": "Edgar Allan Poe"},
+        {"text": "Mary Shelley", "correct": true},
+        {"text": "Oscar Wilde"}
+      ]
+    },
+    {
+      "id": "li94",
+      "text": "Qui a écrit « Dracula » ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Mary Shelley"},
+        {"text": "Bram Stoker", "correct": true},
+        {"text": "Stephen King"},
+        {"text": "Anne Rice"}
+      ]
+    },
+    {
+      "id": "li95",
+      "text": "Comment s'appelle le fidèle ami de Sherlock Holmes ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Docteur Watson", "correct": true},
+        {"text": "Inspecteur Lestrade"},
+        {"text": "Mycroft"},
+        {"text": "Moriarty"}
+      ]
+    },
+    {
+      "id": "li96",
+      "text": "Comment s'appelle l'école de sorcellerie de Harry Potter ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Beauxbâtons"},
+        {"text": "Durmstrang"},
+        {"text": "Serdaigle"},
+        {"text": "Poudlard", "correct": true}
+      ]
+    },
+    {
+      "id": "li97",
+      "text": "Lesquels sont des romans de Balzac ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "L'Assommoir"},
+        {"text": "Eugénie Grandet", "correct": true},
+        {"text": "Illusions perdues", "correct": true},
+        {"text": "Nana"},
+        {"text": "Germinal"},
+        {"text": "Le Père Goriot", "correct": true}
+      ]
+    },
+    {
+      "id": "li98",
+      "text": "Lesquelles sont des pièces de Molière ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Andromaque"},
+        {"text": "Dom Juan", "correct": true},
+        {"text": "Le Cid"},
+        {"text": "Le Malade imaginaire", "correct": true},
+        {"text": "Le Bourgeois gentilhomme", "correct": true},
+        {"text": "Phèdre"}
+      ]
+    },
+    {
+      "id": "li99",
+      "text": "Lesquels sont des romans de Zola ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Madame Bovary"},
+        {"text": "Le Père Goriot"},
+        {"text": "La Bête humaine", "correct": true},
+        {"text": "Nana", "correct": true},
+        {"text": "L'Assommoir", "correct": true},
+        {"text": "Bel-Ami"}
+      ]
+    },
+    {
+      "id": "li100",
+      "text": "Lesquels sont des romans de Stephen King ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Ça", "correct": true},
+        {"text": "Frankenstein"},
+        {"text": "Le Fantôme de l'Opéra"},
+        {"text": "Dracula"},
+        {"text": "Shining", "correct": true},
+        {"text": "Misery", "correct": true}
+      ]
+    },
+    {
+      "id": "li101",
+      "text": "Lesquels sont des personnages du « Seigneur des anneaux » ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Hagrid"},
+        {"text": "Frodon", "correct": true},
+        {"text": "Dumbledore"},
+        {"text": "Gandalf", "correct": true},
+        {"text": "Aragorn", "correct": true},
+        {"text": "Snape"}
+      ]
     }
   ]
 }

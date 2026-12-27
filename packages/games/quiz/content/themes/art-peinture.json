@@ -8,1710 +8,1135 @@
     {
       "id": "ap01",
       "text": "La Joconde est exposée au musée du Louvre.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
     },
     {
       "id": "ap02",
       "text": "Comment s'appelle cet objet sur lequel le peintre mélange ses couleurs ?",
       "image": "/quiz/art-peinture/ap02.jpg",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Un tableau"
-        },
-        {
-          "text": "Un chevalet"
-        },
-        {
-          "text": "Une palette"
-        },
-        {
-          "text": "Un pinceau"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"text": "Un tableau"},
+        {"text": "Un chevalet"},
+        {"text": "Une palette", "correct": true},
+        {"text": "Un pinceau"}
+      ]
     },
     {
       "id": "ap03",
       "text": "Lesquelles de ces couleurs sont des couleurs secondaires ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Vert"
-        },
-        {
-          "text": "Orange"
-        },
-        {
-          "text": "Jaune"
-        },
-        {
-          "text": "Rouge"
-        },
-        {
-          "text": "Violet"
-        },
-        {
-          "text": "Bleu"
-        }
-      ],
-      "correct": [
-        0,
-        1,
-        4
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Vert", "correct": true},
+        {"text": "Orange", "correct": true},
+        {"text": "Jaune"},
+        {"text": "Rouge"},
+        {"text": "Violet", "correct": true},
+        {"text": "Bleu"}
+      ]
     },
     {
       "id": "ap04",
       "text": "Qui a peint « La Joconde » ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Raphaël"
-        },
-        {
-          "text": "Léonard de Vinci"
-        },
-        {
-          "text": "Michel-Ange"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 12
+        {"text": "Raphaël"},
+        {"text": "Léonard de Vinci", "correct": true},
+        {"text": "Michel-Ange"}
+      ]
     },
     {
       "id": "ap05",
       "text": "Quel peintre a réalisé « La Nuit étoilée » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Vincent van Gogh"
-        },
-        {
-          "text": "Claude Monet"
-        },
-        {
-          "text": "Paul Gauguin"
-        },
-        {
-          "text": "Paul Cézanne"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "Vincent van Gogh", "correct": true},
+        {"text": "Claude Monet"},
+        {"text": "Paul Gauguin"},
+        {"text": "Paul Cézanne"}
+      ]
     },
     {
       "id": "ap07",
       "text": "Pablo Picasso est né en France.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 10
+        {"text": "Vrai"},
+        {"text": "Faux", "correct": true}
+      ]
     },
     {
       "id": "ap08",
       "text": "Lesquels de ces peintres sont impressionnistes ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Salvador Dalí"
-        },
-        {
-          "text": "Claude Monet"
-        },
-        {
-          "text": "Auguste Renoir"
-        },
-        {
-          "text": "Camille Pissarro"
-        },
-        {
-          "text": "René Magritte"
-        },
-        {
-          "text": "Pablo Picasso"
-        }
-      ],
-      "correct": [
-        1,
-        2,
-        3
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Salvador Dalí"},
+        {"text": "Claude Monet", "correct": true},
+        {"text": "Auguste Renoir", "correct": true},
+        {"text": "Camille Pissarro", "correct": true},
+        {"text": "René Magritte"},
+        {"text": "Pablo Picasso"}
+      ]
     },
     {
       "id": "ap09",
       "text": "Qui a sculpté « Le Penseur » ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Camille Claudel"
-        },
-        {
-          "text": "Alberto Giacometti"
-        },
-        {
-          "text": "Auguste Rodin"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 12
+        {"text": "Camille Claudel"},
+        {"text": "Alberto Giacometti"},
+        {"text": "Auguste Rodin", "correct": true}
+      ]
     },
     {
       "id": "ap10",
       "text": "Quelle couleur obtient-on en mélangeant le jaune et le bleu ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Vert"
-        },
-        {
-          "text": "Violet"
-        },
-        {
-          "text": "Marron"
-        },
-        {
-          "text": "Orange"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
+        {"text": "Vert", "correct": true},
+        {"text": "Violet"},
+        {"text": "Marron"},
+        {"text": "Orange"}
+      ]
     },
     {
       "id": "ap11",
       "text": "Quel peintre a réalisé la série des « Nymphéas » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Camille Pissarro"
-        },
-        {
-          "text": "Auguste Renoir"
-        },
-        {
-          "text": "Edgar Degas"
-        },
-        {
-          "text": "Claude Monet"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Camille Pissarro"},
+        {"text": "Auguste Renoir"},
+        {"text": "Edgar Degas"},
+        {"text": "Claude Monet", "correct": true}
+      ]
     },
     {
       "id": "ap12",
       "text": "Qui a peint le plafond de la chapelle Sixtine ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Raphaël"
-        },
-        {
-          "text": "Michel-Ange"
-        },
-        {
-          "text": "Donatello"
-        },
-        {
-          "text": "Léonard de Vinci"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Raphaël"},
+        {"text": "Michel-Ange", "correct": true},
+        {"text": "Donatello"},
+        {"text": "Léonard de Vinci"}
+      ]
     },
     {
       "id": "ap13",
       "text": "Quelle couleur obtient-on en mélangeant le rouge et le blanc ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Violet"
-        },
-        {
-          "text": "Orange"
-        },
-        {
-          "text": "Marron"
-        },
-        {
-          "text": "Rose"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 20
+        {"text": "Violet"},
+        {"text": "Orange"},
+        {"text": "Marron"},
+        {"text": "Rose", "correct": true}
+      ]
     },
     {
       "id": "ap14",
       "text": "Vincent van Gogh était un peintre néerlandais.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
     },
     {
       "id": "ap15",
       "text": "Lesquels de ces artistes sont des sculpteurs ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Alberto Giacometti"
-        },
-        {
-          "text": "Vincent van Gogh"
-        },
-        {
-          "text": "Auguste Renoir"
-        },
-        {
-          "text": "Claude Monet"
-        },
-        {
-          "text": "Auguste Rodin"
-        },
-        {
-          "text": "Camille Claudel"
-        }
-      ],
-      "correct": [
-        0,
-        4,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Alberto Giacometti", "correct": true},
+        {"text": "Vincent van Gogh"},
+        {"text": "Auguste Renoir"},
+        {"text": "Claude Monet"},
+        {"text": "Auguste Rodin", "correct": true},
+        {"text": "Camille Claudel", "correct": true}
+      ]
     },
     {
       "id": "ap16",
       "text": "Quelle est la couleur complémentaire du rouge ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "L'orange"
-        },
-        {
-          "text": "Le jaune"
-        },
-        {
-          "text": "Le vert"
-        },
-        {
-          "text": "Le bleu"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "L'orange"},
+        {"text": "Le jaune"},
+        {"text": "Le vert", "correct": true},
+        {"text": "Le bleu"}
+      ]
     },
     {
       "id": "ap17",
       "text": "Quel mouvement de Picasso et Braque décompose les objets en formes géométriques ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Le baroque"
-        },
-        {
-          "text": "Le pointillisme"
-        },
-        {
-          "text": "Le cubisme"
-        },
-        {
-          "text": "Le fauvisme"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"text": "Le baroque"},
+        {"text": "Le pointillisme"},
+        {"text": "Le cubisme", "correct": true},
+        {"text": "Le fauvisme"}
+      ]
     },
     {
       "id": "ap18",
       "text": "Quel musée parisien est installé dans une ancienne gare ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Le musée d'Orsay"
-        },
-        {
-          "text": "Le Grand Palais"
-        },
-        {
-          "text": "Le Petit Palais"
-        },
-        {
-          "text": "Le Louvre"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "Le musée d'Orsay", "correct": true},
+        {"text": "Le Grand Palais"},
+        {"text": "Le Petit Palais"},
+        {"text": "Le Louvre"}
+      ]
     },
     {
       "id": "ap19",
       "text": "Quelle technique forme l'image avec de petits points de couleur pure ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Le collage"
-        },
-        {
-          "text": "Le pointillisme"
-        },
-        {
-          "text": "La fresque"
-        },
-        {
-          "text": "Le cubisme"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
+        {"text": "Le collage"},
+        {"text": "Le pointillisme", "correct": true},
+        {"text": "La fresque"},
+        {"text": "Le cubisme"}
+      ]
     },
     {
       "id": "ap20",
       "text": "Qui a peint « Guernica » ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Pablo Picasso"
-        },
-        {
-          "text": "Francisco de Goya"
-        },
-        {
-          "text": "Salvador Dalí"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 12
+        {"text": "Pablo Picasso", "correct": true},
+        {"text": "Francisco de Goya"},
+        {"text": "Salvador Dalí"}
+      ]
     },
     {
       "id": "ap21",
       "text": "Lesquels de ces tableaux sont de Léonard de Vinci ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "La Joconde"
-        },
-        {
-          "text": "La Dame à l'hermine"
-        },
-        {
-          "text": "La Cène"
-        },
-        {
-          "text": "Guernica"
-        },
-        {
-          "text": "La Nuit étoilée"
-        },
-        {
-          "text": "Le Cri"
-        }
-      ],
-      "correct": [
-        0,
-        1,
-        2
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "La Joconde", "correct": true},
+        {"text": "La Dame à l'hermine", "correct": true},
+        {"text": "La Cène", "correct": true},
+        {"text": "Guernica"},
+        {"text": "La Nuit étoilée"},
+        {"text": "Le Cri"}
+      ]
     },
     {
       "id": "ap22",
       "text": "Quel peintre surréaliste est célèbre pour ses « montres molles » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "René Magritte"
-        },
-        {
-          "text": "Salvador Dalí"
-        },
-        {
-          "text": "Joan Miró"
-        },
-        {
-          "text": "Max Ernst"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "René Magritte"},
+        {"text": "Salvador Dalí", "correct": true},
+        {"text": "Joan Miró"},
+        {"text": "Max Ernst"}
+      ]
     },
     {
       "id": "ap23",
       "text": "Dans quelle ville se trouve la galerie des Offices ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Venise"
-        },
-        {
-          "text": "Milan"
-        },
-        {
-          "text": "Rome"
-        },
-        {
-          "text": "Florence"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Venise"},
+        {"text": "Milan"},
+        {"text": "Rome"},
+        {"text": "Florence", "correct": true}
+      ]
     },
     {
       "id": "ap24",
       "text": "Quel peintre néerlandais est célèbre pour ce style : lignes noires et aplats de couleurs primaires ?",
       "image": "/quiz/art-peinture/ap24.jpg",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Rembrandt"
-        },
-        {
-          "text": "Johannes Vermeer"
-        },
-        {
-          "text": "Piet Mondrian"
-        },
-        {
-          "text": "Vincent van Gogh"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"text": "Rembrandt"},
+        {"text": "Johannes Vermeer"},
+        {"text": "Piet Mondrian", "correct": true},
+        {"text": "Vincent van Gogh"}
+      ]
     },
     {
       "id": "ap25",
       "text": "En peinture, le vert est une couleur primaire.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 10
+        {"text": "Vrai"},
+        {"text": "Faux", "correct": true}
+      ]
     },
     {
       "id": "ap26",
       "text": "Lesquels de ces artistes sont espagnols ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Pablo Picasso"
-        },
-        {
-          "text": "Gustav Klimt"
-        },
-        {
-          "text": "Salvador Dalí"
-        },
-        {
-          "text": "Johannes Vermeer"
-        },
-        {
-          "text": "Francisco de Goya"
-        },
-        {
-          "text": "Claude Monet"
-        }
-      ],
-      "correct": [
-        0,
-        2,
-        4
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Pablo Picasso", "correct": true},
+        {"text": "Gustav Klimt"},
+        {"text": "Salvador Dalí", "correct": true},
+        {"text": "Johannes Vermeer"},
+        {"text": "Francisco de Goya", "correct": true},
+        {"text": "Claude Monet"}
+      ]
     },
     {
       "id": "ap27",
       "text": "Comment appelle-t-on le portrait qu'un artiste fait de lui-même ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Une silhouette"
-        },
-        {
-          "text": "Un camée"
-        },
-        {
-          "text": "Un autoportrait"
-        },
-        {
-          "text": "Un croquis"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "Une silhouette"},
+        {"text": "Un camée"},
+        {"text": "Un autoportrait", "correct": true},
+        {"text": "Un croquis"}
+      ]
     },
     {
       "id": "ap28",
       "text": "Quel mouvement doit son nom à ce tableau de Monet ?",
       "image": "/quiz/art-peinture/ap28.jpg",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "L'impressionnisme"
-        },
-        {
-          "text": "Le cubisme"
-        },
-        {
-          "text": "Le romantisme"
-        },
-        {
-          "text": "Le surréalisme"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
+        {"text": "L'impressionnisme", "correct": true},
+        {"text": "Le cubisme"},
+        {"text": "Le romantisme"},
+        {"text": "Le surréalisme"}
+      ]
     },
     {
       "id": "ap29",
       "text": "Quel peintre a cofondé le cubisme avec Pablo Picasso ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Marc Chagall"
-        },
-        {
-          "text": "Georges Braque"
-        },
-        {
-          "text": "Henri Matisse"
-        },
-        {
-          "text": "Joan Miró"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Marc Chagall"},
+        {"text": "Georges Braque", "correct": true},
+        {"text": "Henri Matisse"},
+        {"text": "Joan Miró"}
+      ]
     },
     {
       "id": "ap30",
       "text": "Cet arc en pointe est typique de quel style d'architecture ?",
       "image": "/quiz/art-peinture/ap30.jpg",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Le baroque"
-        },
-        {
-          "text": "Le gothique"
-        },
-        {
-          "text": "Le roman"
-        },
-        {
-          "text": "L'Art déco"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
+        {"text": "Le baroque"},
+        {"text": "Le gothique", "correct": true},
+        {"text": "Le roman"},
+        {"text": "L'Art déco"}
+      ]
     },
     {
       "id": "ap31",
       "text": "Quelle technique utilise des pigments dilués dans l'eau sur du papier ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "La fresque"
-        },
-        {
-          "text": "La gravure"
-        },
-        {
-          "text": "L'aquarelle"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 12
+        {"text": "La fresque"},
+        {"text": "La gravure"},
+        {"text": "L'aquarelle", "correct": true}
+      ]
     },
     {
       "id": "ap32",
       "text": "Lesquels de ces musées se trouvent à Paris ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Les Offices"
-        },
-        {
-          "text": "Le Centre Pompidou"
-        },
-        {
-          "text": "Le Rijksmuseum"
-        },
-        {
-          "text": "Le Louvre"
-        },
-        {
-          "text": "Le Prado"
-        },
-        {
-          "text": "Le musée d'Orsay"
-        }
-      ],
-      "correct": [
-        1,
-        3,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Les Offices"},
+        {"text": "Le Centre Pompidou", "correct": true},
+        {"text": "Le Rijksmuseum"},
+        {"text": "Le Louvre", "correct": true},
+        {"text": "Le Prado"},
+        {"text": "Le musée d'Orsay", "correct": true}
+      ]
     },
     {
       "id": "ap33",
       "text": "Quel peintre norvégien a réalisé « Le Cri » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Gustav Klimt"
-        },
-        {
-          "text": "Paul Gauguin"
-        },
-        {
-          "text": "Egon Schiele"
-        },
-        {
-          "text": "Edvard Munch"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Gustav Klimt"},
+        {"text": "Paul Gauguin"},
+        {"text": "Egon Schiele"},
+        {"text": "Edvard Munch", "correct": true}
+      ]
     },
     {
       "id": "ap34",
       "text": "Cet arc en demi-cercle est typique de quel style médiéval ?",
       "image": "/quiz/art-peinture/ap34.jpg",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Le gothique"
-        },
-        {
-          "text": "Le classique grec"
-        },
-        {
-          "text": "L'Art nouveau"
-        },
-        {
-          "text": "Le roman"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 20
+        {"text": "Le gothique"},
+        {"text": "Le classique grec"},
+        {"text": "L'Art nouveau"},
+        {"text": "Le roman", "correct": true}
+      ]
     },
     {
       "id": "ap35",
       "text": "Comment appelle-t-on un tableau représentant des fruits, des fleurs ou des objets ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Un portrait"
-        },
-        {
-          "text": "Un paysage"
-        },
-        {
-          "text": "Une nature morte"
-        },
-        {
-          "text": "Une fresque"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "Un portrait"},
+        {"text": "Un paysage"},
+        {"text": "Une nature morte", "correct": true},
+        {"text": "Une fresque"}
+      ]
     },
     {
       "id": "ap36",
       "text": "Quel sculpteur français a conçu la statue de la Liberté ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Gustave Eiffel"
-        },
-        {
-          "text": "Frédéric Auguste Bartholdi"
-        },
-        {
-          "text": "Auguste Rodin"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 12
+        {"text": "Gustave Eiffel"},
+        {"text": "Frédéric Auguste Bartholdi", "correct": true},
+        {"text": "Auguste Rodin"}
+      ]
     },
     {
       "id": "ap37",
       "text": "Lesquels de ces monuments se trouvent à Rome ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Le Panthéon"
-        },
-        {
-          "text": "Le Colisée"
-        },
-        {
-          "text": "Le Parthénon"
-        },
-        {
-          "text": "Le Taj Mahal"
-        },
-        {
-          "text": "La fontaine de Trevi"
-        },
-        {
-          "text": "La Sagrada Família"
-        }
-      ],
-      "correct": [
-        0,
-        1,
-        4
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Le Panthéon", "correct": true},
+        {"text": "Le Colisée", "correct": true},
+        {"text": "Le Parthénon"},
+        {"text": "Le Taj Mahal"},
+        {"text": "La fontaine de Trevi", "correct": true},
+        {"text": "La Sagrada Família"}
+      ]
     },
     {
       "id": "ap38",
       "text": "Quel ordre grec est reconnaissable à ses deux grandes volutes en haut des colonnes ?",
       "image": "/quiz/art-peinture/ap38.jpg",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "L'ordre toscan"
-        },
-        {
-          "text": "L'ordre dorique"
-        },
-        {
-          "text": "L'ordre ionique"
-        },
-        {
-          "text": "L'ordre gothique"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"text": "L'ordre toscan"},
+        {"text": "L'ordre dorique"},
+        {"text": "L'ordre ionique", "correct": true},
+        {"text": "L'ordre gothique"}
+      ]
     },
     {
       "id": "ap39",
       "text": "Quel peintre a réalisé « La Naissance de Vénus » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Sandro Botticelli"
-        },
-        {
-          "text": "Raphaël"
-        },
-        {
-          "text": "Titien"
-        },
-        {
-          "text": "Giotto"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "Sandro Botticelli", "correct": true},
+        {"text": "Raphaël"},
+        {"text": "Titien"},
+        {"text": "Giotto"}
+      ]
     },
     {
       "id": "ap40",
       "text": "Que représente « La Cène » de Léonard de Vinci ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Le Jugement dernier"
-        },
-        {
-          "text": "Le dernier repas du Christ"
-        },
-        {
-          "text": "La Nativité"
-        },
-        {
-          "text": "Le baptême du Christ"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Le Jugement dernier"},
+        {"text": "Le dernier repas du Christ", "correct": true},
+        {"text": "La Nativité"},
+        {"text": "Le baptême du Christ"}
+      ]
     },
     {
       "id": "ap41",
       "text": "Quelle technique donne l'illusion de profondeur grâce à des lignes qui convergent ?",
       "image": "/quiz/art-peinture/ap41.jpg",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "La fresque"
-        },
-        {
-          "text": "La perspective"
-        },
-        {
-          "text": "L'aplat"
-        },
-        {
-          "text": "Le collage"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
+        {"text": "La fresque"},
+        {"text": "La perspective", "correct": true},
+        {"text": "L'aplat"},
+        {"text": "Le collage"}
+      ]
     },
     {
       "id": "ap42",
       "text": "Quel artiste a popularisé les boîtes de soupe Campbell's ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Andy Warhol"
-        },
-        {
-          "text": "Jackson Pollock"
-        },
-        {
-          "text": "Roy Lichtenstein"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 12
+        {"text": "Andy Warhol", "correct": true},
+        {"text": "Jackson Pollock"},
+        {"text": "Roy Lichtenstein"}
+      ]
     },
     {
       "id": "ap43",
       "text": "Lesquels de ces peintres sont néerlandais ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Sandro Botticelli"
-        },
-        {
-          "text": "Claude Monet"
-        },
-        {
-          "text": "Rembrandt"
-        },
-        {
-          "text": "Vincent van Gogh"
-        },
-        {
-          "text": "Johannes Vermeer"
-        },
-        {
-          "text": "Francisco de Goya"
-        }
-      ],
-      "correct": [
-        2,
-        3,
-        4
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Sandro Botticelli"},
+        {"text": "Claude Monet"},
+        {"text": "Rembrandt", "correct": true},
+        {"text": "Vincent van Gogh", "correct": true},
+        {"text": "Johannes Vermeer", "correct": true},
+        {"text": "Francisco de Goya"}
+      ]
     },
     {
       "id": "ap44",
       "text": "Dans quelle matière est sculptée la Vénus de Milo ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Le bois"
-        },
-        {
-          "text": "L'argile"
-        },
-        {
-          "text": "Le bronze"
-        },
-        {
-          "text": "Le marbre"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Le bois"},
+        {"text": "L'argile"},
+        {"text": "Le bronze"},
+        {"text": "Le marbre", "correct": true}
+      ]
     },
     {
       "id": "ap45",
       "text": "Comment appelle-t-on ce fort contraste entre ombre et lumière, cher à Caravage et Rembrandt ?",
       "image": "/quiz/art-peinture/ap45.jpg",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Le clair-obscur"
-        },
-        {
-          "text": "Le dégradé"
-        },
-        {
-          "text": "Le pastel"
-        },
-        {
-          "text": "Le camaïeu"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
+        {"text": "Le clair-obscur", "correct": true},
+        {"text": "Le dégradé"},
+        {"text": "Le pastel"},
+        {"text": "Le camaïeu"}
+      ]
     },
     {
       "id": "ap46",
       "text": "Quel peintre a réalisé « La Jeune Fille à la perle » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Johannes Vermeer"
-        },
-        {
-          "text": "Pieter Bruegel"
-        },
-        {
-          "text": "Rembrandt"
-        },
-        {
-          "text": "Frans Hals"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "Johannes Vermeer", "correct": true},
+        {"text": "Pieter Bruegel"},
+        {"text": "Rembrandt"},
+        {"text": "Frans Hals"}
+      ]
     },
     {
       "id": "ap47",
       "text": "Quel architecte a dessiné la pyramide de verre du Louvre ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Le Corbusier"
-        },
-        {
-          "text": "Frank Gehry"
-        },
-        {
-          "text": "Ieoh Ming Pei"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 12
+        {"text": "Le Corbusier"},
+        {"text": "Frank Gehry"},
+        {"text": "Ieoh Ming Pei", "correct": true}
+      ]
     },
     {
       "id": "ap49",
       "text": "Quel mouvement, né en 1905, doit son nom aux « fauves » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Le cubisme"
-        },
-        {
-          "text": "Le baroque"
-        },
-        {
-          "text": "Le fauvisme"
-        },
-        {
-          "text": "Le dadaïsme"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "Le cubisme"},
+        {"text": "Le baroque"},
+        {"text": "Le fauvisme", "correct": true},
+        {"text": "Le dadaïsme"}
+      ]
     },
     {
       "id": "ap50",
       "text": "Lesquelles de ces techniques utilisent de la peinture ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "La peinture à l'huile"
-        },
-        {
-          "text": "La gouache"
-        },
-        {
-          "text": "La mosaïque"
-        },
-        {
-          "text": "Le fusain"
-        },
-        {
-          "text": "La gravure"
-        },
-        {
-          "text": "L'aquarelle"
-        }
-      ],
-      "correct": [
-        0,
-        1,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "La peinture à l'huile", "correct": true},
+        {"text": "La gouache", "correct": true},
+        {"text": "La mosaïque"},
+        {"text": "Le fusain"},
+        {"text": "La gravure"},
+        {"text": "L'aquarelle", "correct": true}
+      ]
     },
     {
       "id": "ap51",
       "text": "La statue de la Liberté a été offerte aux États-Unis par la France.",
+      "seconds": 10,
       "choices": [
-        {
-          "text": "Vrai"
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 10
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
     },
     {
       "id": "ap52",
       "text": "Comment appelle-t-on une œuvre composée de trois panneaux, comme ici ?",
       "image": "/quiz/art-peinture/ap52.jpg",
+      "seconds": 17,
       "choices": [
-        {
-          "text": "Un triptyque"
-        },
-        {
-          "text": "Un quadriptyque"
-        },
-        {
-          "text": "Un diptyque"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 17
+        {"text": "Un triptyque", "correct": true},
+        {"text": "Un quadriptyque"},
+        {"text": "Un diptyque"}
+      ]
     },
     {
       "id": "ap53",
       "text": "En quelle année la tour Eiffel a-t-elle été achevée ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "1889"
-        },
-        {
-          "text": "1789"
-        },
-        {
-          "text": "1900"
-        },
-        {
-          "text": "1925"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "1889", "correct": true},
+        {"text": "1789"},
+        {"text": "1900"},
+        {"text": "1925"}
+      ]
     },
     {
       "id": "ap54",
       "text": "Quelle artiste mexicaine est célèbre pour ses autoportraits ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Frida Kahlo"
-        },
-        {
-          "text": "Georgia O'Keeffe"
-        },
-        {
-          "text": "Mary Cassatt"
-        },
-        {
-          "text": "Camille Claudel"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "Frida Kahlo", "correct": true},
+        {"text": "Georgia O'Keeffe"},
+        {"text": "Mary Cassatt"},
+        {"text": "Camille Claudel"}
+      ]
     },
     {
       "id": "ap55",
       "text": "Lesquels de ces mouvements sont apparus au XXe siècle ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Le pop art"
-        },
-        {
-          "text": "Le surréalisme"
-        },
-        {
-          "text": "La Renaissance"
-        },
-        {
-          "text": "Le cubisme"
-        },
-        {
-          "text": "L'impressionnisme"
-        },
-        {
-          "text": "Le baroque"
-        }
-      ],
-      "correct": [
-        0,
-        1,
-        3
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Le pop art", "correct": true},
+        {"text": "Le surréalisme", "correct": true},
+        {"text": "La Renaissance"},
+        {"text": "Le cubisme", "correct": true},
+        {"text": "L'impressionnisme"},
+        {"text": "Le baroque"}
+      ]
     },
     {
       "id": "ap56",
       "text": "Quel art assemble de petits cubes de pierre ou de verre collés sur un support ?",
       "image": "/quiz/art-peinture/ap56.jpg",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "La gravure"
-        },
-        {
-          "text": "La fresque"
-        },
-        {
-          "text": "L'aquarelle"
-        },
-        {
-          "text": "La mosaïque"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 20
+        {"text": "La gravure"},
+        {"text": "La fresque"},
+        {"text": "L'aquarelle"},
+        {"text": "La mosaïque", "correct": true}
+      ]
     },
     {
       "id": "ap57",
       "text": "Quel musée d'Amsterdam abrite « La Ronde de nuit » de Rembrandt ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Le musée Van Gogh"
-        },
-        {
-          "text": "Le Prado"
-        },
-        {
-          "text": "Le Louvre"
-        },
-        {
-          "text": "Le Rijksmuseum"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Le musée Van Gogh"},
+        {"text": "Le Prado"},
+        {"text": "Le Louvre"},
+        {"text": "Le Rijksmuseum", "correct": true}
+      ]
     },
     {
       "id": "ap58",
       "text": "Quel peintre a réalisé « La Liberté guidant le peuple » ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Eugène Delacroix"
-        },
-        {
-          "text": "Jacques-Louis David"
-        },
-        {
-          "text": "Jean-Auguste Ingres"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 12
+        {"text": "Eugène Delacroix", "correct": true},
+        {"text": "Jacques-Louis David"},
+        {"text": "Jean-Auguste Ingres"}
+      ]
     },
     {
       "id": "ap59",
       "text": "Ce panneau de verre coloré, serti de plomb, orne les cathédrales : c'est un…",
       "image": "/quiz/art-peinture/ap59.jpg",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Tapisserie"
-        },
-        {
-          "text": "Vitrail"
-        },
-        {
-          "text": "Fresque"
-        },
-        {
-          "text": "Camée"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
+        {"text": "Tapisserie"},
+        {"text": "Vitrail", "correct": true},
+        {"text": "Fresque"},
+        {"text": "Camée"}
+      ]
     },
     {
       "id": "ap60",
       "text": "Quel architecte a conçu la Sagrada Família, à Barcelone ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Oscar Niemeyer"
-        },
-        {
-          "text": "Antoni Gaudí"
-        },
-        {
-          "text": "Gustave Eiffel"
-        },
-        {
-          "text": "Le Corbusier"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 15
+        {"text": "Oscar Niemeyer"},
+        {"text": "Antoni Gaudí", "correct": true},
+        {"text": "Gustave Eiffel"},
+        {"text": "Le Corbusier"}
+      ]
     },
     {
       "id": "ap61",
       "text": "Lesquels de ces monuments se trouvent en France ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Notre-Dame de Paris"
-        },
-        {
-          "text": "Le Colisée"
-        },
-        {
-          "text": "Le Taj Mahal"
-        },
-        {
-          "text": "Big Ben"
-        },
-        {
-          "text": "L'Arc de triomphe"
-        },
-        {
-          "text": "Le Mont-Saint-Michel"
-        }
-      ],
-      "correct": [
-        0,
-        4,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Notre-Dame de Paris", "correct": true},
+        {"text": "Le Colisée"},
+        {"text": "Le Taj Mahal"},
+        {"text": "Big Ben"},
+        {"text": "L'Arc de triomphe", "correct": true},
+        {"text": "Le Mont-Saint-Michel", "correct": true}
+      ]
     },
     {
       "id": "ap62",
       "text": "Dans quelle ville indienne se trouve le Taj Mahal ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Jaipur"
-        },
-        {
-          "text": "Bombay"
-        },
-        {
-          "text": "Agra"
-        },
-        {
-          "text": "New Delhi"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 15
+        {"text": "Jaipur"},
+        {"text": "Bombay"},
+        {"text": "Agra", "correct": true},
+        {"text": "New Delhi"}
+      ]
     },
     {
       "id": "ap63",
       "text": "Comment appelle-t-on cette voûte arrondie qui couronne certains bâtiments ?",
       "image": "/quiz/art-peinture/ap63.jpg",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Un clocher"
-        },
-        {
-          "text": "Une flèche"
-        },
-        {
-          "text": "Un dôme"
-        },
-        {
-          "text": "Un pilier"
-        }
-      ],
-      "correct": [
-        2
-      ],
-      "seconds": 20
+        {"text": "Un clocher"},
+        {"text": "Une flèche"},
+        {"text": "Un dôme", "correct": true},
+        {"text": "Un pilier"}
+      ]
     },
     {
       "id": "ap64",
       "text": "Que sont les gargouilles des cathédrales gothiques ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Des clochers"
-        },
-        {
-          "text": "Des gouttières sculptées"
-        },
-        {
-          "text": "Des vitraux"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 12
+        {"text": "Des clochers"},
+        {"text": "Des gouttières sculptées", "correct": true},
+        {"text": "Des vitraux"}
+      ]
     },
     {
       "id": "ap65",
       "text": "Quel peintre a réalisé « Le Radeau de la Méduse » ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Édouard Manet"
-        },
-        {
-          "text": "Gustave Courbet"
-        },
-        {
-          "text": "Eugène Delacroix"
-        },
-        {
-          "text": "Théodore Géricault"
-        }
-      ],
-      "correct": [
-        3
-      ],
-      "seconds": 15
+        {"text": "Édouard Manet"},
+        {"text": "Gustave Courbet"},
+        {"text": "Eugène Delacroix"},
+        {"text": "Théodore Géricault", "correct": true}
+      ]
     },
     {
       "id": "ap66",
       "text": "Quel outil le sculpteur utilise-t-il pour tailler la pierre ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Un ciseau de sculpteur"
-        },
-        {
-          "text": "Un pinceau"
-        },
-        {
-          "text": "Un rouleau"
-        },
-        {
-          "text": "Une palette"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 20
+        {"text": "Un ciseau de sculpteur", "correct": true},
+        {"text": "Un pinceau"},
+        {"text": "Un rouleau"},
+        {"text": "Une palette"}
+      ]
     },
     {
       "id": "ap67",
       "text": "Lesquels de ces peintres sont surréalistes ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "Georges Seurat"
-        },
-        {
-          "text": "Henri Matisse"
-        },
-        {
-          "text": "Claude Monet"
-        },
-        {
-          "text": "René Magritte"
-        },
-        {
-          "text": "Max Ernst"
-        },
-        {
-          "text": "Salvador Dalí"
-        }
-      ],
-      "correct": [
-        3,
-        4,
-        5
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "Georges Seurat"},
+        {"text": "Henri Matisse"},
+        {"text": "Claude Monet"},
+        {"text": "René Magritte", "correct": true},
+        {"text": "Max Ernst", "correct": true},
+        {"text": "Salvador Dalí", "correct": true}
+      ]
     },
     {
       "id": "ap68",
       "text": "Quel peintre autrichien a peint « Le Baiser » aux ors étincelants ?",
+      "seconds": 15,
       "choices": [
-        {
-          "text": "Gustav Klimt"
-        },
-        {
-          "text": "Marc Chagall"
-        },
-        {
-          "text": "Edvard Munch"
-        },
-        {
-          "text": "Egon Schiele"
-        }
-      ],
-      "correct": [
-        0
-      ],
-      "seconds": 15
+        {"text": "Gustav Klimt", "correct": true},
+        {"text": "Marc Chagall"},
+        {"text": "Edvard Munch"},
+        {"text": "Egon Schiele"}
+      ]
     },
     {
       "id": "ap69",
       "text": "Quel peintre a réalisé « Le Sacre de Napoléon » ?",
+      "seconds": 12,
       "choices": [
-        {
-          "text": "Jean-Auguste Ingres"
-        },
-        {
-          "text": "Jacques-Louis David"
-        },
-        {
-          "text": "Eugène Delacroix"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 12
+        {"text": "Jean-Auguste Ingres"},
+        {"text": "Jacques-Louis David", "correct": true},
+        {"text": "Eugène Delacroix"}
+      ]
     },
     {
       "id": "ap70",
       "text": "Lesquelles de ces paires de couleurs sont complémentaires ?",
+      "seconds": 30,
       "choices": [
-        {
-          "text": "Bleu et vert"
-        },
-        {
-          "text": "Jaune et violet"
-        },
-        {
-          "text": "Jaune et orange"
-        },
-        {
-          "text": "Rouge et orange"
-        },
-        {
-          "text": "Bleu et orange"
-        },
-        {
-          "text": "Rouge et vert"
-        }
-      ],
-      "correct": [
-        1,
-        4,
-        5
-      ],
-      "multiple": true,
-      "seconds": 30
+        {"text": "Bleu et vert"},
+        {"text": "Jaune et violet", "correct": true},
+        {"text": "Jaune et orange"},
+        {"text": "Rouge et orange"},
+        {"text": "Bleu et orange", "correct": true},
+        {"text": "Rouge et vert", "correct": true}
+      ]
     },
     {
       "id": "ap71",
       "text": "Quel peintre belge est célèbre pour « Ceci n'est pas une pipe » ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Paul Delvaux"
-        },
-        {
-          "text": "René Magritte"
-        },
-        {
-          "text": "Joan Miró"
-        },
-        {
-          "text": "Yves Tanguy"
-        },
-        {
-          "text": "Salvador Dalí"
-        },
-        {
-          "text": "Max Ernst"
-        }
-      ],
-      "correct": [
-        1
-      ],
-      "seconds": 20
+        {"text": "Paul Delvaux"},
+        {"text": "René Magritte", "correct": true},
+        {"text": "Joan Miró"},
+        {"text": "Yves Tanguy"},
+        {"text": "Salvador Dalí"},
+        {"text": "Max Ernst"}
+      ]
     },
     {
       "id": "ap72",
       "text": "Lesquels de ces matériaux servent aux sculpteurs ?",
+      "seconds": 25,
       "choices": [
-        {
-          "text": "La gouache"
-        },
-        {
-          "text": "L'aquarelle"
-        },
-        {
-          "text": "Le bois"
-        },
-        {
-          "text": "Le bronze"
-        },
-        {
-          "text": "Le marbre"
-        },
-        {
-          "text": "Le fusain"
-        }
-      ],
-      "correct": [
-        2,
-        3,
-        4
-      ],
-      "multiple": true,
-      "seconds": 25
+        {"text": "La gouache"},
+        {"text": "L'aquarelle"},
+        {"text": "Le bois", "correct": true},
+        {"text": "Le bronze", "correct": true},
+        {"text": "Le marbre", "correct": true},
+        {"text": "Le fusain"}
+      ]
     },
     {
       "id": "ap73",
       "text": "Quel peintre a réalisé « Le Bal du moulin de la Galette » ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "Édouard Manet"
-        },
-        {
-          "text": "Camille Pissarro"
-        },
-        {
-          "text": "Edgar Degas"
-        },
-        {
-          "text": "Claude Monet"
-        },
-        {
-          "text": "Paul Cézanne"
-        },
-        {
-          "text": "Auguste Renoir"
-        }
-      ],
-      "correct": [
-        5
-      ],
-      "seconds": 20
+        {"text": "Édouard Manet"},
+        {"text": "Camille Pissarro"},
+        {"text": "Edgar Degas"},
+        {"text": "Claude Monet"},
+        {"text": "Paul Cézanne"},
+        {"text": "Auguste Renoir", "correct": true}
+      ]
     },
     {
       "id": "ap74",
       "text": "Dans la roue traditionnelle du peintre, quelles sont les couleurs primaires ?",
+      "seconds": 30,
       "choices": [
-        {
-          "text": "Bleu"
-        },
-        {
-          "text": "Violet"
-        },
-        {
-          "text": "Rouge"
-        },
-        {
-          "text": "Orange"
-        },
-        {
-          "text": "Vert"
-        },
-        {
-          "text": "Jaune"
-        }
-      ],
-      "correct": [
-        0,
-        2,
-        5
-      ],
-      "multiple": true,
-      "seconds": 30
+        {"text": "Bleu", "correct": true},
+        {"text": "Violet"},
+        {"text": "Rouge", "correct": true},
+        {"text": "Orange"},
+        {"text": "Vert"},
+        {"text": "Jaune", "correct": true}
+      ]
     },
     {
       "id": "ap75",
       "text": "Quel peintre baroque a réalisé « Les Ménines » ?",
+      "seconds": 20,
       "choices": [
-        {
-          "text": "José de Ribera"
-        },
-        {
-          "text": "Le Greco"
-        },
-        {
-          "text": "Francisco de Goya"
-        },
-        {
-          "text": "Bartolomé Murillo"
-        },
-        {
-          "text": "Diego Vélasquez"
-        },
-        {
-          "text": "Francisco de Zurbarán"
-        }
-      ],
-      "correct": [
-        4
-      ],
-      "seconds": 20
+        {"text": "José de Ribera"},
+        {"text": "Le Greco"},
+        {"text": "Francisco de Goya"},
+        {"text": "Bartolomé Murillo"},
+        {"text": "Diego Vélasquez", "correct": true},
+        {"text": "Francisco de Zurbarán"}
+      ]
+    },
+    {
+      "id": "ap76",
+      "text": "Johannes Vermeer est un peintre italien.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai"},
+        {"text": "Faux", "correct": true}
+      ]
+    },
+    {
+      "id": "ap77",
+      "text": "Rembrandt est un peintre français.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai"},
+        {"text": "Faux", "correct": true}
+      ]
+    },
+    {
+      "id": "ap78",
+      "text": "Michel-Ange a sculpté le « David » de Florence.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
+    },
+    {
+      "id": "ap79",
+      "text": "Andy Warhol est une figure majeure du pop art.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai", "correct": true},
+        {"text": "Faux"}
+      ]
+    },
+    {
+      "id": "ap80",
+      "text": "Le Colisée se trouve à Athènes.",
+      "seconds": 10,
+      "choices": [
+        {"text": "Vrai"},
+        {"text": "Faux", "correct": true}
+      ]
+    },
+    {
+      "id": "ap81",
+      "text": "Qui a peint « Le Déjeuner sur l'herbe » (1863) ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Édouard Manet", "correct": true},
+        {"text": "Claude Monet"},
+        {"text": "Gustave Courbet"},
+        {"text": "Edgar Degas"}
+      ]
+    },
+    {
+      "id": "ap82",
+      "text": "Quel peintre est célèbre pour ses danseuses de l'Opéra ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Auguste Renoir"},
+        {"text": "Paul Cézanne"},
+        {"text": "Camille Pissarro"},
+        {"text": "Edgar Degas", "correct": true}
+      ]
+    },
+    {
+      "id": "ap83",
+      "text": "Qui a peint « Le Jardin des délices » ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Pieter Bruegel"},
+        {"text": "Jan van Eyck"},
+        {"text": "Jérôme Bosch", "correct": true},
+        {"text": "Albrecht Dürer"}
+      ]
+    },
+    {
+      "id": "ap84",
+      "text": "Quel peintre a souvent représenté la montagne Sainte-Victoire ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Paul Gauguin"},
+        {"text": "Paul Cézanne", "correct": true},
+        {"text": "Georges Seurat"},
+        {"text": "Henri Matisse"}
+      ]
+    },
+    {
+      "id": "ap85",
+      "text": "Quel peintre est parti vivre à Tahiti ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Paul Gauguin", "correct": true},
+        {"text": "Paul Cézanne"},
+        {"text": "Édouard Manet"},
+        {"text": "Henri Rousseau"}
+      ]
+    },
+    {
+      "id": "ap86",
+      "text": "Qui a peint « Un dimanche après-midi à l'île de la Grande Jatte » ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Paul Signac"},
+        {"text": "Claude Monet"},
+        {"text": "Camille Pissarro"},
+        {"text": "Georges Seurat", "correct": true}
+      ]
+    },
+    {
+      "id": "ap87",
+      "text": "Quel artiste est célèbre pour ses affiches du Moulin Rouge ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Alphonse Mucha"},
+        {"text": "Jules Chéret"},
+        {"text": "Henri de Toulouse-Lautrec", "correct": true},
+        {"text": "Édouard Vuillard"}
+      ]
+    },
+    {
+      "id": "ap88",
+      "text": "Quel peintre russe est un pionnier de l'art abstrait ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Kazimir Malevitch"},
+        {"text": "Vassily Kandinsky", "correct": true},
+        {"text": "Marc Chagall"},
+        {"text": "Ilya Répine"}
+      ]
+    },
+    {
+      "id": "ap89",
+      "text": "Quel architecte a conçu le musée Guggenheim de Bilbao ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Frank Gehry", "correct": true},
+        {"text": "Norman Foster"},
+        {"text": "Renzo Piano"},
+        {"text": "Zaha Hadid"}
+      ]
+    },
+    {
+      "id": "ap90",
+      "text": "Dans quelle ville se trouve le musée du Prado ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Barcelone"},
+        {"text": "Séville"},
+        {"text": "Lisbonne"},
+        {"text": "Madrid", "correct": true}
+      ]
+    },
+    {
+      "id": "ap91",
+      "text": "Comment appelle-t-on la peinture réalisée sur un enduit mural frais ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "La gouache"},
+        {"text": "Le pastel"},
+        {"text": "La fresque", "correct": true},
+        {"text": "Le fusain"}
+      ]
+    },
+    {
+      "id": "ap92",
+      "text": "Quel peintre américain est célèbre pour ses « drippings » ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Mark Rothko"},
+        {"text": "Jackson Pollock", "correct": true},
+        {"text": "Willem de Kooning"},
+        {"text": "Edward Hopper"}
+      ]
+    },
+    {
+      "id": "ap93",
+      "text": "Quel artiste a exposé un urinoir intitulé « Fontaine » en 1917 ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Marcel Duchamp", "correct": true},
+        {"text": "Man Ray"},
+        {"text": "Max Ernst"},
+        {"text": "Jean Arp"}
+      ]
+    },
+    {
+      "id": "ap94",
+      "text": "Quel peintre a traversé une « période bleue » au début du XXe siècle ?",
+      "seconds": 15,
+      "choices": [
+        {"text": "Henri Matisse"},
+        {"text": "Amedeo Modigliani"},
+        {"text": "Marc Chagall"},
+        {"text": "Pablo Picasso", "correct": true}
+      ]
+    },
+    {
+      "id": "ap95",
+      "text": "Lesquels sont des peintres de la Renaissance italienne ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Sandro Botticelli", "correct": true},
+        {"text": "Claude Monet"},
+        {"text": "Francisco de Goya"},
+        {"text": "Titien", "correct": true},
+        {"text": "Salvador Dalí"},
+        {"text": "Raphaël", "correct": true}
+      ]
+    },
+    {
+      "id": "ap96",
+      "text": "Lesquels sont des peintres post-impressionnistes ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Salvador Dalí"},
+        {"text": "Georges Seurat", "correct": true},
+        {"text": "Gustave Courbet"},
+        {"text": "Paul Cézanne", "correct": true},
+        {"text": "Paul Gauguin", "correct": true},
+        {"text": "Andy Warhol"}
+      ]
+    },
+    {
+      "id": "ap97",
+      "text": "Lesquels sont des artistes du pop art ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Auguste Rodin"},
+        {"text": "Claude Monet"},
+        {"text": "Andy Warhol", "correct": true},
+        {"text": "Roy Lichtenstein", "correct": true},
+        {"text": "Claes Oldenburg", "correct": true},
+        {"text": "Sandro Botticelli"}
+      ]
+    },
+    {
+      "id": "ap98",
+      "text": "Lesquels sont des musées ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Les Offices", "correct": true},
+        {"text": "L'Alhambra"},
+        {"text": "Le Prado", "correct": true},
+        {"text": "Le Colisée"},
+        {"text": "L'Ermitage", "correct": true},
+        {"text": "Le Panthéon"}
+      ]
+    },
+    {
+      "id": "ap99",
+      "text": "Lesquels sont des peintres français ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Eugène Delacroix", "correct": true},
+        {"text": "Gustave Courbet", "correct": true},
+        {"text": "Ingres", "correct": true},
+        {"text": "Rubens"},
+        {"text": "Francisco de Goya"},
+        {"text": "Johannes Vermeer"}
+      ]
+    },
+    {
+      "id": "ap100",
+      "text": "Lesquelles sont des œuvres de Picasso ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Les Demoiselles d'Avignon", "correct": true},
+        {"text": "Le Baiser"},
+        {"text": "La Nuit étoilée"},
+        {"text": "Le Rêve", "correct": true},
+        {"text": "Le Cri"},
+        {"text": "Guernica", "correct": true}
+      ]
+    },
+    {
+      "id": "ap101",
+      "text": "Lesquels sont des architectes ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "Le Corbusier", "correct": true},
+        {"text": "Antoni Gaudí", "correct": true},
+        {"text": "Auguste Rodin"},
+        {"text": "Frank Gehry", "correct": true},
+        {"text": "Claude Monet"},
+        {"text": "Salvador Dalí"}
+      ]
+    },
+    {
+      "id": "ap102",
+      "text": "Lesquels sont des outils de sculpteur ?",
+      "seconds": 25,
+      "choices": [
+        {"text": "La palette"},
+        {"text": "Le chevalet"},
+        {"text": "Le pinceau"},
+        {"text": "Le maillet", "correct": true},
+        {"text": "Le ciseau", "correct": true},
+        {"text": "La gouge", "correct": true}
+      ]
     }
   ]
 }

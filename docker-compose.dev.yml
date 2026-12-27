@@ -1,0 +1,44 @@
+# Dev avec rechargement automatique : docker compose -f docker-compose.dev.yml up -d --build  →  http://game.localtest.me
+# Le code du dépôt est monté dans le conteneur : front rechargé à chaud (Vite), serveur relancé à chaque modification (tsx watch).
+# Pas de rebuild nécessaire, sauf si package.json / pnpm-lock.yaml changent (alors : --build).
+# Après un changement dans packages/games/*/content : corepack pnpm --filter @salon/game-<jeu> gen:themes (fichier généré, lu par le watch).
+services:
+  traefik:
+    image: traefik:v3.6
+    restart: unless-stopped
+    command:
+      - --providers.docker=true
+      - --providers.docker.exposedbydefault=false
+      - --entrypoints.web.address=:80
+      - --api.dashboard=false
+    ports: ["80:80"]
+    volumes: ["/var/run/docker.sock:/var/run/docker.sock:ro"]
+
+  dev:
+    build: { context: ., target: dev, args: { INSTALL_YTDLP: "1" } }
+    restart: unless-stopped
+    environment:
+      DATA_DIR: /data
+      SALON_DEV_AUDIO: "1"
+      SALON_PREFETCH: "1" # télécharge les morceaux des thèmes en arrière-plan (jamais deux fois le même)
+      CHOKIDAR_USEPOLLING: "1" # fiable sur les montages Docker/WSL
+    volumes:
+      - .:/app
+      # les node_modules du conteneur ne doivent pas être écrasés par ceux de l'hôte
+      - /app/node_modules
+      - /app/apps/server/node_modules
+      - /app/apps/web/node_modules
+      - /app/packages/core/node_modules
+      - /app/packages/games/quiz/node_modules
+      - /app/packages/games/blindtest/node_modules
+      - /app/packages/games/whoismost/node_modules
+      - /app/packages/games/uyw/node_modules
+      - /app/packages/games/demo/node_modules
+      - salon-data:/data
+    labels:
+      - traefik.enable=true
+      - traefik.http.routers.salon.rule=Host(`game.localtest.me`)
+      - traefik.http.routers.salon.entrypoints=web
+      - traefik.http.services.salon.loadbalancer.server.port=5173
+volumes:
+  salon-data:

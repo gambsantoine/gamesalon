@@ -13,24 +13,29 @@ Le navigateur ne reçoit que `themes.meta.generated.ts` (nom, emoji, catégorie,
 
 ## Format
 
+Un fichier = un ou plusieurs thèmes (un fichier par thème : `disney.json`, `films.json`…). Tout est en objets, chaque morceau se lit d'un coup d'œil :
+
 ```json
 {
+  "$schema": "../schema.json",
   "themes": [
     {
-      "theme": "Disney",                 // nom ; l'identifiant en est déduit (« disney »)
-      "emoji": "🏰", "hue": 215,         // optionnels (🎵 et une teinte automatique sinon)
-      "categorie": "Films & séries",     // optionnel : rangement des thèmes
-      "question": "De quel film vient ce morceau ?",   // optionnel : question par défaut de la 2e information
+      "theme": "Disney",                  // nom ; l'identifiant en est déduit (« disney »)
+      "emoji": "🏰", "hue": 215,          // optionnels (🎵 et une teinte automatique sinon)
+      "categorie": "Films & séries",      // optionnel : rangement des thèmes
+      "question": "De quel film vient ce morceau ?",   // optionnel : question par défaut de l'information
       "musiques": [
         {
           "titre": "Hakuna Matata",
-          "film": "Le Roi Lion",         // 2e information, nom libre : film, dessin_anime, serie, jeu, album, artiste, groupe…
-          "youtube": "https://youtu.be/D6h-RxIP7wM",
-          "debut": "0:20", "duree": 20, "refrain": "0:52",
-          "demande": "info",
-          "question": "Dans quel film chante-t-on Hakuna Matata ?",
-          "reponse": "Le Roi Lion",
-          "fausses": ["Tarzan", "Mulan", "Aladdin"]
+          "info":   { "type": "film", "valeur": "Le Roi Lion" },
+          "source": { "youtube": "https://youtu.be/D6h-RxIP7wM" },
+          "ecoute": { "debut": "0:20", "duree": 20, "refrain": "0:52" },
+          "question": {
+            "demande": "info",
+            "texte": "Dans quel film chante-t-on Hakuna Matata ?",
+            "reponse": "Le Roi Lion",
+            "fausses": ["Tarzan", "Mulan", "Aladdin"]
+          }
         }
       ]
     }
@@ -38,20 +43,17 @@ Le navigateur ne reçoit que `themes.meta.generated.ts` (nom, emoji, catégorie,
 }
 ```
 
-| Champ du morceau | Obligatoire | Rôle |
+| Objet du morceau | Obligatoire | Contenu |
 |---|---|---|
 | `titre` | oui | titre, affiché à la révélation |
-| 2e information (`film`, `serie`, `artiste`…) | non, mais conseillée | l'autre réponse possible (30 caractères max) ; la première clé qui n'est pas dans ce tableau |
-| **source** : `youtube` ou `itunes` ou `url` ou `fichier` | oui, **une seule** | `youtube` : lien ou identifiant de 11 caractères · `itunes` : recherche « titre artiste » (extrait de 30 s) · `url` : adresse https d'un fichier audio · `fichier` : fichier du dossier des musiques (.mp3, .m4a, .ogg) |
-| `debut` | non | début de l'écoute : `20`, `"0:20"`, `"0:01:05"` (15 s par défaut pour YouTube, 0 sinon) |
-| `duree` | non | durée de l'écoute et du chrono, 5 à 30 s (15 par défaut) |
-| `refrain` | non | position du refrain : l'hôte a le bouton **Aller au refrain** |
-| `demande` | non | `"titre"` ou `"info"` : ce que la question demande (alterné automatiquement sinon) |
-| `question` | non | texte exact de la question (80 caractères max) |
-| `reponse` | non | bonne réponse affichée (titre ou 2e information par défaut, 30 caractères max) |
-| `fausses` | non | mauvaises réponses écrites à la main ; complétées au hasard avec les autres morceaux du thème s'il en manque pour arriver à 3 |
+| `info` | non, mais conseillée | l'autre réponse possible : `{ "type": "film", "valeur": "…" }` (`type` : film, dessin_anime, serie, jeu, album, artiste, groupe… ; `valeur` 30 caractères max) |
+| `source` | oui, **une seule clé** | `youtube` : lien ou identifiant de 11 caractères · `itunes` : recherche « titre artiste » (extrait de 30 s) · `url` : adresse https d'un fichier audio · `fichier` : fichier du dossier des musiques (.mp3, .m4a, .ogg) |
+| `ecoute` | non | `debut` (`20`, `"0:20"`, `"0:01:05"` ; 15 s par défaut pour YouTube, 0 sinon) · `duree` (5 à 30 s, 15 par défaut) · `refrain` (position du refrain : bouton **Aller au refrain** de l'hôte) |
+| `question` | non | `demande` (`"titre"` ou `"info"`, alterné automatiquement sinon) · `texte` (80 caractères max) · `reponse` (bonne réponse affichée, 30 max) · `fausses` (mauvaises réponses écrites à la main, complétées au hasard avec les autres morceaux du thème) |
 
-Les mauvaises réponses non écrites sont tirées des autres morceaux du thème (au moins 4 morceaux). Un titre qui revient plusieurs fois (« Générique ») n'est jamais demandé : on demande l'autre information. Les morceaux inutilisables sont signalés à la génération.
+Une clé inconnue (faute de frappe) fait échouer la génération avec le morceau concerné. Pour ajouter une notion plus tard, on ajoute un objet ou une clé : les anciens morceaux restent valables.
+
+Les mauvaises réponses non écrites sont tirées des autres morceaux du thème (au moins 4 morceaux). Un titre qui revient plusieurs fois (« Générique ») n'est jamais demandé : on demande l'information. Les morceaux inutilisables sont signalés à la génération.
 
 ## Où est la musique ? (YouTube)
 

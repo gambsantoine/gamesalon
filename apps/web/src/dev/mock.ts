@@ -7,7 +7,7 @@ import type { BlindViewData } from "../pages/BlindTestView";
 /**
  * Données simulées pour /dev : fabrique une RoomView complète (lobby, quiz, blind test, résultats) sans serveur.
  * Tout est déterminé par la graine (`seed`) : la même graine redonne exactement le même écran, une nouvelle graine change
- * la question, les choix, les joueurs, les scores. Le mode de texte pousse les limites (textes longs, pseudos de 16 caractères,
+ * la question, les choix, les joueurs, les scores. Le mode de texte pousse les limites (textes longs, pseudos de 15 caractères,
  * scores à 5 chiffres, 24 joueurs…) pour éprouver les mises en page.
  */
 export type Scenario =
@@ -82,7 +82,7 @@ function makePlayers(r: () => number, n: number, mode: TextMode, bigScores: bool
   const names = mode === "normal" ? NAMES : [...LONG_NAMES, ...NAMES];
   return Array.from({ length: n }, (_, i) => ({
     playerId: `p${i}`,
-    pseudo: mode === "max" && i < 4 ? "M".repeat(16) : trunc(names[(i + Math.floor(r() * 5)) % names.length]!, 16),
+    pseudo: mode === "max" && i < 4 ? "M".repeat(15) : trunc(names[(i + Math.floor(r() * 5)) % names.length]!, 15),
     avatar: AVATARS[Math.floor(r() * AVATARS.length)]!.id,
     score: Math.floor((bigScores ? 20000 : 3000) * r() ** 1.5) + (mode === "max" && i === 0 ? 99999 : 0),
     present: r() > 0.1,
