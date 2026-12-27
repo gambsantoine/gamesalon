@@ -25,9 +25,6 @@ a { color: inherit; }
 :focus-visible { outline: 3px solid #C6FF3D; outline-offset: 2px; }
 
 /* Boutons « pilule » avec ombre portée */
-.btn-lime { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 44px; border-radius: 999px; background: #C6FF3D; color: #0F0B24; font-family: "Bricolage Grotesque", system-ui, sans-serif; font-weight: 800; box-shadow: 0 4px 0 #7FA600; cursor: pointer; border: 0; }
-.btn-lime:active { transform: translateY(2px); box-shadow: 0 2px 0 #7FA600; }
-.btn-lime:disabled { opacity: .4; cursor: not-allowed; }
 .btn-ghost { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 44px; border-radius: 999px; border: 2px solid #5B4FA8; background: transparent; color: #F6F3FF; font-weight: 700; cursor: pointer; }
 .btn-ghost:hover { background: #271E5E; }
 .btn-ghost:disabled { opacity: .4; }
@@ -46,29 +43,8 @@ a { color: inherit; }
 @keyframes pop-in { 0% { transform: scale(.6); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
 .emoji-float { animation: float-up 3s ease-out forwards; }
 .pop-in { animation: pop-in .25s ease-out both; }
-@media (prefers-reduced-motion: reduce) { .emoji-float { animation: none; opacity: 1; } .pop-in { animation: none; } .btn-lime:active { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .emoji-float { animation: none; opacity: 1; } .pop-in { animation: none; } }
 
-/* Unité fluide « maquette » : 1u = 1 px d'une maquette 1280×720, mise à l'échelle sur l'écran réel (sans cadre fixe ni bandes). */
-:root { --u: min(.078125vw, .1388889vh); --au: 1px; }
-/* Téléphone : unité fluide (≈ 1 px à 390×844, taille des maquettes Tel*), bornée .82–1,3 px ; la hauteur plafonne l'échelle (paysage). Le rem suit : tout le Tailwind s'adapte à l'écran réel. */
-@media (max-width: 767px), (max-height: 420px) { :root { --u: clamp(.82px, min(.2564vw, .1185vh), 1.3px); --au: var(--u); } html { font-size: calc(16 * var(--u)); } }
-/* Host / Distanciel : maquettes 1440×900 (la TV reste sur 1280×720). */
-/* Au-delà de 1440×900 l'échelle croît un peu moins vite que l'écran (×1,16 à 1920×1080, comme la planche Fhd) ; en dessous elle reste proportionnelle. */
-.u-host { --u: min(min(.0694444vw, .1111111vh), calc(.18px + .82 * min(.0694444vw, .1111111vh))); }
-@media (max-width: 767px), (max-height: 420px) { .u-host { --u: clamp(.82px, min(.2564vw, .1185vh), 1.3px); } }
-.d-danger { display: inline-flex; align-items: center; justify-content: center; height: max(44px, calc(46 * var(--u))); box-sizing: border-box; padding: 0 calc(26 * var(--u)); border: 0; border-radius: 999px; background: #FF5C9D; color: #0F0B24; font-family: "Bricolage Grotesque", system-ui, sans-serif; font-size: max(16px, calc(18 * var(--u))); font-weight: 800; cursor: pointer; }
-.d-danger:disabled { opacity: .5; }
-.d-lime, .d-ghost, .d-pinkline { display: inline-flex; align-items: center; justify-content: center; gap: calc(8 * var(--u)); height: max(44px, calc(46 * var(--u))); box-sizing: border-box; border-radius: 999px; white-space: nowrap; cursor: pointer; }
-.d-lime { padding: 0 calc(26 * var(--u)); border: 0; background: #C6FF3D; color: #0F0B24; font-family: "Bricolage Grotesque", system-ui, sans-serif; font-size: max(16px, calc(19 * var(--u))); font-weight: 800; box-shadow: 0 calc(4 * var(--u)) 0 #7FA600; }
-.d-lime:disabled { opacity: .4; }
-.d-ghost { padding: 0 calc(22 * var(--u)); border: 2px solid #5B4FA8; background: transparent; color: #F6F3FF; font-size: max(15px, calc(16 * var(--u))); font-weight: 700; }
-.d-pinkline { padding: 0 calc(22 * var(--u)); border: 2px solid #FF8FB8; background: transparent; color: #FF8FB8; font-size: max(15px, calc(16 * var(--u))); font-weight: 700; }
-.d-icon { display: inline-flex; align-items: center; justify-content: center; flex: none; width: max(44px, calc(46 * var(--u))); height: max(44px, calc(46 * var(--u))); border-radius: 50%; border: 0; background: #271E5E; color: #F6F3FF; cursor: pointer; }
-/* Ordinateur / tablette : verrouiller et quitter la room dans le coin haut droit (rang 1 = tout à droite). */
-.corner { position: fixed; top: max(12px, calc(14 * var(--u))); z-index: 20; display: inline-flex; }
-.corner-1 { right: max(12px, calc(20 * var(--u))); }
-.corner-2 { right: calc(max(12px, calc(20 * var(--u))) + max(44px, calc(46 * var(--u))) + 10px); }
-.d-icon svg { width: calc(26 * var(--u)); height: calc(26 * var(--u)); min-width: 20px; min-height: 20px; }
 /* Focus visible sur un champ enveloppé (recherche de thème) et sur les fenêtres ; barres de progression sans animation si demandé. */
 .search-wrap:focus-within { outline: 3px solid #C6FF3D; outline-offset: 2px; }
 [role="dialog"]:focus, [role="alertdialog"]:focus { outline: none; }

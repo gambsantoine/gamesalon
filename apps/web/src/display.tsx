@@ -22,26 +22,6 @@ import { WhoSetup, whoStatus } from "./pages/WhoIsMostView";
 import { uywStatus } from "./pages/UywView";
 import { undercoverStatus } from "./pages/UndercoverView";
 
-/**
- * Grand écran (TV, Host, Distanciel sur ordinateur/tablette) : mise en page des maquettes exprimée en « u ».
- *  - TV : maquettes 1280×720 → `--u` de index.css (min(vw/1280, vh/720)).
- *  - Host / Distanciel : maquettes 1440×900 → classe `.u-host` (min(vw/1440, vh/900)).
- * L'écran se remplit en entier (flex) : pas de cadre fixe ni de bandes.
- */
-export const u = (n: number) => `calc(${n} * var(--u))`;
-/** Taille de police en u, avec un plancher lisible quand la fenêtre est petite. */
-export const fz = (n: number) => `max(${n <= 20 ? 12 : n <= 30 ? 15 : n <= 50 ? 20 : 26}px, ${u(n)})`;
-/** `true` sous un écran TV (maquettes 1280×720), `false` pour Host / Distanciel (maquettes 1440×900). */
-export const ScaleCtx = createContext(false);
-export const useTv = () => useContext(ScaleCtx);
-/** Valeur de `--u` en pixels (pour les calculs d'ajustement), identique à celle de la feuille de style. */
-function unitPx(tv: boolean): number {
-  // Téléphone : même formule que `--u` dans index.css (clamp(.82px, min(.2564vw, .1185vh), 1.3px)).
-  if (innerWidth < 768 || innerHeight <= 420) return Math.min(1.3, Math.max(0.82, Math.min(innerWidth * 0.002564, innerHeight * 0.001185)));
-  const s = Math.min(innerWidth / (tv ? 1280 : 1440), innerHeight / (tv ? 720 : 900));
-  return Math.max(0.3, tv ? s : Math.min(s, 0.18 + 0.82 * s));
-}
-
 /** Noms affichables des jeux ; un jeu inconnu s'affiche par son identifiant. */
 const GAME_LABELS: Record<string, string> = { demo: "Démo buzz", quiz: "Quiz", blindtest: "Blind test", whoismost: "Le Grand Vote", uyw: "Use Your Words", undercover: "Undercover" };
 export const gameLabel = (id: string) => GAME_LABELS[id] ?? id;
@@ -280,9 +260,8 @@ export function StageRoom({ view, status, corners, children }: { view: RoomView;
   const bphase = blind ? (view.game?.view as { phase?: string } | undefined)?.phase : undefined;
   const tvQuizPlaying = tv && view.phase === "playing" && (view.game?.id === "uyw" || view.game?.id === "undercover" || view.game?.id === "whoismost" || (quiz && !!g) || (blind && bphase !== "reveal")); // TvJeu / TvBtEcoute : pas de barre du bas
   return (
-    <ScaleCtx.Provider value={tv}>
-      {/* .u-host / ScaleCtx : provisoires, tant que des écrans de la salle (liste, choix du jeu) utilisent encore u()/fz() */}
-      <main className={`sh-room${tv ? "" : " u-host"}`} style={{ ["--sh-corners" as string]: cornerCount(view) }}>
+    <>
+      <main className="sh-room" style={{ ["--sh-corners" as string]: cornerCount(view) }}>
         {corners && <div className="sh-corners">{corners}</div>}
         {status !== "open" && <p role="status" className="sh-offline">{t.reconnecting}</p>}
         {(quiz || blind || view.game?.id === "uyw" || view.game?.id === "whoismost") && <SoundDriver view={view} />}
@@ -293,6 +272,6 @@ export function StageRoom({ view, status, corners, children }: { view: RoomView;
         <p role="status" aria-live="polite" className="sr-only">{tvQuizPlaying && quiz && g && g.phase === "intro" ? `${tq.question} ${g.index + 1}/${g.total} : ${g.question.text}` : tvQuizPlaying && quiz ? quizStatus(view) : tvQuizPlaying ? blindStatus(view) : left}</p>
         {!tvQuizPlaying && <Bar view={view} left={left} note={tv && view.phase === "results" ? "L’hôte revient au lobby depuis son écran" : undefined}>{children}</Bar>}
       </main>
-    </ScaleCtx.Provider>
+    </>
   );
 }

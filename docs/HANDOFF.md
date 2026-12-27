@@ -37,10 +37,10 @@ Ordre de lecture : fichier local `<DATA_DIR>/music/<id>.m4a` → flux direct yt-
 - Blind test : YouTube bloque le client par défaut (« not a bot ») → clients `default,web_embedded,web_music`, format 18 en secours, puis extrait iTunes ; le chrono attend que le son soit prêt (`waitAudio` / évènement `ready`).
 - Hôte-joueur : `view` reçoit le rôle « host » (pas « player ») ; tester `role !== "display" && players.includes(playerId)` dans tout nouveau jeu.
 - `uyw` : présentation du jeu (15 s) puis annonce de chaque manche (phase `intro`). Menu hôte du téléphone complété (`uyw`, `whoismost`). Sons : style « Plateau TV » (autres styles et fond de suspense sur `/dev/sons`).
-- TV `uyw` / `whoismost` : cadre commun `apps/web/src/Stage.tsx`. Spicy : vote pour soi autorisé. QR code agrandi.
+- TV `uyw` / `whoismost` : cadre commun `Screen` (`apps/web/src/ds/`). Spicy : vote pour soi autorisé. QR code agrandi.
 
 ## Points d'attention techniques
-- Layout par taille d'appareil : `WIDE_QUERY = "(min-width: 768px) and (min-height: 421px)"` ; téléphone = unité fluide `--u` ; grand écran = helpers `u(n)`/`fz(n)` de `display.tsx`.
+- Design system : `apps/web/src/ds/` (règles dans `docs/design-system.md`). Deux dispositions seulement, `phone` (portrait, <768 px) et `wide` (`useLayout()`), une unité `--s` ; le rôle décide du contenu, la disposition de la forme. Paysage téléphone = écran « Tourne ton téléphone ». Contrôle : `corepack pnpm visual:check` (783 écrans, doit rester à 0 échec).
 - Un jeu = `GameModule` pur (`packages/core/src/game.ts`) : `initialState/start/resume/reduce/view/isFinished/scores` ; la `view` ne doit jamais fuiter ce que le rôle n'a pas le droit de voir ; ne pas appeler `ctx.random` deux fois pour un même changement d'état.
 - Enregistrer un jeu : `apps/server/src/server.ts`, dépendances `apps/server|web/package.json`, `GameView.tsx`, `display.tsx` (`GAME_LABELS`, barre d'état), `room-ui.tsx` (HostWizard, WideWizard, contrôles hôte), `PhoneHost.tsx` (tuiles), `i18n.ts`.
 - Captures : Playwright dans le scratchpad de session (`$S/dev.mjs`, `LD_LIBRARY_PATH=$S/root/usr/lib/x86_64-linux-gnu`) ; ils sont dans `/tmp/claude-1000/s/447540243147/scratchpad/` et peuvent avoir disparu ; serveur visuel local `bash scripts/visual/serve.sh --nobuild` après `corepack pnpm --filter @salon/web build`.
