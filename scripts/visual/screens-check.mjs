@@ -31,19 +31,23 @@ const SIZES_BY_ROLE = {
   phonehost: ["320x568", "390x844"], // l'hôte sur son téléphone (salon) : PhoneHost.tsx
 };
 // L'hôte téléphone ne parcourt que les écrans où il diffère d'un joueur (le reste est déjà couvert par `player`).
-const PHONEHOST_ONLY = ["lobby", "lobby-full", "lobby-who", "results", "quiz-question", "quiz-reveal", "blind-summary", "who-vote", "uc-roles"];
+const PHONEHOST_ONLY = ["lobby", "lobby-full", "lobby-who", "results", "quiz-question", "quiz-reveal", "blind-summary", "who-vote", "uc-roles", "ww-deal", "ww-night-wolves", "ww-vote", "ww-pick-game", "ww-pick-cards", "ww-pick-cards-error", "ww-pick-settings", "ww-pick-recap"];
 const withPages = arg("pages", "on") !== "off";
 const roles = String(arg("roles", "tv,host,player,distance,phonehost")).split(",");
 const sizeFilter = arg("sizes", null)?.split(",");
 
-const ids = [...new Set(["mock.ts", "mock-party.ts"].flatMap((f) => [...readFileSync(resolve(SRC, f), "utf8").matchAll(/\{ id: "([a-z0-9-]+)", label:/g)].map((m) => m[1])))]
+const ids = [...new Set(["mock.ts", "mock-party.ts", "mock-ww.ts", "mock-ww-pick.ts"].flatMap((f) => [...readFileSync(resolve(SRC, f), "utf8").matchAll(/\{ id: "([a-z0-9-]+)", label:/g)].map((m) => m[1])))]
   .filter((id) => !["tv", "host", "player", "distance", "normal", "long", "max"].includes(id) && id.includes(only));
 
 const cases = [];
+// Loup-Garou : écran partagé obligatoire (pas de distanciel), 6 / 12 / 20 joueurs (6 et 20 seulement sur téléphone).
+const WW_N = { tv: [6, 12, 20], host: [6, 12, 20], player: [6, 20], phonehost: [12] };
 for (const sc of ids) for (const role of roles) for (const sz of SIZES_BY_ROLE[role]) {
   if (role === "phonehost" && !PHONEHOST_ONLY.includes(sc)) continue;
   if (sizeFilter && !sizeFilter.includes(sz)) continue;
-  for (const text of texts) cases.push({ sc, role, sz, text });
+  const ww = sc.startsWith("ww-");
+  if (ww && role === "distance") continue;
+  for (const text of texts) for (const n of ww ? WW_N[role] : [0]) cases.push({ sc, role, sz, text, n });
 }
 
 // Pages d'entrée : profil = pseudo de 15 « M » ; `scroll` = la page peut défiler (accueil) ; `install` = bannière « Installer l'app » ;
@@ -138,7 +142,7 @@ async function worker() {
     if (!ctx) { ctx = await browser.newContext({ viewport: { width: w, height: h }, ...(phone ? { hasTouch: true, isMobile: true } : {}) }); byViewport.set(c.sz, ctx); }
     const page = await ctx.newPage();
     const pg = c.page;
-    const url = pg ? `${BASE}${pg.path}` : `${BASE}/dev/screen?scenario=${c.sc}&role=${c.role}&text=${c.text}&seed=3`;
+    const url = pg ? `${BASE}${pg.path}` : `${BASE}/dev/screen?scenario=${c.sc}&role=${c.role}&text=${c.text}&seed=3${c.n ? `&n=${c.n}` : ""}`;
     let issues;
     try {
       if (pg) await page.addInitScript((p) => { localStorage.clear(); if (p) localStorage.setItem("profile", p); }, pg.profile ? PROFILE_MAX : null);
@@ -176,7 +180,7 @@ await browser.close();
 
 results.sort((a, b) => a.sc.localeCompare(b.sc) || a.role.localeCompare(b.role) || a.sz.localeCompare(b.sz));
 const bad = results.filter((r) => r.issues.length);
-for (const r of results) console.log(`${r.issues.length ? "✘" : "✔"} ${(r.flow ? r.flow.id : r.sc).padEnd(20)} ${r.role.padEnd(8)} ${r.sz.padEnd(9)} ${r.text.padEnd(6)} ${r.issues.join(" | ")}`);
+for (const r of results) console.log(`${r.issues.length ? "✘" : "✔"} ${(r.flow ? r.flow.id : r.sc).padEnd(20)} ${r.role.padEnd(8)} ${r.sz.padEnd(9)} ${r.text.padEnd(6)} ${String(r.n || "").padEnd(3)} ${r.issues.join(" | ")}`);
 writeFileSync(`${OUT}/screens-check.json`, JSON.stringify(results, null, 1));
 const kinds = {};
 for (const r of bad) for (const i of r.issues) { const k = i.split(":")[0].replace(/\(.*\)/, ""); kinds[k] = (kinds[k] ?? 0) + 1; }

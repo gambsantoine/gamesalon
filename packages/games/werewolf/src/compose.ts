@@ -84,7 +84,8 @@ export function parseOptions(raw: unknown, n: number): WwOptions {
     return o[k] as boolean;
   };
   if (o.pace !== undefined && !PACES.includes(o.pace as Pace)) throw new RoomError("bad_message", "Rythme invalide.");
+  if (o.decoyPenalty !== undefined && o.decoyPenalty !== "block" && o.decoyPenalty !== "none") throw new RoomError("bad_message", "Pénalité des leurres invalide.");
   const check = validateComposition(o.composition === undefined ? suggestComposition(n) : o.composition, n);
   if (!check.ok) throw new RoomError("bad_message", check.errors.join(" "));
-  return { composition: check.composition, revealDead: bool("revealDead", true), pace: (o.pace as Pace | undefined) ?? "normal", voice: bool("voice", true), music: bool("music", true) };
+  return { composition: check.composition, revealDead: bool("revealDead", true), pace: (o.pace as Pace | undefined) ?? "normal", voice: bool("voice", true), music: bool("music", true), decoyPenalty: (o.decoyPenalty as "block" | "none" | undefined) ?? "block" };
 }

@@ -34,6 +34,8 @@ export interface WwOptions {
   pace: Pace;
   voice: boolean;
   music: boolean;
+  /** Loup Bavard / Lettré : un leurre qui échoue voit son pouvoir bloqué la nuit suivante (défaut) ou rien. */
+  decoyPenalty?: "block" | "none";
 }
 
 // ── Phases ───────────────────────────────────────────────────────────────────

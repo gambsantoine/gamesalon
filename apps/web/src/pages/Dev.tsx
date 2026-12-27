@@ -55,7 +55,7 @@ export function DevGate({ children, fallback }: { children: ReactNode; fallback:
 const GROUPS: [string, (id: string) => boolean][] = [
   ["Lobby et choix", (id) => id.startsWith("lobby") || id.startsWith("choosing") || id === "results"], ["Quiz", (id) => id.startsWith("quiz")],
   ["Blind test", (id) => id.startsWith("blind")], ["Le Grand Vote", (id) => id.startsWith("who-")],
-  ["Use Your Words", (id) => id.startsWith("uyw-")], ["Undercover", (id) => id.startsWith("uc-")],
+  ["Use Your Words", (id) => id.startsWith("uyw-")], ["Undercover", (id) => id.startsWith("uc-")], ["Loup-Garou (?n=6|12|20)", (id) => id.startsWith("ww-")],
 ];
 
 /** Tous les liens de test au même endroit : outils, puis chaque écran de chaque jeu en plein écran, par rôle. */

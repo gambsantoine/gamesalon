@@ -19,6 +19,9 @@ import { UywHostControls } from "./pages/UywView";
 import { UndercoverHostControls } from "./pages/UndercoverView";
 import { BlindHostControls, BlindSetup, blindThemeCount, blindThemeLabel, useBlindOptions } from "./pages/BlindTestView";
 import { t, tb, tw } from "./i18n";
+import { WW_STEP_VIEW, WwCards, WwCardsTools, WwRecap, WwSettings, WwTotal, wwCardsNote, wwDev, wwFlat, useWwOptions } from "./ds/ww-pick";
+import { checkPick } from "./ww/pick-logic";
+import { twp } from "./ww/pick-text";
 
 export { gameLabel };
 const fmt = (s: string, game: string) => s.replace("{game}", gameLabel(game));
@@ -110,15 +113,18 @@ export function ReactionsMenu({ down }: { down?: boolean }) {
 
 /** Assistant de l'hôte (fenêtre sur grand écran, plein écran sur téléphone) : jeu → thème / playlist / mode → récapitulatif (quiz, blind test). */
 function WideWizard({ view, quiz, onClose }: { view: RoomView; quiz: ReturnType<typeof useQuizOptions>; onClose: () => void }) {
-  const [step, setStep] = useState<1 | 2 | 3>(1);
+  const dev = wwDev(view);
+  const [step, setStep] = useState<1 | 2 | 3 | 4>(dev?.step ?? 1);
   const [pick, setPick] = useState(view.selectedGame ? view.selectedGame : "quiz");
   const box = useDialog<HTMLElement>(onClose);
   const blind = useBlindOptions();
   const who = useWhoOptions();
+  const isWw = pick === "werewolf";
+  const wwo = useWwOptions(view.players.length + (view.mode === "host" ? 1 : 0), dev?.o);
   const isBlind = pick === "blindtest", isWho = pick === "whoismost", isUyw = pick === "uyw", isQuiz = pick === "quiz";
   const groupSize = view.players.length + (view.mode === "host" ? 1 : 0); // dans ces jeux, l'hôte joue aussi
-  const skipClear = useChoosing(step === 1 ? "game" : step === 3 || isWho ? "settings" : "theme", isBlind ? `bt:${blind.themeId}` : quiz.themeId); // l'écran principal suit l'assistant
-  useDraftSync(pick, isQuiz ? quiz.options : isBlind ? blind.options : isWho ? who.options : {});
+  const skipClear = useChoosing(step === 1 ? "game" : isWw ? (step === 2 ? "theme" : "settings") : step === 3 || isWho ? "settings" : "theme", isBlind ? `bt:${blind.themeId}` : quiz.themeId); // l'écran principal suit l'assistant
+  useDraftSync(pick, isWw ? wwFlat(wwo.o, WW_STEP_VIEW[Math.max(0, step - 2)]!) : isQuiz ? quiz.options : isBlind ? blind.options : isWho ? who.options : {});
   const first = useRef(true);
   useEffect(() => {
     if (first.current) { first.current = false; box.current?.querySelector<HTMLElement>('[aria-checked="true"]')?.focus(); return; } // pas sur « Fermer » à l'ouverture
@@ -127,7 +133,7 @@ function WideWizard({ view, quiz, onClose }: { view: RoomView; quiz: ReturnType<
   const launch = () => {
     skipClear.current = true; // le noyau remet `choosing` à zéro au lancement
     conn.send({ t: "host.select", game: pick });
-    conn.send({ t: "host.start", game: pick, options: isQuiz ? quiz.options : isBlind ? blind.options : isWho ? who.options : { rounds: 3 } });
+    conn.send({ t: "host.start", game: pick, options: isWw ? wwo.o : isQuiz ? quiz.options : isBlind ? blind.options : isWho ? who.options : { rounds: 3 } });
     onClose();
   };
   const theme = THEMES.find((th) => th.id === quiz.themeId);
@@ -135,19 +141,29 @@ function WideWizard({ view, quiz, onClose }: { view: RoomView; quiz: ReturnType<
   const themeCount = isBlind ? blindThemeCount(blind.themeId) : theme ? theme.questions.length : THEMES.reduce((n, th) => n + th.questions.length, 0);
   const themeEmoji = isBlind ? (BLIND_THEMES.find((th) => th.id === blind.themeId)?.emoji ?? "🎲") : theme?.emoji ?? "🎲";
   const unit = isBlind ? "morceau" : "question";
-  const steps = isQuiz ? ["Jeu", "Thème", "Réglages"] : isBlind ? ["Jeu", "Playlist"] : isWho ? ["Jeu", "Mode"] : ["Jeu"];
-  const lobbyBlocked = (isUyw && (groupSize < 3 || groupSize > 10)) || (pick === "undercover" && (groupSize < 3 || groupSize > 12));
-  const title = step === 1 ? "Choisis un jeu" : step === 3 ? (isBlind ? tb.settings : "Quiz : réglages") : isWho ? tw.chooseMode : isBlind ? "Blind test : choisis une playlist" : "Quiz : choisis un thème";
-  const next = step === 1
+  const steps = isWw ? twp.steps : isQuiz ? ["Jeu", "Thème", "Réglages"] : isBlind ? ["Jeu", "Playlist"] : isWho ? ["Jeu", "Mode"] : ["Jeu"];
+  const wwCheck = checkPick(wwo.o.composition, groupSize);
+  const lobbyBlocked = (isWw && groupSize < 6) || (isUyw && (groupSize < 3 || groupSize > 10)) || (pick === "undercover" && (groupSize < 3 || groupSize > 12));
+  const title = isWw && step > 1 ? [twp.cardsTitle, twp.settingsTitle, twp.recapTitle][step - 2]! : step === 1 ? "Choisis un jeu" : step === 3 ? (isBlind ? tb.settings : "Quiz : réglages") : isWho ? tw.chooseMode : isBlind ? "Blind test : choisis une playlist" : "Quiz : choisis un thème";
+  const wwNext = step === 4
+    ? <Button className="ww-launch" onClick={launch}>{twp.launch}</Button>
+    : <Button disabled={step === 1 ? lobbyBlocked : step === 2 && !wwCheck.ok} onClick={() => setStep((step + 1) as 2 | 3 | 4)}>{[twp.next.cards, twp.next.settings, twp.next.recap][step - 1]}</Button>;
+  const next = isWw ? wwNext : step === 1
     ? <Button disabled={!pick || lobbyBlocked} onClick={() => (isQuiz || isBlind || isWho ? setStep(2) : launch())}>{isQuiz || isBlind || isWho ? `Sélectionner ${gameLabel(pick)}` : `Lancer ${gameLabel(pick)} ›`}</Button>
     : step === 2
       ? <Button disabled={isWho && groupSize < 3} onClick={() => (isBlind || isWho ? launch() : setStep(3))}>{isBlind ? `${tb.launch} ›` : isWho ? `${tw.launch} ›` : `Sélectionner ${themeName} ›`}</Button>
       : <Button onClick={launch}>{isBlind ? `${tb.launch} ›` : "Lancer le quiz ›"}</Button>;
   return (
-    <Wizard boxRef={box} steps={steps} now={step - 1} title={title} onClose={onClose} onBack={step === 1 ? onClose : () => setStep((step - 1) as 1 | 2)} next={next}>
+    <Wizard boxRef={box} steps={steps} now={step - 1} title={title} onClose={onClose} onBack={step === 1 ? onClose : () => setStep((step - 1) as 1 | 2 | 3)} next={next}
+      skin={isWw ? "ww" : undefined} aside={isWw && step === 2 ? <><WwCardsTools o={wwo.o} set={wwo.set} n={groupSize} /><WwTotal c={wwCheck} n={groupSize} /></> : undefined}
+      note={isWw ? (step === 1 ? (groupSize < 6 ? twp.tooFew(groupSize) : twp.playersIn(groupSize)) : step === 2 ? wwCardsNote(wwCheck, groupSize) : step === 3 ? twp.settingsNote : twp.recapNote) : undefined}>
       {step === 1 && <Games>{GAMES.filter((g) => view.games.includes(g.id)).map((g) => <GameCard key={g.id} g={g} on={pick === g.id} onPick={() => setPick(g.id)} />)}</Games>}
-      {step === 2 && (isWho ? <WhoSetup o={who} players={groupSize} /> : isBlind ? <BlindSetup o={blind} /> : <QuizSetup o={quiz} />)}
-      {step === 3 && (
+      {step === 1 && isWw && <Hint>{twp.gameNote}</Hint>}
+      {isWw && step === 2 && <WwCards o={wwo.o} set={wwo.set} n={groupSize} edit />}
+      {isWw && step === 3 && <WwSettings o={wwo.o} set={wwo.set} />}
+      {isWw && step === 4 && <WwRecap o={wwo.o} n={groupSize} players={view.players} />}
+      {!isWw && step === 2 && (isWho ? <WhoSetup o={who} players={groupSize} /> : isBlind ? <BlindSetup o={blind} /> : <QuizSetup o={quiz} />)}
+      {!isWw && step === 3 && (
         <>
           <Recap emoji={themeEmoji} label={tq.theme} name={`${themeName} · ${themeCount} ${unit}${themeCount > 1 ? "s" : ""}`} />
           <Hint>{isBlind ? tb.settingsNote : "Chaque question s’affiche 5 s seule, puis les options apparaissent et le chrono démarre."}</Hint>
@@ -224,7 +240,7 @@ export function AdminPanel({ view, wide }: { view: RoomView; wide?: boolean }) {
   const game = view.selectedGame;
   const quiz = useQuizOptions();
   const blind = useBlindOptions();
-  const [wizard, setWizard] = useState(false);
+  const [wizard, setWizard] = useState(() => !!wwDev(view));
   const lobby = () => conn.send({ t: "host.lobby" });
   const undercover = view.game?.id === "undercover";
   const replay = <Button wide={!wide} onClick={() => conn.send({ t: "host.start", game: "undercover" })}>{t.replay}</Button>;

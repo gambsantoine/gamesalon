@@ -22,6 +22,7 @@ describe("données simulées de /dev", () => {
       if (s.id.startsWith("who-")) expect(view.game?.id).toBe("whoismost");
       if (s.id.startsWith("uyw-")) expect(view.game?.id).toBe("uyw");
       if (s.id.startsWith("uc-")) expect(view.game?.id).toBe("undercover");
+      if (s.id.startsWith("ww-") && !s.id.startsWith("ww-pick-")) expect(view.game?.id).toBe("werewolf");
     }
   });
   it("les textes extrêmes restent dans les limites de l'éditeur (140 / 30 caractères)", () => {

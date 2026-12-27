@@ -5,6 +5,8 @@ import type { QuizViewData } from "../pages/QuizView";
 import type { BlindViewData } from "../pages/BlindTestView";
 import { blindThemeRows, quizThemeRows } from "../display";
 import { PARTY_SCENARIOS, buildParty, partyGameId, type PartyScenario } from "./mock-party";
+import { WWP_SCENARIOS, isWwPick, wwPickChoosing, type WwPickScenario } from "./mock-ww-pick";
+import { WW_SCENARIOS, buildWw, wwCount, wwGameId, type WwScenario } from "./mock-ww";
 
 /**
  * Données simulées pour /dev : fabrique une RoomView complète (lobby, quiz, blind test, résultats) sans serveur.
@@ -16,7 +18,7 @@ export type Scenario =
   | "lobby" | "lobby-full" | "lobby-who" | "choosing-game" | "choosing-theme" | "choosing-settings"
   | "choosing-search" | "choosing-more" | "choosing-blind" | "choosing-blind-more" | "choosing-who"
   | "quiz-intro" | "quiz-question" | "quiz-answered" | "quiz-reveal" | "quiz-summary"
-  | "blind-intro" | "blind-listen" | "blind-reveal" | "blind-summary" | "results" | PartyScenario;
+  | "blind-intro" | "blind-listen" | "blind-reveal" | "blind-summary" | "results" | PartyScenario | WwScenario | WwPickScenario;
 export type Role = "tv" | "host" | "player" | "distance" | "phonehost";
 export type TextMode = "normal" | "long" | "max";
 
@@ -32,6 +34,8 @@ export const SCENARIOS: { id: Scenario; label: string }[] = [
   { id: "blind-intro", label: "Blind · intro" }, { id: "blind-listen", label: "Blind · écoute" }, { id: "blind-reveal", label: "Blind · résultat" }, { id: "blind-summary", label: "Blind · récap vitesse" },
   { id: "results", label: "Résultats finaux" },
   ...PARTY_SCENARIOS,
+  ...WW_SCENARIOS,
+  ...WWP_SCENARIOS,
 ];
 export const ROLES: { id: Role; label: string }[] = [
   { id: "tv", label: "TV (écran principal)" }, { id: "host", label: "Hôte (mode Host)" },
@@ -102,14 +106,17 @@ export interface Mock { view: RoomView; status: string }
 export function buildMock(scenario: Scenario, role: Role, seed: number, mode: TextMode, now = Date.now()): Mock {
   const r = rng(seed * 7919 + 13);
   const full = scenario === "lobby-full" || mode === "max";
-  const count = scenario.startsWith("uyw-") && scenario.endsWith("-3") ? 3 : scenario.startsWith("uyw-") && scenario.endsWith("-10") ? 10 : scenario === "lobby-full" || (scenario === "results" && mode === "max") ? 24 : scenario === "lobby" ? 1 + Math.floor(r() * 6) : 3 + Math.floor(r() * (full ? 20 : 6));
-  const cap = scenario.startsWith("uyw-") ? 10 : scenario.startsWith("uc-") ? 12 : 99; // limites réelles des jeux
-  const players = makePlayers(r, Math.min(cap, Math.max(2, count)), mode, mode === "max" || scenario === "results");
-  const mine = players[Math.floor(r() * players.length)]!;
-  const party = partyGameId(scenario);
+  const ww = wwGameId(scenario);
+  const wp = isWwPick(scenario);
+  const count = ww ? wwCount() : wp ? wwCount() - (role === "host" ? 1 : 0) : scenario.startsWith("uyw-") && scenario.endsWith("-3") ? 3 : scenario.startsWith("uyw-") && scenario.endsWith("-10") ? 10 : scenario === "lobby-full" || (scenario === "results" && mode === "max") ? 24 : scenario === "lobby" ? 1 + Math.floor(r() * 6) : 3 + Math.floor(r() * (full ? 20 : 6));
+  const cap = ww || wp ? 20 : scenario.startsWith("uyw-") ? 10 : scenario.startsWith("uc-") ? 12 : 99; // limites réelles des jeux
+  const players = makePlayers(r, Math.min(cap, Math.max(ww || wp ? 6 : 2, count)), mode, mode === "max" || scenario === "results");
+  const wwBuilt = ww ? buildWw({ scenario: scenario as WwScenario, role, players, r, now, mode }) : null;
+  const mine = (wwBuilt && players.find((p) => p.playerId === wwBuilt.me)) || players[Math.floor(r() * players.length)]!;
+  const party = partyGameId(scenario) ?? ww;
   const isGame = scenario.startsWith("quiz") || scenario.startsWith("blind") || !!party;
   const blind = scenario.startsWith("blind");
-  const phase: RoomView["phase"] = scenario === "results" || scenario === "uc-done" ? "results" : isGame ? "playing" : "lobby";
+  const phase: RoomView["phase"] = scenario === "results" || scenario === "uc-done" || wwBuilt?.over ? "results" : isGame ? "playing" : "lobby";
   const roomMode: RoomView["mode"] = role === "distance" ? "distance" : role === "host" ? "host" : "salon";
   const who = scenario === "lobby-who" || scenario === "choosing-who";
   // Ce que l'hôte est en train de choisir, recopié sur l'écran principal : recherche en cours, catégorie dépliée, réglages du Grand Vote.
@@ -121,17 +128,17 @@ export function buildMock(scenario: Scenario, role: Role, seed: number, mode: Te
     "choosing-search": { step: "theme", theme: "", q: query }, "choosing-more": { step: "theme", theme: "", more: quizCat },
     "choosing-blind": { step: "theme", game: "blindtest", theme: "bt:" }, "choosing-blind-more": { step: "theme", game: "blindtest", theme: "bt:", more: blindCat },
     "choosing-who": { step: "settings", game: "whoismost", opts: { mode: "spicy", voteSeconds: 30, allowSkip: true, categories: "sexe,argent,alcool" } },
-  } as Record<string, NonNullable<RoomView["choosing"]>>)[scenario] ?? null;
+  } as Record<string, NonNullable<RoomView["choosing"]>>)[scenario] ?? (isWwPick(scenario) ? wwPickChoosing(scenario, players.length + (roomMode === "host" ? 1 : 0)) : null);
 
   const view: RoomView = {
     roomId: "MOCK", code: "4F5U4", mode: roomMode, phase, locked: false,
     hostId: role === "player" ? players[0]!.playerId : mine.playerId,
-    selectedGame: isGame || scenario === "results" ? (party ?? (blind ? "blindtest" : "quiz")) : who ? "whoismost" : null,
+    selectedGame: wp ? "werewolf" : isGame || scenario === "results" ? (party ?? (blind ? "blindtest" : "quiz")) : who ? "whoismost" : null,
     choosing,
     ...(scenario === "lobby-who" ? { suggest: { mine: 1, total: 7, max: 2 } } : {}),
     players,
     you: role === "tv" ? { role: "display" } : role === "host" || role === "phonehost" ? { role: "host", playerId: mine.playerId } : { role: "player", playerId: mine.playerId },
-    games: ["quiz", "blindtest", "whoismost", "undercover"],
+    games: wp ? ["werewolf", "quiz", "blindtest", "whoismost", "undercover"] : ["quiz", "blindtest", "whoismost", "undercover"],
   };
 
   const total = 15, index = 2 + Math.floor(r() * 10);
@@ -153,7 +160,9 @@ export function buildMock(scenario: Scenario, role: Role, seed: number, mode: Te
     answered, players: players.length, rights, finished: false, answeredIds: players.slice(0, answered).map((p) => p.playerId),
   };
 
-  if (party) {
+  if (wwBuilt) {
+    view.game = wwBuilt.game;
+  } else if (party) {
     view.game = buildParty({ scenario: scenario as PartyScenario, players, mine, isPlayer: role !== "tv", r, now, mode });
   } else if (scenario.startsWith("quiz")) {
     const ph = scenario === "quiz-intro" ? set("intro", 3000, 5000) : scenario === "quiz-reveal" ? set("reveal", 3500, 5000) : scenario === "quiz-summary" ? set("summary", 1500, 3000) : set("question" as const, 12000, seconds * 1000);

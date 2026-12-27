@@ -15,6 +15,8 @@ import { WideLobby } from "./ds/lobby";
 import { Button, Prompt, Screen } from "./ds";
 import { GAMES, GameCard, Games, Hint, Wizard } from "./ds/form";
 import { Recap } from "./ds/pick";
+import { WwChoosing } from "./ds/ww-pick";
+import { twp } from "./ww/pick-text";
 import { cornerCount } from "./ds/shell";
 import { FinalRanking, resultRows } from "./ds/results";
 import { BLIND_THEMES } from "@salon/game-blindtest/meta";
@@ -24,7 +26,7 @@ import { uywStatus } from "./pages/UywView";
 import { undercoverEnd, undercoverStatus } from "./pages/UndercoverView";
 
 /** Noms affichables des jeux ; un jeu inconnu s'affiche par son identifiant. */
-const GAME_LABELS: Record<string, string> = { quiz: "Quiz", blindtest: "Blind test", whoismost: "Le Grand Vote", uyw: "Use Your Words", undercover: "Undercover" };
+const GAME_LABELS: Record<string, string> = { quiz: "Quiz", blindtest: "Blind test", whoismost: "Le Grand Vote", uyw: "Use Your Words", undercover: "Undercover", werewolf: "Loup-Garou" };
 export const gameLabel = (id: string) => GAME_LABELS[id] ?? id;
 
 /** Barre du bas : mode + statut du lobby à gauche, actions de l'hôte / réactions à droite. Le code de room est dans l'en-tête, jamais ici. */
@@ -189,6 +191,7 @@ export function useChoosing(step: "game" | "theme" | "settings", theme?: string)
 /** Fenêtre en lecture seule « L'hôte choisit… » (maquettes TvChoixJeu / TvChoixQuiz), vue par la TV et par les non-hôtes : même assistant que celui de l'hôte. */
 function Choosing({ view }: { view: RoomView }) {
   const c = view.choosing!;
+  if (c.game === "werewolf" && c.step !== "game") return <WwChoosing view={view} />;
   const theme = c.step === "theme", settings = c.step === "settings";
   const selId = c.game ?? (view.selectedGame ? view.selectedGame : "quiz"); // le jeu survolé par l'hôte, sinon le dernier choisi
   const needle = (c.q ?? "").trim().normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
@@ -196,7 +199,7 @@ function Choosing({ view }: { view: RoomView }) {
   const noTheme = c.game === "whoismost"; // pas de thème : « Jeu » puis « Réglages »
   const noop = () => {};
   const rawTheme = c.theme ?? "";
-  const stepLabels = noTheme ? ["Jeu", "Réglages"] : ["Jeu", rawTheme.startsWith("bt:") || c.game === "blindtest" ? "Playlist" : "Thème", "Réglages"];
+  const stepLabels = c.game === "werewolf" ? twp.steps : noTheme ? ["Jeu", "Réglages"] : ["Jeu", rawTheme.startsWith("bt:") || c.game === "blindtest" ? "Playlist" : "Thème", "Réglages"];
   const stepNow = c.step === "game" ? 0 : c.step === "theme" ? 1 : stepLabels.length - 1;
   const blind = rawTheme.startsWith("bt:"); // thème d'un blind test (préfixe « bt: » posé par l'assistant de l'hôte)
   const themeId = blind ? rawTheme.slice(3) : rawTheme;
@@ -210,7 +213,7 @@ function Choosing({ view }: { view: RoomView }) {
   return (
     <>
       <p role="status" aria-live="polite" className="sr-only">{settings ? "L’hôte règle la partie" : theme ? `L’hôte choisit le thème : ${(blind ? BLIND_THEMES : THEMES).find((x) => x.id === themeId)?.name ?? tq.allThemes}` : "L’hôte choisit le jeu"}</p>
-      <Wizard mirror steps={stepLabels} now={stepNow} title={title}
+      <Wizard mirror skin={c.game === "werewolf" ? "ww" : undefined} steps={stepLabels} now={stepNow} title={title}
         note={`L’hôte ${settings ? "règle la partie" : theme ? "choisit le thème" : "choisit le jeu"} sur son téléphone ou son ordinateur`}>
         {!theme && !settings ? (
           <Games>{GAMES.filter((g) => view.games.includes(g.id)).map((g) => <GameCard key={g.id} g={g} on={selId === g.id} />)}</Games>

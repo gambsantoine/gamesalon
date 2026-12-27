@@ -16,6 +16,7 @@ import type { BlindViewData } from "./BlindTestView";
 import { UywHostControls } from "./UywView";
 import { UndercoverHostControls } from "./UndercoverView";
 import { SuggestBox, WhoHostControls } from "./WhoIsMostView";
+import { wwDev } from "../ds/ww-pick";
 import { HostLobbyActions, HostLobbyBody, HostPicker, PhoneLobbyGrid, PhoneNav, type HostStep } from "./PhoneHost";
 
 /** /room/ID : la room en cours. Un appareil n'a qu'une room active ; l'adresse porte le roomId, jamais le code (ROOM-16). */
@@ -26,7 +27,7 @@ export function Room({ id }: { id?: string }) {
   const [sheet, setSheet] = useState(false);
   const [confirmQuit, setConfirmQuit] = useState(false);
   const [editing, setEditing] = useState(false);
-  const [hostStep, setHostStep] = useState<HostStep>("lobby");
+  const [hostStep, setHostStep] = useState<HostStep>(() => { const v = conn.getSnapshot().view; const d = v && wwDev(v); return d ? (d.step === 1 ? "games" : "theme") : "lobby"; });
   const [slot, setSlot] = useState<HTMLElement | null>(null); // emplacement du chrono dans l'en-tête de jeu du téléphone
   const wide = useWide(); // le format d'affichage dépend de l'appareil (ordinateur/tablette/TV ou téléphone), pas du mode de la room
 

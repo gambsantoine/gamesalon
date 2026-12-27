@@ -13,6 +13,9 @@ import { useChoosing, useDraftSync } from "../display";
 import { Button } from "../ds";
 import { Alert, GAMES, GameCard, Games, Hint, Wizard } from "../ds/form";
 import { FullscreenButton } from "../Install";
+import { WW_STEP_VIEW, WwCards, WwCardsTools, WwRecap, WwSettings, WwTotal, useWwOptions, wwCardsNote, wwDev, wwFlat } from "../ds/ww-pick";
+import { checkPick } from "../ww/pick-logic";
+import { twp } from "../ww/pick-text";
 
 /** Écrans de l'hôte sur son téléphone en mode salon : lobby (TelHote), choix du jeu (TelChoixJeu), thème du quiz (TelChoixQuiz). */
 
@@ -207,25 +210,43 @@ export function HostPicker({ view, step, setStep, error, status }: { view: RoomV
   const who = useWhoOptions();
   const groupSize = view.players.length + (view.mode === "host" ? 1 : 0); // dans ces jeux, l'hôte joue aussi
   const [pick, setPick] = useState(view.selectedGame && view.games.includes(view.selectedGame) ? view.selectedGame : GAMES.find((g) => view.games.includes(g.id))?.id ?? "");
-  const isBlind = pick === "blindtest", isWho = pick === "whoismost", isUyw = pick === "uyw", isUc = pick === "undercover";
-  useChoosing(step === "theme" ? (isWho ? "settings" : "theme") : "game", isBlind ? `bt:${blind.themeId}` : quiz.themeId); // l'écran principal affiche « L'hôte choisit… »
-  useDraftSync(pick, pick === "quiz" ? quiz.options : isBlind ? blind.options : isWho ? who.options : {});
+  const isBlind = pick === "blindtest", isWho = pick === "whoismost", isUyw = pick === "uyw", isUc = pick === "undercover", isWw = pick === "werewolf";
+  const dev = wwDev(view);
+  const [wwStep, setWwStep] = useState<2 | 3 | 4>(dev && dev.step > 1 ? (dev.step as 2 | 3 | 4) : 2); // Loup-Garou : cartes → réglages → lancement (dans l'étape « theme »)
+  const wwo = useWwOptions(groupSize, dev?.o);
+  const wwCheck = checkPick(wwo.o.composition, groupSize);
+  useChoosing(step === "theme" ? (isWw ? (wwStep === 2 ? "theme" : "settings") : isWho ? "settings" : "theme") : "game", isBlind ? `bt:${blind.themeId}` : quiz.themeId); // l'écran principal affiche « L'hôte choisit… »
+  useDraftSync(pick, isWw ? wwFlat(wwo.o, WW_STEP_VIEW[wwStep - 2]!) : pick === "quiz" ? quiz.options : isBlind ? blind.options : isWho ? who.options : {});
   const [launching, setLaunching] = useState(false);
   useEffect(() => { if (!launching) return; const id = setTimeout(() => setLaunching(false), 4000); return () => clearTimeout(id); }, [launching]); // erreur serveur : on rouvre le bouton
   const launch = (game: string) => {
     if (launching) return; // anti double-appui
     setLaunching(true);
     conn.send({ t: "host.select", game });
-    conn.send({ t: "host.start", game, options: game === "quiz" ? quiz.options : game === "blindtest" ? blind.options : game === "whoismost" ? who.options : { rounds: 3 } });
+    conn.send({ t: "host.start", game, options: game === "werewolf" ? wwo.o : game === "quiz" ? quiz.options : game === "blindtest" ? blind.options : game === "whoismost" ? who.options : { rounds: 3 } });
   };
   const selected = GAMES.find((g) => g.id === pick);
-  const steps = isWho ? ["Jeu", "Mode"] : isBlind ? ["Jeu", "Playlist"] : pick === "quiz" ? ["Jeu", "Thème"] : ["Jeu"];
+  const steps = isWw ? twp.steps : isWho ? ["Jeu", "Mode"] : isBlind ? ["Jeu", "Playlist"] : pick === "quiz" ? ["Jeu", "Thème"] : ["Jeu"];
   const notice = (
     <>
       {status !== "open" && <Alert kind="warn">{t.reconnecting}</Alert>}
       {error && <Alert kind="error">{error}</Alert>}
     </>
   );
+  if (step === "theme" && isWw) {
+    const last = wwStep === 4;
+    return (
+      <Wizard inline skin="ww" steps={steps} now={wwStep - 1} title={[twp.cardsTitle, twp.settingsTitle, twp.recapTitle][wwStep - 2]!} onBack={() => (wwStep === 2 ? setStep("games") : setWwStep((wwStep - 1) as 2 | 3))}
+        aside={wwStep === 2 ? <><WwTotal c={wwCheck} n={groupSize} /><WwCardsTools o={wwo.o} set={wwo.set} n={groupSize} /></> : undefined}
+        note={wwStep === 2 ? wwCardsNote(wwCheck, groupSize) : wwStep === 3 ? twp.settingsNote : twp.recapNote}
+        next={<Button className={last ? "ww-launch" : undefined} disabled={launching || (wwStep === 2 && !wwCheck.ok)} aria-busy={launching} onClick={() => (last ? launch("werewolf") : setWwStep((wwStep + 1) as 3 | 4))}>{launching ? t.launching : last ? twp.launch : wwStep === 2 ? twp.next.settings : twp.next.recap}</Button>}>
+        {notice}
+        {wwStep === 2 && <WwCards o={wwo.o} set={wwo.set} n={groupSize} edit />}
+        {wwStep === 3 && <WwSettings o={wwo.o} set={wwo.set} />}
+        {wwStep === 4 && <WwRecap o={wwo.o} n={groupSize} players={view.players} />}
+      </Wizard>
+    );
+  }
   if (step === "theme") {
     return (
       <Wizard inline steps={steps} now={1} title={isWho ? tw.chooseMode : isBlind ? tb.chooseTheme : "Quiz : choisis un thème"} onBack={() => setStep("games")}
@@ -238,7 +259,8 @@ export function HostPicker({ view, step, setStep, error, status }: { view: RoomV
   }
   return (
     <Wizard inline steps={steps} now={0} title="Choisis le jeu" onBack={() => setStep("lobby")}
-      next={pick === "quiz" || isBlind || isWho
+      skin={isWw ? "ww" : undefined} note={isWw ? (groupSize < 6 ? twp.tooFew(groupSize) : twp.playersIn(groupSize)) : undefined}
+      next={isWw ? <Button disabled={groupSize < 6} onClick={() => { setWwStep(2); setStep("theme"); }}>{twp.next.cards}</Button> : pick === "quiz" || isBlind || isWho
         ? <Button onClick={() => setStep("theme")}>Sélectionner {isWho ? tw.gameName : isBlind ? tb.gameName : "Quiz"}</Button>
         : <Button disabled={!pick || launching || ((isUyw && (groupSize < 3 || groupSize > 10)) || (isUc && (groupSize < 3 || groupSize > 12)))} aria-busy={launching} onClick={() => launch(pick)}>{launching ? t.launching : selected ? `Lancer ${selected.name} ›` : "Choisis un jeu"}</Button>}>
       {notice}
