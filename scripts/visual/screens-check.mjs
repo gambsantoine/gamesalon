@@ -26,11 +26,14 @@ const texts = arg("text", "max") === "both" ? ["normal", "max"] : [arg("text", "
 const SIZES_BY_ROLE = {
   tv: ["1366x650", "1920x1080"],
   host: ["768x1024", "1366x650", "1920x1080"],
-  distance: ["768x1024", "1366x650", "1920x1080"],
+  distance: ["320x568", "390x844", "768x1024", "1366x650", "1920x1080"], // distanciel : le téléphone sert d'écran principal
   player: ["320x568", "390x844", "768x1024"],
+  phonehost: ["320x568", "390x844"], // l'hôte sur son téléphone (salon) : PhoneHost.tsx
 };
+// L'hôte téléphone ne parcourt que les écrans où il diffère d'un joueur (le reste est déjà couvert par `player`).
+const PHONEHOST_ONLY = ["lobby", "lobby-full", "lobby-who", "results", "quiz-question", "quiz-reveal", "blind-summary", "who-vote", "uc-roles"];
 const withPages = arg("pages", "on") !== "off";
-const roles = String(arg("roles", "tv,host,player,distance")).split(",");
+const roles = String(arg("roles", "tv,host,player,distance,phonehost")).split(",");
 const sizeFilter = arg("sizes", null)?.split(",");
 
 const ids = [...new Set(["mock.ts", "mock-party.ts"].flatMap((f) => [...readFileSync(resolve(SRC, f), "utf8").matchAll(/\{ id: "([a-z0-9-]+)", label:/g)].map((m) => m[1])))]
@@ -38,6 +41,7 @@ const ids = [...new Set(["mock.ts", "mock-party.ts"].flatMap((f) => [...readFile
 
 const cases = [];
 for (const sc of ids) for (const role of roles) for (const sz of SIZES_BY_ROLE[role]) {
+  if (role === "phonehost" && !PHONEHOST_ONLY.includes(sc)) continue;
   if (sizeFilter && !sizeFilter.includes(sz)) continue;
   for (const text of texts) cases.push({ sc, role, sz, text });
 }
@@ -53,7 +57,7 @@ const PAGES = [
   { id: "entry-play-install", path: "/play", profile: true, install: true },
   { id: "entry-play-modes", path: "/play", profile: true, click: "Créer" },
   { id: "entry-play-forget", path: "/play", profile: true, click: "Oublier" },
-  { id: "entry-play-edit", path: "/play", profile: true, click: "MMMMMMMMMMMMMMM" },
+  { id: "entry-play-edit", path: "/play", profile: true, click: "Modifier mon profil", dialog: true },
   { id: "entry-play-code", path: "/play/ABCDE", profile: true },
   { id: "entry-link-new", path: "/link" },
   { id: "entry-link", path: "/link", profile: true },
@@ -62,6 +66,26 @@ const PAGES = [
   { id: "entry-tv-wait", path: "/dev/screen?page=tv-wait" },
 ].filter((p) => p.id.includes(only));
 for (const pg of withPages ? PAGES : []) for (const sz of PAGE_SIZES) if (!sizeFilter || sizeFilter.includes(sz)) cases.push({ sc: pg.id, role: "page", sz, text: "-", page: pg });
+
+// Parcours de l'assistant de l'hôte (état local, donc pilotés au clic) : réglages quiz / blind test / Grand Vote, recherche active, catégorie dépliée.
+// Étapes : « radio:Nom » = carte de jeu, « fill:Libellé|texte » = saisie, sinon bouton dont le texte contient l'expression. Rôles : host (grand écran) et phonehost (téléphone).
+const PICK = ["Choisir un jeu", "radio:Blind test", "Sélectionner Blind"];
+const FLOWS = [
+  { id: "flow-quiz-theme", steps: ["Choisir un jeu", "Sélectionner Quiz"] },
+  { id: "flow-quiz-search", steps: ["Choisir un jeu", "Sélectionner Quiz", "fill:Rechercher un thème|ma"] },
+  { id: "flow-quiz-nomatch", steps: ["Choisir un jeu", "Sélectionner Quiz", "fill:Rechercher un thème|xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"] },
+  { id: "flow-quiz-more", steps: ["Choisir un jeu", "Sélectionner Quiz", "Voir tout"] },
+  { id: "flow-quiz-settings", steps: ["Choisir un jeu", "Sélectionner Quiz", "Sélectionner .*›"], wideOnly: true },
+  { id: "flow-blind-theme", steps: PICK },
+  { id: "flow-blind-search", steps: [...PICK, "fill:Rechercher une playlist|ma"] },
+  { id: "flow-blind-more", steps: [...PICK, "Voir tout"] },
+  { id: "flow-who-setup", steps: ["Choisir un jeu", "radio:Grand Vote", "Sélectionner Le Grand Vote"] },
+  { id: "flow-who-spicy", steps: ["Choisir un jeu", "radio:Grand Vote", "Sélectionner Le Grand Vote", "Spicy"] },
+].filter((f) => f.id.includes(only));
+for (const f of FLOWS) for (const role of ["host", "phonehost"]) for (const sz of SIZES_BY_ROLE[role]) {
+  if (!roles.includes(role) || (sizeFilter && !sizeFilter.includes(sz)) || (f.wideOnly && role === "phonehost")) continue;
+  for (const text of texts) cases.push({ sc: "lobby", role, sz, text, flow: f });
+}
 
 /** Exécuté dans la page : renvoie la liste des problèmes détectés. */
 function inspect(o = {}) {
@@ -93,7 +117,7 @@ function inspect(o = {}) {
       }
       if (!e.closest(".corner")) for (const c of corners) if (r.left < c.right && r.right > c.left && r.top < c.bottom && r.bottom > c.top) add("sous-bouton-angle", e);
     }
-    if (e.matches("button,a[href],[role=button],select,input:not([type=hidden]),textarea") && !e.closest("[aria-hidden=true]") && (r.height < 43.5 || r.width < 43.5) && r.bottom > 0 && r.top < vh) add(`cible<44(${Math.round(r.width)}x${Math.round(r.height)})`, e);
+    if (e.matches("button,a[href],[role=button],select,input:not([type=hidden]),textarea") && !e.closest("[aria-hidden=true]") && (r.height < 43.5 || r.width < 43.5) && !(e.matches("input[type=checkbox],input[type=radio]") && e.closest("label")?.getBoundingClientRect().height >= 43.5) && r.bottom > 0 && r.top < vh) add(`cible<44(${Math.round(r.width)}x${Math.round(r.height)})`, e);
   }
   if ((document.body.innerText || "").trim().length < 3) issues.push("écran-vide");
   return issues;
@@ -121,6 +145,12 @@ async function worker() {
       await page.goto(url, { waitUntil: "load" });
       if (pg?.install) await page.evaluate(() => { const e = new Event("beforeinstallprompt", { cancelable: true }); window.dispatchEvent(e); });
       if (pg?.click) await page.getByRole("button", { name: pg.click }).first().click({ timeout: 3000 });
+      if (pg?.dialog) await page.waitForSelector("[role=dialog]", { timeout: 3000 });
+      for (const st of c.flow?.steps ?? []) {
+        if (st.startsWith("fill:")) { const [l, v] = st.slice(5).split("|"); await page.getByLabel(l).first().fill(v, { timeout: 3000 }); }
+        else await page.locator("button,[role=radio]").filter({ hasText: new RegExp(st.replace(/^radio:/, "")) }).first().click({ timeout: 3000 });
+        await page.waitForTimeout(200);
+      }
       await page.waitForFunction(() => (document.body.innerText || "").trim().length > 2, null, { timeout: 4000 }).catch(() => {});
       await page.waitForTimeout(350);
       issues = await page.evaluate(inspect, { scroll: !!pg?.scroll, zones: !!pg });
@@ -146,7 +176,7 @@ await browser.close();
 
 results.sort((a, b) => a.sc.localeCompare(b.sc) || a.role.localeCompare(b.role) || a.sz.localeCompare(b.sz));
 const bad = results.filter((r) => r.issues.length);
-for (const r of results) console.log(`${r.issues.length ? "✘" : "✔"} ${r.sc.padEnd(20)} ${r.role.padEnd(8)} ${r.sz.padEnd(9)} ${r.text.padEnd(6)} ${r.issues.join(" | ")}`);
+for (const r of results) console.log(`${r.issues.length ? "✘" : "✔"} ${(r.flow ? r.flow.id : r.sc).padEnd(20)} ${r.role.padEnd(8)} ${r.sz.padEnd(9)} ${r.text.padEnd(6)} ${r.issues.join(" | ")}`);
 writeFileSync(`${OUT}/screens-check.json`, JSON.stringify(results, null, 1));
 const kinds = {};
 for (const r of bad) for (const i of r.issues) { const k = i.split(":")[0].replace(/\(.*\)/, ""); kinds[k] = (kinds[k] ?? 0) + 1; }

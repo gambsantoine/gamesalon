@@ -26,9 +26,9 @@ export function Screen({ code, roomLabel, title, timer, tools, corners = 1, foot
   return (
     <div className="ds-screen" style={{ ["--ds-corners" as string]: corners }}>
       <header className="ds-head">
-        <div className="ds-head-left"><span className="ds-chip-room">{roomLabel} {code}</span>{timer}{tools}</div>
+        <div className="ds-head-left"><span className="ds-chip-room">{roomLabel} {code}</span>{tools}</div>
         <div className="ds-head-title">{title}</div>
-        <span />
+        <div className="ds-head-right">{timer}</div>
       </header>
       <main className="ds-body">{children}</main>
       {foot && <footer className="ds-foot">{foot}</footer>}
@@ -85,6 +85,10 @@ export const Choices = ({ children }: { children: ReactNode }) => <ul className=
 export const StatusBar = ({ children }: { children: ReactNode }) => <div className="ds-status" role="status">{children}</div>;
 
 /** Mot secret : visible seulement tant qu'on maintient le doigt dessus. */
+/** Deux textes superposés dans la même cellule : la place est celle du plus grand, la boîte ne change jamais de taille. */
+const Swap = ({ show, a, b }: { show: boolean; a: string; b: string }) => (
+  <span className="ds-swap"><span style={{ visibility: show ? "hidden" : "visible" }}>{a}</span><span style={{ visibility: show ? "visible" : "hidden" }}>{b}</span></span>
+);
 export function SecretCard({ hold, label, value, sub }: { hold: string; label: string; value: string; sub?: string }) {
   const [show, setShow] = useState(false);
   const hide = () => setShow(false);
@@ -93,10 +97,12 @@ export function SecretCard({ hold, label, value, sub }: { hold: string; label: s
       onPointerDown={() => setShow(true)} onPointerUp={hide} onPointerLeave={hide} onPointerCancel={hide} onContextMenu={(e) => e.preventDefault()}>
       <span className="ds-t-small" style={{ display: "flex", alignItems: "center", gap: 8, fontWeight: 700, color: "#E4DEFF" }}>
         <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z" /><circle cx="12" cy="12" r="3" /></svg>
-        {show ? label : hold}
+        <Swap show={show} a={hold} b={label} />
       </span>
-      <span className="ds-t-title">{show ? value : "••••••"}</span>
-      {show && sub && <span className="ds-t-small" style={{ color: "var(--ds-soft)" }}>{sub}</span>}
+      <span className="ds-t-title"><Swap show={show} a="••••••" b={value} /></span>
+      {sub && <span className="ds-t-small" style={{ color: "var(--ds-soft)", visibility: show ? "visible" : "hidden" }}>{sub}</span>}
     </button>
   );
 }
+
+export * from "./form";

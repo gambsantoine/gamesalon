@@ -3,6 +3,7 @@ import type { PlayerInfo, RoomView } from "@salon/core";
 import { AVATARS } from "../avatar";
 import type { QuizViewData } from "../pages/QuizView";
 import type { BlindViewData } from "../pages/BlindTestView";
+import { blindThemeRows, quizThemeRows } from "../display";
 import { PARTY_SCENARIOS, buildParty, partyGameId, type PartyScenario } from "./mock-party";
 
 /**
@@ -12,19 +13,23 @@ import { PARTY_SCENARIOS, buildParty, partyGameId, type PartyScenario } from "./
  * scores à 5 chiffres, 24 joueurs…) pour éprouver les mises en page.
  */
 export type Scenario =
-  | "lobby" | "lobby-full" | "choosing-game" | "choosing-theme" | "choosing-settings"
+  | "lobby" | "lobby-full" | "lobby-who" | "choosing-game" | "choosing-theme" | "choosing-settings"
+  | "choosing-search" | "choosing-more" | "choosing-blind" | "choosing-blind-more" | "choosing-who"
   | "quiz-intro" | "quiz-question" | "quiz-answered" | "quiz-reveal" | "quiz-summary"
-  | "blind-intro" | "blind-listen" | "blind-reveal" | "results" | PartyScenario;
-export type Role = "tv" | "host" | "player" | "distance";
+  | "blind-intro" | "blind-listen" | "blind-reveal" | "blind-summary" | "results" | PartyScenario;
+export type Role = "tv" | "host" | "player" | "distance" | "phonehost";
 export type TextMode = "normal" | "long" | "max";
 
 export const SCENARIOS: { id: Scenario; label: string }[] = [
-  { id: "lobby", label: "Lobby" }, { id: "lobby-full", label: "Lobby plein (24 joueurs)" },
+  { id: "lobby", label: "Lobby" }, { id: "lobby-full", label: "Lobby plein (24 joueurs)" }, { id: "lobby-who", label: "Lobby · Grand Vote (proposer des questions)" },
   { id: "choosing-game", label: "Choix du jeu" }, { id: "choosing-theme", label: "Choix du thème" }, { id: "choosing-settings", label: "Réglages (récap)" },
+  { id: "choosing-search", label: "Choix du thème · recherche active" }, { id: "choosing-more", label: "Choix du thème · catégorie dépliée" },
+  { id: "choosing-blind", label: "Choix de la playlist" }, { id: "choosing-blind-more", label: "Choix de la playlist · catégorie dépliée" },
+  { id: "choosing-who", label: "Grand Vote · réglages (Spicy)" },
   { id: "quiz-intro", label: "Quiz · lecture" }, { id: "quiz-question", label: "Quiz · question" },
   { id: "quiz-answered", label: "Quiz · réponse envoyée" }, { id: "quiz-reveal", label: "Quiz · résultat" },
   { id: "quiz-summary", label: "Quiz · récap vitesse" },
-  { id: "blind-intro", label: "Blind · intro" }, { id: "blind-listen", label: "Blind · écoute" }, { id: "blind-reveal", label: "Blind · résultat" },
+  { id: "blind-intro", label: "Blind · intro" }, { id: "blind-listen", label: "Blind · écoute" }, { id: "blind-reveal", label: "Blind · résultat" }, { id: "blind-summary", label: "Blind · récap vitesse" },
   { id: "results", label: "Résultats finaux" },
   ...PARTY_SCENARIOS,
 ];
@@ -106,14 +111,26 @@ export function buildMock(scenario: Scenario, role: Role, seed: number, mode: Te
   const blind = scenario.startsWith("blind");
   const phase: RoomView["phase"] = scenario === "results" ? "results" : isGame ? "playing" : "lobby";
   const roomMode: RoomView["mode"] = role === "distance" ? "distance" : role === "host" ? "host" : "salon";
+  const who = scenario === "lobby-who" || scenario === "choosing-who";
+  // Ce que l'hôte est en train de choisir, recopié sur l'écran principal : recherche en cours, catégorie dépliée, réglages du Grand Vote.
+  const bigCat = (rows: { name: string; items: unknown[] }[]) => (rows.find((x) => x.items.length > 5) ?? rows[0]!).name; // une catégorie qui a un « Voir tout »
+  const quizCat = bigCat(quizThemeRows()), blindCat = bigCat(blindThemeRows());
+  const query = mode === "max" ? "x".repeat(40) : "ma";
+  const choosing = ({
+    "choosing-game": { step: "game" }, "choosing-theme": { step: "theme", theme: pick(r, THEMES).id }, "choosing-settings": { step: "settings", theme: pick(r, THEMES).id },
+    "choosing-search": { step: "theme", theme: "", q: query }, "choosing-more": { step: "theme", theme: "", more: quizCat },
+    "choosing-blind": { step: "theme", game: "blindtest", theme: "bt:" }, "choosing-blind-more": { step: "theme", game: "blindtest", theme: "bt:", more: blindCat },
+    "choosing-who": { step: "settings", game: "whoismost", opts: { mode: "spicy", voteSeconds: 30, allowSkip: true, categories: "sexe,argent,alcool" } },
+  } as Record<string, NonNullable<RoomView["choosing"]>>)[scenario] ?? null;
 
   const view: RoomView = {
     roomId: "MOCK", code: "4F5U4", mode: roomMode, phase, locked: false,
     hostId: role === "player" ? players[0]!.playerId : mine.playerId,
-    selectedGame: isGame || scenario === "results" ? (party ?? (blind ? "blindtest" : "quiz")) : null,
-    choosing: scenario === "choosing-game" ? { step: "game" } : scenario === "choosing-theme" ? { step: "theme", theme: pick(r, THEMES).id } : scenario === "choosing-settings" ? { step: "settings", theme: pick(r, THEMES).id } : null,
+    selectedGame: isGame || scenario === "results" ? (party ?? (blind ? "blindtest" : "quiz")) : who ? "whoismost" : null,
+    choosing,
+    ...(scenario === "lobby-who" ? { suggest: { mine: 1, total: 7, max: 2 } } : {}),
     players,
-    you: role === "tv" ? { role: "display" } : role === "host" ? { role: "host", playerId: mine.playerId } : { role: "player", playerId: mine.playerId },
+    you: role === "tv" ? { role: "display" } : role === "host" || role === "phonehost" ? { role: "host", playerId: mine.playerId } : { role: "player", playerId: mine.playerId },
     games: ["quiz", "blindtest", "whoismost", "undercover"],
   };
 
@@ -126,10 +143,11 @@ export function buildMock(scenario: Scenario, role: Role, seed: number, mode: Te
   const rights = Object.fromEntries(players.map((p) => [p.playerId, Math.floor(r() * index)]));
   const revealed = scenario === "quiz-reveal" || scenario === "quiz-summary";
   const counts = qd.q.choices.map((_, i) => (correctIdx.includes(i) ? Math.ceil(players.length * 0.5) : Math.floor(r() * players.length * 0.3)));
-  const iAnswered = (role === "player" || role === "distance") && scenario !== "quiz-question" && scenario !== "blind-listen" && scenario !== "quiz-intro" && scenario !== "blind-intro";
+  const iAnswered = (role === "player" || role === "distance" || role === "phonehost") && scenario !== "quiz-question" && scenario !== "blind-listen" && scenario !== "quiz-intro" && scenario !== "blind-intro";
   const myChoices = iAnswered ? [Math.floor(r() * qd.q.choices.length)] : undefined;
   const iCorrect = myChoices ? correctIdx.includes(myChoices[0]!) : undefined;
-  const speeds = players.slice(0, 8).map((p) => ({ playerId: p.playerId, ms: r() < 0.15 ? null : Math.floor(1500 + r() * 15000), ok: r() > 0.3 }));
+  const speeds = players.slice(0, 8).map((p) => ({ playerId: p.playerId, ms: r() < 0.15 ? null : Math.floor(1500 + r() * 15000), ok: r() > 0.3 }))
+    .sort((x, y) => (x.ms ?? Infinity) - (y.ms ?? Infinity)); // le serveur classe du plus rapide au plus lent, sans réponse en dernier
   const common = {
     index, total, question: { id: qd.q.id, text: qd.q.text, image: qd.q.image, choices: qd.q.choices, choiceCount: qd.q.choices.length, multiple: !!qd.q.multiple, correct: revealed ? qd.q.correct : undefined },
     answered, players: players.length, rights, finished: false, answeredIds: players.slice(0, answered).map((p) => p.playerId),
@@ -142,7 +160,7 @@ export function buildMock(scenario: Scenario, role: Role, seed: number, mode: Te
     const g: QuizViewData = {
       ...common, ...ph, seconds, introMs: 5000, summaryMs: 3000, revealMs: 5000,
       counts: revealed ? counts : undefined, speeds: scenario === "quiz-summary" ? speeds : undefined,
-      iAnswered: role === "player" || role === "distance" ? iAnswered : undefined, myChoices, correct: revealed ? iCorrect : undefined, gain: revealed && iCorrect ? 50 + Math.floor(r() * 51) : revealed && myChoices ? 0 : undefined,
+      iAnswered: role === "player" || role === "distance" || role === "phonehost" ? iAnswered : undefined, myChoices, correct: revealed ? iCorrect : undefined, gain: revealed && iCorrect ? 50 + Math.floor(r() * 51) : revealed && myChoices ? 0 : undefined,
     };
     view.game = { id: "quiz", view: g, scores: Object.fromEntries(players.map((p) => [p.playerId, Math.floor(r() * 1500)])) };
   } else if (blind) {
@@ -151,14 +169,15 @@ export function buildMock(scenario: Scenario, role: Role, seed: number, mode: Te
     const pool = ask === "title" ? BLIND_TITLES : BLIND_ARTISTS;
     const correct = Math.floor(r() * 4);
     const choices = Array.from({ length: 4 }, (_, i) => ({ text: trunc(i === correct ? (ask === "title" ? title : artist) : pick(r, pool), CHOICE_TEXT_MAX) }));
-    const ph = scenario === "blind-intro" ? set("intro", 2500, 4000) : scenario === "blind-reveal" ? set("reveal", 3500, 5000) : set("listen" as const, 14000, 20000);
-    const rv = scenario === "blind-reveal";
+    const ph = scenario === "blind-intro" ? set("intro", 2500, 4000) : scenario === "blind-reveal" ? set("reveal", 3500, 5000) : scenario === "blind-summary" ? set("summary", 1500, 3000) : set("listen" as const, 14000, 20000);
+    const rv = scenario === "blind-reveal" || scenario === "blind-summary";
     const g: BlindViewData = {
       index, total, ...ph, seconds: 20, introMs: 4000, summaryMs: 3000, revealMs: 5000, themeId: null, skipped: 0,
       question: { id: "b1", text: ask === "title" ? "Quel est le titre de ce morceau ?" : "Qui interprète ce morceau ?", ask, choices, choiceCount: 4, multiple: false, correct: rv ? [correct] : undefined },
       track: rv ? { title: mode === "normal" ? title : "Je ne suis pas un héros (version longue)", artist: mode === "normal" ? artist : "Jean-Jacques Goldman & Michael Jones", cover: null } : undefined,
       answered, players: players.length, rights, finished: false, counts: rv ? choices.map((_, i) => (i === correct ? Math.ceil(players.length / 2) : 1)) : undefined,
-      answeredIds: common.answeredIds, iAnswered: role === "player" || role === "distance" ? iAnswered : undefined, myChoices,
+      answeredIds: common.answeredIds, iAnswered: role === "player" || role === "distance" || role === "phonehost" ? iAnswered : undefined, myChoices,
+      speeds: scenario === "blind-summary" ? speeds : undefined,
       correct: rv && myChoices ? myChoices[0] === correct : undefined,
       gain: rv && myChoices && myChoices[0] === correct ? 500 + Math.floor(r() * 500) : undefined,
     };

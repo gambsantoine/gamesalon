@@ -1,25 +1,23 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
-import QRCode from "qrcode";
 import { REACTIONS, type PlayerInfo, type RoomView } from "@salon/core";
 import { THEMES } from "@salon/game-quiz";
 import { BLIND_THEMES } from "@salon/game-blindtest/meta";
 import { Avatar } from "./avatar";
 import { FinalRanking, resultRows } from "./ds/results";
 import { conn } from "./net";
-import { GameView } from "./pages/GameView";
 import { Button } from "./ds";
-import { GAMES, GameCard, Games, Hint, Recap, Wizard } from "./ds/pick";
+import { GAMES, GameCard, Games, Hint, Wizard } from "./ds/form";
+import { Recap } from "./ds/pick";
 import { StageRoom, gameLabel, useChoosing, useDraftSync } from "./display";
 import { ConfirmModal, useDialog } from "./Modal";
 import { useLayout } from "./ds";
 import { Icon, IconButton } from "./ds/shell";
-import { LobbyPlayers, PlayerTiles } from "./ds/lobby";
-import { QuizSetup, quizStatus, tq, useQuizOptions, type QuizViewData } from "./pages/QuizView";
-import { WhoHostControls, WhoSetup, whoStatus, useWhoOptions } from "./pages/WhoIsMostView";
-import { UywHostControls, uywStatus } from "./pages/UywView";
-import { UndercoverHostControls, undercoverStatus } from "./pages/UndercoverView";
-import { BlindHostControls, BlindSetup, blindStatus, blindThemeCount, blindThemeLabel, useBlindOptions } from "./pages/BlindTestView";
-import { t, tb, tu, tw, tx } from "./i18n";
+import { QuizSetup, tq, useQuizOptions, type QuizViewData } from "./pages/QuizView";
+import { WhoHostControls, WhoSetup, useWhoOptions } from "./pages/WhoIsMostView";
+import { UywHostControls } from "./pages/UywView";
+import { UndercoverHostControls } from "./pages/UndercoverView";
+import { BlindHostControls, BlindSetup, blindThemeCount, blindThemeLabel, useBlindOptions } from "./pages/BlindTestView";
+import { t, tb, tw } from "./i18n";
 
 export { gameLabel };
 const fmt = (s: string, game: string) => s.replace("{game}", gameLabel(game));
@@ -46,40 +44,8 @@ export function PhaseBanner({ view, text }: { view: RoomView; text?: string | nu
   );
 }
 
-/** « Rejoins sur … avec le code … » + QR : en haut de l'écran principal, ou de l'écran unique en mode distance. */
-export function JoinBanner({ view, size = "tv" }: { view: RoomView; size?: "tv" | "compact" }) {
-  const [qr, setQr] = useState("");
-  const url = `${location.origin}/play/${view.code}`;
-  useEffect(() => {
-    let alive = true;
-    QRCode.toDataURL(url, { margin: 1, width: 400 }).then((d) => { if (alive) setQr(d); }).catch(() => { if (alive) setQr(""); });
-    return () => { alive = false; };
-  }, [url]);
-  const big = size === "tv";
-  return (
-    <header className={`flex shrink-0 items-center justify-between gap-6 bg-panel ${big ? "rounded-[36px] px-[3vmin] py-[1.6vmin]" : "rounded-[28px] px-[2.5vmin] py-[1.2vmin]"}`}>
-      <div className="grid min-w-0 gap-[0.5vmin]">
-        <p className={big ? "text-[clamp(1.25rem,3vmin,2.75rem)]" : "text-[clamp(1rem,2vmin,1.75rem)]"}>{t.joinAt} <b>{location.host}/play</b></p>
-        {big && <p className="text-[clamp(1rem,2.2vmin,2rem)] text-soft">{t.orWithCode}</p>}
-      </div>
-      <p aria-label={`Code ${view.code.split("").join(" ")}`} className={`flex font-display font-extrabold text-ink ${big ? "gap-[1vmin] text-[clamp(2rem,8vmin,6.5rem)]" : "gap-[.8vmin] text-[clamp(1.4rem,4vmin,3rem)]"}`}>
-        {view.code.split("").map((c, i) => (
-          <span key={i} aria-hidden className={`flex items-center justify-center bg-lime ${big ? "h-[1.25em] w-[.95em] rounded-[.28em]" : "h-[1.3em] w-[1em] rounded-[.25em]"}`}>{c}</span>
-        ))}
-      </p>
-      {qr && <img src={qr} alt={`QR code de la room ${view.code}`}
-        className={`shrink-0 rounded-[22px] bg-white p-2 ${big ? "h-[clamp(5rem,17vmin,14rem)] w-[clamp(5rem,17vmin,14rem)]" : "h-[clamp(4rem,10vmin,8rem)] w-[clamp(4rem,10vmin,8rem)]"}`} />}
-    </header>
-  );
-}
-
-/** Joueurs inscrits : grand écran = pastilles (largeur du pseudo), téléphone = tuiles sur 2 colonnes ; la liste défile seule. */
-export function PlayerGrid({ players, big }: { players: PlayerInfo[]; hostId: string | null; big?: boolean }) {
-  return big ? <LobbyPlayers players={players} /> : <PlayerTiles players={players} />;
-}
-
 /** Fin de partie : points de la partie (locaux) et score global de la room. Podium + classement. */
-export function Results({ view }: { view: RoomView; big?: boolean }) {
+export function Results({ view }: { view: RoomView }) {
   // « Qui est le plus… ? » ne compte pas de points : pas de classement à zéro.
   if (view.game?.id === "whoismost") return <p className="ds-t-title ds-display" style={{ margin: 0, textAlign: "center" }}>Partie terminée</p>;
   const qv = view.game?.view as QuizViewData | undefined;

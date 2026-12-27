@@ -63,6 +63,7 @@ export function Timer({ endsAt, totalMs, active, tone = "active", variant = "bar
   const d = useDrain(endsAt, totalMs, active);
   const color = timerColor(tone, t.frac, t.left);
   const urgent = active && tone === "active" && t.left > 0 && t.left <= 5000;
+  const hot = active && tone === "active" && t.left > 0 && t.left <= 4000; // animation « dernières secondes »
   const aria = `${t.secs} secondes restantes`;
   const trans = (prop: string): CSSProperties => ({ transition: d.go ? `${prop} ${d.duration}ms linear, stroke .4s, background-color .4s` : "none" });
 
@@ -76,7 +77,7 @@ export function Timer({ endsAt, totalMs, active, tone = "active", variant = "bar
 
   if (variant === "pill") {
     return (
-      <span role="timer" aria-label={label ?? aria} className={`inline-flex shrink-0 items-center gap-1.5 rounded-full bg-panel px-3.5 py-1.5 font-display text-xl font-extrabold tabular-nums ${urgent ? "timer-urgent" : ""} ${className}`} style={{ color: urgent ? color : undefined }}>
+      <span role="timer" aria-label={label ?? aria} className={`inline-flex shrink-0 items-center gap-1.5 rounded-full bg-panel px-3.5 py-1.5 font-display text-xl font-extrabold tabular-nums ${hot ? "timer-urgent" : ""} ${className}`} style={{ color: urgent ? color : undefined }}>
         <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke={color} strokeWidth="2.4" strokeLinecap="round" aria-hidden style={{ transition: "stroke .4s" }}><circle cx="12" cy="13" r="8" /><path d="M12 9v4l2.5 2M9 3h6" /></svg>{t.secs} s
       </span>
     );
@@ -86,13 +87,13 @@ export function Timer({ endsAt, totalMs, active, tone = "active", variant = "bar
   const R = 44, C = 2 * Math.PI * R;
   const dim = size ?? "clamp(3.5rem,13vmin,7rem)";
   return (
-    <span role="timer" aria-label={label ?? aria} className={`relative inline-grid shrink-0 place-items-center ${urgent ? "timer-urgent" : ""} ${className}`} style={{ width: dim, height: dim }}>
+    <span role="timer" aria-label={label ?? aria} className={`relative inline-grid shrink-0 place-items-center ${hot ? "timer-urgent" : ""} ${className}`} style={{ width: dim, height: dim }}>
       <svg viewBox="0 0 100 100" className="absolute inset-0 h-full w-full -rotate-90" aria-hidden>
         <circle cx="50" cy="50" r={R} fill="none" stroke={TRACK} strokeWidth="9" />
         <circle cx="50" cy="50" r={R} fill="none" stroke={color} strokeWidth="9" strokeLinecap="round" strokeDasharray={C}
           className="motion-reduce:!transition-none" style={{ strokeDashoffset: C * (1 - (d.go ? 0 : d.from)), ...trans("stroke-dashoffset") }} />
       </svg>
-      <span className="relative font-display font-extrabold leading-none tabular-nums" style={{ fontSize: `calc(${dim} * .4)`, color: urgent ? color : "#F6F3FF" }}>{t.secs}</span>
+      <span key={hot ? t.secs : "n"} className={`relative font-display font-extrabold leading-none tabular-nums ${hot ? "timer-tick" : ""}`} style={{ fontSize: `calc(${dim} * .4)`, color: urgent ? color : "#F6F3FF" }}>{t.secs}</span>
     </span>
   );
 }

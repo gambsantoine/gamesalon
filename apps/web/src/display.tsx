@@ -1,19 +1,20 @@
-import { createContext, useContext, useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import type { RoomView } from "@salon/core";
 import { THEMES } from "@salon/game-quiz";
 import { hueColor } from "./avatar";
 import { conn, useNet } from "./net";
-import { t, tb, tu, tw } from "./i18n";
+import { t, tb, tw } from "./i18n";
 import { ThemeGallery } from "./ThemeGallery";
-import { QuizAnswers, QuizTimer, SoundToggle, SpeedBoard, quizStatus, tq, type QuizViewData } from "./pages/QuizView";
+import { QuizAnswers, QuizTimer, SoundWarning, SpeedBoard, quizStatus, tq, type QuizViewData } from "./pages/QuizView";
 import { AnsweredStack, QuizImage, QuizMeta, QuizNote, Verdict } from "./ds/quiz";
 import { GameView } from "./pages/GameView";
 import { useQuizSounds } from "./sound";
 /** Reste monté pendant toute la partie (y compris les résultats) : joue les sons du quiz sur l'écran principal. */
-function SoundDriver({ view }: { view: RoomView }) { useQuizSounds(view, true); return null; } // le son se débloque avec le bouton de l’en-tête (SoundToggle)
+function SoundDriver({ view }: { view: RoomView }) { useQuizSounds(view, true); return null; } // le son se débloque avec le bouton de l’en-tête (SoundWarning)
 import { WideLobby } from "./ds/lobby";
-import { Button, Prompt, Screen, useAutoScroll } from "./ds";
-import { GAMES, GameCard, Games, Hint, Recap, Wizard } from "./ds/pick";
+import { Button, Prompt, Screen } from "./ds";
+import { GAMES, GameCard, Games, Hint, Wizard } from "./ds/form";
+import { Recap } from "./ds/pick";
 import { cornerCount } from "./ds/shell";
 import { FinalRanking, resultRows } from "./ds/results";
 import { BLIND_THEMES } from "@salon/game-blindtest/meta";
@@ -26,7 +27,6 @@ import { undercoverStatus } from "./pages/UndercoverView";
 const GAME_LABELS: Record<string, string> = { demo: "Démo buzz", quiz: "Quiz", blindtest: "Blind test", whoismost: "Le Grand Vote", uyw: "Use Your Words", undercover: "Undercover" };
 export const gameLabel = (id: string) => GAME_LABELS[id] ?? id;
 
-const display: CSSProperties = { fontFamily: "'Bricolage Grotesque', system-ui, sans-serif" };
 /** Barre du bas : mode + statut du lobby à gauche, actions de l'hôte / réactions à droite. Le code de room est dans l'en-tête, jamais ici. */
 function Bar({ view, left, note, children }: { view: RoomView; left: ReactNode; note?: string; children?: ReactNode }) {
   const lobby = view.phase === "lobby";
@@ -78,7 +78,7 @@ function StageQuiz({ view }: { view: RoomView }) {
   return (
     <Screen code={view.code} roomLabel={t.roomLabel} foot={foot}
       title={<QuizMeta tag={q.multiple ? tq.multiple : undefined}>{tq.question} {g.index + 1}/{g.total}</QuizMeta>}
-      timer={<QuizTimer g={g} />} tools={<SoundToggle />}>
+      timer={<QuizTimer g={g} />} tools={<SoundWarning />}>
       {summary ? <SpeedBoard view={view} rows={g.speeds ?? []} auto={tv} /> : (
         <>
           <Prompt text={q.text} />
@@ -94,7 +94,7 @@ function StageQuiz({ view }: { view: RoomView }) {
 // ---- Résultats ------------------------------------------------------------------------------------------------------------
 function StageResults({ view }: { view: RoomView }) {
   // « Qui est le plus… ? » ne compte pas de points : pas de classement à zéro.
-  if (view.game?.id === "whoismost") return <Screen code={view.code} roomLabel={t.roomLabel} corners={1}><Prompt text="Partie terminée" /><p className="ds-t-sub">L’hôte peut relancer un jeu depuis son écran.</p></Screen>;
+  if (view.game?.id === "whoismost") return <Screen code={view.code} roomLabel={t.roomLabel}><Prompt text="Partie terminée" /><p className="ds-t-sub">L’hôte peut relancer un jeu depuis son écran.</p></Screen>;
   const qv = view.game?.view as QuizViewData | undefined;
   return <FinalRanking rows={resultRows(view, qv?.rights, qv?.total)} auto />;
 }
@@ -206,11 +206,10 @@ function Choosing({ view }: { view: RoomView }) {
   const recapCount = blind ? (bTheme?.count ?? BLIND_THEMES.reduce((n, x) => n + x.count, 0)) : qTheme ? qTheme.questions.length : THEMES.reduce((n, x) => n + x.questions.length, 0);
   const allRows = blind ? blindThemeRows(match) : quizThemeRows(match);
   const title = settings ? (c.game === "whoismost" ? tw.chooseMode : c.game === "blindtest" ? tb.settings : "Quiz : réglages") : theme ? (blind ? "Blind test : choisis une playlist" : "Quiz : choisis un thème") : "Choisis le jeu";
-  const next = settings ? "Lancer ›" : `Sélectionner ${theme ? recapName : gameLabel(selId)} ›`;
   return (
     <>
       <p role="status" aria-live="polite" className="sr-only">{settings ? "L’hôte règle la partie" : theme ? `L’hôte choisit le thème : ${(blind ? BLIND_THEMES : THEMES).find((x) => x.id === themeId)?.name ?? tq.allThemes}` : "L’hôte choisit le jeu"}</p>
-      <Wizard mirror steps={stepLabels} now={stepNow} title={title} next={<Button tabIndex={-1} aria-hidden>{next}</Button>}
+      <Wizard mirror steps={stepLabels} now={stepNow} title={title}
         note={`L’hôte ${settings ? "règle la partie" : theme ? "choisit le thème" : "choisit le jeu"} sur son téléphone ou son ordinateur`}>
         {!theme && !settings ? (
           <Games>{GAMES.filter((g) => g.id !== "demo" && view.games.includes(g.id)).map((g) => <GameCard key={g.id} g={g} on={selId === g.id} />)}</Games>

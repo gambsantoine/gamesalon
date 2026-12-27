@@ -6,7 +6,7 @@ import { conn } from "../net";
 import { t, tb } from "../i18n";
 import { Timer } from "../Timer";
 import { ThemePicker } from "../ThemeGallery";
-import { fmtSec, SoundToggle } from "./QuizView";
+import { fmtSec, SoundWarning } from "./QuizView";
 import { unlockAudio, useQuizSounds } from "../sound";
 import { Button, Choices, ChoiceCard, PlayerList, Prompt, Screen, StatusBar, useAutoScroll, type ChoiceState } from "../ds";
 import { Cover, Equalizer, ResultRow, Verdict, Vinyl } from "../ds/blind";
@@ -307,7 +307,7 @@ function BlindScreen({ view, g, big, timerSlot }: { view: RoomView; g: BlindView
     return (
       <Screen code={view.code} roomLabel={t.roomLabel} title={`${theme} · ${counter}`}
         timer={timing ? <Timer {...timerProps} variant="ring" size="max(44px, calc(60 * var(--s)))" /> : undefined}
-        tools={plays ? <SoundToggle /> : undefined}>
+        tools={plays ? <SoundWarning /> : undefined}>
         {content}
       </Screen>
     );
@@ -316,7 +316,7 @@ function BlindScreen({ view, g, big, timerSlot }: { view: RoomView; g: BlindView
   return (
     <div className="ds-screen">
       <main className="ds-body">
-        <div className="bt-meta"><span className="ds-t-small bt-soft">{counter}</span>{isPlayer && view.mode === "distance" && <SoundToggle />}{pill && (timerSlot ? createPortal(pill, timerSlot) : pill)}</div>
+        <div className="bt-meta"><span className="ds-t-small bt-soft">{counter}</span>{isPlayer && view.mode === "distance" && <SoundWarning />}{pill && (timerSlot ? createPortal(pill, timerSlot) : pill)}</div>
         {content}
       </main>
     </div>

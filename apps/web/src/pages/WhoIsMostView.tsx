@@ -5,7 +5,8 @@ import { t, tw } from "../i18n";
 import { Avatar } from "../avatar";
 import { Timer } from "../Timer";
 import { Button, Prompt, Screen } from "../ds";
-import { OptionCard, OptionCards, Pill, Pills, PlayerTile, RankList, RankRow, TextField, TileGrid } from "../ds/who";
+import { OptionCard, OptionCards, Pill, Pills, TextField } from "../ds/form";
+import { PlayerTile, RankList, RankRow, TileGrid } from "../ds/who";
 import { PhoneWait } from "./QuizView";
 
 /** Ce que « Qui est le plus… ? » envoie à chaque rôle (voir `whoIsMostGame.view`). Jamais les votes individuels. */

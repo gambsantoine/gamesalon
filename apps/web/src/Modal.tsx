@@ -38,7 +38,7 @@ export function useDialog<T extends HTMLElement>(onClose: () => void, initial?: 
 
 /** Fenêtre de confirmation : Échap ou clic hors de la boîte pour annuler, focus sur « Annuler » par sécurité. */
 export function ConfirmModal({ title, children, confirmLabel, cancelLabel, danger, busy, onConfirm, onCancel }: {
-  page?: boolean; title: string; children: ReactNode; confirmLabel: string; cancelLabel: string;
+  title: string; children: ReactNode; confirmLabel: string; cancelLabel: string;
   danger?: boolean; busy?: boolean; onConfirm: () => void; onCancel: () => void;
 }) {
   const cancelRef = useRef<HTMLButtonElement>(null);
@@ -59,7 +59,7 @@ export function ConfirmModal({ title, children, confirmLabel, cancelLabel, dange
 
 /** Fenêtre de choix : chaque option est un gros bouton avec son explication. */
 export function ChoiceModal({ title, options, cancelLabel, onCancel }: {
-  page?: boolean; title: string; cancelLabel: string; onCancel: () => void;
+  title: string; cancelLabel: string; onCancel: () => void;
   options: { title: string; text: string; onPick: () => void }[];
 }) {
   const box = useDialog<HTMLDivElement>(onCancel);

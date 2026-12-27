@@ -28,17 +28,6 @@ export const tq = {
   rights: "Bonnes réponses", speedTitle: "Qui a répondu, et à quelle vitesse ?", noReply: "n'a pas répondu",
 };
 
-/** Compte à rebours calé sur l'horloge du serveur (REALTIME) ; 0 une fois la question terminée. */
-export function useCountdown(endsAt: number, active: boolean): number {
-  const [, setTick] = useState(0);
-  useEffect(() => {
-    if (!active) return;
-    const id = setInterval(() => setTick((n) => n + 1), 200);
-    return () => clearInterval(id);
-  }, [endsAt, active]);
-  return active ? Math.max(0, endsAt - conn.serverNow()) : 0; // calculé à chaque rendu : jamais d'ancienne valeur
-}
-
 /** Chrono du quiz : `head` = anneau (grand écran) ou pastille (téléphone), à mettre dans l'en-tête ; `bar` = barre fine. */
 export function QuizTimer({ g, part = "head" }: { g: QuizViewData; part?: "head" | "bar" }) {
   const layout = useLayout();
@@ -48,20 +37,14 @@ export function QuizTimer({ g, part = "head" }: { g: QuizViewData; part?: "head"
   return <Timer {...tp} variant={layout === "wide" ? "ring" : "pill"} size="max(3.5rem, calc(72 * var(--s)))" />;
 }
 
-/** Pastille 44 px : active le son (geste utilisateur requis par les navigateurs) puis coupe/remet le son. */
-export function SoundToggle({ className = "" }: { className?: string }) {
+/** Avertissement visible seulement si le son est bloqué par le navigateur ou coupé ; un toucher/clic le règle. */
+export function SoundWarning() {
   const { muted, unlocked } = useSoundState();
-  const on = unlocked && !muted;
-  const click = () => {
-    if (!unlocked) { unlockAudio(); setMuted(false); } else setMuted(!muted);
-  };
+  if (unlocked && !muted) return null;
   return (
-    <Button variant="icon" onClick={click} aria-pressed={on} aria-label={t.soundLabel} title={on ? t.soundMute : t.soundEnable} className={`${on ? "" : "opacity-70"} ${className}`}>
-      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
-        <path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" />
-        {on ? <path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11" /> : <path d="M16 9.5l5 5M21 9.5l-5 5" />}
-      </svg>
-    </Button>
+    <button type="button" className="snd-warn" role="status" onClick={() => { unlockAudio(); setMuted(false); }}>
+      <span aria-hidden>🔇</span> {muted ? t.soundMuted : t.soundBlocked}
+    </button>
   );
 }
 
@@ -96,7 +79,6 @@ export function SpeedBoard({ view, rows, title = tq.speedTitle, auto }: { view: 
     </div>
   );
 }
-export const PhoneSpeeds = SpeedBoard;
 
 /** Écran « en attente » : le joueur n'a rien à faire. */
 export const PhoneWait = ({ title = "Aucune action pour le moment", sub = "Attends la prochaine question." }: { title?: string; sub?: string }) => <WaitPanel title={title} sub={sub} />;
@@ -116,17 +98,6 @@ export function QuizAnswers({ g, state, picked = [], onPick }: { g: Pick<QuizVie
       })}
     </AnswerGrid>
   );
-}
-
-/** Une réponse, pour les jeux qui s'appuient sur les cartes du quiz (Blind test). */
-export function ChoiceCard({ i, c, g, state, onClick, checked }: {
-  i: number; c: Choice; g: Pick<QuizViewData, "question" | "myChoices" | "counts">; checked?: boolean; big?: boolean; dense?: boolean; // big / dense : ignorés (la disposition suit l'écran)
-  state: "open" | "locked" | "reveal"; onClick?: () => void;
-}) {
-  const right = !!g.question.correct?.includes(i), mine = !!g.myChoices?.includes(i);
-  const st: AnswerState = state === "reveal" ? (right ? "right" : "dim") : checked || (mine && state === "locked") ? "picked" : "idle";
-  return <AnswerCard i={i} text={c.text} image={c.image} state={st} mine={state === "reveal" && mine} box={g.question.multiple && state !== "reveal"} checked={checked}
-    count={state === "reveal" ? g.counts?.[i] : undefined} onClick={onClick} />;
 }
 
 /** Haptique léger (si l'appareil le permet) : confirme un appui sans bruit. */
@@ -170,7 +141,7 @@ function PhoneQuiz({ view, g, timerSlot }: { view: RoomView; g: QuizViewData; ti
   const title = ok ? tq.right : part ? tq.partial : tq.wrong;
   const counter = `${tq.question} ${g.index + 1}/${g.total}`;
   const mine = (g.speeds ?? []).find((x) => x.playerId === view.you.playerId);
-  const sound = !mainScreen && isPlayer ? <SoundToggle /> : null; // distanciel : ce téléphone est le seul écran
+  const sound = !mainScreen && isPlayer ? <SoundWarning /> : null; // distanciel : ce téléphone est le seul écran
   const top = (
     <div className="flex shrink-0 items-center justify-between gap-2">
       <QuizMeta tag={q.multiple ? tq.multiple : undefined}>{counter}</QuizMeta>{sound}

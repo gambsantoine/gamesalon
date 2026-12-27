@@ -3,7 +3,7 @@ import QRCode from "qrcode";
 import type { PlayerInfo, RoomView } from "@salon/core";
 import { Avatar, type Profile } from "../avatar";
 import { conn } from "../net";
-import { t, tb, tu, tw } from "../i18n";
+import { t, tb, tw } from "../i18n";
 import { ConfirmModal } from "../Modal";
 import { PlayerTiles } from "../ds/lobby";
 import { QuizSetup, themeLabel, useQuizOptions } from "./QuizView";
@@ -11,7 +11,7 @@ import { BlindSetup, blindThemeLabel, useBlindOptions } from "./BlindTestView";
 import { WhoSetup, useWhoOptions } from "./WhoIsMostView";
 import { useChoosing, useDraftSync } from "../display";
 import { Button } from "../ds";
-import { Alert, GAMES, GameCard, Games, Hint, Wizard } from "../ds/pick";
+import { Alert, GAMES, GameCard, Games, Hint, Wizard } from "../ds/form";
 import { FullscreenButton } from "../Install";
 
 /** Écrans de l'hôte sur son téléphone en mode salon : lobby (TelHote), choix du jeu (TelChoixJeu), thème du quiz (TelChoixQuiz). */
@@ -139,7 +139,7 @@ export function HostLobbyBody({ view, status }: { view: RoomView; status: string
         <p role="status" aria-live="polite" className={`text-sm font-bold text-lime ${copied ? "" : "sr-only"}`}>{copied ? "Lien copié" : ""}</p>
       </section>
 
-      <section aria-labelledby="hl-players" className="grid min-h-0 content-start gap-2.5">
+      <section aria-labelledby="hl-players" className="grid shrink-0 content-start gap-2.5">
         <div className="flex items-baseline justify-between gap-2">
           <h2 id="hl-players" className="font-display text-[1.375rem] font-extrabold">{t.players}</h2>
           <span aria-live="polite" className="text-[0.9375rem] font-bold text-soft">{view.players.length} dans la room</span>
@@ -150,7 +150,7 @@ export function HostLobbyBody({ view, status }: { view: RoomView; status: string
             const inner = (
               <>
                 <Avatar seed={p.avatar} size={44} />
-                <span className="flex min-w-0 items-center gap-1.5 text-[1.0625rem] font-extrabold"><span className="[overflow-wrap:anywhere]">{p.pseudo}</span></span>
+                <span className="flex min-w-0 items-center gap-1.5 text-base font-extrabold"><span className="[overflow-wrap:anywhere]">{p.pseudo}</span></span>
               </>
             );
             return (

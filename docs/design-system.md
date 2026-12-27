@@ -18,3 +18,5 @@ Code : `apps/web/src/ds/` (`tokens.css`, `index.tsx`, `useLayout.ts`). Catalogue
 
 ## Composants
 `Screen`, `Button` (lime / ghost / danger / icon), `PlayerChip`, `PlayerList`, `Prompt`, `Choices` + `ChoiceCard`, `StatusBar`, `SecretCard`, `RotateOverlay`, `useAutoScroll`.
+Formulaires et choix (`ds/form.tsx`, ré-exportés par `ds`) : `Wizard` (assistant plein écran / fenêtre / miroir TV), `GAMES`, `GameCard` + `Games`, `SearchBox`, `Alert`, `Hint`, `OptionCard` + `OptionCards`, `Pill` + `Pills`, `TextField`.
+Propres à un écran, hors socle : `ds/who.tsx` (tuiles joueur, classement du Grand Vote), `ds/pick.tsx` (`Recap`), `ds/quiz.tsx`, `ds/blind.tsx`, `ds/undercover.tsx`, `ds/lobby.tsx`, `ds/results.tsx`, `ds/entry.tsx`.

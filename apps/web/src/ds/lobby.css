@@ -4,7 +4,7 @@
 .lob { flex: 1; min-height: 0; width: 100%; max-width: var(--ds-content); margin-inline: auto; display: flex; flex-direction: column; gap: calc(16 * var(--s)); color: var(--ds-text); }
 .lob-main { flex: 1; min-height: 0; display: flex; align-items: center; gap: calc(32 * var(--s)); }
 .lob-col { flex: 1; min-width: 0; height: 100%; display: flex; flex-direction: column; gap: calc(16 * var(--s)); }
-.lob-join { align-self: center; max-width: 100%; box-sizing: border-box; flex: none; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: calc(24 * var(--s)); padding: calc(12 * var(--s)) calc(24 * var(--s)); border-radius: calc(28 * var(--s)); background: var(--ds-panel); }
+.lob-join { align-self: center; max-width: calc(100% - 4 * (max(var(--ds-tap), calc(46 * var(--s))) + 10px)); /* ne passe jamais sous les icônes d’angle (verrou, quitter), des deux côtés pour rester centré */ box-sizing: border-box; flex: none; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: calc(24 * var(--s)); padding: calc(12 * var(--s)) calc(24 * var(--s)); border-radius: calc(28 * var(--s)); background: var(--ds-panel); }
 .lob-join p { margin: 0; }
 .lob-code { display: flex; gap: calc(8 * var(--s)); }
 .lob-code span { display: flex; align-items: center; justify-content: center; width: max(30px, calc(52 * var(--s))); height: max(40px, calc(66 * var(--s))); border-radius: calc(14 * var(--s)); background: var(--ds-lime); color: var(--ds-ink); font-family: "Bricolage Grotesque", system-ui, sans-serif; font-size: max(26px, calc(46 * var(--s))); font-weight: 800; }
@@ -16,6 +16,7 @@
 .lob-note { margin: 0; align-self: center; display: flex; align-items: center; justify-content: center; gap: calc(12 * var(--s)); flex: none; max-width: 100%; box-sizing: border-box; padding: calc(8 * var(--s)) calc(24 * var(--s)); border-radius: calc(28 * var(--s)); background: var(--ds-card); color: var(--ds-soft); text-align: center; }
 .lob-note svg { flex: none; width: max(18px, calc(24 * var(--s))); height: max(18px, calc(24 * var(--s))); }
 .lob-note[data-warn="true"] { background: #FFB43D; color: var(--ds-ink); font-weight: 800; }
+.lob > .lob-col { height: auto; flex: 1; min-height: 0; } /* sans QR géant (hôte, distanciel) : la colonne prend la place restante, la liste défile */
 .lob-list { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: safe center; }
 .lob-list .ds-players { min-height: 0; }
 .lob-empty { margin: auto; color: var(--ds-soft); text-align: center; }

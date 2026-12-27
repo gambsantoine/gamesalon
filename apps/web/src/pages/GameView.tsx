@@ -1,7 +1,6 @@
 import type { RoomView } from "@salon/core";
 import { conn } from "../net";
 import { t } from "../i18n";
-import { Avatar } from "../avatar";
 import { QuizView } from "./QuizView";
 import { BlindTestView } from "./BlindTestView";
 import { WhoIsMostView } from "./WhoIsMostView";
@@ -39,18 +38,3 @@ export function GameView({ view, big, timerSlot }: { view: RoomView; big?: boole
   );
 }
 
-export function Scoreboard({ view, big }: { view: RoomView; big?: boolean }) {
-  const live = view.game?.scores ?? {};
-  const total = (p: { playerId: string; score: number }) => p.score + (live[p.playerId] ?? 0);
-  const sorted = [...view.players].sort((a, b) => total(b) - total(a));
-  return (
-    <ul className="grid gap-2">
-      {sorted.map((p) => (
-        <li key={p.playerId} className={`flex items-center justify-between rounded-full bg-card px-5 ${big ? "py-3 text-[clamp(1.1rem,2.6vmin,2rem)]" : "py-2"} ${p.present ? "" : "opacity-50"}`}>
-          <span className="flex min-w-0 items-center gap-2 font-bold"><Avatar seed={p.avatar} size={big ? 44 : 28} /> {p.pseudo}{!p.present && ` (${t.absent})`}</span>
-          <b className="font-display text-xl font-extrabold">{total(p)}</b>
-        </li>
-      ))}
-    </ul>
-  );
-}

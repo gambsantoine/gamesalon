@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { blindThemeRows, quizThemeRows, setChoosingDraft, type ThemeItem } from "./display";
-import { SearchBox } from "./ds/pick";
+import { SearchBox } from "./ds/form";
 
 /**
  * Galerie de thèmes / playlists, commune au quiz et au blind test, à l'ordinateur de l'hôte, à son téléphone et à la TV.

@@ -1,4 +1,4 @@
-import { useRef, type InputHTMLAttributes, type ReactNode } from "react";
+import { useRef, type ReactNode } from "react";
 import { Avatar } from "../avatar";
 import { useAutoScroll, useLayout } from "./useLayout";
 import "./who.css";
@@ -34,21 +34,3 @@ export function RankRow({ rank, color, avatar, name, tag, value }: { rank: numbe
   );
 }
 export const RankList = ({ label, children }: { label: string; children: ReactNode }) => <ol className="who-rank" aria-label={label}>{children}</ol>;
-
-/** Grande carte d'option (réglages) : emoji décoratif, titre, sous-titre. Radio. */
-export function OptionCard({ on, color, emoji, title, sub, onClick }: { on: boolean; color: string; emoji: string; title: string; sub: string; onClick: () => void }) {
-  return (
-    <button type="button" role="radio" aria-checked={on} onClick={onClick} className="who-opt" style={{ ["--opt" as string]: color }}>
-      <i aria-hidden>{emoji}</i><b>{title}</b><span>{sub}</span>
-    </button>
-  );
-}
-export const OptionCards = ({ label, children }: { label: string; children: ReactNode }) => <div role="radiogroup" aria-label={label} className="who-opts">{children}</div>;
-
-/** Pastille de réglage : radio (`role="radio"`) ou case à cocher (`pressed`). */
-export function Pill({ on, radio, onClick, children }: { on: boolean; radio?: boolean; onClick: () => void; children: ReactNode }) {
-  return <button type="button" className="who-pill" onClick={onClick} {...(radio ? { role: "radio", "aria-checked": on } : { "aria-pressed": on })}>{children}</button>;
-}
-export const Pills = ({ label, radio, children }: { label: string; radio?: boolean; children: ReactNode }) => <div role={radio ? "radiogroup" : "group"} aria-label={label} className="who-pills">{children}</div>;
-
-export const TextField = ({ className = "", ...p }: InputHTMLAttributes<HTMLInputElement>) => <input {...p} className={`who-field ${className}`} />;

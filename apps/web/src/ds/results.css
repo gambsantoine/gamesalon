@@ -23,3 +23,6 @@
 .res-list .res-name { flex: 1; font-size: max(15px, calc(24 * var(--s) * var(--fk, 1))); }
 .res-sum { flex: none; color: var(--ds-lime); white-space: nowrap; text-align: right; font-size: max(16px, calc(28 * var(--s) * var(--fk, 1))); }
 .res-name small { display: block; margin-top: 2px; color: var(--ds-soft); font-family: system-ui, sans-serif; font-weight: 700; font-size: max(12px, calc(16 * var(--s))); }
+
+/* Grand écran : lignes bornées, sinon pseudo et score sont séparés par un grand vide. */
+@media (min-width: 768px) { .res .res-list { width: 100%; max-width: calc(820 * var(--s)); margin-inline: auto; } }

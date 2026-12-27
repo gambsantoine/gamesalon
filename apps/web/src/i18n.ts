@@ -122,9 +122,8 @@ export const fr = {
   kickTitle: "Exclure ce joueur ?",
   kickText: "{name} sera retiré de la room.",
   tvConnecting: "Connexion à la room…",
-  soundLabel: "Son du quiz",
-  soundEnable: "Activer le son",
-  soundMute: "Couper le son",
+  soundBlocked: "Son bloqué : touchez l’écran",
+  soundMuted: "Son coupé : touchez pour réactiver",
 };
 /** Textes du blind test. */
 export const tb = {
@@ -184,7 +183,7 @@ export const tb = {
   theme: "Thème",
   allThemes: "Tous les thèmes",
   mix: "Mélange",
-  chooseTheme: "Blind test : choisis un thème",
+  chooseTheme: "Blind test : choisis une playlist",
   settings: "Blind test : réglages",
   settingsNote: "15 morceaux tirés au hasard. Chaque morceau a sa durée ; l’écoute se fait sur l’écran principal, jamais sur les téléphones.",
   startsOnValidate: "Le blind test démarre dès que tu valides.",
