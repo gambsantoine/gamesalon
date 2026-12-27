@@ -2,7 +2,7 @@ import { createRequire } from "node:module";
 import type { DatabaseSync as DB } from "node:sqlite";
 import { createHash, timingSafeEqual } from "node:crypto";
 
-export const RETENTION_MS = 365 * 24 * 3600 * 1000;
+export const RETENTION_MS = 48 * 3600 * 1000;
 
 // Chargé via require : Vite ne connaît pas encore node:sqlite comme module natif.
 const { DatabaseSync } = createRequire(import.meta.url)("node:sqlite") as typeof import("node:sqlite");
@@ -54,7 +54,7 @@ export class Devices {
     this.db.prepare("DELETE FROM devices WHERE deviceId = ?").run(deviceId);
   }
 
-  /** ROOM-20 : suppression après 12 mois sans visite. */
+  /** ROOM-20 : suppression après 48 h sans visite. */
   purgeStale(now = Date.now()): number {
     return Number(this.db.prepare("DELETE FROM devices WHERE lastVisit < ?").run(now - RETENTION_MS).changes);
   }

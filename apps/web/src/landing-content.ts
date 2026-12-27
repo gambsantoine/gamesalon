@@ -18,5 +18,5 @@ export const FAQ = [
   { q: "Combien de joueurs peuvent jouer ensemble ?", a: "Un salon accueille jusqu'à 24 joueurs. L'hôte peut aussi le verrouiller pour que plus personne ne puisse entrer." },
   { q: "Sur quels appareils peut-on jouer ?", a: "Sur tout appareil doté d'un navigateur web récent : téléphone, tablette, ordinateur ou TV. Il n'y a rien à installer." },
   { q: "Le projet est-il open source ?", a: "Oui, le jeu est gratuit et open source." },
-  { q: "Quelles données sont stockées ?", a: "Ton pseudo, ton avatar et un identifiant d'appareil sont enregistrés dans le stockage local de ton navigateur pour te reconnaître et reprendre ta partie. Ils sont aussi mémorisés 12 mois sur nos serveurs. « Oublier cet appareil » (page Jouer) les supprime de l'appareil et des serveurs." },
+  { q: "Quelles données sont stockées ?", a: "Ton pseudo, ton avatar et un identifiant d'appareil sont enregistrés dans le stockage local de ton navigateur pour te reconnaître et reprendre ta partie. Nos serveurs ne gardent que ce qui est nécessaire au jeu (pseudo, avatar, identifiant d'appareil et jeton d'accès), au plus 48 h après ta dernière visite, puis tout est supprimé. « Oublier cet appareil » (page Jouer) les supprime tout de suite de l'appareil et des serveurs." },
 ] as const;

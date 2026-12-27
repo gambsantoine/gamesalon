@@ -522,7 +522,7 @@ export function createApp(opts: AppOptions) {
     }
     msgLimit.prune(); createLimit.prune(); codeLimit.prune(); emojiLimit.prune();
   }, opts.sweepMs ?? 1_000);
-  const purgeTimer = setInterval(() => devices.purgeStale(), 24 * 3600 * 1000);
+  const purgeTimer = setInterval(() => devices.purgeStale(), 3600 * 1000);
   for (const t of [pingTimer, sweepTimer, purgeTimer]) t.unref();
 
   return {

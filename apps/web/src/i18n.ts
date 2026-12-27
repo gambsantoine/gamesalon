@@ -64,7 +64,7 @@ export const fr = {
   kick: "Exclure",
   newRoom: "Nouvelle room",
   forget: "Oublier cet appareil",
-  retention: "Cet appareil mémorise un identifiant et ton dernier pseudo pendant 12 mois.",
+  retention: "Nous ne gardons que le nécessaire au jeu (pseudo, avatar, identifiant d'appareil), 48 h au plus.",
   reconnecting: "Connexion perdue, reconnexion…",
   waitingHost: "En attente de l'hôte…",
   results: "Résultats",

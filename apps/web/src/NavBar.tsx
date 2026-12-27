@@ -60,7 +60,7 @@ export function LegalFooter({ children }: { children?: React.ReactNode }) {
         <div className="mt-2 max-w-2xl space-y-2 rounded-2xl bg-panel p-4 leading-relaxed">
           <p><strong className="text-[#F6F3FF]">Éditeur.</strong> Salon Game, jeu de société en ligne gratuit. Coordonnées de l’éditeur : à compléter par l’exploitant du site.</p>
           <p><strong className="text-[#F6F3FF]">Sur cet appareil.</strong> Ton pseudo, ton avatar et un identifiant d’appareil sont enregistrés dans le stockage local du navigateur, uniquement pour te reconnaître et reprendre ta partie.</p>
-          <p><strong className="text-[#F6F3FF]">Sur nos serveurs.</strong> L’identifiant d’appareil, le pseudo et l’avatar sont mémorisés 12 mois.</p>
+          <p><strong className="text-[#F6F3FF]">Sur nos serveurs.</strong> Nous ne stockons que les données nécessaires au jeu : pseudo, avatar, jeton d’accès et identifiant d’appareil. Elles ne sont jamais conservées plus de 48 h après ta dernière visite, puis supprimées.</p>
           <p><strong className="text-[#F6F3FF]">Tes droits.</strong> « Oublier cet appareil » (page Jouer) supprime ces données de cet appareil et de nos serveurs.</p>
         </div>
       </details>
