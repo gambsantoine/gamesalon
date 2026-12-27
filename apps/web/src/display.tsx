@@ -13,6 +13,7 @@ import { useQuizSounds } from "./sound";
 /** Reste monté pendant toute la partie (y compris les résultats) : joue les sons du quiz sur l'écran principal. */
 function SoundDriver({ view }: { view: RoomView }) { useQuizSounds(view, true); return view.game?.id === "blindtest" ? null : <SoundUnlock />; } // blind test : son activé par le bouton de l’écran (un seul bouton)
 import { ConfirmModal } from "./Modal";
+import { useAutoScroll } from "./ds";
 import { BLIND_THEMES } from "@salon/game-blindtest/meta";
 import { blindStatus } from "./pages/BlindTestView";
 import { WhoSetup, whoStatus } from "./pages/WhoIsMostView";
@@ -64,27 +65,6 @@ function useBox<T extends HTMLElement>() {
     return () => ro.disconnect();
   }, []);
   return [ref, box] as const;
-}
-
-/** Liste plus haute que son cadre : sur la TV elle défile seule (aller-retour avec pause aux extrémités). */
-function useAutoScroll(ref: { current: HTMLElement | null }, on: boolean, dep: number) {
-  useEffect(() => {
-    const el = ref.current;
-    if (!el || !on || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    let raf = 0, dir = 1, pauseUntil = performance.now() + 2500, y = 0, last = performance.now();
-    const tick = (now: number) => {
-      const max = el.scrollHeight - el.clientHeight;
-      if (max > 4 && now > pauseUntil) {
-        y = Math.min(max, Math.max(0, y + dir * 0.04 * (now - last)));
-        el.scrollTop = y;
-        if (y >= max || y <= 0) { dir = -dir; pauseUntil = now + 2500; }
-      }
-      last = now;
-      raf = requestAnimationFrame(tick);
-    };
-    raf = requestAnimationFrame(tick);
-    return () => cancelAnimationFrame(raf);
-  }, [ref, on, dep]);
 }
 
 const display: CSSProperties = { fontFamily: "'Bricolage Grotesque', system-ui, sans-serif" };

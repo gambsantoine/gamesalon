@@ -8,6 +8,8 @@ import { Play } from "./pages/Play";
 import { Room } from "./pages/Room";
 import { Dev, DevGate } from "./pages/Dev";
 import { DevScreen } from "./pages/DevScreen";
+import { DevDs } from "./pages/DevDs";
+import { RotateOverlay } from "./ds";
 import { DevMusic, DevSons } from "./pages/DevAudio";
 import { applyMeta, metaForPath } from "./seo";
 import { initPwa, autoFullscreenOnFirstTap } from "./pwa";
@@ -40,7 +42,7 @@ function App() {
     h.focus({ preventScroll: true });
     window.scrollTo(0, 0);
   }, [path]);
-  const dev = { "/dev": <Dev />, "/dev/screen": <DevScreen />, "/dev/sons": <DevSons />, "/dev/music": <DevMusic /> }[path];
+  const dev = { "/dev": <Dev />, "/dev/screen": <DevScreen />, "/dev/ds": <DevDs />, "/dev/sons": <DevSons />, "/dev/music": <DevMusic /> }[path];
   if (dev) return <DevGate fallback={<Landing />}>{dev}</DevGate>;
   if (path === "/tv") return <Tv />;
   if (path === "/link" || path.startsWith("/pair")) return <Link code={path.split("/")[2]} />;
@@ -52,4 +54,4 @@ function App() {
 initPwa();
 autoFullscreenOnFirstTap();
 initKeyboardWatch();
-createRoot(document.getElementById("root")!).render(<StrictMode><App /></StrictMode>);
+createRoot(document.getElementById("root")!).render(<StrictMode><App /><RotateOverlay /></StrictMode>);
