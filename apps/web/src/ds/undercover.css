@@ -31,7 +31,7 @@ textarea.ds-field { resize: none; }
 .ds-slot { width: min(100%, calc(560 * var(--s))); flex: none; }
 
 /* Téléphone : même scène que Screen (repère, chrono, contenu défilant, pied), sans code de room (déjà affiché par la page). */
-.ds-phone { display: flex; flex-direction: column; flex: 1; min-height: 0; width: 100%; gap: calc(12 * var(--s)); color: var(--ds-text); }
+.ds-phone { display: flex; flex-direction: column; flex: 1; min-height: 0; width: 100%; gap: calc(12 * var(--s)); padding-bottom: max(12px, env(safe-area-inset-bottom)); color: var(--ds-text); }
 .ds-phone > .ds-body { padding-inline: 0; }
 
 .ds-blank { display: inline-block; min-width: 4ch; border-bottom: calc(4 * var(--s)) solid var(--ds-lime); }

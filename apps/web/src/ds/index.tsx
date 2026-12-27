@@ -86,19 +86,17 @@ export const StatusBar = ({ children }: { children: ReactNode }) => <div classNa
 
 /** Mot secret : visible seulement tant qu'on maintient le doigt dessus. */
 /** Deux textes superposés dans la même cellule : la place est celle du plus grand, la boîte ne change jamais de taille. */
-const Swap = ({ show, a, b }: { show: boolean; a: string; b: string }) => (
+const Swap = ({ show, a, b }: { show: boolean; a: ReactNode; b: ReactNode }) => (
   <span className="ds-swap"><span style={{ visibility: show ? "hidden" : "visible" }}>{a}</span><span style={{ visibility: show ? "visible" : "hidden" }}>{b}</span></span>
 );
+const Eye = () => <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z" /><circle cx="12" cy="12" r="3" /></svg>;
 export function SecretCard({ hold, label, value, sub }: { hold: string; label: string; value: string; sub?: string }) {
   const [show, setShow] = useState(false);
   const hide = () => setShow(false);
   return (
     <button type="button" className="ds-secret" aria-pressed={show} aria-label={hold}
       onPointerDown={() => setShow(true)} onPointerUp={hide} onPointerLeave={hide} onPointerCancel={hide} onContextMenu={(e) => e.preventDefault()}>
-      <span className="ds-t-small" style={{ display: "flex", alignItems: "center", gap: 8, fontWeight: 700, color: "#E4DEFF" }}>
-        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z" /><circle cx="12" cy="12" r="3" /></svg>
-        <Swap show={show} a={hold} b={label} />
-      </span>
+      <span className="ds-t-small ds-secret-label"><Swap show={show} a={<><Eye />{hold}</>} b={<><Eye />{label}</>} /></span>
       <span className="ds-t-title"><Swap show={show} a="••••••" b={value} /></span>
       {sub && <span className="ds-t-small" style={{ color: "var(--ds-soft)", visibility: show ? "visible" : "hidden" }}>{sub}</span>}
     </button>
