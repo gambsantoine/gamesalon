@@ -1,5 +1,6 @@
 import { afterEach, describe, expect, it } from "vitest";
 import type { Ctx, GameEvent, Player } from "@salon/core";
+import scenes from "../content/sub-scenes.json";
 import { FINALE, INTRO_MS, MAX_PLAYERS, MINI_GAMES, PROMPT_MS, RESULTS_MS, cleanAnswer, uywGame as g, type MiniGame, type UywState } from "./index.js";
 
 const players = (n: number): Player[] => Array.from({ length: n }, (_, i) => ({ playerId: `p${i}`, pseudo: `P${i}`, avatar: "av:1" }));
@@ -150,5 +151,54 @@ describe("Use Your Words : moteur", () => {
     const s = g.initialState(undefined, players(3), ctx(1000));
     expect(g.resume?.(s, ctx())).toEqual([{ type: "timer", id: `s${s.step}`, endsAt: 1000 + INTRO_MS }]);
     expect(PROMPT_MS).toBeGreaterThan(0); expect(RESULTS_MS).toBeGreaterThan(0);
+  });
+
+  it("réglage : le nombre de manches choisi (1 à 5) remplace celui du jeu", () => {
+    use(fake("a"));
+    expect(g.initialState({ rounds: 3 }, players(3), ctx()).rounds).toBe(3);
+    expect(g.initialState({ rounds: 99 }, players(3), ctx()).rounds).toBe(5);
+    expect(g.initialState({ rounds: 0 }, players(3), ctx()).rounds).toBe(1);
+    expect(g.initialState({}, players(3), ctx()).rounds).toBeNull();
+    const s = g.initialState({ rounds: 1 }, players(3), ctx());
+    expect(g.view(s, "display")).toMatchObject({ rounds: 1 });
+  });
+});
+
+describe("Sub the Title", () => {
+  const sub = MINI_GAMES.find((m) => m.id === "sub-the-title")!;
+
+  it("barème et limites : 80 caractères, 45 s d'écriture, +150 par vote, −50 pour le House Censor", () => {
+    expect(sub).toMatchObject({ maxAnswer: 80, actionSeconds: 45, voteSeconds: 20, votePoints: 150, decoyPenalty: 50 });
+    expect(sub.rules).toHaveLength(3);
+  });
+
+  it("chaque scène a une vidéo, un poster, une description et un House Censor ; l'énoncé n'a plus de début/fin", () => {
+    for (const sc of scenes) expect(sc).toMatchObject({ video: expect.stringMatching(/^\/uyw\/sub\//), poster: expect.stringMatching(/^\/uyw\/sub\//), text: expect.any(String), censor: expect.any(String) });
+    const p = sub.pickPrompt(() => 0, []);
+    expect(Object.keys(p).sort()).toEqual(["decoys", "poster", "text", "video"]);
+    expect(p.decoys).toEqual([scenes[0]!.censor]);
+    expect(sub.pickPrompt(() => 0, [scenes[0]!.text]).text).toBe(scenes[1]!.text);
+  });
+
+  it("partie : réponses de 80 caractères, House Censor mêlé aux cartes, +150 / −50, clip dans la vue", () => {
+    use(sub);
+    let s = g.initialState(undefined, players(3), ctx());
+    s = timer(timer(s));
+    const sc = scenes.find((x) => x.text === s.prompt!.text)!;
+    expect(g.view(s, "display")).toMatchObject({ prompt: { video: sc.video, poster: sc.poster } });
+    expect(JSON.stringify(g.view(s, "display"))).not.toContain(sc.censor); // le censeur n'apparaît qu'avec les réponses
+    s = run(s, { playerId: "p0", name: "answer", data: { text: "x".repeat(200) } });
+    expect(s.answers.p0).toHaveLength(80);
+    s = answerAll({ ...s, answers: {} }, 3); s = timer(s);
+    expect(s.phase).toBe("vote");
+    expect(s.cards).toHaveLength(4);
+    const censor = s.cards.find((c) => c.author === null)!;
+    expect(censor.text).toBe(sc.censor);
+    s = run(s, { playerId: "p0", name: "vote", data: { card: censor.id } });
+    s = run(s, { playerId: "p1", name: "vote", data: { card: s.cards.find((c) => c.author === "p0")!.id } });
+    s = run(s, { playerId: "p2", name: "vote", data: { card: s.cards.find((c) => c.author === "p0")!.id } });
+    expect(s.phase).toBe("results");
+    expect(s.gain).toEqual({ p0: 300 - 50 });
+    expect(s.results.find((r) => r.author === null)).toMatchObject({ voters: ["p0"], points: -50 });
   });
 });

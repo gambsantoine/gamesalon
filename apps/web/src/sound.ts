@@ -81,10 +81,10 @@ export interface Cue { sound: SoundName; delay: number }
 function partySnap(view: RoomView): SoundSnap | null {
   const id = view.game?.id;
   if (id !== "uyw" && id !== "whoismost") return null;
-  const g = view.game!.view as { phase: string; endsAt: number; round?: number; pos?: number; index?: number; voteSeconds?: number } | undefined;
+  const g = view.game!.view as { phase: string; endsAt: number; gameIdx?: number; round?: number; index?: number } | undefined;
   if (!g) return null;
-  const phase = g.phase === "write" || g.phase === "vote" ? "question" : g.phase === "results" ? "reveal" : g.phase;
-  const qkey = id === "uyw" ? `r${g.round}${g.pos === undefined ? "" : `.${g.pos}`}` : `q${g.index}`;
+  const phase = g.phase === "action" || g.phase === "vote" ? "question" : g.phase === "results" ? "reveal" : g.phase;
+  const qkey = id === "uyw" ? `g${g.gameIdx}.r${g.round}` : `q${g.index}`;
   return { quiz: true, roomPhase: view.phase, qkey, phase, endsAt: g.endsAt, seconds: 0, verdict: "neutral", first: false };
 }
 

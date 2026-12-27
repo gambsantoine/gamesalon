@@ -6,17 +6,17 @@ import type { TextMode } from "./mock";
 
 /**
  * Écrans simulés des jeux de salon (Le Grand Vote, Use Your Words, Undercover) : une vue de jeu par phase, sans serveur.
- * Use Your Words est en veille côté serveur, mais reste testable ici.
  */
 export type PartyScenario =
   | "who-vote" | "who-voted" | "who-results"
-  | "uyw-intro" | "uyw-prompt" | "uyw-action" | "uyw-answers" | "uyw-vote" | "uyw-results" | "uyw-done"
+  | "uyw-intro" | "uyw-prompt" | "uyw-action" | "uyw-action-sent" | "uyw-answers" | "uyw-vote" | "uyw-vote-sent" | "uyw-vote-3" | "uyw-vote-10" | "uyw-results" | "uyw-results-10" | "uyw-done"
   | "uc-roles" | "uc-clues" | "uc-clues-white" | "uc-discussion" | "uc-vote" | "uc-reveal" | "uc-guess" | "uc-done";
 
 export const PARTY_SCENARIOS: { id: PartyScenario; label: string }[] = [
   { id: "who-vote", label: "Grand Vote · vote" }, { id: "who-voted", label: "Grand Vote · vote envoyé" }, { id: "who-results", label: "Grand Vote · Top 3" },
-  { id: "uyw-intro", label: "UYW · intro du jeu" }, { id: "uyw-prompt", label: "UYW · énoncé" }, { id: "uyw-action", label: "UYW · écriture" },
-  { id: "uyw-answers", label: "UYW · présentation des réponses" }, { id: "uyw-vote", label: "UYW · vote" }, { id: "uyw-results", label: "UYW · résultats" }, { id: "uyw-done", label: "UYW · classement final" },
+  { id: "uyw-intro", label: "UYW · intro du jeu" }, { id: "uyw-prompt", label: "UYW · scène" }, { id: "uyw-action", label: "UYW · écriture" }, { id: "uyw-action-sent", label: "UYW · réponse envoyée" },
+  { id: "uyw-answers", label: "UYW · lecture des réponses" }, { id: "uyw-vote", label: "UYW · vote" }, { id: "uyw-vote-sent", label: "UYW · vote envoyé" }, { id: "uyw-vote-3", label: "UYW · vote à 3" }, { id: "uyw-vote-10", label: "UYW · vote à 10" },
+  { id: "uyw-results", label: "UYW · résultats" }, { id: "uyw-results-10", label: "UYW · résultats à 10" }, { id: "uyw-done", label: "UYW · classement final" },
   { id: "uc-roles", label: "Undercover · mots secrets" }, { id: "uc-clues", label: "Undercover · indices" }, { id: "uc-clues-white", label: "Undercover · indices (Mr White)" },
   { id: "uc-discussion", label: "Undercover · discussion" }, { id: "uc-vote", label: "Undercover · vote" }, { id: "uc-reveal", label: "Undercover · révélation" },
   { id: "uc-guess", label: "Undercover · Mr White devine" }, { id: "uc-done", label: "Undercover · fin" },
@@ -48,25 +48,26 @@ function who(a: Args): WhoViewData {
 
 function uyw(a: Args): UywViewData {
   const ids = a.players.map((p) => p.playerId), n = ids.length, me = a.mine.playerId;
-  const phase = a.scenario.slice(4) as "intro" | "prompt" | "action" | "answers" | "vote" | "results" | "done";
-  const answers = ids.map((p, i) => ({ id: `c${i}`, text: stretch(["Je suis ton père", "Ceci n’est pas un sous-titre", "Passe-moi le sel", "Encore des pâtes ?", "Ça sent le brûlé"][i % 5]!, a.mode).slice(0, 60), author: p })); // 60 = limite de réponse du jeu
-  const decoy = { id: "decoy", text: "Le censeur a parlé", author: null as string | null };
-  const cards = [...answers, decoy].sort((x, y) => x.id.localeCompare(y.id));
+  const phase = a.scenario.slice(4).split("-")[0] as UywViewData["phase"];
+  const answers = ids.map((p, i) => ({ id: `c${i}`, text: (a.mode === "max" && i === 0 ? "M".repeat(80) : stretch(["Je suis ton père", "Ceci n’est pas un sous-titre", "Passe-moi le sel", "Encore des pâtes ?", "Ça sent le brûlé"][i % 5]!, a.mode)).slice(0, 80), author: p })); // 80 = limite de réponse du jeu
+  const censor = { id: "censor", text: "Ce n’est pas moi, je le jure.", author: null as string | null };
+  const cards = [...answers, censor].sort((x, y) => x.id.localeCompare(y.id));
   const total = n, answered = Math.floor(n * 0.6);
   const g: UywViewData = {
     phase, gameIdx: 0, games: 4, round: 1, rounds: 4, total, answered, voted: Math.floor(n * 0.5), scores: Object.fromEntries(ids.map((p, i) => [p, 150 * (n - i)])),
-    game: { id: "sub-the-title", name: "Sub the Title", emoji: "🎬", tagline: "Complète le sous-titre", rules: ["Un extrait sans paroles s’affiche.", "Écris le sous-titre manquant.", "Vote pour le plus drôle."], maxAnswer: 60 },
-    prompt: phase === "intro" ? null : { text: "Le héros s’arrête net et murmure", before: "« Je dois te dire quelque chose… ", after: " », dit-il." },
+    game: { id: "sub-the-title", name: "Sub the Title", emoji: "🎬", tagline: "Écris ce que disent les personnages.", rules: ["Regarde la scène : elle est muette.", "Écris ce que disent les personnages, en secret.", "Vote pour la meilleure réponse, pas la tienne."], maxAnswer: 80 },
+    prompt: phase === "intro" ? null : { text: stretch("Un chat fixe un plat renversé.", a.mode), video: "/uyw/sub/01.mp4", poster: "/uyw/sub/01.jpg" },
     startedAt: a.now - 5000, endsAt: phase === "intro" || phase === "prompt" || phase === "action" || phase === "vote" ? a.now + 15000 : 0,
   };
   if (phase === "answers" || phase === "vote") g.cards = cards.map(({ id: cid, text }) => ({ id: cid, text }));
   if (phase === "results") {
-    g.results = cards.map((c, i) => ({ id: c.id, text: c.text, author: c.author, voters: ids.slice(0, (i * 2) % n), points: c.author ? 150 * ((i * 2) % n) : -50 }));
+    g.results = cards.map((c, i) => ({ id: c.id, text: c.text, author: c.author, voters: ids.slice(0, c.author ? (i * 2) % n : Math.min(2, n)), points: c.author ? 150 * ((i * 2) % n) : -50 * Math.min(2, n) }));
     g.gain = Object.fromEntries(ids.map((p, i) => [p, i * 100 - 50]));
   }
   if (a.isPlayer) {
-    g.iAnswered = phase === "answers" || phase === "vote" || phase === "results";
-    g.iVoted = phase === "results";
+    g.iAnswered = phase === "answers" || phase === "vote" || phase === "results" || a.scenario === "uyw-action-sent";
+    g.iVoted = phase === "results" || a.scenario === "uyw-vote-sent";
+    if (a.scenario === "uyw-vote-sent") g.myVote = cards.find((c) => c.author !== me)!.id;
     g.mine = [`c${ids.indexOf(me)}`];
   } else { g.answeredIds = ids.slice(0, answered); g.votedIds = ids.slice(0, g.voted); }
   return g;

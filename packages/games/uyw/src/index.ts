@@ -37,6 +37,8 @@ export interface UywState {
   step: number;
   /** Identifiants des jeux, dans l'ordre de la partie. */
   seq: string[];
+  /** Nombre de manches choisi à la création (1 à 5) ; sinon celui du jeu. */
+  rounds: number | null;
   gameIdx: number;
   round: number;
   players: string[];
@@ -60,7 +62,7 @@ export interface UywState {
 type Res = { state: UywState; effects: Effect[] };
 const timerId = (step: number) => `s${step}`;
 const def = (s: UywState): MiniGame => gameById(s.seq[s.gameIdx]!)!;
-const roundsOf = (g: MiniGame) => g.rounds ?? DEFAULT_ROUNDS;
+const roundsOf = (s: UywState, g: MiniGame) => s.rounds ?? g.rounds ?? DEFAULT_ROUNDS;
 
 /** Texte de réponse propre : espaces réduits, coupé à la longueur permise ; vide = refusé. */
 export function cleanAnswer(raw: unknown, max: number): string | null {
@@ -134,7 +136,7 @@ function showResults(s: UywState, ctx: Ctx): Res {
 
 /** Après les résultats : manche suivante, jeu suivant (avec son intro), ou fin de partie. */
 function afterResults(s: UywState, ctx: Ctx): Res {
-  if (s.round + 1 < roundsOf(def(s))) return beginRound(s, ctx, s.round + 1);
+  if (s.round + 1 < roundsOf(s, def(s))) return beginRound(s, ctx, s.round + 1);
   if (s.gameIdx + 1 < s.seq.length) return intro(s, ctx, s.gameIdx + 1);
   const r = enter(s, ctx, "done", 0);
   return { state: { ...r.state, finished: true }, effects: r.effects };
@@ -155,16 +157,16 @@ function advance(s: UywState, ctx: Ctx): Res {
 
 const timerFor = (s: UywState): Effect[] => (s.endsAt > 0 && !s.finished ? [{ type: "timer", id: timerId(s.step), endsAt: s.endsAt }] : []);
 
-export const uywGame: GameModule<undefined, UywState> = {
+export const uywGame: GameModule<{ rounds?: number } | undefined, UywState> = {
   id: "uyw",
   hostPlays: true,
   minPlayers: MIN_PLAYERS,
   maxPlayers: MAX_PLAYERS,
 
-  initialState(_config, players: Player[], ctx) {
+  initialState(config, players: Player[], ctx) {
     const seq = sequence().map((g) => g.id);
     const base: UywState = {
-      phase: "intro", step: 0, seq, gameIdx: 0, round: 0, players: players.map((p) => p.playerId), prompt: null, used: {},
+      phase: "intro", step: 0, seq, rounds: Number.isInteger(config?.rounds) ? Math.min(5, Math.max(1, config!.rounds!)) : null, gameIdx: 0, round: 0, players: players.map((p) => p.playerId), prompt: null, used: {},
       answers: {}, cards: [], votes: {}, results: [], gain: {}, total: Object.fromEntries(players.map((p) => [p.playerId, 0])),
       startedAt: ctx.now, endsAt: 0, finished: false,
     };
@@ -211,10 +213,10 @@ export const uywGame: GameModule<undefined, UywState> = {
   view(s, role: Role, playerId?: string) {
     const g = s.phase === "done" ? undefined : def(s);
     const base = {
-      phase: s.phase, gameIdx: s.gameIdx, games: s.seq.length, round: s.round, rounds: g ? roundsOf(g) : 0,
+      phase: s.phase, gameIdx: s.gameIdx, games: s.seq.length, round: s.round, rounds: g ? roundsOf(s, g) : 0,
       game: g ? { id: g.id, name: g.name, emoji: g.emoji, tagline: g.tagline, rules: g.rules, maxAnswer: g.maxAnswer, ...(g.introVideo ? { introVideo: g.introVideo } : {}) } : null,
       // Les leurres ne sont jamais dans l'énoncé : ils n'apparaissent qu'avec les réponses.
-      prompt: s.prompt ? { text: s.prompt.text, ...(s.prompt.before !== undefined ? { before: s.prompt.before, after: s.prompt.after ?? "" } : {}), ...(s.prompt.image ? { image: s.prompt.image } : {}), ...(s.prompt.video ? { video: s.prompt.video } : {}) } : null,
+      prompt: s.prompt ? { text: s.prompt.text, ...(s.prompt.video ? { video: s.prompt.video } : {}), ...(s.prompt.poster ? { poster: s.prompt.poster } : {}) } : null,
       startedAt: s.startedAt, endsAt: s.endsAt, total: s.players.length,
       answered: Object.keys(s.answers).length, voted: Object.keys(s.votes).length,
       scores: s.total,

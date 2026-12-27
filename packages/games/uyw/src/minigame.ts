@@ -10,12 +10,10 @@
 export interface Prompt {
   /** La question, la phrase à compléter, la légende à écrire… */
   text: string;
-  /** Début et fin du sous-titre autour de la zone à remplir (jeux de sous-titre) : la réponse s'insère entre les deux. */
-  before?: string;
-  after?: string;
-  /** Média éventuel (chemin servi par le site) : image fixe, ou courte séquence vidéo SANS le son ni les paroles. */
-  image?: string;
+  /** Courte séquence vidéo SANS le son ni les paroles (chemin servi par le site). */
   video?: string;
+  /** Image fixe de repli de la vidéo (erreur de chargement, mouvement réduit). */
+  poster?: string;
   /** « Leurres de la maison » : fausses réponses mêlées aux vraies ; voter pour l'une d'elles fait perdre des points. */
   decoys?: string[];
 }

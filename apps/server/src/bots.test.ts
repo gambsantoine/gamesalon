@@ -19,4 +19,13 @@ describe("botMove", () => {
     expect(botMove("undercover", { phase: "clues", me: {}, myTurn: true }, "b")?.name).toBe("clue");
     expect(botMove("undercover", { phase: "clues", me: {}, myTurn: false }, "b")).toBeNull();
   });
+  it("Use Your Words : écrit une fois (80 car. max), vote pour une carte qui n'est pas la sienne", () => {
+    const w = botMove("uyw", { phase: "action", iAnswered: false, game: { maxAnswer: 10 } }, "b");
+    expect(w?.name).toBe("answer");
+    expect((w!.data as { text: string }).text.length).toBeLessThanOrEqual(10);
+    expect(botMove("uyw", { phase: "action", iAnswered: true }, "b")).toBeNull();
+    const vote = { phase: "vote", iVoted: false, mine: ["c0"], cards: [{ id: "c0" }, { id: "c1" }] };
+    expect(botMove("uyw", vote, "b")).toEqual({ name: "vote", data: { card: "c1" } });
+    expect(botMove("uyw", { ...vote, iVoted: true }, "b")).toBeNull();
+  });
 });

@@ -102,7 +102,7 @@ export interface Mock { view: RoomView; status: string }
 export function buildMock(scenario: Scenario, role: Role, seed: number, mode: TextMode, now = Date.now()): Mock {
   const r = rng(seed * 7919 + 13);
   const full = scenario === "lobby-full" || mode === "max";
-  const count = scenario === "lobby-full" || (scenario === "results" && mode === "max") ? 24 : scenario === "lobby" ? 1 + Math.floor(r() * 6) : 3 + Math.floor(r() * (full ? 20 : 6));
+  const count = scenario.startsWith("uyw-") && scenario.endsWith("-3") ? 3 : scenario.startsWith("uyw-") && scenario.endsWith("-10") ? 10 : scenario === "lobby-full" || (scenario === "results" && mode === "max") ? 24 : scenario === "lobby" ? 1 + Math.floor(r() * 6) : 3 + Math.floor(r() * (full ? 20 : 6));
   const cap = scenario.startsWith("uyw-") ? 10 : scenario.startsWith("uc-") ? 12 : 99; // limites réelles des jeux
   const players = makePlayers(r, Math.min(cap, Math.max(2, count)), mode, mode === "max" || scenario === "results");
   const mine = players[Math.floor(r() * players.length)]!;

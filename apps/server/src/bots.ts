@@ -5,6 +5,8 @@ export const BOT_NAMES = ["Bot Ada", "Bot Bob", "Bot Cléo", "Bot Dan", "Bot Eva
 export const BOT_AVATARS = ["renard", "panda", "lion", "grenouille", "pingouin", "koala", "hibou", "lapin", "tigre", "chien", "chat", "ours"];
 const CLUES = ["rond", "doux", "chaud", "vite", "grand", "vieux", "drôle", "bleu", "léger", "rare"];
 
+const LINES = ["Je te l'avais dit !", "Qui a éteint la lumière ?", "Encore des pâtes ce soir ?", "Ceci n'est pas une réponse.", "Passe-moi le sel, vite."];
+
 const pick = <T,>(a: T[], rnd: () => number): T => a[Math.floor(rnd() * a.length)]!;
 type V = Record<string, any>; // eslint-disable-line @typescript-eslint/no-explicit-any -- vue d'un jeu quelconque
 
@@ -30,6 +32,15 @@ export function botMove(gameId: string, v: V, me: string, rnd: () => number = Ma
         return c.length ? { name: "vote", data: { target: pick(c, rnd) } } : null;
       }
       return v.phase === "guess" && v.iGuess ? { name: "guess", data: { text: pick(CLUES, rnd) } } : null;
+    }
+    case "uyw": {
+      if (v.phase === "action" && !v.iAnswered) return { name: "answer", data: { text: pick(LINES, rnd).slice(0, v.game?.maxAnswer ?? 80) } };
+      if (v.phase === "vote" && !v.iVoted) {
+        const mine = new Set<string>(v.mine ?? []);
+        const c = ((v.cards ?? []) as { id: string }[]).filter((x) => !mine.has(x.id));
+        return c.length ? { name: "vote", data: { card: pick(c, rnd).id } } : null;
+      }
+      return null;
     }
     default: return null;
   }

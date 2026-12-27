@@ -1,0 +1,6 @@
+[
+  { "id": "01", "video": "/uyw/sub/01.mp4", "poster": "/uyw/sub/01.jpg", "text": "Un chat fixe un plat renversé.", "censor": "Ce n'est pas moi.", "credit": "provisoire", "licence": "provisoire", "url": "" },
+  { "id": "02", "video": "/uyw/sub/02.mp4", "poster": "/uyw/sub/02.jpg", "text": "Un chien secoue la tête sous la pluie.", "censor": "Il pleut des cordes.", "credit": "provisoire", "licence": "provisoire", "url": "" },
+  { "id": "03", "video": "/uyw/sub/03.mp4", "poster": "/uyw/sub/03.jpg", "text": "Un bébé goûte un citron.", "censor": "C'est un peu acide.", "credit": "provisoire", "licence": "provisoire", "url": "" },
+  { "id": "04", "video": "/uyw/sub/04.mp4", "poster": "/uyw/sub/04.jpg", "text": "Un homme court après son bus.", "censor": "Attendez-moi !", "credit": "provisoire", "licence": "provisoire", "url": "" }
+]
