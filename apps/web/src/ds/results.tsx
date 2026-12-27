@@ -1,15 +1,15 @@
-import { useRef } from "react";
+import { useRef, type ReactNode } from "react";
 import type { RoomView } from "@salon/core";
 import { Avatar } from "../avatar";
 import { t } from "../i18n";
 import { useAutoScroll } from "./useLayout";
 import "./results.css";
 
-export interface ResultRowData { id: string; avatar: string; name: string; total: number; gain: number; rights?: string }
+export interface ResultRowData { id: string; avatar: string; name: string; total: number; gain: number; rights?: string; tag?: string }
 const MEDALS = ["#C6FF3D", "#3DDCFF", "#FFB43D"]; // rang 1, 2, 3
 
 /** Classement final : podium du Top 3 puis le reste en liste (défile seule, auto-défilement sur la TV). Même hiérarchie sur tous les écrans. */
-export function FinalRanking({ rows, auto }: { rows: ResultRowData[]; auto?: boolean }) {
+export function FinalRanking({ rows, auto, headline }: { rows: ResultRowData[]; auto?: boolean; headline?: ReactNode }) {
   const ref = useRef<HTMLOListElement>(null);
   useAutoScroll(ref, !!auto, rows.length);
   const top = rows.slice(0, 3);
@@ -17,11 +17,12 @@ export function FinalRanking({ rows, auto }: { rows: ResultRowData[]; auto?: boo
   return (
     <section className="res">
       <h1 className="sr-only">{t.results}</h1>
+      {headline && <div className="res-headline">{headline}</div>}
       <ol className="res-podium" aria-label={t.rank} data-n={top.length}>
         {podium.map((x, k) => x ? (
           <li key={x.p.id} style={{ ["--rank" as string]: MEDALS[x.rank - 1] }} data-rank={x.rank}>
             <Avatar seed={x.p.avatar} size={56} />
-            <span className="res-name">{x.p.name}</span>
+            <span className="res-name">{x.p.name}{x.p.tag && <em className="res-tag">{x.p.tag}</em>}</span>
             <span className="res-block">
               <b className="ds-display res-rank">{x.rank}</b>
               <b className="ds-display res-total">{x.p.total}</b>
@@ -36,7 +37,7 @@ export function FinalRanking({ rows, auto }: { rows: ResultRowData[]; auto?: boo
             <li key={p.id}>
               <b className="ds-display res-n">{i + 4}</b>
               <Avatar seed={p.avatar} size={44} />
-              <span className="res-name">{p.name}<small>+{p.gain}{p.rights ? ` · ${p.rights}` : ""}</small></span>
+              <span className="res-name">{p.name}{p.tag && <em className="res-tag">{p.tag}</em>}<small>+{p.gain}{p.rights ? ` · ${p.rights}` : ""}</small></span>
               <b className="ds-display res-sum">{p.total}</b>
             </li>
           ))}

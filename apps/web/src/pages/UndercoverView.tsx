@@ -80,6 +80,15 @@ function Reveal({ view, g }: { view: RoomView; g: UndercoverViewData }) {
   );
 }
 
+/** Fin de partie pour le classement commun : vainqueur, mots et rôle de chacun (le jeu passe en « résultats » dès qu'il se termine). */
+export function undercoverEnd(view: RoomView): { headline: React.ReactNode; tags: Record<string, string> } | null {
+  const g = view.game?.view as UndercoverViewData | undefined;
+  if (view.game?.id !== "undercover" || !g?.roles) return null;
+  const title = g.winner === "civils" ? tx.winCivils : g.winner === "infiltres" ? tx.winInf : g.winner === "white" ? tx.winWhite : tx.winNone;
+  const tags = Object.fromEntries(Object.entries(g.roles).map(([id, r]) => [id, roleName(r)]));
+  return { headline: <><b className="ds-display" style={{ color: g.winner === "civils" ? "var(--ds-lime)" : "var(--ds-pink-soft)" }}>{title}</b>{g.words && <span>{fill(tx.words, { a: g.words.civil, b: g.words.undercover })}</span>}</>, tags };
+}
+
 function Done({ view, g, tv }: { view: RoomView; g: UndercoverViewData; tv?: boolean }) {
   const title = g.winner === "civils" ? tx.winCivils : g.winner === "infiltres" ? tx.winInf : g.winner === "white" ? tx.winWhite : tx.winNone;
   const items = view.players.filter((p) => g.roles?.[p.playerId]).map((p) => ({ id: p.playerId, avatar: p.avatar, name: p.pseudo, tags: [{ text: roleName(g.roles![p.playerId]!), tone: g.roles![p.playerId] === "civil" ? "lime" as const : "pink" as const }] }));

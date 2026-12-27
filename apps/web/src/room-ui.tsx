@@ -4,6 +4,7 @@ import { THEMES } from "@salon/game-quiz";
 import { BLIND_THEMES } from "@salon/game-blindtest/meta";
 import { Avatar } from "./avatar";
 import { FinalRanking, resultRows } from "./ds/results";
+import { undercoverEnd } from "./pages/UndercoverView";
 import { conn } from "./net";
 import { Button } from "./ds";
 import { GAMES, GameCard, Games, Hint, Wizard } from "./ds/form";
@@ -49,7 +50,8 @@ export function Results({ view }: { view: RoomView }) {
   // « Qui est le plus… ? » ne compte pas de points : pas de classement à zéro.
   if (view.game?.id === "whoismost") return <p className="ds-t-title ds-display" style={{ margin: 0, textAlign: "center" }}>Partie terminée</p>;
   const qv = view.game?.view as QuizViewData | undefined;
-  return <FinalRanking rows={resultRows(view, qv?.rights, qv?.total)} />;
+  const end = undercoverEnd(view);
+  return <FinalRanking rows={resultRows(view, qv?.rights, qv?.total).map((r) => ({ ...r, tag: end?.tags[r.id] }))} headline={end?.headline} />;
 }
 
 /** Réactions flottantes affichées sur l'écran principal (TV ou écran unique). */

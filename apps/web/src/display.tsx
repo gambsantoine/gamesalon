@@ -21,7 +21,7 @@ import { BLIND_THEMES } from "@salon/game-blindtest/meta";
 import { blindStatus } from "./pages/BlindTestView";
 import { WhoSetup, whoStatus } from "./pages/WhoIsMostView";
 import { uywStatus } from "./pages/UywView";
-import { undercoverStatus } from "./pages/UndercoverView";
+import { undercoverEnd, undercoverStatus } from "./pages/UndercoverView";
 
 /** Noms affichables des jeux ; un jeu inconnu s'affiche par son identifiant. */
 const GAME_LABELS: Record<string, string> = { demo: "Démo buzz", quiz: "Quiz", blindtest: "Blind test", whoismost: "Le Grand Vote", uyw: "Use Your Words", undercover: "Undercover" };
@@ -96,7 +96,8 @@ function StageResults({ view }: { view: RoomView }) {
   // « Qui est le plus… ? » ne compte pas de points : pas de classement à zéro.
   if (view.game?.id === "whoismost") return <Screen code={view.code} roomLabel={t.roomLabel}><Prompt text="Partie terminée" /><p className="ds-t-sub">L’hôte peut relancer un jeu depuis son écran.</p></Screen>;
   const qv = view.game?.view as QuizViewData | undefined;
-  return <FinalRanking rows={resultRows(view, qv?.rights, qv?.total)} auto />;
+  const end = undercoverEnd(view);
+  return <FinalRanking rows={resultRows(view, qv?.rights, qv?.total).map((r) => ({ ...r, tag: end?.tags[r.id] }))} auto headline={end?.headline} />;
 }
 
 /** Ceux qui ont déjà répondu (barre du bas de l'hôte, pied de la TV). */

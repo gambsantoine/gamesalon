@@ -26,3 +26,8 @@
 
 /* Grand écran : lignes bornées, sinon pseudo et score sont séparés par un grand vide. */
 @media (min-width: 768px) { .res .res-list { width: 100%; max-width: calc(820 * var(--s)); margin-inline: auto; } }
+
+.res-headline { flex: none; text-align: center; display: flex; flex-direction: column; gap: 4px; }
+.res-headline b { font-size: max(20px, calc(40 * var(--s) * var(--fk, 1))); line-height: 1.1; }
+.res-headline span { color: var(--ds-soft); font-weight: 700; font-size: max(14px, calc(20 * var(--s) * var(--fk, 1))); }
+.res-tag { display: block; font-style: normal; font-weight: 700; font-size: max(12px, calc(16 * var(--s))); color: var(--ds-soft); }

@@ -109,7 +109,7 @@ export function buildMock(scenario: Scenario, role: Role, seed: number, mode: Te
   const party = partyGameId(scenario);
   const isGame = scenario.startsWith("quiz") || scenario.startsWith("blind") || !!party;
   const blind = scenario.startsWith("blind");
-  const phase: RoomView["phase"] = scenario === "results" ? "results" : isGame ? "playing" : "lobby";
+  const phase: RoomView["phase"] = scenario === "results" || scenario === "uc-done" ? "results" : isGame ? "playing" : "lobby";
   const roomMode: RoomView["mode"] = role === "distance" ? "distance" : role === "host" ? "host" : "salon";
   const who = scenario === "lobby-who" || scenario === "choosing-who";
   // Ce que l'hôte est en train de choisir, recopié sur l'écran principal : recherche en cours, catégorie dépliée, réglages du Grand Vote.
