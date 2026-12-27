@@ -18,6 +18,7 @@ export const REVEAL_MS = 5000;
 /** Récapitulatif des vitesses affiché avant de passer au morceau suivant. */
 export const SUMMARY_MS = 3000;
 /** Durée de validité d'un jeton audio à partir de l'ouverture du morceau (les relais l'appliquent aussi). */
+export const LOAD_MAX_MS = 40_000; // le son n'est toujours pas prêt : on lance quand même
 export const AUDIO_TOKEN_TTL_MS = 15 * 60 * 1000;
 export const TOKEN_LENGTH = 24;
 
@@ -36,6 +37,8 @@ export interface BlindConfig {
   tokenSeed?: string;
   /** Passe tout de suite à la révélation dès qu'un joueur trouve le morceau (sinon : l'hôte passe à la main). L'hôte peut le changer en cours de partie. */
   autoSkip?: boolean;
+  /** Le serveur signale quand chaque morceau est prêt (évènement `ready`) : le chrono ne démarre pas avant. Posé par le serveur seul. */
+  waitAudio?: boolean;
 }
 
 interface Answer { choice: number; at: number }
@@ -65,6 +68,9 @@ export interface BlindState {
   jump: { n: number; pos: number; at: number } | null;
   /** Morceaux sautés faute de source audio (indices). */
   skipped: number[];
+  waitAudio: boolean;
+  /** Morceaux dont le son est prêt côté serveur (indices). */
+  ready: number[];
   finished: boolean;
 }
 
@@ -90,9 +96,12 @@ function makeTokens(n: number, seed: string | undefined, random: () => number): 
   return out;
 }
 
+const loading = (s: BlindState) => s.waitAudio && !s.ready.includes(s.index);
+
 function openTrack(state: BlindState, index: number, now: number, introMs = NEXT_INTRO_MS): BlindState {
   const t = state.tracks[index]!;
-  return { ...state, index, phase: "intro", duration: durationOf(t), openedAt: now, startedAt: now, endsAt: now + introMs, answers: {}, result: null, jump: null };
+  const wait = loading({ ...state, index }) ? LOAD_MAX_MS : introMs;
+  return { ...state, index, phase: "intro", duration: durationOf(t), openedAt: now, startedAt: now, endsAt: now + wait, answers: {}, result: null, jump: null };
 }
 
 function beginListening(state: BlindState, now: number): BlindState {
@@ -127,6 +136,9 @@ const introEffects = (s: BlindState): Effect[] => [{ type: "timer", id: introId(
 /** Passe au morceau suivant, ou termine la partie. `extra` = minuteurs à annuler. */
 function advance(state: BlindState, now: number, extra: Effect[]): { state: BlindState; effects: Effect[] } {
   if (state.index + 1 >= state.tracks.length) return { state: { ...state, phase: "done", finished: true }, effects: extra };
+  // Son pas encore prêt : on patiente sur « Écoute ! » (le chrono ne tourne pas dans le vide).
+  const opened = openTrack(state, state.index + 1, now);
+  if (loading(opened)) return { state: opened, effects: [...extra, ...introEffects(opened)] };
   // Pas d'attente : on passe directement à l'écoute du morceau suivant.
   const next = beginListening(openTrack(state, state.index + 1, now), now);
   return { state: next, effects: [...extra, { type: "timer", id: listenId(next.index), endsAt: next.endsAt }] };
@@ -175,7 +187,7 @@ export const blindTestGame: GameModule<BlindConfig | undefined, BlindState> & { 
       players: players.map((p) => p.playerId), answers: {}, result: null,
       totals: Object.fromEntries(players.map((p) => [p.playerId, 0])),
       rights: Object.fromEntries(players.map((p) => [p.playerId, 0])), skipped: [], finished: false,
-      autoSkip: config?.autoSkip === true, jump: null,
+      autoSkip: config?.autoSkip === true, jump: null, waitAudio: config?.waitAudio === true, ready: [],
     };
     return openTrack(base, 0, ctx.now, INTRO_MS); // premier morceau : décompte « Écoute ! »
   },
@@ -205,6 +217,22 @@ export const blindTestGame: GameModule<BlindConfig | undefined, BlindState> & { 
       // Tout le monde a répondu, ou (saut automatique) quelqu'un a trouvé le morceau : résultat tout de suite.
       if (state.players.every((p) => next.answers[p]) || (state.autoSkip && t.correct.includes(picked))) return toReveal(next, ctx.now, [{ type: "cancelTimer", id: listenId(i) }]);
       return { state: next, effects: [] };
+    }
+
+    // Le serveur a préparé le son d'un morceau (courant ou à venir). Jamais accepté d'un client.
+    if (event.from === "timer" && event.name === "ready") {
+      const k = (event.data as { index?: unknown } | undefined)?.index;
+      if (typeof k !== "number" || state.ready.includes(k)) return { state, effects: [] };
+      const marked = { ...state, ready: [...state.ready, k] };
+      if (k !== i || state.phase !== "intro" || !loading(state)) return { state: marked, effects: [] };
+      // Le premier morceau garde au moins le décompte « Écoute ! » ; les suivants démarrent aussitôt.
+      const startAt = i === 0 ? state.openedAt + INTRO_MS : ctx.now;
+      if (startAt > ctx.now) {
+        const waiting = { ...marked, endsAt: startAt };
+        return { state: waiting, effects: introEffects(waiting) };
+      }
+      const next = beginListening(marked, ctx.now);
+      return { state: next, effects: [{ type: "cancelTimer", id: introId(i) }, { type: "timer", id: listenId(i), endsAt: next.endsAt }] };
     }
 
     // « Écoute ! » terminé : l'audio démarre, les choix apparaissent, le chrono du morceau court.
@@ -261,7 +289,7 @@ export const blindTestGame: GameModule<BlindConfig | undefined, BlindState> & { 
       startedAt: state.startedAt, endsAt: state.endsAt, summaryMs: SUMMARY_MS, revealMs: REVEAL_MS, question, themeId: state.themeId,
       answered: Object.keys(state.answers).length, players: state.players.length,
       totals: state.totals, rights: state.rights, finished: state.finished, skipped: state.skipped.length,
-      autoSkip: state.autoSkip, hasChorus: t.chorus !== undefined,
+      autoSkip: state.autoSkip, hasChorus: t.chorus !== undefined, loading: intro && loading(state),
     };
     // Titre, artiste et pochette : seulement à la révélation. La pochette passe par le relais (jamais d'URL externe).
     const track = revealed ? {

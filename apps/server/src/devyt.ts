@@ -34,6 +34,14 @@ export function youtubeId(text: string): string | null {
 /** Le flux relayé doit venir des serveurs vidéo de Google (jamais une adresse choisie par le client). */
 export const isGoogleVideoHost = (h: string) => /(^|\.)googlevideo\.com$/i.test(h);
 
+/**
+ * YouTube refuse souvent le client par défaut (« Sign in to confirm you're not a bot ») : on interroge aussi les clients « intégré » et
+ * « music », qui répondent encore. Ils n'offrent pas toujours de piste audio seule : le format 18 (MP4 léger, image + son) sert alors.
+ */
+export const YT_CLIENT_ARGS = ["--extractor-args", "youtube:player_client=default,web_embedded,web_music", "--js-runtimes", "node"];
+/** Adresse directe (https) seulement : le serveur ne sait pas relayer une liste HLS. */
+export const YT_STREAM_FORMAT = "bestaudio[ext=m4a][protocol^=http]/bestaudio[protocol^=http]/18/worst[acodec!=none][protocol^=http]";
+
 const bin = () => process.env.SALON_YTDLP || "yt-dlp";
 const cache = new Map<string, YtStream>();
 
@@ -56,7 +64,7 @@ export async function resolveYoutube(id: string, force = false, now = Date.now()
   let out: string;
   try {
     // `--js-runtimes node` : YouTube exige un moteur JavaScript, Node est déjà là. `-j` : métadonnées + adresse du flux, sans téléchargement.
-    out = (await run(binPath, ["--no-playlist", "--no-warnings", "-f", "bestaudio[ext=m4a]/bestaudio", "--js-runtimes", "node", "-j", `https://www.youtube.com/watch?v=${id}`], { timeout: 60_000, maxBuffer: 20 * 1024 * 1024 })).stdout;
+    out = (await run(binPath, ["--no-playlist", "--no-warnings", "-f", YT_STREAM_FORMAT, ...YT_CLIENT_ARGS, "-j", `https://www.youtube.com/watch?v=${id}`], { timeout: 60_000, maxBuffer: 20 * 1024 * 1024 })).stdout;
   } catch (e) {
     const err = e as NodeJS.ErrnoException & { stderr?: string };
     if (err.code === "ENOENT") throw new YtError(503, "yt-dlp introuvable sur le serveur (ARG INSTALL_YTDLP=1 dans le Dockerfile, ou SALON_YTDLP)");

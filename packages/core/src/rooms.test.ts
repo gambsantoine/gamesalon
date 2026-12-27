@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { demoGame } from "../../games/demo/src/index.js";
 import { CODE_ALPHABET, generateCode, normalizeCode } from "./codes.js";
 import { RoomError, RoomManager, ROOM_TTL_MS } from "./rooms.js";
+import type { GameModule } from "./game.js";
 
 function setup() {
   let t = 1_000_000;
@@ -254,5 +255,27 @@ describe("hôte injoignable : la room est fermée", () => {
     m.startGame(roomId, "p1", "demo", undefined);
     expect(m.view(roomId, "display").choosing).toBeNull();
     expect(code(() => m.setChoosing(roomId, "p1", "game"))).toBe("bad_phase");
+  });
+});
+
+describe("mode host : jeux où l'hôte joue", () => {
+  const game = (hostPlays: boolean): GameModule => ({
+    id: "g", hostPlays,
+    initialState: (_c, players) => players.map((p) => p.playerId),
+    reduce: (state) => ({ state, effects: [] }),
+    view: (state, role) => ({ state, role }),
+    isFinished: () => false,
+  });
+  const start = (hostPlays: boolean) => {
+    const m = new RoomManager();
+    m.registerGame(game(hostPlays));
+    const { roomId } = m.createRoom("host");
+    m.join(roomId, "h", "Hôte", "x"); m.claimHost(roomId, "h"); m.join(roomId, "p", "Paul", "x");
+    m.startGame(roomId, "h", "g", {});
+    return m.view(roomId, "player", "h");
+  };
+  it("l'hôte est joueur et reçoit sa propre vue seulement si le jeu le demande", () => {
+    expect(start(true).game!.view).toEqual({ state: ["h", "p"], role: "host" });
+    expect(start(false).game!.view).toEqual({ state: ["p"], role: "display" });
   });
 });

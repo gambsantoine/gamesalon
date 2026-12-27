@@ -72,13 +72,13 @@ export class RoomManager {
     return { now: this.clock.now(), random: this.clock.random };
   }
 
-  /** En mode « host », l'écran de l'admin est l'affichage : l'admin n'est pas un joueur. */
-  private hostPlays(room: Room): boolean {
-    return room.mode !== "host";
+  /** En mode « host », l'écran de l'admin est l'affichage : l'admin n'est pas un joueur, sauf si le jeu en cours le fait jouer. */
+  private hostPlays(room: Room, module = room.game?.module): boolean {
+    return room.mode !== "host" || module?.hostPlays === true;
   }
 
-  private isPlayer(room: Room, p: PlayerRec): boolean {
-    return !p.kicked && (this.hostPlays(room) || p.playerId !== room.hostId);
+  private isPlayer(room: Room, p: PlayerRec, module?: GameModule): boolean {
+    return !p.kicked && (this.hostPlays(room, module) || p.playerId !== room.hostId);
   }
 
   private get(roomId: string): Room {
@@ -234,7 +234,7 @@ export class RoomManager {
     this.requireHost(room, by);
     const module = this.games.get(gameId);
     if (!module) throw new RoomError("no_game", "Jeu inconnu");
-    const players = [...room.players.values()].filter((p) => this.isPlayer(room, p));
+    const players = [...room.players.values()].filter((p) => this.isPlayer(room, p, module));
     // On construit le nouvel état AVANT de fermer l'ancienne partie : une configuration invalide ne laisse pas la room sans jeu.
     const state = module.initialState(options as never, players, this.ctx());
     if (room.game) this.closeGame(room);
@@ -398,7 +398,7 @@ export class RoomManager {
         ? {
             id: room.game.module.id,
             // Écran de l'animateur = écran public : il reçoit la projection « display » (jamais plus que la TV).
-            view: room.game.module.view(room.game.state, room.mode === "host" && effRole === "host" ? "display" : effRole, playerId),
+            view: room.game.module.view(room.game.state, effRole === "host" && !this.hostPlays(room) ? "display" : effRole, playerId),
             scores: room.game.module.scores?.(room.game.state),
           }
         : undefined,

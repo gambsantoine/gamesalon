@@ -17,6 +17,8 @@ export interface BlindViewData {
   audio?: { src: string; start: number; end: number; at?: number; jump?: number };
   /** Saut automatique dès que le morceau est trouvé (réglable par l'hôte) ; le morceau en cours a-t-il un refrain défini ? */
   autoSkip?: boolean; hasChorus?: boolean;
+  /** Le serveur prépare encore le son de ce morceau. */
+  loading?: boolean;
   track?: { title: string; artist: string; cover: string | null };
   answered: number; players: number; rights: Record<string, number>; finished: boolean;
   counts?: number[]; speeds?: { playerId: string; ms: number | null; ok: boolean }[]; answeredIds?: string[];
@@ -29,7 +31,7 @@ const dataOf = (view: RoomView) => view.game?.view as BlindViewData | undefined;
 export function blindStatus(view: RoomView): string | null {
   const g = dataOf(view);
   if (!g) return null;
-  if (g.phase === "intro") return tb.statusIntro;
+  if (g.phase === "intro") return g.loading ? tb.loading : tb.statusIntro;
   if (g.phase === "listen") return `${g.answered}/${g.players} ${tb.answers}`;
   if (g.phase === "summary") return tb.statusSummary;
   if (g.phase === "reveal") return `${g.track ? `${g.track.title} — ${g.track.artist}` : tb.correctAnswer} · ${tb.votes}`;
@@ -62,15 +64,20 @@ function useAudioDeck(g: BlindViewData, enabled: boolean) {
     if (!src) { el.pause(); setPlaying(false); setBlocked(false); setFailed(false); return; }
     let live = true;
     setFailed(false);
+    let from = start, to = end;
     const begin = () => {
       // Arrivée en cours d'écoute (rechargement) : on se cale sur l'horloge du serveur.
-      const pos = start + Math.max(0, (conn.serverNow() - startedAt) / 1000);
-      if (pos >= end) return;
+      // Extrait de secours (30 s) à la place du morceau entier : le repère `start` peut dépasser sa durée, on reprend au début.
+      const short = Number.isFinite(el.duration) && start > el.duration - 5;
+      from = short ? 0 : start;
+      to = short ? end - start : end;
+      const pos = from + Math.max(0, (conn.serverNow() - startedAt) / 1000);
+      if (pos >= to) return;
       try { el.currentTime = pos; } catch { /* pas encore positionnable */ }
       el.play().then(() => { if (live) { setPlaying(true); setBlocked(false); } })
         .catch(() => { if (live) { setPlaying(false); setBlocked(true); } }); // lecture automatique refusée : il faut un geste
     };
-    const onTime = () => { if (el.currentTime >= end) { el.pause(); setPlaying(false); } };
+    const onTime = () => { if (el.currentTime >= to) { el.pause(); setPlaying(false); } };
     const onEnd = () => setPlaying(false);
     const onErr = () => { if (live) { setFailed(true); setPlaying(false); } };
     // Saut au refrain (même morceau déjà chargé) : on se replace sans recharger l'audio.
@@ -80,7 +87,7 @@ function useAudioDeck(g: BlindViewData, enabled: boolean) {
     el.addEventListener("ended", onEnd);
     el.addEventListener("error", onErr);
     el.preload = "auto";
-    el.volume = 1; // plein volume (le réglage système reste au joueur)
+    el.volume = 0.7; // un peu en retrait (le réglage système reste au joueur ; iPhone ignore cette valeur)
     if (!sameLoaded) { el.dataset.src = src; el.src = src; el.load(); }
     return () => {
       live = false;
@@ -242,8 +249,8 @@ function BigBlind({ view, g }: { view: RoomView; g: BlindViewData }) {
   const finders = (g.speeds ?? []).filter((r) => r.ok && r.ms !== null);
   const gains = (g as BlindViewData & { gains?: Record<string, number> }).gains ?? {};
   const answeredPlayers = (g.answeredIds ?? []).map((id) => view.players.find((p) => p.playerId === id)).filter((p): p is NonNullable<typeof p> => !!p);
-  const heading = intro ? tb.listen : q.ask === "artist" ? "Trouve l’artiste" : "Trouve le titre";
-  const sub = intro ? `${tb.listenSub} ${Math.max(0, secs)} s` : isPlayer ? "Choisis la bonne réponse ci-dessous. Le premier qui trouve gagne le plus de points." : "Choisis la bonne réponse sur ton téléphone. Le premier qui trouve gagne le plus de points.";
+  const heading = intro ? (g.loading ? tb.loading : tb.listen) : q.ask === "artist" ? "Trouve l’artiste" : "Trouve le titre";
+  const sub = intro ? (g.loading ? tb.loadingSub : `${tb.listenSub} ${Math.max(0, secs)} s`) : isPlayer ? "Choisis la bonne réponse ci-dessous. Le premier qui trouve gagne le plus de points." : "Choisis la bonne réponse sur ton téléphone. Le premier qui trouve gagne le plus de points.";
   return (
     <div style={{ display: "flex", flexDirection: "column", flex: 1, minHeight: 0, width: "100%", gap: U(12) }}>
       {deck.element}
@@ -253,7 +260,7 @@ function BigBlind({ view, g }: { view: RoomView; g: BlindViewData }) {
       <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: U(12), flex: "none", position: "relative", minHeight: revealed ? U(48) : U(96) }}>
         <span style={{ display: "flex", alignItems: "center", gap: U(10) }}><span style={chip}>{t.roomLabel} {view.code}</span>{plays && <SoundToggle />}</span>
         <span style={{ position: "absolute", left: 0, right: 0, top: U(40), textAlign: "center", fontSize: F(26), fontWeight: 700, color: "#C4BCEE", pointerEvents: "none" }}>{revealed ? `Extrait ${g.index + 1}/${g.total}` : theme}</span>
-        {(!revealed || reveal) && (
+        {(!revealed || reveal) && !g.loading && (
           <Timer endsAt={g.endsAt} totalMs={total} active={timing} tone={listen ? "active" : "passive"} variant="ring" size={`max(3rem, ${U(reveal ? 64 : 96)})`} />
         )}
       </div>

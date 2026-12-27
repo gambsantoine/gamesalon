@@ -1,12 +1,14 @@
 import { describe, expect, it } from "vitest";
 import type { Ctx, GameEvent, Player } from "@salon/core";
-import { cleanAnswer, COMPUTER_VOTE_PENALTY, DUELS_PER_ROUND, MAX_ANSWER, POOLS, PROMPTS, REVEAL_MS, VOTE_MS, uywGame as g, type UywState } from "./index.js";
+import { cleanAnswer, COMPUTER_VOTE_PENALTY, GAME_INTRO_MS, DUELS_PER_ROUND, MAX_ANSWER, POOLS, PROMPTS, REVEAL_MS, VOTE_MS, uywGame as g, type UywState } from "./index.js";
 
 const ids = ["a", "b", "c", "d", "e"];
 const mk = (n: number): Player[] => ids.slice(0, n).map((id) => ({ playerId: id, pseudo: id.toUpperCase(), avatar: "x" }));
 let seq = 0.37;
 const ctx = (now: number): Ctx => ({ now, random: () => (seq = (seq * 9301 + 0.49297) % 1) });
-const init = (cfg: object = {}, n = 4) => g.initialState({ ...cfg }, mk(n), ctx(1000));
+/** Partie juste après l'annonce de la manche (écriture ouverte à t = 1000). */
+const writing = (s: UywState, now = 1000) => (s.phase === "intro" ? g.reduce(s, { from: "timer", name: `i${s.round}` }, ctx(now)).state : s);
+const init = (cfg: object = {}, n = 4) => writing(g.initialState({ ...cfg }, mk(n), ctx(1000)));
 const ev = (from: GameEvent["from"], name: string, playerId?: string, data?: unknown): GameEvent => ({ from, name, playerId, data });
 const run = (s: UywState, e: GameEvent, now = 2000) => g.reduce(s, e, ctx(now));
 const answer = (s: UywState, who: string, duel: number, text: unknown, now = 2000) => run(s, ev("player", "answer", who, { duel, text }), now);
@@ -284,6 +286,7 @@ describe("uyw : manches, hôte, reprise", () => {
         expect(s.phase === "reveal" || s.phase === "vote").toBe(true);
         s = run(s, ev("timer", `r${s.round}.${s.pos}`), 50000).state;
       }
+      s = writing(s, 50000); // annonce de la manche suivante
     }
     expect(rounds).toBe(3);
     expect(prompts.size).toBe(12);
@@ -308,8 +311,10 @@ describe("uyw : manches, hôte, reprise", () => {
     expect(s.phase).toBe("reveal");
     for (let k = 0; k < 2 * DUELS_PER_ROUND - 2; k++) s = run(s, ev("host", "skip")).state; // les 3 autres duels (vote + révélation)
     s = run(s, ev("host", "skip")).state;
-    expect(s.phase).toBe("write");
+    expect(s.phase).toBe("intro");
     expect(s.round).toBe(1);
+    s = run(s, ev("host", "skip")).state;
+    expect(s.phase).toBe("write");
     const e = run(s, ev("host", "end"));
     expect(e.state.finished).toBe(true);
     expect(e.effects).toContainEqual({ type: "cancelTimer", id: "w1" });
@@ -323,5 +328,34 @@ describe("uyw : manches, hôte, reprise", () => {
     const r = run(v, ev("host", "skip")).state;
     expect(g.resume!(r, ctx(5000))).toEqual([{ type: "timer", id: "r0.0", endsAt: r.endsAt }]);
     expect(g.resume!(run(r, ev("host", "end")).state, ctx(5000))).toEqual([]);
+  });
+});
+
+describe("uyw : hôte qui joue", () => {
+  it("l'hôte-joueur (rôle « host ») reçoit ses amorces", () => {
+    const players = ["a", "b", "c"].map((id) => ({ playerId: id, pseudo: id, avatar: "x" }));
+    const c = { now: 0, random: Math.random };
+    const s = g.reduce(g.initialState(undefined, players, c), { from: "timer", name: "i0" }, c).state;
+    expect((g.view(s, "host", "a") as { tasks?: unknown[] }).tasks?.length).toBeGreaterThan(0);
+    expect((g.view(s, "display") as { tasks?: unknown[] }).tasks).toBeUndefined();
+  });
+});
+
+describe("uyw : annonce de manche", () => {
+  it("la partie commence par la présentation du jeu, chaque manche par une annonce, sans amorce, puis ouvre l'écriture", () => {
+    const s = g.initialState({}, mk(4), ctx(1000));
+    expect(s.phase).toBe("intro");
+    expect(g.start!(s, ctx(1000))).toEqual([{ type: "timer", id: "i0", endsAt: 1000 + GAME_INTRO_MS }]);
+    expect(g.view(s, "player", "a")).not.toHaveProperty("tasks");
+    expect(run(s, ev("timer", "i0"), 6000).state).toMatchObject({ phase: "write", startedAt: 6000, endsAt: 66000 });
+    expect(run(s, ev("host", "skip"), 2000).state.phase).toBe("write");
+  });
+});
+
+describe("uyw : tout le monde joue", () => {
+  it("chaque joueur a au moins une amorce à chaque manche, même à 12", () => {
+    const players = Array.from({ length: 12 }, (_, i) => ({ playerId: `p${i}`, pseudo: `P${i}`, avatar: "x" }));
+    const s = g.initialState({}, players, ctx(1000));
+    expect(new Set(s.duels.flatMap((d) => d.authors)).size).toBe(12);
   });
 });

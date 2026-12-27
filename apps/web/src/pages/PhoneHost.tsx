@@ -249,6 +249,7 @@ export function HostPicker({ view, step, setStep, error, status }: { view: RoomV
   const quiz = useQuizOptions();
   const blind = useBlindOptions();
   const who = useWhoOptions();
+  const groupSize = view.players.length + (view.mode === "host" ? 1 : 0); // dans ces jeux, l'hôte joue aussi
   const uyw = useUywOptions();
   const available = GAMES.filter((g) => view.games.includes(g.id));
   const [pick, setPick] = useState(view.selectedGame && view.games.includes(view.selectedGame) ? view.selectedGame : available[0]?.id ?? "");
@@ -280,10 +281,10 @@ export function HostPicker({ view, step, setStep, error, status }: { view: RoomV
           <BackButton onClick={() => setStep("games")} />
           <h1 className="font-display text-[1.625rem] font-extrabold leading-[1.1]">{isUyw ? tu.settings : isWho ? tw.chooseMode : isBlind ? tb.chooseTheme : "Quiz : choisis un thème"}</h1>
         </header>
-        <div className="flex min-h-0 flex-1 flex-col gap-2 px-4">{notice}{isUyw ? <UywSetup o={uyw} full players={view.players.length} /> : isWho ? <WhoSetup o={who} full players={view.players.length} /> : isBlind ? <BlindSetup o={blind} full /> : <QuizSetup o={quiz} full />}</div>
+        <div className="flex min-h-0 flex-1 flex-col gap-2 px-4">{notice}{isUyw ? <UywSetup o={uyw} full players={groupSize} /> : isWho ? <WhoSetup o={who} full players={groupSize} /> : isBlind ? <BlindSetup o={blind} full /> : <QuizSetup o={quiz} full />}</div>
         <footer className={footer} style={footerPad}>
           {isBlind && <p className="mb-2 text-center text-sm text-soft">{tb.startsOnValidate}</p>}
-          <button type="button" disabled={launching || ((isWho || isUyw) && view.players.length < 3)} aria-busy={launching} onClick={() => launch(isUyw ? "uyw" : isWho ? "whoismost" : isBlind ? "blindtest" : "quiz")} className={cta}>{launching ? t.launching : isUyw ? `${tu.launch} ›` : isWho ? `${tw.launch} ›` : <>Sélectionner {isBlind ? blindThemeLabel(blind.themeId) : themeLabel(quiz.themeId)}</>}</button>
+          <button type="button" disabled={launching || ((isWho || isUyw) && groupSize < 3)} aria-busy={launching} onClick={() => launch(isUyw ? "uyw" : isWho ? "whoismost" : isBlind ? "blindtest" : "quiz")} className={cta}>{launching ? t.launching : isUyw ? `${tu.launch} ›` : isWho ? `${tw.launch} ›` : <>Sélectionner {isBlind ? blindThemeLabel(blind.themeId) : themeLabel(quiz.themeId)}</>}</button>
         </footer>
       </div>
     );

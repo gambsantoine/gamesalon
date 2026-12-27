@@ -56,11 +56,15 @@ export interface Resolved {
   headers?: Record<string, string>;
   /** Mode de validation de l'URL (hôtes Apple ou adresses publiques). */
   origin: "itunes" | "url";
+  /** Flux ou fichier YouTube : peut être un MP4 avec image (format 18), plus lourd qu'un extrait. */
+  youtube?: boolean;
 }
 
 const ITUNES_SEARCH = "https://itunes.apple.com/search";
 const AUDIO_EXT = /\.(mp3|m4a|ogg)$/i;
-const MIME_BY_EXT: Record<string, string> = { ".mp3": "audio/mpeg", ".m4a": "audio/mp4", ".ogg": "audio/ogg", ".opus": "audio/ogg", ".webm": "audio/webm" };
+const MIME_BY_EXT: Record<string, string> = { ".mp3": "audio/mpeg", ".m4a": "audio/mp4", ".ogg": "audio/ogg", ".opus": "audio/ogg", ".webm": "audio/webm", ".mp4": "audio/mp4" };
+/** Morceau YouTube entier, image comprise (format 18, ~3 Mo par minute). */
+const MAX_YOUTUBE_BYTES = 80 * 1024 * 1024;
 const MAX_REDIRECTS = 3;
 
 /** Hôtes autorisés pour les sources `itunes` : recherche, aperçus audio (audio-ssl) et pochettes (mzstatic). */
@@ -204,17 +208,22 @@ export class AudioRelay {
     }
     if (source.type === "youtube") {
       if (!this.youtube) throw new AudioError(502, "youtube_unavailable");
-      // 1) fichier de la bibliothèque locale ; 2) flux direct résolu par yt-dlp ; 3) en dernier recours, téléchargement dans la bibliothèque.
+      // 1) fichier local ; 2) flux direct résolu par yt-dlp ; 3) extrait iTunes du même morceau ; 4) en dernier recours, téléchargement.
+      const yt = this.youtube;
+      const file = (target: string): Resolved => ({ kind: "file", target, origin: "url", youtube: true });
       try {
-        const local = await this.youtube.find(source.id);
-        if (local) return { kind: "file", target: local, origin: "url" };
-        if (this.youtube.mode !== "download" && !(this.youtube.mode === "auto" && this.noStream.has(source.id))) {
+        const local = await yt.find(source.id);
+        if (local) return file(local);
+        if (yt.mode === "download") return file(await yt.ensure(source.id));
+        if (!(yt.mode === "auto" && this.noStream.has(source.id))) {
           try {
-            const s = await this.youtube.stream(source.id, false, this.youtube.mode === "auto" ? 2 : 3);
-            return { kind: "remote", target: s.url, headers: s.headers, origin: "url" };
-          } catch (e) { if (this.youtube.mode === "stream") throw e; }
+            const s = await yt.stream(source.id, false, yt.mode === "auto" ? 2 : 3);
+            return { kind: "remote", target: s.url, headers: s.headers, origin: "url", youtube: true };
+          } catch (e) { if (yt.mode === "stream") throw e; }
         }
-        return { kind: "file", target: await this.youtube.ensure(source.id), origin: "url" };
+        // YouTube bloque (contrôle anti-robot, vidéo retirée…) : l'extrait iTunes répond tout de suite.
+        try { return await this.searchItunes(`${hint.title} ${hint.artist}`, hint); } catch { /* pas d'extrait ressemblant */ }
+        return file(await yt.ensure(source.id));
       } catch { throw new AudioError(502, "youtube_unavailable"); }
     }
     if (source.type === "url") {
@@ -224,9 +233,13 @@ export class AudioRelay {
       await this.checkPublic(u);
       return { kind: "remote", target: u.href, origin: "url" };
     }
-    // iTunes Search : pays FR, 5 résultats ; on garde le résultat qui ressemble le plus au titre et à l'artiste attendus.
+    return this.searchItunes(source.query, hint);
+  }
+
+  /** iTunes Search : pays FR, 5 résultats ; on garde le résultat qui ressemble le plus au titre et à l'artiste attendus. */
+  private async searchItunes(query: string, hint: { title: string; artist: string }): Promise<Resolved> {
     const search = new URL(ITUNES_SEARCH);
-    search.search = new URLSearchParams({ term: source.query, entity: "song", limit: "5", country: "FR" }).toString();
+    search.search = new URLSearchParams({ term: query.slice(0, 120), entity: "song", limit: "5", country: "FR" }).toString();
     const res = await this.safeFetch(search, { headers: { accept: "application/json" } }, "itunes");
     if (!res.ok) { await res.body?.cancel().catch(() => {}); throw new AudioError(502, "itunes_status"); }
     let data: { results?: { trackName?: string; artistName?: string; previewUrl?: string; artworkUrl100?: string }[] };
@@ -307,7 +320,7 @@ export class AudioRelay {
   private async streamFile(path: string, rangeHeader: string | null | undefined, release: () => void): Promise<Response> {
     const st = await stat(path).catch(() => null);
     if (!st?.isFile()) throw new AudioError(502, "file_missing");
-    if (st.size > this.maxBytes * 4) throw new AudioError(413, "too_large");
+    if (st.size > Math.max(this.maxBytes * 4, MAX_YOUTUBE_BYTES)) throw new AudioError(413, "too_large");
     const h = this.baseHeaders(MIME_BY_EXT[extname(path).toLowerCase()] ?? "application/octet-stream");
     const range = this.parseRange(rangeHeader);
     let start = 0, end = st.size - 1, status: 200 | 206 = 200;
@@ -333,17 +346,18 @@ export class AudioRelay {
     }
     const rawType = (up.headers.get("content-type") ?? "").split(";")[0]!.trim().toLowerCase();
     const ext = extname(new URL(r.target).pathname).toLowerCase();
-    const isAudio = rawType.startsWith("audio/") || (rawType === "application/octet-stream" || rawType === "video/mp4" || rawType === "") && !!MIME_BY_EXT[ext];
+    const max = r.youtube ? Math.max(this.maxBytes, MAX_YOUTUBE_BYTES) : this.maxBytes;
+    const isAudio = rawType.startsWith("audio/") || (!!r.youtube && (rawType === "video/mp4" || rawType === "video/webm")) || (rawType === "application/octet-stream" || rawType === "video/mp4" || rawType === "") && !!MIME_BY_EXT[ext];
     if (!isAudio) { await up.body?.cancel().catch(() => {}); throw new AudioError(502, "not_audio"); }
-    const type = rawType.startsWith("audio/") ? rawType : MIME_BY_EXT[ext]!;
+    const type = rawType.startsWith("audio/") ? rawType : r.youtube ? (rawType === "video/webm" ? "audio/webm" : "audio/mp4") : MIME_BY_EXT[ext]!;
     const len = Number(up.headers.get("content-length") ?? NaN);
-    if (Number.isFinite(len) && len > this.maxBytes) { await up.body?.cancel().catch(() => {}); throw new AudioError(413, "too_large"); }
+    if (Number.isFinite(len) && len > max) { await up.body?.cancel().catch(() => {}); throw new AudioError(413, "too_large"); }
     const h = this.baseHeaders(type);
     if (!up.body) throw new AudioError(502, "empty");
     // La source ignore `Range` (200) alors que le client en demande un : on découpe nous-mêmes (Safari l'exige pour l'audio).
     if (range && up.status === 200) {
-      if (!Number.isFinite(len)) { release(); return new Response(this.limited(up.body, this.maxBytes, () => {}), { status: 200, headers: h }); }
-      const buf = new Uint8Array(await new Response(this.limited(up.body, this.maxBytes, () => {})).arrayBuffer());
+      if (!Number.isFinite(len)) { release(); return new Response(this.limited(up.body, max, () => {}), { status: 200, headers: h }); }
+      const buf = new Uint8Array(await new Response(this.limited(up.body, max, () => {})).arrayBuffer());
       release();
       const start = range.start ?? Math.max(0, buf.length - (range.end ?? 0));
       const end = range.start === undefined ? buf.length - 1 : Math.min(range.end ?? buf.length - 1, buf.length - 1);
@@ -355,7 +369,7 @@ export class AudioRelay {
     if (Number.isFinite(len)) h.set("content-length", String(len));
     const cr = up.headers.get("content-range");
     if (up.status === 206 && cr) h.set("content-range", cr);
-    return new Response(this.limited(up.body, this.maxBytes, release), { status: up.status, headers: h });
+    return new Response(this.limited(up.body, max, release), { status: up.status, headers: h });
   }
 
   /** Pochette (iTunes) : image seulement, taille limitée. `null` = pas de pochette. */

@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState } from "react";
-import { playSound, setMuted, unlockAudio, useSoundState, type SoundName } from "../sound";
+import { previewLoop, previewSound, setMuted, unlockAudio, useSoundState, type SoundName } from "../sound";
+import type { PackName } from "../soundSynth";
+import { Timer } from "../Timer";
 
 /**
  * Outils de test audio du laboratoire /dev :
@@ -24,19 +26,31 @@ const SOUNDS: { name: SoundName; label: string; rate?: number }[] = [
 
 const btn = "min-h-11 rounded-xl bg-[#271E5E] px-4 py-2 text-left font-bold active:scale-95";
 
-export function DevSounds() {
+const STYLES: { id: PackName; label: string }[] = [
+  { id: "plateau", label: "Plateau TV (en jeu)" }, { id: "arcade", label: "Arcade" }, { id: "doux", label: "Doux (ancien)" },
+];
+
+function StylePicker({ pack, onPick }: { pack: PackName; onPick: (p: PackName) => void }) {
+  return (
+    <div role="radiogroup" aria-label="Style de sons" className="mb-3 flex flex-wrap gap-2">
+      {STYLES.map((s) => <button key={s.id} type="button" role="radio" aria-checked={pack === s.id} onClick={() => onPick(s.id)} className={`${btn} ${pack === s.id ? "!bg-lime text-ink" : ""}`}>{s.label}</button>)}
+    </div>
+  );
+}
+
+export function DevSounds({ pack = "plateau" }: { pack?: PackName }) {
   const { muted } = useSoundState();
   const [last, setLast] = useState("");
   const play = (name: SoundName, label: string, rate = 1) => {
     unlockAudio();
     // L'AudioContext démarre au premier geste : on laisse un instant avant de jouer.
-    setTimeout(() => { playSound(name, 0, rate); setLast(`${label} · ${new Date().toLocaleTimeString()}`); }, 60);
+    setTimeout(() => { previewSound(pack, name, 0, rate); setLast(`${label} · ${new Date().toLocaleTimeString()}`); }, 60);
   };
   const countdown = () => {
     unlockAudio();
     setTimeout(() => {
-      [5, 4, 3, 2, 1].forEach((n, i) => playSound(n === 1 ? "tickLast" : "tick", i * 1, 1 + (4 - i) * 0.16));
-      playSound("timeUp", 5);
+      [5, 4, 3, 2, 1].forEach((n, i) => previewSound(pack, n === 1 ? "tickLast" : "tick", i * 1, 1 + i * 0.16));
+      previewSound(pack, "timeUp", 5);
       setLast("Décompte 5→1 puis alarme");
     }, 60);
   };
@@ -52,6 +66,56 @@ export function DevSounds() {
       <p role="status" className="mt-2 min-h-5 text-sm text-soft">{last && `Dernier son : ${last}`}</p>
       <a href="/dev/music" className="mt-1 inline-block font-bold underline">Tester le chargement d’une musique par URL →</a>
     </section>
+  );
+}
+
+/** Une question simulée : intro, chrono visible avec les « tocs » des 5 dernières secondes, gong de fin, puis le verdict (mêmes délais qu'en jeu). */
+function Simulation({ pack }: { pack: PackName }) {
+  const [run, setRun] = useState<{ endsAt: number; total: number; right: boolean } | null>(null);
+  const [state, setState] = useState("Prêt");
+  const [music, setMusic] = useState(false);
+  const timers = useRef<number[]>([]);
+  const loop = useRef<() => void>(() => {});
+  const stop = () => { timers.current.forEach(clearTimeout); timers.current = []; loop.current(); };
+  useEffect(() => stop, []);
+  const later = (ms: number, f: () => void) => { timers.current.push(window.setTimeout(f, ms)); };
+  const start = (seconds: number, right: boolean) => {
+    stop();
+    unlockAudio();
+    const total = seconds * 1000;
+    setRun({ endsAt: Date.now() + total, total, right });
+    setState("Question en cours…");
+    later(60, () => { previewSound(pack, "go"); if (music) loop.current = previewLoop(seconds); });
+    for (let s = Math.min(5, seconds - 1); s >= 1; s--) later(total - s * 1000, () => previewSound(pack, s === 1 ? "tickLast" : "tick", 0, 1 + (5 - s) * 0.16));
+    later(total, () => { loop.current(); previewSound(pack, "timeUp"); previewSound(pack, right ? "right" : "wrong", 0.95); setState(right ? "Temps écoulé : bonne réponse" : "Temps écoulé : mauvaise réponse"); });
+  };
+  return (
+    <section aria-label="Simulation de fin de chrono" className="rounded-2xl bg-[#1B1540] p-4">
+      <h2 className="font-display text-xl font-extrabold">Fin du chrono</h2>
+      <div className="mt-3 flex flex-wrap items-center gap-4">
+        {run && <Timer key={run.endsAt} endsAt={run.endsAt} totalMs={run.total} active tone="active" variant="ring" size="7rem" />}
+        <div className="flex flex-wrap gap-2">
+          <button type="button" className={`${btn} bg-lime text-ink`} onClick={() => start(8, true)}>8 s puis bonne réponse</button>
+          <button type="button" className={btn} onClick={() => start(8, false)}>8 s puis mauvaise réponse</button>
+          <button type="button" className={btn} onClick={() => start(20, true)}>20 s (question entière)</button>
+        </div>
+      </div>
+      <label className="mt-3 flex items-center gap-2 font-bold"><input type="checkbox" checked={music} onChange={(e) => setMusic(e.target.checked)} /> Avec fond sonore de suspense (proposition, pas encore en jeu)</label>
+      <p role="status" className="mt-2 text-sm text-soft">{state}</p>
+    </section>
+  );
+}
+
+/** Page /dev/sons : la simulation de fin de chrono, puis chaque son un par un. */
+export function DevSons() {
+  const [pack, setPack] = useState<PackName>("plateau");
+  return (
+    <main className="mx-auto min-h-dvh max-w-3xl p-4">
+      <h1 className="mb-3 font-display text-3xl font-extrabold">Test des sons</h1>
+      <StylePicker pack={pack} onPick={setPack} />
+      <Simulation pack={pack} />
+      <DevSounds pack={pack} />
+    </main>
   );
 }
 

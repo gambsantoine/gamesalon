@@ -153,3 +153,22 @@ describe("qui est le plus… : anonymat", () => {
     for (const role of ["player", "host", "display"] as const) expect((g.view(s, role, "d") as { top: unknown }).top).toEqual([{ rank: 1, playerId: "b", votes: 1 }]);
   });
 });
+
+describe("whoismost : hôte qui joue", () => {
+  it("l'hôte-joueur (rôle « host ») peut voter", () => {
+    const players = ["a", "b", "c"].map((id) => ({ playerId: id, pseudo: id, avatar: "x" }));
+    const s = g.initialState({ mode: "spicy" }, players, { now: 0, random: Math.random });
+    expect((g.view(s, "host", "a") as { iVoted?: boolean }).iVoted).toBe(false);
+    expect((g.view(s, "display") as { iVoted?: boolean }).iVoted).toBeUndefined();
+  });
+});
+
+describe("whoismost : vote pour soi", () => {
+  const players = ["a", "b", "c"].map((id) => ({ playerId: id, pseudo: id, avatar: "x" }));
+  const c = { now: 0, random: Math.random };
+  const self = (mode: "spicy" | "normal") => g.reduce(g.initialState({ mode }, players, c), { from: "player", playerId: "a", name: "vote", data: { target: "a" } }, c).state.votes;
+  it("autorisé en Spicy seulement", () => {
+    expect(self("spicy")).toEqual({ a: "a" });
+    expect(self("normal")).toEqual({});
+  });
+});

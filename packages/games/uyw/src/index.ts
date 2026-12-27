@@ -24,6 +24,10 @@ export const BASE_POINTS = 1000;
 export const UNANIMITY_BONUS = 500;
 /** Duels (questions) par manche : fixe, quel que soit le nombre de joueurs. */
 export const DUELS_PER_ROUND = 4;
+/** Annonce de la manche avant l'écriture (l'hôte peut passer). */
+export const INTRO_MS = 5000;
+/** Avant la première manche : présentation du jeu et de ses règles. */
+export const GAME_INTRO_MS = 15000;
 /** Réponse de l'ordinateur : son « auteur » ne gagne que la moitié des points ; chaque joueur qui vote pour elle perd la moitié d'une bonne réponse. */
 export const COMPUTER_SHARE = 0.5;
 export const COMPUTER_VOTE_PENALTY = BASE_POINTS / 2;
@@ -53,7 +57,7 @@ export interface UywDuel {
   penalty: Record<string, number>;
 }
 
-export type UywPhase = "write" | "vote" | "reveal" | "done";
+export type UywPhase = "intro" | "write" | "vote" | "reveal" | "done";
 
 export interface UywState {
   phase: UywPhase;
@@ -78,6 +82,7 @@ export interface UywState {
   finished: boolean;
 }
 
+const iId = (r: number) => `i${r}`;
 const wId = (r: number) => `w${r}`;
 const vId = (r: number, p: number) => `v${r}.${p}`;
 const rId = (r: number, p: number) => `r${r}.${p}`;
@@ -113,18 +118,29 @@ function takePrompt(s: UywState, used: string[], random: () => number): string {
 }
 
 /** Une manche : 4 duels. Les joueurs, mélangés, passent à tour de rôle deux par deux (3 joueurs minimum : un duel a toujours au moins un votant). */
-function openWrite(s: UywState, ctx: Ctx, round: number): { state: UywState; effects: Effect[] } {
+function openRound(s: UywState, ctx: Ctx, round: number): { state: UywState; effects: Effect[] } {
   const order = shuffle(s.players, ctx.random);
   const used = [...s.used];
-  const duels: UywDuel[] = Array.from({ length: DUELS_PER_ROUND }, (_, i) => {
+  // Au-delà de 8 joueurs, on ajoute des duels : chacun doit écrire à chaque manche.
+  const count = Math.max(DUELS_PER_ROUND, Math.ceil(s.players.length / 2));
+  const duels: UywDuel[] = Array.from({ length: count }, (_, i) => {
     const a = order[(2 * i) % order.length]!, b = order[(2 * i + 1) % order.length]!;
     const authors: [string, string] = ctx.random() < 0.5 ? [a, b] : [b, a];
     return { prompt: takePrompt(s, used, ctx.random), authors, answers: {}, votes: {}, points: [0, 0] as [number, number], bonus: false, generated: {}, penalty: {} };
   }).filter((d) => d.authors[0] !== d.authors[1]);
+  const endsAt = ctx.now + (round === 0 ? GAME_INTRO_MS : INTRO_MS);
+  return {
+    state: { ...s, phase: "intro", round, duels, used, queue: [], pos: 0, rejected: {}, startedAt: ctx.now, endsAt },
+    effects: [{ type: "timer", id: iId(round), endsAt }],
+  };
+}
+
+/** Fin de l'annonce : les amorces apparaissent, le chrono d'écriture démarre. */
+function openWrite(s: UywState, ctx: Ctx, cancel: string[]): { state: UywState; effects: Effect[] } {
   const endsAt = ctx.now + s.writeSeconds * 1000;
   return {
-    state: { ...s, phase: "write", round, duels, used, queue: [], pos: 0, rejected: {}, startedAt: ctx.now, endsAt },
-    effects: [{ type: "timer", id: wId(round), endsAt }],
+    state: { ...s, phase: "write", startedAt: ctx.now, endsAt },
+    effects: [...cancel.map((id) => ({ type: "cancelTimer" as const, id })), { type: "timer", id: wId(s.round), endsAt }],
   };
 }
 
@@ -143,7 +159,7 @@ function finish(s: UywState, cancel: string[]): { state: UywState; effects: Effe
 
 function nextRound(s: UywState, ctx: Ctx, cancel: string[]): { state: UywState; effects: Effect[] } {
   if (s.round + 1 >= s.rounds) return finish(s, cancel);
-  const o = openWrite(s, ctx, s.round + 1);
+  const o = openRound(s, ctx, s.round + 1);
   return { state: o.state, effects: [...cancel.map((id) => ({ type: "cancelTimer" as const, id })), ...o.effects] };
 }
 
@@ -197,6 +213,7 @@ function afterReveal(s: UywState, ctx: Ctx): { state: UywState; effects: Effect[
 }
 
 const timerFor = (s: UywState): Effect[] => {
+  if (s.phase === "intro") return [{ type: "timer", id: iId(s.round), endsAt: s.endsAt }];
   if (s.phase === "write") return [{ type: "timer", id: wId(s.round), endsAt: s.endsAt }];
   if (s.phase === "vote") return [{ type: "timer", id: vId(s.round, s.pos), endsAt: s.endsAt }];
   if (s.phase === "reveal") return [{ type: "timer", id: rId(s.round, s.pos), endsAt: s.endsAt }];
@@ -205,6 +222,7 @@ const timerFor = (s: UywState): Effect[] => {
 
 export const uywGame: GameModule<UywConfig | undefined, UywState> = {
   id: "uyw",
+  hostPlays: true,
 
   initialState(config, players: Player[], ctx) {
     const rounds = ROUND_CHOICES.includes(config?.rounds as 1) ? config!.rounds! : DEFAULT_ROUNDS;
@@ -214,7 +232,7 @@ export const uywGame: GameModule<UywConfig | undefined, UywState> = {
       phase: "write", rounds, round: 0, writeSeconds, bank: custom.length > 0 ? custom : PROMPTS, pool: Array.isArray(config?.pool) && config!.pool.length > 0 ? config!.pool : FALLBACK_POOL, pools: custom.length > 0 ? (config?.pools ?? {}) : POOLS, players: players.map((p) => p.playerId),
       used: [], duels: [], queue: [], pos: 0, rejected: {}, points: {}, startedAt: ctx.now, endsAt: 0, finished: false,
     };
-    return openWrite(base, ctx, 0).state;
+    return openRound(base, ctx, 0).state;
   },
 
   start: (state) => timerFor(state),
@@ -226,6 +244,7 @@ export const uywGame: GameModule<UywConfig | undefined, UywState> = {
     const pid = event.playerId;
 
     if (event.from === "timer") {
+      if (state.phase === "intro" && event.name === iId(state.round)) return openWrite(state, ctx, []);
       if (state.phase === "write" && event.name === wId(state.round)) return closeWrite(state, ctx);
       if (state.phase === "vote" && event.name === vId(state.round, state.pos)) return closeVote(state, ctx);
       if (state.phase === "reveal" && event.name === rId(state.round, state.pos)) return afterReveal(state, ctx);
@@ -282,10 +301,11 @@ export const uywGame: GameModule<UywConfig | undefined, UywState> = {
 
     // Hôte
     if (event.name === "end") {
-      const cancel = state.phase === "write" ? [wId(state.round)] : state.phase === "vote" ? [vId(state.round, state.pos)] : state.phase === "reveal" ? [rId(state.round, state.pos)] : [];
+      const cancel = state.phase === "intro" ? [iId(state.round)] : state.phase === "write" ? [wId(state.round)] : state.phase === "vote" ? [vId(state.round, state.pos)] : state.phase === "reveal" ? [rId(state.round, state.pos)] : [];
       return finish(state, cancel);
     }
     if (event.name === "skip") {
+      if (state.phase === "intro") return openWrite(state, ctx, [iId(state.round)]);
       if (state.phase === "write") return closeWrite(state, ctx);
       if (state.phase === "vote") return closeVote(state, ctx);
       if (state.phase === "reveal") return afterReveal(state, ctx);
@@ -294,19 +314,22 @@ export const uywGame: GameModule<UywConfig | undefined, UywState> = {
   },
 
   view(state, role: Role, playerId?: string) {
+    // L'hôte qui joue reçoit le rôle « host » : il doit voir ses amorces et pouvoir voter comme les autres.
+    const playing = role !== "display" && !!playerId && state.players.includes(playerId);
     const base = {
       phase: state.phase, round: state.round, rounds: state.rounds, startedAt: state.startedAt, endsAt: state.endsAt,
       writeSeconds: state.writeSeconds, maxLen: MAX_ANSWER, totals: state.points, players: state.players,
     };
     const finishedIds = state.players.filter((p) => state.duels.filter((d) => d.authors.includes(p)).every((d) => d.answers[p] !== undefined));
+    if (state.phase === "intro") return base; // aucune amorce avant la fin de l'annonce
     if (state.phase === "write") {
       const expected = state.duels.length * 2;
       const given = state.duels.reduce((n, d) => n + Object.keys(d.answers).length, 0);
       const common = { ...base, expected, given, doneIds: finishedIds };
-      if (role !== "player") return common;
+      if (!playing) return common;
       // Un joueur ne voit que ses propres amorces et ses propres réponses.
-      const tasks = state.duels.flatMap((d, i) => (playerId && d.authors.includes(playerId) ? [{ duel: i, prompt: d.prompt, mine: d.answers[playerId] ?? null, generated: !!d.generated[playerId] }] : []));
-      return { ...common, tasks, rejected: playerId ? state.rejected[playerId] ?? null : null };
+      const tasks = state.duels.flatMap((d, i) => (d.authors.includes(playerId!) ? [{ duel: i, prompt: d.prompt, mine: d.answers[playerId] ?? null, generated: !!d.generated[playerId] }] : []));
+      return { ...common, tasks, rejected: state.rejected[playerId!] ?? null };
     }
     if (state.phase === "vote" || state.phase === "reveal") {
       const idx = state.queue[state.pos]!;
@@ -315,8 +338,7 @@ export const uywGame: GameModule<UywConfig | undefined, UywState> = {
       if (state.phase === "vote") {
         // Réponses anonymes (A / B) : ni auteurs, ni votes de personne.
         const answers = d.authors.map((a) => d.answers[a]!);
-        const mine = role === "player" && playerId ? d.authors.includes(playerId) : false;
-        if (role === "player") return { ...head, answers, isAuthor: mine, iVoted: !!playerId && d.votes[playerId] !== undefined, myChoice: playerId ? d.votes[playerId] ?? null : null };
+        if (playing) return { ...head, answers, isAuthor: d.authors.includes(playerId!), iVoted: d.votes[playerId!] !== undefined, myChoice: d.votes[playerId!] ?? null };
         return { ...head, answers, votedIds: Object.keys(d.votes) };
       }
       const counts = [0, 1].map((k) => Object.values(d.votes).filter((v) => v === k).length);

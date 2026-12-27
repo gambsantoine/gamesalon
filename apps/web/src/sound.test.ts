@@ -52,7 +52,7 @@ describe("vibration d'ouverture", () => {
 });
 
 describe("bus audio maître", () => {
-  it("gain maître élevé + limiteur réglé, relié à la sortie", async () => {
+  it("volume modéré + limiteur réglé, relié à la sortie", async () => {
     const { createMasterBus, BUS, SOUNDS } = await import("./soundSynth");
     const param = () => ({ value: 0 });
     const node = () => ({ connect: vi.fn() });
@@ -64,7 +64,7 @@ describe("bus audio maître", () => {
     } as unknown as BaseAudioContext;
     const bus = createMasterBus(ctx);
     expect(bus.master.gain.value).toBe(BUS.masterGain);
-    expect(BUS.masterGain).toBeGreaterThan(1);
+    expect(BUS.masterGain).toBeLessThanOrEqual(1);
     expect(bus.limiter.threshold.value).toBeLessThanOrEqual(-3);
     expect(bus.limiter.ratio.value).toBeGreaterThanOrEqual(12);
     expect(bus.limiter.knee.value).toBe(0);

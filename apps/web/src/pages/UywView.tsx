@@ -4,11 +4,13 @@ import { conn } from "../net";
 import { tu } from "../i18n";
 import { Avatar } from "../avatar";
 import { Timer } from "../Timer";
+import { fz, u } from "../display";
+import { Stage, stagePx } from "../Stage";
 import { PhoneWait } from "./QuizView";
 
 /** Ce que « Use Your Words » envoie à chaque rôle (voir `uywGame.view`). Les auteurs ne sont connus qu'à la révélation. */
 export interface UywViewData {
-  phase: "write" | "vote" | "reveal" | "done";
+  phase: "intro" | "write" | "vote" | "reveal" | "done";
   round: number; rounds: number; startedAt: number; endsAt: number; writeSeconds: number; maxLen: number;
   totals: Record<string, number>; players: string[];
   // écriture
@@ -35,6 +37,7 @@ const COLORS = ["#3DDCFF", "#FF5C9D"];
 export function uywStatus(view: RoomView): string | null {
   const g = dataOf(view);
   if (!g) return null;
+  if (g.phase === "intro") return fill(tu.introTitle, { n: g.round + 1 });
   if (g.phase === "write") return fill(tu.statusWrite, { n: g.given ?? 0, total: g.expected ?? 0 });
   if (g.phase === "vote") return fill(tu.statusVote, { n: (g.pos ?? 0) + 1, total: g.count ?? 0 });
   if (g.phase === "reveal") return tu.statusReveal;
@@ -47,6 +50,12 @@ function UywTimer({ g, variant }: { g: UywViewData; variant: "ring" | "pill" | "
 }
 
 const roundLabel = (g: UywViewData) => fill(tu.round, { n: g.round + 1, total: g.rounds });
+
+const STEPS = [
+  { n: 1, title: tu.step1, sub: tu.step1Sub, color: "#3DDCFF" },
+  { n: 2, title: tu.step2, sub: tu.step2Sub, color: "#FF5C9D" },
+  { n: 3, title: tu.step3, sub: tu.step3Sub, color: "#FFB43D" },
+];
 
 /** Une saisie : zone de texte, compteur de caractères, bouton Envoyer (anti double-appui). */
 function AnswerForm({ g, task, index }: { g: UywViewData; task: { duel: number; prompt: string; mine: string | null; generated?: boolean }; index: number }) {
@@ -94,7 +103,31 @@ function PhoneUyw({ view, g }: { view: RoomView; g: UywViewData }) {
   const [sent, setSent] = useState<0 | 1 | null>(null); // anti double-appui du vote
   useEffect(() => { setSent(null); }, [g.pos, g.round, g.phase]);
   let body: React.ReactNode, announce = "";
-  if (g.phase === "write") {
+  if (g.phase === "intro" && g.round === 0) {
+    announce = `${tu.gameName}. ${tu.gameTagline}`;
+    body = (
+      <div className="flex flex-1 flex-col justify-center gap-3">
+        <h1 className="m-0 text-center font-display text-4xl font-extrabold text-lime">{tu.gameName}</h1>
+        <p className="m-0 text-center text-lg text-soft">{tu.gameTagline}</p>
+        <ol className="m-0 flex list-none flex-col gap-2.5 p-0">
+          {STEPS.map((s) => (
+            <li key={s.n} className="rounded-[1.25rem] px-4 py-3 text-ink" style={{ background: s.color }}>
+              <p className="m-0 font-display text-xl font-extrabold">{s.n}. {s.title}</p>
+              <p className="m-0 font-bold">{s.sub}</p>
+            </li>
+          ))}
+        </ol>
+      </div>
+    );
+  } else if (g.phase === "intro") {
+    announce = fill(tu.introTitle, { n: g.round + 1 });
+    body = (
+      <div className="flex flex-1 flex-col items-center justify-center gap-3 text-center">
+        <h1 className="m-0 font-display text-5xl font-extrabold text-lime">{announce}</h1>
+        <p className="m-0 text-lg text-soft">{tu.introSub}</p>
+      </div>
+    );
+  } else if (g.phase === "write") {
     const tasks = g.tasks ?? [];
     const allDone = tasks.length > 0 && tasks.every((x) => x.mine !== null);
     announce = allDone ? tu.writeDone : tu.writeTitle;
@@ -160,7 +193,7 @@ function RevealList({ view, g, big }: { view: RoomView; g: UywViewData; big?: bo
   const rows = g.reveal ?? [];
   const top = Math.max(0, ...rows.map((r) => r.votes));
   return (
-    <ul className="m-0 flex w-full list-none flex-col gap-[min(1rem,2dvh)] p-0" aria-label={tu.results} style={{ maxWidth: big ? "min(64rem,92vw)" : undefined }}>
+    <ul className="m-0 flex w-full list-none flex-col gap-[min(1rem,2dvh)] p-0" aria-label={tu.results} style={{ maxWidth: big ? u(1150) : undefined }}>
       {rows.map((r, k) => {
         const p = nameOf(view, r.playerId);
         const win = r.votes === top && top > 0;
@@ -189,7 +222,7 @@ function RevealList({ view, g, big }: { view: RoomView; g: UywViewData; big?: bo
 function Ranking({ view, g, big }: { view: RoomView; g: UywViewData; big?: boolean }) {
   const rows = g.ranking ?? [];
   return (
-    <ol className="m-0 flex w-full list-none flex-col gap-2 p-0" aria-label={tu.finalRanking} style={{ maxWidth: big ? "min(46rem,90vw)" : undefined }}>
+    <ol className="m-0 flex w-full list-none flex-col gap-2 p-0" aria-label={tu.finalRanking} style={{ maxWidth: big ? u(900) : undefined }}>
       {rows.map((r, i) => {
         const p = nameOf(view, r.playerId);
         return (
@@ -206,74 +239,86 @@ function Ranking({ view, g, big }: { view: RoomView; g: UywViewData; big?: boole
 }
 
 function BigUyw({ view, g }: { view: RoomView; g: UywViewData }) {
-  const heading = <p className="m-0 font-display font-bold text-soft" style={{ ...display, fontSize: "clamp(1rem,2.6vh,2rem)" }}>{roundLabel(g)}{g.phase !== "write" && g.phase !== "done" && ` · ${fill(tu.duel, { n: (g.pos ?? 0) + 1, total: g.count ?? 0 })}`}</p>;
-  const sr = <p className="sr-only" role="status" aria-live="polite">{g.phase === "write" ? tu.writeTitle : g.phase === "done" ? tu.finalRanking : g.prompt}</p>;
-  if (g.phase === "write") {
+  const label = g.phase === "done" ? null : <>{roundLabel(g)}{(g.phase === "vote" || g.phase === "reveal") && ` · ${fill(tu.duel, { n: (g.pos ?? 0) + 1, total: g.count ?? 0 })}`}</>;
+  const sr = <p className="sr-only" role="status" aria-live="polite">{g.phase === "intro" ? fill(tu.introTitle, { n: g.round + 1 }) : g.phase === "write" ? tu.writeTitle : g.phase === "done" ? tu.finalRanking : g.prompt}</p>;
+  const ring = g.phase === "done" ? null : <Timer endsAt={g.endsAt} totalMs={Math.max(1, g.endsAt - g.startedAt)} active tone={g.phase === "reveal" ? "passive" : "active"} variant="ring" size={`max(3.5rem, ${u(96)})`} />;
+  const title = (text: string, size: number) => <h1 style={{ ...display, margin: 0, maxWidth: u(1100), fontSize: fz(size), lineHeight: 1.08, fontWeight: 800, letterSpacing: "-.02em", overflowWrap: "anywhere" }}>{text}</h1>;
+  const counter = (text: string) => <p style={{ ...display, margin: 0, fontSize: fz(34), fontWeight: 800, color: "#C6FF3D" }}>{text}</p>;
+  let body: React.ReactNode;
+  if (g.phase === "intro" && g.round === 0) {
+    body = (
+      <>
+        <h1 className="pop-in" style={{ ...display, margin: 0, fontSize: fz(110), lineHeight: 1, fontWeight: 800, color: "#C6FF3D" }}>{tu.gameName}</h1>
+        <p style={{ margin: 0, fontSize: fz(36), color: "#C4BCEE" }}>{tu.gameTagline}</p>
+        <ol className="m-0 grid w-full list-none grid-cols-3 p-0" style={{ gap: u(28), maxWidth: u(1180) }}>
+          {STEPS.map((s) => (
+            <li key={s.n} className="text-ink" style={{ background: s.color, borderRadius: u(36), padding: `${u(28)} ${u(24)}` }}>
+              <p style={{ ...display, margin: 0, fontSize: fz(72), lineHeight: 1, fontWeight: 800 }}>{s.n}</p>
+              <p style={{ ...display, margin: `${u(8)} 0`, fontSize: fz(40), fontWeight: 800 }}>{s.title}</p>
+              <p style={{ margin: 0, fontSize: fz(26), fontWeight: 700, lineHeight: 1.3 }}>{s.sub}</p>
+            </li>
+          ))}
+        </ol>
+      </>
+    );
+  } else if (g.phase === "intro") {
+    body = (
+      <>
+        <h1 className="pop-in" style={{ ...display, margin: 0, fontSize: fz(160), lineHeight: 1, fontWeight: 800, color: "#C6FF3D" }}>{fill(tu.introTitle, { n: g.round + 1 })}</h1>
+        <p style={{ margin: 0, maxWidth: u(900), fontSize: fz(40), color: "#C4BCEE" }}>{tu.introSub}</p>
+      </>
+    );
+  } else if (g.phase === "write") {
     const done = new Set(g.doneIds ?? []);
-    return (
-      <div className="flex min-h-full w-full flex-1 flex-col items-center justify-center gap-[2.5vh] px-[4vw] text-center">
-        {sr}{heading}
-        <h1 className="m-0 font-extrabold leading-[1.1]" style={{ ...display, fontSize: "clamp(2rem,7vh,5.5rem)" }}>{tu.writeTitle}</h1>
-        <p className="m-0 text-soft" style={{ fontSize: "clamp(1rem,2.8vh,2.2rem)" }}>{tu.writeHint}</p>
-        <UywTimer g={g} variant="ring" />
-        <ul className="m-0 flex max-w-[92vw] list-none flex-wrap items-start justify-center gap-[2vh] p-0" aria-label={fill(tu.answered, { n: g.given ?? 0, total: g.expected ?? 0 })}>
+    body = (
+      <>
+        {title(tu.writeTitle, 72)}
+        <p style={{ margin: 0, fontSize: fz(30), color: "#C4BCEE" }}>{tu.writeHint}</p>
+        <ul className="m-0 flex list-none flex-wrap items-start justify-center p-0" style={{ gap: u(28), maxWidth: u(1200) }} aria-label={fill(tu.answered, { n: g.given ?? 0, total: g.expected ?? 0 })}>
           {g.players.map((id) => {
             const p = nameOf(view, id), ok = done.has(id);
             return (
-              <li key={id} className="flex flex-col items-center gap-1" style={{ opacity: ok ? 1 : .55, width: "clamp(5rem,11vh,9rem)" }}>
-                <span className="relative"><Avatar seed={p?.avatar ?? id} size={72} />{ok && <span aria-hidden className="absolute -right-1 -top-1 grid h-7 w-7 place-items-center rounded-full bg-lime text-sm font-extrabold text-ink">✓</span>}</span>
-                <span className="w-full truncate font-bold" style={{ fontSize: "clamp(.9rem,2.2vh,1.6rem)" }}>{p?.pseudo ?? "?"}</span>
+              <li key={id} className="flex flex-col items-center" style={{ gap: u(8), opacity: ok ? 1 : .55, width: u(140) }}>
+                <span className="relative"><Avatar seed={p?.avatar ?? id} size={stagePx(104)} />{ok && <span aria-hidden className="absolute -right-1 -top-1 grid place-items-center rounded-full bg-lime font-extrabold text-ink" style={{ width: u(40), height: u(40), fontSize: fz(22) }}>✓</span>}</span>
+                <span className="w-full truncate font-bold" style={{ fontSize: fz(26) }}>{p?.pseudo ?? "?"}</span>
               </li>
             );
           })}
         </ul>
-        <p className="m-0 font-display font-extrabold text-lime" style={{ ...display, fontSize: "clamp(1.1rem,3vh,2.4rem)" }}>{fill(tu.answered, { n: g.given ?? 0, total: g.expected ?? 0 })}</p>
-      </div>
+        {counter(fill(tu.answered, { n: g.given ?? 0, total: g.expected ?? 0 }))}
+      </>
     );
-  }
-  if (g.phase === "vote") {
-    const voted = new Set(g.votedIds ?? []);
-    return (
-      <div className="flex min-h-full w-full flex-1 flex-col items-center justify-center gap-[2.2vh] px-[4vw] text-center">
-        {sr}{heading}
-        <h1 className="m-0 max-w-[min(92vw,70rem)] font-extrabold leading-[1.1]" style={{ ...display, fontSize: "clamp(1.5rem,5vh,4rem)" }}>{g.prompt}</h1>
-        <div className="grid w-full max-w-[92vw] grid-cols-2 gap-[3vw]">
+  } else if (g.phase === "vote") {
+    body = (
+      <>
+        {title(g.prompt ?? "", 56)}
+        <div className="grid w-full grid-cols-2" style={{ gap: u(32), maxWidth: u(1200) }}>
           {(g.answers ?? []).map((text, k) => (
-            <div key={k} className="flex min-h-[18vh] flex-col items-center justify-center gap-2 rounded-[2rem] px-[2vw] py-[2vh] text-ink" style={{ background: COLORS[k] }}>
-              <span aria-hidden className="font-display font-extrabold opacity-70" style={{ ...display, fontSize: "clamp(1rem,3vh,2.4rem)" }}>{LABELS[k]}</span>
-              <p className="m-0 font-display font-extrabold leading-tight" style={{ ...display, fontSize: "clamp(1.4rem,5vh,4rem)", overflowWrap: "anywhere" }}><span className="sr-only">{k === 0 ? tu.answerA : tu.answerB} : </span>{text}</p>
+            <div key={k} className="flex flex-col items-center justify-center text-ink" style={{ background: COLORS[k], borderRadius: u(36), padding: `${u(24)} ${u(32)}`, minHeight: u(240), gap: u(12) }}>
+              <span aria-hidden className="opacity-70" style={{ ...display, fontSize: fz(32), fontWeight: 800 }}>{LABELS[k]}</span>
+              <p className="m-0" style={{ ...display, fontSize: fz(text.length > 45 ? 44 : 56), lineHeight: 1.1, fontWeight: 800, overflowWrap: "anywhere" }}><span className="sr-only">{k === 0 ? tu.answerA : tu.answerB} : </span>{text}</p>
             </div>
           ))}
         </div>
-        <UywTimer g={g} variant="bar" />
-        <p className="m-0 font-display font-extrabold text-lime" style={{ ...display, fontSize: "clamp(1.1rem,3vh,2.4rem)" }}>{fill(tu.waitVotes, { n: voted.size, total: g.eligible ?? 0 })} · {tu.anonymous}</p>
-      </div>
+        {counter(`${fill(tu.waitVotes, { n: (g.votedIds ?? []).length, total: g.eligible ?? 0 })} · ${tu.anonymous}`)}
+      </>
     );
+  } else if (g.phase === "reveal") {
+    body = <>{title(g.prompt ?? "", 48)}<RevealList view={view} g={g} big /></>;
+  } else {
+    body = <>{title(tu.finalRanking, 72)}<Ranking view={view} g={g} big /></>;
   }
-  if (g.phase === "reveal") {
-    return (
-      <div className="flex min-h-full w-full flex-1 flex-col items-center justify-center gap-[2.2vh] px-[4vw] text-center">
-        {sr}{heading}
-        <h1 className="m-0 max-w-[min(92vw,70rem)] font-extrabold leading-[1.1]" style={{ ...display, fontSize: "clamp(1.4rem,4.4vh,3.4rem)" }}>{g.prompt}</h1>
-        <RevealList view={view} g={g} big />
-        <UywTimer g={g} variant="bar" />
-      </div>
-    );
-  }
-  return (
-    <div className="flex min-h-full w-full flex-1 flex-col items-center justify-center gap-[2.5vh] px-[4vw] text-center">
-      {sr}
-      <h1 className="m-0 font-extrabold leading-[1.1] text-lime" style={{ ...display, fontSize: "clamp(2rem,7vh,5.5rem)" }}>{tu.finalRanking}</h1>
-      <Ranking view={view} g={g} big />
-    </div>
-  );
+  return <Stage view={view} label={label} timer={ring}>{sr}{body}</Stage>;
 }
 
 /** `big` = écran principal ; sinon téléphone. */
 export function UywView({ view, big }: { view: RoomView; big?: boolean; timerSlot?: HTMLElement | null }) {
   const g = dataOf(view);
   if (!g) return null;
-  return big ? <BigUyw view={view} g={g} /> : <PhoneUyw view={view} g={g} />;
+  if (!big) return <PhoneUyw view={view} g={g} />;
+  // Joueur sur grand écran (PC, tablette, distanciel) : il écrit et vote ici, la saisie reprend donc la mise en page téléphone.
+  const mustAct = view.you.role !== "display" && ((g.phase === "write" && g.tasks !== undefined) || (g.phase === "vote" && g.isAuthor !== undefined));
+  return mustAct ? <div className="flex min-h-0 w-full max-w-2xl flex-1 flex-col overflow-y-auto pt-10"><PhoneUyw view={view} g={g} /></div> : <BigUyw view={view} g={g} />;
 }
 
 // ---- Réglages avant le lancement (hôte) ----------------------------------------------------------------------------------------------
@@ -315,7 +360,7 @@ export function UywHostControls({ view, wide }: { view: RoomView; wide?: boolean
   const ghost = wide ? "d-ghost" : "btn-ghost px-5 py-3 text-lg", lime = wide ? "d-lime" : "btn-lime px-5 py-3 text-lg";
   const order = wide ? { order: 1 } : undefined;
   const cmd = (name: string) => () => conn.send({ t: "host.cmd", name });
-  const label = g.phase === "write" ? tu.skipWrite : g.phase === "vote" ? tu.skipVote : tu.next;
+  const label = g.phase === "intro" ? tu.introSkip : g.phase === "write" ? tu.skipWrite : g.phase === "vote" ? tu.skipVote : tu.next;
   return (
     <>
       <button type="button" onClick={cmd("skip")} className={lime} style={order}>{label} ›</button>
