@@ -5,7 +5,7 @@ import { tu } from "../i18n";
 import { Avatar } from "../avatar";
 import { Timer } from "../Timer";
 import { fz, u } from "../display";
-import { Stage } from "../Stage";
+import { Stage, stagePx } from "../Stage";
 
 /**
  * « Use Your Words » : chaque jeu se déroule toujours dans le même sens
@@ -52,7 +52,7 @@ const header = (g: UywViewData) => g.game ? `${g.game.emoji} ${g.game.name} · $
 function PhaseTimer({ g, variant }: { g: UywViewData; variant: "ring" | "pill" | "bar" }) {
   if (g.endsAt <= 0) return null;
   const acting = g.phase === "action" || g.phase === "vote";
-  return <Timer endsAt={g.endsAt} totalMs={Math.max(1, g.endsAt - g.startedAt)} active tone={acting ? "active" : "passive"} variant={variant} />;
+  return <Timer endsAt={g.endsAt} totalMs={Math.max(1, g.endsAt - g.startedAt)} size={`max(3rem, ${u(64)})`} active tone={acting ? "active" : "passive"} variant={variant} />;
 }
 
 /** Vidéo : la séquence de la manche est toujours muette ; la vidéo d'explication a une voix (retombe en muet si le navigateur refuse le son). */
@@ -81,15 +81,17 @@ function Subtitle({ g, answer, big }: { g: UywViewData; answer?: string; big?: b
 /** Contenu commun aux deux écrans ; `big` = écran principal (tailles en unités fluides). */
 function Cards({ view, g, big, onPick, picked }: { view: RoomView; g: UywViewData; big?: boolean; onPick?: (id: string) => void; picked?: string | null }) {
   const mine = new Set(g.mine ?? []);
+  // Beaucoup de cartes : plus de colonnes et un texte plus petit, pour que tout tienne sans défilement. L'énoncé est affiché une fois au-dessus.
+  const n = g.cards?.length ?? 0, cols = n <= 4 ? 1 : n <= 8 ? 2 : 3, size = n <= 4 ? 34 : n <= 8 ? 26 : 18;
   return (
-    <ul className="m-0 grid w-full list-none gap-3 p-0" style={{ maxWidth: big ? u(1300) : undefined, gridTemplateColumns: big && (g.cards?.length ?? 0) > 4 ? "1fr 1fr" : "1fr", gap: big ? u(16) : undefined }}>
+    <ul className="m-0 grid w-full list-none gap-3 p-0" style={{ maxWidth: big ? u(1300) : undefined, gridTemplateColumns: big ? `repeat(${cols}, minmax(0, 1fr))` : "1fr", gap: big ? u(12) : undefined }}>
       {(g.cards ?? []).map((c) => {
         const own = mine.has(c.id), chosen = picked === c.id;
-        const body = <><span className="min-w-0 flex-1 break-words text-left font-bold" style={big ? { ...display, fontSize: fz(34), fontWeight: 800 } : { fontSize: "1.125rem" }}><Subtitle g={g} answer={c.text} big={big} /></span>{own && <span className="shrink-0 text-sm font-bold text-soft">({tu.yours})</span>}</>;
+        const body = <><span className="min-w-0 flex-1 break-words text-left font-bold" style={big ? { ...display, fontSize: fz(size), fontWeight: 800 } : { fontSize: "1.125rem" }}>{c.text}</span>{own && <span className="shrink-0 text-sm font-bold text-soft">({tu.yours})</span>}</>;
         const cls = `flex items-center gap-3 rounded-[1.25rem] px-4 py-3 ${chosen ? "bg-lime text-ink" : "bg-card text-[#F6F3FF]"}`;
         return <li key={c.id} className="contents">{onPick
           ? <button type="button" disabled={own || !!picked} onClick={() => onPick(c.id)} className={`${cls} min-h-14 active:scale-[.98] disabled:opacity-60`}>{body}</button>
-          : <div className={cls} style={big ? { padding: `${u(14)} ${u(24)}` } : undefined}>{body}</div>}</li>;
+          : <div className={cls} style={big ? { padding: `${u(10)} ${u(20)}` } : undefined}>{body}</div>}</li>;
       })}
     </ul>
   );
@@ -97,15 +99,17 @@ function Cards({ view, g, big, onPick, picked }: { view: RoomView; g: UywViewDat
 }
 
 function Results({ view, g, big }: { view: RoomView; g: UywViewData; big?: boolean }) {
+  // Une ligne par réponse (l'énoncé est affiché une fois au-dessus) ; au-delà de 4 : plus de colonnes et un texte plus petit.
+  const n = g.results?.length ?? 0, cols = n <= 4 ? 1 : n <= 8 ? 2 : 3, size = n <= 3 ? 34 : n <= 5 ? 30 : n <= 8 ? 24 : 17;
   return (
-    <ul className="m-0 flex w-full list-none flex-col gap-3 p-0" style={{ maxWidth: big ? u(1300) : undefined, gap: big ? u(14) : undefined }} aria-label={tu.results}>
+    <ul className="m-0 grid w-full list-none gap-3 p-0" style={{ maxWidth: big ? u(1300) : undefined, gap: big ? u(10) : undefined, gridTemplateColumns: big ? `repeat(${cols}, minmax(0, 1fr))` : "1fr" }} aria-label={tu.results}>
       {(g.results ?? []).map((r) => {
         const a = r.author ? nameOf(view, r.author) : undefined;
         return (
-          <li key={r.id} className="rounded-[1.25rem] bg-card px-4 py-3 text-left" style={big ? { padding: `${u(14)} ${u(24)}` } : undefined}>
-            <p className="m-0 break-words font-bold" style={big ? { ...display, fontSize: fz(32), fontWeight: 800 } : { fontSize: "1.125rem" }}><Subtitle g={g} answer={r.text} big={big} /></p>
-            <div className="mt-1.5 flex flex-wrap items-center gap-2" style={big ? { fontSize: fz(24) } : { fontSize: ".95rem" }}>
-              {a ? <><Avatar seed={a.avatar} size={big ? 44 : 28} /><b>{a.pseudo}</b></> : <b className="text-amber">{tu.decoy}</b>}
+          <li key={r.id} className="rounded-[1.25rem] bg-card px-4 py-3 text-left" style={big ? { padding: `${u(10)} ${u(20)}` } : undefined}>
+            <p className="m-0 break-words font-bold" style={big ? { ...display, fontSize: fz(size), fontWeight: 800 } : { fontSize: "1.125rem" }}>{r.text}</p>
+            <div className="mt-1 flex flex-wrap items-center gap-2" style={big ? { fontSize: fz(Math.round(size * 0.7)) } : { fontSize: ".95rem" }}>
+              {a ? <><Avatar seed={a.avatar} size={big ? stagePx(Math.round(size * 1.1)) : 28} /><b>{a.pseudo}</b></> : <b className="text-amber">{tu.decoy}</b>}
               <span className="text-soft">· {votesLabel(r.voters.length)}</span>
               <span className={`ml-auto font-extrabold ${r.points < 0 ? "text-pink" : "text-lime"}`}>{pointsLabel(r.points)}</span>
             </div>
@@ -182,7 +186,7 @@ function PromptText({ g, big }: { g: UywViewData; big?: boolean }) {
   return (
     <div className="grid w-full place-items-center gap-3 text-center" style={{ maxWidth: big ? u(1200) : undefined }}>
       {g.prompt.video ? <Clip src={g.prompt.video} big={big} /> : g.prompt.image && <img src={g.prompt.image} alt="" className="max-h-[40dvh] max-w-full rounded-[1.25rem] object-contain" />}
-      <h1 className="m-0 break-words font-display font-extrabold" style={big ? { ...display, fontSize: fz(g.phase === "prompt" ? 80 : 56), lineHeight: 1.1 } : { fontSize: "clamp(1.4rem,4.2dvh,1.9rem)", lineHeight: 1.15 }}><Subtitle g={g} big={big} /></h1>
+      <h1 className="m-0 break-words font-display font-extrabold" style={big ? { ...display, fontSize: fz(g.phase === "prompt" ? 80 : g.phase === "action" ? 56 : 40), lineHeight: 1.1 } : { fontSize: "clamp(1.4rem,4.2dvh,1.9rem)", lineHeight: 1.15 }}><Subtitle g={g} big={big} /></h1>
     </div>
   );
 }
@@ -203,7 +207,7 @@ function PhoneUyw({ view, g }: { view: RoomView; g: UywViewData }) {
     body = <><PromptText g={g} />{done
       ? <div className="grid place-items-center gap-1 py-4 text-center"><p className="m-0 font-display text-3xl font-extrabold text-lime" role="status">{tu.voted}</p><p className="m-0 text-soft">{tu.votedSub}</p><p className="m-0 font-bold">{fill(tu.waitVotes, { n: g.voted, total: g.total })}</p></div>
       : <><p className="m-0 font-bold text-soft">{tu.voteTitle} · {tu.voteHint}</p><Cards view={view} g={g} onPick={isPlayer ? choose : undefined} picked={g.myVote ?? pick} /></>}</>;
-  } else if (g.phase === "results") body = <><h2 className="m-0 font-display text-2xl font-extrabold text-lime">{tu.results}</h2><Results view={view} g={g} />{me && g.gain && <p className="m-0 text-center font-bold">{fill(tu.yourGain, { n: g.gain[me] ?? 0 })}</p>}<Ranking view={view} g={g} /></>;
+  } else if (g.phase === "results") body = <><h2 className="m-0 font-display text-2xl font-extrabold text-lime">{tu.results}</h2><PromptText g={g} /><Results view={view} g={g} />{me && g.gain && <p className="m-0 text-center font-bold">{fill(tu.yourGain, { n: g.gain[me] ?? 0 })}</p>}<Ranking view={view} g={g} /></>;
   else body = <><h2 className="m-0 font-display text-3xl font-extrabold text-lime">{tu.finalRanking}</h2><Ranking view={view} g={g} /></>;
   return (
     <div className="flex min-h-full w-full flex-1 flex-col gap-3 overflow-y-auto">
@@ -223,7 +227,7 @@ function BigUyw({ view, g }: { view: RoomView; g: UywViewData }) {
   else if (g.phase === "prompt") body = <PromptText g={g} big />;
   else if (g.phase === "action") body = <><PromptText g={g} big /><p style={{ ...display, margin: 0, fontSize: fz(34), fontWeight: 800, color: "#C6FF3D" }}>{fill(tu.answered, { n: g.answered, total: g.total })}</p></>;
   else if (g.phase === "answers" || g.phase === "vote") body = <><PromptText g={g} big /><Cards view={view} g={g} big />{g.phase === "vote" && <p style={{ ...display, margin: 0, fontSize: fz(34), fontWeight: 800, color: "#C6FF3D" }}>{fill(tu.waitVotes, { n: g.voted, total: g.total })}</p>}</>;
-  else if (g.phase === "results") body = <Results view={view} g={g} big />;
+  else if (g.phase === "results") body = <><PromptText g={g} big /><Results view={view} g={g} big /></>;
   else body = <><h1 style={{ ...display, margin: 0, fontSize: fz(64), fontWeight: 800 }}>{tu.finalRanking}</h1><Ranking view={view} g={g} big /></>;
   return (
     <Stage view={view} label={header(g) || tu.gameName} timer={g.phase !== "done" ? <PhaseTimer g={g} variant="ring" /> : undefined}>

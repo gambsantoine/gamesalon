@@ -3559,7 +3559,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "an58",
-        "text": "Comment appelle-t-on le style de dessin à grosse tête et petit corps, version mignonne d'un personnage ?",
+        "text": "Comment appelle-t-on le style de dessin à grosse tête et petit corps, version mignonne ?",
         "seconds": 20,
         "choices": [
           {
@@ -4824,7 +4824,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "ad10",
-        "text": "Quel jeu d'arcade de 1980 met en scène un personnage jaune glouton qui mange des gommes dans un labyrinthe ?",
+        "text": "Quel jeu d'arcade de 1980 met en scène un personnage jaune qui mange des gommes dans un labyrinthe ?",
         "seconds": 20,
         "choices": [
           {
@@ -19858,7 +19858,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "fi69",
-        "text": "À quelle profession est associé le fauteuil pliant en toile, avec son nom écrit au dos, sur un tournage ?",
+        "text": "À quelle profession est associé le fauteuil pliant en toile portant son nom, sur un tournage ?",
         "seconds": 20,
         "choices": [
           {
@@ -31477,7 +31477,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "jv69",
-        "text": "Comment appelle-t-on la pièce en forme de croix d'une manette, qui sert à se déplacer dans quatre directions ?",
+        "text": "Comment appelle-t-on la pièce en croix d'une manette qui sert à se déplacer en quatre directions ?",
         "seconds": 20,
         "choices": [
           {
@@ -46710,7 +46710,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "sp29",
-        "text": "Au football, comment s'appelle la grande zone rectangulaire devant chaque but, où le gardien peut prendre le ballon à la main ?",
+        "text": "Comment s'appelle, au football, la zone où le gardien peut prendre le ballon à la main ?",
         "seconds": 20,
         "choices": [
           {
@@ -47576,7 +47576,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "sp71",
-        "text": "Comment s'appelle la ligne située à chaque extrémité d'un court de tennis, derrière laquelle on sert ?",
+        "text": "Comment s'appelle la ligne à chaque extrémité d'un court de tennis, derrière laquelle on sert ?",
         "seconds": 20,
         "choices": [
           {

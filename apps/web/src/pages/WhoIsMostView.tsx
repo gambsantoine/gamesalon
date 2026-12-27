@@ -43,21 +43,32 @@ function WhoTimer({ g, variant }: { g: WhoViewData; variant: "ring" | "pill" | "
   return <Timer endsAt={g.endsAt} totalMs={total} active={g.phase !== "done"} tone={g.phase === "vote" ? "active" : "passive"} variant={variant} />;
 }
 
-/** Top 3 : podium (écran principal) ou liste (téléphone). Seulement rang, joueur et nombre de votes. */
+/** Taille d'une question selon sa longueur (100 car. max) : grande si courte, jamais rognée si longue. */
+const qSize = (q: string, steps: [number, number, number]) => (q.length <= 45 ? steps[0] : q.length <= 75 ? steps[1] : steps[2]);
+const wrap: React.CSSProperties = { overflowWrap: "anywhere" };
+
+/** Top 3 : rang, joueur et nombre de votes. `big` = écran principal (tailles en u), sinon téléphone. */
 function TopList({ view, g, big }: { view: RoomView; g: WhoViewData; big?: boolean }) {
   const top = g.top ?? [];
   if (top.length === 0) return <p className="font-display text-2xl font-extrabold text-soft" role="status">{tw.nobody}</p>;
+  const medal = (rank: number): React.CSSProperties => big
+    ? { ...display, width: u(48), height: u(48), fontSize: fz(26), background: MEDAL[rank - 1] }
+    : { ...display, width: "2rem", height: "2rem", background: MEDAL[rank - 1] };
   return (
-    <ol className="m-0 flex w-full list-none flex-col items-stretch gap-[min(1rem,2dvh)] p-0" style={{ maxWidth: big ? u(900) : undefined }} aria-label={tw.results}>
+    <ol className="m-0 flex w-full list-none flex-col items-stretch p-0" style={{ maxWidth: big ? u(860) : undefined, gap: big ? u(12) : ".6rem" }} aria-label={tw.results}>
       {top.map((r) => {
         const p = nameOf(view, r.playerId);
         const mine = r.playerId === view.you.playerId;
+        const votes = <span className="font-display font-extrabold text-lime" style={{ ...display, fontSize: big ? fz(28) : "1rem", whiteSpace: "nowrap" }}>{votesLabel(r.votes)}</span>;
         return (
-          <li key={r.playerId} className="flex items-center gap-4 rounded-[1.25rem] bg-card px-4 py-3" style={{ borderLeft: `.6rem solid ${MEDAL[r.rank - 1]}`, minHeight: big ? "clamp(4.5rem,11vh,8rem)" : undefined }}>
-            <span aria-hidden className="grid shrink-0 place-items-center rounded-full font-display text-xl font-extrabold text-ink" style={{ ...display, width: big ? "clamp(2.5rem,6vh,4.5rem)" : "2.25rem", height: big ? "clamp(2.5rem,6vh,4.5rem)" : "2.25rem", background: MEDAL[r.rank - 1], fontSize: big ? "clamp(1.25rem,3.4vh,2.4rem)" : undefined }}>{r.rank}</span>
-            <Avatar seed={p?.avatar ?? r.playerId} size={big ? 64 : 44} />
-            <span className="min-w-0 flex-1 truncate font-display font-extrabold" style={{ ...display, fontSize: big ? "clamp(1.4rem,4vh,3rem)" : "1.25rem" }}>{p?.pseudo ?? "?"}{mine && <span className="ml-2 text-base font-bold text-soft">({tw.you})</span>}</span>
-            <span className="shrink-0 font-display font-extrabold text-lime" style={{ ...display, fontSize: big ? "clamp(1.2rem,3.4vh,2.4rem)" : "1.125rem" }}>{votesLabel(r.votes)}</span>
+          <li key={r.playerId} className="flex items-center rounded-[1.25rem] bg-card text-left" style={{ borderLeft: `.5rem solid ${MEDAL[r.rank - 1]}`, gap: big ? u(16) : ".6rem", padding: big ? `${u(10)} ${u(18)}` : ".5rem .7rem" }}>
+            <span aria-hidden className="grid shrink-0 place-items-center rounded-full font-display font-extrabold text-ink" style={medal(r.rank)}>{r.rank}</span>
+            <Avatar seed={p?.avatar ?? r.playerId} size={big ? stagePx(56) : 40} />
+            <span className="min-w-0 flex-1 font-display font-extrabold leading-tight" style={{ ...display, ...wrap, fontSize: big ? fz(30) : "1.05rem" }}>
+              {p?.pseudo ?? "?"}{mine && <span className="ml-2 font-bold text-soft" style={{ fontSize: ".7em" }}>({tw.you})</span>}
+              {!big && <span className="block">{votes}</span>}
+            </span>
+            {big && votes}
           </li>
         );
       })}
@@ -80,47 +91,49 @@ function PhoneWho({ view, g }: { view: RoomView; g: WhoViewData }) {
     setSent(id); buzz();
     conn.send({ t: "play.act", name: "vote", data: { target: id } });
   };
-  const header = <><p className="text-base font-bold text-soft">{counter}</p><h1 className="break-words font-display text-[clamp(1.4rem,4.2dvh,1.9rem)] font-extrabold leading-[1.15]">{g.question}</h1></>;
+  const qFont = ["1.6rem", "1.4rem", "1.15rem"][[45, 75].filter((n) => g.question.length > n).length];
+  const header = <><p className="m-0 text-sm font-bold text-soft">{counter}</p><h1 className="m-0 font-display font-extrabold leading-[1.15]" style={{ ...wrap, fontSize: qFont }}>{g.question}</h1></>;
   let body: React.ReactNode, announce = g.question;
   if (g.phase === "results") {
     announce = `${tw.results}. ${g.question}`;
-    body = <><p className="font-display text-xl font-extrabold text-lime">{tw.results}</p><TopList view={view} g={g} /></>;
+    body = <><p className="m-0 font-display text-lg font-extrabold text-lime">{tw.results}</p><TopList view={view} g={g} /></>;
   } else if (!isPlayer) {
     body = <PhoneWait />;
   } else if (g.iVoted || sent) {
     announce = tw.voted;
     body = (
-      <div className="flex min-h-0 flex-1 flex-col items-center justify-center gap-3 text-center">
-        <Avatar seed={nameOf(view, g.myVote ?? sent ?? "")?.avatar ?? "x"} size={96} />
-        <h2 className="font-display text-3xl font-extrabold text-lime">{tw.voted}</h2>
-        <p className="text-lg text-soft">{tw.votedSub}</p>
-        <p className="font-bold">{tw.waitVotes.replace("{n}", String(g.voted)).replace("{total}", String(g.total))}</p>
+      <div className="my-auto flex flex-col items-center gap-2 py-3 text-center">
+        <Avatar seed={nameOf(view, g.myVote ?? sent ?? "")?.avatar ?? "x"} size={72} />
+        <h2 className="m-0 font-display text-2xl font-extrabold text-lime">{tw.voted}</h2>
+        <p className="m-0 text-base text-soft">{tw.votedSub}</p>
+        <p className="m-0 font-bold">{tw.waitVotes.replace("{n}", String(g.voted)).replace("{total}", String(g.total))}</p>
       </div>
     );
   } else if (g.candidates.length > SELECT_ABOVE) {
     body = (
-      <div className="flex flex-col gap-3">
+      <div className="flex flex-col gap-2.5">
         <label htmlFor="who-target" className="text-sm text-soft">{tw.voteFor}</label>
-        <select id="who-target" value={choice} onChange={(e) => setChoice(e.target.value)} className="min-h-14 w-full rounded-[1.1rem] border-2 border-line2 bg-card px-3 text-lg font-bold text-[#F6F3FF] outline-none focus:border-lime">
-          <option value="" disabled>{tw.choose}</option>
-          {targets.map((id) => <option key={id} value={id}>{nameOf(view, id)?.pseudo ?? "?"}{id === me ? ` (${tw.you})` : ""}</option>)}
-        </select>
-        {choice && <span className="self-center"><Avatar seed={nameOf(view, choice)?.avatar ?? choice} size={96} /></span>}
-        <button type="button" disabled={!open || !choice} onClick={() => pickTarget(choice)} className="btn-lime min-h-14 px-6 py-3 text-xl">{tw.confirmVote}</button>
+        <div className="flex items-center gap-2.5">
+          {choice && <Avatar seed={nameOf(view, choice)?.avatar ?? choice} size={48} />}
+          <select id="who-target" value={choice} onChange={(e) => setChoice(e.target.value)} className="min-h-12 w-full min-w-0 rounded-[1.1rem] border-2 border-line2 bg-card px-3 text-base font-bold text-[#F6F3FF] outline-none focus:border-lime">
+            <option value="" disabled>{tw.choose}</option>
+            {targets.map((id) => <option key={id} value={id}>{nameOf(view, id)?.pseudo ?? "?"}{id === me ? ` (${tw.you})` : ""}</option>)}
+          </select>
+        </div>
+        <button type="button" disabled={!open || !choice} onClick={() => pickTarget(choice)} className="btn-lime min-h-12 px-6 py-2.5 text-lg">{tw.confirmVote}</button>
       </div>
     );
   } else {
     body = (
       <>
-        <p className="text-sm text-soft">{tw.voteFor}</p>
-        <div className="grid min-h-0 flex-1 auto-rows-min grid-cols-2 content-start gap-[clamp(.4rem,1.6dvh,.9rem)] overflow-y-auto p-1" role="group" aria-label={tw.voteFor}>
+        <p className="m-0 text-sm text-soft">{tw.voteFor}</p>
+        <div className={`grid content-start gap-2 ${targets.length <= 4 ? "grid-cols-1" : "grid-cols-2"}`} role="group" aria-label={tw.voteFor}>
           {targets.map((id) => {
             const p = nameOf(view, id);
             return (
-              <button key={id} type="button" disabled={!open} onClick={() => pickTarget(id)} className="flex min-h-[3.75rem] items-center gap-2.5 rounded-[1.1rem] bg-card px-2.5 py-2 text-left font-bold active:scale-[.98] disabled:opacity-50">
-                <Avatar seed={p?.avatar ?? id} size={44} />
-                <span className="min-w-0 flex-1 truncate font-display text-lg font-extrabold">{p?.pseudo ?? "?"}</span>
-                {id === me && <span className="shrink-0 text-xs font-bold text-soft">({tw.you})</span>}
+              <button key={id} type="button" disabled={!open} onClick={() => pickTarget(id)} className="flex min-h-[3.25rem] items-center gap-2 rounded-[1rem] bg-card px-2 py-1.5 text-left font-bold active:scale-[.98] disabled:opacity-50">
+                <Avatar seed={p?.avatar ?? id} size={36} />
+                <span className="min-w-0 flex-1 font-display text-base font-extrabold leading-tight" style={wrap}>{p?.pseudo ?? "?"}{id === me && <span className="ml-1 text-xs font-bold text-soft">({tw.you})</span>}</span>
               </button>
             );
           })}
@@ -128,44 +141,61 @@ function PhoneWho({ view, g }: { view: RoomView; g: WhoViewData }) {
       </>
     );
   }
-  const canSkip = isPlayer && g.phase === "vote" && g.allowSkip && !g.iVoted && !sent;
+  const canSkip = open && g.allowSkip;
   return (
-    <div className="flex min-h-full w-full flex-1 flex-col gap-3">
+    <div className="flex min-h-full w-full flex-1 flex-col gap-2.5">
       <p className="sr-only" role="status" aria-live="polite">{announce}</p>
-      {g.phase === "vote" && isPlayer && !g.iVoted && !sent && <WhoTimer g={g} variant="bar" />}
+      {g.phase === "vote" && open && <WhoTimer g={g} variant="bar" />}
       {header}
       {body}
       {canSkip && (g.iSkipped
-        ? <p className="text-center text-sm text-soft">{tw.passed.replace("{n}", String(g.skips)).replace("{total}", String(g.total))}</p>
-        : <button type="button" className="btn-ghost shrink-0 self-center px-5 py-2.5" onClick={() => conn.send({ t: "play.act", name: "skip" })}>{tw.pass}</button>)}
+        ? <p className="m-0 text-center text-sm text-soft">{tw.passed.replace("{n}", String(g.skips)).replace("{total}", String(g.total))}</p>
+        : <button type="button" className="btn-ghost shrink-0 self-center px-5 py-2" onClick={() => conn.send({ t: "play.act", name: "skip" })}>{tw.pass}</button>)}
     </div>
   );
 }
 
+/** Écran principal (TV) et joueur sur grand écran (PC, tablette, distanciel) : même mise en page, les tuiles sont cliquables pour qui vote. */
 function BigWho({ view, g }: { view: RoomView; g: WhoViewData }) {
+  const me = view.you.playerId;
   const voted = new Set(g.votedIds ?? []);
+  const [sent, setSent] = useState<string | null>(null); // anti double-clic
+  useEffect(() => setSent(null), [g.index]);
+  const canVote = view.you.role !== "display" && g.phase === "vote" && g.iVoted === false && !sent;
   const timed = g.phase === "results" || g.endsAt > 0;
-  const ring = timed && g.phase !== "done" ? <Timer endsAt={g.endsAt} totalMs={g.phase === "results" ? Math.max(1, g.endsAt - g.startedAt) : g.voteSeconds * 1000} active tone={g.phase === "vote" ? "active" : "passive"} variant="ring" size={`max(3.5rem, ${u(96)})`} /> : null;
+  const ring = timed && g.phase !== "done" ? <Timer endsAt={g.endsAt} totalMs={g.phase === "results" ? Math.max(1, g.endsAt - g.startedAt) : g.voteSeconds * 1000} active tone={g.phase === "vote" ? "active" : "passive"} variant="ring" size={`max(3rem, ${u(72)})`} /> : null;
   const count = tw.waitVotes.replace("{n}", String(g.voted)).replace("{total}", String(g.total));
+  const targets = canVote ? g.candidates.filter((id) => g.selfVote || id !== me) : g.candidates;
+  const n = targets.length;
+  const cols = n <= 4 ? n : n <= 9 ? 3 : n <= 16 ? 4 : 6;
+  const av = n <= 8 ? 64 : n <= 16 ? 48 : 40;
+  const q = g.question;
+  const vote = (id: string) => { setSent(id); buzz(); conn.send({ t: "play.act", name: "vote", data: { target: id } }); };
   return (
     <Stage view={view} label={`${tw.question} ${g.index + 1} · ${whoModeLabel(g.mode)}`} timer={ring}>
-      <p className="sr-only" role="status" aria-live="polite">{g.phase === "vote" ? g.question : `${tw.results}. ${g.question}`}</p>
-      <h1 style={{ ...display, margin: 0, maxWidth: u(1100), fontSize: fz(g.phase === "vote" ? 72 : 48), lineHeight: 1.08, fontWeight: 800, letterSpacing: "-.02em" }}>{g.question}</h1>
+      <p className="sr-only" role="status" aria-live="polite">{g.phase === "vote" ? q : `${tw.results}. ${q}`}</p>
+      <h1 style={{ ...display, ...wrap, margin: 0, maxWidth: u(1100), fontSize: fz(g.phase === "vote" ? qSize(q, [64, 52, 42]) - (n > 12 ? 10 : 0) : qSize(q, [48, 40, 34])), lineHeight: 1.1, fontWeight: 800, letterSpacing: "-.02em" }}>{q}</h1>
       {g.phase === "vote" && (
         <>
-          <ul className="m-0 flex list-none flex-wrap items-start justify-center p-0" style={{ gap: u(28), maxWidth: u(1200) }} aria-label={count}>
-            {g.candidates.map((id) => {
+          <ul className="m-0 grid w-full list-none p-0" style={{ gap: u(10), maxWidth: u(cols * 360), gridTemplateColumns: `repeat(${cols}, minmax(0, 1fr))` }} aria-label={count}>
+            {targets.map((id) => {
               const p = nameOf(view, id);
               const done = voted.has(id);
-              return (
-                <li key={id} className="flex flex-col items-center" style={{ gap: u(8), opacity: done ? 1 : .55, width: u(140) }}>
-                  <span className="relative"><Avatar seed={p?.avatar ?? id} size={stagePx(104)} />{done && <span aria-hidden className="absolute -right-1 -top-1 grid place-items-center rounded-full bg-lime font-extrabold text-ink" style={{ width: u(40), height: u(40), fontSize: fz(22) }}>✓</span>}</span>
-                  <span className="w-full truncate font-bold" style={{ fontSize: fz(26) }}>{p?.pseudo ?? "?"}</span>
-                </li>
+              const body = (
+                <>
+                  <span className="relative shrink-0"><Avatar seed={p?.avatar ?? id} size={stagePx(av)} />{done && <span aria-hidden className="absolute -right-1 -top-1 grid place-items-center rounded-full bg-lime font-extrabold text-ink" style={{ width: u(26), height: u(26), fontSize: fz(16) }}>✓</span>}</span>
+                  <span className="min-w-0 flex-1 text-left font-display font-extrabold leading-tight" style={{ ...display, ...wrap, fontSize: fz(n <= 8 ? 24 : n <= 16 ? 20 : 18) }}>{p?.pseudo ?? "?"}{id === me && <span className="ml-1 font-bold text-soft" style={{ fontSize: ".7em" }}>({tw.you})</span>}</span>
+                </>
               );
+              const cls = "flex h-full w-full items-center rounded-[1.1rem] bg-card";
+              const st = { gap: u(10), padding: `${u(6)} ${u(12)}`, minHeight: "2.75rem", alignContent: "center", opacity: g.votedIds && !done ? .6 : 1 };
+              return <li key={id}>{canVote ? <button type="button" onClick={() => vote(id)} className={`${cls} active:scale-[.98] hover:bg-[#2d2470]`} style={st}>{body}</button> : <div className={cls} style={st}>{body}</div>}</li>;
             })}
           </ul>
-          <p style={{ ...display, margin: 0, fontSize: fz(34), fontWeight: 800, color: "#C6FF3D" }}>{count} · {tw.anonymous}</p>
+          <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
+            <p style={{ ...display, margin: 0, fontSize: fz(22), fontWeight: 800, color: "#C6FF3D" }}>{canVote ? tw.voteFor : g.iVoted !== undefined ? tw.voted : `${count} · ${tw.anonymous}`}</p>
+            {canVote && g.allowSkip && <button type="button" className="btn-ghost shrink-0 px-5 py-2" onClick={() => conn.send({ t: "play.act", name: "skip" })}>{tw.pass}</button>}
+          </div>
         </>
       )}
       {g.phase === "results" && <TopList view={view} g={g} big />}
@@ -177,10 +207,7 @@ function BigWho({ view, g }: { view: RoomView; g: WhoViewData }) {
 export function WhoIsMostView({ view, big }: { view: RoomView; big?: boolean; timerSlot?: HTMLElement | null }) {
   const g = dataOf(view);
   if (!g) return null;
-  if (!big) return <PhoneWho view={view} g={g} />;
-  // Joueur sur grand écran (PC, tablette, distanciel) : il vote ici.
-  const mustAct = view.you.role !== "display" && g.phase === "vote" && g.iVoted !== undefined;
-  return mustAct ? <div className="flex min-h-0 w-full max-w-2xl flex-1 flex-col overflow-y-auto pt-10"><PhoneWho view={view} g={g} /></div> : <BigWho view={view} g={g} />;
+  return big ? <BigWho view={view} g={g} /> : <PhoneWho view={view} g={g} />;
 }
 
 // ---- Réglages avant le lancement (hôte) ----------------------------------------------------------------------------------------------

@@ -49,7 +49,7 @@ function who(a: Args): WhoViewData {
 function uyw(a: Args): UywViewData {
   const ids = a.players.map((p) => p.playerId), n = ids.length, me = a.mine.playerId;
   const phase = a.scenario.slice(4) as "intro" | "prompt" | "action" | "answers" | "vote" | "results" | "done";
-  const answers = ids.map((p, i) => ({ id: `c${i}`, text: stretch(["Je suis ton père", "Ceci n’est pas un sous-titre", "Passe-moi le sel", "Encore des pâtes ?", "Ça sent le brûlé"][i % 5]!, a.mode), author: p }));
+  const answers = ids.map((p, i) => ({ id: `c${i}`, text: stretch(["Je suis ton père", "Ceci n’est pas un sous-titre", "Passe-moi le sel", "Encore des pâtes ?", "Ça sent le brûlé"][i % 5]!, a.mode).slice(0, 60), author: p })); // 60 = limite de réponse du jeu
   const decoy = { id: "decoy", text: "Le censeur a parlé", author: null as string | null };
   const cards = [...answers, decoy].sort((x, y) => x.id.localeCompare(y.id));
   const total = n, answered = Math.floor(n * 0.6);

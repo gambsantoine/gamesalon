@@ -81,6 +81,10 @@ export function Room({ id }: { id?: string }) {
         </ConfirmModal>
       )}
     </>
+  ) : icon ? (
+    <button onClick={leave} aria-label={t.leaveRoom} title={t.leaveRoom} className="d-icon">
+      <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#FF8FB8" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="M10 4H5v16h5" /><path d="M16 8l4 4-4 4" /><path d="M20 12H9" /></svg>
+    </button>
   ) : <button onClick={leave} className={className}>{t.leaveRoom}</button>;
   const shell = (children: React.ReactNode) => (<><NavBar profile={profile} locked />{children}</>);
 

@@ -33,6 +33,7 @@ services:
       - /app/packages/games/blindtest/node_modules
       - /app/packages/games/whoismost/node_modules
       - /app/packages/games/uyw/node_modules
+      - /app/packages/games/undercover/node_modules
       - /app/packages/games/demo/node_modules
       - salon-data:/data
     labels:

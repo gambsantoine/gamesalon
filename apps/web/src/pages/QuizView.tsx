@@ -285,7 +285,7 @@ function PhoneQuiz({ view, g, timerSlot }: { view: RoomView; g: QuizViewData; ti
         <p className="shrink-0 text-base font-bold text-soft">{counter}</p>
         <h1 className={`shrink-0 break-words font-display ${q.text.length > 80 ? "text-[clamp(1rem,2.7dvh,1.2rem)]" : q.text.length > 45 ? "text-[clamp(1.25rem,3.6dvh,1.5rem)]" : "text-[clamp(1.5rem,4.2dvh,1.9rem)]"} font-extrabold leading-[1.15]`}>{q.text}</h1>
         {intro ? <p className="text-soft">{tq.reading}</p> : (
-          <div className={`flex min-h-0 flex-1 flex-col justify-end gap-[clamp(.4rem,1.4dvh,.75rem)] overflow-y-auto landscape:sm:grid landscape:sm:grid-cols-2 landscape:sm:content-start`}>
+          <div className={`flex min-h-0 flex-1 flex-col [justify-content:safe_flex-end] gap-[clamp(.4rem,1.4dvh,.75rem)] overflow-y-auto landscape:sm:grid landscape:sm:grid-cols-2 landscape:sm:content-start`}>
             {q.choices.map((c, i) => <ChoiceCard key={i} i={i} c={c} g={g} state={afterQ ? "reveal" : "locked"} dense />)}
           </div>
         )}
@@ -323,7 +323,7 @@ function PhoneQuiz({ view, g, timerSlot }: { view: RoomView; g: QuizViewData; ti
         </div>
         <p className="shrink-0 text-base font-bold text-soft">{counter}</p>
         <h2 className="shrink-0 break-words font-display text-xl font-extrabold leading-[1.15]">{q.text}</h2>
-        <div className={`flex min-h-0 flex-1 flex-col justify-end gap-[clamp(.4rem,1.4dvh,.75rem)] overflow-y-auto landscape:sm:grid landscape:sm:grid-cols-2 landscape:sm:content-start`}>
+        <div className={`flex min-h-0 flex-1 flex-col [justify-content:safe_flex-end] gap-[clamp(.4rem,1.4dvh,.75rem)] overflow-y-auto landscape:sm:grid landscape:sm:grid-cols-2 landscape:sm:content-start`}>
           {q.choices.map((c, i) => <ChoiceCard key={i} i={i} c={c} g={g} state="reveal" dense />)}
         </div>
       </>
@@ -378,7 +378,7 @@ function PhoneQuiz({ view, g, timerSlot }: { view: RoomView; g: QuizViewData; ti
             <TimerBar g={g} part="circle" />
           </div>
         ) : (
-          <div className={`flex min-h-0 flex-1 flex-col justify-end gap-[clamp(.4rem,1.4dvh,.75rem)] landscape:sm:grid landscape:sm:grid-cols-2 landscape:sm:content-start`}>
+          <div className={`flex min-h-0 flex-1 flex-col overflow-y-auto [justify-content:safe_flex-end] gap-[clamp(.4rem,1.4dvh,.75rem)] landscape:sm:grid landscape:sm:grid-cols-2 landscape:sm:content-start`}>
             {q.choices.map((c, i) => (
               <ChoiceCard key={i} i={i} c={c} g={g} state="open" dense={q.choices.length > 4} checked={picked.includes(i)} onClick={open ? () => onPick(i) : undefined} />
             ))}
@@ -437,9 +437,9 @@ export function QuizView({ view, big, timerSlot }: { view: RoomView; big?: boole
 
   const head = (
     <>
-      <div className="flex shrink-0 items-center justify-between gap-3">
+      <div className="flex shrink-0 items-center gap-3">
         <span className="chip-room text-[clamp(1rem,3vmin,2rem)]">{t.roomLabel} {view.code}</span>
-        <div className="flex items-center gap-3"><SoundToggle /><TimerBar g={g} big part="circle" /></div>
+        <TimerBar g={g} big part="circle" /><SoundToggle />
       </div>
       <div className="flex shrink-0 flex-col items-center gap-[.8vmin] text-center">
         <span className="flex items-center gap-3 font-bold text-soft text-[clamp(1rem,3.4vmin,2.2rem)]">{tq.question} {g.index + 1}/{g.total}

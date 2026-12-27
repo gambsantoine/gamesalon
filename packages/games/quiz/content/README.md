@@ -21,7 +21,7 @@ Images : uniquement des **images réelles libres de droits** (Wikimedia Commons 
   "questions": [
     {
       "id": "gm01",                   // unique dans le thème
-      "text": "Quelle est la capitale du Canada ?",   // obligatoire, 140 car. max
+      "text": "Quelle est la capitale du Canada ?",   // obligatoire, 100 car. max
       "image": "/quiz/geographie-monde/gm01.png",      // optionnel
       "seconds": 15,                  // 5 à 30 : le temps est défini par la question
       "choices": [

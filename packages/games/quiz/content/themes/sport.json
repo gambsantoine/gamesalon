@@ -304,7 +304,7 @@
     },
     {
       "id": "sp29",
-      "text": "Au football, comment s'appelle la grande zone rectangulaire devant chaque but, où le gardien peut prendre le ballon à la main ?",
+      "text": "Comment s'appelle, au football, la zone où le gardien peut prendre le ballon à la main ?",
       "seconds": 20,
       "choices": [
         {"text": "La zone technique"},
@@ -729,7 +729,7 @@
     },
     {
       "id": "sp71",
-      "text": "Comment s'appelle la ligne située à chaque extrémité d'un court de tennis, derrière laquelle on sert ?",
+      "text": "Comment s'appelle la ligne à chaque extrémité d'un court de tennis, derrière laquelle on sert ?",
       "seconds": 20,
       "choices": [
         {"text": "La ligne médiane"},

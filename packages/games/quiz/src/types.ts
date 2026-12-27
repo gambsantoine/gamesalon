@@ -5,7 +5,7 @@ export type Shape = (typeof SHAPES)[number];
 /** Nombres de choix autorisés pour une question à choix. */
 export const CHOICE_COUNTS = [2, 3, 4, 6] as const;
 export const CHOICE_TEXT_MAX = 30;
-export const QUESTION_TEXT_MAX = 140;
+export const QUESTION_TEXT_MAX = 100;
 
 /** Un choix : un texte court (30 caractères au plus), une image, ou les deux. */
 export interface Choice {

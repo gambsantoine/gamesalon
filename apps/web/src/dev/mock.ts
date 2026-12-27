@@ -54,7 +54,8 @@ const LONG_CHOICES = ["La République démocratique du Congo", "Les îles Sandwi
 const BLIND_TITLES = ["Bohemian Rhapsody", "Là-bas (feat. Jean-Jacques Goldman)", "Smells Like Teen Spirit", "Je te promets", "Don't Stop Believin'", "Désenchantée", "Sweet Dreams (Are Made of This)", "Alors on danse"];
 const BLIND_ARTISTS = ["Queen", "Jean-Jacques Goldman & Michael Jones", "Nirvana", "Johnny Hallyday", "Journey", "Mylène Farmer", "Eurythmics", "Stromae", "Earth, Wind & Fire"];
 
-const trunc = (s: string, n: number) => (s.length <= n ? s : s.slice(0, n - 1).trimEnd() + "…");
+/** Coupe à la limite, sur une fin de mot (jamais de « … » : les vrais textes sont validés par les éditeurs, donc jamais tronqués). */
+const trunc = (s: string, n: number) => (s.length <= n ? s : (s.slice(0, n).replace(/\s+\S*$/, "") || s.slice(0, n)).trimEnd());
 const pick = <T,>(r: () => number, a: readonly T[]): T => a[Math.floor(r() * a.length)]!;
 const stripes = (r: () => number) => {
   const c = Array.from({ length: 3 }, () => `hsl(${Math.floor(r() * 360)} 70% 50%)`);
@@ -96,8 +97,9 @@ export interface Mock { view: RoomView; status: string }
 export function buildMock(scenario: Scenario, role: Role, seed: number, mode: TextMode, now = Date.now()): Mock {
   const r = rng(seed * 7919 + 13);
   const full = scenario === "lobby-full" || mode === "max";
-  const count = scenario === "lobby-full" ? 24 : scenario === "lobby" ? 1 + Math.floor(r() * 6) : 3 + Math.floor(r() * (full ? 20 : 6));
-  const players = makePlayers(r, Math.max(2, count), mode, mode === "max" || scenario === "results");
+  const count = scenario === "lobby-full" || (scenario === "results" && mode === "max") ? 24 : scenario === "lobby" ? 1 + Math.floor(r() * 6) : 3 + Math.floor(r() * (full ? 20 : 6));
+  const cap = scenario.startsWith("uyw-") ? 10 : scenario.startsWith("uc-") ? 12 : 99; // limites réelles des jeux
+  const players = makePlayers(r, Math.min(cap, Math.max(2, count)), mode, mode === "max" || scenario === "results");
   const mine = players[Math.floor(r() * players.length)]!;
   const party = partyGameId(scenario);
   const isGame = scenario.startsWith("quiz") || scenario.startsWith("blind") || !!party;

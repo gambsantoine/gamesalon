@@ -16,6 +16,7 @@ import { YoutubeLibrary } from "./ytlibrary.js";
 import { prefetchMusic } from "./prefetch.js";
 import { resolveYoutube, youtubeId, ytdlpVersion, YtError } from "./devyt.js";
 import { Devices } from "./devices.js";
+import { BOT_AVATARS, BOT_NAMES, botMove } from "./bots.js";
 import { RateLimiter } from "./ratelimit.js";
 
 const MAX_INVALID = 10;
@@ -490,6 +491,16 @@ export function createApp(opts: AppOptions) {
       }
       case "host.lock": rooms.setLocked(roomId, needPlayer(), msg.locked); break;
       case "host.attach": rooms.reattach(roomId, needPlayer(), msg.from, msg.to); break;
+      case "dev.bots": {
+        if (!devToolsEnabled() || !rooms.isHost(roomId, needPlayer())) throw new RoomError("forbidden", "Outil de test désactivé");
+        const ids = bots.get(roomId) ?? [];
+        for (const name of BOT_NAMES.slice(0, Math.min(msg.n, 12))) {
+          const id = `bot-${randomId(6)}`;
+          try { rooms.join(roomId, id, name, BOT_AVATARS[ids.length % BOT_AVATARS.length]!); ids.push(id); } catch { /* pseudo déjà pris, room pleine ou verrouillée */ }
+        }
+        bots.set(roomId, ids);
+        break;
+      }
       case "play.act": runEffects(roomId, rooms.dispatch(roomId, "player", needPlayer(), msg.name, msg.data)); break;
       case "leave": {
         if (pid && rooms.isHost(roomId, pid)) { shutdownRoom(roomId, "L'hôte a quitté la room : elle est fermée."); return; }
@@ -538,7 +549,25 @@ export function createApp(opts: AppOptions) {
       if (c.ws.readyState === c.ws.OPEN) c.ws.ping();
     }
   }, PING_INTERVAL_MS);
+  /** Bots de test : présents en permanence, un coup au hasard de temps en temps (comme un humain qui hésite). */
+  const bots = new Map<string, string[]>();
+  const botTick = () => {
+    for (const [roomId, ids] of bots) {
+      if (!rooms.exists(roomId)) { bots.delete(roomId); continue; }
+      let moved = false;
+      for (const id of ids) {
+        try {
+          rooms.heartbeat(roomId, id);
+          const g = rooms.view(roomId, "player", id).game;
+          const m = g && Math.random() < 0.35 ? botMove(g.id, g.view as Record<string, unknown>, id) : null;
+          if (m) { runEffects(roomId, rooms.dispatch(roomId, "player", id, m.name, m.data)); moved = true; }
+        } catch { /* coup refusé (phase passée) : sans importance */ }
+      }
+      if (moved) broadcast(roomId);
+    }
+  };
   const sweepTimer = setInterval(() => {
+    if (bots.size) botTick();
     const { closed, changed } = rooms.sweep();
     for (const { roomId, reason } of closed)
       shutdownRoom(roomId, reason === "host" ? "L'hôte ne répond plus : la room est fermée." : "La room a expiré.");

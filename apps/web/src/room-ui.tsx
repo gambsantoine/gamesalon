@@ -519,6 +519,13 @@ function MoreMenu({ view }: { view: RoomView }) {
 }
 
 /** Contrôles de l'admin : choix du jeu, lancement, verrouillage, retour au lobby, exclusion. `wide` = barre du bas du grand écran. */
+/** Outil de test (SALON_DEV_TOOLS) : ajoute des joueurs fictifs qui jouent seuls ; absent en production. */
+function BotsButton({ wide }: { wide?: boolean }) {
+  const [ok, setOk] = useState(false);
+  useEffect(() => { fetch("/api/dev/enabled").then((r) => r.json()).then((j: { enabled?: boolean }) => setOk(j.enabled === true), () => {}); }, []);
+  return ok ? <button type="button" onClick={() => conn.send({ t: "dev.bots", n: 4 })} className={wide ? "d-ghost" : "btn-ghost min-h-[52px] px-5"} style={wide ? { order: 1 } : undefined}>+ 4 bots</button> : null;
+}
+
 export function AdminPanel({ view, wide }: { view: RoomView; wide?: boolean }) {
   const game = view.selectedGame;
   const others = view.players.filter((p) => p.playerId !== view.you.playerId);
@@ -541,6 +548,7 @@ export function AdminPanel({ view, wide }: { view: RoomView; wide?: boolean }) {
           <>
             <span className="corner corner-2">{lockBtn}</span>
             {view.mode === "host" && <ReactionsButton />}
+            <BotsButton wide />
             <button type="button" onClick={() => setWizard(true)} className="d-lime" style={{ order: 1 }}>{game ? "Changer de jeu" : "Choisir un jeu"} ›</button>
             {wizard && <WideWizard view={view} quiz={quiz} onClose={() => setWizard(false)} />}
           </>
@@ -554,8 +562,11 @@ export function AdminPanel({ view, wide }: { view: RoomView; wide?: boolean }) {
         {view.phase === "playing" && (
           <button type="button" onClick={() => conn.send({ t: "host.lobby" })} aria-label={t.backToLobby} title={t.backToLobby} className="d-icon" style={{ order: -1 }}><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#F6F3FF" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="M4 11l8-7 8 7" /><path d="M6 10v10h12V10" /></svg></button>
         )}
+        {view.phase === "results" && view.game?.id === "undercover" && (
+          <button type="button" onClick={() => conn.send({ t: "host.start", game: "undercover" })} className="d-lime" style={{ order: 2 }}>{t.replay}</button>
+        )}
         {view.phase === "results" && (
-          <button type="button" onClick={() => conn.send({ t: "host.lobby" })} className="d-lime" style={{ order: 1 }}>{t.backToLobby}</button>
+          <button type="button" onClick={() => conn.send({ t: "host.lobby" })} className={view.game?.id === "undercover" ? "d-ghost" : "d-lime"} style={{ order: 1 }}>{t.backToLobby}</button>
         )}
       </div>
     );
@@ -571,6 +582,7 @@ export function AdminPanel({ view, wide }: { view: RoomView; wide?: boolean }) {
           <button onClick={() => setWizard(true)} className="btn-lime min-h-16 text-2xl">{game ? "Changer de jeu" : "Choisir un jeu"} ›</button>
           {game && game !== "demo" && <button onClick={() => (game === "whoismost" ? setWizard(true) : conn.send({ t: "host.start", game, options: game === "quiz" ? quiz.options : game === "blindtest" ? blind.options : { rounds: 3 } }))} className="btn-lime min-h-14 text-xl">{t.launch.replace("{game}", gameLabel(game))} ›</button>}
           <button onClick={() => conn.send({ t: "host.lock", locked: !view.locked })} className="btn-ghost min-h-[52px] px-5">{lockLabel}</button>
+          <BotsButton />
           {wizard && <HostWizard view={view} quiz={quiz} phone onClose={() => setWizard(false)} />}
         </>
       )}
@@ -582,8 +594,11 @@ export function AdminPanel({ view, wide }: { view: RoomView; wide?: boolean }) {
       {view.phase === "playing" && (
         <button onClick={() => conn.send({ t: "host.lobby" })} className={`btn-ghost ${btn}`}>{t.backToLobby}</button>
       )}
+      {view.phase === "results" && view.game?.id === "undercover" && (
+        <button onClick={() => conn.send({ t: "host.start", game: "undercover" })} className={`btn-lime ${btn}`}>{t.replay}</button>
+      )}
       {view.phase === "results" && (
-        <button onClick={() => conn.send({ t: "host.lobby" })} className={`btn-lime ${btn}`}>{t.backToLobby}</button>
+        <button onClick={() => conn.send({ t: "host.lobby" })} className={`${view.game?.id === "undercover" ? "btn-ghost" : "btn-lime"} ${btn}`}>{t.backToLobby}</button>
       )}
       {others.map((p) => (
         <button key={p.playerId} onClick={() => conn.send({ t: "host.kick", playerId: p.playerId })} className="btn-soft min-h-11 px-3 text-left text-sm">{t.kick} {p.pseudo}</button>

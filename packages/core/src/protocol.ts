@@ -63,6 +63,8 @@ export const clientMessage = z.discriminatedUnion("t", [
   z.object({ t: z.literal("host.kick"), playerId: z.string().max(64) }),
   z.object({ t: z.literal("host.lock"), locked: z.boolean() }),
   z.object({ t: z.literal("host.attach"), from: z.string().max(64), to: z.string().max(64) }),
+  /** Outil de test (SALON_DEV_TOOLS) : l'hôte ajoute des joueurs fictifs qui jouent seuls. */
+  z.object({ t: z.literal("dev.bots"), n: z.number().int().min(1).max(12) }),
   z.object({ t: z.literal("play.act"), name: z.string().max(32), data: z.unknown().optional() }),
   z.object({ t: z.literal("sync.ping"), clientTime: z.number() }),
   z.object({ t: z.literal("leave") }),
