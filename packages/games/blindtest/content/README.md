@@ -48,7 +48,7 @@ Un fichier = un ou plusieurs thèmes (un fichier par thème : `disney.json`, `fi
 | `titre` | oui | titre, affiché à la révélation |
 | `info` | non, mais conseillée | l'autre réponse possible : `{ "type": "film", "valeur": "…" }` (`type` : film, dessin_anime, serie, jeu, album, artiste, groupe… ; `valeur` 30 caractères max) |
 | `source` | oui, **une seule clé** | `youtube` : lien ou identifiant de 11 caractères · `itunes` : recherche « titre artiste » (extrait de 30 s) · `url` : adresse https d'un fichier audio · `fichier` : fichier du dossier des musiques (.mp3, .m4a, .ogg) |
-| `ecoute` | non | `debut` (`20`, `"0:20"`, `"0:01:05"` ; 15 s par défaut pour YouTube, 0 sinon) · `duree` (5 à 30 s, 15 par défaut) · `refrain` (position du refrain : bouton **Aller au refrain** de l'hôte) |
+| `ecoute` | non | `debut` (`20`, `"0:20"`, `"0:01:05"` ; 0 par défaut : à régler vidéo par vidéo, car l'ouverture varie) · `duree` (5 à 30 s, 15 par défaut) · `refrain` (position du refrain : bouton **Aller au refrain** de l'hôte) |
 | `question` | non | `demande` (`"titre"` ou `"info"`, alterné automatiquement sinon) · `texte` (80 caractères max) · `reponse` (bonne réponse affichée, 30 max) · `fausses` (mauvaises réponses écrites à la main, complétées au hasard avec les autres morceaux du thème) |
 
 Une clé inconnue (faute de frappe) fait échouer la génération avec le morceau concerné. Pour ajouter une notion plus tard, on ajoute un objet ou une clé : les anciens morceaux restent valables.

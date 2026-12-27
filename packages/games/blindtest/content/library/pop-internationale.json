@@ -11,322 +11,322 @@
           "titre": "Billie Jean",
           "info": {"type": "artiste", "valeur": "Michael Jackson"},
           "source": {"youtube": "Zi_XLOBDo_Y"},
-          "ecoute": {"duree": 15},
+          "ecoute": {"debut": 15, "duree": 15},
           "question": {"demande": "titre", "reponse": "Billie Jean", "fausses": ["Beat It", "Smooth Criminal", "Bad"]}
         },
         {
           "titre": "Thriller",
           "info": {"type": "artiste", "valeur": "Michael Jackson"},
           "source": {"youtube": "sO4vI8P88NM"},
-          "ecoute": {"duree": 12},
+          "ecoute": {"debut": 15, "duree": 12},
           "question": {"demande": "info", "reponse": "Michael Jackson", "fausses": ["Prince", "Stevie Wonder", "Lionel Richie"]}
         },
         {
           "titre": "Like a Prayer",
           "info": {"type": "artiste", "valeur": "Madonna"},
           "source": {"youtube": "79fzeNUqQbQ"},
-          "ecoute": {"duree": 20},
+          "ecoute": {"debut": 15, "duree": 20},
           "question": {"demande": "titre", "reponse": "Like a Prayer", "fausses": ["Vogue", "Hung Up", "Material Girl"]}
         },
         {
           "titre": "Girls Just Want to Have Fun",
           "info": {"type": "artiste", "valeur": "Cyndi Lauper"},
           "source": {"youtube": "PIb6AZdTr-A"},
-          "ecoute": {"duree": 15},
+          "ecoute": {"debut": 15, "duree": 15},
           "question": {"demande": "titre", "reponse": "Girls Just Want to Have Fun", "fausses": ["Time After Time", "True Colors", "She Bop"]}
         },
         {
           "titre": "Take On Me",
           "info": {"type": "artiste", "valeur": "a-ha"},
           "source": {"youtube": "djV11Xbc914"},
-          "ecoute": {"duree": 10},
+          "ecoute": {"debut": 15, "duree": 10},
           "question": {"demande": "info", "reponse": "a-ha", "fausses": ["Duran Duran", "Depeche Mode", "Spandau Ballet"]}
         },
         {
           "titre": "Sweet Dreams",
           "info": {"type": "artiste", "valeur": "Eurythmics"},
           "source": {"youtube": "qeMFqkcPYcg"},
-          "ecoute": {"duree": 18},
+          "ecoute": {"debut": 15, "duree": 18},
           "question": {"demande": "info", "reponse": "Eurythmics", "fausses": ["Culture Club", "Soft Cell", "Tears for Fears"]}
         },
         {
           "titre": "Every Breath You Take",
           "info": {"type": "artiste", "valeur": "The Police"},
           "source": {"youtube": "OMOGaugKpzs"},
-          "ecoute": {"duree": 15},
+          "ecoute": {"debut": 15, "duree": 15},
           "question": {"demande": "titre", "reponse": "Every Breath You Take", "fausses": ["Roxanne", "Message in a Bottle", "Don't Stand So Close to Me"]}
         },
         {
           "titre": "Wake Me Up Before You Go-Go",
           "info": {"type": "artiste", "valeur": "Wham!"},
           "source": {"youtube": "pIgZ7gMze7A"},
-          "ecoute": {"duree": 12},
+          "ecoute": {"debut": 15, "duree": 12},
           "question": {"demande": "titre", "reponse": "Wake Me Up Before You Go-Go", "fausses": ["Last Christmas", "Club Tropicana", "The Edge of Heaven"]}
         },
         {
           "titre": "Dancing Queen",
           "info": {"type": "artiste", "valeur": "ABBA"},
           "source": {"youtube": "xFrGuyw1V8s"},
-          "ecoute": {"duree": 20},
+          "ecoute": {"debut": 15, "duree": 20},
           "question": {"demande": "titre", "reponse": "Dancing Queen", "fausses": ["Mamma Mia", "Waterloo", "Fernando"]}
         },
         {
           "titre": "Careless Whisper",
           "info": {"type": "artiste", "valeur": "George Michael"},
           "source": {"youtube": "izGwDsrQ1eQ"},
-          "ecoute": {"duree": 20},
+          "ecoute": {"debut": 15, "duree": 20},
           "question": {"demande": "titre", "reponse": "Careless Whisper", "fausses": ["Faith", "Freedom! '90", "Fastlove"]}
         },
         {
           "titre": "...Baby One More Time",
           "info": {"type": "artiste", "valeur": "Britney Spears"},
           "source": {"youtube": "hitIxB22QcI"},
-          "ecoute": {"duree": 10},
+          "ecoute": {"debut": 15, "duree": 10},
           "question": {"demande": "titre", "reponse": "...Baby One More Time", "fausses": ["Toxic", "Oops!... I Did It Again", "Stronger"]}
         },
         {
           "titre": "Toxic",
           "info": {"type": "artiste", "valeur": "Britney Spears"},
           "source": {"youtube": "LOZuxwVk7TU"},
-          "ecoute": {"duree": 18},
+          "ecoute": {"debut": 15, "duree": 18},
           "question": {"demande": "info", "reponse": "Britney Spears", "fausses": ["Christina Aguilera", "Kylie Minogue", "Jessica Simpson"]}
         },
         {
           "titre": "Wannabe",
           "info": {"type": "artiste", "valeur": "Spice Girls"},
           "source": {"youtube": "gJLIiF15wjQ"},
-          "ecoute": {"duree": 15},
+          "ecoute": {"debut": 15, "duree": 15},
           "question": {"demande": "titre", "reponse": "Wannabe", "fausses": ["Stop", "Spice Up Your Life", "2 Become 1"]}
         },
         {
           "titre": "I Want It That Way",
           "info": {"type": "artiste", "valeur": "Backstreet Boys"},
           "source": {"youtube": "z6Wq59qrdB0"},
-          "ecoute": {"duree": 12},
+          "ecoute": {"debut": 15, "duree": 12},
           "question": {"demande": "titre", "reponse": "I Want It That Way", "fausses": ["Everybody (Backstreet's Back)", "Larger than Life", "As Long as You Love Me"]}
         },
         {
           "titre": "Umbrella",
           "info": {"type": "artiste", "valeur": "Rihanna"},
           "source": {"youtube": "c7gqxJRPByA"},
-          "ecoute": {"duree": 20},
+          "ecoute": {"debut": 15, "duree": 20},
           "question": {"demande": "titre", "reponse": "Umbrella", "fausses": ["Diamonds", "Only Girl (In the World)", "Work"]}
         },
         {
           "titre": "Poker Face",
           "info": {"type": "artiste", "valeur": "Lady Gaga"},
           "source": {"youtube": "bESGLojNYSo"},
-          "ecoute": {"duree": 15},
+          "ecoute": {"debut": 15, "duree": 15},
           "question": {"demande": "titre", "reponse": "Poker Face", "fausses": ["Bad Romance", "Just Dance", "Paparazzi"]}
         },
         {
           "titre": "Bad Romance",
           "info": {"type": "artiste", "valeur": "Lady Gaga"},
           "source": {"youtube": "qrO4YZeyl0I"},
-          "ecoute": {"duree": 10},
+          "ecoute": {"debut": 15, "duree": 10},
           "question": {"demande": "info", "reponse": "Lady Gaga", "fausses": ["Katy Perry", "Rihanna", "Kesha"]}
         },
         {
           "titre": "Firework",
           "info": {"type": "artiste", "valeur": "Katy Perry"},
           "source": {"youtube": "QGJuMBdaqIw"},
-          "ecoute": {"duree": 18},
+          "ecoute": {"debut": 15, "duree": 18},
           "question": {"demande": "info", "reponse": "Katy Perry", "fausses": ["Taylor Swift", "Demi Lovato", "Selena Gomez"]}
         },
         {
           "titre": "Shake It Off",
           "info": {"type": "artiste", "valeur": "Taylor Swift"},
           "source": {"youtube": "nfWlot6h_JM"},
-          "ecoute": {"duree": 15},
+          "ecoute": {"debut": 15, "duree": 15},
           "question": {"demande": "titre", "reponse": "Shake It Off", "fausses": ["Blank Space", "Love Story", "Bad Blood"]}
         },
         {
           "titre": "Anti-Hero",
           "info": {"type": "artiste", "valeur": "Taylor Swift"},
           "source": {"youtube": "b1kbLwvqugk"},
-          "ecoute": {"duree": 12},
+          "ecoute": {"debut": 15, "duree": 12},
           "question": {"demande": "titre", "reponse": "Anti-Hero", "fausses": ["Cruel Summer", "Lavender Haze", "Karma"]}
         },
         {
           "titre": "Rolling in the Deep",
           "info": {"type": "artiste", "valeur": "Adele"},
           "source": {"youtube": "rYEDA3JcQqw"},
-          "ecoute": {"duree": 20},
+          "ecoute": {"debut": 15, "duree": 20},
           "question": {"demande": "titre", "reponse": "Rolling in the Deep", "fausses": ["Someone Like You", "Hello", "Set Fire to the Rain"]}
         },
         {
           "titre": "Hello",
           "info": {"type": "artiste", "valeur": "Adele"},
           "source": {"youtube": "T1tl66trXTQ"},
-          "ecoute": {"duree": 15},
+          "ecoute": {"debut": 15, "duree": 15},
           "question": {"demande": "info", "reponse": "Adele", "fausses": ["Sia", "Lana Del Rey", "Amy Winehouse"]}
         },
         {
           "titre": "Shape of You",
           "info": {"type": "artiste", "valeur": "Ed Sheeran"},
           "source": {"youtube": "JGwWNGJdvx8"},
-          "ecoute": {"duree": 10},
+          "ecoute": {"debut": 15, "duree": 10},
           "question": {"demande": "titre", "reponse": "Shape of You", "fausses": ["Perfect", "Thinking Out Loud", "Photograph"]}
         },
         {
           "titre": "Uptown Funk",
           "info": {"type": "artiste", "valeur": "Mark Ronson ft. Bruno Mars"},
           "source": {"youtube": "OPf0YbXqDm0"},
-          "ecoute": {"duree": 18},
+          "ecoute": {"debut": 15, "duree": 18},
           "question": {"demande": "info", "reponse": "Mark Ronson ft. Bruno Mars", "fausses": ["Pharrell Williams", "Justin Timberlake", "Jason Derulo"]}
         },
         {
           "titre": "Happy",
           "info": {"type": "artiste", "valeur": "Pharrell Williams"},
           "source": {"youtube": "ZbZSe6N_BXs"},
-          "ecoute": {"duree": 15},
+          "ecoute": {"debut": 15, "duree": 15},
           "question": {"demande": "titre", "reponse": "Happy", "fausses": ["Get Lucky", "Blurred Lines", "Moves Like Jagger"]}
         },
         {
           "titre": "Blinding Lights",
           "info": {"type": "artiste", "valeur": "The Weeknd"},
           "source": {"youtube": "fHI8X4OXluQ"},
-          "ecoute": {"duree": 12},
+          "ecoute": {"debut": 15, "duree": 12},
           "question": {"demande": "titre", "reponse": "Blinding Lights", "fausses": ["Starboy", "Save Your Tears", "Can't Feel My Face"]}
         },
         {
           "titre": "Bad Guy",
           "info": {"type": "artiste", "valeur": "Billie Eilish"},
           "source": {"youtube": "DyDfgMOUjCI"},
-          "ecoute": {"duree": 20},
+          "ecoute": {"debut": 15, "duree": 20},
           "question": {"demande": "titre", "reponse": "Bad Guy", "fausses": ["Ocean Eyes", "Lovely", "Everything I Wanted"]}
         },
         {
           "titre": "Levitating",
           "info": {"type": "artiste", "valeur": "Dua Lipa"},
           "source": {"youtube": "TUVcZfQe-Kw"},
-          "ecoute": {"duree": 15},
+          "ecoute": {"debut": 15, "duree": 15},
           "question": {"demande": "titre", "reponse": "Levitating", "fausses": ["Don't Start Now", "New Rules", "Physical"]}
         },
         {
           "titre": "As It Was",
           "info": {"type": "artiste", "valeur": "Harry Styles"},
           "source": {"youtube": "H5v3kku4y6Q"},
-          "ecoute": {"duree": 10},
+          "ecoute": {"debut": 15, "duree": 10},
           "question": {"demande": "titre", "reponse": "As It Was", "fausses": ["Watermelon Sugar", "Adore You", "Sign of the Times"]}
         },
         {
           "titre": "Dance Monkey",
           "info": {"type": "artiste", "valeur": "Tones and I"},
           "source": {"youtube": "q0hyYWKXF0Q"},
-          "ecoute": {"duree": 18},
+          "ecoute": {"debut": 15, "duree": 18},
           "question": {"demande": "info", "reponse": "Tones and I", "fausses": ["Lewis Capaldi", "Sam Smith", "Shawn Mendes"]}
         },
         {
           "titre": "Despacito",
           "info": {"type": "artiste", "valeur": "Luis Fonsi"},
           "source": {"youtube": "2bHBUs-k3ac"},
-          "ecoute": {"duree": 15},
+          "ecoute": {"debut": 15, "duree": 15},
           "question": {"demande": "titre", "reponse": "Despacito", "fausses": ["Échame la culpa", "Con calma", "Hawái"]}
         },
         {
           "titre": "Hips Don't Lie",
           "info": {"type": "artiste", "valeur": "Shakira"},
           "source": {"youtube": "DUT5rEU6pqM"},
-          "ecoute": {"duree": 12},
+          "ecoute": {"debut": 15, "duree": 12},
           "question": {"demande": "titre", "reponse": "Hips Don't Lie", "fausses": ["Waka Waka", "La Tortura", "Whenever, Wherever"]}
         },
         {
           "titre": "Gangnam Style",
           "info": {"type": "artiste", "valeur": "PSY"},
           "source": {"youtube": "4pJx72N-x6k"},
-          "ecoute": {"duree": 20},
+          "ecoute": {"debut": 15, "duree": 20},
           "question": {"demande": "titre", "reponse": "Gangnam Style", "fausses": ["Gentleman", "Daddy", "Hangover"]}
         },
         {
           "titre": "Can't Stop the Feeling!",
           "info": {"type": "artiste", "valeur": "Justin Timberlake"},
           "source": {"youtube": "ru0K8uYEZWw"},
-          "ecoute": {"duree": 15},
+          "ecoute": {"debut": 15, "duree": 15},
           "question": {"demande": "titre", "reponse": "Can't Stop the Feeling!", "fausses": ["SexyBack", "Mirrors", "Rock Your Body"]}
         },
         {
           "titre": "Sorry",
           "info": {"type": "artiste", "valeur": "Justin Bieber"},
           "source": {"youtube": "fRh_vgS2dFE"},
-          "ecoute": {"duree": 10},
+          "ecoute": {"debut": 15, "duree": 10},
           "question": {"demande": "titre", "reponse": "Sorry", "fausses": ["Baby", "Love Yourself", "What Do You Mean?"]}
         },
         {
           "titre": "Flowers",
           "info": {"type": "artiste", "valeur": "Miley Cyrus"},
           "source": {"youtube": "SWpAYbgHmTo"},
-          "ecoute": {"duree": 18},
+          "ecoute": {"debut": 15, "duree": 18},
           "question": {"demande": "titre", "reponse": "Flowers", "fausses": ["Wrecking Ball", "Party in the U.S.A.", "Midnight Sky"]}
         },
         {
           "titre": "Hung Up",
           "info": {"type": "artiste", "valeur": "Madonna"},
           "source": {"youtube": "EDwb9jOVRtU"},
-          "ecoute": {"duree": 15},
+          "ecoute": {"debut": 15, "duree": 15},
           "question": {"demande": "info", "reponse": "Madonna", "fausses": ["Kylie Minogue", "Cher", "Janet Jackson"]}
         },
         {
           "titre": "Love Me Like You Do",
           "info": {"type": "artiste", "valeur": "Ellie Goulding"},
           "source": {"youtube": "725WlG1idPc"},
-          "ecoute": {"duree": 12},
+          "ecoute": {"debut": 15, "duree": 12},
           "question": {"demande": "titre", "reponse": "Love Me Like You Do", "fausses": ["Burn", "Lights", "Starry Eyed"]}
         },
         {
           "titre": "Someone You Loved",
           "info": {"type": "artiste", "valeur": "Lewis Capaldi"},
           "source": {"youtube": "xrcMgO2fgpA"},
-          "ecoute": {"duree": 20},
+          "ecoute": {"debut": 15, "duree": 20},
           "question": {"demande": "titre", "reponse": "Someone You Loved", "fausses": ["Before You Go", "Bruises", "Hold Me While You Wait"]}
         },
         {
           "titre": "Stay with Me",
           "info": {"type": "artiste", "valeur": "Sam Smith"},
           "source": {"youtube": "pB-5XG-DbAA"},
-          "ecoute": {"duree": 15},
+          "ecoute": {"debut": 15, "duree": 15},
           "question": {"demande": "titre", "reponse": "Stay with Me", "fausses": ["I'm Not the Only One", "Too Good at Goodbyes", "Lay Me Down"]}
         },
         {
           "titre": "Believe",
           "info": {"type": "artiste", "valeur": "Cher"},
           "source": {"youtube": "nZXRV4MezEw"},
-          "ecoute": {"duree": 20},
+          "ecoute": {"debut": 15, "duree": 20},
           "question": {"demande": "titre", "reponse": "Believe", "fausses": ["If I Could Turn Back Time", "Strong Enough", "Dov'è l'amore"]}
         },
         {
           "titre": "Cheap Thrills",
           "info": {"type": "artiste", "valeur": "Sia"},
           "source": {"youtube": "nEIHHydwec8"},
-          "ecoute": {"duree": 18},
+          "ecoute": {"debut": 15, "duree": 18},
           "question": {"demande": "titre", "reponse": "Cheap Thrills", "fausses": ["Chandelier", "Elastic Heart", "The Greatest"]}
         },
         {
           "titre": "Wake Me Up",
           "info": {"type": "artiste", "valeur": "Avicii"},
           "source": {"youtube": "IcrbM1l_BoI"},
-          "ecoute": {"duree": 15},
+          "ecoute": {"debut": 15, "duree": 15},
           "question": {"demande": "titre", "reponse": "Wake Me Up", "fausses": ["Levels", "Hey Brother", "The Nights"]}
         },
         {
           "titre": "Counting Stars",
           "info": {"type": "artiste", "valeur": "OneRepublic"},
           "source": {"youtube": "hT_nvWreIhg"},
-          "ecoute": {"duree": 12},
+          "ecoute": {"debut": 15, "duree": 12},
           "question": {"demande": "titre", "reponse": "Counting Stars", "fausses": ["Apologize", "Good Life", "I Lived"]}
         },
         {
           "titre": "Single Ladies",
           "info": {"type": "artiste", "valeur": "Beyoncé"},
           "source": {"youtube": "4m1EFMoRFvY"},
-          "ecoute": {"duree": 20},
+          "ecoute": {"debut": 15, "duree": 20},
           "question": {"demande": "titre", "reponse": "Single Ladies", "fausses": ["Halo", "Crazy in Love", "Irreplaceable"]}
         },
         {
           "titre": "Locked Out of Heaven",
           "info": {"type": "artiste", "valeur": "Bruno Mars"},
           "source": {"youtube": "e-fA-gBCkj0"},
-          "ecoute": {"duree": 15},
+          "ecoute": {"debut": 15, "duree": 15},
           "question": {"demande": "titre", "reponse": "Locked Out of Heaven", "fausses": ["Treasure", "Grenade", "Just the Way You Are"]}
         }
       ]

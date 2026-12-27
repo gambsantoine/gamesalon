@@ -10,27 +10,32 @@
         {
           "titre": "I'll Be There for You",
           "info": {"type": "serie", "valeur": "Friends"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=q-9kPks0IfE"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=q-9kPks0IfE"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Générique",
           "info": {"type": "serie", "valeur": "Game of Thrones"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=y1PXs74F11A"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=y1PXs74F11A"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Générique",
           "info": {"type": "serie", "valeur": "Stranger Things"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=-RcPZdihrp4"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=-RcPZdihrp4"},
+          "ecoute": {"debut": 0}
         },
         {
           "titre": "My Life Is Going On",
           "info": {"type": "serie", "valeur": "La Casa de Papel"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=9KKqFjCpPL4"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=9KKqFjCpPL4"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Bella Ciao",
           "info": {"type": "serie", "valeur": "La Casa de Papel"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=9ao4FEaDGhQ"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=9ao4FEaDGhQ"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Générique",
@@ -41,12 +46,14 @@
         {
           "titre": "Générique",
           "info": {"type": "serie", "valeur": "Le Prince de Bel-Air"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=1nCqRmx3Dnw"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=1nCqRmx3Dnw"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Boss of Me",
           "info": {"type": "serie", "valeur": "Malcolm"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=wuv7msJAwHA"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=wuv7msJAwHA"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Générique",
@@ -63,27 +70,32 @@
         {
           "titre": "Générique",
           "info": {"type": "serie", "valeur": "Desperate Housewives"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=bHjKxETaQzo"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=bHjKxETaQzo"},
+          "ecoute": {"debut": 0}
         },
         {
           "titre": "Teardrop",
           "info": {"type": "serie", "valeur": "Dr House"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=u7K72X4eo_s"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=u7K72X4eo_s"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Who Are You",
           "info": {"type": "serie", "valeur": "Les Experts"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=2ysZk_KMXUE"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=2ysZk_KMXUE"},
+          "ecoute": {"debut": 0}
         },
         {
           "titre": "Générique",
           "info": {"type": "serie", "valeur": "NCIS"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=pB4D0TEIFLQ"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=pB4D0TEIFLQ"},
+          "ecoute": {"debut": 0}
         },
         {
           "titre": "Générique",
           "info": {"type": "serie", "valeur": "Prison Break"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=xB6OQZRgl-E"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=xB6OQZRgl-E"},
+          "ecoute": {"debut": 0}
         },
         {
           "titre": "Générique",
@@ -100,97 +112,116 @@
         {
           "titre": "Générique",
           "info": {"type": "serie", "valeur": "Dexter"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=35iyETTPhiU"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=35iyETTPhiU"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Générique",
           "info": {"type": "serie", "valeur": "The Walking Dead"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=cyIhK6IqdZQ"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=cyIhK6IqdZQ"},
+          "ecoute": {"debut": 0}
         },
         {
           "titre": "Red Right Hand",
           "info": {"type": "serie", "valeur": "Peaky Blinders"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=hKAMpFRkMiA"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=hKAMpFRkMiA"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Tuyo",
           "info": {"type": "serie", "valeur": "Narcos"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=zNPXnAVyAUA"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=zNPXnAVyAUA"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Pink Soldiers",
           "info": {"type": "serie", "valeur": "Squid Game"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=q7uTnxYFDSw"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=q7uTnxYFDSw"},
+          "ecoute": {"debut": 0}
         },
         {
           "titre": "Bloody Mary",
           "info": {"type": "serie", "valeur": "Mercredi"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=VFwmKL5OL-Q"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=VFwmKL5OL-Q"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "If I Had a Heart",
           "info": {"type": "serie", "valeur": "Vikings"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=USOsp5yQhZY"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=USOsp5yQhZY"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Toss a Coin to Your Witcher",
           "info": {"type": "serie", "valeur": "The Witcher"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=DXV9ue1Mpgw"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=DXV9ue1Mpgw"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Générique",
           "info": {"type": "serie", "valeur": "X-Files"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=-1bCbsP1ZoI"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=-1bCbsP1ZoI"},
+          "ecoute": {"debut": 0}
         },
         {
           "titre": "Générique",
           "info": {"type": "serie", "valeur": "Magnum"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=LBIgXhiOpeQ"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=LBIgXhiOpeQ"},
+          "ecoute": {"debut": 0}
         },
         {
           "titre": "Générique",
           "info": {"type": "serie", "valeur": "K2000"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=jNQKHzXP14Y"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=jNQKHzXP14Y"},
+          "ecoute": {"debut": 0}
         },
         {
           "titre": "Générique",
           "info": {"type": "serie", "valeur": "L'Agence tous risques"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=_-tUoCjOjk4"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=_-tUoCjOjk4"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Générique",
           "info": {"type": "serie", "valeur": "MacGyver"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=lc8RFPZUkiQ"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=lc8RFPZUkiQ"},
+          "ecoute": {"debut": 0}
         },
         {
           "titre": "Générique",
           "info": {"type": "serie", "valeur": "Alerte à Malibu"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=qYudHmienFc"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=qYudHmienFc"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Générique",
           "info": {"type": "serie", "valeur": "Buffy contre les vampires"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=6stIFV34uMc"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=6stIFV34uMc"},
+          "ecoute": {"debut": 0}
         },
         {
           "titre": "Générique",
           "info": {"type": "serie", "valeur": "Charmed"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=OVoERU5W3Hs"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=OVoERU5W3Hs"},
+          "ecoute": {"debut": 0}
         },
         {
           "titre": "I Don't Want to Wait",
           "info": {"type": "serie", "valeur": "Dawson"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=rB6ZUagzLAU"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=rB6ZUagzLAU"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Générique",
           "info": {"type": "serie", "valeur": "Beverly Hills 90210"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=QvnSZurSATo"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=QvnSZurSATo"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Générique",
           "info": {"type": "serie", "valeur": "Hélène et les Garçons"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=uEobMNGI2pU"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=uEobMNGI2pU"},
+          "ecoute": {"debut": 0}
         },
         {
           "titre": "Générique",
@@ -207,37 +238,44 @@
         {
           "titre": "Générique",
           "info": {"type": "serie", "valeur": "Sous le soleil"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=cYgs9tifePY"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=cYgs9tifePY"},
+          "ecoute": {"debut": 0}
         },
         {
           "titre": "Générique",
           "info": {"type": "serie", "valeur": "Une nounou d'enfer"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=LW-E13joiA8"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=LW-E13joiA8"},
+          "ecoute": {"debut": 0}
         },
         {
           "titre": "Don't Stop Believin'",
           "info": {"type": "serie", "valeur": "Glee"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=1FaJshIWdpU"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=1FaJshIWdpU"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "I Don't Want to Be",
           "info": {"type": "serie", "valeur": "Les Frères Scott"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=TAAcPoXejVI"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=TAAcPoXejVI"},
+          "ecoute": {"debut": 0}
         },
         {
           "titre": "Save Me",
           "info": {"type": "serie", "valeur": "Smallville"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=kXKIncnU48g"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=kXKIncnU48g"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Générique",
           "info": {"type": "serie", "valeur": "Zorro"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=XOAiHsFVvtw"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=XOAiHsFVvtw"},
+          "ecoute": {"debut": 0}
         },
         {
           "titre": "Générique",
           "info": {"type": "serie", "valeur": "Amicalement vôtre"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=BwxP5ebNV9k"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=BwxP5ebNV9k"},
+          "ecoute": {"debut": 15}
         }
       ]
     }

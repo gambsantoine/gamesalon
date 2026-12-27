@@ -10,427 +10,512 @@
         {
           "titre": "Thème principal",
           "info": {"type": "film", "valeur": "Star Wars"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=54hoKbTWon4"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=54hoKbTWon4"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "La Marche impériale",
           "info": {"type": "film", "valeur": "Star Wars"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=u7HF4JG1pOg"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=u7HF4JG1pOg"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Hedwig's Theme",
           "info": {"type": "film", "valeur": "Harry Potter"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=wtHra9tFISY"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=wtHra9tFISY"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Thème",
           "info": {"type": "film", "valeur": "Indiana Jones"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=-bTpp8PQSog"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=-bTpp8PQSog"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Thème",
           "info": {"type": "film", "valeur": "Jurassic Park"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=-NqaupGcCpw"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=-NqaupGcCpw"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Thème",
           "info": {"type": "film", "valeur": "Les Dents de la mer"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=g18907r3w7A"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=g18907r3w7A"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Thème",
           "info": {"type": "film", "valeur": "E.T."},
-          "source": {"youtube": "https://www.youtube.com/watch?v=BYrgHuV9rAE"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=BYrgHuV9rAE"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Thème",
           "info": {"type": "film", "valeur": "Retour vers le futur"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=Lsi1KUfIkBE"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=Lsi1KUfIkBE"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "He's a Pirate",
           "info": {"type": "film", "valeur": "Pirates des Caraïbes"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=zcQmM0HjMH8"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=zcQmM0HjMH8"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Concerning Hobbits",
           "info": {"type": "film", "valeur": "Le Seigneur des anneaux"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=CL_3mlOPnGI"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=CL_3mlOPnGI"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Gonna Fly Now",
           "info": {"type": "film", "valeur": "Rocky"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=LOyHMftfbGA"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=LOyHMftfbGA"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Eye of the Tiger",
           "info": {"type": "film", "valeur": "Rocky III"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=ob8TNqQw2hY"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=ob8TNqQw2hY"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "My Heart Will Go On",
           "info": {"type": "film", "valeur": "Titanic"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=F2RnxZnubCM"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=F2RnxZnubCM"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "I Will Always Love You",
           "info": {"type": "film", "valeur": "Bodyguard"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=3JWTaaS7LdU"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=3JWTaaS7LdU"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "(I've Had) The Time of My Life",
           "info": {"type": "film", "valeur": "Dirty Dancing"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=XINddkzfTzM"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=XINddkzfTzM"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Ghostbusters",
           "info": {"type": "film", "valeur": "SOS Fantômes"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=Fe93CLbHjxQ"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=Fe93CLbHjxQ"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Thème",
           "info": {"type": "film", "valeur": "Mission: Impossible"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=XAYhNHhxN0A"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=XAYhNHhxN0A"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "James Bond Theme",
           "info": {"type": "film", "valeur": "James Bond"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=U9FzgsF2T-s"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=U9FzgsF2T-s"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Skyfall",
           "info": {"type": "film", "valeur": "Skyfall"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=DeumyOzKqgI"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=DeumyOzKqgI"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Thème",
           "info": {"type": "film", "valeur": "Le Bon, la Brute et le Truand"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=KvE1AzktGMY"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=KvE1AzktGMY"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Thème",
           "info": {"type": "film", "valeur": "Le Parrain"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=m6ZCnVHTu1w"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=m6ZCnVHTu1w"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Now We Are Free",
           "info": {"type": "film", "valeur": "Gladiator"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=mQQKZ5cgybU"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=mQQKZ5cgybU"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Thème",
           "info": {"type": "film", "valeur": "Interstellar"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=UDVtMYqUAyw"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=UDVtMYqUAyw"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Time",
           "info": {"type": "film", "valeur": "Inception"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=RxabLA7UQ9k"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=RxabLA7UQ9k"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Comptine d'un autre été",
           "info": {"type": "film", "valeur": "Le Fabuleux Destin d'Amélie Poulain"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=znfYwABeSZ0"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=znfYwABeSZ0"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Vois sur ton chemin",
           "info": {"type": "film", "valeur": "Les Choristes"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=aSO5fQTmHNY"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=aSO5fQTmHNY"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Reality",
           "info": {"type": "film", "valeur": "La Boum"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=8ejtIwBpqK4"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=8ejtIwBpqK4"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Una mattina",
           "info": {"type": "film", "valeur": "Intouchables"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=1yIqFufb664"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=1yIqFufb664"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Chi Mai",
           "info": {"type": "film", "valeur": "Le Professionnel"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=GLFFCmQvZDc"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=GLFFCmQvZDc"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Thème",
           "info": {"type": "film", "valeur": "Les Aventures de Rabbi Jacob"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=5AIC5oVjNxE"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=5AIC5oVjNxE"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Danger Zone",
           "info": {"type": "film", "valeur": "Top Gun"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=yK0P1Bk8Cx4"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=yK0P1Bk8Cx4"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Footloose",
           "info": {"type": "film", "valeur": "Footloose"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=ltrMfT4Qz5Y"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=ltrMfT4Qz5Y"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "What a Feeling",
           "info": {"type": "film", "valeur": "Flashdance"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=miax0Jpe5mA"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=miax0Jpe5mA"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Oh, Pretty Woman",
           "info": {"type": "film", "valeur": "Pretty Woman"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=D3a8Seh3Cp4"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=D3a8Seh3Cp4"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "You're the One That I Want",
           "info": {"type": "film", "valeur": "Grease"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=e__Pp4FxsjU"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=e__Pp4FxsjU"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Stayin' Alive",
           "info": {"type": "film", "valeur": "La Fièvre du samedi soir"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=fNFzfwLM72c"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=fNFzfwLM72c"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Men in Black",
           "info": {"type": "film", "valeur": "Men in Black"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=fiBLgEx6svA"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=fiBLgEx6svA"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Gangsta's Paradise",
           "info": {"type": "film", "valeur": "Esprits rebelles"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=fPO76Jlnz6c"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=fPO76Jlnz6c"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Lose Yourself",
           "info": {"type": "film", "valeur": "8 Mile"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=xFYQQPAOz7Y"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=xFYQQPAOz7Y"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Shallow",
           "info": {"type": "film", "valeur": "A Star Is Born"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=bo_efYhYU2A"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=bo_efYhYU2A"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "City of Stars",
           "info": {"type": "film", "valeur": "La La Land"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=GTWqwSNQCcg"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=GTWqwSNQCcg"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Happy",
           "info": {"type": "film", "valeur": "Moi, moche et méchant 2"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=ZbZSe6N_BXs"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=ZbZSe6N_BXs"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "See You Again",
           "info": {"type": "film", "valeur": "Fast and Furious 7"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=RgKAFK5djSk"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=RgKAFK5djSk"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Thème",
           "info": {"type": "film", "valeur": "Avengers"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=XNCQZ0wxphY"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=XNCQZ0wxphY"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "The Greatest Show",
           "info": {"type": "film", "valeur": "The Greatest Showman"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=NyVYXRD1Ans"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=NyVYXRD1Ans"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "What Was I Made For?",
           "info": {"type": "film", "valeur": "Barbie"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=ML0zd8UAuq8"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=ML0zd8UAuq8"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Thème de Superman",
           "info": {"type": "film", "valeur": "Superman"},
-          "source": {"youtube": "78N2SP6JFaI"}
+          "source": {"youtube": "78N2SP6JFaI"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Batman Theme",
           "info": {"type": "film", "valeur": "Batman"},
-          "source": {"youtube": "YoaU3kRFvLg"}
+          "source": {"youtube": "YoaU3kRFvLg"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Why So Serious",
           "info": {"type": "film", "valeur": "The Dark Knight"},
-          "source": {"youtube": "KjShkVqz2a4"}
+          "source": {"youtube": "KjShkVqz2a4"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Misirlou",
           "info": {"type": "film", "valeur": "Pulp Fiction"},
-          "source": {"youtube": "jtkcM7lerFM"}
+          "source": {"youtube": "jtkcM7lerFM"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Forrest Gump Suite",
           "info": {"type": "film", "valeur": "Forrest Gump"},
-          "source": {"youtube": "u77wp5cAPwY"}
+          "source": {"youtube": "u77wp5cAPwY"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Bambino",
           "info": {"type": "film", "valeur": "OSS 117 : Le Caire"},
-          "source": {"youtube": "SE6jppsjo9E"}
+          "source": {"youtube": "SE6jppsjo9E"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Lux Aeterna",
           "info": {"type": "film", "valeur": "Requiem for a Dream"},
-          "source": {"youtube": "0-jVz7Dou4Y"}
+          "source": {"youtube": "0-jVz7Dou4Y"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Clubbed to Death",
           "info": {"type": "film", "valeur": "Matrix"},
-          "source": {"youtube": "JlDBqvc7Mw0"}
+          "source": {"youtube": "JlDBqvc7Mw0"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Thème de Terminator",
           "info": {"type": "film", "valeur": "Terminator"},
-          "source": {"youtube": "6Cwi0pkhoSE"}
+          "source": {"youtube": "6Cwi0pkhoSE"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "L'Homme à l'harmonica",
           "info": {"type": "film", "valeur": "Il était une fois dans l'Ouest"},
-          "source": {"youtube": "42NMzFOD8eA"}
+          "source": {"youtube": "42NMzFOD8eA"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Thème de La Liste de Schindler",
           "info": {"type": "film", "valeur": "La Liste de Schindler"},
-          "source": {"youtube": "057A1RdssoU"}
+          "source": {"youtube": "057A1RdssoU"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Prélude",
           "info": {"type": "film", "valeur": "Psychose"},
-          "source": {"youtube": "w5Sqv_45A5c"}
+          "source": {"youtube": "w5Sqv_45A5c"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Also sprach Zarathustra",
           "info": {"type": "film", "valeur": "2001, l'Odyssée de l'espace"},
-          "source": {"youtube": "P3F99KzP3cg"}
+          "source": {"youtube": "P3F99KzP3cg"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "La Chevauchée des Walkyries",
           "info": {"type": "film", "valeur": "Apocalypse Now"},
-          "source": {"youtube": "VE03Lqm3nbI"}
+          "source": {"youtube": "VE03Lqm3nbI"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Lust for Life",
           "info": {"type": "film", "valeur": "Trainspotting"},
-          "source": {"youtube": "jQvUBf5l7Vw"}
+          "source": {"youtube": "jQvUBf5l7Vw"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Singin' in the Rain",
           "info": {"type": "film", "valeur": "Chantons sous la pluie"},
-          "source": {"youtube": "StB2WR4Hwdo"}
+          "source": {"youtube": "StB2WR4Hwdo"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Over the Rainbow",
           "info": {"type": "film", "valeur": "Le Magicien d'Oz"},
-          "source": {"youtube": "YdvV-uKef_A"}
+          "source": {"youtube": "YdvV-uKef_A"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Do-Re-Mi",
           "info": {"type": "film", "valeur": "La Mélodie du bonheur"},
-          "source": {"youtube": "drnBMAEA3AM"}
+          "source": {"youtube": "drnBMAEA3AM"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Unchained Melody",
           "info": {"type": "film", "valeur": "Ghost"},
-          "source": {"youtube": "5zzjjkPA5dg"}
+          "source": {"youtube": "5zzjjkPA5dg"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Moon River",
           "info": {"type": "film", "valeur": "Diamants sur canapé"},
-          "source": {"youtube": "73CSB08Y3is"}
+          "source": {"youtube": "73CSB08Y3is"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "All Star",
           "info": {"type": "film", "valeur": "Shrek"},
-          "source": {"youtube": "L_jWHffIx5E"}
+          "source": {"youtube": "L_jWHffIx5E"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Bang Bang",
           "info": {"type": "film", "valeur": "Kill Bill"},
-          "source": {"youtube": "0rcLYnQfedI"}
+          "source": {"youtube": "0rcLYnQfedI"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Love Theme",
           "info": {"type": "film", "valeur": "Cinema Paradiso"},
-          "source": {"youtube": "6lRqY7eu0BU"}
+          "source": {"youtube": "6lRqY7eu0BU"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Hold My Hand",
           "info": {"type": "film", "valeur": "Top Gun : Maverick"},
-          "source": {"youtube": "O2CIAKVTOrc"}
+          "source": {"youtube": "O2CIAKVTOrc"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Le Grand Bleu",
           "info": {"type": "film", "valeur": "Le Grand Bleu"},
-          "source": {"youtube": "RR-IGipxXI8"}
+          "source": {"youtube": "RR-IGipxXI8"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "I Will Wait for You",
           "info": {"type": "film", "valeur": "Les Parapluies de Cherbourg"},
-          "source": {"youtube": "sD4xSUBVC_Y"}
+          "source": {"youtube": "sD4xSUBVC_Y"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Let It Go",
           "info": {"type": "film", "valeur": "La Reine des Neiges"},
-          "source": {"youtube": "YVVTZgwYwVo"}
+          "source": {"youtube": "YVVTZgwYwVo"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Circle of Life",
           "info": {"type": "film", "valeur": "Le Roi Lion"},
-          "source": {"youtube": "IwH9YvhPN7c"}
+          "source": {"youtube": "IwH9YvhPN7c"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Writing's on the Wall",
           "info": {"type": "film", "valeur": "Spectre"},
-          "source": {"youtube": "8jzDnsjYv9A"}
+          "source": {"youtube": "8jzDnsjYv9A"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Live and Let Die",
           "info": {"type": "film", "valeur": "Vivre et laisser mourir"},
-          "source": {"youtube": "08saJgLmytU"}
+          "source": {"youtube": "08saJgLmytU"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Goldfinger",
           "info": {"type": "film", "valeur": "Goldfinger"},
-          "source": {"youtube": "Tvl8KH6WBO8"}
+          "source": {"youtube": "Tvl8KH6WBO8"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Nobody Does It Better",
           "info": {"type": "film", "valeur": "L'espion qui m'aimait"},
-          "source": {"youtube": "SaV-6qerkqI"}
+          "source": {"youtube": "SaV-6qerkqI"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "A View to a Kill",
           "info": {"type": "film", "valeur": "Dangereusement vôtre"},
-          "source": {"youtube": "Fp4CR2HcHLQ"}
+          "source": {"youtube": "Fp4CR2HcHLQ"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Everything I Do",
           "info": {"type": "film", "valeur": "Robin des Bois"},
-          "source": {"youtube": "Y0pdQU87dc8"}
+          "source": {"youtube": "Y0pdQU87dc8"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Don't You Forget About Me",
           "info": {"type": "film", "valeur": "Breakfast Club"},
-          "source": {"youtube": "CdqoNKCCt7A"}
+          "source": {"youtube": "CdqoNKCCt7A"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Kiss from a Rose",
           "info": {"type": "film", "valeur": "Batman Forever"},
-          "source": {"youtube": "hDd2G_V1rzc"}
+          "source": {"youtube": "hDd2G_V1rzc"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Mrs. Robinson",
           "info": {"type": "film", "valeur": "Le Lauréat"},
-          "source": {"youtube": "9C1BCAgu2I8"}
+          "source": {"youtube": "9C1BCAgu2I8"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Born to Be Wild",
           "info": {"type": "film", "valeur": "Easy Rider"},
-          "source": {"youtube": "egMWlD3fLJ8"}
+          "source": {"youtube": "egMWlD3fLJ8"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "I Don't Want to Miss a Thing",
           "info": {"type": "film", "valeur": "Armageddon"},
-          "source": {"youtube": "JkK8g6FMEXE"}
+          "source": {"youtube": "JkK8g6FMEXE"},
+          "ecoute": {"debut": 15}
         }
       ]
     }

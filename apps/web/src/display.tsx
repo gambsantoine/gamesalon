@@ -588,7 +588,7 @@ function Choosing({ view }: { view: RoomView }) {
     { id: "blindtest", name: "Blind test", desc: "Retrouve le titre et l’artiste avant les autres.", bg: "#FF5C9D", fg: "#0F0B24", chip: "rgba(15,11,36,.15)", icon: "M9 18V6l10-2v12M6.5 15.5a2.5 2.5 0 1 0 .01 0M16.5 13.5a2.5 2.5 0 1 0 .01 0" },
     { id: "whoismost", name: "Le Grand Vote", desc: "Le groupe désigne le joueur qui colle le mieux.", bg: "#FFB43D", fg: "#0F0B24", chip: "rgba(15,11,36,.15)", icon: "M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM3 19c0-3 2-5 5-5s5 2 5 5M13 15c3-2 8-1 8 4" },
     { id: "uyw", name: "Use Your Words", desc: "Écris ta réponse la plus drôle, le groupe vote.", bg: "#3DDCFF", fg: "#0F0B24", chip: "rgba(15,11,36,.15)", icon: "M4 5h16v11H10l-5 4v-4H4z" },
-  ];
+  ].filter((g) => view.games.includes(g.id)); // un jeu non enregistré par le serveur (ex. Use Your Words, suspendu) n'apparaît pas
   const selId = c.game ?? (view.selectedGame && view.selectedGame !== "demo" ? view.selectedGame : "quiz"); // le jeu survolé par l'hôte, sinon le dernier choisi (la démo n'est jamais présélectionnée)
   const needle = (c.q ?? "").trim().normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
   const match = (n: string) => !needle || n.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().includes(needle);

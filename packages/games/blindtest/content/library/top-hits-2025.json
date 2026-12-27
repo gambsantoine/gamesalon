@@ -10,232 +10,278 @@
         {
           "titre": "Die with a Smile",
           "info": {"type": "artiste", "valeur": "Lady Gaga & Bruno Mars"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=kPa7bsKwL-c"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=kPa7bsKwL-c"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "APT.",
           "info": {"type": "artiste", "valeur": "ROSÉ & Bruno Mars"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=ekr2nIex040"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=ekr2nIex040"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Ordinary",
           "info": {"type": "artiste", "valeur": "Alex Warren"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=u2ah9tWTkmk"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=u2ah9tWTkmk"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Luther",
           "info": {"type": "artiste", "valeur": "Kendrick Lamar & SZA"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=sNY_2TEmzho"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=sNY_2TEmzho"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Birds of a Feather",
           "info": {"type": "artiste", "valeur": "Billie Eilish"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=V9PVRfjEBTI"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=V9PVRfjEBTI"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Beautiful Things",
           "info": {"type": "artiste", "valeur": "Benson Boone"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=Oa_RSwwpPaA"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=Oa_RSwwpPaA"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Lose Control",
           "info": {"type": "artiste", "valeur": "Teddy Swims"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=FkOpwodhROI"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=FkOpwodhROI"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Espresso",
           "info": {"type": "artiste", "valeur": "Sabrina Carpenter"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=eVli-tstM5E"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=eVli-tstM5E"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Manchild",
           "info": {"type": "artiste", "valeur": "Sabrina Carpenter"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=aSugSGCC12I"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=aSugSGCC12I"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "That's So True",
           "info": {"type": "artiste", "valeur": "Gracie Abrams"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=BDHM8cyJQa8"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=BDHM8cyJQa8"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Pink Pony Club",
           "info": {"type": "artiste", "valeur": "Chappell Roan"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=GR3Liudev18"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=GR3Liudev18"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Messy",
           "info": {"type": "artiste", "valeur": "Lola Young"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=k-k2_Liofy8"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=k-k2_Liofy8"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Abracadabra",
           "info": {"type": "artiste", "valeur": "Lady Gaga"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=vBynw9Isr28"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=vBynw9Isr28"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Golden",
           "info": {"type": "artiste", "valeur": "HUNTR/X (KPop Demon Hunters)"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=yebNIHKAC4A"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=yebNIHKAC4A"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Soda Pop",
           "info": {"type": "artiste", "valeur": "Saja Boys (KPop Demon Hunters)"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=983bBbJx0Mk"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=983bBbJx0Mk"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Anxiety",
           "info": {"type": "artiste", "valeur": "Doechii"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=riCP9x31Kuk"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=riCP9x31Kuk"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "DtMF",
           "info": {"type": "artiste", "valeur": "Bad Bunny"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=4X4uckVyk9o"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=4X4uckVyk9o"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Not Like Us",
           "info": {"type": "artiste", "valeur": "Kendrick Lamar"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=H58vbez_m4E"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=H58vbez_m4E"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Timeless",
           "info": {"type": "artiste", "valeur": "The Weeknd & Playboi Carti"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=5EpyN_6dqyk"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=5EpyN_6dqyk"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Sports Car",
           "info": {"type": "artiste", "valeur": "Tate McRae"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=7InTkBxPtK4"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=7InTkBxPtK4"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Stargazing",
           "info": {"type": "artiste", "valeur": "Myles Smith"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=9p9EauIOPm8"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=9p9EauIOPm8"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Love Me Not",
           "info": {"type": "artiste", "valeur": "Ravyn Lenae"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=cswfR85D7jM"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=cswfR85D7jM"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Back to Friends",
           "info": {"type": "artiste", "valeur": "sombr"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=c8zq4kAn_O0"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=c8zq4kAn_O0"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Undressed",
           "info": {"type": "artiste", "valeur": "sombr"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=z0wT6CrEGYg"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=z0wT6CrEGYg"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Daisies",
           "info": {"type": "artiste", "valeur": "Justin Bieber"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=msGuqelopMA"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=msGuqelopMA"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "The Fate of Ophelia",
           "info": {"type": "artiste", "valeur": "Taylor Swift"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=ko70cExuzZM"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=ko70cExuzZM"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Azizam",
           "info": {"type": "artiste", "valeur": "Ed Sheeran"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=MI9ZpIKgyf0"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=MI9ZpIKgyf0"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Sapphire",
           "info": {"type": "artiste", "valeur": "Ed Sheeran"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=JgDNFQ2RaLQ"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=JgDNFQ2RaLQ"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Man I Need",
           "info": {"type": "artiste", "valeur": "Olivia Dean"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=oIv_Y2RPQ_A"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=oIv_Y2RPQ_A"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Where Is My Husband!",
           "info": {"type": "artiste", "valeur": "RAYE"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=rK5TyISxZ_M"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=rK5TyISxZ_M"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Ciel",
           "info": {"type": "artiste", "valeur": "GIMS"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=KG6ft_YDp5k"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=KG6ft_YDp5k"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Ninao",
           "info": {"type": "artiste", "valeur": "GIMS"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=VT2qF97pQNw"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=VT2qF97pQNw"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Parisienne",
           "info": {"type": "artiste", "valeur": "GIMS & La Mano 1.9"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=7CGKeID7nRc"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=7CGKeID7nRc"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Sois pas timide",
           "info": {"type": "artiste", "valeur": "GIMS"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=Sq5EDI7JktA"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=Sq5EDI7JktA"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Feel Good",
           "info": {"type": "artiste", "valeur": "Charlotte Cardin"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=_eUYB7M4EDE"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=_eUYB7M4EDE"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Melodrama",
           "info": {"type": "artiste", "valeur": "disiz & Theodora"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=ll5uAeEanjY"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=ll5uAeEanjY"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Kongolese sous BBL",
           "info": {"type": "artiste", "valeur": "Theodora"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=d2tnwgcBfoA"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=d2tnwgcBfoA"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Cœur maladroit",
           "info": {"type": "artiste", "valeur": "Marine"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=VFvDwn2r5RI"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=VFvDwn2r5RI"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Ma faute",
           "info": {"type": "artiste", "valeur": "Marine"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=M4Jjd3pV2t0"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=M4Jjd3pV2t0"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Mauvais garçon",
           "info": {"type": "artiste", "valeur": "Helena"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=ltISht2ab9M"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=ltISht2ab9M"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Soleil bleu",
           "info": {"type": "artiste", "valeur": "Bleu Soleil & Luiza"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=nd8RD3tjNQE"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=nd8RD3tjNQE"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Melrose Place",
           "info": {"type": "artiste", "valeur": "KeBlack & Guy2Bezbar"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=dxnacr0NriQ"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=dxnacr0NriQ"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Popcorn salé",
           "info": {"type": "artiste", "valeur": "Santa"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=5RM8GCD6xQM"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=5RM8GCD6xQM"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Born with a Broken Heart",
           "info": {"type": "artiste", "valeur": "Damiano David"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=Z4-g8UXa944"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=Z4-g8UXa944"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Nanani Nanana",
           "info": {"type": "artiste", "valeur": "Gazo"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=8Bkgi6yB6P8"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=8Bkgi6yB6P8"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Spider",
           "info": {"type": "artiste", "valeur": "GIMS & DYSTINCT"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=NLXiGXbxl6Q"}
+          "source": {"youtube": "https://www.youtube.com/watch?v=NLXiGXbxl6Q"},
+          "ecoute": {"debut": 15}
         }
       ]
     }

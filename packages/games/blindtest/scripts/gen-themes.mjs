@@ -21,7 +21,6 @@ const QUESTIONS = {
   jeu: "De quel jeu vient ce morceau ?", album: "De quel album vient ce morceau ?",
 };
 const KINDS = { film: "le film", dessin_anime: "le dessin animé", serie: "la série", jeu: "le jeu", album: "l’album", artiste: "l’artiste", groupe: "le groupe" };
-const DEFAULT_START = 15; // sans « debut » : on saute les 15 premières secondes (silences, dialogues d'ouverture)
 const DEFAULT_SECONDS = 15;
 
 /** « 1:05 », « 01:05:10 », « 65 » ou 65 → secondes (nombre), sinon undefined. */
@@ -115,7 +114,7 @@ function fromLibrary(entry, file) {
     const pos = Math.floor(rnd() * 4);
     const choices = [...wrong]; choices.splice(pos, 0, answer);
     const q = it.question ?? (ask === "artist" ? (entry.question ?? (it.key === "artiste" || it.key === "groupe" ? undefined : QUESTIONS[it.key] ?? "De quoi vient ce morceau ?")) : undefined);
-    const start = it.start ?? (it.source.type === "youtube" ? DEFAULT_START : 0); // un morceau YouTube entier : on saute l'ouverture ; un extrait de 30 s part du début
+    const start = it.start ?? 0; // pas de valeur magique : chaque vidéo dit où commencer (`ecoute.debut`), sinon au début
     const seconds = Math.min(30, Math.max(5, Math.round(it.seconds ?? DEFAULT_SECONDS)));
     tracks.push({
       id: `${id.slice(0, 3)}${String(it.n + 1).padStart(3, "0")}`,

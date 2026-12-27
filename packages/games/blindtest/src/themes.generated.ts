@@ -284,7 +284,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "4wVZp158lDY"
         },
-        "start": 15,
         "question": "De quel dessin animé vient ce morceau ?",
         "kind": "le dessin animé"
       },
@@ -346,7 +345,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "AMIrFNHAGyE"
         },
-        "start": 15,
         "question": "De quel dessin animé vient ce morceau ?",
         "kind": "le dessin animé"
       },
@@ -377,7 +375,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "wVcXDbRJ79w"
         },
-        "start": 15,
         "question": "De quel dessin animé vient ce morceau ?",
         "kind": "le dessin animé"
       },
@@ -408,7 +405,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "DYL_R340B4w"
         },
-        "start": 15,
         "question": "De quel dessin animé vient ce morceau ?",
         "kind": "le dessin animé"
       },
@@ -439,7 +435,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "-tlDSnc5dmo"
         },
-        "start": 15,
         "question": "De quel dessin animé vient ce morceau ?",
         "kind": "le dessin animé"
       },
@@ -470,7 +465,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "uy_qlAbdXtc"
         },
-        "start": 15,
         "question": "De quel dessin animé vient ce morceau ?",
         "kind": "le dessin animé"
       },
@@ -501,7 +495,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "2apJXX46ce0"
         },
-        "start": 15,
         "question": "De quel dessin animé vient ce morceau ?",
         "kind": "le dessin animé"
       },
@@ -532,7 +525,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "PUn4n-nGraM"
         },
-        "start": 15,
         "question": "De quel dessin animé vient ce morceau ?",
         "kind": "le dessin animé"
       },
@@ -593,7 +585,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "PF-TLI173Oo"
         },
-        "start": 15,
         "question": "De quel dessin animé vient ce morceau ?",
         "kind": "le dessin animé"
       },
@@ -624,7 +615,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "puObZPagWUU"
         },
-        "start": 15,
         "question": "De quel dessin animé vient ce morceau ?",
         "kind": "le dessin animé"
       },
@@ -655,7 +645,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "TGgUbDoPj3w"
         },
-        "start": 15,
         "question": "De quel dessin animé vient ce morceau ?",
         "kind": "le dessin animé"
       },
@@ -686,7 +675,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "a5c_YLOBxEs"
         },
-        "start": 15,
         "question": "De quel dessin animé vient ce morceau ?",
         "kind": "le dessin animé"
       },
@@ -717,7 +705,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "EFSt0B5SoBw"
         },
-        "start": 15,
         "question": "De quel dessin animé vient ce morceau ?",
         "kind": "le dessin animé"
       },
@@ -748,7 +735,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "0L4wXoPKvYA"
         },
-        "start": 15,
         "question": "De quel dessin animé vient ce morceau ?",
         "kind": "le dessin animé"
       },
@@ -810,7 +796,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "0wGq5gpkBC0"
         },
-        "start": 15,
         "question": "De quel dessin animé vient ce morceau ?",
         "kind": "le dessin animé"
       },
@@ -872,7 +857,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "Af9azB7r3TY"
         },
-        "start": 15,
         "question": "De quel dessin animé vient ce morceau ?",
         "kind": "le dessin animé"
       },
@@ -903,7 +887,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "MJ9rbA3S7IY"
         },
-        "start": 15,
         "question": "De quel dessin animé vient ce morceau ?",
         "kind": "le dessin animé"
       },
@@ -934,7 +917,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "xV00y9FM9Y8"
         },
-        "start": 15,
         "question": "De quel dessin animé vient ce morceau ?",
         "kind": "le dessin animé"
       },
@@ -965,7 +947,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "-BV3W5YL8lA"
         },
-        "start": 15,
         "question": "De quel dessin animé vient ce morceau ?",
         "kind": "le dessin animé"
       },
@@ -996,7 +977,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "XoTiyKMSrzw"
         },
-        "start": 15,
         "question": "De quel dessin animé vient ce morceau ?",
         "kind": "le dessin animé"
       },
@@ -1058,7 +1038,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "XdqJa5z0ja4"
         },
-        "start": 15,
         "question": "De quel dessin animé vient ce morceau ?",
         "kind": "le dessin animé"
       },
@@ -1119,7 +1098,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "MvLcDeFty_c"
         },
-        "start": 15,
         "question": "De quel dessin animé vient ce morceau ?",
         "kind": "le dessin animé"
       },
@@ -1150,7 +1128,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "qjBwLhc5s7I"
         },
-        "start": 15,
         "question": "De quel dessin animé vient ce morceau ?",
         "kind": "le dessin animé"
       },
@@ -1181,7 +1158,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "l5igWxSPDaI"
         },
-        "start": 15,
         "question": "De quel dessin animé vient ce morceau ?",
         "kind": "le dessin animé"
       },
@@ -1243,7 +1219,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "3Hbi9ajKOy8"
         },
-        "start": 15,
         "question": "De quel dessin animé vient ce morceau ?",
         "kind": "le dessin animé"
       },
@@ -1274,7 +1249,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "cRlHqkzjTIM"
         },
-        "start": 15,
         "question": "De quel dessin animé vient ce morceau ?",
         "kind": "le dessin animé"
       },
@@ -1305,7 +1279,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "GkKx5fz31w8"
         },
-        "start": 15,
         "question": "De quel dessin animé vient ce morceau ?",
         "kind": "le dessin animé"
       },
@@ -1768,8 +1741,7 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "source": {
           "type": "youtube",
           "id": "nVw94MHlyyE"
-        },
-        "start": 15
+        }
       },
       {
         "id": "dis012",
@@ -1920,7 +1892,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "4VsRoCFr-zo"
         },
-        "start": 15,
         "question": "De quel film vient ce morceau ?",
         "kind": "le film"
       },
@@ -1980,7 +1951,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "H-5oB6P2B-0"
         },
-        "start": 15,
         "question": "De quel film vient ce morceau ?",
         "kind": "le film"
       },
@@ -5218,8 +5188,7 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "source": {
           "type": "youtube",
           "id": "I9TFZbC27aw"
-        },
-        "start": 15
+        }
       },
       {
         "id": "jeu004",
@@ -5458,8 +5427,7 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "source": {
           "type": "youtube",
           "id": "V9so9y-8Dgk"
-        },
-        "start": 15
+        }
       },
       {
         "id": "jeu012",
@@ -5698,8 +5666,7 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "source": {
           "type": "youtube",
           "id": "LgK2f47q8cU"
-        },
-        "start": 15
+        }
       },
       {
         "id": "jeu020",
@@ -5818,8 +5785,7 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "source": {
           "type": "youtube",
           "id": "Ul0hUyrq2gI"
-        },
-        "start": 15
+        }
       },
       {
         "id": "jeu024",
@@ -5878,8 +5844,7 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "source": {
           "type": "youtube",
           "id": "NmCCQxVBfyM"
-        },
-        "start": 15
+        }
       },
       {
         "id": "jeu026",
@@ -6628,7 +6593,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "e2oZtvjg5oA"
         },
-        "start": 15,
         "question": "De quel jeu vient ce morceau ?",
         "kind": "le jeu"
       },
@@ -6718,8 +6682,7 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "source": {
           "type": "youtube",
           "id": "IRFom8SvKXI"
-        },
-        "start": 15
+        }
       },
       {
         "id": "jeu054",
@@ -7689,7 +7652,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "QzG5QWcKTSc"
         },
-        "start": 15,
         "question": "De quel jeu vient ce morceau ?",
         "kind": "le jeu"
       },
@@ -8052,8 +8014,7 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "source": {
           "type": "youtube",
           "id": "-GjdmkjOI7w"
-        },
-        "start": 15
+        }
       },
       {
         "id": "jeu098",
@@ -8326,7 +8287,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "DehK_Y0TUbE"
         },
-        "start": 15,
         "question": "De quel jeu vient ce morceau ?",
         "kind": "le jeu"
       },
@@ -8480,8 +8440,7 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "source": {
           "type": "youtube",
           "id": "FoT5qK6hpbw"
-        },
-        "start": 15
+        }
       },
       {
         "id": "jeu112",
@@ -15851,7 +15810,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "-RcPZdihrp4"
         },
-        "start": 15,
         "question": "De quelle série vient ce morceau ?",
         "kind": "la série"
       },
@@ -16094,7 +16052,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "bHjKxETaQzo"
         },
-        "start": 15,
         "question": "De quelle série vient ce morceau ?",
         "kind": "la série"
       },
@@ -16155,8 +16112,7 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "source": {
           "type": "youtube",
           "id": "2ysZk_KMXUE"
-        },
-        "start": 15
+        }
       },
       {
         "id": "ser014",
@@ -16185,7 +16141,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "pB4D0TEIFLQ"
         },
-        "start": 15,
         "question": "De quelle série vient ce morceau ?",
         "kind": "la série"
       },
@@ -16216,7 +16171,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "xB6OQZRgl-E"
         },
-        "start": 15,
         "question": "De quelle série vient ce morceau ?",
         "kind": "la série"
       },
@@ -16338,7 +16292,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "cyIhK6IqdZQ"
         },
-        "start": 15,
         "question": "De quelle série vient ce morceau ?",
         "kind": "la série"
       },
@@ -16429,7 +16382,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "q7uTnxYFDSw"
         },
-        "start": 15,
         "question": "De quelle série vient ce morceau ?",
         "kind": "la série"
       },
@@ -16549,7 +16501,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "-1bCbsP1ZoI"
         },
-        "start": 15,
         "question": "De quelle série vient ce morceau ?",
         "kind": "la série"
       },
@@ -16580,7 +16531,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "LBIgXhiOpeQ"
         },
-        "start": 15,
         "question": "De quelle série vient ce morceau ?",
         "kind": "la série"
       },
@@ -16611,7 +16561,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "jNQKHzXP14Y"
         },
-        "start": 15,
         "question": "De quelle série vient ce morceau ?",
         "kind": "la série"
       },
@@ -16673,7 +16622,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "lc8RFPZUkiQ"
         },
-        "start": 15,
         "question": "De quelle série vient ce morceau ?",
         "kind": "la série"
       },
@@ -16735,7 +16683,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "6stIFV34uMc"
         },
-        "start": 15,
         "question": "De quelle série vient ce morceau ?",
         "kind": "la série"
       },
@@ -16766,7 +16713,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "OVoERU5W3Hs"
         },
-        "start": 15,
         "question": "De quelle série vient ce morceau ?",
         "kind": "la série"
       },
@@ -16859,7 +16805,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "uEobMNGI2pU"
         },
-        "start": 15,
         "question": "De quelle série vient ce morceau ?",
         "kind": "la série"
       },
@@ -16950,7 +16895,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "cYgs9tifePY"
         },
-        "start": 15,
         "question": "De quelle série vient ce morceau ?",
         "kind": "la série"
       },
@@ -16981,7 +16925,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "LW-E13joiA8"
         },
-        "start": 15,
         "question": "De quelle série vient ce morceau ?",
         "kind": "la série"
       },
@@ -17041,7 +16984,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "TAAcPoXejVI"
         },
-        "start": 15,
         "question": "De quelle série vient ce morceau ?",
         "kind": "la série"
       },
@@ -17101,7 +17043,6 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "XOAiHsFVvtw"
         },
-        "start": 15,
         "question": "De quelle série vient ce morceau ?",
         "kind": "la série"
       },

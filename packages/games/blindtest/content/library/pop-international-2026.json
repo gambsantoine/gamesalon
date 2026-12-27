@@ -10,502 +10,602 @@
         {
           "titre": "Man I Need",
           "info": {"type": "artiste", "valeur": "Olivia Dean"},
-          "source": {"youtube": "oIv_Y2RPQ_A"}
+          "source": {"youtube": "oIv_Y2RPQ_A"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Dance The Night",
           "info": {"type": "artiste", "valeur": "Dua Lipa"},
-          "source": {"youtube": "BRbLRizJEDs"}
+          "source": {"youtube": "BRbLRizJEDs"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "As It Was",
           "info": {"type": "artiste", "valeur": "Harry Styles"},
-          "source": {"youtube": "H5v3kku4y6Q"}
+          "source": {"youtube": "H5v3kku4y6Q"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Love Yourself",
           "info": {"type": "artiste", "valeur": "Justin Bieber"},
-          "source": {"youtube": "WJUe3mr2gNM"}
+          "source": {"youtube": "WJUe3mr2gNM"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "The Fate of Ophelia",
           "info": {"type": "artiste", "valeur": "Taylor Swift"},
-          "source": {"youtube": "ko70cExuzZM"}
+          "source": {"youtube": "ko70cExuzZM"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "End of Beginning",
           "info": {"type": "artiste", "valeur": "Djo"},
-          "source": {"youtube": "xy3AcmW0lrQ"}
+          "source": {"youtube": "xy3AcmW0lrQ"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Treat You Better",
           "info": {"type": "artiste", "valeur": "Shawn Mendes"},
-          "source": {"youtube": "eiG_DUXD8YQ"}
+          "source": {"youtube": "eiG_DUXD8YQ"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "So Easy (To Fall In Love)",
           "info": {"type": "artiste", "valeur": "Olivia Dean"},
-          "source": {"youtube": "3sur4BmjQt8"}
+          "source": {"youtube": "3sur4BmjQt8"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "BIRDS OF A FEATHER",
           "info": {"type": "artiste", "valeur": "Billie Eilish"},
-          "source": {"youtube": "ZFUANtR97L0"}
+          "source": {"youtube": "ZFUANtR97L0"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "back to friends",
           "info": {"type": "artiste", "valeur": "sombr"},
-          "source": {"youtube": "fOQ_-gZsnYQ"}
+          "source": {"youtube": "fOQ_-gZsnYQ"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Locked out of Heaven",
           "info": {"type": "artiste", "valeur": "Bruno Mars"},
-          "source": {"youtube": "e-fA-gBCkj0"}
+          "source": {"youtube": "e-fA-gBCkj0"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "One Dance",
           "info": {"type": "artiste", "valeur": "Drake & Wizkid"},
-          "source": {"youtube": "FOqKN-ouAUE"}
+          "source": {"youtube": "FOqKN-ouAUE"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Shape of You",
           "info": {"type": "artiste", "valeur": "Ed Sheeran"},
-          "source": {"youtube": "JGwWNGJdvx8"}
+          "source": {"youtube": "JGwWNGJdvx8"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Blinding Lights",
           "info": {"type": "artiste", "valeur": "The Weeknd"},
-          "source": {"youtube": "fHI8X4OXluQ"}
+          "source": {"youtube": "fHI8X4OXluQ"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Counting Stars",
           "info": {"type": "artiste", "valeur": "OneRepublic"},
-          "source": {"youtube": "l6XRz-P1buM"}
+          "source": {"youtube": "l6XRz-P1buM"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "There's Nothing Holdin' Me Back",
           "info": {"type": "artiste", "valeur": "Shawn Mendes"},
-          "source": {"youtube": "A2QT8LW0zKI"}
+          "source": {"youtube": "A2QT8LW0zKI"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "That’s So True",
           "info": {"type": "artiste", "valeur": "Gracie Abrams"},
-          "source": {"youtube": "W_YOJWZIjxo"}
+          "source": {"youtube": "W_YOJWZIjxo"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Let Me Love You",
           "info": {"type": "artiste", "valeur": "DJ Snake & Justin Bieber"},
-          "source": {"youtube": "euCqAq6BRa4"}
+          "source": {"youtube": "euCqAq6BRa4"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Give Me Everything",
           "info": {"type": "artiste", "valeur": "Pitbull & AFROJACK"},
-          "source": {"youtube": "VLGbfEf7o7c"}
+          "source": {"youtube": "VLGbfEf7o7c"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Ordinary",
           "info": {"type": "artiste", "valeur": "Alex Warren"},
-          "source": {"youtube": "u2ah9tWTkmk"}
+          "source": {"youtube": "u2ah9tWTkmk"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Perfect",
           "info": {"type": "artiste", "valeur": "Ed Sheeran"},
-          "source": {"youtube": "CWG-GDfejmY"}
+          "source": {"youtube": "CWG-GDfejmY"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Closer",
           "info": {"type": "artiste", "valeur": "The Chainsmokers & Halsey"},
-          "source": {"youtube": "0zGcUoRlhmw"}
+          "source": {"youtube": "0zGcUoRlhmw"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Timeless",
           "info": {"type": "artiste", "valeur": "The Weeknd & Playboi Carti"},
-          "source": {"youtube": "rVORdn4Xpzk"}
+          "source": {"youtube": "rVORdn4Xpzk"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Love On The Brain",
           "info": {"type": "artiste", "valeur": "Rihanna"},
-          "source": {"youtube": "QMP-o8WXSPM"}
+          "source": {"youtube": "QMP-o8WXSPM"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Die With A Smile",
           "info": {"type": "artiste", "valeur": "Lady Gaga & Bruno Mars"},
-          "source": {"youtube": "kPa7bsKwL-c"}
+          "source": {"youtube": "kPa7bsKwL-c"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Golden",
           "info": {"type": "artiste", "valeur": "HUNTR/X & EJAE"},
-          "source": {"youtube": "81_5M8YRsRc"}
+          "source": {"youtube": "81_5M8YRsRc"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Good Luck, Babe!",
           "info": {"type": "artiste", "valeur": "Chappell Roan"},
-          "source": {"youtube": "U_Lz_MG35hM"}
+          "source": {"youtube": "U_Lz_MG35hM"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Another Love",
           "info": {"type": "artiste", "valeur": "Tom Odell"},
-          "source": {"youtube": "MwpMEbgC7DA"}
+          "source": {"youtube": "MwpMEbgC7DA"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Stressed Out",
           "info": {"type": "artiste", "valeur": "Twenty One Pilots"},
-          "source": {"youtube": "Gc4sY98Jn9I"}
+          "source": {"youtube": "Gc4sY98Jn9I"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Outside",
           "info": {"type": "artiste", "valeur": "Calvin Harris & Ellie Goulding"},
-          "source": {"youtube": "J9NQFACZYEU"}
+          "source": {"youtube": "J9NQFACZYEU"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Save Your Tears",
           "info": {"type": "artiste", "valeur": "The Weeknd"},
-          "source": {"youtube": "u6lihZAcy4s"}
+          "source": {"youtube": "u6lihZAcy4s"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "A Sky Full of Stars",
           "info": {"type": "artiste", "valeur": "Coldplay"},
-          "source": {"youtube": "zp7NtW_hKJI"}
+          "source": {"youtube": "zp7NtW_hKJI"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Something Just Like This",
           "info": {"type": "artiste", "valeur": "The Chainsmokers & Coldplay"},
-          "source": {"youtube": "ERoE5lXt2tw"}
+          "source": {"youtube": "ERoE5lXt2tw"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "All of Me",
           "info": {"type": "artiste", "valeur": "John Legend"},
-          "source": {"youtube": "jYV1dRYitFU"}
+          "source": {"youtube": "jYV1dRYitFU"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Someone You Loved",
           "info": {"type": "artiste", "valeur": "Lewis Capaldi"},
-          "source": {"youtube": "xrcMgO2fgpA"}
+          "source": {"youtube": "xrcMgO2fgpA"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Uptown Funk",
           "info": {"type": "artiste", "valeur": "Mark Ronson & Bruno Mars"},
-          "source": {"youtube": "OPf0YbXqDm0"}
+          "source": {"youtube": "OPf0YbXqDm0"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Wake Me Up",
           "info": {"type": "artiste", "valeur": "Avicii"},
-          "source": {"youtube": "fE96CxPls5A"}
+          "source": {"youtube": "fE96CxPls5A"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Believer",
           "info": {"type": "artiste", "valeur": "Imagine Dragons"},
-          "source": {"youtube": "IhP3J0j9JmY"}
+          "source": {"youtube": "IhP3J0j9JmY"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Rude",
           "info": {"type": "artiste", "valeur": "MAGIC!"},
-          "source": {"youtube": "PIh2xe4jnpk"}
+          "source": {"youtube": "PIh2xe4jnpk"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Beggin'",
           "info": {"type": "artiste", "valeur": "Måneskin"},
-          "source": {"youtube": "Xg72z08aTXY"}
+          "source": {"youtube": "Xg72z08aTXY"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Titanium",
           "info": {"type": "artiste", "valeur": "David Guetta & Sia"},
-          "source": {"youtube": "JRfuAukYTKg"}
+          "source": {"youtube": "JRfuAukYTKg"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "vampire",
           "info": {"type": "artiste", "valeur": "Olivia Rodrigo"},
-          "source": {"youtube": "RXdABv5O4qc"}
+          "source": {"youtube": "RXdABv5O4qc"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Thunder",
           "info": {"type": "artiste", "valeur": "Imagine Dragons"},
-          "source": {"youtube": "4AqjqOqNrjw"}
+          "source": {"youtube": "4AqjqOqNrjw"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Feel So Close",
           "info": {"type": "artiste", "valeur": "Calvin Harris"},
-          "source": {"youtube": "KtqQYPUJk8E"}
+          "source": {"youtube": "KtqQYPUJk8E"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "What Makes You Beautiful",
           "info": {"type": "artiste", "valeur": "One Direction"},
-          "source": {"youtube": "QJO3ROT-A4E"}
+          "source": {"youtube": "QJO3ROT-A4E"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "DJ Got Us Fallin' In Love",
           "info": {"type": "artiste", "valeur": "USHER & Pitbull"},
-          "source": {"youtube": "tV05iSxDd2c"}
+          "source": {"youtube": "tV05iSxDd2c"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "ICONIC BY MISTAKE",
           "info": {"type": "artiste", "valeur": "LE SSERAFIM & ILLIT"},
-          "source": {"youtube": "QY7ISFr-GGc"}
+          "source": {"youtube": "QY7ISFr-GGc"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Heather",
           "info": {"type": "artiste", "valeur": "Conan Gray"},
-          "source": {"youtube": "24u3NoPvgMw"}
+          "source": {"youtube": "24u3NoPvgMw"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Summer",
           "info": {"type": "artiste", "valeur": "Calvin Harris"},
-          "source": {"youtube": "NF_BiW05Rtw"}
+          "source": {"youtube": "NF_BiW05Rtw"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "I'm Good (Blue)",
           "info": {"type": "artiste", "valeur": "David Guetta & Bebe Rexha"},
-          "source": {"youtube": "90RLzVUuXe4"}
+          "source": {"youtube": "90RLzVUuXe4"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "See You Again",
           "info": {"type": "artiste", "valeur": "Wiz Khalifa & Charlie Puth"},
-          "source": {"youtube": "RgKAFK5djSk"}
+          "source": {"youtube": "RgKAFK5djSk"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Fame is a Gun",
           "info": {"type": "artiste", "valeur": "Addison Rae"},
-          "source": {"youtube": "TkwZ2uQu2hE"}
+          "source": {"youtube": "TkwZ2uQu2hE"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "WHERE IS MY HUSBAND!",
           "info": {"type": "artiste", "valeur": "RAYE"},
-          "source": {"youtube": "rK5TyISxZ_M"}
+          "source": {"youtube": "rK5TyISxZ_M"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Watermelon Sugar",
           "info": {"type": "artiste", "valeur": "Harry Styles"},
-          "source": {"youtube": "7-x3uD5z1bQ"}
+          "source": {"youtube": "7-x3uD5z1bQ"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Shallow",
           "info": {"type": "artiste", "valeur": "Lady Gaga & Bradley Cooper"},
-          "source": {"youtube": "bo_efYhYU2A"}
+          "source": {"youtube": "bo_efYhYU2A"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Paradise",
           "info": {"type": "artiste", "valeur": "Coldplay"},
-          "source": {"youtube": "J6ZWlDks0nQ"}
+          "source": {"youtube": "J6ZWlDks0nQ"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Take Me To Church",
           "info": {"type": "artiste", "valeur": "Hozier"},
-          "source": {"youtube": "MYSVMgRr6pw"}
+          "source": {"youtube": "MYSVMgRr6pw"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Call Me Maybe",
           "info": {"type": "artiste", "valeur": "Carly Rae Jepsen"},
-          "source": {"youtube": "fWNaR-rxAic"}
+          "source": {"youtube": "fWNaR-rxAic"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Kiss Me More",
           "info": {"type": "artiste", "valeur": "Doja Cat & SZA"},
-          "source": {"youtube": "Ejz6DXd4ZOc"}
+          "source": {"youtube": "Ejz6DXd4ZOc"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Havana",
           "info": {"type": "artiste", "valeur": "Camila Cabello & Young Thug"},
-          "source": {"youtube": "HCjNJDNzw8Y"}
+          "source": {"youtube": "HCjNJDNzw8Y"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Hymn for the Weekend",
           "info": {"type": "artiste", "valeur": "Coldplay"},
-          "source": {"youtube": "YykjpeuMNEk"}
+          "source": {"youtube": "YykjpeuMNEk"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Locked Away",
           "info": {"type": "artiste", "valeur": "R. City & Adam Levine"},
-          "source": {"youtube": "YQY9BZBrZds"}
+          "source": {"youtube": "YQY9BZBrZds"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Set Fire to the Rain",
           "info": {"type": "artiste", "valeur": "Adele"},
-          "source": {"youtube": "a2giXO6eyuI"}
+          "source": {"youtube": "a2giXO6eyuI"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "APT.",
           "info": {"type": "artiste", "valeur": "ROSÉ & Bruno Mars"},
-          "source": {"youtube": "ekr2nIex040"}
+          "source": {"youtube": "ekr2nIex040"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Wrecking Ball",
           "info": {"type": "artiste", "valeur": "Miley Cyrus"},
-          "source": {"youtube": "My2FRPA3Gf8"}
+          "source": {"youtube": "My2FRPA3Gf8"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "I Took A Pill In Ibiza",
           "info": {"type": "artiste", "valeur": "Mike Posner & Seeb"},
-          "source": {"youtube": "7eIp1XonfsQ"}
+          "source": {"youtube": "7eIp1XonfsQ"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Side To Side",
           "info": {"type": "artiste", "valeur": "Ariana Grande & Nicki Minaj"},
-          "source": {"youtube": "h0JrKnBE3nI"}
+          "source": {"youtube": "h0JrKnBE3nI"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Someone Like You",
           "info": {"type": "artiste", "valeur": "Adele"},
-          "source": {"youtube": "22c3_LoIfZQ"}
+          "source": {"youtube": "22c3_LoIfZQ"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Beautiful Things",
           "info": {"type": "artiste", "valeur": "Benson Boone"},
-          "source": {"youtube": "Oa_RSwwpPaA"}
+          "source": {"youtube": "Oa_RSwwpPaA"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Die On This Hill",
           "info": {"type": "artiste", "valeur": "SIENNA SPIRO"},
-          "source": {"youtube": "otzXtiodkEE"}
+          "source": {"youtube": "otzXtiodkEE"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Levitating",
           "info": {"type": "artiste", "valeur": "Dua Lipa & DaBaby"},
-          "source": {"youtube": "N000qglmmY0"}
+          "source": {"youtube": "N000qglmmY0"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Moves Like Jagger",
           "info": {"type": "artiste", "valeur": "Maroon 5 & Christina Aguilera"},
-          "source": {"youtube": "suRsxpoAc5w"}
+          "source": {"youtube": "suRsxpoAc5w"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "We Are Young",
           "info": {"type": "artiste", "valeur": "fun. & Janelle Monáe"},
-          "source": {"youtube": "Sv6dMFF_yts"}
+          "source": {"youtube": "Sv6dMFF_yts"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Shivers",
           "info": {"type": "artiste", "valeur": "Ed Sheeran"},
-          "source": {"youtube": "TQGkZ5oGmuw"}
+          "source": {"youtube": "TQGkZ5oGmuw"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Cheerleader",
           "info": {"type": "artiste", "valeur": "OMI & felix jaehn"},
-          "source": {"youtube": "P82bHxqG1FA"}
+          "source": {"youtube": "P82bHxqG1FA"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Levels",
           "info": {"type": "artiste", "valeur": "Avicii"},
-          "source": {"youtube": "_ovdm2yX4MA"}
+          "source": {"youtube": "_ovdm2yX4MA"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Don't Start Now",
           "info": {"type": "artiste", "valeur": "Dua Lipa"},
-          "source": {"youtube": "oygrmJFKYZY"}
+          "source": {"youtube": "oygrmJFKYZY"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Carry You Home",
           "info": {"type": "artiste", "valeur": "Alex Warren"},
-          "source": {"youtube": "LD24ridA9Zs"}
+          "source": {"youtube": "LD24ridA9Zs"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Water",
           "info": {"type": "artiste", "valeur": "Tyla"},
-          "source": {"youtube": "wlmUnWLaeog"}
+          "source": {"youtube": "wlmUnWLaeog"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "I Feel It Coming",
           "info": {"type": "artiste", "valeur": "The Weeknd & Daft Punk"},
-          "source": {"youtube": "iIWoYaJRryw"}
+          "source": {"youtube": "iIWoYaJRryw"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Just the Way You Are",
           "info": {"type": "artiste", "valeur": "Bruno Mars"},
-          "source": {"youtube": "LjhCEhWiKXk"}
+          "source": {"youtube": "LjhCEhWiKXk"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "In the Name of Love",
           "info": {"type": "artiste", "valeur": "Martin Garrix & Bebe Rexha"},
-          "source": {"youtube": "RnBT9uUYb1w"}
+          "source": {"youtube": "RnBT9uUYb1w"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Chandelier",
           "info": {"type": "artiste", "valeur": "Sia"},
-          "source": {"youtube": "bZ0ZMLQSAWU"}
+          "source": {"youtube": "bZ0ZMLQSAWU"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Peaches",
           "info": {"type": "artiste", "valeur": "Justin Bieber & Daniel Caesar"},
-          "source": {"youtube": "tQ0yjYUFKAE"}
+          "source": {"youtube": "tQ0yjYUFKAE"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Bad Habits",
           "info": {"type": "artiste", "valeur": "Ed Sheeran"},
-          "source": {"youtube": "orJSJGHjBLI"}
+          "source": {"youtube": "orJSJGHjBLI"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "The Lazy Song",
           "info": {"type": "artiste", "valeur": "Bruno Mars"},
-          "source": {"youtube": "fLexgOxsZu0"}
+          "source": {"youtube": "fLexgOxsZu0"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Espresso",
           "info": {"type": "artiste", "valeur": "Sabrina Carpenter"},
-          "source": {"youtube": "51zjlMhdSTE"}
+          "source": {"youtube": "51zjlMhdSTE"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Feel It Still",
           "info": {"type": "artiste", "valeur": "Portugal. The Man"},
-          "source": {"youtube": "pBkHHoOIIn8"}
+          "source": {"youtube": "pBkHHoOIIn8"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Good Feeling",
           "info": {"type": "artiste", "valeur": "Flo Rida"},
-          "source": {"youtube": "3OnnDqH6Wj8"}
+          "source": {"youtube": "3OnnDqH6Wj8"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "bad guy",
           "info": {"type": "artiste", "valeur": "Billie Eilish"},
-          "source": {"youtube": "YD4utuFiexw"}
+          "source": {"youtube": "YD4utuFiexw"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Get Lucky",
           "info": {"type": "artiste", "valeur": "Daft Punk & Pharrell Williams"},
-          "source": {"youtube": "5NV6Rdv1a3I"}
+          "source": {"youtube": "5NV6Rdv1a3I"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Roar",
           "info": {"type": "artiste", "valeur": "Katy Perry"},
-          "source": {"youtube": "zoJAcgmOS4Q"}
+          "source": {"youtube": "zoJAcgmOS4Q"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Move",
           "info": {"type": "artiste", "valeur": "Adam Port & Stryv"},
-          "source": {"youtube": "si6Ox8IuZeU"}
+          "source": {"youtube": "si6Ox8IuZeU"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Little Talks",
           "info": {"type": "artiste", "valeur": "Of Monsters and Men"},
-          "source": {"youtube": "ghb6eDopW8I"}
+          "source": {"youtube": "ghb6eDopW8I"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Starships",
           "info": {"type": "artiste", "valeur": "Nicki Minaj"},
-          "source": {"youtube": "xAFXISkSz-o"}
+          "source": {"youtube": "xAFXISkSz-o"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "STAY",
           "info": {"type": "artiste", "valeur": "The Kid LAROI & Justin Bieber"},
-          "source": {"youtube": "rkYlZnIbe2E"}
+          "source": {"youtube": "rkYlZnIbe2E"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Am I Wrong",
           "info": {"type": "artiste", "valeur": "Nico & Vinz"},
-          "source": {"youtube": "KnMh_ryGVC4"}
+          "source": {"youtube": "KnMh_ryGVC4"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Riptide",
           "info": {"type": "artiste", "valeur": "Vance Joy"},
-          "source": {"youtube": "TL_oroU9eN8"}
+          "source": {"youtube": "TL_oroU9eN8"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Hey Brother",
           "info": {"type": "artiste", "valeur": "Avicii"},
-          "source": {"youtube": "6Cp6mKbRTQY"}
+          "source": {"youtube": "6Cp6mKbRTQY"},
+          "ecoute": {"debut": 15}
         },
         {
           "titre": "Whistle",
           "info": {"type": "artiste", "valeur": "Flo Rida"},
-          "source": {"youtube": "tUEqnzSvCr4"}
+          "source": {"youtube": "tUEqnzSvCr4"},
+          "ecoute": {"debut": 15}
         }
       ]
     }
