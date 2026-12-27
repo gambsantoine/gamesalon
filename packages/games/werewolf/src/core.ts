@@ -6,7 +6,7 @@ import {
   aliveIds, CHAT_GAP_MS, CHAT_KEEP, CHAT_MAX, CHAT_PER_NIGHT, DAWN_MS, DEAL_MS, EARLY_MIN, EARLY_SPAN, freshNight, isAlive, PACE, QUICK, REVEAL_MS,
   type Line, type Winner, type WwState,
 } from "./state.js";
-import { NIGHT_STEPS, type ChatChannel, type NightStep, type WwLogEntry, type WwOptions } from "./types.js";
+import { NIGHT_STEPS, REASON_MAX, VOTE_REASONS, type ChatChannel, type NightStep, type WwLogEntry, type WwOptions } from "./types.js";
 
 const timerId = (seq: number) => `s${seq}`;
 const pick = <T>(list: T[], ctx: Ctx): T => list[Math.min(list.length - 1, Math.floor(ctx.random() * list.length))]!;
@@ -23,7 +23,7 @@ function shuffle<T>(list: T[], random: () => number): T[] {
 // ── Journal, narration, phases ───────────────────────────────────────────────
 function log(d: WwState, kind: WwLogEntry["kind"], key: string, args?: Record<string, string>): void {
   d.log.push({ id: ++d.logId, key, ...(args ? { args } : {}), kind });
-  if (d.log.length > 80) d.log.shift();
+  if (d.log.length > 150) d.log.shift();
 }
 function say(d: WwState, key: string, args?: Record<string, string>): void {
   d.narration = { n: (d.narration?.n ?? 0) + 1, key, ...(args ? { args } : {}) };
@@ -50,7 +50,7 @@ export function newState(config: unknown, players: Player[], ctx: Ctx): WwState 
   const d: WwState = {
     options, players: ids, roles: Object.fromEntries(ids.map((p, i) => [p, shuffled[i]!])), dead: [], mayor: null, lovers: null,
     phase: "deal", day: 0, idx: -1, seq: 0, startedAt: ctx.now, endsAt: 0, due: 0, minAt: 0, night: freshNight(), guardLast: null,
-    potions: {}, infos: {}, ready: [], votes: {}, candidates: [], powers: [], then: "day",
+    potions: {}, infos: {}, ready: [], votes: {}, lastVotes: {}, candidates: [], powers: [], then: "day",
     chats: { wolves: [], lovers: [], dead: [] }, chatId: 0, chatAt: {}, chatCount: {},
     alias: Object.fromEntries(shuffle(ids, ctx.random).map((p, i) => [p, `anon${i + 1}`])),
     log: [], logId: 0, narration: null, winner: null, finished: false,
@@ -208,6 +208,7 @@ function closeVote(d: WwState, ctx: Ctx): void {
   }
   enter(d, ctx, "reveal", REVEAL_MS);
   d.then = "night";
+  d.lastVotes = d.votes;
   d.votes = {};
   if (chosen) {
     log(d, "vote", "ww.log.voteResult", { player: chosen, votes: String(max), ...(d.options.revealDead ? { role: d.roles[chosen]! } : {}) });
@@ -241,9 +242,9 @@ function finish(d: WwState, ctx: Ctx, winner: Winner | null): void {
 }
 
 // ── Chat ─────────────────────────────────────────────────────────────────────
-export function cleanChat(raw: unknown): string | null {
+export function cleanChat(raw: unknown, max = CHAT_MAX): string | null {
   if (typeof raw !== "string") return null;
-  const t = raw.replace(/[\u0000-\u001f\u007f]/g, " ").replace(/\s+/g, " ").trim().slice(0, CHAT_MAX).trim();
+  const t = raw.replace(/[\u0000-\u001f\u007f]/g, " ").replace(/\s+/g, " ").trim().slice(0, max).trim();
   return t || null;
 }
 
@@ -276,6 +277,34 @@ function advance(d: WwState, ctx: Ctx): void {
     case "vote": return closeVote(d, ctx);
     case "power": return resolvePower(d, ctx, null);
   }
+}
+
+/** Raison d'un vote : identifiant rapide (clé `ww.reason.*`) ou texte libre nettoyé. */
+function parseReason(raw: unknown): Record<string, string> | null {
+  if (typeof raw === "string" && (VOTE_REASONS as readonly string[]).includes(raw)) return { reasonKey: `ww.reason.${raw}` };
+  const text = cleanChat(raw, REASON_MAX);
+  return text ? { reason: text } : null;
+}
+
+/**
+ * Vote du jour, public : changeable ou retirable (`target: null`) tant qu'il est ouvert.
+ * La raison est obligatoire quand personne d'autre ne vote déjà pour cette cible ; le journal annonce chaque geste.
+ */
+function dayVote(d: WwState, ctx: Ctx, pid: string, t: unknown, rawReason: unknown): boolean {
+  const prev = d.votes[pid];
+  if (t === null) {
+    if (prev === undefined) return false;
+    delete d.votes[pid];
+    log(d, "vote", "ww.log.voteWithdraw", { voter: pid, target: prev });
+    return true;
+  }
+  if (typeof t !== "string" || t === pid || t === prev || !isAlive(d, t)) return false;
+  const reason = parseReason(rawReason);
+  if (!reason && !Object.entries(d.votes).some(([v, x]) => x === t && v !== pid)) return false;
+  d.votes[pid] = t;
+  log(d, "vote", prev === undefined ? "ww.log.vote" : "ww.log.voteChange", { voter: pid, target: t, ...(prev === undefined ? {} : { from: prev }), ...reason });
+  if (Object.keys(d.votes).length >= aliveIds(d).length) closeVote(d, ctx);
+  return true;
 }
 
 /** Applique un événement joueur sur le brouillon `d` ; false = rejeté. */
@@ -311,17 +340,16 @@ function playerEvent(d: WwState, ctx: Ctx, pid: string, name: string, data: Reco
       return true;
     case "vote": {
       const t = data?.target;
-      if (!alive || typeof t !== "string" || d.votes[pid] !== undefined) return false;
+      if (!alive) return false;
+      if (d.phase === "vote") return dayVote(d, ctx, pid, t, data?.reason);
+      if (typeof t !== "string" || d.votes[pid] !== undefined) return false;
       if (d.phase === "mayor") {
         if (!d.candidates.includes(t)) return false;
         d.votes[pid] = t;
         if (Object.keys(d.votes).length >= aliveIds(d).length) closeMayor(d, ctx);
         return true;
       }
-      if (d.phase !== "vote" || t === pid || !isAlive(d, t)) return false;
-      d.votes[pid] = t;
-      if (Object.keys(d.votes).length >= aliveIds(d).length) closeVote(d, ctx);
-      return true;
+      return false;
     }
     case "chat": return chat(d, ctx, pid, data?.channel, cleanChat(data?.text));
     case "quick": return chat(d, ctx, pid, data?.channel, typeof data?.id === "string" && QUICK.includes(data.id) ? data.id : null);

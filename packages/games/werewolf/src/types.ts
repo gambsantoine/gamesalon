@@ -37,6 +37,11 @@ export interface WwOptions {
 }
 
 // ── Phases ───────────────────────────────────────────────────────────────────
+/** Raisons rapides d'un vote du jour (clés de texte `ww.reason.<id>`). */
+export const VOTE_REASONS = ["silent", "accused", "flip", "suspect", "feeling"] as const;
+export type VoteReason = (typeof VOTE_REASONS)[number];
+export const REASON_MAX = 60;
+
 export type WwPhase = "deal" | "night" | "dawn" | "mayor" | "day" | "vote" | "reveal" | "power" | "done";
 
 /** Étapes de la nuit, dans l'ordre. Toutes durent le même temps (anti-fuite), même sans joueur du rôle. */
@@ -81,6 +86,8 @@ export interface WwPublic {
   composition: Partial<Record<RoleId, number>>;
   remaining: Partial<Record<RoleId, number>>;
   /** Progression : `deal` = cartes vues, `vote`/`mayor` = votes reçus. */
+  /** Vote du jour PUBLIC (vote, révélation) : cible → votants. L'élection du Maire reste secrète. */
+  votes?: Record<string, string[]>;
   progress: { done: number; total: number } | null;
   candidates?: string[];
   options: Pick<WwOptions, "revealDead" | "voice" | "music" | "pace">;
@@ -117,7 +124,7 @@ export interface WwMe {
   chats: { wolves?: WwChat; lovers?: WwChat; dead?: WwChat };
   /** Loups vivants, étape des loups : cible actuelle de chaque loup (marques de cible dans le chat). */
   wolfTargets?: Record<string, string>;
-  /** Loup Bavard : mot ; Loup Lettré : lettre interdite ; l'hôte confirme. */
+  /** Loup Bavard : mot ; Loup Lettré : lettre interdite ; un AUTRE loup (vivant ou mort) confirme, jamais l'hôte. */
   word?: { text: string; kind: "say" | "avoid" };
   /** Mentaliste : indice reçu 30 s avant la fin du vote. */
   hint?: "good" | "bad";
@@ -127,6 +134,7 @@ export interface WwMe {
 export interface WwView extends WwPublic { me?: WwMe }
 
 // ── Événements (client → moteur) ─────────────────────────────────────────────
-// joueur : ready · act {id, targets?: string[], choice?: string} · chat {channel, text} · quick {channel, id} · vote {target} · run (candidat Maire)
-// hôte   : skip · end · confirmWord {playerId}
+// joueur : ready · act {id, targets?: string[], choice?: string} · chat {channel, text} · quick {channel, id} · vote {target: string | null, reason?: VoteReason | string} (jour : changeable, null = retirer ; raison obligatoire si nul autre ne vote pour cette cible ; Maire : target seul) · run (candidat Maire)
+// hôte   : skip · end
+// joueur (loup, autre que le Bavard/Lettré) : confirmWord {playerId}
 export type ChatChannel = "wolves" | "lovers" | "dead";

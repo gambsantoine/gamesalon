@@ -1,4 +1,6 @@
 /** Joueurs fictifs pour tester seul (SALON_DEV_TOOLS). Un bot lit sa propre vue, comme un vrai joueur, et rend un coup au hasard. */
+import { VOTE_REASONS } from "@salon/game-werewolf";
+
 export interface BotMove { name: string; data?: unknown }
 
 export const BOT_NAMES = ["Bot Ada", "Bot Bob", "Bot Cléo", "Bot Dan", "Bot Eva", "Bot Fred", "Bot Gina", "Bot Hugo", "Bot Iris", "Bot Jo", "Bot Kim", "Bot Léo"];
@@ -58,7 +60,7 @@ export function botMove(gameId: string, v: V, me: string, rnd: () => number = Ma
           const c = others(p.candidates);
           return { name: "act", data: { id: p.id, targets: c.length && rnd() < 0.8 ? [pick(c, rnd)] : [] } };
         }
-        case "vote": return p.candidates.length ? { name: "vote", data: { target: pick(p.candidates as string[], rnd) } } : null;
+        case "vote": return p.candidates.length && !p.revote ? { name: "vote", data: { target: pick(p.candidates as string[], rnd), reason: pick([...VOTE_REASONS], rnd) } } : null;
         case "mayor":
           if (!p.running && rnd() < 0.3) return { name: "run" };
           return p.candidates.length ? { name: "vote", data: { target: pick(p.candidates as string[], rnd) } } : null;

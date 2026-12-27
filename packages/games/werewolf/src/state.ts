@@ -58,6 +58,8 @@ export interface WwState {
   ready: string[];
   /** Jamais envoyé : votant → cible (vote du jour ou du Maire). */
   votes: Record<string, string>;
+  /** Dernier vote du jour, gardé pour l'affichage public pendant la révélation. */
+  lastVotes: Record<string, string>;
   candidates: string[];
   powers: Power[];
   then: "day" | "night";

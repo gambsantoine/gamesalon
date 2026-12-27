@@ -7,7 +7,7 @@ import type { RoleId, WwView } from "./types.js";
 // CAST : p0 loup · p1 voyante · p2 sorcière · p3 chasseur · p4 garde · p5 Cupidon · p6 Petite Fille · p7 Chaperon Rouge · p8 villageois
 const ids = CAST.map((_, i) => `p${i}`);
 const keys = (v: unknown): string[] => (v && typeof v === "object" ? Object.entries(v).flatMap(([k, x]) => [k, ...keys(x)]) : []);
-const SECRET_KEYS = ["me", "roles", "votes", "wolfVotes", "night", "potions", "infos", "lovers", "chats", "alias", "attacks", "saves", "wolfTargets", "prompt", "wake"];
+const SECRET_KEYS = ["me", "roles", "wolfVotes", "night", "potions", "infos", "lovers", "chats", "alias", "attacks", "saves", "wolfTargets", "prompt", "wake"];
 
 describe("Loup-Garou : anti-fuite des vues", () => {
   it("télé, hôte sans carte et spectateur : vue publique, aucun champ secret, aucun rôle de vivant", () => {
@@ -72,15 +72,28 @@ describe("Loup-Garou : anti-fuite des vues", () => {
     expect(JSON.parse(shape[0]!)).toMatchObject({ prompt: null, wake: null }); // le loup n'a que son chat en plus
   });
 
-  it("vote : la télé ne voit que le nombre de voix, jamais les votes ni les votants", () => {
+  it("vote du jour : public (votants sous chaque cible) mais rien de secret ne s'y ajoute", () => {
     let s = toPhase(night(make(CAST)), "vote");
-    s = as(as(s, "p1", "vote", { target: "p0" }), "p2", "vote", { target: "p0" });
+    s = as(as(s, "p1", "vote", { target: "p0", reason: "suspect" }), "p2", "vote", { target: "p0" });
+    expect(tv(s).votes).toEqual({ p0: ["p1", "p2"] });
     expect(tv(s).progress).toEqual({ done: 2, total: 9 });
-    expect(JSON.stringify(tv(s))).not.toMatch(/"target"|votes/);
+    expect(pv(s, "p3").votes).toEqual({ p0: ["p1", "p2"] }); // tout le monde voit la même chose
     expect(pv(s, "p1").me!.iVoted).toBe(true);
-    expect(pv(s, "p1").me!.prompt).toBeNull();
+    expect(pv(s, "p1").me!.prompt).toMatchObject({ kind: "vote", revote: true }); // il peut encore changer
     expect(pv(s, "p3").me!.prompt).toMatchObject({ kind: "vote" });
-    expect(JSON.stringify(pv(s, "p3"))).not.toContain('"p0":'); // pas de carte des votes chez les autres
+    const shown = JSON.stringify(tv(s));
+    for (const secret of ["wolf", "seer", "potions", "wolfVotes", "lovers"]) expect(shown.replace(/"composition":\{[^}]*\}/, "").replace(/"remaining":\{[^}]*\}/, "")).not.toContain(`"${secret}`);
+    expect(keys(tv(s)).filter((k) => SECRET_KEYS.includes(k))).toEqual([]);
+  });
+
+  it("le vote nocturne des loups reste secret ; l'élection du Maire aussi", () => {
+    let s = toStep(start(make(CAST)), "wolves");
+    s = as(s, "p0", "act", { id: "wolves", targets: ["p8"] });
+    expect(tv(s).votes).toBeUndefined();
+    expect(JSON.stringify(pv(s, "p1"))).not.toContain("wolfTargets");
+    const m = toPhase(night(toPhase(night(make(CAST)), "night")), "mayor");
+    const voted = as(as(m, "p1", "run"), "p2", "vote", { target: "p1" });
+    expect(tv(voted).votes).toBeUndefined();
   });
 
   it("un mort ne voit rien de secret sur les vivants : ni infos, ni indicatifs, ni action", () => {

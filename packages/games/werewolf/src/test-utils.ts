@@ -44,7 +44,7 @@ export const tv = (s: WwState) => g.view(s, "display") as WwView;
 export const wolvesKill = (t: string) => (s: WwState) => as(s, "p0", "act", { id: "wolves", targets: [t] });
 export const log = (s: WwState, key: string) => tv(s).log.filter((l) => l.key === key);
 export const dead = (s: WwState) => s.dead;
-export const vote = (s: WwState, who: string[], target: string) => who.reduce((x, p) => as(x, p, "vote", { target }), s);
+export const vote = (s: WwState, who: string[], target: string) => who.reduce((x, p) => as(x, p, "vote", { target, reason: "suspect" }), s);
 
 export const CAST: RoleId[] = ["wolf", "seer", "witch", "hunter", "guard", "cupid", "little-girl", "red-hood", "villager"]; // p0..p8
 

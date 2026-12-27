@@ -65,27 +65,30 @@ Village : plus aucun loup (ni solitaire). Loups : plus aucun non-loup. Amoureux 
 
 ## Anti-fuite
 - **Durée des étapes** : chaque étape de nuit dure `PACE.step` pour tous (`endsAt` public identique), le rôle existe, est mort ou n'a plus de potion. Elle peut finir plus tôt **seulement** si tous ses acteurs ont joué, et jamais avant `minAt`, tiré au sort (25 à 45 % de la durée) **à chaque étape, acteur ou non** : une étape sans acteur finit à `minAt`, exactement comme une étape jouée vite. Reste visible : une étape qui va jusqu'au bout a un acteur lent (accepté ; les durées longues le rendent peu parlant).
-- **Vue publique** (télé, hôte sans carte, spectateur) : phase, étape (identique pour tous), sièges, journal, narration, composition de départ, rôles restants (**figés si `revealDead` est faux**), progression (nombre de voix, jamais les votants). Aucun rôle de vivant, aucune action de nuit, aucun vote.
+- **Vue publique** (télé, hôte sans carte, spectateur) : phase, étape (identique pour tous), sièges, journal, narration, composition de départ, rôles restants (**figés si `revealDead` est faux**), progression, et les votants du jour (publics par règle). Aucun rôle de vivant, aucune action de nuit.
 - **Vue joueur** = vue publique + `me` : sa carte ; `prompt` et `wake` seulement à son étape (un seul joueur par étape) ; `info` privées ; `marks` (loups pour les loups, amoureux pour eux et Cupidon) ; chats : loups (loups vivants et morts, la nuit ; Petite Fille anonymisée à l'étape des loups), amoureux (la nuit), morts (les morts). Les cibles des loups (`wolfTargets`) ne vont qu'aux loups vivants à leur étape.
 - **Mort** : plus aucune info ni indicatif ni action ; seulement le chat des morts (+ chat et compagnons des loups pour un loup mort).
 - Le journal n'a jamais d'action secrète (qui a protégé, vu, soigné…).
+
+## Vote du jour (public, avec raison)
+Le vote du jour n'est **pas** secret : `WwPublic.votes` (cible → votants) est visible de tous pendant le vote et la révélation, et le journal annonce chaque vote, changement et retrait. Chacun peut changer ou retirer sa voix tant que le vote est ouvert (le scrutin se ferme quand tous les vivants ont une voix, ou au minuteur, ou par `skip`). **Raison obligatoire** si nul autre ne vote déjà pour la cible (sinon facultative) : un identifiant rapide de `VOTE_REASONS` (`silent|accused|flip|suspect|feeling`, texte `ww.reason.<id>`, annoncé en `reasonKey`) ou un texte libre nettoyé de 60 caractères (`reason`) ; un vote sans raison obligatoire est ignoré. Inchangés et secrets : vote nocturne des loups (marques de cible aux loups seuls) et élection du Maire.
 
 ## Chats (`chat {channel, text}`, `quick {channel, id}`)
 Canaux `wolves` (loups vivants, à leur étape), `lovers` (amoureux vivants, la nuit), `dead` (morts). Texte nettoyé (contrôles et espaces réduits, **80 caractères** max), **1 message / 1,5 s** et **60 par nuit** par joueur, 100 lignes gardées. Messages rapides : `ww.quick.agree|disagree|hurry|silent|unsure` (la ligne contient la clé). Les chats loups et amoureux sont vidés à chaque nuit.
 
 ## Événements
-Joueur : `ready` · `act {id, targets?, choice?}` (`id` = étape de nuit : `cupid|guard|seer|wolves|witch`, ou pouvoir : `hunter|mayor-successor` ; `targets: []` = passer quand c'est optionnel ; Sorcière : `choice: "life"|"death"|"none"` + `targets:[cible]` pour la mort) · `run` (candidat Maire) · `vote {target}` (jour : un vivant autre que soi ; Maire : un candidat ; un seul vote, définitif) · `chat {channel,text}` · `quick {channel,id}`.
+Joueur : `ready` · `act {id, targets?, choice?}` (`id` = étape de nuit : `cupid|guard|seer|wolves|witch`, ou pouvoir : `hunter|mayor-successor` ; `targets: []` = passer quand c'est optionnel ; Sorcière : `choice: "life"|"death"|"none"` + `targets:[cible]` pour la mort) · `run` (candidat Maire) · `vote {target, reason?}` (jour : un vivant autre que soi, **public**, changeable, `target: null` = retirer, voir « Vote du jour » ; Maire : `vote {target}` un candidat, secret, un seul vote, définitif) · `chat {channel,text}` · `quick {channel,id}`.
 Hôte : `skip` · `end`. Minuteur : `s<seq>`. Tout événement invalide renvoie le même état (rien ne change).
-Journal (clés `ww.log.*`) : `night{n}` `dawn{n}` `noDeath` `death{player,cause,role?}` (cause : `wolves|poison|vote|hunter|grief`) `lovers{a,b}` `chattySeer{role}` `hunterDies{player}` `hunterShoots{player}` `mayorDies{player}` `mayorElection` `mayor{player}` `noMayor` `day{n}` `voteResult{player,votes,role?}` `voteTie` `voteNone` `end{camp}`. Narration (`ww.say.*`) : `deal` `night` `wake.<étape>` `dawn` `day` `mayor` `vote` `hunter` `mayorSuccessor` `end.<camp>`. Info privées : `ww.info.seer{player,role}` `ww.info.aura{player,aura}` `ww.info.lover{player}` `ww.info.cupid{a,b}`.
+Journal (clés `ww.log.*`) : `night{n}` `dawn{n}` `noDeath` `death{player,cause,role?}` (cause : `wolves|poison|vote|hunter|grief`) `lovers{a,b}` `chattySeer{role}` `hunterDies{player}` `hunterShoots{player}` `mayorDies{player}` `mayorElection` `mayor{player}` `noMayor` `day{n}` `vote{voter,target,reason|reasonKey}` `voteChange{voter,target,from,reason|reasonKey}` `voteWithdraw{voter,target}` `voteResult{player,votes,role?}` `voteTie` `voteNone` `end{camp}`. Narration (`ww.say.*`) : `deal` `night` `wake.<étape>` `dawn` `day` `mayor` `vote` `hunter` `mayorSuccessor` `end.<camp>`. Info privées : `ww.info.seer{player,role}` `ww.info.aura{player,aura}` `ww.info.lover{player}` `ww.info.cupid{a,b}`.
 
 ## Extension du contrat
-`WwMe.wolfTargets?: Record<string,string>` (cible de chaque loup, marques de cible du chat) : seul ajout à `types.ts`.
+`WwMe.wolfTargets?: Record<string,string>` (cible de chaque loup, marques de cible du chat) ; `WwPublic.votes`, `VOTE_REASONS`, `REASON_MAX`.
 
 ## Bots
 `apps/server/src/bots.ts` : prêt, cibles, potions, pouvoirs, vote, candidature au Maire, messages rapides des loups. `bots.test.ts` joue 8 bots jusqu'à `done` sur 5 graines.
 
 ## Reste à faire
 - **Lot B** : Loup Noir (infection), Mentaliste, Nécromancien, Fossoyeur, Dictateur, Pyromancien, Héritier / Pillard, Chaperon Loup.
-- **Lot C** : Loup Bavard / Lettré (mot confirmé par l'hôte, `confirmWord`), Loup Blanc, Mercenaire, Nain Tracassin, Rat Malade.
+- **Lot C** : Loup Bavard / Lettré (mot confirmé par **un autre loup** (jamais par l'hôte, qui apprendrait l'identité d'un loup), événement joueur `confirmWord {playerId}` ; les loups morts peuvent confirmer ; seul dans la meute, le Bavard n'a pas de mot), Loup Blanc, Mercenaire, Nain Tracassin, Rat Malade.
 - `WwSeat.away` (joueur hors ligne) : le moteur ne connaît pas la présence, à renseigner côté serveur/vue.
 - Écrans télé et téléphones, voix, musique, assistant de composition, lobby (hors périmètre moteur).

@@ -5,7 +5,7 @@ import { roleDef } from "./roles/index.js";
 import { aliveIds, isAlive, QUICK, type WwState } from "./state.js";
 import type { RoleId, WwChat, WwMe, WwPrompt, WwPublic, WwSeat, WwView } from "./types.js";
 
-/** Vue publique : télé, hôte sans carte, base de toutes les vues. Aucun secret (rôles des vivants, votes, actions de nuit). */
+/** Vue publique : télé, hôte sans carte, base de toutes les vues. Aucun secret (rôles des vivants, actions de nuit) ; le vote du jour y est public. */
 export function publicView(s: WwState): WwPublic {
   const over = s.phase === "done";
   const showDead = s.options.revealDead || over;
@@ -17,10 +17,13 @@ export function publicView(s: WwState): WwPublic {
   const remaining = { ...s.options.composition };
   if (showDead) for (const p of s.dead) remaining[s.roles[p]!] = (remaining[s.roles[p]!] ?? 1) - 1;
   const voting = s.phase === "vote" || s.phase === "mayor";
+  const dayVotes = s.phase === "vote" ? s.votes : s.phase === "reveal" || (s.phase === "power" && s.then === "night") ? s.lastVotes : null;
+  let votes: Record<string, string[]> | undefined;
+  if (dayVotes) { votes = {}; for (const [v, t] of Object.entries(dayVotes)) (votes[t] ??= []).push(v); }
   const { revealDead, pace, voice, music } = s.options;
   return {
     phase: s.phase, day: s.day, step: curStep(s), startedAt: s.startedAt, endsAt: s.endsAt, seats, log: s.log, narration: s.narration,
-    composition: s.options.composition, remaining,
+    composition: s.options.composition, remaining, ...(votes ? { votes } : {}),
     progress: s.phase === "deal" ? { done: s.ready.length, total: s.players.length } : voting ? { done: Object.keys(s.votes).length, total: aliveIds(s).length } : null,
     ...(s.phase === "mayor" ? { candidates: s.candidates } : {}),
     options: { revealDead, pace, voice, music },
@@ -38,7 +41,7 @@ function promptOf(s: WwState, pid: string): WwPrompt | null {
       return alive && def?.prompt && def.step === curStep(s) && waiting && (def.canAct?.(s, pid) ?? true) ? def.prompt(s, pid) : null;
     }
     case "mayor": return alive && s.votes[pid] === undefined ? { kind: "mayor", candidates: s.candidates, running: s.candidates.includes(pid) } : null;
-    case "vote": return alive && s.votes[pid] === undefined ? { kind: "vote", candidates: aliveIds(s).filter((p) => p !== pid) } : null;
+    case "vote": return alive ? { kind: "vote", candidates: aliveIds(s).filter((p) => p !== pid), ...(s.votes[pid] !== undefined ? { revote: true } : {}) } : null;
     case "power": return s.powers[0]?.who === pid ? { kind: "power", id: s.powers[0].id, candidates: aliveIds(s) } : null;
     default: return null;
   }

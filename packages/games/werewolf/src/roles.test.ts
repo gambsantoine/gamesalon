@@ -225,7 +225,7 @@ describe("Loup-Garou : Chasseur", () => {
     expect(s.phase).toBe("day");
     s = toPhase(night(make(CAST)), "vote");
     s = vote(s, ["p0", "p1", "p2", "p4", "p5", "p6", "p7", "p8"], "p3");
-    s = as(s, "p3", "vote", { target: "p0" });
+    s = as(s, "p3", "vote", { target: "p0", reason: "suspect" });
     expect(s.phase).toBe("reveal");
     s = toPhase(s, "power");
     expect(s.powers).toEqual([{ id: "hunter", who: "p3" }]);
@@ -271,7 +271,7 @@ describe("Loup-Garou : Maire", () => {
     s = as(as(s, "p1", "run"), "p2", "run");
     expect(as(s, "p1", "run")).toBe(s);
     expect(tv(s).candidates).toEqual(["p1", "p2"]);
-    expect(as(s, "p3", "vote", { target: "p4" })).toBe(s); // pas candidat
+    expect(as(s, "p3", "vote", { target: "p4", reason: "suspect" })).toBe(s); // pas candidat
     s = vote(s, all.slice(0, 5), "p2");
     s = vote(s, all.slice(5), "p1");
     expect(s.phase).toBe("day"); // tous ont voté : l'élection se ferme
@@ -291,8 +291,8 @@ describe("Loup-Garou : Maire", () => {
       let s: WwState = { ...toPhase(night(make(CAST)), "vote"), mayor: "p1" };
       s = vote(s, ["p0", "p2", "p3", "p4"], "p6"); // 4 voix pour p6
       s = vote(s, ["p5", "p8", "p6"], "p7"); // 3 voix pour p7
-      s = as(s, "p7", "vote", { target: "p0" });
-      return as(s, "p1", "vote", { target: mayorVote });
+      s = as(s, "p7", "vote", { target: "p0", reason: "suspect" });
+      return as(s, "p1", "vote", { target: mayorVote, reason: "suspect" });
     };
     expect(dead(tied("p7"))).toEqual(["p7"]); // 4-4, le Maire a voté p7 : il tranche
     const noMayorVote = tied("p0"); // pas d'égalité : p6 a 4 voix contre 3
@@ -300,8 +300,8 @@ describe("Loup-Garou : Maire", () => {
     let s: WwState = { ...toPhase(night(make(CAST)), "vote"), mayor: "p1" };
     s = vote(s, ["p0", "p2", "p3"], "p6");
     s = vote(s, ["p4", "p5", "p8"], "p7");
-    s = as(as(s, "p6", "vote", { target: "p0" }), "p7", "vote", { target: "p0" });
-    s = as(s, "p1", "vote", { target: "p2" }); // 3-3-2 : le Maire n'a pas voté pour un ex æquo
+    s = as(as(s, "p6", "vote", { target: "p0", reason: "suspect" }), "p7", "vote", { target: "p0", reason: "suspect" });
+    s = as(s, "p1", "vote", { target: "p2", reason: "suspect" }); // 3-3-2 : le Maire n'a pas voté pour un ex æquo
     expect(["p6", "p7"]).toContain(dead(s)[0]);
     expect(dead(s)).toHaveLength(1);
   });
@@ -403,5 +403,59 @@ describe("Loup-Garou : chat des morts", () => {
     expect(me(s, "p0").chats.dead).toBeUndefined();
     expect(as(s, "p0", "chat", { channel: "dead", text: "vivant" })).toBe(s);
     expect(JSON.stringify(tv(s))).not.toContain("bouh");
+  });
+});
+
+describe("Loup-Garou : vote du jour public et raisonné", () => {
+  const open = () => toPhase(night(make(CAST)), "vote");
+  const v = (s: WwState, pid: string, data: object) => as(s, pid, "vote", data);
+
+  it("la première voix contre quelqu'un exige une raison ; les suivantes non", () => {
+    const s = open();
+    expect(v(s, "p1", { target: "p0" })).toBe(s);
+    expect(v(s, "p1", { target: "p0", reason: "   " })).toBe(s);
+    expect(v(s, "p1", { target: "p0", reason: "pas-une-raison-rapide" }).votes).toEqual({ p1: "p0" }); // texte libre accepté
+    const a = v(s, "p1", { target: "p0", reason: "silent" });
+    const b = v(a, "p2", { target: "p0" });
+    expect(tv(b).votes).toEqual({ p0: ["p1", "p2"] });
+    expect(v(b, "p2", { target: "p0" })).toBe(b); // même cible : rien à changer
+    expect(v(s, "p0", { target: "p0", reason: "silent" })).toBe(s); // pas soi-même
+  });
+
+  it("le journal annonce chaque vote avec sa raison (clé rapide ou texte nettoyé de 60 caractères)", () => {
+    let s = v(open(), "p1", { target: "p0", reason: "silent" });
+    s = v(s, "p2", { target: "p3", reason: `  il   a   menti ${"x".repeat(100)}` });
+    const [a, b] = log(s, "ww.log.vote");
+    expect(a!.args).toEqual({ voter: "p1", target: "p0", reasonKey: "ww.reason.silent" });
+    expect(b!.args!.reason).toHaveLength(60);
+    expect(b!.args!.reason!.startsWith("il a menti")).toBe(true);
+    expect(a!.kind).toBe("vote");
+  });
+
+  it("changement et retrait : annoncés, la raison redevient obligatoire pour une cible sans voix", () => {
+    let s = v(open(), "p1", { target: "p0", reason: "flip" });
+    expect(v(s, "p1", { target: "p2" })).toBe(s); // p2 n'a aucune voix : raison obligatoire
+    s = v(s, "p1", { target: "p2", reason: "accused" });
+    expect(tv(s).votes).toEqual({ p2: ["p1"] });
+    expect(log(s, "ww.log.voteChange")[0]!.args).toEqual({ voter: "p1", target: "p2", from: "p0", reasonKey: "ww.reason.accused" });
+    s = v(s, "p1", { target: null });
+    expect(tv(s).votes).toEqual({});
+    expect(log(s, "ww.log.voteWithdraw")[0]!.args).toEqual({ voter: "p1", target: "p2" });
+    expect(v(s, "p1", { target: null })).toBe(s); // rien à retirer
+    expect(tv(s).progress).toEqual({ done: 0, total: 9 });
+  });
+
+  it("les votants restent visibles pendant la révélation, puis disparaissent", () => {
+    let s = v(open(), "p1", { target: "p8", reason: "feeling" });
+    s = fire(s);
+    expect(s.phase).toBe("reveal");
+    expect(tv(s).votes).toEqual({ p8: ["p1"] });
+    expect(toPhase(s, "night").phase).toBe("night");
+    expect(tv(toPhase(s, "night")).votes).toBeUndefined();
+  });
+
+  it("l'élection du Maire ne demande pas de raison", () => {
+    const s = as(toPhase(night(toPhase(night(make(CAST)), "night")), "mayor"), "p1", "run");
+    expect(as(s, "p2", "vote", { target: "p1" }).votes).toEqual({ p2: "p1" });
   });
 });

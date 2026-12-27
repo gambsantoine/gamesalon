@@ -105,9 +105,9 @@ describe("Loup-Garou : déroulé", () => {
     expect(s.phase).toBe("vote");
     s = vote(s, ["p1", "p2", "p4", "p5"], "p0");
     expect(s.phase).toBe("vote"); // p0 n'a pas encore voté
-    s = as(s, "p0", "vote", { target: "p1" });
+    s = as(s, "p0", "vote", { target: "p1", reason: "suspect" });
     expect(s.phase).toBe("reveal"); // tous les vivants ont voté : le scrutin se ferme
-    expect(as(s, "p1", "vote", { target: "p2" })).toBe(s); // vote tardif refusé
+    expect(as(s, "p1", "vote", { target: "p2", reason: "suspect" })).toBe(s); // vote tardif refusé
     expect(dead(s)).toEqual(["p3", "p0"]);
     s = toPhase(s, "done");
     expect(tv(s).winner).toEqual({ camp: "village", players: ["p1", "p2", "p3", "p4", "p5"] });
