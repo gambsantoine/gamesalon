@@ -1,7 +1,7 @@
 import type { Ctx, Effect, GameEvent, GameModule, Player, Role } from "./game.js";
 import { generateCode, normalizeCode, randomId } from "./codes.js";
 import type { ChoosingState, ErrorCode, PlayerInfo, RoomMode, RoomPhase, RoomView } from "./protocol.js";
-import { PSEUDO_MAX, PSEUDO_MIN } from "./protocol.js";
+import { PSEUDO_MAX, PSEUDO_MIN, SUGGEST_MAX_EACH, SUGGEST_MAX_LEN, SUGGEST_MAX_TOTAL, SUGGEST_MIN_LEN } from "./protocol.js";
 
 export const ROOM_TTL_MS = 30 * 60 * 1000;
 /** Un joueur sans signe de vie depuis ce délai est marqué « absent » (le serveur ping toutes les 3 s). */
@@ -44,6 +44,8 @@ interface Room {
   /** Éphémère (non persisté) : étape du choix en cours chez l'hôte. */
   choosing: ChoosingState | null;
   players: Map<string, PlayerRec>;
+  /** Éphémère : questions proposées au lobby, par joueur (l'auteur n'est jamais diffusé). */
+  suggestions: Map<string, string[]>;
   game?: { module: GameModule; state: unknown };
   /** Dernière fois qu'au moins une connexion était active. */
   lastConnected: number;
@@ -95,7 +97,7 @@ export class RoomManager {
     while (this.byCode.has(code)) code = generateCode(this.clock.random);
     this.rooms.set(roomId, {
       roomId, code, mode, phase: "lobby", locked: false, capacity: DEFAULT_CAPACITY,
-      hostId: null, selectedGame: null, choosing: null, players: new Map(), lastConnected: this.clock.now(), displays: 0,
+      hostId: null, selectedGame: null, choosing: null, players: new Map(), suggestions: new Map(), lastConnected: this.clock.now(), displays: 0,
     });
     this.byCode.set(code, roomId);
     return { roomId, code };
@@ -150,6 +152,29 @@ export class RoomManager {
     p.pseudo = clean;
     p.avatar = avatar;
     this.touch(room);
+  }
+
+  /** Un joueur propose une question pour la prochaine partie (lobby seulement, anonyme). */
+  suggest(roomId: string, playerId: string, text: string): void {
+    const room = this.get(roomId);
+    const p = room.players.get(playerId);
+    if (!p || p.kicked) throw new RoomError("forbidden", "Réservé aux joueurs");
+    if (room.phase !== "lobby") throw new RoomError("bad_phase", "Les questions se proposent dans le lobby");
+    let t = text.replace(/\s+/g, " ").trim();
+    if (t.length < SUGGEST_MIN_LEN || t.length > SUGGEST_MAX_LEN) throw new RoomError("bad_message", `Question de ${SUGGEST_MIN_LEN} à ${SUGGEST_MAX_LEN} caractères`);
+    if (!/[?？]$/.test(t)) t = `${t.replace(/[.!…]+$/, "")} ?`;
+    const all = [...room.suggestions.values()].flat();
+    const mine = room.suggestions.get(playerId) ?? [];
+    if (mine.length >= SUGGEST_MAX_EACH) throw new RoomError("bad_message", `${SUGGEST_MAX_EACH} questions maximum par joueur`);
+    if (all.length >= SUGGEST_MAX_TOTAL) throw new RoomError("bad_message", "Assez de questions pour cette soirée");
+    if (all.some((q) => q.toLowerCase() === t.toLowerCase())) throw new RoomError("bad_message", "Cette question existe déjà");
+    room.suggestions.set(playerId, [...mine, t]);
+    this.touch(room);
+  }
+
+  /** Les questions proposées (sans auteur), à passer au jeu au lancement. */
+  suggestionsOf(roomId: string): string[] {
+    return [...(this.rooms.get(roomId)?.suggestions.values() ?? [])].flat();
   }
 
   hasPlayer(roomId: string, playerId: string): boolean {
@@ -255,6 +280,7 @@ export class RoomManager {
     const state = module.initialState(options as never, players, this.ctx());
     if (room.game) this.closeGame(room);
     room.game = { module, state };
+    room.suggestions.clear();
     room.selectedGame = gameId;
     room.choosing = null;
     room.phase = "playing";
@@ -338,7 +364,7 @@ export class RoomManager {
         locked: sn.locked, capacity: sn.capacity, hostId: sn.hostId, selectedGame: sn.selectedGame, choosing: null,
         players: new Map(sn.players.map((p) => [p.playerId, { ...p, present: false, lastSeen: now }])),
         game: sn.game && module ? { module, state: sn.game.state } : undefined,
-        lastConnected: now, displays: 0,
+        suggestions: new Map(), lastConnected: now, displays: 0,
       };
       this.rooms.set(sn.roomId, room);
       this.usedRoomIds.add(sn.roomId);
@@ -408,6 +434,7 @@ export class RoomManager {
     return {
       roomId: room.roomId, code: room.code, mode: room.mode, phase: room.phase,
       locked: room.locked, hostId: room.hostId, selectedGame: room.selectedGame, choosing: room.choosing, players,
+      ...(room.phase === "lobby" ? { suggest: { mine: playerId ? room.suggestions.get(playerId)?.length ?? 0 : 0, total: [...room.suggestions.values()].reduce((n, l) => n + l.length, 0), max: SUGGEST_MAX_EACH } } : {}),
       you: { role: effRole, playerId },
       games: [...this.games.keys()],
       game: room.game

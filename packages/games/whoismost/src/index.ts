@@ -5,7 +5,12 @@ import spicy from "../content/questions/spicy.json";
 
 export type WhoMode = "kids" | "normal" | "spicy";
 export const MODES: WhoMode[] = ["kids", "normal", "spicy"];
-export const QUESTIONS: Record<WhoMode, string[]> = { kids: kids.questions, normal: normal.questions, spicy: spicy.questions };
+/** Spicy : des catégories que les joueurs peuvent écarter (ex. pas de sexe devant la famille). */
+export const SPICY_CATEGORIES: { id: string; label: string; emoji: string; questions: string[] }[] = spicy.categories;
+export const CATEGORY_IDS: string[] = SPICY_CATEGORIES.map((c) => c.id);
+export const QUESTIONS: Record<WhoMode, string[]> = { kids: kids.questions, normal: normal.questions, spicy: SPICY_CATEGORIES.flatMap((c) => c.questions) };
+/** Questions proposées par les joueurs au lobby : taille et nombre maximum (aussi appliqués par le serveur). */
+export const CUSTOM_MIN = 8, CUSTOM_MAX = 100;
 
 /** Moins de 3 joueurs : « pas pour soi » force le vote, le jeu n'a pas de sens. */
 export const MIN_PLAYERS = 3;
@@ -19,6 +24,10 @@ export interface WhoConfig {
   /** Durée du vote en secondes ; 0 = sans limite (l'hôte clôt à la main ou tout le monde a voté). */
   voteSeconds?: number;
   allowSkip?: boolean;
+  /** Spicy seulement : catégories gardées (toutes par défaut ; une liste vide ou inconnue = toutes). */
+  categories?: string[];
+  /** Questions écrites par les joueurs au lobby : posées en priorité, une question sur trois. */
+  custom?: string[];
   /** Banque alternative (tests). */
   questions?: string[];
 }
@@ -31,6 +40,8 @@ export interface WhoState {
   voteSeconds: number;
   allowSkip: boolean;
   bank: string[];
+  /** Questions des joueurs pas encore posées. */
+  custom: string[];
   players: string[];
   index: number;
   question: string;
@@ -63,6 +74,29 @@ export function topThree(votes: Record<string, string>): WhoRank[] {
   return out;
 }
 
+/** Banque d'un mode : en Spicy, seulement les catégories choisies. */
+export function bankFor(mode: WhoMode, categories?: string[]): string[] {
+  if (mode !== "spicy") return QUESTIONS[mode];
+  const keep = categories?.filter((c) => CATEGORY_IDS.includes(c));
+  const chosen = keep && keep.length > 0 ? SPICY_CATEGORIES.filter((c) => keep.includes(c.id)) : SPICY_CATEGORIES;
+  return chosen.flatMap((c) => c.questions);
+}
+
+/** Propres questions des joueurs : texte propre, sans doublon, longueur raisonnable, terminé par « ? ». */
+export function cleanCustom(list: unknown): string[] {
+  if (!Array.isArray(list)) return [];
+  const seen = new Set<string>();
+  const out: string[] = [];
+  for (const raw of list) {
+    if (typeof raw !== "string") continue;
+    let t = raw.replace(/\s+/g, " ").trim();
+    if (t.length < CUSTOM_MIN || t.length > CUSTOM_MAX) continue;
+    if (!/[?？]$/.test(t)) t = `${t.replace(/[.!…]+$/, "")} ?`;
+    if (!seen.has(t.toLowerCase())) { seen.add(t.toLowerCase()); out.push(t); }
+  }
+  return out;
+}
+
 function pick(bank: string[], used: string[], random: () => number): { question: string; used: string[] } {
   const fresh = bank.filter((q) => !used.includes(q));
   const pool = fresh.length > 0 ? fresh : bank; // banque épuisée : on recommence, sans répéter la dernière
@@ -78,9 +112,14 @@ const selfVote = (s: WhoState) => s.mode === "spicy";
 const voteTimer = (s: WhoState): Effect[] => (s.endsAt > 0 ? [{ type: "timer", id: voteId(s.index), endsAt: s.endsAt }] : []);
 
 function openQuestion(s: WhoState, ctx: Ctx, index: number): { state: WhoState; effects: Effect[] } {
-  const { question, used } = pick(s.bank, s.used, ctx.random);
+  // Une question sur trois vient des joueurs tant qu'il en reste : elles sont posées avant la fin de la partie.
+  const fromPlayers = s.custom.length > 0 && index % 3 === 1;
+  const own = fromPlayers ? s.custom[Math.min(s.custom.length - 1, Math.floor(ctx.random() * s.custom.length))]! : undefined;
+  const picked = own !== undefined ? { question: own, used: s.used } : pick(s.bank, s.used, ctx.random);
+  const { question, used } = picked;
   const next: WhoState = {
-    ...s, phase: "vote", index, question, used, votes: {}, skips: [], top: [], startedAt: ctx.now,
+    ...s, custom: own !== undefined ? s.custom.filter((q) => q !== own) : s.custom,
+    phase: "vote", index, question, used, votes: {}, skips: [], top: [], startedAt: ctx.now,
     endsAt: s.voteSeconds > 0 ? ctx.now + s.voteSeconds * 1000 : 0,
   };
   return { state: next, effects: voteTimer(next) };
@@ -106,10 +145,10 @@ export const whoIsMostGame: GameModule<WhoConfig | undefined, WhoState> = {
 
   initialState(config, players: Player[], ctx) {
     const mode: WhoMode = config?.mode && MODES.includes(config.mode) ? config.mode : "normal";
-    const bank = config?.questions?.length ? config.questions : QUESTIONS[mode];
+    const bank = config?.questions?.length ? config.questions : bankFor(mode, config?.categories);
     const voteSeconds = config?.voteSeconds !== undefined && VOTE_CHOICES.includes(config.voteSeconds as 0) ? config.voteSeconds : DEFAULT_VOTE_SECONDS;
     const base: WhoState = {
-      phase: "vote", mode, voteSeconds, allowSkip: config?.allowSkip !== false, bank, players: players.map((p) => p.playerId),
+      phase: "vote", mode, voteSeconds, allowSkip: config?.allowSkip !== false, bank, custom: cleanCustom(config?.custom), players: players.map((p) => p.playerId),
       index: 0, question: "", used: [], votes: {}, skips: [], startedAt: ctx.now, endsAt: 0, top: [], finished: false,
     };
     return openQuestion(base, ctx, 0).state;

@@ -12,7 +12,7 @@ import { FullscreenButton } from "../Install";
 import type { QuizViewData } from "./QuizView";
 import type { BlindViewData } from "./BlindTestView";
 import { UywHostControls } from "./UywView";
-import { WhoHostControls } from "./WhoIsMostView";
+import { SuggestBox, WhoHostControls } from "./WhoIsMostView";
 import { HostLobbyActions, HostLobbyBody, HostPicker, PhoneLobbyGrid, PhoneNav, type HostStep } from "./PhoneHost";
 
 /** /room/ID : la room en cours. Un appareil n'a qu'une room active ; l'adresse porte le roomId, jamais le code (ROOM-16). */
@@ -129,6 +129,8 @@ export function Room({ id }: { id?: string }) {
   // Salon (TV) : le téléphone ne montre que les choix ; pleine hauteur (dvh), zones sûres, réactions en bas.
   const playing = view.phase === "playing";
   const hostLobby = isHost && view.phase === "lobby";
+  // « Le Grand Vote » choisi ou en cours de choix : chacun peut proposer des questions au lobby.
+  const suggestBox = view.phase === "lobby" && !!view.you.playerId && (view.choosing?.game === "whoismost" || view.selectedGame === "whoismost") ? <SuggestBox view={view} /> : null;
   const quizPhase = (view.game?.view as QuizViewData | undefined)?.phase;
   const blindPhase = (view.game?.view as BlindViewData | undefined)?.phase;
   const wrap = (children: React.ReactNode) => (
@@ -162,7 +164,7 @@ export function Room({ id }: { id?: string }) {
         )}
         {status !== "open" && <p role="status" className="shrink-0 rounded-2xl bg-amber/20 p-2 text-center font-bold text-amber">{t.reconnecting}</p>}
         {error && <p role="alert" className="shrink-0 rounded-2xl bg-pink/20 p-3 text-pink">{error.message}</p>}
-        {hostLobby ? <HostLobbyBody view={view} status={status} /> : (
+        {hostLobby ? <><HostLobbyBody view={view} status={status} />{suggestBox}</> : (
           <>
             {!playing && <PhaseBanner view={view} />}
             <div className={`flex min-h-0 flex-1 flex-col gap-4 ${playing ? "" : "justify-start"} ${view.phase === "results" ? "!flex-none" : ""}`}>
@@ -170,6 +172,7 @@ export function Room({ id }: { id?: string }) {
               {playing && slot && <GameView view={view} timerSlot={slot} />}
               {view.phase === "results" && <Results view={view} />}
             </div>
+            {suggestBox}
             {isHost && !playing && <AdminPanel view={view} />}
             {!playing && leaveButton("inline-flex min-h-11 shrink-0 items-center self-start text-sm font-bold text-soft underline hover:text-[#F6F3FF]")}
           </>

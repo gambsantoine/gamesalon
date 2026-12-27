@@ -541,7 +541,7 @@ export function setChoosingDraft(patch: ChoosingDraft) {
 }
 /** Réglages d'un jeu → valeurs simples seulement (nombres, textes, booléens) : ce que la TV peut afficher. */
 export const flatOpts = (o: object): Record<string, string | number | boolean> =>
-  Object.fromEntries(Object.entries(o).filter(([, v]) => ["string", "number", "boolean"].includes(typeof v)).slice(0, 12)) as Record<string, string | number | boolean>;
+  Object.fromEntries(Object.entries(o).map(([k, v]): [string, unknown] => [k, Array.isArray(v) ? v.join(",") : v]).filter(([, v]) => ["string", "number", "boolean"].includes(typeof v)).slice(0, 12)) as Record<string, string | number | boolean>;
 
 /** Recopie à la TV le jeu survolé et ses réglages (à appeler là où `pick` et les options sont connus). */
 export function useDraftSync(game: string, options: object) {
@@ -634,7 +634,7 @@ function Choosing({ view }: { view: RoomView }) {
           <div inert aria-label="Réglages" style={{ flex: 1, minHeight: 0, pointerEvents: "none", overflow: "hidden" }}>
             {c.game === "uyw"
               ? <UywSetup o={{ rounds: Number(c.opts?.rounds ?? 3), setRounds: noop, writeSeconds: Number(c.opts?.writeSeconds ?? 60), setWriteSeconds: noop, options: {} as never }} players={view.players.length + (view.mode === "host" ? 1 : 0)} />
-              : <WhoSetup o={{ mode: (c.opts?.mode as "kids" | "normal" | "spicy") ?? "normal", setMode: noop, voteSeconds: Number(c.opts?.voteSeconds ?? 20), setVoteSeconds: noop, allowSkip: c.opts?.allowSkip !== false, setAllowSkip: noop, options: {} as never }} players={view.players.length + (view.mode === "host" ? 1 : 0)} />}
+              : <WhoSetup o={{ mode: (c.opts?.mode as "kids" | "normal" | "spicy") ?? "normal", setMode: noop, voteSeconds: Number(c.opts?.voteSeconds ?? 20), setVoteSeconds: noop, allowSkip: c.opts?.allowSkip !== false, setAllowSkip: noop, categories: String(c.opts?.categories ?? "").split(",").filter(Boolean), setCategories: noop, options: {} as never }} players={view.players.length + (view.mode === "host" ? 1 : 0)} />}
           </div>
         ) : settings ? (
           <div style={{ flex: 1, minHeight: 0, display: "flex", flexDirection: "column", gap: u(16) }}>

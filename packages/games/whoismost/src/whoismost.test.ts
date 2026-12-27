@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { Ctx, GameEvent, Player } from "@salon/core";
-import { MIN_PLAYERS, QUESTIONS, RESULTS_MS, topThree, whoIsMostGame as g, type WhoState } from "./index.js";
+import { MIN_PLAYERS, QUESTIONS, RESULTS_MS, SPICY_CATEGORIES, bankFor, cleanCustom, topThree, whoIsMostGame as g, type WhoState } from "./index.js";
 
 const names = ["a", "b", "c", "d", "e"];
 const players: Player[] = names.map((id) => ({ playerId: id, pseudo: id.toUpperCase(), avatar: "x" }));
@@ -170,5 +170,40 @@ describe("whoismost : vote pour soi", () => {
   it("autorisé en Spicy seulement", () => {
     expect(self("spicy")).toEqual({ a: "a" });
     expect(self("normal")).toEqual({});
+  });
+});
+
+describe("catégories Spicy et questions des joueurs", () => {
+  const players = ["a", "b", "c"].map((id) => ({ playerId: id, pseudo: id, avatar: "av:1", score: 0, present: true }) as never);
+  const c = { now: 0, random: () => 0 };
+  it("n'utilise que les catégories choisies ; une liste vide ou inconnue = tout", () => {
+    const only = SPICY_CATEGORIES.find((x) => x.id === "argent")!;
+    expect(bankFor("spicy", ["argent"])).toEqual(only.questions);
+    expect(bankFor("spicy", [])).toEqual(QUESTIONS.spicy);
+    expect(bankFor("spicy", ["nimporte"])).toEqual(QUESTIONS.spicy);
+    expect(bankFor("normal", ["argent"])).toEqual(QUESTIONS.normal);
+    const s = g.initialState({ mode: "spicy", categories: ["argent"] }, players, c);
+    expect(only.questions).toContain(s.question);
+  });
+  it("chaque catégorie a au moins 10 questions, sans doublon entre catégories", () => {
+    for (const cat of SPICY_CATEGORIES) expect(cat.questions.length, cat.id).toBeGreaterThanOrEqual(10);
+    expect(new Set(QUESTIONS.spicy).size).toBe(QUESTIONS.spicy.length);
+  });
+  it("nettoie les questions des joueurs (longueur, doublon, point d'interrogation)", () => {
+    expect(cleanCustom(["Qui ronfle le plus fort", "court ?", "x".repeat(101), "qui ronfle le plus fort ?", 42, "Qui ment le plus ?"]))
+      .toEqual(["Qui ronfle le plus fort ?", "Qui ment le plus ?"]);
+    expect(cleanCustom("n'importe quoi")).toEqual([]);
+  });
+  it("pose les questions des joueurs en priorité, une sur trois, puis plus jamais", () => {
+    const custom = ["Qui a mangé mon gâteau hier soir ?", "Qui a perdu les clés de la maison ?"];
+    let r = { state: g.initialState({ mode: "normal", custom }, players, c), effects: [] as unknown[] };
+    const asked: string[] = [r.state.question];
+    for (let i = 0; i < 7; i++) {
+      r = g.reduce(r.state, { from: "host", playerId: "h", name: "newquestion" }, c) as never;
+      asked.push(r.state.question);
+    }
+    expect(custom.every((q) => asked.includes(q))).toBe(true);
+    expect(asked.filter((q) => custom.includes(q))).toHaveLength(2);
+    expect(asked.indexOf(asked.find((q) => custom.includes(q))!)).toBe(1);
   });
 });

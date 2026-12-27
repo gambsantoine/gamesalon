@@ -54,6 +54,8 @@ export const clientMessage = z.discriminatedUnion("t", [
   }),
   /** Le joueur change son pseudo et son avatar (lobby seulement). */
   z.object({ t: z.literal("profile"), pseudo, avatar: z.string().max(32) }),
+  /** Question proposée au lobby pour « Le Grand Vote » (anonyme, limitée par joueur). */
+  z.object({ t: z.literal("suggest"), text: z.string().max(200) }),
   z.object({ t: z.literal("emoji"), emoji: z.enum(REACTIONS) }),
   z.object({ t: z.literal("host.start"), game: z.string().max(32), options: z.unknown().optional() }),
   z.object({ t: z.literal("host.cmd"), name: z.string().max(32), data: z.unknown().optional() }),
@@ -100,6 +102,8 @@ export interface RoomView {
   /** Étape du choix en cours chez l'hôte (null = aucun choix en cours) et thème survolé le cas échéant. Éphémère. */
   choosing: ChoosingState | null;
   players: PlayerInfo[];
+  /** Lobby : questions proposées par les joueurs (jamais leur auteur) ; `mine` = celles du destinataire. */
+  suggest?: { mine: number; total: number; max: number };
   you: { role: "display" | "host" | "player"; playerId?: string };
   games: string[];
   /** `scores` = points de la partie en cours (locaux) ; `players[].score` = score global de la room. */
@@ -107,6 +111,11 @@ export interface RoomView {
 }
 
 /** Brouillon de l'assistant de l'hôte, recopié à l'écran principal : jeu survolé, thème, recherche en cours et réglages. */
+export const SUGGEST_MIN_LEN = 8;
+export const SUGGEST_MAX_LEN = 100;
+export const SUGGEST_MAX_EACH = 2;
+export const SUGGEST_MAX_TOTAL = 30;
+
 export interface ChoosingState { step: "game" | "theme" | "settings"; theme?: string; game?: string; q?: string; more?: string; opts?: Record<string, string | number | boolean> }
 
 export type ServerMessage =

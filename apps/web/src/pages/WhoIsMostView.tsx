@@ -184,14 +184,23 @@ export function WhoIsMostView({ view, big }: { view: RoomView; big?: boolean; ti
 }
 
 // ---- Réglages avant le lancement (hôte) ----------------------------------------------------------------------------------------------
-export interface WhoOptions { mode: "kids" | "normal" | "spicy"; voteSeconds: number; allowSkip: boolean }
+export interface WhoOptions { mode: "kids" | "normal" | "spicy"; voteSeconds: number; allowSkip: boolean; categories?: string[] }
+
+/** Catégories du mode Spicy (mêmes identifiants que `content/questions/spicy.json`). */
+export const WHO_CATEGORIES = [
+  { id: "sexe", label: "Séduction", emoji: "💘" }, { id: "trahison", label: "Trahison", emoji: "🗡️" }, { id: "argent", label: "Argent", emoji: "💸" },
+  { id: "alcool", label: "Alcool", emoji: "🍺" }, { id: "caractere", label: "Caractère", emoji: "😤" },
+] as const;
+const ALL_CATEGORIES = WHO_CATEGORIES.map((c) => c.id) as string[];
 
 export function useWhoOptions() {
   const [mode, setMode] = useState<WhoOptions["mode"]>("normal");
   const [voteSeconds, setVoteSeconds] = useState(20);
   const [allowSkip, setAllowSkip] = useState(true);
-  const options: WhoOptions = { mode, voteSeconds, allowSkip };
-  return { mode, setMode, voteSeconds, setVoteSeconds, allowSkip, setAllowSkip, options };
+  const [categories, setCategories] = useState<string[]>(ALL_CATEGORIES);
+  // Les catégories ne comptent qu'en Spicy ; toutes cochées = pas de filtre.
+  const options: WhoOptions = { mode, voteSeconds, allowSkip, ...(mode === "spicy" ? { categories } : {}) };
+  return { mode, setMode, voteSeconds, setVoteSeconds, allowSkip, setAllowSkip, categories, setCategories, options };
 }
 
 export const whoModeLabel = (m: WhoOptions["mode"]) => (m === "kids" ? tw.kids : m === "spicy" ? tw.spicy : tw.normal);
@@ -219,6 +228,21 @@ export function WhoSetup({ o, full, players }: { o: ReturnType<typeof useWhoOpti
         ))}
       </div>
       {o.mode === "spicy" && <p role="note" className="text-base font-bold text-pink">{tw.spicyWarn}</p>}
+      {o.mode === "spicy" && (
+        <div className="flex flex-col gap-2">
+          <span className="font-bold text-soft">{tw.categories}</span>
+          <div role="group" aria-label={tw.categories} className="flex flex-wrap gap-2">
+            {WHO_CATEGORIES.map((c) => {
+              const cur = o.categories.length ? o.categories : ALL_CATEGORIES;
+              const on = cur.includes(c.id);
+              // Au moins une catégorie reste cochée : sinon il n'y aurait plus de question.
+              const toggle = () => o.setCategories(on ? (cur.length > 1 ? cur.filter((x) => x !== c.id) : cur) : [...cur, c.id]);
+              return <button key={c.id} type="button" aria-pressed={on} onClick={toggle} className={chip(on)}><span aria-hidden>{c.emoji}</span> {c.label}</button>;
+            })}
+          </div>
+          <span className="text-sm text-soft">{tw.categoriesHint}</span>
+        </div>
+      )}
       <div className="flex flex-col gap-2">
         <span className="font-bold text-soft">{tw.voteTime}</span>
         <div role="radiogroup" aria-label={tw.voteTime} className="flex flex-wrap gap-2">
@@ -252,5 +276,33 @@ export function WhoHostControls({ view, wide }: { view: RoomView; wide?: boolean
       <button type="button" onClick={cmd("skip")} className={lime} style={order}>{tw.nextQuestion} ›</button>
       <button type="button" onClick={cmd("end")} className={ghost} style={order}>{tw.endGame}</button>
     </>
+  );
+}
+
+/** Lobby : chaque joueur peut proposer jusqu'à 2 questions, anonymes, posées pendant la partie. */
+export function SuggestBox({ view }: { view: RoomView }) {
+  const [text, setText] = useState("");
+  const s = view.suggest ?? { mine: 0, total: 0, max: 2 };
+  const left = Math.max(0, s.max - s.mine);
+  const send = (e: React.FormEvent) => {
+    e.preventDefault();
+    if (text.trim().length < 8 || left === 0) return;
+    conn.send({ t: "suggest", text: text.trim() });
+    setText("");
+  };
+  return (
+    <section aria-label={tw.suggestTitle} className="shrink-0 rounded-[1.25rem] bg-card p-3.5 text-left">
+      <p className="m-0 font-display text-lg font-extrabold">💡 {tw.suggestTitle}</p>
+      <p className="m-0 mt-0.5 text-sm text-soft">{tw.suggestSub}</p>
+      {left > 0 ? (
+        <form onSubmit={send} className="mt-2.5 flex gap-2">
+          <input value={text} onChange={(e) => setText(e.target.value)} maxLength={100} minLength={8} placeholder={tw.suggestPlaceholder} aria-label={tw.suggestTitle}
+            className="min-h-11 min-w-0 flex-1 rounded-full bg-[#271E5E] px-4 text-[#F6F3FF] placeholder:text-soft" />
+          <button type="submit" disabled={text.trim().length < 8} className="btn-lime min-h-11 shrink-0 px-4 disabled:opacity-50">{tw.suggestSend}</button>
+        </form>
+      ) : <p className="m-0 mt-2 font-bold text-lime">{tw.suggestDone}</p>}
+      {left > 0 && s.mine > 0 && <p className="m-0 mt-1.5 text-sm text-soft">{tw.suggestLeft.replace("{n}", String(left))}</p>}
+      {s.total > 0 && <p className="m-0 mt-1.5 text-sm text-soft">{tw.suggestCount.replace("{n}", String(s.total))}</p>}
+    </section>
   );
 }

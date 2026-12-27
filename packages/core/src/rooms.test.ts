@@ -254,6 +254,24 @@ describe("hôte injoignable : la room est fermée", () => {
     expect(code(() => m.setProfile(roomId, "p2", "Robert", "d"))).toBe("bad_phase");
   });
 
+  it("questions proposées : anonymes, limitées, lobby seulement, vidées au lancement", () => {
+    const { m, roomId } = setup();
+    m.join(roomId, "p1", "Alice", "a"); m.join(roomId, "p2", "Bob", "b"); m.claimHost(roomId, "p1");
+    m.suggest(roomId, "p2", "Qui ronfle le plus fort");
+    expect(m.suggestionsOf(roomId)).toEqual(["Qui ronfle le plus fort ?"]);
+    expect(m.view(roomId, "player", "p2").suggest).toEqual({ mine: 1, total: 1, max: 2 });
+    expect(m.view(roomId, "player", "p1").suggest).toEqual({ mine: 0, total: 1, max: 2 });
+    expect(JSON.stringify(m.view(roomId, "display"))).not.toContain("p2\":["); // jamais l'auteur
+    expect(code(() => m.suggest(roomId, "p1", "qui ronfle le plus fort ?"))).toBe("bad_message"); // doublon
+    expect(code(() => m.suggest(roomId, "p1", "court"))).toBe("bad_message");
+    m.suggest(roomId, "p2", "Qui oublie toujours ses clés ?");
+    expect(code(() => m.suggest(roomId, "p2", "Qui mange le plus de pizza ?"))).toBe("bad_message"); // 2 par joueur
+    expect(code(() => m.suggest(roomId, "inconnu", "Qui chante le plus faux ?"))).toBe("forbidden");
+    m.startGame(roomId, "p1", "demo", undefined);
+    expect(m.suggestionsOf(roomId)).toEqual([]);
+    expect(code(() => m.suggest(roomId, "p2", "Qui chante le plus faux ?"))).toBe("bad_phase");
+  });
+
   it("choix en cours : l'hôte l'expose à l'écran principal, effacé au lancement et au retour lobby", () => {
     const { m, roomId } = setup();
     m.join(roomId, "p1", "Alice", "x"); m.join(roomId, "p2", "Bob", "x"); m.claimHost(roomId, "p1");

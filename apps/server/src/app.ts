@@ -36,7 +36,7 @@ const pidOf = (deviceId: string) => createHash("sha256").update(deviceId).digest
 function sanitizeOptions(o: unknown): unknown {
   if (!o || typeof o !== "object" || Array.isArray(o)) return undefined;
   // `selfPlay` et `tokenSeed` (blind test) ne viennent jamais d'un client : le serveur les pose lui-même au lancement.
-  const { themes: _ignored, prompts: _p, selfPlay: _s, tokenSeed: _t, waitAudio: _w, ...rest } = o as Record<string, unknown>;
+  const { themes: _ignored, prompts: _p, selfPlay: _s, tokenSeed: _t, waitAudio: _w, questions: _q, custom: _c, ...rest } = o as Record<string, unknown>;
   return rest;
 }
 
@@ -450,6 +450,7 @@ export function createApp(opts: AppOptions) {
         if (c.deviceId) devices.setProfile(c.deviceId, msg.pseudo.trim(), msg.avatar);
         break;
       }
+      case "suggest": rooms.suggest(roomId, needPlayer(), msg.text); break;
       case "host.claim": rooms.claimHost(roomId, needPlayer()); break;
       case "host.transfer": rooms.transferHost(roomId, needPlayer(), msg.to); break;
       case "host.select": rooms.selectGame(roomId, needPlayer(), msg.game); break;
@@ -467,6 +468,8 @@ export function createApp(opts: AppOptions) {
         let options = sanitizeOptions(msg.options);
         // Blind test : jetons forts et audio sur chaque écran en distanciel, décidés par le serveur seul.
         if (msg.game === "blindtest") options = { ...(options as object | undefined), selfPlay: rooms.modeOf(roomId) === "distance", tokenSeed: randomBytes(180).toString("hex"), waitAudio: true };
+        // « Le Grand Vote » : les questions proposées au lobby, jamais fournies par le client lui-même.
+        if (msg.game === "whoismost") options = { ...(options as object | undefined), custom: rooms.suggestionsOf(roomId) };
         runEffects(roomId, rooms.startGame(roomId, needPlayer(), msg.game, options));
         break;
       }
