@@ -124,7 +124,7 @@ export interface WwMe {
   chats: { wolves?: WwChat; lovers?: WwChat; dead?: WwChat };
   /** Loups vivants, étape des loups : cible actuelle de chaque loup (marques de cible dans le chat). */
   wolfTargets?: Record<string, string>;
-  /** Loup Bavard : mot ; Loup Lettré : lettre interdite ; un AUTRE loup (vivant ou mort) confirme, jamais l'hôte. */
+  /** Loup Bavard : mot ; Loup Lettré : lettre interdite ; porté aussi par 2 à 3 leurres fixes (pouvoir bloqué s'ils échouent) ; l'hôte valide tous les mots sans savoir qui est le loup. */
   word?: { text: string; kind: "say" | "avoid" };
   /** Mentaliste : indice reçu 30 s avant la fin du vote. */
   hint?: "good" | "bad";
@@ -136,5 +136,5 @@ export interface WwView extends WwPublic { me?: WwMe }
 // ── Événements (client → moteur) ─────────────────────────────────────────────
 // joueur : ready · act {id, targets?: string[], choice?: string} · chat {channel, text} · quick {channel, id} · vote {target: string | null, reason?: VoteReason | string} (jour : changeable, null = retirer ; raison obligatoire si nul autre ne vote pour cette cible ; Maire : target seul) · run (candidat Maire)
 // hôte   : skip · end
-// joueur (loup, autre que le Bavard/Lettré) : confirmWord {playerId}
+// hôte (suite) : confirmWord {playerId, ok}
 export type ChatChannel = "wolves" | "lovers" | "dead";
