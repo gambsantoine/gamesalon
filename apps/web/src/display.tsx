@@ -6,14 +6,14 @@ import { Avatar, hueColor } from "./avatar";
 import { conn, useNet } from "./net";
 import { t, tb, tu, tw } from "./i18n";
 import { ThemeGallery } from "./ThemeGallery";
-import { COLORS, INK, SHAPE_PATHS, SHAPE_NAMES, fmtSec, quizStatus, tq, useCountdown, SoundToggle, SoundUnlock, type QuizViewData } from "./pages/QuizView";
+import { QuizAnswers, QuizTimer, SoundToggle, SoundUnlock, SpeedBoard, quizStatus, tq, type QuizViewData } from "./pages/QuizView";
+import { AnsweredStack, QuizImage, QuizMeta, QuizNote, Verdict } from "./ds/quiz";
 import { GameView } from "./pages/GameView";
-import { Timer } from "./Timer";
 import { useQuizSounds } from "./sound";
 /** Reste monté pendant toute la partie (y compris les résultats) : joue les sons du quiz sur l'écran principal. */
 function SoundDriver({ view }: { view: RoomView }) { useQuizSounds(view, true); return view.game?.id === "blindtest" ? null : <SoundUnlock />; } // blind test : son activé par le bouton de l’écran (un seul bouton)
 import { ConfirmModal } from "./Modal";
-import { useAutoScroll } from "./ds";
+import { Button, Prompt, Screen, useAutoScroll } from "./ds";
 import { BLIND_THEMES } from "@salon/game-blindtest/meta";
 import { blindStatus } from "./pages/BlindTestView";
 import { WhoSetup, whoStatus } from "./pages/WhoIsMostView";
@@ -235,105 +235,17 @@ function StageLobby({ view, isHost }: { view: RoomView; isHost: boolean }) {
 }
 
 // ---- Quiz ---------------------------------------------------------------------------------------------------------------
-function Circle({ g }: { g: QuizViewData }) {
-  const intro = g.phase === "intro", summary = g.phase === "summary", reveal = g.phase === "reveal";
-  const running = intro || summary || reveal || g.phase === "question";
-  const total = intro ? g.introMs : summary ? (g.summaryMs ?? 3000) : reveal ? (g.revealMs ?? 5000) : g.seconds * 1000;
-  return <Timer endsAt={g.endsAt} totalMs={total} active={running} tone={g.phase === "question" ? "active" : "passive"} variant="ring" size={`max(3.5rem, ${u(96)})`} />;
-}
-function Bar2({ g, width }: { g: QuizViewData; width: number }) {
-  const intro = g.phase === "intro";
-  const running = intro || g.phase === "summary" || g.phase === "reveal";
-  const total = intro ? g.introMs : g.phase === "reveal" ? (g.revealMs ?? 5000) : (g.summaryMs ?? 3000);
-  return <div aria-hidden style={{ width: `min(${u(width)}, 100%)` }}><Timer endsAt={g.endsAt} totalMs={total} active={running} tone="passive" variant="bar" /></div>;
-}
-
-/** Réduction par palier de la taille d'un texte selon sa longueur (questions de 140 caractères, choix de 30+ caractères). */
-const lenScale = (len: number, tiers: [number, number][]) => { for (const [max, k] of tiers) if (len <= max) return k; return tiers[tiers.length - 1]![1] * 0.85; };
-const TITLE_TIERS: [number, number][] = [[40, 1], [70, 0.82], [100, 0.68], [140, 0.56], [200, 0.48]];
-const CHOICE_TIERS: [number, number][] = [[14, 1], [24, 0.8], [36, 0.62], [60, 0.5]];
-
-function Choice({ i, n, c, g, state, checked, onClick }: { i: number; n: number; c: { text?: string; image?: string }; g: QuizViewData; state: "open" | "locked" | "reveal"; checked?: boolean; onClick?: () => void }) {
-  const tv = useTv();
-  const revealed = state === "reveal";
-  const right = !!g.question.correct?.includes(i);
-  const mine = !!g.myChoices?.includes(i);
-  const count = g.counts?.[i];
-  const longest = Math.max(0, ...g.question.choices.map((x) => (x.text ?? "").length));
-  const font = (tv ? 52 : 46) * (n >= 5 ? 0.75 : 1) * lenScale(longest, CHOICE_TIERS) * (n === 2 && longest <= 14 ? 1.15 : 1);
-  const style: CSSProperties = {
-    ...display, display: "flex", alignItems: "center", gap: u(24), borderRadius: u(36), padding: `0 ${u(tv ? 36 : 32)}`, minHeight: 0, minWidth: 0,
-    fontSize: `max(${n <= 4 && longest <= 40 ? 24 : 18}px, ${u(font)})`, fontWeight: 800, textAlign: "left", border: 0, background: COLORS[i], color: INK[i],
-    opacity: revealed && !right ? 0.35 : 1, boxShadow: revealed && right ? `0 0 0 ${u(6)} #F6F3FF` : checked || (mine && state === "locked") ? `0 0 0 ${u(5)} #F6F3FF` : "none",
-    cursor: onClick ? "pointer" : "default", gridColumn: n === 3 && i === 2 ? "1 / -1" : undefined,
-  };
-  const body = (
-    <>
-      <span aria-hidden style={{ height: `min(${u(72)}, 78%)`, aspectRatio: "1", minHeight: 28, borderRadius: "50%", background: "rgba(15,11,36,.22)", display: "flex", alignItems: "center", justifyContent: "center", flex: "none" }}>
-        <svg viewBox="0 0 24 24" fill={INK[i]} style={{ width: "55%", height: "55%" }}>{SHAPE_PATHS[i]}</svg>
-      </span>
-      {g.question.multiple && !revealed && (
-        <span aria-hidden style={{ width: u(40), height: u(40), minWidth: 22, minHeight: 22, flex: "none", borderRadius: u(8), border: `${u(4)} solid currentColor`, display: "grid", placeItems: "center", background: checked ? "#0F0B24" : "transparent", color: checked ? "#F6F3FF" : "inherit", fontSize: fz(28) }}>{checked ? "✓" : ""}</span>
-      )}
-      {c.image && <img src={c.image} alt="" draggable={false} style={{ height: "78%", maxWidth: "40%", objectFit: "contain", flex: "none", borderRadius: u(16) }} />}
-      {c.text && <span style={{ minWidth: 0, flex: 1, lineHeight: 1.1, overflowWrap: "anywhere" }}>{c.text}</span>}
-      {revealed && count !== undefined && (
-        <span aria-hidden style={{ marginLeft: "auto", flex: "none", display: "flex", alignItems: "center", justifyContent: "center", gap: u(10), minWidth: u(90), height: `min(${u(64)}, 74%)`, boxSizing: "border-box", borderRadius: 999, background: "rgba(15,11,36,.35)", fontSize: fz(34), padding: `0 ${u(18)}`, color: "#fff", fontVariantNumeric: "tabular-nums" }}>{right && "✓"}{count}</span>
-      )}
-    </>
-  );
-  const label = [SHAPE_NAMES[i], c.text ?? "", revealed && right ? "bonne réponse" : "", revealed && count !== undefined ? `${count} ${tq.voters}` : ""].filter(Boolean).join(", ");
-  if (onClick) return <button type="button" onClick={onClick} aria-pressed={g.question.multiple ? checked : undefined} aria-label={label} style={style}>{body}</button>;
-  return <div role="img" aria-label={label} style={style}>{body}</div>;
-}
-
-function Summary({ view, g }: { view: RoomView; g: QuizViewData }) {
-  const tv = useTv();
-  const rows = g.speeds ?? [];
-  const [ref, box] = useBox<HTMLOListElement>();
-  const base = unitPx(tv);
-  // beaucoup de joueurs : plusieurs colonnes plutôt que des lignes minuscules
-  const cols = rows.length > 24 ? 3 : rows.length > 12 ? 2 : 1;
-  const perCol = Math.max(1, Math.ceil(rows.length / cols));
-  let k = 1;
-  if (box.h && rows.length) for (k = 1; k > 0.35; k -= 0.05) if (perCol * 72 * base * k + (perCol - 1) * 8 * base * k <= box.h) break;
-  const s = (v: number) => v * base * k;
-  return (
-    <div style={{ flex: 1, minHeight: 0, display: "flex", flexDirection: "column", alignItems: "center", gap: u(14) }}>
-      <h1 style={{ ...display, margin: 0, fontSize: fz(44), fontWeight: 800, textAlign: "center" }}>Qui a répondu, et à quelle vitesse ?</h1>
-      <ol ref={ref} style={{ listStyle: "none", margin: 0, padding: 0, flex: 1, minHeight: 0, width: `min(${u(cols > 1 ? 1200 : 1000)}, 100%)`, display: "grid", gridAutoFlow: "column", gridTemplateRows: `repeat(${perCol}, auto)`, gridTemplateColumns: `repeat(${cols}, minmax(0, 1fr))`, alignContent: "center", columnGap: s(16), rowGap: s(8), overflow: "hidden" }}>
-        {rows.map((r, idx) => {
-          const p = view.players.find((x) => x.playerId === r.playerId);
-          if (!p) return null;
-          const none = r.ms === null;
-          const first = idx === 0 && !none;
-          return (
-            <li key={r.playerId} style={{ minWidth: 0, display: "flex", alignItems: "center", gap: s(cols > 1 ? 10 : 16), borderRadius: 999, padding: `${s(8)}px ${s(cols > 1 ? 16 : 28)}px ${s(8)}px ${s(12)}px`, background: first ? "#C6FF3D" : "#1B1540", color: first ? "#0F0B24" : "#F6F3FF", fontSize: Math.max(12, s(26)), fontWeight: 700, opacity: none ? 0.6 : 1 }}>
-              <span style={{ ...display, width: s(44), textAlign: "center", fontSize: Math.max(12, s(34)), fontWeight: 800 }}>{none ? "–" : idx + 1}</span>
-              <Avatar seed={p.avatar} size={Math.max(20, Math.round(s(48)))} />
-              <span title={p.pseudo} style={{ ...display, flex: 1, minWidth: 0, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap", fontSize: Math.max(12, s(30)), fontWeight: 800 }}>{p.pseudo}</span>
-              <span style={{ fontVariantNumeric: "tabular-nums", whiteSpace: "nowrap" }}>{none ? (cols > 1 ? <><span aria-hidden>–</span><span className="sr-only">n'a pas répondu</span></> : "n'a pas répondu") : fmtSec(r.ms!)}</span>
-              {!none && <span role="img" aria-label={r.ok ? "bonne réponse" : "mauvaise réponse"} style={{ display: "grid", placeItems: "center", width: s(40), height: s(40), borderRadius: "50%", background: r.ok ? "#0F0B24" : "#FF5C9D", color: r.ok ? "#C6FF3D" : "#0F0B24", fontSize: Math.max(12, s(24)) }}>{r.ok ? "✓" : "✗"}</span>}
-            </li>
-          );
-        })}
-      </ol>
-      <Bar2 g={g} width={560} />
-    </div>
-  );
-}
-
+/** Écran principal du quiz (TV, hôte, distanciel sur grand écran) : repère, question, réponses, action. Le téléphone est `PhoneQuiz` (même hiérarchie). */
 function StageQuiz({ view }: { view: RoomView }) {
-  const tv = useTv();
   const g = view.game?.view as QuizViewData | undefined;
   const [picked, setPicked] = useState<number[]>([]);
   useEffect(() => setPicked([]), [g?.question.id]);
-  const readLeft = useCountdown(g?.endsAt ?? 0, g?.phase === "intro");
   if (!g) return null;
   const q = g.question;
   const intro = g.phase === "intro", summary = g.phase === "summary";
   const revealed = g.phase === "reveal" || summary || g.phase === "done";
-  const isPlayer = view.you.role !== "display" && g.iAnswered !== undefined;
+  const tv = view.you.role === "display";
+  const isPlayer = !tv && g.iAnswered !== undefined;
   const canAnswer = isPlayer && !g.iAnswered && g.phase === "question";
   const send = (choices: number[]) => conn.send({ t: "play.act", name: "answer", data: { choices } });
   const onPick = (i: number) => {
@@ -341,47 +253,26 @@ function StageQuiz({ view }: { view: RoomView }) {
     if (!q.multiple) { send([i]); return; }
     setPicked((p) => (p.includes(i) ? p.filter((x) => x !== i) : [...p, i]));
   };
-  const state = revealed ? "reveal" : g.iAnswered ? "locked" : "open";
-  const n = q.choices.length;
+  const gain = g.gain ?? 0;
+  let foot: ReactNode = null;
+  if (canAnswer && q.multiple) foot = <><span className="dq-note">{tq.pickMany}</span><Button disabled={picked.length === 0} onClick={() => send(picked)}>{tq.validate}{picked.length > 0 ? ` (${picked.length})` : ""}</Button></>;
+  else if (canAnswer) foot = <QuizNote>{tq.pickOne}</QuizNote>;
+  else if (isPlayer && g.phase === "question") foot = <QuizNote>{tq.yourAnswer} · {tq.waitOthers}</QuizNote>;
+  else if (isPlayer && g.phase === "reveal") foot = <Verdict row kind={g.correct ? "ok" : gain > 0 ? "part" : "ko"} title={g.correct ? tq.right : gain > 0 ? tq.partial : tq.wrong}><p className="dq-note">+{gain} {tq.points}</p></Verdict>;
+  else if (tv && g.phase === "question") foot = <Answered view={view} g={g} />; // la barre du bas n'existe pas sur la TV
   return (
-    <>
-      <div style={{ display: "flex", alignItems: "center", gap: u(16), flex: "none" }}>
-        <span style={chipRoom(22)}>{t.roomLabel} {view.code}</span>
-        <Circle g={g} /><SoundToggle />
-      </div>
-      <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: u(8), textAlign: "center", flex: "0 1 auto", minHeight: 0, maxWidth: "100%" }}>
-        <span style={{ fontSize: fz(26), fontWeight: 700, color: "#C4BCEE" }}>{tq.question} {g.index + 1}/{g.total}{q.multiple ? ` · ${tq.multiple}` : ""}</span>
-        {!summary && <h1 style={{ ...display, margin: 0, maxWidth: u(tv ? 1000 : 1100), fontSize: fz((tv ? 72 : 60) * lenScale(q.text.length, TITLE_TIERS) * (q.image ? 0.85 : 1)), lineHeight: 1.05, fontWeight: 800, letterSpacing: "-.02em", overflowWrap: "anywhere", display: "-webkit-box", WebkitBoxOrient: "vertical", WebkitLineClamp: 4, overflow: "hidden" }}>{q.text}</h1>}
-      </div>
-      {intro && (
-        <div style={{ flex: 1, minHeight: 0, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: u(18) }}>
-          {q.image && <img src={q.image} alt="" draggable={false} style={{ minHeight: 0, maxHeight: `min(55%, ${u(340)})`, maxWidth: `min(${u(640)}, 100%)`, objectFit: "contain", borderRadius: u(36) }} />}
-          <p style={{ margin: 0, fontSize: fz(28), color: "#C4BCEE", textAlign: "center" }}>{tq.reading} {Math.max(0, Math.ceil(readLeft / 1000))} s</p>
-          <Bar2 g={g} width={560} />
-        </div>
-      )}
-      {summary && <Summary view={view} g={g} />}
-      {!intro && !summary && (
+    <Screen code={view.code} roomLabel={t.roomLabel} corners={1} foot={foot}
+      title={<QuizMeta tag={q.multiple ? tq.multiple : undefined}>{tq.question} {g.index + 1}/{g.total}</QuizMeta>}
+      timer={<QuizTimer g={g} />} tools={<SoundToggle />}>
+      {summary ? <SpeedBoard view={view} rows={g.speeds ?? []} auto={tv} /> : (
         <>
-          {q.image && <img src={q.image} alt="" draggable={false} style={{ alignSelf: "center", minHeight: 0, maxHeight: "20%", maxWidth: "100%", objectFit: "contain", borderRadius: u(24), flex: "0 1 auto" }} />}
-          {/* Choix groupés en bas, centrés : hauteur des cartes plafonnée (jamais de grandes cartes vides sur tablette/PC). */}
-          <div style={{ flex: 1, minHeight: 0, display: "flex", alignItems: "flex-end", justifyContent: "center" }}>
-            <div style={{ width: "100%", maxWidth: u(1500), height: `min(100%, calc(${Math.ceil(Math.max(n, 1) / 2)} * ${n <= 2 ? "clamp(5rem, 30vmin, " + u(300) + ")" : "clamp(4.5rem, 19vmin, " + u(230) + ")"} + ${Math.ceil(Math.max(n, 1) / 2) - 1} * ${u(n >= 5 ? 24 : 32)}))`, display: "grid", gap: u(n >= 5 ? 24 : 32), gridTemplateColumns: n <= 1 ? "minmax(0,1fr)" : "repeat(2,minmax(0,1fr))", gridAutoRows: "minmax(0,1fr)" }}>
-              {q.choices.map((c, i) => (
-                <Choice key={i} i={i} n={n} c={c} g={g} state={state} checked={g.iAnswered ? g.myChoices?.includes(i) : picked.includes(i)} onClick={canAnswer ? () => onPick(i) : undefined} />
-              ))}
-            </div>
-          </div>
-          {g.phase === "reveal" && <div style={{ display: "flex", justifyContent: "center", flex: "none" }}><Bar2 g={g} width={560} /></div>}
-          {isPlayer && g.phase === "question" && (
-            <p role="status" style={{ margin: 0, textAlign: "center", flex: "none", fontSize: fz(20), fontWeight: 700, color: "#C4BCEE" }}>{g.iAnswered ? `${tq.yourAnswer} · ${tq.waitOthers}` : q.multiple ? tq.pickMany : tq.pickOne}</p>
-          )}
-          {canAnswer && q.multiple && (
-            <button disabled={picked.length === 0} onClick={() => send(picked)} className="d-lime" style={{ alignSelf: "center", flex: "none" }}>{tq.validate}</button>
-          )}
+          <Prompt text={q.text} />
+          {q.image && <QuizImage src={q.image} />}
+          {intro ? <QuizNote>{tq.reading}</QuizNote>
+            : <QuizAnswers g={g} state={revealed ? "reveal" : g.iAnswered ? "locked" : "open"} picked={picked} onPick={canAnswer ? onPick : undefined} />}
         </>
       )}
-    </>
+    </Screen>
   );
 }
 
@@ -480,21 +371,10 @@ function StageResults({ view }: { view: RoomView }) {
   );
 }
 
-/** Pile d'avatars de ceux qui ont déjà répondu (HostQuestion). */
+/** Ceux qui ont déjà répondu (barre du bas de l'hôte, pied de la TV). */
 function Answered({ view, g }: { view: RoomView; g: QuizViewData }) {
-  const tv = useTv();
-  const ids = (g.answeredIds ?? []).slice(0, 6);
-  return (
-    <span style={{ display: "flex", alignItems: "center", gap: u(14) }}>
-      <span aria-hidden style={{ display: "flex", alignItems: "center", paddingLeft: u(14) }}>
-        {ids.map((id) => {
-          const p = view.players.find((x) => x.playerId === id);
-          return p ? <span key={id} style={{ marginLeft: u(-14), border: `${u(3)} solid #1B1540`, borderRadius: "50%", display: "flex" }}><Avatar seed={p.avatar} size={Math.max(24, Math.round(44 * unitPx(tv)))} /></span> : null;
-        })}
-      </span>
-      <span>{g.answered}/{g.players} {tq.answers}</span>
-    </span>
-  );
+  const avatars = (g.answeredIds ?? []).slice(0, 6).flatMap((id) => view.players.find((x) => x.playerId === id)?.avatar ?? []);
+  return <AnsweredStack avatars={avatars} label={`${g.answered}/${g.players} ${tq.answers}`} />;
 }
 
 /** Catégories « Netflix » regroupant les thèmes réels du quiz (assistant de l'hôte et écran principal). `""` = « Mélange » (tous les thèmes). */

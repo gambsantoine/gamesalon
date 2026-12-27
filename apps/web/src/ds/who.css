@@ -1,0 +1,42 @@
+/* Composants du design system utilisés par Le Grand Vote : tuile joueur, rang, options de réglage, champ de saisie. Unité unique --s, planchers lisibles. */
+.who-tiles { list-style: none; margin: 0; padding: 2px; display: grid; gap: calc(12 * var(--s)); width: 100%; box-sizing: border-box; flex: 0 1 auto; min-height: 0; overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--ds-lime) var(--ds-card);
+  --who-min: max(130px, calc(300 * var(--s))); grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--who-min)), 1fr)); }
+.who-tiles[data-n="l"] { --who-min: max(130px, calc(240 * var(--s))); }
+@media (max-width: 767px) { .who-tiles, .who-tiles[data-n="l"] { --who-min: 140px; } .who-tiles[data-n="s"] { grid-template-columns: 1fr; } }
+.who-tiles > li { display: flex; }
+.who-tile { flex: 1; display: flex; align-items: center; gap: calc(12 * var(--s)); box-sizing: border-box; min-width: 0; min-height: max(var(--ds-tap), calc(64 * var(--s))); padding: calc(8 * var(--s)) max(10px, calc(16 * var(--s))); border: 0; border-radius: calc(22 * var(--s)); background: var(--ds-card); color: var(--ds-text); text-align: left; font-family: "Bricolage Grotesque", system-ui, sans-serif; font-size: max(15px, calc(22 * var(--s) * var(--fk, 1))); font-weight: 800; line-height: 1.15; }
+button.who-tile { cursor: pointer; transition: transform .08s, background .12s; }
+button.who-tile:hover { background: #2D2470; }
+button.who-tile:active { transform: scale(.98); }
+.who-tile[data-dim="true"] { opacity: .6; }
+.who-av { position: relative; flex: none; display: inline-flex; }
+.who-check { position: absolute; top: -4px; right: -4px; width: 20px; height: 20px; display: grid; place-items: center; border-radius: 50%; background: var(--ds-lime); color: var(--ds-ink); font-size: 13px; font-weight: 800; }
+.who-name { min-width: 0; overflow-wrap: anywhere; }
+.who-name small { font-size: max(12px, .7em); font-weight: 700; color: var(--ds-soft); }
+
+.who-rank { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: calc(12 * var(--s)); width: 100%; max-width: calc(860 * var(--s)); min-width: min(100%, 300px); }
+.who-rank > li { display: flex; align-items: center; gap: max(8px, calc(14 * var(--s))); box-sizing: border-box; padding: calc(10 * var(--s)) max(10px, calc(18 * var(--s))); border-radius: calc(22 * var(--s)); background: var(--ds-card); border-left: calc(8 * var(--s)) solid var(--rank); text-align: left; font-family: "Bricolage Grotesque", system-ui, sans-serif; font-weight: 800; font-size: max(15px, calc(28 * var(--s) * var(--fk, 1))); line-height: 1.15; }
+.who-medal { flex: none; display: grid; place-items: center; width: max(30px, calc(46 * var(--s))); aspect-ratio: 1; border-radius: 50%; background: var(--rank); color: var(--ds-ink); }
+.who-rank .who-name { flex: 1; }
+.who-votes { flex: none; color: var(--ds-lime); white-space: nowrap; font-size: .85em; }
+
+.who-done { display: flex; flex-direction: column; align-items: center; gap: calc(10 * var(--s)); }
+
+.who-opts { display: grid; gap: calc(12 * var(--s)); width: 100%; grid-template-columns: repeat(auto-fit, minmax(min(100%, max(150px, calc(210 * var(--s)))), 1fr)); }
+.who-opt { position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: center; gap: 2px; box-sizing: border-box; min-height: max(86px, calc(110 * var(--s))); padding: calc(10 * var(--s)) max(14px, calc(18 * var(--s))); border: 0; border-radius: calc(24 * var(--s)); color: var(--ds-text); text-align: left; cursor: pointer; background: linear-gradient(135deg, color-mix(in srgb, var(--opt) 40%, transparent) 0%, var(--ds-card) 70%); }
+.who-opt[aria-checked="true"] { background: var(--ds-lime); color: var(--ds-ink); box-shadow: 0 0 0 3px var(--ds-text); }
+.who-opt > b { position: relative; max-width: 70%; font-family: "Bricolage Grotesque", system-ui, sans-serif; font-size: max(17px, calc(24 * var(--s))); font-weight: 800; line-height: 1.1; }
+.who-opt > span { position: relative; max-width: 75%; font-size: max(12px, calc(16 * var(--s))); font-weight: 700; opacity: .85; }
+.who-opt > i { position: absolute; right: -4px; bottom: -10px; font-style: normal; font-size: max(52px, calc(70 * var(--s))); line-height: 1; transform: rotate(-12deg); }
+.who-pills { display: flex; flex-wrap: wrap; gap: calc(10 * var(--s)); }
+.who-pill { min-height: var(--ds-tap); box-sizing: border-box; padding: 0 max(16px, calc(22 * var(--s))); border: 0; border-radius: 999px; background: var(--ds-card); color: var(--ds-text); font-family: inherit; font-size: max(15px, calc(19 * var(--s))); font-weight: 700; cursor: pointer; }
+.who-pill[aria-checked="true"], .who-pill[aria-pressed="true"] { background: var(--ds-lime); color: var(--ds-ink); }
+.who-field { min-height: var(--ds-tap); min-width: 0; box-sizing: border-box; padding: 0 max(14px, calc(20 * var(--s))); border: 2px solid var(--ds-line2); border-radius: 999px; background: var(--ds-card); color: var(--ds-text); font-family: inherit; font-size: max(15px, calc(19 * var(--s))); }
+.who-field::placeholder { color: var(--ds-soft); }
+.who-field:focus { outline: none; border-color: var(--ds-lime); }
+.who-setup { display: grid; gap: calc(16 * var(--s)); width: 100%; max-width: calc(900 * var(--s)); min-width: min(100%, 300px); text-align: left; }
+.who-setup[data-full="true"] { flex: 1; min-height: 0; overflow-y: auto; align-content: start; max-width: none; }
+.who-group { display: grid; gap: calc(8 * var(--s)); }
+.who-check-row { display: flex; align-items: center; gap: 12px; min-height: var(--ds-tap); font-weight: 700; }
+.who-check-row input { width: 22px; height: 22px; accent-color: var(--ds-lime); flex: none; }
+.who-card { box-sizing: border-box; padding: max(12px, calc(16 * var(--s))); border-radius: calc(24 * var(--s)); background: var(--ds-card); text-align: left; display: grid; gap: 6px; }

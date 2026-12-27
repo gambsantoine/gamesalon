@@ -158,7 +158,7 @@ export function buildMock(scenario: Scenario, role: Role, seed: number, mode: Te
       question: { id: "b1", text: ask === "title" ? "Quel est le titre de ce morceau ?" : "Qui interprète ce morceau ?", ask, choices, choiceCount: 4, multiple: false, correct: rv ? [correct] : undefined },
       track: rv ? { title: mode === "normal" ? title : "Je ne suis pas un héros (version longue)", artist: mode === "normal" ? artist : "Jean-Jacques Goldman & Michael Jones", cover: null } : undefined,
       answered, players: players.length, rights, finished: false, counts: rv ? choices.map((_, i) => (i === correct ? Math.ceil(players.length / 2) : 1)) : undefined,
-      answeredIds: common.answeredIds, iAnswered: iAnswered || undefined, myChoices,
+      answeredIds: common.answeredIds, iAnswered: role === "player" || role === "distance" ? iAnswered : undefined, myChoices,
       correct: rv && myChoices ? myChoices[0] === correct : undefined,
       gain: rv && myChoices && myChoices[0] === correct ? 500 + Math.floor(r() * 500) : undefined,
     };

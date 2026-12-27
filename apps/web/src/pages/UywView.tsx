@@ -1,11 +1,10 @@
 import { useEffect, useState } from "react";
 import type { RoomView } from "@salon/core";
 import { conn } from "../net";
-import { tu } from "../i18n";
-import { Avatar } from "../avatar";
+import { t, tu } from "../i18n";
 import { Timer } from "../Timer";
-import { fz, u } from "../display";
-import { Stage, stagePx } from "../Stage";
+import { Button, ChoiceCard, Choices, PlayerList } from "../ds";
+import { Blank, Clip, Headline, Lead, Rows, Scene, Steps, Sub, TextArea, type RowItem } from "../ds/undercover";
 
 /**
  * « Use Your Words » : chaque jeu se déroule toujours dans le même sens
@@ -30,7 +29,6 @@ export interface UywViewData {
 }
 
 const dataOf = (view: RoomView) => view.game?.view as UywViewData | undefined;
-const display: React.CSSProperties = { fontFamily: "'Bricolage Grotesque', system-ui, sans-serif" };
 const fill = (s: string, v: Record<string, number>) => s.replace(/\{(\w+)\}/g, (_, k) => String(v[k] ?? ""));
 const nameOf = (view: RoomView, id: string) => view.players.find((p) => p.playerId === id);
 const buzz = (ms = 25) => { try { navigator.vibrate?.(ms); } catch { /* non supporté */ } };
@@ -52,146 +50,97 @@ const header = (g: UywViewData) => g.game ? `${g.game.emoji} ${g.game.name} · $
 function PhaseTimer({ g, variant }: { g: UywViewData; variant: "ring" | "pill" | "bar" }) {
   if (g.endsAt <= 0) return null;
   const acting = g.phase === "action" || g.phase === "vote";
-  return <Timer endsAt={g.endsAt} totalMs={Math.max(1, g.endsAt - g.startedAt)} size={`max(3rem, ${u(64)})`} active tone={acting ? "active" : "passive"} variant={variant} />;
+  return <Timer endsAt={g.endsAt} totalMs={Math.max(1, g.endsAt - g.startedAt)} size="max(3rem, calc(64 * var(--s)))" active tone={acting ? "active" : "passive"} variant={variant} />;
 }
 
 /** Vidéo : la séquence de la manche est toujours muette ; la vidéo d'explication a une voix (retombe en muet si le navigateur refuse le son). */
-function Clip({ src, voice, big }: { src: string; voice?: boolean; big?: boolean }) {
+function Video({ src, voice }: { src: string; voice?: boolean }) {
   return <video key={src} src={src} autoPlay playsInline muted={!voice} loop={!voice} controls={false} aria-hidden={!voice}
-    onLoadedData={(e) => { const v = e.currentTarget; v.play().catch(() => { v.muted = true; v.play().catch(() => {}); }); }}
-    className="max-w-full rounded-[1.25rem] bg-black object-contain" style={{ maxHeight: big ? "46dvh" : "32dvh" }} />;
+    onLoadedData={(e) => { const v = e.currentTarget; v.play().catch(() => { v.muted = true; v.play().catch(() => {}); }); }} />;
 }
 
-/** Le sous-titre de la manche : début + zone à remplir (ou la réponse, si on la donne) + fin. Sans sous-titre, le texte brut. */
-function Subtitle({ g, answer, big }: { g: UywViewData; answer?: string; big?: boolean }) {
+/** L'énoncé de la manche : début + zone à remplir (ou la réponse, si on la donne) + fin. Sans sous-titre, le texte brut. */
+function PromptText({ g }: { g: UywViewData }) {
   const p = g.prompt;
   if (!p) return null;
-  if (p.before === undefined) return <>{answer ?? p.text}</>;
+  const text = p.text;
   return (
     <>
-      {p.before && <>{p.before} </>}
-      {answer !== undefined
-        ? <mark className="rounded bg-lime px-1.5 text-ink">{answer}</mark>
-        : <span aria-label="…" className="inline-block rounded border-b-4 border-lime align-baseline" style={{ minWidth: big ? "6ch" : "4ch" }}>&nbsp;</span>}
-      {p.after && <> {p.after}</>}
+      {(p.video || p.image) && <Clip>{p.video ? <Video src={p.video} /> : <img src={p.image} alt="" />}</Clip>}
+      <Headline text={text}>
+        {p.before === undefined ? text : <>{p.before && <>{p.before} </>}<Blank />{p.after && <> {p.after}</>}</>}
+      </Headline>
     </>
   );
 }
 
-/** Contenu commun aux deux écrans ; `big` = écran principal (tailles en unités fluides). */
-function Cards({ view, g, big, onPick, picked }: { view: RoomView; g: UywViewData; big?: boolean; onPick?: (id: string) => void; picked?: string | null }) {
+const cards = (g: UywViewData, onPick?: (id: string) => void, picked?: string | null) => {
   const mine = new Set(g.mine ?? []);
-  // Beaucoup de cartes : plus de colonnes et un texte plus petit, pour que tout tienne sans défilement. L'énoncé est affiché une fois au-dessus.
-  const n = g.cards?.length ?? 0, cols = n <= 4 ? 1 : n <= 8 ? 2 : 3, size = n <= 4 ? 34 : n <= 8 ? 26 : 18;
   return (
-    <ul className="m-0 grid w-full list-none gap-3 p-0" style={{ maxWidth: big ? u(1300) : undefined, gridTemplateColumns: big ? `repeat(${cols}, minmax(0, 1fr))` : "1fr", gap: big ? u(12) : undefined }}>
+    <Choices>
       {(g.cards ?? []).map((c) => {
-        const own = mine.has(c.id), chosen = picked === c.id;
-        const body = <><span className="min-w-0 flex-1 break-words text-left font-bold" style={big ? { ...display, fontSize: fz(size), fontWeight: 800 } : { fontSize: "1.125rem" }}>{c.text}</span>{own && <span className="shrink-0 text-sm font-bold text-soft">({tu.yours})</span>}</>;
-        const cls = `flex items-center gap-3 rounded-[1.25rem] px-4 py-3 ${chosen ? "bg-lime text-ink" : "bg-card text-[#F6F3FF]"}`;
-        return <li key={c.id} className="contents">{onPick
-          ? <button type="button" disabled={own || !!picked} onClick={() => onPick(c.id)} className={`${cls} min-h-14 active:scale-[.98] disabled:opacity-60`}>{body}</button>
-          : <div className={cls} style={big ? { padding: `${u(10)} ${u(20)}` } : undefined}>{body}</div>}</li>;
+        const own = mine.has(c.id);
+        return <ChoiceCard key={c.id} text={own ? `${c.text} (${tu.yours})` : c.text} state={picked === c.id ? "picked" : "idle"} onClick={onPick && !own && !picked ? () => onPick(c.id) : undefined} />;
       })}
-    </ul>
+    </Choices>
   );
-  void view;
+};
+
+function results(view: RoomView, g: UywViewData): RowItem[] {
+  return (g.results ?? []).map((r) => {
+    const a = r.author ? nameOf(view, r.author) : undefined;
+    return { id: r.id, avatar: a?.avatar, name: r.text, tags: [{ text: `${a ? a.pseudo : tu.decoy} · ${votesLabel(r.voters.length)}` }, { text: pointsLabel(r.points), tone: r.points < 0 ? "pink" : "lime" }] };
+  });
 }
 
-function Results({ view, g, big }: { view: RoomView; g: UywViewData; big?: boolean }) {
-  // Une ligne par réponse (l'énoncé est affiché une fois au-dessus) ; au-delà de 4 : plus de colonnes et un texte plus petit.
-  const n = g.results?.length ?? 0, cols = n <= 4 ? 1 : n <= 8 ? 2 : 3, size = n <= 3 ? 34 : n <= 5 ? 30 : n <= 8 ? 24 : 17;
-  return (
-    <ul className="m-0 grid w-full list-none gap-3 p-0" style={{ maxWidth: big ? u(1300) : undefined, gap: big ? u(10) : undefined, gridTemplateColumns: big ? `repeat(${cols}, minmax(0, 1fr))` : "1fr" }} aria-label={tu.results}>
-      {(g.results ?? []).map((r) => {
-        const a = r.author ? nameOf(view, r.author) : undefined;
-        return (
-          <li key={r.id} className="rounded-[1.25rem] bg-card px-4 py-3 text-left" style={big ? { padding: `${u(10)} ${u(20)}` } : undefined}>
-            <p className="m-0 break-words font-bold" style={big ? { ...display, fontSize: fz(size), fontWeight: 800 } : { fontSize: "1.125rem" }}>{r.text}</p>
-            <div className="mt-1 flex flex-wrap items-center gap-2" style={big ? { fontSize: fz(Math.round(size * 0.7)) } : { fontSize: ".95rem" }}>
-              {a ? <><Avatar seed={a.avatar} size={big ? stagePx(Math.round(size * 1.1)) : 28} /><b>{a.pseudo}</b></> : <b className="text-amber">{tu.decoy}</b>}
-              <span className="text-soft">· {votesLabel(r.voters.length)}</span>
-              <span className={`ml-auto font-extrabold ${r.points < 0 ? "text-pink" : "text-lime"}`}>{pointsLabel(r.points)}</span>
-            </div>
-          </li>
-        );
-      })}
-    </ul>
-  );
-}
-
-function Ranking({ view, g, big }: { view: RoomView; g: UywViewData; big?: boolean }) {
-  const rows = Object.entries(g.scores).sort((a, b) => b[1] - a[1]);
-  return (
-    <ol className="m-0 flex w-full list-none flex-col gap-2 p-0" style={{ maxWidth: big ? u(900) : undefined }} aria-label={tu.ranking}>
-      {rows.map(([id, pts], i) => {
-        const p = nameOf(view, id);
-        return (
-          <li key={id} className="flex items-center gap-3 rounded-[1.1rem] bg-card px-3 py-2" style={big ? { padding: `${u(8)} ${u(20)}` } : undefined}>
-            <span className="w-7 shrink-0 font-display font-extrabold text-soft" style={big ? { fontSize: fz(30) } : undefined}>{i + 1}</span>
-            <Avatar seed={p?.avatar ?? id} size={big ? 56 : 36} />
-            <span className="min-w-0 flex-1 truncate font-bold" style={big ? { fontSize: fz(30) } : { fontSize: "1.1rem" }}>{p?.pseudo ?? "?"}{id === view.you.playerId && <span className="ml-1.5 text-sm text-soft">({tu.you})</span>}</span>
-            <b className="text-lime" style={big ? { fontSize: fz(30) } : undefined}>{pts}</b>
-          </li>
-        );
-      })}
-    </ol>
-  );
+function ranking(view: RoomView, g: UywViewData): RowItem[] {
+  return Object.entries(g.scores).sort((a, b) => b[1] - a[1]).map(([id, pts], i) => {
+    const p = nameOf(view, id);
+    return { id, avatar: p?.avatar ?? id, name: `${i + 1}. ${p?.pseudo ?? "?"}${id === view.you.playerId ? ` (${tu.you})` : ""}`, tags: [{ text: String(pts), tone: "lime" as const }] };
+  });
 }
 
 /** Saisie de la réponse (joueur). Une seule réponse par manche. */
-function AnswerBox({ g }: { g: UywViewData }) {
+function AnswerBox({ g, remote }: { g: UywViewData; remote?: boolean }) {
   const [text, setText] = useState("");
   const [sent, setSent] = useState(false);
   const max = g.game?.maxAnswer ?? 60;
   useEffect(() => { setText(""); setSent(false); }, [g.gameIdx, g.round]); // nouvelle manche : on repart de zéro
-  if (g.iAnswered || sent) {
-    return <div className="grid place-items-center gap-1 py-6 text-center"><p className="m-0 font-display text-3xl font-extrabold text-lime" role="status">{tu.sent}</p><p className="m-0 text-soft">{tu.sentSub}</p><p className="m-0 font-bold">{fill(tu.answered, { n: g.answered, total: g.total })}</p></div>;
-  }
-  const submit = (e: React.FormEvent) => {
-    e.preventDefault();
+  if (g.iAnswered || sent) return <Lead title={tu.sent} tone="lime"><Sub>{tu.sentSub}</Sub>{!remote && <Sub>{fill(tu.answered, { n: g.answered, total: g.total })}</Sub>}</Lead>;
+  const submit = () => {
     if (!text.trim()) return;
     setSent(true); buzz();
     conn.send({ t: "play.act", name: "answer", data: { text } });
   };
-  return (
-    <form onSubmit={submit} className="flex w-full flex-col gap-2">
-      <textarea value={text} onChange={(e) => setText(e.target.value.slice(0, max))} maxLength={max} rows={3} placeholder={tu.placeholder} aria-label={tu.placeholder} autoFocus
-        className="w-full resize-none rounded-[1.1rem] border-2 border-line2 bg-card p-3 text-lg text-[#F6F3FF] outline-none focus:border-lime" />
-      <div className="flex items-center justify-between gap-3">
-        <span className="text-sm text-soft">{fill(tu.charsLeft, { n: max - text.length })}</span>
-        <button type="submit" disabled={!text.trim()} className="btn-lime min-h-12 px-6 py-2 text-lg">{tu.send}</button>
-      </div>
-    </form>
-  );
+  return <TextArea value={text} onChange={setText} onSubmit={submit} placeholder={tu.placeholder} send={tu.send} max={max} hint={fill(tu.charsLeft, { n: max - text.length })} />;
 }
 
-function Intro({ g, big }: { g: UywViewData; big?: boolean }) {
+function Intro({ g }: { g: UywViewData }) {
   if (!g.game) return null;
   return (
-    <div className="grid w-full place-items-center gap-3 text-center" style={{ maxWidth: big ? u(1100) : undefined }}>
-      {g.game.introVideo ? <Clip src={g.game.introVideo} voice big={big} /> : <span aria-hidden style={{ fontSize: big ? fz(120) : "4.5rem", lineHeight: 1 }}>{g.game.emoji}</span>}
-      <p className="m-0 text-soft" style={big ? { fontSize: fz(28) } : undefined}>{fill(tu.game, { n: g.gameIdx + 1, total: g.games })}</p>
-      <h1 className="m-0 font-display font-extrabold" style={big ? { ...display, fontSize: fz(84), lineHeight: 1.05 } : { fontSize: "2rem" }}>{g.game.name}</h1>
-      <p className="m-0 font-bold text-lime" style={big ? { fontSize: fz(36) } : { fontSize: "1.2rem" }}>{g.game.tagline}</p>
-      <ul className="m-0 grid list-none gap-1.5 p-0 text-left" style={big ? { fontSize: fz(30), gap: u(10) } : undefined}>
-        {g.game.rules.map((r, i) => <li key={i} className="flex gap-2"><b className="text-lime">{i + 1}.</b><span>{r}</span></li>)}
-      </ul>
-    </div>
+    <>
+      {g.game.introVideo ? <Clip><Video src={g.game.introVideo} voice /></Clip> : <span className="ds-emoji" aria-hidden>{g.game.emoji}</span>}
+      <Lead title={g.game.name}><Sub>{fill(tu.game, { n: g.gameIdx + 1, total: g.games })}</Sub><p className="ds-t-sub ds-balance" style={{ margin: 0, color: "var(--ds-lime)" }}>{g.game.tagline}</p></Lead>
+      <Steps items={g.game.rules} />
+    </>
   );
 }
 
-function PromptText({ g, big }: { g: UywViewData; big?: boolean }) {
-  if (!g.prompt) return null;
+/** Cadre commun : `Screen` (grand écran) ou scène téléphone ; même contenu dedans. */
+function Frame({ view, g, screen, children }: { view: RoomView; g: UywViewData; screen: boolean; children: React.ReactNode }) {
+  const done = g.phase === "done";
+  const barOn = (g.phase === "action" && !g.iAnswered) || g.phase === "vote";
   return (
-    <div className="grid w-full place-items-center gap-3 text-center" style={{ maxWidth: big ? u(1200) : undefined }}>
-      {g.prompt.video ? <Clip src={g.prompt.video} big={big} /> : g.prompt.image && <img src={g.prompt.image} alt="" className="max-h-[40dvh] max-w-full rounded-[1.25rem] object-contain" />}
-      <h1 className="m-0 break-words font-display font-extrabold" style={big ? { ...display, fontSize: fz(g.phase === "prompt" ? 80 : g.phase === "action" ? 56 : 40), lineHeight: 1.1 } : { fontSize: "clamp(1.4rem,4.2dvh,1.9rem)", lineHeight: 1.15 }}><Subtitle g={g} big={big} /></h1>
-    </div>
+    <Scene screen={screen} code={view.code} roomLabel={t.roomLabel} title={done ? (screen ? tu.finalRanking : undefined) : header(g) || tu.gameName} corners={view.you.role === "host" ? 2 : 1}
+      ring={done ? undefined : <PhaseTimer g={g} variant="ring" />} bar={barOn ? <PhaseTimer g={g} variant="bar" /> : undefined}>
+      <p className="sr-only" role="status" aria-live="polite">{g.prompt?.text ?? g.game?.name}</p>
+      {children}
+    </Scene>
   );
 }
 
-function PhoneUyw({ view, g }: { view: RoomView; g: UywViewData }) {
+/** Joueur qui agit : téléphone, ou PC / distanciel (`remote`) quand c'est à lui d'écrire ou de voter. */
+function Play({ view, g, remote }: { view: RoomView; g: UywViewData; remote?: boolean }) {
   const isPlayer = g.iAnswered !== undefined;
   const [pick, setPick] = useState<string | null>(null);
   useEffect(() => setPick(null), [g.gameIdx, g.round]);
@@ -200,69 +149,61 @@ function PhoneUyw({ view, g }: { view: RoomView; g: UywViewData }) {
   let body: React.ReactNode;
   if (g.phase === "intro") body = <Intro g={g} />;
   else if (g.phase === "prompt") body = <PromptText g={g} />;
-  else if (g.phase === "action") body = <><PromptText g={g} />{isPlayer && <AnswerBox g={g} />}</>;
-  else if (g.phase === "answers") body = <><h2 className="m-0 font-display text-2xl font-extrabold text-lime">{tu.answersTitle}</h2><p className="m-0 text-soft">{tu.answersSub}</p><PromptText g={g} /><Cards view={view} g={g} /></>;
+  else if (g.phase === "action") body = <><PromptText g={g} />{isPlayer && <AnswerBox g={g} remote={remote} />}</>;
+  else if (g.phase === "answers") body = <><Lead title={tu.answersTitle} tone="lime"><Sub>{tu.answersSub}</Sub></Lead><PromptText g={g} />{cards(g)}</>;
   else if (g.phase === "vote") {
     const done = g.iVoted || pick;
     body = <><PromptText g={g} />{done
-      ? <div className="grid place-items-center gap-1 py-4 text-center"><p className="m-0 font-display text-3xl font-extrabold text-lime" role="status">{tu.voted}</p><p className="m-0 text-soft">{tu.votedSub}</p><p className="m-0 font-bold">{fill(tu.waitVotes, { n: g.voted, total: g.total })}</p></div>
-      : <><p className="m-0 font-bold text-soft">{tu.voteTitle} · {tu.voteHint}</p><Cards view={view} g={g} onPick={isPlayer ? choose : undefined} picked={g.myVote ?? pick} /></>}</>;
-  } else if (g.phase === "results") body = <><h2 className="m-0 font-display text-2xl font-extrabold text-lime">{tu.results}</h2><PromptText g={g} /><Results view={view} g={g} />{me && g.gain && <p className="m-0 text-center font-bold">{fill(tu.yourGain, { n: g.gain[me] ?? 0 })}</p>}<Ranking view={view} g={g} /></>;
-  else body = <><h2 className="m-0 font-display text-3xl font-extrabold text-lime">{tu.finalRanking}</h2><Ranking view={view} g={g} /></>;
-  return (
-    <div className="flex min-h-full w-full flex-1 flex-col gap-3 overflow-y-auto">
-      <p className="sr-only" role="status" aria-live="polite">{g.prompt?.text ?? g.game?.name}</p>
-      {g.phase !== "done" && <p className="m-0 text-sm font-bold text-soft">{header(g)}</p>}
-      {(g.phase === "action" || g.phase === "vote") && !(g.iAnswered && g.phase === "action") && <PhaseTimer g={g} variant="bar" />}
-      {body}
-    </div>
-  );
+      ? <Lead title={tu.voted} tone="lime"><Sub role="status">{tu.votedSub}</Sub>{!remote && <Sub>{fill(tu.waitVotes, { n: g.voted, total: g.total })}</Sub>}</Lead>
+      : <><Sub>{tu.voteTitle} · {tu.voteHint}</Sub>{cards(g, isPlayer ? choose : undefined, g.myVote ?? pick)}</>}</>;
+  } else if (g.phase === "results") body = <>
+    <Lead title={tu.results} tone="lime">{me && g.gain && <Sub>{fill(tu.yourGain, { n: g.gain[me] ?? 0 })}</Sub>}</Lead>
+    <PromptText g={g} /><Rows items={results(view, g)} /><Sub>{tu.ranking}</Sub><Rows items={ranking(view, g)} />
+  </>;
+  else body = <><Lead title={tu.finalRanking} tone="lime" /><Rows items={ranking(view, g)} /></>;
+  return <Frame view={view} g={g} screen={!!remote}>{body}</Frame>;
 }
 
-function BigUyw({ view, g }: { view: RoomView; g: UywViewData }) {
-  const answered = new Set(g.answeredIds ?? []), voted = new Set(g.votedIds ?? []);
-  const who = g.phase === "action" ? answered : g.phase === "vote" ? voted : null;
+/** Écran principal : TV, ou PC / distanciel quand ce n'est pas à lui d'agir. */
+function Watch({ view, g }: { view: RoomView; g: UywViewData }) {
+  const tv = view.you.role === "display";
+  const who = g.phase === "action" ? new Set(g.answeredIds) : g.phase === "vote" ? new Set(g.votedIds) : null;
   let body: React.ReactNode;
-  if (g.phase === "intro") body = <Intro g={g} big />;
-  else if (g.phase === "prompt") body = <PromptText g={g} big />;
-  else if (g.phase === "action") body = <><PromptText g={g} big /><p style={{ ...display, margin: 0, fontSize: fz(34), fontWeight: 800, color: "#C6FF3D" }}>{fill(tu.answered, { n: g.answered, total: g.total })}</p></>;
-  else if (g.phase === "answers" || g.phase === "vote") body = <><PromptText g={g} big /><Cards view={view} g={g} big />{g.phase === "vote" && <p style={{ ...display, margin: 0, fontSize: fz(34), fontWeight: 800, color: "#C6FF3D" }}>{fill(tu.waitVotes, { n: g.voted, total: g.total })}</p>}</>;
-  else if (g.phase === "results") body = <><PromptText g={g} big /><Results view={view} g={g} big /></>;
-  else body = <><h1 style={{ ...display, margin: 0, fontSize: fz(64), fontWeight: 800 }}>{tu.finalRanking}</h1><Ranking view={view} g={g} big /></>;
+  if (g.phase === "intro") body = <Intro g={g} />;
+  else if (g.phase === "prompt") body = <PromptText g={g} />;
+  else if (g.phase === "action") body = <PromptText g={g} />;
+  else if (g.phase === "answers" || g.phase === "vote") body = <><PromptText g={g} />{cards(g)}</>;
+  else if (g.phase === "results") body = <><PromptText g={g} /><Rows items={results(view, g)} autoScroll={tv} /></>;
+  else body = <><Lead title={tu.finalRanking} /><Rows items={ranking(view, g)} autoScroll={tv} /></>;
   return (
-    <Stage view={view} label={header(g) || tu.gameName} timer={g.phase !== "done" ? <PhaseTimer g={g} variant="ring" /> : undefined}>
+    <Frame view={view} g={g} screen>
       {body}
-      {who && (
-        <ul className="m-0 flex list-none flex-wrap justify-center p-0" style={{ gap: u(16) }} aria-hidden>
-          {g.phase !== "done" && view.players.map((p) => <li key={p.playerId} style={{ opacity: who.has(p.playerId) ? 1 : .35 }}><Avatar seed={p.avatar} size={56} /></li>)}
-        </ul>
-      )}
-    </Stage>
+      {who && <PlayerList players={view.players} markIds={who} offIds={new Set(view.players.filter((p) => !who.has(p.playerId)).map((p) => p.playerId))} autoScroll={tv} />}
+    </Frame>
   );
 }
 
-/** `big` = écran principal ; sinon téléphone. */
+/** `big` = écran principal (TV, PC, distanciel) ; sinon téléphone. */
 export function UywView({ view, big }: { view: RoomView; big?: boolean; timerSlot?: HTMLElement | null }) {
   const g = dataOf(view);
   if (!g) return null;
-  if (!big) return <PhoneUyw view={view} g={g} />;
+  if (!big) return <Play view={view} g={g} />;
   // Joueur sur grand écran (PC, tablette, distanciel) : il écrit et vote ici.
   const mustAct = view.you.role !== "display" && g.iAnswered !== undefined && ((g.phase === "action" && !g.iAnswered) || (g.phase === "vote" && !g.iVoted));
-  return mustAct ? <div className="flex min-h-0 w-full max-w-2xl flex-1 flex-col overflow-y-auto pt-10"><PhoneUyw view={view} g={g} /></div> : <BigUyw view={view} g={g} />;
+  return mustAct ? <Play view={view} g={g} remote /> : <Watch view={view} g={g} />;
 }
 
 /** Boutons de l'hôte pendant la partie : passer à la phase suivante, terminer. */
 export function UywHostControls({ view, wide }: { view: RoomView; wide?: boolean }) {
   const g = dataOf(view);
   if (!g || g.phase === "done") return null;
-  const ghost = wide ? "d-ghost" : "btn-ghost px-5 py-3 text-lg", lime = wide ? "d-lime" : "btn-lime px-5 py-3 text-lg";
   const order = wide ? { order: 1 } : undefined;
   const cmd = (name: string) => () => conn.send({ t: "host.cmd", name });
   const label = { intro: tu.startNow, prompt: tu.skip, action: tu.closeWrite, answers: tu.toVote, vote: tu.closeVote, results: tu.next }[g.phase];
   return (
     <>
-      <button type="button" onClick={cmd("skip")} className={lime} style={order}>{label} ›</button>
-      <button type="button" onClick={cmd("end")} className={ghost} style={order}>{tu.endGame}</button>
+      <Button onClick={cmd("skip")} style={order}>{label} ›</Button>
+      <Button variant="ghost" onClick={cmd("end")} style={order}>{tu.endGame}</Button>
     </>
   );
 }

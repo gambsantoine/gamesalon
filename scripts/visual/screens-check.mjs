@@ -93,7 +93,8 @@ async function worker() {
     let issues;
     try {
       await page.goto(url, { waitUntil: "load" });
-      await page.waitForTimeout(450);
+      await page.waitForFunction(() => (document.body.innerText || "").trim().length > 2, null, { timeout: 4000 }).catch(() => {});
+      await page.waitForTimeout(350);
       issues = await page.evaluate(inspect);
       if (issues.length && shots) await page.screenshot({ path: `${OUT}/${c.sc}_${c.role}_${c.text}_${c.sz}.png` });
     } catch (e) { issues = [`erreur:${String(e).slice(0, 80)}`]; }

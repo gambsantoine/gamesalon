@@ -1,0 +1,65 @@
+/* Design system, briques du quiz (et des jeux à choix colorés) : cartes de réponse, verdict, classement, attente.
+ * Même règles que tokens.css : unité --s, planchers lisibles, texte jamais tronqué, trop de contenu = la zone défile. */
+.dq-meta { display: inline-flex; flex-wrap: wrap; align-items: center; gap: calc(8 * var(--s)); margin: 0; font-size: max(14px, calc(24 * var(--s) * var(--fk, 1))); font-weight: 700; color: var(--ds-soft); }
+.ds-head-title .dq-meta { font-size: inherit; justify-content: center; }
+.dq-tag { background: var(--ds-card); color: var(--ds-text); border-radius: 999px; padding: calc(2 * var(--s)) max(10px, calc(14 * var(--s))); font-size: max(12px, calc(16 * var(--s))); font-weight: 700; }
+.dq-note { margin: 0; color: var(--ds-soft); font-size: max(14px, calc(24 * var(--s) * var(--fk, 1))); font-weight: 700; text-wrap: balance; overflow-wrap: anywhere; }
+.dq-img { display: block; max-width: 100%; max-height: calc(170 * var(--s)); object-fit: contain; border-radius: calc(24 * var(--s)); flex: 0 1 auto; min-height: 0; }
+.dq-bar { width: 100%; flex: none; }
+
+/* ---- Réponses : une couleur et une forme par choix ---- */
+.dq-grid { --dq-base: 30; --dq-h: 104; list-style: none; margin: 0; padding: calc(6 * var(--s)); box-sizing: border-box; width: 100%; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: calc(14 * var(--s)); }
+.dq-grid > li { display: flex; min-width: 0; }
+.dq-grid > li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.dq-grid[data-len="m"] { --k1: .85; } .dq-grid[data-len="l"] { --k1: .72; } .dq-grid[data-n="many"] { --k2: .85; }
+@media (max-width: 767px) {
+  .dq-grid { --dq-base: 22; --dq-h: 64; grid-template-columns: 1fr; gap: calc(10 * var(--s)); }
+  .dq-grid > li:last-child:nth-child(odd) { grid-column: auto; }
+}
+.dq-ans { display: flex; align-items: center; gap: calc(14 * var(--s)); width: 100%; box-sizing: border-box; min-height: max(var(--ds-tap), calc(var(--dq-h) * var(--s) * var(--k2, 1))); padding: calc(8 * var(--s)) calc(22 * var(--s)) calc(8 * var(--s)) calc(12 * var(--s)); border: 0; border-radius: calc(30 * var(--s)); background: var(--c); color: var(--k); font-family: "Bricolage Grotesque", system-ui, sans-serif; font-weight: 800; font-size: max(16px, calc(var(--dq-base) * var(--k1, 1) * var(--k2, 1) * var(--s))); line-height: 1.12; text-align: left; overflow-wrap: anywhere; cursor: pointer; transition: opacity .15s; }
+div.dq-ans { cursor: default; }
+.dq-ans[data-state="picked"] { box-shadow: 0 0 0 calc(5 * var(--s)) var(--ds-text); }
+.dq-ans[data-state="right"] { box-shadow: 0 0 0 calc(6 * var(--s)) var(--ds-text); }
+.dq-ans[data-state="dim"] { opacity: .4; }
+.dq-ans[data-mine="true"] { box-shadow: 0 0 0 calc(4 * var(--s)) rgba(246, 243, 255, .6); }
+.dq-shape { flex: none; display: grid; place-items: center; width: max(32px, calc(60 * var(--s))); aspect-ratio: 1; border-radius: 50%; background: rgba(15, 11, 36, .22); }
+.dq-shape svg { width: 55%; height: 55%; }
+.dq-box { flex: none; display: grid; place-items: center; width: max(22px, calc(34 * var(--s))); aspect-ratio: 1; box-sizing: border-box; border: 3px solid currentColor; border-radius: calc(8 * var(--s)); font-size: max(14px, calc(22 * var(--s))); }
+.dq-box[data-on="true"] { background: var(--ds-ink); color: var(--ds-text); }
+.dq-ans-img { flex: none; height: calc(72 * var(--s)); min-height: 36px; aspect-ratio: 1; object-fit: contain; border-radius: calc(14 * var(--s)); }
+.dq-ans-text { flex: 1; min-width: 0; }
+.dq-count { flex: none; margin-left: auto; box-sizing: border-box; min-width: max(32px, calc(64 * var(--s))); padding: calc(4 * var(--s)) calc(16 * var(--s)); border-radius: 999px; background: rgba(15, 11, 36, .4); color: var(--ds-text); font-size: max(14px, calc(26 * var(--s))); text-align: center; font-variant-numeric: tabular-nums; }
+
+/* ---- Verdict (bonne réponse / raté / partiel) ---- */
+.dq-verdict { display: flex; flex-direction: column; align-items: center; gap: calc(14 * var(--s)); text-align: center; }
+.dq-verdict > div { display: grid; gap: calc(4 * var(--s)); justify-items: center; min-width: 0; }
+.dq-verdict p { margin: 0; overflow-wrap: anywhere; }
+.dq-verdict[data-row="true"] { flex-direction: row; text-align: left; }
+.dq-verdict[data-row="true"] > div { justify-items: start; }
+.dq-vi { flex: none; display: grid; place-items: center; width: max(72px, calc(120 * var(--s))); aspect-ratio: 1; border-radius: 50%; background: var(--ds-lime); }
+.dq-vi[data-kind="part"] { background: #FFB43D; } .dq-vi[data-kind="ko"] { background: var(--ds-pink); }
+.dq-vi svg { width: 52%; height: 52%; }
+[data-row="true"] > .dq-vi { width: max(var(--ds-tap), calc(56 * var(--s))); }
+
+/* ---- Attente : rien à faire ---- */
+.dq-center { flex: 1; min-height: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: calc(18 * var(--s)); text-align: center; }
+.dq-center > .dq-hourglass { display: grid; place-items: center; width: max(80px, calc(160 * var(--s))); aspect-ratio: 1; border-radius: 50%; background: var(--ds-card); }
+.dq-hourglass svg { width: 45%; height: 45%; }
+
+/* ---- Qui a répondu, et à quelle vitesse ---- */
+.dq-col { display: flex; flex-direction: column; align-items: center; gap: calc(14 * var(--s)); width: 100%; flex: 1; min-height: 0; }
+.dq-rank { list-style: none; margin: 0; padding: 0; width: 100%; max-width: calc(900 * var(--s)); flex: 0 1 auto; min-height: 0; display: flex; flex-direction: column; gap: calc(8 * var(--s)); overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--ds-lime) var(--ds-card); }
+.dq-row { flex: none; display: grid; grid-template-columns: 2.2ch auto minmax(0, 1fr) auto auto; align-items: center; gap: calc(12 * var(--s)); box-sizing: border-box; min-height: max(var(--ds-tap), calc(64 * var(--s))); padding: calc(6 * var(--s)) calc(16 * var(--s)) calc(6 * var(--s)) calc(12 * var(--s)); border-radius: 999px; background: var(--ds-panel); font-size: max(14px, calc(24 * var(--s))); font-weight: 700; text-align: left; }
+.dq-row[data-first="true"] { background: var(--ds-lime); color: var(--ds-ink); }
+.dq-row[data-me="true"] { box-shadow: inset 0 0 0 2px var(--ds-lime); }
+.dq-row[data-off="true"] { opacity: .6; }
+.dq-row b { font-family: "Bricolage Grotesque", system-ui, sans-serif; font-weight: 800; text-align: center; }
+.dq-row .dq-name { min-width: 0; overflow-wrap: anywhere; font-family: "Bricolage Grotesque", system-ui, sans-serif; font-weight: 800; }
+.dq-row .dq-val { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.dq-ok { display: grid; place-items: center; width: max(24px, calc(36 * var(--s))); aspect-ratio: 1; border-radius: 50%; background: var(--ds-ink); color: var(--ds-lime); font-size: max(12px, calc(20 * var(--s))); }
+.dq-ok[data-ko="true"] { background: var(--ds-pink); color: var(--ds-ink); }
+
+/* ---- Ceux qui ont déjà répondu ---- */
+.dq-answered { display: inline-flex; align-items: center; gap: calc(14 * var(--s)); font-size: max(14px, calc(22 * var(--s))); font-weight: 700; }
+.dq-stack { display: inline-flex; align-items: center; padding-left: calc(12 * var(--s)); }
+.dq-stack > span { margin-left: calc(-12 * var(--s)); border: 3px solid var(--ds-panel); border-radius: 50%; display: flex; }

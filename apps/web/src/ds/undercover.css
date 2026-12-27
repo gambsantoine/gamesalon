@@ -1,0 +1,41 @@
+/* Composants d'interface de jeu (en-tête de scène, liste de joueurs avec indices, saisie) : tailles en --s, planchers lisibles. */
+.ds-lead { flex: none; display: grid; gap: calc(8 * var(--s)); justify-items: center; max-width: 100%; }
+.ds-lead[data-tone="lime"] .ds-prompt { color: var(--ds-lime); }
+.ds-lead[data-tone="pink"] .ds-prompt { color: var(--ds-pink-soft); }
+.ds-sub { margin: 0; color: var(--ds-soft); font-weight: 600; max-width: 100%; }
+
+.ds-steps { flex: none; list-style: none; margin: 0; padding: 0; display: grid; gap: calc(8 * var(--s)); width: 100%; max-width: calc(900 * var(--s)); text-align: left; font-size: max(14px, calc(21 * var(--s))); line-height: 1.35; color: #E4DEFF; }
+.ds-steps li { display: flex; gap: calc(10 * var(--s)); }
+.ds-steps b { color: var(--ds-lime); flex: none; }
+
+.ds-rows { flex: 0 1 auto; min-height: 0; width: 100%; list-style: none; margin: 0; padding: 0; display: grid; gap: calc(10 * var(--s)); align-content: start; text-align: left; overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--ds-lime) var(--ds-card); grid-template-columns: repeat(auto-fit, minmax(min(100%, max(240px, calc(400 * var(--s)))), 1fr)); }
+.ds-row { display: flex; align-items: center; gap: calc(12 * var(--s)); width: 100%; height: 100%; box-sizing: border-box; min-height: var(--ds-tap); padding: calc(8 * var(--s)) calc(14 * var(--s)); border-radius: calc(20 * var(--s)); border: 2px solid var(--ds-line2); background: var(--ds-card); color: inherit; font: inherit; text-align: left; }
+button.ds-row { cursor: pointer; }
+.ds-row[data-on="true"] { border-color: var(--ds-lime); }
+.ds-row[data-dim="true"] { opacity: .45; }
+.ds-row-main { display: grid; gap: 4px; min-width: 0; flex: 1; }
+.ds-row-name { font-family: "Bricolage Grotesque", system-ui, sans-serif; font-size: max(15px, calc(22 * var(--s))); font-weight: 800; line-height: 1.15; overflow-wrap: anywhere; }
+.ds-row-tags { display: flex; flex-wrap: wrap; gap: 4px; }
+.ds-tag { background: var(--ds-line); border-radius: calc(14 * var(--s)); padding: 2px max(10px, calc(12 * var(--s))); font-size: max(13px, calc(18 * var(--s))); font-weight: 700; line-height: 1.25; overflow-wrap: anywhere; }
+.ds-tag[data-tone] { background: none; padding: 0; font-size: max(14px, calc(20 * var(--s))); }
+.ds-tag[data-tone="lime"] { color: var(--ds-lime); }
+.ds-tag[data-tone="pink"] { color: var(--ds-pink-soft); }
+
+.ds-entry { display: flex; gap: calc(10 * var(--s)); width: min(100%, calc(620 * var(--s))); flex: none; }
+.ds-field { flex: 1; min-width: 0; box-sizing: border-box; min-height: max(var(--ds-tap), calc(52 * var(--s))); padding: calc(8 * var(--s)) calc(16 * var(--s)); border-radius: calc(16 * var(--s)); border: 2px solid var(--ds-line2); background: var(--ds-card); color: var(--ds-text); font: inherit; font-size: max(16px, calc(22 * var(--s))); outline: none; }
+.ds-field:focus { border-color: var(--ds-lime); }
+.ds-entry-stack { flex-direction: column; }
+textarea.ds-field { resize: none; }
+.ds-entry-row { display: flex; align-items: center; justify-content: space-between; gap: calc(12 * var(--s)); }
+
+.ds-slot { width: min(100%, calc(560 * var(--s))); flex: none; }
+
+/* Téléphone : même scène que Screen (repère, chrono, contenu défilant, pied), sans code de room (déjà affiché par la page). */
+.ds-phone { display: flex; flex-direction: column; flex: 1; min-height: 0; width: 100%; gap: calc(12 * var(--s)); color: var(--ds-text); }
+.ds-phone > .ds-body { padding-inline: 0; }
+
+.ds-blank { display: inline-block; min-width: 4ch; border-bottom: calc(4 * var(--s)) solid var(--ds-lime); }
+.ds-clip { flex: none; display: grid; place-items: center; max-width: 100%; }
+.ds-clip > video, .ds-clip > img { max-width: 100%; max-height: 30dvh; border-radius: calc(20 * var(--s)); background: #000; object-fit: contain; }
+@media (min-width: 768px) { .ds-clip > video, .ds-clip > img { max-height: 40dvh; } }
+.ds-emoji { font-size: max(56px, calc(110 * var(--s))); line-height: 1; }

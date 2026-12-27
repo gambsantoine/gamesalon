@@ -1,0 +1,46 @@
+/* Composants du Blind test (ds/blind.tsx) : même hiérarchie sur grand écran et téléphone, tout en --s. */
+.bt-stage { display: flex; align-items: center; justify-content: center; gap: calc(48 * var(--s)); width: 100%; min-width: 0; }
+.bt-text { display: flex; flex-direction: column; align-items: flex-start; gap: calc(14 * var(--s)); flex: 0 1 calc(640 * var(--s)); min-width: 0; text-align: left; }
+.bt-text > * { max-width: 100%; margin: 0; }
+.bt-art { flex: none; width: clamp(96px, calc(280 * var(--s)), 40vh); aspect-ratio: 1; box-sizing: border-box; }
+.bt-vinyl[data-spin="true"] { animation: bt-spin 6s linear infinite; }
+.bt-cover { border-radius: calc(36 * var(--s)); object-fit: cover; box-shadow: 0 0 0 3px var(--ds-line); background: var(--ds-card); display: grid; place-items: center; font-size: calc(80 * var(--s)); color: var(--ds-soft); }
+.bt-soft { color: var(--ds-soft); }
+.bt-pink { color: var(--ds-pink); }
+.bt-warn { color: #FFB43D; font-weight: 700; margin: 0; }
+.bt-badge { display: inline-block; border-radius: 999px; padding: calc(4 * var(--s)) max(12px, calc(18 * var(--s))); background: var(--ds-pink); color: var(--ds-ink); font-family: "Bricolage Grotesque", system-ui, sans-serif; font-size: max(13px, calc(20 * var(--s))); font-weight: 800; }
+.bt-badge[data-ok="true"] { background: var(--ds-lime); }
+.bt-meta { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; }
+.bt-actions { display: flex; flex-wrap: wrap; align-items: center; gap: calc(12 * var(--s)); }
+.bt-answers { display: flex; flex-direction: column; align-items: center; gap: calc(10 * var(--s)); width: 100%; min-height: 0; }
+.bt-answers .ds-players { max-height: max(96px, calc(190 * var(--s))); }
+
+.bt-eq { display: flex; align-items: flex-end; justify-content: center; gap: calc(8 * var(--s)); width: min(100%, calc(900 * var(--s))); height: max(28px, calc(70 * var(--s))); flex: none; }
+.bt-eq i { flex: 1 1 0; max-width: calc(26 * var(--s)); height: 100%; border-radius: 999px; background: var(--c); transform: scaleY(.12); transform-origin: bottom; }
+.bt-eq[data-on="true"] i { animation: bt-bounce .8s ease-in-out infinite alternate; }
+
+.bt-rows { list-style: none; margin: 0; padding: 0; display: grid; gap: calc(8 * var(--s)); width: 100%; max-width: calc(820 * var(--s)); flex: 0 1 auto; min-height: 0; overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--ds-lime) var(--ds-card); }
+.bt-row { display: flex; align-items: center; gap: calc(12 * var(--s)); box-sizing: border-box; min-height: max(var(--ds-tap), calc(56 * var(--s))); padding: calc(6 * var(--s)) calc(16 * var(--s)) calc(6 * var(--s)) calc(8 * var(--s)); border-radius: 999px; background: var(--ds-panel); font-size: max(14px, calc(22 * var(--s))); font-weight: 700; text-align: left; }
+.bt-row[data-tone="first"] { background: var(--ds-lime); color: var(--ds-ink); }
+.bt-row[data-me="true"] { box-shadow: 0 0 0 calc(3 * var(--s)) var(--ds-lime); }
+.bt-row[data-off="true"] { opacity: .65; }
+.bt-row .bt-rank { min-width: 2ch; text-align: center; font-family: "Bricolage Grotesque", system-ui, sans-serif; font-weight: 800; }
+.bt-row .bt-name { flex: 1; min-width: 0; overflow-wrap: anywhere; font-family: "Bricolage Grotesque", system-ui, sans-serif; font-weight: 800; }
+.bt-row .bt-meta-t { text-align: right; font-variant-numeric: tabular-nums; }
+.bt-pill { border-radius: 999px; padding: 2px 12px; background: var(--ds-lime); color: var(--ds-ink); font-family: "Bricolage Grotesque", system-ui, sans-serif; font-weight: 800; white-space: nowrap; }
+.bt-row[data-tone="first"] .bt-pill { background: var(--ds-ink); color: var(--ds-lime); }
+.bt-pill[data-bad="true"] { background: var(--ds-pink); color: var(--ds-ink); }
+
+.bt-verdict { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: center; gap: calc(6 * var(--s)) calc(16 * var(--s)); box-sizing: border-box; width: 100%; max-width: calc(820 * var(--s)); padding: calc(10 * var(--s)) calc(24 * var(--s)); border-radius: calc(28 * var(--s)); background: var(--ds-lime); color: var(--ds-ink); font-family: "Bricolage Grotesque", system-ui, sans-serif; font-size: max(16px, calc(26 * var(--s))); font-weight: 800; }
+.bt-verdict[data-ok="false"] { background: var(--ds-pink); }
+
+@media (max-width: 767px) {
+  .bt-stage { flex-direction: column; gap: calc(14 * var(--s)); }
+  .bt-text { align-items: center; text-align: center; flex-basis: auto; width: 100%; }
+  .bt-art { width: clamp(72px, calc(150 * var(--s)), 18vh); }
+  .bt-eq { height: max(28px, calc(48 * var(--s))); }
+  .bt-cover { border-radius: calc(24 * var(--s)); }
+}
+@keyframes bt-spin { to { transform: rotate(360deg); } }
+@keyframes bt-bounce { from { transform: scaleY(.12); } to { transform: scaleY(1); } }
+@media (prefers-reduced-motion: reduce) { .bt-vinyl[data-spin="true"] { animation: none; } .bt-eq[data-on="true"] i { animation: none; transform: scaleY(.5); } }
