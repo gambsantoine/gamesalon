@@ -73,7 +73,7 @@ export type ClientMessage = z.infer<typeof clientMessage>;
 
 export type ErrorCode =
   | "bad_message" | "forbidden" | "room_not_found" | "room_locked" | "room_full"
-  | "room_closed" | "pseudo_invalid" | "pseudo_taken" | "no_game" | "bad_phase" | "kicked" | "rate_limited";
+  | "room_closed" | "pseudo_invalid" | "pseudo_taken" | "no_game" | "bad_mode" | "bad_phase" | "kicked" | "rate_limited";
 
 /**
  * salon : une TV affiche, tous jouent sur leur téléphone (le premier joueur est admin).

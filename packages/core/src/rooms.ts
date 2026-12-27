@@ -253,12 +253,22 @@ export class RoomManager {
 
   // ---- Jeu -------------------------------------------------------------
 
+  private playable(room: Room, module: GameModule): boolean {
+    return !(module.requiresDisplay && room.mode === "distance");
+  }
+
+  private requirePlayable(room: Room, module: GameModule): void {
+    if (!this.playable(room, module)) throw new RoomError("bad_mode", "Ce jeu demande un écran partagé (télé ou PC)");
+  }
+
   /** Choix du jeu par l'hôte dans le lobby : visible de tous avant le lancement. */
   selectGame(roomId: string, by: string, gameId: string): void {
     const room = this.get(roomId);
     this.requireHost(room, by);
     if (room.phase !== "lobby") throw new RoomError("bad_phase", "Le choix se fait dans le lobby");
-    if (!this.games.has(gameId)) throw new RoomError("no_game", "Jeu inconnu");
+    const module = this.games.get(gameId);
+    if (!module) throw new RoomError("no_game", "Jeu inconnu");
+    this.requirePlayable(room, module);
     room.selectedGame = gameId;
   }
 
@@ -275,6 +285,7 @@ export class RoomManager {
     this.requireHost(room, by);
     const module = this.games.get(gameId);
     if (!module) throw new RoomError("no_game", "Jeu inconnu");
+    this.requirePlayable(room, module);
     const players = [...room.players.values()].filter((p) => this.isPlayer(room, p, module));
     if (module.maxPlayers && players.length > module.maxPlayers) throw new RoomError("bad_message", `${module.maxPlayers} joueurs maximum pour ce jeu`);
     if (module.minPlayers && players.length < module.minPlayers) throw new RoomError("bad_message", `Il faut au moins ${module.minPlayers} joueurs pour ce jeu`);
@@ -438,7 +449,7 @@ export class RoomManager {
       locked: room.locked, hostId: room.hostId, selectedGame: room.selectedGame, choosing: room.choosing, players,
       ...(room.phase === "lobby" ? { suggest: { mine: playerId ? room.suggestions.get(playerId)?.length ?? 0 : 0, total: [...room.suggestions.values()].reduce((n, l) => n + l.length, 0), max: SUGGEST_MAX_EACH } } : {}),
       you: { role: effRole, playerId },
-      games: [...this.games.keys()],
+      games: [...this.games.values()].filter((g) => this.playable(room, g)).map((g) => g.id),
       game: room.game
         ? {
             id: room.game.module.id,

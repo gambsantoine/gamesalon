@@ -31,6 +31,8 @@ export interface GameModule<Config = unknown, State = unknown> {
   id: string;
   /** L'hôte joue aussi en mode « host » (jeux de groupe) ; sinon il n'y est qu'animateur. */
   hostPlays?: boolean;
+  /** Jeu qui exige un écran partagé (télé ou PC de l'hôte) : refusé et masqué en mode « distance ». */
+  requiresDisplay?: boolean;
   /** Effectif accepté (joueurs, hôte compris s'il joue). Au-delà ou en dessous, le lancement est refusé. */
   minPlayers?: number;
   maxPlayers?: number;

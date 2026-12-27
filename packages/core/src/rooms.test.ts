@@ -313,3 +313,28 @@ describe("mode host : jeux où l'hôte joue", () => {
     expect(start(false).game!.view).toEqual({ state: ["p"], role: "display" });
   });
 });
+
+describe("jeu à écran partagé", () => {
+  const shared = { ...fakeGame, id: "shared", requiresDisplay: true } as never;
+  function roomIn(mode: "salon" | "distance") {
+    const m = new RoomManager({ now: () => 1_000_000, random: () => 0.42 });
+    m.registerGame(fakeGame as never);
+    m.registerGame(shared);
+    const { roomId } = m.createRoom(mode);
+    m.join(roomId, "p1", "Alice", "🙂");
+    m.claimHost(roomId, "p1");
+    return { m, roomId };
+  }
+  it("en distanciel : masqué, non sélectionnable, non lançable", () => {
+    const { m, roomId } = roomIn("distance");
+    expect(m.view(roomId, "player", "p1").games).toEqual(["fake"]);
+    expect(code(() => m.selectGame(roomId, "p1", "shared"))).toBe("bad_mode");
+    expect(code(() => m.startGame(roomId, "p1", "shared", undefined))).toBe("bad_mode");
+  });
+  it("en salon : proposé et lançable", () => {
+    const { m, roomId } = roomIn("salon");
+    expect(m.view(roomId, "player", "p1").games).toEqual(["fake", "shared"]);
+    m.selectGame(roomId, "p1", "shared");
+    m.startGame(roomId, "p1", "shared", undefined);
+  });
+});
