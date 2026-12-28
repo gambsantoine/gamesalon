@@ -1,6 +1,6 @@
 # Loup-Garou (jeu de salon, écran partagé obligatoire)
 
-Moteur : `packages/games/werewolf/src` (logique pure, sans écran). Id `werewolf`, `hostPlays`, `requiresDisplay`, **6 à 20 joueurs**.
+Moteur : `packages/games/werewolf/src` (logique pure, sans écran). Id `werewolf`, `hostPlays`, `requiresDisplay`, **5 à 20 joueurs**.
 Règles de référence : Wolfy (rôles, variantes, « Wolfy en jeu »). Contrat de données : `types.ts`.
 
 ## Organisation du code
@@ -59,7 +59,7 @@ Village : plus aucun loup (ni solitaire). Loups : plus aucun non-loup. Amoureux 
 
 ## Composition et réglages (`WwOptions`)
 `composition` (rôle → nombre), `revealDead` (défaut `true`), `pace` (`fast|normal|long`, défaut `normal`), `voice`, `music` (défaut `true`).
-- `suggestComposition(n)` : ≈ 1 loup pour 4, puis Voyante, Sorcière, Chasseur, Cupidon, Petite Fille, Garde, Chaperon Rouge, le reste en villageois (valide de 6 à 20).
+- `suggestComposition(n)` : ≈ 1 loup pour 4, puis Voyante, Sorcière, Chasseur, Cupidon, Petite Fille, Garde, Chaperon Rouge, le reste en villageois (valide de 5 à 20 ; à 5 : Loup-Garou, Voyante, Sorcière, 2 Villageois).
 - `validateComposition(c, n)` → `{ ok, errors[], composition (ajouts compris), added }`. Règles : rôles connus et disponibles ; **une seule carte** de chaque rôle sauf Villageois et Loup-Garou ; **une seule variante par rôle de base** ; ajouts automatiques (Rouge ⇒ Chasseur, Bleu ⇒ +2 Villageois, Rose ⇒ Cupidon) ; somme = nombre de joueurs ; ≥ 1 loup et ≥ 1 non-loup.
 - `initialState` revalide tout (jamais confiance au client) et lève `RoomError("bad_message", …)`. Sans `composition`, la composition conseillée est prise.
 

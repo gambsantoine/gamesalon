@@ -14,6 +14,7 @@ export const ROLE_LABELS: Record<RoleId, string> = {
   "blue-hood": "Chaperon Bleu", "pink-hood": "Chaperon Rose", "wolf-hood": "Chaperon Loup", pillager: "Pillard",
   healer: "Guérisseuse", poisoner: "Empoisonneuse", "chatty-seer": "Voyante Bavarde", "aura-seer": "Voyante d'Aura",
 };
+export const MIN_PLAYERS = 5, MAX_PLAYERS = 20;
 const L = (r: RoleId) => `« ${ROLE_LABELS[r]} »`;
 /** Seuls ces rôles existent en plusieurs exemplaires. */
 const MULTIPLE: RoleId[] = ["villager", "wolf"];
@@ -28,11 +29,12 @@ export interface CompositionCheck {
   added: Composition;
 }
 
-/** Composition conseillée pour `n` joueurs (toujours valide de 6 à 20) : ~1 loup pour 4, les rôles utiles d'abord, le reste en villageois. */
+/** Composition conseillée pour `n` joueurs (toujours valide de 5 à 20) : ~1 loup pour 4, les rôles utiles d'abord, le reste en villageois. */
 export function suggestComposition(n: number): Composition {
   const wolves = Math.max(1, Math.round(n / 4));
   const specials: RoleId[] = ["seer", "witch", "hunter", "cupid", "little-girl", "guard", "red-hood"];
-  const take = Math.max(0, Math.min(specials.length, n - wolves - 1));
+  // À 5 joueurs on garde 2 villageois (1 loup, Voyante, Sorcière) ; ensuite au moins 1.
+  const take = Math.max(0, Math.min(specials.length, n - wolves - (n < 6 ? 2 : 1)));
   const c: Composition = { wolf: wolves };
   for (const r of specials.slice(0, take)) c[r] = 1;
   c.villager = Math.max(0, n - wolves - take);
@@ -41,7 +43,7 @@ export function suggestComposition(n: number): Composition {
 }
 
 export function validateComposition(raw: unknown, n: number): CompositionCheck {
-  const errors: string[] = [];
+  const errors: string[] = n < MIN_PLAYERS ? [`Loup-Garou se joue à partir de ${MIN_PLAYERS} joueurs.`] : [];
   const comp: Composition = {};
   if (!raw || typeof raw !== "object" || Array.isArray(raw)) return { ok: false, errors: ["Composition invalide."], composition: {}, added: {} };
   for (const [k, v] of Object.entries(raw)) {

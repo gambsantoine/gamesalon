@@ -23,7 +23,7 @@ describe("composition de l'assistant", () => {
     expect(c.ok).toBe(false);
     expect(c.autos).toEqual(["Chaperon Bleu : +2 Simples Villageois ajoutés."]);
     expect(c.need).toBeLessThan(0);
-    expect(checkPick(suggestComposition(5), 5).ok).toBe(false); // moins de 6 joueurs
+    expect(checkPick(suggestComposition(4), 4).ok).toBe(false); // moins de 5 joueurs
   });
   it("encodage pour la télé : ≤ 40 caractères, aller-retour exact", () => {
     const c = suggestComposition(20);

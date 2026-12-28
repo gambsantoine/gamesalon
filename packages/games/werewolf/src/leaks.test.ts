@@ -136,4 +136,13 @@ describe("Loup-Garou : anti-fuite des vues", () => {
     expect(fire(s).seq).toBe(s.seq + 1);
     expect(tv(s)).toEqual(tv(JSON.parse(JSON.stringify(s))));
   });
+
+  it("à 5 joueurs aussi, toutes les étapes de nuit durent le même temps, rôle présent ou non", () => {
+    for (const cast of [["wolf", "seer", "villager", "villager", "villager"], ["wolf", "villager", "villager", "villager", "villager"]] as RoleId[][]) {
+      let s = start(make(cast));
+      const shown = new Set<number>();
+      while (s.phase === "night") { shown.add(s.endsAt - s.startedAt); s = fire(s); }
+      expect([...shown]).toEqual([25000]);
+    }
+  });
 });

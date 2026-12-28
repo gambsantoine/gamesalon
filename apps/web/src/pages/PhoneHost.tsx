@@ -259,8 +259,8 @@ export function HostPicker({ view, step, setStep, error, status }: { view: RoomV
   }
   return (
     <Wizard inline steps={steps} now={0} title="Choisis le jeu" onBack={() => setStep("lobby")}
-      skin={isWw ? "ww" : undefined} note={isWw ? (groupSize < 6 ? twp.tooFew(groupSize) : twp.playersIn(groupSize)) : undefined}
-      next={isWw ? <Button disabled={groupSize < 6} onClick={() => { setWwStep(2); setStep("theme"); }}>{twp.next.cards}</Button> : pick === "quiz" || isBlind || isWho
+      note={isWw ? (groupSize < 5 ? twp.tooFew(groupSize) : twp.playersIn(groupSize)) : undefined}
+      next={isWw ? <Button disabled={groupSize < 5} onClick={() => { setWwStep(2); setStep("theme"); }}>{twp.next.cards}</Button> : pick === "quiz" || isBlind || isWho
         ? <Button onClick={() => setStep("theme")}>Sélectionner {isWho ? tw.gameName : isBlind ? tb.gameName : "Quiz"}</Button>
         : <Button disabled={!pick || launching || ((isUyw && (groupSize < 3 || groupSize > 10)) || (isUc && (groupSize < 3 || groupSize > 12)))} aria-busy={launching} onClick={() => launch(pick)}>{launching ? t.launching : selected ? `Lancer ${selected.name} ›` : "Choisis un jeu"}</Button>}>
       {notice}

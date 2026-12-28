@@ -4,6 +4,7 @@ import { THEMES } from "@salon/game-quiz";
 import { BLIND_THEMES } from "@salon/game-blindtest/meta";
 import { Avatar } from "./avatar";
 import { FinalRanking, resultRows } from "./ds/results";
+import { werewolfEnd } from "./ww/end";
 import { undercoverEnd } from "./pages/UndercoverView";
 import { conn } from "./net";
 import { Button } from "./ds";
@@ -53,7 +54,7 @@ export function Results({ view }: { view: RoomView }) {
   // « Qui est le plus… ? » ne compte pas de points : pas de classement à zéro.
   if (view.game?.id === "whoismost") return <p className="ds-t-title ds-display" style={{ margin: 0, textAlign: "center" }}>Partie terminée</p>;
   const qv = view.game?.view as QuizViewData | undefined;
-  const end = undercoverEnd(view);
+  const end = undercoverEnd(view) ?? werewolfEnd(view);
   return <FinalRanking rows={resultRows(view, qv?.rights, qv?.total).map((r) => ({ ...r, tag: end?.tags[r.id] }))} headline={end?.headline} />;
 }
 
@@ -143,7 +144,7 @@ function WideWizard({ view, quiz, onClose }: { view: RoomView; quiz: ReturnType<
   const unit = isBlind ? "morceau" : "question";
   const steps = isWw ? twp.steps : isQuiz ? ["Jeu", "Thème", "Réglages"] : isBlind ? ["Jeu", "Playlist"] : isWho ? ["Jeu", "Mode"] : ["Jeu"];
   const wwCheck = checkPick(wwo.o.composition, groupSize);
-  const lobbyBlocked = (isWw && groupSize < 6) || (isUyw && (groupSize < 3 || groupSize > 10)) || (pick === "undercover" && (groupSize < 3 || groupSize > 12));
+  const lobbyBlocked = (isWw && groupSize < 5) || (isUyw && (groupSize < 3 || groupSize > 10)) || (pick === "undercover" && (groupSize < 3 || groupSize > 12));
   const title = isWw && step > 1 ? [twp.cardsTitle, twp.settingsTitle, twp.recapTitle][step - 2]! : step === 1 ? "Choisis un jeu" : step === 3 ? (isBlind ? tb.settings : "Quiz : réglages") : isWho ? tw.chooseMode : isBlind ? "Blind test : choisis une playlist" : "Quiz : choisis un thème";
   const wwNext = step === 4
     ? <Button className="ww-launch" onClick={launch}>{twp.launch}</Button>
@@ -155,8 +156,8 @@ function WideWizard({ view, quiz, onClose }: { view: RoomView; quiz: ReturnType<
       : <Button onClick={launch}>{isBlind ? `${tb.launch} ›` : "Lancer le quiz ›"}</Button>;
   return (
     <Wizard boxRef={box} steps={steps} now={step - 1} title={title} onClose={onClose} onBack={step === 1 ? onClose : () => setStep((step - 1) as 1 | 2 | 3)} next={next}
-      skin={isWw ? "ww" : undefined} aside={isWw && step === 2 ? <><WwCardsTools o={wwo.o} set={wwo.set} n={groupSize} /><WwTotal c={wwCheck} n={groupSize} /></> : undefined}
-      note={isWw ? (step === 1 ? (groupSize < 6 ? twp.tooFew(groupSize) : twp.playersIn(groupSize)) : step === 2 ? wwCardsNote(wwCheck, groupSize) : step === 3 ? twp.settingsNote : twp.recapNote) : undefined}>
+      skin={isWw && step >= 2 ? "ww" : undefined} aside={isWw && step === 2 ? <><WwCardsTools o={wwo.o} set={wwo.set} n={groupSize} /><WwTotal c={wwCheck} n={groupSize} /></> : undefined}
+      note={isWw ? (step === 1 ? (groupSize < 5 ? twp.tooFew(groupSize) : twp.playersIn(groupSize)) : step === 2 ? wwCardsNote(wwCheck, groupSize) : step === 3 ? twp.settingsNote : twp.recapNote) : undefined}>
       {step === 1 && <Games>{GAMES.filter((g) => view.games.includes(g.id)).map((g) => <GameCard key={g.id} g={g} on={pick === g.id} onPick={() => setPick(g.id)} />)}</Games>}
       {step === 1 && isWw && <Hint>{twp.gameNote}</Hint>}
       {isWw && step === 2 && <WwCards o={wwo.o} set={wwo.set} n={groupSize} edit />}

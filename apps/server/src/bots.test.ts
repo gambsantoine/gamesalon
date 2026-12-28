@@ -29,13 +29,13 @@ describe("botMove", () => {
     expect(botMove("uyw", vote, "b")).toEqual({ name: "vote", data: { card: "c1" } });
     expect(botMove("uyw", { ...vote, iVoted: true }, "b")).toBeNull();
   });
-  it("Loup-Garou : 8 bots jouent une partie complète jusqu'à la fin, sans blocage (plusieurs graines)", () => {
-    for (let seed = 1; seed <= 5; seed++) {
+  it("Loup-Garou : 5, 6 et 8 bots jouent une partie complète jusqu'à la fin, sans blocage (plusieurs graines)", () => {
+    for (const [seed, count] of [1, 2, 3, 4, 5, 6, 7, 8].flatMap((s) => [5, 6, 8].map((c) => [s, c] as const))) {
       let x = seed * 7919;
       const rnd = () => { x = (x * 1103515245 + 12345) % 2147483648; return x / 2147483648; };
       let now = 1000;
       const ctx = () => ({ now, random: rnd });
-      const ids = Array.from({ length: 8 }, (_, i) => `b${i}`);
+      const ids = Array.from({ length: count }, (_, i) => `b${i}`);
       let s = ww.initialState(undefined as never, ids.map((playerId) => ({ playerId, pseudo: playerId, avatar: "a" })), ctx()) as WwState;
       let moves = 0;
       for (let i = 0; i < 20000 && !ww.isFinished(s); i++) {
@@ -52,8 +52,8 @@ describe("botMove", () => {
           if (t?.type === "timer") { now = Math.max(now, t.endsAt); s = ww.reduce(s, { from: "timer", name: t.id }, ctx()).state; }
         }
       }
-      expect(ww.isFinished(s), `graine ${seed}`).toBe(true);
-      expect(moves).toBeGreaterThan(8);
+      expect(ww.isFinished(s), `graine ${seed}, ${count} joueurs`).toBe(true);
+      expect(moves).toBeGreaterThan(count);
       expect((ww.view(s, "display") as { phase: string }).phase).toBe("done");
     }
   });

@@ -1,10 +1,11 @@
 import type { Ctx, GameModule, Player } from "@salon/core";
+import { MAX_PLAYERS, MIN_PLAYERS } from "./compose.js";
 import { newState, reduceEvent, timerFor } from "./core.js";
 import type { WwOptions } from "./types.js";
 import { view } from "./view.js";
 import type { WwState } from "./state.js";
 
-export const MIN_PLAYERS = 6, MAX_PLAYERS = 20;
+export { MIN_PLAYERS, MAX_PLAYERS } from "./compose.js";
 /** Points de salle : camp vainqueur, puis bonus de survie. */
 export const POINTS_WIN = 100, POINTS_SURVIVOR = 50;
 

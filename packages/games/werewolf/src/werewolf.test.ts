@@ -7,8 +7,8 @@ import { NIGHT_STEPS, ROLE_IDS, VARIANT_OF, type NightStep, type RoleId } from "
 
 // ── Composition ──────────────────────────────────────────────────────────────
 describe("Loup-Garou : composition", () => {
-  it("la composition conseillée est valide de 6 à 20 joueurs", () => {
-    for (let n = 6; n <= 20; n++) {
+  it("la composition conseillée est valide de 5 à 20 joueurs", () => {
+    for (let n = 5; n <= 20; n++) {
       const c = validateComposition(suggestComposition(n), n);
       expect(c.errors, `n=${n}`).toEqual([]);
       expect(c.composition.wolf).toBeGreaterThanOrEqual(1);
@@ -63,8 +63,8 @@ describe("Loup-Garou : composition", () => {
 
 // ── Déroulé général ──────────────────────────────────────────────────────────
 describe("Loup-Garou : déroulé", () => {
-  it("module : écran partagé obligatoire, 6 à 20 joueurs, l'hôte joue", () => {
-    expect([g.id, g.hostPlays, g.requiresDisplay, g.minPlayers, g.maxPlayers]).toEqual(["werewolf", true, true, 6, 20]);
+  it("module : écran partagé obligatoire, 5 à 20 joueurs, l'hôte joue", () => {
+    expect([g.id, g.hostPlays, g.requiresDisplay, g.minPlayers, g.maxPlayers]).toEqual(["werewolf", true, true, 5, 20]);
   });
 
   it("distribution : chacun reçoit une carte de la composition ; la partie commence quand tous ont vu la leur, par la nuit", () => {

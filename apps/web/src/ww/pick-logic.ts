@@ -2,7 +2,7 @@ import { ROLE_IDS, VARIANT_OF, roleDef, suggestComposition, validateComposition,
 import { roleName } from "./pick-roles";
 import { twp } from "./pick-text";
 
-export const WW_MIN = 6, WW_MAX = 20;
+export const WW_MIN = 5, WW_MAX = 20;
 const MULTIPLE: RoleId[] = ["villager", "wolf"];
 export const isMultiple = (r: RoleId) => MULTIPLE.includes(r);
 const total = (c: Composition) => Object.values(c).reduce((a, b) => a + (b ?? 0), 0);
@@ -33,7 +33,7 @@ export function checkPick(c: Composition, n: number): PickCheck {
   const t0 = total(v.composition);
   // Le décompte du moteur est remplacé par un message court (ce qu'il faut retirer ou ajouter).
   const errors = v.errors.map((e) => (e.startsWith("La composition compte") ? (t0 > n ? twp.tooMany(t0 - n, n, t0) : twp.tooFewCards(n - t0, n, t0)) : e));
-  if (n < WW_MIN) errors.unshift(`Loup-Garou se joue à partir de ${WW_MIN} joueurs.`);
+  if (n < WW_MIN && !errors.some((e) => e.includes("à partir de"))) errors.unshift(`Loup-Garou se joue à partir de ${WW_MIN} joueurs.`);
   if (n > WW_MAX) errors.unshift(`Loup-Garou se joue jusqu'à ${WW_MAX} joueurs.`);
   const autos: string[] = [];
   for (const id of Object.keys(c) as RoleId[]) {

@@ -1,17 +1,11 @@
 /* Assistant de l'hôte de Loup-Garou : habillage de l'assistant, pastilles de rôles, réglages, récapitulatif. Miroir TV : mêmes classes, sans boutons. */
 :root { --ww-wolves: #FF5D5D; --ww-village: #5BB4FF; --ww-solo: #C58BFF; --ww-orange: #FFAE2B; --ww-add: #6B4EE6; --ww-del: #E0525A; }
 
-/* ---- Habillage (fond de la maquette, orange à la place du citron) ---- */
-.pk-back[data-skin="ww"], .pk-back[data-skin="ww"][data-mirror="true"] { background: var(--ds-ink) url(/ww/bg/host-night.svg) center / cover no-repeat; }
-.pk-back[data-skin="ww"] .pk-panel { background: rgb(27 21 64 / .8); }
+/* ---- Mise en page large (le look Loup-Garou — fond, orange — n'apparaît qu'une fois la partie lancée) ---- */
 .pk-back[data-skin="ww"][data-wide="true"] .pk-panel { width: min(max(calc(1300 * var(--s)), 1000px), 100%); }
 @media (max-width: 767px) { .pk-back[data-skin="ww"][data-wide="true"] .pk-panel { width: 100%; } }
-.pk-back[data-skin="ww"] .pk-steps > li[data-st="active"] { background: var(--ww-orange); border-color: var(--ww-orange); }
-.pk-back[data-skin="ww"] .ds-btn-lime { background: var(--ww-orange); box-shadow: 0 4px 0 #B87400; }
-.pk-back[data-skin="ww"] .pk-game[aria-checked="true"], .pk-back[data-skin="ww"] .pk-game[aria-current="true"] { box-shadow: 0 0 0 5px var(--ww-orange); }
-.pk-back[data-skin="ww"] .pk-game-on { background: var(--ww-orange); }
 .pk-game[data-ww] { background: var(--ds-card); color: var(--ds-text); }
-.pk-game-tag { display: inline-flex; align-items: center; gap: 6px; justify-self: start; margin-top: 4px; padding: 2px 12px; border-radius: 999px; background: var(--ww-orange); color: var(--ds-ink); font-size: max(12px, calc(16 * var(--s))); font-weight: 800; }
+.pk-game-tag { display: inline-flex; align-items: center; gap: 6px; justify-self: start; margin-top: 6px; padding: 5px 14px; line-height: 1.2; border-radius: 999px; background: var(--ww-orange); color: var(--ds-ink); font-size: max(12px, calc(16 * var(--s))); font-weight: 800; }
 .pk-game[data-ww] .pk-game-txt .pk-game-tag { opacity: 1; }
 .ww-launch { background: var(--ww-orange); }
 .pk-body > .wwp-msgs { flex: none; }
@@ -85,13 +79,20 @@ span.wwp-face { cursor: default; }
 
 /* ---- Réglages ---- */
 .wws-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: calc(14 * var(--s)) calc(40 * var(--s)); align-content: start; }
-@media (max-width: 767px) { .wws-grid { grid-template-columns: 1fr; gap: 14px; } }
+@media (max-width: 767px) { .wws-grid { grid-template-columns: 1fr; gap: 12px; } }
 .wws { display: flex; flex-direction: column; gap: calc(6 * var(--s)); min-width: 0; }
-.wws h3 { margin: 0; font-family: "Bricolage Grotesque", system-ui, sans-serif; font-size: max(18px, calc(32 * var(--s))); font-weight: 800; }
+.wws h3 { margin: 0; line-height: 1.15; font-family: "Bricolage Grotesque", system-ui, sans-serif; font-size: max(18px, calc(32 * var(--s))); font-weight: 800; }
 .wws p { margin: 0; color: var(--ds-soft); font-size: max(14px, calc(20 * var(--s))); line-height: 1.3; }
 .wws-seg { display: flex; padding: 5px; border: 2px solid var(--ds-line); border-radius: 999px; background: rgb(15 11 36 / .7); }
 .wws-seg button { flex: 1; min-height: max(48px, calc(66 * var(--s))); padding: 0 12px; border: 0; border-radius: 999px; background: transparent; color: var(--ds-soft); font-family: "Bricolage Grotesque", system-ui, sans-serif; font-size: max(16px, calc(30 * var(--s))); font-weight: 800; cursor: pointer; }
 .wws-seg button[aria-checked="true"] { background: #3A2F9A; color: #fff; }
+@media (max-width: 767px) {
+  .wws { gap: 4px; }
+  .wws h3 { font-size: 16px; }
+  .wws p { font-size: 13px; line-height: 1.3; }
+  .wws-seg { padding: 3px; }
+  .wws-seg button { min-height: 44px; font-size: 15px; padding: 0 8px; }
+}
 
 /* ---- Récapitulatif ---- */
 .wwr { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: calc(30 * var(--s)); align-items: start; }
@@ -114,9 +115,9 @@ span.wwp-face { cursor: default; }
 @media (min-width: 768px) { .pk-titlebar:has(> .wwp-aside) { flex-wrap: nowrap; } }
 /* Téléphone : la note passe sous les boutons (elle est longue : suggestion, erreurs) */
 @media (max-width: 767px) {
-  .pk-back[data-skin="ww"] .pk-foot { flex-wrap: wrap; }
-  .pk-back[data-skin="ww"] .pk-note { order: 3; flex: 1 0 100%; border-radius: 20px; font-size: 13px; }
-  .pk-back[data-skin="ww"] .pk-foot .ds-btn-lime { flex: 1; }
+  .pk-back .pk-foot:has(> .pk-note) { flex-wrap: wrap; }
+  .pk-back .pk-foot > .pk-note { order: 3; flex: 1 0 100%; border-radius: 20px; font-size: 13px; }
+  .pk-back .pk-foot:has(> .pk-note) .ds-btn-lime { flex: 1; }
   .pk-back[data-skin="ww"] .pk-title { font-size: 22px; }
 }
 /* Miroir TV : pastilles plus grandes */
