@@ -48,11 +48,12 @@ export const snapOfWw = (g: Pick<WwPublic, "phase" | "step" | "log">): TvSnap =>
   phase: g.phase, step: g.step, deaths: g.log.filter((l) => l.kind === "death").length, votes: g.log.filter((l) => l.kind === "vote").length,
 });
 
-export type WwSound = "howl" | "dawn" | "death" | "vote";
+export type WwSound = "night" | "howl" | "dawn" | "death" | "vote";
 /** Effets à jouer entre deux états (jamais au premier rendu) : hurlement au réveil des loups, aube, mort, vote. */
 export function wwCues(prev: TvSnap | null, next: TvSnap): WwSound[] {
   if (!prev) return [];
   const out: WwSound[] = [];
+  if (next.phase === "night" && prev.phase !== "night") out.push("night");
   if (next.step === "wolves" && prev.step !== "wolves") out.push("howl");
   if (next.phase === "dawn" && prev.phase !== "dawn") out.push("dawn");
   if (next.deaths > prev.deaths) out.push("death");

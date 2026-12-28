@@ -38,33 +38,33 @@ Applique la **même chaîne d'effets à tous les fichiers** (Audacity : « Outil
 ## 4. Phrases à produire
 | # | Fichier (dans `apps/web/src/ww/voice/`) | Texte à faire dire par Gemini | Texte affiché à l'écran |
 |---|---|---|---|
-| 1 | `deal.mp3` | Chacun regarde sa carte, en secret. Que personne ne voie qui vous êtes. | Découvrez votre carte, sans la montrer à personne. |
-| 2 | `night.mp3` | La nuit tombe sur le village… Tout le monde s'endort. | La nuit tombe : le village s'endort. |
-| 3 | `wake-heir.mp3` | L'Héritier se réveille, et désigne celui dont il prendra la place. | L'Héritier se réveille et désigne son testateur. |
-| 4 | `wake-cupid.mp3` | Cupidon se réveille, et unit deux cœurs pour la vie. | Cupidon se réveille et lie deux amoureux. |
-| 5 | `wake-sick-rat.mp3` | Le Rat Malade se réveille, et répand la contagion. | Le Rat Malade se réveille et contamine. |
-| 6 | `wake-tricky-dwarf.mp3` | Le Nain Tracassin se réveille, et tente de deviner un secret. | Le Nain Tracassin se réveille et tente une devinette. |
-| 7 | `wake-guard.mp3` | Le Garde se réveille, et veille sur un habitant du village. | Le Garde se réveille et protège un joueur. |
-| 8 | `wake-seer.mp3` | La Voyante se réveille, et sonde l'âme d'un joueur. | La Voyante se réveille et observe un joueur. |
-| 9 | `wake-pyromancer.mp3` | Le Pyromancien se réveille, et prépare ses tonneaux de feu. | Le Pyromancien se réveille. |
-| 10 | `wake-wolves.mp3` | Les loups-garous se réveillent… et choisissent leur victime. | Les loups se réveillent et choisissent leur victime. |
-| 11 | `wake-witch.mp3` | La Sorcière se réveille, et décide du sort de la nuit. | La Sorcière se réveille et décide de ses potions. |
-| 12 | `wake-white-wolf.mp3` | Le Loup Blanc se réveille, seul contre tous. | Le Loup Blanc se réveille. |
-| 13 | `wake-necromancer.mp3` | Le Nécromancien se réveille, et écoute la voix des morts. | Le Nécromancien se réveille et écoute les morts. |
-| 14 | `dawn.mp3` | Le jour se lève sur le village… Tout le monde se réveille. | Le jour se lève sur le village. |
-| 15 | `day.mp3` | Le village débat. Qui se cache parmi vous ? | Le village débat : qui est un loup ? |
-| 16 | `mayor.mp3` | Le village élit son Maire. | Le village élit son Maire. |
-| 17 | `vote.mp3` | Il est temps de voter. Qui sera banni du village ? | Il est temps de voter. |
-| 18 | `hunter.mp3` | Le Chasseur tire une dernière fois… | Le Chasseur tire une dernière fois. |
-| 19 | `mayorSuccessor.mp3` | Le Maire désigne son successeur. | Le Maire désigne son successeur. |
-| 20 | `end-village.mp3` | Le village a gagné ! Les loups sont démasqués. | Le village a gagné ! |
-| 21 | `end-wolves.mp3` | Les loups ont gagné… Le village est perdu. | Les loups ont gagné ! |
-| 22 | `end-white-wolf.mp3` | Le Loup Blanc a gagné. Seul, il a tout dévoré. | Le Loup Blanc a gagné, seul ! |
-| 23 | `end-lovers.mp3` | Les amoureux ont gagné. L'amour triomphe de tout. | Les amoureux ont gagné ! |
-| 24 | `end-mercenary.mp3` | Le Mercenaire a gagné, et empoche sa prime. | Le Mercenaire a gagné ! |
-| 25 | `end-tricky-dwarf.mp3` | Le Nain Tracassin a gagné. Plus personne ne lui échappe. | Le Nain Tracassin a gagné ! |
-| 26 | `end-sick-rat.mp3` | Le Rat Malade a gagné. Tout le village est contaminé. | Le Rat Malade a gagné ! |
-| 27 | `end-none.mp3` | Personne n'a gagné. | Personne n'a gagné. |
+| 1 | `deal.mp3` | Regardez votre carte. Pas un mot, pas un regard : ce soir, tout le monde ment. | Découvrez votre carte, sans la montrer à personne. |
+| 2 | `night.mp3` | La nuit tombe sur le village. Fermez les yeux… et priez pour revoir le soleil. | La nuit tombe : le village s'endort. |
+| 3 | `wake-heir.mp3` | L'Héritier ouvre les yeux. Il lorgne déjà l'héritage de quelqu'un… qui sera sa victime ? | L'Héritier se réveille et désigne son testateur. |
+| 4 | `wake-cupid.mp3` | Cupidon sort son arc. Deux cœurs vont battre à l'unisson… jusqu'à la tombe. | Cupidon se réveille et lie deux amoureux. |
+| 5 | `wake-sick-rat.mp3` | Le Rat Malade se réveille, éternue, et sème ses microbes dans le noir. | Le Rat Malade se réveille et contamine. |
+| 6 | `wake-tricky-dwarf.mp3` | Le Nain Tracassin se réveille, tout sourire. Il a une devinette, et gare à qui se trompe. | Le Nain Tracassin se réveille et tente une devinette. |
+| 7 | `wake-guard.mp3` | Le Garde se réveille et plante son bouclier devant une porte. Ce soir, personne n'entre. | Le Garde se réveille et protège un joueur. |
+| 8 | `wake-seer.mp3` | La Voyante se réveille. Sa boule de cristal brille : un seul visage n'aura plus de secret. | La Voyante se réveille et observe un joueur. |
+| 9 | `wake-pyromancer.mp3` | Le Pyromancien se réveille et frotte ses allumettes. Une odeur de poudre flotte sur le village. | Le Pyromancien se réveille. |
+| 10 | `wake-wolves.mp3` | Les loups-garous se réveillent. Les crocs sortent, les yeux brillent… et le menu est affiché. | Les loups se réveillent et choisissent leur victime. |
+| 11 | `wake-witch.mp3` | La Sorcière se réveille et touille son chaudron. Une potion pour sauver… ou une pour achever. | La Sorcière se réveille et décide de ses potions. |
+| 12 | `wake-white-wolf.mp3` | Le Loup Blanc se réveille. Pas d'amis, pas de meute : il a faim, et il mange seul. | Le Loup Blanc se réveille. |
+| 13 | `wake-necromancer.mp3` | Le Nécromancien se réveille. Les morts ont des choses à dire… et lui seul sait tendre l'oreille. | Le Nécromancien se réveille et écoute les morts. |
+| 14 | `dawn.mp3` | Le soleil se lève. Ouvrez les yeux, et comptez vos voisins… il en manque peut-être un. | Le jour se lève sur le village. |
+| 15 | `day.mp3` | Le village a la parole. Accusez, défendez-vous, mentez bien : un loup rôde parmi vous. | Le village débat : qui est un loup ? |
+| 16 | `mayor.mp3` | Le village choisit son Maire. Un bon chef, ça se mérite… et ça tranche quand ça chauffe. | Le village élit son Maire. |
+| 17 | `vote.mp3` | Assez parlé ! Pointez du doigt. Quelqu'un va quitter ce village, et pas par la porte. | Il est temps de voter. |
+| 18 | `hunter.mp3` | Le Chasseur s'effondre, mais son fusil n'a pas dit son dernier mot. Il épaule… et il tire. | Le Chasseur tire une dernière fois. |
+| 19 | `mayorSuccessor.mp3` | Le Maire tombe. Avant de partir, il doit désigner celui qui portera l'écharpe. | Le Maire désigne son successeur. |
+| 20 | `end-village.mp3` | Victoire du village ! Les loups sont démasqués, et cette nuit, on dort enfin tranquille. | Le village a gagné ! |
+| 21 | `end-wolves.mp3` | Les loups ont gagné. Le village est silencieux… trop silencieux. Plus personne pour hurler. | Les loups ont gagné ! |
+| 22 | `end-white-wolf.mp3` | Le Loup Blanc a tout dévoré, la meute comme le village. Il règne seul sur les ruines. | Le Loup Blanc a gagné, seul ! |
+| 23 | `end-lovers.mp3` | Les amoureux ont gagné ! Contre tous les loups, l'amour a eu le dernier mot. | Les amoureux ont gagné ! |
+| 24 | `end-mercenary.mp3` | Le Mercenaire a gagné. Contrat rempli, il tend la main et empoche sa prime. | Le Mercenaire a gagné ! |
+| 25 | `end-tricky-dwarf.mp3` | Le Nain Tracassin a gagné. Il rigole, il ricane : il n'a laissé personne debout. | Le Nain Tracassin a gagné ! |
+| 26 | `end-sick-rat.mp3` | Le Rat Malade a gagné. Tout le village tousse, et c'est lui qui a gagné la partie. | Le Rat Malade a gagné ! |
+| 27 | `end-none.mp3` | Personne n'a gagné. Même les loups ont fini par se dévorer entre eux. | Personne n'a gagné. |
 
 Les textes de la colonne « Texte à faire dire » peuvent être modifiés librement tant qu'ils ne contiennent **aucun nom de joueur ni information secrète** ; le nom du fichier ne change pas.
 

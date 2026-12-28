@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from "react";
 import type { WwView } from "@salon/game-werewolf";
 import { conn } from "../net";
-import { armUnlock, playWwSound, setAmbience, useSoundState } from "../sound";
+import { armUnlock, setAmbience, useSoundState } from "../sound";
+import { playWwEffect } from "./sfx";
 import { ambienceOf, snapOfWw, wwCues, type TvSnap } from "./tv-logic";
 import { onSpeaking, say, stopVoice } from "./voice";
 
@@ -24,7 +25,7 @@ export function useWwAudio(g: WwView, narration: string, enabled: boolean): void
     const snap = snapOfWw(g);
     const cues = music ? wwCues(prev.current, snap) : [];
     prev.current = snap;
-    cues.forEach((c) => playWwSound(c));
+    cues.forEach((c) => playWwEffect(c));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [g.phase, g.step, g.log.length]);
 
