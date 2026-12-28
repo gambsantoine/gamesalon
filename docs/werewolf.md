@@ -30,8 +30,9 @@ Un minuteur par phase (`s<seq>`, `resume` le réarme). L'hôte peut `skip` (phas
 | carte (`deal`) 60 s · aube 8 s · révélation 8 s | |
 
 ### Ordre de nuit (`NIGHT_STEPS`)
-Héritier → Cupidon → Rat Malade → Nain Tracassin → Garde → Voyante → Pyromancien → **Loups** → Sorcière → Loup Blanc → Nécromancien.
-Héritier et Cupidon n'ont lieu que la nuit 1 (leur étape saute ensuite). Les étapes des rôles des lots B/C existent déjà et se jouent « vides ».
+Ordre fixe : Héritier → Cupidon → Rat Malade → Nain Tracassin → Garde → Voyante → Pyromancien → **Loups** → Sorcière → Loup Blanc → Nécromancien.
+**Seules les étapes dont un rôle est dans la composition de départ existent** (`nightPlan`, calculé à `initialState`, public : il ne dit pas qui porte quoi) ; les autres sont sautées sans attente ni narration. Les loups sont toujours là. Étape ↔ rôles : Héritier ← Héritier/Pillard ; Voyante ← Voyante et ses variantes ; Sorcière ← Sorcière/Guérisseuse/Empoisonneuse ; les autres ← leur rôle. L'ordre ci-dessus est strictement respecté ; Héritier et Cupidon n'ont lieu que la nuit 1.
+Le plan suit la **composition, pas les vivants** : un rôle sélectionné dont le porteur est mort (ou sans potion…) garde son étape, même durée, même narration (`ww.say.wake.<étape>`), pour que la mort ne s'entende pas au rythme de la nuit. Moins de rôles = nuit plus courte.
 
 ## Rôles du lot A
 | Rôle | Règle |

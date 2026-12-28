@@ -4,7 +4,7 @@ import type { TextMode } from "./mock";
 
 /**
  * Écrans simulés de Loup-Garou : chaque scénario joue le VRAI moteur (graine fixe, événements de test) puis prend `view(...)`,
- * donc le contrat testé est le contrat réel. Taille de la partie : paramètre `n` de l'URL (6 à 20, défaut 12).
+ * donc le contrat testé est le contrat réel. Taille de la partie : paramètre `n` de l'URL (5 à 20, défaut 12).
  */
 export type WwScenario =
   | "ww-deal" | "ww-night-wait" | "ww-night-cupid" | "ww-night-seer" | "ww-night-wolves" | "ww-night-witch" | "ww-night-guard" | "ww-night-littlegirl"

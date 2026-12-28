@@ -38,8 +38,8 @@ describe("Loup-Garou : Loups", () => {
   });
 
   it("l'étape ne se joue qu'à son tour", () => {
-    const s = start(make(WOLVES));
-    expect(step(s)).toBe("heir");
+    const s = start(make(["wolf", "wolf", "seer", "villager", "villager", "villager", "villager", "villager"]));
+    expect(step(s)).toBe("seer");
     expect(as(s, "p0", "act", { id: "wolves", targets: ["p2"] })).toBe(s);
   });
 });
@@ -375,7 +375,7 @@ describe("Loup-Garou : chat des loups", () => {
   });
 
   it("pas d'écriture hors de l'étape des loups ; le chat est vidé à chaque nuit ; les loups morts lisent encore", () => {
-    let s = toStep(start(make(["wolf", "wolf", "villager", "villager", "villager", "villager", "villager", "villager"])), "seer");
+    let s = toStep(start(make(["wolf", "wolf", "seer", "villager", "villager", "villager", "villager", "villager"])), "seer");
     expect(say(s, "p0", "trop tôt")).toBe(s);
     expect(me(s, "p0").chats.wolves).toMatchObject({ canWrite: false });
     s = say(toStep(s, "wolves"), "p0", "hello");

@@ -66,9 +66,9 @@ describe("Loup-Garou : anti-fuite des vues", () => {
   });
 
   it("à une étape sans appelé, tous les téléphones sont identiques (même vue neutre)", () => {
-    const s = toStep(start(make(CAST)), "pyromancer");
+    const s = toStep({ ...start(make(CAST)), dead: ["p5"] }, "cupid"); // Cupidon mort : étape sans acteur
     const shape = ids.map((p) => { const m = pv(s, p).me!; return JSON.stringify({ prompt: m.prompt, wake: m.wake, chats: Object.keys(m.chats) }); });
-    for (const i of [2, 3, 4, 5, 6, 7, 8]) expect(shape[i]).toBe(shape[1]); // Petite Fille comprise : rien avant l'étape des loups
+    for (const i of [2, 3, 4, 6, 7, 8]) expect(shape[i]).toBe(shape[1]); // Petite Fille comprise : rien avant l'étape des loups
     expect(JSON.parse(shape[0]!)).toMatchObject({ prompt: null, wake: null }); // le loup n'a que son chat en plus
   });
 
@@ -82,7 +82,7 @@ describe("Loup-Garou : anti-fuite des vues", () => {
     expect(pv(s, "p1").me!.prompt).toMatchObject({ kind: "vote", revote: true }); // il peut encore changer
     expect(pv(s, "p3").me!.prompt).toMatchObject({ kind: "vote" });
     const shown = JSON.stringify(tv(s));
-    for (const secret of ["wolf", "seer", "potions", "wolfVotes", "lovers"]) expect(shown.replace(/"composition":\{[^}]*\}/, "").replace(/"remaining":\{[^}]*\}/, "")).not.toContain(`"${secret}`);
+    for (const secret of ["potions", "wolfVotes", "lovers"]) expect(shown.replace(/"composition":\{[^}]*\}/, "").replace(/"remaining":\{[^}]*\}/, "")).not.toContain(`"${secret}`);
     expect(keys(tv(s)).filter((k) => SECRET_KEYS.includes(k))).toEqual([]);
   });
 

@@ -78,21 +78,43 @@ describe("Loup-Garou : déroulé", () => {
     expect(pv(s, "p1").me!.prompt).toEqual({ kind: "ready" });
     s = start(s);
     expect(s.phase).toBe("night");
-    expect(tv(s)).toMatchObject({ phase: "night", day: 1, step: "heir" });
+    expect(tv(s)).toMatchObject({ phase: "night", day: 1, step: "seer", nightPlan: ["seer", "wolves"] });
   });
 
-  it("la nuit suit l'ordre de NIGHT_STEPS (Héritier et Cupidon la première nuit seulement) puis l'aube", () => {
+  it("la nuit ne suit que les rôles sélectionnés, dans l'ordre de NIGHT_STEPS (Cupidon la première nuit seulement)", () => {
     let s = start(make(CAST));
+    expect(tv(s).nightPlan).toEqual(["cupid", "guard", "seer", "wolves", "witch"]);
     const seen: (string | null)[] = [];
     while (s.phase === "night") { seen.push(step(s)); s = fire(s); }
-    expect(seen).toEqual([...NIGHT_STEPS]);
+    expect(seen).toEqual(["cupid", "guard", "seer", "wolves", "witch"]);
     expect(s.phase).toBe("dawn");
     expect(log(s, "ww.log.noDeath")).toHaveLength(1); // aucune action : personne ne meurt
     s = toPhase(s, "day");
     s = toPhase(s, "night");
     const second: (string | null)[] = [];
     while (s.phase === "night") { second.push(step(s)); s = fire(s); }
-    expect(second).toEqual(NIGHT_STEPS.filter((x) => x !== "heir" && x !== "cupid"));
+    expect(second).toEqual(["guard", "seer", "wolves", "witch"]);
+  });
+
+  it("sans Voyante ni Sorcière, ces étapes n'existent pas (ni attente ni narration) ; seuls les loups sont toujours là", () => {
+    const small = make(["wolf", "villager", "villager", "villager", "villager"]);
+    expect(tv(small).nightPlan).toEqual(["wolves"]);
+    let s = start(small);
+    const narrated: string[] = [];
+    while (s.phase === "night") { narrated.push(s.narration!.key); s = fire(s); }
+    expect(narrated).toEqual(["ww.say.wake.wolves"]);
+    const long = start(make(CAST));
+    const total = (x: WwState) => { let t = 0; while (x.phase === "night") { t += x.endsAt - x.startedAt; x = fire(x); } return t; };
+    expect(total(small.phase === "deal" ? start(small) : small)).toBeLessThan(total(long));
+  });
+
+  it("la composition de départ décide, pas les vivants : un rôle mort garde son étape", () => {
+    const s = start({ ...make(CAST), dead: ["p1", "p4"] }); // Voyante et Garde morts
+    expect(tv(s).nightPlan).toEqual(["cupid", "guard", "seer", "wolves", "witch"]);
+    let x = s;
+    const seen: (string | null)[] = [];
+    while (x.phase === "night") { seen.push(step(x)); x = fire(x); }
+    expect(seen).toEqual(["cupid", "guard", "seer", "wolves", "witch"]);
   });
 
   it("partie complète : nuit, aube, vote, jusqu'à la victoire du village", () => {
@@ -187,9 +209,10 @@ describe("Loup-Garou : anti-fuite (durée des étapes)", () => {
   it("la durée affichée est la même pour toutes les étapes, rôle présent, mort ou absent", () => {
     const withAll = stepTimes(make(CAST));
     const without = stepTimes(make(["wolf", "villager", "villager", "villager", "villager", "villager"]));
-    const shown = new Set([...Object.values(withAll), ...Object.values(without)].map((x) => x.shown));
+    const deadHolders = stepTimes({ ...make(CAST), dead: ["p1", "p2", "p4", "p5"] }); // rôles sélectionnés mais morts
+    const shown = new Set([...Object.values(withAll), ...Object.values(without), ...Object.values(deadHolders)].map((x) => x.shown));
     expect([...shown]).toEqual([25000]);
-    expect(Object.keys(withAll)).toEqual([...NIGHT_STEPS]);
+    expect(Object.keys(withAll)).toEqual(["cupid", "guard", "seer", "wolves", "witch"]);
   });
 
   it("une étape jouée en avance dure aussi longtemps qu'une étape sans acteur (délai minimal aléatoire commun)", () => {
@@ -197,7 +220,7 @@ describe("Loup-Garou : anti-fuite (durée des étapes)", () => {
       guard: (s) => as(s, "p4", "act", { id: "guard", targets: ["p1"] }),
       seer: (s) => as(s, "p1", "act", { id: "seer", targets: ["p0"] }),
     });
-    const empty = stepTimes(make(["wolf", "villager", "villager", "villager", "villager", "villager"]));
+    const empty = stepTimes({ ...make(CAST), dead: ["p1", "p4"] }); // Voyante et Garde morts : mêmes étapes, sans acteur
     expect(quick.guard!.real).toBe(empty.guard!.real);
     expect(quick.seer!.real).toBe(empty.seer!.real);
     expect(quick.guard!.real).toBeLessThan(25000); // en avance, mais jamais avant le délai minimal

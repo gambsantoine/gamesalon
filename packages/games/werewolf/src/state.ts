@@ -1,4 +1,4 @@
-import type { Pace, RoleId, WwChatLine, WwLogEntry, WwOptions, WwPhase, WwPublic } from "./types.js";
+import type { NightStep, Pace, RoleId, WwChatLine, WwLogEntry, WwOptions, WwPhase, WwPublic } from "./types.js";
 
 export type Winner = NonNullable<WwPublic["winner"]>;
 export type Power = { id: "hunter" | "mayor-successor"; who: string };
@@ -40,6 +40,8 @@ export interface WwState {
   lovers: [string, string] | null;
   phase: WwPhase;
   day: number;
+  /** Étapes de nuit de cette partie, dans l'ordre de NIGHT_STEPS : seulement celles dont un rôle est dans la composition. */
+  plan: NightStep[];
   /** Index de l'étape de nuit en cours (NIGHT_STEPS). */
   idx: number;
   /** Compteur de phases : un minuteur périmé (autre `seq`) est ignoré. */

@@ -22,7 +22,7 @@ export function publicView(s: WwState): WwPublic {
   if (dayVotes) { votes = {}; for (const [v, t] of Object.entries(dayVotes)) (votes[t] ??= []).push(v); }
   const { revealDead, pace, voice, music } = s.options;
   return {
-    phase: s.phase, day: s.day, step: curStep(s), startedAt: s.startedAt, endsAt: s.endsAt, seats, log: s.log, narration: s.narration,
+    phase: s.phase, day: s.day, step: curStep(s), nightPlan: s.plan, startedAt: s.startedAt, endsAt: s.endsAt, seats, log: s.log, narration: s.narration,
     composition: s.options.composition, remaining, ...(votes ? { votes } : {}),
     progress: s.phase === "deal" ? { done: s.ready.length, total: s.players.length } : voting ? { done: Object.keys(s.votes).length, total: aliveIds(s).length } : null,
     ...(s.phase === "mayor" ? { candidates: s.candidates } : {}),

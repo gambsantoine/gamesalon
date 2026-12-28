@@ -77,6 +77,8 @@ export interface WwPublic {
   day: number;
   /** Étape de nuit en cours (null hors nuit). Identique pour tous : n'indique pas si un joueur est concerné. */
   step: NightStep | null;
+  /** Étapes de nuit de la partie, dans l'ordre (seulement les rôles sélectionnés) : publique, ne dit pas qui les porte. */
+  nightPlan: NightStep[];
   startedAt: number;
   endsAt: number;
   /** Ordre des sièges sur l'ovale. */

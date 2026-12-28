@@ -1,12 +1,12 @@
 import type { Ctx, Effect, GameEvent, Player } from "@salon/core";
-import { campOf } from "./camps.js";
+import { campOf, STEP_ROLES } from "./camps.js";
 import { parseOptions } from "./compose.js";
 import { roleDef, ROLES, STEP_END } from "./roles/index.js";
 import {
   aliveIds, CHAT_GAP_MS, CHAT_KEEP, CHAT_MAX, CHAT_PER_NIGHT, DAWN_MS, DEAL_MS, EARLY_MIN, EARLY_SPAN, freshNight, isAlive, PACE, QUICK, REVEAL_MS,
   type Line, type Winner, type WwState,
 } from "./state.js";
-import { NIGHT_STEPS, REASON_MAX, VOTE_REASONS, type ChatChannel, type NightStep, type WwLogEntry, type WwOptions } from "./types.js";
+import { NIGHT_STEPS, REASON_MAX, VOTE_REASONS, type ChatChannel, type NightStep, type RoleId, type WwLogEntry, type WwOptions } from "./types.js";
 
 const timerId = (seq: number) => `s${seq}`;
 const pick = <T>(list: T[], ctx: Ctx): T => list[Math.min(list.length - 1, Math.floor(ctx.random() * list.length))]!;
@@ -49,7 +49,7 @@ export function newState(config: unknown, players: Player[], ctx: Ctx): WwState 
   const shuffled = shuffle(cards, ctx.random);
   const d: WwState = {
     options, players: ids, roles: Object.fromEntries(ids.map((p, i) => [p, shuffled[i]!])), dead: [], mayor: null, lovers: null,
-    phase: "deal", day: 0, idx: -1, seq: 0, startedAt: ctx.now, endsAt: 0, due: 0, minAt: 0, night: freshNight(), guardLast: null,
+    phase: "deal", day: 0, plan: NIGHT_STEPS.filter((st) => STEP_ROLES[st] === "always" || (STEP_ROLES[st] as RoleId[]).some((r) => options.composition[r])), idx: -1, seq: 0, startedAt: ctx.now, endsAt: 0, due: 0, minAt: 0, night: freshNight(), guardLast: null,
     potions: {}, infos: {}, ready: [], votes: {}, lastVotes: {}, candidates: [], powers: [], then: "day",
     chats: { wolves: [], lovers: [], dead: [] }, chatId: 0, chatAt: {}, chatCount: {},
     alias: Object.fromEntries(shuffle(ids, ctx.random).map((p, i) => [p, `anon${i + 1}`])),
@@ -79,7 +79,7 @@ const stepActive = (d: WwState, step: NightStep) => (step === "heir" || step ===
  * une étape sans acteur dure donc exactement comme une étape où tout le monde a joué vite.
  */
 function nextStep(d: WwState, ctx: Ctx): void {
-  do d.idx++; while (d.idx < NIGHT_STEPS.length && !stepActive(d, NIGHT_STEPS[d.idx]!));
+  do d.idx++; while (d.idx < NIGHT_STEPS.length && !(d.plan.includes(NIGHT_STEPS[d.idx]!) && stepActive(d, NIGHT_STEPS[d.idx]!)));
   if (d.idx >= NIGHT_STEPS.length) return dawn(d, ctx);
   const ms = PACE[d.options.pace].step;
   enter(d, ctx, "night", ms);
