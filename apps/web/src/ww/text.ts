@@ -39,7 +39,7 @@ export const TEXTS: Record<string, string> = {
   "ww.say.wake.guard": wake("Le Garde", "et protège un joueur"),
   "ww.say.wake.seer": wake("La Voyante", "et observe un joueur"),
   "ww.say.wake.pyromancer": wake("Le Pyromancien", ""),
-  "ww.say.wake.wolves": wake("Les loups", "et choisissent leur victime"),
+  "ww.say.wake.wolves": "Les loups se réveillent et choisissent leur victime.",
   "ww.say.wake.witch": wake("La Sorcière", "et décide de ses potions"),
   "ww.say.wake.white-wolf": wake("Le Loup Blanc", ""),
   "ww.say.wake.necromancer": wake("Le Nécromancien", "et écoute les morts"),

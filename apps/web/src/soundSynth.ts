@@ -168,3 +168,24 @@ export function suspenseLoop(seconds: number): Note[] {
   }
   return notes;
 }
+
+// ---- Loup-Garou : effets et boucles d'ambiance (télé) ---------------------------------------------------------------
+export type WwSoundName = "howl" | "dawn" | "death" | "vote";
+export const WW_SOUNDS: Record<WwSoundName, Note[]> = {
+  howl: [{ f: 330, to: 740, at: 0, d: 0.9, g: 0.22, type: "triangle", hold: 0.3 }, { f: 740, to: 440, at: 0.9, d: 1.5, g: 0.2, type: "triangle", hold: 0.4 }, { f: 349, to: 784, at: 0.05, d: 0.9, g: 0.08 }],
+  dawn: [C6, E6, G6, C7].map((f, i) => ({ f, at: i * 0.35, d: 1.4, g: 0.18, bell: 0.35 })),
+  death: [{ f: 330, to: 196, at: 0, d: 1.4, g: 0.3, type: "triangle", hold: 0.3, bell: 0.3 }, { f: 247, to: 165, at: 0.25, d: 1.6, g: 0.2, type: "triangle" }],
+  vote: [clack(0, 1300, 0.3)],
+};
+
+/** Boucle d'ambiance (durée en secondes, notes) : nuit = nappe grave en la mineur et clochettes éparses ; jour = accords clairs et arpège léger. Basses ≥ 200 Hz : le bus coupe en dessous de 300 Hz. */
+export const AMBIENCE = {
+  night: { seconds: 16, notes: [
+    ...[[220, 0], [262, 4], [196, 8], [247, 12]].flatMap(([f, at]) => [{ f: f!, at: at!, d: 4.5, g: 0.07, type: "triangle" as const, hold: 2.5 }, { f: f! * 1.5, at: at!, d: 4.5, g: 0.04, hold: 2.5 }]),
+    ...[[659.3, 1.5], [784, 6.2], [523.3, 10.4], [659.3, 13.8]].map(([f, at]) => ({ f: f!, at: at!, d: 2.2, g: 0.06, bell: 0.3 })),
+  ] as Note[] },
+  day: { seconds: 16, notes: [
+    ...[[262, 0], [330, 4], [349, 8], [392, 12]].flatMap(([f, at]) => [{ f: f!, at: at!, d: 4, g: 0.07, type: "triangle" as const, hold: 2 }, { f: f! * 2, at: at!, d: 4, g: 0.04, hold: 2 }]),
+    ...[0, 1, 2, 3, 4, 5, 6, 7].flatMap((k) => [[C6, 0], [E6, 0.5], [G6, 1]].map(([f, at]) => ({ f: f!, at: k * 2 + at!, d: 0.7, g: 0.035, bell: 0.3 }))),
+  ] as Note[] },
+} as const;

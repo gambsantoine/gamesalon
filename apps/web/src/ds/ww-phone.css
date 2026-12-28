@@ -1,3 +1,152 @@
-/* Téléphone de Loup-Garou : contenu provisoire, à remplacer par l'agent « téléphones ». */
-.ww-phone { display: grid; gap: 8px; align-content: center; justify-items: center; text-align: center; padding: 16px; color: var(--ds-soft); font-size: 14px; }
-.ww-phone pre { text-align: left; max-width: 100%; overflow: auto; font-size: 12px; }
+/* Téléphone de Loup-Garou (portrait). Fonds de la maquette uniquement ; orange à la place du citron. Polices ≥ 12 px, cibles ≥ 44 px. */
+.wwph { --or: #FFAE2B; --or-d: #B87400; position: relative; display: flex; flex: 1; flex-direction: column; min-height: 0; width: 100%; gap: 10px; color: var(--ds-text); padding-bottom: max(12px, env(safe-area-inset-bottom)); }
+.wwph > * { align-self: stretch; width: 100%; box-sizing: border-box; }
+.wwph > .wwph-bg { width: auto; }
+.wwph-bg { position: fixed; inset: 0; z-index: -1; background: var(--ds-ink) url(/ww/bg/phone-day.svg) center / cover no-repeat; }
+.wwph[data-time="night"] .wwph-bg { background-image: url(/ww/bg/phone-night.svg); }
+.wwph .ds-btn-lime { background: var(--or); box-shadow: 0 4px 0 var(--or-d); }
+.wwph .ds-btn { white-space: normal; text-align: center; line-height: 1.15; padding-block: 8px; min-height: 48px; }
+.wwph .ds-secret { border-color: #7B61F0; }
+.wwph [role="timer"] { flex: none; }
+
+.wwph-bar { flex: none; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.wwph-title { flex: 1; display: inline-flex; align-items: center; gap: 8px; min-width: 0; font-family: "Bricolage Grotesque", system-ui, sans-serif; font-size: 16px; font-weight: 800; color: #D9D2FF; }
+.wwph-title > span { min-width: 0; overflow-wrap: anywhere; }
+.wwph-title svg { flex: none; }
+.wwph-rules { flex: none; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border: 0; border-radius: 999px; background: #241A5E; color: var(--ds-text); font: 800 14px "Bricolage Grotesque", system-ui, sans-serif; cursor: pointer; }
+.wwph-rules[aria-pressed="true"] { box-shadow: 0 0 0 2px var(--or); }
+
+.wwph-main { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 12px; }
+.wwph-body { flex: 1; min-height: 0; display: flex; flex-direction: column; align-items: center; justify-content: safe center; gap: 14px; text-align: center; overflow-y: auto; scrollbar-width: thin; padding-block: 4px; }
+.wwph-body[data-top] { justify-content: flex-start; }
+.wwph-foot { flex: none; display: grid; gap: 10px; }
+.wwph-head { display: grid; gap: 8px; justify-items: center; max-width: 100%; }
+.wwph-h1 { margin: 0; font-family: "Bricolage Grotesque", system-ui, sans-serif; font-size: clamp(26px, 8.5vw, 34px); font-weight: 800; line-height: 1.08; text-wrap: balance; overflow-wrap: anywhere; }
+.wwph-h2 { margin: 6px 0 0; align-self: flex-start; font: 700 14px "Bricolage Grotesque", system-ui, sans-serif; color: #D9D2FF; text-align: left; }
+.wwph-sub { margin: 0; color: var(--ds-soft); font-size: 15px; font-weight: 700; text-wrap: balance; }
+.wwph-note { width: 100%; box-sizing: border-box; margin: 0; padding: 10px 14px; border-radius: 16px; background: rgb(27 21 64 / .85); color: #D9D2FF; font-size: 13px; font-weight: 700; line-height: 1.3; text-align: center; overflow-wrap: anywhere; }
+.wwph-note b { display: block; font-size: 15px; color: var(--ds-text); }
+.wwph-note p { margin: 2px 0 0; }
+.wwph-moon { width: 96px; height: 96px; border-radius: 50%; box-shadow: inset -30px 10px 0 0 #FFF1B8, 0 0 70px 14px rgb(255 241 184 / .18); transform: rotate(-20deg); }
+.wwph-known { width: 100%; box-sizing: border-box; padding: 10px 14px; border-radius: 16px; background: rgb(27 21 64 / .85); text-align: left; }
+.wwph-known b { font-size: 13px; color: var(--or); }
+.wwph-known p { margin: 4px 0 0; font-size: 15px; font-weight: 700; overflow-wrap: anywhere; }
+.wwph-log { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; width: 100%; }
+.wwph-log li { padding: 10px 14px; border-radius: 16px; background: rgb(27 21 64 / .85); font-size: 15px; font-weight: 700; overflow-wrap: anywhere; }
+
+/* choix de joueurs */
+.wwph-chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; max-width: 100%; }
+.wwph-chip { display: inline-flex; align-items: center; gap: 8px; max-width: 100%; box-sizing: border-box; min-height: 48px; padding: 6px 16px 6px 8px; border-radius: 999px; border: 2px solid transparent; background: #241A5E; color: var(--ds-text); font: 800 15px "Bricolage Grotesque", system-ui, sans-serif; text-align: left; }
+button.wwph-chip { cursor: pointer; }
+.wwph-chip > span { min-width: 0; overflow-wrap: anywhere; }
+.wwph-chip b { color: var(--or); }
+.wwph-chip[aria-pressed="true"] { border-color: var(--or); background: #3A2B86; }
+.wwph-badge { width: 16px; height: 16px; margin-left: 4px; vertical-align: -2px; }
+.wwph-opts { display: grid; gap: 10px; width: 100%; }
+.wwph-opt { display: grid; gap: 2px; width: 100%; box-sizing: border-box; min-height: 56px; padding: 10px 16px; border-radius: 18px; border: 2px solid #5B4FA8; background: #241A5E; color: var(--ds-text); font: 800 17px "Bricolage Grotesque", system-ui, sans-serif; text-align: left; cursor: pointer; }
+.wwph-opt span { font-size: 13px; font-weight: 700; color: var(--ds-soft); }
+.wwph-opt[data-on] { border-color: var(--or); background: #3A2B86; }
+.wwph-opt:disabled { opacity: .45; cursor: not-allowed; }
+.wwph-victim { display: flex; align-items: center; gap: 12px; width: 100%; box-sizing: border-box; padding: 10px 14px; border-radius: 18px; background: rgb(27 21 64 / .85); text-align: left; }
+.wwph-txt { display: grid; gap: 2px; min-width: 0; justify-items: start; }
+.wwph-victim b { font-size: 16px; overflow-wrap: anywhere; }
+.wwph-victim i { font-style: normal; font-size: 13px; font-weight: 700; color: var(--ds-soft); }
+
+/* vote */
+.wwph-rows { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; width: 100%; text-align: left; }
+.wwph-row { display: flex; align-items: center; gap: 12px; width: 100%; box-sizing: border-box; min-height: 56px; padding: 8px 14px; border-radius: 18px; border: 2px solid transparent; background: #241A5E; color: var(--ds-text); font: inherit; text-align: left; }
+button.wwph-row { cursor: pointer; }
+.wwph-row[data-on] { border-color: var(--or); background: #3A2B86; }
+.wwph-row > .wwph-txt { display: grid; gap: 1px; min-width: 0; flex: 1; }
+.wwph-row b { font: 800 16px "Bricolage Grotesque", system-ui, sans-serif; overflow-wrap: anywhere; }
+.wwph-row em { font-style: normal; color: var(--or); }
+.wwph-row i { font-style: normal; font-size: 13px; font-weight: 700; color: #D9D2FF; overflow-wrap: anywhere; }
+.wwph-row strong { flex: none; display: grid; place-items: center; min-width: 30px; height: 30px; border-radius: 999px; background: #fff; color: var(--ds-ink); font-size: 15px; }
+.wwph-reasons { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; width: 100%; }
+.wwph-pill { min-height: 44px; padding: 6px 14px; border-radius: 999px; border: 2px solid #5B4FA8; background: #241A5E; color: var(--ds-text); font: 800 14px "Bricolage Grotesque", system-ui, sans-serif; line-height: 1.15; cursor: pointer; }
+.wwph-pill[aria-pressed="true"] { border-color: var(--or); }
+.wwph-input { flex: 1 1 auto; min-width: 0; width: 100%; box-sizing: border-box; min-height: 48px; padding: 8px 16px; border-radius: 16px; border: 2px solid #5B4FA8; background: #241A5E; color: var(--ds-text); font: 600 16px system-ui, sans-serif; outline: none; }
+.wwph-body .wwph-input { flex: none; }
+.wwph-input:focus { border-color: var(--or); }
+.wwph-count { align-self: flex-end; font-size: 12px; font-weight: 800; color: var(--ds-soft); }
+
+/* règles */
+.wwph-card { position: relative; display: grid; gap: 10px; width: 100%; box-sizing: border-box; padding: 14px; border-radius: 22px; border: 2px solid #5B4FA8; background: rgb(27 21 64 / .92); color: var(--ds-text); font: inherit; text-align: left; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; touch-action: none; }
+.wwph-card[data-hidden="true"] .wwph-card-main, .wwph-card[data-hidden="true"] .wwph-card-desc { filter: blur(9px); }
+.wwph-card-main { display: flex; align-items: center; gap: 12px; }
+.wwph-card-main img { border-radius: 50%; background: #3A2B86; }
+.wwph-card-main .wwph-txt { display: grid; gap: 4px; justify-items: start; }
+.wwph-card-main b { font: 800 22px "Bricolage Grotesque", system-ui, sans-serif; }
+.wwph-card-main i { font-style: normal; padding: 1px 14px; border-radius: 999px; background: #5BB4FF; color: var(--ds-ink); font-size: 14px; font-weight: 800; }
+.wwph-card-main i[data-camp="wolves"] { background: #FF5D5D; }
+.wwph-card-main i[data-camp="solo"] { background: #C58BFF; }
+.wwph-card-desc { font-size: 15px; font-weight: 600; line-height: 1.35; color: #E4DEFF; }
+.wwph-card-cover { position: absolute; inset: 0; display: grid; place-items: center; padding: 12px; border-radius: 20px; font: 800 16px "Bricolage Grotesque", system-ui, sans-serif; text-align: center; }
+.wwph-comp { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; width: 100%; text-align: left; }
+.wwph-comp li { display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 6px 14px 6px 8px; border-radius: 16px; background: #241A5E; font: 800 15px "Bricolage Grotesque", system-ui, sans-serif; }
+.wwph-comp li[data-gone] { opacity: .5; }
+.wwph-comp img { border-radius: 50%; background: #3A2B86; flex: none; }
+.wwph-comp li > span { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.wwph-comp b { color: var(--or); }
+
+/* chats */
+.wwph-chat { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 10px; }
+.wwph-note-row { display: flex; align-items: flex-start; gap: 12px; text-align: left; }
+.wwph-note-ico { font-size: 22px; line-height: 1; }
+.wwph-target { display: grid; gap: 8px; }
+.wwph-target > button { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 48px; padding: 6px 16px; border-radius: 16px; border: 2px solid #FF5D5D; background: rgb(255 93 93 / .12); color: var(--ds-text); font: 800 16px "Bricolage Grotesque", system-ui, sans-serif; text-align: left; cursor: pointer; }
+.wwph-tabs { flex: none; width: 100%; display: flex; gap: 8px; }
+.wwph-tabs button { flex: 1; min-height: 44px; border-radius: 999px; border: 2px solid #5B4FA8; background: transparent; color: var(--ds-text); font: 800 14px "Bricolage Grotesque", system-ui, sans-serif; cursor: pointer; }
+.wwph-tabs button[aria-selected="true"] { background: #3A2B86; border-color: var(--or); }
+.wwph-lines { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 8px; overflow-y: auto; justify-content: flex-start; scrollbar-width: thin; }
+.wwph-lines::before { content: ""; flex: 1; }
+.wwph-line { display: flex; align-items: flex-end; gap: 8px; }
+.wwph-line[data-mine] { justify-content: flex-end; }
+.wwph-line-face { flex: none; display: inline-flex; width: 36px; }
+.wwph-anon { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: #5B4FA8; font-weight: 800; }
+.wwph-bubble { display: grid; gap: 2px; max-width: 78%; box-sizing: border-box; padding: 8px 12px; border-radius: 16px; background: #241A5E; font-size: 16px; font-weight: 600; text-align: left; overflow-wrap: anywhere; }
+.wwph-line[data-mine] .wwph-bubble { background: #4B33B8; }
+.wwph-bubble b { font-size: 13px; font-weight: 800; color: #C7B8FF; }
+.wwph-aim { justify-self: start; margin-top: 2px; padding: 1px 10px; border-radius: 999px; background: rgb(255 93 93 / .25); color: #FF9A9A; font-size: 13px; font-style: normal; font-weight: 800; }
+.wwph-quick { flex: none; display: flex; flex-wrap: wrap; gap: 8px; }
+.wwph-write { flex: none; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.wwph-write .wwph-count { flex-basis: 100%; text-align: right; }
+.wwph-send { flex: none; width: 52px; height: 52px; border-radius: 50%; border: 0; background: var(--or); box-shadow: 0 4px 0 var(--or-d); color: var(--ds-ink); font-size: 20px; font-weight: 800; cursor: pointer; }
+.wwph-send:disabled { opacity: .45; }
+.wwph-readonly { flex: none; }
+
+@media (prefers-reduced-motion: reduce) { .wwph * { transition: none !important; animation: none !important; } }
+
+/* Tablette / PC : le téléphone devient une colonne centrée ; le coin de sortie reste libre. */
+@media (min-width: 768px) {
+  .wwph { max-width: 520px; margin-inline: auto; isolation: isolate; padding: 12px 16px max(12px, env(safe-area-inset-bottom)); border-radius: 24px; overflow: hidden; }
+  .wwph > .wwph-bg { position: absolute; }
+}
+
+/* Carte de rôle (distribution) */
+.wwph-flip { flex: none; width: min(70%, 280px, 31dvh); aspect-ratio: 5 / 7; padding: 0; border: 0; background: none; color: inherit; font: inherit; perspective: 900px; cursor: pointer; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; touch-action: none; animation: wwph-enter .5s ease-out both; }
+.wwph-flip-in { position: relative; display: block; width: 100%; height: 100%; transform-style: preserve-3d; transition: transform .45s; animation: wwph-sway 3.2s ease-in-out infinite; }
+.wwph-flip[data-flipped] .wwph-flip-in { transform: rotateY(180deg); animation: none; }
+.wwph-face { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; box-sizing: border-box; padding: 14px; border-radius: 20px; backface-visibility: hidden; -webkit-backface-visibility: hidden; text-align: center; }
+.wwph-back { border: 3px solid #7B61F0; background: repeating-linear-gradient(45deg, #2B1F73 0 10px, #33268A 10px 20px); font: 800 15px "Bricolage Grotesque", system-ui, sans-serif; }
+.wwph-back-mark { width: 56px; height: 56px; border-radius: 50%; border: 3px solid #B9A8FF; box-shadow: inset 0 0 0 8px #2B1F73, inset 0 0 0 11px #B9A8FF; }
+.wwph-front { transform: rotateY(180deg); border: 4px solid #5BB4FF; background: #1B1540 repeating-linear-gradient(0deg, #ffffff0d 0 1px, transparent 1px 14px), repeating-linear-gradient(90deg, #ffffff0d 0 1px, transparent 1px 14px); visibility: hidden; transition: visibility 0s .45s; font-size: 13px; font-weight: 600; line-height: 1.3; color: #E4DEFF; }
+.wwph-flip[data-flipped] .wwph-front { visibility: visible; transition-delay: 0s; }
+.wwph-front[data-camp="wolves"] { border-color: #B3121F; background: #1B1540 repeating-linear-gradient(135deg, #B3121F55 0 8px, transparent 8px 16px); }
+.wwph-front[data-camp="solo"] { border: 4px dotted #C58BFF; }
+.wwph-front img { flex: none; width: 72px; height: 72px; object-fit: contain; border-radius: 50%; background: #3A2B86; }
+.wwph-front > span { min-height: 0; overflow: hidden; }
+.wwph-front b { font: 800 20px "Bricolage Grotesque", system-ui, sans-serif; color: var(--ds-text); overflow-wrap: anywhere; }
+.wwph-front i { font-style: normal; padding: 1px 14px; border-radius: 999px; background: #5BB4FF; color: var(--ds-ink); font-size: 13px; font-weight: 800; }
+.wwph-front i[data-camp="wolves"] { background: #FF5D5D; }
+.wwph-front i[data-camp="solo"] { background: #C58BFF; }
+@keyframes wwph-sway { 0%, 100% { transform: translate(-6px, 0) rotate(-4deg); } 50% { transform: translate(6px, -4px) rotate(4deg); } }
+@keyframes wwph-enter { from { transform: translateY(70vh) rotate(8deg); opacity: 0; } to { transform: none; opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .wwph-flip, .wwph-flip-in { animation: none !important; }
+  .wwph-flip-in { transform: none !important; transform-style: flat; }
+  .wwph-face { backface-visibility: visible; transition: opacity .2s !important; }
+  .wwph-front { transform: none; opacity: 0; }
+  .wwph-flip[data-flipped] .wwph-front { opacity: 1; }
+  .wwph-back { z-index: 0; } .wwph-flip[data-flipped] .wwph-back { opacity: 0; }
+}

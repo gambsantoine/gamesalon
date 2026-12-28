@@ -7,7 +7,7 @@ import { conn, store } from "./net";
  * Un seul AudioContext partagé, créé/repris sur un geste utilisateur (autoplay bloqué sinon) ;
  * sans geste préalable, aucun son n'est tenté.
  */
-import { createMasterBus, PACKS, scheduleNotes, SOUNDS, suspenseLoop, type Note, type PackName, type SoundName } from "./soundSynth";
+import { AMBIENCE, createMasterBus, PACKS, scheduleNotes, SOUNDS, suspenseLoop, WW_SOUNDS, type Note, type PackName, type SoundName, type WwSoundName } from "./soundSynth";
 export type { SoundName };
 
 // ---- État partagé (muet mémorisé, contexte audio débloqué ?) ------------------------------------------------------
@@ -33,7 +33,7 @@ export function unlockAudio(): void {
 }
 let armed = false;
 /** Débloque l'audio au premier geste de la page (une seule fois). */
-function armUnlock() {
+export function armUnlock() {
   if (armed || typeof window === "undefined") return;
   armed = true;
   const evs = ["pointerdown", "keydown", "touchend"] as const;
@@ -60,6 +60,37 @@ export function previewLoop(seconds: number): () => void {
   out.connect(bus);
   scheduleNotes(ctx, out, suspenseLoop(seconds), ctx.currentTime + 0.02);
   return () => out.disconnect();
+}
+// ---- Loup-Garou (télé) : effets ponctuels et ambiance de fond avec fondu enchaîné ---------------------------------------
+export const playWwSound = (name: WwSoundName, vol = 1) => play(WW_SOUNDS[name], 0, 1, vol);
+const AMB_VOL = 0.5, AMB_DUCKED = 0.15;
+let amb: { kind: "night" | "day"; out: GainNode; timer: ReturnType<typeof setTimeout> | undefined } | null = null;
+/** Boucle d'ambiance (`null` = arrêt) ; changer de `kind` fait un fondu enchaîné ; `ducked` baisse le volume pendant la voix. */
+export function setAmbience(kind: "night" | "day" | null, ducked = false): void {
+  const c = ctx;
+  const live = !!c && !!bus && c.state === "running" && !state.muted;
+  const want = live ? kind : null;
+  if (amb && amb.kind === want && c) { amb.out.gain.setTargetAtTime(ducked ? AMB_DUCKED : AMB_VOL, c.currentTime, 0.3); return; }
+  if (amb && c) {
+    const old = amb;
+    amb = null;
+    clearTimeout(old.timer);
+    old.out.gain.setTargetAtTime(0, c.currentTime, 0.7);
+    setTimeout(() => old.out.disconnect(), 4000);
+  }
+  if (!want || !c || !bus) return;
+  const out = c.createGain();
+  out.gain.value = 0;
+  out.connect(bus);
+  out.gain.setTargetAtTime(ducked ? AMB_DUCKED : AMB_VOL, c.currentTime, 0.8);
+  const { seconds, notes } = AMBIENCE[want];
+  const cur: NonNullable<typeof amb> = { kind: want, out, timer: undefined };
+  const loop = (at: number) => {
+    try { scheduleNotes(c, out, notes as Note[], at); } catch { /* silence */ }
+    cur.timer = setTimeout(() => loop(at + seconds), Math.max(100, (at + seconds - c.currentTime - 1) * 1000));
+  };
+  loop(c.currentTime + 0.05);
+  amb = cur;
 }
 /** Deux instances du hook montées en même temps (écran principal + vue de jeu) ne doivent jamais doubler un son. */
 const recent = new Map<string, number>();

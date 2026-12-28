@@ -1,3 +1,88 @@
-/* Télé de Loup-Garou : contenu provisoire, à remplacer par l'agent « télé ». */
-.ww-tv { display: grid; gap: 8px; align-content: center; justify-items: center; text-align: center; padding: 16px; color: var(--ds-soft); font-size: 14px; }
-.ww-tv pre { text-align: left; max-width: 100%; overflow: auto; font-size: 12px; }
+/* Télé de Loup-Garou : village en ovale + journal public. Toutes les tailles suivent --s (voir tokens.css). */
+.ww-tv { --av: 96; --nm: 24; --cw: 170; --ex: 84; position: relative; isolation: isolate; flex: 1; min-width: 0; min-height: 0; display: flex; flex-direction: column; color: var(--ds-text); }
+.ww-tv[data-size="md"] { --av: 74; --nm: 21; --cw: 160; --ex: 78; }
+.ww-tv[data-size="sm"] { --av: 66; --nm: 18; --cw: 140; --ex: 72; }
+.ww-tv[data-size="xs"] { --av: 54; --nm: 16; --cw: 124; --ex: 66; }
+.ww-tv .ds-screen { flex: 1; }
+.ww-tv .ds-body { max-width: none; padding: 0; overflow: hidden; align-items: stretch; justify-content: stretch; text-align: initial; gap: 0; }
+.ww-tv .ds-foot { max-width: calc(1320 * var(--s)); }
+
+/* Fonds : jour et nuit en fondu, voile de lisibilité par-dessus. */
+.wwtv-bg { position: fixed; inset: 0; z-index: -1; background: #0F0B24; }
+.wwtv-bg i { position: absolute; inset: 0; background-size: cover; background-position: center bottom; transition: opacity 1.4s ease; }
+.wwtv-bg i[data-bg="night"] { background-image: url(/ww/bg/tv-night.svg); }
+.wwtv-bg i[data-bg="day"] { background-image: url(/ww/bg/tv-day.svg); }
+.ww-tv[data-night="true"] i[data-bg="day"], .ww-tv[data-night="false"] i[data-bg="night"] { opacity: 0; }
+.wwtv-bg::after { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse 45% 50% at 38% 60%, rgba(15,11,36,.35), rgba(15,11,36,0) 80%); }
+.wwtv-flash { position: fixed; inset: 0; z-index: 30; background: #FFF6D2; opacity: 0; pointer-events: none; animation: wwtv-flash 1.2s ease-out; }
+@keyframes wwtv-flash { 0% { opacity: .75; } 15% { opacity: .1; } 28% { opacity: .55; } 100% { opacity: 0; } }
+
+.wwtv-title { display: inline-flex; align-items: center; gap: calc(10 * var(--s)); }
+.wwtv-main { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr) calc(400 * var(--s)); gap: calc(12 * var(--s)); }
+.wwtv-village { position: relative; min-width: 0; min-height: 0; }
+
+/* Sièges : l'avatar est posé sur l'ovale (--cx, --cy de -1 à 1) ; pseudo, rôle et votants pendent dessous. */
+.wwtv-seats { position: absolute; margin: 0; padding: 0; list-style: none; inset: calc(var(--av) / 2 * var(--s) + 6px) max(calc(var(--cw) * .5 * var(--s)), 84px) calc((var(--av) / 2 + var(--ex)) * var(--s)); }
+.wwtv-seats::before { content: ""; position: absolute; inset: 0; border: calc(2 * var(--s)) dashed rgba(139,107,255,.35); border-radius: 50%; pointer-events: none; }
+.wwtv-seat { position: absolute; left: calc(50% + var(--cx) * 50%); top: calc(50% + var(--cy) * 50%); transform: translate(-50%, calc(var(--av) / -2 * var(--s))); width: calc(var(--cw) * 1.3 * var(--s)); display: flex; flex-direction: column; align-items: center; gap: calc(5 * var(--s)); text-align: center; transition: opacity .6s, filter .6s; }
+.wwtv-av { position: relative; display: inline-flex; border-radius: 50%; transition: box-shadow .3s; }
+.wwtv-seat[data-lead] .wwtv-av { box-shadow: 0 0 0 calc(5 * var(--s)) #FFB43D, 0 0 calc(24 * var(--s)) #FFB43D88; }
+.wwtv-seat[data-call] .wwtv-av { box-shadow: 0 0 0 calc(5 * var(--s)) var(--ds-lime); }
+.wwtv-seat[data-win] .wwtv-av { box-shadow: 0 0 0 calc(6 * var(--s)) #FFD166, 0 0 calc(26 * var(--s)) #FFD16699; }
+.wwtv-seat[data-away] { opacity: .5; }
+.wwtv-seat[data-dead] .wwtv-av > span:first-child { filter: grayscale(.85); opacity: .6; }
+.wwtv-name { max-width: calc(var(--cw) * 1.3 * var(--s)); box-sizing: border-box; padding: calc(4 * var(--s)) calc(14 * var(--s)); border-radius: calc(20 * var(--s)); background: rgba(27,21,64,.88); font-family: "Bricolage Grotesque", system-ui, sans-serif; font-weight: 800; font-size: max(12px, calc(var(--nm) * var(--s))); line-height: 1.15; overflow-wrap: anywhere; text-wrap: balance; }
+.wwtv-seat[data-dead] .wwtv-name { text-decoration: line-through; color: var(--ds-soft); background: rgba(39,30,94,.8); }
+.wwtv-mayor { position: absolute; right: calc(var(--av) * -.12 * var(--s)); top: calc(var(--av) * -.12 * var(--s)); width: calc(var(--av) * .42 * var(--s)); height: calc(var(--av) * .42 * var(--s)); border-radius: 50%; background: #FFD166; padding: calc(var(--av) * .06 * var(--s)); box-sizing: border-box; box-shadow: 0 0 0 2px #0F0B24; }
+.wwtv-cross { position: absolute; right: calc(var(--av) * -.05 * var(--s)); bottom: calc(var(--av) * -.05 * var(--s)); width: calc(var(--av) * .34 * var(--s)); height: calc(var(--av) * .34 * var(--s)); display: grid; place-items: center; border-radius: 50%; background: #0F0B24; color: #fff; font-size: max(12px, calc(var(--av) * .24 * var(--s))); font-weight: 800; }
+.wwtv-count { position: absolute; left: calc(var(--av) * -.1 * var(--s)); top: calc(var(--av) * -.1 * var(--s)); min-width: calc(var(--av) * .38 * var(--s)); height: calc(var(--av) * .38 * var(--s)); box-sizing: border-box; padding-inline: calc(6 * var(--s)); display: grid; place-items: center; border-radius: 999px; background: #FF5C5C; color: #fff; font-family: "Bricolage Grotesque", system-ui, sans-serif; font-size: max(12px, calc(var(--av) * .26 * var(--s))); font-weight: 800; box-shadow: 0 0 0 2px #0F0B24; }
+.wwtv-role, .wwtv-cand { display: inline-flex; align-items: center; gap: .3em; max-width: 100%; box-sizing: border-box; padding: calc(2 * var(--s)) calc(12 * var(--s)); border-radius: 999px; font-size: max(12px, calc(var(--nm) * .72 * var(--s))); font-weight: 800; line-height: 1.2; color: #0F0B24; background: #5BB4FF; overflow-wrap: anywhere; }
+.wwtv-role img { width: 1.3em; height: 1.3em; object-fit: contain; flex: none; }
+.wwtv-role[data-camp="wolves"] { background: #FF7A7A; }
+.wwtv-role[data-camp="solo"] { background: #FFD166; }
+.wwtv-cand { background: #FFE066; }
+.wwtv-voters { display: inline-flex; align-items: center; justify-content: center; }
+.wwtv-voter { display: inline-flex; margin-inline: calc(-3 * var(--s)); border-radius: 50%; box-shadow: 0 0 0 calc(2 * var(--s)) #1B1540; }
+.wwtv-voters small { margin-left: calc(8 * var(--s)); font-size: max(12px, calc(var(--nm) * .8 * var(--s))); font-weight: 800; }
+
+/* Centre : astre, narrateur, phrase. */
+.wwtv-center { position: absolute; left: 50%; top: 48%; transform: translate(-50%, -50%); width: min(46%, calc(460 * var(--s))); display: flex; flex-direction: column; align-items: center; gap: calc(10 * var(--s)); text-align: center; pointer-events: none; }
+.wwtv-astre { font-size: calc(46 * var(--s)); line-height: 0; color: #FFB43D; }
+.wwtv-astre[data-night="true"] { color: #F6DC93; }
+.wwtv-astre svg { filter: drop-shadow(0 0 calc(14 * var(--s)) currentColor); }
+.wwtv-narrator { display: inline-flex; align-items: center; gap: .4em; padding: calc(4 * var(--s)) calc(16 * var(--s)); border-radius: 999px; background: rgba(39,30,94,.9); color: var(--ds-soft); font-weight: 800; font-size: max(12px, calc(16 * var(--s))); }
+.wwtv-say { margin: 0; font-size: max(18px, calc(32 * var(--s))); line-height: 1.12; font-weight: 800; animation: wwtv-in .6s ease both; text-shadow: 0 2px 12px #0F0B24; }
+.wwtv-hint { margin: 0; max-width: 100%; font-size: max(13px, calc(19 * var(--s))); font-weight: 700; color: var(--ds-soft); text-shadow: 0 1px 8px #0F0B24; }
+@keyframes wwtv-in { from { opacity: 0; transform: translateY(calc(10 * var(--s))); } to { opacity: 1; transform: none; } }
+
+/* Aube : annonce des morts par-dessus l'ovale assombri. */
+.ww-tv[data-dawn] .wwtv-seats > li { visibility: hidden; }
+.ww-tv[data-dawn] .wwtv-center { display: none; }
+.wwtv-dawn { position: absolute; inset: 8% 4%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: calc(22 * var(--s)); padding: calc(20 * var(--s)); border-radius: calc(36 * var(--s)); background: rgba(15,11,36,.9); border: 2px solid var(--ds-line2); animation: wwtv-in .7s ease both; overflow: hidden; }
+.wwtv-dawn-t { margin: 0; font-size: max(20px, calc(46 * var(--s))); line-height: 1.12; font-weight: 800; text-align: center; }
+.wwtv-dead { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: calc(18 * var(--s)); min-height: 0; }
+.wwtv-dead li { display: flex; flex-direction: column; align-items: center; gap: calc(6 * var(--s)); padding: calc(14 * var(--s)) calc(10 * var(--s)); min-width: 0; text-align: center; overflow-wrap: anywhere; max-width: min(calc(320 * var(--s)), 46%); box-sizing: border-box; border-radius: calc(26 * var(--s)); background: #1B1540; border: 2px solid var(--ds-pink-soft); font-size: max(12px, calc(19 * var(--s)));; font-weight: 700; }
+.wwtv-dead b, .wwtv-dead span { max-width: 100%; overflow-wrap: anywhere; }
+.wwtv-dead b { font-size: max(16px, calc(34 * var(--s))); overflow-wrap: anywhere; }
+.wwtv-dead-av { display: inline-flex; filter: grayscale(.9); }
+
+/* Journal : le plus récent en haut, mis en évidence. */
+.wwtv-log { min-height: 0; display: flex; flex-direction: column; gap: calc(12 * var(--s)); box-sizing: border-box; padding: calc(22 * var(--s)); border-radius: calc(30 * var(--s)); background: rgba(27,21,64,.9); border: 2px solid var(--ds-line); margin-bottom: calc(6 * var(--s)); }
+.wwtv-log h2 { margin: 0; font-size: max(17px, calc(30 * var(--s))); font-weight: 800; }
+.wwtv-log ol { flex: 1; min-height: 0; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: calc(8 * var(--s)); overflow: hidden auto; scrollbar-width: none; -webkit-mask-image: linear-gradient(#000 88%, transparent); mask-image: linear-gradient(#000 88%, transparent); }
+.wwtv-log li { display: flex; gap: calc(12 * var(--s)); align-items: flex-start; padding: calc(10 * var(--s)) calc(14 * var(--s)); border-radius: calc(16 * var(--s)); background: rgba(39,30,94,.75); border: 2px solid transparent; font-size: max(13px, calc(21 * var(--s))); line-height: 1.25; font-weight: 600; text-align: left; overflow-wrap: anywhere; animation: wwtv-in .5s ease both; }
+.wwtv-log li[data-last] { background: #3A2F82; border-color: #FFB43D; font-weight: 700; }
+.wwtv-ico { flex: none; min-width: 1.2em; text-align: center; color: var(--ds-soft); font-weight: 800; }
+.wwtv-log li[data-kind="death"] .wwtv-ico { color: #FF8FB8; }
+.wwtv-log li[data-kind="mayor"] .wwtv-ico { color: #FFD166; }
+.wwtv-log li[data-kind="vote"] .wwtv-ico { color: var(--ds-lime); }
+.wwtv-pub { flex: none; margin: 0; font-size: max(12px, calc(15 * var(--s))); color: var(--ds-soft); text-align: left; }
+
+.wwtv-status { margin: 0; padding: calc(12 * var(--s)) calc(40 * var(--s)); border-radius: 999px; background: rgba(15,11,36,.88); font-family: "Bricolage Grotesque", system-ui, sans-serif; font-weight: 800; font-size: max(15px, calc(30 * var(--s))); text-align: center; text-wrap: balance; }
+
+@media (prefers-reduced-motion: reduce) {
+  .wwtv-flash { display: none; }
+  .wwtv-say, .wwtv-dawn, .wwtv-log li { animation: none; }
+  .wwtv-bg i, .wwtv-seat, .wwtv-av { transition: none; }
+}
+.wwtv-i { display: inline-grid; place-items: center; width: 1.1em; height: 1.1em; border: 2px solid currentColor; border-radius: 50%; font-style: normal; font-size: .85em; line-height: 1; }

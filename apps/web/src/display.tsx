@@ -23,6 +23,7 @@ import { BLIND_THEMES } from "@salon/game-blindtest/meta";
 import { blindStatus } from "./pages/BlindTestView";
 import { WhoSetup, whoStatus } from "./pages/WhoIsMostView";
 import { uywStatus } from "./pages/UywView";
+import { werewolfEnd } from "./ww/end";
 import { undercoverEnd, undercoverStatus } from "./pages/UndercoverView";
 
 /** Noms affichables des jeux ; un jeu inconnu s'affiche par son identifiant. */
@@ -98,7 +99,7 @@ function StageResults({ view }: { view: RoomView }) {
   // « Qui est le plus… ? » ne compte pas de points : pas de classement à zéro.
   if (view.game?.id === "whoismost") return <Screen code={view.code} roomLabel={t.roomLabel}><Prompt text="Partie terminée" /><p className="ds-t-sub">L’hôte peut relancer un jeu depuis son écran.</p></Screen>;
   const qv = view.game?.view as QuizViewData | undefined;
-  const end = undercoverEnd(view);
+  const end = undercoverEnd(view) ?? werewolfEnd(view);
   return <FinalRanking rows={resultRows(view, qv?.rights, qv?.total).map((r) => ({ ...r, tag: end?.tags[r.id] }))} auto headline={end?.headline} />;
 }
 
@@ -213,7 +214,7 @@ function Choosing({ view }: { view: RoomView }) {
   return (
     <>
       <p role="status" aria-live="polite" className="sr-only">{settings ? "L’hôte règle la partie" : theme ? `L’hôte choisit le thème : ${(blind ? BLIND_THEMES : THEMES).find((x) => x.id === themeId)?.name ?? tq.allThemes}` : "L’hôte choisit le jeu"}</p>
-      <Wizard mirror skin={c.game === "werewolf" ? "ww" : undefined} steps={stepLabels} now={stepNow} title={title}
+      <Wizard mirror skin={c.game === "werewolf" && (theme || settings) ? "ww" : undefined} steps={stepLabels} now={stepNow} title={title}
         note={`L’hôte ${settings ? "règle la partie" : theme ? "choisit le thème" : "choisit le jeu"} sur son téléphone ou son ordinateur`}>
         {!theme && !settings ? (
           <Games>{GAMES.filter((g) => view.games.includes(g.id)).map((g) => <GameCard key={g.id} g={g} on={selId === g.id} />)}</Games>
