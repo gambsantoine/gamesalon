@@ -296,7 +296,7 @@ export const tx = {
   yourWord: "Ton mot", noWord: "Tu n’as pas de mot", noWordSub: "Tu es Mr White : écoute les autres et bluffe.",
   hold: "Maintiens pour voir ton mot",
   look: "Regarde ton téléphone 🤫", lookSub: "Ton mot est secret. Ne le montre à personne.", seen: "J’ai vu mon mot", seenWait: "{n}/{total} prêts",
-  yourTurn: "À toi !", yourTurnSub: "Donne un seul mot qui décrit ton mot, sans le dire.", cluePlaceholder: "Un seul mot", send: "Envoyer",
+  yourTurn: "À toi !", yourTurnSub: "Donne un seul mot qui décrit ton mot, sans le dire.", cluePlaceholder: "Un seul mot", oneWordOnly: "Un seul mot, sans espace : retire les espaces pour envoyer.", send: "Envoyer",
   turnOf: "Au tour de {name}", waitTurn: "Attends ton tour.",
   discuss: "Qui est l’intrus ?", discussSub: "Discutez à voix haute. Le vote arrive.",
   intro: [
