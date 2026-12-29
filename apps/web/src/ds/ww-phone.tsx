@@ -7,7 +7,7 @@ import { vibrationEnabled } from "../sound";
 import { Timer } from "../Timer";
 import { Button } from "./index";
 import { WwChatView, type Who } from "./ww-phone-chat";
-import { channelsOf, ev, myVote, needsReason, pickReady, reasonOf, reasonOk, recentLog, screenOf, togglePick } from "../ww/phone-logic";
+import { channelsOf, ev, lastCallDelay, myVote, needsReason, pickReady, reasonOf, reasonOk, recentLog, screenOf, togglePick } from "../ww/phone-logic";
 import { fill, P, pickText } from "../ww/phone-text";
 import { ROLE_META } from "../ww/roles";
 import { ww } from "../ww/text";
@@ -15,7 +15,7 @@ import "./ww-phone.css";
 
 type Send = (e: { name: string; data?: unknown }) => void;
 const send: Send = (e) => conn.send({ t: "play.act", name: e.name, data: e.data });
-const buzz = () => { try { if (vibrationEnabled()) navigator.vibrate?.([60, 40, 60]); } catch { /* non supporté (iPhone) */ } };
+const buzz = (pattern: number[] = [60, 40, 60]) => { try { if (vibrationEnabled()) navigator.vibrate?.(pattern); } catch { /* non supporté (iPhone) */ } };
 
 interface Ctx { g: WwView; me: WwMe; id: string; who: Who; names: (ids: string[]) => string }
 
@@ -351,6 +351,23 @@ export function WwPhone({ view, g }: { view: RoomView; g: WwView; big?: boolean;
   const [rules, setRules] = useState(false);
   const last = useRef<string | null>(null);
   useEffect(() => { if (me.wake && me.wake !== last.current) buzz(); last.current = me.wake; }, [me.wake]);
+  // Le jour se lève : tout le monde vibre une fois ; le vote s'ouvre : vibration pour qui doit voter.
+  const phase = useRef(g.phase);
+  useEffect(() => {
+    if (phase.current !== g.phase) {
+      if (g.phase === "dawn") buzz([200, 80, 200]);
+      else if (g.phase === "vote" && me.prompt?.kind === "vote") buzz([100, 60, 100]);
+    }
+    phase.current = g.phase;
+  }, [g.phase, me.prompt?.kind]);
+  // Moins de 5 s et rien joué (l'invite existe encore) : un rappel, une fois par minuteur.
+  const pending = !!me.prompt && me.prompt.kind !== "ready";
+  useEffect(() => {
+    const d = pending ? lastCallDelay(g.endsAt, Date.now()) : null;
+    if (d === null) return;
+    const t = setTimeout(() => buzz([120, 60, 120, 60, 120]), d);
+    return () => clearTimeout(t);
+  }, [pending, g.endsAt]);
   const players = new Map(view.players.map((p) => [p.playerId, p]));
   const who: Who = { name: (i) => players.get(i)?.pseudo ?? "?", avatar: (i) => players.get(i)?.avatar ?? null };
   const id = view.you.playerId ?? "";

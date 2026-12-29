@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import type { WwMe, WwView } from "@salon/game-werewolf";
 import { buildMock } from "../dev/mock";
-import { channelsOf, ev, myVote, needsReason, pickReady, reasonOf, reasonOk, screenOf, togglePick } from "./phone-logic";
+import { channelsOf, ev, lastCallDelay, myVote, needsReason, pickReady, reasonOf, reasonOk, screenOf, togglePick } from "./phone-logic";
 
 const view = (sc: string, n = 12, role: "player" | "phonehost" = "player") => {
   globalThis.location = { search: `?n=${n}` } as never;
@@ -60,5 +60,14 @@ describe("cibles, raisons et événements", () => {
     expect(ev.chat("wolves", "salut")).toEqual({ name: "chat", data: { channel: "wolves", text: "salut" } });
     expect(ev.quick("lovers", "ww.quick.agree")).toEqual({ name: "quick", data: { channel: "lovers", id: "ww.quick.agree" } });
     expect(ev.run()).toEqual({ name: "run" });
+  });
+});
+
+describe("vibration des 5 dernières secondes", () => {
+  it("délai avant le rappel, 0 si déjà dedans, null si fini ou sans minuteur", () => {
+    expect(lastCallDelay(20000, 0)).toBe(15000);
+    expect(lastCallDelay(3000, 0)).toBe(0);
+    expect(lastCallDelay(1000, 2000)).toBeNull();
+    expect(lastCallDelay(0, 0)).toBeNull();
   });
 });

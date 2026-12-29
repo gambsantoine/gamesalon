@@ -61,3 +61,7 @@ export function recentLog<T extends { key: string; kind: string }>(log: T[], rev
   const i = log.map((l) => l.kind).lastIndexOf("phase");
   return log.slice(i + 1).filter((l) => (reveal ? /^ww\.log\.(voteResult|voteTie|voteNone|death|hunter|mayor)/.test(l.key) : ["death", "mayor", "info"].includes(l.kind)));
 }
+
+/** Délai avant la vibration « il te reste 5 s » : 0 si on est déjà dans les 5 dernières secondes, null si le temps est écoulé ou sans minuteur. */
+export const lastCallDelay = (endsAt: number, now: number, lead = 5000): number | null =>
+  endsAt > 0 && endsAt > now ? Math.max(0, endsAt - now - lead) : null;
