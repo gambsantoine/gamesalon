@@ -2,7 +2,7 @@
 import { useEffect } from "react";
 
 /** Nom du site : constante unique (surchargée par VITE_SITE_NAME, qui alimente aussi index.html). */
-export const SITE_NAME: string = import.meta.env.VITE_SITE_NAME || "Salon Game";
+export const SITE_NAME: string = import.meta.env.VITE_SITE_NAME || "Canapé Club";
 /** URL publique sans slash final (jamais inventée : défaut de dev, à définir au build en production). */
 export const SITE_URL: string = (import.meta.env.VITE_SITE_URL || "http://game.localtest.me").replace(/\/+$/, "");
 

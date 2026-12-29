@@ -1,4 +1,4 @@
-/* Design system Salon Game : jetons communs. Deux dispositions seulement : « phone » (portrait) et « wide » (TV + PC).
+/* Design system Canapé Club : jetons communs. Deux dispositions seulement : « phone » (portrait) et « wide » (TV + PC).
  * UNE unité fluide --s (≈ 1 px à la taille de référence) : téléphone 390 px de large, grand écran 1440×900.
  * Les composants ds/* n'utilisent jamais de px fixe, sauf planchers d'accessibilité (cible 44 px, police 12 px). */
 :root {

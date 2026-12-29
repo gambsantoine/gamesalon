@@ -14,7 +14,7 @@ export function LegalFooter() {
       <details id="mentions-legales">
         <summary>Mentions légales et données stockées</summary>
         <div>
-          <p><strong>Éditeur.</strong> Salon Game, jeu de société en ligne gratuit. Coordonnées de l’éditeur : à compléter par l’exploitant du site.</p>
+          <p><strong>Éditeur.</strong> Canapé Club, jeu de société en ligne gratuit. Coordonnées de l’éditeur : à compléter par l’exploitant du site.</p>
           <p><strong>Sur cet appareil.</strong> Ton pseudo, ton avatar et un identifiant d’appareil sont enregistrés dans le stockage local du navigateur, uniquement pour te reconnaître et reprendre ta partie.</p>
           <p><strong>Sur nos serveurs.</strong> Nous ne stockons que les données nécessaires au jeu : pseudo, avatar, jeton d’accès et identifiant d’appareil. Elles ne sont jamais conservées plus de 48 h après ta dernière visite, puis supprimées.</p>
           <p><strong>Tes droits.</strong> « Oublier cet appareil » (page Jouer) supprime ces données de cet appareil et de nos serveurs.</p>

@@ -3,7 +3,7 @@
   Variables remplacées par Vite à la compilation (voir .env.development / .env.production, surchargeables
   par l'environnement au moment du build : VITE_SITE_URL=https://mon-domaine.tld corepack pnpm build) :
     %VITE_SITE_URL%  URL publique du site, SANS slash final (défaut dev : http://game.localtest.me)
-    %VITE_SITE_NAME% nom du site (« Salon Game » n'est pas définitif ; src/seo.ts lit la même variable)
+    %VITE_SITE_NAME% nom du site (« Canapé Club » ; src/seo.ts lit la même variable)
   public/robots.txt et public/sitemap.xml sont des fichiers statiques : y remplacer l'hôte à la main.
 -->
 <html lang="fr">
@@ -13,7 +13,7 @@
     <meta name="theme-color" content="#0F0B24" />
     <meta name="color-scheme" content="dark" />
     <title>%VITE_SITE_NAME% – Jeu de soirée et quiz entre amis sur TV et téléphone</title>
-    <meta name="description" content="Salon Game, le jeu de soirée gratuit : lancez un quiz entre amis et jouez à plusieurs sur TV et téléphone, sans compte, directement dans le navigateur." />
+    <meta name="description" content="Canapé Club, le jeu de soirée gratuit : lancez un quiz entre amis et jouez à plusieurs sur TV et téléphone, sans compte, directement dans le navigateur." />
     <meta name="application-name" content="%VITE_SITE_NAME%" />
     <link rel="canonical" href="%VITE_SITE_URL%/" />
 
@@ -31,7 +31,7 @@
     <meta property="og:image:type" content="image/png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Salon Game : un dé lime sur fond violet nuit, jeu de soirée et quiz entre amis" />
+    <meta property="og:image:alt" content="Canapé Club : un canapé lime avec un coussin rose sur fond violet nuit, jeu de soirée et quiz entre amis" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="%VITE_SITE_NAME% – Jeu de soirée et quiz entre amis" />
     <meta name="twitter:description" content="Jeu de soirée gratuit : un quiz entre amis à jouer à plusieurs sur TV et téléphone, sans compte." />

@@ -1,4 +1,4 @@
-# Design system Salon Game
+# Design system Canapé Club
 
 Code : `apps/web/src/ds/` (`tokens.css`, `index.tsx`, `useLayout.ts`). Catalogue visuel : `/dev/ds` (dev seulement). Contrôle automatique : `corepack pnpm visual:check`.
 

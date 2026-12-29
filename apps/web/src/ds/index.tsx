@@ -11,7 +11,7 @@ export function RotateOverlay() {
     <div className="ds-rotate" role="alert">
       <svg viewBox="0 0 24 24" fill="none" stroke="#C6FF3D" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden><rect x="7" y="2" width="10" height="20" rx="2" /><path d="M11 18h2" /></svg>
       <p className="ds-t-title" style={{ margin: 0 }}>Tourne ton téléphone</p>
-      <p className="ds-t-body" style={{ margin: 0, color: "var(--ds-soft)" }}>Salon Game se joue en portrait.</p>
+      <p className="ds-t-body" style={{ margin: 0, color: "var(--ds-soft)" }}>Canapé Club se joue en portrait.</p>
     </div>
   );
 }

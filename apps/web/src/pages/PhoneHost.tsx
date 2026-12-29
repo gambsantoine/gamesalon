@@ -57,7 +57,7 @@ function Sheet({ title, onClose, children }: { title: string; onClose: () => voi
   );
 }
 
-/** En-tête du téléphone (maquettes Tel*) : « Salon Game » et pastille du profil verrouillé (on ne change pas de profil dans une room). */
+/** En-tête du téléphone (maquettes Tel*) : « Canapé Club » et pastille du profil verrouillé (on ne change pas de profil dans une room). */
 export function PhoneNav({ profile, onEdit }: { profile: Profile; onEdit?: () => void }) {
   return (
     <header className="shrink-0">
@@ -112,7 +112,7 @@ export function HostLobbyBody({ view, status }: { view: RoomView; status: string
     try { await navigator.clipboard.writeText(url); setCopied(true); } catch { setQr(true); } // pas de presse-papiers (HTTP, refus) : le QR affiche le lien
   };
   const invite = async () => {
-    if (navigator.share) { try { await navigator.share({ title: "Salon Game", url }); return; } catch { /* annulé */ } }
+    if (navigator.share) { try { await navigator.share({ title: "Canapé Club", url }); return; } catch { /* annulé */ } }
     void copy();
   };
   const others = view.players.filter((p) => p.playerId !== view.you.playerId);

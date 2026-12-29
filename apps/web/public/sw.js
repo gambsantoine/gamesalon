@@ -1,4 +1,4 @@
-/* Service worker minimal et sûr de Salon Game.
+/* Service worker minimal et sûr de Canapé Club.
  * - Jamais de cache pour : WebSocket (/ws), /api (dont /api/audio), méthodes non-GET, routes dynamiques.
  * - Navigations : réseau d'abord ; hors-ligne => /offline.html (page explicative).
  * - /assets/* (noms hachés, immuables) : cache d'abord, rempli à la volée.

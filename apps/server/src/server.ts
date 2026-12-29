@@ -17,4 +17,4 @@ const app = createApp({
   games: [quizGame as unknown as GameModule, blindTestGame as unknown as GameModule, whoIsMostGame as unknown as GameModule, undercoverGame as unknown as GameModule, werewolfGame as unknown as GameModule, uywGame as unknown as GameModule],
 });
 const port = await app.listen(Number(process.env.PORT ?? 3000));
-console.log(`salon-game server on :${port}`);
+console.log(`canape-club server on :${port}`);

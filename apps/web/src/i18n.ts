@@ -1,6 +1,6 @@
 /** ROOM-15 : tous les textes passent par ce fichier. */
 export const fr = {
-  appName: "Salon Game",
+  appName: "Canapé Club",
   playWithFriends: "Jouer entre amis",
   createTitle: ["Créer", "mon salon"],
   createText: "Choisis un mode : tout sur ton écran (Host) ou chacun chez soi (Distanciel).",
@@ -209,6 +209,7 @@ export const tw = {
   noLimit: "Sans limite",
   seconds: "{n} s",
   allowSkip: "Les joueurs peuvent passer une question",
+  publicVotes: "Votes publics : on voit qui a voté pour qui",
   minPlayers: "Il faut au moins 3 joueurs pour jouer.",
   launch: "Lancer",
   voteFor: "Vote pour la personne qui correspond le mieux",
