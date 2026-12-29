@@ -1,5 +1,8 @@
 import { useEffect, useRef, useState } from "react";
-import { previewLoop, previewSound, setMuted, unlockAudio, useSoundState, type SoundName } from "../sound";
+import { playWwSound, previewLoop, previewSound, setAmbience, setMuted, unlockAudio, useSoundState, type SoundName } from "../sound";
+import { sfxFile } from "../ww/sfx";
+import { TEXTS } from "../ww/text";
+import { say, stopVoice, voiceFile } from "../ww/voice";
 import type { PackName } from "../soundSynth";
 import { Timer } from "../Timer";
 
@@ -69,6 +72,47 @@ export function DevSounds({ pack = "plateau" }: { pack?: PackName }) {
   );
 }
 
+const WW_SFX = ["night", "dawn", "howl", "death", "vote"] as const;
+const SAY_KEYS = Object.keys(TEXTS).filter((k) => k.startsWith("ww.say."));
+
+/** Loup-Garou : effets (fichier ou synthèse), ambiances, et chaque phrase du narrateur (fichier enregistré ou voix du navigateur). */
+function WwSounds() {
+  const [amb, setAmb] = useState<"night" | "day" | null>(null);
+  useEffect(() => () => { setAmbience(null); stopVoice(); }, []);
+  const go = (f: () => void) => { unlockAudio(); setTimeout(f, 60); };
+  const ambience = (k: "night" | "day" | null) => go(() => { setAmbience(k); setAmb(k); });
+  const fx = (n: (typeof WW_SFX)[number]) => go(() => {
+    const url = sfxFile(n);
+    if (url) void new Audio(url).play(); else if (n !== "night") playWwSound(n);
+  });
+  return (
+    <section aria-label="Sons du Loup-Garou" className="mt-3 rounded-2xl bg-[#1B1540] p-4">
+      <h2 className="font-display text-xl font-extrabold">Loup-Garou</h2>
+      <p className="text-sm text-soft">Effets : « fichier » = ton enregistrement (ww/sfx), sinon synthèse. Phrases : « fichier » = ww/voice, sinon voix du navigateur.</p>
+      <h3 className="mt-3 font-bold">Effets</h3>
+      <div className="mt-2 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-5">
+        {WW_SFX.map((n) => <button key={n} type="button" onClick={() => fx(n)} className={btn}>{n} <span className="text-xs text-soft">· {sfxFile(n) ? "fichier" : n === "night" ? "aucun" : "synthèse"}</span></button>)}
+      </div>
+      <h3 className="mt-3 font-bold">Ambiance (boucle)</h3>
+      <div className="mt-2 flex flex-wrap gap-2">
+        <button type="button" onClick={() => ambience("night")} className={`${btn} ${amb === "night" ? "!bg-lime text-ink" : ""}`}>Nuit</button>
+        <button type="button" onClick={() => ambience("day")} className={`${btn} ${amb === "day" ? "!bg-lime text-ink" : ""}`}>Jour</button>
+        <button type="button" onClick={() => ambience(null)} className={btn}>Arrêt</button>
+        <button type="button" onClick={() => go(() => { setAmbience(amb ?? "night", true); setTimeout(() => setAmbience(amb ?? "night", false), 3000); })} className={btn}>Test : musique baissée 3 s (pendant la voix)</button>
+      </div>
+      <h3 className="mt-3 font-bold">Phrases du narrateur ({SAY_KEYS.length})</h3>
+      <div className="mt-2 grid gap-2 sm:grid-cols-2">
+        {SAY_KEYS.map((k) => (
+          <button key={k} type="button" onClick={() => go(() => { stopVoice(); say(TEXTS[k]!, k); })} className={btn}>
+            <span className="text-xs text-soft">{k.replace("ww.say.", "")} · {voiceFile(k) ? "fichier" : "navigateur"}</span><br />{TEXTS[k]}
+          </button>
+        ))}
+      </div>
+      <button type="button" onClick={() => { stopVoice(); setAmbience(null); setAmb(null); }} className={`${btn} mt-3`}>Tout arrêter</button>
+    </section>
+  );
+}
+
 /** Une question simulée : intro, chrono visible avec les « tocs » des 5 dernières secondes, gong de fin, puis le verdict (mêmes délais qu'en jeu). */
 function Simulation({ pack }: { pack: PackName }) {
   const [run, setRun] = useState<{ endsAt: number; total: number; right: boolean } | null>(null);
@@ -115,6 +159,7 @@ export function DevSons() {
       <StylePicker pack={pack} onPick={setPack} />
       <Simulation pack={pack} />
       <DevSounds pack={pack} />
+      <WwSounds />
     </main>
   );
 }
