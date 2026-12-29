@@ -28,3 +28,4 @@ button.who-tile:active { transform: scale(.98); }
 .who-check-row { display: flex; align-items: center; gap: 12px; min-height: var(--ds-tap); font-weight: 700; }
 .who-check-row input { width: 22px; height: 22px; accent-color: var(--ds-lime); flex: none; }
 .who-card { flex: none; box-sizing: border-box; padding: max(12px, calc(16 * var(--s))); border-radius: calc(24 * var(--s)); background: var(--ds-card); text-align: left; display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; }
+.who-rank .who-voters { display: block; font-weight: 600; font-size: max(12px, .6em); color: var(--ds-soft); overflow-wrap: anywhere; line-height: 1.2; }

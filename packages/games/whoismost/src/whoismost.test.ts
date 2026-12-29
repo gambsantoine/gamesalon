@@ -207,3 +207,22 @@ describe("catégories Spicy et questions des joueurs", () => {
     expect(asked.indexOf(asked.find((q) => custom.includes(q))!)).toBe(1);
   });
 });
+
+describe("votes publics", () => {
+  const voted = (cfg: object) => {
+    let s = init(cfg);
+    for (const [who, to] of [["a", "b"], ["b", "c"], ["c", "b"], ["d", "b"], ["e", "c"]] as const) s = vote(s, who, to).state;
+    return s; // tout le monde a voté : le vote se clôt
+  };
+  it("par défaut anonyme : jamais de liste de votants", () => {
+    const s = voted({});
+    expect(s.phase).toBe("results");
+    expect(g.view(s, "display")).not.toHaveProperty("voters");
+  });
+  it("activé : qui a voté pour qui, seulement au résultat, pour tous les rôles", () => {
+    const s = voted({ publicVotes: true });
+    for (const role of ["display", "player"] as const) expect((g.view(s, role, "a") as { voters: Record<string, string[]> }).voters).toEqual({ b: ["a", "c", "d"], c: ["b", "e"] });
+    const open = init({ publicVotes: true });
+    expect(g.view(vote(open, "a", "b").state, "display")).not.toHaveProperty("voters");
+  });
+});

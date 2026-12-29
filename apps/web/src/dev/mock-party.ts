@@ -42,7 +42,7 @@ function who(a: Args): WhoViewData {
     phase: results ? "results" : "vote", index: 3, mode: "normal", question: stretch("Qui est le plus susceptible d’oublier son propre anniversaire ?", a.mode),
     startedAt: a.now - 6000, endsAt: a.now + 14000, voteSeconds: 20, allowSkip: true, skips: 0, voted: Math.floor(n * 0.6), total: n, candidates: ids,
   };
-  if (results) return { ...base, voted: n, top: [{ rank: 1, playerId: ids[0]!, votes: 4 }, { rank: 2, playerId: ids[1]!, votes: 2 }, { rank: 2, playerId: ids[2 % n]!, votes: 2 }] };
+  if (results) return { ...base, voted: n, publicVotes: true, voters: { [ids[0]!]: ids.slice(3, 7), [ids[1]!]: ids.slice(0, 1) }, top: [{ rank: 1, playerId: ids[0]!, votes: 4 }, { rank: 2, playerId: ids[1]!, votes: 2 }, { rank: 2, playerId: ids[2 % n]!, votes: 2 }] };
   return a.isPlayer ? { ...base, iVoted: a.scenario === "who-voted", myVote: a.scenario === "who-voted" ? ids[0]! : null } : { ...base, votedIds: ids.slice(0, base.voted) };
 }
 

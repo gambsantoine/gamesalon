@@ -24,6 +24,8 @@ export interface WhoConfig {
   /** Durée du vote en secondes ; 0 = sans limite (l'hôte clôt à la main ou tout le monde a voté). */
   voteSeconds?: number;
   allowSkip?: boolean;
+  /** Au résultat, tout le monde voit qui a voté pour qui (par défaut : anonyme). */
+  publicVotes?: boolean;
   /** Spicy seulement : catégories gardées (toutes par défaut ; une liste vide ou inconnue = toutes). */
   categories?: string[];
   /** Questions écrites par les joueurs au lobby : posées en priorité, une question sur trois. */
@@ -39,6 +41,7 @@ export interface WhoState {
   mode: WhoMode;
   voteSeconds: number;
   allowSkip: boolean;
+  publicVotes: boolean;
   bank: string[];
   /** Questions des joueurs pas encore posées. */
   custom: string[];
@@ -60,6 +63,13 @@ export interface WhoState {
 
 const voteId = (n: number) => `v${n}`;
 const resultsId = (n: number) => `r${n}`;
+
+/** candidat → ceux qui ont voté pour lui. */
+export function votersOf(votes: Record<string, string>): Record<string, string[]> {
+  const out: Record<string, string[]> = {};
+  for (const [voter, target] of Object.entries(votes)) (out[target] ??= []).push(voter);
+  return out;
+}
 
 /** Classement « olympique » (1, 1, 3) limité aux rangs 1 à 3 : tous les ex æquo restent. */
 export function topThree(votes: Record<string, string>): WhoRank[] {
@@ -148,7 +158,7 @@ export const whoIsMostGame: GameModule<WhoConfig | undefined, WhoState> = {
     const bank = config?.questions?.length ? config.questions : bankFor(mode, config?.categories);
     const voteSeconds = config?.voteSeconds !== undefined && VOTE_CHOICES.includes(config.voteSeconds as 0) ? config.voteSeconds : DEFAULT_VOTE_SECONDS;
     const base: WhoState = {
-      phase: "vote", mode, voteSeconds, allowSkip: config?.allowSkip !== false, bank, custom: cleanCustom(config?.custom), players: players.map((p) => p.playerId),
+      phase: "vote", mode, voteSeconds, allowSkip: config?.allowSkip !== false, publicVotes: config?.publicVotes === true, bank, custom: cleanCustom(config?.custom), players: players.map((p) => p.playerId),
       index: 0, question: "", used: [], votes: {}, skips: [], startedAt: ctx.now, endsAt: 0, top: [], finished: false,
     };
     return openQuestion(base, ctx, 0).state;
@@ -208,7 +218,10 @@ export const whoIsMostGame: GameModule<WhoConfig | undefined, WhoState> = {
       startedAt: state.startedAt, endsAt: state.endsAt, voteSeconds: state.voteSeconds,
       allowSkip: state.allowSkip, skips: state.skips.length, voted: Object.keys(state.votes).length, total: state.players.length,
       candidates: state.players, selfVote: selfVote(state),
+      publicVotes: state.publicVotes,
       ...(state.phase === "results" ? { top: state.top } : {}),
+      // Votes publics : seulement une fois le résultat affiché (jamais pendant le vote).
+      ...(state.phase === "results" && state.publicVotes ? { voters: votersOf(state.votes) } : {}),
     };
     // L'hôte qui joue reçoit le rôle « host » : il vote comme les autres.
     if (role !== "display" && playerId && state.players.includes(playerId)) {

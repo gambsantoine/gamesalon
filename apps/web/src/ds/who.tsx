@@ -23,12 +23,12 @@ export function TileGrid({ n, autoScroll, label, children }: { n: number; autoSc
 }
 
 /** Ligne de classement : rang (médaille), joueur, valeur. */
-export function RankRow({ rank, color, avatar, name, tag, value }: { rank: number; color: string; avatar: string; name: string; tag?: string; value: string }) {
+export function RankRow({ rank, color, avatar, name, tag, value, sub }: { rank: number; color: string; avatar: string; name: string; tag?: string; value: string; sub?: string }) {
   return (
     <li style={{ ["--rank" as string]: color }}>
       <span aria-hidden className="who-medal">{rank}</span>
       <Avatar seed={avatar} size={44} />
-      <span className="who-name">{name}{tag && <small> ({tag})</small>}</span>
+      <span className="who-name">{name}{tag && <small> ({tag})</small>}{sub && <small className="who-voters">{sub}</small>}</span>
       <span className="who-votes">{value}</span>
     </li>
   );

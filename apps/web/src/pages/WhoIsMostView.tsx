@@ -16,6 +16,7 @@ export interface WhoViewData {
   startedAt: number; endsAt: number; voteSeconds: number; allowSkip: boolean;
   skips: number; voted: number; total: number; candidates: string[]; selfVote?: boolean;
   top?: { rank: number; playerId: string; votes: number }[];
+  publicVotes?: boolean; voters?: Record<string, string[]>;
   iVoted?: boolean; myVote?: string | null; iSkipped?: boolean;
   votedIds?: string[];
 }
@@ -71,7 +72,7 @@ export function WhoIsMostView({ view, big }: { view: RoomView; big?: boolean; ti
       <RankList label={tw.results}>
         {top.map((r) => {
           const p = nameOf(view, r.playerId);
-          return <RankRow key={r.playerId} rank={r.rank} color={MEDAL[r.rank - 1] ?? MEDAL[2]!} avatar={p?.avatar ?? r.playerId} name={p?.pseudo ?? "?"} tag={r.playerId === me ? tw.you : undefined} value={votesLabel(r.votes)} />;
+          return <RankRow key={r.playerId} rank={r.rank} color={MEDAL[r.rank - 1] ?? MEDAL[2]!} avatar={p?.avatar ?? r.playerId} name={p?.pseudo ?? "?"} tag={r.playerId === me ? tw.you : undefined} value={votesLabel(r.votes)} sub={g.voters?.[r.playerId]?.map((v) => nameOf(view, v)?.pseudo ?? "?").join(", ")} />;
         })}
       </RankList>
     );
@@ -120,12 +121,13 @@ export function WhoIsMostView({ view, big }: { view: RoomView; big?: boolean; ti
 }
 
 // ---- Réglages avant le lancement (hôte) ----------------------------------------------------------------------------------------------
-export interface WhoOptions { mode: "kids" | "normal" | "spicy"; voteSeconds: number; allowSkip: boolean; categories?: string[] }
+export interface WhoOptions { mode: "kids" | "normal" | "spicy"; voteSeconds: number; allowSkip: boolean; publicVotes: boolean; categories?: string[] }
 
 /** Catégories du mode Spicy (mêmes identifiants que `content/questions/spicy.json`). */
 export const WHO_CATEGORIES = [
   { id: "sexe", label: "Séduction", emoji: "💘" }, { id: "trahison", label: "Trahison", emoji: "🗡️" }, { id: "argent", label: "Argent", emoji: "💸" },
   { id: "alcool", label: "Alcool", emoji: "🍺" }, { id: "caractere", label: "Caractère", emoji: "😤" },
+  { id: "intime", label: "Intime", emoji: "🍑" }, { id: "trash", label: "Trash", emoji: "🗑️" }, { id: "discorde", label: "Discorde", emoji: "🔥" }, { id: "con", label: "Les plus cons", emoji: "🤪" },
 ] as const;
 const ALL_CATEGORIES = WHO_CATEGORIES.map((c) => c.id) as string[];
 
@@ -133,10 +135,11 @@ export function useWhoOptions() {
   const [mode, setMode] = useState<WhoOptions["mode"]>("normal");
   const [voteSeconds, setVoteSeconds] = useState(20);
   const [allowSkip, setAllowSkip] = useState(true);
+  const [publicVotes, setPublicVotes] = useState(false);
   const [categories, setCategories] = useState<string[]>(ALL_CATEGORIES);
   // Les catégories ne comptent qu'en Spicy ; toutes cochées = pas de filtre.
-  const options: WhoOptions = { mode, voteSeconds, allowSkip, ...(mode === "spicy" ? { categories } : {}) };
-  return { mode, setMode, voteSeconds, setVoteSeconds, allowSkip, setAllowSkip, categories, setCategories, options };
+  const options: WhoOptions = { mode, voteSeconds, allowSkip, publicVotes, ...(mode === "spicy" ? { categories } : {}) };
+  return { mode, setMode, voteSeconds, setVoteSeconds, allowSkip, setAllowSkip, publicVotes, setPublicVotes, categories, setCategories, options };
 }
 
 export const whoModeLabel = (m: WhoOptions["mode"]) => (m === "kids" ? tw.kids : m === "spicy" ? tw.spicy : tw.normal);
@@ -178,6 +181,10 @@ export function WhoSetup({ o, full, players }: { o: ReturnType<typeof useWhoOpti
       <label className="who-check-row ds-t-body">
         <input type="checkbox" checked={o.allowSkip} onChange={(e) => o.setAllowSkip(e.target.checked)} />
         {tw.allowSkip}
+      </label>
+      <label className="who-check-row ds-t-body">
+        <input type="checkbox" checked={o.publicVotes} onChange={(e) => o.setPublicVotes(e.target.checked)} />
+        {tw.publicVotes}
       </label>
       {players !== undefined && players < 3 && <p role="status" className="ds-t-body" style={{ margin: 0, fontWeight: 700, color: "#FFB43D" }}>{tw.minPlayers}</p>}
     </div>
