@@ -101,22 +101,17 @@ function Done({ view, g, tv }: { view: RoomView; g: UndercoverViewData; tv?: boo
 }
 
 /** Saisie à envoyer une fois (indice, mot deviné) : confirmation « envoyé » ensuite. */
-function OneShot({ name, placeholder, max = 24, oneWord }: { name: string; placeholder: string; max?: number; oneWord?: boolean }) {
+function OneShot({ name, placeholder, max = 24, retry }: { name: string; placeholder: string; max?: number; retry?: boolean }) {
   const [text, setText] = useState("");
   const [sent, setSent] = useState(false);
   if (sent) return <Sub role="status">{tx.voted}</Sub>;
-  // Un indice = un seul mot : le serveur refuse sans rien dire un indice avec espace, donc on prévient ici et on n'envoie pas.
-  const spaced = !!oneWord && /\s/.test(text.trim());
   const submit = () => {
-    if (!text.trim() || spaced) return;
-    if (!oneWord) setSent(true); // indice : l'écran change au tour suivant ; refusé par le serveur (ex. mot secret), il reste modifiable
+    if (!text.trim()) return;
+    if (!retry) setSent(true); // indice : l'écran change au tour suivant ; refusé par le serveur (ex. mot secret), il reste modifiable
     buzz();
     conn.send({ t: "play.act", name, data: { text: text.trim() } });
   };
-  return <>
-    <TextEntry value={text} onChange={setText} onSubmit={submit} placeholder={placeholder} send={tx.send} max={max} />
-    {spaced && <Sub role="status">{tx.oneWordOnly}</Sub>}
-  </>;
+  return <TextEntry value={text} onChange={setText} onSubmit={submit} placeholder={placeholder} send={tx.send} max={max} />;
 }
 
 /** Cadre commun : `Screen` (grand écran) ou scène téléphone ; même contenu dedans. */
@@ -146,7 +141,7 @@ function Play({ view, g, remote }: { view: RoomView; g: UndercoverViewData; remo
   </>;
   else if (g.phase === "clues") body = <>
     {g.myTurn
-      ? <><Lead title={tx.yourTurn} tone="lime"><Sub>{tx.yourTurnSub}</Sub></Lead><OneShot key={`${g.round}.${g.turn}`} name="clue" placeholder={tx.cluePlaceholder} oneWord /></>
+      ? <><Lead title={tx.yourTurn} tone="lime"><Sub>{tx.yourTurnSub}</Sub></Lead><OneShot key={`${g.round}.${g.turn}`} name="clue" placeholder={tx.cluePlaceholder} retry /></>
       : <Lead title={g.speaker ? fill(tx.turnOf, { name: player(view, g.speaker)?.pseudo ?? "?" }) : ""}><Sub>{tx.waitTurn}</Sub></Lead>}
     {hasClues(g) && <Rows items={roster(view, g, g.order, { focus: g.speaker })} />}
   </>;

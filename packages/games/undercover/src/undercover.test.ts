@@ -23,10 +23,10 @@ describe("Undercover : règles", () => {
     expect([g.minPlayers, g.maxPlayers, g.hostPlays]).toEqual([3, 12, true]);
   });
 
-  it("indice : un seul mot, pas un des mots secrets", () => {
+  it("indice : un mot ou une expression (« chat noir »), pas un des mots secrets", () => {
     const w = { civil: "Café", undercover: "Thé" };
     expect(cleanClue("  chaud ", w)).toBe("chaud");
-    expect(cleanClue("deux mots", w)).toBeNull();
+    expect(cleanClue("  chat   noir ", w)).toBe("chat noir");
     expect(cleanClue("CAFE", w)).toBeNull();
     expect(cleanClue("thé", w)).toBeNull();
     expect(cleanClue("x".repeat(25), w)).toBeNull();

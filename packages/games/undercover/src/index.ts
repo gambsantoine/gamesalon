@@ -53,11 +53,11 @@ export function distribution(n: number): { undercover: number; white: number } {
 /** Sans accents ni casse ni ponctuation : « Éléphant » = « elephant ». */
 export const norm = (s: string): string => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
 
-/** Un indice = un seul mot, propre, qui n'est pas l'un des deux mots secrets. */
+/** Un indice = un mot ou une courte expression (« chat noir »), propre, qui n'est pas l'un des deux mots secrets. */
 export function cleanClue(raw: unknown, secret: { civil: string; undercover: string }): string | null {
   if (typeof raw !== "string") return null;
   const t = raw.replace(/\s+/g, " ").trim();
-  if (t.length === 0 || t.length > CLUE_MAX || t.includes(" ")) return null;
+  if (t.length === 0 || t.length > CLUE_MAX) return null;
   const n = norm(t);
   return n && n !== norm(secret.civil) && n !== norm(secret.undercover) ? t : null;
 }
