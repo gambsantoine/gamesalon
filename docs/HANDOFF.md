@@ -1,4 +1,4 @@
-# Handoff : où en est Salon Game (26/12/2026)
+# Handoff : où en est Canapé Club (26/12/2026)
 
 Plateforme de jeux de salon : monorepo pnpm TypeScript (`packages/core` noyau, `packages/games/*` jeux purs, `apps/server` Hono+ws, `apps/web` React 19+Vite+Tailwind 4, Docker/Traefik, egg Pterodactyl). Dépôt `git@github.com:gambsantoine/gamesalon.git`, branche `master`. Docker : `docker compose -f docker-compose.traefik.yml up -d --build` → `http://game.localtest.me`.
 
@@ -32,6 +32,7 @@ Ordre de lecture : fichier local `<DATA_DIR>/music/<id>.m4a` → flux direct yt-
 5. Quiz : relire `films/fi02`, `musique/mu13`, `tech-internet/te46`, `annees-80-90-2000/ad52` ; images > 150 Ko (aucun outil de compression installé) ; page « crédits » dans l'appli ? ; avatars `/avatars/*.png` encore utilisés comme choix (animaux).
 6. **SFD** (Claude Doc `https://claude.ai/artifact/SBoSA2oNbzWynEobmsZ18o`, slug `cbf6851e-72d1-4c69-8ae8-ed0abab819e4`, rev 115) : à mettre à jour (quiz 15 questions, blind test YouTube/format JSON/saut auto/refrain, whoismost, uyw, layout selon la taille d'écran).
 7. Anciens points : réimporter l'egg Pterodactyl (mise à jour auto) ; couleurs en dur dans `display.tsx`/`room-ui.tsx` ; `SoundToggle` minuscule en 4K ; sons jamais écoutés par un humain ; iPhone/Safari non testés ; tablette portrait : grand vide entre titre et cartes.
+8. **Nouveaux jeux** : idées et ordre conseillé dans `docs/jeux-a-implementer.md` (Vrai ou Cul d'abord ; maquette interactive faite).
 
 ## Correctifs du 27/12/2026
 - Blind test : YouTube bloque le client par défaut (« not a bot ») → clients `default,web_embedded,web_music`, format 18 en secours, puis extrait iTunes ; le chrono attend que le son soit prêt (`waitAudio` / évènement `ready`).
