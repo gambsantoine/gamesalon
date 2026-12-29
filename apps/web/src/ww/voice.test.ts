@@ -18,3 +18,8 @@ describe("voix du narrateur", () => {
     for (const k of Object.keys(TEXTS).filter((k) => k.startsWith("ww.say."))) expect(doc).toContain(`\`${voiceFileName(k)}.mp3\``);
   });
 });
+
+import { sfxUrl } from "../sound";
+describe("sons en fichiers", () => {
+  it("sans fichier : null (repli sur la synthèse)", () => { expect(sfxUrl("inexistant")).toBeNull(); });
+});

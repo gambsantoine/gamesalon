@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { playWwSound, previewLoop, previewSound, setAmbience, setMuted, unlockAudio, useSoundState, type SoundName } from "../sound";
-import { sfxFile } from "../ww/sfx";
+import { playWwSound, previewLoop, sfxUrl, previewSound, setAmbience, setMuted, unlockAudio, useSoundState, type SoundName } from "../sound";
 import { TEXTS } from "../ww/text";
 import { say, stopVoice, voiceFile } from "../ww/voice";
 import type { PackName } from "../soundSynth";
@@ -82,16 +81,15 @@ function WwSounds() {
   const go = (f: () => void) => { unlockAudio(); setTimeout(f, 60); };
   const ambience = (k: "night" | "day" | null) => go(() => { setAmbience(k); setAmb(k); });
   const fx = (n: (typeof WW_SFX)[number]) => go(() => {
-    const url = sfxFile(n);
-    if (url) void new Audio(url).play(); else if (n !== "night") playWwSound(n);
+    playWwSound(n);
   });
   return (
     <section aria-label="Sons du Loup-Garou" className="mt-3 rounded-2xl bg-[#1B1540] p-4">
       <h2 className="font-display text-xl font-extrabold">Loup-Garou</h2>
-      <p className="text-sm text-soft">Effets : « fichier » = ton enregistrement (ww/sfx), sinon synthèse. Phrases : « fichier » = ww/voice, sinon voix du navigateur.</p>
+      <p className="text-sm text-soft">Effets : « fichier » = ton enregistrement (src/sfx), sinon synthèse. Phrases : « fichier » = ww/voice, sinon voix du navigateur.</p>
       <h3 className="mt-3 font-bold">Effets</h3>
       <div className="mt-2 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-5">
-        {WW_SFX.map((n) => <button key={n} type="button" onClick={() => fx(n)} className={btn}>{n} <span className="text-xs text-soft">· {sfxFile(n) ? "fichier" : n === "night" ? "aucun" : "synthèse"}</span></button>)}
+        {WW_SFX.map((n) => <button key={n} type="button" onClick={() => fx(n)} className={btn}>{n} <span className="text-xs text-soft">· {sfxUrl(n) ? "fichier" : n === "night" ? "aucun" : "synthèse"}</span></button>)}
       </div>
       <h3 className="mt-3 font-bold">Ambiance (boucle)</h3>
       <div className="mt-2 flex flex-wrap gap-2">

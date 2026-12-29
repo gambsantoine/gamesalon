@@ -29,6 +29,7 @@ export function unlockAudio(): void {
     }
     if (ctx.state === "suspended") void ctx.resume().then(() => setState({ unlocked: ctx?.state === "running" })).catch(() => undefined);
     setState({ unlocked: ctx.state === "running" });
+    Object.values(FILES).forEach((u) => void loadBuffer(u)); // décodés d'avance : pas de retard au premier son
   } catch { /* audio indisponible : silence */ }
 }
 let armed = false;
@@ -47,13 +48,41 @@ export function useSoundState() {
   return useSyncExternalStore((f) => { subs.add(f); return () => { subs.delete(f); }; }, () => state);
 }
 
+// ---- Fichiers audio (mp3/ogg/wav déposés dans src/sfx/ : `<son>.mp3`) : prioritaires sur la synthèse, partout -------------
+const FILES = import.meta.glob("./sfx/*.{mp3,ogg,wav}", { eager: true, query: "?url", import: "default" }) as Record<string, string>;
+export const sfxUrl = (name: string): string | null => {
+  const hit = Object.keys(FILES).find((f) => f.replace(/^\.\/sfx\//, "").replace(/\.(mp3|ogg|wav)$/, "") === name);
+  return hit ? FILES[hit]! : null;
+};
+const buffers = new Map<string, Promise<AudioBuffer | null>>();
+const loadBuffer = (url: string): Promise<AudioBuffer | null> => {
+  if (!ctx) return Promise.resolve(null);
+  let p = buffers.get(url);
+  if (!p) { const c = ctx; p = fetch(url).then((r) => r.arrayBuffer()).then((b) => c.decodeAudioData(b)).catch(() => null); buffers.set(url, p); }
+  return p;
+};
+/** Joue le fichier `name` s'il existe (renvoie true même si muet : la synthèse ne doit pas le doubler). */
+function playFile(name: string, delay = 0, rate = 1, vol = 1): boolean {
+  const url = sfxUrl(name);
+  if (!url) return false;
+  if (!ctx || !bus || ctx.state !== "running" || state.muted) return true;
+  void loadBuffer(url).then((buf) => {
+    if (!buf || !ctx || !bus) return;
+    const s = ctx.createBufferSource(), g = ctx.createGain();
+    s.buffer = buf; s.playbackRate.value = rate; g.gain.value = vol;
+    s.connect(g); g.connect(bus);
+    s.start(ctx.currentTime + delay + 0.02);
+  });
+  return true;
+}
+
 // ---- Synthèse (voir soundSynth.ts : bus maître + limiteur) ---------------------------------------------------------
 function play(notes: Note[], delay = 0, rate = 1, vol = 1) {
   if (!ctx || !bus || ctx.state !== "running" || state.muted) return;
   try { scheduleNotes(ctx, bus, notes, ctx.currentTime + delay + 0.02, rate, vol); } catch { /* silence */ }
 }
 /** Page /dev/sons : joue un son d'un autre style, ou le fond sonore proposé (renvoie de quoi l'arrêter). */
-export const previewSound = (pack: PackName, name: SoundName, delay = 0, rate = 1) => play(PACKS[pack][name], delay, rate);
+export const previewSound = (pack: PackName, name: SoundName, delay = 0, rate = 1) => { if (pack === "plateau" && playFile(name, delay, rate)) return; play(PACKS[pack][name], delay, rate); };
 export function previewLoop(seconds: number): () => void {
   if (!ctx || !bus || ctx.state !== "running" || state.muted) return () => {};
   const out = ctx.createGain();
@@ -62,9 +91,9 @@ export function previewLoop(seconds: number): () => void {
   return () => out.disconnect();
 }
 // ---- Loup-Garou (télé) : effets ponctuels et ambiance de fond avec fondu enchaîné ---------------------------------------
-export const playWwSound = (name: WwSoundName, vol = 1) => play(WW_SOUNDS[name], 0, 1, vol);
+export const playWwSound = (name: WwSoundName | "night", vol = 1) => { if (!playFile(name, 0, 1, vol) && name !== "night") play(WW_SOUNDS[name], 0, 1, vol); };
 const AMB_VOL = 0.5, AMB_DUCKED = 0.15;
-let amb: { kind: "night" | "day"; out: GainNode; timer: ReturnType<typeof setTimeout> | undefined } | null = null;
+let amb: { kind: "night" | "day"; out: GainNode; timer: ReturnType<typeof setTimeout> | undefined; src?: AudioBufferSourceNode } | null = null;
 /** Boucle d'ambiance (`null` = arrêt) ; changer de `kind` fait un fondu enchaîné ; `ducked` baisse le volume pendant la voix. */
 export function setAmbience(kind: "night" | "day" | null, ducked = false): void {
   const c = ctx;
@@ -76,7 +105,7 @@ export function setAmbience(kind: "night" | "day" | null, ducked = false): void 
     amb = null;
     clearTimeout(old.timer);
     old.out.gain.setTargetAtTime(0, c.currentTime, 0.7);
-    setTimeout(() => old.out.disconnect(), 4000);
+    setTimeout(() => { try { old.src?.stop(); } catch { /* déjà arrêté */ } old.out.disconnect(); }, 4000);
   }
   if (!want || !c || !bus) return;
   const out = c.createGain();
@@ -85,11 +114,19 @@ export function setAmbience(kind: "night" | "day" | null, ducked = false): void 
   out.gain.setTargetAtTime(ducked ? AMB_DUCKED : AMB_VOL, c.currentTime, 0.8);
   const { seconds, notes } = AMBIENCE[want];
   const cur: NonNullable<typeof amb> = { kind: want, out, timer: undefined };
+  const file = sfxUrl(`ambience-${want}`);
   const loop = (at: number) => {
     try { scheduleNotes(c, out, notes as Note[], at); } catch { /* silence */ }
     cur.timer = setTimeout(() => loop(at + seconds), Math.max(100, (at + seconds - c.currentTime - 1) * 1000));
   };
-  loop(c.currentTime + 0.05);
+  if (file) {
+    void loadBuffer(file).then((buf) => {
+      if (!buf || amb !== cur) return;
+      const src = c.createBufferSource();
+      src.buffer = buf; src.loop = true; src.connect(out); src.start();
+      cur.src = src;
+    });
+  } else loop(c.currentTime + 0.05);
   amb = cur;
 }
 /** Deux instances du hook montées en même temps (écran principal + vue de jeu) ne doivent jamais doubler un son. */
@@ -98,7 +135,7 @@ export const playSound = (name: SoundName, delay = 0, rate = 1, vol = 1) => {
   const key = `${name}@${delay}`, now = Date.now();
   if (now - (recent.get(key) ?? 0) < 300) return;
   recent.set(key, now);
-  play(SOUNDS[name], delay, rate, vol);
+  if (!playFile(name, delay, rate, vol)) play(SOUNDS[name], delay, rate, vol);
 };
 
 // ---- Quels sons pour quel changement de vue (pure, testée) -----------------------------------------------------
