@@ -566,11 +566,26 @@ export function createApp(opts: AppOptions) {
       if (moved) broadcast(roomId);
     }
   };
+  /** Loup-Garou : le moteur ignore les absents (distribution, actions de nuit, votes) ; on lui transmet la liste quand elle change. */
+  const lastAway = new Map<string, string>();
+  function watchPresence() {
+    const live = new Set<string>();
+    for (const g of rooms.activeGames("werewolf")) {
+      live.add(g.roomId);
+      const here = new Set(rooms.view(g.roomId, "display").players.filter((p) => p.present).map((p) => p.playerId));
+      const away = (g.state as { players: string[] }).players.filter((p) => !here.has(p));
+      if (lastAway.get(g.roomId) === away.join()) continue;
+      lastAway.set(g.roomId, away.join());
+      try { runEffects(g.roomId, rooms.dispatch(g.roomId, "timer", undefined, "presence", { away })); broadcast(g.roomId); } catch { /* room fermée */ }
+    }
+    for (const id of lastAway.keys()) if (!live.has(id)) lastAway.delete(id);
+  }
   const sweepTimer = setInterval(() => {
     if (bots.size) botTick();
     const { closed, changed } = rooms.sweep();
     for (const { roomId, reason } of closed)
       shutdownRoom(roomId, reason === "host" ? "L'hôte ne répond plus : la room est fermée." : "La room a expiré.");
+    watchPresence();
     for (const roomId of changed) broadcast(roomId); // présence modifiée : « absent » s'affiche
     for (const [code, p] of pairings) {
       if (p.expiresAt >= Date.now()) continue;

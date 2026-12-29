@@ -58,6 +58,8 @@ export interface WwState {
   potions: Record<string, { life: boolean; death: boolean }>;
   infos: Record<string, Line[]>;
   ready: string[];
+  /** Joueurs hors-ligne (événement serveur « presence ») : jamais attendus, ni à la distribution ni pour agir ou voter. */
+  away: string[];
   /** Jamais envoyé : votant → cible (vote du jour ou du Maire). */
   votes: Record<string, string>;
   /** Dernier vote du jour, gardé pour l'affichage public pendant la révélation. */
@@ -79,6 +81,8 @@ export interface WwState {
 }
 
 export const isAlive = (d: WwState, p: string): boolean => d.players.includes(p) && !d.dead.includes(p);
+/** `?.` : une partie sauvegardée avant ce champ n'en a pas. */
+export const isAway = (d: WwState, p: string): boolean => !!d.away?.includes(p);
 export const aliveIds = (d: WwState): string[] => d.players.filter((p) => !d.dead.includes(p));
 
 /** Valide `data.targets` : `count` joueurs distincts parmi `candidates` (ou aucun si `optional`). null = invalide. */
@@ -87,4 +91,10 @@ export function pickTargets(data: unknown, candidates: string[], count: number, 
   if (!Array.isArray(t) || t.some((x) => typeof x !== "string")) return null;
   if (t.length === 0) return optional ? [] : null;
   return t.length === count && new Set(t).size === count && t.every((x: string) => candidates.includes(x)) ? (t as string[]) : null;
+}
+
+/** Tous les vivants présents ont voté (au moins un présent : sinon on attend le minuteur). */
+export function allPresentVoted(d: WwState): boolean {
+  const here = aliveIds(d).filter((p) => !isAway(d, p));
+  return here.length > 0 && here.every((p) => d.votes[p] !== undefined);
 }

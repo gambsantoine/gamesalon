@@ -2,7 +2,7 @@ import type { Role } from "@salon/core";
 import { campOf } from "./camps.js";
 import { canWrite, curStep } from "./core.js";
 import { roleDef } from "./roles/index.js";
-import { aliveIds, isAlive, QUICK, type WwState } from "./state.js";
+import { aliveIds, isAlive, isAway, QUICK, type WwState } from "./state.js";
 import type { RoleId, WwChat, WwMe, WwPrompt, WwPublic, WwSeat, WwView } from "./types.js";
 
 /** Vue publique : télé, hôte sans carte, base de toutes les vues. Aucun secret (rôles des vivants, actions de nuit) ; le vote du jour y est public. */
@@ -10,7 +10,7 @@ export function publicView(s: WwState): WwPublic {
   const over = s.phase === "done";
   const showDead = s.options.revealDead || over;
   const seats: WwSeat[] = s.players.map((p) => ({
-    playerId: p, alive: isAlive(s, p), mayor: s.mayor === p,
+    playerId: p, alive: isAlive(s, p), mayor: s.mayor === p, ...(isAway(s, p) ? { away: true } : {}),
     ...(over || (showDead && !isAlive(s, p)) ? { role: s.roles[p]! } : {}),
   }));
   // Rôles encore en jeu : si les rôles des morts restent cachés, la liste ne bouge pas (sinon elle les trahirait).

@@ -3,7 +3,7 @@ import { campOf, STEP_ROLES } from "./camps.js";
 import { parseOptions } from "./compose.js";
 import { roleDef, ROLES, STEP_END } from "./roles/index.js";
 import {
-  aliveIds, CHAT_GAP_MS, CHAT_KEEP, CHAT_MAX, CHAT_PER_NIGHT, DAWN_MS, DEAL_MS, EARLY_MIN, EARLY_SPAN, freshNight, isAlive, PACE, QUICK, REVEAL_MS,
+  aliveIds, allPresentVoted, CHAT_GAP_MS, CHAT_KEEP, CHAT_MAX, CHAT_PER_NIGHT, DAWN_MS, DEAL_MS, EARLY_MIN, EARLY_SPAN, freshNight, isAlive, isAway, PACE, QUICK, REVEAL_MS,
   type Line, type Winner, type WwState,
 } from "./state.js";
 import { NIGHT_STEPS, REASON_MAX, VOTE_REASONS, type ChatChannel, type NightStep, type RoleId, type WwLogEntry, type WwOptions } from "./types.js";
@@ -40,6 +40,8 @@ export function canActNow(d: WwState, pid: string): boolean {
   return !!def?.act && def.step === curStep(d) && isAlive(d, pid) && (def.canAct?.(d, pid) ?? true);
 }
 const actors = (d: WwState) => d.players.filter((p) => canActNow(d, p));
+/** Acteurs attendus : un absent est passé comme à l'expiration du minuteur (la durée affichée ne change pas). */
+const awaited = (d: WwState) => actors(d).filter((p) => !isAway(d, p));
 
 // ── Création ─────────────────────────────────────────────────────────────────
 export function newState(config: unknown, players: Player[], ctx: Ctx): WwState {
@@ -50,7 +52,7 @@ export function newState(config: unknown, players: Player[], ctx: Ctx): WwState 
   const d: WwState = {
     options, players: ids, roles: Object.fromEntries(ids.map((p, i) => [p, shuffled[i]!])), dead: [], mayor: null, lovers: null,
     phase: "deal", day: 0, plan: NIGHT_STEPS.filter((st) => STEP_ROLES[st] === "always" || (STEP_ROLES[st] as RoleId[]).some((r) => options.composition[r])), idx: -1, seq: 0, startedAt: ctx.now, endsAt: 0, due: 0, minAt: 0, night: freshNight(), guardLast: null,
-    potions: {}, infos: {}, ready: [], votes: {}, lastVotes: {}, candidates: [], powers: [], then: "day",
+    potions: {}, infos: {}, ready: [], away: [], votes: {}, lastVotes: {}, candidates: [], powers: [], then: "day",
     chats: { wolves: [], lovers: [], dead: [] }, chatId: 0, chatAt: {}, chatCount: {},
     alias: Object.fromEntries(shuffle(ids, ctx.random).map((p, i) => [p, `anon${i + 1}`])),
     log: [], logId: 0, narration: null, winner: null, finished: false,
@@ -86,7 +88,7 @@ function nextStep(d: WwState, ctx: Ctx): void {
   d.minAt = ctx.now + Math.floor(ms * (EARLY_MIN + EARLY_SPAN * ctx.random()));
   d.night.done = [];
   say(d, `ww.say.wake.${NIGHT_STEPS[d.idx]!}`);
-  d.due = actors(d).length ? d.endsAt : d.minAt;
+  d.due = awaited(d).length ? d.endsAt : d.minAt;
 }
 
 function endStep(d: WwState, ctx: Ctx): void {
@@ -95,7 +97,7 @@ function endStep(d: WwState, ctx: Ctx): void {
 }
 
 function afterAct(d: WwState, ctx: Ctx): void {
-  if (!actors(d).every((p) => d.night.done.includes(p))) return;
+  if (!awaited(d).every((p) => d.night.done.includes(p))) return;
   if (ctx.now >= d.minAt) endStep(d, ctx);
   else d.due = d.minAt;
 }
@@ -303,7 +305,35 @@ function dayVote(d: WwState, ctx: Ctx, pid: string, t: unknown, rawReason: unkno
   if (!reason && !Object.entries(d.votes).some(([v, x]) => x === t && v !== pid)) return false;
   d.votes[pid] = t;
   log(d, "vote", prev === undefined ? "ww.log.vote" : "ww.log.voteChange", { voter: pid, target: t, ...(prev === undefined ? {} : { from: prev }), ...reason });
-  if (Object.keys(d.votes).length >= aliveIds(d).length) closeVote(d, ctx);
+  if (allPresentVoted(d)) closeVote(d, ctx);
+  return true;
+}
+
+const allReady = (d: WwState) => d.players.every((p) => d.ready.includes(p) || isAway(d, p));
+
+/**
+ * Événement serveur « presence » : met à jour les absents puis débloque ce qui n'attendait qu'eux.
+ * Si tout le monde est absent (redémarrage, coupure réseau), on n'en tient pas compte.
+ */
+function presence(d: WwState, ctx: Ctx, data: unknown): boolean {
+  const list = (data as { away?: unknown } | undefined)?.away;
+  if (!Array.isArray(list)) return false;
+  const away = d.players.filter((p) => list.includes(p));
+  const next = away.length >= d.players.length ? [] : away;
+  if (next.join() === (d.away ?? []).join()) return false;
+  d.away = next;
+  switch (d.phase) {
+    case "deal": if (allReady(d)) startNight(d, ctx); break;
+    case "night": {
+      const all = awaited(d).every((p) => d.night.done.includes(p));
+      if (!all) d.due = d.endsAt;
+      else if (ctx.now >= d.minAt) endStep(d, ctx);
+      else d.due = d.minAt;
+      break;
+    }
+    case "vote": if (allPresentVoted(d)) closeVote(d, ctx); break;
+    case "mayor": if (allPresentVoted(d)) closeMayor(d, ctx); break;
+  }
   return true;
 }
 
@@ -315,7 +345,7 @@ function playerEvent(d: WwState, ctx: Ctx, pid: string, name: string, data: Reco
     case "ready":
       if (d.phase !== "deal" || d.ready.includes(pid)) return false;
       d.ready.push(pid);
-      if (d.ready.length >= d.players.length) startNight(d, ctx);
+      if (allReady(d)) startNight(d, ctx);
       return true;
     case "act": {
       if (d.phase === "power") {
@@ -346,7 +376,7 @@ function playerEvent(d: WwState, ctx: Ctx, pid: string, name: string, data: Reco
       if (d.phase === "mayor") {
         if (!d.candidates.includes(t)) return false;
         d.votes[pid] = t;
-        if (Object.keys(d.votes).length >= aliveIds(d).length) closeMayor(d, ctx);
+        if (allPresentVoted(d)) closeMayor(d, ctx);
         return true;
       }
       return false;
@@ -370,8 +400,8 @@ export function reduceEvent(s: WwState, event: GameEvent, ctx: Ctx): { state: Ww
   const d = structuredClone(s);
   let ok = false;
   if (event.from === "timer") {
-    ok = event.name === timerId(s.seq);
-    if (ok) advance(d, ctx);
+    if (event.name === "presence") ok = presence(d, ctx, event.data);
+    else if ((ok = event.name === timerId(s.seq))) advance(d, ctx);
   } else if (event.from === "player") {
     ok = !!event.playerId && playerEvent(d, ctx, event.playerId, event.name, event.data as Record<string, unknown> | undefined);
   } else if (event.name === "skip") { advance(d, ctx); ok = true; }
