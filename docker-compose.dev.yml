@@ -1,7 +1,7 @@
 # Dev avec rechargement automatique : docker compose -f docker-compose.dev.yml up -d --build  →  http://game.localtest.me
 # Le code du dépôt est monté dans le conteneur : front rechargé à chaud (Vite), serveur relancé à chaque modification (tsx watch).
 # Pas de rebuild nécessaire, sauf si package.json / pnpm-lock.yaml changent (alors : --build).
-# Après un changement dans packages/games/*/content : corepack pnpm --filter @salon/game-<jeu> gen:themes (fichier généré, lu par le watch).
+# Après un changement dans packages/games/*/content : corepack pnpm --filter @canape/game-<jeu> gen:themes (fichier généré, lu par le watch).
 services:
   traefik:
     image: traefik:v3.6

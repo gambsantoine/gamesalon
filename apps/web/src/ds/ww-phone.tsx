@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
-import { ROLE_IDS, ROLE_LABELS, VOTE_REASONS, type ChatChannel, type RoleId, type VoteReason, type WwMe, type WwPrompt, type WwView } from "@salon/game-werewolf";
-import type { RoomView } from "@salon/core";
+import { ROLE_IDS, ROLE_LABELS, VOTE_REASONS, type ChatChannel, type RoleId, type VoteReason, type WwMe, type WwPrompt, type WwView } from "@canape/game-werewolf";
+import type { RoomView } from "@canape/core";
 import { Avatar } from "../avatar";
 import { conn } from "../net";
 import { vibrationEnabled } from "../sound";

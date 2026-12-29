@@ -1,4 +1,4 @@
-import { ROLE_LABELS, type RoleId } from "@salon/game-werewolf";
+import { ROLE_LABELS, type RoleId } from "@canape/game-werewolf";
 
 /** Tous les textes français partagés de Loup-Garou (journal, narration, informations privées, raisons, chats). Une clé inconnue s'affiche telle quelle. */
 const wake = (who: string, what: string) => `${who} se réveille${what ? ` ${what}` : ""}.`;

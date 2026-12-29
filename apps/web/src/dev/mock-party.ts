@@ -1,4 +1,4 @@
-import type { PlayerInfo, RoomView } from "@salon/core";
+import type { PlayerInfo, RoomView } from "@canape/core";
 import type { WhoViewData } from "../pages/WhoIsMostView";
 import type { UywViewData } from "../pages/UywView";
 import type { UndercoverViewData } from "../pages/UndercoverView";

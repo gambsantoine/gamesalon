@@ -1,5 +1,5 @@
 /** Joueurs fictifs pour tester seul (SALON_DEV_TOOLS). Un bot lit sa propre vue, comme un vrai joueur, et rend un coup au hasard. */
-import { VOTE_REASONS } from "@salon/game-werewolf";
+import { VOTE_REASONS } from "@canape/game-werewolf";
 
 export interface BotMove { name: string; data?: unknown }
 

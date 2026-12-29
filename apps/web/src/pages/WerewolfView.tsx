@@ -1,5 +1,5 @@
-import type { RoomView } from "@salon/core";
-import type { WwView } from "@salon/game-werewolf";
+import type { RoomView } from "@canape/core";
+import type { WwView } from "@canape/game-werewolf";
 import { WwPhone } from "../ds/ww-phone";
 import { WwTv } from "../ds/ww-tv";
 

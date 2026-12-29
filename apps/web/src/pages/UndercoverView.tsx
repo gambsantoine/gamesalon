@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import type { RoomView } from "@salon/core";
+import type { RoomView } from "@canape/core";
 import { conn } from "../net";
 import { t, tx } from "../i18n";
 import { Avatar } from "../avatar";

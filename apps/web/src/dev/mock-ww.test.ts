@@ -1,6 +1,6 @@
 import { existsSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { ROLE_IDS, type WwView } from "@salon/game-werewolf";
+import { ROLE_IDS, type WwView } from "@canape/game-werewolf";
 import { WW_SCENARIOS } from "./mock-ww";
 import { buildMock } from "./mock";
 import { ROLE_META } from "../ww/roles";

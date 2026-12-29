@@ -1,4 +1,4 @@
-import { ROLE_LABELS, VARIANT_OF, campOf, roleDef, type Camp, type RoleId } from "@salon/game-werewolf";
+import { ROLE_LABELS, VARIANT_OF, campOf, roleDef, type Camp, type RoleId } from "@canape/game-werewolf";
 
 /** Métadonnées d'affichage d'un rôle (assistant, cartes, télé, téléphone). Ne dit jamais comment le rôle est tiré. */
 export interface RoleMeta { id: RoleId; camp: Camp; name: string; desc: string; icon: string; variantOf?: RoleId; available: boolean }

@@ -1,12 +1,12 @@
 import { resolve } from "node:path";
 import { mkdirSync } from "node:fs";
-import { quizGame } from "@salon/game-quiz";
-import { blindTestGame } from "@salon/game-blindtest";
-import { whoIsMostGame } from "@salon/game-whoismost";
-import { undercoverGame } from "@salon/game-undercover";
-import { werewolfGame } from "@salon/game-werewolf";
-import { uywGame } from "@salon/game-uyw";
-import type { GameModule } from "@salon/core";
+import { quizGame } from "@canape/game-quiz";
+import { blindTestGame } from "@canape/game-blindtest";
+import { whoIsMostGame } from "@canape/game-whoismost";
+import { undercoverGame } from "@canape/game-undercover";
+import { werewolfGame } from "@canape/game-werewolf";
+import { uywGame } from "@canape/game-uyw";
+import type { GameModule } from "@canape/core";
 import { createApp } from "./app.js";
 
 const dataDir = resolve(process.env.DATA_DIR ?? "data");

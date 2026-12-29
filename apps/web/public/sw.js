@@ -5,8 +5,8 @@
  * - Mise à jour : skipWaiting + claim, SANS rechargement forcé : la page ouverte garde son code jusqu'à la prochaine navigation.
  */
 const VERSION = "v1";
-const SHELL = `salon-shell-${VERSION}`;
-const ASSETS = `salon-assets-${VERSION}`;
+const SHELL = `canape-shell-${VERSION}`;
+const ASSETS = `canape-assets-${VERSION}`;
 const PRECACHE = ["/offline.html", "/favicon.svg", "/icon-192.png", "/icon-512.png"];
 
 self.addEventListener("install", (event) => {

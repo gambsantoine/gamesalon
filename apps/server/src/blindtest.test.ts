@@ -3,8 +3,8 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import WebSocket from "ws";
-import { blindTestGame } from "@salon/game-blindtest";
-import type { GameModule } from "@salon/core";
+import { blindTestGame } from "@canape/game-blindtest";
+import type { GameModule } from "@canape/core";
 import { createApp } from "./app.js";
 import { AudioError, AudioRelay, isPrivateIp } from "./audio.js";
 

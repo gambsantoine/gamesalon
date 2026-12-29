@@ -187,25 +187,25 @@ importers:
       '@hono/node-server':
         specifier: ^1.13.0
         version: 1.19.20(hono@4.13.27)
-      '@salon/core':
+      '@canape/core':
         specifier: workspace:*
         version: link:../../packages/core
-      '@salon/game-blindtest':
+      '@canape/game-blindtest':
         specifier: workspace:*
         version: link:../../packages/games/blindtest
-      '@salon/game-quiz':
+      '@canape/game-quiz':
         specifier: workspace:*
         version: link:../../packages/games/quiz
-      '@salon/game-undercover':
+      '@canape/game-undercover':
         specifier: workspace:*
         version: link:../../packages/games/undercover
-      '@salon/game-uyw':
+      '@canape/game-uyw':
         specifier: workspace:*
         version: link:../../packages/games/uyw
-      '@salon/game-werewolf':
+      '@canape/game-werewolf':
         specifier: workspace:*
         version: link:../../packages/games/werewolf
-      '@salon/game-whoismost':
+      '@canape/game-whoismost':
         specifier: workspace:*
         version: link:../../packages/games/whoismost
       hono:
@@ -227,25 +227,25 @@ importers:
 
   apps/web:
     dependencies:
-      '@salon/core':
+      '@canape/core':
         specifier: workspace:*
         version: link:../../packages/core
-      '@salon/game-blindtest':
+      '@canape/game-blindtest':
         specifier: workspace:*
         version: link:../../packages/games/blindtest
-      '@salon/game-quiz':
+      '@canape/game-quiz':
         specifier: workspace:*
         version: link:../../packages/games/quiz
-      '@salon/game-undercover':
+      '@canape/game-undercover':
         specifier: workspace:*
         version: link:../../packages/games/undercover
-      '@salon/game-uyw':
+      '@canape/game-uyw':
         specifier: workspace:*
         version: link:../../packages/games/uyw
-      '@salon/game-werewolf':
+      '@canape/game-werewolf':
         specifier: workspace:*
         version: link:../../packages/games/werewolf
-      '@salon/game-whoismost':
+      '@canape/game-whoismost':
         specifier: workspace:*
         version: link:../../packages/games/whoismost
       qrcode:
@@ -288,37 +288,37 @@ importers:
 
   packages/games/blindtest:
     dependencies:
-      '@salon/core':
+      '@canape/core':
         specifier: workspace:*
         version: link:../../core
 
   packages/games/quiz:
     dependencies:
-      '@salon/core':
+      '@canape/core':
         specifier: workspace:*
         version: link:../../core
 
   packages/games/undercover:
     dependencies:
-      '@salon/core':
+      '@canape/core':
         specifier: workspace:*
         version: link:../../core
 
   packages/games/uyw:
     dependencies:
-      '@salon/core':
+      '@canape/core':
         specifier: workspace:*
         version: link:../../core
 
   packages/games/werewolf:
     dependencies:
-      '@salon/core':
+      '@canape/core':
         specifier: workspace:*
         version: link:../../core
 
   packages/games/whoismost:
     dependencies:
-      '@salon/core':
+      '@canape/core':
         specifier: workspace:*
         version: link:../../core
 

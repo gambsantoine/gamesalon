@@ -1,4 +1,4 @@
-import { REASON_MAX, type ChatChannel, type VoteReason, type WwMe, type WwView } from "@salon/game-werewolf";
+import { REASON_MAX, type ChatChannel, type VoteReason, type WwMe, type WwView } from "@canape/game-werewolf";
 
 /** Écran du téléphone choisi par la vue seule (une fonction pure : testable sans écran). */
 export type PhoneScreen = "none" | "done" | "deal" | "dealWait" | "pick" | "potions" | "guess" | "power" | "vote" | "mayor" | "chat" | "dead" | "night" | "dawn" | "day" | "reveal" | "wait";

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import type { WwLogEntry } from "@salon/game-werewolf";
+import type { WwLogEntry } from "@canape/game-werewolf";
 import { ambienceOf, foldVoters, headTitle, leaders, narrationText, nightDeaths, ovalPos, seatSize, snapOfWw, statusLine, wwCues } from "./tv-logic";
 import { enqueue, pickVoice } from "./voice";
 

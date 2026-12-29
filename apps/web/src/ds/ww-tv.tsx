@@ -1,6 +1,6 @@
 import { useEffect, useRef, type CSSProperties } from "react";
-import type { RoomView } from "@salon/core";
-import type { RoleId, WwLogEntry, WwView } from "@salon/game-werewolf";
+import type { RoomView } from "@canape/core";
+import type { RoleId, WwLogEntry, WwView } from "@canape/game-werewolf";
 import { Avatar } from "../avatar";
 import { Timer } from "../Timer";
 import { t } from "../i18n";

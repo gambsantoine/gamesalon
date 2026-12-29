@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
-import { REACTIONS, type PlayerInfo, type RoomView } from "@salon/core";
-import { THEMES } from "@salon/game-quiz";
-import { BLIND_THEMES } from "@salon/game-blindtest/meta";
+import { REACTIONS, type PlayerInfo, type RoomView } from "@canape/core";
+import { THEMES } from "@canape/game-quiz";
+import { BLIND_THEMES } from "@canape/game-blindtest/meta";
 import { Avatar } from "./avatar";
 import { FinalRanking, resultRows } from "./ds/results";
 import { werewolfEnd } from "./ww/end";

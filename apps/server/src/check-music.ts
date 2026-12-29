@@ -1,12 +1,12 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
-import { THEMES, clipWindow } from "@salon/game-blindtest";
+import { THEMES, clipWindow } from "@canape/game-blindtest";
 import { resolveYoutube } from "./devyt.js";
 
 /**
  * Audit des morceaux du blind test, un par un : la vidéo YouTube existe-t-elle, quel est son titre réel (à comparer à la
  * réponse attendue), sa durée, et l'extrait (début + durée) tient-il dedans ? Écrit un rapport Markdown à relire.
- *   corepack pnpm --filter @salon/server music:check [id-thème …]     # rapport : data/music-check.md
+ *   corepack pnpm --filter @canape/server music:check [id-thème …]     # rapport : data/music-check.md
  */
 const only = new Set(process.argv.slice(2));
 const norm = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();

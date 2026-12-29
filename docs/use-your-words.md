@@ -1,6 +1,6 @@
 # Jeu « Use Your Words » : spec, décisions et suivi
 
-> Document de travail local. Identifiant de jeu : `uyw` (module `packages/games/uyw`, paquet `@salon/game-uyw`). Modèle : `docs/qui-est-le-plus.md` (carte d'intégration §3).
+> Document de travail local. Identifiant de jeu : `uyw` (module `packages/games/uyw`, paquet `@canape/game-uyw`). Modèle : `docs/qui-est-le-plus.md` (carte d'intégration §3).
 
 ## 1. Spec (style Quiplash / Jackbox)
 - 3 manches par défaut (1 à 5). À chaque manche, **4 duels** (amorces) par manche, quel que soit le nombre de joueurs ; chaque amorce est donnée à **2 joueurs** (duel). 3 manches × 4 duels par défaut.

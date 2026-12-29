@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import type { WwMe, WwView } from "@salon/game-werewolf";
+import type { WwMe, WwView } from "@canape/game-werewolf";
 import { buildMock } from "../dev/mock";
 import { channelsOf, ev, lastCallDelay, myVote, needsReason, pickReady, reasonOf, reasonOk, screenOf, togglePick } from "./phone-logic";
 

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { werewolfGame as ww, type WwState } from "@salon/game-werewolf";
+import { werewolfGame as ww, type WwState } from "@canape/game-werewolf";
 import { botMove } from "./bots.js";
 
 describe("botMove", () => {

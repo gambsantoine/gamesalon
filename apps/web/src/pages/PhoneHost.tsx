@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import QRCode from "qrcode";
-import type { PlayerInfo, RoomView } from "@salon/core";
+import type { PlayerInfo, RoomView } from "@canape/core";
 import { Avatar, type Profile } from "../avatar";
 import { conn } from "../net";
 import { t, tb, tw } from "../i18n";

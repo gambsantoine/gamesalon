@@ -1,4 +1,4 @@
-import type { Ctx, Effect, GameModule, Player, Role } from "@salon/core";
+import type { Ctx, Effect, GameModule, Player, Role } from "@canape/core";
 import { THEMES } from "./themes.js";
 import type { Question, Theme } from "./types.js";
 

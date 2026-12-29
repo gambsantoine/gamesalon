@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import type { Ctx, GameEvent, Player } from "@salon/core";
+import type { Ctx, GameEvent, Player } from "@canape/core";
 import { MIN_PLAYERS, QUESTIONS, RESULTS_MS, SPICY_CATEGORIES, bankFor, cleanCustom, topThree, whoIsMostGame as g, type WhoState } from "./index.js";
 
 const names = ["a", "b", "c", "d", "e"];

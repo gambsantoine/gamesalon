@@ -1,5 +1,5 @@
 {
-  "name": "@salon/game-whoismost",
+  "name": "@canape/game-whoismost",
   "version": "0.0.0",
   "private": true,
   "type": "module",
@@ -9,6 +9,6 @@
     ".": "./src/index.ts"
   },
   "dependencies": {
-    "@salon/core": "workspace:*"
+    "@canape/core": "workspace:*"
   }
 }

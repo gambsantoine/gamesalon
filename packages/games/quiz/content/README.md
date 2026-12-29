@@ -3,7 +3,7 @@
 Un thème = un fichier `content/themes/<id>.json`. Après ajout ou modification :
 
 ```
-corepack pnpm --filter @salon/game-quiz gen:themes   # régénère src/themes.generated.ts
+corepack pnpm --filter @canape/game-quiz gen:themes   # régénère src/themes.generated.ts
 corepack pnpm exec vitest run                          # valide chaque thème
 ```
 

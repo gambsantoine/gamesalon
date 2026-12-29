@@ -1,5 +1,5 @@
-import type { GameEvent, PlayerInfo, RoomView } from "@salon/core";
-import { ROLES, werewolfGame as g, type RoleId, type WwState, type WwView } from "@salon/game-werewolf";
+import type { GameEvent, PlayerInfo, RoomView } from "@canape/core";
+import { ROLES, werewolfGame as g, type RoleId, type WwState, type WwView } from "@canape/game-werewolf";
 
 /** Scénarios supplémentaires des téléphones de Loup-Garou, joués par le vrai moteur (mêmes principes que `mock-ww.ts`). */
 export type WwPhoneScenario = "ww-mayor-run" | "ww-chat-lovers" | "ww-vote-mine" | "ww-night-wolves-pick";

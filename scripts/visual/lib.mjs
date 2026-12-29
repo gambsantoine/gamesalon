@@ -18,7 +18,7 @@ export function ensureBuild(force = false) {
   const srcTime = Math.max(newest(resolve(ROOT, "apps/web/src")), newest(resolve(ROOT, "packages")));
   if (force || !existsSync(dist) || statSync(dist).mtimeMs < srcTime) {
     console.log("build du front…");
-    execFileSync("corepack", ["pnpm", "--filter", "@salon/web", "build"], { cwd: ROOT, stdio: "ignore" });
+    execFileSync("corepack", ["pnpm", "--filter", "@canape/web", "build"], { cwd: ROOT, stdio: "ignore" });
   }
 }
 

@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { createPortal } from "react-dom";
-import type { RoomView } from "@salon/core";
-import { BLIND_THEMES } from "@salon/game-blindtest/meta";
+import type { RoomView } from "@canape/core";
+import { BLIND_THEMES } from "@canape/game-blindtest/meta";
 import { conn } from "../net";
 import { t, tb } from "../i18n";
 import { Timer } from "../Timer";

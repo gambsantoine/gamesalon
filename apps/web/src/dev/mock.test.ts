@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { CHOICE_TEXT_MAX, QUESTION_TEXT_MAX } from "@salon/game-quiz";
-import { PSEUDO_MAX } from "@salon/core";
+import { CHOICE_TEXT_MAX, QUESTION_TEXT_MAX } from "@canape/game-quiz";
+import { PSEUDO_MAX } from "@canape/core";
 import { SCENARIOS, ROLES, TEXT_MODES, buildMock, pickQuestion } from "./mock";
 
 describe("données simulées de /dev", () => {

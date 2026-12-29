@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { RoomError, type Effect } from "@salon/core";
+import { RoomError, type Effect } from "@canape/core";
 import { campOf, ROLES, ROLE_LABELS, suggestComposition, validateComposition, werewolfGame as g } from "./index.js";
 import { as, CAST, players, clock, ctx, dead, fire, host, log, make, start, step, toPhase, toStep, tv, vote, night, wolvesKill, pv } from "./test-utils.js";
 import type { WwState } from "./state.js";

@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
-import type { RoomView } from "@salon/core";
-import { THEMES, type Choice } from "@salon/game-quiz";
+import type { RoomView } from "@canape/core";
+import { THEMES, type Choice } from "@canape/game-quiz";
 import { Timer } from "../Timer";
 import { conn } from "../net";
 import { t } from "../i18n";

@@ -1,4 +1,4 @@
-import { RoomError } from "@salon/core";
+import { RoomError } from "@canape/core";
 import { campOf } from "./camps.js";
 import { roleDef } from "./roles/index.js";
 import { ROLE_IDS, VARIANT_OF, type Pace, type RoleId, type WwOptions } from "./types.js";

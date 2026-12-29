@@ -1,4 +1,4 @@
-import type { Ctx } from "@salon/core";
+import type { Ctx } from "@canape/core";
 import type { Camp, NightStep, RoleId, WwPrompt } from "../types.js";
 import type { Winner, WwState } from "../state.js";
 

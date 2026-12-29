@@ -27,7 +27,7 @@ export function selfUpdate(root = resolve(import.meta.dirname, "../../.."), exec
     if (before === after && existsSync(resolve(root, "apps/web/dist/index.html"))) { log("déjà à jour."); return; }
     log("nouvelle version : installation des dépendances et compilation du site (1 à 2 min)…");
     exec("corepack", ["pnpm", "install", "--frozen-lockfile"], { cwd: root, timeout: 600_000, inherit: true });
-    exec("corepack", ["pnpm", "--filter", "@salon/web", "build"], { cwd: root, timeout: 600_000, inherit: true });
+    exec("corepack", ["pnpm", "--filter", "@canape/web", "build"], { cwd: root, timeout: 600_000, inherit: true });
     log("terminé.");
   } catch (e) {
     log(`échec (${e instanceof Error ? e.message.split("\n")[0] : String(e)}) : démarrage de la version actuelle.`);

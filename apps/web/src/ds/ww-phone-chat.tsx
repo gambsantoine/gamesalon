@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import type { ChatChannel, WwChat } from "@salon/game-werewolf";
+import type { ChatChannel, WwChat } from "@canape/game-werewolf";
 import { Avatar } from "../avatar";
 import { fill, P } from "../ww/phone-text";
 import { ww } from "../ww/text";

@@ -1,4 +1,4 @@
-import type { Camp, RoleId } from "@salon/game-werewolf";
+import type { Camp, RoleId } from "@canape/game-werewolf";
 import { ROLE_META, isRoleAvailable } from "./roles";
 
 /** Groupes de l'assistant de l'hôte (noms, descriptions et disponibilité : `ww/roles.ts`). */

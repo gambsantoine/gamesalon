@@ -10,7 +10,7 @@ if [ "${AUTO_UPDATE:-0}" = "1" ] && [ -d .git ]; then
     after="$(git rev-parse HEAD 2>/dev/null || true)"
     if [ "$before" != "$after" ] || [ ! -f apps/web/dist/index.html ]; then
       echo "[update] nouvelle version : installation des dépendances et compilation du site (1 à 2 min)…"
-      if corepack pnpm install --frozen-lockfile && corepack pnpm --filter @salon/web build; then
+      if corepack pnpm install --frozen-lockfile && corepack pnpm --filter @canape/web build; then
         echo "[update] terminé."
       else
         echo "[update] ÉCHEC de la compilation : le serveur démarre avec ce qui est installé."

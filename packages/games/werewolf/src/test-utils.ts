@@ -1,5 +1,5 @@
 import { expect } from "vitest";
-import type { Ctx, GameEvent, Player } from "@salon/core";
+import type { Ctx, GameEvent, Player } from "@canape/core";
 import { ROLES, werewolfGame as g } from "./index.js";
 import type { WwState } from "./state.js";
 import { NIGHT_STEPS, type NightStep, type RoleId, type WwView } from "./types.js";

@@ -1,4 +1,4 @@
-import { THEMES } from "@salon/game-blindtest";
+import { THEMES } from "@canape/game-blindtest";
 import type { YoutubeLibrary } from "./ytlibrary.js";
 
 export interface PrefetchResult { downloaded: number; present: number; failed: number }

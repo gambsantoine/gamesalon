@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import type { RoomView } from "@salon/core";
+import type { RoomView } from "@canape/core";
 import { Button } from "./index";
 import "./shell.css";
 

@@ -1,4 +1,4 @@
-import type { Role } from "@salon/core";
+import type { Role } from "@canape/core";
 import { campOf } from "./camps.js";
 import { canWrite, curStep } from "./core.js";
 import { roleDef } from "./roles/index.js";

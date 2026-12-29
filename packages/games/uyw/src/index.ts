@@ -1,4 +1,4 @@
-import type { Ctx, Effect, GameModule, Player, Role } from "@salon/core";
+import type { Ctx, Effect, GameModule, Player, Role } from "@canape/core";
 import { gameById, sequence } from "./games/index.js";
 import type { MiniGame, Prompt } from "./minigame.js";
 

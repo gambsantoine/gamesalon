@@ -1,5 +1,5 @@
 import { useSyncExternalStore } from "react";
-import type { ClientMessage, RoomView, ServerMessage } from "@salon/core";
+import type { ClientMessage, RoomView, ServerMessage } from "@canape/core";
 
 /** localStorage protégé (navigation privée, stockage désactivé) avec repli en mémoire. */
 const mem = new Map<string, string>();

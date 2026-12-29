@@ -1,4 +1,4 @@
-import type { Ctx } from "@salon/core";
+import type { Ctx } from "@canape/core";
 import type { NightStep, RoleId } from "../types.js";
 import type { WwState } from "../state.js";
 import type { RoleDef } from "./def.js";

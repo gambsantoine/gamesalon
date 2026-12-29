@@ -4,7 +4,7 @@ import { lookup as dnsLookup } from "node:dns/promises";
 import { isIP } from "node:net";
 import { extname, join, resolve, sep } from "node:path";
 import { Readable } from "node:stream";
-import type { AudioSource } from "@salon/game-blindtest";
+import type { AudioSource } from "@canape/game-blindtest";
 
 /**
  * Relais audio du blind test : le navigateur ne voit jamais l'URL d'origine, seulement `/api/audio/<jeton>`.

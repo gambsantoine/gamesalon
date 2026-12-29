@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it } from "vitest";
-import type { Ctx, GameEvent, Player } from "@salon/core";
+import type { Ctx, GameEvent, Player } from "@canape/core";
 import scenes from "../content/sub-scenes.json";
 import { FINALE, INTRO_MS, MAX_PLAYERS, MINI_GAMES, PROMPT_MS, RESULTS_MS, cleanAnswer, uywGame as g, type MiniGame, type UywState } from "./index.js";
 

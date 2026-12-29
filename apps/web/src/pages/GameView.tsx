@@ -1,4 +1,4 @@
-import type { RoomView } from "@salon/core";
+import type { RoomView } from "@canape/core";
 import { QuizView } from "./QuizView";
 import { BlindTestView } from "./BlindTestView";
 import { WhoIsMostView } from "./WhoIsMostView";

@@ -4,8 +4,8 @@ import { join } from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
 import WebSocket from "ws";
 import { fakeGame } from "../../../packages/core/src/testing/fakeGame.js";
-import { quizGame } from "@salon/game-quiz";
-import type { GameModule } from "@salon/core";
+import { quizGame } from "@canape/game-quiz";
+import type { GameModule } from "@canape/core";
 import { createApp, devToolsEnabled } from "./app.js";
 
 type Msg = Record<string, any>;

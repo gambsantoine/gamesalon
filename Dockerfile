@@ -17,11 +17,11 @@ RUN if [ "$INSTALL_YTDLP" = "1" ]; then \
 COPY . .
 RUN pnpm install --frozen-lockfile
 EXPOSE 3000 5173
-CMD ["sh", "-c", "pnpm --filter @salon/server dev & pnpm --filter @salon/web dev & wait"]
+CMD ["sh", "-c", "pnpm --filter @canape/server dev & pnpm --filter @canape/web dev & wait"]
 
 # ---- build : compile le front ----
 FROM dev AS build
-RUN pnpm --filter @salon/web build
+RUN pnpm --filter @canape/web build
 
 # ---- prod : un seul processus Node qui sert l'API, le WebSocket et le front ----
 FROM base AS prod
@@ -37,4 +37,4 @@ RUN if [ "$INSTALL_YTDLP" = "1" ]; then \
 COPY --from=build /app /app
 VOLUME /data
 EXPOSE 3000
-CMD ["pnpm", "--filter", "@salon/server", "start"]
+CMD ["pnpm", "--filter", "@canape/server", "start"]

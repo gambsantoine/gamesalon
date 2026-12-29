@@ -1,5 +1,5 @@
-import type { RoomView } from "@salon/core";
-import type { WwView } from "@salon/game-werewolf";
+import type { RoomView } from "@canape/core";
+import type { WwView } from "@canape/game-werewolf";
 import type { WwScenario } from "./mock-ww";
 
 /** Scénarios supplémentaires de la télé de Loup-Garou : une variante d'un scénario `ww-*` dont on ajuste la vue publique. */

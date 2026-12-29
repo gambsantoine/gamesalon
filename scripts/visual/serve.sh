@@ -11,7 +11,7 @@ if [ "${1:-}" = stop ]; then
   rm -f "$PIDF"; echo arrêté; exit 0
 fi
 cd "$ROOT"
-[ "${1:-}" = "--nobuild" ] || corepack pnpm --filter @salon/web build
+[ "${1:-}" = "--nobuild" ] || corepack pnpm --filter @canape/web build
 # relance propre de NOTRE serveur uniquement (jamais Docker)
 if [ -f "$PIDF" ]; then pkill -P "$(cat "$PIDF")" 2>/dev/null || true; kill "$(cat "$PIDF")" 2>/dev/null || true; fi
 mkdir -p "$SCRATCH/visual-data"

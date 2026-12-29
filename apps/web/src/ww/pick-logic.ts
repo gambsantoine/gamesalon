@@ -1,4 +1,4 @@
-import { ROLE_IDS, VARIANT_OF, roleDef, suggestComposition, validateComposition, type Composition, type RoleId } from "@salon/game-werewolf";
+import { ROLE_IDS, VARIANT_OF, roleDef, suggestComposition, validateComposition, type Composition, type RoleId } from "@canape/game-werewolf";
 import { roleName } from "./pick-roles";
 import { twp } from "./pick-text";
 

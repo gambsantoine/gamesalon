@@ -1,5 +1,5 @@
-import type { RoomView } from "@salon/core";
-import { suggestComposition, type Composition } from "@salon/game-werewolf";
+import type { RoomView } from "@canape/core";
+import { suggestComposition, type Composition } from "@canape/game-werewolf";
 import { wwFlat, type WwView } from "../ds/ww-pick";
 
 /** Écrans simulés de l'assistant de l'hôte de Loup-Garou (choix du jeu, cartes, erreurs, réglages, lancement). Taille : `?n=` (6 à 20). */

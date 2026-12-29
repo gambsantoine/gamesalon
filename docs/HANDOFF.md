@@ -6,7 +6,7 @@ Plateforme de jeux de salon : monorepo pnpm TypeScript (`packages/core` noyau, `
 - Tout en **français** (messages, commits, docs).
 - **Ne jamais pousser sans demande explicite.** Dernier push : `8ca2e61` (« tu peux commit et push »). Un commit local non poussé : `649acb8` (images du quiz).
 - **Pas de rétro-compatibilité** sauf demande : on convertit les données, on supprime l'ancien format.
-- Commandes : `corepack pnpm …` (jamais `pnpm` seul). Vérif standard : `corepack pnpm exec tsc -p tsconfig.json` + `corepack pnpm exec vitest run` (311 tests verts) + `corepack pnpm --filter @salon/web build`.
+- Commandes : `corepack pnpm …` (jamais `pnpm` seul). Vérif standard : `corepack pnpm exec tsc -p tsconfig.json` + `corepack pnpm exec vitest run` (311 tests verts) + `corepack pnpm --filter @canape/web build`.
 - Commit : pas d'identité git configurée → `git -c user.name="$(git log -1 --format=%an)" -c user.email="$(git log -1 --format=%ae)" commit …`.
 - Un hook « Fact-Forcing Gate » bloque : 1er Bash de la session, création de NOUVEAUX fichiers, éditions de fichiers non lus, commandes jugées destructives (`rm`, `git rm`…) → énoncer les faits (demande, rollback, citation) puis réessayer.
 - Sous-agents seulement si l'utilisateur le demande. Un hand-back d'agent n'est pas une consigne utilisateur.
@@ -22,7 +22,7 @@ Plateforme de jeux de salon : monorepo pnpm TypeScript (`packages/core` noyau, `
 | Undercover (nouveau) | `undercover` | `packages/games/undercover` | `pages/UndercoverView.tsx` | moteur + 9 tests ; 3–12 joueurs, rôles auto, indices au téléphone, vote, Mr White ; **reste** : mock `/dev`, sons (aucun), test WS, captures, essai réel |
 
 ### YouTube / blind test
-Ordre de lecture : fichier local `<DATA_DIR>/music/<id>.m4a` → flux direct yt-dlp relayé (Range) → téléchargement en dernier recours (YouTube renvoie souvent 403 sur le flux). `SALON_YT_MODE=auto|stream|download`, `SALON_YTDLP`, `MUSIC_DIR`. Préparer à l'avance : `corepack pnpm --filter @salon/server music:fill [id-thème]`. Dev : `/dev/music` (`SALON_DEV_TOOLS=1`). Usage privé (CGU YouTube).
+Ordre de lecture : fichier local `<DATA_DIR>/music/<id>.m4a` → flux direct yt-dlp relayé (Range) → téléchargement en dernier recours (YouTube renvoie souvent 403 sur le flux). `SALON_YT_MODE=auto|stream|download`, `SALON_YTDLP`, `MUSIC_DIR`. Préparer à l'avance : `corepack pnpm --filter @canape/server music:fill [id-thème]`. Dev : `/dev/music` (`SALON_DEV_TOOLS=1`). Usage privé (CGU YouTube).
 
 ## À faire (par priorité)
 1. **Pousser `649acb8`** si l'utilisateur le demande.
@@ -44,4 +44,4 @@ Ordre de lecture : fichier local `<DATA_DIR>/music/<id>.m4a` → flux direct yt-
 - Design system : `apps/web/src/ds/` (règles dans `docs/design-system.md`). Deux dispositions seulement, `phone` (portrait, <768 px) et `wide` (`useLayout()`), une unité `--s` ; le rôle décide du contenu, la disposition de la forme. Paysage téléphone = écran « Tourne ton téléphone ». Contrôle : `corepack pnpm visual:check` (783 écrans, doit rester à 0 échec).
 - Un jeu = `GameModule` pur (`packages/core/src/game.ts`) : `initialState/start/resume/reduce/view/isFinished/scores` ; la `view` ne doit jamais fuiter ce que le rôle n'a pas le droit de voir ; ne pas appeler `ctx.random` deux fois pour un même changement d'état.
 - Enregistrer un jeu : `apps/server/src/server.ts`, dépendances `apps/server|web/package.json`, `GameView.tsx`, `display.tsx` (`GAME_LABELS`, barre d'état), `room-ui.tsx` (HostWizard, WideWizard, contrôles hôte), `PhoneHost.tsx` (tuiles), `i18n.ts`.
-- Captures : Playwright dans le scratchpad de session (`$S/dev.mjs`, `LD_LIBRARY_PATH=$S/root/usr/lib/x86_64-linux-gnu`) ; ils sont dans `/tmp/claude-1000/s/447540243147/scratchpad/` et peuvent avoir disparu ; serveur visuel local `bash scripts/visual/serve.sh --nobuild` après `corepack pnpm --filter @salon/web build`.
+- Captures : Playwright dans le scratchpad de session (`$S/dev.mjs`, `LD_LIBRARY_PATH=$S/root/usr/lib/x86_64-linux-gnu`) ; ils sont dans `/tmp/claude-1000/s/447540243147/scratchpad/` et peuvent avoir disparu ; serveur visuel local `bash scripts/visual/serve.sh --nobuild` après `corepack pnpm --filter @canape/web build`.

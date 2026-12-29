@@ -9,8 +9,8 @@ import { WebSocketServer, type WebSocket } from "ws";
 import {
   clientMessage, RoomError, RoomManager, normalizeCode, randomId,
   type ClientMessage, type Clock, type Effect, type ErrorCode, type GameModule, type ServerMessage,
-} from "@salon/core";
-import { lookupAudioToken, upcomingSources, type AudioSource, type BlindState } from "@salon/game-blindtest";
+} from "@canape/core";
+import { lookupAudioToken, upcomingSources, type AudioSource, type BlindState } from "@canape/game-blindtest";
 import { AudioError, AudioRelay, type AudioRelayOptions } from "./audio.js";
 import { YoutubeLibrary } from "./ytlibrary.js";
 import { prefetchMusic } from "./prefetch.js";

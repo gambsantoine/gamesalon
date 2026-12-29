@@ -1,4 +1,4 @@
-import type { Ctx, Effect, GameEvent, Player } from "@salon/core";
+import type { Ctx, Effect, GameEvent, Player } from "@canape/core";
 import { campOf, STEP_ROLES } from "./camps.js";
 import { parseOptions } from "./compose.js";
 import { roleDef, ROLES, STEP_END } from "./roles/index.js";

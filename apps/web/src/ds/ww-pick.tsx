@@ -1,6 +1,6 @@
 import { useState, type ReactNode } from "react";
-import { roleDef, type Composition, type Pace, type RoleId } from "@salon/game-werewolf";
-import type { PlayerInfo, RoomView } from "@salon/core";
+import { roleDef, type Composition, type Pace, type RoleId } from "@canape/game-werewolf";
+import type { PlayerInfo, RoomView } from "@canape/core";
 import { Avatar } from "../avatar";
 import { Alert, Wizard } from "./form";
 import { CAMP_NAME, PICK_GROUPS, ROLE_DESC, roleCamp, roleName, roleReady } from "../ww/pick-roles";

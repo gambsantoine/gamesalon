@@ -1,5 +1,5 @@
 import { useEffect, useRef, useSyncExternalStore } from "react";
-import type { RoomView } from "@salon/core";
+import type { RoomView } from "@canape/core";
 import { conn, store } from "./net";
 
 /**

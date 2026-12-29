@@ -1,7 +1,7 @@
 # Jeu « Le Grand Vote » (ex « Qui est le plus… ? ») : spec, plan d'intégration et suivi
 
 > Document de travail local. **Mettre à jour la section « Suivi » à chaque étape** : la reprise doit pouvoir se faire depuis ce seul fichier.
-> Identifiant de jeu : `whoismost` (module `packages/games/whoismost`, paquet `@salon/game-whoismost`).
+> Identifiant de jeu : `whoismost` (module `packages/games/whoismost`, paquet `@canape/game-whoismost`).
 
 ## 1. Principe (spec fournie)
 
@@ -40,7 +40,7 @@ Interface `GameModule` (`packages/core/src/game.ts`) : `initialState(config, pla
 
 1. **Nouveau paquet** `packages/games/whoismost/` (copier `packages/games/blindtest/package.json`, exports `.` et `./meta`), + `src/index.ts`, `src/types.ts`, `src/meta.ts`, `src/questions.ts`, tests.
 2. `pnpm-workspace.yaml` : vérifier que `packages/games/*` est déjà couvert ; `corepack pnpm install` pour lier le paquet.
-3. `apps/server/package.json` + `apps/web/package.json` : dépendance `"@salon/game-whoismost": "workspace:*"`.
+3. `apps/server/package.json` + `apps/web/package.json` : dépendance `"@canape/game-whoismost": "workspace:*"`.
 4. `apps/server/src/server.ts` ligne ~14 : ajouter le module à `games: [...]` (cast `as unknown as GameModule`).
 5. `apps/server/src/app.ts` : rien d'obligatoire (les options `host.start` passent telles quelles ; seul `blindtest` est filtré à la ligne ~449). Vérifier que le schéma de `host.start` accepte l'id `whoismost` (chercher la liste blanche des jeux dans `packages/core/src/rooms.ts` / `protocol.ts`).
 6. `apps/web/src/pages/GameView.tsx` : ajouter `if (view.game?.id === "whoismost") return <WhoIsMostView … />`.
@@ -91,7 +91,7 @@ Vue par rôle : **jamais** `votes` ni l'identité des votants ; le joueur voit s
 
 - [x] Spec lue, décisions de conception posées, carte d'intégration écrite (ce document)
 - [x] 1. Questions Kids / Normal / Spicy (JSON `content/questions/*.json`, importées directement : pas de générateur) + test de contenu (dans `whoismost.test.ts`)
-- [x] 2. Module pur `@salon/game-whoismost` + 17 tests (verts)
+- [x] 2. Module pur `@canape/game-whoismost` + 17 tests (verts)
 - [x] 3. Enregistrement serveur (`server.ts`, dépendances ; pas de liste blanche des jeux : `rooms.ts` accepte tout id enregistré)
 - [~] 4. Vue web : `pages/WhoIsMostView.tsx` écrit (téléphone, grand écran, `WhoSetup`, `WhoHostControls`, `whoStatus`), textes `tw` dans `i18n.ts` ; `GameView.tsx`, libellé du jeu, barre d'état et contrôles hôte (`room-ui.tsx` l.584/610) BRANCHÉS ; RESTE sons
 - [ ] 5. (NON FAIT : sans cela le jeu n'est pas lançable depuis l'UI) Assistants de lancement (`room-ui.tsx`, `PhoneHost.tsx`, `display.tsx`, `Room.tsx`)

@@ -1,4 +1,4 @@
-import type { RoleId, WwLogEntry, WwPhase, WwPublic } from "@salon/game-werewolf";
+import type { RoleId, WwLogEntry, WwPhase, WwPublic } from "@canape/game-werewolf";
 import { ww } from "./text";
 
 /** Logique pure de la télé de Loup-Garou (placement, votants, morts de la nuit, sons) : testée dans `tv-logic.test.ts`. */

@@ -1,4 +1,4 @@
-import type { Ctx, GameModule, Player } from "@salon/core";
+import type { Ctx, GameModule, Player } from "@canape/core";
 import { MAX_PLAYERS, MIN_PLAYERS } from "./compose.js";
 import { newState, reduceEvent, timerFor } from "./core.js";
 import type { WwOptions } from "./types.js";

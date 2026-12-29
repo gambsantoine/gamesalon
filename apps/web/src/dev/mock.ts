@@ -1,5 +1,5 @@
-import { THEMES, QUESTION_TEXT_MAX, CHOICE_TEXT_MAX, type Question } from "@salon/game-quiz";
-import type { PlayerInfo, RoomView } from "@salon/core";
+import { THEMES, QUESTION_TEXT_MAX, CHOICE_TEXT_MAX, type Question } from "@canape/game-quiz";
+import type { PlayerInfo, RoomView } from "@canape/core";
 import { AVATARS } from "../avatar";
 import type { QuizViewData } from "../pages/QuizView";
 import type { BlindViewData } from "../pages/BlindTestView";

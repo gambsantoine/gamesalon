@@ -1,5 +1,5 @@
 {
-  "name": "salon-game",
+  "name": "canape-club",
   "private": true,
   "type": "module",
   "packageManager": "pnpm@12.21.0",
@@ -7,8 +7,8 @@
   "scripts": {
     "test": "vitest run",
     "typecheck": "tsc -b --noEmit false || tsc -p tsconfig.json --noEmit",
-    "dev:server": "pnpm --filter @salon/server dev",
-    "dev:web": "pnpm --filter @salon/web dev",
+    "dev:server": "pnpm --filter @canape/server dev",
+    "dev:web": "pnpm --filter @canape/web dev",
     "visual:check": "node scripts/visual/screens-check.mjs"
   },
   "devDependencies": {

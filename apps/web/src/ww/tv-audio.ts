@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import type { WwView } from "@salon/game-werewolf";
+import type { WwView } from "@canape/game-werewolf";
 import { conn } from "../net";
 import { armUnlock, playWwSound, setAmbience, useSoundState } from "../sound";
 import { ambienceOf, snapOfWw, wwCues, type TvSnap } from "./tv-logic";

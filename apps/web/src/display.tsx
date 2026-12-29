@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
-import type { RoomView } from "@salon/core";
-import { THEMES } from "@salon/game-quiz";
+import type { RoomView } from "@canape/core";
+import { THEMES } from "@canape/game-quiz";
 import { hueColor } from "./avatar";
 import { conn, useNet } from "./net";
 import { t, tb, tw } from "./i18n";
@@ -19,7 +19,7 @@ import { WwChoosing } from "./ds/ww-pick";
 import { twp } from "./ww/pick-text";
 import { cornerCount } from "./ds/shell";
 import { FinalRanking, resultRows } from "./ds/results";
-import { BLIND_THEMES } from "@salon/game-blindtest/meta";
+import { BLIND_THEMES } from "@canape/game-blindtest/meta";
 import { blindStatus } from "./pages/BlindTestView";
 import { WhoSetup, whoStatus } from "./pages/WhoIsMostView";
 import { uywStatus } from "./pages/UywView";

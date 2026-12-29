@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import type { Ctx, GameEvent, Player } from "@salon/core";
+import type { Ctx, GameEvent, Player } from "@canape/core";
 import { cleanClue, distribution, norm, undercoverGame as g, type UcState } from "./index.js";
 
 const players = (n: number): Player[] => Array.from({ length: n }, (_, i) => ({ playerId: `p${i}`, pseudo: `P${i}`, avatar: "av:1" }));

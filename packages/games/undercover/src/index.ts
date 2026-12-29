@@ -1,4 +1,4 @@
-import type { Ctx, Effect, GameModule, Player, Role } from "@salon/core";
+import type { Ctx, Effect, GameModule, Player, Role } from "@canape/core";
 import words from "../content/words.json";
 
 export const MIN_PLAYERS = 3;

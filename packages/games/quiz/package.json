@@ -1,12 +1,12 @@
 {
-  "name": "@salon/game-quiz",
+  "name": "@canape/game-quiz",
   "version": "0.0.0",
   "private": true,
   "type": "module",
   "main": "src/index.ts",
   "types": "src/index.ts",
   "dependencies": {
-    "@salon/core": "workspace:*"
+    "@canape/core": "workspace:*"
   },
   "scripts": {
     "gen:themes": "node scripts/gen-themes.mjs"

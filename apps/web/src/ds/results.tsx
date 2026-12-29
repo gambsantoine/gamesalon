@@ -1,5 +1,5 @@
 import { useRef, type ReactNode } from "react";
-import type { RoomView } from "@salon/core";
+import type { RoomView } from "@canape/core";
 import { Avatar } from "../avatar";
 import { t } from "../i18n";
 import { useAutoScroll } from "./useLayout";

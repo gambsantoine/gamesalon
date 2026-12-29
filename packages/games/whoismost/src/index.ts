@@ -1,4 +1,4 @@
-import type { Ctx, Effect, GameModule, Player, Role } from "@salon/core";
+import type { Ctx, Effect, GameModule, Player, Role } from "@canape/core";
 import kids from "../content/questions/kids.json";
 import normal from "../content/questions/normal.json";
 import spicy from "../content/questions/spicy.json";

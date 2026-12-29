@@ -1,5 +1,5 @@
-import type { GameEvent, PlayerInfo, RoomView } from "@salon/core";
-import { ROLES, werewolfGame as g, type RoleId, type WwState, type WwView } from "@salon/game-werewolf";
+import type { GameEvent, PlayerInfo, RoomView } from "@canape/core";
+import { ROLES, werewolfGame as g, type RoleId, type WwState, type WwView } from "@canape/game-werewolf";
 import type { TextMode } from "./mock";
 
 /**
