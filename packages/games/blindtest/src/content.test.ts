@@ -4,6 +4,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { validateTrack } from "./index.js";
 import { GENERATED_THEMES } from "./themes.generated.js";
+import { THEMES } from "./themes.js";
 import { BLIND_THEMES } from "./meta.js";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -17,14 +18,14 @@ describe("thèmes JSON du blind test (content/library)", () => {
     expect(GENERATED_THEMES.map((t) => t.name)).toEqual(fromDisk.map((t) => t.theme));
   });
   it("la liste légère du navigateur est à jour et ne contient aucune réponse", () => {
-    expect(BLIND_THEMES.map((m) => [m.id, m.count])).toEqual(GENERATED_THEMES.map((t) => [t.id, t.tracks.length]));
+    expect(BLIND_THEMES.map((m) => [m.id, m.count])).toEqual(THEMES.map((t) => [t.id, t.tracks.length]));
     const json = JSON.stringify(BLIND_THEMES);
-    for (const t of GENERATED_THEMES) for (const tr of t.tracks) {
+    for (const t of THEMES) for (const tr of t.tracks) {
       expect(json.includes(tr.title), tr.id).toBe(false);
       expect(json.includes("itunes")).toBe(false);
     }
   });
-  for (const t of GENERATED_THEMES) {
+  for (const t of GENERATED_THEMES) { // tes thèmes perso (content/perso) ne sont pas soumis à ces exigences de qualité
     describe(t.id, () => {
       it("identifiant, nom, emoji, teinte", () => {
         expect(t.id).toMatch(/^[a-z0-9-]+$/);

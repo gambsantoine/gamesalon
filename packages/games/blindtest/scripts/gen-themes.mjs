@@ -6,6 +6,8 @@ import { fileURLToPath } from "node:url";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const libDir = join(root, "content", "library");
+// Espace perso (ignoré par git) : content/perso/*.json, même format ; généré à part pour ne jamais finir dans les fichiers versionnés.
+const persoDir = join(root, "content", "perso");
 const CHOICE_MAX = 30;
 const warnings = [];
 
@@ -127,9 +129,10 @@ function fromLibrary(entry, file) {
   return { id, name, emoji: entry.emoji ?? "🎵", hue, ...(entry.categorie ?? entry.category ? { category: entry.categorie ?? entry.category } : {}), tracks };
 }
 
-if (existsSync(libDir)) {
-  for (const f of readdirSync(libDir).filter((x) => x.endsWith(".json")).sort()) {
-    const data = JSON.parse(readFileSync(join(libDir, f), "utf8"));
+function loadDir(dir) {
+  if (!existsSync(dir)) return;
+  for (const f of readdirSync(dir).filter((x) => x.endsWith(".json")).sort()) {
+    const data = JSON.parse(readFileSync(join(dir, f), "utf8"));
     for (const entry of data.themes ?? []) {
       const th = fromLibrary(entry, f);
       if (themes.some((t) => t.id === th.id)) throw new Error(`${f} : le thème « ${th.name} » existe déjà (id ${th.id})`);
@@ -137,6 +140,10 @@ if (existsSync(libDir)) {
     }
   }
 }
+loadDir(libDir);
+const shared = themes.length;
+loadDir(persoDir);
+const perso = themes.splice(shared);
 
 const head = "// Fichier généré par scripts/gen-themes.mjs : ne pas modifier à la main.\n";
 writeFileSync(join(root, "src", "themes.generated.ts"),
@@ -144,5 +151,10 @@ writeFileSync(join(root, "src", "themes.generated.ts"),
 const meta = themes.map(({ id, name, emoji, hue, category, tracks }) => ({ id, name, emoji, hue, ...(category ? { category } : {}), count: tracks.length }));
 writeFileSync(join(root, "src", "themes.meta.generated.ts"),
   `${head}\nexport const THEME_META: { id: string; name: string; emoji: string; hue: number; category?: string; count: number }[] = ${JSON.stringify(meta, null, 2)};\n`);
+// Perso : JSON ignoré par git, lu par le serveur (thèmes complets) et le navigateur (liste sans réponses) ; vides s'il n'y a rien.
+const metaOf = (list) => list.map(({ id, name, emoji, hue, category, tracks }) => ({ id, name, emoji, hue, ...(category ? { category } : {}), count: tracks.length }));
+writeFileSync(join(root, "src", "themes.perso.generated.json"), JSON.stringify(perso));
+writeFileSync(join(root, "src", "themes.meta.perso.generated.json"), JSON.stringify(metaOf(perso)));
+if (perso.length) console.log(`${perso.length} thème(s) perso : ${perso.map((t) => `${t.name} (${t.tracks.length})`).join(", ")}`);
 for (const w of warnings) console.warn(`⚠ ${w}`);
 console.log(`${themes.length} thème(s) généré(s) : ${themes.map((t) => `${t.name} (${t.tracks.length})`).join(", ") || "(aucun)"}`);

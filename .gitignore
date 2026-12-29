@@ -3,3 +3,9 @@ dist
 data
 *.sqlite
 .env
+# Espace perso : playlists et musiques des utilisateurs de l'app
+packages/games/blindtest/content/perso/*
+!packages/games/blindtest/content/perso/LISEZMOI.md
+packages/games/blindtest/src/*.perso.generated.json
+apps/web/public/blindtest/audio/*
+!apps/web/public/blindtest/audio/README.md
