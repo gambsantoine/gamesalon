@@ -11,6 +11,8 @@ const act = (pid: string, id: string, data: object = {}) => (s: WwState) => as(s
 const pick = (pid: string, id: string, ...targets: string[]) => act(pid, id, { targets });
 const me = (s: WwState, pid: string) => pv(s, pid).me!;
 
+const nz = (o: Record<string, number>) => Object.fromEntries(Object.entries(o).filter(([, v]) => v));
+
 describe("Loup-Garou : Loups", () => {
   const WOLVES: RoleId[] = ["wolf", "wolf", "villager", "villager", "villager", "villager", "villager", "villager"];
 
@@ -184,7 +186,7 @@ describe("Loup-Garou : Cupidon et amoureux", () => {
     let s = night(make(CAST), { cupid: pick("p5", "cupid", "p0", "p8") });
     s = toPhase({ ...s, dead: ["p1", "p2", "p3", "p4", "p5", "p6", "p7"] }, "done");
     expect(tv(s).winner).toEqual({ camp: "lovers", players: ["p0", "p8"] });
-    expect(g.scores!(s)).toEqual({ p0: 150, p8: 150 });
+    expect(nz(g.scores!(s))).toEqual({ p0: 150, p8: 150 });
     let t = night(make(CAST), { cupid: pick("p5", "cupid", "p1", "p8") });
     t = toPhase({ ...t, dead: ["p0", "p2", "p3", "p4", "p5", "p6", "p7"] }, "done");
     expect(tv(t).winner!.camp).toBe("village");

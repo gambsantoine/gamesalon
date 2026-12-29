@@ -26,10 +26,11 @@ export const werewolfGame: GameModule<WwOptions, WwState> = {
     if (!s.winner) return out;
     for (const p of s.players) {
       const pts = (s.winner.players.includes(p) ? POINTS_WIN : 0) + (s.dead.includes(p) ? 0 : POINTS_SURVIVOR);
-      if (pts) out[p] = pts;
+      out[p] = pts;
     }
     return out;
   },
+  winners: (s) => (s.winner ? s.players.filter((p) => s.winner!.players.includes(p)) : []),
 };
 
 export * from "./types.js";

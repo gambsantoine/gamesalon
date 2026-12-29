@@ -1,3 +1,4 @@
+import { eveningPoints, type EveningGain } from "./evening.js";
 import type { Ctx, Effect, GameEvent, GameModule, Player, Role } from "./game.js";
 import { generateCode, normalizeCode, randomId } from "./codes.js";
 import type { ChoosingState, ErrorCode, PlayerInfo, RoomMode, RoomPhase, RoomView } from "./protocol.js";
@@ -15,7 +16,7 @@ export const DEFAULT_CAPACITY = 24;
 export interface RoomSnapshot {
   roomId: string; code: string; mode: RoomMode; phase: RoomPhase; locked: boolean; capacity: number;
   hostId: string | null; selectedGame: string | null;
-  players: { playerId: string; pseudo: string; avatar: string; score: number; kicked: boolean }[];
+  players: { playerId: string; pseudo: string; avatar: string; score: number; wins?: number; kicked: boolean }[];
   game?: { id: string; state: unknown };
 }
 
@@ -27,6 +28,7 @@ export class RoomError extends Error {
 
 interface PlayerRec extends Player {
   score: number;
+  wins: number;
   present: boolean;
   lastSeen: number;
   kicked: boolean;
@@ -47,6 +49,8 @@ interface Room {
   /** Éphémère : questions proposées au lobby, par joueur (l'auteur n'est jamais diffusé). */
   suggestions: Map<string, string[]>;
   game?: { module: GameModule; state: unknown };
+  /** Points de soirée de la dernière partie terminée (affichage des résultats ; non persisté). */
+  gains?: Record<string, number>;
   /** Dernière fois qu'au moins une connexion était active. */
   lastConnected: number;
   displays: number;
@@ -132,7 +136,7 @@ export class RoomManager {
     if (room.locked) throw new RoomError("room_locked", "Room verrouillée");
     if (room.players.size >= room.capacity) throw new RoomError("room_full", "Room pleine");
     room.players.set(playerId, {
-      playerId, pseudo: clean, avatar, score: 0, present: true, lastSeen: this.clock.now(), kicked: false,
+      playerId, pseudo: clean, avatar, score: 0, wins: 0, present: true, lastSeen: this.clock.now(), kicked: false,
     });
     this.touch(room);
     return false;
@@ -232,6 +236,7 @@ export class RoomManager {
     if (!old || old.kicked || old.present || !fresh || fromPlayerId === toPlayerId)
       throw new RoomError("forbidden", "Rattachement impossible");
     fresh.score = old.score;
+    fresh.wins = old.wins;
     room.players.delete(fromPlayerId);
     if (room.hostId === fromPlayerId) room.hostId = toPlayerId;
   }
@@ -329,16 +334,25 @@ export class RoomManager {
   }
 
   private closeGame(room: Room): void {
-    if (room.game && room.phase === "playing") this.applyScores(room);
-    room.game = undefined;
+    room.game = undefined; // partie abandonnée : aucun point de soirée
+    room.gains = undefined;
+
+  }
+
+  /** Points de soirée de la partie : seuls les joueurs présents et non exclus comptent. */
+  private eveningOf(room: Room): Record<string, EveningGain> {
+    const g = room.game;
+    if (!g?.module.scores) return {};
+    return eveningPoints(g.module.scores(g.state), (id) => { const p = room.players.get(id); return !!p && p.present && !p.kicked; }, g.module.winners?.(g.state));
   }
 
   private applyScores(room: Room): void {
-    const g = room.game;
-    if (!g?.module.scores) return;
-    for (const [id, pts] of Object.entries(g.module.scores(g.state))) {
-      const p = room.players.get(id);
-      if (p) p.score += pts;
+    const gains = this.eveningOf(room);
+    room.gains = Object.fromEntries(Object.entries(gains).map(([id, g]) => [id, g.points]));
+    for (const [id, gain] of Object.entries(gains)) {
+      const p = room.players.get(id)!;
+      p.score += gain.points;
+      if (gain.win) p.wins++;
     }
   }
 
@@ -350,7 +364,7 @@ export class RoomManager {
     return {
       roomId: r.roomId, code: r.code, mode: r.mode, phase: r.phase, locked: r.locked, capacity: r.capacity,
       hostId: r.hostId, selectedGame: r.selectedGame,
-      players: [...r.players.values()].map(({ playerId, pseudo, avatar, score, kicked }) => ({ playerId, pseudo, avatar, score, kicked })),
+      players: [...r.players.values()].map(({ playerId, pseudo, avatar, score, wins, kicked }) => ({ playerId, pseudo, avatar, score, wins, kicked })),
       game: r.game ? { id: r.game.module.id, state: r.game.state } : undefined,
     };
   }
@@ -375,7 +389,7 @@ export class RoomManager {
       const room: Room = {
         roomId: sn.roomId, code: sn.code, mode: sn.mode, phase: module || !sn.game ? sn.phase : "lobby",
         locked: sn.locked, capacity: sn.capacity, hostId: sn.hostId, selectedGame: sn.selectedGame, choosing: null,
-        players: new Map(sn.players.map((p) => [p.playerId, { ...p, present: false, lastSeen: now }])),
+        players: new Map(sn.players.map((p) => [p.playerId, { ...p, score: p.wins === undefined ? 0 : p.score, wins: p.wins ?? 0, present: false, lastSeen: now }])),
         game: sn.game && module ? { module, state: sn.game.state } : undefined,
         suggestions: new Map(), lastConnected: now, displays: 0,
       };
@@ -442,7 +456,7 @@ export class RoomManager {
     const room = this.get(roomId);
     const players: PlayerInfo[] = [...room.players.values()]
       .filter((p) => this.isPlayer(room, p))
-      .map(({ playerId, pseudo, avatar, score, present }) => ({ playerId, pseudo, avatar, score, present }));
+      .map(({ playerId, pseudo, avatar, score, wins, present }) => ({ playerId, pseudo, avatar, score, wins, present }));
     const effRole: Role = role === "player" && playerId && room.hostId === playerId ? "host" : role;
     return {
       roomId: room.roomId, code: room.code, mode: room.mode, phase: room.phase,
@@ -456,6 +470,7 @@ export class RoomManager {
             // Écran de l'animateur = écran public : il reçoit la projection « display » (jamais plus que la TV).
             view: room.game.module.view(room.game.state, effRole === "host" && !this.hostPlays(room) ? "display" : effRole, playerId),
             scores: room.game.module.scores?.(room.game.state),
+            points: room.phase === "results" ? room.gains : undefined,
           }
         : undefined,
     };

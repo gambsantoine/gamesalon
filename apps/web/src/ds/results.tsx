@@ -5,7 +5,9 @@ import { t } from "../i18n";
 import { useAutoScroll } from "./useLayout";
 import "./results.css";
 
-export interface ResultRowData { id: string; avatar: string; name: string; total: number; gain: number; rights?: string; tag?: string }
+export interface ResultRowData { id: string; avatar: string; name: string; total: number; gain: number; rights?: string; tag?: string; raw?: number; wins?: number }
+/** Détail discret sous le cumul : gain de soirée, points bruts, droits, victoires. */
+const sub = (p: ResultRowData) => [t.gainPts(p.gain), p.raw ? t.rawPts(p.raw) : "", p.rights, p.wins ? `🏆 ${p.wins}` : ""].filter(Boolean).join(" · ");
 const MEDALS = ["#C6FF3D", "#3DDCFF", "#FFB43D"]; // rang 1, 2, 3
 
 /** Classement final : podium du Top 3 puis le reste en liste (défile seule, auto-défilement sur la TV). Même hiérarchie sur tous les écrans. */
@@ -26,7 +28,7 @@ export function FinalRanking({ rows, auto, headline }: { rows: ResultRowData[]; 
             <span className="res-block">
               <b className="ds-display res-rank">{x.rank}</b>
               <b className="ds-display res-total">{x.p.total}</b>
-              <small>+{x.p.gain}{x.p.rights ? ` · ${x.p.rights}` : ""}</small>
+              <small title={x.p.wins ? `${x.p.wins} ${t.winsLabel}` : undefined}>{sub(x.p)}</small>
             </span>
           </li>
         ) : <li key={k} aria-hidden className="res-gap" />)}
@@ -37,7 +39,7 @@ export function FinalRanking({ rows, auto, headline }: { rows: ResultRowData[]; 
             <li key={p.id}>
               <b className="ds-display res-n">{i + 4}</b>
               <Avatar seed={p.avatar} size={44} />
-              <span className="res-name">{p.name}{p.tag && <em className="res-tag">{p.tag}</em>}<small>+{p.gain}{p.rights ? ` · ${p.rights}` : ""}</small></span>
+              <span className="res-name">{p.name}{p.tag && <em className="res-tag">{p.tag}</em>}<small>{sub(p)}</small></span>
               <b className="ds-display res-sum">{p.total}</b>
             </li>
           ))}
@@ -47,9 +49,10 @@ export function FinalRanking({ rows, auto, headline }: { rows: ResultRowData[]; 
   );
 }
 
-/** Lignes triées (points de la partie puis score global) à partir de la vue de la room. */
+/** Lignes triées (points de soirée de la partie, sinon bruts, puis cumul) à partir de la vue de la room. */
 export function resultRows(view: RoomView, rights?: Record<string, number>, total?: number): ResultRowData[] {
-  const local = view.game?.scores ?? {};
-  return [...view.players].sort((a, b) => (local[b.playerId] ?? 0) - (local[a.playerId] ?? 0) || b.score - a.score)
-    .map((p) => ({ id: p.playerId, avatar: p.avatar, name: p.pseudo, total: p.score, gain: local[p.playerId] ?? 0, rights: rights ? `${rights[p.playerId] ?? 0}/${total}` : undefined }));
+  const raw = view.game?.scores ?? {};
+  const pts = view.game?.points ?? raw;
+  return [...view.players].sort((a, b) => (pts[b.playerId] ?? 0) - (pts[a.playerId] ?? 0) || (raw[b.playerId] ?? 0) - (raw[a.playerId] ?? 0) || b.score - a.score)
+    .map((p) => ({ id: p.playerId, avatar: p.avatar, name: p.pseudo, total: p.score, gain: view.game?.points?.[p.playerId] ?? 0, raw: raw[p.playerId], wins: p.wins, rights: rights ? `${rights[p.playerId] ?? 0}/${total}` : undefined }));
 }

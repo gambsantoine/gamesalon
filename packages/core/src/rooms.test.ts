@@ -99,14 +99,14 @@ describe("partie fake et projections (SEC-02)", () => {
     m.dispatch(roomId, "host", "p1", "validate");
     const v = m.view(roomId, "display");
     expect(v.phase).toBe("results");
-    expect(v.players.find((p) => p.playerId === "p2")!.score).toBe(1);
+    expect(v.players.find((p) => p.playerId === "p2")!.score).toBe(10);
   });
   it("changer de jeu ou revenir au lobby garde les scores", () => {
     const { m, roomId } = started();
     m.dispatch(roomId, "player", "p2", "buzz"); m.dispatch(roomId, "host", "p1", "validate");
     m.backToLobby(roomId, "p1");
     expect(m.view(roomId, "display").phase).toBe("lobby");
-    expect(m.view(roomId, "display").players.find((p) => p.playerId === "p2")!.score).toBe(1);
+    expect(m.view(roomId, "display").players.find((p) => p.playerId === "p2")!.score).toBe(10);
   });
   it("refuse une action hors partie", () => {
     const { m, roomId } = setup();
@@ -139,7 +139,7 @@ describe("cycle de la room : choix du jeu, scores local et global", () => {
       expect(m.view(roomId, "display").game!.scores!.p2).toBe(1);
       m.backToLobby(roomId, "p1");
     }
-    expect(m.view(roomId, "display").players.find((p) => p.playerId === "p2")!.score).toBe(2);
+    expect(m.view(roomId, "display").players.find((p) => p.playerId === "p2")!.score).toBe(20);
   });
   it("un nouveau joueur peut rejoindre au retour au lobby avec un score global à zéro", () => {
     const { m, roomId } = setup();
@@ -336,5 +336,43 @@ describe("jeu à écran partagé", () => {
     expect(m.view(roomId, "player", "p1").games).toEqual(["fake", "shared"]);
     m.selectGame(roomId, "p1", "shared");
     m.startGame(roomId, "p1", "shared", undefined);
+  });
+});
+
+describe("points de soirée", () => {
+  const duo = () => {
+    const s = setup();
+    s.m.join(s.roomId, "p1", "Alice", "x"); s.m.join(s.roomId, "p2", "Bob", "x"); s.m.claimHost(s.roomId, "p1");
+    s.m.startGame(s.roomId, "p1", "fake", { rounds: 1 });
+    return s;
+  };
+  const win = (s: ReturnType<typeof setup>) => { s.m.dispatch(s.roomId, "player", "p2", "buzz"); s.m.dispatch(s.roomId, "host", "p1", "validate"); };
+  const me = (s: ReturnType<typeof setup>, id: string) => s.m.view(s.roomId, "display").players.find((p) => p.playerId === id)!;
+
+  it("fin de partie : 1er = 10 (+1 victoire), dernier = 1 ; les points de la partie sont exposés", () => {
+    const s = duo(); win(s);
+    expect([me(s, "p2").score, me(s, "p2").wins, me(s, "p1").score, me(s, "p1").wins]).toEqual([10, 1, 1, 0]);
+    expect(s.m.view(s.roomId, "display").game!.points).toEqual({ p2: 10, p1: 1 });
+  });
+  it("partie abandonnée : aucun point", () => {
+    const s = duo(); s.m.dispatch(s.roomId, "player", "p2", "buzz");
+    s.m.backToLobby(s.roomId, "p1");
+    expect(me(s, "p2").score).toBe(0);
+  });
+  it("un joueur exclu ou absent à la fin ne marque pas et n'est pas classé", () => {
+    const s = duo(); s.m.dispatch(s.roomId, "player", "p2", "buzz");
+    s.m.kick(s.roomId, "p1", "p2"); s.m.dispatch(s.roomId, "host", "p1", "validate");
+    expect(s.m.snapshotRoom(s.roomId)!.players.find((p) => p.playerId === "p2")!.score).toBe(0);
+  });
+  it("snapshot : wins conservé ; ancien snapshot (points bruts, sans wins) remis à zéro", () => {
+    const s = duo(); win(s);
+    const snap = JSON.parse(JSON.stringify(s.m.snapshotRoom(s.roomId)));
+    const m2 = new RoomManager({ now: () => 1_000_000, random: () => 0.42 }); m2.registerGame(fakeGame as never);
+    m2.restore([snap]);
+    expect(m2.view(s.roomId, "display").players.find((p) => p.playerId === "p2")).toMatchObject({ score: 10, wins: 1 });
+    for (const p of snap.players) delete p.wins;
+    const m3 = new RoomManager({ now: () => 1_000_000, random: () => 0.42 }); m3.registerGame(fakeGame as never);
+    m3.restore([snap]);
+    expect(m3.view(s.roomId, "display").players.find((p) => p.playerId === "p2")).toMatchObject({ score: 0, wins: 0 });
   });
 });

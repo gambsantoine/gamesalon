@@ -100,9 +100,10 @@ function makePlayers(r: () => number, n: number, mode: TextMode, bigScores: bool
     playerId: `p${i}`,
     pseudo: mode === "max" && i < 4 ? "M".repeat(15) : trunc(names[(i + Math.floor(r() * 5)) % names.length]!, 15),
     avatar: AVATARS[Math.floor(r() * AVATARS.length)]!.id,
+    wins: 0,
     score: Math.floor((bigScores ? 20000 : 3000) * r() ** 1.5) + (mode === "max" && i === 0 ? 99999 : 0),
     present: r() > 0.1,
-  })).sort((a, b) => b.score - a.score);
+  })).sort((a, b) => b.score - a.score).map((p, i) => ({ ...p, wins: i < 3 ? 3 - i : 0 }));
 }
 
 export interface Mock { view: RoomView; status: string }

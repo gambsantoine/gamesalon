@@ -21,15 +21,23 @@ function useQr(url: string) {
 
 const absent = (p: PlayerInfo) => (p.present ? undefined : <span className="sr-only"> ({t.absent})</span>);
 
+/** Classement de soirée : trié par score, puis victoires, puis pseudo ; inchangé (ordre d'arrivée) tant que personne n'a marqué. */
+function standings(players: PlayerInfo[]): { list: PlayerInfo[]; ranked: boolean } {
+  if (!players.some((p) => p.score > 0)) return { list: players, ranked: false };
+  return { list: [...players].sort((a, b) => b.score - a.score || (b.wins ?? 0) - (a.wins ?? 0) || a.pseudo.localeCompare(b.pseudo, "fr")), ranked: true };
+}
+const pts = (p: PlayerInfo) => `${p.score.toLocaleString("fr-FR")} pts${p.wins > 0 ? ` · 🏆 ${p.wins}` : ""}`;
+
 /** Pastilles joueurs (grand écran) : largeur = contenu de chaque pseudo, la liste défile seule (auto-défilement sur la TV). `onPick` : toucher un joueur (exclusion). */
 export function LobbyPlayers({ players, autoScroll, pickId, onPick }: { players: PlayerInfo[]; autoScroll?: boolean; pickId?: string; onPick?: (p: PlayerInfo) => void }) {
   const ref = useRef<HTMLUListElement>(null);
   useAutoScroll(ref, !!autoScroll, players.length);
   if (players.length === 0) return <p role="status" className="lob-empty ds-t-sub">{t.waitingPlayers}</p>;
+  const { list, ranked } = standings(players);
   return (
     <ul ref={ref} aria-label={t.players} className="ds-players" data-scroll="true">
-      {players.map((p) => {
-        const chip = <PlayerChip avatar={p.avatar} name={p.pseudo} mark={absent(p)} off={!p.present} />;
+      {list.map((p) => {
+        const chip = <PlayerChip avatar={p.avatar} name={p.pseudo} mark={<>{absent(p)}{ranked && <b className="lob-pts">{pts(p)}</b>}</>} off={!p.present} />;
         return (
           <li key={p.playerId} className="pop-in">
             {onPick && p.playerId !== pickId
@@ -45,13 +53,15 @@ export function LobbyPlayers({ players, autoScroll, pickId, onPick }: { players:
 /** Liste de joueurs du téléphone : 2 colonnes, la tuile grandit avec le pseudo, la liste défile. */
 export function PlayerTiles({ players }: { players: PlayerInfo[] }) {
   if (players.length === 0) return <p role="status" className="lob-empty ds-t-sub">{t.waitingPlayers}</p>;
+  const { list, ranked } = standings(players);
   return (
     <div className="lob-scroll">
       <ul aria-label={t.players} className="lob-tiles">
-        {players.map((p) => (
+        {list.map((p) => (
           <li key={p.playerId} className="pop-in" data-off={p.present ? undefined : "true"}>
             <Avatar seed={p.avatar} size={56} />
             <span>{p.pseudo}{absent(p)}</span>
+            {ranked && <b className="lob-pts">{pts(p)}</b>}
           </li>
         ))}
       </ul>

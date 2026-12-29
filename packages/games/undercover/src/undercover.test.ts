@@ -13,6 +13,8 @@ const clueRound = (s: UcState) => { let x = s; for (let i = 0; i < s.order.lengt
 const readyAll = (s: UcState) => s.players.reduce((x, p) => run(x, { playerId: p, name: "ready" }), s);
 const voteAll = (s: UcState, target: (p: string) => string) => s.alive.reduce((x, p) => run(x, { playerId: p, name: "vote", data: { target: target(p) } }), s);
 
+const nz = (o: Record<string, number>) => Object.fromEntries(Object.entries(o).filter(([, v]) => v));
+
 describe("Undercover : règles", () => {
   it("répartition des rôles selon l'effectif", () => {
     for (const [n, uc, wh] of [[3, 1, 0], [5, 1, 0], [6, 1, 1], [8, 1, 1], [9, 2, 1], [12, 2, 1]] as const) {
@@ -67,7 +69,7 @@ describe("Undercover : règles", () => {
     const uc = roleOf(s, "undercover")[0]!;
     s = timer(voteAll(s, (p) => (p === uc ? roleOf(s, "civil")[0]! : uc)));
     expect([s.phase, s.winner, s.finished]).toEqual(["done", "civils", true]);
-    expect(g.scores!(s)).toEqual(Object.fromEntries(roleOf(s, "civil").map((p) => [p, 100])));
+    expect(nz(g.scores!(s))).toEqual(Object.fromEntries(roleOf(s, "civil").map((p) => [p, 100])));
   });
 
   it("les infiltrés gagnent à égalité numérique ; points 150", () => {
@@ -76,7 +78,7 @@ describe("Undercover : règles", () => {
     s = timer(voteAll(s, (p) => (p === civ ? uc : civ)));
     expect(s.eliminated).toBe(civ);
     expect(s.winner).toBe("infiltres");
-    expect(g.scores!(s)).toEqual({ [uc]: 150 });
+    expect(nz(g.scores!(s))).toEqual({ [uc]: 150 });
     expect(other).toBeTruthy();
   });
 
@@ -93,7 +95,7 @@ describe("Undercover : règles", () => {
     const a = toGuess();
     const won = run(a.s, { playerId: a.w, name: "guess", data: { text: a.s.words.civil.toUpperCase() } });
     expect([won.winner, won.finished]).toEqual(["white", true]);
-    expect(g.scores!(won)).toEqual({ [a.w]: 150 });
+    expect(nz(g.scores!(won))).toEqual({ [a.w]: 150 });
     const b = toGuess();
     expect(run(b.s, { playerId: "p-x", name: "guess", data: { text: "x" } })).toBe(b.s); // pas lui
     const lost = run(b.s, { playerId: b.w, name: "guess", data: { text: "zzz" } });

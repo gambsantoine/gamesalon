@@ -45,6 +45,8 @@ export interface GameModule<Config = unknown, State = unknown> {
   /** Projection par rôle : ce que ce rôle a le droit de voir. */
   view(state: State, role: Role, playerId?: string): unknown;
   isFinished(state: State): boolean;
-  /** Points gagnés pendant la partie, ajoutés au score général à la fin. */
+  /** Points bruts de la partie (classement du jeu) ; une entrée par joueur de la partie, 0 compris. */
   scores?(state: State): Record<string, number>;
+  /** Jeux de camps : joueurs gagnants (les autres perdent). Sans lui, le classement des `scores` décide. */
+  winners?(state: State): string[];
 }

@@ -68,7 +68,7 @@ describe("association TV et parcours complet", () => {
     await b.until((m) => m.t === "error" && m.code === "forbidden");
     a.send({ t: "host.cmd", name: "validate" });
     const end = await tv.until((m) => m.t === "view" && m.view.phase === "results");
-    expect(end.view.players.find((p: Msg) => p.pseudo === "Bob").score).toBe(1);
+    expect(end.view.players.find((p: Msg) => p.pseudo === "Bob").score).toBe(10);
   });
 
   it("un code d'association ne sert qu'une fois et un code inconnu est refusé", async () => {

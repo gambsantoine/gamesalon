@@ -64,3 +64,6 @@
 @media (min-width: 768px) { .prof-actions .ds-btn { flex: none; } }
 .kb-open .prof-hide { display: none; }
 @media (min-width: 768px) { .prof-back { padding: 16px; } .prof { width: min(100%, max(660px, calc(680 * var(--s)))); min-height: 0; margin-block: auto; border-radius: max(24px, calc(36 * var(--s))); } .prof-avatars { grid-template-columns: repeat(10, 1fr); } }
+
+/* Mini-classement de soirée : score et victoires sous le pseudo */
+.lob-pts { display: block; color: var(--ds-lime); font-size: max(12px, calc(18 * var(--s))); font-weight: 700; }

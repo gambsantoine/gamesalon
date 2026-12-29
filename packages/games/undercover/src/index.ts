@@ -248,10 +248,11 @@ export const undercoverGame: GameModule<undefined, UcState> = {
     if (!s.winner) return out;
     for (const p of s.players) {
       const r = s.roles[p]!;
-      if (s.winner === "civils" && r === "civil") out[p] = POINTS_CIVIL;
-      else if (s.winner === "infiltres" && r !== "civil") out[p] = POINTS_INFILTRATOR;
-      else if (s.winner === "white" && r === "white") out[p] = POINTS_INFILTRATOR;
+      out[p] = s.winner === "civils" && r === "civil" ? POINTS_CIVIL
+        : s.winner === "infiltres" && r !== "civil" ? POINTS_INFILTRATOR
+        : s.winner === "white" && r === "white" ? POINTS_INFILTRATOR : 0;
     }
     return out;
   },
+  winners: (s) => s.players.filter((p) => s.winner === "civils" ? s.roles[p] === "civil" : s.winner === "infiltres" ? s.roles[p] !== "civil" : s.winner === "white" && s.roles[p] === "white"),
 };

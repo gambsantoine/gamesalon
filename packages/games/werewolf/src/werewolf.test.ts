@@ -6,6 +6,8 @@ import type { WwState } from "./state.js";
 import { NIGHT_STEPS, ROLE_IDS, VARIANT_OF, type NightStep, type RoleId } from "./types.js";
 
 // ── Composition ──────────────────────────────────────────────────────────────
+const nz = (o: Record<string, number>) => Object.fromEntries(Object.entries(o).filter(([, v]) => v));
+
 describe("Loup-Garou : composition", () => {
   it("la composition conseillée est valide de 5 à 20 joueurs", () => {
     for (let n = 5; n <= 20; n++) {
@@ -134,7 +136,7 @@ describe("Loup-Garou : déroulé", () => {
     s = toPhase(s, "done");
     expect(tv(s).winner).toEqual({ camp: "village", players: ["p1", "p2", "p3", "p4", "p5"] });
     expect(g.isFinished(s)).toBe(true);
-    expect(g.scores!(s)).toEqual({ p1: 150, p2: 150, p3: 100, p4: 150, p5: 150 }); // +100 camp, +50 survivant
+    expect(nz(g.scores!(s))).toEqual({ p1: 150, p2: 150, p3: 100, p4: 150, p5: 150 }); // +100 camp, +50 survivant
     expect(tv(s).finalRoles!.p0).toBe("wolf");
   });
 
@@ -144,7 +146,7 @@ describe("Loup-Garou : déroulé", () => {
     s = { ...s, dead: ["p2", "p3", "p4", "p5"] }; // les autres villageois sont tombés
     s = toPhase(s, "done");
     expect(tv(s).winner).toEqual({ camp: "wolves", players: ["p0", "p1"] });
-    expect(g.scores!(s)).toEqual({ p0: 150, p1: 150 });
+    expect(nz(g.scores!(s))).toEqual({ p0: 150, p1: 150 });
   });
 
   it("joueur absent : sans aucune action la nuit passe, personne ne meurt, le vote sans voix n'exécute personne", () => {

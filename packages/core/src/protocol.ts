@@ -89,6 +89,8 @@ export interface PlayerInfo {
   pseudo: string;
   avatar: string;
   score: number;
+  /** Victoires de la soirée (jeux gagnés). */
+  wins: number;
   present: boolean;
 }
 
@@ -109,7 +111,7 @@ export interface RoomView {
   you: { role: "display" | "host" | "player"; playerId?: string };
   games: string[];
   /** `scores` = points de la partie en cours (locaux) ; `players[].score` = score global de la room. */
-  game?: { id: string; view: unknown; scores?: Record<string, number> };
+  game?: { id: string; view: unknown; scores?: Record<string, number>; /** Points de soirée de la partie (convertis, joueurs présents). */ points?: Record<string, number> };
 }
 
 /** Brouillon de l'assistant de l'hôte, recopié à l'écran principal : jeu survolé, thème, recherche en cours et réglages. */
