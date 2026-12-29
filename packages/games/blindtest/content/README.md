@@ -5,7 +5,7 @@ Tous les thèmes sont dans `content/library/*.json`. Un fichier peut contenir pl
 Après toute modification :
 
 ```
-corepack pnpm --filter @salon/game-blindtest gen:themes   # régénère src/themes.generated.ts et src/themes.meta.generated.ts
+corepack pnpm --filter @canape/game-blindtest gen:themes   # régénère src/themes.generated.ts et src/themes.meta.generated.ts
 corepack pnpm exec vitest run                               # valide chaque thème
 ```
 
@@ -60,7 +60,7 @@ Les mauvaises réponses non écrites sont tirées des autres morceaux du thème 
 1. **Bibliothèque locale** : `<DATA_DIR>/music/<identifiant YouTube>.m4a` (ou `.mp3`, `.ogg`, `.opus`, `.webm`) — dossier modifiable avec `MUSIC_DIR`. Lu tel quel, sans réseau.
 2. **Sinon le flux direct** : yt-dlp résout l'adresse du flux audio, le serveur le relaie sans rien écrire (comme `/dev/music`). Pendant un morceau, le serveur prépare déjà les deux suivants. Le binaire est cherché (`SALON_YTDLP`, puis le `PATH`) ou téléchargé dans `<DATA_DIR>/bin`.
 3. **En dernier recours**, si YouTube refuse le flux (403), yt-dlp **télécharge** le morceau dans la bibliothèque, une fois.
-4. Pour tout préparer avant une soirée : `corepack pnpm --filter @salon/server music:fill [id-de-thème…]`.
+4. Pour tout préparer avant une soirée : `corepack pnpm --filter @canape/server music:fill [id-de-thème…]`.
 
 `SALON_YT_MODE` : `auto` (défaut), `stream` ou `download`.
 

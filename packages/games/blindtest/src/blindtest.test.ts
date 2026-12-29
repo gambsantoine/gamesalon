@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import type { Ctx, GameEvent, Player } from "@salon/core";
+import type { Ctx, GameEvent, Player } from "@canape/core";
 import {
   AUDIO_TOKEN_TTL_MS, INTRO_MS, REVEAL_MS, MAX_POINTS, SPEED_PENALTY, SUMMARY_MS, TRACKS_PER_GAME, THEMES,
   blindTestGame as g, lookupAudioToken, upcomingSources, validateTrack,

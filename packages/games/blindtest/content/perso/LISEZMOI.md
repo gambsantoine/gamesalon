@@ -3,7 +3,7 @@
 Crée ici des fichiers `*.json` (même format que `../library/`, voir `../README.md` et `../exemples/exemple-complet.json`), puis :
 
 ```
-corepack pnpm --filter @salon/game-blindtest gen:themes
+corepack pnpm --filter @canape/game-blindtest gen:themes
 ```
 
 Tes thèmes apparaissent après les thèmes de base. Ces fichiers ne sont jamais commités, ni leur version générée.

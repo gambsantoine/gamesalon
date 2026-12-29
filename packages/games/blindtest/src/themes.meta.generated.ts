@@ -2,12 +2,60 @@
 
 export const THEME_META: { id: string; name: string; emoji: string; hue: number; category?: string; count: number }[] = [
   {
+    "id": "annees-2000",
+    "name": "Années 2000",
+    "emoji": "📱",
+    "hue": 205,
+    "category": "Décennies",
+    "count": 64
+  },
+  {
+    "id": "annees-2010",
+    "name": "Années 2010",
+    "emoji": "🎧",
+    "hue": 250,
+    "category": "Décennies",
+    "count": 67
+  },
+  {
+    "id": "annees-2020",
+    "name": "Années 2020",
+    "emoji": "⚡",
+    "hue": 345,
+    "category": "Décennies",
+    "count": 63
+  },
+  {
+    "id": "annees-70",
+    "name": "Années 70",
+    "emoji": "🪩",
+    "hue": 35,
+    "category": "Décennies",
+    "count": 65
+  },
+  {
+    "id": "annees-80",
+    "name": "Années 80",
+    "emoji": "📼",
+    "hue": 315,
+    "category": "Décennies",
+    "count": 67
+  },
+  {
+    "id": "annees-90",
+    "name": "Années 90",
+    "emoji": "💿",
+    "hue": 165,
+    "category": "Décennies",
+    "count": 64
+  },
+  {
     "id": "dessins-animes",
     "name": "Dessins animés",
     "emoji": "🐭",
     "hue": 45,
     "category": "Films & séries",
-    "count": 46
+    "count": 61
   },
   {
     "id": "disney",
@@ -23,15 +71,15 @@ export const THEME_META: { id: string; name: string; emoji: string; hue: number;
     "emoji": "🎬",
     "hue": 4,
     "category": "Films & séries",
-    "count": 85
+    "count": 120
   },
   {
     "id": "jeux-video",
     "name": "Jeux vidéo",
     "emoji": "🎮",
     "hue": 280,
-    "category": "Musique",
-    "count": 112
+    "category": "Jeux vidéo",
+    "count": 226
   },
   {
     "id": "k-pop",
@@ -53,9 +101,9 @@ export const THEME_META: { id: string; name: string; emoji: string; hue: number;
     "id": "pop-internationale",
     "name": "Pop internationale",
     "emoji": "🌍",
-    "hue": 330,
-    "category": "Musique",
-    "count": 46
+    "hue": 320,
+    "category": "Pop",
+    "count": 300
   },
   {
     "id": "series-tv",
@@ -63,7 +111,7 @@ export const THEME_META: { id: string; name: string; emoji: string; hue: number;
     "emoji": "📺",
     "hue": 265,
     "category": "Films & séries",
-    "count": 45
+    "count": 58
   },
   {
     "id": "top-hits-2025",
@@ -87,6 +135,6 @@ export const THEME_META: { id: string; name: string; emoji: string; hue: number;
     "emoji": "🥖",
     "hue": 215,
     "category": "Musique",
-    "count": 47
+    "count": 62
   }
 ];

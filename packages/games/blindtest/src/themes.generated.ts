@@ -3,6 +3,11566 @@ import type { BlindTheme } from "./types.js";
 
 export const GENERATED_THEMES: BlindTheme[] = [
   {
+    "id": "annees-2000",
+    "name": "Années 2000",
+    "emoji": "📱",
+    "hue": 205,
+    "category": "Décennies",
+    "tracks": [
+      {
+        "id": "ann001",
+        "title": "Crazy in Love",
+        "artist": "Beyoncé & Jay-Z",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Stan"
+          },
+          {
+            "text": "Crazy in Love"
+          },
+          {
+            "text": "Gold Digger"
+          },
+          {
+            "text": "Fallin'"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "ViwtNLUqkMY"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann002",
+        "title": "Single Ladies",
+        "artist": "Beyoncé",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Gorillaz"
+          },
+          {
+            "text": "Beyoncé"
+          },
+          {
+            "text": "Leona Lewis"
+          },
+          {
+            "text": "Alicia Keys"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "4m1EFMoRFvY"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann003",
+        "title": "Halo",
+        "artist": "Beyoncé",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Hey There Delilah"
+          },
+          {
+            "text": "Chop Suey!"
+          },
+          {
+            "text": "Numb"
+          },
+          {
+            "text": "Halo"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "bnVUHWCynig"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann004",
+        "title": "Toxic",
+        "artist": "Britney Spears",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Britney Spears"
+          },
+          {
+            "text": "Justin Timberlake"
+          },
+          {
+            "text": "The Killers"
+          },
+          {
+            "text": "Green Day"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "LOZuxwVk7TU"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann005",
+        "title": "Oops!... I Did It Again",
+        "artist": "Britney Spears",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Oops!... I Did It Again"
+          },
+          {
+            "text": "Viva La Vida"
+          },
+          {
+            "text": "Mr. Brightside"
+          },
+          {
+            "text": "Beautiful Day"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "CduA0TULnow"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann006",
+        "title": "Umbrella",
+        "artist": "Rihanna & Jay-Z",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Britney Spears"
+          },
+          {
+            "text": "Plain White T's"
+          },
+          {
+            "text": "Rihanna"
+          },
+          {
+            "text": "Rihanna & Jay-Z"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "5ApuGPBPXMs"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann007",
+        "title": "Don't Stop the Music",
+        "artist": "Rihanna",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Where Is the Love?"
+          },
+          {
+            "text": "Hips Don't Lie"
+          },
+          {
+            "text": "One More Time"
+          },
+          {
+            "text": "Don't Stop the Music"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "C75J03JXz24"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann008",
+        "title": "Poker Face",
+        "artist": "Lady Gaga",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Lady Gaga"
+          },
+          {
+            "text": "The Killers"
+          },
+          {
+            "text": "Avril Lavigne"
+          },
+          {
+            "text": "Plain White T's"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "bESGLojNYSo"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann009",
+        "title": "Bad Romance",
+        "artist": "Lady Gaga",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Bad Romance"
+          },
+          {
+            "text": "Crazy"
+          },
+          {
+            "text": "Toxic"
+          },
+          {
+            "text": "Hot n Cold"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "qrO4YZeyl0I"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann010",
+        "title": "Just Dance",
+        "artist": "Lady Gaga",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Lady Gaga"
+          },
+          {
+            "text": "Nelly"
+          },
+          {
+            "text": "Gnarls Barkley"
+          },
+          {
+            "text": "Leona Lewis"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "ACNwMzZejQQ"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann011",
+        "title": "In the End",
+        "artist": "Linkin Park",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "In the End"
+          },
+          {
+            "text": "Just Dance"
+          },
+          {
+            "text": "Boulevard of Broken Dreams"
+          },
+          {
+            "text": "Single Ladies"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "eVTXPUF4Oz4"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann012",
+        "title": "Numb",
+        "artist": "Linkin Park",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Lady Gaga"
+          },
+          {
+            "text": "Linkin Park"
+          },
+          {
+            "text": "Beyoncé"
+          },
+          {
+            "text": "Black Eyed Peas"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "kXYiU_JCYtU"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann013",
+        "title": "Mr. Brightside",
+        "artist": "The Killers",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Oops!... I Did It Again"
+          },
+          {
+            "text": "Hung Up"
+          },
+          {
+            "text": "Mr. Brightside"
+          },
+          {
+            "text": "Toxic"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "gGdGFtwCNBE"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann014",
+        "title": "Seven Nation Army",
+        "artist": "The White Stripes",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "OutKast"
+          },
+          {
+            "text": "Lady Gaga"
+          },
+          {
+            "text": "The White Stripes"
+          },
+          {
+            "text": "Britney Spears"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "0J2QdDbelmY"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann015",
+        "title": "Hey Ya!",
+        "artist": "OutKast",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Seven Nation Army"
+          },
+          {
+            "text": "No One"
+          },
+          {
+            "text": "Hey Ya!"
+          },
+          {
+            "text": "One More Time"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "PWgvGjAhvIw"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann016",
+        "title": "Lose Yourself",
+        "artist": "Eminem",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "The White Stripes"
+          },
+          {
+            "text": "Eminem"
+          },
+          {
+            "text": "50 Cent"
+          },
+          {
+            "text": "Leona Lewis"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "_Yhyp-_hX2s"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann017",
+        "title": "Without Me",
+        "artist": "Eminem",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "I Kissed a Girl"
+          },
+          {
+            "text": "Without Me"
+          },
+          {
+            "text": "Empire State of Mind"
+          },
+          {
+            "text": "Complicated"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "YVkUvmDQ3HY"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann018",
+        "title": "The Real Slim Shady",
+        "artist": "Eminem",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Eminem"
+          },
+          {
+            "text": "Alicia Keys"
+          },
+          {
+            "text": "System of a Down"
+          },
+          {
+            "text": "Beyoncé & Jay-Z"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "eJO5HU_7_1w"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann019",
+        "title": "Stan",
+        "artist": "Eminem & Dido",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Beautiful Day"
+          },
+          {
+            "text": "Stan"
+          },
+          {
+            "text": "Bleeding Love"
+          },
+          {
+            "text": "Numb"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "gOMhN-hfMtY"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann020",
+        "title": "In Da Club",
+        "artist": "50 Cent",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Coldplay"
+          },
+          {
+            "text": "50 Cent"
+          },
+          {
+            "text": "Katy Perry"
+          },
+          {
+            "text": "Alicia Keys"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "5qm8PH4xAss"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann021",
+        "title": "Yeah!",
+        "artist": "Usher",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Bad Romance"
+          },
+          {
+            "text": "Viva La Vida"
+          },
+          {
+            "text": "Yeah!"
+          },
+          {
+            "text": "Chop Suey!"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "GxBSyx85Kp8"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann022",
+        "title": "Hips Don't Lie",
+        "artist": "Shakira",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Justin Timberlake"
+          },
+          {
+            "text": "Shakira"
+          },
+          {
+            "text": "System of a Down"
+          },
+          {
+            "text": "Jay-Z & Alicia Keys"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "DUT5rEU6pqM"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann023",
+        "title": "Whenever, Wherever",
+        "artist": "Shakira",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Bleeding Love"
+          },
+          {
+            "text": "Numb"
+          },
+          {
+            "text": "Whenever, Wherever"
+          },
+          {
+            "text": "Use Somebody"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "weRHyjj34ZE"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann024",
+        "title": "Hot in Herre",
+        "artist": "Nelly",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Amy Winehouse"
+          },
+          {
+            "text": "Kesha"
+          },
+          {
+            "text": "Fuel"
+          },
+          {
+            "text": "Nelly"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "GeZZr_p6vB8"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann025",
+        "title": "Complicated",
+        "artist": "Avril Lavigne",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Hey Ya!"
+          },
+          {
+            "text": "Boulevard of Broken Dreams"
+          },
+          {
+            "text": "Complicated"
+          },
+          {
+            "text": "Pump It"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "5NPBIwQyPWE"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann026",
+        "title": "Sk8er Boi",
+        "artist": "Avril Lavigne",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Shakira"
+          },
+          {
+            "text": "Avril Lavigne"
+          },
+          {
+            "text": "System of a Down"
+          },
+          {
+            "text": "Black Eyed Peas"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "UYocLBXr7hQ"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann027",
+        "title": "Clocks",
+        "artist": "Coldplay",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Sex on Fire"
+          },
+          {
+            "text": "Chop Suey!"
+          },
+          {
+            "text": "Clocks"
+          },
+          {
+            "text": "Whenever, Wherever"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "d020hcWA_Wg"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann028",
+        "title": "Viva La Vida",
+        "artist": "Coldplay",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Coldplay"
+          },
+          {
+            "text": "Snow Patrol"
+          },
+          {
+            "text": "50 Cent"
+          },
+          {
+            "text": "Lady Gaga"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "dvgZkm1xWPE"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann029",
+        "title": "Fix You",
+        "artist": "Coldplay",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Numb"
+          },
+          {
+            "text": "Fix You"
+          },
+          {
+            "text": "Fallin'"
+          },
+          {
+            "text": "Toxic"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "k4V3Mo61fJM"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann030",
+        "title": "Rehab",
+        "artist": "Amy Winehouse",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Amy Winehouse"
+          },
+          {
+            "text": "Eminem"
+          },
+          {
+            "text": "Nelly"
+          },
+          {
+            "text": "Lady Gaga"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "KUmZp8pR1uc"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann031",
+        "title": "Back to Black",
+        "artist": "Amy Winehouse",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Tik Tok"
+          },
+          {
+            "text": "Boulevard of Broken Dreams"
+          },
+          {
+            "text": "Back to Black"
+          },
+          {
+            "text": "Hot in Herre"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "TJAfLE39ZZ8"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann032",
+        "title": "I Gotta Feeling",
+        "artist": "Black Eyed Peas",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Eminem & Dido"
+          },
+          {
+            "text": "Black Eyed Peas"
+          },
+          {
+            "text": "Leona Lewis"
+          },
+          {
+            "text": "Rihanna & Jay-Z"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "uSD4vsh1zDA"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann033",
+        "title": "Where Is the Love?",
+        "artist": "Black Eyed Peas",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Where Is the Love?"
+          },
+          {
+            "text": "Use Somebody"
+          },
+          {
+            "text": "Hey Ya!"
+          },
+          {
+            "text": "American Idiot"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "WpYeekQkAdc"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann034",
+        "title": "Pump It",
+        "artist": "Black Eyed Peas",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Eminem"
+          },
+          {
+            "text": "Black Eyed Peas"
+          },
+          {
+            "text": "Gnarls Barkley"
+          },
+          {
+            "text": "Alicia Keys"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "ZaI2IlHwmgQ"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann035",
+        "title": "One More Time",
+        "artist": "Daft Punk",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "No One"
+          },
+          {
+            "text": "Seven Nation Army"
+          },
+          {
+            "text": "One More Time"
+          },
+          {
+            "text": "Back to Black"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "FGBhQbmPwH8"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann036",
+        "title": "Harder, Better, Faster, Stronger",
+        "artist": "Daft Punk",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Daft Punk"
+          },
+          {
+            "text": "Katy Perry"
+          },
+          {
+            "text": "Plain White T's"
+          },
+          {
+            "text": "Evanescence"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "gAjR4_CbPpQ"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann037",
+        "title": "SexyBack",
+        "artist": "Justin Timberlake",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Complicated"
+          },
+          {
+            "text": "Crazy in Love"
+          },
+          {
+            "text": "Tik Tok"
+          },
+          {
+            "text": "SexyBack"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "3gOHvDP_vCs"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann038",
+        "title": "Cry Me a River",
+        "artist": "Justin Timberlake",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "U2"
+          },
+          {
+            "text": "Alicia Keys"
+          },
+          {
+            "text": "Madonna"
+          },
+          {
+            "text": "Justin Timberlake"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "DksSPZTZES0"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann039",
+        "title": "I Kissed a Girl",
+        "artist": "Katy Perry",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Cry Me a River"
+          },
+          {
+            "text": "American Idiot"
+          },
+          {
+            "text": "I Kissed a Girl"
+          },
+          {
+            "text": "Fallin'"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "tAp9BKosZXs"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann040",
+        "title": "Hot n Cold",
+        "artist": "Katy Perry",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Katy Perry"
+          },
+          {
+            "text": "Nelly"
+          },
+          {
+            "text": "U2"
+          },
+          {
+            "text": "Gorillaz"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "kTHNpusq654"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann041",
+        "title": "Tik Tok",
+        "artist": "Kesha",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Hey There Delilah"
+          },
+          {
+            "text": "Empire State of Mind"
+          },
+          {
+            "text": "Tik Tok"
+          },
+          {
+            "text": "SexyBack"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "iP6XpLQM2Cs"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann042",
+        "title": "Party in the U.S.A.",
+        "artist": "Miley Cyrus",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Kesha"
+          },
+          {
+            "text": "Madonna"
+          },
+          {
+            "text": "Miley Cyrus"
+          },
+          {
+            "text": "System of a Down"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "M11SvDtPBhA"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann043",
+        "title": "Bring Me to Life",
+        "artist": "Evanescence",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Single Ladies"
+          },
+          {
+            "text": "Bring Me to Life"
+          },
+          {
+            "text": "Hot n Cold"
+          },
+          {
+            "text": "Hemorrhage (In My Hands)"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "3YxaaGgTQYM"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann044",
+        "title": "Boulevard of Broken Dreams",
+        "artist": "Green Day",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Flo Rida & T-Pain"
+          },
+          {
+            "text": "Leona Lewis"
+          },
+          {
+            "text": "Beyoncé & Jay-Z"
+          },
+          {
+            "text": "Green Day"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Soa3gO7tL-c"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann045",
+        "title": "American Idiot",
+        "artist": "Green Day",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "American Idiot"
+          },
+          {
+            "text": "Pump It"
+          },
+          {
+            "text": "One More Time"
+          },
+          {
+            "text": "Fix You"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Ee_uujKuJMI"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann046",
+        "title": "Chop Suey!",
+        "artist": "System of a Down",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Amy Winehouse"
+          },
+          {
+            "text": "Miley Cyrus"
+          },
+          {
+            "text": "Beyoncé"
+          },
+          {
+            "text": "System of a Down"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "CSvFpBOe8eY"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann047",
+        "title": "Feel Good Inc.",
+        "artist": "Gorillaz",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Chasing Cars"
+          },
+          {
+            "text": "Feel Good Inc."
+          },
+          {
+            "text": "In the End"
+          },
+          {
+            "text": "Crazy"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "HyHNuVaZJ-k"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann048",
+        "title": "Clint Eastwood",
+        "artist": "Gorillaz",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Gorillaz"
+          },
+          {
+            "text": "Usher"
+          },
+          {
+            "text": "Kesha"
+          },
+          {
+            "text": "Amy Winehouse"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "1V_xRb0x9aw"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann049",
+        "title": "Chasing Cars",
+        "artist": "Snow Patrol",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Hot n Cold"
+          },
+          {
+            "text": "Chasing Cars"
+          },
+          {
+            "text": "Without Me"
+          },
+          {
+            "text": "Clint Eastwood"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "GemKqzILV4w"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann050",
+        "title": "Use Somebody",
+        "artist": "Kings of Leon",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Linkin Park"
+          },
+          {
+            "text": "OutKast"
+          },
+          {
+            "text": "Kings of Leon"
+          },
+          {
+            "text": "Green Day"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "gnhXHvRoUd0"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann051",
+        "title": "Sex on Fire",
+        "artist": "Kings of Leon",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Bring Me to Life"
+          },
+          {
+            "text": "I Kissed a Girl"
+          },
+          {
+            "text": "Feel Good Inc."
+          },
+          {
+            "text": "Sex on Fire"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "RF0HhrwIwp0"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann052",
+        "title": "Empire State of Mind",
+        "artist": "Jay-Z & Alicia Keys",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Jay-Z & Alicia Keys"
+          },
+          {
+            "text": "Fuel"
+          },
+          {
+            "text": "Linkin Park"
+          },
+          {
+            "text": "Black Eyed Peas"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "vk6014HuxcE"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann053",
+        "title": "No One",
+        "artist": "Alicia Keys",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "No One"
+          },
+          {
+            "text": "SexyBack"
+          },
+          {
+            "text": "Lose Yourself"
+          },
+          {
+            "text": "American Idiot"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "rywUS-ohqeE"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann054",
+        "title": "Fallin'",
+        "artist": "Alicia Keys",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Rihanna"
+          },
+          {
+            "text": "Miley Cyrus"
+          },
+          {
+            "text": "Alicia Keys"
+          },
+          {
+            "text": "Linkin Park"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Urdlvw0SSEc"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann055",
+        "title": "Low",
+        "artist": "Flo Rida & T-Pain",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Low"
+          },
+          {
+            "text": "I Kissed a Girl"
+          },
+          {
+            "text": "Bad Romance"
+          },
+          {
+            "text": "SexyBack"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "UDAaevTq51I"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann056",
+        "title": "Gold Digger",
+        "artist": "Kanye West",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Justin Timberlake"
+          },
+          {
+            "text": "Daft Punk"
+          },
+          {
+            "text": "Eminem & Dido"
+          },
+          {
+            "text": "Kanye West"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "6vwNcNOTVzY"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann057",
+        "title": "Stronger",
+        "artist": "Kanye West",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Pump It"
+          },
+          {
+            "text": "Stronger"
+          },
+          {
+            "text": "Clocks"
+          },
+          {
+            "text": "In the End"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "PsO6ZnUZI0g"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann058",
+        "title": "Hemorrhage (In My Hands)",
+        "artist": "Fuel",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Linkin Park"
+          },
+          {
+            "text": "Rihanna"
+          },
+          {
+            "text": "Fuel"
+          },
+          {
+            "text": "Green Day"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "ZbHfgXJKn1Y"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann059",
+        "title": "Crazy",
+        "artist": "Gnarls Barkley",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Crazy in Love"
+          },
+          {
+            "text": "Crazy"
+          },
+          {
+            "text": "Beautiful Day"
+          },
+          {
+            "text": "One More Time"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "7_TDYn7XrfE"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann060",
+        "title": "Hey There Delilah",
+        "artist": "Plain White T's",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Leona Lewis"
+          },
+          {
+            "text": "Justin Timberlake"
+          },
+          {
+            "text": "Plain White T's"
+          },
+          {
+            "text": "U2"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "h_m-BjrxmgI"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann061",
+        "title": "Hung Up",
+        "artist": "Madonna",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Hung Up"
+          },
+          {
+            "text": "Fix You"
+          },
+          {
+            "text": "Without Me"
+          },
+          {
+            "text": "Low"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "EDwb9jOVRtU"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann062",
+        "title": "Beautiful Day",
+        "artist": "U2",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Gnarls Barkley"
+          },
+          {
+            "text": "U2"
+          },
+          {
+            "text": "Rihanna"
+          },
+          {
+            "text": "Black Eyed Peas"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "co6WMzDOh1o"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann063",
+        "title": "Yellow",
+        "artist": "Coldplay",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Yeah!"
+          },
+          {
+            "text": "Pump It"
+          },
+          {
+            "text": "Chop Suey!"
+          },
+          {
+            "text": "Yellow"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "yKNxeF4KMsY"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann064",
+        "title": "Bleeding Love",
+        "artist": "Leona Lewis",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Jay-Z & Alicia Keys"
+          },
+          {
+            "text": "Leona Lewis"
+          },
+          {
+            "text": "Amy Winehouse"
+          },
+          {
+            "text": "Linkin Park"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Vzo-EL_62fQ"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      }
+    ]
+  },
+  {
+    "id": "annees-2010",
+    "name": "Années 2010",
+    "emoji": "🎧",
+    "hue": 250,
+    "category": "Décennies",
+    "tracks": [
+      {
+        "id": "ann001",
+        "title": "Uptown Funk",
+        "artist": "Mark Ronson & Bruno Mars",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Wrecking Ball"
+          },
+          {
+            "text": "Uptown Funk"
+          },
+          {
+            "text": "thank u, next"
+          },
+          {
+            "text": "We Found Love"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "OPf0YbXqDm0"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann002",
+        "title": "Just the Way You Are",
+        "artist": "Bruno Mars",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Drake"
+          },
+          {
+            "text": "Justin Timberlake"
+          },
+          {
+            "text": "Taylor Swift"
+          },
+          {
+            "text": "Bruno Mars"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "LjhCEhWiKXk"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann003",
+        "title": "24K Magic",
+        "artist": "Bruno Mars",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Moves Like Jagger"
+          },
+          {
+            "text": "Rockabye"
+          },
+          {
+            "text": "Rolling in the Deep"
+          },
+          {
+            "text": "24K Magic"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "r7-A9NqUjRI"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann004",
+        "title": "Shape of You",
+        "artist": "Ed Sheeran",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Katy Perry"
+          },
+          {
+            "text": "Ed Sheeran"
+          },
+          {
+            "text": "Mark Ronson & Bruno Mars"
+          },
+          {
+            "text": "Drake"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "JGwWNGJdvx8"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann005",
+        "title": "Thinking Out Loud",
+        "artist": "Ed Sheeran",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "We Found Love"
+          },
+          {
+            "text": "Stressed Out"
+          },
+          {
+            "text": "Havana"
+          },
+          {
+            "text": "Thinking Out Loud"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "lp-EO5I60KA"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann006",
+        "title": "Perfect",
+        "artist": "Ed Sheeran",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Ed Sheeran"
+          },
+          {
+            "text": "Daft Punk"
+          },
+          {
+            "text": "Adele"
+          },
+          {
+            "text": "Sia"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "CWG-GDfejmY"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann007",
+        "title": "Rolling in the Deep",
+        "artist": "Adele",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Rolling in the Deep"
+          },
+          {
+            "text": "Take Me to Church"
+          },
+          {
+            "text": "Levels"
+          },
+          {
+            "text": "One Dance"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "rYEDA3JcQqw"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann008",
+        "title": "Someone Like You",
+        "artist": "Adele",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Ed Sheeran"
+          },
+          {
+            "text": "Adele"
+          },
+          {
+            "text": "The Chainsmokers & Halsey"
+          },
+          {
+            "text": "Major Lazer & DJ Snake"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "22c3_LoIfZQ"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann009",
+        "title": "Hello",
+        "artist": "Adele",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Hello"
+          },
+          {
+            "text": "Dark Horse"
+          },
+          {
+            "text": "Uptown Funk"
+          },
+          {
+            "text": "Happy"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "YQHsXMglC9A"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann010",
+        "title": "Despacito",
+        "artist": "Luis Fonsi & Daddy Yankee",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Maroon 5"
+          },
+          {
+            "text": "Lewis Capaldi"
+          },
+          {
+            "text": "Luis Fonsi & Daddy Yankee"
+          },
+          {
+            "text": "Mark Ronson & Bruno Mars"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "kJQP7kiw5Fk"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann011",
+        "title": "Happy",
+        "artist": "Pharrell Williams",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Shape of You"
+          },
+          {
+            "text": "Wrecking Ball"
+          },
+          {
+            "text": "Happy"
+          },
+          {
+            "text": "Stressed Out"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "ZbZSe6N_BXs"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann012",
+        "title": "Get Lucky",
+        "artist": "Daft Punk",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Daft Punk"
+          },
+          {
+            "text": "Lorde"
+          },
+          {
+            "text": "Rihanna"
+          },
+          {
+            "text": "Ariana Grande"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "5NV6Rdv1a3I"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann013",
+        "title": "Wake Me Up",
+        "artist": "Avicii",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Starboy"
+          },
+          {
+            "text": "Wake Me Up"
+          },
+          {
+            "text": "Sorry"
+          },
+          {
+            "text": "Old Town Road"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "fE96CxPls5A"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann014",
+        "title": "Levels",
+        "artist": "Avicii",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Lady Gaga & Bradley Cooper"
+          },
+          {
+            "text": "The Weeknd & Daft Punk"
+          },
+          {
+            "text": "Avicii"
+          },
+          {
+            "text": "Daft Punk"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "_ovdm2yX4MA"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann015",
+        "title": "Titanium",
+        "artist": "David Guetta & Sia",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Radioactive"
+          },
+          {
+            "text": "Titanium"
+          },
+          {
+            "text": "Blank Space"
+          },
+          {
+            "text": "Locked Out of Heaven"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "JRfuAukYTKg"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann016",
+        "title": "Chandelier",
+        "artist": "Sia",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "The Chainsmokers & Halsey"
+          },
+          {
+            "text": "PSY"
+          },
+          {
+            "text": "Sia"
+          },
+          {
+            "text": "Rihanna & Calvin Harris"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "bZ0ZMLQSAWU"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann017",
+        "title": "Cheap Thrills",
+        "artist": "Sia",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Titanium"
+          },
+          {
+            "text": "Starboy"
+          },
+          {
+            "text": "24K Magic"
+          },
+          {
+            "text": "Cheap Thrills"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "nYh-n7EOtMA"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann018",
+        "title": "We Found Love",
+        "artist": "Rihanna & Calvin Harris",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Rihanna & Calvin Harris"
+          },
+          {
+            "text": "Tones and I"
+          },
+          {
+            "text": "Hozier"
+          },
+          {
+            "text": "Lewis Capaldi"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "tg00YEETFzg"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann019",
+        "title": "Diamonds",
+        "artist": "Rihanna",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Just the Way You Are"
+          },
+          {
+            "text": "Stressed Out"
+          },
+          {
+            "text": "Uptown Funk"
+          },
+          {
+            "text": "Diamonds"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "kOGBIbqXwYE"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann020",
+        "title": "Call Me Maybe",
+        "artist": "Carly Rae Jepsen",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Post Malone"
+          },
+          {
+            "text": "Carly Rae Jepsen"
+          },
+          {
+            "text": "Mark Ronson & Bruno Mars"
+          },
+          {
+            "text": "The Weeknd & Daft Punk"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "fWNaR-rxAic"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann021",
+        "title": "Shake It Off",
+        "artist": "Taylor Swift",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Havana"
+          },
+          {
+            "text": "Shake It Off"
+          },
+          {
+            "text": "Don't Start Now"
+          },
+          {
+            "text": "We Found Love"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "nfWlot6h_JM"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann022",
+        "title": "Blank Space",
+        "artist": "Taylor Swift",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Taylor Swift"
+          },
+          {
+            "text": "The Weeknd"
+          },
+          {
+            "text": "Drake"
+          },
+          {
+            "text": "Rihanna & Calvin Harris"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "e-ORhEE9VVg"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann023",
+        "title": "Roar",
+        "artist": "Katy Perry",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Roar"
+          },
+          {
+            "text": "Dance Monkey"
+          },
+          {
+            "text": "Moves Like Jagger"
+          },
+          {
+            "text": "Get Lucky"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "zoJAcgmOS4Q"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann024",
+        "title": "Firework",
+        "artist": "Katy Perry",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Post Malone & Swae Lee"
+          },
+          {
+            "text": "Katy Perry"
+          },
+          {
+            "text": "David Guetta & Sia"
+          },
+          {
+            "text": "Daft Punk"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "QGJuMBdaqIw"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann025",
+        "title": "Dark Horse",
+        "artist": "Katy Perry",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "We Found Love"
+          },
+          {
+            "text": "Wake Me Up"
+          },
+          {
+            "text": "Firework"
+          },
+          {
+            "text": "Dark Horse"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "0KSOMA3QBU0"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann026",
+        "title": "Royals",
+        "artist": "Lorde",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "The Chainsmokers"
+          },
+          {
+            "text": "Lorde"
+          },
+          {
+            "text": "Hozier"
+          },
+          {
+            "text": "Ed Sheeran"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "nlcIKh6sBtc"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann027",
+        "title": "Take Me to Church",
+        "artist": "Hozier",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "bad guy"
+          },
+          {
+            "text": "Someone You Loved"
+          },
+          {
+            "text": "Levels"
+          },
+          {
+            "text": "Take Me to Church"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "MYSVMgRr6pw"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann028",
+        "title": "Counting Stars",
+        "artist": "OneRepublic",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Avicii"
+          },
+          {
+            "text": "Ariana Grande"
+          },
+          {
+            "text": "OneRepublic"
+          },
+          {
+            "text": "Post Malone"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "l6XRz-P1buM"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann029",
+        "title": "Radioactive",
+        "artist": "Imagine Dragons",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Diamonds"
+          },
+          {
+            "text": "Stressed Out"
+          },
+          {
+            "text": "Shape of You"
+          },
+          {
+            "text": "Radioactive"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "ktvTqknDobU"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann030",
+        "title": "Believer",
+        "artist": "Imagine Dragons",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Ed Sheeran"
+          },
+          {
+            "text": "David Guetta & Sia"
+          },
+          {
+            "text": "Lewis Capaldi"
+          },
+          {
+            "text": "Imagine Dragons"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "IhP3J0j9JmY"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann031",
+        "title": "Thunder",
+        "artist": "Imagine Dragons",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Blank Space"
+          },
+          {
+            "text": "Thunder"
+          },
+          {
+            "text": "Can't Feel My Face"
+          },
+          {
+            "text": "thank u, next"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "4AqjqOqNrjw"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann032",
+        "title": "Stressed Out",
+        "artist": "Twenty One Pilots",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Ed Sheeran"
+          },
+          {
+            "text": "Twenty One Pilots"
+          },
+          {
+            "text": "David Guetta & Sia"
+          },
+          {
+            "text": "Katy Perry"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Gc4sY98Jn9I"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann033",
+        "title": "Heathens",
+        "artist": "Twenty One Pilots",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Circles"
+          },
+          {
+            "text": "Despacito"
+          },
+          {
+            "text": "Old Town Road"
+          },
+          {
+            "text": "Heathens"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "UprcpdwuwCg"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann034",
+        "title": "Can't Feel My Face",
+        "artist": "The Weeknd",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Ed Sheeran"
+          },
+          {
+            "text": "Justin Timberlake"
+          },
+          {
+            "text": "The Weeknd"
+          },
+          {
+            "text": "Luis Fonsi & Daddy Yankee"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "KEI4qSrkPAs"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann035",
+        "title": "Starboy",
+        "artist": "The Weeknd & Daft Punk",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Starboy"
+          },
+          {
+            "text": "Thunder"
+          },
+          {
+            "text": "Sorry"
+          },
+          {
+            "text": "Can't Stop the Feeling!"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "34Na4j8AVgA"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann036",
+        "title": "The Hills",
+        "artist": "The Weeknd",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "The Weeknd"
+          },
+          {
+            "text": "The Chainsmokers & Halsey"
+          },
+          {
+            "text": "Maroon 5"
+          },
+          {
+            "text": "The Chainsmokers"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "yzTuBuRdAyA"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann037",
+        "title": "One Dance",
+        "artist": "Drake",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Havana"
+          },
+          {
+            "text": "Happy"
+          },
+          {
+            "text": "One Dance"
+          },
+          {
+            "text": "Don't Let Me Down"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "FOqKN-ouAUE"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann038",
+        "title": "God's Plan",
+        "artist": "Drake",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "The Weeknd & Daft Punk"
+          },
+          {
+            "text": "Dua Lipa"
+          },
+          {
+            "text": "Adele"
+          },
+          {
+            "text": "Drake"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "xpVfcZ0ZcFM"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann039",
+        "title": "Hotline Bling",
+        "artist": "Drake",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Don't Start Now"
+          },
+          {
+            "text": "24K Magic"
+          },
+          {
+            "text": "Hotline Bling"
+          },
+          {
+            "text": "Faded"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "uxpDa-c-4Mc"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann040",
+        "title": "Havana",
+        "artist": "Camila Cabello",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Drake"
+          },
+          {
+            "text": "Luis Fonsi & Daddy Yankee"
+          },
+          {
+            "text": "Camila Cabello"
+          },
+          {
+            "text": "Lil Nas X"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "HCjNJDNzw8Y"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann041",
+        "title": "Señorita",
+        "artist": "Shawn Mendes & Camila Cabello",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Señorita"
+          },
+          {
+            "text": "Roar"
+          },
+          {
+            "text": "Perfect"
+          },
+          {
+            "text": "bad guy"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Pkh8UtuejGw"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann042",
+        "title": "Old Town Road",
+        "artist": "Lil Nas X",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Lil Nas X"
+          },
+          {
+            "text": "Justin Timberlake"
+          },
+          {
+            "text": "Camila Cabello"
+          },
+          {
+            "text": "Tones and I"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "r7qovpFAGrQ"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann043",
+        "title": "bad guy",
+        "artist": "Billie Eilish",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Roar"
+          },
+          {
+            "text": "One Dance"
+          },
+          {
+            "text": "bad guy"
+          },
+          {
+            "text": "Thinking Out Loud"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "YD4utuFiexw"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann044",
+        "title": "Sorry",
+        "artist": "Justin Bieber",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Justin Bieber"
+          },
+          {
+            "text": "Carly Rae Jepsen"
+          },
+          {
+            "text": "Bruno Mars"
+          },
+          {
+            "text": "Lady Gaga & Bradley Cooper"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "fRh_vgS2dFE"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann045",
+        "title": "Love Yourself",
+        "artist": "Justin Bieber",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Love Yourself"
+          },
+          {
+            "text": "Take Me to Church"
+          },
+          {
+            "text": "Locked Out of Heaven"
+          },
+          {
+            "text": "Radioactive"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "WJUe3mr2gNM"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann046",
+        "title": "What Do You Mean?",
+        "artist": "Justin Bieber",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Adele"
+          },
+          {
+            "text": "Pharrell Williams"
+          },
+          {
+            "text": "Post Malone & Swae Lee"
+          },
+          {
+            "text": "Justin Bieber"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "DK_0jXPuIr0"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann047",
+        "title": "Wrecking Ball",
+        "artist": "Miley Cyrus",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Shallow"
+          },
+          {
+            "text": "Radioactive"
+          },
+          {
+            "text": "Wrecking Ball"
+          },
+          {
+            "text": "Thinking Out Loud"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "My2FRPA3Gf8"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann048",
+        "title": "Shallow",
+        "artist": "Lady Gaga & Bradley Cooper",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Carly Rae Jepsen"
+          },
+          {
+            "text": "The Weeknd & Daft Punk"
+          },
+          {
+            "text": "The Chainsmokers & Halsey"
+          },
+          {
+            "text": "Lady Gaga & Bradley Cooper"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "bo_efYhYU2A"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann049",
+        "title": "Can't Stop the Feeling!",
+        "artist": "Justin Timberlake",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Can't Stop the Feeling!"
+          },
+          {
+            "text": "Havana"
+          },
+          {
+            "text": "Royals"
+          },
+          {
+            "text": "Locked Out of Heaven"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "ru0K8uYEZWw"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann050",
+        "title": "Closer",
+        "artist": "The Chainsmokers & Halsey",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Daft Punk"
+          },
+          {
+            "text": "The Weeknd"
+          },
+          {
+            "text": "The Chainsmokers & Halsey"
+          },
+          {
+            "text": "Justin Timberlake"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "0zGcUoRlhmw"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann051",
+        "title": "Don't Let Me Down",
+        "artist": "The Chainsmokers",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Don't Let Me Down"
+          },
+          {
+            "text": "Faded"
+          },
+          {
+            "text": "Shallow"
+          },
+          {
+            "text": "Levels"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Io0fBr1XBUA"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann052",
+        "title": "Lean On",
+        "artist": "Major Lazer & DJ Snake",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Major Lazer & DJ Snake"
+          },
+          {
+            "text": "Taylor Swift"
+          },
+          {
+            "text": "Twenty One Pilots"
+          },
+          {
+            "text": "Lil Nas X"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "YqeW9_5kURI"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann053",
+        "title": "Faded",
+        "artist": "Alan Walker",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Just the Way You Are"
+          },
+          {
+            "text": "Faded"
+          },
+          {
+            "text": "Sunflower"
+          },
+          {
+            "text": "Firework"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "60ItHLz5WEA"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann054",
+        "title": "Rockabye",
+        "artist": "Clean Bandit",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Avicii"
+          },
+          {
+            "text": "Ed Sheeran"
+          },
+          {
+            "text": "The Chainsmokers"
+          },
+          {
+            "text": "Clean Bandit"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "papuvlVeZg8"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann055",
+        "title": "Sunflower",
+        "artist": "Post Malone & Swae Lee",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Sunflower"
+          },
+          {
+            "text": "Thunder"
+          },
+          {
+            "text": "thank u, next"
+          },
+          {
+            "text": "Get Lucky"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "ApXoWvfEYVU"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann056",
+        "title": "Circles",
+        "artist": "Post Malone",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Post Malone"
+          },
+          {
+            "text": "Taylor Swift"
+          },
+          {
+            "text": "Avicii"
+          },
+          {
+            "text": "Hozier"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "wXhTHyIgQ_U"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann057",
+        "title": "7 rings",
+        "artist": "Ariana Grande",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "7 rings"
+          },
+          {
+            "text": "Radioactive"
+          },
+          {
+            "text": "Don't Let Me Down"
+          },
+          {
+            "text": "Love Yourself"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "XZ868t23Pb4"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann058",
+        "title": "thank u, next",
+        "artist": "Ariana Grande",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Post Malone"
+          },
+          {
+            "text": "Hozier"
+          },
+          {
+            "text": "OneRepublic"
+          },
+          {
+            "text": "Ariana Grande"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "gl1aHhXnN1k"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann059",
+        "title": "New Rules",
+        "artist": "Dua Lipa",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Cheap Thrills"
+          },
+          {
+            "text": "New Rules"
+          },
+          {
+            "text": "Heathens"
+          },
+          {
+            "text": "Don't Start Now"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "k2qgadSvNyU"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann060",
+        "title": "Gangnam Style",
+        "artist": "PSY",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Rihanna & Calvin Harris"
+          },
+          {
+            "text": "Lorde"
+          },
+          {
+            "text": "PSY"
+          },
+          {
+            "text": "Sia"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "9bZkp7q19f0"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann061",
+        "title": "Dance Monkey",
+        "artist": "Tones and I",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Dance Monkey"
+          },
+          {
+            "text": "God's Plan"
+          },
+          {
+            "text": "Old Town Road"
+          },
+          {
+            "text": "Shake It Off"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "q0hyYWKXF0Q"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann062",
+        "title": "Don't Start Now",
+        "artist": "Dua Lipa",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Gotye"
+          },
+          {
+            "text": "Dua Lipa"
+          },
+          {
+            "text": "Shawn Mendes & Camila Cabello"
+          },
+          {
+            "text": "Drake"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "oygrmJFKYZY"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann063",
+        "title": "Somebody That I Used to Know",
+        "artist": "Gotye",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Starboy"
+          },
+          {
+            "text": "Take Me to Church"
+          },
+          {
+            "text": "Somebody That I Used to Know"
+          },
+          {
+            "text": "One Dance"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "8UVNT4wvIGY"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann064",
+        "title": "Moves Like Jagger",
+        "artist": "Maroon 5",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Maroon 5"
+          },
+          {
+            "text": "The Chainsmokers"
+          },
+          {
+            "text": "Justin Bieber"
+          },
+          {
+            "text": "Carly Rae Jepsen"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "suRsxpoAc5w"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann065",
+        "title": "Locked Out of Heaven",
+        "artist": "Bruno Mars",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Sunflower"
+          },
+          {
+            "text": "Locked Out of Heaven"
+          },
+          {
+            "text": "Rolling in the Deep"
+          },
+          {
+            "text": "Sorry"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "e-fA-gBCkj0"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann066",
+        "title": "Sugar",
+        "artist": "Maroon 5",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Drake"
+          },
+          {
+            "text": "Maroon 5"
+          },
+          {
+            "text": "Imagine Dragons"
+          },
+          {
+            "text": "Twenty One Pilots"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "09R8_2nJtjg"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann067",
+        "title": "Someone You Loved",
+        "artist": "Lewis Capaldi",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Can't Feel My Face"
+          },
+          {
+            "text": "Faded"
+          },
+          {
+            "text": "The Hills"
+          },
+          {
+            "text": "Someone You Loved"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "xrcMgO2fgpA"
+        },
+        "start": 15
+      }
+    ]
+  },
+  {
+    "id": "annees-2020",
+    "name": "Années 2020",
+    "emoji": "⚡",
+    "hue": 345,
+    "category": "Décennies",
+    "tracks": [
+      {
+        "id": "ann001",
+        "title": "Blinding Lights",
+        "artist": "The Weeknd",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Water"
+          },
+          {
+            "text": "Blinding Lights"
+          },
+          {
+            "text": "Manchild"
+          },
+          {
+            "text": "Happier Than Ever"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "fHI8X4OXluQ"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann002",
+        "title": "Save Your Tears",
+        "artist": "The Weeknd",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "The Weeknd"
+          },
+          {
+            "text": "Tate McRae"
+          },
+          {
+            "text": "Taylor Swift"
+          },
+          {
+            "text": "Lil Nas X & Jack Harlow"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "u6lihZAcy4s"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann003",
+        "title": "Levitating",
+        "artist": "Dua Lipa",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "luther"
+          },
+          {
+            "text": "Levitating"
+          },
+          {
+            "text": "STAY"
+          },
+          {
+            "text": "Manchild"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "N000qglmmY0"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann004",
+        "title": "Physical",
+        "artist": "Dua Lipa",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Rema & Selena Gomez"
+          },
+          {
+            "text": "Chappell Roan"
+          },
+          {
+            "text": "Dua Lipa"
+          },
+          {
+            "text": "BLACKPINK"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Yegn0dZ-BfY"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann005",
+        "title": "Houdini",
+        "artist": "Dua Lipa",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Anxiety"
+          },
+          {
+            "text": "Watermelon Sugar"
+          },
+          {
+            "text": "Houdini"
+          },
+          {
+            "text": "Break My Soul"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "l8QHA_Nbyho"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann006",
+        "title": "As It Was",
+        "artist": "Harry Styles",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Doechii"
+          },
+          {
+            "text": "The Weeknd"
+          },
+          {
+            "text": "Harry Styles"
+          },
+          {
+            "text": "David Guetta & Bebe Rexha"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "H5v3kku4y6Q"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann007",
+        "title": "Watermelon Sugar",
+        "artist": "Harry Styles",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Blinding Lights"
+          },
+          {
+            "text": "Seven"
+          },
+          {
+            "text": "Watermelon Sugar"
+          },
+          {
+            "text": "As It Was"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "7-x3uD5z1bQ"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann008",
+        "title": "Flowers",
+        "artist": "Miley Cyrus",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Miley Cyrus"
+          },
+          {
+            "text": "Hozier"
+          },
+          {
+            "text": "Shaboozey"
+          },
+          {
+            "text": "SZA"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "G7KNmW9a75Y"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann009",
+        "title": "drivers license",
+        "artist": "Olivia Rodrigo",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "drivers license"
+          },
+          {
+            "text": "Espresso"
+          },
+          {
+            "text": "Houdini"
+          },
+          {
+            "text": "Break My Soul"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "ZmDBbnmKpqQ"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann010",
+        "title": "good 4 u",
+        "artist": "Olivia Rodrigo",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Lil Nas X & Jack Harlow"
+          },
+          {
+            "text": "Lady Gaga & Bruno Mars"
+          },
+          {
+            "text": "Lil Nas X"
+          },
+          {
+            "text": "Olivia Rodrigo"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "aeDdS9aIpck"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann011",
+        "title": "vampire",
+        "artist": "Olivia Rodrigo",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Easy On Me"
+          },
+          {
+            "text": "vampire"
+          },
+          {
+            "text": "Too Sweet"
+          },
+          {
+            "text": "Espresso"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "RXdABv5O4qc"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann012",
+        "title": "Cruel Summer",
+        "artist": "Taylor Swift",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Harry Styles"
+          },
+          {
+            "text": "Taylor Swift"
+          },
+          {
+            "text": "Lady Gaga & Bruno Mars"
+          },
+          {
+            "text": "Lil Nas X & Jack Harlow"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "aC9HkZW2hZk"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann013",
+        "title": "Anti-Hero",
+        "artist": "Taylor Swift",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Anti-Hero"
+          },
+          {
+            "text": "Manchild"
+          },
+          {
+            "text": "As It Was"
+          },
+          {
+            "text": "Kill Bill"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "b1kbLwvqugk"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann014",
+        "title": "Fortnight",
+        "artist": "Taylor Swift & Post Malone",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Taylor Swift & Post Malone"
+          },
+          {
+            "text": "Encanto"
+          },
+          {
+            "text": "Kendrick Lamar"
+          },
+          {
+            "text": "Lil Nas X"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "q3zqJs7JUCQ"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann015",
+        "title": "STAY",
+        "artist": "The Kid LAROI & Justin Bieber",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Manchild"
+          },
+          {
+            "text": "Unholy"
+          },
+          {
+            "text": "STAY"
+          },
+          {
+            "text": "Fortnight"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "rkYlZnIbe2E"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann016",
+        "title": "Peaches",
+        "artist": "Justin Bieber",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Justin Bieber"
+          },
+          {
+            "text": "Miley Cyrus"
+          },
+          {
+            "text": "David Guetta & Bebe Rexha"
+          },
+          {
+            "text": "Doja Cat & SZA"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "tQ0yjYUFKAE"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann017",
+        "title": "Heat Waves",
+        "artist": "Glass Animals",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Blinding Lights"
+          },
+          {
+            "text": "STAY"
+          },
+          {
+            "text": "Break My Soul"
+          },
+          {
+            "text": "Heat Waves"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "mRD0-GxqHVo"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann018",
+        "title": "Bad Habits",
+        "artist": "Ed Sheeran",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "The Kid LAROI & Justin Bieber"
+          },
+          {
+            "text": "Ed Sheeran"
+          },
+          {
+            "text": "BLACKPINK"
+          },
+          {
+            "text": "Lil Nas X"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "orJSJGHjBLI"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann019",
+        "title": "Shivers",
+        "artist": "Ed Sheeran",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Shivers"
+          },
+          {
+            "text": "Ordinary"
+          },
+          {
+            "text": "Pink Pony Club"
+          },
+          {
+            "text": "Golden"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "TQGkZ5oGmuw"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann020",
+        "title": "Kill Bill",
+        "artist": "SZA",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Harry Styles"
+          },
+          {
+            "text": "SZA"
+          },
+          {
+            "text": "BLACKPINK"
+          },
+          {
+            "text": "Metro Boomin & The Weeknd"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "AdEKgwUqPKI"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann021",
+        "title": "Snooze",
+        "artist": "SZA",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Houdini"
+          },
+          {
+            "text": "good 4 u"
+          },
+          {
+            "text": "Snooze"
+          },
+          {
+            "text": "Anti-Hero"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "LDY_XyxBu8A"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann022",
+        "title": "Creepin'",
+        "artist": "Metro Boomin & The Weeknd",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Beyoncé"
+          },
+          {
+            "text": "Metro Boomin & The Weeknd"
+          },
+          {
+            "text": "Lil Nas X & Jack Harlow"
+          },
+          {
+            "text": "Doechii"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "61ymOWwOwuk"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann023",
+        "title": "Calm Down",
+        "artist": "Rema & Selena Gomez",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Espresso"
+          },
+          {
+            "text": "Say So"
+          },
+          {
+            "text": "Calm Down"
+          },
+          {
+            "text": "CUFF IT"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "WcIcVapfqXw"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann024",
+        "title": "Unholy",
+        "artist": "Sam Smith & Kim Petras",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Tate McRae"
+          },
+          {
+            "text": "Sam Smith & Kim Petras"
+          },
+          {
+            "text": "BLACKPINK"
+          },
+          {
+            "text": "Lil Nas X & Jack Harlow"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "dsEmz4q1RGw"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann025",
+        "title": "Espresso",
+        "artist": "Sabrina Carpenter",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Good Luck, Babe!"
+          },
+          {
+            "text": "Taste"
+          },
+          {
+            "text": "Espresso"
+          },
+          {
+            "text": "Paint The Town Red"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "51zjlMhdSTE"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann026",
+        "title": "Please Please Please",
+        "artist": "Sabrina Carpenter",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Sabrina Carpenter"
+          },
+          {
+            "text": "Lewis Capaldi"
+          },
+          {
+            "text": "Tyla"
+          },
+          {
+            "text": "Alex Warren"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "cF1Na4AIecM"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann027",
+        "title": "Taste",
+        "artist": "Sabrina Carpenter",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Pink Venom"
+          },
+          {
+            "text": "Anxiety"
+          },
+          {
+            "text": "Messy"
+          },
+          {
+            "text": "Taste"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "KEG7b851Ric"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann028",
+        "title": "Birds of a Feather",
+        "artist": "Billie Eilish",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Lil Nas X"
+          },
+          {
+            "text": "Dua Lipa"
+          },
+          {
+            "text": "Alex Warren"
+          },
+          {
+            "text": "Billie Eilish"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "ZFUANtR97L0"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann029",
+        "title": "Happier Than Ever",
+        "artist": "Billie Eilish",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Pink Pony Club"
+          },
+          {
+            "text": "Happier Than Ever"
+          },
+          {
+            "text": "good 4 u"
+          },
+          {
+            "text": "Save Your Tears"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "5GJWxDKyk3A"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann030",
+        "title": "What Was I Made For?",
+        "artist": "Billie Eilish",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Rema & Selena Gomez"
+          },
+          {
+            "text": "Alex Warren"
+          },
+          {
+            "text": "Tyla"
+          },
+          {
+            "text": "Billie Eilish"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "cW8VLC9nnTo"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann031",
+        "title": "Die with a Smile",
+        "artist": "Lady Gaga & Bruno Mars",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Taste"
+          },
+          {
+            "text": "vampire"
+          },
+          {
+            "text": "Die with a Smile"
+          },
+          {
+            "text": "Calm Down"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "kPa7bsKwL-c"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann032",
+        "title": "APT.",
+        "artist": "ROSÉ & Bruno Mars",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "BTS"
+          },
+          {
+            "text": "ROSÉ & Bruno Mars"
+          },
+          {
+            "text": "Billie Eilish"
+          },
+          {
+            "text": "Justin Bieber"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "ekr2nIex040"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann033",
+        "title": "Beautiful Things",
+        "artist": "Benson Boone",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Beautiful Things"
+          },
+          {
+            "text": "Espresso"
+          },
+          {
+            "text": "Levitating"
+          },
+          {
+            "text": "Pink Pony Club"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Oa_RSwwpPaA"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann034",
+        "title": "Lose Control",
+        "artist": "Teddy Swims",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "SZA"
+          },
+          {
+            "text": "Lady Gaga & Bruno Mars"
+          },
+          {
+            "text": "Teddy Swims"
+          },
+          {
+            "text": "Doechii"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "FkOpwodhROI"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann035",
+        "title": "Greedy",
+        "artist": "Tate McRae",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "CUFF IT"
+          },
+          {
+            "text": "Espresso"
+          },
+          {
+            "text": "Not Like Us"
+          },
+          {
+            "text": "Greedy"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "izJWjfAFgnk"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann036",
+        "title": "Water",
+        "artist": "Tyla",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "The Weeknd"
+          },
+          {
+            "text": "Teddy Swims"
+          },
+          {
+            "text": "Tyla"
+          },
+          {
+            "text": "Miley Cyrus"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "wlmUnWLaeog"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann037",
+        "title": "I'm Good (Blue)",
+        "artist": "David Guetta & Bebe Rexha",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "good 4 u"
+          },
+          {
+            "text": "Bad Habits"
+          },
+          {
+            "text": "Birds of a Feather"
+          },
+          {
+            "text": "I'm Good (Blue)"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "90RLzVUuXe4"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann038",
+        "title": "Montero (Call Me By Your Name)",
+        "artist": "Lil Nas X",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Lil Nas X"
+          },
+          {
+            "text": "The Weeknd"
+          },
+          {
+            "text": "Encanto"
+          },
+          {
+            "text": "Kendrick Lamar & SZA"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "6swmTBVI83k"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann039",
+        "title": "Industry Baby",
+        "artist": "Lil Nas X & Jack Harlow",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Industry Baby"
+          },
+          {
+            "text": "Bad Habits"
+          },
+          {
+            "text": "Say So"
+          },
+          {
+            "text": "Water"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "UTHLKHL_whs"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann040",
+        "title": "Kiss Me More",
+        "artist": "Doja Cat & SZA",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Chappell Roan"
+          },
+          {
+            "text": "Sabrina Carpenter"
+          },
+          {
+            "text": "Doja Cat & SZA"
+          },
+          {
+            "text": "Taylor Swift & Post Malone"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Ejz6DXd4ZOc"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann041",
+        "title": "Paint The Town Red",
+        "artist": "Doja Cat",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "drivers license"
+          },
+          {
+            "text": "Taste"
+          },
+          {
+            "text": "Pink Pony Club"
+          },
+          {
+            "text": "Paint The Town Red"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "m4_9TFeMfJE"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann042",
+        "title": "Say So",
+        "artist": "Doja Cat",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Doja Cat"
+          },
+          {
+            "text": "Encanto"
+          },
+          {
+            "text": "BTS"
+          },
+          {
+            "text": "Teddy Swims"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "pok8H_KF1FA"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann043",
+        "title": "Good Luck, Babe!",
+        "artist": "Chappell Roan",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Good Luck, Babe!"
+          },
+          {
+            "text": "Kiss Me More"
+          },
+          {
+            "text": "CUFF IT"
+          },
+          {
+            "text": "Break My Soul"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "U_Lz_MG35hM"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann044",
+        "title": "Pink Pony Club",
+        "artist": "Chappell Roan",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Justin Bieber"
+          },
+          {
+            "text": "Lola Young"
+          },
+          {
+            "text": "Chappell Roan"
+          },
+          {
+            "text": "BTS"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "GR3Liudev18"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann045",
+        "title": "A Bar Song (Tipsy)",
+        "artist": "Shaboozey",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "A Bar Song (Tipsy)"
+          },
+          {
+            "text": "Montero (Call Me By Your Name)"
+          },
+          {
+            "text": "What Was I Made For?"
+          },
+          {
+            "text": "Espresso"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "t7bQwwqW-Hc"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann046",
+        "title": "Too Sweet",
+        "artist": "Hozier",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "BLACKPINK"
+          },
+          {
+            "text": "Jungkook & Latto"
+          },
+          {
+            "text": "Kendrick Lamar & SZA"
+          },
+          {
+            "text": "Hozier"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "IN-PeAZDi7g"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann047",
+        "title": "Texas Hold 'Em",
+        "artist": "Beyoncé",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Pink Venom"
+          },
+          {
+            "text": "Texas Hold 'Em"
+          },
+          {
+            "text": "Bad Habits"
+          },
+          {
+            "text": "Cruel Summer"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "238Z4YaPD1g"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann048",
+        "title": "CUFF IT",
+        "artist": "Beyoncé",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Beyoncé"
+          },
+          {
+            "text": "David Guetta & Bebe Rexha"
+          },
+          {
+            "text": "Tyla"
+          },
+          {
+            "text": "Adele"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "yrtWLyp5gLI"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann049",
+        "title": "Break My Soul",
+        "artist": "Beyoncé",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Watermelon Sugar"
+          },
+          {
+            "text": "As It Was"
+          },
+          {
+            "text": "Anxiety"
+          },
+          {
+            "text": "Break My Soul"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "yjki-9Pthh0"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann050",
+        "title": "Not Like Us",
+        "artist": "Kendrick Lamar",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Kendrick Lamar"
+          },
+          {
+            "text": "Shaboozey"
+          },
+          {
+            "text": "BLACKPINK"
+          },
+          {
+            "text": "Lola Young"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "H58vbez_m4E"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann051",
+        "title": "luther",
+        "artist": "Kendrick Lamar & SZA",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Anti-Hero"
+          },
+          {
+            "text": "Golden"
+          },
+          {
+            "text": "luther"
+          },
+          {
+            "text": "I'm Good (Blue)"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "sNY_2TEmzho"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann052",
+        "title": "Before You Go",
+        "artist": "Lewis Capaldi",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Lewis Capaldi"
+          },
+          {
+            "text": "Kendrick Lamar & SZA"
+          },
+          {
+            "text": "Billie Eilish"
+          },
+          {
+            "text": "Jungkook & Latto"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "QQVa4xCf8JY"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann053",
+        "title": "Easy On Me",
+        "artist": "Adele",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Easy On Me"
+          },
+          {
+            "text": "Shivers"
+          },
+          {
+            "text": "Heat Waves"
+          },
+          {
+            "text": "Flowers"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "H9NJenpBV2I"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann054",
+        "title": "We Don't Talk About Bruno",
+        "artist": "Encanto",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "The Weeknd"
+          },
+          {
+            "text": "Sam Smith & Kim Petras"
+          },
+          {
+            "text": "Encanto"
+          },
+          {
+            "text": "Ed Sheeran"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "bvWRMAU6V-c"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann055",
+        "title": "Seven",
+        "artist": "Jungkook & Latto",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "drivers license"
+          },
+          {
+            "text": "Levitating"
+          },
+          {
+            "text": "Break My Soul"
+          },
+          {
+            "text": "Seven"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "QU9c0053UAU"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann056",
+        "title": "Dynamite",
+        "artist": "BTS",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "David Guetta & Bebe Rexha"
+          },
+          {
+            "text": "Tate McRae"
+          },
+          {
+            "text": "Adele"
+          },
+          {
+            "text": "BTS"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "gdZLi9oWNZg"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann057",
+        "title": "Butter",
+        "artist": "BTS",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Butter"
+          },
+          {
+            "text": "Good Luck, Babe!"
+          },
+          {
+            "text": "Espresso"
+          },
+          {
+            "text": "Watermelon Sugar"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "WMweEpGlu_U"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann058",
+        "title": "Pink Venom",
+        "artist": "BLACKPINK",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Metro Boomin & The Weeknd"
+          },
+          {
+            "text": "Justin Bieber"
+          },
+          {
+            "text": "SZA"
+          },
+          {
+            "text": "BLACKPINK"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "gQlMMD8auMs"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann059",
+        "title": "Ordinary",
+        "artist": "Alex Warren",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Industry Baby"
+          },
+          {
+            "text": "As It Was"
+          },
+          {
+            "text": "Ordinary"
+          },
+          {
+            "text": "Montero (Call Me By Your Name)"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "u2ah9tWTkmk"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann060",
+        "title": "Golden",
+        "artist": "HUNTR/X",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Ed Sheeran"
+          },
+          {
+            "text": "Sam Smith & Kim Petras"
+          },
+          {
+            "text": "Doja Cat & SZA"
+          },
+          {
+            "text": "HUNTR/X"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "81_5M8YRsRc"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann061",
+        "title": "Manchild",
+        "artist": "Sabrina Carpenter",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Snooze"
+          },
+          {
+            "text": "Manchild"
+          },
+          {
+            "text": "A Bar Song (Tipsy)"
+          },
+          {
+            "text": "Creepin'"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "aSugSGCC12I"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann062",
+        "title": "Messy",
+        "artist": "Lola Young",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Doja Cat"
+          },
+          {
+            "text": "ROSÉ & Bruno Mars"
+          },
+          {
+            "text": "Dua Lipa"
+          },
+          {
+            "text": "Lola Young"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "k-k2_Liofy8"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann063",
+        "title": "Anxiety",
+        "artist": "Doechii",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Calm Down"
+          },
+          {
+            "text": "Not Like Us"
+          },
+          {
+            "text": "Anxiety"
+          },
+          {
+            "text": "Industry Baby"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "riCP9x31Kuk"
+        },
+        "start": 15
+      }
+    ]
+  },
+  {
+    "id": "annees-70",
+    "name": "Années 70",
+    "emoji": "🪩",
+    "hue": 35,
+    "category": "Décennies",
+    "tracks": [
+      {
+        "id": "ann001",
+        "title": "Bohemian Rhapsody",
+        "artist": "Queen",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Tiny Dancer"
+          },
+          {
+            "text": "Heroes"
+          },
+          {
+            "text": "Sir Duke"
+          },
+          {
+            "text": "Bohemian Rhapsody"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "fJ9rUzIMcZQ"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann002",
+        "title": "Don't Stop Me Now",
+        "artist": "Queen",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Elton John"
+          },
+          {
+            "text": "Bee Gees"
+          },
+          {
+            "text": "Black Sabbath"
+          },
+          {
+            "text": "Queen"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "HgzGwKwLmgM"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann003",
+        "title": "We Will Rock You",
+        "artist": "Queen",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "I Feel Love"
+          },
+          {
+            "text": "Good Times"
+          },
+          {
+            "text": "Born to Be Alive"
+          },
+          {
+            "text": "We Will Rock You"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "-tJYN-eG1zk"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann004",
+        "title": "We Are the Champions",
+        "artist": "Queen",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Dire Straits"
+          },
+          {
+            "text": "Bill Withers"
+          },
+          {
+            "text": "Queen"
+          },
+          {
+            "text": "AC/DC"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "04854XqcfCY"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann005",
+        "title": "Somebody to Love",
+        "artist": "Queen",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Hot Stuff"
+          },
+          {
+            "text": "I Was Made for Lovin' You"
+          },
+          {
+            "text": "Paranoid"
+          },
+          {
+            "text": "Somebody to Love"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "kijpcUv-b8M"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann006",
+        "title": "Dancing Queen",
+        "artist": "ABBA",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Electric Light Orchestra"
+          },
+          {
+            "text": "Stevie Wonder"
+          },
+          {
+            "text": "ABBA"
+          },
+          {
+            "text": "Boney M."
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "xFrGuyw1V8s"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann007",
+        "title": "Mamma Mia",
+        "artist": "ABBA",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "The Chain"
+          },
+          {
+            "text": "Is This Love"
+          },
+          {
+            "text": "Life on Mars?"
+          },
+          {
+            "text": "Mamma Mia"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "BogW-2X_X6k"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann008",
+        "title": "Waterloo",
+        "artist": "ABBA",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Bill Withers"
+          },
+          {
+            "text": "Boney M."
+          },
+          {
+            "text": "Stevie Wonder"
+          },
+          {
+            "text": "ABBA"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Sj_9CiNkkn4"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann009",
+        "title": "Gimme! Gimme! Gimme!",
+        "artist": "ABBA",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Gimme! Gimme! Gimme!"
+          },
+          {
+            "text": "Waterloo"
+          },
+          {
+            "text": "Sweet Home Alabama"
+          },
+          {
+            "text": "How Deep Is Your Love"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "XEjLoHdbVeE"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann010",
+        "title": "Stayin' Alive",
+        "artist": "Bee Gees",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Bee Gees"
+          },
+          {
+            "text": "Deep Purple"
+          },
+          {
+            "text": "Fleetwood Mac"
+          },
+          {
+            "text": "Boston"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "I_izvAbhExY"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann011",
+        "title": "Night Fever",
+        "artist": "Bee Gees",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Imagine"
+          },
+          {
+            "text": "Y.M.C.A."
+          },
+          {
+            "text": "Lean on Me"
+          },
+          {
+            "text": "Night Fever"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "-ihs-vT9T3Q"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann012",
+        "title": "How Deep Is Your Love",
+        "artist": "Bee Gees",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Village People"
+          },
+          {
+            "text": "Bee Gees"
+          },
+          {
+            "text": "Stevie Wonder"
+          },
+          {
+            "text": "Earth, Wind & Fire"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "XpqqjU7u5Yc"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann013",
+        "title": "Hotel California",
+        "artist": "Eagles",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Y.M.C.A."
+          },
+          {
+            "text": "Another Brick in the Wall"
+          },
+          {
+            "text": "Hotel California"
+          },
+          {
+            "text": "Sir Duke"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "09839DpTctU"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann014",
+        "title": "Stairway to Heaven",
+        "artist": "Led Zeppelin",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Bob Marley"
+          },
+          {
+            "text": "Gloria Gaynor"
+          },
+          {
+            "text": "Earth, Wind & Fire"
+          },
+          {
+            "text": "Led Zeppelin"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "QkF3oxziUI4"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann015",
+        "title": "Immigrant Song",
+        "artist": "Led Zeppelin",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Immigrant Song"
+          },
+          {
+            "text": "Superstition"
+          },
+          {
+            "text": "I Feel Love"
+          },
+          {
+            "text": "Roxanne"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "y8OtzJtp-EM"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann016",
+        "title": "Imagine",
+        "artist": "John Lennon",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "AC/DC"
+          },
+          {
+            "text": "David Bowie"
+          },
+          {
+            "text": "Queen"
+          },
+          {
+            "text": "John Lennon"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "YkgkThdzX-8"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann017",
+        "title": "I Will Survive",
+        "artist": "Gloria Gaynor",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Daddy Cool"
+          },
+          {
+            "text": "Walk This Way"
+          },
+          {
+            "text": "Le Freak"
+          },
+          {
+            "text": "I Will Survive"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "6dYWe1c3OyU"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann018",
+        "title": "Y.M.C.A.",
+        "artist": "Village People",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Bruce Springsteen"
+          },
+          {
+            "text": "Queen"
+          },
+          {
+            "text": "Village People"
+          },
+          {
+            "text": "The Knack"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "CS9OO0S5w2k"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann019",
+        "title": "Le Freak",
+        "artist": "Chic",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Bohemian Rhapsody"
+          },
+          {
+            "text": "Le Freak"
+          },
+          {
+            "text": "Night Fever"
+          },
+          {
+            "text": "We Are the Champions"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "aXgSHL7efKg"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann020",
+        "title": "Good Times",
+        "artist": "Chic",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Pink Floyd"
+          },
+          {
+            "text": "Chic"
+          },
+          {
+            "text": "Blondie"
+          },
+          {
+            "text": "Patrick Hernandez"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Er9xGRolrT4"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann021",
+        "title": "September",
+        "artist": "Earth, Wind & Fire",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "September"
+          },
+          {
+            "text": "London Calling"
+          },
+          {
+            "text": "Isn't She Lovely"
+          },
+          {
+            "text": "Smoke on the Water"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Gs069dndIYk"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann022",
+        "title": "Boogie Wonderland",
+        "artist": "Earth, Wind & Fire",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Earth, Wind & Fire"
+          },
+          {
+            "text": "David Bowie"
+          },
+          {
+            "text": "Kansas"
+          },
+          {
+            "text": "Dire Straits"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "god7hAPv8f0"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann023",
+        "title": "Superstition",
+        "artist": "Stevie Wonder",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Superstition"
+          },
+          {
+            "text": "Dream On"
+          },
+          {
+            "text": "Sir Duke"
+          },
+          {
+            "text": "Heart of Glass"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "tXsxvdF481I"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann024",
+        "title": "Sir Duke",
+        "artist": "Stevie Wonder",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "KISS"
+          },
+          {
+            "text": "Bill Withers"
+          },
+          {
+            "text": "Queen"
+          },
+          {
+            "text": "Stevie Wonder"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "s6fPN5aQVDI"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann025",
+        "title": "Isn't She Lovely",
+        "artist": "Stevie Wonder",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "We Are the Champions"
+          },
+          {
+            "text": "The Chain"
+          },
+          {
+            "text": "Isn't She Lovely"
+          },
+          {
+            "text": "Immigrant Song"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "oE56g61mW44"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann026",
+        "title": "Rocket Man",
+        "artist": "Elton John",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Elton John"
+          },
+          {
+            "text": "Blondie"
+          },
+          {
+            "text": "Led Zeppelin"
+          },
+          {
+            "text": "Electric Light Orchestra"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "DtVBCG6ThDk"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann027",
+        "title": "Tiny Dancer",
+        "artist": "Elton John",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Superstition"
+          },
+          {
+            "text": "Bennie and the Jets"
+          },
+          {
+            "text": "Tiny Dancer"
+          },
+          {
+            "text": "Sir Duke"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "yYcyacLRPNs"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann028",
+        "title": "Bennie and the Jets",
+        "artist": "Elton John",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Bill Withers"
+          },
+          {
+            "text": "Elton John"
+          },
+          {
+            "text": "Dire Straits"
+          },
+          {
+            "text": "Deep Purple"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "IfcwHKTYXOM"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann029",
+        "title": "Starman",
+        "artist": "David Bowie",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Starman"
+          },
+          {
+            "text": "More Than a Feeling"
+          },
+          {
+            "text": "Sultans of Swing"
+          },
+          {
+            "text": "Tiny Dancer"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "tRcPA7Fzebw"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann030",
+        "title": "Heroes",
+        "artist": "David Bowie",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Earth, Wind & Fire"
+          },
+          {
+            "text": "David Bowie"
+          },
+          {
+            "text": "The Knack"
+          },
+          {
+            "text": "Deep Purple"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "lXgkuM2NhYI"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann031",
+        "title": "Life on Mars?",
+        "artist": "David Bowie",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Daddy Cool"
+          },
+          {
+            "text": "American Pie"
+          },
+          {
+            "text": "Life on Mars?"
+          },
+          {
+            "text": "Night Fever"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "AZKcl4-tcuo"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann032",
+        "title": "Highway to Hell",
+        "artist": "AC/DC",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Pink Floyd"
+          },
+          {
+            "text": "Boney M."
+          },
+          {
+            "text": "AC/DC"
+          },
+          {
+            "text": "Fleetwood Mac"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "l482T0yNkeo"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann033",
+        "title": "Dreams",
+        "artist": "Fleetwood Mac",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Y.M.C.A."
+          },
+          {
+            "text": "Le Freak"
+          },
+          {
+            "text": "Night Fever"
+          },
+          {
+            "text": "Dreams"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Y3ywicffOj4"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann034",
+        "title": "Go Your Own Way",
+        "artist": "Fleetwood Mac",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Earth, Wind & Fire"
+          },
+          {
+            "text": "Led Zeppelin"
+          },
+          {
+            "text": "Boney M."
+          },
+          {
+            "text": "Fleetwood Mac"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "6ul-cZyuYq4"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann035",
+        "title": "The Chain",
+        "artist": "Fleetwood Mac",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Hot Stuff"
+          },
+          {
+            "text": "Roxanne"
+          },
+          {
+            "text": "The Chain"
+          },
+          {
+            "text": "Walk This Way"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "xwTPvcPYaOo"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann036",
+        "title": "Smoke on the Water",
+        "artist": "Deep Purple",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Boston"
+          },
+          {
+            "text": "The Police"
+          },
+          {
+            "text": "Bill Withers"
+          },
+          {
+            "text": "Deep Purple"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Q2FzWYJfPYA"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann037",
+        "title": "Mr. Blue Sky",
+        "artist": "Electric Light Orchestra",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Paranoid"
+          },
+          {
+            "text": "Psycho Killer"
+          },
+          {
+            "text": "Mr. Blue Sky"
+          },
+          {
+            "text": "Walk This Way"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "VMtarj8Ua0s"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann038",
+        "title": "Daddy Cool",
+        "artist": "Boney M.",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Earth, Wind & Fire"
+          },
+          {
+            "text": "Electric Light Orchestra"
+          },
+          {
+            "text": "Boney M."
+          },
+          {
+            "text": "Pink Floyd"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "FYGTT7YhywA"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann039",
+        "title": "Rasputin",
+        "artist": "Boney M.",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "London Calling"
+          },
+          {
+            "text": "How Deep Is Your Love"
+          },
+          {
+            "text": "Rasputin"
+          },
+          {
+            "text": "We Are the Champions"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "16y1AkoZkmQ"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann040",
+        "title": "Rivers of Babylon",
+        "artist": "Boney M.",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "The Clash"
+          },
+          {
+            "text": "Black Sabbath"
+          },
+          {
+            "text": "Bill Withers"
+          },
+          {
+            "text": "Boney M."
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "l3QxT-w3WMo"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann041",
+        "title": "Hot Stuff",
+        "artist": "Donna Summer",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "We Are the Champions"
+          },
+          {
+            "text": "Waterloo"
+          },
+          {
+            "text": "Hot Stuff"
+          },
+          {
+            "text": "Heart of Glass"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "KhcaPNuaJNU"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann042",
+        "title": "I Feel Love",
+        "artist": "Donna Summer",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Dire Straits"
+          },
+          {
+            "text": "Black Sabbath"
+          },
+          {
+            "text": "Donna Summer"
+          },
+          {
+            "text": "Kansas"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Nm-ISatLDG0"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann043",
+        "title": "Heart of Glass",
+        "artist": "Blondie",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Walk This Way"
+          },
+          {
+            "text": "Stairway to Heaven"
+          },
+          {
+            "text": "Heart of Glass"
+          },
+          {
+            "text": "Roxanne"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "WGU_4-5RaxU"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann044",
+        "title": "Born to Run",
+        "artist": "Bruce Springsteen",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Boston"
+          },
+          {
+            "text": "Gloria Gaynor"
+          },
+          {
+            "text": "Bruce Springsteen"
+          },
+          {
+            "text": "Patrick Hernandez"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "IxuThNgl3YA"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann045",
+        "title": "Sultans of Swing",
+        "artist": "Dire Straits",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Rocket Man"
+          },
+          {
+            "text": "Sultans of Swing"
+          },
+          {
+            "text": "Message in a Bottle"
+          },
+          {
+            "text": "Walk This Way"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "h0ffIJ7ZO4U"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann046",
+        "title": "More Than a Feeling",
+        "artist": "Boston",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "John Lennon"
+          },
+          {
+            "text": "Village People"
+          },
+          {
+            "text": "Bill Withers"
+          },
+          {
+            "text": "Boston"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "t4QK8RxCAwo"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann047",
+        "title": "Carry on Wayward Son",
+        "artist": "Kansas",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Another Brick in the Wall"
+          },
+          {
+            "text": "Stairway to Heaven"
+          },
+          {
+            "text": "Carry on Wayward Son"
+          },
+          {
+            "text": "Sultans of Swing"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "P5ZJui3aPoQ"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann048",
+        "title": "Free Bird",
+        "artist": "Lynyrd Skynyrd",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Queen"
+          },
+          {
+            "text": "Bruce Springsteen"
+          },
+          {
+            "text": "Talking Heads"
+          },
+          {
+            "text": "Lynyrd Skynyrd"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "0LwcvjNJTuM"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann049",
+        "title": "Sweet Home Alabama",
+        "artist": "Lynyrd Skynyrd",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Daddy Cool"
+          },
+          {
+            "text": "Another Brick in the Wall"
+          },
+          {
+            "text": "Sweet Home Alabama"
+          },
+          {
+            "text": "Imagine"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "RrmWFjnAP2E"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann050",
+        "title": "No Woman, No Cry",
+        "artist": "Bob Marley",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Bob Marley"
+          },
+          {
+            "text": "Village People"
+          },
+          {
+            "text": "Chic"
+          },
+          {
+            "text": "KISS"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "IT8XvzIfi4U"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann051",
+        "title": "Is This Love",
+        "artist": "Bob Marley",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Dreams"
+          },
+          {
+            "text": "Night Fever"
+          },
+          {
+            "text": "Gimme! Gimme! Gimme!"
+          },
+          {
+            "text": "Is This Love"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "69RdQYnLWEM"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann052",
+        "title": "Wish You Were Here",
+        "artist": "Pink Floyd",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Don McLean"
+          },
+          {
+            "text": "Deep Purple"
+          },
+          {
+            "text": "Pink Floyd"
+          },
+          {
+            "text": "Fleetwood Mac"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "IXdNnw99-Ic"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann053",
+        "title": "Another Brick in the Wall",
+        "artist": "Pink Floyd",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Another Brick in the Wall"
+          },
+          {
+            "text": "Rivers of Babylon"
+          },
+          {
+            "text": "Night Fever"
+          },
+          {
+            "text": "We Are the Champions"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "YR5ApYxkU-U"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann054",
+        "title": "Dream On",
+        "artist": "Aerosmith",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Aerosmith"
+          },
+          {
+            "text": "Lynyrd Skynyrd"
+          },
+          {
+            "text": "The Knack"
+          },
+          {
+            "text": "David Bowie"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "89dGC8q00CA"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann055",
+        "title": "Walk This Way",
+        "artist": "Aerosmith",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Walk This Way"
+          },
+          {
+            "text": "Le Freak"
+          },
+          {
+            "text": "Mr. Blue Sky"
+          },
+          {
+            "text": "We Will Rock You"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "4c8O2n1Gfto"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann056",
+        "title": "I Was Made for Lovin' You",
+        "artist": "KISS",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "KISS"
+          },
+          {
+            "text": "Lynyrd Skynyrd"
+          },
+          {
+            "text": "Don McLean"
+          },
+          {
+            "text": "Talking Heads"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "ZhIsAZO5gl0"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann057",
+        "title": "Roxanne",
+        "artist": "The Police",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Y.M.C.A."
+          },
+          {
+            "text": "Born to Be Alive"
+          },
+          {
+            "text": "Lean on Me"
+          },
+          {
+            "text": "Roxanne"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "3T1c7GkzRQQ"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann058",
+        "title": "Message in a Bottle",
+        "artist": "The Police",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "The Police"
+          },
+          {
+            "text": "Patrick Hernandez"
+          },
+          {
+            "text": "ABBA"
+          },
+          {
+            "text": "Queen"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "MbXWrmQW-OE"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann059",
+        "title": "American Pie",
+        "artist": "Don McLean",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "American Pie"
+          },
+          {
+            "text": "I Will Survive"
+          },
+          {
+            "text": "Y.M.C.A."
+          },
+          {
+            "text": "Highway to Hell"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "PRpiBpDy7MQ"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann060",
+        "title": "Lean on Me",
+        "artist": "Bill Withers",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Blondie"
+          },
+          {
+            "text": "Bruce Springsteen"
+          },
+          {
+            "text": "Bill Withers"
+          },
+          {
+            "text": "Pink Floyd"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "fOZ-MySzAac"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann061",
+        "title": "Born to Be Alive",
+        "artist": "Patrick Hernandez",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Dreams"
+          },
+          {
+            "text": "Bennie and the Jets"
+          },
+          {
+            "text": "Born to Be Alive"
+          },
+          {
+            "text": "Mr. Blue Sky"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "9UaJAnnipkY"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann062",
+        "title": "My Sharona",
+        "artist": "The Knack",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "The Knack"
+          },
+          {
+            "text": "Electric Light Orchestra"
+          },
+          {
+            "text": "Bruce Springsteen"
+          },
+          {
+            "text": "The Clash"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "bbr60I0u2Ng"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann063",
+        "title": "Paranoid",
+        "artist": "Black Sabbath",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Bennie and the Jets"
+          },
+          {
+            "text": "Walk This Way"
+          },
+          {
+            "text": "Paranoid"
+          },
+          {
+            "text": "Go Your Own Way"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "0qanF-91aJo"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann064",
+        "title": "London Calling",
+        "artist": "The Clash",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Dire Straits"
+          },
+          {
+            "text": "ABBA"
+          },
+          {
+            "text": "The Clash"
+          },
+          {
+            "text": "AC/DC"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "EfK-WX2pa8c"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann065",
+        "title": "Psycho Killer",
+        "artist": "Talking Heads",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Psycho Killer"
+          },
+          {
+            "text": "Rocket Man"
+          },
+          {
+            "text": "Good Times"
+          },
+          {
+            "text": "My Sharona"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "CJ54eImz88w"
+        },
+        "start": 15
+      }
+    ]
+  },
+  {
+    "id": "annees-80",
+    "name": "Années 80",
+    "emoji": "📼",
+    "hue": 315,
+    "category": "Décennies",
+    "tracks": [
+      {
+        "id": "ann001",
+        "title": "Billie Jean",
+        "artist": "Michael Jackson",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Billie Jean"
+          },
+          {
+            "text": "Just Can't Get Enough"
+          },
+          {
+            "text": "Africa"
+          },
+          {
+            "text": "Welcome to the Jungle"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Zi_XLOBDo_Y"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann002",
+        "title": "Thriller",
+        "artist": "Michael Jackson",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Prince"
+          },
+          {
+            "text": "a-ha"
+          },
+          {
+            "text": "Simple Minds"
+          },
+          {
+            "text": "Michael Jackson"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "4V90AmXnguw"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann003",
+        "title": "Beat It",
+        "artist": "Michael Jackson",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Down Under"
+          },
+          {
+            "text": "Beat It"
+          },
+          {
+            "text": "Material Girl"
+          },
+          {
+            "text": "You Give Love a Bad Name"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "oRdxUFDoQe0"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann004",
+        "title": "Smooth Criminal",
+        "artist": "Michael Jackson",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Bon Jovi"
+          },
+          {
+            "text": "Michael Jackson"
+          },
+          {
+            "text": "Soft Cell"
+          },
+          {
+            "text": "Survivor"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "h_D3VFfhvs4"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann005",
+        "title": "Man in the Mirror",
+        "artist": "Michael Jackson",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Man in the Mirror"
+          },
+          {
+            "text": "Billie Jean"
+          },
+          {
+            "text": "Tainted Love"
+          },
+          {
+            "text": "Just Can't Get Enough"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "PivWY9wn5ps"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann006",
+        "title": "Take On Me",
+        "artist": "a-ha",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Bon Jovi"
+          },
+          {
+            "text": "a-ha"
+          },
+          {
+            "text": "Pet Shop Boys"
+          },
+          {
+            "text": "Queen & David Bowie"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "djV11Xbc914"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann007",
+        "title": "Like a Virgin",
+        "artist": "Madonna",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Take On Me"
+          },
+          {
+            "text": "Man in the Mirror"
+          },
+          {
+            "text": "Don't You (Forget About Me)"
+          },
+          {
+            "text": "Like a Virgin"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "s__rX_WL100"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann008",
+        "title": "Material Girl",
+        "artist": "Madonna",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Katrina and the Waves"
+          },
+          {
+            "text": "Madonna"
+          },
+          {
+            "text": "New Order"
+          },
+          {
+            "text": "Kate Bush"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "6p-lDYPR2P8"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann009",
+        "title": "Like a Prayer",
+        "artist": "Madonna",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Smalltown Boy"
+          },
+          {
+            "text": "Thriller"
+          },
+          {
+            "text": "Like a Prayer"
+          },
+          {
+            "text": "Footloose"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "79fzeNUqQbQ"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann010",
+        "title": "La Isla Bonita",
+        "artist": "Madonna",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "George Michael"
+          },
+          {
+            "text": "Madonna"
+          },
+          {
+            "text": "Survivor"
+          },
+          {
+            "text": "Phil Collins"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "zpzdgmqIHOQ"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann011",
+        "title": "Sweet Dreams (Are Made of This)",
+        "artist": "Eurythmics",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Prince"
+          },
+          {
+            "text": "Katrina and the Waves"
+          },
+          {
+            "text": "Cyndi Lauper"
+          },
+          {
+            "text": "Eurythmics"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "qeMFqkcPYcg"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann012",
+        "title": "Girls Just Want to Have Fun",
+        "artist": "Cyndi Lauper",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Soft Cell"
+          },
+          {
+            "text": "Bronski Beat"
+          },
+          {
+            "text": "Irene Cara"
+          },
+          {
+            "text": "Cyndi Lauper"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "PIb6AZdTr-A"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann013",
+        "title": "Time After Time",
+        "artist": "Cyndi Lauper",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "I Want to Break Free"
+          },
+          {
+            "text": "Just Like Heaven"
+          },
+          {
+            "text": "I Wanna Dance with Somebody"
+          },
+          {
+            "text": "Time After Time"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "VdQY7BusJNU"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann014",
+        "title": "Purple Rain",
+        "artist": "Prince",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Cyndi Lauper"
+          },
+          {
+            "text": "Whitney Houston"
+          },
+          {
+            "text": "Queen"
+          },
+          {
+            "text": "Prince"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "TvnYmWpD_T8"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann015",
+        "title": "Kiss",
+        "artist": "Prince",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Kiss"
+          },
+          {
+            "text": "Girls Just Want to Have Fun"
+          },
+          {
+            "text": "99 Luftballons"
+          },
+          {
+            "text": "I Want to Break Free"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "H9tEvfIsDyo"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann016",
+        "title": "I Wanna Dance with Somebody",
+        "artist": "Whitney Houston",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Depeche Mode"
+          },
+          {
+            "text": "Whitney Houston"
+          },
+          {
+            "text": "Michael Jackson"
+          },
+          {
+            "text": "Prince"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "eH3giaIzONA"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann017",
+        "title": "Every Breath You Take",
+        "artist": "The Police",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Every Breath You Take"
+          },
+          {
+            "text": "Africa"
+          },
+          {
+            "text": "Take On Me"
+          },
+          {
+            "text": "Thriller"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "OMOGaugKpzs"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann018",
+        "title": "Another One Bites the Dust",
+        "artist": "Queen",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Bon Jovi"
+          },
+          {
+            "text": "Queen"
+          },
+          {
+            "text": "Survivor"
+          },
+          {
+            "text": "Rick Astley"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "rY0WxgSXdVE"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann019",
+        "title": "I Want to Break Free",
+        "artist": "Queen",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Tainted Love"
+          },
+          {
+            "text": "I Want to Break Free"
+          },
+          {
+            "text": "Call Me"
+          },
+          {
+            "text": "Purple Rain"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "f4Mc-NYPHaQ"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann020",
+        "title": "Under Pressure",
+        "artist": "Queen & David Bowie",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "The Cure"
+          },
+          {
+            "text": "Queen & David Bowie"
+          },
+          {
+            "text": "Berlin"
+          },
+          {
+            "text": "Irene Cara"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "a01QQZyl-_I"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann021",
+        "title": "Never Gonna Give You Up",
+        "artist": "Rick Astley",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Sweet Child o' Mine"
+          },
+          {
+            "text": "La Isla Bonita"
+          },
+          {
+            "text": "99 Luftballons"
+          },
+          {
+            "text": "Never Gonna Give You Up"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "dQw4w9WgXcQ"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann022",
+        "title": "Livin' on a Prayer",
+        "artist": "Bon Jovi",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Berlin"
+          },
+          {
+            "text": "a-ha"
+          },
+          {
+            "text": "Bon Jovi"
+          },
+          {
+            "text": "Culture Club"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "lDK9QqIzhwk"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann023",
+        "title": "You Give Love a Bad Name",
+        "artist": "Bon Jovi",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Sweet Child o' Mine"
+          },
+          {
+            "text": "You Give Love a Bad Name"
+          },
+          {
+            "text": "Jump"
+          },
+          {
+            "text": "Wake Me Up Before You Go-Go"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "KrZHPOeOxQQ"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann024",
+        "title": "The Final Countdown",
+        "artist": "Europe",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Europe"
+          },
+          {
+            "text": "Michael Jackson"
+          },
+          {
+            "text": "Katrina and the Waves"
+          },
+          {
+            "text": "Soft Cell"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "9jK-NcRmVcw"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann025",
+        "title": "Tainted Love",
+        "artist": "Soft Cell",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Shout"
+          },
+          {
+            "text": "Kiss"
+          },
+          {
+            "text": "Don't Stop Believin'"
+          },
+          {
+            "text": "Tainted Love"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "XZVpR3Pk-r8"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann026",
+        "title": "Blue Monday",
+        "artist": "New Order",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "New Order"
+          },
+          {
+            "text": "Simple Minds"
+          },
+          {
+            "text": "Toto"
+          },
+          {
+            "text": "Bon Jovi"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "9GMjH1nR0ds"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann027",
+        "title": "Africa",
+        "artist": "Toto",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Africa"
+          },
+          {
+            "text": "Careless Whisper"
+          },
+          {
+            "text": "Summer of '69"
+          },
+          {
+            "text": "Words"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "FTQbiNvZqaY"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann028",
+        "title": "Hold the Line",
+        "artist": "Toto",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "The Police"
+          },
+          {
+            "text": "Toto"
+          },
+          {
+            "text": "a-ha"
+          },
+          {
+            "text": "The Clash"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "htgr3pvBr-I"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann029",
+        "title": "Careless Whisper",
+        "artist": "George Michael",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Thriller"
+          },
+          {
+            "text": "Careless Whisper"
+          },
+          {
+            "text": "Under Pressure"
+          },
+          {
+            "text": "Faith"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "1uoLpAkQ8xw"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann030",
+        "title": "Faith",
+        "artist": "George Michael",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Phil Collins"
+          },
+          {
+            "text": "Guns N' Roses"
+          },
+          {
+            "text": "George Michael"
+          },
+          {
+            "text": "Queen & David Bowie"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "6Cs3Pvmmv0E"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann031",
+        "title": "Wake Me Up Before You Go-Go",
+        "artist": "Wham!",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Smalltown Boy"
+          },
+          {
+            "text": "Girls Just Want to Have Fun"
+          },
+          {
+            "text": "Wake Me Up Before You Go-Go"
+          },
+          {
+            "text": "99 Luftballons"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "pIgZ7gMze7A"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann032",
+        "title": "Last Christmas",
+        "artist": "Wham!",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Wham!"
+          },
+          {
+            "text": "Irene Cara"
+          },
+          {
+            "text": "Queen & David Bowie"
+          },
+          {
+            "text": "Journey"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "E8gmARGvPlI"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann033",
+        "title": "Eye of the Tiger",
+        "artist": "Survivor",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Eye of the Tiger"
+          },
+          {
+            "text": "Just Can't Get Enough"
+          },
+          {
+            "text": "Livin' on a Prayer"
+          },
+          {
+            "text": "Thriller"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "btPJPFnesV4"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann034",
+        "title": "With or Without You",
+        "artist": "U2",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Katrina and the Waves"
+          },
+          {
+            "text": "Guns N' Roses"
+          },
+          {
+            "text": "U2"
+          },
+          {
+            "text": "Eurythmics"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "ujNeHIo7oTE"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann035",
+        "title": "Sunday Bloody Sunday",
+        "artist": "U2",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Don't You (Forget About Me)"
+          },
+          {
+            "text": "Total Eclipse of the Heart"
+          },
+          {
+            "text": "Take My Breath Away"
+          },
+          {
+            "text": "Sunday Bloody Sunday"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "EM4vblG6BVQ"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann036",
+        "title": "Walking on Sunshine",
+        "artist": "Katrina and the Waves",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "George Michael"
+          },
+          {
+            "text": "Katrina and the Waves"
+          },
+          {
+            "text": "Blondie"
+          },
+          {
+            "text": "Queen & David Bowie"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "iPUmE-tne5U"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann037",
+        "title": "Karma Chameleon",
+        "artist": "Culture Club",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Eye of the Tiger"
+          },
+          {
+            "text": "Just Like Heaven"
+          },
+          {
+            "text": "Karma Chameleon"
+          },
+          {
+            "text": "Kiss"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "JmcA9LIIXWw"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann038",
+        "title": "Don't You (Forget About Me)",
+        "artist": "Simple Minds",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Simple Minds"
+          },
+          {
+            "text": "The Cure"
+          },
+          {
+            "text": "Toto"
+          },
+          {
+            "text": "Tears for Fears"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "CdqoNKCCt7A"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann039",
+        "title": "Take My Breath Away",
+        "artist": "Berlin",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Every Breath You Take"
+          },
+          {
+            "text": "Thriller"
+          },
+          {
+            "text": "Take My Breath Away"
+          },
+          {
+            "text": "Just Like Heaven"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Bx51eegLTY8"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann040",
+        "title": "Flashdance... What a Feeling",
+        "artist": "Irene Cara",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "George Michael"
+          },
+          {
+            "text": "The Police"
+          },
+          {
+            "text": "Irene Cara"
+          },
+          {
+            "text": "Culture Club"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "miax0Jpe5mA"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann041",
+        "title": "99 Luftballons",
+        "artist": "Nena",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Just Can't Get Enough"
+          },
+          {
+            "text": "Sunday Bloody Sunday"
+          },
+          {
+            "text": "La Isla Bonita"
+          },
+          {
+            "text": "99 Luftballons"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Fpu5a0Bl8eY"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann042",
+        "title": "Everybody Wants to Rule the World",
+        "artist": "Tears for Fears",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Whitney Houston"
+          },
+          {
+            "text": "Tears for Fears"
+          },
+          {
+            "text": "Rick Astley"
+          },
+          {
+            "text": "Simple Minds"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "aGCdLKXNF3w"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann043",
+        "title": "Shout",
+        "artist": "Tears for Fears",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "The Final Countdown"
+          },
+          {
+            "text": "Shout"
+          },
+          {
+            "text": "Thriller"
+          },
+          {
+            "text": "Sunday Bloody Sunday"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Ye7FKc1JQe4"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann044",
+        "title": "Jump",
+        "artist": "Van Halen",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "U2"
+          },
+          {
+            "text": "Phil Collins"
+          },
+          {
+            "text": "Kenny Loggins"
+          },
+          {
+            "text": "Van Halen"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "SwYN7mTi6HM"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann045",
+        "title": "Sweet Child o' Mine",
+        "artist": "Guns N' Roses",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Sweet Child o' Mine"
+          },
+          {
+            "text": "Jump"
+          },
+          {
+            "text": "Just Like Heaven"
+          },
+          {
+            "text": "Down Under"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "1w7OgIMMRc4"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann046",
+        "title": "Welcome to the Jungle",
+        "artist": "Guns N' Roses",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Bonnie Tyler"
+          },
+          {
+            "text": "Wham!"
+          },
+          {
+            "text": "Guns N' Roses"
+          },
+          {
+            "text": "Survivor"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "o1tj2zJ2Wvg"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann047",
+        "title": "Summer of '69",
+        "artist": "Bryan Adams",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Enjoy the Silence"
+          },
+          {
+            "text": "Beat It"
+          },
+          {
+            "text": "Summer of '69"
+          },
+          {
+            "text": "La Isla Bonita"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "9f06QZCVUHg"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann048",
+        "title": "Total Eclipse of the Heart",
+        "artist": "Bonnie Tyler",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Whitney Houston"
+          },
+          {
+            "text": "Toto"
+          },
+          {
+            "text": "Bonnie Tyler"
+          },
+          {
+            "text": "The Clash"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "lcOxhH8N3Bo"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann049",
+        "title": "Holding Out for a Hero",
+        "artist": "Bonnie Tyler",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Holding Out for a Hero"
+          },
+          {
+            "text": "Time After Time"
+          },
+          {
+            "text": "Don't You (Forget About Me)"
+          },
+          {
+            "text": "Boys Don't Cry"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "bWcASV2sey0"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann050",
+        "title": "Call Me",
+        "artist": "Blondie",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Eurythmics"
+          },
+          {
+            "text": "Michael Jackson"
+          },
+          {
+            "text": "Irene Cara"
+          },
+          {
+            "text": "Blondie"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "StKVS0eI85I"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann051",
+        "title": "In the Air Tonight",
+        "artist": "Phil Collins",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "In the Air Tonight"
+          },
+          {
+            "text": "Smooth Criminal"
+          },
+          {
+            "text": "West End Girls"
+          },
+          {
+            "text": "Don't Stop Believin'"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "YkADj0TPrJA"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann052",
+        "title": "Another Day in Paradise",
+        "artist": "Phil Collins",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Phil Collins"
+          },
+          {
+            "text": "The Clash"
+          },
+          {
+            "text": "Michael Jackson"
+          },
+          {
+            "text": "Depeche Mode"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Qt2mbGP6vFI"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann053",
+        "title": "Running Up That Hill",
+        "artist": "Kate Bush",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Don't Stop Believin'"
+          },
+          {
+            "text": "Billie Jean"
+          },
+          {
+            "text": "Girls Just Want to Have Fun"
+          },
+          {
+            "text": "Running Up That Hill"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "wp43OdtAAkM"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann054",
+        "title": "West End Girls",
+        "artist": "Pet Shop Boys",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Whitney Houston"
+          },
+          {
+            "text": "Pet Shop Boys"
+          },
+          {
+            "text": "George Michael"
+          },
+          {
+            "text": "The Cure"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "p3j2NYZ8FKs"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann055",
+        "title": "Just Can't Get Enough",
+        "artist": "Depeche Mode",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Material Girl"
+          },
+          {
+            "text": "Just Can't Get Enough"
+          },
+          {
+            "text": "La Isla Bonita"
+          },
+          {
+            "text": "Africa"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "_6FBfAQ-NDE"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann056",
+        "title": "Enjoy the Silence",
+        "artist": "Depeche Mode",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "U2"
+          },
+          {
+            "text": "Phil Collins"
+          },
+          {
+            "text": "The Clash"
+          },
+          {
+            "text": "Depeche Mode"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "aGSKrC7dGcY"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann057",
+        "title": "Boys Don't Cry",
+        "artist": "The Cure",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Boys Don't Cry"
+          },
+          {
+            "text": "Total Eclipse of the Heart"
+          },
+          {
+            "text": "Beat It"
+          },
+          {
+            "text": "Footloose"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "9GkVHgIeGJQ"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann058",
+        "title": "Just Like Heaven",
+        "artist": "The Cure",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "The Cure"
+          },
+          {
+            "text": "Survivor"
+          },
+          {
+            "text": "Queen"
+          },
+          {
+            "text": "Madonna"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "n3nPiBai66M"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann059",
+        "title": "Smalltown Boy",
+        "artist": "Bronski Beat",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Girls Just Want to Have Fun"
+          },
+          {
+            "text": "Hold the Line"
+          },
+          {
+            "text": "Eye of the Tiger"
+          },
+          {
+            "text": "Smalltown Boy"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "88sARuFu-tc"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann060",
+        "title": "I'm Still Standing",
+        "artist": "Elton John",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Berlin"
+          },
+          {
+            "text": "Elton John"
+          },
+          {
+            "text": "Nena"
+          },
+          {
+            "text": "F.R. David"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "ZHwVBirqD2s"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann061",
+        "title": "Lullaby",
+        "artist": "The Cure",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Lullaby"
+          },
+          {
+            "text": "With or Without You"
+          },
+          {
+            "text": "Karma Chameleon"
+          },
+          {
+            "text": "Should I Stay or Should I Go"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "ijxk-fgf7SM"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann062",
+        "title": "Don't Stop Believin'",
+        "artist": "Journey",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Bryan Adams"
+          },
+          {
+            "text": "Journey"
+          },
+          {
+            "text": "Cyndi Lauper"
+          },
+          {
+            "text": "The Cure"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "1k8craCGpgs"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann063",
+        "title": "Down Under",
+        "artist": "Men at Work",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Down Under"
+          },
+          {
+            "text": "Time After Time"
+          },
+          {
+            "text": "In the Air Tonight"
+          },
+          {
+            "text": "You Give Love a Bad Name"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "XfR9iY5y94s"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann064",
+        "title": "Footloose",
+        "artist": "Kenny Loggins",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Tears for Fears"
+          },
+          {
+            "text": "Cyndi Lauper"
+          },
+          {
+            "text": "Nena"
+          },
+          {
+            "text": "Kenny Loggins"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "ltrMfT4Qz5Y"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann065",
+        "title": "Words",
+        "artist": "F.R. David",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Words"
+          },
+          {
+            "text": "West End Girls"
+          },
+          {
+            "text": "Shout"
+          },
+          {
+            "text": "Another Day in Paradise"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "PTsSk0r_Tq8"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann066",
+        "title": "You're My Heart, You're My Soul",
+        "artist": "Modern Talking",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Modern Talking"
+          },
+          {
+            "text": "Pet Shop Boys"
+          },
+          {
+            "text": "Cyndi Lauper"
+          },
+          {
+            "text": "The Clash"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "4kHl4FoK1Ys"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann067",
+        "title": "Should I Stay or Should I Go",
+        "artist": "The Clash",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Should I Stay or Should I Go"
+          },
+          {
+            "text": "Karma Chameleon"
+          },
+          {
+            "text": "Take My Breath Away"
+          },
+          {
+            "text": "Last Christmas"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "xMaE6toi4mk"
+        },
+        "start": 15
+      }
+    ]
+  },
+  {
+    "id": "annees-90",
+    "name": "Années 90",
+    "emoji": "💿",
+    "hue": 165,
+    "category": "Décennies",
+    "tracks": [
+      {
+        "id": "ann001",
+        "title": "Smells Like Teen Spirit",
+        "artist": "Nirvana",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Bitter Sweet Symphony"
+          },
+          {
+            "text": "Insomnia"
+          },
+          {
+            "text": "Smells Like Teen Spirit"
+          },
+          {
+            "text": "Macarena"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "hTWKbfoikeg"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann002",
+        "title": "Come as You Are",
+        "artist": "Nirvana",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Cher"
+          },
+          {
+            "text": "Fugees"
+          },
+          {
+            "text": "Nirvana"
+          },
+          {
+            "text": "R.E.M."
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "vabnZ9-ex7o"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann003",
+        "title": "Wannabe",
+        "artist": "Spice Girls",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Wannabe"
+          },
+          {
+            "text": "My Heart Will Go On"
+          },
+          {
+            "text": "Insomnia"
+          },
+          {
+            "text": "Smells Like Teen Spirit"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "gJLIiF15wjQ"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann004",
+        "title": "...Baby One More Time",
+        "artist": "Britney Spears",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Guns N' Roses"
+          },
+          {
+            "text": "Britney Spears"
+          },
+          {
+            "text": "Blind Melon"
+          },
+          {
+            "text": "Los del Río"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "C-u5WLJ9Yk4"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann005",
+        "title": "Wonderwall",
+        "artist": "Oasis",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Linger"
+          },
+          {
+            "text": "No Scrubs"
+          },
+          {
+            "text": "Wonderwall"
+          },
+          {
+            "text": "Killing Me Softly"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "vU05Eksc_iM"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann006",
+        "title": "Don't Look Back in Anger",
+        "artist": "Oasis",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Aqua"
+          },
+          {
+            "text": "Spice Girls"
+          },
+          {
+            "text": "Oasis"
+          },
+          {
+            "text": "Third Eye Blind"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "r8OipmKFDeM"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann007",
+        "title": "I Will Always Love You",
+        "artist": "Whitney Houston",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Macarena"
+          },
+          {
+            "text": "Gangsta's Paradise"
+          },
+          {
+            "text": "I Will Always Love You"
+          },
+          {
+            "text": "No Surprises"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "3JWTaaS7LdU"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann008",
+        "title": "My Heart Will Go On",
+        "artist": "Céline Dion",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "The Verve"
+          },
+          {
+            "text": "Céline Dion"
+          },
+          {
+            "text": "Rednex"
+          },
+          {
+            "text": "Green Day"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "FHG2oIzTlpY"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann009",
+        "title": "No Scrubs",
+        "artist": "TLC",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Creep"
+          },
+          {
+            "text": "Zombie"
+          },
+          {
+            "text": "Rhythm Is a Dancer"
+          },
+          {
+            "text": "No Scrubs"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "FrLequ6dUdM"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann010",
+        "title": "Waterfalls",
+        "artist": "TLC",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Red Hot Chili Peppers"
+          },
+          {
+            "text": "Rednex"
+          },
+          {
+            "text": "TLC"
+          },
+          {
+            "text": "Alanis Morissette"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "8WEtxJ4-sh4"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann011",
+        "title": "Gangsta's Paradise",
+        "artist": "Coolio",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Smooth"
+          },
+          {
+            "text": "No Scrubs"
+          },
+          {
+            "text": "Wannabe"
+          },
+          {
+            "text": "Gangsta's Paradise"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "SQCSxqScSVQ"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann012",
+        "title": "Killing Me Softly",
+        "artist": "Fugees",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Lou Bega"
+          },
+          {
+            "text": "Fugees"
+          },
+          {
+            "text": "Smash Mouth"
+          },
+          {
+            "text": "Backstreet Boys"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "oKOtzIo-uYw"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann013",
+        "title": "I Want It That Way",
+        "artist": "Backstreet Boys",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "I Want It That Way"
+          },
+          {
+            "text": "Torn"
+          },
+          {
+            "text": "U Can't Touch This"
+          },
+          {
+            "text": "Don't Speak"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "4fndeDfaWCg"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann014",
+        "title": "Everybody (Backstreet's Back)",
+        "artist": "Backstreet Boys",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Eiffel 65"
+          },
+          {
+            "text": "Destiny's Child"
+          },
+          {
+            "text": "Backstreet Boys"
+          },
+          {
+            "text": "Britney Spears"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "6M6samPEMpM"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann015",
+        "title": "Believe",
+        "artist": "Cher",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Barbie Girl"
+          },
+          {
+            "text": "Everybody (Backstreet's Back)"
+          },
+          {
+            "text": "Livin' la Vida Loca"
+          },
+          {
+            "text": "Believe"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "nZXRV4MezEw"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann016",
+        "title": "Torn",
+        "artist": "Natalie Imbruglia",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Natalie Imbruglia"
+          },
+          {
+            "text": "Gala"
+          },
+          {
+            "text": "Alanis Morissette"
+          },
+          {
+            "text": "Aqua"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "VV1XWJN3nJo"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann017",
+        "title": "Zombie",
+        "artist": "The Cranberries",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Blue (Da Ba Dee)"
+          },
+          {
+            "text": "Rhythm Is a Dancer"
+          },
+          {
+            "text": "Zombie"
+          },
+          {
+            "text": "No Surprises"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "6Ejga4kJUts"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann018",
+        "title": "Linger",
+        "artist": "The Cranberries",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Cher"
+          },
+          {
+            "text": "The Cranberries"
+          },
+          {
+            "text": "Snap!"
+          },
+          {
+            "text": "Britney Spears"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "G6Kspj3OO0s"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann019",
+        "title": "Losing My Religion",
+        "artist": "R.E.M.",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Semi-Charmed Life"
+          },
+          {
+            "text": "Blue (Da Ba Dee)"
+          },
+          {
+            "text": "Losing My Religion"
+          },
+          {
+            "text": "Everybody (Backstreet's Back)"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "xwtdhWltSIg"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann020",
+        "title": "Bitter Sweet Symphony",
+        "artist": "The Verve",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Blind Melon"
+          },
+          {
+            "text": "Red Hot Chili Peppers"
+          },
+          {
+            "text": "The Verve"
+          },
+          {
+            "text": "Semisonic"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "1lyu1KKwC74"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann021",
+        "title": "Rhythm Is a Dancer",
+        "artist": "Snap!",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "What Is Love"
+          },
+          {
+            "text": "Rhythm Is a Dancer"
+          },
+          {
+            "text": "I Want It That Way"
+          },
+          {
+            "text": "Smooth"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "P1Wh8Xog4q4"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann022",
+        "title": "What Is Love",
+        "artist": "Haddaway",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Oasis"
+          },
+          {
+            "text": "Soundgarden"
+          },
+          {
+            "text": "Haddaway"
+          },
+          {
+            "text": "Third Eye Blind"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "HEXWRTEbj1I"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann023",
+        "title": "Blue (Da Ba Dee)",
+        "artist": "Eiffel 65",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Losing My Religion"
+          },
+          {
+            "text": "Don't Speak"
+          },
+          {
+            "text": "Blue (Da Ba Dee)"
+          },
+          {
+            "text": "Vogue"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "frb34jzxrf0"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann024",
+        "title": "Barbie Girl",
+        "artist": "Aqua",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "The Cranberries"
+          },
+          {
+            "text": "The Cure"
+          },
+          {
+            "text": "Aqua"
+          },
+          {
+            "text": "Fugees"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "ZyhrYis509A"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann025",
+        "title": "Macarena",
+        "artist": "Los del Río",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Closing Time"
+          },
+          {
+            "text": "Semi-Charmed Life"
+          },
+          {
+            "text": "Macarena"
+          },
+          {
+            "text": "Frozen"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "zWaymcVmJ-A"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann026",
+        "title": "Mambo No. 5",
+        "artist": "Lou Bega",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Destiny's Child"
+          },
+          {
+            "text": "Lou Bega"
+          },
+          {
+            "text": "Faithless"
+          },
+          {
+            "text": "Oasis"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "EK_LN3XEcnw"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann027",
+        "title": "U Can't Touch This",
+        "artist": "MC Hammer",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "U Can't Touch This"
+          },
+          {
+            "text": "Rhythm of the Night"
+          },
+          {
+            "text": "Losing My Religion"
+          },
+          {
+            "text": "Waterfalls"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "otCpCn0l4Wo"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann028",
+        "title": "Ice Ice Baby",
+        "artist": "Vanilla Ice",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Coolio"
+          },
+          {
+            "text": "Oasis"
+          },
+          {
+            "text": "Red Hot Chili Peppers"
+          },
+          {
+            "text": "Vanilla Ice"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "rog8ou-ZepE"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann029",
+        "title": "Say My Name",
+        "artist": "Destiny's Child",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Gangsta's Paradise"
+          },
+          {
+            "text": "My Heart Will Go On"
+          },
+          {
+            "text": "Say My Name"
+          },
+          {
+            "text": "Mr. Vain"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "sQgd6MccwZc"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann030",
+        "title": "Genie in a Bottle",
+        "artist": "Christina Aguilera",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Faithless"
+          },
+          {
+            "text": "Spice Girls"
+          },
+          {
+            "text": "Christina Aguilera"
+          },
+          {
+            "text": "Semisonic"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "kIDWgqDBNXA"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann031",
+        "title": "MMMBop",
+        "artist": "Hanson",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "MMMBop"
+          },
+          {
+            "text": "Wannabe"
+          },
+          {
+            "text": "Livin' la Vida Loca"
+          },
+          {
+            "text": "Smooth"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "NHozn0YXAeE"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann032",
+        "title": "No Rain",
+        "artist": "Blind Melon",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Blind Melon"
+          },
+          {
+            "text": "Scatman John"
+          },
+          {
+            "text": "TLC"
+          },
+          {
+            "text": "Spice Girls"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "3qVPNONdF58"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann033",
+        "title": "Black Hole Sun",
+        "artist": "Soundgarden",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Black Hole Sun"
+          },
+          {
+            "text": "Zombie"
+          },
+          {
+            "text": "Don't Look Back in Anger"
+          },
+          {
+            "text": "Killing Me Softly"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "3mbBbFH9fAg"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann034",
+        "title": "Basket Case",
+        "artist": "Green Day",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Christina Aguilera"
+          },
+          {
+            "text": "Rednex"
+          },
+          {
+            "text": "Green Day"
+          },
+          {
+            "text": "Spice Girls"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "NUTGr5t3MoY"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann035",
+        "title": "Creep",
+        "artist": "Radiohead",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Be My Lover"
+          },
+          {
+            "text": "Say My Name"
+          },
+          {
+            "text": "Californication"
+          },
+          {
+            "text": "Creep"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "XFkzRNyygfk"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann036",
+        "title": "No Surprises",
+        "artist": "Radiohead",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Red Hot Chili Peppers"
+          },
+          {
+            "text": "Radiohead"
+          },
+          {
+            "text": "Darude"
+          },
+          {
+            "text": "R.E.M."
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "u5CVsCnxyXg"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann037",
+        "title": "Under the Bridge",
+        "artist": "Red Hot Chili Peppers",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Sandstorm"
+          },
+          {
+            "text": "Under the Bridge"
+          },
+          {
+            "text": "Rhythm Is a Dancer"
+          },
+          {
+            "text": "Genie in a Bottle"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "GLvohMXgcBo"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann038",
+        "title": "Californication",
+        "artist": "Red Hot Chili Peppers",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "No Doubt"
+          },
+          {
+            "text": "Metallica"
+          },
+          {
+            "text": "Destiny's Child"
+          },
+          {
+            "text": "Red Hot Chili Peppers"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "YlUKcNNmywk"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann039",
+        "title": "Nothing Else Matters",
+        "artist": "Metallica",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Genie in a Bottle"
+          },
+          {
+            "text": "What Is Love"
+          },
+          {
+            "text": "Nothing Else Matters"
+          },
+          {
+            "text": "Mambo No. 5"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "HyrWd_gfQNQ"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann040",
+        "title": "Enter Sandman",
+        "artist": "Metallica",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Metallica"
+          },
+          {
+            "text": "Blind Melon"
+          },
+          {
+            "text": "The Cranberries"
+          },
+          {
+            "text": "Los del Río"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "CD-E-LDc384"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann041",
+        "title": "November Rain",
+        "artist": "Guns N' Roses",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Zombie"
+          },
+          {
+            "text": "Vogue"
+          },
+          {
+            "text": "November Rain"
+          },
+          {
+            "text": "Enter Sandman"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "8SbUC-UaAxE"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann042",
+        "title": "Freed from Desire",
+        "artist": "Gala",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Vanilla Ice"
+          },
+          {
+            "text": "Third Eye Blind"
+          },
+          {
+            "text": "Red Hot Chili Peppers"
+          },
+          {
+            "text": "Gala"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Qvu033SBMYU"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann043",
+        "title": "Insomnia",
+        "artist": "Faithless",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Insomnia"
+          },
+          {
+            "text": "Say My Name"
+          },
+          {
+            "text": "What Is Love"
+          },
+          {
+            "text": "No Limit"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Xz-8rlqcC5I"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann044",
+        "title": "Sandstorm",
+        "artist": "Darude",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Ricky Martin"
+          },
+          {
+            "text": "Scatman John"
+          },
+          {
+            "text": "The Cranberries"
+          },
+          {
+            "text": "Darude"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "5Rk8u2FTaG0"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann045",
+        "title": "Be My Lover",
+        "artist": "La Bouche",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Be My Lover"
+          },
+          {
+            "text": "Gangsta's Paradise"
+          },
+          {
+            "text": "Barbie Girl"
+          },
+          {
+            "text": "Don't Look Back in Anger"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "ViP87WipSm0"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann046",
+        "title": "Rhythm of the Night",
+        "artist": "Corona",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Smash Mouth"
+          },
+          {
+            "text": "Los del Río"
+          },
+          {
+            "text": "Corona"
+          },
+          {
+            "text": "Eiffel 65"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "OnT58cIJSpw"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann047",
+        "title": "Scatman (Ski-Ba-Bop-Ba-Dop-Bop)",
+        "artist": "Scatman John",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "R.E.M."
+          },
+          {
+            "text": "Scatman John"
+          },
+          {
+            "text": "Third Eye Blind"
+          },
+          {
+            "text": "Backstreet Boys"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Hy8kmNEo1i8"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann048",
+        "title": "Cotton Eye Joe",
+        "artist": "Rednex",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "R.E.M."
+          },
+          {
+            "text": "Rednex"
+          },
+          {
+            "text": "Culture Beat"
+          },
+          {
+            "text": "Snap!"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "HAlspX_kjL4"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann049",
+        "title": "All I Want for Christmas Is You",
+        "artist": "Mariah Carey",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Oasis"
+          },
+          {
+            "text": "Mariah Carey"
+          },
+          {
+            "text": "Darude"
+          },
+          {
+            "text": "Vanilla Ice"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "aAkMkVFwAoo"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann050",
+        "title": "Fantasy",
+        "artist": "Mariah Carey",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Culture Beat"
+          },
+          {
+            "text": "Natalie Imbruglia"
+          },
+          {
+            "text": "Mariah Carey"
+          },
+          {
+            "text": "Blind Melon"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "qq09UkPRdFY"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann051",
+        "title": "Don't Speak",
+        "artist": "No Doubt",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Sandstorm"
+          },
+          {
+            "text": "Don't Speak"
+          },
+          {
+            "text": "Genie in a Bottle"
+          },
+          {
+            "text": "No Scrubs"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "TR3Vdo5etCQ"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann052",
+        "title": "Iris",
+        "artist": "Goo Goo Dolls",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Goo Goo Dolls"
+          },
+          {
+            "text": "Guns N' Roses"
+          },
+          {
+            "text": "TLC"
+          },
+          {
+            "text": "Hanson"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "NdYWuo9OFAw"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann053",
+        "title": "Semi-Charmed Life",
+        "artist": "Third Eye Blind",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Semi-Charmed Life"
+          },
+          {
+            "text": "All Star"
+          },
+          {
+            "text": "Song 2"
+          },
+          {
+            "text": "MMMBop"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "beINamVRGy4"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann054",
+        "title": "Closing Time",
+        "artist": "Semisonic",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Semisonic"
+          },
+          {
+            "text": "Metallica"
+          },
+          {
+            "text": "Ricky Martin"
+          },
+          {
+            "text": "Soundgarden"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "xGytDsqkQY8"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann055",
+        "title": "Vogue",
+        "artist": "Madonna",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Vogue"
+          },
+          {
+            "text": "Enter Sandman"
+          },
+          {
+            "text": "November Rain"
+          },
+          {
+            "text": "I Will Always Love You"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "GuJQSAiODqI"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann056",
+        "title": "Frozen",
+        "artist": "Madonna",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Natalie Imbruglia"
+          },
+          {
+            "text": "Madonna"
+          },
+          {
+            "text": "Britney Spears"
+          },
+          {
+            "text": "Smash Mouth"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "XS088Opj9o0"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann057",
+        "title": "All Star",
+        "artist": "Smash Mouth",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Wannabe"
+          },
+          {
+            "text": "Livin' la Vida Loca"
+          },
+          {
+            "text": "U Can't Touch This"
+          },
+          {
+            "text": "All Star"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "L_jWHffIx5E"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann058",
+        "title": "Smooth",
+        "artist": "Santana & Rob Thomas",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Metallica"
+          },
+          {
+            "text": "Spice Girls"
+          },
+          {
+            "text": "Green Day"
+          },
+          {
+            "text": "Santana & Rob Thomas"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "6Whgn_iE5uc"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann059",
+        "title": "Livin' la Vida Loca",
+        "artist": "Ricky Martin",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Basket Case"
+          },
+          {
+            "text": "Smells Like Teen Spirit"
+          },
+          {
+            "text": "Be My Lover"
+          },
+          {
+            "text": "Livin' la Vida Loca"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "p47fEXGabaY"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann060",
+        "title": "Friday I'm in Love",
+        "artist": "The Cure",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "The Cure"
+          },
+          {
+            "text": "La Bouche"
+          },
+          {
+            "text": "Red Hot Chili Peppers"
+          },
+          {
+            "text": "Coolio"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "KvzlEfBYKVw"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann061",
+        "title": "Mr. Vain",
+        "artist": "Culture Beat",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Rhythm Is a Dancer"
+          },
+          {
+            "text": "Gangsta's Paradise"
+          },
+          {
+            "text": "Creep"
+          },
+          {
+            "text": "Mr. Vain"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "ZMtf_ouMTHw"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann062",
+        "title": "No Limit",
+        "artist": "2 Unlimited",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Blind Melon"
+          },
+          {
+            "text": "R.E.M."
+          },
+          {
+            "text": "The Cranberries"
+          },
+          {
+            "text": "2 Unlimited"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "HMTCw8CtX0E"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "ann063",
+        "title": "Song 2",
+        "artist": "Blur",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Song 2"
+          },
+          {
+            "text": "Black Hole Sun"
+          },
+          {
+            "text": "Mambo No. 5"
+          },
+          {
+            "text": "Frozen"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "SSbBvKaM6sk"
+        },
+        "start": 15
+      },
+      {
+        "id": "ann064",
+        "title": "Ironic",
+        "artist": "Alanis Morissette",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Metallica"
+          },
+          {
+            "text": "The Cure"
+          },
+          {
+            "text": "Lou Bega"
+          },
+          {
+            "text": "Alanis Morissette"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Jne9t8sHpUc"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      }
+    ]
+  },
+  {
     "id": "dessins-animes",
     "name": "Dessins animés",
     "emoji": "🐭",
@@ -16,16 +11576,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Les Chevaliers du Zodiaque"
+            "text": "Nicky Larson"
           },
           {
-            "text": "Tom-Tom et Nana"
+            "text": "Winx Club"
           },
           {
             "text": "Pokémon"
           },
           {
-            "text": "Albator"
+            "text": "Totally Spies"
           }
         ],
         "correct": [
@@ -47,13 +11607,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Yu-Gi-Oh!"
+            "text": "Bob l'éponge"
           },
           {
-            "text": "Dora l'exploratrice"
+            "text": "Tom Sawyer"
           },
           {
-            "text": "Capitaine Flam"
+            "text": "Code Lyoko"
           },
           {
             "text": "Dragon Ball Z"
@@ -78,16 +11638,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Il était une fois... la vie"
+            "text": "Bibifoc"
           },
           {
             "text": "Olive et Tom"
           },
           {
-            "text": "Les Razmoket"
+            "text": "Rémi sans famille"
           },
           {
-            "text": "Ulysse 31"
+            "text": "Albator"
           }
         ],
         "correct": [
@@ -109,16 +11669,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Princesse Sarah"
+            "text": "Les Mondes engloutis"
           },
           {
-            "text": "Albator"
+            "text": "Totally Spies"
           },
           {
             "text": "Les Chevaliers du Zodiaque"
           },
           {
-            "text": "Franklin"
+            "text": "Princesse Sarah"
           }
         ],
         "correct": [
@@ -140,13 +11700,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Babar"
+            "text": "Naruto"
           },
           {
             "text": "Pokémon"
           },
           {
-            "text": "La Bande à Picsou"
+            "text": "Les Razmoket"
           },
           {
             "text": "Nicky Larson"
@@ -171,16 +11731,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Ulysse 31"
+            "text": "Capitaine Flam"
           },
           {
-            "text": "Princesse Sarah"
+            "text": "Popeye"
           },
           {
             "text": "Inspecteur Gadget"
           },
           {
-            "text": "Les Mystérieuses Cités d'or"
+            "text": "Goldorak"
           }
         ],
         "correct": [
@@ -205,13 +11765,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Les Mystérieuses Cités d'or"
           },
           {
-            "text": "Digimon"
-          },
-          {
             "text": "Les Tortues Ninja"
           },
           {
-            "text": "Les Schtroumpfs"
+            "text": "Il était une fois... la vie"
+          },
+          {
+            "text": "Digimon"
           }
         ],
         "correct": [
@@ -233,16 +11793,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Dora l'exploratrice"
+            "text": "Tom Sawyer"
           },
           {
-            "text": "Code Lyoko"
+            "text": "Tom-Tom et Nana"
           },
           {
             "text": "Ulysse 31"
           },
           {
-            "text": "Les Gummi"
+            "text": "Kim Possible"
           }
         ],
         "correct": [
@@ -264,13 +11824,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Princesse Sarah"
+            "text": "Popeye"
           },
           {
-            "text": "Code Lyoko"
+            "text": "Les Schtroumpfs"
           },
           {
-            "text": "Titeuf"
+            "text": "Foot 2 Rue"
           },
           {
             "text": "Goldorak"
@@ -294,16 +11854,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Nicky Larson"
+            "text": "Inspecteur Gadget"
           },
           {
             "text": "Capitaine Flam"
           },
           {
-            "text": "Les Simpson"
+            "text": "Oui-Oui"
           },
           {
-            "text": "Franklin"
+            "text": "Naruto"
           }
         ],
         "correct": [
@@ -325,16 +11885,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Winx Club"
+            "text": "Les Gummi"
           },
           {
             "text": "Albator"
           },
           {
-            "text": "Les Schtroumpfs"
+            "text": "Sailor Moon"
           },
           {
-            "text": "Code Lyoko"
+            "text": "Les Schtroumpfs"
           }
         ],
         "correct": [
@@ -358,13 +11918,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Candy"
           },
           {
-            "text": "Les Razmoket"
+            "text": "Rémi sans famille"
           },
           {
-            "text": "Digimon"
+            "text": "Les Tortues Ninja"
           },
           {
-            "text": "Tom-Tom et Nana"
+            "text": "Winx Club"
           }
         ],
         "correct": [
@@ -385,13 +11945,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Oui-Oui"
+            "text": "MASK"
           },
           {
-            "text": "Totally Spies"
+            "text": "Foot 2 Rue"
           },
           {
-            "text": "Les Tortues Ninja"
+            "text": "Les Razmoket"
           },
           {
             "text": "Code Lyoko"
@@ -415,16 +11975,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Scooby-Doo"
+            "text": "Maya l'abeille"
           },
           {
             "text": "Totally Spies"
           },
           {
-            "text": "Digimon"
+            "text": "Les Tortues Ninja"
           },
           {
-            "text": "Albator"
+            "text": "Titeuf"
           }
         ],
         "correct": [
@@ -445,13 +12005,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "One Piece"
+            "text": "Les Bisounours"
           },
           {
-            "text": "Les Gummi"
+            "text": "Kim Possible"
           },
           {
-            "text": "Naruto"
+            "text": "Jem et les Hologrammes"
           },
           {
             "text": "Titeuf"
@@ -475,10 +12035,10 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Maya l'abeille"
+            "text": "Bibifoc"
           },
           {
-            "text": "Dora l'exploratrice"
+            "text": "MASK"
           },
           {
             "text": "Oggy et les Cafards"
@@ -505,7 +12065,7 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Goldorak"
+            "text": "Albator"
           },
           {
             "text": "Dragon Ball Z"
@@ -514,7 +12074,7 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Les Schtroumpfs"
           },
           {
-            "text": "Nicky Larson"
+            "text": "Les Mystérieuses Cités d'or"
           }
         ],
         "correct": [
@@ -535,16 +12095,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Code Lyoko"
+            "text": "Les Schtroumpfs"
           },
           {
             "text": "Tom-Tom et Nana"
           },
           {
-            "text": "Kim Possible"
+            "text": "Les Fous du volant"
           },
           {
-            "text": "Titeuf"
+            "text": "Beyblade"
           }
         ],
         "correct": [
@@ -565,13 +12125,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Les Chevaliers du Zodiaque"
+            "text": "Nicky Larson"
           },
           {
-            "text": "Jeanne et Serge"
+            "text": "Docteur Snuggles"
           },
           {
-            "text": "Les Gummi"
+            "text": "Kim Possible"
           },
           {
             "text": "Foot 2 Rue"
@@ -598,10 +12158,10 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Yu-Gi-Oh!"
           },
           {
-            "text": "Les Schtroumpfs"
+            "text": "Winx Club"
           },
           {
-            "text": "Il était une fois... la vie"
+            "text": "Bibifoc"
           },
           {
             "text": "Olive et Tom"
@@ -625,13 +12185,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "T'choupi"
+            "text": "Jeanne et Serge"
           },
           {
-            "text": "Maya l'abeille"
+            "text": "Les Entrechats"
           },
           {
-            "text": "Les Schtroumpfs"
+            "text": "Miraculous Ladybug"
           },
           {
             "text": "Beyblade"
@@ -655,16 +12215,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Phinéas et Ferb"
+            "text": "Heidi"
           },
           {
-            "text": "Les Schtroumpfs"
+            "text": "Winx Club"
           },
           {
             "text": "Digimon"
           },
           {
-            "text": "Sailor Moon"
+            "text": "La Bande à Picsou"
           }
         ],
         "correct": [
@@ -685,13 +12245,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Ulysse 31"
+            "text": "Capitaine Flam"
           },
           {
-            "text": "Code Lyoko"
+            "text": "Les Schtroumpfs"
           },
           {
-            "text": "Nicky Larson"
+            "text": "Inspecteur Gadget"
           },
           {
             "text": "Sailor Moon"
@@ -715,16 +12275,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Scooby-Doo"
+            "text": "Maya l'abeille"
           },
           {
-            "text": "Babar"
+            "text": "Naruto"
           },
           {
             "text": "Winx Club"
           },
           {
-            "text": "La Bande à Picsou"
+            "text": "Phinéas et Ferb"
           }
         ],
         "correct": [
@@ -748,13 +12308,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Miraculous Ladybug"
           },
           {
-            "text": "Les Chevaliers du Zodiaque"
+            "text": "Nicky Larson"
           },
           {
-            "text": "One Piece"
+            "text": "Les Bisounours"
           },
           {
-            "text": "Totally Spies"
+            "text": "Tom-Tom et Nana"
           }
         ],
         "correct": [
@@ -779,13 +12339,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Bob l'éponge"
           },
           {
-            "text": "Phinéas et Ferb"
+            "text": "Belle et Sébastien"
           },
           {
-            "text": "Nicky Larson"
+            "text": "Inspecteur Gadget"
           },
           {
-            "text": "Totally Spies"
+            "text": "Tom-Tom et Nana"
           }
         ],
         "correct": [
@@ -806,13 +12366,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Les Schtroumpfs"
+            "text": "Digimon"
           },
           {
-            "text": "Dora l'exploratrice"
+            "text": "MASK"
           },
           {
-            "text": "Les Tortues Ninja"
+            "text": "Les Razmoket"
           },
           {
             "text": "Les Simpson"
@@ -837,13 +12397,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Inspecteur Gadget"
+            "text": "Ulysse 31"
           },
           {
-            "text": "Princesse Sarah"
+            "text": "Les Mondes engloutis"
           },
           {
-            "text": "Titeuf"
+            "text": "Yu-Gi-Oh!"
           },
           {
             "text": "Scooby-Doo"
@@ -867,16 +12427,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Dora l'exploratrice"
+            "text": "Tom Sawyer"
           },
           {
-            "text": "Phinéas et Ferb"
+            "text": "Heidi"
           },
           {
             "text": "Les Tortues Ninja"
           },
           {
-            "text": "Les Simpson"
+            "text": "Maya l'abeille"
           }
         ],
         "correct": [
@@ -897,16 +12457,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Capitaine Flam"
+            "text": "Code Lyoko"
           },
           {
             "text": "La Bande à Picsou"
           },
           {
-            "text": "T'choupi"
+            "text": "Tom Sawyer"
           },
           {
-            "text": "Dora l'exploratrice"
+            "text": "Jeanne et Serge"
           }
         ],
         "correct": [
@@ -927,16 +12487,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Les Chevaliers du Zodiaque"
+            "text": "Nicky Larson"
           },
           {
             "text": "Tic et Tac"
           },
           {
-            "text": "Dora l'exploratrice"
+            "text": "Tom Sawyer"
           },
           {
-            "text": "Yu-Gi-Oh!"
+            "text": "Bob l'éponge"
           }
         ],
         "correct": [
@@ -960,13 +12520,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Les Gummi"
           },
           {
-            "text": "Albator"
+            "text": "Titeuf"
           },
           {
-            "text": "Beyblade"
+            "text": "Les Simpson"
           },
           {
-            "text": "Princesse Sarah"
+            "text": "Popeye"
           }
         ],
         "correct": [
@@ -987,13 +12547,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Kim Possible"
-          },
-          {
-            "text": "Les Tortues Ninja"
+            "text": "Les Fous du volant"
           },
           {
             "text": "Les Razmoket"
+          },
+          {
+            "text": "Heidi"
           },
           {
             "text": "Babar"
@@ -1021,13 +12581,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Franklin"
           },
           {
-            "text": "Pokémon"
+            "text": "Dragon Ball Z"
           },
           {
-            "text": "Beyblade"
+            "text": "Les Simpson"
           },
           {
-            "text": "Goldorak"
+            "text": "Candy"
           }
         ],
         "correct": [
@@ -1051,13 +12611,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "T'choupi"
           },
           {
-            "text": "Franklin"
+            "text": "Tom Sawyer"
           },
           {
-            "text": "Yu-Gi-Oh!"
+            "text": "Bob l'éponge"
           },
           {
-            "text": "Sailor Moon"
+            "text": "Les Gummi"
           }
         ],
         "correct": [
@@ -1078,16 +12638,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Code Lyoko"
+            "text": "Les Schtroumpfs"
           },
           {
-            "text": "Inspecteur Gadget"
+            "text": "Ulysse 31"
           },
           {
             "text": "Dora l'exploratrice"
           },
           {
-            "text": "Les Mystérieuses Cités d'or"
+            "text": "Goldorak"
           }
         ],
         "correct": [
@@ -1108,16 +12668,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Phinéas et Ferb"
+            "text": "Heidi"
           },
           {
             "text": "Oui-Oui"
           },
           {
-            "text": "Digimon"
+            "text": "La Bande à Picsou"
           },
           {
-            "text": "Les Razmoket"
+            "text": "Il était une fois... l'Espace"
           }
         ],
         "correct": [
@@ -1138,16 +12698,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Yu-Gi-Oh!"
+            "text": "Bob l'éponge"
           },
           {
-            "text": "Inspecteur Gadget"
+            "text": "Ulysse 31"
           },
           {
             "text": "Maya l'abeille"
           },
           {
-            "text": "Miraculous Ladybug"
+            "text": "T'choupi"
           }
         ],
         "correct": [
@@ -1168,10 +12728,10 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Les Mystérieuses Cités d'or"
+            "text": "Goldorak"
           },
           {
-            "text": "Winx Club"
+            "text": "Babar"
           },
           {
             "text": "Dragon Ball Z"
@@ -1199,16 +12759,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Sailor Moon"
+            "text": "La Bande à Picsou"
           },
           {
             "text": "Les Razmoket"
           },
           {
-            "text": "One Piece"
+            "text": "Les Bisounours"
           },
           {
-            "text": "Beyblade"
+            "text": "Scooby-Doo"
           }
         ],
         "correct": [
@@ -1229,16 +12789,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Dora l'exploratrice"
+            "text": "Les Minipouss"
           },
           {
             "text": "Phinéas et Ferb"
           },
           {
-            "text": "Les Schtroumpfs"
+            "text": "Sailor Moon"
           },
           {
-            "text": "Il était une fois... la vie"
+            "text": "Il était une fois... l'Espace"
           }
         ],
         "correct": [
@@ -1259,16 +12819,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Candy"
+            "text": "Oggy et les Cafards"
           },
           {
             "text": "Kim Possible"
           },
           {
-            "text": "Babar"
+            "text": "Naruto"
           },
           {
-            "text": "Oggy et les Cafards"
+            "text": "Beyblade"
           }
         ],
         "correct": [
@@ -1292,13 +12852,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "One Piece"
           },
           {
-            "text": "Code Lyoko"
+            "text": "Les Schtroumpfs"
           },
           {
-            "text": "Winx Club"
+            "text": "Les Gummi"
           },
           {
-            "text": "Les Mystérieuses Cités d'or"
+            "text": "Capitaine Flam"
           }
         ],
         "correct": [
@@ -1323,13 +12883,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Naruto"
           },
           {
-            "text": "Oui-Oui"
+            "text": "Les Entrechats"
           },
           {
-            "text": "Les Razmoket"
+            "text": "Heidi"
           },
           {
-            "text": "Franklin"
+            "text": "Tom Sawyer"
           }
         ],
         "correct": [
@@ -1351,13 +12911,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Maya l'abeille"
+            "text": "Bibifoc"
           },
           {
-            "text": "Oggy et les Cafards"
+            "text": "Beyblade"
           },
           {
-            "text": "Olive et Tom"
+            "text": "Les Chevaliers du Zodiaque"
           },
           {
             "text": "Princesse Sarah"
@@ -1382,16 +12942,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Tom-Tom et Nana"
+            "text": "Winx Club"
           },
           {
             "text": "Jeanne et Serge"
           },
           {
-            "text": "Sailor Moon"
+            "text": "Les Gummi"
           },
           {
-            "text": "Capitaine Flam"
+            "text": "Totally Spies"
           }
         ],
         "correct": [
@@ -1403,6 +12963,456 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "id": "A99lNsZRtg8"
         },
         "start": 15,
+        "question": "De quel dessin animé vient ce morceau ?",
+        "kind": "le dessin animé"
+      },
+      {
+        "id": "des047",
+        "title": "Générique",
+        "artist": "Tom Sawyer",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Winx Club"
+          },
+          {
+            "text": "Rémi sans famille"
+          },
+          {
+            "text": "Tom Sawyer"
+          },
+          {
+            "text": "Belle et Sébastien"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "xbo-hFs6cI8"
+        },
+        "question": "De quel dessin animé vient ce morceau ?",
+        "kind": "le dessin animé"
+      },
+      {
+        "id": "des049",
+        "title": "Générique",
+        "artist": "MASK",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "La Bande à Picsou"
+          },
+          {
+            "text": "Nicky Larson"
+          },
+          {
+            "text": "Bibifoc"
+          },
+          {
+            "text": "MASK"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "6UBPcqjph28"
+        },
+        "question": "De quel dessin animé vient ce morceau ?",
+        "kind": "le dessin animé"
+      },
+      {
+        "id": "des050",
+        "title": "Générique",
+        "artist": "Les Minipouss",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Goldorak"
+          },
+          {
+            "text": "Les Minipouss"
+          },
+          {
+            "text": "Jeanne et Serge"
+          },
+          {
+            "text": "MASK"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "JH1InBdjC_8"
+        },
+        "question": "De quel dessin animé vient ce morceau ?",
+        "kind": "le dessin animé"
+      },
+      {
+        "id": "des051",
+        "title": "Générique",
+        "artist": "Les Entrechats",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Il était une fois... l'Espace"
+          },
+          {
+            "text": "Scooby-Doo"
+          },
+          {
+            "text": "Les Entrechats"
+          },
+          {
+            "text": "Les Fous du volant"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "CKEenLbdi4o"
+        },
+        "question": "De quel dessin animé vient ce morceau ?",
+        "kind": "le dessin animé"
+      },
+      {
+        "id": "des052",
+        "title": "Générique",
+        "artist": "Bibifoc",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Kim Possible"
+          },
+          {
+            "text": "Les Mystérieuses Cités d'or"
+          },
+          {
+            "text": "Goldorak"
+          },
+          {
+            "text": "Bibifoc"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "q3zfs8N1Q8c"
+        },
+        "question": "De quel dessin animé vient ce morceau ?",
+        "kind": "le dessin animé"
+      },
+      {
+        "id": "des053",
+        "title": "Générique",
+        "artist": "Rémi sans famille",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Albator"
+          },
+          {
+            "text": "Rémi sans famille"
+          },
+          {
+            "text": "Miraculous Ladybug"
+          },
+          {
+            "text": "Jem et les Hologrammes"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "jIH9MGwTYz8"
+        },
+        "question": "De quel dessin animé vient ce morceau ?",
+        "kind": "le dessin animé"
+      },
+      {
+        "id": "des054",
+        "title": "Générique",
+        "artist": "Il était une fois... l'Espace",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Il était une fois... l'Espace"
+          },
+          {
+            "text": "Les Minipouss"
+          },
+          {
+            "text": "Belle et Sébastien"
+          },
+          {
+            "text": "Bibifoc"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "f-7gRm3zPbc"
+        },
+        "question": "De quel dessin animé vient ce morceau ?",
+        "kind": "le dessin animé"
+      },
+      {
+        "id": "des055",
+        "title": "Générique",
+        "artist": "Heidi",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Albator"
+          },
+          {
+            "text": "Heidi"
+          },
+          {
+            "text": "Franklin"
+          },
+          {
+            "text": "Les Razmoket"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "FUb9Pg7KmEM"
+        },
+        "question": "De quel dessin animé vient ce morceau ?",
+        "kind": "le dessin animé"
+      },
+      {
+        "id": "des056",
+        "title": "Générique",
+        "artist": "Belle et Sébastien",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Les Entrechats"
+          },
+          {
+            "text": "Les Schtroumpfs"
+          },
+          {
+            "text": "Belle et Sébastien"
+          },
+          {
+            "text": "Naruto"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "d6r_EHuv22I"
+        },
+        "question": "De quel dessin animé vient ce morceau ?",
+        "kind": "le dessin animé"
+      },
+      {
+        "id": "des057",
+        "title": "Générique",
+        "artist": "Les Fous du volant",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Winx Club"
+          },
+          {
+            "text": "Les Fous du volant"
+          },
+          {
+            "text": "Sailor Moon"
+          },
+          {
+            "text": "Tom-Tom et Nana"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "zMc407gYZa4"
+        },
+        "question": "De quel dessin animé vient ce morceau ?",
+        "kind": "le dessin animé"
+      },
+      {
+        "id": "des058",
+        "title": "Générique",
+        "artist": "Les Bisounours",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Les Bisounours"
+          },
+          {
+            "text": "Tom-Tom et Nana"
+          },
+          {
+            "text": "Princesse Sarah"
+          },
+          {
+            "text": "Miraculous Ladybug"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "NMLO_lEy-yE"
+        },
+        "question": "De quel dessin animé vient ce morceau ?",
+        "kind": "le dessin animé"
+      },
+      {
+        "id": "des059",
+        "title": "Générique",
+        "artist": "Jem et les Hologrammes",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Jem et les Hologrammes"
+          },
+          {
+            "text": "La Bande à Picsou"
+          },
+          {
+            "text": "Franklin"
+          },
+          {
+            "text": "MASK"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "b5sEwLW434I"
+        },
+        "question": "De quel dessin animé vient ce morceau ?",
+        "kind": "le dessin animé"
+      },
+      {
+        "id": "des060",
+        "title": "Générique",
+        "artist": "Les Mondes engloutis",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Albator"
+          },
+          {
+            "text": "Les Mondes engloutis"
+          },
+          {
+            "text": "Tom Sawyer"
+          },
+          {
+            "text": "Inspecteur Gadget"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "bRoQO1mWE9U"
+        },
+        "question": "De quel dessin animé vient ce morceau ?",
+        "kind": "le dessin animé"
+      },
+      {
+        "id": "des061",
+        "title": "Générique",
+        "artist": "Popeye",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Popeye"
+          },
+          {
+            "text": "Yu-Gi-Oh!"
+          },
+          {
+            "text": "Beyblade"
+          },
+          {
+            "text": "Maya l'abeille"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "3Aw50uxihE4"
+        },
+        "question": "De quel dessin animé vient ce morceau ?",
+        "kind": "le dessin animé"
+      },
+      {
+        "id": "des062",
+        "title": "Générique",
+        "artist": "Docteur Snuggles",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Totally Spies"
+          },
+          {
+            "text": "Scooby-Doo"
+          },
+          {
+            "text": "Les Bisounours"
+          },
+          {
+            "text": "Docteur Snuggles"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "TPTrbgTaKlo"
+        },
         "question": "De quel dessin animé vient ce morceau ?",
         "kind": "le dessin animé"
       }
@@ -1790,7 +13800,7 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Supercalifragilistic"
           },
           {
-            "text": "L' air Du Vent"
+            "text": "L'Air du vent"
           }
         ],
         "correct": [
@@ -1897,25 +13907,25 @@ export const GENERATED_THEMES: BlindTheme[] = [
       },
       {
         "id": "dis017",
-        "title": "L' Univers de Jean-Christophe",
+        "title": "L'Univers de Jean-Christophe",
         "artist": "Winnie l'Ourson",
         "ask": "title",
         "choices": [
           {
-            "text": "L' Univers de Jean-Christophe"
+            "text": "L'amour est éternel"
           },
           {
-            "text": "Ce rêve bleu"
+            "text": "L'Univers de Jean-Christophe"
           },
           {
-            "text": "Chanson Magique"
+            "text": "Libérée, Délivrée"
           },
           {
-            "text": "Comme un homme"
+            "text": "Hakuna Matata"
           }
         ],
         "correct": [
-          0
+          1
         ],
         "seconds": 15,
         "source": {
@@ -2165,25 +14175,25 @@ export const GENERATED_THEMES: BlindTheme[] = [
       },
       {
         "id": "dis026",
-        "title": "L' air Du Vent",
+        "title": "L'Air du vent",
         "artist": "Pocahontas",
         "ask": "artist",
         "choices": [
           {
-            "text": "Rox et Rouky"
-          },
-          {
             "text": "Pocahontas"
           },
           {
-            "text": "La Belle au bois dormant"
+            "text": "Alice au pays des merveilles"
           },
           {
-            "text": "Mary Poppins"
+            "text": "Bambi"
+          },
+          {
+            "text": "Cendrillon"
           }
         ],
         "correct": [
-          1
+          0
         ],
         "seconds": 15,
         "source": {
@@ -2536,19 +14546,19 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "id": "fil001",
         "title": "Thème principal",
         "artist": "Star Wars",
-        "ask": "title",
+        "ask": "artist",
         "choices": [
           {
-            "text": "City of Stars"
+            "text": "Terminator"
           },
           {
-            "text": "Hedwig's Theme"
+            "text": "Indiana Jones"
           },
           {
-            "text": "Moon River"
+            "text": "Easy Rider"
           },
           {
-            "text": "Thème principal"
+            "text": "Star Wars"
           }
         ],
         "correct": [
@@ -2559,7 +14569,9 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "54hoKbTWon4"
         },
-        "start": 15
+        "start": 15,
+        "question": "De quel film vient ce morceau ?",
+        "kind": "le film"
       },
       {
         "id": "fil002",
@@ -2568,16 +14580,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Barbie"
+            "text": "Top Gun : Maverick"
           },
           {
             "text": "Star Wars"
           },
           {
-            "text": "Interstellar"
+            "text": "Top Gun"
           },
           {
-            "text": "Le Parrain"
+            "text": "Les Choristes"
           }
         ],
         "correct": [
@@ -2599,16 +14611,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Skyfall"
+            "text": "Una mattina"
           },
           {
             "text": "Hedwig's Theme"
           },
           {
-            "text": "What a Feeling"
+            "text": "Thème de Terminator"
           },
           {
-            "text": "Let It Go"
+            "text": "A Whole New World"
           }
         ],
         "correct": [
@@ -2631,13 +14643,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Indiana Jones"
           },
           {
-            "text": "Intouchables"
+            "text": "8 Mile"
           },
           {
-            "text": "Easy Rider"
+            "text": "Thor : Ragnarok"
           },
           {
-            "text": "Les Choristes"
+            "text": "La Fièvre du samedi soir"
           }
         ],
         "correct": [
@@ -2662,13 +14674,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Jurassic Park"
           },
           {
-            "text": "Requiem for a Dream"
+            "text": "Transformers"
           },
           {
-            "text": "Les Parapluies de Cherbourg"
+            "text": "Dragons"
           },
           {
-            "text": "Le Professionnel"
+            "text": "8 Mile"
           }
         ],
         "correct": [
@@ -2690,13 +14702,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Pulp Fiction"
+            "text": "Superman"
           },
           {
-            "text": "Psychose"
+            "text": "Reservoir Dogs"
           },
           {
-            "text": "OSS 117 : Le Caire"
+            "text": "Batman Begins"
           },
           {
             "text": "Les Dents de la mer"
@@ -2724,13 +14736,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "E.T."
           },
           {
-            "text": "Esprits rebelles"
+            "text": "Il était une fois dans l'Ouest"
           },
           {
-            "text": "La Boum"
+            "text": "Men in Black"
           },
           {
-            "text": "Batman"
+            "text": "Star Wars : La Menace fantôme"
           }
         ],
         "correct": [
@@ -2752,16 +14764,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Spectre"
+            "text": "Aladdin"
           },
           {
             "text": "Retour vers le futur"
           },
           {
-            "text": "Les Dents de la mer"
+            "text": "E.T."
           },
           {
-            "text": "Le Bon, la Brute et le Truand"
+            "text": "Inception"
           }
         ],
         "correct": [
@@ -2783,13 +14795,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Men in Black"
+            "text": "I Don't Want to Miss a Thing"
           },
           {
-            "text": "Kiss from a Rose"
+            "text": "Nightcall"
           },
           {
-            "text": "I Will Always Love You"
+            "text": "Now We Are Free"
           },
           {
             "text": "He's a Pirate"
@@ -2812,13 +14824,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "L'espion qui m'aimait"
+            "text": "Cars"
           },
           {
-            "text": "La Reine des Neiges"
+            "text": "Vaiana"
           },
           {
-            "text": "Vivre et laisser mourir"
+            "text": "Toy Story"
           },
           {
             "text": "Le Seigneur des anneaux"
@@ -2838,21 +14850,21 @@ export const GENERATED_THEMES: BlindTheme[] = [
       },
       {
         "id": "fil011",
-        "title": "Gonna Fly Now",
-        "artist": "Rocky",
+        "title": "Eye of the Tiger",
+        "artist": "Rocky III",
         "ask": "title",
         "choices": [
           {
-            "text": "Don't You Forget About Me"
+            "text": "Immigrant Song"
           },
           {
-            "text": "Gonna Fly Now"
+            "text": "Eye of the Tiger"
           },
           {
-            "text": "Danger Zone"
+            "text": "Axel F"
           },
           {
-            "text": "Lose Yourself"
+            "text": "How Far I'll Go"
           }
         ],
         "correct": [
@@ -2861,36 +14873,36 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "seconds": 15,
         "source": {
           "type": "youtube",
-          "id": "LOyHMftfbGA"
+          "id": "ob8TNqQw2hY"
         },
         "start": 15
       },
       {
         "id": "fil012",
-        "title": "Eye of the Tiger",
-        "artist": "Rocky III",
+        "title": "My Heart Will Go On",
+        "artist": "Titanic",
         "ask": "artist",
         "choices": [
           {
-            "text": "Gladiator"
+            "text": "Drive"
           },
           {
-            "text": "Bodyguard"
+            "text": "Titanic"
           },
           {
-            "text": "Rocky III"
+            "text": "Star Wars : La Menace fantôme"
           },
           {
-            "text": "Breakfast Club"
+            "text": "La Soupe aux choux"
           }
         ],
         "correct": [
-          2
+          1
         ],
         "seconds": 15,
         "source": {
           "type": "youtube",
-          "id": "ob8TNqQw2hY"
+          "id": "F2RnxZnubCM"
         },
         "start": 15,
         "question": "De quel film vient ce morceau ?",
@@ -2898,59 +14910,59 @@ export const GENERATED_THEMES: BlindTheme[] = [
       },
       {
         "id": "fil013",
-        "title": "My Heart Will Go On",
-        "artist": "Titanic",
+        "title": "I Will Always Love You",
+        "artist": "Bodyguard",
         "ask": "title",
         "choices": [
           {
-            "text": "Nobody Does It Better"
+            "text": "Singin' in the Rain"
           },
           {
-            "text": "Skyfall"
+            "text": "I Will Always Love You"
           },
           {
-            "text": "My Heart Will Go On"
+            "text": "Bohemian Rhapsody"
           },
           {
-            "text": "You're the One That I Want"
+            "text": "Born to Be Wild"
           }
         ],
         "correct": [
-          2
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "youtube",
-          "id": "F2RnxZnubCM"
-        },
-        "start": 15
-      },
-      {
-        "id": "fil014",
-        "title": "I Will Always Love You",
-        "artist": "Bodyguard",
-        "ask": "artist",
-        "choices": [
-          {
-            "text": "L'espion qui m'aimait"
-          },
-          {
-            "text": "Goldfinger"
-          },
-          {
-            "text": "Armageddon"
-          },
-          {
-            "text": "Bodyguard"
-          }
-        ],
-        "correct": [
-          3
+          1
         ],
         "seconds": 15,
         "source": {
           "type": "youtube",
           "id": "3JWTaaS7LdU"
+        },
+        "start": 15
+      },
+      {
+        "id": "fil014",
+        "title": "(I've Had) The Time of My Life",
+        "artist": "Dirty Dancing",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Dirty Dancing"
+          },
+          {
+            "text": "Breakfast Club"
+          },
+          {
+            "text": "Moi, moche et méchant 2"
+          },
+          {
+            "text": "Men in Black"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "XINddkzfTzM"
         },
         "start": 15,
         "question": "De quel film vient ce morceau ?",
@@ -2958,50 +14970,21 @@ export const GENERATED_THEMES: BlindTheme[] = [
       },
       {
         "id": "fil015",
-        "title": "(I've Had) The Time of My Life",
-        "artist": "Dirty Dancing",
+        "title": "Ghostbusters",
+        "artist": "SOS Fantômes",
         "ask": "title",
         "choices": [
           {
-            "text": "Why So Serious"
+            "text": "Ghostbusters"
           },
           {
-            "text": "My Heart Will Go On"
+            "text": "Writing's on the Wall"
           },
           {
-            "text": "Clubbed to Death"
+            "text": "You're So Cool"
           },
           {
-            "text": "(I've Had) The Time of My Life"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "youtube",
-          "id": "XINddkzfTzM"
-        },
-        "start": 15
-      },
-      {
-        "id": "fil016",
-        "title": "Ghostbusters",
-        "artist": "SOS Fantômes",
-        "ask": "artist",
-        "choices": [
-          {
-            "text": "SOS Fantômes"
-          },
-          {
-            "text": "L'espion qui m'aimait"
-          },
-          {
-            "text": "Batman Forever"
-          },
-          {
-            "text": "Pulp Fiction"
+            "text": "Stayin' Alive"
           }
         ],
         "correct": [
@@ -3012,31 +14995,29 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "Fe93CLbHjxQ"
         },
-        "start": 15,
-        "question": "De quel film vient ce morceau ?",
-        "kind": "le film"
+        "start": 15
       },
       {
-        "id": "fil017",
+        "id": "fil016",
         "title": "Thème",
         "artist": "Mission: Impossible",
         "ask": "artist",
         "choices": [
           {
-            "text": "Le Bon, la Brute et le Truand"
-          },
-          {
-            "text": "Le Grand Bleu"
+            "text": "La La Land"
           },
           {
             "text": "Mission: Impossible"
           },
           {
-            "text": "Rocky"
+            "text": "Top Gun"
+          },
+          {
+            "text": "Le Monde de Narnia"
           }
         ],
         "correct": [
-          2
+          1
         ],
         "seconds": 15,
         "source": {
@@ -3048,53 +15029,51 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "kind": "le film"
       },
       {
-        "id": "fil018",
+        "id": "fil017",
         "title": "James Bond Theme",
         "artist": "James Bond",
-        "ask": "artist",
+        "ask": "title",
         "choices": [
           {
-            "text": "Les Parapluies de Cherbourg"
+            "text": "Shallow"
           },
           {
-            "text": "Top Gun"
+            "text": "James Bond Theme"
           },
           {
-            "text": "Star Wars"
+            "text": "Main Theme"
           },
           {
-            "text": "James Bond"
+            "text": "Stayin' Alive"
           }
         ],
         "correct": [
-          3
+          1
         ],
         "seconds": 15,
         "source": {
           "type": "youtube",
           "id": "U9FzgsF2T-s"
         },
-        "start": 15,
-        "question": "De quel film vient ce morceau ?",
-        "kind": "le film"
+        "start": 15
       },
       {
-        "id": "fil019",
+        "id": "fil018",
         "title": "Skyfall",
         "artist": "Skyfall",
-        "ask": "title",
+        "ask": "artist",
         "choices": [
           {
-            "text": "Una mattina"
+            "text": "A Star Is Born"
           },
           {
             "text": "Skyfall"
           },
           {
-            "text": "See You Again"
+            "text": "La Soupe aux choux"
           },
           {
-            "text": "City of Stars"
+            "text": "Batman Begins"
           }
         ],
         "correct": [
@@ -3105,29 +15084,31 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "DeumyOzKqgI"
         },
-        "start": 15
+        "start": 15,
+        "question": "De quel film vient ce morceau ?",
+        "kind": "le film"
       },
       {
-        "id": "fil020",
+        "id": "fil019",
         "title": "Thème",
         "artist": "Le Bon, la Brute et le Truand",
         "ask": "artist",
         "choices": [
           {
+            "text": "Batman Begins"
+          },
+          {
+            "text": "La La Land"
+          },
+          {
             "text": "Le Bon, la Brute et le Truand"
           },
           {
-            "text": "Chantons sous la pluie"
-          },
-          {
-            "text": "Les Dents de la mer"
-          },
-          {
-            "text": "Trainspotting"
+            "text": "Retour vers le futur"
           }
         ],
         "correct": [
-          0
+          2
         ],
         "seconds": 15,
         "source": {
@@ -3139,26 +15120,26 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "kind": "le film"
       },
       {
-        "id": "fil021",
+        "id": "fil020",
         "title": "Thème",
         "artist": "Le Parrain",
         "ask": "artist",
         "choices": [
           {
-            "text": "8 Mile"
-          },
-          {
-            "text": "Spectre"
-          },
-          {
-            "text": "Kill Bill"
-          },
-          {
             "text": "Le Parrain"
+          },
+          {
+            "text": "Pretty Woman"
+          },
+          {
+            "text": "E.T."
+          },
+          {
+            "text": "Flashdance"
           }
         ],
         "correct": [
-          3
+          0
         ],
         "seconds": 15,
         "source": {
@@ -3170,57 +15151,55 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "kind": "le film"
       },
       {
-        "id": "fil022",
+        "id": "fil021",
         "title": "Now We Are Free",
         "artist": "Gladiator",
-        "ask": "artist",
+        "ask": "title",
         "choices": [
           {
-            "text": "Requiem for a Dream"
+            "text": "Now We Are Free"
           },
           {
-            "text": "Il était une fois dans l'Ouest"
+            "text": "Clubbed to Death"
           },
           {
-            "text": "Pirates des Caraïbes"
+            "text": "You're So Cool"
           },
           {
-            "text": "Gladiator"
+            "text": "Arrival to Earth"
           }
         ],
         "correct": [
-          3
+          0
         ],
         "seconds": 15,
         "source": {
           "type": "youtube",
           "id": "mQQKZ5cgybU"
         },
-        "start": 15,
-        "question": "De quel film vient ce morceau ?",
-        "kind": "le film"
+        "start": 15
       },
       {
-        "id": "fil023",
+        "id": "fil022",
         "title": "Thème",
         "artist": "Interstellar",
         "ask": "artist",
         "choices": [
           {
-            "text": "E.T."
-          },
-          {
-            "text": "Moi, moche et méchant 2"
-          },
-          {
-            "text": "Goldfinger"
-          },
-          {
             "text": "Interstellar"
+          },
+          {
+            "text": "Armageddon"
+          },
+          {
+            "text": "Gladiator"
+          },
+          {
+            "text": "Men in Black"
           }
         ],
         "correct": [
-          3
+          0
         ],
         "seconds": 15,
         "source": {
@@ -3232,22 +15211,22 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "kind": "le film"
       },
       {
-        "id": "fil024",
+        "id": "fil023",
         "title": "Time",
         "artist": "Inception",
-        "ask": "artist",
+        "ask": "title",
         "choices": [
           {
-            "text": "Pirates des Caraïbes"
+            "text": "Comptine d'un autre été"
           },
           {
-            "text": "Chantons sous la pluie"
+            "text": "No Time to Die"
           },
           {
-            "text": "Inception"
+            "text": "Time"
           },
           {
-            "text": "Esprits rebelles"
+            "text": "Singin' in the Rain"
           }
         ],
         "correct": [
@@ -3258,27 +15237,25 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "RxabLA7UQ9k"
         },
-        "start": 15,
-        "question": "De quel film vient ce morceau ?",
-        "kind": "le film"
+        "start": 15
       },
       {
-        "id": "fil025",
+        "id": "fil024",
         "title": "Comptine d'un autre été",
         "artist": "Le Fabuleux Destin d'Amélie Poulain",
         "ask": "title",
         "choices": [
           {
-            "text": "Singin' in the Rain"
+            "text": "The Ecstasy of Gold"
           },
           {
-            "text": "I Don't Want to Miss a Thing"
+            "text": "Where Is My Mind?"
           },
           {
             "text": "Comptine d'un autre été"
           },
           {
-            "text": "Clubbed to Death"
+            "text": "Men in Black"
           }
         ],
         "correct": [
@@ -3292,22 +15269,22 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "start": 15
       },
       {
-        "id": "fil026",
+        "id": "fil025",
         "title": "Vois sur ton chemin",
         "artist": "Les Choristes",
-        "ask": "artist",
+        "ask": "title",
         "choices": [
           {
-            "text": "Batman Forever"
+            "text": "Davy Jones Theme"
           },
           {
-            "text": "Rocky"
+            "text": "Happy"
           },
           {
-            "text": "Les Aventures de Rabbi Jacob"
+            "text": "The Sound of Silence"
           },
           {
-            "text": "Les Choristes"
+            "text": "Vois sur ton chemin"
           }
         ],
         "correct": [
@@ -3318,27 +15295,25 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "aSO5fQTmHNY"
         },
-        "start": 15,
-        "question": "De quel film vient ce morceau ?",
-        "kind": "le film"
+        "start": 15
       },
       {
-        "id": "fil027",
+        "id": "fil026",
         "title": "Reality",
         "artist": "La Boum",
-        "ask": "title",
+        "ask": "artist",
         "choices": [
           {
-            "text": "Misirlou"
+            "text": "Toy Story"
           },
           {
-            "text": "Writing's on the Wall"
+            "text": "GoldenEye"
           },
           {
-            "text": "Le Grand Bleu"
+            "text": "Vaiana"
           },
           {
-            "text": "Reality"
+            "text": "La Boum"
           }
         ],
         "correct": [
@@ -3349,25 +15324,27 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "8ejtIwBpqK4"
         },
-        "start": 15
+        "start": 15,
+        "question": "De quel film vient ce morceau ?",
+        "kind": "le film"
       },
       {
-        "id": "fil028",
+        "id": "fil027",
         "title": "Una mattina",
         "artist": "Intouchables",
-        "ask": "artist",
+        "ask": "title",
         "choices": [
           {
-            "text": "Intouchables"
+            "text": "Una mattina"
           },
           {
-            "text": "8 Mile"
+            "text": "Lux Aeterna"
           },
           {
-            "text": "Star Wars"
+            "text": "You're So Cool"
           },
           {
-            "text": "Shrek"
+            "text": "The Pink Panther Theme"
           }
         ],
         "correct": [
@@ -3378,81 +15355,50 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "1yIqFufb664"
         },
+        "start": 15
+      },
+      {
+        "id": "fil028",
+        "title": "Danger Zone",
+        "artist": "Top Gun",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Vivre et laisser mourir"
+          },
+          {
+            "text": "Top Gun"
+          },
+          {
+            "text": "Requiem for a Dream"
+          },
+          {
+            "text": "Chantons sous la pluie"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "yK0P1Bk8Cx4"
+        },
         "start": 15,
         "question": "De quel film vient ce morceau ?",
         "kind": "le film"
       },
       {
         "id": "fil029",
-        "title": "Chi Mai",
-        "artist": "Le Professionnel",
+        "title": "You're the One That I Want",
+        "artist": "Grease",
         "ask": "title",
         "choices": [
           {
-            "text": "Clubbed to Death"
+            "text": "Oh, Pretty Woman"
           },
           {
-            "text": "Thème de Terminator"
-          },
-          {
-            "text": "Lose Yourself"
-          },
-          {
-            "text": "Chi Mai"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "youtube",
-          "id": "GLFFCmQvZDc"
-        },
-        "start": 15
-      },
-      {
-        "id": "fil030",
-        "title": "Thème",
-        "artist": "Les Aventures de Rabbi Jacob",
-        "ask": "artist",
-        "choices": [
-          {
-            "text": "Les Aventures de Rabbi Jacob"
-          },
-          {
-            "text": "La Fièvre du samedi soir"
-          },
-          {
-            "text": "Harry Potter"
-          },
-          {
-            "text": "La Reine des Neiges"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "youtube",
-          "id": "5AIC5oVjNxE"
-        },
-        "start": 15,
-        "question": "De quel film vient ce morceau ?",
-        "kind": "le film"
-      },
-      {
-        "id": "fil031",
-        "title": "Danger Zone",
-        "artist": "Top Gun",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Vois sur ton chemin"
-          },
-          {
-            "text": "Hold My Hand"
+            "text": "Singin' in the Rain"
           },
           {
             "text": "You're the One That I Want"
@@ -3462,127 +15408,7 @@ export const GENERATED_THEMES: BlindTheme[] = [
           }
         ],
         "correct": [
-          3
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "youtube",
-          "id": "yK0P1Bk8Cx4"
-        },
-        "start": 15
-      },
-      {
-        "id": "fil032",
-        "title": "Footloose",
-        "artist": "Footloose",
-        "ask": "artist",
-        "choices": [
-          {
-            "text": "Interstellar"
-          },
-          {
-            "text": "Rocky III"
-          },
-          {
-            "text": "Footloose"
-          },
-          {
-            "text": "Le Grand Bleu"
-          }
-        ],
-        "correct": [
           2
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "youtube",
-          "id": "ltrMfT4Qz5Y"
-        },
-        "start": 15,
-        "question": "De quel film vient ce morceau ?",
-        "kind": "le film"
-      },
-      {
-        "id": "fil033",
-        "title": "What a Feeling",
-        "artist": "Flashdance",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "What a Feeling"
-          },
-          {
-            "text": "Why So Serious"
-          },
-          {
-            "text": "Do-Re-Mi"
-          },
-          {
-            "text": "Footloose"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "youtube",
-          "id": "miax0Jpe5mA"
-        },
-        "start": 15
-      },
-      {
-        "id": "fil034",
-        "title": "Oh, Pretty Woman",
-        "artist": "Pretty Woman",
-        "ask": "artist",
-        "choices": [
-          {
-            "text": "Jurassic Park"
-          },
-          {
-            "text": "The Greatest Showman"
-          },
-          {
-            "text": "Pretty Woman"
-          },
-          {
-            "text": "Forrest Gump"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "youtube",
-          "id": "D3a8Seh3Cp4"
-        },
-        "start": 15,
-        "question": "De quel film vient ce morceau ?",
-        "kind": "le film"
-      },
-      {
-        "id": "fil035",
-        "title": "You're the One That I Want",
-        "artist": "Grease",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "(I've Had) The Time of My Life"
-          },
-          {
-            "text": "He's a Pirate"
-          },
-          {
-            "text": "Also sprach Zarathustra"
-          },
-          {
-            "text": "You're the One That I Want"
-          }
-        ],
-        "correct": [
-          3
         ],
         "seconds": 15,
         "source": {
@@ -3592,26 +15418,26 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "start": 15
       },
       {
-        "id": "fil036",
+        "id": "fil030",
         "title": "Stayin' Alive",
         "artist": "La Fièvre du samedi soir",
         "ask": "artist",
         "choices": [
           {
-            "text": "Titanic"
-          },
-          {
-            "text": "Top Gun"
-          },
-          {
-            "text": "Apocalypse Now"
+            "text": "Le Lauréat"
           },
           {
             "text": "La Fièvre du samedi soir"
+          },
+          {
+            "text": "Coco"
+          },
+          {
+            "text": "Dirty Dancing"
           }
         ],
         "correct": [
-          3
+          1
         ],
         "seconds": 15,
         "source": {
@@ -3623,26 +15449,26 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "kind": "le film"
       },
       {
-        "id": "fil037",
+        "id": "fil031",
         "title": "Men in Black",
         "artist": "Men in Black",
         "ask": "title",
         "choices": [
           {
-            "text": "Footloose"
+            "text": "You Never Can Tell"
           },
           {
-            "text": "Comptine d'un autre été"
+            "text": "Gangsta's Paradise"
+          },
+          {
+            "text": "Born to Be Wild"
           },
           {
             "text": "Men in Black"
-          },
-          {
-            "text": "Prélude"
           }
         ],
         "correct": [
-          2
+          3
         ],
         "seconds": 15,
         "source": {
@@ -3652,26 +15478,26 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "start": 15
       },
       {
-        "id": "fil038",
+        "id": "fil032",
         "title": "Gangsta's Paradise",
         "artist": "Esprits rebelles",
         "ask": "artist",
         "choices": [
           {
+            "text": "Dragons"
+          },
+          {
             "text": "Esprits rebelles"
           },
           {
-            "text": "Goldfinger"
+            "text": "Le Flic de Beverly Hills"
           },
           {
-            "text": "Gladiator"
-          },
-          {
-            "text": "Jurassic Park"
+            "text": "La Panthère rose"
           }
         ],
         "correct": [
-          0
+          1
         ],
         "seconds": 15,
         "source": {
@@ -3683,26 +15509,26 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "kind": "le film"
       },
       {
-        "id": "fil039",
+        "id": "fil033",
         "title": "Lose Yourself",
         "artist": "8 Mile",
         "ask": "title",
         "choices": [
           {
-            "text": "Don't You Forget About Me"
-          },
-          {
-            "text": "Kiss from a Rose"
+            "text": "Let It Go"
           },
           {
             "text": "Lose Yourself"
           },
           {
-            "text": "Thème de Superman"
+            "text": "Flashdance... What a Feeling"
+          },
+          {
+            "text": "(I've Had) The Time of My Life"
           }
         ],
         "correct": [
-          2
+          1
         ],
         "seconds": 15,
         "source": {
@@ -3712,26 +15538,26 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "start": 15
       },
       {
-        "id": "fil040",
+        "id": "fil034",
         "title": "Shallow",
         "artist": "A Star Is Born",
         "ask": "artist",
         "choices": [
           {
-            "text": "Moi, moche et méchant 2"
+            "text": "SOS Fantômes"
           },
           {
-            "text": "Skyfall"
-          },
-          {
-            "text": "Le Grand Bleu"
+            "text": "Superman"
           },
           {
             "text": "A Star Is Born"
+          },
+          {
+            "text": "Chantons sous la pluie"
           }
         ],
         "correct": [
-          3
+          2
         ],
         "seconds": 15,
         "source": {
@@ -3743,26 +15569,26 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "kind": "le film"
       },
       {
-        "id": "fil041",
+        "id": "fil035",
         "title": "City of Stars",
         "artist": "La La Land",
         "ask": "title",
         "choices": [
           {
-            "text": "The Greatest Show"
+            "text": "Stuck in the Middle with You"
+          },
+          {
+            "text": "Axel F"
           },
           {
             "text": "City of Stars"
           },
           {
-            "text": "Unchained Melody"
-          },
-          {
-            "text": "I Will Wait for You"
+            "text": "I Don't Want to Miss a Thing"
           }
         ],
         "correct": [
-          1
+          2
         ],
         "seconds": 15,
         "source": {
@@ -3772,26 +15598,26 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "start": 15
       },
       {
-        "id": "fil042",
+        "id": "fil036",
         "title": "Happy",
         "artist": "Moi, moche et méchant 2",
         "ask": "artist",
         "choices": [
           {
-            "text": "Matrix"
-          },
-          {
             "text": "Moi, moche et méchant 2"
           },
           {
-            "text": "Le Roi Lion"
+            "text": "8 Mile"
           },
           {
-            "text": "Kill Bill"
+            "text": "Interstellar"
+          },
+          {
+            "text": "Terminator 2"
           }
         ],
         "correct": [
-          1
+          0
         ],
         "seconds": 15,
         "source": {
@@ -3803,22 +15629,22 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "kind": "le film"
       },
       {
-        "id": "fil043",
+        "id": "fil037",
         "title": "See You Again",
         "artist": "Fast and Furious 7",
         "ask": "title",
         "choices": [
           {
-            "text": "Now We Are Free"
+            "text": "Maniac"
           },
           {
-            "text": "La Chevauchée des Walkyries"
+            "text": "Come and Get Your Love"
           },
           {
             "text": "See You Again"
           },
           {
-            "text": "Reality"
+            "text": "Lux Aeterna"
           }
         ],
         "correct": [
@@ -3832,7 +15658,7 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "start": 15
       },
       {
-        "id": "fil044",
+        "id": "fil038",
         "title": "Thème",
         "artist": "Avengers",
         "ask": "artist",
@@ -3841,13 +15667,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Avengers"
           },
           {
-            "text": "Les Parapluies de Cherbourg"
+            "text": "Fast and Furious 7"
           },
           {
-            "text": "A Star Is Born"
+            "text": "Top Gun"
           },
           {
-            "text": "Forrest Gump"
+            "text": "Footloose"
           }
         ],
         "correct": [
@@ -3863,96 +15689,36 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "kind": "le film"
       },
       {
-        "id": "fil045",
-        "title": "The Greatest Show",
-        "artist": "The Greatest Showman",
+        "id": "fil039",
+        "title": "What Was I Made For?",
+        "artist": "Barbie",
         "ask": "title",
         "choices": [
           {
-            "text": "The Greatest Show"
+            "text": "What Was I Made For?"
           },
           {
-            "text": "(I've Had) The Time of My Life"
+            "text": "Hedwig's Theme"
           },
           {
-            "text": "Everything I Do"
+            "text": "James Bond Theme"
           },
           {
-            "text": "L'Homme à l'harmonica"
+            "text": "He's a Pirate"
           }
         ],
         "correct": [
           0
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "youtube",
-          "id": "NyVYXRD1Ans"
-        },
-        "start": 15
-      },
-      {
-        "id": "fil046",
-        "title": "What Was I Made For?",
-        "artist": "Barbie",
-        "ask": "artist",
-        "choices": [
-          {
-            "text": "Apocalypse Now"
-          },
-          {
-            "text": "Barbie"
-          },
-          {
-            "text": "La Boum"
-          },
-          {
-            "text": "Cinema Paradiso"
-          }
-        ],
-        "correct": [
-          1
         ],
         "seconds": 15,
         "source": {
           "type": "youtube",
           "id": "ML0zd8UAuq8"
         },
-        "start": 15,
-        "question": "De quel film vient ce morceau ?",
-        "kind": "le film"
-      },
-      {
-        "id": "fil047",
-        "title": "Thème de Superman",
-        "artist": "Superman",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Thème de Superman"
-          },
-          {
-            "text": "Footloose"
-          },
-          {
-            "text": "Gangsta's Paradise"
-          },
-          {
-            "text": "Concerning Hobbits"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "youtube",
-          "id": "78N2SP6JFaI"
-        },
         "start": 15
       },
       {
-        "id": "fil048",
+        "id": "fil040",
         "title": "Batman Theme",
         "artist": "Batman",
         "ask": "artist",
@@ -3961,13 +15727,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Batman"
           },
           {
-            "text": "Le Roi Lion"
+            "text": "Le Clan des Siciliens"
           },
           {
-            "text": "OSS 117 : Le Caire"
+            "text": "SOS Fantômes"
           },
           {
-            "text": "Superman"
+            "text": "La Liste de Schindler"
           }
         ],
         "correct": [
@@ -3983,51 +15749,22 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "kind": "le film"
       },
       {
-        "id": "fil049",
-        "title": "Why So Serious",
-        "artist": "The Dark Knight",
+        "id": "fil041",
+        "title": "Misirlou",
+        "artist": "Pulp Fiction",
         "ask": "title",
         "choices": [
           {
-            "text": "Footloose"
+            "text": "Stayin' Alive"
           },
           {
-            "text": "Don't You Forget About Me"
+            "text": "Misirlou"
           },
           {
-            "text": "Why So Serious"
+            "text": "Nightcall"
           },
           {
-            "text": "Happy"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "youtube",
-          "id": "KjShkVqz2a4"
-        },
-        "start": 15
-      },
-      {
-        "id": "fil050",
-        "title": "Misirlou",
-        "artist": "Pulp Fiction",
-        "ask": "artist",
-        "choices": [
-          {
-            "text": "La Reine des Neiges"
-          },
-          {
-            "text": "Pulp Fiction"
-          },
-          {
-            "text": "Armageddon"
-          },
-          {
-            "text": "Les Choristes"
+            "text": "My Name Is Lincoln"
           }
         ],
         "correct": [
@@ -4038,120 +15775,29 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "jtkcM7lerFM"
         },
-        "start": 15,
-        "question": "De quel film vient ce morceau ?",
-        "kind": "le film"
-      },
-      {
-        "id": "fil051",
-        "title": "Forrest Gump Suite",
-        "artist": "Forrest Gump",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Forrest Gump Suite"
-          },
-          {
-            "text": "Do-Re-Mi"
-          },
-          {
-            "text": "Time"
-          },
-          {
-            "text": "Oh, Pretty Woman"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "youtube",
-          "id": "u77wp5cAPwY"
-        },
         "start": 15
       },
       {
-        "id": "fil052",
-        "title": "Bambino",
-        "artist": "OSS 117 : Le Caire",
-        "ask": "artist",
-        "choices": [
-          {
-            "text": "OSS 117 : Le Caire"
-          },
-          {
-            "text": "Terminator"
-          },
-          {
-            "text": "2001, l'Odyssée de l'espace"
-          },
-          {
-            "text": "Star Wars"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "youtube",
-          "id": "SE6jppsjo9E"
-        },
-        "start": 15,
-        "question": "De quel film vient ce morceau ?",
-        "kind": "le film"
-      },
-      {
-        "id": "fil053",
-        "title": "Lux Aeterna",
-        "artist": "Requiem for a Dream",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Men in Black"
-          },
-          {
-            "text": "Live and Let Die"
-          },
-          {
-            "text": "Lux Aeterna"
-          },
-          {
-            "text": "What a Feeling"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "youtube",
-          "id": "0-jVz7Dou4Y"
-        },
-        "start": 15
-      },
-      {
-        "id": "fil054",
+        "id": "fil042",
         "title": "Clubbed to Death",
         "artist": "Matrix",
         "ask": "artist",
         "choices": [
           {
-            "text": "Avengers"
-          },
-          {
-            "text": "Pulp Fiction"
-          },
-          {
-            "text": "Barbie"
-          },
-          {
             "text": "Matrix"
+          },
+          {
+            "text": "Fight Club"
+          },
+          {
+            "text": "Les Choristes"
+          },
+          {
+            "text": "Dirty Dancing"
           }
         ],
         "correct": [
-          3
+          0
         ],
         "seconds": 15,
         "source": {
@@ -4163,7 +15809,7 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "kind": "le film"
       },
       {
-        "id": "fil055",
+        "id": "fil043",
         "title": "Thème de Terminator",
         "artist": "Terminator",
         "ask": "title",
@@ -4172,13 +15818,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Thème de Terminator"
           },
           {
-            "text": "Shallow"
+            "text": "Danger Zone"
           },
           {
-            "text": "Oh, Pretty Woman"
+            "text": "Batman Theme"
           },
           {
-            "text": "Reality"
+            "text": "Happy"
           }
         ],
         "correct": [
@@ -4192,26 +15838,26 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "start": 15
       },
       {
-        "id": "fil056",
+        "id": "fil044",
         "title": "L'Homme à l'harmonica",
         "artist": "Il était une fois dans l'Ouest",
         "ask": "artist",
         "choices": [
           {
-            "text": "Cinema Paradiso"
+            "text": "Fast and Furious 7"
           },
           {
-            "text": "L'espion qui m'aimait"
-          },
-          {
-            "text": "Barbie"
+            "text": "True Romance"
           },
           {
             "text": "Il était une fois dans l'Ouest"
+          },
+          {
+            "text": "Star Wars"
           }
         ],
         "correct": [
-          3
+          2
         ],
         "seconds": 15,
         "source": {
@@ -4223,171 +15869,22 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "kind": "le film"
       },
       {
-        "id": "fil057",
-        "title": "Thème de La Liste de Schindler",
-        "artist": "La Liste de Schindler",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Thème de La Liste de Schindler"
-          },
-          {
-            "text": "I Don't Want to Miss a Thing"
-          },
-          {
-            "text": "Lust for Life"
-          },
-          {
-            "text": "Nobody Does It Better"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "youtube",
-          "id": "057A1RdssoU"
-        },
-        "start": 15
-      },
-      {
-        "id": "fil058",
-        "title": "Prélude",
-        "artist": "Psychose",
-        "ask": "artist",
-        "choices": [
-          {
-            "text": "Rocky III"
-          },
-          {
-            "text": "Goldfinger"
-          },
-          {
-            "text": "Psychose"
-          },
-          {
-            "text": "The Greatest Showman"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "youtube",
-          "id": "w5Sqv_45A5c"
-        },
-        "start": 15,
-        "question": "De quel film vient ce morceau ?",
-        "kind": "le film"
-      },
-      {
-        "id": "fil059",
-        "title": "Also sprach Zarathustra",
-        "artist": "2001, l'Odyssée de l'espace",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Thème principal"
-          },
-          {
-            "text": "Writing's on the Wall"
-          },
-          {
-            "text": "Nobody Does It Better"
-          },
-          {
-            "text": "Also sprach Zarathustra"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "youtube",
-          "id": "P3F99KzP3cg"
-        },
-        "start": 15
-      },
-      {
-        "id": "fil060",
-        "title": "La Chevauchée des Walkyries",
-        "artist": "Apocalypse Now",
-        "ask": "artist",
-        "choices": [
-          {
-            "text": "James Bond"
-          },
-          {
-            "text": "Apocalypse Now"
-          },
-          {
-            "text": "Inception"
-          },
-          {
-            "text": "Kill Bill"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "youtube",
-          "id": "VE03Lqm3nbI"
-        },
-        "start": 15,
-        "question": "De quel film vient ce morceau ?",
-        "kind": "le film"
-      },
-      {
-        "id": "fil061",
-        "title": "Lust for Life",
-        "artist": "Trainspotting",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Lust for Life"
-          },
-          {
-            "text": "Prélude"
-          },
-          {
-            "text": "Batman Theme"
-          },
-          {
-            "text": "City of Stars"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "youtube",
-          "id": "jQvUBf5l7Vw"
-        },
-        "start": 15
-      },
-      {
-        "id": "fil062",
+        "id": "fil045",
         "title": "Singin' in the Rain",
         "artist": "Chantons sous la pluie",
-        "ask": "artist",
+        "ask": "title",
         "choices": [
           {
-            "text": "Apocalypse Now"
+            "text": "Fortunate Son"
           },
           {
-            "text": "Ghost"
+            "text": "Lose Yourself"
           },
           {
-            "text": "Moi, moche et méchant 2"
+            "text": "Happy"
           },
           {
-            "text": "Chantons sous la pluie"
+            "text": "Singin' in the Rain"
           }
         ],
         "correct": [
@@ -4398,56 +15895,25 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "StB2WR4Hwdo"
         },
-        "start": 15,
-        "question": "De quel film vient ce morceau ?",
-        "kind": "le film"
-      },
-      {
-        "id": "fil063",
-        "title": "Over the Rainbow",
-        "artist": "Le Magicien d'Oz",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Una mattina"
-          },
-          {
-            "text": "Concerning Hobbits"
-          },
-          {
-            "text": "Batman Theme"
-          },
-          {
-            "text": "Over the Rainbow"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "youtube",
-          "id": "YdvV-uKef_A"
-        },
         "start": 15
       },
       {
-        "id": "fil064",
-        "title": "Do-Re-Mi",
-        "artist": "La Mélodie du bonheur",
+        "id": "fil046",
+        "title": "Over the Rainbow",
+        "artist": "Le Magicien d'Oz",
         "ask": "artist",
         "choices": [
           {
             "text": "Diamants sur canapé"
           },
           {
-            "text": "La Mélodie du bonheur"
+            "text": "Le Magicien d'Oz"
           },
           {
-            "text": "Requiem for a Dream"
+            "text": "Flash Gordon"
           },
           {
-            "text": "Vivre et laisser mourir"
+            "text": "Le Seigneur des anneaux"
           }
         ],
         "correct": [
@@ -4456,58 +15922,29 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "seconds": 15,
         "source": {
           "type": "youtube",
-          "id": "drnBMAEA3AM"
+          "id": "YdvV-uKef_A"
         },
         "start": 15,
         "question": "De quel film vient ce morceau ?",
         "kind": "le film"
       },
       {
-        "id": "fil065",
-        "title": "Unchained Melody",
-        "artist": "Ghost",
+        "id": "fil047",
+        "title": "Moon River",
+        "artist": "Diamants sur canapé",
         "ask": "title",
         "choices": [
           {
-            "text": "Danger Zone"
+            "text": "Moon River"
           },
           {
-            "text": "Also sprach Zarathustra"
+            "text": "Hedwig's Theme"
           },
           {
-            "text": "Unchained Melody"
+            "text": "Spybreak!"
           },
           {
-            "text": "Vois sur ton chemin"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "youtube",
-          "id": "5zzjjkPA5dg"
-        },
-        "start": 15
-      },
-      {
-        "id": "fil066",
-        "title": "Moon River",
-        "artist": "Diamants sur canapé",
-        "ask": "artist",
-        "choices": [
-          {
-            "text": "Diamants sur canapé"
-          },
-          {
-            "text": "Superman"
-          },
-          {
-            "text": "Flashdance"
-          },
-          {
-            "text": "Kill Bill"
+            "text": "A Whole New World"
           }
         ],
         "correct": [
@@ -4518,56 +15955,25 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "type": "youtube",
           "id": "73CSB08Y3is"
         },
-        "start": 15,
-        "question": "De quel film vient ce morceau ?",
-        "kind": "le film"
-      },
-      {
-        "id": "fil067",
-        "title": "All Star",
-        "artist": "Shrek",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "All Star"
-          },
-          {
-            "text": "Bambino"
-          },
-          {
-            "text": "Thème de Superman"
-          },
-          {
-            "text": "Forrest Gump Suite"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "youtube",
-          "id": "L_jWHffIx5E"
-        },
         "start": 15
       },
       {
-        "id": "fil068",
+        "id": "fil048",
         "title": "Bang Bang",
         "artist": "Kill Bill",
         "ask": "artist",
         "choices": [
           {
-            "text": "L'espion qui m'aimait"
+            "text": "Mission: Impossible"
           },
           {
             "text": "Kill Bill"
           },
           {
-            "text": "Trainspotting"
+            "text": "Avengers"
           },
           {
-            "text": "Easy Rider"
+            "text": "Raiponce"
           }
         ],
         "correct": [
@@ -4583,51 +15989,22 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "kind": "le film"
       },
       {
-        "id": "fil069",
-        "title": "Love Theme",
-        "artist": "Cinema Paradiso",
+        "id": "fil049",
+        "title": "I Don't Want to Miss a Thing",
+        "artist": "Armageddon",
         "ask": "title",
         "choices": [
           {
-            "text": "Gangsta's Paradise"
+            "text": "Davy Jones Theme"
           },
           {
-            "text": "Love Theme"
+            "text": "You Never Can Tell"
           },
           {
-            "text": "Everything I Do"
+            "text": "He's a Pirate"
           },
           {
-            "text": "Oh, Pretty Woman"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "youtube",
-          "id": "6lRqY7eu0BU"
-        },
-        "start": 15
-      },
-      {
-        "id": "fil070",
-        "title": "Hold My Hand",
-        "artist": "Top Gun : Maverick",
-        "ask": "artist",
-        "choices": [
-          {
-            "text": "Interstellar"
-          },
-          {
-            "text": "Jurassic Park"
-          },
-          {
-            "text": "Spectre"
-          },
-          {
-            "text": "Top Gun : Maverick"
+            "text": "I Don't Want to Miss a Thing"
           }
         ],
         "correct": [
@@ -4636,7 +16013,636 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "seconds": 15,
         "source": {
           "type": "youtube",
-          "id": "O2CIAKVTOrc"
+          "id": "JkK8g6FMEXE"
+        },
+        "start": 15
+      },
+      {
+        "id": "fil050",
+        "title": "Bohemian Rhapsody",
+        "artist": "Bohemian Rhapsody",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Bohemian Rhapsody"
+          },
+          {
+            "text": "Fight Club"
+          },
+          {
+            "text": "Avengers"
+          },
+          {
+            "text": "Terminator 2"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "fJ9rUzIMcZQ"
+        },
+        "start": 15,
+        "question": "De quel film vient ce morceau ?",
+        "kind": "le film"
+      },
+      {
+        "id": "fil051",
+        "title": "GoldenEye",
+        "artist": "GoldenEye",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Across the Stars"
+          },
+          {
+            "text": "Comptine d'un autre été"
+          },
+          {
+            "text": "GoldenEye"
+          },
+          {
+            "text": "Nightcall"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "1_Aq5rQdPso"
+        },
+        "start": 15
+      },
+      {
+        "id": "fil052",
+        "title": "Axel F",
+        "artist": "Le Flic de Beverly Hills",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Top Gun"
+          },
+          {
+            "text": "Le Flic de Beverly Hills"
+          },
+          {
+            "text": "Avengers"
+          },
+          {
+            "text": "Batman"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Qx2gvHjNhQ0"
+        },
+        "start": 15,
+        "question": "De quel film vient ce morceau ?",
+        "kind": "le film"
+      },
+      {
+        "id": "fil053",
+        "title": "Flash Gordon",
+        "artist": "Flash Gordon",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "My Name Is Lincoln"
+          },
+          {
+            "text": "You've Got a Friend in Me"
+          },
+          {
+            "text": "Flash Gordon"
+          },
+          {
+            "text": "Molossus"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "LfmrHTdXgK4"
+        },
+        "start": 15
+      },
+      {
+        "id": "fil054",
+        "title": "Top Gun Anthem",
+        "artist": "Top Gun : Maverick",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Gladiator"
+          },
+          {
+            "text": "Le Lauréat"
+          },
+          {
+            "text": "Top Gun : Maverick"
+          },
+          {
+            "text": "Fight Club"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "zCTJmXrgsFg"
+        },
+        "start": 15,
+        "question": "De quel film vient ce morceau ?",
+        "kind": "le film"
+      },
+      {
+        "id": "fil055",
+        "title": "Can You Feel the Love Tonight",
+        "artist": "Le Roi Lion",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Immigrant Song"
+          },
+          {
+            "text": "Can You Feel the Love Tonight"
+          },
+          {
+            "text": "A Whole New World"
+          },
+          {
+            "text": "(I've Had) The Time of My Life"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "25QyCxVkXwQ"
+        },
+        "start": 15
+      },
+      {
+        "id": "fil056",
+        "title": "Duel of the Fates",
+        "artist": "Star Wars : La Menace fantôme",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Star Wars : La Menace fantôme"
+          },
+          {
+            "text": "La Liste de Schindler"
+          },
+          {
+            "text": "Forrest Gump"
+          },
+          {
+            "text": "Les Dents de la mer"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "ZTg6hg1miFg"
+        },
+        "start": 15,
+        "question": "De quel film vient ce morceau ?",
+        "kind": "le film"
+      },
+      {
+        "id": "fil057",
+        "title": "Across the Stars",
+        "artist": "Star Wars : L'Attaque des clones",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Across the Stars"
+          },
+          {
+            "text": "Stuck in the Middle with You"
+          },
+          {
+            "text": "My Name Is Lincoln"
+          },
+          {
+            "text": "Johnny B. Goode"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "7wmi-uG7s8s"
+        },
+        "start": 15
+      },
+      {
+        "id": "fil058",
+        "title": "The Ecstasy of Gold",
+        "artist": "Le Bon, la Brute et le Truand",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Interstellar"
+          },
+          {
+            "text": "Les Dents de la mer"
+          },
+          {
+            "text": "Intouchables"
+          },
+          {
+            "text": "Le Bon, la Brute et le Truand"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "PYI09PMNazw"
+        },
+        "start": 15,
+        "question": "De quel film vient ce morceau ?",
+        "kind": "le film"
+      },
+      {
+        "id": "fil059",
+        "title": "Chi Mai",
+        "artist": "Le Professionnel",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Little Green Bag"
+          },
+          {
+            "text": "Ghostbusters"
+          },
+          {
+            "text": "Chi Mai"
+          },
+          {
+            "text": "Circle of Life"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "9DSzNorA_M8"
+        },
+        "start": 15
+      },
+      {
+        "id": "fil060",
+        "title": "Thème principal",
+        "artist": "Superman",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Le Parrain"
+          },
+          {
+            "text": "Bodyguard"
+          },
+          {
+            "text": "Vaiana"
+          },
+          {
+            "text": "Superman"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "e9vrfEoc8_g"
+        },
+        "start": 15,
+        "question": "De quel film vient ce morceau ?",
+        "kind": "le film"
+      },
+      {
+        "id": "fil061",
+        "title": "Why So Serious?",
+        "artist": "The Dark Knight",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Take My Breath Away"
+          },
+          {
+            "text": "Eye of the Tiger"
+          },
+          {
+            "text": "Stayin' Alive"
+          },
+          {
+            "text": "Why So Serious?"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "1zyhQjJ5WLY"
+        },
+        "start": 15
+      },
+      {
+        "id": "fil062",
+        "title": "Molossus",
+        "artist": "Batman Begins",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Avengers"
+          },
+          {
+            "text": "Batman Begins"
+          },
+          {
+            "text": "Da Vinci Code"
+          },
+          {
+            "text": "Dirty Dancing"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "iZst_2xJH5s"
+        },
+        "start": 15,
+        "question": "De quel film vient ce morceau ?",
+        "kind": "le film"
+      },
+      {
+        "id": "fil063",
+        "title": "What I've Done",
+        "artist": "Transformers",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Why So Serious?"
+          },
+          {
+            "text": "What I've Done"
+          },
+          {
+            "text": "Immigrant Song"
+          },
+          {
+            "text": "Born to Be Wild"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "8sgycukafqQ"
+        },
+        "start": 15
+      },
+      {
+        "id": "fil064",
+        "title": "Arrival to Earth",
+        "artist": "Transformers",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Gladiator"
+          },
+          {
+            "text": "Les Choristes"
+          },
+          {
+            "text": "Armageddon"
+          },
+          {
+            "text": "Transformers"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "4H0JDomv8ac"
+        },
+        "start": 15,
+        "question": "De quel film vient ce morceau ?",
+        "kind": "le film"
+      },
+      {
+        "id": "fil065",
+        "title": "Lux Aeterna",
+        "artist": "Requiem for a Dream",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Where Is My Mind?"
+          },
+          {
+            "text": "Lux Aeterna"
+          },
+          {
+            "text": "Flash Gordon"
+          },
+          {
+            "text": "Try Everything"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "SLJllk-0o6c"
+        },
+        "start": 15
+      },
+      {
+        "id": "fil066",
+        "title": "Promentory",
+        "artist": "Le Dernier des Mohicans",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Le Dernier des Mohicans"
+          },
+          {
+            "text": "Grease"
+          },
+          {
+            "text": "Esprits rebelles"
+          },
+          {
+            "text": "James Bond"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "9tjdswqGGVg"
+        },
+        "start": 15,
+        "question": "De quel film vient ce morceau ?",
+        "kind": "le film"
+      },
+      {
+        "id": "fil067",
+        "title": "My Name Is Lincoln",
+        "artist": "The Island",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Le Clan des Siciliens"
+          },
+          {
+            "text": "My Name Is Lincoln"
+          },
+          {
+            "text": "You Never Can Tell"
+          },
+          {
+            "text": "Chevaliers de Sangreal"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "_iu-t1n821M"
+        },
+        "start": 15
+      },
+      {
+        "id": "fil068",
+        "title": "The Battle",
+        "artist": "Le Monde de Narnia",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Il était une fois dans l'Ouest"
+          },
+          {
+            "text": "Flash Gordon"
+          },
+          {
+            "text": "SOS Fantômes"
+          },
+          {
+            "text": "Le Monde de Narnia"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "f_P4aG6H-M8"
+        },
+        "start": 15,
+        "question": "De quel film vient ce morceau ?",
+        "kind": "le film"
+      },
+      {
+        "id": "fil069",
+        "title": "Chevaliers de Sangreal",
+        "artist": "Da Vinci Code",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Footloose"
+          },
+          {
+            "text": "City of Stars"
+          },
+          {
+            "text": "Skyfall"
+          },
+          {
+            "text": "Chevaliers de Sangreal"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "u5FyRZbqfeM"
+        },
+        "start": 15
+      },
+      {
+        "id": "fil070",
+        "title": "You're So Cool",
+        "artist": "True Romance",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "True Romance"
+          },
+          {
+            "text": "Fight Club"
+          },
+          {
+            "text": "La Liste de Schindler"
+          },
+          {
+            "text": "Le Lauréat"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "6ab1l2LEz8A"
         },
         "start": 15,
         "question": "De quel film vient ce morceau ?",
@@ -4644,21 +16650,21 @@ export const GENERATED_THEMES: BlindTheme[] = [
       },
       {
         "id": "fil071",
-        "title": "Le Grand Bleu",
-        "artist": "Le Grand Bleu",
+        "title": "Stuck in the Middle with You",
+        "artist": "Reservoir Dogs",
         "ask": "title",
         "choices": [
           {
-            "text": "Unchained Melody"
+            "text": "La Soupe aux choux"
           },
           {
-            "text": "Thème"
+            "text": "The Ecstasy of Gold"
           },
           {
-            "text": "Le Grand Bleu"
+            "text": "Stuck in the Middle with You"
           },
           {
-            "text": "Chi Mai"
+            "text": "Axel F"
           }
         ],
         "correct": [
@@ -4667,36 +16673,36 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "seconds": 15,
         "source": {
           "type": "youtube",
-          "id": "RR-IGipxXI8"
+          "id": "WROJl6QtNMk"
         },
         "start": 15
       },
       {
         "id": "fil072",
-        "title": "I Will Wait for You",
-        "artist": "Les Parapluies de Cherbourg",
+        "title": "Little Green Bag",
+        "artist": "Reservoir Dogs",
         "ask": "artist",
         "choices": [
           {
-            "text": "La Reine des Neiges"
+            "text": "Reservoir Dogs"
           },
           {
-            "text": "A Star Is Born"
+            "text": "Vaiana"
           },
           {
-            "text": "Jurassic Park"
+            "text": "Le Dernier des Mohicans"
           },
           {
-            "text": "Les Parapluies de Cherbourg"
+            "text": "True Romance"
           }
         ],
         "correct": [
-          3
+          0
         ],
         "seconds": 15,
         "source": {
           "type": "youtube",
-          "id": "sD4xSUBVC_Y"
+          "id": "0L1hD5OlPtw"
         },
         "start": 15,
         "question": "De quel film vient ce morceau ?",
@@ -4704,50 +16710,50 @@ export const GENERATED_THEMES: BlindTheme[] = [
       },
       {
         "id": "fil073",
-        "title": "Let It Go",
-        "artist": "La Reine des Neiges",
+        "title": "You Never Can Tell",
+        "artist": "Pulp Fiction",
         "ask": "title",
         "choices": [
           {
-            "text": "Ghostbusters"
+            "text": "Happy"
+          },
+          {
+            "text": "The Ecstasy of Gold"
+          },
+          {
+            "text": "You Never Can Tell"
           },
           {
             "text": "Let It Go"
-          },
-          {
-            "text": "Batman Theme"
-          },
-          {
-            "text": "Gangsta's Paradise"
           }
         ],
         "correct": [
-          1
+          2
         ],
         "seconds": 15,
         "source": {
           "type": "youtube",
-          "id": "YVVTZgwYwVo"
+          "id": "WSLMN6g_Od4"
         },
         "start": 15
       },
       {
         "id": "fil074",
-        "title": "Circle of Life",
-        "artist": "Le Roi Lion",
+        "title": "Where Is My Mind?",
+        "artist": "Fight Club",
         "ask": "artist",
         "choices": [
           {
-            "text": "Bodyguard"
+            "text": "Cars"
           },
           {
-            "text": "Mission: Impossible"
+            "text": "Top Gun"
           },
           {
-            "text": "Fast and Furious 7"
+            "text": "A Star Is Born"
           },
           {
-            "text": "Le Roi Lion"
+            "text": "Fight Club"
           }
         ],
         "correct": [
@@ -4756,7 +16762,7 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "seconds": 15,
         "source": {
           "type": "youtube",
-          "id": "IwH9YvhPN7c"
+          "id": "N3oCS85HvpY"
         },
         "start": 15,
         "question": "De quel film vient ce morceau ?",
@@ -4764,170 +16770,50 @@ export const GENERATED_THEMES: BlindTheme[] = [
       },
       {
         "id": "fil075",
-        "title": "Writing's on the Wall",
-        "artist": "Spectre",
+        "title": "Wake Up",
+        "artist": "Matrix",
         "ask": "title",
         "choices": [
           {
-            "text": "Happy"
+            "text": "Wake Up"
           },
           {
-            "text": "Una mattina"
+            "text": "My Heart Will Go On"
           },
           {
-            "text": "Writing's on the Wall"
+            "text": "Lose Yourself"
           },
           {
-            "text": "Why So Serious"
+            "text": "Moon River"
           }
         ],
         "correct": [
-          2
+          0
         ],
         "seconds": 15,
         "source": {
           "type": "youtube",
-          "id": "8jzDnsjYv9A"
+          "id": "B1T8xgHdMEM"
         },
         "start": 15
       },
       {
         "id": "fil076",
-        "title": "Live and Let Die",
-        "artist": "Vivre et laisser mourir",
+        "title": "Spybreak!",
+        "artist": "Matrix",
         "ask": "artist",
         "choices": [
           {
-            "text": "Bodyguard"
+            "text": "Moi, moche et méchant 2"
           },
           {
-            "text": "Kill Bill"
+            "text": "SOS Fantômes"
           },
           {
-            "text": "Vivre et laisser mourir"
+            "text": "Interstellar"
           },
           {
-            "text": "Le Bon, la Brute et le Truand"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "youtube",
-          "id": "08saJgLmytU"
-        },
-        "start": 15,
-        "question": "De quel film vient ce morceau ?",
-        "kind": "le film"
-      },
-      {
-        "id": "fil077",
-        "title": "Goldfinger",
-        "artist": "Goldfinger",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Danger Zone"
-          },
-          {
-            "text": "Thème de Terminator"
-          },
-          {
-            "text": "Goldfinger"
-          },
-          {
-            "text": "Le Grand Bleu"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "youtube",
-          "id": "Tvl8KH6WBO8"
-        },
-        "start": 15
-      },
-      {
-        "id": "fil078",
-        "title": "Nobody Does It Better",
-        "artist": "L'espion qui m'aimait",
-        "ask": "artist",
-        "choices": [
-          {
-            "text": "The Greatest Showman"
-          },
-          {
-            "text": "L'espion qui m'aimait"
-          },
-          {
-            "text": "Le Parrain"
-          },
-          {
-            "text": "Rocky"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "youtube",
-          "id": "SaV-6qerkqI"
-        },
-        "start": 15,
-        "question": "De quel film vient ce morceau ?",
-        "kind": "le film"
-      },
-      {
-        "id": "fil079",
-        "title": "A View to a Kill",
-        "artist": "Dangereusement vôtre",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Now We Are Free"
-          },
-          {
-            "text": "A View to a Kill"
-          },
-          {
-            "text": "Forrest Gump Suite"
-          },
-          {
-            "text": "What Was I Made For?"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "youtube",
-          "id": "Fp4CR2HcHLQ"
-        },
-        "start": 15
-      },
-      {
-        "id": "fil080",
-        "title": "Everything I Do",
-        "artist": "Robin des Bois",
-        "ask": "artist",
-        "choices": [
-          {
-            "text": "Harry Potter"
-          },
-          {
-            "text": "Pretty Woman"
-          },
-          {
-            "text": "Top Gun : Maverick"
-          },
-          {
-            "text": "Robin des Bois"
+            "text": "Matrix"
           }
         ],
         "correct": [
@@ -4936,29 +16822,29 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "seconds": 15,
         "source": {
           "type": "youtube",
-          "id": "Y0pdQU87dc8"
+          "id": "pfs-r5W1q6w"
         },
         "start": 15,
         "question": "De quel film vient ce morceau ?",
         "kind": "le film"
       },
       {
-        "id": "fil081",
-        "title": "Don't You Forget About Me",
-        "artist": "Breakfast Club",
+        "id": "fil077",
+        "title": "You Could Be Mine",
+        "artist": "Terminator 2",
         "ask": "title",
         "choices": [
           {
-            "text": "See You Again"
+            "text": "Flashdance... What a Feeling"
           },
           {
-            "text": "Misirlou"
+            "text": "Flash Gordon"
           },
           {
-            "text": "Don't You Forget About Me"
+            "text": "You Could Be Mine"
           },
           {
-            "text": "Time"
+            "text": "Hallelujah"
           }
         ],
         "correct": [
@@ -4967,27 +16853,58 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "seconds": 15,
         "source": {
           "type": "youtube",
-          "id": "CdqoNKCCt7A"
+          "id": "VC9L-HJ19vc"
         },
         "start": 15
       },
       {
-        "id": "fil082",
-        "title": "Kiss from a Rose",
-        "artist": "Batman Forever",
+        "id": "fil078",
+        "title": "Take My Breath Away",
+        "artist": "Top Gun",
         "ask": "artist",
         "choices": [
           {
-            "text": "Trainspotting"
+            "text": "Top Gun"
           },
           {
-            "text": "Batman Forever"
+            "text": "Vaiana"
           },
           {
-            "text": "Les Dents de la mer"
+            "text": "Esprits rebelles"
           },
           {
-            "text": "La Boum"
+            "text": "Kill Bill"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Bx51eegLTY8"
+        },
+        "start": 15,
+        "question": "De quel film vient ce morceau ?",
+        "kind": "le film"
+      },
+      {
+        "id": "fil079",
+        "title": "Footloose",
+        "artist": "Footloose",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "(I've Had) The Time of My Life"
+          },
+          {
+            "text": "Footloose"
+          },
+          {
+            "text": "You're the One That I Want"
+          },
+          {
+            "text": "I Got You (I Feel Good)"
           }
         ],
         "correct": [
@@ -4996,7 +16913,96 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "seconds": 15,
         "source": {
           "type": "youtube",
-          "id": "hDd2G_V1rzc"
+          "id": "ltrMfT4Qz5Y"
+        },
+        "start": 15
+      },
+      {
+        "id": "fil080",
+        "title": "Flashdance... What a Feeling",
+        "artist": "Flashdance",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Dirty Dancing"
+          },
+          {
+            "text": "Flashdance"
+          },
+          {
+            "text": "Terminator"
+          },
+          {
+            "text": "Pirates des Caraïbes"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "miax0Jpe5mA"
+        },
+        "start": 15,
+        "question": "De quel film vient ce morceau ?",
+        "kind": "le film"
+      },
+      {
+        "id": "fil081",
+        "title": "Maniac",
+        "artist": "Flashdance",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Mrs. Robinson"
+          },
+          {
+            "text": "My Name Is Lincoln"
+          },
+          {
+            "text": "Why So Serious?"
+          },
+          {
+            "text": "Maniac"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "6GCNUeTFSbA"
+        },
+        "start": 15
+      },
+      {
+        "id": "fil082",
+        "title": "Oh, Pretty Woman",
+        "artist": "Pretty Woman",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Les Choristes"
+          },
+          {
+            "text": "La Fièvre du samedi soir"
+          },
+          {
+            "text": "Pretty Woman"
+          },
+          {
+            "text": "La Soupe aux choux"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "_PLq0_7k1jk"
         },
         "start": 15,
         "question": "De quel film vient ce morceau ?",
@@ -5012,13 +17018,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Mrs. Robinson"
           },
           {
-            "text": "Oh, Pretty Woman"
+            "text": "L'Homme à l'harmonica"
           },
           {
-            "text": "Batman Theme"
+            "text": "Lux Aeterna"
           },
           {
-            "text": "Goldfinger"
+            "text": "No Time to Die"
           }
         ],
         "correct": [
@@ -5033,30 +17039,30 @@ export const GENERATED_THEMES: BlindTheme[] = [
       },
       {
         "id": "fil084",
-        "title": "Born to Be Wild",
-        "artist": "Easy Rider",
+        "title": "The Sound of Silence",
+        "artist": "Le Lauréat",
         "ask": "artist",
         "choices": [
           {
-            "text": "Requiem for a Dream"
+            "text": "Interstellar"
           },
           {
-            "text": "Dirty Dancing"
+            "text": "Dragons"
           },
           {
-            "text": "James Bond"
+            "text": "Le Lauréat"
           },
           {
-            "text": "Easy Rider"
+            "text": "La La Land"
           }
         ],
         "correct": [
-          3
+          2
         ],
         "seconds": 15,
         "source": {
           "type": "youtube",
-          "id": "egMWlD3fLJ8"
+          "id": "NAEppFUWLfc"
         },
         "start": 15,
         "question": "De quel film vient ce morceau ?",
@@ -5064,21 +17070,21 @@ export const GENERATED_THEMES: BlindTheme[] = [
       },
       {
         "id": "fil085",
-        "title": "I Don't Want to Miss a Thing",
-        "artist": "Armageddon",
+        "title": "Born to Be Wild",
+        "artist": "Easy Rider",
         "ask": "title",
         "choices": [
           {
-            "text": "I Don't Want to Miss a Thing"
+            "text": "Born to Be Wild"
           },
           {
-            "text": "Gonna Fly Now"
+            "text": "Bang Bang"
           },
           {
-            "text": "Thème de Superman"
+            "text": "Feather Theme"
           },
           {
-            "text": "Forrest Gump Suite"
+            "text": "Footloose"
           }
         ],
         "correct": [
@@ -5087,9 +17093,1060 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "seconds": 15,
         "source": {
           "type": "youtube",
-          "id": "JkK8g6FMEXE"
+          "id": "egMWlD3fLJ8"
         },
         "start": 15
+      },
+      {
+        "id": "fil086",
+        "title": "Fortunate Son",
+        "artist": "Forrest Gump",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Forrest Gump"
+          },
+          {
+            "text": "Indiana Jones"
+          },
+          {
+            "text": "Dragons"
+          },
+          {
+            "text": "Batman Begins"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "ZWijx_AgPiA"
+        },
+        "start": 15,
+        "question": "De quel film vient ce morceau ?",
+        "kind": "le film"
+      },
+      {
+        "id": "fil087",
+        "title": "Feather Theme",
+        "artist": "Forrest Gump",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Hallelujah"
+          },
+          {
+            "text": "Feather Theme"
+          },
+          {
+            "text": "Stuck in the Middle with You"
+          },
+          {
+            "text": "L'Homme à l'harmonica"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "FcOt6mfjxeA"
+        },
+        "start": 15
+      },
+      {
+        "id": "fil088",
+        "title": "Schindler's List Theme",
+        "artist": "La Liste de Schindler",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Drive"
+          },
+          {
+            "text": "Jurassic Park"
+          },
+          {
+            "text": "Batman"
+          },
+          {
+            "text": "La Liste de Schindler"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "VorGotjeLjM"
+        },
+        "start": 15,
+        "question": "De quel film vient ce morceau ?",
+        "kind": "le film"
+      },
+      {
+        "id": "fil089",
+        "title": "Main Theme",
+        "artist": "Cinema Paradiso",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Singin' in the Rain"
+          },
+          {
+            "text": "Concerning Hobbits"
+          },
+          {
+            "text": "Remember Me"
+          },
+          {
+            "text": "Main Theme"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "qMgTCtIMVSA"
+        },
+        "start": 15
+      },
+      {
+        "id": "fil090",
+        "title": "La Valse d'Amélie",
+        "artist": "Le Fabuleux Destin d'Amélie Poulain",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "City of Stars"
+          },
+          {
+            "text": "The Sound of Silence"
+          },
+          {
+            "text": "Shallow"
+          },
+          {
+            "text": "La Valse d'Amélie"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Ciqf8yMVzAk"
+        },
+        "start": 15
+      },
+      {
+        "id": "fil091",
+        "title": "Le Clan des Siciliens",
+        "artist": "Le Clan des Siciliens",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Flash Gordon"
+          },
+          {
+            "text": "Mrs. Robinson"
+          },
+          {
+            "text": "James Bond Theme"
+          },
+          {
+            "text": "Le Clan des Siciliens"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "E9R8G_u_sM0"
+        },
+        "start": 15
+      },
+      {
+        "id": "fil092",
+        "title": "La Soupe aux choux",
+        "artist": "La Soupe aux choux",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "James Bond"
+          },
+          {
+            "text": "Esprits rebelles"
+          },
+          {
+            "text": "Le Roi Lion"
+          },
+          {
+            "text": "La Soupe aux choux"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "c7l0e_9j1xM"
+        },
+        "start": 15,
+        "question": "De quel film vient ce morceau ?",
+        "kind": "le film"
+      },
+      {
+        "id": "fil093",
+        "title": "Thème",
+        "artist": "Le Gendarme de Saint-Tropez",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Vaiana"
+          },
+          {
+            "text": "Aladdin"
+          },
+          {
+            "text": "Transformers"
+          },
+          {
+            "text": "Le Gendarme de Saint-Tropez"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "V_7f_0mK0nQ"
+        },
+        "start": 15,
+        "question": "De quel film vient ce morceau ?",
+        "kind": "le film"
+      },
+      {
+        "id": "fil094",
+        "title": "Thème",
+        "artist": "Taxi",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Indiana Jones"
+          },
+          {
+            "text": "Taxi"
+          },
+          {
+            "text": "Le Professionnel"
+          },
+          {
+            "text": "Le Monde de Narnia"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "X-2xS-rU_gM"
+        },
+        "start": 15,
+        "question": "De quel film vient ce morceau ?",
+        "kind": "le film"
+      },
+      {
+        "id": "fil095",
+        "title": "I Got You (I Feel Good)",
+        "artist": "Astérix & Obélix : Mission Cléopâtre",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "You're the One That I Want"
+          },
+          {
+            "text": "Power of Love"
+          },
+          {
+            "text": "I Got You (I Feel Good)"
+          },
+          {
+            "text": "Little Green Bag"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "U5TqIdff_DQ"
+        },
+        "start": 15
+      },
+      {
+        "id": "fil096",
+        "title": "The Pink Panther Theme",
+        "artist": "La Panthère rose",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "La Panthère rose"
+          },
+          {
+            "text": "Chantons sous la pluie"
+          },
+          {
+            "text": "Mourir peut attendre"
+          },
+          {
+            "text": "La Fièvre du samedi soir"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "lp6z3s1Gig0"
+        },
+        "start": 15,
+        "question": "De quel film vient ce morceau ?",
+        "kind": "le film"
+      },
+      {
+        "id": "fil097",
+        "title": "Davy Jones Theme",
+        "artist": "Pirates des Caraïbes",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Una mattina"
+          },
+          {
+            "text": "Eye of the Tiger"
+          },
+          {
+            "text": "Mrs. Robinson"
+          },
+          {
+            "text": "Davy Jones Theme"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "27mB8verLK8"
+        },
+        "start": 15
+      },
+      {
+        "id": "fil098",
+        "title": "Test Drive",
+        "artist": "Dragons",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Raiponce"
+          },
+          {
+            "text": "Dragons"
+          },
+          {
+            "text": "Le Flic de Beverly Hills"
+          },
+          {
+            "text": "Fast and Furious 7"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Usd0hE4q348"
+        },
+        "start": 15,
+        "question": "De quel film vient ce morceau ?",
+        "kind": "le film"
+      },
+      {
+        "id": "fil099",
+        "title": "Let It Go",
+        "artist": "La Reine des neiges",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Let It Go"
+          },
+          {
+            "text": "L'Homme à l'harmonica"
+          },
+          {
+            "text": "My Name Is Lincoln"
+          },
+          {
+            "text": "Stuck in the Middle with You"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "L0MK7qz13bU"
+        },
+        "start": 15
+      },
+      {
+        "id": "fil100",
+        "title": "How Far I'll Go",
+        "artist": "Vaiana",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Mission: Impossible"
+          },
+          {
+            "text": "Shrek"
+          },
+          {
+            "text": "The Island"
+          },
+          {
+            "text": "Vaiana"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "cPAbx5kgCJo"
+        },
+        "start": 15,
+        "question": "De quel film vient ce morceau ?",
+        "kind": "le film"
+      },
+      {
+        "id": "fil101",
+        "title": "Remember Me",
+        "artist": "Coco",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Come and Get Your Love"
+          },
+          {
+            "text": "You Never Can Tell"
+          },
+          {
+            "text": "Remember Me"
+          },
+          {
+            "text": "Live and Let Die"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "3iDxU9eNQ_0"
+        },
+        "start": 15
+      },
+      {
+        "id": "fil102",
+        "title": "Circle of Life",
+        "artist": "Le Roi Lion",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "James Bond"
+          },
+          {
+            "text": "GoldenEye"
+          },
+          {
+            "text": "Le Roi Lion"
+          },
+          {
+            "text": "Titanic"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "GibiNy4d4gc"
+        },
+        "start": 15,
+        "question": "De quel film vient ce morceau ?",
+        "kind": "le film"
+      },
+      {
+        "id": "fil103",
+        "title": "A Whole New World",
+        "artist": "Aladdin",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "I Got You (I Feel Good)"
+          },
+          {
+            "text": "Comptine d'un autre été"
+          },
+          {
+            "text": "A Whole New World"
+          },
+          {
+            "text": "Writing's on the Wall"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "rg_zwK_sSEY"
+        },
+        "start": 15
+      },
+      {
+        "id": "fil104",
+        "title": "I See the Light",
+        "artist": "Raiponce",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Les Choristes"
+          },
+          {
+            "text": "The Dark Knight"
+          },
+          {
+            "text": "Diamants sur canapé"
+          },
+          {
+            "text": "Raiponce"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "ILRs2r6lcHY"
+        },
+        "start": 15,
+        "question": "De quel film vient ce morceau ?",
+        "kind": "le film"
+      },
+      {
+        "id": "fil105",
+        "title": "You've Got a Friend in Me",
+        "artist": "Toy Story",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Test Drive"
+          },
+          {
+            "text": "You've Got a Friend in Me"
+          },
+          {
+            "text": "Come and Get Your Love"
+          },
+          {
+            "text": "Little Green Bag"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "0hG-2tQtdlE"
+        },
+        "start": 15
+      },
+      {
+        "id": "fil106",
+        "title": "All Star",
+        "artist": "Shrek",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Shrek"
+          },
+          {
+            "text": "Cars"
+          },
+          {
+            "text": "Harry Potter"
+          },
+          {
+            "text": "Flash Gordon"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "L_jWHffIx5E"
+        },
+        "start": 15,
+        "question": "De quel film vient ce morceau ?",
+        "kind": "le film"
+      },
+      {
+        "id": "fil107",
+        "title": "Hallelujah",
+        "artist": "Shrek",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Batman Theme"
+          },
+          {
+            "text": "Davy Jones Theme"
+          },
+          {
+            "text": "The Pink Panther Theme"
+          },
+          {
+            "text": "Hallelujah"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "kB67UCunJV0"
+        },
+        "start": 15
+      },
+      {
+        "id": "fil108",
+        "title": "Life Is a Highway",
+        "artist": "Cars",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "GoldenEye"
+          },
+          {
+            "text": "Cars"
+          },
+          {
+            "text": "Batman Begins"
+          },
+          {
+            "text": "La Boum"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "5tXh_MfrMe0"
+        },
+        "start": 15,
+        "question": "De quel film vient ce morceau ?",
+        "kind": "le film"
+      },
+      {
+        "id": "fil109",
+        "title": "Try Everything",
+        "artist": "Zootopie",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Shallow"
+          },
+          {
+            "text": "Try Everything"
+          },
+          {
+            "text": "Gangsta's Paradise"
+          },
+          {
+            "text": "Lux Aeterna"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "c6rP-YP4c5I"
+        },
+        "start": 15
+      },
+      {
+        "id": "fil110",
+        "title": "No Time to Die",
+        "artist": "Mourir peut attendre",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Le Clan des Siciliens"
+          },
+          {
+            "text": "La La Land"
+          },
+          {
+            "text": "Mourir peut attendre"
+          },
+          {
+            "text": "Les Gardiens de la Galaxie"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "BboMpayJomw"
+        },
+        "start": 15,
+        "question": "De quel film vient ce morceau ?",
+        "kind": "le film"
+      },
+      {
+        "id": "fil111",
+        "title": "Live and Let Die",
+        "artist": "Vivre et laisser mourir",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Oh, Pretty Woman"
+          },
+          {
+            "text": "All Star"
+          },
+          {
+            "text": "Live and Let Die"
+          },
+          {
+            "text": "Top Gun Anthem"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "NR0UmZcf89E"
+        },
+        "start": 15
+      },
+      {
+        "id": "fil112",
+        "title": "Writing's on the Wall",
+        "artist": "007 Spectre",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "007 Spectre"
+          },
+          {
+            "text": "Inception"
+          },
+          {
+            "text": "Fast and Furious 7"
+          },
+          {
+            "text": "Terminator 2"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "8jzDnsjYv9A"
+        },
+        "start": 15,
+        "question": "De quel film vient ce morceau ?",
+        "kind": "le film"
+      },
+      {
+        "id": "fil113",
+        "title": "Don't You (Forget About Me)",
+        "artist": "Breakfast Club",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Vois sur ton chemin"
+          },
+          {
+            "text": "Misirlou"
+          },
+          {
+            "text": "Duel of the Fates"
+          },
+          {
+            "text": "Don't You (Forget About Me)"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "CdqoNKCCt7A"
+        },
+        "start": 15
+      },
+      {
+        "id": "fil114",
+        "title": "Power of Love",
+        "artist": "Retour vers le futur",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Retour vers le futur"
+          },
+          {
+            "text": "Batman"
+          },
+          {
+            "text": "Top Gun"
+          },
+          {
+            "text": "Le Magicien d'Oz"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "wBl2F_H_j1Q"
+        },
+        "start": 15,
+        "question": "De quel film vient ce morceau ?",
+        "kind": "le film"
+      },
+      {
+        "id": "fil115",
+        "title": "Johnny B. Goode",
+        "artist": "Retour vers le futur",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Johnny B. Goode"
+          },
+          {
+            "text": "Lux Aeterna"
+          },
+          {
+            "text": "Can You Feel the Love Tonight"
+          },
+          {
+            "text": "Gangsta's Paradise"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "S1i5coU-0_Q"
+        },
+        "start": 15
+      },
+      {
+        "id": "fil116",
+        "title": "Nightcall",
+        "artist": "Drive",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Da Vinci Code"
+          },
+          {
+            "text": "La Panthère rose"
+          },
+          {
+            "text": "Reservoir Dogs"
+          },
+          {
+            "text": "Drive"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "MV_3Dpw-BRY"
+        },
+        "start": 15,
+        "question": "De quel film vient ce morceau ?",
+        "kind": "le film"
+      },
+      {
+        "id": "fil117",
+        "title": "A Real Hero",
+        "artist": "Drive",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Where Is My Mind?"
+          },
+          {
+            "text": "A Real Hero"
+          },
+          {
+            "text": "Molossus"
+          },
+          {
+            "text": "He's a Pirate"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "-DSVDcw6iW8"
+        },
+        "start": 15
+      },
+      {
+        "id": "fil118",
+        "title": "Immigrant Song",
+        "artist": "Thor : Ragnarok",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Men in Black"
+          },
+          {
+            "text": "Armageddon"
+          },
+          {
+            "text": "Thor : Ragnarok"
+          },
+          {
+            "text": "La Boum"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "y8OtzJtp-EM"
+        },
+        "start": 15,
+        "question": "De quel film vient ce morceau ?",
+        "kind": "le film"
+      },
+      {
+        "id": "fil119",
+        "title": "Come and Get Your Love",
+        "artist": "Les Gardiens de la Galaxie",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Come and Get Your Love"
+          },
+          {
+            "text": "Live and Let Die"
+          },
+          {
+            "text": "You Never Can Tell"
+          },
+          {
+            "text": "Schindler's List Theme"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "bc0KhhjJP98"
+        },
+        "start": 15
+      },
+      {
+        "id": "fil120",
+        "title": "Hooked on a Feeling",
+        "artist": "Les Gardiens de la Galaxie",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Les Gardiens de la Galaxie"
+          },
+          {
+            "text": "Le Lauréat"
+          },
+          {
+            "text": "Jurassic Park"
+          },
+          {
+            "text": "Diamants sur canapé"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "NrI-UBIB8Jk"
+        },
+        "start": 15,
+        "question": "De quel film vient ce morceau ?",
+        "kind": "le film"
       }
     ]
   },
@@ -5098,7 +18155,7 @@ export const GENERATED_THEMES: BlindTheme[] = [
     "name": "Jeux vidéo",
     "emoji": "🎮",
     "hue": 280,
-    "category": "Musique",
+    "category": "Jeux vidéo",
     "tracks": [
       {
         "id": "jeu001",
@@ -5110,13 +18167,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Super Mario Bros."
           },
           {
-            "text": "Sonic the Hedgehog 3"
+            "text": "Street Fighter II"
           },
           {
-            "text": "Zelda : Ocarina of Time"
+            "text": "Tetris"
           },
           {
-            "text": "Minecraft"
+            "text": "Wii"
           }
         ],
         "correct": [
@@ -5141,13 +18198,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Super Mario Bros."
           },
           {
-            "text": "Civilization IV"
+            "text": "Doom (2016)"
           },
           {
-            "text": "GTA IV"
+            "text": "Fire Emblem"
           },
           {
-            "text": "Cyberpunk 2077"
+            "text": "Tunic"
           }
         ],
         "correct": [
@@ -5169,13 +18226,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Grasswalk"
+            "text": "Bosun Bill"
           },
           {
-            "text": "Mode Achat"
+            "text": "Superman"
           },
           {
-            "text": "Soviet Connection"
+            "text": "Snake Eater"
           },
           {
             "text": "Thème du château"
@@ -5197,16 +18254,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Skyrim"
+            "text": "World of Warcraft"
           },
           {
             "text": "Super Mario 64"
           },
           {
-            "text": "The Sims"
+            "text": "RollerCoaster Tycoon"
           },
           {
-            "text": "Final Fantasy"
+            "text": "Dark Souls"
           }
         ],
         "correct": [
@@ -5228,13 +18285,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Green Greens"
+            "text": "Thème d'Angry Birds"
           },
           {
-            "text": "Mode Achat"
+            "text": "Lazy Generation"
           },
           {
-            "text": "Subwoofer Lullaby"
+            "text": "Life Will Change"
           },
           {
             "text": "Rainbow Road"
@@ -5260,13 +18317,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Mario Kart Wii"
           },
           {
-            "text": "Silent Hill 2"
+            "text": "Bloodborne"
           },
           {
-            "text": "Zelda : Wind Waker"
+            "text": "Sonic Adventure"
           },
           {
-            "text": "Age of Empires II"
+            "text": "Half-Life 2"
           }
         ],
         "correct": [
@@ -5288,16 +18345,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "To Zanarkand"
+            "text": "Set the World on Fire"
           },
           {
-            "text": "Mice on Venus"
+            "text": "Artisans Home"
           },
           {
             "text": "Ground Theme"
           },
           {
-            "text": "Dragonborn"
+            "text": "Castle Rock"
           }
         ],
         "correct": [
@@ -5317,13 +18374,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Splatoon"
+            "text": "Prince of Persia"
           },
           {
-            "text": "WoW : Wrath of the Lich King"
+            "text": "Mass Effect 2"
           },
           {
-            "text": "Cyberpunk 2077"
+            "text": "Tunic"
           },
           {
             "text": "Super Mario Galaxy"
@@ -5348,16 +18405,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Lost Woods"
+            "text": "Pallet Town"
           },
           {
             "text": "Jump Up, Super Star!"
           },
           {
-            "text": "At Doom's Gate"
+            "text": "Bury the Light"
           },
           {
-            "text": "Ezio's Family"
+            "text": "San Andreas Theme"
           }
         ],
         "correct": [
@@ -5377,16 +18434,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Castlevania"
+            "text": "Silent Hill 2"
           },
           {
             "text": "The Legend of Zelda"
           },
           {
-            "text": "Final Fantasy X"
+            "text": "Assassin's Creed II"
           },
           {
-            "text": "Super Mario Bros. 3"
+            "text": "Among Us"
           }
         ],
         "correct": [
@@ -5408,16 +18465,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Arthas, My Son"
+            "text": "Aloy's Theme"
           },
           {
-            "text": "Still Alive"
+            "text": "Suicide Mission"
           },
           {
             "text": "Lost Woods"
           },
           {
-            "text": "Out of Tartarus"
+            "text": "Floral Fury"
           }
         ],
         "correct": [
@@ -5439,13 +18496,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Zelda : Ocarina of Time"
           },
           {
-            "text": "Red Dead Redemption 2"
+            "text": "Lethal Company"
           },
           {
-            "text": "Street Fighter II"
+            "text": "Cyberpunk 2077"
           },
           {
-            "text": "Skyrim"
+            "text": "WoW : Wrath of the Lich King"
           }
         ],
         "correct": [
@@ -5470,13 +18527,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Gerudo Valley"
           },
           {
-            "text": "Mute City"
+            "text": "Abandon Ship"
           },
           {
-            "text": "Apotheosis"
+            "text": "Stickerbush Symphony"
           },
           {
-            "text": "Super Mario Galaxy"
+            "text": "Great Fairy Fountain"
           }
         ],
         "correct": [
@@ -5496,16 +18553,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Super Mario Galaxy"
+            "text": "Pokémon Rouge/Bleu"
           },
           {
             "text": "Zelda : Ocarina of Time"
           },
           {
-            "text": "Undertale"
+            "text": "Super Smash Bros. Brawl"
           },
           {
-            "text": "Super Mario Bros. 3"
+            "text": "Among Us"
           }
         ],
         "correct": [
@@ -5527,16 +18584,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "At Doom's Gate"
+            "text": "Devil Trigger"
           },
           {
             "text": "Great Fairy Fountain"
           },
           {
-            "text": "Jungle Groove"
+            "text": "BFG Division"
           },
           {
-            "text": "Thème de la boutique"
+            "text": "Down by the River"
           }
         ],
         "correct": [
@@ -5559,13 +18616,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Zelda : Breath of the Wild"
           },
           {
-            "text": "Celeste"
+            "text": "Call of Duty: Modern Warfare 2"
           },
           {
-            "text": "WoW : Wrath of the Lich King"
+            "text": "Mass Effect 3"
           },
           {
-            "text": "Fire Emblem"
+            "text": "Contra"
           }
         ],
         "correct": [
@@ -5587,16 +18644,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Megalovania"
+            "text": "Arthas, My Son"
           },
           {
-            "text": "Stardew Valley Overture"
+            "text": "Sins of the Father"
           },
           {
             "text": "Dragon Roost Island"
           },
           {
-            "text": "Guile's Theme"
+            "text": "Rip & Tear"
           }
         ],
         "correct": [
@@ -5616,16 +18673,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Diablo"
+            "text": "Mass Effect 3"
           },
           {
             "text": "Pokémon Rouge/Bleu"
           },
           {
-            "text": "Prince of Persia"
+            "text": "Hitman: Blood Money"
           },
           {
-            "text": "StarCraft"
+            "text": "Metal Gear Solid 3"
           }
         ],
         "correct": [
@@ -5647,13 +18704,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Route 1"
+            "text": "Hopes and Dreams"
           },
           {
-            "text": "Apotheosis"
+            "text": "Overworld Day"
           },
           {
-            "text": "Sweden"
+            "text": "Nate's Theme"
           },
           {
             "text": "Combat sauvage"
@@ -5675,16 +18732,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Xenoblade Chronicles"
+            "text": "Punch-Out!!"
           },
           {
             "text": "Pokémon Rouge/Bleu"
           },
           {
-            "text": "Animal Crossing : NH"
+            "text": "FIFA"
           },
           {
-            "text": "Sonic the Hedgehog"
+            "text": "The Witcher 3"
           }
         ],
         "correct": [
@@ -5706,16 +18763,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Jungle Groove"
+            "text": "Halo Theme"
           },
           {
-            "text": "Far Away"
+            "text": "Mantis Lords"
           },
           {
             "text": "Combat de champion"
           },
           {
-            "text": "Megalovania"
+            "text": "Arthas, My Son"
           }
         ],
         "correct": [
@@ -5735,16 +18792,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Overwatch"
+            "text": "Terraria"
           },
           {
             "text": "Pokémon Rouge/Bleu"
           },
           {
-            "text": "Castlevania"
+            "text": "Uncharted"
           },
           {
-            "text": "GTA IV"
+            "text": "Fire Emblem"
           }
         ],
         "correct": [
@@ -5766,16 +18823,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Guile's Theme"
+            "text": "Rip & Tear"
           },
           {
             "text": "Ouverture"
           },
           {
-            "text": "Coconut Mall"
+            "text": "Lost Woods"
           },
           {
-            "text": "Aquatic Ambience"
+            "text": "Mode Achat"
           }
         ],
         "correct": [
@@ -5794,16 +18851,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Metal Slug"
+            "text": "Team Fortress 2"
           },
           {
-            "text": "Overwatch"
+            "text": "Among Us"
           },
           {
             "text": "Pokémon Rubis/Saphir"
           },
           {
-            "text": "F-Zero"
+            "text": "Galaga"
           }
         ],
         "correct": [
@@ -5825,16 +18882,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Corridors of Time"
+            "text": "Baba Yetu"
           },
           {
-            "text": "Chemical Plant Zone"
+            "text": "The Wolven Storm"
           },
           {
             "text": "Korobeiniki (Theme A)"
           },
           {
-            "text": "Vampire Killer"
+            "text": "Unshaken"
           }
         ],
         "correct": [
@@ -5853,16 +18910,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Cyberpunk 2077"
+            "text": "Dredge"
           },
           {
             "text": "Sonic the Hedgehog"
           },
           {
-            "text": "Fortnite"
+            "text": "Hotline Miami"
           },
           {
-            "text": "Undertale"
+            "text": "Wii"
           }
         ],
         "correct": [
@@ -5884,16 +18941,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Lavender Town"
+            "text": "Prelude"
           },
           {
-            "text": "Spider Dance"
+            "text": "Tristram"
           },
           {
             "text": "Chemical Plant Zone"
           },
           {
-            "text": "Dragon Roost Island"
+            "text": "Live and Learn"
           }
         ],
         "correct": [
@@ -5913,13 +18970,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Elden Ring"
+            "text": "Ori and the Blind Forest"
           },
           {
-            "text": "Animal Crossing : NH"
+            "text": "FIFA"
           },
           {
-            "text": "Zelda : Breath of the Wild"
+            "text": "Sonic the Hedgehog 3"
           },
           {
             "text": "Sonic Adventure 2"
@@ -5947,13 +19004,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Live and Learn"
           },
           {
-            "text": "The Last of Us"
+            "text": "Go Tell Aunt Rhody"
           },
           {
-            "text": "Ezio's Family"
+            "text": "Welcome to Los Santos"
           },
           {
-            "text": "Arthas, My Son"
+            "text": "Aloy's Theme"
           }
         ],
         "correct": [
@@ -5973,13 +19030,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Fire Emblem"
+            "text": "DuckTales"
           },
           {
-            "text": "Silent Hill 2"
+            "text": "Ghost of Tsushima"
           },
           {
-            "text": "God of War"
+            "text": "Metal Gear Rising"
           },
           {
             "text": "Sonic Adventure"
@@ -6007,13 +19064,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Ice Cap Zone"
           },
           {
-            "text": "Gaur Plain"
+            "text": "Con Lentitud Poderosa"
           },
           {
-            "text": "Brinstar"
+            "text": "Beyond the Sea"
           },
           {
-            "text": "Vampire Killer"
+            "text": "Corneria"
           }
         ],
         "correct": [
@@ -6033,16 +19090,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Overwatch"
+            "text": "Donkey Kong Country 2"
           },
           {
             "text": "Final Fantasy VII"
           },
           {
-            "text": "Tomb Raider"
+            "text": "Baldur's Gate 3"
           },
           {
-            "text": "Celeste"
+            "text": "Call of Duty: Modern Warfare 2"
           }
         ],
         "correct": [
@@ -6064,16 +19121,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Arthas, My Son"
+            "text": "Baka Mitai"
           },
           {
             "text": "One-Winged Angel"
           },
           {
-            "text": "The Last of Us"
+            "text": "Save Room Theme"
           },
           {
-            "text": "Song of Storms"
+            "text": "Combat de champion"
           }
         ],
         "correct": [
@@ -6096,13 +19153,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Final Fantasy VII"
           },
           {
-            "text": "Chrono Trigger"
+            "text": "Super Smash Bros. Brawl"
           },
           {
-            "text": "Fire Emblem"
+            "text": "Punch-Out!!"
           },
           {
-            "text": "Yoshi's Island"
+            "text": "Sea of Thieves"
           }
         ],
         "correct": [
@@ -6124,16 +19181,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Centre Pokémon"
+            "text": "Megalovania"
           },
           {
-            "text": "At Doom's Gate"
+            "text": "Bury the Light"
           },
           {
             "text": "To Zanarkand"
           },
           {
-            "text": "Jump Up, Super Star!"
+            "text": "Dragon Roost Island"
           }
         ],
         "correct": [
@@ -6153,16 +19210,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Sonic the Hedgehog 2"
+            "text": "Mega Man 2"
           },
           {
-            "text": "Super Mario Bros. 3"
+            "text": "Terraria"
           },
           {
             "text": "Final Fantasy"
           },
           {
-            "text": "Mortal Kombat"
+            "text": "Horizon Zero Dawn"
           }
         ],
         "correct": [
@@ -6184,16 +19241,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Arthas, My Son"
+            "text": "Aloy's Theme"
           },
           {
-            "text": "Baba Yetu"
+            "text": "Main Theme"
           },
           {
             "text": "Dearly Beloved"
           },
           {
-            "text": "Gaur Plain"
+            "text": "Hydrogen"
           }
         ],
         "correct": [
@@ -6213,16 +19270,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "The Legend of Zelda"
+            "text": "Pokémon Rubis/Saphir"
           },
           {
             "text": "Chrono Trigger"
           },
           {
-            "text": "Star Fox"
+            "text": "Pac-Man"
           },
           {
-            "text": "Kingdom Hearts"
+            "text": "Animal Crossing : NH"
           }
         ],
         "correct": [
@@ -6244,16 +19301,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Gerudo Valley"
+            "text": "Centre Pokémon"
           },
           {
-            "text": "Guile's Theme"
+            "text": "BFG Division"
           },
           {
             "text": "Megalovania"
           },
           {
-            "text": "Pallet Town"
+            "text": "Open Your Heart"
           }
         ],
         "correct": [
@@ -6273,16 +19330,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Journey"
+            "text": "Burnout 3: Takedown"
           },
           {
-            "text": "Super Mario Galaxy"
+            "text": "Zelda : Wind Waker"
           },
           {
             "text": "Undertale"
           },
           {
-            "text": "Mega Man 2"
+            "text": "Celeste"
           }
         ],
         "correct": [
@@ -6304,13 +19361,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Mii Channel"
+            "text": "American Venom"
           },
           {
-            "text": "Castle Rock"
+            "text": "Floral Fury"
           },
           {
-            "text": "Chemical Plant Zone"
+            "text": "Vampire Killer"
           },
           {
             "text": "Hopes and Dreams"
@@ -6333,16 +19390,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Persona 5"
+            "text": "The Elder Scrolls IV: Oblivion"
           },
           {
-            "text": "Super Mario Bros. 3"
+            "text": "Fall Guys"
           },
           {
             "text": "Minecraft"
           },
           {
-            "text": "Hades"
+            "text": "Tunic"
           }
         ],
         "correct": [
@@ -6364,16 +19421,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Bob-omb Battlefield"
+            "text": "Ground Theme"
           },
           {
             "text": "Wet Hands"
           },
           {
-            "text": "Jungle Groove"
+            "text": "Halo Theme"
           },
           {
-            "text": "Ice Cap Zone"
+            "text": "Guile's Theme"
           }
         ],
         "correct": [
@@ -6393,16 +19450,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Splatoon"
+            "text": "Prince of Persia"
           },
           {
             "text": "Minecraft"
           },
           {
-            "text": "Hades"
+            "text": "Sifu"
           },
           {
-            "text": "Doom"
+            "text": "Red Dead Redemption"
           }
         ],
         "correct": [
@@ -6424,16 +19481,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Pallet Town"
+            "text": "Live and Learn"
           },
           {
-            "text": "Ice Cap Zone"
+            "text": "Guile's Theme"
           },
           {
             "text": "Mice on Venus"
           },
           {
-            "text": "Musique du lobby"
+            "text": "The Whirling-in-Rags"
           }
         ],
         "correct": [
@@ -6453,16 +19510,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Hades"
+            "text": "Kena: Bridge of Spirits"
           },
           {
-            "text": "Castlevania"
+            "text": "Mortal Kombat"
           },
           {
             "text": "Skyrim"
           },
           {
-            "text": "Angry Birds"
+            "text": "Lemmings"
           }
         ],
         "correct": [
@@ -6484,13 +19541,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Bob-omb Battlefield"
+            "text": "Ground Theme"
           },
           {
-            "text": "Vampire Killer"
+            "text": "Musique du lobby"
           },
           {
-            "text": "Corridors of Time"
+            "text": "Baba Yetu"
           },
           {
             "text": "The Wolven Storm"
@@ -6513,16 +19570,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Prince of Persia"
+            "text": "Splinter Cell"
           },
           {
             "text": "Metal Gear Solid"
           },
           {
-            "text": "Xenoblade Chronicles"
+            "text": "Double Dragon"
           },
           {
-            "text": "Elden Ring"
+            "text": "Journey"
           }
         ],
         "correct": [
@@ -6544,16 +19601,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Dragon Roost Island"
+            "text": "Live and Learn"
           },
           {
-            "text": "Gerudo Valley"
+            "text": "Centre Pokémon"
           },
           {
             "text": "Vampire Killer"
           },
           {
-            "text": "Ouverture"
+            "text": "Megalovania"
           }
         ],
         "correct": [
@@ -6573,16 +19630,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Bioshock"
+            "text": "Soulcalibur II"
           },
           {
-            "text": "Sonic Adventure"
+            "text": "Street Fighter II"
           },
           {
             "text": "Castlevania II"
           },
           {
-            "text": "Donkey Kong Country"
+            "text": "Banjo-Kazooie"
           }
         ],
         "correct": [
@@ -6603,16 +19660,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "One-Winged Angel"
+            "text": "Still Alive"
           },
           {
-            "text": "Apotheosis"
+            "text": "Stickerbush Symphony"
           },
           {
             "text": "Dr. Wily Stage 1"
           },
           {
-            "text": "Musique du lobby"
+            "text": "Outer Wilds Theme"
           }
         ],
         "correct": [
@@ -6632,16 +19689,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Tomb Raider"
+            "text": "Metal Gear Solid V"
           },
           {
             "text": "Metroid"
           },
           {
-            "text": "The Last of Us"
+            "text": "BioShock Infinite"
           },
           {
-            "text": "Splatoon"
+            "text": "Doom (2016)"
           }
         ],
         "correct": [
@@ -6663,13 +19720,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Combat sauvage"
+            "text": "One-Winged Angel"
           },
           {
-            "text": "Prelude"
+            "text": "Stardew Valley Overture"
           },
           {
-            "text": "Megalovania"
+            "text": "Arthas, My Son"
           },
           {
             "text": "Green Greens"
@@ -6691,16 +19748,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Diablo"
+            "text": "Mass Effect 3"
           },
           {
-            "text": "Elden Ring"
+            "text": "Bioshock"
           },
           {
             "text": "Donkey Kong Country"
           },
           {
-            "text": "Street Fighter II"
+            "text": "Cyberpunk 2077"
           }
         ],
         "correct": [
@@ -6722,16 +19779,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "The Last of Us"
+            "text": "Go Tell Aunt Rhody"
           },
           {
-            "text": "One-Winged Angel"
+            "text": "At Doom's Gate"
           },
           {
             "text": "Jungle Groove"
           },
           {
-            "text": "Spider Dance"
+            "text": "Theme of Laura"
           }
         ],
         "correct": [
@@ -6751,16 +19808,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "World of Warcraft"
+            "text": "Mass Effect"
           },
           {
-            "text": "Final Fantasy"
+            "text": "Stardew Valley"
           },
           {
             "text": "Street Fighter II"
           },
           {
-            "text": "Mario Kart Wii"
+            "text": "Super Mario Galaxy"
           }
         ],
         "correct": [
@@ -6782,16 +19839,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Thème de la boutique"
+            "text": "Gwyn, Lord of Cinder"
           },
           {
-            "text": "Ouverture"
+            "text": "Spider Dance"
           },
           {
             "text": "At Doom's Gate"
           },
           {
-            "text": "Far Away"
+            "text": "Mantis Lords"
           }
         ],
         "correct": [
@@ -6811,16 +19868,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "The Legend of Zelda"
+            "text": "Tetris"
           },
           {
             "text": "Portal"
           },
           {
-            "text": "Rayman Legends"
+            "text": "Kena: Bridge of Spirits"
           },
           {
-            "text": "Ori and the Blind Forest"
+            "text": "OutRun"
           }
         ],
         "correct": [
@@ -6842,13 +19899,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Jungle Groove"
+            "text": "BFG Division"
           },
           {
-            "text": "Centre Pokémon"
+            "text": "Corridors of Time"
           },
           {
-            "text": "Lost Woods"
+            "text": "Lavender Town"
           },
           {
             "text": "Set the World on Fire"
@@ -6871,13 +19928,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Hades"
+            "text": "Sifu"
           },
           {
-            "text": "The Legend of Zelda"
+            "text": "Tetris"
           },
           {
-            "text": "The Sims"
+            "text": "RollerCoaster Tycoon"
           },
           {
             "text": "Assassin's Creed II"
@@ -6902,13 +19959,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "One-Winged Angel"
+            "text": "At Doom's Gate"
           },
           {
-            "text": "Spider Dance"
+            "text": "Theme of Laura"
           },
           {
-            "text": "Ouverture"
+            "text": "Hopes and Dreams"
           },
           {
             "text": "Soviet Connection"
@@ -6931,16 +19988,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "New Super Mario Bros."
+            "text": "Zelda : Ocarina of Time"
           },
           {
-            "text": "Super Mario Odyssey"
+            "text": "Pokémon Rouge/Bleu"
           },
           {
             "text": "Dark Souls"
           },
           {
-            "text": "Pokémon Rubis/Saphir"
+            "text": "Chrono Trigger"
           }
         ],
         "correct": [
@@ -6962,16 +20019,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Silent Hill 2"
+            "text": "Ghost of Tsushima"
           },
           {
             "text": "Elden Ring"
           },
           {
-            "text": "Super Mario Odyssey"
+            "text": "Pokémon Or/Argent"
           },
           {
-            "text": "Crash Bandicoot"
+            "text": "Shovel Knight"
           }
         ],
         "correct": [
@@ -6996,13 +20053,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Stardew Valley"
           },
           {
-            "text": "Sonic the Hedgehog"
+            "text": "The Witcher 3"
           },
           {
-            "text": "Tetris"
+            "text": "Skyrim"
           },
           {
-            "text": "Overwatch"
+            "text": "Donkey Kong Country 2"
           }
         ],
         "correct": [
@@ -7024,13 +20081,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Final Fantasy X"
+            "text": "Fallout 3"
           },
           {
-            "text": "Super Mario 64"
+            "text": "Mario Kart 64"
           },
           {
-            "text": "Zelda : Ocarina of Time"
+            "text": "Sonic the Hedgehog"
           },
           {
             "text": "Animal Crossing : NH"
@@ -7055,13 +20112,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Ori and the Blind Forest"
+            "text": "Shenmue"
           },
           {
-            "text": "Minecraft"
+            "text": "WoW : Wrath of the Lich King"
           },
           {
-            "text": "Sonic the Hedgehog 3"
+            "text": "Doom"
           },
           {
             "text": "Super Smash Bros. Brawl"
@@ -7086,13 +20143,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Great Fairy Fountain"
+            "text": "Green Hill Zone"
           },
           {
-            "text": "Mute City"
+            "text": "Abandon Ship"
           },
           {
-            "text": "Prelude"
+            "text": "Stardew Valley Overture"
           },
           {
             "text": "Mii Channel"
@@ -7115,16 +20172,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Crash Bandicoot"
+            "text": "Shovel Knight"
           },
           {
-            "text": "Mortal Kombat"
+            "text": "Marvel's Spider-Man"
           },
           {
             "text": "Wii"
           },
           {
-            "text": "Pokémon Or/Argent"
+            "text": "Kingdom Hearts"
           }
         ],
         "correct": [
@@ -7146,16 +20203,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Corneria"
+            "text": "Travelers"
           },
           {
             "text": "Calamari Inkantation"
           },
           {
-            "text": "Gaur Plain"
+            "text": "Hydrogen"
           },
           {
-            "text": "Bloody Tears"
+            "text": "Beyond the Sea"
           }
         ],
         "correct": [
@@ -7175,16 +20232,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Fortnite"
+            "text": "Hotline Miami"
           },
           {
             "text": "Civilization IV"
           },
           {
-            "text": "Sonic the Hedgehog 3"
+            "text": "Street Fighter II"
           },
           {
-            "text": "StarCraft"
+            "text": "GTA V"
           }
         ],
         "correct": [
@@ -7209,13 +20266,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "World of Warcraft"
           },
           {
-            "text": "Overwatch"
+            "text": "Donkey Kong Country 2"
           },
           {
-            "text": "Super Mario 64"
+            "text": "Mario Kart Wii"
           },
           {
-            "text": "Plants vs. Zombies"
+            "text": "Wipeout"
           }
         ],
         "correct": [
@@ -7237,16 +20294,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Chrono Trigger"
+            "text": "Animal Crossing : NH"
           },
           {
-            "text": "Fallout 3"
+            "text": "Yoshi's Island"
           },
           {
             "text": "WoW : Wrath of the Lich King"
           },
           {
-            "text": "Journey"
+            "text": "Tony Hawk's Pro Skater 2"
           }
         ],
         "correct": [
@@ -7268,16 +20325,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Far Away"
+            "text": "Sealed Vessel"
           },
           {
-            "text": "Prelude"
+            "text": "Stardew Valley Overture"
           },
           {
             "text": "Tristram"
           },
           {
-            "text": "At Doom's Gate"
+            "text": "Silver for Monsters"
           }
         ],
         "correct": [
@@ -7297,16 +20354,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Sonic the Hedgehog"
+            "text": "Metal Gear Solid"
           },
           {
-            "text": "The Legend of Zelda"
+            "text": "Pokémon Rubis/Saphir"
           },
           {
             "text": "StarCraft"
           },
           {
-            "text": "Prince of Persia"
+            "text": "Splinter Cell"
           }
         ],
         "correct": [
@@ -7328,16 +20385,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Kirby's Dream Land"
+            "text": "Rayman Legends"
           },
           {
             "text": "Tomb Raider"
           },
           {
-            "text": "Zelda : Breath of the Wild"
+            "text": "Sonic Adventure 2"
           },
           {
-            "text": "Final Fantasy VII"
+            "text": "Doom"
           }
         ],
         "correct": [
@@ -7359,13 +20416,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Diablo"
+            "text": "Metal Gear Solid 3"
           },
           {
-            "text": "World of Warcraft"
+            "text": "Mass Effect 2"
           },
           {
-            "text": "Red Dead Redemption"
+            "text": "Risk of Rain 2"
           },
           {
             "text": "Silent Hill 2"
@@ -7390,16 +20447,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Cyberpunk 2077"
+            "text": "Tunic"
           },
           {
             "text": "Mortal Kombat"
           },
           {
-            "text": "Yoshi's Island"
+            "text": "Sea of Thieves"
           },
           {
-            "text": "Fire Emblem"
+            "text": "DuckTales"
           }
         ],
         "correct": [
@@ -7421,16 +20478,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Assassin's Creed II"
+            "text": "Xenoblade Chronicles"
           },
           {
             "text": "Uncharted"
           },
           {
-            "text": "World of Warcraft"
+            "text": "Mass Effect 2"
           },
           {
-            "text": "FIFA"
+            "text": "Worms Armageddon"
           }
         ],
         "correct": [
@@ -7452,13 +20509,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "To Zanarkand"
+            "text": "Ezio's Family"
           },
           {
-            "text": "Nate's Theme"
+            "text": "Save Room Theme"
           },
           {
-            "text": "Far Away"
+            "text": "Sealed Vessel"
           },
           {
             "text": "The Last of Us"
@@ -7481,16 +20538,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Spyro the Dragon"
+            "text": "Disco Elysium"
           },
           {
             "text": "God of War"
           },
           {
-            "text": "Super Mario Bros. 3"
+            "text": "Among Us"
           },
           {
-            "text": "Super Mario 64"
+            "text": "Mario Kart 64"
           }
         ],
         "correct": [
@@ -7512,13 +20569,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Thème principal"
+            "text": "Niveau sous-marin"
           },
           {
-            "text": "The Last of Us"
+            "text": "Rules of Nature"
           },
           {
-            "text": "Mii Channel"
+            "text": "Raphael's Final Act"
           },
           {
             "text": "Greenpath"
@@ -7544,13 +20601,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Celeste"
           },
           {
-            "text": "Kirby's Dream Land"
+            "text": "Banjo-Kazooie"
           },
           {
-            "text": "Zelda : Wind Waker"
+            "text": "Sonic the Hedgehog 3"
           },
           {
-            "text": "Pokémon Or/Argent"
+            "text": "Kingdom Hearts"
           }
         ],
         "correct": [
@@ -7575,13 +20632,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Last Surprise"
           },
           {
-            "text": "Ouverture"
+            "text": "Megalovania"
           },
           {
-            "text": "Ezio's Family"
+            "text": "Welcome to Los Santos"
           },
           {
-            "text": "Subwoofer Lullaby"
+            "text": "Life Will Change"
           }
         ],
         "correct": [
@@ -7601,13 +20658,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "New Super Mario Bros."
+            "text": "The Legend of Zelda"
           },
           {
-            "text": "Cyberpunk 2077"
+            "text": "Death's Door"
           },
           {
-            "text": "Rayman Legends"
+            "text": "Hellblade: Senua's Sacrifice"
           },
           {
             "text": "Persona 5"
@@ -7632,16 +20689,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Sonic the Hedgehog 3"
+            "text": "Street Fighter II"
           },
           {
             "text": "Crash Bandicoot"
           },
           {
-            "text": "Pokémon Rouge/Bleu"
+            "text": "Final Fantasy"
           },
           {
-            "text": "Super Smash Bros. Brawl"
+            "text": "Metal Slug"
           }
         ],
         "correct": [
@@ -7662,16 +20719,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Animal Crossing : NH"
+            "text": "Age of Empires II"
           },
           {
-            "text": "Zelda : Wind Waker"
+            "text": "Final Fantasy VII"
           },
           {
             "text": "Spyro the Dragon"
           },
           {
-            "text": "Super Mario Galaxy"
+            "text": "Pokémon Rouge/Bleu"
           }
         ],
         "correct": [
@@ -7693,13 +20750,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Ice Cap Zone"
+            "text": "Guile's Theme"
           },
           {
-            "text": "Escape from the City"
+            "text": "Vampire Killer"
           },
           {
-            "text": "Niveau sous-marin"
+            "text": "Thème du château"
           },
           {
             "text": "Spiral Mountain"
@@ -7722,16 +20779,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Wii"
+            "text": "Halo"
           },
           {
-            "text": "Street Fighter II"
+            "text": "Red Dead Redemption"
           },
           {
             "text": "Rayman Legends"
           },
           {
-            "text": "Final Fantasy X"
+            "text": "GTA IV"
           }
         ],
         "correct": [
@@ -7753,16 +20810,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Musique du lobby"
+            "text": "A Hat in Time Main Theme"
           },
           {
-            "text": "Bloody Tears"
+            "text": "Gaur Plain"
           },
           {
             "text": "Out of Tartarus"
           },
           {
-            "text": "Resurrections"
+            "text": "Rise"
           }
         ],
         "correct": [
@@ -7782,13 +20839,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Mega Man 2"
+            "text": "Persona 5"
           },
           {
-            "text": "Animal Crossing : NH"
+            "text": "The Sims"
           },
           {
-            "text": "Minecraft"
+            "text": "Civilization IV"
           },
           {
             "text": "Cyberpunk 2077"
@@ -7813,16 +20870,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Live and Learn"
+            "text": "Dr. Wily Stage 1"
           },
           {
-            "text": "Ouverture"
+            "text": "Spider Dance"
           },
           {
             "text": "Unshaken"
           },
           {
-            "text": "Brinstar"
+            "text": "Grasswalk"
           }
         ],
         "correct": [
@@ -7842,13 +20899,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Bioshock"
+            "text": "Tekken 3"
           },
           {
-            "text": "Zelda : Breath of the Wild"
+            "text": "Sonic Adventure 2"
           },
           {
-            "text": "Final Fantasy"
+            "text": "Dark Souls"
           },
           {
             "text": "Red Dead Redemption"
@@ -7873,16 +20930,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Last Surprise"
+            "text": "POP/STARS"
           },
           {
             "text": "Musique du lobby"
           },
           {
-            "text": "Lavender Town"
+            "text": "Aerith's Theme"
           },
           {
-            "text": "Artisans Home"
+            "text": "Oblivion Theme"
           }
         ],
         "correct": [
@@ -7902,16 +20959,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "WoW : Wrath of the Lich King"
+            "text": "Mass Effect 3"
           },
           {
-            "text": "F-Zero"
+            "text": "Galaga"
           },
           {
             "text": "Overwatch"
           },
           {
-            "text": "FIFA"
+            "text": "Worms Armageddon"
           }
         ],
         "correct": [
@@ -7933,13 +20990,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Crash Bandicoot"
+            "text": "Outer Wilds"
           },
           {
-            "text": "Civilization IV"
+            "text": "Mass Effect"
           },
           {
-            "text": "Street Fighter II"
+            "text": "Red Dead Redemption 2"
           },
           {
             "text": "Super Mario Bros. 3"
@@ -7967,13 +21024,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Yoshi's Island"
           },
           {
-            "text": "Civilization IV"
+            "text": "Doom Eternal"
           },
           {
-            "text": "Metroid"
+            "text": "Crash Bandicoot"
           },
           {
-            "text": "Ori and the Blind Forest"
+            "text": "OutRun"
           }
         ],
         "correct": [
@@ -7998,13 +21055,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Corneria"
           },
           {
-            "text": "Spiral Mountain"
+            "text": "Floral Fury"
           },
           {
-            "text": "Stardew Valley Overture"
+            "text": "Down by the River"
           },
           {
-            "text": "The Last of Us"
+            "text": "Rules of Nature"
           }
         ],
         "correct": [
@@ -8023,13 +21080,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Mario Kart 64"
+            "text": "New Super Mario Bros."
           },
           {
-            "text": "Metal Slug"
+            "text": "Team Fortress 2"
           },
           {
-            "text": "Cyberpunk 2077"
+            "text": "Lethal Company"
           },
           {
             "text": "F-Zero"
@@ -8054,16 +21111,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Final Fantasy VII"
+            "text": "Fallout 3"
           },
           {
-            "text": "Age of Empires II"
+            "text": "Counter-Strike"
           },
           {
             "text": "Fire Emblem"
           },
           {
-            "text": "Metal Gear Solid"
+            "text": "Mortal Kombat"
           }
         ],
         "correct": [
@@ -8085,16 +21142,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Star Fox"
+            "text": "Space Invaders"
           },
           {
             "text": "Xenoblade Chronicles"
           },
           {
-            "text": "Hollow Knight"
+            "text": "Call of Duty: Modern Warfare 2"
           },
           {
-            "text": "Super Mario 64"
+            "text": "Mario Kart Wii"
           }
         ],
         "correct": [
@@ -8119,13 +21176,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Octopath Traveler"
           },
           {
-            "text": "Elden Ring"
+            "text": "Plants vs. Zombies"
           },
           {
-            "text": "GTA IV"
+            "text": "Xenoblade Chronicles"
           },
           {
-            "text": "Rayman Legends"
+            "text": "Kena: Bridge of Spirits"
           }
         ],
         "correct": [
@@ -8147,13 +21204,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "GTA IV"
+            "text": "Xenoblade Chronicles"
           },
           {
-            "text": "F-Zero"
+            "text": "Punch-Out!!"
           },
           {
-            "text": "Celeste"
+            "text": "The Elder Scrolls IV: Oblivion"
           },
           {
             "text": "Ori and the Blind Forest"
@@ -8178,16 +21235,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Arthas, My Son"
+            "text": "Simple and Clean"
           },
           {
-            "text": "Green Hill Zone"
+            "text": "Dragonborn"
           },
           {
             "text": "Beyond the Sea"
           },
           {
-            "text": "Mode Achat"
+            "text": "Superman"
           }
         ],
         "correct": [
@@ -8207,16 +21264,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Elden Ring"
+            "text": "Plants vs. Zombies"
           },
           {
             "text": "Journey"
           },
           {
-            "text": "Celeste"
+            "text": "Cuphead"
           },
           {
-            "text": "Sonic Adventure 2"
+            "text": "Kirby's Dream Land"
           }
         ],
         "correct": [
@@ -8238,13 +21295,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Jump Up, Super Star!"
+            "text": "Dragon Roost Island"
           },
           {
-            "text": "Set the World on Fire"
+            "text": "Welcome to Los Santos"
           },
           {
-            "text": "Spider Dance"
+            "text": "Terran Theme"
           },
           {
             "text": "Grasswalk"
@@ -8267,16 +21324,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Prince of Persia"
+            "text": "Hitman: Blood Money"
           },
           {
-            "text": "Elden Ring"
+            "text": "Journey"
           },
           {
             "text": "Angry Birds"
           },
           {
-            "text": "The Witcher 3"
+            "text": "Tomb Raider"
           }
         ],
         "correct": [
@@ -8297,16 +21354,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Chrono Trigger"
+            "text": "Super Smash Bros. Brawl"
           },
           {
             "text": "FIFA"
           },
           {
-            "text": "Zelda : Wind Waker"
+            "text": "Final Fantasy VII"
           },
           {
-            "text": "Wii"
+            "text": "Monkey Island"
           }
         ],
         "correct": [
@@ -8328,16 +21385,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Fortnite"
+            "text": "Terraria"
           },
           {
-            "text": "The Last of Us"
+            "text": "Metal Gear Rising"
           },
           {
             "text": "The Sims"
           },
           {
-            "text": "Assassin's Creed II"
+            "text": "Xenoblade Chronicles"
           }
         ],
         "correct": [
@@ -8359,13 +21416,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "World of Warcraft"
+            "text": "Mass Effect"
           },
           {
-            "text": "Zelda : Ocarina of Time"
+            "text": "Sonic the Hedgehog 2"
           },
           {
-            "text": "Chrono Trigger"
+            "text": "Super Smash Bros. Brawl"
           },
           {
             "text": "Age of Empires II"
@@ -8393,13 +21450,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Metal Slug"
           },
           {
-            "text": "Ori and the Blind Forest"
+            "text": "Soulcalibur II"
           },
           {
-            "text": "Plants vs. Zombies"
+            "text": "Bomberman"
           },
           {
-            "text": "Pokémon Or/Argent"
+            "text": "Kingdom Hearts"
           }
         ],
         "correct": [
@@ -8421,13 +21478,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Grasswalk"
+            "text": "Magical Sound Shower"
           },
           {
-            "text": "Ground Theme"
+            "text": "Berceuse de Zelda"
           },
           {
-            "text": "Great Fairy Fountain"
+            "text": "Green Hill Zone"
           },
           {
             "text": "Thème de Monkey Island"
@@ -8452,13 +21509,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Prince of Persia"
           },
           {
-            "text": "World of Warcraft"
+            "text": "Mass Effect"
           },
           {
-            "text": "Donkey Kong Country"
+            "text": "Hades"
           },
           {
-            "text": "Sonic the Hedgehog 2"
+            "text": "Mega Man 2"
           }
         ],
         "correct": [
@@ -8468,6 +21525,3460 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "source": {
           "type": "youtube",
           "id": "82nZITH6uC0"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu113",
+        "title": "Halo Theme",
+        "artist": "Halo",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Halo Theme"
+          },
+          {
+            "text": "A Beautiful Song"
+          },
+          {
+            "text": "To Zanarkand"
+          },
+          {
+            "text": "Thème du château"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "0jXTBAGv9ZQ"
+        },
+        "start": 15
+      },
+      {
+        "id": "jeu114",
+        "title": "BFG Division",
+        "artist": "Doom (2016)",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Doom (2016)"
+          },
+          {
+            "text": "Lemmings"
+          },
+          {
+            "text": "Assassin's Creed II"
+          },
+          {
+            "text": "Yakuza 0"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "QHRuTYtSbJQ"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu115",
+        "title": "Rip & Tear",
+        "artist": "Doom Eternal",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Ludwig, the Holy Blade"
+          },
+          {
+            "text": "Simple and Clean"
+          },
+          {
+            "text": "The Moon"
+          },
+          {
+            "text": "Rip & Tear"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "zZMg9ryeWOw"
+        },
+        "start": 15
+      },
+      {
+        "id": "jeu116",
+        "title": "Bury the Light",
+        "artist": "Devil May Cry 5",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Cyberpunk 2077"
+          },
+          {
+            "text": "Zelda : Ocarina of Time"
+          },
+          {
+            "text": "Soulcalibur II"
+          },
+          {
+            "text": "Devil May Cry 5"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "pvy9km7g6fw"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu117",
+        "title": "Devil Trigger",
+        "artist": "Devil May Cry 5",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "The Last of Us"
+          },
+          {
+            "text": "Apotheosis"
+          },
+          {
+            "text": "Brinstar"
+          },
+          {
+            "text": "Devil Trigger"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "eICijnr1k_I"
+        },
+        "start": 15
+      },
+      {
+        "id": "jeu118",
+        "title": "I Really Want to Stay at Your House",
+        "artist": "Cyberpunk 2077",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Cyberpunk 2077"
+          },
+          {
+            "text": "Tetris"
+          },
+          {
+            "text": "Yakuza 0"
+          },
+          {
+            "text": "The Witcher 3"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "gzbLODUb1sA"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu119",
+        "title": "Silver for Monsters",
+        "artist": "The Witcher 3",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Silver for Monsters"
+          },
+          {
+            "text": "Open Your Heart"
+          },
+          {
+            "text": "Good Riddance"
+          },
+          {
+            "text": "Guile's Theme"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "jRG0gyVFP60"
+        },
+        "start": 15
+      },
+      {
+        "id": "jeu120",
+        "title": "Vigil",
+        "artist": "Mass Effect",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Terraria"
+          },
+          {
+            "text": "Tekken 3"
+          },
+          {
+            "text": "Risk of Rain 2"
+          },
+          {
+            "text": "Mass Effect"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Ea1eWarxdxQ"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu121",
+        "title": "Suicide Mission",
+        "artist": "Mass Effect 2",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Spiral Mountain"
+          },
+          {
+            "text": "Baba Yetu"
+          },
+          {
+            "text": "Bosun Bill"
+          },
+          {
+            "text": "Suicide Mission"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "ZQy8dqzV56A"
+        },
+        "start": 15
+      },
+      {
+        "id": "jeu122",
+        "title": "Leaving Earth",
+        "artist": "Mass Effect 3",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Mass Effect 3"
+          },
+          {
+            "text": "Resident Evil 7"
+          },
+          {
+            "text": "Final Fantasy"
+          },
+          {
+            "text": "Sonic Adventure"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "EiKBqWP8Buo"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu123",
+        "title": "San Andreas Theme",
+        "artist": "GTA: San Andreas",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Combat de champion"
+          },
+          {
+            "text": "Korobeiniki (Theme A)"
+          },
+          {
+            "text": "Still Alive"
+          },
+          {
+            "text": "San Andreas Theme"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "7qfbi3HACV8"
+        },
+        "start": 15
+      },
+      {
+        "id": "jeu124",
+        "title": "Welcome to Los Santos",
+        "artist": "GTA V",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "GTA V"
+          },
+          {
+            "text": "Terraria"
+          },
+          {
+            "text": "F-Zero"
+          },
+          {
+            "text": "Mass Effect 2"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "KzKvPrIPVbE"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu125",
+        "title": "The Best Is Yet to Come",
+        "artist": "Metal Gear Solid",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Ave Maria"
+          },
+          {
+            "text": "Calamari Inkantation"
+          },
+          {
+            "text": "Arthas, My Son"
+          },
+          {
+            "text": "The Best Is Yet to Come"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "PatKspGy9BQ"
+        },
+        "start": 15
+      },
+      {
+        "id": "jeu126",
+        "title": "Snake Eater",
+        "artist": "Metal Gear Solid 3",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Metal Gear Solid 3"
+          },
+          {
+            "text": "Risk of Rain 2"
+          },
+          {
+            "text": "Prince of Persia"
+          },
+          {
+            "text": "Persona 5"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "m2OR_JaXDaM"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu127",
+        "title": "Sins of the Father",
+        "artist": "Metal Gear Solid V",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Overworld Day"
+          },
+          {
+            "text": "Sins of the Father"
+          },
+          {
+            "text": "POP/STARS"
+          },
+          {
+            "text": "Arthas, My Son"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "y8VfziFZMGY"
+        },
+        "start": 15
+      },
+      {
+        "id": "jeu128",
+        "title": "American Venom",
+        "artist": "Red Dead Redemption 2",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Red Dead Redemption 2"
+          },
+          {
+            "text": "Hitman: Blood Money"
+          },
+          {
+            "text": "Tomb Raider"
+          },
+          {
+            "text": "Worms Armageddon"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "AF22vaGLziM"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu129",
+        "title": "Down by the River",
+        "artist": "Baldur's Gate 3",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Down by the River"
+          },
+          {
+            "text": "Unshaken"
+          },
+          {
+            "text": "Terran Theme"
+          },
+          {
+            "text": "Route 1"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "zSVRtM1x9wQ"
+        },
+        "start": 15
+      },
+      {
+        "id": "jeu130",
+        "title": "Raphael's Final Act",
+        "artist": "Baldur's Gate 3",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Burnout 3: Takedown"
+          },
+          {
+            "text": "The Sims"
+          },
+          {
+            "text": "Banjo-Kazooie"
+          },
+          {
+            "text": "Baldur's Gate 3"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "zCDr8-YXhMc"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu131",
+        "title": "Gwyn, Lord of Cinder",
+        "artist": "Dark Souls",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Gwyn, Lord of Cinder"
+          },
+          {
+            "text": "Green Hill Zone"
+          },
+          {
+            "text": "Aquatic Ambience"
+          },
+          {
+            "text": "To Zanarkand"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "3bqLGebDRIY"
+        },
+        "start": 15
+      },
+      {
+        "id": "jeu132",
+        "title": "Ludwig, the Holy Blade",
+        "artist": "Bloodborne",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Bloodborne"
+          },
+          {
+            "text": "Among Us"
+          },
+          {
+            "text": "Age of Empires II"
+          },
+          {
+            "text": "Skyrim"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "ALbVEmzY5S4"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu133",
+        "title": "Cleric Beast",
+        "artist": "Bloodborne",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Down by the River"
+          },
+          {
+            "text": "Cleric Beast"
+          },
+          {
+            "text": "Raphael's Final Act"
+          },
+          {
+            "text": "Beyond the Sea"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "8LOR9JXK1Og"
+        },
+        "start": 15
+      },
+      {
+        "id": "jeu134",
+        "title": "Main Theme",
+        "artist": "Ghost of Tsushima",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Max Payne"
+          },
+          {
+            "text": "Contra"
+          },
+          {
+            "text": "Ghost of Tsushima"
+          },
+          {
+            "text": "Dark Souls"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "uoqWH32i1wg"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu135",
+        "title": "Aloy's Theme",
+        "artist": "Horizon Zero Dawn",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Green Greens"
+          },
+          {
+            "text": "Aloy's Theme"
+          },
+          {
+            "text": "Secunda"
+          },
+          {
+            "text": "Stardew Valley Overture"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "obX7W9cLEKk"
+        },
+        "start": 15
+      },
+      {
+        "id": "jeu136",
+        "title": "Thème principal",
+        "artist": "Marvel's Spider-Man",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "FIFA"
+          },
+          {
+            "text": "Minecraft"
+          },
+          {
+            "text": "Marvel's Spider-Man"
+          },
+          {
+            "text": "Super Smash Bros. Brawl"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "6XpU86QsZj0"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu137",
+        "title": "Baka Mitai",
+        "artist": "Yakuza 0",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Baka Mitai"
+          },
+          {
+            "text": "Dragonborn"
+          },
+          {
+            "text": "Die House"
+          },
+          {
+            "text": "Gwyn, Lord of Cinder"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "g3jCAyPai2Y"
+        },
+        "start": 15
+      },
+      {
+        "id": "jeu138",
+        "title": "Simple and Clean",
+        "artist": "Kingdom Hearts",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "A Plague Tale: Innocence"
+          },
+          {
+            "text": "Kingdom Hearts"
+          },
+          {
+            "text": "Wipeout"
+          },
+          {
+            "text": "Yoshi's Island"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "UigzN-4JR14"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu139",
+        "title": "Weight of the World",
+        "artist": "NieR: Automata",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Down by the River"
+          },
+          {
+            "text": "Weight of the World"
+          },
+          {
+            "text": "Green Hill Zone"
+          },
+          {
+            "text": "City of Tears"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Yza2l5sWYzg"
+        },
+        "start": 15
+      },
+      {
+        "id": "jeu140",
+        "title": "City Ruins",
+        "artist": "NieR: Automata",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "The Elder Scrolls IV: Oblivion"
+          },
+          {
+            "text": "GTA IV"
+          },
+          {
+            "text": "Dark Souls"
+          },
+          {
+            "text": "NieR: Automata"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "LC5HsZt4oNc"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu141",
+        "title": "Rivers in the Desert",
+        "artist": "Persona 5",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Song of Storms"
+          },
+          {
+            "text": "Rivers in the Desert"
+          },
+          {
+            "text": "Thème principal"
+          },
+          {
+            "text": "Open Your Heart"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "lvuHvXsZPrk"
+        },
+        "start": 15
+      },
+      {
+        "id": "jeu142",
+        "title": "Beneath the Mask",
+        "artist": "Persona 5",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Mega Man 2"
+          },
+          {
+            "text": "Mass Effect 3"
+          },
+          {
+            "text": "Crash Bandicoot"
+          },
+          {
+            "text": "Persona 5"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "woz5qvDdMRM"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu143",
+        "title": "Will the Circle Be Unbroken",
+        "artist": "BioShock Infinite",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Brinstar"
+          },
+          {
+            "text": "Megalovania"
+          },
+          {
+            "text": "Will the Circle Be Unbroken"
+          },
+          {
+            "text": "Thème de la boutique"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "9F1l6xXLSI0"
+        },
+        "start": 15
+      },
+      {
+        "id": "jeu144",
+        "title": "Save Room Theme",
+        "artist": "Resident Evil",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Need for Speed: Underground 2"
+          },
+          {
+            "text": "Burnout 3: Takedown"
+          },
+          {
+            "text": "Resident Evil"
+          },
+          {
+            "text": "Spyro the Dragon"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "6A30Q-WqsvA"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu145",
+        "title": "Go Tell Aunt Rhody",
+        "artist": "Resident Evil 7",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Grasswalk"
+          },
+          {
+            "text": "Travelers"
+          },
+          {
+            "text": "Go Tell Aunt Rhody"
+          },
+          {
+            "text": "Artisans Home"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "QzCyF0lrioc"
+        },
+        "start": 15
+      },
+      {
+        "id": "jeu146",
+        "title": "The Only Thing I Know For Real",
+        "artist": "Metal Gear Rising",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Animal Crossing : NH"
+          },
+          {
+            "text": "Golden Axe"
+          },
+          {
+            "text": "Metal Gear Rising"
+          },
+          {
+            "text": "Subnautica"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "T928kJvqTlo"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu147",
+        "title": "Rules of Nature",
+        "artist": "Metal Gear Rising",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Bury the Light"
+          },
+          {
+            "text": "Rules of Nature"
+          },
+          {
+            "text": "Bosun Bill"
+          },
+          {
+            "text": "Thème de Monkey Island"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "FOrPd81RicU"
+        },
+        "start": 15
+      },
+      {
+        "id": "jeu148",
+        "title": "It Has To Be This Way",
+        "artist": "Metal Gear Rising",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Metal Gear Rising"
+          },
+          {
+            "text": "Need for Speed: Underground 2"
+          },
+          {
+            "text": "Street Fighter II"
+          },
+          {
+            "text": "Resident Evil 7"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "rOmD2CQGgt4"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu149",
+        "title": "Warriors",
+        "artist": "League of Legends",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Escape from the City"
+          },
+          {
+            "text": "Ice Cap Zone"
+          },
+          {
+            "text": "Warriors"
+          },
+          {
+            "text": "Rise"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "fmI_Ndrxy14"
+        },
+        "start": 15
+      },
+      {
+        "id": "jeu150",
+        "title": "Legends Never Die",
+        "artist": "League of Legends",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Celeste"
+          },
+          {
+            "text": "League of Legends"
+          },
+          {
+            "text": "Journey"
+          },
+          {
+            "text": "Ori and the Blind Forest"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "4Q46xYqUwZQ"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu151",
+        "title": "Rise",
+        "artist": "League of Legends",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Rise"
+          },
+          {
+            "text": "Thème de la boutique"
+          },
+          {
+            "text": "Raphael's Final Act"
+          },
+          {
+            "text": "Out of Tartarus"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "fB8TyLTD7EE"
+        },
+        "start": 15
+      },
+      {
+        "id": "jeu152",
+        "title": "POP/STARS",
+        "artist": "League of Legends",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Cyberpunk 2077"
+          },
+          {
+            "text": "League of Legends"
+          },
+          {
+            "text": "Angry Birds"
+          },
+          {
+            "text": "Sonic Adventure 2"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "UOxkGD8qRB4"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu153",
+        "title": "Main Theme",
+        "artist": "Battlefield 1942",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Street Fighter II"
+          },
+          {
+            "text": "Battlefield 1942"
+          },
+          {
+            "text": "OutRun"
+          },
+          {
+            "text": "Mario Kart 64"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "vg0Tmydj29M"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu154",
+        "title": "Main Theme",
+        "artist": "Call of Duty: Modern Warfare 2",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Spyro the Dragon"
+          },
+          {
+            "text": "The Elder Scrolls IV: Oblivion"
+          },
+          {
+            "text": "Call of Duty: Modern Warfare 2"
+          },
+          {
+            "text": "Mass Effect 3"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "NPrqIgVpYrk"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu155",
+        "title": "Secunda",
+        "artist": "Skyrim",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Ludwig, the Holy Blade"
+          },
+          {
+            "text": "Secunda"
+          },
+          {
+            "text": "Overworld Day"
+          },
+          {
+            "text": "Beyond the Sea"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "VPgZFgOvJDE"
+        },
+        "start": 15
+      },
+      {
+        "id": "jeu156",
+        "title": "Morrowind Theme",
+        "artist": "The Elder Scrolls III: Morrowind",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Good Riddance"
+          },
+          {
+            "text": "Subwoofer Lullaby"
+          },
+          {
+            "text": "Rise"
+          },
+          {
+            "text": "Morrowind Theme"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "nJD-Ufi1jGk"
+        },
+        "start": 15
+      },
+      {
+        "id": "jeu157",
+        "title": "Oblivion Theme",
+        "artist": "The Elder Scrolls IV: Oblivion",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Bury the Light"
+          },
+          {
+            "text": "Ouverture"
+          },
+          {
+            "text": "Chemical Plant Zone"
+          },
+          {
+            "text": "Oblivion Theme"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "y-jNCOn4-SA"
+        },
+        "start": 15
+      },
+      {
+        "id": "jeu158",
+        "title": "A Beautiful Song",
+        "artist": "NieR: Automata",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Wii"
+          },
+          {
+            "text": "NieR: Automata"
+          },
+          {
+            "text": "Team Fortress 2"
+          },
+          {
+            "text": "World of Warcraft"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "LDkVtoq5bIQ"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu159",
+        "title": "Die House",
+        "artist": "Cuphead",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "POP/STARS"
+          },
+          {
+            "text": "Die House"
+          },
+          {
+            "text": "Corneria"
+          },
+          {
+            "text": "Rules of Nature"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "f9DLhlboCSU"
+        },
+        "start": 15
+      },
+      {
+        "id": "jeu160",
+        "title": "Floral Fury",
+        "artist": "Cuphead",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Xenoblade Chronicles"
+          },
+          {
+            "text": "Lethal Company"
+          },
+          {
+            "text": "Cuphead"
+          },
+          {
+            "text": "Ori and the Blind Forest"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "2clUY-OsCpY"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu161",
+        "title": "In the Blood",
+        "artist": "Hades",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Rip & Tear"
+          },
+          {
+            "text": "In the Blood"
+          },
+          {
+            "text": "Suicide Mission"
+          },
+          {
+            "text": "Berceuse de Zelda"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "ojx8dyes__8"
+        },
+        "start": 15
+      },
+      {
+        "id": "jeu162",
+        "title": "Good Riddance",
+        "artist": "Hades",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Sonic the Hedgehog"
+          },
+          {
+            "text": "GTA V"
+          },
+          {
+            "text": "Resident Evil 7"
+          },
+          {
+            "text": "Hades"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Yco-B4BSaj4"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu163",
+        "title": "City of Tears",
+        "artist": "Hollow Knight",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "To Zanarkand"
+          },
+          {
+            "text": "Thème d'Angry Birds"
+          },
+          {
+            "text": "Last Surprise"
+          },
+          {
+            "text": "City of Tears"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "MJDn70jh1V0"
+        },
+        "start": 15
+      },
+      {
+        "id": "jeu164",
+        "title": "Mantis Lords",
+        "artist": "Hollow Knight",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Hollow Knight"
+          },
+          {
+            "text": "Silent Hill 2"
+          },
+          {
+            "text": "Death's Door"
+          },
+          {
+            "text": "Celeste"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "gQZUfMVj6Ag"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu165",
+        "title": "Sealed Vessel",
+        "artist": "Hollow Knight",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Megalovania"
+          },
+          {
+            "text": "Resurrections"
+          },
+          {
+            "text": "Dragonborn"
+          },
+          {
+            "text": "Sealed Vessel"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "ze0Rk-m0w2A"
+        },
+        "start": 15
+      },
+      {
+        "id": "jeu166",
+        "title": "A Hat in Time Main Theme",
+        "artist": "A Hat in Time",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "A Hat in Time"
+          },
+          {
+            "text": "Golden Axe"
+          },
+          {
+            "text": "Lethal Company"
+          },
+          {
+            "text": "Castlevania II"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "v5mRdc5q-ZQ"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu167",
+        "title": "Main Theme",
+        "artist": "Shovel Knight",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Shovel Knight"
+          },
+          {
+            "text": "Rocket League"
+          },
+          {
+            "text": "Deus Ex"
+          },
+          {
+            "text": "Animal Crossing : NH"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "FrceWR4XnVU"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu168",
+        "title": "Main Theme",
+        "artist": "Disco Elysium",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "World of Warcraft"
+          },
+          {
+            "text": "Disco Elysium"
+          },
+          {
+            "text": "Mass Effect 3"
+          },
+          {
+            "text": "Streets of Rage 2"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "qMUoWTEIGx4"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu169",
+        "title": "The Whirling-in-Rags",
+        "artist": "Disco Elysium",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Combat de champion"
+          },
+          {
+            "text": "Baka Mitai"
+          },
+          {
+            "text": "Outer Wilds Theme"
+          },
+          {
+            "text": "The Whirling-in-Rags"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "LeILSPhyExw"
+        },
+        "start": 15
+      },
+      {
+        "id": "jeu170",
+        "title": "Outer Wilds Theme",
+        "artist": "Outer Wilds",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Doom Eternal"
+          },
+          {
+            "text": "Cuphead"
+          },
+          {
+            "text": "Outer Wilds"
+          },
+          {
+            "text": "Super Mario Odyssey"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "vfCxLVQaSis"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu171",
+        "title": "Travelers",
+        "artist": "Outer Wilds",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Travelers"
+          },
+          {
+            "text": "Korobeiniki (Theme A)"
+          },
+          {
+            "text": "Aloy's Theme"
+          },
+          {
+            "text": "Corneria"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "z34enKCqRGk"
+        },
+        "start": 15
+      },
+      {
+        "id": "jeu172",
+        "title": "Main Theme",
+        "artist": "Subnautica",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Tony Hawk's Pro Skater 2"
+          },
+          {
+            "text": "Subnautica"
+          },
+          {
+            "text": "Metal Slug"
+          },
+          {
+            "text": "RollerCoaster Tycoon"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "KW9NUqhqXyA"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu173",
+        "title": "Abandon Ship",
+        "artist": "Subnautica",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Abandon Ship"
+          },
+          {
+            "text": "Korobeiniki (Theme A)"
+          },
+          {
+            "text": "City Ruins"
+          },
+          {
+            "text": "Calamari Inkantation"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "gFm2Sk6tBks"
+        },
+        "start": 15
+      },
+      {
+        "id": "jeu174",
+        "title": "Main Theme",
+        "artist": "A Plague Tale: Innocence",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Donkey Kong Country 2"
+          },
+          {
+            "text": "Double Dragon"
+          },
+          {
+            "text": "A Plague Tale: Innocence"
+          },
+          {
+            "text": "Rayman Legends"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "3FrXSJ5AS8I"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu175",
+        "title": "Main Theme",
+        "artist": "Hellblade: Senua's Sacrifice",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Hellblade: Senua's Sacrifice"
+          },
+          {
+            "text": "Space Invaders"
+          },
+          {
+            "text": "Pokémon Or/Argent"
+          },
+          {
+            "text": "Minecraft"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "tbMuaFOaLiY"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu176",
+        "title": "Main Theme",
+        "artist": "Kena: Bridge of Spirits",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "FIFA"
+          },
+          {
+            "text": "Devil May Cry 5"
+          },
+          {
+            "text": "Sonic the Hedgehog 3"
+          },
+          {
+            "text": "Kena: Bridge of Spirits"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "HrUx6cY_hRw"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu177",
+        "title": "Main Theme",
+        "artist": "Sifu",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Max Payne"
+          },
+          {
+            "text": "Sonic Adventure 2"
+          },
+          {
+            "text": "Sifu"
+          },
+          {
+            "text": "Hotline Miami"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "cxiIYv9nNqw"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu178",
+        "title": "Main Theme",
+        "artist": "Tunic",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Hellblade: Senua's Sacrifice"
+          },
+          {
+            "text": "Baldur's Gate 3"
+          },
+          {
+            "text": "Final Fantasy VII"
+          },
+          {
+            "text": "Tunic"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Tz5Va0QbOyc"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu179",
+        "title": "Main Theme",
+        "artist": "Death's Door",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Octopath Traveler"
+          },
+          {
+            "text": "A Plague Tale: Innocence"
+          },
+          {
+            "text": "Death's Door"
+          },
+          {
+            "text": "Doom (2016)"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "w8KrVzQ5qxQ"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu180",
+        "title": "Main Theme",
+        "artist": "Dredge",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Dredge"
+          },
+          {
+            "text": "Resident Evil 7"
+          },
+          {
+            "text": "Ghost of Tsushima"
+          },
+          {
+            "text": "Worms Armageddon"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "X9EmRhWSIqQ"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu181",
+        "title": "Main Theme",
+        "artist": "Balatro",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Max Payne"
+          },
+          {
+            "text": "Metal Gear Solid V"
+          },
+          {
+            "text": "Balatro"
+          },
+          {
+            "text": "Skyrim"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "tRPrh5C8pdo"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu182",
+        "title": "Main Theme",
+        "artist": "Lethal Company",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Super Mario Bros."
+          },
+          {
+            "text": "Deus Ex"
+          },
+          {
+            "text": "Doom Eternal"
+          },
+          {
+            "text": "Lethal Company"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "_5FAqlUjN_E"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu183",
+        "title": "Main Theme",
+        "artist": "Risk of Rain 2",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "DuckTales"
+          },
+          {
+            "text": "Metal Gear Solid 3"
+          },
+          {
+            "text": "Minecraft"
+          },
+          {
+            "text": "Risk of Rain 2"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "RUN6Kqd9xgs"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu184",
+        "title": "Con Lentitud Poderosa",
+        "artist": "Risk of Rain 2",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "NieR: Automata"
+          },
+          {
+            "text": "Risk of Rain 2"
+          },
+          {
+            "text": "Ghost of Tsushima"
+          },
+          {
+            "text": "BioShock Infinite"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Nn9trJXUrp0"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu185",
+        "title": "Main Theme",
+        "artist": "Dead Cells",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Dead Cells"
+          },
+          {
+            "text": "Persona 5"
+          },
+          {
+            "text": "Terraria"
+          },
+          {
+            "text": "Cyberpunk 2077"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "aklaXFRQRik"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu186",
+        "title": "Hydrogen",
+        "artist": "Hotline Miami",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Hotline Miami"
+          },
+          {
+            "text": "Lemmings"
+          },
+          {
+            "text": "WoW : Wrath of the Lich King"
+          },
+          {
+            "text": "Battlefield 1942"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "SNE2oCZH_4k"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu187",
+        "title": "Paris",
+        "artist": "Hotline Miami",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Combat sauvage"
+          },
+          {
+            "text": "Bosun Bill"
+          },
+          {
+            "text": "Prelude"
+          },
+          {
+            "text": "Paris"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "z6fei8uom4o"
+        },
+        "start": 15
+      },
+      {
+        "id": "jeu188",
+        "title": "Bramble Blast",
+        "artist": "Donkey Kong Country 2",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Mega Man 2"
+          },
+          {
+            "text": "Mass Effect 2"
+          },
+          {
+            "text": "Disco Elysium"
+          },
+          {
+            "text": "Donkey Kong Country 2"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "73n7HTcmb5g"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu189",
+        "title": "Stickerbush Symphony",
+        "artist": "Donkey Kong Country 2",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "The Last of Us"
+          },
+          {
+            "text": "Stickerbush Symphony"
+          },
+          {
+            "text": "Green Greens"
+          },
+          {
+            "text": "Lazy Generation"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "mdPlcKg-qFs"
+        },
+        "start": 15
+      },
+      {
+        "id": "jeu190",
+        "title": "Main Theme",
+        "artist": "Terraria",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Pokémon Rubis/Saphir"
+          },
+          {
+            "text": "Xenoblade Chronicles"
+          },
+          {
+            "text": "Cyberpunk 2077"
+          },
+          {
+            "text": "Terraria"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "QFWHVjy40Zc"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu191",
+        "title": "Overworld Day",
+        "artist": "Terraria",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Brinstar"
+          },
+          {
+            "text": "Overworld Day"
+          },
+          {
+            "text": "Chemical Plant Zone"
+          },
+          {
+            "text": "Bloody Tears"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Zmd43wV2Ko4"
+        },
+        "start": 15
+      },
+      {
+        "id": "jeu192",
+        "title": "Main Theme",
+        "artist": "Among Us",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Battlefield 1942"
+          },
+          {
+            "text": "Among Us"
+          },
+          {
+            "text": "Subnautica"
+          },
+          {
+            "text": "GTA V"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "o7oKN3IkO4M"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu193",
+        "title": "Main Theme",
+        "artist": "Fall Guys",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Fall Guys"
+          },
+          {
+            "text": "Rocket League"
+          },
+          {
+            "text": "Disco Elysium"
+          },
+          {
+            "text": "Sonic the Hedgehog 3"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "ys4rkcMbtjY"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu194",
+        "title": "Main Theme",
+        "artist": "Rocket League",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Burnout 3: Takedown"
+          },
+          {
+            "text": "Rocket League"
+          },
+          {
+            "text": "Metal Gear Solid"
+          },
+          {
+            "text": "Sonic the Hedgehog"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "YH9OKhglBmU"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu195",
+        "title": "Main Theme",
+        "artist": "Sea of Thieves",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Hellblade: Senua's Sacrifice"
+          },
+          {
+            "text": "Need for Speed: Underground 2"
+          },
+          {
+            "text": "Sea of Thieves"
+          },
+          {
+            "text": "GTA V"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "rvLs-9SA9i0"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu196",
+        "title": "Bosun Bill",
+        "artist": "Sea of Thieves",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "GTA: San Andreas"
+          },
+          {
+            "text": "Wii"
+          },
+          {
+            "text": "Outer Wilds"
+          },
+          {
+            "text": "Sea of Thieves"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "ElO4EtPQv8E"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu197",
+        "title": "Main Theme",
+        "artist": "Pac-Man",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Shovel Knight"
+          },
+          {
+            "text": "God of War"
+          },
+          {
+            "text": "Wii"
+          },
+          {
+            "text": "Pac-Man"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "BxYzjjs6d1s"
+        },
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu198",
+        "title": "Main Theme",
+        "artist": "Space Invaders",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Space Invaders"
+          },
+          {
+            "text": "Undertale"
+          },
+          {
+            "text": "Plants vs. Zombies"
+          },
+          {
+            "text": "New Super Mario Bros."
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Kx6yazgZslQ"
+        },
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu199",
+        "title": "Main Theme",
+        "artist": "Galaga",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "The Last of Us"
+          },
+          {
+            "text": "Half-Life 2"
+          },
+          {
+            "text": "Sea of Thieves"
+          },
+          {
+            "text": "Galaga"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "6-yau2PLs4k"
+        },
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu200",
+        "title": "Main Theme",
+        "artist": "Contra",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Mortal Kombat"
+          },
+          {
+            "text": "Contra"
+          },
+          {
+            "text": "Deus Ex"
+          },
+          {
+            "text": "Overwatch"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "O04bPRzqEEk"
+        },
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu201",
+        "title": "The Moon",
+        "artist": "DuckTales",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "The Moon"
+          },
+          {
+            "text": "Morrowind Theme"
+          },
+          {
+            "text": "Mii Channel"
+          },
+          {
+            "text": "Cleric Beast"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "KF32DRg9opA"
+        },
+        "start": 15
+      },
+      {
+        "id": "jeu202",
+        "title": "Main Theme",
+        "artist": "Punch-Out!!",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Angry Birds"
+          },
+          {
+            "text": "Punch-Out!!"
+          },
+          {
+            "text": "Metal Slug"
+          },
+          {
+            "text": "Kena: Bridge of Spirits"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "VE8vKLEK6A8"
+        },
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu203",
+        "title": "Main Theme",
+        "artist": "Double Dragon",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Mass Effect 3"
+          },
+          {
+            "text": "Elden Ring"
+          },
+          {
+            "text": "Double Dragon"
+          },
+          {
+            "text": "Lemmings"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "_BN3g5OzgUI"
+        },
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu204",
+        "title": "Main Theme",
+        "artist": "Golden Axe",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Spyro the Dragon"
+          },
+          {
+            "text": "Street Fighter II"
+          },
+          {
+            "text": "Team Fortress 2"
+          },
+          {
+            "text": "Golden Axe"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Uhet-8W0E50"
+        },
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu205",
+        "title": "Main Theme",
+        "artist": "Streets of Rage 2",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Mega Man 2"
+          },
+          {
+            "text": "Journey"
+          },
+          {
+            "text": "Streets of Rage 2"
+          },
+          {
+            "text": "Undertale"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "xIMbpmyHKMg"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu206",
+        "title": "Magical Sound Shower",
+        "artist": "OutRun",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "A Hat in Time"
+          },
+          {
+            "text": "Donkey Kong Country"
+          },
+          {
+            "text": "Hotline Miami"
+          },
+          {
+            "text": "OutRun"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "9BcI2Cz_Yyw"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu207",
+        "title": "Main Theme",
+        "artist": "Shenmue",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "RollerCoaster Tycoon"
+          },
+          {
+            "text": "Civilization IV"
+          },
+          {
+            "text": "Final Fantasy"
+          },
+          {
+            "text": "Shenmue"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "UiqJzCp1vSQ"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu208",
+        "title": "Main Theme",
+        "artist": "Tekken 3",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Kingdom Hearts"
+          },
+          {
+            "text": "Half-Life 2"
+          },
+          {
+            "text": "Tekken 3"
+          },
+          {
+            "text": "Silent Hill 2"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Dpf_rm9fpzE"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu209",
+        "title": "Main Theme",
+        "artist": "Soulcalibur II",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Deus Ex"
+          },
+          {
+            "text": "Super Mario Galaxy"
+          },
+          {
+            "text": "Counter-Strike"
+          },
+          {
+            "text": "Soulcalibur II"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "jcEekcnkEg8"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu210",
+        "title": "Superman",
+        "artist": "Tony Hawk's Pro Skater 2",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Bomberman"
+          },
+          {
+            "text": "Star Fox"
+          },
+          {
+            "text": "Octopath Traveler"
+          },
+          {
+            "text": "Tony Hawk's Pro Skater 2"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "XvziPPpryv0"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu211",
+        "title": "Lazy Generation",
+        "artist": "Burnout 3: Takedown",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Ludwig, the Holy Blade"
+          },
+          {
+            "text": "Arthas, My Son"
+          },
+          {
+            "text": "Unshaken"
+          },
+          {
+            "text": "Lazy Generation"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "7jJjjXajr3E"
+        },
+        "start": 15
+      },
+      {
+        "id": "jeu212",
+        "title": "Riders on the Storm",
+        "artist": "Need for Speed: Underground 2",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Doom Eternal"
+          },
+          {
+            "text": "Need for Speed: Underground 2"
+          },
+          {
+            "text": "Angry Birds"
+          },
+          {
+            "text": "GTA: San Andreas"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "ubWL8VAPoYw"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu213",
+        "title": "Main Theme",
+        "artist": "Wipeout",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Wipeout"
+          },
+          {
+            "text": "Subnautica"
+          },
+          {
+            "text": "Zelda : Breath of the Wild"
+          },
+          {
+            "text": "Punch-Out!!"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Y-Lk3DNV4pg"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu214",
+        "title": "Main Theme",
+        "artist": "Bomberman",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Resident Evil 7"
+          },
+          {
+            "text": "Super Mario Bros."
+          },
+          {
+            "text": "Kena: Bridge of Spirits"
+          },
+          {
+            "text": "Bomberman"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "eNB8V1NPYc0"
+        },
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu215",
+        "title": "Main Theme",
+        "artist": "Lemmings",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Hitman: Blood Money"
+          },
+          {
+            "text": "Metal Gear Solid V"
+          },
+          {
+            "text": "Team Fortress 2"
+          },
+          {
+            "text": "Lemmings"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "xSKod9Xmrgo"
+        },
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu216",
+        "title": "Main Theme",
+        "artist": "Worms Armageddon",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Worms Armageddon"
+          },
+          {
+            "text": "Tony Hawk's Pro Skater 2"
+          },
+          {
+            "text": "Tunic"
+          },
+          {
+            "text": "Pokémon Rouge/Bleu"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "HWJsY4FoSZ8"
+        },
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu217",
+        "title": "Main Theme",
+        "artist": "SimCity 2000",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Golden Axe"
+          },
+          {
+            "text": "League of Legends"
+          },
+          {
+            "text": "SimCity 2000"
+          },
+          {
+            "text": "Among Us"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "WYfLBzKdup0"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu218",
+        "title": "Main Theme",
+        "artist": "RollerCoaster Tycoon",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Stardew Valley"
+          },
+          {
+            "text": "StarCraft"
+          },
+          {
+            "text": "RollerCoaster Tycoon"
+          },
+          {
+            "text": "Donkey Kong Country 2"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "_lit8zaYe1k"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu219",
+        "title": "Main Theme",
+        "artist": "Half-Life 2",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Sifu"
+          },
+          {
+            "text": "Half-Life 2"
+          },
+          {
+            "text": "Among Us"
+          },
+          {
+            "text": "Hitman: Blood Money"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Nc-NajQ6lN8"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu220",
+        "title": "Main Theme",
+        "artist": "Counter-Strike",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Counter-Strike"
+          },
+          {
+            "text": "Pokémon Or/Argent"
+          },
+          {
+            "text": "Elden Ring"
+          },
+          {
+            "text": "Age of Empires II"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "0lDfQT0yiwc"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu221",
+        "title": "Main Theme",
+        "artist": "Team Fortress 2",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Prince of Persia"
+          },
+          {
+            "text": "Spyro the Dragon"
+          },
+          {
+            "text": "Bioshock"
+          },
+          {
+            "text": "Team Fortress 2"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "PDM2qukzKwg"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu222",
+        "title": "Main Theme",
+        "artist": "Left 4 Dead",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Left 4 Dead"
+          },
+          {
+            "text": "Ori and the Blind Forest"
+          },
+          {
+            "text": "Call of Duty: Modern Warfare 2"
+          },
+          {
+            "text": "A Plague Tale: Innocence"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "5CGqSkckg_4"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu223",
+        "title": "Main Theme",
+        "artist": "Deus Ex",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Mass Effect"
+          },
+          {
+            "text": "Deus Ex"
+          },
+          {
+            "text": "Undertale"
+          },
+          {
+            "text": "Team Fortress 2"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Rm9PJNF3sE0"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu224",
+        "title": "Main Theme",
+        "artist": "Max Payne",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Resident Evil 7"
+          },
+          {
+            "text": "Halo"
+          },
+          {
+            "text": "Max Payne"
+          },
+          {
+            "text": "The Elder Scrolls IV: Oblivion"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Cv0y0On8ZGQ"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu225",
+        "title": "Main Theme",
+        "artist": "Splinter Cell",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Splinter Cell"
+          },
+          {
+            "text": "Zelda : Wind Waker"
+          },
+          {
+            "text": "Mario Kart Wii"
+          },
+          {
+            "text": "Sonic the Hedgehog 3"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "KwazmkirQKg"
+        },
+        "start": 15,
+        "question": "De quel jeu vient ce morceau ?",
+        "kind": "le jeu"
+      },
+      {
+        "id": "jeu226",
+        "title": "Ave Maria",
+        "artist": "Hitman: Blood Money",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Super Mario 64"
+          },
+          {
+            "text": "Hitman: Blood Money"
+          },
+          {
+            "text": "Uncharted"
+          },
+          {
+            "text": "Super Mario Odyssey"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "HVXrBXGCYk8"
         },
         "start": 15,
         "question": "De quel jeu vient ce morceau ?",
@@ -8763,7 +25274,7 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "HUNTR/X"
           },
           {
-            "text": "Charlie Puth Jungkook"
+            "text": "Charlie Puth & Jungkook"
           }
         ],
         "correct": [
@@ -9344,7 +25855,7 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Charlie Puth Jungkook"
+            "text": "Charlie Puth & Jungkook"
           },
           {
             "text": "SHINee"
@@ -9763,7 +26274,7 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "NewJeans"
           },
           {
-            "text": "Charlie Puth Jungkook"
+            "text": "Charlie Puth & Jungkook"
           },
           {
             "text": "Rosé"
@@ -10058,7 +26569,7 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "NCT Dream"
           },
           {
-            "text": "Charlie Puth Jungkook"
+            "text": "Charlie Puth & Jungkook"
           },
           {
             "text": "Saja Boys"
@@ -10170,7 +26681,7 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Charlie Puth Jungkook"
+            "text": "Charlie Puth & Jungkook"
           },
           {
             "text": "Rosé"
@@ -10756,7 +27267,7 @@ export const GENERATED_THEMES: BlindTheme[] = [
       {
         "id": "k-p078",
         "title": "Left and Right",
-        "artist": "Charlie Puth Jungkook",
+        "artist": "Charlie Puth & Jungkook",
         "ask": "artist",
         "choices": [
           {
@@ -10769,7 +27280,7 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "aespa"
           },
           {
-            "text": "Charlie Puth Jungkook"
+            "text": "Charlie Puth & Jungkook"
           }
         ],
         "correct": [
@@ -11055,7 +27566,7 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Charlie Puth Jungkook"
+            "text": "Charlie Puth & Jungkook"
           },
           {
             "text": "LE SSERAFIM"
@@ -14367,8 +30878,8 @@ export const GENERATED_THEMES: BlindTheme[] = [
     "id": "pop-internationale",
     "name": "Pop internationale",
     "emoji": "🌍",
-    "hue": 330,
-    "category": "Musique",
+    "hue": 320,
+    "category": "Pop",
     "tracks": [
       {
         "id": "pop001",
@@ -14377,16 +30888,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "title",
         "choices": [
           {
-            "text": "Beat It"
+            "text": "I Want It That Way"
           },
           {
             "text": "Billie Jean"
           },
           {
-            "text": "Bad"
+            "text": "Blurred Lines"
           },
           {
-            "text": "Smooth Criminal"
+            "text": "Uptown Funk"
           }
         ],
         "correct": [
@@ -14406,13 +30917,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Stevie Wonder"
+            "text": "Céline Dion"
           },
           {
-            "text": "Lionel Richie"
+            "text": "Black Eyed Peas"
           },
           {
-            "text": "Prince"
+            "text": "Taylor Swift"
           },
           {
             "text": "Michael Jackson"
@@ -14421,37 +30932,332 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "correct": [
           3
         ],
-        "seconds": 12,
+        "seconds": 15,
         "source": {
           "type": "youtube",
-          "id": "sO4vI8P88NM"
+          "id": "4V90AmXnguw"
         },
         "start": 15,
         "kind": "l’artiste"
       },
       {
         "id": "pop003",
-        "title": "Like a Prayer",
-        "artist": "Madonna",
+        "title": "Beat It",
+        "artist": "Michael Jackson",
         "ask": "title",
         "choices": [
           {
-            "text": "Material Girl"
+            "text": "Beat It"
           },
           {
-            "text": "Hung Up"
+            "text": "Papa Don't Preach"
           },
           {
-            "text": "Like a Prayer"
+            "text": "2 Become 1"
           },
           {
-            "text": "Vogue"
+            "text": "Girls Just Want to Have Fun"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "oRdxUFDoQe0"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop004",
+        "title": "Smooth Criminal",
+        "artist": "Michael Jackson",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Elton John"
+          },
+          {
+            "text": "David Guetta & Sia"
+          },
+          {
+            "text": "Pitbull"
+          },
+          {
+            "text": "Michael Jackson"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "h_D3VFfhvs4"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop005",
+        "title": "Bad",
+        "artist": "Michael Jackson",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Play Hard"
+          },
+          {
+            "text": "Bad"
+          },
+          {
+            "text": "Torn"
+          },
+          {
+            "text": "I Really Like You"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "dsUXAEzaC3Q"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop006",
+        "title": "Man in the Mirror",
+        "artist": "Michael Jackson",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Justin Bieber"
+          },
+          {
+            "text": "Enrique Iglesias"
+          },
+          {
+            "text": "Snow Patrol"
+          },
+          {
+            "text": "Michael Jackson"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "PivWY9wn5ps"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop007",
+        "title": "Black or White",
+        "artist": "Michael Jackson",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Black or White"
+          },
+          {
+            "text": "Peaches"
+          },
+          {
+            "text": "Beautiful"
+          },
+          {
+            "text": "Livin' la Vida Loca"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "YP3W-E0OamU"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop008",
+        "title": "Don't Stop 'Til You Get Enough",
+        "artist": "Michael Jackson",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Ariana Grande"
+          },
+          {
+            "text": "Michael Jackson"
+          },
+          {
+            "text": "Robin Thicke"
+          },
+          {
+            "text": "ABBA"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "yURRmWtbTbo"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop009",
+        "title": "Rock with You",
+        "artist": "Michael Jackson",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Perfect"
+          },
+          {
+            "text": "Hero"
+          },
+          {
+            "text": "Rock with You"
+          },
+          {
+            "text": "Flowers"
           }
         ],
         "correct": [
           2
         ],
-        "seconds": 20,
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "aCjxP58Ydik"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop010",
+        "title": "Remember the Time",
+        "artist": "Michael Jackson",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Coldplay"
+          },
+          {
+            "text": "Michael Jackson"
+          },
+          {
+            "text": "Snow Patrol"
+          },
+          {
+            "text": "Black Eyed Peas"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "LeiFF0gvqcc"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop011",
+        "title": "Like a Virgin",
+        "artist": "Madonna",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Fix You"
+          },
+          {
+            "text": "Style"
+          },
+          {
+            "text": "Bad Romance"
+          },
+          {
+            "text": "Like a Virgin"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "s__rX_WL100"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop012",
+        "title": "Material Girl",
+        "artist": "Madonna",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Madonna"
+          },
+          {
+            "text": "Carly Rae Jepsen"
+          },
+          {
+            "text": "Black Eyed Peas"
+          },
+          {
+            "text": "Kesha"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "6p-lDYPR2P8"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop013",
+        "title": "Like a Prayer",
+        "artist": "Madonna",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Easy On Me"
+          },
+          {
+            "text": "We Can't Stop"
+          },
+          {
+            "text": "Like a Prayer"
+          },
+          {
+            "text": "Purple Rain"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
         "source": {
           "type": "youtube",
           "id": "79fzeNUqQbQ"
@@ -14459,26 +31265,587 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "start": 15
       },
       {
-        "id": "pop004",
+        "id": "pop014",
+        "title": "Vogue",
+        "artist": "Madonna",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "George Michael"
+          },
+          {
+            "text": "Madonna"
+          },
+          {
+            "text": "Pharrell Williams"
+          },
+          {
+            "text": "Elton John"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "GuJQSAiODqI"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop015",
+        "title": "Hung Up",
+        "artist": "Madonna",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Hung Up"
+          },
+          {
+            "text": "A Sky Full of Stars"
+          },
+          {
+            "text": "Waiting for Love"
+          },
+          {
+            "text": "Gimme! Gimme! Gimme!"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "EDwb9jOVRtU"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop016",
+        "title": "La Isla Bonita",
+        "artist": "Madonna",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Hanson"
+          },
+          {
+            "text": "Enrique Iglesias"
+          },
+          {
+            "text": "Aqua"
+          },
+          {
+            "text": "Madonna"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "zpzdgmqIHOQ"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop017",
+        "title": "Papa Don't Preach",
+        "artist": "Madonna",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "West End Girls"
+          },
+          {
+            "text": "1973"
+          },
+          {
+            "text": "Frozen"
+          },
+          {
+            "text": "Papa Don't Preach"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "G333Is7VPOg"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop018",
+        "title": "Frozen",
+        "artist": "Madonna",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Pitbull"
+          },
+          {
+            "text": "P!nk"
+          },
+          {
+            "text": "Taylor Swift"
+          },
+          {
+            "text": "Madonna"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "XS088Opj9o0"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop019",
+        "title": "Ray of Light",
+        "artist": "Madonna",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Midnight Sky"
+          },
+          {
+            "text": "Just Dance"
+          },
+          {
+            "text": "Ray of Light"
+          },
+          {
+            "text": "Stay"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "x3ov9USxVxY"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop020",
+        "title": "Music",
+        "artist": "Madonna",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Madonna"
+          },
+          {
+            "text": "Adele"
+          },
+          {
+            "text": "David Guetta & Sia"
+          },
+          {
+            "text": "Kelly Clarkson"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Sdz2oW0NMFk"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop021",
+        "title": "I Wanna Dance with Somebody",
+        "artist": "Whitney Houston",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "MMMBop"
+          },
+          {
+            "text": "I Wanna Dance with Somebody"
+          },
+          {
+            "text": "Chained to the Rhythm"
+          },
+          {
+            "text": "Music"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "eH3giaIzONA"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop022",
+        "title": "I Will Always Love You",
+        "artist": "Whitney Houston",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "*NSYNC"
+          },
+          {
+            "text": "Pitbull & Kesha"
+          },
+          {
+            "text": "Britney Spears"
+          },
+          {
+            "text": "Whitney Houston"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "3JWTaaS7LdU"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop023",
+        "title": "Greatest Love of All",
+        "artist": "Whitney Houston",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "That's What I Like"
+          },
+          {
+            "text": "Try"
+          },
+          {
+            "text": "Pon de Replay"
+          },
+          {
+            "text": "Greatest Love of All"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "IYzlVDlE72w"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop024",
+        "title": "How Will I Know",
+        "artist": "Whitney Houston",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Daft Punk"
+          },
+          {
+            "text": "Eiffel 65"
+          },
+          {
+            "text": "Whitney Houston"
+          },
+          {
+            "text": "TLC"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "m3-hY-hlhBg"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop025",
+        "title": "Dancing Queen",
+        "artist": "ABBA",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Crazy in Love"
+          },
+          {
+            "text": "Dancing Queen"
+          },
+          {
+            "text": "Black or White"
+          },
+          {
+            "text": "Fireball"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "xFrGuyw1V8s"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop026",
+        "title": "Mamma Mia",
+        "artist": "ABBA",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "ABBA"
+          },
+          {
+            "text": "Ed Sheeran"
+          },
+          {
+            "text": "Sia"
+          },
+          {
+            "text": "Michael Jackson"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "BogW-2X_X6k"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop027",
+        "title": "Waterloo",
+        "artist": "ABBA",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "CUFF IT"
+          },
+          {
+            "text": "Waterloo"
+          },
+          {
+            "text": "Love on the Brain"
+          },
+          {
+            "text": "My Heart Will Go On"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Sj_9CiNkkn4"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop028",
+        "title": "Take a Chance on Me",
+        "artist": "ABBA",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "ABBA"
+          },
+          {
+            "text": "Lionel Richie"
+          },
+          {
+            "text": "Lorde"
+          },
+          {
+            "text": "Christina Aguilera"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "-crgQGdpZR0"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop029",
+        "title": "Gimme! Gimme! Gimme!",
+        "artist": "ABBA",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Side to Side"
+          },
+          {
+            "text": "Because of You"
+          },
+          {
+            "text": "Never Gonna Give You Up"
+          },
+          {
+            "text": "Gimme! Gimme! Gimme!"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "XEjLoHdbVeE"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop030",
+        "title": "The Winner Takes It All",
+        "artist": "ABBA",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Ed Sheeran"
+          },
+          {
+            "text": "ABBA"
+          },
+          {
+            "text": "Bruno Mars"
+          },
+          {
+            "text": "Culture Club"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "92cwKCU8Z5c"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop031",
+        "title": "Take On Me",
+        "artist": "a-ha",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Toxic"
+          },
+          {
+            "text": "Take On Me"
+          },
+          {
+            "text": "Thriller"
+          },
+          {
+            "text": "You Know I'm No Good"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "djV11Xbc914"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop032",
+        "title": "Sweet Dreams",
+        "artist": "Eurythmics",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Eiffel 65"
+          },
+          {
+            "text": "Daniel Powter"
+          },
+          {
+            "text": "Wham!"
+          },
+          {
+            "text": "Eurythmics"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "qeMFqkcPYcg"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop033",
         "title": "Girls Just Want to Have Fun",
         "artist": "Cyndi Lauper",
         "ask": "title",
         "choices": [
           {
+            "text": "The Power of Love"
+          },
+          {
             "text": "Girls Just Want to Have Fun"
           },
           {
-            "text": "Time After Time"
+            "text": "Die with a Smile"
           },
           {
-            "text": "She Bop"
-          },
-          {
-            "text": "True Colors"
+            "text": "Don't Stop 'Til You Get Enough"
           }
         ],
         "correct": [
-          0
+          1
         ],
         "seconds": 15,
         "source": {
@@ -14488,82 +31855,22 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "start": 15
       },
       {
-        "id": "pop005",
-        "title": "Take On Me",
-        "artist": "a-ha",
+        "id": "pop034",
+        "title": "Time After Time",
+        "artist": "Cyndi Lauper",
         "ask": "artist",
         "choices": [
           {
-            "text": "Depeche Mode"
+            "text": "Carly Rae Jepsen"
           },
           {
-            "text": "Spandau Ballet"
+            "text": "Backstreet Boys"
           },
           {
-            "text": "Duran Duran"
+            "text": "Cyndi Lauper"
           },
           {
-            "text": "a-ha"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 10,
-        "source": {
-          "type": "youtube",
-          "id": "djV11Xbc914"
-        },
-        "start": 15,
-        "kind": "l’artiste"
-      },
-      {
-        "id": "pop006",
-        "title": "Sweet Dreams",
-        "artist": "Eurythmics",
-        "ask": "artist",
-        "choices": [
-          {
-            "text": "Soft Cell"
-          },
-          {
-            "text": "Tears for Fears"
-          },
-          {
-            "text": "Culture Club"
-          },
-          {
-            "text": "Eurythmics"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 18,
-        "source": {
-          "type": "youtube",
-          "id": "qeMFqkcPYcg"
-        },
-        "start": 15,
-        "kind": "l’artiste"
-      },
-      {
-        "id": "pop007",
-        "title": "Every Breath You Take",
-        "artist": "The Police",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Message in a Bottle"
-          },
-          {
-            "text": "Don't Stand So Close to Me"
-          },
-          {
-            "text": "Every Breath You Take"
-          },
-          {
-            "text": "Roxanne"
+            "text": "Rick Astley"
           }
         ],
         "correct": [
@@ -14572,522 +31879,25 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "seconds": 15,
         "source": {
           "type": "youtube",
-          "id": "OMOGaugKpzs"
-        },
-        "start": 15
-      },
-      {
-        "id": "pop008",
-        "title": "Wake Me Up Before You Go-Go",
-        "artist": "Wham!",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "The Edge of Heaven"
-          },
-          {
-            "text": "Last Christmas"
-          },
-          {
-            "text": "Wake Me Up Before You Go-Go"
-          },
-          {
-            "text": "Club Tropicana"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 12,
-        "source": {
-          "type": "youtube",
-          "id": "pIgZ7gMze7A"
-        },
-        "start": 15
-      },
-      {
-        "id": "pop009",
-        "title": "Dancing Queen",
-        "artist": "ABBA",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Waterloo"
-          },
-          {
-            "text": "Dancing Queen"
-          },
-          {
-            "text": "Mamma Mia"
-          },
-          {
-            "text": "Fernando"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 20,
-        "source": {
-          "type": "youtube",
-          "id": "xFrGuyw1V8s"
-        },
-        "start": 15
-      },
-      {
-        "id": "pop010",
-        "title": "Careless Whisper",
-        "artist": "George Michael",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Faith"
-          },
-          {
-            "text": "Fastlove"
-          },
-          {
-            "text": "Careless Whisper"
-          },
-          {
-            "text": "Freedom! '90"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 20,
-        "source": {
-          "type": "youtube",
-          "id": "izGwDsrQ1eQ"
-        },
-        "start": 15
-      },
-      {
-        "id": "pop011",
-        "title": "...Baby One More Time",
-        "artist": "Britney Spears",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Oops!... I Did It Again"
-          },
-          {
-            "text": "Stronger"
-          },
-          {
-            "text": "...Baby One More Time"
-          },
-          {
-            "text": "Toxic"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 10,
-        "source": {
-          "type": "youtube",
-          "id": "hitIxB22QcI"
-        },
-        "start": 15
-      },
-      {
-        "id": "pop012",
-        "title": "Toxic",
-        "artist": "Britney Spears",
-        "ask": "artist",
-        "choices": [
-          {
-            "text": "Britney Spears"
-          },
-          {
-            "text": "Kylie Minogue"
-          },
-          {
-            "text": "Christina Aguilera"
-          },
-          {
-            "text": "Jessica Simpson"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 18,
-        "source": {
-          "type": "youtube",
-          "id": "LOZuxwVk7TU"
+          "id": "VdQY7BusJNU"
         },
         "start": 15,
         "kind": "l’artiste"
       },
       {
-        "id": "pop013",
-        "title": "Wannabe",
-        "artist": "Spice Girls",
+        "id": "pop035",
+        "title": "True Colors",
+        "artist": "Cyndi Lauper",
         "ask": "title",
         "choices": [
           {
-            "text": "Stop"
+            "text": "True Colors"
           },
           {
-            "text": "Spice Up Your Life"
+            "text": "Break My Soul"
           },
           {
-            "text": "Wannabe"
-          },
-          {
-            "text": "2 Become 1"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "youtube",
-          "id": "gJLIiF15wjQ"
-        },
-        "start": 15
-      },
-      {
-        "id": "pop014",
-        "title": "I Want It That Way",
-        "artist": "Backstreet Boys",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Everybody (Backstreet's Back)"
-          },
-          {
-            "text": "Larger than Life"
-          },
-          {
-            "text": "I Want It That Way"
-          },
-          {
-            "text": "As Long as You Love Me"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 12,
-        "source": {
-          "type": "youtube",
-          "id": "z6Wq59qrdB0"
-        },
-        "start": 15
-      },
-      {
-        "id": "pop015",
-        "title": "Umbrella",
-        "artist": "Rihanna",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Work"
-          },
-          {
-            "text": "Only Girl (In the World)"
-          },
-          {
-            "text": "Diamonds"
-          },
-          {
-            "text": "Umbrella"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 20,
-        "source": {
-          "type": "youtube",
-          "id": "c7gqxJRPByA"
-        },
-        "start": 15
-      },
-      {
-        "id": "pop016",
-        "title": "Poker Face",
-        "artist": "Lady Gaga",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Just Dance"
-          },
-          {
-            "text": "Paparazzi"
-          },
-          {
-            "text": "Poker Face"
-          },
-          {
-            "text": "Bad Romance"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "youtube",
-          "id": "bESGLojNYSo"
-        },
-        "start": 15
-      },
-      {
-        "id": "pop017",
-        "title": "Bad Romance",
-        "artist": "Lady Gaga",
-        "ask": "artist",
-        "choices": [
-          {
-            "text": "Rihanna"
-          },
-          {
-            "text": "Katy Perry"
-          },
-          {
-            "text": "Kesha"
-          },
-          {
-            "text": "Lady Gaga"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 10,
-        "source": {
-          "type": "youtube",
-          "id": "qrO4YZeyl0I"
-        },
-        "start": 15,
-        "kind": "l’artiste"
-      },
-      {
-        "id": "pop018",
-        "title": "Firework",
-        "artist": "Katy Perry",
-        "ask": "artist",
-        "choices": [
-          {
-            "text": "Taylor Swift"
-          },
-          {
-            "text": "Selena Gomez"
-          },
-          {
-            "text": "Demi Lovato"
-          },
-          {
-            "text": "Katy Perry"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 18,
-        "source": {
-          "type": "youtube",
-          "id": "QGJuMBdaqIw"
-        },
-        "start": 15,
-        "kind": "l’artiste"
-      },
-      {
-        "id": "pop019",
-        "title": "Shake It Off",
-        "artist": "Taylor Swift",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Bad Blood"
-          },
-          {
-            "text": "Blank Space"
-          },
-          {
-            "text": "Love Story"
-          },
-          {
-            "text": "Shake It Off"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "youtube",
-          "id": "nfWlot6h_JM"
-        },
-        "start": 15
-      },
-      {
-        "id": "pop020",
-        "title": "Anti-Hero",
-        "artist": "Taylor Swift",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Anti-Hero"
-          },
-          {
-            "text": "Karma"
-          },
-          {
-            "text": "Lavender Haze"
-          },
-          {
-            "text": "Cruel Summer"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 12,
-        "source": {
-          "type": "youtube",
-          "id": "b1kbLwvqugk"
-        },
-        "start": 15
-      },
-      {
-        "id": "pop021",
-        "title": "Rolling in the Deep",
-        "artist": "Adele",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Someone Like You"
-          },
-          {
-            "text": "Hello"
-          },
-          {
-            "text": "Set Fire to the Rain"
-          },
-          {
-            "text": "Rolling in the Deep"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 20,
-        "source": {
-          "type": "youtube",
-          "id": "rYEDA3JcQqw"
-        },
-        "start": 15
-      },
-      {
-        "id": "pop022",
-        "title": "Hello",
-        "artist": "Adele",
-        "ask": "artist",
-        "choices": [
-          {
-            "text": "Adele"
-          },
-          {
-            "text": "Amy Winehouse"
-          },
-          {
-            "text": "Sia"
-          },
-          {
-            "text": "Lana Del Rey"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "youtube",
-          "id": "T1tl66trXTQ"
-        },
-        "start": 15,
-        "kind": "l’artiste"
-      },
-      {
-        "id": "pop023",
-        "title": "Shape of You",
-        "artist": "Ed Sheeran",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Shape of You"
-          },
-          {
-            "text": "Thinking Out Loud"
-          },
-          {
-            "text": "Photograph"
-          },
-          {
-            "text": "Perfect"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 10,
-        "source": {
-          "type": "youtube",
-          "id": "JGwWNGJdvx8"
-        },
-        "start": 15
-      },
-      {
-        "id": "pop024",
-        "title": "Uptown Funk",
-        "artist": "Mark Ronson ft. Bruno Mars",
-        "ask": "artist",
-        "choices": [
-          {
-            "text": "Jason Derulo"
-          },
-          {
-            "text": "Pharrell Williams"
-          },
-          {
-            "text": "Justin Timberlake"
-          },
-          {
-            "text": "Mark Ronson ft. Bruno Mars"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 18,
-        "source": {
-          "type": "youtube",
-          "id": "OPf0YbXqDm0"
-        },
-        "start": 15,
-        "kind": "l’artiste"
-      },
-      {
-        "id": "pop025",
-        "title": "Happy",
-        "artist": "Pharrell Williams",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Happy"
-          },
-          {
-            "text": "Blurred Lines"
-          },
-          {
-            "text": "Moves Like Jagger"
+            "text": "Say My Name"
           },
           {
             "text": "Get Lucky"
@@ -15099,85 +31909,27 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "seconds": 15,
         "source": {
           "type": "youtube",
-          "id": "ZbZSe6N_BXs"
+          "id": "LPn0KFlbqX8"
         },
         "start": 15
       },
       {
-        "id": "pop026",
-        "title": "Blinding Lights",
-        "artist": "The Weeknd",
-        "ask": "title",
+        "id": "pop036",
+        "title": "Purple Rain",
+        "artist": "Prince",
+        "ask": "artist",
         "choices": [
           {
-            "text": "Starboy"
+            "text": "Duffy"
           },
           {
-            "text": "Save Your Tears"
+            "text": "Prince"
           },
           {
-            "text": "Blinding Lights"
+            "text": "Commodores"
           },
           {
-            "text": "Can't Feel My Face"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 12,
-        "source": {
-          "type": "youtube",
-          "id": "fHI8X4OXluQ"
-        },
-        "start": 15
-      },
-      {
-        "id": "pop027",
-        "title": "Bad Guy",
-        "artist": "Billie Eilish",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Ocean Eyes"
-          },
-          {
-            "text": "Lovely"
-          },
-          {
-            "text": "Bad Guy"
-          },
-          {
-            "text": "Everything I Wanted"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 20,
-        "source": {
-          "type": "youtube",
-          "id": "DyDfgMOUjCI"
-        },
-        "start": 15
-      },
-      {
-        "id": "pop028",
-        "title": "Levitating",
-        "artist": "Dua Lipa",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Physical"
-          },
-          {
-            "text": "Levitating"
-          },
-          {
-            "text": "New Rules"
-          },
-          {
-            "text": "Don't Start Now"
+            "text": "Pharrell Williams"
           }
         ],
         "correct": [
@@ -15186,86 +31938,175 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "seconds": 15,
         "source": {
           "type": "youtube",
-          "id": "TUVcZfQe-Kw"
-        },
-        "start": 15
-      },
-      {
-        "id": "pop029",
-        "title": "As It Was",
-        "artist": "Harry Styles",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Watermelon Sugar"
-          },
-          {
-            "text": "Sign of the Times"
-          },
-          {
-            "text": "As It Was"
-          },
-          {
-            "text": "Adore You"
-          }
-        ],
-        "correct": [
-          2
-        ],
-        "seconds": 10,
-        "source": {
-          "type": "youtube",
-          "id": "H5v3kku4y6Q"
-        },
-        "start": 15
-      },
-      {
-        "id": "pop030",
-        "title": "Dance Monkey",
-        "artist": "Tones and I",
-        "ask": "artist",
-        "choices": [
-          {
-            "text": "Lewis Capaldi"
-          },
-          {
-            "text": "Shawn Mendes"
-          },
-          {
-            "text": "Sam Smith"
-          },
-          {
-            "text": "Tones and I"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 18,
-        "source": {
-          "type": "youtube",
-          "id": "q0hyYWKXF0Q"
+          "id": "TvnYmWpD_T8"
         },
         "start": 15,
         "kind": "l’artiste"
       },
       {
-        "id": "pop031",
-        "title": "Despacito",
-        "artist": "Luis Fonsi",
+        "id": "pop037",
+        "title": "Kiss",
+        "artist": "Prince",
         "ask": "title",
         "choices": [
           {
-            "text": "Échame la culpa"
+            "text": "Bad Romance"
           },
           {
-            "text": "Despacito"
+            "text": "Hey Brother"
           },
           {
-            "text": "Con calma"
+            "text": "I'm With You"
           },
           {
-            "text": "Hawái"
+            "text": "Kiss"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "H9tEvfIsDyo"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop038",
+        "title": "When Doves Cry",
+        "artist": "Prince",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Jason Mraz"
+          },
+          {
+            "text": "Wham!"
+          },
+          {
+            "text": "Lionel Richie"
+          },
+          {
+            "text": "Prince"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "UG3VcCAlUgE"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop039",
+        "title": "Little Red Corvette",
+        "artist": "Prince",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Rock with You"
+          },
+          {
+            "text": "Girls Like You"
+          },
+          {
+            "text": "My Heart Will Go On"
+          },
+          {
+            "text": "Little Red Corvette"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "v0KpfrJE4zw"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop040",
+        "title": "Careless Whisper",
+        "artist": "George Michael",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "George Michael"
+          },
+          {
+            "text": "Kesha"
+          },
+          {
+            "text": "ABBA"
+          },
+          {
+            "text": "TLC"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "1uoLpAkQ8xw"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop041",
+        "title": "Faith",
+        "artist": "George Michael",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Moves Like Jagger"
+          },
+          {
+            "text": "The Scientist"
+          },
+          {
+            "text": "Faith"
+          },
+          {
+            "text": "Easy"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "6Cs3Pvmmv0E"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop042",
+        "title": "Freedom! '90",
+        "artist": "George Michael",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "David Guetta & Sia"
+          },
+          {
+            "text": "George Michael"
+          },
+          {
+            "text": "Commodores"
+          },
+          {
+            "text": "OneRepublic"
           }
         ],
         "correct": [
@@ -15274,33 +32115,3104 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "seconds": 15,
         "source": {
           "type": "youtube",
-          "id": "2bHBUs-k3ac"
+          "id": "diYAc7gB-0A"
         },
-        "start": 15
+        "start": 15,
+        "kind": "l’artiste"
       },
       {
-        "id": "pop032",
-        "title": "Hips Don't Lie",
-        "artist": "Shakira",
+        "id": "pop043",
+        "title": "Wake Me Up Before You Go-Go",
+        "artist": "Wham!",
         "ask": "title",
         "choices": [
           {
-            "text": "Hips Don't Lie"
+            "text": "Wake Me Up Before You Go-Go"
           },
           {
-            "text": "La Tortura"
+            "text": "Girls Like You"
           },
           {
-            "text": "Whenever, Wherever"
+            "text": "Umbrella"
           },
           {
-            "text": "Waka Waka"
+            "text": "Dark Horse"
           }
         ],
         "correct": [
           0
         ],
-        "seconds": 12,
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "pIgZ7gMze7A"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop044",
+        "title": "Last Christmas",
+        "artist": "Wham!",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Spice Girls"
+          },
+          {
+            "text": "Céline Dion"
+          },
+          {
+            "text": "Michael Jackson"
+          },
+          {
+            "text": "Wham!"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "E8gmARGvPlI"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop045",
+        "title": "Never Gonna Give You Up",
+        "artist": "Rick Astley",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Love on the Brain"
+          },
+          {
+            "text": "Umbrella"
+          },
+          {
+            "text": "Valerie"
+          },
+          {
+            "text": "Never Gonna Give You Up"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "dQw4w9WgXcQ"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop046",
+        "title": "Karma Chameleon",
+        "artist": "Culture Club",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Whitney Houston"
+          },
+          {
+            "text": "Amy Winehouse"
+          },
+          {
+            "text": "Culture Club"
+          },
+          {
+            "text": "Justin Timberlake"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "JmcA9LIIXWw"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop047",
+        "title": "Walking on Sunshine",
+        "artist": "Katrina and the Waves",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Walking on Sunshine"
+          },
+          {
+            "text": "Bailamos"
+          },
+          {
+            "text": "California Gurls"
+          },
+          {
+            "text": "Say You'll Be There"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "iPUmE-tne5U"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop048",
+        "title": "Tainted Love",
+        "artist": "Soft Cell",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "TLC"
+          },
+          {
+            "text": "Toto"
+          },
+          {
+            "text": "Soft Cell"
+          },
+          {
+            "text": "*NSYNC"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "XZVpR3Pk-r8"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop049",
+        "title": "Blue Monday",
+        "artist": "New Order",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Blue Monday"
+          },
+          {
+            "text": "Problem"
+          },
+          {
+            "text": "Alejandro"
+          },
+          {
+            "text": "Toxic"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "9GMjH1nR0ds"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop050",
+        "title": "West End Girls",
+        "artist": "Pet Shop Boys",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Pet Shop Boys"
+          },
+          {
+            "text": "Lorde"
+          },
+          {
+            "text": "Eiffel 65"
+          },
+          {
+            "text": "Lionel Richie"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "p3j2NYZ8FKs"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop051",
+        "title": "Africa",
+        "artist": "Toto",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Africa"
+          },
+          {
+            "text": "Girlfriend"
+          },
+          {
+            "text": "Without You"
+          },
+          {
+            "text": "Last Friday Night"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "FTQbiNvZqaY"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop052",
+        "title": "Rosanna",
+        "artist": "Toto",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Toto"
+          },
+          {
+            "text": "Duffy"
+          },
+          {
+            "text": "Pharrell Williams"
+          },
+          {
+            "text": "Stevie Wonder"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "qmOLtTGvsbM"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop053",
+        "title": "Every Breath You Take",
+        "artist": "The Police",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Fix You"
+          },
+          {
+            "text": "The Power of Love"
+          },
+          {
+            "text": "Dancing Queen"
+          },
+          {
+            "text": "Every Breath You Take"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "OMOGaugKpzs"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop054",
+        "title": "Rocket Man",
+        "artist": "Elton John",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Shakira"
+          },
+          {
+            "text": "Elton John"
+          },
+          {
+            "text": "Culture Club"
+          },
+          {
+            "text": "Enrique Iglesias"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "DtVBCG6ThDk"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop055",
+        "title": "Tiny Dancer",
+        "artist": "Elton John",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Get Lucky"
+          },
+          {
+            "text": "Last Christmas"
+          },
+          {
+            "text": "Sk8er Boi"
+          },
+          {
+            "text": "Tiny Dancer"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "yYcyacLRPNs"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop056",
+        "title": "I'm Still Standing",
+        "artist": "Elton John",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Elton John"
+          },
+          {
+            "text": "Robin Thicke"
+          },
+          {
+            "text": "Eiffel 65"
+          },
+          {
+            "text": "a-ha"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "ZHwVBirqD2s"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop057",
+        "title": "Goodbye Yellow Brick Road",
+        "artist": "Elton John",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "I Really Like You"
+          },
+          {
+            "text": "Believe"
+          },
+          {
+            "text": "Like a Prayer"
+          },
+          {
+            "text": "Goodbye Yellow Brick Road"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "wy709iNG6i8"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop058",
+        "title": "Your Song",
+        "artist": "Elton John",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Pharrell Williams"
+          },
+          {
+            "text": "Beyoncé"
+          },
+          {
+            "text": "Elton John"
+          },
+          {
+            "text": "Eiffel 65"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "GlPlfCy1urI"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop059",
+        "title": "Cold Heart",
+        "artist": "Elton John & Dua Lipa",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "I'm Still Standing"
+          },
+          {
+            "text": "Whenever, Wherever"
+          },
+          {
+            "text": "Sir Duke"
+          },
+          {
+            "text": "Cold Heart"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "qod03PVTLqk"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop060",
+        "title": "Uptown Girl",
+        "artist": "Billy Joel",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Billy Joel"
+          },
+          {
+            "text": "Ariana Grande"
+          },
+          {
+            "text": "Cyndi Lauper"
+          },
+          {
+            "text": "Commodores"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "hCuMWrfXG4E"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop061",
+        "title": "Piano Man",
+        "artist": "Billy Joel",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Malibu"
+          },
+          {
+            "text": "Piano Man"
+          },
+          {
+            "text": "Just the Way You Are"
+          },
+          {
+            "text": "Problem"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "gxEPV4kolz0"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop062",
+        "title": "We Didn't Start the Fire",
+        "artist": "Billy Joel",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Lady Gaga & Bruno Mars"
+          },
+          {
+            "text": "Billy Joel"
+          },
+          {
+            "text": "Adele"
+          },
+          {
+            "text": "Hanson"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "eFTLKWw542g"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop063",
+        "title": "Superstition",
+        "artist": "Stevie Wonder",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Superstition"
+          },
+          {
+            "text": "Galway Girl"
+          },
+          {
+            "text": "We Can't Stop"
+          },
+          {
+            "text": "Irreplaceable"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "tXsxvdF481I"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop064",
+        "title": "Isn't She Lovely",
+        "artist": "Stevie Wonder",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "ABBA"
+          },
+          {
+            "text": "New Order"
+          },
+          {
+            "text": "Stevie Wonder"
+          },
+          {
+            "text": "Britney Spears"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "oE56g61mW44"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop065",
+        "title": "Sir Duke",
+        "artist": "Stevie Wonder",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Boom Boom Pow"
+          },
+          {
+            "text": "Just Dance"
+          },
+          {
+            "text": "Sir Duke"
+          },
+          {
+            "text": "Oops!... I Did It Again"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "ETFvmkIA6S4"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop066",
+        "title": "I Just Called to Say I Love You",
+        "artist": "Stevie Wonder",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Eiffel 65"
+          },
+          {
+            "text": "Soft Cell"
+          },
+          {
+            "text": "Stevie Wonder"
+          },
+          {
+            "text": "Jason Mraz"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "djHiBp5oRnY"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop067",
+        "title": "Signed, Sealed, Delivered",
+        "artist": "Stevie Wonder",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Just Give Me a Reason"
+          },
+          {
+            "text": "Signed, Sealed, Delivered"
+          },
+          {
+            "text": "Frozen"
+          },
+          {
+            "text": "Telephone"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "pUj9frKY46E"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop068",
+        "title": "All Night Long",
+        "artist": "Lionel Richie",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Elton John"
+          },
+          {
+            "text": "Wham!"
+          },
+          {
+            "text": "Lionel Richie"
+          },
+          {
+            "text": "Ed Sheeran"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "nqAvFx3NxUM"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop069",
+        "title": "Hello",
+        "artist": "Lionel Richie",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Adele"
+          },
+          {
+            "text": "Michael Jackson"
+          },
+          {
+            "text": "Lionel Richie"
+          },
+          {
+            "text": "Rihanna"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "mHONNcZbwDY"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop070",
+        "title": "Easy",
+        "artist": "Commodores",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Enrique Iglesias"
+          },
+          {
+            "text": "Commodores"
+          },
+          {
+            "text": "Leona Lewis"
+          },
+          {
+            "text": "Shakira"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "9nBSd1U18vM"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop071",
+        "title": "Wannabe",
+        "artist": "Spice Girls",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Wannabe"
+          },
+          {
+            "text": "Midnight Sky"
+          },
+          {
+            "text": "Uptown Girl"
+          },
+          {
+            "text": "How Will I Know"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "gJLIiF15wjQ"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop072",
+        "title": "Say You'll Be There",
+        "artist": "Spice Girls",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Rick Astley"
+          },
+          {
+            "text": "Spice Girls"
+          },
+          {
+            "text": "Duffy"
+          },
+          {
+            "text": "Ricky Martin"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "9ro0FW9Qt-4"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop073",
+        "title": "2 Become 1",
+        "artist": "Spice Girls",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "2 Become 1"
+          },
+          {
+            "text": "Rolling in the Deep"
+          },
+          {
+            "text": "Texas Hold 'Em"
+          },
+          {
+            "text": "Bitch Better Have My Money"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "FA5jsa1lR9c"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop074",
+        "title": "...Baby One More Time",
+        "artist": "Britney Spears",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Eiffel 65"
+          },
+          {
+            "text": "P!nk"
+          },
+          {
+            "text": "Britney Spears"
+          },
+          {
+            "text": "Cyndi Lauper"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "C-u5WLJ9Yk4"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop075",
+        "title": "Oops!... I Did It Again",
+        "artist": "Britney Spears",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Back to Black"
+          },
+          {
+            "text": "Oops!... I Did It Again"
+          },
+          {
+            "text": "Complicated"
+          },
+          {
+            "text": "Just the Way You Are"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "CduA0TULnow"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop076",
+        "title": "Toxic",
+        "artist": "Britney Spears",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Britney Spears"
+          },
+          {
+            "text": "Leona Lewis"
+          },
+          {
+            "text": "Ed Sheeran"
+          },
+          {
+            "text": "David Guetta"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "LOZuxwVk7TU"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop077",
+        "title": "Womanizer",
+        "artist": "Britney Spears",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Womanizer"
+          },
+          {
+            "text": "Bad Romance"
+          },
+          {
+            "text": "Style"
+          },
+          {
+            "text": "Malibu"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "_jZV9hezSTw"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop078",
+        "title": "Gimme More",
+        "artist": "Britney Spears",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Britney Spears"
+          },
+          {
+            "text": "Katy Perry"
+          },
+          {
+            "text": "*NSYNC"
+          },
+          {
+            "text": "Commodores"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "elueA2rofoo"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop079",
+        "title": "Circus",
+        "artist": "Britney Spears",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Call Me Maybe"
+          },
+          {
+            "text": "Alejandro"
+          },
+          {
+            "text": "Circus"
+          },
+          {
+            "text": "Livin' la Vida Loca"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "IFUk6DTaIGc"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop080",
+        "title": "Till the World Ends",
+        "artist": "Britney Spears",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Britney Spears"
+          },
+          {
+            "text": "Cher"
+          },
+          {
+            "text": "Elton John & Dua Lipa"
+          },
+          {
+            "text": "TLC"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "YzxTnr1wHbY"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop081",
+        "title": "I Want It That Way",
+        "artist": "Backstreet Boys",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Shivers"
+          },
+          {
+            "text": "Poker Face"
+          },
+          {
+            "text": "Pump It"
+          },
+          {
+            "text": "I Want It That Way"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "4fndeDfaWCg"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop082",
+        "title": "Everybody (Backstreet's Back)",
+        "artist": "Backstreet Boys",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Backstreet Boys"
+          },
+          {
+            "text": "Beyoncé"
+          },
+          {
+            "text": "James Blunt"
+          },
+          {
+            "text": "Lady Gaga"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "6M6samPEMpM"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop083",
+        "title": "As Long as You Love Me",
+        "artist": "Backstreet Boys",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Crazy in Love"
+          },
+          {
+            "text": "Unpretty"
+          },
+          {
+            "text": "Chandelier"
+          },
+          {
+            "text": "As Long as You Love Me"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "0Gl2QnHNpkA"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop084",
+        "title": "Bye Bye Bye",
+        "artist": "*NSYNC",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "*NSYNC"
+          },
+          {
+            "text": "Katy Perry"
+          },
+          {
+            "text": "Ricky Martin"
+          },
+          {
+            "text": "Lionel Richie"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Eo-KmOd3i7s"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop085",
+        "title": "It's Gonna Be Me",
+        "artist": "*NSYNC",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Bleeding Love"
+          },
+          {
+            "text": "It's Gonna Be Me"
+          },
+          {
+            "text": "Call Me Maybe"
+          },
+          {
+            "text": "My Heart Will Go On"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "GQMlWwIXg3M"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop086",
+        "title": "Believe",
+        "artist": "Cher",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Taylor Swift"
+          },
+          {
+            "text": "Cher"
+          },
+          {
+            "text": "a-ha"
+          },
+          {
+            "text": "Cyndi Lauper"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "nZXRV4MezEw"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop087",
+        "title": "Torn",
+        "artist": "Natalie Imbruglia",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Eyes Closed"
+          },
+          {
+            "text": "Signed, Sealed, Delivered"
+          },
+          {
+            "text": "Hero"
+          },
+          {
+            "text": "Torn"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "VV1XWJN3nJo"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop088",
+        "title": "Barbie Girl",
+        "artist": "Aqua",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Aqua"
+          },
+          {
+            "text": "Lady Gaga & Bruno Mars"
+          },
+          {
+            "text": "P!nk"
+          },
+          {
+            "text": "Mariah Carey"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "ZyhrYis509A"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop089",
+        "title": "Blue (Da Ba Dee)",
+        "artist": "Eiffel 65",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Bailamos"
+          },
+          {
+            "text": "Love on the Brain"
+          },
+          {
+            "text": "Blue (Da Ba Dee)"
+          },
+          {
+            "text": "Unstoppable"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "frb34jzxrf0"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop090",
+        "title": "Genie in a Bottle",
+        "artist": "Christina Aguilera",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "David Guetta"
+          },
+          {
+            "text": "Christina Aguilera"
+          },
+          {
+            "text": "Mariah Carey"
+          },
+          {
+            "text": "Ed Sheeran"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "kIDWgqDBNXA"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop091",
+        "title": "Beautiful",
+        "artist": "Christina Aguilera",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Boom Boom Pow"
+          },
+          {
+            "text": "Beautiful"
+          },
+          {
+            "text": "Secrets"
+          },
+          {
+            "text": "Torn"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "eAfyFTzZDMM"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop092",
+        "title": "Fighter",
+        "artist": "Christina Aguilera",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Ed Sheeran"
+          },
+          {
+            "text": "Justin Timberlake"
+          },
+          {
+            "text": "Christina Aguilera"
+          },
+          {
+            "text": "Wham!"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "PstrAfoMKlc"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop093",
+        "title": "Dirrty",
+        "artist": "Christina Aguilera",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "True Colors"
+          },
+          {
+            "text": "Girls Like You"
+          },
+          {
+            "text": "Dirrty"
+          },
+          {
+            "text": "Send My Love"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "4Rg3sAb8Id8"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop094",
+        "title": "All I Want for Christmas Is You",
+        "artist": "Mariah Carey",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Bruno Mars"
+          },
+          {
+            "text": "Mariah Carey"
+          },
+          {
+            "text": "Madonna"
+          },
+          {
+            "text": "Aqua"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "aAkMkVFwAoo"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop095",
+        "title": "Fantasy",
+        "artist": "Mariah Carey",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "I Really Like You"
+          },
+          {
+            "text": "Barbie Girl"
+          },
+          {
+            "text": "Bye Bye Bye"
+          },
+          {
+            "text": "Fantasy"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "qq09UkPRdFY"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop096",
+        "title": "We Belong Together",
+        "artist": "Mariah Carey",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Amy Winehouse"
+          },
+          {
+            "text": "Jason Mraz"
+          },
+          {
+            "text": "Daniel Powter"
+          },
+          {
+            "text": "Mariah Carey"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "0habxsuXW4g"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop097",
+        "title": "Hero",
+        "artist": "Mariah Carey",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "a-ha"
+          },
+          {
+            "text": "Jason Mraz"
+          },
+          {
+            "text": "George Michael"
+          },
+          {
+            "text": "Mariah Carey"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "fDb0tKHcZhg"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop098",
+        "title": "My Heart Will Go On",
+        "artist": "Céline Dion",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Céline Dion"
+          },
+          {
+            "text": "Leona Lewis"
+          },
+          {
+            "text": "Michael Jackson"
+          },
+          {
+            "text": "Toto"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "CUmOFqQRkco"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop099",
+        "title": "Because You Loved Me",
+        "artist": "Céline Dion",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Greatest Love of All"
+          },
+          {
+            "text": "Because You Loved Me"
+          },
+          {
+            "text": "Don't Stop the Music"
+          },
+          {
+            "text": "Uptown Girl"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "fpl4if07ics"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop100",
+        "title": "The Power of Love",
+        "artist": "Céline Dion",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Christina Aguilera"
+          },
+          {
+            "text": "Adele"
+          },
+          {
+            "text": "Céline Dion"
+          },
+          {
+            "text": "Jason Mraz"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Y8HOfcYWZoo"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop101",
+        "title": "No Scrubs",
+        "artist": "TLC",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Bootylicious"
+          },
+          {
+            "text": "Girls Just Want to Have Fun"
+          },
+          {
+            "text": "No Scrubs"
+          },
+          {
+            "text": "Drunk in Love"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "FrLequ6dUdM"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop102",
+        "title": "Waterfalls",
+        "artist": "TLC",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Pitbull & Kesha"
+          },
+          {
+            "text": "TLC"
+          },
+          {
+            "text": "Black Eyed Peas"
+          },
+          {
+            "text": "Taylor Swift"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "8WEtxJ4-sh4"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop103",
+        "title": "Unpretty",
+        "artist": "TLC",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Waterloo"
+          },
+          {
+            "text": "Unpretty"
+          },
+          {
+            "text": "Someone Like You"
+          },
+          {
+            "text": "Love on Top"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "g2gy1Evb1Kg"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop104",
+        "title": "Say My Name",
+        "artist": "Destiny's Child",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Destiny's Child"
+          },
+          {
+            "text": "Elton John & Dua Lipa"
+          },
+          {
+            "text": "Pharrell Williams"
+          },
+          {
+            "text": "Enrique Iglesias"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "sQgd6MccwZc"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop105",
+        "title": "Survivor",
+        "artist": "Destiny's Child",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Photograph"
+          },
+          {
+            "text": "Bad Habits"
+          },
+          {
+            "text": "Rain on Me"
+          },
+          {
+            "text": "Survivor"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Wmc8bQoL-J0"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop106",
+        "title": "Bootylicious",
+        "artist": "Destiny's Child",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Wham!"
+          },
+          {
+            "text": "Bruno Mars"
+          },
+          {
+            "text": "Céline Dion"
+          },
+          {
+            "text": "Destiny's Child"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "IyYnnUcgeMc"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop107",
+        "title": "MMMBop",
+        "artist": "Hanson",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Thriller"
+          },
+          {
+            "text": "I Want It That Way"
+          },
+          {
+            "text": "MMMBop"
+          },
+          {
+            "text": "Just the Way You Are"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "NHozn0YXAeE"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop108",
+        "title": "Livin' la Vida Loca",
+        "artist": "Ricky Martin",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Ricky Martin"
+          },
+          {
+            "text": "Lady Gaga"
+          },
+          {
+            "text": "Cyndi Lauper"
+          },
+          {
+            "text": "Destiny's Child"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "p47fEXGabaY"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop109",
+        "title": "She Bangs",
+        "artist": "Ricky Martin",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "2 Become 1"
+          },
+          {
+            "text": "She Bangs"
+          },
+          {
+            "text": "Say My Name"
+          },
+          {
+            "text": "Work"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "5ihtX86JzmA"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop110",
+        "title": "Hero",
+        "artist": "Enrique Iglesias",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Leona Lewis"
+          },
+          {
+            "text": "Enrique Iglesias"
+          },
+          {
+            "text": "Destiny's Child"
+          },
+          {
+            "text": "Backstreet Boys"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "koJlIGDImiU"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop111",
+        "title": "Bailamos",
+        "artist": "Enrique Iglesias",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Kiss"
+          },
+          {
+            "text": "Bailamos"
+          },
+          {
+            "text": "No Tears Left to Cry"
+          },
+          {
+            "text": "Break My Soul"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "ixqOgtNERAQ"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop112",
+        "title": "Escape",
+        "artist": "Enrique Iglesias",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Aqua"
+          },
+          {
+            "text": "Destiny's Child"
+          },
+          {
+            "text": "Enrique Iglesias"
+          },
+          {
+            "text": "Madonna"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "9mQJaXwGPlg"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop113",
+        "title": "Crazy in Love",
+        "artist": "Beyoncé",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Tainted Love"
+          },
+          {
+            "text": "Easy"
+          },
+          {
+            "text": "Crazy in Love"
+          },
+          {
+            "text": "Into You"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "ViwtNLUqkMY"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop114",
+        "title": "Single Ladies",
+        "artist": "Beyoncé",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Snow Patrol"
+          },
+          {
+            "text": "Pharrell Williams"
+          },
+          {
+            "text": "Beyoncé"
+          },
+          {
+            "text": "Madonna"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "4m1EFMoRFvY"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop115",
+        "title": "Halo",
+        "artist": "Beyoncé",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Little Red Corvette"
+          },
+          {
+            "text": "Halo"
+          },
+          {
+            "text": "Tiny Dancer"
+          },
+          {
+            "text": "Easy On Me"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "bnVUHWCynig"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop116",
+        "title": "Irreplaceable",
+        "artist": "Beyoncé",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "*NSYNC"
+          },
+          {
+            "text": "Taylor Swift"
+          },
+          {
+            "text": "Beyoncé"
+          },
+          {
+            "text": "Stevie Wonder"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "2EwViQxSJJQ"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop117",
+        "title": "Run the World (Girls)",
+        "artist": "Beyoncé",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Tears Dry on Their Own"
+          },
+          {
+            "text": "Anti-Hero"
+          },
+          {
+            "text": "Run the World (Girls)"
+          },
+          {
+            "text": "Girls Like You"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "VBmMU_iwe6U"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop118",
+        "title": "Love on Top",
+        "artist": "Beyoncé",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Beyoncé"
+          },
+          {
+            "text": "Maroon 5"
+          },
+          {
+            "text": "Rick Astley"
+          },
+          {
+            "text": "Miley Cyrus"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Ob7vObnFUJc"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop119",
+        "title": "Drunk in Love",
+        "artist": "Beyoncé",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Viva La Vida"
+          },
+          {
+            "text": "Send My Love"
+          },
+          {
+            "text": "Drunk in Love"
+          },
+          {
+            "text": "Oops!... I Did It Again"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "p1JPKLa-Ofc"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop120",
+        "title": "CUFF IT",
+        "artist": "Beyoncé",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Beyoncé"
+          },
+          {
+            "text": "Backstreet Boys"
+          },
+          {
+            "text": "Taylor Swift"
+          },
+          {
+            "text": "Daft Punk"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "yrtWLyp5gLI"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop121",
+        "title": "Break My Soul",
+        "artist": "Beyoncé",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Faith"
+          },
+          {
+            "text": "Smooth Criminal"
+          },
+          {
+            "text": "Break My Soul"
+          },
+          {
+            "text": "Midnight Sky"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "yjki-9Pthh0"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop122",
+        "title": "Texas Hold 'Em",
+        "artist": "Beyoncé",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Enrique Iglesias"
+          },
+          {
+            "text": "Sia"
+          },
+          {
+            "text": "Beyoncé"
+          },
+          {
+            "text": "Daft Punk"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "jCOX8dT9q8M"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop123",
+        "title": "Umbrella",
+        "artist": "Rihanna",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Umbrella"
+          },
+          {
+            "text": "My Heart Will Go On"
+          },
+          {
+            "text": "I Kissed a Girl"
+          },
+          {
+            "text": "You Belong with Me"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "5ApuGPBPXMs"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop124",
+        "title": "Don't Stop the Music",
+        "artist": "Rihanna",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Mariah Carey"
+          },
+          {
+            "text": "Rihanna"
+          },
+          {
+            "text": "Rick Astley"
+          },
+          {
+            "text": "Coldplay"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "C75J03JXz24"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop125",
+        "title": "We Found Love",
+        "artist": "Rihanna",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Greatest Love of All"
+          },
+          {
+            "text": "No Tears Left to Cry"
+          },
+          {
+            "text": "We Found Love"
+          },
+          {
+            "text": "Bye Bye Bye"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "tg00YEETFzg"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop126",
+        "title": "Diamonds",
+        "artist": "Rihanna",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Destiny's Child"
+          },
+          {
+            "text": "Rihanna"
+          },
+          {
+            "text": "Christina Aguilera"
+          },
+          {
+            "text": "Eurythmics"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "kOGBIbqXwYE"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop127",
+        "title": "Only Girl (In the World)",
+        "artist": "Rihanna",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "I Want It That Way"
+          },
+          {
+            "text": "Only Girl (In the World)"
+          },
+          {
+            "text": "Genie in a Bottle"
+          },
+          {
+            "text": "Payphone"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Xv9023cub0Y"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop128",
+        "title": "S&M",
+        "artist": "Rihanna",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Toto"
+          },
+          {
+            "text": "Lionel Richie"
+          },
+          {
+            "text": "Robin Thicke"
+          },
+          {
+            "text": "Rihanna"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "KdS6HFQ_LUc"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop129",
+        "title": "Rude Boy",
+        "artist": "Rihanna",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Rude Boy"
+          },
+          {
+            "text": "Billie Jean"
+          },
+          {
+            "text": "Signed, Sealed, Delivered"
+          },
+          {
+            "text": "Purple Rain"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "bqUsUhz41jY"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop130",
+        "title": "Pon de Replay",
+        "artist": "Rihanna",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "ABBA"
+          },
+          {
+            "text": "Rihanna"
+          },
+          {
+            "text": "Eurythmics"
+          },
+          {
+            "text": "Carly Rae Jepsen"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "PQZrLL0CRFg"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop131",
+        "title": "Disturbia",
+        "artist": "Rihanna",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Disturbia"
+          },
+          {
+            "text": "Kiss"
+          },
+          {
+            "text": "Believe"
+          },
+          {
+            "text": "Uptown Funk"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "E1mU6h4Xdxc"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop132",
+        "title": "Stay",
+        "artist": "Rihanna",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Bruno Mars"
+          },
+          {
+            "text": "Madonna"
+          },
+          {
+            "text": "OneRepublic"
+          },
+          {
+            "text": "Rihanna"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "2aLO6Ecof4s"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop133",
+        "title": "Work",
+        "artist": "Rihanna",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Paradise"
+          },
+          {
+            "text": "Mamma Mia"
+          },
+          {
+            "text": "Work"
+          },
+          {
+            "text": "Lover"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "puxjq3p-fU0"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop134",
+        "title": "Needed Me",
+        "artist": "Rihanna",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Stevie Wonder"
+          },
+          {
+            "text": "Culture Club"
+          },
+          {
+            "text": "George Michael"
+          },
+          {
+            "text": "Rihanna"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "gOtgSJrmHhk"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop135",
+        "title": "Love on the Brain",
+        "artist": "Rihanna",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Love on the Brain"
+          },
+          {
+            "text": "Viva La Vida"
+          },
+          {
+            "text": "Love Yourself"
+          },
+          {
+            "text": "Bootylicious"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "QMP-o8WXSPM"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop136",
+        "title": "Bitch Better Have My Money",
+        "artist": "Rihanna",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Rihanna"
+          },
+          {
+            "text": "Coldplay"
+          },
+          {
+            "text": "Lady Gaga & Beyoncé"
+          },
+          {
+            "text": "David Guetta"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "ukW82Ico4U0"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop137",
+        "title": "Poker Face",
+        "artist": "Lady Gaga",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Disturbia"
+          },
+          {
+            "text": "Treasure"
+          },
+          {
+            "text": "Into You"
+          },
+          {
+            "text": "Poker Face"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "bESGLojNYSo"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop138",
+        "title": "Bad Romance",
+        "artist": "Lady Gaga",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Ed Sheeran"
+          },
+          {
+            "text": "Lionel Richie"
+          },
+          {
+            "text": "Lady Gaga"
+          },
+          {
+            "text": "Mariah Carey"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "qrO4YZeyl0I"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop139",
+        "title": "Just Dance",
+        "artist": "Lady Gaga",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Billie Jean"
+          },
+          {
+            "text": "Just Dance"
+          },
+          {
+            "text": "2 Become 1"
+          },
+          {
+            "text": "Look What You Made Me Do"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "ACNwMzZejQQ"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop140",
+        "title": "Paparazzi",
+        "artist": "Lady Gaga",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Lady Gaga"
+          },
+          {
+            "text": "Justin Timberlake"
+          },
+          {
+            "text": "Mariah Carey"
+          },
+          {
+            "text": "Lionel Richie"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "28jp-30w8Lg"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop141",
+        "title": "Telephone",
+        "artist": "Lady Gaga & Beyoncé",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Born This Way"
+          },
+          {
+            "text": "Telephone"
+          },
+          {
+            "text": "Secrets"
+          },
+          {
+            "text": "Break My Soul"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Q6ygh2dkjZw"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop142",
+        "title": "Born This Way",
+        "artist": "Lady Gaga",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "OneRepublic"
+          },
+          {
+            "text": "Eiffel 65"
+          },
+          {
+            "text": "Hanson"
+          },
+          {
+            "text": "Lady Gaga"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "fn8JP4rUP2I"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop143",
+        "title": "Alejandro",
+        "artist": "Lady Gaga",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "My Humps"
+          },
+          {
+            "text": "Alejandro"
+          },
+          {
+            "text": "Chantaje"
+          },
+          {
+            "text": "Royals"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "DVEoBIZm0V8"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop144",
+        "title": "Applause",
+        "artist": "Lady Gaga",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Lady Gaga"
+          },
+          {
+            "text": "James Blunt"
+          },
+          {
+            "text": "Katrina and the Waves"
+          },
+          {
+            "text": "Spice Girls"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "wYx18ngL_Ss"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop145",
+        "title": "Shallow",
+        "artist": "Lady Gaga",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Valerie"
+          },
+          {
+            "text": "Ghost"
+          },
+          {
+            "text": "Shallow"
+          },
+          {
+            "text": "Just the Way You Are"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "bo_efYhYU2A"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop146",
+        "title": "Rain on Me",
+        "artist": "Lady Gaga & Ariana Grande",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Daft Punk"
+          },
+          {
+            "text": "Pet Shop Boys"
+          },
+          {
+            "text": "Lady Gaga & Ariana Grande"
+          },
+          {
+            "text": "Eurythmics"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "DXnS8mqUDyQ"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop147",
+        "title": "Hips Don't Lie",
+        "artist": "Shakira",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Cold Heart"
+          },
+          {
+            "text": "Rocket Man"
+          },
+          {
+            "text": "Greatest Love of All"
+          },
+          {
+            "text": "Hips Don't Lie"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
         "source": {
           "type": "youtube",
           "id": "DUT5rEU6pqM"
@@ -15308,55 +35220,292 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "start": 15
       },
       {
-        "id": "pop033",
-        "title": "Gangnam Style",
-        "artist": "PSY",
-        "ask": "title",
+        "id": "pop148",
+        "title": "Whenever, Wherever",
+        "artist": "Shakira",
+        "ask": "artist",
         "choices": [
           {
-            "text": "Hangover"
+            "text": "Lady Gaga & Bruno Mars"
           },
           {
-            "text": "Gangnam Style"
+            "text": "David Guetta"
           },
           {
-            "text": "Gentleman"
+            "text": "Shakira"
           },
           {
-            "text": "Daddy"
+            "text": "The Police"
           }
         ],
         "correct": [
-          1
+          2
         ],
-        "seconds": 20,
+        "seconds": 15,
         "source": {
           "type": "youtube",
-          "id": "4pJx72N-x6k"
+          "id": "weRHyjj34ZE"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop149",
+        "title": "Waka Waka",
+        "artist": "Shakira",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Waka Waka"
+          },
+          {
+            "text": "Take a Chance on Me"
+          },
+          {
+            "text": "Hips Don't Lie"
+          },
+          {
+            "text": "We Found Love"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "pRpeEdMmmQ0"
         },
         "start": 15
       },
       {
-        "id": "pop034",
+        "id": "pop150",
+        "title": "She Wolf",
+        "artist": "Shakira",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Shakira"
+          },
+          {
+            "text": "a-ha"
+          },
+          {
+            "text": "Natalie Imbruglia"
+          },
+          {
+            "text": "Lady Gaga & Bruno Mars"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "booKP974B0k"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop151",
+        "title": "Loca",
+        "artist": "Shakira",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Loca"
+          },
+          {
+            "text": "Flowers"
+          },
+          {
+            "text": "Everybody (Backstreet's Back)"
+          },
+          {
+            "text": "Superstition"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "KewfYKJy8YU"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop152",
+        "title": "Chantaje",
+        "artist": "Shakira",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Shakira"
+          },
+          {
+            "text": "Silk Sonic"
+          },
+          {
+            "text": "*NSYNC"
+          },
+          {
+            "text": "Eurythmics"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "6Mgqbai3fKo"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop153",
+        "title": "SexyBack",
+        "artist": "Justin Timberlake",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Toxic"
+          },
+          {
+            "text": "Hips Don't Lie"
+          },
+          {
+            "text": "SexyBack"
+          },
+          {
+            "text": "Walking on Sunshine"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "3gOHvDP_vCs"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop154",
+        "title": "Cry Me a River",
+        "artist": "Justin Timberlake",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Justin Timberlake"
+          },
+          {
+            "text": "Mariah Carey"
+          },
+          {
+            "text": "Lady Gaga & Bruno Mars"
+          },
+          {
+            "text": "TLC"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "DksSPZTZES0"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop155",
+        "title": "Rock Your Body",
+        "artist": "Justin Timberlake",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Fantasy"
+          },
+          {
+            "text": "Waterloo"
+          },
+          {
+            "text": "Girls Just Want to Have Fun"
+          },
+          {
+            "text": "Rock Your Body"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "TSVHoHyErBQ"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop156",
+        "title": "Mirrors",
+        "artist": "Justin Timberlake",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "James Blunt"
+          },
+          {
+            "text": "OneRepublic"
+          },
+          {
+            "text": "Justin Timberlake"
+          },
+          {
+            "text": "Daniel Powter"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "uuZE_IRwLNI"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop157",
         "title": "Can't Stop the Feeling!",
         "artist": "Justin Timberlake",
         "ask": "title",
         "choices": [
           {
+            "text": "Give Me Everything"
+          },
+          {
+            "text": "Bad Romance"
+          },
+          {
             "text": "Can't Stop the Feeling!"
           },
           {
-            "text": "Rock Your Body"
-          },
-          {
-            "text": "Mirrors"
-          },
-          {
-            "text": "SexyBack"
+            "text": "Hotel Room Service"
           }
         ],
         "correct": [
-          0
+          2
         ],
         "seconds": 15,
         "source": {
@@ -15366,77 +35515,845 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "start": 15
       },
       {
-        "id": "pop035",
-        "title": "Sorry",
-        "artist": "Justin Bieber",
+        "id": "pop158",
+        "title": "I Kissed a Girl",
+        "artist": "Katy Perry",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Maroon 5"
+          },
+          {
+            "text": "OneRepublic"
+          },
+          {
+            "text": "Katy Perry"
+          },
+          {
+            "text": "Adele"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "tAp9BKosZXs"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop159",
+        "title": "Hot n Cold",
+        "artist": "Katy Perry",
         "ask": "title",
         "choices": [
           {
-            "text": "Sorry"
+            "text": "Hot n Cold"
           },
           {
-            "text": "What Do You Mean?"
+            "text": "Secrets"
           },
           {
             "text": "Baby"
           },
           {
-            "text": "Love Yourself"
+            "text": "Payphone"
           }
         ],
         "correct": [
           0
         ],
-        "seconds": 10,
+        "seconds": 15,
         "source": {
           "type": "youtube",
-          "id": "fRh_vgS2dFE"
+          "id": "kTHNpusq654"
         },
         "start": 15
       },
       {
-        "id": "pop036",
-        "title": "Flowers",
-        "artist": "Miley Cyrus",
+        "id": "pop160",
+        "title": "California Gurls",
+        "artist": "Katy Perry",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Culture Club"
+          },
+          {
+            "text": "Katy Perry"
+          },
+          {
+            "text": "Lorde"
+          },
+          {
+            "text": "George Michael"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "F57P9C4SAW4"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop161",
+        "title": "Teenage Dream",
+        "artist": "Katy Perry",
         "ask": "title",
         "choices": [
           {
-            "text": "Wrecking Ball"
+            "text": "Galway Girl"
           },
           {
-            "text": "Party in the U.S.A."
+            "text": "Skyfall"
           },
           {
-            "text": "Midnight Sky"
+            "text": "Teenage Dream"
           },
           {
-            "text": "Flowers"
+            "text": "We Can't Stop"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "98WtmW-lfeE"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop162",
+        "title": "Firework",
+        "artist": "Katy Perry",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Jason Mraz"
+          },
+          {
+            "text": "Mariah Carey"
+          },
+          {
+            "text": "Katy Perry"
+          },
+          {
+            "text": "Spice Girls"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "QGJuMBdaqIw"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop163",
+        "title": "Last Friday Night",
+        "artist": "Katy Perry",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "I'm Yours"
+          },
+          {
+            "text": "She Will Be Loved"
+          },
+          {
+            "text": "Last Friday Night"
+          },
+          {
+            "text": "Umbrella"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "KlyXNRrsk4A"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop164",
+        "title": "E.T.",
+        "artist": "Katy Perry",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Stevie Wonder"
+          },
+          {
+            "text": "Katy Perry"
+          },
+          {
+            "text": "Toto"
+          },
+          {
+            "text": "Elton John"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "18oYGsmUprM"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop165",
+        "title": "Roar",
+        "artist": "Katy Perry",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Roar"
+          },
+          {
+            "text": "She Will Be Loved"
+          },
+          {
+            "text": "Irreplaceable"
+          },
+          {
+            "text": "Finesse"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "zoJAcgmOS4Q"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop166",
+        "title": "Dark Horse",
+        "artist": "Katy Perry",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Miley Cyrus"
+          },
+          {
+            "text": "Katy Perry"
+          },
+          {
+            "text": "Cher"
+          },
+          {
+            "text": "Jason Mraz"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "0KSOMA3QBU0"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop167",
+        "title": "Chained to the Rhythm",
+        "artist": "Katy Perry",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Chained to the Rhythm"
+          },
+          {
+            "text": "Never Gonna Give You Up"
+          },
+          {
+            "text": "Into You"
+          },
+          {
+            "text": "Without You"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Um7pMggPnug"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop168",
+        "title": "Complicated",
+        "artist": "Avril Lavigne",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Natalie Imbruglia"
+          },
+          {
+            "text": "Jason Mraz"
+          },
+          {
+            "text": "Avril Lavigne"
+          },
+          {
+            "text": "Culture Club"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "5NPBIwQyPWE"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop169",
+        "title": "Sk8er Boi",
+        "artist": "Avril Lavigne",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Girls Like You"
+          },
+          {
+            "text": "Shake It Off"
+          },
+          {
+            "text": "Sk8er Boi"
+          },
+          {
+            "text": "Pump It"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "UYocLBXr7hQ"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop170",
+        "title": "Girlfriend",
+        "artist": "Avril Lavigne",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "George Michael"
+          },
+          {
+            "text": "Ricky Martin"
+          },
+          {
+            "text": "The Police"
+          },
+          {
+            "text": "Avril Lavigne"
           }
         ],
         "correct": [
           3
         ],
-        "seconds": 18,
+        "seconds": 15,
         "source": {
           "type": "youtube",
-          "id": "SWpAYbgHmTo"
+          "id": "Bg59q4puhmg"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop171",
+        "title": "I'm With You",
+        "artist": "Avril Lavigne",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "I'm With You"
+          },
+          {
+            "text": "Everybody (Backstreet's Back)"
+          },
+          {
+            "text": "Hot n Cold"
+          },
+          {
+            "text": "No Scrubs"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "_qHWIvq_WR4"
         },
         "start": 15
       },
       {
-        "id": "pop037",
-        "title": "Hung Up",
-        "artist": "Madonna",
+        "id": "pop172",
+        "title": "My Happy Ending",
+        "artist": "Avril Lavigne",
         "ask": "artist",
         "choices": [
           {
-            "text": "Madonna"
+            "text": "Céline Dion"
           },
           {
-            "text": "Janet Jackson"
+            "text": "Mariah Carey"
           },
           {
-            "text": "Kylie Minogue"
+            "text": "Avril Lavigne"
+          },
+          {
+            "text": "Snow Patrol"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "APe922QQTN0"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop173",
+        "title": "Rehab",
+        "artist": "Amy Winehouse",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Rehab"
+          },
+          {
+            "text": "Your Love Is My Drug"
+          },
+          {
+            "text": "I Knew You Were Trouble"
+          },
+          {
+            "text": "Bad Habits"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "KUmZp8pR1uc"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop174",
+        "title": "Back to Black",
+        "artist": "Amy Winehouse",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Black Eyed Peas"
+          },
+          {
+            "text": "Rihanna"
+          },
+          {
+            "text": "Adele"
+          },
+          {
+            "text": "Amy Winehouse"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "TJAfLE39ZZ8"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop175",
+        "title": "Valerie",
+        "artist": "Amy Winehouse",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Single Ladies"
+          },
+          {
+            "text": "Papa Don't Preach"
+          },
+          {
+            "text": "Like a Virgin"
+          },
+          {
+            "text": "Valerie"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "bixuI_GV5I0"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop176",
+        "title": "You Know I'm No Good",
+        "artist": "Amy Winehouse",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Culture Club"
+          },
+          {
+            "text": "Amy Winehouse"
+          },
+          {
+            "text": "Lady Gaga & Bruno Mars"
+          },
+          {
+            "text": "David Guetta & Sia"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "b-I2s5zRbHg"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop177",
+        "title": "Tears Dry on Their Own",
+        "artist": "Amy Winehouse",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Mirrors"
+          },
+          {
+            "text": "Little Red Corvette"
+          },
+          {
+            "text": "Tears Dry on Their Own"
+          },
+          {
+            "text": "Paparazzi"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "ojdbDYahiCQ"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop178",
+        "title": "I Gotta Feeling",
+        "artist": "Black Eyed Peas",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Snow Patrol"
+          },
+          {
+            "text": "Lorde"
+          },
+          {
+            "text": "Black Eyed Peas"
+          },
+          {
+            "text": "Britney Spears"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "uSD4vsh1zDA"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop179",
+        "title": "Where Is the Love?",
+        "artist": "Black Eyed Peas",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "I Kissed a Girl"
+          },
+          {
+            "text": "We Found Love"
+          },
+          {
+            "text": "Where Is the Love?"
+          },
+          {
+            "text": "Never Gonna Give You Up"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "WpYeekQkAdc"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop180",
+        "title": "Boom Boom Pow",
+        "artist": "Black Eyed Peas",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Enrique Iglesias"
+          },
+          {
+            "text": "Elton John & Dua Lipa"
+          },
+          {
+            "text": "Sia"
+          },
+          {
+            "text": "Black Eyed Peas"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "4m48GqaOz90"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop181",
+        "title": "Pump It",
+        "artist": "Black Eyed Peas",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Look What You Made Me Do"
+          },
+          {
+            "text": "Set Fire to the Rain"
+          },
+          {
+            "text": "Womanizer"
+          },
+          {
+            "text": "Pump It"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "ZaI2IlHwmgQ"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop182",
+        "title": "My Humps",
+        "artist": "Black Eyed Peas",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Commodores"
+          },
+          {
+            "text": "Toto"
+          },
+          {
+            "text": "Aqua"
+          },
+          {
+            "text": "Black Eyed Peas"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "iEe_eraFWWs"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop183",
+        "title": "Party in the U.S.A.",
+        "artist": "Miley Cyrus",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Party in the U.S.A."
+          },
+          {
+            "text": "Eyes Closed"
+          },
+          {
+            "text": "Time After Time"
+          },
+          {
+            "text": "Poker Face"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "M11SvDtPBhA"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop184",
+        "title": "Wrecking Ball",
+        "artist": "Miley Cyrus",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Kesha"
+          },
+          {
+            "text": "Céline Dion"
+          },
+          {
+            "text": "Katy Perry"
+          },
+          {
+            "text": "Miley Cyrus"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "My2FRPA3Gf8"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop185",
+        "title": "We Can't Stop",
+        "artist": "Miley Cyrus",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "We Can't Stop"
+          },
+          {
+            "text": "Without You"
+          },
+          {
+            "text": "Bleeding Love"
+          },
+          {
+            "text": "Moves Like Jagger"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "LrUvu1mlWco"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop186",
+        "title": "Flowers",
+        "artist": "Miley Cyrus",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Miley Cyrus"
+          },
+          {
+            "text": "Coldplay"
+          },
+          {
+            "text": "OneRepublic"
           },
           {
             "text": "Cher"
@@ -15448,271 +36365,3373 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "seconds": 15,
         "source": {
           "type": "youtube",
-          "id": "EDwb9jOVRtU"
+          "id": "G7KNmW9a75Y"
         },
         "start": 15,
         "kind": "l’artiste"
       },
       {
-        "id": "pop038",
-        "title": "Love Me Like You Do",
-        "artist": "Ellie Goulding",
+        "id": "pop187",
+        "title": "Malibu",
+        "artist": "Miley Cyrus",
         "ask": "title",
         "choices": [
           {
-            "text": "Love Me Like You Do"
+            "text": "Waka Waka"
           },
           {
-            "text": "Burn"
+            "text": "Adventure of a Lifetime"
           },
           {
-            "text": "Lights"
+            "text": "She Wolf"
           },
           {
-            "text": "Starry Eyed"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 12,
-        "source": {
-          "type": "youtube",
-          "id": "725WlG1idPc"
-        },
-        "start": 15
-      },
-      {
-        "id": "pop039",
-        "title": "Someone You Loved",
-        "artist": "Lewis Capaldi",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Before You Go"
-          },
-          {
-            "text": "Bruises"
-          },
-          {
-            "text": "Hold Me While You Wait"
-          },
-          {
-            "text": "Someone You Loved"
+            "text": "Malibu"
           }
         ],
         "correct": [
           3
         ],
-        "seconds": 20,
-        "source": {
-          "type": "youtube",
-          "id": "xrcMgO2fgpA"
-        },
-        "start": 15
-      },
-      {
-        "id": "pop040",
-        "title": "Stay with Me",
-        "artist": "Sam Smith",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Stay with Me"
-          },
-          {
-            "text": "Too Good at Goodbyes"
-          },
-          {
-            "text": "Lay Me Down"
-          },
-          {
-            "text": "I'm Not the Only One"
-          }
-        ],
-        "correct": [
-          0
-        ],
         "seconds": 15,
         "source": {
           "type": "youtube",
-          "id": "pB-5XG-DbAA"
+          "id": "8j9zMok6two"
         },
         "start": 15
       },
       {
-        "id": "pop041",
-        "title": "Believe",
-        "artist": "Cher",
-        "ask": "title",
+        "id": "pop188",
+        "title": "Midnight Sky",
+        "artist": "Miley Cyrus",
+        "ask": "artist",
         "choices": [
           {
-            "text": "Strong Enough"
+            "text": "Rick Astley"
           },
           {
-            "text": "If I Could Turn Back Time"
+            "text": "Rihanna"
           },
           {
-            "text": "Dov'è l'amore"
+            "text": "Miley Cyrus"
           },
           {
-            "text": "Believe"
-          }
-        ],
-        "correct": [
-          3
-        ],
-        "seconds": 20,
-        "source": {
-          "type": "youtube",
-          "id": "nZXRV4MezEw"
-        },
-        "start": 15
-      },
-      {
-        "id": "pop042",
-        "title": "Cheap Thrills",
-        "artist": "Sia",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Cheap Thrills"
-          },
-          {
-            "text": "Elastic Heart"
-          },
-          {
-            "text": "Chandelier"
-          },
-          {
-            "text": "The Greatest"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 18,
-        "source": {
-          "type": "youtube",
-          "id": "nEIHHydwec8"
-        },
-        "start": 15
-      },
-      {
-        "id": "pop043",
-        "title": "Wake Me Up",
-        "artist": "Avicii",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Wake Me Up"
-          },
-          {
-            "text": "Hey Brother"
-          },
-          {
-            "text": "The Nights"
-          },
-          {
-            "text": "Levels"
-          }
-        ],
-        "correct": [
-          0
-        ],
-        "seconds": 15,
-        "source": {
-          "type": "youtube",
-          "id": "IcrbM1l_BoI"
-        },
-        "start": 15
-      },
-      {
-        "id": "pop044",
-        "title": "Counting Stars",
-        "artist": "OneRepublic",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Apologize"
-          },
-          {
-            "text": "Counting Stars"
-          },
-          {
-            "text": "Good Life"
-          },
-          {
-            "text": "I Lived"
-          }
-        ],
-        "correct": [
-          1
-        ],
-        "seconds": 12,
-        "source": {
-          "type": "youtube",
-          "id": "hT_nvWreIhg"
-        },
-        "start": 15
-      },
-      {
-        "id": "pop045",
-        "title": "Single Ladies",
-        "artist": "Beyoncé",
-        "ask": "title",
-        "choices": [
-          {
-            "text": "Crazy in Love"
-          },
-          {
-            "text": "Irreplaceable"
-          },
-          {
-            "text": "Single Ladies"
-          },
-          {
-            "text": "Halo"
+            "text": "Cher"
           }
         ],
         "correct": [
           2
         ],
-        "seconds": 20,
+        "seconds": 15,
         "source": {
           "type": "youtube",
-          "id": "4m1EFMoRFvY"
+          "id": "aS1no1myeTM"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop189",
+        "title": "Tik Tok",
+        "artist": "Kesha",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Tik Tok"
+          },
+          {
+            "text": "Born This Way"
+          },
+          {
+            "text": "Lavender Haze"
+          },
+          {
+            "text": "No Tears Left to Cry"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "iP6XpLQM2Cs"
         },
         "start": 15
       },
       {
-        "id": "pop046",
-        "title": "Locked Out of Heaven",
-        "artist": "Bruno Mars",
+        "id": "pop190",
+        "title": "Your Love Is My Drug",
+        "artist": "Kesha",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "The Police"
+          },
+          {
+            "text": "Billy Joel"
+          },
+          {
+            "text": "Kesha"
+          },
+          {
+            "text": "Céline Dion"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "QR_qa3Ohwls"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop191",
+        "title": "Timber",
+        "artist": "Pitbull & Kesha",
         "ask": "title",
         "choices": [
           {
-            "text": "Just the Way You Are"
+            "text": "Bad Romance"
           },
           {
-            "text": "Locked Out of Heaven"
+            "text": "Sweet Dreams"
           },
           {
-            "text": "Treasure"
+            "text": "Teenage Dream"
           },
           {
-            "text": "Grenade"
+            "text": "Timber"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "hHUbLv4ThOo"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop192",
+        "title": "Give Me Everything",
+        "artist": "Pitbull",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Eurythmics"
+          },
+          {
+            "text": "Taylor Swift"
+          },
+          {
+            "text": "Pitbull"
+          },
+          {
+            "text": "Kelly Clarkson"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "VLGbfEf7o7c"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop193",
+        "title": "Fireball",
+        "artist": "Pitbull",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Stay"
+          },
+          {
+            "text": "Fireball"
+          },
+          {
+            "text": "Mamma Mia"
+          },
+          {
+            "text": "Cry Me a River"
           }
         ],
         "correct": [
           1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "HMqgVXSvwGo"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop194",
+        "title": "Hotel Room Service",
+        "artist": "Pitbull",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Britney Spears"
+          },
+          {
+            "text": "Rick Astley"
+          },
+          {
+            "text": "Justin Timberlake"
+          },
+          {
+            "text": "Pitbull"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "2up_Eq6r6Ko"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop195",
+        "title": "Clocks",
+        "artist": "Coldplay",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Treasure"
+          },
+          {
+            "text": "Tainted Love"
+          },
+          {
+            "text": "Clocks"
+          },
+          {
+            "text": "Tears Dry on Their Own"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "d020hcWA_Wg"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop196",
+        "title": "Viva La Vida",
+        "artist": "Coldplay",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Coldplay"
+          },
+          {
+            "text": "OneRepublic"
+          },
+          {
+            "text": "Backstreet Boys"
+          },
+          {
+            "text": "Pharrell Williams"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "dvgZkm1xWPE"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop197",
+        "title": "Yellow",
+        "artist": "Coldplay",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Loca"
+          },
+          {
+            "text": "Shallow"
+          },
+          {
+            "text": "Papa Don't Preach"
+          },
+          {
+            "text": "Yellow"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "yKNxeF4KMsY"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop198",
+        "title": "The Scientist",
+        "artist": "Coldplay",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Coldplay"
+          },
+          {
+            "text": "Destiny's Child"
+          },
+          {
+            "text": "Spice Girls"
+          },
+          {
+            "text": "Rick Astley"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "RB-RcX5DS5A"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop199",
+        "title": "Fix You",
+        "artist": "Coldplay",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Last Friday Night"
+          },
+          {
+            "text": "Fix You"
+          },
+          {
+            "text": "Bad Day"
+          },
+          {
+            "text": "Give Me Everything"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "k4V3Mo61fJM"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop200",
+        "title": "Paradise",
+        "artist": "Coldplay",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Black Eyed Peas"
+          },
+          {
+            "text": "Michael Jackson"
+          },
+          {
+            "text": "Coldplay"
+          },
+          {
+            "text": "Adele"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "J6ZWlDks0nQ"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop201",
+        "title": "A Sky Full of Stars",
+        "artist": "Coldplay",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "A Sky Full of Stars"
+          },
+          {
+            "text": "Lavender Haze"
+          },
+          {
+            "text": "Frozen"
+          },
+          {
+            "text": "Apologize"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "zp7NtW_hKJI"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop202",
+        "title": "Adventure of a Lifetime",
+        "artist": "Coldplay",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Pitbull"
+          },
+          {
+            "text": "Coldplay"
+          },
+          {
+            "text": "Justin Bieber"
+          },
+          {
+            "text": "Soft Cell"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "QtXby3twMmI"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop203",
+        "title": "Hymn for the Weekend",
+        "artist": "Coldplay",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Dark Horse"
+          },
+          {
+            "text": "Hymn for the Weekend"
+          },
+          {
+            "text": "Peaches"
+          },
+          {
+            "text": "Unstoppable"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "YykjpeuMNEk"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop204",
+        "title": "Chasing Cars",
+        "artist": "Snow Patrol",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Snow Patrol"
+          },
+          {
+            "text": "Rick Astley"
+          },
+          {
+            "text": "Ricky Martin"
+          },
+          {
+            "text": "Lady Gaga & Bruno Mars"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "GemKqzILV4w"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop205",
+        "title": "Since U Been Gone",
+        "artist": "Kelly Clarkson",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Break My Soul"
+          },
+          {
+            "text": "We Can't Stop"
+          },
+          {
+            "text": "Since U Been Gone"
+          },
+          {
+            "text": "Bitch Better Have My Money"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "R7UrFYvl5TE"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop206",
+        "title": "Stronger",
+        "artist": "Kelly Clarkson",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Coldplay"
+          },
+          {
+            "text": "Pharrell Williams"
+          },
+          {
+            "text": "Cyndi Lauper"
+          },
+          {
+            "text": "Kelly Clarkson"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Xn676-fLq7I"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop207",
+        "title": "Because of You",
+        "artist": "Kelly Clarkson",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Get the Party Started"
+          },
+          {
+            "text": "Because of You"
+          },
+          {
+            "text": "Tainted Love"
+          },
+          {
+            "text": "Blue (Da Ba Dee)"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Ra-Om7UMSJc"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop208",
+        "title": "So What",
+        "artist": "P!nk",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Carly Rae Jepsen"
+          },
+          {
+            "text": "Bruno Mars"
+          },
+          {
+            "text": "Prince"
+          },
+          {
+            "text": "P!nk"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "FJfFZqTlWrQ"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop209",
+        "title": "Just Give Me a Reason",
+        "artist": "P!nk",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Hymn for the Weekend"
+          },
+          {
+            "text": "Just Give Me a Reason"
+          },
+          {
+            "text": "Since U Been Gone"
+          },
+          {
+            "text": "Papa Don't Preach"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "OpQFFLBMEPI"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop210",
+        "title": "Raise Your Glass",
+        "artist": "P!nk",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "P!nk"
+          },
+          {
+            "text": "OneRepublic"
+          },
+          {
+            "text": "Stevie Wonder"
+          },
+          {
+            "text": "David Guetta"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "XjVNlG5cZyQ"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop211",
+        "title": "Get the Party Started",
+        "artist": "P!nk",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Dark Horse"
+          },
+          {
+            "text": "Dancing Queen"
+          },
+          {
+            "text": "Get the Party Started"
+          },
+          {
+            "text": "Born This Way"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "mW1dbiD_zDk"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop212",
+        "title": "Try",
+        "artist": "P!nk",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Ariana Grande"
+          },
+          {
+            "text": "Mariah Carey"
+          },
+          {
+            "text": "Pharrell Williams"
+          },
+          {
+            "text": "P!nk"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "yTCDVfMz15M"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop213",
+        "title": "Bleeding Love",
+        "artist": "Leona Lewis",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "How Will I Know"
+          },
+          {
+            "text": "Bailamos"
+          },
+          {
+            "text": "Bleeding Love"
+          },
+          {
+            "text": "Moves Like Jagger"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Vzo-EL_62fQ"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop214",
+        "title": "Mercy",
+        "artist": "Duffy",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Duffy"
+          },
+          {
+            "text": "Beyoncé"
+          },
+          {
+            "text": "*NSYNC"
+          },
+          {
+            "text": "Ed Sheeran"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "y7ZEVA5dy-Y"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop215",
+        "title": "Bad Day",
+        "artist": "Daniel Powter",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Greatest Love of All"
+          },
+          {
+            "text": "Sk8er Boi"
+          },
+          {
+            "text": "Bad Day"
+          },
+          {
+            "text": "Because You Loved Me"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "gH476CxJxfg"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop216",
+        "title": "You're Beautiful",
+        "artist": "James Blunt",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "a-ha"
+          },
+          {
+            "text": "Britney Spears"
+          },
+          {
+            "text": "Toto"
+          },
+          {
+            "text": "James Blunt"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "oofSnsGkops"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop217",
+        "title": "1973",
+        "artist": "James Blunt",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Everybody (Backstreet's Back)"
+          },
+          {
+            "text": "1973"
+          },
+          {
+            "text": "Counting Stars"
+          },
+          {
+            "text": "Lavender Haze"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "uWeqeQkjLto"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop218",
+        "title": "I'm Yours",
+        "artist": "Jason Mraz",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Hanson"
+          },
+          {
+            "text": "Jason Mraz"
+          },
+          {
+            "text": "New Order"
+          },
+          {
+            "text": "Maroon 5"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "EkHTsc9PU2A"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop219",
+        "title": "Apologize",
+        "artist": "OneRepublic",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Whenever, Wherever"
+          },
+          {
+            "text": "Photograph"
+          },
+          {
+            "text": "Levels"
+          },
+          {
+            "text": "Apologize"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "fm0T7_SGee4"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop220",
+        "title": "Counting Stars",
+        "artist": "OneRepublic",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Snow Patrol"
+          },
+          {
+            "text": "James Blunt"
+          },
+          {
+            "text": "OneRepublic"
+          },
+          {
+            "text": "Billy Joel"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "l6XRz-P1buM"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop221",
+        "title": "Secrets",
+        "artist": "OneRepublic",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Beautiful"
+          },
+          {
+            "text": "Everybody (Backstreet's Back)"
+          },
+          {
+            "text": "Secrets"
+          },
+          {
+            "text": "I'm Still Standing"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "qHm9MG9xw1o"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop222",
+        "title": "Moves Like Jagger",
+        "artist": "Maroon 5",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Lady Gaga & Ariana Grande"
+          },
+          {
+            "text": "Beyoncé"
+          },
+          {
+            "text": "Cyndi Lauper"
+          },
+          {
+            "text": "Maroon 5"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "suRsxpoAc5w"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop223",
+        "title": "Sugar",
+        "artist": "Maroon 5",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Bad"
+          },
+          {
+            "text": "Sugar"
+          },
+          {
+            "text": "Bad Blood"
+          },
+          {
+            "text": "Break Free"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "09R8_2nJtjg"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop224",
+        "title": "Payphone",
+        "artist": "Maroon 5",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Elton John & Dua Lipa"
+          },
+          {
+            "text": "Cyndi Lauper"
+          },
+          {
+            "text": "TLC"
+          },
+          {
+            "text": "Maroon 5"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "KRaWnd3LJfs"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop225",
+        "title": "Girls Like You",
+        "artist": "Maroon 5",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Purple Rain"
+          },
+          {
+            "text": "Never Gonna Give You Up"
+          },
+          {
+            "text": "California Gurls"
+          },
+          {
+            "text": "Girls Like You"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "aJOTlE1K90k"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop226",
+        "title": "Memories",
+        "artist": "Maroon 5",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Robin Thicke"
+          },
+          {
+            "text": "David Guetta"
+          },
+          {
+            "text": "Maroon 5"
+          },
+          {
+            "text": "Eiffel 65"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "SlPhMPnQ58k"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop227",
+        "title": "This Love",
+        "artist": "Maroon 5",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Wake Me Up Before You Go-Go"
+          },
+          {
+            "text": "Leave the Door Open"
+          },
+          {
+            "text": "This Love"
+          },
+          {
+            "text": "Call Me Maybe"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "XPpTgCho5ZA"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop228",
+        "title": "She Will Be Loved",
+        "artist": "Maroon 5",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Backstreet Boys"
+          },
+          {
+            "text": "Maroon 5"
+          },
+          {
+            "text": "David Guetta & Sia"
+          },
+          {
+            "text": "Pet Shop Boys"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "nIjVuRTm-dc"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop229",
+        "title": "Rolling in the Deep",
+        "artist": "Adele",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "When Doves Cry"
+          },
+          {
+            "text": "Rolling in the Deep"
+          },
+          {
+            "text": "Shallow"
+          },
+          {
+            "text": "California Gurls"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "rYEDA3JcQqw"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop230",
+        "title": "Someone Like You",
+        "artist": "Adele",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Bruno Mars"
+          },
+          {
+            "text": "Duffy"
+          },
+          {
+            "text": "Aqua"
+          },
+          {
+            "text": "Adele"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "22c3_LoIfZQ"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop231",
+        "title": "Set Fire to the Rain",
+        "artist": "Adele",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Set Fire to the Rain"
+          },
+          {
+            "text": "Uptown Girl"
+          },
+          {
+            "text": "All Night Long"
+          },
+          {
+            "text": "Peaches"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "a2giXO6eyuI"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop232",
+        "title": "Hello",
+        "artist": "Adele",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Avicii"
+          },
+          {
+            "text": "Whitney Houston"
+          },
+          {
+            "text": "Adele"
+          },
+          {
+            "text": "ABBA"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "YQHsXMglC9A"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop233",
+        "title": "Skyfall",
+        "artist": "Adele",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Skyfall"
+          },
+          {
+            "text": "Cry Me a River"
+          },
+          {
+            "text": "Boom Boom Pow"
+          },
+          {
+            "text": "Secrets"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "DeumyOzKqgI"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop234",
+        "title": "Easy On Me",
+        "artist": "Adele",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Adele"
+          },
+          {
+            "text": "Avicii"
+          },
+          {
+            "text": "Bruno Mars"
+          },
+          {
+            "text": "Elton John & Dua Lipa"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "H9NJenpBV2I"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop235",
+        "title": "Send My Love",
+        "artist": "Adele",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Hung Up"
+          },
+          {
+            "text": "Get the Party Started"
+          },
+          {
+            "text": "Send My Love"
+          },
+          {
+            "text": "Disturbia"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "fk4BbF7B29w"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop236",
+        "title": "Just the Way You Are",
+        "artist": "Bruno Mars",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Shakira"
+          },
+          {
+            "text": "Hanson"
+          },
+          {
+            "text": "Cher"
+          },
+          {
+            "text": "Bruno Mars"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "LjhCEhWiKXk"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop237",
+        "title": "Grenade",
+        "artist": "Bruno Mars",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Grenade"
+          },
+          {
+            "text": "MMMBop"
+          },
+          {
+            "text": "Mamma Mia"
+          },
+          {
+            "text": "Adventure of a Lifetime"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "SR6iYWJxHqs"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop238",
+        "title": "Locked Out of Heaven",
+        "artist": "Bruno Mars",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Kelly Clarkson"
+          },
+          {
+            "text": "Prince"
+          },
+          {
+            "text": "Bruno Mars"
+          },
+          {
+            "text": "Amy Winehouse"
+          }
+        ],
+        "correct": [
+          2
         ],
         "seconds": 15,
         "source": {
           "type": "youtube",
           "id": "e-fA-gBCkj0"
         },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop239",
+        "title": "When I Was Your Man",
+        "artist": "Bruno Mars",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "When I Was Your Man"
+          },
+          {
+            "text": "Perfect"
+          },
+          {
+            "text": "Shallow"
+          },
+          {
+            "text": "Easy On Me"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "th92jw2CFOA"
+        },
         "start": 15
+      },
+      {
+        "id": "pop240",
+        "title": "Treasure",
+        "artist": "Bruno Mars",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Spice Girls"
+          },
+          {
+            "text": "Lionel Richie"
+          },
+          {
+            "text": "Jason Mraz"
+          },
+          {
+            "text": "Bruno Mars"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "S4zlQj9EDKc"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop241",
+        "title": "Uptown Funk",
+        "artist": "Bruno Mars",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Skyfall"
+          },
+          {
+            "text": "Uptown Funk"
+          },
+          {
+            "text": "No Scrubs"
+          },
+          {
+            "text": "Blue (Da Ba Dee)"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "OPf0YbXqDm0"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop242",
+        "title": "24K Magic",
+        "artist": "Bruno Mars",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Elton John"
+          },
+          {
+            "text": "Bruno Mars"
+          },
+          {
+            "text": "Toto"
+          },
+          {
+            "text": "Lorde"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "r7-A9NqUjRI"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop243",
+        "title": "That's What I Like",
+        "artist": "Bruno Mars",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Titanium"
+          },
+          {
+            "text": "Poker Face"
+          },
+          {
+            "text": "That's What I Like"
+          },
+          {
+            "text": "Leave the Door Open"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "PMivT7MJ41M"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop244",
+        "title": "Finesse",
+        "artist": "Bruno Mars",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Silk Sonic"
+          },
+          {
+            "text": "Bruno Mars"
+          },
+          {
+            "text": "Adele"
+          },
+          {
+            "text": "*NSYNC"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "MRSaiAREnwI"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop245",
+        "title": "Leave the Door Open",
+        "artist": "Silk Sonic",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Locked Out of Heaven"
+          },
+          {
+            "text": "Leave the Door Open"
+          },
+          {
+            "text": "I Want It That Way"
+          },
+          {
+            "text": "Where Is the Love?"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "adLGHcj_fmA"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop246",
+        "title": "Die with a Smile",
+        "artist": "Lady Gaga & Bruno Mars",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Lady Gaga & Bruno Mars"
+          },
+          {
+            "text": "Adele"
+          },
+          {
+            "text": "Katy Perry"
+          },
+          {
+            "text": "Amy Winehouse"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "kPa7bsKwL-c"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop247",
+        "title": "Shape of You",
+        "artist": "Ed Sheeran",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Shape of You"
+          },
+          {
+            "text": "Because You Loved Me"
+          },
+          {
+            "text": "Cruel Summer"
+          },
+          {
+            "text": "Side to Side"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "JGwWNGJdvx8"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop248",
+        "title": "Thinking Out Loud",
+        "artist": "Ed Sheeran",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Justin Timberlake"
+          },
+          {
+            "text": "Elton John"
+          },
+          {
+            "text": "Ed Sheeran"
+          },
+          {
+            "text": "Cher"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "lp-EO5I60KA"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop249",
+        "title": "Perfect",
+        "artist": "Ed Sheeran",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Bad Habits"
+          },
+          {
+            "text": "Look What You Made Me Do"
+          },
+          {
+            "text": "Disturbia"
+          },
+          {
+            "text": "Perfect"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "CWG-GDfejmY"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop250",
+        "title": "Photograph",
+        "artist": "Ed Sheeran",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Snow Patrol"
+          },
+          {
+            "text": "Soft Cell"
+          },
+          {
+            "text": "Aqua"
+          },
+          {
+            "text": "Ed Sheeran"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "nSDgHBxUbVQ"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop251",
+        "title": "Castle on the Hill",
+        "artist": "Ed Sheeran",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "A Sky Full of Stars"
+          },
+          {
+            "text": "So What"
+          },
+          {
+            "text": "Castle on the Hill"
+          },
+          {
+            "text": "Skyfall"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "K0ibBPhiaG0"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop252",
+        "title": "Bad Habits",
+        "artist": "Ed Sheeran",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Ed Sheeran"
+          },
+          {
+            "text": "Katy Perry"
+          },
+          {
+            "text": "a-ha"
+          },
+          {
+            "text": "Daft Punk"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "orJSJGHjBLI"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop253",
+        "title": "Shivers",
+        "artist": "Ed Sheeran",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "...Baby One More Time"
+          },
+          {
+            "text": "Where Is the Love?"
+          },
+          {
+            "text": "Sorry"
+          },
+          {
+            "text": "Shivers"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "TQGkZ5oGmuw"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop254",
+        "title": "Eyes Closed",
+        "artist": "Ed Sheeran",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Ed Sheeran"
+          },
+          {
+            "text": "Silk Sonic"
+          },
+          {
+            "text": "Jason Mraz"
+          },
+          {
+            "text": "Daft Punk"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "u6wOyMUs74I"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop255",
+        "title": "Galway Girl",
+        "artist": "Ed Sheeran",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Wake Me Up"
+          },
+          {
+            "text": "1973"
+          },
+          {
+            "text": "Galway Girl"
+          },
+          {
+            "text": "Blue Monday"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "87gWaABqGYs"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop256",
+        "title": "Love Story",
+        "artist": "Taylor Swift",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Taylor Swift"
+          },
+          {
+            "text": "Amy Winehouse"
+          },
+          {
+            "text": "Pharrell Williams"
+          },
+          {
+            "text": "Cher"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "8xg3vE8Ie_E"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop257",
+        "title": "You Belong with Me",
+        "artist": "Taylor Swift",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "You Belong with Me"
+          },
+          {
+            "text": "The Power of Love"
+          },
+          {
+            "text": "Purple Rain"
+          },
+          {
+            "text": "Believe"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "VuNIsY6JdUw"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop258",
+        "title": "We Are Never Ever Getting Back Together",
+        "artist": "Taylor Swift",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Taylor Swift"
+          },
+          {
+            "text": "Pitbull"
+          },
+          {
+            "text": "Hanson"
+          },
+          {
+            "text": "Cyndi Lauper"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "WA4iX5D9Z64"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop259",
+        "title": "I Knew You Were Trouble",
+        "artist": "Taylor Swift",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "I Knew You Were Trouble"
+          },
+          {
+            "text": "Single Ladies"
+          },
+          {
+            "text": "Dark Horse"
+          },
+          {
+            "text": "Applause"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "vNoKguSdy4Y"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop260",
+        "title": "Shake It Off",
+        "artist": "Taylor Swift",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Rick Astley"
+          },
+          {
+            "text": "Pitbull & Kesha"
+          },
+          {
+            "text": "P!nk"
+          },
+          {
+            "text": "Taylor Swift"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "nfWlot6h_JM"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop261",
+        "title": "Blank Space",
+        "artist": "Taylor Swift",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Cruel Summer"
+          },
+          {
+            "text": "Dirrty"
+          },
+          {
+            "text": "Blank Space"
+          },
+          {
+            "text": "Paparazzi"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "e-ORhEE9VVg"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop262",
+        "title": "Style",
+        "artist": "Taylor Swift",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Culture Club"
+          },
+          {
+            "text": "Leona Lewis"
+          },
+          {
+            "text": "Taylor Swift"
+          },
+          {
+            "text": "Pharrell Williams"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "-CmadmM5cOk"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop263",
+        "title": "Bad Blood",
+        "artist": "Taylor Swift",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "My Happy Ending"
+          },
+          {
+            "text": "I Really Like You"
+          },
+          {
+            "text": "Rude Boy"
+          },
+          {
+            "text": "Bad Blood"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "QcIy9NiNbmo"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop264",
+        "title": "Look What You Made Me Do",
+        "artist": "Taylor Swift",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Madonna"
+          },
+          {
+            "text": "Taylor Swift"
+          },
+          {
+            "text": "Spice Girls"
+          },
+          {
+            "text": "Jason Mraz"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "3tmd-ClpJxA"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop265",
+        "title": "Lover",
+        "artist": "Taylor Swift",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Lover"
+          },
+          {
+            "text": "You're Beautiful"
+          },
+          {
+            "text": "Beautiful"
+          },
+          {
+            "text": "Little Red Corvette"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "-BjZmE2gtdo"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop266",
+        "title": "Cruel Summer",
+        "artist": "Taylor Swift",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Snow Patrol"
+          },
+          {
+            "text": "Cyndi Lauper"
+          },
+          {
+            "text": "Backstreet Boys"
+          },
+          {
+            "text": "Taylor Swift"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "aC9HkZW2hZk"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop267",
+        "title": "Anti-Hero",
+        "artist": "Taylor Swift",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Anti-Hero"
+          },
+          {
+            "text": "Halo"
+          },
+          {
+            "text": "Loca"
+          },
+          {
+            "text": "Love on Top"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "b1kbLwvqugk"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop268",
+        "title": "Cardigan",
+        "artist": "Taylor Swift",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Pitbull & Kesha"
+          },
+          {
+            "text": "Coldplay"
+          },
+          {
+            "text": "James Blunt"
+          },
+          {
+            "text": "Taylor Swift"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "K-a8s8OLBSE"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop269",
+        "title": "Lavender Haze",
+        "artist": "Taylor Swift",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Lavender Haze"
+          },
+          {
+            "text": "Pon de Replay"
+          },
+          {
+            "text": "Blue (Da Ba Dee)"
+          },
+          {
+            "text": "Problem"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "h8DLofLM7No"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop270",
+        "title": "Karma",
+        "artist": "Taylor Swift",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Christina Aguilera"
+          },
+          {
+            "text": "ABBA"
+          },
+          {
+            "text": "Rick Astley"
+          },
+          {
+            "text": "Taylor Swift"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "pzVYSfzNQ5Y"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop271",
+        "title": "Call Me Maybe",
+        "artist": "Carly Rae Jepsen",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Cruel Summer"
+          },
+          {
+            "text": "Thinking Out Loud"
+          },
+          {
+            "text": "Call Me Maybe"
+          },
+          {
+            "text": "Sk8er Boi"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "fWNaR-rxAic"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop272",
+        "title": "I Really Like You",
+        "artist": "Carly Rae Jepsen",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "David Guetta"
+          },
+          {
+            "text": "Rick Astley"
+          },
+          {
+            "text": "Céline Dion"
+          },
+          {
+            "text": "Carly Rae Jepsen"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "qV5lzRHrGeg"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop273",
+        "title": "Royals",
+        "artist": "Lorde",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Bailamos"
+          },
+          {
+            "text": "Bad Romance"
+          },
+          {
+            "text": "Levels"
+          },
+          {
+            "text": "Royals"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "nlcIKh6sBtc"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop274",
+        "title": "Green Light",
+        "artist": "Lorde",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Eiffel 65"
+          },
+          {
+            "text": "Christina Aguilera"
+          },
+          {
+            "text": "The Police"
+          },
+          {
+            "text": "Lorde"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "dMK_npDG12Q"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop275",
+        "title": "Team",
+        "artist": "Lorde",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Send My Love"
+          },
+          {
+            "text": "You Know I'm No Good"
+          },
+          {
+            "text": "Livin' la Vida Loca"
+          },
+          {
+            "text": "Team"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "f2JuxM-snGc"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop276",
+        "title": "Happy",
+        "artist": "Pharrell Williams",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Ariana Grande"
+          },
+          {
+            "text": "Pharrell Williams"
+          },
+          {
+            "text": "Spice Girls"
+          },
+          {
+            "text": "Backstreet Boys"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "ZbZSe6N_BXs"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop277",
+        "title": "Get Lucky",
+        "artist": "Daft Punk",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Galway Girl"
+          },
+          {
+            "text": "Stronger"
+          },
+          {
+            "text": "Without You"
+          },
+          {
+            "text": "Get Lucky"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "5NV6Rdv1a3I"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop278",
+        "title": "Blurred Lines",
+        "artist": "Robin Thicke",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Enrique Iglesias"
+          },
+          {
+            "text": "Eurythmics"
+          },
+          {
+            "text": "Wham!"
+          },
+          {
+            "text": "Robin Thicke"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "yyDUC1LUXSU"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop279",
+        "title": "Chandelier",
+        "artist": "Sia",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "1973"
+          },
+          {
+            "text": "Texas Hold 'Em"
+          },
+          {
+            "text": "Chandelier"
+          },
+          {
+            "text": "Needed Me"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "bZ0ZMLQSAWU"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop280",
+        "title": "Cheap Thrills",
+        "artist": "Sia",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Sia"
+          },
+          {
+            "text": "Daniel Powter"
+          },
+          {
+            "text": "Pitbull & Kesha"
+          },
+          {
+            "text": "Elton John & Dua Lipa"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "nYh-n7EOtMA"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop281",
+        "title": "Elastic Heart",
+        "artist": "Sia",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Look What You Made Me Do"
+          },
+          {
+            "text": "Circus"
+          },
+          {
+            "text": "Elastic Heart"
+          },
+          {
+            "text": "Chantaje"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "KWZGAExj-es"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop282",
+        "title": "Unstoppable",
+        "artist": "Sia",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Katrina and the Waves"
+          },
+          {
+            "text": "Sia"
+          },
+          {
+            "text": "Wham!"
+          },
+          {
+            "text": "Elton John"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "cxjvTXo9WWM"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop283",
+        "title": "Titanium",
+        "artist": "David Guetta & Sia",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Levels"
+          },
+          {
+            "text": "Born This Way"
+          },
+          {
+            "text": "Take a Chance on Me"
+          },
+          {
+            "text": "Titanium"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "JRfuAukYTKg"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop284",
+        "title": "Without You",
+        "artist": "David Guetta",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Pharrell Williams"
+          },
+          {
+            "text": "Commodores"
+          },
+          {
+            "text": "David Guetta"
+          },
+          {
+            "text": "Snow Patrol"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "jUe8uoKdHao"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop285",
+        "title": "Play Hard",
+        "artist": "David Guetta",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Cry Me a River"
+          },
+          {
+            "text": "Play Hard"
+          },
+          {
+            "text": "Say My Name"
+          },
+          {
+            "text": "Gimme! Gimme! Gimme!"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "5dbEhBKGOtY"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop286",
+        "title": "Wake Me Up",
+        "artist": "Avicii",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Avicii"
+          },
+          {
+            "text": "Pitbull & Kesha"
+          },
+          {
+            "text": "Elton John & Dua Lipa"
+          },
+          {
+            "text": "Lionel Richie"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "fE96CxPls5A"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop287",
+        "title": "Levels",
+        "artist": "Avicii",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Dirrty"
+          },
+          {
+            "text": "Hello"
+          },
+          {
+            "text": "Levels"
+          },
+          {
+            "text": "Bad"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "_ovdm2yX4MA"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop288",
+        "title": "Hey Brother",
+        "artist": "Avicii",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Katrina and the Waves"
+          },
+          {
+            "text": "Kelly Clarkson"
+          },
+          {
+            "text": "Miley Cyrus"
+          },
+          {
+            "text": "Avicii"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "6Cp6mKbRTQY"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop289",
+        "title": "Waiting for Love",
+        "artist": "Avicii",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Kiss"
+          },
+          {
+            "text": "Team"
+          },
+          {
+            "text": "Flowers"
+          },
+          {
+            "text": "Waiting for Love"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "cHHLHGNpCSA"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop290",
+        "title": "Baby",
+        "artist": "Justin Bieber",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Céline Dion"
+          },
+          {
+            "text": "Justin Bieber"
+          },
+          {
+            "text": "Enrique Iglesias"
+          },
+          {
+            "text": "New Order"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "kffacxfA7G4"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop291",
+        "title": "Sorry",
+        "artist": "Justin Bieber",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Look What You Made Me Do"
+          },
+          {
+            "text": "Material Girl"
+          },
+          {
+            "text": "Sorry"
+          },
+          {
+            "text": "Smooth Criminal"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "fRh_vgS2dFE"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop292",
+        "title": "Love Yourself",
+        "artist": "Justin Bieber",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Ed Sheeran"
+          },
+          {
+            "text": "Cher"
+          },
+          {
+            "text": "Justin Bieber"
+          },
+          {
+            "text": "Rick Astley"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "WJUe3mr2gNM"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop293",
+        "title": "What Do You Mean?",
+        "artist": "Justin Bieber",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Easy On Me"
+          },
+          {
+            "text": "What Do You Mean?"
+          },
+          {
+            "text": "Little Red Corvette"
+          },
+          {
+            "text": "I Knew You Were Trouble"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "DK_0jXPuIr0"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop294",
+        "title": "Peaches",
+        "artist": "Justin Bieber",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "TLC"
+          },
+          {
+            "text": "Justin Bieber"
+          },
+          {
+            "text": "Silk Sonic"
+          },
+          {
+            "text": "Leona Lewis"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "tQ0yjYUFKAE"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop295",
+        "title": "Ghost",
+        "artist": "Justin Bieber",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Royals"
+          },
+          {
+            "text": "Ghost"
+          },
+          {
+            "text": "Cruel Summer"
+          },
+          {
+            "text": "Bitch Better Have My Money"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "v6HFc5I0hr8"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop296",
+        "title": "Problem",
+        "artist": "Ariana Grande",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Avril Lavigne"
+          },
+          {
+            "text": "Ariana Grande"
+          },
+          {
+            "text": "Cher"
+          },
+          {
+            "text": "Katrina and the Waves"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "iS1g8G_njx8"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop297",
+        "title": "Break Free",
+        "artist": "Ariana Grande",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Take a Chance on Me"
+          },
+          {
+            "text": "Wannabe"
+          },
+          {
+            "text": "Bitch Better Have My Money"
+          },
+          {
+            "text": "Break Free"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "DWkMsagxIDU"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop298",
+        "title": "Side to Side",
+        "artist": "Ariana Grande",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Daniel Powter"
+          },
+          {
+            "text": "Ariana Grande"
+          },
+          {
+            "text": "Daft Punk"
+          },
+          {
+            "text": "Duffy"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "h0JrKnBE3nI"
+        },
+        "start": 15,
+        "kind": "l’artiste"
+      },
+      {
+        "id": "pop299",
+        "title": "Into You",
+        "artist": "Ariana Grande",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Take On Me"
+          },
+          {
+            "text": "Into You"
+          },
+          {
+            "text": "...Baby One More Time"
+          },
+          {
+            "text": "Single Ladies"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Faq-ODnfIPw"
+        },
+        "start": 15
+      },
+      {
+        "id": "pop300",
+        "title": "No Tears Left to Cry",
+        "artist": "Ariana Grande",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Billy Joel"
+          },
+          {
+            "text": "Snow Patrol"
+          },
+          {
+            "text": "Pet Shop Boys"
+          },
+          {
+            "text": "Ariana Grande"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "t31xgKtLjwo"
+        },
+        "start": 15,
+        "kind": "l’artiste"
       }
     ]
   },
@@ -15759,13 +39778,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Narcos"
+            "text": "Magnum"
           },
           {
-            "text": "L'Agence tous risques"
+            "text": "Hélène et les Garçons"
           },
           {
-            "text": "Amicalement vôtre"
+            "text": "L'Homme qui tombe à pic"
           },
           {
             "text": "Game of Thrones"
@@ -15796,7 +39815,7 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Stranger Things"
           },
           {
-            "text": "Vikings"
+            "text": "MacGyver"
           },
           {
             "text": "Breaking Bad"
@@ -15823,13 +39842,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "La Casa de Papel"
           },
           {
-            "text": "Magnum"
+            "text": "Dawson"
           },
           {
-            "text": "Game of Thrones"
+            "text": "Stranger Things"
           },
           {
-            "text": "Vikings"
+            "text": "MacGyver"
           }
         ],
         "correct": [
@@ -15880,13 +39899,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Beverly Hills 90210"
+            "text": "Amicalement vôtre"
           },
           {
             "text": "Breaking Bad"
           },
           {
-            "text": "Prison Break"
+            "text": "The Walking Dead"
           },
           {
             "text": "Friends"
@@ -15913,13 +39932,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Le Prince de Bel-Air"
           },
           {
-            "text": "Grey's Anatomy"
+            "text": "Squid Game"
           },
           {
-            "text": "Buffy contre les vampires"
+            "text": "Glee"
           },
           {
-            "text": "Narcos"
+            "text": "X-Files"
           }
         ],
         "correct": [
@@ -15941,13 +39960,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Les Frères Scott"
+            "text": "Sliders"
           },
           {
             "text": "Malcolm"
           },
           {
-            "text": "L'Agence tous risques"
+            "text": "Kaamelott"
           },
           {
             "text": "Friends"
@@ -15975,7 +39994,7 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "How I Met Your Mother"
           },
           {
-            "text": "Desperate Housewives"
+            "text": "Les Experts"
           },
           {
             "text": "Game of Thrones"
@@ -16005,13 +40024,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "The Big Bang Theory"
           },
           {
-            "text": "Zorro"
+            "text": "Rick Hunter"
           },
           {
-            "text": "Mercredi"
+            "text": "MacGyver"
           },
           {
-            "text": "Lost"
+            "text": "Peaky Blinders"
           }
         ],
         "correct": [
@@ -16032,13 +40051,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Sous le soleil"
-          },
-          {
-            "text": "X-Files"
+            "text": "Alf"
           },
           {
             "text": "Charmed"
+          },
+          {
+            "text": "Smallville"
           },
           {
             "text": "Desperate Housewives"
@@ -16062,13 +40081,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "The Big Bang Theory"
+            "text": "NCIS"
           },
           {
-            "text": "Les Experts"
+            "text": "Lost"
           },
           {
-            "text": "Charmed"
+            "text": "Glee"
           },
           {
             "text": "Dr House"
@@ -16124,13 +40143,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "NCIS"
           },
           {
-            "text": "X-Files"
+            "text": "Charmed"
           },
           {
-            "text": "Une nounou d'enfer"
+            "text": "La Fête à la maison"
           },
           {
-            "text": "Squid Game"
+            "text": "K2000"
           }
         ],
         "correct": [
@@ -16151,7 +40170,7 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Vikings"
+            "text": "MacGyver"
           },
           {
             "text": "Friends"
@@ -16160,7 +40179,7 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Prison Break"
           },
           {
-            "text": "Peaky Blinders"
+            "text": "X-Files"
           }
         ],
         "correct": [
@@ -16181,16 +40200,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Kaamelott"
+            "text": "Supercopter"
           },
           {
             "text": "Lost"
           },
           {
-            "text": "L'Agence tous risques"
+            "text": "Plus belle la vie"
           },
           {
-            "text": "The Walking Dead"
+            "text": "Vikings"
           }
         ],
         "correct": [
@@ -16211,16 +40230,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "MacGyver"
+            "text": "Kaamelott"
           },
           {
             "text": "Grey's Anatomy"
           },
           {
-            "text": "Magnum"
+            "text": "Beverly Hills 90210"
           },
           {
-            "text": "Game of Thrones"
+            "text": "Stranger Things"
           }
         ],
         "correct": [
@@ -16241,16 +40260,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "La Casa de Papel"
+            "text": "Breaking Bad"
           },
           {
             "text": "Dexter"
           },
           {
-            "text": "Charmed"
+            "text": "Les Frères Scott"
           },
           {
-            "text": "Malcolm"
+            "text": "How I Met Your Mother"
           }
         ],
         "correct": [
@@ -16272,16 +40291,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Vikings"
+            "text": "Alerte à Malibu"
           },
           {
             "text": "The Walking Dead"
           },
           {
-            "text": "How I Met Your Mother"
+            "text": "Desperate Housewives"
           },
           {
-            "text": "Squid Game"
+            "text": "K2000"
           }
         ],
         "correct": [
@@ -16305,13 +40324,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Peaky Blinders"
           },
           {
-            "text": "Charmed"
+            "text": "Smallville"
           },
           {
-            "text": "Les Frères Scott"
+            "text": "Arnold et Willy"
           },
           {
-            "text": "Dr House"
+            "text": "Prison Break"
           }
         ],
         "correct": [
@@ -16362,16 +40381,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Zorro"
+            "text": "Rick Hunter"
           },
           {
-            "text": "Alerte à Malibu"
+            "text": "Une nounou d'enfer"
           },
           {
             "text": "Squid Game"
           },
           {
-            "text": "Mercredi"
+            "text": "L'Agence tous risques"
           }
         ],
         "correct": [
@@ -16421,13 +40440,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "L'Agence tous risques"
+            "text": "Plus belle la vie"
           },
           {
-            "text": "Le Prince de Bel-Air"
+            "text": "How I Met Your Mother"
           },
           {
-            "text": "Smallville"
+            "text": "Alerte Cobra"
           },
           {
             "text": "Vikings"
@@ -16481,16 +40500,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Prison Break"
+            "text": "Peaky Blinders"
           },
           {
             "text": "X-Files"
           },
           {
-            "text": "Une nounou d'enfer"
+            "text": "La Fête à la maison"
           },
           {
-            "text": "The Witcher"
+            "text": "Dawson"
           }
         ],
         "correct": [
@@ -16514,13 +40533,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Game of Thrones"
           },
           {
-            "text": "Hélène et les Garçons"
+            "text": "Starsky et Hutch"
           },
           {
             "text": "Magnum"
           },
           {
-            "text": "Lost"
+            "text": "Peaky Blinders"
           }
         ],
         "correct": [
@@ -16541,16 +40560,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Narcos"
+            "text": "X-Files"
           },
           {
-            "text": "Smallville"
+            "text": "Alerte Cobra"
           },
           {
             "text": "K2000"
           },
           {
-            "text": "Grey's Anatomy"
+            "text": "Squid Game"
           }
         ],
         "correct": [
@@ -16571,13 +40590,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Amicalement vôtre"
+            "text": "L'Homme qui tombe à pic"
           },
           {
             "text": "Stranger Things"
           },
           {
-            "text": "How I Met Your Mother"
+            "text": "Desperate Housewives"
           },
           {
             "text": "L'Agence tous risques"
@@ -16602,16 +40621,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Dawson"
+            "text": "Smallville"
           },
           {
-            "text": "Dexter"
+            "text": "Mercredi"
           },
           {
             "text": "MacGyver"
           },
           {
-            "text": "Hélène et les Garçons"
+            "text": "Starsky et Hutch"
           }
         ],
         "correct": [
@@ -16635,10 +40654,10 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Game of Thrones"
           },
           {
-            "text": "Hélène et les Garçons"
+            "text": "Starsky et Hutch"
           },
           {
-            "text": "Le Prince de Bel-Air"
+            "text": "Malcolm"
           },
           {
             "text": "Alerte à Malibu"
@@ -16663,16 +40682,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "X-Files"
+            "text": "Dawson"
           },
           {
-            "text": "Plus belle la vie"
+            "text": "Walker, Texas Ranger"
           },
           {
             "text": "Buffy contre les vampires"
           },
           {
-            "text": "Une nounou d'enfer"
+            "text": "Madame est servie"
           }
         ],
         "correct": [
@@ -16693,16 +40712,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Malcolm"
+            "text": "Desperate Housewives"
           },
           {
-            "text": "The Big Bang Theory"
+            "text": "Les Experts"
           },
           {
             "text": "Charmed"
           },
           {
-            "text": "Une nounou d'enfer"
+            "text": "Madame est servie"
           }
         ],
         "correct": [
@@ -16723,16 +40742,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Amicalement vôtre"
+            "text": "L'Homme qui tombe à pic"
           },
           {
-            "text": "Magnum"
+            "text": "Hélène et les Garçons"
           },
           {
             "text": "Dawson"
           },
           {
-            "text": "La Casa de Papel"
+            "text": "Breaking Bad"
           }
         ],
         "correct": [
@@ -16754,13 +40773,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Smallville"
+            "text": "Rick Hunter"
           },
           {
-            "text": "Desperate Housewives"
+            "text": "NCIS"
           },
           {
-            "text": "Vikings"
+            "text": "Alerte à Malibu"
           },
           {
             "text": "Beverly Hills 90210"
@@ -16785,13 +40804,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "How I Met Your Mother"
+            "text": "Dr House"
           },
           {
-            "text": "MacGyver"
+            "text": "Sous le soleil"
           },
           {
-            "text": "X-Files"
+            "text": "Charmed"
           },
           {
             "text": "Hélène et les Garçons"
@@ -16818,13 +40837,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Plus belle la vie"
           },
           {
-            "text": "Grey's Anatomy"
+            "text": "Narcos"
           },
           {
-            "text": "Kaamelott"
+            "text": "Supercopter"
           },
           {
-            "text": "How I Met Your Mother"
+            "text": "Desperate Housewives"
           }
         ],
         "correct": [
@@ -16845,16 +40864,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Glee"
+            "text": "Madame est servie"
           },
           {
-            "text": "MacGyver"
+            "text": "Une nounou d'enfer"
           },
           {
             "text": "Kaamelott"
           },
           {
-            "text": "Grey's Anatomy"
+            "text": "Narcos"
           }
         ],
         "correct": [
@@ -16875,13 +40894,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Charmed"
+            "text": "Smallville"
           },
           {
-            "text": "Peaky Blinders"
+            "text": "X-Files"
           },
           {
-            "text": "La Casa de Papel"
+            "text": "Le Prince de Bel-Air"
           },
           {
             "text": "Sous le soleil"
@@ -16908,13 +40927,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Une nounou d'enfer"
           },
           {
-            "text": "Le Prince de Bel-Air"
+            "text": "How I Met Your Mother"
           },
           {
-            "text": "Les Experts"
+            "text": "Lost"
           },
           {
-            "text": "Grey's Anatomy"
+            "text": "Narcos"
           }
         ],
         "correct": [
@@ -16964,16 +40983,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "La Casa de Papel"
+            "text": "Breaking Bad"
           },
           {
             "text": "Les Frères Scott"
           },
           {
-            "text": "Plus belle la vie"
+            "text": "Supercopter"
           },
           {
-            "text": "Mercredi"
+            "text": "L'Agence tous risques"
           }
         ],
         "correct": [
@@ -17026,13 +41045,13 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Zorro"
           },
           {
-            "text": "Les Frères Scott"
+            "text": "Alerte Cobra"
           },
           {
-            "text": "Beverly Hills 90210"
+            "text": "Walker, Texas Ranger"
           },
           {
-            "text": "Glee"
+            "text": "Rick Hunter"
           }
         ],
         "correct": [
@@ -17053,16 +41072,16 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "ask": "artist",
         "choices": [
           {
-            "text": "Prison Break"
+            "text": "Peaky Blinders"
           },
           {
-            "text": "Glee"
+            "text": "Sliders"
           },
           {
             "text": "Amicalement vôtre"
           },
           {
-            "text": "L'Agence tous risques"
+            "text": "Kaamelott"
           }
         ],
         "correct": [
@@ -17074,6 +41093,396 @@ export const GENERATED_THEMES: BlindTheme[] = [
           "id": "BwxP5ebNV9k"
         },
         "start": 15,
+        "question": "De quelle série vient ce morceau ?",
+        "kind": "la série"
+      },
+      {
+        "id": "ser046",
+        "title": "Générique",
+        "artist": "Starsky et Hutch",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Les Frères Scott"
+          },
+          {
+            "text": "Starsky et Hutch"
+          },
+          {
+            "text": "Dawson"
+          },
+          {
+            "text": "Peaky Blinders"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "pLp-uh5ixD8"
+        },
+        "question": "De quelle série vient ce morceau ?",
+        "kind": "la série"
+      },
+      {
+        "id": "ser047",
+        "title": "Générique",
+        "artist": "Walker, Texas Ranger",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Walker, Texas Ranger"
+          },
+          {
+            "text": "The Big Bang Theory"
+          },
+          {
+            "text": "Narcos"
+          },
+          {
+            "text": "Glee"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "nKebLNk04is"
+        },
+        "question": "De quelle série vient ce morceau ?",
+        "kind": "la série"
+      },
+      {
+        "id": "ser048",
+        "title": "Générique",
+        "artist": "Code Quantum",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Malcolm"
+          },
+          {
+            "text": "Stranger Things"
+          },
+          {
+            "text": "Code Quantum"
+          },
+          {
+            "text": "Magnum"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "DLs2nVxfljY"
+        },
+        "question": "De quelle série vient ce morceau ?",
+        "kind": "la série"
+      },
+      {
+        "id": "ser049",
+        "title": "Générique",
+        "artist": "Supercopter",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Stranger Things"
+          },
+          {
+            "text": "Supercopter"
+          },
+          {
+            "text": "Buffy contre les vampires"
+          },
+          {
+            "text": "X-Files"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "UrQRN-sUk3E"
+        },
+        "question": "De quelle série vient ce morceau ?",
+        "kind": "la série"
+      },
+      {
+        "id": "ser050",
+        "title": "Générique",
+        "artist": "Alf",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Zorro"
+          },
+          {
+            "text": "Rick Hunter"
+          },
+          {
+            "text": "Peaky Blinders"
+          },
+          {
+            "text": "Alf"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "GhcBZYru8AY"
+        },
+        "question": "De quelle série vient ce morceau ?",
+        "kind": "la série"
+      },
+      {
+        "id": "ser051",
+        "title": "Générique",
+        "artist": "La Fête à la maison",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Buffy contre les vampires"
+          },
+          {
+            "text": "Arnold et Willy"
+          },
+          {
+            "text": "La Fête à la maison"
+          },
+          {
+            "text": "X-Files"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "rHqIFCTptPY"
+        },
+        "question": "De quelle série vient ce morceau ?",
+        "kind": "la série"
+      },
+      {
+        "id": "ser052",
+        "title": "Générique",
+        "artist": "Madame est servie",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Plus belle la vie"
+          },
+          {
+            "text": "La Casa de Papel"
+          },
+          {
+            "text": "Madame est servie"
+          },
+          {
+            "text": "The Big Bang Theory"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "jfbdxxRKj9Q"
+        },
+        "question": "De quelle série vient ce morceau ?",
+        "kind": "la série"
+      },
+      {
+        "id": "ser053",
+        "title": "Générique",
+        "artist": "Arnold et Willy",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "L'Homme qui tombe à pic"
+          },
+          {
+            "text": "Arnold et Willy"
+          },
+          {
+            "text": "Smallville"
+          },
+          {
+            "text": "Dawson"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "Tlh0GopyniE"
+        },
+        "question": "De quelle série vient ce morceau ?",
+        "kind": "la série"
+      },
+      {
+        "id": "ser054",
+        "title": "Générique",
+        "artist": "Sliders",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Grey's Anatomy"
+          },
+          {
+            "text": "Prison Break"
+          },
+          {
+            "text": "Sliders"
+          },
+          {
+            "text": "Plus belle la vie"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "zfAX12T3hjY"
+        },
+        "question": "De quelle série vient ce morceau ?",
+        "kind": "la série"
+      },
+      {
+        "id": "ser055",
+        "title": "Générique",
+        "artist": "Alerte Cobra",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "The Walking Dead"
+          },
+          {
+            "text": "Alerte Cobra"
+          },
+          {
+            "text": "Beverly Hills 90210"
+          },
+          {
+            "text": "How I Met Your Mother"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "1wcfcPMrJAY"
+        },
+        "question": "De quelle série vient ce morceau ?",
+        "kind": "la série"
+      },
+      {
+        "id": "ser056",
+        "title": "Générique",
+        "artist": "Rick Hunter",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Grey's Anatomy"
+          },
+          {
+            "text": "Dexter"
+          },
+          {
+            "text": "MacGyver"
+          },
+          {
+            "text": "Rick Hunter"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "3MB8KN7N1Lk"
+        },
+        "question": "De quelle série vient ce morceau ?",
+        "kind": "la série"
+      },
+      {
+        "id": "ser057",
+        "title": "Générique",
+        "artist": "Le Caméléon",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Le Prince de Bel-Air"
+          },
+          {
+            "text": "Vikings"
+          },
+          {
+            "text": "Magnum"
+          },
+          {
+            "text": "Le Caméléon"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "kRIQrLZ5vVE"
+        },
+        "question": "De quelle série vient ce morceau ?",
+        "kind": "la série"
+      },
+      {
+        "id": "ser058",
+        "title": "Générique",
+        "artist": "L'Homme qui tombe à pic",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "L'Homme qui tombe à pic"
+          },
+          {
+            "text": "Lost"
+          },
+          {
+            "text": "Smallville"
+          },
+          {
+            "text": "Rick Hunter"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "youtube",
+          "id": "SmEo3YG_t6s"
+        },
         "question": "De quelle série vient ce morceau ?",
         "kind": "la série"
       }
@@ -18671,7 +43080,7 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Sam Fender"
           },
           {
-            "text": "PinkPantheress"
+            "text": "PinkPantheress & Zara Larsson"
           },
           {
             "text": "Harry Styles"
@@ -19767,7 +44176,7 @@ export const GENERATED_THEMES: BlindTheme[] = [
             "text": "Burn This Shit Down"
           },
           {
-            "text": "Stateside + Zara Larsson"
+            "text": "Stateside"
           }
         ],
         "correct": [
@@ -19782,25 +44191,25 @@ export const GENERATED_THEMES: BlindTheme[] = [
       },
       {
         "id": "top046",
-        "title": "Stateside + Zara Larsson",
-        "artist": "PinkPantheress",
+        "title": "Stateside",
+        "artist": "PinkPantheress & Zara Larsson",
         "ask": "artist",
         "choices": [
           {
-            "text": "PinkPantheress"
+            "text": "Dominic Fike"
           },
           {
-            "text": "Dave"
+            "text": "Finn Askew"
           },
           {
-            "text": "Slayyyter"
+            "text": "Jamie Miller"
           },
           {
-            "text": "Harry Styles"
+            "text": "PinkPantheress & Zara Larsson"
           }
         ],
         "correct": [
-          0
+          3
         ],
         "seconds": 15,
         "source": {
@@ -21261,6 +45670,434 @@ export const GENERATED_THEMES: BlindTheme[] = [
         "source": {
           "type": "itunes",
           "query": "Joe le taxi Vanessa Paradis"
+        },
+        "kind": "l’artiste"
+      },
+      {
+        "id": "tub048",
+        "title": "On écrit sur les murs",
+        "artist": "Kids United",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Kids United"
+          },
+          {
+            "text": "Serge Gainsbourg & Jane Birkin"
+          },
+          {
+            "text": "Calogero"
+          },
+          {
+            "text": "Desireless"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "On écrit sur les murs Kids United"
+        },
+        "kind": "l’artiste"
+      },
+      {
+        "id": "tub049",
+        "title": "Je m'en vais",
+        "artist": "Vianney",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Je m'en vais"
+          },
+          {
+            "text": "Résiste"
+          },
+          {
+            "text": "L'Hymne de nos campagnes"
+          },
+          {
+            "text": "Que je t'aime"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Je m'en vais Vianney"
+        }
+      },
+      {
+        "id": "tub050",
+        "title": "Elle me dit",
+        "artist": "MIKA",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Nino Ferrer"
+          },
+          {
+            "text": "Tryo"
+          },
+          {
+            "text": "MIKA"
+          },
+          {
+            "text": "Vanessa Paradis"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Elle me dit MIKA"
+        },
+        "kind": "l’artiste"
+      },
+      {
+        "id": "tub051",
+        "title": "J'ai demandé à la lune",
+        "artist": "Indochine",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Bella"
+          },
+          {
+            "text": "Dernière danse"
+          },
+          {
+            "text": "J'ai demandé à la lune"
+          },
+          {
+            "text": "Djadja"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "J'ai demandé à la lune Indochine"
+        }
+      },
+      {
+        "id": "tub052",
+        "title": "Ma philosophie",
+        "artist": "Amel Bent",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Christine and the Queens"
+          },
+          {
+            "text": "Alizée"
+          },
+          {
+            "text": "Amel Bent"
+          },
+          {
+            "text": "Images"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Ma philosophie Amel Bent"
+        },
+        "kind": "l’artiste"
+      },
+      {
+        "id": "tub053",
+        "title": "Il est où le bonheur",
+        "artist": "Christophe Maé",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "L'Été indien"
+          },
+          {
+            "text": "En apesanteur"
+          },
+          {
+            "text": "Il est où le bonheur"
+          },
+          {
+            "text": "La Vie en rose"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Il est où le bonheur Christophe Maé"
+        }
+      },
+      {
+        "id": "tub054",
+        "title": "L'Hymne de nos campagnes",
+        "artist": "Tryo",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Tryo"
+          },
+          {
+            "text": "Claude François"
+          },
+          {
+            "text": "Vanessa Paradis"
+          },
+          {
+            "text": "Christine and the Queens"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "L'Hymne de nos campagnes Tryo"
+        },
+        "kind": "l’artiste"
+      },
+      {
+        "id": "tub055",
+        "title": "Confessions nocturnes",
+        "artist": "Diam's & Vitaa",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Sensualité"
+          },
+          {
+            "text": "Dommage"
+          },
+          {
+            "text": "Confessions nocturnes"
+          },
+          {
+            "text": "Les Champs-Élysées"
+          }
+        ],
+        "correct": [
+          2
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Confessions nocturnes Diam's & Vitaa"
+        }
+      },
+      {
+        "id": "tub056",
+        "title": "Sensualité",
+        "artist": "Axelle Red",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Christine and the Queens"
+          },
+          {
+            "text": "MIKA"
+          },
+          {
+            "text": "Stromae"
+          },
+          {
+            "text": "Axelle Red"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Sensualité Axelle Red"
+        },
+        "kind": "l’artiste"
+      },
+      {
+        "id": "tub057",
+        "title": "Manhattan-Kaboul",
+        "artist": "Renaud & Axelle Red",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "On écrit sur les murs"
+          },
+          {
+            "text": "Manhattan-Kaboul"
+          },
+          {
+            "text": "Gigi l'amoroso"
+          },
+          {
+            "text": "Je l'aime à mourir"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Manhattan-Kaboul Renaud & Axelle Red"
+        }
+      },
+      {
+        "id": "tub058",
+        "title": "Ma liberté de penser",
+        "artist": "Florent Pagny",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Florent Pagny"
+          },
+          {
+            "text": "Francis Cabrel"
+          },
+          {
+            "text": "Bigflo & Oli"
+          },
+          {
+            "text": "Angèle"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Ma liberté de penser Florent Pagny"
+        },
+        "kind": "l’artiste"
+      },
+      {
+        "id": "tub059",
+        "title": "Un homme debout",
+        "artist": "Claudio Capéo",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Là-bas"
+          },
+          {
+            "text": "La Vie en rose"
+          },
+          {
+            "text": "J'ai demandé à la lune"
+          },
+          {
+            "text": "Un homme debout"
+          }
+        ],
+        "correct": [
+          3
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Un homme debout Claudio Capéo"
+        }
+      },
+      {
+        "id": "tub060",
+        "title": "Toi + Moi",
+        "artist": "Grégoire",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Grégoire"
+          },
+          {
+            "text": "Stromae"
+          },
+          {
+            "text": "Serge Gainsbourg & Jane Birkin"
+          },
+          {
+            "text": "Diam's & Vitaa"
+          }
+        ],
+        "correct": [
+          0
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Toi + Moi Grégoire"
+        },
+        "kind": "l’artiste"
+      },
+      {
+        "id": "tub061",
+        "title": "Éblouie par la nuit",
+        "artist": "ZAZ",
+        "ask": "title",
+        "choices": [
+          {
+            "text": "Santiano"
+          },
+          {
+            "text": "Éblouie par la nuit"
+          },
+          {
+            "text": "Toi + Moi"
+          },
+          {
+            "text": "La Bohème"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Éblouie par la nuit ZAZ"
+        }
+      },
+      {
+        "id": "tub062",
+        "title": "Formidable",
+        "artist": "Stromae",
+        "ask": "artist",
+        "choices": [
+          {
+            "text": "Charles Trenet"
+          },
+          {
+            "text": "Stromae"
+          },
+          {
+            "text": "Noir Désir"
+          },
+          {
+            "text": "Dalida"
+          }
+        ],
+        "correct": [
+          1
+        ],
+        "seconds": 15,
+        "source": {
+          "type": "itunes",
+          "query": "Formidable Stromae"
         },
         "kind": "l’artiste"
       }
