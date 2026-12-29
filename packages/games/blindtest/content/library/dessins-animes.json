@@ -10,279 +10,377 @@
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Pokémon"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=jVm1NbrXaXc"},
+          "source": {"youtube": "jVm1NbrXaXc"},
           "ecoute": {"debut": 15}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Dragon Ball Z"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=KUBnnrvTC2o"},
+          "source": {"youtube": "KUBnnrvTC2o"},
           "ecoute": {"debut": 15}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Olive et Tom"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=juQl2UbcD7w"},
+          "source": {"youtube": "juQl2UbcD7w"},
           "ecoute": {"debut": 15}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Les Chevaliers du Zodiaque"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=234a0963oVw"},
+          "source": {"youtube": "234a0963oVw"},
           "ecoute": {"debut": 15}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Nicky Larson"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=EV_aHdpj23g"},
+          "source": {"youtube": "EV_aHdpj23g"},
           "ecoute": {"debut": 15}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Inspecteur Gadget"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=i0mlC026Wwk"},
+          "source": {"youtube": "i0mlC026Wwk"},
           "ecoute": {"debut": 15}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Les Mystérieuses Cités d'or"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=uRgyvYXLDx4"},
+          "source": {"youtube": "uRgyvYXLDx4"},
           "ecoute": {"debut": 15}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Ulysse 31"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=OizdCGc8b8M"},
+          "source": {"youtube": "OizdCGc8b8M"},
           "ecoute": {"debut": 15}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Goldorak"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=4wVZp158lDY"},
+          "source": {"youtube": "4wVZp158lDY"},
           "ecoute": {"debut": 0}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Capitaine Flam"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=_ciu7z4ELHE"},
+          "source": {"youtube": "_ciu7z4ELHE"},
           "ecoute": {"debut": 15}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Albator"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=AMIrFNHAGyE"},
+          "source": {"youtube": "AMIrFNHAGyE"},
           "ecoute": {"debut": 0}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Candy"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=wVcXDbRJ79w"},
+          "source": {"youtube": "wVcXDbRJ79w"},
           "ecoute": {"debut": 0}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Code Lyoko"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=DYL_R340B4w"},
+          "source": {"youtube": "DYL_R340B4w"},
           "ecoute": {"debut": 0}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Totally Spies"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=-tlDSnc5dmo"},
+          "source": {"youtube": "-tlDSnc5dmo"},
           "ecoute": {"debut": 0}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Titeuf"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=uy_qlAbdXtc"},
+          "source": {"youtube": "uy_qlAbdXtc"},
           "ecoute": {"debut": 0}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Oggy et les Cafards"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=2apJXX46ce0"},
+          "source": {"youtube": "2apJXX46ce0"},
           "ecoute": {"debut": 0}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Les Schtroumpfs"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=PUn4n-nGraM"},
+          "source": {"youtube": "PUn4n-nGraM"},
           "ecoute": {"debut": 0}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Tom-Tom et Nana"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=dGMx-GCtn9c"},
+          "source": {"youtube": "dGMx-GCtn9c"},
           "ecoute": {"debut": 0, "duree": 15}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Foot 2 Rue"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=PF-TLI173Oo"},
+          "source": {"youtube": "PF-TLI173Oo"},
           "ecoute": {"debut": 0}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Yu-Gi-Oh!"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=puObZPagWUU"},
+          "source": {"youtube": "puObZPagWUU"},
           "ecoute": {"debut": 0}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Beyblade"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=TGgUbDoPj3w"},
+          "source": {"youtube": "TGgUbDoPj3w"},
           "ecoute": {"debut": 0}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Digimon"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=a5c_YLOBxEs"},
+          "source": {"youtube": "a5c_YLOBxEs"},
           "ecoute": {"debut": 0}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Sailor Moon"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=EFSt0B5SoBw"},
+          "source": {"youtube": "EFSt0B5SoBw"},
           "ecoute": {"debut": 0}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Winx Club"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=0L4wXoPKvYA"},
+          "source": {"youtube": "0L4wXoPKvYA"},
           "ecoute": {"debut": 0}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Miraculous Ladybug"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=cMXW7CAGHNg"},
+          "source": {"youtube": "cMXW7CAGHNg"},
           "ecoute": {"debut": 15}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Bob l'éponge"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=0wGq5gpkBC0"},
+          "source": {"youtube": "0wGq5gpkBC0"},
           "ecoute": {"debut": 0}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Les Simpson"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=aPzS3QYb868"},
+          "source": {"youtube": "aPzS3QYb868"},
           "ecoute": {"debut": 15}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Scooby-Doo"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=Af9azB7r3TY"},
+          "source": {"youtube": "Af9azB7r3TY"},
           "ecoute": {"debut": 0}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Les Tortues Ninja"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=MJ9rbA3S7IY"},
+          "source": {"youtube": "MJ9rbA3S7IY"},
           "ecoute": {"debut": 0}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "La Bande à Picsou"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=xV00y9FM9Y8"},
+          "source": {"youtube": "xV00y9FM9Y8"},
           "ecoute": {"debut": 0}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Tic et Tac, les rangers du risque"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=-BV3W5YL8lA"},
+          "source": {"youtube": "-BV3W5YL8lA"},
           "ecoute": {"debut": 0},
-          "question": {"reponse": "Tic et Tac"}
+          "question": {
+            "reponse": "Tic et Tac"
+          }
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Les Gummi"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=XoTiyKMSrzw"},
+          "source": {"youtube": "XoTiyKMSrzw"},
           "ecoute": {"debut": 0}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Babar"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=NmIqWvPvt0o"},
+          "source": {"youtube": "NmIqWvPvt0o"},
           "ecoute": {"debut": 15}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Franklin"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=XdqJa5z0ja4"},
+          "source": {"youtube": "XdqJa5z0ja4"},
           "ecoute": {"debut": 0}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "T'choupi"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=BtZ6tX41eUA"},
+          "source": {"youtube": "BtZ6tX41eUA"},
           "ecoute": {"debut": 0, "duree": 15}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Dora l'exploratrice"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=MvLcDeFty_c"},
+          "source": {"youtube": "MvLcDeFty_c"},
           "ecoute": {"debut": 0}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Oui-Oui"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=qjBwLhc5s7I"},
+          "source": {"youtube": "qjBwLhc5s7I"},
           "ecoute": {"debut": 0}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Maya l'abeille"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=l5igWxSPDaI"},
+          "source": {"youtube": "l5igWxSPDaI"},
           "ecoute": {"debut": 0}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Il était une fois... la vie"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=kNnpHAszq64"},
+          "source": {"youtube": "kNnpHAszq64"},
           "ecoute": {"debut": 15}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Les Razmoket"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=3Hbi9ajKOy8"},
+          "source": {"youtube": "3Hbi9ajKOy8"},
           "ecoute": {"debut": 0}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Phinéas et Ferb"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=cRlHqkzjTIM"},
+          "source": {"youtube": "cRlHqkzjTIM"},
           "ecoute": {"debut": 0}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Kim Possible"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=GkKx5fz31w8"},
+          "source": {"youtube": "GkKx5fz31w8"},
           "ecoute": {"debut": 0}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "One Piece"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=8emFHDYsWcs"},
+          "source": {"youtube": "8emFHDYsWcs"},
           "ecoute": {"debut": 15}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Naruto"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=q1aq9GEHR8Q"},
+          "source": {"youtube": "q1aq9GEHR8Q"},
           "ecoute": {"debut": 15}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Princesse Sarah"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=mYhfXzBTdy8"},
+          "source": {"youtube": "mYhfXzBTdy8"},
           "ecoute": {"debut": 15}
         },
         {
           "titre": "Générique",
           "info": {"type": "dessin_anime", "valeur": "Jeanne et Serge"},
-          "source": {"youtube": "https://www.youtube.com/watch?v=A99lNsZRtg8"},
+          "source": {"youtube": "A99lNsZRtg8"},
           "ecoute": {"debut": 15}
+        },
+        {
+          "titre": "Générique",
+          "info": {"type": "dessin_anime", "valeur": "Tom Sawyer"},
+          "source": {"youtube": "xbo-hFs6cI8"},
+          "ecoute": {"debut": 0}
+        },
+        {
+          "titre": "Générique",
+          "info": {"type": "dessin_anime", "valeur": "Jayce et les Conquérants de la lumière"},
+          "source": {"youtube": "1bT77XP52uw"},
+          "ecoute": {"debut": 0}
+        },
+        {
+          "titre": "Générique",
+          "info": {"type": "dessin_anime", "valeur": "MASK"},
+          "source": {"youtube": "6UBPcqjph28"},
+          "ecoute": {"debut": 0}
+        },
+        {
+          "titre": "Générique",
+          "info": {"type": "dessin_anime", "valeur": "Les Minipouss"},
+          "source": {"youtube": "JH1InBdjC_8"},
+          "ecoute": {"debut": 0}
+        },
+        {
+          "titre": "Générique",
+          "info": {"type": "dessin_anime", "valeur": "Les Entrechats"},
+          "source": {"youtube": "CKEenLbdi4o"},
+          "ecoute": {"debut": 0}
+        },
+        {
+          "titre": "Générique",
+          "info": {"type": "dessin_anime", "valeur": "Bibifoc"},
+          "source": {"youtube": "q3zfs8N1Q8c"},
+          "ecoute": {"debut": 0}
+        },
+        {
+          "titre": "Générique",
+          "info": {"type": "dessin_anime", "valeur": "Rémi sans famille"},
+          "source": {"youtube": "jIH9MGwTYz8"},
+          "ecoute": {"debut": 0}
+        },
+        {
+          "titre": "Générique",
+          "info": {"type": "dessin_anime", "valeur": "Il était une fois... l'Espace"},
+          "source": {"youtube": "f-7gRm3zPbc"},
+          "ecoute": {"debut": 0}
+        },
+        {
+          "titre": "Générique",
+          "info": {"type": "dessin_anime", "valeur": "Heidi"},
+          "source": {"youtube": "FUb9Pg7KmEM"},
+          "ecoute": {"debut": 0}
+        },
+        {
+          "titre": "Générique",
+          "info": {"type": "dessin_anime", "valeur": "Belle et Sébastien"},
+          "source": {"youtube": "d6r_EHuv22I"},
+          "ecoute": {"debut": 0}
+        },
+        {
+          "titre": "Générique",
+          "info": {"type": "dessin_anime", "valeur": "Les Fous du volant"},
+          "source": {"youtube": "zMc407gYZa4"},
+          "ecoute": {"debut": 0}
+        },
+        {
+          "titre": "Générique",
+          "info": {"type": "dessin_anime", "valeur": "Les Bisounours"},
+          "source": {"youtube": "NMLO_lEy-yE"},
+          "ecoute": {"debut": 0}
+        },
+        {
+          "titre": "Générique",
+          "info": {"type": "dessin_anime", "valeur": "Jem et les Hologrammes"},
+          "source": {"youtube": "b5sEwLW434I"},
+          "ecoute": {"debut": 0}
+        },
+        {
+          "titre": "Générique",
+          "info": {"type": "dessin_anime", "valeur": "Les Mondes engloutis"},
+          "source": {"youtube": "bRoQO1mWE9U"},
+          "ecoute": {"debut": 0}
+        },
+        {
+          "titre": "Générique",
+          "info": {"type": "dessin_anime", "valeur": "Popeye"},
+          "source": {"youtube": "3Aw50uxihE4"},
+          "ecoute": {"debut": 0}
+        },
+        {
+          "titre": "Générique",
+          "info": {"type": "dessin_anime", "valeur": "Docteur Snuggles"},
+          "source": {"youtube": "TPTrbgTaKlo"},
+          "ecoute": {"debut": 0}
         }
       ]
     }

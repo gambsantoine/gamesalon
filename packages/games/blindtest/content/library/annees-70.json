@@ -1,0 +1,858 @@
+{
+  "$schema": "../schema.json",
+  "themes": [
+    {
+      "theme": "Années 70",
+      "emoji": "🪩",
+      "hue": 35,
+      "categorie": "Décennies",
+      "musiques": [
+        {
+          "titre": "Bohemian Rhapsody",
+          "info": {
+            "type": "artiste",
+            "valeur": "Queen"
+          },
+          "source": {
+            "youtube": "fJ9rUzIMcZQ"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Don't Stop Me Now",
+          "info": {
+            "type": "artiste",
+            "valeur": "Queen"
+          },
+          "source": {
+            "youtube": "HgzGwKwLmgM"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "We Will Rock You",
+          "info": {
+            "type": "artiste",
+            "valeur": "Queen"
+          },
+          "source": {
+            "youtube": "-tJYN-eG1zk"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "We Are the Champions",
+          "info": {
+            "type": "artiste",
+            "valeur": "Queen"
+          },
+          "source": {
+            "youtube": "04854XqcfCY"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Somebody to Love",
+          "info": {
+            "type": "artiste",
+            "valeur": "Queen"
+          },
+          "source": {
+            "youtube": "kijpcUv-b8M"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Dancing Queen",
+          "info": {
+            "type": "artiste",
+            "valeur": "ABBA"
+          },
+          "source": {
+            "youtube": "xFrGuyw1V8s"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Mamma Mia",
+          "info": {
+            "type": "artiste",
+            "valeur": "ABBA"
+          },
+          "source": {
+            "youtube": "BogW-2X_X6k"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Waterloo",
+          "info": {
+            "type": "artiste",
+            "valeur": "ABBA"
+          },
+          "source": {
+            "youtube": "Sj_9CiNkkn4"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Gimme! Gimme! Gimme!",
+          "info": {
+            "type": "artiste",
+            "valeur": "ABBA"
+          },
+          "source": {
+            "youtube": "XEjLoHdbVeE"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Stayin' Alive",
+          "info": {
+            "type": "artiste",
+            "valeur": "Bee Gees"
+          },
+          "source": {
+            "youtube": "I_izvAbhExY"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Night Fever",
+          "info": {
+            "type": "artiste",
+            "valeur": "Bee Gees"
+          },
+          "source": {
+            "youtube": "-ihs-vT9T3Q"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "How Deep Is Your Love",
+          "info": {
+            "type": "artiste",
+            "valeur": "Bee Gees"
+          },
+          "source": {
+            "youtube": "XpqqjU7u5Yc"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Hotel California",
+          "info": {
+            "type": "artiste",
+            "valeur": "Eagles"
+          },
+          "source": {
+            "youtube": "09839DpTctU"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Stairway to Heaven",
+          "info": {
+            "type": "artiste",
+            "valeur": "Led Zeppelin"
+          },
+          "source": {
+            "youtube": "QkF3oxziUI4"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Immigrant Song",
+          "info": {
+            "type": "artiste",
+            "valeur": "Led Zeppelin"
+          },
+          "source": {
+            "youtube": "y8OtzJtp-EM"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Imagine",
+          "info": {
+            "type": "artiste",
+            "valeur": "John Lennon"
+          },
+          "source": {
+            "youtube": "YkgkThdzX-8"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "I Will Survive",
+          "info": {
+            "type": "artiste",
+            "valeur": "Gloria Gaynor"
+          },
+          "source": {
+            "youtube": "6dYWe1c3OyU"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Y.M.C.A.",
+          "info": {
+            "type": "artiste",
+            "valeur": "Village People"
+          },
+          "source": {
+            "youtube": "CS9OO0S5w2k"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Le Freak",
+          "info": {
+            "type": "artiste",
+            "valeur": "Chic"
+          },
+          "source": {
+            "youtube": "aXgSHL7efKg"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Good Times",
+          "info": {
+            "type": "artiste",
+            "valeur": "Chic"
+          },
+          "source": {
+            "youtube": "Er9xGRolrT4"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "September",
+          "info": {
+            "type": "artiste",
+            "valeur": "Earth, Wind & Fire"
+          },
+          "source": {
+            "youtube": "Gs069dndIYk"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Boogie Wonderland",
+          "info": {
+            "type": "artiste",
+            "valeur": "Earth, Wind & Fire"
+          },
+          "source": {
+            "youtube": "god7hAPv8f0"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Superstition",
+          "info": {
+            "type": "artiste",
+            "valeur": "Stevie Wonder"
+          },
+          "source": {
+            "youtube": "tXsxvdF481I"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Sir Duke",
+          "info": {
+            "type": "artiste",
+            "valeur": "Stevie Wonder"
+          },
+          "source": {
+            "youtube": "s6fPN5aQVDI"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Isn't She Lovely",
+          "info": {
+            "type": "artiste",
+            "valeur": "Stevie Wonder"
+          },
+          "source": {
+            "youtube": "oE56g61mW44"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Rocket Man",
+          "info": {
+            "type": "artiste",
+            "valeur": "Elton John"
+          },
+          "source": {
+            "youtube": "DtVBCG6ThDk"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Tiny Dancer",
+          "info": {
+            "type": "artiste",
+            "valeur": "Elton John"
+          },
+          "source": {
+            "youtube": "yYcyacLRPNs"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Bennie and the Jets",
+          "info": {
+            "type": "artiste",
+            "valeur": "Elton John"
+          },
+          "source": {
+            "youtube": "IfcwHKTYXOM"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Starman",
+          "info": {
+            "type": "artiste",
+            "valeur": "David Bowie"
+          },
+          "source": {
+            "youtube": "tRcPA7Fzebw"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Heroes",
+          "info": {
+            "type": "artiste",
+            "valeur": "David Bowie"
+          },
+          "source": {
+            "youtube": "lXgkuM2NhYI"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Life on Mars?",
+          "info": {
+            "type": "artiste",
+            "valeur": "David Bowie"
+          },
+          "source": {
+            "youtube": "AZKcl4-tcuo"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Highway to Hell",
+          "info": {
+            "type": "artiste",
+            "valeur": "AC/DC"
+          },
+          "source": {
+            "youtube": "l482T0yNkeo"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Dreams",
+          "info": {
+            "type": "artiste",
+            "valeur": "Fleetwood Mac"
+          },
+          "source": {
+            "youtube": "Y3ywicffOj4"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Go Your Own Way",
+          "info": {
+            "type": "artiste",
+            "valeur": "Fleetwood Mac"
+          },
+          "source": {
+            "youtube": "6ul-cZyuYq4"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "The Chain",
+          "info": {
+            "type": "artiste",
+            "valeur": "Fleetwood Mac"
+          },
+          "source": {
+            "youtube": "xwTPvcPYaOo"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Smoke on the Water",
+          "info": {
+            "type": "artiste",
+            "valeur": "Deep Purple"
+          },
+          "source": {
+            "youtube": "Q2FzWYJfPYA"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Mr. Blue Sky",
+          "info": {
+            "type": "artiste",
+            "valeur": "Electric Light Orchestra"
+          },
+          "source": {
+            "youtube": "VMtarj8Ua0s"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Daddy Cool",
+          "info": {
+            "type": "artiste",
+            "valeur": "Boney M."
+          },
+          "source": {
+            "youtube": "FYGTT7YhywA"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Rasputin",
+          "info": {
+            "type": "artiste",
+            "valeur": "Boney M."
+          },
+          "source": {
+            "youtube": "16y1AkoZkmQ"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Rivers of Babylon",
+          "info": {
+            "type": "artiste",
+            "valeur": "Boney M."
+          },
+          "source": {
+            "youtube": "l3QxT-w3WMo"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Hot Stuff",
+          "info": {
+            "type": "artiste",
+            "valeur": "Donna Summer"
+          },
+          "source": {
+            "youtube": "KhcaPNuaJNU"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "I Feel Love",
+          "info": {
+            "type": "artiste",
+            "valeur": "Donna Summer"
+          },
+          "source": {
+            "youtube": "Nm-ISatLDG0"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Heart of Glass",
+          "info": {
+            "type": "artiste",
+            "valeur": "Blondie"
+          },
+          "source": {
+            "youtube": "WGU_4-5RaxU"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Born to Run",
+          "info": {
+            "type": "artiste",
+            "valeur": "Bruce Springsteen"
+          },
+          "source": {
+            "youtube": "IxuThNgl3YA"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Sultans of Swing",
+          "info": {
+            "type": "artiste",
+            "valeur": "Dire Straits"
+          },
+          "source": {
+            "youtube": "h0ffIJ7ZO4U"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "More Than a Feeling",
+          "info": {
+            "type": "artiste",
+            "valeur": "Boston"
+          },
+          "source": {
+            "youtube": "t4QK8RxCAwo"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Carry on Wayward Son",
+          "info": {
+            "type": "artiste",
+            "valeur": "Kansas"
+          },
+          "source": {
+            "youtube": "P5ZJui3aPoQ"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Free Bird",
+          "info": {
+            "type": "artiste",
+            "valeur": "Lynyrd Skynyrd"
+          },
+          "source": {
+            "youtube": "0LwcvjNJTuM"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Sweet Home Alabama",
+          "info": {
+            "type": "artiste",
+            "valeur": "Lynyrd Skynyrd"
+          },
+          "source": {
+            "youtube": "RrmWFjnAP2E"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "No Woman, No Cry",
+          "info": {
+            "type": "artiste",
+            "valeur": "Bob Marley"
+          },
+          "source": {
+            "youtube": "IT8XvzIfi4U"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Is This Love",
+          "info": {
+            "type": "artiste",
+            "valeur": "Bob Marley"
+          },
+          "source": {
+            "youtube": "69RdQYnLWEM"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Wish You Were Here",
+          "info": {
+            "type": "artiste",
+            "valeur": "Pink Floyd"
+          },
+          "source": {
+            "youtube": "IXdNnw99-Ic"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Another Brick in the Wall",
+          "info": {
+            "type": "artiste",
+            "valeur": "Pink Floyd"
+          },
+          "source": {
+            "youtube": "YR5ApYxkU-U"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Dream On",
+          "info": {
+            "type": "artiste",
+            "valeur": "Aerosmith"
+          },
+          "source": {
+            "youtube": "89dGC8q00CA"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Walk This Way",
+          "info": {
+            "type": "artiste",
+            "valeur": "Aerosmith"
+          },
+          "source": {
+            "youtube": "4c8O2n1Gfto"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "I Was Made for Lovin' You",
+          "info": {
+            "type": "artiste",
+            "valeur": "KISS"
+          },
+          "source": {
+            "youtube": "ZhIsAZO5gl0"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Roxanne",
+          "info": {
+            "type": "artiste",
+            "valeur": "The Police"
+          },
+          "source": {
+            "youtube": "3T1c7GkzRQQ"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Message in a Bottle",
+          "info": {
+            "type": "artiste",
+            "valeur": "The Police"
+          },
+          "source": {
+            "youtube": "MbXWrmQW-OE"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "American Pie",
+          "info": {
+            "type": "artiste",
+            "valeur": "Don McLean"
+          },
+          "source": {
+            "youtube": "PRpiBpDy7MQ"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Lean on Me",
+          "info": {
+            "type": "artiste",
+            "valeur": "Bill Withers"
+          },
+          "source": {
+            "youtube": "fOZ-MySzAac"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Born to Be Alive",
+          "info": {
+            "type": "artiste",
+            "valeur": "Patrick Hernandez"
+          },
+          "source": {
+            "youtube": "9UaJAnnipkY"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "My Sharona",
+          "info": {
+            "type": "artiste",
+            "valeur": "The Knack"
+          },
+          "source": {
+            "youtube": "bbr60I0u2Ng"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Paranoid",
+          "info": {
+            "type": "artiste",
+            "valeur": "Black Sabbath"
+          },
+          "source": {
+            "youtube": "0qanF-91aJo"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "London Calling",
+          "info": {
+            "type": "artiste",
+            "valeur": "The Clash"
+          },
+          "source": {
+            "youtube": "EfK-WX2pa8c"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Psycho Killer",
+          "info": {
+            "type": "artiste",
+            "valeur": "Talking Heads"
+          },
+          "source": {
+            "youtube": "CJ54eImz88w"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        }
+      ]
+    }
+  ]
+}

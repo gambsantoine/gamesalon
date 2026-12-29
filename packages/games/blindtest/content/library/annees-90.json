@@ -1,0 +1,845 @@
+{
+  "$schema": "../schema.json",
+  "themes": [
+    {
+      "theme": "Années 90",
+      "emoji": "💿",
+      "hue": 165,
+      "categorie": "Décennies",
+      "musiques": [
+        {
+          "titre": "Smells Like Teen Spirit",
+          "info": {
+            "type": "artiste",
+            "valeur": "Nirvana"
+          },
+          "source": {
+            "youtube": "hTWKbfoikeg"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Come as You Are",
+          "info": {
+            "type": "artiste",
+            "valeur": "Nirvana"
+          },
+          "source": {
+            "youtube": "vabnZ9-ex7o"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Wannabe",
+          "info": {
+            "type": "artiste",
+            "valeur": "Spice Girls"
+          },
+          "source": {
+            "youtube": "gJLIiF15wjQ"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "...Baby One More Time",
+          "info": {
+            "type": "artiste",
+            "valeur": "Britney Spears"
+          },
+          "source": {
+            "youtube": "C-u5WLJ9Yk4"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Wonderwall",
+          "info": {
+            "type": "artiste",
+            "valeur": "Oasis"
+          },
+          "source": {
+            "youtube": "vU05Eksc_iM"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Don't Look Back in Anger",
+          "info": {
+            "type": "artiste",
+            "valeur": "Oasis"
+          },
+          "source": {
+            "youtube": "r8OipmKFDeM"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "I Will Always Love You",
+          "info": {
+            "type": "artiste",
+            "valeur": "Whitney Houston"
+          },
+          "source": {
+            "youtube": "3JWTaaS7LdU"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "My Heart Will Go On",
+          "info": {
+            "type": "artiste",
+            "valeur": "Céline Dion"
+          },
+          "source": {
+            "youtube": "FHG2oIzTlpY"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "No Scrubs",
+          "info": {
+            "type": "artiste",
+            "valeur": "TLC"
+          },
+          "source": {
+            "youtube": "FrLequ6dUdM"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Waterfalls",
+          "info": {
+            "type": "artiste",
+            "valeur": "TLC"
+          },
+          "source": {
+            "youtube": "8WEtxJ4-sh4"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Gangsta's Paradise",
+          "info": {
+            "type": "artiste",
+            "valeur": "Coolio"
+          },
+          "source": {
+            "youtube": "SQCSxqScSVQ"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Killing Me Softly",
+          "info": {
+            "type": "artiste",
+            "valeur": "Fugees"
+          },
+          "source": {
+            "youtube": "oKOtzIo-uYw"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "I Want It That Way",
+          "info": {
+            "type": "artiste",
+            "valeur": "Backstreet Boys"
+          },
+          "source": {
+            "youtube": "4fndeDfaWCg"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Everybody (Backstreet's Back)",
+          "info": {
+            "type": "artiste",
+            "valeur": "Backstreet Boys"
+          },
+          "source": {
+            "youtube": "6M6samPEMpM"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Believe",
+          "info": {
+            "type": "artiste",
+            "valeur": "Cher"
+          },
+          "source": {
+            "youtube": "nZXRV4MezEw"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Torn",
+          "info": {
+            "type": "artiste",
+            "valeur": "Natalie Imbruglia"
+          },
+          "source": {
+            "youtube": "VV1XWJN3nJo"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Zombie",
+          "info": {
+            "type": "artiste",
+            "valeur": "The Cranberries"
+          },
+          "source": {
+            "youtube": "6Ejga4kJUts"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Linger",
+          "info": {
+            "type": "artiste",
+            "valeur": "The Cranberries"
+          },
+          "source": {
+            "youtube": "G6Kspj3OO0s"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Losing My Religion",
+          "info": {
+            "type": "artiste",
+            "valeur": "R.E.M."
+          },
+          "source": {
+            "youtube": "xwtdhWltSIg"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Bitter Sweet Symphony",
+          "info": {
+            "type": "artiste",
+            "valeur": "The Verve"
+          },
+          "source": {
+            "youtube": "1lyu1KKwC74"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Rhythm Is a Dancer",
+          "info": {
+            "type": "artiste",
+            "valeur": "Snap!"
+          },
+          "source": {
+            "youtube": "P1Wh8Xog4q4"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "What Is Love",
+          "info": {
+            "type": "artiste",
+            "valeur": "Haddaway"
+          },
+          "source": {
+            "youtube": "HEXWRTEbj1I"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Blue (Da Ba Dee)",
+          "info": {
+            "type": "artiste",
+            "valeur": "Eiffel 65"
+          },
+          "source": {
+            "youtube": "frb34jzxrf0"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Barbie Girl",
+          "info": {
+            "type": "artiste",
+            "valeur": "Aqua"
+          },
+          "source": {
+            "youtube": "ZyhrYis509A"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Macarena",
+          "info": {
+            "type": "artiste",
+            "valeur": "Los del Río"
+          },
+          "source": {
+            "youtube": "zWaymcVmJ-A"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Mambo No. 5",
+          "info": {
+            "type": "artiste",
+            "valeur": "Lou Bega"
+          },
+          "source": {
+            "youtube": "EK_LN3XEcnw"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "U Can't Touch This",
+          "info": {
+            "type": "artiste",
+            "valeur": "MC Hammer"
+          },
+          "source": {
+            "youtube": "otCpCn0l4Wo"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Ice Ice Baby",
+          "info": {
+            "type": "artiste",
+            "valeur": "Vanilla Ice"
+          },
+          "source": {
+            "youtube": "rog8ou-ZepE"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Say My Name",
+          "info": {
+            "type": "artiste",
+            "valeur": "Destiny's Child"
+          },
+          "source": {
+            "youtube": "sQgd6MccwZc"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Genie in a Bottle",
+          "info": {
+            "type": "artiste",
+            "valeur": "Christina Aguilera"
+          },
+          "source": {
+            "youtube": "kIDWgqDBNXA"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "MMMBop",
+          "info": {
+            "type": "artiste",
+            "valeur": "Hanson"
+          },
+          "source": {
+            "youtube": "NHozn0YXAeE"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "No Rain",
+          "info": {
+            "type": "artiste",
+            "valeur": "Blind Melon"
+          },
+          "source": {
+            "youtube": "3qVPNONdF58"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Black Hole Sun",
+          "info": {
+            "type": "artiste",
+            "valeur": "Soundgarden"
+          },
+          "source": {
+            "youtube": "3mbBbFH9fAg"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Basket Case",
+          "info": {
+            "type": "artiste",
+            "valeur": "Green Day"
+          },
+          "source": {
+            "youtube": "NUTGr5t3MoY"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Creep",
+          "info": {
+            "type": "artiste",
+            "valeur": "Radiohead"
+          },
+          "source": {
+            "youtube": "XFkzRNyygfk"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "No Surprises",
+          "info": {
+            "type": "artiste",
+            "valeur": "Radiohead"
+          },
+          "source": {
+            "youtube": "u5CVsCnxyXg"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Under the Bridge",
+          "info": {
+            "type": "artiste",
+            "valeur": "Red Hot Chili Peppers"
+          },
+          "source": {
+            "youtube": "GLvohMXgcBo"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Californication",
+          "info": {
+            "type": "artiste",
+            "valeur": "Red Hot Chili Peppers"
+          },
+          "source": {
+            "youtube": "YlUKcNNmywk"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Nothing Else Matters",
+          "info": {
+            "type": "artiste",
+            "valeur": "Metallica"
+          },
+          "source": {
+            "youtube": "HyrWd_gfQNQ"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Enter Sandman",
+          "info": {
+            "type": "artiste",
+            "valeur": "Metallica"
+          },
+          "source": {
+            "youtube": "CD-E-LDc384"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "November Rain",
+          "info": {
+            "type": "artiste",
+            "valeur": "Guns N' Roses"
+          },
+          "source": {
+            "youtube": "8SbUC-UaAxE"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Freed from Desire",
+          "info": {
+            "type": "artiste",
+            "valeur": "Gala"
+          },
+          "source": {
+            "youtube": "Qvu033SBMYU"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Insomnia",
+          "info": {
+            "type": "artiste",
+            "valeur": "Faithless"
+          },
+          "source": {
+            "youtube": "Xz-8rlqcC5I"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Sandstorm",
+          "info": {
+            "type": "artiste",
+            "valeur": "Darude"
+          },
+          "source": {
+            "youtube": "5Rk8u2FTaG0"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Be My Lover",
+          "info": {
+            "type": "artiste",
+            "valeur": "La Bouche"
+          },
+          "source": {
+            "youtube": "ViP87WipSm0"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Rhythm of the Night",
+          "info": {
+            "type": "artiste",
+            "valeur": "Corona"
+          },
+          "source": {
+            "youtube": "OnT58cIJSpw"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Scatman (Ski-Ba-Bop-Ba-Dop-Bop)",
+          "info": {
+            "type": "artiste",
+            "valeur": "Scatman John"
+          },
+          "source": {
+            "youtube": "Hy8kmNEo1i8"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Cotton Eye Joe",
+          "info": {
+            "type": "artiste",
+            "valeur": "Rednex"
+          },
+          "source": {
+            "youtube": "HAlspX_kjL4"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "All I Want for Christmas Is You",
+          "info": {
+            "type": "artiste",
+            "valeur": "Mariah Carey"
+          },
+          "source": {
+            "youtube": "aAkMkVFwAoo"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Fantasy",
+          "info": {
+            "type": "artiste",
+            "valeur": "Mariah Carey"
+          },
+          "source": {
+            "youtube": "qq09UkPRdFY"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Don't Speak",
+          "info": {
+            "type": "artiste",
+            "valeur": "No Doubt"
+          },
+          "source": {
+            "youtube": "TR3Vdo5etCQ"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Iris",
+          "info": {
+            "type": "artiste",
+            "valeur": "Goo Goo Dolls"
+          },
+          "source": {
+            "youtube": "NdYWuo9OFAw"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Semi-Charmed Life",
+          "info": {
+            "type": "artiste",
+            "valeur": "Third Eye Blind"
+          },
+          "source": {
+            "youtube": "beINamVRGy4"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Closing Time",
+          "info": {
+            "type": "artiste",
+            "valeur": "Semisonic"
+          },
+          "source": {
+            "youtube": "xGytDsqkQY8"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Vogue",
+          "info": {
+            "type": "artiste",
+            "valeur": "Madonna"
+          },
+          "source": {
+            "youtube": "GuJQSAiODqI"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Frozen",
+          "info": {
+            "type": "artiste",
+            "valeur": "Madonna"
+          },
+          "source": {
+            "youtube": "XS088Opj9o0"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "All Star",
+          "info": {
+            "type": "artiste",
+            "valeur": "Smash Mouth"
+          },
+          "source": {
+            "youtube": "L_jWHffIx5E"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Smooth",
+          "info": {
+            "type": "artiste",
+            "valeur": "Santana & Rob Thomas"
+          },
+          "source": {
+            "youtube": "6Whgn_iE5uc"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Livin' la Vida Loca",
+          "info": {
+            "type": "artiste",
+            "valeur": "Ricky Martin"
+          },
+          "source": {
+            "youtube": "p47fEXGabaY"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Friday I'm in Love",
+          "info": {
+            "type": "artiste",
+            "valeur": "The Cure"
+          },
+          "source": {
+            "youtube": "KvzlEfBYKVw"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Mr. Vain",
+          "info": {
+            "type": "artiste",
+            "valeur": "Culture Beat"
+          },
+          "source": {
+            "youtube": "ZMtf_ouMTHw"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "No Limit",
+          "info": {
+            "type": "artiste",
+            "valeur": "2 Unlimited"
+          },
+          "source": {
+            "youtube": "HMTCw8CtX0E"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Song 2",
+          "info": {
+            "type": "artiste",
+            "valeur": "Blur"
+          },
+          "source": {
+            "youtube": "SSbBvKaM6sk"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Ironic",
+          "info": {
+            "type": "artiste",
+            "valeur": "Alanis Morissette"
+          },
+          "source": {
+            "youtube": "Jne9t8sHpUc"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        }
+      ]
+    }
+  ]
+}

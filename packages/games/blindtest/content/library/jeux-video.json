@@ -5,679 +5,2958 @@
       "theme": "Jeux vidéo",
       "emoji": "🎮",
       "hue": 280,
-      "categorie": "Musique",
+      "categorie": "Jeux vidéo",
       "musiques": [
         {
           "titre": "Thème principal",
-          "info": {"type": "jeu", "valeur": "Super Mario Bros."},
-          "source": {"youtube": "nsff88sufkI"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Super Mario Bros."
+          },
+          "source": {
+            "youtube": "nsff88sufkI"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Niveau sous-marin",
-          "info": {"type": "jeu", "valeur": "Super Mario Bros."},
-          "source": {"youtube": "zc28zcBIX7U"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Super Mario Bros."
+          },
+          "source": {
+            "youtube": "zc28zcBIX7U"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Thème du château",
-          "info": {"type": "jeu", "valeur": "Super Mario Bros."},
-          "source": {"youtube": "I9TFZbC27aw"},
-          "ecoute": {"debut": 0}
+          "info": {
+            "type": "jeu",
+            "valeur": "Super Mario Bros."
+          },
+          "source": {
+            "youtube": "I9TFZbC27aw"
+          },
+          "ecoute": {
+            "debut": 0
+          }
         },
         {
           "titre": "Bob-omb Battlefield",
-          "info": {"type": "jeu", "valeur": "Super Mario 64"},
-          "source": {"youtube": "CrjzjD67TZk"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Super Mario 64"
+          },
+          "source": {
+            "youtube": "CrjzjD67TZk"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Rainbow Road",
-          "info": {"type": "jeu", "valeur": "Mario Kart 64"},
-          "source": {"youtube": "H53yTFgsBjQ"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Mario Kart 64"
+          },
+          "source": {
+            "youtube": "H53yTFgsBjQ"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Coconut Mall",
-          "info": {"type": "jeu", "valeur": "Mario Kart Wii"},
-          "source": {"youtube": "cscuCIzItZQ"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Mario Kart Wii"
+          },
+          "source": {
+            "youtube": "cscuCIzItZQ"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Ground Theme",
-          "info": {"type": "jeu", "valeur": "New Super Mario Bros."},
-          "source": {"youtube": "l15nfj9VBFM"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "New Super Mario Bros."
+          },
+          "source": {
+            "youtube": "l15nfj9VBFM"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Super Mario Galaxy",
-          "info": {"type": "jeu", "valeur": "Super Mario Galaxy"},
-          "source": {"youtube": "r4feGAt8iY0"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Super Mario Galaxy"
+          },
+          "source": {
+            "youtube": "r4feGAt8iY0"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Jump Up, Super Star!",
-          "info": {"type": "jeu", "valeur": "Super Mario Odyssey"},
-          "source": {"youtube": "gaW-hZUyhZc"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Super Mario Odyssey"
+          },
+          "source": {
+            "youtube": "gaW-hZUyhZc"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Thème principal",
-          "info": {"type": "jeu", "valeur": "The Legend of Zelda"},
-          "source": {"youtube": "ncg72VswyTs"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "The Legend of Zelda"
+          },
+          "source": {
+            "youtube": "ncg72VswyTs"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Lost Woods",
-          "info": {"type": "jeu", "valeur": "Zelda : Ocarina of Time"},
-          "source": {"youtube": "V9so9y-8Dgk"},
-          "ecoute": {"debut": 0}
+          "info": {
+            "type": "jeu",
+            "valeur": "Zelda : Ocarina of Time"
+          },
+          "source": {
+            "youtube": "V9so9y-8Dgk"
+          },
+          "ecoute": {
+            "debut": 0
+          }
         },
         {
           "titre": "Song of Storms",
-          "info": {"type": "jeu", "valeur": "Zelda : Ocarina of Time"},
-          "source": {"youtube": "ypC67FYDIT0"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Zelda : Ocarina of Time"
+          },
+          "source": {
+            "youtube": "ypC67FYDIT0"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Gerudo Valley",
-          "info": {"type": "jeu", "valeur": "Zelda : Ocarina of Time"},
-          "source": {"youtube": "_gwVjgNpRIQ"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Zelda : Ocarina of Time"
+          },
+          "source": {
+            "youtube": "_gwVjgNpRIQ"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Berceuse de Zelda",
-          "info": {"type": "jeu", "valeur": "Zelda : Ocarina of Time"},
-          "source": {"youtube": "jPKqJbI1WBQ"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Zelda : Ocarina of Time"
+          },
+          "source": {
+            "youtube": "jPKqJbI1WBQ"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Great Fairy Fountain",
-          "info": {"type": "jeu", "valeur": "The Legend of Zelda"},
-          "source": {"youtube": "gNX2iHlGuQg"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "The Legend of Zelda"
+          },
+          "source": {
+            "youtube": "gNX2iHlGuQg"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Thème principal",
-          "info": {"type": "jeu", "valeur": "Zelda : Breath of the Wild"},
-          "source": {"youtube": "tDkjr_cYO6M"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Zelda : Breath of the Wild"
+          },
+          "source": {
+            "youtube": "tDkjr_cYO6M"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Dragon Roost Island",
-          "info": {"type": "jeu", "valeur": "Zelda : Wind Waker"},
-          "source": {"youtube": "SfaNKs2KZ1o"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Zelda : Wind Waker"
+          },
+          "source": {
+            "youtube": "SfaNKs2KZ1o"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Pallet Town",
-          "info": {"type": "jeu", "valeur": "Pokémon Rouge/Bleu"},
-          "source": {"youtube": "0_8c4T-k5jY"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Pokémon Rouge/Bleu"
+          },
+          "source": {
+            "youtube": "0_8c4T-k5jY"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Combat sauvage",
-          "info": {"type": "jeu", "valeur": "Pokémon Rouge/Bleu"},
-          "source": {"youtube": "LgK2f47q8cU"},
-          "ecoute": {"debut": 0}
+          "info": {
+            "type": "jeu",
+            "valeur": "Pokémon Rouge/Bleu"
+          },
+          "source": {
+            "youtube": "LgK2f47q8cU"
+          },
+          "ecoute": {
+            "debut": 0
+          }
         },
         {
           "titre": "Lavender Town",
-          "info": {"type": "jeu", "valeur": "Pokémon Rouge/Bleu"},
-          "source": {"youtube": "JNJJ-QkZ8cM"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Pokémon Rouge/Bleu"
+          },
+          "source": {
+            "youtube": "JNJJ-QkZ8cM"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Combat de champion",
-          "info": {"type": "jeu", "valeur": "Pokémon Rouge/Bleu"},
-          "source": {"youtube": "nXgAj5KdAC0"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Pokémon Rouge/Bleu"
+          },
+          "source": {
+            "youtube": "nXgAj5KdAC0"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Centre Pokémon",
-          "info": {"type": "jeu", "valeur": "Pokémon Rouge/Bleu"},
-          "source": {"youtube": "4VXC17Fe7mQ"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Pokémon Rouge/Bleu"
+          },
+          "source": {
+            "youtube": "4VXC17Fe7mQ"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Ouverture",
-          "info": {"type": "jeu", "valeur": "Pokémon Or/Argent"},
-          "source": {"youtube": "Ul0hUyrq2gI"},
-          "ecoute": {"debut": 0}
+          "info": {
+            "type": "jeu",
+            "valeur": "Pokémon Or/Argent"
+          },
+          "source": {
+            "youtube": "Ul0hUyrq2gI"
+          },
+          "ecoute": {
+            "debut": 0
+          }
         },
         {
           "titre": "Route 1",
-          "info": {"type": "jeu", "valeur": "Pokémon Rubis/Saphir"},
-          "source": {"youtube": "3a_z0gbjnyM"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Pokémon Rubis/Saphir"
+          },
+          "source": {
+            "youtube": "3a_z0gbjnyM"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Korobeiniki (Theme A)",
-          "info": {"type": "jeu", "valeur": "Tetris"},
-          "source": {"youtube": "NmCCQxVBfyM"},
-          "ecoute": {"debut": 0}
+          "info": {
+            "type": "jeu",
+            "valeur": "Tetris"
+          },
+          "source": {
+            "youtube": "NmCCQxVBfyM"
+          },
+          "ecoute": {
+            "debut": 0
+          }
         },
         {
           "titre": "Green Hill Zone",
-          "info": {"type": "jeu", "valeur": "Sonic the Hedgehog"},
-          "source": {"youtube": "G-i8HYi1QH0"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Sonic the Hedgehog"
+          },
+          "source": {
+            "youtube": "G-i8HYi1QH0"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Chemical Plant Zone",
-          "info": {"type": "jeu", "valeur": "Sonic the Hedgehog 2"},
-          "source": {"youtube": "SrCgjGnlQRQ"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Sonic the Hedgehog 2"
+          },
+          "source": {
+            "youtube": "SrCgjGnlQRQ"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Escape from the City",
-          "info": {"type": "jeu", "valeur": "Sonic Adventure 2"},
-          "source": {"youtube": "5WcyVvWZJU4"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Sonic Adventure 2"
+          },
+          "source": {
+            "youtube": "5WcyVvWZJU4"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Live and Learn",
-          "info": {"type": "jeu", "valeur": "Sonic Adventure 2"},
-          "source": {"youtube": "sefGW__p6WE"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Sonic Adventure 2"
+          },
+          "source": {
+            "youtube": "sefGW__p6WE"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Open Your Heart",
-          "info": {"type": "jeu", "valeur": "Sonic Adventure"},
-          "source": {"youtube": "4fo__Sh0nIg"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Sonic Adventure"
+          },
+          "source": {
+            "youtube": "4fo__Sh0nIg"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Ice Cap Zone",
-          "info": {"type": "jeu", "valeur": "Sonic the Hedgehog 3"},
-          "source": {"youtube": "mKL0BtScEd8"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Sonic the Hedgehog 3"
+          },
+          "source": {
+            "youtube": "mKL0BtScEd8"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Thème principal",
-          "info": {"type": "jeu", "valeur": "Final Fantasy VII"},
-          "source": {"youtube": "9YClldxIVk0"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Final Fantasy VII"
+          },
+          "source": {
+            "youtube": "9YClldxIVk0"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "One-Winged Angel",
-          "info": {"type": "jeu", "valeur": "Final Fantasy VII"},
-          "source": {"youtube": "R3cZ-lCaE2c"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Final Fantasy VII"
+          },
+          "source": {
+            "youtube": "R3cZ-lCaE2c"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Aerith's Theme",
-          "info": {"type": "jeu", "valeur": "Final Fantasy VII"},
-          "source": {"youtube": "V4UL6BYgUXw"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Final Fantasy VII"
+          },
+          "source": {
+            "youtube": "V4UL6BYgUXw"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "To Zanarkand",
-          "info": {"type": "jeu", "valeur": "Final Fantasy X"},
-          "source": {"youtube": "6fp81GzKarQ"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Final Fantasy X"
+          },
+          "source": {
+            "youtube": "6fp81GzKarQ"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Prelude",
-          "info": {"type": "jeu", "valeur": "Final Fantasy"},
-          "source": {"youtube": "sCpHpBbceLc"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Final Fantasy"
+          },
+          "source": {
+            "youtube": "sCpHpBbceLc"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Dearly Beloved",
-          "info": {"type": "jeu", "valeur": "Kingdom Hearts"},
-          "source": {"youtube": "sihC5l_gIak"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Kingdom Hearts"
+          },
+          "source": {
+            "youtube": "sihC5l_gIak"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Corridors of Time",
-          "info": {"type": "jeu", "valeur": "Chrono Trigger"},
-          "source": {"youtube": "BXo3DrXHY8w"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Chrono Trigger"
+          },
+          "source": {
+            "youtube": "BXo3DrXHY8w"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Megalovania",
-          "info": {"type": "jeu", "valeur": "Undertale"},
-          "source": {"youtube": "KK3KXAECte4"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Undertale"
+          },
+          "source": {
+            "youtube": "KK3KXAECte4"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Spider Dance",
-          "info": {"type": "jeu", "valeur": "Undertale"},
-          "source": {"youtube": "5qZqqUgb1Rw"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Undertale"
+          },
+          "source": {
+            "youtube": "5qZqqUgb1Rw"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Hopes and Dreams",
-          "info": {"type": "jeu", "valeur": "Undertale"},
-          "source": {"youtube": "wbO3p7_Mf30"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Undertale"
+          },
+          "source": {
+            "youtube": "wbO3p7_Mf30"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Sweden",
-          "info": {"type": "jeu", "valeur": "Minecraft"},
-          "source": {"youtube": "aBkTkxKDduc"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Minecraft"
+          },
+          "source": {
+            "youtube": "aBkTkxKDduc"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Wet Hands",
-          "info": {"type": "jeu", "valeur": "Minecraft"},
-          "source": {"youtube": "mukiMaOSLEs"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Minecraft"
+          },
+          "source": {
+            "youtube": "mukiMaOSLEs"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Subwoofer Lullaby",
-          "info": {"type": "jeu", "valeur": "Minecraft"},
-          "source": {"youtube": "Gpd85y_iTxY"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Minecraft"
+          },
+          "source": {
+            "youtube": "Gpd85y_iTxY"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Mice on Venus",
-          "info": {"type": "jeu", "valeur": "Minecraft"},
-          "source": {"youtube": "DZ47H84Bc_Q"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Minecraft"
+          },
+          "source": {
+            "youtube": "DZ47H84Bc_Q"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Dragonborn",
-          "info": {"type": "jeu", "valeur": "Skyrim"},
-          "source": {"youtube": "s_R8N70nqBE"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Skyrim"
+          },
+          "source": {
+            "youtube": "s_R8N70nqBE"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "The Wolven Storm",
-          "info": {"type": "jeu", "valeur": "The Witcher 3"},
-          "source": {"youtube": "823yuWz0lto"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "The Witcher 3"
+          },
+          "source": {
+            "youtube": "823yuWz0lto"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Thème principal",
-          "info": {"type": "jeu", "valeur": "Metal Gear Solid"},
-          "source": {"youtube": "zqqq8uqSDnk"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Metal Gear Solid"
+          },
+          "source": {
+            "youtube": "zqqq8uqSDnk"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Vampire Killer",
-          "info": {"type": "jeu", "valeur": "Castlevania"},
-          "source": {"youtube": "btgi3TPL3AE"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Castlevania"
+          },
+          "source": {
+            "youtube": "btgi3TPL3AE"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Bloody Tears",
-          "info": {"type": "jeu", "valeur": "Castlevania II"},
-          "source": {"youtube": "e2oZtvjg5oA"},
-          "ecoute": {"debut": 0}
+          "info": {
+            "type": "jeu",
+            "valeur": "Castlevania II"
+          },
+          "source": {
+            "youtube": "e2oZtvjg5oA"
+          },
+          "ecoute": {
+            "debut": 0
+          }
         },
         {
           "titre": "Dr. Wily Stage 1",
-          "info": {"type": "jeu", "valeur": "Mega Man 2"},
-          "source": {"youtube": "RHqPVcMBKlc"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Mega Man 2"
+          },
+          "source": {
+            "youtube": "RHqPVcMBKlc"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Brinstar",
-          "info": {"type": "jeu", "valeur": "Metroid"},
-          "source": {"youtube": "hlrOAEr6dXc"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Metroid"
+          },
+          "source": {
+            "youtube": "hlrOAEr6dXc"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Green Greens",
-          "info": {"type": "jeu", "valeur": "Kirby's Dream Land"},
-          "source": {"youtube": "IRFom8SvKXI"},
-          "ecoute": {"debut": 0}
+          "info": {
+            "type": "jeu",
+            "valeur": "Kirby's Dream Land"
+          },
+          "source": {
+            "youtube": "IRFom8SvKXI"
+          },
+          "ecoute": {
+            "debut": 0
+          }
         },
         {
           "titre": "Aquatic Ambience",
-          "info": {"type": "jeu", "valeur": "Donkey Kong Country"},
-          "source": {"youtube": "-5rAjOjTGtc"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Donkey Kong Country"
+          },
+          "source": {
+            "youtube": "-5rAjOjTGtc"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Jungle Groove",
-          "info": {"type": "jeu", "valeur": "Donkey Kong Country"},
-          "source": {"youtube": "msgbBPnxNyQ"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Donkey Kong Country"
+          },
+          "source": {
+            "youtube": "msgbBPnxNyQ"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Guile's Theme",
-          "info": {"type": "jeu", "valeur": "Street Fighter II"},
-          "source": {"youtube": "FEdbR0jnfvQ"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Street Fighter II"
+          },
+          "source": {
+            "youtube": "FEdbR0jnfvQ"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "At Doom's Gate",
-          "info": {"type": "jeu", "valeur": "Doom"},
-          "source": {"youtube": "BSsfjHCFosw"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Doom"
+          },
+          "source": {
+            "youtube": "BSsfjHCFosw"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Still Alive",
-          "info": {"type": "jeu", "valeur": "Portal"},
-          "source": {"youtube": "yLidq9498f0"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Portal"
+          },
+          "source": {
+            "youtube": "yLidq9498f0"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Set the World on Fire",
-          "info": {"type": "jeu", "valeur": "Fallout 3"},
-          "source": {"youtube": "n9D6GNzpmkM"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Fallout 3"
+          },
+          "source": {
+            "youtube": "n9D6GNzpmkM"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Ezio's Family",
-          "info": {"type": "jeu", "valeur": "Assassin's Creed II"},
-          "source": {"youtube": "FSVHx23ByhM"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Assassin's Creed II"
+          },
+          "source": {
+            "youtube": "FSVHx23ByhM"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Soviet Connection",
-          "info": {"type": "jeu", "valeur": "GTA IV"},
-          "source": {"youtube": "93TW692tQb8"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "GTA IV"
+          },
+          "source": {
+            "youtube": "93TW692tQb8"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Thème principal",
-          "info": {"type": "jeu", "valeur": "Dark Souls"},
-          "source": {"youtube": "Gjht7acg9d4"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Dark Souls"
+          },
+          "source": {
+            "youtube": "Gjht7acg9d4"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Thème principal",
-          "info": {"type": "jeu", "valeur": "Elden Ring"},
-          "source": {"youtube": "ZfGqwHDK2Uw"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Elden Ring"
+          },
+          "source": {
+            "youtube": "ZfGqwHDK2Uw"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Stardew Valley Overture",
-          "info": {"type": "jeu", "valeur": "Stardew Valley"},
-          "source": {"youtube": "FQSHcl6TJb4"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Stardew Valley"
+          },
+          "source": {
+            "youtube": "FQSHcl6TJb4"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Thème principal",
-          "info": {"type": "jeu", "valeur": "Animal Crossing : NH"},
-          "source": {"youtube": "f0yelOf7rGI"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Animal Crossing : NH"
+          },
+          "source": {
+            "youtube": "f0yelOf7rGI"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Thème principal",
-          "info": {"type": "jeu", "valeur": "Super Smash Bros. Brawl"},
-          "source": {"youtube": "zeKE0NHUtUw"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Super Smash Bros. Brawl"
+          },
+          "source": {
+            "youtube": "zeKE0NHUtUw"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Mii Channel",
-          "info": {"type": "jeu", "valeur": "Wii"},
-          "source": {"youtube": "po-0n1BKW2w"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Wii"
+          },
+          "source": {
+            "youtube": "po-0n1BKW2w"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Thème de la boutique",
-          "info": {"type": "jeu", "valeur": "Wii"},
-          "source": {"youtube": "yyjUmv1gJEg"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Wii"
+          },
+          "source": {
+            "youtube": "yyjUmv1gJEg"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Calamari Inkantation",
-          "info": {"type": "jeu", "valeur": "Splatoon"},
-          "source": {"youtube": "UC7wfAKDizU"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Splatoon"
+          },
+          "source": {
+            "youtube": "UC7wfAKDizU"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Baba Yetu",
-          "info": {"type": "jeu", "valeur": "Civilization IV"},
-          "source": {"youtube": "5e0Qelqp-Cc"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Civilization IV"
+          },
+          "source": {
+            "youtube": "5e0Qelqp-Cc"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Thème principal",
-          "info": {"type": "jeu", "valeur": "World of Warcraft"},
-          "source": {"youtube": "jqIEqpvVZUM"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "World of Warcraft"
+          },
+          "source": {
+            "youtube": "jqIEqpvVZUM"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Arthas, My Son",
-          "info": {"type": "jeu", "valeur": "WoW : Wrath of the Lich King"},
-          "source": {"youtube": "BCr7y4SLhck"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "WoW : Wrath of the Lich King"
+          },
+          "source": {
+            "youtube": "BCr7y4SLhck"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Tristram",
-          "info": {"type": "jeu", "valeur": "Diablo"},
-          "source": {"youtube": "AnMR6SOBa9k"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Diablo"
+          },
+          "source": {
+            "youtube": "AnMR6SOBa9k"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Terran Theme",
-          "info": {"type": "jeu", "valeur": "StarCraft"},
-          "source": {"youtube": "mD4GbGmvNRc"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "StarCraft"
+          },
+          "source": {
+            "youtube": "mD4GbGmvNRc"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Thème principal",
-          "info": {"type": "jeu", "valeur": "Tomb Raider"},
-          "source": {"youtube": "o8o_rmzGzP8"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Tomb Raider"
+          },
+          "source": {
+            "youtube": "o8o_rmzGzP8"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Theme of Laura",
-          "info": {"type": "jeu", "valeur": "Silent Hill 2"},
-          "source": {"youtube": "vQIZuiRQ9T0"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Silent Hill 2"
+          },
+          "source": {
+            "youtube": "vQIZuiRQ9T0"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Thème principal",
-          "info": {"type": "jeu", "valeur": "Mortal Kombat"},
-          "source": {"youtube": "N7XvA9gOCxQ"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Mortal Kombat"
+          },
+          "source": {
+            "youtube": "N7XvA9gOCxQ"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Nate's Theme",
-          "info": {"type": "jeu", "valeur": "Uncharted"},
-          "source": {"youtube": "CeUYzDgs498"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Uncharted"
+          },
+          "source": {
+            "youtube": "CeUYzDgs498"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "The Last of Us",
-          "info": {"type": "jeu", "valeur": "The Last of Us"},
-          "source": {"youtube": "Pt1pOY3_W64"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "The Last of Us"
+          },
+          "source": {
+            "youtube": "Pt1pOY3_W64"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Thème principal",
-          "info": {"type": "jeu", "valeur": "God of War"},
-          "source": {"youtube": "jpyVfd8TyoI"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "God of War"
+          },
+          "source": {
+            "youtube": "jpyVfd8TyoI"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Greenpath",
-          "info": {"type": "jeu", "valeur": "Hollow Knight"},
-          "source": {"youtube": "fWquuWkHVP4"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Hollow Knight"
+          },
+          "source": {
+            "youtube": "fWquuWkHVP4"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Resurrections",
-          "info": {"type": "jeu", "valeur": "Celeste"},
-          "source": {"youtube": "SiI9zjtLHc8"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Celeste"
+          },
+          "source": {
+            "youtube": "SiI9zjtLHc8"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Last Surprise",
-          "info": {"type": "jeu", "valeur": "Persona 5"},
-          "source": {"youtube": "Ec4YbVP9R-A"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Persona 5"
+          },
+          "source": {
+            "youtube": "Ec4YbVP9R-A"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Life Will Change",
-          "info": {"type": "jeu", "valeur": "Persona 5"},
-          "source": {"youtube": "7LqTCYxFMlU"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Persona 5"
+          },
+          "source": {
+            "youtube": "7LqTCYxFMlU"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Thème principal",
-          "info": {"type": "jeu", "valeur": "Crash Bandicoot"},
-          "source": {"youtube": "QzG5QWcKTSc"},
-          "ecoute": {"debut": 0}
+          "info": {
+            "type": "jeu",
+            "valeur": "Crash Bandicoot"
+          },
+          "source": {
+            "youtube": "QzG5QWcKTSc"
+          },
+          "ecoute": {
+            "debut": 0
+          }
         },
         {
           "titre": "Artisans Home",
-          "info": {"type": "jeu", "valeur": "Spyro the Dragon"},
-          "source": {"youtube": "CduvEG1ItsM"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Spyro the Dragon"
+          },
+          "source": {
+            "youtube": "CduvEG1ItsM"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Spiral Mountain",
-          "info": {"type": "jeu", "valeur": "Banjo-Kazooie"},
-          "source": {"youtube": "3Q6gwUhPfY0"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Banjo-Kazooie"
+          },
+          "source": {
+            "youtube": "3Q6gwUhPfY0"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Castle Rock",
-          "info": {"type": "jeu", "valeur": "Rayman Legends"},
-          "source": {"youtube": "e8SgZybXor8"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Rayman Legends"
+          },
+          "source": {
+            "youtube": "e8SgZybXor8"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Out of Tartarus",
-          "info": {"type": "jeu", "valeur": "Hades"},
-          "source": {"youtube": "SqFaCDvHxU4"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Hades"
+          },
+          "source": {
+            "youtube": "SqFaCDvHxU4"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Thème principal",
-          "info": {"type": "jeu", "valeur": "Cyberpunk 2077"},
-          "source": {"youtube": "yvlP4KYW7BE"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Cyberpunk 2077"
+          },
+          "source": {
+            "youtube": "yvlP4KYW7BE"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Unshaken",
-          "info": {"type": "jeu", "valeur": "Red Dead Redemption 2"},
-          "source": {"youtube": "eP_0yz605Sw"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Red Dead Redemption 2"
+          },
+          "source": {
+            "youtube": "eP_0yz605Sw"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Far Away",
-          "info": {"type": "jeu", "valeur": "Red Dead Redemption"},
-          "source": {"youtube": "hRMtt8tES-U"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Red Dead Redemption"
+          },
+          "source": {
+            "youtube": "hRMtt8tES-U"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Musique du lobby",
-          "info": {"type": "jeu", "valeur": "Fortnite"},
-          "source": {"youtube": "2pCEreE6E0s"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Fortnite"
+          },
+          "source": {
+            "youtube": "2pCEreE6E0s"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Thème principal",
-          "info": {"type": "jeu", "valeur": "Overwatch"},
-          "source": {"youtube": "PDanWcodhOQ"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Overwatch"
+          },
+          "source": {
+            "youtube": "PDanWcodhOQ"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Thème principal",
-          "info": {"type": "jeu", "valeur": "Super Mario Bros. 3"},
-          "source": {"youtube": "Q_saM7I20pY"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Super Mario Bros. 3"
+          },
+          "source": {
+            "youtube": "Q_saM7I20pY"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Thème principal",
-          "info": {"type": "jeu", "valeur": "Yoshi's Island"},
-          "source": {"youtube": "DTpksvCC-hg"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Yoshi's Island"
+          },
+          "source": {
+            "youtube": "DTpksvCC-hg"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Corneria",
-          "info": {"type": "jeu", "valeur": "Star Fox"},
-          "source": {"youtube": "-GjdmkjOI7w"},
-          "ecoute": {"debut": 0}
+          "info": {
+            "type": "jeu",
+            "valeur": "Star Fox"
+          },
+          "source": {
+            "youtube": "-GjdmkjOI7w"
+          },
+          "ecoute": {
+            "debut": 0
+          }
         },
         {
           "titre": "Mute City",
-          "info": {"type": "jeu", "valeur": "F-Zero"},
-          "source": {"youtube": "U0TmPUNNlfc"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "F-Zero"
+          },
+          "source": {
+            "youtube": "U0TmPUNNlfc"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Thème principal",
-          "info": {"type": "jeu", "valeur": "Fire Emblem"},
-          "source": {"youtube": "v8n63LPCRMM"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Fire Emblem"
+          },
+          "source": {
+            "youtube": "v8n63LPCRMM"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Gaur Plain",
-          "info": {"type": "jeu", "valeur": "Xenoblade Chronicles"},
-          "source": {"youtube": "UDJtsfR51To"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Xenoblade Chronicles"
+          },
+          "source": {
+            "youtube": "UDJtsfR51To"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Thème principal",
-          "info": {"type": "jeu", "valeur": "Octopath Traveler"},
-          "source": {"youtube": "2uU2m3HqCGQ"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Octopath Traveler"
+          },
+          "source": {
+            "youtube": "2uU2m3HqCGQ"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Thème principal",
-          "info": {"type": "jeu", "valeur": "Ori and the Blind Forest"},
-          "source": {"youtube": "KekxsY7F2ts"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Ori and the Blind Forest"
+          },
+          "source": {
+            "youtube": "KekxsY7F2ts"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Beyond the Sea",
-          "info": {"type": "jeu", "valeur": "Bioshock"},
-          "source": {"youtube": "S3zCPCFtAZY"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Bioshock"
+          },
+          "source": {
+            "youtube": "S3zCPCFtAZY"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Apotheosis",
-          "info": {"type": "jeu", "valeur": "Journey"},
-          "source": {"youtube": "_e0ubtxtB6U"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Journey"
+          },
+          "source": {
+            "youtube": "_e0ubtxtB6U"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Grasswalk",
-          "info": {"type": "jeu", "valeur": "Plants vs. Zombies"},
-          "source": {"youtube": "43SfJem13jQ"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Plants vs. Zombies"
+          },
+          "source": {
+            "youtube": "43SfJem13jQ"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Thème d'Angry Birds",
-          "info": {"type": "jeu", "valeur": "Angry Birds"},
-          "source": {"youtube": "DehK_Y0TUbE"},
-          "ecoute": {"debut": 0}
+          "info": {
+            "type": "jeu",
+            "valeur": "Angry Birds"
+          },
+          "source": {
+            "youtube": "DehK_Y0TUbE"
+          },
+          "ecoute": {
+            "debut": 0
+          }
         },
         {
           "titre": "Thème principal",
-          "info": {"type": "jeu", "valeur": "FIFA"},
-          "source": {"youtube": "8w0X1bSrUHs"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "FIFA"
+          },
+          "source": {
+            "youtube": "8w0X1bSrUHs"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Mode Achat",
-          "info": {"type": "jeu", "valeur": "The Sims"},
-          "source": {"youtube": "399YneFTwh0"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "The Sims"
+          },
+          "source": {
+            "youtube": "399YneFTwh0"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Thème principal",
-          "info": {"type": "jeu", "valeur": "Age of Empires II"},
-          "source": {"youtube": "MH-M4u3qHYA"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Age of Empires II"
+          },
+          "source": {
+            "youtube": "MH-M4u3qHYA"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Thème principal",
-          "info": {"type": "jeu", "valeur": "Metal Slug"},
-          "source": {"youtube": "GbSWBCNmaMs"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Metal Slug"
+          },
+          "source": {
+            "youtube": "GbSWBCNmaMs"
+          },
+          "ecoute": {
+            "debut": 15
+          }
         },
         {
           "titre": "Thème de Monkey Island",
-          "info": {"type": "jeu", "valeur": "Monkey Island"},
-          "source": {"youtube": "FoT5qK6hpbw"},
-          "ecoute": {"debut": 0}
+          "info": {
+            "type": "jeu",
+            "valeur": "Monkey Island"
+          },
+          "source": {
+            "youtube": "FoT5qK6hpbw"
+          },
+          "ecoute": {
+            "debut": 0
+          }
         },
         {
           "titre": "Thème principal",
-          "info": {"type": "jeu", "valeur": "Prince of Persia"},
-          "source": {"youtube": "82nZITH6uC0"},
-          "ecoute": {"debut": 15}
+          "info": {
+            "type": "jeu",
+            "valeur": "Prince of Persia"
+          },
+          "source": {
+            "youtube": "82nZITH6uC0"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Halo Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Halo"
+          },
+          "source": {
+            "youtube": "0jXTBAGv9ZQ"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "BFG Division",
+          "info": {
+            "type": "jeu",
+            "valeur": "Doom (2016)"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Rip & Tear",
+          "info": {
+            "type": "jeu",
+            "valeur": "Doom Eternal"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Bury the Light",
+          "info": {
+            "type": "jeu",
+            "valeur": "Devil May Cry 5"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Devil Trigger",
+          "info": {
+            "type": "jeu",
+            "valeur": "Devil May Cry 5"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "I Really Want to Stay at Your House",
+          "info": {
+            "type": "jeu",
+            "valeur": "Cyberpunk 2077"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Silver for Monsters",
+          "info": {
+            "type": "jeu",
+            "valeur": "The Witcher 3"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Vigil",
+          "info": {
+            "type": "jeu",
+            "valeur": "Mass Effect"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Suicide Mission",
+          "info": {
+            "type": "jeu",
+            "valeur": "Mass Effect 2"
+          },
+          "source": {
+            "youtube": "ZQy8dqzV56A"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Leaving Earth",
+          "info": {
+            "type": "jeu",
+            "valeur": "Mass Effect 3"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "San Andreas Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "GTA: San Andreas"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Welcome to Los Santos",
+          "info": {
+            "type": "jeu",
+            "valeur": "GTA V"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "The Best Is Yet to Come",
+          "info": {
+            "type": "jeu",
+            "valeur": "Metal Gear Solid"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Snake Eater",
+          "info": {
+            "type": "jeu",
+            "valeur": "Metal Gear Solid 3"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Sins of the Father",
+          "info": {
+            "type": "jeu",
+            "valeur": "Metal Gear Solid V"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "American Venom",
+          "info": {
+            "type": "jeu",
+            "valeur": "Red Dead Redemption 2"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Down by the River",
+          "info": {
+            "type": "jeu",
+            "valeur": "Baldur's Gate 3"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Raphael's Final Act",
+          "info": {
+            "type": "jeu",
+            "valeur": "Baldur's Gate 3"
+          },
+          "source": {
+            "youtube": "zCDr8-YXhMc"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Gwyn, Lord of Cinder",
+          "info": {
+            "type": "jeu",
+            "valeur": "Dark Souls"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Ludwig, the Holy Blade",
+          "info": {
+            "type": "jeu",
+            "valeur": "Bloodborne"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Cleric Beast",
+          "info": {
+            "type": "jeu",
+            "valeur": "Bloodborne"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Ghost of Tsushima"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Aloy's Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Horizon Zero Dawn"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Thème principal",
+          "info": {
+            "type": "jeu",
+            "valeur": "Marvel's Spider-Man"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Baka Mitai",
+          "info": {
+            "type": "jeu",
+            "valeur": "Yakuza 0"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Simple and Clean",
+          "info": {
+            "type": "jeu",
+            "valeur": "Kingdom Hearts"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Weight of the World",
+          "info": {
+            "type": "jeu",
+            "valeur": "NieR: Automata"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "City Ruins",
+          "info": {
+            "type": "jeu",
+            "valeur": "NieR: Automata"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Rivers in the Desert",
+          "info": {
+            "type": "jeu",
+            "valeur": "Persona 5"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Beneath the Mask",
+          "info": {
+            "type": "jeu",
+            "valeur": "Persona 5"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Will the Circle Be Unbroken",
+          "info": {
+            "type": "jeu",
+            "valeur": "BioShock Infinite"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Save Room Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Resident Evil"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Go Tell Aunt Rhody",
+          "info": {
+            "type": "jeu",
+            "valeur": "Resident Evil 7"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "The Only Thing I Know For Real",
+          "info": {
+            "type": "jeu",
+            "valeur": "Metal Gear Rising"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Rules of Nature",
+          "info": {
+            "type": "jeu",
+            "valeur": "Metal Gear Rising"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "It Has To Be This Way",
+          "info": {
+            "type": "jeu",
+            "valeur": "Metal Gear Rising"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Warriors",
+          "info": {
+            "type": "jeu",
+            "valeur": "League of Legends"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Legends Never Die",
+          "info": {
+            "type": "jeu",
+            "valeur": "League of Legends"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Rise",
+          "info": {
+            "type": "jeu",
+            "valeur": "League of Legends"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "POP/STARS",
+          "info": {
+            "type": "jeu",
+            "valeur": "League of Legends"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Battlefield 1942"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Call of Duty: Modern Warfare 2"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Secunda",
+          "info": {
+            "type": "jeu",
+            "valeur": "Skyrim"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Morrowind Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "The Elder Scrolls III: Morrowind"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Oblivion Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "The Elder Scrolls IV: Oblivion"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "A Beautiful Song",
+          "info": {
+            "type": "jeu",
+            "valeur": "NieR: Automata"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Die House",
+          "info": {
+            "type": "jeu",
+            "valeur": "Cuphead"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Floral Fury",
+          "info": {
+            "type": "jeu",
+            "valeur": "Cuphead"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "In the Blood",
+          "info": {
+            "type": "jeu",
+            "valeur": "Hades"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Good Riddance",
+          "info": {
+            "type": "jeu",
+            "valeur": "Hades"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "City of Tears",
+          "info": {
+            "type": "jeu",
+            "valeur": "Hollow Knight"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Mantis Lords",
+          "info": {
+            "type": "jeu",
+            "valeur": "Hollow Knight"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Sealed Vessel",
+          "info": {
+            "type": "jeu",
+            "valeur": "Hollow Knight"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "A Hat in Time Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "A Hat in Time"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Shovel Knight"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Disco Elysium"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "The Whirling-in-Rags",
+          "info": {
+            "type": "jeu",
+            "valeur": "Disco Elysium"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Outer Wilds Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Outer Wilds"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Travelers",
+          "info": {
+            "type": "jeu",
+            "valeur": "Outer Wilds"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Subnautica"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Abandon Ship",
+          "info": {
+            "type": "jeu",
+            "valeur": "Subnautica"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "A Plague Tale: Innocence"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Hellblade: Senua's Sacrifice"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Kena: Bridge of Spirits"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Sifu"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Tunic"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Death's Door"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Dredge"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Balatro"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Lethal Company"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Risk of Rain 2"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Con Lentitud Poderosa",
+          "info": {
+            "type": "jeu",
+            "valeur": "Risk of Rain 2"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Dead Cells"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Hotline Miami"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Hydrogen",
+          "info": {
+            "type": "jeu",
+            "valeur": "Hotline Miami"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Paris",
+          "info": {
+            "type": "jeu",
+            "valeur": "Hotline Miami"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Bramble Blast",
+          "info": {
+            "type": "jeu",
+            "valeur": "Donkey Kong Country 2"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Stickerbush Symphony",
+          "info": {
+            "type": "jeu",
+            "valeur": "Donkey Kong Country 2"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Terraria"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Overworld Day",
+          "info": {
+            "type": "jeu",
+            "valeur": "Terraria"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Among Us"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Fall Guys"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Rocket League"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Sea of Thieves"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Bosun Bill",
+          "info": {
+            "type": "jeu",
+            "valeur": "Sea of Thieves"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Pac-Man"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 0
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Space Invaders"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 0
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Galaga"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 0
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Contra"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 0
+          }
+        },
+        {
+          "titre": "The Moon",
+          "info": {
+            "type": "jeu",
+            "valeur": "DuckTales"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Punch-Out!!"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 0
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Double Dragon"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 0
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Golden Axe"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 0
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Streets of Rage 2"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Magical Sound Shower",
+          "info": {
+            "type": "jeu",
+            "valeur": "OutRun"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Shenmue"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Tekken 3"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Soulcalibur II"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Superman",
+          "info": {
+            "type": "jeu",
+            "valeur": "Tony Hawk's Pro Skater 2"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Lazy Generation",
+          "info": {
+            "type": "jeu",
+            "valeur": "Burnout 3: Takedown"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Riders on the Storm",
+          "info": {
+            "type": "jeu",
+            "valeur": "Need for Speed: Underground 2"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Wipeout"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Bomberman"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 0
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Lemmings"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 0
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Worms Armageddon"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 0
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "SimCity 2000"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "RollerCoaster Tycoon"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Half-Life 2"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Counter-Strike"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Team Fortress 2"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Left 4 Dead"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Deus Ex"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Max Payne"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Main Theme",
+          "info": {
+            "type": "jeu",
+            "valeur": "Splinter Cell"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Ave Maria",
+          "info": {
+            "type": "jeu",
+            "valeur": "Hitman: Blood Money"
+          },
+          "source": {
+            "youtube": ""
+          },
+          "ecoute": {
+            "debut": 15
+          }
         }
       ]
     }

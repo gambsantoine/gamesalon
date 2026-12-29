@@ -1,0 +1,832 @@
+{
+  "$schema": "../schema.json",
+  "themes": [
+    {
+      "theme": "Années 2020",
+      "emoji": "⚡",
+      "hue": 345,
+      "categorie": "Décennies",
+      "musiques": [
+        {
+          "titre": "Blinding Lights",
+          "info": {
+            "type": "artiste",
+            "valeur": "The Weeknd"
+          },
+          "source": {
+            "youtube": "fHI8X4OXluQ"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Save Your Tears",
+          "info": {
+            "type": "artiste",
+            "valeur": "The Weeknd"
+          },
+          "source": {
+            "youtube": "u6lihZAcy4s"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Levitating",
+          "info": {
+            "type": "artiste",
+            "valeur": "Dua Lipa"
+          },
+          "source": {
+            "youtube": "N000qglmmY0"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Physical",
+          "info": {
+            "type": "artiste",
+            "valeur": "Dua Lipa"
+          },
+          "source": {
+            "youtube": "Yegn0dZ-BfY"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Houdini",
+          "info": {
+            "type": "artiste",
+            "valeur": "Dua Lipa"
+          },
+          "source": {
+            "youtube": "l8QHA_Nbyho"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "As It Was",
+          "info": {
+            "type": "artiste",
+            "valeur": "Harry Styles"
+          },
+          "source": {
+            "youtube": "H5v3kku4y6Q"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Watermelon Sugar",
+          "info": {
+            "type": "artiste",
+            "valeur": "Harry Styles"
+          },
+          "source": {
+            "youtube": "7-x3uD5z1bQ"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Flowers",
+          "info": {
+            "type": "artiste",
+            "valeur": "Miley Cyrus"
+          },
+          "source": {
+            "youtube": "G7KNmW9a75Y"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "drivers license",
+          "info": {
+            "type": "artiste",
+            "valeur": "Olivia Rodrigo"
+          },
+          "source": {
+            "youtube": "ZmDBbnmKpqQ"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "good 4 u",
+          "info": {
+            "type": "artiste",
+            "valeur": "Olivia Rodrigo"
+          },
+          "source": {
+            "youtube": "aeDdS9aIpck"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "vampire",
+          "info": {
+            "type": "artiste",
+            "valeur": "Olivia Rodrigo"
+          },
+          "source": {
+            "youtube": "RXdABv5O4qc"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Cruel Summer",
+          "info": {
+            "type": "artiste",
+            "valeur": "Taylor Swift"
+          },
+          "source": {
+            "youtube": "aC9HkZW2hZk"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Anti-Hero",
+          "info": {
+            "type": "artiste",
+            "valeur": "Taylor Swift"
+          },
+          "source": {
+            "youtube": "b1kbLwvqugk"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Fortnight",
+          "info": {
+            "type": "artiste",
+            "valeur": "Taylor Swift & Post Malone"
+          },
+          "source": {
+            "youtube": "q3zqJs7JUCQ"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "STAY",
+          "info": {
+            "type": "artiste",
+            "valeur": "The Kid LAROI & Justin Bieber"
+          },
+          "source": {
+            "youtube": "rkYlZnIbe2E"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Peaches",
+          "info": {
+            "type": "artiste",
+            "valeur": "Justin Bieber"
+          },
+          "source": {
+            "youtube": "tQ0yjYUFKAE"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Heat Waves",
+          "info": {
+            "type": "artiste",
+            "valeur": "Glass Animals"
+          },
+          "source": {
+            "youtube": "mRD0-GxqHVo"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Bad Habits",
+          "info": {
+            "type": "artiste",
+            "valeur": "Ed Sheeran"
+          },
+          "source": {
+            "youtube": "orJSJGHjBLI"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Shivers",
+          "info": {
+            "type": "artiste",
+            "valeur": "Ed Sheeran"
+          },
+          "source": {
+            "youtube": "TQGkZ5oGmuw"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Kill Bill",
+          "info": {
+            "type": "artiste",
+            "valeur": "SZA"
+          },
+          "source": {
+            "youtube": "AdEKgwUqPKI"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Snooze",
+          "info": {
+            "type": "artiste",
+            "valeur": "SZA"
+          },
+          "source": {
+            "youtube": "LDY_XyxBu8A"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Creepin'",
+          "info": {
+            "type": "artiste",
+            "valeur": "Metro Boomin & The Weeknd"
+          },
+          "source": {
+            "youtube": "61ymOWwOwuk"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Calm Down",
+          "info": {
+            "type": "artiste",
+            "valeur": "Rema & Selena Gomez"
+          },
+          "source": {
+            "youtube": "WcIcVapfqXw"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Unholy",
+          "info": {
+            "type": "artiste",
+            "valeur": "Sam Smith & Kim Petras"
+          },
+          "source": {
+            "youtube": "dsEmz4q1RGw"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Espresso",
+          "info": {
+            "type": "artiste",
+            "valeur": "Sabrina Carpenter"
+          },
+          "source": {
+            "youtube": "51zjlMhdSTE"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Please Please Please",
+          "info": {
+            "type": "artiste",
+            "valeur": "Sabrina Carpenter"
+          },
+          "source": {
+            "youtube": "cF1Na4AIecM"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Taste",
+          "info": {
+            "type": "artiste",
+            "valeur": "Sabrina Carpenter"
+          },
+          "source": {
+            "youtube": "KEG7b851Ric"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Birds of a Feather",
+          "info": {
+            "type": "artiste",
+            "valeur": "Billie Eilish"
+          },
+          "source": {
+            "youtube": "ZFUANtR97L0"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Happier Than Ever",
+          "info": {
+            "type": "artiste",
+            "valeur": "Billie Eilish"
+          },
+          "source": {
+            "youtube": "5GJWxDKyk3A"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "What Was I Made For?",
+          "info": {
+            "type": "artiste",
+            "valeur": "Billie Eilish"
+          },
+          "source": {
+            "youtube": "cW8VLC9nnTo"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Die with a Smile",
+          "info": {
+            "type": "artiste",
+            "valeur": "Lady Gaga & Bruno Mars"
+          },
+          "source": {
+            "youtube": "kPa7bsKwL-c"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "APT.",
+          "info": {
+            "type": "artiste",
+            "valeur": "ROSÉ & Bruno Mars"
+          },
+          "source": {
+            "youtube": "ekr2nIex040"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Beautiful Things",
+          "info": {
+            "type": "artiste",
+            "valeur": "Benson Boone"
+          },
+          "source": {
+            "youtube": "Oa_RSwwpPaA"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Lose Control",
+          "info": {
+            "type": "artiste",
+            "valeur": "Teddy Swims"
+          },
+          "source": {
+            "youtube": "FkOpwodhROI"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Greedy",
+          "info": {
+            "type": "artiste",
+            "valeur": "Tate McRae"
+          },
+          "source": {
+            "youtube": "izJWjfAFgnk"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Water",
+          "info": {
+            "type": "artiste",
+            "valeur": "Tyla"
+          },
+          "source": {
+            "youtube": "wlmUnWLaeog"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "I'm Good (Blue)",
+          "info": {
+            "type": "artiste",
+            "valeur": "David Guetta & Bebe Rexha"
+          },
+          "source": {
+            "youtube": "90RLzVUuXe4"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Montero (Call Me By Your Name)",
+          "info": {
+            "type": "artiste",
+            "valeur": "Lil Nas X"
+          },
+          "source": {
+            "youtube": "6swmTBVI83k"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Industry Baby",
+          "info": {
+            "type": "artiste",
+            "valeur": "Lil Nas X & Jack Harlow"
+          },
+          "source": {
+            "youtube": "UTHLKHL_whs"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Kiss Me More",
+          "info": {
+            "type": "artiste",
+            "valeur": "Doja Cat & SZA"
+          },
+          "source": {
+            "youtube": "Ejz6DXd4ZOc"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Paint The Town Red",
+          "info": {
+            "type": "artiste",
+            "valeur": "Doja Cat"
+          },
+          "source": {
+            "youtube": "m4_9TFeMfJE"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Say So",
+          "info": {
+            "type": "artiste",
+            "valeur": "Doja Cat"
+          },
+          "source": {
+            "youtube": "pok8H_KF1FA"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Good Luck, Babe!",
+          "info": {
+            "type": "artiste",
+            "valeur": "Chappell Roan"
+          },
+          "source": {
+            "youtube": "U_Lz_MG35hM"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Pink Pony Club",
+          "info": {
+            "type": "artiste",
+            "valeur": "Chappell Roan"
+          },
+          "source": {
+            "youtube": "GR3Liudev18"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "A Bar Song (Tipsy)",
+          "info": {
+            "type": "artiste",
+            "valeur": "Shaboozey"
+          },
+          "source": {
+            "youtube": "t7bQwwqW-Hc"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Too Sweet",
+          "info": {
+            "type": "artiste",
+            "valeur": "Hozier"
+          },
+          "source": {
+            "youtube": "IN-PeAZDi7g"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Texas Hold 'Em",
+          "info": {
+            "type": "artiste",
+            "valeur": "Beyoncé"
+          },
+          "source": {
+            "youtube": "238Z4YaPD1g"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "CUFF IT",
+          "info": {
+            "type": "artiste",
+            "valeur": "Beyoncé"
+          },
+          "source": {
+            "youtube": "yrtWLyp5gLI"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Break My Soul",
+          "info": {
+            "type": "artiste",
+            "valeur": "Beyoncé"
+          },
+          "source": {
+            "youtube": "yjki-9Pthh0"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Not Like Us",
+          "info": {
+            "type": "artiste",
+            "valeur": "Kendrick Lamar"
+          },
+          "source": {
+            "youtube": "H58vbez_m4E"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "luther",
+          "info": {
+            "type": "artiste",
+            "valeur": "Kendrick Lamar & SZA"
+          },
+          "source": {
+            "youtube": "sNY_2TEmzho"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Before You Go",
+          "info": {
+            "type": "artiste",
+            "valeur": "Lewis Capaldi"
+          },
+          "source": {
+            "youtube": "QQVa4xCf8JY"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Easy On Me",
+          "info": {
+            "type": "artiste",
+            "valeur": "Adele"
+          },
+          "source": {
+            "youtube": "H9NJenpBV2I"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "We Don't Talk About Bruno",
+          "info": {
+            "type": "artiste",
+            "valeur": "Encanto"
+          },
+          "source": {
+            "youtube": "bvWRMAU6V-c"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Seven",
+          "info": {
+            "type": "artiste",
+            "valeur": "Jungkook & Latto"
+          },
+          "source": {
+            "youtube": "QU9c0053UAU"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Dynamite",
+          "info": {
+            "type": "artiste",
+            "valeur": "BTS"
+          },
+          "source": {
+            "youtube": "gdZLi9oWNZg"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Butter",
+          "info": {
+            "type": "artiste",
+            "valeur": "BTS"
+          },
+          "source": {
+            "youtube": "WMweEpGlu_U"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Pink Venom",
+          "info": {
+            "type": "artiste",
+            "valeur": "BLACKPINK"
+          },
+          "source": {
+            "youtube": "gQlMMD8auMs"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Ordinary",
+          "info": {
+            "type": "artiste",
+            "valeur": "Alex Warren"
+          },
+          "source": {
+            "youtube": "u2ah9tWTkmk"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Golden",
+          "info": {
+            "type": "artiste",
+            "valeur": "HUNTR/X"
+          },
+          "source": {
+            "youtube": "81_5M8YRsRc"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Manchild",
+          "info": {
+            "type": "artiste",
+            "valeur": "Sabrina Carpenter"
+          },
+          "source": {
+            "youtube": "aSugSGCC12I"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Messy",
+          "info": {
+            "type": "artiste",
+            "valeur": "Lola Young"
+          },
+          "source": {
+            "youtube": "k-k2_Liofy8"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Anxiety",
+          "info": {
+            "type": "artiste",
+            "valeur": "Doechii"
+          },
+          "source": {
+            "youtube": "riCP9x31Kuk"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        }
+      ]
+    }
+  ]
+}

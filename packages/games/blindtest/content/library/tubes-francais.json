@@ -12,329 +12,795 @@
           "info": {"type": "artiste", "valeur": "Stromae"},
           "source": {"itunes": "Alors on danse Stromae"},
           "ecoute": {"duree": 15},
-          "question": {"demande": "titre", "reponse": "Alors on danse", "fausses": ["Papaoutai", "Formidable", "Tous les mêmes"]}
+          "question": {
+            "demande": "titre",
+            "reponse": "Alors on danse",
+            "fausses": [
+              "Papaoutai",
+              "Formidable",
+              "Tous les mêmes"
+            ]
+          }
         },
         {
           "titre": "Papaoutai",
           "info": {"type": "artiste", "valeur": "Stromae"},
           "source": {"itunes": "Papaoutai Stromae"},
           "ecoute": {"duree": 15},
-          "question": {"demande": "info", "reponse": "Stromae", "fausses": ["Angèle", "Christine and the Queens", "Orelsan"]}
+          "question": {
+            "demande": "info",
+            "reponse": "Stromae",
+            "fausses": [
+              "Angèle",
+              "Christine and the Queens",
+              "Orelsan"
+            ]
+          }
         },
         {
           "titre": "Je veux",
           "info": {"type": "artiste", "valeur": "ZAZ"},
           "source": {"itunes": "Je veux ZAZ"},
           "ecoute": {"duree": 15},
-          "question": {"demande": "titre", "reponse": "Je veux", "fausses": ["Les Passants", "On ira", "Éblouie par la nuit"]}
+          "question": {
+            "demande": "titre",
+            "reponse": "Je veux",
+            "fausses": [
+              "Les Passants",
+              "On ira",
+              "Éblouie par la nuit"
+            ]
+          }
         },
         {
           "titre": "Dernière danse",
           "info": {"type": "artiste", "valeur": "Indila"},
           "source": {"itunes": "Dernière danse Indila"},
           "ecoute": {"duree": 15},
-          "question": {"demande": "titre", "reponse": "Dernière danse", "fausses": ["Love Story", "Tourner dans le vide", "S.O.S"]}
+          "question": {
+            "demande": "titre",
+            "reponse": "Dernière danse",
+            "fausses": [
+              "Love Story",
+              "Tourner dans le vide",
+              "S.O.S"
+            ]
+          }
         },
         {
           "titre": "La Vie en rose",
           "info": {"type": "artiste", "valeur": "Édith Piaf"},
           "source": {"itunes": "La Vie en rose Édith Piaf"},
           "ecoute": {"duree": 20},
-          "question": {"demande": "titre", "reponse": "La Vie en rose", "fausses": ["Hymne à l'amour", "Milord", "La Foule"]}
+          "question": {
+            "demande": "titre",
+            "reponse": "La Vie en rose",
+            "fausses": [
+              "Hymne à l'amour",
+              "Milord",
+              "La Foule"
+            ]
+          }
         },
         {
           "titre": "Non, je ne regrette rien",
           "info": {"type": "artiste", "valeur": "Édith Piaf"},
           "source": {"itunes": "Non, je ne regrette rien Édith Piaf"},
           "ecoute": {"duree": 20},
-          "question": {"demande": "info", "reponse": "Édith Piaf", "fausses": ["Dalida", "Barbara", "Juliette Gréco"]}
+          "question": {
+            "demande": "info",
+            "reponse": "Édith Piaf",
+            "fausses": [
+              "Dalida",
+              "Barbara",
+              "Juliette Gréco"
+            ]
+          }
         },
         {
           "titre": "Ne me quitte pas",
           "info": {"type": "artiste", "valeur": "Jacques Brel"},
           "source": {"itunes": "Ne me quitte pas Jacques Brel"},
           "ecoute": {"duree": 20},
-          "question": {"demande": "titre", "reponse": "Ne me quitte pas", "fausses": ["Amsterdam", "Le Plat Pays", "Les Vieux"]}
+          "question": {
+            "demande": "titre",
+            "reponse": "Ne me quitte pas",
+            "fausses": [
+              "Amsterdam",
+              "Le Plat Pays",
+              "Les Vieux"
+            ]
+          }
         },
         {
           "titre": "La Bohème",
           "info": {"type": "artiste", "valeur": "Charles Aznavour"},
           "source": {"itunes": "La Bohème Charles Aznavour"},
           "ecoute": {"duree": 20},
-          "question": {"demande": "titre", "reponse": "La Bohème", "fausses": ["Hier encore", "Emmenez-moi", "Comme ils disent"]}
+          "question": {
+            "demande": "titre",
+            "reponse": "La Bohème",
+            "fausses": [
+              "Hier encore",
+              "Emmenez-moi",
+              "Comme ils disent"
+            ]
+          }
         },
         {
           "titre": "Les Champs-Élysées",
           "info": {"type": "artiste", "valeur": "Joe Dassin"},
           "source": {"itunes": "Les Champs-Élysées Joe Dassin"},
           "ecoute": {"duree": 15},
-          "question": {"demande": "titre", "reponse": "Les Champs-Élysées", "fausses": ["L'Été indien", "Salut les amoureux", "Si tu t'appelles mélancolie"]}
+          "question": {
+            "demande": "titre",
+            "reponse": "Les Champs-Élysées",
+            "fausses": [
+              "L'Été indien",
+              "Salut les amoureux",
+              "Si tu t'appelles mélancolie"
+            ]
+          }
         },
         {
           "titre": "L'Été indien",
           "info": {"type": "artiste", "valeur": "Joe Dassin"},
           "source": {"itunes": "L'Été indien Joe Dassin"},
           "ecoute": {"duree": 15},
-          "question": {"demande": "info", "reponse": "Joe Dassin", "fausses": ["Michel Delpech", "Claude François", "Gérard Lenorman"]}
+          "question": {
+            "demande": "info",
+            "reponse": "Joe Dassin",
+            "fausses": [
+              "Michel Delpech",
+              "Claude François",
+              "Gérard Lenorman"
+            ]
+          }
         },
         {
           "titre": "Ella, elle l'a",
           "info": {"type": "artiste", "valeur": "France Gall"},
           "source": {"itunes": "Ella, elle l'a France Gall"},
           "ecoute": {"duree": 15},
-          "question": {"demande": "titre", "reponse": "Ella, elle l'a", "fausses": ["Résiste", "Évidemment", "Babacar"]}
+          "question": {
+            "demande": "titre",
+            "reponse": "Ella, elle l'a",
+            "fausses": [
+              "Résiste",
+              "Évidemment",
+              "Babacar"
+            ]
+          }
         },
         {
           "titre": "Résiste",
           "info": {"type": "artiste", "valeur": "France Gall"},
           "source": {"itunes": "Résiste France Gall"},
           "ecoute": {"duree": 15},
-          "question": {"demande": "info", "reponse": "France Gall", "fausses": ["Sylvie Vartan", "Véronique Sanson", "Françoise Hardy"]}
+          "question": {
+            "demande": "info",
+            "reponse": "France Gall",
+            "fausses": [
+              "Sylvie Vartan",
+              "Véronique Sanson",
+              "Françoise Hardy"
+            ]
+          }
         },
         {
           "titre": "Je t'aime… moi non plus",
           "info": {"type": "artiste", "valeur": "Serge Gainsbourg & Jane Birkin"},
           "source": {"itunes": "Je t'aime moi non plus Serge Gainsbourg"},
           "ecoute": {"duree": 15},
-          "question": {"demande": "titre", "reponse": "Je t'aime… moi non plus", "fausses": ["La Javanaise", "Bonnie and Clyde", "Initials B.B."]}
+          "question": {
+            "demande": "titre",
+            "reponse": "Je t'aime… moi non plus",
+            "fausses": [
+              "La Javanaise",
+              "Bonnie and Clyde",
+              "Initials B.B."
+            ]
+          }
         },
         {
           "titre": "Le Sud",
           "info": {"type": "artiste", "valeur": "Nino Ferrer"},
           "source": {"itunes": "Le Sud Nino Ferrer"},
           "ecoute": {"duree": 15},
-          "question": {"demande": "titre", "reponse": "Le Sud", "fausses": ["Mirza", "Les Cornichons", "La Maison près de la fontaine"]}
+          "question": {
+            "demande": "titre",
+            "reponse": "Le Sud",
+            "fausses": [
+              "Mirza",
+              "Les Cornichons",
+              "La Maison près de la fontaine"
+            ]
+          }
         },
         {
           "titre": "Foule sentimentale",
           "info": {"type": "artiste", "valeur": "Alain Souchon"},
           "source": {"itunes": "Foule sentimentale Alain Souchon"},
           "ecoute": {"duree": 15},
-          "question": {"demande": "titre", "reponse": "Foule sentimentale", "fausses": ["Allo maman bobo", "Quand j'serai K.O.", "J'ai dix ans"]}
+          "question": {
+            "demande": "titre",
+            "reponse": "Foule sentimentale",
+            "fausses": [
+              "Allo maman bobo",
+              "Quand j'serai K.O.",
+              "J'ai dix ans"
+            ]
+          }
         },
         {
           "titre": "Mistral gagnant",
           "info": {"type": "artiste", "valeur": "Renaud"},
           "source": {"itunes": "Mistral gagnant Renaud"},
           "ecoute": {"duree": 20},
-          "question": {"demande": "titre", "reponse": "Mistral gagnant", "fausses": ["Dès que le vent soufflera", "Manu", "Hexagone"]}
+          "question": {
+            "demande": "titre",
+            "reponse": "Mistral gagnant",
+            "fausses": [
+              "Dès que le vent soufflera",
+              "Manu",
+              "Hexagone"
+            ]
+          }
         },
         {
           "titre": "Les Lacs du Connemara",
           "info": {"type": "artiste", "valeur": "Michel Sardou"},
           "source": {"itunes": "Les Lacs du Connemara Michel Sardou"},
           "ecoute": {"duree": 20},
-          "question": {"demande": "titre", "reponse": "Les Lacs du Connemara", "fausses": ["Je vais t'aimer", "La Maladie d'amour", "Je suis pour"]}
+          "question": {
+            "demande": "titre",
+            "reponse": "Les Lacs du Connemara",
+            "fausses": [
+              "Je vais t'aimer",
+              "La Maladie d'amour",
+              "Je suis pour"
+            ]
+          }
         },
         {
           "titre": "Allumer le feu",
           "info": {"type": "artiste", "valeur": "Johnny Hallyday"},
           "source": {"itunes": "Allumer le feu Johnny Hallyday"},
           "ecoute": {"duree": 15},
-          "question": {"demande": "info", "reponse": "Johnny Hallyday", "fausses": ["Eddy Mitchell", "Hugues Aufray", "Michel Sardou"]}
+          "question": {
+            "demande": "info",
+            "reponse": "Johnny Hallyday",
+            "fausses": [
+              "Eddy Mitchell",
+              "Hugues Aufray",
+              "Michel Sardou"
+            ]
+          }
         },
         {
           "titre": "Que je t'aime",
           "info": {"type": "artiste", "valeur": "Johnny Hallyday"},
           "source": {"itunes": "Que je t'aime Johnny Hallyday"},
           "ecoute": {"duree": 15},
-          "question": {"demande": "titre", "reponse": "Que je t'aime", "fausses": ["Je te promets", "Gabrielle", "Le Pénitencier"]}
+          "question": {
+            "demande": "titre",
+            "reponse": "Que je t'aime",
+            "fausses": [
+              "Je te promets",
+              "Gabrielle",
+              "Le Pénitencier"
+            ]
+          }
         },
         {
           "titre": "Comme d'habitude",
           "info": {"type": "artiste", "valeur": "Claude François"},
           "source": {"itunes": "Comme d'habitude Claude François"},
           "ecoute": {"duree": 15},
-          "question": {"demande": "titre", "reponse": "Comme d'habitude", "fausses": ["Cette année-là", "Alexandrie Alexandra", "Le Téléphone pleure"]}
+          "question": {
+            "demande": "titre",
+            "reponse": "Comme d'habitude",
+            "fausses": [
+              "Cette année-là",
+              "Alexandrie Alexandra",
+              "Le Téléphone pleure"
+            ]
+          }
         },
         {
           "titre": "Alexandrie Alexandra",
           "info": {"type": "artiste", "valeur": "Claude François"},
           "source": {"itunes": "Alexandrie Alexandra Claude François"},
           "ecoute": {"duree": 15},
-          "question": {"demande": "info", "reponse": "Claude François", "fausses": ["Joe Dassin", "Michel Delpech", "Sacha Distel"]}
+          "question": {
+            "demande": "info",
+            "reponse": "Claude François",
+            "fausses": [
+              "Joe Dassin",
+              "Michel Delpech",
+              "Sacha Distel"
+            ]
+          }
         },
         {
           "titre": "Voyage voyage",
           "info": {"type": "artiste", "valeur": "Desireless"},
           "source": {"itunes": "Voyage voyage Desireless"},
           "ecoute": {"duree": 15},
-          "question": {"demande": "titre", "reponse": "Voyage voyage", "fausses": ["Les Démons de minuit", "Besoin de rien, envie de toi", "Marcia Baïla"]}
+          "question": {
+            "demande": "titre",
+            "reponse": "Voyage voyage",
+            "fausses": [
+              "Les Démons de minuit",
+              "Besoin de rien, envie de toi",
+              "Marcia Baïla"
+            ]
+          }
         },
         {
           "titre": "Les Démons de minuit",
           "info": {"type": "artiste", "valeur": "Images"},
           "source": {"itunes": "Les Démons de minuit Images"},
           "ecoute": {"duree": 15},
-          "question": {"demande": "info", "reponse": "Images", "fausses": ["Début de Soirée", "Jacques Higelin", "Gold"]}
+          "question": {
+            "demande": "info",
+            "reponse": "Images",
+            "fausses": [
+              "Début de Soirée",
+              "Jacques Higelin",
+              "Gold"
+            ]
+          }
         },
         {
           "titre": "Désenchantée",
           "info": {"type": "artiste", "valeur": "Mylène Farmer"},
           "source": {"itunes": "Désenchantée Mylène Farmer"},
           "ecoute": {"duree": 15},
-          "question": {"demande": "titre", "reponse": "Désenchantée", "fausses": ["Libertine", "Sans contrefaçon", "Pourvu qu'elles soient douces"]}
+          "question": {
+            "demande": "titre",
+            "reponse": "Désenchantée",
+            "fausses": [
+              "Libertine",
+              "Sans contrefaçon",
+              "Pourvu qu'elles soient douces"
+            ]
+          }
         },
         {
           "titre": "Le Vent nous portera",
           "info": {"type": "artiste", "valeur": "Noir Désir"},
           "source": {"itunes": "Le Vent nous portera Noir Désir"},
           "ecoute": {"duree": 20},
-          "question": {"demande": "info", "reponse": "Noir Désir", "fausses": ["Indochine", "Téléphone", "Louise Attaque"]}
+          "question": {
+            "demande": "info",
+            "reponse": "Noir Désir",
+            "fausses": [
+              "Indochine",
+              "Téléphone",
+              "Louise Attaque"
+            ]
+          }
         },
         {
           "titre": "L'Aventurier",
           "info": {"type": "artiste", "valeur": "Indochine"},
           "source": {"itunes": "L'Aventurier Indochine"},
           "ecoute": {"duree": 15},
-          "question": {"demande": "titre", "reponse": "L'Aventurier", "fausses": ["3e sexe", "J'ai demandé à la lune", "Canary Bay"]}
+          "question": {
+            "demande": "titre",
+            "reponse": "L'Aventurier",
+            "fausses": [
+              "3e sexe",
+              "J'ai demandé à la lune",
+              "Canary Bay"
+            ]
+          }
         },
         {
           "titre": "Ça (c'est vraiment toi)",
           "info": {"type": "artiste", "valeur": "Téléphone"},
           "source": {"itunes": "Ça c'est vraiment toi Téléphone"},
           "ecoute": {"duree": 15},
-          "question": {"demande": "titre", "reponse": "Ça (c'est vraiment toi)", "fausses": ["Cendrillon", "Un autre monde", "Argent trop cher"]}
+          "question": {
+            "demande": "titre",
+            "reponse": "Ça (c'est vraiment toi)",
+            "fausses": [
+              "Cendrillon",
+              "Un autre monde",
+              "Argent trop cher"
+            ]
+          }
         },
         {
           "titre": "Je l'aime à mourir",
           "info": {"type": "artiste", "valeur": "Francis Cabrel"},
           "source": {"itunes": "Je l'aime à mourir Francis Cabrel"},
           "ecoute": {"duree": 20},
-          "question": {"demande": "titre", "reponse": "Je l'aime à mourir", "fausses": ["Petite Marie", "La Corrida", "Octobre"]}
+          "question": {
+            "demande": "titre",
+            "reponse": "Je l'aime à mourir",
+            "fausses": [
+              "Petite Marie",
+              "La Corrida",
+              "Octobre"
+            ]
+          }
         },
         {
           "titre": "Quand la musique est bonne",
           "info": {"type": "artiste", "valeur": "Jean-Jacques Goldman"},
           "source": {"itunes": "Quand la musique est bonne Jean-Jacques Goldman"},
           "ecoute": {"duree": 15},
-          "question": {"demande": "titre", "reponse": "Quand la musique est bonne", "fausses": ["Je te donne", "Au bout de mes rêves", "Puisque tu pars"]}
+          "question": {
+            "demande": "titre",
+            "reponse": "Quand la musique est bonne",
+            "fausses": [
+              "Je te donne",
+              "Au bout de mes rêves",
+              "Puisque tu pars"
+            ]
+          }
         },
         {
           "titre": "Là-bas",
           "info": {"type": "artiste", "valeur": "Jean-Jacques Goldman"},
           "source": {"itunes": "Là-bas Goldman Sirima"},
           "ecoute": {"duree": 15},
-          "question": {"demande": "info", "reponse": "Jean-Jacques Goldman", "fausses": ["Daniel Balavoine", "Francis Cabrel", "Michel Berger"]}
+          "question": {
+            "demande": "info",
+            "reponse": "Jean-Jacques Goldman",
+            "fausses": [
+              "Daniel Balavoine",
+              "Francis Cabrel",
+              "Michel Berger"
+            ]
+          }
         },
         {
           "titre": "SOS d'un terrien en détresse",
           "info": {"type": "artiste", "valeur": "Daniel Balavoine"},
           "source": {"itunes": "SOS d'un terrien en détresse Balavoine"},
           "ecoute": {"duree": 20},
-          "question": {"demande": "titre", "reponse": "SOS d'un terrien en détresse", "fausses": ["Le Chanteur", "L'Aziza", "Dieu que c'est beau"]}
+          "question": {
+            "demande": "titre",
+            "reponse": "SOS d'un terrien en détresse",
+            "fausses": [
+              "Le Chanteur",
+              "L'Aziza",
+              "Dieu que c'est beau"
+            ]
+          }
         },
         {
           "titre": "Gigi l'amoroso",
           "info": {"type": "artiste", "valeur": "Dalida"},
           "source": {"itunes": "Gigi l'amoroso Dalida"},
           "ecoute": {"duree": 20},
-          "question": {"demande": "titre", "reponse": "Gigi l'amoroso", "fausses": ["Bambino", "Paroles, paroles", "Salma ya salama"]}
+          "question": {
+            "demande": "titre",
+            "reponse": "Gigi l'amoroso",
+            "fausses": [
+              "Bambino",
+              "Paroles, paroles",
+              "Salma ya salama"
+            ]
+          }
         },
         {
           "titre": "Santiano",
           "info": {"type": "artiste", "valeur": "Hugues Aufray"},
           "source": {"itunes": "Santiano Hugues Aufray"},
           "ecoute": {"duree": 20},
-          "question": {"demande": "titre", "reponse": "Santiano", "fausses": ["Céline", "Stewball", "Hasta luego"]}
+          "question": {
+            "demande": "titre",
+            "reponse": "Santiano",
+            "fausses": [
+              "Céline",
+              "Stewball",
+              "Hasta luego"
+            ]
+          }
         },
         {
           "titre": "Moi... Lolita",
           "info": {"type": "artiste", "valeur": "Alizée"},
           "source": {"itunes": "Moi... Lolita Alizée"},
           "ecoute": {"duree": 15},
-          "question": {"demande": "titre", "reponse": "Moi... Lolita", "fausses": ["J'en ai marre !", "Gourmandises", "J'ai pas vingt ans"]}
+          "question": {
+            "demande": "titre",
+            "reponse": "Moi... Lolita",
+            "fausses": [
+              "J'en ai marre !",
+              "Gourmandises",
+              "J'ai pas vingt ans"
+            ]
+          }
         },
         {
           "titre": "Bella",
           "info": {"type": "artiste", "valeur": "Maître Gims"},
           "source": {"itunes": "Bella Maître Gims"},
           "ecoute": {"duree": 15},
-          "question": {"demande": "titre", "reponse": "Bella", "fausses": ["Sapés comme jamais", "Zombie", "Je te pardonne"]}
+          "question": {
+            "demande": "titre",
+            "reponse": "Bella",
+            "fausses": [
+              "Sapés comme jamais",
+              "Zombie",
+              "Je te pardonne"
+            ]
+          }
         },
         {
           "titre": "Djadja",
           "info": {"type": "artiste", "valeur": "Aya Nakamura"},
           "source": {"itunes": "Djadja Aya Nakamura"},
           "ecoute": {"duree": 12},
-          "question": {"demande": "titre", "reponse": "Djadja", "fausses": ["Pookie", "Copines", "Jolie nana"]}
+          "question": {
+            "demande": "titre",
+            "reponse": "Djadja",
+            "fausses": [
+              "Pookie",
+              "Copines",
+              "Jolie nana"
+            ]
+          }
         },
         {
           "titre": "Dommage",
           "info": {"type": "artiste", "valeur": "Bigflo & Oli"},
           "source": {"itunes": "Dommage Bigflo & Oli"},
           "ecoute": {"duree": 15},
-          "question": {"demande": "info", "reponse": "Bigflo & Oli", "fausses": ["Soprano", "Nekfeu", "Black M"]}
+          "question": {
+            "demande": "info",
+            "reponse": "Bigflo & Oli",
+            "fausses": [
+              "Soprano",
+              "Nekfeu",
+              "Black M"
+            ]
+          }
         },
         {
           "titre": "Balance ton quoi",
           "info": {"type": "artiste", "valeur": "Angèle"},
           "source": {"itunes": "Balance ton quoi Angèle"},
           "ecoute": {"duree": 15},
-          "question": {"demande": "titre", "reponse": "Balance ton quoi", "fausses": ["Tout oublier", "Flou", "La Thune"]}
+          "question": {
+            "demande": "titre",
+            "reponse": "Balance ton quoi",
+            "fausses": [
+              "Tout oublier",
+              "Flou",
+              "La Thune"
+            ]
+          }
         },
         {
           "titre": "Jour 1",
           "info": {"type": "artiste", "valeur": "Louane"},
           "source": {"itunes": "Jour 1 Louane"},
           "ecoute": {"duree": 15},
-          "question": {"demande": "titre", "reponse": "Jour 1", "fausses": ["Avenir", "Maman", "Je vole"]}
+          "question": {
+            "demande": "titre",
+            "reponse": "Jour 1",
+            "fausses": [
+              "Avenir",
+              "Maman",
+              "Je vole"
+            ]
+          }
         },
         {
           "titre": "Andalouse",
           "info": {"type": "artiste", "valeur": "Kendji Girac"},
           "source": {"itunes": "Andalouse Kendji Girac"},
           "ecoute": {"duree": 15},
-          "question": {"demande": "titre", "reponse": "Andalouse", "fausses": ["Color Gitano", "Conmigo", "Me quemo"]}
+          "question": {
+            "demande": "titre",
+            "reponse": "Andalouse",
+            "fausses": [
+              "Color Gitano",
+              "Conmigo",
+              "Me quemo"
+            ]
+          }
         },
         {
           "titre": "Saint Claude",
           "info": {"type": "artiste", "valeur": "Christine and the Queens"},
           "source": {"itunes": "Saint Claude Christine and the Queens"},
           "ecoute": {"duree": 15},
-          "question": {"demande": "titre", "reponse": "Saint Claude", "fausses": ["Tilted", "Christine", "Damn, dis-moi"]}
+          "question": {
+            "demande": "titre",
+            "reponse": "Saint Claude",
+            "fausses": [
+              "Tilted",
+              "Christine",
+              "Damn, dis-moi"
+            ]
+          }
         },
         {
           "titre": "Week-end à Rome",
           "info": {"type": "artiste", "valeur": "Étienne Daho"},
           "source": {"itunes": "Week-end à Rome Étienne Daho"},
           "ecoute": {"duree": 15},
-          "question": {"demande": "titre", "reponse": "Week-end à Rome", "fausses": ["Des heures hindoues", "Tombé pour la France", "Le Premier Jour"]}
+          "question": {
+            "demande": "titre",
+            "reponse": "Week-end à Rome",
+            "fausses": [
+              "Des heures hindoues",
+              "Tombé pour la France",
+              "Le Premier Jour"
+            ]
+          }
         },
         {
           "titre": "En apesanteur",
           "info": {"type": "artiste", "valeur": "Calogero"},
           "source": {"itunes": "En apesanteur Calogero"},
           "ecoute": {"duree": 15},
-          "question": {"demande": "titre", "reponse": "En apesanteur", "fausses": ["Face à la mer", "Pomme C", "Yalla"]}
+          "question": {
+            "demande": "titre",
+            "reponse": "En apesanteur",
+            "fausses": [
+              "Face à la mer",
+              "Pomme C",
+              "Yalla"
+            ]
+          }
         },
         {
           "titre": "Et moi, et moi, et moi",
           "info": {"type": "artiste", "valeur": "Jacques Dutronc"},
           "source": {"itunes": "Et moi, et moi, et moi Jacques Dutronc"},
           "ecoute": {"duree": 20},
-          "question": {"demande": "titre", "reponse": "Et moi, et moi, et moi", "fausses": ["Les Cactus", "Les Playboys", "J'aime les filles"]}
+          "question": {
+            "demande": "titre",
+            "reponse": "Et moi, et moi, et moi",
+            "fausses": [
+              "Les Cactus",
+              "Les Playboys",
+              "J'aime les filles"
+            ]
+          }
         },
         {
           "titre": "La Mer",
           "info": {"type": "artiste", "valeur": "Charles Trenet"},
           "source": {"itunes": "La Mer Charles Trenet"},
           "ecoute": {"duree": 20},
-          "question": {"demande": "titre", "reponse": "La Mer", "fausses": ["Douce France", "Y'a d'la joie", "Boum !"]}
+          "question": {
+            "demande": "titre",
+            "reponse": "La Mer",
+            "fausses": [
+              "Douce France",
+              "Y'a d'la joie",
+              "Boum !"
+            ]
+          }
         },
         {
           "titre": "On ira tous au paradis",
           "info": {"type": "artiste", "valeur": "Michel Polnareff"},
           "source": {"itunes": "On ira tous au paradis Michel Polnareff"},
           "ecoute": {"duree": 20},
-          "question": {"demande": "titre", "reponse": "On ira tous au paradis", "fausses": ["Lettre à France", "Goodbye Marylou", "Qui a tué grand'maman ?"]}
+          "question": {
+            "demande": "titre",
+            "reponse": "On ira tous au paradis",
+            "fausses": [
+              "Lettre à France",
+              "Goodbye Marylou",
+              "Qui a tué grand'maman ?"
+            ]
+          }
         },
         {
           "titre": "Joe le taxi",
           "info": {"type": "artiste", "valeur": "Vanessa Paradis"},
           "source": {"itunes": "Joe le taxi Vanessa Paradis"},
           "ecoute": {"duree": 15},
-          "question": {"demande": "info", "reponse": "Vanessa Paradis", "fausses": ["Mylène Farmer", "Alizée", "Lio"]}
+          "question": {
+            "demande": "info",
+            "reponse": "Vanessa Paradis",
+            "fausses": [
+              "Mylène Farmer",
+              "Alizée",
+              "Lio"
+            ]
+          }
+        },
+        {
+          "titre": "On écrit sur les murs",
+          "info": {"type": "artiste", "valeur": "Kids United"},
+          "source": {"itunes": "On écrit sur les murs Kids United"},
+          "ecoute": {"duree": 15}
+        },
+        {
+          "titre": "Je m'en vais",
+          "info": {"type": "artiste", "valeur": "Vianney"},
+          "source": {"itunes": "Je m'en vais Vianney"},
+          "ecoute": {"duree": 15}
+        },
+        {
+          "titre": "Elle me dit",
+          "info": {"type": "artiste", "valeur": "MIKA"},
+          "source": {"itunes": "Elle me dit MIKA"},
+          "ecoute": {"duree": 15}
+        },
+        {
+          "titre": "J'ai demandé à la lune",
+          "info": {"type": "artiste", "valeur": "Indochine"},
+          "source": {"itunes": "J'ai demandé à la lune Indochine"},
+          "ecoute": {"duree": 15}
+        },
+        {
+          "titre": "Ma philosophie",
+          "info": {"type": "artiste", "valeur": "Amel Bent"},
+          "source": {"itunes": "Ma philosophie Amel Bent"},
+          "ecoute": {"duree": 15}
+        },
+        {
+          "titre": "Il est où le bonheur",
+          "info": {"type": "artiste", "valeur": "Christophe Maé"},
+          "source": {"itunes": "Il est où le bonheur Christophe Maé"},
+          "ecoute": {"duree": 15}
+        },
+        {
+          "titre": "L'Hymne de nos campagnes",
+          "info": {"type": "artiste", "valeur": "Tryo"},
+          "source": {"itunes": "L'Hymne de nos campagnes Tryo"},
+          "ecoute": {"duree": 15}
+        },
+        {
+          "titre": "Confessions nocturnes",
+          "info": {"type": "artiste", "valeur": "Diam's & Vitaa"},
+          "source": {"itunes": "Confessions nocturnes Diam's & Vitaa"},
+          "ecoute": {"duree": 15}
+        },
+        {
+          "titre": "Sensualité",
+          "info": {"type": "artiste", "valeur": "Axelle Red"},
+          "source": {"itunes": "Sensualité Axelle Red"},
+          "ecoute": {"duree": 15}
+        },
+        {
+          "titre": "Manhattan-Kaboul",
+          "info": {"type": "artiste", "valeur": "Renaud & Axelle Red"},
+          "source": {"itunes": "Manhattan-Kaboul Renaud & Axelle Red"},
+          "ecoute": {"duree": 15}
+        },
+        {
+          "titre": "Ma liberté de penser",
+          "info": {"type": "artiste", "valeur": "Florent Pagny"},
+          "source": {"itunes": "Ma liberté de penser Florent Pagny"},
+          "ecoute": {"duree": 15}
+        },
+        {
+          "titre": "Un homme debout",
+          "info": {"type": "artiste", "valeur": "Claudio Capéo"},
+          "source": {"itunes": "Un homme debout Claudio Capéo"},
+          "ecoute": {"duree": 15}
+        },
+        {
+          "titre": "Toi + Moi",
+          "info": {"type": "artiste", "valeur": "Grégoire"},
+          "source": {"itunes": "Toi + Moi Grégoire"},
+          "ecoute": {"duree": 15}
+        },
+        {
+          "titre": "Éblouie par la nuit",
+          "info": {"type": "artiste", "valeur": "ZAZ"},
+          "source": {"itunes": "Éblouie par la nuit ZAZ"},
+          "ecoute": {"duree": 15}
+        },
+        {
+          "titre": "Formidable",
+          "info": {"type": "artiste", "valeur": "Stromae"},
+          "source": {"itunes": "Formidable Stromae"},
+          "ecoute": {"duree": 15}
         }
       ]
     }

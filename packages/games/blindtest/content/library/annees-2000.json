@@ -1,0 +1,845 @@
+{
+  "$schema": "../schema.json",
+  "themes": [
+    {
+      "theme": "Années 2000",
+      "emoji": "📱",
+      "hue": 205,
+      "categorie": "Décennies",
+      "musiques": [
+        {
+          "titre": "Crazy in Love",
+          "info": {
+            "type": "artiste",
+            "valeur": "Beyoncé & Jay-Z"
+          },
+          "source": {
+            "youtube": "ViwtNLUqkMY"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Single Ladies",
+          "info": {
+            "type": "artiste",
+            "valeur": "Beyoncé"
+          },
+          "source": {
+            "youtube": "4m1EFMoRFvY"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Halo",
+          "info": {
+            "type": "artiste",
+            "valeur": "Beyoncé"
+          },
+          "source": {
+            "youtube": "bnVUHWCynig"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Toxic",
+          "info": {
+            "type": "artiste",
+            "valeur": "Britney Spears"
+          },
+          "source": {
+            "youtube": "LOZuxwVk7TU"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Oops!... I Did It Again",
+          "info": {
+            "type": "artiste",
+            "valeur": "Britney Spears"
+          },
+          "source": {
+            "youtube": "CduA0TULnow"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Umbrella",
+          "info": {
+            "type": "artiste",
+            "valeur": "Rihanna & Jay-Z"
+          },
+          "source": {
+            "youtube": "5ApuGPBPXMs"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Don't Stop the Music",
+          "info": {
+            "type": "artiste",
+            "valeur": "Rihanna"
+          },
+          "source": {
+            "youtube": "C75J03JXz24"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Poker Face",
+          "info": {
+            "type": "artiste",
+            "valeur": "Lady Gaga"
+          },
+          "source": {
+            "youtube": "bESGLojNYSo"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Bad Romance",
+          "info": {
+            "type": "artiste",
+            "valeur": "Lady Gaga"
+          },
+          "source": {
+            "youtube": "qrO4YZeyl0I"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Just Dance",
+          "info": {
+            "type": "artiste",
+            "valeur": "Lady Gaga"
+          },
+          "source": {
+            "youtube": "ACNwMzZejQQ"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "In the End",
+          "info": {
+            "type": "artiste",
+            "valeur": "Linkin Park"
+          },
+          "source": {
+            "youtube": "eVTXPUF4Oz4"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Numb",
+          "info": {
+            "type": "artiste",
+            "valeur": "Linkin Park"
+          },
+          "source": {
+            "youtube": "kXYiU_JCYtU"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Mr. Brightside",
+          "info": {
+            "type": "artiste",
+            "valeur": "The Killers"
+          },
+          "source": {
+            "youtube": "gGdGFtwCNBE"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Seven Nation Army",
+          "info": {
+            "type": "artiste",
+            "valeur": "The White Stripes"
+          },
+          "source": {
+            "youtube": "0J2QdDbelmY"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Hey Ya!",
+          "info": {
+            "type": "artiste",
+            "valeur": "OutKast"
+          },
+          "source": {
+            "youtube": "PWgvGjAhvIw"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Lose Yourself",
+          "info": {
+            "type": "artiste",
+            "valeur": "Eminem"
+          },
+          "source": {
+            "youtube": "_Yhyp-_hX2s"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Without Me",
+          "info": {
+            "type": "artiste",
+            "valeur": "Eminem"
+          },
+          "source": {
+            "youtube": "YVkUvmDQ3HY"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "The Real Slim Shady",
+          "info": {
+            "type": "artiste",
+            "valeur": "Eminem"
+          },
+          "source": {
+            "youtube": "eJO5HU_7_1w"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Stan",
+          "info": {
+            "type": "artiste",
+            "valeur": "Eminem & Dido"
+          },
+          "source": {
+            "youtube": "gOMhN-hfMtY"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "In Da Club",
+          "info": {
+            "type": "artiste",
+            "valeur": "50 Cent"
+          },
+          "source": {
+            "youtube": "5qm8PH4xAss"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Yeah!",
+          "info": {
+            "type": "artiste",
+            "valeur": "Usher"
+          },
+          "source": {
+            "youtube": "GxBSyx85Kp8"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Hips Don't Lie",
+          "info": {
+            "type": "artiste",
+            "valeur": "Shakira"
+          },
+          "source": {
+            "youtube": "DUT5rEU6pqM"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Whenever, Wherever",
+          "info": {
+            "type": "artiste",
+            "valeur": "Shakira"
+          },
+          "source": {
+            "youtube": "weRHyjj34ZE"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Hot in Herre",
+          "info": {
+            "type": "artiste",
+            "valeur": "Nelly"
+          },
+          "source": {
+            "youtube": "GeZZr_p6vB8"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Complicated",
+          "info": {
+            "type": "artiste",
+            "valeur": "Avril Lavigne"
+          },
+          "source": {
+            "youtube": "5NPBIwQyPWE"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Sk8er Boi",
+          "info": {
+            "type": "artiste",
+            "valeur": "Avril Lavigne"
+          },
+          "source": {
+            "youtube": "UYocLBXr7hQ"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Clocks",
+          "info": {
+            "type": "artiste",
+            "valeur": "Coldplay"
+          },
+          "source": {
+            "youtube": "d020hcWA_Wg"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Viva La Vida",
+          "info": {
+            "type": "artiste",
+            "valeur": "Coldplay"
+          },
+          "source": {
+            "youtube": "dvgZkm1xWPE"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Fix You",
+          "info": {
+            "type": "artiste",
+            "valeur": "Coldplay"
+          },
+          "source": {
+            "youtube": "k4V3Mo61fJM"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Rehab",
+          "info": {
+            "type": "artiste",
+            "valeur": "Amy Winehouse"
+          },
+          "source": {
+            "youtube": "KUmZp8pR1uc"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Back to Black",
+          "info": {
+            "type": "artiste",
+            "valeur": "Amy Winehouse"
+          },
+          "source": {
+            "youtube": "TJAfLE39ZZ8"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "I Gotta Feeling",
+          "info": {
+            "type": "artiste",
+            "valeur": "Black Eyed Peas"
+          },
+          "source": {
+            "youtube": "uSD4vsh1zDA"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Where Is the Love?",
+          "info": {
+            "type": "artiste",
+            "valeur": "Black Eyed Peas"
+          },
+          "source": {
+            "youtube": "WpYeekQkAdc"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Pump It",
+          "info": {
+            "type": "artiste",
+            "valeur": "Black Eyed Peas"
+          },
+          "source": {
+            "youtube": "ZaI2IlHwmgQ"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "One More Time",
+          "info": {
+            "type": "artiste",
+            "valeur": "Daft Punk"
+          },
+          "source": {
+            "youtube": "FGBhQbmPwH8"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Harder, Better, Faster, Stronger",
+          "info": {
+            "type": "artiste",
+            "valeur": "Daft Punk"
+          },
+          "source": {
+            "youtube": "gAjR4_CbPpQ"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "SexyBack",
+          "info": {
+            "type": "artiste",
+            "valeur": "Justin Timberlake"
+          },
+          "source": {
+            "youtube": "3gOHvDP_vCs"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Cry Me a River",
+          "info": {
+            "type": "artiste",
+            "valeur": "Justin Timberlake"
+          },
+          "source": {
+            "youtube": "DksSPZTZES0"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "I Kissed a Girl",
+          "info": {
+            "type": "artiste",
+            "valeur": "Katy Perry"
+          },
+          "source": {
+            "youtube": "tAp9BKosZXs"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Hot n Cold",
+          "info": {
+            "type": "artiste",
+            "valeur": "Katy Perry"
+          },
+          "source": {
+            "youtube": "kTHNpusq654"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Tik Tok",
+          "info": {
+            "type": "artiste",
+            "valeur": "Kesha"
+          },
+          "source": {
+            "youtube": "iP6XpLQM2Cs"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Party in the U.S.A.",
+          "info": {
+            "type": "artiste",
+            "valeur": "Miley Cyrus"
+          },
+          "source": {
+            "youtube": "M11SvDtPBhA"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Bring Me to Life",
+          "info": {
+            "type": "artiste",
+            "valeur": "Evanescence"
+          },
+          "source": {
+            "youtube": "3YxaaGgTQYM"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Boulevard of Broken Dreams",
+          "info": {
+            "type": "artiste",
+            "valeur": "Green Day"
+          },
+          "source": {
+            "youtube": "Soa3gO7tL-c"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "American Idiot",
+          "info": {
+            "type": "artiste",
+            "valeur": "Green Day"
+          },
+          "source": {
+            "youtube": "Ee_uujKuJMI"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Chop Suey!",
+          "info": {
+            "type": "artiste",
+            "valeur": "System of a Down"
+          },
+          "source": {
+            "youtube": "CSvFpBOe8eY"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Feel Good Inc.",
+          "info": {
+            "type": "artiste",
+            "valeur": "Gorillaz"
+          },
+          "source": {
+            "youtube": "HyHNuVaZJ-k"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Clint Eastwood",
+          "info": {
+            "type": "artiste",
+            "valeur": "Gorillaz"
+          },
+          "source": {
+            "youtube": "1V_xRb0x9aw"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Chasing Cars",
+          "info": {
+            "type": "artiste",
+            "valeur": "Snow Patrol"
+          },
+          "source": {
+            "youtube": "GemKqzILV4w"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Use Somebody",
+          "info": {
+            "type": "artiste",
+            "valeur": "Kings of Leon"
+          },
+          "source": {
+            "youtube": "gnhXHvRoUd0"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Sex on Fire",
+          "info": {
+            "type": "artiste",
+            "valeur": "Kings of Leon"
+          },
+          "source": {
+            "youtube": "RF0HhrwIwp0"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Empire State of Mind",
+          "info": {
+            "type": "artiste",
+            "valeur": "Jay-Z & Alicia Keys"
+          },
+          "source": {
+            "youtube": "vk6014HuxcE"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "No One",
+          "info": {
+            "type": "artiste",
+            "valeur": "Alicia Keys"
+          },
+          "source": {
+            "youtube": "rywUS-ohqeE"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Fallin'",
+          "info": {
+            "type": "artiste",
+            "valeur": "Alicia Keys"
+          },
+          "source": {
+            "youtube": "Urdlvw0SSEc"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Low",
+          "info": {
+            "type": "artiste",
+            "valeur": "Flo Rida & T-Pain"
+          },
+          "source": {
+            "youtube": "UDAaevTq51I"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Gold Digger",
+          "info": {
+            "type": "artiste",
+            "valeur": "Kanye West"
+          },
+          "source": {
+            "youtube": "6vwNcNOTVzY"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Stronger",
+          "info": {
+            "type": "artiste",
+            "valeur": "Kanye West"
+          },
+          "source": {
+            "youtube": "PsO6ZnUZI0g"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Hemorrhage (In My Hands)",
+          "info": {
+            "type": "artiste",
+            "valeur": "Fuel"
+          },
+          "source": {
+            "youtube": "ZbHfgXJKn1Y"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Crazy",
+          "info": {
+            "type": "artiste",
+            "valeur": "Gnarls Barkley"
+          },
+          "source": {
+            "youtube": "7_TDYn7XrfE"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Hey There Delilah",
+          "info": {
+            "type": "artiste",
+            "valeur": "Plain White T's"
+          },
+          "source": {
+            "youtube": "h_m-BjrxmgI"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Hung Up",
+          "info": {
+            "type": "artiste",
+            "valeur": "Madonna"
+          },
+          "source": {
+            "youtube": "EDwb9jOVRtU"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Beautiful Day",
+          "info": {
+            "type": "artiste",
+            "valeur": "U2"
+          },
+          "source": {
+            "youtube": "co6WMzDOh1o"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Yellow",
+          "info": {
+            "type": "artiste",
+            "valeur": "Coldplay"
+          },
+          "source": {
+            "youtube": "yKNxeF4KMsY"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        },
+        {
+          "titre": "Bleeding Love",
+          "info": {
+            "type": "artiste",
+            "valeur": "Leona Lewis"
+          },
+          "source": {
+            "youtube": "Vzo-EL_62fQ"
+          },
+          "ecoute": {
+            "debut": 15
+          }
+        }
+      ]
+    }
+  ]
+}
