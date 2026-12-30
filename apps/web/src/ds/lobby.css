@@ -63,6 +63,10 @@
 .prof-actions .ds-btn { flex: 1; }
 @media (min-width: 768px) { .prof-actions .ds-btn { flex: none; } }
 .kb-open .prof-hide { display: none; }
+.prof > * { min-width: 0; }
+.prof-field .who-field { width: 100%; }
+.kb-open .prof { width: 100%; min-height: 0; margin: 0; }
+.kb-open .prof-back { overflow-x: hidden; }
 @media (min-width: 768px) { .prof-back { padding: 16px; } .prof { width: min(100%, max(660px, calc(680 * var(--s)))); min-height: 0; margin-block: auto; border-radius: max(24px, calc(36 * var(--s))); } .prof-avatars { grid-template-columns: repeat(10, 1fr); } }
 
 /* Mini-classement de soirée : score et victoires sous le pseudo */

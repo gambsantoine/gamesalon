@@ -50,3 +50,28 @@ export function ResultRow({ rank, avatar, name, meta, pill, bad, first, me, off 
 
 /** Bandeau de résultat du joueur (bonne / mauvaise réponse, temps, points). */
 export const Verdict = ({ ok, children }: { ok: boolean; children: ReactNode }) => <p role="status" className="bt-verdict" data-ok={ok ? "true" : "false"}>{children}</p>;
+
+/** Écran du téléphone après la révélation : grand ✓ (vert) ou ✗ (rose), titre, rapidité et points. */
+export function PhoneResult({ ok, title, badge, stats, hint }: { ok: boolean; title: string; badge?: ReactNode; stats: ReactNode; hint: string }) {
+  return (
+    <div className="bt-res" data-ok={ok ? "true" : "false"} role="status">
+      <span className="bt-res-ico" aria-hidden>
+        <svg viewBox="0 0 24 24" width="56%" height="56%" fill="none" stroke="currentColor" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round">{ok ? <path d="M5 12.5l4.5 4.5L19 7.5" /> : <path d="M6 6l12 12M18 6L6 18" />}</svg>
+      </span>
+      <h1 className="bt-res-title">{title}</h1>
+      {badge && <span className="bt-badge" data-ok="true">{badge}</span>}
+      <p className="bt-res-stats">{stats}</p>
+      <p className="ds-t-body bt-soft" style={{ margin: 0 }}>{hint}</p>
+    </div>
+  );
+}
+
+/** Écran d'attente du téléphone : réponse envoyée, anneau qui tourne, nombre de réponses reçues. */
+export const PhoneWait = ({ title, sub, count }: { title: string; sub: string; count?: string }) => (
+  <div className="bt-wait" role="status">
+    <span className="bt-wait-ring" aria-hidden />
+    <h1 className="bt-res-title">✓ {title}</h1>
+    <p className="ds-t-sub bt-soft" style={{ margin: 0 }}>{sub}</p>
+    {count && <span className="bt-badge" data-ok="true">{count}</span>}
+  </div>
+);

@@ -9,7 +9,7 @@ import { ThemePicker } from "../ThemeGallery";
 import { fmtSec, SoundWarning } from "./QuizView";
 import { unlockAudio, useQuizSounds } from "../sound";
 import { Button, Choices, ChoiceCard, PlayerList, Prompt, Screen, StatusBar, useAutoScroll, type ChoiceState } from "../ds";
-import { Cover, Equalizer, ResultRow, Verdict, Vinyl } from "../ds/blind";
+import { Cover, Equalizer, PhoneResult, PhoneWait, ResultRow, Verdict, Vinyl } from "../ds/blind";
 
 /** Ce que le blind test envoie à chaque rôle (voir `blindTestGame.view`). L'audio n'est présent que sur l'écran principal, pendant l'écoute. */
 export interface BlindViewData {
@@ -269,7 +269,12 @@ function BlindScreen({ view, g, big, timerSlot }: { view: RoomView; g: BlindView
       </>
     );
   } else if (afterQ && isPlayer) {
-    body = <>{verdict}<p className="ds-t-body bt-soft" style={{ margin: 0 }}>{reveal ? tb.answerOnScreen : tb.answerAtEnd}</p></>;
+    body = reveal ? (
+      <PhoneResult ok={ok} title={ok ? tb.right : tb.wrong} badge={ok && rank === 0 ? `⚡ ${tb.first}` : undefined} hint={tb.answerOnScreen}
+        stats={<>{me && (me.ms === null ? <span>{tb.noAnswer}</span> : <span>{fmtSec(me.ms)}{rank >= 0 && <i> · {rank === 0 ? "1er" : `${rank + 1}e`}</i>}</span>)}<span>+{g.gain ?? 0} {tb.points}</span></>} />
+    ) : <p className="ds-t-body bt-soft" style={{ margin: 0 }}>{tb.answerAtEnd}</p>;
+  } else if (!big && listen && isPlayer && (g.iAnswered || sent !== null)) {
+    body = <PhoneWait title={tb.yourAnswer} sub={tb.waitOthers} count={`${g.answered}/${g.players}`} />;
   } else {
     const art = big || plays; // le téléphone d'un joueur du salon n'entend rien : pas de vinyle
     body = (
@@ -315,8 +320,8 @@ function BlindScreen({ view, g, big, timerSlot }: { view: RoomView; g: BlindView
   const pill = timing ? <Timer {...timerProps} variant="pill" /> : null;
   return (
     <div className="ds-screen">
+      <div className="bt-meta"><span className="ds-t-small bt-soft">{counter}</span>{isPlayer && view.mode === "distance" && <SoundWarning />}{pill && (timerSlot ? createPortal(pill, timerSlot) : pill)}</div>
       <main className="ds-body">
-        <div className="bt-meta"><span className="ds-t-small bt-soft">{counter}</span>{isPlayer && view.mode === "distance" && <SoundWarning />}{pill && (timerSlot ? createPortal(pill, timerSlot) : pill)}</div>
         {content}
       </main>
     </div>

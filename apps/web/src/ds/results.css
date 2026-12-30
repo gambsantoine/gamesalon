@@ -14,7 +14,8 @@
 [data-rank="3"] .res-block { min-height: calc(90 * var(--s)); }
 .res-rank { font-size: max(24px, calc(56 * var(--s) * var(--fk, 1))); line-height: 1; }
 .res-total { font-size: max(16px, calc(30 * var(--s) * var(--fk, 1))); line-height: 1.1; white-space: nowrap; }
-.res-block small { font-size: max(12px, calc(18 * var(--s))); font-weight: 700; white-space: nowrap; }
+.res-block small { max-width: 100%; font-size: max(12px, calc(18 * var(--s))); font-weight: 700; white-space: normal; overflow-wrap: anywhere; line-height: 1.25; }
+@media (max-width: 767px) { .res-podium { gap: 8px; } .res-block { padding-inline: 6px; } }
 .res-gap { display: none; }
 
 .res-list { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: calc(8 * var(--s)); scrollbar-width: thin; scrollbar-color: var(--ds-lime) var(--ds-card); }
