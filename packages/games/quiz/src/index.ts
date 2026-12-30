@@ -210,7 +210,7 @@ export const quizGame: GameModule<QuizConfig | undefined, QuizState> & { start(s
     const intro = state.phase === "intro";
     const revealed = state.phase === "reveal" || state.phase === "summary" || state.phase === "done";
     // Jamais les bonnes réponses avant la révélation, pour aucun rôle.
-    const question = { id: q.id, text: q.text, image: q.image, choices: intro ? [] : q.choices, choiceCount: q.choices.length, multiple: !!q.multiple, ...(revealed ? { correct: q.correct } : {}) };
+    const question = { id: q.id, text: q.text, image: q.image, choices: intro ? [] : q.choices, choiceCount: q.choices.length, multiple: !!q.multiple, ...(revealed ? { correct: q.correct, ...(q.explication ? { explication: q.explication } : {}) } : {}) };
     // Nombre de votants par option, uniquement à la révélation.
     const counts = revealed ? q.choices.map((_, i) => Object.values(state.answers).filter((a) => a.choices.includes(i)).length) : undefined;
     const base = {

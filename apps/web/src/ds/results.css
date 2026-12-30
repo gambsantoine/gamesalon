@@ -33,3 +33,8 @@
 .res-headline b { font-size: max(20px, calc(40 * var(--s) * var(--fk, 1))); line-height: 1.1; }
 .res-headline span { color: var(--ds-soft); font-weight: 700; font-size: max(14px, calc(20 * var(--s) * var(--fk, 1))); }
 .res-tag { display: block; font-style: normal; font-weight: 700; font-size: max(12px, calc(16 * var(--s))); color: var(--ds-soft); }
+
+/* TV : tout le classement (titre, podium, liste) défile d'un seul bloc, lentement, sans barre ; bords adoucis. */
+.res[data-auto] { overflow-y: auto; scrollbar-width: none; padding-bottom: calc(24 * var(--s)); -webkit-mask-image: linear-gradient(#000 calc(100% - 36px), transparent); mask-image: linear-gradient(#000 calc(100% - 36px), transparent); }
+.res[data-auto]::-webkit-scrollbar { display: none; }
+.res[data-auto] .res-list { flex: none; overflow: visible; }

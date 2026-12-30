@@ -146,7 +146,7 @@ function advance(state: BlindState, now: number, extra: Effect[]): { state: Blin
 
 /** Cadrage de l'audio pour le serveur : jamais envoyé aux clients. */
 export type AudioLookup =
-  | { status: "ok"; index: number; source: AudioSource; title: string; artist: string }
+  | { status: "ok"; index: number; source: AudioSource; title: string; artist: string; cover?: string }
   | { status: "expired" }
   | { status: "invalid" };
 
@@ -160,7 +160,7 @@ export function lookupAudioToken(state: BlindState, token: string, now: number, 
   if (i < state.index || state.phase === "done" || now - state.openedAt > ttlMs) return { status: "expired" };
   if (state.phase === "intro") return { status: "invalid" }; // jamais avant le début de l'écoute
   const t = state.tracks[i]!;
-  return { status: "ok", index: i, source: t.source, title: t.title, artist: t.artist };
+  return { status: "ok", index: i, source: t.source, title: t.title, artist: t.artist, ...(t.cover ? { cover: t.cover } : {}) };
 }
 
 /** Morceaux à préparer côté serveur : le courant, puis les suivants. */
@@ -295,7 +295,7 @@ export const blindTestGame: GameModule<BlindConfig | undefined, BlindState> & { 
     // Titre, artiste et pochette : seulement à la révélation. La pochette passe par le relais (jamais d'URL externe).
     const track = revealed ? {
       title: t.title, artist: t.artist,
-      cover: t.cover ?? (t.source.type === "itunes" ? `/api/audio/${state.tokens[state.index]}/cover` : null),
+      cover: t.cover?.startsWith("/") ? t.cover : t.cover || t.source.type === "itunes" || t.source.type === "youtube" ? `/api/audio/${state.tokens[state.index]}/cover` : null, // lien https, iTunes, miniature YouTube : via le relais
     } : undefined;
     // L'audio : écran principal seulement (ou chaque joueur en distanciel), à partir du début de l'écoute et jamais avant.
     const w = clipWindow(t);

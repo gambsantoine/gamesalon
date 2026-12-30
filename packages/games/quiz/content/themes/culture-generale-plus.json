@@ -10,302 +10,593 @@
       "text": "Qui a peint la Joconde ?",
       "seconds": 15,
       "choices": [
-        {"text": "Michel-Ange"},
-        {"text": "Léonard de Vinci", "correct": true},
-        {"text": "Raphaël"},
-        {"text": "Botticelli"}
-      ]
+        {
+          "text": "Michel-Ange"
+        },
+        {
+          "text": "Léonard de Vinci",
+          "correct": true
+        },
+        {
+          "text": "Raphaël"
+        },
+        {
+          "text": "Botticelli"
+        }
+      ],
+      "explication": "La Joconde (Mona Lisa) a été peinte par Léonard de Vinci au début du XVIe siècle ; elle est exposée au musée du Louvre à Paris."
     },
     {
       "id": "cg02",
       "text": "Comment s'appelle un polygone à huit côtés ?",
       "seconds": 20,
       "choices": [
-        {"text": "Hexagone"},
-        {"text": "Pentagone"},
-        {"text": "Octogone", "correct": true},
-        {"text": "Décagone"}
-      ]
+        {
+          "text": "Hexagone"
+        },
+        {
+          "text": "Pentagone"
+        },
+        {
+          "text": "Octogone",
+          "correct": true
+        },
+        {
+          "text": "Décagone"
+        }
+      ],
+      "explication": "Le préfixe « octo- » signifie huit : un octogone a huit côtés et huit angles, comme un panneau stop."
     },
     {
       "id": "cg03",
       "text": "Lesquelles sont des planètes du système solaire ?",
       "seconds": 25,
       "choices": [
-        {"text": "Mars", "correct": true},
-        {"text": "Vénus", "correct": true},
-        {"text": "La Lune"},
-        {"text": "Le Soleil"},
-        {"text": "Neptune", "correct": true},
-        {"text": "Sirius"}
-      ]
+        {
+          "text": "Mars",
+          "correct": true
+        },
+        {
+          "text": "Vénus",
+          "correct": true
+        },
+        {
+          "text": "La Lune"
+        },
+        {
+          "text": "Le Soleil"
+        },
+        {
+          "text": "Neptune",
+          "correct": true
+        },
+        {
+          "text": "Sirius"
+        }
+      ],
+      "explication": "Mars, Vénus et Neptune sont des planètes. La Lune est un satellite, le Soleil une étoile et Sirius une autre étoile, hors du système solaire."
     },
     {
       "id": "cg04",
       "text": "Une tomate est botaniquement un fruit.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Botaniquement, un fruit est issu de l'ovaire de la fleur et contient des graines : c'est le cas de la tomate, même si on la cuisine en légume."
     },
     {
       "id": "cg05",
       "text": "Combien de joueurs par équipe sur le terrain au football ?",
       "seconds": 12,
       "choices": [
-        {"text": "9"},
-        {"text": "11", "correct": true},
-        {"text": "13"}
-      ]
+        {
+          "text": "9"
+        },
+        {
+          "text": "11",
+          "correct": true
+        },
+        {
+          "text": "13"
+        }
+      ],
+      "explication": "Une équipe de football aligne 11 joueurs sur le terrain, gardien compris, selon les lois du jeu."
     },
     {
       "id": "cg06",
       "text": "Sur un dé classique, quelle face est opposée au 6 ?",
       "seconds": 25,
       "choices": [
-        {"text": "1", "correct": true},
-        {"text": "2"},
-        {"text": "3"},
-        {"text": "4"},
-        {"text": "5"},
-        {"text": "6"}
-      ]
+        {
+          "text": "1",
+          "correct": true
+        },
+        {
+          "text": "2"
+        },
+        {
+          "text": "3"
+        },
+        {
+          "text": "4"
+        },
+        {
+          "text": "5"
+        },
+        {
+          "text": "6"
+        }
+      ],
+      "explication": "Sur un dé classique, la somme de deux faces opposées vaut toujours 7 : le 6 est donc opposé au 1."
     },
     {
       "id": "cg07",
       "text": "Quelle planète est la plus proche du Soleil ?",
       "seconds": 20,
       "choices": [
-        {"text": "Mercure", "correct": true},
-        {"text": "Vénus"},
-        {"text": "Terre"},
-        {"text": "Mars"},
-        {"text": "Jupiter"},
-        {"text": "Saturne"}
-      ]
+        {
+          "text": "Mercure",
+          "correct": true
+        },
+        {
+          "text": "Vénus"
+        },
+        {
+          "text": "Terre"
+        },
+        {
+          "text": "Mars"
+        },
+        {
+          "text": "Jupiter"
+        },
+        {
+          "text": "Saturne"
+        }
+      ],
+      "explication": "Mercure orbite à environ 58 millions de km du Soleil, plus près que toutes les autres planètes."
     },
     {
       "id": "cg08",
       "text": "Lesquels sont des mammifères ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le dauphin", "correct": true},
-        {"text": "Le requin"},
-        {"text": "La chauve-souris", "correct": true},
-        {"text": "Le pingouin"},
-        {"text": "La baleine", "correct": true},
-        {"text": "Le crocodile"}
-      ]
+        {
+          "text": "Le dauphin",
+          "correct": true
+        },
+        {
+          "text": "Le requin"
+        },
+        {
+          "text": "La chauve-souris",
+          "correct": true
+        },
+        {
+          "text": "Le pingouin"
+        },
+        {
+          "text": "La baleine",
+          "correct": true
+        },
+        {
+          "text": "Le crocodile"
+        }
+      ],
+      "explication": "Le dauphin, la chauve-souris et la baleine allaitent leurs petits : ce sont des mammifères. Requin, pingouin et crocodile ne le sont pas."
     },
     {
       "id": "cg09",
       "text": "Quel est le symbole chimique de l'or ?",
       "seconds": 15,
       "choices": [
-        {"text": "Ag"},
-        {"text": "Au", "correct": true},
-        {"text": "Or"},
-        {"text": "Fe"}
-      ]
+        {
+          "text": "Ag"
+        },
+        {
+          "text": "Au",
+          "correct": true
+        },
+        {
+          "text": "Or"
+        },
+        {
+          "text": "Fe"
+        }
+      ],
+      "explication": "Au vient du latin aurum, « or ». Ag est l'argent (argentum) et Fe le fer ; « Or » n'est pas un symbole chimique."
     },
     {
       "id": "cg11",
       "text": "Combien de jours compte une année bissextile ?",
       "seconds": 12,
       "choices": [
-        {"text": "366", "correct": true},
-        {"text": "365"},
-        {"text": "364"}
-      ]
+        {
+          "text": "366",
+          "correct": true
+        },
+        {
+          "text": "365"
+        },
+        {
+          "text": "364"
+        }
+      ],
+      "explication": "Une année bissextile ajoute un 29 février, ce qui porte l'année à 366 jours ; elle revient en général tous les 4 ans."
     },
     {
       "id": "cg12",
       "text": "Quel est le mammifère terrestre le plus lourd ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le rhinocéros blanc"},
-        {"text": "L'éléphant d'Afrique", "correct": true},
-        {"text": "L'hippopotame"},
-        {"text": "La girafe"}
-      ]
+        {
+          "text": "Le rhinocéros blanc"
+        },
+        {
+          "text": "L'éléphant d'Afrique",
+          "correct": true
+        },
+        {
+          "text": "L'hippopotame"
+        },
+        {
+          "text": "La girafe"
+        }
+      ],
+      "explication": "L'éléphant d'Afrique peut dépasser 6 tonnes, bien plus que le rhinocéros blanc (environ 2,3 t) ou l'hippopotame."
     },
     {
       "id": "cg13",
       "text": "Lesquels sont des instruments à cordes ?",
       "seconds": 25,
       "choices": [
-        {"text": "La flûte"},
-        {"text": "La harpe", "correct": true},
-        {"text": "La trompette"},
-        {"text": "Le violoncelle", "correct": true}
-      ]
+        {
+          "text": "La flûte"
+        },
+        {
+          "text": "La harpe",
+          "correct": true
+        },
+        {
+          "text": "La trompette"
+        },
+        {
+          "text": "Le violoncelle",
+          "correct": true
+        }
+      ],
+      "explication": "La harpe et le violoncelle produisent leur son avec des cordes. La flûte et la trompette sont des instruments à vent."
     },
     {
       "id": "cg15",
       "text": "Qui a écrit « Les Misérables » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Victor Hugo", "correct": true},
-        {"text": "Émile Zola"},
-        {"text": "Honoré de Balzac"},
-        {"text": "Gustave Flaubert"}
-      ]
+        {
+          "text": "Victor Hugo",
+          "correct": true
+        },
+        {
+          "text": "Émile Zola"
+        },
+        {
+          "text": "Honoré de Balzac"
+        },
+        {
+          "text": "Gustave Flaubert"
+        }
+      ],
+      "explication": "« Les Misérables », roman de Victor Hugo publié en 1862, raconte notamment l'histoire de Jean Valjean."
     },
     {
       "id": "cg16",
       "text": "La Grande Muraille de Chine est visible à l'œil nu depuis la Lune.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Large de quelques mètres seulement, la muraille est invisible à l'œil nu depuis la Lune, située à environ 384 000 km. C'est un mythe courant."
     },
     {
       "id": "cg17",
       "text": "Quel gaz les plantes absorbent-elles pour la photosynthèse ?",
       "seconds": 12,
       "choices": [
-        {"text": "L'oxygène"},
-        {"text": "L'azote"},
-        {"text": "Le dioxyde de carbone", "correct": true}
-      ]
+        {
+          "text": "L'oxygène"
+        },
+        {
+          "text": "L'azote"
+        },
+        {
+          "text": "Le dioxyde de carbone",
+          "correct": true
+        }
+      ],
+      "explication": "Par photosynthèse, les plantes absorbent le CO2 et, grâce à la lumière, produisent des sucres et rejettent de l'oxygène."
     },
     {
       "id": "cg18",
       "text": "Lesquels sont des gaz à température ambiante ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le fer"},
-        {"text": "L'hélium", "correct": true},
-        {"text": "Le mercure"},
-        {"text": "L'azote", "correct": true},
-        {"text": "L'or"},
-        {"text": "L'oxygène", "correct": true}
-      ]
+        {
+          "text": "Le fer"
+        },
+        {
+          "text": "L'hélium",
+          "correct": true
+        },
+        {
+          "text": "Le mercure"
+        },
+        {
+          "text": "L'azote",
+          "correct": true
+        },
+        {
+          "text": "L'or"
+        },
+        {
+          "text": "L'oxygène",
+          "correct": true
+        }
+      ],
+      "explication": "L'hélium, l'azote et l'oxygène sont gazeux à 20 °C. Le fer, l'or et le mercure sont des métaux, solides (ou liquide pour le mercure)."
     },
     {
       "id": "cg19",
       "text": "Que donne le mélange du bleu et du jaune en peinture ?",
       "seconds": 17,
       "choices": [
-        {"text": "Du vert", "correct": true},
-        {"text": "Du violet"},
-        {"text": "De l'orange"}
-      ]
+        {
+          "text": "Du vert",
+          "correct": true
+        },
+        {
+          "text": "Du violet"
+        },
+        {
+          "text": "De l'orange"
+        }
+      ],
+      "explication": "Le jaune et le bleu sont des pigments qui, mélangés, absorbent presque toute la lumière sauf le vert : on obtient du vert."
     },
     {
       "id": "cg20",
       "text": "En quelle année a commencé la Révolution française ?",
       "seconds": 15,
       "choices": [
-        {"text": "1769"},
-        {"text": "1799"},
-        {"text": "1789", "correct": true},
-        {"text": "1815"}
-      ]
+        {
+          "text": "1769"
+        },
+        {
+          "text": "1799"
+        },
+        {
+          "text": "1789",
+          "correct": true
+        },
+        {
+          "text": "1815"
+        }
+      ],
+      "explication": "La Révolution française débute en 1789, avec la prise de la Bastille le 14 juillet et la Déclaration des droits de l'homme en août."
     },
     {
       "id": "cg21",
       "text": "Qui a écrit « Roméo et Juliette » ?",
       "seconds": 12,
       "choices": [
-        {"text": "William Shakespeare", "correct": true},
-        {"text": "Molière"},
-        {"text": "Charles Dickens"}
-      ]
+        {
+          "text": "William Shakespeare",
+          "correct": true
+        },
+        {
+          "text": "Molière"
+        },
+        {
+          "text": "Charles Dickens"
+        }
+      ],
+      "explication": "« Roméo et Juliette » est une tragédie de William Shakespeare écrite vers 1595, qui se déroule à Vérone."
     },
     {
       "id": "cg22",
       "text": "Combien de cases compte un échiquier ?",
       "seconds": 20,
       "choices": [
-        {"text": "49"},
-        {"text": "56"},
-        {"text": "64", "correct": true},
-        {"text": "81"}
-      ]
+        {
+          "text": "49"
+        },
+        {
+          "text": "56"
+        },
+        {
+          "text": "64",
+          "correct": true
+        },
+        {
+          "text": "81"
+        }
+      ],
+      "explication": "Un échiquier compte 8 lignes de 8 colonnes, soit 8 × 8 = 64 cases, alternativement claires et sombres."
     },
     {
       "id": "cg23",
       "text": "Lesquels sont des peintres ?",
       "seconds": 25,
       "choices": [
-        {"text": "Mozart"},
-        {"text": "Monet", "correct": true},
-        {"text": "Debussy"},
-        {"text": "Picasso", "correct": true},
-        {"text": "Chopin"},
-        {"text": "Rembrandt", "correct": true}
-      ]
+        {
+          "text": "Mozart"
+        },
+        {
+          "text": "Monet",
+          "correct": true
+        },
+        {
+          "text": "Debussy"
+        },
+        {
+          "text": "Picasso",
+          "correct": true
+        },
+        {
+          "text": "Chopin"
+        },
+        {
+          "text": "Rembrandt",
+          "correct": true
+        }
+      ],
+      "explication": "Monet, Picasso et Rembrandt sont des peintres. Mozart, Debussy et Chopin sont des compositeurs."
     },
     {
       "id": "cg24",
       "text": "Quel est l'os le plus long du corps humain ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le tibia"},
-        {"text": "Le fémur", "correct": true},
-        {"text": "L'humérus"},
-        {"text": "Le radius"}
-      ]
+        {
+          "text": "Le tibia"
+        },
+        {
+          "text": "Le fémur",
+          "correct": true
+        },
+        {
+          "text": "L'humérus"
+        },
+        {
+          "text": "Le radius"
+        }
+      ],
+      "explication": "Le fémur, dans la cuisse, mesure environ 45 cm chez l'adulte : c'est l'os le plus long et le plus solide du corps."
     },
     {
       "id": "cg25",
       "text": "Combien de cordes possède un violon ?",
       "seconds": 12,
       "choices": [
-        {"text": "4", "correct": true},
-        {"text": "5"},
-        {"text": "6"}
-      ]
+        {
+          "text": "4",
+          "correct": true
+        },
+        {
+          "text": "5"
+        },
+        {
+          "text": "6"
+        }
+      ],
+      "explication": "Le violon a quatre cordes, accordées en quintes : sol, ré, la, mi."
     },
     {
       "id": "cg26",
       "text": "Quel triangle possède un angle droit ?",
       "seconds": 17,
       "choices": [
-        {"text": "Équilatéral"},
-        {"text": "Rectangle", "correct": true},
-        {"text": "Obtus"}
-      ]
+        {
+          "text": "Équilatéral"
+        },
+        {
+          "text": "Rectangle",
+          "correct": true
+        },
+        {
+          "text": "Obtus"
+        }
+      ],
+      "explication": "Un triangle rectangle possède un angle de 90°. C'est sur lui que repose le théorème de Pythagore."
     },
     {
       "id": "cg27",
       "text": "Quel est le plus grand organe du corps humain ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le foie"},
-        {"text": "Le cerveau"},
-        {"text": "Les poumons"},
-        {"text": "La peau", "correct": true}
-      ]
+        {
+          "text": "Le foie"
+        },
+        {
+          "text": "Le cerveau"
+        },
+        {
+          "text": "Les poumons"
+        },
+        {
+          "text": "La peau",
+          "correct": true
+        }
+      ],
+      "explication": "La peau couvre environ 1,8 m² chez l'adulte et pèse plusieurs kilos : c'est le plus grand organe du corps humain."
     },
     {
       "id": "cg28",
       "text": "Lesquels sont des nombres premiers ?",
       "seconds": 25,
       "choices": [
-        {"text": "2", "correct": true},
-        {"text": "9"},
-        {"text": "11", "correct": true},
-        {"text": "15"},
-        {"text": "17", "correct": true},
-        {"text": "21"}
-      ]
+        {
+          "text": "2",
+          "correct": true
+        },
+        {
+          "text": "9"
+        },
+        {
+          "text": "11",
+          "correct": true
+        },
+        {
+          "text": "15"
+        },
+        {
+          "text": "17",
+          "correct": true
+        },
+        {
+          "text": "21"
+        }
+      ],
+      "explication": "Un nombre premier n'a que deux diviseurs, 1 et lui-même : 2, 11 et 17 le sont. 9 = 3 × 3, 15 = 3 × 5 et 21 = 3 × 7 ne le sont pas."
     },
     {
       "id": "cg29",
       "text": "Quelle est la monnaie du Japon ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le won"},
-        {"text": "Le yuan"},
-        {"text": "Le yen", "correct": true},
-        {"text": "Le dollar"},
-        {"text": "Le baht"},
-        {"text": "La roupie"}
-      ]
+        {
+          "text": "Le won"
+        },
+        {
+          "text": "Le yuan"
+        },
+        {
+          "text": "Le yen",
+          "correct": true
+        },
+        {
+          "text": "Le dollar"
+        },
+        {
+          "text": "Le baht"
+        },
+        {
+          "text": "La roupie"
+        }
+      ],
+      "explication": "Le yen (¥) est la monnaie du Japon. Le won est coréen, le yuan chinois, le baht thaïlandais et la roupie indienne."
     },
     {
       "id": "cg30",
@@ -313,803 +604,2896 @@
       "image": "/quiz/culture-generale-plus/cg30.png",
       "seconds": 20,
       "choices": [
-        {"text": "Jupiter"},
-        {"text": "Mars"},
-        {"text": "Neptune"},
-        {"text": "Saturne", "correct": true}
-      ]
+        {
+          "text": "Jupiter"
+        },
+        {
+          "text": "Mars"
+        },
+        {
+          "text": "Neptune"
+        },
+        {
+          "text": "Saturne",
+          "correct": true
+        }
+      ],
+      "explication": "Saturne se reconnaît à ses anneaux spectaculaires, faits de glace et de roches. Jupiter, Mars et Neptune n'ont pas d'anneaux aussi visibles."
     },
     {
       "id": "cg31",
       "text": "Combien de points vaut un essai au rugby à XV ?",
       "seconds": 15,
       "choices": [
-        {"text": "3"},
-        {"text": "4"},
-        {"text": "7"},
-        {"text": "5", "correct": true}
-      ]
+        {
+          "text": "3"
+        },
+        {
+          "text": "4"
+        },
+        {
+          "text": "7"
+        },
+        {
+          "text": "5",
+          "correct": true
+        }
+      ],
+      "explication": "Un essai marqué en aplatissant le ballon dans l'en-but adverse vaut 5 points au rugby à XV, auxquels s'ajoute une transformation à 2 points."
     },
     {
       "id": "cg32",
       "text": "Qui a découvert la pénicilline en 1928 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Alexander Fleming", "correct": true},
-        {"text": "Louis Pasteur"},
-        {"text": "Marie Curie"},
-        {"text": "Robert Koch"}
-      ]
+        {
+          "text": "Alexander Fleming",
+          "correct": true
+        },
+        {
+          "text": "Louis Pasteur"
+        },
+        {
+          "text": "Marie Curie"
+        },
+        {
+          "text": "Robert Koch"
+        }
+      ],
+      "explication": "Alexander Fleming a remarqué en 1928 qu'une moisissure, Penicillium, détruisait des bactéries : c'est le début des antibiotiques."
     },
     {
       "id": "cg33",
       "text": "Lesquels sont des sports des Jeux d'été ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le curling"},
-        {"text": "Le judo", "correct": true},
-        {"text": "Le biathlon"},
-        {"text": "La natation", "correct": true}
-      ]
+        {
+          "text": "Le curling"
+        },
+        {
+          "text": "Le judo",
+          "correct": true
+        },
+        {
+          "text": "Le biathlon"
+        },
+        {
+          "text": "La natation",
+          "correct": true
+        }
+      ],
+      "explication": "Le judo et la natation sont des sports des Jeux d'été. Le curling et le biathlon appartiennent aux Jeux d'hiver."
     },
     {
       "id": "cg34",
       "text": "Comment s'appelle le solide à six faces carrées identiques ?",
       "seconds": 20,
       "choices": [
-        {"text": "Pyramide"},
-        {"text": "Cylindre"},
-        {"text": "Cube", "correct": true},
-        {"text": "Sphère"}
-      ]
+        {
+          "text": "Pyramide"
+        },
+        {
+          "text": "Cylindre"
+        },
+        {
+          "text": "Cube",
+          "correct": true
+        },
+        {
+          "text": "Sphère"
+        }
+      ],
+      "explication": "Un cube a six faces carrées identiques, douze arêtes et huit sommets. Le dé en est l'exemple le plus courant."
     },
     {
       "id": "cg35",
       "text": "Quel est le plus petit nombre premier ?",
       "seconds": 15,
       "choices": [
-        {"text": "0"},
-        {"text": "1"},
-        {"text": "2", "correct": true},
-        {"text": "3"}
-      ]
+        {
+          "text": "0"
+        },
+        {
+          "text": "1"
+        },
+        {
+          "text": "2",
+          "correct": true
+        },
+        {
+          "text": "3"
+        }
+      ],
+      "explication": "Un nombre premier a exactement deux diviseurs. 2 est le plus petit, et le seul nombre premier pair. 1 n'en a qu'un seul."
     },
     {
       "id": "cg36",
       "text": "Quel peintre a réalisé « La Nuit étoilée » ?",
       "seconds": 12,
       "choices": [
-        {"text": "Claude Monet"},
-        {"text": "Vincent van Gogh", "correct": true},
-        {"text": "Pablo Picasso"}
-      ]
+        {
+          "text": "Claude Monet"
+        },
+        {
+          "text": "Vincent van Gogh",
+          "correct": true
+        },
+        {
+          "text": "Pablo Picasso"
+        }
+      ],
+      "explication": "« La Nuit étoilée » a été peinte par Vincent van Gogh en 1889, alors qu'il séjournait à l'asile de Saint-Rémy-de-Provence."
     },
     {
       "id": "cg37",
       "text": "Dans quel sport utilise-t-on un volant ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le badminton", "correct": true},
-        {"text": "Le tennis"},
-        {"text": "Le squash"},
-        {"text": "Le tennis de table"}
-      ]
+        {
+          "text": "Le badminton",
+          "correct": true
+        },
+        {
+          "text": "Le tennis"
+        },
+        {
+          "text": "Le squash"
+        },
+        {
+          "text": "Le tennis de table"
+        }
+      ],
+      "explication": "Au badminton, on se renvoie un volant, souvent à plumes, avec une raquette : il peut dépasser 400 km/h au smash."
     },
     {
       "id": "cg38",
       "text": "Lesquels sont des écrivains français ?",
       "seconds": 25,
       "choices": [
-        {"text": "Charles Dickens"},
-        {"text": "Victor Hugo", "correct": true},
-        {"text": "Léon Tolstoï"},
-        {"text": "Albert Camus", "correct": true},
-        {"text": "Miguel de Cervantès"},
-        {"text": "Molière", "correct": true}
-      ]
+        {
+          "text": "Charles Dickens"
+        },
+        {
+          "text": "Victor Hugo",
+          "correct": true
+        },
+        {
+          "text": "Léon Tolstoï"
+        },
+        {
+          "text": "Albert Camus",
+          "correct": true
+        },
+        {
+          "text": "Miguel de Cervantès"
+        },
+        {
+          "text": "Molière",
+          "correct": true
+        }
+      ],
+      "explication": "Hugo, Camus et Molière sont français. Dickens est britannique, Tolstoï russe et Cervantès espagnol."
     },
     {
       "id": "cg40",
       "text": "Les chauves-souris sont des oiseaux.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "La chauve-souris est un mammifère : elle allaite ses petits. Ses ailes sont des mains à doigts allongés recouverts d'une membrane."
     },
     {
       "id": "cg41",
       "text": "Combien font 12 × 12 ?",
       "seconds": 15,
       "choices": [
-        {"text": "124"},
-        {"text": "132"},
-        {"text": "144", "correct": true},
-        {"text": "148"}
-      ]
+        {
+          "text": "124"
+        },
+        {
+          "text": "132"
+        },
+        {
+          "text": "144",
+          "correct": true
+        },
+        {
+          "text": "148"
+        }
+      ],
+      "explication": "12 × 12 = 144, soit une douzaine de douzaines, ce que l'on appelle aussi une grosse."
     },
     {
       "id": "cg43",
       "text": "Lesquels sont des os du corps humain ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le biceps"},
-        {"text": "Le tibia", "correct": true},
-        {"text": "Le tendon"},
-        {"text": "Le fémur", "correct": true}
-      ]
+        {
+          "text": "Le biceps"
+        },
+        {
+          "text": "Le tibia",
+          "correct": true
+        },
+        {
+          "text": "Le tendon"
+        },
+        {
+          "text": "Le fémur",
+          "correct": true
+        }
+      ],
+      "explication": "Le tibia et le fémur sont des os. Le biceps est un muscle et le tendon un tissu qui relie un muscle à un os."
     },
     {
       "id": "cg44",
       "text": "Quel pays a offert la statue de la Liberté aux États-Unis ?",
       "seconds": 12,
       "choices": [
-        {"text": "Le Royaume-Uni"},
-        {"text": "La France", "correct": true},
-        {"text": "L'Espagne"}
-      ]
+        {
+          "text": "Le Royaume-Uni"
+        },
+        {
+          "text": "La France",
+          "correct": true
+        },
+        {
+          "text": "L'Espagne"
+        }
+      ],
+      "explication": "La statue de la Liberté, œuvre de Bartholdi, a été offerte par la France en 1886 pour le centenaire de l'indépendance américaine."
     },
     {
       "id": "cg45",
       "text": "Quel instrument à tuyaux et à clavier trône dans les églises ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'orgue", "correct": true},
-        {"text": "L'accordéon"},
-        {"text": "La harpe"},
-        {"text": "Le clavecin"}
-      ]
+        {
+          "text": "L'orgue",
+          "correct": true
+        },
+        {
+          "text": "L'accordéon"
+        },
+        {
+          "text": "La harpe"
+        },
+        {
+          "text": "Le clavecin"
+        }
+      ],
+      "explication": "L'orgue fait sonner des tuyaux grâce à un clavier et à de l'air soufflé. On le trouve dans de nombreuses églises et cathédrales."
     },
     {
       "id": "cg46",
       "text": "Le Soleil est une étoile.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le Soleil est une étoile de type naine jaune : il produit sa lumière par fusion nucléaire de l'hydrogène en hélium."
     },
     {
       "id": "cg47",
       "text": "Combien de côtés a un hexagone ?",
       "seconds": 20,
       "choices": [
-        {"text": "5"},
-        {"text": "6", "correct": true},
-        {"text": "7"},
-        {"text": "8"}
-      ]
+        {
+          "text": "5"
+        },
+        {
+          "text": "6",
+          "correct": true
+        },
+        {
+          "text": "7"
+        },
+        {
+          "text": "8"
+        }
+      ],
+      "explication": "Le préfixe « hexa- » signifie six : un hexagone a six côtés. On surnomme la France « l'Hexagone » pour sa forme."
     },
     {
       "id": "cg48",
       "text": "Lesquels sont des métaux ?",
       "seconds": 25,
       "choices": [
-        {"text": "Verre"},
-        {"text": "Fer", "correct": true},
-        {"text": "Plastique"},
-        {"text": "Cuivre", "correct": true},
-        {"text": "Bois"},
-        {"text": "Argent", "correct": true}
-      ]
+        {
+          "text": "Verre"
+        },
+        {
+          "text": "Fer",
+          "correct": true
+        },
+        {
+          "text": "Plastique"
+        },
+        {
+          "text": "Cuivre",
+          "correct": true
+        },
+        {
+          "text": "Bois"
+        },
+        {
+          "text": "Argent",
+          "correct": true
+        }
+      ],
+      "explication": "Le fer, le cuivre et l'argent sont des métaux. Le verre, le plastique et le bois ne sont pas des métaux."
     },
     {
       "id": "cg49",
       "text": "Qui a écrit « Le Petit Prince » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Jules Verne"},
-        {"text": "Antoine de Saint-Exupéry", "correct": true},
-        {"text": "Victor Hugo"},
-        {"text": "Albert Camus"}
-      ]
+        {
+          "text": "Jules Verne"
+        },
+        {
+          "text": "Antoine de Saint-Exupéry",
+          "correct": true
+        },
+        {
+          "text": "Victor Hugo"
+        },
+        {
+          "text": "Albert Camus"
+        }
+      ],
+      "explication": "« Le Petit Prince » est un conte d'Antoine de Saint-Exupéry, publié en 1943 : un aviateur y rencontre un enfant venu d'une autre planète."
     },
     {
       "id": "cg51",
       "text": "Quelle est la formule chimique de l'eau ?",
       "seconds": 12,
       "choices": [
-        {"text": "CO2"},
-        {"text": "H2O", "correct": true},
-        {"text": "O2"}
-      ]
+        {
+          "text": "CO2"
+        },
+        {
+          "text": "H2O",
+          "correct": true
+        },
+        {
+          "text": "O2"
+        }
+      ],
+      "explication": "Une molécule d'eau contient deux atomes d'hydrogène et un d'oxygène : H2O. CO2 est le dioxyde de carbone et O2 le dioxygène."
     },
     {
       "id": "cg52",
       "text": "Quel animal est le plus rapide sur terre ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le lion"},
-        {"text": "Le cheval"},
-        {"text": "L'autruche"},
-        {"text": "Le guépard", "correct": true}
-      ]
+        {
+          "text": "Le lion"
+        },
+        {
+          "text": "Le cheval"
+        },
+        {
+          "text": "L'autruche"
+        },
+        {
+          "text": "Le guépard",
+          "correct": true
+        }
+      ],
+      "explication": "Le guépard atteint environ 100 km/h en pointe sur de courtes distances, ce qui en fait le plus rapide des animaux terrestres."
     },
     {
       "id": "cg53",
       "text": "Lesquels sont des animaux marins ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le chameau"},
-        {"text": "Le dauphin", "correct": true},
-        {"text": "La girafe"},
-        {"text": "Le requin", "correct": true}
-      ]
+        {
+          "text": "Le chameau"
+        },
+        {
+          "text": "Le dauphin",
+          "correct": true
+        },
+        {
+          "text": "La girafe"
+        },
+        {
+          "text": "Le requin",
+          "correct": true
+        }
+      ],
+      "explication": "Le dauphin et le requin vivent dans la mer. Le chameau et la girafe sont des animaux terrestres."
     },
     {
       "id": "cg54",
       "text": "Quel est le plus petit continent par sa superficie ?",
       "seconds": 20,
       "choices": [
-        {"text": "L'Europe"},
-        {"text": "L'Antarctique"},
-        {"text": "L'Océanie", "correct": true},
-        {"text": "L'Afrique"},
-        {"text": "L'Asie"},
-        {"text": "L'Amérique du Nord"}
-      ]
+        {
+          "text": "L'Europe"
+        },
+        {
+          "text": "L'Antarctique"
+        },
+        {
+          "text": "L'Océanie",
+          "correct": true
+        },
+        {
+          "text": "L'Afrique"
+        },
+        {
+          "text": "L'Asie"
+        },
+        {
+          "text": "L'Amérique du Nord"
+        }
+      ],
+      "explication": "L'Océanie couvre environ 8,5 millions de km², moins que l'Europe (environ 10 millions) : c'est le plus petit des continents."
     },
     {
       "id": "cg55",
       "text": "Les araignées sont des insectes.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Les araignées sont des arachnides : elles ont huit pattes et deux parties du corps, alors que les insectes ont six pattes et trois parties."
     },
     {
       "id": "cg56",
       "text": "Comment s'appelle le quadrilatère aux quatre côtés égaux, comme un carré penché ?",
       "seconds": 17,
       "choices": [
-        {"text": "Un rectangle"},
-        {"text": "Un losange", "correct": true},
-        {"text": "Un trapèze"}
-      ]
+        {
+          "text": "Un rectangle"
+        },
+        {
+          "text": "Un losange",
+          "correct": true
+        },
+        {
+          "text": "Un trapèze"
+        }
+      ],
+      "explication": "Un losange a quatre côtés de même longueur. Le carré en est un cas particulier, avec en plus quatre angles droits."
     },
     {
       "id": "cg57",
       "text": "Qui a composé la « Neuvième Symphonie » et l'« Ode à la joie » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Beethoven", "correct": true},
-        {"text": "Mozart"},
-        {"text": "Bach"},
-        {"text": "Chopin"}
-      ]
+        {
+          "text": "Beethoven",
+          "correct": true
+        },
+        {
+          "text": "Mozart"
+        },
+        {
+          "text": "Bach"
+        },
+        {
+          "text": "Chopin"
+        }
+      ],
+      "explication": "La 9e Symphonie de Beethoven, achevée en 1824, se termine par l'« Ode à la joie », devenue l'hymne européen."
     },
     {
       "id": "cg58",
       "text": "Lesquels sont des instruments à vent ?",
       "seconds": 25,
       "choices": [
-        {"text": "La flûte", "correct": true},
-        {"text": "Le violon"},
-        {"text": "La trompette", "correct": true},
-        {"text": "La harpe"},
-        {"text": "Le piano"},
-        {"text": "La clarinette", "correct": true}
-      ]
+        {
+          "text": "La flûte",
+          "correct": true
+        },
+        {
+          "text": "Le violon"
+        },
+        {
+          "text": "La trompette",
+          "correct": true
+        },
+        {
+          "text": "La harpe"
+        },
+        {
+          "text": "Le piano"
+        },
+        {
+          "text": "La clarinette",
+          "correct": true
+        }
+      ],
+      "explication": "La flûte, la trompette et la clarinette font vibrer de l'air. Le violon et la harpe sont à cordes, le piano à cordes frappées."
     },
     {
       "id": "cg59",
       "text": "Combien de côtés a un octogone ?",
       "seconds": 15,
       "choices": [
-        {"text": "6"},
-        {"text": "7"},
-        {"text": "8", "correct": true},
-        {"text": "9"}
-      ]
+        {
+          "text": "6"
+        },
+        {
+          "text": "7"
+        },
+        {
+          "text": "8",
+          "correct": true
+        },
+        {
+          "text": "9"
+        }
+      ],
+      "explication": "« Octo- » signifie huit : un octogone a huit côtés, comme un panneau stop."
     },
     {
       "id": "cg61",
       "text": "Que donne le mélange de lumières rouge, verte et bleue ?",
       "seconds": 12,
       "choices": [
-        {"text": "De la lumière noire"},
-        {"text": "De la lumière blanche", "correct": true},
-        {"text": "De la lumière grise"}
-      ]
+        {
+          "text": "De la lumière noire"
+        },
+        {
+          "text": "De la lumière blanche",
+          "correct": true
+        },
+        {
+          "text": "De la lumière grise"
+        }
+      ],
+      "explication": "En synthèse additive, rouge, vert et bleu forment les trois couleurs primaires de la lumière : leur mélange donne du blanc. Les écrans l'utilisent."
     },
     {
       "id": "cg62",
       "text": "Quelle note vaut un temps dans une mesure à quatre temps ?",
       "seconds": 20,
       "choices": [
-        {"text": "Une ronde"},
-        {"text": "Une blanche"},
-        {"text": "Une noire", "correct": true},
-        {"text": "Une croche"}
-      ]
+        {
+          "text": "Une ronde"
+        },
+        {
+          "text": "Une blanche"
+        },
+        {
+          "text": "Une noire",
+          "correct": true
+        },
+        {
+          "text": "Une croche"
+        }
+      ],
+      "explication": "Dans une mesure à quatre temps, la noire vaut un temps, la blanche deux et la ronde quatre ; la croche vaut un demi-temps."
     },
     {
       "id": "cg63",
       "text": "Lesquels sont des nombres pairs ?",
       "seconds": 25,
       "choices": [
-        {"text": "14", "correct": true},
-        {"text": "9"},
-        {"text": "26", "correct": true},
-        {"text": "31"}
-      ]
+        {
+          "text": "14",
+          "correct": true
+        },
+        {
+          "text": "9"
+        },
+        {
+          "text": "26",
+          "correct": true
+        },
+        {
+          "text": "31"
+        }
+      ],
+      "explication": "Un nombre pair est divisible par 2 : 14 et 26 le sont. 9 et 31 sont impairs."
     },
     {
       "id": "cg64",
       "text": "Combien de lettres compte l'alphabet français ?",
       "seconds": 15,
       "choices": [
-        {"text": "24"},
-        {"text": "25"},
-        {"text": "26", "correct": true},
-        {"text": "27"}
-      ]
+        {
+          "text": "24"
+        },
+        {
+          "text": "25"
+        },
+        {
+          "text": "26",
+          "correct": true
+        },
+        {
+          "text": "27"
+        }
+      ],
+      "explication": "L'alphabet français compte 26 lettres, de A à Z, dont 6 voyelles."
     },
     {
       "id": "cg66",
       "text": "Qui était surnommé « le Roi-Soleil » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Louis XIII"},
-        {"text": "Louis XIV", "correct": true},
-        {"text": "Louis XV"},
-        {"text": "Louis XVI"}
-      ]
+        {
+          "text": "Louis XIII"
+        },
+        {
+          "text": "Louis XIV",
+          "correct": true
+        },
+        {
+          "text": "Louis XV"
+        },
+        {
+          "text": "Louis XVI"
+        }
+      ],
+      "explication": "Louis XIV, roi de 1643 à 1715, avait pris le soleil pour emblème ; son règne s'est illustré notamment à Versailles."
     },
     {
       "id": "cg67",
       "text": "Lequel de ces animaux pond des œufs ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le lapin"},
-        {"text": "La vache"},
-        {"text": "La poule", "correct": true},
-        {"text": "Le chien"}
-      ]
+        {
+          "text": "Le lapin"
+        },
+        {
+          "text": "La vache"
+        },
+        {
+          "text": "La poule",
+          "correct": true
+        },
+        {
+          "text": "Le chien"
+        }
+      ],
+      "explication": "La poule pond des œufs. Le lapin, la vache et le chien sont des mammifères qui mettent bas des petits vivants."
     },
     {
       "id": "cg68",
       "text": "Lesquels sont des sports de raquette ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le rugby"},
-        {"text": "Le tennis", "correct": true},
-        {"text": "Le badminton", "correct": true},
-        {"text": "La natation"}
-      ]
+        {
+          "text": "Le rugby"
+        },
+        {
+          "text": "Le tennis",
+          "correct": true
+        },
+        {
+          "text": "Le badminton",
+          "correct": true
+        },
+        {
+          "text": "La natation"
+        }
+      ],
+      "explication": "Le tennis et le badminton se jouent avec une raquette. Le rugby se joue à la main avec un ballon ovale, la natation sans matériel."
     },
     {
       "id": "cg69",
       "text": "Combien de joueurs une équipe de basket aligne-t-elle sur le terrain ?",
       "seconds": 12,
       "choices": [
-        {"text": "5", "correct": true},
-        {"text": "6"},
-        {"text": "7"}
-      ]
+        {
+          "text": "5",
+          "correct": true
+        },
+        {
+          "text": "6"
+        },
+        {
+          "text": "7"
+        }
+      ],
+      "explication": "Au basket, chaque équipe a 5 joueurs sur le terrain, mais le groupe compte jusqu'à 12 joueurs."
     },
     {
       "id": "cg70",
       "text": "Comment s'appelle le segment qui passe par le centre d'un cercle et relie deux de ses points ?",
       "seconds": 17,
       "choices": [
-        {"text": "Un rayon"},
-        {"text": "Un diamètre", "correct": true},
-        {"text": "Une corde"}
-      ]
+        {
+          "text": "Un rayon"
+        },
+        {
+          "text": "Un diamètre",
+          "correct": true
+        },
+        {
+          "text": "Une corde"
+        }
+      ],
+      "explication": "Le diamètre est un segment qui passe par le centre et relie deux points du cercle : il vaut deux fois le rayon."
     },
     {
       "id": "cg71",
       "text": "Quel est le plus grand animal du monde ?",
       "seconds": 15,
       "choices": [
-        {"text": "La baleine bleue", "correct": true},
-        {"text": "L'éléphant d'Afrique"},
-        {"text": "Le requin-baleine"},
-        {"text": "La girafe"}
-      ]
+        {
+          "text": "La baleine bleue",
+          "correct": true
+        },
+        {
+          "text": "L'éléphant d'Afrique"
+        },
+        {
+          "text": "Le requin-baleine"
+        },
+        {
+          "text": "La girafe"
+        }
+      ],
+      "explication": "La baleine bleue peut dépasser 25 m et 100 tonnes : c'est le plus grand animal connu ayant jamais vécu, bien plus que le requin-baleine."
     },
     {
       "id": "cg72",
       "text": "Quel instrument sert à mesurer la température ?",
       "seconds": 12,
       "choices": [
-        {"text": "Un baromètre"},
-        {"text": "Un thermomètre", "correct": true},
-        {"text": "Un chronomètre"}
-      ]
+        {
+          "text": "Un baromètre"
+        },
+        {
+          "text": "Un thermomètre",
+          "correct": true
+        },
+        {
+          "text": "Un chronomètre"
+        }
+      ],
+      "explication": "Le thermomètre mesure la température. Le baromètre mesure la pression et le chronomètre le temps."
     },
     {
       "id": "cg73",
       "text": "Lesquels sont des organes du corps humain ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le foie", "correct": true},
-        {"text": "L'humérus"},
-        {"text": "Le cœur", "correct": true},
-        {"text": "Le crâne"},
-        {"text": "Le rein", "correct": true},
-        {"text": "Le radius"}
-      ]
+        {
+          "text": "Le foie",
+          "correct": true
+        },
+        {
+          "text": "L'humérus"
+        },
+        {
+          "text": "Le cœur",
+          "correct": true
+        },
+        {
+          "text": "Le crâne"
+        },
+        {
+          "text": "Le rein",
+          "correct": true
+        },
+        {
+          "text": "Le radius"
+        }
+      ],
+      "explication": "Le foie, le cœur et le rein sont des organes. L'humérus, le crâne et le radius sont des os."
     },
     {
       "id": "cg74",
       "text": "L'eau bout à 100 °C au niveau de la mer.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "À la pression atmosphérique normale (au niveau de la mer), l'eau pure bout à 100 °C. En altitude, elle bout à une température plus basse."
     },
     {
       "id": "cg75",
       "text": "Quel métal est liquide à température ambiante ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le fer"},
-        {"text": "Le mercure", "correct": true},
-        {"text": "Le cuivre"},
-        {"text": "Le plomb"},
-        {"text": "Le zinc"},
-        {"text": "L'étain"}
-      ]
+        {
+          "text": "Le fer"
+        },
+        {
+          "text": "Le mercure",
+          "correct": true
+        },
+        {
+          "text": "Le cuivre"
+        },
+        {
+          "text": "Le plomb"
+        },
+        {
+          "text": "Le zinc"
+        },
+        {
+          "text": "L'étain"
+        }
+      ],
+      "explication": "Le mercure fond à environ −39 °C : c'est le seul métal liquide à température ambiante, utilisé autrefois dans les thermomètres."
     },
     {
       "id": "cg76",
       "text": "Le mont Blanc est le plus haut sommet des Alpes.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le mont Blanc culmine à environ 4 806 m : c'est le plus haut sommet des Alpes et de l'Europe de l'Ouest."
     },
     {
       "id": "cg77",
       "text": "Le Nil est le plus long fleuve de France.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Le Nil coule en Afrique, de l'Ouganda à l'Égypte. Le plus long fleuve de France est la Loire."
     },
     {
       "id": "cg78",
       "text": "Sydney est la capitale de l'Australie.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "La capitale de l'Australie est Canberra, choisie en 1908 comme compromis entre Sydney et Melbourne, les deux plus grandes villes."
     },
     {
       "id": "cg79",
       "text": "Le diamant est composé de carbone.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le diamant est du carbone pur dont les atomes sont disposés en réseau cristallin très rigide. Le graphite est aussi du carbone."
     },
     {
       "id": "cg80",
       "text": "Les baleines respirent grâce à des branchies.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Les baleines sont des mammifères : elles respirent de l'air avec des poumons et remontent à la surface par un évent."
     },
     {
       "id": "cg81",
       "text": "L'or est plus dense que l'argent.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "L'or a une masse volumique d'environ 19,3 g/cm³, contre environ 10,5 pour l'argent : il est presque deux fois plus dense."
     },
     {
       "id": "cg82",
       "text": "Quelle est la capitale de l'Australie ?",
       "seconds": 15,
       "choices": [
-        {"text": "Sydney"},
-        {"text": "Melbourne"},
-        {"text": "Perth"},
-        {"text": "Canberra", "correct": true}
-      ]
+        {
+          "text": "Sydney"
+        },
+        {
+          "text": "Melbourne"
+        },
+        {
+          "text": "Perth"
+        },
+        {
+          "text": "Canberra",
+          "correct": true
+        }
+      ],
+      "explication": "Canberra est la capitale de l'Australie depuis 1913, bien que Sydney et Melbourne soient plus peuplées."
     },
     {
       "id": "cg83",
       "text": "Quel est le plus grand océan du monde ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'océan Atlantique"},
-        {"text": "L'océan Indien"},
-        {"text": "L'océan Pacifique", "correct": true},
-        {"text": "L'océan Arctique"}
-      ]
+        {
+          "text": "L'océan Atlantique"
+        },
+        {
+          "text": "L'océan Indien"
+        },
+        {
+          "text": "L'océan Pacifique",
+          "correct": true
+        },
+        {
+          "text": "L'océan Arctique"
+        }
+      ],
+      "explication": "Le Pacifique couvre environ 165 millions de km², soit près d'un tiers de la surface du globe : c'est le plus grand océan."
     },
     {
       "id": "cg84",
       "text": "Quel est le plus long fleuve de France ?",
       "seconds": 15,
       "choices": [
-        {"text": "La Seine"},
-        {"text": "La Loire", "correct": true},
-        {"text": "Le Rhône"},
-        {"text": "La Garonne"}
-      ]
+        {
+          "text": "La Seine"
+        },
+        {
+          "text": "La Loire",
+          "correct": true
+        },
+        {
+          "text": "Le Rhône"
+        },
+        {
+          "text": "La Garonne"
+        }
+      ],
+      "explication": "La Loire mesure environ 1 000 km, de l'Ardèche à l'Atlantique : c'est le plus long fleuve de France, devant la Seine et le Rhône."
     },
     {
       "id": "cg85",
       "text": "Quel est le plus haut sommet du monde ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'Everest", "correct": true},
-        {"text": "Le K2"},
-        {"text": "Le mont Blanc"},
-        {"text": "Le Kilimandjaro"}
-      ]
+        {
+          "text": "L'Everest",
+          "correct": true
+        },
+        {
+          "text": "Le K2"
+        },
+        {
+          "text": "Le mont Blanc"
+        },
+        {
+          "text": "Le Kilimandjaro"
+        }
+      ],
+      "explication": "L'Everest, dans l'Himalaya, culmine à environ 8 849 m. Le K2, deuxième sommet, mesure environ 8 611 m."
     },
     {
       "id": "cg86",
       "text": "Qui a écrit « Les Trois Mousquetaires » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Victor Hugo"},
-        {"text": "Honoré de Balzac"},
-        {"text": "Jules Verne"},
-        {"text": "Alexandre Dumas", "correct": true}
-      ]
+        {
+          "text": "Victor Hugo"
+        },
+        {
+          "text": "Honoré de Balzac"
+        },
+        {
+          "text": "Jules Verne"
+        },
+        {
+          "text": "Alexandre Dumas",
+          "correct": true
+        }
+      ],
+      "explication": "« Les Trois Mousquetaires » est un roman d'Alexandre Dumas publié en 1844, avec d'Artagnan, Athos, Porthos et Aramis."
     },
     {
       "id": "cg87",
       "text": "Quel est le plus petit pays du monde ?",
       "seconds": 15,
       "choices": [
-        {"text": "Monaco"},
-        {"text": "Saint-Marin"},
-        {"text": "Le Vatican", "correct": true},
-        {"text": "Le Liechtenstein"}
-      ]
+        {
+          "text": "Monaco"
+        },
+        {
+          "text": "Saint-Marin"
+        },
+        {
+          "text": "Le Vatican",
+          "correct": true
+        },
+        {
+          "text": "Le Liechtenstein"
+        }
+      ],
+      "explication": "La Cité du Vatican couvre environ 0,44 km² : c'est le plus petit État du monde, plus petit que Monaco."
     },
     {
       "id": "cg88",
       "text": "Quel est le symbole chimique du fer ?",
       "seconds": 15,
       "choices": [
-        {"text": "Fr"},
-        {"text": "Fe", "correct": true},
-        {"text": "F"},
-        {"text": "Ir"}
-      ]
+        {
+          "text": "Fr"
+        },
+        {
+          "text": "Fe",
+          "correct": true
+        },
+        {
+          "text": "F"
+        },
+        {
+          "text": "Ir"
+        }
+      ],
+      "explication": "Fe vient du latin ferrum, « fer ». Fr désigne le francium, un autre élément, et Ir l'iridium."
     },
     {
       "id": "cg89",
       "text": "Combien y a-t-il de secondes dans une heure ?",
       "seconds": 15,
       "choices": [
-        {"text": "3 600", "correct": true},
-        {"text": "360"},
-        {"text": "6 000"},
-        {"text": "1 440"}
-      ]
+        {
+          "text": "3 600",
+          "correct": true
+        },
+        {
+          "text": "360"
+        },
+        {
+          "text": "6 000"
+        },
+        {
+          "text": "1 440"
+        }
+      ],
+      "explication": "Une heure compte 60 minutes de 60 secondes, soit 60 × 60 = 3 600 secondes."
     },
     {
       "id": "cg90",
       "text": "En quelle année l'être humain a-t-il marché sur la Lune pour la première fois ?",
       "seconds": 15,
       "choices": [
-        {"text": "1961"},
-        {"text": "1972"},
-        {"text": "1957"},
-        {"text": "1969", "correct": true}
-      ]
+        {
+          "text": "1961"
+        },
+        {
+          "text": "1972"
+        },
+        {
+          "text": "1957"
+        },
+        {
+          "text": "1969",
+          "correct": true
+        }
+      ],
+      "explication": "Le 20 juillet 1969, Neil Armstrong est le premier homme à marcher sur la Lune, lors de la mission Apollo 11."
     },
     {
       "id": "cg91",
       "text": "Qui a introduit l'imprimerie à caractères mobiles en Europe ?",
       "seconds": 15,
       "choices": [
-        {"text": "Léonard de Vinci"},
-        {"text": "Christophe Colomb"},
-        {"text": "Johannes Gutenberg", "correct": true},
-        {"text": "Galilée"}
-      ]
+        {
+          "text": "Léonard de Vinci"
+        },
+        {
+          "text": "Christophe Colomb"
+        },
+        {
+          "text": "Johannes Gutenberg",
+          "correct": true
+        },
+        {
+          "text": "Galilée"
+        }
+      ],
+      "explication": "Vers 1450, Gutenberg met au point à Mayence l'imprimerie à caractères métalliques mobiles ; la Bible en est la première grande impression."
     },
     {
       "id": "cg92",
       "text": "Quelle langue compte le plus de locuteurs natifs ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'anglais"},
-        {"text": "Le mandarin", "correct": true},
-        {"text": "L'espagnol"},
-        {"text": "Le hindi"}
-      ]
+        {
+          "text": "L'anglais"
+        },
+        {
+          "text": "Le mandarin",
+          "correct": true
+        },
+        {
+          "text": "L'espagnol"
+        },
+        {
+          "text": "Le hindi"
+        }
+      ],
+      "explication": "Le mandarin est la langue maternelle de plus de 900 millions de personnes, devant l'espagnol, l'anglais et le hindi."
     },
     {
       "id": "cg93",
       "text": "Quelle est la capitale de la Turquie ?",
       "seconds": 15,
       "choices": [
-        {"text": "Ankara", "correct": true},
-        {"text": "Istanbul"},
-        {"text": "Izmir"},
-        {"text": "Bursa"}
-      ]
+        {
+          "text": "Ankara",
+          "correct": true
+        },
+        {
+          "text": "Istanbul"
+        },
+        {
+          "text": "Izmir"
+        },
+        {
+          "text": "Bursa"
+        }
+      ],
+      "explication": "Ankara est la capitale de la Turquie depuis 1923, choisie par Atatürk. Istanbul est la plus grande ville mais n'est pas la capitale."
     },
     {
       "id": "cg94",
       "text": "Qui a écrit « 1984 » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Aldous Huxley"},
-        {"text": "Ray Bradbury"},
-        {"text": "Franz Kafka"},
-        {"text": "George Orwell", "correct": true}
-      ]
+        {
+          "text": "Aldous Huxley"
+        },
+        {
+          "text": "Ray Bradbury"
+        },
+        {
+          "text": "Franz Kafka"
+        },
+        {
+          "text": "George Orwell",
+          "correct": true
+        }
+      ],
+      "explication": "« 1984 » est un roman de George Orwell publié en 1949, qui décrit une dictature où règne « Big Brother »."
     },
     {
       "id": "cg95",
       "text": "Qui a formulé la théorie de la relativité ?",
       "seconds": 15,
       "choices": [
-        {"text": "Isaac Newton"},
-        {"text": "Niels Bohr"},
-        {"text": "Albert Einstein", "correct": true},
-        {"text": "Max Planck"}
-      ]
+        {
+          "text": "Isaac Newton"
+        },
+        {
+          "text": "Niels Bohr"
+        },
+        {
+          "text": "Albert Einstein",
+          "correct": true
+        },
+        {
+          "text": "Max Planck"
+        }
+      ],
+      "explication": "Albert Einstein a publié la relativité restreinte en 1905 puis la relativité générale en 1915."
     },
     {
       "id": "cg96",
       "text": "Combien de degrés mesure un angle droit ?",
       "seconds": 15,
       "choices": [
-        {"text": "45°"},
-        {"text": "90°", "correct": true},
-        {"text": "100°"},
-        {"text": "180°"}
-      ]
+        {
+          "text": "45°"
+        },
+        {
+          "text": "90°",
+          "correct": true
+        },
+        {
+          "text": "100°"
+        },
+        {
+          "text": "180°"
+        }
+      ],
+      "explication": "Un angle droit mesure 90°, soit un quart de tour. Un angle plat mesure 180°."
     },
     {
       "id": "cg97",
       "text": "Dans quel pays se trouve le Machu Picchu ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le Pérou", "correct": true},
-        {"text": "La Bolivie"},
-        {"text": "Le Mexique"},
-        {"text": "La Colombie"}
-      ]
+        {
+          "text": "Le Pérou",
+          "correct": true
+        },
+        {
+          "text": "La Bolivie"
+        },
+        {
+          "text": "Le Mexique"
+        },
+        {
+          "text": "La Colombie"
+        }
+      ],
+      "explication": "Le Machu Picchu est une cité inca du XVe siècle, perchée à environ 2 400 m dans les Andes péruviennes, près de Cuzco."
     },
     {
       "id": "cg98",
       "text": "Combien de touches compte un piano standard ?",
       "seconds": 15,
       "choices": [
-        {"text": "76"},
-        {"text": "92"},
-        {"text": "100"},
-        {"text": "88", "correct": true}
-      ]
+        {
+          "text": "76"
+        },
+        {
+          "text": "92"
+        },
+        {
+          "text": "100"
+        },
+        {
+          "text": "88",
+          "correct": true
+        }
+      ],
+      "explication": "Un piano standard compte 88 touches : 52 blanches et 36 noires, soit un peu plus de sept octaves."
     },
     {
       "id": "cg99",
       "text": "Quel est le plus grand désert chaud du monde ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le Gobi"},
-        {"text": "Le Kalahari"},
-        {"text": "Le Sahara", "correct": true},
-        {"text": "L'Atacama"}
-      ]
+        {
+          "text": "Le Gobi"
+        },
+        {
+          "text": "Le Kalahari"
+        },
+        {
+          "text": "Le Sahara",
+          "correct": true
+        },
+        {
+          "text": "L'Atacama"
+        }
+      ],
+      "explication": "Le Sahara couvre environ 9 millions de km², en Afrique du Nord : c'est le plus grand désert chaud, loin devant le Kalahari et l'Atacama."
     },
     {
       "id": "cg100",
       "text": "Lesquels sont des fleuves ?",
       "seconds": 25,
       "choices": [
-        {"text": "Les Alpes"},
-        {"text": "Le Danube", "correct": true},
-        {"text": "Le Léman"},
-        {"text": "L'Amazone", "correct": true},
-        {"text": "Le Sahara"},
-        {"text": "La Seine", "correct": true}
-      ]
+        {
+          "text": "Les Alpes"
+        },
+        {
+          "text": "Le Danube",
+          "correct": true
+        },
+        {
+          "text": "Le Léman"
+        },
+        {
+          "text": "L'Amazone",
+          "correct": true
+        },
+        {
+          "text": "Le Sahara"
+        },
+        {
+          "text": "La Seine",
+          "correct": true
+        }
+      ],
+      "explication": "Le Danube, l'Amazone et la Seine sont des fleuves. Les Alpes sont une chaîne de montagnes, le Léman un lac et le Sahara un désert."
     },
     {
       "id": "cg101",
       "text": "Lesquels sont des pays d'Afrique ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le Népal"},
-        {"text": "Le Pérou"},
-        {"text": "Le Laos"},
-        {"text": "Le Ghana", "correct": true},
-        {"text": "Le Maroc", "correct": true},
-        {"text": "Le Kenya", "correct": true}
-      ]
+        {
+          "text": "Le Népal"
+        },
+        {
+          "text": "Le Pérou"
+        },
+        {
+          "text": "Le Laos"
+        },
+        {
+          "text": "Le Ghana",
+          "correct": true
+        },
+        {
+          "text": "Le Maroc",
+          "correct": true
+        },
+        {
+          "text": "Le Kenya",
+          "correct": true
+        }
+      ],
+      "explication": "Le Ghana, le Maroc et le Kenya sont en Afrique. Le Népal et le Laos sont en Asie, le Pérou en Amérique du Sud."
     },
     {
       "id": "cg102",
       "text": "Lesquels sont des gaz rares (nobles) ?",
       "seconds": 25,
       "choices": [
-        {"text": "L'argon", "correct": true},
-        {"text": "Le néon", "correct": true},
-        {"text": "L'oxygène"},
-        {"text": "L'hélium", "correct": true},
-        {"text": "Le chlore"},
-        {"text": "L'azote"}
-      ]
+        {
+          "text": "L'argon",
+          "correct": true
+        },
+        {
+          "text": "Le néon",
+          "correct": true
+        },
+        {
+          "text": "L'oxygène"
+        },
+        {
+          "text": "L'hélium",
+          "correct": true
+        },
+        {
+          "text": "Le chlore"
+        },
+        {
+          "text": "L'azote"
+        }
+      ],
+      "explication": "L'argon, le néon et l'hélium sont des gaz nobles : très peu réactifs, car leur couche d'électrons externe est complète."
     },
     {
       "id": "cg103",
       "text": "Lesquels sont des écrivains britanniques ?",
       "seconds": 25,
       "choices": [
-        {"text": "Victor Hugo"},
-        {"text": "Jane Austen", "correct": true},
-        {"text": "Charles Dickens", "correct": true},
-        {"text": "Léon Tolstoï"},
-        {"text": "George Orwell", "correct": true},
-        {"text": "Goethe"}
-      ]
+        {
+          "text": "Victor Hugo"
+        },
+        {
+          "text": "Jane Austen",
+          "correct": true
+        },
+        {
+          "text": "Charles Dickens",
+          "correct": true
+        },
+        {
+          "text": "Léon Tolstoï"
+        },
+        {
+          "text": "George Orwell",
+          "correct": true
+        },
+        {
+          "text": "Goethe"
+        }
+      ],
+      "explication": "Jane Austen, Charles Dickens et George Orwell sont britanniques. Hugo est français, Tolstoï russe et Goethe allemand."
     },
     {
       "id": "cg104",
       "text": "Lesquels sont des multiples de 5 ?",
       "seconds": 25,
       "choices": [
-        {"text": "40", "correct": true},
-        {"text": "25", "correct": true},
-        {"text": "52"},
-        {"text": "105", "correct": true},
-        {"text": "12"},
-        {"text": "33"}
-      ]
+        {
+          "text": "40",
+          "correct": true
+        },
+        {
+          "text": "25",
+          "correct": true
+        },
+        {
+          "text": "52"
+        },
+        {
+          "text": "105",
+          "correct": true
+        },
+        {
+          "text": "12"
+        },
+        {
+          "text": "33"
+        }
+      ],
+      "explication": "Un multiple de 5 se termine par 0 ou 5 : 40, 25 et 105 le sont. 52, 12 et 33 ne le sont pas."
     },
     {
       "id": "cg105",
       "text": "Lesquels sont des océans ?",
       "seconds": 25,
       "choices": [
-        {"text": "La Méditerranée"},
-        {"text": "L'Atlantique", "correct": true},
-        {"text": "La mer Rouge"},
-        {"text": "L'océan Indien", "correct": true},
-        {"text": "La Caspienne"},
-        {"text": "L'Arctique", "correct": true}
-      ]
+        {
+          "text": "La Méditerranée"
+        },
+        {
+          "text": "L'Atlantique",
+          "correct": true
+        },
+        {
+          "text": "La mer Rouge"
+        },
+        {
+          "text": "L'océan Indien",
+          "correct": true
+        },
+        {
+          "text": "La Caspienne"
+        },
+        {
+          "text": "L'Arctique",
+          "correct": true
+        }
+      ],
+      "explication": "L'Atlantique, l'océan Indien et l'Arctique sont des océans. La Méditerranée et la mer Rouge sont des mers, la Caspienne un lac."
     },
     {
       "id": "cg106",
       "text": "Lesquels sont des sports de balle ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le water-polo", "correct": true},
-        {"text": "Le volley-ball", "correct": true},
-        {"text": "La natation"},
-        {"text": "Le handball", "correct": true},
-        {"text": "L'escrime"},
-        {"text": "Le judo"}
-      ]
+        {
+          "text": "Le water-polo",
+          "correct": true
+        },
+        {
+          "text": "Le volley-ball",
+          "correct": true
+        },
+        {
+          "text": "La natation"
+        },
+        {
+          "text": "Le handball",
+          "correct": true
+        },
+        {
+          "text": "L'escrime"
+        },
+        {
+          "text": "Le judo"
+        }
+      ],
+      "explication": "Le water-polo, le volley-ball et le handball se jouent avec un ballon. La natation, l'escrime et le judo n'en utilisent pas."
     },
     {
       "id": "cg107",
       "text": "Lesquels sont des compositeurs ?",
       "seconds": 25,
       "choices": [
-        {"text": "Debussy", "correct": true},
-        {"text": "Bach", "correct": true},
-        {"text": "Hugo"},
-        {"text": "Mozart", "correct": true},
-        {"text": "Rodin"},
-        {"text": "Monet"}
-      ]
+        {
+          "text": "Debussy",
+          "correct": true
+        },
+        {
+          "text": "Bach",
+          "correct": true
+        },
+        {
+          "text": "Hugo"
+        },
+        {
+          "text": "Mozart",
+          "correct": true
+        },
+        {
+          "text": "Rodin"
+        },
+        {
+          "text": "Monet"
+        }
+      ],
+      "explication": "Debussy, Bach et Mozart sont des compositeurs. Hugo est un écrivain, Rodin un sculpteur et Monet un peintre."
+    },
+    {
+      "id": "cg108",
+      "text": "Quelle est la capitale de l'Italie ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Naples"
+        },
+        {
+          "text": "Milan"
+        },
+        {
+          "text": "Venise"
+        },
+        {
+          "text": "Rome",
+          "correct": true
+        }
+      ],
+      "explication": "Rome est la capitale italienne depuis l'unification du pays, achevée en 1871 ; elle abrite aussi l'État du Vatican."
+    },
+    {
+      "id": "cg109",
+      "text": "Quel est le plus grand pays du monde par sa superficie ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Les États-Unis"
+        },
+        {
+          "text": "La Chine"
+        },
+        {
+          "text": "La Russie",
+          "correct": true
+        },
+        {
+          "text": "Le Canada"
+        }
+      ],
+      "explication": "La Russie couvre environ 17 millions de km², soit plus d'un neuvième des terres émergées, devant le Canada (environ 10 millions)."
+    },
+    {
+      "id": "cg110",
+      "text": "Qui a peint « Guernica » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Salvador Dalí"
+        },
+        {
+          "text": "Francisco de Goya"
+        },
+        {
+          "text": "Joan Miró"
+        },
+        {
+          "text": "Pablo Picasso",
+          "correct": true
+        }
+      ],
+      "explication": "Picasso peint « Guernica » en 1937, en réaction au bombardement de la ville basque par l'aviation allemande pendant la guerre d'Espagne."
+    },
+    {
+      "id": "cg111",
+      "text": "Quelle ville est surnommée la « Ville Lumière » ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Paris",
+          "correct": true
+        },
+        {
+          "text": "Lyon"
+        },
+        {
+          "text": "Nice"
+        }
+      ],
+      "explication": "Paris doit ce surnom à son rôle au siècle des Lumières et à l'un des premiers éclairages publics de grande ville, au XVIIe siècle."
+    },
+    {
+      "id": "cg112",
+      "text": "Quel gaz est le plus abondant dans l'atmosphère terrestre ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "L'oxygène"
+        },
+        {
+          "text": "Le dioxyde de carbone"
+        },
+        {
+          "text": "L'argon"
+        },
+        {
+          "text": "L'azote",
+          "correct": true
+        }
+      ],
+      "explication": "L'air contient environ 78 % d'azote et 21 % d'oxygène ; le dioxyde de carbone n'y représente qu'environ 0,04 %."
+    },
+    {
+      "id": "cg113",
+      "text": "Combien d'os compte le squelette d'un adulte ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "256"
+        },
+        {
+          "text": "226"
+        },
+        {
+          "text": "206",
+          "correct": true
+        },
+        {
+          "text": "186"
+        }
+      ],
+      "explication": "Un nouveau-né a environ 300 os, dont beaucoup se soudent avec la croissance : l'adulte en compte 206."
+    },
+    {
+      "id": "cg114",
+      "text": "La foudre peut frapper plusieurs fois au même endroit.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Les objets hauts et pointus attirent la foudre : l'Empire State Building est touché une vingtaine de fois par an."
+    },
+    {
+      "id": "cg115",
+      "text": "Nous n'utilisons que 10 % de notre cerveau.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "C'est un mythe : l'imagerie cérébrale montre que presque toutes les régions du cerveau servent, à des moments différents."
+    },
+    {
+      "id": "cg116",
+      "text": "Qui a écrit « Le Rouge et le Noir » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Stendhal",
+          "correct": true
+        },
+        {
+          "text": "Gustave Flaubert"
+        },
+        {
+          "text": "Émile Zola"
+        },
+        {
+          "text": "Honoré de Balzac"
+        }
+      ],
+      "explication": "Stendhal publie ce roman en 1830 ; il suit l'ascension sociale de Julien Sorel dans la France de la Restauration."
+    },
+    {
+      "id": "cg117",
+      "text": "Quel pays est le plus peuplé du monde ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "L'Inde",
+          "correct": true
+        },
+        {
+          "text": "Les États-Unis"
+        },
+        {
+          "text": "L'Indonésie"
+        },
+        {
+          "text": "La Chine"
+        }
+      ],
+      "explication": "Selon l'ONU, l'Inde a dépassé la Chine en 2023, avec plus de 1,4 milliard d'habitants chacune."
+    },
+    {
+      "id": "cg118",
+      "text": "Quel fleuve traverse Londres ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Tweed"
+        },
+        {
+          "text": "La Severn"
+        },
+        {
+          "text": "La Clyde"
+        },
+        {
+          "text": "La Tamise",
+          "correct": true
+        }
+      ],
+      "explication": "La Tamise, longue d'environ 350 km, traverse Londres avant de se jeter dans la mer du Nord. La Clyde est celle de Glasgow."
+    },
+    {
+      "id": "cg119",
+      "text": "Quel est le plus long fleuve d'Europe ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La Seine"
+        },
+        {
+          "text": "La Volga",
+          "correct": true
+        },
+        {
+          "text": "Le Danube"
+        },
+        {
+          "text": "Le Rhin"
+        }
+      ],
+      "explication": "La Volga mesure environ 3 500 km et se jette dans la mer Caspienne ; le Danube, deuxième, fait environ 2 850 km."
+    },
+    {
+      "id": "cg120",
+      "text": "Quelle est la plus grande île du monde ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La Nouvelle-Guinée"
+        },
+        {
+          "text": "L'Islande"
+        },
+        {
+          "text": "Sumatra"
+        },
+        {
+          "text": "Le Groenland",
+          "correct": true
+        },
+        {
+          "text": "Bornéo"
+        },
+        {
+          "text": "Madagascar"
+        }
+      ],
+      "explication": "Le Groenland couvre environ 2,16 millions de km², devant la Nouvelle-Guinée ; l'Australie est classée comme continent."
+    },
+    {
+      "id": "cg121",
+      "text": "Quel est le plus grand oiseau du monde ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "L'émeu"
+        },
+        {
+          "text": "Le condor des Andes"
+        },
+        {
+          "text": "L'albatros"
+        },
+        {
+          "text": "L'autruche",
+          "correct": true
+        }
+      ],
+      "explication": "L'autruche peut atteindre 2,7 m et 150 kg. Elle ne vole pas, mais court à plus de 60 km/h."
+    },
+    {
+      "id": "cg122",
+      "text": "Quel groupe sanguin est « donneur universel » de globules rouges ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "B négatif"
+        },
+        {
+          "text": "AB positif"
+        },
+        {
+          "text": "O négatif",
+          "correct": true
+        },
+        {
+          "text": "A positif"
+        }
+      ],
+      "explication": "Les globules rouges O négatif n'ont ni antigène A, ni B, ni Rhésus : ils sont compatibles avec tous les receveurs."
+    },
+    {
+      "id": "cg123",
+      "text": "Quelle vitamine le corps fabrique-t-il grâce au soleil ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La vitamine A"
+        },
+        {
+          "text": "La vitamine K"
+        },
+        {
+          "text": "La vitamine C"
+        },
+        {
+          "text": "La vitamine D",
+          "correct": true
+        }
+      ],
+      "explication": "Les UVB transforment un dérivé du cholestérol de la peau en vitamine D, utile à l'absorption du calcium et à la solidité des os."
+    },
+    {
+      "id": "cg124",
+      "text": "Combien y a-t-il de planètes dans le système solaire ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "8",
+          "correct": true
+        },
+        {
+          "text": "7"
+        },
+        {
+          "text": "10"
+        },
+        {
+          "text": "9"
+        }
+      ],
+      "explication": "Depuis 2006, Pluton est classée planète naine : il reste huit planètes, de Mercure à Neptune."
+    },
+    {
+      "id": "cg125",
+      "text": "Quelle est la plus grosse planète du système solaire ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Uranus"
+        },
+        {
+          "text": "Jupiter",
+          "correct": true
+        },
+        {
+          "text": "Neptune"
+        },
+        {
+          "text": "Saturne"
+        }
+      ],
+      "explication": "Jupiter, géante gazeuse, a un diamètre d'environ 140 000 km et pourrait contenir plus de 1 300 Terres."
+    },
+    {
+      "id": "cg126",
+      "text": "Quelle planète est surnommée la « planète rouge » ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Vénus"
+        },
+        {
+          "text": "Mercure"
+        },
+        {
+          "text": "Mars",
+          "correct": true
+        }
+      ],
+      "explication": "Le sol de Mars est riche en oxyde de fer, la rouille, ce qui lui donne sa teinte rouge-orangé."
+    },
+    {
+      "id": "cg127",
+      "text": "Quelle est la vitesse de la lumière dans le vide ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "3 000 000 km/s"
+        },
+        {
+          "text": "300 000 km/s",
+          "correct": true
+        },
+        {
+          "text": "30 000 km/s"
+        }
+      ],
+      "explication": "La lumière parcourt environ 299 792 km chaque seconde dans le vide : elle ferait sept fois et demie le tour de la Terre en une seconde."
+    },
+    {
+      "id": "cg128",
+      "text": "Quel est le symbole chimique du sodium ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "So"
+        },
+        {
+          "text": "Sd"
+        },
+        {
+          "text": "Na",
+          "correct": true
+        },
+        {
+          "text": "S"
+        }
+      ],
+      "explication": "Na vient du latin natrium. S est le soufre ; le sodium est l'un des deux éléments du sel de table, NaCl."
+    },
+    {
+      "id": "cg129",
+      "text": "Quel est le pH d'une solution neutre, comme l'eau pure ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "7",
+          "correct": true
+        },
+        {
+          "text": "14"
+        },
+        {
+          "text": "0"
+        },
+        {
+          "text": "10"
+        }
+      ],
+      "explication": "L'échelle de pH va de 0 à 14 : en dessous de 7 la solution est acide, au-dessus elle est basique."
+    },
+    {
+      "id": "cg130",
+      "text": "Combien de chromosomes compte une cellule humaine ordinaire ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "46",
+          "correct": true
+        },
+        {
+          "text": "44"
+        },
+        {
+          "text": "48"
+        },
+        {
+          "text": "23"
+        }
+      ],
+      "explication": "Nos cellules contiennent 23 paires de chromosomes, soit 46 : une moitié vient de chaque parent."
+    },
+    {
+      "id": "cg131",
+      "text": "Qui a sculpté « Le Penseur » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Auguste Rodin",
+          "correct": true
+        },
+        {
+          "text": "Auguste Bartholdi"
+        },
+        {
+          "text": "Camille Claudel"
+        },
+        {
+          "text": "Michel-Ange"
+        }
+      ],
+      "explication": "Rodin conçoit « Le Penseur » vers 1880 pour son projet monumental « La Porte de l'Enfer »."
+    },
+    {
+      "id": "cg132",
+      "text": "Qui a écrit « Don Quichotte » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Lope de Vega"
+        },
+        {
+          "text": "Federico García Lorca"
+        },
+        {
+          "text": "Jorge Luis Borges"
+        },
+        {
+          "text": "Miguel de Cervantès",
+          "correct": true
+        }
+      ],
+      "explication": "Cervantès publie la première partie de « Don Quichotte » en 1605 ; ce roman est considéré comme l'un des premiers romans modernes."
+    },
+    {
+      "id": "cg133",
+      "text": "Qui a écrit « Madame Bovary » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Guy de Maupassant"
+        },
+        {
+          "text": "Gustave Flaubert",
+          "correct": true
+        },
+        {
+          "text": "Émile Zola"
+        }
+      ],
+      "explication": "Flaubert publie « Madame Bovary » en 1857 ; le roman lui vaut un procès pour atteinte à la morale, dont il est acquitté."
+    },
+    {
+      "id": "cg134",
+      "text": "Quelle ville a accueilli les Jeux olympiques d'été de 2024 ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Paris",
+          "correct": true
+        },
+        {
+          "text": "Tokyo"
+        },
+        {
+          "text": "Londres"
+        },
+        {
+          "text": "Los Angeles"
+        }
+      ],
+      "explication": "Paris les a accueillis du 26 juillet au 11 août 2024, cent ans après ceux de 1924. Los Angeles organisera ceux de 2028."
+    },
+    {
+      "id": "cg135",
+      "text": "Quelle équipe a remporté la Coupe du monde de football 2018 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La Croatie"
+        },
+        {
+          "text": "La France",
+          "correct": true
+        },
+        {
+          "text": "L'Angleterre"
+        },
+        {
+          "text": "La Belgique"
+        }
+      ],
+      "explication": "La France bat la Croatie 4-2 en finale à Moscou, le 15 juillet 2018, et décroche sa deuxième étoile."
+    },
+    {
+      "id": "cg136",
+      "text": "Quel pays a gagné la Coupe du monde de football 2022 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La France"
+        },
+        {
+          "text": "La Croatie"
+        },
+        {
+          "text": "L'Argentine",
+          "correct": true
+        },
+        {
+          "text": "Le Maroc"
+        }
+      ],
+      "explication": "L'Argentine bat la France aux tirs au but (4-2) après un 3-3 en finale au Qatar, avec Lionel Messi comme capitaine."
+    },
+    {
+      "id": "cg137",
+      "text": "Combien de joueurs une équipe de volley-ball aligne-t-elle sur le terrain ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "8"
+        },
+        {
+          "text": "7"
+        },
+        {
+          "text": "5"
+        },
+        {
+          "text": "6",
+          "correct": true
+        }
+      ],
+      "explication": "Au volley-ball, chaque équipe a six joueurs sur le terrain, répartis en trois à l'avant et trois à l'arrière, qui tournent à chaque service gagné."
+    },
+    {
+      "id": "cg138",
+      "text": "Combien de temps dure un match de football, hors prolongations ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "80 minutes"
+        },
+        {
+          "text": "120 minutes"
+        },
+        {
+          "text": "90 minutes",
+          "correct": true
+        },
+        {
+          "text": "100 minutes"
+        }
+      ],
+      "explication": "Un match se joue en deux mi-temps de 45 minutes, auxquelles s'ajoute le temps additionnel décidé par l'arbitre."
+    },
+    {
+      "id": "cg139",
+      "text": "Au tennis, quel point suit « 30 » ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "40",
+          "correct": true
+        },
+        {
+          "text": "35"
+        },
+        {
+          "text": "45"
+        }
+      ],
+      "explication": "Les points se comptent 15, 30, 40 puis jeu. Le « 40 » vient sans doute d'un ancien décompte en quarante-cinq abrégé."
+    },
+    {
+      "id": "cg140",
+      "text": "Quelle est la distance d'un marathon ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "42,195 km",
+          "correct": true
+        },
+        {
+          "text": "50 km"
+        },
+        {
+          "text": "21,097 km"
+        },
+        {
+          "text": "40 km"
+        }
+      ],
+      "explication": "La distance officielle de 42,195 km est fixée depuis les Jeux de Paris en 1924 ; elle évoque la légende du messager de Marathon."
+    },
+    {
+      "id": "cg141",
+      "text": "Quel est le plus petit os du corps humain ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "L'étrier",
+          "correct": true
+        },
+        {
+          "text": "Le marteau"
+        },
+        {
+          "text": "Le radius"
+        },
+        {
+          "text": "La rotule"
+        }
+      ],
+      "explication": "L'étrier, dans l'oreille moyenne, mesure environ 3 mm et transmet les vibrations du son vers l'oreille interne."
+    },
+    {
+      "id": "cg142",
+      "text": "Quelle est la langue officielle du Brésil ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Le brésilien"
+        },
+        {
+          "text": "L'espagnol"
+        },
+        {
+          "text": "Le portugais",
+          "correct": true
+        }
+      ],
+      "explication": "Le Brésil a été colonisé par le Portugal : le portugais y est la langue officielle. « Brésilien » n'est pas une langue distincte."
+    },
+    {
+      "id": "cg143",
+      "text": "Quelle est la capitale du Brésil ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "São Paulo"
+        },
+        {
+          "text": "Salvador"
+        },
+        {
+          "text": "Brasilia",
+          "correct": true
+        },
+        {
+          "text": "Rio de Janeiro"
+        }
+      ],
+      "explication": "Brasilia a été construite à partir de 1956 et inaugurée en 1960 pour devenir la capitale, à la place de Rio de Janeiro."
+    },
+    {
+      "id": "cg144",
+      "text": "Quelle est la capitale de l'Égypte ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Le Caire",
+          "correct": true
+        },
+        {
+          "text": "Alexandrie"
+        },
+        {
+          "text": "Louxor"
+        }
+      ],
+      "explication": "Le Caire, sur le Nil, est la capitale égyptienne et l'une des plus grandes villes d'Afrique ; Alexandrie est le grand port du pays."
+    },
+    {
+      "id": "cg145",
+      "text": "Quelle mer sépare l'Europe de l'Afrique ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La mer Noire"
+        },
+        {
+          "text": "La Méditerranée",
+          "correct": true
+        },
+        {
+          "text": "La mer Rouge"
+        },
+        {
+          "text": "La mer Baltique"
+        }
+      ],
+      "explication": "La Méditerranée sépare l'Europe de l'Afrique ; le détroit de Gibraltar, large d'environ 14 km, la relie à l'Atlantique."
+    },
+    {
+      "id": "cg146",
+      "text": "En quelle année le mur de Berlin est-il tombé ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "1989",
+          "correct": true
+        },
+        {
+          "text": "1991"
+        },
+        {
+          "text": "1979"
+        },
+        {
+          "text": "1961"
+        }
+      ],
+      "explication": "Le mur est ouvert le 9 novembre 1989, après 28 ans de division ; l'Allemagne est réunifiée le 3 octobre 1990."
+    },
+    {
+      "id": "cg147",
+      "text": "Qui fut le premier président de la Ve République française ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Georges Pompidou"
+        },
+        {
+          "text": "François Mitterrand"
+        },
+        {
+          "text": "Valéry Giscard d'Estaing"
+        },
+        {
+          "text": "Charles de Gaulle",
+          "correct": true
+        }
+      ],
+      "explication": "La Ve République naît avec la Constitution de 1958 ; de Gaulle est élu président à la fin de cette même année."
+    },
+    {
+      "id": "cg148",
+      "text": "Quel empereur français a été vaincu à Waterloo en 1815 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Napoléon III"
+        },
+        {
+          "text": "Charlemagne"
+        },
+        {
+          "text": "Napoléon Ier",
+          "correct": true
+        }
+      ],
+      "explication": "Napoléon Ier est battu le 18 juin 1815 à Waterloo (Belgique) par Wellington et Blücher, puis exilé à Sainte-Hélène."
+    },
+    {
+      "id": "cg149",
+      "text": "Quelle civilisation a bâti les pyramides de Gizeh ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Les Mayas"
+        },
+        {
+          "text": "L'Égypte antique",
+          "correct": true
+        },
+        {
+          "text": "Les Aztèques"
+        },
+        {
+          "text": "Les Romains"
+        }
+      ],
+      "explication": "La grande pyramide de Khéops, élevée vers 2560 av. J.-C., a été le plus haut monument du monde pendant environ 3 800 ans."
+    },
+    {
+      "id": "cg150",
+      "text": "Quel est le plus grand pays d'Afrique par sa superficie ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "L'Algérie",
+          "correct": true
+        },
+        {
+          "text": "Le Soudan"
+        },
+        {
+          "text": "La RD Congo"
+        },
+        {
+          "text": "La Libye"
+        }
+      ],
+      "explication": "Depuis la partition du Soudan en 2011, l'Algérie, avec environ 2,38 millions de km², est le plus vaste pays d'Afrique."
+    },
+    {
+      "id": "cg151",
+      "text": "Les requins sont des mammifères.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Les requins sont des poissons cartilagineux : ils respirent par des branchies et pondent des œufs ou donnent naissance à des petits sans les allaiter."
+    },
+    {
+      "id": "cg152",
+      "text": "Lesquels sont des pays d'Europe ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La Pologne",
+          "correct": true
+        },
+        {
+          "text": "Le Chili"
+        },
+        {
+          "text": "L'Égypte"
+        },
+        {
+          "text": "Le Portugal",
+          "correct": true
+        },
+        {
+          "text": "L'Autriche",
+          "correct": true
+        },
+        {
+          "text": "Le Vietnam"
+        }
+      ],
+      "explication": "Le Portugal, la Pologne et l'Autriche sont européens. Le Chili est en Amérique du Sud, le Vietnam en Asie et l'Égypte en Afrique."
+    },
+    {
+      "id": "cg153",
+      "text": "Lesquels sont des fruits à noyau ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La cerise",
+          "correct": true
+        },
+        {
+          "text": "La prune",
+          "correct": true
+        },
+        {
+          "text": "La pomme"
+        },
+        {
+          "text": "La pêche",
+          "correct": true
+        },
+        {
+          "text": "Le raisin"
+        },
+        {
+          "text": "L'orange"
+        }
+      ],
+      "explication": "Cerise, prune et pêche contiennent un noyau dur autour de la graine. La pomme et l'orange ont des pépins, le raisin aussi."
+    },
+    {
+      "id": "cg154",
+      "text": "Lesquels sont des reptiles ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La salamandre"
+        },
+        {
+          "text": "La tortue",
+          "correct": true
+        },
+        {
+          "text": "Le dauphin"
+        },
+        {
+          "text": "La grenouille"
+        },
+        {
+          "text": "Le caméléon",
+          "correct": true
+        },
+        {
+          "text": "Le serpent",
+          "correct": true
+        }
+      ],
+      "explication": "Serpent, tortue et caméléon sont des reptiles, à peau écailleuse. Grenouille et salamandre sont des amphibiens, le dauphin un mammifère."
+    },
+    {
+      "id": "cg155",
+      "text": "Lesquels sont des fromages français ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le gouda"
+        },
+        {
+          "text": "Le parmesan"
+        },
+        {
+          "text": "Le cheddar"
+        },
+        {
+          "text": "Le roquefort",
+          "correct": true
+        },
+        {
+          "text": "Le comté",
+          "correct": true
+        },
+        {
+          "text": "Le camembert",
+          "correct": true
+        }
+      ],
+      "explication": "Camembert (Normandie), roquefort (Aveyron) et comté (Jura) sont français. Gouda est néerlandais, cheddar anglais, parmesan italien."
+    },
+    {
+      "id": "cg156",
+      "text": "Lesquels sont des pays d'Amérique du Sud ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Cuba"
+        },
+        {
+          "text": "Le Mexique"
+        },
+        {
+          "text": "Le Chili",
+          "correct": true
+        },
+        {
+          "text": "La Colombie",
+          "correct": true
+        },
+        {
+          "text": "L'Uruguay",
+          "correct": true
+        },
+        {
+          "text": "Le Canada"
+        }
+      ],
+      "explication": "Chili, Colombie et Uruguay sont en Amérique du Sud. Le Mexique et le Canada sont en Amérique du Nord, Cuba dans les Caraïbes."
+    },
+    {
+      "id": "cg157",
+      "text": "Lesquels sont des mois de 31 jours ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Avril"
+        },
+        {
+          "text": "Novembre"
+        },
+        {
+          "text": "Juillet",
+          "correct": true
+        },
+        {
+          "text": "Janvier",
+          "correct": true
+        },
+        {
+          "text": "Juin"
+        },
+        {
+          "text": "Mars",
+          "correct": true
+        }
+      ],
+      "explication": "Janvier, mars et juillet comptent 31 jours. Avril, juin et novembre n'en ont que 30, et février 28 ou 29."
+    },
+    {
+      "id": "cg158",
+      "text": "Lesquels sont des animaux qui hibernent ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le hérisson",
+          "correct": true
+        },
+        {
+          "text": "Le lion"
+        },
+        {
+          "text": "La marmotte",
+          "correct": true
+        },
+        {
+          "text": "Le chameau"
+        }
+      ],
+      "explication": "La marmotte et le hérisson passent l'hiver en hibernation, avec un métabolisme très ralenti. Le lion et le chameau vivent en climat chaud."
+    },
+    {
+      "id": "cg159",
+      "text": "Lesquelles sont des langues romanes ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "L'allemand"
+        },
+        {
+          "text": "Le russe"
+        },
+        {
+          "text": "Le français",
+          "correct": true
+        },
+        {
+          "text": "L'espagnol",
+          "correct": true
+        },
+        {
+          "text": "L'anglais"
+        },
+        {
+          "text": "L'italien",
+          "correct": true
+        }
+      ],
+      "explication": "Le français, l'espagnol et l'italien dérivent du latin. L'allemand et l'anglais sont germaniques, le russe slave."
+    },
+    {
+      "id": "cg160",
+      "text": "Lesquels ont reçu un prix Nobel ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Louis Pasteur"
+        },
+        {
+          "text": "Albert Einstein",
+          "correct": true
+        },
+        {
+          "text": "Alexander Fleming",
+          "correct": true
+        },
+        {
+          "text": "Isaac Newton"
+        },
+        {
+          "text": "Marie Curie",
+          "correct": true
+        },
+        {
+          "text": "Galilée"
+        }
+      ],
+      "explication": "Curie (1903, 1911), Einstein (1921) et Fleming (1945) ont été récompensés. Pasteur, Galilée et Newton ont vécu avant la création des prix, en 1901, ou sans en recevoir."
+    },
+    {
+      "id": "cg161",
+      "text": "Lesquels sont des États des États-Unis ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "L'Oregon",
+          "correct": true
+        },
+        {
+          "text": "Le Québec"
+        },
+        {
+          "text": "Le Yucatán"
+        },
+        {
+          "text": "La Floride",
+          "correct": true
+        },
+        {
+          "text": "L'Ontario"
+        },
+        {
+          "text": "Le Texas",
+          "correct": true
+        }
+      ],
+      "explication": "Texas, Floride et Oregon sont des États américains. Le Québec et l'Ontario sont canadiens, le Yucatán mexicain."
+    },
+    {
+      "id": "cg162",
+      "text": "Lesquels sont des muscles ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le biceps",
+          "correct": true
+        },
+        {
+          "text": "Le ligament"
+        },
+        {
+          "text": "La rotule"
+        },
+        {
+          "text": "Le quadriceps",
+          "correct": true
+        },
+        {
+          "text": "Le deltoïde",
+          "correct": true
+        },
+        {
+          "text": "Le cartilage"
+        }
+      ],
+      "explication": "Biceps, deltoïde et quadriceps sont des muscles. La rotule est un os, le cartilage et le ligament sont d'autres tissus."
+    },
+    {
+      "id": "cg163",
+      "text": "Lesquelles sont des îles ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La Corse",
+          "correct": true
+        },
+        {
+          "text": "La Bretagne"
+        },
+        {
+          "text": "La Sardaigne",
+          "correct": true
+        },
+        {
+          "text": "La Toscane"
+        },
+        {
+          "text": "L'Andalousie"
+        },
+        {
+          "text": "La Crète",
+          "correct": true
+        }
+      ],
+      "explication": "La Corse, la Crète et la Sardaigne sont des îles de Méditerranée. La Bretagne, l'Andalousie et la Toscane sont des régions continentales."
+    },
+    {
+      "id": "cg164",
+      "text": "Lesquels sont des carrés parfaits ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "16",
+          "correct": true
+        },
+        {
+          "text": "49",
+          "correct": true
+        },
+        {
+          "text": "50"
+        },
+        {
+          "text": "72"
+        },
+        {
+          "text": "100",
+          "correct": true
+        },
+        {
+          "text": "20"
+        }
+      ],
+      "explication": "16 = 4², 49 = 7² et 100 = 10². Aucun entier ne donne 20, 50 ou 72 une fois élevé au carré."
+    },
+    {
+      "id": "cg165",
+      "text": "Lesquels sont des instruments à percussion ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Les timbales",
+          "correct": true
+        },
+        {
+          "text": "Le hautbois"
+        },
+        {
+          "text": "La harpe"
+        },
+        {
+          "text": "Le violon"
+        },
+        {
+          "text": "Le xylophone",
+          "correct": true
+        },
+        {
+          "text": "Le tambour",
+          "correct": true
+        }
+      ],
+      "explication": "Tambour, xylophone et timbales sonnent quand on les frappe. Le hautbois est à vent, le violon et la harpe à cordes."
+    },
+    {
+      "id": "cg166",
+      "text": "Lesquelles sont des capitales européennes ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Barcelone"
+        },
+        {
+          "text": "Genève"
+        },
+        {
+          "text": "Varsovie",
+          "correct": true
+        },
+        {
+          "text": "Vienne",
+          "correct": true
+        },
+        {
+          "text": "Milan"
+        },
+        {
+          "text": "Lisbonne",
+          "correct": true
+        }
+      ],
+      "explication": "Lisbonne (Portugal), Vienne (Autriche) et Varsovie (Pologne) sont des capitales. Barcelone, Milan et Genève ne le sont pas."
+    },
+    {
+      "id": "cg167",
+      "text": "Quelle est la capitale de la Grèce ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Thessalonique"
+        },
+        {
+          "text": "Athènes",
+          "correct": true
+        },
+        {
+          "text": "Patras"
+        }
+      ],
+      "explication": "Athènes, fondée il y a plus de 3 000 ans, est la capitale de la Grèce et le berceau de la démocratie ; Thessalonique est la deuxième ville."
     }
   ]
 }

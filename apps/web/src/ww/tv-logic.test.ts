@@ -14,7 +14,7 @@ describe("télé Loup-Garou : logique pure", () => {
     const gap = (i: number) => Math.hypot(1.8 * (ovalPos(i + 1, 20).x - ovalPos(i, 20).x), ovalPos(i + 1, 20).y - ovalPos(i, 20).y);
     expect(Math.max(...Array.from({ length: 19 }, (_, i) => gap(i))) / Math.min(...Array.from({ length: 19 }, (_, i) => gap(i)))).toBeLessThan(1.1);
     for (const n of [6, 12, 20]) expect(new Set(Array.from({ length: n }, (_, i) => ovalPos(i, n).x.toFixed(3) + ovalPos(i, n).y.toFixed(3))).size).toBe(n);
-    expect(seatSize(6)).toBe("lg"); expect(seatSize(12)).toBe("md"); expect(seatSize(20)).toBe("xs");
+    expect(seatSize(6)).toBe("lg"); expect(seatSize(12)).toBe("md"); expect(seatSize(20)).toBe("xs"); expect(seatSize(24)).toBe("xxs");
   });
   it("foldVoters : 4 jusqu'à 12 joueurs, 3 au-delà, puis +N", () => {
     const ids = ["a", "b", "c", "d", "e", "f"];

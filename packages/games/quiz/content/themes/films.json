@@ -10,9 +10,15 @@
       "text": "« Avatar » (2009) a été réalisé par James Cameron.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "James Cameron a réalisé « Avatar » (2009), devenu à sa sortie le plus gros succès mondial de l'histoire du cinéma au box-office."
     },
     {
       "id": "fi02",
@@ -20,51 +26,95 @@
       "image": "/quiz/films/fi02.png",
       "seconds": 20,
       "choices": [
-        {"text": "Un clap", "correct": true},
-        {"text": "Un moniteur"},
-        {"text": "Une perche"},
-        {"text": "Un travelling"}
-      ]
+        {
+          "text": "Un clap",
+          "correct": true
+        },
+        {
+          "text": "Un moniteur"
+        },
+        {
+          "text": "Une perche"
+        },
+        {
+          "text": "Un travelling"
+        }
+      ],
+      "explication": "Le clap, planche frappée devant la caméra, annonce chaque prise et permet de synchroniser l'image et le son lors du montage."
     },
     {
       "id": "fi03",
       "text": "Lesquels de ces films sont réalisés par Tim Burton ?",
       "seconds": 25,
       "choices": [
-        {"text": "Big Fish", "correct": true},
-        {"text": "Jumanji"},
-        {"text": "Edward aux mains d'argent", "correct": true},
-        {"text": "Beetlejuice", "correct": true},
-        {"text": "Gladiator"},
-        {"text": "Forrest Gump"}
-      ]
+        {
+          "text": "Big Fish",
+          "correct": true
+        },
+        {
+          "text": "Jumanji"
+        },
+        {
+          "text": "Edward aux mains d'argent",
+          "correct": true
+        },
+        {
+          "text": "Beetlejuice",
+          "correct": true
+        },
+        {
+          "text": "Gladiator"
+        },
+        {
+          "text": "Forrest Gump"
+        }
+      ],
+      "explication": "Burton a signé Big Fish (2003), Edward aux mains d'argent (1990) et Beetlejuice (1988) ; Jumanji est de Joe Johnston, Gladiator de Ridley Scott, Forrest Gump de Zemeckis."
     },
     {
       "id": "fi04",
       "text": "« Le Roi Lion » est un film d'animation de Pixar.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Le Roi Lion (1994) est produit par Walt Disney Animation Studios, pas par Pixar, qui a créé Toy Story, Nemo ou WALL·E."
     },
     {
       "id": "fi05",
       "text": "« Toy Story » (1995) est le premier long métrage entièrement en images de synthèse.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Sorti en 1995 et réalisé par John Lasseter, Toy Story est le premier long métrage entièrement réalisé en images de synthèse."
     },
     {
       "id": "fi06",
       "text": "« Le Parrain » a été réalisé par Steven Spielberg.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Le Parrain (1972) est signé Francis Ford Coppola, d'après le roman de Mario Puzo ; Spielberg n'a rien à voir avec ce film."
     },
     {
       "id": "fi07",
@@ -72,436 +122,839 @@
       "image": "/quiz/films/fi07.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "E.T."},
-        {"text": "La Liste de Schindler"},
-        {"text": "Les Dents de la mer", "correct": true},
-        {"text": "Duel"}
-      ]
+        {
+          "text": "E.T."
+        },
+        {
+          "text": "La Liste de Schindler"
+        },
+        {
+          "text": "Les Dents de la mer",
+          "correct": true
+        },
+        {
+          "text": "Duel"
+        }
+      ],
+      "explication": "Les Dents de la mer (1975) de Spielberg met en scène un grand requin blanc et a lancé la mode des blockbusters d'été."
     },
     {
       "id": "fi08",
       "text": "Lesquels de ces films sont des films Pixar ?",
       "seconds": 25,
       "choices": [
-        {"text": "Là-haut", "correct": true},
-        {"text": "L'Âge de glace"},
-        {"text": "Monstres & Cie", "correct": true},
-        {"text": "Shrek"}
-      ]
+        {
+          "text": "Là-haut",
+          "correct": true
+        },
+        {
+          "text": "L'Âge de glace"
+        },
+        {
+          "text": "Monstres & Cie",
+          "correct": true
+        },
+        {
+          "text": "Shrek"
+        }
+      ],
+      "explication": "Là-haut (2009) et Monstres & Cie (2001) sont des films Pixar ; L'Âge de glace vient de Blue Sky et Shrek de DreamWorks."
     },
     {
       "id": "fi09",
       "text": "« Gladiator » (2000) a été réalisé par Ridley Scott.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Ridley Scott a réalisé Gladiator (2000) avec Russell Crowe, couronné de cinq Oscars dont celui du meilleur film."
     },
     {
       "id": "fi10",
       "text": "Qui a réalisé « Inception » ?",
       "seconds": 12,
       "choices": [
-        {"text": "Steven Spielberg"},
-        {"text": "Christopher Nolan", "correct": true},
-        {"text": "Ridley Scott"}
-      ]
+        {
+          "text": "Steven Spielberg"
+        },
+        {
+          "text": "Christopher Nolan",
+          "correct": true
+        },
+        {
+          "text": "Ridley Scott"
+        }
+      ],
+      "explication": "Christopher Nolan a signé Inception (2010), thriller sur le rêve partagé avec Leonardo DiCaprio."
     },
     {
       "id": "fi11",
       "text": "Quel film de 1997, signé James Cameron, raconte le naufrage d'un célèbre paquebot ?",
       "seconds": 20,
       "choices": [
-        {"text": "Terminator 2"},
-        {"text": "Titanic", "correct": true},
-        {"text": "Abyss"},
-        {"text": "Avatar"}
-      ]
+        {
+          "text": "Terminator 2"
+        },
+        {
+          "text": "Titanic",
+          "correct": true
+        },
+        {
+          "text": "Abyss"
+        },
+        {
+          "text": "Avatar"
+        }
+      ],
+      "explication": "Titanic (1997) de James Cameron raconte le naufrage du paquebot en 1912 à travers l'histoire d'amour entre Jack et Rose."
     },
     {
       "id": "fi12",
       "text": "Quel animal est le héros de « Babe » ?",
       "seconds": 12,
       "choices": [
-        {"text": "Un mouton"},
-        {"text": "Un cochon", "correct": true},
-        {"text": "Un chien"}
-      ]
+        {
+          "text": "Un mouton"
+        },
+        {
+          "text": "Un cochon",
+          "correct": true
+        },
+        {
+          "text": "Un chien"
+        }
+      ],
+      "explication": "Babe est un porcelet adopté par un fermier, qui se découvre un talent de chien de berger pour conduire les moutons."
     },
     {
       "id": "fi14",
       "text": "Lesquels de ces acteurs ont déjà remporté l'Oscar du meilleur acteur ?",
       "seconds": 25,
       "choices": [
-        {"text": "Tom Cruise"},
-        {"text": "Leonardo DiCaprio", "correct": true},
-        {"text": "Harrison Ford"},
-        {"text": "Tom Hanks", "correct": true},
-        {"text": "Johnny Depp"},
-        {"text": "Anthony Hopkins", "correct": true}
-      ]
+        {
+          "text": "Tom Cruise"
+        },
+        {
+          "text": "Leonardo DiCaprio",
+          "correct": true
+        },
+        {
+          "text": "Harrison Ford"
+        },
+        {
+          "text": "Tom Hanks",
+          "correct": true
+        },
+        {
+          "text": "Johnny Depp"
+        },
+        {
+          "text": "Anthony Hopkins",
+          "correct": true
+        }
+      ],
+      "explication": "DiCaprio (The Revenant), Hanks (Philadelphia, Forrest Gump) et Hopkins (Le Silence des agneaux) l'ont reçu ; Cruise, Ford et Depp n'ont jamais gagné."
     },
     {
       "id": "fi15",
       "text": "Quel acteur incarne Jack Sparrow dans « Pirates des Caraïbes » ?",
       "seconds": 12,
       "choices": [
-        {"text": "Brad Pitt"},
-        {"text": "Johnny Depp", "correct": true},
-        {"text": "Orlando Bloom"}
-      ]
+        {
+          "text": "Brad Pitt"
+        },
+        {
+          "text": "Johnny Depp",
+          "correct": true
+        },
+        {
+          "text": "Orlando Bloom"
+        }
+      ],
+      "explication": "Johnny Depp incarne le capitaine Jack Sparrow depuis 2003 ; Orlando Bloom joue Will Turner, pas Sparrow."
     },
     {
       "id": "fi17",
       "text": "Dans « Matrix », de quelle couleur est la pilule que choisit Néo ?",
       "seconds": 12,
       "choices": [
-        {"text": "Verte"},
-        {"text": "Rouge", "correct": true},
-        {"text": "Bleue"}
-      ]
+        {
+          "text": "Verte"
+        },
+        {
+          "text": "Rouge",
+          "correct": true
+        },
+        {
+          "text": "Bleue"
+        }
+      ],
+      "explication": "Dans Matrix (1999), Néo avale la pilule rouge pour découvrir la vérité sur la Matrice ; la bleue lui aurait fait tout oublier."
     },
     {
       "id": "fi18",
       "text": "Bollywood désigne le cinéma de quel pays ?",
       "seconds": 12,
       "choices": [
-        {"text": "La Chine"},
-        {"text": "L'Inde", "correct": true},
-        {"text": "L'Égypte"}
-      ]
+        {
+          "text": "La Chine"
+        },
+        {
+          "text": "L'Inde",
+          "correct": true
+        },
+        {
+          "text": "L'Égypte"
+        }
+      ],
+      "explication": "Bollywood, contraction de Bombay et Hollywood, désigne l'industrie du cinéma populaire indien, tourné surtout en hindi à Mumbai."
     },
     {
       "id": "fi19",
       "text": "Lesquels de ces films appartiennent à l'univers Marvel (MCU) ?",
       "seconds": 25,
       "choices": [
-        {"text": "Iron Man", "correct": true},
-        {"text": "Black Panther", "correct": true},
-        {"text": "Batman Begins"},
-        {"text": "Superman Returns"}
-      ]
+        {
+          "text": "Iron Man",
+          "correct": true
+        },
+        {
+          "text": "Black Panther",
+          "correct": true
+        },
+        {
+          "text": "Batman Begins"
+        },
+        {
+          "text": "Superman Returns"
+        }
+      ],
+      "explication": "Iron Man (2008) a lancé le MCU et Black Panther (2018) en fait partie ; Batman Begins et Superman Returns appartiennent à l'univers DC."
     },
     {
       "id": "fi20",
       "text": "Dans « Le Magicien d'Oz », de quelle couleur est la route de briques ?",
       "seconds": 12,
       "choices": [
-        {"text": "Verte"},
-        {"text": "Jaune", "correct": true},
-        {"text": "Rouge"}
-      ]
+        {
+          "text": "Verte"
+        },
+        {
+          "text": "Jaune",
+          "correct": true
+        },
+        {
+          "text": "Rouge"
+        }
+      ],
+      "explication": "Dorothy suit la route de briques jaunes pour atteindre la Cité d'émeraude et rencontrer le magicien d'Oz (1939)."
     },
     {
       "id": "fi21",
       "text": "Combien d'images par seconde défilent dans un film de cinéma classique ?",
       "seconds": 20,
       "choices": [
-        {"text": "100"},
-        {"text": "24", "correct": true},
-        {"text": "12"},
-        {"text": "48"}
-      ]
+        {
+          "text": "100"
+        },
+        {
+          "text": "24",
+          "correct": true
+        },
+        {
+          "text": "12"
+        },
+        {
+          "text": "48"
+        }
+      ],
+      "explication": "Le cinéma s'est standardisé à 24 images par seconde avec l'arrivée du parlant, à la fin des années 1920, pour une bonne synchronisation du son."
     },
     {
       "id": "fi22",
       "text": "Combien d'Oscars « Ben-Hur », « Titanic » et « Le Retour du roi » ont-ils chacun remporté ?",
       "seconds": 12,
       "choices": [
-        {"text": "11", "correct": true},
-        {"text": "9"},
-        {"text": "13"}
-      ]
+        {
+          "text": "11",
+          "correct": true
+        },
+        {
+          "text": "9"
+        },
+        {
+          "text": "13"
+        }
+      ],
+      "explication": "Ben-Hur, Titanic et Le Retour du roi ont chacun remporté 11 Oscars, le record absolu de l'histoire de la cérémonie."
     },
     {
       "id": "fi23",
       "text": "Qui a réalisé « Pulp Fiction » (1994) ?",
       "seconds": 15,
       "choices": [
-        {"text": "Martin Scorsese"},
-        {"text": "Oliver Stone"},
-        {"text": "David Fincher"},
-        {"text": "Quentin Tarantino", "correct": true}
-      ]
+        {
+          "text": "Martin Scorsese"
+        },
+        {
+          "text": "Oliver Stone"
+        },
+        {
+          "text": "David Fincher"
+        },
+        {
+          "text": "Quentin Tarantino",
+          "correct": true
+        }
+      ],
+      "explication": "Quentin Tarantino a réalisé Pulp Fiction en 1994 ; le film a reçu la Palme d'or à Cannes et l'Oscar du meilleur scénario original."
     },
     {
       "id": "fi24",
       "text": "Lesquels de ces films ont remporté la Palme d'or ?",
       "seconds": 25,
       "choices": [
-        {"text": "Amélie Poulain"},
-        {"text": "Le Parrain"},
-        {"text": "Pulp Fiction", "correct": true},
-        {"text": "Le Pianiste", "correct": true},
-        {"text": "Taxi Driver", "correct": true},
-        {"text": "Titanic"}
-      ]
+        {
+          "text": "Amélie Poulain"
+        },
+        {
+          "text": "Le Parrain"
+        },
+        {
+          "text": "Pulp Fiction",
+          "correct": true
+        },
+        {
+          "text": "Le Pianiste",
+          "correct": true
+        },
+        {
+          "text": "Taxi Driver",
+          "correct": true
+        },
+        {
+          "text": "Titanic"
+        }
+      ],
+      "explication": "Pulp Fiction (1994), Le Pianiste (2002) et Taxi Driver (1976) ont reçu la Palme d'or ; Le Parrain, Amélie Poulain et Titanic n'en ont pas eu."
     },
     {
       "id": "fi25",
       "text": "Quelle technique de projection exige de porter des lunettes spéciales ?",
       "seconds": 17,
       "choices": [
-        {"text": "Le cinémascope"},
-        {"text": "Le noir et blanc"},
-        {"text": "Le relief (3D)", "correct": true}
-      ]
+        {
+          "text": "Le cinémascope"
+        },
+        {
+          "text": "Le noir et blanc"
+        },
+        {
+          "text": "Le relief (3D)",
+          "correct": true
+        }
+      ],
+      "explication": "Le relief (3D) projette deux images légèrement décalées, que les lunettes séparent pour chaque œil afin de créer l'effet de profondeur."
     },
     {
       "id": "fi26",
       "text": "Quel studio a produit « Toy Story » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Blue Sky"},
-        {"text": "Illumination"},
-        {"text": "Pixar", "correct": true},
-        {"text": "DreamWorks"}
-      ]
+        {
+          "text": "Blue Sky"
+        },
+        {
+          "text": "Illumination"
+        },
+        {
+          "text": "Pixar",
+          "correct": true
+        },
+        {
+          "text": "DreamWorks"
+        }
+      ],
+      "explication": "Toy Story (1995) est le premier long métrage du studio Pixar, produit en partenariat avec Disney qui l'a distribué."
     },
     {
       "id": "fi27",
       "text": "Quel est le sous-titre du premier film « Harry Potter » ?",
       "seconds": 15,
       "choices": [
-        {"text": "À l'école des sorciers", "correct": true},
-        {"text": "Le Prisonnier d'Azkaban"},
-        {"text": "La Chambre des secrets"},
-        {"text": "La Coupe de feu"}
-      ]
+        {
+          "text": "À l'école des sorciers",
+          "correct": true
+        },
+        {
+          "text": "Le Prisonnier d'Azkaban"
+        },
+        {
+          "text": "La Chambre des secrets"
+        },
+        {
+          "text": "La Coupe de feu"
+        }
+      ],
+      "explication": "Le premier film (2001), adapté du roman de J.K. Rowling, s'intitule Harry Potter à l'école des sorciers ; les autres titres sont les épisodes suivants."
     },
     {
       "id": "fi28",
       "text": "Quel acteur joue Jack Dawson dans « Titanic » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Brad Pitt"},
-        {"text": "Johnny Depp"},
-        {"text": "Leonardo DiCaprio", "correct": true},
-        {"text": "Matt Damon"}
-      ]
+        {
+          "text": "Brad Pitt"
+        },
+        {
+          "text": "Johnny Depp"
+        },
+        {
+          "text": "Leonardo DiCaprio",
+          "correct": true
+        },
+        {
+          "text": "Matt Damon"
+        }
+      ],
+      "explication": "Leonardo DiCaprio joue Jack Dawson, jeune artiste de troisième classe, face à Kate Winslet dans le rôle de Rose."
     },
     {
       "id": "fi29",
       "text": "Quelle trilogie fantasy de Peter Jackson suit Frodon, chargé de détruire un anneau dans un volcan ?",
       "seconds": 20,
       "choices": [
-        {"text": "Star Wars"},
-        {"text": "Le Seigneur des anneaux", "correct": true},
-        {"text": "Harry Potter"},
-        {"text": "Matrix"}
-      ]
+        {
+          "text": "Star Wars"
+        },
+        {
+          "text": "Le Seigneur des anneaux",
+          "correct": true
+        },
+        {
+          "text": "Harry Potter"
+        },
+        {
+          "text": "Matrix"
+        }
+      ],
+      "explication": "Peter Jackson a adapté Tolkien : Frodon doit jeter l'Anneau unique dans la Montagne du Destin, un volcan du Mordor."
     },
     {
       "id": "fi30",
       "text": "Lesquels de ces films sont des films d'animation ?",
       "seconds": 25,
       "choices": [
-        {"text": "Gladiator"},
-        {"text": "Coco", "correct": true},
-        {"text": "Raiponce", "correct": true},
-        {"text": "Matrix"}
-      ]
+        {
+          "text": "Gladiator"
+        },
+        {
+          "text": "Coco",
+          "correct": true
+        },
+        {
+          "text": "Raiponce",
+          "correct": true
+        },
+        {
+          "text": "Matrix"
+        }
+      ],
+      "explication": "Coco (2017, Pixar) et Raiponce (2010, Disney) sont des films d'animation ; Gladiator et Matrix sont tournés avec de vrais acteurs."
     },
     {
       "id": "fi31",
       "text": "Quel film a reçu la Palme d'or du Festival de Cannes en 2019 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Joker"},
-        {"text": "Roma"},
-        {"text": "Parasite", "correct": true},
-        {"text": "Dolor y gloria"}
-      ]
+        {
+          "text": "Joker"
+        },
+        {
+          "text": "Roma"
+        },
+        {
+          "text": "Parasite",
+          "correct": true
+        },
+        {
+          "text": "Dolor y gloria"
+        }
+      ],
+      "explication": "Parasite de Bong Joon-ho a reçu la Palme d'or 2019, puis l'Oscar du meilleur film en 2020, une première pour un film non anglophone."
     },
     {
       "id": "fi32",
       "text": "Quel acteur incarne Néo dans « Matrix » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Brad Pitt"},
-        {"text": "Keanu Reeves", "correct": true},
-        {"text": "Hugo Weaving"},
-        {"text": "Nicolas Cage"}
-      ]
+        {
+          "text": "Brad Pitt"
+        },
+        {
+          "text": "Keanu Reeves",
+          "correct": true
+        },
+        {
+          "text": "Hugo Weaving"
+        },
+        {
+          "text": "Nicolas Cage"
+        }
+      ],
+      "explication": "Keanu Reeves incarne Thomas Anderson, alias Néo, dans la trilogie Matrix des Wachowski (1999-2003)."
     },
     {
       "id": "fi34",
       "text": "Dans quel film entend-on la réplique « Je suis ton père » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Un nouvel espoir"},
-        {"text": "Le Retour du Jedi"},
-        {"text": "L'Empire contre-attaque", "correct": true},
-        {"text": "La Menace fantôme"}
-      ]
+        {
+          "text": "Un nouvel espoir"
+        },
+        {
+          "text": "Le Retour du Jedi"
+        },
+        {
+          "text": "L'Empire contre-attaque",
+          "correct": true
+        },
+        {
+          "text": "La Menace fantôme"
+        }
+      ],
+      "explication": "Dans L'Empire contre-attaque (1980), Dark Vador révèle à Luke Skywalker qu'il est son père, l'un des rebondissements les plus célèbres du cinéma."
     },
     {
       "id": "fi35",
       "text": "Lesquels de ces réalisateurs sont français ?",
       "seconds": 25,
       "choices": [
-        {"text": "Agnès Varda", "correct": true},
-        {"text": "Claude Lelouch", "correct": true},
-        {"text": "Pedro Almodóvar"},
-        {"text": "Ken Loach"}
-      ]
+        {
+          "text": "Agnès Varda",
+          "correct": true
+        },
+        {
+          "text": "Claude Lelouch",
+          "correct": true
+        },
+        {
+          "text": "Pedro Almodóvar"
+        },
+        {
+          "text": "Ken Loach"
+        }
+      ],
+      "explication": "Agnès Varda (Cléo de 5 à 7) et Claude Lelouch (Un homme et une femme) sont des cinéastes français ; Almodóvar est espagnol, Loach britannique."
     },
     {
       "id": "fi36",
       "text": "« I'll be back » est la réplique culte de quel acteur ?",
       "seconds": 15,
       "choices": [
-        {"text": "Arnold Schwarzenegger", "correct": true},
-        {"text": "Bruce Willis"},
-        {"text": "Jean-Claude Van Damme"},
-        {"text": "Sylvester Stallone"}
-      ]
+        {
+          "text": "Arnold Schwarzenegger",
+          "correct": true
+        },
+        {
+          "text": "Bruce Willis"
+        },
+        {
+          "text": "Jean-Claude Van Damme"
+        },
+        {
+          "text": "Sylvester Stallone"
+        }
+      ],
+      "explication": "Arnold Schwarzenegger prononce « I'll be back » dans Terminator (1984) ; la phrase est devenue sa réplique-signature."
     },
     {
       "id": "fi37",
       "text": "Quel film d'Alfred Hitchcock (1958), avec James Stewart et Kim Novak, se déroule à San Francisco ?",
       "seconds": 20,
       "choices": [
-        {"text": "La Mort aux trousses"},
-        {"text": "Les Oiseaux"},
-        {"text": "Psychose"},
-        {"text": "Sueurs froides (Vertigo)", "correct": true}
-      ]
+        {
+          "text": "La Mort aux trousses"
+        },
+        {
+          "text": "Les Oiseaux"
+        },
+        {
+          "text": "Psychose"
+        },
+        {
+          "text": "Sueurs froides (Vertigo)",
+          "correct": true
+        }
+      ],
+      "explication": "Dans Sueurs froides (1958), Hitchcock suit un ex-policier sujet au vertige, joué par James Stewart, dans les rues de San Francisco."
     },
     {
       "id": "fi39",
       "text": "Quel acteur joue Driss dans « Intouchables » (2011) ?",
       "seconds": 15,
       "choices": [
-        {"text": "Jamel Debbouze"},
-        {"text": "Gad Elmaleh"},
-        {"text": "Franck Dubosc"},
-        {"text": "Omar Sy", "correct": true}
-      ]
+        {
+          "text": "Jamel Debbouze"
+        },
+        {
+          "text": "Gad Elmaleh"
+        },
+        {
+          "text": "Franck Dubosc"
+        },
+        {
+          "text": "Omar Sy",
+          "correct": true
+        }
+      ],
+      "explication": "Omar Sy joue Driss, aide à domicile d'un riche tétraplégique, rôle qui lui a valu le César du meilleur acteur en 2012."
     },
     {
       "id": "fi40",
       "text": "Qui a réalisé « Le Fabuleux Destin d'Amélie Poulain » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Luc Besson"},
-        {"text": "Jean-Pierre Jeunet", "correct": true},
-        {"text": "Michel Gondry"},
-        {"text": "Jacques Audiard"}
-      ]
+        {
+          "text": "Luc Besson"
+        },
+        {
+          "text": "Jean-Pierre Jeunet",
+          "correct": true
+        },
+        {
+          "text": "Michel Gondry"
+        },
+        {
+          "text": "Jacques Audiard"
+        }
+      ],
+      "explication": "Jean-Pierre Jeunet a réalisé Amélie Poulain (2001) avec Audrey Tautou ; il avait auparavant co-signé Delicatessen avec Marc Caro."
     },
     {
       "id": "fi41",
       "text": "Lesquels de ces films se déroulent en partie dans l'espace ?",
       "seconds": 25,
       "choices": [
-        {"text": "Interstellar", "correct": true},
-        {"text": "Rocky"},
-        {"text": "Gladiator"},
-        {"text": "Gravity", "correct": true}
-      ]
+        {
+          "text": "Interstellar",
+          "correct": true
+        },
+        {
+          "text": "Rocky"
+        },
+        {
+          "text": "Gladiator"
+        },
+        {
+          "text": "Gravity",
+          "correct": true
+        }
+      ],
+      "explication": "Interstellar (2014) voyage près d'un trou noir et Gravity (2013) se déroule en orbite ; Rocky est un film de boxe, Gladiator se passe à Rome."
     },
     {
       "id": "fi42",
       "text": "Qui a réalisé « Le Cinquième Élément » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Jacques Audiard"},
-        {"text": "Luc Besson", "correct": true},
-        {"text": "Jean-Pierre Jeunet"},
-        {"text": "Michel Hazanavicius"}
-      ]
+        {
+          "text": "Jacques Audiard"
+        },
+        {
+          "text": "Luc Besson",
+          "correct": true
+        },
+        {
+          "text": "Jean-Pierre Jeunet"
+        },
+        {
+          "text": "Michel Hazanavicius"
+        }
+      ],
+      "explication": "Luc Besson a réalisé Le Cinquième Élément (1997), film de science-fiction avec Bruce Willis et Milla Jovovich."
     },
     {
       "id": "fi43",
       "text": "Quel film de 1993, réalisé par Steven Spielberg, met en scène des dinosaures clonés dans un parc ?",
       "seconds": 20,
       "choices": [
-        {"text": "Jurassic Park", "correct": true},
-        {"text": "Le Monde perdu"},
-        {"text": "Godzilla"},
-        {"text": "King Kong"}
-      ]
+        {
+          "text": "Jurassic Park",
+          "correct": true
+        },
+        {
+          "text": "Le Monde perdu"
+        },
+        {
+          "text": "Godzilla"
+        },
+        {
+          "text": "King Kong"
+        }
+      ],
+      "explication": "Jurassic Park (1993) de Spielberg montre des dinosaures recréés à partir d'ADN ; Le Monde perdu (1997) n'en est que la suite."
     },
     {
       "id": "fi44",
       "text": "Quel film muet de Michel Hazanavicius a reçu l'Oscar du meilleur film en 2012 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Hugo Cabret"},
-        {"text": "Le Discours d'un roi"},
-        {"text": "Intouchables"},
-        {"text": "The Artist", "correct": true}
-      ]
+        {
+          "text": "Hugo Cabret"
+        },
+        {
+          "text": "Le Discours d'un roi"
+        },
+        {
+          "text": "Intouchables"
+        },
+        {
+          "text": "The Artist",
+          "correct": true
+        }
+      ],
+      "explication": "The Artist (2011), film muet en noir et blanc avec Jean Dujardin, a reçu cinq Oscars dont celui du meilleur film en 2012."
     },
     {
       "id": "fi45",
       "text": "Dans quelle ville se tient le festival de cinéma qui décerne la Palme d'or ?",
       "seconds": 15,
       "choices": [
-        {"text": "Biarritz"},
-        {"text": "Cannes", "correct": true},
-        {"text": "Deauville"},
-        {"text": "Nice"}
-      ]
+        {
+          "text": "Biarritz"
+        },
+        {
+          "text": "Cannes",
+          "correct": true
+        },
+        {
+          "text": "Deauville"
+        },
+        {
+          "text": "Nice"
+        }
+      ],
+      "explication": "Le Festival de Cannes, créé en 1946, se tient chaque année en mai sur la Croisette ; son prix suprême est la Palme d'or."
     },
     {
       "id": "fi46",
       "text": "Lesquels de ces acteurs jouent dans « Le Seigneur des anneaux » ?",
       "seconds": 25,
       "choices": [
-        {"text": "Johnny Depp"},
-        {"text": "Daniel Radcliffe"},
-        {"text": "Viggo Mortensen", "correct": true},
-        {"text": "Ian McKellen", "correct": true},
-        {"text": "Hugh Jackman"},
-        {"text": "Elijah Wood", "correct": true}
-      ]
+        {
+          "text": "Johnny Depp"
+        },
+        {
+          "text": "Daniel Radcliffe"
+        },
+        {
+          "text": "Viggo Mortensen",
+          "correct": true
+        },
+        {
+          "text": "Ian McKellen",
+          "correct": true
+        },
+        {
+          "text": "Hugh Jackman"
+        },
+        {
+          "text": "Elijah Wood",
+          "correct": true
+        }
+      ],
+      "explication": "Mortensen (Aragorn), McKellen (Gandalf) et Wood (Frodon) y jouent ; Radcliffe est Harry Potter, Depp et Jackman n'y figurent pas."
     },
     {
       "id": "fi47",
       "text": "Comment appelle-t-on ces films tournés sans dialogues enregistrés ?",
       "seconds": 20,
       "choices": [
-        {"text": "Des films muets", "correct": true},
-        {"text": "Des films cultes"},
-        {"text": "Des films d'auteur"},
-        {"text": "Des films noirs"}
-      ]
+        {
+          "text": "Des films muets",
+          "correct": true
+        },
+        {
+          "text": "Des films cultes"
+        },
+        {
+          "text": "Des films d'auteur"
+        },
+        {
+          "text": "Des films noirs"
+        }
+      ],
+      "explication": "Un film muet est tourné sans dialogues enregistrés, avec intertitres et accompagnement musical, jusqu'à l'arrivée du parlant vers 1927."
     },
     {
       "id": "fi48",
       "text": "Comment s'appelle le père de Simba dans « Le Roi Lion » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Nala"},
-        {"text": "Mufasa", "correct": true},
-        {"text": "Timon"},
-        {"text": "Scar"}
-      ]
+        {
+          "text": "Nala"
+        },
+        {
+          "text": "Mufasa",
+          "correct": true
+        },
+        {
+          "text": "Timon"
+        },
+        {
+          "text": "Scar"
+        }
+      ],
+      "explication": "Mufasa, roi des Terres du Roi, est le père de Simba ; il est tué par son frère Scar, qui convoite le trône."
     },
     {
       "id": "fi49",
       "text": "Quel animal accompagne Shrek dans le premier film ?",
       "seconds": 15,
       "choices": [
-        {"text": "Un chat"},
-        {"text": "Un âne", "correct": true},
-        {"text": "Un chien"},
-        {"text": "Un cheval"}
-      ]
+        {
+          "text": "Un chat"
+        },
+        {
+          "text": "Un âne",
+          "correct": true
+        },
+        {
+          "text": "Un chien"
+        },
+        {
+          "text": "Un cheval"
+        }
+      ],
+      "explication": "Dans Shrek (2001), l'ogre est accompagné de l'Âne, bavard, doublé en version originale par Eddie Murphy."
     },
     {
       "id": "fi50",
       "text": "Qui a réalisé « Le Voyage de Chihiro » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Mamoru Hosoda"},
-        {"text": "Hayao Miyazaki", "correct": true},
-        {"text": "Makoto Shinkai"},
-        {"text": "Isao Takahata"}
-      ]
+        {
+          "text": "Mamoru Hosoda"
+        },
+        {
+          "text": "Hayao Miyazaki",
+          "correct": true
+        },
+        {
+          "text": "Makoto Shinkai"
+        },
+        {
+          "text": "Isao Takahata"
+        }
+      ],
+      "explication": "Hayao Miyazaki, cofondateur du studio Ghibli, a signé Le Voyage de Chihiro (2001), Ours d'or à Berlin et Oscar du film d'animation."
     },
     {
       "id": "fi51",
@@ -509,147 +962,290 @@
       "image": "/quiz/films/fi51.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Bourvil"},
-        {"text": "Charlie Chaplin", "correct": true},
-        {"text": "Fernandel"},
-        {"text": "Buster Keaton"}
-      ]
+        {
+          "text": "Bourvil"
+        },
+        {
+          "text": "Charlie Chaplin",
+          "correct": true
+        },
+        {
+          "text": "Fernandel"
+        },
+        {
+          "text": "Buster Keaton"
+        }
+      ],
+      "explication": "Charlie Chaplin a créé dès 1914 le personnage de Charlot, vagabond au chapeau melon, à la canne et à la petite moustache."
     },
     {
       "id": "fi52",
       "text": "Lesquels de ces métiers font partie d'une équipe de tournage ?",
       "seconds": 25,
       "choices": [
-        {"text": "Chef opérateur", "correct": true},
-        {"text": "Scripte", "correct": true},
-        {"text": "Ingénieur du son", "correct": true},
-        {"text": "Sommelier"},
-        {"text": "Boulanger"},
-        {"text": "Notaire"}
-      ]
+        {
+          "text": "Chef opérateur",
+          "correct": true
+        },
+        {
+          "text": "Scripte",
+          "correct": true
+        },
+        {
+          "text": "Ingénieur du son",
+          "correct": true
+        },
+        {
+          "text": "Sommelier"
+        },
+        {
+          "text": "Boulanger"
+        },
+        {
+          "text": "Notaire"
+        }
+      ],
+      "explication": "Le chef opérateur gère l'image, le scripte la continuité et l'ingénieur du son les voix ; sommelier, boulanger et notaire n'ont pas de poste sur un tournage."
     },
     {
       "id": "fi53",
       "text": "Quelle actrice joue Hermione Granger dans les films « Harry Potter » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Emma Stone"},
-        {"text": "Keira Knightley"},
-        {"text": "Emma Watson", "correct": true},
-        {"text": "Natalie Portman"}
-      ]
+        {
+          "text": "Emma Stone"
+        },
+        {
+          "text": "Keira Knightley"
+        },
+        {
+          "text": "Emma Watson",
+          "correct": true
+        },
+        {
+          "text": "Natalie Portman"
+        }
+      ],
+      "explication": "Emma Watson a incarné Hermione Granger dans les huit films de la saga, de 2001 à 2011."
     },
     {
       "id": "fi54",
       "text": "Quel acteur joue le Joker dans « The Dark Knight » (2008) ?",
       "seconds": 15,
       "choices": [
-        {"text": "Jack Nicholson"},
-        {"text": "Joaquin Phoenix"},
-        {"text": "Jared Leto"},
-        {"text": "Heath Ledger", "correct": true}
-      ]
+        {
+          "text": "Jack Nicholson"
+        },
+        {
+          "text": "Joaquin Phoenix"
+        },
+        {
+          "text": "Jared Leto"
+        },
+        {
+          "text": "Heath Ledger",
+          "correct": true
+        }
+      ],
+      "explication": "Heath Ledger a incarné le Joker dans The Dark Knight (2008) et a reçu à titre posthume l'Oscar du meilleur second rôle."
     },
     {
       "id": "fi55",
       "text": "Sergio Leone, maître du western des années 1960, était originaire de quel pays ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le Mexique"},
-        {"text": "Les États-Unis"},
-        {"text": "L'Espagne"},
-        {"text": "L'Italie", "correct": true}
-      ]
+        {
+          "text": "Le Mexique"
+        },
+        {
+          "text": "Les États-Unis"
+        },
+        {
+          "text": "L'Espagne"
+        },
+        {
+          "text": "L'Italie",
+          "correct": true
+        }
+      ],
+      "explication": "Sergio Leone, né à Rome, a réinventé le genre avec ses westerns spaghetti, dont Pour une poignée de dollars et Le Bon, la Brute et le Truand."
     },
     {
       "id": "fi56",
       "text": "Quelle actrice joue Mary Poppins en 1964 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Julie Andrews", "correct": true},
-        {"text": "Judy Garland"},
-        {"text": "Audrey Hepburn"},
-        {"text": "Grace Kelly"}
-      ]
+        {
+          "text": "Julie Andrews",
+          "correct": true
+        },
+        {
+          "text": "Judy Garland"
+        },
+        {
+          "text": "Audrey Hepburn"
+        },
+        {
+          "text": "Grace Kelly"
+        }
+      ],
+      "explication": "Julie Andrews joue la nounou magique dans Mary Poppins (1964) et a remporté l'Oscar de la meilleure actrice pour ce rôle."
     },
     {
       "id": "fi57",
       "text": "Lesquels de ces films Disney sont sortis avant 1960 ?",
       "seconds": 25,
       "choices": [
-        {"text": "Dumbo", "correct": true},
-        {"text": "Pinocchio", "correct": true},
-        {"text": "La Reine des neiges"},
-        {"text": "Aladdin"}
-      ]
+        {
+          "text": "Dumbo",
+          "correct": true
+        },
+        {
+          "text": "Pinocchio",
+          "correct": true
+        },
+        {
+          "text": "La Reine des neiges"
+        },
+        {
+          "text": "Aladdin"
+        }
+      ],
+      "explication": "Pinocchio (1940) et Dumbo (1941) sont sortis avant 1960 ; La Reine des neiges date de 2013 et Aladdin de 1992."
     },
     {
       "id": "fi58",
       "text": "Dans « Forrest Gump », la vie est comme une boîte de quoi ?",
       "seconds": 15,
       "choices": [
-        {"text": "Bonbons"},
-        {"text": "Biscuits"},
-        {"text": "Bijoux"},
-        {"text": "Chocolats", "correct": true}
-      ]
+        {
+          "text": "Bonbons"
+        },
+        {
+          "text": "Biscuits"
+        },
+        {
+          "text": "Bijoux"
+        },
+        {
+          "text": "Chocolats",
+          "correct": true
+        }
+      ],
+      "explication": "Dans Forrest Gump (1994), la mère du héros explique que la vie est comme une boîte de chocolats : on ne sait jamais sur quoi on va tomber."
     },
     {
       "id": "fi59",
       "text": "Les frères Lumière, inventeurs du cinématographe, venaient de quel pays ?",
       "seconds": 20,
       "choices": [
-        {"text": "Les États-Unis"},
-        {"text": "La France", "correct": true},
-        {"text": "Le Royaume-Uni"},
-        {"text": "L'Italie"}
-      ]
+        {
+          "text": "Les États-Unis"
+        },
+        {
+          "text": "La France",
+          "correct": true
+        },
+        {
+          "text": "Le Royaume-Uni"
+        },
+        {
+          "text": "L'Italie"
+        }
+      ],
+      "explication": "Auguste et Louis Lumière ont breveté le cinématographe en 1895 à Lyon et organisé la première projection payante à Paris en décembre."
     },
     {
       "id": "fi60",
       "text": "Dans quelle ville américaine se déroule l'histoire de « Rocky » ?",
       "seconds": 15,
       "choices": [
-        {"text": "New York"},
-        {"text": "Boston"},
-        {"text": "Philadelphie", "correct": true},
-        {"text": "Chicago"}
-      ]
+        {
+          "text": "New York"
+        },
+        {
+          "text": "Boston"
+        },
+        {
+          "text": "Philadelphie",
+          "correct": true
+        },
+        {
+          "text": "Chicago"
+        }
+      ],
+      "explication": "Rocky Balboa, boxeur modeste de Philadelphie, gravit en courant les marches du musée d'art de la ville, devenues célèbres grâce au film (1976)."
     },
     {
       "id": "fi61",
       "text": "Qui joue avec Bourvil dans « La Grande Vadrouille » (1966) ?",
       "seconds": 15,
       "choices": [
-        {"text": "Fernandel"},
-        {"text": "Jean Gabin"},
-        {"text": "Jean-Paul Belmondo"},
-        {"text": "Louis de Funès", "correct": true}
-      ]
+        {
+          "text": "Fernandel"
+        },
+        {
+          "text": "Jean Gabin"
+        },
+        {
+          "text": "Jean-Paul Belmondo"
+        },
+        {
+          "text": "Louis de Funès",
+          "correct": true
+        }
+      ],
+      "explication": "Dans La Grande Vadrouille (1966), Louis de Funès et Bourvil aident des aviateurs alliés à échapper aux Allemands dans Paris occupé."
     },
     {
       "id": "fi62",
       "text": "Lesquels de ces films sont des westerns ?",
       "seconds": 25,
       "choices": [
-        {"text": "Alien"},
-        {"text": "La Chevauchée fantastique", "correct": true},
-        {"text": "Rio Bravo", "correct": true},
-        {"text": "Impitoyable", "correct": true},
-        {"text": "Heat"},
-        {"text": "Seven"}
-      ]
+        {
+          "text": "Alien"
+        },
+        {
+          "text": "La Chevauchée fantastique",
+          "correct": true
+        },
+        {
+          "text": "Rio Bravo",
+          "correct": true
+        },
+        {
+          "text": "Impitoyable",
+          "correct": true
+        },
+        {
+          "text": "Heat"
+        },
+        {
+          "text": "Seven"
+        }
+      ],
+      "explication": "La Chevauchée fantastique (1939), Rio Bravo (1959) et Impitoyable (1992) sont des westerns ; Alien, Heat et Seven sont de la science-fiction ou des thrillers."
     },
     {
       "id": "fi64",
       "text": "Quel studio a pour logo une montagne entourée d'étoiles ?",
       "seconds": 15,
       "choices": [
-        {"text": "Warner Bros."},
-        {"text": "20th Century Fox"},
-        {"text": "Universal"},
-        {"text": "Paramount", "correct": true}
-      ]
+        {
+          "text": "Warner Bros."
+        },
+        {
+          "text": "20th Century Fox"
+        },
+        {
+          "text": "Universal"
+        },
+        {
+          "text": "Paramount",
+          "correct": true
+        }
+      ],
+      "explication": "Le logo de Paramount Pictures, une montagne entourée d'étoiles, est l'un des plus anciens logos de studio, présent depuis 1914."
     },
     {
       "id": "fi65",
@@ -657,109 +1253,222 @@
       "image": "/quiz/films/fi65.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Le riz"},
-        {"text": "Le maïs", "correct": true},
-        {"text": "Le blé"},
-        {"text": "L'orge"}
-      ]
+        {
+          "text": "Le riz"
+        },
+        {
+          "text": "Le maïs",
+          "correct": true
+        },
+        {
+          "text": "Le blé"
+        },
+        {
+          "text": "L'orge"
+        }
+      ],
+      "explication": "Le pop-corn est fait de maïs : l'humidité du grain se change en vapeur sous la chaleur et fait éclater l'enveloppe."
     },
     {
       "id": "fi66",
       "text": "Quel acteur incarne Iron Man dans les films Marvel ?",
       "seconds": 15,
       "choices": [
-        {"text": "Chris Hemsworth"},
-        {"text": "Chris Evans"},
-        {"text": "Mark Ruffalo"},
-        {"text": "Robert Downey Jr.", "correct": true}
-      ]
+        {
+          "text": "Chris Hemsworth"
+        },
+        {
+          "text": "Chris Evans"
+        },
+        {
+          "text": "Mark Ruffalo"
+        },
+        {
+          "text": "Robert Downey Jr.",
+          "correct": true
+        }
+      ],
+      "explication": "Robert Downey Jr. incarne Tony Stark, alias Iron Man, de 2008 à 2019 ; Chris Hemsworth joue Thor et Chris Evans Captain America."
     },
     {
       "id": "fi67",
       "text": "Lequel de ces films est une comédie musicale ?",
       "seconds": 20,
       "choices": [
-        {"text": "Gladiator"},
-        {"text": "Seven"},
-        {"text": "Psychose"},
-        {"text": "La La Land", "correct": true},
-        {"text": "Heat"},
-        {"text": "Alien"}
-      ]
+        {
+          "text": "Gladiator"
+        },
+        {
+          "text": "Seven"
+        },
+        {
+          "text": "Psychose"
+        },
+        {
+          "text": "La La Land",
+          "correct": true
+        },
+        {
+          "text": "Heat"
+        },
+        {
+          "text": "Alien"
+        }
+      ],
+      "explication": "La La Land (2016) de Damien Chazelle est une comédie musicale avec Ryan Gosling et Emma Stone ; les autres titres sont des films d'action, d'horreur ou des thrillers."
     },
     {
       "id": "fi68",
       "text": "Lesquels de ces films sont sortis dans les années 1980 ?",
       "seconds": 25,
       "choices": [
-        {"text": "Titanic"},
-        {"text": "Top Gun", "correct": true},
-        {"text": "E.T.", "correct": true},
-        {"text": "Matrix"}
-      ]
+        {
+          "text": "Titanic"
+        },
+        {
+          "text": "Top Gun",
+          "correct": true
+        },
+        {
+          "text": "E.T.",
+          "correct": true
+        },
+        {
+          "text": "Matrix"
+        }
+      ],
+      "explication": "Top Gun (1986) et E.T. (1982) datent des années 1980 ; Titanic est sorti en 1997 et Matrix en 1999."
     },
     {
       "id": "fi69",
       "text": "À quelle profession est associé le fauteuil pliant en toile portant son nom, sur un tournage ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le cascadeur"},
-        {"text": "Le projectionniste"},
-        {"text": "Le réalisateur", "correct": true},
-        {"text": "Le maquilleur"}
-      ]
+        {
+          "text": "Le cascadeur"
+        },
+        {
+          "text": "Le projectionniste"
+        },
+        {
+          "text": "Le réalisateur",
+          "correct": true
+        },
+        {
+          "text": "Le maquilleur"
+        }
+      ],
+      "explication": "Le fauteuil en toile portant son nom est le siège traditionnel du réalisateur sur un tournage, symbole de son autorité."
     },
     {
       "id": "fi70",
       "text": "Quel acteur n'a jamais incarné James Bond ?",
       "seconds": 20,
       "choices": [
-        {"text": "Sean Connery"},
-        {"text": "Timothy Dalton"},
-        {"text": "Pierce Brosnan"},
-        {"text": "Roger Moore"},
-        {"text": "Daniel Craig"},
-        {"text": "Hugh Jackman", "correct": true}
-      ]
+        {
+          "text": "Sean Connery"
+        },
+        {
+          "text": "Timothy Dalton"
+        },
+        {
+          "text": "Pierce Brosnan"
+        },
+        {
+          "text": "Roger Moore"
+        },
+        {
+          "text": "Daniel Craig"
+        },
+        {
+          "text": "Hugh Jackman",
+          "correct": true
+        }
+      ],
+      "explication": "Connery, Moore, Dalton, Brosnan et Craig ont tous incarné 007 ; Hugh Jackman, connu pour Wolverine, n'a jamais tenu ce rôle."
     },
     {
       "id": "fi71",
       "text": "Dans quelle ville se tient la cérémonie des Oscars ?",
       "seconds": 20,
       "choices": [
-        {"text": "Las Vegas"},
-        {"text": "Los Angeles", "correct": true},
-        {"text": "Miami"},
-        {"text": "San Francisco"},
-        {"text": "New York"},
-        {"text": "Chicago"}
-      ]
+        {
+          "text": "Las Vegas"
+        },
+        {
+          "text": "Los Angeles",
+          "correct": true
+        },
+        {
+          "text": "Miami"
+        },
+        {
+          "text": "San Francisco"
+        },
+        {
+          "text": "New York"
+        },
+        {
+          "text": "Chicago"
+        }
+      ],
+      "explication": "La cérémonie des Oscars a lieu à Los Angeles, au Dolby Theatre d'Hollywood depuis 2002."
     },
     {
       "id": "fi72",
       "text": "Quel est le premier long métrage d'animation de Disney (1937) ?",
       "seconds": 20,
       "choices": [
-        {"text": "Bambi"},
-        {"text": "Cendrillon"},
-        {"text": "Pinocchio"},
-        {"text": "Blanche-Neige", "correct": true},
-        {"text": "Fantasia"},
-        {"text": "Dumbo"}
-      ]
+        {
+          "text": "Bambi"
+        },
+        {
+          "text": "Cendrillon"
+        },
+        {
+          "text": "Pinocchio"
+        },
+        {
+          "text": "Blanche-Neige",
+          "correct": true
+        },
+        {
+          "text": "Fantasia"
+        },
+        {
+          "text": "Dumbo"
+        }
+      ],
+      "explication": "Blanche-Neige et les Sept Nains (1937) est le premier long métrage d'animation de Disney, devenu un énorme succès."
     },
     {
       "id": "fi73",
       "text": "Lesquels de ces mots désignent des techniques de cinéma ?",
       "seconds": 25,
       "choices": [
-        {"text": "Penalty"},
-        {"text": "Fondu enchaîné", "correct": true},
-        {"text": "Contre-plongée", "correct": true},
-        {"text": "Travelling", "correct": true},
-        {"text": "Mi-temps"},
-        {"text": "Hors-jeu"}
-      ]
+        {
+          "text": "Penalty"
+        },
+        {
+          "text": "Fondu enchaîné",
+          "correct": true
+        },
+        {
+          "text": "Contre-plongée",
+          "correct": true
+        },
+        {
+          "text": "Travelling",
+          "correct": true
+        },
+        {
+          "text": "Mi-temps"
+        },
+        {
+          "text": "Hors-jeu"
+        }
+      ],
+      "explication": "Le fondu enchaîné, la contre-plongée et le travelling sont des techniques de réalisation ; penalty, mi-temps et hors-jeu viennent du football."
     },
     {
       "id": "fi74",
@@ -767,360 +1476,2009 @@
       "image": "/quiz/films/fi74.png",
       "seconds": 20,
       "choices": [
-        {"text": "Louis Lumière"},
-        {"text": "Georges Méliès", "correct": true},
-        {"text": "Abel Gance"},
-        {"text": "Jean Renoir"}
-      ]
+        {
+          "text": "Louis Lumière"
+        },
+        {
+          "text": "Georges Méliès",
+          "correct": true
+        },
+        {
+          "text": "Abel Gance"
+        },
+        {
+          "text": "Jean Renoir"
+        }
+      ],
+      "explication": "Georges Méliès a réalisé Le Voyage dans la Lune en 1902, célèbre pour l'image de la fusée plantée dans l'œil de la Lune."
     },
     {
       "id": "fi75",
       "text": "Quel film de la saga « Star Wars » est sorti en premier, en 1977 ?",
       "seconds": 20,
       "choices": [
-        {"text": "La Menace fantôme"},
-        {"text": "L'Attaque des clones"},
-        {"text": "La Revanche des Sith"},
-        {"text": "Le Retour du Jedi"},
-        {"text": "Un nouvel espoir", "correct": true},
-        {"text": "L'Empire contre-attaque"}
-      ]
+        {
+          "text": "La Menace fantôme"
+        },
+        {
+          "text": "L'Attaque des clones"
+        },
+        {
+          "text": "La Revanche des Sith"
+        },
+        {
+          "text": "Le Retour du Jedi"
+        },
+        {
+          "text": "Un nouvel espoir",
+          "correct": true
+        },
+        {
+          "text": "L'Empire contre-attaque"
+        }
+      ],
+      "explication": "Un nouvel espoir, sorti en 1977, est le premier film tourné de la saga, bien que numéroté épisode IV ; La Menace fantôme n'arrive qu'en 1999."
     },
     {
       "id": "fi76",
       "text": "« E.T. l'extra-terrestre » a été réalisé par George Lucas.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "E.T. (1982) est de Steven Spielberg ; George Lucas a réalisé le premier Star Wars, mais pas ce film."
     },
     {
       "id": "fi77",
       "text": "George Lucas est le créateur de la saga « Star Wars ».",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "George Lucas a imaginé Star Wars, sorti en 1977, et fondé la société Lucasfilm pour le produire."
     },
     {
       "id": "fi78",
       "text": "« Shrek » est un film d'animation du studio DreamWorks.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Shrek (2001) a été produit par DreamWorks Animation, qui a aussi créé Madagascar et Kung Fu Panda."
     },
     {
       "id": "fi79",
       "text": "« Jurassic Park » est adapté d'un roman de Michael Crichton.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Jurassic Park (1993) adapte le roman de Michael Crichton publié en 1990, que Spielberg a porté à l'écran."
     },
     {
       "id": "fi80",
       "text": "Dans le film « Casablanca » (1942), l'action se déroule à Paris.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Casablanca se déroule à Casablanca, au Maroc alors sous protectorat français ; Paris n'apparaît que dans les souvenirs de Rick et Ilsa."
     },
     {
       "id": "fi81",
       "text": "Qui a réalisé « Le Silence des agneaux » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Jonathan Demme", "correct": true},
-        {"text": "David Fincher"},
-        {"text": "Brian De Palma"},
-        {"text": "Oliver Stone"}
-      ]
+        {
+          "text": "Jonathan Demme",
+          "correct": true
+        },
+        {
+          "text": "David Fincher"
+        },
+        {
+          "text": "Brian De Palma"
+        },
+        {
+          "text": "Oliver Stone"
+        }
+      ],
+      "explication": "Jonathan Demme a réalisé Le Silence des agneaux (1991), qui a remporté les cinq grands Oscars (film, réalisateur, acteur, actrice, scénario adapté)."
     },
     {
       "id": "fi82",
       "text": "Quel acteur joue Forrest Gump ?",
       "seconds": 15,
       "choices": [
-        {"text": "Kevin Costner"},
-        {"text": "Tom Cruise"},
-        {"text": "Bill Murray"},
-        {"text": "Tom Hanks", "correct": true}
-      ]
+        {
+          "text": "Kevin Costner"
+        },
+        {
+          "text": "Tom Cruise"
+        },
+        {
+          "text": "Bill Murray"
+        },
+        {
+          "text": "Tom Hanks",
+          "correct": true
+        }
+      ],
+      "explication": "Tom Hanks incarne Forrest Gump et a reçu l'Oscar du meilleur acteur pour ce rôle en 1995."
     },
     {
       "id": "fi83",
       "text": "Qui a réalisé « Shining » (1980) ?",
       "seconds": 15,
       "choices": [
-        {"text": "John Carpenter"},
-        {"text": "Wes Craven"},
-        {"text": "Stanley Kubrick", "correct": true},
-        {"text": "Roman Polanski"}
-      ]
+        {
+          "text": "John Carpenter"
+        },
+        {
+          "text": "Wes Craven"
+        },
+        {
+          "text": "Stanley Kubrick",
+          "correct": true
+        },
+        {
+          "text": "Roman Polanski"
+        }
+      ],
+      "explication": "Stanley Kubrick a réalisé Shining en 1980, adapté du roman de Stephen King, avec Jack Nicholson dans le rôle de Jack Torrance."
     },
     {
       "id": "fi84",
       "text": "Quel film Pixar met en scène un petit robot nettoyeur de déchets ?",
       "seconds": 15,
       "choices": [
-        {"text": "Cars"},
-        {"text": "WALL·E", "correct": true},
-        {"text": "Ratatouille"},
-        {"text": "Rebelle"}
-      ]
+        {
+          "text": "Cars"
+        },
+        {
+          "text": "WALL·E",
+          "correct": true
+        },
+        {
+          "text": "Ratatouille"
+        },
+        {
+          "text": "Rebelle"
+        }
+      ],
+      "explication": "WALL·E (2008) suit un petit robot compacteur de déchets resté seul sur une Terre abandonnée, où il tombe amoureux d'EVE."
     },
     {
       "id": "fi85",
       "text": "Quel film Pixar suit un poisson-clown parti retrouver son fils ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le Monde de Nemo", "correct": true},
-        {"text": "Le Monde de Dory"},
-        {"text": "Vaiana"},
-        {"text": "Shark Tale"}
-      ]
+        {
+          "text": "Le Monde de Nemo",
+          "correct": true
+        },
+        {
+          "text": "Le Monde de Dory"
+        },
+        {
+          "text": "Vaiana"
+        },
+        {
+          "text": "Shark Tale"
+        }
+      ],
+      "explication": "Dans Le Monde de Nemo (2003), Marin, poisson-clown, traverse l'océan pour retrouver son fils Nemo, capturé par un plongeur."
     },
     {
       "id": "fi86",
       "text": "Quel film Disney de 2013 met en scène deux sœurs, Elsa et Anna ?",
       "seconds": 15,
       "choices": [
-        {"text": "Raiponce"},
-        {"text": "Vaiana"},
-        {"text": "Encanto"},
-        {"text": "La Reine des neiges", "correct": true}
-      ]
+        {
+          "text": "Raiponce"
+        },
+        {
+          "text": "Vaiana"
+        },
+        {
+          "text": "Encanto"
+        },
+        {
+          "text": "La Reine des neiges",
+          "correct": true
+        }
+      ],
+      "explication": "La Reine des neiges (2013) suit Anna, partie retrouver sa sœur Elsa, dotée de pouvoirs de glace ; « Libérée, délivrée » est un succès mondial."
     },
     {
       "id": "fi87",
       "text": "Quelle actrice joue Katniss Everdeen dans « Hunger Games » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Emma Stone"},
-        {"text": "Shailene Woodley"},
-        {"text": "Jennifer Lawrence", "correct": true},
-        {"text": "Kristen Stewart"}
-      ]
+        {
+          "text": "Emma Stone"
+        },
+        {
+          "text": "Shailene Woodley"
+        },
+        {
+          "text": "Jennifer Lawrence",
+          "correct": true
+        },
+        {
+          "text": "Kristen Stewart"
+        }
+      ],
+      "explication": "Jennifer Lawrence joue Katniss, qui se porte volontaire à la place de sa sœur dans les Hunger Games, adaptés des romans de Suzanne Collins."
     },
     {
       "id": "fi88",
       "text": "Quel acteur incarne Thor dans les films Marvel ?",
       "seconds": 15,
       "choices": [
-        {"text": "Chris Evans"},
-        {"text": "Chris Hemsworth", "correct": true},
-        {"text": "Chris Pratt"},
-        {"text": "Tom Hiddleston"}
-      ]
+        {
+          "text": "Chris Evans"
+        },
+        {
+          "text": "Chris Hemsworth",
+          "correct": true
+        },
+        {
+          "text": "Chris Pratt"
+        },
+        {
+          "text": "Tom Hiddleston"
+        }
+      ],
+      "explication": "Chris Hemsworth incarne Thor, dieu du tonnerre, depuis 2011 ; Tom Hiddleston joue son frère Loki."
     },
     {
       "id": "fi89",
       "text": "Quel acteur français joue le héros d'« OSS 117 » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Jean Dujardin", "correct": true},
-        {"text": "Gad Elmaleh"},
-        {"text": "Vincent Cassel"},
-        {"text": "Omar Sy"}
-      ]
+        {
+          "text": "Jean Dujardin",
+          "correct": true
+        },
+        {
+          "text": "Gad Elmaleh"
+        },
+        {
+          "text": "Vincent Cassel"
+        },
+        {
+          "text": "Omar Sy"
+        }
+      ],
+      "explication": "Jean Dujardin incarne Hubert Bonisseur de la Bath, alias OSS 117, dans les films de Michel Hazanavicius depuis 2006."
     },
     {
       "id": "fi90",
       "text": "Quel film de 1939 se déroule pendant la guerre de Sécession ?",
       "seconds": 15,
       "choices": [
-        {"text": "Casablanca"},
-        {"text": "Citizen Kane"},
-        {"text": "Le Magicien d'Oz"},
-        {"text": "Autant en emporte le vent", "correct": true}
-      ]
+        {
+          "text": "Casablanca"
+        },
+        {
+          "text": "Citizen Kane"
+        },
+        {
+          "text": "Le Magicien d'Oz"
+        },
+        {
+          "text": "Autant en emporte le vent",
+          "correct": true
+        }
+      ],
+      "explication": "Autant en emporte le vent (1939) se déroule pendant la guerre de Sécession, avec Scarlett O'Hara et Rhett Butler."
     },
     {
       "id": "fi91",
       "text": "Dans quel film entend-on le mot « Rosebud » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Casablanca"},
-        {"text": "Sueurs froides"},
-        {"text": "Citizen Kane", "correct": true},
-        {"text": "Psychose"}
-      ]
+        {
+          "text": "Casablanca"
+        },
+        {
+          "text": "Sueurs froides"
+        },
+        {
+          "text": "Citizen Kane",
+          "correct": true
+        },
+        {
+          "text": "Psychose"
+        }
+      ],
+      "explication": "« Rosebud » est le dernier mot du magnat Charles Foster Kane dans Citizen Kane (1941) d'Orson Welles, point de départ de l'enquête."
     },
     {
       "id": "fi92",
       "text": "Qui a réalisé « Les 400 coups » (1959) ?",
       "seconds": 15,
       "choices": [
-        {"text": "Jean-Luc Godard"},
-        {"text": "François Truffaut", "correct": true},
-        {"text": "Éric Rohmer"},
-        {"text": "Claude Chabrol"}
-      ]
+        {
+          "text": "Jean-Luc Godard"
+        },
+        {
+          "text": "François Truffaut",
+          "correct": true
+        },
+        {
+          "text": "Éric Rohmer"
+        },
+        {
+          "text": "Claude Chabrol"
+        }
+      ],
+      "explication": "François Truffaut a signé Les 400 coups (1959), son premier long métrage, manifeste de la Nouvelle Vague, primé à Cannes pour la mise en scène."
     },
     {
       "id": "fi93",
       "text": "Qui a réalisé « À bout de souffle » (1960) ?",
       "seconds": 15,
       "choices": [
-        {"text": "Jean-Luc Godard", "correct": true},
-        {"text": "François Truffaut"},
-        {"text": "Jean Renoir"},
-        {"text": "Louis Malle"}
-      ]
+        {
+          "text": "Jean-Luc Godard",
+          "correct": true
+        },
+        {
+          "text": "François Truffaut"
+        },
+        {
+          "text": "Jean Renoir"
+        },
+        {
+          "text": "Louis Malle"
+        }
+      ],
+      "explication": "À bout de souffle (1960) est le premier long métrage de Jean-Luc Godard, avec Belmondo et Jean Seberg, sur une idée de François Truffaut."
     },
     {
       "id": "fi94",
       "text": "Qui a réalisé le film muet « Metropolis » (1927) ?",
       "seconds": 15,
       "choices": [
-        {"text": "Friedrich Murnau"},
-        {"text": "Charlie Chaplin"},
-        {"text": "Georges Méliès"},
-        {"text": "Fritz Lang", "correct": true}
-      ]
+        {
+          "text": "Friedrich Murnau"
+        },
+        {
+          "text": "Charlie Chaplin"
+        },
+        {
+          "text": "Georges Méliès"
+        },
+        {
+          "text": "Fritz Lang",
+          "correct": true
+        }
+      ],
+      "explication": "Fritz Lang a réalisé Metropolis en 1927, film de science-fiction expressionniste allemand, restauré à plusieurs reprises."
     },
     {
       "id": "fi95",
       "text": "Quel film de Christopher Nolan a remporté l'Oscar du meilleur film en 2024 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Dunkerque"},
-        {"text": "Inception"},
-        {"text": "Oppenheimer", "correct": true},
-        {"text": "Tenet"}
-      ]
+        {
+          "text": "Dunkerque"
+        },
+        {
+          "text": "Inception"
+        },
+        {
+          "text": "Oppenheimer",
+          "correct": true
+        },
+        {
+          "text": "Tenet"
+        }
+      ],
+      "explication": "Oppenheimer (2023) a remporté sept Oscars en 2024, dont ceux du meilleur film et du meilleur réalisateur pour Christopher Nolan."
     },
     {
       "id": "fi96",
       "text": "Quel acteur joue le Joker dans « Joker » (2019) ?",
       "seconds": 15,
       "choices": [
-        {"text": "Jared Leto"},
-        {"text": "Joaquin Phoenix", "correct": true},
-        {"text": "Jack Nicholson"},
-        {"text": "Heath Ledger"}
-      ]
+        {
+          "text": "Jared Leto"
+        },
+        {
+          "text": "Joaquin Phoenix",
+          "correct": true
+        },
+        {
+          "text": "Jack Nicholson"
+        },
+        {
+          "text": "Heath Ledger"
+        }
+      ],
+      "explication": "Joaquin Phoenix joue Arthur Fleck dans Joker (2019) et a reçu l'Oscar du meilleur acteur pour ce rôle."
     },
     {
       "id": "fi97",
       "text": "Quelle saga met en scène Dominic Toretto et ses voitures ?",
       "seconds": 15,
       "choices": [
-        {"text": "Fast & Furious", "correct": true},
-        {"text": "Taxi"},
-        {"text": "Need for Speed"},
-        {"text": "Cars"}
-      ]
+        {
+          "text": "Fast & Furious",
+          "correct": true
+        },
+        {
+          "text": "Taxi"
+        },
+        {
+          "text": "Need for Speed"
+        },
+        {
+          "text": "Cars"
+        }
+      ],
+      "explication": "Dominic Toretto, joué par Vin Diesel, est le héros de la saga Fast & Furious, lancée en 2001 avec le premier film."
     },
     {
       "id": "fi98",
       "text": "Lesquels sont des films de Christopher Nolan ?",
       "seconds": 25,
       "choices": [
-        {"text": "Prisoners"},
-        {"text": "Tenet", "correct": true},
-        {"text": "Dunkerque", "correct": true},
-        {"text": "Arrival"},
-        {"text": "Gravity"},
-        {"text": "Memento", "correct": true}
-      ]
+        {
+          "text": "Prisoners"
+        },
+        {
+          "text": "Tenet",
+          "correct": true
+        },
+        {
+          "text": "Dunkerque",
+          "correct": true
+        },
+        {
+          "text": "Arrival"
+        },
+        {
+          "text": "Gravity"
+        },
+        {
+          "text": "Memento",
+          "correct": true
+        }
+      ],
+      "explication": "Tenet (2020), Dunkerque (2017) et Memento (2000) sont de Nolan ; Prisoners et Arrival sont de Villeneuve, Gravity d'Alfonso Cuarón."
     },
     {
       "id": "fi99",
       "text": "Lesquels sont des films de Quentin Tarantino ?",
       "seconds": 25,
       "choices": [
-        {"text": "Jackie Brown", "correct": true},
-        {"text": "Heat"},
-        {"text": "Django Unchained", "correct": true},
-        {"text": "Fight Club"},
-        {"text": "Seven"},
-        {"text": "Kill Bill", "correct": true}
-      ]
+        {
+          "text": "Jackie Brown",
+          "correct": true
+        },
+        {
+          "text": "Heat"
+        },
+        {
+          "text": "Django Unchained",
+          "correct": true
+        },
+        {
+          "text": "Fight Club"
+        },
+        {
+          "text": "Seven"
+        },
+        {
+          "text": "Kill Bill",
+          "correct": true
+        }
+      ],
+      "explication": "Jackie Brown, Django Unchained et Kill Bill sont de Tarantino ; Heat est de Michael Mann, Fight Club et Seven de David Fincher."
     },
     {
       "id": "fi100",
       "text": "Lesquels sont des films de la saga « Harry Potter » ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le Retour du roi"},
-        {"text": "Le Prisonnier d'Azkaban", "correct": true},
-        {"text": "Les Deux Tours"},
-        {"text": "La Coupe de feu", "correct": true},
-        {"text": "Le Prince de sang-mêlé", "correct": true},
-        {"text": "Le Hobbit"}
-      ]
+        {
+          "text": "Le Retour du roi"
+        },
+        {
+          "text": "Le Prisonnier d'Azkaban",
+          "correct": true
+        },
+        {
+          "text": "Les Deux Tours"
+        },
+        {
+          "text": "La Coupe de feu",
+          "correct": true
+        },
+        {
+          "text": "Le Prince de sang-mêlé",
+          "correct": true
+        },
+        {
+          "text": "Le Hobbit"
+        }
+      ],
+      "explication": "Azkaban, la Coupe de feu et le Prince de sang-mêlé sont des Harry Potter ; Les Deux Tours, Le Retour du roi et Le Hobbit viennent de l'univers de Tolkien."
     },
     {
       "id": "fi101",
       "text": "Lesquels sont des films de Ridley Scott ?",
       "seconds": 25,
       "choices": [
-        {"text": "Blade Runner", "correct": true},
-        {"text": "Terminator"},
-        {"text": "Rambo"},
-        {"text": "Thelma & Louise", "correct": true},
-        {"text": "Alien", "correct": true},
-        {"text": "Predator"}
-      ]
+        {
+          "text": "Blade Runner",
+          "correct": true
+        },
+        {
+          "text": "Terminator"
+        },
+        {
+          "text": "Rambo"
+        },
+        {
+          "text": "Thelma & Louise",
+          "correct": true
+        },
+        {
+          "text": "Alien",
+          "correct": true
+        },
+        {
+          "text": "Predator"
+        }
+      ],
+      "explication": "Blade Runner (1982), Thelma & Louise (1991) et Alien (1979) sont de Ridley Scott ; Terminator, Rambo et Predator sont d'autres cinéastes."
     },
     {
       "id": "fi102",
       "text": "Lesquels sont des films de James Cameron ?",
       "seconds": 25,
       "choices": [
-        {"text": "Terminator", "correct": true},
-        {"text": "Total Recall"},
-        {"text": "Predator"},
-        {"text": "Aliens", "correct": true},
-        {"text": "Abyss", "correct": true},
-        {"text": "Robocop"}
-      ]
+        {
+          "text": "Terminator",
+          "correct": true
+        },
+        {
+          "text": "Total Recall"
+        },
+        {
+          "text": "Predator"
+        },
+        {
+          "text": "Aliens",
+          "correct": true
+        },
+        {
+          "text": "Abyss",
+          "correct": true
+        },
+        {
+          "text": "Robocop"
+        }
+      ],
+      "explication": "Cameron a réalisé Terminator (1984), Aliens (1986) et Abyss (1989) ; Total Recall et Robocop sont de Verhoeven, Predator de McTiernan."
     },
     {
       "id": "fi103",
       "text": "Lesquels sont des films avec Tom Hanks ?",
       "seconds": 25,
       "choices": [
-        {"text": "Gladiator"},
-        {"text": "Seul au monde", "correct": true},
-        {"text": "Seven"},
-        {"text": "Philadelphia", "correct": true},
-        {"text": "Titanic"},
-        {"text": "Apollo 13", "correct": true}
-      ]
+        {
+          "text": "Gladiator"
+        },
+        {
+          "text": "Seul au monde",
+          "correct": true
+        },
+        {
+          "text": "Seven"
+        },
+        {
+          "text": "Philadelphia",
+          "correct": true
+        },
+        {
+          "text": "Titanic"
+        },
+        {
+          "text": "Apollo 13",
+          "correct": true
+        }
+      ],
+      "explication": "Tom Hanks joue dans Seul au monde (2000), Philadelphia (1993) et Apollo 13 (1995) ; Gladiator, Seven et Titanic ne l'ont pas au casting."
     },
     {
       "id": "fi104",
       "text": "Lesquels ont remporté l'Oscar du meilleur film ?",
       "seconds": 25,
       "choices": [
-        {"text": "Gladiator", "correct": true},
-        {"text": "Pulp Fiction"},
-        {"text": "Forrest Gump", "correct": true},
-        {"text": "Parasite", "correct": true},
-        {"text": "Avatar"},
-        {"text": "Inception"}
-      ]
+        {
+          "text": "Gladiator",
+          "correct": true
+        },
+        {
+          "text": "Pulp Fiction"
+        },
+        {
+          "text": "Forrest Gump",
+          "correct": true
+        },
+        {
+          "text": "Parasite",
+          "correct": true
+        },
+        {
+          "text": "Avatar"
+        },
+        {
+          "text": "Inception"
+        }
+      ],
+      "explication": "Gladiator (2000), Forrest Gump (1994) et Parasite (2019) ont gagné l'Oscar du meilleur film ; Pulp Fiction, Avatar et Inception non."
     },
     {
       "id": "fi105",
       "text": "Lesquels sont des films d'animation DreamWorks ?",
       "seconds": 25,
       "choices": [
-        {"text": "Toy Story"},
-        {"text": "Là-haut"},
-        {"text": "Madagascar", "correct": true},
-        {"text": "Kung Fu Panda", "correct": true},
-        {"text": "Shrek", "correct": true},
-        {"text": "Cars"}
-      ]
+        {
+          "text": "Toy Story"
+        },
+        {
+          "text": "Là-haut"
+        },
+        {
+          "text": "Madagascar",
+          "correct": true
+        },
+        {
+          "text": "Kung Fu Panda",
+          "correct": true
+        },
+        {
+          "text": "Shrek",
+          "correct": true
+        },
+        {
+          "text": "Cars"
+        }
+      ],
+      "explication": "Madagascar, Kung Fu Panda et Shrek sont des productions DreamWorks ; Toy Story, Là-haut et Cars sont des films Pixar."
+    },
+    {
+      "id": "fi106",
+      "text": "Dans quel film de Miyazaki voit-on un chat géant faisant office de bus ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Mon voisin Totoro",
+          "correct": true
+        },
+        {
+          "text": "Kiki la petite sorcière"
+        },
+        {
+          "text": "Ponyo sur la falaise"
+        },
+        {
+          "text": "Princesse Mononoké"
+        }
+      ],
+      "explication": "Le Chat-bus apparaît dans Mon voisin Totoro (1988) du studio Ghibli, où deux sœurs rencontrent des esprits de la forêt."
+    },
+    {
+      "id": "fi107",
+      "text": "Lesquels de ces films sont réalisés par Stanley Kubrick ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Full Metal Jacket",
+          "correct": true
+        },
+        {
+          "text": "Alien"
+        },
+        {
+          "text": "2001, l'Odyssée de l'espace",
+          "correct": true
+        },
+        {
+          "text": "Platoon"
+        },
+        {
+          "text": "Apocalypse Now"
+        },
+        {
+          "text": "Orange mécanique",
+          "correct": true
+        }
+      ],
+      "explication": "2001 (1968), Orange mécanique (1971) et Full Metal Jacket (1987) sont de Kubrick ; Alien est de Ridley Scott, Platoon d'Oliver Stone, Apocalypse Now de Coppola."
+    },
+    {
+      "id": "fi108",
+      "text": "Comment s'appelle l'héroïne de « La Belle et la Bête » (1991) ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Belle",
+          "correct": true
+        },
+        {
+          "text": "Jasmine"
+        },
+        {
+          "text": "Ariel"
+        }
+      ],
+      "explication": "Belle, passionnée de lecture, prend la place de son père prisonnier dans le château de la Bête ; Jasmine est dans Aladdin, Ariel dans La Petite Sirène."
+    },
+    {
+      "id": "fi109",
+      "text": "Quels réalisateurs sont derrière « Fargo » et « No Country for Old Men » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Joel et Ethan Coen",
+          "correct": true
+        },
+        {
+          "text": "Les Wachowski"
+        },
+        {
+          "text": "Les Russo"
+        },
+        {
+          "text": "Les Farrelly"
+        }
+      ],
+      "explication": "Les frères Coen ont réalisé Fargo (1996) et No Country for Old Men, couronné de l'Oscar du meilleur film en 2008."
+    },
+    {
+      "id": "fi110",
+      "text": "Lesquels de ces acteurs jouent dans « Pulp Fiction » ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Robert De Niro"
+        },
+        {
+          "text": "Samuel L. Jackson",
+          "correct": true
+        },
+        {
+          "text": "Brad Pitt"
+        },
+        {
+          "text": "John Travolta",
+          "correct": true
+        },
+        {
+          "text": "Al Pacino"
+        },
+        {
+          "text": "Uma Thurman",
+          "correct": true
+        }
+      ],
+      "explication": "Travolta (Vincent Vega), Samuel L. Jackson (Jules) et Uma Thurman (Mia) sont au casting du film de Tarantino ; Pitt, Pacino et De Niro n'y figurent pas."
+    },
+    {
+      "id": "fi111",
+      "text": "Lesquels de ces films sont adaptés de romans de Stephen King ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Shining",
+          "correct": true
+        },
+        {
+          "text": "Psychose"
+        },
+        {
+          "text": "Les Dents de la mer"
+        },
+        {
+          "text": "Jurassic Park"
+        },
+        {
+          "text": "Stand by Me",
+          "correct": true
+        },
+        {
+          "text": "Misery",
+          "correct": true
+        }
+      ],
+      "explication": "Shining, Misery et Stand by Me (tiré de la nouvelle Le Corps) sont de King ; Les Dents de la mer vient de Benchley, Psychose de Bloch, Jurassic Park de Crichton."
+    },
+    {
+      "id": "fi112",
+      "text": "Quel acteur incarne Maximus dans « Gladiator » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Mel Gibson"
+        },
+        {
+          "text": "Joaquin Phoenix"
+        },
+        {
+          "text": "Gerard Butler"
+        },
+        {
+          "text": "Russell Crowe",
+          "correct": true
+        }
+      ],
+      "explication": "Russell Crowe joue le général devenu gladiateur et a remporté l'Oscar du meilleur acteur ; Joaquin Phoenix incarne l'empereur Commode."
+    },
+    {
+      "id": "fi113",
+      "text": "De quel pays est originaire Akira Kurosawa, réalisateur des « Sept Samouraïs » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Japon",
+          "correct": true
+        },
+        {
+          "text": "La Thaïlande"
+        },
+        {
+          "text": "La Chine"
+        },
+        {
+          "text": "La Corée du Sud"
+        }
+      ],
+      "explication": "Kurosawa, né à Tokyo, a réalisé Les Sept Samouraïs (1954) et Rashōmon ; le premier a inspiré le western Les Sept Mercenaires."
+    },
+    {
+      "id": "fi114",
+      "text": "« Les Parapluies de Cherbourg » (1964) est un film entièrement chanté.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Jacques Demy a fait chanter tous les dialogues, sur la musique de Michel Legrand ; le film a obtenu la Palme d'or à Cannes en 1964."
+    },
+    {
+      "id": "fi115",
+      "text": "Quel acteur joue Vito Corleone dans « Le Parrain » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Marlon Brando",
+          "correct": true
+        },
+        {
+          "text": "Al Pacino"
+        },
+        {
+          "text": "Robert De Niro"
+        },
+        {
+          "text": "James Caan"
+        }
+      ],
+      "explication": "Marlon Brando a remporté l'Oscar du meilleur acteur pour ce rôle, qu'il a refusé de recevoir lors de la cérémonie de 1973."
+    },
+    {
+      "id": "fi116",
+      "text": "Quel festival décerne l'Ours d'or ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Locarno"
+        },
+        {
+          "text": "Sundance"
+        },
+        {
+          "text": "La Berlinale (Berlin)",
+          "correct": true
+        }
+      ],
+      "explication": "La Berlinale récompense son meilleur film par l'Ours d'or, emblème de la ville de Berlin."
+    },
+    {
+      "id": "fi117",
+      "text": "Quel réalisateur est surnommé « le maître du suspense » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Fritz Lang"
+        },
+        {
+          "text": "Alfred Hitchcock",
+          "correct": true
+        },
+        {
+          "text": "Stanley Kubrick"
+        },
+        {
+          "text": "Orson Welles"
+        }
+      ],
+      "explication": "Hitchcock s'est taillé ce surnom avec Fenêtre sur cour, Sueurs froides ou Psychose, où il manipule l'attente du spectateur."
+    },
+    {
+      "id": "fi118",
+      "text": "Quel droïde de « Star Wars » se vante de maîtriser six millions de formes de communication ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "BB-8"
+        },
+        {
+          "text": "R2-D2"
+        },
+        {
+          "text": "C-3PO",
+          "correct": true
+        }
+      ],
+      "explication": "C-3PO est un droïde de protocole « versé dans plus de six millions de formes de communication » ; R2-D2, lui, ne s'exprime que par bips."
+    },
+    {
+      "id": "fi119",
+      "text": "Comment se nomme le ballon que Tom Hanks prend pour ami dans « Seul au monde » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Wilson",
+          "correct": true
+        },
+        {
+          "text": "Jack"
+        },
+        {
+          "text": "Spalding"
+        },
+        {
+          "text": "Pete"
+        }
+      ],
+      "explication": "Wilson, ballon de volley de la marque du même nom, devient le compagnon imaginaire de Chuck Noland sur son île déserte."
+    },
+    {
+      "id": "fi120",
+      "text": "Lesquels de ces films sont réalisés par Clint Eastwood ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Rocky"
+        },
+        {
+          "text": "Million Dollar Baby",
+          "correct": true
+        },
+        {
+          "text": "Gran Torino",
+          "correct": true
+        },
+        {
+          "text": "Taxi Driver"
+        }
+      ],
+      "explication": "Eastwood a réalisé Gran Torino (2008) et Million Dollar Baby (2004) ; Taxi Driver est de Scorsese et Rocky de John G. Avildsen."
+    },
+    {
+      "id": "fi121",
+      "text": "Lesquels de ces films sont réalisés par Luc Besson ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La Haine"
+        },
+        {
+          "text": "Delicatessen"
+        },
+        {
+          "text": "Le Pacte des loups"
+        },
+        {
+          "text": "Léon",
+          "correct": true
+        },
+        {
+          "text": "Nikita",
+          "correct": true
+        },
+        {
+          "text": "Le Grand Bleu",
+          "correct": true
+        }
+      ],
+      "explication": "Léon (1994), Nikita (1990) et Le Grand Bleu (1988) sont de Besson ; Delicatessen est de Jeunet et Caro, Le Pacte des loups de Gans, La Haine de Kassovitz."
+    },
+    {
+      "id": "fi122",
+      "text": "Que désigne un « caméo » au cinéma ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Une scène coupée"
+        },
+        {
+          "text": "Une brève apparition",
+          "correct": true
+        },
+        {
+          "text": "Un plan large"
+        },
+        {
+          "text": "Un type d'objectif"
+        }
+      ],
+      "explication": "Un caméo est une courte apparition, souvent d'une célébrité ou du réalisateur ; Hitchcock en faisait dans la plupart de ses films."
+    },
+    {
+      "id": "fi123",
+      "text": "Qui a réalisé « Taxi Driver » et « Les Affranchis » ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Francis Ford Coppola"
+        },
+        {
+          "text": "Martin Scorsese",
+          "correct": true
+        },
+        {
+          "text": "Brian De Palma"
+        }
+      ],
+      "explication": "Martin Scorsese a signé Taxi Driver (1976) et Les Affranchis (1990), avec Robert De Niro dans plusieurs de ses films."
+    },
+    {
+      "id": "fi124",
+      "text": "Quelle cérémonie française récompense chaque année les meilleurs films ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Les César",
+          "correct": true
+        },
+        {
+          "text": "Les Victoires de la musique"
+        },
+        {
+          "text": "Les Molières"
+        },
+        {
+          "text": "Les Goncourt"
+        }
+      ],
+      "explication": "Créés en 1976, les César doivent leur nom au sculpteur César, auteur de la statuette remise aux lauréats."
+    },
+    {
+      "id": "fi125",
+      "text": "Dans lesquels de ces films joue Brad Pitt ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Gladiator"
+        },
+        {
+          "text": "Ocean's Eleven",
+          "correct": true
+        },
+        {
+          "text": "Matrix"
+        },
+        {
+          "text": "Heat"
+        },
+        {
+          "text": "Seven",
+          "correct": true
+        },
+        {
+          "text": "Fight Club",
+          "correct": true
+        }
+      ],
+      "explication": "Brad Pitt est à l'affiche de Fight Club, Seven et Ocean's Eleven ; Heat réunit De Niro et Pacino, Matrix Keanu Reeves, Gladiator Russell Crowe."
+    },
+    {
+      "id": "fi126",
+      "text": "Qui a composé la musique d'« Il était une fois dans l'Ouest » (1968) ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Ennio Morricone",
+          "correct": true
+        },
+        {
+          "text": "Michel Legrand"
+        },
+        {
+          "text": "Vladimir Cosma"
+        },
+        {
+          "text": "Nino Rota"
+        }
+      ],
+      "explication": "Ennio Morricone, fidèle collaborateur de Sergio Leone, a composé la partition de ce western, aux thèmes devenus mythiques."
+    },
+    {
+      "id": "fi127",
+      "text": "Comment s'appelle l'héroïne de la saga « Alien », jouée par Sigourney Weaver ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Ellen Ripley",
+          "correct": true
+        },
+        {
+          "text": "Lara Croft"
+        },
+        {
+          "text": "Sarah Connor"
+        },
+        {
+          "text": "Katniss Everdeen"
+        }
+      ],
+      "explication": "Ellen Ripley, officier du Nostromo, affronte le xénomorphe dans le film de Ridley Scott (1979) puis dans ses suites."
+    },
+    {
+      "id": "fi128",
+      "text": "Quel poisson amnésique aide Marin dans « Le Monde de Nemo » ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Bruce"
+        },
+        {
+          "text": "Gill"
+        },
+        {
+          "text": "Dory",
+          "correct": true
+        }
+      ],
+      "explication": "Dory, poisson chirurgien bleu aux pertes de mémoire immédiates, accompagne Marin ; elle aura son propre film en 2016."
+    },
+    {
+      "id": "fi129",
+      "text": "Quel acteur joue Spider-Man dans les films de Sam Raimi ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Andrew Garfield"
+        },
+        {
+          "text": "Tom Holland"
+        },
+        {
+          "text": "Jake Gyllenhaal"
+        },
+        {
+          "text": "Tobey Maguire",
+          "correct": true
+        }
+      ],
+      "explication": "Tobey Maguire a porté le costume dans la trilogie de 2002 à 2007 ; Andrew Garfield puis Tom Holland lui ont succédé."
+    },
+    {
+      "id": "fi130",
+      "text": "Lesquels de ces films sont réalisés par Hayao Miyazaki ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Ponyo sur la falaise",
+          "correct": true
+        },
+        {
+          "text": "Akira"
+        },
+        {
+          "text": "Your Name"
+        },
+        {
+          "text": "Princesse Mononoké",
+          "correct": true
+        },
+        {
+          "text": "Le Tombeau des lucioles"
+        },
+        {
+          "text": "Le Château ambulant",
+          "correct": true
+        }
+      ],
+      "explication": "Princesse Mononoké, Le Château ambulant et Ponyo sont de Miyazaki ; Akira est d'Otomo, Your Name de Shinkai, Le Tombeau des lucioles de Takahata."
+    },
+    {
+      "id": "fi131",
+      "text": "Lesquels de ces films sont en noir et blanc ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Gladiator"
+        },
+        {
+          "text": "The Artist",
+          "correct": true
+        },
+        {
+          "text": "Avatar"
+        },
+        {
+          "text": "Citizen Kane",
+          "correct": true
+        },
+        {
+          "text": "Toy Story"
+        },
+        {
+          "text": "Les 400 coups",
+          "correct": true
+        }
+      ],
+      "explication": "Citizen Kane (1941), Les 400 coups (1959) et The Artist (2011) sont en noir et blanc ; Avatar, Gladiator et Toy Story sont en couleurs."
+    },
+    {
+      "id": "fi132",
+      "text": "Lesquels de ces films appartiennent à l'univers DC ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Aquaman",
+          "correct": true
+        },
+        {
+          "text": "Thor"
+        },
+        {
+          "text": "Wonder Woman",
+          "correct": true
+        },
+        {
+          "text": "Deadpool"
+        },
+        {
+          "text": "Man of Steel",
+          "correct": true
+        },
+        {
+          "text": "Black Panther"
+        }
+      ],
+      "explication": "Wonder Woman, Aquaman et Man of Steel sont des films DC ; Thor et Black Panther sont des films Marvel, Deadpool aussi, via les droits de la Fox."
+    },
+    {
+      "id": "fi133",
+      "text": "Lesquels de ces films sont d'Alfred Hitchcock ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Fenêtre sur cour",
+          "correct": true
+        },
+        {
+          "text": "La Mort aux trousses",
+          "correct": true
+        },
+        {
+          "text": "Les Oiseaux",
+          "correct": true
+        },
+        {
+          "text": "Seven"
+        },
+        {
+          "text": "Le Silence des agneaux"
+        },
+        {
+          "text": "Shining"
+        }
+      ],
+      "explication": "Fenêtre sur cour (1954), Les Oiseaux (1963) et La Mort aux trousses (1959) sont d'Hitchcock ; les trois autres sont de Kubrick, Demme et Fincher."
+    },
+    {
+      "id": "fi134",
+      "text": "Qui a composé les musiques de « Star Wars », « Indiana Jones » et « Les Dents de la mer » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Ennio Morricone"
+        },
+        {
+          "text": "Hans Zimmer"
+        },
+        {
+          "text": "John Williams",
+          "correct": true
+        },
+        {
+          "text": "Danny Elfman"
+        }
+      ],
+      "explication": "John Williams a signé ces bandes originales et collabore avec Spielberg depuis les années 1970."
+    },
+    {
+      "id": "fi135",
+      "text": "« Psychose » (1960) d'Hitchcock a été tourné en couleurs.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Hitchcock a tourné Psychose en noir et blanc, choix économique et esthétique qui renforce l'effet de la célèbre scène de la douche."
+    },
+    {
+      "id": "fi136",
+      "text": "Qui a réalisé « Apocalypse Now » (1979) ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Stanley Kubrick"
+        },
+        {
+          "text": "Oliver Stone"
+        },
+        {
+          "text": "Francis Ford Coppola",
+          "correct": true
+        },
+        {
+          "text": "Michael Cimino"
+        }
+      ],
+      "explication": "Coppola a tourné ce film sur la guerre du Vietnam, inspiré d'Au cœur des ténèbres de Conrad ; il a obtenu la Palme d'or en 1979."
+    },
+    {
+      "id": "fi137",
+      "text": "Quel film Pixar se passe dans la tête d'une jeune fille, avec Joie et Tristesse ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Coco"
+        },
+        {
+          "text": "Soul"
+        },
+        {
+          "text": "En avant"
+        },
+        {
+          "text": "Vice-versa",
+          "correct": true
+        }
+      ],
+      "explication": "Vice-versa (2015) met en scène les émotions de Riley, dont Joie et Tristesse, qui pilotent son comportement depuis son esprit."
+    },
+    {
+      "id": "fi138",
+      "text": "Lesquels de ces films sont des comédies françaises ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Gladiator"
+        },
+        {
+          "text": "Le Pianiste"
+        },
+        {
+          "text": "Very Bad Trip"
+        },
+        {
+          "text": "Le Père Noël est une ordure",
+          "correct": true
+        },
+        {
+          "text": "Les Visiteurs",
+          "correct": true
+        },
+        {
+          "text": "Le Dîner de cons",
+          "correct": true
+        }
+      ],
+      "explication": "Les Visiteurs, Le Dîner de cons et Le Père Noël est une ordure sont français ; Very Bad Trip est américain, Le Pianiste et Gladiator ne sont pas des comédies."
+    },
+    {
+      "id": "fi139",
+      "text": "Quelle actrice a reçu l'Oscar de la meilleure actrice en 2008 pour « La Môme » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Audrey Tautou"
+        },
+        {
+          "text": "Juliette Binoche"
+        },
+        {
+          "text": "Isabelle Huppert"
+        },
+        {
+          "text": "Marion Cotillard",
+          "correct": true
+        }
+      ],
+      "explication": "Marion Cotillard y incarne Édith Piaf ; elle est la première actrice à remporter cet Oscar pour un rôle en français."
+    },
+    {
+      "id": "fi140",
+      "text": "Quel acteur joue Hannibal Lecter dans « Le Silence des agneaux » ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Gary Oldman"
+        },
+        {
+          "text": "Anthony Hopkins",
+          "correct": true
+        },
+        {
+          "text": "Ralph Fiennes"
+        }
+      ],
+      "explication": "Anthony Hopkins a obtenu l'Oscar du meilleur acteur pour ce rôle, alors qu'il apparaît moins de 25 minutes à l'écran."
+    },
+    {
+      "id": "fi141",
+      "text": "Quel acteur incarne Indiana Jones dans « Les Aventuriers de l'arche perdue » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Tom Selleck"
+        },
+        {
+          "text": "Harrison Ford",
+          "correct": true
+        },
+        {
+          "text": "Mel Gibson"
+        },
+        {
+          "text": "Kurt Russell"
+        }
+      ],
+      "explication": "Harrison Ford joue l'archéologue aventurier dès 1981 ; Tom Selleck avait été pressenti mais était pris par la série Magnum."
+    },
+    {
+      "id": "fi142",
+      "text": "Lesquels de ces films ont gagné l'Oscar du meilleur film d'animation ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "WALL·E",
+          "correct": true
+        },
+        {
+          "text": "Madagascar"
+        },
+        {
+          "text": "Vaiana"
+        },
+        {
+          "text": "Cars"
+        },
+        {
+          "text": "Coco",
+          "correct": true
+        },
+        {
+          "text": "Là-haut",
+          "correct": true
+        }
+      ],
+      "explication": "Là-haut (2009), WALL·E (2008) et Coco (2017) ont remporté la statuette ; Cars et Vaiana ont été nommés sans gagner, Madagascar jamais."
+    },
+    {
+      "id": "fi143",
+      "text": "De quel pays vient le réalisateur Guillermo del Toro ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Mexique",
+          "correct": true
+        },
+        {
+          "text": "L'Espagne"
+        },
+        {
+          "text": "Le Brésil"
+        },
+        {
+          "text": "L'Argentine"
+        }
+      ],
+      "explication": "Né à Guadalajara, del Toro a reçu l'Oscar du meilleur film en 2018 pour La Forme de l'eau."
+    },
+    {
+      "id": "fi144",
+      "text": "Quelle actrice détient le record de quatre Oscars d'interprétation ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Meryl Streep"
+        },
+        {
+          "text": "Audrey Hepburn"
+        },
+        {
+          "text": "Katharine Hepburn",
+          "correct": true
+        },
+        {
+          "text": "Ingrid Bergman"
+        }
+      ],
+      "explication": "Katharine Hepburn a reçu quatre Oscars de la meilleure actrice (1934, 1968, 1969, 1982) ; Meryl Streep en compte trois."
+    },
+    {
+      "id": "fi145",
+      "text": "Quel numéro porte la chambre maudite dans le film « Shining » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "237",
+          "correct": true
+        },
+        {
+          "text": "113"
+        },
+        {
+          "text": "217"
+        },
+        {
+          "text": "404"
+        }
+      ],
+      "explication": "Dans le film, c'est la chambre 237 ; dans le roman de Stephen King, c'était la 217, numéro changé à la demande de l'hôtel Timberline."
+    },
+    {
+      "id": "fi146",
+      "text": "Quelle actrice incarne la Dr Ryan Stone, perdue dans l'espace, dans « Gravity » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Meryl Streep"
+        },
+        {
+          "text": "Sandra Bullock",
+          "correct": true
+        },
+        {
+          "text": "Julia Roberts"
+        },
+        {
+          "text": "Cate Blanchett"
+        }
+      ],
+      "explication": "Sandra Bullock porte presque seule le film d'Alfonso Cuarón (2013), qui lui a valu une nomination à l'Oscar de la meilleure actrice."
+    },
+    {
+      "id": "fi147",
+      "text": "Lesquels de ces acteurs ont incarné Batman au cinéma ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Henry Cavill"
+        },
+        {
+          "text": "Tom Hardy"
+        },
+        {
+          "text": "Michael Keaton",
+          "correct": true
+        },
+        {
+          "text": "Christian Bale",
+          "correct": true
+        }
+      ],
+      "explication": "Michael Keaton (1989) et Christian Bale (2005) ont porté la cape ; Henry Cavill a joué Superman et Tom Hardy le méchant Bane."
+    },
+    {
+      "id": "fi148",
+      "text": "Dans « Retour vers le futur », quelle voiture sert de machine à voyager dans le temps ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La Chevrolet Camaro"
+        },
+        {
+          "text": "La DeLorean",
+          "correct": true
+        },
+        {
+          "text": "La Ford Mustang"
+        },
+        {
+          "text": "La Cadillac"
+        }
+      ],
+      "explication": "La DeLorean DMC-12, transformée par le Dr Emmett Brown, doit atteindre 88 miles à l'heure pour franchir le temps."
+    },
+    {
+      "id": "fi149",
+      "text": "Qui pilote le Faucon Millenium dans la trilogie originale de « Star Wars » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Obi-Wan Kenobi"
+        },
+        {
+          "text": "Luke Skywalker"
+        },
+        {
+          "text": "Dark Vador"
+        },
+        {
+          "text": "Han Solo",
+          "correct": true
+        }
+      ],
+      "explication": "Han Solo, assisté du Wookiee Chewbacca, pilote le Faucon Millenium, qu'il avait obtenu de Lando Calrissian."
+    },
+    {
+      "id": "fi150",
+      "text": "Charlie Chaplin a réalisé « Le Dictateur » (1940), satire contre Hitler.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Chaplin y joue à la fois un barbier juif et le dictateur Hynkel, parodie d'Hitler, dans son premier film entièrement parlant."
+    },
+    {
+      "id": "fi151",
+      "text": "Les films du « Seigneur des anneaux » ont été tournés en Nouvelle-Zélande.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Peter Jackson, néo-zélandais, a tourné la trilogie dans son pays natal, dont les paysages ont servi de décor à la Terre du Milieu."
+    },
+    {
+      "id": "fi152",
+      "text": "Quel film de 1997 a valu l'Oscar du meilleur acteur à son réalisateur, Roberto Benigni ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Guépard"
+        },
+        {
+          "text": "La vie est belle",
+          "correct": true
+        },
+        {
+          "text": "Le Facteur"
+        },
+        {
+          "text": "Cinema Paradiso"
+        }
+      ],
+      "explication": "Benigni y joue un père qui protège son fils dans un camp ; le film a aussi gagné l'Oscar du meilleur film étranger."
+    },
+    {
+      "id": "fi153",
+      "text": "Quel film de Robert Zemeckis (1988) mêle acteurs réels et personnages de dessin animé ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Mary Poppins"
+        },
+        {
+          "text": "Roger Rabbit",
+          "correct": true
+        },
+        {
+          "text": "Chicken Run"
+        },
+        {
+          "text": "Pinocchio"
+        }
+      ],
+      "explication": "Le détective Eddie Valiant, joué par Bob Hoskins, enquête aux côtés du lapin Roger dans ce film mêlant prises de vues réelles et animation."
+    },
+    {
+      "id": "fi154",
+      "text": "Lesquels de ces films ont pour vedette Meryl Streep ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Titanic"
+        },
+        {
+          "text": "Le Diable s'habille en Prada",
+          "correct": true
+        },
+        {
+          "text": "Out of Africa",
+          "correct": true
+        },
+        {
+          "text": "Gladiator"
+        },
+        {
+          "text": "Mamma Mia !",
+          "correct": true
+        },
+        {
+          "text": "Seven"
+        }
+      ],
+      "explication": "Meryl Streep joue dans Out of Africa, Le Diable s'habille en Prada et Mamma Mia ! ; Titanic, Gladiator et Seven ne l'ont pas au casting."
+    },
+    {
+      "id": "fi155",
+      "text": "Dans quelle région se passe l'intrigue de « Bienvenue chez les Ch'tis » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Nord",
+          "correct": true
+        },
+        {
+          "text": "La Provence"
+        },
+        {
+          "text": "L'Alsace"
+        },
+        {
+          "text": "La Bretagne"
+        }
+      ],
+      "explication": "Philippe Abrams, directeur de poste, est muté à Bergues, dans le Nord ; le film de Dany Boon (2008) a dépassé 20 millions d'entrées en France."
+    },
+    {
+      "id": "fi156",
+      "text": "Dans quelle ville se tient la Mostra, qui décerne le Lion d'or ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Florence"
+        },
+        {
+          "text": "Venise",
+          "correct": true
+        },
+        {
+          "text": "Milan"
+        },
+        {
+          "text": "Rome"
+        }
+      ],
+      "explication": "La Mostra de Venise, fondée en 1932, est le plus ancien festival de cinéma du monde ; son prix suprême est le Lion d'or."
+    },
+    {
+      "id": "fi157",
+      "text": "« Les Visiteurs » (1993) met en scène Christian Clavier et Jean Reno.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Reno joue le chevalier Godefroy de Montmirail et Clavier son écuyer Jacquouille, projetés au XXe siècle ; plus de 13 millions d'entrées en France."
+    },
+    {
+      "id": "fi158",
+      "text": "Dans quelle ville se déroule « Ratatouille » ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Rome"
+        },
+        {
+          "text": "Lyon"
+        },
+        {
+          "text": "Paris",
+          "correct": true
+        }
+      ],
+      "explication": "Le rat Rémy rêve de cuisine au restaurant Gusteau's, à Paris, dans le film Pixar de 2007."
+    },
+    {
+      "id": "fi159",
+      "text": "Lesquels de ces films ont pour vedette Louis de Funès ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le Gendarme de Saint-Tropez",
+          "correct": true
+        },
+        {
+          "text": "Les Tontons flingueurs"
+        },
+        {
+          "text": "La Folie des grandeurs",
+          "correct": true
+        },
+        {
+          "text": "Borsalino"
+        },
+        {
+          "text": "Rabbi Jacob",
+          "correct": true
+        },
+        {
+          "text": "Le Cercle rouge"
+        }
+      ],
+      "explication": "De Funès joue dans Le Gendarme de Saint-Tropez, Les Aventures de Rabbi Jacob et La Folie des grandeurs ; les trois autres films ne l'ont pas au casting."
+    },
+    {
+      "id": "fi160",
+      "text": "« Titanic » est le premier film à avoir dépassé le milliard de dollars de recettes.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Sorti fin 1997, il a franchi ce seuil en 1998 et est resté numéro un du box-office mondial jusqu'à Avatar en 2010."
+    },
+    {
+      "id": "fi161",
+      "text": "Le premier « Parrain » est sorti dans les années 1970.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le premier volet de Coppola date de 1972, la suite de 1974 ; les deux ont remporté l'Oscar du meilleur film."
+    },
+    {
+      "id": "fi162",
+      "text": "Quelle actrice incarne Lara Croft dans « Tomb Raider » (2001) ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Halle Berry"
+        },
+        {
+          "text": "Angelina Jolie",
+          "correct": true
+        },
+        {
+          "text": "Charlize Theron"
+        }
+      ],
+      "explication": "Angelina Jolie incarne l'aventurière issue du jeu vidéo dans ce film de Simon West, suivi d'une suite en 2003."
+    },
+    {
+      "id": "fi163",
+      "text": "Quel film de 1974, de Roman Polanski, suit un détective joué par Jack Nicholson à Los Angeles ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Frantic"
+        },
+        {
+          "text": "Rosemary's Baby"
+        },
+        {
+          "text": "Le Pianiste"
+        },
+        {
+          "text": "Chinatown",
+          "correct": true
+        }
+      ],
+      "explication": "Chinatown (1974), polar néo-noir, suit le détective J.J. Gittes dans le Los Angeles des années 1930 ; Le Pianiste date de 2002."
+    },
+    {
+      "id": "fi164",
+      "text": "Dans quel film entend-on « Houston, nous avons un problème » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Armageddon"
+        },
+        {
+          "text": "Gravity"
+        },
+        {
+          "text": "Apollo 13",
+          "correct": true
+        },
+        {
+          "text": "Interstellar"
+        }
+      ],
+      "explication": "Dans Apollo 13 (1995) de Ron Howard, Tom Hanks lance la réplique ; l'équipage réel avait dit « Houston, nous avons eu un problème »."
+    },
+    {
+      "id": "fi165",
+      "text": "Comment appelle-t-on un plan filmé de haut en bas, la caméra surplombant le sujet ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "La plongée",
+          "correct": true
+        },
+        {
+          "text": "Le panoramique"
+        },
+        {
+          "text": "La contre-plongée"
+        }
+      ],
+      "explication": "En plongée, la caméra surplombe le sujet, ce qui peut le faire paraître petit ou vulnérable ; la contre-plongée fait l'inverse."
     }
   ]
 }

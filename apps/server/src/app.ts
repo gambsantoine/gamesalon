@@ -114,16 +114,21 @@ export function createApp(opts: AppOptions) {
     const fail = (status: 403 | 410 | 429 | 502 | 503 | 504 | 413, error: string) => Response.json({ error }, { status, headers: noStore });
     if (!audioLimit.allow(ip)) return fail(429, "rate_limited");
     if (!/^[0-9a-f]{24}$/.test(token)) return fail(403, "invalid_token");
-    let found: { roomId: string; source: AudioSource; title: string; artist: string } | null = null;
+    let found: { roomId: string; source: AudioSource; title: string; artist: string; cover?: string } | null = null;
     let expired = false;
     for (const g of rooms.activeGames("blindtest")) {
       const r = lookupAudioToken(g.state as BlindState, token, nowMs());
-      if (r.status === "ok") { found = { roomId: g.roomId, source: r.source, title: r.title, artist: r.artist }; break; }
+      if (r.status === "ok") { found = { roomId: g.roomId, source: r.source, title: r.title, artist: r.artist, cover: r.cover }; break; }
       if (r.status === "expired") expired = true;
     }
     if (!found) return expired ? fail(410, "expired_token") : fail(403, "invalid_token");
     const hint = { title: found.title, artist: found.artist };
     try {
+      if (cover) {
+        // Pochette d'un lien https écrit dans le JSON, ou miniature YouTube : récupérée par le relais sans résoudre l'audio.
+        const link = found.cover?.startsWith("https://") ? found.cover : found.source.type === "youtube" ? `https://i.ytimg.com/vi/${found.source.id}/hqdefault.jpg` : null;
+        if (link) return (await relay.coverUrl(link)) ?? new Response(null, { status: 204, headers: noStore });
+      }
       let resolved = await relay.resolve(found.source, hint);
       if (cover) return (await relay.cover(resolved)) ?? new Response(null, { status: 204, headers: noStore });
       try { return await relay.stream(resolved, range); }

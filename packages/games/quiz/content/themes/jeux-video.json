@@ -10,10 +10,18 @@
       "text": "Quel studio a créé Half-Life et la plateforme Steam ?",
       "seconds": 12,
       "choices": [
-        {"text": "Ubisoft"},
-        {"text": "Blizzard"},
-        {"text": "Valve", "correct": true}
-      ]
+        {
+          "text": "Ubisoft"
+        },
+        {
+          "text": "Blizzard"
+        },
+        {
+          "text": "Valve",
+          "correct": true
+        }
+      ],
+      "explication": "Valve a sorti Half-Life en 1998, puis lancé Steam en 2003, d'abord pour mettre à jour ses propres jeux comme Counter-Strike."
     },
     {
       "id": "jv02",
@@ -21,627 +29,1230 @@
       "image": "/quiz/jeux-video/jv02.jpg",
       "seconds": 17,
       "choices": [
-        {"text": "Un volant"},
-        {"text": "Un pavé tactile"},
-        {"text": "Un joystick", "correct": true}
-      ]
+        {
+          "text": "Un volant"
+        },
+        {
+          "text": "Un pavé tactile"
+        },
+        {
+          "text": "Un joystick",
+          "correct": true
+        }
+      ],
+      "explication": "Le joystick, levier à boule hérité des commandes d'avion, est le contrôleur emblématique des bornes d'arcade."
     },
     {
       "id": "jv03",
       "text": "Que désigne le « lag » en ligne ?",
       "seconds": 12,
       "choices": [
-        {"text": "Un bonus caché"},
-        {"text": "Un retard de réponse", "correct": true},
-        {"text": "Une victoire facile"}
-      ]
+        {
+          "text": "Un bonus caché"
+        },
+        {
+          "text": "Un retard de réponse",
+          "correct": true
+        },
+        {
+          "text": "Une victoire facile"
+        }
+      ],
+      "explication": "Le lag est le décalage entre l'action du joueur et sa prise en compte par le serveur, causé par une latence réseau élevée."
     },
     {
       "id": "jv04",
       "text": "Lesquels de ces jeux sont des jeux de tir à la première personne ?",
       "seconds": 25,
       "choices": [
-        {"text": "Halo", "correct": true},
-        {"text": "Doom", "correct": true},
-        {"text": "Tetris"},
-        {"text": "The Sims"}
-      ]
+        {
+          "text": "Halo",
+          "correct": true
+        },
+        {
+          "text": "Doom",
+          "correct": true
+        },
+        {
+          "text": "Tetris"
+        },
+        {
+          "text": "The Sims"
+        }
+      ],
+      "explication": "Halo et Doom sont des FPS : on voit l'action par les yeux du personnage. Tetris est un puzzle et The Sims un jeu de simulation de vie."
     },
     {
       "id": "jv05",
       "text": "Sonic est la mascotte historique de quelle entreprise ?",
       "seconds": 15,
       "choices": [
-        {"text": "Nintendo"},
-        {"text": "Capcom"},
-        {"text": "Atari"},
-        {"text": "Sega", "correct": true}
-      ]
+        {
+          "text": "Nintendo"
+        },
+        {
+          "text": "Capcom"
+        },
+        {
+          "text": "Atari"
+        },
+        {
+          "text": "Sega",
+          "correct": true
+        }
+      ],
+      "explication": "Sega a créé Sonic en 1991 sur Mega Drive comme mascotte, pour concurrencer le Mario de Nintendo."
     },
     {
       "id": "jv06",
       "text": "Un viseur au centre de l'écran est typique de quel type de jeu ?",
       "seconds": 20,
       "choices": [
-        {"text": "Jeu de rythme"},
-        {"text": "Jeu de cartes"},
-        {"text": "Jeu de tir à la 1re personne", "correct": true},
-        {"text": "Jeu de gestion"}
-      ]
+        {
+          "text": "Jeu de rythme"
+        },
+        {
+          "text": "Jeu de cartes"
+        },
+        {
+          "text": "Jeu de tir à la 1re personne",
+          "correct": true
+        },
+        {
+          "text": "Jeu de gestion"
+        }
+      ],
+      "explication": "Le viseur au centre de l'écran est la marque des jeux de tir à la 1re personne, où l'on voit par les yeux du personnage et tire là où l'on regarde."
     },
     {
       "id": "jv07",
       "text": "Quelle entreprise japonaise a sorti Pac-Man en 1980 ?",
       "seconds": 12,
       "choices": [
-        {"text": "Capcom"},
-        {"text": "Konami"},
-        {"text": "Namco", "correct": true}
-      ]
+        {
+          "text": "Capcom"
+        },
+        {
+          "text": "Konami"
+        },
+        {
+          "text": "Namco",
+          "correct": true
+        }
+      ],
+      "explication": "Namco a sorti Pac-Man en 1980 ; conçu par Toru Iwatani, il est vite devenu un symbole de l'arcade."
     },
     {
       "id": "jv08",
       "text": "Lesquels de ces jeux sont des jeux de rôle ?",
       "seconds": 25,
       "choices": [
-        {"text": "The Witcher 3", "correct": true},
-        {"text": "Final Fantasy", "correct": true},
-        {"text": "FIFA"},
-        {"text": "Skyrim", "correct": true},
-        {"text": "Tetris"},
-        {"text": "Pong"}
-      ]
+        {
+          "text": "The Witcher 3",
+          "correct": true
+        },
+        {
+          "text": "Final Fantasy",
+          "correct": true
+        },
+        {
+          "text": "FIFA"
+        },
+        {
+          "text": "Skyrim",
+          "correct": true
+        },
+        {
+          "text": "Tetris"
+        },
+        {
+          "text": "Pong"
+        }
+      ],
+      "explication": "The Witcher 3, Final Fantasy et Skyrim sont des RPG : on y fait progresser un personnage. FIFA est un jeu de sport, Tetris un puzzle, Pong un jeu d'arcade."
     },
     {
       "id": "jv09",
       "text": "Un jeu de tir à la première personne s'appelle en abrégé…",
       "seconds": 15,
       "choices": [
-        {"text": "RTS"},
-        {"text": "FPS", "correct": true},
-        {"text": "RPG"},
-        {"text": "MMO"}
-      ]
+        {
+          "text": "RTS"
+        },
+        {
+          "text": "FPS",
+          "correct": true
+        },
+        {
+          "text": "RPG"
+        },
+        {
+          "text": "MMO"
+        }
+      ],
+      "explication": "FPS vient de l'anglais « First-Person Shooter ». RTS désigne la stratégie en temps réel et MMO le jeu massivement multijoueur."
     },
     {
       "id": "jv10",
       "text": "Un circuit vu du dessus est typique de quel genre de jeu ?",
       "seconds": 20,
       "choices": [
-        {"text": "Rythme"},
-        {"text": "Course", "correct": true},
-        {"text": "Puzzle"},
-        {"text": "Plateforme"}
-      ]
+        {
+          "text": "Rythme"
+        },
+        {
+          "text": "Course",
+          "correct": true
+        },
+        {
+          "text": "Puzzle"
+        },
+        {
+          "text": "Plateforme"
+        }
+      ],
+      "explication": "Le circuit, les voitures et le chronomètre sont au cœur d'un jeu de course ; des classiques comme Super Sprint le montraient vu du dessus."
     },
     {
       "id": "jv11",
       "text": "Que signifie « respawn » ?",
       "seconds": 12,
       "choices": [
-        {"text": "Changer de niveau"},
-        {"text": "Réapparaître dans le jeu", "correct": true},
-        {"text": "Sauvegarder la partie"}
-      ]
+        {
+          "text": "Changer de niveau"
+        },
+        {
+          "text": "Réapparaître dans le jeu",
+          "correct": true
+        },
+        {
+          "text": "Sauvegarder la partie"
+        }
+      ],
+      "explication": "« Respawn » vient de « spawn » (apparaître) : le joueur, un objet ou un ennemi réapparaît après avoir été éliminé."
     },
     {
       "id": "jv12",
       "text": "Quelle entreprise a lancé la console PlayStation en 1994 au Japon ?",
       "seconds": 12,
       "choices": [
-        {"text": "Sony", "correct": true},
-        {"text": "Nintendo"},
-        {"text": "Microsoft"}
-      ]
+        {
+          "text": "Sony",
+          "correct": true
+        },
+        {
+          "text": "Nintendo"
+        },
+        {
+          "text": "Microsoft"
+        }
+      ],
+      "explication": "Sony a lancé la PlayStation au Japon le 3 décembre 1994, après l'échec d'un projet commun de lecteur CD avec Nintendo."
     },
     {
       "id": "jv14",
       "text": "Un « easter egg » est un secret volontairement caché par les développeurs.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le premier easter egg connu est dans Adventure (Atari, vers 1980) : Warren Robinett y avait caché sa signature dans une salle secrète."
     },
     {
       "id": "jv15",
       "text": "Lesquels de ces sigles désignent des genres de jeux ?",
       "seconds": 25,
       "choices": [
-        {"text": "RPG", "correct": true},
-        {"text": "HDMI"},
-        {"text": "GPU"},
-        {"text": "USB"},
-        {"text": "FPS", "correct": true},
-        {"text": "RTS", "correct": true}
-      ]
+        {
+          "text": "RPG",
+          "correct": true
+        },
+        {
+          "text": "HDMI"
+        },
+        {
+          "text": "GPU"
+        },
+        {
+          "text": "USB"
+        },
+        {
+          "text": "FPS",
+          "correct": true
+        },
+        {
+          "text": "RTS",
+          "correct": true
+        }
+      ],
+      "explication": "RPG, FPS et RTS sont des genres (rôle, tir subjectif, stratégie en temps réel). HDMI, GPU et USB sont des termes techniques de matériel."
     },
     {
       "id": "jv16",
       "text": "Dans quel pays se trouve le siège de Nintendo ?",
       "seconds": 12,
       "choices": [
-        {"text": "La Corée du Sud"},
-        {"text": "Le Japon", "correct": true},
-        {"text": "Les États-Unis"}
-      ]
+        {
+          "text": "La Corée du Sud"
+        },
+        {
+          "text": "Le Japon",
+          "correct": true
+        },
+        {
+          "text": "Les États-Unis"
+        }
+      ],
+      "explication": "Nintendo est basée à Kyoto, où elle a été fondée en 1889 comme fabricant de cartes à jouer traditionnelles."
     },
     {
       "id": "jv17",
       "text": "En quelle année la PlayStation est-elle sortie en Europe ?",
       "seconds": 15,
       "choices": [
-        {"text": "1991"},
-        {"text": "1999"},
-        {"text": "2003"},
-        {"text": "1995", "correct": true}
-      ]
+        {
+          "text": "1991"
+        },
+        {
+          "text": "1999"
+        },
+        {
+          "text": "2003"
+        },
+        {
+          "text": "1995",
+          "correct": true
+        }
+      ],
+      "explication": "La PlayStation est sortie au Japon fin 1994, puis en Europe en septembre 1995."
     },
     {
       "id": "jv18",
       "text": "Quel élément de la manette, manipulé au pouce, détecte l'inclinaison dans toutes les directions ?",
       "seconds": 17,
       "choices": [
-        {"text": "Le stick analogique", "correct": true},
-        {"text": "Les boutons d'action"},
-        {"text": "La croix directionnelle"}
-      ]
+        {
+          "text": "Le stick analogique",
+          "correct": true
+        },
+        {
+          "text": "Les boutons d'action"
+        },
+        {
+          "text": "La croix directionnelle"
+        }
+      ],
+      "explication": "Le stick analogique mesure l'angle et l'amplitude de l'inclinaison, d'où un déplacement progressif, contrairement à la croix directionnelle, tout ou rien."
     },
     {
       "id": "jv19",
       "text": "Dans The Legend of Zelda, comment s'appelle le héros que l'on incarne ?",
       "seconds": 15,
       "choices": [
-        {"text": "Epona"},
-        {"text": "Link", "correct": true},
-        {"text": "Ganon"},
-        {"text": "Zelda"}
-      ]
+        {
+          "text": "Epona"
+        },
+        {
+          "text": "Link",
+          "correct": true
+        },
+        {
+          "text": "Ganon"
+        },
+        {
+          "text": "Zelda"
+        }
+      ],
+      "explication": "On incarne Link ; Zelda est la princesse, Ganon l'ennemi récurrent et Epona la jument de Link."
     },
     {
       "id": "jv20",
       "text": "Lesquels de ces jeux sont édités par Nintendo ?",
       "seconds": 25,
       "choices": [
-        {"text": "Halo"},
-        {"text": "Fortnite"},
-        {"text": "Mario Kart", "correct": true},
-        {"text": "Zelda", "correct": true},
-        {"text": "Sonic"},
-        {"text": "Animal Crossing", "correct": true}
-      ]
+        {
+          "text": "Halo"
+        },
+        {
+          "text": "Fortnite"
+        },
+        {
+          "text": "Mario Kart",
+          "correct": true
+        },
+        {
+          "text": "Zelda",
+          "correct": true
+        },
+        {
+          "text": "Sonic"
+        },
+        {
+          "text": "Animal Crossing",
+          "correct": true
+        }
+      ],
+      "explication": "Mario Kart, Zelda et Animal Crossing sont des licences Nintendo. Halo est de Microsoft, Fortnite d'Epic Games, Sonic de Sega."
     },
     {
       "id": "jv21",
       "text": "Le premier Game Boy affichait des images en couleur.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Le Game Boy de 1989 avait un écran monochrome à quatre nuances de vert ; la couleur n'est arrivée qu'avec la Game Boy Color en 1998."
     },
     {
       "id": "jv22",
       "text": "Comment appelle-t-on le petit plan, dans un coin de l'écran, qui montre les alentours du joueur ?",
       "seconds": 20,
       "choices": [
-        {"text": "Une minicarte", "correct": true},
-        {"text": "Un viseur"},
-        {"text": "Un inventaire"},
-        {"text": "Un menu pause"}
-      ]
+        {
+          "text": "Une minicarte",
+          "correct": true
+        },
+        {
+          "text": "Un viseur"
+        },
+        {
+          "text": "Un inventaire"
+        },
+        {
+          "text": "Un menu pause"
+        }
+      ],
+      "explication": "La minicarte (ou radar) affiche les alentours du joueur et permet de s'orienter sans ouvrir la carte complète."
     },
     {
       "id": "jv23",
       "text": "En jeu vidéo, un « bug » est une erreur de programmation.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Un bug est une erreur de programmation qui provoque un comportement imprévu : personnage bloqué, texture manquante, plantage."
     },
     {
       "id": "jv24",
       "text": "Comment appelle-t-on l'ennemi puissant qui conclut souvent un niveau ?",
       "seconds": 15,
       "choices": [
-        {"text": "Un noob"},
-        {"text": "Un boss", "correct": true},
-        {"text": "Un bot"},
-        {"text": "Un avatar"}
-      ]
+        {
+          "text": "Un noob"
+        },
+        {
+          "text": "Un boss",
+          "correct": true
+        },
+        {
+          "text": "Un bot"
+        },
+        {
+          "text": "Un avatar"
+        }
+      ],
+      "explication": "Un boss est un ennemi plus puissant, affronté en fin de niveau ou de jeu. Un bot est un programme, un noob un débutant."
     },
     {
       "id": "jv25",
       "text": "Comment appelle-t-on les boutons A, B, X et Y d'une manette ?",
       "seconds": 20,
       "choices": [
-        {"text": "La croix directionnelle"},
-        {"text": "Le stick analogique"},
-        {"text": "Le pavé tactile"},
-        {"text": "Les boutons d'action", "correct": true}
-      ]
+        {
+          "text": "La croix directionnelle"
+        },
+        {
+          "text": "Le stick analogique"
+        },
+        {
+          "text": "Le pavé tactile"
+        },
+        {
+          "text": "Les boutons d'action",
+          "correct": true
+        }
+      ],
+      "explication": "Ce sont les boutons d'action. La croix directionnelle sert à se déplacer et le stick analogique à orienter ou bouger progressivement."
     },
     {
       "id": "jv26",
       "text": "Quel studio a créé League of Legends ?",
       "seconds": 15,
       "choices": [
-        {"text": "Valve"},
-        {"text": "Blizzard"},
-        {"text": "Riot Games", "correct": true},
-        {"text": "Epic Games"}
-      ]
+        {
+          "text": "Valve"
+        },
+        {
+          "text": "Blizzard"
+        },
+        {
+          "text": "Riot Games",
+          "correct": true
+        },
+        {
+          "text": "Epic Games"
+        }
+      ],
+      "explication": "Riot Games, fondé en 2006, a sorti League of Legends en 2009, inspiré du mod Defense of the Ancients de Warcraft III."
     },
     {
       "id": "jv27",
       "text": "Lesquels de ces jeux sont des jeux de course ?",
       "seconds": 25,
       "choices": [
-        {"text": "Gran Turismo", "correct": true},
-        {"text": "Tetris"},
-        {"text": "Portal"},
-        {"text": "Need for Speed", "correct": true},
-        {"text": "Pac-Man"},
-        {"text": "Mario Kart", "correct": true}
-      ]
+        {
+          "text": "Gran Turismo",
+          "correct": true
+        },
+        {
+          "text": "Tetris"
+        },
+        {
+          "text": "Portal"
+        },
+        {
+          "text": "Need for Speed",
+          "correct": true
+        },
+        {
+          "text": "Pac-Man"
+        },
+        {
+          "text": "Mario Kart",
+          "correct": true
+        }
+      ],
+      "explication": "Gran Turismo, Need for Speed et Mario Kart sont des jeux de course. Tetris, Portal et Pac-Man relèvent du puzzle ou de l'arcade."
     },
     {
       "id": "jv28",
       "text": "À quel genre appartient la série FIFA ?",
       "seconds": 20,
       "choices": [
-        {"text": "Combat"},
-        {"text": "Aventure"},
-        {"text": "Puzzle"},
-        {"text": "Rythme"},
-        {"text": "Course"},
-        {"text": "Sport", "correct": true}
-      ]
+        {
+          "text": "Combat"
+        },
+        {
+          "text": "Aventure"
+        },
+        {
+          "text": "Puzzle"
+        },
+        {
+          "text": "Rythme"
+        },
+        {
+          "text": "Course"
+        },
+        {
+          "text": "Sport",
+          "correct": true
+        }
+      ],
+      "explication": "FIFA, rebaptisée EA Sports FC en 2023, simule le football : c'est un jeu de sport."
     },
     {
       "id": "jv29",
       "text": "Quelle entreprise a créé Fortnite ?",
       "seconds": 15,
       "choices": [
-        {"text": "Valve"},
-        {"text": "Ubisoft"},
-        {"text": "Sega"},
-        {"text": "Epic Games", "correct": true}
-      ]
+        {
+          "text": "Valve"
+        },
+        {
+          "text": "Ubisoft"
+        },
+        {
+          "text": "Sega"
+        },
+        {
+          "text": "Epic Games",
+          "correct": true
+        }
+      ],
+      "explication": "Epic Games a lancé Fortnite en 2017 ; elle édite aussi l'Unreal Engine, moteur très utilisé dans l'industrie."
     },
     {
       "id": "jv31",
       "text": "Quelle société édite la série Grand Theft Auto ?",
       "seconds": 12,
       "choices": [
-        {"text": "Ubisoft"},
-        {"text": "Rockstar Games", "correct": true},
-        {"text": "Capcom"}
-      ]
+        {
+          "text": "Ubisoft"
+        },
+        {
+          "text": "Rockstar Games",
+          "correct": true
+        },
+        {
+          "text": "Capcom"
+        }
+      ],
+      "explication": "Rockstar Games édite la série Grand Theft Auto depuis 1997 ; GTA V est l'un des jeux les plus vendus de l'histoire."
     },
     {
       "id": "jv32",
       "text": "Lesquels de ces jeux ont été créés par Valve ?",
       "seconds": 25,
       "choices": [
-        {"text": "Portal", "correct": true},
-        {"text": "Halo"},
-        {"text": "Doom"},
-        {"text": "Diablo"},
-        {"text": "Half-Life", "correct": true},
-        {"text": "Dota 2", "correct": true}
-      ]
+        {
+          "text": "Portal",
+          "correct": true
+        },
+        {
+          "text": "Halo"
+        },
+        {
+          "text": "Doom"
+        },
+        {
+          "text": "Diablo"
+        },
+        {
+          "text": "Half-Life",
+          "correct": true
+        },
+        {
+          "text": "Dota 2",
+          "correct": true
+        }
+      ],
+      "explication": "Valve a créé Portal, Half-Life et Dota 2. Halo vient de Bungie, Doom d'id Software et Diablo de Blizzard."
     },
     {
       "id": "jv33",
       "text": "En quelle année est sortie la Nintendo Switch ?",
       "seconds": 15,
       "choices": [
-        {"text": "2012"},
-        {"text": "2017", "correct": true},
-        {"text": "2014"},
-        {"text": "2020"}
-      ]
+        {
+          "text": "2012"
+        },
+        {
+          "text": "2017",
+          "correct": true
+        },
+        {
+          "text": "2014"
+        },
+        {
+          "text": "2020"
+        }
+      ],
+      "explication": "La Switch est sortie en mars 2017 ; cette console hybride, de salon et portable, s'est vendue à plus de 140 millions d'exemplaires."
     },
     {
       "id": "jv34",
       "text": "Quel jeu de puzzle fait tomber des pièces de quatre carrés ?",
       "seconds": 20,
       "choices": [
-        {"text": "Pong"},
-        {"text": "Tetris", "correct": true},
-        {"text": "Pac-Man"},
-        {"text": "Doom"}
-      ]
+        {
+          "text": "Pong"
+        },
+        {
+          "text": "Tetris",
+          "correct": true
+        },
+        {
+          "text": "Pac-Man"
+        },
+        {
+          "text": "Doom"
+        }
+      ],
+      "explication": "Tetris, créé par Alexey Pajitnov en 1984, fait tomber des tétrominos, des pièces formées de quatre carrés."
     },
     {
       "id": "jv35",
       "text": "Que veut dire « NPC » ?",
       "seconds": 20,
       "choices": [
-        {"text": "Personnage non-joueur", "correct": true},
-        {"text": "Niveau presque complet"},
-        {"text": "Nouveau pack complet"},
-        {"text": "Niveau pour casual"},
-        {"text": "Nom de profil créé"},
-        {"text": "Pilote numérique central"}
-      ]
+        {
+          "text": "Personnage non-joueur",
+          "correct": true
+        },
+        {
+          "text": "Niveau presque complet"
+        },
+        {
+          "text": "Nouveau pack complet"
+        },
+        {
+          "text": "Niveau pour casual"
+        },
+        {
+          "text": "Nom de profil créé"
+        },
+        {
+          "text": "Pilote numérique central"
+        }
+      ],
+      "explication": "NPC signifie « non-player character » : un personnage contrôlé par le jeu et non par un joueur."
     },
     {
       "id": "jv37",
       "text": "Que signifie « DLC » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Mode difficile"},
-        {"text": "Jeu en ligne gratuit"},
-        {"text": "Contenu téléchargeable", "correct": true},
-        {"text": "Carte de sauvegarde"}
-      ]
+        {
+          "text": "Mode difficile"
+        },
+        {
+          "text": "Jeu en ligne gratuit"
+        },
+        {
+          "text": "Contenu téléchargeable",
+          "correct": true
+        },
+        {
+          "text": "Carte de sauvegarde"
+        }
+      ],
+      "explication": "DLC vient de « downloadable content » : du contenu additionnel (extension, niveaux, costumes) téléchargé après la sortie du jeu."
     },
     {
       "id": "jv38",
       "text": "Lesquels de ces jeux sont des « battle royale » ?",
       "seconds": 25,
       "choices": [
-        {"text": "Apex Legends", "correct": true},
-        {"text": "Minecraft"},
-        {"text": "PUBG", "correct": true},
-        {"text": "FIFA"},
-        {"text": "Tetris"},
-        {"text": "Fortnite", "correct": true}
-      ]
+        {
+          "text": "Apex Legends",
+          "correct": true
+        },
+        {
+          "text": "Minecraft"
+        },
+        {
+          "text": "PUBG",
+          "correct": true
+        },
+        {
+          "text": "FIFA"
+        },
+        {
+          "text": "Tetris"
+        },
+        {
+          "text": "Fortnite",
+          "correct": true
+        }
+      ],
+      "explication": "Apex Legends, PUBG et Fortnite font s'affronter de nombreux joueurs jusqu'au dernier survivant. Minecraft, FIFA et Tetris sont d'un autre genre."
     },
     {
       "id": "jv39",
       "text": "Comment commence le célèbre code Konami ?",
       "seconds": 15,
       "choices": [
-        {"text": "Gauche, droite, gauche, droite"},
-        {"text": "Haut, haut, bas, bas", "correct": true},
-        {"text": "A, B, A, B"},
-        {"text": "Bas, bas, haut, haut"}
-      ]
+        {
+          "text": "Gauche, droite, gauche, droite"
+        },
+        {
+          "text": "Haut, haut, bas, bas",
+          "correct": true
+        },
+        {
+          "text": "A, B, A, B"
+        },
+        {
+          "text": "Bas, bas, haut, haut"
+        }
+      ],
+      "explication": "Le code Konami commence par Haut, Haut, Bas, Bas, Gauche, Droite, Gauche, Droite, B, A ; il est apparu dans Gradius (1986)."
     },
     {
       "id": "jv40",
       "text": "À quel genre appartient Street Fighter ?",
       "seconds": 20,
       "choices": [
-        {"text": "Course"},
-        {"text": "Puzzle"},
-        {"text": "Combat", "correct": true},
-        {"text": "Sport"},
-        {"text": "Rythme"},
-        {"text": "Plateforme"}
-      ]
+        {
+          "text": "Course"
+        },
+        {
+          "text": "Puzzle"
+        },
+        {
+          "text": "Combat",
+          "correct": true
+        },
+        {
+          "text": "Sport"
+        },
+        {
+          "text": "Rythme"
+        },
+        {
+          "text": "Plateforme"
+        }
+      ],
+      "explication": "Street Fighter est un jeu de combat en duel ; Street Fighter II (1991) a popularisé le genre en arcade."
     },
     {
       "id": "jv42",
       "text": "En quelle année est sortie la Game Boy ?",
       "seconds": 15,
       "choices": [
-        {"text": "1983"},
-        {"text": "1989", "correct": true},
-        {"text": "1994"},
-        {"text": "1999"}
-      ]
+        {
+          "text": "1983"
+        },
+        {
+          "text": "1989",
+          "correct": true
+        },
+        {
+          "text": "1994"
+        },
+        {
+          "text": "1999"
+        }
+      ],
+      "explication": "La Game Boy est sortie en avril 1989 au Japon, puis la même année en Occident avec Tetris livré avec la console."
     },
     {
       "id": "jv43",
       "text": "Lesquels de ces jeux sont sortis avant l'an 2000 ?",
       "seconds": 25,
       "choices": [
-        {"text": "Fortnite"},
-        {"text": "Pac-Man", "correct": true},
-        {"text": "Minecraft"},
-        {"text": "Tetris", "correct": true},
-        {"text": "Doom", "correct": true},
-        {"text": "Portal"}
-      ]
+        {
+          "text": "Fortnite"
+        },
+        {
+          "text": "Pac-Man",
+          "correct": true
+        },
+        {
+          "text": "Minecraft"
+        },
+        {
+          "text": "Tetris",
+          "correct": true
+        },
+        {
+          "text": "Doom",
+          "correct": true
+        },
+        {
+          "text": "Portal"
+        }
+      ],
+      "explication": "Pac-Man (1980), Tetris (1984) et Doom (1993) précèdent l'an 2000. Minecraft (2011), Portal (2007) et Fortnite (2017) sont plus récents."
     },
     {
       "id": "jv44",
       "text": "Que fait un « speedrunner » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Construit des consoles"},
-        {"text": "Crée des niveaux"},
-        {"text": "Teste les jeux avant sortie"},
-        {"text": "Finit un jeu au plus vite", "correct": true}
-      ]
+        {
+          "text": "Construit des consoles"
+        },
+        {
+          "text": "Crée des niveaux"
+        },
+        {
+          "text": "Teste les jeux avant sortie"
+        },
+        {
+          "text": "Finit un jeu au plus vite",
+          "correct": true
+        }
+      ],
+      "explication": "Le speedrunner cherche à finir un jeu le plus vite possible, parfois en exploitant des bugs, pour établir des records chronométrés."
     },
     {
       "id": "jv45",
       "text": "Que signifie « RPG » dans le monde du jeu vidéo ?",
       "seconds": 15,
       "choices": [
-        {"text": "Jeu de plateforme"},
-        {"text": "Jeu de course"},
-        {"text": "Jeu de combat"},
-        {"text": "Jeu de rôle", "correct": true}
-      ]
+        {
+          "text": "Jeu de plateforme"
+        },
+        {
+          "text": "Jeu de course"
+        },
+        {
+          "text": "Jeu de combat"
+        },
+        {
+          "text": "Jeu de rôle",
+          "correct": true
+        }
+      ],
+      "explication": "RPG signifie « role-playing game » : on incarne un personnage dont on fait évoluer les caractéristiques au fil de l'histoire."
     },
     {
       "id": "jv46",
       "text": "Quel jeu d'arcade de 1972 simule un tennis de table avec deux raquettes et une balle ?",
       "seconds": 20,
       "choices": [
-        {"text": "Space Invaders"},
-        {"text": "Tetris"},
-        {"text": "Pong", "correct": true},
-        {"text": "Pac-Man"}
-      ]
+        {
+          "text": "Space Invaders"
+        },
+        {
+          "text": "Tetris"
+        },
+        {
+          "text": "Pong",
+          "correct": true
+        },
+        {
+          "text": "Pac-Man"
+        }
+      ],
+      "explication": "Pong, sorti par Atari en 1972, a été l'un des premiers grands succès commerciaux du jeu vidéo."
     },
     {
       "id": "jv47",
       "text": "Que veut dire « PvP » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Joueur contre joueur", "correct": true},
-        {"text": "Pause virtuelle"},
-        {"text": "Pack vidéo premium"},
-        {"text": "Points de vie perdus"}
-      ]
+        {
+          "text": "Joueur contre joueur",
+          "correct": true
+        },
+        {
+          "text": "Pause virtuelle"
+        },
+        {
+          "text": "Pack vidéo premium"
+        },
+        {
+          "text": "Points de vie perdus"
+        }
+      ],
+      "explication": "PvP vient de « player versus player » ; son opposé est le PvE, joueur contre environnement."
     },
     {
       "id": "jv48",
       "text": "Lesquels de ces studios sont installés en France ?",
       "seconds": 25,
       "choices": [
-        {"text": "Blizzard"},
-        {"text": "Capcom"},
-        {"text": "Valve"},
-        {"text": "Ubisoft", "correct": true},
-        {"text": "Don't Nod", "correct": true},
-        {"text": "Quantic Dream", "correct": true}
-      ]
+        {
+          "text": "Blizzard"
+        },
+        {
+          "text": "Capcom"
+        },
+        {
+          "text": "Valve"
+        },
+        {
+          "text": "Ubisoft",
+          "correct": true
+        },
+        {
+          "text": "Don't Nod",
+          "correct": true
+        },
+        {
+          "text": "Quantic Dream",
+          "correct": true
+        }
+      ],
+      "explication": "Ubisoft (Montreuil), Don't Nod et Quantic Dream (Paris) sont français. Blizzard et Valve sont américains, Capcom japonais."
     },
     {
       "id": "jv49",
       "text": "Quelle entreprise a créé la console portable Game Boy ?",
       "seconds": 15,
       "choices": [
-        {"text": "Sony"},
-        {"text": "Atari"},
-        {"text": "Sega"},
-        {"text": "Nintendo", "correct": true}
-      ]
+        {
+          "text": "Sony"
+        },
+        {
+          "text": "Atari"
+        },
+        {
+          "text": "Sega"
+        },
+        {
+          "text": "Nintendo",
+          "correct": true
+        }
+      ],
+      "explication": "Nintendo a lancé la Game Boy en 1989 ; elle a été conçue par l'ingénieur Gunpei Yokoi."
     },
     {
       "id": "jv50",
       "text": "Quel jeu de construction, sorti en 2011, est fait de blocs cubiques ?",
       "seconds": 20,
       "choices": [
-        {"text": "Portal"},
-        {"text": "Rayman"},
-        {"text": "Tetris"},
-        {"text": "Minecraft", "correct": true}
-      ]
+        {
+          "text": "Portal"
+        },
+        {
+          "text": "Rayman"
+        },
+        {
+          "text": "Tetris"
+        },
+        {
+          "text": "Minecraft",
+          "correct": true
+        }
+      ],
+      "explication": "Minecraft, du studio Mojang, est sorti en version complète en 2011 ; tout y est fait de blocs cubiques à placer ou à casser."
     },
     {
       "id": "jv51",
       "text": "Que signifie « Game Over » ?",
       "seconds": 12,
       "choices": [
-        {"text": "Niveau suivant"},
-        {"text": "Bonus gagné"},
-        {"text": "Partie terminée", "correct": true}
-      ]
+        {
+          "text": "Niveau suivant"
+        },
+        {
+          "text": "Bonus gagné"
+        },
+        {
+          "text": "Partie terminée",
+          "correct": true
+        }
+      ],
+      "explication": "« Game Over » signifie littéralement « jeu terminé » : le joueur a perdu toutes ses vies ou toute sa santé."
     },
     {
       "id": "jv52",
       "text": "Quel est le prénom du frère de Mario ?",
       "seconds": 20,
       "choices": [
-        {"text": "Yoshi"},
-        {"text": "Wario"},
-        {"text": "Toad"},
-        {"text": "Bowser"},
-        {"text": "Peach"},
-        {"text": "Luigi", "correct": true}
-      ]
+        {
+          "text": "Yoshi"
+        },
+        {
+          "text": "Wario"
+        },
+        {
+          "text": "Toad"
+        },
+        {
+          "text": "Bowser"
+        },
+        {
+          "text": "Peach"
+        },
+        {
+          "text": "Luigi",
+          "correct": true
+        }
+      ],
+      "explication": "Luigi, plus grand et plus peureux que Mario, est son frère jumeau en vert ; il est apparu dès Mario Bros. (1983)."
     },
     {
       "id": "jv53",
       "text": "Quel jeu classique des vieux téléphones portables fait grandir un serpent qui mange des pommes ?",
       "seconds": 20,
       "choices": [
-        {"text": "Snake", "correct": true},
-        {"text": "Sudoku"},
-        {"text": "Pong"},
-        {"text": "Tetris"}
-      ]
+        {
+          "text": "Snake",
+          "correct": true
+        },
+        {
+          "text": "Sudoku"
+        },
+        {
+          "text": "Pong"
+        },
+        {
+          "text": "Tetris"
+        }
+      ],
+      "explication": "Snake s'est popularisé sur les Nokia dès 1997 (Nokia 6110) : le serpent grandit à chaque pomme avalée."
     },
     {
       "id": "jv54",
       "text": "Quel créateur japonais est à l'origine de Mario et de Zelda ?",
       "seconds": 15,
       "choices": [
-        {"text": "Satoru Iwata"},
-        {"text": "Hideo Kojima"},
-        {"text": "Shigeru Miyamoto", "correct": true},
-        {"text": "Yu Suzuki"}
-      ]
+        {
+          "text": "Satoru Iwata"
+        },
+        {
+          "text": "Hideo Kojima"
+        },
+        {
+          "text": "Shigeru Miyamoto",
+          "correct": true
+        },
+        {
+          "text": "Yu Suzuki"
+        }
+      ],
+      "explication": "Shigeru Miyamoto a créé Mario (Donkey Kong, 1981) et Zelda (1986) chez Nintendo. Kojima a créé Metal Gear, Suzuki Shenmue, Iwata dirigeait Nintendo."
     },
     {
       "id": "jv55",
       "text": "Lesquelles de ces entreprises ont fabriqué des consoles de salon ?",
       "seconds": 25,
       "choices": [
-        {"text": "Ubisoft"},
-        {"text": "Nintendo", "correct": true},
-        {"text": "Blizzard"},
-        {"text": "Sega", "correct": true},
-        {"text": "Capcom"},
-        {"text": "Sony", "correct": true}
-      ]
+        {
+          "text": "Ubisoft"
+        },
+        {
+          "text": "Nintendo",
+          "correct": true
+        },
+        {
+          "text": "Blizzard"
+        },
+        {
+          "text": "Sega",
+          "correct": true
+        },
+        {
+          "text": "Capcom"
+        },
+        {
+          "text": "Sony",
+          "correct": true
+        }
+      ],
+      "explication": "Nintendo, Sega et Sony ont fabriqué des consoles de salon. Ubisoft, Blizzard et Capcom sont des éditeurs ou studios de jeux."
     },
     {
       "id": "jv56",
       "text": "Que désigne le mot « noob » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Un joueur très fort"},
-        {"text": "Un code secret"},
-        {"text": "Un ennemi final"},
-        {"text": "Un joueur débutant", "correct": true}
-      ]
+        {
+          "text": "Un joueur très fort"
+        },
+        {
+          "text": "Un code secret"
+        },
+        {
+          "text": "Un ennemi final"
+        },
+        {
+          "text": "Un joueur débutant",
+          "correct": true
+        }
+      ],
+      "explication": "Noob vient de « newbie » (nouveau) ; il désigne un joueur novice, parfois de façon moqueuse."
     },
     {
       "id": "jv57",
       "text": "Un niveau de sauts, de plateformes et de pièces à ramasser est typique de quel genre ?",
       "seconds": 20,
       "choices": [
-        {"text": "Jeu de cartes"},
-        {"text": "Course"},
-        {"text": "Combat"},
-        {"text": "Plateforme", "correct": true}
-      ]
+        {
+          "text": "Jeu de cartes"
+        },
+        {
+          "text": "Course"
+        },
+        {
+          "text": "Combat"
+        },
+        {
+          "text": "Plateforme",
+          "correct": true
+        }
+      ],
+      "explication": "Le jeu de plateformes (comme Super Mario Bros.) repose sur des sauts entre plateformes, avec des pièces à ramasser."
     },
     {
       "id": "jv58",
       "text": "Que mesurent les « XP » dans un jeu ?",
       "seconds": 12,
       "choices": [
-        {"text": "La vitesse"},
-        {"text": "La puissance de la console"},
-        {"text": "L'expérience", "correct": true}
-      ]
+        {
+          "text": "La vitesse"
+        },
+        {
+          "text": "La puissance de la console"
+        },
+        {
+          "text": "L'expérience",
+          "correct": true
+        }
+      ],
+      "explication": "XP signifie « experience points » : on les gagne en jouant, et en accumuler fait monter le personnage de niveau."
     },
     {
       "id": "jv59",
       "text": "En quelle année est sorti Super Mario Bros. au Japon ?",
       "seconds": 15,
       "choices": [
-        {"text": "1992"},
-        {"text": "2001"},
-        {"text": "1975"},
-        {"text": "1985", "correct": true}
-      ]
+        {
+          "text": "1992"
+        },
+        {
+          "text": "2001"
+        },
+        {
+          "text": "1975"
+        },
+        {
+          "text": "1985",
+          "correct": true
+        }
+      ],
+      "explication": "Super Mario Bros. est sorti en septembre 1985 sur Famicom au Japon, avant d'arriver sur NES en Occident."
     },
     {
       "id": "jv60",
       "text": "Lesquelles de ces consoles sont portables ?",
       "seconds": 25,
       "choices": [
-        {"text": "Dreamcast"},
-        {"text": "Game Boy", "correct": true},
-        {"text": "PSP", "correct": true},
-        {"text": "Nintendo DS", "correct": true},
-        {"text": "PlayStation 2"},
-        {"text": "Xbox 360"}
-      ]
+        {
+          "text": "Dreamcast"
+        },
+        {
+          "text": "Game Boy",
+          "correct": true
+        },
+        {
+          "text": "PSP",
+          "correct": true
+        },
+        {
+          "text": "Nintendo DS",
+          "correct": true
+        },
+        {
+          "text": "PlayStation 2"
+        },
+        {
+          "text": "Xbox 360"
+        }
+      ],
+      "explication": "Game Boy, PSP et DS sont des consoles portables. Dreamcast, PS2 et Xbox 360 sont des consoles de salon."
     },
     {
       "id": "jv61",
       "text": "Quelle entreprise a créé Pokémon GO en 2016 ?",
       "seconds": 12,
       "choices": [
-        {"text": "Niantic", "correct": true},
-        {"text": "Nintendo"},
-        {"text": "Game Freak"}
-      ]
+        {
+          "text": "Niantic",
+          "correct": true
+        },
+        {
+          "text": "Nintendo"
+        },
+        {
+          "text": "Game Freak"
+        }
+      ],
+      "explication": "Niantic a lancé Pokémon GO en juillet 2016, un jeu en réalité augmentée développé avec Nintendo et The Pokémon Company."
     },
     {
       "id": "jv62",
@@ -649,475 +1260,2262 @@
       "image": "/quiz/jeux-video/jv62.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Un disque"},
-        {"text": "Une cassette audio"},
-        {"text": "Une cartouche", "correct": true},
-        {"text": "Une carte SD"}
-      ]
+        {
+          "text": "Un disque"
+        },
+        {
+          "text": "Une cassette audio"
+        },
+        {
+          "text": "Une cartouche",
+          "correct": true
+        },
+        {
+          "text": "Une carte SD"
+        }
+      ],
+      "explication": "La cartouche contient les puces mémoire du jeu et s'enfiche dans la console, comme sur NES, Mega Drive ou Game Boy."
     },
     {
       "id": "jv63",
       "text": "Quelle entreprise a créé World of Warcraft ?",
       "seconds": 15,
       "choices": [
-        {"text": "Blizzard", "correct": true},
-        {"text": "Epic Games"},
-        {"text": "Riot Games"},
-        {"text": "Valve"}
-      ]
+        {
+          "text": "Blizzard",
+          "correct": true
+        },
+        {
+          "text": "Epic Games"
+        },
+        {
+          "text": "Riot Games"
+        },
+        {
+          "text": "Valve"
+        }
+      ],
+      "explication": "Blizzard a sorti World of Warcraft en 2004 ; il est devenu l'un des jeux de rôle en ligne massivement multijoueurs les plus populaires."
     },
     {
       "id": "jv64",
       "text": "Doom est un jeu de tir à la première personne.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Doom (id Software, 1993) a popularisé le jeu de tir en vue subjective, où l'on voit par les yeux du personnage."
     },
     {
       "id": "jv65",
       "text": "Que mesure généralement la barre verte en haut à gauche de l'écran dans un jeu ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le temps restant"},
-        {"text": "La vitesse"},
-        {"text": "La vie du personnage", "correct": true},
-        {"text": "Le volume sonore"}
-      ]
+        {
+          "text": "Le temps restant"
+        },
+        {
+          "text": "La vitesse"
+        },
+        {
+          "text": "La vie du personnage",
+          "correct": true
+        },
+        {
+          "text": "Le volume sonore"
+        }
+      ],
+      "explication": "La barre de vie, souvent verte puis rouge quand elle baisse, indique la santé restante du personnage."
     },
     {
       "id": "jv66",
       "text": "Dans quel pays Ubisoft est-il né ?",
       "seconds": 12,
       "choices": [
-        {"text": "La France", "correct": true},
-        {"text": "Le Canada"},
-        {"text": "Le Japon"}
-      ]
+        {
+          "text": "La France",
+          "correct": true
+        },
+        {
+          "text": "Le Canada"
+        },
+        {
+          "text": "Le Japon"
+        }
+      ],
+      "explication": "Ubisoft a été fondée en 1986 par les frères Guillemot à Carentoir, en Bretagne."
     },
     {
       "id": "jv67",
       "text": "Lesquels de ces objets servent à jouer aux jeux vidéo ?",
       "seconds": 25,
       "choices": [
-        {"text": "Un aspirateur"},
-        {"text": "Un grille-pain"},
-        {"text": "Un volant de course", "correct": true},
-        {"text": "Une manette", "correct": true},
-        {"text": "Un casque de réalité virtuelle", "correct": true},
-        {"text": "Une imprimante"}
-      ]
+        {
+          "text": "Un aspirateur"
+        },
+        {
+          "text": "Un grille-pain"
+        },
+        {
+          "text": "Un volant de course",
+          "correct": true
+        },
+        {
+          "text": "Une manette",
+          "correct": true
+        },
+        {
+          "text": "Un casque de réalité virtuelle",
+          "correct": true
+        },
+        {
+          "text": "Une imprimante"
+        }
+      ],
+      "explication": "Manette, volant de course et casque de réalité virtuelle sont des périphériques de jeu. Aspirateur, grille-pain et imprimante n'en sont pas."
     },
     {
       "id": "jv68",
       "text": "Quelle console portable à deux écrans Nintendo a-t-elle sortie en 2004 ?",
       "seconds": 15,
       "choices": [
-        {"text": "La Dreamcast"},
-        {"text": "La Nintendo DS", "correct": true},
-        {"text": "La Game Boy Color"},
-        {"text": "La PSP"}
-      ]
+        {
+          "text": "La Dreamcast"
+        },
+        {
+          "text": "La Nintendo DS",
+          "correct": true
+        },
+        {
+          "text": "La Game Boy Color"
+        },
+        {
+          "text": "La PSP"
+        }
+      ],
+      "explication": "La DS (« Dual Screen »), sortie fin 2004, a deux écrans dont un tactile ; elle s'est vendue à plus de 150 millions d'exemplaires."
     },
     {
       "id": "jv69",
       "text": "Comment appelle-t-on la pièce en croix d'une manette qui sert à se déplacer en quatre directions ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le stick analogique"},
-        {"text": "Les boutons d'action"},
-        {"text": "La croix directionnelle", "correct": true},
-        {"text": "La gâchette"}
-      ]
+        {
+          "text": "Le stick analogique"
+        },
+        {
+          "text": "Les boutons d'action"
+        },
+        {
+          "text": "La croix directionnelle",
+          "correct": true
+        },
+        {
+          "text": "La gâchette"
+        }
+      ],
+      "explication": "La croix directionnelle (D-pad), inventée par Gunpei Yokoi pour une Game & Watch, permet de se déplacer dans les quatre directions."
     },
     {
       "id": "jv70",
       "text": "En quelle année est sortie la console Wii ?",
       "seconds": 15,
       "choices": [
-        {"text": "2001"},
-        {"text": "2006", "correct": true},
-        {"text": "1998"},
-        {"text": "2010"}
-      ]
+        {
+          "text": "2001"
+        },
+        {
+          "text": "2006",
+          "correct": true
+        },
+        {
+          "text": "1998"
+        },
+        {
+          "text": "2010"
+        }
+      ],
+      "explication": "La Wii est sortie fin 2006 ; sa télécommande détectant les mouvements a séduit un public très large."
     },
     {
       "id": "jv71",
       "text": "En quelle année l'Atari 2600 est-il apparu ?",
       "seconds": 15,
       "choices": [
-        {"text": "1992"},
-        {"text": "1985"},
-        {"text": "1977", "correct": true},
-        {"text": "1969"}
-      ]
+        {
+          "text": "1992"
+        },
+        {
+          "text": "1985"
+        },
+        {
+          "text": "1977",
+          "correct": true
+        },
+        {
+          "text": "1969"
+        }
+      ],
+      "explication": "L'Atari 2600 est sorti en 1977 aux États-Unis ; il a popularisé les consoles de salon à cartouches interchangeables."
     },
     {
       "id": "jv72",
       "text": "Lesquels désignent des personnages contrôlés par l'ordinateur ?",
       "seconds": 25,
       "choices": [
-        {"text": "Un bot", "correct": true},
-        {"text": "Un NPC", "correct": true},
-        {"text": "Un avatar"},
-        {"text": "Un streamer"}
-      ]
+        {
+          "text": "Un bot",
+          "correct": true
+        },
+        {
+          "text": "Un NPC",
+          "correct": true
+        },
+        {
+          "text": "Un avatar"
+        },
+        {
+          "text": "Un streamer"
+        }
+      ],
+      "explication": "Un bot et un PNJ (NPC) sont gérés par l'ordinateur. Un avatar est contrôlé par un joueur, et un streamer est une personne réelle."
     },
     {
       "id": "jv73",
       "text": "Quelle entreprise a créé la console Xbox ?",
       "seconds": 15,
       "choices": [
-        {"text": "Nintendo"},
-        {"text": "Microsoft", "correct": true},
-        {"text": "Sega"},
-        {"text": "Sony"}
-      ]
+        {
+          "text": "Nintendo"
+        },
+        {
+          "text": "Microsoft",
+          "correct": true
+        },
+        {
+          "text": "Sega"
+        },
+        {
+          "text": "Sony"
+        }
+      ],
+      "explication": "Microsoft a lancé la Xbox en novembre 2001, avec Halo comme jeu phare."
     },
     {
       "id": "jv74",
       "text": "Comment appelle-t-on chacun des petits carrés colorés qui composent une image numérique ?",
       "seconds": 20,
       "choices": [
-        {"text": "Des vecteurs"},
-        {"text": "Des pixels", "correct": true},
-        {"text": "Des sprites"},
-        {"text": "Des voxels"}
-      ]
+        {
+          "text": "Des vecteurs"
+        },
+        {
+          "text": "Des pixels",
+          "correct": true
+        },
+        {
+          "text": "Des sprites"
+        },
+        {
+          "text": "Des voxels"
+        }
+      ],
+      "explication": "Un pixel (« picture element ») est le plus petit point d'une image numérique. Un sprite est une image 2D plus grande, un voxel un pixel en 3D."
     },
     {
       "id": "jv75",
       "text": "Quel studio japonais a créé la série Pokémon ?",
       "seconds": 12,
       "choices": [
-        {"text": "Sega"},
-        {"text": "Capcom"},
-        {"text": "Game Freak", "correct": true}
-      ]
+        {
+          "text": "Sega"
+        },
+        {
+          "text": "Capcom"
+        },
+        {
+          "text": "Game Freak",
+          "correct": true
+        }
+      ],
+      "explication": "Game Freak, fondé en 1989 par Satoshi Tajiri, est le studio derrière Pokémon, dont le premier jeu est paru sur Game Boy."
     },
     {
       "id": "jv76",
       "text": "Dans « Donkey Kong » (1981), Mario est un charpentier.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Dans Donkey Kong (1981), le héros « Jumpman », futur Mario, est charpentier ; il ne devient plombier que dans Mario Bros. en 1983."
     },
     {
       "id": "jv77",
       "text": "Dans la série « Zelda », le héros que l'on incarne s'appelle Zelda.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Le héros s'appelle Link ; Zelda est la princesse à sauver. La confusion est courante car le titre porte son nom."
     },
     {
       "id": "jv78",
       "text": "Minecraft a été créé par Markus « Notch » Persson.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Markus Persson, dit « Notch », a lancé Minecraft en 2009 en version alpha, puis fondé le studio Mojang."
     },
     {
       "id": "jv79",
       "text": "Pikachu porte le numéro 25 dans le Pokédex national.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Dans le Pokédex national, Pikachu porte le numéro 025, juste avant son évolution Raichu (n° 026)."
     },
     {
       "id": "jv80",
       "text": "« Grand Theft Auto V » est sorti en 2013.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "GTA V est sorti le 17 septembre 2013 sur PS3 et Xbox 360, et a rapporté plus d'un milliard de dollars en trois jours."
     },
     {
       "id": "jv81",
       "text": "Comment s'appelle la princesse que Mario cherche à sauver ?",
       "seconds": 15,
       "choices": [
-        {"text": "Peach", "correct": true},
-        {"text": "Daisy"},
-        {"text": "Rosalina"},
-        {"text": "Zelda"}
-      ]
+        {
+          "text": "Peach",
+          "correct": true
+        },
+        {
+          "text": "Daisy"
+        },
+        {
+          "text": "Rosalina"
+        },
+        {
+          "text": "Zelda"
+        }
+      ],
+      "explication": "Peach est la princesse du Royaume Champignon, souvent enlevée par Bowser. Daisy est une autre princesse, Rosalina une gardienne des étoiles."
     },
     {
       "id": "jv82",
       "text": "Comment s'appelle le dinosaure vert, ami de Mario ?",
       "seconds": 15,
       "choices": [
-        {"text": "Bowser"},
-        {"text": "Toad"},
-        {"text": "Wario"},
-        {"text": "Yoshi", "correct": true}
-      ]
+        {
+          "text": "Bowser"
+        },
+        {
+          "text": "Toad"
+        },
+        {
+          "text": "Wario"
+        },
+        {
+          "text": "Yoshi",
+          "correct": true
+        }
+      ],
+      "explication": "Yoshi est un dinosaure vert apparu dans Super Mario World (1990) ; Mario peut le chevaucher."
     },
     {
       "id": "jv83",
       "text": "Quel studio polonais a créé « The Witcher 3 » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Techland"},
-        {"text": "11 bit studios"},
-        {"text": "CD Projekt RED", "correct": true},
-        {"text": "People Can Fly"}
-      ]
+        {
+          "text": "Techland"
+        },
+        {
+          "text": "11 bit studios"
+        },
+        {
+          "text": "CD Projekt RED",
+          "correct": true
+        },
+        {
+          "text": "People Can Fly"
+        }
+      ],
+      "explication": "CD Projekt RED, basé à Varsovie, a sorti The Witcher 3 en 2015, d'après les romans d'Andrzej Sapkowski."
     },
     {
       "id": "jv84",
       "text": "Quel studio a développé « The Elder Scrolls V: Skyrim » ?",
       "seconds": 15,
       "choices": [
-        {"text": "BioWare"},
-        {"text": "Bethesda", "correct": true},
-        {"text": "Obsidian"},
-        {"text": "Ubisoft"}
-      ]
+        {
+          "text": "BioWare"
+        },
+        {
+          "text": "Bethesda",
+          "correct": true
+        },
+        {
+          "text": "Obsidian"
+        },
+        {
+          "text": "Ubisoft"
+        }
+      ],
+      "explication": "Bethesda Game Studios a développé Skyrim, sorti en novembre 2011, cinquième volet de la série The Elder Scrolls."
     },
     {
       "id": "jv85",
       "text": "Quel studio japonais a créé « Dark Souls » ?",
       "seconds": 15,
       "choices": [
-        {"text": "FromSoftware", "correct": true},
-        {"text": "Capcom"},
-        {"text": "Square Enix"},
-        {"text": "Konami"}
-      ]
+        {
+          "text": "FromSoftware",
+          "correct": true
+        },
+        {
+          "text": "Capcom"
+        },
+        {
+          "text": "Square Enix"
+        },
+        {
+          "text": "Konami"
+        }
+      ],
+      "explication": "FromSoftware a sorti Demon's Souls (2009) puis Dark Souls (2011), sous la direction de Hidetaka Miyazaki."
     },
     {
       "id": "jv86",
       "text": "Dans quel jeu rencontre-t-on le monstre explosif nommé Creeper ?",
       "seconds": 15,
       "choices": [
-        {"text": "Terraria"},
-        {"text": "Roblox"},
-        {"text": "Fortnite"},
-        {"text": "Minecraft", "correct": true}
-      ]
+        {
+          "text": "Terraria"
+        },
+        {
+          "text": "Roblox"
+        },
+        {
+          "text": "Fortnite"
+        },
+        {
+          "text": "Minecraft",
+          "correct": true
+        }
+      ],
+      "explication": "Le Creeper est un monstre vert de Minecraft qui s'approche en silence puis explose près du joueur."
     },
     {
       "id": "jv87",
       "text": "Dans quelle série incarne-t-on le Spartan Master Chief ?",
       "seconds": 15,
       "choices": [
-        {"text": "Gears of War"},
-        {"text": "Destiny"},
-        {"text": "Halo", "correct": true},
-        {"text": "Doom"}
-      ]
+        {
+          "text": "Gears of War"
+        },
+        {
+          "text": "Destiny"
+        },
+        {
+          "text": "Halo",
+          "correct": true
+        },
+        {
+          "text": "Doom"
+        }
+      ],
+      "explication": "Le Master Chief, Spartan-117, est le héros de Halo, série lancée en 2001 par le studio Bungie sur la première Xbox."
     },
     {
       "id": "jv88",
       "text": "Dans quelle série incarne-t-on le guerrier Kratos ?",
       "seconds": 15,
       "choices": [
-        {"text": "Devil May Cry"},
-        {"text": "God of War", "correct": true},
-        {"text": "Bayonetta"},
-        {"text": "Darksiders"}
-      ]
+        {
+          "text": "Devil May Cry"
+        },
+        {
+          "text": "God of War",
+          "correct": true
+        },
+        {
+          "text": "Bayonetta"
+        },
+        {
+          "text": "Darksiders"
+        }
+      ],
+      "explication": "Kratos, ancien guerrier spartiate, est le héros de God of War, série lancée en 2005 sur PlayStation 2."
     },
     {
       "id": "jv89",
       "text": "Dans quelle série incarne-t-on le chasseur de trésors Nathan Drake ?",
       "seconds": 15,
       "choices": [
-        {"text": "Uncharted", "correct": true},
-        {"text": "Tomb Raider"},
-        {"text": "Assassin's Creed"},
-        {"text": "Far Cry"}
-      ]
+        {
+          "text": "Uncharted",
+          "correct": true
+        },
+        {
+          "text": "Tomb Raider"
+        },
+        {
+          "text": "Assassin's Creed"
+        },
+        {
+          "text": "Far Cry"
+        }
+      ],
+      "explication": "Nathan Drake est le héros d'Uncharted, série du studio Naughty Dog lancée en 2007 sur PlayStation 3."
     },
     {
       "id": "jv90",
       "text": "Dans quelle série incarne-t-on l'archéologue Lara Croft ?",
       "seconds": 15,
       "choices": [
-        {"text": "Uncharted"},
-        {"text": "Indiana Jones"},
-        {"text": "Prince of Persia"},
-        {"text": "Tomb Raider", "correct": true}
-      ]
+        {
+          "text": "Uncharted"
+        },
+        {
+          "text": "Indiana Jones"
+        },
+        {
+          "text": "Prince of Persia"
+        },
+        {
+          "text": "Tomb Raider",
+          "correct": true
+        }
+      ],
+      "explication": "Lara Croft est l'héroïne de Tomb Raider depuis 1996 ; elle est l'une des premières grandes héroïnes du jeu vidéo."
     },
     {
       "id": "jv91",
       "text": "Quel jeu « Zelda » est sorti avec la Nintendo Switch en 2017 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Skyward Sword"},
-        {"text": "Twilight Princess"},
-        {"text": "Breath of the Wild", "correct": true},
-        {"text": "Link's Awakening"}
-      ]
+        {
+          "text": "Skyward Sword"
+        },
+        {
+          "text": "Twilight Princess"
+        },
+        {
+          "text": "Breath of the Wild",
+          "correct": true
+        },
+        {
+          "text": "Link's Awakening"
+        }
+      ],
+      "explication": "Breath of the Wild est sorti en mars 2017 pour la Switch, à son lancement, et sur Wii U."
     },
     {
       "id": "jv92",
       "text": "Quel jeu de Rockstar sorti en 2018 se déroule dans l'Ouest américain ?",
       "seconds": 15,
       "choices": [
-        {"text": "Grand Theft Auto V"},
-        {"text": "Red Dead Redemption 2", "correct": true},
-        {"text": "L.A. Noire"},
-        {"text": "Bully"}
-      ]
+        {
+          "text": "Grand Theft Auto V"
+        },
+        {
+          "text": "Red Dead Redemption 2",
+          "correct": true
+        },
+        {
+          "text": "L.A. Noire"
+        },
+        {
+          "text": "Bully"
+        }
+      ],
+      "explication": "Red Dead Redemption 2, sorti en octobre 2018, se déroule en 1899 dans l'Ouest américain finissant."
     },
     {
       "id": "jv93",
       "text": "Dans quel jeu s'installe-t-on sur une île avec Tom Nook ?",
       "seconds": 15,
       "choices": [
-        {"text": "Animal Crossing", "correct": true},
-        {"text": "Stardew Valley"},
-        {"text": "Les Sims"},
-        {"text": "Harvest Moon"}
-      ]
+        {
+          "text": "Animal Crossing",
+          "correct": true
+        },
+        {
+          "text": "Stardew Valley"
+        },
+        {
+          "text": "Les Sims"
+        },
+        {
+          "text": "Harvest Moon"
+        }
+      ],
+      "explication": "Dans Animal Crossing, Tom Nook est le tanuki qui accueille le joueur sur l'île et lui prête de quoi s'installer."
     },
     {
       "id": "jv94",
       "text": "Comment s'appelle le compagnon à deux queues de Sonic ?",
       "seconds": 15,
       "choices": [
-        {"text": "Knuckles"},
-        {"text": "Shadow"},
-        {"text": "Amy"},
-        {"text": "Tails", "correct": true}
-      ]
+        {
+          "text": "Knuckles"
+        },
+        {
+          "text": "Shadow"
+        },
+        {
+          "text": "Amy"
+        },
+        {
+          "text": "Tails",
+          "correct": true
+        }
+      ],
+      "explication": "Tails (Miles Prower), apparu dans Sonic 2 en 1992, est un renard à deux queues qui peut voler en les faisant tourner."
     },
     {
       "id": "jv95",
       "text": "Comment s'appelle la ville fictive de « GTA V » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Vice City"},
-        {"text": "Liberty City"},
-        {"text": "Los Santos", "correct": true},
-        {"text": "San Fierro"}
-      ]
+        {
+          "text": "Vice City"
+        },
+        {
+          "text": "Liberty City"
+        },
+        {
+          "text": "Los Santos",
+          "correct": true
+        },
+        {
+          "text": "San Fierro"
+        }
+      ],
+      "explication": "Los Santos est la ville de GTA V, inspirée de Los Angeles. Vice City et Liberty City sont d'autres villes de la série."
     },
     {
       "id": "jv96",
       "text": "Quelle série d'Ubisoft met en scène la Confrérie des Assassins ?",
       "seconds": 15,
       "choices": [
-        {"text": "Far Cry"},
-        {"text": "Assassin's Creed", "correct": true},
-        {"text": "Watch Dogs"},
-        {"text": "Prince of Persia"}
-      ]
+        {
+          "text": "Far Cry"
+        },
+        {
+          "text": "Assassin's Creed",
+          "correct": true
+        },
+        {
+          "text": "Watch Dogs"
+        },
+        {
+          "text": "Prince of Persia"
+        }
+      ],
+      "explication": "Assassin's Creed (Ubisoft, 2007) oppose assassins et templiers à travers l'Histoire, via la machine nommée l'Animus."
     },
     {
       "id": "jv97",
       "text": "Quelle console Sega est sortie en 1998 au Japon ?",
       "seconds": 15,
       "choices": [
-        {"text": "La Dreamcast", "correct": true},
-        {"text": "La Saturn"},
-        {"text": "La Mega Drive"},
-        {"text": "La Game Gear"}
-      ]
+        {
+          "text": "La Dreamcast",
+          "correct": true
+        },
+        {
+          "text": "La Saturn"
+        },
+        {
+          "text": "La Mega Drive"
+        },
+        {
+          "text": "La Game Gear"
+        }
+      ],
+      "explication": "La Dreamcast est sortie en novembre 1998 au Japon ; ce fut la dernière console de salon de Sega."
     },
     {
       "id": "jv98",
       "text": "Lesquels sont des personnages de l'univers de Mario ?",
       "seconds": 25,
       "choices": [
-        {"text": "Kirby"},
-        {"text": "Wario", "correct": true},
-        {"text": "Link"},
-        {"text": "Sonic"},
-        {"text": "Toad", "correct": true},
-        {"text": "Peach", "correct": true}
-      ]
+        {
+          "text": "Kirby"
+        },
+        {
+          "text": "Wario",
+          "correct": true
+        },
+        {
+          "text": "Link"
+        },
+        {
+          "text": "Sonic"
+        },
+        {
+          "text": "Toad",
+          "correct": true
+        },
+        {
+          "text": "Peach",
+          "correct": true
+        }
+      ],
+      "explication": "Wario, Toad et Peach appartiennent à l'univers de Mario. Kirby et Link viennent d'autres séries Nintendo, Sonic de Sega."
     },
     {
       "id": "jv99",
       "text": "Lesquels sont des jeux de FromSoftware ?",
       "seconds": 25,
       "choices": [
-        {"text": "Cyberpunk 2077"},
-        {"text": "Skyrim"},
-        {"text": "Sekiro", "correct": true},
-        {"text": "Elden Ring", "correct": true},
-        {"text": "Bloodborne", "correct": true},
-        {"text": "Fallout 4"}
-      ]
+        {
+          "text": "Cyberpunk 2077"
+        },
+        {
+          "text": "Skyrim"
+        },
+        {
+          "text": "Sekiro",
+          "correct": true
+        },
+        {
+          "text": "Elden Ring",
+          "correct": true
+        },
+        {
+          "text": "Bloodborne",
+          "correct": true
+        },
+        {
+          "text": "Fallout 4"
+        }
+      ],
+      "explication": "Sekiro, Elden Ring et Bloodborne sont de FromSoftware. Cyberpunk 2077 est de CD Projekt, Skyrim et Fallout 4 de Bethesda."
     },
     {
       "id": "jv100",
       "text": "Lesquelles sont des consoles de Sony ?",
       "seconds": 25,
       "choices": [
-        {"text": "La Xbox 360"},
-        {"text": "La Wii"},
-        {"text": "La Dreamcast"},
-        {"text": "La PS Vita", "correct": true},
-        {"text": "La PlayStation 2", "correct": true},
-        {"text": "La PSP", "correct": true}
-      ]
+        {
+          "text": "La Xbox 360"
+        },
+        {
+          "text": "La Wii"
+        },
+        {
+          "text": "La Dreamcast"
+        },
+        {
+          "text": "La PS Vita",
+          "correct": true
+        },
+        {
+          "text": "La PlayStation 2",
+          "correct": true
+        },
+        {
+          "text": "La PSP",
+          "correct": true
+        }
+      ],
+      "explication": "La PS Vita, la PS2 et la PSP sont des consoles Sony. La Xbox 360 est de Microsoft, la Wii de Nintendo, la Dreamcast de Sega."
     },
     {
       "id": "jv101",
       "text": "Lesquels sont des jeux d'Ubisoft ?",
       "seconds": 25,
       "choices": [
-        {"text": "Halo"},
-        {"text": "God of War"},
-        {"text": "Doom"},
-        {"text": "Rayman", "correct": true},
-        {"text": "Assassin's Creed", "correct": true},
-        {"text": "Far Cry", "correct": true}
-      ]
+        {
+          "text": "Halo"
+        },
+        {
+          "text": "God of War"
+        },
+        {
+          "text": "Doom"
+        },
+        {
+          "text": "Rayman",
+          "correct": true
+        },
+        {
+          "text": "Assassin's Creed",
+          "correct": true
+        },
+        {
+          "text": "Far Cry",
+          "correct": true
+        }
+      ],
+      "explication": "Rayman, Assassin's Creed et Far Cry sont des licences Ubisoft. Halo est de Microsoft, God of War de Sony, Doom d'id Software."
     },
     {
       "id": "jv102",
       "text": "Lesquels sont des jeux de plateformes ?",
       "seconds": 25,
       "choices": [
-        {"text": "Tetris"},
-        {"text": "Super Mario Bros.", "correct": true},
-        {"text": "FIFA"},
-        {"text": "Rayman", "correct": true},
-        {"text": "Call of Duty"},
-        {"text": "Crash Bandicoot", "correct": true}
-      ]
+        {
+          "text": "Tetris"
+        },
+        {
+          "text": "Super Mario Bros.",
+          "correct": true
+        },
+        {
+          "text": "FIFA"
+        },
+        {
+          "text": "Rayman",
+          "correct": true
+        },
+        {
+          "text": "Call of Duty"
+        },
+        {
+          "text": "Crash Bandicoot",
+          "correct": true
+        }
+      ],
+      "explication": "Mario, Rayman et Crash Bandicoot reposent sur le saut entre plateformes. Tetris est un puzzle, FIFA du sport, Call of Duty un FPS."
     },
     {
       "id": "jv103",
       "text": "Lesquels sont des jeux de stratégie ?",
       "seconds": 25,
       "choices": [
-        {"text": "Age of Empires", "correct": true},
-        {"text": "Tetris"},
-        {"text": "StarCraft", "correct": true},
-        {"text": "Civilization", "correct": true},
-        {"text": "FIFA"},
-        {"text": "Pong"}
-      ]
+        {
+          "text": "Age of Empires",
+          "correct": true
+        },
+        {
+          "text": "Tetris"
+        },
+        {
+          "text": "StarCraft",
+          "correct": true
+        },
+        {
+          "text": "Civilization",
+          "correct": true
+        },
+        {
+          "text": "FIFA"
+        },
+        {
+          "text": "Pong"
+        }
+      ],
+      "explication": "Age of Empires, StarCraft et Civilization demandent de gérer ressources et armées. Tetris est un puzzle, FIFA du sport, Pong de l'arcade."
     },
     {
       "id": "jv104",
       "text": "Lesquels sont des jeux de la série « Zelda » ?",
       "seconds": 25,
       "choices": [
-        {"text": "Twilight Princess", "correct": true},
-        {"text": "Star Fox"},
-        {"text": "Majora's Mask", "correct": true},
-        {"text": "Ocarina of Time", "correct": true},
-        {"text": "Metroid Prime"},
-        {"text": "Kirby"}
-      ]
+        {
+          "text": "Twilight Princess",
+          "correct": true
+        },
+        {
+          "text": "Star Fox"
+        },
+        {
+          "text": "Majora's Mask",
+          "correct": true
+        },
+        {
+          "text": "Ocarina of Time",
+          "correct": true
+        },
+        {
+          "text": "Metroid Prime"
+        },
+        {
+          "text": "Kirby"
+        }
+      ],
+      "explication": "Ocarina of Time, Majora's Mask et Twilight Princess sont des Zelda. Star Fox, Metroid Prime et Kirby sont d'autres séries Nintendo."
+    },
+    {
+      "id": "jv105",
+      "text": "Quel ingénieur soviétique a créé Tetris en 1984 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Alexey Pajitnov",
+          "correct": true
+        },
+        {
+          "text": "Hideo Kojima"
+        },
+        {
+          "text": "Shigeru Miyamoto"
+        },
+        {
+          "text": "Will Wright"
+        }
+      ],
+      "explication": "Alexey Pajitnov, ingénieur à l'Académie des sciences de Moscou, a créé Tetris en 1984 ; Nintendo l'a ensuite popularisé avec la Game Boy."
+    },
+    {
+      "id": "jv106",
+      "text": "Comment s'appelle le royaume où se déroule la série Zelda ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Hyrule",
+          "correct": true
+        },
+        {
+          "text": "Le Royaume Champignon"
+        },
+        {
+          "text": "Narnia"
+        },
+        {
+          "text": "Gondor"
+        }
+      ],
+      "explication": "Hyrule est le royaume de la série The Legend of Zelda. Le Royaume Champignon est celui de Mario ; Gondor et Narnia viennent de romans."
+    },
+    {
+      "id": "jv107",
+      "text": "Dans quel monde se déroule World of Warcraft ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Azeroth",
+          "correct": true
+        },
+        {
+          "text": "Tamriel"
+        },
+        {
+          "text": "Teyvat"
+        },
+        {
+          "text": "Tyria"
+        }
+      ],
+      "explication": "Azeroth est le monde de la saga Warcraft de Blizzard. Tamriel est celui d'Elder Scrolls, Teyvat celui de Genshin Impact, Tyria celui de Guild Wars 2."
+    },
+    {
+      "id": "jv108",
+      "text": "Quel est le nom de famille de Gordon, héros de Half-Life ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Drake"
+        },
+        {
+          "text": "Freeman",
+          "correct": true
+        },
+        {
+          "text": "Croft"
+        },
+        {
+          "text": "Fisher"
+        }
+      ],
+      "explication": "Gordon Freeman, physicien de Black Mesa, est le héros muet de Half-Life. Croft, Drake et Fisher sont les héros de Tomb Raider, Uncharted et Splinter Cell."
+    },
+    {
+      "id": "jv109",
+      "text": "Quel créateur japonais est à l'origine de Metal Gear Solid ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Hideo Kojima",
+          "correct": true
+        },
+        {
+          "text": "Shigeru Miyamoto"
+        },
+        {
+          "text": "Hidetaka Miyazaki"
+        },
+        {
+          "text": "Yuji Naka"
+        }
+      ],
+      "explication": "Hideo Kojima a créé Metal Gear en 1987 puis Metal Gear Solid en 1998, qui a fait de l'infiltration un genre majeur du jeu vidéo."
+    },
+    {
+      "id": "jv110",
+      "text": "Quelle série de Konami met en scène Simon Belmont, chasseur de vampires ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Silent Hill"
+        },
+        {
+          "text": "Contra"
+        },
+        {
+          "text": "Castlevania",
+          "correct": true
+        },
+        {
+          "text": "Gradius"
+        }
+      ],
+      "explication": "Castlevania, lancée par Konami en 1986, suit la famille Belmont qui affronte Dracula dans son château. Contra et Gradius sont d'autres séries Konami."
+    },
+    {
+      "id": "jv111",
+      "text": "Quelle entreprise a créé la série Final Fantasy ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Konami"
+        },
+        {
+          "text": "Square (Square Enix)",
+          "correct": true
+        },
+        {
+          "text": "Capcom"
+        }
+      ],
+      "explication": "Square (devenue Square Enix en 2003) a lancé Final Fantasy en 1987, alors qu'elle était en difficulté : d'où le titre « Final »."
+    },
+    {
+      "id": "jv112",
+      "text": "Sonic est un hérisson bleu.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Sonic the Hedgehog, créé par Yuji Naka, Naoto Ohshima et Hirokazu Yasuhara chez Sega en 1991, est bien un hérisson bleu ultra-rapide."
+    },
+    {
+      "id": "jv113",
+      "text": "La Nintendo 64 utilisait des CD-ROM.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "La Nintendo 64 (1996) gardait des cartouches, plus rapides à charger mais moins spacieuses et plus chères que les CD de la PlayStation."
+    },
+    {
+      "id": "jv114",
+      "text": "En quelle année la Xbox 360 est-elle sortie ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "2003"
+        },
+        {
+          "text": "2009"
+        },
+        {
+          "text": "2007"
+        },
+        {
+          "text": "2005",
+          "correct": true
+        }
+      ],
+      "explication": "La Xbox 360 est sortie en novembre 2005 aux États-Unis, un an avant la PlayStation 3 et la Wii (fin 2006)."
+    },
+    {
+      "id": "jv115",
+      "text": "Quelle console de Nintendo a succédé à la NES ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La Wii"
+        },
+        {
+          "text": "La GameCube"
+        },
+        {
+          "text": "La Game Boy"
+        },
+        {
+          "text": "La Super Nintendo",
+          "correct": true
+        }
+      ],
+      "explication": "La Super Nintendo (Super Famicom au Japon, 1990) a succédé à la NES avec un processeur 16 bits. La Nintendo 64 est venue ensuite, en 1996."
+    },
+    {
+      "id": "jv116",
+      "text": "Quelle console 16 bits de Sega rivalisait avec la Super Nintendo ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La Saturn"
+        },
+        {
+          "text": "La Game Gear"
+        },
+        {
+          "text": "La Mega Drive",
+          "correct": true
+        },
+        {
+          "text": "La Dreamcast"
+        }
+      ],
+      "explication": "La Mega Drive (Genesis aux États-Unis), sortie en 1988, a lancé la rivalité Sega–Nintendo des années 90, avec Sonic face à Mario."
+    },
+    {
+      "id": "jv117",
+      "text": "Quel jeu de cartes numérique de Blizzard se déroule dans l'univers de Warcraft ?",
+      "seconds": 17,
+      "choices": [
+        {
+          "text": "Hearthstone",
+          "correct": true
+        },
+        {
+          "text": "Legends of Runeterra"
+        },
+        {
+          "text": "Marvel Snap"
+        },
+        {
+          "text": "Gwent"
+        }
+      ],
+      "explication": "Hearthstone (Blizzard, 2014) est un jeu de cartes numérique de l'univers Warcraft. Gwent vient de CD Projekt, Runeterra de Riot, Marvel Snap de Second Dinner."
+    },
+    {
+      "id": "jv118",
+      "text": "Quel jeu demande de démasquer les imposteurs parmi l'équipage d'un vaisseau ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Fall Guys"
+        },
+        {
+          "text": "Overcooked"
+        },
+        {
+          "text": "Among Us",
+          "correct": true
+        },
+        {
+          "text": "Rocket League"
+        }
+      ],
+      "explication": "Among Us (Innersloth, 2018) est devenu un phénomène en 2020 : l'équipage doit démasquer les imposteurs qui sabotent le vaisseau."
+    },
+    {
+      "id": "jv119",
+      "text": "Quel sport pratique-t-on avec des voitures dans Rocket League ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Le basket-ball"
+        },
+        {
+          "text": "Le football",
+          "correct": true
+        },
+        {
+          "text": "Le hockey"
+        },
+        {
+          "text": "Le rugby"
+        }
+      ],
+      "explication": "Rocket League (Psyonix, 2015) mêle voitures et football : on pousse un grand ballon dans le but adverse en s'aidant de boosts et de sauts."
+    },
+    {
+      "id": "jv120",
+      "text": "Dans Angry Birds, qu'envoie-t-on avec une fronde pour détruire les constructions ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Des cochons"
+        },
+        {
+          "text": "Des pierres"
+        },
+        {
+          "text": "Des oiseaux",
+          "correct": true
+        },
+        {
+          "text": "Des bombes"
+        }
+      ],
+      "explication": "Angry Birds, du studio finlandais Rovio (2009), consiste à lancer des oiseaux à la fronde sur les cochons qui ont volé leurs œufs."
+    },
+    {
+      "id": "jv121",
+      "text": "Quel studio, fondé par Will Wright, a créé SimCity puis Les Sims ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Rare"
+        },
+        {
+          "text": "Maxis",
+          "correct": true
+        },
+        {
+          "text": "Westwood"
+        },
+        {
+          "text": "Bungie"
+        }
+      ],
+      "explication": "Maxis a sorti SimCity en 1989 puis Les Sims en 2000, dont le jeu est devenu l'un des plus vendus sur PC."
+    },
+    {
+      "id": "jv122",
+      "text": "Quel concepteur est le créateur de la série Civilization ?",
+      "seconds": 17,
+      "choices": [
+        {
+          "text": "John Carmack"
+        },
+        {
+          "text": "Sid Meier",
+          "correct": true
+        },
+        {
+          "text": "Will Wright"
+        },
+        {
+          "text": "Peter Molyneux"
+        }
+      ],
+      "explication": "Sid Meier a créé Civilization en 1991 ; son nom figure d'ailleurs dans le titre de plusieurs jeux de la série."
+    },
+    {
+      "id": "jv123",
+      "text": "Quel animal est Donkey Kong ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Un gorille",
+          "correct": true
+        },
+        {
+          "text": "Un éléphant"
+        },
+        {
+          "text": "Un ours"
+        }
+      ],
+      "explication": "Donkey Kong est un gorille, apparu en 1981 comme adversaire de Mario ; « Donkey » (âne) est censé évoquer son côté têtu."
+    },
+    {
+      "id": "jv124",
+      "text": "De quelle couleur est Kirby ?",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Bleu"
+        },
+        {
+          "text": "Jaune"
+        },
+        {
+          "text": "Rose",
+          "correct": true
+        }
+      ],
+      "explication": "Kirby, boule rose créée par Masahiro Sakurai pour Kirby's Dream Land (1992), aspire ses ennemis pour copier leurs pouvoirs."
+    },
+    {
+      "id": "jv125",
+      "text": "Quelle série de Nintendo fait s'affronter Mario, Link et Pikachu ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Mario Party"
+        },
+        {
+          "text": "Super Smash Bros.",
+          "correct": true
+        },
+        {
+          "text": "ARMS"
+        },
+        {
+          "text": "Splatoon"
+        }
+      ],
+      "explication": "Super Smash Bros., lancé en 1999 sur Nintendo 64 par Masahiro Sakurai, réunit des personnages de nombreuses licences dans un jeu de combat."
+    },
+    {
+      "id": "jv126",
+      "text": "Dans Splatoon, avec quoi recouvre-t-on le terrain pour gagner ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Du sable"
+        },
+        {
+          "text": "De l'encre",
+          "correct": true
+        },
+        {
+          "text": "De la neige"
+        }
+      ],
+      "explication": "Dans Splatoon (Nintendo, 2015), l'équipe qui recouvre la plus grande surface du terrain avec son encre remporte la partie."
+    },
+    {
+      "id": "jv127",
+      "text": "Comment s'appelle le fantôme rouge de Pac-Man ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Inky"
+        },
+        {
+          "text": "Pinky"
+        },
+        {
+          "text": "Clyde"
+        },
+        {
+          "text": "Blinky",
+          "correct": true
+        }
+      ],
+      "explication": "Blinky est le fantôme rouge, le plus agressif. Pinky est rose, Inky bleu clair et Clyde orange."
+    },
+    {
+      "id": "jv128",
+      "text": "Quel jeu d'arcade japonais de 1978 oppose un canon à des envahisseurs ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Asteroids"
+        },
+        {
+          "text": "Space Invaders",
+          "correct": true
+        },
+        {
+          "text": "Galaga"
+        },
+        {
+          "text": "Pac-Man"
+        }
+      ],
+      "explication": "Space Invaders (Taito, 1978), de Tomohiro Nishikado, a popularisé le shoot'em up. Galaga est de Namco (1981) et Asteroids d'Atari (1979)."
+    },
+    {
+      "id": "jv129",
+      "text": "Quelle série de combat est célèbre pour ses « Fatalities » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Soulcalibur"
+        },
+        {
+          "text": "Tekken"
+        },
+        {
+          "text": "Mortal Kombat",
+          "correct": true
+        },
+        {
+          "text": "Street Fighter"
+        }
+      ],
+      "explication": "Mortal Kombat (Midway, 1992) est célèbre pour ses Fatalities, des finitions ultra-violentes qui ont suscité des polémiques aux États-Unis."
+    },
+    {
+      "id": "jv130",
+      "text": "Quel éditeur publie la série Call of Duty depuis 2003 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Take-Two"
+        },
+        {
+          "text": "Electronic Arts"
+        },
+        {
+          "text": "Ubisoft"
+        },
+        {
+          "text": "Activision",
+          "correct": true
+        }
+      ],
+      "explication": "Activision publie Call of Duty depuis 2003 ; Microsoft a racheté l'éditeur en 2023."
+    },
+    {
+      "id": "jv131",
+      "text": "Quelle entreprise a racheté Mojang, le studio de Minecraft, en 2014 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Nintendo"
+        },
+        {
+          "text": "Sony"
+        },
+        {
+          "text": "Microsoft",
+          "correct": true
+        },
+        {
+          "text": "Google"
+        }
+      ],
+      "explication": "Microsoft a racheté Mojang et Minecraft pour 2,5 milliards de dollars en 2014. Minecraft est depuis le jeu le plus vendu de l'histoire."
+    },
+    {
+      "id": "jv132",
+      "text": "En quelle année Cyberpunk 2077 est-il sorti ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "2020",
+          "correct": true
+        },
+        {
+          "text": "2018"
+        },
+        {
+          "text": "2016"
+        },
+        {
+          "text": "2022"
+        }
+      ],
+      "explication": "Cyberpunk 2077 (CD Projekt RED) est sorti en décembre 2020 après plusieurs reports ; des mises à jour ont corrigé son lancement difficile."
+    },
+    {
+      "id": "jv133",
+      "text": "Elden Ring est sorti en 2022.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Elden Ring (FromSoftware) est sorti en février 2022 ; la mythologie de son monde a été écrite avec George R. R. Martin, auteur de Game of Thrones."
+    },
+    {
+      "id": "jv134",
+      "text": "Qui a développé presque seul Stardew Valley, sorti en 2016 ?",
+      "seconds": 17,
+      "choices": [
+        {
+          "text": "Eric Barone",
+          "correct": true
+        },
+        {
+          "text": "Markus Persson"
+        },
+        {
+          "text": "Jonathan Blow"
+        },
+        {
+          "text": "Toby Fox"
+        }
+      ],
+      "explication": "Eric Barone (ConcernedApe) a programmé, dessiné et composé Stardew Valley pendant plus de quatre ans. Toby Fox a fait Undertale, Persson Minecraft."
+    },
+    {
+      "id": "jv135",
+      "text": "Dans Undertale, on peut finir le jeu sans tuer aucun monstre.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Undertale (Toby Fox, 2015) propose une voie « pacifiste » : on évite les combats en parlant ou en épargnant les monstres, ce qui change la fin."
+    },
+    {
+      "id": "jv136",
+      "text": "Dans Portal, quel slogan griffonné sur les murs affirme que … est un mensonge ?",
+      "seconds": 17,
+      "choices": [
+        {
+          "text": "La liberté"
+        },
+        {
+          "text": "Le gâteau",
+          "correct": true
+        },
+        {
+          "text": "Une médaille"
+        },
+        {
+          "text": "La victoire"
+        }
+      ],
+      "explication": "Dans Portal (Valve, 2007), « Le gâteau est un mensonge » est écrit sur les murs : GLaDOS promet du gâteau en récompense des tests, mais c'est un leurre."
+    },
+    {
+      "id": "jv137",
+      "text": "Quel studio chinois a créé Genshin Impact ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "NetEase"
+        },
+        {
+          "text": "miHoYo",
+          "correct": true
+        },
+        {
+          "text": "Tencent"
+        },
+        {
+          "text": "Nexon"
+        }
+      ],
+      "explication": "Genshin Impact, sorti en 2020, a été créé par miHoYo (aujourd'hui HoYoverse), studio basé à Shanghai."
+    },
+    {
+      "id": "jv138",
+      "text": "Combien de joueurs par équipe dans une partie classique de League of Legends ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "6 joueurs"
+        },
+        {
+          "text": "11 joueurs"
+        },
+        {
+          "text": "3 joueurs"
+        },
+        {
+          "text": "5 joueurs",
+          "correct": true
+        }
+      ],
+      "explication": "Le mode classique se joue en 5 contre 5 sur la Faille de l'invocateur, avec cinq rôles : haut, jungle, milieu, bas et soutien."
+    },
+    {
+      "id": "jv139",
+      "text": "Quelle plateforme, rachetée par Amazon en 2014, est dédiée aux directs de jeux ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Twitch",
+          "correct": true
+        },
+        {
+          "text": "Pinterest"
+        },
+        {
+          "text": "Netflix"
+        },
+        {
+          "text": "Spotify"
+        }
+      ],
+      "explication": "Twitch, issue de Justin.tv en 2011, a été rachetée par Amazon en 2014 pour près d'un milliard de dollars."
+    },
+    {
+      "id": "jv140",
+      "text": "Que mesure le nombre d'images par seconde (« fps ») ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le volume sonore"
+        },
+        {
+          "text": "La fluidité de l'affichage",
+          "correct": true
+        },
+        {
+          "text": "La capacité du disque"
+        },
+        {
+          "text": "Le débit internet"
+        }
+      ],
+      "explication": "Les fps (frames per second) comptent les images affichées chaque seconde : plus le nombre est élevé (60, 120…), plus l'animation est fluide."
+    },
+    {
+      "id": "jv141",
+      "text": "Quel composant d'un PC gère surtout le calcul de l'affichage 3D ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Le disque dur"
+        },
+        {
+          "text": "La carte graphique",
+          "correct": true
+        },
+        {
+          "text": "L'alimentation"
+        }
+      ],
+      "explication": "La carte graphique (GPU) calcule en parallèle des millions de pixels et de polygones. Le disque dur stocke les données, l'alimentation fournit le courant."
+    },
+    {
+      "id": "jv142",
+      "text": "En quelle année la PlayStation 5 est-elle sortie ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "2022"
+        },
+        {
+          "text": "2018"
+        },
+        {
+          "text": "2020",
+          "correct": true
+        },
+        {
+          "text": "2019"
+        }
+      ],
+      "explication": "La PS5 est sortie en novembre 2020, sept ans après la PS4 (2013) et à quelques jours de la Xbox Series X."
+    },
+    {
+      "id": "jv143",
+      "text": "Quelle console de salon Nintendo a directement précédé la Switch ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La GameCube"
+        },
+        {
+          "text": "La Wii U",
+          "correct": true
+        },
+        {
+          "text": "La Nintendo 64"
+        },
+        {
+          "text": "La Wii"
+        }
+      ],
+      "explication": "La Wii U (2012), avec sa manette à écran tactile, a précédé la Switch (2017). Décevante commercialement, elle a poussé Nintendo à repenser sa stratégie."
+    },
+    {
+      "id": "jv144",
+      "text": "Comment s'appelle la console de salon cubique de Nintendo, sortie en 2001 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La Dreamcast"
+        },
+        {
+          "text": "La Wii"
+        },
+        {
+          "text": "La Switch"
+        },
+        {
+          "text": "La GameCube",
+          "correct": true
+        }
+      ],
+      "explication": "La GameCube (2001) tire son nom de sa forme de cube ; elle utilise de petits disques optiques de 8 cm."
+    },
+    {
+      "id": "jv145",
+      "text": "Quelle entreprise a créé la console Neo Geo, très chère mais fidèle à l'arcade ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "SNK",
+          "correct": true
+        },
+        {
+          "text": "NEC"
+        },
+        {
+          "text": "Atari"
+        },
+        {
+          "text": "Sega"
+        }
+      ],
+      "explication": "SNK a lancé la Neo Geo en 1990 : elle reprenait le matériel de ses bornes d'arcade (Metal Slug, The King of Fighters) pour un prix très élevé."
+    },
+    {
+      "id": "jv146",
+      "text": "La PlayStation 2 peut lire des DVD vidéo.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "La PlayStation 2 (2000) lisait aussi les DVD vidéo, ce qui a aidé son succès ; elle s'est vendue à plus de 150 millions d'exemplaires."
+    },
+    {
+      "id": "jv147",
+      "text": "Dans The Last of Us, quel champignon transforme les humains en infectés ?",
+      "seconds": 17,
+      "choices": [
+        {
+          "text": "L'amanite"
+        },
+        {
+          "text": "La truffe"
+        },
+        {
+          "text": "Le pénicillium"
+        },
+        {
+          "text": "Le Cordyceps",
+          "correct": true
+        }
+      ],
+      "explication": "Le Cordyceps, champignon réel qui parasite des insectes, sert de base à l'infection de The Last of Us (Naughty Dog, 2013)."
+    },
+    {
+      "id": "jv148",
+      "text": "En quelle année Pokémon Rouge et Vert sont-ils sortis au Japon ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "1999"
+        },
+        {
+          "text": "2001"
+        },
+        {
+          "text": "1996",
+          "correct": true
+        },
+        {
+          "text": "1992"
+        }
+      ],
+      "explication": "Pokémon Rouge et Vert sortent en février 1996 sur Game Boy, créés par Satoshi Tajiri ; ils arrivent en Europe en 1999 sous les noms Rouge et Bleu."
+    },
+    {
+      "id": "jv149",
+      "text": "Lesquels sont des Pokémon de départ de la 1re génération ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Évoli"
+        },
+        {
+          "text": "Rondoudou"
+        },
+        {
+          "text": "Ronflex"
+        },
+        {
+          "text": "Bulbizarre",
+          "correct": true
+        },
+        {
+          "text": "Salamèche",
+          "correct": true
+        },
+        {
+          "text": "Carapuce",
+          "correct": true
+        }
+      ],
+      "explication": "Bulbizarre, Salamèche et Carapuce sont les trois Pokémon de départ de Rouge et Bleu (1996). Rondoudou, Évoli et Ronflex s'obtiennent ensuite."
+    },
+    {
+      "id": "jv150",
+      "text": "Lesquelles sont des dimensions de Minecraft ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Teyvat"
+        },
+        {
+          "text": "L'End",
+          "correct": true
+        },
+        {
+          "text": "L'Overworld",
+          "correct": true
+        },
+        {
+          "text": "Le Nether",
+          "correct": true
+        },
+        {
+          "text": "Azeroth"
+        },
+        {
+          "text": "Hyrule"
+        }
+      ],
+      "explication": "Minecraft compte trois dimensions : l'Overworld (surface), le Nether et l'End, où vit l'Ender Dragon. Hyrule, Azeroth et Teyvat viennent d'autres jeux."
+    },
+    {
+      "id": "jv151",
+      "text": "Lesquels sont des camps de Counter-Strike ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Pirates"
+        },
+        {
+          "text": "Terroristes",
+          "correct": true
+        },
+        {
+          "text": "Antiterroristes",
+          "correct": true
+        },
+        {
+          "text": "Samouraïs"
+        }
+      ],
+      "explication": "Counter-Strike (Valve, né d'un mod de Half-Life) oppose des terroristes, qui posent une bombe, à des antiterroristes, qui doivent l'empêcher."
+    },
+    {
+      "id": "jv152",
+      "text": "Lesquels sont des jeux de Rockstar Games ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Far Cry"
+        },
+        {
+          "text": "Watch Dogs"
+        },
+        {
+          "text": "Grand Theft Auto IV",
+          "correct": true
+        },
+        {
+          "text": "Red Dead Redemption",
+          "correct": true
+        },
+        {
+          "text": "Bully",
+          "correct": true
+        },
+        {
+          "text": "Fallout 3"
+        }
+      ],
+      "explication": "Rockstar a créé Red Dead Redemption, Bully (2006) et GTA IV. Far Cry et Watch Dogs sont d'Ubisoft, Fallout 3 de Bethesda."
+    },
+    {
+      "id": "jv153",
+      "text": "Lesquels sont des jeux de Blizzard ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Diablo",
+          "correct": true
+        },
+        {
+          "text": "Apex Legends"
+        },
+        {
+          "text": "Minecraft"
+        },
+        {
+          "text": "StarCraft",
+          "correct": true
+        },
+        {
+          "text": "Halo"
+        },
+        {
+          "text": "Overwatch",
+          "correct": true
+        }
+      ],
+      "explication": "Diablo, Overwatch et StarCraft sont des jeux Blizzard. Halo vient de Bungie, Minecraft de Mojang et Apex Legends de Respawn Entertainment."
+    },
+    {
+      "id": "jv154",
+      "text": "Lesquels se jouent en vue à la 3e personne ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Tomb Raider",
+          "correct": true
+        },
+        {
+          "text": "Gears of War",
+          "correct": true
+        },
+        {
+          "text": "Halo"
+        },
+        {
+          "text": "Uncharted",
+          "correct": true
+        },
+        {
+          "text": "Counter-Strike"
+        },
+        {
+          "text": "Doom"
+        }
+      ],
+      "explication": "Dans Uncharted, Gears of War et Tomb Raider, on voit le personnage de dos. Doom, Halo et Counter-Strike se jouent en vue subjective."
+    },
+    {
+      "id": "jv155",
+      "text": "Lesquelles sont des séries d'horreur ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Mario Kart"
+        },
+        {
+          "text": "Animal Crossing"
+        },
+        {
+          "text": "Dead Space",
+          "correct": true
+        },
+        {
+          "text": "Resident Evil",
+          "correct": true
+        },
+        {
+          "text": "FIFA"
+        },
+        {
+          "text": "Silent Hill",
+          "correct": true
+        }
+      ],
+      "explication": "Resident Evil (1996), Silent Hill (1999) et Dead Space (2008) sont des séries d'horreur. Animal Crossing, Mario Kart et FIFA sont familiaux ou sportifs."
+    },
+    {
+      "id": "jv156",
+      "text": "Lesquels sont des jeux « bac à sable » ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Minecraft",
+          "correct": true
+        },
+        {
+          "text": "Street Fighter"
+        },
+        {
+          "text": "Garry's Mod",
+          "correct": true
+        },
+        {
+          "text": "Terraria",
+          "correct": true
+        },
+        {
+          "text": "Tetris"
+        },
+        {
+          "text": "FIFA"
+        }
+      ],
+      "explication": "Minecraft, Terraria et Garry's Mod laissent le joueur construire et inventer ses objectifs librement. Tetris, FIFA et Street Fighter ont des règles fixes."
+    },
+    {
+      "id": "jv157",
+      "text": "Lesquels sont des moteurs de jeu ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Unity",
+          "correct": true
+        },
+        {
+          "text": "Steam"
+        },
+        {
+          "text": "Discord"
+        },
+        {
+          "text": "Unreal Engine",
+          "correct": true
+        },
+        {
+          "text": "Twitch"
+        },
+        {
+          "text": "Godot",
+          "correct": true
+        }
+      ],
+      "explication": "Unity, Unreal Engine et Godot sont des moteurs de jeu qui servent à les fabriquer. Steam vend des jeux, Twitch diffuse des directs, Discord sert à discuter."
+    },
+    {
+      "id": "jv158",
+      "text": "Lesquels sont des personnages de Final Fantasy VII ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Sephiroth",
+          "correct": true
+        },
+        {
+          "text": "Kratos"
+        },
+        {
+          "text": "Cloud",
+          "correct": true
+        },
+        {
+          "text": "Master Chief"
+        },
+        {
+          "text": "Link"
+        },
+        {
+          "text": "Tifa",
+          "correct": true
+        }
+      ],
+      "explication": "Cloud, Tifa et Sephiroth sont des personnages de Final Fantasy VII (1997). Link, Kratos et le Master Chief viennent de Zelda, God of War et Halo."
+    },
+    {
+      "id": "jv159",
+      "text": "Lesquels sont des jeux de Capcom ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Street Fighter",
+          "correct": true
+        },
+        {
+          "text": "Resident Evil",
+          "correct": true
+        },
+        {
+          "text": "Monster Hunter",
+          "correct": true
+        },
+        {
+          "text": "Final Fantasy"
+        },
+        {
+          "text": "Zelda"
+        },
+        {
+          "text": "Metal Gear"
+        }
+      ],
+      "explication": "Resident Evil, Monster Hunter et Street Fighter sont des séries de Capcom. Final Fantasy est de Square Enix, Metal Gear de Konami, Zelda de Nintendo."
+    },
+    {
+      "id": "jv160",
+      "text": "Lesquels sont des jeux de Naughty Dog ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Jak and Daxter",
+          "correct": true
+        },
+        {
+          "text": "Forza"
+        },
+        {
+          "text": "The Last of Us",
+          "correct": true
+        },
+        {
+          "text": "Uncharted",
+          "correct": true
+        },
+        {
+          "text": "Halo"
+        },
+        {
+          "text": "Gears of War"
+        }
+      ],
+      "explication": "Naughty Dog a créé Uncharted, The Last of Us et Jak and Daxter. Halo vient de Bungie, Gears of War d'Epic Games, Forza de Turn 10."
+    },
+    {
+      "id": "jv161",
+      "text": "Lesquelles sont des boutiques de jeux PC ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Steam",
+          "correct": true
+        },
+        {
+          "text": "Dailymotion"
+        },
+        {
+          "text": "Spotify"
+        },
+        {
+          "text": "Epic Games Store",
+          "correct": true
+        },
+        {
+          "text": "GOG",
+          "correct": true
+        },
+        {
+          "text": "Pinterest"
+        }
+      ],
+      "explication": "Steam (Valve), l'Epic Games Store et GOG vendent des jeux PC. Spotify, Pinterest et Dailymotion ne sont pas des boutiques de jeux."
+    },
+    {
+      "id": "jv162",
+      "text": "Lesquels sont sortis sur Game Boy ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Portal"
+        },
+        {
+          "text": "Tetris",
+          "correct": true
+        },
+        {
+          "text": "Pokémon Rouge",
+          "correct": true
+        },
+        {
+          "text": "Super Mario Land",
+          "correct": true
+        },
+        {
+          "text": "Halo"
+        },
+        {
+          "text": "Skyrim"
+        }
+      ],
+      "explication": "Pokémon Rouge, Tetris et Super Mario Land ont marqué la Game Boy. Halo, Portal et Skyrim sont bien plus récents et n'y sont jamais sortis."
+    },
+    {
+      "id": "jv163",
+      "text": "Lesquelles sont des entreprises japonaises ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Capcom",
+          "correct": true
+        },
+        {
+          "text": "Epic Games"
+        },
+        {
+          "text": "Valve"
+        },
+        {
+          "text": "Bandai Namco",
+          "correct": true
+        },
+        {
+          "text": "Riot Games"
+        },
+        {
+          "text": "Konami",
+          "correct": true
+        }
+      ],
+      "explication": "Capcom (Osaka), Konami et Bandai Namco (Tokyo) sont japonaises. Epic Games, Valve et Riot Games sont américaines."
+    },
+    {
+      "id": "jv164",
+      "text": "Lesquels sont des méchants de jeux Nintendo ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "King K. Rool",
+          "correct": true
+        },
+        {
+          "text": "Ganondorf",
+          "correct": true
+        },
+        {
+          "text": "Bowser",
+          "correct": true
+        },
+        {
+          "text": "Kirby"
+        },
+        {
+          "text": "Mario"
+        },
+        {
+          "text": "Link"
+        }
+      ],
+      "explication": "Bowser (Mario), Ganondorf (Zelda) et King K. Rool (Donkey Kong) sont les grands méchants. Mario, Link et Kirby sont les héros."
     }
   ]
 }

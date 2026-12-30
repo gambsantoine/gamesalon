@@ -50,6 +50,14 @@ export const THEME_META: { id: string; name: string; emoji: string; hue: number;
     "count": 64
   },
   {
+    "id": "bigflo-oli",
+    "name": "Bigflo & Oli",
+    "emoji": "🎤",
+    "hue": 28,
+    "category": "Musique",
+    "count": 40
+  },
+  {
     "id": "dessins-animes",
     "name": "Dessins animés",
     "emoji": "🐭",

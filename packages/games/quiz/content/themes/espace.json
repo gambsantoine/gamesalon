@@ -10,21 +10,39 @@
       "text": "Que sont les étoiles filantes ?",
       "seconds": 12,
       "choices": [
-        {"text": "Des débris qui brûlent", "correct": true},
-        {"text": "Des étoiles qui tombent"},
-        {"text": "Des satellites en panne"}
-      ]
+        {
+          "text": "Des débris qui brûlent",
+          "correct": true
+        },
+        {
+          "text": "Des étoiles qui tombent"
+        },
+        {
+          "text": "Des satellites en panne"
+        }
+      ],
+      "explication": "Ce sont de petits débris (météoroïdes) qui s'enflamment en traversant l'atmosphère à grande vitesse ; ce ne sont pas des étoiles."
     },
     {
       "id": "es02",
       "text": "Où se trouve la principale ceinture d'astéroïdes ?",
       "seconds": 15,
       "choices": [
-        {"text": "Entre Mars et Jupiter", "correct": true},
-        {"text": "Entre Vénus et la Terre"},
-        {"text": "Au-delà de Neptune"},
-        {"text": "Entre la Terre et Mars"}
-      ]
+        {
+          "text": "Entre Mars et Jupiter",
+          "correct": true
+        },
+        {
+          "text": "Entre Vénus et la Terre"
+        },
+        {
+          "text": "Au-delà de Neptune"
+        },
+        {
+          "text": "Entre la Terre et Mars"
+        }
+      ],
+      "explication": "La ceinture principale d'astéroïdes occupe l'orbite entre Mars et Jupiter, où la gravité de Jupiter a empêché la formation d'une planète."
     },
     {
       "id": "es03",
@@ -32,117 +50,222 @@
       "image": "/quiz/espace/es03.png",
       "seconds": 25,
       "choices": [
-        {"text": "Mars"},
-        {"text": "Jupiter", "correct": true},
-        {"text": "Saturne"},
-        {"text": "Neptune"}
-      ]
+        {
+          "text": "Mars"
+        },
+        {
+          "text": "Jupiter",
+          "correct": true
+        },
+        {
+          "text": "Saturne"
+        },
+        {
+          "text": "Neptune"
+        }
+      ],
+      "explication": "Les bandes de nuages parallèles et la Grande Tache rouge identifient Jupiter, la plus grosse planète du système solaire."
     },
     {
       "id": "es04",
       "text": "Saturne est la seule planète à avoir des anneaux.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Jupiter, Uranus et Neptune possèdent aussi des anneaux, bien plus fins et sombres que ceux, spectaculaires, de Saturne."
     },
     {
       "id": "es05",
       "text": "Lesquelles sont vraies à propos de Mars ?",
       "seconds": 25,
       "choices": [
-        {"text": "Elle a deux petites lunes", "correct": true},
-        {"text": "Elle est plus près du Soleil"},
-        {"text": "On l'appelle planète rouge", "correct": true},
-        {"text": "Elle a de grands anneaux"}
-      ]
+        {
+          "text": "Elle a deux petites lunes",
+          "correct": true
+        },
+        {
+          "text": "Elle est plus près du Soleil"
+        },
+        {
+          "text": "On l'appelle planète rouge",
+          "correct": true
+        },
+        {
+          "text": "Elle a de grands anneaux"
+        }
+      ],
+      "explication": "Mars a deux petites lunes, Phobos et Déimos, et son sol riche en oxyde de fer lui donne sa teinte rouge. Elle est plus loin du Soleil que la Terre et n'a pas d'anneaux."
     },
     {
       "id": "es06",
       "text": "Qui a été le premier Français dans l'espace, en 1982 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Patrick Baudry"},
-        {"text": "Thomas Pesquet"},
-        {"text": "Claudie Haigneré"},
-        {"text": "Jean-Loup Chrétien", "correct": true}
-      ]
+        {
+          "text": "Patrick Baudry"
+        },
+        {
+          "text": "Thomas Pesquet"
+        },
+        {
+          "text": "Claudie Haigneré"
+        },
+        {
+          "text": "Jean-Loup Chrétien",
+          "correct": true
+        }
+      ],
+      "explication": "Jean-Loup Chrétien a volé en juin 1982 à bord de Soyouz T-6 vers la station Saliout 7, premier Français dans l'espace."
     },
     {
       "id": "es07",
       "text": "Combien de temps la Terre met-elle pour faire le tour du Soleil ?",
       "seconds": 12,
       "choices": [
-        {"text": "Environ 24 heures"},
-        {"text": "Environ 365 jours", "correct": true},
-        {"text": "Environ 30 jours"}
-      ]
+        {
+          "text": "Environ 24 heures"
+        },
+        {
+          "text": "Environ 365 jours",
+          "correct": true
+        },
+        {
+          "text": "Environ 30 jours"
+        }
+      ],
+      "explication": "Une révolution de la Terre autour du Soleil dure environ 365,25 jours, d'où l'ajout d'un jour tous les quatre ans (année bissextile)."
     },
     {
       "id": "es08",
       "text": "Quelle constellation est aussi surnommée la Casserole ?",
       "seconds": 20,
       "choices": [
-        {"text": "Cassiopée"},
-        {"text": "La Grande Ourse", "correct": true},
-        {"text": "Orion"},
-        {"text": "Le Lion"}
-      ]
+        {
+          "text": "Cassiopée"
+        },
+        {
+          "text": "La Grande Ourse",
+          "correct": true
+        },
+        {
+          "text": "Orion"
+        },
+        {
+          "text": "Le Lion"
+        }
+      ],
+      "explication": "Les sept étoiles principales de la Grande Ourse dessinent une casserole ; ses deux étoiles du bord pointent vers l'étoile Polaire."
     },
     {
       "id": "es09",
       "text": "Qui a posé le premier le pied sur la Lune ?",
       "seconds": 15,
       "choices": [
-        {"text": "Youri Gagarine"},
-        {"text": "Buzz Aldrin"},
-        {"text": "Neil Armstrong", "correct": true},
-        {"text": "Michael Collins"}
-      ]
+        {
+          "text": "Youri Gagarine"
+        },
+        {
+          "text": "Buzz Aldrin"
+        },
+        {
+          "text": "Neil Armstrong",
+          "correct": true
+        },
+        {
+          "text": "Michael Collins"
+        }
+      ],
+      "explication": "Neil Armstrong a posé le pied sur la Lune en juillet 1969 lors d'Apollo 11 ; Aldrin l'a suivi, Collins restait en orbite."
     },
     {
       "id": "es10",
       "text": "Lesquelles ont des anneaux ?",
       "seconds": 25,
       "choices": [
-        {"text": "Mercure"},
-        {"text": "Neptune", "correct": true},
-        {"text": "Mars"},
-        {"text": "Vénus"},
-        {"text": "Saturne", "correct": true},
-        {"text": "Uranus", "correct": true}
-      ]
+        {
+          "text": "Mercure"
+        },
+        {
+          "text": "Neptune",
+          "correct": true
+        },
+        {
+          "text": "Mars"
+        },
+        {
+          "text": "Vénus"
+        },
+        {
+          "text": "Saturne",
+          "correct": true
+        },
+        {
+          "text": "Uranus",
+          "correct": true
+        }
+      ],
+      "explication": "Saturne, Uranus et Neptune ont des anneaux. Mercure, Vénus et Mars n'en ont aucun."
     },
     {
       "id": "es11",
       "text": "Sur quelle planète se trouve le volcan Olympus Mons ?",
       "seconds": 15,
       "choices": [
-        {"text": "Jupiter"},
-        {"text": "Mercure"},
-        {"text": "Mars", "correct": true},
-        {"text": "Vénus"}
-      ]
+        {
+          "text": "Jupiter"
+        },
+        {
+          "text": "Mercure"
+        },
+        {
+          "text": "Mars",
+          "correct": true
+        },
+        {
+          "text": "Vénus"
+        }
+      ],
+      "explication": "Olympus Mons, sur Mars, est un volcan-bouclier d'environ 22 km de haut, le plus haut volcan connu du système solaire."
     },
     {
       "id": "es13",
       "text": "Quelle planète est surnommée la « planète rouge » ?",
       "seconds": 12,
       "choices": [
-        {"text": "Jupiter"},
-        {"text": "Mercure"},
-        {"text": "Mars", "correct": true}
-      ]
+        {
+          "text": "Jupiter"
+        },
+        {
+          "text": "Mercure"
+        },
+        {
+          "text": "Mars",
+          "correct": true
+        }
+      ],
+      "explication": "Le sol martien est riche en oxyde de fer (rouille), ce qui donne à Mars sa couleur rouge-orangé."
     },
     {
       "id": "es15",
       "text": "Dans l'espace vide, le son ne se propage pas.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le son a besoin d'un milieu (air, eau…) pour se propager ; dans le vide de l'espace, rien ne transmet les vibrations."
     },
     {
       "id": "es16",
@@ -150,57 +273,113 @@
       "image": "/quiz/espace/es16.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Une nébuleuse"},
-        {"text": "Un trou noir", "correct": true},
-        {"text": "Une comète"},
-        {"text": "Une éclipse"}
-      ]
+        {
+          "text": "Une nébuleuse"
+        },
+        {
+          "text": "Un trou noir",
+          "correct": true
+        },
+        {
+          "text": "Une comète"
+        },
+        {
+          "text": "Une éclipse"
+        }
+      ],
+      "explication": "En 2019, l'Event Horizon Telescope a dévoilé la première image d'un trou noir, celui de la galaxie M87 : un anneau lumineux autour d'une ombre."
     },
     {
       "id": "es17",
       "text": "Lesquels sont des étoiles ?",
       "seconds": 25,
       "choices": [
-        {"text": "Mars"},
-        {"text": "Le Soleil", "correct": true},
-        {"text": "Vénus"},
-        {"text": "Bételgeuse", "correct": true},
-        {"text": "Sirius", "correct": true},
-        {"text": "La Lune"}
-      ]
+        {
+          "text": "Mars"
+        },
+        {
+          "text": "Le Soleil",
+          "correct": true
+        },
+        {
+          "text": "Vénus"
+        },
+        {
+          "text": "Bételgeuse",
+          "correct": true
+        },
+        {
+          "text": "Sirius",
+          "correct": true
+        },
+        {
+          "text": "La Lune"
+        }
+      ],
+      "explication": "Le Soleil, Sirius et Bételgeuse sont des étoiles, qui produisent leur lumière. Mars et Vénus sont des planètes, la Lune un satellite."
     },
     {
       "id": "es18",
       "text": "Quel est le sigle de l'Agence spatiale européenne ?",
       "seconds": 15,
       "choices": [
-        {"text": "ESA", "correct": true},
-        {"text": "NASA"},
-        {"text": "ISRO"},
-        {"text": "JAXA"}
-      ]
+        {
+          "text": "ESA",
+          "correct": true
+        },
+        {
+          "text": "NASA"
+        },
+        {
+          "text": "ISRO"
+        },
+        {
+          "text": "JAXA"
+        }
+      ],
+      "explication": "ESA = European Space Agency, créée en 1975 ; elle exploite notamment la base de lancement de Kourou avec le CNES."
     },
     {
       "id": "es19",
       "text": "Comment s'appelle la force qui nous retient au sol ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'inertie"},
-        {"text": "Le magnétisme"},
-        {"text": "La gravité", "correct": true},
-        {"text": "La friction"}
-      ]
+        {
+          "text": "L'inertie"
+        },
+        {
+          "text": "Le magnétisme"
+        },
+        {
+          "text": "La gravité",
+          "correct": true
+        },
+        {
+          "text": "La friction"
+        }
+      ],
+      "explication": "La gravité est l'attraction mutuelle des masses : la Terre attire tout vers son centre, ce qui nous maintient au sol."
     },
     {
       "id": "es20",
       "text": "Quelle est l'étoile la plus proche de la Terre ?",
       "seconds": 15,
       "choices": [
-        {"text": "Sirius"},
-        {"text": "L'étoile Polaire"},
-        {"text": "Proxima du Centaure"},
-        {"text": "Le Soleil", "correct": true}
-      ]
+        {
+          "text": "Sirius"
+        },
+        {
+          "text": "L'étoile Polaire"
+        },
+        {
+          "text": "Proxima du Centaure"
+        },
+        {
+          "text": "Le Soleil",
+          "correct": true
+        }
+      ],
+      "explication": "Le Soleil se situe à environ 150 millions de km, soit 8 minutes-lumière ; les autres étoiles sont à des années-lumière."
     },
     {
       "id": "es21",
@@ -208,337 +387,648 @@
       "image": "/quiz/espace/es21.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Une comète", "correct": true},
-        {"text": "Une supernova"},
-        {"text": "Une planète"},
-        {"text": "Un satellite"}
-      ]
+        {
+          "text": "Une comète",
+          "correct": true
+        },
+        {
+          "text": "Une supernova"
+        },
+        {
+          "text": "Une planète"
+        },
+        {
+          "text": "Un satellite"
+        }
+      ],
+      "explication": "Une comète se reconnaît à sa chevelure et à sa queue de gaz et de poussières, formées quand sa glace chauffe près du Soleil."
     },
     {
       "id": "es22",
       "text": "Lesquels sont des satellites naturels ?",
       "seconds": 25,
       "choices": [
-        {"text": "Phobos", "correct": true},
-        {"text": "Spoutnik"},
-        {"text": "Ganymède", "correct": true},
-        {"text": "Sirius"},
-        {"text": "Hubble"},
-        {"text": "Titan", "correct": true}
-      ]
+        {
+          "text": "Phobos",
+          "correct": true
+        },
+        {
+          "text": "Spoutnik"
+        },
+        {
+          "text": "Ganymède",
+          "correct": true
+        },
+        {
+          "text": "Sirius"
+        },
+        {
+          "text": "Hubble"
+        },
+        {
+          "text": "Titan",
+          "correct": true
+        }
+      ],
+      "explication": "Phobos (Mars), Ganymède (Jupiter) et Titan (Saturne) sont des lunes. Spoutnik et Hubble sont artificiels, Sirius est une étoile."
     },
     {
       "id": "es23",
       "text": "Dans quel territoire français se trouve le port spatial de Kourou ?",
       "seconds": 15,
       "choices": [
-        {"text": "La Corse"},
-        {"text": "La Guyane", "correct": true},
-        {"text": "La Martinique"},
-        {"text": "La Réunion"}
-      ]
+        {
+          "text": "La Corse"
+        },
+        {
+          "text": "La Guyane",
+          "correct": true
+        },
+        {
+          "text": "La Martinique"
+        },
+        {
+          "text": "La Réunion"
+        }
+      ],
+      "explication": "Le Centre spatial guyanais, proche de l'équateur, profite de la rotation terrestre pour lancer plus économiquement, notamment vers l'orbite géostationnaire."
     },
     {
       "id": "es24",
       "text": "Quelle constellation en forme de W est visible dans le ciel de l'hémisphère nord ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le Scorpion"},
-        {"text": "Orion"},
-        {"text": "La Grande Ourse"},
-        {"text": "Cassiopée", "correct": true}
-      ]
+        {
+          "text": "Le Scorpion"
+        },
+        {
+          "text": "Orion"
+        },
+        {
+          "text": "La Grande Ourse"
+        },
+        {
+          "text": "Cassiopée",
+          "correct": true
+        }
+      ],
+      "explication": "Les cinq étoiles principales de Cassiopée forment un W (ou un M) ; elle est visible toute l'année depuis nos latitudes."
     },
     {
       "id": "es25",
       "text": "Qu'est-ce qu'une année-lumière ?",
       "seconds": 15,
       "choices": [
-        {"text": "Une distance", "correct": true},
-        {"text": "Une vitesse"},
-        {"text": "Une durée"},
-        {"text": "Une masse"}
-      ]
+        {
+          "text": "Une distance",
+          "correct": true
+        },
+        {
+          "text": "Une vitesse"
+        },
+        {
+          "text": "Une durée"
+        },
+        {
+          "text": "Une masse"
+        }
+      ],
+      "explication": "Une année-lumière est la distance parcourue par la lumière en un an, soit environ 9 460 milliards de kilomètres."
     },
     {
       "id": "es26",
       "text": "Combien de temps la lumière du Soleil met-elle pour atteindre la Terre ?",
       "seconds": 15,
       "choices": [
-        {"text": "Environ 8 heures"},
-        {"text": "Environ 8 minutes", "correct": true},
-        {"text": "Environ 1 seconde"},
-        {"text": "Environ 8 jours"}
-      ]
+        {
+          "text": "Environ 8 heures"
+        },
+        {
+          "text": "Environ 8 minutes",
+          "correct": true
+        },
+        {
+          "text": "Environ 1 seconde"
+        },
+        {
+          "text": "Environ 8 jours"
+        }
+      ],
+      "explication": "La lumière parcourt environ 150 millions de km à 300 000 km/s, soit à peu près 8 minutes et 20 secondes."
     },
     {
       "id": "es27",
       "text": "Lesquels sont des agences spatiales ?",
       "seconds": 25,
       "choices": [
-        {"text": "ESA", "correct": true},
-        {"text": "UNESCO"},
-        {"text": "OMS"},
-        {"text": "NASA", "correct": true},
-        {"text": "CERN"},
-        {"text": "CNES", "correct": true}
-      ]
+        {
+          "text": "ESA",
+          "correct": true
+        },
+        {
+          "text": "UNESCO"
+        },
+        {
+          "text": "OMS"
+        },
+        {
+          "text": "NASA",
+          "correct": true
+        },
+        {
+          "text": "CERN"
+        },
+        {
+          "text": "CNES",
+          "correct": true
+        }
+      ],
+      "explication": "L'ESA (Europe), la NASA (États-Unis) et le CNES (France) sont des agences spatiales. L'UNESCO, l'OMS et le CERN ont d'autres missions."
     },
     {
       "id": "es30",
       "text": "Quelle est la planète la plus chaude ?",
       "seconds": 12,
       "choices": [
-        {"text": "Mercure"},
-        {"text": "Mars"},
-        {"text": "Vénus", "correct": true}
-      ]
+        {
+          "text": "Mercure"
+        },
+        {
+          "text": "Mars"
+        },
+        {
+          "text": "Vénus",
+          "correct": true
+        }
+      ],
+      "explication": "L'épaisse atmosphère de CO₂ de Vénus provoque un effet de serre extrême : environ 465 °C en surface, plus chaud que Mercure."
     },
     {
       "id": "es31",
       "text": "Le Soleil est une étoile.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le Soleil est une étoile de type naine jaune, qui produit sa lumière par fusion nucléaire de l'hydrogène en hélium."
     },
     {
       "id": "es32",
       "text": "Quelle planète explorent les rovers Curiosity et Perseverance ?",
       "seconds": 12,
       "choices": [
-        {"text": "Vénus"},
-        {"text": "Mars", "correct": true},
-        {"text": "Jupiter"}
-      ]
+        {
+          "text": "Vénus"
+        },
+        {
+          "text": "Mars",
+          "correct": true
+        },
+        {
+          "text": "Jupiter"
+        }
+      ],
+      "explication": "Curiosity (2012) et Perseverance (2021) sont des rovers de la NASA qui roulent sur Mars, dans les cratères Gale et Jezero."
     },
     {
       "id": "es33",
       "text": "Qui a été le premier humain dans l'espace, en 1961 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Buzz Aldrin"},
-        {"text": "Alan Shepard"},
-        {"text": "Youri Gagarine", "correct": true},
-        {"text": "Neil Armstrong"}
-      ]
+        {
+          "text": "Buzz Aldrin"
+        },
+        {
+          "text": "Alan Shepard"
+        },
+        {
+          "text": "Youri Gagarine",
+          "correct": true
+        },
+        {
+          "text": "Neil Armstrong"
+        }
+      ],
+      "explication": "Youri Gagarine a fait un tour de la Terre à bord de Vostok 1 le 12 avril 1961, en 108 minutes environ."
     },
     {
       "id": "es34",
       "text": "Lesquelles sont des planètes du système solaire ?",
       "seconds": 25,
       "choices": [
-        {"text": "Sirius"},
-        {"text": "Neptune", "correct": true},
-        {"text": "Mars", "correct": true},
-        {"text": "Phobos"},
-        {"text": "Titan"},
-        {"text": "Vénus", "correct": true}
-      ]
+        {
+          "text": "Sirius"
+        },
+        {
+          "text": "Neptune",
+          "correct": true
+        },
+        {
+          "text": "Mars",
+          "correct": true
+        },
+        {
+          "text": "Phobos"
+        },
+        {
+          "text": "Titan"
+        },
+        {
+          "text": "Vénus",
+          "correct": true
+        }
+      ],
+      "explication": "Neptune, Mars et Vénus sont des planètes. Sirius est une étoile, Phobos et Titan sont des lunes."
     },
     {
       "id": "es35",
       "text": "Quelle planète, la septième à partir du Soleil, tourne couchée sur le côté ?",
       "seconds": 17,
       "choices": [
-        {"text": "Neptune"},
-        {"text": "Uranus", "correct": true},
-        {"text": "Saturne"}
-      ]
+        {
+          "text": "Neptune"
+        },
+        {
+          "text": "Uranus",
+          "correct": true
+        },
+        {
+          "text": "Saturne"
+        }
+      ],
+      "explication": "Uranus a un axe incliné d'environ 98°, si bien qu'elle roule presque sur son orbite ; c'est la septième planète à partir du Soleil."
     },
     {
       "id": "es36",
       "text": "Quelle est la planète la plus proche du Soleil ?",
       "seconds": 15,
       "choices": [
-        {"text": "Mercure", "correct": true},
-        {"text": "Vénus"},
-        {"text": "La Terre"},
-        {"text": "Mars"}
-      ]
+        {
+          "text": "Mercure",
+          "correct": true
+        },
+        {
+          "text": "Vénus"
+        },
+        {
+          "text": "La Terre"
+        },
+        {
+          "text": "Mars"
+        }
+      ],
+      "explication": "Mercure orbite à environ 58 millions de km du Soleil, plus près que toute autre planète, et boucle son tour en 88 jours."
     },
     {
       "id": "es37",
       "text": "Neptune est la planète la plus éloignée du Soleil.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Depuis le déclassement de Pluton en 2006, Neptune, à environ 4,5 milliards de km du Soleil, est la planète la plus éloignée."
     },
     {
       "id": "es38",
       "text": "Quelle est l'étoile la plus brillante de notre ciel nocturne ?",
       "seconds": 15,
       "choices": [
-        {"text": "Vega"},
-        {"text": "Sirius", "correct": true},
-        {"text": "L'étoile Polaire"},
-        {"text": "Bételgeuse"}
-      ]
+        {
+          "text": "Vega"
+        },
+        {
+          "text": "Sirius",
+          "correct": true
+        },
+        {
+          "text": "L'étoile Polaire"
+        },
+        {
+          "text": "Bételgeuse"
+        }
+      ],
+      "explication": "Sirius, dans le Grand Chien, est l'étoile la plus brillante du ciel nocturne grâce à sa proximité (8,6 années-lumière) et à sa forte luminosité."
     },
     {
       "id": "es39",
       "text": "Quelle est la plus grosse planète du système solaire ?",
       "seconds": 15,
       "choices": [
-        {"text": "Neptune"},
-        {"text": "Saturne"},
-        {"text": "La Terre"},
-        {"text": "Jupiter", "correct": true}
-      ]
+        {
+          "text": "Neptune"
+        },
+        {
+          "text": "Saturne"
+        },
+        {
+          "text": "La Terre"
+        },
+        {
+          "text": "Jupiter",
+          "correct": true
+        }
+      ],
+      "explication": "Jupiter fait environ 11 fois le diamètre de la Terre et plus de 300 fois sa masse : elle domine toutes les autres planètes."
     },
     {
       "id": "es41",
       "text": "Lesquelles de ces missions ont emmené des humains dans l'espace ?",
       "seconds": 25,
       "choices": [
-        {"text": "Vostok 1", "correct": true},
-        {"text": "Philae"},
-        {"text": "Apollo 11", "correct": true},
-        {"text": "Spoutnik 1"}
-      ]
+        {
+          "text": "Vostok 1",
+          "correct": true
+        },
+        {
+          "text": "Philae"
+        },
+        {
+          "text": "Apollo 11",
+          "correct": true
+        },
+        {
+          "text": "Spoutnik 1"
+        }
+      ],
+      "explication": "Vostok 1 (Gagarine, 1961) et Apollo 11 (1969) étaient habitées. Spoutnik 1 était un satellite sans équipage, Philae un atterrisseur robotique."
     },
     {
       "id": "es42",
       "text": "Quel animal a été envoyé en orbite en 1957 à bord de Spoutnik 2 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Félicette, une chatte"},
-        {"text": "Laïka, une chienne", "correct": true},
-        {"text": "Ham, un chimpanzé"},
-        {"text": "Belka, une lapine"}
-      ]
+        {
+          "text": "Félicette, une chatte"
+        },
+        {
+          "text": "Laïka, une chienne",
+          "correct": true
+        },
+        {
+          "text": "Ham, un chimpanzé"
+        },
+        {
+          "text": "Belka, une lapine"
+        }
+      ],
+      "explication": "Laïka, une chienne errante de Moscou, a voyagé à bord de Spoutnik 2 en novembre 1957, premier être vivant en orbite."
     },
     {
       "id": "es43",
       "text": "Que se passe-t-il quand la Terre se place entre le Soleil et la Lune ?",
       "seconds": 20,
       "choices": [
-        {"text": "Une éclipse de Lune", "correct": true},
-        {"text": "Une éclipse de Soleil"},
-        {"text": "Une comète"},
-        {"text": "Une nouvelle Lune"}
-      ]
+        {
+          "text": "Une éclipse de Lune",
+          "correct": true
+        },
+        {
+          "text": "Une éclipse de Soleil"
+        },
+        {
+          "text": "Une comète"
+        },
+        {
+          "text": "Une nouvelle Lune"
+        }
+      ],
+      "explication": "Lors d'une éclipse de Lune, la Terre s'aligne entre le Soleil et la Lune et projette son ombre sur elle, qui prend souvent une teinte rougeâtre."
     },
     {
       "id": "es44",
       "text": "Comment s'appelle le robot européen posé sur une comète en 2014 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Curiosity"},
-        {"text": "Huygens"},
-        {"text": "Philae", "correct": true},
-        {"text": "Spoutnik"}
-      ]
+        {
+          "text": "Curiosity"
+        },
+        {
+          "text": "Huygens"
+        },
+        {
+          "text": "Philae",
+          "correct": true
+        },
+        {
+          "text": "Spoutnik"
+        }
+      ],
+      "explication": "Philae s'est posé sur la comète Tchouri (67P) le 12 novembre 2014 après avoir été largué par la sonde Rosetta de l'ESA."
     },
     {
       "id": "es45",
       "text": "Quelle planète possède la Grande Tache rouge ?",
       "seconds": 15,
       "choices": [
-        {"text": "Saturne"},
-        {"text": "Neptune"},
-        {"text": "Mars"},
-        {"text": "Jupiter", "correct": true}
-      ]
+        {
+          "text": "Saturne"
+        },
+        {
+          "text": "Neptune"
+        },
+        {
+          "text": "Mars"
+        },
+        {
+          "text": "Jupiter",
+          "correct": true
+        }
+      ],
+      "explication": "La Grande Tache rouge de Jupiter est un anticyclone géant, plus large que la Terre, observé depuis plus de 150 ans."
     },
     {
       "id": "es47",
       "text": "Lesquelles de ces affirmations sur la Lune sont vraies ?",
       "seconds": 25,
       "choices": [
-        {"text": "Elle tourne autour de la Terre", "correct": true},
-        {"text": "Elle est faite de gaz"},
-        {"text": "Elle produit sa propre lumière"},
-        {"text": "Elle reflète le Soleil", "correct": true}
-      ]
+        {
+          "text": "Elle tourne autour de la Terre",
+          "correct": true
+        },
+        {
+          "text": "Elle est faite de gaz"
+        },
+        {
+          "text": "Elle produit sa propre lumière"
+        },
+        {
+          "text": "Elle reflète le Soleil",
+          "correct": true
+        }
+      ],
+      "explication": "La Lune orbite autour de la Terre et ne brille qu'en renvoyant la lumière du Soleil ; c'est un astre rocheux, pas un globe de gaz."
     },
     {
       "id": "es49",
       "text": "En quelle année l'humain a-t-il marché sur la Lune ?",
       "seconds": 15,
       "choices": [
-        {"text": "1975"},
-        {"text": "1969", "correct": true},
-        {"text": "1959"},
-        {"text": "1981"}
-      ]
+        {
+          "text": "1975"
+        },
+        {
+          "text": "1969",
+          "correct": true
+        },
+        {
+          "text": "1959"
+        },
+        {
+          "text": "1981"
+        }
+      ],
+      "explication": "Apollo 11 a déposé Armstrong et Aldrin sur la Lune en juillet 1969, huit ans après le vol de Gagarine."
     },
     {
       "id": "es50",
       "text": "La Terre tourne sur elle-même en environ un jour.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "La Terre accomplit un tour sur elle-même en environ 24 heures (23 h 56 min exactement), d'où l'alternance du jour et de la nuit."
     },
     {
       "id": "es51",
       "text": "Quel télescope spatial a été lancé en 1990 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Planck"},
-        {"text": "Kepler"},
-        {"text": "Hubble", "correct": true},
-        {"text": "James Webb"}
-      ]
+        {
+          "text": "Planck"
+        },
+        {
+          "text": "Kepler"
+        },
+        {
+          "text": "Hubble",
+          "correct": true
+        },
+        {
+          "text": "James Webb"
+        }
+      ],
+      "explication": "Hubble a été mis en orbite en avril 1990 par la navette Discovery ; au-dessus de l'atmosphère, il obtient des images très nettes."
     },
     {
       "id": "es52",
       "text": "Quelle est la plus grosse planète du système solaire ?",
       "seconds": 20,
       "choices": [
-        {"text": "Saturne"},
-        {"text": "Mars"},
-        {"text": "Vénus"},
-        {"text": "Jupiter", "correct": true}
-      ]
+        {
+          "text": "Saturne"
+        },
+        {
+          "text": "Mars"
+        },
+        {
+          "text": "Vénus"
+        },
+        {
+          "text": "Jupiter",
+          "correct": true
+        }
+      ],
+      "explication": "Jupiter, avec environ 140 000 km de diamètre, est la plus grosse planète du système solaire, loin devant Saturne."
     },
     {
       "id": "es53",
       "text": "Comment appelle-t-on un astronaute chinois ?",
       "seconds": 15,
       "choices": [
-        {"text": "Un spationaute"},
-        {"text": "Un taïkonaute", "correct": true},
-        {"text": "Un pilote lunaire"},
-        {"text": "Un cosmonaute"}
-      ]
+        {
+          "text": "Un spationaute"
+        },
+        {
+          "text": "Un taïkonaute",
+          "correct": true
+        },
+        {
+          "text": "Un pilote lunaire"
+        },
+        {
+          "text": "Un cosmonaute"
+        }
+      ],
+      "explication": "Taïkonaute vient du chinois « taikong » (espace) ; le premier, Yang Liwei, a volé en 2003 à bord de Shenzhou 5."
     },
     {
       "id": "es54",
       "text": "Lesquelles sont des planètes géantes ?",
       "seconds": 25,
       "choices": [
-        {"text": "Mars"},
-        {"text": "Vénus"},
-        {"text": "Jupiter", "correct": true},
-        {"text": "Neptune", "correct": true}
-      ]
+        {
+          "text": "Mars"
+        },
+        {
+          "text": "Vénus"
+        },
+        {
+          "text": "Jupiter",
+          "correct": true
+        },
+        {
+          "text": "Neptune",
+          "correct": true
+        }
+      ],
+      "explication": "Jupiter (géante gazeuse) et Neptune (géante de glaces) sont des planètes géantes. Mars et Vénus sont des planètes rocheuses."
     },
     {
       "id": "es55",
       "text": "Comment s'appelle le premier satellite artificiel (1957) ?",
       "seconds": 15,
       "choices": [
-        {"text": "Spoutnik 1", "correct": true},
-        {"text": "Hubble"},
-        {"text": "Apollo 1"},
-        {"text": "Explorer 1"}
-      ]
+        {
+          "text": "Spoutnik 1",
+          "correct": true
+        },
+        {
+          "text": "Hubble"
+        },
+        {
+          "text": "Apollo 1"
+        },
+        {
+          "text": "Explorer 1"
+        }
+      ],
+      "explication": "Lancé par l'URSS le 4 octobre 1957, Spoutnik 1 est le premier satellite artificiel ; son bip radio a marqué le début de l'ère spatiale."
     },
     {
       "id": "es56",
       "text": "Qu'est-ce qu'une supernova ?",
       "seconds": 12,
       "choices": [
-        {"text": "Une pluie de météorites"},
-        {"text": "La naissance d'une planète"},
-        {"text": "L'explosion d'une étoile", "correct": true}
-      ]
+        {
+          "text": "Une pluie de météorites"
+        },
+        {
+          "text": "La naissance d'une planète"
+        },
+        {
+          "text": "L'explosion d'une étoile",
+          "correct": true
+        }
+      ],
+      "explication": "Une supernova est l'explosion violente d'une étoile massive en fin de vie ; elle peut briller autant qu'une galaxie entière."
     },
     {
       "id": "es57",
@@ -546,564 +1036,2378 @@
       "image": "/quiz/espace/es57.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Jupiter"},
-        {"text": "Mars"},
-        {"text": "Uranus"},
-        {"text": "Saturne", "correct": true}
-      ]
+        {
+          "text": "Jupiter"
+        },
+        {
+          "text": "Mars"
+        },
+        {
+          "text": "Uranus"
+        },
+        {
+          "text": "Saturne",
+          "correct": true
+        }
+      ],
+      "explication": "Saturne se reconnaît à ses larges anneaux de glace et de roche, visibles même avec un petit télescope."
     },
     {
       "id": "es58",
       "text": "Qui a été la première femme dans l'espace, en 1963 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Sally Ride"},
-        {"text": "Claudie Haigneré"},
-        {"text": "Valentina Terechkova", "correct": true},
-        {"text": "Christa McAuliffe"}
-      ]
+        {
+          "text": "Sally Ride"
+        },
+        {
+          "text": "Claudie Haigneré"
+        },
+        {
+          "text": "Valentina Terechkova",
+          "correct": true
+        },
+        {
+          "text": "Christa McAuliffe"
+        }
+      ],
+      "explication": "Valentina Terechkova a effectué 48 orbites à bord de Vostok 6 en juin 1963, restant près de trois jours dans l'espace."
     },
     {
       "id": "es59",
       "text": "Quelle direction indique à peu près l'étoile Polaire ?",
       "seconds": 12,
       "choices": [
-        {"text": "Le nord", "correct": true},
-        {"text": "L'est"},
-        {"text": "Le sud"}
-      ]
+        {
+          "text": "Le nord",
+          "correct": true
+        },
+        {
+          "text": "L'est"
+        },
+        {
+          "text": "Le sud"
+        }
+      ],
+      "explication": "L'étoile Polaire est presque alignée avec l'axe de rotation de la Terre : elle reste fixe dans le ciel et indique le nord."
     },
     {
       "id": "es60",
       "text": "Lesquelles sont des planètes rocheuses (telluriques) ?",
       "seconds": 25,
       "choices": [
-        {"text": "Mars", "correct": true},
-        {"text": "La Terre", "correct": true},
-        {"text": "Jupiter"},
-        {"text": "Mercure", "correct": true},
-        {"text": "Uranus"},
-        {"text": "Saturne"}
-      ]
+        {
+          "text": "Mars",
+          "correct": true
+        },
+        {
+          "text": "La Terre",
+          "correct": true
+        },
+        {
+          "text": "Jupiter"
+        },
+        {
+          "text": "Mercure",
+          "correct": true
+        },
+        {
+          "text": "Uranus"
+        },
+        {
+          "text": "Saturne"
+        }
+      ],
+      "explication": "Mercure, Vénus, la Terre et Mars sont telluriques (rocheuses). Jupiter, Saturne, Uranus et Neptune sont des planètes géantes."
     },
     {
       "id": "es61",
       "text": "Que se passe-t-il quand la Lune se place entre le Soleil et la Terre ?",
       "seconds": 20,
       "choices": [
-        {"text": "La pleine Lune"},
-        {"text": "Le changement de saison"},
-        {"text": "Une éclipse de Soleil", "correct": true},
-        {"text": "Une éclipse de Lune"}
-      ]
+        {
+          "text": "La pleine Lune"
+        },
+        {
+          "text": "Le changement de saison"
+        },
+        {
+          "text": "Une éclipse de Soleil",
+          "correct": true
+        },
+        {
+          "text": "Une éclipse de Lune"
+        }
+      ],
+      "explication": "Lors d'une éclipse de Soleil, la Lune passe devant le Soleil et projette son ombre sur la Terre, ce qui n'arrive qu'à la nouvelle Lune."
     },
     {
       "id": "es62",
       "text": "Vénus est la planète la plus proche du Soleil.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Mercure est la plus proche du Soleil (environ 58 millions de km) ; Vénus est la deuxième, à environ 108 millions de km."
     },
     {
       "id": "es63",
       "text": "Qu'est-ce qu'une comète ?",
       "seconds": 15,
       "choices": [
-        {"text": "Glace et poussière agglomérées", "correct": true},
-        {"text": "Une étoile morte"},
-        {"text": "Un satellite artificiel"},
-        {"text": "Un morceau de Soleil"}
-      ]
+        {
+          "text": "Glace et poussière agglomérées",
+          "correct": true
+        },
+        {
+          "text": "Une étoile morte"
+        },
+        {
+          "text": "Un satellite artificiel"
+        },
+        {
+          "text": "Un morceau de Soleil"
+        }
+      ],
+      "explication": "Une comète est un « glaçon sale » de glace, de poussières et de roches ; près du Soleil, elle dégaze et développe sa queue."
     },
     {
       "id": "es64",
       "text": "Quelle planète, la deuxième à partir du Soleil, est la plus chaude du système solaire ?",
       "seconds": 20,
       "choices": [
-        {"text": "Mercure"},
-        {"text": "Vénus", "correct": true},
-        {"text": "Mars"},
-        {"text": "La Terre"}
-      ]
+        {
+          "text": "Mercure"
+        },
+        {
+          "text": "Vénus",
+          "correct": true
+        },
+        {
+          "text": "Mars"
+        },
+        {
+          "text": "La Terre"
+        }
+      ],
+      "explication": "Vénus (≈ 465 °C) dépasse Mercure (≈ 430 °C au maximum) grâce à l'effet de serre de son atmosphère riche en CO₂."
     },
     {
       "id": "es66",
       "text": "De quoi sont faits surtout les anneaux de Saturne ?",
       "seconds": 15,
       "choices": [
-        {"text": "De gaz"},
-        {"text": "De métal"},
-        {"text": "De lave"},
-        {"text": "De glace", "correct": true}
-      ]
+        {
+          "text": "De gaz"
+        },
+        {
+          "text": "De métal"
+        },
+        {
+          "text": "De lave"
+        },
+        {
+          "text": "De glace",
+          "correct": true
+        }
+      ],
+      "explication": "Les anneaux de Saturne sont composés de blocs de glace d'eau, de quelques millimètres à plusieurs mètres, avec un peu de poussière rocheuse."
     },
     {
       "id": "es67",
       "text": "Combien de planètes compte le système solaire ?",
       "seconds": 15,
       "choices": [
-        {"text": "10"},
-        {"text": "8", "correct": true},
-        {"text": "6"},
-        {"text": "9"}
-      ]
+        {
+          "text": "10"
+        },
+        {
+          "text": "8",
+          "correct": true
+        },
+        {
+          "text": "6"
+        },
+        {
+          "text": "9"
+        }
+      ],
+      "explication": "Depuis 2006, le système solaire compte huit planètes : Mercure, Vénus, Terre, Mars, Jupiter, Saturne, Uranus et Neptune."
     },
     {
       "id": "es68",
       "text": "Lesquels ont marché sur la Lune ?",
       "seconds": 25,
       "choices": [
-        {"text": "Neil Armstrong", "correct": true},
-        {"text": "Valentina Terechkova"},
-        {"text": "Buzz Aldrin", "correct": true},
-        {"text": "Youri Gagarine"},
-        {"text": "Thomas Pesquet"},
-        {"text": "Eugene Cernan", "correct": true}
-      ]
+        {
+          "text": "Neil Armstrong",
+          "correct": true
+        },
+        {
+          "text": "Valentina Terechkova"
+        },
+        {
+          "text": "Buzz Aldrin",
+          "correct": true
+        },
+        {
+          "text": "Youri Gagarine"
+        },
+        {
+          "text": "Thomas Pesquet"
+        },
+        {
+          "text": "Eugene Cernan",
+          "correct": true
+        }
+      ],
+      "explication": "Armstrong, Aldrin et Cernan (Apollo 17) ont marché sur la Lune. Gagarine, Terechkova et Pesquet n'y sont jamais allés."
     },
     {
       "id": "es69",
       "text": "Quelle planète tourne « couchée » sur le côté ?",
       "seconds": 15,
       "choices": [
-        {"text": "Mercure"},
-        {"text": "Jupiter"},
-        {"text": "Mars"},
-        {"text": "Uranus", "correct": true}
-      ]
+        {
+          "text": "Mercure"
+        },
+        {
+          "text": "Jupiter"
+        },
+        {
+          "text": "Mars"
+        },
+        {
+          "text": "Uranus",
+          "correct": true
+        }
+      ],
+      "explication": "Uranus a un axe incliné d'environ 98°, sans doute à la suite d'une ancienne collision : elle semble rouler sur son orbite."
     },
     {
       "id": "es70",
       "text": "Quelle constellation célèbre est reconnaissable à sa ceinture de trois étoiles ?",
       "seconds": 20,
       "choices": [
-        {"text": "Orion", "correct": true},
-        {"text": "Le Cygne"},
-        {"text": "Cassiopée"},
-        {"text": "La Grande Ourse"}
-      ]
+        {
+          "text": "Orion",
+          "correct": true
+        },
+        {
+          "text": "Le Cygne"
+        },
+        {
+          "text": "Cassiopée"
+        },
+        {
+          "text": "La Grande Ourse"
+        }
+      ],
+      "explication": "Orion se repère grâce à ses trois étoiles alignées (Alnitak, Alnilam, Mintaka) qui forment sa ceinture, entre Bételgeuse et Rigel."
     },
     {
       "id": "es71",
       "text": "Quel gaz est le plus abondant dans le Soleil ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'azote"},
-        {"text": "L'oxygène"},
-        {"text": "L'hydrogène", "correct": true},
-        {"text": "Le carbone"}
-      ]
+        {
+          "text": "L'azote"
+        },
+        {
+          "text": "L'oxygène"
+        },
+        {
+          "text": "L'hydrogène",
+          "correct": true
+        },
+        {
+          "text": "Le carbone"
+        }
+      ],
+      "explication": "Le Soleil est constitué d'environ 73 % d'hydrogène en masse, qu'il fusionne en hélium pour produire son énergie."
     },
     {
       "id": "es72",
       "text": "La Lune est plus grosse que la Terre.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "La Lune a un diamètre d'environ 3 475 km, soit un peu plus du quart de celui de la Terre (≈ 12 742 km)."
     },
     {
       "id": "es74",
       "text": "Qu'est-ce qui provoque les saisons sur Terre ?",
       "seconds": 15,
       "choices": [
-        {"text": "Les taches solaires"},
-        {"text": "La distance Terre-Soleil"},
-        {"text": "L'inclinaison de la Terre", "correct": true},
-        {"text": "Les phases de la Lune"}
-      ]
+        {
+          "text": "Les taches solaires"
+        },
+        {
+          "text": "La distance Terre-Soleil"
+        },
+        {
+          "text": "L'inclinaison de la Terre",
+          "correct": true
+        },
+        {
+          "text": "Les phases de la Lune"
+        }
+      ],
+      "explication": "Les saisons viennent de l'inclinaison de l'axe terrestre (23,4°), qui change l'angle des rayons du Soleil au fil de l'année, pas de la distance."
     },
     {
       "id": "es75",
       "text": "Lesquelles sont des constellations ?",
       "seconds": 25,
       "choices": [
-        {"text": "Cassiopée", "correct": true},
-        {"text": "Titan"},
-        {"text": "La Grande Ourse", "correct": true},
-        {"text": "Sirius"},
-        {"text": "Hubble"},
-        {"text": "Orion", "correct": true}
-      ]
+        {
+          "text": "Cassiopée",
+          "correct": true
+        },
+        {
+          "text": "Titan"
+        },
+        {
+          "text": "La Grande Ourse",
+          "correct": true
+        },
+        {
+          "text": "Sirius"
+        },
+        {
+          "text": "Hubble"
+        },
+        {
+          "text": "Orion",
+          "correct": true
+        }
+      ],
+      "explication": "Cassiopée, la Grande Ourse et Orion sont des constellations. Titan est une lune, Sirius une étoile et Hubble un télescope."
     },
     {
       "id": "es76",
       "text": "Comment s'appelle notre galaxie ?",
       "seconds": 15,
       "choices": [
-        {"text": "Sirius"},
-        {"text": "La Voie lactée", "correct": true},
-        {"text": "Orion"},
-        {"text": "Andromède"}
-      ]
+        {
+          "text": "Sirius"
+        },
+        {
+          "text": "La Voie lactée",
+          "correct": true
+        },
+        {
+          "text": "Orion"
+        },
+        {
+          "text": "Andromède"
+        }
+      ],
+      "explication": "Notre galaxie, la Voie lactée, est une spirale barrée de plus de 100 milliards d'étoiles, dont le Soleil ; Andromède est sa voisine."
     },
     {
       "id": "es77",
       "text": "Pluton est classée planète naine depuis 2006.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "En 2006, l'Union astronomique internationale a reclassé Pluton en planète naine, car elle n'a pas « nettoyé » son orbite."
     },
     {
       "id": "es78",
       "text": "Sur Vénus, un jour dure plus longtemps qu'une année.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Vénus tourne sur elle-même en 243 jours terrestres mais fait le tour du Soleil en 225 jours : son jour dure plus que son année."
     },
     {
       "id": "es79",
       "text": "Mars est plus proche du Soleil que la Terre.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Mars orbite à environ 228 millions de km du Soleil, contre 150 millions pour la Terre : elle en est plus éloignée."
     },
     {
       "id": "es80",
       "text": "Le télescope James Webb observe surtout en infrarouge.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "James Webb observe surtout l'infrarouge, ce qui lui permet de voir à travers les poussières et les galaxies très lointaines, décalées vers le rouge."
     },
     {
       "id": "es81",
       "text": "Titan est une lune de Saturne.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Titan est le plus gros satellite de Saturne, découvert par Christiaan Huygens en 1655."
     },
     {
       "id": "es82",
       "text": "La Lune possède une atmosphère épaisse.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "La Lune n'a pratiquement pas d'atmosphère (une exosphère extrêmement ténue), faute de gravité suffisante pour retenir les gaz."
     },
     {
       "id": "es83",
       "text": "Quelle est la plus grande lune de Jupiter ?",
       "seconds": 15,
       "choices": [
-        {"text": "Io"},
-        {"text": "Europe"},
-        {"text": "Callisto"},
-        {"text": "Ganymède", "correct": true}
-      ]
+        {
+          "text": "Io"
+        },
+        {
+          "text": "Europe"
+        },
+        {
+          "text": "Callisto"
+        },
+        {
+          "text": "Ganymède",
+          "correct": true
+        }
+      ],
+      "explication": "Ganymède, 5 268 km de diamètre, est la plus grande lune du système solaire, plus grosse que la planète Mercure."
     },
     {
       "id": "es84",
       "text": "Quelle lune de Saturne possède une atmosphère épaisse ?",
       "seconds": 15,
       "choices": [
-        {"text": "Encelade"},
-        {"text": "Mimas"},
-        {"text": "Titan", "correct": true},
-        {"text": "Rhéa"}
-      ]
+        {
+          "text": "Encelade"
+        },
+        {
+          "text": "Mimas"
+        },
+        {
+          "text": "Titan",
+          "correct": true
+        },
+        {
+          "text": "Rhéa"
+        }
+      ],
+      "explication": "Titan possède une atmosphère d'azote plus dense que celle de la Terre, avec des lacs de méthane et d'éthane à sa surface."
     },
     {
       "id": "es85",
       "text": "Quelle galaxie spirale est la plus proche de la Voie lactée ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le Triangle"},
-        {"text": "Andromède", "correct": true},
-        {"text": "Le Tourbillon"},
-        {"text": "Le Sombrero"}
-      ]
+        {
+          "text": "Le Triangle"
+        },
+        {
+          "text": "Andromède",
+          "correct": true
+        },
+        {
+          "text": "Le Tourbillon"
+        },
+        {
+          "text": "Le Sombrero"
+        }
+      ],
+      "explication": "Andromède (M31) est à environ 2,5 millions d'années-lumière, la grande galaxie spirale la plus proche de la nôtre ; elle s'en rapproche."
     },
     {
       "id": "es86",
       "text": "Quel télescope spatial a été lancé fin 2021 ?",
       "seconds": 15,
       "choices": [
-        {"text": "James Webb", "correct": true},
-        {"text": "Hubble"},
-        {"text": "Kepler"},
-        {"text": "Spitzer"}
-      ]
+        {
+          "text": "James Webb",
+          "correct": true
+        },
+        {
+          "text": "Hubble"
+        },
+        {
+          "text": "Kepler"
+        },
+        {
+          "text": "Spitzer"
+        }
+      ],
+      "explication": "Le télescope spatial James Webb a été lancé le 25 décembre 2021 par une fusée Ariane 5, depuis Kourou."
     },
     {
       "id": "es87",
       "text": "Quelles sondes lancées en 1977 explorent les confins du système solaire ?",
       "seconds": 15,
       "choices": [
-        {"text": "Pioneer 10 et 11"},
-        {"text": "Mariner 4 et 5"},
-        {"text": "Viking 1 et 2"},
-        {"text": "Voyager 1 et 2", "correct": true}
-      ]
+        {
+          "text": "Pioneer 10 et 11"
+        },
+        {
+          "text": "Mariner 4 et 5"
+        },
+        {
+          "text": "Viking 1 et 2"
+        },
+        {
+          "text": "Voyager 1 et 2",
+          "correct": true
+        }
+      ],
+      "explication": "Voyager 1 et 2 ont été lancées en 1977 pour explorer les planètes géantes ; elles ont depuis quitté l'héliosphère."
     },
     {
       "id": "es88",
       "text": "Quelle mission lunaire a connu l'explosion d'un réservoir en 1970 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Apollo 11"},
-        {"text": "Apollo 12"},
-        {"text": "Apollo 13", "correct": true},
-        {"text": "Apollo 17"}
-      ]
+        {
+          "text": "Apollo 11"
+        },
+        {
+          "text": "Apollo 12"
+        },
+        {
+          "text": "Apollo 13",
+          "correct": true
+        },
+        {
+          "text": "Apollo 17"
+        }
+      ],
+      "explication": "Le 13 avril 1970, un réservoir d'oxygène d'Apollo 13 a explosé ; l'équipage a contourné la Lune et est revenu sain et sauf."
     },
     {
       "id": "es89",
       "text": "Quel nom porte la fusée européenne lancée depuis Kourou ?",
       "seconds": 15,
       "choices": [
-        {"text": "Soyouz"},
-        {"text": "Ariane", "correct": true},
-        {"text": "Atlas"},
-        {"text": "Vega-Falcon"}
-      ]
+        {
+          "text": "Soyouz"
+        },
+        {
+          "text": "Ariane",
+          "correct": true
+        },
+        {
+          "text": "Atlas"
+        },
+        {
+          "text": "Vega-Falcon"
+        }
+      ],
+      "explication": "Ariane est la famille de lanceurs européens développée par l'ESA et exploitée depuis Kourou, en Guyane, depuis 1979."
     },
     {
       "id": "es90",
       "text": "Quel est le nom de la station orbitale occupée en permanence depuis 2000 ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'ISS", "correct": true},
-        {"text": "Mir"},
-        {"text": "Skylab"},
-        {"text": "Tiangong"}
-      ]
+        {
+          "text": "L'ISS",
+          "correct": true
+        },
+        {
+          "text": "Mir"
+        },
+        {
+          "text": "Skylab"
+        },
+        {
+          "text": "Tiangong"
+        }
+      ],
+      "explication": "L'ISS est habitée en continu depuis novembre 2000 ; Mir a été désorbitée en 2001 et Skylab est retombée en 1979."
     },
     {
       "id": "es91",
       "text": "Quel savant a observé les quatre grandes lunes de Jupiter en 1610 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Kepler"},
-        {"text": "Newton"},
-        {"text": "Copernic"},
-        {"text": "Galilée", "correct": true}
-      ]
+        {
+          "text": "Kepler"
+        },
+        {
+          "text": "Newton"
+        },
+        {
+          "text": "Copernic"
+        },
+        {
+          "text": "Galilée",
+          "correct": true
+        }
+      ],
+      "explication": "En janvier 1610, Galilée a repéré Io, Europe, Ganymède et Callisto avec sa lunette : tout ne tourne donc pas autour de la Terre."
     },
     {
       "id": "es92",
       "text": "Quel astronome a proposé le modèle héliocentrique ?",
       "seconds": 15,
       "choices": [
-        {"text": "Ptolémée"},
-        {"text": "Tycho Brahe"},
-        {"text": "Copernic", "correct": true},
-        {"text": "Aristote"}
-      ]
+        {
+          "text": "Ptolémée"
+        },
+        {
+          "text": "Tycho Brahe"
+        },
+        {
+          "text": "Copernic",
+          "correct": true
+        },
+        {
+          "text": "Aristote"
+        }
+      ],
+      "explication": "Nicolas Copernic a publié en 1543 un modèle plaçant le Soleil, et non la Terre, au centre du système planétaire."
     },
     {
       "id": "es93",
       "text": "Quelle sonde a survolé Pluton en 2015 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Voyager 2"},
-        {"text": "New Horizons", "correct": true},
-        {"text": "Cassini"},
-        {"text": "Juno"}
-      ]
+        {
+          "text": "Voyager 2"
+        },
+        {
+          "text": "New Horizons",
+          "correct": true
+        },
+        {
+          "text": "Cassini"
+        },
+        {
+          "text": "Juno"
+        }
+      ],
+      "explication": "New Horizons a survolé Pluton le 14 juillet 2015, révélant notamment sa grande plaine glacée en forme de cœur."
     },
     {
       "id": "es94",
       "text": "Quel petit hélicoptère a volé sur Mars en 2021 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Ingenuity", "correct": true},
-        {"text": "Perseverance"},
-        {"text": "Curiosity"},
-        {"text": "Opportunity"}
-      ]
+        {
+          "text": "Ingenuity",
+          "correct": true
+        },
+        {
+          "text": "Perseverance"
+        },
+        {
+          "text": "Curiosity"
+        },
+        {
+          "text": "Opportunity"
+        }
+      ],
+      "explication": "Ingenuity, apporté par Perseverance, a réalisé le premier vol motorisé et contrôlé sur une autre planète le 19 avril 2021."
     },
     {
       "id": "es95",
       "text": "Comment appelle-t-on le point de l'orbite le plus proche du Soleil ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'aphélie"},
-        {"text": "L'apogée"},
-        {"text": "Le périgée"},
-        {"text": "Le périhélie", "correct": true}
-      ]
+        {
+          "text": "L'aphélie"
+        },
+        {
+          "text": "L'apogée"
+        },
+        {
+          "text": "Le périgée"
+        },
+        {
+          "text": "Le périhélie",
+          "correct": true
+        }
+      ],
+      "explication": "Le périhélie est le point d'une orbite le plus proche du Soleil ; l'aphélie, le plus éloigné. Le périgée concerne l'orbite autour de la Terre."
     },
     {
       "id": "es96",
       "text": "Quelle est l'étoile la plus proche du Soleil ?",
       "seconds": 15,
       "choices": [
-        {"text": "Sirius"},
-        {"text": "Bételgeuse"},
-        {"text": "Proxima du Centaure", "correct": true},
-        {"text": "Rigel"}
-      ]
+        {
+          "text": "Sirius"
+        },
+        {
+          "text": "Bételgeuse"
+        },
+        {
+          "text": "Proxima du Centaure",
+          "correct": true
+        },
+        {
+          "text": "Rigel"
+        }
+      ],
+      "explication": "Proxima du Centaure se trouve à environ 4,24 années-lumière, l'étoile la plus proche après le Soleil."
     },
     {
       "id": "es97",
       "text": "Qui est le deuxième homme à avoir marché sur la Lune ?",
       "seconds": 15,
       "choices": [
-        {"text": "Michael Collins"},
-        {"text": "Buzz Aldrin", "correct": true},
-        {"text": "Pete Conrad"},
-        {"text": "Alan Shepard"}
-      ]
+        {
+          "text": "Michael Collins"
+        },
+        {
+          "text": "Buzz Aldrin",
+          "correct": true
+        },
+        {
+          "text": "Pete Conrad"
+        },
+        {
+          "text": "Alan Shepard"
+        }
+      ],
+      "explication": "Buzz Aldrin est descendu sur la Lune environ vingt minutes après Armstrong ; Michael Collins pilotait le module de commande en orbite."
     },
     {
       "id": "es98",
       "text": "Quel astronaute français a séjourné dans l'ISS en 2021 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Thomas Pesquet", "correct": true},
-        {"text": "Jean-François Clervoy"},
-        {"text": "Claudie Haigneré"},
-        {"text": "Léopold Eyharts"}
-      ]
+        {
+          "text": "Thomas Pesquet",
+          "correct": true
+        },
+        {
+          "text": "Jean-François Clervoy"
+        },
+        {
+          "text": "Claudie Haigneré"
+        },
+        {
+          "text": "Léopold Eyharts"
+        }
+      ],
+      "explication": "Thomas Pesquet a passé environ six mois à bord de l'ISS en 2021 lors de la mission Alpha, sa deuxième mission."
     },
     {
       "id": "es99",
       "text": "Où se situe la ceinture de Kuiper ?",
       "seconds": 15,
       "choices": [
-        {"text": "Entre Mars et Jupiter"},
-        {"text": "Autour de la Terre"},
-        {"text": "Près du Soleil"},
-        {"text": "Au-delà de Neptune", "correct": true}
-      ]
+        {
+          "text": "Entre Mars et Jupiter"
+        },
+        {
+          "text": "Autour de la Terre"
+        },
+        {
+          "text": "Près du Soleil"
+        },
+        {
+          "text": "Au-delà de Neptune",
+          "correct": true
+        }
+      ],
+      "explication": "La ceinture de Kuiper est une région glacée de corps comme Pluton, située entre 30 et 50 unités astronomiques du Soleil, au-delà de Neptune."
     },
     {
       "id": "es100",
       "text": "Quelle planète est surnommée la « planète bleue » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Neptune"},
-        {"text": "Uranus"},
-        {"text": "La Terre", "correct": true},
-        {"text": "Vénus"}
-      ]
+        {
+          "text": "Neptune"
+        },
+        {
+          "text": "Uranus"
+        },
+        {
+          "text": "La Terre",
+          "correct": true
+        },
+        {
+          "text": "Vénus"
+        }
+      ],
+      "explication": "Vue de l'espace, la Terre paraît bleue parce que les océans couvrent environ 71 % de sa surface."
     },
     {
       "id": "es101",
       "text": "Quelle unité sert à mesurer la distance Terre-Soleil ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le parsec"},
-        {"text": "L'unité astronomique", "correct": true},
-        {"text": "L'année-lumière"},
-        {"text": "Le kilomètre"}
-      ]
+        {
+          "text": "Le parsec"
+        },
+        {
+          "text": "L'unité astronomique",
+          "correct": true
+        },
+        {
+          "text": "L'année-lumière"
+        },
+        {
+          "text": "Le kilomètre"
+        }
+      ],
+      "explication": "L'unité astronomique (ua) vaut environ 150 millions de km, soit la distance moyenne Terre-Soleil."
     },
     {
       "id": "es102",
       "text": "Qu'est-ce qui est à l'origine des aurores boréales ?",
       "seconds": 15,
       "choices": [
-        {"text": "Des particules solaires", "correct": true},
-        {"text": "Des éclairs"},
-        {"text": "Le reflet de la Lune"},
-        {"text": "Des comètes"}
-      ]
+        {
+          "text": "Des particules solaires",
+          "correct": true
+        },
+        {
+          "text": "Des éclairs"
+        },
+        {
+          "text": "Le reflet de la Lune"
+        },
+        {
+          "text": "Des comètes"
+        }
+      ],
+      "explication": "Des particules chargées du vent solaire, guidées par le champ magnétique terrestre vers les pôles, excitent les gaz de la haute atmosphère qui s'illuminent."
     },
     {
       "id": "es103",
       "text": "Lesquelles sont des planètes naines ?",
       "seconds": 25,
       "choices": [
-        {"text": "Mercure"},
-        {"text": "Pluton", "correct": true},
-        {"text": "Mars"},
-        {"text": "Neptune"},
-        {"text": "Éris", "correct": true},
-        {"text": "Cérès", "correct": true}
-      ]
+        {
+          "text": "Mercure"
+        },
+        {
+          "text": "Pluton",
+          "correct": true
+        },
+        {
+          "text": "Mars"
+        },
+        {
+          "text": "Neptune"
+        },
+        {
+          "text": "Éris",
+          "correct": true
+        },
+        {
+          "text": "Cérès",
+          "correct": true
+        }
+      ],
+      "explication": "Pluton, Éris et Cérès sont des planètes naines. Mercure, Mars et Neptune sont des planètes à part entière."
     },
     {
       "id": "es104",
       "text": "Lesquelles sont des lunes de Jupiter ?",
       "seconds": 25,
       "choices": [
-        {"text": "Phobos"},
-        {"text": "Triton"},
-        {"text": "Titan"},
-        {"text": "Europe", "correct": true},
-        {"text": "Callisto", "correct": true},
-        {"text": "Io", "correct": true}
-      ]
+        {
+          "text": "Phobos"
+        },
+        {
+          "text": "Triton"
+        },
+        {
+          "text": "Titan"
+        },
+        {
+          "text": "Europe",
+          "correct": true
+        },
+        {
+          "text": "Callisto",
+          "correct": true
+        },
+        {
+          "text": "Io",
+          "correct": true
+        }
+      ],
+      "explication": "Io, Europe et Callisto sont des lunes de Jupiter, comme Ganymède. Phobos appartient à Mars, Triton à Neptune et Titan à Saturne."
     },
     {
       "id": "es105",
       "text": "Lesquelles sont des galaxies ?",
       "seconds": 25,
       "choices": [
-        {"text": "Orion"},
-        {"text": "La Voie lactée", "correct": true},
-        {"text": "Andromède", "correct": true},
-        {"text": "Sirius"},
-        {"text": "Cassiopée"},
-        {"text": "Le Triangle", "correct": true}
-      ]
+        {
+          "text": "Orion"
+        },
+        {
+          "text": "La Voie lactée",
+          "correct": true
+        },
+        {
+          "text": "Andromède",
+          "correct": true
+        },
+        {
+          "text": "Sirius"
+        },
+        {
+          "text": "Cassiopée"
+        },
+        {
+          "text": "Le Triangle",
+          "correct": true
+        }
+      ],
+      "explication": "La Voie lactée, Andromède et la galaxie du Triangle font partie du Groupe local. Orion et Cassiopée sont des constellations, Sirius une étoile."
     },
     {
       "id": "es106",
       "text": "Lesquels sont des lanceurs spatiaux ?",
       "seconds": 25,
       "choices": [
-        {"text": "Philae"},
-        {"text": "Falcon 9", "correct": true},
-        {"text": "Saturn V", "correct": true},
-        {"text": "Hubble"},
-        {"text": "Ariane 5", "correct": true},
-        {"text": "Curiosity"}
-      ]
+        {
+          "text": "Philae"
+        },
+        {
+          "text": "Falcon 9",
+          "correct": true
+        },
+        {
+          "text": "Saturn V",
+          "correct": true
+        },
+        {
+          "text": "Hubble"
+        },
+        {
+          "text": "Ariane 5",
+          "correct": true
+        },
+        {
+          "text": "Curiosity"
+        }
+      ],
+      "explication": "Falcon 9 (SpaceX), Saturn V (NASA) et Ariane 5 (ESA) sont des lanceurs. Philae, Hubble et Curiosity sont des engins lancés par des fusées."
     },
     {
       "id": "es107",
       "text": "Lesquels sont des rovers martiens ?",
       "seconds": 25,
       "choices": [
-        {"text": "Opportunity", "correct": true},
-        {"text": "Voyager"},
-        {"text": "Hubble"},
-        {"text": "Curiosity", "correct": true},
-        {"text": "Perseverance", "correct": true},
-        {"text": "Philae"}
-      ]
+        {
+          "text": "Opportunity",
+          "correct": true
+        },
+        {
+          "text": "Voyager"
+        },
+        {
+          "text": "Hubble"
+        },
+        {
+          "text": "Curiosity",
+          "correct": true
+        },
+        {
+          "text": "Perseverance",
+          "correct": true
+        },
+        {
+          "text": "Philae"
+        }
+      ],
+      "explication": "Opportunity, Curiosity et Perseverance ont roulé sur Mars. Voyager et Hubble n'ont pas de roues, et Philae s'est posé sur une comète."
     },
     {
       "id": "es108",
       "text": "Lesquels sont des termes liés aux trous noirs ?",
       "seconds": 25,
       "choices": [
-        {"text": "L'aphélie"},
-        {"text": "Le disque d'accrétion", "correct": true},
-        {"text": "L'horizon des événements", "correct": true},
-        {"text": "L'équinoxe"},
-        {"text": "La singularité", "correct": true},
-        {"text": "La ceinture de Kuiper"}
-      ]
+        {
+          "text": "L'aphélie"
+        },
+        {
+          "text": "Le disque d'accrétion",
+          "correct": true
+        },
+        {
+          "text": "L'horizon des événements",
+          "correct": true
+        },
+        {
+          "text": "L'équinoxe"
+        },
+        {
+          "text": "La singularité",
+          "correct": true
+        },
+        {
+          "text": "La ceinture de Kuiper"
+        }
+      ],
+      "explication": "Le disque d'accrétion, l'horizon des événements et la singularité sont des notions liées aux trous noirs ; l'aphélie, l'équinoxe et la ceinture de Kuiper non."
     },
     {
       "id": "es109",
       "text": "Lesquelles sont des constellations du zodiaque ?",
       "seconds": 25,
       "choices": [
-        {"text": "Cassiopée"},
-        {"text": "La Grande Ourse"},
-        {"text": "Orion"},
-        {"text": "Le Lion", "correct": true},
-        {"text": "Le Bélier", "correct": true},
-        {"text": "La Balance", "correct": true}
-      ]
+        {
+          "text": "Cassiopée"
+        },
+        {
+          "text": "La Grande Ourse"
+        },
+        {
+          "text": "Orion"
+        },
+        {
+          "text": "Le Lion",
+          "correct": true
+        },
+        {
+          "text": "Le Bélier",
+          "correct": true
+        },
+        {
+          "text": "La Balance",
+          "correct": true
+        }
+      ],
+      "explication": "Le Bélier, le Lion et la Balance sont trois des douze constellations du zodiaque ; Cassiopée, la Grande Ourse et Orion n'en font pas partie."
+    },
+    {
+      "id": "es110",
+      "text": "Quelle planète a la journée la plus courte, d'environ 10 heures ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Saturne"
+        },
+        {
+          "text": "Terre"
+        },
+        {
+          "text": "Jupiter",
+          "correct": true
+        },
+        {
+          "text": "Mars"
+        }
+      ],
+      "explication": "Jupiter tourne sur elle-même en un peu moins de 10 heures malgré sa taille, ce qui aplatit légèrement ses pôles."
+    },
+    {
+      "id": "es111",
+      "text": "Combien de satellites naturels la Terre possède-t-elle ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Aucun"
+        },
+        {
+          "text": "Un",
+          "correct": true
+        },
+        {
+          "text": "Deux"
+        },
+        {
+          "text": "Trois"
+        }
+      ],
+      "explication": "La Lune est l'unique satellite naturel permanent de la Terre ; les autres objets en orbite sont artificiels."
+    },
+    {
+      "id": "es112",
+      "text": "Quelle planète a l'année la plus longue du système solaire ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Uranus"
+        },
+        {
+          "text": "Saturne"
+        },
+        {
+          "text": "Neptune",
+          "correct": true
+        }
+      ],
+      "explication": "Neptune, à environ 4,5 milliards de km du Soleil, met près de 165 ans terrestres à faire un tour."
+    },
+    {
+      "id": "es113",
+      "text": "Le Soleil contient plus de 99 % de la masse du système solaire.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le Soleil pèse environ 330 000 fois la Terre ; tout le reste (planètes, lunes, astéroïdes) ne représente que 0,14 % de la masse."
+    },
+    {
+      "id": "es114",
+      "text": "Comment s'appelle l'immense canyon qui entaille Mars ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Grand Canyon"
+        },
+        {
+          "text": "Hellas Planitia"
+        },
+        {
+          "text": "Valles Marineris",
+          "correct": true
+        },
+        {
+          "text": "Caloris Basin"
+        }
+      ],
+      "explication": "Valles Marineris s'étend sur plus de 4 000 km, avec des profondeurs jusqu'à 7 km : il est bien plus grand que le Grand Canyon."
+    },
+    {
+      "id": "es115",
+      "text": "Qui a été le premier Américain à effectuer un vol orbital, en 1962 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Alan Shepard"
+        },
+        {
+          "text": "John Glenn",
+          "correct": true
+        },
+        {
+          "text": "Neil Armstrong"
+        },
+        {
+          "text": "Gus Grissom"
+        }
+      ],
+      "explication": "John Glenn a fait trois tours de la Terre le 20 février 1962 à bord de Friendship 7 ; Shepard n'avait fait qu'un vol suborbital en 1961."
+    },
+    {
+      "id": "es116",
+      "text": "Quelle mission a emmené des hommes autour de la Lune pour la première fois, fin 1968 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Apollo 7"
+        },
+        {
+          "text": "Apollo 10"
+        },
+        {
+          "text": "Apollo 11"
+        },
+        {
+          "text": "Apollo 8",
+          "correct": true
+        }
+      ],
+      "explication": "Apollo 8 (Borman, Lovell, Anders) a effectué dix orbites lunaires en décembre 1968, sans alunir."
+    },
+    {
+      "id": "es117",
+      "text": "Combien d'hommes ont marché sur la Lune ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "6"
+        },
+        {
+          "text": "18"
+        },
+        {
+          "text": "12",
+          "correct": true
+        },
+        {
+          "text": "24"
+        }
+      ],
+      "explication": "Douze astronautes américains ont marché sur la Lune entre 1969 et 1972, lors de six missions Apollo."
+    },
+    {
+      "id": "es118",
+      "text": "Quelle mission est la dernière à avoir posé des hommes sur la Lune, en 1972 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Apollo 14"
+        },
+        {
+          "text": "Apollo 17",
+          "correct": true
+        },
+        {
+          "text": "Apollo 16"
+        }
+      ],
+      "explication": "Apollo 17, en décembre 1972, a été la dernière mission lunaire habitée ; Eugene Cernan est le dernier homme à avoir marché sur la Lune."
+    },
+    {
+      "id": "es119",
+      "text": "Lesquels composent surtout l'atmosphère de Jupiter ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "L'hydrogène",
+          "correct": true
+        },
+        {
+          "text": "L'oxygène"
+        },
+        {
+          "text": "L'hélium",
+          "correct": true
+        },
+        {
+          "text": "L'azote"
+        }
+      ],
+      "explication": "Jupiter est une géante gazeuse faite d'environ 90 % d'hydrogène et 10 % d'hélium, proche de la composition du Soleil."
+    },
+    {
+      "id": "es120",
+      "text": "Lesquels sont des astronautes français ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Neil Armstrong"
+        },
+        {
+          "text": "Thomas Pesquet",
+          "correct": true
+        },
+        {
+          "text": "Buzz Aldrin"
+        },
+        {
+          "text": "Claudie Haigneré",
+          "correct": true
+        },
+        {
+          "text": "Youri Gagarine"
+        },
+        {
+          "text": "Jean-François Clervoy",
+          "correct": true
+        }
+      ],
+      "explication": "Pesquet, Haigneré et Clervoy ont volé pour la France ; Armstrong et Aldrin sont américains, Gagarine soviétique."
+    },
+    {
+      "id": "es121",
+      "text": "Lesquelles sont des lunes de Saturne ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Io"
+        },
+        {
+          "text": "Titan",
+          "correct": true
+        },
+        {
+          "text": "Triton"
+        },
+        {
+          "text": "Encelade",
+          "correct": true
+        },
+        {
+          "text": "Mimas",
+          "correct": true
+        },
+        {
+          "text": "Europe"
+        }
+      ],
+      "explication": "Titan, Encelade et Mimas gravitent autour de Saturne. Io et Europe sont à Jupiter, Triton à Neptune."
+    },
+    {
+      "id": "es122",
+      "text": "Lesquels sont des types de galaxies ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Spirale",
+          "correct": true
+        },
+        {
+          "text": "Naine blanche"
+        },
+        {
+          "text": "Elliptique",
+          "correct": true
+        },
+        {
+          "text": "Pulsar"
+        },
+        {
+          "text": "Irrégulière",
+          "correct": true
+        },
+        {
+          "text": "Supernova"
+        }
+      ],
+      "explication": "Les galaxies se classent en spirales, elliptiques et irrégulières. Naine blanche, pulsar et supernova concernent des étoiles."
+    },
+    {
+      "id": "es123",
+      "text": "Lesquelles sont des phases de la Lune ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Premier quartier",
+          "correct": true
+        },
+        {
+          "text": "Équinoxe"
+        },
+        {
+          "text": "Nouvelle Lune",
+          "correct": true
+        },
+        {
+          "text": "Aphélie"
+        },
+        {
+          "text": "Pleine Lune",
+          "correct": true
+        },
+        {
+          "text": "Éclipse"
+        }
+      ],
+      "explication": "La Lune passe par nouvelle Lune, premier quartier, pleine Lune et dernier quartier. Équinoxe, aphélie et éclipse ne sont pas des phases."
+    },
+    {
+      "id": "es124",
+      "text": "Lesquelles sont des parties du Soleil ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le noyau",
+          "correct": true
+        },
+        {
+          "text": "La lithosphère"
+        },
+        {
+          "text": "La photosphère",
+          "correct": true
+        },
+        {
+          "text": "L'ionosphère"
+        },
+        {
+          "text": "La couronne",
+          "correct": true
+        },
+        {
+          "text": "Le manteau"
+        }
+      ],
+      "explication": "Le Soleil comprend un noyau, une photosphère (surface visible) et une couronne. Lithosphère, ionosphère et manteau sont des termes terrestres."
+    },
+    {
+      "id": "es125",
+      "text": "Lesquelles sont plus grosses que la Terre ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Mars"
+        },
+        {
+          "text": "Jupiter",
+          "correct": true
+        },
+        {
+          "text": "Mercure"
+        },
+        {
+          "text": "Neptune",
+          "correct": true
+        }
+      ],
+      "explication": "Jupiter (11 fois le diamètre terrestre) et Neptune (près de 4 fois) dépassent la Terre ; Mars et Mercure sont plus petites."
+    },
+    {
+      "id": "es126",
+      "text": "Lesquels ont envoyé des humains dans l'espace par leurs propres moyens ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La Russie",
+          "correct": true
+        },
+        {
+          "text": "Le Japon"
+        },
+        {
+          "text": "Les États-Unis",
+          "correct": true
+        },
+        {
+          "text": "La France"
+        },
+        {
+          "text": "La Chine",
+          "correct": true
+        },
+        {
+          "text": "L'Allemagne"
+        }
+      ],
+      "explication": "Seules la Russie (ex-URSS), les États-Unis et la Chine ont lancé leurs propres équipages ; la France et l'Allemagne passent par des partenaires."
+    },
+    {
+      "id": "es127",
+      "text": "Lesquels sont des noms de comètes ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Halley",
+          "correct": true
+        },
+        {
+          "text": "Phobos"
+        },
+        {
+          "text": "Hale-Bopp",
+          "correct": true
+        },
+        {
+          "text": "Cérès"
+        },
+        {
+          "text": "Tchouri",
+          "correct": true
+        },
+        {
+          "text": "Callisto"
+        }
+      ],
+      "explication": "Halley (tous les 76 ans), Hale-Bopp (1997) et Tchouri (visitée par Rosetta) sont des comètes. Phobos, Cérès et Callisto n'en sont pas."
+    },
+    {
+      "id": "es128",
+      "text": "Lesquelles n'ont aucune lune ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Terre"
+        },
+        {
+          "text": "Mercure",
+          "correct": true
+        },
+        {
+          "text": "Mars"
+        },
+        {
+          "text": "Vénus",
+          "correct": true
+        }
+      ],
+      "explication": "Mercure et Vénus n'ont aucun satellite naturel ; la Terre en a un et Mars deux (Phobos et Déimos)."
+    },
+    {
+      "id": "es129",
+      "text": "Lesquelles sont visibles à l'œil nu depuis la Terre ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Neptune"
+        },
+        {
+          "text": "Mars",
+          "correct": true
+        },
+        {
+          "text": "Vénus",
+          "correct": true
+        },
+        {
+          "text": "Pluton"
+        }
+      ],
+      "explication": "Vénus et Mars se voient sans instrument ; Neptune et Pluton sont bien trop faibles et lointaines."
+    },
+    {
+      "id": "es130",
+      "text": "Lesquelles ont réussi à se poser sur la Lune ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Chang'e 4",
+          "correct": true
+        },
+        {
+          "text": "Cassini"
+        },
+        {
+          "text": "Chandrayaan-3",
+          "correct": true
+        },
+        {
+          "text": "Juno"
+        },
+        {
+          "text": "Luna 9",
+          "correct": true
+        },
+        {
+          "text": "Galileo"
+        }
+      ],
+      "explication": "Luna 9 (1966), Chang'e 4 (2019, face cachée) et Chandrayaan-3 (2023) se sont posées sur la Lune ; Cassini, Juno et Galileo ont visité d'autres planètes."
+    },
+    {
+      "id": "es131",
+      "text": "Lesquels sont des stades de la vie d'une étoile ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Comète"
+        },
+        {
+          "text": "Géante rouge",
+          "correct": true
+        },
+        {
+          "text": "Astéroïde"
+        },
+        {
+          "text": "Naine blanche",
+          "correct": true
+        },
+        {
+          "text": "Protoétoile",
+          "correct": true
+        },
+        {
+          "text": "Météorite"
+        }
+      ],
+      "explication": "Une étoile naît en protoétoile, devient géante rouge puis, si elle est comme le Soleil, naine blanche. Comètes, astéroïdes et météorites ne sont pas des étoiles."
+    },
+    {
+      "id": "es132",
+      "text": "Lesquels orbitent autour de la Terre ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Curiosity"
+        },
+        {
+          "text": "La Lune",
+          "correct": true
+        },
+        {
+          "text": "Voyager 1"
+        },
+        {
+          "text": "L'ISS",
+          "correct": true
+        },
+        {
+          "text": "Hubble",
+          "correct": true
+        },
+        {
+          "text": "Philae"
+        }
+      ],
+      "explication": "La Lune, l'ISS et Hubble gravitent autour de la Terre. Curiosity roule sur Mars, Voyager 1 est dans l'espace interstellaire, Philae s'est posé sur une comète."
+    },
+    {
+      "id": "es133",
+      "text": "Lesquelles sont vraies à propos de Vénus ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Elle possède deux lunes"
+        },
+        {
+          "text": "Elle tourne à l'envers",
+          "correct": true
+        },
+        {
+          "text": "Elle est plus petite que Mars"
+        },
+        {
+          "text": "Atmosphère riche en CO₂",
+          "correct": true
+        }
+      ],
+      "explication": "Vénus tourne dans le sens rétrograde et son atmosphère est composée à 96 % de CO₂. Elle n'a pas de lune et dépasse Mars en taille."
+    },
+    {
+      "id": "es134",
+      "text": "Lesquels s'expliquent par la gravité ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Les aurores boréales"
+        },
+        {
+          "text": "Les marées",
+          "correct": true
+        },
+        {
+          "text": "Les saisons"
+        },
+        {
+          "text": "L'orbite de la Lune",
+          "correct": true
+        },
+        {
+          "text": "La chute des objets",
+          "correct": true
+        },
+        {
+          "text": "Le son dans le vide"
+        }
+      ],
+      "explication": "La gravité provoque les marées, retient la Lune en orbite et fait tomber les objets. Les aurores viennent du vent solaire, les saisons de l'inclinaison de la Terre."
+    },
+    {
+      "id": "es135",
+      "text": "Jupiter est une planète rocheuse.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Jupiter est une géante gazeuse, composée surtout d'hydrogène et d'hélium, sans surface solide bien définie."
+    },
+    {
+      "id": "es136",
+      "text": "Quelle est la température approximative à la surface du Soleil ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Environ 500 °C"
+        },
+        {
+          "text": "Environ 5 500 °C",
+          "correct": true
+        },
+        {
+          "text": "Environ 55 000 °C"
+        }
+      ],
+      "explication": "La photosphère du Soleil est à environ 5 500 °C ; le noyau, lui, atteint environ 15 millions de degrés."
+    },
+    {
+      "id": "es137",
+      "text": "Qui a découvert la planète Uranus en 1781 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Galilée"
+        },
+        {
+          "text": "Jean-Dominique Cassini"
+        },
+        {
+          "text": "William Herschel",
+          "correct": true
+        },
+        {
+          "text": "Urbain Le Verrier"
+        }
+      ],
+      "explication": "William Herschel a repéré Uranus avec son télescope en 1781 : c'est la première planète découverte à l'époque moderne."
+    },
+    {
+      "id": "es138",
+      "text": "Quel Français a prédit par le calcul l'existence de Neptune ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Pierre-Simon Laplace"
+        },
+        {
+          "text": "Urbain Le Verrier",
+          "correct": true
+        },
+        {
+          "text": "Charles Messier"
+        },
+        {
+          "text": "Camille Flammarion"
+        }
+      ],
+      "explication": "Urbain Le Verrier a déduit la position de Neptune des perturbations d'Uranus ; elle a été observée en 1846 par Galle à Berlin."
+    },
+    {
+      "id": "es139",
+      "text": "Quelle sonde a exploré Saturne et ses lunes de 2004 à 2017 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Juno"
+        },
+        {
+          "text": "Cassini",
+          "correct": true
+        },
+        {
+          "text": "Galileo"
+        },
+        {
+          "text": "Messenger"
+        }
+      ],
+      "explication": "La sonde Cassini-Huygens a orbité autour de Saturne pendant 13 ans avant de plonger volontairement dans son atmosphère en 2017."
+    },
+    {
+      "id": "es140",
+      "text": "Quel pays a posé la sonde Chandrayaan-3 près du pôle sud lunaire en 2023 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Japon"
+        },
+        {
+          "text": "Chine"
+        },
+        {
+          "text": "L'Inde",
+          "correct": true
+        },
+        {
+          "text": "Israël"
+        }
+      ],
+      "explication": "En août 2023, l'Inde est devenue le quatrième pays à se poser sur la Lune et le premier près de son pôle sud."
+    },
+    {
+      "id": "es141",
+      "text": "Quelle sonde européenne a accompagné la comète Tchouri en 2014-2016 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Giotto"
+        },
+        {
+          "text": "Mars Express"
+        },
+        {
+          "text": "Rosetta",
+          "correct": true
+        },
+        {
+          "text": "Huygens"
+        }
+      ],
+      "explication": "Rosetta, de l'ESA, a orbité autour de la comète 67P/Tchourioumov-Guérassimenko pendant deux ans et largué Philae."
+    },
+    {
+      "id": "es142",
+      "text": "Quel atterrisseur s'est posé sur Titan en 2005 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Philae"
+        },
+        {
+          "text": "Huygens",
+          "correct": true
+        },
+        {
+          "text": "Viking"
+        },
+        {
+          "text": "Galileo"
+        }
+      ],
+      "explication": "La sonde européenne Huygens, larguée par Cassini, a atterri sur Titan le 14 janvier 2005 : premier atterrissage dans le système solaire externe."
+    },
+    {
+      "id": "es143",
+      "text": "Quel vaisseau russe, utilisé depuis 1967, transporte des astronautes ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Apollo"
+        },
+        {
+          "text": "Gemini"
+        },
+        {
+          "text": "Soyouz",
+          "correct": true
+        },
+        {
+          "text": "Shenzhou"
+        }
+      ],
+      "explication": "Soyouz vole depuis 1967 et reste l'un des vaisseaux habités les plus fiables et les plus utilisés de l'histoire."
+    },
+    {
+      "id": "es144",
+      "text": "Quelle station spatiale soviétique puis russe est retombée sur Terre en 2001 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Skylab"
+        },
+        {
+          "text": "Mir",
+          "correct": true
+        },
+        {
+          "text": "Tiangong 1"
+        }
+      ],
+      "explication": "Mir, en orbite de 1986 à 2001, a été désorbitée volontairement et s'est désintégrée au-dessus du Pacifique."
+    },
+    {
+      "id": "es145",
+      "text": "Quelle navette américaine a explosé peu après son décollage en 1986 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Columbia"
+        },
+        {
+          "text": "Challenger",
+          "correct": true
+        },
+        {
+          "text": "Discovery"
+        },
+        {
+          "text": "Atlantis"
+        }
+      ],
+      "explication": "Challenger s'est désintégrée 73 secondes après son décollage le 28 janvier 1986, à cause d'un joint défaillant sur un propulseur."
+    },
+    {
+      "id": "es146",
+      "text": "Où est placé le télescope spatial James Webb ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "En orbite basse"
+        },
+        {
+          "text": "Sur la Lune"
+        },
+        {
+          "text": "Au point de Lagrange L2",
+          "correct": true
+        },
+        {
+          "text": "Autour de Mars"
+        }
+      ],
+      "explication": "Webb est au point L2, à environ 1,5 million de km de la Terre, où il reste à l'ombre de son grand bouclier thermique."
+    },
+    {
+      "id": "es147",
+      "text": "À quelle distance moyenne la Lune se trouve-t-elle de la Terre ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "38 400 km"
+        },
+        {
+          "text": "384 000 km",
+          "correct": true
+        },
+        {
+          "text": "3 840 000 km"
+        }
+      ],
+      "explication": "La Lune orbite à environ 384 400 km de la Terre ; sa lumière met un peu plus d'une seconde à nous parvenir."
+    },
+    {
+      "id": "es148",
+      "text": "Quelle est la vitesse de la lumière dans le vide ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "3 000 km/s"
+        },
+        {
+          "text": "30 000 km/s"
+        },
+        {
+          "text": "300 000 km/s",
+          "correct": true
+        }
+      ],
+      "explication": "La lumière parcourt environ 299 792 km chaque seconde dans le vide, soit près de 300 000 km/s."
+    },
+    {
+      "id": "es149",
+      "text": "Quelle est la plus petite planète du système solaire ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Mars"
+        },
+        {
+          "text": "Vénus"
+        },
+        {
+          "text": "Mercure",
+          "correct": true
+        }
+      ],
+      "explication": "Mercure mesure environ 4 880 km de diamètre, à peine plus que le tiers de celui de la Terre."
+    },
+    {
+      "id": "es150",
+      "text": "Saturne est plus dense que l'eau.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "La densité moyenne de Saturne est d'environ 0,69 g/cm³, inférieure à celle de l'eau : elle flotterait dans un océan assez grand."
+    },
+    {
+      "id": "es151",
+      "text": "Quelle est la plus grosse des deux lunes de Mars ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Phobos",
+          "correct": true
+        },
+        {
+          "text": "Déimos"
+        }
+      ],
+      "explication": "Phobos mesure environ 22 km de diamètre, Déimos environ 12 km ; toutes deux sont de petits corps irréguliers."
+    },
+    {
+      "id": "es152",
+      "text": "Quelle lune de Jupiter possède des volcans actifs ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Europe"
+        },
+        {
+          "text": "Callisto"
+        },
+        {
+          "text": "Ganymède"
+        },
+        {
+          "text": "Io",
+          "correct": true
+        }
+      ],
+      "explication": "Io, chauffée par les marées de Jupiter, est le corps le plus volcanique du système solaire, avec des centaines de volcans actifs."
+    },
+    {
+      "id": "es153",
+      "text": "Quelle lune de Saturne projette des geysers de vapeur d'eau ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Titan"
+        },
+        {
+          "text": "Encelade",
+          "correct": true
+        },
+        {
+          "text": "Mimas"
+        },
+        {
+          "text": "Rhéa"
+        }
+      ],
+      "explication": "Encelade éjecte de la vapeur d'eau et de la glace par des fissures près de son pôle sud, signe d'un océan souterrain."
+    },
+    {
+      "id": "es154",
+      "text": "Quelle lune de Neptune tourne en sens inverse de sa planète ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Charon"
+        },
+        {
+          "text": "Triton",
+          "correct": true
+        },
+        {
+          "text": "Titan"
+        }
+      ],
+      "explication": "Triton a une orbite rétrograde, ce qui suggère qu'elle est un objet de la ceinture de Kuiper capturé par Neptune."
+    },
+    {
+      "id": "es155",
+      "text": "Quelle est la plus grande lune de Pluton ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Nix"
+        },
+        {
+          "text": "Hydre"
+        },
+        {
+          "text": "Charon",
+          "correct": true
+        },
+        {
+          "text": "Styx"
+        }
+      ],
+      "explication": "Charon, d'un diamètre d'environ 1 200 km, est si grosse par rapport à Pluton que les deux astres tournent autour d'un point situé entre eux."
+    },
+    {
+      "id": "es156",
+      "text": "Même la lumière ne peut pas s'échapper de l'horizon d'un trou noir.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Au-delà de l'horizon des événements, la vitesse de libération dépasse celle de la lumière : rien ne peut en ressortir."
+    },
+    {
+      "id": "es157",
+      "text": "La Lune montre toujours la même face à la Terre.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Sa rotation propre dure autant que sa révolution autour de la Terre (environ 27,3 jours) : on parle de rotation synchrone."
+    },
+    {
+      "id": "es158",
+      "text": "Sur Vénus, le Soleil se lève à l'ouest.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Vénus tourne dans le sens rétrograde, à l'inverse de la plupart des planètes : le Soleil s'y lève à l'ouest et s'y couche à l'est."
+    },
+    {
+      "id": "es159",
+      "text": "Dans quelle constellation se trouve l'étoile Sirius ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Orion"
+        },
+        {
+          "text": "Le Grand Chien",
+          "correct": true
+        },
+        {
+          "text": "Le Taureau"
+        },
+        {
+          "text": "Le Cygne"
+        }
+      ],
+      "explication": "Sirius, surnommée « l'étoile du Chien », est l'étoile principale du Grand Chien, qui suit Orion dans le ciel d'hiver."
+    },
+    {
+      "id": "es160",
+      "text": "Quel amas, surnommé les Sept Sœurs, brille dans la constellation du Taureau ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La Voie lactée"
+        },
+        {
+          "text": "Les Pléiades",
+          "correct": true
+        },
+        {
+          "text": "La Couronne"
+        },
+        {
+          "text": "Le Grand Chien"
+        }
+      ],
+      "explication": "Les Pléiades forment un amas d'étoiles jeunes et bleutées, visible à l'œil nu, à environ 440 années-lumière."
+    },
+    {
+      "id": "es161",
+      "text": "Quelle sonde a atteint l'espace interstellaire en premier, en 2012 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Voyager 2"
+        },
+        {
+          "text": "Pioneer 10"
+        },
+        {
+          "text": "Voyager 1",
+          "correct": true
+        }
+      ],
+      "explication": "Voyager 1 a franchi l'héliopause en août 2012 ; Voyager 2 l'a franchie en 2018."
+    },
+    {
+      "id": "es162",
+      "text": "Combien de temps l'ISS met-elle pour faire le tour de la Terre ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Environ 10 minutes"
+        },
+        {
+          "text": "Environ 90 minutes",
+          "correct": true
+        },
+        {
+          "text": "Environ 24 heures"
+        },
+        {
+          "text": "Environ 7 jours"
+        }
+      ],
+      "explication": "À 28 000 km/h environ et 400 km d'altitude, l'ISS boucle une orbite en 90 minutes, soit 16 levers de Soleil par jour."
+    },
+    {
+      "id": "es163",
+      "text": "Quelle entreprise a développé la fusée réutilisable Falcon 9 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Blue Origin"
+        },
+        {
+          "text": "Boeing"
+        },
+        {
+          "text": "Arianespace"
+        },
+        {
+          "text": "SpaceX",
+          "correct": true
+        }
+      ],
+      "explication": "SpaceX a fait atterrir pour la première fois le premier étage d'une Falcon 9 en décembre 2015, pour le réutiliser."
+    },
+    {
+      "id": "es164",
+      "text": "Dans quel état de la matière se trouve surtout le Soleil ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Solide"
+        },
+        {
+          "text": "Liquide"
+        },
+        {
+          "text": "Gaz neutre"
+        },
+        {
+          "text": "Plasma",
+          "correct": true
+        }
+      ],
+      "explication": "À plusieurs millions de degrés dans son noyau, le Soleil est un plasma : un gaz ionisé où les électrons sont séparés des noyaux."
+    },
+    {
+      "id": "es165",
+      "text": "Comment appelle-t-on une étoile à neutrons qui émet des pulsations régulières ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Un pulsar",
+          "correct": true
+        },
+        {
+          "text": "Un quasar"
+        },
+        {
+          "text": "Une nova"
+        }
+      ],
+      "explication": "Un pulsar est une étoile à neutrons en rotation rapide dont le faisceau radio nous balaie périodiquement, comme un phare."
+    },
+    {
+      "id": "es166",
+      "text": "Quel est l'âge approximatif de l'Univers, depuis le Big Bang ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "4,5 milliards d'années"
+        },
+        {
+          "text": "13,8 milliards d'années",
+          "correct": true
+        },
+        {
+          "text": "138 milliards d'années"
+        }
+      ],
+      "explication": "Les mesures du fond diffus cosmologique donnent un âge d'environ 13,8 milliards d'années ; les 4,5 milliards sont l'âge de la Terre."
+    },
+    {
+      "id": "es167",
+      "text": "Quel est le plus gros objet de la ceinture d'astéroïdes ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Vesta"
+        },
+        {
+          "text": "Cérès",
+          "correct": true
+        },
+        {
+          "text": "Pallas"
+        },
+        {
+          "text": "Éros"
+        }
+      ],
+      "explication": "Cérès, d'environ 940 km de diamètre, contient à elle seule près du tiers de la masse de la ceinture ; c'est aussi une planète naine."
+    },
+    {
+      "id": "es168",
+      "text": "Quelle planète du système solaire est la plus dense ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Mercure"
+        },
+        {
+          "text": "Saturne"
+        },
+        {
+          "text": "Mars"
+        },
+        {
+          "text": "La Terre",
+          "correct": true
+        }
+      ],
+      "explication": "La Terre (5,51 g/cm³) est légèrement plus dense que Mercure (5,43 g/cm³), grâce à son gros noyau de fer et à la compression de sa gravité."
+    },
+    {
+      "id": "es169",
+      "text": "Quel astronome a montré que les planètes suivent des orbites elliptiques ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Ptolémée"
+        },
+        {
+          "text": "Tycho Brahe"
+        },
+        {
+          "text": "Johannes Kepler",
+          "correct": true
+        },
+        {
+          "text": "Copernic"
+        }
+      ],
+      "explication": "À partir des mesures de Tycho Brahe, Kepler a établi en 1609 que les planètes décrivent des ellipses dont le Soleil occupe un foyer."
     }
   ]
 }

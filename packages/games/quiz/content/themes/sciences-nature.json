@@ -10,1122 +10,3517 @@
       "text": "Que mesure un thermomètre ?",
       "seconds": 12,
       "choices": [
-        {"text": "La température", "correct": true},
-        {"text": "La pression"},
-        {"text": "L'humidité"}
-      ]
+        {
+          "text": "La température",
+          "correct": true
+        },
+        {
+          "text": "La pression"
+        },
+        {
+          "text": "L'humidité"
+        }
+      ],
+      "explication": "Un thermomètre mesure la température, en degrés Celsius ou Fahrenheit ; la pression se mesure au baromètre et l'humidité à l'hygromètre."
     },
     {
       "id": "sn02",
       "text": "Comment s'appellent les particules de charge négative qui tournent autour du noyau d'un atome ?",
       "seconds": 20,
       "choices": [
-        {"text": "Les ions"},
-        {"text": "Les électrons", "correct": true},
-        {"text": "Les protons"},
-        {"text": "Les neutrons"}
-      ]
+        {
+          "text": "Les ions"
+        },
+        {
+          "text": "Les électrons",
+          "correct": true
+        },
+        {
+          "text": "Les protons"
+        },
+        {
+          "text": "Les neutrons"
+        }
+      ],
+      "explication": "Les électrons portent une charge négative et gravitent autour du noyau, qui contient les protons (positifs) et les neutrons (neutres)."
     },
     {
       "id": "sn03",
       "text": "Le Soleil est une étoile.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le Soleil est une naine jaune : une boule de gaz où la fusion de l'hydrogène en hélium produit lumière et chaleur."
     },
     {
       "id": "sn04",
       "text": "Quelle planète est la plus proche du Soleil ?",
       "seconds": 15,
       "choices": [
-        {"text": "Vénus"},
-        {"text": "Mercure", "correct": true},
-        {"text": "Mars"},
-        {"text": "La Terre"}
-      ]
+        {
+          "text": "Vénus"
+        },
+        {
+          "text": "Mercure",
+          "correct": true
+        },
+        {
+          "text": "Mars"
+        },
+        {
+          "text": "La Terre"
+        }
+      ],
+      "explication": "Mercure orbite à environ 58 millions de km du Soleil, contre 108 millions pour Vénus et 150 millions pour la Terre."
     },
     {
       "id": "sn06",
       "text": "Quel gaz les plantes absorbent-elles pour la photosynthèse ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le dioxyde de carbone", "correct": true},
-        {"text": "L'azote"},
-        {"text": "L'oxygène"},
-        {"text": "L'hélium"}
-      ]
+        {
+          "text": "Le dioxyde de carbone",
+          "correct": true
+        },
+        {
+          "text": "L'azote"
+        },
+        {
+          "text": "L'oxygène"
+        },
+        {
+          "text": "L'hélium"
+        }
+      ],
+      "explication": "Les plantes absorbent le CO2 par leurs stomates et, grâce à la lumière, l'utilisent avec l'eau pour fabriquer des sucres."
     },
     {
       "id": "sn07",
       "text": "Comment s'appelle le passage de l'eau liquide à l'état de vapeur ?",
       "seconds": 20,
       "choices": [
-        {"text": "La congélation"},
-        {"text": "L'évaporation", "correct": true},
-        {"text": "La condensation"},
-        {"text": "La fusion"}
-      ]
+        {
+          "text": "La congélation"
+        },
+        {
+          "text": "L'évaporation",
+          "correct": true
+        },
+        {
+          "text": "La condensation"
+        },
+        {
+          "text": "La fusion"
+        }
+      ],
+      "explication": "L'évaporation est le passage du liquide au gaz ; la condensation est l'inverse, et la fusion est le passage du solide au liquide."
     },
     {
       "id": "sn08",
       "text": "Combien de pattes a un insecte ?",
       "seconds": 12,
       "choices": [
-        {"text": "8"},
-        {"text": "6", "correct": true},
-        {"text": "10"}
-      ]
+        {
+          "text": "8"
+        },
+        {
+          "text": "6",
+          "correct": true
+        },
+        {
+          "text": "10"
+        }
+      ],
+      "explication": "Les insectes ont un corps en trois parties (tête, thorax, abdomen) et six pattes ; les araignées, à huit pattes, sont des arachnides."
     },
     {
       "id": "sn09",
       "text": "L'eau bout à 100 °C au niveau de la mer.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "À la pression atmosphérique normale (1 013 hPa), l'eau pure bout à 100 °C ; en altitude, la pression baisse et l'ébullition survient plus tôt."
     },
     {
       "id": "sn11",
       "text": "Quel est le symbole chimique de l'or ?",
       "seconds": 15,
       "choices": [
-        {"text": "Au", "correct": true},
-        {"text": "Go"},
-        {"text": "Ag"},
-        {"text": "Or"}
-      ]
+        {
+          "text": "Au",
+          "correct": true
+        },
+        {
+          "text": "Go"
+        },
+        {
+          "text": "Ag"
+        },
+        {
+          "text": "Or"
+        }
+      ],
+      "explication": "Au vient du latin aurum. L'argent est Ag (argentum) ; « Go » et « Or » ne sont pas des symboles chimiques."
     },
     {
       "id": "sn12",
       "text": "Quel organe pompe le sang dans le corps ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le rein"},
-        {"text": "Le cœur", "correct": true},
-        {"text": "Les poumons"},
-        {"text": "Le foie"}
-      ]
+        {
+          "text": "Le rein"
+        },
+        {
+          "text": "Le cœur",
+          "correct": true
+        },
+        {
+          "text": "Les poumons"
+        },
+        {
+          "text": "Le foie"
+        }
+      ],
+      "explication": "Le cœur est un muscle qui se contracte environ 70 fois par minute au repos et propulse le sang dans tout le corps par les artères."
     },
     {
       "id": "sn13",
       "text": "Quelle force attire les objets vers le sol, dirigée vers le bas ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le frottement"},
-        {"text": "La tension"},
-        {"text": "La poussée d'Archimède"},
-        {"text": "Le poids", "correct": true}
-      ]
+        {
+          "text": "Le frottement"
+        },
+        {
+          "text": "La tension"
+        },
+        {
+          "text": "La poussée d'Archimède"
+        },
+        {
+          "text": "Le poids",
+          "correct": true
+        }
+      ],
+      "explication": "Le poids est la force d'attraction de la Terre sur un objet, dirigée vers son centre, donc vers le bas ; il se mesure en newtons."
     },
     {
       "id": "sn14",
       "text": "Quelle unité mesure la longueur dans le Système international ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le newton"},
-        {"text": "Le litre"},
-        {"text": "Le mètre", "correct": true},
-        {"text": "Le kilogramme"}
-      ]
+        {
+          "text": "Le newton"
+        },
+        {
+          "text": "Le litre"
+        },
+        {
+          "text": "Le mètre",
+          "correct": true
+        },
+        {
+          "text": "Le kilogramme"
+        }
+      ],
+      "explication": "Le mètre est l'unité de longueur du SI. Le newton mesure une force, le litre un volume et le kilogramme une masse."
     },
     {
       "id": "sn15",
       "text": "Comment s'appelle la partie de la cellule qui contient l'ADN ?",
       "seconds": 20,
       "choices": [
-        {"text": "La membrane"},
-        {"text": "Le cytoplasme"},
-        {"text": "Le ribosome"},
-        {"text": "Le noyau", "correct": true}
-      ]
+        {
+          "text": "La membrane"
+        },
+        {
+          "text": "Le cytoplasme"
+        },
+        {
+          "text": "Le ribosome"
+        },
+        {
+          "text": "Le noyau",
+          "correct": true
+        }
+      ],
+      "explication": "Le noyau renferme l'ADN, qui porte l'information génétique, dans les cellules des animaux, des plantes et des champignons."
     },
     {
       "id": "sn16",
       "text": "Quelle est la troisième planète à partir du Soleil ?",
       "seconds": 20,
       "choices": [
-        {"text": "Jupiter"},
-        {"text": "Vénus"},
-        {"text": "La Terre", "correct": true},
-        {"text": "Mars"}
-      ]
+        {
+          "text": "Jupiter"
+        },
+        {
+          "text": "Vénus"
+        },
+        {
+          "text": "La Terre",
+          "correct": true
+        },
+        {
+          "text": "Mars"
+        }
+      ],
+      "explication": "La Terre est à environ 150 millions de km du Soleil, après Mercure et Vénus ; Mars est la quatrième."
     },
     {
       "id": "sn17",
       "text": "Lesquels de ces éléments sont des gaz à température ambiante ?",
       "seconds": 25,
       "choices": [
-        {"text": "L'hélium", "correct": true},
-        {"text": "L'oxygène", "correct": true},
-        {"text": "Le fer"},
-        {"text": "L'azote", "correct": true},
-        {"text": "L'or"},
-        {"text": "Le mercure"}
-      ]
+        {
+          "text": "L'hélium",
+          "correct": true
+        },
+        {
+          "text": "L'oxygène",
+          "correct": true
+        },
+        {
+          "text": "Le fer"
+        },
+        {
+          "text": "L'azote",
+          "correct": true
+        },
+        {
+          "text": "L'or"
+        },
+        {
+          "text": "Le mercure"
+        }
+      ],
+      "explication": "À température ambiante, l'hélium, l'oxygène et l'azote sont gazeux ; le fer et l'or sont solides, le mercure est liquide."
     },
     {
       "id": "sn18",
       "text": "Quel est le plus grand océan de la Terre ?",
       "seconds": 12,
       "choices": [
-        {"text": "L'océan Indien"},
-        {"text": "L'océan Pacifique", "correct": true},
-        {"text": "L'océan Atlantique"}
-      ]
+        {
+          "text": "L'océan Indien"
+        },
+        {
+          "text": "L'océan Pacifique",
+          "correct": true
+        },
+        {
+          "text": "L'océan Atlantique"
+        }
+      ],
+      "explication": "Le Pacifique couvre environ 165 millions de km², près d'un tiers du globe, soit plus que toutes les terres émergées réunies."
     },
     {
       "id": "sn19",
       "text": "Que se passe-t-il sur Terre quand la Lune passe exactement entre la Terre et le Soleil ?",
       "seconds": 20,
       "choices": [
-        {"text": "Une éclipse de Lune"},
-        {"text": "Un lever de Soleil"},
-        {"text": "Une aurore boréale"},
-        {"text": "Une éclipse de Soleil", "correct": true}
-      ]
+        {
+          "text": "Une éclipse de Lune"
+        },
+        {
+          "text": "Un lever de Soleil"
+        },
+        {
+          "text": "Une aurore boréale"
+        },
+        {
+          "text": "Une éclipse de Soleil",
+          "correct": true
+        }
+      ],
+      "explication": "Quand la Lune s'aligne entre le Soleil et la Terre, son ombre balaie une zone du globe : c'est une éclipse de Soleil."
     },
     {
       "id": "sn20",
       "text": "Comment s'appelle la couche tout au centre de la Terre ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le noyau", "correct": true},
-        {"text": "La croûte"},
-        {"text": "L'atmosphère"},
-        {"text": "Le manteau"}
-      ]
+        {
+          "text": "Le noyau",
+          "correct": true
+        },
+        {
+          "text": "La croûte"
+        },
+        {
+          "text": "L'atmosphère"
+        },
+        {
+          "text": "Le manteau"
+        }
+      ],
+      "explication": "Le noyau, composé surtout de fer et de nickel, est la couche la plus interne, sous le manteau et la croûte."
     },
     {
       "id": "sn21",
       "text": "Les baleines sont des poissons.",
       "seconds": 10,
       "choices": [
-        {"text": "Faux", "correct": true},
-        {"text": "Vrai"}
-      ]
+        {
+          "text": "Faux",
+          "correct": true
+        },
+        {
+          "text": "Vrai"
+        }
+      ],
+      "explication": "Les baleines sont des mammifères : elles respirent par des poumons, allaitent leurs petits et sont à sang chaud."
     },
     {
       "id": "sn22",
       "text": "Quelle est la formule chimique de l'eau ?",
       "seconds": 15,
       "choices": [
-        {"text": "NaCl"},
-        {"text": "CO2"},
-        {"text": "O2"},
-        {"text": "H2O", "correct": true}
-      ]
+        {
+          "text": "NaCl"
+        },
+        {
+          "text": "CO2"
+        },
+        {
+          "text": "O2"
+        },
+        {
+          "text": "H2O",
+          "correct": true
+        }
+      ],
+      "explication": "Une molécule d'eau est formée de deux atomes d'hydrogène (H2) et d'un atome d'oxygène (O)."
     },
     {
       "id": "sn23",
       "text": "Lesquelles de ces planètes sont des planètes telluriques (rocheuses) ?",
       "seconds": 25,
       "choices": [
-        {"text": "Vénus", "correct": true},
-        {"text": "Jupiter"},
-        {"text": "Saturne"},
-        {"text": "Neptune"},
-        {"text": "Mercure", "correct": true},
-        {"text": "Mars", "correct": true}
-      ]
+        {
+          "text": "Vénus",
+          "correct": true
+        },
+        {
+          "text": "Jupiter"
+        },
+        {
+          "text": "Saturne"
+        },
+        {
+          "text": "Neptune"
+        },
+        {
+          "text": "Mercure",
+          "correct": true
+        },
+        {
+          "text": "Mars",
+          "correct": true
+        }
+      ],
+      "explication": "Mercure, Vénus, la Terre et Mars sont petites et rocheuses. Jupiter, Saturne et Neptune sont des géantes gazeuses ou glacées."
     },
     {
       "id": "sn24",
       "text": "Lesquels de ces animaux sont des mammifères ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le requin"},
-        {"text": "Le crocodile"},
-        {"text": "Le pingouin"},
-        {"text": "Le dauphin", "correct": true},
-        {"text": "La chauve-souris", "correct": true},
-        {"text": "L'ornithorynque", "correct": true}
-      ]
+        {
+          "text": "Le requin"
+        },
+        {
+          "text": "Le crocodile"
+        },
+        {
+          "text": "Le pingouin"
+        },
+        {
+          "text": "Le dauphin",
+          "correct": true
+        },
+        {
+          "text": "La chauve-souris",
+          "correct": true
+        },
+        {
+          "text": "L'ornithorynque",
+          "correct": true
+        }
+      ],
+      "explication": "Dauphin, chauve-souris et ornithorynque allaitent leurs petits. Requin (poisson), crocodile (reptile) et pingouin (oiseau) non."
     },
     {
       "id": "sn25",
       "text": "Combien de planètes compte le système solaire ?",
       "seconds": 15,
       "choices": [
-        {"text": "7"},
-        {"text": "9"},
-        {"text": "10"},
-        {"text": "8", "correct": true}
-      ]
+        {
+          "text": "7"
+        },
+        {
+          "text": "9"
+        },
+        {
+          "text": "10"
+        },
+        {
+          "text": "8",
+          "correct": true
+        }
+      ],
+      "explication": "Depuis 2006, Pluton est classée planète naine : il reste huit planètes, de Mercure à Neptune."
     },
     {
       "id": "sn26",
       "text": "Quel métal est liquide à température ambiante ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le mercure", "correct": true},
-        {"text": "Le fer"},
-        {"text": "Le cuivre"},
-        {"text": "Le plomb"}
-      ]
+        {
+          "text": "Le mercure",
+          "correct": true
+        },
+        {
+          "text": "Le fer"
+        },
+        {
+          "text": "Le cuivre"
+        },
+        {
+          "text": "Le plomb"
+        }
+      ],
+      "explication": "Le mercure fond à environ -39 °C : il est liquide à température ambiante, alors que fer, cuivre et plomb restent solides."
     },
     {
       "id": "sn27",
       "text": "Lesquelles de ces unités mesurent une énergie ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le newton"},
-        {"text": "Le watt"},
-        {"text": "Le joule", "correct": true},
-        {"text": "Le volt"},
-        {"text": "Le kilowattheure", "correct": true},
-        {"text": "La calorie", "correct": true}
-      ]
+        {
+          "text": "Le newton"
+        },
+        {
+          "text": "Le watt"
+        },
+        {
+          "text": "Le joule",
+          "correct": true
+        },
+        {
+          "text": "Le volt"
+        },
+        {
+          "text": "Le kilowattheure",
+          "correct": true
+        },
+        {
+          "text": "La calorie",
+          "correct": true
+        }
+      ],
+      "explication": "Le joule est l'unité d'énergie du SI ; le kilowattheure (3,6 millions de J) et la calorie (4,18 J) en sont d'autres. Le watt mesure une puissance."
     },
     {
       "id": "sn28",
       "text": "Quel organe des plantes réalise surtout la photosynthèse ?",
       "seconds": 12,
       "choices": [
-        {"text": "Les feuilles", "correct": true},
-        {"text": "Les racines"},
-        {"text": "Les fleurs"}
-      ]
+        {
+          "text": "Les feuilles",
+          "correct": true
+        },
+        {
+          "text": "Les racines"
+        },
+        {
+          "text": "Les fleurs"
+        }
+      ],
+      "explication": "Les feuilles sont riches en chlorophylle et captent la lumière ; leurs stomates laissent entrer le CO2 nécessaire à la photosynthèse."
     },
     {
       "id": "sn29",
       "text": "Quelle est l'unité de la puissance électrique ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le joule"},
-        {"text": "Le volt"},
-        {"text": "L'ampère"},
-        {"text": "Le watt", "correct": true}
-      ]
+        {
+          "text": "Le joule"
+        },
+        {
+          "text": "Le volt"
+        },
+        {
+          "text": "L'ampère"
+        },
+        {
+          "text": "Le watt",
+          "correct": true
+        }
+      ],
+      "explication": "Le watt mesure la puissance : 1 W = 1 joule par seconde. Le joule est une énergie, le volt une tension et l'ampère une intensité."
     },
     {
       "id": "sn31",
       "text": "Qui a formulé la loi de la gravitation universelle ?",
       "seconds": 15,
       "choices": [
-        {"text": "Isaac Newton", "correct": true},
-        {"text": "Albert Einstein"},
-        {"text": "Galilée"},
-        {"text": "Marie Curie"}
-      ]
+        {
+          "text": "Isaac Newton",
+          "correct": true
+        },
+        {
+          "text": "Albert Einstein"
+        },
+        {
+          "text": "Galilée"
+        },
+        {
+          "text": "Marie Curie"
+        }
+      ],
+      "explication": "Newton a publié cette loi en 1687 : deux masses s'attirent avec une force proportionnelle à leurs masses et à l'inverse du carré de leur distance."
     },
     {
       "id": "sn32",
       "text": "Que se passe-t-il quand on rapproche deux pôles nord de deux aimants ?",
       "seconds": 17,
       "choices": [
-        {"text": "Rien ne se passera"},
-        {"text": "Ils vont se repousser", "correct": true},
-        {"text": "Ils vont s'attirer"}
-      ]
+        {
+          "text": "Rien ne se passera"
+        },
+        {
+          "text": "Ils vont se repousser",
+          "correct": true
+        },
+        {
+          "text": "Ils vont s'attirer"
+        }
+      ],
+      "explication": "Deux pôles identiques se repoussent et deux pôles opposés s'attirent : c'est la règle de base du magnétisme."
     },
     {
       "id": "sn33",
       "text": "Quel scientifique a découvert la pénicilline en 1928 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Alexander Fleming", "correct": true},
-        {"text": "Louis Pasteur"},
-        {"text": "Pierre Curie"},
-        {"text": "Robert Koch"}
-      ]
+        {
+          "text": "Alexander Fleming",
+          "correct": true
+        },
+        {
+          "text": "Louis Pasteur"
+        },
+        {
+          "text": "Pierre Curie"
+        },
+        {
+          "text": "Robert Koch"
+        }
+      ],
+      "explication": "Fleming a remarqué en 1928 qu'une moisissure, Penicillium, tuait des bactéries : la découverte a ouvert l'ère des antibiotiques."
     },
     {
       "id": "sn34",
       "text": "Lesquelles de ces roches sont sédimentaires ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le granit"},
-        {"text": "Le calcaire", "correct": true},
-        {"text": "Le grès", "correct": true},
-        {"text": "Le marbre"},
-        {"text": "La craie", "correct": true},
-        {"text": "Le basalte"}
-      ]
+        {
+          "text": "Le granit"
+        },
+        {
+          "text": "Le calcaire",
+          "correct": true
+        },
+        {
+          "text": "Le grès",
+          "correct": true
+        },
+        {
+          "text": "Le marbre"
+        },
+        {
+          "text": "La craie",
+          "correct": true
+        },
+        {
+          "text": "Le basalte"
+        }
+      ],
+      "explication": "Calcaire, grès et craie se forment par accumulation de sédiments. Granit et basalte sont magmatiques, le marbre est métamorphique."
     },
     {
       "id": "sn35",
       "text": "Lesquels de ces matériaux conduisent bien l'électricité ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le cuivre", "correct": true},
-        {"text": "Le verre"},
-        {"text": "Le bois sec"},
-        {"text": "Le caoutchouc"},
-        {"text": "L'aluminium", "correct": true},
-        {"text": "L'argent", "correct": true}
-      ]
+        {
+          "text": "Le cuivre",
+          "correct": true
+        },
+        {
+          "text": "Le verre"
+        },
+        {
+          "text": "Le bois sec"
+        },
+        {
+          "text": "Le caoutchouc"
+        },
+        {
+          "text": "L'aluminium",
+          "correct": true
+        },
+        {
+          "text": "L'argent",
+          "correct": true
+        }
+      ],
+      "explication": "Les métaux comme le cuivre, l'aluminium et l'argent ont des électrons libres qui circulent facilement ; verre, bois sec et caoutchouc sont isolants."
     },
     {
       "id": "sn36",
       "text": "Quelle est la plus petite unité du vivant ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le tissu"},
-        {"text": "La cellule", "correct": true},
-        {"text": "L'atome"},
-        {"text": "L'organe"}
-      ]
+        {
+          "text": "Le tissu"
+        },
+        {
+          "text": "La cellule",
+          "correct": true
+        },
+        {
+          "text": "L'atome"
+        },
+        {
+          "text": "L'organe"
+        }
+      ],
+      "explication": "La cellule est la plus petite unité capable d'assurer les fonctions du vivant. L'atome est plus petit mais n'est pas vivant."
     },
     {
       "id": "sn37",
       "text": "Quel phénomène sépare la lumière blanche en arc-en-ciel quand elle traverse un prisme ?",
       "seconds": 20,
       "choices": [
-        {"text": "La réflexion"},
-        {"text": "La diffraction"},
-        {"text": "La dispersion de la lumière", "correct": true},
-        {"text": "L'absorption"}
-      ]
+        {
+          "text": "La réflexion"
+        },
+        {
+          "text": "La diffraction"
+        },
+        {
+          "text": "La dispersion de la lumière",
+          "correct": true
+        },
+        {
+          "text": "L'absorption"
+        }
+      ],
+      "explication": "Chaque couleur est déviée d'un angle différent par le verre du prisme : la lumière blanche se disperse en spectre, du rouge au violet."
     },
     {
       "id": "sn39",
       "text": "Le son se propage dans le vide.",
       "seconds": 10,
       "choices": [
-        {"text": "Faux", "correct": true},
-        {"text": "Vrai"}
-      ]
+        {
+          "text": "Faux",
+          "correct": true
+        },
+        {
+          "text": "Vrai"
+        }
+      ],
+      "explication": "Le son est une vibration de la matière (air, eau, solide) : sans matière, comme dans le vide spatial, il ne peut pas se propager."
     },
     {
       "id": "sn40",
       "text": "Quel est le gaz le plus abondant dans l'atmosphère ?",
       "seconds": 20,
       "choices": [
-        {"text": "L'hélium"},
-        {"text": "L'hydrogène"},
-        {"text": "L'argon"},
-        {"text": "Le CO2"},
-        {"text": "L'oxygène"},
-        {"text": "L'azote", "correct": true}
-      ]
+        {
+          "text": "L'hélium"
+        },
+        {
+          "text": "L'hydrogène"
+        },
+        {
+          "text": "L'argon"
+        },
+        {
+          "text": "Le CO2"
+        },
+        {
+          "text": "L'oxygène"
+        },
+        {
+          "text": "L'azote",
+          "correct": true
+        }
+      ],
+      "explication": "L'air contient environ 78 % d'azote, 21 % d'oxygène et moins de 1 % d'argon, de CO2 et d'autres gaz."
     },
     {
       "id": "sn41",
       "text": "Quel gaz la plante rejette-t-elle lors de la photosynthèse ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le CO2"},
-        {"text": "L'hydrogène"},
-        {"text": "L'azote"},
-        {"text": "L'oxygène", "correct": true}
-      ]
+        {
+          "text": "Le CO2"
+        },
+        {
+          "text": "L'hydrogène"
+        },
+        {
+          "text": "L'azote"
+        },
+        {
+          "text": "L'oxygène",
+          "correct": true
+        }
+      ],
+      "explication": "La photosynthèse transforme le CO2 et l'eau en sucres et libère de l'oxygène : c'est l'origine de l'O2 de notre atmosphère."
     },
     {
       "id": "sn42",
       "text": "Lesquelles de ces particules se trouvent dans le noyau d'un atome ?",
       "seconds": 25,
       "choices": [
-        {"text": "Les protons", "correct": true},
-        {"text": "Les photons"},
-        {"text": "Les électrons"},
-        {"text": "Les neutrons", "correct": true}
-      ]
+        {
+          "text": "Les protons",
+          "correct": true
+        },
+        {
+          "text": "Les photons"
+        },
+        {
+          "text": "Les électrons"
+        },
+        {
+          "text": "Les neutrons",
+          "correct": true
+        }
+      ],
+      "explication": "Le noyau est fait de protons et de neutrons. Les électrons orbitent autour du noyau ; les photons sont des grains de lumière."
     },
     {
       "id": "sn43",
       "text": "Quelle forme a la molécule d'ADN ?",
       "seconds": 20,
       "choices": [
-        {"text": "Un cercle"},
-        {"text": "Une simple spirale"},
-        {"text": "Une double hélice", "correct": true},
-        {"text": "Une étoile"}
-      ]
+        {
+          "text": "Un cercle"
+        },
+        {
+          "text": "Une simple spirale"
+        },
+        {
+          "text": "Une double hélice",
+          "correct": true
+        },
+        {
+          "text": "Une étoile"
+        }
+      ],
+      "explication": "Watson et Crick l'ont décrite en 1953 : deux brins enroulés l'un autour de l'autre, reliés par des paires de bases."
     },
     {
       "id": "sn44",
       "text": "Lesquels de ces scientifiques ont reçu un prix Nobel ?",
       "seconds": 25,
       "choices": [
-        {"text": "Galilée"},
-        {"text": "Isaac Newton"},
-        {"text": "Charles Darwin"},
-        {"text": "Niels Bohr", "correct": true},
-        {"text": "Albert Einstein", "correct": true},
-        {"text": "Marie Curie", "correct": true}
-      ]
+        {
+          "text": "Galilée"
+        },
+        {
+          "text": "Isaac Newton"
+        },
+        {
+          "text": "Charles Darwin"
+        },
+        {
+          "text": "Niels Bohr",
+          "correct": true
+        },
+        {
+          "text": "Albert Einstein",
+          "correct": true
+        },
+        {
+          "text": "Marie Curie",
+          "correct": true
+        }
+      ],
+      "explication": "Einstein (1921), Marie Curie (1903 et 1911) et Bohr (1922) ont été primés. Galilée, Newton et Darwin sont morts avant la création des Nobel (1901)."
     },
     {
       "id": "sn45",
       "text": "Lesquels de ces êtres vivants fabriquent leur nourriture par photosynthèse ?",
       "seconds": 25,
       "choices": [
-        {"text": "L'algue verte", "correct": true},
-        {"text": "Le chêne", "correct": true},
-        {"text": "Le champignon"},
-        {"text": "L'araignée"},
-        {"text": "L'escargot"},
-        {"text": "La fougère", "correct": true}
-      ]
+        {
+          "text": "L'algue verte",
+          "correct": true
+        },
+        {
+          "text": "Le chêne",
+          "correct": true
+        },
+        {
+          "text": "Le champignon"
+        },
+        {
+          "text": "L'araignée"
+        },
+        {
+          "text": "L'escargot"
+        },
+        {
+          "text": "La fougère",
+          "correct": true
+        }
+      ],
+      "explication": "L'algue verte, le chêne et la fougère contiennent de la chlorophylle. Champignon, araignée et escargot se nourrissent d'autres êtres vivants."
     },
     {
       "id": "sn46",
       "text": "Quelle est l'unité de la fréquence ?",
       "seconds": 12,
       "choices": [
-        {"text": "Le hertz", "correct": true},
-        {"text": "Le newton"},
-        {"text": "Le pascal"}
-      ]
+        {
+          "text": "Le hertz",
+          "correct": true
+        },
+        {
+          "text": "Le newton"
+        },
+        {
+          "text": "Le pascal"
+        }
+      ],
+      "explication": "Le hertz (Hz) compte les cycles par seconde : 1 Hz = 1 oscillation par seconde. Le pascal est une pression, le newton une force."
     },
     {
       "id": "sn47",
       "text": "Comment appelle-t-on le passage de l'état solide à l'état liquide ?",
       "seconds": 15,
       "choices": [
-        {"text": "La fusion", "correct": true},
-        {"text": "La condensation"},
-        {"text": "La sublimation"},
-        {"text": "La solidification"}
-      ]
+        {
+          "text": "La fusion",
+          "correct": true
+        },
+        {
+          "text": "La condensation"
+        },
+        {
+          "text": "La sublimation"
+        },
+        {
+          "text": "La solidification"
+        }
+      ],
+      "explication": "La fusion fait passer un solide à l'état liquide, comme un glaçon qui fond à 0 °C ; le passage inverse est la solidification."
     },
     {
       "id": "sn48",
       "text": "Lesquelles de ces énergies sont renouvelables ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le gaz naturel"},
-        {"text": "L'énergie éolienne", "correct": true},
-        {"text": "Le charbon"},
-        {"text": "L'énergie hydraulique", "correct": true},
-        {"text": "L'énergie solaire", "correct": true},
-        {"text": "Le pétrole"}
-      ]
+        {
+          "text": "Le gaz naturel"
+        },
+        {
+          "text": "L'énergie éolienne",
+          "correct": true
+        },
+        {
+          "text": "Le charbon"
+        },
+        {
+          "text": "L'énergie hydraulique",
+          "correct": true
+        },
+        {
+          "text": "L'énergie solaire",
+          "correct": true
+        },
+        {
+          "text": "Le pétrole"
+        }
+      ],
+      "explication": "Le vent, l'eau et le soleil se renouvellent naturellement. Charbon, pétrole et gaz naturel sont des ressources fossiles qui s'épuisent."
     },
     {
       "id": "sn49",
       "text": "Quel savant a élaboré la théorie de la relativité ?",
       "seconds": 15,
       "choices": [
-        {"text": "Max Planck"},
-        {"text": "Isaac Newton"},
-        {"text": "Albert Einstein", "correct": true},
-        {"text": "Niels Bohr"}
-      ]
+        {
+          "text": "Max Planck"
+        },
+        {
+          "text": "Isaac Newton"
+        },
+        {
+          "text": "Albert Einstein",
+          "correct": true
+        },
+        {
+          "text": "Niels Bohr"
+        }
+      ],
+      "explication": "Einstein a publié la relativité restreinte en 1905 et la relativité générale en 1915, qui décrit la gravitation comme une courbure de l'espace-temps."
     },
     {
       "id": "sn50",
       "text": "Lesquels de ces gaz contribuent à l'effet de serre ?",
       "seconds": 25,
       "choices": [
-        {"text": "L'hélium"},
-        {"text": "Le méthane", "correct": true},
-        {"text": "La vapeur d'eau", "correct": true},
-        {"text": "Le néon"},
-        {"text": "L'argon"},
-        {"text": "Le dioxyde de carbone", "correct": true}
-      ]
+        {
+          "text": "L'hélium"
+        },
+        {
+          "text": "Le méthane",
+          "correct": true
+        },
+        {
+          "text": "La vapeur d'eau",
+          "correct": true
+        },
+        {
+          "text": "Le néon"
+        },
+        {
+          "text": "L'argon"
+        },
+        {
+          "text": "Le dioxyde de carbone",
+          "correct": true
+        }
+      ],
+      "explication": "Le CO2, le méthane et la vapeur d'eau absorbent le rayonnement infrarouge et retiennent la chaleur. Hélium, néon et argon n'ont pas cet effet."
     },
     {
       "id": "sn51",
       "text": "Quelle est la formule chimique du dioxyde de carbone ?",
       "seconds": 20,
       "choices": [
-        {"text": "H2O"},
-        {"text": "CH4"},
-        {"text": "CO"},
-        {"text": "CO2", "correct": true}
-      ]
+        {
+          "text": "H2O"
+        },
+        {
+          "text": "CH4"
+        },
+        {
+          "text": "CO"
+        },
+        {
+          "text": "CO2",
+          "correct": true
+        }
+      ],
+      "explication": "Le CO2 est formé d'un atome de carbone et de deux atomes d'oxygène. Le CO (monoxyde) n'a qu'un oxygène ; CH4 est le méthane."
     },
     {
       "id": "sn52",
       "text": "Comment s'appelle la galaxie qui contient notre Système solaire ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le Sombrero"},
-        {"text": "Andromède"},
-        {"text": "La Voie lactée", "correct": true},
-        {"text": "Le Grand Nuage"}
-      ]
+        {
+          "text": "Le Sombrero"
+        },
+        {
+          "text": "Andromède"
+        },
+        {
+          "text": "La Voie lactée",
+          "correct": true
+        },
+        {
+          "text": "Le Grand Nuage"
+        }
+      ],
+      "explication": "Le Système solaire se trouve dans un bras de la Voie lactée, galaxie spirale d'environ 100 000 années-lumière de diamètre."
     },
     {
       "id": "sn53",
       "text": "Comment s'appelle la roche en fusion qui s'écoule d'un volcan en éruption ?",
       "seconds": 20,
       "choices": [
-        {"text": "La pierre ponce"},
-        {"text": "Le magma"},
-        {"text": "La lave", "correct": true},
-        {"text": "La cendre"}
-      ]
+        {
+          "text": "La pierre ponce"
+        },
+        {
+          "text": "Le magma"
+        },
+        {
+          "text": "La lave",
+          "correct": true
+        },
+        {
+          "text": "La cendre"
+        }
+      ],
+      "explication": "Sous terre, la roche fondue s'appelle magma ; une fois sortie du volcan et répandue en surface, on parle de lave."
     },
     {
       "id": "sn54",
       "text": "Quelle est la vitesse de la lumière dans le vide, environ ?",
       "seconds": 15,
       "choices": [
-        {"text": "3 000 km/s"},
-        {"text": "30 000 km/s"},
-        {"text": "300 000 km/h"},
-        {"text": "300 000 km/s", "correct": true}
-      ]
+        {
+          "text": "3 000 km/s"
+        },
+        {
+          "text": "30 000 km/s"
+        },
+        {
+          "text": "300 000 km/h"
+        },
+        {
+          "text": "300 000 km/s",
+          "correct": true
+        }
+      ],
+      "explication": "La lumière parcourt environ 299 792 km/s dans le vide, soit près de 300 000 km/s ou 1,08 milliard de km/h."
     },
     {
       "id": "sn55",
       "text": "Lesquels de ces animaux sont des insectes ?",
       "seconds": 25,
       "choices": [
-        {"text": "L'escargot"},
-        {"text": "La libellule", "correct": true},
-        {"text": "La coccinelle", "correct": true},
-        {"text": "Le scorpion"},
-        {"text": "La fourmi", "correct": true},
-        {"text": "L'araignée"}
-      ]
+        {
+          "text": "L'escargot"
+        },
+        {
+          "text": "La libellule",
+          "correct": true
+        },
+        {
+          "text": "La coccinelle",
+          "correct": true
+        },
+        {
+          "text": "Le scorpion"
+        },
+        {
+          "text": "La fourmi",
+          "correct": true
+        },
+        {
+          "text": "L'araignée"
+        }
+      ],
+      "explication": "Libellule, coccinelle et fourmi ont six pattes. L'escargot est un mollusque ; scorpion et araignée sont des arachnides à huit pattes."
     },
     {
       "id": "sn56",
       "text": "Un litre correspond à un décimètre cube.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Un décimètre cube est un cube de 10 cm de côté, soit 1 000 cm³ : exactement un litre."
     },
     {
       "id": "sn58",
       "text": "Quel est l'os le plus long du corps humain ?",
       "seconds": 20,
       "choices": [
-        {"text": "La clavicule"},
-        {"text": "Le fémur", "correct": true},
-        {"text": "Le tibia"},
-        {"text": "Le péroné"},
-        {"text": "Le radius"},
-        {"text": "L'humérus"}
-      ]
+        {
+          "text": "La clavicule"
+        },
+        {
+          "text": "Le fémur",
+          "correct": true
+        },
+        {
+          "text": "Le tibia"
+        },
+        {
+          "text": "Le péroné"
+        },
+        {
+          "text": "Le radius"
+        },
+        {
+          "text": "L'humérus"
+        }
+      ],
+      "explication": "Le fémur, dans la cuisse, mesure environ le quart de la taille d'un adulte : c'est l'os le plus long et le plus solide du corps."
     },
     {
       "id": "sn59",
       "text": "Quel est le pH d'une solution neutre à 25 °C ?",
       "seconds": 15,
       "choices": [
-        {"text": "0"},
-        {"text": "7", "correct": true},
-        {"text": "10"},
-        {"text": "14"}
-      ]
+        {
+          "text": "0"
+        },
+        {
+          "text": "7",
+          "correct": true
+        },
+        {
+          "text": "10"
+        },
+        {
+          "text": "14"
+        }
+      ],
+      "explication": "À 25 °C, une solution neutre comme l'eau pure a autant d'ions H+ que d'ions HO- : son pH vaut 7. En dessous c'est acide, au-dessus basique."
     },
     {
       "id": "sn60",
       "text": "Lesquels de ces organes font partie de l'appareil digestif ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le cœur"},
-        {"text": "Le poumon"},
-        {"text": "L'œsophage", "correct": true},
-        {"text": "L'intestin grêle", "correct": true},
-        {"text": "Le rein"},
-        {"text": "L'estomac", "correct": true}
-      ]
+        {
+          "text": "Le cœur"
+        },
+        {
+          "text": "Le poumon"
+        },
+        {
+          "text": "L'œsophage",
+          "correct": true
+        },
+        {
+          "text": "L'intestin grêle",
+          "correct": true
+        },
+        {
+          "text": "Le rein"
+        },
+        {
+          "text": "L'estomac",
+          "correct": true
+        }
+      ],
+      "explication": "L'œsophage, l'estomac et l'intestin grêle assurent le trajet et la digestion des aliments. Cœur, poumon et rein relèvent d'autres appareils."
     },
     {
       "id": "sn61",
       "text": "Quel élément a pour numéro atomique 1 ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'hélium"},
-        {"text": "L'oxygène"},
-        {"text": "Le carbone"},
-        {"text": "L'hydrogène", "correct": true}
-      ]
+        {
+          "text": "L'hélium"
+        },
+        {
+          "text": "L'oxygène"
+        },
+        {
+          "text": "Le carbone"
+        },
+        {
+          "text": "L'hydrogène",
+          "correct": true
+        }
+      ],
+      "explication": "L'hydrogène, avec un seul proton, est l'élément n° 1 du tableau périodique et le plus abondant de l'Univers."
     },
     {
       "id": "sn62",
       "text": "Qui a mis au point le vaccin contre la rage en 1885 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Louis Pasteur", "correct": true},
-        {"text": "Edward Jenner"},
-        {"text": "Alexander Fleming"},
-        {"text": "Robert Koch"}
-      ]
+        {
+          "text": "Louis Pasteur",
+          "correct": true
+        },
+        {
+          "text": "Edward Jenner"
+        },
+        {
+          "text": "Alexander Fleming"
+        },
+        {
+          "text": "Robert Koch"
+        }
+      ],
+      "explication": "Pasteur a testé en 1885 son vaccin antirabique sur Joseph Meister, un jeune garçon mordu par un chien enragé, qui a survécu."
     },
     {
       "id": "sn63",
       "text": "Lesquelles de ces unités sont des unités de base du Système international ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le litre"},
-        {"text": "Le kilogramme", "correct": true},
-        {"text": "Le degré Celsius"},
-        {"text": "La seconde", "correct": true},
-        {"text": "Le newton"},
-        {"text": "Le mètre", "correct": true}
-      ]
+        {
+          "text": "Le litre"
+        },
+        {
+          "text": "Le kilogramme",
+          "correct": true
+        },
+        {
+          "text": "Le degré Celsius"
+        },
+        {
+          "text": "La seconde",
+          "correct": true
+        },
+        {
+          "text": "Le newton"
+        },
+        {
+          "text": "Le mètre",
+          "correct": true
+        }
+      ],
+      "explication": "Le mètre, le kilogramme et la seconde sont des unités de base du SI. Le litre et le degré Celsius n'en sont pas ; le newton est dérivé."
     },
     {
       "id": "sn64",
       "text": "Quelle couche de l'atmosphère contient la plupart des nuages ?",
       "seconds": 15,
       "choices": [
-        {"text": "La troposphère", "correct": true},
-        {"text": "L'exosphère"},
-        {"text": "La stratosphère"},
-        {"text": "La mésosphère"}
-      ]
+        {
+          "text": "La troposphère",
+          "correct": true
+        },
+        {
+          "text": "L'exosphère"
+        },
+        {
+          "text": "La stratosphère"
+        },
+        {
+          "text": "La mésosphère"
+        }
+      ],
+      "explication": "La troposphère, jusqu'à 8 à 15 km d'altitude, contient presque toute la vapeur d'eau : c'est là que se forment nuages et météo."
     },
     {
       "id": "sn65",
       "text": "Marie Curie a reçu des prix Nobel dans deux disciplines différentes.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Marie Curie a reçu le Nobel de physique en 1903 (radioactivité) puis celui de chimie en 1911 (découverte du polonium et du radium)."
     },
     {
       "id": "sn67",
       "text": "Quelle particule porte une charge électrique négative ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le positon"},
-        {"text": "L'électron", "correct": true},
-        {"text": "Le proton"},
-        {"text": "Le neutron"},
-        {"text": "Le noyau"},
-        {"text": "Le photon"}
-      ]
+        {
+          "text": "Le positon"
+        },
+        {
+          "text": "L'électron",
+          "correct": true
+        },
+        {
+          "text": "Le proton"
+        },
+        {
+          "text": "Le neutron"
+        },
+        {
+          "text": "Le noyau"
+        },
+        {
+          "text": "Le photon"
+        }
+      ],
+      "explication": "L'électron porte une charge négative ; le proton est positif et le neutron neutre. Le positon est l'antiparticule positive de l'électron."
     },
     {
       "id": "sn69",
       "text": "Qui a découvert la radioactivité en 1896 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Pierre Curie"},
-        {"text": "Ernest Rutherford"},
-        {"text": "Henri Becquerel", "correct": true},
-        {"text": "Marie Curie"}
-      ]
+        {
+          "text": "Pierre Curie"
+        },
+        {
+          "text": "Ernest Rutherford"
+        },
+        {
+          "text": "Henri Becquerel",
+          "correct": true
+        },
+        {
+          "text": "Marie Curie"
+        }
+      ],
+      "explication": "Becquerel a observé en 1896 que des sels d'uranium impressionnent une plaque photographique, sans lumière : c'est la radioactivité."
     },
     {
       "id": "sn70",
       "text": "Lesquelles de ces couleurs font partie des sept de l'arc-en-ciel ?",
       "seconds": 25,
       "choices": [
-        {"text": "L'orange", "correct": true},
-        {"text": "L'indigo", "correct": true},
-        {"text": "Le gris"},
-        {"text": "Le violet", "correct": true},
-        {"text": "Le rose"},
-        {"text": "Le marron"}
-      ]
+        {
+          "text": "L'orange",
+          "correct": true
+        },
+        {
+          "text": "L'indigo",
+          "correct": true
+        },
+        {
+          "text": "Le gris"
+        },
+        {
+          "text": "Le violet",
+          "correct": true
+        },
+        {
+          "text": "Le rose"
+        },
+        {
+          "text": "Le marron"
+        }
+      ],
+      "explication": "Les sept couleurs sont rouge, orange, jaune, vert, bleu, indigo et violet. Gris, rose et marron n'en font pas partie."
     },
     {
       "id": "sn71",
       "text": "Quelle échelle sert à mesurer la dureté des minéraux ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'échelle de Beaufort"},
-        {"text": "L'échelle de Celsius"},
-        {"text": "L'échelle de Richter"},
-        {"text": "L'échelle de Mohs", "correct": true}
-      ]
+        {
+          "text": "L'échelle de Beaufort"
+        },
+        {
+          "text": "L'échelle de Celsius"
+        },
+        {
+          "text": "L'échelle de Richter"
+        },
+        {
+          "text": "L'échelle de Mohs",
+          "correct": true
+        }
+      ],
+      "explication": "L'échelle de Mohs classe dix minéraux de 1 (talc) à 10 (diamant) : un minéral raye ceux de dureté inférieure."
     },
     {
       "id": "sn73",
       "text": "Quelle famille de roches naît du refroidissement du magma ?",
       "seconds": 15,
       "choices": [
-        {"text": "Les roches magmatiques", "correct": true},
-        {"text": "Les roches calcaires"},
-        {"text": "Les roches métamorphiques"},
-        {"text": "Les roches sédimentaires"}
-      ]
+        {
+          "text": "Les roches magmatiques",
+          "correct": true
+        },
+        {
+          "text": "Les roches calcaires"
+        },
+        {
+          "text": "Les roches métamorphiques"
+        },
+        {
+          "text": "Les roches sédimentaires"
+        }
+      ],
+      "explication": "Le magma qui refroidit et cristallise donne les roches magmatiques, comme le granit (en profondeur) ou le basalte (en surface)."
     },
     {
       "id": "sn74",
       "text": "Lesquels de ces astres sont des satellites naturels ?",
       "seconds": 25,
       "choices": [
-        {"text": "La Lune", "correct": true},
-        {"text": "Vénus"},
-        {"text": "Io", "correct": true},
-        {"text": "Sirius"},
-        {"text": "Titan", "correct": true},
-        {"text": "La comète de Halley"}
-      ]
+        {
+          "text": "La Lune",
+          "correct": true
+        },
+        {
+          "text": "Vénus"
+        },
+        {
+          "text": "Io",
+          "correct": true
+        },
+        {
+          "text": "Sirius"
+        },
+        {
+          "text": "Titan",
+          "correct": true
+        },
+        {
+          "text": "La comète de Halley"
+        }
+      ],
+      "explication": "La Lune orbite autour de la Terre, Io autour de Jupiter et Titan autour de Saturne. Vénus est une planète, Sirius une étoile, Halley une comète."
     },
     {
       "id": "sn75",
       "text": "Quelle est l'unité de la quantité de matière ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le gramme"},
-        {"text": "Le kelvin"},
-        {"text": "Le candela"},
-        {"text": "La mole", "correct": true}
-      ]
+        {
+          "text": "Le gramme"
+        },
+        {
+          "text": "Le kelvin"
+        },
+        {
+          "text": "Le candela"
+        },
+        {
+          "text": "La mole",
+          "correct": true
+        }
+      ],
+      "explication": "La mole est l'une des 7 unités de base du SI : une mole contient environ 6,02 × 10²³ entités, le nombre d'Avogadro."
     },
     {
       "id": "sn76",
       "text": "Le diamant est le matériau naturel le plus dur.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le diamant est classé 10 sur l'échelle de Mohs, le maximum : il raye tous les autres minéraux naturels courants."
     },
     {
       "id": "sn77",
       "text": "Les champignons sont des végétaux.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Les champignons forment un règne à part : sans chlorophylle, ils se nourrissent de matière organique, un peu comme les animaux."
     },
     {
       "id": "sn78",
       "text": "Un virus est une cellule vivante.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Un virus n'a ni cellule ni métabolisme propre ; il ne se multiplie qu'en détournant la machinerie d'une cellule hôte."
     },
     {
       "id": "sn79",
       "text": "On mesure les séismes avec un sismographe.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Un sismographe enregistre les vibrations du sol lors d'un séisme ; la magnitude se calcule à partir de ces enregistrements."
     },
     {
       "id": "sn80",
       "text": "Le fer est attiré par un aimant.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le fer est ferromagnétique : un aimant l'attire, comme l'acier, le nickel et le cobalt. Cuivre et aluminium ne réagissent pas."
     },
     {
       "id": "sn81",
       "text": "La couche d'ozone protège la Terre d'une partie des rayons ultraviolets.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "L'ozone de la stratosphère absorbe une grande partie des UV-B et UV-C, nocifs pour les êtres vivants (cancers de la peau, cataracte)."
     },
     {
       "id": "sn82",
       "text": "Quels chercheurs ont décrit la structure de l'ADN en 1953 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Pasteur et Curie"},
-        {"text": "Mendel et Darwin"},
-        {"text": "Fleming et Salk"},
-        {"text": "Watson et Crick", "correct": true}
-      ]
+        {
+          "text": "Pasteur et Curie"
+        },
+        {
+          "text": "Mendel et Darwin"
+        },
+        {
+          "text": "Fleming et Salk"
+        },
+        {
+          "text": "Watson et Crick",
+          "correct": true
+        }
+      ],
+      "explication": "Watson et Crick ont proposé en 1953 le modèle de la double hélice, en s'appuyant sur les clichés de diffraction de Rosalind Franklin."
     },
     {
       "id": "sn83",
       "text": "Qui a proposé la théorie de l'évolution par sélection naturelle ?",
       "seconds": 15,
       "choices": [
-        {"text": "Gregor Mendel"},
-        {"text": "Louis Pasteur"},
-        {"text": "Charles Darwin", "correct": true},
-        {"text": "Jean-Baptiste Lamarck"}
-      ]
+        {
+          "text": "Gregor Mendel"
+        },
+        {
+          "text": "Louis Pasteur"
+        },
+        {
+          "text": "Charles Darwin",
+          "correct": true
+        },
+        {
+          "text": "Jean-Baptiste Lamarck"
+        }
+      ],
+      "explication": "Darwin expose en 1859, dans De l'origine des espèces, que les individus les mieux adaptés survivent et se reproduisent davantage."
     },
     {
       "id": "sn84",
       "text": "Qui est considéré comme le père de la génétique, grâce à ses pois ?",
       "seconds": 15,
       "choices": [
-        {"text": "Charles Darwin"},
-        {"text": "Gregor Mendel", "correct": true},
-        {"text": "Louis Pasteur"},
-        {"text": "Carl von Linné"}
-      ]
+        {
+          "text": "Charles Darwin"
+        },
+        {
+          "text": "Gregor Mendel",
+          "correct": true
+        },
+        {
+          "text": "Louis Pasteur"
+        },
+        {
+          "text": "Carl von Linné"
+        }
+      ],
+      "explication": "Mendel, moine morave, a croisé des pois dans les années 1860 et en a déduit les lois de l'hérédité, avant que le mot « gène » existe."
     },
     {
       "id": "sn85",
       "text": "Qui a inventé la pile électrique en 1800 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Alessandro Volta", "correct": true},
-        {"text": "Thomas Edison"},
-        {"text": "Nikola Tesla"},
-        {"text": "Michael Faraday"}
-      ]
+        {
+          "text": "Alessandro Volta",
+          "correct": true
+        },
+        {
+          "text": "Thomas Edison"
+        },
+        {
+          "text": "Nikola Tesla"
+        },
+        {
+          "text": "Michael Faraday"
+        }
+      ],
+      "explication": "Volta a présenté sa pile en 1800 : un empilement de disques de zinc et de cuivre séparés par du tissu imbibé d'eau salée. Le volt porte son nom."
     },
     {
       "id": "sn86",
       "text": "Quel savant grec aurait crié « Eurêka ! » dans son bain ?",
       "seconds": 15,
       "choices": [
-        {"text": "Euclide"},
-        {"text": "Pythagore"},
-        {"text": "Thalès"},
-        {"text": "Archimède", "correct": true}
-      ]
+        {
+          "text": "Euclide"
+        },
+        {
+          "text": "Pythagore"
+        },
+        {
+          "text": "Thalès"
+        },
+        {
+          "text": "Archimède",
+          "correct": true
+        }
+      ],
+      "explication": "Selon la légende, Archimède découvre dans son bain que tout corps plongé dans un fluide subit une poussée égale au poids du fluide déplacé."
     },
     {
       "id": "sn87",
       "text": "Quelle est l'unité de la tension électrique ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'ampère"},
-        {"text": "L'ohm"},
-        {"text": "Le volt", "correct": true},
-        {"text": "Le watt"}
-      ]
+        {
+          "text": "L'ampère"
+        },
+        {
+          "text": "L'ohm"
+        },
+        {
+          "text": "Le volt",
+          "correct": true
+        },
+        {
+          "text": "Le watt"
+        }
+      ],
+      "explication": "Le volt (V) mesure la tension électrique, la différence de potentiel entre deux points. L'ampère mesure l'intensité du courant."
     },
     {
       "id": "sn88",
       "text": "Quelle est l'unité de la résistance électrique ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le volt"},
-        {"text": "L'ohm", "correct": true},
-        {"text": "Le watt"},
-        {"text": "Le farad"}
-      ]
+        {
+          "text": "Le volt"
+        },
+        {
+          "text": "L'ohm",
+          "correct": true
+        },
+        {
+          "text": "Le watt"
+        },
+        {
+          "text": "Le farad"
+        }
+      ],
+      "explication": "L'ohm (Ω) mesure la résistance : la façon dont un conducteur s'oppose au passage du courant. Le farad mesure une capacité."
     },
     {
       "id": "sn89",
       "text": "Quelle est l'unité de la pression dans le Système international ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le pascal", "correct": true},
-        {"text": "Le newton"},
-        {"text": "Le joule"},
-        {"text": "Le bar"}
-      ]
+        {
+          "text": "Le pascal",
+          "correct": true
+        },
+        {
+          "text": "Le newton"
+        },
+        {
+          "text": "Le joule"
+        },
+        {
+          "text": "Le bar"
+        }
+      ],
+      "explication": "Le pascal (Pa) vaut un newton par mètre carré. Le bar, qui vaut 100 000 Pa, est répandu mais n'est pas une unité du SI."
     },
     {
       "id": "sn90",
       "text": "Quel est le symbole chimique du sodium ?",
       "seconds": 15,
       "choices": [
-        {"text": "So"},
-        {"text": "S"},
-        {"text": "N"},
-        {"text": "Na", "correct": true}
-      ]
+        {
+          "text": "So"
+        },
+        {
+          "text": "S"
+        },
+        {
+          "text": "N"
+        },
+        {
+          "text": "Na",
+          "correct": true
+        }
+      ],
+      "explication": "Na vient du latin natrium. S est le symbole du soufre et N celui de l'azote."
     },
     {
       "id": "sn91",
       "text": "Quelle est la formule chimique du sel de table ?",
       "seconds": 15,
       "choices": [
-        {"text": "KCl"},
-        {"text": "CaCO3"},
-        {"text": "NaCl", "correct": true},
-        {"text": "NaOH"}
-      ]
+        {
+          "text": "KCl"
+        },
+        {
+          "text": "CaCO3"
+        },
+        {
+          "text": "NaCl",
+          "correct": true
+        },
+        {
+          "text": "NaOH"
+        }
+      ],
+      "explication": "Le sel de table est du chlorure de sodium : un atome de sodium (Na) lié à un atome de chlore (Cl)."
     },
     {
       "id": "sn92",
       "text": "Quel type de roche est le marbre ?",
       "seconds": 15,
       "choices": [
-        {"text": "Une roche volcanique"},
-        {"text": "Une roche métamorphique", "correct": true},
-        {"text": "Une roche sédimentaire"},
-        {"text": "Une roche magmatique"}
-      ]
+        {
+          "text": "Une roche volcanique"
+        },
+        {
+          "text": "Une roche métamorphique",
+          "correct": true
+        },
+        {
+          "text": "Une roche sédimentaire"
+        },
+        {
+          "text": "Une roche magmatique"
+        }
+      ],
+      "explication": "Le marbre naît du calcaire transformé par la chaleur et la pression en profondeur : c'est une roche métamorphique."
     },
     {
       "id": "sn93",
       "text": "Quel organe de la plante absorbe l'eau du sol ?",
       "seconds": 15,
       "choices": [
-        {"text": "Les racines", "correct": true},
-        {"text": "Les feuilles"},
-        {"text": "La tige"},
-        {"text": "Les fleurs"}
-      ]
+        {
+          "text": "Les racines",
+          "correct": true
+        },
+        {
+          "text": "Les feuilles"
+        },
+        {
+          "text": "La tige"
+        },
+        {
+          "text": "Les fleurs"
+        }
+      ],
+      "explication": "Les racines, grâce à leurs poils absorbants, puisent l'eau et les sels minéraux du sol, qui montent ensuite vers les feuilles par la tige."
     },
     {
       "id": "sn94",
       "text": "Comment s'appelle le pigment vert des plantes ?",
       "seconds": 15,
       "choices": [
-        {"text": "La mélanine"},
-        {"text": "L'hémoglobine"},
-        {"text": "La kératine"},
-        {"text": "La chlorophylle", "correct": true}
-      ]
+        {
+          "text": "La mélanine"
+        },
+        {
+          "text": "L'hémoglobine"
+        },
+        {
+          "text": "La kératine"
+        },
+        {
+          "text": "La chlorophylle",
+          "correct": true
+        }
+      ],
+      "explication": "La chlorophylle, dans les chloroplastes, absorbe la lumière rouge et bleue et reflète le vert, d'où la couleur des feuilles."
     },
     {
       "id": "sn95",
       "text": "Comment appelle-t-on un animal qui mange des plantes et de la viande ?",
       "seconds": 15,
       "choices": [
-        {"text": "Un carnivore"},
-        {"text": "Un herbivore"},
-        {"text": "Un omnivore", "correct": true},
-        {"text": "Un insectivore"}
-      ]
+        {
+          "text": "Un carnivore"
+        },
+        {
+          "text": "Un herbivore"
+        },
+        {
+          "text": "Un omnivore",
+          "correct": true
+        },
+        {
+          "text": "Un insectivore"
+        }
+      ],
+      "explication": "Un omnivore, comme l'humain, l'ours ou le sanglier, a un régime à la fois végétal et animal. L'herbivore mange des plantes, le carnivore de la viande."
     },
     {
       "id": "sn96",
       "text": "Quelle science étudie les fossiles ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'entomologie"},
-        {"text": "La paléontologie", "correct": true},
-        {"text": "La géologie"},
-        {"text": "L'ornithologie"}
-      ]
+        {
+          "text": "L'entomologie"
+        },
+        {
+          "text": "La paléontologie",
+          "correct": true
+        },
+        {
+          "text": "La géologie"
+        },
+        {
+          "text": "L'ornithologie"
+        }
+      ],
+      "explication": "La paléontologie étudie les fossiles, restes ou traces d'êtres vivants anciens, pour reconstituer l'histoire de la vie."
     },
     {
       "id": "sn97",
       "text": "Qu'est-ce qui provoque les marées ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'attraction de la Lune", "correct": true},
-        {"text": "Les vents"},
-        {"text": "Les courants"},
-        {"text": "La rotation du Soleil"}
-      ]
+        {
+          "text": "L'attraction de la Lune",
+          "correct": true
+        },
+        {
+          "text": "Les vents"
+        },
+        {
+          "text": "Les courants"
+        },
+        {
+          "text": "La rotation du Soleil"
+        }
+      ],
+      "explication": "La Lune, et dans une moindre mesure le Soleil, attirent les océans par gravité : l'eau se soulève, d'où deux marées hautes par jour environ."
     },
     {
       "id": "sn98",
       "text": "Comment s'appelle l'échelle qui mesure la magnitude d'un séisme ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'échelle de Beaufort"},
-        {"text": "L'échelle de Mohs"},
-        {"text": "L'échelle de Kelvin"},
-        {"text": "L'échelle de Richter", "correct": true}
-      ]
+        {
+          "text": "L'échelle de Beaufort"
+        },
+        {
+          "text": "L'échelle de Mohs"
+        },
+        {
+          "text": "L'échelle de Kelvin"
+        },
+        {
+          "text": "L'échelle de Richter",
+          "correct": true
+        }
+      ],
+      "explication": "Charles Richter a créé son échelle en 1935 ; elle est logarithmique : un degré de plus libère environ 32 fois plus d'énergie."
     },
     {
       "id": "sn99",
       "text": "Quel instrument mesure la pression atmosphérique ?",
       "seconds": 15,
       "choices": [
-        {"text": "Un thermomètre"},
-        {"text": "Un anémomètre"},
-        {"text": "Un baromètre", "correct": true},
-        {"text": "Un hygromètre"}
-      ]
+        {
+          "text": "Un thermomètre"
+        },
+        {
+          "text": "Un anémomètre"
+        },
+        {
+          "text": "Un baromètre",
+          "correct": true
+        },
+        {
+          "text": "Un hygromètre"
+        }
+      ],
+      "explication": "Le baromètre mesure la pression de l'air, en hectopascals ; une baisse rapide annonce souvent du mauvais temps."
     },
     {
       "id": "sn100",
       "text": "Qui a créé le tableau périodique des éléments en 1869 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Antoine Lavoisier"},
-        {"text": "Dmitri Mendeleïev", "correct": true},
-        {"text": "Marie Curie"},
-        {"text": "John Dalton"}
-      ]
+        {
+          "text": "Antoine Lavoisier"
+        },
+        {
+          "text": "Dmitri Mendeleïev",
+          "correct": true
+        },
+        {
+          "text": "Marie Curie"
+        },
+        {
+          "text": "John Dalton"
+        }
+      ],
+      "explication": "Mendeleïev a classé les éléments par masse atomique croissante en 1869 et laissé des cases vides pour des éléments encore inconnus qu'il a prédits."
     },
     {
       "id": "sn101",
       "text": "Lesquels sont des états de la matière ?",
       "seconds": 25,
       "choices": [
-        {"text": "Sonore"},
-        {"text": "Électrique"},
-        {"text": "Solide", "correct": true},
-        {"text": "Magnétique"},
-        {"text": "Liquide", "correct": true},
-        {"text": "Gazeux", "correct": true}
-      ]
+        {
+          "text": "Sonore"
+        },
+        {
+          "text": "Électrique"
+        },
+        {
+          "text": "Solide",
+          "correct": true
+        },
+        {
+          "text": "Magnétique"
+        },
+        {
+          "text": "Liquide",
+          "correct": true
+        },
+        {
+          "text": "Gazeux",
+          "correct": true
+        }
+      ],
+      "explication": "Solide, liquide et gazeux sont les trois états usuels de la matière (le plasma est un quatrième). Le son, l'électricité et le magnétisme n'en sont pas."
     },
     {
       "id": "sn102",
       "text": "Lesquels sont des halogènes ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le fluor", "correct": true},
-        {"text": "Le sodium"},
-        {"text": "Le néon"},
-        {"text": "Le chlore", "correct": true},
-        {"text": "L'azote"},
-        {"text": "L'iode", "correct": true}
-      ]
+        {
+          "text": "Le fluor",
+          "correct": true
+        },
+        {
+          "text": "Le sodium"
+        },
+        {
+          "text": "Le néon"
+        },
+        {
+          "text": "Le chlore",
+          "correct": true
+        },
+        {
+          "text": "L'azote"
+        },
+        {
+          "text": "L'iode",
+          "correct": true
+        }
+      ],
+      "explication": "Les halogènes forment la 17e colonne du tableau : fluor, chlore, brome, iode. Sodium (alcalin), néon (gaz noble) et azote n'en sont pas."
     },
     {
       "id": "sn103",
       "text": "Lesquels sont des organes d'une plante ?",
       "seconds": 25,
       "choices": [
-        {"text": "La racine", "correct": true},
-        {"text": "La plume"},
-        {"text": "La tige", "correct": true},
-        {"text": "La feuille", "correct": true},
-        {"text": "La nageoire"},
-        {"text": "La branchie"}
-      ]
+        {
+          "text": "La racine",
+          "correct": true
+        },
+        {
+          "text": "La plume"
+        },
+        {
+          "text": "La tige",
+          "correct": true
+        },
+        {
+          "text": "La feuille",
+          "correct": true
+        },
+        {
+          "text": "La nageoire"
+        },
+        {
+          "text": "La branchie"
+        }
+      ],
+      "explication": "Racine, tige et feuille sont les organes d'une plante. Plume, nageoire et branchie sont des organes d'animaux."
     },
     {
       "id": "sn104",
       "text": "Lesquels sont des invertébrés ?",
       "seconds": 25,
       "choices": [
-        {"text": "La salamandre"},
-        {"text": "L'escargot", "correct": true},
-        {"text": "L'étoile de mer", "correct": true},
-        {"text": "Le requin"},
-        {"text": "La méduse", "correct": true},
-        {"text": "La grenouille"}
-      ]
+        {
+          "text": "La salamandre"
+        },
+        {
+          "text": "L'escargot",
+          "correct": true
+        },
+        {
+          "text": "L'étoile de mer",
+          "correct": true
+        },
+        {
+          "text": "Le requin"
+        },
+        {
+          "text": "La méduse",
+          "correct": true
+        },
+        {
+          "text": "La grenouille"
+        }
+      ],
+      "explication": "Escargot, étoile de mer et méduse n'ont pas de colonne vertébrale. Salamandre, requin et grenouille sont des vertébrés."
     },
     {
       "id": "sn105",
       "text": "Lesquelles sont des couches de l'atmosphère ?",
       "seconds": 25,
       "choices": [
-        {"text": "L'hydrosphère"},
-        {"text": "La lithosphère"},
-        {"text": "La thermosphère", "correct": true},
-        {"text": "La stratosphère", "correct": true},
-        {"text": "La mésosphère", "correct": true},
-        {"text": "La biosphère"}
-      ]
+        {
+          "text": "L'hydrosphère"
+        },
+        {
+          "text": "La lithosphère"
+        },
+        {
+          "text": "La thermosphère",
+          "correct": true
+        },
+        {
+          "text": "La stratosphère",
+          "correct": true
+        },
+        {
+          "text": "La mésosphère",
+          "correct": true
+        },
+        {
+          "text": "La biosphère"
+        }
+      ],
+      "explication": "L'atmosphère compte cinq couches : troposphère, stratosphère, mésosphère, thermosphère et exosphère. Hydro-, litho- et biosphère sont d'autres enveloppes terrestres."
     },
     {
       "id": "sn106",
       "text": "Lesquels sont des scientifiques français ?",
       "seconds": 25,
       "choices": [
-        {"text": "Antoine Lavoisier", "correct": true},
-        {"text": "Charles Darwin"},
-        {"text": "Galilée"},
-        {"text": "Henri Becquerel", "correct": true},
-        {"text": "Louis Pasteur", "correct": true},
-        {"text": "Isaac Newton"}
-      ]
+        {
+          "text": "Antoine Lavoisier",
+          "correct": true
+        },
+        {
+          "text": "Charles Darwin"
+        },
+        {
+          "text": "Galilée"
+        },
+        {
+          "text": "Henri Becquerel",
+          "correct": true
+        },
+        {
+          "text": "Louis Pasteur",
+          "correct": true
+        },
+        {
+          "text": "Isaac Newton"
+        }
+      ],
+      "explication": "Lavoisier (chimiste), Becquerel (physicien) et Pasteur (biologiste) sont français. Darwin et Newton sont britanniques, Galilée italien."
     },
     {
       "id": "sn107",
       "text": "Lesquels sont des phénomènes météorologiques ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le séisme"},
-        {"text": "L'éruption"},
-        {"text": "Le tsunami"},
-        {"text": "La grêle", "correct": true},
-        {"text": "Le brouillard", "correct": true},
-        {"text": "L'orage", "correct": true}
-      ]
+        {
+          "text": "Le séisme"
+        },
+        {
+          "text": "L'éruption"
+        },
+        {
+          "text": "Le tsunami"
+        },
+        {
+          "text": "La grêle",
+          "correct": true
+        },
+        {
+          "text": "Le brouillard",
+          "correct": true
+        },
+        {
+          "text": "L'orage",
+          "correct": true
+        }
+      ],
+      "explication": "Grêle, brouillard et orage se produisent dans l'atmosphère. Séisme, éruption et tsunami ont des causes géologiques."
     },
     {
       "id": "sn108",
       "text": "Lesquelles sont des sources d'énergie fossile ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le pétrole", "correct": true},
-        {"text": "L'éolien"},
-        {"text": "La géothermie"},
-        {"text": "Le solaire"},
-        {"text": "Le charbon", "correct": true},
-        {"text": "Le gaz naturel", "correct": true}
-      ]
+        {
+          "text": "Le pétrole",
+          "correct": true
+        },
+        {
+          "text": "L'éolien"
+        },
+        {
+          "text": "La géothermie"
+        },
+        {
+          "text": "Le solaire"
+        },
+        {
+          "text": "Le charbon",
+          "correct": true
+        },
+        {
+          "text": "Le gaz naturel",
+          "correct": true
+        }
+      ],
+      "explication": "Pétrole, charbon et gaz naturel proviennent de matière organique fossilisée pendant des millions d'années. Éolien, solaire et géothermie sont renouvelables."
+    },
+    {
+      "id": "sn109",
+      "text": "La Terre met environ 365 jours à faire le tour du Soleil.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux"
+        },
+        {
+          "text": "Vrai",
+          "correct": true
+        }
+      ],
+      "explication": "Une révolution complète dure environ 365,25 jours : d'où une année bissextile tous les quatre ans pour compenser."
+    },
+    {
+      "id": "sn110",
+      "text": "Quel est le plus grand organe du corps humain ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le foie"
+        },
+        {
+          "text": "Le cerveau"
+        },
+        {
+          "text": "La peau",
+          "correct": true
+        },
+        {
+          "text": "L'intestin"
+        }
+      ],
+      "explication": "La peau couvre environ 2 m² chez un adulte et pèse plusieurs kilos, plus que tout autre organe."
+    },
+    {
+      "id": "sn111",
+      "text": "Quelle planète est surnommée la planète rouge ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Jupiter"
+        },
+        {
+          "text": "Mars",
+          "correct": true
+        },
+        {
+          "text": "Vénus"
+        }
+      ],
+      "explication": "Sa surface est riche en oxyde de fer, la rouille, qui lui donne sa teinte rouge-orangé."
+    },
+    {
+      "id": "sn112",
+      "text": "Quelle est la plus grande planète du système solaire ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Saturne"
+        },
+        {
+          "text": "Neptune"
+        },
+        {
+          "text": "Uranus"
+        },
+        {
+          "text": "Jupiter",
+          "correct": true
+        }
+      ],
+      "explication": "Jupiter a un diamètre d'environ 140 000 km, soit plus de 11 fois celui de la Terre."
+    },
+    {
+      "id": "sn113",
+      "text": "Combien d'os compte le squelette d'un adulte, environ ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "106"
+        },
+        {
+          "text": "206",
+          "correct": true
+        },
+        {
+          "text": "306"
+        },
+        {
+          "text": "406"
+        }
+      ],
+      "explication": "Un bébé en a environ 300, mais beaucoup se soudent pendant la croissance : l'adulte en compte 206."
+    },
+    {
+      "id": "sn114",
+      "text": "Quel gaz remplit les ballons de baudruche qui s'envolent ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le CO2"
+        },
+        {
+          "text": "L'azote"
+        },
+        {
+          "text": "L'hélium",
+          "correct": true
+        },
+        {
+          "text": "L'oxygène"
+        }
+      ],
+      "explication": "L'hélium est environ sept fois moins dense que l'air : le ballon est poussé vers le haut, comme un bouchon dans l'eau."
+    },
+    {
+      "id": "sn115",
+      "text": "Quel est le plus grand animal de la planète ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "L'éléphant d'Afrique"
+        },
+        {
+          "text": "La baleine bleue",
+          "correct": true
+        },
+        {
+          "text": "Le requin-baleine"
+        },
+        {
+          "text": "Le cachalot"
+        }
+      ],
+      "explication": "La baleine bleue peut dépasser 25 m et 150 tonnes : c'est le plus grand animal connu ayant jamais vécu."
+    },
+    {
+      "id": "sn116",
+      "text": "Quel est l'animal terrestre le plus rapide ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le lion"
+        },
+        {
+          "text": "Le guépard",
+          "correct": true
+        },
+        {
+          "text": "L'autruche"
+        },
+        {
+          "text": "Le lièvre"
+        }
+      ],
+      "explication": "Le guépard atteint environ 100 km/h en pointe, sur quelques centaines de mètres seulement."
+    },
+    {
+      "id": "sn117",
+      "text": "Lesquels de ces animaux pondent des œufs ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le poulet",
+          "correct": true
+        },
+        {
+          "text": "Le chat"
+        },
+        {
+          "text": "L'ornithorynque",
+          "correct": true
+        },
+        {
+          "text": "Le dauphin"
+        },
+        {
+          "text": "Le lapin"
+        },
+        {
+          "text": "La tortue",
+          "correct": true
+        }
+      ],
+      "explication": "Oiseaux, reptiles et ornithorynque pondent des œufs ; chat, dauphin et lapin sont des mammifères qui mettent bas des petits."
+    },
+    {
+      "id": "sn118",
+      "text": "Les araignées sont des insectes.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Elles ont huit pattes et deux parties du corps : ce sont des arachnides. Un insecte a six pattes et trois parties."
+    },
+    {
+      "id": "sn119",
+      "text": "Quel organe filtre le sang et produit l'urine ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le foie"
+        },
+        {
+          "text": "Les reins",
+          "correct": true
+        },
+        {
+          "text": "La rate"
+        },
+        {
+          "text": "Le pancréas"
+        }
+      ],
+      "explication": "Chaque rein contient environ un million de néphrons qui filtrent le sang et évacuent les déchets dans l'urine."
+    },
+    {
+      "id": "sn120",
+      "text": "Quelle vitamine le corps fabrique-t-il grâce au soleil ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La vitamine C"
+        },
+        {
+          "text": "La vitamine A"
+        },
+        {
+          "text": "La vitamine B12"
+        },
+        {
+          "text": "La vitamine D",
+          "correct": true
+        }
+      ],
+      "explication": "Les UVB transforment un dérivé du cholestérol présent dans la peau en vitamine D, qui aide à fixer le calcium."
+    },
+    {
+      "id": "sn121",
+      "text": "Quelle molécule transporte l'oxygène dans le sang ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "La kératine"
+        },
+        {
+          "text": "L'hémoglobine",
+          "correct": true
+        },
+        {
+          "text": "Le collagène"
+        }
+      ],
+      "explication": "L'hémoglobine des globules rouges se lie à l'oxygène dans les poumons et le libère dans les tissus."
+    },
+    {
+      "id": "sn122",
+      "text": "Lesquels sont des groupes sanguins du système ABO ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "A",
+          "correct": true
+        },
+        {
+          "text": "C"
+        },
+        {
+          "text": "AB",
+          "correct": true
+        },
+        {
+          "text": "B",
+          "correct": true
+        },
+        {
+          "text": "D"
+        },
+        {
+          "text": "O",
+          "correct": true
+        }
+      ],
+      "explication": "Le système ABO comprend quatre groupes, A, B, AB et O, selon les antigènes présents à la surface des globules rouges."
+    },
+    {
+      "id": "sn123",
+      "text": "Combien de chromosomes compte une cellule humaine ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "23"
+        },
+        {
+          "text": "44"
+        },
+        {
+          "text": "46",
+          "correct": true
+        },
+        {
+          "text": "64"
+        }
+      ],
+      "explication": "Elle possède 23 paires de chromosomes, soit 46, dont une paire de chromosomes sexuels (XX ou XY)."
+    },
+    {
+      "id": "sn124",
+      "text": "Quel métal est le plus abondant dans la croûte terrestre ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le fer"
+        },
+        {
+          "text": "Le cuivre"
+        },
+        {
+          "text": "Le titane"
+        },
+        {
+          "text": "L'or"
+        },
+        {
+          "text": "L'aluminium",
+          "correct": true
+        },
+        {
+          "text": "Le magnésium"
+        }
+      ],
+      "explication": "L'aluminium représente environ 8 % de la masse de la croûte terrestre, devant le fer (environ 5 %)."
+    },
+    {
+      "id": "sn125",
+      "text": "Quel est le symbole chimique du fer ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Fr"
+        },
+        {
+          "text": "F"
+        },
+        {
+          "text": "Fe",
+          "correct": true
+        },
+        {
+          "text": "Ir"
+        }
+      ],
+      "explication": "Fe vient du latin ferrum. Fr est le francium, F le fluor et Ir l'iridium."
+    },
+    {
+      "id": "sn126",
+      "text": "Quel élément chimique a pour symbole K ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le krypton"
+        },
+        {
+          "text": "Le calcium"
+        },
+        {
+          "text": "Le potassium",
+          "correct": true
+        },
+        {
+          "text": "Le carbone"
+        }
+      ],
+      "explication": "K vient du latin kalium. Le krypton est Kr, le calcium Ca et le carbone C."
+    },
+    {
+      "id": "sn127",
+      "text": "Quel gaz fait briller en rouge-orangé les enseignes lumineuses ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le néon",
+          "correct": true
+        },
+        {
+          "text": "L'argon"
+        },
+        {
+          "text": "Le radon"
+        },
+        {
+          "text": "L'hélium"
+        }
+      ],
+      "explication": "Traversé par un courant électrique, le néon émet une lumière rouge-orangé caractéristique."
+    },
+    {
+      "id": "sn128",
+      "text": "Le son voyage plus vite dans l'eau que dans l'air.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Il va à environ 1 500 m/s dans l'eau contre 340 m/s dans l'air, car l'eau est moins compressible."
+    },
+    {
+      "id": "sn129",
+      "text": "Qu'est-ce qui produit le tonnerre ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le choc de deux nuages"
+        },
+        {
+          "text": "L'air chauffé par l'éclair",
+          "correct": true
+        },
+        {
+          "text": "La chute de la grêle"
+        },
+        {
+          "text": "Le vent dans les nuages"
+        }
+      ],
+      "explication": "L'éclair chauffe l'air à plusieurs dizaines de milliers de degrés ; sa dilatation brutale crée une onde de choc : le tonnerre."
+    },
+    {
+      "id": "sn130",
+      "text": "Pourquoi le ciel est-il bleu en plein jour ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le reflet des océans"
+        },
+        {
+          "text": "La couche d'ozone"
+        },
+        {
+          "text": "La diffusion de la lumière",
+          "correct": true
+        },
+        {
+          "text": "La poussière en suspension"
+        }
+      ],
+      "explication": "L'air diffuse davantage les courtes longueurs d'onde, le bleu, de la lumière du Soleil dans toutes les directions."
+    },
+    {
+      "id": "sn131",
+      "text": "À quelle température l'eau pure gèle-t-elle à pression normale ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "-4 °C"
+        },
+        {
+          "text": "4 °C"
+        },
+        {
+          "text": "0 °C",
+          "correct": true
+        }
+      ],
+      "explication": "À 1 atm, l'eau pure passe à l'état solide à 0 °C, l'un des points de référence de l'échelle Celsius."
+    },
+    {
+      "id": "sn132",
+      "text": "Quelle est la valeur du zéro absolu en degrés Celsius ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "-100 °C"
+        },
+        {
+          "text": "-500 °C"
+        },
+        {
+          "text": "-1 000 °C"
+        },
+        {
+          "text": "-273,15 °C",
+          "correct": true
+        }
+      ],
+      "explication": "0 kelvin vaut -273,15 °C : température la plus basse possible, où l'agitation thermique des particules est minimale."
+    },
+    {
+      "id": "sn133",
+      "text": "Quel est le plus petit os du corps humain ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le marteau"
+        },
+        {
+          "text": "L'étrier",
+          "correct": true
+        },
+        {
+          "text": "Le radius"
+        },
+        {
+          "text": "La phalange"
+        }
+      ],
+      "explication": "L'étrier, dans l'oreille moyenne, mesure environ 3 mm et transmet les vibrations du son vers l'oreille interne."
+    },
+    {
+      "id": "sn134",
+      "text": "Quelle partie de l'œil capte la lumière ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La cornée"
+        },
+        {
+          "text": "Le cristallin"
+        },
+        {
+          "text": "La rétine",
+          "correct": true
+        },
+        {
+          "text": "L'iris"
+        }
+      ],
+      "explication": "La rétine contient cônes et bâtonnets, cellules photosensibles qui envoient des signaux au cerveau par le nerf optique."
+    },
+    {
+      "id": "sn135",
+      "text": "Lesquelles de ces planètes possèdent des anneaux ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Saturne",
+          "correct": true
+        },
+        {
+          "text": "Mars"
+        },
+        {
+          "text": "Vénus"
+        },
+        {
+          "text": "Uranus",
+          "correct": true
+        },
+        {
+          "text": "Mercure"
+        },
+        {
+          "text": "Neptune",
+          "correct": true
+        }
+      ],
+      "explication": "Les quatre géantes ont des anneaux, ceux de Saturne étant les plus visibles. Mars, Vénus et Mercure n'en ont aucun."
+    },
+    {
+      "id": "sn136",
+      "text": "Quelle est la planète la plus chaude du système solaire ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Mercure"
+        },
+        {
+          "text": "Vénus",
+          "correct": true
+        },
+        {
+          "text": "Mars"
+        }
+      ],
+      "explication": "Son atmosphère de CO2 provoque un effet de serre intense : environ 465 °C au sol, plus que Mercure pourtant plus proche du Soleil."
+    },
+    {
+      "id": "sn137",
+      "text": "Combien de temps la lumière du Soleil met-elle pour atteindre la Terre ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Environ 8 minutes",
+          "correct": true
+        },
+        {
+          "text": "Environ 8 secondes"
+        },
+        {
+          "text": "Environ 8 heures"
+        }
+      ],
+      "explication": "Le Soleil est à environ 150 millions de km ; à 300 000 km/s, la lumière met un peu plus de 8 minutes à faire le trajet."
+    },
+    {
+      "id": "sn138",
+      "text": "Quand voit-on la Lune entièrement éclairée depuis la Terre ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "À la nouvelle lune"
+        },
+        {
+          "text": "Au premier quartier"
+        },
+        {
+          "text": "À la pleine lune",
+          "correct": true
+        },
+        {
+          "text": "Au dernier croissant"
+        }
+      ],
+      "explication": "À la pleine lune, la Terre est entre le Soleil et la Lune : toute la face visible reçoit la lumière solaire."
+    },
+    {
+      "id": "sn139",
+      "text": "Quelle est l'étoile la plus proche du Soleil ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Sirius"
+        },
+        {
+          "text": "Proxima du Centaure",
+          "correct": true
+        },
+        {
+          "text": "Bételgeuse"
+        },
+        {
+          "text": "Polaris"
+        },
+        {
+          "text": "Véga"
+        },
+        {
+          "text": "Altaïr"
+        }
+      ],
+      "explication": "Proxima du Centaure est à environ 4,2 années-lumière, plus près que Sirius (8,6 années-lumière)."
+    },
+    {
+      "id": "sn140",
+      "text": "Qu'est-ce qu'une année-lumière ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Une durée"
+        },
+        {
+          "text": "Une distance",
+          "correct": true
+        },
+        {
+          "text": "Une vitesse"
+        }
+      ],
+      "explication": "C'est la distance parcourue par la lumière en un an dans le vide, soit environ 9 460 milliards de km."
+    },
+    {
+      "id": "sn141",
+      "text": "Qui a été le premier humain à marcher sur la Lune ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Buzz Aldrin"
+        },
+        {
+          "text": "Youri Gagarine"
+        },
+        {
+          "text": "Neil Armstrong",
+          "correct": true
+        },
+        {
+          "text": "John Glenn"
+        }
+      ],
+      "explication": "Armstrong a posé le pied sur la Lune le 21 juillet 1969 (UTC) lors de la mission Apollo 11, suivi de Buzz Aldrin."
+    },
+    {
+      "id": "sn142",
+      "text": "Lesquels de ces animaux sont des reptiles ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le crocodile",
+          "correct": true
+        },
+        {
+          "text": "La grenouille"
+        },
+        {
+          "text": "Le lézard",
+          "correct": true
+        },
+        {
+          "text": "La salamandre"
+        },
+        {
+          "text": "Le serpent",
+          "correct": true
+        },
+        {
+          "text": "Le triton"
+        }
+      ],
+      "explication": "Les reptiles ont une peau à écailles ; grenouille, salamandre et triton sont des amphibiens à la peau nue."
+    },
+    {
+      "id": "sn143",
+      "text": "Comment s'appelle la transformation d'une chenille en papillon ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La mue"
+        },
+        {
+          "text": "La métamorphose",
+          "correct": true
+        },
+        {
+          "text": "La mutation"
+        }
+      ],
+      "explication": "La chenille devient chrysalide puis papillon adulte : c'est une métamorphose complète."
+    },
+    {
+      "id": "sn144",
+      "text": "Les chauves-souris sont aveugles.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Elles voient, parfois très bien ; beaucoup s'orientent en plus la nuit grâce à l'écholocation."
+    },
+    {
+      "id": "sn145",
+      "text": "Lequel de ces animaux est un marsupial ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le lapin"
+        },
+        {
+          "text": "L'écureuil"
+        },
+        {
+          "text": "Le hérisson"
+        },
+        {
+          "text": "Le kangourou",
+          "correct": true
+        }
+      ],
+      "explication": "Les marsupiaux comme le kangourou terminent le développement de leur petit dans une poche ventrale."
+    },
+    {
+      "id": "sn146",
+      "text": "Quelle partie de la fleur produit le pollen ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le pistil"
+        },
+        {
+          "text": "Le pétale"
+        },
+        {
+          "text": "L'étamine",
+          "correct": true
+        },
+        {
+          "text": "Le sépale"
+        }
+      ],
+      "explication": "L'étamine, organe mâle de la fleur, porte des anthères qui fabriquent les grains de pollen."
+    },
+    {
+      "id": "sn147",
+      "text": "Quel est le fruit du chêne ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La châtaigne"
+        },
+        {
+          "text": "La faine"
+        },
+        {
+          "text": "La noix"
+        },
+        {
+          "text": "Le gland",
+          "correct": true
+        }
+      ],
+      "explication": "Le gland est le fruit du chêne ; la faine vient du hêtre et la châtaigne du châtaignier."
+    },
+    {
+      "id": "sn148",
+      "text": "Quel organe produit l'insuline ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le foie"
+        },
+        {
+          "text": "La rate"
+        },
+        {
+          "text": "Le pancréas",
+          "correct": true
+        },
+        {
+          "text": "L'estomac"
+        }
+      ],
+      "explication": "Des cellules du pancréas, les cellules bêta, sécrètent l'insuline, qui régule la glycémie, le taux de sucre dans le sang."
+    },
+    {
+      "id": "sn149",
+      "text": "Quel est le rôle des globules blancs ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Transporter l'oxygène"
+        },
+        {
+          "text": "Combattre les infections",
+          "correct": true
+        },
+        {
+          "text": "Faire coaguler le sang"
+        }
+      ],
+      "explication": "Les globules blancs détruisent microbes et cellules anormales ; les globules rouges transportent l'oxygène, les plaquettes coagulent."
+    },
+    {
+      "id": "sn150",
+      "text": "Lesquels de ces éléments sont des métaux ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le soufre"
+        },
+        {
+          "text": "Le cuivre",
+          "correct": true
+        },
+        {
+          "text": "Le zinc",
+          "correct": true
+        },
+        {
+          "text": "Le carbone"
+        },
+        {
+          "text": "L'étain",
+          "correct": true
+        },
+        {
+          "text": "L'iode"
+        }
+      ],
+      "explication": "Cuivre, zinc et étain sont des métaux. Soufre, carbone et iode sont des non-métaux."
+    },
+    {
+      "id": "sn151",
+      "text": "Lesquels de ces gaz sont des gaz nobles ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "L'hélium",
+          "correct": true
+        },
+        {
+          "text": "L'oxygène"
+        },
+        {
+          "text": "Le néon",
+          "correct": true
+        },
+        {
+          "text": "L'azote"
+        },
+        {
+          "text": "Le chlore"
+        },
+        {
+          "text": "L'argon",
+          "correct": true
+        }
+      ],
+      "explication": "Hélium, néon et argon sont des gaz nobles (colonne 18), très peu réactifs. Oxygène, azote et chlore se combinent facilement."
+    },
+    {
+      "id": "sn152",
+      "text": "Lesquels de ces mélanges sont homogènes ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "L'eau salée",
+          "correct": true
+        },
+        {
+          "text": "L'eau et l'huile"
+        },
+        {
+          "text": "Le sirop dilué",
+          "correct": true
+        },
+        {
+          "text": "Le sable dans l'eau"
+        },
+        {
+          "text": "Le vinaigre",
+          "correct": true
+        },
+        {
+          "text": "Le granit"
+        }
+      ],
+      "explication": "Dans un mélange homogène on ne distingue pas les constituants à l'œil nu. Huile et eau, sable et eau, granit : on les distingue."
+    },
+    {
+      "id": "sn153",
+      "text": "Comment appelle-t-on le passage direct de l'état solide à l'état gazeux ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La vaporisation"
+        },
+        {
+          "text": "La sublimation",
+          "correct": true
+        },
+        {
+          "text": "La liquéfaction"
+        }
+      ],
+      "explication": "Par exemple la neige carbonique (CO2 solide), qui se transforme en gaz sans passer par l'état liquide à pression normale."
+    },
+    {
+      "id": "sn154",
+      "text": "Quel est le principal composant du gaz naturel ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le propane"
+        },
+        {
+          "text": "L'éthanol"
+        },
+        {
+          "text": "Le méthane",
+          "correct": true
+        },
+        {
+          "text": "L'hydrogène"
+        }
+      ],
+      "explication": "Le gaz naturel est composé en grande partie de méthane (CH4), un hydrocarbure léger."
+    },
+    {
+      "id": "sn155",
+      "text": "À quoi sert un paratonnerre ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "À repousser les nuages"
+        },
+        {
+          "text": "À mesurer la tension de l'air"
+        },
+        {
+          "text": "À écouler la foudre au sol",
+          "correct": true
+        }
+      ],
+      "explication": "Placé en hauteur et relié à la terre, il capte la foudre et écoule le courant vers le sol, ce qui protège le bâtiment."
+    },
+    {
+      "id": "sn156",
+      "text": "Quelle loi relie la tension, la résistance et l'intensité d'un courant ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La loi de Hooke"
+        },
+        {
+          "text": "La loi de Joule"
+        },
+        {
+          "text": "La loi de Newton"
+        },
+        {
+          "text": "La loi d'Ohm",
+          "correct": true
+        }
+      ],
+      "explication": "La loi d'Ohm relie la tension U, la résistance R et l'intensité I : U = R × I."
+    },
+    {
+      "id": "sn157",
+      "text": "Quel instrument permet d'observer des cellules ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Le télescope"
+        },
+        {
+          "text": "Le microscope",
+          "correct": true
+        },
+        {
+          "text": "Le périscope"
+        }
+      ],
+      "explication": "Le microscope optique grossit jusqu'à environ 1 000 à 2 000 fois : assez pour voir cellules et bactéries."
+    },
+    {
+      "id": "sn158",
+      "text": "Quel physicien a découvert les rayons X en 1895 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Henri Becquerel"
+        },
+        {
+          "text": "Max Planck"
+        },
+        {
+          "text": "Wilhelm Röntgen",
+          "correct": true
+        },
+        {
+          "text": "Nikola Tesla"
+        }
+      ],
+      "explication": "Röntgen a découvert ce rayonnement invisible qui traverse les tissus et reçut en 1901 le tout premier prix Nobel de physique."
+    },
+    {
+      "id": "sn159",
+      "text": "Quel savant a observé quatre lunes de Jupiter avec une lunette en 1610 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Copernic"
+        },
+        {
+          "text": "Kepler"
+        },
+        {
+          "text": "Isaac Newton"
+        },
+        {
+          "text": "Galilée",
+          "correct": true
+        }
+      ],
+      "explication": "Io, Europe, Ganymède et Callisto, les « lunes galiléennes », prouvent que tout ne tourne pas autour de la Terre."
+    },
+    {
+      "id": "sn160",
+      "text": "Qui a découvert l'électron en 1897 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Ernest Rutherford"
+        },
+        {
+          "text": "J. J. Thomson",
+          "correct": true
+        },
+        {
+          "text": "Niels Bohr"
+        },
+        {
+          "text": "James Chadwick"
+        }
+      ],
+      "explication": "Thomson a montré que les rayons cathodiques sont faits de particules chargées négativement, bien plus légères que l'atome."
+    },
+    {
+      "id": "sn161",
+      "text": "Comment s'appelle la théorie selon laquelle l'écorce terrestre est découpée en plaques mobiles ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La stratigraphie"
+        },
+        {
+          "text": "La tectonique des plaques",
+          "correct": true
+        },
+        {
+          "text": "La météorologie"
+        }
+      ],
+      "explication": "Les plaques se déplacent de quelques centimètres par an sur le manteau, ce qui explique séismes, volcans et chaînes de montagnes."
+    },
+    {
+      "id": "sn162",
+      "text": "Les stalactites poussent depuis le sol des grottes.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Les stalactites pendent du plafond des grottes ; celles qui montent depuis le sol sont des stalagmites."
+    },
+    {
+      "id": "sn163",
+      "text": "Lesquels de ces animaux sont des oiseaux ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "L'autruche",
+          "correct": true
+        },
+        {
+          "text": "La chauve-souris"
+        },
+        {
+          "text": "Le manchot",
+          "correct": true
+        },
+        {
+          "text": "Le dauphin"
+        },
+        {
+          "text": "Le kiwi (oiseau)",
+          "correct": true
+        },
+        {
+          "text": "Le crocodile"
+        }
+      ],
+      "explication": "Autruche, manchot et kiwi ont des plumes et un bec, même s'ils ne volent pas. Chauve-souris et dauphin sont des mammifères."
+    },
+    {
+      "id": "sn164",
+      "text": "Lesquelles de ces maladies sont causées par des virus ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La tuberculose"
+        },
+        {
+          "text": "La grippe",
+          "correct": true
+        },
+        {
+          "text": "La varicelle",
+          "correct": true
+        },
+        {
+          "text": "Le tétanos"
+        },
+        {
+          "text": "La rougeole",
+          "correct": true
+        },
+        {
+          "text": "La peste"
+        }
+      ],
+      "explication": "Grippe, varicelle et rougeole sont virales. Tuberculose, tétanos et peste sont causées par des bactéries."
+    },
+    {
+      "id": "sn165",
+      "text": "Lesquelles de ces planètes possèdent au moins une lune ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Mars",
+          "correct": true
+        },
+        {
+          "text": "Vénus"
+        },
+        {
+          "text": "Jupiter",
+          "correct": true
+        },
+        {
+          "text": "Mercure"
+        }
+      ],
+      "explication": "Mars en a deux (Phobos et Déimos) et Jupiter plus de 90. Mercure et Vénus n'ont aucune lune."
+    },
+    {
+      "id": "sn166",
+      "text": "Lesquels de ces organes font partie du système nerveux central ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le nerf sciatique"
+        },
+        {
+          "text": "Le cerveau",
+          "correct": true
+        },
+        {
+          "text": "La moelle épinière",
+          "correct": true
+        },
+        {
+          "text": "Le cœur"
+        },
+        {
+          "text": "Le cervelet",
+          "correct": true
+        },
+        {
+          "text": "Les poumons"
+        }
+      ],
+      "explication": "Le système nerveux central comprend l'encéphale (cerveau, cervelet, tronc cérébral) et la moelle épinière ; les nerfs sont périphériques."
+    },
+    {
+      "id": "sn167",
+      "text": "Lesquels de ces instruments mesurent des grandeurs météorologiques ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le baromètre",
+          "correct": true
+        },
+        {
+          "text": "Le sismographe"
+        },
+        {
+          "text": "L'anémomètre",
+          "correct": true
+        },
+        {
+          "text": "Le chronomètre"
+        },
+        {
+          "text": "Le pluviomètre",
+          "correct": true
+        },
+        {
+          "text": "Le voltmètre"
+        }
+      ],
+      "explication": "Le baromètre mesure la pression, l'anémomètre le vent et le pluviomètre la pluie. Le sismographe enregistre les séismes."
+    },
+    {
+      "id": "sn168",
+      "text": "Lesquelles de ces unités mesurent une longueur ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le litre"
+        },
+        {
+          "text": "Le kilomètre",
+          "correct": true
+        },
+        {
+          "text": "Le gramme"
+        },
+        {
+          "text": "L'année-lumière",
+          "correct": true
+        },
+        {
+          "text": "Le micromètre",
+          "correct": true
+        },
+        {
+          "text": "L'hectare"
+        }
+      ],
+      "explication": "Kilomètre, année-lumière et micromètre mesurent des longueurs. Le litre est un volume, le gramme une masse, l'hectare une surface."
     }
   ]
 }

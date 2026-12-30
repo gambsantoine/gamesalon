@@ -10,11 +10,21 @@
       "text": "Combien de sets faut-il gagner pour remporter un match masculin de Grand Chelem ?",
       "seconds": 15,
       "choices": [
-        {"text": "3 sets", "correct": true},
-        {"text": "2 sets"},
-        {"text": "5 sets"},
-        {"text": "4 sets"}
-      ]
+        {
+          "text": "3 sets",
+          "correct": true
+        },
+        {
+          "text": "2 sets"
+        },
+        {
+          "text": "5 sets"
+        },
+        {
+          "text": "4 sets"
+        }
+      ],
+      "explication": "Les matchs masculins de Grand Chelem se jouent au meilleur des 5 manches : le premier à en remporter 3 gagne. Les matchs féminins s'arrêtent à 2 manches."
     },
     {
       "id": "sp02",
@@ -22,132 +32,256 @@
       "image": "/quiz/sport/sp02.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Le golf"},
-        {"text": "L'haltérophilie"},
-        {"text": "L'escrime"},
-        {"text": "Le tir à l'arc", "correct": true}
-      ]
+        {
+          "text": "Le golf"
+        },
+        {
+          "text": "L'haltérophilie"
+        },
+        {
+          "text": "L'escrime"
+        },
+        {
+          "text": "Le tir à l'arc",
+          "correct": true
+        }
+      ],
+      "explication": "Le tir à l'arc est une discipline olympique depuis 1900 : l'archer vise une cible concentrique avec un arc et des flèches, ce qui distingue cette image du golf ou de l'escrime."
     },
     {
       "id": "sp03",
       "text": "Un match de rugby à XV dure 80 minutes, hors arrêts de jeu.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le rugby à XV se joue en deux mi-temps de 40 minutes, soit 80 minutes de temps de jeu, avec une courte pause à la mi-temps."
     },
     {
       "id": "sp04",
       "text": "Lesquels de ces agrès existent en gymnastique artistique ?",
       "seconds": 25,
       "choices": [
-        {"text": "Javelot"},
-        {"text": "Anneaux", "correct": true},
-        {"text": "Perche"},
-        {"text": "Haies"},
-        {"text": "Poutre", "correct": true},
-        {"text": "Barre fixe", "correct": true}
-      ]
+        {
+          "text": "Javelot"
+        },
+        {
+          "text": "Anneaux",
+          "correct": true
+        },
+        {
+          "text": "Perche"
+        },
+        {
+          "text": "Haies"
+        },
+        {
+          "text": "Poutre",
+          "correct": true
+        },
+        {
+          "text": "Barre fixe",
+          "correct": true
+        }
+      ],
+      "explication": "La gymnastique artistique masculine comprend les anneaux et la barre fixe, et la poutre est un agrès féminin. Javelot, perche et haies relèvent de l'athlétisme."
     },
     {
       "id": "sp05",
       "text": "Qu'est-ce qu'un « ace » au tennis ?",
       "seconds": 12,
       "choices": [
-        {"text": "Un service non touché", "correct": true},
-        {"text": "Une faute de pied"},
-        {"text": "Un lob réussi"}
-      ]
+        {
+          "text": "Un service non touché",
+          "correct": true
+        },
+        {
+          "text": "Une faute de pied"
+        },
+        {
+          "text": "Un lob réussi"
+        }
+      ],
+      "explication": "Un ace est un service si bien placé que l'adversaire ne parvient pas à toucher la balle : le point est gagné directement par le serveur."
     },
     {
       "id": "sp06",
       "text": "Combien de points rapporte le petit disque rouge central d'une cible de fléchettes ?",
       "seconds": 20,
       "choices": [
-        {"text": "100"},
-        {"text": "25"},
-        {"text": "50", "correct": true},
-        {"text": "20"}
-      ]
+        {
+          "text": "100"
+        },
+        {
+          "text": "25"
+        },
+        {
+          "text": "50",
+          "correct": true
+        },
+        {
+          "text": "20"
+        }
+      ],
+      "explication": "Le bullseye, le petit disque rouge central de la cible, vaut 50 points ; l'anneau vert qui l'entoure en vaut 25. Le triple 20 rapporte 60 points."
     },
     {
       "id": "sp07",
       "text": "Dans quel pays le basket-ball a-t-il été inventé ?",
       "seconds": 15,
       "choices": [
-        {"text": "En Angleterre"},
-        {"text": "Aux États-Unis", "correct": true},
-        {"text": "Au Canada"},
-        {"text": "Au Brésil"}
-      ]
+        {
+          "text": "En Angleterre"
+        },
+        {
+          "text": "Aux États-Unis",
+          "correct": true
+        },
+        {
+          "text": "Au Canada"
+        },
+        {
+          "text": "Au Brésil"
+        }
+      ],
+      "explication": "Le basket-ball a été inventé en 1891 à Springfield (Massachusetts) par James Naismith, qui accrocha des paniers de pêches à une balustrade de gymnase."
     },
     {
       "id": "sp08",
       "text": "Au volley-ball, on peut garder le ballon dans les mains.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Au volley-ball, le ballon doit être frappé : le garder ou l'accompagner dans les mains est une faute appelée « ballon retenu »."
     },
     {
       "id": "sp09",
       "text": "Lesquels de ces pays ont déjà accueilli les Jeux olympiques d'été ?",
       "seconds": 25,
       "choices": [
-        {"text": "Argentine"},
-        {"text": "Maroc"},
-        {"text": "Brésil", "correct": true},
-        {"text": "Japon", "correct": true},
-        {"text": "France", "correct": true},
-        {"text": "Égypte"}
-      ]
+        {
+          "text": "Argentine"
+        },
+        {
+          "text": "Maroc"
+        },
+        {
+          "text": "Brésil",
+          "correct": true
+        },
+        {
+          "text": "Japon",
+          "correct": true
+        },
+        {
+          "text": "France",
+          "correct": true
+        },
+        {
+          "text": "Égypte"
+        }
+      ],
+      "explication": "Le Brésil (Rio 2016), le Japon (Tokyo 1964 et 2020) et la France (Paris 1900, 1924, 2024) ont accueilli les Jeux d'été. L'Argentine, le Maroc et l'Égypte, jamais."
     },
     {
       "id": "sp10",
       "text": "Quelle discipline olympique consiste à soulever une barre chargée de disques ?",
       "seconds": 20,
       "choices": [
-        {"text": "L'haltérophilie", "correct": true},
-        {"text": "La boxe"},
-        {"text": "La gymnastique"},
-        {"text": "Le judo"}
-      ]
+        {
+          "text": "L'haltérophilie",
+          "correct": true
+        },
+        {
+          "text": "La boxe"
+        },
+        {
+          "text": "La gymnastique"
+        },
+        {
+          "text": "Le judo"
+        }
+      ],
+      "explication": "L'haltérophilie oppose des athlètes qui soulèvent une barre chargée de disques, avec deux mouvements : l'arraché et l'épaulé-jeté."
     },
     {
       "id": "sp11",
       "text": "À quel sport associe-t-on le mot japonais « ippon » ?",
       "seconds": 12,
       "choices": [
-        {"text": "Le judo", "correct": true},
-        {"text": "L'escrime"},
-        {"text": "L'aviron"}
-      ]
+        {
+          "text": "Le judo",
+          "correct": true
+        },
+        {
+          "text": "L'escrime"
+        },
+        {
+          "text": "L'aviron"
+        }
+      ],
+      "explication": "Au judo, l'ippon est le point parfait qui met fin au combat sur-le-champ : une projection nette sur le dos, ou une immobilisation de 20 secondes."
     },
     {
       "id": "sp12",
       "text": "Quelle ville a accueilli les Jeux olympiques d'été de 2024 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Londres"},
-        {"text": "Rio de Janeiro"},
-        {"text": "Tokyo"},
-        {"text": "Paris", "correct": true}
-      ]
+        {
+          "text": "Londres"
+        },
+        {
+          "text": "Rio de Janeiro"
+        },
+        {
+          "text": "Tokyo"
+        },
+        {
+          "text": "Paris",
+          "correct": true
+        }
+      ],
+      "explication": "Paris a accueilli les Jeux de 2024, un siècle après ceux de 1924. Londres, Rio et Tokyo ont reçu les éditions de 2012, 2016 et 2020."
     },
     {
       "id": "sp13",
       "text": "Quel est le score maximal d'une partie de bowling ?",
       "seconds": 20,
       "choices": [
-        {"text": "100"},
-        {"text": "300", "correct": true},
-        {"text": "150"},
-        {"text": "200"},
-        {"text": "250"},
-        {"text": "350"}
-      ]
+        {
+          "text": "100"
+        },
+        {
+          "text": "300",
+          "correct": true
+        },
+        {
+          "text": "150"
+        },
+        {
+          "text": "200"
+        },
+        {
+          "text": "250"
+        },
+        {
+          "text": "350"
+        }
+      ],
+      "explication": "Une partie compte 10 jeux ; douze strikes consécutifs, chaque lancer abattant les 10 quilles, donnent le score parfait de 300 points."
     },
     {
       "id": "sp14",
@@ -155,107 +289,204 @@
       "image": "/quiz/sport/sp14.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "L'aviron"},
-        {"text": "L'équitation"},
-        {"text": "Le cyclisme", "correct": true},
-        {"text": "La natation"}
-      ]
+        {
+          "text": "L'aviron"
+        },
+        {
+          "text": "L'équitation"
+        },
+        {
+          "text": "Le cyclisme",
+          "correct": true
+        },
+        {
+          "text": "La natation"
+        }
+      ],
+      "explication": "Le cyclisme olympique réunit le sport sur route, sur piste, le VTT et le BMX. La photo montre des cyclistes, pas des rameurs, des nageurs ou des cavaliers."
     },
     {
       "id": "sp15",
       "text": "Lesquelles de ces nages existent en natation sportive ?",
       "seconds": 25,
       "choices": [
-        {"text": "Brasse", "correct": true},
-        {"text": "Dos crawlé", "correct": true},
-        {"text": "Papillon", "correct": true},
-        {"text": "Nage du chien"}
-      ]
+        {
+          "text": "Brasse",
+          "correct": true
+        },
+        {
+          "text": "Dos crawlé",
+          "correct": true
+        },
+        {
+          "text": "Papillon",
+          "correct": true
+        },
+        {
+          "text": "Nage du chien"
+        }
+      ],
+      "explication": "La natation sportive compte quatre nages officielles : crawl, dos crawlé, brasse et papillon. La nage du chien n'est pas une nage de compétition."
     },
     {
       "id": "sp16",
       "text": "Sur quelle surface se joue le tournoi de Wimbledon ?",
       "seconds": 12,
       "choices": [
-        {"text": "Le gazon", "correct": true},
-        {"text": "Le béton"},
-        {"text": "La terre battue"}
-      ]
+        {
+          "text": "Le gazon",
+          "correct": true
+        },
+        {
+          "text": "Le béton"
+        },
+        {
+          "text": "La terre battue"
+        }
+      ],
+      "explication": "Wimbledon se joue sur gazon depuis 1877. Roland-Garros se joue sur terre battue, l'US Open et l'Open d'Australie sur dur."
     },
     {
       "id": "sp17",
       "text": "Quel sport d'hiver associe ski de fond et tir à la carabine ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le slalom"},
-        {"text": "Le biathlon", "correct": true},
-        {"text": "Le triathlon"},
-        {"text": "Le bobsleigh"}
-      ]
+        {
+          "text": "Le slalom"
+        },
+        {
+          "text": "Le biathlon",
+          "correct": true
+        },
+        {
+          "text": "Le triathlon"
+        },
+        {
+          "text": "Le bobsleigh"
+        }
+      ],
+      "explication": "Le biathlon enchaîne ski de fond et tir à la carabine, avec des tours de pénalité en cas de cible manquée. Le triathlon est un sport d'été."
     },
     {
       "id": "sp19",
       "text": "Les premiers Jeux olympiques modernes ont eu lieu à Athènes, en 1896.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Les premiers Jeux modernes se sont tenus à Athènes en avril 1896, à l'initiative de Pierre de Coubertin, avec 14 nations représentées."
     },
     {
       "id": "sp20",
       "text": "Dans quel sport utilise-t-on un cheval d'arçons ?",
       "seconds": 12,
       "choices": [
-        {"text": "La gymnastique", "correct": true},
-        {"text": "L'équitation"},
-        {"text": "Le polo"}
-      ]
+        {
+          "text": "La gymnastique",
+          "correct": true
+        },
+        {
+          "text": "L'équitation"
+        },
+        {
+          "text": "Le polo"
+        }
+      ],
+      "explication": "Le cheval d'arçons est un agrès de gymnastique masculine : le gymnaste y enchaîne des cercles et des ciseaux en s'appuyant sur les anses, sans cheval vivant."
     },
     {
       "id": "sp21",
       "text": "Lesquels de ces sports sont des sports de combat ?",
       "seconds": 25,
       "choices": [
-        {"text": "Judo", "correct": true},
-        {"text": "Golf"},
-        {"text": "Boxe", "correct": true}
-      ]
+        {
+          "text": "Judo",
+          "correct": true
+        },
+        {
+          "text": "Golf"
+        },
+        {
+          "text": "Boxe",
+          "correct": true
+        }
+      ],
+      "explication": "Le judo et la boxe sont des sports de combat où l'on affronte un adversaire directement. Le golf, lui, est un sport de précision sans contact."
     },
     {
       "id": "sp22",
       "text": "Dans quelle ville grecque la flamme olympique est-elle allumée avant le relais ?",
       "seconds": 20,
       "choices": [
-        {"text": "Olympie", "correct": true},
-        {"text": "Delphes"},
-        {"text": "Athènes"},
-        {"text": "Sparte"}
-      ]
+        {
+          "text": "Olympie",
+          "correct": true
+        },
+        {
+          "text": "Delphes"
+        },
+        {
+          "text": "Athènes"
+        },
+        {
+          "text": "Sparte"
+        }
+      ],
+      "explication": "La flamme est allumée à Olympie, site antique des Jeux, au moyen d'un miroir parabolique concentrant les rayons du soleil, avant d'être transportée jusqu'à la ville hôte."
     },
     {
       "id": "sp23",
       "text": "Dans quel sport marque-t-on des essais ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le football"},
-        {"text": "Le basket-ball"},
-        {"text": "Le handball"},
-        {"text": "Le rugby", "correct": true}
-      ]
+        {
+          "text": "Le football"
+        },
+        {
+          "text": "Le basket-ball"
+        },
+        {
+          "text": "Le handball"
+        },
+        {
+          "text": "Le rugby",
+          "correct": true
+        }
+      ],
+      "explication": "Au rugby, l'essai consiste à aplatir le ballon dans l'en-but adverse et rapporte 5 points. Les autres sports cités marquent des buts ou des paniers."
     },
     {
       "id": "sp24",
       "text": "Dans quel sport joue-t-on des mêlées ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le volley-ball"},
-        {"text": "Le handball"},
-        {"text": "Le football"},
-        {"text": "Le hockey sur glace"},
-        {"text": "Le rugby", "correct": true},
-        {"text": "Le basket-ball"}
-      ]
+        {
+          "text": "Le volley-ball"
+        },
+        {
+          "text": "Le handball"
+        },
+        {
+          "text": "Le football"
+        },
+        {
+          "text": "Le hockey sur glace"
+        },
+        {
+          "text": "Le rugby",
+          "correct": true
+        },
+        {
+          "text": "Le basket-ball"
+        }
+      ],
+      "explication": "La mêlée est une phase du rugby où les packs s'affrontent pour récupérer le ballon après une faute mineure. Aucun autre de ces sports n'en comporte."
     },
     {
       "id": "sp25",
@@ -263,846 +494,2944 @@
       "image": "/quiz/sport/sp25.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "La mouche"},
-        {"text": "Le jeton"},
-        {"text": "Le cochonnet", "correct": true},
-        {"text": "La quille"}
-      ]
+        {
+          "text": "La mouche"
+        },
+        {
+          "text": "Le jeton"
+        },
+        {
+          "text": "Le cochonnet",
+          "correct": true
+        },
+        {
+          "text": "La quille"
+        }
+      ],
+      "explication": "Au jeu de pétanque, on lance ses boules le plus près possible du but, une petite boule en bois appelée cochonnet ou « bouchon »."
     },
     {
       "id": "sp26",
       "text": "Dans quel pays le sumo est-il le sport traditionnel national ?",
       "seconds": 15,
       "choices": [
-        {"text": "La Chine"},
-        {"text": "Le Japon", "correct": true},
-        {"text": "La Corée"},
-        {"text": "La Mongolie"}
-      ]
+        {
+          "text": "La Chine"
+        },
+        {
+          "text": "Le Japon",
+          "correct": true
+        },
+        {
+          "text": "La Corée"
+        },
+        {
+          "text": "La Mongolie"
+        }
+      ],
+      "explication": "Le sumo est le sport national du Japon : un art ancien aux rites shintoïstes, où le lutteur gagne en poussant l'adversaire hors du cercle ou en le faisant tomber."
     },
     {
       "id": "sp27",
       "text": "Lesquelles de ces couleurs figurent sur les anneaux olympiques ?",
       "seconds": 25,
       "choices": [
-        {"text": "Marron"},
-        {"text": "Noir", "correct": true},
-        {"text": "Rouge", "correct": true},
-        {"text": "Rose"}
-      ]
+        {
+          "text": "Marron"
+        },
+        {
+          "text": "Noir",
+          "correct": true
+        },
+        {
+          "text": "Rouge",
+          "correct": true
+        },
+        {
+          "text": "Rose"
+        }
+      ],
+      "explication": "Les cinq anneaux olympiques sont bleu, jaune, noir, vert et rouge, sur fond blanc : avec le fond blanc, chaque drapeau national contient au moins l'une de ces couleurs."
     },
     {
       "id": "sp28",
       "text": "Combien de joueurs d'une équipe de volley-ball sont sur le terrain ?",
       "seconds": 15,
       "choices": [
-        {"text": "6 joueurs", "correct": true},
-        {"text": "5 joueurs"},
-        {"text": "9 joueurs"},
-        {"text": "7 joueurs"}
-      ]
+        {
+          "text": "6 joueurs",
+          "correct": true
+        },
+        {
+          "text": "5 joueurs"
+        },
+        {
+          "text": "9 joueurs"
+        },
+        {
+          "text": "7 joueurs"
+        }
+      ],
+      "explication": "Une équipe de volley-ball aligne 6 joueurs sur le terrain, répartis en trois joueurs en zone avant et trois en zone arrière, qui tournent à chaque service gagné."
     },
     {
       "id": "sp29",
       "text": "Comment s'appelle, au football, la zone où le gardien peut prendre le ballon à la main ?",
       "seconds": 20,
       "choices": [
-        {"text": "La zone technique"},
-        {"text": "Le rond central"},
-        {"text": "L'en-but"},
-        {"text": "La surface de réparation", "correct": true}
-      ]
+        {
+          "text": "La zone technique"
+        },
+        {
+          "text": "Le rond central"
+        },
+        {
+          "text": "L'en-but"
+        },
+        {
+          "text": "La surface de réparation",
+          "correct": true
+        }
+      ],
+      "explication": "La surface de réparation, ou « grande surface », est la zone de 16,50 m devant le but où le gardien peut jouer à la main ; une faute défensive y vaut un penalty."
     },
     {
       "id": "sp30",
       "text": "Combien de points rapporte un essai transformé au rugby à XV ?",
       "seconds": 15,
       "choices": [
-        {"text": "6 points"},
-        {"text": "8 points"},
-        {"text": "7 points", "correct": true},
-        {"text": "5 points"}
-      ]
+        {
+          "text": "6 points"
+        },
+        {
+          "text": "8 points"
+        },
+        {
+          "text": "7 points",
+          "correct": true
+        },
+        {
+          "text": "5 points"
+        }
+      ],
+      "explication": "Un essai vaut 5 points et sa transformation, un coup de pied entre les poteaux, 2 points de plus : 7 points en tout. Une pénalité en vaut 3."
     },
     {
       "id": "sp31",
       "text": "Combien de joueurs compte une équipe de handball sur le terrain, gardien compris ?",
       "seconds": 15,
       "choices": [
-        {"text": "11 joueurs"},
-        {"text": "7 joueurs", "correct": true},
-        {"text": "5 joueurs"},
-        {"text": "6 joueurs"}
-      ]
+        {
+          "text": "11 joueurs"
+        },
+        {
+          "text": "7 joueurs",
+          "correct": true
+        },
+        {
+          "text": "5 joueurs"
+        },
+        {
+          "text": "6 joueurs"
+        }
+      ],
+      "explication": "Au handball, chaque équipe compte 7 joueurs sur le terrain : 6 joueurs de champ et un gardien de but."
     },
     {
       "id": "sp32",
       "text": "Lesquels de ces sports se jouent par-dessus un filet central ?",
       "seconds": 25,
       "choices": [
-        {"text": "Badminton", "correct": true},
-        {"text": "Basket-ball"},
-        {"text": "Handball"},
-        {"text": "Volley-ball", "correct": true},
-        {"text": "Tennis", "correct": true},
-        {"text": "Rugby"}
-      ]
+        {
+          "text": "Badminton",
+          "correct": true
+        },
+        {
+          "text": "Basket-ball"
+        },
+        {
+          "text": "Handball"
+        },
+        {
+          "text": "Volley-ball",
+          "correct": true
+        },
+        {
+          "text": "Tennis",
+          "correct": true
+        },
+        {
+          "text": "Rugby"
+        }
+      ],
+      "explication": "Le tennis, le volley-ball et le badminton se jouent de part et d'autre d'un filet. Le basket-ball a un panier, le handball et le rugby n'ont pas de filet central."
     },
     {
       "id": "sp33",
       "text": "Quel sport utilise des poteaux en forme de H ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le rugby à XV", "correct": true},
-        {"text": "Le basket-ball"},
-        {"text": "Le water-polo"},
-        {"text": "Le handball"}
-      ]
+        {
+          "text": "Le rugby à XV",
+          "correct": true
+        },
+        {
+          "text": "Le basket-ball"
+        },
+        {
+          "text": "Le water-polo"
+        },
+        {
+          "text": "Le handball"
+        }
+      ],
+      "explication": "Les poteaux du rugby à XV forment un H, avec une barre transversale à 3 m du sol : on y passe le ballon au-dessus pour transformer ou tenter une pénalité."
     },
     {
       "id": "sp34",
       "text": "Combien de joueurs compte une équipe de basket-ball sur le terrain ?",
       "seconds": 15,
       "choices": [
-        {"text": "6 joueurs"},
-        {"text": "7 joueurs"},
-        {"text": "4 joueurs"},
-        {"text": "5 joueurs", "correct": true}
-      ]
+        {
+          "text": "6 joueurs"
+        },
+        {
+          "text": "7 joueurs"
+        },
+        {
+          "text": "4 joueurs"
+        },
+        {
+          "text": "5 joueurs",
+          "correct": true
+        }
+      ],
+      "explication": "Au basket-ball, chaque équipe aligne 5 joueurs sur le terrain, les remplaçants restant sur le banc. Un match en compte 10 au total."
     },
     {
       "id": "sp35",
       "text": "Au football, le gardien peut saisir à la main une passe volontaire du pied d'un coéquipier.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Selon la règle de la passe au gardien, le gardien ne peut pas prendre à la main un ballon qu'un partenaire lui renvoie volontairement du pied. L'infraction donne un coup franc indirect."
     },
     {
       "id": "sp37",
       "text": "Au bowling, que signifie un « strike » ?",
       "seconds": 12,
       "choices": [
-        {"text": "Les 10 quilles au 1er lancer", "correct": true},
-        {"text": "Aucune quille abattue"},
-        {"text": "Une seule quille restante"}
-      ]
+        {
+          "text": "Les 10 quilles au 1er lancer",
+          "correct": true
+        },
+        {
+          "text": "Aucune quille abattue"
+        },
+        {
+          "text": "Une seule quille restante"
+        }
+      ],
+      "explication": "Un strike est réalisé en abattant les 10 quilles dès le premier lancer ; il rapporte 10 points plus la somme des deux lancers suivants."
     },
     {
       "id": "sp38",
       "text": "Comment appelle-t-on un coup de moins que le par au golf ?",
       "seconds": 15,
       "choices": [
-        {"text": "Un drive"},
-        {"text": "Un eagle"},
-        {"text": "Un birdie", "correct": true},
-        {"text": "Un bogey"}
-      ]
+        {
+          "text": "Un drive"
+        },
+        {
+          "text": "Un eagle"
+        },
+        {
+          "text": "Un birdie",
+          "correct": true
+        },
+        {
+          "text": "Un bogey"
+        }
+      ],
+      "explication": "Le birdie est un coup sous le par du trou. L'eagle en vaut deux de moins et le bogey un de plus ; le drive est un coup de départ."
     },
     {
       "id": "sp39",
       "text": "Lesquels de ces mots appartiennent au vocabulaire du football ?",
       "seconds": 25,
       "choices": [
-        {"text": "Penalty", "correct": true},
-        {"text": "Hors-jeu", "correct": true},
-        {"text": "Dunk"},
-        {"text": "Corner", "correct": true},
-        {"text": "Smash"},
-        {"text": "Ace"}
-      ]
+        {
+          "text": "Penalty",
+          "correct": true
+        },
+        {
+          "text": "Hors-jeu",
+          "correct": true
+        },
+        {
+          "text": "Dunk"
+        },
+        {
+          "text": "Corner",
+          "correct": true
+        },
+        {
+          "text": "Smash"
+        },
+        {
+          "text": "Ace"
+        }
+      ],
+      "explication": "Le penalty, le hors-jeu et le corner sont des termes du football. Le dunk est du basket, le smash du tennis ou du badminton et l'ace du tennis."
     },
     {
       "id": "sp40",
       "text": "À quelle distance du but se trouve le point de penalty au football ?",
       "seconds": 12,
       "choices": [
-        {"text": "11 mètres", "correct": true},
-        {"text": "9 mètres"},
-        {"text": "13 mètres"}
-      ]
+        {
+          "text": "11 mètres",
+          "correct": true
+        },
+        {
+          "text": "9 mètres"
+        },
+        {
+          "text": "13 mètres"
+        }
+      ],
+      "explication": "Le point de penalty se trouve à 11 mètres du but, soit 12 yards, distance fixée dans les lois du jeu depuis 1891."
     },
     {
       "id": "sp42",
       "text": "En nage libre, quelle nage choisissent presque tous les nageurs ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le crawl", "correct": true},
-        {"text": "Le dos crawlé"},
-        {"text": "La brasse"},
-        {"text": "Le papillon"}
-      ]
+        {
+          "text": "Le crawl",
+          "correct": true
+        },
+        {
+          "text": "Le dos crawlé"
+        },
+        {
+          "text": "La brasse"
+        },
+        {
+          "text": "Le papillon"
+        }
+      ],
+      "explication": "Dans une épreuve de nage libre, chacun choisit sa nage ; presque tous utilisent le crawl, la nage la plus rapide en natation."
     },
     {
       "id": "sp43",
       "text": "Le judo est un art martial d'origine japonaise.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le judo a été fondé en 1882 par Jigoro Kano au Japon, à partir du jujitsu. Il est devenu olympique en 1964, à Tokyo."
     },
     {
       "id": "sp44",
       "text": "Que signifie un carton jaune montré par l'arbitre au football ?",
       "seconds": 17,
       "choices": [
-        {"text": "Un avertissement", "correct": true},
-        {"text": "Une exclusion"},
-        {"text": "Un penalty"}
-      ]
+        {
+          "text": "Un avertissement",
+          "correct": true
+        },
+        {
+          "text": "Une exclusion"
+        },
+        {
+          "text": "Un penalty"
+        }
+      ],
+      "explication": "Le carton jaune est un avertissement ; deux cartons jaunes entraînent un carton rouge. Seul le rouge entraîne l'exclusion immédiate."
     },
     {
       "id": "sp45",
       "text": "Lesquels de ces sports figurent aux Jeux olympiques d'hiver ?",
       "seconds": 25,
       "choices": [
-        {"text": "Judo"},
-        {"text": "Biathlon", "correct": true},
-        {"text": "Bobsleigh", "correct": true},
-        {"text": "Natation"},
-        {"text": "Escrime"},
-        {"text": "Curling", "correct": true}
-      ]
+        {
+          "text": "Judo"
+        },
+        {
+          "text": "Biathlon",
+          "correct": true
+        },
+        {
+          "text": "Bobsleigh",
+          "correct": true
+        },
+        {
+          "text": "Natation"
+        },
+        {
+          "text": "Escrime"
+        },
+        {
+          "text": "Curling",
+          "correct": true
+        }
+      ],
+      "explication": "Biathlon, bobsleigh et curling sont des sports d'hiver sur neige ou sur glace. Judo, natation et escrime relèvent des Jeux d'été."
     },
     {
       "id": "sp46",
       "text": "Quel tournoi de tennis se joue sur terre battue, à Paris ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'Open d'Australie"},
-        {"text": "L'US Open"},
-        {"text": "Wimbledon"},
-        {"text": "Roland-Garros", "correct": true}
-      ]
+        {
+          "text": "L'Open d'Australie"
+        },
+        {
+          "text": "L'US Open"
+        },
+        {
+          "text": "Wimbledon"
+        },
+        {
+          "text": "Roland-Garros",
+          "correct": true
+        }
+      ],
+      "explication": "Roland-Garros se joue à Paris sur terre battue, en mai et juin ; c'est le seul tournoi du Grand Chelem disputé sur cette surface."
     },
     {
       "id": "sp47",
       "text": "Les Jeux olympiques d'été ont lieu tous les deux ans.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Les Jeux olympiques d'été ont lieu tous les quatre ans, une période appelée olympiade. Les Jeux d'hiver ont lieu à une autre date du cycle."
     },
     {
       "id": "sp48",
       "text": "Comment appelle-t-on les cordons flottants qui séparent les couloirs d'une piscine ?",
       "seconds": 20,
       "choices": [
-        {"text": "Les barrières"},
-        {"text": "Les tapis"},
-        {"text": "Les lignes d'eau", "correct": true},
-        {"text": "Les filets"}
-      ]
+        {
+          "text": "Les barrières"
+        },
+        {
+          "text": "Les tapis"
+        },
+        {
+          "text": "Les lignes d'eau",
+          "correct": true
+        },
+        {
+          "text": "Les filets"
+        }
+      ],
+      "explication": "Les lignes d'eau sont des cordons de flotteurs qui délimitent les couloirs et atténuent les vagues entre nageurs dans un bassin de compétition."
     },
     {
       "id": "sp49",
       "text": "Un « hat-trick » consiste à marquer trois buts dans le même match.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Un hat-trick désigne trois buts marqués par un même joueur dans un match ; le terme vient du cricket, où l'on éliminait trois batteurs d'affilée."
     },
     {
       "id": "sp50",
       "text": "Lesquelles de ces épreuves appartiennent à l'athlétisme ?",
       "seconds": 25,
       "choices": [
-        {"text": "Plongeon"},
-        {"text": "Lancer du javelot", "correct": true},
-        {"text": "Aviron"},
-        {"text": "Saut en hauteur", "correct": true}
-      ]
+        {
+          "text": "Plongeon"
+        },
+        {
+          "text": "Lancer du javelot",
+          "correct": true
+        },
+        {
+          "text": "Aviron"
+        },
+        {
+          "text": "Saut en hauteur",
+          "correct": true
+        }
+      ],
+      "explication": "Le lancer du javelot et le saut en hauteur sont des épreuves d'athlétisme. Le plongeon est de la natation, l'aviron un sport nautique."
     },
     {
       "id": "sp51",
       "text": "Quelle discipline enchaîne natation, vélo et course à pied ?",
       "seconds": 12,
       "choices": [
-        {"text": "Le triathlon", "correct": true},
-        {"text": "Le biathlon"},
-        {"text": "Le décathlon"}
-      ]
+        {
+          "text": "Le triathlon",
+          "correct": true
+        },
+        {
+          "text": "Le biathlon"
+        },
+        {
+          "text": "Le décathlon"
+        }
+      ],
+      "explication": "Le triathlon enchaîne natation, vélo et course à pied, sans pause. Le biathlon associe ski et tir, le décathlon compte 10 épreuves d'athlétisme."
     },
     {
       "id": "sp52",
       "text": "Comment s'appelle la zone d'herbe très rase où se trouve le trou, au golf ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le bunker"},
-        {"text": "Le green", "correct": true},
-        {"text": "Le rough"},
-        {"text": "Le fairway"}
-      ]
+        {
+          "text": "Le bunker"
+        },
+        {
+          "text": "Le green",
+          "correct": true
+        },
+        {
+          "text": "Le rough"
+        },
+        {
+          "text": "Le fairway"
+        }
+      ],
+      "explication": "Le green est la zone d'herbe très rase, soigneusement tondue, qui entoure le trou : c'est là que l'on joue ses putts. Le fairway et le rough le précèdent."
     },
     {
       "id": "sp53",
       "text": "Que signifie réussir le « grand chelem » au tennis ?",
       "seconds": 12,
       "choices": [
-        {"text": "4 tournois majeurs en un an", "correct": true},
-        {"text": "Gagner 10 matchs de suite"},
-        {"text": "Jouer sans faire de faute"}
-      ]
+        {
+          "text": "4 tournois majeurs en un an",
+          "correct": true
+        },
+        {
+          "text": "Gagner 10 matchs de suite"
+        },
+        {
+          "text": "Jouer sans faire de faute"
+        }
+      ],
+      "explication": "Le grand chelem consiste à gagner, la même année, l'Open d'Australie, Roland-Garros, Wimbledon et l'US Open. Rod Laver, Steffi Graf et Margaret Court l'ont réussi."
     },
     {
       "id": "sp54",
       "text": "Quelle distance mesure un marathon ?",
       "seconds": 20,
       "choices": [
-        {"text": "21,097 km"},
-        {"text": "42,195 km", "correct": true},
-        {"text": "100 km"},
-        {"text": "30 km"},
-        {"text": "10 km"},
-        {"text": "50 km"}
-      ]
+        {
+          "text": "21,097 km"
+        },
+        {
+          "text": "42,195 km",
+          "correct": true
+        },
+        {
+          "text": "100 km"
+        },
+        {
+          "text": "30 km"
+        },
+        {
+          "text": "10 km"
+        },
+        {
+          "text": "50 km"
+        }
+      ],
+      "explication": "Un marathon mesure 42,195 km, distance fixée en 1921 d'après le parcours des Jeux de Londres 1908. Le semi-marathon fait la moitié, soit 21,0975 km."
     },
     {
       "id": "sp55",
       "text": "Que signifie le drapeau à damier en course automobile ?",
       "seconds": 20,
       "choices": [
-        {"text": "La fin de la course", "correct": true},
-        {"text": "Le départ de la course"},
-        {"text": "Un arrêt aux stands"},
-        {"text": "Un danger sur la piste"}
-      ]
+        {
+          "text": "La fin de la course",
+          "correct": true
+        },
+        {
+          "text": "Le départ de la course"
+        },
+        {
+          "text": "Un arrêt aux stands"
+        },
+        {
+          "text": "Un danger sur la piste"
+        }
+      ],
+      "explication": "Le drapeau à damier est agité à l'arrivée pour signaler la fin de la course : le premier pilote à le franchir est déclaré vainqueur."
     },
     {
       "id": "sp56",
       "text": "Lesquels de ces sports se pratiquent sur l'eau ?",
       "seconds": 25,
       "choices": [
-        {"text": "Aviron", "correct": true},
-        {"text": "Voile", "correct": true},
-        {"text": "Canoë-kayak", "correct": true},
-        {"text": "Équitation"},
-        {"text": "Tir à l'arc"},
-        {"text": "Escalade"}
-      ]
+        {
+          "text": "Aviron",
+          "correct": true
+        },
+        {
+          "text": "Voile",
+          "correct": true
+        },
+        {
+          "text": "Canoë-kayak",
+          "correct": true
+        },
+        {
+          "text": "Équitation"
+        },
+        {
+          "text": "Tir à l'arc"
+        },
+        {
+          "text": "Escalade"
+        }
+      ],
+      "explication": "L'aviron, la voile et le canoë-kayak se pratiquent sur l'eau. L'équitation, le tir à l'arc et l'escalade se déroulent sur terre."
     },
     {
       "id": "sp57",
       "text": "Au curling, que lance-t-on sur la glace ?",
       "seconds": 12,
       "choices": [
-        {"text": "Une pierre de granit", "correct": true},
-        {"text": "Un palet"},
-        {"text": "Une boule en bois"}
-      ]
+        {
+          "text": "Une pierre de granit",
+          "correct": true
+        },
+        {
+          "text": "Un palet"
+        },
+        {
+          "text": "Une boule en bois"
+        }
+      ],
+      "explication": "Les pierres de curling, en granit, pèsent près de 20 kg et glissent sur la glace jusqu'à la « maison », cible dessinée à l'autre extrémité."
     },
     {
       "id": "sp58",
       "text": "Dans quel pays les règles du football moderne ont-elles été codifiées en 1863 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le Brésil"},
-        {"text": "La France"},
-        {"text": "L'Italie"},
-        {"text": "L'Angleterre", "correct": true}
-      ]
+        {
+          "text": "Le Brésil"
+        },
+        {
+          "text": "La France"
+        },
+        {
+          "text": "L'Italie"
+        },
+        {
+          "text": "L'Angleterre",
+          "correct": true
+        }
+      ],
+      "explication": "En 1863, la Football Association, fondée à Londres, a rédigé les premières règles unifiées du football, en séparant le jeu du rugby, où l'on porte le ballon."
     },
     {
       "id": "sp59",
       "text": "Quelle couleur ne figure PAS parmi les anneaux olympiques ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le vert"},
-        {"text": "Le noir"},
-        {"text": "Le violet", "correct": true},
-        {"text": "Le rouge"}
-      ]
+        {
+          "text": "Le vert"
+        },
+        {
+          "text": "Le noir"
+        },
+        {
+          "text": "Le violet",
+          "correct": true
+        },
+        {
+          "text": "Le rouge"
+        }
+      ],
+      "explication": "Les anneaux sont bleu, jaune, noir, vert et rouge. Le violet n'en fait pas partie."
     },
     {
       "id": "sp60",
       "text": "Au basket-ball, on peut courir avec le ballon sans dribbler.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Au basket-ball, un joueur doit dribbler dès qu'il se déplace avec le ballon ; sinon, il commet une faute de marcher, sanctionnée par la perte de balle."
     },
     {
       "id": "sp61",
       "text": "À quelle hauteur est fixé le panier de basket-ball ?",
       "seconds": 12,
       "choices": [
-        {"text": "3,05 m", "correct": true},
-        {"text": "3,50 m"},
-        {"text": "2,60 m"}
-      ]
+        {
+          "text": "3,05 m",
+          "correct": true
+        },
+        {
+          "text": "3,50 m"
+        },
+        {
+          "text": "2,60 m"
+        }
+      ],
+      "explication": "Le panier est fixé à 3,05 m du sol (10 pieds), hauteur choisie par James Naismith et restée inchangée depuis 1891."
     },
     {
       "id": "sp62",
       "text": "Lesquels de ces mots appartiennent au vocabulaire du tennis ?",
       "seconds": 25,
       "choices": [
-        {"text": "Hat-trick"},
-        {"text": "Mêlée"},
-        {"text": "Ace", "correct": true},
-        {"text": "Volée", "correct": true},
-        {"text": "Birdie"},
-        {"text": "Revers", "correct": true}
-      ]
+        {
+          "text": "Hat-trick"
+        },
+        {
+          "text": "Mêlée"
+        },
+        {
+          "text": "Ace",
+          "correct": true
+        },
+        {
+          "text": "Volée",
+          "correct": true
+        },
+        {
+          "text": "Birdie"
+        },
+        {
+          "text": "Revers",
+          "correct": true
+        }
+      ],
+      "explication": "Ace, volée et revers sont des termes du tennis. Le hat-trick est du football, la mêlée du rugby et le birdie du golf."
     },
     {
       "id": "sp64",
       "text": "Le hockey sur glace se joue avec une balle.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Le hockey sur glace se joue avec un palet de caoutchouc vulcanisé. On joue à la balle au hockey sur gazon ou au rink-hockey."
     },
     {
       "id": "sp65",
       "text": "Au tennis, après 15 puis 30, quel est le score suivant ?",
       "seconds": 15,
       "choices": [
-        {"text": "40", "correct": true},
-        {"text": "35"},
-        {"text": "45"},
-        {"text": "60"}
-      ]
+        {
+          "text": "40",
+          "correct": true
+        },
+        {
+          "text": "35"
+        },
+        {
+          "text": "45"
+        },
+        {
+          "text": "60"
+        }
+      ],
+      "explication": "Le comptage du tennis suit 15, 30, 40 puis jeu, sans passer par 35, 45 ou 60. À 40-40, on parle d'égalité et il faut deux points d'écart."
     },
     {
       "id": "sp66",
       "text": "Dans quel sport joue-t-on avec un palet ?",
       "seconds": 12,
       "choices": [
-        {"text": "Le hockey sur glace", "correct": true},
-        {"text": "Le baseball"},
-        {"text": "Le water-polo"}
-      ]
+        {
+          "text": "Le hockey sur glace",
+          "correct": true
+        },
+        {
+          "text": "Le baseball"
+        },
+        {
+          "text": "Le water-polo"
+        }
+      ],
+      "explication": "Le hockey sur glace se joue avec un palet de caoutchouc, qu'on pousse ou frappe avec une crosse sur la glace. Le baseball se joue avec une balle."
     },
     {
       "id": "sp67",
       "text": "Quelle est la longueur d'un tour de piste d'athlétisme standard ?",
       "seconds": 20,
       "choices": [
-        {"text": "500 mètres"},
-        {"text": "200 mètres"},
-        {"text": "800 mètres"},
-        {"text": "400 mètres", "correct": true}
-      ]
+        {
+          "text": "500 mètres"
+        },
+        {
+          "text": "200 mètres"
+        },
+        {
+          "text": "800 mètres"
+        },
+        {
+          "text": "400 mètres",
+          "correct": true
+        }
+      ],
+      "explication": "Une piste standard d'athlétisme mesure 400 m dans son couloir intérieur : le 400 m se court donc en un tour exactement."
     },
     {
       "id": "sp68",
       "text": "Lesquelles de ces disciplines sont des sports de raquette ?",
       "seconds": 25,
       "choices": [
-        {"text": "Squash", "correct": true},
-        {"text": "Hockey sur glace"},
-        {"text": "Tennis", "correct": true},
-        {"text": "Baseball"},
-        {"text": "Golf"},
-        {"text": "Badminton", "correct": true}
-      ]
+        {
+          "text": "Squash",
+          "correct": true
+        },
+        {
+          "text": "Hockey sur glace"
+        },
+        {
+          "text": "Tennis",
+          "correct": true
+        },
+        {
+          "text": "Baseball"
+        },
+        {
+          "text": "Golf"
+        },
+        {
+          "text": "Badminton",
+          "correct": true
+        }
+      ],
+      "explication": "Squash, tennis et badminton se jouent avec une raquette. Le hockey sur glace et le golf utilisent une crosse, le baseball une batte."
     },
     {
       "id": "sp69",
       "text": "Laquelle de ces villes n'a jamais accueilli les Jeux olympiques d'été ?",
       "seconds": 20,
       "choices": [
-        {"text": "Mexico"},
-        {"text": "Tokyo"},
-        {"text": "Sydney"},
-        {"text": "Barcelone"},
-        {"text": "Madrid", "correct": true},
-        {"text": "Rome"}
-      ]
+        {
+          "text": "Mexico"
+        },
+        {
+          "text": "Tokyo"
+        },
+        {
+          "text": "Sydney"
+        },
+        {
+          "text": "Barcelone"
+        },
+        {
+          "text": "Madrid",
+          "correct": true
+        },
+        {
+          "text": "Rome"
+        }
+      ],
+      "explication": "Madrid n'a jamais accueilli les Jeux d'été. Mexico a reçu ceux de 1968, Tokyo ceux de 1964 et 2020, Sydney ceux de 2000, Barcelone en 1992 et Rome en 1960."
     },
     {
       "id": "sp70",
       "text": "Quel Français est à l'origine du rétablissement des Jeux olympiques modernes ?",
       "seconds": 15,
       "choices": [
-        {"text": "Georges Carpentier"},
-        {"text": "Jules Rimet"},
-        {"text": "Pierre de Coubertin", "correct": true},
-        {"text": "Henri Desgrange"}
-      ]
+        {
+          "text": "Georges Carpentier"
+        },
+        {
+          "text": "Jules Rimet"
+        },
+        {
+          "text": "Pierre de Coubertin",
+          "correct": true
+        },
+        {
+          "text": "Henri Desgrange"
+        }
+      ],
+      "explication": "Pierre de Coubertin, baron français, a rétabli les Jeux olympiques modernes en 1894 en fondant le Comité international olympique."
     },
     {
       "id": "sp71",
       "text": "Comment s'appelle la ligne à chaque extrémité d'un court de tennis, derrière laquelle on sert ?",
       "seconds": 20,
       "choices": [
-        {"text": "La ligne médiane"},
-        {"text": "La ligne de fond", "correct": true},
-        {"text": "La ligne de service"},
-        {"text": "Le couloir"}
-      ]
+        {
+          "text": "La ligne médiane"
+        },
+        {
+          "text": "La ligne de fond",
+          "correct": true
+        },
+        {
+          "text": "La ligne de service"
+        },
+        {
+          "text": "Le couloir"
+        }
+      ],
+      "explication": "La ligne de fond marque l'extrémité du court : le serveur doit se placer derrière elle, sans la toucher, avant de frapper la balle."
     },
     {
       "id": "sp72",
       "text": "De quelle couleur est le maillot du leader du Tour de France ?",
       "seconds": 15,
       "choices": [
-        {"text": "Jaune", "correct": true},
-        {"text": "Vert"},
-        {"text": "Rouge"},
-        {"text": "Bleu"}
-      ]
+        {
+          "text": "Jaune",
+          "correct": true
+        },
+        {
+          "text": "Vert"
+        },
+        {
+          "text": "Rouge"
+        },
+        {
+          "text": "Bleu"
+        }
+      ],
+      "explication": "Le maillot jaune est porté par le leader du classement général du Tour de France depuis 1919. Le vert récompense le sprinter, à pois le grimpeur."
     },
     {
       "id": "sp73",
       "text": "Lesquels de ces sports se jouent avec un ballon ?",
       "seconds": 25,
       "choices": [
-        {"text": "Escrime"},
-        {"text": "Handball", "correct": true},
-        {"text": "Judo"},
-        {"text": "Volley-ball", "correct": true},
-        {"text": "Water-polo", "correct": true},
-        {"text": "Natation"}
-      ]
+        {
+          "text": "Escrime"
+        },
+        {
+          "text": "Handball",
+          "correct": true
+        },
+        {
+          "text": "Judo"
+        },
+        {
+          "text": "Volley-ball",
+          "correct": true
+        },
+        {
+          "text": "Water-polo",
+          "correct": true
+        },
+        {
+          "text": "Natation"
+        }
+      ],
+      "explication": "Handball, volley-ball et water-polo se jouent avec un ballon. Escrime, judo et natation n'en utilisent pas."
     },
     {
       "id": "sp74",
       "text": "Combien dure un round en boxe professionnelle ?",
       "seconds": 15,
       "choices": [
-        {"text": "2 minutes"},
-        {"text": "1 minute"},
-        {"text": "5 minutes"},
-        {"text": "3 minutes", "correct": true}
-      ]
+        {
+          "text": "2 minutes"
+        },
+        {
+          "text": "1 minute"
+        },
+        {
+          "text": "5 minutes"
+        },
+        {
+          "text": "3 minutes",
+          "correct": true
+        }
+      ],
+      "explication": "En boxe professionnelle, un round dure 3 minutes, avec une minute de repos entre chaque reprise. En boxe olympique, les rounds durent aussi 3 minutes."
     },
     {
       "id": "sp75",
       "text": "Selon les règles actuelles, une manche de tennis de table se joue en combien de points (2 d'écart) ?",
       "seconds": 20,
       "choices": [
-        {"text": "21 points"},
-        {"text": "15 points"},
-        {"text": "11 points", "correct": true},
-        {"text": "30 points"}
-      ]
+        {
+          "text": "21 points"
+        },
+        {
+          "text": "15 points"
+        },
+        {
+          "text": "11 points",
+          "correct": true
+        },
+        {
+          "text": "30 points"
+        }
+      ],
+      "explication": "En tennis de table, une manche se joue en 11 points avec 2 points d'écart ; l'ancien format était de 21 points, abandonné en 2001."
     },
     {
       "id": "sp76",
       "text": "Quel sport se pratique avec un volant ?",
       "seconds": 12,
       "choices": [
-        {"text": "Le badminton", "correct": true},
-        {"text": "Le squash"},
-        {"text": "Le tennis de table"}
-      ]
+        {
+          "text": "Le badminton",
+          "correct": true
+        },
+        {
+          "text": "Le squash"
+        },
+        {
+          "text": "Le tennis de table"
+        }
+      ],
+      "explication": "Le badminton se joue avec un volant, projectile à plumes ou en plastique qui retombe toujours la tête en avant. Le squash utilise une balle de caoutchouc."
     },
     {
       "id": "sp77",
       "text": "Michael Phelps est le nageur le plus médaillé de l'histoire des Jeux olympiques.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Michael Phelps a remporté 28 médailles olympiques entre 2000 et 2016, dont 23 en or : aucun autre sportif n'a fait mieux aux Jeux."
     },
     {
       "id": "sp78",
       "text": "La Coupe du monde de football masculine a lieu tous les quatre ans.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "La Coupe du monde masculine de la FIFA a lieu tous les quatre ans depuis 1930, sauf en 1942 et 1946, annulées à cause de la Seconde Guerre mondiale."
     },
     {
       "id": "sp79",
       "text": "Pelé a remporté trois Coupes du monde de football avec le Brésil.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Pelé a gagné la Coupe du monde en 1958, 1962 et 1970 avec le Brésil : il reste le seul joueur à avoir été champion du monde trois fois."
     },
     {
       "id": "sp80",
       "text": "Le nom du marathon fait référence à une bataille de l'Antiquité.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le marathon rappelle la bataille de Marathon en 490 av. J.-C., où les Grecs vainquirent les Perses, d'après la légende du messager parti annoncer la victoire à Athènes."
     },
     {
       "id": "sp81",
       "text": "Une équipe de rugby à XIII compte 13 joueurs sur le terrain.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Au rugby à XIII, chaque équipe aligne 13 joueurs, contre 15 au rugby à XV. Les phases de jeu sont aussi limitées à six tenues."
     },
     {
       "id": "sp82",
       "text": "Quel pays a remporté la Coupe du monde de football en 2010 ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'Espagne", "correct": true},
-        {"text": "Les Pays-Bas"},
-        {"text": "L'Allemagne"},
-        {"text": "L'Italie"}
-      ]
+        {
+          "text": "L'Espagne",
+          "correct": true
+        },
+        {
+          "text": "Les Pays-Bas"
+        },
+        {
+          "text": "L'Allemagne"
+        },
+        {
+          "text": "L'Italie"
+        }
+      ],
+      "explication": "L'Espagne a remporté sa première Coupe du monde en 2010 en Afrique du Sud, en battant les Pays-Bas 1-0 grâce à un but d'Andrés Iniesta en prolongation."
     },
     {
       "id": "sp83",
       "text": "Quel pays a remporté la Coupe du monde de football en 2022 ?",
       "seconds": 15,
       "choices": [
-        {"text": "La France"},
-        {"text": "La Croatie"},
-        {"text": "Le Brésil"},
-        {"text": "L'Argentine", "correct": true}
-      ]
+        {
+          "text": "La France"
+        },
+        {
+          "text": "La Croatie"
+        },
+        {
+          "text": "Le Brésil"
+        },
+        {
+          "text": "L'Argentine",
+          "correct": true
+        }
+      ],
+      "explication": "L'Argentine de Lionel Messi a gagné la Coupe du monde 2022 au Qatar, en battant la France aux tirs au but après un 3-3 en finale."
     },
     {
       "id": "sp84",
       "text": "Quel pays a remporté le plus de Coupes du monde de football ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'Allemagne"},
-        {"text": "L'Italie"},
-        {"text": "Le Brésil", "correct": true},
-        {"text": "L'Argentine"}
-      ]
+        {
+          "text": "L'Allemagne"
+        },
+        {
+          "text": "L'Italie"
+        },
+        {
+          "text": "Le Brésil",
+          "correct": true
+        },
+        {
+          "text": "L'Argentine"
+        }
+      ],
+      "explication": "Le Brésil détient le record avec cinq titres : 1958, 1962, 1970, 1994 et 2002. L'Allemagne et l'Italie en comptent quatre chacune."
     },
     {
       "id": "sp85",
       "text": "Quel club a remporté le plus de Ligues des champions ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le FC Barcelone"},
-        {"text": "Le Real Madrid", "correct": true},
-        {"text": "Le Bayern Munich"},
-        {"text": "L'AC Milan"}
-      ]
+        {
+          "text": "Le FC Barcelone"
+        },
+        {
+          "text": "Le Real Madrid",
+          "correct": true
+        },
+        {
+          "text": "Le Bayern Munich"
+        },
+        {
+          "text": "L'AC Milan"
+        }
+      ],
+      "explication": "Le Real Madrid a remporté la Ligue des champions 15 fois, dont les cinq premières éditions de la Coupe d'Europe, de 1956 à 1960."
     },
     {
       "id": "sp86",
       "text": "Comment s'appelle le stade du FC Barcelone ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le Camp Nou", "correct": true},
-        {"text": "Le Bernabéu"},
-        {"text": "Le San Siro"},
-        {"text": "L'Allianz Arena"}
-      ]
+        {
+          "text": "Le Camp Nou",
+          "correct": true
+        },
+        {
+          "text": "Le Bernabéu"
+        },
+        {
+          "text": "Le San Siro"
+        },
+        {
+          "text": "L'Allianz Arena"
+        }
+      ],
+      "explication": "Le Camp Nou, au sud de Barcelone, est l'enceinte historique du FC Barcelone. Le Bernabéu est celui du Real, le San Siro celui des clubs milanais."
     },
     {
       "id": "sp87",
       "text": "Quel pilote français est surnommé « le Professeur » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Didier Pironi"},
-        {"text": "Jean Alesi"},
-        {"text": "René Arnoux"},
-        {"text": "Alain Prost", "correct": true}
-      ]
+        {
+          "text": "Didier Pironi"
+        },
+        {
+          "text": "Jean Alesi"
+        },
+        {
+          "text": "René Arnoux"
+        },
+        {
+          "text": "Alain Prost",
+          "correct": true
+        }
+      ],
+      "explication": "Alain Prost, quadruple champion du monde de Formule 1 (1985, 1986, 1989, 1993), était surnommé « le Professeur » pour sa conduite calculée et économe."
     },
     {
       "id": "sp88",
       "text": "Quelle écurie de Formule 1 est basée à Maranello ?",
       "seconds": 15,
       "choices": [
-        {"text": "McLaren"},
-        {"text": "Williams"},
-        {"text": "Ferrari", "correct": true},
-        {"text": "Mercedes"}
-      ]
+        {
+          "text": "McLaren"
+        },
+        {
+          "text": "Williams"
+        },
+        {
+          "text": "Ferrari",
+          "correct": true
+        },
+        {
+          "text": "Mercedes"
+        }
+      ],
+      "explication": "La Scuderia Ferrari a son siège à Maranello, en Italie, où se trouvent aussi ses usines et sa piste d'essais de Fiorano."
     },
     {
       "id": "sp89",
-      "text": "Quel judoka français est multiple champion olympique et du monde ?",
+      "text": "Quel judoka français a gagné l'or olympique des +100 kg à Londres 2012 et Rio 2016 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Lucie Décosse"},
-        {"text": "Teddy Riner", "correct": true},
-        {"text": "Clarisse Agbégnénou"},
-        {"text": "David Douillet"}
-      ]
+        {
+          "text": "Lucie Décosse"
+        },
+        {
+          "text": "Teddy Riner",
+          "correct": true
+        },
+        {
+          "text": "Clarisse Agbégnénou"
+        },
+        {
+          "text": "David Douillet"
+        }
+      ],
+      "explication": "Teddy Riner a remporté l'or olympique en +100 kg à Londres 2012 et à Rio 2016, ce que n'a réalisé aucun des autres judokas cités."
     },
     {
       "id": "sp90",
       "text": "Quel nageur français a remporté quatre titres olympiques à Paris 2024 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Léon Marchand", "correct": true},
-        {"text": "Florent Manaudou"},
-        {"text": "Yannick Agnel"},
-        {"text": "Antoine Dupont"}
-      ]
+        {
+          "text": "Léon Marchand",
+          "correct": true
+        },
+        {
+          "text": "Florent Manaudou"
+        },
+        {
+          "text": "Yannick Agnel"
+        },
+        {
+          "text": "Antoine Dupont"
+        }
+      ],
+      "explication": "Léon Marchand a gagné quatre titres à Paris 2024 : le 200 m papillon, le 200 m brasse, le 200 m quatre nages et le 400 m quatre nages."
     },
     {
       "id": "sp91",
       "text": "Quel Français a été choisi en premier à la draft NBA 2023 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Rudy Gobert"},
-        {"text": "Evan Fournier"},
-        {"text": "Nicolas Batum"},
-        {"text": "Victor Wembanyama", "correct": true}
-      ]
+        {
+          "text": "Rudy Gobert"
+        },
+        {
+          "text": "Evan Fournier"
+        },
+        {
+          "text": "Nicolas Batum"
+        },
+        {
+          "text": "Victor Wembanyama",
+          "correct": true
+        }
+      ],
+      "explication": "Victor Wembanyama a été choisi en première position par les Spurs de San Antonio lors de la draft 2023, devenant le premier Français à l'être."
     },
     {
       "id": "sp92",
       "text": "Quel footballeur est surnommé « CR7 » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Karim Benzema"},
-        {"text": "Kylian Mbappé"},
-        {"text": "Cristiano Ronaldo", "correct": true},
-        {"text": "Neymar"}
-      ]
+        {
+          "text": "Karim Benzema"
+        },
+        {
+          "text": "Kylian Mbappé"
+        },
+        {
+          "text": "Cristiano Ronaldo",
+          "correct": true
+        },
+        {
+          "text": "Neymar"
+        }
+      ],
+      "explication": "« CR7 » combine les initiales de Cristiano Ronaldo et son numéro de maillot, le 7, qu'il a porté à Manchester United, au Real Madrid et en sélection."
     },
     {
       "id": "sp93",
       "text": "Quel gardien a soulevé la Coupe du monde 2018 comme capitaine de la France ?",
       "seconds": 15,
       "choices": [
-        {"text": "Fabien Barthez"},
-        {"text": "Hugo Lloris", "correct": true},
-        {"text": "Olivier Giroud"},
-        {"text": "Raphaël Varane"}
-      ]
+        {
+          "text": "Fabien Barthez"
+        },
+        {
+          "text": "Hugo Lloris",
+          "correct": true
+        },
+        {
+          "text": "Olivier Giroud"
+        },
+        {
+          "text": "Raphaël Varane"
+        }
+      ],
+      "explication": "Hugo Lloris, gardien et capitaine, a soulevé la Coupe du monde à Moscou le 15 juillet 2018, après la victoire 4-2 de la France sur la Croatie."
     },
     {
       "id": "sp94",
       "text": "Combien dure un match de football, hors arrêts de jeu ?",
       "seconds": 15,
       "choices": [
-        {"text": "90 minutes", "correct": true},
-        {"text": "80 minutes"},
-        {"text": "100 minutes"},
-        {"text": "120 minutes"}
-      ]
+        {
+          "text": "90 minutes",
+          "correct": true
+        },
+        {
+          "text": "80 minutes"
+        },
+        {
+          "text": "100 minutes"
+        },
+        {
+          "text": "120 minutes"
+        }
+      ],
+      "explication": "Un match de football comprend deux mi-temps de 45 minutes, soit 90 minutes de jeu, auxquelles s'ajoutent les arrêts de jeu."
     },
     {
       "id": "sp95",
       "text": "Combien de joueurs compte une équipe de rugby à XV sur le terrain ?",
       "seconds": 15,
       "choices": [
-        {"text": "13"},
-        {"text": "11"},
-        {"text": "12"},
-        {"text": "15", "correct": true}
-      ]
+        {
+          "text": "13"
+        },
+        {
+          "text": "11"
+        },
+        {
+          "text": "12"
+        },
+        {
+          "text": "15",
+          "correct": true
+        }
+      ],
+      "explication": "Une équipe de rugby à XV compte 15 joueurs : 8 avants et 7 arrières. Le rugby à XIII en aligne 13."
     },
     {
       "id": "sp96",
       "text": "Combien de trous compte un parcours de golf standard ?",
       "seconds": 15,
       "choices": [
-        {"text": "9"},
-        {"text": "12"},
-        {"text": "18", "correct": true},
-        {"text": "24"}
-      ]
+        {
+          "text": "9"
+        },
+        {
+          "text": "12"
+        },
+        {
+          "text": "18",
+          "correct": true
+        },
+        {
+          "text": "24"
+        }
+      ],
+      "explication": "Un parcours de golf standard comprend 18 trous, un format fixé à Saint Andrews, en Écosse, au XVIIIe siècle."
     },
     {
       "id": "sp97",
       "text": "Quel sport se joue lors du Super Bowl ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le base-ball"},
-        {"text": "Le football américain", "correct": true},
-        {"text": "Le rugby"},
-        {"text": "Le basket-ball"}
-      ]
+        {
+          "text": "Le base-ball"
+        },
+        {
+          "text": "Le football américain",
+          "correct": true
+        },
+        {
+          "text": "Le rugby"
+        },
+        {
+          "text": "Le basket-ball"
+        }
+      ],
+      "explication": "Le Super Bowl est la finale du championnat de football américain de la NFL. Cette rencontre annuelle est l'un des événements télévisés les plus suivis aux États-Unis."
     },
     {
       "id": "sp98",
       "text": "Quel sport est le plus populaire en Inde ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le cricket", "correct": true},
-        {"text": "Le hockey sur gazon"},
-        {"text": "Le football"},
-        {"text": "Le kabaddi"}
-      ]
+        {
+          "text": "Le cricket",
+          "correct": true
+        },
+        {
+          "text": "Le hockey sur gazon"
+        },
+        {
+          "text": "Le football"
+        },
+        {
+          "text": "Le kabaddi"
+        }
+      ],
+      "explication": "Le cricket est de loin le sport le plus suivi en Inde, où les matchs de la Premier League indienne (IPL) attirent des centaines de millions de téléspectateurs."
     },
     {
       "id": "sp99",
       "text": "Lesquels participent au Tournoi des Six Nations ?",
       "seconds": 25,
       "choices": [
-        {"text": "La France", "correct": true},
-        {"text": "L'Écosse", "correct": true},
-        {"text": "L'Argentine"},
-        {"text": "La Nouvelle-Zélande"},
-        {"text": "L'Italie", "correct": true},
-        {"text": "L'Afrique du Sud"}
-      ]
+        {
+          "text": "La France",
+          "correct": true
+        },
+        {
+          "text": "L'Écosse",
+          "correct": true
+        },
+        {
+          "text": "L'Argentine"
+        },
+        {
+          "text": "La Nouvelle-Zélande"
+        },
+        {
+          "text": "L'Italie",
+          "correct": true
+        },
+        {
+          "text": "L'Afrique du Sud"
+        }
+      ],
+      "explication": "Le Tournoi réunit six nations : France, Angleterre, Écosse, Irlande, Pays de Galles et Italie. Argentine, Nouvelle-Zélande et Afrique du Sud jouent le Rugby Championship."
     },
     {
       "id": "sp100",
       "text": "Lesquels sont des tournois du Grand Chelem de tennis ?",
       "seconds": 25,
       "choices": [
-        {"text": "L'Open d'Australie", "correct": true},
-        {"text": "Wimbledon", "correct": true},
-        {"text": "L'US Open", "correct": true},
-        {"text": "La Coupe Davis"},
-        {"text": "Le tournoi de Doha"},
-        {"text": "Le Masters de Monte-Carlo"}
-      ]
+        {
+          "text": "L'Open d'Australie",
+          "correct": true
+        },
+        {
+          "text": "Wimbledon",
+          "correct": true
+        },
+        {
+          "text": "L'US Open",
+          "correct": true
+        },
+        {
+          "text": "La Coupe Davis"
+        },
+        {
+          "text": "Le tournoi de Doha"
+        },
+        {
+          "text": "Le Masters de Monte-Carlo"
+        }
+      ],
+      "explication": "Open d'Australie, Roland-Garros, Wimbledon et US Open forment le Grand Chelem. La Coupe Davis est une compétition par équipes, Monte-Carlo un Masters 1000."
     },
     {
       "id": "sp101",
       "text": "Lesquels sont des sports collectifs ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le judo"},
-        {"text": "La natation"},
-        {"text": "L'escrime"},
-        {"text": "Le handball", "correct": true},
-        {"text": "Le rugby", "correct": true},
-        {"text": "Le hockey sur glace", "correct": true}
-      ]
+        {
+          "text": "Le judo"
+        },
+        {
+          "text": "La natation"
+        },
+        {
+          "text": "L'escrime"
+        },
+        {
+          "text": "Le handball",
+          "correct": true
+        },
+        {
+          "text": "Le rugby",
+          "correct": true
+        },
+        {
+          "text": "Le hockey sur glace",
+          "correct": true
+        }
+      ],
+      "explication": "Handball, rugby et hockey sur glace se jouent en équipes. Judo, natation et escrime sont avant tout des sports individuels."
     },
     {
       "id": "sp102",
       "text": "Lesquelles sont des disciplines de l'athlétisme ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le tir à l'arc"},
-        {"text": "Le relais 4 × 100 m", "correct": true},
-        {"text": "Le saut à la perche", "correct": true},
-        {"text": "Le plongeon"},
-        {"text": "L'aviron"},
-        {"text": "Le lancer du poids", "correct": true}
-      ]
+        {
+          "text": "Le tir à l'arc"
+        },
+        {
+          "text": "Le relais 4 × 100 m",
+          "correct": true
+        },
+        {
+          "text": "Le saut à la perche",
+          "correct": true
+        },
+        {
+          "text": "Le plongeon"
+        },
+        {
+          "text": "L'aviron"
+        },
+        {
+          "text": "Le lancer du poids",
+          "correct": true
+        }
+      ],
+      "explication": "Le relais 4 × 100 m, la perche et le lancer du poids sont des épreuves d'athlétisme. Tir à l'arc, plongeon et aviron sont d'autres disciplines olympiques."
     },
     {
       "id": "sp103",
       "text": "Lesquels ont remporté la Coupe du monde 2018 avec la France ?",
       "seconds": 25,
       "choices": [
-        {"text": "Kylian Mbappé", "correct": true},
-        {"text": "Karim Benzema"},
-        {"text": "Franck Ribéry"},
-        {"text": "Paul Pogba", "correct": true},
-        {"text": "Antoine Griezmann", "correct": true},
-        {"text": "Éric Cantona"}
-      ]
+        {
+          "text": "Kylian Mbappé",
+          "correct": true
+        },
+        {
+          "text": "Karim Benzema"
+        },
+        {
+          "text": "Franck Ribéry"
+        },
+        {
+          "text": "Paul Pogba",
+          "correct": true
+        },
+        {
+          "text": "Antoine Griezmann",
+          "correct": true
+        },
+        {
+          "text": "Éric Cantona"
+        }
+      ],
+      "explication": "Mbappé, Pogba et Griezmann étaient dans l'équipe de France sacrée à Moscou en 2018. Benzema, Ribéry et Cantona n'ont pas disputé ce Mondial."
     },
     {
       "id": "sp104",
       "text": "Lesquels sont des clubs de football français ?",
       "seconds": 25,
       "choices": [
-        {"text": "L'Olympique de Marseille", "correct": true},
-        {"text": "Le Stade Rennais", "correct": true},
-        {"text": "Le Celtic"},
-        {"text": "L'AS Monaco", "correct": true},
-        {"text": "Benfica"},
-        {"text": "L'Ajax"}
-      ]
+        {
+          "text": "L'Olympique de Marseille",
+          "correct": true
+        },
+        {
+          "text": "Le Stade Rennais",
+          "correct": true
+        },
+        {
+          "text": "Le Celtic"
+        },
+        {
+          "text": "L'AS Monaco",
+          "correct": true
+        },
+        {
+          "text": "Benfica"
+        },
+        {
+          "text": "L'Ajax"
+        }
+      ],
+      "explication": "L'OM, le Stade Rennais et l'AS Monaco sont des clubs français. Le Celtic est écossais, Benfica portugais et l'Ajax néerlandais."
+    },
+    {
+      "id": "sp105",
+      "text": "Qui a établi le record du monde du 100 m en 9\"58, en 2009 à Berlin ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Tyson Gay"
+        },
+        {
+          "text": "Usain Bolt",
+          "correct": true
+        },
+        {
+          "text": "Asafa Powell"
+        },
+        {
+          "text": "Justin Gatlin"
+        }
+      ],
+      "explication": "Usain Bolt a couru en 9\"58 aux Mondiaux de Berlin, le 16 août 2009. Ce record du monde tient toujours."
+    },
+    {
+      "id": "sp106",
+      "text": "Combien de médailles d'or olympiques Michael Phelps a-t-il remportées ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "18"
+        },
+        {
+          "text": "23",
+          "correct": true
+        },
+        {
+          "text": "28"
+        },
+        {
+          "text": "15"
+        }
+      ],
+      "explication": "Phelps compte 23 titres olympiques sur 28 médailles entre 2000 et 2016, un record absolu aux Jeux."
+    },
+    {
+      "id": "sp107",
+      "text": "Quel pays a organisé la Coupe du monde de football 1998 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "L'Italie"
+        },
+        {
+          "text": "Les États-Unis"
+        },
+        {
+          "text": "La France",
+          "correct": true
+        },
+        {
+          "text": "L'Allemagne"
+        }
+      ],
+      "explication": "La France a accueilli le Mondial 1998 et l'a remporté en battant le Brésil 3-0 en finale au Stade de France, son premier titre."
+    },
+    {
+      "id": "sp108",
+      "text": "Combien dure un quart-temps en NBA ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "10 minutes"
+        },
+        {
+          "text": "12 minutes",
+          "correct": true
+        },
+        {
+          "text": "15 minutes"
+        },
+        {
+          "text": "8 minutes"
+        }
+      ],
+      "explication": "En NBA, un match se joue en quatre quart-temps de 12 minutes, soit 48 minutes. En FIBA, les quart-temps durent 10 minutes."
+    },
+    {
+      "id": "sp109",
+      "text": "Le Tour de France se termine traditionnellement sur les Champs-Élysées.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Depuis 1975, la dernière étape arrive sur les Champs-Élysées, à Paris. En 2024, l'arrivée a exceptionnellement eu lieu à Nice, à cause des Jeux."
+    },
+    {
+      "id": "sp110",
+      "text": "Combien de joueurs une équipe de football américain aligne-t-elle sur le terrain ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "9"
+        },
+        {
+          "text": "11",
+          "correct": true
+        },
+        {
+          "text": "12"
+        },
+        {
+          "text": "15"
+        }
+      ],
+      "explication": "Chaque équipe aligne 11 joueurs à la fois ; l'attaque et la défense sont deux unités distinctes qui se relaient."
+    },
+    {
+      "id": "sp111",
+      "text": "Quel pays a remporté la Coupe du monde de rugby 2023 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La Nouvelle-Zélande"
+        },
+        {
+          "text": "La France"
+        },
+        {
+          "text": "L'Afrique du Sud",
+          "correct": true
+        },
+        {
+          "text": "L'Angleterre"
+        }
+      ],
+      "explication": "Les Springboks ont battu les All Blacks 12-11 en finale au Stade de France, pour un record de quatre titres mondiaux."
+    },
+    {
+      "id": "sp112",
+      "text": "Lesquels de ces pays ont déjà gagné la Coupe du monde de football ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Uruguay",
+          "correct": true
+        },
+        {
+          "text": "Portugal"
+        },
+        {
+          "text": "Allemagne",
+          "correct": true
+        },
+        {
+          "text": "Pays-Bas"
+        },
+        {
+          "text": "Angleterre",
+          "correct": true
+        },
+        {
+          "text": "Belgique"
+        }
+      ],
+      "explication": "L'Uruguay (1930, 1950), l'Allemagne (4 titres) et l'Angleterre (1966) ont gagné. Portugal, Pays-Bas et Belgique n'ont jamais soulevé le trophée."
+    },
+    {
+      "id": "sp113",
+      "text": "Quelle ville accueillera les Jeux olympiques d'été de 2028 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Brisbane"
+        },
+        {
+          "text": "Los Angeles",
+          "correct": true
+        },
+        {
+          "text": "Rome"
+        }
+      ],
+      "explication": "Los Angeles organisera les Jeux de 2028, après ceux de 1932 et 1984. Brisbane accueillera ceux de 2032."
+    },
+    {
+      "id": "sp114",
+      "text": "Quel joueur a remporté le plus de fois Roland-Garros ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Roger Federer"
+        },
+        {
+          "text": "Rafael Nadal",
+          "correct": true
+        },
+        {
+          "text": "Novak Djokovic"
+        },
+        {
+          "text": "Björn Borg"
+        }
+      ],
+      "explication": "Rafael Nadal a gagné 14 fois à Roland-Garros, de 2005 à 2022, ce qui en fait le record absolu dans un tournoi du Grand Chelem."
+    },
+    {
+      "id": "sp115",
+      "text": "Au football, un but peut être marqué directement sur corner.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Les lois du jeu autorisent le but direct sur corner contre l'adversaire. On l'appelle « but olympique », du nom du premier cas célèbre, en 1924."
+    },
+    {
+      "id": "sp116",
+      "text": "À quelle hauteur est tendu le filet du volley-ball masculin ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "2,24 m"
+        },
+        {
+          "text": "2,43 m",
+          "correct": true
+        },
+        {
+          "text": "2,50 m"
+        }
+      ],
+      "explication": "Le filet se situe à 2,43 m chez les hommes et à 2,24 m chez les femmes, hauteurs fixées par la FIVB."
+    },
+    {
+      "id": "sp117",
+      "text": "Dans quel pays le rugby est-il né, à l'école de Rugby ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Au pays de Galles"
+        },
+        {
+          "text": "En Angleterre",
+          "correct": true
+        },
+        {
+          "text": "En Irlande"
+        },
+        {
+          "text": "En Nouvelle-Zélande"
+        }
+      ],
+      "explication": "Selon la légende, William Webb Ellis aurait pris le ballon à la main en 1823 à la Rugby School, dans le Warwickshire, en Angleterre."
+    },
+    {
+      "id": "sp118",
+      "text": "Lesquels de ces clubs de football sont anglais ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Liverpool",
+          "correct": true
+        },
+        {
+          "text": "Juventus"
+        },
+        {
+          "text": "Arsenal",
+          "correct": true
+        },
+        {
+          "text": "Ajax"
+        },
+        {
+          "text": "Chelsea",
+          "correct": true
+        },
+        {
+          "text": "Benfica"
+        }
+      ],
+      "explication": "Liverpool, Arsenal et Chelsea sont des clubs anglais. La Juventus est italienne, l'Ajax néerlandais et Benfica portugais."
+    },
+    {
+      "id": "sp119",
+      "text": "Quel footballeur a remporté le plus de Ballons d'or ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Cristiano Ronaldo"
+        },
+        {
+          "text": "Michel Platini"
+        },
+        {
+          "text": "Lionel Messi",
+          "correct": true
+        },
+        {
+          "text": "Johan Cruyff"
+        }
+      ],
+      "explication": "Lionel Messi a reçu huit Ballons d'or entre 2009 et 2023, devant Cristiano Ronaldo qui en compte cinq."
+    },
+    {
+      "id": "sp120",
+      "text": "Combien d'épreuves compte le décathlon ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "5"
+        },
+        {
+          "text": "7"
+        },
+        {
+          "text": "10",
+          "correct": true
+        },
+        {
+          "text": "12"
+        }
+      ],
+      "explication": "Le décathlon enchaîne 10 épreuves de course, saut et lancer sur deux jours. Le heptathlon féminin en compte 7."
+    },
+    {
+      "id": "sp121",
+      "text": "Quel pays a remporté le plus de médailles d'or aux Jeux olympiques d'été ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La Chine"
+        },
+        {
+          "text": "Les États-Unis",
+          "correct": true
+        },
+        {
+          "text": "Le Royaume-Uni"
+        },
+        {
+          "text": "La France"
+        }
+      ],
+      "explication": "Les États-Unis dominent le total historique des Jeux d'été, avec plus de 1 000 médailles d'or depuis 1896."
+    },
+    {
+      "id": "sp122",
+      "text": "Le football féminin est au programme des Jeux olympiques depuis 1996.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le tournoi féminin de football a fait ses débuts à Atlanta en 1996, où les États-Unis ont remporté le titre."
+    },
+    {
+      "id": "sp123",
+      "text": "Après combien de cartons jaunes dans un même match un joueur est-il exclu ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "2",
+          "correct": true
+        },
+        {
+          "text": "3"
+        },
+        {
+          "text": "4"
+        }
+      ],
+      "explication": "Le deuxième carton jaune dans le même match se transforme en carton rouge : le joueur est exclu et l'équipe joue à dix."
+    },
+    {
+      "id": "sp124",
+      "text": "Quelle franchise NBA a remporté le plus de titres de champion ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Les Lakers de Los Angeles"
+        },
+        {
+          "text": "Les Bulls de Chicago"
+        },
+        {
+          "text": "Les Celtics de Boston",
+          "correct": true
+        },
+        {
+          "text": "Les Warriors de Golden State"
+        }
+      ],
+      "explication": "Les Celtics de Boston comptent 18 titres NBA (le dernier en 2024), devant les Lakers de Los Angeles avec 17."
+    },
+    {
+      "id": "sp125",
+      "text": "Lesquels ont été sept fois champions du monde de Formule 1 ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Michael Schumacher",
+          "correct": true
+        },
+        {
+          "text": "Ayrton Senna"
+        },
+        {
+          "text": "Lewis Hamilton",
+          "correct": true
+        },
+        {
+          "text": "Sebastian Vettel"
+        },
+        {
+          "text": "Alain Prost"
+        },
+        {
+          "text": "Max Verstappen"
+        }
+      ],
+      "explication": "Schumacher (1994-2004) et Hamilton (2008-2020) détiennent le record de 7 titres. Prost et Vettel en ont 4, Senna 3."
+    },
+    {
+      "id": "sp126",
+      "text": "Comment s'appelle le trophée de la Coupe du monde de rugby ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Bouclier de Brennus"
+        },
+        {
+          "text": "La Coupe Webb Ellis",
+          "correct": true
+        },
+        {
+          "text": "La Calcutta Cup"
+        },
+        {
+          "text": "La Coupe Heineken"
+        }
+      ],
+      "explication": "La Coupe Webb Ellis porte le nom de l'élève de Rugby School à qui la légende attribue l'invention du rugby. Le Bouclier de Brennus récompense le champion de France."
+    },
+    {
+      "id": "sp127",
+      "text": "Quel tournoi de golf attribue la célèbre veste verte à son vainqueur ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Masters d'Augusta",
+          "correct": true
+        },
+        {
+          "text": "L'US Open"
+        },
+        {
+          "text": "L'Open britannique"
+        },
+        {
+          "text": "La Ryder Cup"
+        }
+      ],
+      "explication": "Le Masters se déroule chaque avril à Augusta (Géorgie) et son vainqueur reçoit la veste verte, remise depuis 1949."
+    },
+    {
+      "id": "sp128",
+      "text": "Lesquels de ces maillots existent sur le Tour de France ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Jaune",
+          "correct": true
+        },
+        {
+          "text": "Rose"
+        },
+        {
+          "text": "Vert",
+          "correct": true
+        },
+        {
+          "text": "Bleu"
+        },
+        {
+          "text": "À pois",
+          "correct": true
+        },
+        {
+          "text": "Blanc",
+          "correct": true
+        }
+      ],
+      "explication": "Le jaune, le vert, le maillot à pois et le blanc existent sur le Tour. Le rose est celui du Giro d'Italie, et il n'y a pas de maillot bleu."
+    },
+    {
+      "id": "sp129",
+      "text": "Combien de tours de piste compte un 10 000 m sur une piste de 400 m ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "10"
+        },
+        {
+          "text": "20"
+        },
+        {
+          "text": "25",
+          "correct": true
+        },
+        {
+          "text": "50"
+        }
+      ],
+      "explication": "10 000 m divisé par 400 m donne 25 tours de piste."
+    },
+    {
+      "id": "sp130",
+      "text": "La perche féminine est une épreuve olympique depuis l'an 2000.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le saut à la perche féminin est entré aux Jeux à Sydney en 2000, avec la victoire de l'Américaine Stacy Dragila."
+    },
+    {
+      "id": "sp131",
+      "text": "Lesquels sont des postes au rugby à XV ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Talonneur",
+          "correct": true
+        },
+        {
+          "text": "Libéro"
+        },
+        {
+          "text": "Pilier",
+          "correct": true
+        },
+        {
+          "text": "Demi de mêlée",
+          "correct": true
+        },
+        {
+          "text": "Gardien"
+        },
+        {
+          "text": "Ailier",
+          "correct": true
+        }
+      ],
+      "explication": "Talonneur, pilier, demi de mêlée et ailier sont des postes du rugby. Le libéro est un poste du volley-ball, le gardien du football ou du handball."
+    },
+    {
+      "id": "sp132",
+      "text": "Lesquelles sont des armes de l'escrime ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Épée",
+          "correct": true
+        },
+        {
+          "text": "Hallebarde"
+        },
+        {
+          "text": "Fleuret",
+          "correct": true
+        },
+        {
+          "text": "Sabre",
+          "correct": true
+        }
+      ],
+      "explication": "Les trois armes de l'escrime sportive sont l'épée, le fleuret et le sabre. La hallebarde est une arme d'hast médiévale."
+    },
+    {
+      "id": "sp133",
+      "text": "Lesquelles de ces distances sont des courses olympiques d'athlétisme ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "100 m",
+          "correct": true
+        },
+        {
+          "text": "250 m"
+        },
+        {
+          "text": "5 000 m",
+          "correct": true
+        },
+        {
+          "text": "600 m"
+        },
+        {
+          "text": "10 000 m",
+          "correct": true
+        },
+        {
+          "text": "1 000 m"
+        }
+      ],
+      "explication": "Le 100 m, le 5 000 m et le 10 000 m sont olympiques ; les distances de 250 m, 600 m et 1 000 m ne figurent pas au programme des Jeux."
+    },
+    {
+      "id": "sp134",
+      "text": "Quelle est la longueur d'un bassin de natation olympique ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "25 m"
+        },
+        {
+          "text": "50 m",
+          "correct": true
+        },
+        {
+          "text": "100 m"
+        }
+      ],
+      "explication": "Le grand bassin olympique mesure 50 m de long. Le petit bassin de 25 m sert aux championnats du monde en petit bassin."
+    },
+    {
+      "id": "sp135",
+      "text": "Quel boxeur, né Cassius Clay, était surnommé « The Greatest » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Mike Tyson"
+        },
+        {
+          "text": "Muhammad Ali",
+          "correct": true
+        },
+        {
+          "text": "Joe Frazier"
+        },
+        {
+          "text": "George Foreman"
+        }
+      ],
+      "explication": "Muhammad Ali, champion olympique en 1960, a été trois fois champion du monde des poids lourds et s'est lui-même proclamé « le plus grand »."
+    },
+    {
+      "id": "sp136",
+      "text": "Comment surnomme-t-on l'équipe de France masculine de handball, souvent titrée ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Les Experts",
+          "correct": true
+        },
+        {
+          "text": "Les Titans"
+        },
+        {
+          "text": "Les Aigles"
+        },
+        {
+          "text": "Les Gladiateurs"
+        }
+      ],
+      "explication": "Les Bleus du handball sont surnommés « Les Experts », en raison de leur domination, avec plusieurs titres mondiaux, européens et olympiques."
+    },
+    {
+      "id": "sp137",
+      "text": "Combien de points rapporte une pénalité réussie au rugby à XV ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "2 points"
+        },
+        {
+          "text": "3 points",
+          "correct": true
+        },
+        {
+          "text": "5 points"
+        },
+        {
+          "text": "1 point"
+        }
+      ],
+      "explication": "Une pénalité transformée entre les poteaux vaut 3 points, comme un drop. L'essai en vaut 5 et la transformation 2."
+    },
+    {
+      "id": "sp138",
+      "text": "De combien de secondes dispose une équipe de basket-ball pour tirer au panier ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "30"
+        },
+        {
+          "text": "24",
+          "correct": true
+        },
+        {
+          "text": "20"
+        },
+        {
+          "text": "16"
+        }
+      ],
+      "explication": "La règle des 24 secondes, instaurée en NBA en 1954, impose de tenter un tir dans ce délai, ce qui a accéléré le jeu."
+    },
+    {
+      "id": "sp139",
+      "text": "Combien de joueurs, gardien compris, une équipe de hockey sur glace aligne-t-elle ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "5"
+        },
+        {
+          "text": "6",
+          "correct": true
+        },
+        {
+          "text": "7"
+        },
+        {
+          "text": "11"
+        }
+      ],
+      "explication": "Chaque équipe a 6 joueurs sur la glace : un gardien et cinq joueurs de champ, soit trois attaquants et deux défenseurs."
+    },
+    {
+      "id": "sp140",
+      "text": "Quel joueur suisse a remporté 20 titres du Grand Chelem en simple ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Stan Wawrinka"
+        },
+        {
+          "text": "Roger Federer",
+          "correct": true
+        },
+        {
+          "text": "Marc Rosset"
+        }
+      ],
+      "explication": "Roger Federer a gagné 20 tournois du Grand Chelem, dont 8 à Wimbledon, entre 2003 et 2018."
+    },
+    {
+      "id": "sp141",
+      "text": "Lesquels ont remporté Roland-Garros en simple ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Yannick Noah",
+          "correct": true
+        },
+        {
+          "text": "Gaël Monfils"
+        },
+        {
+          "text": "Mary Pierce",
+          "correct": true
+        },
+        {
+          "text": "Amélie Mauresmo"
+        }
+      ],
+      "explication": "Yannick Noah a gagné en 1983 et Mary Pierce en 2000. Mauresmo a gagné l'Open d'Australie et Wimbledon, Monfils aucun Grand Chelem."
+    },
+    {
+      "id": "sp142",
+      "text": "Quel perchiste suédois détient le record du monde, au-delà de 6,20 m ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Renaud Lavillenie"
+        },
+        {
+          "text": "Armand Duplantis",
+          "correct": true
+        },
+        {
+          "text": "Sergueï Bubka"
+        },
+        {
+          "text": "Thiago Braz"
+        }
+      ],
+      "explication": "Armand « Mondo » Duplantis a amélioré à de nombreuses reprises le record du monde de la perche depuis 2020 et l'a porté au-delà de 6,20 m."
+    },
+    {
+      "id": "sp143",
+      "text": "Dans quelle ville se trouve le stade Vélodrome ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Lyon"
+        },
+        {
+          "text": "Paris"
+        },
+        {
+          "text": "Lille"
+        },
+        {
+          "text": "Marseille",
+          "correct": true
+        }
+      ],
+      "explication": "Le stade Vélodrome est l'enceinte de l'Olympique de Marseille, rénovée pour l'Euro 2016 et pouvant accueillir environ 67 000 spectateurs."
+    },
+    {
+      "id": "sp144",
+      "text": "Lesquels ont déjà remporté l'Euro de football ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Portugal",
+          "correct": true
+        },
+        {
+          "text": "Belgique"
+        },
+        {
+          "text": "Grèce",
+          "correct": true
+        },
+        {
+          "text": "Croatie"
+        },
+        {
+          "text": "Pays-Bas",
+          "correct": true
+        },
+        {
+          "text": "Italie",
+          "correct": true
+        }
+      ],
+      "explication": "Portugal (2016), Grèce (2004), Pays-Bas (1988) et Italie (1968, 2020) ont gagné l'Euro. La Belgique et la Croatie n'ont jamais remporté le trophée."
+    },
+    {
+      "id": "sp145",
+      "text": "Combien de fois la France a-t-elle gagné la Coupe du monde masculine de football ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "1"
+        },
+        {
+          "text": "2",
+          "correct": true
+        },
+        {
+          "text": "3"
+        },
+        {
+          "text": "4"
+        }
+      ],
+      "explication": "Les Bleus l'ont gagnée en 1998 à domicile puis en 2018 en Russie. Ils ont aussi été finalistes en 2006 et en 2022."
+    },
+    {
+      "id": "sp146",
+      "text": "En phase de poules d'un tournoi de football, un match nul se règle aux tirs au but.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "En phase de poules, le match nul est un résultat possible. Les tirs au but ne servent qu'à départager les équipes en élimination directe."
+    },
+    {
+      "id": "sp147",
+      "text": "Quel coureur a gagné cinq Tours de France consécutifs de 1991 à 1995 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Bernard Hinault"
+        },
+        {
+          "text": "Miguel Indurain",
+          "correct": true
+        },
+        {
+          "text": "Eddy Merckx"
+        },
+        {
+          "text": "Lance Armstrong"
+        }
+      ],
+      "explication": "L'Espagnol Miguel Indurain a enchaîné cinq victoires de 1991 à 1995, souvent grâce à ses contre-la-montre."
+    },
+    {
+      "id": "sp148",
+      "text": "Quelle ville a accueilli les Jeux olympiques d'hiver de 1992 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Chamonix"
+        },
+        {
+          "text": "Grenoble"
+        },
+        {
+          "text": "Albertville",
+          "correct": true
+        },
+        {
+          "text": "Sapporo"
+        }
+      ],
+      "explication": "Albertville, en Savoie, a organisé les Jeux d'hiver de 1992. Chamonix avait reçu ceux de 1924, Grenoble ceux de 1968."
+    },
+    {
+      "id": "sp149",
+      "text": "Lesquelles de ces villes ont accueilli les Jeux olympiques d'hiver ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Chamonix",
+          "correct": true
+        },
+        {
+          "text": "Barcelone"
+        },
+        {
+          "text": "Oslo",
+          "correct": true
+        },
+        {
+          "text": "Madrid"
+        },
+        {
+          "text": "Lillehammer",
+          "correct": true
+        },
+        {
+          "text": "Lyon"
+        }
+      ],
+      "explication": "Chamonix (1924), Oslo (1952) et Lillehammer (1994) ont reçu les Jeux d'hiver. Barcelone a reçu les Jeux d'été, Madrid et Lyon n'ont jamais reçu de Jeux."
+    },
+    {
+      "id": "sp150",
+      "text": "Quelle course à la voile en solitaire, sans escale ni assistance, fait le tour du monde ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La Route du Rhum"
+        },
+        {
+          "text": "Le Vendée Globe",
+          "correct": true
+        },
+        {
+          "text": "Le Fastnet"
+        }
+      ],
+      "explication": "Le Vendée Globe part des Sables-d'Olonne tous les quatre ans et fait le tour du monde en solitaire, sans escale ni assistance."
+    },
+    {
+      "id": "sp151",
+      "text": "Lesquels sont des mots du vocabulaire du judo ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Ippon",
+          "correct": true
+        },
+        {
+          "text": "Birdie"
+        },
+        {
+          "text": "Tatami",
+          "correct": true
+        },
+        {
+          "text": "Smash"
+        },
+        {
+          "text": "Dojo",
+          "correct": true
+        },
+        {
+          "text": "Corner"
+        }
+      ],
+      "explication": "L'ippon est le point maximum, le tatami le tapis de combat et le dojo la salle d'entraînement. Birdie, smash et corner viennent du golf, du tennis et du football."
+    },
+    {
+      "id": "sp152",
+      "text": "Au golf, que désigne le « par » d'un trou ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le nombre de coups attendu",
+          "correct": true
+        },
+        {
+          "text": "Un trou en un coup"
+        },
+        {
+          "text": "La distance du trou"
+        }
+      ],
+      "explication": "Le par est le nombre de coups qu'un bon joueur devrait mettre pour finir le trou, en général 3, 4 ou 5 coups."
+    },
+    {
+      "id": "sp153",
+      "text": "Au rugby, un joueur peut faire une passe vers l'avant.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Au rugby, le ballon ne peut être passé qu'en arrière ou latéralement ; une passe en avant est sanctionnée par une mêlée pour l'adversaire."
+    },
+    {
+      "id": "sp154",
+      "text": "Lesquelles de ces épreuves n'existent PAS aux Jeux olympiques ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "200 m quatre nages"
+        },
+        {
+          "text": "100 m papillon"
+        },
+        {
+          "text": "3 000 m steeple"
+        },
+        {
+          "text": "Cross-country",
+          "correct": true
+        },
+        {
+          "text": "Plongeon de haut vol",
+          "correct": true
+        },
+        {
+          "text": "20 km marche"
+        }
+      ],
+      "explication": "Le cross-country et le plongeon de haut vol ne sont pas olympiques actuellement. Le 3 000 m steeple, le 20 km marche et le 200 m quatre nages le sont."
+    },
+    {
+      "id": "sp155",
+      "text": "Lesquelles de ces disciplines sont équestres et olympiques ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Dressage",
+          "correct": true
+        },
+        {
+          "text": "Rodéo"
+        },
+        {
+          "text": "Saut d'obstacles",
+          "correct": true
+        },
+        {
+          "text": "Courses de trot"
+        },
+        {
+          "text": "Concours complet",
+          "correct": true
+        },
+        {
+          "text": "Polo"
+        }
+      ],
+      "explication": "Dressage, saut d'obstacles et concours complet sont les trois disciplines équestres olympiques. Le polo a quitté le programme après 1936."
+    },
+    {
+      "id": "sp156",
+      "text": "Lesquels sont des basketteurs français ayant joué en NBA ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Michael Jordan"
+        },
+        {
+          "text": "Tony Parker",
+          "correct": true
+        },
+        {
+          "text": "Rudy Gobert",
+          "correct": true
+        },
+        {
+          "text": "LeBron James"
+        },
+        {
+          "text": "Boris Diaw",
+          "correct": true
+        },
+        {
+          "text": "Stephen Curry"
+        }
+      ],
+      "explication": "Parker (4 titres avec San Antonio), Gobert et Diaw ont joué en NBA ; Jordan, James et Curry sont américains."
+    },
+    {
+      "id": "sp157",
+      "text": "Quelle équipe a remporté le tournoi olympique de basket masculin à Paris 2024 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La France"
+        },
+        {
+          "text": "La Serbie"
+        },
+        {
+          "text": "Les États-Unis",
+          "correct": true
+        },
+        {
+          "text": "L'Espagne"
+        }
+      ],
+      "explication": "Les États-Unis ont battu la France 98-87 en finale à Paris, le 10 août 2024, pour un cinquième titre olympique d'affilée."
+    },
+    {
+      "id": "sp158",
+      "text": "Quel joueur spécialisé en défense porte un maillot différent au volley-ball ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le libéro",
+          "correct": true
+        },
+        {
+          "text": "Le passeur"
+        },
+        {
+          "text": "Le pointu"
+        },
+        {
+          "text": "Le central"
+        }
+      ],
+      "explication": "Le libéro porte un maillot d'une autre couleur et se spécialise dans la défense et la réception ; il ne peut pas smasher au-dessus du filet."
+    },
+    {
+      "id": "sp159",
+      "text": "Quelle gymnaste a obtenu la première note de 10 parfait aux Jeux, à Montréal en 1976 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Simone Biles"
+        },
+        {
+          "text": "Nadia Comăneci",
+          "correct": true
+        },
+        {
+          "text": "Olga Korbut"
+        },
+        {
+          "text": "Larisa Latynina"
+        }
+      ],
+      "explication": "La Roumaine Nadia Comăneci, 14 ans, a obtenu 7 fois la note de 10 en 1976, une première aux Jeux : le tableau d'affichage n'affichait que 1,00."
+    },
+    {
+      "id": "sp160",
+      "text": "Combien de boules chaque joueur possède-t-il en triplette à la pétanque ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "2",
+          "correct": true
+        },
+        {
+          "text": "3"
+        },
+        {
+          "text": "4"
+        },
+        {
+          "text": "6"
+        }
+      ],
+      "explication": "En triplette, trois joueurs ont deux boules chacun, soit six par équipe. En tête-à-tête et en doublette, chacun joue avec trois boules."
+    },
+    {
+      "id": "sp161",
+      "text": "L'escalade est un sport olympique depuis Tokyo 2020.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "L'escalade a fait ses débuts aux Jeux de Tokyo, puis a été reconduite à Paris 2024, avec la vitesse et un combiné bloc-difficulté."
+    },
+    {
+      "id": "sp162",
+      "text": "Quelle discipline de danse a fait ses débuts olympiques à Paris 2024 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le breaking",
+          "correct": true
+        },
+        {
+          "text": "Le flamenco"
+        },
+        {
+          "text": "Le tango"
+        }
+      ],
+      "explication": "Le breaking, ou « break dance », a été au programme de Paris 2024 sous forme de duels en un contre un, avant de quitter le programme de Los Angeles 2028."
+    },
+    {
+      "id": "sp163",
+      "text": "Lesquels se jouent avec une crosse ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Hockey sur glace",
+          "correct": true
+        },
+        {
+          "text": "Polo"
+        },
+        {
+          "text": "Hockey sur gazon",
+          "correct": true
+        },
+        {
+          "text": "Baseball"
+        },
+        {
+          "text": "Crosse canadienne",
+          "correct": true
+        },
+        {
+          "text": "Cricket"
+        }
+      ],
+      "explication": "Hockey sur glace, hockey sur gazon et crosse canadienne se jouent avec une crosse. Polo, baseball et cricket utilisent un maillet ou une batte."
+    },
+    {
+      "id": "sp164",
+      "text": "Quel coureur a couru un marathon en moins de deux heures, en 2019 à Vienne ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Eliud Kipchoge",
+          "correct": true
+        },
+        {
+          "text": "Kenenisa Bekele"
+        },
+        {
+          "text": "Haile Gebrselassie"
+        },
+        {
+          "text": "Mo Farah"
+        }
+      ],
+      "explication": "Kipchoge a bouclé le marathon en 1 h 59 min 40 s à Vienne, mais ce temps n'est pas homologué (lièvres relayés, conditions aménagées)."
     }
   ]
 }

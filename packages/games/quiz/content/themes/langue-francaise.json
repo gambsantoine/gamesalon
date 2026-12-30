@@ -10,10 +10,18 @@
       "text": "Que signifie « procrastiner » ?",
       "seconds": 12,
       "choices": [
-        {"text": "Remettre à plus tard", "correct": true},
-        {"text": "Hésiter longtemps"},
-        {"text": "Se dépêcher"}
-      ]
+        {
+          "text": "Remettre à plus tard",
+          "correct": true
+        },
+        {
+          "text": "Hésiter longtemps"
+        },
+        {
+          "text": "Se dépêcher"
+        }
+      ],
+      "explication": "« Procrastiner » vient du latin procrastinare, « remettre au lendemain » : c'est reporter sans cesse une tâche."
     },
     {
       "id": "lf02",
@@ -21,1097 +29,3447 @@
       "image": "/quiz/langue-francaise/lf02.jpg",
       "seconds": 17,
       "choices": [
-        {"text": "Poix"},
-        {"text": "Pois", "correct": true},
-        {"text": "Poids"}
-      ]
+        {
+          "text": "Poix"
+        },
+        {
+          "text": "Pois",
+          "correct": true
+        },
+        {
+          "text": "Poids"
+        }
+      ],
+      "explication": "On écrit « pois » (petits pois). « Poix » est une résine collante et « poids » désigne la masse d'un objet."
     },
     {
       "id": "lf03",
       "text": "Quel mot doit son nom à un préfet de la Seine ?",
       "seconds": 15,
       "choices": [
-        {"text": "Poubelle", "correct": true},
-        {"text": "Caniveau"},
-        {"text": "Bidon"},
-        {"text": "Trottoir"}
-      ]
+        {
+          "text": "Poubelle",
+          "correct": true
+        },
+        {
+          "text": "Caniveau"
+        },
+        {
+          "text": "Bidon"
+        },
+        {
+          "text": "Trottoir"
+        }
+      ],
+      "explication": "Eugène Poubelle, préfet de la Seine, imposa en 1884 les récipients à ordures ; son nom est devenu un nom commun."
     },
     {
       "id": "lf04",
       "text": "Lesquels de ces mots viennent de l'arabe ?",
       "seconds": 25,
       "choices": [
-        {"text": "Pomme"},
-        {"text": "Table"},
-        {"text": "Magasin", "correct": true},
-        {"text": "Bureau"},
-        {"text": "Sucre", "correct": true},
-        {"text": "Algèbre", "correct": true}
-      ]
+        {
+          "text": "Pomme"
+        },
+        {
+          "text": "Table"
+        },
+        {
+          "text": "Magasin",
+          "correct": true
+        },
+        {
+          "text": "Bureau"
+        },
+        {
+          "text": "Sucre",
+          "correct": true
+        },
+        {
+          "text": "Algèbre",
+          "correct": true
+        }
+      ],
+      "explication": "Magasin (makhazin), sucre (sukkar) et algèbre (al-jabr) viennent de l'arabe ; pomme, table et bureau ont une origine latine."
     },
     {
       "id": "lf05",
       "text": "Le mot « sieste » vient du latin « sexta », la…",
       "seconds": 12,
       "choices": [
-        {"text": "douzième heure"},
-        {"text": "première heure"},
-        {"text": "sixième heure", "correct": true}
-      ]
+        {
+          "text": "douzième heure"
+        },
+        {
+          "text": "première heure"
+        },
+        {
+          "text": "sixième heure",
+          "correct": true
+        }
+      ],
+      "explication": "Sieste vient du latin « hora sexta », la sixième heure du jour, soit vers midi, moment du repos."
     },
     {
       "id": "lf06",
       "text": "Comment s'écrit le mot qui désigne le liquide rouge qui circule dans les veines ?",
       "seconds": 20,
       "choices": [
-        {"text": "Sans"},
-        {"text": "Sang", "correct": true},
-        {"text": "Sent"},
-        {"text": "Cent"}
-      ]
+        {
+          "text": "Sans"
+        },
+        {
+          "text": "Sang",
+          "correct": true
+        },
+        {
+          "text": "Sent"
+        },
+        {
+          "text": "Cent"
+        }
+      ],
+      "explication": "« Sang » prend un g comme dans « sanguin ». « Sans » est une préposition, « sent » vient de sentir, « cent » est un nombre."
     },
     {
       "id": "lf07",
       "text": "Quel est le participe passé du verbe « résoudre » ?",
       "seconds": 12,
       "choices": [
-        {"text": "Résolu", "correct": true},
-        {"text": "Résolvé"},
-        {"text": "Résoud"}
-      ]
+        {
+          "text": "Résolu",
+          "correct": true
+        },
+        {
+          "text": "Résolvé"
+        },
+        {
+          "text": "Résoud"
+        }
+      ],
+      "explication": "« Résoudre » est un verbe irrégulier du 3e groupe dont le participe passé est « résolu »."
     },
     {
       "id": "lf08",
       "text": "Quel est le futur de « aller » à la 1re personne du pluriel ?",
       "seconds": 15,
       "choices": [
-        {"text": "Nous allons"},
-        {"text": "Nous allerons"},
-        {"text": "Nous irons", "correct": true},
-        {"text": "Nous aillons"}
-      ]
+        {
+          "text": "Nous allons"
+        },
+        {
+          "text": "Nous allerons"
+        },
+        {
+          "text": "Nous irons",
+          "correct": true
+        },
+        {
+          "text": "Nous aillons"
+        }
+      ],
+      "explication": "Le futur d'« aller » est irrégulier et se construit sur le radical « ir- » : j'irai, nous irons."
     },
     {
       "id": "lf09",
       "text": "Lesquels de ces mots s'écrivent avec la ligature « œ » (le o et le e liés) ?",
       "seconds": 30,
       "choices": [
-        {"text": "Poêle"},
-        {"text": "Coexister"},
-        {"text": "Moelle"},
-        {"text": "Vœu", "correct": true},
-        {"text": "Sœur", "correct": true},
-        {"text": "Cœur", "correct": true}
-      ]
+        {
+          "text": "Poêle"
+        },
+        {
+          "text": "Coexister"
+        },
+        {
+          "text": "Moelle"
+        },
+        {
+          "text": "Vœu",
+          "correct": true
+        },
+        {
+          "text": "Sœur",
+          "correct": true
+        },
+        {
+          "text": "Cœur",
+          "correct": true
+        }
+      ],
+      "explication": "Le « œ » lié s'écrit dans vœu, sœur et cœur ; « poêle » et « moelle » s'écrivent avec o et e séparés."
     },
     {
       "id": "lf10",
       "text": "Lesquels sont de vrais proverbes ?",
       "seconds": 25,
       "choices": [
-        {"text": "L'habit fait toujours le moine"},
-        {"text": "L'habit ne fait pas le moine", "correct": true},
-        {"text": "Rira bien qui rira le premier"},
-        {"text": "Rira bien qui rira le dernier", "correct": true}
-      ]
+        {
+          "text": "L'habit fait toujours le moine"
+        },
+        {
+          "text": "L'habit ne fait pas le moine",
+          "correct": true
+        },
+        {
+          "text": "Rira bien qui rira le premier"
+        },
+        {
+          "text": "Rira bien qui rira le dernier",
+          "correct": true
+        }
+      ],
+      "explication": "L'apparence ne fait pas la valeur (« l'habit ne fait pas le moine »), et celui qui rit le dernier rit le mieux."
     },
     {
       "id": "lf11",
       "text": "Un essaim est un groupe de…",
       "seconds": 20,
       "choices": [
-        {"text": "Abeilles", "correct": true},
-        {"text": "Oies"},
-        {"text": "Corbeaux"},
-        {"text": "Poissons"},
-        {"text": "Moutons"},
-        {"text": "Loups"}
-      ]
+        {
+          "text": "Abeilles",
+          "correct": true
+        },
+        {
+          "text": "Oies"
+        },
+        {
+          "text": "Corbeaux"
+        },
+        {
+          "text": "Poissons"
+        },
+        {
+          "text": "Moutons"
+        },
+        {
+          "text": "Loups"
+        }
+      ],
+      "explication": "Un essaim est un groupe d'abeilles qui quitte la ruche avec une reine pour fonder une nouvelle colonie."
     },
     {
       "id": "lf12",
       "text": "Comment appelle-t-on une personne qui aime les livres ?",
       "seconds": 15,
       "choices": [
-        {"text": "Un libraire"},
-        {"text": "Un philologue"},
-        {"text": "Un bibliothécaire"},
-        {"text": "Un bibliophile", "correct": true}
-      ]
+        {
+          "text": "Un libraire"
+        },
+        {
+          "text": "Un philologue"
+        },
+        {
+          "text": "Un bibliothécaire"
+        },
+        {
+          "text": "Un bibliophile",
+          "correct": true
+        }
+      ],
+      "explication": "Bibliophile vient du grec biblion (livre) et philos (ami). Le libraire vend les livres, le bibliothécaire les gère."
     },
     {
       "id": "lf13",
       "text": "Combien de points compte-t-on dans les points de suspension ?",
       "seconds": 12,
       "choices": [
-        {"text": "Quatre"},
-        {"text": "Trois", "correct": true},
-        {"text": "Deux"}
-      ]
+        {
+          "text": "Quatre"
+        },
+        {
+          "text": "Trois",
+          "correct": true
+        },
+        {
+          "text": "Deux"
+        }
+      ],
+      "explication": "Les points de suspension sont toujours au nombre de trois, ni plus ni moins."
     },
     {
       "id": "lf14",
       "text": "Lesquels sont des synonymes de « rapide » ?",
       "seconds": 25,
       "choices": [
-        {"text": "Lent"},
-        {"text": "Véloce", "correct": true},
-        {"text": "Prompt", "correct": true},
-        {"text": "Paisible"}
-      ]
+        {
+          "text": "Lent"
+        },
+        {
+          "text": "Véloce",
+          "correct": true
+        },
+        {
+          "text": "Prompt",
+          "correct": true
+        },
+        {
+          "text": "Paisible"
+        }
+      ],
+      "explication": "« Véloce » (latin velox) et « prompt » sont des synonymes de « rapide » ; « lent » et « paisible » ne le sont pas."
     },
     {
       "id": "lf15",
       "text": "Quelle expression signifie être très généreux ?",
       "seconds": 20,
       "choices": [
-        {"text": "Avoir le cœur sur la main", "correct": true},
-        {"text": "Avoir un cœur d'artichaut"},
-        {"text": "Avoir la main verte"},
-        {"text": "Avoir la main lourde"}
-      ]
+        {
+          "text": "Avoir le cœur sur la main",
+          "correct": true
+        },
+        {
+          "text": "Avoir un cœur d'artichaut"
+        },
+        {
+          "text": "Avoir la main verte"
+        },
+        {
+          "text": "Avoir la main lourde"
+        }
+      ],
+      "explication": "Avoir le cœur sur la main, c'est donner sans compter. Le « cœur d'artichaut » tombe, lui, facilement amoureux."
     },
     {
       "id": "lf16",
       "text": "Quelle est la bonne orthographe ?",
       "seconds": 12,
       "choices": [
-        {"text": "Rytme"},
-        {"text": "Rithme"},
-        {"text": "Rythme", "correct": true}
-      ]
+        {
+          "text": "Rytme"
+        },
+        {
+          "text": "Rithme"
+        },
+        {
+          "text": "Rythme",
+          "correct": true
+        }
+      ],
+      "explication": "« Rythme » vient du grec rhuthmos et garde le « rh » et le « y » des mots d'origine grecque."
     },
     {
       "id": "lf17",
       "text": "« Ne pas être dans son assiette » signifie…",
       "seconds": 12,
       "choices": [
-        {"text": "Se sentir mal", "correct": true},
-        {"text": "Être très poli"},
-        {"text": "Avoir faim"}
-      ]
+        {
+          "text": "Se sentir mal",
+          "correct": true
+        },
+        {
+          "text": "Être très poli"
+        },
+        {
+          "text": "Avoir faim"
+        }
+      ],
+      "explication": "L'assiette désigne ici l'équilibre habituel ; ne pas y être, c'est se sentir patraque ou mal à l'aise."
     },
     {
       "id": "lf18",
       "text": "Quelle expression signifie renoncer à deviner la réponse ?",
       "seconds": 20,
       "choices": [
-        {"text": "Avoir un chat dans la gorge"},
-        {"text": "Donner sa langue au chat", "correct": true},
-        {"text": "Il n'y a pas un chat"},
-        {"text": "Appeler un chat un chat"}
-      ]
+        {
+          "text": "Avoir un chat dans la gorge"
+        },
+        {
+          "text": "Donner sa langue au chat",
+          "correct": true
+        },
+        {
+          "text": "Il n'y a pas un chat"
+        },
+        {
+          "text": "Appeler un chat un chat"
+        }
+      ],
+      "explication": "« Donner sa langue au chat » signifie abandonner la devinette ; les autres expressions ont un sens très différent."
     },
     {
       "id": "lf19",
       "text": "Quel est le contraire de « généreux » ?",
       "seconds": 12,
       "choices": [
-        {"text": "Timide"},
-        {"text": "Avare", "correct": true},
-        {"text": "Jaloux"}
-      ]
+        {
+          "text": "Timide"
+        },
+        {
+          "text": "Avare",
+          "correct": true
+        },
+        {
+          "text": "Jaloux"
+        }
+      ],
+      "explication": "L'avare tient à son argent et répugne à donner : c'est l'exact opposé d'une personne généreuse."
     },
     {
       "id": "lf20",
       "text": "Quel mot est correctement orthographié ?",
       "seconds": 15,
       "choices": [
-        {"text": "Dilème"},
-        {"text": "Dilemne"},
-        {"text": "Dilemme", "correct": true},
-        {"text": "Dillemme"}
-      ]
+        {
+          "text": "Dilème"
+        },
+        {
+          "text": "Dilemne"
+        },
+        {
+          "text": "Dilemme",
+          "correct": true
+        },
+        {
+          "text": "Dillemme"
+        }
+      ],
+      "explication": "« Dilemme » s'écrit avec deux m et un seul l ; il vient du grec di- (deux) et lêmma (proposition)."
     },
     {
       "id": "lf21",
       "text": "Lesquels se prononcent comme « vert » ?",
       "seconds": 25,
       "choices": [
-        {"text": "Voir"},
-        {"text": "Verre", "correct": true},
-        {"text": "Ver", "correct": true},
-        {"text": "Vers", "correct": true}
-      ]
+        {
+          "text": "Voir"
+        },
+        {
+          "text": "Verre",
+          "correct": true
+        },
+        {
+          "text": "Ver",
+          "correct": true
+        },
+        {
+          "text": "Vers",
+          "correct": true
+        }
+      ],
+      "explication": "Verre, ver et vers se prononcent [vɛʁ] comme « vert » : ce sont des homophones. « Voir » se prononce autrement."
     },
     {
       "id": "lf22",
       "text": "Dans « Il a un cœur de pierre », quelle figure de style est employée ?",
       "seconds": 20,
       "choices": [
-        {"text": "Une comparaison"},
-        {"text": "Une antithèse"},
-        {"text": "Un euphémisme"},
-        {"text": "Une métaphore", "correct": true}
-      ]
+        {
+          "text": "Une comparaison"
+        },
+        {
+          "text": "Une antithèse"
+        },
+        {
+          "text": "Un euphémisme"
+        },
+        {
+          "text": "Une métaphore",
+          "correct": true
+        }
+      ],
+      "explication": "Le cœur est assimilé à la pierre sans mot de comparaison : c'est une métaphore (avec « comme », ce serait une comparaison)."
     },
     {
       "id": "lf23",
       "text": "On écrit « quatre-vingts » avec un s dans « quatre-vingt-trois ».",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "« Quatre-vingts » prend un s seulement s'il termine le nombre ; suivi d'un autre nombre, il reste invariable."
     },
     {
       "id": "lf24",
       "text": "Quelle institution veille sur la langue française depuis 1635 ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'Académie française", "correct": true},
-        {"text": "L'Institut Pasteur"},
-        {"text": "Le Collège de France"},
-        {"text": "La Comédie-Française"}
-      ]
+        {
+          "text": "L'Académie française",
+          "correct": true
+        },
+        {
+          "text": "L'Institut Pasteur"
+        },
+        {
+          "text": "Le Collège de France"
+        },
+        {
+          "text": "La Comédie-Française"
+        }
+      ],
+      "explication": "Fondée en 1635 sous Richelieu, l'Académie française fixe le bon usage du français et publie son dictionnaire."
     },
     {
       "id": "lf26",
       "text": "« Cette obscure clarté » est un exemple d'…",
       "seconds": 15,
       "choices": [
-        {"text": "Anaphore"},
-        {"text": "Litote"},
-        {"text": "Oxymore", "correct": true},
-        {"text": "Hyperbole"}
-      ]
+        {
+          "text": "Anaphore"
+        },
+        {
+          "text": "Litote"
+        },
+        {
+          "text": "Oxymore",
+          "correct": true
+        },
+        {
+          "text": "Hyperbole"
+        }
+      ],
+      "explication": "Un oxymore associe deux termes contradictoires : « obscure » et « clarté » (Corneille, Le Cid)."
     },
     {
       "id": "lf27",
       "text": "Lesquels de ces mots sont invariables ?",
       "seconds": 25,
       "choices": [
-        {"text": "Très", "correct": true},
-        {"text": "Mais", "correct": true},
-        {"text": "Jamais", "correct": true},
-        {"text": "Belle"},
-        {"text": "Petit"},
-        {"text": "Chanter"}
-      ]
+        {
+          "text": "Très",
+          "correct": true
+        },
+        {
+          "text": "Mais",
+          "correct": true
+        },
+        {
+          "text": "Jamais",
+          "correct": true
+        },
+        {
+          "text": "Belle"
+        },
+        {
+          "text": "Petit"
+        },
+        {
+          "text": "Chanter"
+        }
+      ],
+      "explication": "Adverbes et conjonctions (très, mais, jamais) ne varient pas ; les adjectifs et les verbes s'accordent ou se conjuguent."
     },
     {
       "id": "lf28",
       "text": "Quelle est la nature du mot « vite » dans « Il court vite » ?",
       "seconds": 20,
       "choices": [
-        {"text": "Un verbe"},
-        {"text": "Un adverbe", "correct": true},
-        {"text": "Un adjectif"},
-        {"text": "Un pronom"},
-        {"text": "Un nom"},
-        {"text": "Une préposition"}
-      ]
+        {
+          "text": "Un verbe"
+        },
+        {
+          "text": "Un adverbe",
+          "correct": true
+        },
+        {
+          "text": "Un adjectif"
+        },
+        {
+          "text": "Un pronom"
+        },
+        {
+          "text": "Un nom"
+        },
+        {
+          "text": "Une préposition"
+        }
+      ],
+      "explication": "« Vite » complète le verbe « court » et ne s'accorde pas : c'est un adverbe de manière."
     },
     {
       "id": "lf29",
       "text": "Comment appelle-t-on les signes « » qui encadrent une citation ?",
       "seconds": 20,
       "choices": [
-        {"text": "Des crochets"},
-        {"text": "Des parenthèses"},
-        {"text": "Des accolades"},
-        {"text": "Des guillemets", "correct": true}
-      ]
+        {
+          "text": "Des crochets"
+        },
+        {
+          "text": "Des parenthèses"
+        },
+        {
+          "text": "Des accolades"
+        },
+        {
+          "text": "Des guillemets",
+          "correct": true
+        }
+      ],
+      "explication": "Les guillemets « » encadrent une citation ou des paroles rapportées ; crochets, parenthèses et accolades sont d'autres signes."
     },
     {
       "id": "lf30",
       "text": "« Boire un verre » est un exemple de…",
       "seconds": 12,
       "choices": [
-        {"text": "Comparaison"},
-        {"text": "Antithèse"},
-        {"text": "Métonymie", "correct": true}
-      ]
+        {
+          "text": "Comparaison"
+        },
+        {
+          "text": "Antithèse"
+        },
+        {
+          "text": "Métonymie",
+          "correct": true
+        }
+      ],
+      "explication": "On cite le contenant (le verre) pour désigner le contenu (la boisson) : c'est une métonymie."
     },
     {
       "id": "lf31",
       "text": "Le mot « alphabet » vient des noms de deux lettres grecques.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "« Alphabet » vient d'alpha et bêta, les deux premières lettres de l'alphabet grec."
     },
     {
       "id": "lf32",
       "text": "Lesquels de ces verbes sont du 1er groupe ?",
       "seconds": 25,
       "choices": [
-        {"text": "Chanter", "correct": true},
-        {"text": "Marcher", "correct": true},
-        {"text": "Aller"},
-        {"text": "Partir"},
-        {"text": "Danser", "correct": true},
-        {"text": "Finir"}
-      ]
+        {
+          "text": "Chanter",
+          "correct": true
+        },
+        {
+          "text": "Marcher",
+          "correct": true
+        },
+        {
+          "text": "Aller"
+        },
+        {
+          "text": "Partir"
+        },
+        {
+          "text": "Danser",
+          "correct": true
+        },
+        {
+          "text": "Finir"
+        }
+      ],
+      "explication": "Le 1er groupe réunit les verbes en -er (sauf aller) : chanter, marcher, danser. Finir est du 2e groupe, partir du 3e."
     },
     {
       "id": "lf33",
       "text": "Quel est le féminin de « loup » ?",
       "seconds": 12,
       "choices": [
-        {"text": "Louve", "correct": true},
-        {"text": "Loupe"},
-        {"text": "Loupine"}
-      ]
+        {
+          "text": "Louve",
+          "correct": true
+        },
+        {
+          "text": "Loupe"
+        },
+        {
+          "text": "Loupine"
+        }
+      ],
+      "explication": "Le féminin de « loup » est « louve » ; une « loupe » est un instrument d'optique, un autre mot."
     },
     {
       "id": "lf34",
       "text": "Comment s'appelle le signe « ^ » qui coiffe parfois une voyelle ?",
       "seconds": 20,
       "choices": [
-        {"text": "Un accent circonflexe", "correct": true},
-        {"text": "Un accent aigu"},
-        {"text": "Un tréma"},
-        {"text": "Une cédille"}
-      ]
+        {
+          "text": "Un accent circonflexe",
+          "correct": true
+        },
+        {
+          "text": "Un accent aigu"
+        },
+        {
+          "text": "Un tréma"
+        },
+        {
+          "text": "Une cédille"
+        }
+      ],
+      "explication": "L'accent circonflexe remplace souvent un ancien s : « forêt » vient de l'ancien français « forest »."
     },
     {
       "id": "lf35",
       "text": "Que signifie « un quiproquo » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Un discours"},
-        {"text": "Un malentendu", "correct": true},
-        {"text": "Une dispute"},
-        {"text": "Un cadeau"}
-      ]
+        {
+          "text": "Un discours"
+        },
+        {
+          "text": "Un malentendu",
+          "correct": true
+        },
+        {
+          "text": "Une dispute"
+        },
+        {
+          "text": "Un cadeau"
+        }
+      ],
+      "explication": "Du latin « quid pro quo », « une chose pour une autre » : on prend une chose ou une personne pour une autre."
     },
     {
       "id": "lf36",
       "text": "Quel mot désigne la vaste étendue d'eau salée qui borde les continents ?",
       "seconds": 20,
       "choices": [
-        {"text": "La mare"},
-        {"text": "La mère"},
-        {"text": "La mer", "correct": true},
-        {"text": "Le maire"}
-      ]
+        {
+          "text": "La mare"
+        },
+        {
+          "text": "La mère"
+        },
+        {
+          "text": "La mer",
+          "correct": true
+        },
+        {
+          "text": "Le maire"
+        }
+      ],
+      "explication": "« Mer » désigne l'étendue d'eau salée ; la mère est la maman, le maire un élu, la mare une petite étendue d'eau."
     },
     {
       "id": "lf37",
       "text": "« Coûter les yeux de la tête » signifie…",
       "seconds": 15,
       "choices": [
-        {"text": "Être gratuit"},
-        {"text": "Faire pleurer"},
-        {"text": "Être très précieux pour la vue"},
-        {"text": "Être très cher", "correct": true}
-      ]
+        {
+          "text": "Être gratuit"
+        },
+        {
+          "text": "Faire pleurer"
+        },
+        {
+          "text": "Être très précieux pour la vue"
+        },
+        {
+          "text": "Être très cher",
+          "correct": true
+        }
+      ],
+      "explication": "L'objet est si cher qu'il coûte ce qu'on a de plus précieux : l'expression signifie « coûter très cher »."
     },
     {
       "id": "lf38",
       "text": "Lesquels de ces mots s'écrivent avec un accent circonflexe ?",
       "seconds": 25,
       "choices": [
-        {"text": "Café"},
-        {"text": "Élève"},
-        {"text": "Fenêtre", "correct": true},
-        {"text": "Théorie"},
-        {"text": "Forêt", "correct": true},
-        {"text": "Château", "correct": true}
-      ]
+        {
+          "text": "Café"
+        },
+        {
+          "text": "Élève"
+        },
+        {
+          "text": "Fenêtre",
+          "correct": true
+        },
+        {
+          "text": "Théorie"
+        },
+        {
+          "text": "Forêt",
+          "correct": true
+        },
+        {
+          "text": "Château",
+          "correct": true
+        }
+      ],
+      "explication": "Fenêtre, forêt et château viennent de fenestre, forest et chastel : l'accent circonflexe rappelle le s disparu."
     },
     {
       "id": "lf39",
       "text": "Quelle phrase est correcte ?",
       "seconds": 12,
       "choices": [
-        {"text": "Elle s'est lavée les mains"},
-        {"text": "Elle s'est lavé les mains", "correct": true},
-        {"text": "Elle s'est lavés les mains"}
-      ]
+        {
+          "text": "Elle s'est lavée les mains"
+        },
+        {
+          "text": "Elle s'est lavé les mains",
+          "correct": true
+        },
+        {
+          "text": "Elle s'est lavés les mains"
+        }
+      ],
+      "explication": "Le COD « les mains » est placé après le verbe : le participe « lavé » reste donc invariable."
     },
     {
       "id": "lf40",
       "text": "Quelle est la bonne écriture ?",
       "seconds": 15,
       "choices": [
-        {"text": "Quel que soit le prix", "correct": true},
-        {"text": "Quel que soient le prix"},
-        {"text": "Quelles que soit le prix"},
-        {"text": "Quelque soit le prix"}
-      ]
+        {
+          "text": "Quel que soit le prix",
+          "correct": true
+        },
+        {
+          "text": "Quel que soient le prix"
+        },
+        {
+          "text": "Quelles que soit le prix"
+        },
+        {
+          "text": "Quelque soit le prix"
+        }
+      ],
+      "explication": "Devant « soit », « quel que » s'écrit en deux mots et « quel » s'accorde avec le sujet « le prix » : quel que soit le prix."
     },
     {
       "id": "lf42",
       "text": "Le mot « robot » vient d'une langue slave : laquelle ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le polonais"},
-        {"text": "Le russe"},
-        {"text": "Le tchèque", "correct": true},
-        {"text": "Le bulgare"}
-      ]
+        {
+          "text": "Le polonais"
+        },
+        {
+          "text": "Le russe"
+        },
+        {
+          "text": "Le tchèque",
+          "correct": true
+        },
+        {
+          "text": "Le bulgare"
+        }
+      ],
+      "explication": "« Robot » vient du tchèque robota (travail forcé), popularisé par la pièce R.U.R. de Karel Čapek en 1920."
     },
     {
       "id": "lf43",
       "text": "Lesquels se prononcent comme « sans » ?",
       "seconds": 25,
       "choices": [
-        {"text": "Cent", "correct": true},
-        {"text": "Sain"},
-        {"text": "Saint"},
-        {"text": "Sent", "correct": true},
-        {"text": "Sang", "correct": true},
-        {"text": "Son"}
-      ]
+        {
+          "text": "Cent",
+          "correct": true
+        },
+        {
+          "text": "Sain"
+        },
+        {
+          "text": "Saint"
+        },
+        {
+          "text": "Sent",
+          "correct": true
+        },
+        {
+          "text": "Sang",
+          "correct": true
+        },
+        {
+          "text": "Son"
+        }
+      ],
+      "explication": "Cent, sent et sang se prononcent tous [sɑ̃] ; sain, saint et son se prononcent autrement."
     },
     {
       "id": "lf44",
       "text": "Comment s'appelle le signe de ponctuation « ; » ?",
       "seconds": 17,
       "choices": [
-        {"text": "Les deux-points"},
-        {"text": "Le point d'exclamation"},
-        {"text": "Le point-virgule", "correct": true}
-      ]
+        {
+          "text": "Les deux-points"
+        },
+        {
+          "text": "Le point d'exclamation"
+        },
+        {
+          "text": "Le point-virgule",
+          "correct": true
+        }
+      ],
+      "explication": "Le point-virgule « ; » sépare deux propositions liées ; les deux-points annoncent plutôt une explication ou une liste."
     },
     {
       "id": "lf45",
       "text": "Un euphémisme est une exagération.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "L'euphémisme adoucit une réalité pénible (dire « malvoyant » pour aveugle) ; c'est l'hyperbole qui exagère."
     },
     {
       "id": "lf46",
       "text": "Quel est le temps de « j'aimais » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le futur simple"},
-        {"text": "Le conditionnel"},
-        {"text": "Le passé simple"},
-        {"text": "L'imparfait", "correct": true}
-      ]
+        {
+          "text": "Le futur simple"
+        },
+        {
+          "text": "Le conditionnel"
+        },
+        {
+          "text": "Le passé simple"
+        },
+        {
+          "text": "L'imparfait",
+          "correct": true
+        }
+      ],
+      "explication": "La terminaison -ais de « j'aimais » marque l'imparfait de l'indicatif, temps de l'habitude ou de l'action passée durable."
     },
     {
       "id": "lf47",
       "text": "Combien de lettres compte « anticonstitutionnellement » ?",
       "seconds": 15,
       "choices": [
-        {"text": "25", "correct": true},
-        {"text": "21"},
-        {"text": "33"},
-        {"text": "29"}
-      ]
+        {
+          "text": "25",
+          "correct": true
+        },
+        {
+          "text": "21"
+        },
+        {
+          "text": "33"
+        },
+        {
+          "text": "29"
+        }
+      ],
+      "explication": "Le mot compte 25 lettres : anti-constitution-nelle-ment. C'est l'un des plus longs mots courants du français."
     },
     {
       "id": "lf48",
       "text": "Que signifie l'expression « poser un lapin » ?",
       "seconds": 20,
       "choices": [
-        {"text": "Faire un cadeau surprise"},
-        {"text": "Ne pas venir à un rendez-vous", "correct": true},
-        {"text": "Courir très vite"},
-        {"text": "Plaisanter lourdement"}
-      ]
+        {
+          "text": "Faire un cadeau surprise"
+        },
+        {
+          "text": "Ne pas venir à un rendez-vous",
+          "correct": true
+        },
+        {
+          "text": "Courir très vite"
+        },
+        {
+          "text": "Plaisanter lourdement"
+        }
+      ],
+      "explication": "« Poser un lapin » est une expression familière : on le fait en ne venant pas à un rendez-vous sans prévenir."
     },
     {
       "id": "lf49",
       "text": "Lesquels de ces mots sont des palindromes ?",
       "seconds": 25,
       "choices": [
-        {"text": "Ressasser", "correct": true},
-        {"text": "Merci"},
-        {"text": "Radar", "correct": true},
-        {"text": "Salut"},
-        {"text": "Bonjour"},
-        {"text": "Kayak", "correct": true}
-      ]
+        {
+          "text": "Ressasser",
+          "correct": true
+        },
+        {
+          "text": "Merci"
+        },
+        {
+          "text": "Radar",
+          "correct": true
+        },
+        {
+          "text": "Salut"
+        },
+        {
+          "text": "Bonjour"
+        },
+        {
+          "text": "Kayak",
+          "correct": true
+        }
+      ],
+      "explication": "Un palindrome se lit de la même façon dans les deux sens : ressasser, radar, kayak."
     },
     {
       "id": "lf50",
       "text": "Quel est l'accord correct ?",
       "seconds": 15,
       "choices": [
-        {"text": "Les fleurs que j'ai cueillis"},
-        {"text": "Les fleurs que j'ai cueillie"},
-        {"text": "Les fleurs que j'ai cueillies", "correct": true},
-        {"text": "Les fleurs que j'ai cueilli"}
-      ]
+        {
+          "text": "Les fleurs que j'ai cueillis"
+        },
+        {
+          "text": "Les fleurs que j'ai cueillie"
+        },
+        {
+          "text": "Les fleurs que j'ai cueillies",
+          "correct": true
+        },
+        {
+          "text": "Les fleurs que j'ai cueilli"
+        }
+      ],
+      "explication": "Le COD « que » (les fleurs, féminin pluriel) est placé avant l'auxiliaire avoir : le participe s'accorde, « cueillies »."
     },
     {
       "id": "lf51",
       "text": "« Fort comme un lion » est une…",
       "seconds": 12,
       "choices": [
-        {"text": "Comparaison", "correct": true},
-        {"text": "Personnification"},
-        {"text": "Métaphore"}
-      ]
+        {
+          "text": "Comparaison",
+          "correct": true
+        },
+        {
+          "text": "Personnification"
+        },
+        {
+          "text": "Métaphore"
+        }
+      ],
+      "explication": "La présence de l'outil de comparaison « comme » fait de cette phrase une comparaison ; sans lui, ce serait une métaphore."
     },
     {
       "id": "lf52",
       "text": "Quelle expression signifie être distrait, rêveur ?",
       "seconds": 20,
       "choices": [
-        {"text": "Être au septième ciel"},
-        {"text": "Avoir la tête sur les épaules"},
-        {"text": "Tomber des nues"},
-        {"text": "Être dans la lune", "correct": true}
-      ]
+        {
+          "text": "Être au septième ciel"
+        },
+        {
+          "text": "Avoir la tête sur les épaules"
+        },
+        {
+          "text": "Tomber des nues"
+        },
+        {
+          "text": "Être dans la lune",
+          "correct": true
+        }
+      ],
+      "explication": "« Être dans la lune » : être distrait, perdu dans ses pensées. « Tomber des nues » signifie être très surpris."
     },
     {
       "id": "lf53",
       "text": "Le mot « oiseau » contient les cinq voyelles a, e, i, o, u.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "« Oiseau » est écrit o-i-s-e-a-u : on y trouve bien a, e, i, o et u."
     },
     {
       "id": "lf54",
       "text": "Le mot « hippopotame » s'écrit avec trois p.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Du grec hippos (cheval) et potamos (fleuve), « cheval de rivière » : hippopotame s'écrit avec trois p."
     },
     {
       "id": "lf55",
       "text": "Lesquels de ces mots sont féminins ?",
       "seconds": 25,
       "choices": [
-        {"text": "Une oasis", "correct": true},
-        {"text": "Un astérisque"},
-        {"text": "Un antidote"},
-        {"text": "Une apostrophe", "correct": true},
-        {"text": "Un tentacule"},
-        {"text": "Une épitaphe", "correct": true}
-      ]
+        {
+          "text": "Une oasis",
+          "correct": true
+        },
+        {
+          "text": "Un astérisque"
+        },
+        {
+          "text": "Un antidote"
+        },
+        {
+          "text": "Une apostrophe",
+          "correct": true
+        },
+        {
+          "text": "Un tentacule"
+        },
+        {
+          "text": "Une épitaphe",
+          "correct": true
+        }
+      ],
+      "explication": "Oasis, apostrophe et épitaphe sont féminins ; astérisque, antidote et tentacule sont masculins, souvent par erreur féminisés."
     },
     {
       "id": "lf56",
       "text": "Complète le proverbe : « Qui vole un œuf vole un… »",
       "seconds": 20,
       "choices": [
-        {"text": "Bœuf", "correct": true},
-        {"text": "Mouton"},
-        {"text": "Âne"},
-        {"text": "Cheval"}
-      ]
+        {
+          "text": "Bœuf",
+          "correct": true
+        },
+        {
+          "text": "Mouton"
+        },
+        {
+          "text": "Âne"
+        },
+        {
+          "text": "Cheval"
+        }
+      ],
+      "explication": "Ce proverbe dit qu'un petit larcin mène à de plus gros vols : qui commence par un œuf finit par un bœuf."
     },
     {
       "id": "lf57",
       "text": "Quel groupe de mots est un pléonasme ?",
       "seconds": 12,
       "choices": [
-        {"text": "Monter vite"},
-        {"text": "Monter en haut", "correct": true},
-        {"text": "Monter doucement"}
-      ]
+        {
+          "text": "Monter vite"
+        },
+        {
+          "text": "Monter en haut",
+          "correct": true
+        },
+        {
+          "text": "Monter doucement"
+        }
+      ],
+      "explication": "« Monter en haut » est un pléonasme : le verbe monter signifie déjà « aller vers le haut »."
     },
     {
       "id": "lf58",
       "text": "De quelle langue vient le mot « bouquin » ?",
       "seconds": 20,
       "choices": [
-        {"text": "L'allemand"},
-        {"text": "L'espagnol"},
-        {"text": "Le néerlandais", "correct": true},
-        {"text": "Le grec"},
-        {"text": "L'arabe"},
-        {"text": "L'italien"}
-      ]
+        {
+          "text": "L'allemand"
+        },
+        {
+          "text": "L'espagnol"
+        },
+        {
+          "text": "Le néerlandais",
+          "correct": true
+        },
+        {
+          "text": "Le grec"
+        },
+        {
+          "text": "L'arabe"
+        },
+        {
+          "text": "L'italien"
+        }
+      ],
+      "explication": "« Bouquin » vient du néerlandais boeckijn, « petit livre » (boek, livre)."
     },
     {
       "id": "lf59",
       "text": "De quelle langue vient le mot « kayak » ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le norvégien"},
-        {"text": "L'inuit", "correct": true},
-        {"text": "Le russe"},
-        {"text": "L'arabe"}
-      ]
+        {
+          "text": "Le norvégien"
+        },
+        {
+          "text": "L'inuit",
+          "correct": true
+        },
+        {
+          "text": "Le russe"
+        },
+        {
+          "text": "L'arabe"
+        }
+      ],
+      "explication": "« Kayak » vient de l'inuit qajaq, nom de l'embarcation traditionnelle des peuples de l'Arctique."
     },
     {
       "id": "lf60",
       "text": "Quel est le pluriel de « cheval » ?",
       "seconds": 12,
       "choices": [
-        {"text": "Chevals"},
-        {"text": "Chevaus"},
-        {"text": "Chevaux", "correct": true}
-      ]
+        {
+          "text": "Chevals"
+        },
+        {
+          "text": "Chevaus"
+        },
+        {
+          "text": "Chevaux",
+          "correct": true
+        }
+      ],
+      "explication": "Les noms en -al font leur pluriel en -aux : un cheval, des chevaux."
     },
     {
       "id": "lf61",
       "text": "Lesquels de ces noms prennent un x au pluriel ?",
       "seconds": 25,
       "choices": [
-        {"text": "Fou"},
-        {"text": "Clou"},
-        {"text": "Chou", "correct": true},
-        {"text": "Trou"},
-        {"text": "Bijou", "correct": true},
-        {"text": "Genou", "correct": true}
-      ]
+        {
+          "text": "Fou"
+        },
+        {
+          "text": "Clou"
+        },
+        {
+          "text": "Chou",
+          "correct": true
+        },
+        {
+          "text": "Trou"
+        },
+        {
+          "text": "Bijou",
+          "correct": true
+        },
+        {
+          "text": "Genou",
+          "correct": true
+        }
+      ],
+      "explication": "Parmi eux, seuls chou, bijou et genou ont un pluriel en x ; fou, clou et trou prennent un simple s."
     },
     {
       "id": "lf62",
       "text": "Quel verbe désigne le cri du cerf ?",
       "seconds": 20,
       "choices": [
-        {"text": "Miauler"},
-        {"text": "Bêler"},
-        {"text": "Aboyer"},
-        {"text": "Bramer", "correct": true},
-        {"text": "Coasser"},
-        {"text": "Hennir"}
-      ]
+        {
+          "text": "Miauler"
+        },
+        {
+          "text": "Bêler"
+        },
+        {
+          "text": "Aboyer"
+        },
+        {
+          "text": "Bramer",
+          "correct": true
+        },
+        {
+          "text": "Coasser"
+        },
+        {
+          "text": "Hennir"
+        }
+      ],
+      "explication": "Le cerf brame. Miauler est pour le chat, bêler pour le mouton, aboyer pour le chien, coasser pour la grenouille."
     },
     {
       "id": "lf63",
       "text": "Quelle expression météo désigne une très forte pluie ?",
       "seconds": 20,
       "choices": [
-        {"text": "Il gèle à pierre fendre"},
-        {"text": "Il fait un temps de chien"},
-        {"text": "Il pleut des cordes", "correct": true},
-        {"text": "Il y a de l'orage dans l'air"}
-      ]
+        {
+          "text": "Il gèle à pierre fendre"
+        },
+        {
+          "text": "Il fait un temps de chien"
+        },
+        {
+          "text": "Il pleut des cordes",
+          "correct": true
+        },
+        {
+          "text": "Il y a de l'orage dans l'air"
+        }
+      ],
+      "explication": "La pluie tombe en filets si épais qu'on les dirait des cordes : l'image décrit une averse très forte."
     },
     {
       "id": "lf64",
       "text": "De quel dieu romain vient le mot « mercredi » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Mars"},
-        {"text": "Vénus"},
-        {"text": "Jupiter"},
-        {"text": "Mercure", "correct": true}
-      ]
+        {
+          "text": "Mars"
+        },
+        {
+          "text": "Vénus"
+        },
+        {
+          "text": "Jupiter"
+        },
+        {
+          "text": "Mercure",
+          "correct": true
+        }
+      ],
+      "explication": "Mercredi vient du latin « Mercurii dies », le jour de Mercure, dieu romain du commerce."
     },
     {
       "id": "lf65",
       "text": "Quelle orthographe est correcte ?",
       "seconds": 20,
       "choices": [
-        {"text": "Dévellopper"},
-        {"text": "Dévelopér"},
-        {"text": "Dévéloper"},
-        {"text": "Dévélopper"},
-        {"text": "Développer", "correct": true},
-        {"text": "Developper"}
-      ]
+        {
+          "text": "Dévellopper"
+        },
+        {
+          "text": "Dévelopér"
+        },
+        {
+          "text": "Dévéloper"
+        },
+        {
+          "text": "Dévélopper"
+        },
+        {
+          "text": "Développer",
+          "correct": true
+        },
+        {
+          "text": "Developper"
+        }
+      ],
+      "explication": "« Développer » prend un accent aigu, un seul l et deux p : une orthographe souvent mal retenue."
     },
     {
       "id": "lf66",
       "text": "Lesquels sont des figures de style ?",
       "seconds": 25,
       "choices": [
-        {"text": "Antithèse", "correct": true},
-        {"text": "Pronom"},
-        {"text": "Conjonction"},
-        {"text": "Adverbe"},
-        {"text": "Métaphore", "correct": true},
-        {"text": "Hyperbole", "correct": true}
-      ]
+        {
+          "text": "Antithèse",
+          "correct": true
+        },
+        {
+          "text": "Pronom"
+        },
+        {
+          "text": "Conjonction"
+        },
+        {
+          "text": "Adverbe"
+        },
+        {
+          "text": "Métaphore",
+          "correct": true
+        },
+        {
+          "text": "Hyperbole",
+          "correct": true
+        }
+      ],
+      "explication": "Antithèse, métaphore et hyperbole sont des figures de style ; pronom, conjonction et adverbe sont des natures de mots."
     },
     {
       "id": "lf67",
       "text": "« Casser les pieds à quelqu'un » signifie…",
       "seconds": 12,
       "choices": [
-        {"text": "L'importuner", "correct": true},
-        {"text": "Le blesser"},
-        {"text": "Le faire danser"}
-      ]
+        {
+          "text": "L'importuner",
+          "correct": true
+        },
+        {
+          "text": "Le blesser"
+        },
+        {
+          "text": "Le faire danser"
+        }
+      ],
+      "explication": "« Casser les pieds à quelqu'un » signifie l'importuner, l'ennuyer, et non lui faire mal."
     },
     {
       "id": "lf68",
       "text": "De quelle langue vient le mot « tsunami » ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le japonais", "correct": true},
-        {"text": "Le coréen"},
-        {"text": "Le malais"},
-        {"text": "Le chinois"}
-      ]
+        {
+          "text": "Le japonais",
+          "correct": true
+        },
+        {
+          "text": "Le coréen"
+        },
+        {
+          "text": "Le malais"
+        },
+        {
+          "text": "Le chinois"
+        }
+      ],
+      "explication": "Tsunami vient du japonais tsu (port) et nami (vague) : « vague de port »."
     },
     {
       "id": "lf69",
       "text": "« Tomber dans les pommes » signifie…",
       "seconds": 12,
       "choices": [
-        {"text": "Aller au verger"},
-        {"text": "S'évanouir", "correct": true},
-        {"text": "Faire une chute"}
-      ]
+        {
+          "text": "Aller au verger"
+        },
+        {
+          "text": "S'évanouir",
+          "correct": true
+        },
+        {
+          "text": "Faire une chute"
+        }
+      ],
+      "explication": "Cette expression familière signifie s'évanouir ; son origine est discutée."
     },
     {
       "id": "lf70",
       "text": "« Va, je ne te hais point » est une…",
       "seconds": 15,
       "choices": [
-        {"text": "Hyperbole"},
-        {"text": "Litote", "correct": true},
-        {"text": "Métaphore"},
-        {"text": "Antithèse"}
-      ]
+        {
+          "text": "Hyperbole"
+        },
+        {
+          "text": "Litote",
+          "correct": true
+        },
+        {
+          "text": "Métaphore"
+        },
+        {
+          "text": "Antithèse"
+        }
+      ],
+      "explication": "Chimène dit « je ne te hais point » pour dire « je t'aime » : on dit moins pour suggérer plus, c'est une litote (Le Cid)."
     },
     {
       "id": "lf71",
       "text": "Lesquels de ces mots viennent de l'anglais ?",
       "seconds": 25,
       "choices": [
-        {"text": "Fenêtre"},
-        {"text": "Marché"},
-        {"text": "Parking", "correct": true},
-        {"text": "Jardin"},
-        {"text": "Sandwich", "correct": true},
-        {"text": "Week-end", "correct": true}
-      ]
+        {
+          "text": "Fenêtre"
+        },
+        {
+          "text": "Marché"
+        },
+        {
+          "text": "Parking",
+          "correct": true
+        },
+        {
+          "text": "Jardin"
+        },
+        {
+          "text": "Sandwich",
+          "correct": true
+        },
+        {
+          "text": "Week-end",
+          "correct": true
+        }
+      ],
+      "explication": "Parking, sandwich et week-end sont des emprunts à l'anglais ; fenêtre, marché et jardin viennent du latin ou du germanique."
     },
     {
       "id": "lf73",
       "text": "Le mot « silhouette » vient du nom d'un…",
       "seconds": 15,
       "choices": [
-        {"text": "Peintre"},
-        {"text": "Général"},
-        {"text": "Tailleur"},
-        {"text": "Contrôleur des finances", "correct": true}
-      ]
+        {
+          "text": "Peintre"
+        },
+        {
+          "text": "Général"
+        },
+        {
+          "text": "Tailleur"
+        },
+        {
+          "text": "Contrôleur des finances",
+          "correct": true
+        }
+      ],
+      "explication": "Étienne de Silhouette, contrôleur général des finances en 1759, imposa une telle économie que « à la silhouette » devint synonyme de « à bon compte »."
     },
     {
       "id": "lf74",
       "text": "Quel mot vient du turc ?",
       "seconds": 15,
       "choices": [
-        {"text": "Kiosque", "correct": true},
-        {"text": "Cheval"},
-        {"text": "Jardin"},
-        {"text": "Fenêtre"}
-      ]
+        {
+          "text": "Kiosque",
+          "correct": true
+        },
+        {
+          "text": "Cheval"
+        },
+        {
+          "text": "Jardin"
+        },
+        {
+          "text": "Fenêtre"
+        }
+      ],
+      "explication": "« Kiosque » vient du turc köşk, « pavillon de jardin », par l'intermédiaire du persan."
     },
     {
       "id": "lf75",
       "text": "Quelle expression signifie avoir des idées noires, être déprimé ?",
       "seconds": 20,
       "choices": [
-        {"text": "Avoir un fou rire"},
-        {"text": "Avoir le cafard", "correct": true},
-        {"text": "Avoir une araignée au plafond"},
-        {"text": "Avoir la puce à l'oreille"}
-      ]
+        {
+          "text": "Avoir un fou rire"
+        },
+        {
+          "text": "Avoir le cafard",
+          "correct": true
+        },
+        {
+          "text": "Avoir une araignée au plafond"
+        },
+        {
+          "text": "Avoir la puce à l'oreille"
+        }
+      ],
+      "explication": "« Avoir le cafard » : avoir le moral bas. « Avoir la puce à l'oreille » signifie au contraire avoir des soupçons."
     },
     {
       "id": "lf76",
       "text": "Complète le proverbe : « Qui sème le vent récolte… »",
       "seconds": 15,
       "choices": [
-        {"text": "Le silence"},
-        {"text": "Le blé"},
-        {"text": "La tempête", "correct": true},
-        {"text": "La pluie"}
-      ]
+        {
+          "text": "Le silence"
+        },
+        {
+          "text": "Le blé"
+        },
+        {
+          "text": "La tempête",
+          "correct": true
+        },
+        {
+          "text": "La pluie"
+        }
+      ],
+      "explication": "Celui qui provoque le mal (le vent) en subit de plus grandes conséquences (la tempête)."
     },
     {
       "id": "lf77",
       "text": "Lesquels sont des antonymes de « joyeux » ?",
       "seconds": 25,
       "choices": [
-        {"text": "Triste", "correct": true},
-        {"text": "Maussade", "correct": true},
-        {"text": "Content"},
-        {"text": "Morose", "correct": true},
-        {"text": "Gai"},
-        {"text": "Radieux"}
-      ]
+        {
+          "text": "Triste",
+          "correct": true
+        },
+        {
+          "text": "Maussade",
+          "correct": true
+        },
+        {
+          "text": "Content"
+        },
+        {
+          "text": "Morose",
+          "correct": true
+        },
+        {
+          "text": "Gai"
+        },
+        {
+          "text": "Radieux"
+        }
+      ],
+      "explication": "Triste, maussade et morose sont des antonymes de « joyeux » ; content, gai et radieux en sont des synonymes."
     },
     {
       "id": "lf78",
       "text": "Quel verbe se conjugue avec l'auxiliaire « être » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Chanter"},
-        {"text": "Courir"},
-        {"text": "Manger"},
-        {"text": "Tomber", "correct": true}
-      ]
+        {
+          "text": "Chanter"
+        },
+        {
+          "text": "Courir"
+        },
+        {
+          "text": "Manger"
+        },
+        {
+          "text": "Tomber",
+          "correct": true
+        }
+      ],
+      "explication": "Tomber se conjugue avec être (il est tombé), comme aller, venir et partir ; chanter, courir et manger se conjuguent avec avoir."
     },
     {
       "id": "lf79",
       "text": "Que signifie le proverbe « Un tiens vaut mieux que deux tu l'auras » ?",
       "seconds": 20,
       "choices": [
-        {"text": "Mieux vaut ce qu'on tient", "correct": true},
-        {"text": "Il faut viser plus haut"},
-        {"text": "Chacun son tour"},
-        {"text": "Les oiseaux se cachent"}
-      ]
+        {
+          "text": "Mieux vaut ce qu'on tient",
+          "correct": true
+        },
+        {
+          "text": "Il faut viser plus haut"
+        },
+        {
+          "text": "Chacun son tour"
+        },
+        {
+          "text": "Les oiseaux se cachent"
+        }
+      ],
+      "explication": "Mieux vaut profiter de ce qu'on possède déjà que courir après une promesse incertaine (La Fontaine)."
     },
     {
       "id": "lf80",
       "text": "« Chercher midi à quatorze heures » signifie…",
       "seconds": 15,
       "choices": [
-        {"text": "Être en retard"},
-        {"text": "Compliquer les choses", "correct": true},
-        {"text": "Perdre du temps au travail"},
-        {"text": "Avoir très faim"}
-      ]
+        {
+          "text": "Être en retard"
+        },
+        {
+          "text": "Compliquer les choses",
+          "correct": true
+        },
+        {
+          "text": "Perdre du temps au travail"
+        },
+        {
+          "text": "Avoir très faim"
+        }
+      ],
+      "explication": "Chercher midi à quatorze heures, c'est chercher des difficultés là où il n'y en a pas, donc compliquer."
     },
     {
       "id": "lf81",
       "text": "Le pluriel de « un œil » est « des yeux ».",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "« Œil » a un pluriel irrégulier : « yeux ». C'est l'un des rares noms à changer ainsi de radical."
     },
     {
       "id": "lf82",
       "text": "Le mot « hiver » s'écrit avec un accent circonflexe.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "« Hiver » s'écrit sans accent circonflexe (du latin hibernum) ; ne pas le confondre avec « hâle » ou « forêt »."
     },
     {
       "id": "lf83",
       "text": "Le pluriel de « bonhomme » est « bonshommes ».",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "« Bonhomme » associe « bon » et « homme » et les deux s'accordent : des bonshommes, prononcé [bɔ̃zɔm]."
     },
     {
       "id": "lf84",
       "text": "Des homophones sont des mots qui se prononcent de la même façon.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Homophones : mots prononcés de la même façon mais écrits différemment, comme mer, mère et maire."
     },
     {
       "id": "lf85",
       "text": "Le verbe « être » appartient au premier groupe.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "« Être » est un verbe irrégulier du 3e groupe ; le 1er groupe réunit les verbes en -er (sauf aller)."
     },
     {
       "id": "lf86",
       "text": "Quel est le pluriel de « un travail » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Des travaux", "correct": true},
-        {"text": "Des travails"},
-        {"text": "Des travaulx"},
-        {"text": "Des travals"}
-      ]
+        {
+          "text": "Des travaux",
+          "correct": true
+        },
+        {
+          "text": "Des travails"
+        },
+        {
+          "text": "Des travaulx"
+        },
+        {
+          "text": "Des travals"
+        }
+      ],
+      "explication": "Quelques noms en -ail (travail, vitrail, corail, émail) font leur pluriel en -aux : des travaux."
     },
     {
       "id": "lf87",
       "text": "Quel est le féminin de « acteur » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Acteuse"},
-        {"text": "Acteure"},
-        {"text": "Actrisse"},
-        {"text": "Actrice", "correct": true}
-      ]
+        {
+          "text": "Acteuse"
+        },
+        {
+          "text": "Acteure"
+        },
+        {
+          "text": "Actrisse"
+        },
+        {
+          "text": "Actrice",
+          "correct": true
+        }
+      ],
+      "explication": "Les noms en -teur qui ne dérivent pas d'un verbe français font souvent -trice au féminin : acteur, actrice."
     },
     {
       "id": "lf88",
       "text": "Quel est le féminin de « empereur » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Empereuse"},
-        {"text": "Emperière"},
-        {"text": "Impératrice", "correct": true},
-        {"text": "Empératrice"}
-      ]
+        {
+          "text": "Empereuse"
+        },
+        {
+          "text": "Emperière"
+        },
+        {
+          "text": "Impératrice",
+          "correct": true
+        },
+        {
+          "text": "Empératrice"
+        }
+      ],
+      "explication": "Le féminin d'« empereur » est « impératrice », du latin imperatrix."
     },
     {
       "id": "lf89",
       "text": "Que signifie le mot « ubiquité » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Être très ancien"},
-        {"text": "Être partout à la fois", "correct": true},
-        {"text": "Être invisible"},
-        {"text": "Être éternel"}
-      ]
+        {
+          "text": "Être très ancien"
+        },
+        {
+          "text": "Être partout à la fois",
+          "correct": true
+        },
+        {
+          "text": "Être invisible"
+        },
+        {
+          "text": "Être éternel"
+        }
+      ],
+      "explication": "Du latin ubique, « partout » : l'ubiquité est la faculté d'être présent en plusieurs endroits à la fois."
     },
     {
       "id": "lf90",
       "text": "Que signifie « avoir un chat dans la gorge » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Être enroué", "correct": true},
-        {"text": "Avoir faim"},
-        {"text": "Être malade"},
-        {"text": "Avoir peur"}
-      ]
+        {
+          "text": "Être enroué",
+          "correct": true
+        },
+        {
+          "text": "Avoir faim"
+        },
+        {
+          "text": "Être malade"
+        },
+        {
+          "text": "Avoir peur"
+        }
+      ],
+      "explication": "On l'utilise quand la voix est enrouée, comme si quelque chose gênait la gorge."
     },
     {
       "id": "lf91",
       "text": "Que signifie « mettre son grain de sel » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Saler un plat"},
-        {"text": "Se vanter"},
-        {"text": "Faire des économies"},
-        {"text": "Intervenir sans être invité", "correct": true}
-      ]
+        {
+          "text": "Saler un plat"
+        },
+        {
+          "text": "Se vanter"
+        },
+        {
+          "text": "Faire des économies"
+        },
+        {
+          "text": "Intervenir sans être invité",
+          "correct": true
+        }
+      ],
+      "explication": "Mettre son grain de sel, c'est se mêler d'une conversation sans y être invité, comme saler un plat qu'on n'a pas cuisiné."
     },
     {
       "id": "lf92",
       "text": "Que signifie « prendre la mouche » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Se cacher"},
-        {"text": "S'amuser"},
-        {"text": "Se vexer", "correct": true},
-        {"text": "Partir vite"}
-      ]
+        {
+          "text": "Se cacher"
+        },
+        {
+          "text": "S'amuser"
+        },
+        {
+          "text": "Se vexer",
+          "correct": true
+        },
+        {
+          "text": "Partir vite"
+        }
+      ],
+      "explication": "Comme un animal agacé par une mouche, on « prend la mouche » quand on se vexe ou s'irrite pour peu de chose."
     },
     {
       "id": "lf93",
       "text": "Que signifie « faire le pied de grue » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Danser"},
-        {"text": "Attendre longtemps", "correct": true},
-        {"text": "Courir"},
-        {"text": "Se reposer"}
-      ]
+        {
+          "text": "Danser"
+        },
+        {
+          "text": "Attendre longtemps",
+          "correct": true
+        },
+        {
+          "text": "Courir"
+        },
+        {
+          "text": "Se reposer"
+        }
+      ],
+      "explication": "La grue reste longtemps immobile sur une patte : faire le pied de grue, c'est attendre longtemps debout."
     },
     {
       "id": "lf94",
       "text": "Quelle est la nature du mot « le » dans « le chat » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Un article défini", "correct": true},
-        {"text": "Un pronom"},
-        {"text": "Un adjectif"},
-        {"text": "Un adverbe"}
-      ]
+        {
+          "text": "Un article défini",
+          "correct": true
+        },
+        {
+          "text": "Un pronom"
+        },
+        {
+          "text": "Un adjectif"
+        },
+        {
+          "text": "Un adverbe"
+        }
+      ],
+      "explication": "« Le » précède un nom et le détermine : c'est un article défini. Un pronom, lui, remplace un mot."
     },
     {
       "id": "lf95",
       "text": "Comment appelle-t-on deux mots de sens proche ?",
       "seconds": 15,
       "choices": [
-        {"text": "Des antonymes"},
-        {"text": "Des homonymes"},
-        {"text": "Des paronymes"},
-        {"text": "Des synonymes", "correct": true}
-      ]
+        {
+          "text": "Des antonymes"
+        },
+        {
+          "text": "Des homonymes"
+        },
+        {
+          "text": "Des paronymes"
+        },
+        {
+          "text": "Des synonymes",
+          "correct": true
+        }
+      ],
+      "explication": "Synonymes : sens proche ; antonymes : sens contraire ; homonymes : même forme ; paronymes : forme proche."
     },
     {
       "id": "lf96",
       "text": "Quel mot se prononce comme « chant » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Chat"},
-        {"text": "Chaud"},
-        {"text": "Champ", "correct": true},
-        {"text": "Cheval"}
-      ]
+        {
+          "text": "Chat"
+        },
+        {
+          "text": "Chaud"
+        },
+        {
+          "text": "Champ",
+          "correct": true
+        },
+        {
+          "text": "Cheval"
+        }
+      ],
+      "explication": "« Chant » et « champ » sont homophones : tous deux se prononcent [ʃɑ̃]."
     },
     {
       "id": "lf97",
       "text": "Que signifie l'adjectif « éphémère » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Qui dure toujours"},
-        {"text": "Qui dure très peu de temps", "correct": true},
-        {"text": "Qui est très rapide"},
-        {"text": "Qui est transparent"}
-      ]
+        {
+          "text": "Qui dure toujours"
+        },
+        {
+          "text": "Qui dure très peu de temps",
+          "correct": true
+        },
+        {
+          "text": "Qui est très rapide"
+        },
+        {
+          "text": "Qui est transparent"
+        }
+      ],
+      "explication": "Du grec ephêmeros, « d'un jour » : est éphémère ce qui ne dure que très peu de temps."
     },
     {
       "id": "lf98",
       "text": "Comment appelle-t-on une personne qui parle plusieurs langues ?",
       "seconds": 15,
       "choices": [
-        {"text": "Un polyglotte", "correct": true},
-        {"text": "Un polygame"},
-        {"text": "Un polémiste"},
-        {"text": "Un polytechnicien"}
-      ]
+        {
+          "text": "Un polyglotte",
+          "correct": true
+        },
+        {
+          "text": "Un polygame"
+        },
+        {
+          "text": "Un polémiste"
+        },
+        {
+          "text": "Un polytechnicien"
+        }
+      ],
+      "explication": "Polyglotte vient du grec poly (plusieurs) et glôtta (langue) : celui qui parle plusieurs langues."
     },
     {
       "id": "lf99",
       "text": "Lesquels se prononcent comme « père » ?",
       "seconds": 25,
       "choices": [
-        {"text": "Pair", "correct": true},
-        {"text": "Perd", "correct": true},
-        {"text": "Peur"},
-        {"text": "Pierre"},
-        {"text": "Pare"},
-        {"text": "Paire", "correct": true}
-      ]
+        {
+          "text": "Pair",
+          "correct": true
+        },
+        {
+          "text": "Perd",
+          "correct": true
+        },
+        {
+          "text": "Peur"
+        },
+        {
+          "text": "Pierre"
+        },
+        {
+          "text": "Pare"
+        },
+        {
+          "text": "Paire",
+          "correct": true
+        }
+      ],
+      "explication": "Pair, perd et paire se prononcent [pɛʁ] comme « père » ; peur, pierre et pare se disent autrement."
     },
     {
       "id": "lf100",
       "text": "Lesquels sont des préfixes ?",
       "seconds": 25,
       "choices": [
-        {"text": "-ment"},
-        {"text": "Re-", "correct": true},
-        {"text": "Anti-", "correct": true},
-        {"text": "-able"},
-        {"text": "-tion"},
-        {"text": "Pré-", "correct": true}
-      ]
+        {
+          "text": "-ment"
+        },
+        {
+          "text": "Re-",
+          "correct": true
+        },
+        {
+          "text": "Anti-",
+          "correct": true
+        },
+        {
+          "text": "-able"
+        },
+        {
+          "text": "-tion"
+        },
+        {
+          "text": "Pré-",
+          "correct": true
+        }
+      ],
+      "explication": "Re-, anti- et pré- se placent devant le radical ; -ment, -able et -tion se placent après : ce sont des suffixes."
     },
     {
       "id": "lf101",
       "text": "Lesquels sont des adjectifs ?",
       "seconds": 25,
       "choices": [
-        {"text": "Très"},
-        {"text": "Vite"},
-        {"text": "Rapide", "correct": true},
-        {"text": "Grand", "correct": true},
-        {"text": "Mais"},
-        {"text": "Joli", "correct": true}
-      ]
+        {
+          "text": "Très"
+        },
+        {
+          "text": "Vite"
+        },
+        {
+          "text": "Rapide",
+          "correct": true
+        },
+        {
+          "text": "Grand",
+          "correct": true
+        },
+        {
+          "text": "Mais"
+        },
+        {
+          "text": "Joli",
+          "correct": true
+        }
+      ],
+      "explication": "Rapide, grand et joli qualifient un nom : ce sont des adjectifs. Très et vite sont des adverbes, mais une conjonction."
     },
     {
       "id": "lf102",
       "text": "Lesquels sont des signes de ponctuation ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le point d'exclamation", "correct": true},
-        {"text": "La cédille"},
-        {"text": "La virgule", "correct": true},
-        {"text": "Les deux-points", "correct": true},
-        {"text": "L'accent grave"},
-        {"text": "Le tréma"}
-      ]
+        {
+          "text": "Le point d'exclamation",
+          "correct": true
+        },
+        {
+          "text": "La cédille"
+        },
+        {
+          "text": "La virgule",
+          "correct": true
+        },
+        {
+          "text": "Les deux-points",
+          "correct": true
+        },
+        {
+          "text": "L'accent grave"
+        },
+        {
+          "text": "Le tréma"
+        }
+      ],
+      "explication": "Point d'exclamation, virgule et deux-points sont des signes de ponctuation ; cédille, accent grave et tréma sont des diacritiques."
     },
     {
       "id": "lf103",
       "text": "Lesquels sont des verbes du troisième groupe ?",
       "seconds": 25,
       "choices": [
-        {"text": "Finir"},
-        {"text": "Chanter"},
-        {"text": "Faire", "correct": true},
-        {"text": "Prendre", "correct": true},
-        {"text": "Aimer"},
-        {"text": "Venir", "correct": true}
-      ]
+        {
+          "text": "Finir"
+        },
+        {
+          "text": "Chanter"
+        },
+        {
+          "text": "Faire",
+          "correct": true
+        },
+        {
+          "text": "Prendre",
+          "correct": true
+        },
+        {
+          "text": "Aimer"
+        },
+        {
+          "text": "Venir",
+          "correct": true
+        }
+      ],
+      "explication": "Faire, prendre et venir sont irréguliers (3e groupe) ; finir est du 2e groupe, chanter et aimer du 1er."
+    },
+    {
+      "id": "lf104",
+      "text": "Quel est le participe passé de « vaincre » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Vaincé"
+        },
+        {
+          "text": "Vaincu",
+          "correct": true
+        },
+        {
+          "text": "Vainqué"
+        }
+      ],
+      "explication": "Vaincre fait « vaincu », comme « convaincre » fait « convaincu » ; « vainqueur » est un nom, pas un participe."
+    },
+    {
+      "id": "lf105",
+      "text": "Quel mot est bien orthographié ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Accueil",
+          "correct": true
+        },
+        {
+          "text": "Acceuil"
+        },
+        {
+          "text": "Acueil"
+        },
+        {
+          "text": "Aceuil"
+        }
+      ],
+      "explication": "« Accueil » vient d'accueillir : deux c, puis « ue » devant « il » pour garder le son dur, comme dans « cueillir »."
+    },
+    {
+      "id": "lf106",
+      "text": "Quel est le pluriel de « un festival » ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Festivaux"
+        },
+        {
+          "text": "Festivales"
+        },
+        {
+          "text": "Festivals",
+          "correct": true
+        }
+      ],
+      "explication": "Quelques noms en -al font exception et prennent un simple s : bal, carnaval, festival, récital."
+    },
+    {
+      "id": "lf107",
+      "text": "Que signifie « avoir une dent contre quelqu'un » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le mordre"
+        },
+        {
+          "text": "Lui en vouloir",
+          "correct": true
+        },
+        {
+          "text": "Le craindre"
+        },
+        {
+          "text": "L'admirer"
+        }
+      ],
+      "explication": "La dent symbolise l'agressivité : avoir une dent contre quelqu'un, c'est lui garder rancune."
+    },
+    {
+      "id": "lf108",
+      "text": "« Je meurs de faim » est une…",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Euphémisme"
+        },
+        {
+          "text": "Antithèse"
+        },
+        {
+          "text": "Hyperbole",
+          "correct": true
+        },
+        {
+          "text": "Litote"
+        }
+      ],
+      "explication": "On exagère volontairement pour insister sur son appétit : c'est une hyperbole."
+    },
+    {
+      "id": "lf109",
+      "text": "« Il nous a quittés », pour dire « il est mort », est un…",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Oxymore"
+        },
+        {
+          "text": "Pléonasme"
+        },
+        {
+          "text": "Euphémisme",
+          "correct": true
+        }
+      ],
+      "explication": "On adoucit une réalité pénible avec des mots plus doux : c'est un euphémisme."
+    },
+    {
+      "id": "lf110",
+      "text": "Quel dictionnaire doit son nom à Paul Robert ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Robert",
+          "correct": true
+        },
+        {
+          "text": "Le Larousse"
+        },
+        {
+          "text": "Le Littré"
+        }
+      ],
+      "explication": "Le Robert porte le nom de son fondateur ; le Littré est celui d'Émile Littré et le Larousse celui de Pierre Larousse."
+    },
+    {
+      "id": "lf111",
+      "text": "Combien de lettres compte l'alphabet français ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "30"
+        },
+        {
+          "text": "26",
+          "correct": true
+        },
+        {
+          "text": "28"
+        },
+        {
+          "text": "24"
+        }
+      ],
+      "explication": "L'alphabet français compte 26 lettres, de A à Z, dont six voyelles (a, e, i, o, u, y)."
+    },
+    {
+      "id": "lf112",
+      "text": "Lesquelles de ces lettres sont des voyelles ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "K"
+        },
+        {
+          "text": "Y",
+          "correct": true
+        },
+        {
+          "text": "M"
+        },
+        {
+          "text": "E",
+          "correct": true
+        },
+        {
+          "text": "U",
+          "correct": true
+        },
+        {
+          "text": "A",
+          "correct": true
+        }
+      ],
+      "explication": "Les voyelles de l'alphabet français sont a, e, i, o, u et y ; k et m sont des consonnes."
+    },
+    {
+      "id": "lf113",
+      "text": "À quoi sert la cédille sous le « c » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "À allonger le son"
+        },
+        {
+          "text": "À prononcer [s]",
+          "correct": true
+        },
+        {
+          "text": "À rendre le c muet"
+        }
+      ],
+      "explication": "Devant a, o ou u, un c se prononce [k] ; la cédille (ç) le fait prononcer [s], comme dans « garçon »."
+    },
+    {
+      "id": "lf114",
+      "text": "Quelle expression est un pléonasme ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Au jour d'aujourd'hui",
+          "correct": true
+        },
+        {
+          "text": "Jusqu'à demain"
+        },
+        {
+          "text": "Dès aujourd'hui"
+        }
+      ],
+      "explication": "« Aujourd'hui » contient déjà « hui », « ce jour » en ancien français : « au jour d'aujourd'hui » répète donc l'idée de jour."
+    },
+    {
+      "id": "lf115",
+      "text": "Que signifie littéralement « démocratie » en grec ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Pouvoir d'un seul"
+        },
+        {
+          "text": "Pouvoir des sages"
+        },
+        {
+          "text": "Pouvoir du peuple",
+          "correct": true
+        },
+        {
+          "text": "Pouvoir des riches"
+        }
+      ],
+      "explication": "Du grec dêmos (le peuple) et kratos (le pouvoir)."
+    },
+    {
+      "id": "lf116",
+      "text": "Lesquels de ces mots viennent de l'italien ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Opéra",
+          "correct": true
+        },
+        {
+          "text": "Balcon",
+          "correct": true
+        },
+        {
+          "text": "Maison"
+        },
+        {
+          "text": "Cheval"
+        },
+        {
+          "text": "Jardin"
+        },
+        {
+          "text": "Piano",
+          "correct": true
+        }
+      ],
+      "explication": "Balcon, piano et opéra sont empruntés à l'italien ; cheval, jardin et maison ont une origine latine ou germanique."
+    },
+    {
+      "id": "lf117",
+      "text": "Que signifie « tergiverser » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Multiplier les détours",
+          "correct": true
+        },
+        {
+          "text": "Voyager longtemps"
+        },
+        {
+          "text": "Écrire vite"
+        },
+        {
+          "text": "Parler très fort"
+        }
+      ],
+      "explication": "Du latin tergiversari, « tourner le dos » (tergum, le dos) : on fuit la décision par des détours."
+    },
+    {
+      "id": "lf118",
+      "text": "Une lapalissade est…",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Une évidence banale",
+          "correct": true
+        },
+        {
+          "text": "Une insulte"
+        },
+        {
+          "text": "Un proverbe"
+        },
+        {
+          "text": "Une faute d'orthographe"
+        }
+      ],
+      "explication": "Elle doit son nom au seigneur de La Palice, dont une chanson disait qu'un quart d'heure avant sa mort, il était encore en vie."
+    },
+    {
+      "id": "lf119",
+      "text": "Quelle orthographe est correcte ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Occurence"
+        },
+        {
+          "text": "Occurrence",
+          "correct": true
+        },
+        {
+          "text": "Ocurrence"
+        },
+        {
+          "text": "Ocurence"
+        }
+      ],
+      "explication": "« Occurrence » vient du latin occurrere et garde deux c et deux r."
+    },
+    {
+      "id": "lf120",
+      "text": "Quel mot est bien orthographié ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Farmacie"
+        },
+        {
+          "text": "Pharmacie",
+          "correct": true
+        },
+        {
+          "text": "Pharmasie"
+        }
+      ],
+      "explication": "Le « ph » vient du grec pharmakon (remède) et note le son [f]."
+    },
+    {
+      "id": "lf121",
+      "text": "Le tréma de « Noël » se place sur le e.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le tréma indique que le e se prononce séparément du o : No-ël."
+    },
+    {
+      "id": "lf122",
+      "text": "Quelle est la 2e personne du pluriel de « dire » au présent ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Vous disez"
+        },
+        {
+          "text": "Vous disent"
+        },
+        {
+          "text": "Vous dîtes"
+        },
+        {
+          "text": "Vous dites",
+          "correct": true
+        }
+      ],
+      "explication": "« Dire » fait « vous dites » ; seuls contredire, médire, prédire (sauf dire) font « vous contredisez »."
+    },
+    {
+      "id": "lf123",
+      "text": "Quelle est la 1re personne du passé simple de « être » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Je suis"
+        },
+        {
+          "text": "Je serai"
+        },
+        {
+          "text": "J'étais"
+        },
+        {
+          "text": "Je fus",
+          "correct": true
+        }
+      ],
+      "explication": "Au passé simple, « être » fait « je fus, tu fus, il fut »."
+    },
+    {
+      "id": "lf124",
+      "text": "Quel est l'impératif de « manger » à la 2e personne du singulier ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Manges"
+        },
+        {
+          "text": "Mangez"
+        },
+        {
+          "text": "Mange",
+          "correct": true
+        }
+      ],
+      "explication": "À l'impératif, les verbes en -er perdent le s final : mange (mais « manges-en » devant en)."
+    },
+    {
+      "id": "lf125",
+      "text": "Quelle phrase est correcte ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Il faut que j'allais"
+        },
+        {
+          "text": "Il faut que j'irai"
+        },
+        {
+          "text": "Il faut que je vais"
+        },
+        {
+          "text": "Il faut que j'aille",
+          "correct": true
+        }
+      ],
+      "explication": "« Il faut que » appelle le subjonctif, et celui d'« aller » est « que j'aille »."
+    },
+    {
+      "id": "lf126",
+      "text": "Que signifie « mettre les points sur les i » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Se fâcher"
+        },
+        {
+          "text": "S'expliquer clairement",
+          "correct": true
+        },
+        {
+          "text": "Écrire plus lentement"
+        },
+        {
+          "text": "Corriger l'orthographe"
+        }
+      ],
+      "explication": "Un i sans point peut se confondre avec d'autres lettres : on précise donc pour éviter tout malentendu."
+    },
+    {
+      "id": "lf127",
+      "text": "Que signifie « se mettre sur son trente-et-un » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Se coucher tôt"
+        },
+        {
+          "text": "S'habiller élégamment",
+          "correct": true
+        },
+        {
+          "text": "Se mettre en colère"
+        },
+        {
+          "text": "Se cacher"
+        }
+      ],
+      "explication": "L'origine du nombre est incertaine, mais l'expression désigne depuis longtemps le fait de se parer de ses plus beaux habits."
+    },
+    {
+      "id": "lf128",
+      "text": "Que signifie « pleurer comme une madeleine » ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Faire semblant de pleurer"
+        },
+        {
+          "text": "Pleurer très peu"
+        },
+        {
+          "text": "Pleurer abondamment",
+          "correct": true
+        }
+      ],
+      "explication": "Elle fait allusion à Marie-Madeleine, qui pleure aux pieds du Christ dans les Évangiles."
+    },
+    {
+      "id": "lf129",
+      "text": "Que signifie « à brûle-pourpoint » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Très lentement"
+        },
+        {
+          "text": "Avec prudence"
+        },
+        {
+          "text": "De façon directe et inattendue",
+          "correct": true
+        },
+        {
+          "text": "En cachette"
+        }
+      ],
+      "explication": "Tirer à brûle-pourpoint, c'est tirer de si près que le pourpoint (vêtement) brûle : sans prévenir ni préparer."
+    },
+    {
+      "id": "lf130",
+      "text": "Que désigne la « langue de bois » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Un langage secret"
+        },
+        {
+          "text": "Un parler rustique"
+        },
+        {
+          "text": "Un dialecte"
+        },
+        {
+          "text": "Un discours figé et creux",
+          "correct": true
+        }
+      ],
+      "explication": "Les discours officiels répètent des formules toutes faites qui évitent de dire quoi que ce soit de précis."
+    },
+    {
+      "id": "lf131",
+      "text": "Que signifie « raconter des salades » ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Parler de cuisine"
+        },
+        {
+          "text": "Parler à voix basse"
+        },
+        {
+          "text": "Raconter des mensonges",
+          "correct": true
+        }
+      ],
+      "explication": "La salade est un mélange d'ingrédients : par image, des histoires inventées et sans fondement."
+    },
+    {
+      "id": "lf132",
+      "text": "Complète : « Pierre qui roule n'amasse pas… »",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Mousse",
+          "correct": true
+        },
+        {
+          "text": "Eau"
+        },
+        {
+          "text": "Poussière"
+        },
+        {
+          "text": "Fortune"
+        }
+      ],
+      "explication": "La mousse symbolise la richesse : qui change sans cesse de lieu ou d'activité ne s'enrichit pas."
+    },
+    {
+      "id": "lf133",
+      "text": "Complète : « L'appétit vient en… »",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Dormant"
+        },
+        {
+          "text": "Mangeant",
+          "correct": true
+        },
+        {
+          "text": "Courant"
+        }
+      ],
+      "explication": "Plus on mange, plus on a faim ; au sens figuré, plus on a, plus on veut avoir."
+    },
+    {
+      "id": "lf134",
+      "text": "Complète : « Petit à petit, l'oiseau fait son… »",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Chant"
+        },
+        {
+          "text": "Nid",
+          "correct": true
+        },
+        {
+          "text": "Trou"
+        }
+      ],
+      "explication": "Avec de la patience, on parvient à son but, comme l'oiseau qui construit son nid brin après brin."
+    },
+    {
+      "id": "lf135",
+      "text": "Lesquels de ces mots commencent par un « h » aspiré ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Homme"
+        },
+        {
+          "text": "Héros",
+          "correct": true
+        },
+        {
+          "text": "Haricot",
+          "correct": true
+        },
+        {
+          "text": "Hôtel"
+        },
+        {
+          "text": "Hiver"
+        },
+        {
+          "text": "Hibou",
+          "correct": true
+        }
+      ],
+      "explication": "Devant un h aspiré, pas d'élision ni de liaison : le héros, le hibou, le haricot ; mais l'homme, l'hiver, l'hôtel (h muet)."
+    },
+    {
+      "id": "lf136",
+      "text": "Lesquels de ces noms ont un s final même au singulier ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Bois",
+          "correct": true
+        },
+        {
+          "text": "Cheval"
+        },
+        {
+          "text": "Chat"
+        },
+        {
+          "text": "Pays",
+          "correct": true
+        },
+        {
+          "text": "Souris",
+          "correct": true
+        },
+        {
+          "text": "Fois",
+          "correct": true
+        }
+      ],
+      "explication": "Ils se terminent déjà par un s au singulier et restent donc inchangés au pluriel : un pays, des pays."
+    },
+    {
+      "id": "lf137",
+      "text": "Lesquels de ces mots s'écrivent avec « ph » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Photo",
+          "correct": true
+        },
+        {
+          "text": "Éléphant",
+          "correct": true
+        },
+        {
+          "text": "Fantôme"
+        },
+        {
+          "text": "Fumée"
+        },
+        {
+          "text": "Phare",
+          "correct": true
+        },
+        {
+          "text": "Fenêtre"
+        }
+      ],
+      "explication": "Le « ph » transcrit le phi grec, prononcé [f] : photo, éléphant, phare. « Fantôme », pourtant grec, s'écrit avec un f."
+    },
+    {
+      "id": "lf138",
+      "text": "Lesquelles sont des conjonctions de coordination ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Si"
+        },
+        {
+          "text": "Donc",
+          "correct": true
+        },
+        {
+          "text": "Quand"
+        },
+        {
+          "text": "Mais",
+          "correct": true
+        },
+        {
+          "text": "Ou",
+          "correct": true
+        },
+        {
+          "text": "Parce que"
+        }
+      ],
+      "explication": "Les conjonctions de coordination sont mais, ou, et, donc, or, ni, car ; quand, si et parce que introduisent une subordonnée."
+    },
+    {
+      "id": "lf139",
+      "text": "Lesquels sont de la famille du mot « terre » ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Atterrir",
+          "correct": true
+        },
+        {
+          "text": "Terreur"
+        },
+        {
+          "text": "Souterrain",
+          "correct": true
+        },
+        {
+          "text": "Terrasse",
+          "correct": true
+        },
+        {
+          "text": "Terrier",
+          "correct": true
+        },
+        {
+          "text": "Terrible"
+        }
+      ],
+      "explication": "Terrasse, atterrir, terrier et souterrain viennent de « terre » ; terrible et terreur viennent du latin terrere, « effrayer »."
+    },
+    {
+      "id": "lf140",
+      "text": "Lesquels sont des pronoms personnels ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Notre"
+        },
+        {
+          "text": "Je",
+          "correct": true
+        },
+        {
+          "text": "Tu",
+          "correct": true
+        },
+        {
+          "text": "Cette"
+        },
+        {
+          "text": "Elles",
+          "correct": true
+        },
+        {
+          "text": "Mon"
+        }
+      ],
+      "explication": "Je, elles et tu sont des pronoms personnels ; mon, notre et cette sont des déterminants."
+    },
+    {
+      "id": "lf141",
+      "text": "Lesquels sont des modes verbaux ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Imparfait"
+        },
+        {
+          "text": "Subjonctif",
+          "correct": true
+        },
+        {
+          "text": "Indicatif",
+          "correct": true
+        },
+        {
+          "text": "Impératif",
+          "correct": true
+        },
+        {
+          "text": "Passé composé"
+        },
+        {
+          "text": "Futur"
+        }
+      ],
+      "explication": "Indicatif, subjonctif et impératif sont des modes ; imparfait, futur et passé composé sont des temps."
+    },
+    {
+      "id": "lf142",
+      "text": "Lesquels sont correctement orthographiés ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Chrysanthème",
+          "correct": true
+        },
+        {
+          "text": "Aparemment"
+        },
+        {
+          "text": "Apparemment",
+          "correct": true
+        },
+        {
+          "text": "Éléphant",
+          "correct": true
+        },
+        {
+          "text": "Crisanthème"
+        },
+        {
+          "text": "Elefant"
+        }
+      ],
+      "explication": "Apparemment prend deux p ; éléphant garde son ph grec ; chrysanthème vient du grec khrusos (or) et anthemon (fleur)."
+    },
+    {
+      "id": "lf143",
+      "text": "Lesquels sont des onomatopées ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Boum",
+          "correct": true
+        },
+        {
+          "text": "Plouf",
+          "correct": true
+        },
+        {
+          "text": "Bureau"
+        },
+        {
+          "text": "Maison"
+        },
+        {
+          "text": "Miaou",
+          "correct": true
+        },
+        {
+          "text": "Cocorico",
+          "correct": true
+        }
+      ],
+      "explication": "Une onomatopée imite un bruit : boum, miaou, cocorico, plouf ; bureau et maison désignent des choses."
+    },
+    {
+      "id": "lf144",
+      "text": "Lesquels sont des petits d'animaux ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Faon",
+          "correct": true
+        },
+        {
+          "text": "Louveteau",
+          "correct": true
+        },
+        {
+          "text": "Bélier"
+        },
+        {
+          "text": "Chaton",
+          "correct": true
+        },
+        {
+          "text": "Jument"
+        },
+        {
+          "text": "Taureau"
+        }
+      ],
+      "explication": "Chaton, louveteau et faon sont des petits ; taureau et bélier sont des mâles adultes, la jument une femelle adulte."
+    },
+    {
+      "id": "lf145",
+      "text": "Lesquels sont des natures de mots ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Verbe",
+          "correct": true
+        },
+        {
+          "text": "Virgule"
+        },
+        {
+          "text": "Adjectif",
+          "correct": true
+        },
+        {
+          "text": "Nom",
+          "correct": true
+        },
+        {
+          "text": "Texte"
+        },
+        {
+          "text": "Phrase"
+        }
+      ],
+      "explication": "Nom, verbe et adjectif sont des natures de mots ; phrase et texte sont des ensembles plus larges, la virgule un signe de ponctuation."
+    },
+    {
+      "id": "lf146",
+      "text": "Lesquels riment avec « raison » ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Poison",
+          "correct": true
+        },
+        {
+          "text": "Poisson"
+        },
+        {
+          "text": "Garçon"
+        },
+        {
+          "text": "Maison",
+          "correct": true
+        },
+        {
+          "text": "Chanson"
+        },
+        {
+          "text": "Saison",
+          "correct": true
+        }
+      ],
+      "explication": "Ils finissent par le son [zɔ̃] ; poisson, garçon et chanson finissent par [sɔ̃]."
+    },
+    {
+      "id": "lf147",
+      "text": "Lesquels de ces mois portent le nom d'une divinité ou d'un Romain ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Février"
+        },
+        {
+          "text": "Septembre"
+        },
+        {
+          "text": "Janvier",
+          "correct": true
+        },
+        {
+          "text": "Octobre"
+        },
+        {
+          "text": "Juillet",
+          "correct": true
+        },
+        {
+          "text": "Août",
+          "correct": true
+        }
+      ],
+      "explication": "Janvier vient de Janus, juillet de Jules César, août d'Auguste ; septembre et octobre étaient les 7e et 8e mois de l'ancien calendrier."
+    },
+    {
+      "id": "lf148",
+      "text": "Le point-virgule marque une pause plus longue que le point.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "C'est l'inverse : le point-virgule marque une pause plus courte que le point, mais plus longue que la virgule."
+    },
+    {
+      "id": "lf149",
+      "text": "Le mot « bureau » vient de « bure », une étoffe grossière.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "La bure, tissu de laine, couvrait les tables de travail ; le mot a ensuite désigné la table, puis la pièce."
+    },
+    {
+      "id": "lf150",
+      "text": "Le mot « budget » est d'origine américaine récente.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Il vient de l'ancien français « bougette », petit sac de cuir, passé en anglais puis revenu en français."
+    },
+    {
+      "id": "lf151",
+      "text": "Quel est le pluriel de « un os » ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Des oss"
+        },
+        {
+          "text": "Des osses"
+        },
+        {
+          "text": "Des os",
+          "correct": true
+        }
+      ],
+      "explication": "« Os » ne change pas à l'écrit, mais la prononciation passe de [ɔs] à [o] au pluriel."
+    },
+    {
+      "id": "lf152",
+      "text": "Que signifie « une hécatombe » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Une grande fête"
+        },
+        {
+          "text": "Un orage violent"
+        },
+        {
+          "text": "Un grand massacre",
+          "correct": true
+        },
+        {
+          "text": "Une danse"
+        }
+      ],
+      "explication": "Du grec hekatombê, sacrifice de cent bœufs ; le sens moderne est celui d'un très grand nombre de victimes."
+    },
+    {
+      "id": "lf153",
+      "text": "Combien de groupes de verbes distingue-t-on en français ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "5"
+        },
+        {
+          "text": "4"
+        },
+        {
+          "text": "3",
+          "correct": true
+        },
+        {
+          "text": "2"
+        }
+      ],
+      "explication": "Le 1er groupe (-er), le 2e (-ir, comme finir) et le 3e, qui réunit tous les autres verbes."
+    },
+    {
+      "id": "lf154",
+      "text": "« OTAN » est un…",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Pléonasme"
+        },
+        {
+          "text": "Acronyme",
+          "correct": true
+        },
+        {
+          "text": "Anagramme"
+        },
+        {
+          "text": "Palindrome"
+        }
+      ],
+      "explication": "Un acronyme est formé des initiales d'un nom et se prononce comme un mot : Organisation du traité de l'Atlantique nord."
+    },
+    {
+      "id": "lf155",
+      "text": "Que signifie « un lapsus » ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Une pause dans un discours"
+        },
+        {
+          "text": "Une erreur de langage",
+          "correct": true
+        },
+        {
+          "text": "Un long silence"
+        }
+      ],
+      "explication": "Du latin lapsus, « glissade » : on dit ou écrit sans le vouloir un mot pour un autre."
+    },
+    {
+      "id": "lf156",
+      "text": "De quelle langue vient le mot « zéro » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "De l'arabe",
+          "correct": true
+        },
+        {
+          "text": "De l'hébreu"
+        },
+        {
+          "text": "Du grec"
+        },
+        {
+          "text": "Du latin"
+        }
+      ],
+      "explication": "De l'arabe sifr (« vide »), qui a donné « zéro » par l'italien et « chiffre » par le latin médiéval."
+    },
+    {
+      "id": "lf157",
+      "text": "Que signifie le suffixe « -phobie » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Peur",
+          "correct": true
+        },
+        {
+          "text": "Étude"
+        },
+        {
+          "text": "Soin"
+        },
+        {
+          "text": "Amour"
+        }
+      ],
+      "explication": "Du grec phobos, « crainte » : l'arachnophobie est la peur des araignées."
+    },
+    {
+      "id": "lf158",
+      "text": "Que signifie le préfixe « bi- » dans « bicyclette » ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Beaucoup"
+        },
+        {
+          "text": "Un"
+        },
+        {
+          "text": "Trois"
+        },
+        {
+          "text": "Deux",
+          "correct": true
+        }
+      ],
+      "explication": "Du latin bis, « deux fois » : une bicyclette a deux roues."
+    },
+    {
+      "id": "lf159",
+      "text": "Que signifie « la cacophonie » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Un silence pesant"
+        },
+        {
+          "text": "Un chant très doux"
+        },
+        {
+          "text": "Une belle mélodie"
+        },
+        {
+          "text": "Des sons discordants",
+          "correct": true
+        }
+      ],
+      "explication": "Du grec kakos (mauvais) et phônê (voix) : un mélange désagréable de sons."
+    },
+    {
+      "id": "lf160",
+      "text": "Que signifie l'adjectif « pérenne » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Passager"
+        },
+        {
+          "text": "Qui dure longtemps",
+          "correct": true
+        },
+        {
+          "text": "Très bruyant"
+        },
+        {
+          "text": "Fragile"
+        }
+      ],
+      "explication": "Du latin perennis, « qui dure toute l'année » : durable, qui ne s'arrête pas."
+    },
+    {
+      "id": "lf161",
+      "text": "Que signifie le mot « bévue » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Une fête"
+        },
+        {
+          "text": "Un cri"
+        },
+        {
+          "text": "Une erreur",
+          "correct": true
+        },
+        {
+          "text": "Un tapis"
+        }
+      ],
+      "explication": "Du préfixe latin bis- (de travers) et de « vue » : une erreur de jugement, une méprise."
+    },
+    {
+      "id": "lf162",
+      "text": "Le mot « gentil » vient du latin « gentilis ».",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "« Gentilis » signifiait « de bonne famille » (gens) ; le sens a glissé de noble à aimable."
+    },
+    {
+      "id": "lf163",
+      "text": "Le mot « abécédaire » vient du nom des trois premières lettres.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Il est formé sur la lecture des quatre premières lettres : a, bé, cé, dé."
     }
   ]
 }

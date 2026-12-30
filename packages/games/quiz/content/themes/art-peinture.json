@@ -10,9 +10,15 @@
       "text": "La Joconde est exposée au musée du Louvre.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Acquise par François Ier, elle est passée dans les collections nationales et se trouve au Louvre, salle des États, derrière une vitre blindée."
     },
     {
       "id": "ap02",
@@ -20,232 +26,452 @@
       "image": "/quiz/art-peinture/ap02.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Un tableau"},
-        {"text": "Un chevalet"},
-        {"text": "Une palette", "correct": true},
-        {"text": "Un pinceau"}
-      ]
+        {
+          "text": "Un tableau"
+        },
+        {
+          "text": "Un chevalet"
+        },
+        {
+          "text": "Une palette",
+          "correct": true
+        },
+        {
+          "text": "Un pinceau"
+        }
+      ],
+      "explication": "La palette, souvent percée d'un trou pour le pouce, sert à disposer et mélanger les couleurs ; le chevalet, lui, soutient la toile."
     },
     {
       "id": "ap03",
       "text": "Lesquelles de ces couleurs sont des couleurs secondaires ?",
       "seconds": 25,
       "choices": [
-        {"text": "Vert", "correct": true},
-        {"text": "Orange", "correct": true},
-        {"text": "Jaune"},
-        {"text": "Rouge"},
-        {"text": "Violet", "correct": true},
-        {"text": "Bleu"}
-      ]
+        {
+          "text": "Vert",
+          "correct": true
+        },
+        {
+          "text": "Orange",
+          "correct": true
+        },
+        {
+          "text": "Jaune"
+        },
+        {
+          "text": "Rouge"
+        },
+        {
+          "text": "Violet",
+          "correct": true
+        },
+        {
+          "text": "Bleu"
+        }
+      ],
+      "explication": "Une couleur secondaire naît du mélange de deux primaires : bleu + jaune = vert, rouge + jaune = orange, rouge + bleu = violet."
     },
     {
       "id": "ap04",
       "text": "Qui a peint « La Joconde » ?",
       "seconds": 12,
       "choices": [
-        {"text": "Raphaël"},
-        {"text": "Léonard de Vinci", "correct": true},
-        {"text": "Michel-Ange"}
-      ]
+        {
+          "text": "Raphaël"
+        },
+        {
+          "text": "Léonard de Vinci",
+          "correct": true
+        },
+        {
+          "text": "Michel-Ange"
+        }
+      ],
+      "explication": "Léonard de Vinci a peint la Joconde, sans doute le portrait de Lisa Gherardini, entre 1503 et 1519 environ."
     },
     {
       "id": "ap05",
       "text": "Quel peintre a réalisé « La Nuit étoilée » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Vincent van Gogh", "correct": true},
-        {"text": "Claude Monet"},
-        {"text": "Paul Gauguin"},
-        {"text": "Paul Cézanne"}
-      ]
+        {
+          "text": "Vincent van Gogh",
+          "correct": true
+        },
+        {
+          "text": "Claude Monet"
+        },
+        {
+          "text": "Paul Gauguin"
+        },
+        {
+          "text": "Paul Cézanne"
+        }
+      ],
+      "explication": "Van Gogh a peint La Nuit étoilée en 1889 depuis sa chambre de l'asile de Saint-Rémy-de-Provence ; elle est aujourd'hui au MoMA de New York."
     },
     {
       "id": "ap07",
       "text": "Pablo Picasso est né en France.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Picasso est né en 1881 à Malaga, en Espagne ; il s'est installé en France dès 1904 et y est mort, à Mougins."
     },
     {
       "id": "ap08",
       "text": "Lesquels de ces peintres sont impressionnistes ?",
       "seconds": 25,
       "choices": [
-        {"text": "Salvador Dalí"},
-        {"text": "Claude Monet", "correct": true},
-        {"text": "Auguste Renoir", "correct": true},
-        {"text": "Camille Pissarro", "correct": true},
-        {"text": "René Magritte"},
-        {"text": "Pablo Picasso"}
-      ]
+        {
+          "text": "Salvador Dalí"
+        },
+        {
+          "text": "Claude Monet",
+          "correct": true
+        },
+        {
+          "text": "Auguste Renoir",
+          "correct": true
+        },
+        {
+          "text": "Camille Pissarro",
+          "correct": true
+        },
+        {
+          "text": "René Magritte"
+        },
+        {
+          "text": "Pablo Picasso"
+        }
+      ],
+      "explication": "Monet, Renoir et Pissarro ont exposé ensemble dès 1874 ; Dalí et Magritte sont surréalistes, Picasso est lié au cubisme."
     },
     {
       "id": "ap09",
       "text": "Qui a sculpté « Le Penseur » ?",
       "seconds": 12,
       "choices": [
-        {"text": "Camille Claudel"},
-        {"text": "Alberto Giacometti"},
-        {"text": "Auguste Rodin", "correct": true}
-      ]
+        {
+          "text": "Camille Claudel"
+        },
+        {
+          "text": "Alberto Giacometti"
+        },
+        {
+          "text": "Auguste Rodin",
+          "correct": true
+        }
+      ],
+      "explication": "Rodin a conçu Le Penseur vers 1880 pour La Porte de l'Enfer, inspirée de la Divine Comédie de Dante."
     },
     {
       "id": "ap10",
       "text": "Quelle couleur obtient-on en mélangeant le jaune et le bleu ?",
       "seconds": 20,
       "choices": [
-        {"text": "Vert", "correct": true},
-        {"text": "Violet"},
-        {"text": "Marron"},
-        {"text": "Orange"}
-      ]
+        {
+          "text": "Vert",
+          "correct": true
+        },
+        {
+          "text": "Violet"
+        },
+        {
+          "text": "Marron"
+        },
+        {
+          "text": "Orange"
+        }
+      ],
+      "explication": "Le jaune et le bleu sont deux couleurs primaires ; leur mélange donne le vert, une couleur secondaire."
     },
     {
       "id": "ap11",
       "text": "Quel peintre a réalisé la série des « Nymphéas » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Camille Pissarro"},
-        {"text": "Auguste Renoir"},
-        {"text": "Edgar Degas"},
-        {"text": "Claude Monet", "correct": true}
-      ]
+        {
+          "text": "Camille Pissarro"
+        },
+        {
+          "text": "Auguste Renoir"
+        },
+        {
+          "text": "Edgar Degas"
+        },
+        {
+          "text": "Claude Monet",
+          "correct": true
+        }
+      ],
+      "explication": "Monet a peint près de 250 Nymphéas dans son jardin d'eau de Giverny, dont les grands panneaux de l'Orangerie."
     },
     {
       "id": "ap12",
       "text": "Qui a peint le plafond de la chapelle Sixtine ?",
       "seconds": 15,
       "choices": [
-        {"text": "Raphaël"},
-        {"text": "Michel-Ange", "correct": true},
-        {"text": "Donatello"},
-        {"text": "Léonard de Vinci"}
-      ]
+        {
+          "text": "Raphaël"
+        },
+        {
+          "text": "Michel-Ange",
+          "correct": true
+        },
+        {
+          "text": "Donatello"
+        },
+        {
+          "text": "Léonard de Vinci"
+        }
+      ],
+      "explication": "Michel-Ange a peint la voûte de la Sixtine de 1508 à 1512 pour le pape Jules II, avec notamment la Création d'Adam."
     },
     {
       "id": "ap13",
       "text": "Quelle couleur obtient-on en mélangeant le rouge et le blanc ?",
       "seconds": 20,
       "choices": [
-        {"text": "Violet"},
-        {"text": "Orange"},
-        {"text": "Marron"},
-        {"text": "Rose", "correct": true}
-      ]
+        {
+          "text": "Violet"
+        },
+        {
+          "text": "Orange"
+        },
+        {
+          "text": "Marron"
+        },
+        {
+          "text": "Rose",
+          "correct": true
+        }
+      ],
+      "explication": "Ajouter du blanc éclaircit une couleur : le rouge mêlé de blanc devient rose."
     },
     {
       "id": "ap14",
       "text": "Vincent van Gogh était un peintre néerlandais.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Né en 1853 à Zundert, aux Pays-Bas, Van Gogh est néerlandais, même s'il a surtout travaillé en France."
     },
     {
       "id": "ap15",
       "text": "Lesquels de ces artistes sont des sculpteurs ?",
       "seconds": 25,
       "choices": [
-        {"text": "Alberto Giacometti", "correct": true},
-        {"text": "Vincent van Gogh"},
-        {"text": "Auguste Renoir"},
-        {"text": "Claude Monet"},
-        {"text": "Auguste Rodin", "correct": true},
-        {"text": "Camille Claudel", "correct": true}
-      ]
+        {
+          "text": "Alberto Giacometti",
+          "correct": true
+        },
+        {
+          "text": "Vincent van Gogh"
+        },
+        {
+          "text": "Auguste Renoir"
+        },
+        {
+          "text": "Claude Monet"
+        },
+        {
+          "text": "Auguste Rodin",
+          "correct": true
+        },
+        {
+          "text": "Camille Claudel",
+          "correct": true
+        }
+      ],
+      "explication": "Giacometti, Rodin et Camille Claudel sont des sculpteurs ; Van Gogh, Renoir et Monet sont avant tout des peintres."
     },
     {
       "id": "ap16",
       "text": "Quelle est la couleur complémentaire du rouge ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'orange"},
-        {"text": "Le jaune"},
-        {"text": "Le vert", "correct": true},
-        {"text": "Le bleu"}
-      ]
+        {
+          "text": "L'orange"
+        },
+        {
+          "text": "Le jaune"
+        },
+        {
+          "text": "Le vert",
+          "correct": true
+        },
+        {
+          "text": "Le bleu"
+        }
+      ],
+      "explication": "Le vert est la complémentaire du rouge : côte à côte, ces deux couleurs se renforcent mutuellement."
     },
     {
       "id": "ap17",
       "text": "Quel mouvement de Picasso et Braque décompose les objets en formes géométriques ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le baroque"},
-        {"text": "Le pointillisme"},
-        {"text": "Le cubisme", "correct": true},
-        {"text": "Le fauvisme"}
-      ]
+        {
+          "text": "Le baroque"
+        },
+        {
+          "text": "Le pointillisme"
+        },
+        {
+          "text": "Le cubisme",
+          "correct": true
+        },
+        {
+          "text": "Le fauvisme"
+        }
+      ],
+      "explication": "Né vers 1907-1908, le cubisme décompose les objets en formes géométriques vues sous plusieurs angles à la fois."
     },
     {
       "id": "ap18",
       "text": "Quel musée parisien est installé dans une ancienne gare ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le musée d'Orsay", "correct": true},
-        {"text": "Le Grand Palais"},
-        {"text": "Le Petit Palais"},
-        {"text": "Le Louvre"}
-      ]
+        {
+          "text": "Le musée d'Orsay",
+          "correct": true
+        },
+        {
+          "text": "Le Grand Palais"
+        },
+        {
+          "text": "Le Petit Palais"
+        },
+        {
+          "text": "Le Louvre"
+        }
+      ],
+      "explication": "La gare d'Orsay, construite pour l'Exposition universelle de 1900, est devenue musée en 1986."
     },
     {
       "id": "ap19",
       "text": "Quelle technique forme l'image avec de petits points de couleur pure ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le collage"},
-        {"text": "Le pointillisme", "correct": true},
-        {"text": "La fresque"},
-        {"text": "Le cubisme"}
-      ]
+        {
+          "text": "Le collage"
+        },
+        {
+          "text": "Le pointillisme",
+          "correct": true
+        },
+        {
+          "text": "La fresque"
+        },
+        {
+          "text": "Le cubisme"
+        }
+      ],
+      "explication": "Le pointillisme de Seurat et Signac juxtapose des points de couleur pure que l'œil mélange à distance."
     },
     {
       "id": "ap20",
       "text": "Qui a peint « Guernica » ?",
       "seconds": 12,
       "choices": [
-        {"text": "Pablo Picasso", "correct": true},
-        {"text": "Francisco de Goya"},
-        {"text": "Salvador Dalí"}
-      ]
+        {
+          "text": "Pablo Picasso",
+          "correct": true
+        },
+        {
+          "text": "Francisco de Goya"
+        },
+        {
+          "text": "Salvador Dalí"
+        }
+      ],
+      "explication": "Picasso a peint Guernica en 1937 après le bombardement de la ville basque par l'aviation allemande ; l'œuvre est au musée Reina Sofía."
     },
     {
       "id": "ap21",
       "text": "Lesquels de ces tableaux sont de Léonard de Vinci ?",
       "seconds": 25,
       "choices": [
-        {"text": "La Joconde", "correct": true},
-        {"text": "La Dame à l'hermine", "correct": true},
-        {"text": "La Cène", "correct": true},
-        {"text": "Guernica"},
-        {"text": "La Nuit étoilée"},
-        {"text": "Le Cri"}
-      ]
+        {
+          "text": "La Joconde",
+          "correct": true
+        },
+        {
+          "text": "La Dame à l'hermine",
+          "correct": true
+        },
+        {
+          "text": "La Cène",
+          "correct": true
+        },
+        {
+          "text": "Guernica"
+        },
+        {
+          "text": "La Nuit étoilée"
+        },
+        {
+          "text": "Le Cri"
+        }
+      ],
+      "explication": "La Joconde, La Dame à l'hermine et La Cène sont de Léonard ; Guernica est de Picasso, La Nuit étoilée de Van Gogh, Le Cri de Munch."
     },
     {
       "id": "ap22",
       "text": "Quel peintre surréaliste est célèbre pour ses « montres molles » ?",
       "seconds": 15,
       "choices": [
-        {"text": "René Magritte"},
-        {"text": "Salvador Dalí", "correct": true},
-        {"text": "Joan Miró"},
-        {"text": "Max Ernst"}
-      ]
+        {
+          "text": "René Magritte"
+        },
+        {
+          "text": "Salvador Dalí",
+          "correct": true
+        },
+        {
+          "text": "Joan Miró"
+        },
+        {
+          "text": "Max Ernst"
+        }
+      ],
+      "explication": "Dalí a peint La Persistance de la mémoire en 1931 : ses montres molles sont devenues l'emblème du surréalisme."
     },
     {
       "id": "ap23",
       "text": "Dans quelle ville se trouve la galerie des Offices ?",
       "seconds": 15,
       "choices": [
-        {"text": "Venise"},
-        {"text": "Milan"},
-        {"text": "Rome"},
-        {"text": "Florence", "correct": true}
-      ]
+        {
+          "text": "Venise"
+        },
+        {
+          "text": "Milan"
+        },
+        {
+          "text": "Rome"
+        },
+        {
+          "text": "Florence",
+          "correct": true
+        }
+      ],
+      "explication": "Les Offices, galerie fondée à l'époque des Médicis, se trouvent à Florence, berceau de la Renaissance."
     },
     {
       "id": "ap24",
@@ -253,44 +479,86 @@
       "image": "/quiz/art-peinture/ap24.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Rembrandt"},
-        {"text": "Johannes Vermeer"},
-        {"text": "Piet Mondrian", "correct": true},
-        {"text": "Vincent van Gogh"}
-      ]
+        {
+          "text": "Rembrandt"
+        },
+        {
+          "text": "Johannes Vermeer"
+        },
+        {
+          "text": "Piet Mondrian",
+          "correct": true
+        },
+        {
+          "text": "Vincent van Gogh"
+        }
+      ],
+      "explication": "Mondrian, cofondateur du mouvement De Stijl, compose des grilles de lignes noires et d'aplats de rouge, jaune et bleu."
     },
     {
       "id": "ap25",
       "text": "En peinture, le vert est une couleur primaire.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Les trois couleurs primaires sont le rouge, le jaune et le bleu ; le vert est une secondaire, mélange de jaune et de bleu."
     },
     {
       "id": "ap26",
       "text": "Lesquels de ces artistes sont espagnols ?",
       "seconds": 25,
       "choices": [
-        {"text": "Pablo Picasso", "correct": true},
-        {"text": "Gustav Klimt"},
-        {"text": "Salvador Dalí", "correct": true},
-        {"text": "Johannes Vermeer"},
-        {"text": "Francisco de Goya", "correct": true},
-        {"text": "Claude Monet"}
-      ]
+        {
+          "text": "Pablo Picasso",
+          "correct": true
+        },
+        {
+          "text": "Gustav Klimt"
+        },
+        {
+          "text": "Salvador Dalí",
+          "correct": true
+        },
+        {
+          "text": "Johannes Vermeer"
+        },
+        {
+          "text": "Francisco de Goya",
+          "correct": true
+        },
+        {
+          "text": "Claude Monet"
+        }
+      ],
+      "explication": "Picasso (Malaga), Dalí (Figueres) et Goya (Fuendetodos) sont espagnols ; Klimt est autrichien, Vermeer néerlandais, Monet français."
     },
     {
       "id": "ap27",
       "text": "Comment appelle-t-on le portrait qu'un artiste fait de lui-même ?",
       "seconds": 15,
       "choices": [
-        {"text": "Une silhouette"},
-        {"text": "Un camée"},
-        {"text": "Un autoportrait", "correct": true},
-        {"text": "Un croquis"}
-      ]
+        {
+          "text": "Une silhouette"
+        },
+        {
+          "text": "Un camée"
+        },
+        {
+          "text": "Un autoportrait",
+          "correct": true
+        },
+        {
+          "text": "Un croquis"
+        }
+      ],
+      "explication": "Le préfixe « auto » signifie « soi-même » : un autoportrait est l'image que l'artiste fait de lui-même, comme Rembrandt ou Van Gogh."
     },
     {
       "id": "ap28",
@@ -298,22 +566,42 @@
       "image": "/quiz/art-peinture/ap28.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "L'impressionnisme", "correct": true},
-        {"text": "Le cubisme"},
-        {"text": "Le romantisme"},
-        {"text": "Le surréalisme"}
-      ]
+        {
+          "text": "L'impressionnisme",
+          "correct": true
+        },
+        {
+          "text": "Le cubisme"
+        },
+        {
+          "text": "Le romantisme"
+        },
+        {
+          "text": "Le surréalisme"
+        }
+      ],
+      "explication": "Le titre « Impression, soleil levant » (1872) a inspiré à un critique le mot moqueur « impressionnistes », ensuite repris par le groupe."
     },
     {
       "id": "ap29",
       "text": "Quel peintre a cofondé le cubisme avec Pablo Picasso ?",
       "seconds": 15,
       "choices": [
-        {"text": "Marc Chagall"},
-        {"text": "Georges Braque", "correct": true},
-        {"text": "Henri Matisse"},
-        {"text": "Joan Miró"}
-      ]
+        {
+          "text": "Marc Chagall"
+        },
+        {
+          "text": "Georges Braque",
+          "correct": true
+        },
+        {
+          "text": "Henri Matisse"
+        },
+        {
+          "text": "Joan Miró"
+        }
+      ],
+      "explication": "Braque et Picasso ont élaboré le cubisme ensemble à partir de 1907-1908, travaillant en étroite complicité."
     },
     {
       "id": "ap30",
@@ -321,45 +609,89 @@
       "image": "/quiz/art-peinture/ap30.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Le baroque"},
-        {"text": "Le gothique", "correct": true},
-        {"text": "Le roman"},
-        {"text": "L'Art déco"}
-      ]
+        {
+          "text": "Le baroque"
+        },
+        {
+          "text": "Le gothique",
+          "correct": true
+        },
+        {
+          "text": "Le roman"
+        },
+        {
+          "text": "L'Art déco"
+        }
+      ],
+      "explication": "L'arc brisé, en pointe, est la signature du gothique : il permet des voûtes plus hautes et de larges vitraux."
     },
     {
       "id": "ap31",
       "text": "Quelle technique utilise des pigments dilués dans l'eau sur du papier ?",
       "seconds": 12,
       "choices": [
-        {"text": "La fresque"},
-        {"text": "La gravure"},
-        {"text": "L'aquarelle", "correct": true}
-      ]
+        {
+          "text": "La fresque"
+        },
+        {
+          "text": "La gravure"
+        },
+        {
+          "text": "L'aquarelle",
+          "correct": true
+        }
+      ],
+      "explication": "L'aquarelle emploie des pigments dilués dans l'eau, appliqués en transparence sur du papier."
     },
     {
       "id": "ap32",
       "text": "Lesquels de ces musées se trouvent à Paris ?",
       "seconds": 25,
       "choices": [
-        {"text": "Les Offices"},
-        {"text": "Le Centre Pompidou", "correct": true},
-        {"text": "Le Rijksmuseum"},
-        {"text": "Le Louvre", "correct": true},
-        {"text": "Le Prado"},
-        {"text": "Le musée d'Orsay", "correct": true}
-      ]
+        {
+          "text": "Les Offices"
+        },
+        {
+          "text": "Le Centre Pompidou",
+          "correct": true
+        },
+        {
+          "text": "Le Rijksmuseum"
+        },
+        {
+          "text": "Le Louvre",
+          "correct": true
+        },
+        {
+          "text": "Le Prado"
+        },
+        {
+          "text": "Le musée d'Orsay",
+          "correct": true
+        }
+      ],
+      "explication": "Le Centre Pompidou, le Louvre et Orsay sont à Paris ; les Offices sont à Florence, le Rijksmuseum à Amsterdam et le Prado à Madrid."
     },
     {
       "id": "ap33",
       "text": "Quel peintre norvégien a réalisé « Le Cri » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Gustav Klimt"},
-        {"text": "Paul Gauguin"},
-        {"text": "Egon Schiele"},
-        {"text": "Edvard Munch", "correct": true}
-      ]
+        {
+          "text": "Gustav Klimt"
+        },
+        {
+          "text": "Paul Gauguin"
+        },
+        {
+          "text": "Egon Schiele"
+        },
+        {
+          "text": "Edvard Munch",
+          "correct": true
+        }
+      ],
+      "explication": "Edvard Munch, norvégien, a peint Le Cri en 1893 ; l'œuvre existe en plusieurs versions."
     },
     {
       "id": "ap34",
@@ -367,45 +699,89 @@
       "image": "/quiz/art-peinture/ap34.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Le gothique"},
-        {"text": "Le classique grec"},
-        {"text": "L'Art nouveau"},
-        {"text": "Le roman", "correct": true}
-      ]
+        {
+          "text": "Le gothique"
+        },
+        {
+          "text": "Le classique grec"
+        },
+        {
+          "text": "L'Art nouveau"
+        },
+        {
+          "text": "Le roman",
+          "correct": true
+        }
+      ],
+      "explication": "L'arc en plein cintre (demi-cercle) caractérise l'art roman, avant l'apparition de l'arc brisé gothique au XIIe siècle."
     },
     {
       "id": "ap35",
       "text": "Comment appelle-t-on un tableau représentant des fruits, des fleurs ou des objets ?",
       "seconds": 15,
       "choices": [
-        {"text": "Un portrait"},
-        {"text": "Un paysage"},
-        {"text": "Une nature morte", "correct": true},
-        {"text": "Une fresque"}
-      ]
+        {
+          "text": "Un portrait"
+        },
+        {
+          "text": "Un paysage"
+        },
+        {
+          "text": "Une nature morte",
+          "correct": true
+        },
+        {
+          "text": "Une fresque"
+        }
+      ],
+      "explication": "La nature morte met en scène des objets immobiles (fruits, fleurs, vaisselle) ; l'anglais « still life » signifie « vie immobile »."
     },
     {
       "id": "ap36",
       "text": "Quel sculpteur français a conçu la statue de la Liberté ?",
       "seconds": 12,
       "choices": [
-        {"text": "Gustave Eiffel"},
-        {"text": "Frédéric Auguste Bartholdi", "correct": true},
-        {"text": "Auguste Rodin"}
-      ]
+        {
+          "text": "Gustave Eiffel"
+        },
+        {
+          "text": "Frédéric Auguste Bartholdi",
+          "correct": true
+        },
+        {
+          "text": "Auguste Rodin"
+        }
+      ],
+      "explication": "Bartholdi a conçu la statue, inaugurée en 1886 ; Gustave Eiffel en a réalisé la structure métallique interne."
     },
     {
       "id": "ap37",
       "text": "Lesquels de ces monuments se trouvent à Rome ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le Panthéon", "correct": true},
-        {"text": "Le Colisée", "correct": true},
-        {"text": "Le Parthénon"},
-        {"text": "Le Taj Mahal"},
-        {"text": "La fontaine de Trevi", "correct": true},
-        {"text": "La Sagrada Família"}
-      ]
+        {
+          "text": "Le Panthéon",
+          "correct": true
+        },
+        {
+          "text": "Le Colisée",
+          "correct": true
+        },
+        {
+          "text": "Le Parthénon"
+        },
+        {
+          "text": "Le Taj Mahal"
+        },
+        {
+          "text": "La fontaine de Trevi",
+          "correct": true
+        },
+        {
+          "text": "La Sagrada Família"
+        }
+      ],
+      "explication": "Le Panthéon, le Colisée et la fontaine de Trevi sont à Rome ; le Parthénon est à Athènes, le Taj Mahal à Agra, la Sagrada Família à Barcelone."
     },
     {
       "id": "ap38",
@@ -413,33 +789,63 @@
       "image": "/quiz/art-peinture/ap38.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "L'ordre toscan"},
-        {"text": "L'ordre dorique"},
-        {"text": "L'ordre ionique", "correct": true},
-        {"text": "L'ordre gothique"}
-      ]
+        {
+          "text": "L'ordre toscan"
+        },
+        {
+          "text": "L'ordre dorique"
+        },
+        {
+          "text": "L'ordre ionique",
+          "correct": true
+        },
+        {
+          "text": "L'ordre gothique"
+        }
+      ],
+      "explication": "Le chapiteau ionique se reconnaît à ses deux volutes ; le dorique est sobre et le corinthien orné de feuilles d'acanthe."
     },
     {
       "id": "ap39",
       "text": "Quel peintre a réalisé « La Naissance de Vénus » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Sandro Botticelli", "correct": true},
-        {"text": "Raphaël"},
-        {"text": "Titien"},
-        {"text": "Giotto"}
-      ]
+        {
+          "text": "Sandro Botticelli",
+          "correct": true
+        },
+        {
+          "text": "Raphaël"
+        },
+        {
+          "text": "Titien"
+        },
+        {
+          "text": "Giotto"
+        }
+      ],
+      "explication": "Botticelli a peint La Naissance de Vénus vers 1485 pour la famille Médicis ; elle est exposée aux Offices, à Florence."
     },
     {
       "id": "ap40",
       "text": "Que représente « La Cène » de Léonard de Vinci ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le Jugement dernier"},
-        {"text": "Le dernier repas du Christ", "correct": true},
-        {"text": "La Nativité"},
-        {"text": "Le baptême du Christ"}
-      ]
+        {
+          "text": "Le Jugement dernier"
+        },
+        {
+          "text": "Le dernier repas du Christ",
+          "correct": true
+        },
+        {
+          "text": "La Nativité"
+        },
+        {
+          "text": "Le baptême du Christ"
+        }
+      ],
+      "explication": "Léonard a peint La Cène vers 1495-1498 sur un mur du couvent Santa Maria delle Grazie, à Milan : le dernier repas du Christ avec ses apôtres."
     },
     {
       "id": "ap41",
@@ -447,45 +853,89 @@
       "image": "/quiz/art-peinture/ap41.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "La fresque"},
-        {"text": "La perspective", "correct": true},
-        {"text": "L'aplat"},
-        {"text": "Le collage"}
-      ]
+        {
+          "text": "La fresque"
+        },
+        {
+          "text": "La perspective",
+          "correct": true
+        },
+        {
+          "text": "L'aplat"
+        },
+        {
+          "text": "Le collage"
+        }
+      ],
+      "explication": "La perspective linéaire, formalisée à la Renaissance, fait converger les lignes vers un point de fuite pour suggérer la profondeur."
     },
     {
       "id": "ap42",
       "text": "Quel artiste a popularisé les boîtes de soupe Campbell's ?",
       "seconds": 12,
       "choices": [
-        {"text": "Andy Warhol", "correct": true},
-        {"text": "Jackson Pollock"},
-        {"text": "Roy Lichtenstein"}
-      ]
+        {
+          "text": "Andy Warhol",
+          "correct": true
+        },
+        {
+          "text": "Jackson Pollock"
+        },
+        {
+          "text": "Roy Lichtenstein"
+        }
+      ],
+      "explication": "Warhol a repris dès 1962 la boîte de soupe Campbell's en séries de toiles, devenues un emblème du pop art."
     },
     {
       "id": "ap43",
       "text": "Lesquels de ces peintres sont néerlandais ?",
       "seconds": 25,
       "choices": [
-        {"text": "Sandro Botticelli"},
-        {"text": "Claude Monet"},
-        {"text": "Rembrandt", "correct": true},
-        {"text": "Vincent van Gogh", "correct": true},
-        {"text": "Johannes Vermeer", "correct": true},
-        {"text": "Francisco de Goya"}
-      ]
+        {
+          "text": "Sandro Botticelli"
+        },
+        {
+          "text": "Claude Monet"
+        },
+        {
+          "text": "Rembrandt",
+          "correct": true
+        },
+        {
+          "text": "Vincent van Gogh",
+          "correct": true
+        },
+        {
+          "text": "Johannes Vermeer",
+          "correct": true
+        },
+        {
+          "text": "Francisco de Goya"
+        }
+      ],
+      "explication": "Rembrandt, Van Gogh et Vermeer sont néerlandais ; Botticelli est italien, Monet français et Goya espagnol."
     },
     {
       "id": "ap44",
       "text": "Dans quelle matière est sculptée la Vénus de Milo ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le bois"},
-        {"text": "L'argile"},
-        {"text": "Le bronze"},
-        {"text": "Le marbre", "correct": true}
-      ]
+        {
+          "text": "Le bois"
+        },
+        {
+          "text": "L'argile"
+        },
+        {
+          "text": "Le bronze"
+        },
+        {
+          "text": "Le marbre",
+          "correct": true
+        }
+      ],
+      "explication": "La Vénus de Milo, sculptée vers 130-100 av. J.-C., est taillée dans du marbre ; elle est conservée au Louvre."
     },
     {
       "id": "ap45",
@@ -493,65 +943,125 @@
       "image": "/quiz/art-peinture/ap45.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Le clair-obscur", "correct": true},
-        {"text": "Le dégradé"},
-        {"text": "Le pastel"},
-        {"text": "Le camaïeu"}
-      ]
+        {
+          "text": "Le clair-obscur",
+          "correct": true
+        },
+        {
+          "text": "Le dégradé"
+        },
+        {
+          "text": "Le pastel"
+        },
+        {
+          "text": "Le camaïeu"
+        }
+      ],
+      "explication": "Le clair-obscur oppose fortement lumière et ombre pour créer du relief et de la tension dramatique, comme chez Caravage ou Rembrandt."
     },
     {
       "id": "ap46",
       "text": "Quel peintre a réalisé « La Jeune Fille à la perle » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Johannes Vermeer", "correct": true},
-        {"text": "Pieter Bruegel"},
-        {"text": "Rembrandt"},
-        {"text": "Frans Hals"}
-      ]
+        {
+          "text": "Johannes Vermeer",
+          "correct": true
+        },
+        {
+          "text": "Pieter Bruegel"
+        },
+        {
+          "text": "Rembrandt"
+        },
+        {
+          "text": "Frans Hals"
+        }
+      ],
+      "explication": "Vermeer a peint vers 1665 ce portrait au turban bleu et à la perle, conservé au Mauritshuis de La Haye."
     },
     {
       "id": "ap47",
       "text": "Quel architecte a dessiné la pyramide de verre du Louvre ?",
       "seconds": 12,
       "choices": [
-        {"text": "Le Corbusier"},
-        {"text": "Frank Gehry"},
-        {"text": "Ieoh Ming Pei", "correct": true}
-      ]
+        {
+          "text": "Le Corbusier"
+        },
+        {
+          "text": "Frank Gehry"
+        },
+        {
+          "text": "Ieoh Ming Pei",
+          "correct": true
+        }
+      ],
+      "explication": "I. M. Pei a dessiné la pyramide inaugurée en 1989, qui sert d'entrée principale au musée du Louvre."
     },
     {
       "id": "ap49",
       "text": "Quel mouvement, né en 1905, doit son nom aux « fauves » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le cubisme"},
-        {"text": "Le baroque"},
-        {"text": "Le fauvisme", "correct": true},
-        {"text": "Le dadaïsme"}
-      ]
+        {
+          "text": "Le cubisme"
+        },
+        {
+          "text": "Le baroque"
+        },
+        {
+          "text": "Le fauvisme",
+          "correct": true
+        },
+        {
+          "text": "Le dadaïsme"
+        }
+      ],
+      "explication": "En 1905, au Salon d'automne, un critique a traité Matisse et ses amis de « fauves » à cause de leurs couleurs vives et crues."
     },
     {
       "id": "ap50",
       "text": "Lesquelles de ces techniques utilisent de la peinture ?",
       "seconds": 25,
       "choices": [
-        {"text": "La peinture à l'huile", "correct": true},
-        {"text": "La gouache", "correct": true},
-        {"text": "La mosaïque"},
-        {"text": "Le fusain"},
-        {"text": "La gravure"},
-        {"text": "L'aquarelle", "correct": true}
-      ]
+        {
+          "text": "La peinture à l'huile",
+          "correct": true
+        },
+        {
+          "text": "La gouache",
+          "correct": true
+        },
+        {
+          "text": "La mosaïque"
+        },
+        {
+          "text": "Le fusain"
+        },
+        {
+          "text": "La gravure"
+        },
+        {
+          "text": "L'aquarelle",
+          "correct": true
+        }
+      ],
+      "explication": "Huile, gouache et aquarelle sont des peintures ; la mosaïque est faite de tesselles, le fusain sert au dessin, la gravure donne des estampes."
     },
     {
       "id": "ap51",
       "text": "La statue de la Liberté a été offerte aux États-Unis par la France.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Inaugurée en 1886 à New York, la statue a été offerte par la France, en partie financée par souscription publique."
     },
     {
       "id": "ap52",
@@ -559,45 +1069,89 @@
       "image": "/quiz/art-peinture/ap52.jpg",
       "seconds": 17,
       "choices": [
-        {"text": "Un triptyque", "correct": true},
-        {"text": "Un quadriptyque"},
-        {"text": "Un diptyque"}
-      ]
+        {
+          "text": "Un triptyque",
+          "correct": true
+        },
+        {
+          "text": "Un quadriptyque"
+        },
+        {
+          "text": "Un diptyque"
+        }
+      ],
+      "explication": "Un triptyque compte trois panneaux (« tri- » = trois), souvent un central et deux volets latéraux qui peuvent se refermer."
     },
     {
       "id": "ap53",
       "text": "En quelle année la tour Eiffel a-t-elle été achevée ?",
       "seconds": 15,
       "choices": [
-        {"text": "1889", "correct": true},
-        {"text": "1789"},
-        {"text": "1900"},
-        {"text": "1925"}
-      ]
+        {
+          "text": "1889",
+          "correct": true
+        },
+        {
+          "text": "1789"
+        },
+        {
+          "text": "1900"
+        },
+        {
+          "text": "1925"
+        }
+      ],
+      "explication": "La tour Eiffel a été achevée en mars 1889 pour l'Exposition universelle, à l'occasion du centenaire de la Révolution."
     },
     {
       "id": "ap54",
       "text": "Quelle artiste mexicaine est célèbre pour ses autoportraits ?",
       "seconds": 15,
       "choices": [
-        {"text": "Frida Kahlo", "correct": true},
-        {"text": "Georgia O'Keeffe"},
-        {"text": "Mary Cassatt"},
-        {"text": "Camille Claudel"}
-      ]
+        {
+          "text": "Frida Kahlo",
+          "correct": true
+        },
+        {
+          "text": "Georgia O'Keeffe"
+        },
+        {
+          "text": "Mary Cassatt"
+        },
+        {
+          "text": "Camille Claudel"
+        }
+      ],
+      "explication": "Frida Kahlo a peint de nombreux autoportraits, plus d'un tiers de son œuvre, pour exprimer sa douleur et son identité."
     },
     {
       "id": "ap55",
       "text": "Lesquels de ces mouvements sont apparus au XXe siècle ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le pop art", "correct": true},
-        {"text": "Le surréalisme", "correct": true},
-        {"text": "La Renaissance"},
-        {"text": "Le cubisme", "correct": true},
-        {"text": "L'impressionnisme"},
-        {"text": "Le baroque"}
-      ]
+        {
+          "text": "Le pop art",
+          "correct": true
+        },
+        {
+          "text": "Le surréalisme",
+          "correct": true
+        },
+        {
+          "text": "La Renaissance"
+        },
+        {
+          "text": "Le cubisme",
+          "correct": true
+        },
+        {
+          "text": "L'impressionnisme"
+        },
+        {
+          "text": "Le baroque"
+        }
+      ],
+      "explication": "Cubisme (vers 1907), surréalisme (1924) et pop art (années 1950) sont du XXe siècle ; Renaissance, baroque et impressionnisme sont antérieurs."
     },
     {
       "id": "ap56",
@@ -605,32 +1159,60 @@
       "image": "/quiz/art-peinture/ap56.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "La gravure"},
-        {"text": "La fresque"},
-        {"text": "L'aquarelle"},
-        {"text": "La mosaïque", "correct": true}
-      ]
+        {
+          "text": "La gravure"
+        },
+        {
+          "text": "La fresque"
+        },
+        {
+          "text": "L'aquarelle"
+        },
+        {
+          "text": "La mosaïque",
+          "correct": true
+        }
+      ],
+      "explication": "La mosaïque assemble des tesselles de pierre, de verre ou de céramique ; les Romains et les Byzantins l'ont portée très haut."
     },
     {
       "id": "ap57",
       "text": "Quel musée d'Amsterdam abrite « La Ronde de nuit » de Rembrandt ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le musée Van Gogh"},
-        {"text": "Le Prado"},
-        {"text": "Le Louvre"},
-        {"text": "Le Rijksmuseum", "correct": true}
-      ]
+        {
+          "text": "Le musée Van Gogh"
+        },
+        {
+          "text": "Le Prado"
+        },
+        {
+          "text": "Le Louvre"
+        },
+        {
+          "text": "Le Rijksmuseum",
+          "correct": true
+        }
+      ],
+      "explication": "Le Rijksmuseum d'Amsterdam expose La Ronde de nuit (1642), immense toile de Rembrandt."
     },
     {
       "id": "ap58",
       "text": "Quel peintre a réalisé « La Liberté guidant le peuple » ?",
       "seconds": 12,
       "choices": [
-        {"text": "Eugène Delacroix", "correct": true},
-        {"text": "Jacques-Louis David"},
-        {"text": "Jean-Auguste Ingres"}
-      ]
+        {
+          "text": "Eugène Delacroix",
+          "correct": true
+        },
+        {
+          "text": "Jacques-Louis David"
+        },
+        {
+          "text": "Jean-Auguste Ingres"
+        }
+      ],
+      "explication": "Delacroix a peint ce tableau en 1830, inspiré par les Trois Glorieuses de juillet 1830 ; il est au Louvre."
     },
     {
       "id": "ap59",
@@ -638,46 +1220,92 @@
       "image": "/quiz/art-peinture/ap59.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Tapisserie"},
-        {"text": "Vitrail", "correct": true},
-        {"text": "Fresque"},
-        {"text": "Camée"}
-      ]
+        {
+          "text": "Tapisserie"
+        },
+        {
+          "text": "Vitrail",
+          "correct": true
+        },
+        {
+          "text": "Fresque"
+        },
+        {
+          "text": "Camée"
+        }
+      ],
+      "explication": "Le vitrail assemble des morceaux de verre colorés liés par des baguettes de plomb ; la lumière du jour les traverse."
     },
     {
       "id": "ap60",
       "text": "Quel architecte a conçu la Sagrada Família, à Barcelone ?",
       "seconds": 15,
       "choices": [
-        {"text": "Oscar Niemeyer"},
-        {"text": "Antoni Gaudí", "correct": true},
-        {"text": "Gustave Eiffel"},
-        {"text": "Le Corbusier"}
-      ]
+        {
+          "text": "Oscar Niemeyer"
+        },
+        {
+          "text": "Antoni Gaudí",
+          "correct": true
+        },
+        {
+          "text": "Gustave Eiffel"
+        },
+        {
+          "text": "Le Corbusier"
+        }
+      ],
+      "explication": "Gaudí a repris en 1883 le chantier de la Sagrada Família, toujours en construction aujourd'hui."
     },
     {
       "id": "ap61",
       "text": "Lesquels de ces monuments se trouvent en France ?",
       "seconds": 25,
       "choices": [
-        {"text": "Notre-Dame de Paris", "correct": true},
-        {"text": "Le Colisée"},
-        {"text": "Le Taj Mahal"},
-        {"text": "Big Ben"},
-        {"text": "L'Arc de triomphe", "correct": true},
-        {"text": "Le Mont-Saint-Michel", "correct": true}
-      ]
+        {
+          "text": "Notre-Dame de Paris",
+          "correct": true
+        },
+        {
+          "text": "Le Colisée"
+        },
+        {
+          "text": "Le Taj Mahal"
+        },
+        {
+          "text": "Big Ben"
+        },
+        {
+          "text": "L'Arc de triomphe",
+          "correct": true
+        },
+        {
+          "text": "Le Mont-Saint-Michel",
+          "correct": true
+        }
+      ],
+      "explication": "Notre-Dame, l'Arc de triomphe et le Mont-Saint-Michel sont français ; le Colisée est à Rome, le Taj Mahal en Inde, Big Ben à Londres."
     },
     {
       "id": "ap62",
       "text": "Dans quelle ville indienne se trouve le Taj Mahal ?",
       "seconds": 15,
       "choices": [
-        {"text": "Jaipur"},
-        {"text": "Bombay"},
-        {"text": "Agra", "correct": true},
-        {"text": "New Delhi"}
-      ]
+        {
+          "text": "Jaipur"
+        },
+        {
+          "text": "Bombay"
+        },
+        {
+          "text": "Agra",
+          "correct": true
+        },
+        {
+          "text": "New Delhi"
+        }
+      ],
+      "explication": "Le Taj Mahal, mausolée de marbre blanc bâti au XVIIe siècle par l'empereur Shah Jahan, se dresse à Agra."
     },
     {
       "id": "ap63",
@@ -685,458 +1313,2202 @@
       "image": "/quiz/art-peinture/ap63.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Un clocher"},
-        {"text": "Une flèche"},
-        {"text": "Un dôme", "correct": true},
-        {"text": "Un pilier"}
-      ]
+        {
+          "text": "Un clocher"
+        },
+        {
+          "text": "Une flèche"
+        },
+        {
+          "text": "Un dôme",
+          "correct": true
+        },
+        {
+          "text": "Un pilier"
+        }
+      ],
+      "explication": "Un dôme est une voûte hémisphérique qui couvre un édifice, comme celui des Invalides à Paris."
     },
     {
       "id": "ap64",
       "text": "Que sont les gargouilles des cathédrales gothiques ?",
       "seconds": 12,
       "choices": [
-        {"text": "Des clochers"},
-        {"text": "Des gouttières sculptées", "correct": true},
-        {"text": "Des vitraux"}
-      ]
+        {
+          "text": "Des clochers"
+        },
+        {
+          "text": "Des gouttières sculptées",
+          "correct": true
+        },
+        {
+          "text": "Des vitraux"
+        }
+      ],
+      "explication": "Les gargouilles évacuent l'eau de pluie loin des murs par leur bouche : ce sont des gouttières sculptées."
     },
     {
       "id": "ap65",
       "text": "Quel peintre a réalisé « Le Radeau de la Méduse » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Édouard Manet"},
-        {"text": "Gustave Courbet"},
-        {"text": "Eugène Delacroix"},
-        {"text": "Théodore Géricault", "correct": true}
-      ]
+        {
+          "text": "Édouard Manet"
+        },
+        {
+          "text": "Gustave Courbet"
+        },
+        {
+          "text": "Eugène Delacroix"
+        },
+        {
+          "text": "Théodore Géricault",
+          "correct": true
+        }
+      ],
+      "explication": "Géricault a peint Le Radeau de la Méduse en 1818-1819, d'après le naufrage de la frégate en 1816."
     },
     {
       "id": "ap66",
       "text": "Quel outil le sculpteur utilise-t-il pour tailler la pierre ?",
       "seconds": 20,
       "choices": [
-        {"text": "Un ciseau de sculpteur", "correct": true},
-        {"text": "Un pinceau"},
-        {"text": "Un rouleau"},
-        {"text": "Une palette"}
-      ]
+        {
+          "text": "Un ciseau de sculpteur",
+          "correct": true
+        },
+        {
+          "text": "Un pinceau"
+        },
+        {
+          "text": "Un rouleau"
+        },
+        {
+          "text": "Une palette"
+        }
+      ],
+      "explication": "Le sculpteur taille la pierre avec un ciseau frappé au maillet ; pinceau, rouleau et palette sont des outils de peintre."
     },
     {
       "id": "ap67",
       "text": "Lesquels de ces peintres sont surréalistes ?",
       "seconds": 25,
       "choices": [
-        {"text": "Georges Seurat"},
-        {"text": "Henri Matisse"},
-        {"text": "Claude Monet"},
-        {"text": "René Magritte", "correct": true},
-        {"text": "Max Ernst", "correct": true},
-        {"text": "Salvador Dalí", "correct": true}
-      ]
+        {
+          "text": "Georges Seurat"
+        },
+        {
+          "text": "Henri Matisse"
+        },
+        {
+          "text": "Claude Monet"
+        },
+        {
+          "text": "René Magritte",
+          "correct": true
+        },
+        {
+          "text": "Max Ernst",
+          "correct": true
+        },
+        {
+          "text": "Salvador Dalí",
+          "correct": true
+        }
+      ],
+      "explication": "Magritte, Max Ernst et Dalí sont surréalistes ; Seurat est pointilliste, Matisse fauve et Monet impressionniste."
     },
     {
       "id": "ap68",
       "text": "Quel peintre autrichien a peint « Le Baiser » aux ors étincelants ?",
       "seconds": 15,
       "choices": [
-        {"text": "Gustav Klimt", "correct": true},
-        {"text": "Marc Chagall"},
-        {"text": "Edvard Munch"},
-        {"text": "Egon Schiele"}
-      ]
+        {
+          "text": "Gustav Klimt",
+          "correct": true
+        },
+        {
+          "text": "Marc Chagall"
+        },
+        {
+          "text": "Edvard Munch"
+        },
+        {
+          "text": "Egon Schiele"
+        }
+      ],
+      "explication": "Klimt a peint Le Baiser vers 1907-1908 avec de la feuille d'or, pendant sa « période dorée »."
     },
     {
       "id": "ap69",
       "text": "Quel peintre a réalisé « Le Sacre de Napoléon » ?",
       "seconds": 12,
       "choices": [
-        {"text": "Jean-Auguste Ingres"},
-        {"text": "Jacques-Louis David", "correct": true},
-        {"text": "Eugène Delacroix"}
-      ]
+        {
+          "text": "Jean-Auguste Ingres"
+        },
+        {
+          "text": "Jacques-Louis David",
+          "correct": true
+        },
+        {
+          "text": "Eugène Delacroix"
+        }
+      ],
+      "explication": "David a peint Le Sacre de Napoléon en 1805-1807 : une toile de près de 10 mètres de large, exposée au Louvre."
     },
     {
       "id": "ap70",
       "text": "Lesquelles de ces paires de couleurs sont complémentaires ?",
       "seconds": 30,
       "choices": [
-        {"text": "Bleu et vert"},
-        {"text": "Jaune et violet", "correct": true},
-        {"text": "Jaune et orange"},
-        {"text": "Rouge et orange"},
-        {"text": "Bleu et orange", "correct": true},
-        {"text": "Rouge et vert", "correct": true}
-      ]
+        {
+          "text": "Bleu et vert"
+        },
+        {
+          "text": "Jaune et violet",
+          "correct": true
+        },
+        {
+          "text": "Jaune et orange"
+        },
+        {
+          "text": "Rouge et orange"
+        },
+        {
+          "text": "Bleu et orange",
+          "correct": true
+        },
+        {
+          "text": "Rouge et vert",
+          "correct": true
+        }
+      ],
+      "explication": "Les couleurs complémentaires sont opposées sur le cercle chromatique : jaune/violet, bleu/orange et rouge/vert."
     },
     {
       "id": "ap71",
       "text": "Quel peintre belge est célèbre pour « Ceci n'est pas une pipe » ?",
       "seconds": 20,
       "choices": [
-        {"text": "Paul Delvaux"},
-        {"text": "René Magritte", "correct": true},
-        {"text": "Joan Miró"},
-        {"text": "Yves Tanguy"},
-        {"text": "Salvador Dalí"},
-        {"text": "Max Ernst"}
-      ]
+        {
+          "text": "Paul Delvaux"
+        },
+        {
+          "text": "René Magritte",
+          "correct": true
+        },
+        {
+          "text": "Joan Miró"
+        },
+        {
+          "text": "Yves Tanguy"
+        },
+        {
+          "text": "Salvador Dalí"
+        },
+        {
+          "text": "Max Ernst"
+        }
+      ],
+      "explication": "Magritte, belge, a peint La Trahison des images en 1929, avec la légende « Ceci n'est pas une pipe »."
     },
     {
       "id": "ap72",
       "text": "Lesquels de ces matériaux servent aux sculpteurs ?",
       "seconds": 25,
       "choices": [
-        {"text": "La gouache"},
-        {"text": "L'aquarelle"},
-        {"text": "Le bois", "correct": true},
-        {"text": "Le bronze", "correct": true},
-        {"text": "Le marbre", "correct": true},
-        {"text": "Le fusain"}
-      ]
+        {
+          "text": "La gouache"
+        },
+        {
+          "text": "L'aquarelle"
+        },
+        {
+          "text": "Le bois",
+          "correct": true
+        },
+        {
+          "text": "Le bronze",
+          "correct": true
+        },
+        {
+          "text": "Le marbre",
+          "correct": true
+        },
+        {
+          "text": "Le fusain"
+        }
+      ],
+      "explication": "Le bois, le bronze et le marbre se taillent ou se coulent ; gouache et aquarelle sont des peintures, le fusain un outil de dessin."
     },
     {
       "id": "ap73",
       "text": "Quel peintre a réalisé « Le Bal du moulin de la Galette » ?",
       "seconds": 20,
       "choices": [
-        {"text": "Édouard Manet"},
-        {"text": "Camille Pissarro"},
-        {"text": "Edgar Degas"},
-        {"text": "Claude Monet"},
-        {"text": "Paul Cézanne"},
-        {"text": "Auguste Renoir", "correct": true}
-      ]
+        {
+          "text": "Édouard Manet"
+        },
+        {
+          "text": "Camille Pissarro"
+        },
+        {
+          "text": "Edgar Degas"
+        },
+        {
+          "text": "Claude Monet"
+        },
+        {
+          "text": "Paul Cézanne"
+        },
+        {
+          "text": "Auguste Renoir",
+          "correct": true
+        }
+      ],
+      "explication": "Renoir a peint Bal du moulin de la Galette en 1876, scène de fête à Montmartre aujourd'hui au musée d'Orsay."
     },
     {
       "id": "ap74",
       "text": "Dans la roue traditionnelle du peintre, quelles sont les couleurs primaires ?",
       "seconds": 30,
       "choices": [
-        {"text": "Bleu", "correct": true},
-        {"text": "Violet"},
-        {"text": "Rouge", "correct": true},
-        {"text": "Orange"},
-        {"text": "Vert"},
-        {"text": "Jaune", "correct": true}
-      ]
+        {
+          "text": "Bleu",
+          "correct": true
+        },
+        {
+          "text": "Violet"
+        },
+        {
+          "text": "Rouge",
+          "correct": true
+        },
+        {
+          "text": "Orange"
+        },
+        {
+          "text": "Vert"
+        },
+        {
+          "text": "Jaune",
+          "correct": true
+        }
+      ],
+      "explication": "Dans la tradition des peintres, les primaires sont le rouge, le jaune et le bleu ; les autres couleurs s'en déduisent par mélange."
     },
     {
       "id": "ap75",
       "text": "Quel peintre baroque a réalisé « Les Ménines » ?",
       "seconds": 20,
       "choices": [
-        {"text": "José de Ribera"},
-        {"text": "Le Greco"},
-        {"text": "Francisco de Goya"},
-        {"text": "Bartolomé Murillo"},
-        {"text": "Diego Vélasquez", "correct": true},
-        {"text": "Francisco de Zurbarán"}
-      ]
+        {
+          "text": "José de Ribera"
+        },
+        {
+          "text": "Le Greco"
+        },
+        {
+          "text": "Francisco de Goya"
+        },
+        {
+          "text": "Bartolomé Murillo"
+        },
+        {
+          "text": "Diego Vélasquez",
+          "correct": true
+        },
+        {
+          "text": "Francisco de Zurbarán"
+        }
+      ],
+      "explication": "Vélasquez a peint Les Ménines en 1656 pour la cour de Philippe IV d'Espagne ; l'œuvre est au Prado."
     },
     {
       "id": "ap76",
       "text": "Johannes Vermeer est un peintre italien.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Vermeer est né à Delft, aux Pays-Bas, en 1632 ; il est l'un des maîtres de l'âge d'or néerlandais."
     },
     {
       "id": "ap77",
       "text": "Rembrandt est un peintre français.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Rembrandt est né à Leyde, aux Pays-Bas, en 1606 ; il est néerlandais, pas français."
     },
     {
       "id": "ap78",
       "text": "Michel-Ange a sculpté le « David » de Florence.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Michel-Ange a sculpté le David entre 1501 et 1504 dans un seul bloc de marbre ; il est à la galerie de l'Académie de Florence."
     },
     {
       "id": "ap79",
       "text": "Andy Warhol est une figure majeure du pop art.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Avec ses sérigraphies de Marilyn et de boîtes de soupe, Warhol est la figure centrale du pop art américain."
     },
     {
       "id": "ap80",
       "text": "Le Colisée se trouve à Athènes.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Le Colisée est à Rome ; Athènes abrite l'Acropole et le Parthénon."
     },
     {
       "id": "ap81",
       "text": "Qui a peint « Le Déjeuner sur l'herbe » (1863) ?",
       "seconds": 15,
       "choices": [
-        {"text": "Édouard Manet", "correct": true},
-        {"text": "Claude Monet"},
-        {"text": "Gustave Courbet"},
-        {"text": "Edgar Degas"}
-      ]
+        {
+          "text": "Édouard Manet",
+          "correct": true
+        },
+        {
+          "text": "Claude Monet"
+        },
+        {
+          "text": "Gustave Courbet"
+        },
+        {
+          "text": "Edgar Degas"
+        }
+      ],
+      "explication": "Refusé au Salon officiel de 1863, Le Déjeuner sur l'herbe de Manet a été montré au Salon des refusés et a fait scandale."
     },
     {
       "id": "ap82",
       "text": "Quel peintre est célèbre pour ses danseuses de l'Opéra ?",
       "seconds": 15,
       "choices": [
-        {"text": "Auguste Renoir"},
-        {"text": "Paul Cézanne"},
-        {"text": "Camille Pissarro"},
-        {"text": "Edgar Degas", "correct": true}
-      ]
+        {
+          "text": "Auguste Renoir"
+        },
+        {
+          "text": "Paul Cézanne"
+        },
+        {
+          "text": "Camille Pissarro"
+        },
+        {
+          "text": "Edgar Degas",
+          "correct": true
+        }
+      ],
+      "explication": "Degas a peint et sculpté de nombreuses danseuses, comme la Petite danseuse de quatorze ans, vues dans les coulisses de l'Opéra."
     },
     {
       "id": "ap83",
       "text": "Qui a peint « Le Jardin des délices » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Pieter Bruegel"},
-        {"text": "Jan van Eyck"},
-        {"text": "Jérôme Bosch", "correct": true},
-        {"text": "Albrecht Dürer"}
-      ]
+        {
+          "text": "Pieter Bruegel"
+        },
+        {
+          "text": "Jan van Eyck"
+        },
+        {
+          "text": "Jérôme Bosch",
+          "correct": true
+        },
+        {
+          "text": "Albrecht Dürer"
+        }
+      ],
+      "explication": "Jérôme Bosch a peint ce triptyque fantastique vers 1500 ; il est conservé au musée du Prado, à Madrid."
     },
     {
       "id": "ap84",
       "text": "Quel peintre a souvent représenté la montagne Sainte-Victoire ?",
       "seconds": 15,
       "choices": [
-        {"text": "Paul Gauguin"},
-        {"text": "Paul Cézanne", "correct": true},
-        {"text": "Georges Seurat"},
-        {"text": "Henri Matisse"}
-      ]
+        {
+          "text": "Paul Gauguin"
+        },
+        {
+          "text": "Paul Cézanne",
+          "correct": true
+        },
+        {
+          "text": "Georges Seurat"
+        },
+        {
+          "text": "Henri Matisse"
+        }
+      ],
+      "explication": "Cézanne a peint à de nombreuses reprises la Sainte-Victoire, montagne proche d'Aix-en-Provence, en simplifiant ses volumes."
     },
     {
       "id": "ap85",
       "text": "Quel peintre est parti vivre à Tahiti ?",
       "seconds": 15,
       "choices": [
-        {"text": "Paul Gauguin", "correct": true},
-        {"text": "Paul Cézanne"},
-        {"text": "Édouard Manet"},
-        {"text": "Henri Rousseau"}
-      ]
+        {
+          "text": "Paul Gauguin",
+          "correct": true
+        },
+        {
+          "text": "Paul Cézanne"
+        },
+        {
+          "text": "Édouard Manet"
+        },
+        {
+          "text": "Henri Rousseau"
+        }
+      ],
+      "explication": "Gauguin s'installe à Tahiti en 1891, puis aux îles Marquises, où il meurt en 1903."
     },
     {
       "id": "ap86",
       "text": "Qui a peint « Un dimanche après-midi à l'île de la Grande Jatte » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Paul Signac"},
-        {"text": "Claude Monet"},
-        {"text": "Camille Pissarro"},
-        {"text": "Georges Seurat", "correct": true}
-      ]
+        {
+          "text": "Paul Signac"
+        },
+        {
+          "text": "Claude Monet"
+        },
+        {
+          "text": "Camille Pissarro"
+        },
+        {
+          "text": "Georges Seurat",
+          "correct": true
+        }
+      ],
+      "explication": "Seurat a peint ce chef-d'œuvre du pointillisme entre 1884 et 1886, sur une île de la Seine."
     },
     {
       "id": "ap87",
       "text": "Quel artiste est célèbre pour ses affiches du Moulin Rouge ?",
       "seconds": 15,
       "choices": [
-        {"text": "Alphonse Mucha"},
-        {"text": "Jules Chéret"},
-        {"text": "Henri de Toulouse-Lautrec", "correct": true},
-        {"text": "Édouard Vuillard"}
-      ]
+        {
+          "text": "Alphonse Mucha"
+        },
+        {
+          "text": "Jules Chéret"
+        },
+        {
+          "text": "Henri de Toulouse-Lautrec",
+          "correct": true
+        },
+        {
+          "text": "Édouard Vuillard"
+        }
+      ],
+      "explication": "Toulouse-Lautrec a signé en 1891 l'affiche « La Goulue » pour le Moulin Rouge, qui l'a rendu célèbre."
     },
     {
       "id": "ap88",
       "text": "Quel peintre russe est un pionnier de l'art abstrait ?",
       "seconds": 15,
       "choices": [
-        {"text": "Kazimir Malevitch"},
-        {"text": "Vassily Kandinsky", "correct": true},
-        {"text": "Marc Chagall"},
-        {"text": "Ilya Répine"}
-      ]
+        {
+          "text": "Kazimir Malevitch"
+        },
+        {
+          "text": "Vassily Kandinsky",
+          "correct": true
+        },
+        {
+          "text": "Marc Chagall"
+        },
+        {
+          "text": "Ilya Répine"
+        }
+      ],
+      "explication": "Kandinsky a réalisé vers 1910 l'une des toutes premières œuvres abstraites et a théorisé l'abstraction dans ses écrits."
     },
     {
       "id": "ap89",
       "text": "Quel architecte a conçu le musée Guggenheim de Bilbao ?",
       "seconds": 15,
       "choices": [
-        {"text": "Frank Gehry", "correct": true},
-        {"text": "Norman Foster"},
-        {"text": "Renzo Piano"},
-        {"text": "Zaha Hadid"}
-      ]
+        {
+          "text": "Frank Gehry",
+          "correct": true
+        },
+        {
+          "text": "Norman Foster"
+        },
+        {
+          "text": "Renzo Piano"
+        },
+        {
+          "text": "Zaha Hadid"
+        }
+      ],
+      "explication": "Frank Gehry a conçu ce musée inauguré en 1997, aux courbes recouvertes de titane."
     },
     {
       "id": "ap90",
       "text": "Dans quelle ville se trouve le musée du Prado ?",
       "seconds": 15,
       "choices": [
-        {"text": "Barcelone"},
-        {"text": "Séville"},
-        {"text": "Lisbonne"},
-        {"text": "Madrid", "correct": true}
-      ]
+        {
+          "text": "Barcelone"
+        },
+        {
+          "text": "Séville"
+        },
+        {
+          "text": "Lisbonne"
+        },
+        {
+          "text": "Madrid",
+          "correct": true
+        }
+      ],
+      "explication": "Le Prado, ouvert en 1819, se trouve à Madrid ; il abrite notamment Vélasquez, Goya et Bosch."
     },
     {
       "id": "ap91",
       "text": "Comment appelle-t-on la peinture réalisée sur un enduit mural frais ?",
       "seconds": 15,
       "choices": [
-        {"text": "La gouache"},
-        {"text": "Le pastel"},
-        {"text": "La fresque", "correct": true},
-        {"text": "Le fusain"}
-      ]
+        {
+          "text": "La gouache"
+        },
+        {
+          "text": "Le pastel"
+        },
+        {
+          "text": "La fresque",
+          "correct": true
+        },
+        {
+          "text": "Le fusain"
+        }
+      ],
+      "explication": "La fresque se peint sur un enduit de chaux encore frais : les pigments se fixent en séchant."
     },
     {
       "id": "ap92",
       "text": "Quel peintre américain est célèbre pour ses « drippings » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Mark Rothko"},
-        {"text": "Jackson Pollock", "correct": true},
-        {"text": "Willem de Kooning"},
-        {"text": "Edward Hopper"}
-      ]
+        {
+          "text": "Mark Rothko"
+        },
+        {
+          "text": "Jackson Pollock",
+          "correct": true
+        },
+        {
+          "text": "Willem de Kooning"
+        },
+        {
+          "text": "Edward Hopper"
+        }
+      ],
+      "explication": "Pollock laisse couler et goutter la peinture sur des toiles posées au sol : c'est la technique du dripping."
     },
     {
       "id": "ap93",
       "text": "Quel artiste a exposé un urinoir intitulé « Fontaine » en 1917 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Marcel Duchamp", "correct": true},
-        {"text": "Man Ray"},
-        {"text": "Max Ernst"},
-        {"text": "Jean Arp"}
-      ]
+        {
+          "text": "Marcel Duchamp",
+          "correct": true
+        },
+        {
+          "text": "Man Ray"
+        },
+        {
+          "text": "Max Ernst"
+        },
+        {
+          "text": "Jean Arp"
+        }
+      ],
+      "explication": "Duchamp a présenté « Fontaine », un urinoir en porcelaine signé « R. Mutt » : un ready-made qui a bousculé la notion d'œuvre d'art."
     },
     {
       "id": "ap94",
       "text": "Quel peintre a traversé une « période bleue » au début du XXe siècle ?",
       "seconds": 15,
       "choices": [
-        {"text": "Henri Matisse"},
-        {"text": "Amedeo Modigliani"},
-        {"text": "Marc Chagall"},
-        {"text": "Pablo Picasso", "correct": true}
-      ]
+        {
+          "text": "Henri Matisse"
+        },
+        {
+          "text": "Amedeo Modigliani"
+        },
+        {
+          "text": "Marc Chagall"
+        },
+        {
+          "text": "Pablo Picasso",
+          "correct": true
+        }
+      ],
+      "explication": "Après la mort de son ami Casagemas, Picasso peint presque uniquement en bleu entre 1901 et 1904."
     },
     {
       "id": "ap95",
       "text": "Lesquels sont des peintres de la Renaissance italienne ?",
       "seconds": 25,
       "choices": [
-        {"text": "Sandro Botticelli", "correct": true},
-        {"text": "Claude Monet"},
-        {"text": "Francisco de Goya"},
-        {"text": "Titien", "correct": true},
-        {"text": "Salvador Dalí"},
-        {"text": "Raphaël", "correct": true}
-      ]
+        {
+          "text": "Sandro Botticelli",
+          "correct": true
+        },
+        {
+          "text": "Claude Monet"
+        },
+        {
+          "text": "Francisco de Goya"
+        },
+        {
+          "text": "Titien",
+          "correct": true
+        },
+        {
+          "text": "Salvador Dalí"
+        },
+        {
+          "text": "Raphaël",
+          "correct": true
+        }
+      ],
+      "explication": "Botticelli, Titien et Raphaël sont italiens, XVe-XVIe siècles ; Monet est impressionniste, Goya espagnol, Dalí surréaliste."
     },
     {
       "id": "ap96",
       "text": "Lesquels sont des peintres post-impressionnistes ?",
       "seconds": 25,
       "choices": [
-        {"text": "Salvador Dalí"},
-        {"text": "Georges Seurat", "correct": true},
-        {"text": "Gustave Courbet"},
-        {"text": "Paul Cézanne", "correct": true},
-        {"text": "Paul Gauguin", "correct": true},
-        {"text": "Andy Warhol"}
-      ]
+        {
+          "text": "Salvador Dalí"
+        },
+        {
+          "text": "Georges Seurat",
+          "correct": true
+        },
+        {
+          "text": "Gustave Courbet"
+        },
+        {
+          "text": "Paul Cézanne",
+          "correct": true
+        },
+        {
+          "text": "Paul Gauguin",
+          "correct": true
+        },
+        {
+          "text": "Andy Warhol"
+        }
+      ],
+      "explication": "Seurat, Cézanne et Gauguin prolongent ou dépassent l'impressionnisme ; Courbet est réaliste, Dalí surréaliste, Warhol pop art."
     },
     {
       "id": "ap97",
       "text": "Lesquels sont des artistes du pop art ?",
       "seconds": 25,
       "choices": [
-        {"text": "Auguste Rodin"},
-        {"text": "Claude Monet"},
-        {"text": "Andy Warhol", "correct": true},
-        {"text": "Roy Lichtenstein", "correct": true},
-        {"text": "Claes Oldenburg", "correct": true},
-        {"text": "Sandro Botticelli"}
-      ]
+        {
+          "text": "Auguste Rodin"
+        },
+        {
+          "text": "Claude Monet"
+        },
+        {
+          "text": "Andy Warhol",
+          "correct": true
+        },
+        {
+          "text": "Roy Lichtenstein",
+          "correct": true
+        },
+        {
+          "text": "Claes Oldenburg",
+          "correct": true
+        },
+        {
+          "text": "Sandro Botticelli"
+        }
+      ],
+      "explication": "Warhol, Lichtenstein et Oldenburg sont des figures du pop art ; Rodin, Monet et Botticelli en sont très éloignés dans le temps."
     },
     {
       "id": "ap98",
       "text": "Lesquels sont des musées ?",
       "seconds": 25,
       "choices": [
-        {"text": "Les Offices", "correct": true},
-        {"text": "L'Alhambra"},
-        {"text": "Le Prado", "correct": true},
-        {"text": "Le Colisée"},
-        {"text": "L'Ermitage", "correct": true},
-        {"text": "Le Panthéon"}
-      ]
+        {
+          "text": "Les Offices",
+          "correct": true
+        },
+        {
+          "text": "L'Alhambra"
+        },
+        {
+          "text": "Le Prado",
+          "correct": true
+        },
+        {
+          "text": "Le Colisée"
+        },
+        {
+          "text": "L'Ermitage",
+          "correct": true
+        },
+        {
+          "text": "Le Panthéon"
+        }
+      ],
+      "explication": "Les Offices (Florence), le Prado (Madrid) et l'Ermitage (Saint-Pétersbourg) sont des musées ; l'Alhambra est un palais, le Colisée un amphithéâtre."
     },
     {
       "id": "ap99",
       "text": "Lesquels sont des peintres français ?",
       "seconds": 25,
       "choices": [
-        {"text": "Eugène Delacroix", "correct": true},
-        {"text": "Gustave Courbet", "correct": true},
-        {"text": "Ingres", "correct": true},
-        {"text": "Rubens"},
-        {"text": "Francisco de Goya"},
-        {"text": "Johannes Vermeer"}
-      ]
+        {
+          "text": "Eugène Delacroix",
+          "correct": true
+        },
+        {
+          "text": "Gustave Courbet",
+          "correct": true
+        },
+        {
+          "text": "Ingres",
+          "correct": true
+        },
+        {
+          "text": "Rubens"
+        },
+        {
+          "text": "Francisco de Goya"
+        },
+        {
+          "text": "Johannes Vermeer"
+        }
+      ],
+      "explication": "Delacroix, Courbet et Ingres sont français ; Rubens est flamand, Goya espagnol et Vermeer néerlandais."
     },
     {
       "id": "ap100",
       "text": "Lesquelles sont des œuvres de Picasso ?",
       "seconds": 25,
       "choices": [
-        {"text": "Les Demoiselles d'Avignon", "correct": true},
-        {"text": "Le Baiser"},
-        {"text": "La Nuit étoilée"},
-        {"text": "Le Rêve", "correct": true},
-        {"text": "Le Cri"},
-        {"text": "Guernica", "correct": true}
-      ]
+        {
+          "text": "Les Demoiselles d'Avignon",
+          "correct": true
+        },
+        {
+          "text": "Le Baiser"
+        },
+        {
+          "text": "La Nuit étoilée"
+        },
+        {
+          "text": "Le Rêve",
+          "correct": true
+        },
+        {
+          "text": "Le Cri"
+        },
+        {
+          "text": "Guernica",
+          "correct": true
+        }
+      ],
+      "explication": "Les Demoiselles d'Avignon (1907), Le Rêve (1932) et Guernica (1937) sont de Picasso."
     },
     {
       "id": "ap101",
       "text": "Lesquels sont des architectes ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le Corbusier", "correct": true},
-        {"text": "Antoni Gaudí", "correct": true},
-        {"text": "Auguste Rodin"},
-        {"text": "Frank Gehry", "correct": true},
-        {"text": "Claude Monet"},
-        {"text": "Salvador Dalí"}
-      ]
+        {
+          "text": "Le Corbusier",
+          "correct": true
+        },
+        {
+          "text": "Antoni Gaudí",
+          "correct": true
+        },
+        {
+          "text": "Auguste Rodin"
+        },
+        {
+          "text": "Frank Gehry",
+          "correct": true
+        },
+        {
+          "text": "Claude Monet"
+        },
+        {
+          "text": "Salvador Dalí"
+        }
+      ],
+      "explication": "Le Corbusier, Gaudí et Gehry sont architectes ; Rodin est sculpteur, Monet et Dalí sont peintres."
     },
     {
       "id": "ap102",
       "text": "Lesquels sont des outils de sculpteur ?",
       "seconds": 25,
       "choices": [
-        {"text": "La palette"},
-        {"text": "Le chevalet"},
-        {"text": "Le pinceau"},
-        {"text": "Le maillet", "correct": true},
-        {"text": "Le ciseau", "correct": true},
-        {"text": "La gouge", "correct": true}
-      ]
+        {
+          "text": "La palette"
+        },
+        {
+          "text": "Le chevalet"
+        },
+        {
+          "text": "Le pinceau"
+        },
+        {
+          "text": "Le maillet",
+          "correct": true
+        },
+        {
+          "text": "Le ciseau",
+          "correct": true
+        },
+        {
+          "text": "La gouge",
+          "correct": true
+        }
+      ],
+      "explication": "Maillet, ciseau et gouge servent à tailler le bois ou la pierre ; palette, chevalet et pinceau sont des outils de peintre."
+    },
+    {
+      "id": "ap103",
+      "text": "Le Louvre est le musée d'art le plus visité du monde.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Il accueille 8 à 9 millions de visiteurs par an, devant le Vatican et le British Museum."
+    },
+    {
+      "id": "ap104",
+      "text": "Michel-Ange a peint la Joconde.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "C'est Léonard de Vinci qui l'a peinte ; Michel-Ange est connu pour la Sixtine, le David et la Pietà."
+    },
+    {
+      "id": "ap105",
+      "text": "Claude Monet est mort à Giverny.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Il y a vécu de 1883 à sa mort en 1926 et y a créé son célèbre jardin d'eau."
+    },
+    {
+      "id": "ap106",
+      "text": "Le bleu est une couleur chaude.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Le bleu est une couleur froide ; le rouge, l'orange et le jaune sont des couleurs chaudes."
+    },
+    {
+      "id": "ap107",
+      "text": "Van Gogh s'est coupé une partie de l'oreille.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "En décembre 1888 à Arles, après une dispute avec Gauguin, il s'est mutilé l'oreille, puis s'est peint l'oreille bandée."
+    },
+    {
+      "id": "ap108",
+      "text": "La Pietà de Michel-Ange est conservée au Vatican.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Sculptée vers 1498-1499, elle se trouve dans la basilique Saint-Pierre."
+    },
+    {
+      "id": "ap109",
+      "text": "Rubens est un peintre flamand.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Installé à Anvers, Rubens domine la peinture baroque flamande du XVIIe siècle."
+    },
+    {
+      "id": "ap110",
+      "text": "Le fusain est fabriqué à partir de bois carbonisé.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "On brûle des baguettes de saule ou de fusain sans air : il reste un charbon tendre qui laisse un trait noir."
+    },
+    {
+      "id": "ap111",
+      "text": "Le Cri de Munch existe en plusieurs versions.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Munch en a réalisé plusieurs versions, en peinture, au pastel et en lithographie, entre 1893 et 1910 environ."
+    },
+    {
+      "id": "ap112",
+      "text": "Le pop art est né au XIXe siècle.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Il apparaît dans les années 1950 en Grande-Bretagne, puis aux États-Unis avec Warhol et Lichtenstein."
+    },
+    {
+      "id": "ap113",
+      "text": "La Vénus de Milo a ses deux bras.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "La statue est privée de ses bras ; elle a été découverte en 1820 sur l'île de Milos, déjà mutilée."
+    },
+    {
+      "id": "ap114",
+      "text": "L'aquarelle se dilue à l'huile.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "L'aquarelle se dilue à l'eau, d'où son nom ; c'est la peinture à l'huile qui utilise un solvant gras."
+    },
+    {
+      "id": "ap115",
+      "text": "Léonard de Vinci était aussi ingénieur et inventeur.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Ses carnets contiennent des plans de machines volantes, de ponts et d'armes, bien avant leur réalisation."
+    },
+    {
+      "id": "ap116",
+      "text": "La Renaissance est née en Italie.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Elle naît à Florence au XVe siècle, portée par des mécènes comme les Médicis."
+    },
+    {
+      "id": "ap117",
+      "text": "Qui a peint « L'École d'Athènes » au Vatican ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Botticelli"
+        },
+        {
+          "text": "Raphaël",
+          "correct": true
+        },
+        {
+          "text": "Titien"
+        },
+        {
+          "text": "Giotto"
+        }
+      ],
+      "explication": "Raphaël l'a peinte vers 1509-1511 pour le pape Jules II ; elle réunit Platon, Aristote et d'autres philosophes."
+    },
+    {
+      "id": "ap118",
+      "text": "Qui a peint « Les Époux Arnolfini » (1434) ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Pieter Bruegel"
+        },
+        {
+          "text": "Jan van Eyck",
+          "correct": true
+        },
+        {
+          "text": "Hans Memling"
+        }
+      ],
+      "explication": "Van Eyck y place un miroir convexe reflétant la scène ; le tableau est à la National Gallery de Londres."
+    },
+    {
+      "id": "ap119",
+      "text": "Quel peintre a fait scandale avec « Olympia » en 1865 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Édouard Manet",
+          "correct": true
+        },
+        {
+          "text": "Gustave Courbet"
+        },
+        {
+          "text": "Edgar Degas"
+        }
+      ],
+      "explication": "Manet y montre une femme nue qui regarde le spectateur sans idéalisation, ce qui choque le Salon de 1865."
+    },
+    {
+      "id": "ap120",
+      "text": "Qui a peint « Les Joueurs de cartes » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Auguste Renoir"
+        },
+        {
+          "text": "Camille Pissarro"
+        },
+        {
+          "text": "Georges Seurat"
+        },
+        {
+          "text": "Edgar Degas"
+        },
+        {
+          "text": "Paul Gauguin"
+        },
+        {
+          "text": "Paul Cézanne",
+          "correct": true
+        }
+      ],
+      "explication": "Cézanne en a réalisé cinq versions dans les années 1890 ; l'une d'elles est au musée d'Orsay."
+    },
+    {
+      "id": "ap121",
+      "text": "Quel peintre fauve a réalisé « La Danse » (1910) ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Raoul Dufy"
+        },
+        {
+          "text": "Maurice de Vlaminck"
+        },
+        {
+          "text": "Henri Matisse",
+          "correct": true
+        },
+        {
+          "text": "André Derain"
+        }
+      ],
+      "explication": "Matisse a peint cette ronde de figures rouges sur fond bleu et vert pour le collectionneur russe Chtchoukine."
+    },
+    {
+      "id": "ap122",
+      "text": "Quel peintre américain a réalisé « American Gothic » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Norman Rockwell"
+        },
+        {
+          "text": "Grant Wood",
+          "correct": true
+        },
+        {
+          "text": "Edward Hopper"
+        },
+        {
+          "text": "Andrew Wyeth"
+        }
+      ],
+      "explication": "Grant Wood l'a peint en 1930 : un fermier et une femme devant une maison de style néogothique de l'Iowa."
+    },
+    {
+      "id": "ap123",
+      "text": "Qui a peint « Les Glaneuses » (1857) ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Camille Corot"
+        },
+        {
+          "text": "Jean-François Millet",
+          "correct": true
+        },
+        {
+          "text": "Gustave Courbet"
+        }
+      ],
+      "explication": "Millet y montre trois paysannes ramassant les épis après la moisson ; l'œuvre est au musée d'Orsay."
+    },
+    {
+      "id": "ap124",
+      "text": "Qui a peint « Les Chasseurs dans la neige » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Rembrandt"
+        },
+        {
+          "text": "Frans Hals"
+        },
+        {
+          "text": "Pieter Bruegel l'Ancien",
+          "correct": true
+        },
+        {
+          "text": "Johannes Vermeer"
+        },
+        {
+          "text": "Albrecht Dürer"
+        },
+        {
+          "text": "Jérôme Bosch"
+        }
+      ],
+      "explication": "Bruegel l'Ancien l'a peint en 1565 dans sa série des mois ; le tableau est conservé à Vienne."
+    },
+    {
+      "id": "ap125",
+      "text": "Quel peintre a réalisé « La Vocation de saint Matthieu » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le Caravage",
+          "correct": true
+        },
+        {
+          "text": "Raphaël"
+        },
+        {
+          "text": "Titien"
+        },
+        {
+          "text": "Giotto"
+        }
+      ],
+      "explication": "Le Caravage l'a peint vers 1600 à Rome : un rayon de lumière frappe Matthieu, exemple typique de clair-obscur."
+    },
+    {
+      "id": "ap126",
+      "text": "Qui a sculpté « L'Extase de sainte Thérèse » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Michel-Ange"
+        },
+        {
+          "text": "Le Bernin",
+          "correct": true
+        },
+        {
+          "text": "Donatello"
+        }
+      ],
+      "explication": "Le Bernin l'a réalisée vers 1647-1652 pour une chapelle de Rome : un chef-d'œuvre de la sculpture baroque."
+    },
+    {
+      "id": "ap127",
+      "text": "Quelle couleur Pierre Soulages a-t-il rendue célèbre ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le jaune"
+        },
+        {
+          "text": "Le rouge"
+        },
+        {
+          "text": "Le vert"
+        },
+        {
+          "text": "Le blanc"
+        },
+        {
+          "text": "Le noir",
+          "correct": true
+        },
+        {
+          "text": "Le bleu"
+        }
+      ],
+      "explication": "Soulages parlait d'« outrenoir » : il travaille le noir pour la lumière que ses surfaces striées reflètent."
+    },
+    {
+      "id": "ap128",
+      "text": "Quel peintre est connu pour ses grands rectangles de couleur flottants ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Mark Rothko",
+          "correct": true
+        },
+        {
+          "text": "Jackson Pollock"
+        },
+        {
+          "text": "Willem de Kooning"
+        },
+        {
+          "text": "Edward Hopper"
+        }
+      ],
+      "explication": "Rothko superpose dans des toiles monumentales des champs de couleur aux bords flous, pour provoquer l'émotion."
+    },
+    {
+      "id": "ap129",
+      "text": "Quel sculpteur américain est célèbre pour ses mobiles ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Constantin Brancusi"
+        },
+        {
+          "text": "Alexander Calder",
+          "correct": true
+        },
+        {
+          "text": "Henry Moore"
+        }
+      ],
+      "explication": "Calder invente dès 1931 des sculptures suspendues, mises en mouvement par l'air : les mobiles."
+    },
+    {
+      "id": "ap130",
+      "text": "Quelle artiste a créé l'araignée géante « Maman » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Louise Bourgeois",
+          "correct": true
+        },
+        {
+          "text": "Camille Claudel"
+        },
+        {
+          "text": "Niki de Saint Phalle"
+        },
+        {
+          "text": "Yayoi Kusama"
+        }
+      ],
+      "explication": "Louise Bourgeois a réalisé en 1999 cette araignée de bronze et d'acier haute de plus de 9 mètres."
+    },
+    {
+      "id": "ap131",
+      "text": "Qui a emballé le Pont-Neuf à Paris en 1985 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Yves Klein"
+        },
+        {
+          "text": "Jean Tinguely"
+        },
+        {
+          "text": "Christo et Jeanne-Claude",
+          "correct": true
+        },
+        {
+          "text": "Daniel Buren"
+        }
+      ],
+      "explication": "Le couple l'a recouvert de tissu doré pendant deux semaines, comme d'autres monuments emballés ensuite."
+    },
+    {
+      "id": "ap132",
+      "text": "Qui a écrit le Manifeste du surréalisme en 1924 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Paul Éluard"
+        },
+        {
+          "text": "Louis Aragon"
+        },
+        {
+          "text": "André Breton",
+          "correct": true
+        },
+        {
+          "text": "Tristan Tzara"
+        }
+      ],
+      "explication": "Breton y définit le surréalisme comme un automatisme psychique pur ; Ernst, Magritte et Dalí rejoindront le mouvement."
+    },
+    {
+      "id": "ap133",
+      "text": "Dans quelle ville est né le mouvement Dada en 1916 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Paris"
+        },
+        {
+          "text": "Zurich",
+          "correct": true
+        },
+        {
+          "text": "Berlin"
+        },
+        {
+          "text": "New York"
+        }
+      ],
+      "explication": "Le Cabaret Voltaire de Zurich, ouvert par Hugo Ball, en est le berceau, en pleine Première Guerre mondiale."
+    },
+    {
+      "id": "ap134",
+      "text": "Quel mouvement a pour chef de file Gustave Courbet ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le fauvisme"
+        },
+        {
+          "text": "Le symbolisme"
+        },
+        {
+          "text": "Le réalisme",
+          "correct": true
+        },
+        {
+          "text": "Le néoclassicisme"
+        }
+      ],
+      "explication": "Courbet défend le réalisme : peindre la vie ordinaire sans l'idéaliser, comme dans Un enterrement à Ornans."
+    },
+    {
+      "id": "ap135",
+      "text": "Quelle peinture a pour liant le jaune d'œuf ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La tempera",
+          "correct": true
+        },
+        {
+          "text": "L'acrylique"
+        },
+        {
+          "text": "La gouache"
+        }
+      ],
+      "explication": "La tempera à l'œuf était la technique dominante avant que l'huile ne se généralise au XVe siècle."
+    },
+    {
+      "id": "ap136",
+      "text": "Quelle est environ la hauteur du David de Michel-Ange ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "12 mètres"
+        },
+        {
+          "text": "5 mètres",
+          "correct": true
+        },
+        {
+          "text": "8 mètres"
+        },
+        {
+          "text": "2 mètres"
+        }
+      ],
+      "explication": "Sans son socle, la statue de marbre mesure environ 5,17 mètres de haut."
+    },
+    {
+      "id": "ap137",
+      "text": "Dans quelle ville se trouve le musée de l'Ermitage ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Moscou"
+        },
+        {
+          "text": "Saint-Pétersbourg",
+          "correct": true
+        },
+        {
+          "text": "Kiev"
+        },
+        {
+          "text": "Vienne"
+        }
+      ],
+      "explication": "Il occupe le Palais d'Hiver des tsars, sur la Neva, et doit son origine à la collection de Catherine II."
+    },
+    {
+      "id": "ap138",
+      "text": "Dans quelle ville se trouve le MoMA ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "New York",
+          "correct": true
+        },
+        {
+          "text": "Chicago"
+        },
+        {
+          "text": "Los Angeles"
+        }
+      ],
+      "explication": "Le Museum of Modern Art, ouvert en 1929 à Manhattan, expose notamment La Nuit étoilée de Van Gogh."
+    },
+    {
+      "id": "ap139",
+      "text": "Quel temple domine l'Acropole d'Athènes ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le temple de Karnak"
+        },
+        {
+          "text": "Le Colisée"
+        },
+        {
+          "text": "Le Parthénon",
+          "correct": true
+        },
+        {
+          "text": "Le Panthéon"
+        }
+      ],
+      "explication": "Le Parthénon, temple dorique dédié à Athéna, a été bâti au Ve siècle av. J.-C. sous Périclès."
+    },
+    {
+      "id": "ap140",
+      "text": "Qui a sculpté « Le Discobole » antique ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Praxitèle"
+        },
+        {
+          "text": "Myron",
+          "correct": true
+        },
+        {
+          "text": "Phidias"
+        }
+      ],
+      "explication": "Le bronze de Myron (Ve siècle av. J.-C.) est perdu : on ne le connaît que par des copies romaines en marbre."
+    },
+    {
+      "id": "ap141",
+      "text": "Quel artiste a réalisé « La Grande Vague de Kanagawa » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Hiroshige"
+        },
+        {
+          "text": "Sesshū"
+        },
+        {
+          "text": "Hokusai",
+          "correct": true
+        },
+        {
+          "text": "Utamaro"
+        }
+      ],
+      "explication": "Hokusai a réalisé vers 1831 cette estampe, qui a influencé Monet et Van Gogh lors de la vogue du japonisme."
+    },
+    {
+      "id": "ap142",
+      "text": "Dans quelle ville a lieu la plus ancienne biennale d'art, fondée en 1895 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Milan"
+        },
+        {
+          "text": "Kassel"
+        },
+        {
+          "text": "Venise",
+          "correct": true
+        },
+        {
+          "text": "Florence"
+        }
+      ],
+      "explication": "La Biennale de Venise, créée en 1895, est la plus ancienne exposition internationale d'art contemporain."
+    },
+    {
+      "id": "ap143",
+      "text": "Quelle peintre américaine est célèbre pour ses fleurs agrandies ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Mary Cassatt"
+        },
+        {
+          "text": "Georgia O'Keeffe",
+          "correct": true
+        },
+        {
+          "text": "Frida Kahlo"
+        }
+      ],
+      "explication": "O'Keeffe a peint des gros plans de fleurs, puis des paysages du Nouveau-Mexique où elle s'est installée."
+    },
+    {
+      "id": "ap144",
+      "text": "Quel peintre britannique a réalisé « Pluie, vapeur et vitesse » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "John Constable"
+        },
+        {
+          "text": "Thomas Gainsborough"
+        },
+        {
+          "text": "William Blake"
+        },
+        {
+          "text": "J. M. W. Turner",
+          "correct": true
+        }
+      ],
+      "explication": "Turner y peint en 1844 un train sur le pont de Maidenhead, noyé dans une brume lumineuse."
+    },
+    {
+      "id": "ap145",
+      "text": "Quelle est la couleur complémentaire du jaune ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le bleu"
+        },
+        {
+          "text": "Le vert"
+        },
+        {
+          "text": "Le violet",
+          "correct": true
+        },
+        {
+          "text": "Le rouge"
+        }
+      ],
+      "explication": "Le violet est opposé au jaune sur le cercle chromatique : placées côte à côte, elles se renforcent."
+    },
+    {
+      "id": "ap146",
+      "text": "Quel architecte a conçu le musée Guggenheim de New York ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le Corbusier"
+        },
+        {
+          "text": "Frank Lloyd Wright",
+          "correct": true
+        },
+        {
+          "text": "Louis Sullivan"
+        },
+        {
+          "text": "Mies van der Rohe"
+        }
+      ],
+      "explication": "Frank Lloyd Wright en a dessiné la célèbre rampe en spirale ; le musée a ouvert en 1959."
+    },
+    {
+      "id": "ap147",
+      "text": "Quel groupe Gustav Klimt a-t-il fondé en 1897 à Vienne ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Les Nabis"
+        },
+        {
+          "text": "Le Bauhaus"
+        },
+        {
+          "text": "La Sécession viennoise",
+          "correct": true
+        }
+      ],
+      "explication": "Klimt en fut le premier président : le groupe voulait rompre avec l'art académique officiel."
+    },
+    {
+      "id": "ap148",
+      "text": "Lesquels sont des peintres baroques ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Georges Seurat"
+        },
+        {
+          "text": "Rembrandt",
+          "correct": true
+        },
+        {
+          "text": "Le Caravage",
+          "correct": true
+        },
+        {
+          "text": "Paul Cézanne"
+        },
+        {
+          "text": "Pierre Paul Rubens",
+          "correct": true
+        },
+        {
+          "text": "Claude Monet"
+        }
+      ],
+      "explication": "Le Caravage, Rubens et Rembrandt travaillent au XVIIe siècle, âge du baroque ; Monet, Cézanne et Seurat sont du XIXe."
+    },
+    {
+      "id": "ap149",
+      "text": "Lesquels sont des peintres cubistes ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Juan Gris",
+          "correct": true
+        },
+        {
+          "text": "Henri Matisse"
+        },
+        {
+          "text": "Georges Braque",
+          "correct": true
+        },
+        {
+          "text": "Claude Monet"
+        },
+        {
+          "text": "Salvador Dalí"
+        },
+        {
+          "text": "Pablo Picasso",
+          "correct": true
+        }
+      ],
+      "explication": "Picasso, Braque et Juan Gris ont pratiqué le cubisme ; Monet est impressionniste, Dalí surréaliste, Matisse fauve."
+    },
+    {
+      "id": "ap150",
+      "text": "Lesquelles sont des œuvres de Van Gogh ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Guernica"
+        },
+        {
+          "text": "La Chambre à Arles",
+          "correct": true
+        },
+        {
+          "text": "Le Café de nuit",
+          "correct": true
+        },
+        {
+          "text": "Le Cri"
+        },
+        {
+          "text": "Les Nymphéas"
+        },
+        {
+          "text": "Les Tournesols",
+          "correct": true
+        }
+      ],
+      "explication": "Les Tournesols, La Chambre à Arles et Le Café de nuit sont de Van Gogh ; Le Cri est de Munch, Guernica de Picasso."
+    },
+    {
+      "id": "ap151",
+      "text": "Lesquelles sont des œuvres de Claude Monet ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La Cathédrale de Rouen",
+          "correct": true
+        },
+        {
+          "text": "Olympia"
+        },
+        {
+          "text": "La Danse"
+        },
+        {
+          "text": "La Gare Saint-Lazare",
+          "correct": true
+        },
+        {
+          "text": "Le Radeau de la Méduse"
+        },
+        {
+          "text": "Les Coquelicots",
+          "correct": true
+        }
+      ],
+      "explication": "Monet a peint Les Coquelicots, la série des Cathédrales de Rouen et La Gare Saint-Lazare ; Olympia est de Manet, La Danse de Matisse."
+    },
+    {
+      "id": "ap152",
+      "text": "Lesquels sont des musées de New York ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le MoMA",
+          "correct": true
+        },
+        {
+          "text": "La Tate Modern"
+        },
+        {
+          "text": "Le Prado"
+        },
+        {
+          "text": "Le Rijksmuseum"
+        },
+        {
+          "text": "Le musée Guggenheim",
+          "correct": true
+        },
+        {
+          "text": "Le Metropolitan Museum",
+          "correct": true
+        }
+      ],
+      "explication": "Le MoMA, le Met et le Guggenheim sont à New York ; le Prado est à Madrid, la Tate Modern à Londres, le Rijksmuseum à Amsterdam."
+    },
+    {
+      "id": "ap153",
+      "text": "Lesquelles sont des couleurs chaudes ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "L'orange",
+          "correct": true
+        },
+        {
+          "text": "Le rouge",
+          "correct": true
+        },
+        {
+          "text": "Le bleu"
+        },
+        {
+          "text": "Le turquoise"
+        },
+        {
+          "text": "L'indigo"
+        },
+        {
+          "text": "Le jaune",
+          "correct": true
+        }
+      ],
+      "explication": "Rouge, jaune et orange évoquent le feu et le soleil ; le bleu, le turquoise et l'indigo sont des couleurs froides."
+    },
+    {
+      "id": "ap154",
+      "text": "Lesquelles sont des artistes femmes ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Edgar Degas"
+        },
+        {
+          "text": "Yayoi Kusama",
+          "correct": true
+        },
+        {
+          "text": "Berthe Morisot",
+          "correct": true
+        },
+        {
+          "text": "Artemisia Gentileschi",
+          "correct": true
+        },
+        {
+          "text": "Paul Signac"
+        },
+        {
+          "text": "Gustave Caillebotte"
+        }
+      ],
+      "explication": "Morisot (impressionniste), Gentileschi (baroque) et Kusama (art contemporain) sont des artistes ; les trois autres sont des hommes."
+    },
+    {
+      "id": "ap155",
+      "text": "Lesquels sont des outils ou accessoires de peintre ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Un couteau à palette",
+          "correct": true
+        },
+        {
+          "text": "Un ébauchoir"
+        },
+        {
+          "text": "Un chevalet",
+          "correct": true
+        },
+        {
+          "text": "Un burin"
+        },
+        {
+          "text": "Un poinçon"
+        },
+        {
+          "text": "Un pinceau",
+          "correct": true
+        }
+      ],
+      "explication": "Pinceau, chevalet et couteau à palette servent au peintre ; burin, ébauchoir et poinçon sont des outils de sculpteur ou de graveur."
+    },
+    {
+      "id": "ap156",
+      "text": "Lesquels sont des mouvements du XIXe siècle ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le pop art"
+        },
+        {
+          "text": "Le réalisme",
+          "correct": true
+        },
+        {
+          "text": "Le surréalisme"
+        },
+        {
+          "text": "Le cubisme"
+        },
+        {
+          "text": "L'impressionnisme",
+          "correct": true
+        },
+        {
+          "text": "Le romantisme",
+          "correct": true
+        }
+      ],
+      "explication": "Romantisme, réalisme et impressionnisme se succèdent au XIXe siècle ; cubisme, pop art et surréalisme sont du XXe."
+    },
+    {
+      "id": "ap157",
+      "text": "Lesquels se trouvent à Florence ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La Scala"
+        },
+        {
+          "text": "Le Ponte Vecchio",
+          "correct": true
+        },
+        {
+          "text": "Le Duomo",
+          "correct": true
+        },
+        {
+          "text": "La tour de Pise"
+        },
+        {
+          "text": "Le palais Pitti",
+          "correct": true
+        },
+        {
+          "text": "Le pont du Rialto"
+        }
+      ],
+      "explication": "Le Ponte Vecchio, le Duomo et le palais Pitti sont florentins ; la tour est à Pise, le Rialto à Venise, La Scala à Milan."
+    },
+    {
+      "id": "ap158",
+      "text": "Lesquelles sont des techniques d'estampe ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "L'eau-forte",
+          "correct": true
+        },
+        {
+          "text": "La lithographie",
+          "correct": true
+        },
+        {
+          "text": "La fresque"
+        },
+        {
+          "text": "La linogravure",
+          "correct": true
+        },
+        {
+          "text": "Le pastel"
+        },
+        {
+          "text": "La mosaïque"
+        }
+      ],
+      "explication": "Eau-forte, lithographie et linogravure permettent d'imprimer une image ; fresque, pastel et mosaïque n'en sont pas."
+    },
+    {
+      "id": "ap159",
+      "text": "Lesquels sont des artistes allemands ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Francisco de Goya"
+        },
+        {
+          "text": "Johannes Vermeer"
+        },
+        {
+          "text": "Albrecht Dürer",
+          "correct": true
+        },
+        {
+          "text": "Franz Marc",
+          "correct": true
+        },
+        {
+          "text": "Gustav Klimt"
+        },
+        {
+          "text": "Caspar David Friedrich",
+          "correct": true
+        }
+      ],
+      "explication": "Dürer, Friedrich et Franz Marc sont allemands ; Goya est espagnol, Vermeer néerlandais, Klimt autrichien."
+    },
+    {
+      "id": "ap160",
+      "text": "En synthèse additive (écrans), quelles sont les couleurs primaires ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Orange"
+        },
+        {
+          "text": "Rouge",
+          "correct": true
+        },
+        {
+          "text": "Violet"
+        },
+        {
+          "text": "Bleu",
+          "correct": true
+        },
+        {
+          "text": "Jaune"
+        },
+        {
+          "text": "Vert",
+          "correct": true
+        }
+      ],
+      "explication": "Les écrans mélangent de la lumière rouge, verte et bleue (RVB) ; le jaune, le violet et l'orange sont obtenus par mélange."
+    },
+    {
+      "id": "ap161",
+      "text": "Lesquelles sont des sculptures de Michel-Ange ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le Baiser"
+        },
+        {
+          "text": "La Victoire de Samothrace"
+        },
+        {
+          "text": "Le David",
+          "correct": true
+        },
+        {
+          "text": "Le Moïse",
+          "correct": true
+        },
+        {
+          "text": "La Pietà",
+          "correct": true
+        },
+        {
+          "text": "Le Penseur"
+        }
+      ],
+      "explication": "La Pietà, le David et le Moïse sont de Michel-Ange ; Le Penseur et Le Baiser sont de Rodin, la Victoire de Samothrace est antique."
+    },
+    {
+      "id": "ap162",
+      "text": "Sur lesquels de ces supports peut-on peindre ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Du papier",
+          "correct": true
+        },
+        {
+          "text": "Un pinceau"
+        },
+        {
+          "text": "Un panneau de bois",
+          "correct": true
+        },
+        {
+          "text": "Un chevalet"
+        },
+        {
+          "text": "Une spatule"
+        },
+        {
+          "text": "Une toile",
+          "correct": true
+        }
+      ],
+      "explication": "Toile, panneau de bois et papier servent de supports ; spatule, chevalet et pinceau sont des outils ou accessoires."
     }
   ]
 }

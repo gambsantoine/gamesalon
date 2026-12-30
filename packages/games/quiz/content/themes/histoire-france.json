@@ -10,51 +10,95 @@
       "text": "Vercingétorix a affronté Jules César à Alésia.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "En 52 av. J.-C., César assiège Vercingétorix dans l'oppidum d'Alésia et le contraint à se rendre, ce qui scelle la conquête de la Gaule."
     },
     {
       "id": "hf02",
       "text": "La fleur de lys ornait les armes de quel régime ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le Second Empire"},
-        {"text": "La monarchie française", "correct": true},
-        {"text": "La Ire République"},
-        {"text": "La IIIe République"}
-      ]
+        {
+          "text": "Le Second Empire"
+        },
+        {
+          "text": "La monarchie française",
+          "correct": true
+        },
+        {
+          "text": "La Ire République"
+        },
+        {
+          "text": "La IIIe République"
+        }
+      ],
+      "explication": "La fleur de lys est l'emblème des rois de France depuis le Moyen Âge, des Capétiens aux Bourbons ; la République l'a abandonnée."
     },
     {
       "id": "hf03",
       "text": "Lesquels sont des rois de France ?",
       "seconds": 25,
       "choices": [
-        {"text": "Vercingétorix"},
-        {"text": "Robespierre"},
-        {"text": "Henri IV", "correct": true},
-        {"text": "Louis XIV", "correct": true},
-        {"text": "François Ier", "correct": true},
-        {"text": "Napoléon Ier"}
-      ]
+        {
+          "text": "Vercingétorix"
+        },
+        {
+          "text": "Robespierre"
+        },
+        {
+          "text": "Henri IV",
+          "correct": true
+        },
+        {
+          "text": "Louis XIV",
+          "correct": true
+        },
+        {
+          "text": "François Ier",
+          "correct": true
+        },
+        {
+          "text": "Napoléon Ier"
+        }
+      ],
+      "explication": "Henri IV, Louis XIV et François Ier ont régné sur la France. Vercingétorix était gaulois, Robespierre révolutionnaire, et Napoléon Ier empereur."
     },
     {
       "id": "hf04",
       "text": "Napoléon Ier est né en Corse.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Napoléon Bonaparte naît à Ajaccio le 15 août 1769, un an après le rattachement de la Corse à la France par le traité de Versailles."
     },
     {
       "id": "hf05",
       "text": "Louis XVI a été guillotiné.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Condamné par la Convention, Louis XVI est guillotiné place de la Révolution (aujourd'hui place de la Concorde) le 21 janvier 1793."
     },
     {
       "id": "hf06",
@@ -62,40 +106,73 @@
       "image": "/quiz/histoire-france/hf06.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Napoléon Ier", "correct": true},
-        {"text": "Louis XIV"},
-        {"text": "Charlemagne"},
-        {"text": "Napoléon III"}
-      ]
+        {
+          "text": "Napoléon Ier",
+          "correct": true
+        },
+        {
+          "text": "Louis XIV"
+        },
+        {
+          "text": "Charlemagne"
+        },
+        {
+          "text": "Napoléon III"
+        }
+      ],
+      "explication": "Napoléon Ier ordonne en 1806 la construction de l'Arc de triomphe pour célébrer ses armées, après la victoire d'Austerlitz. Il sera achevé en 1836."
     },
     {
       "id": "hf07",
       "text": "Jeanne d'Arc a été brûlée à Rouen.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Jeanne d'Arc, condamnée pour hérésie, est brûlée vive sur la place du Vieux-Marché de Rouen le 30 mai 1431. Elle avait environ 19 ans."
     },
     {
       "id": "hf08",
       "text": "Lesquels ont été empereurs des Français ?",
       "seconds": 25,
       "choices": [
-        {"text": "Napoléon III", "correct": true},
-        {"text": "Charles X"},
-        {"text": "Louis-Philippe"},
-        {"text": "Napoléon Ier", "correct": true}
-      ]
+        {
+          "text": "Napoléon III",
+          "correct": true
+        },
+        {
+          "text": "Charles X"
+        },
+        {
+          "text": "Louis-Philippe"
+        },
+        {
+          "text": "Napoléon Ier",
+          "correct": true
+        }
+      ],
+      "explication": "Napoléon Ier (1804) et son neveu Napoléon III (1852) ont été empereurs des Français. Charles X était roi, Louis-Philippe roi des Français."
     },
     {
       "id": "hf09",
       "text": "Clovis est le fondateur de la dynastie capétienne.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Clovis est un roi mérovingien. La dynastie capétienne est fondée près de cinq siècles plus tard par Hugues Capet, élu roi en 987."
     },
     {
       "id": "hf10",
@@ -103,44 +180,86 @@
       "image": "/quiz/histoire-france/hf10.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "À surveiller la mer"},
-        {"text": "À stocker le grain"},
-        {"text": "À acheminer l'eau", "correct": true},
-        {"text": "À défendre un port"}
-      ]
+        {
+          "text": "À surveiller la mer"
+        },
+        {
+          "text": "À stocker le grain"
+        },
+        {
+          "text": "À acheminer l'eau",
+          "correct": true
+        },
+        {
+          "text": "À défendre un port"
+        }
+      ],
+      "explication": "Le pont du Gard est le tronçon d'un aqueduc romain d'environ 50 km qui amenait l'eau de la source d'Eure jusqu'à Nîmes au Ier siècle."
     },
     {
       "id": "hf11",
       "text": "La guerre de Cent Ans a duré exactement cent ans.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "La guerre de Cent Ans est une suite de conflits entre France et Angleterre, de 1337 à 1453, soit 116 ans, avec de longues trêves."
     },
     {
       "id": "hf12",
       "text": "Lesquels de ces monuments parisiens datent du XIXe siècle ?",
       "seconds": 25,
       "choices": [
-        {"text": "l'Opéra Garnier", "correct": true},
-        {"text": "le château de Vincennes"},
-        {"text": "la tour Eiffel", "correct": true},
-        {"text": "Notre-Dame"},
-        {"text": "le Panthéon"},
-        {"text": "l'Arc de triomphe", "correct": true}
-      ]
+        {
+          "text": "l'Opéra Garnier",
+          "correct": true
+        },
+        {
+          "text": "le château de Vincennes"
+        },
+        {
+          "text": "la tour Eiffel",
+          "correct": true
+        },
+        {
+          "text": "Notre-Dame"
+        },
+        {
+          "text": "le Panthéon"
+        },
+        {
+          "text": "l'Arc de triomphe",
+          "correct": true
+        }
+      ],
+      "explication": "L'Arc de triomphe est achevé en 1836, l'Opéra Garnier inauguré en 1875 et la tour Eiffel érigée en 1889. Les trois autres sont bien antérieurs."
     },
     {
       "id": "hf13",
       "text": "En quelle année a eu lieu la prise de la Bastille ?",
       "seconds": 15,
       "choices": [
-        {"text": "1792"},
-        {"text": "1804"},
-        {"text": "1789", "correct": true},
-        {"text": "1799"}
-      ]
+        {
+          "text": "1792"
+        },
+        {
+          "text": "1804"
+        },
+        {
+          "text": "1789",
+          "correct": true
+        },
+        {
+          "text": "1799"
+        }
+      ],
+      "explication": "Le 14 juillet 1789, les Parisiens prennent la Bastille, forteresse royale symbole de l'arbitraire, au début de la Révolution française."
     },
     {
       "id": "hf14",
@@ -148,57 +267,113 @@
       "image": "/quiz/histoire-france/hf14.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Le style classique"},
-        {"text": "Le style Art déco"},
-        {"text": "Le style roman"},
-        {"text": "Le style gothique", "correct": true}
-      ]
+        {
+          "text": "Le style classique"
+        },
+        {
+          "text": "Le style Art déco"
+        },
+        {
+          "text": "Le style roman"
+        },
+        {
+          "text": "Le style gothique",
+          "correct": true
+        }
+      ],
+      "explication": "L'arc brisé (ogive), la voûte sur croisée d'ogives et les grandes verrières caractérisent le gothique, né vers 1140 à Saint-Denis."
     },
     {
       "id": "hf15",
       "text": "Quel roi des Francs a été baptisé à Reims vers 500 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Clovis", "correct": true},
-        {"text": "Pépin le Bref"},
-        {"text": "Charlemagne"},
-        {"text": "Hugues Capet"}
-      ]
+        {
+          "text": "Clovis",
+          "correct": true
+        },
+        {
+          "text": "Pépin le Bref"
+        },
+        {
+          "text": "Charlemagne"
+        },
+        {
+          "text": "Hugues Capet"
+        }
+      ],
+      "explication": "Clovis, roi des Francs, se fait baptiser à Reims vers 496-500 par l'évêque Remi, d'où le lien entre Reims et le sacre des rois."
     },
     {
       "id": "hf16",
       "text": "Lesquelles de ces batailles ont eu lieu pendant la Grande Guerre ?",
       "seconds": 25,
       "choices": [
-        {"text": "la Marne", "correct": true},
-        {"text": "Waterloo"},
-        {"text": "Austerlitz"},
-        {"text": "la Somme", "correct": true},
-        {"text": "Verdun", "correct": true},
-        {"text": "Valmy"}
-      ]
+        {
+          "text": "la Marne",
+          "correct": true
+        },
+        {
+          "text": "Waterloo"
+        },
+        {
+          "text": "Austerlitz"
+        },
+        {
+          "text": "la Somme",
+          "correct": true
+        },
+        {
+          "text": "Verdun",
+          "correct": true
+        },
+        {
+          "text": "Valmy"
+        }
+      ],
+      "explication": "La Marne (1914), Verdun (1916) et la Somme (1916) sont des batailles de 14-18. Waterloo, Austerlitz et Valmy datent de l'époque de la Révolution et de l'Empire."
     },
     {
       "id": "hf17",
       "text": "En quelle année Napoléon s'est-il fait sacrer empereur ?",
       "seconds": 15,
       "choices": [
-        {"text": "1799"},
-        {"text": "1804", "correct": true},
-        {"text": "1815"},
-        {"text": "1789"}
-      ]
+        {
+          "text": "1799"
+        },
+        {
+          "text": "1804",
+          "correct": true
+        },
+        {
+          "text": "1815"
+        },
+        {
+          "text": "1789"
+        }
+      ],
+      "explication": "Napoléon se couronne lui-même empereur le 2 décembre 1804 à Notre-Dame de Paris, en présence du pape Pie VII."
     },
     {
       "id": "hf18",
       "text": "Où Napoléon a-t-il été définitivement battu en 1815 ?",
       "seconds": 15,
       "choices": [
-        {"text": "À Austerlitz"},
-        {"text": "À Iéna"},
-        {"text": "À Trafalgar"},
-        {"text": "À Waterloo", "correct": true}
-      ]
+        {
+          "text": "À Austerlitz"
+        },
+        {
+          "text": "À Iéna"
+        },
+        {
+          "text": "À Trafalgar"
+        },
+        {
+          "text": "À Waterloo",
+          "correct": true
+        }
+      ],
+      "explication": "Le 18 juin 1815, à Waterloo (Belgique), Napoléon est vaincu par les armées de Wellington et de Blücher. Il abdique quatre jours plus tard."
     },
     {
       "id": "hf19",
@@ -206,44 +381,86 @@
       "image": "/quiz/histoire-france/hf19.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Le donjon", "correct": true},
-        {"text": "Le beffroi"},
-        {"text": "Le clocher"},
-        {"text": "La poterne"}
-      ]
+        {
+          "text": "Le donjon",
+          "correct": true
+        },
+        {
+          "text": "Le beffroi"
+        },
+        {
+          "text": "Le clocher"
+        },
+        {
+          "text": "La poterne"
+        }
+      ],
+      "explication": "Le donjon est la tour maîtresse du château fort, dernier refuge et logis du seigneur. Le beffroi appartient plutôt aux villes."
     },
     {
       "id": "hf20",
       "text": "Sur quelle île Napoléon est-il mort en 1821 ?",
       "seconds": 12,
       "choices": [
-        {"text": "L'île d'Elbe"},
-        {"text": "La Corse"},
-        {"text": "Sainte-Hélène", "correct": true}
-      ]
+        {
+          "text": "L'île d'Elbe"
+        },
+        {
+          "text": "La Corse"
+        },
+        {
+          "text": "Sainte-Hélène",
+          "correct": true
+        }
+      ],
+      "explication": "Après Waterloo, les Britanniques exilent Napoléon à Sainte-Hélène, île de l'Atlantique Sud, où il meurt le 5 mai 1821."
     },
     {
       "id": "hf21",
       "text": "Lesquels étaient des alliés de la France en 1914 ?",
       "seconds": 25,
       "choices": [
-        {"text": "le Royaume-Uni", "correct": true},
-        {"text": "la Belgique", "correct": true},
-        {"text": "la Bulgarie"},
-        {"text": "l'Allemagne"},
-        {"text": "l'Autriche-Hongrie"},
-        {"text": "la Russie", "correct": true}
-      ]
+        {
+          "text": "le Royaume-Uni",
+          "correct": true
+        },
+        {
+          "text": "la Belgique",
+          "correct": true
+        },
+        {
+          "text": "la Bulgarie"
+        },
+        {
+          "text": "l'Allemagne"
+        },
+        {
+          "text": "l'Autriche-Hongrie"
+        },
+        {
+          "text": "la Russie",
+          "correct": true
+        }
+      ],
+      "explication": "En 1914, la France est alliée au Royaume-Uni et à la Russie (Triple-Entente) ; la Belgique est envahie par l'Allemagne en août."
     },
     {
       "id": "hf22",
-      "text": "Qui a battu une armée venue d'Espagne à Poitiers en 732 ?",
+      "text": "Qui a battu une armée omeyyade à Poitiers en 732 ?",
       "seconds": 12,
       "choices": [
-        {"text": "Charles Martel", "correct": true},
-        {"text": "Pépin le Bref"},
-        {"text": "Clovis"}
-      ]
+        {
+          "text": "Charles Martel",
+          "correct": true
+        },
+        {
+          "text": "Pépin le Bref"
+        },
+        {
+          "text": "Clovis"
+        }
+      ],
+      "explication": "En 732, Charles Martel, maire du palais, arrête près de Poitiers une armée omeyyade venue d'Al-Andalus, ce qui assoit son prestige."
     },
     {
       "id": "hf23",
@@ -251,44 +468,84 @@
       "image": "/quiz/histoire-france/hf23.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "La fin de la guerre de 1870"},
-        {"text": "Les Jeux olympiques"},
-        {"text": "Le sacre d'un empereur"},
-        {"text": "L'Exposition universelle", "correct": true}
-      ]
+        {
+          "text": "La fin de la guerre de 1870"
+        },
+        {
+          "text": "Les Jeux olympiques"
+        },
+        {
+          "text": "Le sacre d'un empereur"
+        },
+        {
+          "text": "L'Exposition universelle",
+          "correct": true
+        }
+      ],
+      "explication": "La tour Eiffel est construite pour l'Exposition universelle de 1889, qui célèbre le centenaire de la Révolution française."
     },
     {
       "id": "hf24",
       "text": "Quelle ville Jeanne d'Arc a-t-elle délivrée en 1429 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Paris"},
-        {"text": "Orléans", "correct": true},
-        {"text": "Reims"},
-        {"text": "Rouen"}
-      ]
+        {
+          "text": "Paris"
+        },
+        {
+          "text": "Orléans",
+          "correct": true
+        },
+        {
+          "text": "Reims"
+        },
+        {
+          "text": "Rouen"
+        }
+      ],
+      "explication": "Le 8 mai 1429, Jeanne d'Arc fait lever le siège d'Orléans par les Anglais, ce qui permet ensuite le sacre de Charles VII à Reims."
     },
     {
       "id": "hf26",
       "text": "En quelle année a débuté la Première Guerre mondiale ?",
       "seconds": 15,
       "choices": [
-        {"text": "1918"},
-        {"text": "1912"},
-        {"text": "1916"},
-        {"text": "1914", "correct": true}
-      ]
+        {
+          "text": "1918"
+        },
+        {
+          "text": "1912"
+        },
+        {
+          "text": "1916"
+        },
+        {
+          "text": "1914",
+          "correct": true
+        }
+      ],
+      "explication": "La guerre éclate à l'été 1914, après l'assassinat de l'archiduc François-Ferdinand à Sarajevo. La France mobilise le 1er août."
     },
     {
       "id": "hf27",
       "text": "En quelle année s'est terminée la Seconde Guerre mondiale en Europe ?",
       "seconds": 15,
       "choices": [
-        {"text": "1946"},
-        {"text": "1944"},
-        {"text": "1945", "correct": true},
-        {"text": "1943"}
-      ]
+        {
+          "text": "1946"
+        },
+        {
+          "text": "1944"
+        },
+        {
+          "text": "1945",
+          "correct": true
+        },
+        {
+          "text": "1943"
+        }
+      ],
+      "explication": "L'Allemagne capitule le 8 mai 1945 : la guerre prend fin en Europe, mais continue dans le Pacifique jusqu'en août-septembre."
     },
     {
       "id": "hf28",
@@ -296,44 +553,86 @@
       "image": "/quiz/histoire-france/hf28.png",
       "seconds": 20,
       "choices": [
-        {"text": "Les Sarrasins"},
-        {"text": "Les Vikings", "correct": true},
-        {"text": "Les Gaulois"},
-        {"text": "Les Romains"}
-      ]
+        {
+          "text": "Les Sarrasins"
+        },
+        {
+          "text": "Les Vikings",
+          "correct": true
+        },
+        {
+          "text": "Les Gaulois"
+        },
+        {
+          "text": "Les Romains"
+        }
+      ],
+      "explication": "Les Vikings, venus de Scandinavie sur leurs drakkars, obtiennent en 911 le territoire de la future Normandie (« terre des hommes du Nord »)."
     },
     {
       "id": "hf29",
       "text": "Quel jour célèbre-t-on la fête nationale française ?",
       "seconds": 12,
       "choices": [
-        {"text": "Le 4 juillet"},
-        {"text": "Le 14 juillet", "correct": true},
-        {"text": "Le 11 novembre"}
-      ]
+        {
+          "text": "Le 4 juillet"
+        },
+        {
+          "text": "Le 14 juillet",
+          "correct": true
+        },
+        {
+          "text": "Le 11 novembre"
+        }
+      ],
+      "explication": "Le 14 juillet commémore à la fois la prise de la Bastille (1789) et la fête de la Fédération de 1790. La fête est officielle depuis 1880."
     },
     {
       "id": "hf30",
       "text": "Lesquels ont été présidents de la Ve République ?",
       "seconds": 25,
       "choices": [
-        {"text": "Georges Pompidou", "correct": true},
-        {"text": "Raymond Poincaré"},
-        {"text": "Adolphe Thiers"},
-        {"text": "Georges Clemenceau"},
-        {"text": "Jacques Chirac", "correct": true},
-        {"text": "Charles de Gaulle", "correct": true}
-      ]
+        {
+          "text": "Georges Pompidou",
+          "correct": true
+        },
+        {
+          "text": "Raymond Poincaré"
+        },
+        {
+          "text": "Adolphe Thiers"
+        },
+        {
+          "text": "Georges Clemenceau"
+        },
+        {
+          "text": "Jacques Chirac",
+          "correct": true
+        },
+        {
+          "text": "Charles de Gaulle",
+          "correct": true
+        }
+      ],
+      "explication": "De Gaulle, Pompidou et Chirac ont présidé la Ve République. Poincaré, Thiers et Clemenceau ont exercé sous les IIIe ou IVe républiques."
     },
     {
       "id": "hf31",
       "text": "Quelle reine de France a été guillotinée en 1793 ?",
       "seconds": 12,
       "choices": [
-        {"text": "Anne d'Autriche"},
-        {"text": "Catherine de Médicis"},
-        {"text": "Marie-Antoinette", "correct": true}
-      ]
+        {
+          "text": "Anne d'Autriche"
+        },
+        {
+          "text": "Catherine de Médicis"
+        },
+        {
+          "text": "Marie-Antoinette",
+          "correct": true
+        }
+      ],
+      "explication": "Épouse de Louis XVI, Marie-Antoinette est condamnée par le Tribunal révolutionnaire et guillotinée le 16 octobre 1793."
     },
     {
       "id": "hf32",
@@ -341,46 +640,92 @@
       "image": "/quiz/histoire-france/hf32.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "L'Antiquité romaine"},
-        {"text": "L'époque gauloise"},
-        {"text": "Le Néolithique", "correct": true},
-        {"text": "Le Moyen Âge"}
-      ]
+        {
+          "text": "L'Antiquité romaine"
+        },
+        {
+          "text": "L'époque gauloise"
+        },
+        {
+          "text": "Le Néolithique",
+          "correct": true
+        },
+        {
+          "text": "Le Moyen Âge"
+        }
+      ],
+      "explication": "Les menhirs de Carnac ont été dressés au Néolithique, vers 4500-3300 av. J.-C., bien avant l'arrivée des Gaulois et des Romains."
     },
     {
       "id": "hf33",
       "text": "Quel texte de 1789 proclame les droits des citoyens ?",
       "seconds": 15,
       "choices": [
-        {"text": "La Déclaration des droits", "correct": true},
-        {"text": "La Magna Carta"},
-        {"text": "Le Code civil"},
-        {"text": "L'édit de Nantes"}
-      ]
+        {
+          "text": "La Déclaration des droits",
+          "correct": true
+        },
+        {
+          "text": "La Magna Carta"
+        },
+        {
+          "text": "Le Code civil"
+        },
+        {
+          "text": "L'édit de Nantes"
+        }
+      ],
+      "explication": "La Déclaration des droits de l'homme et du citoyen est adoptée le 26 août 1789 par l'Assemblée constituante."
     },
     {
       "id": "hf34",
       "text": "Lesquels sont des châteaux de la Loire ?",
       "seconds": 25,
       "choices": [
-        {"text": "Fontainebleau"},
-        {"text": "Chambord", "correct": true},
-        {"text": "Amboise", "correct": true},
-        {"text": "Chenonceau", "correct": true},
-        {"text": "Versailles"},
-        {"text": "Vincennes"}
-      ]
+        {
+          "text": "Fontainebleau"
+        },
+        {
+          "text": "Chambord",
+          "correct": true
+        },
+        {
+          "text": "Amboise",
+          "correct": true
+        },
+        {
+          "text": "Chenonceau",
+          "correct": true
+        },
+        {
+          "text": "Versailles"
+        },
+        {
+          "text": "Vincennes"
+        }
+      ],
+      "explication": "Chambord, Amboise et Chenonceau sont des châteaux de la Loire. Fontainebleau, Versailles et Vincennes se trouvent en Île-de-France."
     },
     {
       "id": "hf35",
       "text": "Quel roi a signé l'édit de Nantes en 1598 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Louis XIII"},
-        {"text": "Henri IV", "correct": true},
-        {"text": "François Ier"},
-        {"text": "Henri III"}
-      ]
+        {
+          "text": "Louis XIII"
+        },
+        {
+          "text": "Henri IV",
+          "correct": true
+        },
+        {
+          "text": "François Ier"
+        },
+        {
+          "text": "Henri III"
+        }
+      ],
+      "explication": "En 1598, Henri IV signe l'édit de Nantes qui accorde la liberté de culte aux protestants et met fin aux guerres de Religion."
     },
     {
       "id": "hf36",
@@ -388,55 +733,107 @@
       "image": "/quiz/histoire-france/hf36.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "La Préhistoire", "correct": true},
-        {"text": "La Renaissance"},
-        {"text": "Le Moyen Âge"},
-        {"text": "L'Antiquité"}
-      ]
+        {
+          "text": "La Préhistoire",
+          "correct": true
+        },
+        {
+          "text": "La Renaissance"
+        },
+        {
+          "text": "Le Moyen Âge"
+        },
+        {
+          "text": "L'Antiquité"
+        }
+      ],
+      "explication": "Les peintures de Lascaux (Dordogne), découvertes en 1940, ont environ 17 000 ans et datent du Paléolithique supérieur, donc de la Préhistoire."
     },
     {
       "id": "hf37",
       "text": "Quel roi a remporté la bataille de Marignan en 1515 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Louis XI"},
-        {"text": "Charles VII"},
-        {"text": "Henri II"},
-        {"text": "François Ier", "correct": true}
-      ]
+        {
+          "text": "Louis XI"
+        },
+        {
+          "text": "Charles VII"
+        },
+        {
+          "text": "Henri II"
+        },
+        {
+          "text": "François Ier",
+          "correct": true
+        }
+      ],
+      "explication": "En septembre 1515, François Ier bat les Suisses à Marignan, victoire qui lui ouvre le Milanais au début de son règne."
     },
     {
       "id": "hf38",
       "text": "Lesquels de ces événements ont eu lieu en 1789 ?",
       "seconds": 25,
       "choices": [
-        {"text": "la Déclaration des droits", "correct": true},
-        {"text": "la bataille de Valmy"},
-        {"text": "la prise de la Bastille", "correct": true},
-        {"text": "l'exécution de Louis XVI"},
-        {"text": "le sacre de Napoléon"},
-        {"text": "les États généraux", "correct": true}
-      ]
+        {
+          "text": "la Déclaration des droits",
+          "correct": true
+        },
+        {
+          "text": "la bataille de Valmy"
+        },
+        {
+          "text": "la prise de la Bastille",
+          "correct": true
+        },
+        {
+          "text": "l'exécution de Louis XVI"
+        },
+        {
+          "text": "le sacre de Napoléon"
+        },
+        {
+          "text": "les États généraux",
+          "correct": true
+        }
+      ],
+      "explication": "En 1789 ont lieu l'ouverture des États généraux (mai), la prise de la Bastille (juillet) et la Déclaration des droits (août). Valmy date de 1792."
     },
     {
       "id": "hf39",
       "text": "Quel château de la Loire possède un célèbre escalier à double révolution ?",
       "seconds": 12,
       "choices": [
-        {"text": "Chambord", "correct": true},
-        {"text": "Chenonceau"},
-        {"text": "Amboise"}
-      ]
+        {
+          "text": "Chambord",
+          "correct": true
+        },
+        {
+          "text": "Chenonceau"
+        },
+        {
+          "text": "Amboise"
+        }
+      ],
+      "explication": "Le château de Chambord, voulu par François Ier, abrite un célèbre escalier à double révolution : deux volées de marches s'enroulent sans se croiser."
     },
     {
       "id": "hf40",
       "text": "Quel roi de France est devenu « Saint Louis » ?",
       "seconds": 12,
       "choices": [
-        {"text": "Louis XI"},
-        {"text": "Louis IX", "correct": true},
-        {"text": "Louis XVI"}
-      ]
+        {
+          "text": "Louis XI"
+        },
+        {
+          "text": "Louis IX",
+          "correct": true
+        },
+        {
+          "text": "Louis XVI"
+        }
+      ],
+      "explication": "Louis IX, roi de 1226 à 1270, meurt en croisade à Tunis. Il est canonisé en 1297, d'où le nom de Saint Louis."
     },
     {
       "id": "hf41",
@@ -444,101 +841,198 @@
       "image": "/quiz/histoire-france/hf41.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Une ogive"},
-        {"text": "Une rosace", "correct": true},
-        {"text": "Un tympan"},
-        {"text": "Un cloître"}
-      ]
+        {
+          "text": "Une ogive"
+        },
+        {
+          "text": "Une rosace",
+          "correct": true
+        },
+        {
+          "text": "Un tympan"
+        },
+        {
+          "text": "Un cloître"
+        }
+      ],
+      "explication": "La rosace est la grande verrière circulaire des façades et transepts gothiques, comme à Notre-Dame de Paris ou à Chartres."
     },
     {
       "id": "hf42",
       "text": "Quelle dynastie royale commence avec Hugues Capet en 987 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Les Bourbons"},
-        {"text": "Les Carolingiens"},
-        {"text": "Les Capétiens", "correct": true},
-        {"text": "Les Mérovingiens"}
-      ]
+        {
+          "text": "Les Bourbons"
+        },
+        {
+          "text": "Les Carolingiens"
+        },
+        {
+          "text": "Les Capétiens",
+          "correct": true
+        },
+        {
+          "text": "Les Mérovingiens"
+        }
+      ],
+      "explication": "Hugues Capet, élu roi en 987, fonde la dynastie des Capétiens qui régnera, par ses branches, jusqu'en 1848."
     },
     {
       "id": "hf43",
       "text": "Lesquels étaient des rois de la dynastie des Bourbons ?",
       "seconds": 25,
       "choices": [
-        {"text": "Hugues Capet"},
-        {"text": "Henri IV", "correct": true},
-        {"text": "Louis XIV", "correct": true},
-        {"text": "Charlemagne"}
-      ]
+        {
+          "text": "Hugues Capet"
+        },
+        {
+          "text": "Henri IV",
+          "correct": true
+        },
+        {
+          "text": "Louis XIV",
+          "correct": true
+        },
+        {
+          "text": "Charlemagne"
+        }
+      ],
+      "explication": "Henri IV, premier roi bourbon en 1589, et Louis XIV sont des Bourbons. Hugues Capet est capétien et Charlemagne carolingien."
     },
     {
       "id": "hf44",
       "text": "Qui a été couronné empereur à Rome en l'an 800 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Charlemagne", "correct": true},
-        {"text": "Clovis"},
-        {"text": "Hugues Capet"},
-        {"text": "Pépin le Bref"}
-      ]
+        {
+          "text": "Charlemagne",
+          "correct": true
+        },
+        {
+          "text": "Clovis"
+        },
+        {
+          "text": "Hugues Capet"
+        },
+        {
+          "text": "Pépin le Bref"
+        }
+      ],
+      "explication": "Charlemagne est couronné empereur par le pape Léon III à Rome, dans la nuit de Noël de l'an 800."
     },
     {
       "id": "hf45",
       "text": "Quel roi était surnommé le Roi-Soleil ?",
       "seconds": 20,
       "choices": [
-        {"text": "Charlemagne"},
-        {"text": "Louis IX"},
-        {"text": "Henri IV"},
-        {"text": "Louis XIV", "correct": true}
-      ]
+        {
+          "text": "Charlemagne"
+        },
+        {
+          "text": "Louis IX"
+        },
+        {
+          "text": "Henri IV"
+        },
+        {
+          "text": "Louis XIV",
+          "correct": true
+        }
+      ],
+      "explication": "Louis XIV a choisi le soleil comme emblème, symbole d'un pouvoir qui éclaire tout le royaume. Il règne 72 ans, de 1643 à 1715."
     },
     {
       "id": "hf46",
       "text": "Qui fut le premier président de la Ve République ?",
       "seconds": 15,
       "choices": [
-        {"text": "René Coty"},
-        {"text": "Georges Pompidou"},
-        {"text": "Charles de Gaulle", "correct": true},
-        {"text": "François Mitterrand"}
-      ]
+        {
+          "text": "René Coty"
+        },
+        {
+          "text": "Georges Pompidou"
+        },
+        {
+          "text": "Charles de Gaulle",
+          "correct": true
+        },
+        {
+          "text": "François Mitterrand"
+        }
+      ],
+      "explication": "Charles de Gaulle est élu en décembre 1958 premier président de la Ve République, puis le premier au suffrage universel direct en 1965."
     },
     {
       "id": "hf47",
       "text": "Lesquels de ces édifices datent de l'Antiquité romaine ?",
       "seconds": 25,
       "choices": [
-        {"text": "le Mont-Saint-Michel"},
-        {"text": "le pont du Gard", "correct": true},
-        {"text": "les arènes de Nîmes", "correct": true},
-        {"text": "la Maison Carrée", "correct": true},
-        {"text": "la cathédrale de Reims"},
-        {"text": "le château de Chambord"}
-      ]
+        {
+          "text": "le Mont-Saint-Michel"
+        },
+        {
+          "text": "le pont du Gard",
+          "correct": true
+        },
+        {
+          "text": "les arènes de Nîmes",
+          "correct": true
+        },
+        {
+          "text": "la Maison Carrée",
+          "correct": true
+        },
+        {
+          "text": "la cathédrale de Reims"
+        },
+        {
+          "text": "le château de Chambord"
+        }
+      ],
+      "explication": "Le pont du Gard, les arènes de Nîmes et la Maison Carrée sont des vestiges romains. Les autres édifices sont médiévaux ou de la Renaissance."
     },
     {
       "id": "hf48",
       "text": "En quelle année la Ve République a-t-elle été fondée ?",
       "seconds": 15,
       "choices": [
-        {"text": "1969"},
-        {"text": "1962"},
-        {"text": "1946"},
-        {"text": "1958", "correct": true}
-      ]
+        {
+          "text": "1969"
+        },
+        {
+          "text": "1962"
+        },
+        {
+          "text": "1946"
+        },
+        {
+          "text": "1958",
+          "correct": true
+        }
+      ],
+      "explication": "La Constitution de la Ve République est adoptée par référendum le 28 septembre 1958 et promulguée le 4 octobre, sous l'impulsion de de Gaulle."
     },
     {
       "id": "hf49",
       "text": "En quelle année est mort Louis XIV ?",
       "seconds": 15,
       "choices": [
-        {"text": "1715", "correct": true},
-        {"text": "1643"},
-        {"text": "1774"},
-        {"text": "1789"}
-      ]
+        {
+          "text": "1715",
+          "correct": true
+        },
+        {
+          "text": "1643"
+        },
+        {
+          "text": "1774"
+        },
+        {
+          "text": "1789"
+        }
+      ],
+      "explication": "Louis XIV meurt à Versailles le 1er septembre 1715, quatre jours avant son 77e anniversaire. Son arrière-petit-fils Louis XV lui succède."
     },
     {
       "id": "hf50",
@@ -546,77 +1040,149 @@
       "image": "/quiz/histoire-france/hf50.png",
       "seconds": 20,
       "choices": [
-        {"text": "Georges Clemenceau"},
-        {"text": "Philippe Pétain"},
-        {"text": "Charles de Gaulle", "correct": true},
-        {"text": "Napoléon Bonaparte"}
-      ]
+        {
+          "text": "Georges Clemenceau"
+        },
+        {
+          "text": "Philippe Pétain"
+        },
+        {
+          "text": "Charles de Gaulle",
+          "correct": true
+        },
+        {
+          "text": "Napoléon Bonaparte"
+        }
+      ],
+      "explication": "La croix de Lorraine est le symbole de la France libre de Charles de Gaulle, qui lance son appel du 18 juin 1940 depuis Londres."
     },
     {
       "id": "hf51",
       "text": "Quelle ville actuelle s'appelait Lugdunum à l'époque romaine ?",
       "seconds": 15,
       "choices": [
-        {"text": "Paris"},
-        {"text": "Lyon", "correct": true},
-        {"text": "Marseille"},
-        {"text": "Nîmes"}
-      ]
+        {
+          "text": "Paris"
+        },
+        {
+          "text": "Lyon",
+          "correct": true
+        },
+        {
+          "text": "Marseille"
+        },
+        {
+          "text": "Nîmes"
+        }
+      ],
+      "explication": "Fondée en 43 av. J.-C., Lugdunum est la capitale des Trois Gaules. Elle est devenue Lyon, ville où fut proclamé l'empereur Claude."
     },
     {
       "id": "hf53",
       "text": "Quel nom portait Paris à l'époque gallo-romaine ?",
       "seconds": 12,
       "choices": [
-        {"text": "Massalia"},
-        {"text": "Lugdunum"},
-        {"text": "Lutèce", "correct": true}
-      ]
+        {
+          "text": "Massalia"
+        },
+        {
+          "text": "Lugdunum"
+        },
+        {
+          "text": "Lutèce",
+          "correct": true
+        }
+      ],
+      "explication": "Lutèce est le nom gallo-romain de Paris, installée sur l'île de la Cité par les Parisii. La ville prend son nom actuel vers le IVe siècle."
     },
     {
       "id": "hf54",
       "text": "Le bonnet phrygien rouge est devenu un symbole de...",
       "seconds": 20,
       "choices": [
-        {"text": "La monarchie"},
-        {"text": "La Grande Guerre"},
-        {"text": "La Révolution française", "correct": true},
-        {"text": "Le Moyen Âge"}
-      ]
+        {
+          "text": "La monarchie"
+        },
+        {
+          "text": "La Grande Guerre"
+        },
+        {
+          "text": "La Révolution française",
+          "correct": true
+        },
+        {
+          "text": "Le Moyen Âge"
+        }
+      ],
+      "explication": "Inspiré des affranchis de la Rome antique, le bonnet phrygien devient sous la Révolution le signe des patriotes, puis un attribut de Marianne."
     },
     {
       "id": "hf55",
       "text": "Quel jour a été signé l'armistice de 1918 ?",
       "seconds": 12,
       "choices": [
-        {"text": "Le 11 novembre", "correct": true},
-        {"text": "Le 14 juillet"},
-        {"text": "Le 8 mai"}
-      ]
+        {
+          "text": "Le 11 novembre",
+          "correct": true
+        },
+        {
+          "text": "Le 14 juillet"
+        },
+        {
+          "text": "Le 8 mai"
+        }
+      ],
+      "explication": "L'armistice est signé le 11 novembre 1918 à Rethondes, en forêt de Compiègne, et met fin aux combats de la Première Guerre mondiale."
     },
     {
       "id": "hf56",
       "text": "Lesquels sont des figures féminines de l'histoire de France ?",
       "seconds": 25,
       "choices": [
-        {"text": "Catherine de Médicis", "correct": true},
-        {"text": "Colbert"},
-        {"text": "Clovis"},
-        {"text": "Vercingétorix"},
-        {"text": "Jeanne d'Arc", "correct": true},
-        {"text": "Aliénor d'Aquitaine", "correct": true}
-      ]
+        {
+          "text": "Catherine de Médicis",
+          "correct": true
+        },
+        {
+          "text": "Colbert"
+        },
+        {
+          "text": "Clovis"
+        },
+        {
+          "text": "Vercingétorix"
+        },
+        {
+          "text": "Jeanne d'Arc",
+          "correct": true
+        },
+        {
+          "text": "Aliénor d'Aquitaine",
+          "correct": true
+        }
+      ],
+      "explication": "Catherine de Médicis, Jeanne d'Arc et Aliénor d'Aquitaine sont trois femmes. Colbert, Clovis et Vercingétorix sont des hommes."
     },
     {
       "id": "hf57",
       "text": "Dans quelle ville les rois de France étaient-ils sacrés ?",
       "seconds": 15,
       "choices": [
-        {"text": "Rouen"},
-        {"text": "Reims", "correct": true},
-        {"text": "Amiens"},
-        {"text": "Chartres"}
-      ]
+        {
+          "text": "Rouen"
+        },
+        {
+          "text": "Reims",
+          "correct": true
+        },
+        {
+          "text": "Amiens"
+        },
+        {
+          "text": "Chartres"
+        }
+      ],
+      "explication": "Depuis Clovis, la plupart des rois de France sont sacrés à la cathédrale de Reims, de Louis le Pieux (816) à Charles X (1825)."
     },
     {
       "id": "hf58",
@@ -624,101 +1190,199 @@
       "image": "/quiz/histoire-france/hf58.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "La Première Guerre mondiale", "correct": true},
-        {"text": "La guerre de Cent Ans"},
-        {"text": "La guerre d'Algérie"},
-        {"text": "La guerre de 1870"}
-      ]
+        {
+          "text": "La Première Guerre mondiale",
+          "correct": true
+        },
+        {
+          "text": "La guerre de Cent Ans"
+        },
+        {
+          "text": "La guerre d'Algérie"
+        },
+        {
+          "text": "La guerre de 1870"
+        }
+      ],
+      "explication": "Le casque Adrian, adopté en 1915, protège les soldats français des éclats d'obus dans les tranchées de la Grande Guerre."
     },
     {
       "id": "hf59",
       "text": "En quelle année les Françaises ont-elles voté pour la première fois ?",
       "seconds": 15,
       "choices": [
-        {"text": "1958"},
-        {"text": "1920"},
-        {"text": "1936"},
-        {"text": "1945", "correct": true}
-      ]
+        {
+          "text": "1958"
+        },
+        {
+          "text": "1920"
+        },
+        {
+          "text": "1936"
+        },
+        {
+          "text": "1945",
+          "correct": true
+        }
+      ],
+      "explication": "L'ordonnance du 21 avril 1944 accorde le droit de vote aux Françaises. Elles votent pour la première fois aux municipales d'avril 1945."
     },
     {
       "id": "hf60",
       "text": "Lesquels de ces événements ont eu lieu sous la IIIe République ?",
       "seconds": 25,
       "choices": [
-        {"text": "l'affaire Dreyfus", "correct": true},
-        {"text": "la tour Eiffel", "correct": true},
-        {"text": "la Première Guerre mondiale", "correct": true},
-        {"text": "le sacre de Napoléon"},
-        {"text": "la prise de la Bastille"},
-        {"text": "l'édit de Nantes"}
-      ]
+        {
+          "text": "l'affaire Dreyfus",
+          "correct": true
+        },
+        {
+          "text": "la tour Eiffel",
+          "correct": true
+        },
+        {
+          "text": "la Première Guerre mondiale",
+          "correct": true
+        },
+        {
+          "text": "le sacre de Napoléon"
+        },
+        {
+          "text": "la prise de la Bastille"
+        },
+        {
+          "text": "l'édit de Nantes"
+        }
+      ],
+      "explication": "L'affaire Dreyfus (1894-1906), la tour Eiffel (1889) et la guerre de 14-18 relèvent de la IIIe République (1870-1940)."
     },
     {
       "id": "hf61",
       "text": "Quel président a fait abolir la peine de mort en 1981 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Georges Pompidou"},
-        {"text": "Jacques Chirac"},
-        {"text": "François Mitterrand", "correct": true},
-        {"text": "Valéry Giscard d'Estaing"}
-      ]
+        {
+          "text": "Georges Pompidou"
+        },
+        {
+          "text": "Jacques Chirac"
+        },
+        {
+          "text": "François Mitterrand",
+          "correct": true
+        },
+        {
+          "text": "Valéry Giscard d'Estaing"
+        }
+      ],
+      "explication": "Sous l'impulsion du garde des Sceaux Robert Badinter, la loi du 9 octobre 1981 abolit la peine de mort sous la présidence de Mitterrand."
     },
     {
       "id": "hf62",
       "text": "Quel roi a été assassiné par Ravaillac en 1610 ?",
       "seconds": 12,
       "choices": [
-        {"text": "Henri III"},
-        {"text": "Henri IV", "correct": true},
-        {"text": "Louis XIII"}
-      ]
+        {
+          "text": "Henri III"
+        },
+        {
+          "text": "Henri IV",
+          "correct": true
+        },
+        {
+          "text": "Louis XIII"
+        }
+      ],
+      "explication": "Henri IV est poignardé dans sa voiture rue de la Ferronnerie à Paris, le 14 mai 1610, par le fanatique catholique François Ravaillac."
     },
     {
       "id": "hf63",
       "text": "Qui a inventé la montgolfière, ballon du premier vol humain en 1783 ?",
       "seconds": 20,
       "choices": [
-        {"text": "Louis Blériot"},
-        {"text": "Gustave Eiffel"},
-        {"text": "Les frères Lumière"},
-        {"text": "Les frères Montgolfier", "correct": true}
-      ]
+        {
+          "text": "Louis Blériot"
+        },
+        {
+          "text": "Gustave Eiffel"
+        },
+        {
+          "text": "Les frères Lumière"
+        },
+        {
+          "text": "Les frères Montgolfier",
+          "correct": true
+        }
+      ],
+      "explication": "Joseph et Étienne de Montgolfier font voler un ballon à air chaud. Le 21 novembre 1783, Pilâtre de Rozier et le marquis d'Arlandes effectuent le premier vol humain."
     },
     {
       "id": "hf64",
       "text": "Qui était le principal ministre de Louis XIII ?",
       "seconds": 12,
       "choices": [
-        {"text": "Necker"},
-        {"text": "Richelieu", "correct": true},
-        {"text": "Colbert"}
-      ]
+        {
+          "text": "Necker"
+        },
+        {
+          "text": "Richelieu",
+          "correct": true
+        },
+        {
+          "text": "Colbert"
+        }
+      ],
+      "explication": "Le cardinal de Richelieu est le principal ministre de Louis XIII de 1624 à sa mort en 1642. Il renforce l'autorité royale."
     },
     {
       "id": "hf65",
       "text": "Lesquels sont des symboles de la République française ?",
       "seconds": 25,
       "choices": [
-        {"text": "Marianne", "correct": true},
-        {"text": "l'aigle impérial"},
-        {"text": "La Marseillaise", "correct": true},
-        {"text": "la fleur de lys"},
-        {"text": "le drapeau tricolore", "correct": true},
-        {"text": "le sceptre royal"}
-      ]
+        {
+          "text": "Marianne",
+          "correct": true
+        },
+        {
+          "text": "l'aigle impérial"
+        },
+        {
+          "text": "La Marseillaise",
+          "correct": true
+        },
+        {
+          "text": "la fleur de lys"
+        },
+        {
+          "text": "le drapeau tricolore",
+          "correct": true
+        },
+        {
+          "text": "le sceptre royal"
+        }
+      ],
+      "explication": "Marianne, La Marseillaise et le drapeau tricolore sont des symboles de la République. L'aigle, la fleur de lys et le sceptre sont monarchiques ou impériaux."
     },
     {
       "id": "hf66",
       "text": "Quel ministre de Louis XIV a développé manufactures et marine ?",
       "seconds": 15,
       "choices": [
-        {"text": "Colbert", "correct": true},
-        {"text": "Mazarin"},
-        {"text": "Necker"},
-        {"text": "Richelieu"}
-      ]
+        {
+          "text": "Colbert",
+          "correct": true
+        },
+        {
+          "text": "Mazarin"
+        },
+        {
+          "text": "Necker"
+        },
+        {
+          "text": "Richelieu"
+        }
+      ],
+      "explication": "Contrôleur général des finances de Louis XIV, Colbert soutient les manufactures royales, le commerce et la marine de guerre."
     },
     {
       "id": "hf67",
@@ -726,401 +1390,2079 @@
       "image": "/quiz/histoire-france/hf67.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "L'île Saint-Louis"},
-        {"text": "L'île de la Cité", "correct": true},
-        {"text": "L'île d'Yeu"},
-        {"text": "L'île de Ré"}
-      ]
+        {
+          "text": "L'île Saint-Louis"
+        },
+        {
+          "text": "L'île de la Cité",
+          "correct": true
+        },
+        {
+          "text": "L'île d'Yeu"
+        },
+        {
+          "text": "L'île de Ré"
+        }
+      ],
+      "explication": "Les Parisii, peuple gaulois, s'installent sur l'île de la Cité, au milieu de la Seine, d'où sortira Lutèce puis Paris."
     },
     {
       "id": "hf68",
       "text": "Dans quelle région a eu lieu le débarquement du 6 juin 1944 ?",
       "seconds": 15,
       "choices": [
-        {"text": "La Bretagne"},
-        {"text": "La Normandie", "correct": true},
-        {"text": "Le Nord"},
-        {"text": "La Provence"}
-      ]
+        {
+          "text": "La Bretagne"
+        },
+        {
+          "text": "La Normandie",
+          "correct": true
+        },
+        {
+          "text": "Le Nord"
+        },
+        {
+          "text": "La Provence"
+        }
+      ],
+      "explication": "Le 6 juin 1944 (jour J), les Alliés débarquent sur cinq plages de Normandie : Utah, Omaha, Gold, Juno et Sword."
     },
     {
       "id": "hf69",
       "text": "Lesquelles sont des inventions françaises ?",
       "seconds": 25,
       "choices": [
-        {"text": "l'imprimerie de Gutenberg"},
-        {"text": "la pasteurisation", "correct": true},
-        {"text": "le moteur Diesel"},
-        {"text": "la montgolfière", "correct": true},
-        {"text": "l'ampoule d'Edison"},
-        {"text": "le cinématographe", "correct": true}
-      ]
+        {
+          "text": "l'imprimerie de Gutenberg"
+        },
+        {
+          "text": "la pasteurisation",
+          "correct": true
+        },
+        {
+          "text": "le moteur Diesel"
+        },
+        {
+          "text": "la montgolfière",
+          "correct": true
+        },
+        {
+          "text": "l'ampoule d'Edison"
+        },
+        {
+          "text": "le cinématographe",
+          "correct": true
+        }
+      ],
+      "explication": "Pasteur met au point la pasteurisation, les Montgolfier le ballon et les Lumière le cinématographe. Gutenberg, Diesel et Edison sont allemand ou américain."
     },
     {
       "id": "hf70",
       "text": "Quelle bataille de 1066 est racontée par la tapisserie de Bayeux ?",
       "seconds": 15,
       "choices": [
-        {"text": "Hastings", "correct": true},
-        {"text": "Azincourt"},
-        {"text": "Poitiers"},
-        {"text": "Crécy"}
-      ]
+        {
+          "text": "Hastings",
+          "correct": true
+        },
+        {
+          "text": "Azincourt"
+        },
+        {
+          "text": "Poitiers"
+        },
+        {
+          "text": "Crécy"
+        }
+      ],
+      "explication": "La tapisserie de Bayeux raconte la conquête de l'Angleterre par Guillaume de Normandie, vainqueur du roi Harold à Hastings en 1066."
     },
     {
       "id": "hf71",
       "text": "Quel neveu de Napoléon Ier est devenu empereur en 1852 ?",
       "seconds": 12,
       "choices": [
-        {"text": "Charles X"},
-        {"text": "Louis-Philippe"},
-        {"text": "Napoléon III", "correct": true}
-      ]
+        {
+          "text": "Charles X"
+        },
+        {
+          "text": "Louis-Philippe"
+        },
+        {
+          "text": "Napoléon III",
+          "correct": true
+        }
+      ],
+      "explication": "Louis-Napoléon, neveu de Napoléon Ier, est élu président en 1848, puis proclame le Second Empire en 1852 sous le nom de Napoléon III."
     },
     {
       "id": "hf73",
       "text": "Quel régime est proclamé en 1870 après la chute du Second Empire ?",
       "seconds": 15,
       "choices": [
-        {"text": "La monarchie"},
-        {"text": "La Ire République"},
-        {"text": "La IIIe République", "correct": true},
-        {"text": "La IVe République"}
-      ]
+        {
+          "text": "La monarchie"
+        },
+        {
+          "text": "La Ire République"
+        },
+        {
+          "text": "La IIIe République",
+          "correct": true
+        },
+        {
+          "text": "La IVe République"
+        }
+      ],
+      "explication": "Après la capitulation de Sedan, la IIIe République est proclamée à Paris le 4 septembre 1870. Elle durera jusqu'en 1940."
     },
     {
       "id": "hf74",
       "text": "Lesquels étaient des ministres de rois de France ?",
       "seconds": 25,
       "choices": [
-        {"text": "Colbert", "correct": true},
-        {"text": "Richelieu", "correct": true},
-        {"text": "Robespierre"},
-        {"text": "Clemenceau"},
-        {"text": "Mazarin", "correct": true},
-        {"text": "Danton"}
-      ]
+        {
+          "text": "Colbert",
+          "correct": true
+        },
+        {
+          "text": "Richelieu",
+          "correct": true
+        },
+        {
+          "text": "Robespierre"
+        },
+        {
+          "text": "Clemenceau"
+        },
+        {
+          "text": "Mazarin",
+          "correct": true
+        },
+        {
+          "text": "Danton"
+        }
+      ],
+      "explication": "Richelieu, Mazarin et Colbert ont été ministres des rois. Robespierre, Danton et Clemenceau ont agi après la fin de la monarchie absolue."
     },
     {
       "id": "hf75",
       "text": "Quelle ville accueille les papes au XIVe siècle ?",
       "seconds": 15,
       "choices": [
-        {"text": "Lyon"},
-        {"text": "Toulouse"},
-        {"text": "Reims"},
-        {"text": "Avignon", "correct": true}
-      ]
+        {
+          "text": "Lyon"
+        },
+        {
+          "text": "Toulouse"
+        },
+        {
+          "text": "Reims"
+        },
+        {
+          "text": "Avignon",
+          "correct": true
+        }
+      ],
+      "explication": "De 1309 à 1377, les papes résident à Avignon, qui reste ensuite possession pontificale jusqu'en 1791."
     },
     {
       "id": "hf76",
       "text": "La bataille de Valmy a eu lieu en 1792.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le 20 septembre 1792, l'armée française de Kellermann et Dumouriez arrête les Prussiens à Valmy. La République est proclamée le lendemain."
     },
     {
       "id": "hf77",
       "text": "Charlemagne est mort en l'an 814.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Charlemagne meurt à Aix-la-Chapelle le 28 janvier 814, après plus de quarante ans de règne. Son fils Louis le Pieux lui succède."
     },
     {
       "id": "hf78",
       "text": "Le Front populaire est arrivé au pouvoir en 1936.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "La coalition de gauche menée par Léon Blum remporte les législatives de mai 1936 et fait adopter les congés payés et la semaine de 40 heures."
     },
     {
       "id": "hf79",
       "text": "Napoléon Ier a été exilé sur l'île d'Elbe avant Sainte-Hélène.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Contraint d'abdiquer en 1814, Napoléon règne sur l'île d'Elbe, puis revient en France (les Cent-Jours) avant d'être exilé à Sainte-Hélène."
     },
     {
       "id": "hf80",
       "text": "Henri IV est le premier roi de France de la dynastie des Bourbons.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Henri de Navarre devient Henri IV en 1589, premier roi de la branche des Bourbons, après l'assassinat d'Henri III, dernier Valois."
     },
     {
       "id": "hf81",
       "text": "Quelle bataille de 1214 a vu Philippe Auguste l'emporter ?",
       "seconds": 15,
       "choices": [
-        {"text": "Bouvines", "correct": true},
-        {"text": "Poitiers"},
-        {"text": "Crécy"},
-        {"text": "Azincourt"}
-      ]
+        {
+          "text": "Bouvines",
+          "correct": true
+        },
+        {
+          "text": "Poitiers"
+        },
+        {
+          "text": "Crécy"
+        },
+        {
+          "text": "Azincourt"
+        }
+      ],
+      "explication": "Le 27 juillet 1214, Philippe Auguste bat à Bouvines une coalition de l'empereur Otton IV, du roi Jean d'Angleterre et du comte de Flandre."
     },
     {
       "id": "hf82",
       "text": "Quel traité de 1919 a mis fin à la guerre avec l'Allemagne ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le traité de Verdun"},
-        {"text": "Le traité de Paris"},
-        {"text": "Le traité de Rome"},
-        {"text": "Le traité de Versailles", "correct": true}
-      ]
+        {
+          "text": "Le traité de Verdun"
+        },
+        {
+          "text": "Le traité de Paris"
+        },
+        {
+          "text": "Le traité de Rome"
+        },
+        {
+          "text": "Le traité de Versailles",
+          "correct": true
+        }
+      ],
+      "explication": "Signé dans la galerie des Glaces le 28 juin 1919, le traité de Versailles impose à l'Allemagne pertes territoriales et réparations."
     },
     {
       "id": "hf83",
       "text": "Quel homme politique était surnommé « le Tigre » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Raymond Poincaré"},
-        {"text": "Léon Blum"},
-        {"text": "Georges Clemenceau", "correct": true},
-        {"text": "Aristide Briand"}
-      ]
+        {
+          "text": "Raymond Poincaré"
+        },
+        {
+          "text": "Léon Blum"
+        },
+        {
+          "text": "Georges Clemenceau",
+          "correct": true
+        },
+        {
+          "text": "Aristide Briand"
+        }
+      ],
+      "explication": "Président du Conseil à la fin de la Grande Guerre, Georges Clemenceau est surnommé « le Tigre » et « le Père la Victoire »."
     },
     {
       "id": "hf84",
       "text": "Quel maréchal a dirigé l'État français à Vichy ?",
       "seconds": 15,
       "choices": [
-        {"text": "Maxime Weygand"},
-        {"text": "Philippe Pétain", "correct": true},
-        {"text": "Alphonse Juin"},
-        {"text": "Philippe Leclerc"}
-      ]
+        {
+          "text": "Maxime Weygand"
+        },
+        {
+          "text": "Philippe Pétain",
+          "correct": true
+        },
+        {
+          "text": "Alphonse Juin"
+        },
+        {
+          "text": "Philippe Leclerc"
+        }
+      ],
+      "explication": "Le maréchal Pétain, héros de Verdun, obtient les pleins pouvoirs le 10 juillet 1940 et dirige le régime de Vichy jusqu'en 1944."
     },
     {
       "id": "hf85",
       "text": "Qui a unifié la Résistance intérieure en 1943 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Jean Moulin", "correct": true},
-        {"text": "Lucie Aubrac"},
-        {"text": "Pierre Brossolette"},
-        {"text": "Henri Frenay"}
-      ]
+        {
+          "text": "Jean Moulin",
+          "correct": true
+        },
+        {
+          "text": "Lucie Aubrac"
+        },
+        {
+          "text": "Pierre Brossolette"
+        },
+        {
+          "text": "Henri Frenay"
+        }
+      ],
+      "explication": "Envoyé par de Gaulle, Jean Moulin fonde en mai 1943 le Conseil national de la Résistance. Arrêté en juin, il meurt sous la torture."
     },
     {
       "id": "hf86",
       "text": "Quel roi de France était surnommé « le Bien-Aimé » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Louis XIV"},
-        {"text": "Louis XVI"},
-        {"text": "Louis XIII"},
-        {"text": "Louis XV", "correct": true}
-      ]
+        {
+          "text": "Louis XIV"
+        },
+        {
+          "text": "Louis XVI"
+        },
+        {
+          "text": "Louis XIII"
+        },
+        {
+          "text": "Louis XV",
+          "correct": true
+        }
+      ],
+      "explication": "Louis XV est surnommé « le Bien-Aimé » après avoir survécu à une grave maladie à Metz en 1744, avant que sa popularité ne s'effondre."
     },
     {
       "id": "hf87",
       "text": "Qui a été le dernier roi des Français, de 1830 à 1848 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Charles X"},
-        {"text": "Louis XVIII"},
-        {"text": "Louis-Philippe Ier", "correct": true},
-        {"text": "Napoléon III"}
-      ]
+        {
+          "text": "Charles X"
+        },
+        {
+          "text": "Louis XVIII"
+        },
+        {
+          "text": "Louis-Philippe Ier",
+          "correct": true
+        },
+        {
+          "text": "Napoléon III"
+        }
+      ],
+      "explication": "Porté au pouvoir par les Trois Glorieuses, Louis-Philippe Ier règne de 1830 à la révolution de février 1848, qui met fin à la monarchie."
     },
     {
       "id": "hf88",
       "text": "Quel président a succédé à de Gaulle en 1969 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Valéry Giscard d'Estaing"},
-        {"text": "Georges Pompidou", "correct": true},
-        {"text": "François Mitterrand"},
-        {"text": "Alain Poher"}
-      ]
+        {
+          "text": "Valéry Giscard d'Estaing"
+        },
+        {
+          "text": "Georges Pompidou",
+          "correct": true
+        },
+        {
+          "text": "François Mitterrand"
+        },
+        {
+          "text": "Alain Poher"
+        }
+      ],
+      "explication": "Après la démission de de Gaulle en avril 1969, Georges Pompidou, son ancien Premier ministre, est élu président en juin."
     },
     {
       "id": "hf89",
       "text": "Quel président a été élu en 1974 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Valéry Giscard d'Estaing", "correct": true},
-        {"text": "Georges Pompidou"},
-        {"text": "Jacques Chirac"},
-        {"text": "François Mitterrand"}
-      ]
+        {
+          "text": "Valéry Giscard d'Estaing",
+          "correct": true
+        },
+        {
+          "text": "Georges Pompidou"
+        },
+        {
+          "text": "Jacques Chirac"
+        },
+        {
+          "text": "François Mitterrand"
+        }
+      ],
+      "explication": "Valéry Giscard d'Estaing bat François Mitterrand au second tour en mai 1974 et devient, à 48 ans, le plus jeune président de la Ve."
     },
     {
       "id": "hf90",
       "text": "Quel est le premier président de la République française, élu en 1848 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Adolphe Thiers"},
-        {"text": "Patrice de Mac Mahon"},
-        {"text": "Jules Grévy"},
-        {"text": "Louis-Napoléon Bonaparte", "correct": true}
-      ]
+        {
+          "text": "Adolphe Thiers"
+        },
+        {
+          "text": "Patrice de Mac Mahon"
+        },
+        {
+          "text": "Jules Grévy"
+        },
+        {
+          "text": "Louis-Napoléon Bonaparte",
+          "correct": true
+        }
+      ],
+      "explication": "Élu en décembre 1848 au suffrage universel masculin, Louis-Napoléon Bonaparte devient le premier président de la IIe République."
     },
     {
       "id": "hf91",
       "text": "Quel événement a eu lieu à Londres le 18 juin 1940 ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'armistice"},
-        {"text": "Le Débarquement"},
-        {"text": "L'appel du général de Gaulle", "correct": true},
-        {"text": "La Libération de Paris"}
-      ]
+        {
+          "text": "L'armistice"
+        },
+        {
+          "text": "Le Débarquement"
+        },
+        {
+          "text": "L'appel du général de Gaulle",
+          "correct": true
+        },
+        {
+          "text": "La Libération de Paris"
+        }
+      ],
+      "explication": "Le 18 juin 1940, sur la BBC, le général de Gaulle appelle les Français à continuer le combat contre l'Allemagne."
     },
     {
       "id": "hf92",
       "text": "Quelle victoire de Napoléon date du 2 décembre 1805 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Waterloo"},
-        {"text": "Austerlitz", "correct": true},
-        {"text": "Iéna"},
-        {"text": "Wagram"}
-      ]
+        {
+          "text": "Waterloo"
+        },
+        {
+          "text": "Austerlitz",
+          "correct": true
+        },
+        {
+          "text": "Iéna"
+        },
+        {
+          "text": "Wagram"
+        }
+      ],
+      "explication": "Le 2 décembre 1805, un an jour pour jour après son sacre, Napoléon bat à Austerlitz les armées russe et autrichienne."
     },
     {
       "id": "hf93",
       "text": "Qui a écrit « J'accuse » en 1898 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Émile Zola", "correct": true},
-        {"text": "Victor Hugo"},
-        {"text": "Alfred Dreyfus"},
-        {"text": "Jean Jaurès"}
-      ]
+        {
+          "text": "Émile Zola",
+          "correct": true
+        },
+        {
+          "text": "Victor Hugo"
+        },
+        {
+          "text": "Alfred Dreyfus"
+        },
+        {
+          "text": "Jean Jaurès"
+        }
+      ],
+      "explication": "Émile Zola publie « J'accuse…! » dans L'Aurore le 13 janvier 1898 pour défendre le capitaine Dreyfus, injustement condamné pour trahison."
     },
     {
       "id": "hf94",
       "text": "Quelle région a été annexée par l'Allemagne en 1871 ?",
       "seconds": 15,
       "choices": [
-        {"text": "La Savoie"},
-        {"text": "La Bretagne"},
-        {"text": "La Champagne"},
-        {"text": "L'Alsace-Lorraine", "correct": true}
-      ]
+        {
+          "text": "La Savoie"
+        },
+        {
+          "text": "La Bretagne"
+        },
+        {
+          "text": "La Champagne"
+        },
+        {
+          "text": "L'Alsace-Lorraine",
+          "correct": true
+        }
+      ],
+      "explication": "Après sa défaite face à la Prusse, la France cède l'Alsace et une partie de la Lorraine au traité de Francfort, en mai 1871."
     },
     {
       "id": "hf95",
       "text": "Quel traité de 843 a partagé l'empire carolingien ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le traité de Troyes"},
-        {"text": "Le traité de Westphalie"},
-        {"text": "Le traité de Verdun", "correct": true},
-        {"text": "Le traité d'Utrecht"}
-      ]
+        {
+          "text": "Le traité de Troyes"
+        },
+        {
+          "text": "Le traité de Westphalie"
+        },
+        {
+          "text": "Le traité de Verdun",
+          "correct": true
+        },
+        {
+          "text": "Le traité d'Utrecht"
+        }
+      ],
+      "explication": "Le traité de Verdun (843) partage l'empire carolingien entre les trois petits-fils de Charlemagne, et esquisse la France et l'Allemagne."
     },
     {
       "id": "hf96",
       "text": "Quel massacre de protestants a eu lieu à Paris en 1572 ?",
       "seconds": 15,
       "choices": [
-        {"text": "La Fronde"},
-        {"text": "La Saint-Barthélemy", "correct": true},
-        {"text": "La Terreur"},
-        {"text": "Les Dragonnades"}
-      ]
+        {
+          "text": "La Fronde"
+        },
+        {
+          "text": "La Saint-Barthélemy",
+          "correct": true
+        },
+        {
+          "text": "La Terreur"
+        },
+        {
+          "text": "Les Dragonnades"
+        }
+      ],
+      "explication": "Dans la nuit du 23 au 24 août 1572, des milliers de protestants sont massacrés à Paris, peu après le mariage d'Henri de Navarre."
     },
     {
       "id": "hf97",
       "text": "Qui a fondé l'Académie française en 1635 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Richelieu", "correct": true},
-        {"text": "Colbert"},
-        {"text": "Mazarin"},
-        {"text": "Louis XIV"}
-      ]
+        {
+          "text": "Richelieu",
+          "correct": true
+        },
+        {
+          "text": "Colbert"
+        },
+        {
+          "text": "Mazarin"
+        },
+        {
+          "text": "Louis XIV"
+        }
+      ],
+      "explication": "Le cardinal de Richelieu fonde en 1635 l'Académie française, chargée de fixer la langue. Elle compte 40 membres, dits « immortels »."
     },
     {
       "id": "hf98",
       "text": "Lesquels sont des peuples ayant occupé la Gaule ?",
       "seconds": 25,
       "choices": [
-        {"text": "Les Francs", "correct": true},
-        {"text": "Les Mayas"},
-        {"text": "Les Romains", "correct": true},
-        {"text": "Les Incas"},
-        {"text": "Les Aztèques"},
-        {"text": "Les Wisigoths", "correct": true}
-      ]
+        {
+          "text": "Les Francs",
+          "correct": true
+        },
+        {
+          "text": "Les Mayas"
+        },
+        {
+          "text": "Les Romains",
+          "correct": true
+        },
+        {
+          "text": "Les Incas"
+        },
+        {
+          "text": "Les Aztèques"
+        },
+        {
+          "text": "Les Wisigoths",
+          "correct": true
+        }
+      ],
+      "explication": "Les Francs et les Wisigoths s'installent en Gaule à la chute de l'Empire romain. Les Romains l'ont conquise. Mayas, Incas et Aztèques vivaient en Amérique."
     },
     {
       "id": "hf99",
       "text": "Lesquels étaient des maréchaux de Napoléon ?",
       "seconds": 25,
       "choices": [
-        {"text": "Murat", "correct": true},
-        {"text": "Foch"},
-        {"text": "Ney", "correct": true},
-        {"text": "Pétain"},
-        {"text": "Joffre"},
-        {"text": "Davout", "correct": true}
-      ]
+        {
+          "text": "Murat",
+          "correct": true
+        },
+        {
+          "text": "Foch"
+        },
+        {
+          "text": "Ney",
+          "correct": true
+        },
+        {
+          "text": "Pétain"
+        },
+        {
+          "text": "Joffre"
+        },
+        {
+          "text": "Davout",
+          "correct": true
+        }
+      ],
+      "explication": "Murat, Ney et Davout sont maréchaux d'Empire. Foch, Pétain et Joffre ont été maréchaux de la Première Guerre mondiale."
     },
     {
       "id": "hf100",
       "text": "Lesquels sont des philosophes des Lumières ?",
       "seconds": 25,
       "choices": [
-        {"text": "Victor Hugo"},
-        {"text": "Rousseau", "correct": true},
-        {"text": "Diderot", "correct": true},
-        {"text": "Émile Zola"},
-        {"text": "Voltaire", "correct": true},
-        {"text": "Balzac"}
-      ]
+        {
+          "text": "Victor Hugo"
+        },
+        {
+          "text": "Rousseau",
+          "correct": true
+        },
+        {
+          "text": "Diderot",
+          "correct": true
+        },
+        {
+          "text": "Émile Zola"
+        },
+        {
+          "text": "Voltaire",
+          "correct": true
+        },
+        {
+          "text": "Balzac"
+        }
+      ],
+      "explication": "Voltaire, Rousseau et Diderot (directeur de l'Encyclopédie) incarnent les Lumières. Hugo, Zola et Balzac sont des écrivains du XIXe siècle."
     },
     {
       "id": "hf101",
       "text": "Lesquelles sont des batailles napoléoniennes ?",
       "seconds": 25,
       "choices": [
-        {"text": "Wagram", "correct": true},
-        {"text": "Valmy"},
-        {"text": "Marignan"},
-        {"text": "Verdun"},
-        {"text": "Austerlitz", "correct": true},
-        {"text": "Iéna", "correct": true}
-      ]
+        {
+          "text": "Wagram",
+          "correct": true
+        },
+        {
+          "text": "Valmy"
+        },
+        {
+          "text": "Marignan"
+        },
+        {
+          "text": "Verdun"
+        },
+        {
+          "text": "Austerlitz",
+          "correct": true
+        },
+        {
+          "text": "Iéna",
+          "correct": true
+        }
+      ],
+      "explication": "Wagram (1809), Austerlitz (1805) et Iéna (1806) sont des victoires de Napoléon. Valmy est révolutionnaire, Marignan date de 1515 et Verdun de 1916."
     },
     {
       "id": "hf102",
       "text": "Lesquels ont été construits sous Louis XIV ?",
       "seconds": 25,
       "choices": [
-        {"text": "L'Arc de triomphe"},
-        {"text": "La colonnade du Louvre", "correct": true},
-        {"text": "La tour Eiffel"},
-        {"text": "Les Invalides", "correct": true},
-        {"text": "Le Sacré-Cœur"},
-        {"text": "Le château de Versailles", "correct": true}
-      ]
+        {
+          "text": "L'Arc de triomphe"
+        },
+        {
+          "text": "La colonnade du Louvre",
+          "correct": true
+        },
+        {
+          "text": "La tour Eiffel"
+        },
+        {
+          "text": "Les Invalides",
+          "correct": true
+        },
+        {
+          "text": "Le Sacré-Cœur"
+        },
+        {
+          "text": "Le château de Versailles",
+          "correct": true
+        }
+      ],
+      "explication": "Louis XIV a fait bâtir Versailles, les Invalides et la colonnade du Louvre. L'Arc de triomphe, la tour Eiffel et le Sacré-Cœur sont postérieurs."
     },
     {
       "id": "hf103",
       "text": "Lesquels ont été des résistants ?",
       "seconds": 25,
       "choices": [
-        {"text": "Lucie Aubrac", "correct": true},
-        {"text": "Jean Moulin", "correct": true},
-        {"text": "Joseph Darnand"},
-        {"text": "Pierre Laval"},
-        {"text": "Honoré d'Estienne d'Orves", "correct": true},
-        {"text": "Philippe Pétain"}
-      ]
+        {
+          "text": "Lucie Aubrac",
+          "correct": true
+        },
+        {
+          "text": "Jean Moulin",
+          "correct": true
+        },
+        {
+          "text": "Joseph Darnand"
+        },
+        {
+          "text": "Pierre Laval"
+        },
+        {
+          "text": "Honoré d'Estienne d'Orves",
+          "correct": true
+        },
+        {
+          "text": "Philippe Pétain"
+        }
+      ],
+      "explication": "Jean Moulin, Lucie Aubrac et d'Estienne d'Orves ont résisté. Darnand, Laval et Pétain ont collaboré avec l'Allemagne."
+    },
+    {
+      "id": "hf104",
+      "text": "En quelle année a eu lieu la Commune de Paris ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "1848"
+        },
+        {
+          "text": "1789"
+        },
+        {
+          "text": "1830"
+        },
+        {
+          "text": "1871",
+          "correct": true
+        }
+      ],
+      "explication": "Après la défaite contre la Prusse, les Parisiens insurgés prennent le pouvoir de mars à mai 1871, avant la « Semaine sanglante »."
+    },
+    {
+      "id": "hf105",
+      "text": "Lesquels sont des rois de la dynastie des Valois ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "François Ier",
+          "correct": true
+        },
+        {
+          "text": "Louis XIV"
+        },
+        {
+          "text": "Charles VII",
+          "correct": true
+        },
+        {
+          "text": "Henri IV"
+        },
+        {
+          "text": "Henri II",
+          "correct": true
+        },
+        {
+          "text": "Hugues Capet"
+        }
+      ],
+      "explication": "Charles VII, François Ier et Henri II sont des Valois. Louis XIV et Henri IV sont des Bourbons, et Hugues Capet fonde la dynastie capétienne."
+    },
+    {
+      "id": "hf106",
+      "text": "Quel révolutionnaire était surnommé « l'Incorruptible » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Saint-Just"
+        },
+        {
+          "text": "Marat"
+        },
+        {
+          "text": "Danton"
+        },
+        {
+          "text": "Robespierre",
+          "correct": true
+        }
+      ],
+      "explication": "Maximilien de Robespierre, avocat d'Arras, doit ce surnom à son intégrité. Chef du Comité de salut public, il est guillotiné en juillet 1794."
+    },
+    {
+      "id": "hf107",
+      "text": "Qui a dessiné les jardins du château de Versailles ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Louis Le Vau"
+        },
+        {
+          "text": "Jules Hardouin-Mansart"
+        },
+        {
+          "text": "André Le Nôtre",
+          "correct": true
+        },
+        {
+          "text": "Vauban"
+        }
+      ],
+      "explication": "Jardinier de Louis XIV, André Le Nôtre conçoit les jardins à la française de Versailles, comme ceux de Vaux-le-Vicomte."
+    },
+    {
+      "id": "hf108",
+      "text": "Lesquels ont été ministres de Louis XVI ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Colbert"
+        },
+        {
+          "text": "Necker",
+          "correct": true
+        },
+        {
+          "text": "Richelieu"
+        },
+        {
+          "text": "Turgot",
+          "correct": true
+        },
+        {
+          "text": "Mazarin"
+        },
+        {
+          "text": "Calonne",
+          "correct": true
+        }
+      ],
+      "explication": "Turgot, Necker et Calonne ont tenté de réformer les finances royales sous Louis XVI. Colbert, Richelieu et Mazarin servaient au XVIIe siècle."
+    },
+    {
+      "id": "hf109",
+      "text": "Lesquels ont commandé des troupes de la France libre ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Leclerc",
+          "correct": true
+        },
+        {
+          "text": "Pétain"
+        },
+        {
+          "text": "Koenig",
+          "correct": true
+        },
+        {
+          "text": "Darlan"
+        },
+        {
+          "text": "de Larminat",
+          "correct": true
+        },
+        {
+          "text": "Pierre Laval"
+        }
+      ],
+      "explication": "Leclerc, Koenig (Bir Hakeim) et Larminat ont combattu avec de Gaulle. Pétain, Darlan et Laval ont servi ou dirigé Vichy."
+    },
+    {
+      "id": "hf110",
+      "text": "Qui est la première femme nommée Première ministre en France, en 1991 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Simone Veil"
+        },
+        {
+          "text": "Élisabeth Borne"
+        },
+        {
+          "text": "Édith Cresson",
+          "correct": true
+        },
+        {
+          "text": "Ségolène Royal"
+        }
+      ],
+      "explication": "Nommée par François Mitterrand en mai 1991, Édith Cresson reste à Matignon moins d'un an. Élisabeth Borne est la deuxième, en 2022."
+    },
+    {
+      "id": "hf111",
+      "text": "Quel roi remonte sur le trône en 1814 après Napoléon ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Charles X"
+        },
+        {
+          "text": "Louis XVI"
+        },
+        {
+          "text": "Louis XVIII",
+          "correct": true
+        },
+        {
+          "text": "Louis-Philippe"
+        }
+      ],
+      "explication": "Frère de Louis XVI, Louis XVIII est rétabli en 1814, brièvement chassé pendant les Cent-Jours, puis règne jusqu'en 1824."
+    },
+    {
+      "id": "hf112",
+      "text": "La Bastille contenait des centaines de prisonniers le 14 juillet 1789.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Le 14 juillet 1789, la Bastille ne comptait que sept détenus. Sa prise est symbolique : on y cherchait surtout de la poudre et des armes."
+    },
+    {
+      "id": "hf113",
+      "text": "Quel canal ouvert en 1869 a été réalisé par le Français Ferdinand de Lesseps ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Kiel"
+        },
+        {
+          "text": "Suez",
+          "correct": true
+        },
+        {
+          "text": "Panama"
+        }
+      ],
+      "explication": "Le canal de Suez, inauguré en novembre 1869, relie la Méditerranée à la mer Rouge et raccourcit la route vers l'Asie."
+    },
+    {
+      "id": "hf114",
+      "text": "En quelle année Paris est-il libéré de l'occupation allemande ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "1945"
+        },
+        {
+          "text": "1943"
+        },
+        {
+          "text": "1942"
+        },
+        {
+          "text": "1944",
+          "correct": true
+        }
+      ],
+      "explication": "Le 25 août 1944, le général von Choltitz signe la reddition ; de Gaulle descend les Champs-Élysées le lendemain."
+    },
+    {
+      "id": "hf115",
+      "text": "Quel événement de juillet 1830 chasse Charles X du trône ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La Commune"
+        },
+        {
+          "text": "La Fronde"
+        },
+        {
+          "text": "Les Trois Glorieuses",
+          "correct": true
+        }
+      ],
+      "explication": "Les 27, 28 et 29 juillet 1830, les Parisiens se soulèvent contre les ordonnances de Charles X, qui abdique. Louis-Philippe devient roi."
+    },
+    {
+      "id": "hf116",
+      "text": "Quel nouveau système de mesure la Révolution a-t-elle créé ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le système métrique",
+          "correct": true
+        },
+        {
+          "text": "Les livres et les onces"
+        },
+        {
+          "text": "Les pieds et les pouces"
+        }
+      ],
+      "explication": "Fondé sur le mètre, défini à partir du méridien terrestre, le système métrique est adopté en 1795 pour unifier les mesures, très variables d'une province à l'autre."
+    },
+    {
+      "id": "hf117",
+      "text": "Quelle ministre a défendu en 1974 la loi autorisant l'IVG ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Yvette Roudy"
+        },
+        {
+          "text": "Simone Veil",
+          "correct": true
+        },
+        {
+          "text": "Édith Cresson"
+        }
+      ],
+      "explication": "Ministre de la Santé, Simone Veil fait adopter la loi dépénalisant l'avortement, promulguée en janvier 1975, malgré de violentes attaques."
+    },
+    {
+      "id": "hf118",
+      "text": "Lesquels sont morts au XVIIe siècle ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Louis XV"
+        },
+        {
+          "text": "Henri IV",
+          "correct": true
+        },
+        {
+          "text": "Louis XIV"
+        },
+        {
+          "text": "Louis XIII",
+          "correct": true
+        }
+      ],
+      "explication": "Henri IV est assassiné en 1610 et Louis XIII meurt en 1643. Louis XIV meurt en 1715 et Louis XV en 1774, donc au XVIIIe siècle."
+    },
+    {
+      "id": "hf119",
+      "text": "Lesquelles sont des défaites françaises de la guerre de Cent Ans ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Crécy",
+          "correct": true
+        },
+        {
+          "text": "Bouvines"
+        },
+        {
+          "text": "Poitiers",
+          "correct": true
+        },
+        {
+          "text": "Valmy"
+        },
+        {
+          "text": "Azincourt",
+          "correct": true
+        },
+        {
+          "text": "Marignan"
+        }
+      ],
+      "explication": "Crécy (1346), Poitiers (1356) et Azincourt (1415) sont des défaites françaises. Bouvines, Valmy et Marignan sont des victoires, hors du cadre de cette guerre."
+    },
+    {
+      "id": "hf120",
+      "text": "Comment s'appelle la ligne de fortifications bâtie dans les années 1930 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La ligne Siegfried"
+        },
+        {
+          "text": "Le mur de l'Atlantique"
+        },
+        {
+          "text": "La ligne Maginot",
+          "correct": true
+        }
+      ],
+      "explication": "Du nom du ministre André Maginot, cette ligne fortifiée protège la frontière de l'Est, mais elle est contournée par les Allemands en mai 1940."
+    },
+    {
+      "id": "hf121",
+      "text": "Quelle révolte de la noblesse et du Parlement marque la jeunesse de Louis XIV ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La Jacquerie"
+        },
+        {
+          "text": "La Fronde",
+          "correct": true
+        },
+        {
+          "text": "La Ligue"
+        },
+        {
+          "text": "La Terreur"
+        }
+      ],
+      "explication": "La Fronde (1648-1653) oppose Parlement et princes à Mazarin. Elle convainc Louis XIV de concentrer plus tard tous les pouvoirs."
+    },
+    {
+      "id": "hf122",
+      "text": "Dans quelle forêt l'armistice de juin 1940 est-il signé ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Compiègne",
+          "correct": true
+        },
+        {
+          "text": "Rambouillet"
+        },
+        {
+          "text": "Fontainebleau"
+        }
+      ],
+      "explication": "Hitler fait signer l'armistice le 22 juin 1940 à Rethondes, dans le même wagon que celui de l'armistice de 1918."
+    },
+    {
+      "id": "hf123",
+      "text": "Lesquels ont été construits sous Napoléon Ier ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "L'Arc de triomphe du Carrousel",
+          "correct": true
+        },
+        {
+          "text": "L'Opéra Garnier"
+        },
+        {
+          "text": "La colonne Vendôme",
+          "correct": true
+        },
+        {
+          "text": "Le Sacré-Cœur"
+        },
+        {
+          "text": "L'Arc de triomphe",
+          "correct": true
+        },
+        {
+          "text": "Le Grand Palais"
+        }
+      ],
+      "explication": "Napoléon fait ériger l'Arc du Carrousel (1808), la colonne Vendôme (1810) et commencer l'Arc de triomphe (1806). Les autres datent de la IIIe République."
+    },
+    {
+      "id": "hf124",
+      "text": "Quel empereur a confié à Haussmann la transformation de Paris ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Louis-Philippe"
+        },
+        {
+          "text": "Napoléon Ier"
+        },
+        {
+          "text": "Napoléon III",
+          "correct": true
+        },
+        {
+          "text": "Louis XIV"
+        }
+      ],
+      "explication": "Préfet de la Seine de 1853 à 1870, Haussmann perce les grands boulevards et crée parcs et égouts sous le Second Empire."
+    },
+    {
+      "id": "hf125",
+      "text": "Quelle cathédrale parisienne a gravement brûlé le 15 avril 2019 ?",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Reims"
+        },
+        {
+          "text": "Notre-Dame",
+          "correct": true
+        },
+        {
+          "text": "Amiens"
+        },
+        {
+          "text": "Chartres"
+        }
+      ],
+      "explication": "L'incendie détruit la flèche et la charpente de Notre-Dame de Paris. La cathédrale a rouvert au public en décembre 2024."
+    },
+    {
+      "id": "hf126",
+      "text": "En quelle année l'euro fiduciaire remplace-t-il le franc ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "1999"
+        },
+        {
+          "text": "2005"
+        },
+        {
+          "text": "2002",
+          "correct": true
+        },
+        {
+          "text": "2000"
+        }
+      ],
+      "explication": "Les pièces et billets en euros circulent à partir du 1er janvier 2002. Le franc cesse d'avoir cours légal le 17 février 2002."
+    },
+    {
+      "id": "hf127",
+      "text": "Quel traité de 1763 fait perdre à la France la Nouvelle-France au Canada ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le traité de Verdun"
+        },
+        {
+          "text": "Le traité de Paris",
+          "correct": true
+        },
+        {
+          "text": "Le traité d'Utrecht"
+        },
+        {
+          "text": "Le traité de Versailles"
+        }
+      ],
+      "explication": "À l'issue de la guerre de Sept Ans, la France cède le Canada et la rive gauche du Mississippi à la Grande-Bretagne et à l'Espagne."
+    },
+    {
+      "id": "hf128",
+      "text": "Lesquels faisaient partie des Alliés en 1944 ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Les États-Unis",
+          "correct": true
+        },
+        {
+          "text": "L'Allemagne"
+        },
+        {
+          "text": "Le Royaume-Uni",
+          "correct": true
+        },
+        {
+          "text": "L'Italie"
+        },
+        {
+          "text": "L'URSS",
+          "correct": true
+        },
+        {
+          "text": "Le Japon"
+        }
+      ],
+      "explication": "Américains, Britanniques et Soviétiques sont les grands Alliés. L'Allemagne, l'Italie et le Japon formaient l'Axe."
+    },
+    {
+      "id": "hf129",
+      "text": "Lesquels sont des pays fondateurs de la CEE en 1957 ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La Belgique",
+          "correct": true
+        },
+        {
+          "text": "Le Royaume-Uni"
+        },
+        {
+          "text": "L'Italie",
+          "correct": true
+        },
+        {
+          "text": "L'Espagne"
+        },
+        {
+          "text": "Le Luxembourg",
+          "correct": true
+        },
+        {
+          "text": "Le Danemark"
+        }
+      ],
+      "explication": "Six pays signent le traité de Rome : France, RFA, Italie, Belgique, Pays-Bas et Luxembourg. Le Royaume-Uni et le Danemark adhèrent en 1973, l'Espagne en 1986."
+    },
+    {
+      "id": "hf130",
+      "text": "Lesquels ont été guillotinés sous la Révolution ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Marat"
+        },
+        {
+          "text": "Danton",
+          "correct": true
+        },
+        {
+          "text": "Mirabeau"
+        },
+        {
+          "text": "Robespierre",
+          "correct": true
+        },
+        {
+          "text": "Napoléon"
+        },
+        {
+          "text": "Louis XVI",
+          "correct": true
+        }
+      ],
+      "explication": "Louis XVI (1793), Danton (1794) et Robespierre (1794) sont guillotinés. Marat est assassiné, Mirabeau meurt de maladie, Napoléon vit jusqu'en 1821."
+    },
+    {
+      "id": "hf131",
+      "text": "Lesquels ont été présidents de la IVe République ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Vincent Auriol",
+          "correct": true
+        },
+        {
+          "text": "Charles de Gaulle"
+        },
+        {
+          "text": "René Coty",
+          "correct": true
+        },
+        {
+          "text": "Georges Pompidou"
+        }
+      ],
+      "explication": "Vincent Auriol (1947-1954) et René Coty (1954-1959) président la IVe République. De Gaulle et Pompidou président la Ve."
+    },
+    {
+      "id": "hf132",
+      "text": "Quelle bataille navale de 1805 détruit la flotte franco-espagnole ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Lépante"
+        },
+        {
+          "text": "Aboukir"
+        },
+        {
+          "text": "Trafalgar",
+          "correct": true
+        }
+      ],
+      "explication": "Le 21 octobre 1805, l'amiral Nelson écrase au large de l'Espagne la flotte de Villeneuve, ce qui interdit à Napoléon l'invasion de l'Angleterre."
+    },
+    {
+      "id": "hf133",
+      "text": "Aliénor d'Aquitaine a été reine de France puis reine d'Angleterre.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Épouse de Louis VII, elle est reine de France (1137-1152). Après l'annulation, elle épouse Henri Plantagenêt, roi d'Angleterre en 1154."
+    },
+    {
+      "id": "hf134",
+      "text": "Quelle reine est régente à la mort d'Henri IV en 1610 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Anne d'Autriche"
+        },
+        {
+          "text": "Catherine de Médicis"
+        },
+        {
+          "text": "Marie de Médicis",
+          "correct": true
+        }
+      ],
+      "explication": "Veuve d'Henri IV, Marie de Médicis gouverne au nom de son fils Louis XIII, alors âgé de 8 ans, jusqu'en 1617."
+    },
+    {
+      "id": "hf135",
+      "text": "Quel peuple a fondé Marseille vers 600 av. J.-C. ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Les Grecs",
+          "correct": true
+        },
+        {
+          "text": "Les Phéniciens"
+        },
+        {
+          "text": "Les Romains"
+        },
+        {
+          "text": "Les Gaulois"
+        }
+      ],
+      "explication": "Des marins grecs de Phocée fondent Massalia, plus ancienne ville de France, qui commerce avec les Gaulois."
+    },
+    {
+      "id": "hf136",
+      "text": "Lesquelles étaient des plages américaines du Débarquement ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Omaha",
+          "correct": true
+        },
+        {
+          "text": "Juno"
+        },
+        {
+          "text": "Utah",
+          "correct": true
+        },
+        {
+          "text": "Sword"
+        }
+      ],
+      "explication": "Le 6 juin 1944, les Américains débarquent sur Utah et Omaha. Les Britanniques occupent Gold et Sword, les Canadiens Juno."
+    },
+    {
+      "id": "hf137",
+      "text": "Quel roi est capturé à Poitiers en 1356 pendant la guerre de Cent Ans ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Philippe VI"
+        },
+        {
+          "text": "Charles VI"
+        },
+        {
+          "text": "Charles V"
+        },
+        {
+          "text": "Jean II le Bon",
+          "correct": true
+        }
+      ],
+      "explication": "Vaincu par le Prince Noir, Jean II est emmené à Londres. Sa rançon, très lourde, pèse sur la France du temps de son fils Charles V."
+    },
+    {
+      "id": "hf138",
+      "text": "Quel ministre a rendu l'école primaire gratuite, laïque et obligatoire ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Léon Gambetta"
+        },
+        {
+          "text": "Adolphe Thiers"
+        },
+        {
+          "text": "Jules Ferry",
+          "correct": true
+        },
+        {
+          "text": "Jean Jaurès"
+        }
+      ],
+      "explication": "Les lois Ferry de 1881-1882 rendent l'école publique gratuite, puis obligatoire et laïque pour les enfants de 6 à 13 ans."
+    },
+    {
+      "id": "hf139",
+      "text": "Quel texte de 1539 impose le français dans les actes officiels ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Ord. de Villers-Cotterêts",
+          "correct": true
+        },
+        {
+          "text": "La Déclaration des droits"
+        },
+        {
+          "text": "Le Code civil"
+        },
+        {
+          "text": "L'édit de Nantes"
+        }
+      ],
+      "explication": "Signée par François Ier, l'ordonnance de Villers-Cotterêts remplace le latin par le « langage maternel français » dans les actes de justice et d'administration."
+    },
+    {
+      "id": "hf140",
+      "text": "Lesquelles de ces années sont des années de révolution en France ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "1789",
+          "correct": true
+        },
+        {
+          "text": "1815"
+        },
+        {
+          "text": "1830",
+          "correct": true
+        },
+        {
+          "text": "1914"
+        },
+        {
+          "text": "1848",
+          "correct": true
+        },
+        {
+          "text": "1962"
+        }
+      ],
+      "explication": "La France connaît des révolutions en 1789, en juillet 1830 et en février 1848. 1815 est l'année de Waterloo, 1914 de la guerre."
+    },
+    {
+      "id": "hf141",
+      "text": "Quel marquis français a combattu pour l'indépendance américaine ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Mirabeau"
+        },
+        {
+          "text": "Condorcet"
+        },
+        {
+          "text": "La Fayette",
+          "correct": true
+        }
+      ],
+      "explication": "Le marquis de La Fayette, parti en 1777, devient proche de Washington et combat à Yorktown en 1781, où la flotte française joue un rôle décisif."
+    },
+    {
+      "id": "hf142",
+      "text": "Quelle assemblée Philippe le Bel réunit-il pour la première fois en 1302 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Les Cortes"
+        },
+        {
+          "text": "Les États généraux",
+          "correct": true
+        },
+        {
+          "text": "La Convention"
+        }
+      ],
+      "explication": "En 1302, en conflit avec le pape Boniface VIII, Philippe le Bel réunit clergé, noblesse et tiers état pour obtenir leur soutien."
+    },
+    {
+      "id": "hf143",
+      "text": "Quelle statue offerte aux États-Unis par la France est inaugurée en 1886 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Penseur"
+        },
+        {
+          "text": "La statue de la Liberté",
+          "correct": true
+        },
+        {
+          "text": "Marianne"
+        },
+        {
+          "text": "Le Lion de Belfort"
+        }
+      ],
+      "explication": "Œuvre de Bartholdi, avec une structure de Gustave Eiffel, la statue de la Liberté est un cadeau pour le centenaire de l'indépendance américaine."
+    },
+    {
+      "id": "hf144",
+      "text": "Quel congrès de 1814-1815 redessine l'Europe après Napoléon ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le congrès de Berlin"
+        },
+        {
+          "text": "Le congrès de Westphalie"
+        },
+        {
+          "text": "Le congrès de Vienne",
+          "correct": true
+        }
+      ],
+      "explication": "Mené par Metternich, le congrès de Vienne restaure les anciens équilibres. Talleyrand y défend les intérêts de la France vaincue."
+    },
+    {
+      "id": "hf145",
+      "text": "Lesquels sont considérés comme pères de la construction européenne ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Robert Schuman",
+          "correct": true
+        },
+        {
+          "text": "Adolphe Thiers"
+        },
+        {
+          "text": "Jean Monnet",
+          "correct": true
+        },
+        {
+          "text": "Georges Clemenceau"
+        }
+      ],
+      "explication": "Le 9 mai 1950, Robert Schuman propose, sur l'idée de Jean Monnet, de mettre en commun le charbon et l'acier : c'est la CECA, première étape européenne."
+    },
+    {
+      "id": "hf146",
+      "text": "Quelle défaite de 1954 marque la fin de la guerre d'Indochine ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Saïgon"
+        },
+        {
+          "text": "Hanoï"
+        },
+        {
+          "text": "Cao Bang"
+        },
+        {
+          "text": "Diên Biên Phu",
+          "correct": true
+        }
+      ],
+      "explication": "Après deux mois de siège, le camp retranché de Diên Biên Phu tombe le 7 mai 1954. Les accords de Genève suivent en juillet."
+    },
+    {
+      "id": "hf147",
+      "text": "Quel traité de 1957 crée la Communauté économique européenne ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le traité de Paris"
+        },
+        {
+          "text": "Le traité de Lisbonne"
+        },
+        {
+          "text": "Le traité de Maastricht"
+        },
+        {
+          "text": "Le traité de Rome",
+          "correct": true
+        }
+      ],
+      "explication": "Signé le 25 mars 1957 par six pays dont la France, le traité de Rome fonde la CEE, ancêtre de l'Union européenne."
+    },
+    {
+      "id": "hf148",
+      "text": "Quel roi tente de fuir en 1791 mais est arrêté à Varennes ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Louis XVI",
+          "correct": true
+        },
+        {
+          "text": "Louis XVIII"
+        },
+        {
+          "text": "Louis XV"
+        },
+        {
+          "text": "Charles X"
+        }
+      ],
+      "explication": "Dans la nuit du 20 juin 1791, Louis XVI s'enfuit avec sa famille ; reconnu à Varennes-en-Argonne, il est ramené à Paris sous escorte."
+    },
+    {
+      "id": "hf149",
+      "text": "Le Mont-Saint-Michel est situé en Bretagne.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Le Mont-Saint-Michel se trouve en Normandie, dans la baie qu'il partage avec la Bretagne, à l'embouchure du Couesnon."
+    },
+    {
+      "id": "hf150",
+      "text": "En quelle année la loi de séparation des Églises et de l'État est-elle votée ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "1882"
+        },
+        {
+          "text": "1914"
+        },
+        {
+          "text": "1936"
+        },
+        {
+          "text": "1905",
+          "correct": true
+        }
+      ],
+      "explication": "La loi du 9 décembre 1905 instaure la laïcité : l'État ne reconnaît ni ne finance aucun culte et garantit la liberté de conscience."
+    },
+    {
+      "id": "hf151",
+      "text": "Qui est couronné roi des Francs en 751, premier carolingien ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Clovis"
+        },
+        {
+          "text": "Pépin le Bref",
+          "correct": true
+        },
+        {
+          "text": "Hugues Capet"
+        },
+        {
+          "text": "Charles Martel"
+        }
+      ],
+      "explication": "Pépin le Bref écarte le dernier Mérovingien avec l'appui du pape. Son fils Charlemagne portera la dynastie carolingienne à son apogée."
+    },
+    {
+      "id": "hf152",
+      "text": "Lesquels sont des édifices gothiques ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La cathédrale de Chartres",
+          "correct": true
+        },
+        {
+          "text": "Le Sacré-Cœur"
+        },
+        {
+          "text": "La cathédrale d'Amiens",
+          "correct": true
+        },
+        {
+          "text": "Saint-Sernin de Toulouse"
+        },
+        {
+          "text": "La Sainte-Chapelle",
+          "correct": true
+        },
+        {
+          "text": "Le Panthéon"
+        }
+      ],
+      "explication": "Chartres, Amiens et la Sainte-Chapelle relèvent du gothique. Saint-Sernin est roman, le Sacré-Cœur néo-byzantin et le Panthéon néoclassique."
+    },
+    {
+      "id": "hf153",
+      "text": "Quel artiste italien François Ier a-t-il accueilli à Amboise ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Raphaël"
+        },
+        {
+          "text": "Michel-Ange"
+        },
+        {
+          "text": "Botticelli"
+        },
+        {
+          "text": "Léonard de Vinci",
+          "correct": true
+        }
+      ],
+      "explication": "Installé en 1516 au manoir du Clos Lucé, près d'Amboise, Léonard de Vinci y meurt en 1519 ; il avait apporté la Joconde."
+    },
+    {
+      "id": "hf154",
+      "text": "Quel général entre dans Paris en août 1944 avec la 2e DB ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Jean de Lattre"
+        },
+        {
+          "text": "Alphonse Juin"
+        },
+        {
+          "text": "Henri Giraud"
+        },
+        {
+          "text": "Philippe Leclerc",
+          "correct": true
+        }
+      ],
+      "explication": "Le général Leclerc de Hauteclocque commande la 2e division blindée, qui entre dans la capitale le 24-25 août, avec l'aide des FFI."
+    },
+    {
+      "id": "hf155",
+      "text": "Quelle bataille de 1415 voit la chevalerie française écrasée par Henri V ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Crécy"
+        },
+        {
+          "text": "Azincourt",
+          "correct": true
+        },
+        {
+          "text": "Bouvines"
+        },
+        {
+          "text": "Castillon"
+        }
+      ],
+      "explication": "À Azincourt, les archers anglais, protégés par des pieux, déciment la cavalerie française enlisée dans la boue, lors de la guerre de Cent Ans."
+    },
+    {
+      "id": "hf156",
+      "text": "En quelle année a lieu la bataille d'Alésia ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "476 ap. J.-C."
+        },
+        {
+          "text": "121 av. J.-C."
+        },
+        {
+          "text": "52 av. J.-C.",
+          "correct": true
+        },
+        {
+          "text": "52 ap. J.-C."
+        }
+      ],
+      "explication": "En 52 av. J.-C., César enferme Vercingétorix dans Alésia et bat l'armée gauloise de secours, ce qui achève la conquête de la Gaule."
+    },
+    {
+      "id": "hf157",
+      "text": "Lesquels sont des mois du calendrier républicain ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Thermidor",
+          "correct": true
+        },
+        {
+          "text": "Mars"
+        },
+        {
+          "text": "Brumaire",
+          "correct": true
+        },
+        {
+          "text": "Décembre"
+        },
+        {
+          "text": "Germinal",
+          "correct": true
+        },
+        {
+          "text": "Octobre"
+        }
+      ],
+      "explication": "Le calendrier révolutionnaire (1793-1805) a des mois comme Thermidor (chaleur), Brumaire (brume) et Germinal (germination)."
+    },
+    {
+      "id": "hf158",
+      "text": "Quel roi est fait prisonnier à la bataille de Pavie en 1525 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "François Ier",
+          "correct": true
+        },
+        {
+          "text": "Charles VIII"
+        },
+        {
+          "text": "Louis XII"
+        },
+        {
+          "text": "Henri II"
+        }
+      ],
+      "explication": "Battu à Pavie par les troupes de Charles Quint, François Ier est emprisonné à Madrid et ne sera libéré qu'en 1526 par le traité de Madrid."
+    },
+    {
+      "id": "hf159",
+      "text": "Quel roi fait arrêter les Templiers en 1307 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Philippe le Bel",
+          "correct": true
+        },
+        {
+          "text": "Louis IX"
+        },
+        {
+          "text": "Charles V"
+        },
+        {
+          "text": "Philippe Auguste"
+        }
+      ],
+      "explication": "Philippe IV le Bel, endetté, fait arrêter les Templiers le 13 octobre 1307 et obtient la dissolution de l'ordre en 1312."
+    },
+    {
+      "id": "hf160",
+      "text": "Quel ingénieur de Louis XIV a bâti ou amélioré des places fortes ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Louvois"
+        },
+        {
+          "text": "Vauban",
+          "correct": true
+        },
+        {
+          "text": "Colbert"
+        }
+      ],
+      "explication": "Le maréchal de Vauban modernise plus de 150 places fortes du royaume ; douze de ses sites sont inscrits à l'UNESCO."
+    },
+    {
+      "id": "hf161",
+      "text": "Quelle guerre s'achève avec les accords d'Évian en 1962 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La guerre d'Algérie",
+          "correct": true
+        },
+        {
+          "text": "La guerre de Corée"
+        },
+        {
+          "text": "La guerre d'Indochine"
+        }
+      ],
+      "explication": "Les accords d'Évian (18 mars 1962) instaurent le cessez-le-feu. L'Algérie devient indépendante le 5 juillet 1962 après 132 ans de présence française."
+    },
+    {
+      "id": "hf162",
+      "text": "Quel mois du calendrier révolutionnaire suit Brumaire ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Germinal"
+        },
+        {
+          "text": "Nivôse"
+        },
+        {
+          "text": "Thermidor"
+        },
+        {
+          "text": "Frimaire",
+          "correct": true
+        }
+      ],
+      "explication": "L'automne républicain compte Vendémiaire, Brumaire et Frimaire. Les noms évoquent le climat ou les travaux agricoles ; Frimaire vient de « frimas »."
+    },
+    {
+      "id": "hf163",
+      "text": "Quel État déclare la guerre à la France en 1870 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La Russie"
+        },
+        {
+          "text": "La Prusse",
+          "correct": true
+        },
+        {
+          "text": "L'Autriche"
+        }
+      ],
+      "explication": "Déclenchée par la France de Napoléon III (candidature Hohenzollern, dépêche d'Ems), la guerre se solde par la défaite de Sedan et la chute de l'Empire."
     }
   ]
 }

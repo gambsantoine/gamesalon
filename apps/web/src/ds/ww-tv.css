@@ -3,6 +3,7 @@
 .ww-tv[data-size="md"] { --av: 74; --nm: 21; --cw: 160; --ex: 78; }
 .ww-tv[data-size="sm"] { --av: 66; --nm: 18; --cw: 140; --ex: 72; }
 .ww-tv[data-size="xs"] { --av: 54; --nm: 16; --cw: 124; --ex: 66; }
+.ww-tv[data-size="xxs"] { --av: 44; --nm: 15; --cw: 108; --ex: 60; }
 .ww-tv .ds-screen { flex: 1; }
 .ww-tv .ds-body { max-width: none; padding: 0; overflow: hidden; align-items: stretch; justify-content: stretch; text-align: initial; gap: 0; }
 .ww-tv .ds-foot { max-width: calc(1320 * var(--s)); }
@@ -22,7 +23,7 @@
 .wwtv-village { position: relative; min-width: 0; min-height: 0; }
 
 /* Sièges : l'avatar est posé sur l'ovale (--cx, --cy de -1 à 1) ; pseudo, rôle et votants pendent dessous. */
-.wwtv-seats { position: absolute; margin: 0; padding: 0; list-style: none; inset: calc(var(--av) / 2 * var(--s) + 6px) max(calc(var(--cw) * .5 * var(--s)), 84px) calc((var(--av) / 2 + var(--ex)) * var(--s)); }
+.wwtv-seats { position: absolute; margin: 0; padding: 0; list-style: none; inset: calc(var(--av) * .62 * var(--s) + max(8px, calc(14 * var(--s)))) max(calc(var(--cw) * .5 * var(--s)), 84px) calc((var(--av) / 2 + var(--ex)) * var(--s)); }
 .wwtv-seats::before { content: ""; position: absolute; inset: 0; border: calc(2 * var(--s)) dashed rgba(139,107,255,.35); border-radius: 50%; pointer-events: none; }
 .wwtv-seat { position: absolute; left: calc(50% + var(--cx) * 50%); top: calc(50% + var(--cy) * 50%); transform: translate(-50%, calc(var(--av) / -2 * var(--s))); width: calc(var(--cw) * 1.3 * var(--s)); display: flex; flex-direction: column; align-items: center; gap: calc(5 * var(--s)); text-align: center; transition: opacity .6s, filter .6s; }
 .wwtv-av { position: relative; display: inline-flex; border-radius: 50%; transition: box-shadow .3s; }

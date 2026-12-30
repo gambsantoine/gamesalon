@@ -10,331 +10,634 @@
       "text": "Le Web et Internet, c'est exactement la même chose.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Internet est le réseau mondial de machines ; le Web n'est qu'un service qui y circule (pages en HTTP), comme le sont aussi l'e-mail ou la messagerie."
     },
     {
       "id": "te03",
       "text": "Un octet est composé de 8 bits.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Un octet (byte) regroupe 8 bits, ce qui permet de coder 256 valeurs différentes."
     },
     {
       "id": "te04",
       "text": "Lesquels servent à brancher un écran ?",
       "seconds": 25,
       "choices": [
-        {"text": "Un câble HDMI", "correct": true},
-        {"text": "Un câble Ethernet"},
-        {"text": "Un câble VGA", "correct": true},
-        {"text": "Un jack audio"}
-      ]
+        {
+          "text": "Un câble HDMI",
+          "correct": true
+        },
+        {
+          "text": "Un câble Ethernet"
+        },
+        {
+          "text": "Un câble VGA",
+          "correct": true
+        },
+        {
+          "text": "Un jack audio"
+        }
+      ],
+      "explication": "HDMI et VGA transportent un signal vidéo vers un écran. L'Ethernet sert au réseau et le jack audio ne transporte que du son."
     },
     {
       "id": "te05",
       "text": "Un SSD contient des disques magnétiques qui tournent.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Un SSD stocke les données dans des puces de mémoire flash, sans pièce mobile ; ce sont les disques durs (HDD) qui ont des plateaux magnétiques."
     },
     {
       "id": "te06",
       "text": "Que garantit le cadenas affiché dans la barre d'adresse d'un navigateur ?",
       "seconds": 20,
       "choices": [
-        {"text": "Un site français"},
-        {"text": "Un site toujours honnête"},
-        {"text": "Un échange chiffré", "correct": true},
-        {"text": "L'absence de virus"}
-      ]
+        {
+          "text": "Un site français"
+        },
+        {
+          "text": "Un site toujours honnête"
+        },
+        {
+          "text": "Un échange chiffré",
+          "correct": true
+        },
+        {
+          "text": "L'absence de virus"
+        }
+      ],
+      "explication": "Le cadenas indique une connexion chiffrée (HTTPS) entre vous et le site ; il ne dit rien de son honnêteté, un site frauduleux peut aussi l'avoir."
     },
     {
       "id": "te07",
       "text": "Linux est un système d'exploitation développé par Microsoft.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Linux a été lancé en 1991 par Linus Torvalds, alors étudiant finlandais, et il est développé de façon collaborative, pas par Microsoft."
     },
     {
       "id": "te08",
       "text": "Lesquels sont des systèmes d'exploitation ?",
       "seconds": 25,
       "choices": [
-        {"text": "Firefox"},
-        {"text": "Linux", "correct": true},
-        {"text": "HDMI"},
-        {"text": "Windows", "correct": true},
-        {"text": "Android", "correct": true},
-        {"text": "Python"}
-      ]
+        {
+          "text": "Firefox"
+        },
+        {
+          "text": "Linux",
+          "correct": true
+        },
+        {
+          "text": "HDMI"
+        },
+        {
+          "text": "Windows",
+          "correct": true
+        },
+        {
+          "text": "Android",
+          "correct": true
+        },
+        {
+          "text": "Python"
+        }
+      ],
+      "explication": "Linux, Windows et Android gèrent le matériel et lancent les programmes. Firefox est un navigateur, HDMI un connecteur, Python un langage."
     },
     {
       "id": "te09",
       "text": "L'e-mail existait déjà avant l'invention du Web.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le courrier électronique date de 1971 (Ray Tomlinson, sur ARPANET), alors que le Web a été inventé en 1989 au CERN."
     },
     {
       "id": "te11",
       "text": "Le protocole HTTPS chiffre les échanges entre le navigateur et le site.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le HTTPS ajoute une couche de chiffrement (TLS) au HTTP : quelqu'un qui intercepte les échanges ne peut pas les lire."
     },
     {
       "id": "te12",
       "text": "Lesquels sont des langages de programmation ?",
       "seconds": 25,
       "choices": [
-        {"text": "JavaScript", "correct": true},
-        {"text": "Rust", "correct": true},
-        {"text": "Chrome"},
-        {"text": "Wi-Fi"},
-        {"text": "Linux"},
-        {"text": "Python", "correct": true}
-      ]
+        {
+          "text": "JavaScript",
+          "correct": true
+        },
+        {
+          "text": "Rust",
+          "correct": true
+        },
+        {
+          "text": "Chrome"
+        },
+        {
+          "text": "Wi-Fi"
+        },
+        {
+          "text": "Linux"
+        },
+        {
+          "text": "Python",
+          "correct": true
+        }
+      ],
+      "explication": "JavaScript, Rust et Python sont des langages de programmation. Chrome est un navigateur, le Wi-Fi une technologie réseau, Linux un système."
     },
     {
       "id": "te13",
       "text": "Que signifie « CPU » ?",
       "seconds": 12,
       "choices": [
-        {"text": "Control Program Utility"},
-        {"text": "Central Processing Unit", "correct": true},
-        {"text": "Computer Personal Unit"}
-      ]
+        {
+          "text": "Control Program Utility"
+        },
+        {
+          "text": "Central Processing Unit",
+          "correct": true
+        },
+        {
+          "text": "Computer Personal Unit"
+        }
+      ],
+      "explication": "CPU vient de l'anglais Central Processing Unit : c'est le processeur, qui exécute les instructions des programmes."
     },
     {
       "id": "te14",
       "text": "Comment s'appellent les petits carrés qui composent une image numérique ?",
       "seconds": 20,
       "choices": [
-        {"text": "Des pixels", "correct": true},
-        {"text": "Des voxels"},
-        {"text": "Des pings"},
-        {"text": "Des cookies"}
-      ]
+        {
+          "text": "Des pixels",
+          "correct": true
+        },
+        {
+          "text": "Des voxels"
+        },
+        {
+          "text": "Des pings"
+        },
+        {
+          "text": "Des cookies"
+        }
+      ],
+      "explication": "Un pixel (picture element) est le plus petit point d'une image numérique ; le voxel est son équivalent en 3D."
     },
     {
       "id": "te15",
       "text": "Quel appareil relie votre réseau domestique à Internet ?",
       "seconds": 12,
       "choices": [
-        {"text": "Le routeur (la box)", "correct": true},
-        {"text": "Le microphone"},
-        {"text": "Le moniteur"}
-      ]
+        {
+          "text": "Le routeur (la box)",
+          "correct": true
+        },
+        {
+          "text": "Le microphone"
+        },
+        {
+          "text": "Le moniteur"
+        }
+      ],
+      "explication": "Le routeur (la box) fait le lien entre le réseau local de la maison et celui du fournisseur d'accès, donc Internet."
     },
     {
       "id": "te16",
       "text": "Qu'est-ce qu'un « bug » en informatique ?",
       "seconds": 12,
       "choices": [
-        {"text": "Une marque d'ordinateur"},
-        {"text": "Un type de câble"},
-        {"text": "Une erreur dans un programme", "correct": true}
-      ]
+        {
+          "text": "Une marque d'ordinateur"
+        },
+        {
+          "text": "Un type de câble"
+        },
+        {
+          "text": "Une erreur dans un programme",
+          "correct": true
+        }
+      ],
+      "explication": "Un bug est un défaut de programmation qui provoque un comportement inattendu ; le terme vient du mot anglais pour « insecte »."
     },
     {
       "id": "te17",
       "text": "Lesquelles sont des menaces informatiques ?",
       "seconds": 25,
       "choices": [
-        {"text": "Une sauvegarde"},
-        {"text": "Un virus", "correct": true},
-        {"text": "Un rançongiciel", "correct": true},
-        {"text": "Un ver", "correct": true},
-        {"text": "Un antivirus"},
-        {"text": "Un pare-feu"}
-      ]
+        {
+          "text": "Une sauvegarde"
+        },
+        {
+          "text": "Un virus",
+          "correct": true
+        },
+        {
+          "text": "Un rançongiciel",
+          "correct": true
+        },
+        {
+          "text": "Un ver",
+          "correct": true
+        },
+        {
+          "text": "Un antivirus"
+        },
+        {
+          "text": "Un pare-feu"
+        }
+      ],
+      "explication": "Virus, ver et rançongiciel sont des logiciels malveillants. Sauvegarde, antivirus et pare-feu sont au contraire des protections."
     },
     {
       "id": "te18",
       "text": "Que fait un pare-feu (firewall) ?",
       "seconds": 12,
       "choices": [
-        {"text": "Il filtre les connexions", "correct": true},
-        {"text": "Il compresse les vidéos"},
-        {"text": "Il nettoie l'écran"}
-      ]
+        {
+          "text": "Il filtre les connexions",
+          "correct": true
+        },
+        {
+          "text": "Il compresse les vidéos"
+        },
+        {
+          "text": "Il nettoie l'écran"
+        }
+      ],
+      "explication": "Un pare-feu examine le trafic réseau et bloque ou autorise les connexions selon des règles, pour limiter les intrusions."
     },
     {
       "id": "te19",
       "text": "Dans l'adresse e-mail nom@exemple.fr, comment s'appelle la partie « exemple.fr » ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le protocole"},
-        {"text": "Le nom de domaine", "correct": true},
-        {"text": "Le mot de passe"},
-        {"text": "L'extension du fichier"}
-      ]
+        {
+          "text": "Le protocole"
+        },
+        {
+          "text": "Le nom de domaine",
+          "correct": true
+        },
+        {
+          "text": "Le mot de passe"
+        },
+        {
+          "text": "L'extension du fichier"
+        }
+      ],
+      "explication": "Après l'arobase vient le nom de domaine, qui identifie l'organisation ou le fournisseur qui héberge la messagerie."
     },
     {
       "id": "te20",
       "text": "À quoi sert un antivirus ?",
       "seconds": 12,
       "choices": [
-        {"text": "À augmenter la mémoire"},
-        {"text": "À refroidir le processeur"},
-        {"text": "À détecter les malwares", "correct": true}
-      ]
+        {
+          "text": "À augmenter la mémoire"
+        },
+        {
+          "text": "À refroidir le processeur"
+        },
+        {
+          "text": "À détecter les malwares",
+          "correct": true
+        }
+      ],
+      "explication": "Un antivirus analyse fichiers et programmes pour repérer les logiciels malveillants connus ou suspects et les neutraliser."
     },
     {
       "id": "te21",
       "text": "Combien d'octets représente une série de 16 bits ?",
       "seconds": 20,
       "choices": [
-        {"text": "4"},
-        {"text": "16"},
-        {"text": "2", "correct": true},
-        {"text": "1"}
-      ]
+        {
+          "text": "4"
+        },
+        {
+          "text": "16"
+        },
+        {
+          "text": "2",
+          "correct": true
+        },
+        {
+          "text": "1"
+        }
+      ],
+      "explication": "Un octet fait 8 bits ; 16 bits font donc 16 ÷ 8 = 2 octets."
     },
     {
       "id": "te22",
       "text": "Que mesure le hertz (Hz) ?",
       "seconds": 12,
       "choices": [
-        {"text": "Une tension électrique"},
-        {"text": "Une fréquence", "correct": true},
-        {"text": "Une quantité de données"}
-      ]
+        {
+          "text": "Une tension électrique"
+        },
+        {
+          "text": "Une fréquence",
+          "correct": true
+        },
+        {
+          "text": "Une quantité de données"
+        }
+      ],
+      "explication": "Le hertz mesure le nombre de cycles par seconde, par exemple la cadence d'un processeur ou le rafraîchissement d'un écran."
     },
     {
       "id": "te23",
       "text": "Lesquels ont contribué à l'histoire de l'informatique ?",
       "seconds": 25,
       "choices": [
-        {"text": "Ada Lovelace", "correct": true},
-        {"text": "Charles Babbage", "correct": true},
-        {"text": "Louis Pasteur"},
-        {"text": "Alan Turing", "correct": true},
-        {"text": "Johannes Gutenberg"},
-        {"text": "Marie Curie"}
-      ]
+        {
+          "text": "Ada Lovelace",
+          "correct": true
+        },
+        {
+          "text": "Charles Babbage",
+          "correct": true
+        },
+        {
+          "text": "Louis Pasteur"
+        },
+        {
+          "text": "Alan Turing",
+          "correct": true
+        },
+        {
+          "text": "Johannes Gutenberg"
+        },
+        {
+          "text": "Marie Curie"
+        }
+      ],
+      "explication": "Babbage a conçu la machine analytique, Lovelace y a écrit le premier algorithme et Turing a posé les bases théoriques de l'informatique."
     },
     {
       "id": "te24",
       "text": "Que désigne une URL ?",
       "seconds": 12,
       "choices": [
-        {"text": "Un câble réseau"},
-        {"text": "Un type de processeur"},
-        {"text": "L'adresse d'une page web", "correct": true}
-      ]
+        {
+          "text": "Un câble réseau"
+        },
+        {
+          "text": "Un type de processeur"
+        },
+        {
+          "text": "L'adresse d'une page web",
+          "correct": true
+        }
+      ],
+      "explication": "Une URL (Uniform Resource Locator) indique où trouver une ressource sur le web : protocole, domaine et chemin."
     },
     {
       "id": "te25",
       "text": "Qu'est-ce qu'un cookie sur le web ?",
       "seconds": 12,
       "choices": [
-        {"text": "Un virus destructeur"},
-        {"text": "Un petit fichier du site", "correct": true},
-        {"text": "Un câble réseau"}
-      ]
+        {
+          "text": "Un virus destructeur"
+        },
+        {
+          "text": "Un petit fichier du site",
+          "correct": true
+        },
+        {
+          "text": "Un câble réseau"
+        }
+      ],
+      "explication": "Un cookie est un petit fichier texte déposé par un site dans le navigateur, pour mémoriser une session ou des préférences."
     },
     {
       "id": "te27",
       "text": "Que signifie « open source » ?",
       "seconds": 12,
       "choices": [
-        {"text": "Code consultable et modifiable", "correct": true},
-        {"text": "Logiciel sans mot de passe"},
-        {"text": "Logiciel toujours gratuit"}
-      ]
+        {
+          "text": "Code consultable et modifiable",
+          "correct": true
+        },
+        {
+          "text": "Logiciel sans mot de passe"
+        },
+        {
+          "text": "Logiciel toujours gratuit"
+        }
+      ],
+      "explication": "Un logiciel open source publie son code source, qui peut être lu, modifié et redistribué ; il n'est pas forcément gratuit."
     },
     {
       "id": "te28",
       "text": "Lesquelles sont des unités d'information ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le hertz"},
-        {"text": "Le watt"},
-        {"text": "Le gigaoctet", "correct": true},
-        {"text": "L'octet", "correct": true},
-        {"text": "Le mètre"},
-        {"text": "Le bit", "correct": true}
-      ]
+        {
+          "text": "Le hertz"
+        },
+        {
+          "text": "Le watt"
+        },
+        {
+          "text": "Le gigaoctet",
+          "correct": true
+        },
+        {
+          "text": "L'octet",
+          "correct": true
+        },
+        {
+          "text": "Le mètre"
+        },
+        {
+          "text": "Le bit",
+          "correct": true
+        }
+      ],
+      "explication": "Bit, octet et gigaoctet mesurent une quantité d'information. Hertz, watt et mètre mesurent fréquence, puissance et longueur."
     },
     {
       "id": "te29",
       "text": "Quel programme se fait passer pour légitime mais cache une menace ?",
       "seconds": 12,
       "choices": [
-        {"text": "Un pare-feu"},
-        {"text": "Un pilote"},
-        {"text": "Un cheval de Troie", "correct": true}
-      ]
+        {
+          "text": "Un pare-feu"
+        },
+        {
+          "text": "Un pilote"
+        },
+        {
+          "text": "Un cheval de Troie",
+          "correct": true
+        }
+      ],
+      "explication": "Comme le cheval de bois de la guerre de Troie, ce malware se présente comme un programme utile pour se faire installer."
     },
     {
       "id": "te30",
       "text": "Dans l'adresse https://www.exemple.fr, à quoi correspond « https » ?",
       "seconds": 20,
       "choices": [
-        {"text": "Au port"},
-        {"text": "Au chemin de la page"},
-        {"text": "Au nom de domaine"},
-        {"text": "Au protocole", "correct": true}
-      ]
+        {
+          "text": "Au port"
+        },
+        {
+          "text": "Au chemin de la page"
+        },
+        {
+          "text": "Au nom de domaine"
+        },
+        {
+          "text": "Au protocole",
+          "correct": true
+        }
+      ],
+      "explication": "« https » désigne le protocole de communication (HyperText Transfer Protocol Secure), placé avant « :// »."
     },
     {
       "id": "te31",
       "text": "Combien de valeurs différentes un octet peut-il coder ?",
       "seconds": 15,
       "choices": [
-        {"text": "512"},
-        {"text": "64"},
-        {"text": "256", "correct": true},
-        {"text": "128"}
-      ]
+        {
+          "text": "512"
+        },
+        {
+          "text": "64"
+        },
+        {
+          "text": "256",
+          "correct": true
+        },
+        {
+          "text": "128"
+        }
+      ],
+      "explication": "Un octet compte 8 bits, donc 2⁸ = 256 combinaisons, de 0 à 255."
     },
     {
       "id": "te32",
       "text": "Quel mathématicien britannique a joué un rôle clé dans le décryptage d'Enigma ?",
       "seconds": 15,
       "choices": [
-        {"text": "Alan Turing", "correct": true},
-        {"text": "Charles Darwin"},
-        {"text": "Isaac Newton"},
-        {"text": "Stephen Hawking"}
-      ]
+        {
+          "text": "Alan Turing",
+          "correct": true
+        },
+        {
+          "text": "Charles Darwin"
+        },
+        {
+          "text": "Isaac Newton"
+        },
+        {
+          "text": "Stephen Hawking"
+        }
+      ],
+      "explication": "Alan Turing a dirigé à Bletchley Park des travaux qui ont permis de casser les messages chiffrés par la machine allemande Enigma."
     },
     {
       "id": "te33",
       "text": "Lesquels sont de bons réflexes pour les mots de passe ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le réutiliser partout"},
-        {"text": "Un mot de passe long et unique", "correct": true},
-        {"text": "La double authentification", "correct": true},
-        {"text": "Le noter sur un post-it"},
-        {"text": "Un coffre-fort numérique", "correct": true},
-        {"text": "Prendre sa date de naissance"}
-      ]
+        {
+          "text": "Le réutiliser partout"
+        },
+        {
+          "text": "Un mot de passe long et unique",
+          "correct": true
+        },
+        {
+          "text": "La double authentification",
+          "correct": true
+        },
+        {
+          "text": "Le noter sur un post-it"
+        },
+        {
+          "text": "Un coffre-fort numérique",
+          "correct": true
+        },
+        {
+          "text": "Prendre sa date de naissance"
+        }
+      ],
+      "explication": "Un mot de passe long et unique, un gestionnaire de mots de passe et la double authentification limitent les risques ; réutiliser ou noter son code les augmente."
     },
     {
       "id": "te34",
       "text": "Que signifie « USB » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Ultra Speed Box"},
-        {"text": "United System Base"},
-        {"text": "Unique Storage Block"},
-        {"text": "Universal Serial Bus", "correct": true}
-      ]
+        {
+          "text": "Ultra Speed Box"
+        },
+        {
+          "text": "United System Base"
+        },
+        {
+          "text": "Unique Storage Block"
+        },
+        {
+          "text": "Universal Serial Bus",
+          "correct": true
+        }
+      ],
+      "explication": "USB signifie Universal Serial Bus (bus série universel), une norme de connexion apparue au milieu des années 1990."
     },
     {
       "id": "te35",
@@ -342,113 +645,223 @@
       "image": "/quiz/tech-internet/te35.png",
       "seconds": 20,
       "choices": [
-        {"text": "Un code ASCII"},
-        {"text": "Un code QR", "correct": true},
-        {"text": "Un code PIN"},
-        {"text": "Un code Morse"}
-      ]
+        {
+          "text": "Un code ASCII"
+        },
+        {
+          "text": "Un code QR",
+          "correct": true
+        },
+        {
+          "text": "Un code PIN"
+        },
+        {
+          "text": "Un code Morse"
+        }
+      ],
+      "explication": "Le code QR (Quick Response), inventé en 1994 par l'entreprise japonaise Denso Wave, se lit avec l'appareil photo d'un téléphone."
     },
     {
       "id": "te36",
       "text": "En quelle année a eu lieu le premier échange sur ARPANET, ancêtre d'Internet ?",
       "seconds": 15,
       "choices": [
-        {"text": "1989"},
-        {"text": "1969", "correct": true},
-        {"text": "1979"},
-        {"text": "1959"}
-      ]
+        {
+          "text": "1989"
+        },
+        {
+          "text": "1969",
+          "correct": true
+        },
+        {
+          "text": "1979"
+        },
+        {
+          "text": "1959"
+        }
+      ],
+      "explication": "Le premier message a été échangé en octobre 1969 entre deux ordinateurs d'ARPANET, à l'UCLA et à Stanford."
     },
     {
       "id": "te37",
       "text": "Lesquels sont des supports de stockage ?",
       "seconds": 25,
       "choices": [
-        {"text": "Une clé USB", "correct": true},
-        {"text": "Un clavier"},
-        {"text": "Un routeur"},
-        {"text": "Une carte SD", "correct": true},
-        {"text": "Un écran"},
-        {"text": "Un disque dur", "correct": true}
-      ]
+        {
+          "text": "Une clé USB",
+          "correct": true
+        },
+        {
+          "text": "Un clavier"
+        },
+        {
+          "text": "Un routeur"
+        },
+        {
+          "text": "Une carte SD",
+          "correct": true
+        },
+        {
+          "text": "Un écran"
+        },
+        {
+          "text": "Un disque dur",
+          "correct": true
+        }
+      ],
+      "explication": "Clé USB, carte SD et disque dur conservent des données. Clavier et écran sont des périphériques, le routeur un équipement réseau."
     },
     {
       "id": "te38",
       "text": "Qui a écrit au XIXᵉ siècle ce qu'on considère comme le premier programme ?",
       "seconds": 15,
       "choices": [
-        {"text": "Hedy Lamarr"},
-        {"text": "Grace Hopper"},
-        {"text": "Ada Lovelace", "correct": true},
-        {"text": "Marie Curie"}
-      ]
+        {
+          "text": "Hedy Lamarr"
+        },
+        {
+          "text": "Grace Hopper"
+        },
+        {
+          "text": "Ada Lovelace",
+          "correct": true
+        },
+        {
+          "text": "Marie Curie"
+        }
+      ],
+      "explication": "En 1843, Ada Lovelace publie un algorithme destiné à la machine analytique de Babbage : c'est considéré comme le premier programme."
     },
     {
       "id": "te40",
       "text": "Quel savant français a inventé la Pascaline en 1642 ?",
       "seconds": 12,
       "choices": [
-        {"text": "Louis Pasteur"},
-        {"text": "Blaise Pascal", "correct": true},
-        {"text": "René Descartes"}
-      ]
+        {
+          "text": "Louis Pasteur"
+        },
+        {
+          "text": "Blaise Pascal",
+          "correct": true
+        },
+        {
+          "text": "René Descartes"
+        }
+      ],
+      "explication": "Blaise Pascal a conçu à 19 ans la Pascaline, machine à additionner et soustraire, pour aider son père, collecteur d'impôts."
     },
     {
       "id": "te41",
       "text": "Qui a inventé le Web au CERN à la fin des années 1980 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Linus Torvalds"},
-        {"text": "Bill Gates"},
-        {"text": "Alan Turing"},
-        {"text": "Tim Berners-Lee", "correct": true}
-      ]
+        {
+          "text": "Linus Torvalds"
+        },
+        {
+          "text": "Bill Gates"
+        },
+        {
+          "text": "Alan Turing"
+        },
+        {
+          "text": "Tim Berners-Lee",
+          "correct": true
+        }
+      ],
+      "explication": "En 1989 au CERN, Tim Berners-Lee propose le World Wide Web, puis développe HTTP, HTML et le premier navigateur."
     },
     {
       "id": "te42",
       "text": "Comment appelle-t-on une structure de données hiérarchique avec une racine et des branches ?",
       "seconds": 20,
       "choices": [
-        {"text": "Une file"},
-        {"text": "Une pile"},
-        {"text": "Un arbre", "correct": true},
-        {"text": "Un tableau"}
-      ]
+        {
+          "text": "Une file"
+        },
+        {
+          "text": "Une pile"
+        },
+        {
+          "text": "Un arbre",
+          "correct": true
+        },
+        {
+          "text": "Un tableau"
+        }
+      ],
+      "explication": "Un arbre part d'une racine et se divise en branches puis en feuilles ; on le retrouve dans l'arborescence des dossiers ou le HTML."
     },
     {
       "id": "te43",
       "text": "Quel préfixe désigne la plus grande quantité ?",
       "seconds": 15,
       "choices": [
-        {"text": "Kilo"},
-        {"text": "Méga"},
-        {"text": "Giga"},
-        {"text": "Téra", "correct": true}
-      ]
+        {
+          "text": "Kilo"
+        },
+        {
+          "text": "Méga"
+        },
+        {
+          "text": "Giga"
+        },
+        {
+          "text": "Téra",
+          "correct": true
+        }
+      ],
+      "explication": "Kilo = mille, méga = million, giga = milliard, téra = mille milliards : le téra est le plus grand de ces préfixes."
     },
     {
       "id": "te44",
       "text": "Lesquels sont des périphériques d'entrée ?",
       "seconds": 30,
       "choices": [
-        {"text": "Imprimante"},
-        {"text": "Microphone", "correct": true},
-        {"text": "Souris", "correct": true},
-        {"text": "Clavier", "correct": true},
-        {"text": "Haut-parleur"},
-        {"text": "Écran"}
-      ]
+        {
+          "text": "Imprimante"
+        },
+        {
+          "text": "Microphone",
+          "correct": true
+        },
+        {
+          "text": "Souris",
+          "correct": true
+        },
+        {
+          "text": "Clavier",
+          "correct": true
+        },
+        {
+          "text": "Haut-parleur"
+        },
+        {
+          "text": "Écran"
+        }
+      ],
+      "explication": "Un périphérique d'entrée envoie des données à l'ordinateur : micro, souris, clavier. Imprimante, haut-parleur et écran les restituent."
     },
     {
       "id": "te45",
       "text": "Quelle est la plus petite unité d'information numérique ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le hertz"},
-        {"text": "Le bit", "correct": true},
-        {"text": "Le pixel"},
-        {"text": "L'octet"}
-      ]
+        {
+          "text": "Le hertz"
+        },
+        {
+          "text": "Le bit",
+          "correct": true
+        },
+        {
+          "text": "Le pixel"
+        },
+        {
+          "text": "L'octet"
+        }
+      ],
+      "explication": "Un bit ne prend que deux valeurs, 0 ou 1 : c'est l'unité de base de l'information numérique ; l'octet en regroupe 8."
     },
     {
       "id": "te46",
@@ -456,669 +869,2647 @@
       "image": "/quiz/tech-internet/te46.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Un câble Ethernet", "correct": true},
-        {"text": "Un câble jack audio"},
-        {"text": "Un câble HDMI"},
-        {"text": "Un câble USB"}
-      ]
+        {
+          "text": "Un câble Ethernet",
+          "correct": true
+        },
+        {
+          "text": "Un câble jack audio"
+        },
+        {
+          "text": "Un câble HDMI"
+        },
+        {
+          "text": "Un câble USB"
+        }
+      ],
+      "explication": "Le connecteur RJ45 (à gauche, sur le câble bleu) équipe les câbles Ethernet ; les autres, plus petits, sont des connecteurs téléphoniques."
     },
     {
       "id": "te47",
       "text": "Quel terminal français lancé en 1982 donnait accès à des services en ligne ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le Bibop"},
-        {"text": "Le Walkman"},
-        {"text": "Le Minitel", "correct": true},
-        {"text": "Le Tamagotchi"}
-      ]
+        {
+          "text": "Le Bibop"
+        },
+        {
+          "text": "Le Walkman"
+        },
+        {
+          "text": "Le Minitel",
+          "correct": true
+        },
+        {
+          "text": "Le Tamagotchi"
+        }
+      ],
+      "explication": "Le Minitel, déployé par les PTT à partir de 1982, a donné accès à l'annuaire et à des services en ligne bien avant le Web grand public."
     },
     {
       "id": "te48",
       "text": "Lesquelles de ces technologies fonctionnent sans fil ?",
       "seconds": 25,
       "choices": [
-        {"text": "L'Ethernet"},
-        {"text": "La 5G", "correct": true},
-        {"text": "Le Bluetooth", "correct": true},
-        {"text": "L'USB filaire"},
-        {"text": "Le Wi-Fi", "correct": true},
-        {"text": "Le HDMI"}
-      ]
+        {
+          "text": "L'Ethernet"
+        },
+        {
+          "text": "La 5G",
+          "correct": true
+        },
+        {
+          "text": "Le Bluetooth",
+          "correct": true
+        },
+        {
+          "text": "L'USB filaire"
+        },
+        {
+          "text": "Le Wi-Fi",
+          "correct": true
+        },
+        {
+          "text": "Le HDMI"
+        }
+      ],
+      "explication": "La 5G, le Bluetooth et le Wi-Fi transmettent par ondes radio ; Ethernet, USB filaire et HDMI nécessitent un câble."
     },
     {
       "id": "te49",
       "text": "Quel symbole sépare le nom d'utilisateur du domaine dans un e-mail ?",
       "seconds": 15,
       "choices": [
-        {"text": "#"},
-        {"text": "&"},
-        {"text": "%"},
-        {"text": "@", "correct": true}
-      ]
+        {
+          "text": "#"
+        },
+        {
+          "text": "&"
+        },
+        {
+          "text": "%"
+        },
+        {
+          "text": "@",
+          "correct": true
+        }
+      ],
+      "explication": "L'arobase sépare l'identifiant du domaine : Ray Tomlinson l'a choisi en 1971 pour le premier e-mail entre machines."
     },
     {
       "id": "te50",
       "text": "Que fait le raccourci clavier Ctrl + C ?",
       "seconds": 20,
       "choices": [
-        {"text": "Couper"},
-        {"text": "Copier", "correct": true},
-        {"text": "Annuler"},
-        {"text": "Coller"}
-      ]
+        {
+          "text": "Couper"
+        },
+        {
+          "text": "Copier",
+          "correct": true
+        },
+        {
+          "text": "Annuler"
+        },
+        {
+          "text": "Coller"
+        }
+      ],
+      "explication": "Ctrl + C copie la sélection dans le presse-papiers ; Ctrl + X la coupe, Ctrl + V la colle et Ctrl + Z annule."
     },
     {
       "id": "te51",
       "text": "Quel système traduit un nom de site en adresse IP ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le DNS", "correct": true},
-        {"text": "Le HTML"},
-        {"text": "Le GPS"},
-        {"text": "Le SSD"}
-      ]
+        {
+          "text": "Le DNS",
+          "correct": true
+        },
+        {
+          "text": "Le HTML"
+        },
+        {
+          "text": "Le GPS"
+        },
+        {
+          "text": "Le SSD"
+        }
+      ],
+      "explication": "Le DNS (Domain Name System) fait office d'annuaire : il associe un nom comme exemple.fr à l'adresse IP du serveur."
     },
     {
       "id": "te52",
       "text": "Quel langage décrit surtout l'apparence (couleurs, polices) d'une page web ?",
       "seconds": 15,
       "choices": [
-        {"text": "JSON"},
-        {"text": "FTP"},
-        {"text": "CSS", "correct": true},
-        {"text": "SQL"}
-      ]
+        {
+          "text": "JSON"
+        },
+        {
+          "text": "FTP"
+        },
+        {
+          "text": "CSS",
+          "correct": true
+        },
+        {
+          "text": "SQL"
+        }
+      ],
+      "explication": "Le CSS (feuilles de style) gère mise en page, couleurs et polices, tandis que le HTML structure le contenu."
     },
     {
       "id": "te53",
       "text": "Lesquelles sont des extensions de fichiers image ?",
       "seconds": 25,
       "choices": [
-        {"text": ".png", "correct": true},
-        {"text": ".zip"},
-        {"text": ".docx"},
-        {"text": ".gif", "correct": true},
-        {"text": ".mp3"},
-        {"text": ".jpg", "correct": true}
-      ]
+        {
+          "text": ".png",
+          "correct": true
+        },
+        {
+          "text": ".zip"
+        },
+        {
+          "text": ".docx"
+        },
+        {
+          "text": ".gif",
+          "correct": true
+        },
+        {
+          "text": ".mp3"
+        },
+        {
+          "text": ".jpg",
+          "correct": true
+        }
+      ],
+      "explication": ".png, .gif et .jpg sont des formats d'image. .zip est une archive, .docx un document et .mp3 un son."
     },
     {
       "id": "te54",
       "text": "Que faire d'un e-mail inattendu qui vous demande votre mot de passe ?",
       "seconds": 15,
       "choices": [
-        {"text": "Cliquer vite sur le lien"},
-        {"text": "Ne pas répondre, le signaler", "correct": true},
-        {"text": "Répondre avec le mot de passe"},
-        {"text": "Le transférer à ses amis"}
-      ]
+        {
+          "text": "Cliquer vite sur le lien"
+        },
+        {
+          "text": "Ne pas répondre, le signaler",
+          "correct": true
+        },
+        {
+          "text": "Répondre avec le mot de passe"
+        },
+        {
+          "text": "Le transférer à ses amis"
+        }
+      ],
+      "explication": "C'est typiquement du hameçonnage : aucun service sérieux ne demande un mot de passe par e-mail. Mieux vaut ne pas répondre et signaler."
     },
     {
       "id": "te56",
       "text": "Quelle mémoire est effacée quand on éteint l'ordinateur ?",
       "seconds": 15,
       "choices": [
-        {"text": "La clé USB"},
-        {"text": "Le SSD"},
-        {"text": "Le disque dur"},
-        {"text": "La RAM (mémoire vive)", "correct": true}
-      ]
+        {
+          "text": "La clé USB"
+        },
+        {
+          "text": "Le SSD"
+        },
+        {
+          "text": "Le disque dur"
+        },
+        {
+          "text": "La RAM (mémoire vive)",
+          "correct": true
+        }
+      ],
+      "explication": "La RAM est une mémoire volatile qui perd son contenu sans courant ; clé USB, SSD et disque dur conservent les données."
     },
     {
       "id": "te57",
       "text": "Qui a lancé le noyau Linux en 1991 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Steve Jobs"},
-        {"text": "Tim Berners-Lee"},
-        {"text": "Linus Torvalds", "correct": true},
-        {"text": "Ada Lovelace"}
-      ]
+        {
+          "text": "Steve Jobs"
+        },
+        {
+          "text": "Tim Berners-Lee"
+        },
+        {
+          "text": "Linus Torvalds",
+          "correct": true
+        },
+        {
+          "text": "Ada Lovelace"
+        }
+      ],
+      "explication": "Linus Torvalds, alors étudiant à Helsinki, annonce en 1991 son noyau libre, devenu la base de Linux."
     },
     {
       "id": "te58",
       "text": "Quelle technologie sans fil permet de connecter ses appareils à la box Internet de la maison ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le GPS"},
-        {"text": "Le NFC"},
-        {"text": "Le Bluetooth"},
-        {"text": "Le Wi-Fi", "correct": true}
-      ]
+        {
+          "text": "Le GPS"
+        },
+        {
+          "text": "Le NFC"
+        },
+        {
+          "text": "Le Bluetooth"
+        },
+        {
+          "text": "Le Wi-Fi",
+          "correct": true
+        }
+      ],
+      "explication": "Le Wi-Fi (norme IEEE 802.11) relie sans fil les appareils à la box du domicile ; le Bluetooth sert aux courtes distances entre appareils."
     },
     {
       "id": "te59",
       "text": "Quel mot-valise a donné « informatique » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Image + numérique"},
-        {"text": "Information + automatique", "correct": true},
-        {"text": "Ingénierie + mathématique"},
-        {"text": "Internet + électronique"}
-      ]
+        {
+          "text": "Image + numérique"
+        },
+        {
+          "text": "Information + automatique",
+          "correct": true
+        },
+        {
+          "text": "Ingénierie + mathématique"
+        },
+        {
+          "text": "Internet + électronique"
+        }
+      ],
+      "explication": "Le mot « informatique » a été forgé en 1962 par Philippe Dreyfus à partir d'« information » et d'« automatique »."
     },
     {
       "id": "te60",
       "text": "Lesquelles sont les couleurs primaires de la lumière d'un écran (RVB) ?",
       "seconds": 25,
       "choices": [
-        {"text": "Vert", "correct": true},
-        {"text": "Bleu", "correct": true},
-        {"text": "Jaune"},
-        {"text": "Noir"},
-        {"text": "Rouge", "correct": true},
-        {"text": "Orange"}
-      ]
+        {
+          "text": "Vert",
+          "correct": true
+        },
+        {
+          "text": "Bleu",
+          "correct": true
+        },
+        {
+          "text": "Jaune"
+        },
+        {
+          "text": "Noir"
+        },
+        {
+          "text": "Rouge",
+          "correct": true
+        },
+        {
+          "text": "Orange"
+        }
+      ],
+      "explication": "Un écran combine rouge, vert et bleu (synthèse additive). Jaune, orange et noir ne sont pas ses couleurs de base."
     },
     {
       "id": "te61",
       "text": "Comment s'écrit 5 en binaire ?",
       "seconds": 15,
       "choices": [
-        {"text": "101", "correct": true},
-        {"text": "110"},
-        {"text": "111"},
-        {"text": "011"}
-      ]
+        {
+          "text": "101",
+          "correct": true
+        },
+        {
+          "text": "110"
+        },
+        {
+          "text": "111"
+        },
+        {
+          "text": "011"
+        }
+      ],
+      "explication": "5 = 4 + 1 = 1×2² + 0×2¹ + 1×2⁰, ce qui s'écrit 101 en binaire."
     },
     {
       "id": "te62",
       "text": "Comment appelle-t-on le stockage de fichiers à distance sur Internet ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le cloud", "correct": true},
-        {"text": "Le boot"},
-        {"text": "Le cache"},
-        {"text": "Le buffer"}
-      ]
+        {
+          "text": "Le cloud",
+          "correct": true
+        },
+        {
+          "text": "Le boot"
+        },
+        {
+          "text": "Le cache"
+        },
+        {
+          "text": "Le buffer"
+        }
+      ],
+      "explication": "Le cloud désigne des serveurs distants, accessibles par Internet, qui stockent fichiers et applications à la place de votre appareil."
     },
     {
       "id": "te63",
       "text": "Quel test imaginé par Alan Turing évalue si une machine se fait passer pour un humain ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le test de Babbage"},
-        {"text": "Le test de Pascal"},
-        {"text": "Le test d'Enigma"},
-        {"text": "Le test de Turing", "correct": true}
-      ]
+        {
+          "text": "Le test de Babbage"
+        },
+        {
+          "text": "Le test de Pascal"
+        },
+        {
+          "text": "Le test d'Enigma"
+        },
+        {
+          "text": "Le test de Turing",
+          "correct": true
+        }
+      ],
+      "explication": "Proposé en 1950 par Alan Turing, ce test juge une machine intelligente si un interrogateur ne la distingue pas d'un humain lors d'une conversation écrite."
     },
     {
       "id": "te64",
       "text": "Lesquelles de ces actions protègent un ordinateur ?",
       "seconds": 25,
       "choices": [
-        {"text": "Des logiciels piratés"},
-        {"text": "Désactiver le pare-feu"},
-        {"text": "Faire des sauvegardes", "correct": true},
-        {"text": "Mettre à jour le système", "correct": true},
-        {"text": "Ouvrir toute pièce jointe"},
-        {"text": "Utiliser un antivirus", "correct": true}
-      ]
+        {
+          "text": "Des logiciels piratés"
+        },
+        {
+          "text": "Désactiver le pare-feu"
+        },
+        {
+          "text": "Faire des sauvegardes",
+          "correct": true
+        },
+        {
+          "text": "Mettre à jour le système",
+          "correct": true
+        },
+        {
+          "text": "Ouvrir toute pièce jointe"
+        },
+        {
+          "text": "Utiliser un antivirus",
+          "correct": true
+        }
+      ],
+      "explication": "Sauvegardes, mises à jour et antivirus réduisent les risques. Logiciels piratés, pare-feu coupé et pièces jointes inconnues les augmentent."
     },
     {
       "id": "te65",
       "text": "Quelle invention des laboratoires Bell (1947) a remplacé les tubes à vide ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le laser"},
-        {"text": "Le transistor", "correct": true},
-        {"text": "La pile"},
-        {"text": "Le microphone"}
-      ]
+        {
+          "text": "Le laser"
+        },
+        {
+          "text": "Le transistor",
+          "correct": true
+        },
+        {
+          "text": "La pile"
+        },
+        {
+          "text": "Le microphone"
+        }
+      ],
+      "explication": "Inventé fin 1947 chez Bell Labs par Bardeen, Brattain et Shockley, le transistor a remplacé les tubes à vide, plus encombrants et fragiles."
     },
     {
       "id": "te67",
       "text": "Lequel de ces éléments est un système d'exploitation ?",
       "seconds": 20,
       "choices": [
-        {"text": "HTML"},
-        {"text": "Wi-Fi"},
-        {"text": "USB"},
-        {"text": "Linux", "correct": true},
-        {"text": "Python"},
-        {"text": "HDMI"}
-      ]
+        {
+          "text": "HTML"
+        },
+        {
+          "text": "Wi-Fi"
+        },
+        {
+          "text": "USB"
+        },
+        {
+          "text": "Linux",
+          "correct": true
+        },
+        {
+          "text": "Python"
+        },
+        {
+          "text": "HDMI"
+        }
+      ],
+      "explication": "Linux est un système d'exploitation. HTML et Python sont des langages, Wi-Fi, USB et HDMI des normes de connexion."
     },
     {
       "id": "te68",
       "text": "Quel type de logiciel malveillant chiffre vos fichiers contre une rançon ?",
       "seconds": 15,
       "choices": [
-        {"text": "Un pare-feu"},
-        {"text": "Un correctif"},
-        {"text": "Un rançongiciel", "correct": true},
-        {"text": "Un antivirus"}
-      ]
+        {
+          "text": "Un pare-feu"
+        },
+        {
+          "text": "Un correctif"
+        },
+        {
+          "text": "Un rançongiciel",
+          "correct": true
+        },
+        {
+          "text": "Un antivirus"
+        }
+      ],
+      "explication": "Un rançongiciel (ransomware) chiffre les fichiers de la victime et réclame de l'argent pour fournir la clé de déchiffrement."
     },
     {
       "id": "te69",
       "text": "Lesquels de ces nombres s'écrivent uniquement avec des 0 et des 1 ?",
       "seconds": 25,
       "choices": [
-        {"text": "1010", "correct": true},
-        {"text": "2001"},
-        {"text": "1102"},
-        {"text": "0111", "correct": true}
-      ]
+        {
+          "text": "1010",
+          "correct": true
+        },
+        {
+          "text": "2001"
+        },
+        {
+          "text": "1102"
+        },
+        {
+          "text": "0111",
+          "correct": true
+        }
+      ],
+      "explication": "Le binaire n'utilise que 0 et 1 : 1010 et 0111 conviennent, alors que 2001 et 1102 contiennent des chiffres 2."
     },
     {
       "id": "te70",
       "text": "Quel jeu d'Atari, sorti en 1972, simule un tennis de table ?",
       "seconds": 15,
       "choices": [
-        {"text": "Pac-Man"},
-        {"text": "Pong", "correct": true},
-        {"text": "Snake"},
-        {"text": "Tetris"}
-      ]
+        {
+          "text": "Pac-Man"
+        },
+        {
+          "text": "Pong",
+          "correct": true
+        },
+        {
+          "text": "Snake"
+        },
+        {
+          "text": "Tetris"
+        }
+      ],
+      "explication": "Pong, créé par Atari en 1972, simule un ping-pong avec deux raquettes ; ce fut l'un des premiers grands succès du jeu vidéo."
     },
     {
       "id": "te71",
       "text": "Quel objet, ancien support de stockage, est devenu le symbole « Enregistrer » ?",
       "seconds": 20,
       "choices": [
-        {"text": "La disquette", "correct": true},
-        {"text": "La carte perforée"},
-        {"text": "Le CD-ROM"},
-        {"text": "La cassette"}
-      ]
+        {
+          "text": "La disquette",
+          "correct": true
+        },
+        {
+          "text": "La carte perforée"
+        },
+        {
+          "text": "Le CD-ROM"
+        },
+        {
+          "text": "La cassette"
+        }
+      ],
+      "explication": "Le pictogramme de la disquette 3,5 pouces est resté le symbole d'enregistrement, bien que ce support ait disparu."
     },
     {
       "id": "te72",
       "text": "De combien d'octets est composée une adresse IPv4 ?",
       "seconds": 15,
       "choices": [
-        {"text": "2"},
-        {"text": "6"},
-        {"text": "8"},
-        {"text": "4", "correct": true}
-      ]
+        {
+          "text": "2"
+        },
+        {
+          "text": "6"
+        },
+        {
+          "text": "8"
+        },
+        {
+          "text": "4",
+          "correct": true
+        }
+      ],
+      "explication": "Une adresse IPv4 est codée sur 32 bits, soit 4 octets, écrits comme quatre nombres de 0 à 255, par exemple 192.168.1.1."
     },
     {
       "id": "te73",
       "text": "Lesquels de ces nombres sont des puissances de 2 ?",
       "seconds": 25,
       "choices": [
-        {"text": "16", "correct": true},
-        {"text": "256", "correct": true},
-        {"text": "100"},
-        {"text": "48"},
-        {"text": "200"},
-        {"text": "64", "correct": true}
-      ]
+        {
+          "text": "16",
+          "correct": true
+        },
+        {
+          "text": "256",
+          "correct": true
+        },
+        {
+          "text": "100"
+        },
+        {
+          "text": "48"
+        },
+        {
+          "text": "200"
+        },
+        {
+          "text": "64",
+          "correct": true
+        }
+      ],
+      "explication": "16 = 2⁴, 64 = 2⁶ et 256 = 2⁸. 100, 48 et 200 ne sont pas des puissances de 2."
     },
     {
       "id": "te74",
       "text": "Quel symbole désigne l'unité de fréquence ?",
       "seconds": 20,
       "choices": [
-        {"text": "W"},
-        {"text": "Ω"},
-        {"text": "A"},
-        {"text": "Pa"},
-        {"text": "Hz", "correct": true},
-        {"text": "V"}
-      ]
+        {
+          "text": "W"
+        },
+        {
+          "text": "Ω"
+        },
+        {
+          "text": "A"
+        },
+        {
+          "text": "Pa"
+        },
+        {
+          "text": "Hz",
+          "correct": true
+        },
+        {
+          "text": "V"
+        }
+      ],
+      "explication": "Le hertz, noté Hz, mesure la fréquence ; W est le watt, Ω l'ohm, A l'ampère, Pa le pascal et V le volt."
     },
     {
       "id": "te76",
       "text": "Quelle extension désigne un document en texte brut ?",
       "seconds": 20,
       "choices": [
-        {"text": ".jpg"},
-        {"text": ".txt", "correct": true},
-        {"text": ".mp3"},
-        {"text": ".exe"},
-        {"text": ".gif"},
-        {"text": ".zip"}
-      ]
+        {
+          "text": ".jpg"
+        },
+        {
+          "text": ".txt",
+          "correct": true
+        },
+        {
+          "text": ".mp3"
+        },
+        {
+          "text": ".exe"
+        },
+        {
+          "text": ".gif"
+        },
+        {
+          "text": ".zip"
+        }
+      ],
+      "explication": "L'extension .txt correspond au texte brut, sans mise en forme. .jpg et .gif sont des images, .mp3 un son, .exe un programme, .zip une archive."
     },
     {
       "id": "te77",
       "text": "Avec Ctrl, quelle lettre sélectionne tout le contenu ?",
       "seconds": 20,
       "choices": [
-        {"text": "X"},
-        {"text": "C"},
-        {"text": "V"},
-        {"text": "Z"},
-        {"text": "S"},
-        {"text": "A", "correct": true}
-      ]
+        {
+          "text": "X"
+        },
+        {
+          "text": "C"
+        },
+        {
+          "text": "V"
+        },
+        {
+          "text": "Z"
+        },
+        {
+          "text": "S"
+        },
+        {
+          "text": "A",
+          "correct": true
+        }
+      ],
+      "explication": "Ctrl + A (All) sélectionne tout le contenu du document ou de la page."
     },
     {
       "id": "te78",
       "text": "Wikipédia est une encyclopédie en ligne collaborative.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Wikipédia, lancée en 2001, est rédigée et corrigée par des bénévoles : la plupart des articles peuvent être modifiés par n'importe quel internaute."
     },
     {
       "id": "te79",
       "text": "Le Wi-Fi est une technologie qui fonctionne avec des câbles.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Le Wi-Fi transmet les données par ondes radio, sans câble ; l'Ethernet est la technologie filaire."
     },
     {
       "id": "te80",
       "text": "Un mégaoctet est plus grand qu'un gigaoctet.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Un gigaoctet vaut environ mille mégaoctets : le méga est donc plus petit que le giga."
     },
     {
       "id": "te81",
       "text": "Le langage Python doit son nom à un serpent.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Guido van Rossum l'a nommé en hommage aux Monty Python, troupe d'humoristes britanniques, et non au reptile (même si le logo montre des serpents)."
     },
     {
       "id": "te82",
       "text": "Le premier site web a été mis en ligne au CERN.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le premier site, créé par Tim Berners-Lee, a été mis en ligne au CERN en 1991 ; il présentait le projet World Wide Web."
     },
     {
       "id": "te83",
       "text": "Java et JavaScript sont le même langage de programmation.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Malgré leur nom proche, ils n'ont presque rien en commun : Java sert aux applications, JavaScript s'exécute surtout dans le navigateur."
     },
     {
       "id": "te84",
       "text": "Que signifie « HTML » ?",
       "seconds": 15,
       "choices": [
-        {"text": "High Text Machine Link"},
-        {"text": "Home Tool Markup Language"},
-        {"text": "Hyper Transfer Mail Line"},
-        {"text": "HyperText Markup Language", "correct": true}
-      ]
+        {
+          "text": "High Text Machine Link"
+        },
+        {
+          "text": "Home Tool Markup Language"
+        },
+        {
+          "text": "Hyper Transfer Mail Line"
+        },
+        {
+          "text": "HyperText Markup Language",
+          "correct": true
+        }
+      ],
+      "explication": "HTML signifie HyperText Markup Language : un langage à balises qui structure les pages web (titres, liens, images)."
     },
     {
       "id": "te85",
       "text": "Que signifie le sigle « PDF » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Printable Data File"},
-        {"text": "Personal Disk Folder"},
-        {"text": "Portable Document Format", "correct": true},
-        {"text": "Public Document Form"}
-      ]
+        {
+          "text": "Printable Data File"
+        },
+        {
+          "text": "Personal Disk Folder"
+        },
+        {
+          "text": "Portable Document Format",
+          "correct": true
+        },
+        {
+          "text": "Public Document Form"
+        }
+      ],
+      "explication": "Le PDF, créé par Adobe en 1993, conserve la même mise en page quel que soit l'appareil ou le logiciel."
     },
     {
       "id": "te86",
       "text": "Que signifie « GPS » ?",
       "seconds": 15,
       "choices": [
-        {"text": "General Phone Service"},
-        {"text": "Global Positioning System", "correct": true},
-        {"text": "Global Press System"},
-        {"text": "Geo Path Signal"}
-      ]
+        {
+          "text": "General Phone Service"
+        },
+        {
+          "text": "Global Positioning System",
+          "correct": true
+        },
+        {
+          "text": "Global Press System"
+        },
+        {
+          "text": "Geo Path Signal"
+        }
+      ],
+      "explication": "Le GPS repose sur une constellation de satellites ; un récepteur calcule sa position d'après les signaux reçus."
     },
     {
       "id": "te87",
       "text": "Quel est le moteur de recherche de Microsoft ?",
       "seconds": 15,
       "choices": [
-        {"text": "Bing", "correct": true},
-        {"text": "Yahoo"},
-        {"text": "Qwant"},
-        {"text": "Ecosia"}
-      ]
+        {
+          "text": "Bing",
+          "correct": true
+        },
+        {
+          "text": "Yahoo"
+        },
+        {
+          "text": "Qwant"
+        },
+        {
+          "text": "Ecosia"
+        }
+      ],
+      "explication": "Bing est le moteur de recherche de Microsoft, lancé en 2009 ; Qwant est un moteur français et Ecosia un moteur allemand."
     },
     {
       "id": "te88",
       "text": "Qui a cofondé Apple avec Steve Jobs ?",
       "seconds": 15,
       "choices": [
-        {"text": "Bill Gates"},
-        {"text": "Paul Allen"},
-        {"text": "Larry Ellison"},
-        {"text": "Steve Wozniak", "correct": true}
-      ]
+        {
+          "text": "Bill Gates"
+        },
+        {
+          "text": "Paul Allen"
+        },
+        {
+          "text": "Larry Ellison"
+        },
+        {
+          "text": "Steve Wozniak",
+          "correct": true
+        }
+      ],
+      "explication": "Steve Wozniak a conçu les premiers ordinateurs Apple et fondé l'entreprise avec Steve Jobs en 1976."
     },
     {
       "id": "te89",
       "text": "Qui a cofondé Microsoft avec Paul Allen ?",
       "seconds": 15,
       "choices": [
-        {"text": "Steve Jobs"},
-        {"text": "Jeff Bezos"},
-        {"text": "Bill Gates", "correct": true},
-        {"text": "Elon Musk"}
-      ]
+        {
+          "text": "Steve Jobs"
+        },
+        {
+          "text": "Jeff Bezos"
+        },
+        {
+          "text": "Bill Gates",
+          "correct": true
+        },
+        {
+          "text": "Elon Musk"
+        }
+      ],
+      "explication": "Bill Gates et Paul Allen ont fondé Microsoft en 1975 pour écrire des logiciels pour micro-ordinateurs."
     },
     {
       "id": "te90",
       "text": "Quel langage sert à interroger les bases de données ?",
       "seconds": 15,
       "choices": [
-        {"text": "CSS"},
-        {"text": "SQL", "correct": true},
-        {"text": "HTML"},
-        {"text": "PHP"}
-      ]
+        {
+          "text": "CSS"
+        },
+        {
+          "text": "SQL",
+          "correct": true
+        },
+        {
+          "text": "HTML"
+        },
+        {
+          "text": "PHP"
+        }
+      ],
+      "explication": "SQL (Structured Query Language) permet d'interroger et de modifier des bases de données relationnelles."
     },
     {
       "id": "te91",
       "text": "Quel langage a été créé par Guido van Rossum ?",
       "seconds": 15,
       "choices": [
-        {"text": "Python", "correct": true},
-        {"text": "Java"},
-        {"text": "Ruby"},
-        {"text": "C++"}
-      ]
+        {
+          "text": "Python",
+          "correct": true
+        },
+        {
+          "text": "Java"
+        },
+        {
+          "text": "Ruby"
+        },
+        {
+          "text": "C++"
+        }
+      ],
+      "explication": "Guido van Rossum a créé Python à la fin des années 1980 ; la première version publique date de 1991."
     },
     {
       "id": "te92",
       "text": "Quelle est l'extension par défaut des documents Word récents ?",
       "seconds": 15,
       "choices": [
-        {"text": ".xlsx"},
-        {"text": ".pptx"},
-        {"text": ".odt"},
-        {"text": ".docx", "correct": true}
-      ]
+        {
+          "text": ".xlsx"
+        },
+        {
+          "text": ".pptx"
+        },
+        {
+          "text": ".odt"
+        },
+        {
+          "text": ".docx",
+          "correct": true
+        }
+      ],
+      "explication": "Depuis Word 2007, le format par défaut est .docx, un format XML compressé qui a remplacé l'ancien .doc."
     },
     {
       "id": "te93",
       "text": "Que fait le raccourci clavier Ctrl + V ?",
       "seconds": 15,
       "choices": [
-        {"text": "Copier"},
-        {"text": "Couper"},
-        {"text": "Coller", "correct": true},
-        {"text": "Annuler"}
-      ]
+        {
+          "text": "Copier"
+        },
+        {
+          "text": "Couper"
+        },
+        {
+          "text": "Coller",
+          "correct": true
+        },
+        {
+          "text": "Annuler"
+        }
+      ],
+      "explication": "Ctrl + V colle le contenu du presse-papiers à l'endroit du curseur."
     },
     {
       "id": "te94",
       "text": "Que fait le raccourci clavier Ctrl + Z ?",
       "seconds": 15,
       "choices": [
-        {"text": "Enregistrer"},
-        {"text": "Annuler la dernière action", "correct": true},
-        {"text": "Tout sélectionner"},
-        {"text": "Imprimer"}
-      ]
+        {
+          "text": "Enregistrer"
+        },
+        {
+          "text": "Annuler la dernière action",
+          "correct": true
+        },
+        {
+          "text": "Tout sélectionner"
+        },
+        {
+          "text": "Imprimer"
+        }
+      ],
+      "explication": "Ctrl + Z annule la dernière modification ; Ctrl + S enregistre, Ctrl + A sélectionne tout et Ctrl + P imprime."
     },
     {
       "id": "te95",
       "text": "Quelle touche permet généralement d'actualiser une page web ?",
       "seconds": 15,
       "choices": [
-        {"text": "F5", "correct": true},
-        {"text": "F1"},
-        {"text": "F8"},
-        {"text": "F12"}
-      ]
+        {
+          "text": "F5",
+          "correct": true
+        },
+        {
+          "text": "F1"
+        },
+        {
+          "text": "F8"
+        },
+        {
+          "text": "F12"
+        }
+      ],
+      "explication": "F5 recharge la page affichée pour récupérer sa version la plus récente ; F1 ouvre l'aide et F12 les outils de développement."
     },
     {
       "id": "te96",
       "text": "Quel navigateur a pour emblème un renard roux ?",
       "seconds": 15,
       "choices": [
-        {"text": "Chrome"},
-        {"text": "Safari"},
-        {"text": "Opera"},
-        {"text": "Firefox", "correct": true}
-      ]
+        {
+          "text": "Chrome"
+        },
+        {
+          "text": "Safari"
+        },
+        {
+          "text": "Opera"
+        },
+        {
+          "text": "Firefox",
+          "correct": true
+        }
+      ],
+      "explication": "Le logo de Firefox, navigateur de la fondation Mozilla, représente un renard roux enroulé autour d'un globe."
     },
     {
       "id": "te97",
       "text": "Comment s'appelle le programme qui explore le web pour indexer les pages ?",
       "seconds": 15,
       "choices": [
-        {"text": "Un pare-feu"},
-        {"text": "Un cookie"},
-        {"text": "Un robot d'indexation", "correct": true},
-        {"text": "Un routeur"}
-      ]
+        {
+          "text": "Un pare-feu"
+        },
+        {
+          "text": "Un cookie"
+        },
+        {
+          "text": "Un robot d'indexation",
+          "correct": true
+        },
+        {
+          "text": "Un routeur"
+        }
+      ],
+      "explication": "Un robot d'indexation (crawler) suit les liens de page en page et en enregistre le contenu pour alimenter l'index d'un moteur de recherche."
     },
     {
       "id": "te98",
       "text": "Quel est le système d'exploitation mobile d'Apple ?",
       "seconds": 15,
       "choices": [
-        {"text": "Android"},
-        {"text": "iOS", "correct": true},
-        {"text": "HarmonyOS"},
-        {"text": "Symbian"}
-      ]
+        {
+          "text": "Android"
+        },
+        {
+          "text": "iOS",
+          "correct": true
+        },
+        {
+          "text": "HarmonyOS"
+        },
+        {
+          "text": "Symbian"
+        }
+      ],
+      "explication": "iOS équipe l'iPhone ; Android appartient à Google, HarmonyOS à Huawei et Symbian est un ancien système lié surtout à Nokia."
     },
     {
       "id": "te99",
       "text": "Qui a fondé Facebook en 2004 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Mark Zuckerberg", "correct": true},
-        {"text": "Jack Dorsey"},
-        {"text": "Larry Page"},
-        {"text": "Evan Spiegel"}
-      ]
+        {
+          "text": "Mark Zuckerberg",
+          "correct": true
+        },
+        {
+          "text": "Jack Dorsey"
+        },
+        {
+          "text": "Larry Page"
+        },
+        {
+          "text": "Evan Spiegel"
+        }
+      ],
+      "explication": "Mark Zuckerberg a lancé Facebook depuis sa chambre d'étudiant à Harvard en février 2004, avec quelques camarades."
     },
     {
       "id": "te100",
       "text": "Comment appelle-t-on une tentative d'arnaque par faux e-mails imitant une banque ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le piratage"},
-        {"text": "Le spam"},
-        {"text": "Le cookie"},
-        {"text": "Le hameçonnage", "correct": true}
-      ]
+        {
+          "text": "Le piratage"
+        },
+        {
+          "text": "Le spam"
+        },
+        {
+          "text": "Le cookie"
+        },
+        {
+          "text": "Le hameçonnage",
+          "correct": true
+        }
+      ],
+      "explication": "Le hameçonnage (phishing) imite une banque ou un service pour pousser la victime à livrer ses identifiants."
     },
     {
       "id": "te101",
       "text": "Lesquels sont des navigateurs web ?",
       "seconds": 25,
       "choices": [
-        {"text": "Safari", "correct": true},
-        {"text": "Photoshop"},
-        {"text": "Excel"},
-        {"text": "Firefox", "correct": true},
-        {"text": "Chrome", "correct": true},
-        {"text": "Outlook"}
-      ]
+        {
+          "text": "Safari",
+          "correct": true
+        },
+        {
+          "text": "Photoshop"
+        },
+        {
+          "text": "Excel"
+        },
+        {
+          "text": "Firefox",
+          "correct": true
+        },
+        {
+          "text": "Chrome",
+          "correct": true
+        },
+        {
+          "text": "Outlook"
+        }
+      ],
+      "explication": "Safari, Firefox et Chrome servent à naviguer sur le web. Photoshop, Excel et Outlook sont un éditeur d'images, un tableur et une messagerie."
     },
     {
       "id": "te102",
       "text": "Lesquels sont des moteurs de recherche ?",
       "seconds": 25,
       "choices": [
-        {"text": "Bing", "correct": true},
-        {"text": "Gmail"},
-        {"text": "Dropbox"},
-        {"text": "Google", "correct": true},
-        {"text": "DuckDuckGo", "correct": true},
-        {"text": "Skype"}
-      ]
+        {
+          "text": "Bing",
+          "correct": true
+        },
+        {
+          "text": "Gmail"
+        },
+        {
+          "text": "Dropbox"
+        },
+        {
+          "text": "Google",
+          "correct": true
+        },
+        {
+          "text": "DuckDuckGo",
+          "correct": true
+        },
+        {
+          "text": "Skype"
+        }
+      ],
+      "explication": "Bing, Google et DuckDuckGo indexent le web pour répondre aux recherches. Gmail, Dropbox et Skype sont une messagerie, un stockage et des appels vidéo."
     },
     {
       "id": "te103",
       "text": "Lesquels sont des réseaux sociaux ?",
       "seconds": 25,
       "choices": [
-        {"text": "Amazon"},
-        {"text": "Facebook", "correct": true},
-        {"text": "LinkedIn", "correct": true},
-        {"text": "Wikipédia"},
-        {"text": "Spotify"},
-        {"text": "Instagram", "correct": true}
-      ]
+        {
+          "text": "Amazon"
+        },
+        {
+          "text": "Facebook",
+          "correct": true
+        },
+        {
+          "text": "LinkedIn",
+          "correct": true
+        },
+        {
+          "text": "Wikipédia"
+        },
+        {
+          "text": "Spotify"
+        },
+        {
+          "text": "Instagram",
+          "correct": true
+        }
+      ],
+      "explication": "Facebook, LinkedIn et Instagram sont des réseaux sociaux. Amazon est un site de vente, Wikipédia une encyclopédie, Spotify un service de musique."
     },
     {
       "id": "te104",
       "text": "Lesquels sont des fabricants de processeurs ?",
       "seconds": 25,
       "choices": [
-        {"text": "Qualcomm", "correct": true},
-        {"text": "Logitech"},
-        {"text": "AMD", "correct": true},
-        {"text": "Intel", "correct": true},
-        {"text": "Epson"},
-        {"text": "Canon"}
-      ]
+        {
+          "text": "Qualcomm",
+          "correct": true
+        },
+        {
+          "text": "Logitech"
+        },
+        {
+          "text": "AMD",
+          "correct": true
+        },
+        {
+          "text": "Intel",
+          "correct": true
+        },
+        {
+          "text": "Epson"
+        },
+        {
+          "text": "Canon"
+        }
+      ],
+      "explication": "Qualcomm, AMD et Intel conçoivent des processeurs. Logitech fabrique des périphériques, Epson et Canon des imprimantes et appareils photo."
     },
     {
       "id": "te105",
       "text": "Lesquels sont des logiciels de bureautique ?",
       "seconds": 25,
       "choices": [
-        {"text": "Photoshop"},
-        {"text": "Word", "correct": true},
-        {"text": "PowerPoint", "correct": true},
-        {"text": "Zoom"},
-        {"text": "Linux"},
-        {"text": "Excel", "correct": true}
-      ]
+        {
+          "text": "Photoshop"
+        },
+        {
+          "text": "Word",
+          "correct": true
+        },
+        {
+          "text": "PowerPoint",
+          "correct": true
+        },
+        {
+          "text": "Zoom"
+        },
+        {
+          "text": "Linux"
+        },
+        {
+          "text": "Excel",
+          "correct": true
+        }
+      ],
+      "explication": "Word, PowerPoint et Excel font partie de Microsoft Office. Photoshop retouche des images, Zoom fait de la visio, Linux est un système."
     },
     {
       "id": "te106",
       "text": "Lesquels sont des formats de fichiers audio ?",
       "seconds": 25,
       "choices": [
-        {"text": "FLAC", "correct": true},
-        {"text": "ZIP"},
-        {"text": "JPEG"},
-        {"text": "WAV", "correct": true},
-        {"text": "MP3", "correct": true},
-        {"text": "PDF"}
-      ]
+        {
+          "text": "FLAC",
+          "correct": true
+        },
+        {
+          "text": "ZIP"
+        },
+        {
+          "text": "JPEG"
+        },
+        {
+          "text": "WAV",
+          "correct": true
+        },
+        {
+          "text": "MP3",
+          "correct": true
+        },
+        {
+          "text": "PDF"
+        }
+      ],
+      "explication": "FLAC, WAV et MP3 sont des formats audio. ZIP est une archive, JPEG une image et PDF un document."
     },
     {
       "id": "te107",
       "text": "Lesquels sont des périphériques de sortie ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le haut-parleur", "correct": true},
-        {"text": "Le clavier"},
-        {"text": "L'écran", "correct": true},
-        {"text": "Le scanner"},
-        {"text": "L'imprimante", "correct": true},
-        {"text": "La souris"}
-      ]
+        {
+          "text": "Le haut-parleur",
+          "correct": true
+        },
+        {
+          "text": "Le clavier"
+        },
+        {
+          "text": "L'écran",
+          "correct": true
+        },
+        {
+          "text": "Le scanner"
+        },
+        {
+          "text": "L'imprimante",
+          "correct": true
+        },
+        {
+          "text": "La souris"
+        }
+      ],
+      "explication": "Haut-parleur, écran et imprimante restituent des informations. Clavier, scanner et souris en envoient à l'ordinateur."
+    },
+    {
+      "id": "te108",
+      "text": "Wi-Fi est l'abréviation de « Wireless Fidelity ».",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux",
+          "correct": true
+        },
+        {
+          "text": "Vrai"
+        }
+      ],
+      "explication": "Wi-Fi est un nom commercial inventé en 1999 par une agence de marque, en écho à « Hi-Fi » ; ce n'est pas officiellement une abréviation."
+    },
+    {
+      "id": "te109",
+      "text": "Que signifie « RAM » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Rapid Android Module"
+        },
+        {
+          "text": "Random Access Memory",
+          "correct": true
+        },
+        {
+          "text": "Remote Access Mode"
+        },
+        {
+          "text": "Read Alone Memory"
+        }
+      ],
+      "explication": "La RAM est une mémoire à accès aléatoire : n'importe quelle case est lue aussi vite qu'une autre, d'où son rôle de mémoire de travail."
+    },
+    {
+      "id": "te110",
+      "text": "Qui a cofondé Google avec Larry Page ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Eric Schmidt"
+        },
+        {
+          "text": "Sundar Pichai"
+        },
+        {
+          "text": "Jeff Bezos"
+        },
+        {
+          "text": "Sergey Brin",
+          "correct": true
+        }
+      ],
+      "explication": "Larry Page et Sergey Brin, étudiants à Stanford, ont fondé Google en 1998 à partir de leur projet de moteur de recherche."
+    },
+    {
+      "id": "te111",
+      "text": "Comment s'appelle l'algorithme de classement des pages qui a fait le succès de Google ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "SearchBot"
+        },
+        {
+          "text": "PageRank",
+          "correct": true
+        },
+        {
+          "text": "WebScore"
+        },
+        {
+          "text": "LinkMap"
+        }
+      ],
+      "explication": "PageRank, conçu par Page et Brin, note une page selon le nombre et la qualité des liens qui pointent vers elle."
+    },
+    {
+      "id": "te112",
+      "text": "Quel langage Apple a-t-il lancé en 2014 pour programmer ses applications ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Dart"
+        },
+        {
+          "text": "Go"
+        },
+        {
+          "text": "Swift",
+          "correct": true
+        },
+        {
+          "text": "Kotlin"
+        }
+      ],
+      "explication": "Swift, présenté par Apple en 2014, a succédé à l'Objective-C pour développer des applications iOS et macOS."
+    },
+    {
+      "id": "te113",
+      "text": "Qui a fondé Amazon en 1994 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Larry Ellison"
+        },
+        {
+          "text": "Jeff Bezos",
+          "correct": true
+        },
+        {
+          "text": "Jack Ma"
+        },
+        {
+          "text": "Elon Musk"
+        }
+      ],
+      "explication": "Jeff Bezos a lancé Amazon depuis son garage à Seattle ; le site ne vendait d'abord que des livres."
+    },
+    {
+      "id": "te114",
+      "text": "Quelle entreprise a lancé ChatGPT en novembre 2022 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Mozilla"
+        },
+        {
+          "text": "Dropbox"
+        },
+        {
+          "text": "OpenAI",
+          "correct": true
+        },
+        {
+          "text": "Nvidia"
+        }
+      ],
+      "explication": "ChatGPT est un agent conversationnel développé par OpenAI ; il a atteint des millions d'utilisateurs en quelques semaines."
+    },
+    {
+      "id": "te115",
+      "text": "En quelle année le premier iPhone est-il sorti ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "2005"
+        },
+        {
+          "text": "2010"
+        },
+        {
+          "text": "2009"
+        },
+        {
+          "text": "2007",
+          "correct": true
+        }
+      ],
+      "explication": "Steve Jobs a présenté l'iPhone en janvier 2007 ; il est arrivé aux États-Unis en juin de la même année."
+    },
+    {
+      "id": "te116",
+      "text": "Quel jeu de construction en blocs a été créé par Markus Persson ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Tetris"
+        },
+        {
+          "text": "Minecraft",
+          "correct": true
+        },
+        {
+          "text": "Roblox"
+        },
+        {
+          "text": "Fortnite"
+        }
+      ],
+      "explication": "Markus Persson (Notch) a lancé Minecraft en 2009 ; Microsoft a racheté son studio Mojang en 2014."
+    },
+    {
+      "id": "te117",
+      "text": "Sur combien de bits une adresse IPv6 est-elle codée ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "32"
+        },
+        {
+          "text": "64"
+        },
+        {
+          "text": "128",
+          "correct": true
+        },
+        {
+          "text": "256"
+        }
+      ],
+      "explication": "IPv6 utilise 128 bits, contre 32 pour IPv4, ce qui offre un nombre quasi illimité d'adresses (environ 3,4 × 10³⁸)."
+    },
+    {
+      "id": "te118",
+      "text": "Quel protocole sert surtout à envoyer des e-mails ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "FTP"
+        },
+        {
+          "text": "DNS"
+        },
+        {
+          "text": "HTTP"
+        },
+        {
+          "text": "SMTP",
+          "correct": true
+        }
+      ],
+      "explication": "SMTP (Simple Mail Transfer Protocol) achemine les messages d'un serveur de messagerie à un autre."
+    },
+    {
+      "id": "te119",
+      "text": "Que permet surtout un VPN ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Chiffrer sa connexion",
+          "correct": true
+        },
+        {
+          "text": "Supprimer les publicités"
+        },
+        {
+          "text": "Doubler la vitesse de la box"
+        }
+      ],
+      "explication": "Un VPN crée un tunnel chiffré vers un serveur distant : le réseau local ne voit pas votre trafic et les sites voient l'adresse IP du VPN."
+    },
+    {
+      "id": "te120",
+      "text": "Quelle technologie est à la base du Bitcoin ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le pixel"
+        },
+        {
+          "text": "La blockchain",
+          "correct": true
+        },
+        {
+          "text": "Le Bluetooth"
+        },
+        {
+          "text": "Le cloud"
+        }
+      ],
+      "explication": "Le Bitcoin enregistre ses transactions dans une chaîne de blocs partagée et sécurisée par cryptographie : la blockchain."
+    },
+    {
+      "id": "te121",
+      "text": "Quel pseudonyme signe le texte fondateur du Bitcoin, publié en 2008 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Tim Cook"
+        },
+        {
+          "text": "Satoshi Nakamoto",
+          "correct": true
+        },
+        {
+          "text": "Jack Ma"
+        },
+        {
+          "text": "Sundar Pichai"
+        }
+      ],
+      "explication": "Le document de 2008 est signé Satoshi Nakamoto, un pseudonyme dont l'identité réelle n'a jamais été établie."
+    },
+    {
+      "id": "te122",
+      "text": "Que signifie « www » dans une adresse web ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Wide Wireless Web"
+        },
+        {
+          "text": "Web Without Wires"
+        },
+        {
+          "text": "World Web Window"
+        },
+        {
+          "text": "World Wide Web",
+          "correct": true
+        }
+      ],
+      "explication": "World Wide Web, littéralement « toile mondiale » : le nom donné par Tim Berners-Lee à son système d'hypertexte."
+    },
+    {
+      "id": "te123",
+      "text": "Google a racheté Android en 2005.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux"
+        },
+        {
+          "text": "Vrai",
+          "correct": true
+        }
+      ],
+      "explication": "Google a acquis la start-up Android Inc. en 2005 ; la première version commerciale du système est sortie en 2008."
+    },
+    {
+      "id": "te124",
+      "text": "Comment s'appelle la disposition de clavier la plus courante en France ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "QWERTY"
+        },
+        {
+          "text": "BÉPO"
+        },
+        {
+          "text": "QWERTZ"
+        },
+        {
+          "text": "AZERTY",
+          "correct": true
+        }
+      ],
+      "explication": "AZERTY tire son nom des six premières lettres de la rangée du haut ; QWERTY est la disposition américaine et QWERTZ l'allemande."
+    },
+    {
+      "id": "te125",
+      "text": "Quel port de recharge l'Union européenne impose-t-elle sur les smartphones neufs ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "USB-C",
+          "correct": true
+        },
+        {
+          "text": "Micro-USB"
+        },
+        {
+          "text": "Mini-USB"
+        },
+        {
+          "text": "Lightning"
+        }
+      ],
+      "explication": "Depuis fin 2024, une règle européenne impose l'USB-C comme chargeur commun aux smartphones, tablettes et autres appareils neufs."
+    },
+    {
+      "id": "te126",
+      "text": "Quel composant est spécialisé dans le calcul graphique et 3D ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "La carte graphique (GPU)",
+          "correct": true
+        },
+        {
+          "text": "L'alimentation"
+        },
+        {
+          "text": "Le disque dur"
+        }
+      ],
+      "explication": "Le GPU effectue en parallèle des milliers de petits calculs, utile pour les jeux, la vidéo et l'intelligence artificielle."
+    },
+    {
+      "id": "te127",
+      "text": "Quel composant relie le processeur, la mémoire et les autres éléments d'un PC ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "La carte mère",
+          "correct": true
+        },
+        {
+          "text": "Le ventilateur"
+        },
+        {
+          "text": "Le boîtier"
+        }
+      ],
+      "explication": "La carte mère porte les connecteurs et les circuits qui permettent à tous les composants de communiquer."
+    },
+    {
+      "id": "te128",
+      "text": "Quelle famille de puces Apple équipe les Mac depuis 2020 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Les puces Snapdragon"
+        },
+        {
+          "text": "Les puces M (M1…)",
+          "correct": true
+        },
+        {
+          "text": "Les puces Ryzen"
+        },
+        {
+          "text": "Les puces Core"
+        }
+      ],
+      "explication": "Apple a présenté le M1 en novembre 2020 : une puce conçue par Apple, qui a remplacé les processeurs Intel des Mac."
+    },
+    {
+      "id": "te129",
+      "text": "En quelle année Wikipédia a-t-elle été lancée ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "2006"
+        },
+        {
+          "text": "2001",
+          "correct": true
+        },
+        {
+          "text": "2004"
+        },
+        {
+          "text": "1999"
+        }
+      ],
+      "explication": "Wikipédia a été lancée le 15 janvier 2001 par Jimmy Wales et Larry Sanger, d'abord en anglais."
+    },
+    {
+      "id": "te130",
+      "text": "Quel site de vidéos Google a-t-il racheté en 2006 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Dailymotion"
+        },
+        {
+          "text": "Vimeo"
+        },
+        {
+          "text": "Twitch"
+        },
+        {
+          "text": "YouTube",
+          "correct": true
+        }
+      ],
+      "explication": "Google a acheté YouTube, créé en 2005, pour environ 1,65 milliard de dollars."
+    },
+    {
+      "id": "te131",
+      "text": "En quelle unité mesure-t-on le « ping » d'une connexion ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Des millisecondes",
+          "correct": true
+        },
+        {
+          "text": "Des décibels"
+        },
+        {
+          "text": "Des hertz"
+        },
+        {
+          "text": "Des mégaoctets"
+        }
+      ],
+      "explication": "Le ping est le temps d'aller-retour d'un petit paquet de données ; plus il est bas, plus la connexion réagit vite."
+    },
+    {
+      "id": "te132",
+      "text": "Que mesure le débit d'une connexion Internet ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Le nombre d'appareils"
+        },
+        {
+          "text": "Les données par seconde",
+          "correct": true
+        },
+        {
+          "text": "La distance au serveur"
+        }
+      ],
+      "explication": "Le débit s'exprime en bits par seconde (Mb/s, Gb/s) : c'est la quantité de données transmises en une seconde."
+    },
+    {
+      "id": "te133",
+      "text": "Qu'est-ce qu'un algorithme ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Une marque de processeur"
+        },
+        {
+          "text": "Un type de virus"
+        },
+        {
+          "text": "Une suite d'étapes logiques",
+          "correct": true
+        }
+      ],
+      "explication": "Un algorithme est une suite finie d'instructions précises qui mène à un résultat, comme une recette de cuisine."
+    },
+    {
+      "id": "te134",
+      "text": "De quel savant du IXᵉ siècle vient le mot « algorithme » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Pythagore"
+        },
+        {
+          "text": "Al-Khwârizmî",
+          "correct": true
+        },
+        {
+          "text": "Fibonacci"
+        },
+        {
+          "text": "Euclide"
+        }
+      ],
+      "explication": "Le mathématicien Al-Khwârizmî, actif à Bagdad, a donné son nom aux algorithmes ; « algèbre » vient du titre d'un de ses livres."
+    },
+    {
+      "id": "te135",
+      "text": "Quel ordinateur d'IBM a battu Garry Kasparov aux échecs en 1997 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Siri"
+        },
+        {
+          "text": "Deep Blue",
+          "correct": true
+        },
+        {
+          "text": "Watson"
+        },
+        {
+          "text": "Cortana"
+        }
+      ],
+      "explication": "Deep Blue a battu le champion du monde Kasparov 3,5 à 2,5 lors d'un match en six parties à New York."
+    },
+    {
+      "id": "te136",
+      "text": "Quel programme de DeepMind a battu le champion de go Lee Sedol en 2016 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "ChatGPT"
+        },
+        {
+          "text": "Deep Blue"
+        },
+        {
+          "text": "Watson"
+        },
+        {
+          "text": "AlphaGo",
+          "correct": true
+        }
+      ],
+      "explication": "AlphaGo l'a emporté 4 à 1 à Séoul, grâce à des réseaux de neurones et à l'apprentissage par renforcement."
+    },
+    {
+      "id": "te137",
+      "text": "Quel ordinateur lancé par Apple en 1984 a popularisé la souris auprès du grand public ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le Macintosh",
+          "correct": true
+        },
+        {
+          "text": "L'Apple I"
+        },
+        {
+          "text": "L'iPod"
+        },
+        {
+          "text": "L'iPad"
+        }
+      ],
+      "explication": "Le Macintosh de 1984 fut le premier ordinateur grand public à interface graphique et souris à connaître un large succès."
+    },
+    {
+      "id": "te138",
+      "text": "Quelle technologie permet de payer en approchant son téléphone d'un terminal ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Le NFC",
+          "correct": true
+        },
+        {
+          "text": "Le GPS"
+        },
+        {
+          "text": "L'Ethernet"
+        }
+      ],
+      "explication": "Le NFC (Near Field Communication) est une communication radio à quelques centimètres, utilisée pour le paiement sans contact et les badges."
+    },
+    {
+      "id": "te139",
+      "text": "Quel ordinateur électronique, dévoilé en 1946 aux États-Unis, occupait une grande salle ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Macintosh"
+        },
+        {
+          "text": "La Pascaline"
+        },
+        {
+          "text": "L'ENIAC",
+          "correct": true
+        },
+        {
+          "text": "Le Minitel"
+        }
+      ],
+      "explication": "L'ENIAC comptait environ 18 000 tubes à vide et pesait quelques dizaines de tonnes ; il servait à des calculs militaires."
+    },
+    {
+      "id": "te140",
+      "text": "De quelle langue vient le mot « emoji » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "De l'anglais"
+        },
+        {
+          "text": "Du japonais",
+          "correct": true
+        },
+        {
+          "text": "Du coréen"
+        },
+        {
+          "text": "Du chinois"
+        }
+      ],
+      "explication": "Emoji vient du japonais : « e » (image) et « moji » (caractère). Ils se sont répandus à partir de la fin des années 1990."
+    },
+    {
+      "id": "te141",
+      "text": "Quel mode d'un navigateur n'enregistre pas l'historique sur l'appareil ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Le mode sans échec"
+        },
+        {
+          "text": "Le mode avion"
+        },
+        {
+          "text": "La navigation privée",
+          "correct": true
+        }
+      ],
+      "explication": "La navigation privée efface historique et cookies à la fermeture, mais n'empêche ni les sites ni le fournisseur d'accès de voir votre activité."
+    },
+    {
+      "id": "te142",
+      "text": "Le nom « Bluetooth » vient d'un roi viking.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Il vient de Harald « à la dent bleue » (Blåtand), roi du Danemark qui avait unifié des peuples, comme la norme unifie des appareils."
+    },
+    {
+      "id": "te143",
+      "text": "Un téraoctet vaut environ mille gigaoctets.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Téra signifie mille milliards, giga un milliard : 1 To correspond donc à environ 1 000 Go."
+    },
+    {
+      "id": "te144",
+      "text": "Que prédit la loi de Moore, énoncée en 1965 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Les transistors doublent",
+          "correct": true
+        },
+        {
+          "text": "Les disques durs disparaissent"
+        },
+        {
+          "text": "Le prix des écrans diminue"
+        }
+      ],
+      "explication": "Gordon Moore, cofondateur d'Intel, a observé un doublement du nombre de transistors par puce, révisé ensuite à environ tous les deux ans."
+    },
+    {
+      "id": "te145",
+      "text": "Quel ingénieur a envoyé le premier e-mail en réseau en 1971 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Ray Tomlinson",
+          "correct": true
+        },
+        {
+          "text": "Tim Berners-Lee"
+        },
+        {
+          "text": "Vint Cerf"
+        },
+        {
+          "text": "Steve Jobs"
+        }
+      ],
+      "explication": "Ray Tomlinson, ingénieur chez BBN, a envoyé le premier message entre deux machines de l'ARPANET et a choisi l'arobase pour l'adresse."
+    },
+    {
+      "id": "te146",
+      "text": "Quel pionnier a conçu le protocole TCP/IP avec Bob Kahn ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Jack Dorsey"
+        },
+        {
+          "text": "Bill Gates"
+        },
+        {
+          "text": "Larry Page"
+        },
+        {
+          "text": "Vint Cerf",
+          "correct": true
+        }
+      ],
+      "explication": "Vint Cerf et Bob Kahn ont conçu TCP/IP, adopté par ARPANET le 1er janvier 1983 : c'est la naissance de l'Internet moderne."
+    },
+    {
+      "id": "te147",
+      "text": "Quel langage, créé par Bjarne Stroustrup, ajoute la programmation objet au C ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Swift"
+        },
+        {
+          "text": "C++",
+          "correct": true
+        },
+        {
+          "text": "Ruby"
+        },
+        {
+          "text": "Java"
+        }
+      ],
+      "explication": "Bjarne Stroustrup a d'abord appelé son langage « C with Classes », au début des années 1980, avant de le nommer C++."
+    },
+    {
+      "id": "te148",
+      "text": "Quelle plateforme de partage de code, rachetée par Microsoft en 2018, repose sur Git ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Dropbox"
+        },
+        {
+          "text": "Slack"
+        },
+        {
+          "text": "GitHub",
+          "correct": true
+        },
+        {
+          "text": "Twitch"
+        }
+      ],
+      "explication": "GitHub héberge des millions de projets ; Microsoft l'a rachetée en 2018 pour environ 7,5 milliards de dollars."
+    },
+    {
+      "id": "te149",
+      "text": "À quoi sert surtout Git ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "À protéger un réseau"
+        },
+        {
+          "text": "À suivre les versions du code",
+          "correct": true
+        },
+        {
+          "text": "À compresser des vidéos"
+        }
+      ],
+      "explication": "Git, créé en 2005 par Linus Torvalds, enregistre chaque modification du code et permet de revenir en arrière ou de travailler à plusieurs."
+    },
+    {
+      "id": "te150",
+      "text": "Comment appelle-t-on ces tests qui distinguent un humain d'un robot ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "CAPTCHA",
+          "correct": true
+        },
+        {
+          "text": "Cache"
+        },
+        {
+          "text": "Pare-feu"
+        },
+        {
+          "text": "Proxy"
+        }
+      ],
+      "explication": "CAPTCHA signifie « Completely Automated Public Turing test to tell Computers and Humans Apart » ; il demande de reconnaître des images ou du texte."
+    },
+    {
+      "id": "te151",
+      "text": "Quel standard attribue un code aux caractères de presque toutes les écritures ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le code QR"
+        },
+        {
+          "text": "Unicode",
+          "correct": true
+        },
+        {
+          "text": "ASCII"
+        }
+      ],
+      "explication": "L'ASCII ne compte que 128 caractères ; Unicode en recense plus de 140 000, emojis compris."
+    },
+    {
+      "id": "te152",
+      "text": "Qu'est-ce qu'un hacker « chapeau blanc » ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Un logiciel antivirus"
+        },
+        {
+          "text": "Un pirate qui vole des données"
+        },
+        {
+          "text": "Un expert en sécurité autorisé",
+          "correct": true
+        }
+      ],
+      "explication": "Un hacker éthique cherche des failles avec l'autorisation du propriétaire, pour les corriger avant que des criminels ne les exploitent."
+    },
+    {
+      "id": "te153",
+      "text": "Lesquels sont des assistants vocaux ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Photoshop"
+        },
+        {
+          "text": "Alexa",
+          "correct": true
+        },
+        {
+          "text": "Siri",
+          "correct": true
+        },
+        {
+          "text": "Google Assistant",
+          "correct": true
+        },
+        {
+          "text": "Safari"
+        },
+        {
+          "text": "Excel"
+        }
+      ],
+      "explication": "Siri (Apple), Alexa (Amazon) et Google Assistant répondent à la voix. Excel, Safari et Photoshop sont un tableur, un navigateur et un éditeur d'images."
+    },
+    {
+      "id": "te154",
+      "text": "Lesquels sont des consoles de jeu ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "PlayStation",
+          "correct": true
+        },
+        {
+          "text": "AirPods"
+        },
+        {
+          "text": "Xbox",
+          "correct": true
+        },
+        {
+          "text": "Kindle"
+        },
+        {
+          "text": "Nintendo Switch",
+          "correct": true
+        },
+        {
+          "text": "Chromecast"
+        }
+      ],
+      "explication": "PlayStation (Sony), Xbox (Microsoft) et Switch (Nintendo) sont des consoles. Kindle, Chromecast et AirPods servent à lire, diffuser et écouter."
+    },
+    {
+      "id": "te155",
+      "text": "Lesquels sont des formats d'archives compressées ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "CSV"
+        },
+        {
+          "text": "7z",
+          "correct": true
+        },
+        {
+          "text": "HTML"
+        },
+        {
+          "text": "ZIP",
+          "correct": true
+        },
+        {
+          "text": "EXE"
+        },
+        {
+          "text": "RAR",
+          "correct": true
+        }
+      ],
+      "explication": "ZIP, RAR et 7z regroupent et compressent des fichiers. HTML est une page web, CSV un tableau en texte et EXE un programme."
+    },
+    {
+      "id": "te156",
+      "text": "Lesquels sont des services de stockage en ligne ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "OneDrive",
+          "correct": true
+        },
+        {
+          "text": "Spotify"
+        },
+        {
+          "text": "Shazam"
+        },
+        {
+          "text": "Google Drive",
+          "correct": true
+        },
+        {
+          "text": "Waze"
+        },
+        {
+          "text": "Dropbox",
+          "correct": true
+        }
+      ],
+      "explication": "Google Drive, Dropbox et OneDrive stockent des fichiers sur des serveurs distants. Spotify, Shazam et Waze sont de la musique, de la reconnaissance sonore et un GPS."
+    },
+    {
+      "id": "te157",
+      "text": "Lesquels sont des signes d'un e-mail frauduleux ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Aucune pièce jointe"
+        },
+        {
+          "text": "Une adresse étrange",
+          "correct": true
+        },
+        {
+          "text": "Un expéditeur connu et attendu"
+        },
+        {
+          "text": "Une menace ou une urgence",
+          "correct": true
+        },
+        {
+          "text": "Un message sans lien"
+        },
+        {
+          "text": "Des fautes d'orthographe",
+          "correct": true
+        }
+      ],
+      "explication": "Les arnaques jouent sur la pression, usurpent des adresses proches de l'original et sont parfois mal écrites. Les autres choix sont rassurants, pas des alertes."
+    },
+    {
+      "id": "te158",
+      "text": "Lesquels servent à créer des pages web ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "CSS",
+          "correct": true
+        },
+        {
+          "text": "SSD"
+        },
+        {
+          "text": "HTML",
+          "correct": true
+        },
+        {
+          "text": "Wi-Fi"
+        },
+        {
+          "text": "JavaScript",
+          "correct": true
+        },
+        {
+          "text": "HDMI"
+        }
+      ],
+      "explication": "HTML structure la page, CSS la met en forme et JavaScript la rend interactive. SSD, HDMI et Wi-Fi sont du matériel ou des connexions."
+    },
+    {
+      "id": "te159",
+      "text": "Lesquelles font partie des GAFAM ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Google",
+          "correct": true
+        },
+        {
+          "text": "Amazon",
+          "correct": true
+        },
+        {
+          "text": "Apple",
+          "correct": true
+        },
+        {
+          "text": "Sony"
+        },
+        {
+          "text": "Samsung"
+        },
+        {
+          "text": "Intel"
+        }
+      ],
+      "explication": "GAFAM désigne Google, Apple, Facebook (Meta), Amazon et Microsoft, les géants américains du numérique. Intel, Samsung et Sony n'en font pas partie."
+    },
+    {
+      "id": "te160",
+      "text": "Lesquels équipent la plupart des smartphones récents ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Une imprimante intégrée"
+        },
+        {
+          "text": "Un gyroscope",
+          "correct": true
+        },
+        {
+          "text": "Un appareil photo",
+          "correct": true
+        },
+        {
+          "text": "Un tube cathodique"
+        },
+        {
+          "text": "Un accéléromètre",
+          "correct": true
+        },
+        {
+          "text": "Un lecteur de disquettes"
+        }
+      ],
+      "explication": "Accéléromètre et gyroscope détectent les mouvements et l'orientation, et l'appareil photo est omniprésent. Les trois autres n'existent pas dans un smartphone."
+    },
+    {
+      "id": "te161",
+      "text": "Lesquelles fabriquent des smartphones ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Apple",
+          "correct": true
+        },
+        {
+          "text": "Epson"
+        },
+        {
+          "text": "Logitech"
+        },
+        {
+          "text": "Seagate"
+        },
+        {
+          "text": "Xiaomi",
+          "correct": true
+        },
+        {
+          "text": "Samsung",
+          "correct": true
+        }
+      ],
+      "explication": "Samsung, Xiaomi et Apple vendent des smartphones. Logitech fait des périphériques, Epson des imprimantes et Seagate des disques durs."
+    },
+    {
+      "id": "te162",
+      "text": "Lesquels sont des services de visioconférence ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Word"
+        },
+        {
+          "text": "Pinterest"
+        },
+        {
+          "text": "Netflix"
+        },
+        {
+          "text": "Google Meet",
+          "correct": true
+        },
+        {
+          "text": "Zoom",
+          "correct": true
+        },
+        {
+          "text": "Microsoft Teams",
+          "correct": true
+        }
+      ],
+      "explication": "Zoom, Teams et Meet permettent des réunions en vidéo. Netflix diffuse des films, Pinterest partage des images et Word est un traitement de texte."
+    },
+    {
+      "id": "te163",
+      "text": "Lesquels sont des connecteurs de recharge de smartphones ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "VGA"
+        },
+        {
+          "text": "RJ45"
+        },
+        {
+          "text": "Micro-USB",
+          "correct": true
+        },
+        {
+          "text": "Lightning",
+          "correct": true
+        },
+        {
+          "text": "HDMI"
+        },
+        {
+          "text": "USB-C",
+          "correct": true
+        }
+      ],
+      "explication": "USB-C, Lightning (Apple) et Micro-USB servent à recharger les téléphones. VGA et HDMI transportent de la vidéo, le RJ45 du réseau."
+    },
+    {
+      "id": "te164",
+      "text": "Lesquels sont des formats de fichiers vidéo ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "MKV",
+          "correct": true
+        },
+        {
+          "text": "PDF"
+        },
+        {
+          "text": "FLAC"
+        },
+        {
+          "text": "MP4",
+          "correct": true
+        },
+        {
+          "text": "PNG"
+        },
+        {
+          "text": "AVI",
+          "correct": true
+        }
+      ],
+      "explication": "MP4, MKV et AVI sont des conteneurs vidéo. FLAC est un format audio, PNG une image et PDF un document."
+    },
+    {
+      "id": "te165",
+      "text": "Lesquels sont des systèmes de gestion de bases de données ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "MySQL",
+          "correct": true
+        },
+        {
+          "text": "Audacity"
+        },
+        {
+          "text": "SQLite",
+          "correct": true
+        },
+        {
+          "text": "PostgreSQL",
+          "correct": true
+        },
+        {
+          "text": "VLC"
+        },
+        {
+          "text": "Chrome"
+        }
+      ],
+      "explication": "MySQL, PostgreSQL et SQLite stockent et interrogent des données. VLC est un lecteur multimédia, Chrome un navigateur et Audacity un éditeur audio."
+    },
+    {
+      "id": "te166",
+      "text": "Lesquels sont des services de messagerie instantanée ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Wikipédia"
+        },
+        {
+          "text": "WhatsApp",
+          "correct": true
+        },
+        {
+          "text": "Telegram",
+          "correct": true
+        },
+        {
+          "text": "Steam"
+        },
+        {
+          "text": "Amazon"
+        },
+        {
+          "text": "Signal",
+          "correct": true
+        }
+      ],
+      "explication": "WhatsApp, Telegram et Signal servent à échanger des messages. Wikipédia est une encyclopédie, Amazon un site de vente et Steam une plateforme de jeux."
+    },
+    {
+      "id": "te167",
+      "text": "Lesquels sont des supports de stockage optiques ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Clé USB"
+        },
+        {
+          "text": "Blu-ray",
+          "correct": true
+        },
+        {
+          "text": "DVD",
+          "correct": true
+        },
+        {
+          "text": "SSD"
+        },
+        {
+          "text": "Carte SD"
+        },
+        {
+          "text": "CD",
+          "correct": true
+        }
+      ],
+      "explication": "CD, DVD et Blu-ray sont lus par un laser. Carte SD, SSD et clé USB utilisent de la mémoire flash."
     }
   ]
 }

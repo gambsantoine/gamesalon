@@ -10,11 +10,21 @@
       "text": "De quel pays vient le kimchi ?",
       "seconds": 15,
       "choices": [
-        {"text": "La Corée", "correct": true},
-        {"text": "Le Japon"},
-        {"text": "Le Vietnam"},
-        {"text": "La Chine"}
-      ]
+        {
+          "text": "La Corée",
+          "correct": true
+        },
+        {
+          "text": "Le Japon"
+        },
+        {
+          "text": "Le Vietnam"
+        },
+        {
+          "text": "La Chine"
+        }
+      ],
+      "explication": "Le kimchi est un plat coréen de légumes lactofermentés, surtout du chou, épicé au piment, à l'ail et au gingembre."
     },
     {
       "id": "ga02",
@@ -22,44 +32,86 @@
       "image": "/quiz/gastronomie/ga02.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "La julienne"},
-        {"text": "L'émincé"},
-        {"text": "Les rondelles"},
-        {"text": "La brunoise", "correct": true}
-      ]
+        {
+          "text": "La julienne"
+        },
+        {
+          "text": "L'émincé"
+        },
+        {
+          "text": "Les rondelles"
+        },
+        {
+          "text": "La brunoise",
+          "correct": true
+        }
+      ],
+      "explication": "La brunoise est une découpe en tout petits dés, de 2 à 3 mm de côté ; la julienne, elle, donne de fins bâtonnets."
     },
     {
       "id": "ga03",
       "text": "Le wasabi est une spécialité de la cuisine italienne.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Le wasabi est un raifort japonais, râpé en pâte verte piquante pour accompagner les sushis ; il n'a rien d'italien."
     },
     {
       "id": "ga04",
       "text": "Lesquels de ces fromages sont français ?",
       "seconds": 25,
       "choices": [
-        {"text": "Camembert", "correct": true},
-        {"text": "Roquefort", "correct": true},
-        {"text": "Feta"},
-        {"text": "Cheddar"},
-        {"text": "Gouda"},
-        {"text": "Comté", "correct": true}
-      ]
+        {
+          "text": "Camembert",
+          "correct": true
+        },
+        {
+          "text": "Roquefort",
+          "correct": true
+        },
+        {
+          "text": "Feta"
+        },
+        {
+          "text": "Cheddar"
+        },
+        {
+          "text": "Gouda"
+        },
+        {
+          "text": "Comté",
+          "correct": true
+        }
+      ],
+      "explication": "Camembert (Normandie), roquefort (Aveyron) et comté (Jura) sont français ; la feta est grecque, le cheddar anglais et le gouda néerlandais."
     },
     {
       "id": "ga05",
       "text": "Quel fromage porte le nom d'un village normand ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le comté"},
-        {"text": "Le munster"},
-        {"text": "Le camembert", "correct": true},
-        {"text": "Le reblochon"}
-      ]
+        {
+          "text": "Le comté"
+        },
+        {
+          "text": "Le munster"
+        },
+        {
+          "text": "Le camembert",
+          "correct": true
+        },
+        {
+          "text": "Le reblochon"
+        }
+      ],
+      "explication": "Le camembert doit son nom au village de Camembert, dans l'Orne, en Normandie."
     },
     {
       "id": "ga06",
@@ -67,43 +119,83 @@
       "image": "/quiz/gastronomie/ga06.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "La chiffonnade"},
-        {"text": "La julienne", "correct": true},
-        {"text": "La brunoise"},
-        {"text": "Les rondelles"}
-      ]
+        {
+          "text": "La chiffonnade"
+        },
+        {
+          "text": "La julienne",
+          "correct": true
+        },
+        {
+          "text": "La brunoise"
+        },
+        {
+          "text": "Les rondelles"
+        }
+      ],
+      "explication": "La julienne est une découpe en fins bâtonnets, d'environ 3 mm de section ; la chiffonnade concerne plutôt des feuilles roulées et ciselées."
     },
     {
       "id": "ga07",
       "text": "Le houmous est préparé à partir de pois chiches.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le houmous est une purée de pois chiches mixés avec du tahini (crème de sésame), du citron, de l'ail et de l'huile d'olive."
     },
     {
       "id": "ga08",
       "text": "Que fait-on quand on « nappe » un plat ?",
       "seconds": 12,
       "choices": [
-        {"text": "On le recouvre de sauce", "correct": true},
-        {"text": "On le fait frire"},
-        {"text": "On le coupe en dés"}
-      ]
+        {
+          "text": "On le recouvre de sauce",
+          "correct": true
+        },
+        {
+          "text": "On le fait frire"
+        },
+        {
+          "text": "On le coupe en dés"
+        }
+      ],
+      "explication": "Napper, c'est recouvrir un plat ou un dessert d'une couche de sauce ou de crème, assez épaisse pour le masquer."
     },
     {
       "id": "ga09",
       "text": "Lesquels de ces ingrédients entrent dans une pâte à crêpes ?",
       "seconds": 25,
       "choices": [
-        {"text": "Fromage râpé"},
-        {"text": "Lait", "correct": true},
-        {"text": "Farine", "correct": true},
-        {"text": "Œufs", "correct": true},
-        {"text": "Olives"},
-        {"text": "Tomate"}
-      ]
+        {
+          "text": "Fromage râpé"
+        },
+        {
+          "text": "Lait",
+          "correct": true
+        },
+        {
+          "text": "Farine",
+          "correct": true
+        },
+        {
+          "text": "Œufs",
+          "correct": true
+        },
+        {
+          "text": "Olives"
+        },
+        {
+          "text": "Tomate"
+        }
+      ],
+      "explication": "Une pâte à crêpes se fait avec de la farine, du lait et des œufs, souvent un peu de beurre fondu ; ni fromage, ni olives, ni tomate."
     },
     {
       "id": "ga10",
@@ -111,112 +203,219 @@
       "image": "/quiz/gastronomie/ga10.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "L'emmental", "correct": true},
-        {"text": "Le roquefort"},
-        {"text": "Le camembert"},
-        {"text": "Le chèvre frais"}
-      ]
+        {
+          "text": "L'emmental",
+          "correct": true
+        },
+        {
+          "text": "Le roquefort"
+        },
+        {
+          "text": "Le camembert"
+        },
+        {
+          "text": "Le chèvre frais"
+        }
+      ],
+      "explication": "L'emmental se reconnaît à ses gros trous, formés par les gaz de la fermentation dans sa pâte pressée cuite."
     },
     {
       "id": "ga11",
       "text": "Lequel de ces fromages est originaire d'Italie ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le gruyère"},
-        {"text": "La mozzarella", "correct": true},
-        {"text": "La feta"},
-        {"text": "Le cheddar"},
-        {"text": "Le brie"},
-        {"text": "Le gouda"}
-      ]
+        {
+          "text": "Le gruyère"
+        },
+        {
+          "text": "La mozzarella",
+          "correct": true
+        },
+        {
+          "text": "La feta"
+        },
+        {
+          "text": "Le cheddar"
+        },
+        {
+          "text": "Le brie"
+        },
+        {
+          "text": "Le gouda"
+        }
+      ],
+      "explication": "La mozzarella est née en Italie du Sud, traditionnellement au lait de bufflonne ; le gruyère est suisse, le brie français, la feta grecque."
     },
     {
       "id": "ga12",
       "text": "De quelle région est originaire la moutarde de Dijon ?",
       "seconds": 15,
       "choices": [
-        {"text": "La Provence"},
-        {"text": "La Bretagne"},
-        {"text": "L'Alsace"},
-        {"text": "La Bourgogne", "correct": true}
-      ]
+        {
+          "text": "La Provence"
+        },
+        {
+          "text": "La Bretagne"
+        },
+        {
+          "text": "L'Alsace"
+        },
+        {
+          "text": "La Bourgogne",
+          "correct": true
+        }
+      ],
+      "explication": "Dijon, capitale de la Bourgogne, est la ville de la moutarde depuis le Moyen Âge, préparée avec des graines de moutarde brune."
     },
     {
       "id": "ga14",
       "text": "Lequel de ces fruits de mer est un crustacé ?",
       "seconds": 20,
       "choices": [
-        {"text": "La Saint-Jacques"},
-        {"text": "L'huître"},
-        {"text": "Le calamar"},
-        {"text": "Le poulpe"},
-        {"text": "Le homard", "correct": true},
-        {"text": "La moule"}
-      ]
+        {
+          "text": "La Saint-Jacques"
+        },
+        {
+          "text": "L'huître"
+        },
+        {
+          "text": "Le calamar"
+        },
+        {
+          "text": "Le poulpe"
+        },
+        {
+          "text": "Le homard",
+          "correct": true
+        },
+        {
+          "text": "La moule"
+        }
+      ],
+      "explication": "Le homard est un crustacé ; Saint-Jacques, huître et moule sont des mollusques à coquille, calamar et poulpe des céphalopodes."
     },
     {
       "id": "ga15",
       "text": "Lesquels de ces plats sont des spécialités italiennes ?",
       "seconds": 25,
       "choices": [
-        {"text": "Tajine"},
-        {"text": "Sushi"},
-        {"text": "Paella"},
-        {"text": "Lasagnes", "correct": true},
-        {"text": "Osso buco", "correct": true},
-        {"text": "Risotto", "correct": true}
-      ]
+        {
+          "text": "Tajine"
+        },
+        {
+          "text": "Sushi"
+        },
+        {
+          "text": "Paella"
+        },
+        {
+          "text": "Lasagnes",
+          "correct": true
+        },
+        {
+          "text": "Osso buco",
+          "correct": true
+        },
+        {
+          "text": "Risotto",
+          "correct": true
+        }
+      ],
+      "explication": "Lasagnes, osso buco (jarret de veau milanais) et risotto sont italiens ; le tajine est maghrébin, les sushis japonais, la paella espagnole."
     },
     {
       "id": "ga16",
       "text": "De quelle cuisine le curry est-il typique ?",
       "seconds": 12,
       "choices": [
-        {"text": "La cuisine indienne", "correct": true},
-        {"text": "La cuisine mexicaine"},
-        {"text": "La cuisine norvégienne"}
-      ]
+        {
+          "text": "La cuisine indienne",
+          "correct": true
+        },
+        {
+          "text": "La cuisine mexicaine"
+        },
+        {
+          "text": "La cuisine norvégienne"
+        }
+      ],
+      "explication": "Le curry vient de la cuisine indienne, où des mélanges d'épices (curcuma, cumin, coriandre...) parfument viandes et légumes mijotés."
     },
     {
       "id": "ga18",
       "text": "Le gaspacho est une soupe qui se mange traditionnellement très chaude.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Le gaspacho, d'origine andalouse, est une soupe froide de tomates, concombre et poivron, servie bien fraîche en été."
     },
     {
       "id": "ga19",
       "text": "Quel fruit est à l'origine de la célèbre tarte Tatin ?",
       "seconds": 15,
       "choices": [
-        {"text": "La pêche"},
-        {"text": "La pomme", "correct": true},
-        {"text": "L'abricot"},
-        {"text": "La poire"}
-      ]
+        {
+          "text": "La pêche"
+        },
+        {
+          "text": "La pomme",
+          "correct": true
+        },
+        {
+          "text": "L'abricot"
+        },
+        {
+          "text": "La poire"
+        }
+      ],
+      "explication": "La tarte Tatin est une tarte renversée aux pommes caramélisées, née dit-on chez les sœurs Tatin, à Lamotte-Beuvron."
     },
     {
       "id": "ga20",
       "text": "Lesquels de ces produits sont des produits laitiers ?",
       "seconds": 25,
       "choices": [
-        {"text": "Tofu"},
-        {"text": "Beurre", "correct": true},
-        {"text": "Margarine"},
-        {"text": "Yaourt", "correct": true}
-      ]
+        {
+          "text": "Tofu"
+        },
+        {
+          "text": "Beurre",
+          "correct": true
+        },
+        {
+          "text": "Margarine"
+        },
+        {
+          "text": "Yaourt",
+          "correct": true
+        }
+      ],
+      "explication": "Le beurre et le yaourt sont issus du lait ; la margarine est faite de graisses végétales et le tofu de soja."
     },
     {
       "id": "ga21",
       "text": "Quel fruit est la base du guacamole ?",
       "seconds": 12,
       "choices": [
-        {"text": "L'avocat", "correct": true},
-        {"text": "Le concombre"},
-        {"text": "La courgette"}
-      ]
+        {
+          "text": "L'avocat",
+          "correct": true
+        },
+        {
+          "text": "Le concombre"
+        },
+        {
+          "text": "La courgette"
+        }
+      ],
+      "explication": "Le guacamole mexicain est une purée d'avocat écrasé avec du citron vert, de l'oignon, de la coriandre et du piment."
     },
     {
       "id": "ga22",
@@ -224,97 +423,186 @@
       "image": "/quiz/gastronomie/ga22.jpg",
       "seconds": 17,
       "choices": [
-        {"text": "À égoutter les aliments", "correct": true},
-        {"text": "À peler un légume"},
-        {"text": "À râper un fromage"}
-      ]
+        {
+          "text": "À égoutter les aliments",
+          "correct": true
+        },
+        {
+          "text": "À peler un légume"
+        },
+        {
+          "text": "À râper un fromage"
+        }
+      ],
+      "explication": "Une passoire, percée de petits trous, laisse s'écouler l'eau et retient pâtes, légumes ou fruits lavés."
     },
     {
       "id": "ga23",
       "text": "La choucroute est une spécialité de quelle région ?",
       "seconds": 12,
       "choices": [
-        {"text": "L'Alsace", "correct": true},
-        {"text": "La Bretagne"},
-        {"text": "La Corse"}
-      ]
+        {
+          "text": "L'Alsace",
+          "correct": true
+        },
+        {
+          "text": "La Bretagne"
+        },
+        {
+          "text": "La Corse"
+        }
+      ],
+      "explication": "La choucroute est un plat alsacien de chou fermenté, garni de charcuteries et de pommes de terre."
     },
     {
       "id": "ga24",
       "text": "Quelle spécialité mange-t-on traditionnellement à la Chandeleur ?",
       "seconds": 15,
       "choices": [
-        {"text": "Des crêpes", "correct": true},
-        {"text": "Des éclairs"},
-        {"text": "Des madeleines"},
-        {"text": "Des gaufres"}
-      ]
+        {
+          "text": "Des crêpes",
+          "correct": true
+        },
+        {
+          "text": "Des éclairs"
+        },
+        {
+          "text": "Des madeleines"
+        },
+        {
+          "text": "Des gaufres"
+        }
+      ],
+      "explication": "Les crêpes de la Chandeleur, le 2 février, rappellent par leur forme ronde et dorée le retour du soleil."
     },
     {
       "id": "ga26",
       "text": "De quel pays vient le goulasch, ragoût de bœuf au paprika ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le Portugal"},
-        {"text": "La Hongrie", "correct": true},
-        {"text": "L'Égypte"},
-        {"text": "La Pologne"},
-        {"text": "Le Danemark"},
-        {"text": "La Grèce"}
-      ]
+        {
+          "text": "Le Portugal"
+        },
+        {
+          "text": "La Hongrie",
+          "correct": true
+        },
+        {
+          "text": "L'Égypte"
+        },
+        {
+          "text": "La Pologne"
+        },
+        {
+          "text": "Le Danemark"
+        },
+        {
+          "text": "La Grèce"
+        }
+      ],
+      "explication": "Le goulasch est un ragoût de bœuf et d'oignons relevé de paprika, plat emblématique de la cuisine hongroise."
     },
     {
       "id": "ga27",
       "text": "Lesquels de ces plats sont des spécialités françaises ?",
       "seconds": 25,
       "choices": [
-        {"text": "Moussaka"},
-        {"text": "Cassoulet", "correct": true},
-        {"text": "Quiche lorraine", "correct": true},
-        {"text": "Pad thaï"}
-      ]
+        {
+          "text": "Moussaka"
+        },
+        {
+          "text": "Cassoulet",
+          "correct": true
+        },
+        {
+          "text": "Quiche lorraine",
+          "correct": true
+        },
+        {
+          "text": "Pad thaï"
+        }
+      ],
+      "explication": "Le cassoulet (Languedoc) et la quiche lorraine sont français ; la moussaka est grecque et le pad thaï thaïlandais."
     },
     {
       "id": "ga28",
       "text": "Quel gâteau mange-t-on à l'Épiphanie, en janvier ?",
       "seconds": 12,
       "choices": [
-        {"text": "La galette des rois", "correct": true},
-        {"text": "Le mille-feuille"},
-        {"text": "Le Paris-Brest"}
-      ]
+        {
+          "text": "La galette des rois",
+          "correct": true
+        },
+        {
+          "text": "Le mille-feuille"
+        },
+        {
+          "text": "Le Paris-Brest"
+        }
+      ],
+      "explication": "La galette des rois, souvent fourrée de frangipane, se partage à l'Épiphanie (6 janvier) avec une fève cachée."
     },
     {
       "id": "ga30",
       "text": "Le tofu est fabriqué à partir de lait de vache.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Le tofu est du lait de soja caillé puis pressé : il est entièrement végétal et n'a aucun rapport avec le lait de vache."
     },
     {
       "id": "ga31",
       "text": "Qu'est-ce qu'un roux en cuisine ?",
       "seconds": 12,
       "choices": [
-        {"text": "Beurre et farine cuits", "correct": true},
-        {"text": "Un jaune d'œuf battu"},
-        {"text": "Une sauce tomate"}
-      ]
+        {
+          "text": "Beurre et farine cuits",
+          "correct": true
+        },
+        {
+          "text": "Un jaune d'œuf battu"
+        },
+        {
+          "text": "Une sauce tomate"
+        }
+      ],
+      "explication": "Le roux est un mélange de beurre et de farine cuits ensemble, qui sert à épaissir les sauces, comme la béchamel."
     },
     {
       "id": "ga32",
       "text": "Lesquels de ces produits sont d'origine animale ?",
       "seconds": 25,
       "choices": [
-        {"text": "Farine"},
-        {"text": "Miel", "correct": true},
-        {"text": "Huile d'olive"},
-        {"text": "Riz"},
-        {"text": "Beurre", "correct": true},
-        {"text": "Œufs", "correct": true}
-      ]
+        {
+          "text": "Farine"
+        },
+        {
+          "text": "Miel",
+          "correct": true
+        },
+        {
+          "text": "Huile d'olive"
+        },
+        {
+          "text": "Riz"
+        },
+        {
+          "text": "Beurre",
+          "correct": true
+        },
+        {
+          "text": "Œufs",
+          "correct": true
+        }
+      ],
+      "explication": "Le miel (abeilles), le beurre (lait) et les œufs sont d'origine animale ; farine, huile d'olive et riz viennent de plantes."
     },
     {
       "id": "ga33",
@@ -322,69 +610,137 @@
       "image": "/quiz/gastronomie/ga33.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "La Hongrie"},
-        {"text": "Le Mexique"},
-        {"text": "L'Italie", "correct": true},
-        {"text": "La Bulgarie"}
-      ]
+        {
+          "text": "La Hongrie"
+        },
+        {
+          "text": "Le Mexique"
+        },
+        {
+          "text": "L'Italie",
+          "correct": true
+        },
+        {
+          "text": "La Bulgarie"
+        }
+      ],
+      "explication": "Rouge (tomate), blanc (mozzarella) et vert (basilic) reprennent le drapeau italien ; la pizza serait dédiée à la reine Marguerite."
     },
     {
       "id": "ga34",
       "text": "Quelle sauce froide est faite d'un jaune d'œuf et d'huile ?",
       "seconds": 15,
       "choices": [
-        {"text": "La béchamel"},
-        {"text": "La mayonnaise", "correct": true},
-        {"text": "La vinaigrette"},
-        {"text": "Le ketchup"}
-      ]
+        {
+          "text": "La béchamel"
+        },
+        {
+          "text": "La mayonnaise",
+          "correct": true
+        },
+        {
+          "text": "La vinaigrette"
+        },
+        {
+          "text": "Le ketchup"
+        }
+      ],
+      "explication": "La mayonnaise est une émulsion froide de jaune d'œuf et d'huile, souvent relevée de moutarde ; la béchamel est chaude et au lait."
     },
     {
       "id": "ga35",
       "text": "Que fait-on quand on « déglace » une poêle ?",
       "seconds": 12,
       "choices": [
-        {"text": "On ajoute un liquide", "correct": true},
-        {"text": "On la sort du four"},
-        {"text": "On retire le gras"}
-      ]
+        {
+          "text": "On ajoute un liquide",
+          "correct": true
+        },
+        {
+          "text": "On la sort du four"
+        },
+        {
+          "text": "On retire le gras"
+        }
+      ],
+      "explication": "Déglacer, c'est verser un liquide (vin, eau, bouillon) dans la poêle chaude pour décoller les sucs de cuisson et en faire une sauce."
     },
     {
       "id": "ga37",
       "text": "Lequel de ces desserts est italien ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le mochi"},
-        {"text": "Le clafoutis"},
-        {"text": "Le strudel"},
-        {"text": "Le baklava"},
-        {"text": "Le tiramisu", "correct": true},
-        {"text": "Les churros"}
-      ]
+        {
+          "text": "Le mochi"
+        },
+        {
+          "text": "Le clafoutis"
+        },
+        {
+          "text": "Le strudel"
+        },
+        {
+          "text": "Le baklava"
+        },
+        {
+          "text": "Le tiramisu",
+          "correct": true
+        },
+        {
+          "text": "Les churros"
+        }
+      ],
+      "explication": "Le tiramisu est un dessert italien de biscuits imbibés de café, avec une crème au mascarpone et du cacao."
     },
     {
       "id": "ga38",
       "text": "Lesquelles de ces pâtes sont de forme longue ?",
       "seconds": 25,
       "choices": [
-        {"text": "Farfalle"},
-        {"text": "Tagliatelles", "correct": true},
-        {"text": "Spaghetti", "correct": true},
-        {"text": "Penne"},
-        {"text": "Fusilli"},
-        {"text": "Linguine", "correct": true}
-      ]
+        {
+          "text": "Farfalle"
+        },
+        {
+          "text": "Tagliatelles",
+          "correct": true
+        },
+        {
+          "text": "Spaghetti",
+          "correct": true
+        },
+        {
+          "text": "Penne"
+        },
+        {
+          "text": "Fusilli"
+        },
+        {
+          "text": "Linguine",
+          "correct": true
+        }
+      ],
+      "explication": "Tagliatelles, spaghetti et linguine sont des pâtes longues ; farfalle, penne et fusilli sont des pâtes courtes."
     },
     {
       "id": "ga39",
       "text": "Le café est préparé à partir des graines de quelle plante ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le caféier", "correct": true},
-        {"text": "Le théier"},
-        {"text": "Le cacaoyer"},
-        {"text": "Le vanillier"}
-      ]
+        {
+          "text": "Le caféier",
+          "correct": true
+        },
+        {
+          "text": "Le théier"
+        },
+        {
+          "text": "Le cacaoyer"
+        },
+        {
+          "text": "Le vanillier"
+        }
+      ],
+      "explication": "Le café est tiré des graines du caféier, torréfiées puis moulues ; le thé vient du théier et le cacao du cacaoyer."
     },
     {
       "id": "ga40",
@@ -392,63 +748,119 @@
       "image": "/quiz/gastronomie/ga40.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Une cocotte"},
-        {"text": "Un wok"},
-        {"text": "Un tajine"},
-        {"text": "Un caquelon", "correct": true}
-      ]
+        {
+          "text": "Une cocotte"
+        },
+        {
+          "text": "Un wok"
+        },
+        {
+          "text": "Un tajine"
+        },
+        {
+          "text": "Un caquelon",
+          "correct": true
+        }
+      ],
+      "explication": "Le caquelon est le récipient, souvent en terre cuite ou en fonte émaillée, où l'on fait fondre le fromage de la fondue."
     },
     {
       "id": "ga41",
       "text": "Quelle épice donne sa couleur jaune au curry ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le poivre"},
-        {"text": "Le paprika"},
-        {"text": "Le curcuma", "correct": true},
-        {"text": "La cannelle"}
-      ]
+        {
+          "text": "Le poivre"
+        },
+        {
+          "text": "Le paprika"
+        },
+        {
+          "text": "Le curcuma",
+          "correct": true
+        },
+        {
+          "text": "La cannelle"
+        }
+      ],
+      "explication": "Le curcuma, une racine séchée et moulue, donne au curry sa couleur jaune orangé."
     },
     {
       "id": "ga42",
       "text": "La ratatouille est une spécialité du nord de la France.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "La ratatouille est une spécialité provençale (région niçoise) de légumes du Soleil mijotés, et non du nord de la France."
     },
     {
       "id": "ga44",
       "text": "Lesquels de ces aliments contiennent habituellement du gluten ?",
       "seconds": 25,
       "choices": [
-        {"text": "Riz"},
-        {"text": "Pâtes", "correct": true},
-        {"text": "Pain", "correct": true},
-        {"text": "Semoule", "correct": true},
-        {"text": "Pommes de terre"},
-        {"text": "Maïs"}
-      ]
+        {
+          "text": "Riz"
+        },
+        {
+          "text": "Pâtes",
+          "correct": true
+        },
+        {
+          "text": "Pain",
+          "correct": true
+        },
+        {
+          "text": "Semoule",
+          "correct": true
+        },
+        {
+          "text": "Pommes de terre"
+        },
+        {
+          "text": "Maïs"
+        }
+      ],
+      "explication": "Pâtes, pain et semoule sont faits de blé, qui contient du gluten ; riz, maïs et pommes de terre en sont naturellement dépourvus."
     },
     {
       "id": "ga45",
       "text": "La paella est une spécialité espagnole.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "La paella est née à Valence, en Espagne : un plat de riz au safran cuit dans une large poêle, avec lapin, poulet ou fruits de mer."
     },
     {
       "id": "ga46",
       "text": "Quelle herbe est la base du pesto génois ?",
       "seconds": 12,
       "choices": [
-        {"text": "Le basilic", "correct": true},
-        {"text": "La menthe"},
-        {"text": "Le persil"}
-      ]
+        {
+          "text": "Le basilic",
+          "correct": true
+        },
+        {
+          "text": "La menthe"
+        },
+        {
+          "text": "Le persil"
+        }
+      ],
+      "explication": "Le pesto génois, né à Gênes, mélange basilic, pignons, parmesan, ail et huile d'olive."
     },
     {
       "id": "ga47",
@@ -456,122 +868,238 @@
       "image": "/quiz/gastronomie/ga47.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Un croissant", "correct": true},
-        {"text": "Un pain au chocolat"},
-        {"text": "Un chausson aux pommes"},
-        {"text": "Une brioche"}
-      ]
+        {
+          "text": "Un croissant",
+          "correct": true
+        },
+        {
+          "text": "Un pain au chocolat"
+        },
+        {
+          "text": "Un chausson aux pommes"
+        },
+        {
+          "text": "Une brioche"
+        }
+      ],
+      "explication": "Le croissant est une viennoiserie en pâte feuilletée levée, riche en beurre, dont la forme évoque un croissant de lune."
     },
     {
       "id": "ga48",
       "text": "Quel fromage français est un célèbre fromage bleu ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le brie"},
-        {"text": "Le comté"},
-        {"text": "Le cantal"},
-        {"text": "Le roquefort", "correct": true}
-      ]
+        {
+          "text": "Le brie"
+        },
+        {
+          "text": "Le comté"
+        },
+        {
+          "text": "Le cantal"
+        },
+        {
+          "text": "Le roquefort",
+          "correct": true
+        }
+      ],
+      "explication": "Le roquefort est un fromage bleu au lait de brebis, affiné dans les caves de Roquefort-sur-Soulzon, en Aveyron."
     },
     {
       "id": "ga49",
       "text": "Lesquels de ces fruits ont un noyau ?",
       "seconds": 25,
       "choices": [
-        {"text": "Abricot", "correct": true},
-        {"text": "Pêche", "correct": true},
-        {"text": "Cerise", "correct": true},
-        {"text": "Raisin"},
-        {"text": "Fraise"},
-        {"text": "Pomme"}
-      ]
+        {
+          "text": "Abricot",
+          "correct": true
+        },
+        {
+          "text": "Pêche",
+          "correct": true
+        },
+        {
+          "text": "Cerise",
+          "correct": true
+        },
+        {
+          "text": "Raisin"
+        },
+        {
+          "text": "Fraise"
+        },
+        {
+          "text": "Pomme"
+        }
+      ],
+      "explication": "Abricot, pêche et cerise sont des fruits à noyau ; raisin, fraise et pomme n'ont que des pépins ou de minuscules akènes."
     },
     {
       "id": "ga50",
       "text": "De quelle région vient la bouillabaisse ?",
       "seconds": 12,
       "choices": [
-        {"text": "La Provence", "correct": true},
-        {"text": "La Bretagne"},
-        {"text": "L'Alsace"}
-      ]
+        {
+          "text": "La Provence",
+          "correct": true
+        },
+        {
+          "text": "La Bretagne"
+        },
+        {
+          "text": "L'Alsace"
+        }
+      ],
+      "explication": "La bouillabaisse est une soupe de poissons de roche née à Marseille, en Provence."
     },
     {
       "id": "ga51",
       "text": "Comment appelle-t-on les entailles faites sur le dessus de la baguette avant cuisson ?",
       "seconds": 20,
       "choices": [
-        {"text": "Les moulures"},
-        {"text": "Les fêlures"},
-        {"text": "Les grignes", "correct": true},
-        {"text": "Les sillons"}
-      ]
+        {
+          "text": "Les moulures"
+        },
+        {
+          "text": "Les fêlures"
+        },
+        {
+          "text": "Les grignes",
+          "correct": true
+        },
+        {
+          "text": "Les sillons"
+        }
+      ],
+      "explication": "Les grignes sont les entailles que le boulanger pratique à la lame sur la pâte pour guider son expansion pendant la cuisson."
     },
     {
       "id": "ga52",
       "text": "Comment appelle-t-on la cuisson lente, à feu doux, dans un liquide ?",
       "seconds": 15,
       "choices": [
-        {"text": "Flamber"},
-        {"text": "Mijoter", "correct": true},
-        {"text": "Griller"},
-        {"text": "Frire"}
-      ]
+        {
+          "text": "Flamber"
+        },
+        {
+          "text": "Mijoter",
+          "correct": true
+        },
+        {
+          "text": "Griller"
+        },
+        {
+          "text": "Frire"
+        }
+      ],
+      "explication": "Mijoter, c'est cuire longuement à feu doux dans un liquide à peine frémissant, comme pour un pot-au-feu."
     },
     {
       "id": "ga53",
       "text": "L'huile d'olive est extraite de quel fruit ?",
       "seconds": 12,
       "choices": [
-        {"text": "L'olive", "correct": true},
-        {"text": "La noix"},
-        {"text": "La cacahuète"}
-      ]
+        {
+          "text": "L'olive",
+          "correct": true
+        },
+        {
+          "text": "La noix"
+        },
+        {
+          "text": "La cacahuète"
+        }
+      ],
+      "explication": "L'huile d'olive est obtenue en pressant les olives, fruit de l'olivier."
     },
     {
       "id": "ga55",
       "text": "Que signifie « blanchir » des légumes ?",
       "seconds": 15,
       "choices": [
-        {"text": "Les ébouillanter brièvement", "correct": true},
-        {"text": "Les frire dans l'huile"},
-        {"text": "Les cuire au four"},
-        {"text": "Les laver au vinaigre"}
-      ]
+        {
+          "text": "Les ébouillanter brièvement",
+          "correct": true
+        },
+        {
+          "text": "Les frire dans l'huile"
+        },
+        {
+          "text": "Les cuire au four"
+        },
+        {
+          "text": "Les laver au vinaigre"
+        }
+      ],
+      "explication": "Blanchir, c'est plonger brièvement des légumes dans l'eau bouillante, souvent avant de les rafraîchir pour fixer leur couleur."
     },
     {
       "id": "ga56",
       "text": "Lesquels de ces aliments sont des fruits à coque ?",
       "seconds": 25,
       "choices": [
-        {"text": "Noix", "correct": true},
-        {"text": "Fraise"},
-        {"text": "Amande", "correct": true},
-        {"text": "Noisette", "correct": true},
-        {"text": "Pastèque"},
-        {"text": "Cerise"}
-      ]
+        {
+          "text": "Noix",
+          "correct": true
+        },
+        {
+          "text": "Fraise"
+        },
+        {
+          "text": "Amande",
+          "correct": true
+        },
+        {
+          "text": "Noisette",
+          "correct": true
+        },
+        {
+          "text": "Pastèque"
+        },
+        {
+          "text": "Cerise"
+        }
+      ],
+      "explication": "Noix, amande et noisette sont des fruits à coque, dont la graine comestible est protégée par une coque dure ; fraise, pastèque et cerise sont charnues."
     },
     {
       "id": "ga57",
       "text": "Quel plat japonais associe du riz vinaigré à du poisson cru ou d'autres garnitures ?",
       "seconds": 15,
       "choices": [
-        {"text": "Les takoyaki"},
-        {"text": "Le tempura"},
-        {"text": "Le ramen"},
-        {"text": "Les sushis", "correct": true}
-      ]
+        {
+          "text": "Les takoyaki"
+        },
+        {
+          "text": "Le tempura"
+        },
+        {
+          "text": "Le ramen"
+        },
+        {
+          "text": "Les sushis",
+          "correct": true
+        }
+      ],
+      "explication": "Les sushis sont des boulettes de riz vinaigré garnies de poisson cru ou d'autres ingrédients ; le ramen est une soupe de nouilles."
     },
     {
       "id": "ga58",
       "text": "Que signifie « al dente » pour des pâtes ?",
       "seconds": 12,
       "choices": [
-        {"text": "Cuites mais encore fermes", "correct": true},
-        {"text": "Cuites à la vapeur"},
-        {"text": "Très molles"}
-      ]
+        {
+          "text": "Cuites mais encore fermes",
+          "correct": true
+        },
+        {
+          "text": "Cuites à la vapeur"
+        },
+        {
+          "text": "Très molles"
+        }
+      ],
+      "explication": "« Al dente » signifie « à la dent » en italien : des pâtes cuites mais qui gardent une légère résistance sous la dent."
     },
     {
       "id": "ga59",
@@ -579,42 +1107,79 @@
       "image": "/quiz/gastronomie/ga59.jpg",
       "seconds": 17,
       "choices": [
-        {"text": "Un fouet", "correct": true},
-        {"text": "Une écumoire"},
-        {"text": "Une spatule"}
-      ]
+        {
+          "text": "Un fouet",
+          "correct": true
+        },
+        {
+          "text": "Une écumoire"
+        },
+        {
+          "text": "Une spatule"
+        }
+      ],
+      "explication": "Le fouet, fait de fils métalliques arrondis, sert à battre, émulsionner ou monter des blancs en neige et de la crème."
     },
     {
       "id": "ga60",
       "text": "Quel produit laitier est la base du tzatziki ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le beurre"},
-        {"text": "Le mascarpone"},
-        {"text": "Le yaourt", "correct": true},
-        {"text": "La mozzarella"}
-      ]
+        {
+          "text": "Le beurre"
+        },
+        {
+          "text": "Le mascarpone"
+        },
+        {
+          "text": "Le yaourt",
+          "correct": true
+        },
+        {
+          "text": "La mozzarella"
+        }
+      ],
+      "explication": "Le tzatziki grec se prépare avec du yaourt, du concombre râpé, de l'ail et de l'huile d'olive."
     },
     {
       "id": "ga61",
       "text": "Lesquels de ces fromages sont faits avec du lait de chèvre ?",
       "seconds": 25,
       "choices": [
-        {"text": "Comté"},
-        {"text": "Sainte-Maure-de-Touraine", "correct": true},
-        {"text": "Crottin de Chavignol", "correct": true},
-        {"text": "Reblochon"}
-      ]
+        {
+          "text": "Comté"
+        },
+        {
+          "text": "Sainte-Maure-de-Touraine",
+          "correct": true
+        },
+        {
+          "text": "Crottin de Chavignol",
+          "correct": true
+        },
+        {
+          "text": "Reblochon"
+        }
+      ],
+      "explication": "Sainte-Maure-de-Touraine et crottin de Chavignol sont des fromages de chèvre ; le comté et le reblochon sont au lait de vache."
     },
     {
       "id": "ga62",
       "text": "Comment appelle-t-on le plat servi avant le plat principal ?",
       "seconds": 12,
       "choices": [
-        {"text": "L'entrée", "correct": true},
-        {"text": "Le digestif"},
-        {"text": "Le dessert"}
-      ]
+        {
+          "text": "L'entrée",
+          "correct": true
+        },
+        {
+          "text": "Le digestif"
+        },
+        {
+          "text": "Le dessert"
+        }
+      ],
+      "explication": "L'entrée ouvre le repas avant le plat principal ; le dessert le clôt et le digestif est une boisson servie en fin de repas."
     },
     {
       "id": "ga63",
@@ -622,108 +1187,208 @@
       "image": "/quiz/gastronomie/ga63.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "La Chine"},
-        {"text": "Le Japon", "correct": true},
-        {"text": "La Corée"},
-        {"text": "La Thaïlande"}
-      ]
+        {
+          "text": "La Chine"
+        },
+        {
+          "text": "Le Japon",
+          "correct": true
+        },
+        {
+          "text": "La Corée"
+        },
+        {
+          "text": "La Thaïlande"
+        }
+      ],
+      "explication": "Le sushi est un plat japonais : du riz vinaigré associé à du poisson cru, des fruits de mer ou des légumes."
     },
     {
       "id": "ga64",
       "text": "Quelle sauce blanche se prépare avec beurre, farine et lait ?",
       "seconds": 15,
       "choices": [
-        {"text": "La béchamel", "correct": true},
-        {"text": "La mayonnaise"},
-        {"text": "La hollandaise"},
-        {"text": "La vinaigrette"}
-      ]
+        {
+          "text": "La béchamel",
+          "correct": true
+        },
+        {
+          "text": "La mayonnaise"
+        },
+        {
+          "text": "La hollandaise"
+        },
+        {
+          "text": "La vinaigrette"
+        }
+      ],
+      "explication": "La béchamel est une sauce blanche faite d'un roux (beurre et farine) délayé dans du lait, base des gratins et des lasagnes."
     },
     {
       "id": "ga65",
       "text": "Le roquefort est un fromage au lait de brebis.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le roquefort est fabriqué exclusivement avec du lait cru de brebis, comme l'impose son appellation d'origine protégée."
     },
     {
       "id": "ga67",
       "text": "Lesquelles de ces boissons ne contiennent pas d'alcool ?",
       "seconds": 25,
       "choices": [
-        {"text": "Limonade", "correct": true},
-        {"text": "Jus d'orange", "correct": true},
-        {"text": "Vin rouge"},
-        {"text": "Bière"},
-        {"text": "Cidre"},
-        {"text": "Thé glacé", "correct": true}
-      ]
+        {
+          "text": "Limonade",
+          "correct": true
+        },
+        {
+          "text": "Jus d'orange",
+          "correct": true
+        },
+        {
+          "text": "Vin rouge"
+        },
+        {
+          "text": "Bière"
+        },
+        {
+          "text": "Cidre"
+        },
+        {
+          "text": "Thé glacé",
+          "correct": true
+        }
+      ],
+      "explication": "Limonade, jus d'orange et thé glacé sont sans alcool ; vin, bière et cidre contiennent l'alcool issu de la fermentation."
     },
     {
       "id": "ga68",
       "text": "Dans quel pays le gouda est-il célèbre ?",
       "seconds": 15,
       "choices": [
-        {"text": "La Grèce"},
-        {"text": "La Suisse"},
-        {"text": "L'Espagne"},
-        {"text": "Les Pays-Bas", "correct": true}
-      ]
+        {
+          "text": "La Grèce"
+        },
+        {
+          "text": "La Suisse"
+        },
+        {
+          "text": "L'Espagne"
+        },
+        {
+          "text": "Les Pays-Bas",
+          "correct": true
+        }
+      ],
+      "explication": "Le gouda tient son nom de la ville de Gouda, aux Pays-Bas, où se tenait un grand marché au fromage."
     },
     {
       "id": "ga69",
       "text": "Combien de temps cuit environ un œuf à la coque ?",
       "seconds": 12,
       "choices": [
-        {"text": "3 minutes", "correct": true},
-        {"text": "20 minutes"},
-        {"text": "10 minutes"}
-      ]
+        {
+          "text": "3 minutes",
+          "correct": true
+        },
+        {
+          "text": "20 minutes"
+        },
+        {
+          "text": "10 minutes"
+        }
+      ],
+      "explication": "Un œuf à la coque cuit environ 3 minutes dans l'eau bouillante : le blanc est pris, mais le jaune reste coulant."
     },
     {
       "id": "ga70",
       "text": "Quelle partie de l'œuf utilise-t-on pour faire des œufs en neige ?",
       "seconds": 17,
       "choices": [
-        {"text": "Le blanc", "correct": true},
-        {"text": "Le jaune"},
-        {"text": "La coquille"}
-      ]
+        {
+          "text": "Le blanc",
+          "correct": true
+        },
+        {
+          "text": "Le jaune"
+        },
+        {
+          "text": "La coquille"
+        }
+      ],
+      "explication": "Les œufs en neige sont des blancs fouettés ; la moindre trace de jaune, gras, empêcherait les blancs de monter."
     },
     {
       "id": "ga71",
       "text": "Le sirop d'érable est fabriqué à partir de la sève d'un arbre.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le sirop d'érable s'obtient en faisant bouillir la sève de l'érable à sucre, notamment au Québec."
     },
     {
       "id": "ga72",
       "text": "Lesquels de ces produits sont des épices ?",
       "seconds": 25,
       "choices": [
-        {"text": "Ciboulette"},
-        {"text": "Paprika", "correct": true},
-        {"text": "Cannelle", "correct": true},
-        {"text": "Basilic"},
-        {"text": "Cumin", "correct": true},
-        {"text": "Persil"}
-      ]
+        {
+          "text": "Ciboulette"
+        },
+        {
+          "text": "Paprika",
+          "correct": true
+        },
+        {
+          "text": "Cannelle",
+          "correct": true
+        },
+        {
+          "text": "Basilic"
+        },
+        {
+          "text": "Cumin",
+          "correct": true
+        },
+        {
+          "text": "Persil"
+        }
+      ],
+      "explication": "Paprika, cannelle et cumin sont des épices (poivron séché, écorce, graines) ; ciboulette, basilic et persil sont des herbes aromatiques."
     },
     {
       "id": "ga73",
       "text": "Quelle épice, tirée d'un crocus, est l'une des plus chères au monde ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le curcuma"},
-        {"text": "Le cumin"},
-        {"text": "Le safran", "correct": true},
-        {"text": "Le paprika"}
-      ]
+        {
+          "text": "Le curcuma"
+        },
+        {
+          "text": "Le cumin"
+        },
+        {
+          "text": "Le safran",
+          "correct": true
+        },
+        {
+          "text": "Le paprika"
+        }
+      ],
+      "explication": "Le safran est formé des stigmates du crocus, cueillis à la main : il faut plus de cent fleurs pour un seul gramme."
     },
     {
       "id": "ga74",
@@ -731,388 +1396,2091 @@
       "image": "/quiz/gastronomie/ga74.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Une datte"},
-        {"text": "Un raisin sec", "correct": true},
-        {"text": "Un pruneau"},
-        {"text": "Une figue sèche"}
-      ]
+        {
+          "text": "Une datte"
+        },
+        {
+          "text": "Un raisin sec",
+          "correct": true
+        },
+        {
+          "text": "Un pruneau"
+        },
+        {
+          "text": "Une figue sèche"
+        }
+      ],
+      "explication": "Le raisin séché donne le raisin sec ; le pruneau vient de la prune, la datte et la figue sèches de leurs propres fruits."
     },
     {
       "id": "ga75",
       "text": "Quelle céréale cuit-on pour faire un risotto ?",
       "seconds": 12,
       "choices": [
-        {"text": "Le riz", "correct": true},
-        {"text": "L'orge"},
-        {"text": "Le blé"}
-      ]
+        {
+          "text": "Le riz",
+          "correct": true
+        },
+        {
+          "text": "L'orge"
+        },
+        {
+          "text": "Le blé"
+        }
+      ],
+      "explication": "Le risotto se prépare avec du riz rond (arborio, carnaroli) qui libère son amidon et rend le plat crémeux."
     },
     {
       "id": "ga76",
       "text": "La feta est un fromage originaire de Grèce.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "La feta est un fromage grec en saumure, au lait de brebis ou de brebis et de chèvre, protégé par une AOP."
     },
     {
       "id": "ga77",
       "text": "Le champagne est produit exclusivement en Bourgogne.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Le champagne est produit en Champagne, dans le nord-est de la France, et non en Bourgogne."
     },
     {
       "id": "ga78",
       "text": "Le couscous est une spécialité d'Afrique du Nord.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le couscous, semoule de blé dur cuite à la vapeur, est un plat emblématique du Maghreb (Maroc, Algérie, Tunisie)."
     },
     {
       "id": "ga79",
       "text": "Le parmesan est un fromage espagnol.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Le parmesan (parmigiano reggiano) est un fromage italien, produit autour de Parme et de Reggio d'Émilie."
     },
     {
       "id": "ga80",
       "text": "Le chorizo est une charcuterie espagnole.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le chorizo est une charcuterie espagnole à base de porc, colorée et parfumée au paprika."
     },
     {
       "id": "ga81",
       "text": "La tequila est fabriquée à partir d'agave.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "La tequila est distillée à partir du cœur cuit de l'agave bleu, surtout dans l'État de Jalisco, au Mexique."
     },
     {
       "id": "ga82",
       "text": "Quel plat marocain cuit dans un récipient conique en terre cuite ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le couscous"},
-        {"text": "La pastilla"},
-        {"text": "La harira"},
-        {"text": "Le tajine", "correct": true}
-      ]
+        {
+          "text": "Le couscous"
+        },
+        {
+          "text": "La pastilla"
+        },
+        {
+          "text": "La harira"
+        },
+        {
+          "text": "Le tajine",
+          "correct": true
+        }
+      ],
+      "explication": "Le tajine désigne à la fois le plat et son récipient en terre cuite à couvercle conique, où mijotent viande et légumes."
     },
     {
       "id": "ga83",
       "text": "De quel pays viennent les tacos ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'Espagne"},
-        {"text": "Le Pérou"},
-        {"text": "Le Mexique", "correct": true},
-        {"text": "Le Brésil"}
-      ]
+        {
+          "text": "L'Espagne"
+        },
+        {
+          "text": "Le Pérou"
+        },
+        {
+          "text": "Le Mexique",
+          "correct": true
+        },
+        {
+          "text": "Le Brésil"
+        }
+      ],
+      "explication": "Les tacos, tortillas de maïs garnies de viande, d'oignon et de coriandre, sont un plat traditionnel du Mexique."
     },
     {
       "id": "ga84",
       "text": "De quel pays vient la moussaka ?",
       "seconds": 15,
       "choices": [
-        {"text": "La Turquie"},
-        {"text": "La Grèce", "correct": true},
-        {"text": "L'Italie"},
-        {"text": "Le Liban"}
-      ]
+        {
+          "text": "La Turquie"
+        },
+        {
+          "text": "La Grèce",
+          "correct": true
+        },
+        {
+          "text": "L'Italie"
+        },
+        {
+          "text": "Le Liban"
+        }
+      ],
+      "explication": "La moussaka est un gratin grec d'aubergines, de viande hachée et de béchamel."
     },
     {
       "id": "ga85",
       "text": "De quel pays vient le pad thaï ?",
       "seconds": 15,
       "choices": [
-        {"text": "La Thaïlande", "correct": true},
-        {"text": "Le Vietnam"},
-        {"text": "La Chine"},
-        {"text": "Le Japon"}
-      ]
+        {
+          "text": "La Thaïlande",
+          "correct": true
+        },
+        {
+          "text": "Le Vietnam"
+        },
+        {
+          "text": "La Chine"
+        },
+        {
+          "text": "Le Japon"
+        }
+      ],
+      "explication": "Le pad thaï est un plat de nouilles de riz sautées, aux crevettes, cacahuètes et tamarin, emblématique de la Thaïlande."
     },
     {
       "id": "ga86",
       "text": "De quel pays vient la soupe pho ?",
       "seconds": 15,
       "choices": [
-        {"text": "La Thaïlande"},
-        {"text": "Le Cambodge"},
-        {"text": "La Corée"},
-        {"text": "Le Vietnam", "correct": true}
-      ]
+        {
+          "text": "La Thaïlande"
+        },
+        {
+          "text": "Le Cambodge"
+        },
+        {
+          "text": "La Corée"
+        },
+        {
+          "text": "Le Vietnam",
+          "correct": true
+        }
+      ],
+      "explication": "Le pho est une soupe vietnamienne de nouilles de riz dans un bouillon de bœuf ou de poulet, née dans le nord du Vietnam."
     },
     {
       "id": "ga87",
       "text": "De quel pays vient la poutine ?",
       "seconds": 15,
       "choices": [
-        {"text": "Les États-Unis"},
-        {"text": "La Suisse"},
-        {"text": "Le Canada", "correct": true},
-        {"text": "La Russie"}
-      ]
+        {
+          "text": "Les États-Unis"
+        },
+        {
+          "text": "La Suisse"
+        },
+        {
+          "text": "Le Canada",
+          "correct": true
+        },
+        {
+          "text": "La Russie"
+        }
+      ],
+      "explication": "La poutine, née au Québec, associe des frites, du fromage en grains et une sauce brune."
     },
     {
       "id": "ga88",
       "text": "De quel pays vient la feijoada ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le Portugal"},
-        {"text": "Le Brésil", "correct": true},
-        {"text": "L'Argentine"},
-        {"text": "Le Mexique"}
-      ]
+        {
+          "text": "Le Portugal"
+        },
+        {
+          "text": "Le Brésil",
+          "correct": true
+        },
+        {
+          "text": "L'Argentine"
+        },
+        {
+          "text": "Le Mexique"
+        }
+      ],
+      "explication": "La feijoada est un ragoût brésilien de haricots noirs et de viandes de porc, considéré comme un plat national."
     },
     {
       "id": "ga89",
       "text": "De quel pays vient la Sachertorte, un gâteau au chocolat ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'Autriche", "correct": true},
-        {"text": "La Suisse"},
-        {"text": "L'Allemagne"},
-        {"text": "La Hongrie"}
-      ]
+        {
+          "text": "L'Autriche",
+          "correct": true
+        },
+        {
+          "text": "La Suisse"
+        },
+        {
+          "text": "L'Allemagne"
+        },
+        {
+          "text": "La Hongrie"
+        }
+      ],
+      "explication": "La Sachertorte, gâteau au chocolat et à la confiture d'abricot, a été créée à Vienne en 1832 par Franz Sacher."
     },
     {
       "id": "ga90",
       "text": "Quel pays est célèbre pour le haggis ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'Irlande"},
-        {"text": "Le Pays de Galles"},
-        {"text": "L'Angleterre"},
-        {"text": "L'Écosse", "correct": true}
-      ]
+        {
+          "text": "L'Irlande"
+        },
+        {
+          "text": "Le Pays de Galles"
+        },
+        {
+          "text": "L'Angleterre"
+        },
+        {
+          "text": "L'Écosse",
+          "correct": true
+        }
+      ],
+      "explication": "Le haggis est un plat écossais de panse de mouton farcie d'abats, d'avoine et d'épices, célébré lors de la Burns Night."
     },
     {
       "id": "ga91",
       "text": "Quel dessert se reconnaît à sa couche de sucre caramélisé à la surface ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le flan"},
-        {"text": "La panna cotta"},
-        {"text": "La crème brûlée", "correct": true},
-        {"text": "L'île flottante"}
-      ]
+        {
+          "text": "Le flan"
+        },
+        {
+          "text": "La panna cotta"
+        },
+        {
+          "text": "La crème brûlée",
+          "correct": true
+        },
+        {
+          "text": "L'île flottante"
+        }
+      ],
+      "explication": "La crème brûlée est une crème aux œufs dont le sucre en surface est caramélisé, souvent au chalumeau, en croûte craquante."
     },
     {
       "id": "ga92",
       "text": "Quelle pâtisserie est un chou allongé garni de crème et glacé ?",
       "seconds": 15,
       "choices": [
-        {"text": "La religieuse"},
-        {"text": "L'éclair", "correct": true},
-        {"text": "Le Paris-Brest"},
-        {"text": "Le mille-feuille"}
-      ]
+        {
+          "text": "La religieuse"
+        },
+        {
+          "text": "L'éclair",
+          "correct": true
+        },
+        {
+          "text": "Le Paris-Brest"
+        },
+        {
+          "text": "Le mille-feuille"
+        }
+      ],
+      "explication": "L'éclair est un chou allongé garni de crème pâtissière et glacé au chocolat, au café ou à la vanille."
     },
     {
       "id": "ga93",
       "text": "Quelle pâtisserie en forme de couronne est garnie de crème pralinée ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le Paris-Brest", "correct": true},
-        {"text": "La tarte Tatin"},
-        {"text": "Le saint-honoré"},
-        {"text": "Le far breton"}
-      ]
+        {
+          "text": "Le Paris-Brest",
+          "correct": true
+        },
+        {
+          "text": "La tarte Tatin"
+        },
+        {
+          "text": "Le saint-honoré"
+        },
+        {
+          "text": "Le far breton"
+        }
+      ],
+      "explication": "Le Paris-Brest est une couronne de pâte à choux garnie de crème pralinée, créée en 1910 pour la course cycliste Paris-Brest-Paris."
     },
     {
       "id": "ga94",
       "text": "Quel légume est à la base de la choucroute ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le navet"},
-        {"text": "La betterave"},
-        {"text": "Le poireau"},
-        {"text": "Le chou", "correct": true}
-      ]
+        {
+          "text": "Le navet"
+        },
+        {
+          "text": "La betterave"
+        },
+        {
+          "text": "Le poireau"
+        },
+        {
+          "text": "Le chou",
+          "correct": true
+        }
+      ],
+      "explication": "La choucroute est du chou blanc finement émincé, salé et laissé à fermenter."
     },
     {
       "id": "ga95",
       "text": "De quelle région vient le piment d'Espelette ?",
       "seconds": 15,
       "choices": [
-        {"text": "La Bretagne"},
-        {"text": "La Corse"},
-        {"text": "Le Pays basque", "correct": true},
-        {"text": "L'Alsace"}
-      ]
+        {
+          "text": "La Bretagne"
+        },
+        {
+          "text": "La Corse"
+        },
+        {
+          "text": "Le Pays basque",
+          "correct": true
+        },
+        {
+          "text": "L'Alsace"
+        }
+      ],
+      "explication": "Le piment d'Espelette est cultivé autour du village d'Espelette, au Pays basque, et bénéficie d'une AOP."
     },
     {
       "id": "ga96",
       "text": "De quelle région vient le comté ?",
       "seconds": 15,
       "choices": [
-        {"text": "La Normandie"},
-        {"text": "La Franche-Comté", "correct": true},
-        {"text": "L'Auvergne"},
-        {"text": "La Savoie"}
-      ]
+        {
+          "text": "La Normandie"
+        },
+        {
+          "text": "La Franche-Comté",
+          "correct": true
+        },
+        {
+          "text": "L'Auvergne"
+        },
+        {
+          "text": "La Savoie"
+        }
+      ],
+      "explication": "Le comté est un fromage au lait de vache né dans le Jura et en Franche-Comté, protégé par une AOP."
     },
     {
       "id": "ga97",
       "text": "Quelle boisson est obtenue à partir de raisin fermenté ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le vin", "correct": true},
-        {"text": "Le cidre"},
-        {"text": "La bière"},
-        {"text": "Le sirop"}
-      ]
+        {
+          "text": "Le vin",
+          "correct": true
+        },
+        {
+          "text": "Le cidre"
+        },
+        {
+          "text": "La bière"
+        },
+        {
+          "text": "Le sirop"
+        }
+      ],
+      "explication": "Le vin résulte de la fermentation du jus de raisin ; le cidre vient des pommes et la bière de l'orge maltée."
     },
     {
       "id": "ga98",
       "text": "Quel animal fournit le foie utilisé pour le foie gras ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le porc"},
-        {"text": "Le veau"},
-        {"text": "Le lapin"},
-        {"text": "Le canard ou l'oie", "correct": true}
-      ]
+        {
+          "text": "Le porc"
+        },
+        {
+          "text": "Le veau"
+        },
+        {
+          "text": "Le lapin"
+        },
+        {
+          "text": "Le canard ou l'oie",
+          "correct": true
+        }
+      ],
+      "explication": "Le foie gras est le foie engraissé d'un canard ou d'une oie gavé, produit surtout dans le Sud-Ouest de la France."
     },
     {
       "id": "ga99",
       "text": "Lesquels entrent traditionnellement dans une fondue savoyarde ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le beaufort", "correct": true},
-        {"text": "Le comté", "correct": true},
-        {"text": "Le munster"},
-        {"text": "L'emmental", "correct": true},
-        {"text": "Le cantal"},
-        {"text": "Le roquefort"}
-      ]
+        {
+          "text": "Le beaufort",
+          "correct": true
+        },
+        {
+          "text": "Le comté",
+          "correct": true
+        },
+        {
+          "text": "Le munster"
+        },
+        {
+          "text": "L'emmental",
+          "correct": true
+        },
+        {
+          "text": "Le cantal"
+        },
+        {
+          "text": "Le roquefort"
+        }
+      ],
+      "explication": "La fondue savoyarde mêle surtout beaufort, comté et emmental, fondus avec du vin blanc ; munster, cantal et roquefort n'en sont pas."
     },
     {
       "id": "ga100",
       "text": "Lesquels entrent dans la ratatouille ?",
       "seconds": 25,
       "choices": [
-        {"text": "L'aubergine", "correct": true},
-        {"text": "La courgette", "correct": true},
-        {"text": "Le navet"},
-        {"text": "Le poivron", "correct": true},
-        {"text": "Le brocoli"},
-        {"text": "Le chou"}
-      ]
+        {
+          "text": "L'aubergine",
+          "correct": true
+        },
+        {
+          "text": "La courgette",
+          "correct": true
+        },
+        {
+          "text": "Le navet"
+        },
+        {
+          "text": "Le poivron",
+          "correct": true
+        },
+        {
+          "text": "Le brocoli"
+        },
+        {
+          "text": "Le chou"
+        }
+      ],
+      "explication": "La ratatouille mijote aubergine, courgette, poivron, tomate et oignon ; navet, brocoli et chou n'y entrent pas."
     },
     {
       "id": "ga101",
       "text": "Lesquels sont des fromages italiens ?",
       "seconds": 25,
       "choices": [
-        {"text": "La mozzarella", "correct": true},
-        {"text": "Le gorgonzola", "correct": true},
-        {"text": "Le parmesan", "correct": true},
-        {"text": "Le brie"},
-        {"text": "Le gouda"},
-        {"text": "Le cantal"}
-      ]
+        {
+          "text": "La mozzarella",
+          "correct": true
+        },
+        {
+          "text": "Le gorgonzola",
+          "correct": true
+        },
+        {
+          "text": "Le parmesan",
+          "correct": true
+        },
+        {
+          "text": "Le brie"
+        },
+        {
+          "text": "Le gouda"
+        },
+        {
+          "text": "Le cantal"
+        }
+      ],
+      "explication": "Mozzarella, gorgonzola et parmesan sont italiens ; le brie est français, le gouda néerlandais et le cantal auvergnat."
     },
     {
       "id": "ga102",
       "text": "Lesquels sont des plats asiatiques ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le pad thaï", "correct": true},
-        {"text": "Le bibimbap", "correct": true},
-        {"text": "Le ramen", "correct": true},
-        {"text": "La moussaka"},
-        {"text": "La paella"},
-        {"text": "Les lasagnes"}
-      ]
+        {
+          "text": "Le pad thaï",
+          "correct": true
+        },
+        {
+          "text": "Le bibimbap",
+          "correct": true
+        },
+        {
+          "text": "Le ramen",
+          "correct": true
+        },
+        {
+          "text": "La moussaka"
+        },
+        {
+          "text": "La paella"
+        },
+        {
+          "text": "Les lasagnes"
+        }
+      ],
+      "explication": "Pad thaï (Thaïlande), bibimbap (Corée) et ramen (Japon) sont asiatiques ; moussaka, paella et lasagnes viennent d'Europe."
     },
     {
       "id": "ga103",
       "text": "Lesquels sont des fruits rouges ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le citron"},
-        {"text": "La banane"},
-        {"text": "La poire"},
-        {"text": "La framboise", "correct": true},
-        {"text": "La fraise", "correct": true},
-        {"text": "La groseille", "correct": true}
-      ]
+        {
+          "text": "Le citron"
+        },
+        {
+          "text": "La banane"
+        },
+        {
+          "text": "La poire"
+        },
+        {
+          "text": "La framboise",
+          "correct": true
+        },
+        {
+          "text": "La fraise",
+          "correct": true
+        },
+        {
+          "text": "La groseille",
+          "correct": true
+        }
+      ],
+      "explication": "Framboise, fraise et groseille sont des fruits rouges ; citron, banane et poire n'en sont pas."
     },
     {
       "id": "ga104",
       "text": "Lesquels sont des légumes-racines ?",
       "seconds": 25,
       "choices": [
-        {"text": "La betterave", "correct": true},
-        {"text": "La tomate"},
-        {"text": "Le panais", "correct": true},
-        {"text": "Le poivron"},
-        {"text": "La carotte", "correct": true},
-        {"text": "La courgette"}
-      ]
+        {
+          "text": "La betterave",
+          "correct": true
+        },
+        {
+          "text": "La tomate"
+        },
+        {
+          "text": "Le panais",
+          "correct": true
+        },
+        {
+          "text": "Le poivron"
+        },
+        {
+          "text": "La carotte",
+          "correct": true
+        },
+        {
+          "text": "La courgette"
+        }
+      ],
+      "explication": "Betterave, panais et carotte sont des racines comestibles ; tomate, poivron et courgette sont des fruits de plantes potagères."
     },
     {
       "id": "ga105",
       "text": "Lesquelles sont des herbes aromatiques ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le romarin", "correct": true},
-        {"text": "Le persil", "correct": true},
-        {"text": "Le paprika"},
-        {"text": "Le cumin"},
-        {"text": "La cannelle"},
-        {"text": "Le thym", "correct": true}
-      ]
+        {
+          "text": "Le romarin",
+          "correct": true
+        },
+        {
+          "text": "Le persil",
+          "correct": true
+        },
+        {
+          "text": "Le paprika"
+        },
+        {
+          "text": "Le cumin"
+        },
+        {
+          "text": "La cannelle"
+        },
+        {
+          "text": "Le thym",
+          "correct": true
+        }
+      ],
+      "explication": "Romarin, persil et thym sont des herbes aromatiques, dont on utilise les feuilles ; paprika, cumin et cannelle sont des épices."
     },
     {
       "id": "ga106",
       "text": "Lesquels sont des desserts français ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le mille-feuille", "correct": true},
-        {"text": "La tarte Tatin", "correct": true},
-        {"text": "Le clafoutis", "correct": true},
-        {"text": "Le baklava"},
-        {"text": "Le cheesecake"},
-        {"text": "Le tiramisu"}
-      ]
+        {
+          "text": "Le mille-feuille",
+          "correct": true
+        },
+        {
+          "text": "La tarte Tatin",
+          "correct": true
+        },
+        {
+          "text": "Le clafoutis",
+          "correct": true
+        },
+        {
+          "text": "Le baklava"
+        },
+        {
+          "text": "Le cheesecake"
+        },
+        {
+          "text": "Le tiramisu"
+        }
+      ],
+      "explication": "Mille-feuille, tarte Tatin et clafoutis sont français ; baklava, cheesecake et tiramisu viennent du Proche-Orient, des États-Unis et d'Italie."
     },
     {
       "id": "ga107",
       "text": "Quel pays est célèbre pour ses gaufres et ses frites ?",
       "seconds": 15,
       "choices": [
-        {"text": "Les Pays-Bas"},
-        {"text": "La Belgique", "correct": true},
-        {"text": "L'Allemagne"},
-        {"text": "La Suisse"}
-      ]
+        {
+          "text": "Les Pays-Bas"
+        },
+        {
+          "text": "La Belgique",
+          "correct": true
+        },
+        {
+          "text": "L'Allemagne"
+        },
+        {
+          "text": "La Suisse"
+        }
+      ],
+      "explication": "La Belgique est célèbre pour ses gaufres (de Bruxelles ou de Liège) et ses frites, traditionnellement cuites deux fois."
     },
     {
       "id": "ga108",
       "text": "Quel est l'ingrédient de base du pain ?",
       "seconds": 15,
       "choices": [
-        {"text": "La farine", "correct": true},
-        {"text": "Le riz"},
-        {"text": "Le maïs"},
-        {"text": "La pomme de terre"}
-      ]
+        {
+          "text": "La farine",
+          "correct": true
+        },
+        {
+          "text": "Le riz"
+        },
+        {
+          "text": "Le maïs"
+        },
+        {
+          "text": "La pomme de terre"
+        }
+      ],
+      "explication": "Le pain se fait avec de la farine, le plus souvent de blé, mélangée à de l'eau, du sel et de la levure ou du levain."
+    },
+    {
+      "id": "ga109",
+      "text": "Quel plat savoyard associe pommes de terre, reblochon, lardons et oignons ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "L'aligot"
+        },
+        {
+          "text": "La raclette"
+        },
+        {
+          "text": "Le gratin dauphinois"
+        },
+        {
+          "text": "La tartiflette",
+          "correct": true
+        }
+      ],
+      "explication": "La tartiflette, plat de Savoie, est un gratin de pommes de terre, lardons et oignons recouvert de reblochon fondu."
+    },
+    {
+      "id": "ga110",
+      "text": "Dans quel liquide mijote le bœuf bourguignon ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Du lait"
+        },
+        {
+          "text": "De la bière"
+        },
+        {
+          "text": "Du vin rouge",
+          "correct": true
+        },
+        {
+          "text": "Du vin blanc"
+        }
+      ],
+      "explication": "Le bœuf bourguignon cuit longuement dans du vin rouge de Bourgogne, avec lardons, oignons, champignons et carottes."
+    },
+    {
+      "id": "ga111",
+      "text": "Dans quelle ville italienne est née la pizza ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Venise"
+        },
+        {
+          "text": "Rome"
+        },
+        {
+          "text": "Milan"
+        },
+        {
+          "text": "Florence"
+        },
+        {
+          "text": "Naples",
+          "correct": true
+        },
+        {
+          "text": "Turin"
+        }
+      ],
+      "explication": "La pizza moderne est née à Naples, où la pizza napolitaine est inscrite au patrimoine immatériel de l'UNESCO depuis 2017."
+    },
+    {
+      "id": "ga112",
+      "text": "Quelle céréale sert à préparer la polenta ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le blé"
+        },
+        {
+          "text": "Le riz"
+        },
+        {
+          "text": "L'avoine"
+        },
+        {
+          "text": "Le maïs",
+          "correct": true
+        }
+      ],
+      "explication": "La polenta, plat du nord de l'Italie, est une bouillie de semoule de maïs cuite à l'eau."
+    },
+    {
+      "id": "ga113",
+      "text": "Quel fruit donne son nom et son goût au sirop de grenadine ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La fraise"
+        },
+        {
+          "text": "La cerise"
+        },
+        {
+          "text": "La grenade",
+          "correct": true
+        },
+        {
+          "text": "La groseille"
+        }
+      ],
+      "explication": "La grenadine était à l'origine un sirop de jus de grenade, d'où son nom."
+    },
+    {
+      "id": "ga114",
+      "text": "Quelle plante cultivée en France fournit l'essentiel du sucre blanc français ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La betterave sucrière",
+          "correct": true
+        },
+        {
+          "text": "Le sorgho"
+        },
+        {
+          "text": "Le maïs"
+        },
+        {
+          "text": "La canne à sucre"
+        }
+      ],
+      "explication": "En France, le sucre est surtout extrait de la betterave sucrière, cultivée dans le nord du pays ; la canne vient des régions tropicales."
+    },
+    {
+      "id": "ga115",
+      "text": "Qui a fait connaître la pomme de terre en France au XVIIIe siècle ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Parmentier",
+          "correct": true
+        },
+        {
+          "text": "Escoffier"
+        },
+        {
+          "text": "Brillat-Savarin"
+        },
+        {
+          "text": "Vatel"
+        }
+      ],
+      "explication": "Antoine Parmentier, pharmacien militaire, a promu la pomme de terre pour lutter contre les famines ; on lui doit le nom du hachis parmentier."
+    },
+    {
+      "id": "ga116",
+      "text": "Que signifie « émincer » un oignon ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le réduire en purée"
+        },
+        {
+          "text": "Le faire revenir"
+        },
+        {
+          "text": "Le peler"
+        },
+        {
+          "text": "Le couper en fines lamelles",
+          "correct": true
+        }
+      ],
+      "explication": "Émincer, c'est couper un aliment en tranches très fines, par exemple un oignon en lamelles."
+    },
+    {
+      "id": "ga117",
+      "text": "Comment cuit-on un confit de canard ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "À la vapeur"
+        },
+        {
+          "text": "En friture rapide"
+        },
+        {
+          "text": "Lentement dans sa graisse",
+          "correct": true
+        },
+        {
+          "text": "Au four, à sec"
+        }
+      ],
+      "explication": "Confire, c'est cuire lentement une viande dans sa propre graisse, ce qui la conserve et la rend très fondante."
+    },
+    {
+      "id": "ga118",
+      "text": "Quel colorant naturel donne à la mimolette sa couleur orange ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La carotte"
+        },
+        {
+          "text": "Le curcuma"
+        },
+        {
+          "text": "Le rocou",
+          "correct": true
+        },
+        {
+          "text": "Le safran"
+        }
+      ],
+      "explication": "La mimolette est colorée avec du rocou (annatto), une graine d'arbuste tropical ; sans lui, sa pâte serait plutôt jaune pâle."
+    },
+    {
+      "id": "ga119",
+      "text": "Quelle plante donne à la bière son amertume ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La menthe"
+        },
+        {
+          "text": "Le lierre"
+        },
+        {
+          "text": "Le thym"
+        },
+        {
+          "text": "Le houblon",
+          "correct": true
+        }
+      ],
+      "explication": "Les fleurs de houblon apportent à la bière son amertume et son arôme ; l'orge maltée fournit le sucre à fermenter."
+    },
+    {
+      "id": "ga120",
+      "text": "Avec quel fruit principal fabrique-t-on le calvados ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La prune"
+        },
+        {
+          "text": "La pomme",
+          "correct": true
+        },
+        {
+          "text": "Le raisin"
+        },
+        {
+          "text": "La cerise"
+        }
+      ],
+      "explication": "Le calvados est une eau-de-vie de cidre, donc de pomme (parfois mêlée de poire), produite en Normandie."
+    },
+    {
+      "id": "ga121",
+      "text": "Quelle poudre de thé vert japonais sert à la cérémonie du thé ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le houjicha"
+        },
+        {
+          "text": "Le genmaicha"
+        },
+        {
+          "text": "Le sencha"
+        },
+        {
+          "text": "Le matcha",
+          "correct": true
+        }
+      ],
+      "explication": "Le matcha est du thé vert réduit en poudre fine, fouetté dans l'eau lors de la cérémonie du thé ; le sencha se boit en infusion de feuilles."
+    },
+    {
+      "id": "ga122",
+      "text": "Quel pays est le premier producteur mondial de café ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le Brésil",
+          "correct": true
+        },
+        {
+          "text": "La Colombie"
+        },
+        {
+          "text": "Le Vietnam"
+        },
+        {
+          "text": "L'Éthiopie"
+        }
+      ],
+      "explication": "Le Brésil produit environ un tiers du café mondial, devant le Vietnam et la Colombie."
+    },
+    {
+      "id": "ga123",
+      "text": "Avec quels ingrédients prépare-t-on une meringue ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "De la crème et du chocolat"
+        },
+        {
+          "text": "Des blancs d'œufs et du sucre",
+          "correct": true
+        },
+        {
+          "text": "De la farine et du beurre"
+        },
+        {
+          "text": "Des jaunes d'œufs et du lait"
+        }
+      ],
+      "explication": "La meringue est faite de blancs d'œufs montés en neige et sucrés, puis cuits longuement à four très doux."
+    },
+    {
+      "id": "ga124",
+      "text": "Quelle poudre est la base de la coque d'un macaron ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La poudre de noisette"
+        },
+        {
+          "text": "La fécule de maïs"
+        },
+        {
+          "text": "La farine de blé"
+        },
+        {
+          "text": "La poudre d'amande",
+          "correct": true
+        }
+      ],
+      "explication": "La coque du macaron mélange poudre d'amande, sucre glace et blancs d'œufs montés."
+    },
+    {
+      "id": "ga125",
+      "text": "Que signifie « panna cotta » en italien ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Gâteau doux"
+        },
+        {
+          "text": "Sucre fondu"
+        },
+        {
+          "text": "Crème cuite",
+          "correct": true
+        },
+        {
+          "text": "Lait glacé"
+        }
+      ],
+      "explication": "« Panna cotta » veut dire « crème cuite » : un dessert de crème, de sucre et de gélatine pris au froid."
+    },
+    {
+      "id": "ga126",
+      "text": "Quelle est la cinquième saveur, après sucré, salé, acide et amer ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "L'umami",
+          "correct": true
+        },
+        {
+          "text": "Le gras"
+        },
+        {
+          "text": "Le piquant"
+        },
+        {
+          "text": "Le croquant"
+        }
+      ],
+      "explication": "L'umami, saveur « savoureuse » identifiée par le chimiste japonais Kikunae Ikeda en 1908, se retrouve dans le parmesan, la sauce soja ou la tomate."
+    },
+    {
+      "id": "ga127",
+      "text": "De quelle région du monde le cacaoyer est-il originaire ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "L'Amérique centrale et du Sud",
+          "correct": true
+        },
+        {
+          "text": "L'Asie du Sud-Est"
+        },
+        {
+          "text": "L'Europe du Sud"
+        },
+        {
+          "text": "L'Afrique de l'Ouest"
+        }
+      ],
+      "explication": "Le cacaoyer vient d'Amérique ; les Mayas et les Aztèques consommaient déjà du cacao, avant son arrivée en Europe au XVIe siècle."
+    },
+    {
+      "id": "ga128",
+      "text": "Avec quel lait fait-on la mozzarella di bufala ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Du lait de bufflonne",
+          "correct": true
+        },
+        {
+          "text": "Du lait d'ânesse"
+        },
+        {
+          "text": "Du lait de brebis"
+        },
+        {
+          "text": "Du lait de chèvre"
+        }
+      ],
+      "explication": "La mozzarella di bufala campana se fait avec du lait de bufflonne, plus riche que le lait de vache."
+    },
+    {
+      "id": "ga129",
+      "text": "Où pousse la truffe ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Dans les arbres"
+        },
+        {
+          "text": "Dans l'eau"
+        },
+        {
+          "text": "Sur des rochers"
+        },
+        {
+          "text": "Sous terre, près des arbres",
+          "correct": true
+        }
+      ],
+      "explication": "La truffe est un champignon souterrain qui vit en symbiose avec les racines de chênes ou de noisetiers ; chiens et cochons la repèrent à l'odeur."
+    },
+    {
+      "id": "ga130",
+      "text": "Le caviar est constitué des œufs de quel poisson ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le cabillaud"
+        },
+        {
+          "text": "Le requin"
+        },
+        {
+          "text": "La truite"
+        },
+        {
+          "text": "L'esturgeon",
+          "correct": true
+        },
+        {
+          "text": "Le saumon"
+        },
+        {
+          "text": "Le thon"
+        }
+      ],
+      "explication": "Le vrai caviar vient des œufs de l'esturgeon, poisson de la mer Caspienne et de la mer Noire."
+    },
+    {
+      "id": "ga131",
+      "text": "Quel poisson japonais, potentiellement mortel, n'est préparé que par des cuisiniers agréés ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le bar"
+        },
+        {
+          "text": "Le fugu",
+          "correct": true
+        },
+        {
+          "text": "Le maquereau"
+        },
+        {
+          "text": "Le thon rouge"
+        }
+      ],
+      "explication": "Le fugu, ou poisson-globe, contient un poison, la tétrodotoxine ; au Japon, seuls des chefs titulaires d'une licence spéciale peuvent le préparer."
+    },
+    {
+      "id": "ga132",
+      "text": "Avec quoi sert-on traditionnellement les escargots de Bourgogne ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "De la crème de moutarde"
+        },
+        {
+          "text": "De l'huile pimentée"
+        },
+        {
+          "text": "Un beurre à l'ail et au persil",
+          "correct": true
+        },
+        {
+          "text": "Une sauce tomate"
+        }
+      ],
+      "explication": "Les escargots de Bourgogne sont cuits au four dans leur coquille avec un beurre persillé à l'ail."
+    },
+    {
+      "id": "ga133",
+      "text": "Comment appelle-t-on ces pâtes italiennes carrées farcies de viande ou de fromage ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Les macaronis"
+        },
+        {
+          "text": "Les cannellonis"
+        },
+        {
+          "text": "Les gnocchis"
+        },
+        {
+          "text": "Les raviolis",
+          "correct": true
+        }
+      ],
+      "explication": "Les raviolis sont des pâtes fraîches en deux feuilles pliées autour d'une farce ; les gnocchis, eux, sont des boulettes de pomme de terre."
+    },
+    {
+      "id": "ga134",
+      "text": "Quels ingrédients principaux composent la tortilla espagnole ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Du maïs et du piment"
+        },
+        {
+          "text": "Du pain et de la tomate"
+        },
+        {
+          "text": "Sous terre, près des arbres",
+          "correct": true
+        },
+        {
+          "text": "Du riz et du safran"
+        }
+      ],
+      "explication": "La tortilla espagnole est une omelette épaisse aux œufs et aux pommes de terre, souvent avec de l'oignon ; ne la confondez pas avec la tortilla mexicaine."
+    },
+    {
+      "id": "ga135",
+      "text": "De quel pays vient le plat « fish and chips » ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "L'Australie"
+        },
+        {
+          "text": "L'Irlande seule"
+        },
+        {
+          "text": "Le Royaume-Uni",
+          "correct": true
+        },
+        {
+          "text": "Les États-Unis"
+        }
+      ],
+      "explication": "Le fish and chips, poisson pané et frites, est un classique britannique né au XIXe siècle."
+    },
+    {
+      "id": "ga136",
+      "text": "De quel pays vient le pastel de nata, petite tartelette à la crème ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Brésil"
+        },
+        {
+          "text": "L'Espagne"
+        },
+        {
+          "text": "Le Portugal",
+          "correct": true
+        },
+        {
+          "text": "La France"
+        }
+      ],
+      "explication": "Le pastel de nata est une tartelette à la crème pâtissière créée au monastère des Hiéronymites, à Belém (Lisbonne)."
+    },
+    {
+      "id": "ga137",
+      "text": "Quel ingrédient fait lever la pâte à pain ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Le sucre glace"
+        },
+        {
+          "text": "Le beurre"
+        },
+        {
+          "text": "La levure",
+          "correct": true
+        },
+        {
+          "text": "Le sel"
+        }
+      ],
+      "explication": "La levure (ou le levain) fait fermenter les sucres de la farine et libère du gaz carbonique, ce qui fait gonfler la pâte."
+    },
+    {
+      "id": "ga138",
+      "text": "À quelle température l'eau bout-elle au niveau de la mer ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "100 °C",
+          "correct": true
+        },
+        {
+          "text": "90 °C"
+        },
+        {
+          "text": "80 °C"
+        },
+        {
+          "text": "120 °C"
+        }
+      ],
+      "explication": "Au niveau de la mer, l'eau pure bout à 100 °C ; en altitude, la pression diminue et l'ébullition se produit plus tôt."
+    },
+    {
+      "id": "ga139",
+      "text": "Quel ustensile sert à étaler la pâte ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "La spatule"
+        },
+        {
+          "text": "Le chinois"
+        },
+        {
+          "text": "Le rouleau à pâtisserie",
+          "correct": true
+        },
+        {
+          "text": "L'écumoire"
+        }
+      ],
+      "explication": "Le rouleau à pâtisserie permet d'étaler la pâte en une épaisseur régulière."
+    },
+    {
+      "id": "ga140",
+      "text": "Dans une brigade de cuisine, qui prépare les sauces ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le pâtissier"
+        },
+        {
+          "text": "Le rôtisseur"
+        },
+        {
+          "text": "Le garde-manger"
+        },
+        {
+          "text": "Le saucier",
+          "correct": true
+        },
+        {
+          "text": "Le potager"
+        },
+        {
+          "text": "Le tournant"
+        }
+      ],
+      "explication": "Le saucier est le chef de partie chargé des sauces, un poste de prestige dans la brigade de cuisine codifiée par Escoffier."
+    },
+    {
+      "id": "ga141",
+      "text": "Combien d'étoiles le Guide Michelin peut-il attribuer au maximum à un restaurant ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "2"
+        },
+        {
+          "text": "4"
+        },
+        {
+          "text": "5"
+        },
+        {
+          "text": "3",
+          "correct": true
+        }
+      ],
+      "explication": "Le Guide Michelin décerne de une à trois étoiles ; trois étoiles signifient « une cuisine unique, qui vaut le voyage »."
+    },
+    {
+      "id": "ga142",
+      "text": "Quel gâteau en forme de tronc se mange traditionnellement à Noël ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Le Paris-Brest"
+        },
+        {
+          "text": "La bûche",
+          "correct": true
+        },
+        {
+          "text": "Le fraisier"
+        },
+        {
+          "text": "L'opéra"
+        }
+      ],
+      "explication": "La bûche de Noël, roulée de crème au beurre ou de glace, évoque la bûche qu'on brûlait dans la cheminée pour Noël."
+    },
+    {
+      "id": "ga143",
+      "text": "Que signifie « gelato » en italien ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Glace",
+          "correct": true
+        },
+        {
+          "text": "Gelée"
+        },
+        {
+          "text": "Gâteau"
+        },
+        {
+          "text": "Givre"
+        }
+      ],
+      "explication": "« Gelato » veut simplement dire « glacé », donc la glace ; le gelato italien est plus dense et moins aéré qu'une crème glacée industrielle."
+    },
+    {
+      "id": "ga144",
+      "text": "Le beurre se fabrique en barattant de la crème.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le barattage de la crème sépare la matière grasse (beurre) du babeurre, la partie liquide."
+    },
+    {
+      "id": "ga145",
+      "text": "La tomate est botaniquement un fruit.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Issue de la fleur et contenant des graines, la tomate est un fruit au sens botanique, bien qu'on la traite en légume."
+    },
+    {
+      "id": "ga146",
+      "text": "La vanille est un fruit d'orchidée.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "La vanille est la gousse, fruit d'une orchidée grimpante, la Vanilla planifolia, qu'on fait ensuite fermenter et sécher."
+    },
+    {
+      "id": "ga147",
+      "text": "Le cheddar est un fromage d'origine suisse.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux",
+          "correct": true
+        },
+        {
+          "text": "Vrai"
+        }
+      ],
+      "explication": "Le cheddar est né en Angleterre, dans le village de Cheddar (Somerset)."
+    },
+    {
+      "id": "ga148",
+      "text": "Le miso, utilisé dans la soupe japonaise, est fait de soja fermenté.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le miso est une pâte de soja fermenté avec du sel et du koji, qui sert à préparer la soupe miso."
+    },
+    {
+      "id": "ga149",
+      "text": "Le brie est un fromage à pâte dure cuite.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Le brie est un fromage à pâte molle et croûte fleurie, alors que les pâtes dures cuites sont le comté ou le beaufort."
+    },
+    {
+      "id": "ga150",
+      "text": "L'aïoli traditionnel est fait d'ail et d'huile d'olive.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "L'aïoli provençal est une émulsion d'ail pilé et d'huile d'olive, parfois avec un jaune d'œuf ; son nom signifie « ail » et « huile »."
+    },
+    {
+      "id": "ga151",
+      "text": "Le saké est une boisson obtenue à partir de riz fermenté.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux"
+        },
+        {
+          "text": "Vrai",
+          "correct": true
+        }
+      ],
+      "explication": "Le saké japonais est brassé à partir de riz fermenté par le koji, ce qui le rapproche davantage de la bière que du vin."
+    },
+    {
+      "id": "ga152",
+      "text": "Le sucre blanc ne peut être extrait que de la canne à sucre.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "On extrait aussi du sucre de la betterave sucrière, qui fournit une grande part du sucre européen."
+    },
+    {
+      "id": "ga153",
+      "text": "Le jambon de Parme est un jambon cru.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux"
+        },
+        {
+          "text": "Vrai",
+          "correct": true
+        }
+      ],
+      "explication": "Le prosciutto di Parma est un jambon cru, salé et affiné au moins douze mois."
+    },
+    {
+      "id": "ga154",
+      "text": "Lesquels entrent dans une carbonara à l'italienne ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Du guanciale",
+          "correct": true
+        },
+        {
+          "text": "De l'ail"
+        },
+        {
+          "text": "Des œufs",
+          "correct": true
+        },
+        {
+          "text": "Des champignons"
+        },
+        {
+          "text": "Du pecorino",
+          "correct": true
+        },
+        {
+          "text": "De la crème fraîche"
+        }
+      ],
+      "explication": "La carbonara romaine mêle œufs, pecorino romano, guanciale (joue de porc) et poivre ; la crème, l'ail et les champignons n'en font pas partie."
+    },
+    {
+      "id": "ga155",
+      "text": "Lesquelles sont des saveurs de base ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le piquant"
+        },
+        {
+          "text": "Le fondant"
+        },
+        {
+          "text": "L'umami",
+          "correct": true
+        },
+        {
+          "text": "Le sucré",
+          "correct": true
+        },
+        {
+          "text": "L'amer",
+          "correct": true
+        },
+        {
+          "text": "Le croustillant"
+        }
+      ],
+      "explication": "Les cinq saveurs de base sont sucré, salé, acide, amer et umami ; piquant, croustillant et fondant sont des sensations, pas des saveurs."
+    },
+    {
+      "id": "ga156",
+      "text": "Lesquels sont des fromages à pâte persillée ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le bleu d'Auvergne",
+          "correct": true
+        },
+        {
+          "text": "Le brie"
+        },
+        {
+          "text": "Le roquefort",
+          "correct": true
+        },
+        {
+          "text": "Le gorgonzola",
+          "correct": true
+        },
+        {
+          "text": "L'emmental"
+        },
+        {
+          "text": "La mimolette"
+        }
+      ],
+      "explication": "Roquefort, gorgonzola et bleu d'Auvergne sont ensemencés de Penicillium roqueforti, d'où leurs veines bleues ; brie, emmental et mimolette non."
+    },
+    {
+      "id": "ga157",
+      "text": "Lesquels sont des agrumes ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le kiwi"
+        },
+        {
+          "text": "La pêche"
+        },
+        {
+          "text": "La clémentine",
+          "correct": true
+        },
+        {
+          "text": "Le citron",
+          "correct": true
+        },
+        {
+          "text": "L'ananas"
+        },
+        {
+          "text": "Le pamplemousse",
+          "correct": true
+        }
+      ],
+      "explication": "Citron, pamplemousse et clémentine sont des agrumes (genre Citrus) ; kiwi, ananas et pêche appartiennent à d'autres familles."
+    },
+    {
+      "id": "ga158",
+      "text": "Lesquels sont de la famille des choux ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La carotte"
+        },
+        {
+          "text": "Le chou de Bruxelles",
+          "correct": true
+        },
+        {
+          "text": "Le chou-fleur",
+          "correct": true
+        },
+        {
+          "text": "Le poireau"
+        },
+        {
+          "text": "Le brocoli",
+          "correct": true
+        },
+        {
+          "text": "Le haricot vert"
+        }
+      ],
+      "explication": "Brocoli, chou-fleur et chou de Bruxelles sont des variétés de Brassica oleracea, comme le chou ; haricot, poireau et carotte non."
+    },
+    {
+      "id": "ga159",
+      "text": "Lesquels sont des champignons comestibles ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "L'amanite phalloïde"
+        },
+        {
+          "text": "L'amanite tue-mouches"
+        },
+        {
+          "text": "La morille",
+          "correct": true
+        },
+        {
+          "text": "Le bolet de Satan"
+        },
+        {
+          "text": "Le cèpe",
+          "correct": true
+        },
+        {
+          "text": "La girolle",
+          "correct": true
+        }
+      ],
+      "explication": "Cèpe, girolle et morille se mangent (la morille cuite) ; l'amanite phalloïde est mortelle et les deux autres sont toxiques."
+    },
+    {
+      "id": "ga160",
+      "text": "Lesquels sont des plats japonais ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La paella"
+        },
+        {
+          "text": "Le yakitori",
+          "correct": true
+        },
+        {
+          "text": "Le pho"
+        },
+        {
+          "text": "Le tempura",
+          "correct": true
+        }
+      ],
+      "explication": "Le tempura (beignets légers) et le yakitori (brochettes grillées) sont japonais ; le pho est vietnamien et la paella espagnole."
+    },
+    {
+      "id": "ga161",
+      "text": "Lesquels contiennent des pommes de terre comme ingrédient principal ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le hachis parmentier",
+          "correct": true
+        },
+        {
+          "text": "Le cassoulet"
+        },
+        {
+          "text": "Le tiramisu"
+        },
+        {
+          "text": "L'aligot",
+          "correct": true
+        },
+        {
+          "text": "La ratatouille"
+        },
+        {
+          "text": "Le gratin dauphinois",
+          "correct": true
+        }
+      ],
+      "explication": "Gratin dauphinois, aligot (purée au fromage) et hachis parmentier reposent sur la pomme de terre ; le cassoulet est aux haricots blancs."
+    },
+    {
+      "id": "ga162",
+      "text": "Lesquels sont des fromages à pâte pressée cuite ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le comté",
+          "correct": true
+        },
+        {
+          "text": "Le chèvre frais"
+        },
+        {
+          "text": "Le camembert"
+        },
+        {
+          "text": "Le gruyère",
+          "correct": true
+        },
+        {
+          "text": "Le beaufort",
+          "correct": true
+        },
+        {
+          "text": "Le roquefort"
+        }
+      ],
+      "explication": "Comté, beaufort et gruyère sont à pâte pressée cuite ; le camembert est à pâte molle et le roquefort à pâte persillée."
+    },
+    {
+      "id": "ga163",
+      "text": "Lesquels sont des produits de la ruche ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le miel",
+          "correct": true
+        },
+        {
+          "text": "Le sirop d'érable"
+        },
+        {
+          "text": "La gelée royale",
+          "correct": true
+        },
+        {
+          "text": "La mélasse"
+        },
+        {
+          "text": "Le sirop d'agave"
+        },
+        {
+          "text": "La propolis",
+          "correct": true
+        }
+      ],
+      "explication": "Les abeilles fabriquent miel, propolis et gelée royale ; sirop d'érable, d'agave et mélasse proviennent de plantes."
+    },
+    {
+      "id": "ga164",
+      "text": "Lesquels contiennent normalement de la caféine ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le café",
+          "correct": true
+        },
+        {
+          "text": "Le thé noir",
+          "correct": true
+        },
+        {
+          "text": "Le lait"
+        },
+        {
+          "text": "Le jus d'orange"
+        },
+        {
+          "text": "Le cola",
+          "correct": true
+        },
+        {
+          "text": "La camomille"
+        }
+      ],
+      "explication": "Café, thé noir et cola contiennent de la caféine ; la camomille, le lait et le jus d'orange n'en contiennent pas."
+    },
+    {
+      "id": "ga165",
+      "text": "Lesquelles sont des sauces de la cuisine française ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La bordelaise",
+          "correct": true
+        },
+        {
+          "text": "Le pesto"
+        },
+        {
+          "text": "La salsa"
+        },
+        {
+          "text": "Le guacamole"
+        },
+        {
+          "text": "La hollandaise",
+          "correct": true
+        },
+        {
+          "text": "La béarnaise",
+          "correct": true
+        }
+      ],
+      "explication": "Béarnaise, hollandaise et bordelaise sont des sauces classiques françaises ; pesto, guacamole et salsa sont italien et mexicains."
+    },
+    {
+      "id": "ga166",
+      "text": "Lesquels sont des poissons gras ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le cabillaud"
+        },
+        {
+          "text": "Le merlu"
+        },
+        {
+          "text": "Le maquereau",
+          "correct": true
+        },
+        {
+          "text": "La sardine",
+          "correct": true
+        },
+        {
+          "text": "La sole"
+        },
+        {
+          "text": "Le saumon",
+          "correct": true
+        }
+      ],
+      "explication": "Saumon, sardine et maquereau ont une chair riche en lipides ; cabillaud, sole et merlu sont des poissons maigres."
+    },
+    {
+      "id": "ga167",
+      "text": "Lesquelles sont des légumineuses ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le pois chiche",
+          "correct": true
+        },
+        {
+          "text": "Le haricot rouge",
+          "correct": true
+        },
+        {
+          "text": "Le riz"
+        },
+        {
+          "text": "Le blé"
+        },
+        {
+          "text": "Le maïs"
+        },
+        {
+          "text": "La lentille",
+          "correct": true
+        }
+      ],
+      "explication": "Lentille, pois chiche et haricot rouge sont des légumineuses ; riz, blé et maïs sont des céréales."
+    },
+    {
+      "id": "ga168",
+      "text": "Lesquelles se préparent avec de la pâte à choux ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Les religieuses",
+          "correct": true
+        },
+        {
+          "text": "Les macarons"
+        },
+        {
+          "text": "La tarte au citron"
+        },
+        {
+          "text": "Les madeleines"
+        },
+        {
+          "text": "Les gougères",
+          "correct": true
+        },
+        {
+          "text": "Les profiteroles",
+          "correct": true
+        }
+      ],
+      "explication": "Profiteroles, religieuses et gougères sont des choux ; macarons, tarte au citron et madeleines ont d'autres pâtes."
     }
   ]
 }

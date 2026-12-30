@@ -10,10 +10,18 @@
       "text": "Quel est le nom romain de Zeus ?",
       "seconds": 12,
       "choices": [
-        {"text": "Jupiter", "correct": true},
-        {"text": "Neptune"},
-        {"text": "Mars"}
-      ]
+        {
+          "text": "Jupiter",
+          "correct": true
+        },
+        {
+          "text": "Neptune"
+        },
+        {
+          "text": "Mars"
+        }
+      ],
+      "explication": "Les Romains ont assimilé leurs dieux aux dieux grecs : Jupiter, roi des dieux et maître de la foudre, est l'équivalent de Zeus."
     },
     {
       "id": "my02",
@@ -21,170 +29,326 @@
       "image": "/quiz/mythologie/my02.png",
       "seconds": 20,
       "choices": [
-        {"text": "L'œil d'Odin"},
-        {"text": "L'œil d'Horus", "correct": true},
-        {"text": "L'œil de Zeus"},
-        {"text": "L'œil du Cyclope"}
-      ]
+        {
+          "text": "L'œil d'Odin"
+        },
+        {
+          "text": "L'œil d'Horus",
+          "correct": true
+        },
+        {
+          "text": "L'œil de Zeus"
+        },
+        {
+          "text": "L'œil du Cyclope"
+        }
+      ],
+      "explication": "L'œil d'Horus, ou oudjat, représente l'œil du dieu-faucon blessé par Seth puis guéri ; il protège et apporte la santé."
     },
     {
       "id": "my03",
       "text": "Le Minotaure a un corps de taureau et une tête d'homme.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "C'est l'inverse : le Minotaure a une tête de taureau sur un corps d'homme. Il est né de l'union de Pasiphaé et d'un taureau."
     },
     {
       "id": "my04",
       "text": "Lesquels sont des monstres de la mythologie grecque ?",
       "seconds": 25,
       "choices": [
-        {"text": "Fenrir"},
-        {"text": "L'Hydre de Lerne", "correct": true},
-        {"text": "Apophis"},
-        {"text": "Jörmungand"},
-        {"text": "Le Minotaure", "correct": true},
-        {"text": "La Chimère", "correct": true}
-      ]
+        {
+          "text": "Fenrir"
+        },
+        {
+          "text": "L'Hydre de Lerne",
+          "correct": true
+        },
+        {
+          "text": "Apophis"
+        },
+        {
+          "text": "Jörmungand"
+        },
+        {
+          "text": "Le Minotaure",
+          "correct": true
+        },
+        {
+          "text": "La Chimère",
+          "correct": true
+        }
+      ],
+      "explication": "L'Hydre de Lerne, le Minotaure et la Chimère sont grecs. Fenrir et Jörmungand sont nordiques, Apophis est un serpent égyptien."
     },
     {
       "id": "my05",
       "text": "Hadès est le dieu grec qui règne sur les mers.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Hadès règne sur les Enfers. Les mers reviennent à son frère Poséidon, et le ciel à Zeus, après le partage du monde."
     },
     {
       "id": "my06",
       "text": "Orphée charmait les animaux avec cet instrument. Lequel ?",
       "seconds": 20,
       "choices": [
-        {"text": "L'accordéon"},
-        {"text": "La trompette"},
-        {"text": "Le violon"},
-        {"text": "La lyre", "correct": true}
-      ]
+        {
+          "text": "L'accordéon"
+        },
+        {
+          "text": "La trompette"
+        },
+        {
+          "text": "Le violon"
+        },
+        {
+          "text": "La lyre",
+          "correct": true
+        }
+      ],
+      "explication": "Orphée, fils d'Apollon et de la muse Calliope, jouait de la lyre avec un tel art que les bêtes, les arbres et même les rochers l'écoutaient."
     },
     {
       "id": "my07",
       "text": "Dans la mythologie nordique, Odin a perdu un œil.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Odin a sacrifié un œil à Mímir en échange d'une gorgée à sa source de sagesse. C'est pourquoi on le représente borgne."
     },
     {
       "id": "my08",
       "text": "Lesquels sont des Titans ?",
       "seconds": 25,
       "choices": [
-        {"text": "Hadès"},
-        {"text": "Atlas", "correct": true},
-        {"text": "Prométhée", "correct": true},
-        {"text": "Poséidon"},
-        {"text": "Cronos", "correct": true},
-        {"text": "Zeus"}
-      ]
+        {
+          "text": "Hadès"
+        },
+        {
+          "text": "Atlas",
+          "correct": true
+        },
+        {
+          "text": "Prométhée",
+          "correct": true
+        },
+        {
+          "text": "Poséidon"
+        },
+        {
+          "text": "Cronos",
+          "correct": true
+        },
+        {
+          "text": "Zeus"
+        }
+      ],
+      "explication": "Atlas, Prométhée et Cronos sont des Titans. Zeus, Poséidon et Hadès sont des fils de Cronos, donc des dieux olympiens."
     },
     {
       "id": "my09",
       "text": "Dans la mythologie grecque, les Titans ont vaincu les dieux de l'Olympe.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "C'est l'inverse : lors de la Titanomachie, Zeus et les Olympiens battent les Titans, qui sont enfermés dans le Tartare."
     },
     {
       "id": "my10",
       "text": "Quel dieu grec porte un trident ?",
       "seconds": 20,
       "choices": [
-        {"text": "Poséidon", "correct": true},
-        {"text": "Dionysos"},
-        {"text": "Hadès"},
-        {"text": "Hermès"}
-      ]
+        {
+          "text": "Poséidon",
+          "correct": true
+        },
+        {
+          "text": "Dionysos"
+        },
+        {
+          "text": "Hadès"
+        },
+        {
+          "text": "Hermès"
+        }
+      ],
+      "explication": "Le trident est l'arme de Poséidon, dieu des mers et des séismes. Il s'en sert pour soulever les flots et frapper le sol."
     },
     {
       "id": "my11",
       "text": "Dans la mythologie grecque, Zeus est le roi des dieux.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Après avoir détrôné son père Cronos, Zeus devient le souverain des dieux et règne depuis le mont Olympe."
     },
     {
       "id": "my12",
       "text": "Lesquels sont des dieux égyptiens ?",
       "seconds": 25,
       "choices": [
-        {"text": "Freyja"},
-        {"text": "Horus", "correct": true},
-        {"text": "Hestia"},
-        {"text": "Rê", "correct": true},
-        {"text": "Mars"},
-        {"text": "Isis", "correct": true}
-      ]
+        {
+          "text": "Freyja"
+        },
+        {
+          "text": "Horus",
+          "correct": true
+        },
+        {
+          "text": "Hestia"
+        },
+        {
+          "text": "Rê",
+          "correct": true
+        },
+        {
+          "text": "Mars"
+        },
+        {
+          "text": "Isis",
+          "correct": true
+        }
+      ],
+      "explication": "Horus, Rê et Isis appartiennent au panthéon égyptien. Freyja est nordique, Hestia grecque et Mars romain."
     },
     {
       "id": "my13",
       "text": "Quelle déesse grecque est la déesse de l'amour ?",
       "seconds": 12,
       "choices": [
-        {"text": "Héra"},
-        {"text": "Artémis"},
-        {"text": "Aphrodite", "correct": true}
-      ]
+        {
+          "text": "Héra"
+        },
+        {
+          "text": "Artémis"
+        },
+        {
+          "text": "Aphrodite",
+          "correct": true
+        }
+      ],
+      "explication": "Aphrodite, née de l'écume de la mer, incarne l'amour et la beauté. Les Romains l'appellent Vénus."
     },
     {
       "id": "my14",
       "text": "Quel dieu grec brandit la foudre ?",
       "seconds": 20,
       "choices": [
-        {"text": "Hadès"},
-        {"text": "Arès"},
-        {"text": "Zeus", "correct": true},
-        {"text": "Apollon"}
-      ]
+        {
+          "text": "Hadès"
+        },
+        {
+          "text": "Arès"
+        },
+        {
+          "text": "Zeus",
+          "correct": true
+        },
+        {
+          "text": "Apollon"
+        }
+      ],
+      "explication": "La foudre est l'arme de Zeus, forgée pour lui par les Cyclopes. Il la lance contre ses ennemis et ceux qui le défient."
     },
     {
       "id": "my15",
       "text": "Dans l'Égypte antique, Thot est lié à l'écriture et à la sagesse.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Thot, dieu à tête d'ibis, passe pour l'inventeur de l'écriture hiéroglyphique et le scribe des dieux, patron du savoir."
     },
     {
       "id": "my16",
       "text": "Lesquels ont combattu pendant la guerre de Troie ?",
       "seconds": 25,
       "choices": [
-        {"text": "Orphée"},
-        {"text": "Jason"},
-        {"text": "Ulysse", "correct": true},
-        {"text": "Persée"},
-        {"text": "Achille", "correct": true},
-        {"text": "Hector", "correct": true}
-      ]
+        {
+          "text": "Orphée"
+        },
+        {
+          "text": "Jason"
+        },
+        {
+          "text": "Ulysse",
+          "correct": true
+        },
+        {
+          "text": "Persée"
+        },
+        {
+          "text": "Achille",
+          "correct": true
+        },
+        {
+          "text": "Hector",
+          "correct": true
+        }
+      ],
+      "explication": "Ulysse, Achille et Hector figurent dans l'Iliade : les deux premiers côté grec, Hector côté troyen. Jason, Persée et Orphée sont d'autres légendes."
     },
     {
       "id": "my17",
       "text": "Quel dieu égyptien à tête de chacal préside à l'embaumement ?",
       "seconds": 12,
       "choices": [
-        {"text": "Thot"},
-        {"text": "Anubis", "correct": true},
-        {"text": "Horus"}
-      ]
+        {
+          "text": "Thot"
+        },
+        {
+          "text": "Anubis",
+          "correct": true
+        },
+        {
+          "text": "Horus"
+        }
+      ],
+      "explication": "Anubis, à tête de chacal, guide les morts et préside à la momification. Le chacal rôdait aux abords des cimetières."
     },
     {
       "id": "my18",
@@ -192,75 +356,143 @@
       "image": "/quiz/mythologie/my18.png",
       "seconds": 20,
       "choices": [
-        {"text": "La mort"},
-        {"text": "Le commerce"},
-        {"text": "La guerre"},
-        {"text": "La vie", "correct": true}
-      ]
+        {
+          "text": "La mort"
+        },
+        {
+          "text": "Le commerce"
+        },
+        {
+          "text": "La guerre"
+        },
+        {
+          "text": "La vie",
+          "correct": true
+        }
+      ],
+      "explication": "La croix ansée, ou ankh, signifie « vie » en égyptien. Les dieux la tendent aux pharaons pour leur donner la vie éternelle."
     },
     {
       "id": "my19",
       "text": "Quel oiseau accompagne la déesse Athéna ?",
       "seconds": 12,
       "choices": [
-        {"text": "Le cygne"},
-        {"text": "La chouette", "correct": true},
-        {"text": "Le corbeau"}
-      ]
+        {
+          "text": "Le cygne"
+        },
+        {
+          "text": "La chouette",
+          "correct": true
+        },
+        {
+          "text": "Le corbeau"
+        }
+      ],
+      "explication": "La chouette, oiseau qui voit dans la nuit, symbolise la sagesse d'Athéna. Elle figurait même sur les monnaies d'Athènes."
     },
     {
       "id": "my20",
       "text": "Quel héros grec a rapporté la Toison d'or ?",
       "seconds": 12,
       "choices": [
-        {"text": "Achille"},
-        {"text": "Ulysse"},
-        {"text": "Jason", "correct": true}
-      ]
+        {
+          "text": "Achille"
+        },
+        {
+          "text": "Ulysse"
+        },
+        {
+          "text": "Jason",
+          "correct": true
+        }
+      ],
+      "explication": "Jason, à la tête des Argonautes, rapporte la Toison d'or de Colchide avec l'aide de la magicienne Médée."
     },
     {
       "id": "my21",
       "text": "Quelle déesse grecque, née de la tête de Zeus, est coiffée d'un casque et armée d'une lance ?",
       "seconds": 20,
       "choices": [
-        {"text": "Artémis"},
-        {"text": "Aphrodite"},
-        {"text": "Athéna", "correct": true},
-        {"text": "Déméter"}
-      ]
+        {
+          "text": "Artémis"
+        },
+        {
+          "text": "Aphrodite"
+        },
+        {
+          "text": "Athéna",
+          "correct": true
+        },
+        {
+          "text": "Déméter"
+        }
+      ],
+      "explication": "Athéna naît adulte et armée du crâne de Zeus, ouvert d'un coup de hache par Héphaïstos. Elle est déesse de la sagesse et de la guerre."
     },
     {
       "id": "my22",
       "text": "Qui est le dieu nordique du tonnerre ?",
       "seconds": 12,
       "choices": [
-        {"text": "Thor", "correct": true},
-        {"text": "Loki"},
-        {"text": "Baldr"}
-      ]
+        {
+          "text": "Thor",
+          "correct": true
+        },
+        {
+          "text": "Loki"
+        },
+        {
+          "text": "Baldr"
+        }
+      ],
+      "explication": "Thor, fils d'Odin, est le dieu nordique du tonnerre. Son marteau Mjöllnir fait gronder l'orage quand il frappe les géants."
     },
     {
       "id": "my23",
       "text": "Lesquels de ces noms sont ceux de dieux romains ?",
       "seconds": 25,
       "choices": [
-        {"text": "Athéna"},
-        {"text": "Neptune", "correct": true},
-        {"text": "Poséidon"},
-        {"text": "Zeus"},
-        {"text": "Jupiter", "correct": true},
-        {"text": "Minerve", "correct": true}
-      ]
+        {
+          "text": "Athéna"
+        },
+        {
+          "text": "Neptune",
+          "correct": true
+        },
+        {
+          "text": "Poséidon"
+        },
+        {
+          "text": "Zeus"
+        },
+        {
+          "text": "Jupiter",
+          "correct": true
+        },
+        {
+          "text": "Minerve",
+          "correct": true
+        }
+      ],
+      "explication": "Neptune, Jupiter et Minerve sont les noms romains. Athéna, Poséidon et Zeus sont leurs équivalents grecs."
     },
     {
       "id": "my24",
       "text": "Qui a volé le feu aux dieux pour le donner aux hommes ?",
       "seconds": 12,
       "choices": [
-        {"text": "Icare"},
-        {"text": "Orphée"},
-        {"text": "Prométhée", "correct": true}
-      ]
+        {
+          "text": "Icare"
+        },
+        {
+          "text": "Orphée"
+        },
+        {
+          "text": "Prométhée",
+          "correct": true
+        }
+      ],
+      "explication": "Prométhée dérobe le feu de l'Olympe pour le donner aux humains. Zeus le punit en l'enchaînant à un rocher où un aigle lui ronge le foie."
     },
     {
       "id": "my25",
@@ -268,179 +500,351 @@
       "image": "/quiz/mythologie/my25.png",
       "seconds": 20,
       "choices": [
-        {"text": "Arès"},
-        {"text": "Hermès", "correct": true},
-        {"text": "Hadès"},
-        {"text": "Dionysos"}
-      ]
+        {
+          "text": "Arès"
+        },
+        {
+          "text": "Hermès",
+          "correct": true
+        },
+        {
+          "text": "Hadès"
+        },
+        {
+          "text": "Dionysos"
+        }
+      ],
+      "explication": "Le caducée d'Hermès, bâton ailé entouré de deux serpents, est l'attribut du messager des dieux. Il sert de symbole au commerce."
     },
     {
       "id": "my26",
       "text": "Que signifie « ouvrir la boîte de Pandore » ?",
       "seconds": 12,
       "choices": [
-        {"text": "Faire un cadeau"},
-        {"text": "Déclencher une série de maux", "correct": true},
-        {"text": "Résoudre une énigme"}
-      ]
+        {
+          "text": "Faire un cadeau"
+        },
+        {
+          "text": "Déclencher une série de maux",
+          "correct": true
+        },
+        {
+          "text": "Résoudre une énigme"
+        }
+      ],
+      "explication": "Pandore ouvre une jarre confiée par Zeus et libère maladies, guerres et malheurs. Seule l'espérance reste au fond."
     },
     {
       "id": "my27",
       "text": "Lesquels sont des fleuves des Enfers grecs ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le Danube"},
-        {"text": "La Loire"},
-        {"text": "Le Léthé", "correct": true},
-        {"text": "Le Styx", "correct": true},
-        {"text": "L'Achéron", "correct": true},
-        {"text": "Le Nil"}
-      ]
+        {
+          "text": "Le Danube"
+        },
+        {
+          "text": "La Loire"
+        },
+        {
+          "text": "Le Léthé",
+          "correct": true
+        },
+        {
+          "text": "Le Styx",
+          "correct": true
+        },
+        {
+          "text": "L'Achéron",
+          "correct": true
+        },
+        {
+          "text": "Le Nil"
+        }
+      ],
+      "explication": "Le Styx, l'Achéron et le Léthé sont des fleuves des Enfers grecs. Le Léthé est le fleuve de l'oubli ; le Danube, la Loire et le Nil sont bien réels."
     },
     {
       "id": "my28",
       "text": "Qui fait traverser les âmes des morts sur sa barque ?",
       "seconds": 12,
       "choices": [
-        {"text": "Charon", "correct": true},
-        {"text": "Prométhée"},
-        {"text": "Hermès"}
-      ]
+        {
+          "text": "Charon",
+          "correct": true
+        },
+        {
+          "text": "Prométhée"
+        },
+        {
+          "text": "Hermès"
+        }
+      ],
+      "explication": "Charon, le nocher des Enfers, fait traverser le Styx ou l'Achéron aux âmes, à condition qu'on lui paie une obole."
     },
     {
       "id": "my29",
       "text": "Comment s'appelle le marteau du dieu Thor ?",
       "seconds": 20,
       "choices": [
-        {"text": "Mjöllnir", "correct": true},
-        {"text": "Excalibur"},
-        {"text": "Gungnir"},
-        {"text": "Durandal"}
-      ]
+        {
+          "text": "Mjöllnir",
+          "correct": true
+        },
+        {
+          "text": "Excalibur"
+        },
+        {
+          "text": "Gungnir"
+        },
+        {
+          "text": "Durandal"
+        }
+      ],
+      "explication": "Mjöllnir est le marteau de Thor, forgé par les nains. Excalibur, Gungnir (lance d'Odin) et Durandal sont d'autres armes légendaires."
     },
     {
       "id": "my30",
       "text": "Quelle est la déesse romaine de la chasse ?",
       "seconds": 12,
       "choices": [
-        {"text": "Diane", "correct": true},
-        {"text": "Cérès"},
-        {"text": "Junon"}
-      ]
+        {
+          "text": "Diane",
+          "correct": true
+        },
+        {
+          "text": "Cérès"
+        },
+        {
+          "text": "Junon"
+        }
+      ],
+      "explication": "Diane, déesse romaine de la chasse et de la Lune, est l'équivalent de l'Artémis grecque. Cérès règne sur les moissons, Junon sur le mariage."
     },
     {
       "id": "my31",
       "text": "Quel monstre a des serpents pour cheveux et pétrifie du regard ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'Hydre"},
-        {"text": "La Chimère"},
-        {"text": "Méduse", "correct": true},
-        {"text": "Le Sphinx"}
-      ]
+        {
+          "text": "L'Hydre"
+        },
+        {
+          "text": "La Chimère"
+        },
+        {
+          "text": "Méduse",
+          "correct": true
+        },
+        {
+          "text": "Le Sphinx"
+        }
+      ],
+      "explication": "Méduse, la plus célèbre des Gorgones, a des serpents pour cheveux. Quiconque croise son regard est changé en pierre."
     },
     {
       "id": "my32",
       "text": "Lesquels de ces dieux sont des dieux grecs ?",
       "seconds": 25,
       "choices": [
-        {"text": "Odin"},
-        {"text": "Anubis"},
-        {"text": "Apollon", "correct": true},
-        {"text": "Zeus", "correct": true},
-        {"text": "Arès", "correct": true},
-        {"text": "Thor"}
-      ]
+        {
+          "text": "Odin"
+        },
+        {
+          "text": "Anubis"
+        },
+        {
+          "text": "Apollon",
+          "correct": true
+        },
+        {
+          "text": "Zeus",
+          "correct": true
+        },
+        {
+          "text": "Arès",
+          "correct": true
+        },
+        {
+          "text": "Thor"
+        }
+      ],
+      "explication": "Apollon, Zeus et Arès sont grecs. Odin et Thor sont nordiques, Anubis est égyptien."
     },
     {
       "id": "my33",
       "text": "Que désigne l'expression « le talon d'Achille » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Un secret bien gardé"},
-        {"text": "Une course rapide"},
-        {"text": "Une grande force"},
-        {"text": "Un point faible", "correct": true}
-      ]
+        {
+          "text": "Un secret bien gardé"
+        },
+        {
+          "text": "Une course rapide"
+        },
+        {
+          "text": "Une grande force"
+        },
+        {
+          "text": "Un point faible",
+          "correct": true
+        }
+      ],
+      "explication": "Sa mère Thétis l'a plongé dans le Styx en le tenant par le talon, seul endroit resté vulnérable. Un trait de Pâris l'y atteint."
     },
     {
       "id": "my34",
       "text": "Comment s'appelle le pont arc-en-ciel qui mène à Asgard ?",
       "seconds": 20,
       "choices": [
-        {"text": "Yggdrasil"},
-        {"text": "Bifröst", "correct": true},
-        {"text": "Ragnarök"},
-        {"text": "Mjöllnir"}
-      ]
+        {
+          "text": "Yggdrasil"
+        },
+        {
+          "text": "Bifröst",
+          "correct": true
+        },
+        {
+          "text": "Ragnarök"
+        },
+        {
+          "text": "Mjöllnir"
+        }
+      ],
+      "explication": "Le Bifröst est le pont arc-en-ciel reliant Midgard à Asgard. Yggdrasil est l'arbre-monde et le Ragnarök la fin des temps."
     },
     {
       "id": "my35",
       "text": "Quel dieu nordique chevauche Sleipnir, un cheval à huit pattes ?",
       "seconds": 15,
       "choices": [
-        {"text": "Odin", "correct": true},
-        {"text": "Loki"},
-        {"text": "Baldr"},
-        {"text": "Thor"}
-      ]
+        {
+          "text": "Odin",
+          "correct": true
+        },
+        {
+          "text": "Loki"
+        },
+        {
+          "text": "Baldr"
+        },
+        {
+          "text": "Thor"
+        }
+      ],
+      "explication": "Odin monte Sleipnir, cheval gris à huit pattes, fils de Loki transformé en jument et de l'étalon Svadilfari."
     },
     {
       "id": "my36",
       "text": "Lesquels sont des dieux de la mythologie nordique ?",
       "seconds": 25,
       "choices": [
-        {"text": "Loki", "correct": true},
-        {"text": "Vénus"},
-        {"text": "Odin", "correct": true},
-        {"text": "Osiris"},
-        {"text": "Zeus"},
-        {"text": "Thor", "correct": true}
-      ]
+        {
+          "text": "Loki",
+          "correct": true
+        },
+        {
+          "text": "Vénus"
+        },
+        {
+          "text": "Odin",
+          "correct": true
+        },
+        {
+          "text": "Osiris"
+        },
+        {
+          "text": "Zeus"
+        },
+        {
+          "text": "Thor",
+          "correct": true
+        }
+      ],
+      "explication": "Loki, Odin et Thor appartiennent au panthéon nordique. Vénus est romaine, Osiris égyptien et Zeus grec."
     },
     {
       "id": "my37",
       "text": "Comment s'appelle le monde des humains dans la mythologie nordique ?",
       "seconds": 15,
       "choices": [
-        {"text": "Jötunheim"},
-        {"text": "Asgard"},
-        {"text": "Helheim"},
-        {"text": "Midgard", "correct": true}
-      ]
+        {
+          "text": "Jötunheim"
+        },
+        {
+          "text": "Asgard"
+        },
+        {
+          "text": "Helheim"
+        },
+        {
+          "text": "Midgard",
+          "correct": true
+        }
+      ],
+      "explication": "Midgard, « l'enclos du milieu », est le monde des humains, entre Asgard (les dieux) et Helheim (le royaume des morts)."
     },
     {
       "id": "my38",
       "text": "On pesait le cœur du défunt contre une plume. Celle de quelle déesse ?",
       "seconds": 20,
       "choices": [
-        {"text": "Maât", "correct": true},
-        {"text": "Hathor"},
-        {"text": "Nout"},
-        {"text": "Isis"}
-      ]
+        {
+          "text": "Maât",
+          "correct": true
+        },
+        {
+          "text": "Hathor"
+        },
+        {
+          "text": "Nout"
+        },
+        {
+          "text": "Isis"
+        }
+      ],
+      "explication": "Au jugement des morts, le cœur est pesé contre la plume de Maât, déesse de la vérité et de l'ordre. S'il est plus lourd, Ammout le dévore."
     },
     {
       "id": "my39",
       "text": "Qui est la reine des dieux grecs, épouse de Zeus ?",
       "seconds": 15,
       "choices": [
-        {"text": "Déméter"},
-        {"text": "Héra", "correct": true},
-        {"text": "Artémis"},
-        {"text": "Aphrodite"}
-      ]
+        {
+          "text": "Déméter"
+        },
+        {
+          "text": "Héra",
+          "correct": true
+        },
+        {
+          "text": "Artémis"
+        },
+        {
+          "text": "Aphrodite"
+        }
+      ],
+      "explication": "Héra, sœur et épouse de Zeus, est la reine de l'Olympe et la protectrice du mariage et des femmes."
     },
     {
       "id": "my40",
       "text": "Quel dieu égyptien règne sur le royaume des morts ?",
       "seconds": 15,
       "choices": [
-        {"text": "Seth"},
-        {"text": "Horus"},
-        {"text": "Osiris", "correct": true},
-        {"text": "Rê"}
-      ]
+        {
+          "text": "Seth"
+        },
+        {
+          "text": "Horus"
+        },
+        {
+          "text": "Osiris",
+          "correct": true
+        },
+        {
+          "text": "Rê"
+        }
+      ],
+      "explication": "Osiris, assassiné par Seth puis ressuscité par Isis, devient le juge et souverain du royaume des morts."
     },
     {
       "id": "my41",
@@ -448,680 +852,2690 @@
       "image": "/quiz/mythologie/my41.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Des tombeaux de pharaons", "correct": true},
-        {"text": "Des greniers à blé"},
-        {"text": "Des phares"},
-        {"text": "Des observatoires"}
-      ]
+        {
+          "text": "Des tombeaux de pharaons",
+          "correct": true
+        },
+        {
+          "text": "Des greniers à blé"
+        },
+        {
+          "text": "Des phares"
+        },
+        {
+          "text": "Des observatoires"
+        }
+      ],
+      "explication": "Les pyramides de Gizeh, vers 2500 av. J.-C., sont des tombeaux royaux. Celle de Khéops mesurait 146 m à l'origine."
     },
     {
       "id": "my42",
       "text": "Quel roi transformait en or tout ce qu'il touchait ?",
       "seconds": 15,
       "choices": [
-        {"text": "Crésus"},
-        {"text": "Minos"},
-        {"text": "Midas", "correct": true},
-        {"text": "Priam"}
-      ]
+        {
+          "text": "Crésus"
+        },
+        {
+          "text": "Minos"
+        },
+        {
+          "text": "Midas",
+          "correct": true
+        },
+        {
+          "text": "Priam"
+        }
+      ],
+      "explication": "Le roi phrygien Midas obtient de Dionysos le pouvoir de tout changer en or, ce qui lui interdit même de manger."
     },
     {
       "id": "my43",
       "text": "Lesquels font partie des douze travaux d'Héraclès ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le Minotaure"},
-        {"text": "Les écuries d'Augias", "correct": true},
-        {"text": "La pomme de discorde"},
-        {"text": "Le lion de Némée", "correct": true},
-        {"text": "La Toison d'or"},
-        {"text": "L'hydre de Lerne", "correct": true}
-      ]
+        {
+          "text": "Le Minotaure"
+        },
+        {
+          "text": "Les écuries d'Augias",
+          "correct": true
+        },
+        {
+          "text": "La pomme de discorde"
+        },
+        {
+          "text": "Le lion de Némée",
+          "correct": true
+        },
+        {
+          "text": "La Toison d'or"
+        },
+        {
+          "text": "L'hydre de Lerne",
+          "correct": true
+        }
+      ],
+      "explication": "Le lion de Némée, l'hydre de Lerne et les écuries d'Augias sont trois des douze travaux. Le Minotaure est l'affaire de Thésée."
     },
     {
       "id": "my44",
       "text": "Quel héros a tué Méduse ?",
       "seconds": 15,
       "choices": [
-        {"text": "Thésée"},
-        {"text": "Persée", "correct": true},
-        {"text": "Bellérophon"},
-        {"text": "Jason"}
-      ]
+        {
+          "text": "Thésée"
+        },
+        {
+          "text": "Persée",
+          "correct": true
+        },
+        {
+          "text": "Bellérophon"
+        },
+        {
+          "text": "Jason"
+        }
+      ],
+      "explication": "Persée décapite Méduse sans croiser son regard, en l'observant dans le reflet de son bouclier poli offert par Athéna."
     },
     {
       "id": "my45",
       "text": "Quel dieu grec est le dieu de la lumière, de la musique et de la poésie ?",
       "seconds": 20,
       "choices": [
-        {"text": "Arès"},
-        {"text": "Hadès"},
-        {"text": "Poséidon"},
-        {"text": "Apollon", "correct": true}
-      ]
+        {
+          "text": "Arès"
+        },
+        {
+          "text": "Hadès"
+        },
+        {
+          "text": "Poséidon"
+        },
+        {
+          "text": "Apollon",
+          "correct": true
+        }
+      ],
+      "explication": "Apollon, fils de Zeus et de Léto, préside aux arts et à la lumière. Il conduit les Muses et rend les oracles à Delphes."
     },
     {
       "id": "my46",
       "text": "Quel Titan porte la voûte du ciel sur ses épaules ?",
       "seconds": 15,
       "choices": [
-        {"text": "Hypérion"},
-        {"text": "Océan"},
-        {"text": "Atlas", "correct": true},
-        {"text": "Cronos"}
-      ]
+        {
+          "text": "Hypérion"
+        },
+        {
+          "text": "Océan"
+        },
+        {
+          "text": "Atlas",
+          "correct": true
+        },
+        {
+          "text": "Cronos"
+        }
+      ],
+      "explication": "Condamné par Zeus après la Titanomachie, Atlas soutient la voûte céleste. Il a donné son nom à l'océan Atlantique."
     },
     {
       "id": "my47",
       "text": "Lesquels sont des créatures de la mythologie nordique ?",
       "seconds": 25,
       "choices": [
-        {"text": "Jörmungand", "correct": true},
-        {"text": "Sleipnir", "correct": true},
-        {"text": "La Chimère"},
-        {"text": "Cerbère"},
-        {"text": "Pégase"},
-        {"text": "Fenrir", "correct": true}
-      ]
+        {
+          "text": "Jörmungand",
+          "correct": true
+        },
+        {
+          "text": "Sleipnir",
+          "correct": true
+        },
+        {
+          "text": "La Chimère"
+        },
+        {
+          "text": "Cerbère"
+        },
+        {
+          "text": "Pégase"
+        },
+        {
+          "text": "Fenrir",
+          "correct": true
+        }
+      ],
+      "explication": "Jörmungand (serpent), Sleipnir (cheval) et Fenrir (loup) sont nordiques. La Chimère, Cerbère et Pégase sont grecs."
     },
     {
       "id": "my48",
       "text": "À qui attribue-t-on traditionnellement l'Odyssée ?",
       "seconds": 15,
       "choices": [
-        {"text": "Virgile"},
-        {"text": "Ovide"},
-        {"text": "Sophocle"},
-        {"text": "Homère", "correct": true}
-      ]
+        {
+          "text": "Virgile"
+        },
+        {
+          "text": "Ovide"
+        },
+        {
+          "text": "Sophocle"
+        },
+        {
+          "text": "Homère",
+          "correct": true
+        }
+      ],
+      "explication": "L'Odyssée est attribuée à Homère, comme l'Iliade, vers le VIIIe siècle av. J.-C. Virgile, lui, a écrit l'Énéide en latin."
     },
     {
       "id": "my49",
       "text": "Comment s'appelle l'arbre géant qui relie les neuf mondes nordiques ?",
       "seconds": 20,
       "choices": [
-        {"text": "Ragnarök"},
-        {"text": "Yggdrasil", "correct": true},
-        {"text": "Valhalla"},
-        {"text": "Bifröst"}
-      ]
+        {
+          "text": "Ragnarök"
+        },
+        {
+          "text": "Yggdrasil",
+          "correct": true
+        },
+        {
+          "text": "Valhalla"
+        },
+        {
+          "text": "Bifröst"
+        }
+      ],
+      "explication": "Yggdrasil est le frêne cosmique dont les racines et les branches relient les neuf mondes de la cosmologie nordique."
     },
     {
       "id": "my50",
       "text": "Quel dieu grec est le messager des dieux ?",
       "seconds": 15,
       "choices": [
-        {"text": "Hermès", "correct": true},
-        {"text": "Dionysos"},
-        {"text": "Arès"},
-        {"text": "Hadès"}
-      ]
+        {
+          "text": "Hermès",
+          "correct": true
+        },
+        {
+          "text": "Dionysos"
+        },
+        {
+          "text": "Arès"
+        },
+        {
+          "text": "Hadès"
+        }
+      ],
+      "explication": "Hermès, aux sandales ailées, porte les messages des dieux et guide les âmes. Il est aussi le dieu des voyageurs et du commerce."
     },
     {
       "id": "my51",
       "text": "Quel jeune homme est tombé amoureux de son propre reflet ?",
       "seconds": 15,
       "choices": [
-        {"text": "Narcisse", "correct": true},
-        {"text": "Pâris"},
-        {"text": "Adonis"},
-        {"text": "Icare"}
-      ]
+        {
+          "text": "Narcisse",
+          "correct": true
+        },
+        {
+          "text": "Pâris"
+        },
+        {
+          "text": "Adonis"
+        },
+        {
+          "text": "Icare"
+        }
+      ],
+      "explication": "Narcisse s'éprend de son reflet dans l'eau d'une source et meurt de langueur. Il a donné son nom au narcissisme."
     },
     {
       "id": "my52",
       "text": "Lesquelles sont des Muses ?",
       "seconds": 25,
       "choices": [
-        {"text": "Ariane"},
-        {"text": "Clio", "correct": true},
-        {"text": "Pandore"},
-        {"text": "Hélène"},
-        {"text": "Érato", "correct": true},
-        {"text": "Uranie", "correct": true}
-      ]
+        {
+          "text": "Ariane"
+        },
+        {
+          "text": "Clio",
+          "correct": true
+        },
+        {
+          "text": "Pandore"
+        },
+        {
+          "text": "Hélène"
+        },
+        {
+          "text": "Érato",
+          "correct": true
+        },
+        {
+          "text": "Uranie",
+          "correct": true
+        }
+      ],
+      "explication": "Clio (histoire), Érato (poésie lyrique) et Uranie (astronomie) comptent parmi les neuf Muses, filles de Zeus et Mnémosyne."
     },
     {
       "id": "my53",
       "text": "Qui s'est brûlé les ailes en volant trop près du soleil ?",
       "seconds": 15,
       "choices": [
-        {"text": "Phaéton"},
-        {"text": "Dédale"},
-        {"text": "Thésée"},
-        {"text": "Icare", "correct": true}
-      ]
+        {
+          "text": "Phaéton"
+        },
+        {
+          "text": "Dédale"
+        },
+        {
+          "text": "Thésée"
+        },
+        {
+          "text": "Icare",
+          "correct": true
+        }
+      ],
+      "explication": "Icare s'évade du labyrinthe avec des ailes de cire. Il s'approche trop du soleil, la cire fond et il tombe dans la mer."
     },
     {
       "id": "my54",
       "text": "Quel héros athénien a vaincu le Minotaure dans le labyrinthe ?",
       "seconds": 20,
       "choices": [
-        {"text": "Héraclès"},
-        {"text": "Jason"},
-        {"text": "Thésée", "correct": true},
-        {"text": "Persée"}
-      ]
+        {
+          "text": "Héraclès"
+        },
+        {
+          "text": "Jason"
+        },
+        {
+          "text": "Thésée",
+          "correct": true
+        },
+        {
+          "text": "Persée"
+        }
+      ],
+      "explication": "Thésée, fils du roi d'Athènes, tue le Minotaure en Crète, puis retrouve la sortie grâce au fil d'Ariane."
     },
     {
       "id": "my55",
       "text": "Quel prince troyen a enlevé la belle Hélène ?",
       "seconds": 15,
       "choices": [
-        {"text": "Hector"},
-        {"text": "Pâris", "correct": true},
-        {"text": "Énée"},
-        {"text": "Priam"}
-      ]
+        {
+          "text": "Hector"
+        },
+        {
+          "text": "Pâris",
+          "correct": true
+        },
+        {
+          "text": "Énée"
+        },
+        {
+          "text": "Priam"
+        }
+      ],
+      "explication": "Pâris, fils de Priam, enlève Hélène, épouse de Ménélas. Ce rapt déclenche la guerre de Troie."
     },
     {
       "id": "my56",
       "text": "Lesquels sont des attributs de dieux grecs ?",
       "seconds": 30,
       "choices": [
-        {"text": "Trident", "correct": true},
-        {"text": "Croix ansée"},
-        {"text": "Foudre", "correct": true},
-        {"text": "Marteau"}
-      ]
+        {
+          "text": "Trident",
+          "correct": true
+        },
+        {
+          "text": "Croix ansée"
+        },
+        {
+          "text": "Foudre",
+          "correct": true
+        },
+        {
+          "text": "Marteau"
+        }
+      ],
+      "explication": "Le trident (Poséidon) et la foudre (Zeus) sont des attributs grecs. La croix ansée est égyptienne, le marteau nordique."
     },
     {
       "id": "my57",
       "text": "Quelle déesse égyptienne est représentée avec une tête de chat ?",
       "seconds": 15,
       "choices": [
-        {"text": "Hathor"},
-        {"text": "Bastet", "correct": true},
-        {"text": "Nout"},
-        {"text": "Isis"}
-      ]
+        {
+          "text": "Hathor"
+        },
+        {
+          "text": "Bastet",
+          "correct": true
+        },
+        {
+          "text": "Nout"
+        },
+        {
+          "text": "Isis"
+        }
+      ],
+      "explication": "Bastet, déesse-chat protectrice du foyer, était vénérée à Bubastis. Hathor est plutôt une vache, Nout une femme étoilée."
     },
     {
       "id": "my58",
       "text": "Quelle ville a été prise grâce à la ruse du cheval de bois ?",
       "seconds": 20,
       "choices": [
-        {"text": "Sparte"},
-        {"text": "Athènes"},
-        {"text": "Troie", "correct": true},
-        {"text": "Thèbes"}
-      ]
+        {
+          "text": "Sparte"
+        },
+        {
+          "text": "Athènes"
+        },
+        {
+          "text": "Troie",
+          "correct": true
+        },
+        {
+          "text": "Thèbes"
+        }
+      ],
+      "explication": "Les Grecs se cachent dans un immense cheval de bois laissé devant Troie. Les Troyens l'introduisent et la ville est prise de nuit."
     },
     {
       "id": "my59",
       "text": "Quel héros met dix ans à rentrer à Ithaque après la guerre de Troie ?",
       "seconds": 15,
       "choices": [
-        {"text": "Énée"},
-        {"text": "Agamemnon"},
-        {"text": "Hector"},
-        {"text": "Ulysse", "correct": true}
-      ]
+        {
+          "text": "Énée"
+        },
+        {
+          "text": "Agamemnon"
+        },
+        {
+          "text": "Hector"
+        },
+        {
+          "text": "Ulysse",
+          "correct": true
+        }
+      ],
+      "explication": "Après la chute de Troie, Ulysse erre dix ans en mer à cause de la colère de Poséidon avant de retrouver Ithaque."
     },
     {
       "id": "my60",
       "text": "Quelle déesse grecque de la chasse est la sœur jumelle d'Apollon ?",
       "seconds": 20,
       "choices": [
-        {"text": "Artémis", "correct": true},
-        {"text": "Aphrodite"},
-        {"text": "Héra"},
-        {"text": "Déméter"}
-      ]
+        {
+          "text": "Artémis",
+          "correct": true
+        },
+        {
+          "text": "Aphrodite"
+        },
+        {
+          "text": "Héra"
+        },
+        {
+          "text": "Déméter"
+        }
+      ],
+      "explication": "Artémis, sœur jumelle d'Apollon, est la déesse de la chasse et de la nature sauvage, vierge et armée d'un arc."
     },
     {
       "id": "my61",
       "text": "Quel jour de la semaine doit son nom au dieu Mars ?",
       "seconds": 20,
       "choices": [
-        {"text": "Mercredi"},
-        {"text": "Samedi"},
-        {"text": "Mardi", "correct": true},
-        {"text": "Vendredi"},
-        {"text": "Lundi"},
-        {"text": "Jeudi"}
-      ]
+        {
+          "text": "Mercredi"
+        },
+        {
+          "text": "Samedi"
+        },
+        {
+          "text": "Mardi",
+          "correct": true
+        },
+        {
+          "text": "Vendredi"
+        },
+        {
+          "text": "Lundi"
+        },
+        {
+          "text": "Jeudi"
+        }
+      ],
+      "explication": "Mardi vient du latin dies Martis, « jour de Mars ». Lundi vient de la Lune, mercredi de Mercure, jeudi de Jupiter, vendredi de Vénus."
     },
     {
       "id": "my62",
       "text": "Lesquels sont des symboles de l'Égypte antique ?",
       "seconds": 30,
       "choices": [
-        {"text": "Marteau de Thor"},
-        {"text": "Croix ansée", "correct": true},
-        {"text": "Trident"},
-        {"text": "Pyramide", "correct": true},
-        {"text": "Couronne de lauriers"},
-        {"text": "Œil d'Horus", "correct": true}
-      ]
+        {
+          "text": "Marteau de Thor"
+        },
+        {
+          "text": "Croix ansée",
+          "correct": true
+        },
+        {
+          "text": "Trident"
+        },
+        {
+          "text": "Pyramide",
+          "correct": true
+        },
+        {
+          "text": "Couronne de lauriers"
+        },
+        {
+          "text": "Œil d'Horus",
+          "correct": true
+        }
+      ],
+      "explication": "La croix ansée, la pyramide et l'œil d'Horus sont égyptiens. Le marteau de Thor est nordique, le trident grec et les lauriers romains."
     },
     {
       "id": "my63",
       "text": "Quel est le nom romain d'Hadès, dieu des Enfers ?",
       "seconds": 15,
       "choices": [
-        {"text": "Pluton", "correct": true},
-        {"text": "Neptune"},
-        {"text": "Saturne"},
-        {"text": "Vulcain"}
-      ]
+        {
+          "text": "Pluton",
+          "correct": true
+        },
+        {
+          "text": "Neptune"
+        },
+        {
+          "text": "Saturne"
+        },
+        {
+          "text": "Vulcain"
+        }
+      ],
+      "explication": "Pluton est l'équivalent romain d'Hadès, maître des Enfers et des richesses du sous-sol. Il a donné son nom à la planète naine."
     },
     {
       "id": "my64",
       "text": "Lequel de ces dieux est égyptien ?",
       "seconds": 20,
       "choices": [
-        {"text": "Odin"},
-        {"text": "Mars"},
-        {"text": "Thor"},
-        {"text": "Horus", "correct": true},
-        {"text": "Zeus"},
-        {"text": "Poséidon"}
-      ]
+        {
+          "text": "Odin"
+        },
+        {
+          "text": "Mars"
+        },
+        {
+          "text": "Thor"
+        },
+        {
+          "text": "Horus",
+          "correct": true
+        },
+        {
+          "text": "Zeus"
+        },
+        {
+          "text": "Poséidon"
+        }
+      ],
+      "explication": "Horus, dieu-faucon, est égyptien. Odin et Thor sont nordiques, Mars romain, Zeus et Poséidon grecs."
     },
     {
       "id": "my65",
       "text": "Quel dieu de la médecine a pour emblème un bâton autour duquel s'enroule un seul serpent ?",
       "seconds": 20,
       "choices": [
-        {"text": "Hadès"},
-        {"text": "Asclépios", "correct": true},
-        {"text": "Arès"},
-        {"text": "Dionysos"}
-      ]
+        {
+          "text": "Hadès"
+        },
+        {
+          "text": "Asclépios",
+          "correct": true
+        },
+        {
+          "text": "Arès"
+        },
+        {
+          "text": "Dionysos"
+        }
+      ],
+      "explication": "Asclépios, dieu grec de la médecine, a pour emblème un bâton à un seul serpent, symbole encore utilisé en médecine."
     },
     {
       "id": "my66",
       "text": "Quelle planète porte le nom du dieu romain de la guerre ?",
       "seconds": 20,
       "choices": [
-        {"text": "Jupiter"},
-        {"text": "Mars", "correct": true},
-        {"text": "Vénus"},
-        {"text": "Mercure"},
-        {"text": "Neptune"},
-        {"text": "Saturne"}
-      ]
+        {
+          "text": "Jupiter"
+        },
+        {
+          "text": "Mars",
+          "correct": true
+        },
+        {
+          "text": "Vénus"
+        },
+        {
+          "text": "Mercure"
+        },
+        {
+          "text": "Neptune"
+        },
+        {
+          "text": "Saturne"
+        }
+      ],
+      "explication": "La planète rouge porte le nom de Mars, dieu romain de la guerre. Sa couleur évoquait le sang aux anciens."
     },
     {
       "id": "my67",
       "text": "Lesquels de ces mois portent le nom d'un dieu romain ?",
       "seconds": 25,
       "choices": [
-        {"text": "Septembre"},
-        {"text": "Octobre"},
-        {"text": "Janvier", "correct": true},
-        {"text": "Mars", "correct": true}
-      ]
+        {
+          "text": "Septembre"
+        },
+        {
+          "text": "Octobre"
+        },
+        {
+          "text": "Janvier",
+          "correct": true
+        },
+        {
+          "text": "Mars",
+          "correct": true
+        }
+      ],
+      "explication": "Janvier vient de Janus, mars de Mars. Septembre et octobre viennent des mots latins pour sept et huit."
     },
     {
       "id": "my68",
       "text": "Du nom de quel dieu vient le mot « panique » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Hermès"},
-        {"text": "Apollon"},
-        {"text": "Pan", "correct": true},
-        {"text": "Dionysos"}
-      ]
+        {
+          "text": "Hermès"
+        },
+        {
+          "text": "Apollon"
+        },
+        {
+          "text": "Pan",
+          "correct": true
+        },
+        {
+          "text": "Dionysos"
+        }
+      ],
+      "explication": "Pan, dieu grec à pieds de bouc, surgissait dans les bois et effrayait les voyageurs : de là vient « la terreur panique »."
     },
     {
       "id": "my69",
       "text": "Quel dieu égyptien du soleil est coiffé d'un disque solaire ?",
       "seconds": 20,
       "choices": [
-        {"text": "Anubis"},
-        {"text": "Thot"},
-        {"text": "Seth"},
-        {"text": "Rê", "correct": true}
-      ]
+        {
+          "text": "Anubis"
+        },
+        {
+          "text": "Thot"
+        },
+        {
+          "text": "Seth"
+        },
+        {
+          "text": "Rê",
+          "correct": true
+        }
+      ],
+      "explication": "Rê est le dieu-soleil. Il traverse le ciel sur sa barque le jour, puis les Enfers la nuit, coiffé d'un disque solaire."
     },
     {
       "id": "my70",
       "text": "Quel dieu romain à deux visages a donné son nom à janvier ?",
       "seconds": 15,
       "choices": [
-        {"text": "Janus", "correct": true},
-        {"text": "Saturne"},
-        {"text": "Mars"},
-        {"text": "Jupiter"}
-      ]
+        {
+          "text": "Janus",
+          "correct": true
+        },
+        {
+          "text": "Saturne"
+        },
+        {
+          "text": "Mars"
+        },
+        {
+          "text": "Jupiter"
+        }
+      ],
+      "explication": "Janus, dieu des portes et des commencements, a deux visages tournés vers le passé et l'avenir. Janvier porte son nom."
     },
     {
       "id": "my71",
       "text": "Quel dieu grec est associé au vin et à la fête ?",
       "seconds": 15,
       "choices": [
-        {"text": "Arès"},
-        {"text": "Dionysos", "correct": true},
-        {"text": "Apollon"},
-        {"text": "Hermès"}
-      ]
+        {
+          "text": "Arès"
+        },
+        {
+          "text": "Dionysos",
+          "correct": true
+        },
+        {
+          "text": "Apollon"
+        },
+        {
+          "text": "Hermès"
+        }
+      ],
+      "explication": "Dionysos, fils de Zeus et de Sémélé, est le dieu du vin, du théâtre et de l'ivresse. Les Romains l'appellent Bacchus."
     },
     {
       "id": "my72",
       "text": "Lesquels sont des fils de Zeus ?",
       "seconds": 25,
       "choices": [
-        {"text": "Poséidon"},
-        {"text": "Hadès"},
-        {"text": "Hermès", "correct": true},
-        {"text": "Cronos"},
-        {"text": "Apollon", "correct": true},
-        {"text": "Arès", "correct": true}
-      ]
+        {
+          "text": "Poséidon"
+        },
+        {
+          "text": "Hadès"
+        },
+        {
+          "text": "Hermès",
+          "correct": true
+        },
+        {
+          "text": "Cronos"
+        },
+        {
+          "text": "Apollon",
+          "correct": true
+        },
+        {
+          "text": "Arès",
+          "correct": true
+        }
+      ],
+      "explication": "Hermès, Apollon et Arès sont des fils de Zeus. Poséidon et Hadès sont ses frères, Cronos son père."
     },
     {
       "id": "my73",
       "text": "Que signifie « être dans les bras de Morphée » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Être amoureux"},
-        {"text": "Avoir peur"},
-        {"text": "Être en colère"},
-        {"text": "Dormir", "correct": true}
-      ]
+        {
+          "text": "Être amoureux"
+        },
+        {
+          "text": "Avoir peur"
+        },
+        {
+          "text": "Être en colère"
+        },
+        {
+          "text": "Dormir",
+          "correct": true
+        }
+      ],
+      "explication": "Morphée, dieu des rêves, a donné son nom à la morphine. Être dans ses bras, c'est dormir profondément."
     },
     {
       "id": "my74",
       "text": "Quelle déesse a lancé la pomme « à la plus belle » lors d'un banquet ?",
       "seconds": 20,
       "choices": [
-        {"text": "Héra"},
-        {"text": "Athéna"},
-        {"text": "Éris", "correct": true},
-        {"text": "Déméter"}
-      ]
+        {
+          "text": "Héra"
+        },
+        {
+          "text": "Athéna"
+        },
+        {
+          "text": "Éris",
+          "correct": true
+        },
+        {
+          "text": "Déméter"
+        }
+      ],
+      "explication": "Éris, déesse de la discorde, jette une pomme d'or « à la plus belle ». Le choix de Pâris provoquera la guerre de Troie."
     },
     {
       "id": "my75",
       "text": "Combien de travaux Héraclès a-t-il accomplis ?",
       "seconds": 20,
       "choices": [
-        {"text": "5"},
-        {"text": "10"},
-        {"text": "7"},
-        {"text": "9"},
-        {"text": "3"},
-        {"text": "12", "correct": true}
-      ]
+        {
+          "text": "5"
+        },
+        {
+          "text": "10"
+        },
+        {
+          "text": "7"
+        },
+        {
+          "text": "9"
+        },
+        {
+          "text": "3"
+        },
+        {
+          "text": "12",
+          "correct": true
+        }
+      ],
+      "explication": "Pour expier un crime, Héraclès réalise douze travaux imposés par Eurysthée, roi de Mycènes."
     },
     {
       "id": "my76",
       "text": "Cerbère est un chien à trois têtes qui garde les Enfers.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Cerbère, chien à trois têtes (parfois plus), garde la porte des Enfers : il laisse entrer les morts mais empêche de sortir."
     },
     {
       "id": "my77",
       "text": "Vénus est le nom romain d'Aphrodite.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Vénus est la déesse romaine de l'amour, assimilée à l'Aphrodite grecque. Elle est la mère d'Énée."
     },
     {
       "id": "my78",
       "text": "Ulysse est le roi de Sparte.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Ulysse est roi d'Ithaque, une île de la mer Ionienne. Le roi de Sparte est Ménélas, époux d'Hélène."
     },
     {
       "id": "my79",
       "text": "Dans la mythologie nordique, Thor est le fils d'Odin.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Thor est le fils d'Odin et de la géante Jörd. Il protège les dieux et les hommes contre les géants."
     },
     {
       "id": "my80",
       "text": "Quel est le nom romain d'Héra ?",
       "seconds": 15,
       "choices": [
-        {"text": "Minerve"},
-        {"text": "Junon", "correct": true},
-        {"text": "Vénus"},
-        {"text": "Cérès"}
-      ]
+        {
+          "text": "Minerve"
+        },
+        {
+          "text": "Junon",
+          "correct": true
+        },
+        {
+          "text": "Vénus"
+        },
+        {
+          "text": "Cérès"
+        }
+      ],
+      "explication": "Junon, reine des dieux romains et protectrice du mariage, correspond à Héra. Minerve est Athéna, Cérès Déméter."
     },
     {
       "id": "my81",
       "text": "Quel est le nom romain d'Hermès ?",
       "seconds": 15,
       "choices": [
-        {"text": "Mercure", "correct": true},
-        {"text": "Mars"},
-        {"text": "Apollon"},
-        {"text": "Vulcain"}
-      ]
+        {
+          "text": "Mercure",
+          "correct": true
+        },
+        {
+          "text": "Mars"
+        },
+        {
+          "text": "Apollon"
+        },
+        {
+          "text": "Vulcain"
+        }
+      ],
+      "explication": "Mercure, dieu romain du commerce et messager, correspond à Hermès. Il a donné son nom à une planète et au mercredi."
     },
     {
       "id": "my82",
       "text": "Quel est le nom romain du Titan Cronos ?",
       "seconds": 15,
       "choices": [
-        {"text": "Jupiter"},
-        {"text": "Neptune"},
-        {"text": "Pluton"},
-        {"text": "Saturne", "correct": true}
-      ]
+        {
+          "text": "Jupiter"
+        },
+        {
+          "text": "Neptune"
+        },
+        {
+          "text": "Pluton"
+        },
+        {
+          "text": "Saturne",
+          "correct": true
+        }
+      ],
+      "explication": "Saturne, père de Jupiter, est l'équivalent romain de Cronos. Les Romains célébraient en son honneur les Saturnales."
     },
     {
       "id": "my83",
       "text": "Quelle déesse grecque préside aux moissons ?",
       "seconds": 15,
       "choices": [
-        {"text": "Hestia"},
-        {"text": "Héra"},
-        {"text": "Déméter", "correct": true},
-        {"text": "Artémis"}
-      ]
+        {
+          "text": "Hestia"
+        },
+        {
+          "text": "Héra"
+        },
+        {
+          "text": "Déméter",
+          "correct": true
+        },
+        {
+          "text": "Artémis"
+        }
+      ],
+      "explication": "Déméter, déesse des moissons, fait pousser le blé. Son deuil après l'enlèvement de sa fille explique les saisons."
     },
     {
       "id": "my84",
       "text": "Quel dieu grec est le dieu du feu et de la forge ?",
       "seconds": 15,
       "choices": [
-        {"text": "Arès"},
-        {"text": "Héphaïstos", "correct": true},
-        {"text": "Apollon"},
-        {"text": "Dionysos"}
-      ]
+        {
+          "text": "Arès"
+        },
+        {
+          "text": "Héphaïstos",
+          "correct": true
+        },
+        {
+          "text": "Apollon"
+        },
+        {
+          "text": "Dionysos"
+        }
+      ],
+      "explication": "Héphaïstos, forgeron boiteux de l'Olympe, fabrique les armes et les bijoux des dieux. Les Romains l'appellent Vulcain."
     },
     {
       "id": "my85",
       "text": "Quel dieu grec est le dieu de la guerre ?",
       "seconds": 15,
       "choices": [
-        {"text": "Arès", "correct": true},
-        {"text": "Hermès"},
-        {"text": "Poséidon"},
-        {"text": "Héphaïstos"}
-      ]
+        {
+          "text": "Arès",
+          "correct": true
+        },
+        {
+          "text": "Hermès"
+        },
+        {
+          "text": "Poséidon"
+        },
+        {
+          "text": "Héphaïstos"
+        }
+      ],
+      "explication": "Arès, fils de Zeus et d'Héra, est le dieu de la guerre brutale. Les Romains l'identifient à Mars."
     },
     {
       "id": "my86",
       "text": "Quelle déesse, fille de Déméter, est enlevée par Hadès ?",
       "seconds": 15,
       "choices": [
-        {"text": "Hestia"},
-        {"text": "Ariane"},
-        {"text": "Pandore"},
-        {"text": "Perséphone", "correct": true}
-      ]
+        {
+          "text": "Hestia"
+        },
+        {
+          "text": "Ariane"
+        },
+        {
+          "text": "Pandore"
+        },
+        {
+          "text": "Perséphone",
+          "correct": true
+        }
+      ],
+      "explication": "Hadès enlève Perséphone et l'emmène aux Enfers. Elle y passe une partie de l'année, ce qui explique l'hiver."
     },
     {
       "id": "my87",
       "text": "Quelle déesse grecque protège le foyer ?",
       "seconds": 15,
       "choices": [
-        {"text": "Héra"},
-        {"text": "Athéna"},
-        {"text": "Hestia", "correct": true},
-        {"text": "Aphrodite"}
-      ]
+        {
+          "text": "Héra"
+        },
+        {
+          "text": "Athéna"
+        },
+        {
+          "text": "Hestia",
+          "correct": true
+        },
+        {
+          "text": "Aphrodite"
+        }
+      ],
+      "explication": "Hestia, déesse du foyer, garde la flamme sacrée de la maison et de la cité. Les Romains la nomment Vesta."
     },
     {
       "id": "my88",
       "text": "Qui est le père de Zeus ?",
       "seconds": 15,
       "choices": [
-        {"text": "Hadès"},
-        {"text": "Cronos", "correct": true},
-        {"text": "Uranus"},
-        {"text": "Atlas"}
-      ]
+        {
+          "text": "Hadès"
+        },
+        {
+          "text": "Cronos",
+          "correct": true
+        },
+        {
+          "text": "Uranus"
+        },
+        {
+          "text": "Atlas"
+        }
+      ],
+      "explication": "Cronos, Titan, avale ses enfants par peur d'être détrôné. Zeus lui échappe et finit par le renverser."
     },
     {
       "id": "my89",
       "text": "Quel héros grec est le fils de Zeus et d'Alcmène ?",
       "seconds": 15,
       "choices": [
-        {"text": "Héraclès", "correct": true},
-        {"text": "Persée"},
-        {"text": "Thésée"},
-        {"text": "Achille"}
-      ]
+        {
+          "text": "Héraclès",
+          "correct": true
+        },
+        {
+          "text": "Persée"
+        },
+        {
+          "text": "Thésée"
+        },
+        {
+          "text": "Achille"
+        }
+      ],
+      "explication": "Héraclès (Hercule) naît de l'union de Zeus et d'Alcmène, une mortelle. La jalousie d'Héra le poursuit toute sa vie."
     },
     {
       "id": "my90",
       "text": "Comment s'appelle le cheval ailé de la mythologie grecque ?",
       "seconds": 15,
       "choices": [
-        {"text": "Sleipnir"},
-        {"text": "Bucéphale"},
-        {"text": "Arion"},
-        {"text": "Pégase", "correct": true}
-      ]
+        {
+          "text": "Sleipnir"
+        },
+        {
+          "text": "Bucéphale"
+        },
+        {
+          "text": "Arion"
+        },
+        {
+          "text": "Pégase",
+          "correct": true
+        }
+      ],
+      "explication": "Pégase, cheval ailé né du sang de Méduse, est monté par Bellérophon pour vaincre la Chimère."
     },
     {
       "id": "my91",
       "text": "Quelle créature à moitié oiseau attire les marins par son chant dans l'Odyssée ?",
       "seconds": 15,
       "choices": [
-        {"text": "La harpie"},
-        {"text": "La gorgone"},
-        {"text": "La sirène", "correct": true},
-        {"text": "La nymphe"}
-      ]
+        {
+          "text": "La harpie"
+        },
+        {
+          "text": "La gorgone"
+        },
+        {
+          "text": "La sirène",
+          "correct": true
+        },
+        {
+          "text": "La nymphe"
+        }
+      ],
+      "explication": "Dans l'Odyssée, les sirènes sont des femmes-oiseaux dont le chant attire les marins sur les récifs. Ulysse s'attache au mât pour l'entendre."
     },
     {
       "id": "my92",
       "text": "Comment s'appelle le palais des guerriers morts au combat chez les Vikings ?",
       "seconds": 15,
       "choices": [
-        {"text": "Asgard"},
-        {"text": "Le Valhalla", "correct": true},
-        {"text": "Midgard"},
-        {"text": "Helheim"}
-      ]
+        {
+          "text": "Asgard"
+        },
+        {
+          "text": "Le Valhalla",
+          "correct": true
+        },
+        {
+          "text": "Midgard"
+        },
+        {
+          "text": "Helheim"
+        }
+      ],
+      "explication": "Le Valhalla, la « halle des morts », est le palais d'Odin où les guerriers vaillants festoient en attendant le Ragnarök."
     },
     {
       "id": "my93",
       "text": "Quel dieu égyptien a une tête de crocodile ?",
       "seconds": 15,
       "choices": [
-        {"text": "Sobek", "correct": true},
-        {"text": "Anubis"},
-        {"text": "Horus"},
-        {"text": "Thot"}
-      ]
+        {
+          "text": "Sobek",
+          "correct": true
+        },
+        {
+          "text": "Anubis"
+        },
+        {
+          "text": "Horus"
+        },
+        {
+          "text": "Thot"
+        }
+      ],
+      "explication": "Sobek, dieu-crocodile, est lié au Nil, à la fertilité et à la puissance du pharaon. Il était vénéré au Fayoum."
     },
     {
       "id": "my94",
       "text": "Quelle créature a un buste d'homme et un corps de cheval ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le satyre"},
-        {"text": "Le faune"},
-        {"text": "Le minotaure"},
-        {"text": "Le centaure", "correct": true}
-      ]
+        {
+          "text": "Le satyre"
+        },
+        {
+          "text": "Le faune"
+        },
+        {
+          "text": "Le minotaure"
+        },
+        {
+          "text": "Le centaure",
+          "correct": true
+        }
+      ],
+      "explication": "Le centaure est mi-homme mi-cheval. Le satyre et le faune sont mi-hommes mi-boucs, le minotaure mi-taureau."
     },
     {
       "id": "my95",
       "text": "Quel dieu aztèque est représenté en serpent à plumes ?",
       "seconds": 15,
       "choices": [
-        {"text": "Huitzilopochtli"},
-        {"text": "Tlaloc"},
-        {"text": "Quetzalcoatl", "correct": true},
-        {"text": "Mictlantecuhtli"}
-      ]
+        {
+          "text": "Huitzilopochtli"
+        },
+        {
+          "text": "Tlaloc"
+        },
+        {
+          "text": "Quetzalcoatl",
+          "correct": true
+        },
+        {
+          "text": "Mictlantecuhtli"
+        }
+      ],
+      "explication": "Quetzalcóatl, « serpent à plumes », est un dieu majeur des Aztèques et d'autres peuples mésoaméricains, lié au vent et à la connaissance."
     },
     {
       "id": "my96",
       "text": "Lesquelles sont des déesses grecques ?",
       "seconds": 25,
       "choices": [
-        {"text": "Vénus"},
-        {"text": "Athéna", "correct": true},
-        {"text": "Minerve"},
-        {"text": "Héra", "correct": true},
-        {"text": "Junon"},
-        {"text": "Déméter", "correct": true}
-      ]
+        {
+          "text": "Vénus"
+        },
+        {
+          "text": "Athéna",
+          "correct": true
+        },
+        {
+          "text": "Minerve"
+        },
+        {
+          "text": "Héra",
+          "correct": true
+        },
+        {
+          "text": "Junon"
+        },
+        {
+          "text": "Déméter",
+          "correct": true
+        }
+      ],
+      "explication": "Athéna, Héra et Déméter sont grecques. Vénus, Minerve et Junon sont leurs équivalents romains."
     },
     {
       "id": "my97",
       "text": "Lesquels sont des héros grecs ?",
       "seconds": 25,
       "choices": [
-        {"text": "Mars"},
-        {"text": "Anubis"},
-        {"text": "Persée", "correct": true},
-        {"text": "Odin"},
-        {"text": "Bellérophon", "correct": true},
-        {"text": "Thésée", "correct": true}
-      ]
+        {
+          "text": "Mars"
+        },
+        {
+          "text": "Anubis"
+        },
+        {
+          "text": "Persée",
+          "correct": true
+        },
+        {
+          "text": "Odin"
+        },
+        {
+          "text": "Bellérophon",
+          "correct": true
+        },
+        {
+          "text": "Thésée",
+          "correct": true
+        }
+      ],
+      "explication": "Persée, Bellérophon et Thésée sont des héros grecs. Mars est romain, Anubis égyptien et Odin nordique."
     },
     {
       "id": "my98",
       "text": "Lesquelles sont des créatures de la mythologie grecque ?",
       "seconds": 25,
       "choices": [
-        {"text": "Les Harpies", "correct": true},
-        {"text": "Fenrir"},
-        {"text": "Sleipnir"},
-        {"text": "Pégase", "correct": true},
-        {"text": "Jörmungand"},
-        {"text": "Le Cyclope", "correct": true}
-      ]
+        {
+          "text": "Les Harpies",
+          "correct": true
+        },
+        {
+          "text": "Fenrir"
+        },
+        {
+          "text": "Sleipnir"
+        },
+        {
+          "text": "Pégase",
+          "correct": true
+        },
+        {
+          "text": "Jörmungand"
+        },
+        {
+          "text": "Le Cyclope",
+          "correct": true
+        }
+      ],
+      "explication": "Les Harpies, Pégase et le Cyclope sont grecs. Fenrir, Sleipnir et Jörmungand viennent de la mythologie nordique."
     },
     {
       "id": "my99",
       "text": "Lesquels sont des dieux hindous ?",
       "seconds": 25,
       "choices": [
-        {"text": "Zeus"},
-        {"text": "Thor"},
-        {"text": "Osiris"},
-        {"text": "Shiva", "correct": true},
-        {"text": "Brahma", "correct": true},
-        {"text": "Vishnou", "correct": true}
-      ]
+        {
+          "text": "Zeus"
+        },
+        {
+          "text": "Thor"
+        },
+        {
+          "text": "Osiris"
+        },
+        {
+          "text": "Shiva",
+          "correct": true
+        },
+        {
+          "text": "Brahma",
+          "correct": true
+        },
+        {
+          "text": "Vishnou",
+          "correct": true
+        }
+      ],
+      "explication": "Shiva, Brahma et Vishnou forment la trimūrti hindoue : créateur, protecteur et destructeur. Zeus, Thor et Osiris sont d'autres panthéons."
     },
     {
       "id": "my100",
       "text": "Lesquels sont des jours dont le nom vient d'un dieu romain ?",
       "seconds": 25,
       "choices": [
-        {"text": "Lundi"},
-        {"text": "Jeudi", "correct": true},
-        {"text": "Mercredi", "correct": true},
-        {"text": "Mardi", "correct": true},
-        {"text": "Samedi"},
-        {"text": "Dimanche"}
-      ]
+        {
+          "text": "Vendredi",
+          "correct": true
+        },
+        {
+          "text": "Jeudi",
+          "correct": true
+        },
+        {
+          "text": "Mercredi",
+          "correct": true
+        },
+        {
+          "text": "Mardi",
+          "correct": true
+        },
+        {
+          "text": "Samedi"
+        },
+        {
+          "text": "Dimanche"
+        }
+      ],
+      "explication": "Mardi (Mars), mercredi (Mercure), jeudi (Jupiter) et vendredi (Vénus) viennent de dieux romains. Samedi et dimanche ont d'autres origines."
+    },
+    {
+      "id": "my101",
+      "text": "Quelle reine crétoise est la mère du Minotaure ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Pasiphaé",
+          "correct": true
+        },
+        {
+          "text": "Phèdre"
+        },
+        {
+          "text": "Ariane"
+        },
+        {
+          "text": "Hélène"
+        }
+      ],
+      "explication": "Pasiphaé, épouse de Minos, s'éprend d'un taureau par la volonté de Poséidon. Le Minotaure naît de cette union."
+    },
+    {
+      "id": "my102",
+      "text": "Lesquels sont conservés dans des vases canopes ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "L'estomac",
+          "correct": true
+        },
+        {
+          "text": "Les intestins",
+          "correct": true
+        },
+        {
+          "text": "Le foie",
+          "correct": true
+        },
+        {
+          "text": "Le cœur"
+        },
+        {
+          "text": "Le cerveau"
+        },
+        {
+          "text": "Les poumons",
+          "correct": true
+        }
+      ],
+      "explication": "Les quatre vases canopes contenaient foie, poumons, estomac et intestins. Le cœur restait dans le corps et le cerveau était jeté."
+    },
+    {
+      "id": "my103",
+      "text": "Pégase est né du sang de Méduse.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Quand Persée décapite Méduse, le cheval ailé Pégase surgit de son cou, avec Chrysaor : leur père est Poséidon."
+    },
+    {
+      "id": "my104",
+      "text": "Quel héros mésopotamien cherche l'immortalité dans une célèbre épopée ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Gilgamesh",
+          "correct": true
+        },
+        {
+          "text": "Marduk"
+        },
+        {
+          "text": "Hammurabi"
+        },
+        {
+          "text": "Sargon"
+        }
+      ],
+      "explication": "Gilgamesh, roi d'Uruk, part chercher la vie éternelle après la mort d'Enkidu. L'épopée est l'un des plus anciens textes littéraires connus."
+    },
+    {
+      "id": "my105",
+      "text": "Lesquels sont liés à Odin ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Un sanglier d'or"
+        },
+        {
+          "text": "Deux loups",
+          "correct": true
+        },
+        {
+          "text": "Des chats"
+        },
+        {
+          "text": "Deux corbeaux",
+          "correct": true
+        },
+        {
+          "text": "Des boucs"
+        },
+        {
+          "text": "Un cheval à huit pattes",
+          "correct": true
+        }
+      ],
+      "explication": "Odin a les corbeaux Hugin et Munin, les loups Geri et Freki et le cheval Sleipnir. Les chats sont à Freyja, les boucs à Thor."
+    },
+    {
+      "id": "my106",
+      "text": "Lesquelles sont les trois déesses vierges de l'Olympe ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Athéna",
+          "correct": true
+        },
+        {
+          "text": "Héra"
+        },
+        {
+          "text": "Aphrodite"
+        },
+        {
+          "text": "Déméter"
+        },
+        {
+          "text": "Hestia",
+          "correct": true
+        },
+        {
+          "text": "Artémis",
+          "correct": true
+        }
+      ],
+      "explication": "Athéna, Artémis et Hestia ont fait vœu de rester vierges. Aphrodite, Héra et Déméter ont des époux ou des amants."
+    },
+    {
+      "id": "my107",
+      "text": "Loki est le père du loup Fenrir.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Loki a eu avec la géante Angrboda trois monstres : le loup Fenrir, le serpent Jörmungand et Hel, reine des morts."
+    },
+    {
+      "id": "my108",
+      "text": "Quelle divinité grecque personnifie la mort ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Hypnos"
+        },
+        {
+          "text": "Éris"
+        },
+        {
+          "text": "Charon"
+        },
+        {
+          "text": "Thanatos",
+          "correct": true
+        }
+      ],
+      "explication": "Thanatos, fils de Nyx (la Nuit), est le frère jumeau d'Hypnos, le Sommeil. Il vient chercher les mortels."
+    },
+    {
+      "id": "my109",
+      "text": "Qui est la mère de Zeus ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Rhéa",
+          "correct": true
+        },
+        {
+          "text": "Léto"
+        },
+        {
+          "text": "Gaïa"
+        },
+        {
+          "text": "Héra"
+        }
+      ],
+      "explication": "Rhéa, Titanide et épouse de Cronos, cache le petit Zeus en Crète pour qu'il échappe à son père, qui dévorait ses enfants."
+    },
+    {
+      "id": "my110",
+      "text": "Quelle nymphe est changée en laurier pour échapper à Apollon ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Daphné",
+          "correct": true
+        },
+        {
+          "text": "Écho"
+        },
+        {
+          "text": "Syrinx"
+        },
+        {
+          "text": "Callisto"
+        }
+      ],
+      "explication": "Daphné, poursuivie par Apollon, supplie son père le dieu-fleuve Pénée de la transformer en laurier. Apollon en fait son arbre."
+    },
+    {
+      "id": "my111",
+      "text": "Quel dieu nordique garde le pont Bifröst avec le cor Gjallarhorn ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Baldr"
+        },
+        {
+          "text": "Tyr"
+        },
+        {
+          "text": "Njörd"
+        },
+        {
+          "text": "Heimdall",
+          "correct": true
+        }
+      ],
+      "explication": "Heimdall, sentinelle des dieux, voit et entend très loin. Il soufflera dans le Gjallarhorn pour annoncer le début du Ragnarök."
+    },
+    {
+      "id": "my112",
+      "text": "Quel artisan a construit le labyrinthe du Minotaure ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Icare"
+        },
+        {
+          "text": "Dédale",
+          "correct": true
+        },
+        {
+          "text": "Héphaïstos"
+        },
+        {
+          "text": "Thésée"
+        }
+      ],
+      "explication": "Dédale, architecte du roi Minos, a conçu le labyrinthe de Cnossos. Enfermé ensuite dedans, il s'évade avec son fils Icare."
+    },
+    {
+      "id": "my113",
+      "text": "Quel cyclope Ulysse aveugle-t-il pour s'échapper de sa grotte ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Argès"
+        },
+        {
+          "text": "Brontès"
+        },
+        {
+          "text": "Stéropès"
+        },
+        {
+          "text": "Polyphème",
+          "correct": true
+        }
+      ],
+      "explication": "Ulysse se présente comme « Personne », enivre Polyphème et lui crève l'œil. Les autres cyclopes croient donc que personne ne l'attaque."
+    },
+    {
+      "id": "my114",
+      "text": "Quelle plante permet à Loki de faire tuer Baldr ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le gui",
+          "correct": true
+        },
+        {
+          "text": "Le lierre"
+        },
+        {
+          "text": "Le houx"
+        },
+        {
+          "text": "L'ortie"
+        }
+      ],
+      "explication": "Frigg avait fait jurer à toutes choses de ne pas blesser Baldr, sauf au gui. Loki en fait une flèche que le dieu aveugle Höd lance sur lui."
+    },
+    {
+      "id": "my115",
+      "text": "Lesquels se battent du côté troyen pendant la guerre de Troie ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Achille"
+        },
+        {
+          "text": "Ajax"
+        },
+        {
+          "text": "Énée",
+          "correct": true
+        },
+        {
+          "text": "Hector",
+          "correct": true
+        },
+        {
+          "text": "Pâris",
+          "correct": true
+        },
+        {
+          "text": "Ménélas"
+        }
+      ],
+      "explication": "Hector, Énée et Pâris défendent Troie. Achille, Ajax et Ménélas combattent dans le camp grec."
+    },
+    {
+      "id": "my116",
+      "text": "Lesquels ont une tête d'animal dans l'art égyptien ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Thot",
+          "correct": true
+        },
+        {
+          "text": "Osiris"
+        },
+        {
+          "text": "Ptah"
+        },
+        {
+          "text": "Anubis",
+          "correct": true
+        },
+        {
+          "text": "Isis"
+        },
+        {
+          "text": "Horus",
+          "correct": true
+        }
+      ],
+      "explication": "Anubis (chacal), Horus (faucon) et Thot (ibis) ont une tête d'animal. Osiris, Isis et Ptah sont figurés sous forme humaine."
+    },
+    {
+      "id": "my117",
+      "text": "Quelle princesse troyenne prédit l'avenir sans jamais être crue ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Andromaque"
+        },
+        {
+          "text": "Cassandre",
+          "correct": true
+        },
+        {
+          "text": "Hélène"
+        },
+        {
+          "text": "Hécube"
+        }
+      ],
+      "explication": "Apollon lui donne le don de prophétie, puis la condamne à n'être jamais crue après son refus. Elle annonce en vain la chute de Troie."
+    },
+    {
+      "id": "my118",
+      "text": "Quelle déesse japonaise du soleil se cache dans une grotte ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Amaterasu",
+          "correct": true
+        },
+        {
+          "text": "Uzume"
+        },
+        {
+          "text": "Inari"
+        },
+        {
+          "text": "Izanami"
+        }
+      ],
+      "explication": "Amaterasu, déesse shinto du soleil, s'enferme dans une grotte et plonge le monde dans le noir. Les autres dieux l'en font sortir par une fête."
+    },
+    {
+      "id": "my119",
+      "text": "Quelle déesse nordique de l'amour a un char tiré par des chats ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Frigg"
+        },
+        {
+          "text": "Sif"
+        },
+        {
+          "text": "Freyja",
+          "correct": true
+        },
+        {
+          "text": "Hel"
+        }
+      ],
+      "explication": "Freyja, déesse de l'amour, de la beauté et de la magie, voyage sur un char tiré par deux chats. Elle est la sœur de Freyr."
+    },
+    {
+      "id": "my120",
+      "text": "Lesquelles sont des Gorgones ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Scylla"
+        },
+        {
+          "text": "Euryale",
+          "correct": true
+        },
+        {
+          "text": "Méduse",
+          "correct": true
+        },
+        {
+          "text": "Sthéno",
+          "correct": true
+        },
+        {
+          "text": "Daphné"
+        },
+        {
+          "text": "Écho"
+        }
+      ],
+      "explication": "Les trois Gorgones sont Sthéno, Euryale et Méduse, la seule mortelle. Écho et Daphné sont des nymphes, Scylla un monstre marin."
+    },
+    {
+      "id": "my121",
+      "text": "Quelle nymphe répète seulement les dernières paroles des autres ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Écho",
+          "correct": true
+        },
+        {
+          "text": "Daphné"
+        },
+        {
+          "text": "Syrinx"
+        },
+        {
+          "text": "Callisto"
+        }
+      ],
+      "explication": "Héra punit Écho pour ses bavardages : elle ne peut plus que répéter. Elle dépérit d'amour pour Narcisse, qui la repousse."
+    },
+    {
+      "id": "my122",
+      "text": "Qui tue son frère Osiris par jalousie ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Seth",
+          "correct": true
+        },
+        {
+          "text": "Horus"
+        },
+        {
+          "text": "Thot"
+        },
+        {
+          "text": "Anubis"
+        }
+      ],
+      "explication": "Seth, dieu du désordre, piège Osiris puis démembre son corps. Isis rassemble les morceaux, et leur fils Horus vengera son père."
+    },
+    {
+      "id": "my123",
+      "text": "Comment s'appellent les deux corbeaux d'Odin ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Ratatosk et Nidhogg"
+        },
+        {
+          "text": "Hati et Sköll"
+        },
+        {
+          "text": "Hugin et Munin",
+          "correct": true
+        },
+        {
+          "text": "Geri et Freki"
+        }
+      ],
+      "explication": "Hugin (la Pensée) et Munin (la Mémoire) survolent le monde et rapportent à Odin tout ce qu'ils voient. Geri et Freki sont ses loups."
+    },
+    {
+      "id": "my124",
+      "text": "Quel héros troyen, ancêtre des Romains, fuit Troie en flammes ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Priam"
+        },
+        {
+          "text": "Pâris"
+        },
+        {
+          "text": "Énée",
+          "correct": true
+        },
+        {
+          "text": "Hector"
+        }
+      ],
+      "explication": "Énée, fils d'Anchise et de Vénus, porte son père sur son dos et fonde une nouvelle cité en Italie, selon l'Énéide de Virgile."
+    },
+    {
+      "id": "my125",
+      "text": "Lesquels sont des frères et sœurs de Zeus ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Héra",
+          "correct": true
+        },
+        {
+          "text": "Apollon"
+        },
+        {
+          "text": "Arès"
+        },
+        {
+          "text": "Poséidon",
+          "correct": true
+        },
+        {
+          "text": "Hadès",
+          "correct": true
+        },
+        {
+          "text": "Hermès"
+        }
+      ],
+      "explication": "Poséidon, Hadès et Héra sont des enfants de Cronos et Rhéa, comme Zeus. Apollon, Arès et Hermès sont ses fils."
+    },
+    {
+      "id": "my126",
+      "text": "Lesquels sont des attributs d'un pharaon ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Casque ailé"
+        },
+        {
+          "text": "Double couronne",
+          "correct": true
+        },
+        {
+          "text": "Couronne de lauriers"
+        },
+        {
+          "text": "Houlette et fléau",
+          "correct": true
+        },
+        {
+          "text": "Trident"
+        },
+        {
+          "text": "Cobra uræus",
+          "correct": true
+        }
+      ],
+      "explication": "La houlette et le fléau, la double couronne et le cobra sur le front sont des insignes royaux égyptiens. Les autres sont grecs ou romains."
+    },
+    {
+      "id": "my127",
+      "text": "Lesquels sont des dieux de la guerre ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Mars",
+          "correct": true
+        },
+        {
+          "text": "Hermès"
+        },
+        {
+          "text": "Arès",
+          "correct": true
+        },
+        {
+          "text": "Dionysos"
+        },
+        {
+          "text": "Tyr",
+          "correct": true
+        },
+        {
+          "text": "Apollon"
+        }
+      ],
+      "explication": "Arès est grec, Mars son équivalent romain, Tyr nordique. Hermès, Apollon et Dionysos président à d'autres domaines."
+    },
+    {
+      "id": "my128",
+      "text": "Lesquels sont des fils d'Odin ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Thor",
+          "correct": true
+        },
+        {
+          "text": "Vidar",
+          "correct": true
+        },
+        {
+          "text": "Baldr",
+          "correct": true
+        },
+        {
+          "text": "Hel"
+        },
+        {
+          "text": "Jörmungand"
+        },
+        {
+          "text": "Fenrir"
+        }
+      ],
+      "explication": "Thor, Baldr et Vidar sont des fils d'Odin. Fenrir, Jörmungand et Hel sont les enfants de Loki."
+    },
+    {
+      "id": "my129",
+      "text": "Quel mets, avec le nectar, nourrit les dieux grecs et leur donne l'immortalité ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le lotus"
+        },
+        {
+          "text": "La mandragore"
+        },
+        {
+          "text": "L'ambroisie",
+          "correct": true
+        },
+        {
+          "text": "L'hydromel"
+        }
+      ],
+      "explication": "L'ambroisie, souvent associée au nectar, est la nourriture des dieux de l'Olympe : elle préserve leur immortalité et leur jeunesse."
+    },
+    {
+      "id": "my130",
+      "text": "Quel roi doit pousser éternellement un rocher en haut d'une colline aux Enfers ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Tantale"
+        },
+        {
+          "text": "Ixion"
+        },
+        {
+          "text": "Sisyphe",
+          "correct": true
+        },
+        {
+          "text": "Midas"
+        }
+      ],
+      "explication": "Sisyphe, roi de Corinthe, a trompé les dieux. Son rocher redescend toujours avant d'atteindre le sommet : d'où l'expression « un travail de Sisyphe »."
+    },
+    {
+      "id": "my131",
+      "text": "Quel dieu-singe aide Rama dans le Ramayana ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Krishna"
+        },
+        {
+          "text": "Ganesh"
+        },
+        {
+          "text": "Indra"
+        },
+        {
+          "text": "Hanuman",
+          "correct": true
+        }
+      ],
+      "explication": "Hanuman, fidèle serviteur de Rama, bondit jusqu'à Lanka pour retrouver Sita. Il est un modèle de dévotion."
+    },
+    {
+      "id": "my132",
+      "text": "Quel insecte symbolise le soleil levant et la renaissance en Égypte ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "L'abeille"
+        },
+        {
+          "text": "Le criquet"
+        },
+        {
+          "text": "Le scarabée",
+          "correct": true
+        },
+        {
+          "text": "La sauterelle"
+        }
+      ],
+      "explication": "Le dieu Khépri, à tête de scarabée, pousse le soleil dans le ciel comme le scarabée roule sa boule de bouse. L'animal évoque la renaissance."
+    },
+    {
+      "id": "my133",
+      "text": "Lesquels sont des êtres ailés ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Éros",
+          "correct": true
+        },
+        {
+          "text": "Les Harpies",
+          "correct": true
+        },
+        {
+          "text": "Le Minotaure"
+        },
+        {
+          "text": "Le Cyclope"
+        },
+        {
+          "text": "Pégase",
+          "correct": true
+        },
+        {
+          "text": "Cerbère"
+        }
+      ],
+      "explication": "Pégase est un cheval ailé, Éros un jeune dieu à ailes, les Harpies des femmes-oiseaux. Les trois autres n'ont pas d'ailes."
+    },
+    {
+      "id": "my134",
+      "text": "Les Égyptiens retiraient le cerveau des momies par le nez.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Les embaumeurs extrayaient le cerveau avec un crochet par les narines. Le cœur restait en place, car on pensait qu'il serait pesé au jugement."
+    },
+    {
+      "id": "my135",
+      "text": "Hercule est le nom grec d'Héraclès.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Héraclès est le nom grec du héros. Hercule en est la version romaine, comme Jupiter pour Zeus."
+    },
+    {
+      "id": "my136",
+      "text": "Quelle épouse attend fidèlement Ulysse pendant vingt ans ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Calypso"
+        },
+        {
+          "text": "Hélène"
+        },
+        {
+          "text": "Circé"
+        },
+        {
+          "text": "Pénélope",
+          "correct": true
+        }
+      ],
+      "explication": "Pénélope repousse ses prétendants en défaisant chaque nuit le linceul qu'elle tisse le jour, jusqu'au retour d'Ulysse."
+    },
+    {
+      "id": "my137",
+      "text": "Lesquelles sont des Moires, qui filent le destin ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Atropos",
+          "correct": true
+        },
+        {
+          "text": "Tisiphone"
+        },
+        {
+          "text": "Hestia"
+        },
+        {
+          "text": "Érato"
+        },
+        {
+          "text": "Lachésis",
+          "correct": true
+        },
+        {
+          "text": "Clotho",
+          "correct": true
+        }
+      ],
+      "explication": "Clotho file le fil de la vie, Lachésis le mesure, Atropos le coupe. Érato est une Muse, Tisiphone une Furie."
+    },
+    {
+      "id": "my138",
+      "text": "Quelle déesse nordique garde les pommes qui rendent les dieux éternellement jeunes ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Sif"
+        },
+        {
+          "text": "Idunn",
+          "correct": true
+        },
+        {
+          "text": "Frigg"
+        },
+        {
+          "text": "Freyja"
+        }
+      ],
+      "explication": "Idunn garde les pommes de jouvence qui préservent la jeunesse des Ases. Quand Loki la livre à un géant, les dieux commencent à vieillir."
+    },
+    {
+      "id": "my139",
+      "text": "Le Grand Sphinx de Gizeh a un corps de taureau.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Le Grand Sphinx a un corps de lion couché et une tête humaine. Il date d'environ 2500 av. J.-C., sous le règne de Khéphren."
+    },
+    {
+      "id": "my140",
+      "text": "Quel héros a capturé le chien Cerbère lors de son dernier travail ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Persée"
+        },
+        {
+          "text": "Orphée"
+        },
+        {
+          "text": "Thésée"
+        },
+        {
+          "text": "Héraclès",
+          "correct": true
+        }
+      ],
+      "explication": "Pour son douzième travail, Héraclès descend aux Enfers et ramène Cerbère à Eurysthée, avant de le renvoyer à la porte du royaume d'Hadès."
+    },
+    {
+      "id": "my141",
+      "text": "Quelle sorcière aide Jason à conquérir la Toison d'or ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Circé"
+        },
+        {
+          "text": "Pénélope"
+        },
+        {
+          "text": "Médée",
+          "correct": true
+        },
+        {
+          "text": "Hécate"
+        },
+        {
+          "text": "Calypso"
+        },
+        {
+          "text": "Ariane"
+        }
+      ],
+      "explication": "Médée, fille du roi de Colchide, endort le dragon gardien grâce à ses philtres. Elle suit ensuite Jason en Grèce."
+    },
+    {
+      "id": "my142",
+      "text": "Lesquels sont mi-humains, mi-animaux ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le titan"
+        },
+        {
+          "text": "Le satyre",
+          "correct": true
+        },
+        {
+          "text": "Le cyclope"
+        },
+        {
+          "text": "Le centaure",
+          "correct": true
+        }
+      ],
+      "explication": "Le centaure est mi-homme mi-cheval, le satyre mi-homme mi-bouc. Le cyclope et le titan sont des géants d'apparence humaine."
+    },
+    {
+      "id": "my143",
+      "text": "Comment s'appellent les guerrières qui conduisent les morts au Valhalla ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Les Furies"
+        },
+        {
+          "text": "Les Valkyries",
+          "correct": true
+        },
+        {
+          "text": "Les Nornes"
+        },
+        {
+          "text": "Les Muses"
+        }
+      ],
+      "explication": "Les Valkyries, servantes d'Odin, choisissent sur les champs de bataille les guerriers dignes du Valhalla. Les Nornes, elles, tissent le destin."
+    },
+    {
+      "id": "my144",
+      "text": "Quel dieu nordique perd une main dans la gueule du loup Fenrir ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Heimdall"
+        },
+        {
+          "text": "Thor"
+        },
+        {
+          "text": "Baldr"
+        },
+        {
+          "text": "Tyr",
+          "correct": true
+        }
+      ],
+      "explication": "Tyr met sa main dans la gueule de Fenrir en gage de bonne foi pendant qu'on l'enchaîne. Le loup, piégé, la lui arrache."
+    },
+    {
+      "id": "my145",
+      "text": "Quel mont est la demeure des principaux dieux grecs ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Le Sinaï"
+        },
+        {
+          "text": "L'Olympe",
+          "correct": true
+        },
+        {
+          "text": "L'Etna"
+        },
+        {
+          "text": "Le Parnasse"
+        }
+      ],
+      "explication": "Le mont Olympe, plus haut sommet de Grèce (2 917 m), est la demeure des douze grands dieux, dits olympiens."
+    },
+    {
+      "id": "my146",
+      "text": "Qui Orphée tente-t-il de ramener des Enfers ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Psyché"
+        },
+        {
+          "text": "Eurydice",
+          "correct": true
+        },
+        {
+          "text": "Ariane"
+        },
+        {
+          "text": "Pénélope"
+        }
+      ],
+      "explication": "Orphée charme Hadès par sa musique, mais perd Eurydice en se retournant avant la sortie, malgré l'interdit."
+    },
+    {
+      "id": "my147",
+      "text": "Qui donne à Thésée le fil pour sortir du labyrinthe ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Ariane",
+          "correct": true
+        },
+        {
+          "text": "Phèdre"
+        },
+        {
+          "text": "Médée"
+        },
+        {
+          "text": "Pasiphaé"
+        }
+      ],
+      "explication": "Ariane, fille de Minos, tombe amoureuse de Thésée et lui confie une pelote de fil pour retrouver son chemin après avoir tué le Minotaure."
+    },
+    {
+      "id": "my148",
+      "text": "Quelle déesse égyptienne à tête de lionne incarne la colère et la guerre ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Maât"
+        },
+        {
+          "text": "Sekhmet",
+          "correct": true
+        },
+        {
+          "text": "Nout"
+        },
+        {
+          "text": "Bastet"
+        }
+      ],
+      "explication": "Sekhmet, « la Puissante », est l'œil vengeur de Rê. Elle est aussi la déesse des médecins et de la guérison."
+    },
+    {
+      "id": "my149",
+      "text": "Lesquels font partie des neuf mondes nordiques ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Midgard",
+          "correct": true
+        },
+        {
+          "text": "Asgard",
+          "correct": true
+        },
+        {
+          "text": "L'Olympe"
+        },
+        {
+          "text": "Jötunheim",
+          "correct": true
+        },
+        {
+          "text": "Le Tartare"
+        },
+        {
+          "text": "Le Duat"
+        }
+      ],
+      "explication": "Asgard (dieux), Midgard (humains) et Jötunheim (géants) sont des mondes nordiques. L'Olympe est grec, le Duat égyptien."
+    },
+    {
+      "id": "my150",
+      "text": "Quel dieu hindou a une tête d'éléphant ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Shiva"
+        },
+        {
+          "text": "Vishnou"
+        },
+        {
+          "text": "Ganesh",
+          "correct": true
+        },
+        {
+          "text": "Hanuman"
+        }
+      ],
+      "explication": "Ganesh, fils de Shiva et de Parvati, est le dieu de la sagesse et celui qui lève les obstacles. On l'invoque au début de toute entreprise."
+    },
+    {
+      "id": "my151",
+      "text": "Qui est l'épouse d'Odin ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Sif"
+        },
+        {
+          "text": "Idunn"
+        },
+        {
+          "text": "Frigg",
+          "correct": true
+        },
+        {
+          "text": "Freyja"
+        }
+      ],
+      "explication": "Frigg, reine d'Asgard et déesse du mariage, est la mère de Baldr. Sif est l'épouse de Thor, Idunn gardienne des pommes de jeunesse."
+    },
+    {
+      "id": "my152",
+      "text": "Quelle prêtresse rend les oracles d'Apollon à Delphes ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La Sibylle"
+        },
+        {
+          "text": "La Pythie",
+          "correct": true
+        },
+        {
+          "text": "Pénélope"
+        },
+        {
+          "text": "Cassandre"
+        }
+      ],
+      "explication": "La Pythie, assise sur un trépied au-dessus d'une faille, transmettait les réponses d'Apollon, consultées dans toute la Grèce."
+    },
+    {
+      "id": "my153",
+      "text": "Quel serpent géant tente chaque nuit d'arrêter la barque de Rê ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Sekhmet"
+        },
+        {
+          "text": "Ammout"
+        },
+        {
+          "text": "Sobek"
+        },
+        {
+          "text": "Apophis",
+          "correct": true
+        }
+      ],
+      "explication": "Apophis incarne le chaos. Chaque nuit, les dieux protègent la barque solaire de Rê dans le monde souterrain pour que le soleil se lève."
+    },
+    {
+      "id": "my154",
+      "text": "Lesquels Ulysse rencontre-t-il dans l'Odyssée ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Polyphème",
+          "correct": true
+        },
+        {
+          "text": "Cerbère"
+        },
+        {
+          "text": "La Chimère"
+        },
+        {
+          "text": "Le Minotaure"
+        },
+        {
+          "text": "Scylla",
+          "correct": true
+        },
+        {
+          "text": "Les Sirènes",
+          "correct": true
+        }
+      ],
+      "explication": "Ulysse affronte Polyphème, Scylla et les Sirènes. Cerbère, la Chimère et le Minotaure relèvent d'autres légendes."
+    },
+    {
+      "id": "my155",
+      "text": "Quelle est la réponse à l'énigme du Sphinx de Thèbes ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le temps"
+        },
+        {
+          "text": "L'eau"
+        },
+        {
+          "text": "L'homme",
+          "correct": true
+        }
+      ],
+      "explication": "Le Sphinx demande quel être marche à quatre pattes, puis deux, puis trois : l'homme, bébé, adulte puis âgé avec sa canne. Œdipe répond juste."
+    },
+    {
+      "id": "my156",
+      "text": "Quelle tisserande Athéna a-t-elle changée en araignée ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Niobé"
+        },
+        {
+          "text": "Arachné",
+          "correct": true
+        },
+        {
+          "text": "Daphné"
+        },
+        {
+          "text": "Écho"
+        }
+      ],
+      "explication": "Arachné avait osé défier Athéna au tissage. Vexée, la déesse la transforme en araignée, d'où le nom arachnides."
+    },
+    {
+      "id": "my157",
+      "text": "Quels jumeaux, allaités par une louve, fondent Rome selon la légende ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Hector et Pâris"
+        },
+        {
+          "text": "Castor et Pollux"
+        },
+        {
+          "text": "Romulus et Rémus",
+          "correct": true
+        },
+        {
+          "text": "Apollon et Artémis"
+        }
+      ],
+      "explication": "Abandonnés sur le Tibre, Romulus et Rémus sont recueillis par une louve. Romulus fonde Rome en 753 av. J.-C. et tue Rémus."
+    },
+    {
+      "id": "my158",
+      "text": "Comment nomme-t-on la fin du monde dans la mythologie nordique ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Yggdrasil"
+        },
+        {
+          "text": "Midgard"
+        },
+        {
+          "text": "Valhalla"
+        },
+        {
+          "text": "Ragnarök",
+          "correct": true
+        }
+      ],
+      "explication": "Le Ragnarök est la bataille finale entre dieux et géants. Il se termine par la destruction du monde, puis une renaissance."
+    },
+    {
+      "id": "my159",
+      "text": "Quelle magicienne transforme les compagnons d'Ulysse en porcs ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Calypso"
+        },
+        {
+          "text": "Pénélope"
+        },
+        {
+          "text": "Médée"
+        },
+        {
+          "text": "Circé",
+          "correct": true
+        }
+      ],
+      "explication": "Circé, magicienne de l'île d'Éa, change en porcs les hommes d'Ulysse. Il les sauve grâce à l'herbe moly offerte par Hermès."
+    },
+    {
+      "id": "my160",
+      "text": "Quel sculpteur tombe amoureux de sa propre statue ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Dédale"
+        },
+        {
+          "text": "Pygmalion",
+          "correct": true
+        },
+        {
+          "text": "Midas"
+        },
+        {
+          "text": "Narcisse"
+        }
+      ],
+      "explication": "Pygmalion, roi de Chypre, voit sa statue d'ivoire prendre vie grâce à Aphrodite. On l'appelle ensuite Galatée."
     }
   ]
 }

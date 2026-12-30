@@ -2,13 +2,13 @@
 //
 // Fichier (lisible, évolutif) :
 //   { "id", "name", "emoji", "hue", "category",
-//     "questions": [ { "id", "text", "image"?, "seconds",
+//     "questions": [ { "id", "text", "image"?, "seconds", "explication"?,
 //                      "choices": [ { "text" | "image", "correct"?: true } ] } ] }
 // Les bonnes réponses sont marquées sur le choix lui-même (`"correct": true`) ; « réponses multiples » = plus d'une bonne réponse.
 // Interne : `correct` (indices) et `multiple` (booléen) : voir types.ts. Rien d'autre ne change.
 
 const CHOICE_KEYS = new Set(["text", "image", "correct"]);
-const QUESTION_KEYS = new Set(["id", "text", "image", "seconds", "choices"]);
+const QUESTION_KEYS = new Set(["id", "text", "image", "seconds", "choices", "explication"]);
 
 export function toQuestion(q, where = q?.id ?? "?") {
   for (const k of Object.keys(q)) if (!QUESTION_KEYS.has(k)) throw new Error(`${where} : champ inconnu « ${k} » (attendu : ${[...QUESTION_KEYS].join(", ")})`);

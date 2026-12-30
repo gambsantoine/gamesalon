@@ -1,0 +1,573 @@
+{
+  "$schema": "../schema.json",
+  "themes": [
+    {
+      "theme": "Bigflo & Oli",
+      "emoji": "🎤",
+      "hue": 28,
+      "categorie": "Musique",
+      "musiques": [
+        {
+          "titre": "Comme d'hab",
+          "info": {
+            "type": "album",
+            "valeur": "La cour des grands"
+          },
+          "source": {
+            "itunes": "Comme d'hab Bigflo & Oli"
+          },
+          "pochette": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/16/e2/df/16e2df5d-65dd-1714-b2c7-5907c051ada2/00602547270634.rgb.jpg/600x600bb.jpg",
+          "ecoute": {
+            "duree": 15
+          }
+        },
+        {
+          "titre": "Le bouchon",
+          "info": {
+            "type": "album",
+            "valeur": "La cour des grands"
+          },
+          "source": {
+            "itunes": "Le bouchon Bigflo & Oli"
+          },
+          "pochette": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/16/e2/df/16e2df5d-65dd-1714-b2c7-5907c051ada2/00602547270634.rgb.jpg/600x600bb.jpg",
+          "ecoute": {
+            "duree": 15
+          }
+        },
+        {
+          "titre": "Marco",
+          "info": {
+            "type": "album",
+            "valeur": "La cour des grands"
+          },
+          "source": {
+            "itunes": "Marco Bigflo & Oli"
+          },
+          "pochette": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/16/e2/df/16e2df5d-65dd-1714-b2c7-5907c051ada2/00602547270634.rgb.jpg/600x600bb.jpg",
+          "ecoute": {
+            "duree": 15
+          }
+        },
+        {
+          "titre": "J'attends la vague",
+          "info": {
+            "type": "album",
+            "valeur": "La cour des grands"
+          },
+          "source": {
+            "itunes": "J'attends la vague Bigflo & Oli"
+          },
+          "pochette": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/16/e2/df/16e2df5d-65dd-1714-b2c7-5907c051ada2/00602547270634.rgb.jpg/600x600bb.jpg",
+          "ecoute": {
+            "duree": 15
+          }
+        },
+        {
+          "titre": "Raccroche",
+          "info": {
+            "type": "album",
+            "valeur": "La cour des grands"
+          },
+          "source": {
+            "itunes": "Raccroche Bigflo & Oli"
+          },
+          "pochette": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/16/e2/df/16e2df5d-65dd-1714-b2c7-5907c051ada2/00602547270634.rgb.jpg/600x600bb.jpg",
+          "ecoute": {
+            "duree": 15
+          }
+        },
+        {
+          "titre": "Aujourd'hui",
+          "info": {
+            "type": "album",
+            "valeur": "La cour des grands"
+          },
+          "source": {
+            "itunes": "Aujourd'hui Bigflo & Oli"
+          },
+          "pochette": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/16/e2/df/16e2df5d-65dd-1714-b2c7-5907c051ada2/00602547270634.rgb.jpg/600x600bb.jpg",
+          "ecoute": {
+            "duree": 15
+          }
+        },
+        {
+          "titre": "Ça coûte rien",
+          "info": {
+            "type": "album",
+            "valeur": "La cour des grands"
+          },
+          "source": {
+            "itunes": "Ça coûte rien Bigflo & Oli"
+          },
+          "pochette": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/16/e2/df/16e2df5d-65dd-1714-b2c7-5907c051ada2/00602547270634.rgb.jpg/600x600bb.jpg",
+          "ecoute": {
+            "duree": 15
+          }
+        },
+        {
+          "titre": "Le bijoutier",
+          "info": {
+            "type": "album",
+            "valeur": "La cour des grands"
+          },
+          "source": {
+            "itunes": "Le bijoutier Bigflo & Oli"
+          },
+          "pochette": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/16/e2/df/16e2df5d-65dd-1714-b2c7-5907c051ada2/00602547270634.rgb.jpg/600x600bb.jpg",
+          "ecoute": {
+            "duree": 15
+          }
+        },
+        {
+          "titre": "Miroir",
+          "info": {
+            "type": "album",
+            "valeur": "La cour des grands"
+          },
+          "source": {
+            "itunes": "Miroir Bigflo & Oli"
+          },
+          "pochette": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/16/e2/df/16e2df5d-65dd-1714-b2c7-5907c051ada2/00602547270634.rgb.jpg/600x600bb.jpg",
+          "ecoute": {
+            "duree": 15
+          }
+        },
+        {
+          "titre": "Monsieur Tout Le Monde",
+          "info": {
+            "type": "album",
+            "valeur": "La cour des grands"
+          },
+          "source": {
+            "itunes": "Monsieur Tout Le Monde Bigflo & Oli"
+          },
+          "pochette": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/16/e2/df/16e2df5d-65dd-1714-b2c7-5907c051ada2/00602547270634.rgb.jpg/600x600bb.jpg",
+          "ecoute": {
+            "duree": 15
+          }
+        },
+        {
+          "titre": "Alors alors",
+          "info": {
+            "type": "album",
+            "valeur": "La vraie vie"
+          },
+          "source": {
+            "itunes": "Alors alors Bigflo & Oli"
+          },
+          "pochette": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/2c/24/95/2c249533-4e3b-f12b-c5aa-84c51bc30337/00602557729603.rgb.jpg/600x600bb.jpg",
+          "ecoute": {
+            "duree": 15
+          }
+        },
+        {
+          "titre": "Personne",
+          "info": {
+            "type": "album",
+            "valeur": "La vraie vie"
+          },
+          "source": {
+            "itunes": "Personne Bigflo & Oli"
+          },
+          "pochette": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/2c/24/95/2c249533-4e3b-f12b-c5aa-84c51bc30337/00602557729603.rgb.jpg/600x600bb.jpg",
+          "ecoute": {
+            "duree": 15
+          }
+        },
+        {
+          "titre": "Papa",
+          "info": {
+            "type": "album",
+            "valeur": "La vraie vie"
+          },
+          "source": {
+            "itunes": "Papa Bigflo & Oli"
+          },
+          "pochette": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/2c/24/95/2c249533-4e3b-f12b-c5aa-84c51bc30337/00602557729603.rgb.jpg/600x600bb.jpg",
+          "ecoute": {
+            "duree": 15
+          }
+        },
+        {
+          "titre": "Répondez-moi",
+          "info": {
+            "type": "album",
+            "valeur": "La vraie vie"
+          },
+          "source": {
+            "itunes": "Répondez-moi Bigflo & Oli"
+          },
+          "pochette": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/2c/24/95/2c249533-4e3b-f12b-c5aa-84c51bc30337/00602557729603.rgb.jpg/600x600bb.jpg",
+          "ecoute": {
+            "duree": 15
+          }
+        },
+        {
+          "titre": "Olivio",
+          "info": {
+            "type": "album",
+            "valeur": "La vraie vie"
+          },
+          "source": {
+            "itunes": "Olivio Bigflo & Oli"
+          },
+          "pochette": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/2c/24/95/2c249533-4e3b-f12b-c5aa-84c51bc30337/00602557729603.rgb.jpg/600x600bb.jpg",
+          "ecoute": {
+            "duree": 15
+          }
+        },
+        {
+          "titre": "Dommage",
+          "info": {
+            "type": "album",
+            "valeur": "La vraie vie"
+          },
+          "source": {
+            "itunes": "Dommage Bigflo & Oli"
+          },
+          "pochette": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/2c/24/95/2c249533-4e3b-f12b-c5aa-84c51bc30337/00602557729603.rgb.jpg/600x600bb.jpg",
+          "ecoute": {
+            "duree": 15
+          }
+        },
+        {
+          "titre": "Sac à dos",
+          "info": {
+            "type": "album",
+            "valeur": "La vraie vie"
+          },
+          "source": {
+            "itunes": "Sac à dos Bigflo & Oli"
+          },
+          "pochette": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/2c/24/95/2c249533-4e3b-f12b-c5aa-84c51bc30337/00602557729603.rgb.jpg/600x600bb.jpg",
+          "ecoute": {
+            "duree": 15
+          }
+        },
+        {
+          "titre": "Je suis",
+          "info": {
+            "type": "album",
+            "valeur": "La vraie vie"
+          },
+          "source": {
+            "itunes": "Je suis Bigflo & Oli"
+          },
+          "pochette": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/2c/24/95/2c249533-4e3b-f12b-c5aa-84c51bc30337/00602557729603.rgb.jpg/600x600bb.jpg",
+          "ecoute": {
+            "duree": 15
+          }
+        },
+        {
+          "titre": "Trop tard",
+          "info": {
+            "type": "album",
+            "valeur": "La vraie vie"
+          },
+          "source": {
+            "itunes": "Trop tard Bigflo & Oli"
+          },
+          "pochette": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/2c/24/95/2c249533-4e3b-f12b-c5aa-84c51bc30337/00602557729603.rgb.jpg/600x600bb.jpg",
+          "ecoute": {
+            "duree": 15
+          }
+        },
+        {
+          "titre": "Autre part",
+          "info": {
+            "type": "album",
+            "valeur": "La vraie vie"
+          },
+          "source": {
+            "itunes": "Autre part Bigflo & Oli"
+          },
+          "pochette": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/2c/24/95/2c249533-4e3b-f12b-c5aa-84c51bc30337/00602557729603.rgb.jpg/600x600bb.jpg",
+          "ecoute": {
+            "duree": 15
+          }
+        },
+        {
+          "titre": "Plus tard",
+          "info": {
+            "type": "album",
+            "valeur": "La vie de rêve"
+          },
+          "source": {
+            "itunes": "Plus tard Bigflo & Oli"
+          },
+          "pochette": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/de/b7/2e/deb72ed2-058d-b380-bac3-176702459b1b/18UMGIM70848.rgb.jpg/600x600bb.jpg",
+          "ecoute": {
+            "duree": 15
+          }
+        },
+        {
+          "titre": "Demain",
+          "info": {
+            "type": "album",
+            "valeur": "La vie de rêve"
+          },
+          "source": {
+            "itunes": "Demain Bigflo & Oli"
+          },
+          "pochette": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/de/b7/2e/deb72ed2-058d-b380-bac3-176702459b1b/18UMGIM70848.rgb.jpg/600x600bb.jpg",
+          "ecoute": {
+            "duree": 15
+          }
+        },
+        {
+          "titre": "Rentrez chez vous",
+          "info": {
+            "type": "album",
+            "valeur": "La vie de rêve"
+          },
+          "source": {
+            "itunes": "Rentrez chez vous Bigflo & Oli"
+          },
+          "pochette": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/de/b7/2e/deb72ed2-058d-b380-bac3-176702459b1b/18UMGIM70848.rgb.jpg/600x600bb.jpg",
+          "ecoute": {
+            "duree": 15
+          }
+        },
+        {
+          "titre": "Maman",
+          "info": {
+            "type": "album",
+            "valeur": "La vie de rêve"
+          },
+          "source": {
+            "itunes": "Maman Bigflo & Oli"
+          },
+          "pochette": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/de/b7/2e/deb72ed2-058d-b380-bac3-176702459b1b/18UMGIM70848.rgb.jpg/600x600bb.jpg",
+          "ecoute": {
+            "duree": 15
+          }
+        },
+        {
+          "titre": "Florian",
+          "info": {
+            "type": "album",
+            "valeur": "La vie de rêve"
+          },
+          "source": {
+            "itunes": "Florian Bigflo & Oli"
+          },
+          "pochette": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/de/b7/2e/deb72ed2-058d-b380-bac3-176702459b1b/18UMGIM70848.rgb.jpg/600x600bb.jpg",
+          "ecoute": {
+            "duree": 15
+          }
+        },
+        {
+          "titre": "Sur la lune",
+          "info": {
+            "type": "album",
+            "valeur": "La vie de rêve"
+          },
+          "source": {
+            "itunes": "Sur la lune Bigflo & Oli"
+          },
+          "pochette": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/de/b7/2e/deb72ed2-058d-b380-bac3-176702459b1b/18UMGIM70848.rgb.jpg/600x600bb.jpg",
+          "ecoute": {
+            "duree": 15
+          }
+        },
+        {
+          "titre": "Château de sable",
+          "info": {
+            "type": "album",
+            "valeur": "La vie de rêve"
+          },
+          "source": {
+            "itunes": "Château de sable Bigflo & Oli"
+          },
+          "pochette": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/de/b7/2e/deb72ed2-058d-b380-bac3-176702459b1b/18UMGIM70848.rgb.jpg/600x600bb.jpg",
+          "ecoute": {
+            "duree": 15
+          }
+        },
+        {
+          "titre": "Il est où ton frère ?",
+          "info": {
+            "type": "album",
+            "valeur": "La vie de rêve"
+          },
+          "source": {
+            "itunes": "Il est où ton frère ? Bigflo & Oli"
+          },
+          "pochette": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/de/b7/2e/deb72ed2-058d-b380-bac3-176702459b1b/18UMGIM70848.rgb.jpg/600x600bb.jpg",
+          "ecoute": {
+            "duree": 15
+          }
+        },
+        {
+          "titre": "Promesses",
+          "info": {
+            "type": "album",
+            "valeur": "La vie de rêve"
+          },
+          "source": {
+            "itunes": "Promesses Bigflo & Oli"
+          },
+          "pochette": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/de/b7/2e/deb72ed2-058d-b380-bac3-176702459b1b/18UMGIM70848.rgb.jpg/600x600bb.jpg",
+          "ecoute": {
+            "duree": 15
+          }
+        },
+        {
+          "titre": "Rendez-vous là-haut",
+          "info": {
+            "type": "album",
+            "valeur": "La vie de rêve"
+          },
+          "source": {
+            "itunes": "Rendez-vous là-haut Bigflo & Oli"
+          },
+          "pochette": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/de/b7/2e/deb72ed2-058d-b380-bac3-176702459b1b/18UMGIM70848.rgb.jpg/600x600bb.jpg",
+          "ecoute": {
+            "duree": 15
+          }
+        },
+        {
+          "titre": "J'étais pas là",
+          "info": {
+            "type": "album",
+            "valeur": "Les autres c'est nous"
+          },
+          "source": {
+            "itunes": "J'étais pas là Bigflo & Oli"
+          },
+          "pochette": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/89/58/71/8958711d-6a74-fb89-9fed-476789ce6860/22UMGIM60019.rgb.jpg/600x600bb.jpg",
+          "ecoute": {
+            "duree": 15
+          }
+        },
+        {
+          "titre": "Bons élèves",
+          "info": {
+            "type": "album",
+            "valeur": "Les autres c'est nous"
+          },
+          "source": {
+            "itunes": "Bons élèves Bigflo & Oli"
+          },
+          "pochette": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/89/58/71/8958711d-6a74-fb89-9fed-476789ce6860/22UMGIM60019.rgb.jpg/600x600bb.jpg",
+          "ecoute": {
+            "duree": 15
+          }
+        },
+        {
+          "titre": "Super Héros",
+          "info": {
+            "type": "album",
+            "valeur": "Les autres c'est nous"
+          },
+          "source": {
+            "itunes": "Super Héros Bigflo & Oli"
+          },
+          "pochette": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/89/58/71/8958711d-6a74-fb89-9fed-476789ce6860/22UMGIM60019.rgb.jpg/600x600bb.jpg",
+          "ecoute": {
+            "duree": 15
+          }
+        },
+        {
+          "titre": "Coup de vieux",
+          "info": {
+            "type": "album",
+            "valeur": "Les autres c'est nous"
+          },
+          "source": {
+            "itunes": "Coup de vieux Bigflo & Oli"
+          },
+          "pochette": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/89/58/71/8958711d-6a74-fb89-9fed-476789ce6860/22UMGIM60019.rgb.jpg/600x600bb.jpg",
+          "ecoute": {
+            "duree": 15
+          }
+        },
+        {
+          "titre": "Lili",
+          "info": {
+            "type": "album",
+            "valeur": "Les autres c'est nous"
+          },
+          "source": {
+            "itunes": "Lili Bigflo & Oli"
+          },
+          "pochette": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/89/58/71/8958711d-6a74-fb89-9fed-476789ce6860/22UMGIM60019.rgb.jpg/600x600bb.jpg",
+          "ecoute": {
+            "duree": 15
+          }
+        },
+        {
+          "titre": "Sacré Bordel",
+          "info": {
+            "type": "album",
+            "valeur": "Les autres c'est nous"
+          },
+          "source": {
+            "itunes": "Sacré Bordel Bigflo & Oli"
+          },
+          "pochette": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/89/58/71/8958711d-6a74-fb89-9fed-476789ce6860/22UMGIM60019.rgb.jpg/600x600bb.jpg",
+          "ecoute": {
+            "duree": 15
+          }
+        },
+        {
+          "titre": "Les gens tristes",
+          "info": {
+            "type": "album",
+            "valeur": "Les autres c'est nous"
+          },
+          "source": {
+            "itunes": "Les gens tristes Bigflo & Oli"
+          },
+          "pochette": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/89/58/71/8958711d-6a74-fb89-9fed-476789ce6860/22UMGIM60019.rgb.jpg/600x600bb.jpg",
+          "ecoute": {
+            "duree": 15
+          }
+        },
+        {
+          "titre": "Dernière",
+          "info": {
+            "type": "album",
+            "valeur": "Les autres c'est nous"
+          },
+          "source": {
+            "itunes": "Dernière Bigflo & Oli"
+          },
+          "pochette": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/89/58/71/8958711d-6a74-fb89-9fed-476789ce6860/22UMGIM60019.rgb.jpg/600x600bb.jpg",
+          "ecoute": {
+            "duree": 15
+          }
+        },
+        {
+          "titre": "Sans Transition",
+          "info": {
+            "type": "album",
+            "valeur": "Les autres c'est nous"
+          },
+          "source": {
+            "itunes": "Sans Transition Bigflo & Oli"
+          },
+          "pochette": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/89/58/71/8958711d-6a74-fb89-9fed-476789ce6860/22UMGIM60019.rgb.jpg/600x600bb.jpg",
+          "ecoute": {
+            "duree": 15
+          }
+        },
+        {
+          "titre": "José et Amar",
+          "info": {
+            "type": "album",
+            "valeur": "Les autres c'est nous"
+          },
+          "source": {
+            "itunes": "José et Amar Bigflo & Oli"
+          },
+          "pochette": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/89/58/71/8958711d-6a74-fb89-9fed-476789ce6860/22UMGIM60019.rgb.jpg/600x600bb.jpg",
+          "ecoute": {
+            "duree": 15
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -8,12 +8,12 @@ import { t } from "../i18n";
 import { setMuted, unlockAudio, useQuizSounds, useSoundState, useVibrateOnOpen } from "../sound";
 import { Button, Prompt, useLayout } from "../ds";
 import { ThemePicker } from "../ThemeGallery";
-import { AnswerCard, AnswerGrid, QuizMeta, QuizNote, RankList, Verdict, WaitPanel, type AnswerState } from "../ds/quiz";
+import { AnswerCard, AnswerGrid, Explain, QuizMeta, QuizNote, RankList, Verdict, WaitPanel, type AnswerState } from "../ds/quiz";
 
 /** Ce que le quiz envoie à chaque rôle (voir `quizGame.view`). */
 export interface QuizViewData {
   index: number; total: number; phase: "intro" | "question" | "reveal" | "summary" | "done"; summaryMs?: number; revealMs?: number; speeds?: { playerId: string; ms: number | null; ok: boolean; gain?: number }[]; seconds: number; introMs: number; startedAt: number; endsAt: number;
-  question: { id: string; text: string; image?: string; choices: Choice[]; choiceCount: number; multiple: boolean; correct?: number[] };
+  question: { id: string; text: string; image?: string; choices: Choice[]; choiceCount: number; multiple: boolean; correct?: number[]; explication?: string };
   answered: number; players: number; rights: Record<string, number>; finished: boolean;
   counts?: number[]; answeredIds?: string[];
   iAnswered?: boolean; myChoices?: number[]; correct?: boolean; gain?: number;
@@ -161,7 +161,7 @@ function PhoneQuiz({ view, g, timerSlot }: { view: RoomView; g: QuizViewData; ti
     // Animateur (mode Host) sur un téléphone : c'est lui l'écran principal. Il suit la question, puis la bonne réponse et les votes.
     announce = `${counter}. ${q.text}`;
     body = g.phase === "summary" ? <SpeedBoard view={view} rows={g.speeds ?? []} /> : (
-      <>{top}<Prompt text={q.text} />{intro ? <QuizNote>{tq.reading}</QuizNote> : answers(afterQ ? "reveal" : "locked")}</>
+      <>{top}<Prompt text={q.text} />{intro ? <QuizNote>{tq.reading}</QuizNote> : answers(afterQ ? "reveal" : "locked")}{afterQ && g.phase === "reveal" && <Explain text={q.explication} />}</>
     );
   } else if (!isPlayer) {
     announce = "Aucune action pour le moment.";
@@ -178,7 +178,7 @@ function PhoneQuiz({ view, g, timerSlot }: { view: RoomView; g: QuizViewData; ti
         <Verdict row kind={kind} title={title}>
           <p className="dq-note">{[mine?.ms != null ? fmtSec(mine.ms) : mine ? "Pas de réponse" : "", `+${gain} ${tq.points}`].filter(Boolean).join(" · ")}</p>
         </Verdict>
-        {top}<Prompt as="h2" text={q.text} />{answers("reveal")}
+        {top}<Prompt as="h2" text={q.text} />{answers("reveal")}<Explain text={q.explication} />
       </>
     );
   } else if (afterQ) {

@@ -10,135 +10,265 @@
       "text": "Quel duo français a sorti l'album « Homework » en 1997 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Daft Punk", "correct": true},
-        {"text": "Air"},
-        {"text": "Cassius"},
-        {"text": "Justice"}
-      ]
+        {
+          "text": "Daft Punk",
+          "correct": true
+        },
+        {
+          "text": "Air"
+        },
+        {
+          "text": "Cassius"
+        },
+        {
+          "text": "Justice"
+        }
+      ],
+      "explication": "Le duo parisien Daft Punk (Bangalter et de Homem-Christo) signe « Homework » en 1997, avec le tube « Around the World ». Air a sorti « Moon Safari » en 1998."
     },
     {
       "id": "ad02",
       "text": "Lesquels sont des supports pour regarder des films à la maison ?",
       "seconds": 25,
       "choices": [
-        {"text": "Cassette audio"},
-        {"text": "LaserDisc", "correct": true},
-        {"text": "CD audio"},
-        {"text": "Disquette"},
-        {"text": "DVD", "correct": true},
-        {"text": "Cassette VHS", "correct": true}
-      ]
+        {
+          "text": "Cassette audio"
+        },
+        {
+          "text": "LaserDisc",
+          "correct": true
+        },
+        {
+          "text": "CD audio"
+        },
+        {
+          "text": "Disquette"
+        },
+        {
+          "text": "DVD",
+          "correct": true
+        },
+        {
+          "text": "Cassette VHS",
+          "correct": true
+        }
+      ],
+      "explication": "Le LaserDisc, la cassette VHS et le DVD (1997) diffusent des films. Les cassettes audio, les CD audio et les disquettes stockent du son ou des données."
     },
     {
       "id": "ad03",
       "text": "Dans quelle décennie le CD audio est-il arrivé dans les magasins ?",
       "seconds": 20,
       "choices": [
-        {"text": "Années 2000"},
-        {"text": "Années 80", "correct": true},
-        {"text": "Années 90"},
-        {"text": "Années 70"}
-      ]
+        {
+          "text": "Années 2000"
+        },
+        {
+          "text": "Années 80",
+          "correct": true
+        },
+        {
+          "text": "Années 90"
+        },
+        {
+          "text": "Années 70"
+        }
+      ],
+      "explication": "Le CD audio arrive en 1982-1983 (Sony et Philips), d'abord au Japon puis en Europe. Il détrône ensuite peu à peu le vinyle et la cassette."
     },
     {
       "id": "ad04",
       "text": "Quelle coupe de cheveux, courte devant et longue derrière, était à la mode dans les années 80 ?",
       "seconds": 15,
       "choices": [
-        {"text": "La coupe au bol"},
-        {"text": "La queue-de-cheval"},
-        {"text": "Le mulet", "correct": true},
-        {"text": "La boule à zéro"}
-      ]
+        {
+          "text": "La coupe au bol"
+        },
+        {
+          "text": "La queue-de-cheval"
+        },
+        {
+          "text": "Le mulet",
+          "correct": true
+        },
+        {
+          "text": "La boule à zéro"
+        }
+      ],
+      "explication": "Le mulet, court sur le dessus et les côtés mais long derrière, est la coiffure emblématique des années 80, portée par de nombreux chanteurs et sportifs."
     },
     {
       "id": "ad05",
       "text": "Quel film de la saga Star Wars contient la révélation « Je suis ton père » ?",
       "seconds": 15,
       "choices": [
-        {"text": "La Menace fantôme"},
-        {"text": "Le Retour du Jedi"},
-        {"text": "Un nouvel espoir"},
-        {"text": "L'Empire contre-attaque", "correct": true}
-      ]
+        {
+          "text": "La Menace fantôme"
+        },
+        {
+          "text": "Le Retour du Jedi"
+        },
+        {
+          "text": "Un nouvel espoir"
+        },
+        {
+          "text": "L'Empire contre-attaque",
+          "correct": true
+        }
+      ],
+      "explication": "Dans « L'Empire contre-attaque » (1980), Dark Vador révèle à Luke Skywalker qu'il est son père lors de leur duel à Cloud City, sur Bespin."
     },
     {
       "id": "ad06",
       "text": "Que faisait-on souvent avec un crayon sur une cassette audio ?",
       "seconds": 20,
       "choices": [
-        {"text": "Rembobiner la bande", "correct": true},
-        {"text": "Effacer la musique"},
-        {"text": "La nettoyer"},
-        {"text": "La coller"}
-      ]
+        {
+          "text": "Rembobiner la bande",
+          "correct": true
+        },
+        {
+          "text": "Effacer la musique"
+        },
+        {
+          "text": "La nettoyer"
+        },
+        {
+          "text": "La coller"
+        }
+      ],
+      "explication": "Le crayon, glissé dans l'axe de la bobine, permettait de rembobiner la bande à la main sans user les piles du baladeur."
     },
     {
       "id": "ad07",
       "text": "Qui a chanté « Voyage, voyage » en 1986 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Vanessa Paradis"},
-        {"text": "Desireless", "correct": true},
-        {"text": "Mylène Farmer"},
-        {"text": "Sabine Paturel"}
-      ]
+        {
+          "text": "Vanessa Paradis"
+        },
+        {
+          "text": "Desireless",
+          "correct": true
+        },
+        {
+          "text": "Mylène Farmer"
+        },
+        {
+          "text": "Sabine Paturel"
+        }
+      ],
+      "explication": "Desireless sort « Voyage, voyage » en 1986 : ce tube devient un succès dans toute l'Europe et reste un classique des années 80."
     },
     {
       "id": "ad08",
       "text": "Lesquelles de ces consoles sont sorties dans les années 90 ?",
       "seconds": 25,
       "choices": [
-        {"text": "Wii"},
-        {"text": "PlayStation", "correct": true},
-        {"text": "Nintendo 64", "correct": true},
-        {"text": "Sega Saturn", "correct": true},
-        {"text": "Xbox 360"},
-        {"text": "Atari 2600"}
-      ]
+        {
+          "text": "Wii"
+        },
+        {
+          "text": "PlayStation",
+          "correct": true
+        },
+        {
+          "text": "Nintendo 64",
+          "correct": true
+        },
+        {
+          "text": "Sega Saturn",
+          "correct": true
+        },
+        {
+          "text": "Xbox 360"
+        },
+        {
+          "text": "Atari 2600"
+        }
+      ],
+      "explication": "PlayStation (1994 au Japon), Saturn (1994) et Nintendo 64 (1996) datent des années 90. La Wii est de 2006, la Xbox 360 de 2005, l'Atari 2600 de 1977."
     },
     {
       "id": "ad09",
       "text": "Quel est le Pokémon jaune, compagnon de Sacha ?",
       "seconds": 12,
       "choices": [
-        {"text": "Pikachu", "correct": true},
-        {"text": "Carapuce"},
-        {"text": "Salamèche"}
-      ]
+        {
+          "text": "Pikachu",
+          "correct": true
+        },
+        {
+          "text": "Carapuce"
+        },
+        {
+          "text": "Salamèche"
+        }
+      ],
+      "explication": "Pikachu, Pokémon électrique jaune, accompagne Sacha dans le dessin animé depuis 1997 au Japon. Carapuce et Salamèche sont d'autres Pokémon de départ."
     },
     {
       "id": "ad10",
       "text": "Quel jeu d'arcade de 1980 met en scène un personnage jaune qui mange des gommes dans un labyrinthe ?",
       "seconds": 20,
       "choices": [
-        {"text": "Asteroids"},
-        {"text": "Space Invaders"},
-        {"text": "Pac-Man", "correct": true},
-        {"text": "Donkey Kong"}
-      ]
+        {
+          "text": "Asteroids"
+        },
+        {
+          "text": "Space Invaders"
+        },
+        {
+          "text": "Pac-Man",
+          "correct": true
+        },
+        {
+          "text": "Donkey Kong"
+        }
+      ],
+      "explication": "Pac-Man, créé par Toru Iwatani chez Namco, sort en 1980 : le héros mange des pac-gommes dans un labyrinthe en fuyant quatre fantômes."
     },
     {
       "id": "ad11",
       "text": "Quelle actrice joue dans « Pretty Woman » (1990) ?",
       "seconds": 20,
       "choices": [
-        {"text": "Julia Roberts", "correct": true},
-        {"text": "Sigourney Weaver"},
-        {"text": "Sandra Bullock"},
-        {"text": "Demi Moore"},
-        {"text": "Meg Ryan"},
-        {"text": "Whoopi Goldberg"}
-      ]
+        {
+          "text": "Julia Roberts",
+          "correct": true
+        },
+        {
+          "text": "Sigourney Weaver"
+        },
+        {
+          "text": "Sandra Bullock"
+        },
+        {
+          "text": "Demi Moore"
+        },
+        {
+          "text": "Meg Ryan"
+        },
+        {
+          "text": "Whoopi Goldberg"
+        }
+      ],
+      "explication": "Julia Roberts joue Vivian dans « Pretty Woman » (1990), face à Richard Gere. Ce rôle la révèle au grand public et lui vaut une nomination à l'Oscar."
     },
     {
       "id": "ad12",
       "text": "Dolly, la brebis clonée, est née dans les années 2000.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Dolly naît en 1996 en Écosse (annoncée en 1997) : c'est le premier mammifère cloné à partir d'une cellule adulte. Elle est donc des années 90."
     },
     {
       "id": "ad13",
@@ -146,56 +276,110 @@
       "image": "/quiz/annees-80-90-2000/ad13.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Un CD"},
-        {"text": "Une carte mémoire"},
-        {"text": "Une cassette"},
-        {"text": "Une disquette", "correct": true}
-      ]
+        {
+          "text": "Un CD"
+        },
+        {
+          "text": "Une carte mémoire"
+        },
+        {
+          "text": "Une cassette"
+        },
+        {
+          "text": "Une disquette",
+          "correct": true
+        }
+      ],
+      "explication": "La disquette 3,5 pouces a servi à stocker des fichiers jusqu'aux années 2000. Son dessin est resté l'icône « Enregistrer » dans les logiciels."
     },
     {
       "id": "ad14",
       "text": "Comment appelait-on la crainte informatique liée au passage à l'an 2000 ?",
       "seconds": 12,
       "choices": [
-        {"text": "Le virus de l'an 2000"},
-        {"text": "Le bug de l'an 2000", "correct": true},
-        {"text": "Le krach de l'an 2000"}
-      ]
+        {
+          "text": "Le virus de l'an 2000"
+        },
+        {
+          "text": "Le bug de l'an 2000",
+          "correct": true
+        },
+        {
+          "text": "Le krach de l'an 2000"
+        }
+      ],
+      "explication": "Le « bug de l'an 2000 » venait de programmes codant l'année sur deux chiffres, qui risquaient de confondre 2000 et 1900."
     },
     {
       "id": "ad15",
       "text": "Lesquels ont percé en France dans les années 80 ?",
       "seconds": 25,
       "choices": [
-        {"text": "Indochine", "correct": true},
-        {"text": "Stromae"},
-        {"text": "Mylène Farmer", "correct": true},
-        {"text": "Daft Punk"},
-        {"text": "Jean-Jacques Goldman", "correct": true},
-        {"text": "Zaz"}
-      ]
+        {
+          "text": "Indochine",
+          "correct": true
+        },
+        {
+          "text": "Stromae"
+        },
+        {
+          "text": "Mylène Farmer",
+          "correct": true
+        },
+        {
+          "text": "Daft Punk"
+        },
+        {
+          "text": "Jean-Jacques Goldman",
+          "correct": true
+        },
+        {
+          "text": "Zaz"
+        }
+      ],
+      "explication": "Indochine (« L'Aventurier », 1982), Mylène Farmer (« Maman a tort », 1984) et Goldman (dès 1981) percent dans les années 80. Daft Punk, Stromae et Zaz viennent après."
     },
     {
       "id": "ad16",
       "text": "Quelle console de 2006 se jouait avec une télécommande détectant les mouvements ?",
       "seconds": 15,
       "choices": [
-        {"text": "La Wii", "correct": true},
-        {"text": "La PlayStation 2"},
-        {"text": "La GameCube"},
-        {"text": "La Xbox"}
-      ]
+        {
+          "text": "La Wii",
+          "correct": true
+        },
+        {
+          "text": "La PlayStation 2"
+        },
+        {
+          "text": "La GameCube"
+        },
+        {
+          "text": "La Xbox"
+        }
+      ],
+      "explication": "La Wii de Nintendo (fin 2006) se pilote avec la Wiimote, qui détecte les mouvements. Elle séduit un large public familial avec « Wii Sports »."
     },
     {
       "id": "ad17",
       "text": "En quelle année Disneyland Paris (alors Euro Disney) a-t-il ouvert ?",
       "seconds": 15,
       "choices": [
-        {"text": "2001"},
-        {"text": "1992", "correct": true},
-        {"text": "1996"},
-        {"text": "1987"}
-      ]
+        {
+          "text": "2001"
+        },
+        {
+          "text": "1992",
+          "correct": true
+        },
+        {
+          "text": "1996"
+        },
+        {
+          "text": "1987"
+        }
+      ],
+      "explication": "Euro Disney Resort ouvre le 12 avril 1992 à Marne-la-Vallée. Il est rebaptisé Disneyland Paris en 1995."
     },
     {
       "id": "ad18",
@@ -203,47 +387,95 @@
       "image": "/quiz/annees-80-90-2000/ad18.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Le secouer chaque heure"},
-        {"text": "Le plonger dans l'eau"},
-        {"text": "Le nourrir et le soigner", "correct": true},
-        {"text": "Le recharger au soleil"}
-      ]
+        {
+          "text": "Le secouer chaque heure"
+        },
+        {
+          "text": "Le plonger dans l'eau"
+        },
+        {
+          "text": "Le nourrir et le soigner",
+          "correct": true
+        },
+        {
+          "text": "Le recharger au soleil"
+        }
+      ],
+      "explication": "Le Tamagotchi, lancé par Bandai en 1996, est un animal virtuel qu'il faut nourrir, soigner et faire jouer, sous peine de le voir mourir."
     },
     {
       "id": "ad19",
       "text": "Lesquels de ces événements ont eu lieu en France dans les années 90 ?",
       "seconds": 25,
       "choices": [
-        {"text": "Coupe du monde de foot (1998)", "correct": true},
-        {"text": "Ouverture de Disneyland (1992)", "correct": true},
-        {"text": "Loft Story (2001)"},
-        {"text": "JO d'Albertville (1992)", "correct": true},
-        {"text": "Passage à l'euro (2002)"},
-        {"text": "Lancement de Facebook (2004)"}
-      ]
+        {
+          "text": "Coupe du monde de foot (1998)",
+          "correct": true
+        },
+        {
+          "text": "Ouverture de Disneyland (1992)",
+          "correct": true
+        },
+        {
+          "text": "Loft Story (2001)"
+        },
+        {
+          "text": "JO d'Albertville (1992)",
+          "correct": true
+        },
+        {
+          "text": "Passage à l'euro (2002)"
+        },
+        {
+          "text": "Lancement de Facebook (2004)"
+        }
+      ],
+      "explication": "Coupe du monde 1998, Disneyland (1992) et JO d'Albertville (1992) ont eu lieu en France dans les années 90. Loft Story, l'euro et Facebook sont des années 2000."
     },
     {
       "id": "ad20",
       "text": "Quel concert caritatif de 1985 a eu lieu à Londres et à Philadelphie ?",
       "seconds": 20,
       "choices": [
-        {"text": "We Are the World"},
-        {"text": "Live Aid", "correct": true},
-        {"text": "Band Aid"},
-        {"text": "Sidaction"},
-        {"text": "Les Enfoirés"},
-        {"text": "Woodstock"}
-      ]
+        {
+          "text": "We Are the World"
+        },
+        {
+          "text": "Live Aid",
+          "correct": true
+        },
+        {
+          "text": "Band Aid"
+        },
+        {
+          "text": "Sidaction"
+        },
+        {
+          "text": "Les Enfoirés"
+        },
+        {
+          "text": "Woodstock"
+        }
+      ],
+      "explication": "Le 13 juillet 1985, Live Aid, organisé par Bob Geldof et Midge Ure, réunit Wembley (Londres) et Philadelphie pour lutter contre la famine en Éthiopie."
     },
     {
       "id": "ad21",
       "text": "Quel groupe a sorti l'album « Nevermind » en 1991 ?",
       "seconds": 12,
       "choices": [
-        {"text": "Metallica"},
-        {"text": "Pearl Jam"},
-        {"text": "Nirvana", "correct": true}
-      ]
+        {
+          "text": "Metallica"
+        },
+        {
+          "text": "Pearl Jam"
+        },
+        {
+          "text": "Nirvana",
+          "correct": true
+        }
+      ],
+      "explication": "Nirvana sort « Nevermind » en septembre 1991, avec « Smells Like Teen Spirit » : l'album fait exploser le grunge dans le monde entier."
     },
     {
       "id": "ad22",
@@ -251,35 +483,69 @@
       "image": "/quiz/annees-80-90-2000/ad22.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Des moufles"},
-        {"text": "Un bandeau"},
-        {"text": "Des bretelles"},
-        {"text": "Des jambières", "correct": true}
-      ]
+        {
+          "text": "Des moufles"
+        },
+        {
+          "text": "Un bandeau"
+        },
+        {
+          "text": "Des bretelles"
+        },
+        {
+          "text": "Des jambières",
+          "correct": true
+        }
+      ],
+      "explication": "Les jambières, portées avec le justaucorps, sont popularisées par la vague de l'aérobic des années 80, notamment grâce à Jane Fonda."
     },
     {
       "id": "ad23",
       "text": "Quel acteur joue Marty McFly dans Retour vers le futur ?",
       "seconds": 20,
       "choices": [
-        {"text": "Matthew Broderick"},
-        {"text": "Patrick Swayze"},
-        {"text": "Michael J. Fox", "correct": true},
-        {"text": "Keanu Reeves"},
-        {"text": "Charlie Sheen"},
-        {"text": "Tom Cruise"}
-      ]
+        {
+          "text": "Matthew Broderick"
+        },
+        {
+          "text": "Patrick Swayze"
+        },
+        {
+          "text": "Michael J. Fox",
+          "correct": true
+        },
+        {
+          "text": "Keanu Reeves"
+        },
+        {
+          "text": "Charlie Sheen"
+        },
+        {
+          "text": "Tom Cruise"
+        }
+      ],
+      "explication": "Michael J. Fox incarne Marty McFly dans « Retour vers le futur » (1985). Eric Stoltz avait d'abord été engagé, puis remplacé en cours de tournage."
     },
     {
       "id": "ad24",
       "text": "Qui joue Amélie Poulain dans le film de 2001 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Audrey Tautou", "correct": true},
-        {"text": "Sophie Marceau"},
-        {"text": "Marion Cotillard"},
-        {"text": "Juliette Binoche"}
-      ]
+        {
+          "text": "Audrey Tautou",
+          "correct": true
+        },
+        {
+          "text": "Sophie Marceau"
+        },
+        {
+          "text": "Marion Cotillard"
+        },
+        {
+          "text": "Juliette Binoche"
+        }
+      ],
+      "explication": "Audrey Tautou est Amélie Poulain dans « Le Fabuleux Destin d'Amélie Poulain », film de Jean-Pierre Jeunet sorti en 2001."
     },
     {
       "id": "ad25",
@@ -287,47 +553,95 @@
       "image": "/quiz/annees-80-90-2000/ad25.png",
       "seconds": 17,
       "choices": [
-        {"text": "À clapet", "correct": true},
-        {"text": "À manivelle"},
-        {"text": "À cadran"}
-      ]
+        {
+          "text": "À clapet",
+          "correct": true
+        },
+        {
+          "text": "À manivelle"
+        },
+        {
+          "text": "À cadran"
+        }
+      ],
+      "explication": "Un téléphone à clapet se replie en deux sur une charnière. Le Motorola StarTAC (1996) a popularisé ce format dans les années 90 et 2000."
     },
     {
       "id": "ad26",
       "text": "Lesquels de ces jeux vidéo sont sortis dans les années 80 ?",
       "seconds": 25,
       "choices": [
-        {"text": "Minecraft"},
-        {"text": "Tetris", "correct": true},
-        {"text": "Fortnite"},
-        {"text": "Pokémon Rouge"},
-        {"text": "The Legend of Zelda", "correct": true},
-        {"text": "Pac-Man", "correct": true}
-      ]
+        {
+          "text": "Minecraft"
+        },
+        {
+          "text": "Tetris",
+          "correct": true
+        },
+        {
+          "text": "Fortnite"
+        },
+        {
+          "text": "Pokémon Rouge"
+        },
+        {
+          "text": "The Legend of Zelda",
+          "correct": true
+        },
+        {
+          "text": "Pac-Man",
+          "correct": true
+        }
+      ],
+      "explication": "Pac-Man (1980), Tetris (1984) et Zelda (1986) datent des années 80. Pokémon Rouge sort en 1996, Minecraft en 2011 et Fortnite en 2017."
     },
     {
       "id": "ad27",
       "text": "Quel jeu télé se tient dans un fort au large de l'île d'Aix depuis 1990 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le Maillon faible"},
-        {"text": "Fort Boyard", "correct": true},
-        {"text": "Intervilles"},
-        {"text": "Koh-Lanta"}
-      ]
+        {
+          "text": "Le Maillon faible"
+        },
+        {
+          "text": "Fort Boyard",
+          "correct": true
+        },
+        {
+          "text": "Intervilles"
+        },
+        {
+          "text": "Koh-Lanta"
+        }
+      ],
+      "explication": "Fort Boyard, forteresse maritime entre les îles d'Aix et d'Oléron, accueille ce jeu depuis 1990 ; le Père Fouras y garde les clés."
     },
     {
       "id": "ad28",
       "text": "Comment s'appelle le héros de The Legend of Zelda ?",
       "seconds": 20,
       "choices": [
-        {"text": "Samus"},
-        {"text": "Ganon"},
-        {"text": "Kirby"},
-        {"text": "Link", "correct": true},
-        {"text": "Mario"},
-        {"text": "Zelda"}
-      ]
+        {
+          "text": "Samus"
+        },
+        {
+          "text": "Ganon"
+        },
+        {
+          "text": "Kirby"
+        },
+        {
+          "text": "Link",
+          "correct": true
+        },
+        {
+          "text": "Mario"
+        },
+        {
+          "text": "Zelda"
+        }
+      ],
+      "explication": "Link est le héros de la série ; Zelda est la princesse qu'il sauve et Ganon son ennemi. Samus, Kirby et Mario viennent d'autres séries Nintendo."
     },
     {
       "id": "ad29",
@@ -335,165 +649,321 @@
       "image": "/quiz/annees-80-90-2000/ad29.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "DVD"},
-        {"text": "Betamax"},
-        {"text": "VHS", "correct": true},
-        {"text": "Blu-ray"}
-      ]
+        {
+          "text": "DVD"
+        },
+        {
+          "text": "Betamax"
+        },
+        {
+          "text": "VHS",
+          "correct": true
+        },
+        {
+          "text": "Blu-ray"
+        }
+      ],
+      "explication": "La VHS (JVC, 1976) l'emporte sur le Betamax de Sony dans la « guerre des formats » des années 80 et équipe presque tous les foyers."
     },
     {
       "id": "ad30",
       "text": "Quelle chanson de Los del Río (1996) a lancé une danse planétaire ?",
       "seconds": 12,
       "choices": [
-        {"text": "Gangnam Style"},
-        {"text": "Macarena", "correct": true},
-        {"text": "Lambada"}
-      ]
+        {
+          "text": "Gangnam Style"
+        },
+        {
+          "text": "Macarena",
+          "correct": true
+        },
+        {
+          "text": "Lambada"
+        }
+      ],
+      "explication": "« Macarena » de Los del Río, sorti en 1993, devient un tube mondial en 1996 grâce à un remix, et sa chorégraphie fait le tour du monde."
     },
     {
       "id": "ad31",
       "text": "Lesquels de ces films ont été réalisés par Steven Spielberg ?",
       "seconds": 25,
       "choices": [
-        {"text": "E.T. l'extra-terrestre", "correct": true},
-        {"text": "Matrix"},
-        {"text": "Indiana Jones (1981)", "correct": true},
-        {"text": "Retour vers le futur"},
-        {"text": "Titanic"},
-        {"text": "Jurassic Park", "correct": true}
-      ]
+        {
+          "text": "E.T. l'extra-terrestre",
+          "correct": true
+        },
+        {
+          "text": "Matrix"
+        },
+        {
+          "text": "Indiana Jones (1981)",
+          "correct": true
+        },
+        {
+          "text": "Retour vers le futur"
+        },
+        {
+          "text": "Titanic"
+        },
+        {
+          "text": "Jurassic Park",
+          "correct": true
+        }
+      ],
+      "explication": "Spielberg a réalisé « E.T. » (1982), « Les Aventuriers de l'arche perdue » (1981) et « Jurassic Park » (1993). Zemeckis, Cameron et les Wachowski signent les autres."
     },
     {
       "id": "ad32",
       "text": "Qui a présenté « Qui veut gagner des millions ? » sur TF1 dès 2000 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Christophe Dechavanne"},
-        {"text": "Arthur"},
-        {"text": "Nagui"},
-        {"text": "Jean-Pierre Foucault", "correct": true}
-      ]
+        {
+          "text": "Christophe Dechavanne"
+        },
+        {
+          "text": "Arthur"
+        },
+        {
+          "text": "Nagui"
+        },
+        {
+          "text": "Jean-Pierre Foucault",
+          "correct": true
+        }
+      ],
+      "explication": "Jean-Pierre Foucault présente sur TF1, à partir de 2000, la version française du jeu britannique « Who Wants to Be a Millionaire? »."
     },
     {
       "id": "ad34",
       "text": "En quelle année YouTube est-il né ?",
       "seconds": 15,
       "choices": [
-        {"text": "2008"},
-        {"text": "2005", "correct": true},
-        {"text": "2010"},
-        {"text": "2002"}
-      ]
+        {
+          "text": "2008"
+        },
+        {
+          "text": "2005",
+          "correct": true
+        },
+        {
+          "text": "2010"
+        },
+        {
+          "text": "2002"
+        }
+      ],
+      "explication": "YouTube est fondé en février 2005 par trois anciens de PayPal. Google le rachète dès 2006."
     },
     {
       "id": "ad35",
       "text": "Lesquels sont des films d'animation Disney des années 90 ?",
       "seconds": 25,
       "choices": [
-        {"text": "L'Âge de glace"},
-        {"text": "Pocahontas", "correct": true},
-        {"text": "Shrek"},
-        {"text": "Aladdin", "correct": true},
-        {"text": "Le Roi lion", "correct": true},
-        {"text": "Kung Fu Panda"}
-      ]
+        {
+          "text": "L'Âge de glace"
+        },
+        {
+          "text": "Pocahontas",
+          "correct": true
+        },
+        {
+          "text": "Shrek"
+        },
+        {
+          "text": "Aladdin",
+          "correct": true
+        },
+        {
+          "text": "Le Roi lion",
+          "correct": true
+        },
+        {
+          "text": "Kung Fu Panda"
+        }
+      ],
+      "explication": "Aladdin (1992), Le Roi lion (1994) et Pocahontas (1995) sont des Disney des années 90. Les trois autres viennent de DreamWorks et de Blue Sky."
     },
     {
       "id": "ad36",
       "text": "En quelle année les pièces et billets en euros ont-ils circulé en France ?",
       "seconds": 15,
       "choices": [
-        {"text": "1999"},
-        {"text": "2000"},
-        {"text": "2002", "correct": true},
-        {"text": "2005"}
-      ]
+        {
+          "text": "1999"
+        },
+        {
+          "text": "2000"
+        },
+        {
+          "text": "2002",
+          "correct": true
+        },
+        {
+          "text": "2005"
+        }
+      ],
+      "explication": "L'euro fiduciaire circule le 1er janvier 2002 ; auparavant, il n'existait que sous forme scripturale depuis 1999."
     },
     {
       "id": "ad37",
       "text": "Que glissait-on dans une cabine téléphonique publique pour payer l'appel ?",
       "seconds": 20,
       "choices": [
-        {"text": "Une disquette"},
-        {"text": "Une carte postale"},
-        {"text": "Un ticket de métro"},
-        {"text": "Une télécarte", "correct": true}
-      ]
+        {
+          "text": "Une disquette"
+        },
+        {
+          "text": "Une carte postale"
+        },
+        {
+          "text": "Un ticket de métro"
+        },
+        {
+          "text": "Une télécarte",
+          "correct": true
+        }
+      ],
+      "explication": "La télécarte à puce, lancée par France Télécom en 1983, remplace les pièces dans les cabines téléphoniques publiques."
     },
     {
       "id": "ad38",
       "text": "Quel titre de Gala a été un tube mondial en 1996 ?",
       "seconds": 12,
       "choices": [
-        {"text": "Wannabe"},
-        {"text": "Dancing Queen"},
-        {"text": "Freed from Desire", "correct": true}
-      ]
+        {
+          "text": "Wannabe"
+        },
+        {
+          "text": "Dancing Queen"
+        },
+        {
+          "text": "Freed from Desire",
+          "correct": true
+        }
+      ],
+      "explication": "Gala, chanteuse italienne, sort « Freed from Desire » en 1996 ; ce tube dance est ensuite repris dans de nombreux stades."
     },
     {
       "id": "ad39",
       "text": "En quelle année Google a-t-il été fondé ?",
       "seconds": 15,
       "choices": [
-        {"text": "1998", "correct": true},
-        {"text": "2001"},
-        {"text": "2004"},
-        {"text": "1994"}
-      ]
+        {
+          "text": "1998",
+          "correct": true
+        },
+        {
+          "text": "2001"
+        },
+        {
+          "text": "2004"
+        },
+        {
+          "text": "1994"
+        }
+      ],
+      "explication": "Larry Page et Sergey Brin fondent Google en septembre 1998, alors qu'ils sont doctorants à l'université Stanford."
     },
     {
       "id": "ad40",
       "text": "Quel baladeur numérique, lancé en 2001 par Apple, a popularisé les fichiers MP3 ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le Walkman"},
-        {"text": "L'iPod", "correct": true},
-        {"text": "Le MiniDisc"},
-        {"text": "Le Discman"}
-      ]
+        {
+          "text": "Le Walkman"
+        },
+        {
+          "text": "L'iPod",
+          "correct": true
+        },
+        {
+          "text": "Le MiniDisc"
+        },
+        {
+          "text": "Le Discman"
+        }
+      ],
+      "explication": "Apple lance l'iPod en octobre 2001 : ce baladeur à disque dur promet « 1 000 chansons dans la poche » et popularise le MP3."
     },
     {
       "id": "ad41",
       "text": "En quelle année est sorti le premier film du Seigneur des anneaux ?",
       "seconds": 15,
       "choices": [
-        {"text": "2005"},
-        {"text": "2003"},
-        {"text": "2001", "correct": true},
-        {"text": "1999"}
-      ]
+        {
+          "text": "2005"
+        },
+        {
+          "text": "2003"
+        },
+        {
+          "text": "2001",
+          "correct": true
+        },
+        {
+          "text": "1999"
+        }
+      ],
+      "explication": "« La Communauté de l'anneau » de Peter Jackson sort fin 2001. Les deux autres volets suivent en 2002 et 2003."
     },
     {
       "id": "ad42",
       "text": "Lesquelles de ces monnaies ont été remplacées par l'euro en 2002 ?",
       "seconds": 25,
       "choices": [
-        {"text": "La peseta", "correct": true},
-        {"text": "La livre sterling"},
-        {"text": "Le dollar"},
-        {"text": "Le franc suisse"},
-        {"text": "Le mark allemand", "correct": true},
-        {"text": "La lire", "correct": true}
-      ]
+        {
+          "text": "La peseta",
+          "correct": true
+        },
+        {
+          "text": "La livre sterling"
+        },
+        {
+          "text": "Le dollar"
+        },
+        {
+          "text": "Le franc suisse"
+        },
+        {
+          "text": "Le mark allemand",
+          "correct": true
+        },
+        {
+          "text": "La lire",
+          "correct": true
+        }
+      ],
+      "explication": "En 2002, la peseta, le mark et la lire cèdent la place à l'euro. La livre sterling, le dollar et le franc suisse ne sont pas concernés."
     },
     {
       "id": "ad43",
       "text": "La console PlayStation est fabriquée par Nintendo.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "La PlayStation est une console de Sony, lancée en 1994. Nintendo fabrique la Super Nintendo, la Nintendo 64 ou la GameCube."
     },
     {
       "id": "ad44",
       "text": "Le DVD est apparu avant le CD audio.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Le CD audio date de 1982 et le DVD de 1996-1997 : le DVD arrive donc une quinzaine d'années plus tard."
     },
     {
       "id": "ad45",
@@ -501,46 +971,92 @@
       "image": "/quiz/annees-80-90-2000/ad45.png",
       "seconds": 20,
       "choices": [
-        {"text": "PSP"},
-        {"text": "Game Gear"},
-        {"text": "Atari Lynx"},
-        {"text": "Game Boy", "correct": true}
-      ]
+        {
+          "text": "PSP"
+        },
+        {
+          "text": "Game Gear"
+        },
+        {
+          "text": "Atari Lynx"
+        },
+        {
+          "text": "Game Boy",
+          "correct": true
+        }
+      ],
+      "explication": "La Game Boy de Nintendo sort en 1989 avec son écran monochrome vert olive, livrée avec « Tetris »."
     },
     {
       "id": "ad46",
       "text": "Quel groupe français a chanté « L'Aventurier » en 1982 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Indochine", "correct": true},
-        {"text": "Téléphone"},
-        {"text": "Noir Désir"},
-        {"text": "Bérurier Noir"}
-      ]
+        {
+          "text": "Indochine",
+          "correct": true
+        },
+        {
+          "text": "Téléphone"
+        },
+        {
+          "text": "Noir Désir"
+        },
+        {
+          "text": "Bérurier Noir"
+        }
+      ],
+      "explication": "« L'Aventurier » est le premier grand succès d'Indochine, mené par Nicola Sirkis : le titre donne son nom à l'album de 1982."
     },
     {
       "id": "ad47",
       "text": "Qui a chanté « Aïcha » en 1996 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Faudel"},
-        {"text": "Khaled", "correct": true},
-        {"text": "Cheb Mami"},
-        {"text": "Idir"}
-      ]
+        {
+          "text": "Faudel"
+        },
+        {
+          "text": "Khaled",
+          "correct": true
+        },
+        {
+          "text": "Cheb Mami"
+        },
+        {
+          "text": "Idir"
+        }
+      ],
+      "explication": "Khaled chante « Aïcha », écrite par Jean-Jacques Goldman, en 1996 : le titre est un énorme succès dans tout le monde francophone."
     },
     {
       "id": "ad48",
       "text": "Lesquels de ces sites sont nés dans les années 2000 ?",
       "seconds": 25,
       "choices": [
-        {"text": "Google"},
-        {"text": "Facebook", "correct": true},
-        {"text": "TikTok"},
-        {"text": "Wikipédia", "correct": true},
-        {"text": "YouTube", "correct": true},
-        {"text": "Instagram"}
-      ]
+        {
+          "text": "Google"
+        },
+        {
+          "text": "Facebook",
+          "correct": true
+        },
+        {
+          "text": "TikTok"
+        },
+        {
+          "text": "Wikipédia",
+          "correct": true
+        },
+        {
+          "text": "YouTube",
+          "correct": true
+        },
+        {
+          "text": "Instagram"
+        }
+      ],
+      "explication": "Wikipédia (2001), Facebook (2004) et YouTube (2005) naissent dans les années 2000. Google date de 1998, Instagram de 2010 et TikTok de 2016."
     },
     {
       "id": "ad49",
@@ -548,34 +1064,66 @@
       "image": "/quiz/annees-80-90-2000/ad49.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Le fax"},
-        {"text": "Le répondeur"},
-        {"text": "Le Minitel", "correct": true},
-        {"text": "Le bipeur"}
-      ]
+        {
+          "text": "Le fax"
+        },
+        {
+          "text": "Le répondeur"
+        },
+        {
+          "text": "Le Minitel",
+          "correct": true
+        },
+        {
+          "text": "Le bipeur"
+        }
+      ],
+      "explication": "Le Minitel, lancé par France Télécom en 1980, permettait de consulter l'annuaire (3611) et de nombreux services. Il s'est arrêté en 2012."
     },
     {
       "id": "ad50",
       "text": "Quel pays a organisé la Coupe du monde de football 2002 avec le Japon ?",
       "seconds": 20,
       "choices": [
-        {"text": "Les États-Unis"},
-        {"text": "Le Brésil"},
-        {"text": "La Thaïlande"},
-        {"text": "La Chine"},
-        {"text": "La Corée du Sud", "correct": true},
-        {"text": "L'Allemagne"}
-      ]
+        {
+          "text": "Les États-Unis"
+        },
+        {
+          "text": "Le Brésil"
+        },
+        {
+          "text": "La Thaïlande"
+        },
+        {
+          "text": "La Chine"
+        },
+        {
+          "text": "La Corée du Sud",
+          "correct": true
+        },
+        {
+          "text": "L'Allemagne"
+        }
+      ],
+      "explication": "La Coupe du monde 2002 est la première organisée en Asie, co-organisée par la Corée du Sud et le Japon."
     },
     {
       "id": "ad51",
       "text": "Quel animal est Sonic, la mascotte de Sega née en 1991 ?",
       "seconds": 12,
       "choices": [
-        {"text": "Un hérisson", "correct": true},
-        {"text": "Un renard"},
-        {"text": "Un lapin"}
-      ]
+        {
+          "text": "Un hérisson",
+          "correct": true
+        },
+        {
+          "text": "Un renard"
+        },
+        {
+          "text": "Un lapin"
+        }
+      ],
+      "explication": "Sonic the Hedgehog, hérisson bleu ultra-rapide né en 1991 sur Mega Drive, est la mascotte de Sega face à Mario."
     },
     {
       "id": "ad52",
@@ -583,43 +1131,83 @@
       "image": "/quiz/annees-80-90-2000/ad52.jpg",
       "seconds": 17,
       "choices": [
-        {"text": "Un reflex numérique"},
-        {"text": "Un appareil jetable", "correct": true},
-        {"text": "Un Polaroid"}
-      ]
+        {
+          "text": "Un reflex numérique"
+        },
+        {
+          "text": "Un appareil jetable",
+          "correct": true
+        },
+        {
+          "text": "Un Polaroid"
+        }
+      ],
+      "explication": "L'appareil jetable est vendu avec sa pellicule déjà chargée ; on le rapporte au laboratoire après usage. Il était très courant dans les années 90."
     },
     {
       "id": "ad53",
       "text": "Lesquels sont des jouets de la fin des années 90 et du début des années 2000 ?",
       "seconds": 25,
       "choices": [
-        {"text": "Beyblade", "correct": true},
-        {"text": "Fidget spinner"},
-        {"text": "Tamagotchi", "correct": true},
-        {"text": "Furby", "correct": true},
-        {"text": "Hoverboard"},
-        {"text": "Loom bands"}
-      ]
+        {
+          "text": "Beyblade",
+          "correct": true
+        },
+        {
+          "text": "Fidget spinner"
+        },
+        {
+          "text": "Tamagotchi",
+          "correct": true
+        },
+        {
+          "text": "Furby",
+          "correct": true
+        },
+        {
+          "text": "Hoverboard"
+        },
+        {
+          "text": "Loom bands"
+        }
+      ],
+      "explication": "Tamagotchi (1996), Furby (1998) et Beyblade (fin des années 90) sont des jouets de l'époque. Fidget spinner, hoverboard et loom bands datent des années 2010."
     },
     {
       "id": "ad54",
       "text": "Le mur de Berlin est tombé en 1989.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le mur de Berlin tombe le 9 novembre 1989, ce qui ouvre la voie à la réunification de l'Allemagne en 1990."
     },
     {
       "id": "ad55",
       "text": "Quel album de Michael Jackson, sorti en 1982, est l'un des plus vendus au monde ?",
       "seconds": 15,
       "choices": [
-        {"text": "Bad"},
-        {"text": "Off the Wall"},
-        {"text": "Dangerous"},
-        {"text": "Thriller", "correct": true}
-      ]
+        {
+          "text": "Bad"
+        },
+        {
+          "text": "Off the Wall"
+        },
+        {
+          "text": "Dangerous"
+        },
+        {
+          "text": "Thriller",
+          "correct": true
+        }
+      ],
+      "explication": "« Thriller » (1982), avec « Billie Jean » et « Beat It », s'est vendu à plus de 70 millions d'exemplaires : c'est l'un des albums les plus vendus de l'histoire."
     },
     {
       "id": "ad56",
@@ -627,45 +1215,89 @@
       "image": "/quiz/annees-80-90-2000/ad56.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "54", "correct": true},
-        {"text": "36"},
-        {"text": "64"},
-        {"text": "27"}
-      ]
+        {
+          "text": "54",
+          "correct": true
+        },
+        {
+          "text": "36"
+        },
+        {
+          "text": "64"
+        },
+        {
+          "text": "27"
+        }
+      ],
+      "explication": "Chaque face du cube compte 3 × 3 = 9 petits carrés, et le cube a 6 faces : 9 × 6 = 54 carrés colorés."
     },
     {
       "id": "ad57",
       "text": "Quel film de 1995 est le premier long-métrage entièrement en images de synthèse ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le Roi lion"},
-        {"text": "Toy Story", "correct": true},
-        {"text": "Les Aventures de Tintin"},
-        {"text": "Shrek"}
-      ]
+        {
+          "text": "Le Roi lion"
+        },
+        {
+          "text": "Toy Story",
+          "correct": true
+        },
+        {
+          "text": "Les Aventures de Tintin"
+        },
+        {
+          "text": "Shrek"
+        }
+      ],
+      "explication": "« Toy Story » (Pixar et Disney, 1995), réalisé par John Lasseter, est le premier long-métrage entièrement en images de synthèse."
     },
     {
       "id": "ad58",
       "text": "Lesquels de ces films sont sortis dans les années 80 ?",
       "seconds": 25,
       "choices": [
-        {"text": "SOS Fantômes", "correct": true},
-        {"text": "Retour vers le futur", "correct": true},
-        {"text": "Titanic"},
-        {"text": "Matrix"},
-        {"text": "E.T. l'extra-terrestre", "correct": true},
-        {"text": "Jurassic Park"}
-      ]
+        {
+          "text": "SOS Fantômes",
+          "correct": true
+        },
+        {
+          "text": "Retour vers le futur",
+          "correct": true
+        },
+        {
+          "text": "Titanic"
+        },
+        {
+          "text": "Matrix"
+        },
+        {
+          "text": "E.T. l'extra-terrestre",
+          "correct": true
+        },
+        {
+          "text": "Jurassic Park"
+        }
+      ],
+      "explication": "SOS Fantômes (1984), E.T. (1982) et Retour vers le futur (1985) sont des années 80. Titanic, Matrix et Jurassic Park datent des années 90."
     },
     {
       "id": "ad59",
       "text": "Quelle émission de Canal+ parodiait l'actualité avec des marionnettes ?",
       "seconds": 12,
       "choices": [
-        {"text": "Les Nuls"},
-        {"text": "Le Bigdil"},
-        {"text": "Les Guignols de l'info", "correct": true}
-      ]
+        {
+          "text": "Les Nuls"
+        },
+        {
+          "text": "Le Bigdil"
+        },
+        {
+          "text": "Les Guignols de l'info",
+          "correct": true
+        }
+      ],
+      "explication": "« Les Guignols de l'info », diffusés sur Canal+ de 1988 à 2018, parodient l'actualité avec des marionnettes en latex."
     },
     {
       "id": "ad60",
@@ -673,113 +1305,223 @@
       "image": "/quiz/annees-80-90-2000/ad60.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Le fax"},
-        {"text": "La cassette"},
-        {"text": "La clé USB", "correct": true},
-        {"text": "Le Minitel"}
-      ]
+        {
+          "text": "Le fax"
+        },
+        {
+          "text": "La cassette"
+        },
+        {
+          "text": "La clé USB",
+          "correct": true
+        },
+        {
+          "text": "Le Minitel"
+        }
+      ],
+      "explication": "La clé USB, apparue vers 2000, offre bien plus de place que la disquette (1,44 Mo) et la remplace dans les années 2000."
     },
     {
       "id": "ad61",
       "text": "Quel véhicule sert de machine à voyager dans le temps dans Retour vers le futur ?",
       "seconds": 12,
       "choices": [
-        {"text": "Une DeLorean", "correct": true},
-        {"text": "Une Mustang"},
-        {"text": "Une Cadillac"}
-      ]
+        {
+          "text": "Une DeLorean",
+          "correct": true
+        },
+        {
+          "text": "Une Mustang"
+        },
+        {
+          "text": "Une Cadillac"
+        }
+      ],
+      "explication": "Dans la trilogie, le docteur Emmett Brown transforme une DeLorean DMC-12 en machine à voyager dans le temps, qui doit atteindre 88 miles à l'heure."
     },
     {
       "id": "ad62",
       "text": "Quelle marque a lancé les baskets « Air Jordan » en 1985 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Reebok"},
-        {"text": "Puma"},
-        {"text": "Adidas"},
-        {"text": "Nike", "correct": true}
-      ]
+        {
+          "text": "Reebok"
+        },
+        {
+          "text": "Puma"
+        },
+        {
+          "text": "Adidas"
+        },
+        {
+          "text": "Nike",
+          "correct": true
+        }
+      ],
+      "explication": "Nike signe avec Michael Jordan en 1984 et lance la première Air Jordan en 1985, devenue une ligne culte."
     },
     {
       "id": "ad63",
       "text": "Lesquels sont des personnages de la série Friends ?",
       "seconds": 25,
       "choices": [
-        {"text": "Frasier"},
-        {"text": "Phoebe", "correct": true},
-        {"text": "Ross", "correct": true},
-        {"text": "Jerry"},
-        {"text": "Elaine"},
-        {"text": "Monica", "correct": true}
-      ]
+        {
+          "text": "Frasier"
+        },
+        {
+          "text": "Phoebe",
+          "correct": true
+        },
+        {
+          "text": "Ross",
+          "correct": true
+        },
+        {
+          "text": "Jerry"
+        },
+        {
+          "text": "Elaine"
+        },
+        {
+          "text": "Monica",
+          "correct": true
+        }
+      ],
+      "explication": "Phoebe, Ross et Monica sont des personnages de Friends (1994-2004), avec Rachel, Chandler et Joey. Les autres noms viennent d'autres sitcoms."
     },
     {
       "id": "ad64",
       "text": "De quelle époque viennent les héros des Visiteurs (1993) ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le Moyen Âge", "correct": true},
-        {"text": "La Renaissance"},
-        {"text": "L'Antiquité"},
-        {"text": "La Préhistoire"}
-      ]
+        {
+          "text": "Le Moyen Âge",
+          "correct": true
+        },
+        {
+          "text": "La Renaissance"
+        },
+        {
+          "text": "L'Antiquité"
+        },
+        {
+          "text": "La Préhistoire"
+        }
+      ],
+      "explication": "Godefroy de Montmirail et son écuyer Jacquouille quittent le Moyen Âge (1122) pour le XXe siècle dans le film de Jean-Marie Poiré (1993)."
     },
     {
       "id": "ad65",
       "text": "Quel jeu culte, créé en 1984 par Alexeï Pajitnov, fait tomber des pièces géométriques ?",
       "seconds": 20,
       "choices": [
-        {"text": "Space Invaders"},
-        {"text": "Tetris", "correct": true},
-        {"text": "Pac-Man"},
-        {"text": "Pong"}
-      ]
+        {
+          "text": "Space Invaders"
+        },
+        {
+          "text": "Tetris",
+          "correct": true
+        },
+        {
+          "text": "Pac-Man"
+        },
+        {
+          "text": "Pong"
+        }
+      ],
+      "explication": "Alexeï Pajitnov crée Tetris en 1984 à Moscou. Nintendo le diffuse dans le monde entier avec la Game Boy en 1989."
     },
     {
       "id": "ad66",
       "text": "Quel phénomène a été observé dans le nord de la France en août 1999 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Une aurore boréale"},
-        {"text": "Le passage d'une comète"},
-        {"text": "Une éclipse totale de Soleil", "correct": true},
-        {"text": "Une pluie d'étoiles filantes"}
-      ]
+        {
+          "text": "Une aurore boréale"
+        },
+        {
+          "text": "Le passage d'une comète"
+        },
+        {
+          "text": "Une éclipse totale de Soleil",
+          "correct": true
+        },
+        {
+          "text": "Une pluie d'étoiles filantes"
+        }
+      ],
+      "explication": "L'éclipse totale de Soleil du 11 août 1999 a traversé le nord de la France (Normandie, Picardie, Champagne) et attiré des millions d'observateurs."
     },
     {
       "id": "ad67",
       "text": "Quelle émission de TF1 a fait découvrir les dessins animés japonais aux jeunes Français ?",
       "seconds": 15,
       "choices": [
-        {"text": "Salut les Musclés"},
-        {"text": "Récré A2"},
-        {"text": "Le Disney Club"},
-        {"text": "Le Club Dorothée", "correct": true}
-      ]
+        {
+          "text": "Salut les Musclés"
+        },
+        {
+          "text": "Récré A2"
+        },
+        {
+          "text": "Le Disney Club"
+        },
+        {
+          "text": "Le Club Dorothée",
+          "correct": true
+        }
+      ],
+      "explication": "Le Club Dorothée, animé par Dorothée sur TF1 de 1987 à 1997, diffuse « Dragon Ball », « Les Chevaliers du Zodiaque » et bien d'autres animes japonais."
     },
     {
       "id": "ad69",
       "text": "Lesquels de ces groupes sont britanniques ?",
       "seconds": 25,
       "choices": [
-        {"text": "Wham!", "correct": true},
-        {"text": "a-ha"},
-        {"text": "Spice Girls", "correct": true},
-        {"text": "Duran Duran", "correct": true},
-        {"text": "U2"},
-        {"text": "ABBA"}
-      ]
+        {
+          "text": "Wham!",
+          "correct": true
+        },
+        {
+          "text": "a-ha"
+        },
+        {
+          "text": "Spice Girls",
+          "correct": true
+        },
+        {
+          "text": "Duran Duran",
+          "correct": true
+        },
+        {
+          "text": "U2"
+        },
+        {
+          "text": "ABBA"
+        }
+      ],
+      "explication": "Wham!, Duran Duran et les Spice Girls sont britanniques. a-ha est norvégien, U2 irlandais et ABBA suédois."
     },
     {
       "id": "ad70",
       "text": "Quelle émission de M6 a lancé la télé-réalité en France en 2001 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Koh-Lanta"},
-        {"text": "Loft Story", "correct": true},
-        {"text": "Star Academy"},
-        {"text": "Fort Boyard"}
-      ]
+        {
+          "text": "Koh-Lanta"
+        },
+        {
+          "text": "Loft Story",
+          "correct": true
+        },
+        {
+          "text": "Star Academy"
+        },
+        {
+          "text": "Fort Boyard"
+        }
+      ],
+      "explication": "« Loft Story », version française de « Big Brother », démarre sur M6 en avril 2001 et lance la télé-réalité en France."
     },
     {
       "id": "ad71",
@@ -787,353 +1529,2087 @@
       "image": "/quiz/annees-80-90-2000/ad71.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Un lecteur MP3"},
-        {"text": "Un dictaphone numérique"},
-        {"text": "Un baladeur à cassettes", "correct": true},
-        {"text": "Un lecteur de CD"}
-      ]
+        {
+          "text": "Un lecteur MP3"
+        },
+        {
+          "text": "Un dictaphone numérique"
+        },
+        {
+          "text": "Un baladeur à cassettes",
+          "correct": true
+        },
+        {
+          "text": "Un lecteur de CD"
+        }
+      ],
+      "explication": "Le baladeur à cassettes, popularisé par le Walkman de Sony (1979), lit des cassettes audio avec des écouteurs légers : l'objet des années 80."
     },
     {
       "id": "ad72",
       "text": "Quelle ville a accueilli les Jeux olympiques d'été de 2000 ?",
       "seconds": 20,
       "choices": [
-        {"text": "Pékin"},
-        {"text": "Athènes"},
-        {"text": "Barcelone"},
-        {"text": "Londres"},
-        {"text": "Atlanta"},
-        {"text": "Sydney", "correct": true}
-      ]
+        {
+          "text": "Pékin"
+        },
+        {
+          "text": "Athènes"
+        },
+        {
+          "text": "Barcelone"
+        },
+        {
+          "text": "Londres"
+        },
+        {
+          "text": "Atlanta"
+        },
+        {
+          "text": "Sydney",
+          "correct": true
+        }
+      ],
+      "explication": "Sydney accueille les Jeux de l'an 2000, du 15 septembre au 1er octobre. Athènes a suivi en 2004, Pékin en 2008."
     },
     {
       "id": "ad73",
       "text": "Facebook a été lancé avant YouTube.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Facebook est lancé en février 2004 et YouTube en février 2005 : Facebook arrive donc environ un an plus tôt."
     },
     {
       "id": "ad74",
       "text": "Qui chantait « Like a Virgin » en 1984 ?",
       "seconds": 12,
       "choices": [
-        {"text": "Whitney Houston"},
-        {"text": "Madonna", "correct": true},
-        {"text": "Cyndi Lauper"}
-      ]
+        {
+          "text": "Whitney Houston"
+        },
+        {
+          "text": "Madonna",
+          "correct": true
+        },
+        {
+          "text": "Cyndi Lauper"
+        }
+      ],
+      "explication": "Madonna sort « Like a Virgin » en 1984 ; sa prestation en robe de mariée aux MTV Video Music Awards de cette année-là a marqué les esprits."
     },
     {
       "id": "ad75",
       "text": "Lesquels sont des films d'animation Pixar ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le Roi lion"},
-        {"text": "Le Monde de Nemo", "correct": true},
-        {"text": "Monstres & Cie", "correct": true},
-        {"text": "Aladdin"},
-        {"text": "Toy Story", "correct": true},
-        {"text": "Shrek"}
-      ]
+        {
+          "text": "Le Roi lion"
+        },
+        {
+          "text": "Le Monde de Nemo",
+          "correct": true
+        },
+        {
+          "text": "Monstres & Cie",
+          "correct": true
+        },
+        {
+          "text": "Aladdin"
+        },
+        {
+          "text": "Toy Story",
+          "correct": true
+        },
+        {
+          "text": "Shrek"
+        }
+      ],
+      "explication": "Toy Story (1995), Monstres & Cie (2001) et Le Monde de Nemo (2003) sont des Pixar. Le Roi lion et Aladdin sont des Disney, Shrek vient de DreamWorks."
     },
     {
       "id": "ad76",
       "text": "Quel appareil envoyait une copie de document papier par la ligne téléphonique ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le modem"},
-        {"text": "Le scanner"},
-        {"text": "L'imprimante"},
-        {"text": "Le fax", "correct": true}
-      ]
+        {
+          "text": "Le modem"
+        },
+        {
+          "text": "Le scanner"
+        },
+        {
+          "text": "L'imprimante"
+        },
+        {
+          "text": "Le fax",
+          "correct": true
+        }
+      ],
+      "explication": "Le fax numérise une page papier et l'envoie par la ligne téléphonique à un autre fax, qui l'imprime ; il est très répandu dans les bureaux."
     },
     {
       "id": "ad77",
       "text": "Quel joueur a marqué deux buts de la tête en finale de la Coupe du monde 1998 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Zinédine Zidane", "correct": true},
-        {"text": "Thierry Henry"},
-        {"text": "Didier Deschamps"},
-        {"text": "Youri Djorkaeff"}
-      ]
+        {
+          "text": "Zinédine Zidane",
+          "correct": true
+        },
+        {
+          "text": "Thierry Henry"
+        },
+        {
+          "text": "Didier Deschamps"
+        },
+        {
+          "text": "Youri Djorkaeff"
+        }
+      ],
+      "explication": "Zidane marque de la tête, sur deux corners, en première mi-temps de la finale du 12 juillet 1998, gagnée 3-0 par la France contre le Brésil."
     },
     {
       "id": "ad78",
       "text": "Shrek est sorti au cinéma en 2001.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "DreamWorks sort « Shrek » en 2001 ; le film remporte le premier Oscar du meilleur film d'animation, remis en 2002."
     },
     {
       "id": "ad79",
       "text": "Windows 95 est sorti en 1995.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Windows 95 sort le 24 août 1995 et introduit le menu Démarrer et la barre des tâches."
     },
     {
       "id": "ad80",
       "text": "Le Walkman, baladeur à cassettes, a été lancé par Sony.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Sony lance le Walkman en 1979 : ce petit lecteur de cassettes inaugure l'ère de la musique portable."
     },
     {
       "id": "ad81",
       "text": "L'iPhone est sorti en 2007.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Steve Jobs présente l'iPhone en janvier 2007 ; il est commercialisé aux États-Unis en juin 2007."
     },
     {
       "id": "ad82",
       "text": "La Coupe du monde de football 1998 a été remportée par le Brésil.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "En 1998, c'est la France, et non le Brésil, qui gagne : elle bat le Brésil 3-0 en finale au Stade de France."
     },
     {
       "id": "ad83",
       "text": "Qui a chanté « Billie Jean » en 1983 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Michael Jackson", "correct": true},
-        {"text": "Prince"},
-        {"text": "Lionel Richie"},
-        {"text": "Stevie Wonder"}
-      ]
+        {
+          "text": "Michael Jackson",
+          "correct": true
+        },
+        {
+          "text": "Prince"
+        },
+        {
+          "text": "Lionel Richie"
+        },
+        {
+          "text": "Stevie Wonder"
+        }
+      ],
+      "explication": "« Billie Jean », extrait de « Thriller », sort en single début 1983 ; Michael Jackson y exécute son célèbre moonwalk à la télévision."
     },
     {
       "id": "ad84",
       "text": "Quel groupe a chanté « I Want It That Way » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Take That"},
-        {"text": "Westlife"},
-        {"text": "Les 2Be3"},
-        {"text": "Backstreet Boys", "correct": true}
-      ]
+        {
+          "text": "Take That"
+        },
+        {
+          "text": "Westlife"
+        },
+        {
+          "text": "Les 2Be3"
+        },
+        {
+          "text": "Backstreet Boys",
+          "correct": true
+        }
+      ],
+      "explication": "« I Want It That Way » (1999) est le plus grand tube des Backstreet Boys, boys band américain formé à Orlando en 1993."
     },
     {
       "id": "ad85",
       "text": "Quel acteur joue Jack Dawson dans « Titanic » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Brad Pitt"},
-        {"text": "Matt Damon"},
-        {"text": "Leonardo DiCaprio", "correct": true},
-        {"text": "Tom Cruise"}
-      ]
+        {
+          "text": "Brad Pitt"
+        },
+        {
+          "text": "Matt Damon"
+        },
+        {
+          "text": "Leonardo DiCaprio",
+          "correct": true
+        },
+        {
+          "text": "Tom Cruise"
+        }
+      ],
+      "explication": "Leonardo DiCaprio joue Jack Dawson dans « Titanic » de James Cameron (1997), face à Kate Winslet."
     },
     {
       "id": "ad86",
       "text": "Quelle famille jaune est apparue en série télé en 1989 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Les Pierrafeu"},
-        {"text": "Les Simpson", "correct": true},
-        {"text": "Les Griffin"},
-        {"text": "Les Jetson"}
-      ]
+        {
+          "text": "Les Pierrafeu"
+        },
+        {
+          "text": "Les Simpson",
+          "correct": true
+        },
+        {
+          "text": "Les Griffin"
+        },
+        {
+          "text": "Les Jetson"
+        }
+      ],
+      "explication": "« Les Simpson », créés par Matt Groening, débutent sur la chaîne Fox en décembre 1989 ; c'est la plus longue série d'animation américaine."
     },
     {
       "id": "ad87",
       "text": "Qui a réalisé « Pulp Fiction » (1994) ?",
       "seconds": 15,
       "choices": [
-        {"text": "Quentin Tarantino", "correct": true},
-        {"text": "Martin Scorsese"},
-        {"text": "David Fincher"},
-        {"text": "Oliver Stone"}
-      ]
+        {
+          "text": "Quentin Tarantino",
+          "correct": true
+        },
+        {
+          "text": "Martin Scorsese"
+        },
+        {
+          "text": "David Fincher"
+        },
+        {
+          "text": "Oliver Stone"
+        }
+      ],
+      "explication": "Quentin Tarantino réalise « Pulp Fiction » (1994), qui remporte la Palme d'or au Festival de Cannes."
     },
     {
       "id": "ad88",
       "text": "Quel logiciel de messagerie instantanée était très populaire dans les années 2000 ?",
       "seconds": 15,
       "choices": [
-        {"text": "WhatsApp"},
-        {"text": "Snapchat"},
-        {"text": "Telegram"},
-        {"text": "MSN Messenger", "correct": true}
-      ]
+        {
+          "text": "WhatsApp"
+        },
+        {
+          "text": "Snapchat"
+        },
+        {
+          "text": "Telegram"
+        },
+        {
+          "text": "MSN Messenger",
+          "correct": true
+        }
+      ],
+      "explication": "MSN Messenger, lancé par Microsoft en 1999, domine la messagerie instantanée des années 2000. WhatsApp (2009), Snapchat (2011) et Telegram (2013) arrivent après."
     },
     {
       "id": "ad89",
       "text": "Quelle console Sony est sortie en 2000 ?",
       "seconds": 15,
       "choices": [
-        {"text": "La Xbox"},
-        {"text": "La GameCube"},
-        {"text": "La PlayStation 2", "correct": true},
-        {"text": "La Dreamcast"}
-      ]
+        {
+          "text": "La Xbox"
+        },
+        {
+          "text": "La GameCube"
+        },
+        {
+          "text": "La PlayStation 2",
+          "correct": true
+        },
+        {
+          "text": "La Dreamcast"
+        }
+      ],
+      "explication": "La PlayStation 2 sort en mars 2000 au Japon et en novembre 2000 en Europe ; elle est l'une des consoles les plus vendues de l'histoire."
     },
     {
       "id": "ad90",
       "text": "Quelle console Microsoft est sortie en 2001 ?",
       "seconds": 15,
       "choices": [
-        {"text": "La Wii"},
-        {"text": "La Xbox", "correct": true},
-        {"text": "La PSP"},
-        {"text": "La Dreamcast"}
-      ]
+        {
+          "text": "La Wii"
+        },
+        {
+          "text": "La Xbox",
+          "correct": true
+        },
+        {
+          "text": "La PSP"
+        },
+        {
+          "text": "La Dreamcast"
+        }
+      ],
+      "explication": "Microsoft lance la Xbox en novembre 2001 aux États-Unis (mars 2002 en Europe), avec le jeu « Halo » comme vedette."
     },
     {
       "id": "ad91",
       "text": "Qui a chanté « ...Baby One More Time » en 1998 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Britney Spears", "correct": true},
-        {"text": "Christina Aguilera"},
-        {"text": "Shakira"},
-        {"text": "Mariah Carey"}
-      ]
+        {
+          "text": "Britney Spears",
+          "correct": true
+        },
+        {
+          "text": "Christina Aguilera"
+        },
+        {
+          "text": "Shakira"
+        },
+        {
+          "text": "Mariah Carey"
+        }
+      ],
+      "explication": "Britney Spears sort « ...Baby One More Time » fin 1998, premier single de sa carrière, à 16 ans."
     },
     {
       "id": "ad92",
       "text": "Quelle série suit des maîtres-nageurs sur les plages californiennes ?",
       "seconds": 15,
       "choices": [
-        {"text": "Santa Barbara"},
-        {"text": "Beverly Hills"},
-        {"text": "Dallas"},
-        {"text": "Alerte à Malibu", "correct": true}
-      ]
+        {
+          "text": "Santa Barbara"
+        },
+        {
+          "text": "Beverly Hills"
+        },
+        {
+          "text": "Dallas"
+        },
+        {
+          "text": "Alerte à Malibu",
+          "correct": true
+        }
+      ],
+      "explication": "« Alerte à Malibu » (Baywatch, 1989-2001) suit des sauveteurs des plages de Californie, avec David Hasselhoff et Pamela Anderson."
     },
     {
       "id": "ad93",
       "text": "Quel film de 1999 a pour héros le hacker Neo ?",
       "seconds": 15,
       "choices": [
-        {"text": "Blade"},
-        {"text": "Existenz"},
-        {"text": "Matrix", "correct": true},
-        {"text": "Dark City"}
-      ]
+        {
+          "text": "Blade"
+        },
+        {
+          "text": "Existenz"
+        },
+        {
+          "text": "Matrix",
+          "correct": true
+        },
+        {
+          "text": "Dark City"
+        }
+      ],
+      "explication": "Dans « Matrix » (1999) des Wachowski, le hacker Thomas Anderson, alias Neo (Keanu Reeves), découvre que le monde est une simulation."
     },
     {
       "id": "ad94",
       "text": "Quel pays a remporté la Coupe du monde de football 2006 ?",
       "seconds": 15,
       "choices": [
-        {"text": "La France"},
-        {"text": "L'Italie", "correct": true},
-        {"text": "L'Allemagne"},
-        {"text": "Le Brésil"}
-      ]
+        {
+          "text": "La France"
+        },
+        {
+          "text": "L'Italie",
+          "correct": true
+        },
+        {
+          "text": "L'Allemagne"
+        },
+        {
+          "text": "Le Brésil"
+        }
+      ],
+      "explication": "L'Italie bat la France aux tirs au but (1-1 après prolongation) en finale de la Coupe du monde 2006 à Berlin."
     },
     {
       "id": "ad95",
       "text": "Qui a réalisé et joué dans « Bienvenue chez les Ch'tis » (2008) ?",
       "seconds": 15,
       "choices": [
-        {"text": "Dany Boon", "correct": true},
-        {"text": "Kad Merad"},
-        {"text": "Gad Elmaleh"},
-        {"text": "Jamel Debbouze"}
-      ]
+        {
+          "text": "Dany Boon",
+          "correct": true
+        },
+        {
+          "text": "Kad Merad"
+        },
+        {
+          "text": "Gad Elmaleh"
+        },
+        {
+          "text": "Jamel Debbouze"
+        }
+      ],
+      "explication": "Dany Boon réalise et joue dans « Bienvenue chez les Ch'tis » (2008), avec Kad Merad : plus de 20 millions d'entrées en France."
     },
     {
       "id": "ad96",
       "text": "Quel groupe a chanté « Dragostea Din Tei » en 2003 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Aqua"},
-        {"text": "Vengaboys"},
-        {"text": "Eiffel 65"},
-        {"text": "O-Zone", "correct": true}
-      ]
+        {
+          "text": "Aqua"
+        },
+        {
+          "text": "Vengaboys"
+        },
+        {
+          "text": "Eiffel 65"
+        },
+        {
+          "text": "O-Zone",
+          "correct": true
+        }
+      ],
+      "explication": "Le groupe moldave O-Zone sort « Dragostea din tei » en 2003 ; ce tube, popularisé par le « Numa Numa », fait le tour de l'Europe."
     },
     {
       "id": "ad97",
       "text": "Lesquels sont des albums de Michael Jackson ?",
       "seconds": 25,
       "choices": [
-        {"text": "Purple Rain"},
-        {"text": "Like a Virgin"},
-        {"text": "Bad", "correct": true},
-        {"text": "Dangerous", "correct": true},
-        {"text": "Thriller", "correct": true},
-        {"text": "Nevermind"}
-      ]
+        {
+          "text": "Purple Rain"
+        },
+        {
+          "text": "Like a Virgin"
+        },
+        {
+          "text": "Bad",
+          "correct": true
+        },
+        {
+          "text": "Dangerous",
+          "correct": true
+        },
+        {
+          "text": "Thriller",
+          "correct": true
+        },
+        {
+          "text": "Nevermind"
+        }
+      ],
+      "explication": "Thriller (1982), Bad (1987) et Dangerous (1991) sont de Michael Jackson. Purple Rain est de Prince, Like a Virgin de Madonna, Nevermind de Nirvana."
     },
     {
       "id": "ad98",
       "text": "Lesquelles sont sorties dans les années 2000 ?",
       "seconds": 25,
       "choices": [
-        {"text": "La Xbox", "correct": true},
-        {"text": "La Mega Drive"},
-        {"text": "La GameCube", "correct": true},
-        {"text": "La PlayStation 2", "correct": true},
-        {"text": "L'Atari 2600"},
-        {"text": "La Super Nintendo"}
-      ]
+        {
+          "text": "La Xbox",
+          "correct": true
+        },
+        {
+          "text": "La Mega Drive"
+        },
+        {
+          "text": "La GameCube",
+          "correct": true
+        },
+        {
+          "text": "La PlayStation 2",
+          "correct": true
+        },
+        {
+          "text": "L'Atari 2600"
+        },
+        {
+          "text": "La Super Nintendo"
+        }
+      ],
+      "explication": "PlayStation 2 (2000), Xbox (2001) et GameCube (2001) datent des années 2000. La Mega Drive est de 1988, la Super Nintendo de 1990, l'Atari 2600 de 1977."
     },
     {
       "id": "ad99",
       "text": "Lesquelles de ces séries ont débuté dans les années 90 ?",
       "seconds": 25,
       "choices": [
-        {"text": "Miami Vice"},
-        {"text": "Urgences", "correct": true},
-        {"text": "Dallas"},
-        {"text": "Game of Thrones"},
-        {"text": "X-Files", "correct": true},
-        {"text": "Buffy contre les vampires", "correct": true}
-      ]
+        {
+          "text": "Miami Vice"
+        },
+        {
+          "text": "Urgences",
+          "correct": true
+        },
+        {
+          "text": "Dallas"
+        },
+        {
+          "text": "Game of Thrones"
+        },
+        {
+          "text": "X-Files",
+          "correct": true
+        },
+        {
+          "text": "Buffy contre les vampires",
+          "correct": true
+        }
+      ],
+      "explication": "« X-Files » (1993), « Urgences » (1994) et « Buffy » (1997) débutent dans les années 90. Miami Vice date de 1984, Dallas de 1978 et Game of Thrones de 2011."
     },
     {
       "id": "ad100",
       "text": "Lesquels sont sortis au cinéma dans les années 2000 ?",
       "seconds": 25,
       "choices": [
-        {"text": "Titanic"},
-        {"text": "Shrek", "correct": true},
-        {"text": "Le Seigneur des anneaux", "correct": true},
-        {"text": "Jurassic Park"},
-        {"text": "Retour vers le futur"},
-        {"text": "Gladiator", "correct": true}
-      ]
+        {
+          "text": "Titanic"
+        },
+        {
+          "text": "Shrek",
+          "correct": true
+        },
+        {
+          "text": "Le Seigneur des anneaux",
+          "correct": true
+        },
+        {
+          "text": "Jurassic Park"
+        },
+        {
+          "text": "Retour vers le futur"
+        },
+        {
+          "text": "Gladiator",
+          "correct": true
+        }
+      ],
+      "explication": "« Gladiator » (2000), « Shrek » (2001) et « Le Seigneur des anneaux » (2001-2003) sortent dans les années 2000. Les autres sont des années 80 et 90."
     },
     {
       "id": "ad101",
       "text": "Lesquels étaient diffusés dans le Club Dorothée ?",
       "seconds": 25,
       "choices": [
-        {"text": "Scooby-Doo"},
-        {"text": "Les Chevaliers du Zodiaque", "correct": true},
-        {"text": "Bob l'éponge"},
-        {"text": "Nicky Larson", "correct": true},
-        {"text": "Les Simpson"},
-        {"text": "Dragon Ball", "correct": true}
-      ]
+        {
+          "text": "Totally Spies"
+        },
+        {
+          "text": "Les Chevaliers du Zodiaque",
+          "correct": true
+        },
+        {
+          "text": "Bob l'éponge"
+        },
+        {
+          "text": "Nicky Larson",
+          "correct": true
+        },
+        {
+          "text": "Les Simpson"
+        },
+        {
+          "text": "Dragon Ball",
+          "correct": true
+        }
+      ],
+      "explication": "« Dragon Ball », « Nicky Larson » et « Les Chevaliers du Zodiaque » sont des animes japonais diffusés dans le Club Dorothée. Les autres choix n'y figuraient pas."
     },
     {
       "id": "ad102",
       "text": "Quel groupe a chanté « Wonderwall » en 1995 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Blur"},
-        {"text": "Oasis", "correct": true},
-        {"text": "Pulp"},
-        {"text": "Radiohead"}
-      ]
+        {
+          "text": "Blur"
+        },
+        {
+          "text": "Oasis",
+          "correct": true
+        },
+        {
+          "text": "Pulp"
+        },
+        {
+          "text": "Radiohead"
+        }
+      ],
+      "explication": "Oasis, groupe de Manchester, sort « Wonderwall » en 1995 sur « (What's the Story) Morning Glory? », en pleine rivalité britpop avec Blur."
+    },
+    {
+      "id": "ad103",
+      "text": "Qui a chanté « Ella, elle l'a » en 1987 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "France Gall",
+          "correct": true
+        },
+        {
+          "text": "Régine"
+        },
+        {
+          "text": "Sheila"
+        },
+        {
+          "text": "Véronique Sanson"
+        }
+      ],
+      "explication": "Cette chanson de Michel Berger rend hommage à Ella Fitzgerald. Elle figure sur l'album « Babacar » (1987) de France Gall."
+    },
+    {
+      "id": "ad104",
+      "text": "Quel personnage est la mascotte de Nintendo depuis « Donkey Kong » (1981) ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Mario",
+          "correct": true
+        },
+        {
+          "text": "Sonic"
+        },
+        {
+          "text": "Link"
+        }
+      ],
+      "explication": "Mario, créé par Shigeru Miyamoto, apparaît d'abord sous le nom de Jumpman dans « Donkey Kong » en 1981. Link est le héros de Zelda, Sonic celui de Sega."
+    },
+    {
+      "id": "ad105",
+      "text": "Quel artiste a sorti l'album « Purple Rain » en 1984 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Phil Collins"
+        },
+        {
+          "text": "Michael Jackson"
+        },
+        {
+          "text": "Prince",
+          "correct": true
+        },
+        {
+          "text": "Lionel Richie"
+        },
+        {
+          "text": "George Michael"
+        },
+        {
+          "text": "David Bowie"
+        }
+      ],
+      "explication": "Prince sort « Purple Rain » en 1984, bande originale de son film du même nom. L'album s'est vendu à plus de 20 millions d'exemplaires."
+    },
+    {
+      "id": "ad106",
+      "text": "Quel groupe a chanté « Wannabe » en 1996 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Take That"
+        },
+        {
+          "text": "Spice Girls",
+          "correct": true
+        },
+        {
+          "text": "Destiny's Child"
+        },
+        {
+          "text": "All Saints"
+        }
+      ],
+      "explication": "« Wannabe » est le premier single des Spice Girls ; il atteint la première place dans de nombreux pays et lance la « Spice mania »."
+    },
+    {
+      "id": "ad107",
+      "text": "Qui a réalisé « Titanic » (1997) ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Steven Spielberg"
+        },
+        {
+          "text": "Ridley Scott"
+        },
+        {
+          "text": "James Cameron",
+          "correct": true
+        },
+        {
+          "text": "Michael Bay"
+        }
+      ],
+      "explication": "James Cameron réalise « Titanic », qui remporte 11 Oscars en 1998 dont celui du meilleur film, un record égalé depuis par « Ben-Hur »."
+    },
+    {
+      "id": "ad108",
+      "text": "Quel acteur est le héros du « Prince de Bel-Air » (1990) ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Martin Lawrence"
+        },
+        {
+          "text": "Eddie Murphy"
+        },
+        {
+          "text": "Jamie Foxx"
+        },
+        {
+          "text": "Will Smith",
+          "correct": true
+        }
+      ],
+      "explication": "Dans cette sitcom diffusée à partir de 1990, Will Smith joue un jeune de Philadelphie envoyé chez son oncle Phil, à Bel-Air."
+    },
+    {
+      "id": "ad109",
+      "text": "Quelle chanteuse colombienne a sorti « Whenever, Wherever » en 2001 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Paulina Rubio"
+        },
+        {
+          "text": "Thalía"
+        },
+        {
+          "text": "Shakira",
+          "correct": true
+        },
+        {
+          "text": "Jennifer Lopez"
+        }
+      ],
+      "explication": "Shakira, née à Barranquilla, sort « Whenever, Wherever » en 2001 sur son premier album en anglais, « Laundry Service »."
+    },
+    {
+      "id": "ad110",
+      "text": "Quelle version de Windows est sortie en octobre 2001 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Windows Me"
+        },
+        {
+          "text": "Windows XP",
+          "correct": true
+        },
+        {
+          "text": "Windows 98"
+        },
+        {
+          "text": "Windows Vista"
+        }
+      ],
+      "explication": "Windows XP sort le 25 octobre 2001, avec son fond d'écran vert « Bliss ». Windows 98 date de 1998, Me de 2000 et Vista de 2007."
+    },
+    {
+      "id": "ad111",
+      "text": "Quel club français a gagné la Ligue des champions en 1993 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Olympique de Marseille",
+          "correct": true
+        },
+        {
+          "text": "AS Monaco"
+        },
+        {
+          "text": "FC Nantes"
+        },
+        {
+          "text": "Paris Saint-Germain"
+        }
+      ],
+      "explication": "L'OM bat l'AC Milan 1-0 à Munich le 26 mai 1993, sur un but de Basile Boli : c'est le seul club français vainqueur de la compétition."
+    },
+    {
+      "id": "ad112",
+      "text": "Qui a marqué le but en or de la finale de l'Euro 2000 pour la France ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Nicolas Anelka"
+        },
+        {
+          "text": "Zinédine Zidane"
+        },
+        {
+          "text": "Thierry Henry"
+        },
+        {
+          "text": "David Trezeguet",
+          "correct": true
+        }
+      ],
+      "explication": "En finale à Rotterdam, la France bat l'Italie 2-1 : Trezeguet marque en prolongation, après l'égalisation de Wiltord dans les arrêts de jeu."
+    },
+    {
+      "id": "ad113",
+      "text": "Le premier film « Harry Potter » est sorti au cinéma en 2001.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "« Harry Potter à l'école des sorciers » sort en novembre 2001, quatre ans après la publication du premier roman de J. K. Rowling au Royaume-Uni (1997)."
+    },
+    {
+      "id": "ad114",
+      "text": "Quel groupe marseillais a sorti « Je danse le Mia » en 1993 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "NTM"
+        },
+        {
+          "text": "Lunatic"
+        },
+        {
+          "text": "Assassin"
+        },
+        {
+          "text": "IAM",
+          "correct": true
+        }
+      ],
+      "explication": "IAM, groupe de Marseille mené par Akhenaton, sort « Je danse le Mia » en 1993 sur l'album « Ombre est lumière »."
+    },
+    {
+      "id": "ad115",
+      "text": "Quel rappeur français a chanté « Caroline » en 1991 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "MC Solaar",
+          "correct": true
+        },
+        {
+          "text": "Oxmo Puccino"
+        },
+        {
+          "text": "Passi"
+        },
+        {
+          "text": "Doc Gynéco"
+        }
+      ],
+      "explication": "MC Solaar sort « Caroline » en 1991, un titre au flow chaloupé et aux jeux de mots qui l'impose comme figure du rap français."
+    },
+    {
+      "id": "ad116",
+      "text": "Quelle chanteuse a sorti l'album « D'eux » en 1995 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Lara Fabian"
+        },
+        {
+          "text": "Céline Dion",
+          "correct": true
+        },
+        {
+          "text": "Isabelle Boulay"
+        },
+        {
+          "text": "Diane Dufresne"
+        }
+      ],
+      "explication": "Céline Dion enregistre « D'eux » (1995), écrit par Jean-Jacques Goldman, avec « Pour que tu m'aimes encore » : c'est l'un des albums francophones les plus vendus."
+    },
+    {
+      "id": "ad117",
+      "text": "Quel jeu de France 3 est animé par Julien Lepers dès 1988 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Les Z'amours"
+        },
+        {
+          "text": "Questions pour un champion",
+          "correct": true
+        },
+        {
+          "text": "Des chiffres et des lettres"
+        },
+        {
+          "text": "Le Juste Prix"
+        }
+      ],
+      "explication": "Julien Lepers présente « Questions pour un champion », adapté du jeu britannique « Mastermind », de 1988 à 2016."
+    },
+    {
+      "id": "ad118",
+      "text": "Quelle console 16 bits de Nintendo a succédé à la NES ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Super Nintendo",
+          "correct": true
+        },
+        {
+          "text": "GameCube"
+        },
+        {
+          "text": "Nintendo 64"
+        },
+        {
+          "text": "Game Boy"
+        }
+      ],
+      "explication": "La Super Nintendo sort au Japon en 1990, puis en Europe en 1992. Elle succède à la NES (8 bits) et accueille « Super Mario World »."
+    },
+    {
+      "id": "ad119",
+      "text": "En quelle année « Pokémon Rouge » et « Pokémon Bleu » sont-ils sortis en France ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "1996"
+        },
+        {
+          "text": "1999",
+          "correct": true
+        },
+        {
+          "text": "1997"
+        },
+        {
+          "text": "2002"
+        }
+      ],
+      "explication": "Sortis au Japon en 1996, les jeux arrivent en Europe en octobre 1999, après un succès américain en 1998."
+    },
+    {
+      "id": "ad120",
+      "text": "Quel groupe irlandais a chanté « Zombie » en 1994 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "No Doubt"
+        },
+        {
+          "text": "Garbage"
+        },
+        {
+          "text": "The Cranberries",
+          "correct": true
+        },
+        {
+          "text": "Hole"
+        }
+      ],
+      "explication": "« Zombie » des Cranberries, chantée par Dolores O'Riordan, dénonce la violence du conflit nord-irlandais après un attentat à Warrington en 1993."
+    },
+    {
+      "id": "ad121",
+      "text": "Quel acteur joue le Joker dans « The Dark Knight » (2008) ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Heath Ledger",
+          "correct": true
+        },
+        {
+          "text": "Jared Leto"
+        },
+        {
+          "text": "Jack Nicholson"
+        },
+        {
+          "text": "Joaquin Phoenix"
+        }
+      ],
+      "explication": "Heath Ledger incarne le Joker dans le film de Christopher Nolan ; il reçoit à titre posthume l'Oscar du meilleur second rôle."
+    },
+    {
+      "id": "ad122",
+      "text": "Qui joue le capitaine Jack Sparrow dans « Pirates des Caraïbes » (2003) ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Orlando Bloom"
+        },
+        {
+          "text": "Jude Law"
+        },
+        {
+          "text": "Geoffrey Rush"
+        },
+        {
+          "text": "Johnny Depp",
+          "correct": true
+        }
+      ],
+      "explication": "Johnny Depp joue Jack Sparrow dès « La Malédiction du Black Pearl » (2003), rôle qui lui vaut une nomination à l'Oscar du meilleur acteur."
+    },
+    {
+      "id": "ad123",
+      "text": "Dans quel fruit habite Bob l'éponge, série lancée en 1999 ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Une pastèque"
+        },
+        {
+          "text": "Une orange"
+        },
+        {
+          "text": "Un ananas",
+          "correct": true
+        },
+        {
+          "text": "Un citron"
+        }
+      ],
+      "explication": "Bob l'éponge vit dans un ananas, au fond de l'océan, dans la ville de Bikini Bottom."
+    },
+    {
+      "id": "ad124",
+      "text": "Quelle chanteuse canadienne a sorti « Complicated » en 2002 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Pink"
+        },
+        {
+          "text": "Alanis Morissette"
+        },
+        {
+          "text": "Shakira"
+        },
+        {
+          "text": "Avril Lavigne",
+          "correct": true
+        }
+      ],
+      "explication": "Avril Lavigne, âgée de 17 ans, sort « Complicated » en 2002 sur son premier album, « Let Go », vendu à plus de 16 millions d'exemplaires."
+    },
+    {
+      "id": "ad125",
+      "text": "Quel rappeur a chanté « Lose Yourself » en 2002 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Dr. Dre"
+        },
+        {
+          "text": "50 Cent"
+        },
+        {
+          "text": "Jay-Z"
+        },
+        {
+          "text": "Eminem",
+          "correct": true
+        }
+      ],
+      "explication": "Eminem écrit « Lose Yourself » pour le film « 8 Mile » ; elle remporte l'Oscar de la meilleure chanson originale en 2003."
+    },
+    {
+      "id": "ad126",
+      "text": "Qui a chanté « Mambo No. 5 » en 1999 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Santana"
+        },
+        {
+          "text": "Lou Bega",
+          "correct": true
+        },
+        {
+          "text": "Ricky Martin"
+        },
+        {
+          "text": "Enrique Iglesias"
+        }
+      ],
+      "explication": "Le chanteur allemand Lou Bega reprend en 1999 « Mambo No. 5 », morceau du Cubain Pérez Prado datant de 1949."
+    },
+    {
+      "id": "ad127",
+      "text": "Quelle ville a accueilli les JO d'hiver de 1998 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Turin"
+        },
+        {
+          "text": "Lillehammer"
+        },
+        {
+          "text": "Salt Lake City"
+        },
+        {
+          "text": "Nagano",
+          "correct": true
+        }
+      ],
+      "explication": "Les Jeux de 1998 se sont tenus à Nagano, au Japon. Lillehammer a reçu ceux de 1994, Salt Lake City ceux de 2002 et Turin ceux de 2006."
+    },
+    {
+      "id": "ad128",
+      "text": "Quelle équipe NBA a gagné six titres avec Michael Jordan dans les années 90 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Houston Rockets"
+        },
+        {
+          "text": "Boston Celtics"
+        },
+        {
+          "text": "Chicago Bulls",
+          "correct": true
+        },
+        {
+          "text": "New York Knicks"
+        },
+        {
+          "text": "Detroit Pistons"
+        },
+        {
+          "text": "Los Angeles Lakers"
+        }
+      ],
+      "explication": "Les Bulls de Michael Jordan sont champions en 1991, 1992, 1993, puis 1996, 1997 et 1998."
+    },
+    {
+      "id": "ad129",
+      "text": "Quel Français a remporté Roland-Garros en 1983 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Yannick Noah",
+          "correct": true
+        },
+        {
+          "text": "Guy Forget"
+        },
+        {
+          "text": "Cédric Pioline"
+        },
+        {
+          "text": "Henri Leconte"
+        }
+      ],
+      "explication": "Yannick Noah bat le Suédois Mats Wilander en finale en 1983 : aucun Français n'a gagné le tournoi chez les hommes depuis."
+    },
+    {
+      "id": "ad130",
+      "text": "Quel pilote français a été quatre fois champion du monde de F1 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Jean Alesi"
+        },
+        {
+          "text": "René Arnoux"
+        },
+        {
+          "text": "Alain Prost",
+          "correct": true
+        },
+        {
+          "text": "Jacques Laffite"
+        }
+      ],
+      "explication": "Alain Prost est sacré en 1985, 1986, 1989 et 1993 ; il est surnommé « le Professeur »."
+    },
+    {
+      "id": "ad131",
+      "text": "Quel pays a gagné la Coupe du monde de football 1994 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Brésil",
+          "correct": true
+        },
+        {
+          "text": "L'Allemagne"
+        },
+        {
+          "text": "La Suède"
+        },
+        {
+          "text": "L'Italie"
+        }
+      ],
+      "explication": "Le Brésil bat l'Italie aux tirs au but (3-2) après un 0-0 en finale à Pasadena, et remporte son quatrième titre."
+    },
+    {
+      "id": "ad132",
+      "text": "Quel acteur joue John McClane dans « Piège de cristal » (1988) ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Bruce Willis",
+          "correct": true
+        },
+        {
+          "text": "Mel Gibson"
+        },
+        {
+          "text": "Sylvester Stallone"
+        },
+        {
+          "text": "Arnold Schwarzenegger"
+        }
+      ],
+      "explication": "Bruce Willis incarne le policier John McClane, seul contre des terroristes dans la tour Nakatomi, à Los Angeles, la nuit de Noël."
+    },
+    {
+      "id": "ad133",
+      "text": "Quelle centrale nucléaire a explosé en avril 1986 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Superphénix"
+        },
+        {
+          "text": "Tchernobyl",
+          "correct": true
+        },
+        {
+          "text": "Fukushima"
+        },
+        {
+          "text": "Three Mile Island"
+        }
+      ],
+      "explication": "L'accident de Tchernobyl a lieu le 26 avril 1986, en Ukraine soviétique. Three Mile Island date de 1979 et Fukushima de 2011."
+    },
+    {
+      "id": "ad134",
+      "text": "Qui a été élu président de la République française en 1981 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "François Mitterrand",
+          "correct": true
+        },
+        {
+          "text": "Georges Marchais"
+        },
+        {
+          "text": "Valéry Giscard d'Estaing"
+        },
+        {
+          "text": "Jacques Chirac"
+        },
+        {
+          "text": "Raymond Barre"
+        },
+        {
+          "text": "Michel Rocard"
+        }
+      ],
+      "explication": "François Mitterrand bat Valéry Giscard d'Estaing au second tour, le 10 mai 1981 : c'est le premier président de gauche de la Ve République."
+    },
+    {
+      "id": "ad135",
+      "text": "Quel ministre a fait abolir la peine de mort en France en 1981 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Jack Lang"
+        },
+        {
+          "text": "Jacques Toubon"
+        },
+        {
+          "text": "Simone Veil"
+        },
+        {
+          "text": "Robert Badinter",
+          "correct": true
+        }
+      ],
+      "explication": "Garde des Sceaux de François Mitterrand, Robert Badinter défend la loi d'abolition, promulguée le 9 octobre 1981."
+    },
+    {
+      "id": "ad136",
+      "text": "Quel dirigeant soviétique a lancé la « perestroïka » dans les années 80 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Mikhaïl Gorbatchev",
+          "correct": true
+        },
+        {
+          "text": "Nikita Khrouchtchev"
+        },
+        {
+          "text": "Léonid Brejnev"
+        },
+        {
+          "text": "Boris Eltsine"
+        }
+      ],
+      "explication": "Arrivé au pouvoir en 1985, Mikhaïl Gorbatchev lance la perestroïka (reconstruction) et la glasnost (transparence). Brejnev et Khrouchtchev l'ont précédé."
+    },
+    {
+      "id": "ad137",
+      "text": "Le tunnel sous la Manche a été inauguré dans les années 2000.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Le tunnel sous la Manche est inauguré le 6 mai 1994 par François Mitterrand et la reine Élisabeth II, dans les années 90."
+    },
+    {
+      "id": "ad138",
+      "text": "En quelle année le TGV a-t-il commencé à rouler entre Paris et Lyon ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "1976"
+        },
+        {
+          "text": "1986"
+        },
+        {
+          "text": "1981",
+          "correct": true
+        },
+        {
+          "text": "1991"
+        }
+      ],
+      "explication": "La première ligne à grande vitesse ouvre en septembre 1981 entre Paris et Lyon, avec des rames orange."
+    },
+    {
+      "id": "ad139",
+      "text": "Quel architecte a conçu la pyramide du Louvre, inaugurée en 1989 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Renzo Piano"
+        },
+        {
+          "text": "Norman Foster"
+        },
+        {
+          "text": "Jean Nouvel"
+        },
+        {
+          "text": "I. M. Pei",
+          "correct": true
+        }
+      ],
+      "explication": "L'architecte sino-américain Ieoh Ming Pei dessine la pyramide de verre du Louvre, voulue par François Mitterrand."
+    },
+    {
+      "id": "ad140",
+      "text": "Quel ordinateur Apple de 1984 a été présenté par une pub signée Ridley Scott ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Macintosh",
+          "correct": true
+        },
+        {
+          "text": "Newton"
+        },
+        {
+          "text": "Apple II"
+        },
+        {
+          "text": "iMac"
+        }
+      ],
+      "explication": "Le Macintosh est dévoilé en janvier 1984 avec un spot « 1984 » diffusé au Super Bowl, réalisé par Ridley Scott."
+    },
+    {
+      "id": "ad141",
+      "text": "En quelle année « World of Warcraft » est-il sorti ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "1999"
+        },
+        {
+          "text": "2004",
+          "correct": true
+        },
+        {
+          "text": "2001"
+        },
+        {
+          "text": "2007"
+        }
+      ],
+      "explication": "Blizzard lance « World of Warcraft » en novembre 2004 ; ce jeu en ligne a compté plus de 10 millions d'abonnés."
+    },
+    {
+      "id": "ad142",
+      "text": "Quel jeu de Will Wright, sorti en 2000, simule la vie de personnages au quotidien ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Second Life"
+        },
+        {
+          "text": "Age of Empires"
+        },
+        {
+          "text": "Myst"
+        },
+        {
+          "text": "Les Sims",
+          "correct": true
+        }
+      ],
+      "explication": "Les Sims, créé par Will Wright (déjà auteur de SimCity), sort en 2000 et devient l'un des jeux PC les plus vendus."
+    },
+    {
+      "id": "ad143",
+      "text": "En quelle année le premier SMS a-t-il été envoyé ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "2003"
+        },
+        {
+          "text": "1999"
+        },
+        {
+          "text": "1992",
+          "correct": true
+        },
+        {
+          "text": "1985"
+        }
+      ],
+      "explication": "Le 3 décembre 1992, l'ingénieur Neil Papworth envoie « Merry Christmas » à un téléphone Vodafone : c'est le premier SMS."
+    },
+    {
+      "id": "ad144",
+      "text": "Dans quelle ville se déroule la série « Friends » ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Chicago"
+        },
+        {
+          "text": "New York",
+          "correct": true
+        },
+        {
+          "text": "Los Angeles"
+        },
+        {
+          "text": "Boston"
+        }
+      ],
+      "explication": "Les six amis habitent Greenwich Village, à New York, bien que la série soit tournée dans des studios de Burbank, en Californie."
+    },
+    {
+      "id": "ad145",
+      "text": "Lesquels sont des tubes de Mylène Farmer ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Foule sentimentale"
+        },
+        {
+          "text": "Sans contrefaçon",
+          "correct": true
+        },
+        {
+          "text": "Désenchantée",
+          "correct": true
+        },
+        {
+          "text": "Libertine",
+          "correct": true
+        },
+        {
+          "text": "Voyage, voyage"
+        },
+        {
+          "text": "Ella, elle l'a"
+        }
+      ],
+      "explication": "« Libertine » (1986), « Sans contrefaçon » (1987) et « Désenchantée » (1991) sont de Mylène Farmer. Les trois autres sont d'autres artistes."
+    },
+    {
+      "id": "ad146",
+      "text": "Lesquelles étaient des Spice Girls ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Ginger Spice",
+          "correct": true
+        },
+        {
+          "text": "Nelly Furtado"
+        },
+        {
+          "text": "Britney Spears"
+        },
+        {
+          "text": "Scary Spice",
+          "correct": true
+        },
+        {
+          "text": "Kylie Minogue"
+        },
+        {
+          "text": "Posh Spice",
+          "correct": true
+        }
+      ],
+      "explication": "Scary (Mel B), Posh (Victoria Beckham) et Ginger (Geri Halliwell) forment le groupe avec Sporty et Baby. Les trois autres sont des chanteuses solo."
+    },
+    {
+      "id": "ad147",
+      "text": "Lesquels sont des Pokémon de la première génération ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Rayquaza"
+        },
+        {
+          "text": "Lugia"
+        },
+        {
+          "text": "Ronflex",
+          "correct": true
+        },
+        {
+          "text": "Évoli",
+          "correct": true
+        },
+        {
+          "text": "Togepi"
+        },
+        {
+          "text": "Mewtwo",
+          "correct": true
+        }
+      ],
+      "explication": "Les 151 premiers Pokémon (1996) incluent Évoli, Ronflex et Mewtwo. Lugia et Togepi arrivent en 1999-2000, Rayquaza en 2002."
+    },
+    {
+      "id": "ad148",
+      "text": "Lesquels sont des films avec Jim Carrey ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "The Mask",
+          "correct": true
+        },
+        {
+          "text": "Mrs. Doubtfire"
+        },
+        {
+          "text": "Big"
+        },
+        {
+          "text": "Forrest Gump"
+        },
+        {
+          "text": "Truman Show",
+          "correct": true
+        },
+        {
+          "text": "Ace Ventura",
+          "correct": true
+        }
+      ],
+      "explication": "Jim Carrey joue dans « The Mask » et « Ace Ventura » (1994) puis « Truman Show » (1998). Les autres films sont avec Tom Hanks ou Robin Williams."
+    },
+    {
+      "id": "ad149",
+      "text": "Lesquels sont des jeux sortis sur Nintendo 64 ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Metal Gear Solid"
+        },
+        {
+          "text": "Zelda: Ocarina of Time",
+          "correct": true
+        },
+        {
+          "text": "GoldenEye 007",
+          "correct": true
+        },
+        {
+          "text": "Crash Bandicoot"
+        },
+        {
+          "text": "Super Mario 64",
+          "correct": true
+        },
+        {
+          "text": "Sonic Adventure"
+        }
+      ],
+      "explication": "Super Mario 64 (1996), GoldenEye 007 (1997) et Ocarina of Time (1998) sont sur Nintendo 64. Les autres sortent sur PlayStation ou Dreamcast."
+    },
+    {
+      "id": "ad150",
+      "text": "Lesquels ont gagné la Coupe du monde de football entre 1990 et 1998 ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le Brésil",
+          "correct": true
+        },
+        {
+          "text": "L'Argentine"
+        },
+        {
+          "text": "La France",
+          "correct": true
+        },
+        {
+          "text": "L'Allemagne",
+          "correct": true
+        },
+        {
+          "text": "L'Espagne"
+        },
+        {
+          "text": "L'Italie"
+        }
+      ],
+      "explication": "L'Allemagne (1990), le Brésil (1994) et la France (1998) gagnent. L'Argentine a gagné en 1978 et 1986, l'Italie en 1982, l'Espagne en 2010."
+    },
+    {
+      "id": "ad151",
+      "text": "Lesquels sont des films de Tim Burton ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Batman",
+          "correct": true
+        },
+        {
+          "text": "Gremlins"
+        },
+        {
+          "text": "Ghostbusters"
+        },
+        {
+          "text": "Les Goonies"
+        },
+        {
+          "text": "Edward aux mains d'argent",
+          "correct": true
+        },
+        {
+          "text": "Beetlejuice",
+          "correct": true
+        }
+      ],
+      "explication": "Tim Burton réalise « Beetlejuice » (1988), « Batman » (1989) et « Edward aux mains d'argent » (1990). Les autres films sont de Donner, Dante et Reitman."
+    },
+    {
+      "id": "ad152",
+      "text": "Lesquels sont des albums de Daft Punk ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Discovery",
+          "correct": true
+        },
+        {
+          "text": "Cross"
+        },
+        {
+          "text": "Human After All",
+          "correct": true
+        },
+        {
+          "text": "Moon Safari"
+        }
+      ],
+      "explication": "Daft Punk sort « Discovery » en 2001 et « Human After All » en 2005. « Moon Safari » est d'Air (1998) et « Cross » de Justice (2007)."
+    },
+    {
+      "id": "ad153",
+      "text": "Lesquels sont apparus pour la première fois en 1996 ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Lara Croft",
+          "correct": true
+        },
+        {
+          "text": "Crash Bandicoot",
+          "correct": true
+        },
+        {
+          "text": "Pac-Man"
+        },
+        {
+          "text": "Sonic"
+        },
+        {
+          "text": "Les Pokémon",
+          "correct": true
+        },
+        {
+          "text": "Mario"
+        }
+      ],
+      "explication": "Crash Bandicoot, Tomb Raider et Pokémon débutent en 1996. Pac-Man date de 1980, Mario de 1981 et Sonic de 1991."
+    },
+    {
+      "id": "ad154",
+      "text": "Lesquelles ont accueilli les JO d'été entre 1984 et 1992 ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Athènes"
+        },
+        {
+          "text": "Los Angeles",
+          "correct": true
+        },
+        {
+          "text": "Barcelone",
+          "correct": true
+        },
+        {
+          "text": "Séoul",
+          "correct": true
+        },
+        {
+          "text": "Atlanta"
+        },
+        {
+          "text": "Sydney"
+        }
+      ],
+      "explication": "Les Jeux se tiennent à Los Angeles (1984), Séoul (1988) et Barcelone (1992). Atlanta suit en 1996, Sydney en 2000 et Athènes en 2004."
+    },
+    {
+      "id": "ad155",
+      "text": "Lesquels sont des films de Luc Besson ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Les Visiteurs"
+        },
+        {
+          "text": "Le Grand Bleu",
+          "correct": true
+        },
+        {
+          "text": "La Haine"
+        },
+        {
+          "text": "Delicatessen"
+        },
+        {
+          "text": "Nikita",
+          "correct": true
+        },
+        {
+          "text": "Léon",
+          "correct": true
+        }
+      ],
+      "explication": "Luc Besson réalise « Le Grand Bleu » (1988), « Nikita » (1990) et « Léon » (1994). Les autres films ont d'autres réalisateurs."
+    },
+    {
+      "id": "ad156",
+      "text": "Lesquels sont des films avec Arnold Schwarzenegger ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Terminator",
+          "correct": true
+        },
+        {
+          "text": "Piège de cristal"
+        },
+        {
+          "text": "Total Recall",
+          "correct": true
+        },
+        {
+          "text": "Rocky"
+        },
+        {
+          "text": "Rambo"
+        },
+        {
+          "text": "Predator",
+          "correct": true
+        }
+      ],
+      "explication": "Schwarzenegger joue dans « Terminator » (1984), « Predator » (1987) et « Total Recall » (1990). Rambo et Rocky sont avec Stallone, Piège de cristal avec Willis."
+    },
+    {
+      "id": "ad157",
+      "text": "Lesquels étaient des supports de stockage courants dans les années 90 ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Disque Zip",
+          "correct": true
+        },
+        {
+          "text": "Clé USB"
+        },
+        {
+          "text": "SSD"
+        },
+        {
+          "text": "Disquette",
+          "correct": true
+        },
+        {
+          "text": "Blu-ray"
+        },
+        {
+          "text": "CD-ROM",
+          "correct": true
+        }
+      ],
+      "explication": "Disquette, CD-ROM et disque Zip (1994) sont des supports des années 90. La clé USB arrive vers 2000, le Blu-ray en 2006."
+    },
+    {
+      "id": "ad158",
+      "text": "Lesquelles sont des émissions de télé-réalité françaises nées dans les années 2000 ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Les Princes de l'amour"
+        },
+        {
+          "text": "Mariés au premier regard"
+        },
+        {
+          "text": "Loft Story",
+          "correct": true
+        },
+        {
+          "text": "Star Academy",
+          "correct": true
+        },
+        {
+          "text": "Les Marseillais"
+        },
+        {
+          "text": "Koh-Lanta",
+          "correct": true
+        }
+      ],
+      "explication": "Loft Story, Star Academy et Koh-Lanta débutent en 2001. Les trois autres démarrent dans les années 2010."
+    },
+    {
+      "id": "ad159",
+      "text": "Lesquels sont des boys bands ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Oasis"
+        },
+        {
+          "text": "Blur"
+        },
+        {
+          "text": "Take That",
+          "correct": true
+        },
+        {
+          "text": "Backstreet Boys",
+          "correct": true
+        },
+        {
+          "text": "Radiohead"
+        },
+        {
+          "text": "NSYNC",
+          "correct": true
+        }
+      ],
+      "explication": "Take That (1990), Backstreet Boys (1993) et NSYNC (1995) sont des boys bands. Oasis, Blur et Radiohead sont des groupes de rock britanniques."
+    },
+    {
+      "id": "ad160",
+      "text": "Lesquels sont nés dans les années 90 ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Amazon",
+          "correct": true
+        },
+        {
+          "text": "Spotify"
+        },
+        {
+          "text": "Twitter"
+        },
+        {
+          "text": "Yahoo!",
+          "correct": true
+        },
+        {
+          "text": "Skype"
+        },
+        {
+          "text": "eBay",
+          "correct": true
+        }
+      ],
+      "explication": "Amazon (1994), Yahoo! (1994-1995) et eBay (1995) naissent dans les années 90. Skype date de 2003, Twitter de 2006 et Spotify de 2008."
+    },
+    {
+      "id": "ad161",
+      "text": "Lesquels ont remporté l'Oscar du meilleur film ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Matrix"
+        },
+        {
+          "text": "Pulp Fiction"
+        },
+        {
+          "text": "Braveheart",
+          "correct": true
+        },
+        {
+          "text": "Jurassic Park"
+        },
+        {
+          "text": "Titanic",
+          "correct": true
+        },
+        {
+          "text": "Forrest Gump",
+          "correct": true
+        }
+      ],
+      "explication": "Forrest Gump (1995), Braveheart (1996) et Titanic (1998) reçoivent l'Oscar du meilleur film. Pulp Fiction, Jurassic Park et Matrix n'ont pas décroché cette récompense."
+    },
+    {
+      "id": "ad162",
+      "text": "Lesquelles sont des séries françaises ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Julie Lescaut",
+          "correct": true
+        },
+        {
+          "text": "Hélène et les garçons",
+          "correct": true
+        },
+        {
+          "text": "Urgences"
+        },
+        {
+          "text": "Dallas"
+        },
+        {
+          "text": "Navarro",
+          "correct": true
+        },
+        {
+          "text": "Alerte à Malibu"
+        }
+      ],
+      "explication": "Navarro (1989), Julie Lescaut et Hélène et les garçons (1992) sont des séries françaises diffusées sur TF1. Les autres sont américaines."
     }
   ]
 }

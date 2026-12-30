@@ -27,6 +27,8 @@ export interface Question {
   choices: Choice[];
   correct: number[];
   multiple?: boolean;
+  /** Explication de la bonne réponse (ou des bonnes réponses), affichée aux résultats de la question seulement. */
+  explication?: string;
   /** Chrono de cette question, en secondes (5 à 30) ; à défaut, le réglage de la partie. */
   seconds?: number;
 }
@@ -42,6 +44,8 @@ export interface Theme {
   questions: Question[];
 }
 
+export const EXPLICATION_MAX = 220;
+
 /** Retourne la liste des problèmes d'une question (vide si elle est valide). */
 export function validateQuestion(q: Question): string[] {
   const errs: string[] = [];
@@ -53,6 +57,7 @@ export function validateQuestion(q: Question): string[] {
     if (!c.text && !c.image) errs.push(`choix ${i + 1} vide`);
     if (c.text && c.text.length > CHOICE_TEXT_MAX) errs.push(`choix ${i + 1} > ${CHOICE_TEXT_MAX} caractères`);
   });
+  if (q.explication !== undefined && !(q.explication.trim() && q.explication.length <= EXPLICATION_MAX)) errs.push(`explication : 1 à ${EXPLICATION_MAX} caractères`);
   if (q.seconds !== undefined && (!Number.isInteger(q.seconds) || q.seconds < 5 || q.seconds > 30)) errs.push("chrono : 5 à 30 secondes");
   const n = q.choices?.length ?? 0;
   if (!q.correct?.length || q.correct.some((c) => !Number.isInteger(c) || c < 0 || c >= n) || new Set(q.correct).size !== q.correct.length)

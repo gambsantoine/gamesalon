@@ -10,98 +10,190 @@
       "text": "Une guitare classique possède six cordes.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "La guitare classique a six cordes, accordées mi, la, ré, sol, si, mi, comme la plupart des guitares."
     },
     {
       "id": "mu02",
       "text": "Combien de notes compte la gamme de do majeur (do, ré, mi…) ?",
       "seconds": 15,
       "choices": [
-        {"text": "Cinq"},
-        {"text": "Six"},
-        {"text": "Sept", "correct": true},
-        {"text": "Huit"}
-      ]
+        {
+          "text": "Cinq"
+        },
+        {
+          "text": "Six"
+        },
+        {
+          "text": "Sept",
+          "correct": true
+        },
+        {
+          "text": "Huit"
+        }
+      ],
+      "explication": "Do, ré, mi, fa, sol, la, si : sept notes. Le huitième degré est le do qui reprend la première note à l'octave supérieure."
     },
     {
       "id": "mu04",
       "text": "Lesquels de ces instruments sont des instruments à vent ?",
       "seconds": 25,
       "choices": [
-        {"text": "Hautbois", "correct": true},
-        {"text": "Violoncelle"},
-        {"text": "Flûte", "correct": true},
-        {"text": "Harpe"},
-        {"text": "Trompette", "correct": true},
-        {"text": "Timbales"}
-      ]
+        {
+          "text": "Hautbois",
+          "correct": true
+        },
+        {
+          "text": "Violoncelle"
+        },
+        {
+          "text": "Flûte",
+          "correct": true
+        },
+        {
+          "text": "Harpe"
+        },
+        {
+          "text": "Trompette",
+          "correct": true
+        },
+        {
+          "text": "Timbales"
+        }
+      ],
+      "explication": "Hautbois, flûte et trompette se jouent en soufflant. Le violoncelle et la harpe sont des cordes, les timbales des percussions."
     },
     {
       "id": "mu05",
       "text": "Combien de cordes possède un violon ?",
       "seconds": 15,
       "choices": [
-        {"text": "3"},
-        {"text": "4", "correct": true},
-        {"text": "5"},
-        {"text": "6"}
-      ]
+        {
+          "text": "3"
+        },
+        {
+          "text": "4",
+          "correct": true
+        },
+        {
+          "text": "5"
+        },
+        {
+          "text": "6"
+        }
+      ],
+      "explication": "Le violon a quatre cordes accordées en quintes : sol, ré, la, mi."
     },
     {
       "id": "mu06",
       "text": "Qui a composé « La Flûte enchantée » ?",
       "seconds": 12,
       "choices": [
-        {"text": "Bach"},
-        {"text": "Beethoven"},
-        {"text": "Mozart", "correct": true}
-      ]
+        {
+          "text": "Bach"
+        },
+        {
+          "text": "Beethoven"
+        },
+        {
+          "text": "Mozart",
+          "correct": true
+        }
+      ],
+      "explication": "Mozart a composé cet opéra en 1791, quelques mois avant sa mort, sur un livret d'Emanuel Schikaneder."
     },
     {
       "id": "mu08",
       "text": "Dans un piano, des marteaux frappent des cordes pour produire le son.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Chaque touche actionne un marteau feutré qui frappe les cordes : le piano est classé parmi les cordes frappées."
     },
     {
       "id": "mu09",
       "text": "Quel compositeur a écrit « Les Quatre Saisons » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Ravel"},
-        {"text": "Debussy"},
-        {"text": "Vivaldi", "correct": true},
-        {"text": "Chopin"}
-      ]
+        {
+          "text": "Ravel"
+        },
+        {
+          "text": "Debussy"
+        },
+        {
+          "text": "Vivaldi",
+          "correct": true
+        },
+        {
+          "text": "Chopin"
+        }
+      ],
+      "explication": "Antonio Vivaldi, compositeur vénitien, a écrit ces quatre concertos pour violon, publiés en 1725."
     },
     {
       "id": "mu10",
       "text": "Lesquels de ces groupes sont britanniques ?",
       "seconds": 25,
       "choices": [
-        {"text": "The Rolling Stones", "correct": true},
-        {"text": "ABBA"},
-        {"text": "Queen", "correct": true},
-        {"text": "The Beatles", "correct": true},
-        {"text": "Metallica"},
-        {"text": "Nirvana"}
-      ]
+        {
+          "text": "The Rolling Stones",
+          "correct": true
+        },
+        {
+          "text": "ABBA"
+        },
+        {
+          "text": "Queen",
+          "correct": true
+        },
+        {
+          "text": "The Beatles",
+          "correct": true
+        },
+        {
+          "text": "Metallica"
+        },
+        {
+          "text": "Nirvana"
+        }
+      ],
+      "explication": "Les Rolling Stones, Queen et les Beatles viennent d'Angleterre. ABBA est suédois ; Metallica et Nirvana sont américains."
     },
     {
       "id": "mu12",
       "text": "Combien de lignes compte une portée ?",
       "seconds": 15,
       "choices": [
-        {"text": "4"},
-        {"text": "5", "correct": true},
-        {"text": "6"},
-        {"text": "7"}
-      ]
+        {
+          "text": "4"
+        },
+        {
+          "text": "5",
+          "correct": true
+        },
+        {
+          "text": "6"
+        },
+        {
+          "text": "7"
+        }
+      ],
+      "explication": "Une portée compte cinq lignes parallèles (et quatre interlignes) sur lesquelles se placent les notes."
     },
     {
       "id": "mu13",
@@ -109,209 +201,408 @@
       "image": "/quiz/musique/mu13.png",
       "seconds": 17,
       "choices": [
-        {"text": "La mesure"},
-        {"text": "La portée", "correct": true},
-        {"text": "La gamme"}
-      ]
+        {
+          "text": "La mesure"
+        },
+        {
+          "text": "La portée",
+          "correct": true
+        },
+        {
+          "text": "La gamme"
+        }
+      ],
+      "explication": "La portée est formée de cinq lignes horizontales où l'on place clé, notes et silences. La mesure découpe la musique en temps."
     },
     {
       "id": "mu14",
       "text": "Que signifie « forte » sur une partition ?",
       "seconds": 12,
       "choices": [
-        {"text": "Doux"},
-        {"text": "Fort", "correct": true},
-        {"text": "Vite"}
-      ]
+        {
+          "text": "Doux"
+        },
+        {
+          "text": "Fort",
+          "correct": true
+        },
+        {
+          "text": "Vite"
+        }
+      ],
+      "explication": "Forte est un mot italien noté f : il demande de jouer fort. Son contraire est piano, noté p."
     },
     {
       "id": "mu15",
       "text": "Lesquels de ces mots indiquent une vitesse (un tempo) ?",
       "seconds": 25,
       "choices": [
-        {"text": "Piano"},
-        {"text": "Andante", "correct": true},
-        {"text": "Crescendo"},
-        {"text": "Forte"},
-        {"text": "Adagio", "correct": true},
-        {"text": "Allegro", "correct": true}
-      ]
+        {
+          "text": "Piano"
+        },
+        {
+          "text": "Andante",
+          "correct": true
+        },
+        {
+          "text": "Crescendo"
+        },
+        {
+          "text": "Forte"
+        },
+        {
+          "text": "Adagio",
+          "correct": true
+        },
+        {
+          "text": "Allegro",
+          "correct": true
+        }
+      ],
+      "explication": "Andante, adagio et allegro indiquent la vitesse. Piano, forte et crescendo concernent l'intensité sonore."
     },
     {
       "id": "mu16",
       "text": "Quel instrument jouait Louis Armstrong ?",
       "seconds": 15,
       "choices": [
-        {"text": "La clarinette"},
-        {"text": "Le trombone"},
-        {"text": "Le saxophone"},
-        {"text": "La trompette", "correct": true}
-      ]
+        {
+          "text": "La clarinette"
+        },
+        {
+          "text": "Le trombone"
+        },
+        {
+          "text": "Le saxophone"
+        },
+        {
+          "text": "La trompette",
+          "correct": true
+        }
+      ],
+      "explication": "Louis Armstrong, surnommé Satchmo, était trompettiste et chanteur de jazz, né à La Nouvelle-Orléans."
     },
     {
       "id": "mu17",
       "text": "Combien de touches noires compte une octave de piano ?",
       "seconds": 20,
       "choices": [
-        {"text": "4"},
-        {"text": "5", "correct": true},
-        {"text": "6"},
-        {"text": "7"}
-      ]
+        {
+          "text": "4"
+        },
+        {
+          "text": "5",
+          "correct": true
+        },
+        {
+          "text": "6"
+        },
+        {
+          "text": "7"
+        }
+      ],
+      "explication": "Une octave compte douze touches : sept blanches et cinq noires (les dièses et bémols)."
     },
     {
       "id": "mu18",
       "text": "Mozart est né dans la ville de Salzbourg.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Wolfgang Amadeus Mozart est né à Salzbourg, aujourd'hui en Autriche, le 27 janvier 1756."
     },
     {
       "id": "mu19",
       "text": "Quel groupe a chanté « Hey Jude » ?",
       "seconds": 20,
       "choices": [
-        {"text": "Pink Floyd"},
-        {"text": "Queen"},
-        {"text": "The Who"},
-        {"text": "Led Zeppelin"},
-        {"text": "ABBA"},
-        {"text": "The Beatles", "correct": true}
-      ]
+        {
+          "text": "Pink Floyd"
+        },
+        {
+          "text": "Queen"
+        },
+        {
+          "text": "The Who"
+        },
+        {
+          "text": "Led Zeppelin"
+        },
+        {
+          "text": "ABBA"
+        },
+        {
+          "text": "The Beatles",
+          "correct": true
+        }
+      ],
+      "explication": "Hey Jude, écrite surtout par Paul McCartney, est un single des Beatles sorti en 1968."
     },
     {
       "id": "mu20",
       "text": "Lesquels de ces artistes sont des compositeurs ?",
       "seconds": 25,
       "choices": [
-        {"text": "Chopin", "correct": true},
-        {"text": "Molière"},
-        {"text": "Picasso"},
-        {"text": "Vivaldi", "correct": true}
-      ]
+        {
+          "text": "Chopin",
+          "correct": true
+        },
+        {
+          "text": "Molière"
+        },
+        {
+          "text": "Picasso"
+        },
+        {
+          "text": "Vivaldi",
+          "correct": true
+        }
+      ],
+      "explication": "Chopin (Pologne) et Vivaldi (Italie) étaient compositeurs. Molière était dramaturge et Picasso peintre."
     },
     {
       "id": "mu22",
       "text": "Quel genre musical est né à La Nouvelle-Orléans ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le jazz", "correct": true},
-        {"text": "Le reggae"},
-        {"text": "La salsa"},
-        {"text": "La techno"}
-      ]
+        {
+          "text": "Le jazz",
+          "correct": true
+        },
+        {
+          "text": "Le reggae"
+        },
+        {
+          "text": "La salsa"
+        },
+        {
+          "text": "La techno"
+        }
+      ],
+      "explication": "Le jazz est né à La Nouvelle-Orléans (Louisiane) au début du XXe siècle, du blues et du ragtime."
     },
     {
       "id": "mu23",
       "text": "Quel pays est le berceau de la samba ?",
       "seconds": 12,
       "choices": [
-        {"text": "Le Mexique"},
-        {"text": "Cuba"},
-        {"text": "Le Brésil", "correct": true}
-      ]
+        {
+          "text": "Le Mexique"
+        },
+        {
+          "text": "Cuba"
+        },
+        {
+          "text": "Le Brésil",
+          "correct": true
+        }
+      ],
+      "explication": "La samba s'est développée à Rio de Janeiro et à Bahia, à partir de rythmes afro-brésiliens."
     },
     {
       "id": "mu24",
       "text": "Lesquels de ces artistes sont français ?",
       "seconds": 25,
       "choices": [
-        {"text": "Édith Piaf", "correct": true},
-        {"text": "Shakira"},
-        {"text": "Adele"},
-        {"text": "Johnny Hallyday", "correct": true},
-        {"text": "Bob Marley"},
-        {"text": "Daft Punk", "correct": true}
-      ]
+        {
+          "text": "Édith Piaf",
+          "correct": true
+        },
+        {
+          "text": "Shakira"
+        },
+        {
+          "text": "Adele"
+        },
+        {
+          "text": "Johnny Hallyday",
+          "correct": true
+        },
+        {
+          "text": "Bob Marley"
+        },
+        {
+          "text": "Daft Punk",
+          "correct": true
+        }
+      ],
+      "explication": "Piaf, Hallyday et Daft Punk sont français. Shakira est colombienne, Adele britannique et Bob Marley jamaïcain."
     },
     {
       "id": "mu26",
       "text": "Combien de touches compte un piano standard ?",
       "seconds": 15,
       "choices": [
-        {"text": "66"},
-        {"text": "76"},
-        {"text": "88", "correct": true},
-        {"text": "96"}
-      ]
+        {
+          "text": "66"
+        },
+        {
+          "text": "76"
+        },
+        {
+          "text": "88",
+          "correct": true
+        },
+        {
+          "text": "96"
+        }
+      ],
+      "explication": "Le piano moderne compte 88 touches, 52 blanches et 36 noires, soit un peu plus de sept octaves."
     },
     {
       "id": "mu27",
       "text": "Le violoncelle est plus grand que le violon.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le violoncelle mesure environ 1,20 m et se joue assis, alors que le violon, bien plus petit, se tient sous le menton."
     },
     {
       "id": "mu28",
       "text": "Qui est surnommée « la Môme » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Mireille Mathieu"},
-        {"text": "Dalida"},
-        {"text": "Édith Piaf", "correct": true},
-        {"text": "Barbara"}
-      ]
+        {
+          "text": "Mireille Mathieu"
+        },
+        {
+          "text": "Dalida"
+        },
+        {
+          "text": "Édith Piaf",
+          "correct": true
+        },
+        {
+          "text": "Barbara"
+        }
+      ],
+      "explication": "Petite (1,47 m), Édith Piaf a reçu ce surnom en 1935 du directeur de cabaret Louis Leplée."
     },
     {
       "id": "mu29",
       "text": "Lesquels de ces mots sont des noms de notes ?",
       "seconds": 25,
       "choices": [
-        {"text": "Fa", "correct": true},
-        {"text": "Ré", "correct": true},
-        {"text": "Mu"},
-        {"text": "Do", "correct": true},
-        {"text": "Si", "correct": true},
-        {"text": "Zi"}
-      ]
+        {
+          "text": "Fa",
+          "correct": true
+        },
+        {
+          "text": "Ré",
+          "correct": true
+        },
+        {
+          "text": "Mu"
+        },
+        {
+          "text": "Do",
+          "correct": true
+        },
+        {
+          "text": "Si",
+          "correct": true
+        },
+        {
+          "text": "Zi"
+        }
+      ],
+      "explication": "Les notes sont do, ré, mi, fa, sol, la, si. « Mu » et « Zi » n'existent pas."
     },
     {
       "id": "mu30",
       "text": "Que fait un dièse (♯) placé devant une note ?",
       "seconds": 17,
       "choices": [
-        {"text": "Il la monte d'un demi-ton", "correct": true},
-        {"text": "Il la baisse d'un demi-ton"},
-        {"text": "Il la rend plus longue"}
-      ]
+        {
+          "text": "Il la monte d'un demi-ton",
+          "correct": true
+        },
+        {
+          "text": "Il la baisse d'un demi-ton"
+        },
+        {
+          "text": "Il la rend plus longue"
+        }
+      ],
+      "explication": "Le dièse (♯) élève une note d'un demi-ton ; le bémol (♭) fait l'inverse en l'abaissant d'un demi-ton."
     },
     {
       "id": "mu31",
       "text": "Qui a composé « Le Carnaval des animaux » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Fauré"},
-        {"text": "Ravel"},
-        {"text": "Saint-Saëns", "correct": true},
-        {"text": "Bizet"}
-      ]
+        {
+          "text": "Fauré"
+        },
+        {
+          "text": "Ravel"
+        },
+        {
+          "text": "Saint-Saëns",
+          "correct": true
+        },
+        {
+          "text": "Bizet"
+        }
+      ],
+      "explication": "Camille Saint-Saëns a écrit en 1886 cette suite zoologique, qui contient le célèbre « Cygne »."
     },
     {
       "id": "mu32",
       "text": "Qui a composé « Le Boléro » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Satie"},
-        {"text": "Ravel", "correct": true},
-        {"text": "Bizet"},
-        {"text": "Debussy"}
-      ]
+        {
+          "text": "Satie"
+        },
+        {
+          "text": "Ravel",
+          "correct": true
+        },
+        {
+          "text": "Bizet"
+        },
+        {
+          "text": "Debussy"
+        }
+      ],
+      "explication": "Maurice Ravel a composé le Boléro en 1928 pour la danseuse Ida Rubinstein."
     },
     {
       "id": "mu33",
       "text": "Lesquels de ces artistes ont été membres des Beatles ?",
       "seconds": 25,
       "choices": [
-        {"text": "John Lennon", "correct": true},
-        {"text": "Mick Jagger"},
-        {"text": "Ringo Starr", "correct": true},
-        {"text": "Freddie Mercury"}
-      ]
+        {
+          "text": "John Lennon",
+          "correct": true
+        },
+        {
+          "text": "Mick Jagger"
+        },
+        {
+          "text": "Ringo Starr",
+          "correct": true
+        },
+        {
+          "text": "Freddie Mercury"
+        }
+      ],
+      "explication": "John Lennon et Ringo Starr étaient Beatles. Mick Jagger chante chez les Rolling Stones, Freddie Mercury chez Queen."
     },
     {
       "id": "mu34",
@@ -319,53 +610,102 @@
       "image": "/quiz/musique/mu34.jpg",
       "seconds": 17,
       "choices": [
-        {"text": "Un CD"},
-        {"text": "Un disque vinyle", "correct": true},
-        {"text": "Une cassette"}
-      ]
+        {
+          "text": "Un CD"
+        },
+        {
+          "text": "Un disque vinyle",
+          "correct": true
+        },
+        {
+          "text": "Une cassette"
+        }
+      ],
+      "explication": "Le disque vinyle est gravé d'un sillon en spirale lu par une aiguille. Le CD est lu par laser, la cassette est une bande magnétique."
     },
     {
       "id": "mu35",
       "text": "Qui est surnommé « le roi de la pop » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Elvis Presley"},
-        {"text": "Michael Jackson", "correct": true},
-        {"text": "Justin Timberlake"},
-        {"text": "Prince"}
-      ]
+        {
+          "text": "Elvis Presley"
+        },
+        {
+          "text": "Michael Jackson",
+          "correct": true
+        },
+        {
+          "text": "Justin Timberlake"
+        },
+        {
+          "text": "Prince"
+        }
+      ],
+      "explication": "Michael Jackson, surnommé « King of Pop », a sorti Thriller en 1982, album parmi les plus vendus de l'histoire."
     },
     {
       "id": "mu36",
       "text": "Quel instrument à clavier fonctionne avec des tuyaux ?",
       "seconds": 12,
       "choices": [
-        {"text": "Le clavecin"},
-        {"text": "L'accordéon"},
-        {"text": "L'orgue", "correct": true}
-      ]
+        {
+          "text": "Le clavecin"
+        },
+        {
+          "text": "L'accordéon"
+        },
+        {
+          "text": "L'orgue",
+          "correct": true
+        }
+      ],
+      "explication": "L'orgue envoie de l'air dans des tuyaux de longueurs variées, que le clavier commande. Le clavecin pince des cordes."
     },
     {
       "id": "mu37",
       "text": "Une voix de soprano est plus grave qu'une voix de basse.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "La soprano est la voix féminine la plus aiguë, la basse la voix masculine la plus grave."
     },
     {
       "id": "mu38",
       "text": "Lesquelles de ces voix existent en chant ?",
       "seconds": 25,
       "choices": [
-        {"text": "Basse", "correct": true},
-        {"text": "Ténor", "correct": true},
-        {"text": "Soprano", "correct": true},
-        {"text": "Ukulélé"},
-        {"text": "Hautbois"},
-        {"text": "Alto", "correct": true}
-      ]
+        {
+          "text": "Basse",
+          "correct": true
+        },
+        {
+          "text": "Ténor",
+          "correct": true
+        },
+        {
+          "text": "Soprano",
+          "correct": true
+        },
+        {
+          "text": "Ukulélé"
+        },
+        {
+          "text": "Hautbois"
+        },
+        {
+          "text": "Alto",
+          "correct": true
+        }
+      ],
+      "explication": "Basse, ténor, soprano et alto sont des tessitures vocales. Le ukulélé et le hautbois sont des instruments."
     },
     {
       "id": "mu39",
@@ -373,43 +713,82 @@
       "image": "/quiz/musique/mu39.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Un saxophone"},
-        {"text": "Une trompette", "correct": true},
-        {"text": "Un cor"},
-        {"text": "Une clarinette"}
-      ]
+        {
+          "text": "Un saxophone"
+        },
+        {
+          "text": "Une trompette",
+          "correct": true
+        },
+        {
+          "text": "Un cor"
+        },
+        {
+          "text": "Une clarinette"
+        }
+      ],
+      "explication": "La trompette est un cuivre à trois pistons. Saxophone et clarinette sont à anche, et le cor a un tube enroulé en spirale."
     },
     {
       "id": "mu40",
       "text": "Dans quel pays est né l'opéra, vers 1600 ?",
       "seconds": 12,
       "choices": [
-        {"text": "La France"},
-        {"text": "L'Italie", "correct": true},
-        {"text": "L'Allemagne"}
-      ]
+        {
+          "text": "La France"
+        },
+        {
+          "text": "L'Italie",
+          "correct": true
+        },
+        {
+          "text": "L'Allemagne"
+        }
+      ],
+      "explication": "L'opéra naît en Italie, à Florence, vers 1600, avec Jacopo Peri puis Monteverdi (Orfeo, 1607)."
     },
     {
       "id": "mu41",
       "text": "Lesquels de ces instruments ont un clavier ?",
       "seconds": 25,
       "choices": [
-        {"text": "Harpe"},
-        {"text": "Violoncelle"},
-        {"text": "Clavecin", "correct": true},
-        {"text": "Orgue", "correct": true}
-      ]
+        {
+          "text": "Harpe"
+        },
+        {
+          "text": "Violoncelle"
+        },
+        {
+          "text": "Clavecin",
+          "correct": true
+        },
+        {
+          "text": "Orgue",
+          "correct": true
+        }
+      ],
+      "explication": "Clavecin et orgue se jouent au clavier. La harpe et le violoncelle se jouent directement sur les cordes."
     },
     {
       "id": "mu42",
       "text": "Combien de musiciens compte un quatuor à cordes ?",
       "seconds": 15,
       "choices": [
-        {"text": "3"},
-        {"text": "4", "correct": true},
-        {"text": "5"},
-        {"text": "6"}
-      ]
+        {
+          "text": "3"
+        },
+        {
+          "text": "4",
+          "correct": true
+        },
+        {
+          "text": "5"
+        },
+        {
+          "text": "6"
+        }
+      ],
+      "explication": "Un quatuor à cordes réunit deux violons, un alto et un violoncelle : quatre musiciens."
     },
     {
       "id": "mu43",
@@ -417,44 +796,86 @@
       "image": "/quiz/musique/mu43.jpg",
       "seconds": 17,
       "choices": [
-        {"text": "À accorder les cordes"},
-        {"text": "À amplifier le son"},
-        {"text": "À marquer le tempo", "correct": true}
-      ]
+        {
+          "text": "À accorder les cordes"
+        },
+        {
+          "text": "À amplifier le son"
+        },
+        {
+          "text": "À marquer le tempo",
+          "correct": true
+        }
+      ],
+      "explication": "Le métronome règle le tempo : son balancier réglable bat un nombre précis de pulsations par minute."
     },
     {
       "id": "mu44",
       "text": "Quel instrument à cordes est le plus grave de la famille du violon ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le violon"},
-        {"text": "L'alto"},
-        {"text": "La contrebasse", "correct": true},
-        {"text": "Le violoncelle"}
-      ]
+        {
+          "text": "Le violon"
+        },
+        {
+          "text": "L'alto"
+        },
+        {
+          "text": "La contrebasse",
+          "correct": true
+        },
+        {
+          "text": "Le violoncelle"
+        }
+      ],
+      "explication": "Haute d'environ 1,90 m, la contrebasse est la plus grave des cordes frottées. Le violoncelle est plus aigu qu'elle."
     },
     {
       "id": "mu45",
       "text": "Lesquels de ces instruments se jouent avec un archet ?",
       "seconds": 25,
       "choices": [
-        {"text": "Harpe"},
-        {"text": "Guitare"},
-        {"text": "Alto", "correct": true},
-        {"text": "Piano"},
-        {"text": "Violon", "correct": true},
-        {"text": "Violoncelle", "correct": true}
-      ]
+        {
+          "text": "Harpe"
+        },
+        {
+          "text": "Guitare"
+        },
+        {
+          "text": "Alto",
+          "correct": true
+        },
+        {
+          "text": "Piano"
+        },
+        {
+          "text": "Violon",
+          "correct": true
+        },
+        {
+          "text": "Violoncelle",
+          "correct": true
+        }
+      ],
+      "explication": "Violon, alto et violoncelle se frottent à l'archet. La harpe et la guitare sont pincées, le piano est à cordes frappées."
     },
     {
       "id": "mu46",
       "text": "Dans quel pays est né le flamenco ?",
       "seconds": 12,
       "choices": [
-        {"text": "Le Portugal"},
-        {"text": "L'Espagne", "correct": true},
-        {"text": "Le Mexique"}
-      ]
+        {
+          "text": "Le Portugal"
+        },
+        {
+          "text": "L'Espagne",
+          "correct": true
+        },
+        {
+          "text": "Le Mexique"
+        }
+      ],
+      "explication": "Le flamenco est né en Andalousie, dans le sud de l'Espagne, de traditions gitanes, arabes et andalouses."
     },
     {
       "id": "mu47",
@@ -462,85 +883,163 @@
       "image": "/quiz/musique/mu47.png",
       "seconds": 17,
       "choices": [
-        {"text": "Une harpe", "correct": true},
-        {"text": "Un accordéon"},
-        {"text": "Un banjo"}
-      ]
+        {
+          "text": "Une harpe",
+          "correct": true
+        },
+        {
+          "text": "Un accordéon"
+        },
+        {
+          "text": "Un banjo"
+        }
+      ],
+      "explication": "La harpe est un instrument à cordes pincées verticales. La harpe de concert atteint environ 1,80 m."
     },
     {
       "id": "mu48",
       "text": "Le saxophone a été inventé par Adolphe Sax.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le Belge Adolphe Sax a inventé le saxophone dans les années 1840 ; il l'a breveté en 1846."
     },
     {
       "id": "mu49",
       "text": "Qui a composé « L'Ode à la joie » (9e symphonie) ?",
       "seconds": 15,
       "choices": [
-        {"text": "Schubert"},
-        {"text": "Brahms"},
-        {"text": "Mozart"},
-        {"text": "Beethoven", "correct": true}
-      ]
+        {
+          "text": "Schubert"
+        },
+        {
+          "text": "Brahms"
+        },
+        {
+          "text": "Mozart"
+        },
+        {
+          "text": "Beethoven",
+          "correct": true
+        }
+      ],
+      "explication": "Beethoven a composé sa 9e symphonie en 1824. Son finale met en musique l'Ode à la joie du poète Schiller."
     },
     {
       "id": "mu50",
       "text": "Lesquels de ces mots désignent des groupes de musiciens ?",
       "seconds": 25,
       "choices": [
-        {"text": "Salade"},
-        {"text": "Bouquet"},
-        {"text": "Orchestre", "correct": true},
-        {"text": "Trio", "correct": true},
-        {"text": "Quatuor", "correct": true},
-        {"text": "Fanfare", "correct": true}
-      ]
+        {
+          "text": "Salade"
+        },
+        {
+          "text": "Bouquet"
+        },
+        {
+          "text": "Orchestre",
+          "correct": true
+        },
+        {
+          "text": "Trio",
+          "correct": true
+        },
+        {
+          "text": "Quatuor",
+          "correct": true
+        },
+        {
+          "text": "Fanfare",
+          "correct": true
+        }
+      ],
+      "explication": "Orchestre, trio, quatuor et fanfare sont des formations musicales. Salade et bouquet n'en sont pas."
     },
     {
       "id": "mu51",
       "text": "Comment s'appelle le silence qui dure toute une mesure à quatre temps ?",
       "seconds": 20,
       "choices": [
-        {"text": "Un soupir"},
-        {"text": "Une pause", "correct": true},
-        {"text": "Un point d'orgue"},
-        {"text": "Une demi-pause"}
-      ]
+        {
+          "text": "Un soupir"
+        },
+        {
+          "text": "Une pause",
+          "correct": true
+        },
+        {
+          "text": "Un point d'orgue"
+        },
+        {
+          "text": "Une demi-pause"
+        }
+      ],
+      "explication": "La pause dure une mesure entière. Le soupir vaut un temps et la demi-pause deux temps."
     },
     {
       "id": "mu52",
       "text": "Avec quoi un chef d'orchestre dirige-t-il parfois ?",
       "seconds": 12,
       "choices": [
-        {"text": "Un archet"},
-        {"text": "Une baguette", "correct": true},
-        {"text": "Un plectre"}
-      ]
+        {
+          "text": "Un archet"
+        },
+        {
+          "text": "Une baguette",
+          "correct": true
+        },
+        {
+          "text": "Un plectre"
+        }
+      ],
+      "explication": "Le chef marque les temps avec une baguette. L'archet sert à frotter les cordes et le plectre à les pincer."
     },
     {
       "id": "mu53",
       "text": "Lesquels de ces compositeurs sont nés en Allemagne ?",
       "seconds": 25,
       "choices": [
-        {"text": "Chopin"},
-        {"text": "Bach", "correct": true},
-        {"text": "Beethoven", "correct": true},
-        {"text": "Debussy"}
-      ]
+        {
+          "text": "Chopin"
+        },
+        {
+          "text": "Bach",
+          "correct": true
+        },
+        {
+          "text": "Beethoven",
+          "correct": true
+        },
+        {
+          "text": "Debussy"
+        }
+      ],
+      "explication": "Bach (né à Eisenach) et Beethoven (né à Bonn) sont allemands. Chopin est polonais et Debussy français."
     },
     {
       "id": "mu54",
       "text": "Que signifie « a cappella » ?",
       "seconds": 12,
       "choices": [
-        {"text": "Avec un orchestre"},
-        {"text": "Très rapidement"},
-        {"text": "Sans instruments", "correct": true}
-      ]
+        {
+          "text": "Avec un orchestre"
+        },
+        {
+          "text": "Très rapidement"
+        },
+        {
+          "text": "Sans instruments",
+          "correct": true
+        }
+      ],
+      "explication": "A cappella, expression italienne, signifie « comme à la chapelle » : on chante sans accompagnement instrumental."
     },
     {
       "id": "mu56",
@@ -548,89 +1047,174 @@
       "image": "/quiz/musique/mu56.jpg",
       "seconds": 17,
       "choices": [
-        {"text": "Un xylophone", "correct": true},
-        {"text": "Un banjo"},
-        {"text": "Une harpe"}
-      ]
+        {
+          "text": "Un xylophone",
+          "correct": true
+        },
+        {
+          "text": "Un banjo"
+        },
+        {
+          "text": "Une harpe"
+        }
+      ],
+      "explication": "Le xylophone est formé de lames accordées, souvent en bois, que l'on frappe avec des mailloches."
     },
     {
       "id": "mu57",
       "text": "Quel pays est celui du groupe ABBA ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le Danemark"},
-        {"text": "La Norvège"},
-        {"text": "La Finlande"},
-        {"text": "La Suède", "correct": true},
-        {"text": "Les Pays-Bas"},
-        {"text": "L'Islande"}
-      ]
+        {
+          "text": "Le Danemark"
+        },
+        {
+          "text": "La Norvège"
+        },
+        {
+          "text": "La Finlande"
+        },
+        {
+          "text": "La Suède",
+          "correct": true
+        },
+        {
+          "text": "Les Pays-Bas"
+        },
+        {
+          "text": "L'Islande"
+        }
+      ],
+      "explication": "ABBA est un groupe suédois formé à Stockholm en 1972. Son nom vient des initiales des quatre membres."
     },
     {
       "id": "mu58",
       "text": "Le tambour fait partie de la famille des cuivres.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Le tambour est une percussion que l'on frappe. Les cuivres, comme la trompette ou le trombone, se soufflent."
     },
     {
       "id": "mu59",
       "text": "Dans quelle ville se trouve l'Opéra Garnier ?",
       "seconds": 15,
       "choices": [
-        {"text": "Paris", "correct": true},
-        {"text": "Vienne"},
-        {"text": "Lyon"},
-        {"text": "Milan"}
-      ]
+        {
+          "text": "Paris",
+          "correct": true
+        },
+        {
+          "text": "Vienne"
+        },
+        {
+          "text": "Lyon"
+        },
+        {
+          "text": "Milan"
+        }
+      ],
+      "explication": "L'Opéra Garnier, inauguré en 1875, se trouve à Paris. Il porte le nom de son architecte, Charles Garnier."
     },
     {
       "id": "mu60",
       "text": "Lesquels de ces instruments sont des cuivres ?",
       "seconds": 25,
       "choices": [
-        {"text": "Flûte"},
-        {"text": "Trombone", "correct": true},
-        {"text": "Clarinette"},
-        {"text": "Trompette", "correct": true},
-        {"text": "Hautbois"},
-        {"text": "Cor", "correct": true}
-      ]
+        {
+          "text": "Flûte"
+        },
+        {
+          "text": "Trombone",
+          "correct": true
+        },
+        {
+          "text": "Clarinette"
+        },
+        {
+          "text": "Trompette",
+          "correct": true
+        },
+        {
+          "text": "Hautbois"
+        },
+        {
+          "text": "Cor",
+          "correct": true
+        }
+      ],
+      "explication": "Trombone, trompette et cor sont des cuivres. Flûte, clarinette et hautbois appartiennent à la famille des bois."
     },
     {
       "id": "mu62",
       "text": "Quel genre musical est associé à Bob Marley ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'opéra"},
-        {"text": "Le rock"},
-        {"text": "Le reggae", "correct": true},
-        {"text": "La country"}
-      ]
+        {
+          "text": "L'opéra"
+        },
+        {
+          "text": "Le rock"
+        },
+        {
+          "text": "Le reggae",
+          "correct": true
+        },
+        {
+          "text": "La country"
+        }
+      ],
+      "explication": "Bob Marley, chanteur jamaïcain, a fait connaître le reggae dans le monde entier avec les Wailers."
     },
     {
       "id": "mu63",
       "text": "Lesquels de ces mots sont des signes de la partition ?",
       "seconds": 25,
       "choices": [
-        {"text": "Dièse", "correct": true},
-        {"text": "Fenêtre"},
-        {"text": "Poteau"},
-        {"text": "Bémol", "correct": true}
-      ]
+        {
+          "text": "Dièse",
+          "correct": true
+        },
+        {
+          "text": "Fenêtre"
+        },
+        {
+          "text": "Poteau"
+        },
+        {
+          "text": "Bémol",
+          "correct": true
+        }
+      ],
+      "explication": "Le dièse et le bémol sont des altérations notées sur la partition. Fenêtre et poteau n'y existent pas."
     },
     {
       "id": "mu64",
       "text": "Combien de touches blanches compte une octave de piano ?",
       "seconds": 15,
       "choices": [
-        {"text": "5"},
-        {"text": "7", "correct": true},
-        {"text": "8"},
-        {"text": "12"}
-      ]
+        {
+          "text": "5"
+        },
+        {
+          "text": "7",
+          "correct": true
+        },
+        {
+          "text": "8"
+        },
+        {
+          "text": "12"
+        }
+      ],
+      "explication": "Une octave comprend sept touches blanches (do à si) et cinq touches noires."
     },
     {
       "id": "mu65",
@@ -638,53 +1222,101 @@
       "image": "/quiz/musique/mu65.jpg",
       "seconds": 17,
       "choices": [
-        {"text": "Une baguette"},
-        {"text": "Un médiator", "correct": true},
-        {"text": "Un archet"}
-      ]
+        {
+          "text": "Une baguette"
+        },
+        {
+          "text": "Un médiator",
+          "correct": true
+        },
+        {
+          "text": "Un archet"
+        }
+      ],
+      "explication": "Le médiator est une petite plaque, souvent en plastique, qui sert à gratter ou pincer les cordes d'une guitare."
     },
     {
       "id": "mu66",
       "text": "Une symphonie est généralement jouée par un orchestre.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Une symphonie est une grande œuvre pour orchestre, généralement en quatre mouvements."
     },
     {
       "id": "mu67",
       "text": "Quel est le prénom de Chopin ?",
       "seconds": 15,
       "choices": [
-        {"text": "Wolfgang"},
-        {"text": "Frédéric", "correct": true},
-        {"text": "Ludwig"},
-        {"text": "Johann"}
-      ]
+        {
+          "text": "Wolfgang"
+        },
+        {
+          "text": "Frédéric",
+          "correct": true
+        },
+        {
+          "text": "Ludwig"
+        },
+        {
+          "text": "Johann"
+        }
+      ],
+      "explication": "Frédéric Chopin, né en 1810 près de Varsovie, a surtout vécu à Paris. Wolfgang est Mozart, Ludwig Beethoven."
     },
     {
       "id": "mu68",
       "text": "Lesquels de ces artistes sont américains ?",
       "seconds": 25,
       "choices": [
-        {"text": "Madonna", "correct": true},
-        {"text": "Elvis Presley", "correct": true},
-        {"text": "Ed Sheeran"},
-        {"text": "Michael Jackson", "correct": true},
-        {"text": "Stromae"},
-        {"text": "Adele"}
-      ]
+        {
+          "text": "Madonna",
+          "correct": true
+        },
+        {
+          "text": "Elvis Presley",
+          "correct": true
+        },
+        {
+          "text": "Ed Sheeran"
+        },
+        {
+          "text": "Michael Jackson",
+          "correct": true
+        },
+        {
+          "text": "Stromae"
+        },
+        {
+          "text": "Adele"
+        }
+      ],
+      "explication": "Madonna, Elvis Presley et Michael Jackson sont américains. Ed Sheeran et Adele sont britanniques, Stromae est belge."
     },
     {
       "id": "mu69",
       "text": "Que fait un DJ ?",
       "seconds": 12,
       "choices": [
-        {"text": "Il dirige un orchestre"},
-        {"text": "Il mixe des morceaux", "correct": true},
-        {"text": "Il fabrique des instruments"}
-      ]
+        {
+          "text": "Il dirige un orchestre"
+        },
+        {
+          "text": "Il mixe des morceaux",
+          "correct": true
+        },
+        {
+          "text": "Il fabrique des instruments"
+        }
+      ],
+      "explication": "Le DJ (disc-jockey) enchaîne et mélange des morceaux avec des platines ou un ordinateur."
     },
     {
       "id": "mu70",
@@ -692,43 +1324,82 @@
       "image": "/quiz/musique/mu70.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Un violon"},
-        {"text": "Une harpe"},
-        {"text": "Un banjo"},
-        {"text": "Une guitare", "correct": true}
-      ]
+        {
+          "text": "Un violon"
+        },
+        {
+          "text": "Une harpe"
+        },
+        {
+          "text": "Un banjo"
+        },
+        {
+          "text": "Une guitare",
+          "correct": true
+        }
+      ],
+      "explication": "La guitare est à cordes pincées, avec un manche à frettes. Le violon se joue à l'archet, la harpe n'a pas de manche."
     },
     {
       "id": "mu71",
       "text": "Quelle note donne le diapason ?",
       "seconds": 15,
       "choices": [
-        {"text": "Do"},
-        {"text": "Ré"},
-        {"text": "La", "correct": true},
-        {"text": "Sol"}
-      ]
+        {
+          "text": "Do"
+        },
+        {
+          "text": "Ré"
+        },
+        {
+          "text": "La",
+          "correct": true
+        },
+        {
+          "text": "Sol"
+        }
+      ],
+      "explication": "Le diapason donne le la, à 440 Hz, la référence pour accorder les instruments."
     },
     {
       "id": "mu72",
       "text": "Lesquels de ces instruments ont des cordes pincées ?",
       "seconds": 25,
       "choices": [
-        {"text": "Guitare", "correct": true},
-        {"text": "Trompette"},
-        {"text": "Harpe", "correct": true},
-        {"text": "Flûte"}
-      ]
+        {
+          "text": "Guitare",
+          "correct": true
+        },
+        {
+          "text": "Trompette"
+        },
+        {
+          "text": "Harpe",
+          "correct": true
+        },
+        {
+          "text": "Flûte"
+        }
+      ],
+      "explication": "Guitare et harpe se jouent en pinçant les cordes. La trompette et la flûte se jouent en soufflant."
     },
     {
       "id": "mu73",
       "text": "Qui a chanté « Aux Champs-Élysées » ?",
       "seconds": 12,
       "choices": [
-        {"text": "Joe Dassin", "correct": true},
-        {"text": "Charles Aznavour"},
-        {"text": "Claude François"}
-      ]
+        {
+          "text": "Joe Dassin",
+          "correct": true
+        },
+        {
+          "text": "Charles Aznavour"
+        },
+        {
+          "text": "Claude François"
+        }
+      ],
+      "explication": "Joe Dassin a chanté « Les Champs-Élysées » en 1969, adaptation française de « Waterloo Road »."
     },
     {
       "id": "mu74",
@@ -736,10 +1407,18 @@
       "image": "/quiz/musique/mu74.jpg",
       "seconds": 17,
       "choices": [
-        {"text": "Un triangle"},
-        {"text": "Des castagnettes"},
-        {"text": "Un tambourin", "correct": true}
-      ]
+        {
+          "text": "Un triangle"
+        },
+        {
+          "text": "Des castagnettes"
+        },
+        {
+          "text": "Un tambourin",
+          "correct": true
+        }
+      ],
+      "explication": "Le tambourin porte de petites cymbalettes (platines) qui tintent quand on le secoue ou le frappe."
     },
     {
       "id": "mu75",
@@ -747,364 +1426,2001 @@
       "image": "/quiz/musique/mu75.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "2"},
-        {"text": "4", "correct": true},
-        {"text": "6"},
-        {"text": "8"}
-      ]
+        {
+          "text": "2"
+        },
+        {
+          "text": "4",
+          "correct": true
+        },
+        {
+          "text": "6"
+        },
+        {
+          "text": "8"
+        }
+      ],
+      "explication": "La basse électrique standard a quatre cordes, accordées mi, la, ré, sol, comme la contrebasse."
     },
     {
       "id": "mu76",
       "text": "Que veut dire « crescendo » ?",
       "seconds": 12,
       "choices": [
-        {"text": "De plus en plus doux"},
-        {"text": "De plus en plus fort", "correct": true},
-        {"text": "De plus en plus vite"}
-      ]
+        {
+          "text": "De plus en plus doux"
+        },
+        {
+          "text": "De plus en plus fort",
+          "correct": true
+        },
+        {
+          "text": "De plus en plus vite"
+        }
+      ],
+      "explication": "Crescendo, mot italien, indique une intensité qui augmente progressivement. Le contraire est diminuendo."
     },
     {
       "id": "mu77",
       "text": "« Imagine » est une chanson de John Lennon.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Imagine est le titre phare de l'album du même nom, sorti par John Lennon en 1971."
     },
     {
       "id": "mu78",
       "text": "Johann Sebastian Bach est un compositeur de l'époque baroque.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Jean-Sébastien Bach (1685-1750) est le grand maître de l'époque baroque, avant le classicisme."
     },
     {
       "id": "mu79",
       "text": "La clarinette est un instrument à cordes.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "La clarinette est un instrument à vent de la famille des bois, avec une anche simple."
     },
     {
       "id": "mu80",
       "text": "Beethoven est devenu sourd.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Beethoven a perdu peu à peu l'audition dès la trentaine, mais a composé des chefs-d'œuvre jusqu'à sa mort en 1827."
     },
     {
       "id": "mu81",
       "text": "Céline Dion est une chanteuse canadienne.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Céline Dion est née en 1968 à Charlemagne, au Québec (Canada)."
     },
     {
       "id": "mu82",
       "text": "Le piano a été inventé avant le clavecin.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Le clavecin existe depuis le XVe siècle, alors que le piano a été inventé vers 1700 par Bartolomeo Cristofori."
     },
     {
       "id": "mu83",
       "text": "Qui a chanté « Like a Rolling Stone » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Bruce Springsteen"},
-        {"text": "Neil Young"},
-        {"text": "Leonard Cohen"},
-        {"text": "Bob Dylan", "correct": true}
-      ]
+        {
+          "text": "Bruce Springsteen"
+        },
+        {
+          "text": "Neil Young"
+        },
+        {
+          "text": "Leonard Cohen"
+        },
+        {
+          "text": "Bob Dylan",
+          "correct": true
+        }
+      ],
+      "explication": "Bob Dylan a sorti « Like a Rolling Stone » en 1965 ; elle figure souvent en tête des classements des meilleures chansons."
     },
     {
       "id": "mu84",
       "text": "Quel groupe a chanté « Bohemian Rhapsody » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Pink Floyd"},
-        {"text": "Genesis"},
-        {"text": "Queen", "correct": true},
-        {"text": "Supertramp"}
-      ]
+        {
+          "text": "Pink Floyd"
+        },
+        {
+          "text": "Genesis"
+        },
+        {
+          "text": "Queen",
+          "correct": true
+        },
+        {
+          "text": "Supertramp"
+        }
+      ],
+      "explication": "« Bohemian Rhapsody », écrite par Freddie Mercury, est sortie en 1975 sur l'album A Night at the Opera."
     },
     {
       "id": "mu85",
       "text": "Qui a chanté « Respect » en 1967 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Diana Ross"},
-        {"text": "Aretha Franklin", "correct": true},
-        {"text": "Tina Turner"},
-        {"text": "Whitney Houston"}
-      ]
+        {
+          "text": "Diana Ross"
+        },
+        {
+          "text": "Aretha Franklin",
+          "correct": true
+        },
+        {
+          "text": "Tina Turner"
+        },
+        {
+          "text": "Whitney Houston"
+        }
+      ],
+      "explication": "Aretha Franklin a repris « Respect » d'Otis Redding en 1967 et en a fait un hymne."
     },
     {
       "id": "mu86",
       "text": "Qui a chanté « La Bohème » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Charles Aznavour", "correct": true},
-        {"text": "Jacques Brel"},
-        {"text": "Serge Gainsbourg"},
-        {"text": "Yves Montand"}
-      ]
+        {
+          "text": "Charles Aznavour",
+          "correct": true
+        },
+        {
+          "text": "Jacques Brel"
+        },
+        {
+          "text": "Serge Gainsbourg"
+        },
+        {
+          "text": "Yves Montand"
+        }
+      ],
+      "explication": "Charles Aznavour a chanté « La Bohème » en 1965, sur des paroles de Jacques Plante."
     },
     {
       "id": "mu87",
       "text": "Qui a chanté « Ne me quitte pas » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Georges Brassens"},
-        {"text": "Léo Ferré"},
-        {"text": "Charles Trenet"},
-        {"text": "Jacques Brel", "correct": true}
-      ]
+        {
+          "text": "Georges Brassens"
+        },
+        {
+          "text": "Léo Ferré"
+        },
+        {
+          "text": "Charles Trenet"
+        },
+        {
+          "text": "Jacques Brel",
+          "correct": true
+        }
+      ],
+      "explication": "Jacques Brel a écrit et chanté « Ne me quitte pas » en 1959."
     },
     {
       "id": "mu88",
       "text": "Qui a chanté « Hello » en 2015 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Rihanna"},
-        {"text": "Lana Del Rey"},
-        {"text": "Adele", "correct": true},
-        {"text": "Dua Lipa"}
-      ]
+        {
+          "text": "Rihanna"
+        },
+        {
+          "text": "Lana Del Rey"
+        },
+        {
+          "text": "Adele",
+          "correct": true
+        },
+        {
+          "text": "Dua Lipa"
+        }
+      ],
+      "explication": "Adele a sorti « Hello » en octobre 2015, premier single de son album « 25 »."
     },
     {
       "id": "mu89",
       "text": "Qui a chanté « Shape of You » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Justin Bieber"},
-        {"text": "Ed Sheeran", "correct": true},
-        {"text": "Sam Smith"},
-        {"text": "Shawn Mendes"}
-      ]
+        {
+          "text": "Justin Bieber"
+        },
+        {
+          "text": "Ed Sheeran",
+          "correct": true
+        },
+        {
+          "text": "Sam Smith"
+        },
+        {
+          "text": "Shawn Mendes"
+        }
+      ],
+      "explication": "Ed Sheeran a sorti « Shape of You » en 2017, sur son album ÷ (Divide)."
     },
     {
       "id": "mu90",
       "text": "Quel groupe a chanté « Smoke on the Water » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Deep Purple", "correct": true},
-        {"text": "Black Sabbath"},
-        {"text": "AC/DC"},
-        {"text": "Scorpions"}
-      ]
+        {
+          "text": "Deep Purple",
+          "correct": true
+        },
+        {
+          "text": "Black Sabbath"
+        },
+        {
+          "text": "AC/DC"
+        },
+        {
+          "text": "Scorpions"
+        }
+      ],
+      "explication": "Deep Purple raconte dans « Smoke on the Water » l'incendie du casino de Montreux, en 1971."
     },
     {
       "id": "mu91",
       "text": "Quel groupe a chanté « Stairway to Heaven » ?",
       "seconds": 15,
       "choices": [
-        {"text": "The Who"},
-        {"text": "The Doors"},
-        {"text": "Kiss"},
-        {"text": "Led Zeppelin", "correct": true}
-      ]
+        {
+          "text": "The Who"
+        },
+        {
+          "text": "The Doors"
+        },
+        {
+          "text": "Kiss"
+        },
+        {
+          "text": "Led Zeppelin",
+          "correct": true
+        }
+      ],
+      "explication": "Led Zeppelin a publié « Stairway to Heaven » en 1971, sur son quatrième album."
     },
     {
       "id": "mu92",
       "text": "Qui a composé « Le Lac des cygnes » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Prokofiev"},
-        {"text": "Stravinsky"},
-        {"text": "Tchaïkovski", "correct": true},
-        {"text": "Rachmaninov"}
-      ]
+        {
+          "text": "Prokofiev"
+        },
+        {
+          "text": "Stravinsky"
+        },
+        {
+          "text": "Tchaïkovski",
+          "correct": true
+        },
+        {
+          "text": "Rachmaninov"
+        }
+      ],
+      "explication": "Tchaïkovski a composé ce ballet en 1875-1876 ; il a été créé au théâtre Bolchoï de Moscou en 1877."
     },
     {
       "id": "mu93",
       "text": "Qui a composé l'opéra « Carmen » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Giuseppe Verdi"},
-        {"text": "Georges Bizet", "correct": true},
-        {"text": "Jacques Offenbach"},
-        {"text": "Charles Gounod"}
-      ]
+        {
+          "text": "Giuseppe Verdi"
+        },
+        {
+          "text": "Georges Bizet",
+          "correct": true
+        },
+        {
+          "text": "Jacques Offenbach"
+        },
+        {
+          "text": "Charles Gounod"
+        }
+      ],
+      "explication": "Georges Bizet a composé « Carmen », créé à l'Opéra-Comique en 1875, quelques mois avant sa mort."
     },
     {
       "id": "mu94",
       "text": "Qui a composé « Clair de lune » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Claude Debussy", "correct": true},
-        {"text": "Maurice Ravel"},
-        {"text": "Erik Satie"},
-        {"text": "Gabriel Fauré"}
-      ]
+        {
+          "text": "Claude Debussy",
+          "correct": true
+        },
+        {
+          "text": "Maurice Ravel"
+        },
+        {
+          "text": "Erik Satie"
+        },
+        {
+          "text": "Gabriel Fauré"
+        }
+      ],
+      "explication": "« Clair de lune » est le troisième mouvement de la Suite bergamasque de Claude Debussy, publiée en 1905."
     },
     {
       "id": "mu95",
       "text": "Dans quel pays est né le fado ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'Espagne"},
-        {"text": "L'Italie"},
-        {"text": "Le Brésil"},
-        {"text": "Le Portugal", "correct": true}
-      ]
+        {
+          "text": "L'Espagne"
+        },
+        {
+          "text": "L'Italie"
+        },
+        {
+          "text": "Le Brésil"
+        },
+        {
+          "text": "Le Portugal",
+          "correct": true
+        }
+      ],
+      "explication": "Le fado est né à Lisbonne au XIXe siècle ; Amália Rodrigues l'a rendu célèbre dans le monde."
     },
     {
       "id": "mu96",
       "text": "Dans quel pays est né le tango ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le Chili"},
-        {"text": "Le Mexique"},
-        {"text": "L'Argentine", "correct": true},
-        {"text": "Cuba"}
-      ]
+        {
+          "text": "Le Chili"
+        },
+        {
+          "text": "Le Mexique"
+        },
+        {
+          "text": "L'Argentine",
+          "correct": true
+        },
+        {
+          "text": "Cuba"
+        }
+      ],
+      "explication": "Le tango est né vers 1880 dans les quartiers populaires de Buenos Aires et de Montevideo."
     },
     {
       "id": "mu97",
       "text": "Quel instrument est emblématique de l'Écosse ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le violon"},
-        {"text": "La cornemuse", "correct": true},
-        {"text": "L'accordéon"},
-        {"text": "Le banjo"}
-      ]
+        {
+          "text": "Le violon"
+        },
+        {
+          "text": "La cornemuse",
+          "correct": true
+        },
+        {
+          "text": "L'accordéon"
+        },
+        {
+          "text": "Le banjo"
+        }
+      ],
+      "explication": "La cornemuse est l'instrument emblématique de l'Écosse, présent dans les cérémonies et les défilés."
     },
     {
       "id": "mu98",
       "text": "Quel chanteur est surnommé « The Boss » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Bruce Springsteen", "correct": true},
-        {"text": "Bob Dylan"},
-        {"text": "Billy Joel"},
-        {"text": "Elton John"}
-      ]
+        {
+          "text": "Bruce Springsteen",
+          "correct": true
+        },
+        {
+          "text": "Bob Dylan"
+        },
+        {
+          "text": "Billy Joel"
+        },
+        {
+          "text": "Elton John"
+        }
+      ],
+      "explication": "Bruce Springsteen, du New Jersey, porte le surnom « The Boss » depuis les années 1970, avec le E Street Band."
     },
     {
       "id": "mu99",
       "text": "Quel groupe a sorti l'album « The Dark Side of the Moon » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Led Zeppelin"},
-        {"text": "Genesis"},
-        {"text": "Yes"},
-        {"text": "Pink Floyd", "correct": true}
-      ]
+        {
+          "text": "Led Zeppelin"
+        },
+        {
+          "text": "Genesis"
+        },
+        {
+          "text": "Yes"
+        },
+        {
+          "text": "Pink Floyd",
+          "correct": true
+        }
+      ],
+      "explication": "Pink Floyd a publié « The Dark Side of the Moon » en 1973 ; il est resté plus de 900 semaines au Billboard 200."
     },
     {
       "id": "mu100",
       "text": "Quel duo a sorti « Get Lucky » en 2013 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Justice"},
-        {"text": "Air"},
-        {"text": "Daft Punk", "correct": true},
-        {"text": "Cassius"}
-      ]
+        {
+          "text": "Justice"
+        },
+        {
+          "text": "Air"
+        },
+        {
+          "text": "Daft Punk",
+          "correct": true
+        },
+        {
+          "text": "Cassius"
+        }
+      ],
+      "explication": "Daft Punk a sorti « Get Lucky » en 2013 avec Pharrell Williams et Nile Rodgers, sur Random Access Memories."
     },
     {
       "id": "mu101",
       "text": "Lesquels sont des albums des Beatles ?",
       "seconds": 25,
       "choices": [
-        {"text": "Help!", "correct": true},
-        {"text": "Revolver", "correct": true},
-        {"text": "Nevermind"},
-        {"text": "Thriller"},
-        {"text": "Abbey Road", "correct": true},
-        {"text": "Rumours"}
-      ]
+        {
+          "text": "Help!",
+          "correct": true
+        },
+        {
+          "text": "Revolver",
+          "correct": true
+        },
+        {
+          "text": "Nevermind"
+        },
+        {
+          "text": "Thriller"
+        },
+        {
+          "text": "Abbey Road",
+          "correct": true
+        },
+        {
+          "text": "Rumours"
+        }
+      ],
+      "explication": "Help!, Revolver et Abbey Road sont des albums des Beatles. Nevermind est de Nirvana, Rumours de Fleetwood Mac."
     },
     {
       "id": "mu102",
       "text": "Lesquelles sont des chanteuses ?",
       "seconds": 25,
       "choices": [
-        {"text": "Ed Sheeran"},
-        {"text": "Shakira", "correct": true},
-        {"text": "Usher"},
-        {"text": "Rihanna", "correct": true},
-        {"text": "Bruno Mars"},
-        {"text": "Beyoncé", "correct": true}
-      ]
+        {
+          "text": "Ed Sheeran"
+        },
+        {
+          "text": "Shakira",
+          "correct": true
+        },
+        {
+          "text": "Usher"
+        },
+        {
+          "text": "Rihanna",
+          "correct": true
+        },
+        {
+          "text": "Bruno Mars"
+        },
+        {
+          "text": "Beyoncé",
+          "correct": true
+        }
+      ],
+      "explication": "Shakira, Rihanna et Beyoncé sont des chanteuses. Ed Sheeran, Usher et Bruno Mars sont des hommes."
     },
     {
       "id": "mu103",
       "text": "Lesquels sont des instruments à percussion ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le violon"},
-        {"text": "Le hautbois"},
-        {"text": "Le trombone"},
-        {"text": "Le triangle", "correct": true},
-        {"text": "La timbale", "correct": true},
-        {"text": "Le xylophone", "correct": true}
-      ]
+        {
+          "text": "Le violon"
+        },
+        {
+          "text": "Le hautbois"
+        },
+        {
+          "text": "Le trombone"
+        },
+        {
+          "text": "Le triangle",
+          "correct": true
+        },
+        {
+          "text": "La timbale",
+          "correct": true
+        },
+        {
+          "text": "Le xylophone",
+          "correct": true
+        }
+      ],
+      "explication": "Triangle, timbale et xylophone se frappent. Le violon est à cordes, le hautbois est un bois, le trombone un cuivre."
     },
     {
       "id": "mu104",
       "text": "Lesquels sont des genres musicaux ?",
       "seconds": 25,
       "choices": [
-        {"text": "L'andante"},
-        {"text": "Le soprano"},
-        {"text": "Le funk", "correct": true},
-        {"text": "La techno", "correct": true},
-        {"text": "L'archet"},
-        {"text": "Le blues", "correct": true}
-      ]
+        {
+          "text": "L'andante"
+        },
+        {
+          "text": "Le soprano"
+        },
+        {
+          "text": "Le funk",
+          "correct": true
+        },
+        {
+          "text": "La techno",
+          "correct": true
+        },
+        {
+          "text": "L'archet"
+        },
+        {
+          "text": "Le blues",
+          "correct": true
+        }
+      ],
+      "explication": "Funk, techno et blues sont des genres. L'andante est un tempo, le soprano une voix, l'archet un accessoire."
     },
     {
       "id": "mu105",
       "text": "Lesquels sont des compositeurs romantiques ?",
       "seconds": 25,
       "choices": [
-        {"text": "Vivaldi"},
-        {"text": "Schumann", "correct": true},
-        {"text": "Bach"},
-        {"text": "Liszt", "correct": true},
-        {"text": "Lully"},
-        {"text": "Brahms", "correct": true}
-      ]
+        {
+          "text": "Vivaldi"
+        },
+        {
+          "text": "Schumann",
+          "correct": true
+        },
+        {
+          "text": "Bach"
+        },
+        {
+          "text": "Liszt",
+          "correct": true
+        },
+        {
+          "text": "Lully"
+        },
+        {
+          "text": "Brahms",
+          "correct": true
+        }
+      ],
+      "explication": "Schumann, Liszt et Brahms sont romantiques (XIXe siècle). Vivaldi, Bach et Lully sont baroques."
     },
     {
       "id": "mu106",
       "text": "Lesquels étaient membres du groupe Queen ?",
       "seconds": 25,
       "choices": [
-        {"text": "Robert Plant"},
-        {"text": "Mick Jagger"},
-        {"text": "Ozzy Osbourne"},
-        {"text": "Roger Taylor", "correct": true},
-        {"text": "Brian May", "correct": true},
-        {"text": "Freddie Mercury", "correct": true}
-      ]
+        {
+          "text": "Robert Plant"
+        },
+        {
+          "text": "Mick Jagger"
+        },
+        {
+          "text": "Ozzy Osbourne"
+        },
+        {
+          "text": "Roger Taylor",
+          "correct": true
+        },
+        {
+          "text": "Brian May",
+          "correct": true
+        },
+        {
+          "text": "Freddie Mercury",
+          "correct": true
+        }
+      ],
+      "explication": "Brian May, Roger Taylor et Freddie Mercury étaient dans Queen. Plant est chez Led Zeppelin, Jagger chez les Stones."
     },
     {
       "id": "mu107",
       "text": "Lesquelles sont des chansons de Michael Jackson ?",
       "seconds": 25,
       "choices": [
-        {"text": "Beat It", "correct": true},
-        {"text": "Like a Prayer"},
-        {"text": "Purple Rain"},
-        {"text": "Hello"},
-        {"text": "Smooth Criminal", "correct": true},
-        {"text": "Billie Jean", "correct": true}
-      ]
+        {
+          "text": "Beat It",
+          "correct": true
+        },
+        {
+          "text": "Like a Prayer"
+        },
+        {
+          "text": "Purple Rain"
+        },
+        {
+          "text": "Hello"
+        },
+        {
+          "text": "Smooth Criminal",
+          "correct": true
+        },
+        {
+          "text": "Billie Jean",
+          "correct": true
+        }
+      ],
+      "explication": "Beat It, Smooth Criminal et Billie Jean sont de Michael Jackson. Like a Prayer est de Madonna, Purple Rain de Prince."
+    },
+    {
+      "id": "mu108",
+      "text": "Combien de symphonies Beethoven a-t-il composées ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "3"
+        },
+        {
+          "text": "6"
+        },
+        {
+          "text": "9",
+          "correct": true
+        },
+        {
+          "text": "12"
+        }
+      ],
+      "explication": "Beethoven a composé neuf symphonies ; la neuvième, avec l'Ode à la joie, date de 1824."
+    },
+    {
+      "id": "mu109",
+      "text": "Qui a composé « Les Noces de Figaro » ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Verdi"
+        },
+        {
+          "text": "Mozart",
+          "correct": true
+        },
+        {
+          "text": "Rossini"
+        }
+      ],
+      "explication": "Mozart a créé cet opéra à Vienne en 1786, sur un livret de Lorenzo Da Ponte."
+    },
+    {
+      "id": "mu110",
+      "text": "Une croche vaut la moitié d'une noire.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "La noire dure un temps et la croche un demi-temps : deux croches valent une noire."
+    },
+    {
+      "id": "mu111",
+      "text": "Quel instrument à vent possède une coulisse ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La trompette"
+        },
+        {
+          "text": "Le trombone",
+          "correct": true
+        },
+        {
+          "text": "Le cor"
+        },
+        {
+          "text": "Le tuba"
+        }
+      ],
+      "explication": "La coulisse du trombone allonge ou raccourcit le tube, ce qui change la hauteur des notes."
+    },
+    {
+      "id": "mu112",
+      "text": "Quel groupe a sorti l'album « Nevermind » en 1991 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Nirvana",
+          "correct": true
+        },
+        {
+          "text": "Pearl Jam"
+        },
+        {
+          "text": "Soundgarden"
+        },
+        {
+          "text": "Metallica"
+        }
+      ],
+      "explication": "Nevermind, avec « Smells Like Teen Spirit », a fait de Nirvana le chef de file du grunge de Seattle."
+    },
+    {
+      "id": "mu113",
+      "text": "Quel groupe a chanté « Wonderwall » ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Blur"
+        },
+        {
+          "text": "Oasis",
+          "correct": true
+        },
+        {
+          "text": "Coldplay"
+        }
+      ],
+      "explication": "« Wonderwall » (1995) est un tube d'Oasis, groupe de Manchester mené par les frères Gallagher."
+    },
+    {
+      "id": "mu114",
+      "text": "Qui a composé les « Gymnopédies » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Debussy"
+        },
+        {
+          "text": "Ravel"
+        },
+        {
+          "text": "Fauré"
+        },
+        {
+          "text": "Satie",
+          "correct": true
+        }
+      ],
+      "explication": "Erik Satie a écrit en 1888 ces trois pièces lentes pour piano, devenues très célèbres."
+    },
+    {
+      "id": "mu115",
+      "text": "De quelle ville américaine vient le label Motown ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Détroit",
+          "correct": true
+        },
+        {
+          "text": "Memphis"
+        },
+        {
+          "text": "Chicago"
+        }
+      ],
+      "explication": "Motown est fondé à Détroit en 1959 ; son nom vient de Motor Town, surnom de la ville de l'automobile."
+    },
+    {
+      "id": "mu116",
+      "text": "Lesquels de ces instruments sont à anche ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Trompette"
+        },
+        {
+          "text": "Clarinette",
+          "correct": true
+        },
+        {
+          "text": "Flûte"
+        },
+        {
+          "text": "Saxophone",
+          "correct": true
+        },
+        {
+          "text": "Tuba"
+        },
+        {
+          "text": "Hautbois",
+          "correct": true
+        }
+      ],
+      "explication": "Clarinette et saxophone ont une anche simple, le hautbois une anche double. La flûte, la trompette et le tuba n'en ont pas."
+    },
+    {
+      "id": "mu117",
+      "text": "Combien de cordes compte une harpe de concert ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "27"
+        },
+        {
+          "text": "37"
+        },
+        {
+          "text": "47",
+          "correct": true
+        },
+        {
+          "text": "57"
+        }
+      ],
+      "explication": "La harpe de concert à pédales compte 47 cordes, ce qui lui donne plus de six octaves et demie."
+    },
+    {
+      "id": "mu118",
+      "text": "Mozart a vécu plus de soixante ans.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Mozart est mort à 35 ans, en 1791, après avoir composé plus de 600 œuvres."
+    },
+    {
+      "id": "mu119",
+      "text": "Dans quel pays est né le rock'n'roll ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Le Royaume-Uni"
+        },
+        {
+          "text": "Les États-Unis",
+          "correct": true
+        },
+        {
+          "text": "L'Allemagne"
+        }
+      ],
+      "explication": "Le rock'n'roll naît aux États-Unis dans les années 1950, du blues, du country et du rhythm and blues."
+    },
+    {
+      "id": "mu120",
+      "text": "Qui a chanté « Purple Rain » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Lenny Kravitz"
+        },
+        {
+          "text": "Stevie Wonder"
+        },
+        {
+          "text": "Jimi Hendrix"
+        },
+        {
+          "text": "Prince",
+          "correct": true
+        }
+      ],
+      "explication": "Prince a sorti Purple Rain en 1984, album et film. Le titre est devenu l'un de ses plus grands succès."
+    },
+    {
+      "id": "mu121",
+      "text": "Lesquels de ces chanteurs sont belges ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Adele"
+        },
+        {
+          "text": "Jacques Brel",
+          "correct": true
+        },
+        {
+          "text": "Céline Dion"
+        },
+        {
+          "text": "Stromae",
+          "correct": true
+        },
+        {
+          "text": "Shakira"
+        },
+        {
+          "text": "Angèle",
+          "correct": true
+        }
+      ],
+      "explication": "Jacques Brel, Stromae et Angèle sont nés à Bruxelles ou dans son agglomération. Adele est anglaise, Céline Dion québécoise."
+    },
+    {
+      "id": "mu122",
+      "text": "Combien de temps dure une mesure à 3/4 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "2"
+        },
+        {
+          "text": "3",
+          "correct": true
+        },
+        {
+          "text": "4"
+        },
+        {
+          "text": "6"
+        }
+      ],
+      "explication": "Dans une mesure à 3/4, on compte trois noires. C'est la mesure de la valse."
+    },
+    {
+      "id": "mu123",
+      "text": "Qui a composé « Le Sacre du printemps » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Prokofiev"
+        },
+        {
+          "text": "Bartók"
+        },
+        {
+          "text": "Chostakovitch"
+        },
+        {
+          "text": "Stravinsky",
+          "correct": true
+        }
+      ],
+      "explication": "Igor Stravinsky a écrit ce ballet pour les Ballets russes ; sa création à Paris en 1913 a provoqué un scandale."
+    },
+    {
+      "id": "mu124",
+      "text": "La clé de sol indique où se trouve la note sol sur la portée.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "La spirale de la clé de sol s'enroule autour de la deuxième ligne de la portée, qui devient la ligne du sol."
+    },
+    {
+      "id": "mu125",
+      "text": "Lesquels de ces musiciens sont des membres des Rolling Stones ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Keith Richards",
+          "correct": true
+        },
+        {
+          "text": "Roger Waters"
+        },
+        {
+          "text": "Charlie Watts",
+          "correct": true
+        },
+        {
+          "text": "Paul McCartney"
+        },
+        {
+          "text": "Mick Jagger",
+          "correct": true
+        },
+        {
+          "text": "David Bowie"
+        }
+      ],
+      "explication": "Mick Jagger, Keith Richards et Charlie Watts font partie des Rolling Stones. Waters est chez Pink Floyd, McCartney chez les Beatles."
+    },
+    {
+      "id": "mu126",
+      "text": "Qui a sorti l'album « Back to Black » en 2006 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Adele"
+        },
+        {
+          "text": "Amy Winehouse",
+          "correct": true
+        },
+        {
+          "text": "Duffy"
+        },
+        {
+          "text": "Lily Allen"
+        }
+      ],
+      "explication": "Amy Winehouse a sorti Back to Black en 2006 ; il contient « Rehab » et lui a valu cinq Grammy Awards en 2008."
+    },
+    {
+      "id": "mu127",
+      "text": "Qui est le chanteur du groupe U2 ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "The Edge"
+        },
+        {
+          "text": "Sting"
+        },
+        {
+          "text": "Bono",
+          "correct": true
+        }
+      ],
+      "explication": "Bono, né à Dublin, est le chanteur d'U2, groupe irlandais formé en 1976."
+    },
+    {
+      "id": "mu128",
+      "text": "Qui a chanté « Voyage, voyage » en 1986 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Desireless",
+          "correct": true
+        },
+        {
+          "text": "Mylène Farmer"
+        },
+        {
+          "text": "Sabrina"
+        },
+        {
+          "text": "Jeanne Mas"
+        }
+      ],
+      "explication": "Desireless a eu un énorme succès en 1986 avec « Voyage, voyage », numéro un dans plusieurs pays européens."
+    },
+    {
+      "id": "mu129",
+      "text": "Quel instrument Mozart appelait-il « le roi des instruments » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le piano"
+        },
+        {
+          "text": "L'orgue",
+          "correct": true
+        },
+        {
+          "text": "La harpe"
+        },
+        {
+          "text": "Le violon"
+        }
+      ],
+      "explication": "Mozart considérait l'orgue comme le roi des instruments, en raison de sa taille et de la puissance de son son."
+    },
+    {
+      "id": "mu130",
+      "text": "Dans quelle ville a lieu le célèbre concert du Nouvel An de l'Orchestre philharmonique ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Berlin"
+        },
+        {
+          "text": "Salzbourg"
+        },
+        {
+          "text": "Vienne",
+          "correct": true
+        }
+      ],
+      "explication": "Le concert du Nouvel An se tient depuis 1939 au Musikverein de Vienne et est retransmis dans le monde entier."
+    },
+    {
+      "id": "mu131",
+      "text": "Lesquels de ces artistes sont des chanteurs d'opéra ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Bob Marley"
+        },
+        {
+          "text": "Luciano Pavarotti",
+          "correct": true
+        },
+        {
+          "text": "Madonna"
+        },
+        {
+          "text": "Maria Callas",
+          "correct": true
+        },
+        {
+          "text": "Elvis Presley"
+        },
+        {
+          "text": "Plácido Domingo",
+          "correct": true
+        }
+      ],
+      "explication": "Pavarotti, Callas et Domingo sont des voix d'opéra mondialement connues. Marley, Madonna et Elvis chantent d'autres styles."
+    },
+    {
+      "id": "mu132",
+      "text": "Que signifie « pianissimo » ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Très fort"
+        },
+        {
+          "text": "Très doux",
+          "correct": true
+        },
+        {
+          "text": "Très lent"
+        }
+      ],
+      "explication": "Pianissimo, noté pp, est le superlatif de piano : il demande de jouer très doucement."
+    },
+    {
+      "id": "mu133",
+      "text": "Une flûte traversière moderne est généralement en métal.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Bien que classée parmi les bois, la flûte traversière moderne est le plus souvent en argent ou en maillechort."
+    },
+    {
+      "id": "mu134",
+      "text": "Qui a chanté « Your Song » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "David Bowie"
+        },
+        {
+          "text": "Rod Stewart"
+        },
+        {
+          "text": "Elton John",
+          "correct": true
+        },
+        {
+          "text": "George Michael"
+        }
+      ],
+      "explication": "Elton John a chanté « Your Song » en 1970, sur des paroles de son complice Bernie Taupin."
+    },
+    {
+      "id": "mu135",
+      "text": "Qui a composé « La Truite » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Schumann"
+        },
+        {
+          "text": "Schubert",
+          "correct": true
+        },
+        {
+          "text": "Brahms"
+        },
+        {
+          "text": "Mahler"
+        }
+      ],
+      "explication": "Franz Schubert a mis en musique le poème « Die Forelle » en 1817 et en a tiré son célèbre quintette."
+    },
+    {
+      "id": "mu136",
+      "text": "Lesquelles de ces chansons sont des Beatles ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Let It Be",
+          "correct": true
+        },
+        {
+          "text": "Satisfaction"
+        },
+        {
+          "text": "Imagine"
+        },
+        {
+          "text": "Come Together",
+          "correct": true
+        },
+        {
+          "text": "Wonderwall"
+        },
+        {
+          "text": "Yesterday",
+          "correct": true
+        }
+      ],
+      "explication": "Let It Be, Come Together et Yesterday sont des Beatles. Satisfaction est des Stones, Imagine de Lennon seul, Wonderwall d'Oasis."
+    },
+    {
+      "id": "mu137",
+      "text": "De quel pays vient l'instrument appelé ukulélé ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Les Philippines"
+        },
+        {
+          "text": "Le Portugal"
+        },
+        {
+          "text": "Les États-Unis (Hawaï)",
+          "correct": true
+        }
+      ],
+      "explication": "Le ukulélé a été popularisé à Hawaï au XIXe siècle, à partir d'une petite guitare portugaise apportée par des immigrés."
+    },
+    {
+      "id": "mu138",
+      "text": "Le mot « opéra » signifie « œuvre » en italien.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Opera est le pluriel latin d'opus, « œuvre » : l'opéra est une œuvre associant chant, musique et théâtre."
+    },
+    {
+      "id": "mu139",
+      "text": "Quel chanteur est surnommé « le King » ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Elvis Presley",
+          "correct": true
+        },
+        {
+          "text": "Chuck Berry"
+        },
+        {
+          "text": "Johnny Cash"
+        }
+      ],
+      "explication": "Elvis Presley, surnommé le King du rock'n'roll, a vendu plusieurs centaines de millions de disques."
+    },
+    {
+      "id": "mu140",
+      "text": "Lesquels de ces compositeurs sont autrichiens ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Chopin"
+        },
+        {
+          "text": "Mozart",
+          "correct": true
+        },
+        {
+          "text": "Verdi"
+        },
+        {
+          "text": "Schubert",
+          "correct": true
+        },
+        {
+          "text": "Grieg"
+        },
+        {
+          "text": "Haydn",
+          "correct": true
+        }
+      ],
+      "explication": "Mozart (Salzbourg), Schubert (Vienne) et Haydn (Rohrau) sont nés en Autriche. Chopin est polonais, Verdi italien, Grieg norvégien."
+    },
+    {
+      "id": "mu141",
+      "text": "Dans quel pays a lieu le festival de Glastonbury ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "L'Irlande"
+        },
+        {
+          "text": "Les États-Unis"
+        },
+        {
+          "text": "Le Royaume-Uni",
+          "correct": true
+        },
+        {
+          "text": "L'Australie"
+        }
+      ],
+      "explication": "Glastonbury se tient dans le Somerset, en Angleterre : c'est l'un des plus grands festivals de musique d'Europe."
+    },
+    {
+      "id": "mu142",
+      "text": "Quel instrument jouait Jimi Hendrix ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "La batterie"
+        },
+        {
+          "text": "Le saxophone"
+        },
+        {
+          "text": "La guitare électrique",
+          "correct": true
+        }
+      ],
+      "explication": "Jimi Hendrix, guitariste gaucher américain, a révolutionné la guitare électrique dans les années 1960."
+    },
+    {
+      "id": "mu143",
+      "text": "Combien de membres comptait le groupe des Beatles ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "3"
+        },
+        {
+          "text": "4",
+          "correct": true
+        },
+        {
+          "text": "5"
+        },
+        {
+          "text": "6"
+        }
+      ],
+      "explication": "Les Beatles étaient quatre : John Lennon, Paul McCartney, George Harrison et Ringo Starr."
+    },
+    {
+      "id": "mu144",
+      "text": "Lesquels de ces mots sont des valeurs de durée de notes ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Dièse"
+        },
+        {
+          "text": "Ronde",
+          "correct": true
+        },
+        {
+          "text": "Bémol"
+        },
+        {
+          "text": "Blanche",
+          "correct": true
+        },
+        {
+          "text": "Noire",
+          "correct": true
+        },
+        {
+          "text": "Croche",
+          "correct": true
+        }
+      ],
+      "explication": "Ronde, blanche, noire et croche indiquent une durée. Dièse et bémol modifient la hauteur d'une note."
+    },
+    {
+      "id": "mu145",
+      "text": "Lesquels de ces événements sont des festivals de musique ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Wimbledon"
+        },
+        {
+          "text": "Coachella",
+          "correct": true
+        },
+        {
+          "text": "Le Tour de France"
+        },
+        {
+          "text": "Hellfest",
+          "correct": true
+        },
+        {
+          "text": "Roland-Garros"
+        },
+        {
+          "text": "Les Vieilles Charrues",
+          "correct": true
+        }
+      ],
+      "explication": "Coachella (Californie), Hellfest (Clisson) et les Vieilles Charrues (Carhaix) sont des festivals. Les autres sont sportifs."
+    },
+    {
+      "id": "mu146",
+      "text": "Lesquels de ces opéras sont de Verdi ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Carmen"
+        },
+        {
+          "text": "Aïda",
+          "correct": true
+        },
+        {
+          "text": "Tosca"
+        },
+        {
+          "text": "La Traviata",
+          "correct": true
+        },
+        {
+          "text": "La Bohème"
+        },
+        {
+          "text": "Rigoletto",
+          "correct": true
+        }
+      ],
+      "explication": "Aïda, La Traviata et Rigoletto sont de Verdi. Carmen est de Bizet, Tosca et La Bohème de Puccini."
+    },
+    {
+      "id": "mu147",
+      "text": "Qui a composé les « Danses hongroises » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Liszt"
+        },
+        {
+          "text": "Brahms",
+          "correct": true
+        },
+        {
+          "text": "Dvořák"
+        }
+      ],
+      "explication": "Johannes Brahms a écrit ces 21 danses pour piano à quatre mains, publiées à partir de 1869."
+    },
+    {
+      "id": "mu148",
+      "text": "Combien de temps dure une blanche ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "1"
+        },
+        {
+          "text": "2",
+          "correct": true
+        },
+        {
+          "text": "3"
+        },
+        {
+          "text": "4"
+        }
+      ],
+      "explication": "La blanche vaut deux temps, soit deux noires. La ronde en vaut quatre."
+    },
+    {
+      "id": "mu149",
+      "text": "Le didgeridoo est un instrument traditionnel australien.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le didgeridoo est un long tube de bois joué par les Aborigènes d'Australie du Nord depuis des siècles."
+    },
+    {
+      "id": "mu150",
+      "text": "Quel groupe a chanté « Hotel California » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Fleetwood Mac"
+        },
+        {
+          "text": "Journey"
+        },
+        {
+          "text": "Eagles",
+          "correct": true
+        },
+        {
+          "text": "Toto"
+        }
+      ],
+      "explication": "Les Eagles ont sorti « Hotel California » en 1977 ; son solo de guitare final est l'un des plus célèbres du rock."
+    },
+    {
+      "id": "mu151",
+      "text": "Quel groupe sud-coréen a chanté « Dynamite » en 2020 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Blackpink"
+        },
+        {
+          "text": "BTS",
+          "correct": true
+        },
+        {
+          "text": "EXO"
+        },
+        {
+          "text": "Twice"
+        }
+      ],
+      "explication": "BTS a sorti « Dynamite » en 2020 ; le titre a été numéro un du Billboard Hot 100 américain."
+    },
+    {
+      "id": "mu152",
+      "text": "Qui a composé « Les Variations Goldberg » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Bach",
+          "correct": true
+        },
+        {
+          "text": "Haendel"
+        },
+        {
+          "text": "Telemann"
+        }
+      ],
+      "explication": "Jean-Sébastien Bach a publié en 1741 ces trente variations pour clavecin, d'après une aria."
+    },
+    {
+      "id": "mu153",
+      "text": "Quel groupe a chanté « Back in Black » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Aerosmith"
+        },
+        {
+          "text": "AC/DC",
+          "correct": true
+        },
+        {
+          "text": "Kiss"
+        },
+        {
+          "text": "Iron Maiden"
+        }
+      ],
+      "explication": "AC/DC, groupe australien, a sorti Back in Black en 1980, album l'un des plus vendus au monde."
+    },
+    {
+      "id": "mu154",
+      "text": "Quelle chanteuse est surnommée « la reine de la pop » ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Cher"
+        },
+        {
+          "text": "Madonna",
+          "correct": true
+        },
+        {
+          "text": "Britney Spears"
+        }
+      ],
+      "explication": "Madonna a gagné ce surnom grâce à ses succès mondiaux depuis les années 1980, comme « Like a Virgin »."
+    },
+    {
+      "id": "mu155",
+      "text": "La cornemuse est un instrument à vent.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "On y souffle dans une outre qui alimente des tuyaux sonores ; elle fait partie des instruments à vent."
+    },
+    {
+      "id": "mu156",
+      "text": "Comment appelle-t-on la personne qui écrit les paroles d'une chanson ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Un arrangeur"
+        },
+        {
+          "text": "Un parolier",
+          "correct": true
+        },
+        {
+          "text": "Un chef de chœur"
+        }
+      ],
+      "explication": "Le parolier écrit le texte d'une chanson. Le compositeur écrit la musique, le librettiste le texte d'un opéra."
+    },
+    {
+      "id": "mu157",
+      "text": "Combien de cordes compte un ukulélé classique ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "4",
+          "correct": true
+        },
+        {
+          "text": "5"
+        },
+        {
+          "text": "6"
+        }
+      ],
+      "explication": "Le ukulélé classique a quatre cordes, accordées sol, do, mi, la."
+    },
+    {
+      "id": "mu158",
+      "text": "Dans quel quartier de New York est né le hip-hop dans les années 1970 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Brooklyn"
+        },
+        {
+          "text": "Le Bronx",
+          "correct": true
+        },
+        {
+          "text": "Harlem"
+        },
+        {
+          "text": "Queens"
+        }
+      ],
+      "explication": "Le hip-hop naît dans le Bronx, notamment avec le DJ Kool Herc, lors de fêtes de quartier en 1973."
+    },
+    {
+      "id": "mu159",
+      "text": "Quel est l'instrument le plus aigu de l'orchestre symphonique ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le violon"
+        },
+        {
+          "text": "Le hautbois"
+        },
+        {
+          "text": "Le piccolo",
+          "correct": true
+        },
+        {
+          "text": "La trompette"
+        }
+      ],
+      "explication": "Le piccolo, petite flûte, sonne une octave plus haut que la flûte traversière : c'est l'instrument le plus aigu."
+    },
+    {
+      "id": "mu160",
+      "text": "Dans quelle ville se trouve le célèbre opéra La Scala ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Rome"
+        },
+        {
+          "text": "Milan",
+          "correct": true
+        },
+        {
+          "text": "Naples"
+        }
+      ],
+      "explication": "La Scala, inaugurée en 1778, est à Milan, l'un des opéras les plus prestigieux du monde."
+    },
+    {
+      "id": "mu161",
+      "text": "Lesquelles de ces danses sont nées en Amérique latine ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Valse"
+        },
+        {
+          "text": "Tango",
+          "correct": true
+        },
+        {
+          "text": "Polka"
+        },
+        {
+          "text": "Samba",
+          "correct": true
+        },
+        {
+          "text": "Menuet"
+        },
+        {
+          "text": "Salsa",
+          "correct": true
+        }
+      ],
+      "explication": "Tango (Río de la Plata), samba (Brésil) et salsa (Caraïbes, Cuba) sont latino-américains. Valse, polka et menuet viennent d'Europe."
+    },
+    {
+      "id": "mu162",
+      "text": "Lesquels de ces artistes sont des rappeurs ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Eminem",
+          "correct": true
+        },
+        {
+          "text": "Sting"
+        },
+        {
+          "text": "Jay-Z",
+          "correct": true
+        },
+        {
+          "text": "Elton John"
+        },
+        {
+          "text": "Snoop Dogg",
+          "correct": true
+        },
+        {
+          "text": "Bono"
+        }
+      ],
+      "explication": "Eminem, Jay-Z et Snoop Dogg sont des rappeurs américains. Sting, Elton John et Bono viennent de la pop et du rock."
+    },
+    {
+      "id": "mu163",
+      "text": "Lesquels sont des albums de Pink Floyd ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Thriller"
+        },
+        {
+          "text": "The Wall",
+          "correct": true
+        },
+        {
+          "text": "Rumours"
+        },
+        {
+          "text": "Wish You Were Here",
+          "correct": true
+        },
+        {
+          "text": "Abbey Road"
+        },
+        {
+          "text": "Animals",
+          "correct": true
+        }
+      ],
+      "explication": "The Wall, Wish You Were Here et Animals sont de Pink Floyd. Thriller est de Michael Jackson, Rumours de Fleetwood Mac, Abbey Road des Beatles."
+    },
+    {
+      "id": "mu164",
+      "text": "Lesquels de ces chanteurs sont québécois ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Garou",
+          "correct": true
+        },
+        {
+          "text": "Johnny Hallyday"
+        },
+        {
+          "text": "Roch Voisine",
+          "correct": true
+        },
+        {
+          "text": "Adele"
+        },
+        {
+          "text": "Céline Dion",
+          "correct": true
+        },
+        {
+          "text": "Stromae"
+        }
+      ],
+      "explication": "Garou, Roch Voisine et Céline Dion sont originaires du Québec. Hallyday est français, Adele britannique, Stromae belge."
+    },
+    {
+      "id": "mu165",
+      "text": "Lesquels de ces compositeurs sont de l'époque baroque ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Bach",
+          "correct": true
+        },
+        {
+          "text": "Chopin"
+        },
+        {
+          "text": "Haendel",
+          "correct": true
+        },
+        {
+          "text": "Debussy"
+        },
+        {
+          "text": "Vivaldi",
+          "correct": true
+        },
+        {
+          "text": "Mozart"
+        }
+      ],
+      "explication": "Bach, Haendel et Vivaldi sont baroques. Mozart est classique, Chopin romantique et Debussy impressionniste."
+    },
+    {
+      "id": "mu166",
+      "text": "Lesquels de ces instruments possèdent des pédales ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Violon"
+        },
+        {
+          "text": "Piano",
+          "correct": true
+        },
+        {
+          "text": "Trompette"
+        },
+        {
+          "text": "Harpe",
+          "correct": true
+        },
+        {
+          "text": "Flûte"
+        },
+        {
+          "text": "Orgue",
+          "correct": true
+        }
+      ],
+      "explication": "Le piano, la harpe et l'orgue ont des pédales. Violon, trompette et flûte se jouent sans pédale."
+    },
+    {
+      "id": "mu167",
+      "text": "Quel instrument jouait le célèbre Yehudi Menuhin ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le violoncelle"
+        },
+        {
+          "text": "Le violon",
+          "correct": true
+        },
+        {
+          "text": "Le piano"
+        },
+        {
+          "text": "La flûte"
+        }
+      ],
+      "explication": "Yehudi Menuhin (1916-1999), prodige américano-britannique, était un violoniste et chef d'orchestre."
     }
   ]
 }

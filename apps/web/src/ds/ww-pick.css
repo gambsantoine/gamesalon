@@ -35,7 +35,7 @@
 .wwg-grp ul { list-style: none; margin: 0; padding: 0; display: grid; gap: calc(10 * var(--s)) calc(6 * var(--s)); grid-template-columns: repeat(var(--c, 4), minmax(0, 1fr)); }
 .wwg[data-edit="true"] [data-g="wolves"] ul, .wwg[data-edit="true"] [data-g="solo"] ul { --c: 4; }
 .wwg[data-edit="true"] [data-g="village"] ul, .wwg[data-edit="true"] [data-g="variants"] ul { --c: 5; }
-.wwg[data-edit="false"] ul { grid-template-columns: repeat(var(--c, 5), max(72px, calc(100 * var(--s)))); }
+.wwg[data-edit="false"] ul { grid-template-columns: repeat(var(--c, 5), minmax(0, 1fr)); }
 .wwg[data-edit="false"] [data-g="wolves"] ul, .wwg[data-edit="false"] [data-g="solo"] ul { --c: 2; }
 .wwg[data-edit="false"] [data-g="village"] ul { --c: 5; }
 .wwg[data-edit="false"] [data-g="variants"] ul { --c: 4; }
@@ -50,7 +50,7 @@
 .wwp { --cc: var(--ww-village); position: relative; display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 0; text-align: center; }
 .wwp[data-camp="wolves"] { --cc: var(--ww-wolves); } .wwp[data-camp="solo"] { --cc: var(--ww-solo); }
 .wwp-faceWrap { position: relative; width: max(44px, min(100%, max(52px, calc(56 * var(--s))))); aspect-ratio: 1; }
-.wwg[data-edit="false"] .wwp-faceWrap { width: max(56px, calc(72 * var(--s))); }
+.wwg[data-edit="false"] .wwp-faceWrap { width: min(100%, max(56px, calc(72 * var(--s)))); }
 .wwp-face { display: block; box-sizing: border-box; width: 100%; height: 100%; padding: 0; border: 3px solid var(--cc); border-radius: 50%; background: color-mix(in srgb, var(--cc) 26%, #14102f); overflow: hidden; cursor: pointer; opacity: .85; }
 span.wwp-face { cursor: default; }
 .wwp-face img { display: block; width: 100%; height: 100%; object-fit: cover; }

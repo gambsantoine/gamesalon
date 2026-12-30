@@ -13,14 +13,14 @@ const MEDALS = ["#C6FF3D", "#3DDCFF", "#FFB43D"]; // rang 1, 2, 3
 
 /** Classement final : podium du Top 3 puis le reste en liste (défile seule, auto-défilement sur la TV). Même hiérarchie sur tous les écrans. */
 export function FinalRanking({ rows, auto, headline, hideRanking }: { rows: ResultRowData[]; auto?: boolean; headline?: ReactNode; hideRanking?: boolean }) {
-  const ref = useRef<HTMLOListElement>(null);
+  const ref = useRef<HTMLElement>(null);
   useAutoScroll(ref, !!auto, rows.length);
   const phone = useLayout() === "phone";
   const main = (p: ResultRowData) => (phone ? p.gain : p.total);
   const top = rows.slice(0, 3);
   const podium = [top[1], top[0], top[2]].map((p, k) => p && { p, rank: [2, 1, 3][k]! });
   return (
-    <section className="res" data-solo={hideRanking ? "true" : undefined}>
+    <section ref={ref} className="res" data-auto={auto ? "true" : undefined} data-solo={hideRanking ? "true" : undefined}>
       <h1 className="sr-only">{t.results}</h1>
       {headline && <div className="res-headline">{headline}</div>}
       {!hideRanking && <>
@@ -38,7 +38,7 @@ export function FinalRanking({ rows, auto, headline, hideRanking }: { rows: Resu
         ) : <li key={k} aria-hidden className="res-gap" />)}
       </ol>
       {rows.length > 3 && (
-        <ol ref={ref} className="res-list" start={4}>
+        <ol className="res-list" start={4}>
           {rows.slice(3).map((p, i) => (
             <li key={p.id}>
               <b className="ds-display res-n">{i + 4}</b>

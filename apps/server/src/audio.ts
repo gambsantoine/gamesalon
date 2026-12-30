@@ -374,8 +374,14 @@ export class AudioRelay {
 
   /** Pochette (iTunes) : image seulement, taille limitée. `null` = pas de pochette. */
   async cover(r: Resolved): Promise<Response | null> {
-    if (!r.artwork) return null;
-    const up = await this.safeFetch(new URL(r.artwork), { headers: { accept: "image/*" } }, "itunes");
+    return r.artwork ? this.image(r.artwork, "itunes") : null;
+  }
+
+  /** Pochette donnée par un lien https (JSON du thème) ou miniature YouTube : mêmes limites (image, taille, hôte public). */
+  coverUrl(url: string): Promise<Response | null> { return this.image(url, "url"); }
+
+  private async image(url: string, origin: "itunes" | "url"): Promise<Response | null> {
+    const up = await this.safeFetch(new URL(url), { headers: { accept: "image/*" } }, origin);
     const type = (up.headers.get("content-type") ?? "").split(";")[0]!.trim().toLowerCase();
     const len = Number(up.headers.get("content-length") ?? NaN);
     if (!up.ok || !up.body || !/^image\/(jpeg|png|webp)$/.test(type) || (Number.isFinite(len) && len > this.maxCoverBytes)) {

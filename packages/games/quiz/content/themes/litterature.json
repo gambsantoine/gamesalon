@@ -10,9 +10,15 @@
       "text": "Victor Hugo est l'auteur des « Misérables ».",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Victor Hugo a publié « Les Misérables » en 1862. Le roman suit notamment le forçat Jean Valjean, le policier Javert et la petite Cosette."
     },
     {
       "id": "li02",
@@ -20,304 +26,586 @@
       "image": "/quiz/litterature/li02.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Une plume d'oie", "correct": true},
-        {"text": "Un burin"},
-        {"text": "Un crayon à mine"},
-        {"text": "Un fusain"}
-      ]
+        {
+          "text": "Une plume d'oie",
+          "correct": true
+        },
+        {
+          "text": "Un burin"
+        },
+        {
+          "text": "Un crayon à mine"
+        },
+        {
+          "text": "Un fusain"
+        }
+      ],
+      "explication": "La plume d'oie, taillée puis trempée dans l'encre, a été l'outil d'écriture courant en Europe pendant des siècles, avant la plume métallique."
     },
     {
       "id": "li03",
       "text": "Qui est l'auteur des fables « La Cigale et la Fourmi » et « Le Corbeau et le Renard » ?",
       "seconds": 12,
       "choices": [
-        {"text": "Charles Perrault"},
-        {"text": "Jean de La Fontaine", "correct": true},
-        {"text": "Molière"}
-      ]
+        {
+          "text": "Charles Perrault"
+        },
+        {
+          "text": "Jean de La Fontaine",
+          "correct": true
+        },
+        {
+          "text": "Molière"
+        }
+      ],
+      "explication": "Jean de La Fontaine a publié ses « Fables » entre 1668 et 1694, en s'inspirant notamment d'Ésope et de Phèdre. Perrault est l'auteur de contes."
     },
     {
       "id": "li04",
       "text": "Lesquels de ces romans sont de Victor Hugo ?",
       "seconds": 25,
       "choices": [
-        {"text": "Germinal"},
-        {"text": "Madame Bovary"},
-        {"text": "Notre-Dame de Paris", "correct": true},
-        {"text": "Les Misérables", "correct": true}
-      ]
+        {
+          "text": "Germinal"
+        },
+        {
+          "text": "Madame Bovary"
+        },
+        {
+          "text": "Notre-Dame de Paris",
+          "correct": true
+        },
+        {
+          "text": "Les Misérables",
+          "correct": true
+        }
+      ],
+      "explication": "« Notre-Dame de Paris » (1831) et « Les Misérables » (1862) sont de Hugo. « Germinal » est de Zola et « Madame Bovary » de Flaubert."
     },
     {
       "id": "li05",
       "text": "Qui a écrit « Les Trois Mousquetaires » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Honoré de Balzac"},
-        {"text": "Victor Hugo"},
-        {"text": "Émile Zola"},
-        {"text": "Alexandre Dumas", "correct": true}
-      ]
+        {
+          "text": "Honoré de Balzac"
+        },
+        {
+          "text": "Victor Hugo"
+        },
+        {
+          "text": "Émile Zola"
+        },
+        {
+          "text": "Alexandre Dumas",
+          "correct": true
+        }
+      ],
+      "explication": "Alexandre Dumas a publié « Les Trois Mousquetaires » en 1844, en feuilleton, avec l'aide de son collaborateur Auguste Maquet."
     },
     {
       "id": "li06",
       "text": "« Le Petit Prince » est un roman de Jules Verne.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "« Le Petit Prince » (1943) est d'Antoine de Saint-Exupéry, aviateur et écrivain. Jules Verne, lui, est l'auteur des « Voyages extraordinaires »."
     },
     {
       "id": "li07",
       "text": "Quel auteur italien a écrit l'histoire de Pinocchio, le pantin au long nez ?",
       "seconds": 20,
       "choices": [
-        {"text": "Jacob Grimm"},
-        {"text": "Hans Christian Andersen"},
-        {"text": "Carlo Collodi", "correct": true},
-        {"text": "Italo Calvino"}
-      ]
+        {
+          "text": "Jacob Grimm"
+        },
+        {
+          "text": "Hans Christian Andersen"
+        },
+        {
+          "text": "Carlo Collodi",
+          "correct": true
+        },
+        {
+          "text": "Italo Calvino"
+        }
+      ],
+      "explication": "Carlo Collodi, écrivain italien, a publié « Les Aventures de Pinocchio » en 1881-1883. Son vrai nom était Carlo Lorenzini."
     },
     {
       "id": "li08",
       "text": "Comment s'appelle l'écuyer de Don Quichotte ?",
       "seconds": 12,
       "choices": [
-        {"text": "Sancho Panza", "correct": true},
-        {"text": "Sganarelle"},
-        {"text": "Passepartout"}
-      ]
+        {
+          "text": "Sancho Panza",
+          "correct": true
+        },
+        {
+          "text": "Sganarelle"
+        },
+        {
+          "text": "Passepartout"
+        }
+      ],
+      "explication": "Sancho Panza est le paysan simple et gourmand qui accompagne Don Quichotte dans le roman de Cervantès. Sganarelle est un valet de Molière."
     },
     {
       "id": "li09",
       "text": "Lesquels de ces auteurs ont écrit pour le théâtre au XVIIe siècle ?",
       "seconds": 25,
       "choices": [
-        {"text": "Flaubert"},
-        {"text": "Corneille", "correct": true},
-        {"text": "Baudelaire"},
-        {"text": "Zola"},
-        {"text": "Molière", "correct": true},
-        {"text": "Racine", "correct": true}
-      ]
+        {
+          "text": "Flaubert"
+        },
+        {
+          "text": "Corneille",
+          "correct": true
+        },
+        {
+          "text": "Baudelaire"
+        },
+        {
+          "text": "Zola"
+        },
+        {
+          "text": "Molière",
+          "correct": true
+        },
+        {
+          "text": "Racine",
+          "correct": true
+        }
+      ],
+      "explication": "Corneille, Molière et Racine dominent le théâtre du XVIIe siècle. Flaubert, Baudelaire et Zola ont vécu au XIXe siècle."
     },
     {
       "id": "li10",
       "text": "Qui a créé le détective Sherlock Holmes ?",
       "seconds": 15,
       "choices": [
-        {"text": "Edgar Allan Poe"},
-        {"text": "Agatha Christie"},
-        {"text": "Arthur Conan Doyle", "correct": true},
-        {"text": "Georges Simenon"}
-      ]
+        {
+          "text": "Edgar Allan Poe"
+        },
+        {
+          "text": "Agatha Christie"
+        },
+        {
+          "text": "Arthur Conan Doyle",
+          "correct": true
+        },
+        {
+          "text": "Georges Simenon"
+        }
+      ],
+      "explication": "Arthur Conan Doyle a créé Sherlock Holmes en 1887 dans « Une étude en rouge ». Le détective vit au 221B Baker Street, à Londres."
     },
     {
       "id": "li11",
       "text": "Quel conte de Perrault met en scène une pantoufle de vair ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le Petit Poucet"},
-        {"text": "Riquet à la houppe"},
-        {"text": "Cendrillon", "correct": true},
-        {"text": "La Barbe bleue"}
-      ]
+        {
+          "text": "Le Petit Poucet"
+        },
+        {
+          "text": "Riquet à la houppe"
+        },
+        {
+          "text": "Cendrillon",
+          "correct": true
+        },
+        {
+          "text": "La Barbe bleue"
+        }
+      ],
+      "explication": "Dans « Cendrillon » (1697), la marraine fée offre à l'héroïne des pantoufles de vair, qu'elle perd en quittant le bal du prince."
     },
     {
       "id": "li12",
       "text": "Qui a écrit les romans « Harry Potter » ?",
       "seconds": 15,
       "choices": [
-        {"text": "J. K. Rowling", "correct": true},
-        {"text": "J. R. R. Tolkien"},
-        {"text": "Roald Dahl"},
-        {"text": "C. S. Lewis"}
-      ]
+        {
+          "text": "J. K. Rowling",
+          "correct": true
+        },
+        {
+          "text": "J. R. R. Tolkien"
+        },
+        {
+          "text": "Roald Dahl"
+        },
+        {
+          "text": "C. S. Lewis"
+        }
+      ],
+      "explication": "J. K. Rowling a publié « Harry Potter à l'école des sorciers » en 1997. La série compte sept tomes au total."
     },
     {
       "id": "li13",
       "text": "Qui a écrit « Roméo et Juliette » ?",
       "seconds": 12,
       "choices": [
-        {"text": "Charles Dickens"},
-        {"text": "Molière"},
-        {"text": "William Shakespeare", "correct": true}
-      ]
+        {
+          "text": "Charles Dickens"
+        },
+        {
+          "text": "Molière"
+        },
+        {
+          "text": "William Shakespeare",
+          "correct": true
+        }
+      ],
+      "explication": "William Shakespeare a écrit « Roméo et Juliette » vers 1595. La tragédie raconte l'amour de deux jeunes gens de familles ennemies."
     },
     {
       "id": "li14",
       "text": "Lesquels de ces contes sont de Charles Perrault ?",
       "seconds": 25,
       "choices": [
-        {"text": "Hansel et Gretel"},
-        {"text": "La Belle au bois dormant", "correct": true},
-        {"text": "La Petite Sirène"},
-        {"text": "Cendrillon", "correct": true},
-        {"text": "Le Chat botté", "correct": true},
-        {"text": "Blanche-Neige"}
-      ]
+        {
+          "text": "Hansel et Gretel"
+        },
+        {
+          "text": "La Belle au bois dormant",
+          "correct": true
+        },
+        {
+          "text": "La Petite Sirène"
+        },
+        {
+          "text": "Cendrillon",
+          "correct": true
+        },
+        {
+          "text": "Le Chat botté",
+          "correct": true
+        },
+        {
+          "text": "Blanche-Neige"
+        }
+      ],
+      "explication": "Perrault a publié ses « Contes de ma mère l'Oye » en 1697. Hansel et Gretel et Blanche-Neige sont des contes des Grimm, La Petite Sirène d'Andersen."
     },
     {
       "id": "li15",
       "text": "Contre quoi Don Quichotte se bat-il dans un célèbre épisode ?",
       "seconds": 20,
       "choices": [
-        {"text": "Des moulins à vent", "correct": true},
-        {"text": "Des navires"},
-        {"text": "Des arbres"},
-        {"text": "Des châteaux"}
-      ]
+        {
+          "text": "Des moulins à vent",
+          "correct": true
+        },
+        {
+          "text": "Des navires"
+        },
+        {
+          "text": "Des arbres"
+        },
+        {
+          "text": "Des châteaux"
+        }
+      ],
+      "explication": "Don Quichotte, persuadé que ce sont des géants, charge des moulins à vent avec sa lance. L'épisode a donné l'expression « se battre contre des moulins à vent »."
     },
     {
       "id": "li16",
       "text": "Un alexandrin est un vers de douze syllabes.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Un alexandrin compte douze syllabes, avec une coupe habituelle (la césure) après la sixième. Il est le vers classique de Racine et de Corneille."
     },
     {
       "id": "li17",
       "text": "Quel dessinateur belge a créé Tintin ?",
       "seconds": 15,
       "choices": [
-        {"text": "Franquin"},
-        {"text": "Hergé", "correct": true},
-        {"text": "Peyo"},
-        {"text": "Morris"}
-      ]
+        {
+          "text": "Franquin"
+        },
+        {
+          "text": "Hergé",
+          "correct": true
+        },
+        {
+          "text": "Peyo"
+        },
+        {
+          "text": "Morris"
+        }
+      ],
+      "explication": "Hergé, de son vrai nom Georges Remi, a créé Tintin en 1929. Franquin a dessiné Gaston, Peyo les Schtroumpfs et Morris Lucky Luke."
     },
     {
       "id": "li18",
       "text": "Quelle fleur le Petit Prince soigne-t-il sur sa planète ?",
       "seconds": 20,
       "choices": [
-        {"text": "Un tournesol"},
-        {"text": "Une rose", "correct": true},
-        {"text": "Une tulipe"},
-        {"text": "Une marguerite"}
-      ]
+        {
+          "text": "Un tournesol"
+        },
+        {
+          "text": "Une rose",
+          "correct": true
+        },
+        {
+          "text": "Une tulipe"
+        },
+        {
+          "text": "Une marguerite"
+        }
+      ],
+      "explication": "Dans le roman de Saint-Exupéry, le Petit Prince arrose et protège sous un globe une rose unique, orgueilleuse et fragile."
     },
     {
       "id": "li19",
       "text": "Qui est tombé dans la marmite de potion magique quand il était petit ?",
       "seconds": 12,
       "choices": [
-        {"text": "Panoramix"},
-        {"text": "Obélix", "correct": true},
-        {"text": "Astérix"}
-      ]
+        {
+          "text": "Panoramix"
+        },
+        {
+          "text": "Obélix",
+          "correct": true
+        },
+        {
+          "text": "Astérix"
+        }
+      ],
+      "explication": "Obélix est tombé dans la marmite de potion magique quand il était enfant. C'est pourquoi il a une force surhumaine permanente."
     },
     {
       "id": "li20",
       "text": "Comment s'appelle le sonneur de cloches bossu de « Notre-Dame de Paris » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Quasimodo", "correct": true},
-        {"text": "Phœbus"},
-        {"text": "Esmeralda"},
-        {"text": "Jean Valjean"}
-      ]
+        {
+          "text": "Quasimodo",
+          "correct": true
+        },
+        {
+          "text": "Phœbus"
+        },
+        {
+          "text": "Esmeralda"
+        },
+        {
+          "text": "Jean Valjean"
+        }
+      ],
+      "explication": "Quasimodo, sonneur de cloches bossu et sourd, vit dans la cathédrale. Il aime en secret la bohémienne Esmeralda dans le roman de Hugo (1831)."
     },
     {
       "id": "li21",
       "text": "Lesquels de ces écrivains ont reçu le prix Nobel de littérature ?",
       "seconds": 25,
       "choices": [
-        {"text": "Émile Zola"},
-        {"text": "Victor Hugo"},
-        {"text": "Albert Camus", "correct": true},
-        {"text": "Ernest Hemingway", "correct": true},
-        {"text": "Honoré de Balzac"},
-        {"text": "Rudyard Kipling", "correct": true}
-      ]
+        {
+          "text": "Émile Zola"
+        },
+        {
+          "text": "Victor Hugo"
+        },
+        {
+          "text": "Albert Camus",
+          "correct": true
+        },
+        {
+          "text": "Ernest Hemingway",
+          "correct": true
+        },
+        {
+          "text": "Honoré de Balzac"
+        },
+        {
+          "text": "Rudyard Kipling",
+          "correct": true
+        }
+      ],
+      "explication": "Camus a reçu le Nobel en 1957, Kipling en 1907 et Hemingway en 1954. Hugo, Zola et Balzac ne l'ont jamais eu : le prix date de 1901."
     },
     {
       "id": "li22",
       "text": "Quels petits personnages bleus ont été imaginés par Peyo ?",
       "seconds": 15,
       "choices": [
-        {"text": "Les Minipouces"},
-        {"text": "Les Schtroumpfs", "correct": true},
-        {"text": "Les Gnomes"},
-        {"text": "Les Barbapapas"}
-      ]
+        {
+          "text": "Les Minipouces"
+        },
+        {
+          "text": "Les Schtroumpfs",
+          "correct": true
+        },
+        {
+          "text": "Les Gnomes"
+        },
+        {
+          "text": "Les Barbapapas"
+        }
+      ],
+      "explication": "Peyo (Pierre Culliford) a créé les Schtroumpfs en 1958 dans le journal Spirou. Ils mesurent « trois pommes » et vivent dans des maisons-champignons."
     },
     {
       "id": "li23",
       "text": "Quelle forme poétique à forme fixe est composée de deux quatrains suivis de deux tercets ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le haïku"},
-        {"text": "La ballade"},
-        {"text": "L'ode"},
-        {"text": "Le sonnet", "correct": true}
-      ]
+        {
+          "text": "Le haïku"
+        },
+        {
+          "text": "La ballade"
+        },
+        {
+          "text": "L'ode"
+        },
+        {
+          "text": "Le sonnet",
+          "correct": true
+        }
+      ],
+      "explication": "Le sonnet compte quatorze vers : deux quatrains puis deux tercets. Pétrarque, Ronsard, puis Baudelaire en ont fait la forme reine de la poésie."
     },
     {
       "id": "li24",
       "text": "Quel dramaturge a écrit « L'Avare » ?",
       "seconds": 12,
       "choices": [
-        {"text": "Molière", "correct": true},
-        {"text": "Marivaux"},
-        {"text": "Racine"}
-      ]
+        {
+          "text": "Molière",
+          "correct": true
+        },
+        {
+          "text": "Marivaux"
+        },
+        {
+          "text": "Racine"
+        }
+      ],
+      "explication": "Molière a écrit « L'Avare » en 1668. Le héros, Harpagon, est obsédé par sa cassette pleine d'or."
     },
     {
       "id": "li25",
       "text": "Lesquels de ces personnages sont des créations de Molière ?",
       "seconds": 25,
       "choices": [
-        {"text": "Tartuffe", "correct": true},
-        {"text": "Cyrano"},
-        {"text": "Quasimodo"},
-        {"text": "Harpagon", "correct": true}
-      ]
+        {
+          "text": "Tartuffe",
+          "correct": true
+        },
+        {
+          "text": "Cyrano"
+        },
+        {
+          "text": "Quasimodo"
+        },
+        {
+          "text": "Harpagon",
+          "correct": true
+        }
+      ],
+      "explication": "Tartuffe (faux dévot) et Harpagon (avare) sont de Molière. Cyrano est de Rostand et Quasimodo de Victor Hugo."
     },
     {
       "id": "li26",
       "text": "Dans quelle ville vivent Roméo et Juliette ?",
       "seconds": 15,
       "choices": [
-        {"text": "Venise"},
-        {"text": "Rome"},
-        {"text": "Florence"},
-        {"text": "Vérone", "correct": true}
-      ]
+        {
+          "text": "Venise"
+        },
+        {
+          "text": "Rome"
+        },
+        {
+          "text": "Florence"
+        },
+        {
+          "text": "Vérone",
+          "correct": true
+        }
+      ],
+      "explication": "L'action de la pièce de Shakespeare se déroule à Vérone, en Italie, où les Montaigu et les Capulet s'opposent."
     },
     {
       "id": "li28",
       "text": "Un haïku est un poème de quatre vers.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Le haïku, forme japonaise, compte seulement trois vers de 5, 7 et 5 syllabes, pas quatre."
     },
     {
       "id": "li29",
       "text": "Que répond la fourmi à la cigale qui a chanté tout l'été ?",
       "seconds": 12,
       "choices": [
-        {"text": "Chantez encore, je vous prie"},
-        {"text": "Je vous prête volontiers"},
-        {"text": "Eh bien ! dansez maintenant", "correct": true}
-      ]
+        {
+          "text": "Chantez encore, je vous prie"
+        },
+        {
+          "text": "Je vous prête volontiers"
+        },
+        {
+          "text": "Eh bien ! dansez maintenant",
+          "correct": true
+        }
+      ],
+      "explication": "Dans la fable de La Fontaine, la fourmi, peu généreuse, répond ironiquement à la cigale sans provisions : « Eh bien ! dansez maintenant. »"
     },
     {
       "id": "li30",
       "text": "Lesquelles de ces œuvres sont de Jules Verne ?",
       "seconds": 25,
       "choices": [
-        {"text": "L'Île au trésor"},
-        {"text": "Le Tour du monde en 80 jours", "correct": true},
-        {"text": "20 000 lieues sous les mers", "correct": true},
-        {"text": "Voyage au centre de la Terre", "correct": true},
-        {"text": "Robinson Crusoé"},
-        {"text": "Moby Dick"}
-      ]
+        {
+          "text": "L'Île au trésor"
+        },
+        {
+          "text": "Le Tour du monde en 80 jours",
+          "correct": true
+        },
+        {
+          "text": "20 000 lieues sous les mers",
+          "correct": true
+        },
+        {
+          "text": "Voyage au centre de la Terre",
+          "correct": true
+        },
+        {
+          "text": "Robinson Crusoé"
+        },
+        {
+          "text": "Moby Dick"
+        }
+      ],
+      "explication": "« Le Tour du monde en 80 jours » (1872), « 20 000 lieues sous les mers » (1870) et « Voyage au centre de la Terre » (1864) sont de Verne."
     },
     {
       "id": "li31",
@@ -325,217 +613,416 @@
       "image": "/quiz/litterature/li31.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Le théâtre", "correct": true},
-        {"text": "La danse"},
-        {"text": "Le cirque"},
-        {"text": "Le cinéma"}
-      ]
+        {
+          "text": "Le théâtre",
+          "correct": true
+        },
+        {
+          "text": "La danse"
+        },
+        {
+          "text": "Le cirque"
+        },
+        {
+          "text": "Le cinéma"
+        }
+      ],
+      "explication": "Les deux masques, l'un rieur et l'autre triste, symbolisent la comédie et la tragédie, les deux grands genres du théâtre depuis l'Antiquité grecque."
     },
     {
       "id": "li32",
       "text": "Qui a écrit « Germinal » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Stendhal"},
-        {"text": "Gustave Flaubert"},
-        {"text": "Émile Zola", "correct": true},
-        {"text": "Guy de Maupassant"}
-      ]
+        {
+          "text": "Stendhal"
+        },
+        {
+          "text": "Gustave Flaubert"
+        },
+        {
+          "text": "Émile Zola",
+          "correct": true
+        },
+        {
+          "text": "Guy de Maupassant"
+        }
+      ],
+      "explication": "Émile Zola a publié « Germinal » en 1885, treizième volume des « Rougon-Macquart ». Il raconte une grève de mineurs dans le Nord."
     },
     {
       "id": "li33",
       "text": "Comment appelle-t-on un texte où l'auteur raconte sa propre vie ?",
       "seconds": 15,
       "choices": [
-        {"text": "Une autobiographie", "correct": true},
-        {"text": "Une biographie"},
-        {"text": "Une épopée"},
-        {"text": "Une fable"}
-      ]
+        {
+          "text": "Une autobiographie",
+          "correct": true
+        },
+        {
+          "text": "Une biographie"
+        },
+        {
+          "text": "Une épopée"
+        },
+        {
+          "text": "Une fable"
+        }
+      ],
+      "explication": "Une autobiographie est le récit de sa propre vie par son auteur. Une biographie est écrite par quelqu'un d'autre."
     },
     {
       "id": "li34",
       "text": "Quel gentleman-cambrioleur est le héros de romans de Maurice Leblanc ?",
       "seconds": 20,
       "choices": [
-        {"text": "Hercule Poirot"},
-        {"text": "Arsène Lupin", "correct": true},
-        {"text": "Fantômas"},
-        {"text": "Rocambole"}
-      ]
+        {
+          "text": "Hercule Poirot"
+        },
+        {
+          "text": "Arsène Lupin",
+          "correct": true
+        },
+        {
+          "text": "Fantômas"
+        },
+        {
+          "text": "Rocambole"
+        }
+      ],
+      "explication": "Maurice Leblanc a créé Arsène Lupin en 1905, un gentleman-cambrioleur élégant et rusé, rival du détective Sherlock Holmes."
     },
     {
       "id": "li35",
       "text": "Quelle pièce de Molière met en scène un faux dévot ?",
       "seconds": 12,
       "choices": [
-        {"text": "Les Précieuses ridicules"},
-        {"text": "Tartuffe", "correct": true},
-        {"text": "Le Malade imaginaire"}
-      ]
+        {
+          "text": "Les Précieuses ridicules"
+        },
+        {
+          "text": "Tartuffe",
+          "correct": true
+        },
+        {
+          "text": "Le Malade imaginaire"
+        }
+      ],
+      "explication": "Dans « Tartuffe » (1664), un hypocrite prend l'apparence d'un homme pieux pour tromper Orgon et prendre sa fortune. La pièce fut interdite à ses débuts."
     },
     {
       "id": "li36",
       "text": "Lesquels de ces personnages apparaissent dans « Les Trois Mousquetaires » ?",
       "seconds": 25,
       "choices": [
-        {"text": "Cosette"},
-        {"text": "Jean Valjean"},
-        {"text": "Milady de Winter", "correct": true},
-        {"text": "Athos", "correct": true}
-      ]
+        {
+          "text": "Cosette"
+        },
+        {
+          "text": "Jean Valjean"
+        },
+        {
+          "text": "Milady de Winter",
+          "correct": true
+        },
+        {
+          "text": "Athos",
+          "correct": true
+        }
+      ],
+      "explication": "Athos et Milady de Winter sont dans le roman de Dumas. Cosette et Jean Valjean appartiennent aux « Misérables » de Hugo."
     },
     {
       "id": "li37",
       "text": "Quelle particularité physique rend Cyrano de Bergerac célèbre ?",
       "seconds": 15,
       "choices": [
-        {"text": "Sa grande taille"},
-        {"text": "Un œil de verre"},
-        {"text": "Une jambe de bois"},
-        {"text": "Son très grand nez", "correct": true}
-      ]
+        {
+          "text": "Sa grande taille"
+        },
+        {
+          "text": "Un œil de verre"
+        },
+        {
+          "text": "Une jambe de bois"
+        },
+        {
+          "text": "Son très grand nez",
+          "correct": true
+        }
+      ],
+      "explication": "Cyrano de Bergerac, héros d'Edmond Rostand (1897), est un poète-bretteur au nez immense, ce qui complique son amour pour Roxane."
     },
     {
       "id": "li38",
       "text": "Qui a écrit « Oliver Twist » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Jane Austen"},
-        {"text": "Charles Dickens", "correct": true},
-        {"text": "Oscar Wilde"},
-        {"text": "Daniel Defoe"}
-      ]
+        {
+          "text": "Jane Austen"
+        },
+        {
+          "text": "Charles Dickens",
+          "correct": true
+        },
+        {
+          "text": "Oscar Wilde"
+        },
+        {
+          "text": "Daniel Defoe"
+        }
+      ],
+      "explication": "Charles Dickens a publié « Oliver Twist » entre 1837 et 1839. Le roman dénonce la misère des orphelins dans l'Angleterre victorienne."
     },
     {
       "id": "li39",
       "text": "Quel personnage de Lewis Carroll crie « Qu'on lui coupe la tête ! » ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le Chat du Cheshire"},
-        {"text": "Le Chapelier fou"},
-        {"text": "Le Lapin blanc"},
-        {"text": "La Reine de cœur", "correct": true}
-      ]
+        {
+          "text": "Le Chat du Cheshire"
+        },
+        {
+          "text": "Le Chapelier fou"
+        },
+        {
+          "text": "Le Lapin blanc"
+        },
+        {
+          "text": "La Reine de cœur",
+          "correct": true
+        }
+      ],
+      "explication": "Dans « Alice au pays des merveilles » (1865), la Reine de cœur, tyrannique et colérique, ordonne de couper la tête de ceux qui lui déplaisent."
     },
     {
       "id": "li40",
       "text": "Quel prix littéraire français porte le nom de deux frères écrivains ?",
       "seconds": 12,
       "choices": [
-        {"text": "Le prix Goncourt", "correct": true},
-        {"text": "Le prix Médicis"},
-        {"text": "Le prix Renaudot"}
-      ]
+        {
+          "text": "Le prix Goncourt",
+          "correct": true
+        },
+        {
+          "text": "Le prix Médicis"
+        },
+        {
+          "text": "Le prix Renaudot"
+        }
+      ],
+      "explication": "Le prix Goncourt, créé par le testament d'Edmond de Goncourt, est décerné depuis 1903 et porte le nom des frères Edmond et Jules."
     },
     {
       "id": "li41",
       "text": "Comment s'appelle le forçat au grand cœur des « Misérables » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Edmond Dantès"},
-        {"text": "Javert"},
-        {"text": "Jean Valjean", "correct": true},
-        {"text": "Gavroche"}
-      ]
+        {
+          "text": "Edmond Dantès"
+        },
+        {
+          "text": "Javert"
+        },
+        {
+          "text": "Jean Valjean",
+          "correct": true
+        },
+        {
+          "text": "Gavroche"
+        }
+      ],
+      "explication": "Jean Valjean, condamné au bagne pour avoir volé du pain, devient un homme bon, protecteur de Cosette, dans « Les Misérables »."
     },
     {
       "id": "li42",
       "text": "Lesquels de ces personnages ont été créés par Hergé ?",
       "seconds": 25,
       "choices": [
-        {"text": "Capitaine Haddock", "correct": true},
-        {"text": "Spirou"},
-        {"text": "Gaston Lagaffe"},
-        {"text": "Tournesol", "correct": true},
-        {"text": "Bianca Castafiore", "correct": true},
-        {"text": "Obélix"}
-      ]
+        {
+          "text": "Capitaine Haddock",
+          "correct": true
+        },
+        {
+          "text": "Spirou"
+        },
+        {
+          "text": "Gaston Lagaffe"
+        },
+        {
+          "text": "Tournesol",
+          "correct": true
+        },
+        {
+          "text": "Bianca Castafiore",
+          "correct": true
+        },
+        {
+          "text": "Obélix"
+        }
+      ],
+      "explication": "Haddock, Tournesol et Bianca Castafiore sont des personnages de Tintin. Spirou, Gaston et Obélix viennent d'autres bandes dessinées."
     },
     {
       "id": "li43",
       "text": "Qui a écrit « Les Fleurs du mal » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Alfred de Musset"},
-        {"text": "Paul Verlaine"},
-        {"text": "Charles Baudelaire", "correct": true},
-        {"text": "Arthur Rimbaud"}
-      ]
+        {
+          "text": "Alfred de Musset"
+        },
+        {
+          "text": "Paul Verlaine"
+        },
+        {
+          "text": "Charles Baudelaire",
+          "correct": true
+        },
+        {
+          "text": "Arthur Rimbaud"
+        }
+      ],
+      "explication": "Charles Baudelaire a publié « Les Fleurs du mal » en 1857. Le recueil fut condamné pour outrage à la morale publique."
     },
     {
       "id": "li44",
       "text": "Dans « Les Trois Petits Cochons », quelle maison résiste au loup ?",
       "seconds": 17,
       "choices": [
-        {"text": "La maison de bois"},
-        {"text": "La maison de paille"},
-        {"text": "La maison de briques", "correct": true}
-      ]
+        {
+          "text": "La maison de bois"
+        },
+        {
+          "text": "La maison de paille"
+        },
+        {
+          "text": "La maison de briques",
+          "correct": true
+        }
+      ],
+      "explication": "Seule la maison de briques, construite par le troisième cochon, résiste au souffle du loup. Celles de paille et de bois s'effondrent."
     },
     {
       "id": "li45",
       "text": "Dans quel pays est né Hans Christian Andersen, auteur de « La Petite Sirène » ?",
       "seconds": 12,
       "choices": [
-        {"text": "En Allemagne"},
-        {"text": "En Suède"},
-        {"text": "Au Danemark", "correct": true}
-      ]
+        {
+          "text": "En Allemagne"
+        },
+        {
+          "text": "En Suède"
+        },
+        {
+          "text": "Au Danemark",
+          "correct": true
+        }
+      ],
+      "explication": "Hans Christian Andersen est né à Odense, au Danemark, en 1805. Il est aussi l'auteur du « Vilain Petit Canard » et de « La Reine des neiges »."
     },
     {
       "id": "li46",
       "text": "« Le Rouge et le Noir » est un roman de Stendhal.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Stendhal a publié « Le Rouge et le Noir » en 1830. Le roman suit l'ascension sociale de Julien Sorel."
     },
     {
       "id": "li47",
       "text": "Dans quel conte de Perrault une petite clé révèle-t-elle un terrible secret ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le Petit Poucet"},
-        {"text": "La Barbe bleue", "correct": true},
-        {"text": "La Belle au bois dormant"},
-        {"text": "Cendrillon"}
-      ]
+        {
+          "text": "Le Petit Poucet"
+        },
+        {
+          "text": "La Barbe bleue",
+          "correct": true
+        },
+        {
+          "text": "La Belle au bois dormant"
+        },
+        {
+          "text": "Cendrillon"
+        }
+      ],
+      "explication": "Dans « La Barbe bleue », la femme du seigneur désobéit en ouvrant avec la petite clé le cabinet interdit, où se trouvent les épouses précédentes."
     },
     {
       "id": "li48",
       "text": "Lesquels de ces écrivains sont surtout connus comme poètes ?",
       "seconds": 25,
       "choices": [
-        {"text": "Balzac"},
-        {"text": "Maupassant"},
-        {"text": "Rimbaud", "correct": true},
-        {"text": "Verlaine", "correct": true},
-        {"text": "Baudelaire", "correct": true},
-        {"text": "Zola"}
-      ]
+        {
+          "text": "Balzac"
+        },
+        {
+          "text": "Maupassant"
+        },
+        {
+          "text": "Rimbaud",
+          "correct": true
+        },
+        {
+          "text": "Verlaine",
+          "correct": true
+        },
+        {
+          "text": "Baudelaire",
+          "correct": true
+        },
+        {
+          "text": "Zola"
+        }
+      ],
+      "explication": "Rimbaud, Verlaine et Baudelaire sont poètes. Balzac, Maupassant et Zola sont d'abord des romanciers et nouvellistes."
     },
     {
       "id": "li49",
       "text": "Qui a écrit la tragédie « Phèdre » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Jean Racine", "correct": true},
-        {"text": "Molière"},
-        {"text": "Voltaire"},
-        {"text": "Pierre Corneille"}
-      ]
+        {
+          "text": "Jean Racine",
+          "correct": true
+        },
+        {
+          "text": "Molière"
+        },
+        {
+          "text": "Voltaire"
+        },
+        {
+          "text": "Pierre Corneille"
+        }
+      ],
+      "explication": "Racine a écrit « Phèdre » en 1677, tragédie inspirée d'Euripide. L'héroïne est rongée par sa passion pour son beau-fils Hippolyte."
     },
     {
       "id": "li50",
       "text": "Qui a créé le personnage de Peter Pan ?",
       "seconds": 12,
       "choices": [
-        {"text": "Lewis Carroll"},
-        {"text": "J. M. Barrie", "correct": true},
-        {"text": "Roald Dahl"}
-      ]
+        {
+          "text": "Lewis Carroll"
+        },
+        {
+          "text": "J. M. Barrie",
+          "correct": true
+        },
+        {
+          "text": "Roald Dahl"
+        }
+      ],
+      "explication": "J. M. Barrie, écrivain écossais, a créé Peter Pan : la pièce date de 1904, le roman de 1911. Le garçon refuse de grandir au Pays imaginaire."
     },
     {
       "id": "li51",
@@ -543,179 +1030,351 @@
       "image": "/quiz/litterature/li51.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Blanche-Neige"},
-        {"text": "Raiponce"},
-        {"text": "Cendrillon"},
-        {"text": "La Belle au bois dormant", "correct": true}
-      ]
+        {
+          "text": "Blanche-Neige"
+        },
+        {
+          "text": "Raiponce"
+        },
+        {
+          "text": "Cendrillon"
+        },
+        {
+          "text": "La Belle au bois dormant",
+          "correct": true
+        }
+      ],
+      "explication": "Dans « La Belle au bois dormant », une malédiction fait que la princesse se pique le doigt sur le fuseau d'un rouet et s'endort cent ans."
     },
     {
       "id": "li52",
       "text": "Quel est le vrai nom du héros du « Comte de Monte-Cristo » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Rastignac"},
-        {"text": "Jean Valjean"},
-        {"text": "Julien Sorel"},
-        {"text": "Edmond Dantès", "correct": true}
-      ]
+        {
+          "text": "Rastignac"
+        },
+        {
+          "text": "Jean Valjean"
+        },
+        {
+          "text": "Julien Sorel"
+        },
+        {
+          "text": "Edmond Dantès",
+          "correct": true
+        }
+      ],
+      "explication": "Dumas fait d'Edmond Dantès un marin injustement emprisonné au château d'If. Évadé, il devient le comte de Monte-Cristo et se venge."
     },
     {
       "id": "li53",
       "text": "Lesquelles de ces œuvres sont écrites en vers ?",
       "seconds": 25,
       "choices": [
-        {"text": "Madame Bovary"},
-        {"text": "Phèdre de Racine", "correct": true},
-        {"text": "Les Fleurs du mal", "correct": true},
-        {"text": "Les Misérables"},
-        {"text": "Le Petit Prince"},
-        {"text": "Les Fables de La Fontaine", "correct": true}
-      ]
+        {
+          "text": "Madame Bovary"
+        },
+        {
+          "text": "Phèdre de Racine",
+          "correct": true
+        },
+        {
+          "text": "Les Fleurs du mal",
+          "correct": true
+        },
+        {
+          "text": "Les Misérables"
+        },
+        {
+          "text": "Le Petit Prince"
+        },
+        {
+          "text": "Les Fables de La Fontaine",
+          "correct": true
+        }
+      ],
+      "explication": "« Phèdre », « Les Fleurs du mal » et les « Fables » sont des textes en vers. Les autres titres sont des romans ou récits en prose."
     },
     {
       "id": "li54",
       "text": "Quel détective belge est le héros de nombreux romans d'Agatha Christie ?",
       "seconds": 15,
       "choices": [
-        {"text": "Miss Marple"},
-        {"text": "Hercule Poirot", "correct": true},
-        {"text": "Maigret"},
-        {"text": "Arsène Lupin"}
-      ]
+        {
+          "text": "Miss Marple"
+        },
+        {
+          "text": "Hercule Poirot",
+          "correct": true
+        },
+        {
+          "text": "Maigret"
+        },
+        {
+          "text": "Arsène Lupin"
+        }
+      ],
+      "explication": "Hercule Poirot, détective belge aux « petites cellules grises », apparaît dès 1920 dans « La Mystérieuse Affaire de Styles »."
     },
     {
       "id": "li55",
       "text": "Dans quelle fable de La Fontaine un fromage est-il au cœur de l'histoire ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le Corbeau et le Renard", "correct": true},
-        {"text": "Le Loup et l'Agneau"},
-        {"text": "La Cigale et la Fourmi"},
-        {"text": "Le Lièvre et la Tortue"}
-      ]
+        {
+          "text": "Le Corbeau et le Renard",
+          "correct": true
+        },
+        {
+          "text": "Le Loup et l'Agneau"
+        },
+        {
+          "text": "La Cigale et la Fourmi"
+        },
+        {
+          "text": "Le Lièvre et la Tortue"
+        }
+      ],
+      "explication": "Dans « Le Corbeau et le Renard », le renard flatte le corbeau pour qu'il chante, et le fromage tombe de son bec."
     },
     {
       "id": "li56",
       "text": "Qui a écrit « L'Étranger », dont le héros s'appelle Meursault ?",
       "seconds": 12,
       "choices": [
-        {"text": "André Gide"},
-        {"text": "Jean-Paul Sartre"},
-        {"text": "Albert Camus", "correct": true}
-      ]
+        {
+          "text": "André Gide"
+        },
+        {
+          "text": "Jean-Paul Sartre"
+        },
+        {
+          "text": "Albert Camus",
+          "correct": true
+        }
+      ],
+      "explication": "Albert Camus a publié « L'Étranger » en 1942. Meursault y tue un homme sur une plage d'Alger, roman emblématique de l'absurde."
     },
     {
       "id": "li57",
       "text": "Comment appelle-t-on un long discours d'un personnage seul en scène ?",
       "seconds": 15,
       "choices": [
-        {"text": "Un alexandrin"},
-        {"text": "Un dialogue"},
-        {"text": "Un monologue", "correct": true},
-        {"text": "Un prologue"}
-      ]
+        {
+          "text": "Un alexandrin"
+        },
+        {
+          "text": "Un dialogue"
+        },
+        {
+          "text": "Un monologue",
+          "correct": true
+        },
+        {
+          "text": "Un prologue"
+        }
+      ],
+      "explication": "Un monologue est un discours qu'un personnage tient seul en scène ou sans interlocuteur. Un dialogue implique au moins deux personnes."
     },
     {
       "id": "li58",
       "text": "Lesquelles de ces pièces sont de Shakespeare ?",
       "seconds": 25,
       "choices": [
-        {"text": "Candide"},
-        {"text": "Othello", "correct": true},
-        {"text": "Dom Juan"},
-        {"text": "Macbeth", "correct": true},
-        {"text": "Hamlet", "correct": true},
-        {"text": "Phèdre"}
-      ]
+        {
+          "text": "Candide"
+        },
+        {
+          "text": "Othello",
+          "correct": true
+        },
+        {
+          "text": "Dom Juan"
+        },
+        {
+          "text": "Macbeth",
+          "correct": true
+        },
+        {
+          "text": "Hamlet",
+          "correct": true
+        },
+        {
+          "text": "Phèdre"
+        }
+      ],
+      "explication": "« Othello », « Macbeth » et « Hamlet » sont des tragédies de Shakespeare. « Candide » est de Voltaire, « Dom Juan » de Molière, « Phèdre » de Racine."
     },
     {
       "id": "li59",
       "text": "Quel cardinal a fondé l'Académie française en 1635 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Retz"},
-        {"text": "Richelieu", "correct": true},
-        {"text": "Fleury"},
-        {"text": "Mazarin"}
-      ]
+        {
+          "text": "Retz"
+        },
+        {
+          "text": "Richelieu",
+          "correct": true
+        },
+        {
+          "text": "Fleury"
+        },
+        {
+          "text": "Mazarin"
+        }
+      ],
+      "explication": "Le cardinal de Richelieu fonde l'Académie française en 1635, sous Louis XIII, pour fixer et perfectionner la langue française."
     },
     {
       "id": "li60",
       "text": "Quel roman de Stevenson raconte la chasse à un trésor grâce à une carte ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le Tour du monde en 80 jours"},
-        {"text": "Moby Dick"},
-        {"text": "L'Île au trésor", "correct": true},
-        {"text": "Robinson Crusoé"}
-      ]
+        {
+          "text": "Le Tour du monde en 80 jours"
+        },
+        {
+          "text": "Moby Dick"
+        },
+        {
+          "text": "L'Île au trésor",
+          "correct": true
+        },
+        {
+          "text": "Robinson Crusoé"
+        }
+      ],
+      "explication": "« L'Île au trésor » (1883), de Robert Louis Stevenson, suit le jeune Jim Hawkins et le pirate Long John Silver à la recherche du trésor."
     },
     {
       "id": "li61",
       "text": "Combien de membres compte l'Académie française ?",
       "seconds": 15,
       "choices": [
-        {"text": "40", "correct": true},
-        {"text": "30"},
-        {"text": "50"},
-        {"text": "60"}
-      ]
+        {
+          "text": "40",
+          "correct": true
+        },
+        {
+          "text": "30"
+        },
+        {
+          "text": "50"
+        },
+        {
+          "text": "60"
+        }
+      ],
+      "explication": "L'Académie française compte quarante fauteuils, occupés par les « Immortels », élus par leurs pairs."
     },
     {
       "id": "li62",
       "text": "Quel auteur anglais a écrit « 1984 » ?",
       "seconds": 15,
       "choices": [
-        {"text": "George Orwell", "correct": true},
-        {"text": "H. G. Wells"},
-        {"text": "Aldous Huxley"},
-        {"text": "Ray Bradbury"}
-      ]
+        {
+          "text": "George Orwell",
+          "correct": true
+        },
+        {
+          "text": "H. G. Wells"
+        },
+        {
+          "text": "Aldous Huxley"
+        },
+        {
+          "text": "Ray Bradbury"
+        }
+      ],
+      "explication": "George Orwell a publié « 1984 » en 1949. Ce roman d'anticipation décrit une société sous la surveillance de Big Brother."
     },
     {
       "id": "li63",
       "text": "Qui est le capitaine du Nautilus, sous-marin des romans de Jules Verne ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le capitaine Achab"},
-        {"text": "Le capitaine Crochet"},
-        {"text": "Le capitaine Nemo", "correct": true},
-        {"text": "Le capitaine Haddock"}
-      ]
+        {
+          "text": "Le capitaine Achab"
+        },
+        {
+          "text": "Le capitaine Crochet"
+        },
+        {
+          "text": "Le capitaine Nemo",
+          "correct": true
+        },
+        {
+          "text": "Le capitaine Haddock"
+        }
+      ],
+      "explication": "Le capitaine Nemo commande le Nautilus dans « Vingt mille lieues sous les mers » (1870). Son nom signifie « personne » en latin."
     },
     {
       "id": "li64",
       "text": "Qui a écrit « À la recherche du temps perdu » ?",
       "seconds": 15,
       "choices": [
-        {"text": "André Gide"},
-        {"text": "Gustave Flaubert"},
-        {"text": "Marcel Pagnol"},
-        {"text": "Marcel Proust", "correct": true}
-      ]
+        {
+          "text": "André Gide"
+        },
+        {
+          "text": "Gustave Flaubert"
+        },
+        {
+          "text": "Marcel Pagnol"
+        },
+        {
+          "text": "Marcel Proust",
+          "correct": true
+        }
+      ],
+      "explication": "Marcel Proust a écrit « À la recherche du temps perdu » (1913-1927), sept volumes. Le goût de la madeleine y déclenche le souvenir."
     },
     {
       "id": "li65",
       "text": "Lesquels de ces écrivains sont britanniques ?",
       "seconds": 25,
       "choices": [
-        {"text": "George Orwell", "correct": true},
-        {"text": "Léon Tolstoï"},
-        {"text": "Jane Austen", "correct": true},
-        {"text": "Franz Kafka"},
-        {"text": "Ernest Hemingway"},
-        {"text": "Charles Dickens", "correct": true}
-      ]
+        {
+          "text": "George Orwell",
+          "correct": true
+        },
+        {
+          "text": "Léon Tolstoï"
+        },
+        {
+          "text": "Jane Austen",
+          "correct": true
+        },
+        {
+          "text": "Franz Kafka"
+        },
+        {
+          "text": "Ernest Hemingway"
+        },
+        {
+          "text": "Charles Dickens",
+          "correct": true
+        }
+      ],
+      "explication": "Orwell, Austen et Dickens sont britanniques. Tolstoï est russe, Kafka est de langue allemande (Prague) et Hemingway américain."
     },
     {
       "id": "li66",
       "text": "Molière est un auteur du XIXe siècle.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Molière (1622-1673) appartient au XVIIe siècle, sous le règne de Louis XIV."
     },
     {
       "id": "li67",
@@ -723,396 +1382,2155 @@
       "image": "/quiz/litterature/li67.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Mark Twain"},
-        {"text": "Herman Melville", "correct": true},
-        {"text": "Ernest Hemingway"},
-        {"text": "Jack London"}
-      ]
+        {
+          "text": "Mark Twain"
+        },
+        {
+          "text": "Herman Melville",
+          "correct": true
+        },
+        {
+          "text": "Ernest Hemingway"
+        },
+        {
+          "text": "Jack London"
+        }
+      ],
+      "explication": "Herman Melville a publié « Moby Dick » en 1851. Le capitaine Achab poursuit avec obsession le cachalot blanc qui lui a pris une jambe."
     },
     {
       "id": "li68",
       "text": "Quel mouvement André Breton a-t-il lancé avec son Manifeste de 1924 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le romantisme"},
-        {"text": "Le classicisme"},
-        {"text": "Le symbolisme"},
-        {"text": "Le surréalisme", "correct": true}
-      ]
+        {
+          "text": "Le romantisme"
+        },
+        {
+          "text": "Le classicisme"
+        },
+        {
+          "text": "Le symbolisme"
+        },
+        {
+          "text": "Le surréalisme",
+          "correct": true
+        }
+      ],
+      "explication": "André Breton publie le « Manifeste du surréalisme » en 1924, un mouvement fondé sur le rêve, l'inconscient et l'écriture automatique."
     },
     {
       "id": "li69",
       "text": "Lesquels de ces contes ont été recueillis par les frères Grimm ?",
       "seconds": 25,
       "choices": [
-        {"text": "La Reine des neiges"},
-        {"text": "Blanche-Neige", "correct": true},
-        {"text": "Raiponce", "correct": true},
-        {"text": "Hansel et Gretel", "correct": true},
-        {"text": "Le Vilain Petit Canard"},
-        {"text": "La Petite Sirène"}
-      ]
+        {
+          "text": "La Reine des neiges"
+        },
+        {
+          "text": "Blanche-Neige",
+          "correct": true
+        },
+        {
+          "text": "Raiponce",
+          "correct": true
+        },
+        {
+          "text": "Hansel et Gretel",
+          "correct": true
+        },
+        {
+          "text": "Le Vilain Petit Canard"
+        },
+        {
+          "text": "La Petite Sirène"
+        }
+      ],
+      "explication": "Blanche-Neige, Raiponce et Hansel et Gretel viennent des frères Grimm. La Reine des neiges, la Petite Sirène et le Vilain Petit Canard sont d'Andersen."
     },
     {
       "id": "li70",
       "text": "« Candide » est un conte philosophique de quel auteur ?",
       "seconds": 15,
       "choices": [
-        {"text": "Rousseau"},
-        {"text": "Voltaire", "correct": true},
-        {"text": "Diderot"},
-        {"text": "Montesquieu"}
-      ]
+        {
+          "text": "Rousseau"
+        },
+        {
+          "text": "Voltaire",
+          "correct": true
+        },
+        {
+          "text": "Diderot"
+        },
+        {
+          "text": "Montesquieu"
+        }
+      ],
+      "explication": "Voltaire a publié « Candide ou l'Optimisme » en 1759. Ce conte philosophique se moque de la philosophie de Leibniz."
     },
     {
       "id": "li71",
       "text": "Quel écrivain français a refusé le prix Nobel de littérature en 1964 ?",
       "seconds": 12,
       "choices": [
-        {"text": "Jean-Paul Sartre", "correct": true},
-        {"text": "Albert Camus"},
-        {"text": "André Malraux"}
-      ]
+        {
+          "text": "Jean-Paul Sartre",
+          "correct": true
+        },
+        {
+          "text": "Albert Camus"
+        },
+        {
+          "text": "André Malraux"
+        }
+      ],
+      "explication": "Jean-Paul Sartre refuse le prix Nobel en 1964, par refus de se laisser « institutionnaliser ». Camus l'avait reçu en 1957."
     },
     {
       "id": "li72",
       "text": "Lesquels de ces objets apparaissent dans « Cendrillon » ?",
       "seconds": 30,
       "choices": [
-        {"text": "Une pomme"},
-        {"text": "Une citrouille", "correct": true},
-        {"text": "Un miroir"},
-        {"text": "Une pantoufle", "correct": true},
-        {"text": "Un rouet"},
-        {"text": "Une horloge", "correct": true}
-      ]
+        {
+          "text": "Une pomme"
+        },
+        {
+          "text": "Une citrouille",
+          "correct": true
+        },
+        {
+          "text": "Un miroir"
+        },
+        {
+          "text": "Une pantoufle",
+          "correct": true
+        },
+        {
+          "text": "Un rouet"
+        },
+        {
+          "text": "Un carrosse",
+          "correct": true
+        }
+      ],
+      "explication": "Citrouille, pantoufle de vair et carrosse sont dans le conte de Perrault. La pomme est dans Blanche-Neige, le miroir aussi, et le rouet dans La Belle au bois dormant."
     },
     {
       "id": "li73",
       "text": "Qui a écrit « Les Liaisons dangereuses » ?",
       "seconds": 20,
       "choices": [
-        {"text": "Montesquieu"},
-        {"text": "Rousseau"},
-        {"text": "Diderot"},
-        {"text": "Marivaux"},
-        {"text": "Voltaire"},
-        {"text": "Choderlos de Laclos", "correct": true}
-      ]
+        {
+          "text": "Montesquieu"
+        },
+        {
+          "text": "Rousseau"
+        },
+        {
+          "text": "Diderot"
+        },
+        {
+          "text": "Marivaux"
+        },
+        {
+          "text": "Voltaire"
+        },
+        {
+          "text": "Choderlos de Laclos",
+          "correct": true
+        }
+      ],
+      "explication": "Choderlos de Laclos a publié « Les Liaisons dangereuses » en 1782. Ce roman par lettres met en scène la marquise de Merteuil et le vicomte de Valmont."
     },
     {
       "id": "li74",
       "text": "Lesquelles de ces fables de La Fontaine mettent en scène un renard ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le Renard et la Cigogne", "correct": true},
-        {"text": "Le Corbeau et le Renard", "correct": true},
-        {"text": "Le Loup et l'Agneau"},
-        {"text": "La Cigale et la Fourmi"}
-      ]
+        {
+          "text": "Le Renard et la Cigogne",
+          "correct": true
+        },
+        {
+          "text": "Le Corbeau et le Renard",
+          "correct": true
+        },
+        {
+          "text": "Le Loup et l'Agneau"
+        },
+        {
+          "text": "La Cigale et la Fourmi"
+        }
+      ],
+      "explication": "Le renard apparaît dans « Le Renard et la Cigogne » et « Le Corbeau et le Renard ». Les deux autres fables mettent en scène un loup et des insectes."
     },
     {
       "id": "li75",
       "text": "Lequel de ces romans n'est PAS de Victor Hugo ?",
       "seconds": 20,
       "choices": [
-        {"text": "Les Travailleurs de la mer"},
-        {"text": "Germinal", "correct": true},
-        {"text": "Les Misérables"},
-        {"text": "Quatrevingt-treize"},
-        {"text": "L'Homme qui rit"},
-        {"text": "Notre-Dame de Paris"}
-      ]
+        {
+          "text": "Les Travailleurs de la mer"
+        },
+        {
+          "text": "Germinal",
+          "correct": true
+        },
+        {
+          "text": "Les Misérables"
+        },
+        {
+          "text": "Quatrevingt-treize"
+        },
+        {
+          "text": "L'Homme qui rit"
+        },
+        {
+          "text": "Notre-Dame de Paris"
+        }
+      ],
+      "explication": "« Germinal » (1885) est de Zola. Les quatre autres titres sont des romans de Hugo, y compris « Quatrevingt-treize » (1874)."
     },
     {
       "id": "li76",
       "text": "Lesquels de ces objets servent à écrire ou à dessiner ?",
       "seconds": 30,
       "choices": [
-        {"text": "Des ciseaux"},
-        {"text": "Un marteau"},
-        {"text": "Une plume", "correct": true},
-        {"text": "Un crayon", "correct": true}
-      ]
+        {
+          "text": "Des ciseaux"
+        },
+        {
+          "text": "Un marteau"
+        },
+        {
+          "text": "Une plume",
+          "correct": true
+        },
+        {
+          "text": "Un crayon",
+          "correct": true
+        }
+      ],
+      "explication": "Une plume et un crayon laissent une trace d'encre ou de graphite sur le papier. Des ciseaux coupent et un marteau frappe."
     },
     {
       "id": "li77",
       "text": "Quel poète a écrit le recueil « Alcools » ?",
       "seconds": 20,
       "choices": [
-        {"text": "Guillaume Apollinaire", "correct": true},
-        {"text": "Paul Éluard"},
-        {"text": "Paul Verlaine"},
-        {"text": "Louis Aragon"},
-        {"text": "Arthur Rimbaud"},
-        {"text": "Jacques Prévert"}
-      ]
+        {
+          "text": "Guillaume Apollinaire",
+          "correct": true
+        },
+        {
+          "text": "Paul Éluard"
+        },
+        {
+          "text": "Paul Verlaine"
+        },
+        {
+          "text": "Louis Aragon"
+        },
+        {
+          "text": "Arthur Rimbaud"
+        },
+        {
+          "text": "Jacques Prévert"
+        }
+      ],
+      "explication": "Guillaume Apollinaire a publié « Alcools » en 1913, recueil qui supprime la ponctuation, avec « Le Pont Mirabeau » et « La Chanson du mal-aimé »."
     },
     {
       "id": "li78",
       "text": "« Madame Bovary » est un roman de Gustave Flaubert.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Gustave Flaubert a publié « Madame Bovary » en 1857. Le roman lui valut un procès pour outrage aux bonnes mœurs, dont il fut acquitté."
     },
     {
       "id": "li79",
       "text": "« Les Fleurs du mal » est un roman de Charles Baudelaire.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "« Les Fleurs du mal » est un recueil de poèmes, pas un roman. Baudelaire y a réuni notamment « L'Albatros » et « Spleen »."
     },
     {
       "id": "li80",
       "text": "Jules Verne est né à Nantes.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Jules Verne est né le 8 février 1828 à Nantes, ville portuaire qui a nourri son goût pour les voyages et la mer."
     },
     {
       "id": "li81",
       "text": "Antoine de Saint-Exupéry était aviateur.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Saint-Exupéry fut pilote pour l'Aéropostale, puis pilote de guerre. Il disparaît en 1944 lors d'une mission aérienne de reconnaissance."
     },
     {
       "id": "li82",
       "text": "Qui a écrit « Le Père Goriot » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Stendhal"},
-        {"text": "Honoré de Balzac", "correct": true},
-        {"text": "Gustave Flaubert"},
-        {"text": "Émile Zola"}
-      ]
+        {
+          "text": "Stendhal"
+        },
+        {
+          "text": "Honoré de Balzac",
+          "correct": true
+        },
+        {
+          "text": "Gustave Flaubert"
+        },
+        {
+          "text": "Émile Zola"
+        }
+      ],
+      "explication": "Honoré de Balzac a publié « Le Père Goriot » en 1835. Le roman fait partie de « La Comédie humaine » et met en scène le jeune Rastignac."
     },
     {
       "id": "li83",
       "text": "Qui a écrit « Bel-Ami » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Guy de Maupassant", "correct": true},
-        {"text": "Émile Zola"},
-        {"text": "Alphonse Daudet"},
-        {"text": "Marcel Pagnol"}
-      ]
+        {
+          "text": "Guy de Maupassant",
+          "correct": true
+        },
+        {
+          "text": "Émile Zola"
+        },
+        {
+          "text": "Alphonse Daudet"
+        },
+        {
+          "text": "Marcel Pagnol"
+        }
+      ],
+      "explication": "Guy de Maupassant a publié « Bel-Ami » en 1885. Le roman suit l'ascension du journaliste ambitieux Georges Duroy."
     },
     {
       "id": "li84",
       "text": "Qui est le scénariste d'« Astérix » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Albert Uderzo"},
-        {"text": "Hergé"},
-        {"text": "Peyo"},
-        {"text": "René Goscinny", "correct": true}
-      ]
+        {
+          "text": "Albert Uderzo"
+        },
+        {
+          "text": "Hergé"
+        },
+        {
+          "text": "Peyo"
+        },
+        {
+          "text": "René Goscinny",
+          "correct": true
+        }
+      ],
+      "explication": "René Goscinny a écrit les scénarios d'Astérix, dessinés par Albert Uderzo, de 1959 à sa mort en 1977."
     },
     {
       "id": "li85",
       "text": "Qui a écrit « Le Seigneur des anneaux » ?",
       "seconds": 15,
       "choices": [
-        {"text": "C. S. Lewis"},
-        {"text": "J. K. Rowling"},
-        {"text": "J. R. R. Tolkien", "correct": true},
-        {"text": "George R. R. Martin"}
-      ]
+        {
+          "text": "C. S. Lewis"
+        },
+        {
+          "text": "J. K. Rowling"
+        },
+        {
+          "text": "J. R. R. Tolkien",
+          "correct": true
+        },
+        {
+          "text": "George R. R. Martin"
+        }
+      ],
+      "explication": "J. R. R. Tolkien a publié « Le Seigneur des anneaux » en 1954-1955. L'histoire se déroule en Terre du Milieu, suite du « Hobbit » (1937)."
     },
     {
       "id": "li86",
       "text": "Qui a écrit « Orgueil et Préjugés » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Emily Brontë"},
-        {"text": "Jane Austen", "correct": true},
-        {"text": "Charlotte Brontë"},
-        {"text": "Mary Shelley"}
-      ]
+        {
+          "text": "Emily Brontë"
+        },
+        {
+          "text": "Jane Austen",
+          "correct": true
+        },
+        {
+          "text": "Charlotte Brontë"
+        },
+        {
+          "text": "Mary Shelley"
+        }
+      ],
+      "explication": "Jane Austen a publié « Orgueil et Préjugés » en 1813. L'histoire suit Elizabeth Bennet et le fier monsieur Darcy."
     },
     {
       "id": "li87",
       "text": "Qui a écrit « Don Quichotte » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Miguel de Cervantès", "correct": true},
-        {"text": "Lope de Vega"},
-        {"text": "Federico García Lorca"},
-        {"text": "Calderón"}
-      ]
+        {
+          "text": "Miguel de Cervantès",
+          "correct": true
+        },
+        {
+          "text": "Lope de Vega"
+        },
+        {
+          "text": "Federico García Lorca"
+        },
+        {
+          "text": "Calderón"
+        }
+      ],
+      "explication": "Miguel de Cervantès a publié « Don Quichotte » en deux parties, en 1605 et 1615. Il est souvent considéré comme le premier roman moderne."
     },
     {
       "id": "li88",
       "text": "Qui a écrit « La Divine Comédie » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Pétrarque"},
-        {"text": "Boccace"},
-        {"text": "Machiavel"},
-        {"text": "Dante Alighieri", "correct": true}
-      ]
+        {
+          "text": "Pétrarque"
+        },
+        {
+          "text": "Boccace"
+        },
+        {
+          "text": "Machiavel"
+        },
+        {
+          "text": "Dante Alighieri",
+          "correct": true
+        }
+      ],
+      "explication": "Dante Alighieri a écrit « La Divine Comédie » (vers 1307-1321). Le poème en trois parties raconte un voyage en Enfer, au Purgatoire et au Paradis."
     },
     {
       "id": "li89",
       "text": "Qui a écrit « Crime et Châtiment » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Léon Tolstoï"},
-        {"text": "Anton Tchekhov"},
-        {"text": "Fiodor Dostoïevski", "correct": true},
-        {"text": "Ivan Tourgueniev"}
-      ]
+        {
+          "text": "Léon Tolstoï"
+        },
+        {
+          "text": "Anton Tchekhov"
+        },
+        {
+          "text": "Fiodor Dostoïevski",
+          "correct": true
+        },
+        {
+          "text": "Ivan Tourgueniev"
+        }
+      ],
+      "explication": "Fiodor Dostoïevski a publié « Crime et Châtiment » en 1866. Le roman suit l'étudiant Raskolnikov, rongé par la culpabilité d'un meurtre."
     },
     {
       "id": "li90",
       "text": "Qui a écrit « Guerre et Paix » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Fiodor Dostoïevski"},
-        {"text": "Léon Tolstoï", "correct": true},
-        {"text": "Nikolaï Gogol"},
-        {"text": "Maxime Gorki"}
-      ]
+        {
+          "text": "Fiodor Dostoïevski"
+        },
+        {
+          "text": "Léon Tolstoï",
+          "correct": true
+        },
+        {
+          "text": "Nikolaï Gogol"
+        },
+        {
+          "text": "Maxime Gorki"
+        }
+      ],
+      "explication": "Léon Tolstoï a publié « Guerre et Paix » entre 1865 et 1869. Le roman se déroule en Russie pendant les guerres napoléoniennes."
     },
     {
       "id": "li91",
       "text": "Qui a écrit « Les Aventures de Tom Sawyer » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Mark Twain", "correct": true},
-        {"text": "Jack London"},
-        {"text": "Herman Melville"},
-        {"text": "Edgar Poe"}
-      ]
+        {
+          "text": "Mark Twain",
+          "correct": true
+        },
+        {
+          "text": "Jack London"
+        },
+        {
+          "text": "Herman Melville"
+        },
+        {
+          "text": "Edgar Poe"
+        }
+      ],
+      "explication": "Mark Twain, pseudonyme de Samuel Clemens, a publié « Les Aventures de Tom Sawyer » en 1876. Il a grandi au bord du Mississippi."
     },
     {
       "id": "li92",
       "text": "Qui a écrit « Robinson Crusoé » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Jonathan Swift"},
-        {"text": "Robert Stevenson"},
-        {"text": "Walter Scott"},
-        {"text": "Daniel Defoe", "correct": true}
-      ]
+        {
+          "text": "Jonathan Swift"
+        },
+        {
+          "text": "Robert Stevenson"
+        },
+        {
+          "text": "Walter Scott"
+        },
+        {
+          "text": "Daniel Defoe",
+          "correct": true
+        }
+      ],
+      "explication": "Daniel Defoe a publié « Robinson Crusoé » en 1719. Le roman raconte la survie d'un naufragé sur une île déserte pendant près de vingt-huit ans."
     },
     {
       "id": "li93",
       "text": "Qui a écrit « Frankenstein » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Bram Stoker"},
-        {"text": "Edgar Allan Poe"},
-        {"text": "Mary Shelley", "correct": true},
-        {"text": "Oscar Wilde"}
-      ]
+        {
+          "text": "Bram Stoker"
+        },
+        {
+          "text": "Edgar Allan Poe"
+        },
+        {
+          "text": "Mary Shelley",
+          "correct": true
+        },
+        {
+          "text": "Oscar Wilde"
+        }
+      ],
+      "explication": "Mary Shelley a publié « Frankenstein » en 1818, à 20 ans. Frankenstein est le savant, pas la créature qu'il fabrique."
     },
     {
       "id": "li94",
       "text": "Qui a écrit « Dracula » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Mary Shelley"},
-        {"text": "Bram Stoker", "correct": true},
-        {"text": "Stephen King"},
-        {"text": "Anne Rice"}
-      ]
+        {
+          "text": "Mary Shelley"
+        },
+        {
+          "text": "Bram Stoker",
+          "correct": true
+        },
+        {
+          "text": "Stephen King"
+        },
+        {
+          "text": "Anne Rice"
+        }
+      ],
+      "explication": "Bram Stoker, écrivain irlandais, a publié « Dracula » en 1897. Le roman s'inspire des légendes de vampires d'Europe de l'Est."
     },
     {
       "id": "li95",
       "text": "Comment s'appelle le fidèle ami de Sherlock Holmes ?",
       "seconds": 15,
       "choices": [
-        {"text": "Docteur Watson", "correct": true},
-        {"text": "Inspecteur Lestrade"},
-        {"text": "Mycroft"},
-        {"text": "Moriarty"}
-      ]
+        {
+          "text": "Docteur Watson",
+          "correct": true
+        },
+        {
+          "text": "Inspecteur Lestrade"
+        },
+        {
+          "text": "Mycroft"
+        },
+        {
+          "text": "Moriarty"
+        }
+      ],
+      "explication": "Le docteur John Watson, médecin militaire, partage l'appartement de Holmes et raconte la plupart de ses enquêtes."
     },
     {
       "id": "li96",
       "text": "Comment s'appelle l'école de sorcellerie de Harry Potter ?",
       "seconds": 15,
       "choices": [
-        {"text": "Beauxbâtons"},
-        {"text": "Durmstrang"},
-        {"text": "Serdaigle"},
-        {"text": "Poudlard", "correct": true}
-      ]
+        {
+          "text": "Beauxbâtons"
+        },
+        {
+          "text": "Durmstrang"
+        },
+        {
+          "text": "Serdaigle"
+        },
+        {
+          "text": "Poudlard",
+          "correct": true
+        }
+      ],
+      "explication": "Poudlard, dirigée par Dumbledore, est l'école de sorcellerie de Harry Potter. Beauxbâtons et Durmstrang sont des écoles étrangères."
     },
     {
       "id": "li97",
       "text": "Lesquels sont des romans de Balzac ?",
       "seconds": 25,
       "choices": [
-        {"text": "L'Assommoir"},
-        {"text": "Eugénie Grandet", "correct": true},
-        {"text": "Illusions perdues", "correct": true},
-        {"text": "Nana"},
-        {"text": "Germinal"},
-        {"text": "Le Père Goriot", "correct": true}
-      ]
+        {
+          "text": "L'Assommoir"
+        },
+        {
+          "text": "Eugénie Grandet",
+          "correct": true
+        },
+        {
+          "text": "Illusions perdues",
+          "correct": true
+        },
+        {
+          "text": "Nana"
+        },
+        {
+          "text": "Germinal"
+        },
+        {
+          "text": "Le Père Goriot",
+          "correct": true
+        }
+      ],
+      "explication": "« Eugénie Grandet », « Illusions perdues » et « Le Père Goriot » font partie de « La Comédie humaine ». Les autres titres sont de Zola."
     },
     {
       "id": "li98",
       "text": "Lesquelles sont des pièces de Molière ?",
       "seconds": 25,
       "choices": [
-        {"text": "Andromaque"},
-        {"text": "Dom Juan", "correct": true},
-        {"text": "Le Cid"},
-        {"text": "Le Malade imaginaire", "correct": true},
-        {"text": "Le Bourgeois gentilhomme", "correct": true},
-        {"text": "Phèdre"}
-      ]
+        {
+          "text": "Andromaque"
+        },
+        {
+          "text": "Dom Juan",
+          "correct": true
+        },
+        {
+          "text": "Le Cid"
+        },
+        {
+          "text": "Le Malade imaginaire",
+          "correct": true
+        },
+        {
+          "text": "Le Bourgeois gentilhomme",
+          "correct": true
+        },
+        {
+          "text": "Phèdre"
+        }
+      ],
+      "explication": "« Dom Juan », « Le Malade imaginaire » et « Le Bourgeois gentilhomme » sont de Molière. « Le Cid » est de Corneille, « Phèdre » et « Andromaque » de Racine."
     },
     {
       "id": "li99",
       "text": "Lesquels sont des romans de Zola ?",
       "seconds": 25,
       "choices": [
-        {"text": "Madame Bovary"},
-        {"text": "Le Père Goriot"},
-        {"text": "La Bête humaine", "correct": true},
-        {"text": "Nana", "correct": true},
-        {"text": "L'Assommoir", "correct": true},
-        {"text": "Bel-Ami"}
-      ]
+        {
+          "text": "Madame Bovary"
+        },
+        {
+          "text": "Le Père Goriot"
+        },
+        {
+          "text": "La Bête humaine",
+          "correct": true
+        },
+        {
+          "text": "Nana",
+          "correct": true
+        },
+        {
+          "text": "L'Assommoir",
+          "correct": true
+        },
+        {
+          "text": "Bel-Ami"
+        }
+      ],
+      "explication": "« La Bête humaine », « Nana » et « L'Assommoir » appartiennent aux « Rougon-Macquart » de Zola. Les autres sont de Flaubert, Balzac et Maupassant."
     },
     {
       "id": "li100",
       "text": "Lesquels sont des romans de Stephen King ?",
       "seconds": 25,
       "choices": [
-        {"text": "Ça", "correct": true},
-        {"text": "Frankenstein"},
-        {"text": "Le Fantôme de l'Opéra"},
-        {"text": "Dracula"},
-        {"text": "Shining", "correct": true},
-        {"text": "Misery", "correct": true}
-      ]
+        {
+          "text": "Ça",
+          "correct": true
+        },
+        {
+          "text": "Frankenstein"
+        },
+        {
+          "text": "Le Fantôme de l'Opéra"
+        },
+        {
+          "text": "Dracula"
+        },
+        {
+          "text": "Shining",
+          "correct": true
+        },
+        {
+          "text": "Misery",
+          "correct": true
+        }
+      ],
+      "explication": "Stephen King est l'auteur de « Ça » (1986), « Shining » (1977) et « Misery » (1987). « Dracula » est de Stoker et « Frankenstein » de Mary Shelley."
     },
     {
       "id": "li101",
       "text": "Lesquels sont des personnages du « Seigneur des anneaux » ?",
       "seconds": 25,
       "choices": [
-        {"text": "Hagrid"},
-        {"text": "Frodon", "correct": true},
-        {"text": "Dumbledore"},
-        {"text": "Gandalf", "correct": true},
-        {"text": "Aragorn", "correct": true},
-        {"text": "Snape"}
-      ]
+        {
+          "text": "Hagrid"
+        },
+        {
+          "text": "Frodon",
+          "correct": true
+        },
+        {
+          "text": "Dumbledore"
+        },
+        {
+          "text": "Gandalf",
+          "correct": true
+        },
+        {
+          "text": "Aragorn",
+          "correct": true
+        },
+        {
+          "text": "Snape"
+        }
+      ],
+      "explication": "Frodon, Gandalf et Aragorn appartiennent à l'univers de Tolkien. Hagrid, Dumbledore et Snape sont dans « Harry Potter »."
+    },
+    {
+      "id": "li102",
+      "text": "Qui a écrit « Le Livre de la jungle » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Edgar Rice Burroughs"
+        },
+        {
+          "text": "Rudyard Kipling",
+          "correct": true
+        },
+        {
+          "text": "Robert Louis Stevenson"
+        },
+        {
+          "text": "Jack London"
+        }
+      ],
+      "explication": "Rudyard Kipling, né à Bombay, a publié « Le Livre de la jungle » en 1894. Mowgli, enfant élevé par des loups, y est le héros. Kipling a reçu le Nobel en 1907."
+    },
+    {
+      "id": "li103",
+      "text": "Qui a écrit « Les Lettres de mon moulin » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Marcel Pagnol"
+        },
+        {
+          "text": "Alphonse Daudet",
+          "correct": true
+        },
+        {
+          "text": "Jean Giono"
+        }
+      ],
+      "explication": "Alphonse Daudet a publié ce recueil de contes en 1869, avec « La Chèvre de monsieur Seguin » et « Les Étoiles »."
+    },
+    {
+      "id": "li104",
+      "text": "Qui a écrit « Le Grand Meaulnes » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Alain-Fournier",
+          "correct": true
+        },
+        {
+          "text": "Roger Martin du Gard"
+        },
+        {
+          "text": "André Gide"
+        },
+        {
+          "text": "Marcel Proust"
+        }
+      ],
+      "explication": "Alain-Fournier a publié « Le Grand Meaulnes » en 1913. Il est mort au combat en 1914, à 27 ans."
+    },
+    {
+      "id": "li105",
+      "text": "Qui a écrit « Voyage au bout de la nuit » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Louis-Ferdinand Céline",
+          "correct": true
+        },
+        {
+          "text": "Jean Giono"
+        },
+        {
+          "text": "André Malraux"
+        },
+        {
+          "text": "Georges Bernanos"
+        }
+      ],
+      "explication": "Louis-Ferdinand Céline a publié ce roman en 1932, au style oral et cru. Il fut un des grands succès littéraires de l'entre-deux-guerres."
+    },
+    {
+      "id": "li106",
+      "text": "Quel recueil de Hugo pleure sa fille Léopoldine ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Les Châtiments"
+        },
+        {
+          "text": "La Légende des siècles"
+        },
+        {
+          "text": "Odes et Ballades"
+        },
+        {
+          "text": "Les Contemplations",
+          "correct": true
+        }
+      ],
+      "explication": "Léopoldine Hugo meurt noyée en 1843. Victor Hugo évoque ce deuil dans « Les Contemplations » (1856), notamment avec « Demain, dès l'aube… »."
+    },
+    {
+      "id": "li107",
+      "text": "« Le Cid » est une pièce de Corneille.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Pierre Corneille a fait jouer « Le Cid » en 1637. Elle fut d'abord appelée tragi-comédie et déclencha la « querelle du Cid »."
+    },
+    {
+      "id": "li108",
+      "text": "Quelle romancière a écrit « Bonjour tristesse » à 18 ans ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Françoise Sagan",
+          "correct": true
+        },
+        {
+          "text": "Simone de Beauvoir"
+        },
+        {
+          "text": "Marguerite Duras"
+        },
+        {
+          "text": "Colette"
+        }
+      ],
+      "explication": "Françoise Sagan a publié « Bonjour tristesse » en 1954. Ce premier roman, écrit à 18 ans, a connu un succès immense et immédiat."
+    },
+    {
+      "id": "li109",
+      "text": "Qui a écrit « Le Deuxième Sexe » (1949) ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Marguerite Duras"
+        },
+        {
+          "text": "Françoise Sagan"
+        },
+        {
+          "text": "Marguerite Yourcenar"
+        },
+        {
+          "text": "Simone de Beauvoir",
+          "correct": true
+        }
+      ],
+      "explication": "Simone de Beauvoir publie cet essai en 1949. Il contient la phrase « On ne naît pas femme : on le devient » et marque le féminisme du XXe siècle."
+    },
+    {
+      "id": "li110",
+      "text": "Quelle écrivaine est la première femme élue à l'Académie française ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Marguerite Yourcenar",
+          "correct": true
+        },
+        {
+          "text": "Colette"
+        },
+        {
+          "text": "Françoise Sagan"
+        },
+        {
+          "text": "Marguerite Duras"
+        }
+      ],
+      "explication": "Marguerite Yourcenar, auteure des « Mémoires d'Hadrien », est élue en 1980 et reçue en 1981. Avant elle, aucune femme n'avait siégé à l'Académie depuis 1635."
+    },
+    {
+      "id": "li111",
+      "text": "Comment s'appelle le héros du « Rouge et le Noir » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Frédéric Moreau"
+        },
+        {
+          "text": "Julien Sorel",
+          "correct": true
+        },
+        {
+          "text": "Lucien de Rubempré"
+        },
+        {
+          "text": "Rastignac"
+        }
+      ],
+      "explication": "Julien Sorel, fils de charpentier, veut s'élever socialement par l'armée (le rouge) ou l'Église (le noir). Il est le héros du roman de Stendhal (1830)."
+    },
+    {
+      "id": "li112",
+      "text": "Quel policier poursuit Jean Valjean dans « Les Misérables » ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Thénardier"
+        },
+        {
+          "text": "Gavroche"
+        },
+        {
+          "text": "Javert",
+          "correct": true
+        }
+      ],
+      "explication": "Javert, inspecteur obsédé par la loi, traque Jean Valjean pendant des années. Il finit par se jeter dans la Seine, incapable de concilier son devoir et sa conscience."
+    },
+    {
+      "id": "li113",
+      "text": "Lesquels sont des personnages des « Misérables » ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Cosette",
+          "correct": true
+        },
+        {
+          "text": "Javert",
+          "correct": true
+        },
+        {
+          "text": "Quasimodo"
+        },
+        {
+          "text": "Esmeralda"
+        },
+        {
+          "text": "Gavroche",
+          "correct": true
+        },
+        {
+          "text": "Phœbus"
+        }
+      ],
+      "explication": "Cosette, Javert et Gavroche vivent dans « Les Misérables » (1862). Quasimodo, Esmeralda et Phœbus sont dans « Notre-Dame de Paris », autre roman de Hugo."
+    },
+    {
+      "id": "li114",
+      "text": "Lesquels sont des romans d'Alexandre Dumas ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le Comte de Monte-Cristo",
+          "correct": true
+        },
+        {
+          "text": "La Reine Margot",
+          "correct": true
+        },
+        {
+          "text": "Vingt ans après",
+          "correct": true
+        },
+        {
+          "text": "Le Rouge et le Noir"
+        },
+        {
+          "text": "Les Misérables"
+        },
+        {
+          "text": "Germinal"
+        }
+      ],
+      "explication": "« Le Comte de Monte-Cristo », « La Reine Margot » et « Vingt ans après » (suite des « Trois Mousquetaires ») sont de Dumas. Les trois autres sont de Stendhal, Hugo et Zola."
+    },
+    {
+      "id": "li115",
+      "text": "Lesquels sont des romans de Flaubert ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Madame Bovary",
+          "correct": true
+        },
+        {
+          "text": "L'Éducation sentimentale",
+          "correct": true
+        },
+        {
+          "text": "Salammbô",
+          "correct": true
+        },
+        {
+          "text": "Bel-Ami"
+        },
+        {
+          "text": "Nana"
+        },
+        {
+          "text": "Le Père Goriot"
+        }
+      ],
+      "explication": "Flaubert est l'auteur de « Madame Bovary » (1857), « Salammbô » (1862) et « L'Éducation sentimentale » (1869). Les autres sont de Maupassant, Zola et Balzac."
+    },
+    {
+      "id": "li116",
+      "text": "Lesquelles sont des écrivaines françaises ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Colette",
+          "correct": true
+        },
+        {
+          "text": "Jane Austen"
+        },
+        {
+          "text": "George Sand",
+          "correct": true
+        },
+        {
+          "text": "Emily Brontë"
+        },
+        {
+          "text": "Marguerite Duras",
+          "correct": true
+        },
+        {
+          "text": "Virginia Woolf"
+        }
+      ],
+      "explication": "Colette, George Sand (pseudonyme d'Aurore Dupin) et Marguerite Duras sont françaises. Austen, Brontë et Woolf sont britanniques."
+    },
+    {
+      "id": "li117",
+      "text": "Lesquels sont des romans d'Albert Camus ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "L'Étranger",
+          "correct": true
+        },
+        {
+          "text": "La Peste",
+          "correct": true
+        },
+        {
+          "text": "La Nausée"
+        },
+        {
+          "text": "Huis clos"
+        },
+        {
+          "text": "La Chute",
+          "correct": true
+        },
+        {
+          "text": "Les Mains sales"
+        }
+      ],
+      "explication": "Camus a écrit « L'Étranger » (1942), « La Peste » (1947) et « La Chute » (1956). « La Nausée », « Huis clos » et « Les Mains sales » sont de Sartre."
+    },
+    {
+      "id": "li118",
+      "text": "Lesquelles sont des pièces de Racine ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le Cid"
+        },
+        {
+          "text": "Andromaque",
+          "correct": true
+        },
+        {
+          "text": "Tartuffe"
+        },
+        {
+          "text": "Britannicus",
+          "correct": true
+        },
+        {
+          "text": "L'Avare"
+        },
+        {
+          "text": "Bérénice",
+          "correct": true
+        }
+      ],
+      "explication": "« Andromaque » (1667), « Britannicus » (1669) et « Bérénice » (1670) sont des tragédies de Racine. « Le Cid » est de Corneille, les deux autres de Molière."
+    },
+    {
+      "id": "li119",
+      "text": "Lesquels sont des romans de Charles Dickens ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "David Copperfield",
+          "correct": true
+        },
+        {
+          "text": "Jane Eyre"
+        },
+        {
+          "text": "Les Grandes Espérances",
+          "correct": true
+        },
+        {
+          "text": "Orgueil et Préjugés"
+        },
+        {
+          "text": "Un chant de Noël",
+          "correct": true
+        },
+        {
+          "text": "Les Hauts de Hurlevent"
+        }
+      ],
+      "explication": "Dickens a écrit « David Copperfield » (1850), « Les Grandes Espérances » (1861) et « Un chant de Noël » (1843). Les autres sont de Charlotte Brontë, Austen et Emily Brontë."
+    },
+    {
+      "id": "li120",
+      "text": "Lesquels sont des romans de George Orwell ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "1984",
+          "correct": true
+        },
+        {
+          "text": "Le Meilleur des mondes"
+        },
+        {
+          "text": "La Ferme des animaux",
+          "correct": true
+        },
+        {
+          "text": "Fahrenheit 451"
+        }
+      ],
+      "explication": "Orwell a écrit « La Ferme des animaux » (1945) et « 1984 » (1949). « Le Meilleur des mondes » est de Huxley et « Fahrenheit 451 » de Bradbury."
+    },
+    {
+      "id": "li121",
+      "text": "Lesquels sont des romans de Roald Dahl ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Matilda",
+          "correct": true
+        },
+        {
+          "text": "Peter Pan"
+        },
+        {
+          "text": "Charlie et la Chocolaterie",
+          "correct": true
+        },
+        {
+          "text": "Le Hobbit"
+        },
+        {
+          "text": "Sacrés Sorciers",
+          "correct": true
+        },
+        {
+          "text": "Alice au pays des merveilles"
+        }
+      ],
+      "explication": "Roald Dahl a écrit « Charlie et la Chocolaterie » (1964), « Sacrés Sorciers » (1983) et « Matilda » (1988). Les autres sont de Barrie, Tolkien et Carroll."
+    },
+    {
+      "id": "li122",
+      "text": "Lesquels sont des poètes romantiques français ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Lamartine",
+          "correct": true
+        },
+        {
+          "text": "Boileau"
+        },
+        {
+          "text": "Alfred de Musset",
+          "correct": true
+        },
+        {
+          "text": "Ronsard"
+        },
+        {
+          "text": "Alfred de Vigny",
+          "correct": true
+        },
+        {
+          "text": "Racine"
+        }
+      ],
+      "explication": "Lamartine, Musset et Vigny sont des figures du romantisme du XIXe siècle. Ronsard est un poète de la Renaissance, Boileau et Racine du classicisme."
+    },
+    {
+      "id": "li123",
+      "text": "Lesquels sont des écrivains russes ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Tolstoï",
+          "correct": true
+        },
+        {
+          "text": "Kafka"
+        },
+        {
+          "text": "Dostoïevski",
+          "correct": true
+        },
+        {
+          "text": "Cervantès"
+        },
+        {
+          "text": "Tchekhov",
+          "correct": true
+        },
+        {
+          "text": "Dante"
+        }
+      ],
+      "explication": "Tolstoï, Dostoïevski et Tchekhov sont russes. Kafka écrit en allemand à Prague, Cervantès est espagnol et Dante italien."
+    },
+    {
+      "id": "li124",
+      "text": "Lesquels sont des contes d'Andersen ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La Petite Sirène",
+          "correct": true
+        },
+        {
+          "text": "Blanche-Neige"
+        },
+        {
+          "text": "La Reine des neiges",
+          "correct": true
+        },
+        {
+          "text": "Cendrillon"
+        },
+        {
+          "text": "Le Vilain Petit Canard",
+          "correct": true
+        },
+        {
+          "text": "Raiponce"
+        }
+      ],
+      "explication": "Andersen a écrit « La Petite Sirène » (1837), « Le Vilain Petit Canard » (1843) et « La Reine des neiges » (1844). Les autres viennent de Perrault ou des Grimm."
+    },
+    {
+      "id": "li125",
+      "text": "Lesquels sont des romans de Mark Twain ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Tom Sawyer",
+          "correct": true
+        },
+        {
+          "text": "Moby Dick"
+        },
+        {
+          "text": "Huckleberry Finn",
+          "correct": true
+        },
+        {
+          "text": "L'Appel de la forêt"
+        },
+        {
+          "text": "Le Prince et le Pauvre",
+          "correct": true
+        },
+        {
+          "text": "Robinson Crusoé"
+        }
+      ],
+      "explication": "Twain a écrit « Tom Sawyer » (1876), « Le Prince et le Pauvre » (1881) et « Huckleberry Finn » (1884). Les autres sont de Melville, London et Defoe."
+    },
+    {
+      "id": "li126",
+      "text": "Lesquelles sont des œuvres de Maupassant ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Boule de suif",
+          "correct": true
+        },
+        {
+          "text": "L'Assommoir"
+        },
+        {
+          "text": "Le Horla",
+          "correct": true
+        },
+        {
+          "text": "Nana"
+        },
+        {
+          "text": "Une vie",
+          "correct": true
+        },
+        {
+          "text": "Candide"
+        }
+      ],
+      "explication": "« Boule de suif » (1880), « Une vie » (1883) et « Le Horla » (1887) sont de Maupassant. « L'Assommoir » et « Nana » sont de Zola, « Candide » de Voltaire."
+    },
+    {
+      "id": "li127",
+      "text": "Lesquels sont des auteurs de science-fiction ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Isaac Asimov",
+          "correct": true
+        },
+        {
+          "text": "Émile Zola"
+        },
+        {
+          "text": "Ray Bradbury",
+          "correct": true
+        },
+        {
+          "text": "Molière"
+        },
+        {
+          "text": "Philip K. Dick",
+          "correct": true
+        },
+        {
+          "text": "Stendhal"
+        }
+      ],
+      "explication": "Asimov (« Fondation »), Bradbury (« Fahrenheit 451 ») et Dick (« Ubik ») sont des maîtres de la science-fiction. Les autres écrivent du roman ou du théâtre."
+    },
+    {
+      "id": "li128",
+      "text": "Lesquels sont des prix littéraires français ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Goncourt",
+          "correct": true
+        },
+        {
+          "text": "Pulitzer"
+        },
+        {
+          "text": "Renaudot",
+          "correct": true
+        },
+        {
+          "text": "Booker Prize"
+        },
+        {
+          "text": "Médicis",
+          "correct": true
+        },
+        {
+          "text": "Prix Hugo"
+        }
+      ],
+      "explication": "Goncourt, Renaudot et Médicis sont des prix français. Le Pulitzer est américain, le Booker Prize britannique et le prix Hugo récompense la science-fiction."
+    },
+    {
+      "id": "li129",
+      "text": "Lesquels sont des mouvements littéraires ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Romantisme",
+          "correct": true
+        },
+        {
+          "text": "Impressionnisme"
+        },
+        {
+          "text": "Réalisme",
+          "correct": true
+        },
+        {
+          "text": "Cubisme"
+        },
+        {
+          "text": "Naturalisme",
+          "correct": true
+        },
+        {
+          "text": "Fauvisme"
+        }
+      ],
+      "explication": "Romantisme, réalisme et naturalisme (Zola) sont des mouvements littéraires. Impressionnisme, cubisme et fauvisme sont d'abord des mouvements de peinture."
+    },
+    {
+      "id": "li130",
+      "text": "Quel hobbit est le héros du roman « Le Hobbit » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Frodon Sacquet"
+        },
+        {
+          "text": "Peregrin Touque"
+        },
+        {
+          "text": "Bilbon Sacquet",
+          "correct": true
+        },
+        {
+          "text": "Samsagace Gamegie"
+        }
+      ],
+      "explication": "Bilbon Sacquet, entraîné par Gandalf et treize nains, part reprendre un trésor gardé par le dragon Smaug. Son neveu Frodon est le héros du « Seigneur des anneaux »."
+    },
+    {
+      "id": "li131",
+      "text": "Qui a écrit « Le Monde de Narnia » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "J. R. R. Tolkien"
+        },
+        {
+          "text": "J. K. Rowling"
+        },
+        {
+          "text": "C. S. Lewis",
+          "correct": true
+        },
+        {
+          "text": "Roald Dahl"
+        }
+      ],
+      "explication": "C. S. Lewis a publié « Le Lion, la Sorcière blanche et l'Armoire magique » en 1950, premier récit des « Chroniques de Narnia » (sept tomes)."
+    },
+    {
+      "id": "li132",
+      "text": "Qui a écrit « Le Vieil Homme et la Mer » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "William Faulkner"
+        },
+        {
+          "text": "John Steinbeck"
+        },
+        {
+          "text": "Francis Scott Fitzgerald"
+        },
+        {
+          "text": "Ernest Hemingway",
+          "correct": true
+        }
+      ],
+      "explication": "Ernest Hemingway a publié ce court roman en 1952. Il a contribué à lui valoir le prix Pulitzer 1953, puis le Nobel de littérature en 1954."
+    },
+    {
+      "id": "li133",
+      "text": "Qui a écrit « Le Maître et Marguerite » ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Anton Tchekhov"
+        },
+        {
+          "text": "Alexandre Pouchkine"
+        },
+        {
+          "text": "Vladimir Nabokov"
+        },
+        {
+          "text": "Mikhaïl Boulgakov",
+          "correct": true
+        },
+        {
+          "text": "Nicolas Gogol"
+        },
+        {
+          "text": "Boris Pasternak"
+        }
+      ],
+      "explication": "Mikhaïl Boulgakov a écrit ce roman entre 1928 et 1940. Il fut publié seulement en 1966-1967, des années après la mort de l'auteur."
+    },
+    {
+      "id": "li134",
+      "text": "En quoi Gregor Samsa se transforme-t-il dans « La Métamorphose » de Kafka ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Un loup"
+        },
+        {
+          "text": "Un insecte",
+          "correct": true
+        },
+        {
+          "text": "Un rat"
+        },
+        {
+          "text": "Un oiseau"
+        }
+      ],
+      "explication": "Au début de la nouvelle de Franz Kafka (1915), Gregor Samsa se réveille transformé en un monstrueux insecte, sans que la cause soit expliquée."
+    },
+    {
+      "id": "li135",
+      "text": "Qui a écrit « Cent ans de solitude » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Jorge Luis Borges"
+        },
+        {
+          "text": "Gabriel García Márquez",
+          "correct": true
+        },
+        {
+          "text": "Pablo Neruda"
+        },
+        {
+          "text": "Mario Vargas Llosa"
+        }
+      ],
+      "explication": "Le Colombien Gabriel García Márquez a publié ce roman en 1967. Il a reçu le Nobel en 1982, et cette œuvre est un modèle du réalisme magique."
+    },
+    {
+      "id": "li136",
+      "text": "Qui a écrit « Le Nom de la rose » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Italo Calvino"
+        },
+        {
+          "text": "Dino Buzzati"
+        },
+        {
+          "text": "Alberto Moravia"
+        },
+        {
+          "text": "Umberto Eco",
+          "correct": true
+        }
+      ],
+      "explication": "Umberto Eco, sémiologue italien, a publié ce roman policier historique en 1980. L'enquête se déroule dans une abbaye médiévale."
+    },
+    {
+      "id": "li137",
+      "text": "Qui a écrit « Les Hauts de Hurlevent » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Emily Brontë",
+          "correct": true
+        },
+        {
+          "text": "Charlotte Brontë"
+        },
+        {
+          "text": "Mary Shelley"
+        },
+        {
+          "text": "Jane Austen"
+        }
+      ],
+      "explication": "Emily Brontë a publié ce roman en 1847 sous le pseudonyme masculin d'Ellis Bell. Il raconte la passion destructrice de Heathcliff et Catherine."
+    },
+    {
+      "id": "li138",
+      "text": "Qui a écrit « Le Bateau ivre » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Paul Verlaine"
+        },
+        {
+          "text": "Charles Baudelaire"
+        },
+        {
+          "text": "Guillaume Apollinaire"
+        },
+        {
+          "text": "Arthur Rimbaud",
+          "correct": true
+        }
+      ],
+      "explication": "Arthur Rimbaud a composé « Le Bateau ivre » en 1871, à 16 ans. Il y imagine la dérive d'un navire livré aux flots."
+    },
+    {
+      "id": "li139",
+      "text": "Qui a écrit « Demain, dès l'aube… » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Victor Hugo",
+          "correct": true
+        },
+        {
+          "text": "Lamartine"
+        },
+        {
+          "text": "Alfred de Vigny"
+        },
+        {
+          "text": "Alfred de Musset"
+        }
+      ],
+      "explication": "Victor Hugo écrit ce poème en 1847, publié dans « Les Contemplations ». Il évoque la tombe de sa fille Léopoldine à Villequier."
+    },
+    {
+      "id": "li140",
+      "text": "Quel poète a publié le recueil « Paroles » en 1946 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Paul Éluard"
+        },
+        {
+          "text": "Raymond Queneau"
+        },
+        {
+          "text": "Louis Aragon"
+        },
+        {
+          "text": "Jacques Prévert",
+          "correct": true
+        }
+      ],
+      "explication": "Jacques Prévert a publié « Paroles » en 1946. Le recueil contient « Les Feuilles mortes » et « Barbara », des poèmes populaires."
+    },
+    {
+      "id": "li141",
+      "text": "Qui a écrit « Le Lac », avec « Ô temps ! suspends ton vol » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Alfred de Musset"
+        },
+        {
+          "text": "Victor Hugo"
+        },
+        {
+          "text": "Alphonse de Lamartine",
+          "correct": true
+        }
+      ],
+      "explication": "Lamartine publie « Le Lac » en 1820 dans « Méditations poétiques ». Le poème évoque le lac du Bourget et son amour perdu."
+    },
+    {
+      "id": "li142",
+      "text": "Dans quelle pièce deux vagabonds attendent-ils un certain Godot ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Rhinocéros"
+        },
+        {
+          "text": "En attendant Godot",
+          "correct": true
+        },
+        {
+          "text": "La Cantatrice chauve"
+        },
+        {
+          "text": "Huis clos"
+        }
+      ],
+      "explication": "Samuel Beckett a écrit « En attendant Godot » (1952). Vladimir et Estragon y attendent en vain, dans une pièce emblématique du théâtre de l'absurde."
+    },
+    {
+      "id": "li143",
+      "text": "Qui a écrit « La Cantatrice chauve » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Eugène Ionesco",
+          "correct": true
+        },
+        {
+          "text": "Jean Anouilh"
+        },
+        {
+          "text": "Jean Genet"
+        },
+        {
+          "text": "Samuel Beckett"
+        }
+      ],
+      "explication": "Eugène Ionesco a écrit cette « anti-pièce » en 1950. Les dialogues absurdes en font un modèle du théâtre de l'absurde."
+    },
+    {
+      "id": "li144",
+      "text": "Qui a écrit « Huis clos » : « L'enfer, c'est les autres » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Jean-Paul Sartre",
+          "correct": true
+        },
+        {
+          "text": "Jean Anouilh"
+        },
+        {
+          "text": "Albert Camus"
+        },
+        {
+          "text": "Jean Cocteau"
+        }
+      ],
+      "explication": "Jean-Paul Sartre a écrit « Huis clos » en 1944. Trois personnages morts y sont enfermés dans une même pièce, l'enfer."
+    },
+    {
+      "id": "li145",
+      "text": "Qui a écrit « Le Jeu de l'amour et du hasard » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Beaumarchais"
+        },
+        {
+          "text": "Diderot"
+        },
+        {
+          "text": "Marivaux",
+          "correct": true
+        },
+        {
+          "text": "Voltaire"
+        }
+      ],
+      "explication": "Marivaux a fait jouer cette comédie en 1730. Le « marivaudage » désigne depuis un badinage amoureux fait de subtils jeux de langage."
+    },
+    {
+      "id": "li146",
+      "text": "Quel personnage de Beaumarchais est un barbier de Séville ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Figaro",
+          "correct": true
+        },
+        {
+          "text": "Sganarelle"
+        },
+        {
+          "text": "Harpagon"
+        },
+        {
+          "text": "Scapin"
+        }
+      ],
+      "explication": "Beaumarchais crée Figaro dans « Le Barbier de Séville » (1775), puis dans « Le Mariage de Figaro » (1784). C'est un valet malin qui défie les nobles."
+    },
+    {
+      "id": "li147",
+      "text": "Quel genre théâtral met en scène un destin tragique, souvent de héros nobles ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le vaudeville"
+        },
+        {
+          "text": "La tragédie",
+          "correct": true
+        },
+        {
+          "text": "La farce"
+        },
+        {
+          "text": "La comédie"
+        }
+      ],
+      "explication": "La tragédie met en scène des personnages de haut rang que menace un destin fatal, avec une fin malheureuse. Corneille et Racine l'ont portée à son sommet."
+    },
+    {
+      "id": "li148",
+      "text": "Comment nomme-t-on la répétition d'un même son consonne dans une phrase ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Une allitération",
+          "correct": true
+        },
+        {
+          "text": "Une assonance"
+        },
+        {
+          "text": "Une antithèse"
+        },
+        {
+          "text": "Une métaphore"
+        }
+      ],
+      "explication": "L'allitération répète une consonne : « Pour qui sont ces serpents qui sifflent sur vos têtes ? » (Racine). L'assonance, elle, répète une voyelle."
+    },
+    {
+      "id": "li149",
+      "text": "Quelle figure de style est « Il est fort comme un lion » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Une litote"
+        },
+        {
+          "text": "Un oxymore"
+        },
+        {
+          "text": "Une métaphore"
+        },
+        {
+          "text": "Une comparaison",
+          "correct": true
+        }
+      ],
+      "explication": "Une comparaison relie deux éléments par un outil de comparaison (comme, tel, pareil à…). Sans cet outil, ce serait une métaphore."
+    },
+    {
+      "id": "li150",
+      "text": "Combien de vers compte un tercet ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "2"
+        },
+        {
+          "text": "3",
+          "correct": true
+        },
+        {
+          "text": "4"
+        }
+      ],
+      "explication": "Un tercet est une strophe de trois vers. Le sonnet se termine par deux tercets, après deux quatrains de quatre vers."
+    },
+    {
+      "id": "li151",
+      "text": "Qui a inventé l'imprimerie à caractères mobiles en Europe vers 1450 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Johannes Gutenberg",
+          "correct": true
+        },
+        {
+          "text": "Christophe Plantin"
+        },
+        {
+          "text": "Denis Diderot"
+        },
+        {
+          "text": "William Caxton"
+        }
+      ],
+      "explication": "Johannes Gutenberg, à Mayence, met au point vers 1450 l'imprimerie à caractères mobiles métalliques. La Bible de Gutenberg suit vers 1455."
+    },
+    {
+      "id": "li152",
+      "text": "Quelle œuvre dirigée par Diderot et d'Alembert regroupe les savoirs du XVIIIe siècle ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le Dictionnaire de l'Académie"
+        },
+        {
+          "text": "Le Grand Larousse"
+        },
+        {
+          "text": "Les Essais"
+        },
+        {
+          "text": "L'Encyclopédie",
+          "correct": true
+        }
+      ],
+      "explication": "L'Encyclopédie, publiée de 1751 à 1772, compte 28 volumes. Elle rassemble les connaissances de l'époque des Lumières, avec des centaines de contributeurs."
+    },
+    {
+      "id": "li153",
+      "text": "Qui a écrit « Les Essais » au XVIe siècle ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Michel de Montaigne",
+          "correct": true
+        },
+        {
+          "text": "Du Bellay"
+        },
+        {
+          "text": "Rabelais"
+        },
+        {
+          "text": "Ronsard"
+        }
+      ],
+      "explication": "Michel de Montaigne a publié les premiers « Essais » en 1580. Il y étudie l'homme à travers sa propre expérience, dans un genre nouveau."
+    },
+    {
+      "id": "li154",
+      "text": "Qui a écrit « Gargantua » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Montaigne"
+        },
+        {
+          "text": "Ronsard"
+        },
+        {
+          "text": "François Rabelais",
+          "correct": true
+        }
+      ],
+      "explication": "François Rabelais a publié « Pantagruel » en 1532, puis « Gargantua » en 1534. Ces romans humanistes et comiques mettent en scène deux géants."
+    },
+    {
+      "id": "li155",
+      "text": "Qui a écrit « La Princesse de Clèves » en 1678 ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Colette"
+        },
+        {
+          "text": "Madame de La Fayette",
+          "correct": true
+        },
+        {
+          "text": "Madame de Sévigné"
+        },
+        {
+          "text": "George Sand"
+        }
+      ],
+      "explication": "Madame de La Fayette a publié ce roman sans nom d'auteur. On le considère comme l'un des premiers romans d'analyse psychologique français."
+    },
+    {
+      "id": "li156",
+      "text": "Qui a écrit « Les Lettres persanes » ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Voltaire"
+        },
+        {
+          "text": "Montesquieu",
+          "correct": true
+        },
+        {
+          "text": "Rousseau"
+        },
+        {
+          "text": "Diderot"
+        }
+      ],
+      "explication": "Montesquieu a publié « Les Lettres persanes » en 1721, sous l'anonymat. Deux Persans visitent la France et en critiquent les mœurs avec ironie."
+    },
+    {
+      "id": "li157",
+      "text": "Qui a écrit « Le Fantôme de l'Opéra » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Alexandre Dumas"
+        },
+        {
+          "text": "Gaston Leroux",
+          "correct": true
+        },
+        {
+          "text": "Jules Verne"
+        },
+        {
+          "text": "Maurice Leblanc"
+        }
+      ],
+      "explication": "Gaston Leroux publie ce roman en 1910, après « Le Mystère de la chambre jaune » (1907). L'histoire se déroule à l'Opéra Garnier, à Paris."
+    },
+    {
+      "id": "li158",
+      "text": "Qui a écrit « Les Raisins de la colère » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "John Steinbeck",
+          "correct": true
+        },
+        {
+          "text": "William Faulkner"
+        },
+        {
+          "text": "John Dos Passos"
+        },
+        {
+          "text": "Jack Kerouac"
+        }
+      ],
+      "explication": "John Steinbeck publie « Les Raisins de la colère » en 1939. Le roman raconte l'exode d'une famille de paysans pendant la Grande Dépression."
+    },
+    {
+      "id": "li159",
+      "text": "Qui a écrit « Autant en emporte le vent » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Harper Lee"
+        },
+        {
+          "text": "Louisa May Alcott"
+        },
+        {
+          "text": "Margaret Mitchell",
+          "correct": true
+        }
+      ],
+      "explication": "Margaret Mitchell publie ce roman en 1936 et obtient le prix Pulitzer en 1937. Scarlett O'Hara en est l'héroïne, pendant la guerre de Sécession."
+    },
+    {
+      "id": "li160",
+      "text": "Quel chanteur a reçu le prix Nobel de littérature en 2016 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Leonard Cohen"
+        },
+        {
+          "text": "Paul McCartney"
+        },
+        {
+          "text": "Patti Smith"
+        },
+        {
+          "text": "Bob Dylan",
+          "correct": true
+        }
+      ],
+      "explication": "Bob Dylan reçoit le Nobel de littérature 2016 pour avoir créé de nouvelles expressions poétiques dans la tradition de la chanson américaine."
+    },
+    {
+      "id": "li161",
+      "text": "Quelle écrivaine française a reçu le prix Nobel de littérature en 2022 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Nathalie Sarraute"
+        },
+        {
+          "text": "Annie Ernaux",
+          "correct": true
+        },
+        {
+          "text": "Marguerite Duras"
+        },
+        {
+          "text": "Leïla Slimani"
+        }
+      ],
+      "explication": "Annie Ernaux est la première Française lauréate du Nobel de littérature, en 2022, pour ses récits qui explorent la mémoire, comme « Les Années »."
     }
   ]
 }

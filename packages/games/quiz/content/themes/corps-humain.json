@@ -10,1110 +10,3471 @@
       "text": "Combien de dents compte un adulte, dents de sagesse comprises ?",
       "seconds": 15,
       "choices": [
-        {"text": "36"},
-        {"text": "32", "correct": true},
-        {"text": "30"},
-        {"text": "28"}
-      ]
+        {
+          "text": "36"
+        },
+        {
+          "text": "32",
+          "correct": true
+        },
+        {
+          "text": "30"
+        },
+        {
+          "text": "28"
+        }
+      ],
+      "explication": "Un adulte a 32 dents : 8 incisives, 4 canines, 8 prémolaires et 12 molaires, dont 4 dents de sagesse. L'enfant n'en a que 20 de lait."
     },
     {
       "id": "ch02",
       "text": "Lesquels de ces organes font partie de l'appareil urinaire ?",
       "seconds": 25,
       "choices": [
-        {"text": "Les uretères", "correct": true},
-        {"text": "La vessie", "correct": true},
-        {"text": "Le foie"},
-        {"text": "La rate"},
-        {"text": "Les reins", "correct": true},
-        {"text": "L'estomac"}
-      ]
+        {
+          "text": "Les uretères",
+          "correct": true
+        },
+        {
+          "text": "La vessie",
+          "correct": true
+        },
+        {
+          "text": "Le foie"
+        },
+        {
+          "text": "La rate"
+        },
+        {
+          "text": "Les reins",
+          "correct": true
+        },
+        {
+          "text": "L'estomac"
+        }
+      ],
+      "explication": "L'appareil urinaire comprend les reins, les uretères, la vessie et l'urètre. Le foie, la rate et l'estomac relèvent de la digestion ou de l'immunité."
     },
     {
       "id": "ch03",
       "text": "Quelle molécule a la forme d'une double hélice ?",
       "seconds": 20,
       "choices": [
-        {"text": "L'insuline"},
-        {"text": "L'hémoglobine"},
-        {"text": "La mélanine"},
-        {"text": "L'ADN", "correct": true}
-      ]
+        {
+          "text": "L'insuline"
+        },
+        {
+          "text": "L'hémoglobine"
+        },
+        {
+          "text": "La mélanine"
+        },
+        {
+          "text": "L'ADN",
+          "correct": true
+        }
+      ],
+      "explication": "L'ADN est formé de deux brins enroulés en double hélice, décrite par Watson et Crick en 1953. Il porte l'information génétique de chaque cellule."
     },
     {
       "id": "ch04",
       "text": "Comment s'appelle le pigment qui colore la peau et les cheveux ?",
       "seconds": 15,
       "choices": [
-        {"text": "La mélanine", "correct": true},
-        {"text": "L'hémoglobine"},
-        {"text": "La kératine"},
-        {"text": "La chlorophylle"}
-      ]
+        {
+          "text": "La mélanine",
+          "correct": true
+        },
+        {
+          "text": "L'hémoglobine"
+        },
+        {
+          "text": "La kératine"
+        },
+        {
+          "text": "La chlorophylle"
+        }
+      ],
+      "explication": "La mélanine, produite par les mélanocytes, colore la peau, les cheveux et l'iris, et protège des UV. Plus il y en a, plus la peau est foncée."
     },
     {
       "id": "ch05",
       "text": "Quel est le plus gros organe interne du corps humain, situé en haut à droite de l'abdomen ?",
       "seconds": 20,
       "choices": [
-        {"text": "Les reins"},
-        {"text": "L'estomac"},
-        {"text": "Le foie", "correct": true},
-        {"text": "Le cœur"}
-      ]
+        {
+          "text": "Les reins"
+        },
+        {
+          "text": "L'estomac"
+        },
+        {
+          "text": "Le foie",
+          "correct": true
+        },
+        {
+          "text": "Le cœur"
+        }
+      ],
+      "explication": "Le foie pèse environ 1,5 kg, ce qui en fait le plus gros organe interne. Il se trouve sous le diaphragme, à droite de l'abdomen."
     },
     {
       "id": "ch06",
       "text": "Où se trouvent principalement les papilles gustatives ?",
       "seconds": 12,
       "choices": [
-        {"text": "Dans l'oreille"},
-        {"text": "Dans le nez"},
-        {"text": "Sur la langue", "correct": true}
-      ]
+        {
+          "text": "Dans l'oreille"
+        },
+        {
+          "text": "Dans le nez"
+        },
+        {
+          "text": "Sur la langue",
+          "correct": true
+        }
+      ],
+      "explication": "Les papilles gustatives sont surtout logées sur la langue, dans de petites bosses. Elles détectent le sucré, le salé, l'acide, l'amer et l'umami."
     },
     {
       "id": "ch07",
       "text": "L'être humain n'utilise que 10 % de son cerveau.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Faux : l'imagerie cérébrale montre que presque toutes les zones du cerveau servent au fil d'une journée. Ce mythe ne repose sur aucune donnée scientifique."
     },
     {
       "id": "ch08",
       "text": "Lesquels de ces liquides participent à la digestion ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le suc gastrique", "correct": true},
-        {"text": "La sueur"},
-        {"text": "La bile", "correct": true},
-        {"text": "La salive", "correct": true},
-        {"text": "Les larmes"},
-        {"text": "Le cérumen"}
-      ]
+        {
+          "text": "Le suc gastrique",
+          "correct": true
+        },
+        {
+          "text": "La sueur"
+        },
+        {
+          "text": "La bile",
+          "correct": true
+        },
+        {
+          "text": "La salive",
+          "correct": true
+        },
+        {
+          "text": "Les larmes"
+        },
+        {
+          "text": "Le cérumen"
+        }
+      ],
+      "explication": "Salive, suc gastrique et bile aident à digérer : enzymes, acide, et émulsion des graisses pour la bile. Sueur, larmes et cérumen n'y servent pas."
     },
     {
       "id": "ch09",
       "text": "Quelle glande du cou a la forme d'un papillon ?",
       "seconds": 12,
       "choices": [
-        {"text": "Le thymus"},
-        {"text": "La rate"},
-        {"text": "La thyroïde", "correct": true}
-      ]
+        {
+          "text": "Le thymus"
+        },
+        {
+          "text": "La rate"
+        },
+        {
+          "text": "La thyroïde",
+          "correct": true
+        }
+      ],
+      "explication": "La thyroïde, en forme de papillon, est située devant la trachée, à la base du cou. Elle produit les hormones qui règlent le métabolisme."
     },
     {
       "id": "ch11",
       "text": "Quel est le constituant principal du corps humain, en masse ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'eau", "correct": true},
-        {"text": "Les protéines"},
-        {"text": "Les graisses"},
-        {"text": "Les minéraux"}
-      ]
+        {
+          "text": "L'eau",
+          "correct": true
+        },
+        {
+          "text": "Les protéines"
+        },
+        {
+          "text": "Les graisses"
+        },
+        {
+          "text": "Les minéraux"
+        }
+      ],
+      "explication": "L'eau représente environ 60 % de la masse d'un adulte, davantage chez le nourrisson. Elle est présente dans toutes les cellules."
     },
     {
       "id": "ch12",
       "text": "Quels organes comprennent l'intestin grêle et le côlon ?",
       "seconds": 17,
       "choices": [
-        {"text": "Les intestins", "correct": true},
-        {"text": "L'estomac"},
-        {"text": "Les poumons"}
-      ]
+        {
+          "text": "Les intestins",
+          "correct": true
+        },
+        {
+          "text": "L'estomac"
+        },
+        {
+          "text": "Les poumons"
+        }
+      ],
+      "explication": "L'intestin grêle, où se fait l'absorption, et le gros intestin, qui comprend le côlon, forment ensemble les intestins."
     },
     {
       "id": "ch13",
       "text": "Les ongles sont faits de kératine, comme les cheveux.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Ongles et cheveux sont constitués de kératine, une protéine fibreuse résistante. On la retrouve aussi dans la couche externe de la peau."
     },
     {
       "id": "ch14",
       "text": "Lesquels de ces organes existent en double chez la plupart des gens ?",
       "seconds": 25,
       "choices": [
-        {"text": "Les poumons", "correct": true},
-        {"text": "L'estomac"},
-        {"text": "Les reins", "correct": true},
-        {"text": "Le foie"},
-        {"text": "Le pancréas"},
-        {"text": "Le cœur"}
-      ]
+        {
+          "text": "Les poumons",
+          "correct": true
+        },
+        {
+          "text": "L'estomac"
+        },
+        {
+          "text": "Les reins",
+          "correct": true
+        },
+        {
+          "text": "Le foie"
+        },
+        {
+          "text": "Le pancréas"
+        },
+        {
+          "text": "Le cœur"
+        }
+      ],
+      "explication": "Nous avons deux poumons et deux reins, alors que l'estomac, le foie, le pancréas et le cœur sont uniques. On peut vivre avec un seul rein."
     },
     {
       "id": "ch15",
       "text": "Les globules rouges transportent l'oxygène dans le sang.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "L'hémoglobine des globules rouges fixe l'oxygène dans les poumons et le distribue aux tissus. Elle ramène aussi un peu de gaz carbonique."
     },
     {
       "id": "ch16",
       "text": "Quel os relie la colonne vertébrale aux fémurs, à la base du tronc ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le crâne"},
-        {"text": "Le fémur"},
-        {"text": "Le bassin", "correct": true},
-        {"text": "Les côtes"}
-      ]
+        {
+          "text": "Le crâne"
+        },
+        {
+          "text": "Le fémur"
+        },
+        {
+          "text": "Le bassin",
+          "correct": true
+        },
+        {
+          "text": "Les côtes"
+        }
+      ],
+      "explication": "Le bassin, formé du sacrum et des os iliaques, relie la colonne vertébrale aux deux fémurs. Il soutient le poids du tronc."
     },
     {
       "id": "ch17",
       "text": "Comment appelle-t-on les vaisseaux qui ramènent le sang vers le cœur ?",
       "seconds": 12,
       "choices": [
-        {"text": "Les veines", "correct": true},
-        {"text": "Les capillaires"},
-        {"text": "Les artères"}
-      ]
+        {
+          "text": "Les veines",
+          "correct": true
+        },
+        {
+          "text": "Les capillaires"
+        },
+        {
+          "text": "Les artères"
+        }
+      ],
+      "explication": "Les veines ramènent le sang vers le cœur, tandis que les artères l'en éloignent. Les capillaires, très fins, relient artères et veines."
     },
     {
       "id": "ch18",
       "text": "Lesquelles de ces parties font partie de l'œil ?",
       "seconds": 25,
       "choices": [
-        {"text": "La cochlée"},
-        {"text": "La rétine", "correct": true},
-        {"text": "La cornée", "correct": true},
-        {"text": "L'enclume"},
-        {"text": "Le cristallin", "correct": true},
-        {"text": "Le tympan"}
-      ]
+        {
+          "text": "La cochlée"
+        },
+        {
+          "text": "La rétine",
+          "correct": true
+        },
+        {
+          "text": "La cornée",
+          "correct": true
+        },
+        {
+          "text": "L'enclume"
+        },
+        {
+          "text": "Le cristallin",
+          "correct": true
+        },
+        {
+          "text": "Le tympan"
+        }
+      ],
+      "explication": "La rétine capte la lumière, la cornée et le cristallin la focalisent. La cochlée, l'enclume et le tympan appartiennent à l'oreille."
     },
     {
       "id": "ch19",
       "text": "Comment s'appelle l'os rond à l'avant du genou ?",
       "seconds": 12,
       "choices": [
-        {"text": "Le péroné"},
-        {"text": "La rotule", "correct": true},
-        {"text": "Le fémur"}
-      ]
+        {
+          "text": "Le péroné"
+        },
+        {
+          "text": "La rotule",
+          "correct": true
+        },
+        {
+          "text": "Le fémur"
+        }
+      ],
+      "explication": "La rotule est un os arrondi qui protège l'articulation du genou et améliore l'action du quadriceps. Le fémur et le péroné sont d'autres os de la jambe."
     },
     {
       "id": "ch21",
       "text": "Combien d'os compte en général le squelette d'un adulte ?",
       "seconds": 15,
       "choices": [
-        {"text": "206", "correct": true},
-        {"text": "406"},
-        {"text": "106"},
-        {"text": "306"}
-      ]
+        {
+          "text": "206",
+          "correct": true
+        },
+        {
+          "text": "406"
+        },
+        {
+          "text": "106"
+        },
+        {
+          "text": "306"
+        }
+      ],
+      "explication": "Un adulte compte 206 os, alors qu'un nouveau-né en a près de 300, qui se soudent peu à peu en grandissant."
     },
     {
       "id": "ch22",
       "text": "Le système ABO distingue quatre groupes sanguins : A, B, AB et O.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Les groupes A, B, AB et O dépendent des antigènes présents sur les globules rouges. S'y ajoute le facteur Rhésus, positif ou négatif."
     },
     {
       "id": "ch23",
       "text": "Comment s'appelle le trou noir au centre de l'œil, qui laisse passer la lumière ?",
       "seconds": 20,
       "choices": [
-        {"text": "L'iris"},
-        {"text": "La rétine"},
-        {"text": "La pupille", "correct": true},
-        {"text": "La cornée"}
-      ]
+        {
+          "text": "L'iris"
+        },
+        {
+          "text": "La rétine"
+        },
+        {
+          "text": "La pupille",
+          "correct": true
+        },
+        {
+          "text": "La cornée"
+        }
+      ],
+      "explication": "La pupille est l'orifice noir au centre de l'iris. L'iris la dilate ou la rétrécit pour régler la quantité de lumière qui entre dans l'œil."
     },
     {
       "id": "ch24",
       "text": "Quel nutriment est la principale source d'énergie rapide du corps ?",
       "seconds": 15,
       "choices": [
-        {"text": "Les glucides", "correct": true},
-        {"text": "Les vitamines"},
-        {"text": "Les sels minéraux"},
-        {"text": "Les fibres"}
-      ]
+        {
+          "text": "Les glucides",
+          "correct": true
+        },
+        {
+          "text": "Les vitamines"
+        },
+        {
+          "text": "Les sels minéraux"
+        },
+        {
+          "text": "Les fibres"
+        }
+      ],
+      "explication": "Les glucides sont digérés en glucose, le carburant principal des cellules et du cerveau. Ils fournissent une énergie rapidement utilisable."
     },
     {
       "id": "ch25",
       "text": "Lesquels de ces nutriments apportent de l'énergie (des calories) ?",
       "seconds": 25,
       "choices": [
-        {"text": "Les protéines", "correct": true},
-        {"text": "Les vitamines"},
-        {"text": "Les glucides", "correct": true},
-        {"text": "L'eau"},
-        {"text": "Les lipides", "correct": true},
-        {"text": "Les sels minéraux"}
-      ]
+        {
+          "text": "Les protéines",
+          "correct": true
+        },
+        {
+          "text": "Les vitamines"
+        },
+        {
+          "text": "Les glucides",
+          "correct": true
+        },
+        {
+          "text": "L'eau"
+        },
+        {
+          "text": "Les lipides",
+          "correct": true
+        },
+        {
+          "text": "Les sels minéraux"
+        }
+      ],
+      "explication": "Protéines, glucides et lipides apportent des calories (environ 4, 4 et 9 kcal par gramme). Vitamines, minéraux et eau n'en fournissent pas."
     },
     {
       "id": "ch26",
       "text": "Combien de chromosomes compte une cellule humaine (hors cellules reproductrices) ?",
       "seconds": 15,
       "choices": [
-        {"text": "64"},
-        {"text": "48"},
-        {"text": "46", "correct": true},
-        {"text": "23"}
-      ]
+        {
+          "text": "64"
+        },
+        {
+          "text": "48"
+        },
+        {
+          "text": "46",
+          "correct": true
+        },
+        {
+          "text": "23"
+        }
+      ],
+      "explication": "Nos cellules contiennent 23 paires de chromosomes, soit 46. Les cellules reproductrices, elles, n'en ont que 23."
     },
     {
       "id": "ch27",
       "text": "Quelle partie du squelette protège le cerveau ?",
       "seconds": 17,
       "choices": [
-        {"text": "Le bassin"},
-        {"text": "Le sternum"},
-        {"text": "Le crâne", "correct": true}
-      ]
+        {
+          "text": "Le bassin"
+        },
+        {
+          "text": "Le sternum"
+        },
+        {
+          "text": "Le crâne",
+          "correct": true
+        }
+      ],
+      "explication": "Le crâne est une boîte osseuse formée de plusieurs os soudés, qui enveloppe et protège le cerveau."
     },
     {
       "id": "ch28",
       "text": "Quelle quantité de sang un adulte possède-t-il environ ?",
       "seconds": 20,
       "choices": [
-        {"text": "1 litre"},
-        {"text": "12 litres"},
-        {"text": "5 litres", "correct": true},
-        {"text": "8 litres"},
-        {"text": "2 litres"},
-        {"text": "20 litres"}
-      ]
+        {
+          "text": "1 litre"
+        },
+        {
+          "text": "12 litres"
+        },
+        {
+          "text": "5 litres",
+          "correct": true
+        },
+        {
+          "text": "8 litres"
+        },
+        {
+          "text": "2 litres"
+        },
+        {
+          "text": "20 litres"
+        }
+      ],
+      "explication": "Un adulte possède environ 5 litres de sang, soit 7 à 8 % de sa masse corporelle. Ce volume circule en boucle dans tout le corps."
     },
     {
       "id": "ch29",
       "text": "Lesquels de ces éléments sont des muscles ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le fémur"},
-        {"text": "L'humérus"},
-        {"text": "Le tibia"},
-        {"text": "Le deltoïde", "correct": true},
-        {"text": "Le biceps", "correct": true},
-        {"text": "Le quadriceps", "correct": true}
-      ]
+        {
+          "text": "Le fémur"
+        },
+        {
+          "text": "L'humérus"
+        },
+        {
+          "text": "Le tibia"
+        },
+        {
+          "text": "Le deltoïde",
+          "correct": true
+        },
+        {
+          "text": "Le biceps",
+          "correct": true
+        },
+        {
+          "text": "Le quadriceps",
+          "correct": true
+        }
+      ],
+      "explication": "Le deltoïde (épaule), le biceps (bras) et le quadriceps (cuisse) sont des muscles. Fémur, humérus et tibia sont des os."
     },
     {
       "id": "ch30",
       "text": "Combien de vertèbres cervicales (dans le cou) l'être humain compte-t-il ?",
       "seconds": 15,
       "choices": [
-        {"text": "12"},
-        {"text": "9"},
-        {"text": "5"},
-        {"text": "7", "correct": true}
-      ]
+        {
+          "text": "12"
+        },
+        {
+          "text": "9"
+        },
+        {
+          "text": "5"
+        },
+        {
+          "text": "7",
+          "correct": true
+        }
+      ],
+      "explication": "Le cou compte sept vertèbres cervicales, comme presque tous les mammifères, girafe comprise."
     },
     {
       "id": "ch31",
       "text": "Comment s'appelle la partie colorée de l'œil, qui entoure la pupille ?",
       "seconds": 17,
       "choices": [
-        {"text": "La cornée"},
-        {"text": "La pupille"},
-        {"text": "L'iris", "correct": true}
-      ]
+        {
+          "text": "La cornée"
+        },
+        {
+          "text": "La pupille"
+        },
+        {
+          "text": "L'iris",
+          "correct": true
+        }
+      ],
+      "explication": "L'iris est le disque coloré qui entoure la pupille. Sa couleur dépend surtout de la quantité de mélanine qu'il contient."
     },
     {
       "id": "ch32",
       "text": "Le sang qui circule dans nos veines est bleu.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Le sang veineux est rouge sombre, jamais bleu. Les veines paraissent bleutées à travers la peau à cause de la façon dont la lumière la traverse."
     },
     {
       "id": "ch33",
       "text": "Comment appelle-t-on les dents pointues qui servent à déchirer les aliments ?",
       "seconds": 20,
       "choices": [
-        {"text": "Les molaires"},
-        {"text": "Les incisives"},
-        {"text": "Les canines", "correct": true},
-        {"text": "Les prémolaires"}
-      ]
+        {
+          "text": "Les molaires"
+        },
+        {
+          "text": "Les incisives"
+        },
+        {
+          "text": "Les canines",
+          "correct": true
+        },
+        {
+          "text": "Les prémolaires"
+        }
+      ],
+      "explication": "Les canines, pointues, servent à déchirer les aliments. Les incisives coupent, tandis que molaires et prémolaires broient."
     },
     {
       "id": "ch34",
       "text": "Quel gaz absorbons-nous en respirant pour que nos cellules produisent de l'énergie ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le gaz carbonique"},
-        {"text": "L'hélium"},
-        {"text": "L'oxygène", "correct": true},
-        {"text": "L'azote"}
-      ]
+        {
+          "text": "Le gaz carbonique"
+        },
+        {
+          "text": "L'hélium"
+        },
+        {
+          "text": "L'oxygène",
+          "correct": true
+        },
+        {
+          "text": "L'azote"
+        }
+      ],
+      "explication": "Nous inspirons de l'oxygène, que les cellules utilisent pour produire de l'énergie, et nous rejetons du gaz carbonique."
     },
     {
       "id": "ch35",
       "text": "Lesquels de ces os font partie de la cage thoracique ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le tibia"},
-        {"text": "Le sternum", "correct": true},
-        {"text": "Les côtes", "correct": true},
-        {"text": "Le fémur"}
-      ]
+        {
+          "text": "Le tibia"
+        },
+        {
+          "text": "Le sternum",
+          "correct": true
+        },
+        {
+          "text": "Les côtes",
+          "correct": true
+        },
+        {
+          "text": "Le fémur"
+        }
+      ],
+      "explication": "La cage thoracique est formée des côtes et du sternum. Le tibia et le fémur sont des os de la jambe."
     },
     {
       "id": "ch36",
       "text": "Comment s'appelle le tube qui relie la bouche à l'estomac ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'œsophage", "correct": true},
-        {"text": "L'urètre"},
-        {"text": "L'intestin"},
-        {"text": "La trachée"}
-      ]
+        {
+          "text": "L'œsophage",
+          "correct": true
+        },
+        {
+          "text": "L'urètre"
+        },
+        {
+          "text": "L'intestin"
+        },
+        {
+          "text": "La trachée"
+        }
+      ],
+      "explication": "L'œsophage est un tube musculaire d'environ 25 cm qui conduit les aliments de la bouche à l'estomac. La trachée, elle, conduit l'air."
     },
     {
       "id": "ch37",
       "text": "Comment s'appelle l'os du bras, entre l'épaule et le coude ?",
       "seconds": 20,
       "choices": [
-        {"text": "L'humérus", "correct": true},
-        {"text": "La clavicule"},
-        {"text": "Le fémur"},
-        {"text": "Le tibia"}
-      ]
+        {
+          "text": "L'humérus",
+          "correct": true
+        },
+        {
+          "text": "La clavicule"
+        },
+        {
+          "text": "Le fémur"
+        },
+        {
+          "text": "Le tibia"
+        }
+      ],
+      "explication": "L'humérus est l'os unique du bras, de l'épaule au coude. Le fémur et le tibia sont des os de la jambe."
     },
     {
       "id": "ch38",
       "text": "Dans quelle partie du corps se trouve la cochlée ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'oreille", "correct": true},
-        {"text": "L'œil"},
-        {"text": "La gorge"},
-        {"text": "Le nez"}
-      ]
+        {
+          "text": "L'oreille",
+          "correct": true
+        },
+        {
+          "text": "L'œil"
+        },
+        {
+          "text": "La gorge"
+        },
+        {
+          "text": "Le nez"
+        }
+      ],
+      "explication": "La cochlée, en forme d'escargot, se trouve dans l'oreille interne. Elle transforme les vibrations sonores en signaux nerveux."
     },
     {
       "id": "ch39",
       "text": "Quelle est la plus grosse artère du corps ?",
       "seconds": 20,
       "choices": [
-        {"text": "L'aorte", "correct": true},
-        {"text": "La carotide"},
-        {"text": "La saphène"},
-        {"text": "La jugulaire"},
-        {"text": "La fémorale"},
-        {"text": "La veine cave"}
-      ]
+        {
+          "text": "L'aorte",
+          "correct": true
+        },
+        {
+          "text": "La carotide"
+        },
+        {
+          "text": "La saphène"
+        },
+        {
+          "text": "La jugulaire"
+        },
+        {
+          "text": "La fémorale"
+        },
+        {
+          "text": "La veine cave"
+        }
+      ],
+      "explication": "L'aorte part du ventricule gauche et mesure environ 2,5 cm de diamètre. Elle distribue le sang oxygéné à tout le corps."
     },
     {
       "id": "ch40",
       "text": "Lesquels de ces types de dents existent chez l'humain ?",
       "seconds": 25,
       "choices": [
-        {"text": "Les prémolaires", "correct": true},
-        {"text": "Les incisives", "correct": true},
-        {"text": "Les canines", "correct": true},
-        {"text": "Les molaires", "correct": true},
-        {"text": "Les défenses"},
-        {"text": "Les crochets"}
-      ]
+        {
+          "text": "Les prémolaires",
+          "correct": true
+        },
+        {
+          "text": "Les incisives",
+          "correct": true
+        },
+        {
+          "text": "Les canines",
+          "correct": true
+        },
+        {
+          "text": "Les molaires",
+          "correct": true
+        },
+        {
+          "text": "Les défenses"
+        },
+        {
+          "text": "Les crochets"
+        }
+      ],
+      "explication": "L'humain possède incisives, canines, prémolaires et molaires. Défenses et crochets existent chez d'autres animaux, pas chez nous."
     },
     {
       "id": "ch41",
       "text": "Quelle vitamine notre peau fabrique-t-elle grâce au soleil ?",
       "seconds": 15,
       "choices": [
-        {"text": "La vitamine B12"},
-        {"text": "La vitamine D", "correct": true},
-        {"text": "La vitamine A"},
-        {"text": "La vitamine C"}
-      ]
+        {
+          "text": "La vitamine B12"
+        },
+        {
+          "text": "La vitamine D",
+          "correct": true
+        },
+        {
+          "text": "La vitamine A"
+        },
+        {
+          "text": "La vitamine C"
+        }
+      ],
+      "explication": "Sous l'effet des UVB du soleil, la peau fabrique la vitamine D, qui aide à fixer le calcium dans les os."
     },
     {
       "id": "ch42",
       "text": "Quel os de la jambe est situé sous le genou, à l'avant du mollet ?",
       "seconds": 17,
       "choices": [
-        {"text": "Le fémur"},
-        {"text": "Le tibia", "correct": true},
-        {"text": "L'humérus"}
-      ]
+        {
+          "text": "Le fémur"
+        },
+        {
+          "text": "Le tibia",
+          "correct": true
+        },
+        {
+          "text": "L'humérus"
+        }
+      ],
+      "explication": "Le tibia est le gros os de l'avant de la jambe, sous le genou, avec le péroné à son côté. Le fémur est dans la cuisse."
     },
     {
       "id": "ch43",
       "text": "Quelle partie transparente de l'œil forme sa « vitre » à l'avant ?",
       "seconds": 15,
       "choices": [
-        {"text": "La cornée", "correct": true},
-        {"text": "Le cristallin"},
-        {"text": "La rétine"},
-        {"text": "Le nerf optique"}
-      ]
+        {
+          "text": "La cornée",
+          "correct": true
+        },
+        {
+          "text": "Le cristallin"
+        },
+        {
+          "text": "La rétine"
+        },
+        {
+          "text": "Le nerf optique"
+        }
+      ],
+      "explication": "La cornée est la fine membrane transparente située à l'avant de l'œil. Elle assure une grande part de la focalisation de la lumière."
     },
     {
       "id": "ch44",
       "text": "Quels os forment la cage thoracique qui protège le cœur et les poumons ?",
       "seconds": 20,
       "choices": [
-        {"text": "Les clavicules"},
-        {"text": "La colonne vertébrale"},
-        {"text": "Les côtes", "correct": true},
-        {"text": "Le bassin"}
-      ]
+        {
+          "text": "Les clavicules"
+        },
+        {
+          "text": "La colonne vertébrale"
+        },
+        {
+          "text": "Les côtes",
+          "correct": true
+        },
+        {
+          "text": "Le bassin"
+        }
+      ],
+      "explication": "Les côtes, reliées au sternum et aux vertèbres, forment une cage qui protège le cœur et les poumons."
     },
     {
       "id": "ch45",
       "text": "Quelle partie du cerveau gère surtout l'équilibre et la coordination ?",
       "seconds": 12,
       "choices": [
-        {"text": "Le cervelet", "correct": true},
-        {"text": "Le corps calleux"},
-        {"text": "L'hypophyse"}
-      ]
+        {
+          "text": "Le cervelet",
+          "correct": true
+        },
+        {
+          "text": "Le corps calleux"
+        },
+        {
+          "text": "L'hypophyse"
+        }
+      ],
+      "explication": "Le cervelet, à l'arrière du crâne, coordonne les mouvements et maintient l'équilibre."
     },
     {
       "id": "ch46",
       "text": "Lesquels de ces osselets se trouvent dans l'oreille ?",
       "seconds": 25,
       "choices": [
-        {"text": "La rotule"},
-        {"text": "Le coccyx"},
-        {"text": "L'étrier", "correct": true},
-        {"text": "Le sternum"},
-        {"text": "Le marteau", "correct": true},
-        {"text": "L'enclume", "correct": true}
-      ]
+        {
+          "text": "La rotule"
+        },
+        {
+          "text": "Le coccyx"
+        },
+        {
+          "text": "L'étrier",
+          "correct": true
+        },
+        {
+          "text": "Le sternum"
+        },
+        {
+          "text": "Le marteau",
+          "correct": true
+        },
+        {
+          "text": "L'enclume",
+          "correct": true
+        }
+      ],
+      "explication": "Marteau, enclume et étrier sont les trois osselets de l'oreille moyenne. Ils transmettent les vibrations du tympan à l'oreille interne."
     },
     {
       "id": "ch47",
       "text": "Quel est le rôle principal des globules blancs ?",
       "seconds": 15,
       "choices": [
-        {"text": "Digérer les aliments"},
-        {"text": "Transporter l'oxygène"},
-        {"text": "Fabriquer les os"},
-        {"text": "Défendre contre les infections", "correct": true}
-      ]
+        {
+          "text": "Digérer les aliments"
+        },
+        {
+          "text": "Transporter l'oxygène"
+        },
+        {
+          "text": "Fabriquer les os"
+        },
+        {
+          "text": "Défendre contre les infections",
+          "correct": true
+        }
+      ],
+      "explication": "Les globules blancs (leucocytes) font partie du système immunitaire. Ils détruisent les microbes et les cellules anormales."
     },
     {
       "id": "ch48",
       "text": "Quel organe pompe le sang dans tout le corps ?",
       "seconds": 17,
       "choices": [
-        {"text": "Les poumons"},
-        {"text": "Le foie"},
-        {"text": "Le cœur", "correct": true}
-      ]
+        {
+          "text": "Les poumons"
+        },
+        {
+          "text": "Le foie"
+        },
+        {
+          "text": "Le cœur",
+          "correct": true
+        }
+      ],
+      "explication": "Le cœur est un muscle creux qui se contracte environ 70 fois par minute au repos pour propulser le sang dans les vaisseaux."
     },
     {
       "id": "ch49",
       "text": "Combien de cavités (chambres) compte le cœur humain ?",
       "seconds": 15,
       "choices": [
-        {"text": "6"},
-        {"text": "2"},
-        {"text": "3"},
-        {"text": "4", "correct": true}
-      ]
+        {
+          "text": "6"
+        },
+        {
+          "text": "2"
+        },
+        {
+          "text": "3"
+        },
+        {
+          "text": "4",
+          "correct": true
+        }
+      ],
+      "explication": "Le cœur a quatre cavités : deux oreillettes en haut et deux ventricules en bas, répartis entre cœur droit et cœur gauche."
     },
     {
       "id": "ch50",
       "text": "Lesquels font partie du système nerveux ?",
       "seconds": 25,
       "choices": [
-        {"text": "Les tendons"},
-        {"text": "Le cerveau", "correct": true},
-        {"text": "La moelle épinière", "correct": true},
-        {"text": "Les artères"}
-      ]
+        {
+          "text": "Les tendons"
+        },
+        {
+          "text": "Le cerveau",
+          "correct": true
+        },
+        {
+          "text": "La moelle épinière",
+          "correct": true
+        },
+        {
+          "text": "Les artères"
+        }
+      ],
+      "explication": "Le cerveau et la moelle épinière forment le système nerveux central. Tendons et artères relèvent des systèmes musculaire et circulatoire."
     },
     {
       "id": "ch51",
       "text": "Combien de paires de côtes le thorax humain compte-t-il en général ?",
       "seconds": 15,
       "choices": [
-        {"text": "10"},
-        {"text": "14"},
-        {"text": "12", "correct": true},
-        {"text": "8"}
-      ]
+        {
+          "text": "10"
+        },
+        {
+          "text": "14"
+        },
+        {
+          "text": "12",
+          "correct": true
+        },
+        {
+          "text": "8"
+        }
+      ],
+      "explication": "Le thorax compte 12 paires de côtes, soit 24 côtes au total, rattachées aux 12 vertèbres thoraciques."
     },
     {
       "id": "ch53",
       "text": "Quel organe fabrique l'insuline ?",
       "seconds": 20,
       "choices": [
-        {"text": "L'estomac"},
-        {"text": "Les reins"},
-        {"text": "Le pancréas", "correct": true},
-        {"text": "La rate"},
-        {"text": "Le foie"},
-        {"text": "La vésicule biliaire"}
-      ]
+        {
+          "text": "L'estomac"
+        },
+        {
+          "text": "Les reins"
+        },
+        {
+          "text": "Le pancréas",
+          "correct": true
+        },
+        {
+          "text": "La rate"
+        },
+        {
+          "text": "Le foie"
+        },
+        {
+          "text": "La vésicule biliaire"
+        }
+      ],
+      "explication": "Les cellules bêta des îlots de Langerhans, dans le pancréas, fabriquent l'insuline. Elle fait baisser le taux de sucre dans le sang."
     },
     {
       "id": "ch54",
       "text": "Quels organes filtrent le sang et fabriquent l'urine ?",
       "seconds": 12,
       "choices": [
-        {"text": "Le pancréas"},
-        {"text": "Les reins", "correct": true},
-        {"text": "La rate"}
-      ]
+        {
+          "text": "Le pancréas"
+        },
+        {
+          "text": "Les reins",
+          "correct": true
+        },
+        {
+          "text": "La rate"
+        }
+      ],
+      "explication": "Les reins filtrent le sang, éliminent les déchets et l'excès d'eau sous forme d'urine, et règlent la composition du sang."
     },
     {
       "id": "ch55",
       "text": "Quels os relient le sternum aux épaules ?",
       "seconds": 20,
       "choices": [
-        {"text": "Les côtes"},
-        {"text": "Les omoplates"},
-        {"text": "Les clavicules", "correct": true},
-        {"text": "Les humérus"}
-      ]
+        {
+          "text": "Les côtes"
+        },
+        {
+          "text": "Les omoplates"
+        },
+        {
+          "text": "Les clavicules",
+          "correct": true
+        },
+        {
+          "text": "Les humérus"
+        }
+      ],
+      "explication": "Les clavicules relient le sternum aux omoplates, au niveau des épaules. Ce sont des os longs et fins, souvent cassés lors d'une chute."
     },
     {
       "id": "ch56",
       "text": "Quels tissus relient les muscles aux os ?",
       "seconds": 12,
       "choices": [
-        {"text": "Les ligaments"},
-        {"text": "Les cartilages"},
-        {"text": "Les tendons", "correct": true}
-      ]
+        {
+          "text": "Les ligaments"
+        },
+        {
+          "text": "Les cartilages"
+        },
+        {
+          "text": "Les tendons",
+          "correct": true
+        }
+      ],
+      "explication": "Les tendons attachent les muscles aux os. Les ligaments, eux, relient les os entre eux au niveau des articulations."
     },
     {
       "id": "ch57",
       "text": "Lesquels de ces éléments sont des minéraux utiles au corps ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le calcium", "correct": true},
-        {"text": "Le fer", "correct": true},
-        {"text": "La vitamine C"},
-        {"text": "Le magnésium", "correct": true},
-        {"text": "Le glucose"},
-        {"text": "Le gluten"}
-      ]
+        {
+          "text": "Le calcium",
+          "correct": true
+        },
+        {
+          "text": "Le fer",
+          "correct": true
+        },
+        {
+          "text": "La vitamine C"
+        },
+        {
+          "text": "Le magnésium",
+          "correct": true
+        },
+        {
+          "text": "Le glucose"
+        },
+        {
+          "text": "Le gluten"
+        }
+      ],
+      "explication": "Calcium, fer et magnésium sont des minéraux nécessaires à l'organisme. La vitamine C, le glucose et le gluten n'en sont pas."
     },
     {
       "id": "ch58",
       "text": "Quel métal contenu dans l'hémoglobine donne au sang sa couleur rouge ?",
       "seconds": 12,
       "choices": [
-        {"text": "Le cuivre"},
-        {"text": "L'or"},
-        {"text": "Le fer", "correct": true}
-      ]
+        {
+          "text": "Le cuivre"
+        },
+        {
+          "text": "L'or"
+        },
+        {
+          "text": "Le fer",
+          "correct": true
+        }
+      ],
+      "explication": "L'hémoglobine contient du fer, qui fixe l'oxygène et donne au sang sa couleur rouge. Une carence en fer provoque une anémie."
     },
     {
       "id": "ch59",
       "text": "Quel organe en forme de poche digère les aliments grâce à l'acide gastrique ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le pancréas"},
-        {"text": "La vessie"},
-        {"text": "Le foie"},
-        {"text": "L'estomac", "correct": true}
-      ]
+        {
+          "text": "Le pancréas"
+        },
+        {
+          "text": "La vessie"
+        },
+        {
+          "text": "Le foie"
+        },
+        {
+          "text": "L'estomac",
+          "correct": true
+        }
+      ],
+      "explication": "L'estomac, poche musculaire, brasse les aliments avec un suc gastrique très acide qui contient de l'acide chlorhydrique."
     },
     {
       "id": "ch60",
       "text": "Quelles cellules transmettent les messages dans le système nerveux ?",
       "seconds": 12,
       "choices": [
-        {"text": "Les globules rouges"},
-        {"text": "Les cellules osseuses"},
-        {"text": "Les neurones", "correct": true}
-      ]
+        {
+          "text": "Les globules rouges"
+        },
+        {
+          "text": "Les cellules osseuses"
+        },
+        {
+          "text": "Les neurones",
+          "correct": true
+        }
+      ],
+      "explication": "Les neurones transmettent l'information sous forme de signaux électriques et chimiques. Le cerveau en compte environ 86 milliards."
     },
     {
       "id": "ch61",
       "text": "Lesquels de ces os se trouvent dans la jambe, sous le genou ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le radius"},
-        {"text": "L'humérus"},
-        {"text": "Le tibia", "correct": true},
-        {"text": "Le péroné", "correct": true}
-      ]
+        {
+          "text": "Le radius"
+        },
+        {
+          "text": "L'humérus"
+        },
+        {
+          "text": "Le tibia",
+          "correct": true
+        },
+        {
+          "text": "Le péroné",
+          "correct": true
+        }
+      ],
+      "explication": "Sous le genou, la jambe comprend le tibia et le péroné. Le radius est dans l'avant-bras et l'humérus dans le bras."
     },
     {
       "id": "ch62",
       "text": "Quel est le plus petit os du corps humain ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le coccyx"},
-        {"text": "L'étrier", "correct": true},
-        {"text": "La rotule"},
-        {"text": "Le marteau"}
-      ]
+        {
+          "text": "Le coccyx"
+        },
+        {
+          "text": "L'étrier",
+          "correct": true
+        },
+        {
+          "text": "La rotule"
+        },
+        {
+          "text": "Le marteau"
+        }
+      ],
+      "explication": "L'étrier, dans l'oreille moyenne, mesure environ 3 mm : c'est le plus petit os du corps humain."
     },
     {
       "id": "ch63",
       "text": "Quel est le plus long os du corps humain ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le radius"},
-        {"text": "L'humérus"},
-        {"text": "Le tibia"},
-        {"text": "Le fémur", "correct": true}
-      ]
+        {
+          "text": "Le radius"
+        },
+        {
+          "text": "L'humérus"
+        },
+        {
+          "text": "Le tibia"
+        },
+        {
+          "text": "Le fémur",
+          "correct": true
+        }
+      ],
+      "explication": "Le fémur, os de la cuisse, mesure environ 45 cm chez l'adulte, soit près du quart de sa taille. C'est l'os le plus long et le plus solide."
     },
     {
       "id": "ch64",
       "text": "Quel organe absorbe l'essentiel des nutriments des aliments ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'intestin grêle", "correct": true},
-        {"text": "Le gros intestin"},
-        {"text": "L'estomac"},
-        {"text": "L'œsophage"}
-      ]
+        {
+          "text": "L'intestin grêle",
+          "correct": true
+        },
+        {
+          "text": "Le gros intestin"
+        },
+        {
+          "text": "L'estomac"
+        },
+        {
+          "text": "L'œsophage"
+        }
+      ],
+      "explication": "L'intestin grêle mesure environ 6 m, et ses villosités absorbent la majorité des nutriments vers le sang."
     },
     {
       "id": "ch65",
       "text": "Quel muscle sépare le thorax de l'abdomen et aide à respirer ?",
       "seconds": 12,
       "choices": [
-        {"text": "Le diaphragme", "correct": true},
-        {"text": "Le biceps"},
-        {"text": "Le deltoïde"}
-      ]
+        {
+          "text": "Le diaphragme",
+          "correct": true
+        },
+        {
+          "text": "Le biceps"
+        },
+        {
+          "text": "Le deltoïde"
+        }
+      ],
+      "explication": "Le diaphragme, muscle en forme de dôme sous les poumons, se contracte pour faire entrer l'air à l'inspiration."
     },
     {
       "id": "ch67",
       "text": "Quelle est la température normale du corps humain, environ ?",
       "seconds": 15,
       "choices": [
-        {"text": "37 °C", "correct": true},
-        {"text": "30 °C"},
-        {"text": "42 °C"},
-        {"text": "25 °C"}
-      ]
+        {
+          "text": "37 °C",
+          "correct": true
+        },
+        {
+          "text": "30 °C"
+        },
+        {
+          "text": "42 °C"
+        },
+        {
+          "text": "25 °C"
+        }
+      ],
+      "explication": "La température interne normale tourne autour de 37 °C, régulée par l'hypothalamus. Au-delà de 38 °C, on parle de fièvre."
     },
     {
       "id": "ch68",
       "text": "Lesquels de ces aliments sont riches en protéines ?",
       "seconds": 25,
       "choices": [
-        {"text": "Les lentilles", "correct": true},
-        {"text": "La confiture"},
-        {"text": "Les œufs", "correct": true},
-        {"text": "Le poisson", "correct": true},
-        {"text": "Le sucre"},
-        {"text": "L'huile"}
-      ]
+        {
+          "text": "Les lentilles",
+          "correct": true
+        },
+        {
+          "text": "La confiture"
+        },
+        {
+          "text": "Les œufs",
+          "correct": true
+        },
+        {
+          "text": "Le poisson",
+          "correct": true
+        },
+        {
+          "text": "Le sucre"
+        },
+        {
+          "text": "L'huile"
+        }
+      ],
+      "explication": "Œufs, poisson et lentilles sont riches en protéines. Sucre et confiture sont des glucides, l'huile est un lipide."
     },
     {
       "id": "ch69",
       "text": "Quel nutriment sert surtout à construire et réparer les muscles ?",
       "seconds": 12,
       "choices": [
-        {"text": "Les protéines", "correct": true},
-        {"text": "Les vitamines"},
-        {"text": "Les glucides"}
-      ]
+        {
+          "text": "Les protéines",
+          "correct": true
+        },
+        {
+          "text": "Les vitamines"
+        },
+        {
+          "text": "Les glucides"
+        }
+      ],
+      "explication": "Les protéines fournissent les acides aminés qui servent à construire et réparer les muscles et d'autres tissus."
     },
     {
       "id": "ch71",
       "text": "Lequel de ces os se trouve dans l'avant-bras ?",
       "seconds": 20,
       "choices": [
-        {"text": "La clavicule"},
-        {"text": "Le radius", "correct": true},
-        {"text": "Le sternum"},
-        {"text": "Le tibia"},
-        {"text": "L'humérus"},
-        {"text": "Le fémur"}
-      ]
+        {
+          "text": "La clavicule"
+        },
+        {
+          "text": "Le radius",
+          "correct": true
+        },
+        {
+          "text": "Le sternum"
+        },
+        {
+          "text": "Le tibia"
+        },
+        {
+          "text": "L'humérus"
+        },
+        {
+          "text": "Le fémur"
+        }
+      ],
+      "explication": "Le radius est l'un des deux os de l'avant-bras, avec le cubitus. La clavicule, le sternum, le tibia, l'humérus et le fémur sont ailleurs."
     },
     {
       "id": "ch72",
       "text": "Lesquels de ces éléments sont des composants du sang ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le plasma", "correct": true},
-        {"text": "La bile"},
-        {"text": "La salive"},
-        {"text": "Les globules blancs", "correct": true},
-        {"text": "Les plaquettes", "correct": true},
-        {"text": "Les globules rouges", "correct": true}
-      ]
+        {
+          "text": "Le plasma",
+          "correct": true
+        },
+        {
+          "text": "La bile"
+        },
+        {
+          "text": "La salive"
+        },
+        {
+          "text": "Les globules blancs",
+          "correct": true
+        },
+        {
+          "text": "Les plaquettes",
+          "correct": true
+        },
+        {
+          "text": "Les globules rouges",
+          "correct": true
+        }
+      ],
+      "explication": "Le sang est composé de plasma, de globules rouges, de globules blancs et de plaquettes. Bile et salive sont d'autres liquides."
     },
     {
       "id": "ch73",
       "text": "Quel est le plus grand organe du corps humain ?",
       "seconds": 15,
       "choices": [
-        {"text": "Les poumons"},
-        {"text": "L'intestin grêle"},
-        {"text": "La peau", "correct": true},
-        {"text": "Le foie"}
-      ]
+        {
+          "text": "Les poumons"
+        },
+        {
+          "text": "L'intestin grêle"
+        },
+        {
+          "text": "La peau",
+          "correct": true
+        },
+        {
+          "text": "Le foie"
+        }
+      ],
+      "explication": "La peau couvre environ 2 m² chez l'adulte et pèse 4 à 5 kg : c'est le plus grand organe du corps."
     },
     {
       "id": "ch74",
       "text": "Quels organes permettent de respirer et d'échanger l'oxygène avec le sang ?",
       "seconds": 20,
       "choices": [
-        {"text": "Les poumons", "correct": true},
-        {"text": "Les reins"},
-        {"text": "Les intestins"},
-        {"text": "Le foie"}
-      ]
+        {
+          "text": "Les poumons",
+          "correct": true
+        },
+        {
+          "text": "Les reins"
+        },
+        {
+          "text": "Les intestins"
+        },
+        {
+          "text": "Le foie"
+        }
+      ],
+      "explication": "Dans les alvéoles des poumons, l'oxygène passe de l'air au sang et le gaz carbonique fait le chemin inverse."
     },
     {
       "id": "ch75",
       "text": "Le cœur humain adulte a à peu près la taille d'un poing fermé.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le cœur mesure environ 12 cm de long pour 300 g : à peu près la taille du poing fermé de son propriétaire."
     },
     {
       "id": "ch76",
       "text": "Le foie est capable de se régénérer en partie.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le foie peut se reconstituer après l'ablation d'une partie : c'est ce qui rend possibles les greffes partielles."
     },
     {
       "id": "ch77",
       "text": "Un nouveau-né a plus d'os qu'un adulte.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Un nouveau-né a près de 300 os, dont beaucoup en cartilage, qui se soudent peu à peu pour donner 206 os chez l'adulte."
     },
     {
       "id": "ch78",
       "text": "L'insuline est fabriquée par le foie.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Faux : l'insuline est fabriquée par le pancréas. Le foie, lui, stocke le glucose sous forme de glycogène."
     },
     {
       "id": "ch79",
       "text": "La salive commence la digestion des aliments.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "La salive contient de l'amylase, une enzyme qui commence à digérer l'amidon dès la bouche."
     },
     {
       "id": "ch80",
       "text": "Le cœur est un muscle.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le cœur est constitué d'un muscle strié particulier, le myocarde, qui se contracte sans qu'on y pense."
     },
     {
       "id": "ch81",
       "text": "Quel organe fabrique la bile ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le foie", "correct": true},
-        {"text": "Le pancréas"},
-        {"text": "L'estomac"},
-        {"text": "La rate"}
-      ]
+        {
+          "text": "Le foie",
+          "correct": true
+        },
+        {
+          "text": "Le pancréas"
+        },
+        {
+          "text": "L'estomac"
+        },
+        {
+          "text": "La rate"
+        }
+      ],
+      "explication": "Le foie fabrique la bile, stockée dans la vésicule biliaire. Elle aide à digérer les graisses."
     },
     {
       "id": "ch82",
       "text": "Quel est le plus grand muscle du corps humain ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le biceps"},
-        {"text": "Le quadriceps"},
-        {"text": "Le deltoïde"},
-        {"text": "Le grand fessier", "correct": true}
-      ]
+        {
+          "text": "Le biceps"
+        },
+        {
+          "text": "Le quadriceps"
+        },
+        {
+          "text": "Le deltoïde"
+        },
+        {
+          "text": "Le grand fessier",
+          "correct": true
+        }
+      ],
+      "explication": "Le grand fessier est le muscle le plus volumineux du corps. Il étend la hanche, notamment pour se redresser ou monter un escalier."
     },
     {
       "id": "ch83",
       "text": "Comment s'appelle l'os de la mâchoire inférieure ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le maxillaire"},
-        {"text": "L'os frontal"},
-        {"text": "La mandibule", "correct": true},
-        {"text": "L'occipital"}
-      ]
+        {
+          "text": "Le maxillaire"
+        },
+        {
+          "text": "L'os frontal"
+        },
+        {
+          "text": "La mandibule",
+          "correct": true
+        },
+        {
+          "text": "L'occipital"
+        }
+      ],
+      "explication": "La mandibule est le seul os mobile du crâne. Elle porte les dents du bas et s'articule près des tempes."
     },
     {
       "id": "ch84",
       "text": "Quelle vitamine prévient le scorbut ?",
       "seconds": 15,
       "choices": [
-        {"text": "La vitamine A"},
-        {"text": "La vitamine C", "correct": true},
-        {"text": "La vitamine D"},
-        {"text": "La vitamine K"}
-      ]
+        {
+          "text": "La vitamine A"
+        },
+        {
+          "text": "La vitamine C",
+          "correct": true
+        },
+        {
+          "text": "La vitamine D"
+        },
+        {
+          "text": "La vitamine K"
+        }
+      ],
+      "explication": "Le scorbut est dû à un manque de vitamine C, présente dans les agrumes ou les poivrons. Il touchait les marins privés de fruits frais."
     },
     {
       "id": "ch85",
       "text": "Comment s'appelle la couche la plus externe de la peau ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'épiderme", "correct": true},
-        {"text": "Le derme"},
-        {"text": "L'hypoderme"},
-        {"text": "Le cuir chevelu"}
-      ]
+        {
+          "text": "L'épiderme",
+          "correct": true
+        },
+        {
+          "text": "Le derme"
+        },
+        {
+          "text": "L'hypoderme"
+        },
+        {
+          "text": "Le cuir chevelu"
+        }
+      ],
+      "explication": "L'épiderme est la couche superficielle de la peau, sans vaisseaux sanguins, qui se renouvelle environ tous les mois."
     },
     {
       "id": "ch86",
       "text": "Quelle couche de la peau contient les vaisseaux sanguins et les glandes sudoripares ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'épiderme"},
-        {"text": "L'hypoderme"},
-        {"text": "La kératine"},
-        {"text": "Le derme", "correct": true}
-      ]
+        {
+          "text": "L'épiderme"
+        },
+        {
+          "text": "L'hypoderme"
+        },
+        {
+          "text": "La kératine"
+        },
+        {
+          "text": "Le derme",
+          "correct": true
+        }
+      ],
+      "explication": "Le derme, sous l'épiderme, contient les vaisseaux sanguins, les nerfs, les glandes sudoripares et les racines des poils."
     },
     {
       "id": "ch87",
       "text": "Quelle glande sécrète la mélatonine, hormone du sommeil ?",
       "seconds": 15,
       "choices": [
-        {"text": "La thyroïde"},
-        {"text": "L'hypophyse"},
-        {"text": "L'épiphyse", "correct": true},
-        {"text": "Les surrénales"}
-      ]
+        {
+          "text": "La thyroïde"
+        },
+        {
+          "text": "L'hypophyse"
+        },
+        {
+          "text": "L'épiphyse",
+          "correct": true
+        },
+        {
+          "text": "Les surrénales"
+        }
+      ],
+      "explication": "L'épiphyse (glande pinéale) sécrète la mélatonine, surtout la nuit, ce qui règle le rythme veille-sommeil."
     },
     {
       "id": "ch88",
       "text": "Quelle maladie est liée à un défaut d'insuline ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'asthme"},
-        {"text": "Le diabète", "correct": true},
-        {"text": "L'anémie"},
-        {"text": "L'arthrose"}
-      ]
+        {
+          "text": "L'asthme"
+        },
+        {
+          "text": "Le diabète",
+          "correct": true
+        },
+        {
+          "text": "L'anémie"
+        },
+        {
+          "text": "L'arthrose"
+        }
+      ],
+      "explication": "Dans le diabète, le pancréas fabrique trop peu d'insuline ou le corps y répond mal. Le sucre reste alors dans le sang."
     },
     {
       "id": "ch89",
       "text": "Quelle hormone des surrénales prépare le corps à l'effort ou au danger ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'adrénaline", "correct": true},
-        {"text": "La mélatonine"},
-        {"text": "L'insuline"},
-        {"text": "La thyroxine"}
-      ]
+        {
+          "text": "L'adrénaline",
+          "correct": true
+        },
+        {
+          "text": "La mélatonine"
+        },
+        {
+          "text": "L'insuline"
+        },
+        {
+          "text": "La thyroxine"
+        }
+      ],
+      "explication": "Les glandes surrénales libèrent l'adrénaline, qui accélère le cœur et prépare le corps à fuir ou à combattre."
     },
     {
       "id": "ch90",
       "text": "Quel os forme l'avant-bras avec le radius ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'humérus"},
-        {"text": "Le péroné"},
-        {"text": "La clavicule"},
-        {"text": "Le cubitus", "correct": true}
-      ]
+        {
+          "text": "L'humérus"
+        },
+        {
+          "text": "Le péroné"
+        },
+        {
+          "text": "La clavicule"
+        },
+        {
+          "text": "Le cubitus",
+          "correct": true
+        }
+      ],
+      "explication": "L'avant-bras est formé du radius et du cubitus, qui permettent notamment de tourner la main."
     },
     {
       "id": "ch91",
       "text": "Comment s'appelle le tendon situé à l'arrière de la cheville ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le tendon rotulien"},
-        {"text": "Le ligament croisé"},
-        {"text": "Le tendon d'Achille", "correct": true},
-        {"text": "Le tendon d'Hector"}
-      ]
+        {
+          "text": "Le tendon rotulien"
+        },
+        {
+          "text": "Le ligament croisé"
+        },
+        {
+          "text": "Le tendon d'Achille",
+          "correct": true
+        },
+        {
+          "text": "Le tendon d'Hector"
+        }
+      ],
+      "explication": "Le tendon d'Achille relie le mollet au talon. C'est le plus épais et le plus puissant tendon du corps."
     },
     {
       "id": "ch92",
       "text": "Environ combien de mois dure une grossesse humaine ?",
       "seconds": 15,
       "choices": [
-        {"text": "6 mois"},
-        {"text": "9 mois", "correct": true},
-        {"text": "7 mois"},
-        {"text": "12 mois"}
-      ]
+        {
+          "text": "6 mois"
+        },
+        {
+          "text": "9 mois",
+          "correct": true
+        },
+        {
+          "text": "7 mois"
+        },
+        {
+          "text": "12 mois"
+        }
+      ],
+      "explication": "Une grossesse dure environ 9 mois, soit 40 semaines depuis le début des dernières règles."
     },
     {
       "id": "ch93",
       "text": "Quelle est la fréquence cardiaque normale d'un adulte au repos ?",
       "seconds": 15,
       "choices": [
-        {"text": "60 à 100 battements/min", "correct": true},
-        {"text": "20 à 40 battements/min"},
-        {"text": "120 à 160 battements/min"},
-        {"text": "150 à 200 battements/min"}
-      ]
+        {
+          "text": "60 à 100 battements/min",
+          "correct": true
+        },
+        {
+          "text": "20 à 40 battements/min"
+        },
+        {
+          "text": "120 à 160 battements/min"
+        },
+        {
+          "text": "150 à 200 battements/min"
+        }
+      ],
+      "explication": "Au repos, un adulte a entre 60 et 100 battements par minute. Un cœur très entraîné peut descendre plus bas."
     },
     {
       "id": "ch94",
       "text": "Quel groupe sanguin est appelé « donneur universel » ?",
       "seconds": 15,
       "choices": [
-        {"text": "AB positif"},
-        {"text": "A positif"},
-        {"text": "B négatif"},
-        {"text": "O négatif", "correct": true}
-      ]
+        {
+          "text": "AB positif"
+        },
+        {
+          "text": "A positif"
+        },
+        {
+          "text": "B négatif"
+        },
+        {
+          "text": "O négatif",
+          "correct": true
+        }
+      ],
+      "explication": "Le groupe O négatif ne porte ni antigène A ou B ni Rhésus sur ses globules rouges : il est donc compatible en urgence avec tous."
     },
     {
       "id": "ch95",
       "text": "Quelle est la partie la plus dure de la dent ?",
       "seconds": 15,
       "choices": [
-        {"text": "La dentine"},
-        {"text": "La pulpe"},
-        {"text": "L'émail", "correct": true},
-        {"text": "Le cément"}
-      ]
+        {
+          "text": "La dentine"
+        },
+        {
+          "text": "La pulpe"
+        },
+        {
+          "text": "L'émail",
+          "correct": true
+        },
+        {
+          "text": "Le cément"
+        }
+      ],
+      "explication": "L'émail, qui recouvre la couronne de la dent, est la substance la plus dure du corps humain, plus encore que l'os."
     },
     {
       "id": "ch96",
       "text": "Quelle est la durée de vie d'un globule rouge, environ ?",
       "seconds": 15,
       "choices": [
-        {"text": "24 heures"},
-        {"text": "120 jours", "correct": true},
-        {"text": "7 jours"},
-        {"text": "10 ans"}
-      ]
+        {
+          "text": "24 heures"
+        },
+        {
+          "text": "120 jours",
+          "correct": true
+        },
+        {
+          "text": "7 jours"
+        },
+        {
+          "text": "10 ans"
+        }
+      ],
+      "explication": "Un globule rouge vit environ 120 jours avant d'être détruit, surtout dans la rate. La moelle osseuse en fabrique en continu."
     },
     {
       "id": "ch97",
       "text": "Lesquels sont des os du crâne ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le pariétal", "correct": true},
-        {"text": "L'occipital", "correct": true},
-        {"text": "Le tibia"},
-        {"text": "Le fémur"},
-        {"text": "Le frontal", "correct": true},
-        {"text": "Le radius"}
-      ]
+        {
+          "text": "Le pariétal",
+          "correct": true
+        },
+        {
+          "text": "L'occipital",
+          "correct": true
+        },
+        {
+          "text": "Le tibia"
+        },
+        {
+          "text": "Le fémur"
+        },
+        {
+          "text": "Le frontal",
+          "correct": true
+        },
+        {
+          "text": "Le radius"
+        }
+      ],
+      "explication": "Pariétal, frontal et occipital sont des os du crâne. Tibia, fémur et radius sont des os des membres."
     },
     {
       "id": "ch98",
       "text": "Lesquels font partie de l'appareil digestif ?",
       "seconds": 25,
       "choices": [
-        {"text": "L'estomac", "correct": true},
-        {"text": "Les poumons"},
-        {"text": "L'œsophage", "correct": true},
-        {"text": "L'intestin grêle", "correct": true},
-        {"text": "Le cœur"},
-        {"text": "Les reins"}
-      ]
+        {
+          "text": "L'estomac",
+          "correct": true
+        },
+        {
+          "text": "Les poumons"
+        },
+        {
+          "text": "L'œsophage",
+          "correct": true
+        },
+        {
+          "text": "L'intestin grêle",
+          "correct": true
+        },
+        {
+          "text": "Le cœur"
+        },
+        {
+          "text": "Les reins"
+        }
+      ],
+      "explication": "Œsophage, estomac et intestin grêle sont des organes digestifs. Poumons, cœur et reins relèvent d'autres appareils."
     },
     {
       "id": "ch99",
       "text": "Lesquels font partie de l'appareil respiratoire ?",
       "seconds": 25,
       "choices": [
-        {"text": "Les poumons", "correct": true},
-        {"text": "L'œsophage"},
-        {"text": "Le pancréas"},
-        {"text": "L'aorte"},
-        {"text": "La trachée", "correct": true},
-        {"text": "Les bronches", "correct": true}
-      ]
+        {
+          "text": "Les poumons",
+          "correct": true
+        },
+        {
+          "text": "L'œsophage"
+        },
+        {
+          "text": "Le pancréas"
+        },
+        {
+          "text": "L'aorte"
+        },
+        {
+          "text": "La trachée",
+          "correct": true
+        },
+        {
+          "text": "Les bronches",
+          "correct": true
+        }
+      ],
+      "explication": "L'air passe par la trachée, les bronches puis les poumons. L'œsophage, le pancréas et l'aorte ne sont pas respiratoires."
     },
     {
       "id": "ch100",
       "text": "Lesquelles sont des glandes ?",
       "seconds": 25,
       "choices": [
-        {"text": "La thyroïde", "correct": true},
-        {"text": "L'aorte"},
-        {"text": "La rotule"},
-        {"text": "L'hypophyse", "correct": true},
-        {"text": "La cornée"},
-        {"text": "Le pancréas", "correct": true}
-      ]
+        {
+          "text": "La thyroïde",
+          "correct": true
+        },
+        {
+          "text": "L'aorte"
+        },
+        {
+          "text": "La rotule"
+        },
+        {
+          "text": "L'hypophyse",
+          "correct": true
+        },
+        {
+          "text": "La cornée"
+        },
+        {
+          "text": "Le pancréas",
+          "correct": true
+        }
+      ],
+      "explication": "Thyroïde, hypophyse et pancréas sécrètent des hormones. L'aorte, la rotule et la cornée n'en produisent pas."
     },
     {
       "id": "ch101",
       "text": "Lesquels sont des sens ?",
       "seconds": 25,
       "choices": [
-        {"text": "La circulation"},
-        {"text": "La digestion"},
-        {"text": "La respiration"},
-        {"text": "L'ouïe", "correct": true},
-        {"text": "L'odorat", "correct": true},
-        {"text": "Le toucher", "correct": true}
-      ]
+        {
+          "text": "La circulation"
+        },
+        {
+          "text": "La digestion"
+        },
+        {
+          "text": "La respiration"
+        },
+        {
+          "text": "L'ouïe",
+          "correct": true
+        },
+        {
+          "text": "L'odorat",
+          "correct": true
+        },
+        {
+          "text": "Le toucher",
+          "correct": true
+        }
+      ],
+      "explication": "L'ouïe, l'odorat et le toucher sont des sens, comme la vue et le goût. Circulation, digestion et respiration sont des fonctions vitales."
     },
     {
       "id": "ch102",
       "text": "Lesquelles sont des vitamines ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le fer"},
-        {"text": "Le calcium"},
-        {"text": "La vitamine B12", "correct": true},
-        {"text": "Le magnésium"},
-        {"text": "La vitamine K", "correct": true},
-        {"text": "La vitamine A", "correct": true}
-      ]
+        {
+          "text": "Le fer"
+        },
+        {
+          "text": "Le calcium"
+        },
+        {
+          "text": "La vitamine B12",
+          "correct": true
+        },
+        {
+          "text": "Le magnésium"
+        },
+        {
+          "text": "La vitamine K",
+          "correct": true
+        },
+        {
+          "text": "La vitamine A",
+          "correct": true
+        }
+      ],
+      "explication": "Les vitamines A, K et B12 sont des vitamines. Fer, calcium et magnésium sont des minéraux."
     },
     {
       "id": "ch103",
       "text": "Lesquels sont des os du membre supérieur ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le cubitus", "correct": true},
-        {"text": "Le péroné"},
-        {"text": "Le fémur"},
-        {"text": "Le tibia"},
-        {"text": "Le radius", "correct": true},
-        {"text": "L'humérus", "correct": true}
-      ]
+        {
+          "text": "Le cubitus",
+          "correct": true
+        },
+        {
+          "text": "Le péroné"
+        },
+        {
+          "text": "Le fémur"
+        },
+        {
+          "text": "Le tibia"
+        },
+        {
+          "text": "Le radius",
+          "correct": true
+        },
+        {
+          "text": "L'humérus",
+          "correct": true
+        }
+      ],
+      "explication": "Humérus, radius et cubitus forment le bras et l'avant-bras. Fémur, tibia et péroné font partie du membre inférieur."
     },
     {
       "id": "ch104",
       "text": "Lesquelles sont des couches de la peau ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le derme", "correct": true},
-        {"text": "L'épiderme", "correct": true},
-        {"text": "L'hypoderme", "correct": true},
-        {"text": "Le plasma"},
-        {"text": "Le cortex"},
-        {"text": "L'iris"}
-      ]
+        {
+          "text": "Le derme",
+          "correct": true
+        },
+        {
+          "text": "L'épiderme",
+          "correct": true
+        },
+        {
+          "text": "L'hypoderme",
+          "correct": true
+        },
+        {
+          "text": "Le plasma"
+        },
+        {
+          "text": "Le cortex"
+        },
+        {
+          "text": "L'iris"
+        }
+      ],
+      "explication": "La peau comprend trois couches : épiderme, derme et hypoderme. Plasma, cortex et iris appartiennent à d'autres tissus ou organes."
     },
     {
       "id": "ch105",
       "text": "Lesquels sont des vaisseaux sanguins ?",
       "seconds": 25,
       "choices": [
-        {"text": "Les veines", "correct": true},
-        {"text": "Les artères", "correct": true},
-        {"text": "Les ligaments"},
-        {"text": "Les nerfs"},
-        {"text": "Les tendons"},
-        {"text": "Les capillaires", "correct": true}
-      ]
+        {
+          "text": "Les veines",
+          "correct": true
+        },
+        {
+          "text": "Les artères",
+          "correct": true
+        },
+        {
+          "text": "Les ligaments"
+        },
+        {
+          "text": "Les nerfs"
+        },
+        {
+          "text": "Les tendons"
+        },
+        {
+          "text": "Les capillaires",
+          "correct": true
+        }
+      ],
+      "explication": "Artères, veines et capillaires conduisent le sang. Ligaments, nerfs et tendons ne transportent pas de sang."
+    },
+    {
+      "id": "ch106",
+      "text": "Quel oligo-élément est indispensable au bon fonctionnement de la thyroïde ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "L'iode",
+          "correct": true
+        },
+        {
+          "text": "Le zinc"
+        },
+        {
+          "text": "Le fer"
+        },
+        {
+          "text": "Le cuivre"
+        }
+      ],
+      "explication": "La thyroïde utilise l'iode pour fabriquer ses hormones. Son manque peut provoquer un goitre, d'où le sel iodé."
+    },
+    {
+      "id": "ch107",
+      "text": "L'appendice est rattaché à quelle partie du tube digestif ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "À l'estomac"
+        },
+        {
+          "text": "Au pancréas"
+        },
+        {
+          "text": "À l'œsophage"
+        },
+        {
+          "text": "Au gros intestin",
+          "correct": true
+        }
+      ],
+      "explication": "L'appendice est un petit cul-de-sac accroché au caecum, début du gros intestin, côté droit du ventre. Son inflammation est l'appendicite."
+    },
+    {
+      "id": "ch108",
+      "text": "Comment s'appelle l'enveloppe qui entoure le cœur ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le péricarde",
+          "correct": true
+        },
+        {
+          "text": "La plèvre"
+        },
+        {
+          "text": "Le périoste"
+        },
+        {
+          "text": "Le péritoine"
+        }
+      ],
+      "explication": "Le péricarde est une double enveloppe fibreuse qui entoure le cœur et lui permet de battre sans frottement."
+    },
+    {
+      "id": "ch109",
+      "text": "Comment s'appellent les petites poches d'air des poumons où se font les échanges gazeux ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Les villosités"
+        },
+        {
+          "text": "Les alvéoles",
+          "correct": true
+        },
+        {
+          "text": "Les trachées"
+        },
+        {
+          "text": "Les bronches"
+        }
+      ],
+      "explication": "Les poumons contiennent des centaines de millions d'alvéoles, entourées de capillaires. Elles échangent oxygène et gaz carbonique."
+    },
+    {
+      "id": "ch110",
+      "text": "Comment appelle-t-on les cellules reproductrices, ovules et spermatozoïdes ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Les neurones"
+        },
+        {
+          "text": "Les leucocytes"
+        },
+        {
+          "text": "Les gamètes",
+          "correct": true
+        },
+        {
+          "text": "Les hormones"
+        }
+      ],
+      "explication": "Les gamètes ne contiennent que 23 chromosomes. Leur union lors de la fécondation reconstitue une cellule à 46 chromosomes."
+    },
+    {
+      "id": "ch111",
+      "text": "Quelle enzyme de la salive commence à digérer l'amidon ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La pepsine"
+        },
+        {
+          "text": "L'amylase",
+          "correct": true
+        },
+        {
+          "text": "La lipase"
+        },
+        {
+          "text": "La bile"
+        }
+      ],
+      "explication": "L'amylase salivaire coupe l'amidon, comme celui du pain, en sucres plus simples. C'est pourquoi le pain mâché longtemps paraît sucré."
+    },
+    {
+      "id": "ch112",
+      "text": "Quel est le plus long nerf du corps humain ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le nerf optique"
+        },
+        {
+          "text": "Le nerf radial"
+        },
+        {
+          "text": "Le nerf cubital"
+        },
+        {
+          "text": "Le nerf sciatique",
+          "correct": true
+        },
+        {
+          "text": "Le nerf facial"
+        },
+        {
+          "text": "Le nerf vague"
+        }
+      ],
+      "explication": "Le nerf sciatique descend de la région lombaire jusqu'au pied. Il est aussi le plus épais du corps, de la taille d'un doigt."
+    },
+    {
+      "id": "ch113",
+      "text": "Quelle articulation relie le fémur au bassin ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La cheville"
+        },
+        {
+          "text": "Le genou"
+        },
+        {
+          "text": "L'épaule"
+        },
+        {
+          "text": "La hanche",
+          "correct": true
+        }
+      ],
+      "explication": "La tête du fémur s'emboîte dans une cavité du bassin, l'acétabulum : c'est l'articulation de la hanche."
+    },
+    {
+      "id": "ch114",
+      "text": "Où l'urine est-elle stockée avant d'être évacuée ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Dans l'urètre"
+        },
+        {
+          "text": "Dans les uretères"
+        },
+        {
+          "text": "Dans les reins"
+        },
+        {
+          "text": "Dans la vessie",
+          "correct": true
+        }
+      ],
+      "explication": "La vessie, poche musculaire extensible, stocke l'urine envoyée par les reins par les uretères. L'urètre l'évacue."
+    },
+    {
+      "id": "ch115",
+      "text": "Lesquels sont présents dans l'air que nous expirons ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "L'azote",
+          "correct": true
+        },
+        {
+          "text": "L'oxygène",
+          "correct": true
+        },
+        {
+          "text": "Le gaz carbonique",
+          "correct": true
+        },
+        {
+          "text": "L'hélium"
+        }
+      ],
+      "explication": "L'air expiré contient surtout de l'azote, environ 16 % d'oxygène non utilisé et 4 % de gaz carbonique. L'hélium n'y figure pas."
+    },
+    {
+      "id": "ch116",
+      "text": "Quelle est la plus grande cellule du corps humain ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le spermatozoïde"
+        },
+        {
+          "text": "Le neurone"
+        },
+        {
+          "text": "L'ovule",
+          "correct": true
+        },
+        {
+          "text": "Le globule rouge"
+        }
+      ],
+      "explication": "L'ovule mesure environ 0,1 mm : il est visible à l'œil nu. Le spermatozoïde est la plus petite cellule, mais la plus allongée."
+    },
+    {
+      "id": "ch117",
+      "text": "Les cheveux poussent d'environ 1 cm par mois.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Un cheveu pousse en moyenne de 1 à 1,3 cm par mois. Il en tombe normalement 50 à 100 par jour."
+    },
+    {
+      "id": "ch118",
+      "text": "Quel organe stocke la bile fabriquée par le foie ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La vésicule biliaire",
+          "correct": true
+        },
+        {
+          "text": "La rate"
+        },
+        {
+          "text": "La vessie"
+        },
+        {
+          "text": "Le pancréas"
+        }
+      ],
+      "explication": "La vésicule biliaire, petite poche sous le foie, concentre la bile et la libère dans l'intestin pour digérer les graisses."
+    },
+    {
+      "id": "ch119",
+      "text": "Quel liquide amortit les chocs autour du cerveau et de la moelle épinière ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La lymphe"
+        },
+        {
+          "text": "Le plasma"
+        },
+        {
+          "text": "Le liquide cérébro-spinal",
+          "correct": true
+        },
+        {
+          "text": "La bile"
+        }
+      ],
+      "explication": "Le liquide cérébro-spinal baigne le cerveau et la moelle épinière. Il les protège des chocs et transporte certains nutriments."
+    },
+    {
+      "id": "ch120",
+      "text": "Quel poumon est le plus petit ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Le droit"
+        },
+        {
+          "text": "Le gauche",
+          "correct": true
+        }
+      ],
+      "explication": "Le poumon gauche compte deux lobes contre trois à droite : il fait de la place au cœur, penché vers la gauche."
+    },
+    {
+      "id": "ch121",
+      "text": "Quelle maladie fragilise les os et augmente le risque de fracture ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "L'asthme"
+        },
+        {
+          "text": "L'arthrose"
+        },
+        {
+          "text": "L'ostéoporose",
+          "correct": true
+        },
+        {
+          "text": "L'anémie"
+        }
+      ],
+      "explication": "L'ostéoporose diminue la densité osseuse, rendant les os fragiles. Elle touche surtout les femmes après la ménopause."
+    },
+    {
+      "id": "ch122",
+      "text": "Quel organe produit les spermatozoïdes ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Les ovaires"
+        },
+        {
+          "text": "Les reins"
+        },
+        {
+          "text": "Les testicules",
+          "correct": true
+        },
+        {
+          "text": "La prostate"
+        }
+      ],
+      "explication": "Les spermatozoïdes sont fabriqués dans les testicules, qui produisent aussi la testostérone. La prostate fournit un liquide du sperme."
+    },
+    {
+      "id": "ch123",
+      "text": "Quel acide très puissant se trouve dans le suc gastrique ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "L'acide acétique"
+        },
+        {
+          "text": "L'acide citrique"
+        },
+        {
+          "text": "L'acide lactique"
+        },
+        {
+          "text": "L'acide chlorhydrique",
+          "correct": true
+        }
+      ],
+      "explication": "L'acide chlorhydrique de l'estomac a un pH proche de 2. Il tue de nombreux microbes et active la pepsine."
+    },
+    {
+      "id": "ch124",
+      "text": "Lesquels sont des organes du système immunitaire ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Les ganglions",
+          "correct": true
+        },
+        {
+          "text": "La vessie"
+        },
+        {
+          "text": "L'estomac"
+        },
+        {
+          "text": "La rate",
+          "correct": true
+        },
+        {
+          "text": "La rotule"
+        },
+        {
+          "text": "Le thymus",
+          "correct": true
+        }
+      ],
+      "explication": "Rate, thymus et ganglions lymphatiques produisent ou abritent des cellules immunitaires. Vessie, estomac et rotule ne servent pas à défendre le corps."
+    },
+    {
+      "id": "ch125",
+      "text": "Quel organe filtre le sang et détruit les vieux globules rouges ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La vessie"
+        },
+        {
+          "text": "Le thymus"
+        },
+        {
+          "text": "La thyroïde"
+        },
+        {
+          "text": "La rate",
+          "correct": true
+        }
+      ],
+      "explication": "La rate, à gauche sous le diaphragme, élimine les globules rouges usés et participe à la défense immunitaire."
+    },
+    {
+      "id": "ch126",
+      "text": "Une carence en fer peut provoquer quelle maladie ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "L'anémie",
+          "correct": true
+        },
+        {
+          "text": "Le diabète"
+        },
+        {
+          "text": "Le scorbut"
+        },
+        {
+          "text": "L'asthme"
+        }
+      ],
+      "explication": "Sans assez de fer, le corps fabrique moins d'hémoglobine, d'où fatigue et pâleur : c'est l'anémie ferriprive."
+    },
+    {
+      "id": "ch127",
+      "text": "Quelle hormone, produite par les surrénales, est surnommée « hormone du stress » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La mélatonine"
+        },
+        {
+          "text": "L'insuline"
+        },
+        {
+          "text": "La thyroxine"
+        },
+        {
+          "text": "Le cortisol",
+          "correct": true
+        }
+      ],
+      "explication": "Le cortisol est libéré en cas de stress et mobilise l'énergie. Il suit un cycle quotidien, avec un pic le matin."
+    },
+    {
+      "id": "ch128",
+      "text": "Quel volume d'urine un adulte produit-il par jour, environ ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "1,5 litre",
+          "correct": true
+        },
+        {
+          "text": "0,2 litre"
+        },
+        {
+          "text": "5 litres"
+        },
+        {
+          "text": "10 litres"
+        }
+      ],
+      "explication": "Les reins fabriquent environ 1 à 2 litres d'urine par jour, à partir de 180 litres de liquide filtré."
+    },
+    {
+      "id": "ch129",
+      "text": "Comment s'appelle la membrane qui enveloppe les poumons ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La plèvre",
+          "correct": true
+        },
+        {
+          "text": "Le péricarde"
+        },
+        {
+          "text": "La méninge"
+        },
+        {
+          "text": "Le péritoine"
+        }
+      ],
+      "explication": "La plèvre est une double membrane autour de chaque poumon. Elle facilite le glissement lors de la respiration."
+    },
+    {
+      "id": "ch130",
+      "text": "Au-dessus de quels organes se trouvent les glandes surrénales ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Les testicules"
+        },
+        {
+          "text": "Les reins",
+          "correct": true
+        },
+        {
+          "text": "Les poumons"
+        },
+        {
+          "text": "Les ovaires"
+        }
+      ],
+      "explication": "Chaque glande surrénale coiffe un rein, d'où son nom. Elle sécrète l'adrénaline et le cortisol."
+    },
+    {
+      "id": "ch131",
+      "text": "Lesquelles sont des parties du cœur ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le ventricule",
+          "correct": true
+        },
+        {
+          "text": "La pupille"
+        },
+        {
+          "text": "L'alvéole"
+        },
+        {
+          "text": "L'oreillette",
+          "correct": true
+        },
+        {
+          "text": "La bronche"
+        },
+        {
+          "text": "La valve mitrale",
+          "correct": true
+        }
+      ],
+      "explication": "Le cœur comprend oreillettes, ventricules et valves comme la mitrale. Alvéoles et bronches sont dans les poumons, la pupille dans l'œil."
+    },
+    {
+      "id": "ch132",
+      "text": "Dans quelle partie des os se fabriquent les globules rouges ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le périoste"
+        },
+        {
+          "text": "La moelle osseuse",
+          "correct": true
+        },
+        {
+          "text": "Le cartilage"
+        },
+        {
+          "text": "Le tendon"
+        }
+      ],
+      "explication": "La moelle osseuse rouge, dans les os plats et les extrémités des os longs, fabrique les cellules du sang."
+    },
+    {
+      "id": "ch133",
+      "text": "Lesquels sont des os plats ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le fémur"
+        },
+        {
+          "text": "L'humérus"
+        },
+        {
+          "text": "L'os iliaque",
+          "correct": true
+        },
+        {
+          "text": "Le sternum",
+          "correct": true
+        },
+        {
+          "text": "Le radius"
+        },
+        {
+          "text": "L'omoplate",
+          "correct": true
+        }
+      ],
+      "explication": "Omoplate, sternum et os iliaque sont des os plats, qui protègent ou servent d'attache aux muscles. Fémur, humérus et radius sont des os longs."
+    },
+    {
+      "id": "ch134",
+      "text": "On perd la majeure partie de sa chaleur par la tête.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Faux : la tête ne représente qu'environ 10 % de la surface du corps et de ses pertes de chaleur. Le froid se ressent partout."
+    },
+    {
+      "id": "ch135",
+      "text": "Quelle fine membrane vibre sous l'effet des sons dans l'oreille ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le cristallin"
+        },
+        {
+          "text": "La cornée"
+        },
+        {
+          "text": "La rétine"
+        },
+        {
+          "text": "Le tympan",
+          "correct": true
+        }
+      ],
+      "explication": "Le tympan sépare l'oreille externe de l'oreille moyenne. Il vibre avec les sons et transmet le mouvement aux osselets."
+    },
+    {
+      "id": "ch136",
+      "text": "Lesquels sont de bonnes sources de calcium ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le riz blanc"
+        },
+        {
+          "text": "La pomme"
+        },
+        {
+          "text": "Le fromage",
+          "correct": true
+        },
+        {
+          "text": "Le lait",
+          "correct": true
+        }
+      ],
+      "explication": "Lait et fromage sont les principales sources de calcium alimentaire. Le riz blanc et la pomme en contiennent très peu."
+    },
+    {
+      "id": "ch137",
+      "text": "Lesquelles sont des saveurs de base ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le sucré",
+          "correct": true
+        },
+        {
+          "text": "Le piquant"
+        },
+        {
+          "text": "Le croquant"
+        },
+        {
+          "text": "L'umami",
+          "correct": true
+        }
+      ],
+      "explication": "Les cinq saveurs de base sont le sucré, le salé, l'acide, l'amer et l'umami. Le piquant est une sensation de douleur, le croquant une texture."
+    },
+    {
+      "id": "ch138",
+      "text": "Lesquels sont des os du pied ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le talus",
+          "correct": true
+        },
+        {
+          "text": "Le radius"
+        },
+        {
+          "text": "Le calcanéum",
+          "correct": true
+        },
+        {
+          "text": "L'humérus"
+        },
+        {
+          "text": "Les métatarsiens",
+          "correct": true
+        },
+        {
+          "text": "Le sternum"
+        }
+      ],
+      "explication": "Le pied compte 26 os, parmi lesquels le calcanéum, le talus et les métatarsiens. Radius, sternum et humérus sont ailleurs dans le corps."
+    },
+    {
+      "id": "ch139",
+      "text": "Lesquelles sont des parties de l'oreille interne ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La cochlée",
+          "correct": true
+        },
+        {
+          "text": "Les canaux semi-circulaires",
+          "correct": true
+        },
+        {
+          "text": "Le vestibule",
+          "correct": true
+        },
+        {
+          "text": "La cornée"
+        },
+        {
+          "text": "Le tympan"
+        },
+        {
+          "text": "Le pavillon"
+        }
+      ],
+      "explication": "L'oreille interne contient la cochlée (audition), le vestibule et les canaux semi-circulaires (équilibre). Pavillon et tympan sont dans l'oreille externe."
+    },
+    {
+      "id": "ch140",
+      "text": "Comment s'appelle l'os du talon ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le talus"
+        },
+        {
+          "text": "Le coccyx"
+        },
+        {
+          "text": "Le calcanéum",
+          "correct": true
+        },
+        {
+          "text": "Le métatarse"
+        }
+      ],
+      "explication": "Le calcanéum, le plus gros os du pied, forme le talon. Le tendon d'Achille s'y attache."
+    },
+    {
+      "id": "ch141",
+      "text": "Quelle partie de la cellule contient l'ADN ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La membrane"
+        },
+        {
+          "text": "La mitochondrie"
+        },
+        {
+          "text": "Le noyau",
+          "correct": true
+        },
+        {
+          "text": "Le cytoplasme"
+        }
+      ],
+      "explication": "L'ADN est enfermé dans le noyau, sous forme de chromosomes. Les cellules des globules rouges matures n'en ont pas."
+    },
+    {
+      "id": "ch142",
+      "text": "On peut vivre normalement avec un seul rein.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Un seul rein, qui grossit pour compenser, suffit à filtrer le sang. C'est ce qui permet le don d'un rein de son vivant."
+    },
+    {
+      "id": "ch143",
+      "text": "Lesquelles sont des hormones ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "L'hémoglobine"
+        },
+        {
+          "text": "L'insuline",
+          "correct": true
+        },
+        {
+          "text": "La kératine"
+        },
+        {
+          "text": "La testostérone",
+          "correct": true
+        },
+        {
+          "text": "La mélanine"
+        },
+        {
+          "text": "Le cortisol",
+          "correct": true
+        }
+      ],
+      "explication": "Testostérone, insuline et cortisol sont des hormones. Kératine, hémoglobine et mélanine sont des protéines ou pigments, pas des hormones."
+    },
+    {
+      "id": "ch144",
+      "text": "Combien de fois le cœur bat-il en un jour, environ ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "1 million de fois"
+        },
+        {
+          "text": "100 000 fois",
+          "correct": true
+        },
+        {
+          "text": "10 millions de fois"
+        },
+        {
+          "text": "10 000 fois"
+        }
+      ],
+      "explication": "À 70 battements par minute, le cœur bat environ 100 000 fois par jour, soit plus de 2,5 milliards de fois dans une vie."
+    },
+    {
+      "id": "ch145",
+      "text": "Quel élément de la cellule produit l'essentiel de son énergie ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La mitochondrie",
+          "correct": true
+        },
+        {
+          "text": "Le ribosome"
+        },
+        {
+          "text": "Le noyau"
+        },
+        {
+          "text": "La membrane"
+        }
+      ],
+      "explication": "Les mitochondries transforment glucose et oxygène en ATP, la molécule énergétique de la cellule."
+    },
+    {
+      "id": "ch146",
+      "text": "Quel nerf transmet les images de l'œil au cerveau ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le nerf auditif"
+        },
+        {
+          "text": "Le nerf olfactif"
+        },
+        {
+          "text": "Le nerf optique",
+          "correct": true
+        },
+        {
+          "text": "Le nerf sciatique"
+        }
+      ],
+      "explication": "Le nerf optique, formé d'environ un million de fibres, relie la rétine au cerveau. L'image y est interprétée."
+    },
+    {
+      "id": "ch147",
+      "text": "Quelles cellules de la rétine permettent de voir les couleurs ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Les bâtonnets"
+        },
+        {
+          "text": "Les cils"
+        },
+        {
+          "text": "Les cellules de la cornée"
+        },
+        {
+          "text": "Les cônes",
+          "correct": true
+        }
+      ],
+      "explication": "Les cônes, sensibles au rouge, au vert ou au bleu, permettent la vision des couleurs. Les bâtonnets servent à voir dans la pénombre."
+    },
+    {
+      "id": "ch148",
+      "text": "Combien pèse à peu près un cerveau adulte ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "3 kg"
+        },
+        {
+          "text": "300 g"
+        },
+        {
+          "text": "5 kg"
+        },
+        {
+          "text": "1,4 kg",
+          "correct": true
+        }
+      ],
+      "explication": "Un cerveau adulte pèse environ 1,4 kg, soit 2 % du poids du corps. Pourtant, il consomme environ 20 % de l'énergie."
+    },
+    {
+      "id": "ch149",
+      "text": "Quel muscle situé sur le côté de la mâchoire sert surtout à mâcher ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le deltoïde"
+        },
+        {
+          "text": "Le masséter",
+          "correct": true
+        },
+        {
+          "text": "Le biceps"
+        },
+        {
+          "text": "Le trapèze"
+        }
+      ],
+      "explication": "Le masséter relie la pommette à la mandibule et la relève pour fermer la bouche. Il est essentiel à la mastication."
+    },
+    {
+      "id": "ch150",
+      "text": "Lesquels sont des groupes du système sanguin ABO ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "C"
+        },
+        {
+          "text": "AB",
+          "correct": true
+        },
+        {
+          "text": "A",
+          "correct": true
+        },
+        {
+          "text": "D"
+        }
+      ],
+      "explication": "Le système ABO comporte les groupes A, B, AB et O. Il n'y a pas de groupe C ou D."
+    },
+    {
+      "id": "ch151",
+      "text": "Dans quel canal osseux est protégée la moelle épinière ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La colonne vertébrale",
+          "correct": true
+        },
+        {
+          "text": "Le bassin"
+        },
+        {
+          "text": "Le crâne"
+        },
+        {
+          "text": "Le sternum"
+        }
+      ],
+      "explication": "Les vertèbres empilées forment un canal qui abrite et protège la moelle épinière, reliée au cerveau."
+    },
+    {
+      "id": "ch152",
+      "text": "Quelle est l'articulation la plus mobile du corps humain ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le genou"
+        },
+        {
+          "text": "L'épaule",
+          "correct": true
+        },
+        {
+          "text": "La cheville"
+        },
+        {
+          "text": "Le coude"
+        }
+      ],
+      "explication": "L'épaule, articulation sphérique, permet des mouvements dans presque tous les plans. Le genou et le coude, eux, sont limités."
+    },
+    {
+      "id": "ch153",
+      "text": "Lesquelles sont des parties de l'encéphale ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La cornée"
+        },
+        {
+          "text": "Le tronc cérébral",
+          "correct": true
+        },
+        {
+          "text": "La rotule"
+        },
+        {
+          "text": "Le cervelet",
+          "correct": true
+        },
+        {
+          "text": "Le pancréas"
+        },
+        {
+          "text": "L'hypothalamus",
+          "correct": true
+        }
+      ],
+      "explication": "L'encéphale comprend le cerveau, le cervelet et le tronc cérébral. L'hypothalamus règle par exemple la température, la faim et la soif."
+    },
+    {
+      "id": "ch154",
+      "text": "Dans quel lobe du cerveau se trouve le centre principal de la vision ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le lobe frontal"
+        },
+        {
+          "text": "Le lobe temporal"
+        },
+        {
+          "text": "Le lobe occipital",
+          "correct": true
+        },
+        {
+          "text": "Le lobe pariétal"
+        }
+      ],
+      "explication": "Le lobe occipital, à l'arrière du cerveau, traite les images transmises par les yeux. Une lésion à cet endroit peut rendre aveugle."
+    },
+    {
+      "id": "ch155",
+      "text": "Quelles cellules sanguines participent à la coagulation ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Les globules rouges"
+        },
+        {
+          "text": "Les ovules"
+        },
+        {
+          "text": "Les neurones"
+        },
+        {
+          "text": "Les plaquettes",
+          "correct": true
+        }
+      ],
+      "explication": "Les plaquettes s'agglutinent sur une plaie et forment un bouchon, qui est consolidé par un réseau de fibrine."
+    },
+    {
+      "id": "ch156",
+      "text": "Quelle hormone du pancréas fait remonter le taux de sucre dans le sang ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "L'insuline"
+        },
+        {
+          "text": "La mélatonine"
+        },
+        {
+          "text": "La thyroxine"
+        },
+        {
+          "text": "Le glucagon",
+          "correct": true
+        }
+      ],
+      "explication": "Le glucagon, sécrété quand la glycémie baisse, commande au foie de libérer du glucose. L'insuline fait l'inverse."
+    },
+    {
+      "id": "ch157",
+      "text": "Combien d'heures de sommeil par nuit sont recommandées à un adulte ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "10 à 12 heures"
+        },
+        {
+          "text": "3 à 4 heures"
+        },
+        {
+          "text": "5 à 6 heures"
+        },
+        {
+          "text": "7 à 9 heures",
+          "correct": true
+        }
+      ],
+      "explication": "Les spécialistes recommandent 7 à 9 heures de sommeil par nuit à un adulte pour récupérer et maintenir la santé."
+    },
+    {
+      "id": "ch158",
+      "text": "Lesquelles sont des maladies qui touchent les poumons ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La bronchite",
+          "correct": true
+        },
+        {
+          "text": "La pneumonie",
+          "correct": true
+        },
+        {
+          "text": "L'arthrose"
+        },
+        {
+          "text": "L'asthme",
+          "correct": true
+        },
+        {
+          "text": "Le diabète"
+        },
+        {
+          "text": "La cirrhose"
+        }
+      ],
+      "explication": "Asthme, bronchite et pneumonie touchent les voies respiratoires. Le diabète est hormonal, l'arthrose articulaire, la cirrhose concerne le foie."
+    },
+    {
+      "id": "ch159",
+      "text": "Lesquels sont des réflexes ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Cligner des yeux",
+          "correct": true
+        },
+        {
+          "text": "Retirer sa main du feu",
+          "correct": true
+        },
+        {
+          "text": "Faire du vélo"
+        },
+        {
+          "text": "Écrire son nom"
+        }
+      ],
+      "explication": "Un réflexe est une réaction involontaire et rapide, traitée par la moelle épinière. Écrire et pédaler sont des gestes appris et volontaires."
+    },
+    {
+      "id": "ch160",
+      "text": "Le corps humain compte plus de 500 muscles squelettiques.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "On dénombre plus de 600 muscles squelettiques, qui assurent les mouvements volontaires et le maintien du corps."
+    },
+    {
+      "id": "ch161",
+      "text": "Les ongles des mains poussent plus vite que ceux des pieds.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Les ongles des mains poussent d'environ 3 mm par mois, soit deux à trois fois plus vite que ceux des orteils."
+    },
+    {
+      "id": "ch162",
+      "text": "Lesquels font partie de l'appareil reproducteur féminin ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Les trompes",
+          "correct": true
+        },
+        {
+          "text": "Les ovaires",
+          "correct": true
+        },
+        {
+          "text": "La prostate"
+        },
+        {
+          "text": "L'utérus",
+          "correct": true
+        }
+      ],
+      "explication": "Ovaires, trompes et utérus composent l'appareil reproducteur féminin. La prostate fait partie de l'appareil reproducteur masculin."
+    },
+    {
+      "id": "ch163",
+      "text": "Lesquels sont des os de la colonne vertébrale ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le sternum"
+        },
+        {
+          "text": "Le coccyx",
+          "correct": true
+        },
+        {
+          "text": "Le sacrum",
+          "correct": true
+        },
+        {
+          "text": "Le tibia"
+        }
+      ],
+      "explication": "La colonne se termine par le sacrum et le coccyx, des vertèbres soudées. Le sternum fait partie du thorax et le tibia de la jambe."
+    },
+    {
+      "id": "ch164",
+      "text": "Quels vaisseaux très fins permettent les échanges entre le sang et les cellules ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Les ganglions"
+        },
+        {
+          "text": "Les capillaires",
+          "correct": true
+        },
+        {
+          "text": "Les veines"
+        },
+        {
+          "text": "Les artères"
+        }
+      ],
+      "explication": "Les capillaires ont une paroi d'une seule cellule d'épaisseur : l'oxygène et les nutriments y passent vers les tissus."
+    },
+    {
+      "id": "ch165",
+      "text": "Les os sont des tissus vivants qui se renouvellent.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le tissu osseux se remodèle en permanence : des cellules détruisent le vieil os et d'autres en fabriquent. Le squelette se renouvelle en 10 ans environ."
     }
   ]
 }

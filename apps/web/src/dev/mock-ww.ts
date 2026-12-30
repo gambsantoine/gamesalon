@@ -20,8 +20,8 @@ export const WW_SCENARIOS: { id: WwScenario; label: string }[] = [
 ];
 
 export const wwGameId = (s: string): "werewolf" | null => (s.startsWith("ww-") && !s.startsWith("ww-pick-") ? "werewolf" : null);
-/** Nombre de joueurs demandé (`?n=`), borné à 6-20. */
-export const wwCount = (search = typeof location !== "undefined" ? location.search : ""): number => Math.min(20, Math.max(6, Number(new URLSearchParams(search).get("n")) || 12));
+/** Nombre de joueurs demandé (`?n=`), borné à 6-24. */
+export const wwCount = (search = typeof location !== "undefined" ? location.search : ""): number => Math.min(24, Math.max(6, Number(new URLSearchParams(search).get("n")) || 12));
 
 const SPECIALS: RoleId[] = ["seer", "witch", "hunter", "guard", "cupid", "little-girl", "red-hood"];
 /** Distribution : loups d'abord, puis les rôles utiles ; `need` remplace un villageois s'il manque (6 joueurs). */

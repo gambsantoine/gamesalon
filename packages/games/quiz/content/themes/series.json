@@ -10,409 +10,784 @@
       "text": "« Friends » se déroule à New York.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Les six amis vivent à Manhattan, à New York ; la série a pourtant été tournée surtout en studio, en Californie."
     },
     {
       "id": "sr02",
       "text": "« La Casa de Papel » est une série de quel pays ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le Mexique"},
-        {"text": "L'Italie"},
-        {"text": "La Colombie"},
-        {"text": "L'Espagne", "correct": true}
-      ]
+        {
+          "text": "Le Mexique"
+        },
+        {
+          "text": "L'Italie"
+        },
+        {
+          "text": "La Colombie"
+        },
+        {
+          "text": "L'Espagne",
+          "correct": true
+        }
+      ],
+      "explication": "Créée par Álex Pina, « La Casa de Papel » (2017) est une série espagnole : le casse vise la Fabrique nationale de la monnaie et du timbre, à Madrid."
     },
     {
       "id": "sr03",
       "text": "Lesquelles de ces séries sont des productions originales Netflix ?",
       "seconds": 25,
       "choices": [
-        {"text": "Stranger Things", "correct": true},
-        {"text": "Breaking Bad"},
-        {"text": "Bridgerton", "correct": true},
-        {"text": "Friends"},
-        {"text": "Narcos", "correct": true},
-        {"text": "Game of Thrones"}
-      ]
+        {
+          "text": "Stranger Things",
+          "correct": true
+        },
+        {
+          "text": "Breaking Bad"
+        },
+        {
+          "text": "Bridgerton",
+          "correct": true
+        },
+        {
+          "text": "Friends"
+        },
+        {
+          "text": "Narcos",
+          "correct": true
+        },
+        {
+          "text": "Game of Thrones"
+        }
+      ],
+      "explication": "Stranger Things, Bridgerton et Narcos sont des productions Netflix. Breaking Bad est diffusée sur AMC, Friends sur NBC et Game of Thrones sur HBO."
     },
     {
       "id": "sr04",
       "text": "« Game of Thrones » est adaptée de romans de J.R.R. Tolkien.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "La série s'inspire de « A Song of Ice and Fire » de George R.R. Martin. Tolkien est l'auteur du « Seigneur des anneaux », sans lien avec Westeros."
     },
     {
       "id": "sr05",
       "text": "« Dr House » se déroule dans un hôpital du New Jersey.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Gregory House travaille à l'hôpital fictif de Princeton-Plainsboro, situé dans l'État du New Jersey, d'où l'équipe de diagnosticiens mène ses enquêtes."
     },
     {
       "id": "sr06",
       "text": "La série « Dark » (2017) vient de quel pays ?",
       "seconds": 20,
       "choices": [
-        {"text": "La Suède"},
-        {"text": "L'Allemagne", "correct": true},
-        {"text": "Le Danemark"},
-        {"text": "La Norvège"}
-      ]
+        {
+          "text": "La Suède"
+        },
+        {
+          "text": "L'Allemagne",
+          "correct": true
+        },
+        {
+          "text": "Le Danemark"
+        },
+        {
+          "text": "La Norvège"
+        }
+      ],
+      "explication": "Créée par Baran bo Odar et Jantje Friese, « Dark » se passe dans la ville fictive de Winden, en Allemagne : c'est la première série allemande de Netflix."
     },
     {
       "id": "sr07",
       "text": "Dans « Les Simpson », la famille habite à Springfield.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Springfield est la ville des Simpson. Matt Groening a choisi ce nom très courant aux États-Unis pour que l'on ne puisse pas la situer sur une carte."
     },
     {
       "id": "sr08",
       "text": "Lesquels de ces personnages sont dans « The Big Bang Theory » ?",
       "seconds": 25,
       "choices": [
-        {"text": "Jim Halpert"},
-        {"text": "Howard Wolowitz", "correct": true},
-        {"text": "Chandler Bing"},
-        {"text": "Penny", "correct": true},
-        {"text": "Michael Scott"},
-        {"text": "Raj Koothrappali", "correct": true}
-      ]
+        {
+          "text": "Jim Halpert"
+        },
+        {
+          "text": "Howard Wolowitz",
+          "correct": true
+        },
+        {
+          "text": "Chandler Bing"
+        },
+        {
+          "text": "Penny",
+          "correct": true
+        },
+        {
+          "text": "Michael Scott"
+        },
+        {
+          "text": "Raj Koothrappali",
+          "correct": true
+        }
+      ],
+      "explication": "Howard Wolowitz, Penny et Raj Koothrappali sont des personnages de la série. Jim Halpert et Michael Scott sont dans « The Office », Chandler dans « Friends »."
     },
     {
       "id": "sr09",
       "text": "« Breaking Bad » se déroule à Los Angeles.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Walter White vit à Albuquerque, au Nouveau-Mexique, et non à Los Angeles. Le désert environnant sert de décor à sa production de méthamphétamine."
     },
     {
       "id": "sr10",
       "text": "Dans quel pays se déroule « Downton Abbey » ?",
       "seconds": 20,
       "choices": [
-        {"text": "La France"},
-        {"text": "L'Irlande"},
-        {"text": "Les États-Unis"},
-        {"text": "Le Royaume-Uni", "correct": true}
-      ]
+        {
+          "text": "La France"
+        },
+        {
+          "text": "L'Irlande"
+        },
+        {
+          "text": "Les États-Unis"
+        },
+        {
+          "text": "Le Royaume-Uni",
+          "correct": true
+        }
+      ],
+      "explication": "La série suit une famille aristocratique anglaise du Yorkshire au début du XXe siècle, au château de Highclere."
     },
     {
       "id": "sr11",
       "text": "« Plus belle la vie » se déroule à Marseille.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "La série de France 3, lancée en 2004, se déroule dans le quartier fictif du Mistral, à Marseille, jusqu'en 2022."
     },
     {
       "id": "sr13",
       "text": "Dans « Friends », comment s'appelle le café où se retrouvent les amis ?",
       "seconds": 12,
       "choices": [
-        {"text": "Moe's"},
-        {"text": "Central Perk", "correct": true},
-        {"text": "MacLaren's"}
-      ]
+        {
+          "text": "Moe's"
+        },
+        {
+          "text": "Central Perk",
+          "correct": true
+        },
+        {
+          "text": "MacLaren's"
+        }
+      ],
+      "explication": "Le Central Perk est le café de New York où les amis se retrouvent sur le grand canapé orange. Le MacLaren's est le bar de « How I Met Your Mother »."
     },
     {
       "id": "sr14",
       "text": "Lesquelles de ces séries sont d'origine britannique ?",
       "seconds": 25,
       "choices": [
-        {"text": "Mad Men"},
-        {"text": "Lost"},
-        {"text": "Friends"},
-        {"text": "Black Mirror", "correct": true},
-        {"text": "Doctor Who", "correct": true},
-        {"text": "Sherlock", "correct": true}
-      ]
+        {
+          "text": "Mad Men"
+        },
+        {
+          "text": "Lost"
+        },
+        {
+          "text": "Friends"
+        },
+        {
+          "text": "Black Mirror",
+          "correct": true
+        },
+        {
+          "text": "Doctor Who",
+          "correct": true
+        },
+        {
+          "text": "Sherlock",
+          "correct": true
+        }
+      ],
+      "explication": "Black Mirror, Doctor Who et Sherlock sont produites au Royaume-Uni. Mad Men, Lost et Friends sont des séries américaines."
     },
     {
       "id": "sr15",
       "text": "Dans quelle série d'espionnage chaque saison raconte-t-elle une seule journée ?",
       "seconds": 20,
       "choices": [
-        {"text": "24 heures chrono", "correct": true},
-        {"text": "Prison Break"},
-        {"text": "Alias"},
-        {"text": "Homeland"}
-      ]
+        {
+          "text": "24 heures chrono",
+          "correct": true
+        },
+        {
+          "text": "Prison Break"
+        },
+        {
+          "text": "Alias"
+        },
+        {
+          "text": "Homeland"
+        }
+      ],
+      "explication": "Chaque saison de « 24 heures chrono » couvre une journée de Jack Bauer, à raison d'un épisode par heure, en temps réel."
     },
     {
       "id": "sr16",
       "text": "Quel animal est Marcel, le compagnon de Ross dans « Friends » ?",
       "seconds": 12,
       "choices": [
-        {"text": "Un singe", "correct": true},
-        {"text": "Un chat"},
-        {"text": "Un perroquet"}
-      ]
+        {
+          "text": "Un singe",
+          "correct": true
+        },
+        {
+          "text": "Un chat"
+        },
+        {
+          "text": "Un perroquet"
+        }
+      ],
+      "explication": "Marcel est un singe capucin que Ross a adopté ; il apparaît dès la saison 1 de « Friends » puis est envoyé au zoo de San Diego."
     },
     {
       "id": "sr17",
       "text": "Quel métier exerce Walter White au début de « Breaking Bad » ?",
       "seconds": 12,
       "choices": [
-        {"text": "Professeur de chimie", "correct": true},
-        {"text": "Médecin"},
-        {"text": "Avocat"}
-      ]
+        {
+          "text": "Professeur de chimie",
+          "correct": true
+        },
+        {
+          "text": "Médecin"
+        },
+        {
+          "text": "Avocat"
+        }
+      ],
+      "explication": "Walter White est professeur de chimie dans un lycée d'Albuquerque. Après un diagnostic de cancer, il se lance dans la fabrication de méthamphétamine."
     },
     {
       "id": "sr18",
       "text": "Quelle série coréenne de 2021 met en scène des jeux d'enfants mortels ?",
       "seconds": 20,
       "choices": [
-        {"text": "Alice in Borderland"},
-        {"text": "Squid Game", "correct": true},
-        {"text": "Kingdom"},
-        {"text": "Sweet Home"}
-      ]
+        {
+          "text": "Alice in Borderland"
+        },
+        {
+          "text": "Squid Game",
+          "correct": true
+        },
+        {
+          "text": "Kingdom"
+        },
+        {
+          "text": "Sweet Home"
+        }
+      ],
+      "explication": "« Squid Game », créée par Hwang Dong-hyuk et sortie sur Netflix en 2021, fait s'affronter 456 joueurs endettés dans des jeux d'enfants mortels."
     },
     {
       "id": "sr19",
       "text": "Dans « Les Simpson », quel est le prénom du père de famille ?",
       "seconds": 12,
       "choices": [
-        {"text": "Ned"},
-        {"text": "Homer", "correct": true},
-        {"text": "Bart"}
-      ]
+        {
+          "text": "Ned"
+        },
+        {
+          "text": "Homer",
+          "correct": true
+        },
+        {
+          "text": "Bart"
+        }
+      ],
+      "explication": "Homer J. Simpson travaille à la centrale nucléaire de Springfield. Ned est le voisin Flanders et Bart est son fils."
     },
     {
       "id": "sr20",
       "text": "Lesquelles de ces séries sont des sitcoms ?",
       "seconds": 25,
       "choices": [
-        {"text": "Friends", "correct": true},
-        {"text": "The Big Bang Theory", "correct": true},
-        {"text": "Breaking Bad"},
-        {"text": "Lost"}
-      ]
+        {
+          "text": "Friends",
+          "correct": true
+        },
+        {
+          "text": "The Big Bang Theory",
+          "correct": true
+        },
+        {
+          "text": "Breaking Bad"
+        },
+        {
+          "text": "Lost"
+        }
+      ],
+      "explication": "Friends et The Big Bang Theory sont des comédies de situation. Breaking Bad et Lost sont des séries dramatiques, sans rires enregistrés."
     },
     {
       "id": "sr21",
       "text": "Quel animal est l'emblème de la maison Stark dans « Game of Thrones » ?",
       "seconds": 12,
       "choices": [
-        {"text": "Un lion"},
-        {"text": "Un loup", "correct": true},
-        {"text": "Un dragon"}
-      ]
+        {
+          "text": "Un lion"
+        },
+        {
+          "text": "Un loup",
+          "correct": true
+        },
+        {
+          "text": "Un dragon"
+        }
+      ],
+      "explication": "Le loup-garou géant (« direwolf ») figure sur les armoiries Stark. Le lion est l'emblème des Lannister et le dragon, celui des Targaryen."
     },
     {
       "id": "sr22",
       "text": "Quel détective de fiction vit au 221B Baker Street ?",
       "seconds": 20,
       "choices": [
-        {"text": "Columbo"},
-        {"text": "Maigret"},
-        {"text": "Sherlock Holmes", "correct": true},
-        {"text": "Hercule Poirot"}
-      ]
+        {
+          "text": "Columbo"
+        },
+        {
+          "text": "Maigret"
+        },
+        {
+          "text": "Sherlock Holmes",
+          "correct": true
+        },
+        {
+          "text": "Hercule Poirot"
+        }
+      ],
+      "explication": "Sherlock Holmes, créé par Arthur Conan Doyle, habite au 221B Baker Street à Londres, avec son ami le docteur Watson."
     },
     {
       "id": "sr23",
       "text": "Comment s'appelle la partenaire de Fox Mulder dans « X-Files » ?",
       "seconds": 12,
       "choices": [
-        {"text": "Sarah Connor"},
-        {"text": "Dana Scully", "correct": true},
-        {"text": "Ellen Ripley"}
-      ]
+        {
+          "text": "Sarah Connor"
+        },
+        {
+          "text": "Dana Scully",
+          "correct": true
+        },
+        {
+          "text": "Ellen Ripley"
+        }
+      ],
+      "explication": "Dana Scully, médecin et agent du FBI, enquête avec Fox Mulder sur les affaires non classées (« X-Files »). Ellen Ripley est l'héroïne d'« Alien »."
     },
     {
       "id": "sr24",
       "text": "Comment s'appelle la ville où se déroule « Stranger Things » ?",
       "seconds": 12,
       "choices": [
-        {"text": "Derry"},
-        {"text": "Hawkins", "correct": true},
-        {"text": "Sunnydale"}
-      ]
+        {
+          "text": "Derry"
+        },
+        {
+          "text": "Hawkins",
+          "correct": true
+        },
+        {
+          "text": "Sunnydale"
+        }
+      ],
+      "explication": "Hawkins est une petite ville fictive de l'Indiana. C'est là que disparaît Will Byers et qu'apparaît Eleven dans la première saison."
     },
     {
       "id": "sr25",
       "text": "Lesquels de ces acteurs ont joué dans « Breaking Bad » ?",
       "seconds": 25,
       "choices": [
-        {"text": "Bob Odenkirk", "correct": true},
-        {"text": "Giancarlo Esposito", "correct": true},
-        {"text": "Brad Pitt"},
-        {"text": "Tom Hanks"},
-        {"text": "Sandra Bullock"},
-        {"text": "Aaron Paul", "correct": true}
-      ]
+        {
+          "text": "Bob Odenkirk",
+          "correct": true
+        },
+        {
+          "text": "Giancarlo Esposito",
+          "correct": true
+        },
+        {
+          "text": "Brad Pitt"
+        },
+        {
+          "text": "Tom Hanks"
+        },
+        {
+          "text": "Sandra Bullock"
+        },
+        {
+          "text": "Aaron Paul",
+          "correct": true
+        }
+      ],
+      "explication": "Bob Odenkirk joue Saul Goodman, Giancarlo Esposito joue Gus Fring et Aaron Paul joue Jesse Pinkman. Brad Pitt, Tom Hanks et Sandra Bullock n'y ont pas joué."
     },
     {
       "id": "sr26",
       "text": "Quel gentleman cambrioleur de roman a inspiré une série française de 2021 ?",
       "seconds": 20,
       "choices": [
-        {"text": "Arsène Lupin", "correct": true},
-        {"text": "Rocambole"},
-        {"text": "Vidocq"},
-        {"text": "Fantômas"}
-      ]
+        {
+          "text": "Arsène Lupin",
+          "correct": true
+        },
+        {
+          "text": "Rocambole"
+        },
+        {
+          "text": "Vidocq"
+        },
+        {
+          "text": "Fantômas"
+        }
+      ],
+      "explication": "« Lupin » (Netflix, 2021) met en scène Assane Diop, inspiré par Arsène Lupin, le gentleman cambrioleur créé par Maurice Leblanc en 1905."
     },
     {
       "id": "sr27",
       "text": "Dans quelle série trouve-t-on le « Trône de fer » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Merlin"},
-        {"text": "The Witcher"},
-        {"text": "Vikings"},
-        {"text": "Game of Thrones", "correct": true}
-      ]
+        {
+          "text": "Merlin"
+        },
+        {
+          "text": "The Witcher"
+        },
+        {
+          "text": "Vikings"
+        },
+        {
+          "text": "Game of Thrones",
+          "correct": true
+        }
+      ],
+      "explication": "Le Trône de fer, forgé avec les épées des ennemis vaincus par Aegon le Conquérant, est l'objet des luttes de pouvoir de « Game of Thrones »."
     },
     {
       "id": "sr28",
       "text": "Dans quelle série quatre amis geeks vivent-ils à Pasadena ?",
       "seconds": 15,
       "choices": [
-        {"text": "Modern Family"},
-        {"text": "The Big Bang Theory", "correct": true},
-        {"text": "Friends"},
-        {"text": "Scrubs"}
-      ]
+        {
+          "text": "Modern Family"
+        },
+        {
+          "text": "The Big Bang Theory",
+          "correct": true
+        },
+        {
+          "text": "Friends"
+        },
+        {
+          "text": "Scrubs"
+        }
+      ],
+      "explication": "Leonard, Sheldon, Howard et Raj sont des scientifiques de Pasadena, en Californie, où se trouve le Caltech, l'université de la série."
     },
     {
       "id": "sr29",
       "text": "Lesquelles de ces séries se déroulent dans un hôpital ?",
       "seconds": 25,
       "choices": [
-        {"text": "Urgences", "correct": true},
-        {"text": "Mad Men"},
-        {"text": "Dr House", "correct": true},
-        {"text": "Dallas"}
-      ]
+        {
+          "text": "Urgences",
+          "correct": true
+        },
+        {
+          "text": "Mad Men"
+        },
+        {
+          "text": "Dr House",
+          "correct": true
+        },
+        {
+          "text": "Dallas"
+        }
+      ],
+      "explication": "Urgences se passe au County General de Chicago et Dr House à Princeton-Plainsboro. Mad Men est une série de publicité, Dallas une saga de pétroliers."
     },
     {
       "id": "sr30",
       "text": "Quelle série Netflix suit le règne d'Elizabeth II et la famille royale britannique ?",
       "seconds": 20,
       "choices": [
-        {"text": "Victoria"},
-        {"text": "Bridgerton"},
-        {"text": "Downton Abbey"},
-        {"text": "The Crown", "correct": true}
-      ]
+        {
+          "text": "Victoria"
+        },
+        {
+          "text": "Bridgerton"
+        },
+        {
+          "text": "Downton Abbey"
+        },
+        {
+          "text": "The Crown",
+          "correct": true
+        }
+      ],
+      "explication": "Lancée en 2016 par Peter Morgan, « The Crown » retrace le règne d'Elizabeth II, de son mariage en 1947 jusqu'aux années 2000."
     },
     {
       "id": "sr31",
       "text": "Quel acteur incarne le Dr House ?",
       "seconds": 15,
       "choices": [
-        {"text": "Jude Law"},
-        {"text": "Hugh Laurie", "correct": true},
-        {"text": "Ewan McGregor"},
-        {"text": "Hugh Grant"}
-      ]
+        {
+          "text": "Jude Law"
+        },
+        {
+          "text": "Hugh Laurie",
+          "correct": true
+        },
+        {
+          "text": "Ewan McGregor"
+        },
+        {
+          "text": "Hugh Grant"
+        }
+      ],
+      "explication": "L'acteur britannique Hugh Laurie incarne Gregory House pendant huit saisons, de 2004 à 2012, avec un accent américain."
     },
     {
       "id": "sr32",
       "text": "Quelle actrice joue Eleven dans « Stranger Things » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Elle Fanning"},
-        {"text": "Emma Roberts"},
-        {"text": "Dakota Fanning"},
-        {"text": "Millie Bobby Brown", "correct": true}
-      ]
+        {
+          "text": "Elle Fanning"
+        },
+        {
+          "text": "Emma Roberts"
+        },
+        {
+          "text": "Dakota Fanning"
+        },
+        {
+          "text": "Millie Bobby Brown",
+          "correct": true
+        }
+      ],
+      "explication": "Millie Bobby Brown a 12 ans quand elle commence à jouer Eleven en 2016, rôle qui l'a rendue célèbre dans le monde entier."
     },
     {
       "id": "sr34",
       "text": "Quel acteur incarne Walter White dans « Breaking Bad » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Bob Odenkirk"},
-        {"text": "Bryan Cranston", "correct": true},
-        {"text": "Aaron Paul"},
-        {"text": "Giancarlo Esposito"}
-      ]
+        {
+          "text": "Bob Odenkirk"
+        },
+        {
+          "text": "Bryan Cranston",
+          "correct": true
+        },
+        {
+          "text": "Aaron Paul"
+        },
+        {
+          "text": "Giancarlo Esposito"
+        }
+      ],
+      "explication": "Bryan Cranston joue Walter White et a remporté quatre Emmy du meilleur acteur dans une série dramatique pour ce rôle."
     },
     {
       "id": "sr35",
       "text": "Lesquelles de ces séries sont des séries d'espionnage ?",
       "seconds": 25,
       "choices": [
-        {"text": "Glee"},
-        {"text": "Homeland", "correct": true},
-        {"text": "Scrubs"},
-        {"text": "Alias", "correct": true},
-        {"text": "Modern Family"},
-        {"text": "The Americans", "correct": true}
-      ]
+        {
+          "text": "Glee"
+        },
+        {
+          "text": "Homeland",
+          "correct": true
+        },
+        {
+          "text": "Scrubs"
+        },
+        {
+          "text": "Alias",
+          "correct": true
+        },
+        {
+          "text": "Modern Family"
+        },
+        {
+          "text": "The Americans",
+          "correct": true
+        }
+      ],
+      "explication": "Homeland, Alias et The Americans parlent d'agents secrets. Glee, Scrubs et Modern Family sont des comédies ou des séries musicales."
     },
     {
       "id": "sr36",
       "text": "Comment surnomme-t-on le cerveau de la bande dans « La Casa de Papel » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le Docteur"},
-        {"text": "Le Professeur", "correct": true},
-        {"text": "Le Banquier"},
-        {"text": "L'Architecte"}
-      ]
+        {
+          "text": "Le Docteur"
+        },
+        {
+          "text": "Le Professeur",
+          "correct": true
+        },
+        {
+          "text": "Le Banquier"
+        },
+        {
+          "text": "L'Architecte"
+        }
+      ],
+      "explication": "Sergio Marquina, appelé le Professeur, planifie les casses. Les membres de la bande portent des noms de villes : Tokyo, Berlin, Nairobi..."
     },
     {
       "id": "sr37",
       "text": "Dans quelle série les nombres 4, 8, 15, 16, 23 et 42 reviennent-ils sans cesse ?",
       "seconds": 20,
       "choices": [
-        {"text": "Fringe"},
-        {"text": "24 heures chrono"},
-        {"text": "Lost", "correct": true},
-        {"text": "Heroes"}
-      ]
+        {
+          "text": "Fringe"
+        },
+        {
+          "text": "24 heures chrono"
+        },
+        {
+          "text": "Lost",
+          "correct": true
+        },
+        {
+          "text": "Heroes"
+        }
+      ],
+      "explication": "Dans « Lost », les nombres 4, 8, 15, 16, 23 et 42 sont la séquence à saisir dans la station du Cygne ; ils reviennent tout au long de la série."
     },
     {
       "id": "sr39",
       "text": "Quel est le métier des héros de « Dix pour cent » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Avocats"},
-        {"text": "Agents d'artistes", "correct": true},
-        {"text": "Médecins"},
-        {"text": "Policiers"}
-      ]
+        {
+          "text": "Avocats"
+        },
+        {
+          "text": "Agents d'artistes",
+          "correct": true
+        },
+        {
+          "text": "Médecins"
+        },
+        {
+          "text": "Policiers"
+        }
+      ],
+      "explication": "« Dix pour cent » suit une agence artistique parisienne dont les agents représentent des acteurs, d'où le titre : leur commission d'environ 10 %."
     },
     {
       "id": "sr40",
       "text": "Quelle maison de « Game of Thrones » a pour devise « L'hiver vient » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Targaryen"},
-        {"text": "Stark", "correct": true},
-        {"text": "Lannister"},
-        {"text": "Baratheon"}
-      ]
+        {
+          "text": "Targaryen"
+        },
+        {
+          "text": "Stark",
+          "correct": true
+        },
+        {
+          "text": "Lannister"
+        },
+        {
+          "text": "Baratheon"
+        }
+      ],
+      "explication": "« L'hiver vient » (« Winter is Coming ») est la devise de la maison Stark, gardiennes du Nord depuis des millénaires."
     },
     {
       "id": "sr41",
       "text": "Lesquelles de ces séries sont sorties avant 2000 ?",
       "seconds": 25,
       "choices": [
-        {"text": "X-Files", "correct": true},
-        {"text": "Lost"},
-        {"text": "Stranger Things"},
-        {"text": "Friends", "correct": true}
-      ]
+        {
+          "text": "X-Files",
+          "correct": true
+        },
+        {
+          "text": "Lost"
+        },
+        {
+          "text": "Stranger Things"
+        },
+        {
+          "text": "Friends",
+          "correct": true
+        }
+      ],
+      "explication": "X-Files date de 1993 et Friends de 1994. Lost est sortie en 2004 et Stranger Things en 2016, donc après 2000."
     },
     {
       "id": "sr42",
@@ -420,704 +795,2669 @@
       "image": "/quiz/series/sr42.png",
       "seconds": 20,
       "choices": [
-        {"text": "Le sommaire"},
-        {"text": "La mire", "correct": true},
-        {"text": "Le générique"},
-        {"text": "Le clap"}
-      ]
+        {
+          "text": "Le sommaire"
+        },
+        {
+          "text": "La mire",
+          "correct": true
+        },
+        {
+          "text": "Le générique"
+        },
+        {
+          "text": "Le clap"
+        }
+      ],
+      "explication": "La mire est une image fixe à barres de couleurs que les chaînes diffusaient hors des programmes pour régler les téléviseurs."
     },
     {
       "id": "sr43",
       "text": "Dans quelle série suit-on Don Draper, publicitaire des années 1960 ?",
       "seconds": 15,
       "choices": [
-        {"text": "The Newsroom"},
-        {"text": "Suits"},
-        {"text": "Mad Men", "correct": true},
-        {"text": "Boardwalk Empire"}
-      ]
+        {
+          "text": "The Newsroom"
+        },
+        {
+          "text": "Suits"
+        },
+        {
+          "text": "Mad Men",
+          "correct": true
+        },
+        {
+          "text": "Boardwalk Empire"
+        }
+      ],
+      "explication": "« Mad Men » suit Don Draper, directeur de création d'une agence de publicité de Madison Avenue, à New York, dans les années 1960."
     },
     {
       "id": "sr44",
       "text": "Dans quelle série suit-on le chef mafieux Tony Soprano ?",
       "seconds": 15,
       "choices": [
-        {"text": "Les Soprano", "correct": true},
-        {"text": "Peaky Blinders"},
-        {"text": "Narcos"},
-        {"text": "Boardwalk Empire"}
-      ]
+        {
+          "text": "Les Soprano",
+          "correct": true
+        },
+        {
+          "text": "Peaky Blinders"
+        },
+        {
+          "text": "Narcos"
+        },
+        {
+          "text": "Boardwalk Empire"
+        }
+      ],
+      "explication": "Tony Soprano, joué par James Gandolfini, est un mafieux du New Jersey qui consulte une psychiatre. HBO a diffusé la série de 1999 à 2007."
     },
     {
       "id": "sr45",
       "text": "Quel vêtement est indissociable de l'inspecteur Columbo ?",
       "seconds": 15,
       "choices": [
-        {"text": "Un imperméable", "correct": true},
-        {"text": "Une cape"},
-        {"text": "Un smoking"},
-        {"text": "Un chapeau melon"}
-      ]
+        {
+          "text": "Un imperméable",
+          "correct": true
+        },
+        {
+          "text": "Une cape"
+        },
+        {
+          "text": "Un smoking"
+        },
+        {
+          "text": "Un chapeau melon"
+        }
+      ],
+      "explication": "Le lieutenant Columbo, joué par Peter Falk, porte en toute circonstance le même imperméable défraîchi, devenu l'emblème du personnage."
     },
     {
       "id": "sr46",
       "text": "Comment appelle-t-on le fait de regarder plusieurs épisodes à la suite ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le zapping"},
-        {"text": "Le teasing"},
-        {"text": "Le replay"},
-        {"text": "Le binge-watching", "correct": true}
-      ]
+        {
+          "text": "Le zapping"
+        },
+        {
+          "text": "Le teasing"
+        },
+        {
+          "text": "Le replay"
+        },
+        {
+          "text": "Le binge-watching",
+          "correct": true
+        }
+      ],
+      "explication": "Le binge-watching, c'est l'enchaînement de nombreux épisodes d'affilée, une pratique qui s'est généralisée avec les plateformes de streaming."
     },
     {
       "id": "sr47",
       "text": "Lesquelles de ces séries sont adaptées de livres ?",
       "seconds": 25,
       "choices": [
-        {"text": "Game of Thrones", "correct": true},
-        {"text": "Lost"},
-        {"text": "The Witcher", "correct": true},
-        {"text": "Friends"},
-        {"text": "Outlander", "correct": true},
-        {"text": "Breaking Bad"}
-      ]
+        {
+          "text": "Game of Thrones",
+          "correct": true
+        },
+        {
+          "text": "Lost"
+        },
+        {
+          "text": "The Witcher",
+          "correct": true
+        },
+        {
+          "text": "Friends"
+        },
+        {
+          "text": "Outlander",
+          "correct": true
+        },
+        {
+          "text": "Breaking Bad"
+        }
+      ],
+      "explication": "Game of Thrones (George R.R. Martin), The Witcher (Andrzej Sapkowski) et Outlander (Diana Gabaldon) viennent de romans. Lost et Friends sont des scénarios originaux."
     },
     {
       "id": "sr48",
       "text": "Quel commissaire est incarné par Bruno Cremer à la télévision française ?",
       "seconds": 15,
       "choices": [
-        {"text": "Moulin"},
-        {"text": "Cordier"},
-        {"text": "Navarro"},
-        {"text": "Maigret", "correct": true}
-      ]
+        {
+          "text": "Moulin"
+        },
+        {
+          "text": "Cordier"
+        },
+        {
+          "text": "Navarro"
+        },
+        {
+          "text": "Maigret",
+          "correct": true
+        }
+      ],
+      "explication": "Bruno Cremer a incarné le commissaire Maigret, créé par Georges Simenon, dans la série de TF1 diffusée de 1991 à 2005."
     },
     {
       "id": "sr49",
       "text": "Qui incarne Thomas Shelby dans « Peaky Blinders » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Tom Hardy"},
-        {"text": "Idris Elba"},
-        {"text": "Benedict Cumberbatch"},
-        {"text": "Cillian Murphy", "correct": true}
-      ]
+        {
+          "text": "Tom Hardy"
+        },
+        {
+          "text": "Idris Elba"
+        },
+        {
+          "text": "Benedict Cumberbatch"
+        },
+        {
+          "text": "Cillian Murphy",
+          "correct": true
+        }
+      ],
+      "explication": "L'acteur irlandais Cillian Murphy joue Thomas Shelby, chef d'un gang de Birmingham dans les années 1920, pendant six saisons."
     },
     {
       "id": "sr50",
       "text": "Quelle série française revisite la légende du roi Arthur ?",
       "seconds": 20,
       "choices": [
-        {"text": "Kaamelott", "correct": true},
-        {"text": "Hero Corp"},
-        {"text": "Un gars, une fille"},
-        {"text": "Caméra Café"}
-      ]
+        {
+          "text": "Kaamelott",
+          "correct": true
+        },
+        {
+          "text": "Hero Corp"
+        },
+        {
+          "text": "Un gars, une fille"
+        },
+        {
+          "text": "Caméra Café"
+        }
+      ],
+      "explication": "Créée par Alexandre Astier, « Kaamelott » (2005-2009) est une comédie sur la cour du roi Arthur, diffusée sur M6."
     },
     {
       "id": "sr51",
       "text": "Lesquelles de ces séries sont des séries françaises ?",
       "seconds": 25,
       "choices": [
-        {"text": "Fais pas ci, fais pas ça", "correct": true},
-        {"text": "Dallas"},
-        {"text": "Dark"},
-        {"text": "Engrenages", "correct": true},
-        {"text": "Narcos"},
-        {"text": "Un village français", "correct": true}
-      ]
+        {
+          "text": "Fais pas ci, fais pas ça",
+          "correct": true
+        },
+        {
+          "text": "Dallas"
+        },
+        {
+          "text": "Dark"
+        },
+        {
+          "text": "Engrenages",
+          "correct": true
+        },
+        {
+          "text": "Narcos"
+        },
+        {
+          "text": "Un village français",
+          "correct": true
+        }
+      ],
+      "explication": "« Fais pas ci, fais pas ça », « Engrenages » et « Un village français » sont françaises. Dallas et Narcos sont américaines, Dark est allemande."
     },
     {
       "id": "sr52",
       "text": "Dans quel pays se déroule la première saison de « Narcos » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Colombie", "correct": true},
-        {"text": "Pérou"},
-        {"text": "Brésil"},
-        {"text": "Mexique"}
-      ]
+        {
+          "text": "Colombie",
+          "correct": true
+        },
+        {
+          "text": "Pérou"
+        },
+        {
+          "text": "Brésil"
+        },
+        {
+          "text": "Mexique"
+        }
+      ],
+      "explication": "La saison 1 de « Narcos » raconte l'ascension du trafiquant Pablo Escobar, à la tête du cartel de Medellín, en Colombie."
     },
     {
       "id": "sr53",
       "text": "Dans quel univers se déroule « The Mandalorian » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Star Wars", "correct": true},
-        {"text": "Star Trek"},
-        {"text": "Marvel"},
-        {"text": "Dune"}
-      ]
+        {
+          "text": "Star Wars",
+          "correct": true
+        },
+        {
+          "text": "Star Trek"
+        },
+        {
+          "text": "Marvel"
+        },
+        {
+          "text": "Dune"
+        }
+      ],
+      "explication": "« The Mandalorian » (Disney+, 2019) se passe dans l'univers de Star Wars, quelques années après la chute de l'Empire."
     },
     {
       "id": "sr54",
       "text": "Que sont ces « rires en boîte » qu'on ajoute à certaines sitcoms ?",
       "seconds": 20,
       "choices": [
-        {"text": "Des sous-titres amusants"},
-        {"text": "Des bruitages d'orchestre"},
-        {"text": "Des rires de comédiens"},
-        {"text": "Des rires préenregistrés", "correct": true}
-      ]
+        {
+          "text": "Des sous-titres amusants"
+        },
+        {
+          "text": "Des bruitages d'orchestre"
+        },
+        {
+          "text": "Des rires de comédiens"
+        },
+        {
+          "text": "Des rires préenregistrés",
+          "correct": true
+        }
+      ],
+      "explication": "Les rires en boîte sont des rires enregistrés, ajoutés aux sitcoms pour souligner les blagues quand elles sont tournées sans public."
     },
     {
       "id": "sr55",
       "text": "Comment s'appelle la sœur de Ross dans « Friends » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Phoebe"},
-        {"text": "Rachel"},
-        {"text": "Janice"},
-        {"text": "Monica", "correct": true}
-      ]
+        {
+          "text": "Phoebe"
+        },
+        {
+          "text": "Rachel"
+        },
+        {
+          "text": "Janice"
+        },
+        {
+          "text": "Monica",
+          "correct": true
+        }
+      ],
+      "explication": "Monica Geller est la petite sœur de Ross dans « Friends ». Phoebe est une amie et Rachel, la compagne de Ross."
     },
     {
       "id": "sr56",
       "text": "Lesquels de ces personnages sont des enquêteurs de fiction ?",
       "seconds": 25,
       "choices": [
-        {"text": "Don Draper"},
-        {"text": "Sheldon Cooper"},
-        {"text": "Kojak", "correct": true},
-        {"text": "Tony Soprano"},
-        {"text": "Hercule Poirot", "correct": true},
-        {"text": "Miss Marple", "correct": true}
-      ]
+        {
+          "text": "Don Draper"
+        },
+        {
+          "text": "Sheldon Cooper"
+        },
+        {
+          "text": "Kojak",
+          "correct": true
+        },
+        {
+          "text": "Tony Soprano"
+        },
+        {
+          "text": "Hercule Poirot",
+          "correct": true
+        },
+        {
+          "text": "Miss Marple",
+          "correct": true
+        }
+      ],
+      "explication": "Kojak, Hercule Poirot et Miss Marple mènent des enquêtes. Don Draper est publicitaire, Sheldon Cooper physicien et Tony Soprano chef mafieux."
     },
     {
       "id": "sr57",
       "text": "Quel personnage lance « Bazinga ! » dans « The Big Bang Theory » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Howard Wolowitz"},
-        {"text": "Leonard Hofstadter"},
-        {"text": "Sheldon Cooper", "correct": true},
-        {"text": "Raj Koothrappali"}
-      ]
+        {
+          "text": "Howard Wolowitz"
+        },
+        {
+          "text": "Leonard Hofstadter"
+        },
+        {
+          "text": "Sheldon Cooper",
+          "correct": true
+        },
+        {
+          "text": "Raj Koothrappali"
+        }
+      ],
+      "explication": "Sheldon Cooper, physicien théoricien, lance « Bazinga ! » pour signaler qu'il vient de faire une blague ou un canular."
     },
     {
       "id": "sr58",
       "text": "Quelle série britannique d'anthologie imagine les dérives des nouvelles technologies ?",
       "seconds": 20,
       "choices": [
-        {"text": "Utopia"},
-        {"text": "Black Mirror", "correct": true},
-        {"text": "Years and Years"},
-        {"text": "Misfits"}
-      ]
+        {
+          "text": "Utopia"
+        },
+        {
+          "text": "Black Mirror",
+          "correct": true
+        },
+        {
+          "text": "Years and Years"
+        },
+        {
+          "text": "Misfits"
+        }
+      ],
+      "explication": "Créée par Charlie Brooker en 2011, « Black Mirror » est une anthologie d'épisodes indépendants sur les dérives de la technologie."
     },
     {
       "id": "sr59",
       "text": "Quelle série suit l'agent de la CIA Carrie Mathison ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le Bureau des légendes"},
-        {"text": "Homeland", "correct": true},
-        {"text": "24 heures chrono"},
-        {"text": "Alias"}
-      ]
+        {
+          "text": "Le Bureau des légendes"
+        },
+        {
+          "text": "Homeland",
+          "correct": true
+        },
+        {
+          "text": "24 heures chrono"
+        },
+        {
+          "text": "Alias"
+        }
+      ],
+      "explication": "Carrie Mathison, agent de la CIA, est jouée par Claire Danes dans « Homeland », série lancée en 2011 sur Showtime."
     },
     {
       "id": "sr60",
       "text": "Quel service est au cœur du « Bureau des légendes » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Interpol"},
-        {"text": "Le GIGN"},
-        {"text": "La DGSE", "correct": true},
-        {"text": "Le RAID"}
-      ]
+        {
+          "text": "Interpol"
+        },
+        {
+          "text": "Le GIGN"
+        },
+        {
+          "text": "La DGSE",
+          "correct": true
+        },
+        {
+          "text": "Le RAID"
+        }
+      ],
+      "explication": "« Le Bureau des légendes » montre la DGSE, le service du renseignement extérieur français, et ses agents infiltrés à l'étranger."
     },
     {
       "id": "sr61",
       "text": "Quelle série se déroule à Birmingham avec des casquettes plates ?",
       "seconds": 20,
       "choices": [
-        {"text": "Sherlock"},
-        {"text": "Downton Abbey"},
-        {"text": "Peaky Blinders", "correct": true},
-        {"text": "Black Mirror"}
-      ]
+        {
+          "text": "Sherlock"
+        },
+        {
+          "text": "Downton Abbey"
+        },
+        {
+          "text": "Peaky Blinders",
+          "correct": true
+        },
+        {
+          "text": "Black Mirror"
+        }
+      ],
+      "explication": "« Peaky Blinders » se passe à Birmingham après la Première Guerre mondiale. Le nom vient des casquettes plates des membres du gang."
     },
     {
       "id": "sr62",
       "text": "Lesquels de ces mots désignent des éléments d'une série ?",
       "seconds": 25,
       "choices": [
-        {"text": "Épisode", "correct": true},
-        {"text": "Penalty"},
-        {"text": "Saison", "correct": true},
-        {"text": "Mi-temps"}
-      ]
+        {
+          "text": "Épisode",
+          "correct": true
+        },
+        {
+          "text": "Penalty"
+        },
+        {
+          "text": "Saison",
+          "correct": true
+        },
+        {
+          "text": "Mi-temps"
+        }
+      ],
+      "explication": "Un épisode et une saison sont des unités d'une série. Un penalty et une mi-temps appartiennent au vocabulaire du football."
     },
     {
       "id": "sr64",
       "text": "Quelle série est adaptée des romans d'Andrzej Sapkowski ?",
       "seconds": 15,
       "choices": [
-        {"text": "Merlin"},
-        {"text": "The Witcher", "correct": true},
-        {"text": "Shadow and Bone"},
-        {"text": "Vikings"}
-      ]
+        {
+          "text": "Merlin"
+        },
+        {
+          "text": "The Witcher",
+          "correct": true
+        },
+        {
+          "text": "Shadow and Bone"
+        },
+        {
+          "text": "Vikings"
+        }
+      ],
+      "explication": "Andrzej Sapkowski a écrit la saga du sorceleur Geralt de Riv, adaptée par Netflix en 2019 sous le titre « The Witcher »."
     },
     {
       "id": "sr65",
       "text": "Quelle chaîne américaine diffuse « Game of Thrones » ?",
       "seconds": 15,
       "choices": [
-        {"text": "HBO", "correct": true},
-        {"text": "Netflix"},
-        {"text": "AMC"},
-        {"text": "Showtime"}
-      ]
+        {
+          "text": "HBO",
+          "correct": true
+        },
+        {
+          "text": "Netflix"
+        },
+        {
+          "text": "AMC"
+        },
+        {
+          "text": "Showtime"
+        }
+      ],
+      "explication": "HBO produit et diffuse « Game of Thrones » de 2011 à 2019. Cette chaîne câblée américaine est aussi celle des « Soprano »."
     },
     {
       "id": "sr66",
       "text": "Quelle série de zombies, adaptée d'un comics, suit le shérif Rick Grimes ?",
       "seconds": 20,
       "choices": [
-        {"text": "The Walking Dead", "correct": true},
-        {"text": "Black Summer"},
-        {"text": "Santa Clarita Diet"},
-        {"text": "Z Nation"}
-      ]
+        {
+          "text": "The Walking Dead",
+          "correct": true
+        },
+        {
+          "text": "Black Summer"
+        },
+        {
+          "text": "Santa Clarita Diet"
+        },
+        {
+          "text": "Z Nation"
+        }
+      ],
+      "explication": "« The Walking Dead », sur AMC depuis 2010, adapte le comics de Robert Kirkman où le shérif Rick Grimes se réveille dans un monde de zombies."
     },
     {
       "id": "sr67",
       "text": "Laquelle de ces séries n'est pas une série d'animation ?",
       "seconds": 20,
       "choices": [
-        {"text": "South Park"},
-        {"text": "Les Simpson"},
-        {"text": "Rick et Morty"},
-        {"text": "Futurama"},
-        {"text": "Friends", "correct": true},
-        {"text": "Bob l'éponge"}
-      ]
+        {
+          "text": "South Park"
+        },
+        {
+          "text": "Les Simpson"
+        },
+        {
+          "text": "Rick et Morty"
+        },
+        {
+          "text": "Futurama"
+        },
+        {
+          "text": "Friends",
+          "correct": true
+        },
+        {
+          "text": "Bob l'éponge"
+        }
+      ],
+      "explication": "Friends est la seule série de la liste avec des acteurs réels. South Park, Les Simpson, Rick et Morty, Futurama et Bob l'éponge sont animées."
     },
     {
       "id": "sr68",
       "text": "Lesquelles de ces plateformes proposent des séries en streaming ?",
       "seconds": 25,
       "choices": [
-        {"text": "Spotify"},
-        {"text": "Shazam"},
-        {"text": "Netflix", "correct": true},
-        {"text": "Prime Video", "correct": true},
-        {"text": "Deezer"},
-        {"text": "Disney+", "correct": true}
-      ]
+        {
+          "text": "Spotify"
+        },
+        {
+          "text": "Shazam"
+        },
+        {
+          "text": "Netflix",
+          "correct": true
+        },
+        {
+          "text": "Prime Video",
+          "correct": true
+        },
+        {
+          "text": "Deezer"
+        },
+        {
+          "text": "Disney+",
+          "correct": true
+        }
+      ],
+      "explication": "Netflix, Prime Video et Disney+ proposent des séries en streaming. Spotify, Shazam et Deezer sont des services de musique."
     },
     {
       "id": "sr69",
       "text": "Quelle série a pour héroïne le docteur Meredith Grey ?",
       "seconds": 20,
       "choices": [
-        {"text": "Urgences"},
-        {"text": "New Amsterdam"},
-        {"text": "Chicago Hope"},
-        {"text": "Scrubs"},
-        {"text": "Dr House"},
-        {"text": "Grey's Anatomy", "correct": true}
-      ]
+        {
+          "text": "Urgences"
+        },
+        {
+          "text": "New Amsterdam"
+        },
+        {
+          "text": "Chicago Hope"
+        },
+        {
+          "text": "Scrubs"
+        },
+        {
+          "text": "Dr House"
+        },
+        {
+          "text": "Grey's Anatomy",
+          "correct": true
+        }
+      ],
+      "explication": "« Grey's Anatomy », créée par Shonda Rhimes en 2005, suit Meredith Grey, interne au Seattle Grace Hospital."
     },
     {
       "id": "sr70",
       "text": "Quelle série historique suit le Viking Ragnar Lothbrok ?",
       "seconds": 20,
       "choices": [
-        {"text": "The Last Kingdom"},
-        {"text": "Les Tudors"},
-        {"text": "Vikings", "correct": true},
-        {"text": "Rome"}
-      ]
+        {
+          "text": "The Last Kingdom"
+        },
+        {
+          "text": "Les Tudors"
+        },
+        {
+          "text": "Vikings",
+          "correct": true
+        },
+        {
+          "text": "Rome"
+        }
+      ],
+      "explication": "« Vikings » raconte les aventures de Ragnar Lothbrok, héros légendaire scandinave, sur la chaîne History à partir de 2013."
     },
     {
       "id": "sr71",
       "text": "Qui n'est pas l'un des six amis de « Friends » ?",
       "seconds": 20,
       "choices": [
-        {"text": "Ross Geller"},
-        {"text": "Phoebe Buffay"},
-        {"text": "Monica Geller"},
-        {"text": "Leonard Hofstadter", "correct": true},
-        {"text": "Chandler Bing"},
-        {"text": "Joey Tribbiani"}
-      ]
+        {
+          "text": "Ross Geller"
+        },
+        {
+          "text": "Phoebe Buffay"
+        },
+        {
+          "text": "Monica Geller"
+        },
+        {
+          "text": "Leonard Hofstadter",
+          "correct": true
+        },
+        {
+          "text": "Chandler Bing"
+        },
+        {
+          "text": "Joey Tribbiani"
+        }
+      ],
+      "explication": "Leonard Hofstadter vient de « The Big Bang Theory ». Les six amis de « Friends » sont Ross, Rachel, Monica, Chandler, Joey et Phoebe."
     },
     {
       "id": "sr72",
       "text": "Laquelle de ces séries est une série française ?",
       "seconds": 20,
       "choices": [
-        {"text": "Sherlock"},
-        {"text": "Les Revenants", "correct": true},
-        {"text": "Narcos"},
-        {"text": "Mad Men"},
-        {"text": "Dark"},
-        {"text": "Lost"}
-      ]
+        {
+          "text": "Sherlock"
+        },
+        {
+          "text": "Les Revenants",
+          "correct": true
+        },
+        {
+          "text": "Narcos"
+        },
+        {
+          "text": "Mad Men"
+        },
+        {
+          "text": "Dark"
+        },
+        {
+          "text": "Lost"
+        }
+      ],
+      "explication": "« Les Revenants » est une série française de Canal+ (2012), dans laquelle des morts réapparaissent dans une ville de montagne."
     },
     {
       "id": "sr73",
       "text": "Lesquelles de ces séries se déroulent à New York ?",
       "seconds": 25,
       "choices": [
-        {"text": "Breaking Bad"},
-        {"text": "Gossip Girl", "correct": true},
-        {"text": "Twin Peaks"},
-        {"text": "Seinfeld", "correct": true}
-      ]
+        {
+          "text": "Breaking Bad"
+        },
+        {
+          "text": "Gossip Girl",
+          "correct": true
+        },
+        {
+          "text": "Twin Peaks"
+        },
+        {
+          "text": "Seinfeld",
+          "correct": true
+        }
+      ],
+      "explication": "Gossip Girl suit des lycéens de l'Upper East Side et Seinfeld, un humoriste de Manhattan. Breaking Bad se passe à Albuquerque et Twin Peaks, dans l'État de Washington."
     },
     {
       "id": "sr74",
       "text": "Quelle série suit une lycéenne tueuse de vampires ?",
       "seconds": 20,
       "choices": [
-        {"text": "True Blood"},
-        {"text": "Buffy contre les vampires", "correct": true},
-        {"text": "Charmed"},
-        {"text": "Vampire Diaries"}
-      ]
+        {
+          "text": "True Blood"
+        },
+        {
+          "text": "Buffy contre les vampires",
+          "correct": true
+        },
+        {
+          "text": "Charmed"
+        },
+        {
+          "text": "Vampire Diaries"
+        }
+      ],
+      "explication": "Créée par Joss Whedon, « Buffy contre les vampires » (1997-2003) suit Buffy Summers, tueuse choisie pour combattre les vampires de Sunnydale."
     },
     {
       "id": "sr75",
       "text": "Quelle série est un spin-off de « Breaking Bad » ?",
       "seconds": 20,
       "choices": [
-        {"text": "Fargo"},
-        {"text": "Narcos"},
-        {"text": "Better Call Saul", "correct": true},
-        {"text": "Ozark"},
-        {"text": "The Wire"},
-        {"text": "Dexter"}
-      ]
+        {
+          "text": "Fargo"
+        },
+        {
+          "text": "Narcos"
+        },
+        {
+          "text": "Better Call Saul",
+          "correct": true
+        },
+        {
+          "text": "Ozark"
+        },
+        {
+          "text": "The Wire"
+        },
+        {
+          "text": "Dexter"
+        }
+      ],
+      "explication": "« Better Call Saul » (2015-2022) est la préquelle de Breaking Bad : elle raconte comment l'avocat Jimmy McGill devient Saul Goodman."
     },
     {
       "id": "sr76",
       "text": "« Friends » compte dix saisons.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "« Friends » a été diffusée de 1994 à 2004 sur NBC, pendant dix saisons et 236 épisodes."
     },
     {
       "id": "sr77",
       "text": "« Kaamelott » a été créée par Alexandre Astier.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Alexandre Astier a créé, écrit et réalisé « Kaamelott », où il joue aussi le rôle du roi Arthur."
     },
     {
       "id": "sr78",
       "text": "L'action de « Stranger Things » se déroule dans les années 1980.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "L'intrigue de « Stranger Things » commence en novembre 1983 ; musique, vêtements et références de la décennie sont partout dans la série."
     },
     {
       "id": "sr79",
       "text": "« Les Soprano » se déroule dans le New Jersey.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Tony Soprano habite North Caldwell, dans le New Jersey, et dirige une famille mafieuse qui y est basée."
     },
     {
       "id": "sr80",
       "text": "« Game of Thrones » est une série originale Netflix.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "« Game of Thrones » est une production de HBO, diffusée de 2011 à 2019. Netflix n'en a jamais été le producteur."
     },
     {
       "id": "sr81",
       "text": "Comment s'appelle le partenaire de Walter White, joué par Aaron Paul ?",
       "seconds": 15,
       "choices": [
-        {"text": "Jesse Pinkman", "correct": true},
-        {"text": "Hank Schrader"},
-        {"text": "Saul Goodman"},
-        {"text": "Gus Fring"}
-      ]
+        {
+          "text": "Jesse Pinkman",
+          "correct": true
+        },
+        {
+          "text": "Hank Schrader"
+        },
+        {
+          "text": "Saul Goodman"
+        },
+        {
+          "text": "Gus Fring"
+        }
+      ],
+      "explication": "Jesse Pinkman, ancien élève de Walter White, devient son associé dans la fabrication de méthamphétamine. Aaron Paul l'incarne."
     },
     {
       "id": "sr82",
       "text": "Comment s'appelle la mère de la famille dans « Les Simpson » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Patty"},
-        {"text": "Lois"},
-        {"text": "Wilma"},
-        {"text": "Marge", "correct": true}
-      ]
+        {
+          "text": "Patty"
+        },
+        {
+          "text": "Lois"
+        },
+        {
+          "text": "Wilma"
+        },
+        {
+          "text": "Marge",
+          "correct": true
+        }
+      ],
+      "explication": "Marge Simpson, aux cheveux bleus, est l'épouse d'Homer et la mère de Bart, Lisa et Maggie. Patty est sa sœur."
     },
     {
       "id": "sr83",
       "text": "Quel personnage de « How I Met Your Mother » est célèbre pour son « Légen... attendez... daire » ?",
       "seconds": 20,
       "choices": [
-        {"text": "Ted Mosby"},
-        {"text": "Marshall Eriksen"},
-        {"text": "Barney Stinson", "correct": true},
-        {"text": "Robin Scherbatsky"}
-      ]
+        {
+          "text": "Ted Mosby"
+        },
+        {
+          "text": "Marshall Eriksen"
+        },
+        {
+          "text": "Barney Stinson",
+          "correct": true
+        },
+        {
+          "text": "Robin Scherbatsky"
+        }
+      ],
+      "explication": "Barney Stinson, joué par Neil Patrick Harris, s'enthousiasme pour tout ce qui est « légen... attendez-le... daire ! »."
     },
     {
       "id": "sr84",
       "text": "Comment s'appelle le patron dans la version américaine de « The Office » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Dwight Schrute"},
-        {"text": "Michael Scott", "correct": true},
-        {"text": "Jim Halpert"},
-        {"text": "David Brent"}
-      ]
+        {
+          "text": "Dwight Schrute"
+        },
+        {
+          "text": "Michael Scott",
+          "correct": true
+        },
+        {
+          "text": "Jim Halpert"
+        },
+        {
+          "text": "David Brent"
+        }
+      ],
+      "explication": "Michael Scott, joué par Steve Carell, est le directeur de la succursale de Scranton de Dunder Mifflin. David Brent est son équivalent britannique."
     },
     {
       "id": "sr85",
       "text": "Quel acteur joue Sherlock Holmes dans la série « Sherlock » de la BBC ?",
       "seconds": 15,
       "choices": [
-        {"text": "Benedict Cumberbatch", "correct": true},
-        {"text": "Martin Freeman"},
-        {"text": "Jonny Lee Miller"},
-        {"text": "Robert Downey Jr."}
-      ]
+        {
+          "text": "Benedict Cumberbatch",
+          "correct": true
+        },
+        {
+          "text": "Martin Freeman"
+        },
+        {
+          "text": "Jonny Lee Miller"
+        },
+        {
+          "text": "Robert Downey Jr."
+        }
+      ],
+      "explication": "Benedict Cumberbatch joue Sherlock Holmes dans la série de la BBC lancée en 2010 ; Martin Freeman y joue le docteur Watson."
     },
     {
       "id": "sr86",
       "text": "Quel personnage de « Game of Thrones » est surnommé « le Lutin » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Jaime Lannister"},
-        {"text": "Jon Snow"},
-        {"text": "Samwell Tarly"},
-        {"text": "Tyrion Lannister", "correct": true}
-      ]
+        {
+          "text": "Jaime Lannister"
+        },
+        {
+          "text": "Jon Snow"
+        },
+        {
+          "text": "Samwell Tarly"
+        },
+        {
+          "text": "Tyrion Lannister",
+          "correct": true
+        }
+      ],
+      "explication": "Tyrion Lannister, joué par Peter Dinklage, est un nain surnommé « le Lutin ». Il est le frère de Cersei et de Jaime."
     },
     {
       "id": "sr87",
       "text": "Comment s'appelle la « mère des dragons » dans « Game of Thrones » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Cersei Lannister"},
-        {"text": "Sansa Stark"},
-        {"text": "Daenerys Targaryen", "correct": true},
-        {"text": "Arya Stark"}
-      ]
+        {
+          "text": "Cersei Lannister"
+        },
+        {
+          "text": "Sansa Stark"
+        },
+        {
+          "text": "Daenerys Targaryen",
+          "correct": true
+        },
+        {
+          "text": "Arya Stark"
+        }
+      ],
+      "explication": "Daenerys Targaryen élève trois dragons, Drogon, Rhaegal et Viserion, d'où son titre de « Mère des dragons »."
     },
     {
       "id": "sr88",
       "text": "À quel jeu de rôle jouent les enfants dans « Stranger Things » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Warhammer"},
-        {"text": "Donjons & Dragons", "correct": true},
-        {"text": "Magic"},
-        {"text": "Pokémon"}
-      ]
+        {
+          "text": "Warhammer"
+        },
+        {
+          "text": "Donjons & Dragons",
+          "correct": true
+        },
+        {
+          "text": "Magic"
+        },
+        {
+          "text": "Pokémon"
+        }
+      ],
+      "explication": "Mike, Dustin, Lucas et Will jouent à Donjons & Dragons ; ils en reprennent les noms de monstres, comme le Démogorgon."
     },
     {
       "id": "sr89",
       "text": "Quel numéro porte le joueur principal dans « Squid Game » ?",
       "seconds": 15,
       "choices": [
-        {"text": "456", "correct": true},
-        {"text": "067"},
-        {"text": "218"},
-        {"text": "001"}
-      ]
+        {
+          "text": "456",
+          "correct": true
+        },
+        {
+          "text": "067"
+        },
+        {
+          "text": "218"
+        },
+        {
+          "text": "001"
+        }
+      ],
+      "explication": "Seong Gi-hun, le héros de « Squid Game », porte le numéro 456 parmi les 456 joueurs. Le 001 est un joueur plus âgé."
     },
     {
       "id": "sr90",
       "text": "Quelle série Netflix de 2022 met en scène une jeune Addams ?",
       "seconds": 15,
       "choices": [
-        {"text": "Riverdale"},
-        {"text": "Sabrina"},
-        {"text": "Lucifer"},
-        {"text": "Mercredi", "correct": true}
-      ]
+        {
+          "text": "Riverdale"
+        },
+        {
+          "text": "Sabrina"
+        },
+        {
+          "text": "Lucifer"
+        },
+        {
+          "text": "Mercredi",
+          "correct": true
+        }
+      ],
+      "explication": "« Mercredi » (2022) est une série Netflix produite par Tim Burton ; Jenna Ortega y incarne Mercredi Addams à l'école Nevermore."
     },
     {
       "id": "sr91",
       "text": "Quel acteur joue Jon Snow dans « Game of Thrones » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Richard Madden"},
-        {"text": "Peter Dinklage"},
-        {"text": "Kit Harington", "correct": true},
-        {"text": "Emilia Clarke"}
-      ]
+        {
+          "text": "Richard Madden"
+        },
+        {
+          "text": "Peter Dinklage"
+        },
+        {
+          "text": "Kit Harington",
+          "correct": true
+        },
+        {
+          "text": "Emilia Clarke"
+        }
+      ],
+      "explication": "Kit Harington incarne Jon Snow, bâtard de la famille Stark qui rejoint la Garde de nuit. Peter Dinklage joue Tyrion."
     },
     {
       "id": "sr92",
       "text": "Quelle actrice joue Rachel Green dans « Friends » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Courteney Cox"},
-        {"text": "Jennifer Aniston", "correct": true},
-        {"text": "Lisa Kudrow"},
-        {"text": "Reese Witherspoon"}
-      ]
+        {
+          "text": "Courteney Cox"
+        },
+        {
+          "text": "Jennifer Aniston",
+          "correct": true
+        },
+        {
+          "text": "Lisa Kudrow"
+        },
+        {
+          "text": "Reese Witherspoon"
+        }
+      ],
+      "explication": "Jennifer Aniston joue Rachel Green, serveuse au Central Perk puis cadre dans la mode, rôle qui l'a fait connaître dans le monde entier."
     },
     {
       "id": "sr93",
       "text": "Comment s'appelle la petite dernière de la famille dans « Les Simpson » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Maggie", "correct": true},
-        {"text": "Lisa"},
-        {"text": "Patty"},
-        {"text": "Selma"}
-      ]
+        {
+          "text": "Maggie",
+          "correct": true
+        },
+        {
+          "text": "Lisa"
+        },
+        {
+          "text": "Patty"
+        },
+        {
+          "text": "Selma"
+        }
+      ],
+      "explication": "Maggie est le bébé de la famille Simpson, toujours avec sa tétine. Lisa est sa sœur aînée, Patty et Selma sont ses tantes."
     },
     {
       "id": "sr94",
       "text": "Comment s'appelle le patron de la centrale nucléaire dans « Les Simpson » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Moe"},
-        {"text": "Ned Flanders"},
-        {"text": "Krusty"},
-        {"text": "Monsieur Burns", "correct": true}
-      ]
+        {
+          "text": "Moe"
+        },
+        {
+          "text": "Ned Flanders"
+        },
+        {
+          "text": "Krusty"
+        },
+        {
+          "text": "Monsieur Burns",
+          "correct": true
+        }
+      ],
+      "explication": "Charles Montgomery Burns possède la centrale nucléaire de Springfield. Il est le patron d'Homer, qu'il ne reconnaît jamais."
     },
     {
       "id": "sr95",
       "text": "Comment s'appelle le petit être vert de « The Mandalorian » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Yoda"},
-        {"text": "Chewbacca"},
-        {"text": "Grogu", "correct": true},
-        {"text": "Ewok"}
-      ]
+        {
+          "text": "Yoda"
+        },
+        {
+          "text": "Chewbacca"
+        },
+        {
+          "text": "Grogu",
+          "correct": true
+        },
+        {
+          "text": "Ewok"
+        }
+      ],
+      "explication": "Grogu, surnommé « Baby Yoda » par les fans, est de la même espèce que Yoda. Il est confié au Mandalorien dans la série."
     },
     {
       "id": "sr96",
       "text": "Quelle série suit les luttes de pouvoir au sein d'une famille de milliardaires des médias ?",
       "seconds": 20,
       "choices": [
-        {"text": "Billions"},
-        {"text": "Succession", "correct": true},
-        {"text": "Mad Men"},
-        {"text": "House of Cards"}
-      ]
+        {
+          "text": "Billions"
+        },
+        {
+          "text": "Succession",
+          "correct": true
+        },
+        {
+          "text": "Mad Men"
+        },
+        {
+          "text": "House of Cards"
+        }
+      ],
+      "explication": "« Succession » (HBO, 2018-2023) suit la famille Roy, qui dirige le conglomérat de médias Waystar Royco."
     },
     {
       "id": "sr97",
       "text": "Quel politicien est incarné par Kevin Spacey dans « House of Cards » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Frank Underwood", "correct": true},
-        {"text": "Francis Urquhart"},
-        {"text": "Josiah Bartlet"},
-        {"text": "Selina Meyer"}
-      ]
+        {
+          "text": "Frank Underwood",
+          "correct": true
+        },
+        {
+          "text": "Francis Urquhart"
+        },
+        {
+          "text": "Josiah Bartlet"
+        },
+        {
+          "text": "Selina Meyer"
+        }
+      ],
+      "explication": "Kevin Spacey joue Frank Underwood, élu démocrate prêt à tout pour accéder au pouvoir dans l'adaptation américaine de « House of Cards »."
     },
     {
       "id": "sr98",
       "text": "Lesquelles sont des grandes maisons de « Game of Thrones » ?",
       "seconds": 25,
       "choices": [
-        {"text": "Stark", "correct": true},
-        {"text": "Corleone"},
-        {"text": "Weasley"},
-        {"text": "Skywalker"},
-        {"text": "Lannister", "correct": true},
-        {"text": "Targaryen", "correct": true}
-      ]
+        {
+          "text": "Stark",
+          "correct": true
+        },
+        {
+          "text": "Corleone"
+        },
+        {
+          "text": "Weasley"
+        },
+        {
+          "text": "Skywalker"
+        },
+        {
+          "text": "Lannister",
+          "correct": true
+        },
+        {
+          "text": "Targaryen",
+          "correct": true
+        }
+      ],
+      "explication": "Stark, Lannister et Targaryen sont des grandes maisons de Westeros. Corleone vient du « Parrain », Weasley de « Harry Potter », Skywalker de « Star Wars »."
     },
     {
       "id": "sr99",
       "text": "Lesquelles sont des séries produites par HBO ?",
       "seconds": 25,
       "choices": [
-        {"text": "Breaking Bad"},
-        {"text": "Sex and the City", "correct": true},
-        {"text": "Succession", "correct": true},
-        {"text": "Friends"},
-        {"text": "Les Soprano", "correct": true},
-        {"text": "Lost"}
-      ]
+        {
+          "text": "Breaking Bad"
+        },
+        {
+          "text": "Sex and the City",
+          "correct": true
+        },
+        {
+          "text": "Succession",
+          "correct": true
+        },
+        {
+          "text": "Friends"
+        },
+        {
+          "text": "Les Soprano",
+          "correct": true
+        },
+        {
+          "text": "Lost"
+        }
+      ],
+      "explication": "Sex and the City, Succession et Les Soprano sont des séries HBO. Breaking Bad est sur AMC, Friends sur NBC et Lost sur ABC."
     },
     {
       "id": "sr100",
       "text": "Lesquelles sont des séries de super-héros ?",
       "seconds": 25,
       "choices": [
-        {"text": "Daredevil", "correct": true},
-        {"text": "Narcos"},
-        {"text": "Mad Men"},
-        {"text": "Homeland"},
-        {"text": "Arrow", "correct": true},
-        {"text": "The Boys", "correct": true}
-      ]
+        {
+          "text": "Daredevil",
+          "correct": true
+        },
+        {
+          "text": "Narcos"
+        },
+        {
+          "text": "Mad Men"
+        },
+        {
+          "text": "Homeland"
+        },
+        {
+          "text": "Arrow",
+          "correct": true
+        },
+        {
+          "text": "The Boys",
+          "correct": true
+        }
+      ],
+      "explication": "Daredevil (Marvel), Arrow (DC) et The Boys (Prime Video) mettent en scène des super-héros. Narcos, Mad Men et Homeland n'en ont pas."
     },
     {
       "id": "sr101",
       "text": "Lesquelles sont des séries policières ?",
       "seconds": 25,
       "choices": [
-        {"text": "Les Experts", "correct": true},
-        {"text": "Mentalist", "correct": true},
-        {"text": "Grey's Anatomy"},
-        {"text": "NCIS", "correct": true},
-        {"text": "Gossip Girl"},
-        {"text": "Friends"}
-      ]
+        {
+          "text": "Les Experts",
+          "correct": true
+        },
+        {
+          "text": "Mentalist",
+          "correct": true
+        },
+        {
+          "text": "Grey's Anatomy"
+        },
+        {
+          "text": "NCIS",
+          "correct": true
+        },
+        {
+          "text": "Gossip Girl"
+        },
+        {
+          "text": "Friends"
+        }
+      ],
+      "explication": "Les Experts, Mentalist et NCIS tournent autour d'enquêtes criminelles. Grey's Anatomy est médicale, Gossip Girl et Friends sont des séries de vie sociale."
     },
     {
       "id": "sr102",
       "text": "Lesquelles sont des séries de science-fiction ?",
       "seconds": 25,
       "choices": [
-        {"text": "Mad Men"},
-        {"text": "Westworld", "correct": true},
-        {"text": "Seinfeld"},
-        {"text": "Dexter"},
-        {"text": "Fringe", "correct": true},
-        {"text": "Star Trek", "correct": true}
-      ]
+        {
+          "text": "Mad Men"
+        },
+        {
+          "text": "Westworld",
+          "correct": true
+        },
+        {
+          "text": "Seinfeld"
+        },
+        {
+          "text": "Dexter"
+        },
+        {
+          "text": "Fringe",
+          "correct": true
+        },
+        {
+          "text": "Star Trek",
+          "correct": true
+        }
+      ],
+      "explication": "Westworld, Fringe et Star Trek sont de la science-fiction. Mad Men, Seinfeld et Dexter n'ont ni voyages dans l'espace ni technologies fictives."
     },
     {
       "id": "sr103",
       "text": "Lesquelles sont des séries d'animation ?",
       "seconds": 25,
       "choices": [
-        {"text": "Vikings"},
-        {"text": "South Park", "correct": true},
-        {"text": "Futurama", "correct": true},
-        {"text": "Friends"},
-        {"text": "Lost"},
-        {"text": "Les Simpson", "correct": true}
-      ]
+        {
+          "text": "Vikings"
+        },
+        {
+          "text": "South Park",
+          "correct": true
+        },
+        {
+          "text": "Futurama",
+          "correct": true
+        },
+        {
+          "text": "Friends"
+        },
+        {
+          "text": "Lost"
+        },
+        {
+          "text": "Les Simpson",
+          "correct": true
+        }
+      ],
+      "explication": "South Park, Futurama et Les Simpson sont des séries animées. Vikings, Friends et Lost sont jouées par des acteurs."
     },
     {
       "id": "sr104",
       "text": "Lesquels sont des personnages des « Simpson » ?",
       "seconds": 25,
       "choices": [
-        {"text": "Stan Smith"},
-        {"text": "Peter Griffin"},
-        {"text": "Ned Flanders", "correct": true},
-        {"text": "Fry"},
-        {"text": "Moe", "correct": true},
-        {"text": "Homer", "correct": true}
-      ]
+        {
+          "text": "Stan Smith"
+        },
+        {
+          "text": "Peter Griffin"
+        },
+        {
+          "text": "Ned Flanders",
+          "correct": true
+        },
+        {
+          "text": "Fry"
+        },
+        {
+          "text": "Moe",
+          "correct": true
+        },
+        {
+          "text": "Homer",
+          "correct": true
+        }
+      ],
+      "explication": "Ned Flanders, Moe et Homer habitent Springfield. Stan Smith vient d'« American Dad », Peter Griffin de « Family Guy » et Fry de « Futurama »."
+    },
+    {
+      "id": "sr105",
+      "text": "Dans quelle ville de Pennsylvanie se situe l'entreprise de « The Office » US ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Scranton",
+          "correct": true
+        },
+        {
+          "text": "Albany"
+        },
+        {
+          "text": "Buffalo"
+        }
+      ],
+      "explication": "Dunder Mifflin est installée à Scranton, en Pennsylvanie, ville réelle où la série a été située même si elle est tournée en Californie."
+    },
+    {
+      "id": "sr106",
+      "text": "Dans « Lost », comment les héros se retrouvent-ils sur l'île ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Un naufrage"
+        },
+        {
+          "text": "Un crash d'avion",
+          "correct": true
+        },
+        {
+          "text": "Un incendie"
+        },
+        {
+          "text": "Une tempête de sable"
+        }
+      ],
+      "explication": "Le vol Oceanic 815 s'écrase sur une île mystérieuse du Pacifique ; les survivants y restent bloqués pendant toute la série."
+    },
+    {
+      "id": "sr107",
+      "text": "Qui a créé « Les Simpson » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Seth MacFarlane"
+        },
+        {
+          "text": "Trey Parker"
+        },
+        {
+          "text": "Matt Groening",
+          "correct": true
+        },
+        {
+          "text": "Mike Judge"
+        }
+      ],
+      "explication": "Matt Groening a imaginé la famille en 1987 pour des courts-métrages ; la série a débuté en 1989 sur Fox. Seth MacFarlane a créé « Family Guy »."
+    },
+    {
+      "id": "sr108",
+      "text": "Quel acteur joue le docteur Watson dans la série « Sherlock » de la BBC ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Mark Gatiss"
+        },
+        {
+          "text": "Andrew Scott"
+        },
+        {
+          "text": "Martin Freeman",
+          "correct": true
+        },
+        {
+          "text": "Benedict Cumberbatch"
+        }
+      ],
+      "explication": "Martin Freeman est le docteur John Watson, colocataire de Sherlock. Benedict Cumberbatch joue Holmes et Andrew Scott joue Moriarty."
+    },
+    {
+      "id": "sr109",
+      "text": "Sur quelle chaîne ont été diffusées les deux premières saisons de « Black Mirror » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "ITV"
+        },
+        {
+          "text": "Channel 4",
+          "correct": true
+        },
+        {
+          "text": "BBC One"
+        }
+      ],
+      "explication": "Channel 4 a diffusé les saisons 1 et 2 (2011-2014) ; Netflix a ensuite racheté la série à partir de la saison 3, en 2016."
+    },
+    {
+      "id": "sr110",
+      "text": "De quelle couleur est la méthamphétamine de Walter White dans « Breaking Bad » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Blanche"
+        },
+        {
+          "text": "Bleue",
+          "correct": true
+        },
+        {
+          "text": "Verte"
+        },
+        {
+          "text": "Rouge"
+        }
+      ],
+      "explication": "Sa pureté est exceptionnelle et lui donne une teinte bleutée, qui devient sa marque de fabrique et fait sa réputation."
+    },
+    {
+      "id": "sr111",
+      "text": "Quel est le vrai nom de Saul Goodman dans « Better Call Saul » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Chuck McGill"
+        },
+        {
+          "text": "Howard Hamlin"
+        },
+        {
+          "text": "Jimmy McGill",
+          "correct": true
+        },
+        {
+          "text": "Mike Ehrmantraut"
+        }
+      ],
+      "explication": "Saul Goodman est le nom d'avocat de James « Jimmy » McGill. Chuck est son frère aîné, Howard est un associé de Chuck, Mike est un ancien policier."
+    },
+    {
+      "id": "sr112",
+      "text": "Comment s'appelle le continent situé à l'est de Westeros dans « Game of Thrones » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Essos",
+          "correct": true
+        },
+        {
+          "text": "Ulthos"
+        },
+        {
+          "text": "Sothoryos"
+        }
+      ],
+      "explication": "Essos s'étend à l'est du détroit qui le sépare de Westeros ; on y trouve notamment les cités libres et Meereen. Sothoryos est situé plus au sud."
+    },
+    {
+      "id": "sr113",
+      "text": "Quel acteur joue Assane Diop dans la série « Lupin » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Jean Dujardin"
+        },
+        {
+          "text": "Omar Sy",
+          "correct": true
+        },
+        {
+          "text": "Vincent Cassel"
+        },
+        {
+          "text": "Jamel Debbouze"
+        }
+      ],
+      "explication": "Omar Sy incarne Assane Diop, qui s'inspire d'Arsène Lupin pour venger son père. La série est disponible sur Netflix depuis 2021."
+    },
+    {
+      "id": "sr114",
+      "text": "Comment s'appelle le bar où se retrouvent les amis de « How I Met Your Mother » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Paddy's Pub"
+        },
+        {
+          "text": "Central Perk"
+        },
+        {
+          "text": "MacLaren's",
+          "correct": true
+        }
+      ],
+      "explication": "Le MacLaren's est un pub de New York où Ted, Marshall, Lily, Barney et Robin se retrouvent. Central Perk est le café de « Friends »."
+    },
+    {
+      "id": "sr115",
+      "text": "Quel est le nom du roi de Bretagne dans « Kaamelott » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Lancelot"
+        },
+        {
+          "text": "Perceval"
+        },
+        {
+          "text": "Arthur",
+          "correct": true
+        },
+        {
+          "text": "Léodagan"
+        }
+      ],
+      "explication": "Arthur est le roi de Bretagne, joué par Alexandre Astier. Léodagan est son beau-père, Perceval un chevalier simple d'esprit et Lancelot un autre chevalier."
+    },
+    {
+      "id": "sr116",
+      "text": "Sur quelle chaîne est diffusée « Scènes de ménages » ?",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "TF1"
+        },
+        {
+          "text": "France 2"
+        },
+        {
+          "text": "M6",
+          "correct": true
+        }
+      ],
+      "explication": "La série, adaptée d'une série espagnole, a été lancée sur M6 en 2009 et met en scène des couples dans de courtes saynètes."
+    },
+    {
+      "id": "sr117",
+      "text": "« Seinfeld » est souvent décrite comme « la série sur rien ».",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Cette formule vient de la série elle-même : Jerry Seinfeld et Larry David ont construit des épisodes autour de petits riens du quotidien."
+    },
+    {
+      "id": "sr118",
+      "text": "« Dallas » se déroule dans l'État du Texas.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "La série suit la famille Ewing, qui possède le ranch de Southfork près de Dallas, au Texas, et s'appuie sur le commerce du pétrole."
+    },
+    {
+      "id": "sr119",
+      "text": "« Doctor Who » existe depuis 1963.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le premier épisode de la série britannique a été diffusé par la BBC en novembre 1963 ; elle est revenue en 2005 après une interruption."
+    },
+    {
+      "id": "sr120",
+      "text": "Tim Burton a réalisé plusieurs épisodes de « Mercredi ».",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Tim Burton a réalisé quatre épisodes de la première saison de la série Netflix et en est aussi producteur exécutif."
+    },
+    {
+      "id": "sr121",
+      "text": "La série « Dark » compte trois saisons.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "« Dark » a été diffusée sur Netflix en trois saisons, de 2017 à 2020, avec une intrigue qui se termine à la fin de la troisième."
+    },
+    {
+      "id": "sr122",
+      "text": "« Breaking Bad » compte sept saisons.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "« Breaking Bad » s'est arrêtée à cinq saisons, de 2008 à 2013, soit 62 épisodes au total."
+    },
+    {
+      "id": "sr123",
+      "text": "« The Boys » est diffusée sur Prime Video.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Cette série de super-héros cyniques, adaptée du comics de Garth Ennis et Darick Robertson, est produite par Amazon pour Prime Video depuis 2019."
+    },
+    {
+      "id": "sr124",
+      "text": "Quelle actrice joue Mercredi Addams dans la série de 2022 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Millie Bobby Brown"
+        },
+        {
+          "text": "Emma Myers"
+        },
+        {
+          "text": "Jenna Ortega",
+          "correct": true
+        },
+        {
+          "text": "Sophie Turner"
+        }
+      ],
+      "explication": "Jenna Ortega incarne Mercredi et a aussi participé à la chorégraphie de la scène de danse devenue virale en 2022."
+    },
+    {
+      "id": "sr125",
+      "text": "Quelle actrice joue Daenerys Targaryen dans « Game of Thrones » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Emilia Clarke",
+          "correct": true
+        },
+        {
+          "text": "Maisie Williams"
+        },
+        {
+          "text": "Lena Headey"
+        },
+        {
+          "text": "Sophie Turner"
+        }
+      ],
+      "explication": "Emilia Clarke est Daenerys, la Mère des dragons. Sophie Turner joue Sansa, Maisie Williams joue Arya et Lena Headey, Cersei."
+    },
+    {
+      "id": "sr126",
+      "text": "Quel acteur joue Joey Tribbiani dans « Friends » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Matthew Perry"
+        },
+        {
+          "text": "David Schwimmer"
+        },
+        {
+          "text": "Matt LeBlanc",
+          "correct": true
+        }
+      ],
+      "explication": "Matt LeBlanc est Joey, acteur au chômage et grand amateur de sandwichs. Matthew Perry joue Chandler et David Schwimmer joue Ross."
+    },
+    {
+      "id": "sr127",
+      "text": "Quel acteur joue Sheldon Cooper dans « The Big Bang Theory » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Kunal Nayyar"
+        },
+        {
+          "text": "Jim Parsons",
+          "correct": true
+        },
+        {
+          "text": "Simon Helberg"
+        },
+        {
+          "text": "Johnny Galecki"
+        }
+      ],
+      "explication": "Jim Parsons incarne Sheldon et a remporté quatre Emmy pour ce rôle. Johnny Galecki joue Leonard, Simon Helberg joue Howard."
+    },
+    {
+      "id": "sr128",
+      "text": "Quel est le thème du parc d'attractions de « Westworld » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Far West",
+          "correct": true
+        },
+        {
+          "text": "Le Moyen Âge"
+        },
+        {
+          "text": "La préhistoire"
+        }
+      ],
+      "explication": "Les visiteurs paient pour vivre des aventures dans un Far West peuplé d'androïdes ; le titre de la série est le nom du parc."
+    },
+    {
+      "id": "sr129",
+      "text": "Quel est le métier de Dexter Morgan dans la série « Dexter » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Journaliste"
+        },
+        {
+          "text": "Avocat"
+        },
+        {
+          "text": "Médecin légiste"
+        },
+        {
+          "text": "Expert en taches de sang",
+          "correct": true
+        }
+      ],
+      "explication": "Dexter est analyste en traces de sang pour la police de Miami. Il mène en parallèle une double vie de tueur justicier."
+    },
+    {
+      "id": "sr130",
+      "text": "Dans quelle série trouve-t-on l'avocat Harvey Specter ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Boston Legal"
+        },
+        {
+          "text": "Ally McBeal"
+        },
+        {
+          "text": "Suits",
+          "correct": true
+        },
+        {
+          "text": "The Good Wife"
+        }
+      ],
+      "explication": "Harvey Specter, joué par Gabriel Macht, est un brillant avocat d'affaires new-yorkais. Il engage Mike Ross, qui n'a jamais été reçu au barreau."
+    },
+    {
+      "id": "sr131",
+      "text": "Qui joue Pablo Escobar dans la série « Narcos » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Benicio del Toro"
+        },
+        {
+          "text": "Javier Bardem"
+        },
+        {
+          "text": "Pedro Pascal"
+        },
+        {
+          "text": "Wagner Moura",
+          "correct": true
+        }
+      ],
+      "explication": "Wagner Moura, acteur brésilien, joue Escobar dans les deux premières saisons. Pedro Pascal y joue l'agent Javier Peña."
+    },
+    {
+      "id": "sr132",
+      "text": "Quelle série Netflix de 2020 suit une prodige des échecs, Beth Harmon ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Sex Education"
+        },
+        {
+          "text": "Bridgerton"
+        },
+        {
+          "text": "Ozark"
+        },
+        {
+          "text": "Le Jeu de la dame",
+          "correct": true
+        }
+      ],
+      "explication": "« Le Jeu de la dame », adaptée du roman de Walter Tevis, a rendu les échecs très populaires. Anya Taylor-Joy joue Beth Harmon."
+    },
+    {
+      "id": "sr133",
+      "text": "Quelle série suit une jeune Américaine qui s'installe à Paris pour son travail ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Younger"
+        },
+        {
+          "text": "Bridgerton"
+        },
+        {
+          "text": "Gossip Girl"
+        },
+        {
+          "text": "Emily in Paris",
+          "correct": true
+        }
+      ],
+      "explication": "« Emily in Paris », avec Lily Collins, a été lancée sur Netflix en 2020. Elle y est chargée du marketing d'une agence française."
+    },
+    {
+      "id": "sr134",
+      "text": "Quelle série d'anthologie met en scène Rust Cohle et Marty Hart dans sa saison 1 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "True Detective",
+          "correct": true
+        },
+        {
+          "text": "Mindhunter"
+        },
+        {
+          "text": "Fargo"
+        },
+        {
+          "text": "American Horror Story"
+        }
+      ],
+      "explication": "Matthew McConaughey et Woody Harrelson jouent les deux inspecteurs de la Louisiane. Chaque saison suivante a de nouveaux personnages."
+    },
+    {
+      "id": "sr135",
+      "text": "Sur quelle plateforme est diffusée « The Mandalorian » ?",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Prime Video"
+        },
+        {
+          "text": "Netflix"
+        },
+        {
+          "text": "Disney+",
+          "correct": true
+        }
+      ],
+      "explication": "« The Mandalorian » est la première série Star Wars en prises de vues réelles, lancée en 2019 pour le lancement de Disney+."
+    },
+    {
+      "id": "sr136",
+      "text": "Comment s'appelle le vaisseau de la série originale « Star Trek » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Millennium Falcon"
+        },
+        {
+          "text": "USS Enterprise",
+          "correct": true
+        },
+        {
+          "text": "Nostromo"
+        },
+        {
+          "text": "Serenity"
+        }
+      ],
+      "explication": "Le capitaine Kirk commande l'USS Enterprise, vaisseau de la Fédération des planètes unies. Le Millennium Falcon est dans Star Wars."
+    },
+    {
+      "id": "sr137",
+      "text": "Qui joue David Brent dans la version britannique de « The Office » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Martin Freeman"
+        },
+        {
+          "text": "Simon Pegg"
+        },
+        {
+          "text": "Steve Carell"
+        },
+        {
+          "text": "Ricky Gervais",
+          "correct": true
+        }
+      ],
+      "explication": "Ricky Gervais a cocréé « The Office » avec Stephen Merchant et joue David Brent. Steve Carell joue Michael Scott dans la version américaine."
+    },
+    {
+      "id": "sr138",
+      "text": "Dans quelle ville se déroule la série originale « Les Experts » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Los Angeles"
+        },
+        {
+          "text": "Las Vegas",
+          "correct": true
+        },
+        {
+          "text": "Miami"
+        },
+        {
+          "text": "New York"
+        }
+      ],
+      "explication": "La série originale (CSI) suit la police scientifique de Las Vegas. Miami et New York sont les villes de ses dérivés, lancés par la suite."
+    },
+    {
+      "id": "sr139",
+      "text": "Quel acteur joue le docteur Doug Ross dans « Urgences » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "George Clooney",
+          "correct": true
+        },
+        {
+          "text": "Anthony Edwards"
+        },
+        {
+          "text": "Noah Wyle"
+        },
+        {
+          "text": "Eriq La Salle"
+        }
+      ],
+      "explication": "George Clooney joue le pédiatre Doug Ross de 1994 à 1999. Anthony Edwards joue le docteur Mark Greene et Noah Wyle, John Carter."
+    },
+    {
+      "id": "sr140",
+      "text": "Quel animal est le héros de la série d'animation « BoJack Horseman » ?",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Un chien"
+        },
+        {
+          "text": "Un cheval",
+          "correct": true
+        },
+        {
+          "text": "Un ours"
+        }
+      ],
+      "explication": "BoJack est un cheval anthropomorphe, ancien acteur de sitcom à Hollywood. La série d'animation de Netflix a duré six saisons."
+    },
+    {
+      "id": "sr141",
+      "text": "Quel lien de parenté unit Rick et Morty dans « Rick et Morty » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Père et fils"
+        },
+        {
+          "text": "Grand-père et petit-fils",
+          "correct": true
+        },
+        {
+          "text": "Oncle et neveu"
+        }
+      ],
+      "explication": "Rick Sanchez, scientifique génial, est le grand-père de Morty Smith. Il l'emmène dans des aventures interdimensionnelles."
+    },
+    {
+      "id": "sr142",
+      "text": "Dans quel État américain se situe la ville de « South Park » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Floride"
+        },
+        {
+          "text": "Colorado",
+          "correct": true
+        },
+        {
+          "text": "Californie"
+        },
+        {
+          "text": "Texas"
+        }
+      ],
+      "explication": "South Park est une ville de montagne fictive du Colorado. Les créateurs, Trey Parker et Matt Stone, sont originaires de cet État."
+    },
+    {
+      "id": "sr143",
+      "text": "Quel personnage de « South Park » est tué dans de nombreux épisodes ?",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Kyle"
+        },
+        {
+          "text": "Stan"
+        },
+        {
+          "text": "Cartman"
+        },
+        {
+          "text": "Kenny",
+          "correct": true
+        }
+      ],
+      "explication": "Kenny McCormick, reconnaissable à sa capuche orange, meurt régulièrement, surtout dans les premières saisons, avant de revenir dans l'épisode suivant."
+    },
+    {
+      "id": "sr144",
+      "text": "Quel métier exerçait Fry avant d'être congelé dans « Futurama » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Livreur de pizzas",
+          "correct": true
+        },
+        {
+          "text": "Serveur"
+        },
+        {
+          "text": "Astronaute"
+        }
+      ],
+      "explication": "Philip J. Fry est livreur de pizzas à New York quand il est cryogénisé en l'an 1999, et se réveille mille ans plus tard."
+    },
+    {
+      "id": "sr145",
+      "text": "Quel acteur joue Guillaume Debailly dans « Le Bureau des légendes » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Roschdy Zem"
+        },
+        {
+          "text": "Mathieu Kassovitz",
+          "correct": true
+        },
+        {
+          "text": "Vincent Cassel"
+        },
+        {
+          "text": "Tahar Rahim"
+        }
+      ],
+      "explication": "Mathieu Kassovitz joue Guillaume Debailly, alias Malotru, agent infiltré de la DGSE. La série a été créée par Éric Rochant en 2015."
+    },
+    {
+      "id": "sr146",
+      "text": "Quel acteur incarne Jean dans « Un gars, une fille » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Kad Merad"
+        },
+        {
+          "text": "Jean Dujardin",
+          "correct": true
+        },
+        {
+          "text": "Gad Elmaleh"
+        },
+        {
+          "text": "Dany Boon"
+        }
+      ],
+      "explication": "Jean Dujardin joue Jean, face à Alexandra Lamy, qui joue Chloé. Il devient ensuite l'un des acteurs français les plus connus."
+    },
+    {
+      "id": "sr147",
+      "text": "Quelle série suit la famille Pearson à différentes époques de sa vie ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Mindhunter"
+        },
+        {
+          "text": "Modern Family"
+        },
+        {
+          "text": "Fargo"
+        },
+        {
+          "text": "Parenthood"
+        },
+        {
+          "text": "This Is Us",
+          "correct": true
+        },
+        {
+          "text": "Ozark"
+        }
+      ],
+      "explication": "« This Is Us » (NBC, 2016-2022) alterne plusieurs époques pour raconter l'histoire des Pearson, de leur naissance à l'âge adulte."
+    },
+    {
+      "id": "sr148",
+      "text": "Quel personnage est le grand ennemi de Sherlock Holmes ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Moriarty",
+          "correct": true
+        },
+        {
+          "text": "Lestrade"
+        },
+        {
+          "text": "Mme Hudson"
+        },
+        {
+          "text": "Mycroft"
+        }
+      ],
+      "explication": "Le professeur James Moriarty est le génie du crime qui défie Sherlock Holmes. Mycroft est son frère, Lestrade un inspecteur de Scotland Yard."
+    },
+    {
+      "id": "sr149",
+      "text": "Lesquels de ces acteurs ont joué dans « Friends » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Johnny Galecki"
+        },
+        {
+          "text": "David Schwimmer",
+          "correct": true
+        },
+        {
+          "text": "Lisa Kudrow",
+          "correct": true
+        },
+        {
+          "text": "Matt LeBlanc",
+          "correct": true
+        },
+        {
+          "text": "Kaley Cuoco"
+        },
+        {
+          "text": "Steve Carell"
+        }
+      ],
+      "explication": "Matt LeBlanc (Joey), Lisa Kudrow (Phoebe) et David Schwimmer (Ross) sont des six acteurs principaux. Les autres jouent dans d'autres séries."
+    },
+    {
+      "id": "sr150",
+      "text": "Lesquelles de ces séries sont diffusées sur Disney+ ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Bridgerton"
+        },
+        {
+          "text": "Stranger Things"
+        },
+        {
+          "text": "Succession"
+        },
+        {
+          "text": "The Mandalorian",
+          "correct": true
+        },
+        {
+          "text": "Loki",
+          "correct": true
+        },
+        {
+          "text": "WandaVision",
+          "correct": true
+        }
+      ],
+      "explication": "The Mandalorian, Loki et WandaVision sont des séries Disney+ liées à Star Wars et à Marvel. Les trois autres sont sur Netflix ou HBO."
+    },
+    {
+      "id": "sr151",
+      "text": "Lesquelles de ces séries sont diffusées sur Apple TV+ ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Bridgerton"
+        },
+        {
+          "text": "Ted Lasso",
+          "correct": true
+        },
+        {
+          "text": "Severance",
+          "correct": true
+        },
+        {
+          "text": "Succession"
+        }
+      ],
+      "explication": "Ted Lasso et Severance sont des séries originales Apple TV+. Succession est une série HBO et Bridgerton, une série Netflix."
+    },
+    {
+      "id": "sr152",
+      "text": "Lesquels de ces personnages sont dans « Stranger Things » ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Walter White"
+        },
+        {
+          "text": "Dustin Henderson",
+          "correct": true
+        },
+        {
+          "text": "Steve Harrington",
+          "correct": true
+        },
+        {
+          "text": "Jon Snow"
+        },
+        {
+          "text": "Eleven",
+          "correct": true
+        },
+        {
+          "text": "Carrie Mathison"
+        }
+      ],
+      "explication": "Eleven, Dustin Henderson et Steve Harrington sont des personnages de Hawkins. Les trois autres viennent d'autres séries."
+    },
+    {
+      "id": "sr153",
+      "text": "Lesquelles de ces séries sont des anthologies ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Friends"
+        },
+        {
+          "text": "American Horror Story",
+          "correct": true
+        },
+        {
+          "text": "Dexter"
+        },
+        {
+          "text": "Black Mirror",
+          "correct": true
+        }
+      ],
+      "explication": "Dans une anthologie, chaque épisode ou saison raconte une histoire indépendante : c'est le cas de Black Mirror et d'American Horror Story."
+    },
+    {
+      "id": "sr154",
+      "text": "Lesquelles de ces séries sont des spin-offs d'une autre série ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Joey",
+          "correct": true
+        },
+        {
+          "text": "Mad Men"
+        },
+        {
+          "text": "Frasier",
+          "correct": true
+        },
+        {
+          "text": "Dark"
+        },
+        {
+          "text": "Seinfeld"
+        },
+        {
+          "text": "Better Call Saul",
+          "correct": true
+        }
+      ],
+      "explication": "Frasier prolonge « Cheers », Joey prolonge « Friends » et Better Call Saul est la préquelle de Breaking Bad. Les trois autres sont des créations."
+    },
+    {
+      "id": "sr155",
+      "text": "Lesquelles de ces séries sont d'origine scandinave ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Peaky Blinders"
+        },
+        {
+          "text": "Dark"
+        },
+        {
+          "text": "Bron/Broen",
+          "correct": true
+        },
+        {
+          "text": "Borgen",
+          "correct": true
+        }
+      ],
+      "explication": "Borgen est une série danoise sur la politique, et Bron/Broen (« Le Pont ») est une coproduction suédo-danoise. Dark est allemande."
+    },
+    {
+      "id": "sr156",
+      "text": "Lesquels de ces acteurs ont joué dans « Game of Thrones » ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Kit Harington",
+          "correct": true
+        },
+        {
+          "text": "Henry Cavill"
+        },
+        {
+          "text": "Emilia Clarke",
+          "correct": true
+        },
+        {
+          "text": "Bryan Cranston"
+        },
+        {
+          "text": "Hugh Laurie"
+        },
+        {
+          "text": "Peter Dinklage",
+          "correct": true
+        }
+      ],
+      "explication": "Kit Harington (Jon Snow), Peter Dinklage (Tyrion) et Emilia Clarke (Daenerys) sont au casting. Henry Cavill joue Geralt dans « The Witcher »."
+    },
+    {
+      "id": "sr157",
+      "text": "Lesquels de ces personnages sont dans « South Park » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Kyle Broflovski",
+          "correct": true
+        },
+        {
+          "text": "Morty Smith"
+        },
+        {
+          "text": "Stewie Griffin"
+        },
+        {
+          "text": "Bart Simpson"
+        },
+        {
+          "text": "Stan Marsh",
+          "correct": true
+        },
+        {
+          "text": "Eric Cartman",
+          "correct": true
+        }
+      ],
+      "explication": "Cartman, Stan et Kyle sont les héros de « South Park ». Bart vient des Simpson, Stewie de Family Guy et Morty de Rick et Morty."
+    },
+    {
+      "id": "sr158",
+      "text": "Lesquelles de ces séries sont des séries judiciaires ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Narcos"
+        },
+        {
+          "text": "Friends"
+        },
+        {
+          "text": "The Good Wife",
+          "correct": true
+        },
+        {
+          "text": "Suits",
+          "correct": true
+        }
+      ],
+      "explication": "Suits et The Good Wife suivent des avocats et des affaires de justice. Friends est une sitcom et Narcos parle du trafic de drogue."
+    },
+    {
+      "id": "sr159",
+      "text": "Lesquelles de ces séries sont des séries historiques ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Downton Abbey",
+          "correct": true
+        },
+        {
+          "text": "The Big Bang Theory"
+        },
+        {
+          "text": "Rome",
+          "correct": true
+        },
+        {
+          "text": "Dexter"
+        },
+        {
+          "text": "Friends"
+        },
+        {
+          "text": "The Crown",
+          "correct": true
+        }
+      ],
+      "explication": "Downton Abbey (début du XXe siècle), The Crown (règne d'Elizabeth II) et Rome (Antiquité) se déroulent dans des époques passées."
+    },
+    {
+      "id": "sr160",
+      "text": "Lesquelles de ces séries parlent de vampires ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "True Blood",
+          "correct": true
+        },
+        {
+          "text": "The Vampire Diaries",
+          "correct": true
+        },
+        {
+          "text": "Friends"
+        },
+        {
+          "text": "Charmed"
+        }
+      ],
+      "explication": "True Blood et The Vampire Diaries tournent autour de vampires. Charmed parle de sorcières et Friends est une sitcom sans fantastique."
+    },
+    {
+      "id": "sr161",
+      "text": "Lesquels de ces personnages travaillent chez Dunder Mifflin dans « The Office » ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Michael Scott",
+          "correct": true
+        },
+        {
+          "text": "Penny"
+        },
+        {
+          "text": "Dwight Schrute",
+          "correct": true
+        },
+        {
+          "text": "Chandler Bing"
+        },
+        {
+          "text": "Pam Beesly",
+          "correct": true
+        },
+        {
+          "text": "Sheldon Cooper"
+        }
+      ],
+      "explication": "Michael Scott, Dwight Schrute et Pam Beesly sont employés de la succursale de Scranton. Les autres sont dans d'autres séries."
+    },
+    {
+      "id": "sr162",
+      "text": "Lesquelles de ces séries sont des comédies françaises ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Lost"
+        },
+        {
+          "text": "Dexter"
+        },
+        {
+          "text": "Scènes de ménages",
+          "correct": true
+        },
+        {
+          "text": "Friends"
+        },
+        {
+          "text": "Kaamelott",
+          "correct": true
+        },
+        {
+          "text": "Caméra Café",
+          "correct": true
+        }
+      ],
+      "explication": "Kaamelott, Caméra Café et Scènes de ménages sont des programmes comiques français. Friends, Dexter et Lost sont américaines."
+    },
+    {
+      "id": "sr163",
+      "text": "Lesquels de ces personnages appartiennent à la maison Lannister ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Jaime",
+          "correct": true
+        },
+        {
+          "text": "Jon Snow"
+        },
+        {
+          "text": "Cersei",
+          "correct": true
+        },
+        {
+          "text": "Tyrion",
+          "correct": true
+        },
+        {
+          "text": "Arya"
+        },
+        {
+          "text": "Daenerys"
+        }
+      ],
+      "explication": "Cersei, Jaime et Tyrion sont frères et sœurs, enfants de Tywin Lannister. Arya est une Stark, Jon Snow est élevé par les Stark et Daenerys est une Targaryen."
+    },
+    {
+      "id": "sr164",
+      "text": "Lesquelles de ces séries Netflix ne sont pas en anglais à l'origine ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Squid Game",
+          "correct": true
+        },
+        {
+          "text": "Stranger Things"
+        },
+        {
+          "text": "Dark",
+          "correct": true
+        },
+        {
+          "text": "Bridgerton"
+        }
+      ],
+      "explication": "Squid Game est coréenne et Dark est allemande. Stranger Things et Bridgerton sont tournées en anglais."
     }
   ]
 }

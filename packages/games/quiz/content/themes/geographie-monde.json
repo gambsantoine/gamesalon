@@ -10,9 +10,15 @@
       "text": "Le Nil se jette dans la mer Méditerranée.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le Nil coule vers le nord sur environ 6 650 km et se jette dans la Méditerranée en formant un vaste delta, près d'Alexandrie."
     },
     {
       "id": "gm02",
@@ -20,46 +26,92 @@
       "image": "/quiz/geographie-monde/gm02.png",
       "seconds": 20,
       "choices": [
-        {"text": "Le Japon", "correct": true},
-        {"text": "La Corée du Sud"},
-        {"text": "Le Bangladesh"},
-        {"text": "Le Laos"}
-      ]
+        {
+          "text": "Le Japon",
+          "correct": true
+        },
+        {
+          "text": "La Corée du Sud"
+        },
+        {
+          "text": "Le Bangladesh"
+        },
+        {
+          "text": "Le Laos"
+        }
+      ],
+      "explication": "Le drapeau du Japon est un disque rouge sur fond blanc, symbole du soleil."
     },
     {
       "id": "gm03",
       "text": "Lesquelles de ces villes sont des capitales ?",
       "seconds": 25,
       "choices": [
-        {"text": "Berlin", "correct": true},
-        {"text": "Munich"},
-        {"text": "Vienne", "correct": true},
-        {"text": "Zurich"},
-        {"text": "Varsovie", "correct": true},
-        {"text": "Cracovie"}
-      ]
+        {
+          "text": "Berlin",
+          "correct": true
+        },
+        {
+          "text": "Munich"
+        },
+        {
+          "text": "Vienne",
+          "correct": true
+        },
+        {
+          "text": "Zurich"
+        },
+        {
+          "text": "Varsovie",
+          "correct": true
+        },
+        {
+          "text": "Cracovie"
+        }
+      ],
+      "explication": "Berlin, Vienne et Varsovie sont les capitales de l'Allemagne, de l'Autriche et de la Pologne. Munich, Zurich et Cracovie sont de grandes villes, mais pas des capitales."
     },
     {
       "id": "gm04",
       "text": "Quelle est la capitale de l'Australie ?",
       "seconds": 15,
       "choices": [
-        {"text": "Sydney"},
-        {"text": "Melbourne"},
-        {"text": "Canberra", "correct": true},
-        {"text": "Perth"}
-      ]
+        {
+          "text": "Sydney"
+        },
+        {
+          "text": "Melbourne"
+        },
+        {
+          "text": "Canberra",
+          "correct": true
+        },
+        {
+          "text": "Perth"
+        }
+      ],
+      "explication": "Canberra a été créée en 1913 comme compromis entre Sydney et Melbourne, qui se disputaient le titre de capitale."
     },
     {
       "id": "gm05",
       "text": "Quel est le plus grand pays du monde par sa superficie ?",
       "seconds": 15,
       "choices": [
-        {"text": "La Russie", "correct": true},
-        {"text": "Le Canada"},
-        {"text": "La Chine"},
-        {"text": "Les États-Unis"}
-      ]
+        {
+          "text": "La Russie",
+          "correct": true
+        },
+        {
+          "text": "Le Canada"
+        },
+        {
+          "text": "La Chine"
+        },
+        {
+          "text": "Les États-Unis"
+        }
+      ],
+      "explication": "La Russie couvre plus de 17 millions de km², soit presque le double du Canada (environ 10 millions), deuxième de la liste."
     },
     {
       "id": "gm06",
@@ -67,42 +119,79 @@
       "image": "/quiz/geographie-monde/gm06.png",
       "seconds": 17,
       "choices": [
-        {"text": "L'Irlande"},
-        {"text": "L'Italie", "correct": true},
-        {"text": "La Hongrie"}
-      ]
+        {
+          "text": "L'Irlande"
+        },
+        {
+          "text": "L'Italie",
+          "correct": true
+        },
+        {
+          "text": "La Hongrie"
+        }
+      ],
+      "explication": "Le drapeau italien est un tricolore vertical vert, blanc, rouge. Celui de la Hongrie est horizontal et celui de l'Irlande finit par l'orange."
     },
     {
       "id": "gm07",
       "text": "Quel fleuve traverse Paris ?",
       "seconds": 12,
       "choices": [
-        {"text": "La Seine", "correct": true},
-        {"text": "La Loire"},
-        {"text": "Le Rhône"}
-      ]
+        {
+          "text": "La Seine",
+          "correct": true
+        },
+        {
+          "text": "La Loire"
+        },
+        {
+          "text": "Le Rhône"
+        }
+      ],
+      "explication": "La Seine traverse Paris d'est en ouest sur sa course de 777 km, avant de se jeter dans la Manche près du Havre."
     },
     {
       "id": "gm08",
       "text": "Par lesquels de ces pays passe l'équateur ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le Kenya", "correct": true},
-        {"text": "L'Inde"},
-        {"text": "Le Brésil", "correct": true},
-        {"text": "L'Égypte"}
-      ]
+        {
+          "text": "Le Kenya",
+          "correct": true
+        },
+        {
+          "text": "L'Inde"
+        },
+        {
+          "text": "Le Brésil",
+          "correct": true
+        },
+        {
+          "text": "L'Égypte"
+        }
+      ],
+      "explication": "L'équateur coupe notamment le Kenya et le Brésil. L'Inde et l'Égypte sont entièrement dans l'hémisphère Nord."
     },
     {
       "id": "gm09",
       "text": "Quelle est la plus haute montagne du monde ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'Everest", "correct": true},
-        {"text": "Le K2"},
-        {"text": "Le mont Blanc"},
-        {"text": "Le Kilimandjaro"}
-      ]
+        {
+          "text": "L'Everest",
+          "correct": true
+        },
+        {
+          "text": "Le K2"
+        },
+        {
+          "text": "Le mont Blanc"
+        },
+        {
+          "text": "Le Kilimandjaro"
+        }
+      ],
+      "explication": "L'Everest culmine à environ 8 849 m dans l'Himalaya, à la frontière du Népal et de la Chine. Le K2, deuxième, atteint 8 611 m."
     },
     {
       "id": "gm10",
@@ -110,48 +199,99 @@
       "image": "/quiz/geographie-monde/gm10.png",
       "seconds": 20,
       "choices": [
-        {"text": "La Norvège"},
-        {"text": "Le Danemark"},
-        {"text": "La Suède", "correct": true},
-        {"text": "La Finlande"}
-      ]
+        {
+          "text": "La Norvège"
+        },
+        {
+          "text": "Le Danemark"
+        },
+        {
+          "text": "La Suède",
+          "correct": true
+        },
+        {
+          "text": "La Finlande"
+        }
+      ],
+      "explication": "Le drapeau suédois est bleu avec une croix jaune décalée vers le mât. Ceux de la Norvège et du Danemark sont rouges, celui de la Finlande blanc."
     },
     {
       "id": "gm11",
       "text": "Quelle ville est la capitale du Japon ?",
       "seconds": 20,
       "choices": [
-        {"text": "Osaka"},
-        {"text": "Kyoto"},
-        {"text": "Tokyo", "correct": true},
-        {"text": "Hiroshima"},
-        {"text": "Nagoya"},
-        {"text": "Sapporo"}
-      ]
+        {
+          "text": "Osaka"
+        },
+        {
+          "text": "Kyoto"
+        },
+        {
+          "text": "Tokyo",
+          "correct": true
+        },
+        {
+          "text": "Hiroshima"
+        },
+        {
+          "text": "Nagoya"
+        },
+        {
+          "text": "Sapporo"
+        }
+      ],
+      "explication": "Tokyo (anciennement Edo) est la capitale depuis 1868, quand l'empereur a quitté Kyoto. Son agglomération dépasse 35 millions d'habitants."
     },
     {
       "id": "gm12",
       "text": "Sur quel continent se trouve le Kenya ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'Asie"},
-        {"text": "L'Amérique du Sud"},
-        {"text": "L'Océanie"},
-        {"text": "L'Afrique", "correct": true}
-      ]
+        {
+          "text": "L'Asie"
+        },
+        {
+          "text": "L'Amérique du Sud"
+        },
+        {
+          "text": "L'Océanie"
+        },
+        {
+          "text": "L'Afrique",
+          "correct": true
+        }
+      ],
+      "explication": "Le Kenya est un pays d'Afrique de l'Est, traversé par l'équateur. Sa capitale est Nairobi et son plus haut sommet le mont Kenya."
     },
     {
       "id": "gm13",
       "text": "Lesquels de ces pays n'ont pas d'accès à la mer ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le Portugal"},
-        {"text": "La Suisse", "correct": true},
-        {"text": "L'Espagne"},
-        {"text": "L'Autriche", "correct": true},
-        {"text": "La Mongolie", "correct": true},
-        {"text": "La Bolivie", "correct": true}
-      ]
+        {
+          "text": "Le Portugal"
+        },
+        {
+          "text": "La Suisse",
+          "correct": true
+        },
+        {
+          "text": "L'Espagne"
+        },
+        {
+          "text": "L'Autriche",
+          "correct": true
+        },
+        {
+          "text": "La Mongolie",
+          "correct": true
+        },
+        {
+          "text": "La Bolivie",
+          "correct": true
+        }
+      ],
+      "explication": "La Suisse, l'Autriche, la Mongolie et la Bolivie (qui a perdu sa côte en 1884) sont enclavées. Le Portugal et l'Espagne ont des côtes atlantiques."
     },
     {
       "id": "gm14",
@@ -159,54 +299,105 @@
       "image": "/quiz/geographie-monde/gm14.png",
       "seconds": 20,
       "choices": [
-        {"text": "La Suède"},
-        {"text": "La Pologne"},
-        {"text": "La Roumanie"},
-        {"text": "L'Ukraine", "correct": true}
-      ]
+        {
+          "text": "La Suède"
+        },
+        {
+          "text": "La Pologne"
+        },
+        {
+          "text": "La Roumanie"
+        },
+        {
+          "text": "L'Ukraine",
+          "correct": true
+        }
+      ],
+      "explication": "Le drapeau ukrainien est bicolore : bleu en haut, jaune en bas, comme le ciel au-dessus des champs de blé."
     },
     {
       "id": "gm15",
       "text": "La capitale de la Turquie est Istanbul.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "La capitale turque est Ankara, choisie en 1923 par Atatürk. Istanbul est la plus grande ville mais n'est plus capitale depuis la fin de l'Empire ottoman."
     },
     {
       "id": "gm16",
       "text": "Quelle est la capitale du Brésil ?",
       "seconds": 15,
       "choices": [
-        {"text": "Rio de Janeiro"},
-        {"text": "Brasilia", "correct": true},
-        {"text": "São Paulo"},
-        {"text": "Salvador"}
-      ]
+        {
+          "text": "Rio de Janeiro"
+        },
+        {
+          "text": "Brasilia",
+          "correct": true
+        },
+        {
+          "text": "São Paulo"
+        },
+        {
+          "text": "Salvador"
+        }
+      ],
+      "explication": "Brasilia, inaugurée en 1960 au centre du pays, a remplacé Rio de Janeiro comme capitale du Brésil."
     },
     {
       "id": "gm17",
       "text": "Quel océan sépare l'Europe de l'Amérique ?",
       "seconds": 12,
       "choices": [
-        {"text": "L'océan Pacifique"},
-        {"text": "L'océan Atlantique", "correct": true},
-        {"text": "L'océan Indien"}
-      ]
+        {
+          "text": "L'océan Pacifique"
+        },
+        {
+          "text": "L'océan Atlantique",
+          "correct": true
+        },
+        {
+          "text": "L'océan Indien"
+        }
+      ],
+      "explication": "L'Atlantique s'étend entre l'Europe et l'Afrique à l'est, et les Amériques à l'ouest. Le Pacifique est de l'autre côté des Amériques."
     },
     {
       "id": "gm18",
       "text": "Lesquelles de ces terres sont des îles ?",
       "seconds": 25,
       "choices": [
-        {"text": "Madagascar", "correct": true},
-        {"text": "La Bretagne"},
-        {"text": "La Sicile", "correct": true},
-        {"text": "La Floride"},
-        {"text": "La Corse", "correct": true},
-        {"text": "Cuba", "correct": true}
-      ]
+        {
+          "text": "Madagascar",
+          "correct": true
+        },
+        {
+          "text": "La Bretagne"
+        },
+        {
+          "text": "La Sicile",
+          "correct": true
+        },
+        {
+          "text": "La Floride"
+        },
+        {
+          "text": "La Corse",
+          "correct": true
+        },
+        {
+          "text": "Cuba",
+          "correct": true
+        }
+      ],
+      "explication": "Madagascar, la Sicile, la Corse et Cuba sont des îles. La Bretagne et la Floride sont des péninsules, rattachées au continent."
     },
     {
       "id": "gm19",
@@ -214,33 +405,63 @@
       "image": "/quiz/geographie-monde/gm19.png",
       "seconds": 20,
       "choices": [
-        {"text": "La Suisse", "correct": true},
-        {"text": "Le Danemark"},
-        {"text": "L'Autriche"},
-        {"text": "La Géorgie"}
-      ]
+        {
+          "text": "La Suisse",
+          "correct": true
+        },
+        {
+          "text": "Le Danemark"
+        },
+        {
+          "text": "L'Autriche"
+        },
+        {
+          "text": "La Géorgie"
+        }
+      ],
+      "explication": "La Suisse est, avec le Vatican, l'un des deux pays au drapeau carré : une croix blanche sur fond rouge."
     },
     {
       "id": "gm20",
       "text": "Quelle est la capitale de la Suisse ?",
       "seconds": 15,
       "choices": [
-        {"text": "Zurich"},
-        {"text": "Genève"},
-        {"text": "Bâle"},
-        {"text": "Berne", "correct": true}
-      ]
+        {
+          "text": "Zurich"
+        },
+        {
+          "text": "Genève"
+        },
+        {
+          "text": "Bâle"
+        },
+        {
+          "text": "Berne",
+          "correct": true
+        }
+      ],
+      "explication": "Berne est la « ville fédérale » de la Suisse, siège du gouvernement. Zurich et Genève sont plus peuplées mais ne sont pas le siège des pouvoirs."
     },
     {
       "id": "gm21",
       "text": "Quel détroit sépare l'Europe de l'Afrique à l'ouest ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le détroit de Gibraltar", "correct": true},
-        {"text": "Le Bosphore"},
-        {"text": "Les Dardanelles"},
-        {"text": "Le détroit d'Ormuz"}
-      ]
+        {
+          "text": "Le détroit de Gibraltar",
+          "correct": true
+        },
+        {
+          "text": "Le Bosphore"
+        },
+        {
+          "text": "Les Dardanelles"
+        },
+        {
+          "text": "Le détroit d'Ormuz"
+        }
+      ],
+      "explication": "Le détroit de Gibraltar, large d'environ 14 km, relie l'Atlantique à la Méditerranée entre l'Espagne et le Maroc. Le Bosphore est en Turquie."
     },
     {
       "id": "gm22",
@@ -248,46 +469,92 @@
       "image": "/quiz/geographie-monde/gm22.png",
       "seconds": 20,
       "choices": [
-        {"text": "Israël"},
-        {"text": "La Finlande"},
-        {"text": "La Grèce", "correct": true},
-        {"text": "L'Uruguay"}
-      ]
+        {
+          "text": "Israël"
+        },
+        {
+          "text": "La Finlande"
+        },
+        {
+          "text": "La Grèce",
+          "correct": true
+        },
+        {
+          "text": "L'Uruguay"
+        }
+      ],
+      "explication": "Le drapeau grec compte neuf bandes bleues et blanches alternées, avec une croix blanche sur fond bleu dans le coin supérieur."
     },
     {
       "id": "gm23",
       "text": "Lesquels de ces fleuves coulent en Afrique ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le Danube"},
-        {"text": "Le Nil", "correct": true},
-        {"text": "L'Amazone"},
-        {"text": "Le Congo", "correct": true},
-        {"text": "Le Mékong"},
-        {"text": "Le Niger", "correct": true}
-      ]
+        {
+          "text": "Le Danube"
+        },
+        {
+          "text": "Le Nil",
+          "correct": true
+        },
+        {
+          "text": "L'Amazone"
+        },
+        {
+          "text": "Le Congo",
+          "correct": true
+        },
+        {
+          "text": "Le Mékong"
+        },
+        {
+          "text": "Le Niger",
+          "correct": true
+        }
+      ],
+      "explication": "Le Nil, le Congo et le Niger sont africains. Le Danube est européen, l'Amazone sud-américain et le Mékong asiatique."
     },
     {
       "id": "gm24",
       "text": "Dans quel pays se trouve le Machu Picchu ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le Mexique"},
-        {"text": "Le Pérou", "correct": true},
-        {"text": "La Bolivie"},
-        {"text": "Le Chili"}
-      ]
+        {
+          "text": "Le Mexique"
+        },
+        {
+          "text": "Le Pérou",
+          "correct": true
+        },
+        {
+          "text": "La Bolivie"
+        },
+        {
+          "text": "Le Chili"
+        }
+      ],
+      "explication": "Le Machu Picchu, cité inca du XVe siècle, domine la vallée de l'Urubamba dans les Andes péruviennes, près de Cusco."
     },
     {
       "id": "gm25",
       "text": "Quelle est la capitale de la Norvège ?",
       "seconds": 15,
       "choices": [
-        {"text": "Stockholm"},
-        {"text": "Copenhague"},
-        {"text": "Oslo", "correct": true},
-        {"text": "Helsinki"}
-      ]
+        {
+          "text": "Stockholm"
+        },
+        {
+          "text": "Copenhague"
+        },
+        {
+          "text": "Oslo",
+          "correct": true
+        },
+        {
+          "text": "Helsinki"
+        }
+      ],
+      "explication": "Oslo, au fond de son fjord, est la capitale de la Norvège. Stockholm, Copenhague et Helsinki sont celles de la Suède, du Danemark et de la Finlande."
     },
     {
       "id": "gm26",
@@ -295,46 +562,92 @@
       "image": "/quiz/geographie-monde/gm26.png",
       "seconds": 20,
       "choices": [
-        {"text": "La Belgique"},
-        {"text": "L'Allemagne", "correct": true},
-        {"text": "L'Autriche"},
-        {"text": "Les Pays-Bas"}
-      ]
+        {
+          "text": "La Belgique"
+        },
+        {
+          "text": "L'Allemagne",
+          "correct": true
+        },
+        {
+          "text": "L'Autriche"
+        },
+        {
+          "text": "Les Pays-Bas"
+        }
+      ],
+      "explication": "Le drapeau allemand est un tricolore horizontal noir, rouge, or, couleurs adoptées dès 1848."
     },
     {
       "id": "gm27",
       "text": "Quel est le plus petit pays du monde par sa superficie ?",
       "seconds": 15,
       "choices": [
-        {"text": "Monaco"},
-        {"text": "Le Vatican", "correct": true},
-        {"text": "Saint-Marin"},
-        {"text": "Le Liechtenstein"}
-      ]
+        {
+          "text": "Monaco"
+        },
+        {
+          "text": "Le Vatican",
+          "correct": true
+        },
+        {
+          "text": "Saint-Marin"
+        },
+        {
+          "text": "Le Liechtenstein"
+        }
+      ],
+      "explication": "Le Vatican ne couvre qu'environ 0,44 km², bien moins que Monaco (environ 2 km²) ou Saint-Marin (61 km²)."
     },
     {
       "id": "gm28",
       "text": "Lesquels de ces pays sont en Amérique du Sud ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le Mexique"},
-        {"text": "Le Chili", "correct": true},
-        {"text": "Cuba"},
-        {"text": "Le Pérou", "correct": true},
-        {"text": "Le Panama"},
-        {"text": "L'Argentine", "correct": true}
-      ]
+        {
+          "text": "Le Mexique"
+        },
+        {
+          "text": "Le Chili",
+          "correct": true
+        },
+        {
+          "text": "Cuba"
+        },
+        {
+          "text": "Le Pérou",
+          "correct": true
+        },
+        {
+          "text": "Le Panama"
+        },
+        {
+          "text": "L'Argentine",
+          "correct": true
+        }
+      ],
+      "explication": "Le Chili, le Pérou et l'Argentine sont sud-américains. Le Mexique est en Amérique du Nord, Cuba aux Caraïbes et le Panama en Amérique centrale."
     },
     {
       "id": "gm29",
       "text": "Dans quel pays se trouve la ville de Marrakech ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le Maroc", "correct": true},
-        {"text": "La Tunisie"},
-        {"text": "L'Algérie"},
-        {"text": "L'Égypte"}
-      ]
+        {
+          "text": "Le Maroc",
+          "correct": true
+        },
+        {
+          "text": "La Tunisie"
+        },
+        {
+          "text": "L'Algérie"
+        },
+        {
+          "text": "L'Égypte"
+        }
+      ],
+      "explication": "Marrakech, la « ville rouge », se trouve dans le sud-ouest du Maroc, au pied du Haut Atlas. Elle fut une grande capitale impériale."
     },
     {
       "id": "gm30",
@@ -342,48 +655,98 @@
       "image": "/quiz/geographie-monde/gm30.png",
       "seconds": 17,
       "choices": [
-        {"text": "Les Pays-Bas"},
-        {"text": "La Russie"},
-        {"text": "La France", "correct": true},
-        {"text": "Le Luxembourg"}
-      ]
+        {
+          "text": "Les Pays-Bas"
+        },
+        {
+          "text": "La Russie"
+        },
+        {
+          "text": "La France",
+          "correct": true
+        },
+        {
+          "text": "Le Luxembourg"
+        }
+      ],
+      "explication": "Le drapeau français est un tricolore vertical bleu, blanc, rouge. Celui des Pays-Bas est horizontal, rouge, blanc, bleu."
     },
     {
       "id": "gm31",
       "text": "Quelle chaîne de montagnes sépare la France de l'Espagne ?",
       "seconds": 15,
       "choices": [
-        {"text": "Les Alpes"},
-        {"text": "Les Vosges"},
-        {"text": "Le Jura"},
-        {"text": "Les Pyrénées", "correct": true}
-      ]
+        {
+          "text": "Les Alpes"
+        },
+        {
+          "text": "Les Vosges"
+        },
+        {
+          "text": "Le Jura"
+        },
+        {
+          "text": "Les Pyrénées",
+          "correct": true
+        }
+      ],
+      "explication": "Les Pyrénées forment sur environ 430 km une frontière naturelle entre la France et l'Espagne, avec la principauté d'Andorre au milieu."
     },
     {
       "id": "gm32",
       "text": "Quelle est la capitale de l'Argentine ?",
       "seconds": 20,
       "choices": [
-        {"text": "Santiago"},
-        {"text": "Lima"},
-        {"text": "Montevideo"},
-        {"text": "Buenos Aires", "correct": true},
-        {"text": "Bogota"},
-        {"text": "Asunción"}
-      ]
+        {
+          "text": "Santiago"
+        },
+        {
+          "text": "Lima"
+        },
+        {
+          "text": "Montevideo"
+        },
+        {
+          "text": "Buenos Aires",
+          "correct": true
+        },
+        {
+          "text": "Bogota"
+        },
+        {
+          "text": "Asunción"
+        }
+      ],
+      "explication": "Buenos Aires, sur le Río de la Plata, est la capitale de l'Argentine. Les autres villes sont les capitales d'autres pays d'Amérique du Sud."
     },
     {
       "id": "gm33",
       "text": "Lesquels de ces pays sont voisins de la France métropolitaine ?",
       "seconds": 25,
       "choices": [
-        {"text": "L'Espagne", "correct": true},
-        {"text": "Le Portugal"},
-        {"text": "L'Italie", "correct": true},
-        {"text": "Le Royaume-Uni"},
-        {"text": "L'Allemagne", "correct": true},
-        {"text": "L'Autriche"}
-      ]
+        {
+          "text": "L'Espagne",
+          "correct": true
+        },
+        {
+          "text": "Le Portugal"
+        },
+        {
+          "text": "L'Italie",
+          "correct": true
+        },
+        {
+          "text": "Le Royaume-Uni"
+        },
+        {
+          "text": "L'Allemagne",
+          "correct": true
+        },
+        {
+          "text": "L'Autriche"
+        }
+      ],
+      "explication": "La France métropolitaine touche l'Espagne, l'Italie et l'Allemagne, mais ni le Portugal ni l'Autriche. Le Royaume-Uni est de l'autre côté de la Manche."
     },
     {
       "id": "gm34",
@@ -391,139 +754,266 @@
       "image": "/quiz/geographie-monde/gm34.png",
       "seconds": 20,
       "choices": [
-        {"text": "L'Irlande", "correct": true},
-        {"text": "L'Italie"},
-        {"text": "La Côte d'Ivoire"},
-        {"text": "L'Inde"}
-      ]
+        {
+          "text": "L'Irlande",
+          "correct": true
+        },
+        {
+          "text": "L'Italie"
+        },
+        {
+          "text": "La Côte d'Ivoire"
+        },
+        {
+          "text": "L'Inde"
+        }
+      ],
+      "explication": "Le drapeau irlandais est un tricolore vertical vert, blanc, orange. Celui de la Côte d'Ivoire est inversé : orange, blanc, vert."
     },
     {
       "id": "gm35",
       "text": "Le Brésil est le plus grand pays d'Amérique du Sud.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le Brésil couvre environ 8,5 millions de km² et près de la moitié de l'Amérique du Sud, loin devant l'Argentine (2,8 millions)."
     },
     {
       "id": "gm36",
       "text": "Quel est le plus grand océan du monde ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'océan Atlantique"},
-        {"text": "L'océan Indien"},
-        {"text": "L'océan Pacifique", "correct": true},
-        {"text": "L'océan Arctique"}
-      ]
+        {
+          "text": "L'océan Atlantique"
+        },
+        {
+          "text": "L'océan Indien"
+        },
+        {
+          "text": "L'océan Pacifique",
+          "correct": true
+        },
+        {
+          "text": "L'océan Arctique"
+        }
+      ],
+      "explication": "Le Pacifique couvre environ 165 millions de km², soit près d'un tiers de la surface du globe, plus que toutes les terres émergées réunies."
     },
     {
       "id": "gm37",
       "text": "Quelle est la capitale de la Grèce ?",
       "seconds": 12,
       "choices": [
-        {"text": "Athènes", "correct": true},
-        {"text": "Sparte"},
-        {"text": "Thessalonique"}
-      ]
+        {
+          "text": "Athènes",
+          "correct": true
+        },
+        {
+          "text": "Sparte"
+        },
+        {
+          "text": "Thessalonique"
+        }
+      ],
+      "explication": "Athènes, dominée par l'Acropole, est la capitale de la Grèce depuis 1834. Sparte est une cité antique, Thessalonique la deuxième ville."
     },
     {
       "id": "gm38",
       "text": "Lesquels de ces noms désignent des océans ?",
       "seconds": 25,
       "choices": [
-        {"text": "L'Atlantique", "correct": true},
-        {"text": "La Méditerranée"},
-        {"text": "Le Pacifique", "correct": true},
-        {"text": "La mer Rouge"},
-        {"text": "L'océan Indien", "correct": true},
-        {"text": "L'océan Arctique", "correct": true}
-      ]
+        {
+          "text": "L'Atlantique",
+          "correct": true
+        },
+        {
+          "text": "La Méditerranée"
+        },
+        {
+          "text": "Le Pacifique",
+          "correct": true
+        },
+        {
+          "text": "La mer Rouge"
+        },
+        {
+          "text": "L'océan Indien",
+          "correct": true
+        },
+        {
+          "text": "L'océan Arctique",
+          "correct": true
+        }
+      ],
+      "explication": "L'Atlantique, le Pacifique, l'océan Indien et l'océan Arctique sont des océans. La Méditerranée et la mer Rouge sont de simples mers."
     },
     {
       "id": "gm39",
       "text": "Comment s'appelle la ligne imaginaire qui fait le tour de la Terre à égale distance des deux pôles ?",
       "seconds": 17,
       "choices": [
-        {"text": "Le méridien de Greenwich"},
-        {"text": "L'équateur", "correct": true},
-        {"text": "Le tropique du Cancer"}
-      ]
+        {
+          "text": "Le méridien de Greenwich"
+        },
+        {
+          "text": "L'équateur",
+          "correct": true
+        },
+        {
+          "text": "Le tropique du Cancer"
+        }
+      ],
+      "explication": "L'équateur, à 0° de latitude, partage la Terre en deux hémisphères. Greenwich est un méridien et le tropique du Cancer est à 23° N."
     },
     {
       "id": "gm40",
       "text": "Quelle est la capitale du Canada ?",
       "seconds": 15,
       "choices": [
-        {"text": "Toronto"},
-        {"text": "Ottawa", "correct": true},
-        {"text": "Montréal"},
-        {"text": "Vancouver"}
-      ]
+        {
+          "text": "Toronto"
+        },
+        {
+          "text": "Ottawa",
+          "correct": true
+        },
+        {
+          "text": "Montréal"
+        },
+        {
+          "text": "Vancouver"
+        }
+      ],
+      "explication": "Ottawa, choisie par la reine Victoria en 1857, est la capitale du Canada. Toronto et Montréal sont plus peuplées."
     },
     {
       "id": "gm41",
       "text": "Quelle est la plus grande île du monde ?",
       "seconds": 15,
       "choices": [
-        {"text": "Madagascar"},
-        {"text": "Bornéo"},
-        {"text": "Le Groenland", "correct": true},
-        {"text": "La Nouvelle-Guinée"}
-      ]
+        {
+          "text": "Madagascar"
+        },
+        {
+          "text": "Bornéo"
+        },
+        {
+          "text": "Le Groenland",
+          "correct": true
+        },
+        {
+          "text": "La Nouvelle-Guinée"
+        }
+      ],
+      "explication": "Le Groenland couvre environ 2,17 millions de km², presque trois fois la Nouvelle-Guinée, deuxième île du monde. L'Australie est un continent."
     },
     {
       "id": "gm42",
       "text": "Comment appelle-t-on une ligne imaginaire reliant les deux pôles ?",
       "seconds": 17,
       "choices": [
-        {"text": "Un parallèle"},
-        {"text": "Un tropique"},
-        {"text": "Un méridien", "correct": true}
-      ]
+        {
+          "text": "Un parallèle"
+        },
+        {
+          "text": "Un tropique"
+        },
+        {
+          "text": "Un méridien",
+          "correct": true
+        }
+      ],
+      "explication": "Un méridien est un demi-cercle reliant le pôle Nord au pôle Sud. Les parallèles, comme l'équateur, lui sont perpendiculaires."
     },
     {
       "id": "gm43",
       "text": "Lesquels de ces lieux sont des déserts ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le Sahara", "correct": true},
-        {"text": "Les Alpes"},
-        {"text": "Le Gobi", "correct": true},
-        {"text": "L'Amazonie"},
-        {"text": "L'Atacama", "correct": true},
-        {"text": "L'Himalaya"}
-      ]
+        {
+          "text": "Le Sahara",
+          "correct": true
+        },
+        {
+          "text": "Les Alpes"
+        },
+        {
+          "text": "Le Gobi",
+          "correct": true
+        },
+        {
+          "text": "L'Amazonie"
+        },
+        {
+          "text": "L'Atacama",
+          "correct": true
+        },
+        {
+          "text": "L'Himalaya"
+        }
+      ],
+      "explication": "Le Sahara, le Gobi et l'Atacama sont des déserts. Les Alpes et l'Himalaya sont des montagnes, l'Amazonie une forêt tropicale humide."
     },
     {
       "id": "gm44",
       "text": "Quelle mer borde le sud de la France ?",
       "seconds": 12,
       "choices": [
-        {"text": "La Méditerranée", "correct": true},
-        {"text": "La mer du Nord"},
-        {"text": "La mer Baltique"}
-      ]
+        {
+          "text": "La Méditerranée",
+          "correct": true
+        },
+        {
+          "text": "La mer du Nord"
+        },
+        {
+          "text": "La mer Baltique"
+        }
+      ],
+      "explication": "La Méditerranée borde le sud de la France, de Perpignan à Menton. La mer du Nord et la Baltique sont plus au nord."
     },
     {
       "id": "gm45",
       "text": "Sur quel continent se trouve le Vietnam ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'Asie", "correct": true},
-        {"text": "L'Afrique"},
-        {"text": "L'Europe"},
-        {"text": "L'Océanie"}
-      ]
+        {
+          "text": "L'Asie",
+          "correct": true
+        },
+        {
+          "text": "L'Afrique"
+        },
+        {
+          "text": "L'Europe"
+        },
+        {
+          "text": "L'Océanie"
+        }
+      ],
+      "explication": "Le Vietnam se situe en Asie du Sud-Est, sur la péninsule indochinoise, face à la mer de Chine méridionale."
     },
     {
       "id": "gm46",
       "text": "Le Sahara est le plus grand désert chaud du monde.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le Sahara couvre environ 9 millions de km². Seuls l'Antarctique et l'Arctique, deux déserts froids, sont plus vastes."
     },
     {
       "id": "gm47",
@@ -531,35 +1021,71 @@
       "image": "/quiz/geographie-monde/gm47.png",
       "seconds": 20,
       "choices": [
-        {"text": "La Pologne"},
-        {"text": "La Lettonie"},
-        {"text": "L'Autriche", "correct": true},
-        {"text": "La Suisse"}
-      ]
+        {
+          "text": "La Pologne"
+        },
+        {
+          "text": "La Lettonie"
+        },
+        {
+          "text": "L'Autriche",
+          "correct": true
+        },
+        {
+          "text": "La Suisse"
+        }
+      ],
+      "explication": "Le drapeau autrichien a trois bandes égales : rouge, blanc, rouge. Celui de la Lettonie a un rouge plus sombre et une fine bande blanche."
     },
     {
       "id": "gm48",
       "text": "Lesquelles de ces villes sont en Italie ?",
       "seconds": 25,
       "choices": [
-        {"text": "Lyon"},
-        {"text": "Rome", "correct": true},
-        {"text": "Madrid"},
-        {"text": "Milan", "correct": true},
-        {"text": "Lisbonne"},
-        {"text": "Naples", "correct": true}
-      ]
+        {
+          "text": "Lyon"
+        },
+        {
+          "text": "Rome",
+          "correct": true
+        },
+        {
+          "text": "Madrid"
+        },
+        {
+          "text": "Milan",
+          "correct": true
+        },
+        {
+          "text": "Lisbonne"
+        },
+        {
+          "text": "Naples",
+          "correct": true
+        }
+      ],
+      "explication": "Rome, Milan et Naples sont des villes italiennes. Lyon est en France, Madrid en Espagne et Lisbonne au Portugal."
     },
     {
       "id": "gm49",
       "text": "Quelle est la capitale du Portugal ?",
       "seconds": 15,
       "choices": [
-        {"text": "Porto"},
-        {"text": "Lisbonne", "correct": true},
-        {"text": "Faro"},
-        {"text": "Coimbra"}
-      ]
+        {
+          "text": "Porto"
+        },
+        {
+          "text": "Lisbonne",
+          "correct": true
+        },
+        {
+          "text": "Faro"
+        },
+        {
+          "text": "Coimbra"
+        }
+      ],
+      "explication": "Lisbonne, sur l'estuaire du Tage, est la capitale et la plus grande ville du Portugal. Porto n'est que la deuxième."
     },
     {
       "id": "gm50",
@@ -567,47 +1093,95 @@
       "image": "/quiz/geographie-monde/gm50.png",
       "seconds": 17,
       "choices": [
-        {"text": "La Grèce"},
-        {"text": "La Suède"},
-        {"text": "La Finlande", "correct": true}
-      ]
+        {
+          "text": "La Grèce"
+        },
+        {
+          "text": "La Suède"
+        },
+        {
+          "text": "La Finlande",
+          "correct": true
+        }
+      ],
+      "explication": "Le drapeau finlandais est une croix bleue sur fond blanc, couleurs rappelant les lacs et la neige du pays."
     },
     {
       "id": "gm51",
       "text": "Quelle est la capitale de l'Égypte ?",
       "seconds": 20,
       "choices": [
-        {"text": "Alexandrie"},
-        {"text": "Louxor"},
-        {"text": "Assouan"},
-        {"text": "Le Caire", "correct": true},
-        {"text": "Gizeh"},
-        {"text": "Port-Saïd"}
-      ]
+        {
+          "text": "Alexandrie"
+        },
+        {
+          "text": "Louxor"
+        },
+        {
+          "text": "Assouan"
+        },
+        {
+          "text": "Le Caire",
+          "correct": true
+        },
+        {
+          "text": "Gizeh"
+        },
+        {
+          "text": "Port-Saïd"
+        }
+      ],
+      "explication": "Le Caire, sur le Nil, est la capitale de l'Égypte, tout près des pyramides de Gizeh. Alexandrie est un grand port méditerranéen."
     },
     {
       "id": "gm52",
       "text": "Lesquels de ces pays sont en Asie ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le Népal", "correct": true},
-        {"text": "Le Pérou"},
-        {"text": "La Thaïlande", "correct": true},
-        {"text": "Le Kenya"},
-        {"text": "La Mongolie", "correct": true},
-        {"text": "Le Chili"}
-      ]
+        {
+          "text": "Le Népal",
+          "correct": true
+        },
+        {
+          "text": "Le Pérou"
+        },
+        {
+          "text": "La Thaïlande",
+          "correct": true
+        },
+        {
+          "text": "Le Kenya"
+        },
+        {
+          "text": "La Mongolie",
+          "correct": true
+        },
+        {
+          "text": "Le Chili"
+        }
+      ],
+      "explication": "Le Népal, la Thaïlande et la Mongolie sont en Asie. Le Pérou et le Chili sont sud-américains, le Kenya africain."
     },
     {
       "id": "gm53",
       "text": "Quel est le plus long fleuve d'Europe ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le Danube"},
-        {"text": "La Volga", "correct": true},
-        {"text": "Le Rhin"},
-        {"text": "La Loire"}
-      ]
+        {
+          "text": "Le Danube"
+        },
+        {
+          "text": "La Volga",
+          "correct": true
+        },
+        {
+          "text": "Le Rhin"
+        },
+        {
+          "text": "La Loire"
+        }
+      ],
+      "explication": "La Volga mesure environ 3 530 km et se jette dans la mer Caspienne. Le Danube, deuxième d'Europe, ne fait qu'environ 2 850 km."
     },
     {
       "id": "gm54",
@@ -615,40 +1189,72 @@
       "image": "/quiz/geographie-monde/gm54.png",
       "seconds": 17,
       "choices": [
-        {"text": "L'Indonésie"},
-        {"text": "Monaco"},
-        {"text": "La Pologne", "correct": true},
-        {"text": "L'Autriche"}
-      ]
+        {
+          "text": "L'Indonésie"
+        },
+        {
+          "text": "Monaco"
+        },
+        {
+          "text": "La Pologne",
+          "correct": true
+        },
+        {
+          "text": "L'Autriche"
+        }
+      ],
+      "explication": "Le drapeau polonais est bicolore : blanc au-dessus, rouge en dessous. L'Indonésie et Monaco ont l'ordre inverse."
     },
     {
       "id": "gm55",
       "text": "Quel pays est surnommé « le pays du Soleil-Levant » ?",
       "seconds": 12,
       "choices": [
-        {"text": "La Chine"},
-        {"text": "Le Japon", "correct": true},
-        {"text": "La Corée du Sud"}
-      ]
+        {
+          "text": "La Chine"
+        },
+        {
+          "text": "Le Japon",
+          "correct": true
+        },
+        {
+          "text": "La Corée du Sud"
+        }
+      ],
+      "explication": "Le Japon se dit « Nihon », « origine du soleil », car il se trouve à l'est de la Chine. Son drapeau est un soleil rouge."
     },
     {
       "id": "gm56",
       "text": "Barcelone est la capitale de l'Espagne.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "La capitale espagnole est Madrid, au centre du pays. Barcelone est la capitale de la Catalogne et la deuxième ville d'Espagne."
     },
     {
       "id": "gm57",
       "text": "Quelle est la capitale de la Pologne ?",
       "seconds": 12,
       "choices": [
-        {"text": "Cracovie"},
-        {"text": "Gdansk"},
-        {"text": "Varsovie", "correct": true}
-      ]
+        {
+          "text": "Cracovie"
+        },
+        {
+          "text": "Gdansk"
+        },
+        {
+          "text": "Varsovie",
+          "correct": true
+        }
+      ],
+      "explication": "Varsovie est la capitale de la Pologne depuis la fin du XVIe siècle. Cracovie l'avait été auparavant, jusqu'en 1596."
     },
     {
       "id": "gm58",
@@ -656,56 +1262,109 @@
       "image": "/quiz/geographie-monde/gm58.png",
       "seconds": 17,
       "choices": [
-        {"text": "Le Ghana"},
-        {"text": "Le Nigeria", "correct": true},
-        {"text": "Le Kenya"}
-      ]
+        {
+          "text": "Le Ghana"
+        },
+        {
+          "text": "Le Nigeria",
+          "correct": true
+        },
+        {
+          "text": "Le Kenya"
+        }
+      ],
+      "explication": "Le drapeau nigérian a trois bandes verticales vert, blanc, vert. Celui du Ghana est rouge, jaune, vert avec une étoile noire."
     },
     {
       "id": "gm59",
       "text": "Lesquels de ces fleuves coulent en Asie ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le Gange", "correct": true},
-        {"text": "La Seine"},
-        {"text": "Le Mékong", "correct": true},
-        {"text": "La Tamise"}
-      ]
+        {
+          "text": "Le Gange",
+          "correct": true
+        },
+        {
+          "text": "La Seine"
+        },
+        {
+          "text": "Le Mékong",
+          "correct": true
+        },
+        {
+          "text": "La Tamise"
+        }
+      ],
+      "explication": "Le Gange coule en Inde et au Bangladesh, le Mékong en Asie du Sud-Est. La Seine et la Tamise sont des fleuves européens."
     },
     {
       "id": "gm60",
       "text": "Quel désert couvre une partie de la Mongolie et du nord de la Chine ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le désert de Gobi", "correct": true},
-        {"text": "Le Kalahari"},
-        {"text": "Le Namib"},
-        {"text": "Le Sahara"}
-      ]
+        {
+          "text": "Le désert de Gobi",
+          "correct": true
+        },
+        {
+          "text": "Le Kalahari"
+        },
+        {
+          "text": "Le Namib"
+        },
+        {
+          "text": "Le Sahara"
+        }
+      ],
+      "explication": "Le Gobi, désert froid de plus d'un million de km², s'étend sur le sud de la Mongolie et le nord de la Chine."
     },
     {
       "id": "gm61",
       "text": "Quelle est la capitale de la Thaïlande ?",
       "seconds": 20,
       "choices": [
-        {"text": "Hanoï"},
-        {"text": "Bangkok", "correct": true},
-        {"text": "Manille"},
-        {"text": "Jakarta"},
-        {"text": "Phnom Penh"},
-        {"text": "Kuala Lumpur"}
-      ]
+        {
+          "text": "Hanoï"
+        },
+        {
+          "text": "Bangkok",
+          "correct": true
+        },
+        {
+          "text": "Manille"
+        },
+        {
+          "text": "Jakarta"
+        },
+        {
+          "text": "Phnom Penh"
+        },
+        {
+          "text": "Kuala Lumpur"
+        }
+      ],
+      "explication": "Bangkok est la capitale de la Thaïlande. Hanoï, Manille, Jakarta, Phnom Penh et Kuala Lumpur sont celles de pays voisins."
     },
     {
       "id": "gm62",
       "text": "Quel est le plus grand pays d'Afrique par sa superficie ?",
       "seconds": 15,
       "choices": [
-        {"text": "La R. D. du Congo"},
-        {"text": "Le Soudan"},
-        {"text": "L'Algérie", "correct": true},
-        {"text": "La Libye"}
-      ]
+        {
+          "text": "La R. D. du Congo"
+        },
+        {
+          "text": "Le Soudan"
+        },
+        {
+          "text": "L'Algérie",
+          "correct": true
+        },
+        {
+          "text": "La Libye"
+        }
+      ],
+      "explication": "Depuis la partition du Soudan en 2011, l'Algérie (environ 2,38 millions de km²) est le plus grand pays d'Afrique, devant la R. D. du Congo."
     },
     {
       "id": "gm63",
@@ -713,42 +1372,79 @@
       "image": "/quiz/geographie-monde/gm63.png",
       "seconds": 20,
       "choices": [
-        {"text": "Le Japon"},
-        {"text": "Le Bangladesh", "correct": true},
-        {"text": "Les Palaos"},
-        {"text": "Le Laos"}
-      ]
+        {
+          "text": "Le Japon"
+        },
+        {
+          "text": "Le Bangladesh",
+          "correct": true
+        },
+        {
+          "text": "Les Palaos"
+        },
+        {
+          "text": "Le Laos"
+        }
+      ],
+      "explication": "Le drapeau du Bangladesh est un disque rouge décalé vers le mât, sur fond vert. Celui du Japon est rouge sur fond blanc."
     },
     {
       "id": "gm64",
       "text": "Lesquels de ces pays sont traversés par le Danube ?",
       "seconds": 25,
       "choices": [
-        {"text": "La Hongrie", "correct": true},
-        {"text": "L'Espagne"},
-        {"text": "L'Autriche", "correct": true},
-        {"text": "L'Italie"}
-      ]
+        {
+          "text": "La Hongrie",
+          "correct": true
+        },
+        {
+          "text": "L'Espagne"
+        },
+        {
+          "text": "L'Autriche",
+          "correct": true
+        },
+        {
+          "text": "L'Italie"
+        }
+      ],
+      "explication": "Le Danube traverse dix pays, dont l'Autriche et la Hongrie. Il n'arrose ni l'Espagne ni l'Italie."
     },
     {
       "id": "gm65",
       "text": "Le Danube traverse la ville de Budapest.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le Danube sépare Buda, sur la rive droite, de Pest, sur la rive gauche : les deux villes ont fusionné en 1873 pour former Budapest."
     },
     {
       "id": "gm66",
       "text": "Quelle est la capitale de la Corée du Sud ?",
       "seconds": 15,
       "choices": [
-        {"text": "Busan"},
-        {"text": "Séoul", "correct": true},
-        {"text": "Pyongyang"},
-        {"text": "Incheon"}
-      ]
+        {
+          "text": "Busan"
+        },
+        {
+          "text": "Séoul",
+          "correct": true
+        },
+        {
+          "text": "Pyongyang"
+        },
+        {
+          "text": "Incheon"
+        }
+      ],
+      "explication": "Séoul, sur le fleuve Han, est la capitale de la Corée du Sud. Pyongyang est celle de la Corée du Nord."
     },
     {
       "id": "gm67",
@@ -756,46 +1452,92 @@
       "image": "/quiz/geographie-monde/gm67.png",
       "seconds": 20,
       "choices": [
-        {"text": "L'Italie"},
-        {"text": "La Bulgarie"},
-        {"text": "La Hongrie", "correct": true},
-        {"text": "L'Iran"}
-      ]
+        {
+          "text": "L'Italie"
+        },
+        {
+          "text": "La Bulgarie"
+        },
+        {
+          "text": "La Hongrie",
+          "correct": true
+        },
+        {
+          "text": "L'Iran"
+        }
+      ],
+      "explication": "Le drapeau hongrois est un tricolore horizontal rouge, blanc, vert. Celui de l'Italie est vertical : vert, blanc, rouge."
     },
     {
       "id": "gm68",
       "text": "Quel pays compte plus de 17 000 îles et a Jakarta pour capitale ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'Indonésie", "correct": true},
-        {"text": "Les Philippines"},
-        {"text": "La Malaisie"},
-        {"text": "La Thaïlande"}
-      ]
+        {
+          "text": "L'Indonésie",
+          "correct": true
+        },
+        {
+          "text": "Les Philippines"
+        },
+        {
+          "text": "La Malaisie"
+        },
+        {
+          "text": "La Thaïlande"
+        }
+      ],
+      "explication": "L'Indonésie, plus grand archipel du monde, compte plus de 17 000 îles. Sa capitale, Jakarta, est sur l'île de Java."
     },
     {
       "id": "gm69",
       "text": "Lesquels de ces pays sont en Afrique ?",
       "seconds": 25,
       "choices": [
-        {"text": "Cuba"},
-        {"text": "Le Sénégal", "correct": true},
-        {"text": "Le Ghana", "correct": true},
-        {"text": "Le Laos"},
-        {"text": "Le Pérou"},
-        {"text": "Madagascar", "correct": true}
-      ]
+        {
+          "text": "Cuba"
+        },
+        {
+          "text": "Le Sénégal",
+          "correct": true
+        },
+        {
+          "text": "Le Ghana",
+          "correct": true
+        },
+        {
+          "text": "Le Laos"
+        },
+        {
+          "text": "Le Pérou"
+        },
+        {
+          "text": "Madagascar",
+          "correct": true
+        }
+      ],
+      "explication": "Le Sénégal, le Ghana et Madagascar sont africains. Cuba est aux Caraïbes, le Laos en Asie et le Pérou en Amérique du Sud."
     },
     {
       "id": "gm70",
       "text": "Quel est le plus haut sommet d'Afrique ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le mont Kenya"},
-        {"text": "Le mont Cameroun"},
-        {"text": "Le Toubkal"},
-        {"text": "Le Kilimandjaro", "correct": true}
-      ]
+        {
+          "text": "Le mont Kenya"
+        },
+        {
+          "text": "Le mont Cameroun"
+        },
+        {
+          "text": "Le Toubkal"
+        },
+        {
+          "text": "Le Kilimandjaro",
+          "correct": true
+        }
+      ],
+      "explication": "Le Kilimandjaro, en Tanzanie, culmine à 5 895 m, devant le mont Kenya (5 199 m)."
     },
     {
       "id": "gm71",
@@ -803,337 +1545,1984 @@
       "image": "/quiz/geographie-monde/gm71.png",
       "seconds": 25,
       "choices": [
-        {"text": "La Norvège"},
-        {"text": "Le Danemark", "correct": true},
-        {"text": "La Suède"},
-        {"text": "La Finlande"},
-        {"text": "L'Islande"},
-        {"text": "La Suisse"}
-      ]
+        {
+          "text": "La Norvège"
+        },
+        {
+          "text": "Le Danemark",
+          "correct": true
+        },
+        {
+          "text": "La Suède"
+        },
+        {
+          "text": "La Finlande"
+        },
+        {
+          "text": "L'Islande"
+        },
+        {
+          "text": "La Suisse"
+        }
+      ],
+      "explication": "Le Dannebrog danois, croix blanche sur fond rouge, est l'un des plus anciens drapeaux nationaux encore en usage."
     },
     {
       "id": "gm72",
       "text": "Quelle est la capitale de la Belgique ?",
       "seconds": 20,
       "choices": [
-        {"text": "Anvers"},
-        {"text": "Gand"},
-        {"text": "Bruxelles", "correct": true},
-        {"text": "Liège"},
-        {"text": "Bruges"},
-        {"text": "Namur"}
-      ]
+        {
+          "text": "Anvers"
+        },
+        {
+          "text": "Gand"
+        },
+        {
+          "text": "Bruxelles",
+          "correct": true
+        },
+        {
+          "text": "Liège"
+        },
+        {
+          "text": "Bruges"
+        },
+        {
+          "text": "Namur"
+        }
+      ],
+      "explication": "Bruxelles est la capitale de la Belgique et accueille plusieurs institutions de l'Union européenne."
     },
     {
       "id": "gm73",
       "text": "Lesquels de ces pays sont voisins de l'Allemagne ?",
       "seconds": 25,
       "choices": [
-        {"text": "L'Italie"},
-        {"text": "La Pologne", "correct": true},
-        {"text": "L'Espagne"},
-        {"text": "Le Danemark", "correct": true},
-        {"text": "Le Portugal"},
-        {"text": "L'Autriche", "correct": true}
-      ]
+        {
+          "text": "L'Italie"
+        },
+        {
+          "text": "La Pologne",
+          "correct": true
+        },
+        {
+          "text": "L'Espagne"
+        },
+        {
+          "text": "Le Danemark",
+          "correct": true
+        },
+        {
+          "text": "Le Portugal"
+        },
+        {
+          "text": "L'Autriche",
+          "correct": true
+        }
+      ],
+      "explication": "L'Allemagne a neuf voisins, dont la Pologne, le Danemark et l'Autriche. Italie, Espagne et Portugal n'ont pas de frontière avec elle."
     },
     {
       "id": "gm74",
       "text": "Quel fleuve traverse Londres ?",
       "seconds": 12,
       "choices": [
-        {"text": "La Tamise", "correct": true},
-        {"text": "La Seine"},
-        {"text": "La Tyne"}
-      ]
+        {
+          "text": "La Tamise",
+          "correct": true
+        },
+        {
+          "text": "La Seine"
+        },
+        {
+          "text": "La Tyne"
+        }
+      ],
+      "explication": "La Tamise traverse Londres d'ouest en est avant de rejoindre la mer du Nord. La Seine est française."
     },
     {
       "id": "gm75",
       "text": "Quel pays a la forme d'une botte ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'Italie", "correct": true},
-        {"text": "Le Portugal"},
-        {"text": "La Grèce"},
-        {"text": "La Croatie"}
-      ]
+        {
+          "text": "L'Italie",
+          "correct": true
+        },
+        {
+          "text": "Le Portugal"
+        },
+        {
+          "text": "La Grèce"
+        },
+        {
+          "text": "La Croatie"
+        }
+      ],
+      "explication": "L'Italie dessine une botte, avec la Sicile comme ballon devant la pointe."
     },
     {
       "id": "gm76",
       "text": "L'Antarctique est un continent.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "L'Antarctique est le continent le plus austral, couvert de glace sur environ 14 millions de km². Le traité de 1959 y réserve l'activité à la science."
     },
     {
       "id": "gm77",
       "text": "La Russie s'étend sur deux continents.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "La Russie s'étend de l'Europe de l'Est à l'Asie, l'Oural marquant la limite entre les deux continents. La majeure partie du territoire est asiatique."
     },
     {
       "id": "gm78",
       "text": "Le Canada est plus grand que les États-Unis par sa superficie.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le Canada couvre environ 9,98 millions de km², contre 9,83 millions pour les États-Unis, eaux intérieures comprises."
     },
     {
       "id": "gm79",
       "text": "Quelle est la capitale du Pérou ?",
       "seconds": 15,
       "choices": [
-        {"text": "Quito"},
-        {"text": "Bogota"},
-        {"text": "Lima", "correct": true},
-        {"text": "La Paz"}
-      ]
+        {
+          "text": "Quito"
+        },
+        {
+          "text": "Bogota"
+        },
+        {
+          "text": "Lima",
+          "correct": true
+        },
+        {
+          "text": "La Paz"
+        }
+      ],
+      "explication": "Lima, fondée par Pizarro en 1535, est la capitale du Pérou. Quito est équatorienne, Bogota colombienne et La Paz bolivienne."
     },
     {
       "id": "gm80",
       "text": "Quelle est la capitale du Maroc ?",
       "seconds": 15,
       "choices": [
-        {"text": "Casablanca"},
-        {"text": "Rabat", "correct": true},
-        {"text": "Marrakech"},
-        {"text": "Tanger"}
-      ]
+        {
+          "text": "Casablanca"
+        },
+        {
+          "text": "Rabat",
+          "correct": true
+        },
+        {
+          "text": "Marrakech"
+        },
+        {
+          "text": "Tanger"
+        }
+      ],
+      "explication": "Rabat est la capitale du Maroc. Casablanca est la plus grande ville et Marrakech une ancienne cité impériale."
     },
     {
       "id": "gm81",
       "text": "Quelle est la capitale de la Nouvelle-Zélande ?",
       "seconds": 15,
       "choices": [
-        {"text": "Wellington", "correct": true},
-        {"text": "Auckland"},
-        {"text": "Christchurch"},
-        {"text": "Sydney"}
-      ]
+        {
+          "text": "Wellington",
+          "correct": true
+        },
+        {
+          "text": "Auckland"
+        },
+        {
+          "text": "Christchurch"
+        },
+        {
+          "text": "Sydney"
+        }
+      ],
+      "explication": "Wellington, au sud de l'île du Nord, est la capitale de la Nouvelle-Zélande depuis 1865. Auckland est plus peuplée."
     },
     {
       "id": "gm82",
       "text": "Quelle est la capitale du Vietnam ?",
       "seconds": 15,
       "choices": [
-        {"text": "Hô Chi Minh-Ville"},
-        {"text": "Da Nang"},
-        {"text": "Hué"},
-        {"text": "Hanoï", "correct": true}
-      ]
+        {
+          "text": "Hô Chi Minh-Ville"
+        },
+        {
+          "text": "Da Nang"
+        },
+        {
+          "text": "Hué"
+        },
+        {
+          "text": "Hanoï",
+          "correct": true
+        }
+      ],
+      "explication": "Hanoï, dans le nord, est la capitale du Vietnam. Hô Chi Minh-Ville est la plus grande ville du pays."
     },
     {
       "id": "gm83",
       "text": "Quelle est la capitale de la Colombie ?",
       "seconds": 15,
       "choices": [
-        {"text": "Medellín"},
-        {"text": "Cali"},
-        {"text": "Bogota", "correct": true},
-        {"text": "Caracas"}
-      ]
+        {
+          "text": "Medellín"
+        },
+        {
+          "text": "Cali"
+        },
+        {
+          "text": "Bogota",
+          "correct": true
+        },
+        {
+          "text": "Caracas"
+        }
+      ],
+      "explication": "Bogota, à environ 2 600 m d'altitude dans les Andes, est la capitale de la Colombie. Caracas est celle du Venezuela."
     },
     {
       "id": "gm84",
       "text": "Quelle est la capitale du Kenya ?",
       "seconds": 15,
       "choices": [
-        {"text": "Mombasa"},
-        {"text": "Nairobi", "correct": true},
-        {"text": "Kampala"},
-        {"text": "Dar es Salaam"}
-      ]
+        {
+          "text": "Mombasa"
+        },
+        {
+          "text": "Nairobi",
+          "correct": true
+        },
+        {
+          "text": "Kampala"
+        },
+        {
+          "text": "Dar es Salaam"
+        }
+      ],
+      "explication": "Nairobi, fondée en 1899 sur la ligne de chemin de fer de l'Ouganda, est la capitale du Kenya. Kampala est ougandaise, Dar es Salaam tanzanienne."
     },
     {
       "id": "gm85",
       "text": "Quel est le plus grand lac d'Afrique ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le lac Victoria", "correct": true},
-        {"text": "Le lac Tanganyika"},
-        {"text": "Le lac Tchad"},
-        {"text": "Le lac Malawi"}
-      ]
+        {
+          "text": "Le lac Victoria",
+          "correct": true
+        },
+        {
+          "text": "Le lac Tanganyika"
+        },
+        {
+          "text": "Le lac Tchad"
+        },
+        {
+          "text": "Le lac Malawi"
+        }
+      ],
+      "explication": "Le lac Victoria couvre environ 68 800 km² : c'est le plus grand lac d'Afrique, partagé entre l'Ouganda, le Kenya et la Tanzanie."
     },
     {
       "id": "gm86",
       "text": "Quel lac de Sibérie est le plus profond du monde ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le Ladoga"},
-        {"text": "Le Léman"},
-        {"text": "Le Titicaca"},
-        {"text": "Le Baïkal", "correct": true}
-      ]
+        {
+          "text": "Le Ladoga"
+        },
+        {
+          "text": "Le Léman"
+        },
+        {
+          "text": "Le Titicaca"
+        },
+        {
+          "text": "Le Baïkal",
+          "correct": true
+        }
+      ],
+      "explication": "Le Baïkal atteint environ 1 640 m de profondeur : c'est le lac le plus profond du monde et la plus grande réserve d'eau douce liquide."
     },
     {
       "id": "gm87",
       "text": "Quelle mer est célèbre pour sa très forte salinité ?",
       "seconds": 15,
       "choices": [
-        {"text": "La mer Rouge"},
-        {"text": "La mer Noire"},
-        {"text": "La mer Morte", "correct": true},
-        {"text": "La mer Caspienne"}
-      ]
+        {
+          "text": "La mer Rouge"
+        },
+        {
+          "text": "La mer Noire"
+        },
+        {
+          "text": "La mer Morte",
+          "correct": true
+        },
+        {
+          "text": "La mer Caspienne"
+        }
+      ],
+      "explication": "La mer Morte contient environ 34 % de sel, près de dix fois plus que l'océan. On y flotte sans effort."
     },
     {
       "id": "gm88",
       "text": "Quel canal relie l'Atlantique au Pacifique ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le canal de Suez"},
-        {"text": "Le canal de Panama", "correct": true},
-        {"text": "Le canal du Midi"},
-        {"text": "Le canal de Kiel"}
-      ]
+        {
+          "text": "Le canal de Suez"
+        },
+        {
+          "text": "Le canal de Panama",
+          "correct": true
+        },
+        {
+          "text": "Le canal du Midi"
+        },
+        {
+          "text": "Le canal de Kiel"
+        }
+      ],
+      "explication": "Le canal de Panama, ouvert en 1914, évite aux navires le long détour par le cap Horn pour passer de l'Atlantique au Pacifique."
     },
     {
       "id": "gm89",
       "text": "Quel canal relie la Méditerranée à la mer Rouge ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le canal de Suez", "correct": true},
-        {"text": "Le canal de Panama"},
-        {"text": "Le canal de Corinthe"},
-        {"text": "Le canal Érié"}
-      ]
+        {
+          "text": "Le canal de Suez",
+          "correct": true
+        },
+        {
+          "text": "Le canal de Panama"
+        },
+        {
+          "text": "Le canal de Corinthe"
+        },
+        {
+          "text": "Le canal Érié"
+        }
+      ],
+      "explication": "Le canal de Suez, ouvert en 1869, traverse l'isthme égyptien et relie la Méditerranée à la mer Rouge. Celui de Panama relie deux océans."
     },
     {
       "id": "gm90",
       "text": "Dans quel pays se trouve la Grande Barrière de corail ?",
       "seconds": 15,
       "choices": [
-        {"text": "Les Philippines"},
-        {"text": "Le Mexique"},
-        {"text": "L'Indonésie"},
-        {"text": "L'Australie", "correct": true}
-      ]
+        {
+          "text": "Les Philippines"
+        },
+        {
+          "text": "Le Mexique"
+        },
+        {
+          "text": "L'Indonésie"
+        },
+        {
+          "text": "L'Australie",
+          "correct": true
+        }
+      ],
+      "explication": "La Grande Barrière de corail s'étend sur plus de 2 300 km au large du Queensland, au nord-est de l'Australie."
     },
     {
       "id": "gm91",
       "text": "Dans quel pays se trouve la cité antique de Pétra ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'Égypte"},
-        {"text": "La Syrie"},
-        {"text": "La Jordanie", "correct": true},
-        {"text": "Le Liban"}
-      ]
+        {
+          "text": "L'Égypte"
+        },
+        {
+          "text": "La Syrie"
+        },
+        {
+          "text": "La Jordanie",
+          "correct": true
+        },
+        {
+          "text": "Le Liban"
+        }
+      ],
+      "explication": "Pétra, cité nabatéenne taillée dans le grès rose, se trouve dans le sud de la Jordanie. Elle est inscrite à l'UNESCO depuis 1985."
     },
     {
       "id": "gm92",
       "text": "Quelle chaîne de montagnes longe l'ouest de l'Amérique du Sud ?",
       "seconds": 15,
       "choices": [
-        {"text": "Les Rocheuses"},
-        {"text": "Les Andes", "correct": true},
-        {"text": "L'Himalaya"},
-        {"text": "L'Atlas"}
-      ]
+        {
+          "text": "Les Rocheuses"
+        },
+        {
+          "text": "Les Andes",
+          "correct": true
+        },
+        {
+          "text": "L'Himalaya"
+        },
+        {
+          "text": "L'Atlas"
+        }
+      ],
+      "explication": "Les Andes forment un rempart d'environ 7 000 km le long de la côte ouest de l'Amérique du Sud, du Venezuela à la Terre de Feu."
     },
     {
       "id": "gm93",
       "text": "Quelle chaîne de montagnes abrite l'Everest ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'Himalaya", "correct": true},
-        {"text": "Les Andes"},
-        {"text": "L'Oural"},
-        {"text": "Le Caucase"}
-      ]
+        {
+          "text": "L'Himalaya",
+          "correct": true
+        },
+        {
+          "text": "Les Andes"
+        },
+        {
+          "text": "L'Oural"
+        },
+        {
+          "text": "Le Caucase"
+        }
+      ],
+      "explication": "L'Himalaya, dont le nom signifie « séjour des neiges », abrite l'Everest et la plupart des plus hauts sommets du monde."
     },
     {
       "id": "gm94",
       "text": "Quel fleuve est le plus puissant d'Amérique du Sud ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'Orénoque"},
-        {"text": "Le Paraná"},
-        {"text": "Le São Francisco"},
-        {"text": "L'Amazone", "correct": true}
-      ]
+        {
+          "text": "L'Orénoque"
+        },
+        {
+          "text": "Le Paraná"
+        },
+        {
+          "text": "Le São Francisco"
+        },
+        {
+          "text": "L'Amazone",
+          "correct": true
+        }
+      ],
+      "explication": "L'Amazone a le plus grand débit du monde, environ 200 000 m³/s, bien plus que l'Orénoque ou le Paraná."
     },
     {
       "id": "gm95",
       "text": "Quel pays est surnommé « le pays des mille lacs » ?",
       "seconds": 15,
       "choices": [
-        {"text": "La Suède"},
-        {"text": "Le Canada"},
-        {"text": "La Finlande", "correct": true},
-        {"text": "La Norvège"}
-      ]
+        {
+          "text": "La Suède"
+        },
+        {
+          "text": "Le Canada"
+        },
+        {
+          "text": "La Finlande",
+          "correct": true
+        },
+        {
+          "text": "La Norvège"
+        }
+      ],
+      "explication": "La Finlande compte environ 188 000 lacs, soit bien plus que les « mille » du surnom, d'où cette appellation."
     },
     {
       "id": "gm96",
       "text": "Quel pays est surnommé « le pays du cèdre » ?",
       "seconds": 15,
       "choices": [
-        {"text": "La Syrie"},
-        {"text": "Le Liban", "correct": true},
-        {"text": "La Jordanie"},
-        {"text": "Chypre"}
-      ]
+        {
+          "text": "La Syrie"
+        },
+        {
+          "text": "Le Liban",
+          "correct": true
+        },
+        {
+          "text": "La Jordanie"
+        },
+        {
+          "text": "Chypre"
+        }
+      ],
+      "explication": "Le cèdre du Liban, arbre symbole du pays depuis l'Antiquité, figure au centre du drapeau libanais."
     },
     {
       "id": "gm97",
       "text": "Lesquels sont des pays d'Amérique centrale ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le Venezuela"},
-        {"text": "Le Panama", "correct": true},
-        {"text": "Le Pérou"},
-        {"text": "Le Guatemala", "correct": true},
-        {"text": "La Colombie"},
-        {"text": "Le Costa Rica", "correct": true}
-      ]
+        {
+          "text": "Le Venezuela"
+        },
+        {
+          "text": "Le Panama",
+          "correct": true
+        },
+        {
+          "text": "Le Pérou"
+        },
+        {
+          "text": "Le Guatemala",
+          "correct": true
+        },
+        {
+          "text": "La Colombie"
+        },
+        {
+          "text": "Le Costa Rica",
+          "correct": true
+        }
+      ],
+      "explication": "Le Panama, le Guatemala et le Costa Rica sont en Amérique centrale. Le Venezuela, le Pérou et la Colombie sont sud-américains."
     },
     {
       "id": "gm98",
       "text": "Lesquels sont des États des États-Unis ?",
       "seconds": 25,
       "choices": [
-        {"text": "L'Alberta"},
-        {"text": "Le Québec"},
-        {"text": "L'Ontario"},
-        {"text": "L'Ohio", "correct": true},
-        {"text": "La Floride", "correct": true},
-        {"text": "Le Texas", "correct": true}
-      ]
+        {
+          "text": "L'Alberta"
+        },
+        {
+          "text": "Le Québec"
+        },
+        {
+          "text": "L'Ontario"
+        },
+        {
+          "text": "L'Ohio",
+          "correct": true
+        },
+        {
+          "text": "La Floride",
+          "correct": true
+        },
+        {
+          "text": "Le Texas",
+          "correct": true
+        }
+      ],
+      "explication": "L'Ohio, la Floride et le Texas sont des États américains. L'Alberta, le Québec et l'Ontario sont des provinces canadiennes."
     },
     {
       "id": "gm99",
       "text": "Lesquels sont des pays d'Océanie ?",
       "seconds": 25,
       "choices": [
-        {"text": "La Malaisie"},
-        {"text": "Les Philippines"},
-        {"text": "La Nouvelle-Zélande", "correct": true},
-        {"text": "Les Fidji", "correct": true},
-        {"text": "Taïwan"},
-        {"text": "La Papouasie-N.-Guinée", "correct": true}
-      ]
+        {
+          "text": "La Malaisie"
+        },
+        {
+          "text": "Les Philippines"
+        },
+        {
+          "text": "La Nouvelle-Zélande",
+          "correct": true
+        },
+        {
+          "text": "Les Fidji",
+          "correct": true
+        },
+        {
+          "text": "Taïwan"
+        },
+        {
+          "text": "La Papouasie-N.-Guinée",
+          "correct": true
+        }
+      ],
+      "explication": "La Nouvelle-Zélande, les Fidji et la Papouasie-Nouvelle-Guinée sont en Océanie. La Malaisie, les Philippines et Taïwan sont en Asie."
     },
     {
       "id": "gm100",
       "text": "Lesquelles de ces villes sont en Amérique du Nord ?",
       "seconds": 25,
       "choices": [
-        {"text": "Lima"},
-        {"text": "Mexico", "correct": true},
-        {"text": "Bogota"},
-        {"text": "Santiago"},
-        {"text": "Toronto", "correct": true},
-        {"text": "Chicago", "correct": true}
-      ]
+        {
+          "text": "Lima"
+        },
+        {
+          "text": "Mexico",
+          "correct": true
+        },
+        {
+          "text": "Bogota"
+        },
+        {
+          "text": "Santiago"
+        },
+        {
+          "text": "Toronto",
+          "correct": true
+        },
+        {
+          "text": "Chicago",
+          "correct": true
+        }
+      ],
+      "explication": "Mexico, Toronto et Chicago sont en Amérique du Nord. Lima, Bogota et Santiago sont des capitales sud-américaines."
+    },
+    {
+      "id": "gm101",
+      "text": "Quelle est la capitale du Mexique ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Puebla"
+        },
+        {
+          "text": "Mexico",
+          "correct": true
+        },
+        {
+          "text": "Tijuana"
+        },
+        {
+          "text": "Cancún"
+        },
+        {
+          "text": "Guadalajara"
+        },
+        {
+          "text": "Monterrey"
+        }
+      ],
+      "explication": "Mexico a été bâtie sur l'ancienne Tenochtitlan, capitale aztèque. Guadalajara et Monterrey sont de grandes métropoles régionales."
+    },
+    {
+      "id": "gm102",
+      "text": "Quel est le plus long fleuve de France ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La Seine"
+        },
+        {
+          "text": "La Garonne"
+        },
+        {
+          "text": "Le Rhône"
+        },
+        {
+          "text": "La Loire",
+          "correct": true
+        }
+      ],
+      "explication": "La Loire mesure environ 1 006 km, devant la Seine (environ 780 km) et la Garonne. Elle se jette dans l'Atlantique près de Saint-Nazaire."
+    },
+    {
+      "id": "gm103",
+      "text": "Quelle est la capitale de l'Inde ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Mumbai"
+        },
+        {
+          "text": "New Delhi",
+          "correct": true
+        },
+        {
+          "text": "Bangalore"
+        },
+        {
+          "text": "Calcutta"
+        }
+      ],
+      "explication": "New Delhi, conçue par les Britanniques et inaugurée en 1931, abrite le gouvernement. Mumbai est la capitale économique, mais pas la capitale."
+    },
+    {
+      "id": "gm104",
+      "text": "Depuis 2023, quel pays est le plus peuplé du monde ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "L'Indonésie"
+        },
+        {
+          "text": "Les États-Unis"
+        },
+        {
+          "text": "L'Inde",
+          "correct": true
+        },
+        {
+          "text": "La Chine"
+        }
+      ],
+      "explication": "Selon l'ONU, l'Inde a dépassé la Chine en 2023 : elle compte plus de 1,4 milliard d'habitants."
+    },
+    {
+      "id": "gm105",
+      "text": "Quelle est la capitale de la Russie ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Novossibirsk"
+        },
+        {
+          "text": "Moscou",
+          "correct": true
+        },
+        {
+          "text": "Saint-Pétersbourg"
+        },
+        {
+          "text": "Kazan"
+        }
+      ],
+      "explication": "Moscou est la capitale depuis 1918, après deux siècles de Saint-Pétersbourg sous les tsars. C'est la ville la plus peuplée d'Europe."
+    },
+    {
+      "id": "gm106",
+      "text": "Dans quel pays se trouve le Taj Mahal ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Bangladesh"
+        },
+        {
+          "text": "Le Népal"
+        },
+        {
+          "text": "L'Inde",
+          "correct": true
+        },
+        {
+          "text": "Le Pakistan"
+        }
+      ],
+      "explication": "Le Taj Mahal est un mausolée de marbre blanc bâti au XVIIe siècle à Agra par l'empereur moghol Shah Jahan, en mémoire de son épouse."
+    },
+    {
+      "id": "gm107",
+      "text": "Dans quel pays se trouve le Grand Canyon ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Le Mexique"
+        },
+        {
+          "text": "Le Canada"
+        },
+        {
+          "text": "Les États-Unis",
+          "correct": true
+        }
+      ],
+      "explication": "Le Grand Canyon, creusé par le fleuve Colorado en Arizona, mesure environ 446 km de long et jusqu'à 1 800 m de profondeur."
+    },
+    {
+      "id": "gm108",
+      "text": "Quelle mer sépare l'Italie de la Croatie ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La mer Ionienne"
+        },
+        {
+          "text": "L'Adriatique",
+          "correct": true
+        },
+        {
+          "text": "La mer Tyrrhénienne"
+        },
+        {
+          "text": "La mer Égée"
+        }
+      ],
+      "explication": "L'Adriatique est un bras de la Méditerranée entre la côte est de l'Italie et les rives des Balkans, dont la Croatie."
+    },
+    {
+      "id": "gm109",
+      "text": "Quelle est la capitale de la Chine ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Shanghai"
+        },
+        {
+          "text": "Canton"
+        },
+        {
+          "text": "Pékin",
+          "correct": true
+        },
+        {
+          "text": "Hong Kong"
+        },
+        {
+          "text": "Wuhan"
+        },
+        {
+          "text": "Nankin"
+        }
+      ],
+      "explication": "Pékin (Beijing) est la capitale politique de la Chine. Shanghai est plus peuplée et reste le grand centre économique."
+    },
+    {
+      "id": "gm110",
+      "text": "Quel pays d'Amérique du Sud porte le nom d'une ligne imaginaire ?",
+      "seconds": 17,
+      "choices": [
+        {
+          "text": "La Colombie"
+        },
+        {
+          "text": "La Bolivie"
+        },
+        {
+          "text": "Le Pérou"
+        },
+        {
+          "text": "L'Équateur",
+          "correct": true
+        }
+      ],
+      "explication": "L'Équateur doit son nom à la ligne de l'équateur, qui passe juste au nord de sa capitale, Quito."
+    },
+    {
+      "id": "gm111",
+      "text": "Quel pays est entièrement entouré par l'Afrique du Sud ?",
+      "seconds": 17,
+      "choices": [
+        {
+          "text": "La Namibie"
+        },
+        {
+          "text": "Le Lesotho",
+          "correct": true
+        },
+        {
+          "text": "L'Eswatini"
+        },
+        {
+          "text": "Le Botswana"
+        }
+      ],
+      "explication": "Le Lesotho est une enclave : toutes ses frontières terrestres sont celles de l'Afrique du Sud. L'Eswatini, lui, touche aussi le Mozambique."
+    },
+    {
+      "id": "gm112",
+      "text": "Quelle est la capitale de l'Irlande ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Galway"
+        },
+        {
+          "text": "Cork"
+        },
+        {
+          "text": "Belfast"
+        },
+        {
+          "text": "Dublin",
+          "correct": true
+        }
+      ],
+      "explication": "Dublin, à l'embouchure de la Liffey, est la capitale de la République d'Irlande. Belfast est celle de l'Irlande du Nord, au Royaume-Uni."
+    },
+    {
+      "id": "gm113",
+      "text": "Dans quel pays se trouve le Kilimandjaro ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "L'Éthiopie"
+        },
+        {
+          "text": "L'Ouganda"
+        },
+        {
+          "text": "La Tanzanie",
+          "correct": true
+        },
+        {
+          "text": "Le Kenya"
+        }
+      ],
+      "explication": "Le Kilimandjaro, volcan de 5 895 m, se dresse dans le nord-est de la Tanzanie, près de la frontière avec le Kenya."
+    },
+    {
+      "id": "gm114",
+      "text": "Quel est le plus vaste des cinq Grands Lacs d'Amérique du Nord ?",
+      "seconds": 17,
+      "choices": [
+        {
+          "text": "Le lac Érié"
+        },
+        {
+          "text": "Le lac Michigan"
+        },
+        {
+          "text": "Le lac Supérieur",
+          "correct": true
+        },
+        {
+          "text": "Le lac Ontario"
+        }
+      ],
+      "explication": "Le lac Supérieur couvre environ 82 000 km², bien plus que le Michigan (58 000 km²), l'Érié (25 700 km²) ou l'Ontario (19 000 km²)."
+    },
+    {
+      "id": "gm115",
+      "text": "Quelle ville est surnommée la « Ville éternelle » ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Athènes"
+        },
+        {
+          "text": "Paris"
+        },
+        {
+          "text": "Jérusalem"
+        },
+        {
+          "text": "Rome",
+          "correct": true
+        }
+      ],
+      "explication": "Rome est appelée la Ville éternelle depuis l'Antiquité : elle fut la capitale d'un empire qui a dominé la Méditerranée pendant des siècles."
+    },
+    {
+      "id": "gm116",
+      "text": "Dans quel pays se trouve la ville de Tombouctou ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Mali",
+          "correct": true
+        },
+        {
+          "text": "Le Niger"
+        },
+        {
+          "text": "La Mauritanie"
+        },
+        {
+          "text": "Le Tchad"
+        }
+      ],
+      "explication": "Tombouctou, au bord du Sahara dans le nord du Mali, fut au XVe siècle un grand carrefour caravanier et un centre de savoir islamique."
+    },
+    {
+      "id": "gm117",
+      "text": "Quel détroit sépare l'Alaska de la Russie ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le détroit de Béring",
+          "correct": true
+        },
+        {
+          "text": "Le passage de Drake"
+        },
+        {
+          "text": "Le détroit de Magellan"
+        },
+        {
+          "text": "Le détroit de Malacca"
+        }
+      ],
+      "explication": "Le détroit de Béring, large d'environ 85 km à son point le plus étroit, relie l'océan Pacifique à l'océan Arctique."
+    },
+    {
+      "id": "gm118",
+      "text": "Quel est le plus haut sommet des Alpes ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le mont Rose"
+        },
+        {
+          "text": "Le mont Blanc",
+          "correct": true
+        },
+        {
+          "text": "Le Cervin"
+        },
+        {
+          "text": "L'Eiger"
+        }
+      ],
+      "explication": "Le mont Blanc culmine à environ 4 806 m, à la frontière franco-italienne, au-dessus du Cervin (4 478 m)."
+    },
+    {
+      "id": "gm119",
+      "text": "Dans quel pays se trouve la ville de Dubaï ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Oman"
+        },
+        {
+          "text": "Les Émirats arabes unis",
+          "correct": true
+        },
+        {
+          "text": "Le Qatar"
+        },
+        {
+          "text": "L'Arabie saoudite"
+        }
+      ],
+      "explication": "Dubaï est l'un des sept émirats des Émirats arabes unis. La capitale fédérale du pays est Abou Dabi."
+    },
+    {
+      "id": "gm120",
+      "text": "Quel est le plus grand désert du monde, toutes catégories confondues ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le Gobi"
+        },
+        {
+          "text": "Le Sahara"
+        },
+        {
+          "text": "Le désert d'Arabie"
+        },
+        {
+          "text": "L'Antarctique",
+          "correct": true
+        }
+      ],
+      "explication": "Un désert se définit par ses faibles précipitations : l'Antarctique (environ 14 millions de km²) dépasse largement le Sahara (9 millions)."
+    },
+    {
+      "id": "gm121",
+      "text": "Quelle étendue d'eau est la plus grande mer fermée du monde ?",
+      "seconds": 17,
+      "choices": [
+        {
+          "text": "La mer Caspienne",
+          "correct": true
+        },
+        {
+          "text": "La mer Noire"
+        },
+        {
+          "text": "La mer d'Aral"
+        },
+        {
+          "text": "La mer Morte"
+        }
+      ],
+      "explication": "La mer Caspienne, longue d'environ 1 200 km, n'a aucun débouché vers l'océan. Cinq pays la bordent. La mer Noire, elle, communique avec la Méditerranée."
+    },
+    {
+      "id": "gm122",
+      "text": "Quelle est la capitale de l'Ukraine ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Kharkiv"
+        },
+        {
+          "text": "Kiev",
+          "correct": true
+        },
+        {
+          "text": "Lviv"
+        },
+        {
+          "text": "Odessa"
+        }
+      ],
+      "explication": "Kiev, sur le Dniepr, est la capitale et la plus grande ville d'Ukraine. Odessa est un grand port de la mer Noire."
+    },
+    {
+      "id": "gm123",
+      "text": "Quel océan porte le nom d'un pays ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "L'océan Arctique"
+        },
+        {
+          "text": "L'océan Atlantique"
+        },
+        {
+          "text": "L'océan Indien",
+          "correct": true
+        }
+      ],
+      "explication": "L'océan Indien doit son nom à l'Inde, dont les côtes le bordent au nord."
+    },
+    {
+      "id": "gm124",
+      "text": "Dans quel pays se trouve le temple d'Angkor Vat ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Laos"
+        },
+        {
+          "text": "Le Cambodge",
+          "correct": true
+        },
+        {
+          "text": "Le Vietnam"
+        },
+        {
+          "text": "La Thaïlande"
+        }
+      ],
+      "explication": "Angkor Vat, bâti au XIIe siècle par les Khmers, est le plus grand monument religieux du monde et figure sur le drapeau cambodgien."
+    },
+    {
+      "id": "gm125",
+      "text": "Quelle est la plus grande île de la Méditerranée ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Chypre"
+        },
+        {
+          "text": "La Sicile",
+          "correct": true
+        },
+        {
+          "text": "La Sardaigne"
+        },
+        {
+          "text": "La Crète"
+        }
+      ],
+      "explication": "La Sicile couvre environ 25 700 km², juste devant la Sardaigne (24 100 km²), la deuxième."
+    },
+    {
+      "id": "gm126",
+      "text": "Quelle grande ville s'étend sur les deux rives du Bosphore ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Izmir"
+        },
+        {
+          "text": "Ankara"
+        },
+        {
+          "text": "Athènes"
+        },
+        {
+          "text": "Istanbul",
+          "correct": true
+        }
+      ],
+      "explication": "Istanbul est à cheval sur l'Europe et l'Asie, de part et d'autre du Bosphore, le détroit qui relie la mer Noire à la mer de Marmara."
+    },
+    {
+      "id": "gm127",
+      "text": "Quel pays a pour capitale Addis-Abeba ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "L'Éthiopie",
+          "correct": true
+        },
+        {
+          "text": "L'Érythrée"
+        },
+        {
+          "text": "Le Soudan"
+        },
+        {
+          "text": "La Somalie"
+        }
+      ],
+      "explication": "Addis-Abeba, à environ 2 355 m d'altitude, est la capitale éthiopienne et le siège de l'Union africaine."
+    },
+    {
+      "id": "gm128",
+      "text": "Quel est le plus haut sommet d'Amérique du Nord ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Denali",
+          "correct": true
+        },
+        {
+          "text": "Le mont Logan"
+        },
+        {
+          "text": "Le mont Whitney"
+        }
+      ],
+      "explication": "Le Denali, anciennement mont McKinley, culmine à 6 190 m en Alaska. Le mont Logan (5 959 m), au Canada, est le deuxième."
+    },
+    {
+      "id": "gm129",
+      "text": "L'Islande est située sur la dorsale médio-atlantique.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "L'Islande est à cheval sur la dorsale médio-atlantique, où les plaques s'écartent : d'où ses nombreux volcans et geysers."
+    },
+    {
+      "id": "gm130",
+      "text": "La Suisse fait partie de l'Union européenne.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "La Suisse n'est pas membre de l'UE. Elle est liée à elle par des accords bilatéraux et fait partie de l'espace Schengen."
+    },
+    {
+      "id": "gm131",
+      "text": "Le Groenland fait partie du Royaume du Danemark.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le Groenland est un territoire autonome du Royaume du Danemark, avec son propre gouvernement depuis 1979."
+    },
+    {
+      "id": "gm132",
+      "text": "L'Amazone prend sa source dans les Andes.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Ses eaux naissent dans les Andes du sud du Pérou, puis le fleuve traverse le Brésil jusqu'à l'Atlantique."
+    },
+    {
+      "id": "gm133",
+      "text": "Le Maroc a des côtes sur l'Atlantique et sur la Méditerranée.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le Maroc est l'un des rares pays à toucher à la fois l'océan Atlantique, à l'ouest, et la Méditerranée, au nord."
+    },
+    {
+      "id": "gm134",
+      "text": "Le Brésil touche tous les pays d'Amérique du Sud sauf le Chili et l'Équateur.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le Brésil partage une frontière avec dix pays voisins : tous ceux du continent, sauf le Chili et l'Équateur."
+    },
+    {
+      "id": "gm135",
+      "text": "Quelle est la capitale de l'Iran ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Ispahan"
+        },
+        {
+          "text": "Chiraz"
+        },
+        {
+          "text": "Téhéran",
+          "correct": true
+        },
+        {
+          "text": "Tabriz"
+        }
+      ],
+      "explication": "Téhéran, au pied des monts Elbourz, est la capitale iranienne depuis la fin du XVIIIe siècle. Ispahan fut une capitale plus ancienne."
+    },
+    {
+      "id": "gm136",
+      "text": "Quelle est la capitale de l'Arabie saoudite ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Taëf"
+        },
+        {
+          "text": "Djeddah"
+        },
+        {
+          "text": "Dammam"
+        },
+        {
+          "text": "Riyad",
+          "correct": true
+        },
+        {
+          "text": "Médine"
+        },
+        {
+          "text": "La Mecque"
+        }
+      ],
+      "explication": "Riyad, au cœur du désert du Najd, est la capitale. Djeddah est le grand port de la mer Rouge, La Mecque et Médine les villes saintes."
+    },
+    {
+      "id": "gm137",
+      "text": "Quel pays est formé de plus de 7 000 îles dont Luçon ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Les Philippines",
+          "correct": true
+        },
+        {
+          "text": "Le Japon"
+        },
+        {
+          "text": "L'Indonésie"
+        },
+        {
+          "text": "La Malaisie"
+        }
+      ],
+      "explication": "L'archipel des Philippines compte plus de 7 600 îles. Luçon, où se trouve la capitale Manille, est la plus grande."
+    },
+    {
+      "id": "gm138",
+      "text": "Quel fleuve traverse Rome ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Le Tibre",
+          "correct": true
+        },
+        {
+          "text": "L'Arno"
+        },
+        {
+          "text": "Le Pô"
+        }
+      ],
+      "explication": "Le Tibre traverse Rome. L'Arno arrose Florence et Pise, tandis que le Pô est le plus long fleuve d'Italie."
+    },
+    {
+      "id": "gm139",
+      "text": "Quel archipel espagnol est situé dans l'Atlantique, au large du Maroc ?",
+      "seconds": 17,
+      "choices": [
+        {
+          "text": "Madère"
+        },
+        {
+          "text": "Les Açores"
+        },
+        {
+          "text": "Les Baléares"
+        },
+        {
+          "text": "Les Canaries",
+          "correct": true
+        }
+      ],
+      "explication": "Les îles Canaries forment une communauté autonome espagnole. Les Açores et Madère sont portugaises, les Baléares sont en Méditerranée."
+    },
+    {
+      "id": "gm140",
+      "text": "Quel est le plus petit continent par sa superficie ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "L'Amérique du Sud"
+        },
+        {
+          "text": "L'Océanie",
+          "correct": true
+        },
+        {
+          "text": "L'Antarctique"
+        },
+        {
+          "text": "L'Europe"
+        }
+      ],
+      "explication": "L'Océanie couvre environ 8,5 millions de km², contre environ 10 millions pour l'Europe, qui vient juste après."
+    },
+    {
+      "id": "gm141",
+      "text": "Quelle est la plus grande ville des États-Unis par sa population ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Los Angeles"
+        },
+        {
+          "text": "Chicago"
+        },
+        {
+          "text": "New York",
+          "correct": true
+        },
+        {
+          "text": "Houston"
+        }
+      ],
+      "explication": "New York compte environ 8,3 millions d'habitants, plus du double de Los Angeles. Washington, la capitale, est bien plus petite."
+    },
+    {
+      "id": "gm142",
+      "text": "Quel est le pays le plus peuplé d'Afrique ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "L'Éthiopie"
+        },
+        {
+          "text": "La R. D. du Congo"
+        },
+        {
+          "text": "Le Nigeria",
+          "correct": true
+        },
+        {
+          "text": "L'Égypte"
+        }
+      ],
+      "explication": "Le Nigeria compte plus de 220 millions d'habitants, bien devant l'Éthiopie, deuxième avec environ 130 millions."
+    },
+    {
+      "id": "gm143",
+      "text": "Quelle est la capitale du Danemark ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Copenhague",
+          "correct": true
+        },
+        {
+          "text": "Odense"
+        },
+        {
+          "text": "Aarhus"
+        },
+        {
+          "text": "Malmö"
+        }
+      ],
+      "explication": "Copenhague, sur les îles de Seeland et d'Amager, est la capitale. Malmö est suédoise, de l'autre côté du pont de l'Øresund."
+    },
+    {
+      "id": "gm144",
+      "text": "Quel continent compte le plus de pays ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "L'Europe"
+        },
+        {
+          "text": "L'Asie"
+        },
+        {
+          "text": "L'Amérique du Sud"
+        },
+        {
+          "text": "L'Afrique",
+          "correct": true
+        }
+      ],
+      "explication": "L'Afrique compte 54 pays reconnus par l'ONU, contre moins de 50 en Asie et en Europe."
+    },
+    {
+      "id": "gm145",
+      "text": "Lesquels de ces pays sont des États insulaires ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La Serbie"
+        },
+        {
+          "text": "L'Islande",
+          "correct": true
+        },
+        {
+          "text": "Malte",
+          "correct": true
+        },
+        {
+          "text": "Le Japon",
+          "correct": true
+        },
+        {
+          "text": "La Hongrie"
+        },
+        {
+          "text": "La Suisse"
+        }
+      ],
+      "explication": "Malte, l'Islande et le Japon sont entièrement insulaires. La Suisse, la Hongrie et la Serbie sont enclavées, sans aucune côte."
+    },
+    {
+      "id": "gm146",
+      "text": "Quels pays sont frontaliers de la Suisse ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La France",
+          "correct": true
+        },
+        {
+          "text": "Les Pays-Bas"
+        },
+        {
+          "text": "L'Italie",
+          "correct": true
+        },
+        {
+          "text": "La Belgique"
+        },
+        {
+          "text": "L'Autriche",
+          "correct": true
+        },
+        {
+          "text": "L'Espagne"
+        }
+      ],
+      "explication": "La Suisse touche la France, l'Italie, l'Autriche, l'Allemagne et le Liechtenstein. Elle n'a aucune frontière avec la Belgique, l'Espagne ou les Pays-Bas."
+    },
+    {
+      "id": "gm147",
+      "text": "Lesquelles de ces villes sont des capitales africaines ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Casablanca"
+        },
+        {
+          "text": "Tunis",
+          "correct": true
+        },
+        {
+          "text": "Lagos"
+        },
+        {
+          "text": "Dakar",
+          "correct": true
+        },
+        {
+          "text": "Johannesburg"
+        },
+        {
+          "text": "Accra",
+          "correct": true
+        }
+      ],
+      "explication": "Dakar, Accra et Tunis sont les capitales du Sénégal, du Ghana et de la Tunisie. Lagos, Casablanca et Johannesburg sont de grandes villes sans être capitales."
+    },
+    {
+      "id": "gm148",
+      "text": "Lesquels de ces pays ont une côte sur la Méditerranée ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La Turquie",
+          "correct": true
+        },
+        {
+          "text": "Le Portugal"
+        },
+        {
+          "text": "L'Allemagne"
+        },
+        {
+          "text": "La France",
+          "correct": true
+        },
+        {
+          "text": "L'Autriche"
+        },
+        {
+          "text": "L'Égypte",
+          "correct": true
+        }
+      ],
+      "explication": "France, Égypte et Turquie bordent la Méditerranée. Le Portugal est atlantique, l'Allemagne donne sur la mer du Nord et la Baltique, l'Autriche est enclavée."
+    },
+    {
+      "id": "gm149",
+      "text": "Par lesquels de ces pays passent les Alpes ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La Pologne"
+        },
+        {
+          "text": "L'Autriche",
+          "correct": true
+        },
+        {
+          "text": "L'Espagne"
+        },
+        {
+          "text": "La Suisse",
+          "correct": true
+        },
+        {
+          "text": "Le Portugal"
+        },
+        {
+          "text": "La Slovénie",
+          "correct": true
+        }
+      ],
+      "explication": "Les Alpes s'étendent sur huit pays, dont la Suisse, l'Autriche et la Slovénie. L'Espagne, la Pologne et le Portugal n'en ont pas."
+    },
+    {
+      "id": "gm150",
+      "text": "Lesquels de ces volcans se trouvent en Italie ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le Vésuve",
+          "correct": true
+        },
+        {
+          "text": "Le Fuji"
+        },
+        {
+          "text": "L'Etna",
+          "correct": true
+        },
+        {
+          "text": "Le Teide"
+        },
+        {
+          "text": "Le Stromboli",
+          "correct": true
+        },
+        {
+          "text": "Le Krakatoa"
+        }
+      ],
+      "explication": "L'Etna, le Vésuve et le Stromboli sont italiens. Le Fuji est japonais, le Krakatoa indonésien et le Teide se dresse aux Canaries."
+    },
+    {
+      "id": "gm151",
+      "text": "Quels pays le Rhin traverse-t-il ou longe-t-il ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "L'Allemagne",
+          "correct": true
+        },
+        {
+          "text": "Les Pays-Bas",
+          "correct": true
+        },
+        {
+          "text": "L'Espagne"
+        },
+        {
+          "text": "L'Italie"
+        }
+      ],
+      "explication": "Né dans les Alpes suisses, le Rhin traverse ou longe notamment l'Allemagne, puis les Pays-Bas, avant de rejoindre la mer du Nord."
+    },
+    {
+      "id": "gm152",
+      "text": "Lesquelles de ces îles appartiennent à la Grèce ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Corfou",
+          "correct": true
+        },
+        {
+          "text": "Rhodes",
+          "correct": true
+        },
+        {
+          "text": "La Crète",
+          "correct": true
+        },
+        {
+          "text": "Majorque"
+        },
+        {
+          "text": "Chypre"
+        },
+        {
+          "text": "La Corse"
+        }
+      ],
+      "explication": "La Crète, Rhodes et Corfou sont grecques. La Corse est française, Majorque espagnole et Chypre est un État indépendant."
+    },
+    {
+      "id": "gm153",
+      "text": "Lesquels de ces pays sont d'Asie centrale ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "L'Ouzbékistan",
+          "correct": true
+        },
+        {
+          "text": "Le Kirghizistan",
+          "correct": true
+        },
+        {
+          "text": "La Géorgie"
+        },
+        {
+          "text": "Le Kazakhstan",
+          "correct": true
+        },
+        {
+          "text": "Le Vietnam"
+        },
+        {
+          "text": "L'Arménie"
+        }
+      ],
+      "explication": "Kazakhstan, Ouzbékistan et Kirghizistan sont d'Asie centrale. Le Vietnam est d'Asie du Sud-Est ; la Géorgie et l'Arménie sont dans le Caucase."
+    },
+    {
+      "id": "gm154",
+      "text": "Lesquels de ces pays bordent l'océan Indien ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le Brésil"
+        },
+        {
+          "text": "L'Inde",
+          "correct": true
+        },
+        {
+          "text": "Le Mexique"
+        },
+        {
+          "text": "Le Kenya",
+          "correct": true
+        }
+      ],
+      "explication": "L'Inde et le Kenya ont des côtes sur l'océan Indien. Le Brésil borde l'Atlantique ; le Mexique le Pacifique et le golfe du Mexique."
+    },
+    {
+      "id": "gm155",
+      "text": "Quels pays se partagent le lac Titicaca ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le Chili"
+        },
+        {
+          "text": "L'Équateur"
+        },
+        {
+          "text": "La Bolivie",
+          "correct": true
+        },
+        {
+          "text": "Le Pérou",
+          "correct": true
+        }
+      ],
+      "explication": "Perché à environ 3 800 m d'altitude, le Titicaca est à cheval sur la frontière entre le Pérou et la Bolivie."
+    },
+    {
+      "id": "gm156",
+      "text": "Lesquels de ces pays sont scandinaves ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La Pologne"
+        },
+        {
+          "text": "L'Allemagne"
+        },
+        {
+          "text": "Le Danemark",
+          "correct": true
+        },
+        {
+          "text": "La Suède",
+          "correct": true
+        },
+        {
+          "text": "L'Autriche"
+        },
+        {
+          "text": "La Norvège",
+          "correct": true
+        }
+      ],
+      "explication": "La Norvège, la Suède et le Danemark forment la Scandinavie. La Pologne, l'Allemagne et l'Autriche relèvent de l'Europe centrale."
+    },
+    {
+      "id": "gm157",
+      "text": "Lesquelles de ces villes sont situées sur le Rhône ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Avignon",
+          "correct": true
+        },
+        {
+          "text": "Bordeaux"
+        },
+        {
+          "text": "Toulouse"
+        },
+        {
+          "text": "Lyon",
+          "correct": true
+        },
+        {
+          "text": "Grenoble"
+        },
+        {
+          "text": "Genève",
+          "correct": true
+        }
+      ],
+      "explication": "Le Rhône traverse Genève, Lyon et Avignon. Toulouse et Bordeaux sont sur la Garonne ; Grenoble est sur l'Isère."
+    },
+    {
+      "id": "gm158",
+      "text": "Lesquels de ces sommets dépassent 8 000 m ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le mont Blanc"
+        },
+        {
+          "text": "L'Annapurna",
+          "correct": true
+        },
+        {
+          "text": "Le K2",
+          "correct": true
+        },
+        {
+          "text": "L'Aconcagua"
+        }
+      ],
+      "explication": "Le K2 (8 611 m) et l'Annapurna (8 091 m) sont deux des quatorze « huit-mille ». Le mont Blanc fait 4 806 m et l'Aconcagua 6 961 m."
+    },
+    {
+      "id": "gm159",
+      "text": "Lesquels de ces pays s'étendent sur deux continents ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La Turquie",
+          "correct": true
+        },
+        {
+          "text": "L'Égypte",
+          "correct": true
+        },
+        {
+          "text": "La Thaïlande"
+        },
+        {
+          "text": "La Pologne"
+        }
+      ],
+      "explication": "La Turquie est en Europe et en Asie, l'Égypte en Afrique et en Asie, via la péninsule du Sinaï. Pologne et Thaïlande n'occupent qu'un continent."
+    },
+    {
+      "id": "gm160",
+      "text": "Lesquels de ces pays ont une côte sur le Pacifique ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le Venezuela"
+        },
+        {
+          "text": "Le Pérou",
+          "correct": true
+        },
+        {
+          "text": "Le Japon",
+          "correct": true
+        },
+        {
+          "text": "Le Brésil"
+        },
+        {
+          "text": "Le Chili",
+          "correct": true
+        },
+        {
+          "text": "L'Argentine"
+        }
+      ],
+      "explication": "Le Chili, le Japon et le Pérou bordent le Pacifique. L'Argentine, le Brésil et le Venezuela sont tournés vers l'Atlantique ou la mer des Caraïbes."
     }
   ]
 }

@@ -10,96 +10,181 @@
       "text": "Quelle étape se trouve entre la chenille et le papillon adulte ?",
       "seconds": 20,
       "choices": [
-        {"text": "La graine"},
-        {"text": "Le têtard"},
-        {"text": "Le poussin"},
-        {"text": "La chrysalide", "correct": true}
-      ]
+        {
+          "text": "La graine"
+        },
+        {
+          "text": "Le têtard"
+        },
+        {
+          "text": "Le poussin"
+        },
+        {
+          "text": "La chrysalide",
+          "correct": true
+        }
+      ],
+      "explication": "La chenille s'enferme dans une chrysalide, où son corps se transforme complètement (métamorphose) avant l'émergence du papillon adulte."
     },
     {
       "id": "an02",
       "text": "Que mange principalement le panda géant ?",
       "seconds": 15,
       "choices": [
-        {"text": "Du bambou", "correct": true},
-        {"text": "Des fruits"},
-        {"text": "De la viande"},
-        {"text": "Du poisson"}
-      ]
+        {
+          "text": "Du bambou",
+          "correct": true
+        },
+        {
+          "text": "Des fruits"
+        },
+        {
+          "text": "De la viande"
+        },
+        {
+          "text": "Du poisson"
+        }
+      ],
+      "explication": "Le bambou représente plus de 95 % du régime du panda géant, qui peut en avaler 12 à 15 kg par jour malgré son appareil digestif de carnivore."
     },
     {
       "id": "an03",
       "text": "Lesquels vivent dans les forêts de France ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le lion"},
-        {"text": "Le sanglier", "correct": true},
-        {"text": "Le panda"},
-        {"text": "Le renard", "correct": true}
-      ]
+        {
+          "text": "Le lion"
+        },
+        {
+          "text": "Le sanglier",
+          "correct": true
+        },
+        {
+          "text": "Le panda"
+        },
+        {
+          "text": "Le renard",
+          "correct": true
+        }
+      ],
+      "explication": "Le sanglier et le renard sont deux hôtes courants de nos forêts. Le lion vit en Afrique et le panda géant dans les montagnes de Chine."
     },
     {
       "id": "an04",
       "text": "La baleine bleue est un poisson.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "La baleine bleue est un mammifère : elle respire de l'air avec des poumons, est à sang chaud et allaite son baleineau."
     },
     {
       "id": "an05",
       "text": "Avec quel lait fabrique-t-on le roquefort ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le lait de bufflonne"},
-        {"text": "Le lait de brebis", "correct": true},
-        {"text": "Le lait de chèvre"},
-        {"text": "Le lait de vache"}
-      ]
+        {
+          "text": "Le lait de bufflonne"
+        },
+        {
+          "text": "Le lait de brebis",
+          "correct": true
+        },
+        {
+          "text": "Le lait de chèvre"
+        },
+        {
+          "text": "Le lait de vache"
+        }
+      ],
+      "explication": "Le roquefort est un fromage à pâte persillée fabriqué exclusivement avec du lait de brebis cru, affiné dans les caves de Roquefort-sur-Soulzon."
     },
     {
       "id": "an06",
       "text": "Quel verbe désigne le cri de la grenouille ?",
       "seconds": 12,
       "choices": [
-        {"text": "Coasser", "correct": true},
-        {"text": "Hennir"},
-        {"text": "Glousser"}
-      ]
+        {
+          "text": "Coasser",
+          "correct": true
+        },
+        {
+          "text": "Hennir"
+        },
+        {
+          "text": "Glousser"
+        }
+      ],
+      "explication": "Le verbe « coasser » désigne le cri de la grenouille. Le cheval hennit et la poule glousse."
     },
     {
       "id": "an07",
       "text": "Quel mammifère pond des œufs ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le kangourou"},
-        {"text": "Le dauphin"},
-        {"text": "L'ornithorynque", "correct": true},
-        {"text": "Le hérisson"}
-      ]
+        {
+          "text": "Le kangourou"
+        },
+        {
+          "text": "Le dauphin"
+        },
+        {
+          "text": "L'ornithorynque",
+          "correct": true
+        },
+        {
+          "text": "Le hérisson"
+        }
+      ],
+      "explication": "L'ornithorynque est un monotrème : bien que mammifère et allaitant ses petits, il pond des œufs, comme l'échidné."
     },
     {
       "id": "an08",
       "text": "Lequel de ces animaux est un marsupial ?",
       "seconds": 20,
       "choices": [
-        {"image": "/avatars/lapin.png"},
-        {"image": "/avatars/chat.png"},
-        {"image": "/avatars/chien.png"},
-        {"image": "/avatars/koala.png", "correct": true}
-      ]
+        {
+          "image": "/avatars/lapin.png"
+        },
+        {
+          "image": "/avatars/chat.png"
+        },
+        {
+          "image": "/avatars/chien.png"
+        },
+        {
+          "image": "/avatars/koala.png",
+          "correct": true
+        }
+      ],
+      "explication": "Le koala est un marsupial : son petit naît minuscule et achève son développement dans la poche ventrale de sa mère."
     },
     {
       "id": "an09",
       "text": "Quel poisson remonte les rivières pour se reproduire ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le thon"},
-        {"text": "Le saumon", "correct": true},
-        {"text": "Le requin"},
-        {"text": "La sardine"}
-      ]
+        {
+          "text": "Le thon"
+        },
+        {
+          "text": "Le saumon",
+          "correct": true
+        },
+        {
+          "text": "Le requin"
+        },
+        {
+          "text": "La sardine"
+        }
+      ],
+      "explication": "Le saumon naît en rivière, grandit en mer, puis remonte le cours d'eau où il est né pour s'y reproduire : c'est un poisson migrateur."
     },
     {
       "id": "an10",
@@ -107,1018 +192,3300 @@
       "image": "/quiz/animaux-monde/an10.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "8", "correct": true},
-        {"text": "10"},
-        {"text": "4"},
-        {"text": "6"}
-      ]
+        {
+          "text": "8",
+          "correct": true
+        },
+        {
+          "text": "10"
+        },
+        {
+          "text": "4"
+        },
+        {
+          "text": "6"
+        }
+      ],
+      "explication": "L'animal photographié est une araignée. Les araignées sont des arachnides et ont huit pattes, contre six pour les insectes."
     },
     {
       "id": "an11",
       "text": "Quel animal de nos forêts perd ses bois chaque année ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le blaireau"},
-        {"text": "Le sanglier"},
-        {"text": "Le cerf", "correct": true},
-        {"text": "Le renard"}
-      ]
+        {
+          "text": "Le blaireau"
+        },
+        {
+          "text": "Le sanglier"
+        },
+        {
+          "text": "Le cerf",
+          "correct": true
+        },
+        {
+          "text": "Le renard"
+        }
+      ],
+      "explication": "Le cerf perd ses bois chaque année à la fin de l'hiver, puis en refait de nouveaux. Les cornes des bovins, elles, ne tombent jamais."
     },
     {
       "id": "an12",
       "text": "Lesquels pondent des œufs ?",
       "seconds": 25,
       "choices": [
-        {"text": "La tortue", "correct": true},
-        {"text": "La poule", "correct": true},
-        {"text": "Le chien"},
-        {"text": "La vache"},
-        {"text": "Le dauphin"},
-        {"text": "Le crocodile", "correct": true}
-      ]
+        {
+          "text": "La tortue",
+          "correct": true
+        },
+        {
+          "text": "La poule",
+          "correct": true
+        },
+        {
+          "text": "Le chien"
+        },
+        {
+          "text": "La vache"
+        },
+        {
+          "text": "Le dauphin"
+        },
+        {
+          "text": "Le crocodile",
+          "correct": true
+        }
+      ],
+      "explication": "La tortue, la poule et le crocodile sont ovipares. Le chien, la vache et le dauphin sont des mammifères qui donnent naissance à des petits vivants."
     },
     {
       "id": "an13",
       "text": "Lesquels sont des oiseaux ?",
       "seconds": 30,
       "choices": [
-        {"image": "/avatars/toucan.png", "correct": true},
-        {"image": "/avatars/hibou.png", "correct": true},
-        {"image": "/avatars/panda.png"},
-        {"image": "/avatars/pingouin.png", "correct": true},
-        {"image": "/avatars/lapin.png"},
-        {"image": "/avatars/crabe.png"}
-      ]
+        {
+          "image": "/avatars/toucan.png",
+          "correct": true
+        },
+        {
+          "image": "/avatars/hibou.png",
+          "correct": true
+        },
+        {
+          "image": "/avatars/panda.png"
+        },
+        {
+          "image": "/avatars/pingouin.png",
+          "correct": true
+        },
+        {
+          "image": "/avatars/lapin.png"
+        },
+        {
+          "image": "/avatars/crabe.png"
+        }
+      ],
+      "explication": "Le toucan, le hibou et le pingouin sont des oiseaux : ils ont des plumes, un bec et pondent des œufs. Le panda, le lapin et le crabe n'en sont pas."
     },
     {
       "id": "an14",
       "text": "Comment s'appelle le petit du cerf ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'éléphanteau"},
-        {"text": "Le faon", "correct": true},
-        {"text": "Le levraut"},
-        {"text": "Le marcassin"}
-      ]
+        {
+          "text": "L'éléphanteau"
+        },
+        {
+          "text": "Le faon",
+          "correct": true
+        },
+        {
+          "text": "Le levraut"
+        },
+        {
+          "text": "Le marcassin"
+        }
+      ],
+      "explication": "Le faon est le petit du cerf, de la biche ou du chevreuil. Le levraut est le petit du lièvre et le marcassin celui du sanglier."
     },
     {
       "id": "an16",
       "text": "Quel animal de nos régions hiberne en hiver ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le sanglier"},
-        {"text": "Le renard"},
-        {"text": "Le chevreuil"},
-        {"text": "Le hérisson", "correct": true}
-      ]
+        {
+          "text": "Le sanglier"
+        },
+        {
+          "text": "Le renard"
+        },
+        {
+          "text": "Le chevreuil"
+        },
+        {
+          "text": "Le hérisson",
+          "correct": true
+        }
+      ],
+      "explication": "Le hérisson passe l'hiver en hibernation, roulé en boule dans un abri, et vit sur ses réserves de graisse jusqu'au printemps."
     },
     {
       "id": "an17",
       "text": "Lesquels vivent toute leur vie dans l'eau ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le crocodile"},
-        {"text": "Le requin", "correct": true},
-        {"text": "La grenouille"},
-        {"text": "Le phoque"},
-        {"text": "Le thon", "correct": true},
-        {"text": "La méduse", "correct": true}
-      ]
+        {
+          "text": "Le crocodile"
+        },
+        {
+          "text": "Le requin",
+          "correct": true
+        },
+        {
+          "text": "La grenouille"
+        },
+        {
+          "text": "Le phoque"
+        },
+        {
+          "text": "Le thon",
+          "correct": true
+        },
+        {
+          "text": "La méduse",
+          "correct": true
+        }
+      ],
+      "explication": "Le requin, le thon et la méduse ne quittent jamais l'eau. Le crocodile, la grenouille et le phoque viennent sur terre ou sur la berge."
     },
     {
       "id": "an18",
       "text": "Combien de cœurs possède une pieuvre ?",
       "seconds": 15,
       "choices": [
-        {"text": "1"},
-        {"text": "8"},
-        {"text": "3", "correct": true},
-        {"text": "2"}
-      ]
+        {
+          "text": "1"
+        },
+        {
+          "text": "8"
+        },
+        {
+          "text": "3",
+          "correct": true
+        },
+        {
+          "text": "2"
+        }
+      ],
+      "explication": "La pieuvre a trois cœurs : deux envoient le sang vers les branchies et un troisième l'envoie au reste du corps."
     },
     {
       "id": "an19",
       "text": "Un têtard devient une grenouille.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le têtard est la larve aquatique de la grenouille : il perd sa queue et développe des pattes et des poumons lors de sa métamorphose."
     },
     {
       "id": "an21",
       "text": "Lequel de ces animaux est un reptile ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le crocodile", "correct": true},
-        {"text": "La chauve-souris"},
-        {"text": "La grenouille"},
-        {"text": "Le manchot"},
-        {"text": "Le requin"},
-        {"text": "Le dauphin"}
-      ]
+        {
+          "text": "Le crocodile",
+          "correct": true
+        },
+        {
+          "text": "La chauve-souris"
+        },
+        {
+          "text": "La grenouille"
+        },
+        {
+          "text": "Le manchot"
+        },
+        {
+          "text": "Le requin"
+        },
+        {
+          "text": "Le dauphin"
+        }
+      ],
+      "explication": "Le crocodile est un reptile : il a la peau couverte d'écailles et pond des œufs. La grenouille est un amphibien, le requin un poisson."
     },
     {
       "id": "an22",
       "text": "Lesquels sont des insectes ?",
       "seconds": 25,
       "choices": [
-        {"text": "La fourmi", "correct": true},
-        {"text": "L'escargot"},
-        {"text": "L'araignée"},
-        {"text": "Le scorpion"},
-        {"text": "La coccinelle", "correct": true},
-        {"text": "La libellule", "correct": true}
-      ]
+        {
+          "text": "La fourmi",
+          "correct": true
+        },
+        {
+          "text": "L'escargot"
+        },
+        {
+          "text": "L'araignée"
+        },
+        {
+          "text": "Le scorpion"
+        },
+        {
+          "text": "La coccinelle",
+          "correct": true
+        },
+        {
+          "text": "La libellule",
+          "correct": true
+        }
+      ],
+      "explication": "Les insectes ont six pattes et un corps en trois parties. La fourmi, la coccinelle et la libellule en sont ; l'araignée et le scorpion sont des arachnides."
     },
     {
       "id": "an23",
       "text": "Quel pays est célèbre pour ses kangourous ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'Australie", "correct": true},
-        {"text": "L'Inde"},
-        {"text": "Le Canada"},
-        {"text": "Le Brésil"}
-      ]
+        {
+          "text": "L'Australie",
+          "correct": true
+        },
+        {
+          "text": "L'Inde"
+        },
+        {
+          "text": "Le Canada"
+        },
+        {
+          "text": "Le Brésil"
+        }
+      ],
+      "explication": "Les kangourous vivent à l'état sauvage en Australie, où ils sont l'un des symboles du pays."
     },
     {
       "id": "an25",
       "text": "Comment appelle-t-on un animal qui ne mange que de la viande ?",
       "seconds": 15,
       "choices": [
-        {"text": "Un herbivore"},
-        {"text": "Un insectivore"},
-        {"text": "Un omnivore"},
-        {"text": "Un carnivore", "correct": true}
-      ]
+        {
+          "text": "Un herbivore"
+        },
+        {
+          "text": "Un insectivore"
+        },
+        {
+          "text": "Un omnivore"
+        },
+        {
+          "text": "Un carnivore",
+          "correct": true
+        }
+      ],
+      "explication": "Un carnivore se nourrit de chair. Un herbivore mange des végétaux, un omnivore les deux, et un insectivore principalement des insectes."
     },
     {
       "id": "an26",
       "text": "Comment s'appelle la maison du castor ?",
       "seconds": 15,
       "choices": [
-        {"text": "Un terrier"},
-        {"text": "Une tanière"},
-        {"text": "Une hutte", "correct": true},
-        {"text": "Un nid"}
-      ]
+        {
+          "text": "Un terrier"
+        },
+        {
+          "text": "Une tanière"
+        },
+        {
+          "text": "Une hutte",
+          "correct": true
+        },
+        {
+          "text": "Un nid"
+        }
+      ],
+      "explication": "Le castor construit une hutte de branches et de boue, avec une entrée sous l'eau, souvent protégée par un barrage qu'il édifie lui-même."
     },
     {
       "id": "an27",
       "text": "Lequel de ces animaux est un mollusque ?",
       "seconds": 20,
       "choices": [
-        {"image": "/avatars/grenouille.png"},
-        {"image": "/avatars/pieuvre.png", "correct": true},
-        {"image": "/avatars/crabe.png"},
-        {"image": "/avatars/ours.png"}
-      ]
+        {
+          "image": "/avatars/grenouille.png"
+        },
+        {
+          "image": "/avatars/pieuvre.png",
+          "correct": true
+        },
+        {
+          "image": "/avatars/crabe.png"
+        },
+        {
+          "image": "/avatars/ours.png"
+        }
+      ],
+      "explication": "La pieuvre est un mollusque céphalopode au corps mou, sans squelette. La grenouille, le crabe et l'ours n'en sont pas."
     },
     {
       "id": "an28",
       "text": "Les araignées sont des insectes.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Les araignées sont des arachnides : elles ont huit pattes et deux parties au corps, alors que les insectes ont six pattes et trois parties."
     },
     {
       "id": "an29",
       "text": "Lesquels n'ont pas de colonne vertébrale ?",
       "seconds": 30,
       "choices": [
-        {"image": "/avatars/pieuvre.png", "correct": true},
-        {"image": "/avatars/lion.png"},
-        {"image": "/avatars/grenouille.png"},
-        {"image": "/avatars/crabe.png", "correct": true}
-      ]
+        {
+          "image": "/avatars/pieuvre.png",
+          "correct": true
+        },
+        {
+          "image": "/avatars/lion.png"
+        },
+        {
+          "image": "/avatars/grenouille.png"
+        },
+        {
+          "image": "/avatars/crabe.png",
+          "correct": true
+        }
+      ],
+      "explication": "La pieuvre et le crabe sont des invertébrés. Le lion et la grenouille sont des vertébrés, avec une colonne vertébrale."
     },
     {
       "id": "an30",
       "text": "Lesquels hibernent en hiver ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le hérisson", "correct": true},
-        {"text": "La marmotte", "correct": true},
-        {"text": "Le lapin"},
-        {"text": "Le cheval"}
-      ]
+        {
+          "text": "Le hérisson",
+          "correct": true
+        },
+        {
+          "text": "La marmotte",
+          "correct": true
+        },
+        {
+          "text": "Le lapin"
+        },
+        {
+          "text": "Le cheval"
+        }
+      ],
+      "explication": "Le hérisson et la marmotte hibernent pour passer l'hiver. Le lapin et le cheval restent actifs toute l'année."
     },
     {
       "id": "an31",
       "text": "Quel animal peut laisser sa queue pour échapper à un prédateur ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le chat"},
-        {"text": "Le cheval"},
-        {"text": "Le chien"},
-        {"text": "Le lézard", "correct": true}
-      ]
+        {
+          "text": "Le chat"
+        },
+        {
+          "text": "Le cheval"
+        },
+        {
+          "text": "Le chien"
+        },
+        {
+          "text": "Le lézard",
+          "correct": true
+        }
+      ],
+      "explication": "Le lézard pratique l'autotomie : il détache sa queue, qui continue de s'agiter pour distraire le prédateur, puis en fait repousser une nouvelle."
     },
     {
       "id": "an32",
       "text": "Lequel de ces animaux est un insecte ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le scorpion"},
-        {"text": "Le cloporte"},
-        {"text": "Le mille-pattes"},
-        {"text": "L'araignée"},
-        {"text": "La coccinelle", "correct": true},
-        {"text": "L'escargot"}
-      ]
+        {
+          "text": "Le scorpion"
+        },
+        {
+          "text": "Le cloporte"
+        },
+        {
+          "text": "Le mille-pattes"
+        },
+        {
+          "text": "L'araignée"
+        },
+        {
+          "text": "La coccinelle",
+          "correct": true
+        },
+        {
+          "text": "L'escargot"
+        }
+      ],
+      "explication": "La coccinelle est un insecte (six pattes, trois parties du corps). Scorpion et araignée sont des arachnides, l'escargot un mollusque."
     },
     {
       "id": "an33",
       "text": "Quel oiseau est un rapace nocturne ?",
       "seconds": 15,
       "choices": [
-        {"text": "La chouette", "correct": true},
-        {"text": "Le faucon"},
-        {"text": "L'aigle"},
-        {"text": "Le vautour"}
-      ]
+        {
+          "text": "La chouette",
+          "correct": true
+        },
+        {
+          "text": "Le faucon"
+        },
+        {
+          "text": "L'aigle"
+        },
+        {
+          "text": "Le vautour"
+        }
+      ],
+      "explication": "La chouette est un rapace nocturne, à la vue et à l'ouïe très fines, qui chasse la nuit. Faucon, aigle et vautour chassent de jour."
     },
     {
       "id": "an35",
       "text": "Quel animal est un mammifère marin ?",
       "seconds": 15,
       "choices": [
-        {"text": "La raie"},
-        {"text": "Le thon"},
-        {"text": "Le requin"},
-        {"text": "Le phoque", "correct": true}
-      ]
+        {
+          "text": "La raie"
+        },
+        {
+          "text": "Le thon"
+        },
+        {
+          "text": "Le requin"
+        },
+        {
+          "text": "Le phoque",
+          "correct": true
+        }
+      ],
+      "explication": "Le phoque est un mammifère marin : il respire de l'air et allaite ses petits. La raie, le thon et le requin sont des poissons."
     },
     {
       "id": "an37",
       "text": "Lesquels sont des félins ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le lynx", "correct": true},
-        {"text": "La hyène"},
-        {"text": "Le lion", "correct": true},
-        {"text": "L'ours"},
-        {"text": "Le guépard", "correct": true},
-        {"text": "Le loup"}
-      ]
+        {
+          "text": "Le lynx",
+          "correct": true
+        },
+        {
+          "text": "La hyène"
+        },
+        {
+          "text": "Le lion",
+          "correct": true
+        },
+        {
+          "text": "L'ours"
+        },
+        {
+          "text": "Le guépard",
+          "correct": true
+        },
+        {
+          "text": "Le loup"
+        }
+      ],
+      "explication": "Le lynx, le lion et le guépard sont des félins. La hyène est plus proche des mangoustes, l'ours et le loup appartiennent à d'autres familles."
     },
     {
       "id": "an38",
       "text": "Quel petit mammifère vole la nuit grâce à l'écholocation ?",
       "seconds": 15,
       "choices": [
-        {"text": "La chauve-souris", "correct": true},
-        {"text": "Le moineau"},
-        {"text": "Le hibou"},
-        {"text": "Le papillon"}
-      ]
+        {
+          "text": "La chauve-souris",
+          "correct": true
+        },
+        {
+          "text": "Le moineau"
+        },
+        {
+          "text": "Le hibou"
+        },
+        {
+          "text": "Le papillon"
+        }
+      ],
+      "explication": "La chauve-souris émet des ultrasons et capte leur écho pour se repérer et chasser dans le noir : c'est l'écholocation."
     },
     {
       "id": "an39",
       "text": "Quel animal est un marsupial ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le kangourou", "correct": true},
-        {"text": "Le lièvre"},
-        {"text": "L'écureuil"},
-        {"text": "Le lapin"}
-      ]
+        {
+          "text": "Le kangourou",
+          "correct": true
+        },
+        {
+          "text": "Le lièvre"
+        },
+        {
+          "text": "L'écureuil"
+        },
+        {
+          "text": "Le lapin"
+        }
+      ],
+      "explication": "Le kangourou est un marsupial : la femelle porte son petit dans une poche ventrale. Le lièvre, l'écureuil et le lapin n'en sont pas."
     },
     {
       "id": "an40",
       "text": "Le koala est un marsupial.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le koala est un marsupial : son petit naît à peine formé et poursuit son développement dans la poche de sa mère."
     },
     {
       "id": "an41",
       "text": "Quel est le plus grand des félins ?",
       "seconds": 15,
       "choices": [
-        {"text": "La panthère"},
-        {"text": "Le lion"},
-        {"text": "Le tigre", "correct": true},
-        {"text": "Le jaguar"}
-      ]
+        {
+          "text": "La panthère"
+        },
+        {
+          "text": "Le lion"
+        },
+        {
+          "text": "Le tigre",
+          "correct": true
+        },
+        {
+          "text": "Le jaguar"
+        }
+      ],
+      "explication": "Le tigre est le plus grand des félins : un mâle de Sibérie peut dépasser 300 kg, devant le lion."
     },
     {
       "id": "an42",
       "text": "Lequel de ces oiseaux ne sait pas voler ?",
       "seconds": 17,
       "choices": [
-        {"image": "/avatars/toucan.png"},
-        {"image": "/avatars/hibou.png"},
-        {"image": "/avatars/pingouin.png", "correct": true}
-      ]
+        {
+          "image": "/avatars/toucan.png"
+        },
+        {
+          "image": "/avatars/hibou.png"
+        },
+        {
+          "image": "/avatars/pingouin.png",
+          "correct": true
+        }
+      ],
+      "explication": "Le manchot (souvent appelé pingouin) a des ailes transformées en nageoires : il ne vole pas mais nage très bien."
     },
     {
       "id": "an43",
       "text": "Lesquels sont herbivores ?",
       "seconds": 30,
       "choices": [
-        {"image": "/avatars/elephant.png", "correct": true},
-        {"image": "/avatars/lapin.png", "correct": true},
-        {"image": "/avatars/tigre.png"},
-        {"image": "/avatars/girafe.png", "correct": true},
-        {"image": "/avatars/lion.png"},
-        {"image": "/avatars/hibou.png"}
-      ]
+        {
+          "image": "/avatars/elephant.png",
+          "correct": true
+        },
+        {
+          "image": "/avatars/lapin.png",
+          "correct": true
+        },
+        {
+          "image": "/avatars/tigre.png"
+        },
+        {
+          "image": "/avatars/girafe.png",
+          "correct": true
+        },
+        {
+          "image": "/avatars/lion.png"
+        },
+        {
+          "image": "/avatars/hibou.png"
+        }
+      ],
+      "explication": "L'éléphant, le lapin et la girafe se nourrissent de végétaux. Le tigre et le lion sont des carnivores, le hibou mange de petits animaux."
     },
     {
       "id": "an44",
       "text": "Lesquels sont des reptiles ?",
       "seconds": 25,
       "choices": [
-        {"text": "La grenouille"},
-        {"text": "Le serpent", "correct": true},
-        {"text": "La tortue", "correct": true},
-        {"text": "La salamandre"},
-        {"text": "Le triton"},
-        {"text": "Le lézard", "correct": true}
-      ]
+        {
+          "text": "La grenouille"
+        },
+        {
+          "text": "Le serpent",
+          "correct": true
+        },
+        {
+          "text": "La tortue",
+          "correct": true
+        },
+        {
+          "text": "La salamandre"
+        },
+        {
+          "text": "Le triton"
+        },
+        {
+          "text": "Le lézard",
+          "correct": true
+        }
+      ],
+      "explication": "Le serpent, la tortue et le lézard sont des reptiles à peau écailleuse. Grenouille, salamandre et triton sont des amphibiens."
     },
     {
       "id": "an45",
       "text": "Quel animal marin a huit bras ?",
       "seconds": 15,
       "choices": [
-        {"text": "La seiche"},
-        {"text": "La pieuvre", "correct": true},
-        {"text": "Le calmar"},
-        {"text": "La méduse"}
-      ]
+        {
+          "text": "La seiche"
+        },
+        {
+          "text": "La pieuvre",
+          "correct": true
+        },
+        {
+          "text": "Le calmar"
+        },
+        {
+          "text": "La méduse"
+        }
+      ],
+      "explication": "La pieuvre a huit bras munis de ventouses. La seiche et le calmar en ont huit plus deux tentacules, soit dix appendices."
     },
     {
       "id": "an47",
       "text": "Quel est le plus grand oiseau du monde ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'autruche", "correct": true},
-        {"text": "Le cygne"},
-        {"text": "L'albatros"},
-        {"text": "L'aigle royal"}
-      ]
+        {
+          "text": "L'autruche",
+          "correct": true
+        },
+        {
+          "text": "Le cygne"
+        },
+        {
+          "text": "L'albatros"
+        },
+        {
+          "text": "L'aigle royal"
+        }
+      ],
+      "explication": "L'autruche peut dépasser 2,5 m et 100 kg. Elle ne vole pas mais court à plus de 60 km/h."
     },
     {
       "id": "an48",
       "text": "Quel est le plus grand animal de la planète ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'éléphant"},
-        {"text": "Le calmar géant"},
-        {"text": "La baleine bleue", "correct": true},
-        {"text": "Le requin-baleine"}
-      ]
+        {
+          "text": "L'éléphant"
+        },
+        {
+          "text": "Le calmar géant"
+        },
+        {
+          "text": "La baleine bleue",
+          "correct": true
+        },
+        {
+          "text": "Le requin-baleine"
+        }
+      ],
+      "explication": "La baleine bleue peut atteindre 30 m et 150 tonnes : c'est le plus grand animal ayant jamais vécu, bien devant l'éléphant."
     },
     {
       "id": "an49",
       "text": "Lesquels sont des mammifères ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le crocodile"},
-        {"text": "Le requin"},
-        {"text": "Le dauphin", "correct": true},
-        {"text": "La chauve-souris", "correct": true},
-        {"text": "Le manchot"},
-        {"text": "Le phoque", "correct": true}
-      ]
+        {
+          "text": "Le crocodile"
+        },
+        {
+          "text": "Le requin"
+        },
+        {
+          "text": "Le dauphin",
+          "correct": true
+        },
+        {
+          "text": "La chauve-souris",
+          "correct": true
+        },
+        {
+          "text": "Le manchot"
+        },
+        {
+          "text": "Le phoque",
+          "correct": true
+        }
+      ],
+      "explication": "Le dauphin, la chauve-souris et le phoque sont des mammifères : ils allaitent leurs petits. Crocodile, requin et manchot ne le sont pas."
     },
     {
       "id": "an50",
       "text": "Quel insecte produit de la lumière ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le moustique"},
-        {"text": "Le criquet"},
-        {"text": "La coccinelle"},
-        {"text": "La luciole", "correct": true}
-      ]
+        {
+          "text": "Le moustique"
+        },
+        {
+          "text": "Le criquet"
+        },
+        {
+          "text": "La coccinelle"
+        },
+        {
+          "text": "La luciole",
+          "correct": true
+        }
+      ],
+      "explication": "La luciole produit de la lumière par une réaction chimique (la bioluminescence) dans son abdomen, notamment pour attirer un partenaire."
     },
     {
       "id": "an51",
       "text": "Les chauves-souris sont des mammifères.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "La chauve-souris est le seul mammifère capable de vol véritable ; elle allaite ses petits et a le corps couvert de poils."
     },
     {
       "id": "an52",
       "text": "Quel animal laisse des traces à deux sabots ?",
       "seconds": 20,
       "choices": [
-        {"text": "Un oiseau"},
-        {"text": "Un cerf ou un sanglier", "correct": true},
-        {"text": "Un chat"},
-        {"text": "Un cheval"}
-      ]
+        {
+          "text": "Un oiseau"
+        },
+        {
+          "text": "Un cerf ou un sanglier",
+          "correct": true
+        },
+        {
+          "text": "Un chat"
+        },
+        {
+          "text": "Un cheval"
+        }
+      ],
+      "explication": "Le cerf et le sanglier sont des artiodactyles : leurs pieds ont deux doigts à sabots. Le cheval n'a qu'un seul sabot par pied."
     },
     {
       "id": "an53",
       "text": "Combien de pattes a un insecte ?",
       "seconds": 15,
       "choices": [
-        {"text": "4"},
-        {"text": "10"},
-        {"text": "6", "correct": true},
-        {"text": "8"}
-      ]
+        {
+          "text": "4"
+        },
+        {
+          "text": "10"
+        },
+        {
+          "text": "6",
+          "correct": true
+        },
+        {
+          "text": "8"
+        }
+      ],
+      "explication": "Tous les insectes ont six pattes, fixées sur le thorax. Les araignées, qui en ont huit, ne sont pas des insectes."
     },
     {
       "id": "an54",
       "text": "Comment appelle-t-on un groupe de loups ?",
       "seconds": 15,
       "choices": [
-        {"text": "Un essaim"},
-        {"text": "Une volée"},
-        {"text": "Un banc"},
-        {"text": "Une meute", "correct": true}
-      ]
+        {
+          "text": "Un essaim"
+        },
+        {
+          "text": "Une volée"
+        },
+        {
+          "text": "Un banc"
+        },
+        {
+          "text": "Une meute",
+          "correct": true
+        }
+      ],
+      "explication": "Les loups vivent et chassent en groupe familial appelé meute. Un banc est un groupe de poissons, une volée un groupe d'oiseaux."
     },
     {
       "id": "an56",
       "text": "Quel est l'animal terrestre le plus haut ?",
       "seconds": 12,
       "choices": [
-        {"text": "L'autruche"},
-        {"text": "La girafe", "correct": true},
-        {"text": "L'éléphant"}
-      ]
+        {
+          "text": "L'autruche"
+        },
+        {
+          "text": "La girafe",
+          "correct": true
+        },
+        {
+          "text": "L'éléphant"
+        }
+      ],
+      "explication": "La girafe peut mesurer jusqu'à 5,5 m, grâce à son cou très long. C'est le plus haut animal terrestre."
     },
     {
       "id": "an57",
       "text": "Le chameau stocke de l'eau dans sa bosse.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "La bosse du chameau contient de la graisse et non de l'eau : elle sert de réserve d'énergie."
     },
     {
       "id": "an58",
       "text": "Lesquels vivent en Afrique à l'état sauvage ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le lion", "correct": true},
-        {"text": "La girafe", "correct": true},
-        {"text": "L'ours polaire"},
-        {"text": "Le koala"},
-        {"text": "Le panda"},
-        {"text": "Le zèbre", "correct": true}
-      ]
+        {
+          "text": "Le lion",
+          "correct": true
+        },
+        {
+          "text": "La girafe",
+          "correct": true
+        },
+        {
+          "text": "L'ours polaire"
+        },
+        {
+          "text": "Le koala"
+        },
+        {
+          "text": "Le panda"
+        },
+        {
+          "text": "Le zèbre",
+          "correct": true
+        }
+      ],
+      "explication": "Le lion, la girafe et le zèbre vivent en Afrique. L'ours polaire vit dans l'Arctique, le koala en Australie et le panda en Chine."
     },
     {
       "id": "an59",
       "text": "Lequel de ces animaux est un amphibien ?",
       "seconds": 20,
       "choices": [
-        {"image": "/avatars/cochon.png"},
-        {"image": "/avatars/grenouille.png", "correct": true},
-        {"image": "/avatars/lion.png"},
-        {"image": "/avatars/singe.png"}
-      ]
+        {
+          "image": "/avatars/cochon.png"
+        },
+        {
+          "image": "/avatars/grenouille.png",
+          "correct": true
+        },
+        {
+          "image": "/avatars/lion.png"
+        },
+        {
+          "image": "/avatars/singe.png"
+        }
+      ],
+      "explication": "La grenouille est un amphibien : elle naît dans l'eau et respire par des branchies avant de vivre sur terre avec des poumons."
     },
     {
       "id": "an60",
       "text": "Quel est le plus grand animal terrestre ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'éléphant d'Afrique", "correct": true},
-        {"text": "Le rhinocéros blanc"},
-        {"text": "La girafe"},
-        {"text": "L'hippopotame"}
-      ]
+        {
+          "text": "L'éléphant d'Afrique",
+          "correct": true
+        },
+        {
+          "text": "Le rhinocéros blanc"
+        },
+        {
+          "text": "La girafe"
+        },
+        {
+          "text": "L'hippopotame"
+        }
+      ],
+      "explication": "L'éléphant d'Afrique peut peser plus de 6 tonnes. Parmi les animaux terrestres, aucun n'est plus lourd."
     },
     {
       "id": "an61",
       "text": "Quel oiseau est l'emblème de la France ?",
       "seconds": 15,
       "choices": [
-        {"text": "La colombe"},
-        {"text": "Le coq", "correct": true},
-        {"text": "Le faucon"},
-        {"text": "L'aigle"}
-      ]
+        {
+          "text": "La colombe"
+        },
+        {
+          "text": "Le coq",
+          "correct": true
+        },
+        {
+          "text": "Le faucon"
+        },
+        {
+          "text": "L'aigle"
+        }
+      ],
+      "explication": "Le coq gaulois est l'un des emblèmes de la France, en raison d'un jeu de mots latin : gallus signifie à la fois « coq » et « Gaulois »."
     },
     {
       "id": "an62",
       "text": "Quel oiseau marcheur vit en Antarctique ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le flamant rose"},
-        {"text": "Le perroquet"},
-        {"text": "Le toucan"},
-        {"text": "Le manchot empereur", "correct": true}
-      ]
+        {
+          "text": "Le flamant rose"
+        },
+        {
+          "text": "Le perroquet"
+        },
+        {
+          "text": "Le toucan"
+        },
+        {
+          "text": "Le manchot empereur",
+          "correct": true
+        }
+      ],
+      "explication": "Le manchot empereur vit sur la banquise de l'Antarctique, où il marche et glisse sur le ventre. Les autres oiseaux proposés vivent sous les tropiques."
     },
     {
       "id": "an63",
       "text": "Lequel de ces animaux a une trompe ?",
       "seconds": 20,
       "choices": [
-        {"image": "/avatars/girafe.png"},
-        {"image": "/avatars/ours.png"},
-        {"image": "/avatars/elephant.png", "correct": true},
-        {"image": "/avatars/cochon.png"}
-      ]
+        {
+          "image": "/avatars/girafe.png"
+        },
+        {
+          "image": "/avatars/ours.png"
+        },
+        {
+          "image": "/avatars/elephant.png",
+          "correct": true
+        },
+        {
+          "image": "/avatars/cochon.png"
+        }
+      ],
+      "explication": "L'éléphant a une trompe : un nez allongé et musclé qui lui sert à respirer, boire, attraper et sentir."
     },
     {
       "id": "an64",
       "text": "Lesquels sont des mammifères ?",
       "seconds": 30,
       "choices": [
-        {"image": "/avatars/grenouille.png"},
-        {"image": "/avatars/lion.png", "correct": true},
-        {"image": "/avatars/toucan.png"},
-        {"image": "/avatars/elephant.png", "correct": true},
-        {"image": "/avatars/pieuvre.png"},
-        {"image": "/avatars/koala.png", "correct": true}
-      ]
+        {
+          "image": "/avatars/grenouille.png"
+        },
+        {
+          "image": "/avatars/lion.png",
+          "correct": true
+        },
+        {
+          "image": "/avatars/toucan.png"
+        },
+        {
+          "image": "/avatars/elephant.png",
+          "correct": true
+        },
+        {
+          "image": "/avatars/pieuvre.png"
+        },
+        {
+          "image": "/avatars/koala.png",
+          "correct": true
+        }
+      ],
+      "explication": "Le lion, l'éléphant et le koala sont des mammifères. La grenouille est un amphibien, le toucan un oiseau et la pieuvre un mollusque."
     },
     {
       "id": "an65",
       "text": "Lesquels sont des rapaces ?",
       "seconds": 25,
       "choices": [
-        {"text": "L'aigle", "correct": true},
-        {"text": "Le canard"},
-        {"text": "Le moineau"},
-        {"text": "La chouette", "correct": true},
-        {"text": "Le pigeon"},
-        {"text": "Le faucon", "correct": true}
-      ]
+        {
+          "text": "L'aigle",
+          "correct": true
+        },
+        {
+          "text": "Le canard"
+        },
+        {
+          "text": "Le moineau"
+        },
+        {
+          "text": "La chouette",
+          "correct": true
+        },
+        {
+          "text": "Le pigeon"
+        },
+        {
+          "text": "Le faucon",
+          "correct": true
+        }
+      ],
+      "explication": "L'aigle, la chouette et le faucon sont des rapaces : ils ont des serres et un bec crochu pour chasser. Canard, moineau et pigeon n'en ont pas."
     },
     {
       "id": "an66",
       "text": "Quel insecte produit le miel ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'abeille", "correct": true},
-        {"text": "La mouche"},
-        {"text": "Le frelon"},
-        {"text": "La guêpe"}
-      ]
+        {
+          "text": "L'abeille",
+          "correct": true
+        },
+        {
+          "text": "La mouche"
+        },
+        {
+          "text": "Le frelon"
+        },
+        {
+          "text": "La guêpe"
+        }
+      ],
+      "explication": "L'abeille butine le nectar et le transforme en miel, qu'elle stocke dans la ruche. Guêpes et frelons n'en produisent pas."
     },
     {
       "id": "an67",
       "text": "Les manchots vivent près du pôle Nord.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Les manchots vivent dans l'hémisphère Sud (Antarctique, Afrique du Sud, Amérique du Sud). Il n'y en a aucun naturellement au pôle Nord."
     },
     {
       "id": "an69",
       "text": "Combien de bosses a un dromadaire ?",
       "seconds": 15,
       "choices": [
-        {"text": "Aucune"},
-        {"text": "Deux"},
-        {"text": "Une", "correct": true},
-        {"text": "Trois"}
-      ]
+        {
+          "text": "Aucune"
+        },
+        {
+          "text": "Deux"
+        },
+        {
+          "text": "Une",
+          "correct": true
+        },
+        {
+          "text": "Trois"
+        }
+      ],
+      "explication": "Le dromadaire a une seule bosse, le chameau de Bactriane en a deux."
     },
     {
       "id": "an70",
       "text": "Quel reptile est célèbre pour changer de couleur ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le crocodile"},
-        {"text": "Le caméléon", "correct": true},
-        {"text": "La tortue"},
-        {"text": "L'iguane"}
-      ]
+        {
+          "text": "Le crocodile"
+        },
+        {
+          "text": "Le caméléon",
+          "correct": true
+        },
+        {
+          "text": "La tortue"
+        },
+        {
+          "text": "L'iguane"
+        }
+      ],
+      "explication": "Le caméléon change de couleur grâce à des cellules de sa peau qui modifient la lumière réfléchie, selon son humeur ou la température."
     },
     {
       "id": "an71",
-      "text": "D'où vient la soie ?",
+      "text": "D'où vient la soie utilisée pour fabriquer les tissus ?",
       "seconds": 15,
       "choices": [
-        {"text": "D'un lin"},
-        {"text": "D'un mouton"},
-        {"text": "D'une araignée"},
-        {"text": "D'un ver à soie", "correct": true}
-      ]
+        {
+          "text": "D'un lin"
+        },
+        {
+          "text": "D'un mouton"
+        },
+        {
+          "text": "D'une araignée"
+        },
+        {
+          "text": "D'un ver à soie",
+          "correct": true
+        }
+      ],
+      "explication": "La soie textile est le fil de la chenille du bombyx du mûrier, dite ver à soie, qui s'en sert pour fabriquer son cocon."
     },
     {
       "id": "an72",
       "text": "Lesquels sont des crustacés ?",
       "seconds": 25,
       "choices": [
-        {"text": "La moule"},
-        {"text": "Le poulpe"},
-        {"text": "Le homard", "correct": true},
-        {"text": "Le crabe", "correct": true},
-        {"text": "L'escargot"},
-        {"text": "La crevette", "correct": true}
-      ]
+        {
+          "text": "La moule"
+        },
+        {
+          "text": "Le poulpe"
+        },
+        {
+          "text": "Le homard",
+          "correct": true
+        },
+        {
+          "text": "Le crabe",
+          "correct": true
+        },
+        {
+          "text": "L'escargot"
+        },
+        {
+          "text": "La crevette",
+          "correct": true
+        }
+      ],
+      "explication": "Le homard, le crabe et la crevette sont des crustacés. La moule, le poulpe et l'escargot sont des mollusques."
     },
     {
       "id": "an73",
       "text": "Lequel de ces animaux n'est pas un félin ?",
       "seconds": 20,
       "choices": [
-        {"image": "/avatars/chien.png", "correct": true},
-        {"image": "/avatars/chat.png"},
-        {"image": "/avatars/lion.png"},
-        {"image": "/avatars/tigre.png"}
-      ]
+        {
+          "image": "/avatars/chien.png",
+          "correct": true
+        },
+        {
+          "image": "/avatars/chat.png"
+        },
+        {
+          "image": "/avatars/lion.png"
+        },
+        {
+          "image": "/avatars/tigre.png"
+        }
+      ],
+      "explication": "Le chien est un canidé, proche du loup. Le chat, le lion et le tigre appartiennent à la famille des félidés."
     },
     {
       "id": "an74",
       "text": "Quel est le plus rapide des animaux terrestres ?",
       "seconds": 12,
       "choices": [
-        {"text": "Le lion"},
-        {"text": "La gazelle"},
-        {"text": "Le guépard", "correct": true}
-      ]
+        {
+          "text": "Le lion"
+        },
+        {
+          "text": "La gazelle"
+        },
+        {
+          "text": "Le guépard",
+          "correct": true
+        }
+      ],
+      "explication": "Le guépard peut atteindre environ 100 km/h en pointe sur de courtes distances : c'est le mammifère terrestre le plus rapide."
     },
     {
       "id": "an75",
       "text": "Le dauphin est un poisson.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Le dauphin est un mammifère marin : il respire de l'air par un évent et allaite ses petits. Ce n'est pas un poisson."
     },
     {
       "id": "an76",
       "text": "La girafe possède sept vertèbres cervicales, comme l'être humain.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Malgré son long cou, la girafe n'a que sept vertèbres cervicales, comme l'être humain et la plupart des mammifères, mais elles sont très allongées."
     },
     {
       "id": "an77",
       "text": "Le requin-baleine est le plus grand poisson du monde.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le requin-baleine peut dépasser 12 m de long. Il se nourrit de plancton et c'est le plus grand poisson vivant."
     },
     {
       "id": "an78",
       "text": "Le kiwi est un oiseau qui ne sait pas voler.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le kiwi, oiseau de Nouvelle-Zélande, a des ailes minuscules et ne vole pas. Il vit surtout la nuit."
     },
     {
       "id": "an79",
       "text": "L'escargot est un insecte.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "L'escargot est un mollusque gastéropode, pas un insecte : il n'a ni six pattes ni antennes d'insecte, et il porte une coquille."
     },
     {
       "id": "an80",
-      "text": "Le colibri est le seul oiseau capable de voler en marche arrière.",
+      "text": "Le colibri peut voler en marche arrière.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le colibri est capable de voler en marche arrière grâce à des ailes qui pivotent à l'épaule et battent jusqu'à 50 fois par seconde."
     },
     {
       "id": "an81",
       "text": "Comment appelle-t-on le petit de la chèvre ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'agneau"},
-        {"text": "Le faon"},
-        {"text": "Le poulain"},
-        {"text": "Le chevreau", "correct": true}
-      ]
+        {
+          "text": "L'agneau"
+        },
+        {
+          "text": "Le faon"
+        },
+        {
+          "text": "Le poulain"
+        },
+        {
+          "text": "Le chevreau",
+          "correct": true
+        }
+      ],
+      "explication": "Le chevreau est le petit de la chèvre. L'agneau est celui de la brebis, le faon celui du cerf et le poulain celui du cheval."
     },
     {
       "id": "an82",
       "text": "Quel verbe désigne le cri de l'âne ?",
       "seconds": 15,
       "choices": [
-        {"text": "Aboyer"},
-        {"text": "Hennir"},
-        {"text": "Braire", "correct": true},
-        {"text": "Meugler"}
-      ]
+        {
+          "text": "Aboyer"
+        },
+        {
+          "text": "Hennir"
+        },
+        {
+          "text": "Braire",
+          "correct": true
+        },
+        {
+          "text": "Meugler"
+        }
+      ],
+      "explication": "L'âne brait. Le cheval hennit, le chien aboie et la vache meugle."
     },
     {
       "id": "an83",
       "text": "Quel est le plus grand reptile actuel ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le dragon de Komodo"},
-        {"text": "Le crocodile marin", "correct": true},
-        {"text": "L'anaconda vert"},
-        {"text": "La tortue luth"}
-      ]
+        {
+          "text": "Le dragon de Komodo"
+        },
+        {
+          "text": "Le crocodile marin",
+          "correct": true
+        },
+        {
+          "text": "L'anaconda vert"
+        },
+        {
+          "text": "La tortue luth"
+        }
+      ],
+      "explication": "Le crocodile marin peut dépasser 5 m et 1 000 kg. C'est le plus grand reptile vivant, devant le dragon de Komodo."
     },
     {
       "id": "an84",
       "text": "Quel est le plus grand rongeur du monde ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le capybara", "correct": true},
-        {"text": "Le castor"},
-        {"text": "Le porc-épic"},
-        {"text": "La marmotte"}
-      ]
+        {
+          "text": "Le capybara",
+          "correct": true
+        },
+        {
+          "text": "Le castor"
+        },
+        {
+          "text": "Le porc-épic"
+        },
+        {
+          "text": "La marmotte"
+        }
+      ],
+      "explication": "Le capybara, originaire d'Amérique du Sud, peut peser plus de 60 kg : c'est le plus grand rongeur du monde."
     },
     {
       "id": "an85",
       "text": "Quel est le plus grand primate ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'orang-outan"},
-        {"text": "Le chimpanzé"},
-        {"text": "Le babouin"},
-        {"text": "Le gorille", "correct": true}
-      ]
+        {
+          "text": "L'orang-outan"
+        },
+        {
+          "text": "Le chimpanzé"
+        },
+        {
+          "text": "Le babouin"
+        },
+        {
+          "text": "Le gorille",
+          "correct": true
+        }
+      ],
+      "explication": "Le gorille peut peser jusqu'à 200 kg. C'est le plus grand des primates, devant l'orang-outan et le chimpanzé."
     },
     {
       "id": "an86",
       "text": "Quel animal est un cétacé ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le phoque"},
-        {"text": "Le morse"},
-        {"text": "Le cachalot", "correct": true},
-        {"text": "Le lamantin"}
-      ]
+        {
+          "text": "Le phoque"
+        },
+        {
+          "text": "Le morse"
+        },
+        {
+          "text": "Le cachalot",
+          "correct": true
+        },
+        {
+          "text": "Le lamantin"
+        }
+      ],
+      "explication": "Le cachalot est un cétacé, comme les baleines et les dauphins. Le phoque, le morse et le lamantin ne font pas partie de ce groupe."
     },
     {
       "id": "an87",
       "text": "Quel animal se nourrit presque uniquement de feuilles d'eucalyptus ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le wombat"},
-        {"text": "Le koala", "correct": true},
-        {"text": "Le paresseux"},
-        {"text": "Le kangourou"}
-      ]
+        {
+          "text": "Le wombat"
+        },
+        {
+          "text": "Le koala",
+          "correct": true
+        },
+        {
+          "text": "Le paresseux"
+        },
+        {
+          "text": "Le kangourou"
+        }
+      ],
+      "explication": "Le koala se nourrit presque exclusivement de feuilles d'eucalyptus, peu nutritives, ce qui l'oblige à dormir près de 20 heures par jour."
     },
     {
       "id": "an88",
       "text": "Quel animal est un arachnide ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le scorpion", "correct": true},
-        {"text": "Le criquet"},
-        {"text": "Le mille-pattes"},
-        {"text": "Le cafard"}
-      ]
+        {
+          "text": "Le scorpion",
+          "correct": true
+        },
+        {
+          "text": "Le criquet"
+        },
+        {
+          "text": "Le mille-pattes"
+        },
+        {
+          "text": "Le cafard"
+        }
+      ],
+      "explication": "Le scorpion est un arachnide (huit pattes, pas d'antennes). Le criquet et le cafard sont des insectes, le mille-pattes un myriapode."
     },
     {
       "id": "an89",
       "text": "Comment s'appelle l'abeille mâle ?",
       "seconds": 15,
       "choices": [
-        {"text": "La reine"},
-        {"text": "L'ouvrière"},
-        {"text": "Le frelon"},
-        {"text": "Le faux-bourdon", "correct": true}
-      ]
+        {
+          "text": "La reine"
+        },
+        {
+          "text": "L'ouvrière"
+        },
+        {
+          "text": "Le frelon"
+        },
+        {
+          "text": "Le faux-bourdon",
+          "correct": true
+        }
+      ],
+      "explication": "Le faux-bourdon est l'abeille mâle : il ne travaille pas et sert à féconder la reine. Il n'a pas de dard."
     },
     {
       "id": "an90",
       "text": "Quel animal est le plus rapide en vol piqué ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'aigle royal"},
-        {"text": "Le martinet"},
-        {"text": "Le faucon pèlerin", "correct": true},
-        {"text": "Le pigeon"}
-      ]
+        {
+          "text": "L'aigle royal"
+        },
+        {
+          "text": "Le martinet"
+        },
+        {
+          "text": "Le faucon pèlerin",
+          "correct": true
+        },
+        {
+          "text": "Le pigeon"
+        }
+      ],
+      "explication": "Le faucon pèlerin peut dépasser 300 km/h en piqué sur ses proies : c'est l'animal le plus rapide du monde."
     },
     {
       "id": "an91",
       "text": "Quel est le plus grand carnivore terrestre ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le lion"},
-        {"text": "L'ours polaire", "correct": true},
-        {"text": "Le tigre"},
-        {"text": "Le loup"}
-      ]
+        {
+          "text": "Le lion"
+        },
+        {
+          "text": "L'ours polaire",
+          "correct": true
+        },
+        {
+          "text": "Le tigre"
+        },
+        {
+          "text": "Le loup"
+        }
+      ],
+      "explication": "L'ours polaire peut peser jusqu'à 700 kg. C'est le plus grand carnivore terrestre, devant le tigre et le lion."
     },
     {
       "id": "an92",
       "text": "Où vit l'ours polaire ?",
       "seconds": 15,
       "choices": [
-        {"text": "Dans l'Arctique", "correct": true},
-        {"text": "En Antarctique"},
-        {"text": "Dans les Alpes"},
-        {"text": "En Amazonie"}
-      ]
+        {
+          "text": "Dans l'Arctique",
+          "correct": true
+        },
+        {
+          "text": "En Antarctique"
+        },
+        {
+          "text": "Dans les Alpes"
+        },
+        {
+          "text": "En Amazonie"
+        }
+      ],
+      "explication": "L'ours polaire vit autour du pôle Nord, dans l'Arctique. Il n'y a aucun ours polaire en Antarctique."
     },
     {
       "id": "an93",
       "text": "Quel mammifère est célèbre pour sa lenteur et vit dans les arbres tropicaux ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le tatou"},
-        {"text": "Le tapir"},
-        {"text": "Le fourmilier"},
-        {"text": "Le paresseux", "correct": true}
-      ]
+        {
+          "text": "Le tatou"
+        },
+        {
+          "text": "Le tapir"
+        },
+        {
+          "text": "Le fourmilier"
+        },
+        {
+          "text": "Le paresseux",
+          "correct": true
+        }
+      ],
+      "explication": "Le paresseux vit dans les arbres d'Amérique centrale et du Sud. Son métabolisme très lent le fait se déplacer à peine d'une branche à l'autre."
     },
     {
       "id": "an94",
       "text": "Comment appelle-t-on le petit de la brebis ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le chevreau"},
-        {"text": "Le veau"},
-        {"text": "L'agneau", "correct": true},
-        {"text": "Le poulain"}
-      ]
+        {
+          "text": "Le chevreau"
+        },
+        {
+          "text": "Le veau"
+        },
+        {
+          "text": "L'agneau",
+          "correct": true
+        },
+        {
+          "text": "Le poulain"
+        }
+      ],
+      "explication": "L'agneau est le petit de la brebis. Le chevreau est celui de la chèvre et le veau celui de la vache."
     },
     {
       "id": "an95",
       "text": "Quel animal a des rayures noires et blanches ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le gnou"},
-        {"text": "Le zèbre", "correct": true},
-        {"text": "Le tapir"},
-        {"text": "L'antilope"}
-      ]
+        {
+          "text": "Le gnou"
+        },
+        {
+          "text": "Le zèbre",
+          "correct": true
+        },
+        {
+          "text": "Le tapir"
+        },
+        {
+          "text": "L'antilope"
+        }
+      ],
+      "explication": "Le zèbre est reconnaissable à ses rayures noires et blanches, uniques à chaque individu, comme des empreintes digitales."
     },
     {
       "id": "an96",
-      "text": "Quel animal marin a une coquille et se déplace de côté ?",
+      "text": "Quel animal marin a une carapace et se déplace de côté ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le crabe", "correct": true},
-        {"text": "La crevette"},
-        {"text": "Le homard"},
-        {"text": "L'oursin"}
-      ]
+        {
+          "text": "Le crabe",
+          "correct": true
+        },
+        {
+          "text": "La crevette"
+        },
+        {
+          "text": "Le homard"
+        },
+        {
+          "text": "L'oursin"
+        }
+      ],
+      "explication": "Le crabe a une carapace dure et marche de côté grâce à la disposition de ses pattes articulées. Le homard, lui, avance droit."
     },
     {
       "id": "an97",
       "text": "Combien de pattes possède un crabe (pinces comprises) ?",
       "seconds": 15,
       "choices": [
-        {"text": "6"},
-        {"text": "8"},
-        {"text": "12"},
-        {"text": "10", "correct": true}
-      ]
+        {
+          "text": "6"
+        },
+        {
+          "text": "8"
+        },
+        {
+          "text": "12"
+        },
+        {
+          "text": "10",
+          "correct": true
+        }
+      ],
+      "explication": "Le crabe est un décapode : « décapode » veut dire dix pattes, pinces comprises (les deux premières servent de pinces)."
     },
     {
       "id": "an98",
       "text": "Quel poisson est célèbre pour son aileron dorsal et ses dents acérées ?",
       "seconds": 15,
       "choices": [
-        {"text": "La raie"},
-        {"text": "Le thon"},
-        {"text": "Le requin", "correct": true},
-        {"text": "L'espadon"}
-      ]
+        {
+          "text": "La raie"
+        },
+        {
+          "text": "Le thon"
+        },
+        {
+          "text": "Le requin",
+          "correct": true
+        },
+        {
+          "text": "L'espadon"
+        }
+      ],
+      "explication": "Le requin se reconnaît à son aileron dorsal triangulaire. Il possède plusieurs rangées de dents acérées, renouvelées tout au long de sa vie."
     },
     {
       "id": "an99",
       "text": "Quel animal est le symbole du WWF ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le tigre"},
-        {"text": "Le panda géant", "correct": true},
-        {"text": "L'éléphant"},
-        {"text": "Le koala"}
-      ]
+        {
+          "text": "Le tigre"
+        },
+        {
+          "text": "Le panda géant",
+          "correct": true
+        },
+        {
+          "text": "L'éléphant"
+        },
+        {
+          "text": "Le koala"
+        }
+      ],
+      "explication": "Le panda géant est le logo du WWF depuis sa création en 1961 : il symbolise la protection des espèces menacées."
     },
     {
       "id": "an100",
       "text": "Quel animal hiberne en France et siffle pour alerter ses congénères ?",
       "seconds": 15,
       "choices": [
-        {"text": "La marmotte", "correct": true},
-        {"text": "Le blaireau"},
-        {"text": "Le lièvre"},
-        {"text": "L'écureuil"}
-      ]
+        {
+          "text": "La marmotte",
+          "correct": true
+        },
+        {
+          "text": "Le blaireau"
+        },
+        {
+          "text": "Le lièvre"
+        },
+        {
+          "text": "L'écureuil"
+        }
+      ],
+      "explication": "La marmotte hiberne dans son terrier de montagne (Alpes, Pyrénées) et pousse un sifflement strident pour alerter la colonie d'un danger."
     },
     {
       "id": "an101",
       "text": "Lesquels sont des primates ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le koala"},
-        {"text": "L'orang-outan", "correct": true},
-        {"text": "Le babouin", "correct": true},
-        {"text": "Le gorille", "correct": true},
-        {"text": "L'ours"},
-        {"text": "Le panda"}
-      ]
+        {
+          "text": "Le koala"
+        },
+        {
+          "text": "L'orang-outan",
+          "correct": true
+        },
+        {
+          "text": "Le babouin",
+          "correct": true
+        },
+        {
+          "text": "Le gorille",
+          "correct": true
+        },
+        {
+          "text": "L'ours"
+        },
+        {
+          "text": "Le panda"
+        }
+      ],
+      "explication": "L'orang-outan, le babouin et le gorille sont des primates, comme les humains. L'ours, le koala et le panda n'en sont pas."
     },
     {
       "id": "an102",
       "text": "Lesquels sont des poissons ?",
       "seconds": 25,
       "choices": [
-        {"text": "L'anguille", "correct": true},
-        {"text": "Le phoque"},
-        {"text": "La raie", "correct": true},
-        {"text": "L'hippocampe", "correct": true},
-        {"text": "Le dauphin"},
-        {"text": "La méduse"}
-      ]
+        {
+          "text": "L'anguille",
+          "correct": true
+        },
+        {
+          "text": "Le phoque"
+        },
+        {
+          "text": "La raie",
+          "correct": true
+        },
+        {
+          "text": "L'hippocampe",
+          "correct": true
+        },
+        {
+          "text": "Le dauphin"
+        },
+        {
+          "text": "La méduse"
+        }
+      ],
+      "explication": "L'anguille, la raie et l'hippocampe sont des poissons. Le phoque et le dauphin sont des mammifères, la méduse un cnidaire."
     },
     {
       "id": "an103",
       "text": "Lesquels vivent à l'état sauvage en Australie ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le zèbre"},
-        {"text": "Le wombat", "correct": true},
-        {"text": "Le tapir"},
-        {"text": "Le kangourou", "correct": true},
-        {"text": "Le lémurien"},
-        {"text": "Le koala", "correct": true}
-      ]
+        {
+          "text": "Le zèbre"
+        },
+        {
+          "text": "Le wombat",
+          "correct": true
+        },
+        {
+          "text": "Le tapir"
+        },
+        {
+          "text": "Le kangourou",
+          "correct": true
+        },
+        {
+          "text": "Le lémurien"
+        },
+        {
+          "text": "Le koala",
+          "correct": true
+        }
+      ],
+      "explication": "Le wombat, le kangourou et le koala sont des marsupiaux d'Australie. Zèbre, tapir et lémurien vivent en Afrique, Amérique et Madagascar."
     },
     {
       "id": "an104",
       "text": "Lesquels sont des arachnides ?",
       "seconds": 25,
       "choices": [
-        {"text": "L'araignée", "correct": true},
-        {"text": "La fourmi"},
-        {"text": "La coccinelle"},
-        {"text": "Le scorpion", "correct": true},
-        {"text": "La tique", "correct": true},
-        {"text": "La crevette"}
-      ]
+        {
+          "text": "L'araignée",
+          "correct": true
+        },
+        {
+          "text": "La fourmi"
+        },
+        {
+          "text": "La coccinelle"
+        },
+        {
+          "text": "Le scorpion",
+          "correct": true
+        },
+        {
+          "text": "La tique",
+          "correct": true
+        },
+        {
+          "text": "La crevette"
+        }
+      ],
+      "explication": "L'araignée, le scorpion et la tique sont des arachnides (huit pattes). La fourmi et la coccinelle sont des insectes, la crevette un crustacé."
     },
     {
       "id": "an105",
       "text": "Lesquels sont des oiseaux marins ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le perroquet"},
-        {"text": "L'albatros", "correct": true},
-        {"text": "L'autruche"},
-        {"text": "Le fou de Bassan", "correct": true},
-        {"text": "Le moineau"},
-        {"text": "La mouette", "correct": true}
-      ]
+        {
+          "text": "Le perroquet"
+        },
+        {
+          "text": "L'albatros",
+          "correct": true
+        },
+        {
+          "text": "L'autruche"
+        },
+        {
+          "text": "Le fou de Bassan",
+          "correct": true
+        },
+        {
+          "text": "Le moineau"
+        },
+        {
+          "text": "La mouette",
+          "correct": true
+        }
+      ],
+      "explication": "L'albatros, le fou de Bassan et la mouette vivent en mer et se nourrissent de poissons. Perroquet, autruche et moineau vivent sur terre."
     },
     {
       "id": "an106",
       "text": "Lesquels sont des amphibiens ?",
       "seconds": 25,
       "choices": [
-        {"text": "La grenouille", "correct": true},
-        {"text": "Le triton", "correct": true},
-        {"text": "Le lézard"},
-        {"text": "La salamandre", "correct": true},
-        {"text": "Le serpent"},
-        {"text": "La tortue"}
-      ]
+        {
+          "text": "La grenouille",
+          "correct": true
+        },
+        {
+          "text": "Le triton",
+          "correct": true
+        },
+        {
+          "text": "Le lézard"
+        },
+        {
+          "text": "La salamandre",
+          "correct": true
+        },
+        {
+          "text": "Le serpent"
+        },
+        {
+          "text": "La tortue"
+        }
+      ],
+      "explication": "La grenouille, le triton et la salamandre sont des amphibiens : peau fine, œufs pondus dans l'eau. Lézard, serpent et tortue sont des reptiles."
     },
     {
       "id": "an107",
       "text": "Lesquels vivent à l'état sauvage en Asie ?",
       "seconds": 25,
       "choices": [
-        {"text": "L'éléphant d'Asie", "correct": true},
-        {"text": "La girafe"},
-        {"text": "Le panda géant", "correct": true},
-        {"text": "Le zèbre"},
-        {"text": "Le tigre", "correct": true},
-        {"text": "Le gorille"}
-      ]
+        {
+          "text": "L'éléphant d'Asie",
+          "correct": true
+        },
+        {
+          "text": "La girafe"
+        },
+        {
+          "text": "Le panda géant",
+          "correct": true
+        },
+        {
+          "text": "Le zèbre"
+        },
+        {
+          "text": "Le tigre",
+          "correct": true
+        },
+        {
+          "text": "Le gorille"
+        }
+      ],
+      "explication": "L'éléphant d'Asie, le panda géant et le tigre vivent en Asie. La girafe, le zèbre et le gorille sont des animaux d'Afrique."
     },
     {
       "id": "an108",
       "text": "Lesquels sont des mammifères marins ?",
       "seconds": 25,
       "choices": [
-        {"text": "L'orque", "correct": true},
-        {"text": "Le phoque", "correct": true},
-        {"text": "Le lamantin", "correct": true},
-        {"text": "Le poulpe"},
-        {"text": "Le requin"},
-        {"text": "La raie"}
-      ]
+        {
+          "text": "L'orque",
+          "correct": true
+        },
+        {
+          "text": "Le phoque",
+          "correct": true
+        },
+        {
+          "text": "Le lamantin",
+          "correct": true
+        },
+        {
+          "text": "Le poulpe"
+        },
+        {
+          "text": "Le requin"
+        },
+        {
+          "text": "La raie"
+        }
+      ],
+      "explication": "L'orque, le phoque et le lamantin sont des mammifères marins. Le poulpe est un mollusque, le requin et la raie sont des poissons."
+    },
+    {
+      "id": "an109",
+      "text": "De quelle couleur est le sang de la pieuvre ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Incolore"
+        },
+        {
+          "text": "Rouge"
+        },
+        {
+          "text": "Bleu",
+          "correct": true
+        },
+        {
+          "text": "Vert"
+        }
+      ],
+      "explication": "Son sang contient de l'hémocyanine, à base de cuivre, qui lui donne une couleur bleue et transporte bien l'oxygène dans les eaux froides."
+    },
+    {
+      "id": "an110",
+      "text": "Chez l'hippocampe, c'est le mâle qui porte les petits.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "La femelle dépose ses œufs dans la poche du mâle, qui les féconde, les porte et accouche des petits hippocampes."
+    },
+    {
+      "id": "an111",
+      "text": "Les chauves-souris sont aveugles.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Les chauves-souris voient : certaines espèces ont même une très bonne vision. L'écholocation complète leur vue la nuit."
+    },
+    {
+      "id": "an112",
+      "text": "Chez le manchot empereur, c'est le mâle qui couve l'œuf.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le mâle garde l'œuf sur ses pattes pendant environ deux mois d'hiver, sans manger, pendant que la femelle part pêcher en mer."
+    },
+    {
+      "id": "an113",
+      "text": "Quel est le plus grand félin d'Amérique du Sud ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le puma"
+        },
+        {
+          "text": "L'ocelot"
+        },
+        {
+          "text": "Le lynx"
+        },
+        {
+          "text": "Le jaguar",
+          "correct": true
+        }
+      ],
+      "explication": "Le jaguar pèse jusqu'à 100 kg et possède la morsure la plus puissante des félins. Il vit de l'Amazonie à l'Argentine."
+    },
+    {
+      "id": "an114",
+      "text": "Comment s'appelle le petit du sanglier ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le louveteau"
+        },
+        {
+          "text": "Le marcassin",
+          "correct": true
+        },
+        {
+          "text": "L'éléphanteau"
+        },
+        {
+          "text": "Le levraut"
+        }
+      ],
+      "explication": "Le marcassin, jeune sanglier, a un pelage rayé de bandes claires qui le camoufle dans le sous-bois et disparaît vers six mois."
+    },
+    {
+      "id": "an115",
+      "text": "Comment s'appelle le petit du loup ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Le renardeau"
+        },
+        {
+          "text": "Le louveteau",
+          "correct": true
+        },
+        {
+          "text": "L'ourson"
+        }
+      ],
+      "explication": "Le louveteau naît aveugle et sourd dans une tanière. La meute entière participe à son éducation."
+    },
+    {
+      "id": "an116",
+      "text": "Quel verbe désigne le cri du cerf en automne ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Roucouler"
+        },
+        {
+          "text": "Aboyer"
+        },
+        {
+          "text": "Siffler"
+        },
+        {
+          "text": "Bramer",
+          "correct": true
+        }
+      ],
+      "explication": "En automne, pendant le rut, les cerfs bramen pour attirer les biches et impressionner leurs rivaux : on parle du brame."
+    },
+    {
+      "id": "an117",
+      "text": "Quel verbe désigne le cri de l'éléphant ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Bêler"
+        },
+        {
+          "text": "Ululer"
+        },
+        {
+          "text": "Barrir",
+          "correct": true
+        },
+        {
+          "text": "Rugir"
+        }
+      ],
+      "explication": "L'éléphant barrit en soufflant dans sa trompe. Le lion rugit, le mouton bêle et la chouette ulule."
+    },
+    {
+      "id": "an118",
+      "text": "Sur quel continent ne trouve-t-on aucun serpent sauvage ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "L'Amérique du Sud"
+        },
+        {
+          "text": "L'Australie"
+        },
+        {
+          "text": "L'Europe"
+        },
+        {
+          "text": "L'Antarctique",
+          "correct": true
+        }
+      ],
+      "explication": "L'Antarctique est trop froid pour les reptiles, qui ne produisent pas leur propre chaleur : aucun serpent n'y vit."
+    },
+    {
+      "id": "an119",
+      "text": "Quel animal fournit la laine de cachemire ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le mouton"
+        },
+        {
+          "text": "Le yack"
+        },
+        {
+          "text": "Le lama"
+        },
+        {
+          "text": "La chèvre",
+          "correct": true
+        }
+      ],
+      "explication": "Le cachemire provient du duvet fin de la chèvre cachemire, élevée surtout en Mongolie et en Chine."
+    },
+    {
+      "id": "an120",
+      "text": "Quel animal a la plus longue gestation parmi les mammifères terrestres ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "L'hippopotame"
+        },
+        {
+          "text": "L'éléphant",
+          "correct": true
+        },
+        {
+          "text": "La girafe"
+        },
+        {
+          "text": "Le rhinocéros"
+        }
+      ],
+      "explication": "La gestation de l'éléphant dure environ 22 mois, la plus longue de tous les mammifères terrestres."
+    },
+    {
+      "id": "an121",
+      "text": "Quel oiseau est célèbre pour imiter la voix humaine ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le pigeon"
+        },
+        {
+          "text": "Le cygne"
+        },
+        {
+          "text": "Le perroquet",
+          "correct": true
+        },
+        {
+          "text": "Le pélican"
+        }
+      ],
+      "explication": "Le perroquet, comme la perruche ou l'ara, possède une syrinx très souple qui lui permet de reproduire sons et mots."
+    },
+    {
+      "id": "an122",
+      "text": "Quel est le plus petit oiseau du monde ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le moineau"
+        },
+        {
+          "text": "La mésange"
+        },
+        {
+          "text": "Le rouge-gorge"
+        },
+        {
+          "text": "Le colibri d'Elena",
+          "correct": true
+        }
+      ],
+      "explication": "Le colibri d'Elena, ou colibri abeille, de Cuba mesure environ 5 cm pour 2 g : c'est le plus petit oiseau connu."
+    },
+    {
+      "id": "an123",
+      "text": "Quel oiseau volant a la plus grande envergure ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "L'aigle royal"
+        },
+        {
+          "text": "L'albatros hurleur",
+          "correct": true
+        },
+        {
+          "text": "Le condor des Andes"
+        },
+        {
+          "text": "Le pélican"
+        }
+      ],
+      "explication": "L'albatros hurleur atteint jusqu'à 3,5 m d'envergure, un record parmi les oiseaux vivants."
+    },
+    {
+      "id": "an124",
+      "text": "Quel animal a une langue de couleur bleu-noir ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le lama"
+        },
+        {
+          "text": "L'éléphant"
+        },
+        {
+          "text": "Le zèbre"
+        },
+        {
+          "text": "La girafe",
+          "correct": true
+        }
+      ],
+      "explication": "La langue de la girafe, d'environ 45 cm, est sombre, ce qui la protège du soleil quand elle broute les feuilles hautes."
+    },
+    {
+      "id": "an125",
+      "text": "Comment le caméléon attrape-t-il ses proies ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "En les étouffant"
+        },
+        {
+          "text": "En crachant du venin"
+        },
+        {
+          "text": "En projetant sa langue",
+          "correct": true
+        },
+        {
+          "text": "En sautant dessus"
+        }
+      ],
+      "explication": "Sa langue extensible, projetée en une fraction de seconde, peut atteindre deux fois la longueur de son corps et capture l'insecte grâce à son extrémité collante."
+    },
+    {
+      "id": "an126",
+      "text": "Combien de paires d'ailes a une abeille ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Une paire"
+        },
+        {
+          "text": "Aucune"
+        },
+        {
+          "text": "Deux paires",
+          "correct": true
+        },
+        {
+          "text": "Trois paires"
+        }
+      ],
+      "explication": "Comme la plupart des insectes volants, l'abeille a deux paires d'ailes, reliées entre elles en vol."
+    },
+    {
+      "id": "an127",
+      "text": "Quel animal est, comme l'ornithorynque, un mammifère qui pond des œufs ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le tatou"
+        },
+        {
+          "text": "Le fourmilier"
+        },
+        {
+          "text": "Le pangolin"
+        },
+        {
+          "text": "L'échidné",
+          "correct": true
+        }
+      ],
+      "explication": "L'échidné d'Australie et de Nouvelle-Guinée est un monotrème : il pond un œuf qu'il garde dans une poche ventrale."
+    },
+    {
+      "id": "an128",
+      "text": "Quel animal marin porte une longue défense spiralée ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le narval",
+          "correct": true
+        },
+        {
+          "text": "Le morse"
+        },
+        {
+          "text": "L'espadon"
+        },
+        {
+          "text": "L'orque"
+        }
+      ],
+      "explication": "Le narval mâle a une longue dent spiralée sortant du front, qui peut dépasser 2 m et sert de capteur sensoriel."
+    },
+    {
+      "id": "an129",
+      "text": "De quoi se nourrit principalement le fourmilier ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "De fourmis et de termites",
+          "correct": true
+        },
+        {
+          "text": "De feuilles"
+        },
+        {
+          "text": "De fruits"
+        },
+        {
+          "text": "De poissons"
+        }
+      ],
+      "explication": "Le fourmilier n'a pas de dents : il capture des milliers d'insectes avec sa langue collante qui peut dépasser 60 cm."
+    },
+    {
+      "id": "an130",
+      "text": "Comment appelle-t-on un animal actif la nuit ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Nocturne",
+          "correct": true
+        },
+        {
+          "text": "Migrateur"
+        },
+        {
+          "text": "Diurne"
+        }
+      ],
+      "explication": "Un animal nocturne dort le jour et est actif la nuit. Un animal diurne, au contraire, l'est le jour."
+    },
+    {
+      "id": "an131",
+      "text": "Dans quelle position dorment les chauves-souris ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Allongées sur le côté"
+        },
+        {
+          "text": "Debout"
+        },
+        {
+          "text": "La tête en bas",
+          "correct": true
+        },
+        {
+          "text": "Sur le dos"
+        }
+      ],
+      "explication": "Elles s'accrochent aux parois par leurs griffes, la tête en bas, ce qui leur permet de s'envoler d'un simple lâcher."
+    },
+    {
+      "id": "an132",
+      "text": "Quel serpent est célèbre pour son capuchon qu'il déploie ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La couleuvre"
+        },
+        {
+          "text": "La vipère"
+        },
+        {
+          "text": "Le boa"
+        },
+        {
+          "text": "Le cobra",
+          "correct": true
+        }
+      ],
+      "explication": "Le cobra étire les côtes de son cou en capuchon pour intimider un agresseur. Son venin est puissant."
+    },
+    {
+      "id": "an133",
+      "text": "Quel serpent venimeux vit en France ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La vipère aspic",
+          "correct": true
+        },
+        {
+          "text": "L'orvet"
+        },
+        {
+          "text": "La couleuvre à collier"
+        },
+        {
+          "text": "La couleuvre verte et jaune"
+        }
+      ],
+      "explication": "La vipère est le seul serpent venimeux de France métropolitaine. Les couleuvres et l'orvet sont inoffensifs pour l'homme."
+    },
+    {
+      "id": "an134",
+      "text": "Quel amphibien du Mexique peut régénérer ses membres perdus ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le crapaud"
+        },
+        {
+          "text": "L'axolotl",
+          "correct": true
+        },
+        {
+          "text": "L'iguane"
+        },
+        {
+          "text": "La rainette"
+        }
+      ],
+      "explication": "L'axolotl peut régénérer pattes, queue, organes et même une partie de son cerveau, ce qui en fait un animal étudié par la médecine."
+    },
+    {
+      "id": "an135",
+      "text": "Quel papillon migre chaque année d'Amérique du Nord au Mexique ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le citron"
+        },
+        {
+          "text": "Le paon-du-jour"
+        },
+        {
+          "text": "Le machaon"
+        },
+        {
+          "text": "Le monarque",
+          "correct": true
+        }
+      ],
+      "explication": "Le monarque effectue un voyage de près de 4 000 km, sur plusieurs générations, pour hiverner dans les forêts du Mexique."
+    },
+    {
+      "id": "an136",
+      "text": "Quel insecte transmet le paludisme ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La tique"
+        },
+        {
+          "text": "Le moustique",
+          "correct": true
+        },
+        {
+          "text": "Le criquet"
+        },
+        {
+          "text": "La puce"
+        }
+      ],
+      "explication": "Le paludisme est transmis par la piqûre d'un moustique anophèle femelle, porteur du parasite Plasmodium."
+    },
+    {
+      "id": "an137",
+      "text": "Comment les abeilles indiquent-elles aux autres où se trouvent des fleurs ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Par une danse",
+          "correct": true
+        },
+        {
+          "text": "Par des traces de miel"
+        },
+        {
+          "text": "Par des cris aigus"
+        }
+      ],
+      "explication": "L'abeille exploratrice exécute une « danse frétillante » dont l'angle et la durée indiquent direction et distance de la source."
+    },
+    {
+      "id": "an138",
+      "text": "Quel oiseau est le symbole de la paix ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "L'aigle"
+        },
+        {
+          "text": "Le hibou"
+        },
+        {
+          "text": "Le corbeau"
+        },
+        {
+          "text": "La colombe",
+          "correct": true
+        }
+      ],
+      "explication": "La colombe portant un rameau d'olivier, image d'origine biblique, est devenue un symbole universel de paix."
+    },
+    {
+      "id": "an139",
+      "text": "Quel oiseau est associé à la légende des bébés apportés à leurs parents ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La cigogne",
+          "correct": true
+        },
+        {
+          "text": "Le cygne"
+        },
+        {
+          "text": "La grue"
+        },
+        {
+          "text": "Le héron"
+        }
+      ],
+      "explication": "La légende vient de la cigogne blanche, qui revient au printemps en Europe du Nord et fait son nid près des maisons."
+    },
+    {
+      "id": "an140",
+      "text": "Quel oiseau est célèbre pour déployer sa queue en éventail ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le paon",
+          "correct": true
+        },
+        {
+          "text": "Le cygne"
+        },
+        {
+          "text": "Le pigeon"
+        },
+        {
+          "text": "Le pélican"
+        }
+      ],
+      "explication": "Le paon mâle déploie sa « roue » de plumes colorées pour séduire la femelle pendant la parade nuptiale."
+    },
+    {
+      "id": "an141",
+      "text": "Quel est le plus grand des cervidés ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le renne"
+        },
+        {
+          "text": "Le cerf élaphe"
+        },
+        {
+          "text": "Le chevreuil"
+        },
+        {
+          "text": "L'élan",
+          "correct": true
+        }
+      ],
+      "explication": "L'élan, ou orignal, peut dépasser 700 kg et 2 m au garrot. Ses bois sont les plus grands des cervidés."
+    },
+    {
+      "id": "an142",
+      "text": "Quel cervidé est élevé en troupeaux en Laponie ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le daim"
+        },
+        {
+          "text": "Le renne",
+          "correct": true
+        },
+        {
+          "text": "L'élan"
+        },
+        {
+          "text": "Le chevreuil"
+        }
+      ],
+      "explication": "Le renne est domestiqué par les peuples du Grand Nord, comme les Samis, pour sa viande, sa peau et le transport."
+    },
+    {
+      "id": "an143",
+      "text": "Quel reptile peut vivre plus de 150 ans ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le caméléon"
+        },
+        {
+          "text": "Le crocodile"
+        },
+        {
+          "text": "L'iguane"
+        },
+        {
+          "text": "La tortue géante",
+          "correct": true
+        }
+      ],
+      "explication": "Certaines tortues géantes, comme celles des Seychelles, dépassent 150 ans : Jonathan, à Sainte-Hélène, a plus de 190 ans."
+    },
+    {
+      "id": "an144",
+      "text": "Le panda géant est un ours.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le panda géant appartient à la famille des ursidés, comme les ours brun et polaire, même s'il se nourrit surtout de bambou."
+    },
+    {
+      "id": "an145",
+      "text": "Le dauphin dort avec la moitié de son cerveau éveillée.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le dauphin dort un hémisphère à la fois pour continuer à remonter respirer à la surface."
+    },
+    {
+      "id": "an146",
+      "text": "La tortue peut sortir de sa carapace.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "La carapace de la tortue est soudée à sa colonne vertébrale et à ses côtes : elle fait partie de son squelette."
+    },
+    {
+      "id": "an147",
+      "text": "Une abeille ouvrière meurt après avoir piqué un humain.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Son dard, muni de petits crochets, reste planté dans la peau et lui arrache une partie de l'abdomen."
+    },
+    {
+      "id": "an148",
+      "text": "Le squelette du requin est en cartilage.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Les requins sont des poissons cartilagineux : leur squelette est fait de cartilage, plus léger et souple que l'os."
+    },
+    {
+      "id": "an149",
+      "text": "Les serpents peuvent cligner des yeux.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Les serpents n'ont pas de paupières mobiles : une écaille transparente fixe protège leurs yeux."
+    },
+    {
+      "id": "an150",
+      "text": "Quel petit renard du Sahara a de grandes oreilles ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le fennec",
+          "correct": true
+        },
+        {
+          "text": "Le lynx"
+        },
+        {
+          "text": "Le renard roux"
+        },
+        {
+          "text": "Le coyote"
+        }
+      ],
+      "explication": "Les grandes oreilles du fennec évacuent la chaleur et captent le moindre bruit de ses proies dans le désert."
+    },
+    {
+      "id": "an151",
+      "text": "Quel animal fabrique des perles ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "L'étoile de mer"
+        },
+        {
+          "text": "Le crabe"
+        },
+        {
+          "text": "L'huître",
+          "correct": true
+        },
+        {
+          "text": "L'oursin"
+        }
+      ],
+      "explication": "L'huître enrobe d'une substance appelée nacre un corps étranger qui la gêne, ce qui forme peu à peu une perle."
+    },
+    {
+      "id": "an152",
+      "text": "De quel animal sauvage descend le chien domestique ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le renard"
+        },
+        {
+          "text": "Le coyote"
+        },
+        {
+          "text": "Le loup",
+          "correct": true
+        },
+        {
+          "text": "Le chacal"
+        }
+      ],
+      "explication": "Le chien descend du loup gris, domestiqué par l'homme il y a plus de 15 000 ans."
+    },
+    {
+      "id": "an153",
+      "text": "Quel oiseau peut tourner la tête jusqu'à environ 270 degrés ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le canard"
+        },
+        {
+          "text": "Le perroquet"
+        },
+        {
+          "text": "Le hibou",
+          "correct": true
+        },
+        {
+          "text": "Le pigeon"
+        }
+      ],
+      "explication": "Le hibou a des yeux fixes dans les orbites : il compense en tournant la tête grâce à des vertèbres cervicales supplémentaires."
+    },
+    {
+      "id": "an154",
+      "text": "Lesquels sont des animaux nocturnes ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La chouette",
+          "correct": true
+        },
+        {
+          "text": "Le moineau"
+        },
+        {
+          "text": "L'écureuil"
+        },
+        {
+          "text": "La vache"
+        },
+        {
+          "text": "La chauve-souris",
+          "correct": true
+        },
+        {
+          "text": "Le hérisson",
+          "correct": true
+        }
+      ],
+      "explication": "La chouette, la chauve-souris et le hérisson sortent la nuit pour chasser. L'écureuil, la vache et le moineau sont actifs le jour."
+    },
+    {
+      "id": "an155",
+      "text": "Lesquels sont des animaux à sang froid ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La poule"
+        },
+        {
+          "text": "Le serpent",
+          "correct": true
+        },
+        {
+          "text": "Le dauphin"
+        },
+        {
+          "text": "La grenouille",
+          "correct": true
+        },
+        {
+          "text": "Le lézard",
+          "correct": true
+        },
+        {
+          "text": "Le chien"
+        }
+      ],
+      "explication": "Les reptiles et les amphibiens règlent leur température selon le milieu. Chiens, poules et dauphins ont une température constante."
+    },
+    {
+      "id": "an156",
+      "text": "Lesquels sont des ruminants ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La vache",
+          "correct": true
+        },
+        {
+          "text": "Le lapin"
+        },
+        {
+          "text": "Le cheval"
+        },
+        {
+          "text": "Le mouton",
+          "correct": true
+        },
+        {
+          "text": "La chèvre",
+          "correct": true
+        },
+        {
+          "text": "Le cochon"
+        }
+      ],
+      "explication": "La vache, le mouton et la chèvre ruminent : ils remâchent leur nourriture avec un estomac à plusieurs compartiments."
+    },
+    {
+      "id": "an157",
+      "text": "Lesquels vivent en Antarctique ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le manchot empereur",
+          "correct": true
+        },
+        {
+          "text": "L'ours polaire"
+        },
+        {
+          "text": "Le phoque de Weddell",
+          "correct": true
+        },
+        {
+          "text": "Le renne"
+        }
+      ],
+      "explication": "Le manchot empereur et le phoque de Weddell vivent en Antarctique. L'ours polaire et le renne habitent l'Arctique."
+    },
+    {
+      "id": "an158",
+      "text": "Lesquels peuvent injecter du venin ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le hérisson"
+        },
+        {
+          "text": "La méduse",
+          "correct": true
+        },
+        {
+          "text": "L'escargot"
+        },
+        {
+          "text": "Le scorpion",
+          "correct": true
+        },
+        {
+          "text": "L'écureuil"
+        },
+        {
+          "text": "Le cobra",
+          "correct": true
+        }
+      ],
+      "explication": "Le scorpion, le cobra et la méduse possèdent un venin. L'escargot, le hérisson et l'écureuil n'en ont pas."
+    },
+    {
+      "id": "an159",
+      "text": "Lesquels sont des oiseaux qui ne volent pas ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "L'émeu",
+          "correct": true
+        },
+        {
+          "text": "L'aigle"
+        },
+        {
+          "text": "Le moineau"
+        },
+        {
+          "text": "L'autruche",
+          "correct": true
+        },
+        {
+          "text": "Le colibri"
+        },
+        {
+          "text": "Le kiwi",
+          "correct": true
+        }
+      ],
+      "explication": "L'autruche, le kiwi et l'émeu sont des oiseaux coureurs, sans vol. L'aigle, le moineau et le colibri volent."
+    },
+    {
+      "id": "an160",
+      "text": "Lesquels sont des poissons d'eau douce ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La sardine"
+        },
+        {
+          "text": "Le brochet",
+          "correct": true
+        },
+        {
+          "text": "La truite",
+          "correct": true
+        },
+        {
+          "text": "Le thon"
+        }
+      ],
+      "explication": "Le brochet et la truite vivent en rivières et en lacs. Le thon et la sardine sont des poissons de mer."
+    },
+    {
+      "id": "an161",
+      "text": "Lesquels vivent en colonie très organisée ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La fourmi",
+          "correct": true
+        },
+        {
+          "text": "La coccinelle"
+        },
+        {
+          "text": "Le scorpion"
+        },
+        {
+          "text": "Le termite",
+          "correct": true
+        },
+        {
+          "text": "L'araignée"
+        },
+        {
+          "text": "L'abeille",
+          "correct": true
+        }
+      ],
+      "explication": "La fourmi, l'abeille et le termite sont des insectes sociaux, avec reine, ouvrières et soldats. Les autres vivent seuls."
+    },
+    {
+      "id": "an162",
+      "text": "Lesquels vivent à l'état sauvage en Amérique du Sud ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La girafe"
+        },
+        {
+          "text": "Le tamanoir",
+          "correct": true
+        },
+        {
+          "text": "Le kangourou"
+        },
+        {
+          "text": "Le lama",
+          "correct": true
+        },
+        {
+          "text": "Le panda"
+        },
+        {
+          "text": "Le jaguar",
+          "correct": true
+        }
+      ],
+      "explication": "Le lama, le jaguar et le tamanoir vivent en Amérique du Sud. La girafe est africaine, le panda chinois et le kangourou australien."
+    },
+    {
+      "id": "an163",
+      "text": "Lesquels sont des oiseaux migrateurs ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "L'oie cendrée",
+          "correct": true
+        },
+        {
+          "text": "La cigogne blanche",
+          "correct": true
+        },
+        {
+          "text": "L'hirondelle",
+          "correct": true
+        },
+        {
+          "text": "Le pigeon"
+        },
+        {
+          "text": "La perdrix"
+        },
+        {
+          "text": "Le moineau"
+        }
+      ],
+      "explication": "L'hirondelle, la cigogne et l'oie quittent l'Europe à l'automne. Le moineau, le pigeon et la perdrix restent toute l'année."
+    },
+    {
+      "id": "an164",
+      "text": "Lesquels ont le corps couvert d'écailles ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La carpe",
+          "correct": true
+        },
+        {
+          "text": "Le lézard",
+          "correct": true
+        },
+        {
+          "text": "Le chat"
+        },
+        {
+          "text": "Le serpent",
+          "correct": true
+        },
+        {
+          "text": "La grenouille"
+        },
+        {
+          "text": "L'escargot"
+        }
+      ],
+      "explication": "Le serpent, la carpe et le lézard ont des écailles. La grenouille a une peau lisse, le chat un pelage et l'escargot une coquille."
+    },
+    {
+      "id": "an165",
+      "text": "Lesquels peuvent changer de couleur pour se camoufler ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La seiche",
+          "correct": true
+        },
+        {
+          "text": "Le hérisson"
+        },
+        {
+          "text": "Le caméléon",
+          "correct": true
+        },
+        {
+          "text": "L'escargot"
+        },
+        {
+          "text": "Le lion"
+        },
+        {
+          "text": "La pieuvre",
+          "correct": true
+        }
+      ],
+      "explication": "Le caméléon, la pieuvre et la seiche modifient leur teinte grâce à des cellules pigmentaires de leur peau."
+    },
+    {
+      "id": "an166",
+      "text": "Lesquels mangent à la fois de la viande et des végétaux ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le corbeau",
+          "correct": true
+        },
+        {
+          "text": "Le lion"
+        },
+        {
+          "text": "La vache"
+        },
+        {
+          "text": "Le sanglier",
+          "correct": true
+        }
+      ],
+      "explication": "Le sanglier et le corbeau sont omnivores. Le lion est carnivore et la vache herbivore."
+    },
+    {
+      "id": "an167",
+      "text": "Lesquels vivent en montagne en Europe ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "L'aigle royal",
+          "correct": true
+        },
+        {
+          "text": "Le zèbre"
+        },
+        {
+          "text": "Le panda"
+        },
+        {
+          "text": "Le bouquetin",
+          "correct": true
+        },
+        {
+          "text": "Le chamois",
+          "correct": true
+        },
+        {
+          "text": "Le kangourou"
+        }
+      ],
+      "explication": "Le bouquetin, le chamois et l'aigle royal habitent les Alpes. Le zèbre, le kangourou et le panda vivent sur d'autres continents."
+    },
+    {
+      "id": "an168",
+      "text": "Lesquels sont des mollusques ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le calmar",
+          "correct": true
+        },
+        {
+          "text": "La crevette"
+        },
+        {
+          "text": "L'oursin"
+        },
+        {
+          "text": "Le crabe"
+        },
+        {
+          "text": "La moule",
+          "correct": true
+        },
+        {
+          "text": "L'escargot",
+          "correct": true
+        }
+      ],
+      "explication": "L'escargot, la moule et le calmar sont des mollusques. Crabe et crevette sont des crustacés, l'oursin un échinoderme."
     }
   ]
 }

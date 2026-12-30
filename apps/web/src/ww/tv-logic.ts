@@ -19,8 +19,8 @@ export function ovalPos(i: number, n: number): { x: number; y: number } {
 }
 
 /** Taille des sièges selon le nombre de joueurs (jamais de débordement de 6 à 20). */
-export type SeatSize = "lg" | "md" | "sm" | "xs";
-export const seatSize = (n: number): SeatSize => (n <= 8 ? "lg" : n <= 12 ? "md" : n <= 16 ? "sm" : "xs");
+export type SeatSize = "lg" | "md" | "sm" | "xs" | "xxs";
+export const seatSize = (n: number): SeatSize => (n <= 8 ? "lg" : n <= 12 ? "md" : n <= 16 ? "sm" : n <= 20 ? "xs" : "xxs");
 
 /** Pastilles de votants sous un joueur : 4 au plus jusqu'à 12 joueurs, 3 au-delà, puis « +N ». */
 export function foldVoters(ids: string[], players: number): { shown: string[]; more: number } {

@@ -10,9 +10,15 @@
       "text": "Le Danube traverse la ville de Vienne.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le Danube traverse Vienne, qu'il longe au nord-est du centre historique, avec le Donaukanal, un bras du fleuve, tout près du cœur de la ville."
     },
     {
       "id": "eu02",
@@ -20,33 +26,65 @@
       "image": "/quiz/europe-capitales/eu02.png",
       "seconds": 20,
       "choices": [
-        {"text": "La Belgique"},
-        {"text": "Les Pays-Bas", "correct": true},
-        {"text": "L'Autriche"},
-        {"text": "L'Allemagne"}
-      ]
+        {
+          "text": "La Belgique"
+        },
+        {
+          "text": "Les Pays-Bas",
+          "correct": true
+        },
+        {
+          "text": "L'Autriche"
+        },
+        {
+          "text": "L'Allemagne"
+        }
+      ],
+      "explication": "Le drapeau néerlandais est un tricolore horizontal rouge, blanc et bleu ; celui de la Belgique est vertical noir-jaune-rouge."
     },
     {
       "id": "eu03",
       "text": "Dans lesquels de ces pays le français est-il langue officielle ?",
       "seconds": 25,
       "choices": [
-        {"text": "l'Autriche"},
-        {"text": "la Suisse", "correct": true},
-        {"text": "le Luxembourg", "correct": true},
-        {"text": "les Pays-Bas"},
-        {"text": "la Belgique", "correct": true},
-        {"text": "le Danemark"}
-      ]
+        {
+          "text": "l'Autriche"
+        },
+        {
+          "text": "la Suisse",
+          "correct": true
+        },
+        {
+          "text": "le Luxembourg",
+          "correct": true
+        },
+        {
+          "text": "les Pays-Bas"
+        },
+        {
+          "text": "la Belgique",
+          "correct": true
+        },
+        {
+          "text": "le Danemark"
+        }
+      ],
+      "explication": "Le français est officiel en Suisse, au Luxembourg et en Belgique. Aux Pays-Bas, en Autriche et au Danemark, il ne l'est pas."
     },
     {
       "id": "eu04",
       "text": "Lisbonne est la capitale de l'Espagne.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Lisbonne est la capitale du Portugal ; celle de l'Espagne est Madrid."
     },
     {
       "id": "eu05",
@@ -54,51 +92,95 @@
       "image": "/quiz/europe-capitales/eu05.png",
       "seconds": 20,
       "choices": [
-        {"text": "La Belgique", "correct": true},
-        {"text": "L'Allemagne"},
-        {"text": "La Roumanie"},
-        {"text": "L'Italie"}
-      ]
+        {
+          "text": "La Belgique",
+          "correct": true
+        },
+        {
+          "text": "L'Allemagne"
+        },
+        {
+          "text": "La Roumanie"
+        },
+        {
+          "text": "L'Italie"
+        }
+      ],
+      "explication": "Le drapeau belge est un tricolore vertical noir, jaune et rouge, aux couleurs des armes du duché de Brabant."
     },
     {
       "id": "eu06",
       "text": "La Suisse compte quatre langues nationales.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "La Suisse a quatre langues nationales : l'allemand, le français, l'italien et le romanche."
     },
     {
       "id": "eu07",
       "text": "Lesquels de ces pays n'ont aucun accès à la mer ?",
       "seconds": 25,
       "choices": [
-        {"text": "la Hongrie", "correct": true},
-        {"text": "la Suisse", "correct": true},
-        {"text": "le Luxembourg", "correct": true},
-        {"text": "la Grèce"},
-        {"text": "la Pologne"},
-        {"text": "la Croatie"}
-      ]
+        {
+          "text": "la Hongrie",
+          "correct": true
+        },
+        {
+          "text": "la Suisse",
+          "correct": true
+        },
+        {
+          "text": "le Luxembourg",
+          "correct": true
+        },
+        {
+          "text": "la Grèce"
+        },
+        {
+          "text": "la Pologne"
+        },
+        {
+          "text": "la Croatie"
+        }
+      ],
+      "explication": "La Hongrie, la Suisse et le Luxembourg sont enclavés. La Grèce, la Pologne et la Croatie ont chacune une côte maritime."
     },
     {
       "id": "eu08",
       "text": "Le Vatican est le plus petit État du monde.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le Vatican couvre environ 0,44 km² : c'est le plus petit État souverain du monde, devant Monaco."
     },
     {
       "id": "eu09",
       "text": "Le Tage traverse la ville de Lisbonne.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le Tage se jette dans l'Atlantique par un large estuaire à Lisbonne, que la ville borde sur sa rive nord."
     },
     {
       "id": "eu10",
@@ -106,33 +188,63 @@
       "image": "/quiz/europe-capitales/eu10.png",
       "seconds": 25,
       "choices": [
-        {"text": "L'Estonie"},
-        {"text": "La Suède", "correct": true},
-        {"text": "La Finlande"},
-        {"text": "La Norvège"},
-        {"text": "L'Islande"},
-        {"text": "Le Danemark"}
-      ]
+        {
+          "text": "L'Estonie"
+        },
+        {
+          "text": "La Suède",
+          "correct": true
+        },
+        {
+          "text": "La Finlande"
+        },
+        {
+          "text": "La Norvège"
+        },
+        {
+          "text": "L'Islande"
+        },
+        {
+          "text": "Le Danemark"
+        }
+      ],
+      "explication": "Le drapeau suédois est bleu à croix jaune scandinave ; celui de la Finlande est blanc à croix bleue, celui de la Norvège rouge."
     },
     {
       "id": "eu11",
       "text": "L'Islande est située dans l'océan Atlantique.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "L'Islande est une île volcanique du nord de l'océan Atlantique, sur la dorsale médio-atlantique."
     },
     {
       "id": "eu13",
       "text": "Quelle est la capitale de la Suède ?",
       "seconds": 15,
       "choices": [
-        {"text": "Copenhague"},
-        {"text": "Oslo"},
-        {"text": "Helsinki"},
-        {"text": "Stockholm", "correct": true}
-      ]
+        {
+          "text": "Copenhague"
+        },
+        {
+          "text": "Oslo"
+        },
+        {
+          "text": "Helsinki"
+        },
+        {
+          "text": "Stockholm",
+          "correct": true
+        }
+      ],
+      "explication": "Stockholm, bâtie sur des îles entre le lac Mälar et la mer Baltique, est la capitale de la Suède."
     },
     {
       "id": "eu14",
@@ -140,44 +252,86 @@
       "image": "/quiz/europe-capitales/eu14.png",
       "seconds": 17,
       "choices": [
-        {"text": "La Grèce"},
-        {"text": "La Finlande", "correct": true},
-        {"text": "La Suède"}
-      ]
+        {
+          "text": "La Grèce"
+        },
+        {
+          "text": "La Finlande",
+          "correct": true
+        },
+        {
+          "text": "La Suède"
+        }
+      ],
+      "explication": "Le drapeau finlandais est blanc à croix bleue nordique, symbolisant les lacs et la neige du pays."
     },
     {
       "id": "eu15",
       "text": "Quelle est la capitale de la Pologne ?",
       "seconds": 12,
       "choices": [
-        {"text": "Varsovie", "correct": true},
-        {"text": "Cracovie"},
-        {"text": "Gdansk"}
-      ]
+        {
+          "text": "Varsovie",
+          "correct": true
+        },
+        {
+          "text": "Cracovie"
+        },
+        {
+          "text": "Gdansk"
+        }
+      ],
+      "explication": "Varsovie est la capitale polonaise depuis la fin du XVIe siècle ; Cracovie l'avait été auparavant."
     },
     {
       "id": "eu16",
       "text": "Lesquels de ces pays sont des îles ?",
       "seconds": 25,
       "choices": [
-        {"text": "Malte", "correct": true},
-        {"text": "l'Islande", "correct": true},
-        {"text": "la Belgique"},
-        {"text": "la Norvège"},
-        {"text": "l'Irlande", "correct": true},
-        {"text": "le Portugal"}
-      ]
+        {
+          "text": "Malte",
+          "correct": true
+        },
+        {
+          "text": "l'Islande",
+          "correct": true
+        },
+        {
+          "text": "la Belgique"
+        },
+        {
+          "text": "la Norvège"
+        },
+        {
+          "text": "l'Irlande",
+          "correct": true
+        },
+        {
+          "text": "le Portugal"
+        }
+      ],
+      "explication": "Malte, l'Islande et l'Irlande sont des îles. La Belgique, la Norvège et le Portugal sont rattachés au continent."
     },
     {
       "id": "eu17",
       "text": "Quelle est la capitale de l'Autriche ?",
       "seconds": 15,
       "choices": [
-        {"text": "Vienne", "correct": true},
-        {"text": "Salzbourg"},
-        {"text": "Graz"},
-        {"text": "Innsbruck"}
-      ]
+        {
+          "text": "Vienne",
+          "correct": true
+        },
+        {
+          "text": "Salzbourg"
+        },
+        {
+          "text": "Graz"
+        },
+        {
+          "text": "Innsbruck"
+        }
+      ],
+      "explication": "Vienne est la capitale et la plus grande ville d'Autriche ; Salzbourg, Graz et Innsbruck sont des villes régionales."
     },
     {
       "id": "eu18",
@@ -185,54 +339,103 @@
       "image": "/quiz/europe-capitales/eu18.png",
       "seconds": 20,
       "choices": [
-        {"text": "La Pologne"},
-        {"text": "La Hongrie"},
-        {"text": "La Lettonie"},
-        {"text": "L'Autriche", "correct": true}
-      ]
+        {
+          "text": "La Pologne"
+        },
+        {
+          "text": "La Hongrie"
+        },
+        {
+          "text": "La Lettonie"
+        },
+        {
+          "text": "L'Autriche",
+          "correct": true
+        }
+      ],
+      "explication": "Le drapeau autrichien est un tricolore horizontal rouge, blanc, rouge, l'un des plus anciens drapeaux d'Europe."
     },
     {
       "id": "eu19",
       "text": "Quelle est la capitale de la Hongrie ?",
       "seconds": 15,
       "choices": [
-        {"text": "Szeged"},
-        {"text": "Budapest", "correct": true},
-        {"text": "Debrecen"},
-        {"text": "Pécs"}
-      ]
+        {
+          "text": "Szeged"
+        },
+        {
+          "text": "Budapest",
+          "correct": true
+        },
+        {
+          "text": "Debrecen"
+        },
+        {
+          "text": "Pécs"
+        }
+      ],
+      "explication": "Budapest est née en 1873 de la réunion de Buda, Óbuda et Pest, de part et d'autre du Danube."
     },
     {
       "id": "eu20",
       "text": "Quelle est la capitale de l'Irlande ?",
       "seconds": 15,
       "choices": [
-        {"text": "Galway"},
-        {"text": "Cork"},
-        {"text": "Dublin", "correct": true},
-        {"text": "Belfast"}
-      ]
+        {
+          "text": "Galway"
+        },
+        {
+          "text": "Cork"
+        },
+        {
+          "text": "Dublin",
+          "correct": true
+        },
+        {
+          "text": "Belfast"
+        }
+      ],
+      "explication": "Dublin, sur la mer d'Irlande, est la capitale de la République d'Irlande ; Belfast est celle de l'Irlande du Nord."
     },
     {
       "id": "eu21",
       "text": "Lesquels de ces pays sont des pays nordiques ?",
       "seconds": 25,
       "choices": [
-        {"text": "l'Allemagne"},
-        {"text": "l'Islande", "correct": true},
-        {"text": "la Finlande", "correct": true},
-        {"text": "la Pologne"}
-      ]
+        {
+          "text": "l'Allemagne"
+        },
+        {
+          "text": "l'Islande",
+          "correct": true
+        },
+        {
+          "text": "la Finlande",
+          "correct": true
+        },
+        {
+          "text": "la Pologne"
+        }
+      ],
+      "explication": "L'Islande et la Finlande sont des pays nordiques. L'Allemagne et la Pologne appartiennent à l'Europe centrale."
     },
     {
       "id": "eu22",
       "text": "Quelle est la capitale de la Grèce ?",
       "seconds": 12,
       "choices": [
-        {"text": "Thessalonique"},
-        {"text": "Athènes", "correct": true},
-        {"text": "Patras"}
-      ]
+        {
+          "text": "Thessalonique"
+        },
+        {
+          "text": "Athènes",
+          "correct": true
+        },
+        {
+          "text": "Patras"
+        }
+      ],
+      "explication": "Athènes, capitale de la Grèce, doit son nom à la déesse Athéna et abrite l'Acropole."
     },
     {
       "id": "eu23",
@@ -240,33 +443,63 @@
       "image": "/quiz/europe-capitales/eu23.png",
       "seconds": 20,
       "choices": [
-        {"text": "La Pologne", "correct": true},
-        {"text": "La Hongrie"},
-        {"text": "La Lettonie"},
-        {"text": "L'Autriche"}
-      ]
+        {
+          "text": "La Pologne",
+          "correct": true
+        },
+        {
+          "text": "La Hongrie"
+        },
+        {
+          "text": "La Lettonie"
+        },
+        {
+          "text": "L'Autriche"
+        }
+      ],
+      "explication": "Le drapeau polonais est bicolore horizontal : blanc en haut, rouge en bas. Celui de la Hongrie est un tricolore rouge, blanc, vert."
     },
     {
       "id": "eu24",
       "text": "Quelle est la capitale de la Finlande ?",
       "seconds": 15,
       "choices": [
-        {"text": "Tallinn"},
-        {"text": "Helsinki", "correct": true},
-        {"text": "Turku"},
-        {"text": "Riga"}
-      ]
+        {
+          "text": "Tallinn"
+        },
+        {
+          "text": "Helsinki",
+          "correct": true
+        },
+        {
+          "text": "Turku"
+        },
+        {
+          "text": "Riga"
+        }
+      ],
+      "explication": "Helsinki, sur le golfe de Finlande, est la capitale de la Finlande ; Tallinn est celle de l'Estonie, Riga celle de la Lettonie."
     },
     {
       "id": "eu26",
       "text": "Quelle est la capitale de la Norvège ?",
       "seconds": 15,
       "choices": [
-        {"text": "Stavanger"},
-        {"text": "Trondheim"},
-        {"text": "Oslo", "correct": true},
-        {"text": "Bergen"}
-      ]
+        {
+          "text": "Stavanger"
+        },
+        {
+          "text": "Trondheim"
+        },
+        {
+          "text": "Oslo",
+          "correct": true
+        },
+        {
+          "text": "Bergen"
+        }
+      ],
+      "explication": "Oslo, au fond de l'Oslofjord, est la capitale de la Norvège ; Bergen en est la deuxième ville."
     },
     {
       "id": "eu27",
@@ -274,59 +507,119 @@
       "image": "/quiz/europe-capitales/eu27.png",
       "seconds": 20,
       "choices": [
-        {"text": "L'Italie"},
-        {"text": "La Bulgarie"},
-        {"text": "La Pologne"},
-        {"text": "La Hongrie", "correct": true}
-      ]
+        {
+          "text": "L'Italie"
+        },
+        {
+          "text": "La Bulgarie"
+        },
+        {
+          "text": "La Pologne"
+        },
+        {
+          "text": "La Hongrie",
+          "correct": true
+        }
+      ],
+      "explication": "Le drapeau hongrois est un tricolore horizontal rouge, blanc et vert."
     },
     {
       "id": "eu28",
       "text": "Quelle est la capitale de la République tchèque ?",
       "seconds": 15,
       "choices": [
-        {"text": "Prague", "correct": true},
-        {"text": "Bratislava"},
-        {"text": "Brno"},
-        {"text": "Ostrava"}
-      ]
+        {
+          "text": "Prague",
+          "correct": true
+        },
+        {
+          "text": "Bratislava"
+        },
+        {
+          "text": "Brno"
+        },
+        {
+          "text": "Ostrava"
+        }
+      ],
+      "explication": "Prague, sur la Vltava, est la capitale tchèque ; Bratislava est celle de la Slovaquie voisine."
     },
     {
       "id": "eu29",
       "text": "Quelle est la capitale de la Roumanie ?",
       "seconds": 15,
       "choices": [
-        {"text": "Sofia"},
-        {"text": "Timișoara"},
-        {"text": "Cluj-Napoca"},
-        {"text": "Bucarest", "correct": true}
-      ]
+        {
+          "text": "Sofia"
+        },
+        {
+          "text": "Timișoara"
+        },
+        {
+          "text": "Cluj-Napoca"
+        },
+        {
+          "text": "Bucarest",
+          "correct": true
+        }
+      ],
+      "explication": "Bucarest est la capitale et la plus grande ville de Roumanie ; Sofia est celle de la Bulgarie."
     },
     {
       "id": "eu30",
       "text": "Lesquelles de ces villes sont traversées par le Danube ?",
       "seconds": 25,
       "choices": [
-        {"text": "Berlin"},
-        {"text": "Vienne", "correct": true},
-        {"text": "Budapest", "correct": true},
-        {"text": "Varsovie"},
-        {"text": "Prague"},
-        {"text": "Belgrade", "correct": true}
-      ]
+        {
+          "text": "Berlin"
+        },
+        {
+          "text": "Vienne",
+          "correct": true
+        },
+        {
+          "text": "Budapest",
+          "correct": true
+        },
+        {
+          "text": "Varsovie"
+        },
+        {
+          "text": "Prague"
+        },
+        {
+          "text": "Belgrade",
+          "correct": true
+        }
+      ],
+      "explication": "Le Danube traverse Vienne, Budapest et Belgrade. Berlin est sur la Spree, Varsovie sur la Vistule, Prague sur la Vltava."
     },
     {
       "id": "eu31",
       "text": "Quelle est la capitale de la Lituanie ?",
       "seconds": 20,
       "choices": [
-        {"text": "Riga"},
-        {"text": "Minsk"},
-        {"text": "Kaunas"},
-        {"text": "Varsovie"},
-        {"text": "Tallinn"},
-        {"text": "Vilnius", "correct": true}
-      ]
+        {
+          "text": "Riga"
+        },
+        {
+          "text": "Minsk"
+        },
+        {
+          "text": "Kaunas"
+        },
+        {
+          "text": "Varsovie"
+        },
+        {
+          "text": "Tallinn"
+        },
+        {
+          "text": "Vilnius",
+          "correct": true
+        }
+      ],
+      "explication": "Vilnius est la capitale de la Lituanie. Riga et Tallinn sont celles des deux autres pays baltes, Kaunas une grande ville lituanienne."
     },
     {
       "id": "eu32",
@@ -334,47 +627,95 @@
       "image": "/quiz/europe-capitales/eu32.png",
       "seconds": 20,
       "choices": [
-        {"text": "La Pologne"},
-        {"text": "La Bulgarie"},
-        {"text": "La Roumanie", "correct": true},
-        {"text": "La Hongrie"}
-      ]
+        {
+          "text": "La Pologne"
+        },
+        {
+          "text": "La Bulgarie"
+        },
+        {
+          "text": "La Roumanie",
+          "correct": true
+        },
+        {
+          "text": "La Hongrie"
+        }
+      ],
+      "explication": "Le drapeau roumain est un tricolore vertical bleu, jaune et rouge ; celui du Tchad lui ressemble presque à l'identique."
     },
     {
       "id": "eu33",
       "text": "Quelle est la capitale de la Slovaquie ?",
       "seconds": 20,
       "choices": [
-        {"text": "Bratislava", "correct": true},
-        {"text": "Budapest"},
-        {"text": "Vienne"},
-        {"text": "Ljubljana"},
-        {"text": "Zagreb"},
-        {"text": "Prague"}
-      ]
+        {
+          "text": "Bratislava",
+          "correct": true
+        },
+        {
+          "text": "Budapest"
+        },
+        {
+          "text": "Vienne"
+        },
+        {
+          "text": "Ljubljana"
+        },
+        {
+          "text": "Zagreb"
+        },
+        {
+          "text": "Prague"
+        }
+      ],
+      "explication": "Bratislava, sur le Danube près de l'Autriche et de la Hongrie, est la capitale slovaque depuis l'indépendance de 1993."
     },
     {
       "id": "eu34",
       "text": "Lesquels de ces pays bordent la mer Baltique ?",
       "seconds": 25,
       "choices": [
-        {"text": "la Suède", "correct": true},
-        {"text": "la Norvège"},
-        {"text": "l'Autriche"},
-        {"text": "l'Allemagne", "correct": true},
-        {"text": "la Pologne", "correct": true},
-        {"text": "la Hongrie"}
-      ]
+        {
+          "text": "la Suède",
+          "correct": true
+        },
+        {
+          "text": "la Norvège"
+        },
+        {
+          "text": "l'Autriche"
+        },
+        {
+          "text": "l'Allemagne",
+          "correct": true
+        },
+        {
+          "text": "la Pologne",
+          "correct": true
+        },
+        {
+          "text": "la Hongrie"
+        }
+      ],
+      "explication": "La Suède, l'Allemagne et la Pologne ont une côte sur la Baltique. La Norvège donne sur la mer du Nord, l'Autriche et la Hongrie sont enclavées."
     },
     {
       "id": "eu35",
       "text": "Quel fleuve traverse Londres ?",
       "seconds": 12,
       "choices": [
-        {"text": "la Severn"},
-        {"text": "la Tyne"},
-        {"text": "la Tamise", "correct": true}
-      ]
+        {
+          "text": "la Severn"
+        },
+        {
+          "text": "la Tyne"
+        },
+        {
+          "text": "la Tamise",
+          "correct": true
+        }
+      ],
+      "explication": "La Tamise traverse Londres avant de se jeter dans la mer du Nord, par un large estuaire."
     },
     {
       "id": "eu36",
@@ -382,33 +723,63 @@
       "image": "/quiz/europe-capitales/eu36.png",
       "seconds": 20,
       "choices": [
-        {"text": "L'Italie"},
-        {"text": "L'Irlande", "correct": true},
-        {"text": "La Lituanie"},
-        {"text": "La Bulgarie"}
-      ]
+        {
+          "text": "L'Italie"
+        },
+        {
+          "text": "L'Irlande",
+          "correct": true
+        },
+        {
+          "text": "La Lituanie"
+        },
+        {
+          "text": "La Bulgarie"
+        }
+      ],
+      "explication": "Le drapeau irlandais est un tricolore vertical vert, blanc, orange ; il se distingue du drapeau italien par son orange."
     },
     {
       "id": "eu37",
       "text": "Quel fleuve traverse Rome ?",
       "seconds": 15,
       "choices": [
-        {"text": "le Tibre", "correct": true},
-        {"text": "le Pô"},
-        {"text": "l'Arno"},
-        {"text": "l'Adige"}
-      ]
+        {
+          "text": "le Tibre",
+          "correct": true
+        },
+        {
+          "text": "le Pô"
+        },
+        {
+          "text": "l'Arno"
+        },
+        {
+          "text": "l'Adige"
+        }
+      ],
+      "explication": "Le Tibre traverse Rome ; selon la légende, Romulus et Rémus furent recueillis sur ses rives."
     },
     {
       "id": "eu38",
       "text": "Quel fleuve traverse Berlin ?",
       "seconds": 15,
       "choices": [
-        {"text": "l'Oder"},
-        {"text": "la Spree", "correct": true},
-        {"text": "l'Elbe"},
-        {"text": "le Main"}
-      ]
+        {
+          "text": "l'Oder"
+        },
+        {
+          "text": "la Spree",
+          "correct": true
+        },
+        {
+          "text": "l'Elbe"
+        },
+        {
+          "text": "le Main"
+        }
+      ],
+      "explication": "La Spree traverse Berlin et se jette dans la Havel à Spandau, quartier de l'ouest de la ville."
     },
     {
       "id": "eu39",
@@ -416,33 +787,63 @@
       "image": "/quiz/europe-capitales/eu39.png",
       "seconds": 20,
       "choices": [
-        {"text": "La Bulgarie"},
-        {"text": "L'Estonie"},
-        {"text": "La Lituanie", "correct": true},
-        {"text": "La Hongrie"}
-      ]
+        {
+          "text": "La Bulgarie"
+        },
+        {
+          "text": "L'Estonie"
+        },
+        {
+          "text": "La Lituanie",
+          "correct": true
+        },
+        {
+          "text": "La Hongrie"
+        }
+      ],
+      "explication": "Le drapeau lituanien est un tricolore horizontal jaune, vert et rouge ; celui de l'Estonie est bleu, noir et blanc."
     },
     {
       "id": "eu40",
       "text": "Quel fleuve traverse Prague ?",
       "seconds": 15,
       "choices": [
-        {"text": "l'Elbe"},
-        {"text": "l'Oder"},
-        {"text": "le Danube"},
-        {"text": "la Vltava", "correct": true}
-      ]
+        {
+          "text": "l'Elbe"
+        },
+        {
+          "text": "l'Oder"
+        },
+        {
+          "text": "le Danube"
+        },
+        {
+          "text": "la Vltava",
+          "correct": true
+        }
+      ],
+      "explication": "La Vltava, plus long fleuve tchèque, traverse Prague, où le pont Charles l'enjambe."
     },
     {
       "id": "eu42",
       "text": "Quel fleuve traverse Varsovie ?",
       "seconds": 15,
       "choices": [
-        {"text": "le Niémen"},
-        {"text": "l'Oder"},
-        {"text": "la Vistule", "correct": true},
-        {"text": "la Daugava"}
-      ]
+        {
+          "text": "le Niémen"
+        },
+        {
+          "text": "l'Oder"
+        },
+        {
+          "text": "la Vistule",
+          "correct": true
+        },
+        {
+          "text": "la Daugava"
+        }
+      ],
+      "explication": "La Vistule, plus long fleuve de Pologne, traverse Varsovie avant de se jeter dans la Baltique près de Gdansk."
     },
     {
       "id": "eu43",
@@ -450,44 +851,85 @@
       "image": "/quiz/europe-capitales/eu43.png",
       "seconds": 20,
       "choices": [
-        {"text": "L'Allemagne"},
-        {"text": "Le Luxembourg", "correct": true},
-        {"text": "L'Autriche"},
-        {"text": "La Suède"}
-      ]
+        {
+          "text": "L'Allemagne"
+        },
+        {
+          "text": "Le Luxembourg",
+          "correct": true
+        },
+        {
+          "text": "L'Autriche"
+        },
+        {
+          "text": "La Suède"
+        }
+      ],
+      "explication": "Le drapeau luxembourgeois est un tricolore horizontal rouge, blanc, bleu clair, proche du drapeau néerlandais."
     },
     {
       "id": "eu44",
       "text": "Quel fleuve naît dans les Alpes suisses et se jette dans la mer du Nord ?",
       "seconds": 15,
       "choices": [
-        {"text": "la Loire"},
-        {"text": "le Rhône"},
-        {"text": "le Rhin", "correct": true},
-        {"text": "le Danube"}
-      ]
+        {
+          "text": "la Loire"
+        },
+        {
+          "text": "le Rhône"
+        },
+        {
+          "text": "le Rhin",
+          "correct": true
+        },
+        {
+          "text": "le Danube"
+        }
+      ],
+      "explication": "Le Rhin naît dans les Alpes suisses, longe Bâle, Strasbourg et Cologne, puis se jette dans la mer du Nord aux Pays-Bas."
     },
     {
       "id": "eu45",
       "text": "Lesquels de ces pays bordent la Méditerranée ?",
       "seconds": 25,
       "choices": [
-        {"text": "le Portugal"},
-        {"text": "l'Allemagne"},
-        {"text": "la Grèce", "correct": true},
-        {"text": "l'Espagne", "correct": true}
-      ]
+        {
+          "text": "le Portugal"
+        },
+        {
+          "text": "l'Allemagne"
+        },
+        {
+          "text": "la Grèce",
+          "correct": true
+        },
+        {
+          "text": "l'Espagne",
+          "correct": true
+        }
+      ],
+      "explication": "La Grèce et l'Espagne ont des côtes méditerranéennes. Le Portugal ne donne que sur l'Atlantique, l'Allemagne sur la mer du Nord et la Baltique."
     },
     {
       "id": "eu46",
       "text": "Quel est le plus long fleuve d'Europe ?",
       "seconds": 15,
       "choices": [
-        {"text": "la Volga", "correct": true},
-        {"text": "le Danube"},
-        {"text": "la Loire"},
-        {"text": "le Rhin"}
-      ]
+        {
+          "text": "la Volga",
+          "correct": true
+        },
+        {
+          "text": "le Danube"
+        },
+        {
+          "text": "la Loire"
+        },
+        {
+          "text": "le Rhin"
+        }
+      ],
+      "explication": "La Volga mesure environ 3 530 km et se jette dans la mer Caspienne : c'est le plus long fleuve d'Europe."
     },
     {
       "id": "eu47",
@@ -495,56 +937,110 @@
       "image": "/quiz/europe-capitales/eu47.png",
       "seconds": 20,
       "choices": [
-        {"text": "La Norvège", "correct": true},
-        {"text": "Le Danemark"},
-        {"text": "L'Islande"},
-        {"text": "La Finlande"}
-      ]
+        {
+          "text": "La Norvège",
+          "correct": true
+        },
+        {
+          "text": "Le Danemark"
+        },
+        {
+          "text": "L'Islande"
+        },
+        {
+          "text": "La Finlande"
+        }
+      ],
+      "explication": "Le drapeau norvégien est rouge à croix bleue bordée de blanc ; celui du Danemark est rouge à croix blanche."
     },
     {
       "id": "eu48",
       "text": "Quelle mer sépare l'Italie des Balkans ?",
       "seconds": 15,
       "choices": [
-        {"text": "la mer du Nord"},
-        {"text": "l'Adriatique", "correct": true},
-        {"text": "la mer Égée"},
-        {"text": "la mer Noire"}
-      ]
+        {
+          "text": "la mer du Nord"
+        },
+        {
+          "text": "l'Adriatique",
+          "correct": true
+        },
+        {
+          "text": "la mer Égée"
+        },
+        {
+          "text": "la mer Noire"
+        }
+      ],
+      "explication": "L'Adriatique s'étend entre la côte est italienne et les côtes de Slovénie, Croatie, Bosnie, Monténégro et Albanie."
     },
     {
       "id": "eu49",
       "text": "Lesquelles de ces villes sont des capitales ?",
       "seconds": 25,
       "choices": [
-        {"text": "Barcelone"},
-        {"text": "Varsovie", "correct": true},
-        {"text": "Genève"},
-        {"text": "Milan"},
-        {"text": "Madrid", "correct": true},
-        {"text": "Rome", "correct": true}
-      ]
+        {
+          "text": "Barcelone"
+        },
+        {
+          "text": "Varsovie",
+          "correct": true
+        },
+        {
+          "text": "Genève"
+        },
+        {
+          "text": "Milan"
+        },
+        {
+          "text": "Madrid",
+          "correct": true
+        },
+        {
+          "text": "Rome",
+          "correct": true
+        }
+      ],
+      "explication": "Varsovie, Madrid et Rome sont des capitales. Barcelone, Genève et Milan ne le sont pas : les capitales sont Madrid, Berne et Rome."
     },
     {
       "id": "eu50",
       "text": "Quelle mer se trouve entre la Grèce et la Turquie ?",
       "seconds": 12,
       "choices": [
-        {"text": "l'Adriatique"},
-        {"text": "la mer Égée", "correct": true},
-        {"text": "la mer Noire"}
-      ]
+        {
+          "text": "l'Adriatique"
+        },
+        {
+          "text": "la mer Égée",
+          "correct": true
+        },
+        {
+          "text": "la mer Noire"
+        }
+      ],
+      "explication": "La mer Égée, bras de la Méditerranée, borde les côtes orientales de la Grèce et occidentales de la Turquie."
     },
     {
       "id": "eu51",
       "text": "Quelle mer borde les côtes de la Pologne et de la Lituanie ?",
       "seconds": 15,
       "choices": [
-        {"text": "l'Adriatique"},
-        {"text": "la mer Noire"},
-        {"text": "la mer du Nord"},
-        {"text": "la mer Baltique", "correct": true}
-      ]
+        {
+          "text": "l'Adriatique"
+        },
+        {
+          "text": "la mer Noire"
+        },
+        {
+          "text": "la mer du Nord"
+        },
+        {
+          "text": "la mer Baltique",
+          "correct": true
+        }
+      ],
+      "explication": "La Baltique baigne la Pologne et la Lituanie, comme la Lettonie, l'Estonie, la Suède, la Finlande ou l'Allemagne."
     },
     {
       "id": "eu52",
@@ -552,31 +1048,57 @@
       "image": "/quiz/europe-capitales/eu52.png",
       "seconds": 20,
       "choices": [
-        {"text": "La Suède"},
-        {"text": "La Norvège"},
-        {"text": "La Finlande"},
-        {"text": "La Grèce", "correct": true}
-      ]
+        {
+          "text": "La Suède"
+        },
+        {
+          "text": "La Norvège"
+        },
+        {
+          "text": "La Finlande"
+        },
+        {
+          "text": "La Grèce",
+          "correct": true
+        }
+      ],
+      "explication": "Le drapeau grec compte neuf bandes bleues et blanches et une croix blanche sur fond bleu dans le coin."
     },
     {
       "id": "eu53",
       "text": "Quel détroit sépare l'Espagne du Maroc ?",
       "seconds": 12,
       "choices": [
-        {"text": "Gibraltar", "correct": true},
-        {"text": "le Bosphore"},
-        {"text": "Messine"}
-      ]
+        {
+          "text": "Gibraltar",
+          "correct": true
+        },
+        {
+          "text": "le Bosphore"
+        },
+        {
+          "text": "Messine"
+        }
+      ],
+      "explication": "Le détroit de Gibraltar, large de 14 km au plus étroit, relie la Méditerranée à l'Atlantique entre l'Espagne et le Maroc."
     },
     {
       "id": "eu55",
       "text": "Quelle est la plus grande île de la Méditerranée ?",
       "seconds": 12,
       "choices": [
-        {"text": "la Sardaigne"},
-        {"text": "la Corse"},
-        {"text": "la Sicile", "correct": true}
-      ]
+        {
+          "text": "la Sardaigne"
+        },
+        {
+          "text": "la Corse"
+        },
+        {
+          "text": "la Sicile",
+          "correct": true
+        }
+      ],
+      "explication": "La Sicile couvre environ 25 700 km² : c'est la plus grande île de Méditerranée, devant la Sardaigne."
     },
     {
       "id": "eu56",
@@ -584,44 +1106,85 @@
       "image": "/quiz/europe-capitales/eu56.png",
       "seconds": 20,
       "choices": [
-        {"text": "Le Danemark"},
-        {"text": "L'Autriche"},
-        {"text": "La Norvège"},
-        {"text": "La Suisse", "correct": true}
-      ]
+        {
+          "text": "Le Danemark"
+        },
+        {
+          "text": "L'Autriche"
+        },
+        {
+          "text": "La Norvège"
+        },
+        {
+          "text": "La Suisse",
+          "correct": true
+        }
+      ],
+      "explication": "Le drapeau suisse est l'un des deux seuls drapeaux nationaux carrés, avec celui du Vatican ; sa croix blanche est sur fond rouge."
     },
     {
       "id": "eu57",
       "text": "Dans quelle ville se trouve la Sagrada Família ?",
       "seconds": 15,
       "choices": [
-        {"text": "Barcelone", "correct": true},
-        {"text": "Séville"},
-        {"text": "Madrid"},
-        {"text": "Lisbonne"}
-      ]
+        {
+          "text": "Barcelone",
+          "correct": true
+        },
+        {
+          "text": "Séville"
+        },
+        {
+          "text": "Madrid"
+        },
+        {
+          "text": "Lisbonne"
+        }
+      ],
+      "explication": "La Sagrada Família, basilique conçue par Antoni Gaudí, est en construction depuis 1882 à Barcelone."
     },
     {
       "id": "eu58",
       "text": "Lesquels de ces pays sont des micro-États ?",
       "seconds": 25,
       "choices": [
-        {"text": "Andorre", "correct": true},
-        {"text": "la Belgique"},
-        {"text": "Monaco", "correct": true},
-        {"text": "la Slovénie"}
-      ]
+        {
+          "text": "Andorre",
+          "correct": true
+        },
+        {
+          "text": "la Belgique"
+        },
+        {
+          "text": "Monaco",
+          "correct": true
+        },
+        {
+          "text": "la Slovénie"
+        }
+      ],
+      "explication": "Andorre et Monaco sont des micro-États. La Belgique et la Slovénie sont des petits pays, mais pas des micro-États."
     },
     {
       "id": "eu59",
       "text": "Dans quelle ville se trouve la statue de la Petite Sirène ?",
       "seconds": 15,
       "choices": [
-        {"text": "Stockholm"},
-        {"text": "Copenhague", "correct": true},
-        {"text": "Amsterdam"},
-        {"text": "Oslo"}
-      ]
+        {
+          "text": "Stockholm"
+        },
+        {
+          "text": "Copenhague",
+          "correct": true
+        },
+        {
+          "text": "Amsterdam"
+        },
+        {
+          "text": "Oslo"
+        }
+      ],
+      "explication": "La Petite Sirène, d'après Andersen, est assise sur un rocher du port de Copenhague depuis 1913."
     },
     {
       "id": "eu60",
@@ -629,54 +1192,103 @@
       "image": "/quiz/europe-capitales/eu60.png",
       "seconds": 20,
       "choices": [
-        {"text": "La Hongrie"},
-        {"text": "L'Italie", "correct": true},
-        {"text": "L'Irlande"},
-        {"text": "Le Mexique"}
-      ]
+        {
+          "text": "La Hongrie"
+        },
+        {
+          "text": "L'Italie",
+          "correct": true
+        },
+        {
+          "text": "L'Irlande"
+        },
+        {
+          "text": "Le Mexique"
+        }
+      ],
+      "explication": "Le drapeau italien est un tricolore vertical vert, blanc, rouge ; celui de l'Irlande a de l'orange au lieu du rouge."
     },
     {
       "id": "eu61",
       "text": "Dans quelle ville se trouve la porte de Brandebourg ?",
       "seconds": 15,
       "choices": [
-        {"text": "Munich"},
-        {"text": "Varsovie"},
-        {"text": "Berlin", "correct": true},
-        {"text": "Vienne"}
-      ]
+        {
+          "text": "Munich"
+        },
+        {
+          "text": "Varsovie"
+        },
+        {
+          "text": "Berlin",
+          "correct": true
+        },
+        {
+          "text": "Vienne"
+        }
+      ],
+      "explication": "La porte de Brandebourg, monument néoclassique achevé en 1791, se dresse à Berlin et symbolise la réunification allemande."
     },
     {
       "id": "eu62",
       "text": "Dans quelle ville se trouve le pont Charles ?",
       "seconds": 15,
       "choices": [
-        {"text": "Budapest"},
-        {"text": "Vienne"},
-        {"text": "Cracovie"},
-        {"text": "Prague", "correct": true}
-      ]
+        {
+          "text": "Budapest"
+        },
+        {
+          "text": "Vienne"
+        },
+        {
+          "text": "Cracovie"
+        },
+        {
+          "text": "Prague",
+          "correct": true
+        }
+      ],
+      "explication": "Le pont Charles, commencé en 1357 sous Charles IV, enjambe la Vltava à Prague."
     },
     {
       "id": "eu63",
       "text": "Lesquelles de ces chaînes de montagnes sont en Europe ?",
       "seconds": 25,
       "choices": [
-        {"text": "les Andes"},
-        {"text": "les Pyrénées", "correct": true},
-        {"text": "les Rocheuses"},
-        {"text": "les Alpes", "correct": true}
-      ]
+        {
+          "text": "les Andes"
+        },
+        {
+          "text": "les Pyrénées",
+          "correct": true
+        },
+        {
+          "text": "les Rocheuses"
+        },
+        {
+          "text": "les Alpes",
+          "correct": true
+        }
+      ],
+      "explication": "Les Alpes et les Pyrénées sont européennes. Les Andes sont en Amérique du Sud, les Rocheuses en Amérique du Nord."
     },
     {
       "id": "eu64",
       "text": "Dans quelle ville se trouve le Parthénon ?",
       "seconds": 12,
       "choices": [
-        {"text": "Istanbul"},
-        {"text": "Rome"},
-        {"text": "Athènes", "correct": true}
-      ]
+        {
+          "text": "Istanbul"
+        },
+        {
+          "text": "Rome"
+        },
+        {
+          "text": "Athènes",
+          "correct": true
+        }
+      ],
+      "explication": "Le Parthénon, temple d'Athéna construit au Ve siècle av. J.-C., domine Athènes depuis l'Acropole."
     },
     {
       "id": "eu65",
@@ -684,46 +1296,93 @@
       "image": "/quiz/europe-capitales/eu65.png",
       "seconds": 20,
       "choices": [
-        {"text": "L'Islande", "correct": true},
-        {"text": "La Norvège"},
-        {"text": "Le Danemark"},
-        {"text": "La Finlande"}
-      ]
+        {
+          "text": "L'Islande",
+          "correct": true
+        },
+        {
+          "text": "La Norvège"
+        },
+        {
+          "text": "Le Danemark"
+        },
+        {
+          "text": "La Finlande"
+        }
+      ],
+      "explication": "Le drapeau islandais est bleu à croix rouge bordée de blanc ; il ressemble à celui de la Norvège aux couleurs inversées."
     },
     {
       "id": "eu66",
       "text": "Quelle chaîne de montagnes sépare la France de l'Espagne ?",
       "seconds": 15,
       "choices": [
-        {"text": "les Pyrénées", "correct": true},
-        {"text": "l'Oural"},
-        {"text": "les Alpes"},
-        {"text": "les Carpates"}
-      ]
+        {
+          "text": "les Pyrénées",
+          "correct": true
+        },
+        {
+          "text": "l'Oural"
+        },
+        {
+          "text": "les Alpes"
+        },
+        {
+          "text": "les Carpates"
+        }
+      ],
+      "explication": "Les Pyrénées forment une barrière naturelle d'environ 430 km entre la France et l'Espagne, avec Andorre au milieu."
     },
     {
       "id": "eu67",
       "text": "Lesquels de ces pays ont une frontière avec l'Italie ?",
       "seconds": 25,
       "choices": [
-        {"text": "l'Espagne"},
-        {"text": "la Slovénie", "correct": true},
-        {"text": "la France", "correct": true},
-        {"text": "la Suisse", "correct": true},
-        {"text": "l'Allemagne"},
-        {"text": "l'Autriche", "correct": true}
-      ]
+        {
+          "text": "l'Espagne"
+        },
+        {
+          "text": "la Slovénie",
+          "correct": true
+        },
+        {
+          "text": "la France",
+          "correct": true
+        },
+        {
+          "text": "la Suisse",
+          "correct": true
+        },
+        {
+          "text": "l'Allemagne"
+        },
+        {
+          "text": "l'Autriche",
+          "correct": true
+        }
+      ],
+      "explication": "L'Italie borde la France, la Suisse, l'Autriche et la Slovénie. Elle ne touche ni l'Espagne ni l'Allemagne."
     },
     {
       "id": "eu68",
       "text": "Quel volcan actif domine la Sicile ?",
       "seconds": 15,
       "choices": [
-        {"text": "le Vésuve"},
-        {"text": "le Stromboli"},
-        {"text": "le Teide"},
-        {"text": "l'Etna", "correct": true}
-      ]
+        {
+          "text": "le Vésuve"
+        },
+        {
+          "text": "le Stromboli"
+        },
+        {
+          "text": "le Teide"
+        },
+        {
+          "text": "l'Etna",
+          "correct": true
+        }
+      ],
+      "explication": "L'Etna, qui culmine à plus de 3 300 m, est le plus haut volcan actif d'Europe et domine l'est de la Sicile."
     },
     {
       "id": "eu69",
@@ -731,57 +1390,113 @@
       "image": "/quiz/europe-capitales/eu69.png",
       "seconds": 17,
       "choices": [
-        {"text": "La Suède"},
-        {"text": "La Pologne"},
-        {"text": "L'Ukraine", "correct": true},
-        {"text": "Le Kazakhstan"}
-      ]
+        {
+          "text": "La Suède"
+        },
+        {
+          "text": "La Pologne"
+        },
+        {
+          "text": "L'Ukraine",
+          "correct": true
+        },
+        {
+          "text": "Le Kazakhstan"
+        }
+      ],
+      "explication": "Le drapeau ukrainien est bicolore horizontal : bleu en haut, jaune en bas, comme le ciel et les champs de blé."
     },
     {
       "id": "eu70",
       "text": "Quel lac est partagé entre la France et la Suisse ?",
       "seconds": 15,
       "choices": [
-        {"text": "le lac de Garde"},
-        {"text": "le Balaton"},
-        {"text": "le lac Léman", "correct": true},
-        {"text": "le lac de Côme"}
-      ]
+        {
+          "text": "le lac de Garde"
+        },
+        {
+          "text": "le Balaton"
+        },
+        {
+          "text": "le lac Léman",
+          "correct": true
+        },
+        {
+          "text": "le lac de Côme"
+        }
+      ],
+      "explication": "Le lac Léman, bordé par Genève et Lausanne, est partagé entre la Suisse (côté nord) et la France (côté sud)."
     },
     {
       "id": "eu71",
       "text": "Quelle grande ville est située à la fois en Europe et en Asie ?",
       "seconds": 15,
       "choices": [
-        {"text": "Sofia"},
-        {"text": "Istanbul", "correct": true},
-        {"text": "Athènes"},
-        {"text": "Budapest"}
-      ]
+        {
+          "text": "Sofia"
+        },
+        {
+          "text": "Istanbul",
+          "correct": true
+        },
+        {
+          "text": "Athènes"
+        },
+        {
+          "text": "Budapest"
+        }
+      ],
+      "explication": "Istanbul s'étend de part et d'autre du Bosphore, donc sur l'Europe et sur l'Asie."
     },
     {
       "id": "eu72",
       "text": "Lesquelles de ces villes sont situées sur le Rhin ?",
       "seconds": 25,
       "choices": [
-        {"text": "Prague"},
-        {"text": "Bâle", "correct": true},
-        {"text": "Madrid"},
-        {"text": "Strasbourg", "correct": true},
-        {"text": "Paris"},
-        {"text": "Cologne", "correct": true}
-      ]
+        {
+          "text": "Prague"
+        },
+        {
+          "text": "Bâle",
+          "correct": true
+        },
+        {
+          "text": "Madrid"
+        },
+        {
+          "text": "Strasbourg",
+          "correct": true
+        },
+        {
+          "text": "Paris"
+        },
+        {
+          "text": "Cologne",
+          "correct": true
+        }
+      ],
+      "explication": "Le Rhin traverse Bâle, Strasbourg et Cologne. Prague est sur la Vltava, Madrid sur le Manzanares, Paris sur la Seine."
     },
     {
       "id": "eu73",
       "text": "Quel alphabet utilise la langue bulgare ?",
       "seconds": 15,
       "choices": [
-        {"text": "l'alphabet latin"},
-        {"text": "l'alphabet grec"},
-        {"text": "l'alphabet cyrillique", "correct": true},
-        {"text": "l'alphabet arabe"}
-      ]
+        {
+          "text": "l'alphabet latin"
+        },
+        {
+          "text": "l'alphabet grec"
+        },
+        {
+          "text": "l'alphabet cyrillique",
+          "correct": true
+        },
+        {
+          "text": "l'alphabet arabe"
+        }
+      ],
+      "explication": "Le bulgare s'écrit en alphabet cyrillique, issu des disciples de Cyrille et Méthode au IXe siècle."
     },
     {
       "id": "eu74",
@@ -789,345 +1504,2025 @@
       "image": "/quiz/europe-capitales/eu74.png",
       "seconds": 25,
       "choices": [
-        {"text": "La Lituanie"},
-        {"text": "La Lettonie"},
-        {"text": "La Finlande"},
-        {"text": "L'Estonie", "correct": true}
-      ]
+        {
+          "text": "La Lituanie"
+        },
+        {
+          "text": "La Lettonie"
+        },
+        {
+          "text": "La Finlande"
+        },
+        {
+          "text": "L'Estonie",
+          "correct": true
+        }
+      ],
+      "explication": "Le drapeau estonien est un tricolore horizontal bleu, noir et blanc."
     },
     {
       "id": "eu75",
       "text": "Quelle capitale est la plus au nord ?",
       "seconds": 10,
       "choices": [
-        {"text": "Helsinki", "correct": true},
-        {"text": "Athènes"}
-      ]
+        {
+          "text": "Helsinki",
+          "correct": true
+        },
+        {
+          "text": "Athènes"
+        }
+      ],
+      "explication": "Helsinki est située vers 60° de latitude nord, alors qu'Athènes est vers 38° nord."
     },
     {
       "id": "eu76",
       "text": "La Belgique compte trois langues officielles.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "La Belgique a trois langues officielles : le néerlandais, le français et l'allemand."
     },
     {
       "id": "eu77",
       "text": "Le Portugal partage une frontière avec la France.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Le Portugal n'a pour seule frontière terrestre que l'Espagne ; la France n'est pas limitrophe."
     },
     {
       "id": "eu78",
       "text": "L'Espagne et le Portugal se trouvent dans la péninsule Ibérique.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "L'Espagne et le Portugal occupent l'essentiel de la péninsule Ibérique, avec Andorre et Gibraltar."
     },
     {
       "id": "eu79",
       "text": "La Croatie est membre de l'Union européenne.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "La Croatie a rejoint l'Union européenne en 2013, devenant son 28e membre, puis la zone euro en 2023."
     },
     {
       "id": "eu80",
       "text": "Le Danube se jette dans la mer Baltique.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Le Danube se jette dans la mer Noire, par un delta en Roumanie et en Ukraine, et non dans la Baltique."
     },
     {
       "id": "eu81",
       "text": "Quelle est la capitale de la Bulgarie ?",
       "seconds": 15,
       "choices": [
-        {"text": "Sofia", "correct": true},
-        {"text": "Bucarest"},
-        {"text": "Belgrade"},
-        {"text": "Skopje"}
-      ]
+        {
+          "text": "Sofia",
+          "correct": true
+        },
+        {
+          "text": "Bucarest"
+        },
+        {
+          "text": "Belgrade"
+        },
+        {
+          "text": "Skopje"
+        }
+      ],
+      "explication": "Sofia, au pied du mont Vitosha, est la capitale et la plus grande ville de Bulgarie."
     },
     {
       "id": "eu82",
       "text": "Quelle est la capitale de la Serbie ?",
       "seconds": 15,
       "choices": [
-        {"text": "Zagreb"},
-        {"text": "Sarajevo"},
-        {"text": "Sofia"},
-        {"text": "Belgrade", "correct": true}
-      ]
+        {
+          "text": "Zagreb"
+        },
+        {
+          "text": "Sarajevo"
+        },
+        {
+          "text": "Sofia"
+        },
+        {
+          "text": "Belgrade",
+          "correct": true
+        }
+      ],
+      "explication": "Belgrade, au confluent du Danube et de la Save, est la capitale de la Serbie."
     },
     {
       "id": "eu83",
       "text": "Quelle est la capitale de la Lettonie ?",
       "seconds": 15,
       "choices": [
-        {"text": "Tallinn"},
-        {"text": "Vilnius"},
-        {"text": "Riga", "correct": true},
-        {"text": "Minsk"}
-      ]
+        {
+          "text": "Tallinn"
+        },
+        {
+          "text": "Vilnius"
+        },
+        {
+          "text": "Riga",
+          "correct": true
+        },
+        {
+          "text": "Minsk"
+        }
+      ],
+      "explication": "Riga, sur la Daugava près de la Baltique, est la capitale et la plus grande ville de Lettonie."
     },
     {
       "id": "eu84",
       "text": "Quelle est la capitale de l'Estonie ?",
       "seconds": 15,
       "choices": [
-        {"text": "Riga"},
-        {"text": "Tallinn", "correct": true},
-        {"text": "Helsinki"},
-        {"text": "Vilnius"}
-      ]
+        {
+          "text": "Riga"
+        },
+        {
+          "text": "Tallinn",
+          "correct": true
+        },
+        {
+          "text": "Helsinki"
+        },
+        {
+          "text": "Vilnius"
+        }
+      ],
+      "explication": "Tallinn est la capitale de l'Estonie ; sa vieille ville médiévale est inscrite au patrimoine mondial de l'Unesco."
     },
     {
       "id": "eu85",
       "text": "Quelle est la capitale de la Slovénie ?",
       "seconds": 15,
       "choices": [
-        {"text": "Ljubljana", "correct": true},
-        {"text": "Zagreb"},
-        {"text": "Bratislava"},
-        {"text": "Maribor"}
-      ]
+        {
+          "text": "Ljubljana",
+          "correct": true
+        },
+        {
+          "text": "Zagreb"
+        },
+        {
+          "text": "Bratislava"
+        },
+        {
+          "text": "Maribor"
+        }
+      ],
+      "explication": "Ljubljana est la capitale de la Slovénie ; Zagreb est celle de la Croatie voisine."
     },
     {
       "id": "eu86",
       "text": "Quelle est la capitale de la Suisse ?",
       "seconds": 15,
       "choices": [
-        {"text": "Zurich"},
-        {"text": "Genève"},
-        {"text": "Lausanne"},
-        {"text": "Berne", "correct": true}
-      ]
+        {
+          "text": "Zurich"
+        },
+        {
+          "text": "Genève"
+        },
+        {
+          "text": "Lausanne"
+        },
+        {
+          "text": "Berne",
+          "correct": true
+        }
+      ],
+      "explication": "Berne est la capitale fédérale de la Suisse, même si Zurich et Genève sont plus peuplées ou plus connues."
     },
     {
       "id": "eu87",
       "text": "Quelle est la capitale de l'Ukraine ?",
       "seconds": 15,
       "choices": [
-        {"text": "Kharkiv"},
-        {"text": "Odessa"},
-        {"text": "Kiev", "correct": true},
-        {"text": "Lviv"}
-      ]
+        {
+          "text": "Kharkiv"
+        },
+        {
+          "text": "Odessa"
+        },
+        {
+          "text": "Kiev",
+          "correct": true
+        },
+        {
+          "text": "Lviv"
+        }
+      ],
+      "explication": "Kiev (Kyïv) est la capitale de l'Ukraine, sur le Dniepr ; Lviv, Kharkiv et Odessa sont d'autres grandes villes."
     },
     {
       "id": "eu88",
       "text": "Quelle est la capitale de l'Albanie ?",
       "seconds": 15,
       "choices": [
-        {"text": "Podgorica"},
-        {"text": "Tirana", "correct": true},
-        {"text": "Skopje"},
-        {"text": "Pristina"}
-      ]
+        {
+          "text": "Podgorica"
+        },
+        {
+          "text": "Tirana",
+          "correct": true
+        },
+        {
+          "text": "Skopje"
+        },
+        {
+          "text": "Pristina"
+        }
+      ],
+      "explication": "Tirana est la capitale de l'Albanie depuis 1920 ; Skopje, Pristina et Podgorica sont celles des pays voisins."
     },
     {
       "id": "eu89",
       "text": "Quelle est la capitale de la Bosnie-Herzégovine ?",
       "seconds": 15,
       "choices": [
-        {"text": "Sarajevo", "correct": true},
-        {"text": "Mostar"},
-        {"text": "Belgrade"},
-        {"text": "Banja Luka"}
-      ]
+        {
+          "text": "Sarajevo",
+          "correct": true
+        },
+        {
+          "text": "Mostar"
+        },
+        {
+          "text": "Belgrade"
+        },
+        {
+          "text": "Banja Luka"
+        }
+      ],
+      "explication": "Sarajevo est la capitale de la Bosnie-Herzégovine, au cœur d'une vallée de la Miljacka."
     },
     {
       "id": "eu90",
       "text": "Quelle est la capitale des Pays-Bas ?",
       "seconds": 15,
       "choices": [
-        {"text": "La Haye"},
-        {"text": "Rotterdam"},
-        {"text": "Utrecht"},
-        {"text": "Amsterdam", "correct": true}
-      ]
+        {
+          "text": "La Haye"
+        },
+        {
+          "text": "Rotterdam"
+        },
+        {
+          "text": "Utrecht"
+        },
+        {
+          "text": "Amsterdam",
+          "correct": true
+        }
+      ],
+      "explication": "Amsterdam est la capitale constitutionnelle des Pays-Bas ; le gouvernement siège à La Haye."
     },
     {
       "id": "eu91",
       "text": "Quel fleuve traverse Florence ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le Pô"},
-        {"text": "Le Tibre"},
-        {"text": "L'Arno", "correct": true},
-        {"text": "L'Adige"}
-      ]
+        {
+          "text": "Le Pô"
+        },
+        {
+          "text": "Le Tibre"
+        },
+        {
+          "text": "L'Arno",
+          "correct": true
+        },
+        {
+          "text": "L'Adige"
+        }
+      ],
+      "explication": "L'Arno traverse Florence et passe sous le Ponte Vecchio avant de rejoindre la mer Tyrrhénienne à Pise."
     },
     {
       "id": "eu92",
       "text": "Quel est le plus haut sommet des Pyrénées ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le Mont-Perdu"},
-        {"text": "L'Aneto", "correct": true},
-        {"text": "Le Vignemale"},
-        {"text": "Le Canigou"}
-      ]
+        {
+          "text": "Le Mont-Perdu"
+        },
+        {
+          "text": "L'Aneto",
+          "correct": true
+        },
+        {
+          "text": "Le Vignemale"
+        },
+        {
+          "text": "Le Canigou"
+        }
+      ],
+      "explication": "L'Aneto, dans le massif de la Maladeta en Espagne, culmine à 3 404 m, plus haut sommet des Pyrénées."
     },
     {
       "id": "eu93",
       "text": "Quel est le plus grand pays d'Europe par la superficie, Russie exceptée ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'Ukraine", "correct": true},
-        {"text": "La France"},
-        {"text": "L'Espagne"},
-        {"text": "L'Allemagne"}
-      ]
+        {
+          "text": "L'Ukraine",
+          "correct": true
+        },
+        {
+          "text": "La France"
+        },
+        {
+          "text": "L'Espagne"
+        },
+        {
+          "text": "L'Allemagne"
+        }
+      ],
+      "explication": "L'Ukraine couvre environ 603 000 km², contre environ 551 000 km² pour la France métropolitaine."
     },
     {
       "id": "eu94",
       "text": "Quel détroit traverse Istanbul et relie la mer Noire à la mer de Marmara ?",
       "seconds": 15,
       "choices": [
-        {"text": "Les Dardanelles"},
-        {"text": "Gibraltar"},
-        {"text": "Messine"},
-        {"text": "Le Bosphore", "correct": true}
-      ]
+        {
+          "text": "Les Dardanelles"
+        },
+        {
+          "text": "Gibraltar"
+        },
+        {
+          "text": "Messine"
+        },
+        {
+          "text": "Le Bosphore",
+          "correct": true
+        }
+      ],
+      "explication": "Le Bosphore, large de 700 m à 3,6 km, sépare l'Europe de l'Asie et traverse Istanbul entre la mer Noire et la mer de Marmara."
     },
     {
       "id": "eu95",
       "text": "Dans quelle ville italienne se trouve une célèbre tour penchée ?",
       "seconds": 15,
       "choices": [
-        {"text": "Florence"},
-        {"text": "Sienne"},
-        {"text": "Pise", "correct": true},
-        {"text": "Vérone"}
-      ]
+        {
+          "text": "Florence"
+        },
+        {
+          "text": "Sienne"
+        },
+        {
+          "text": "Pise",
+          "correct": true
+        },
+        {
+          "text": "Vérone"
+        }
+      ],
+      "explication": "La tour de Pise, campanile de la cathédrale, penche depuis le XIIe siècle car le sol sous ses fondations est meuble."
     },
     {
       "id": "eu96",
       "text": "Dans quelle ville espagnole se trouve l'Alhambra ?",
       "seconds": 15,
       "choices": [
-        {"text": "Séville"},
-        {"text": "Grenade", "correct": true},
-        {"text": "Cordoue"},
-        {"text": "Tolède"}
-      ]
+        {
+          "text": "Séville"
+        },
+        {
+          "text": "Grenade",
+          "correct": true
+        },
+        {
+          "text": "Cordoue"
+        },
+        {
+          "text": "Tolède"
+        }
+      ],
+      "explication": "L'Alhambra, forteresse et palais des émirs nasrides du XIIIe au XVe siècle, domine la ville de Grenade."
     },
     {
       "id": "eu97",
       "text": "Lesquels sont des pays scandinaves ?",
       "seconds": 25,
       "choices": [
-        {"text": "L'Estonie"},
-        {"text": "Le Danemark", "correct": true},
-        {"text": "L'Allemagne"},
-        {"text": "La Pologne"},
-        {"text": "La Suède", "correct": true},
-        {"text": "La Norvège", "correct": true}
-      ]
+        {
+          "text": "L'Estonie"
+        },
+        {
+          "text": "Le Danemark",
+          "correct": true
+        },
+        {
+          "text": "L'Allemagne"
+        },
+        {
+          "text": "La Pologne"
+        },
+        {
+          "text": "La Suède",
+          "correct": true
+        },
+        {
+          "text": "La Norvège",
+          "correct": true
+        }
+      ],
+      "explication": "Le Danemark, la Suède et la Norvège forment la Scandinavie. L'Estonie, l'Allemagne et la Pologne n'en font pas partie."
     },
     {
       "id": "eu98",
       "text": "Lesquels sont des pays baltes ?",
       "seconds": 25,
       "choices": [
-        {"text": "La Pologne"},
-        {"text": "La Lettonie", "correct": true},
-        {"text": "L'Estonie", "correct": true},
-        {"text": "La Biélorussie"},
-        {"text": "La Finlande"},
-        {"text": "La Lituanie", "correct": true}
-      ]
+        {
+          "text": "La Pologne"
+        },
+        {
+          "text": "La Lettonie",
+          "correct": true
+        },
+        {
+          "text": "L'Estonie",
+          "correct": true
+        },
+        {
+          "text": "La Biélorussie"
+        },
+        {
+          "text": "La Finlande"
+        },
+        {
+          "text": "La Lituanie",
+          "correct": true
+        }
+      ],
+      "explication": "L'Estonie, la Lettonie et la Lituanie sont les trois pays baltes, tous trois sur la mer Baltique."
     },
     {
       "id": "eu99",
       "text": "Lesquels sont des pays des Balkans ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le Portugal"},
-        {"text": "L'Albanie", "correct": true},
-        {"text": "La Pologne"},
-        {"text": "La Bulgarie", "correct": true},
-        {"text": "La Serbie", "correct": true},
-        {"text": "Le Danemark"}
-      ]
+        {
+          "text": "Le Portugal"
+        },
+        {
+          "text": "L'Albanie",
+          "correct": true
+        },
+        {
+          "text": "La Pologne"
+        },
+        {
+          "text": "La Bulgarie",
+          "correct": true
+        },
+        {
+          "text": "La Serbie",
+          "correct": true
+        },
+        {
+          "text": "Le Danemark"
+        }
+      ],
+      "explication": "L'Albanie, la Bulgarie et la Serbie sont dans les Balkans. Le Portugal, la Pologne et le Danemark sont hors de la péninsule balkanique."
     },
     {
       "id": "eu100",
       "text": "Lesquels ont une façade sur l'océan Atlantique ?",
       "seconds": 25,
       "choices": [
-        {"text": "L'Irlande", "correct": true},
-        {"text": "La Hongrie"},
-        {"text": "La France", "correct": true},
-        {"text": "Le Portugal", "correct": true},
-        {"text": "La Suisse"},
-        {"text": "L'Autriche"}
-      ]
+        {
+          "text": "L'Irlande",
+          "correct": true
+        },
+        {
+          "text": "La Hongrie"
+        },
+        {
+          "text": "La France",
+          "correct": true
+        },
+        {
+          "text": "Le Portugal",
+          "correct": true
+        },
+        {
+          "text": "La Suisse"
+        },
+        {
+          "text": "L'Autriche"
+        }
+      ],
+      "explication": "L'Irlande, la France et le Portugal ont une côte atlantique. La Hongrie, la Suisse et l'Autriche sont enclavées."
     },
     {
       "id": "eu101",
       "text": "Lesquels sont des fleuves européens ?",
       "seconds": 25,
       "choices": [
-        {"text": "L'Elbe", "correct": true},
-        {"text": "L'Oder", "correct": true},
-        {"text": "Le Nil"},
-        {"text": "Le Niger"},
-        {"text": "Le Mékong"},
-        {"text": "Le Tage", "correct": true}
-      ]
+        {
+          "text": "L'Elbe",
+          "correct": true
+        },
+        {
+          "text": "L'Oder",
+          "correct": true
+        },
+        {
+          "text": "Le Nil"
+        },
+        {
+          "text": "Le Niger"
+        },
+        {
+          "text": "Le Mékong"
+        },
+        {
+          "text": "Le Tage",
+          "correct": true
+        }
+      ],
+      "explication": "L'Elbe, l'Oder et le Tage sont des fleuves européens. Le Nil et le Niger sont africains, le Mékong asiatique."
     },
     {
       "id": "eu102",
       "text": "Lesquelles sont des mers bordant l'Europe ?",
       "seconds": 25,
       "choices": [
-        {"text": "La mer de Chine"},
-        {"text": "La mer du Nord", "correct": true},
-        {"text": "La mer Noire", "correct": true},
-        {"text": "La mer Baltique", "correct": true},
-        {"text": "La mer Rouge"},
-        {"text": "La mer des Caraïbes"}
-      ]
+        {
+          "text": "La mer de Chine"
+        },
+        {
+          "text": "La mer du Nord",
+          "correct": true
+        },
+        {
+          "text": "La mer Noire",
+          "correct": true
+        },
+        {
+          "text": "La mer Baltique",
+          "correct": true
+        },
+        {
+          "text": "La mer Rouge"
+        },
+        {
+          "text": "La mer des Caraïbes"
+        }
+      ],
+      "explication": "La mer du Nord, la mer Noire et la Baltique bordent l'Europe ; les mers de Chine, Rouge et des Caraïbes sont ailleurs."
     },
     {
       "id": "eu103",
       "text": "Lesquelles sont des îles grecques ?",
       "seconds": 25,
       "choices": [
-        {"text": "Rhodes", "correct": true},
-        {"text": "Majorque"},
-        {"text": "La Crète", "correct": true},
-        {"text": "La Sardaigne"},
-        {"text": "Malte"},
-        {"text": "Corfou", "correct": true}
-      ]
+        {
+          "text": "Rhodes",
+          "correct": true
+        },
+        {
+          "text": "Majorque"
+        },
+        {
+          "text": "La Crète",
+          "correct": true
+        },
+        {
+          "text": "La Sardaigne"
+        },
+        {
+          "text": "Malte"
+        },
+        {
+          "text": "Corfou",
+          "correct": true
+        }
+      ],
+      "explication": "Rhodes, la Crète et Corfou sont grecques. Majorque est espagnole, la Sardaigne italienne, Malte est un État indépendant."
     },
     {
       "id": "eu104",
       "text": "Lesquels de ces pays sont des monarchies ?",
       "seconds": 25,
       "choices": [
-        {"text": "L'Allemagne"},
-        {"text": "L'Italie"},
-        {"text": "La Norvège", "correct": true},
-        {"text": "La France"},
-        {"text": "L'Espagne", "correct": true},
-        {"text": "La Belgique", "correct": true}
-      ]
+        {
+          "text": "L'Allemagne"
+        },
+        {
+          "text": "L'Italie"
+        },
+        {
+          "text": "La Norvège",
+          "correct": true
+        },
+        {
+          "text": "La France"
+        },
+        {
+          "text": "L'Espagne",
+          "correct": true
+        },
+        {
+          "text": "La Belgique",
+          "correct": true
+        }
+      ],
+      "explication": "La Norvège, l'Espagne et la Belgique sont des monarchies parlementaires ; l'Allemagne, l'Italie et la France sont des républiques."
+    },
+    {
+      "id": "eu105",
+      "text": "Quelle est la capitale du Danemark ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Odense"
+        },
+        {
+          "text": "Aarhus"
+        },
+        {
+          "text": "Aalborg"
+        },
+        {
+          "text": "Copenhague",
+          "correct": true
+        }
+      ],
+      "explication": "Copenhague, bâtie sur les îles de Seeland et d'Amager, est la capitale et la plus grande ville du Danemark ; Aarhus n'est que la deuxième."
+    },
+    {
+      "id": "eu106",
+      "text": "Quelle est la capitale de la Croatie ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Rijeka"
+        },
+        {
+          "text": "Dubrovnik"
+        },
+        {
+          "text": "Zagreb",
+          "correct": true
+        },
+        {
+          "text": "Split"
+        }
+      ],
+      "explication": "Zagreb, dans l'intérieur du pays, est la capitale et la plus grande ville de Croatie ; Split et Dubrovnik sont des villes de la côte adriatique."
+    },
+    {
+      "id": "eu107",
+      "text": "Quelle est la capitale du Luxembourg ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Esch-sur-Alzette"
+        },
+        {
+          "text": "Dudelange"
+        },
+        {
+          "text": "Differdange"
+        },
+        {
+          "text": "Luxembourg",
+          "correct": true
+        }
+      ],
+      "explication": "La capitale porte le même nom que le pays ; Esch-sur-Alzette, deuxième ville, est dans le sud industriel."
+    },
+    {
+      "id": "eu108",
+      "text": "Quelle est la capitale de Malte ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Mdina"
+        },
+        {
+          "text": "Sliema"
+        },
+        {
+          "text": "La Valette",
+          "correct": true
+        },
+        {
+          "text": "Rabat"
+        }
+      ],
+      "explication": "La Valette, fondée en 1566 par le grand maître Jean de Valette après le Grand Siège, est la plus petite capitale de l'Union européenne."
+    },
+    {
+      "id": "eu109",
+      "text": "Quelle est la capitale de Chypre ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Limassol"
+        },
+        {
+          "text": "Larnaca"
+        },
+        {
+          "text": "Paphos"
+        },
+        {
+          "text": "Nicosie",
+          "correct": true
+        }
+      ],
+      "explication": "Nicosie est divisée par la ligne verte de l'ONU depuis 1974, entre la République de Chypre et le nord de l'île."
+    },
+    {
+      "id": "eu110",
+      "text": "Quelle est la capitale de la Moldavie ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Tiraspol"
+        },
+        {
+          "text": "Iași"
+        },
+        {
+          "text": "Bălți"
+        },
+        {
+          "text": "Chișinău",
+          "correct": true
+        }
+      ],
+      "explication": "Chișinău est la capitale et la plus grande ville de Moldavie ; Tiraspol est le chef-lieu de la région séparatiste de Transnistrie."
+    },
+    {
+      "id": "eu111",
+      "text": "Quelle est la capitale de la Macédoine du Nord ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Bitola"
+        },
+        {
+          "text": "Ohrid"
+        },
+        {
+          "text": "Skopje",
+          "correct": true
+        },
+        {
+          "text": "Tetovo"
+        }
+      ],
+      "explication": "Skopje, sur le fleuve Vardar, est la capitale et la plus grande ville du pays ; Ohrid est connue pour son lac."
+    },
+    {
+      "id": "eu112",
+      "text": "Quelle est la capitale du Monténégro ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Cetinje"
+        },
+        {
+          "text": "Budva"
+        },
+        {
+          "text": "Podgorica",
+          "correct": true
+        },
+        {
+          "text": "Kotor"
+        }
+      ],
+      "explication": "Podgorica est la capitale politique ; Cetinje, ancienne capitale royale, garde le titre de capitale historique."
+    },
+    {
+      "id": "eu113",
+      "text": "Quelle est la capitale de l'Islande ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Reykjavik",
+          "correct": true
+        },
+        {
+          "text": "Akureyri"
+        },
+        {
+          "text": "Keflavik"
+        }
+      ],
+      "explication": "Reykjavik, vers 64° de latitude nord, est la capitale d'État souverain la plus septentrionale du monde."
+    },
+    {
+      "id": "eu114",
+      "text": "Quelle est la capitale de la Biélorussie ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Grodno"
+        },
+        {
+          "text": "Vitebsk"
+        },
+        {
+          "text": "Minsk",
+          "correct": true
+        },
+        {
+          "text": "Gomel"
+        },
+        {
+          "text": "Moguilev"
+        },
+        {
+          "text": "Brest"
+        }
+      ],
+      "explication": "Minsk, au centre du pays, est la capitale et la plus grande ville de Biélorussie, loin devant Gomel."
+    },
+    {
+      "id": "eu115",
+      "text": "Quelle est la capitale de la Belgique ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Gand"
+        },
+        {
+          "text": "Anvers"
+        },
+        {
+          "text": "Liège"
+        },
+        {
+          "text": "Bruxelles",
+          "correct": true
+        }
+      ],
+      "explication": "Bruxelles abrite aussi la Commission européenne et le Conseil de l'UE, ce qui en fait la capitale de fait de l'Union."
+    },
+    {
+      "id": "eu116",
+      "text": "Quel fleuve traverse Paris ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "la Garonne"
+        },
+        {
+          "text": "la Marne"
+        },
+        {
+          "text": "la Loire"
+        },
+        {
+          "text": "la Seine",
+          "correct": true
+        }
+      ],
+      "explication": "La Seine prend sa source en Côte-d'Or, traverse Paris puis se jette dans la Manche près du Havre."
+    },
+    {
+      "id": "eu117",
+      "text": "Quel fleuve traverse Madrid ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "le Douro"
+        },
+        {
+          "text": "le Tage"
+        },
+        {
+          "text": "le Manzanares",
+          "correct": true
+        },
+        {
+          "text": "l'Èbre"
+        }
+      ],
+      "explication": "Le modeste Manzanares, affluent du Jarama, longe Madrid ; le Tage coule plus au sud, à Tolède."
+    },
+    {
+      "id": "eu118",
+      "text": "Quel fleuve traverse Porto ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "le Minho"
+        },
+        {
+          "text": "le Mondego"
+        },
+        {
+          "text": "le Tage"
+        },
+        {
+          "text": "le Douro",
+          "correct": true
+        }
+      ],
+      "explication": "Le Douro se jette dans l'Atlantique à Porto, au cœur de la région du vin de porto."
+    },
+    {
+      "id": "eu119",
+      "text": "Quel fleuve rejoint la Saône à Lyon ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "le Rhône",
+          "correct": true
+        },
+        {
+          "text": "la Loire"
+        },
+        {
+          "text": "la Seine"
+        },
+        {
+          "text": "l'Isère"
+        }
+      ],
+      "explication": "La Saône et le Rhône confluent à Lyon, au pied de la Presqu'île, puis le Rhône file vers la Méditerranée."
+    },
+    {
+      "id": "eu120",
+      "text": "Quel est le plus long fleuve de France ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "la Garonne"
+        },
+        {
+          "text": "la Loire",
+          "correct": true
+        },
+        {
+          "text": "le Rhône"
+        },
+        {
+          "text": "la Seine"
+        }
+      ],
+      "explication": "La Loire mesure environ 1 006 km, de sa source en Ardèche à l'Atlantique près de Saint-Nazaire."
+    },
+    {
+      "id": "eu121",
+      "text": "Quel est le plus haut sommet des Alpes ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "le Cervin"
+        },
+        {
+          "text": "l'Eiger"
+        },
+        {
+          "text": "le mont Rose"
+        },
+        {
+          "text": "le mont Blanc",
+          "correct": true
+        }
+      ],
+      "explication": "Le mont Blanc culmine à environ 4 806 m, à la frontière franco-italienne ; le Cervin atteint 4 478 m."
+    },
+    {
+      "id": "eu122",
+      "text": "Quel pays est surnommé le « pays des mille lacs » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La Suède"
+        },
+        {
+          "text": "La Norvège"
+        },
+        {
+          "text": "La Finlande",
+          "correct": true
+        },
+        {
+          "text": "L'Estonie"
+        }
+      ],
+      "explication": "La Finlande compte environ 188 000 lacs, d'où ce surnom ; ils couvrent une grande part de son territoire."
+    },
+    {
+      "id": "eu123",
+      "text": "Dans quel pays se trouve le Geirangerfjord ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Danemark"
+        },
+        {
+          "text": "La Suède"
+        },
+        {
+          "text": "L'Islande"
+        },
+        {
+          "text": "La Norvège",
+          "correct": true
+        }
+      ],
+      "explication": "Le Geirangerfjord, avec le Nærøyfjord, est classé à l'Unesco depuis 2005 parmi les fjords de l'ouest de la Norvège."
+    },
+    {
+      "id": "eu124",
+      "text": "Quel est le plus grand lac d'Europe ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "le lac Ladoga",
+          "correct": true
+        },
+        {
+          "text": "le lac Onega"
+        },
+        {
+          "text": "le Vänern"
+        },
+        {
+          "text": "le Balaton"
+        }
+      ],
+      "explication": "Le lac Ladoga, près de Saint-Pétersbourg, couvre environ 17 700 km² ; l'Onega, deuxième, est environ deux fois plus petit."
+    },
+    {
+      "id": "eu125",
+      "text": "Quelle est la capitale de l'Irlande du Nord ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Belfast",
+          "correct": true
+        },
+        {
+          "text": "Cork"
+        },
+        {
+          "text": "Londonderry"
+        },
+        {
+          "text": "Dublin"
+        }
+      ],
+      "explication": "Belfast est la capitale de l'Irlande du Nord, partie du Royaume-Uni ; Dublin est celle de la République d'Irlande."
+    },
+    {
+      "id": "eu126",
+      "text": "Quelle est la capitale de l'Écosse ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Édimbourg",
+          "correct": true
+        },
+        {
+          "text": "Dundee"
+        },
+        {
+          "text": "Aberdeen"
+        },
+        {
+          "text": "Glasgow"
+        }
+      ],
+      "explication": "Édimbourg abrite le Parlement écossais ; Glasgow est la ville la plus peuplée d'Écosse."
+    },
+    {
+      "id": "eu127",
+      "text": "Quelle est la capitale du pays de Galles ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Swansea"
+        },
+        {
+          "text": "Cardiff",
+          "correct": true
+        },
+        {
+          "text": "Newport"
+        }
+      ],
+      "explication": "Cardiff, sur la côte sud, est la capitale galloise depuis 1955 et le siège du Senedd."
+    },
+    {
+      "id": "eu128",
+      "text": "Dans quelle ville se trouve le musée du Prado ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Valence"
+        },
+        {
+          "text": "Madrid",
+          "correct": true
+        },
+        {
+          "text": "Séville"
+        },
+        {
+          "text": "Barcelone"
+        }
+      ],
+      "explication": "Le Prado, ouvert en 1819, conserve des chefs-d'œuvre de Vélasquez, Goya et du Greco."
+    },
+    {
+      "id": "eu129",
+      "text": "Dans quelle ville se trouve le Rijksmuseum ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Amsterdam",
+          "correct": true
+        },
+        {
+          "text": "Rotterdam"
+        },
+        {
+          "text": "Bruges"
+        },
+        {
+          "text": "La Haye"
+        }
+      ],
+      "explication": "Le Rijksmuseum d'Amsterdam abrite La Ronde de nuit de Rembrandt et des œuvres de Vermeer."
+    },
+    {
+      "id": "eu130",
+      "text": "Dans quelle ville se trouve la place Rouge ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Saint-Pétersbourg"
+        },
+        {
+          "text": "Moscou",
+          "correct": true
+        },
+        {
+          "text": "Minsk"
+        },
+        {
+          "text": "Kiev"
+        }
+      ],
+      "explication": "La place Rouge longe le Kremlin à Moscou ; elle accueille la cathédrale Saint-Basile."
+    },
+    {
+      "id": "eu131",
+      "text": "Dans quelle ville se trouve le palais de Schönbrunn ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Salzbourg"
+        },
+        {
+          "text": "Prague"
+        },
+        {
+          "text": "Vienne",
+          "correct": true
+        },
+        {
+          "text": "Munich"
+        }
+      ],
+      "explication": "Schönbrunn, ancienne résidence d'été des Habsbourg, se trouve dans l'ouest de Vienne."
+    },
+    {
+      "id": "eu132",
+      "text": "Dans quelle ville se trouve la tour de Belém ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Séville"
+        },
+        {
+          "text": "Madrid"
+        },
+        {
+          "text": "Porto"
+        },
+        {
+          "text": "Lisbonne",
+          "correct": true
+        }
+      ],
+      "explication": "Élevée de 1514 à 1519 à l'embouchure du Tage, la tour de Belém rappelle les grandes découvertes portugaises."
+    },
+    {
+      "id": "eu133",
+      "text": "Dans quelle ville est né Mozart en 1756 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Vienne"
+        },
+        {
+          "text": "Innsbruck"
+        },
+        {
+          "text": "Salzbourg",
+          "correct": true
+        },
+        {
+          "text": "Linz"
+        }
+      ],
+      "explication": "Wolfgang Amadeus Mozart est né à Salzbourg ; il a ensuite fait carrière à Vienne, où il est mort en 1791."
+    },
+    {
+      "id": "eu134",
+      "text": "Quelle ville est le siège officiel du Parlement européen ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Francfort"
+        },
+        {
+          "text": "Bruxelles"
+        },
+        {
+          "text": "Strasbourg",
+          "correct": true
+        },
+        {
+          "text": "Luxembourg"
+        }
+      ],
+      "explication": "Strasbourg est le siège officiel ; les commissions et certaines sessions se tiennent aussi à Bruxelles."
+    },
+    {
+      "id": "eu135",
+      "text": "Dans quelle ville se trouve la Banque centrale européenne ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Francfort",
+          "correct": true
+        },
+        {
+          "text": "Bruxelles"
+        },
+        {
+          "text": "Paris"
+        },
+        {
+          "text": "Luxembourg"
+        }
+      ],
+      "explication": "La BCE siège à Francfort-sur-le-Main depuis sa création en 1998 et gère l'euro."
+    },
+    {
+      "id": "eu136",
+      "text": "Quelle ville abrite la Cour internationale de justice ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Genève"
+        },
+        {
+          "text": "La Haye",
+          "correct": true
+        },
+        {
+          "text": "Bruxelles"
+        },
+        {
+          "text": "Amsterdam"
+        }
+      ],
+      "explication": "La CIJ, organe judiciaire de l'ONU, siège au Palais de la Paix, à La Haye."
+    },
+    {
+      "id": "eu137",
+      "text": "Quelle ville suisse abrite le siège européen de l'ONU ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Genève",
+          "correct": true
+        },
+        {
+          "text": "Bâle"
+        },
+        {
+          "text": "Zurich"
+        },
+        {
+          "text": "Berne"
+        }
+      ],
+      "explication": "L'ONU a son siège européen au Palais des Nations à Genève, ancien siège de la Société des Nations."
+    },
+    {
+      "id": "eu138",
+      "text": "Quelle langue est officielle à Malte avec le maltais ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "l'anglais",
+          "correct": true
+        },
+        {
+          "text": "l'italien"
+        },
+        {
+          "text": "l'arabe"
+        },
+        {
+          "text": "le français"
+        }
+      ],
+      "explication": "Malte, ancienne colonie britannique jusqu'en 1964, a le maltais et l'anglais comme langues officielles."
+    },
+    {
+      "id": "eu139",
+      "text": "Quelle est la monnaie de la Suisse ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "l'euro"
+        },
+        {
+          "text": "le schilling"
+        },
+        {
+          "text": "le franc suisse",
+          "correct": true
+        },
+        {
+          "text": "le florin"
+        }
+      ],
+      "explication": "La Suisse, hors de l'UE, a gardé le franc suisse, une monnaie réputée stable."
+    },
+    {
+      "id": "eu140",
+      "text": "Quelle est la monnaie de la Pologne ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "l'euro"
+        },
+        {
+          "text": "le forint"
+        },
+        {
+          "text": "le złoty",
+          "correct": true
+        },
+        {
+          "text": "la couronne"
+        }
+      ],
+      "explication": "Membre de l'UE mais pas de la zone euro, la Pologne utilise le złoty, « l'or » en polonais."
+    },
+    {
+      "id": "eu141",
+      "text": "Quel pays d'Europe est le plus peuplé, Russie exceptée ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La France"
+        },
+        {
+          "text": "Le Royaume-Uni"
+        },
+        {
+          "text": "L'Italie"
+        },
+        {
+          "text": "L'Allemagne",
+          "correct": true
+        }
+      ],
+      "explication": "L'Allemagne compte environ 84 millions d'habitants, devant la France et le Royaume-Uni (environ 68 millions chacun)."
+    },
+    {
+      "id": "eu142",
+      "text": "Monaco est le deuxième plus petit État du monde.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Monaco couvre environ 2 km², juste après le Vatican (0,44 km²), ce qui en fait le deuxième plus petit État souverain."
+    },
+    {
+      "id": "eu143",
+      "text": "Le Luxembourg est un grand-duché.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le Luxembourg est dirigé par un grand-duc ; c'est le seul grand-duché souverain du monde."
+    },
+    {
+      "id": "eu144",
+      "text": "La Suisse fait partie de l'Union européenne.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Les Suisses ont refusé l'adhésion à l'espace économique européen en 1992 ; la Suisse est liée à l'UE par des accords bilatéraux."
+    },
+    {
+      "id": "eu145",
+      "text": "Andorre a le catalan pour langue officielle.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le catalan est la seule langue officielle d'Andorre, enclavée entre la France et l'Espagne."
+    },
+    {
+      "id": "eu146",
+      "text": "Istanbul est la capitale de la Turquie.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "La capitale est Ankara depuis 1923, choisie par Atatürk ; Istanbul, ancienne capitale ottomane, reste la plus grande ville."
+    },
+    {
+      "id": "eu147",
+      "text": "Saint-Marin est entièrement entouré par l'Italie.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Ce micro-État, l'un des plus anciens du monde, est une enclave en Italie, entre l'Émilie-Romagne et les Marches."
+    },
+    {
+      "id": "eu148",
+      "text": "Le Liechtenstein est situé entre la Suisse et l'Autriche.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Entouré par la Suisse et l'Autriche, deux pays enclavés, le Liechtenstein est un des rares pays doublement enclavés."
+    },
+    {
+      "id": "eu149",
+      "text": "Lesquels de ces pays sont membres de l'Union européenne ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La Suisse"
+        },
+        {
+          "text": "La Pologne",
+          "correct": true
+        },
+        {
+          "text": "Le Portugal",
+          "correct": true
+        },
+        {
+          "text": "Le Danemark",
+          "correct": true
+        },
+        {
+          "text": "La Norvège"
+        },
+        {
+          "text": "L'Islande"
+        }
+      ],
+      "explication": "Le Danemark, le Portugal et la Pologne sont dans l'UE. La Norvège, la Suisse et l'Islande restent en dehors."
+    },
+    {
+      "id": "eu150",
+      "text": "Lesquels de ces pays ont l'euro pour monnaie ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "L'Irlande",
+          "correct": true
+        },
+        {
+          "text": "La Finlande",
+          "correct": true
+        },
+        {
+          "text": "Le Danemark"
+        },
+        {
+          "text": "La Grèce",
+          "correct": true
+        },
+        {
+          "text": "La Suède"
+        },
+        {
+          "text": "La Pologne"
+        }
+      ],
+      "explication": "La Finlande, l'Irlande et la Grèce sont dans la zone euro. La Suède, la Pologne et le Danemark ont gardé leur monnaie."
+    },
+    {
+      "id": "eu151",
+      "text": "Lesquelles de ces villes sont traversées par la Seine ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Bordeaux"
+        },
+        {
+          "text": "Rouen",
+          "correct": true
+        },
+        {
+          "text": "Lyon"
+        },
+        {
+          "text": "Troyes",
+          "correct": true
+        },
+        {
+          "text": "Paris",
+          "correct": true
+        },
+        {
+          "text": "Toulouse"
+        }
+      ],
+      "explication": "Troyes, Paris et Rouen sont sur la Seine. Lyon est sur le Rhône, Bordeaux sur la Garonne, Toulouse aussi."
+    },
+    {
+      "id": "eu152",
+      "text": "Lesquelles de ces villes sont traversées par l'Elbe ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Cologne"
+        },
+        {
+          "text": "Hambourg",
+          "correct": true
+        },
+        {
+          "text": "Francfort"
+        },
+        {
+          "text": "Munich"
+        },
+        {
+          "text": "Magdebourg",
+          "correct": true
+        },
+        {
+          "text": "Dresde",
+          "correct": true
+        }
+      ],
+      "explication": "L'Elbe traverse Dresde, Magdebourg et Hambourg avant la mer du Nord. Munich est sur l'Isar, Cologne sur le Rhin, Francfort sur le Main."
+    },
+    {
+      "id": "eu153",
+      "text": "Lesquels de ces pays ont une frontière avec l'Allemagne ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La Hongrie"
+        },
+        {
+          "text": "La Norvège"
+        },
+        {
+          "text": "L'Espagne"
+        },
+        {
+          "text": "Le Danemark",
+          "correct": true
+        },
+        {
+          "text": "Les Pays-Bas",
+          "correct": true
+        },
+        {
+          "text": "La Pologne",
+          "correct": true
+        }
+      ],
+      "explication": "L'Allemagne, entourée de neuf voisins, touche la Pologne, le Danemark et les Pays-Bas ; ni la Hongrie, ni l'Espagne, ni la Norvège."
+    },
+    {
+      "id": "eu154",
+      "text": "Lesquels de ces pays ont une frontière avec la France ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "L'Autriche"
+        },
+        {
+          "text": "Le Portugal"
+        },
+        {
+          "text": "L'Espagne",
+          "correct": true
+        },
+        {
+          "text": "La Belgique",
+          "correct": true
+        },
+        {
+          "text": "Andorre",
+          "correct": true
+        },
+        {
+          "text": "La Pologne"
+        }
+      ],
+      "explication": "La France touche l'Espagne, la Belgique et Andorre. Le Portugal, l'Autriche et la Pologne n'ont aucune frontière avec elle."
+    },
+    {
+      "id": "eu155",
+      "text": "Lesquels de ces pays utilisent l'alphabet cyrillique ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La Pologne"
+        },
+        {
+          "text": "La Roumanie"
+        },
+        {
+          "text": "La Biélorussie",
+          "correct": true
+        },
+        {
+          "text": "La Bulgarie",
+          "correct": true
+        },
+        {
+          "text": "La Croatie"
+        },
+        {
+          "text": "La Serbie",
+          "correct": true
+        }
+      ],
+      "explication": "La Bulgarie, la Serbie et la Biélorussie écrivent en cyrillique. La Pologne, la Croatie et la Roumanie utilisent l'alphabet latin."
+    },
+    {
+      "id": "eu156",
+      "text": "Lesquelles de ces îles appartiennent à l'Espagne ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Malte"
+        },
+        {
+          "text": "Ibiza",
+          "correct": true
+        },
+        {
+          "text": "Tenerife",
+          "correct": true
+        },
+        {
+          "text": "Rhodes"
+        },
+        {
+          "text": "Majorque",
+          "correct": true
+        },
+        {
+          "text": "Corfou"
+        }
+      ],
+      "explication": "Majorque et Ibiza sont des Baléares ; Tenerife est aux Canaries. Corfou et Rhodes sont grecques, Malte est indépendante."
+    },
+    {
+      "id": "eu157",
+      "text": "Lesquels de ces pays ont un drapeau à croix scandinave ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La Pologne"
+        },
+        {
+          "text": "La Hongrie"
+        },
+        {
+          "text": "La Finlande",
+          "correct": true
+        },
+        {
+          "text": "L'Italie"
+        },
+        {
+          "text": "Le Danemark",
+          "correct": true
+        },
+        {
+          "text": "La Suède",
+          "correct": true
+        }
+      ],
+      "explication": "Le Danemark, la Suède et la Finlande ont une croix décentrée vers le mât, dite nordique ; la Pologne, la Hongrie et l'Italie n'en ont pas."
+    },
+    {
+      "id": "eu158",
+      "text": "Lesquelles de ces villes sont des ports de la mer Baltique ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Riga",
+          "correct": true
+        },
+        {
+          "text": "Vienne"
+        },
+        {
+          "text": "Tallinn",
+          "correct": true
+        },
+        {
+          "text": "Budapest"
+        },
+        {
+          "text": "Prague"
+        },
+        {
+          "text": "Gdansk",
+          "correct": true
+        }
+      ],
+      "explication": "Gdansk, Riga et Tallinn sont des ports sur la Baltique. Prague, Vienne et Budapest sont dans les terres."
+    },
+    {
+      "id": "eu159",
+      "text": "Lesquels de ces pays faisaient partie de l'ancienne Yougoslavie ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La Slovénie",
+          "correct": true
+        },
+        {
+          "text": "La Macédoine du Nord",
+          "correct": true
+        },
+        {
+          "text": "La Bulgarie"
+        },
+        {
+          "text": "La Roumanie"
+        },
+        {
+          "text": "L'Albanie"
+        },
+        {
+          "text": "La Croatie",
+          "correct": true
+        }
+      ],
+      "explication": "La Slovénie, la Croatie et la Macédoine du Nord ont quitté la Yougoslavie en 1991-1992 ; l'Albanie, la Bulgarie et la Roumanie n'en faisaient pas partie."
+    },
+    {
+      "id": "eu160",
+      "text": "Lesquels de ces volcans sont situés en Italie ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "L'Etna",
+          "correct": true
+        },
+        {
+          "text": "Le Teide"
+        },
+        {
+          "text": "Le Stromboli",
+          "correct": true
+        },
+        {
+          "text": "Le Krakatoa"
+        },
+        {
+          "text": "L'Hekla"
+        },
+        {
+          "text": "Le Vésuve",
+          "correct": true
+        }
+      ],
+      "explication": "L'Etna, le Vésuve et le Stromboli sont italiens. Le Teide est aux Canaries, l'Hekla en Islande, le Krakatoa en Indonésie."
+    },
+    {
+      "id": "eu161",
+      "text": "Lesquels de ces pays ont une façade sur la mer du Nord ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La Norvège",
+          "correct": true
+        },
+        {
+          "text": "Les Pays-Bas",
+          "correct": true
+        },
+        {
+          "text": "L'Espagne"
+        },
+        {
+          "text": "L'Italie"
+        },
+        {
+          "text": "Le Danemark",
+          "correct": true
+        },
+        {
+          "text": "La Pologne"
+        }
+      ],
+      "explication": "La Norvège, les Pays-Bas et le Danemark bordent la mer du Nord. La Pologne donne sur la Baltique, l'Espagne et l'Italie sur la Méditerranée."
+    },
+    {
+      "id": "eu162",
+      "text": "Lesquelles de ces villes ont accueilli les Jeux olympiques d'été ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Londres",
+          "correct": true
+        },
+        {
+          "text": "Bruxelles"
+        },
+        {
+          "text": "Prague"
+        },
+        {
+          "text": "Vienne"
+        },
+        {
+          "text": "Athènes",
+          "correct": true
+        },
+        {
+          "text": "Barcelone",
+          "correct": true
+        }
+      ],
+      "explication": "Barcelone (1992), Athènes (1896, 2004) et Londres (1908, 1948, 2012) ont accueilli les Jeux d'été ; Bruxelles, Vienne et Prague jamais."
+    },
+    {
+      "id": "eu163",
+      "text": "Lesquels de ces pays ont la couronne pour monnaie ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La Pologne"
+        },
+        {
+          "text": "La Finlande"
+        },
+        {
+          "text": "La Norvège",
+          "correct": true
+        },
+        {
+          "text": "Le Danemark",
+          "correct": true
+        },
+        {
+          "text": "La Hongrie"
+        },
+        {
+          "text": "La Suède",
+          "correct": true
+        }
+      ],
+      "explication": "La Suède, le Danemark et la Norvège ont chacun une couronne. La Pologne a le złoty, la Hongrie le forint, la Finlande l'euro."
+    },
+    {
+      "id": "eu164",
+      "text": "Lesquels de ces fleuves se jettent dans la mer Noire ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le Dniepr",
+          "correct": true
+        },
+        {
+          "text": "Le Dniestr",
+          "correct": true
+        },
+        {
+          "text": "Le Rhin"
+        },
+        {
+          "text": "L'Elbe"
+        },
+        {
+          "text": "La Vistule"
+        },
+        {
+          "text": "Le Danube",
+          "correct": true
+        }
+      ],
+      "explication": "Le Danube, le Dniepr et le Dniestr rejoignent la mer Noire. Le Rhin et l'Elbe vont en mer du Nord, la Vistule en Baltique."
     }
   ]
 }

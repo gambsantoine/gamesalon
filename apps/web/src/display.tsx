@@ -6,7 +6,7 @@ import { conn, useNet } from "./net";
 import { t, tb, tw } from "./i18n";
 import { ThemeGallery } from "./ThemeGallery";
 import { QuizAnswers, QuizTimer, SoundWarning, SpeedBoard, quizStatus, tq, type QuizViewData } from "./pages/QuizView";
-import { AnsweredStack, QuizImage, QuizMeta, QuizNote, Verdict } from "./ds/quiz";
+import { AnsweredStack, Explain, QuizImage, QuizMeta, QuizNote, Verdict } from "./ds/quiz";
 import { GameView } from "./pages/GameView";
 import { useQuizSounds } from "./sound";
 /** Reste monté pendant toute la partie (y compris les résultats) : joue les sons du quiz sur l'écran principal. */
@@ -88,6 +88,7 @@ function StageQuiz({ view }: { view: RoomView }) {
           {q.image && <QuizImage src={q.image} />}
           {intro ? <QuizNote>{tq.reading}</QuizNote>
             : <QuizAnswers g={g} state={revealed ? "reveal" : g.iAnswered ? "locked" : "open"} picked={picked} onPick={canAnswer ? onPick : undefined} />}
+          {revealed && <Explain text={q.explication} />}
         </>
       )}
     </Screen>

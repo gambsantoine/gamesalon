@@ -44,7 +44,7 @@ export interface Track {
   question?: string;
   /** Ce que désigne la 2e information quand elle est demandée (« le film », « la série », « l’artiste »…) : titre de l'écran « Trouve … ». */
   kind?: string;
-  /** Pochette locale (chemin commençant par « / ») ; pour iTunes, la pochette vient du relais. */
+  /** Pochette : chemin local (« / ») ou lien https (récupéré par le relais, jamais par le navigateur) ; sinon iTunes (pochette du titre) ou YouTube (miniature) via le relais. */
   cover?: string;
 }
 
@@ -105,6 +105,6 @@ export function validateTrack(t: Track): string[] {
   } else errs.push("source : type inconnu");
   if (t.chorus !== undefined && !(Number.isFinite(t.chorus) && t.chorus >= 0)) errs.push("chorus >= 0");
   if (t.question !== undefined && !(t.question.trim() && t.question.length <= 80)) errs.push("question : 1 à 80 caractères");
-  if (t.cover !== undefined && !(t.cover.startsWith("/") && !t.cover.startsWith("//") && !t.cover.includes(".."))) errs.push("cover : chemin local commençant par /");
+  if (t.cover !== undefined && !((t.cover.startsWith("/") && !t.cover.startsWith("//") && !t.cover.includes("..")) || /^https:\/\/[^\s@]+$/i.test(t.cover))) errs.push("cover : chemin local commençant par / ou lien https");
   return errs;
 }

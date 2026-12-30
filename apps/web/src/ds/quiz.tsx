@@ -67,6 +67,12 @@ export function Verdict({ kind, title, row, children }: { kind: "ok" | "part" | 
   );
 }
 
+/** Explication de la bonne réponse, affichée aux résultats de la question. */
+export function Explain({ text }: { text?: string }) {
+  if (!text) return null;
+  return <aside className="dq-explain" role="note"><b><span aria-hidden>💡</span> Explication</b><p>{text}</p></aside>;
+}
+
 /** Rien à faire pour le moment : sablier, titre, détail. */
 export function WaitPanel({ title, sub }: { title: string; sub?: string }) {
   return (

@@ -10,111 +10,219 @@
       "text": "Les pyramides de Gizeh ont été bâties par les Romains.",
       "seconds": 10,
       "choices": [
-        {"text": "Faux", "correct": true},
-        {"text": "Vrai"}
-      ]
+        {
+          "text": "Faux",
+          "correct": true
+        },
+        {
+          "text": "Vrai"
+        }
+      ],
+      "explication": "Les pyramides de Gizeh datent de l'Ancien Empire, vers 2600-2500 av. J.-C., sous Khéops, Khéphren et Mykérinos : plus de 2 000 ans avant Rome."
     },
     {
       "id": "hm02",
       "text": "Lesquelles de ces villes étaient des cités grecques de l'Antiquité ?",
       "seconds": 25,
       "choices": [
-        {"text": "Athènes", "correct": true},
-        {"text": "Babylone"},
-        {"text": "Sparte", "correct": true},
-        {"text": "Thèbes", "correct": true},
-        {"text": "Memphis"},
-        {"text": "Carthage"}
-      ]
+        {
+          "text": "Athènes",
+          "correct": true
+        },
+        {
+          "text": "Babylone"
+        },
+        {
+          "text": "Sparte",
+          "correct": true
+        },
+        {
+          "text": "Thèbes",
+          "correct": true
+        },
+        {
+          "text": "Memphis"
+        },
+        {
+          "text": "Carthage"
+        }
+      ],
+      "explication": "Athènes, Sparte et Thèbes (en Béotie) étaient des cités grecques. Babylone est en Mésopotamie, Memphis en Égypte, et Carthage fut fondée par les Phéniciens."
     },
     {
       "id": "hm03",
       "text": "Qui fut le premier empereur romain ?",
       "seconds": 15,
       "choices": [
-        {"text": "Caligula"},
-        {"text": "Jules César"},
-        {"text": "Néron"},
-        {"text": "Auguste", "correct": true}
-      ]
+        {
+          "text": "Caligula"
+        },
+        {
+          "text": "Jules César"
+        },
+        {
+          "text": "Néron"
+        },
+        {
+          "text": "Auguste",
+          "correct": true
+        }
+      ],
+      "explication": "Octave, héritier de César, prend le nom d'Auguste en 27 av. J.-C. et fonde l'Empire. César fut dictateur à vie, mais jamais empereur."
     },
     {
       "id": "hm04",
       "text": "Lesquels de ces monuments sont des Sept Merveilles du monde antique ?",
       "seconds": 25,
       "choices": [
-        {"text": "La grande pyramide de Gizeh", "correct": true},
-        {"text": "Le colosse de Rhodes", "correct": true},
-        {"text": "Le Colisée"},
-        {"text": "Le Parthénon"},
-        {"text": "Machu Picchu"},
-        {"text": "Le phare d'Alexandrie", "correct": true}
-      ]
+        {
+          "text": "La grande pyramide de Gizeh",
+          "correct": true
+        },
+        {
+          "text": "Le colosse de Rhodes",
+          "correct": true
+        },
+        {
+          "text": "Le Colisée"
+        },
+        {
+          "text": "Le Parthénon"
+        },
+        {
+          "text": "Machu Picchu"
+        },
+        {
+          "text": "Le phare d'Alexandrie",
+          "correct": true
+        }
+      ],
+      "explication": "Seuls la grande pyramide, le colosse de Rhodes et le phare d'Alexandrie font partie des Sept Merveilles antiques. Machu Picchu est inca, du XVe siècle."
     },
     {
       "id": "hm06",
       "text": "En quelle année Christophe Colomb atteint-il l'Amérique ?",
       "seconds": 15,
       "choices": [
-        {"text": "1519"},
-        {"text": "1607"},
-        {"text": "1415"},
-        {"text": "1492", "correct": true}
-      ]
+        {
+          "text": "1519"
+        },
+        {
+          "text": "1607"
+        },
+        {
+          "text": "1415"
+        },
+        {
+          "text": "1492",
+          "correct": true
+        }
+      ],
+      "explication": "Colomb aborde les Bahamas le 12 octobre 1492 pour la couronne d'Espagne, en cherchant une route vers les Indes par l'ouest."
     },
     {
       "id": "hm07",
       "text": "Quel peuple a bâti la cité de Machu Picchu ?",
       "seconds": 12,
       "choices": [
-        {"text": "Les Aztèques"},
-        {"text": "Les Mayas"},
-        {"text": "Les Incas", "correct": true}
-      ]
+        {
+          "text": "Les Aztèques"
+        },
+        {
+          "text": "Les Mayas"
+        },
+        {
+          "text": "Les Incas",
+          "correct": true
+        }
+      ],
+      "explication": "Machu Picchu fut bâtie vers 1450 dans les Andes péruviennes, sans doute pour l'empereur inca Pachacutec. Aztèques et Mayas vivaient plus au nord."
     },
     {
       "id": "hm08",
       "text": "Lesquels de ces personnages ont été rois de France ?",
       "seconds": 25,
       "choices": [
-        {"text": "Henri IV", "correct": true},
-        {"text": "François Ier", "correct": true},
-        {"text": "Louis XIV", "correct": true},
-        {"text": "Charles Quint"},
-        {"text": "Guillaume le Conquérant"},
-        {"text": "Frédéric II"}
-      ]
+        {
+          "text": "Henri IV",
+          "correct": true
+        },
+        {
+          "text": "François Ier",
+          "correct": true
+        },
+        {
+          "text": "Louis XIV",
+          "correct": true
+        },
+        {
+          "text": "Charles Quint"
+        },
+        {
+          "text": "Guillaume le Conquérant"
+        },
+        {
+          "text": "Frédéric II"
+        }
+      ],
+      "explication": "Henri IV, François Ier et Louis XIV ont régné sur la France. Charles Quint était empereur germanique, Guillaume roi d'Angleterre, Frédéric II roi de Prusse."
     },
     {
       "id": "hm09",
       "text": "En quelle année commence la Révolution française ?",
       "seconds": 15,
       "choices": [
-        {"text": "1789", "correct": true},
-        {"text": "1776"},
-        {"text": "1804"},
-        {"text": "1815"}
-      ]
+        {
+          "text": "1789",
+          "correct": true
+        },
+        {
+          "text": "1776"
+        },
+        {
+          "text": "1804"
+        },
+        {
+          "text": "1815"
+        }
+      ],
+      "explication": "La prise de la Bastille, le 14 juillet 1789, ouvre la Révolution. 1776 est l'indépendance américaine, 1804 le sacre de Napoléon, 1815 Waterloo."
     },
     {
       "id": "hm10",
       "text": "Quel nombre l'écriture romaine XLII représente-t-elle ?",
       "seconds": 20,
       "choices": [
-        {"text": "62"},
-        {"text": "42", "correct": true},
-        {"text": "52"},
-        {"text": "38"}
-      ]
+        {
+          "text": "62"
+        },
+        {
+          "text": "42",
+          "correct": true
+        },
+        {
+          "text": "52"
+        },
+        {
+          "text": "38"
+        }
+      ],
+      "explication": "XL vaut 50 − 10 = 40, puis II ajoute 2 : XLII = 42. Un symbole plus petit placé devant un plus grand se soustrait."
     },
     {
       "id": "hm11",
       "text": "Napoléon Bonaparte est né en Corse.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Napoléon naît le 15 août 1769 à Ajaccio, un an après le rattachement de la Corse à la France par Gênes (traité de Versailles, 1768)."
     },
     {
       "id": "hm12",
@@ -122,87 +230,166 @@
       "image": "/quiz/histoire-monde/hm12.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Un viaduc"},
-        {"text": "Un amphithéâtre"},
-        {"text": "Un aqueduc", "correct": true},
-        {"text": "Un phare"}
-      ]
+        {
+          "text": "Un viaduc"
+        },
+        {
+          "text": "Un amphithéâtre"
+        },
+        {
+          "text": "Un aqueduc",
+          "correct": true
+        },
+        {
+          "text": "Un phare"
+        }
+      ],
+      "explication": "Un aqueduc transporte l'eau par simple pente sur de longues arches. Le pont du Gard, près de Nîmes, en est l'exemple romain le plus célèbre en France."
     },
     {
       "id": "hm13",
       "text": "Quelle cité grecque était célèbre pour ses guerriers ?",
       "seconds": 15,
       "choices": [
-        {"text": "Sparte", "correct": true},
-        {"text": "Delphes"},
-        {"text": "Corinthe"},
-        {"text": "Athènes"}
-      ]
+        {
+          "text": "Sparte",
+          "correct": true
+        },
+        {
+          "text": "Delphes"
+        },
+        {
+          "text": "Corinthe"
+        },
+        {
+          "text": "Athènes"
+        }
+      ],
+      "explication": "Sparte formait ses citoyens à la guerre dès l'enfance (l'agôgê). Ses hoplites sont restés célèbres, notamment aux Thermopyles en 480 av. J.-C."
     },
     {
       "id": "hm14",
       "text": "Qui a levé le siège d'Orléans en 1429 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Catherine de Médicis"},
-        {"text": "Aliénor d'Aquitaine"},
-        {"text": "Blanche de Castille"},
-        {"text": "Jeanne d'Arc", "correct": true}
-      ]
+        {
+          "text": "Catherine de Médicis"
+        },
+        {
+          "text": "Aliénor d'Aquitaine"
+        },
+        {
+          "text": "Blanche de Castille"
+        },
+        {
+          "text": "Jeanne d'Arc",
+          "correct": true
+        }
+      ],
+      "explication": "À la tête des troupes de Charles VII, Jeanne d'Arc libère Orléans le 8 mai 1429 après sept mois de siège anglais, ce qui ouvre la voie au sacre de Reims."
     },
     {
       "id": "hm16",
       "text": "Quel savant polonais a défendu en 1543 un modèle avec le Soleil au centre de l'Univers ?",
       "seconds": 20,
       "choices": [
-        {"text": "Galilée"},
-        {"text": "Newton"},
-        {"text": "Copernic", "correct": true},
-        {"text": "Ptolémée"}
-      ]
+        {
+          "text": "Galilée"
+        },
+        {
+          "text": "Newton"
+        },
+        {
+          "text": "Copernic",
+          "correct": true
+        },
+        {
+          "text": "Ptolémée"
+        }
+      ],
+      "explication": "Dans De revolutionibus (1543), Nicolas Copernic place le Soleil au centre : c'est l'héliocentrisme. Ptolémée soutenait l'inverse, et Galilée l'a défendu plus tard."
     },
     {
       "id": "hm17",
       "text": "Quel général carthaginois a franchi les Alpes avec des éléphants ?",
       "seconds": 15,
       "choices": [
-        {"text": "Hannibal", "correct": true},
-        {"text": "Scipion"},
-        {"text": "Hamilcar"},
-        {"text": "Spartacus"}
-      ]
+        {
+          "text": "Hannibal",
+          "correct": true
+        },
+        {
+          "text": "Scipion"
+        },
+        {
+          "text": "Hamilcar"
+        },
+        {
+          "text": "Spartacus"
+        }
+      ],
+      "explication": "Hannibal Barca franchit les Alpes en 218 av. J.-C. avec des éléphants de guerre pour attaquer Rome. Scipion sera son vainqueur à Zama."
     },
     {
       "id": "hm18",
       "text": "Quel empire était dirigé par un tsar ?",
       "seconds": 12,
       "choices": [
-        {"text": "L'Empire des Incas"},
-        {"text": "L'Empire russe", "correct": true},
-        {"text": "L'Empire ottoman"}
-      ]
+        {
+          "text": "L'Empire des Incas"
+        },
+        {
+          "text": "L'Empire russe",
+          "correct": true
+        },
+        {
+          "text": "L'Empire ottoman"
+        }
+      ],
+      "explication": "« Tsar » vient de « César » : c'était le titre des souverains russes jusqu'en 1917. Les Ottomans avaient un sultan, les Incas un Sapa Inca."
     },
     {
       "id": "hm20",
       "text": "Lesquels ont combattu du côté des Alliés pendant la Seconde Guerre mondiale ?",
       "seconds": 25,
       "choices": [
-        {"text": "Les États-Unis", "correct": true},
-        {"text": "Le Japon"},
-        {"text": "Le Royaume-Uni", "correct": true},
-        {"text": "L'Allemagne"}
-      ]
+        {
+          "text": "Les États-Unis",
+          "correct": true
+        },
+        {
+          "text": "Le Japon"
+        },
+        {
+          "text": "Le Royaume-Uni",
+          "correct": true
+        },
+        {
+          "text": "L'Allemagne"
+        }
+      ],
+      "explication": "Les États-Unis et le Royaume-Uni faisaient partie des Alliés, avec l'URSS et la France libre. Le Japon et l'Allemagne appartenaient à l'Axe."
     },
     {
       "id": "hm21",
       "text": "Quelle guerre a opposé la France et l'Angleterre de 1337 à 1453 ?",
       "seconds": 15,
       "choices": [
-        {"text": "La guerre de Sept Ans"},
-        {"text": "La guerre de Crimée"},
-        {"text": "La guerre de Cent Ans", "correct": true},
-        {"text": "La guerre de Trente Ans"}
-      ]
+        {
+          "text": "La guerre de Sept Ans"
+        },
+        {
+          "text": "La guerre de Crimée"
+        },
+        {
+          "text": "La guerre de Cent Ans",
+          "correct": true
+        },
+        {
+          "text": "La guerre de Trente Ans"
+        }
+      ],
+      "explication": "Avec ses trêves, la guerre de Cent Ans a duré 116 ans, jusqu'à la défaite anglaise à Castillon en 1453. La guerre de Sept Ans date de 1756-1763."
     },
     {
       "id": "hm22",
@@ -210,24 +397,50 @@
       "image": "/quiz/histoire-monde/hm22.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "À mesurer le temps"},
-        {"text": "À peser"},
-        {"text": "À s'orienter", "correct": true},
-        {"text": "À calculer"}
-      ]
+        {
+          "text": "À mesurer le temps"
+        },
+        {
+          "text": "À peser"
+        },
+        {
+          "text": "À s'orienter",
+          "correct": true
+        },
+        {
+          "text": "À calculer"
+        }
+      ],
+      "explication": "La boussole, d'origine chinoise, se répand en Europe aux XIIe-XIIIe siècles : son aiguille aimantée indique le nord, ce qui permet de s'orienter, même en mer."
     },
     {
       "id": "hm23",
       "text": "Lesquels de ces artistes sont de la Renaissance italienne ?",
       "seconds": 25,
       "choices": [
-        {"text": "Monet"},
-        {"text": "Rembrandt"},
-        {"text": "Léonard de Vinci", "correct": true},
-        {"text": "Raphaël", "correct": true},
-        {"text": "Michel-Ange", "correct": true},
-        {"text": "Picasso"}
-      ]
+        {
+          "text": "Monet"
+        },
+        {
+          "text": "Rembrandt"
+        },
+        {
+          "text": "Léonard de Vinci",
+          "correct": true
+        },
+        {
+          "text": "Raphaël",
+          "correct": true
+        },
+        {
+          "text": "Michel-Ange",
+          "correct": true
+        },
+        {
+          "text": "Picasso"
+        }
+      ],
+      "explication": "Léonard de Vinci, Raphaël et Michel-Ange sont les grands maîtres de la Renaissance italienne. Monet est impressionniste, Rembrandt hollandais, Picasso du XXe siècle."
     },
     {
       "id": "hm24",
@@ -235,30 +448,54 @@
       "image": "/quiz/histoire-monde/hm24.jpg",
       "seconds": 17,
       "choices": [
-        {"text": "Un cartouche", "correct": true},
-        {"text": "Un sarcophage"},
-        {"text": "Une stèle"}
-      ]
+        {
+          "text": "Un cartouche",
+          "correct": true
+        },
+        {
+          "text": "Un sarcophage"
+        },
+        {
+          "text": "Une stèle"
+        }
+      ],
+      "explication": "Le cartouche, ovale formé d'une corde nouée, enferme le nom royal en hiéroglyphes et est censé le protéger. Un sarcophage est un cercueil, une stèle une dalle gravée."
     },
     {
       "id": "hm25",
       "text": "Quel roi de France était surnommé le Roi-Soleil ?",
       "seconds": 15,
       "choices": [
-        {"text": "Louis XVI"},
-        {"text": "Louis XIII"},
-        {"text": "Louis XV"},
-        {"text": "Louis XIV", "correct": true}
-      ]
+        {
+          "text": "Louis XVI"
+        },
+        {
+          "text": "Louis XIII"
+        },
+        {
+          "text": "Louis XV"
+        },
+        {
+          "text": "Louis XIV",
+          "correct": true
+        }
+      ],
+      "explication": "Louis XIV (1643-1715) adopte le Soleil pour emblème, symbole de la monarchie absolue. Son règne de 72 ans est le plus long de l'histoire de France."
     },
     {
       "id": "hm27",
       "text": "La Première Guerre mondiale s'est terminée en 1918.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "L'armistice est signé le 11 novembre 1918 à Rethondes et met fin aux combats de la Première Guerre mondiale, commencée en 1914."
     },
     {
       "id": "hm28",
@@ -266,35 +503,69 @@
       "image": "/quiz/histoire-monde/hm28.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "L'imprimerie", "correct": true},
-        {"text": "Le télescope"},
-        {"text": "La boussole"},
-        {"text": "Le papier"}
-      ]
+        {
+          "text": "L'imprimerie",
+          "correct": true
+        },
+        {
+          "text": "Le télescope"
+        },
+        {
+          "text": "La boussole"
+        },
+        {
+          "text": "Le papier"
+        }
+      ],
+      "explication": "Vers 1450, Gutenberg met au point à Mayence les caractères mobiles en métal, qui permettent d'imprimer des livres en série, comme la Bible de 1455."
     },
     {
       "id": "hm29",
       "text": "Quel navigateur a atteint l'Inde par mer en 1498 en contournant l'Afrique ?",
       "seconds": 15,
       "choices": [
-        {"text": "Jacques Cartier"},
-        {"text": "James Cook"},
-        {"text": "Vasco de Gama", "correct": true},
-        {"text": "Magellan"}
-      ]
+        {
+          "text": "Jacques Cartier"
+        },
+        {
+          "text": "James Cook"
+        },
+        {
+          "text": "Vasco de Gama",
+          "correct": true
+        },
+        {
+          "text": "Magellan"
+        }
+      ],
+      "explication": "Vasco de Gama atteint Calicut en mai 1498 après avoir contourné le cap de Bonne-Espérance, ouvrant la route maritime des épices vers l'Inde."
     },
     {
       "id": "hm30",
       "text": "Quelle était la capitale de l'Empire byzantin ?",
       "seconds": 20,
       "choices": [
-        {"text": "Constantinople", "correct": true},
-        {"text": "Athènes"},
-        {"text": "Alexandrie"},
-        {"text": "Carthage"},
-        {"text": "Damas"},
-        {"text": "Rome"}
-      ]
+        {
+          "text": "Constantinople",
+          "correct": true
+        },
+        {
+          "text": "Athènes"
+        },
+        {
+          "text": "Alexandrie"
+        },
+        {
+          "text": "Carthage"
+        },
+        {
+          "text": "Damas"
+        },
+        {
+          "text": "Rome"
+        }
+      ],
+      "explication": "Fondée en 330 par Constantin sur le site de Byzance, Constantinople reste la capitale de l'Empire romain d'Orient jusqu'à sa chute en 1453."
     },
     {
       "id": "hm31",
@@ -302,102 +573,202 @@
       "image": "/quiz/histoire-monde/hm31.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Le vent"},
-        {"text": "L'électricité"},
-        {"text": "La vapeur", "correct": true},
-        {"text": "Le pétrole"}
-      ]
+        {
+          "text": "Le vent"
+        },
+        {
+          "text": "L'électricité"
+        },
+        {
+          "text": "La vapeur",
+          "correct": true
+        },
+        {
+          "text": "Le pétrole"
+        }
+      ],
+      "explication": "Les machines à vapeur alimentées au charbon (locomotives, bateaux, usines) sont le moteur de la révolution industrielle du XIXe siècle."
     },
     {
       "id": "hm32",
       "text": "Quel traité de 1919 a mis fin officiellement à la guerre avec l'Allemagne ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le traité de Versailles", "correct": true},
-        {"text": "Le traité de Westphalie"},
-        {"text": "Le traité de Rome"},
-        {"text": "Le traité de Vienne"}
-      ]
+        {
+          "text": "Le traité de Versailles",
+          "correct": true
+        },
+        {
+          "text": "Le traité de Westphalie"
+        },
+        {
+          "text": "Le traité de Rome"
+        },
+        {
+          "text": "Le traité de Vienne"
+        }
+      ],
+      "explication": "Signé le 28 juin 1919 dans la galerie des Glaces, le traité de Versailles impose à l'Allemagne des réparations et des pertes territoriales. Westphalie date de 1648."
     },
     {
       "id": "hm33",
       "text": "Quel pharaon a vu son tombeau découvert presque intact en 1922 ?",
       "seconds": 12,
       "choices": [
-        {"text": "Khéops"},
-        {"text": "Ramsès II"},
-        {"text": "Toutânkhamon", "correct": true}
-      ]
+        {
+          "text": "Khéops"
+        },
+        {
+          "text": "Ramsès II"
+        },
+        {
+          "text": "Toutânkhamon",
+          "correct": true
+        }
+      ],
+      "explication": "Howard Carter découvre en novembre 1922, dans la Vallée des Rois, la tombe de Toutânkhamon, presque intacte et remplie de milliers d'objets."
     },
     {
       "id": "hm35",
       "text": "Quelle civilisation a inventé l'écriture cunéiforme ?",
       "seconds": 15,
       "choices": [
-        {"text": "Les Phéniciens"},
-        {"text": "Les Grecs"},
-        {"text": "Les Sumériens", "correct": true},
-        {"text": "Les Égyptiens"}
-      ]
+        {
+          "text": "Les Phéniciens"
+        },
+        {
+          "text": "Les Grecs"
+        },
+        {
+          "text": "Les Sumériens",
+          "correct": true
+        },
+        {
+          "text": "Les Égyptiens"
+        }
+      ],
+      "explication": "Les Sumériens inventent l'écriture cunéiforme vers 3300 av. J.-C., à Uruk en Mésopotamie, en pressant un roseau taillé dans l'argile."
     },
     {
       "id": "hm36",
       "text": "Lesquelles de ces civilisations se sont développées en Amérique avant Colomb ?",
       "seconds": 25,
       "choices": [
-        {"text": "Les Phéniciens"},
-        {"text": "Les Mayas", "correct": true},
-        {"text": "Les Aztèques", "correct": true},
-        {"text": "Les Sumériens"},
-        {"text": "Les Hittites"},
-        {"text": "Les Incas", "correct": true}
-      ]
+        {
+          "text": "Les Phéniciens"
+        },
+        {
+          "text": "Les Mayas",
+          "correct": true
+        },
+        {
+          "text": "Les Aztèques",
+          "correct": true
+        },
+        {
+          "text": "Les Sumériens"
+        },
+        {
+          "text": "Les Hittites"
+        },
+        {
+          "text": "Les Incas",
+          "correct": true
+        }
+      ],
+      "explication": "Mayas, Aztèques et Incas sont des civilisations précolombiennes d'Amérique. Phéniciens, Sumériens et Hittites vivaient au Proche-Orient."
     },
     {
       "id": "hm37",
       "text": "Quelle expédition lancée en 1519 a réalisé le premier tour du monde ?",
       "seconds": 20,
       "choices": [
-        {"text": "Celle de Magellan", "correct": true},
-        {"text": "Celle de Colomb"},
-        {"text": "Celle de Marco Polo"},
-        {"text": "Celle de Vasco de Gama"},
-        {"text": "Celle de Cook"},
-        {"text": "Celle de Cartier"}
-      ]
+        {
+          "text": "Celle de Magellan",
+          "correct": true
+        },
+        {
+          "text": "Celle de Colomb"
+        },
+        {
+          "text": "Celle de Marco Polo"
+        },
+        {
+          "text": "Celle de Vasco de Gama"
+        },
+        {
+          "text": "Celle de Cook"
+        },
+        {
+          "text": "Celle de Cartier"
+        }
+      ],
+      "explication": "L'expédition part d'Espagne en 1519. Magellan meurt aux Philippines en 1521 et Elcano ramène la Victoria à Séville en 1522, bouclant le premier tour du monde."
     },
     {
       "id": "hm38",
       "text": "Lesquelles de ces inventions viennent de Chine ?",
       "seconds": 25,
       "choices": [
-        {"text": "La poudre à canon", "correct": true},
-        {"text": "Le chemin de fer"},
-        {"text": "La machine à écrire"},
-        {"text": "La boussole", "correct": true},
-        {"text": "Le téléphone"},
-        {"text": "Le papier", "correct": true}
-      ]
+        {
+          "text": "La poudre à canon",
+          "correct": true
+        },
+        {
+          "text": "Le chemin de fer"
+        },
+        {
+          "text": "La machine à écrire"
+        },
+        {
+          "text": "La boussole",
+          "correct": true
+        },
+        {
+          "text": "Le téléphone"
+        },
+        {
+          "text": "Le papier",
+          "correct": true
+        }
+      ],
+      "explication": "Les Chinois ont inventé le papier, la poudre à canon et la boussole. Chemin de fer, machine à écrire et téléphone sont des inventions occidentales du XIXe siècle."
     },
     {
       "id": "hm40",
       "text": "Les Vikings sont originaires d'Amérique du Sud.",
       "seconds": 10,
       "choices": [
-        {"text": "Faux", "correct": true},
-        {"text": "Vrai"}
-      ]
+        {
+          "text": "Faux",
+          "correct": true
+        },
+        {
+          "text": "Vrai"
+        }
+      ],
+      "explication": "Les Vikings viennent de Scandinavie (Norvège, Danemark, Suède). Ils ont atteint l'Amérique du Nord vers l'an 1000, avec Leif Erikson."
     },
     {
       "id": "hm41",
       "text": "Quel mur, construit en 1961, a été ouvert le 9 novembre 1989 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le mur d'Hadrien"},
-        {"text": "Le mur de Berlin", "correct": true},
-        {"text": "La Grande Muraille"},
-        {"text": "Le mur de l'Atlantique"}
-      ]
+        {
+          "text": "Le mur d'Hadrien"
+        },
+        {
+          "text": "Le mur de Berlin",
+          "correct": true
+        },
+        {
+          "text": "La Grande Muraille"
+        },
+        {
+          "text": "Le mur de l'Atlantique"
+        }
+      ],
+      "explication": "Le mur de Berlin est érigé en août 1961 par la RDA. Le 9 novembre 1989, les frontières s'ouvrent, avant la réunification allemande de 1990."
     },
     {
       "id": "hm42",
@@ -405,46 +776,92 @@
       "image": "/quiz/histoire-monde/hm42.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Les Romains"},
-        {"text": "Les Vikings", "correct": true},
-        {"text": "Les Égyptiens"},
-        {"text": "Les Phéniciens"}
-      ]
+        {
+          "text": "Les Romains"
+        },
+        {
+          "text": "Les Vikings",
+          "correct": true
+        },
+        {
+          "text": "Les Égyptiens"
+        },
+        {
+          "text": "Les Phéniciens"
+        }
+      ],
+      "explication": "Les drakkars sont les navires à coque effilée et peu profonde des Vikings, capables de remonter les fleuves comme de traverser l'Atlantique Nord."
     },
     {
       "id": "hm43",
       "text": "Lesquels de ces dirigeants ont été empereurs romains ?",
       "seconds": 25,
       "choices": [
-        {"text": "Auguste", "correct": true},
-        {"text": "Trajan", "correct": true},
-        {"text": "Périclès"},
-        {"text": "Hannibal"},
-        {"text": "Constantin", "correct": true},
-        {"text": "Ramsès II"}
-      ]
+        {
+          "text": "Auguste",
+          "correct": true
+        },
+        {
+          "text": "Trajan",
+          "correct": true
+        },
+        {
+          "text": "Périclès"
+        },
+        {
+          "text": "Hannibal"
+        },
+        {
+          "text": "Constantin",
+          "correct": true
+        },
+        {
+          "text": "Ramsès II"
+        }
+      ],
+      "explication": "Auguste, Trajan et Constantin ont été empereurs romains. Périclès était athénien, Hannibal carthaginois et Ramsès II pharaon d'Égypte."
     },
     {
       "id": "hm44",
       "text": "À quel siècle Constantinople est-elle prise par les Ottomans (1453) ?",
       "seconds": 15,
       "choices": [
-        {"text": "Au XIIIe siècle"},
-        {"text": "Au XVe siècle", "correct": true},
-        {"text": "Au XVIe siècle"},
-        {"text": "Au XIVe siècle"}
-      ]
+        {
+          "text": "Au XIIIe siècle"
+        },
+        {
+          "text": "Au XVe siècle",
+          "correct": true
+        },
+        {
+          "text": "Au XVIe siècle"
+        },
+        {
+          "text": "Au XIVe siècle"
+        }
+      ],
+      "explication": "Le 29 mai 1453, le sultan Mehmed II prend Constantinople. Le XVe siècle va de 1401 à 1500 ; cette chute met fin à l'Empire byzantin."
     },
     {
       "id": "hm45",
       "text": "Quelle bataille de 1815 marque la défaite finale de Napoléon ?",
       "seconds": 15,
       "choices": [
-        {"text": "Waterloo", "correct": true},
-        {"text": "Austerlitz"},
-        {"text": "Trafalgar"},
-        {"text": "Wagram"}
-      ]
+        {
+          "text": "Waterloo",
+          "correct": true
+        },
+        {
+          "text": "Austerlitz"
+        },
+        {
+          "text": "Trafalgar"
+        },
+        {
+          "text": "Wagram"
+        }
+      ],
+      "explication": "Le 18 juin 1815, Wellington et Blücher battent Napoléon à Waterloo, en Belgique. Austerlitz (1805) et Wagram (1809) furent au contraire des victoires françaises."
     },
     {
       "id": "hm46",
@@ -452,43 +869,83 @@
       "image": "/quiz/histoire-monde/hm46.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Un théâtre"},
-        {"text": "Un forum"},
-        {"text": "Un amphithéâtre", "correct": true},
-        {"text": "Des thermes"}
-      ]
+        {
+          "text": "Un théâtre"
+        },
+        {
+          "text": "Un forum"
+        },
+        {
+          "text": "Un amphithéâtre",
+          "correct": true
+        },
+        {
+          "text": "Des thermes"
+        }
+      ],
+      "explication": "Un amphithéâtre est une arène elliptique entourée de gradins. Le Colisée, inauguré en 80, pouvait accueillir environ 50 000 spectateurs."
     },
     {
       "id": "hm47",
       "text": "Lesquelles de ces batailles ont eu lieu pendant les guerres napoléoniennes ?",
       "seconds": 25,
       "choices": [
-        {"text": "Waterloo", "correct": true},
-        {"text": "Austerlitz", "correct": true},
-        {"text": "Marignan"},
-        {"text": "Trafalgar", "correct": true},
-        {"text": "Hastings"},
-        {"text": "Verdun"}
-      ]
+        {
+          "text": "Waterloo",
+          "correct": true
+        },
+        {
+          "text": "Austerlitz",
+          "correct": true
+        },
+        {
+          "text": "Marignan"
+        },
+        {
+          "text": "Trafalgar",
+          "correct": true
+        },
+        {
+          "text": "Hastings"
+        },
+        {
+          "text": "Verdun"
+        }
+      ],
+      "explication": "Austerlitz (1805), Trafalgar (1805) et Waterloo (1815) sont napoléoniennes. Marignan date de 1515, Hastings de 1066 et Verdun de 1916."
     },
     {
       "id": "hm48",
       "text": "Quel peuple a fondé la ville de Carthage ?",
       "seconds": 12,
       "choices": [
-        {"text": "Les Romains"},
-        {"text": "Les Grecs"},
-        {"text": "Les Phéniciens", "correct": true}
-      ]
+        {
+          "text": "Les Romains"
+        },
+        {
+          "text": "Les Grecs"
+        },
+        {
+          "text": "Les Phéniciens",
+          "correct": true
+        }
+      ],
+      "explication": "Carthage est fondée vers 814 av. J.-C. par des Phéniciens venus de Tyr (Liban), selon la tradition avec la reine Didon."
     },
     {
       "id": "hm49",
       "text": "Alexandre le Grand était roi de Macédoine.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Alexandre III de Macédoine (356-323 av. J.-C.) succède à son père Philippe II, puis conquiert l'Empire perse jusqu'aux portes de l'Inde."
     },
     {
       "id": "hm50",
@@ -496,164 +953,331 @@
       "image": "/quiz/histoire-monde/hm50.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Un carré", "correct": true},
-        {"text": "Un cercle"},
-        {"text": "Un triangle"},
-        {"text": "Un hexagone"}
-      ]
+        {
+          "text": "Un carré",
+          "correct": true
+        },
+        {
+          "text": "Un cercle"
+        },
+        {
+          "text": "Un triangle"
+        },
+        {
+          "text": "Un hexagone"
+        }
+      ],
+      "explication": "La grande pyramide de Khéops a une base carrée d'environ 230 m de côté, dont les faces sont presque parfaitement orientées vers les points cardinaux."
     },
     {
       "id": "hm51",
       "text": "Quel texte anglais de 1215 a limité le pouvoir du roi ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le Code civil"},
-        {"text": "La Magna Carta", "correct": true},
-        {"text": "Le Domesday Book"},
-        {"text": "La Bill of Rights"}
-      ]
+        {
+          "text": "Le Code civil"
+        },
+        {
+          "text": "La Magna Carta",
+          "correct": true
+        },
+        {
+          "text": "Le Domesday Book"
+        },
+        {
+          "text": "La Bill of Rights"
+        }
+      ],
+      "explication": "Imposée au roi Jean sans Terre par ses barons en 1215, la Magna Carta soumet le roi à la loi : elle est un texte fondateur des libertés anglaises."
     },
     {
       "id": "hm52",
       "text": "Que signifie le célèbre signal « ··· −−− ··· » en code Morse ?",
       "seconds": 20,
       "choices": [
-        {"text": "Le mot « merci »"},
-        {"text": "SOS, un appel de détresse", "correct": true},
-        {"text": "Le mot « bonjour »"},
-        {"text": "Le chiffre 9"}
-      ]
+        {
+          "text": "Le mot « merci »"
+        },
+        {
+          "text": "SOS, un appel de détresse",
+          "correct": true
+        },
+        {
+          "text": "Le mot « bonjour »"
+        },
+        {
+          "text": "Le chiffre 9"
+        }
+      ],
+      "explication": "Trois points, trois traits, trois points : ce signal est facile à émettre et à reconnaître. Adopté en 1906, il signifie « SOS », un appel de détresse."
     },
     {
       "id": "hm53",
       "text": "Quel empire fut fondé par Gengis Khan ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'Empire ottoman"},
-        {"text": "L'Empire mongol", "correct": true},
-        {"text": "L'Empire perse"},
-        {"text": "L'Empire moghol"}
-      ]
+        {
+          "text": "L'Empire ottoman"
+        },
+        {
+          "text": "L'Empire mongol",
+          "correct": true
+        },
+        {
+          "text": "L'Empire perse"
+        },
+        {
+          "text": "L'Empire moghol"
+        }
+      ],
+      "explication": "Temüjin, proclamé Gengis Khan en 1206, unifie les tribus mongoles et fonde un empire qui s'étendra de la Chine à l'Europe orientale."
     },
     {
       "id": "hm54",
       "text": "Lesquels de ces événements ont eu lieu au XXe siècle ?",
       "seconds": 25,
       "choices": [
-        {"text": "L'armistice de 1918", "correct": true},
-        {"text": "Le sacre de Charlemagne"},
-        {"text": "La prise de la Bastille"},
-        {"text": "La découverte de l'Amérique"},
-        {"text": "Les premiers pas sur la Lune", "correct": true},
-        {"text": "La chute du mur de Berlin", "correct": true}
-      ]
+        {
+          "text": "L'armistice de 1918",
+          "correct": true
+        },
+        {
+          "text": "Le sacre de Charlemagne"
+        },
+        {
+          "text": "La prise de la Bastille"
+        },
+        {
+          "text": "La découverte de l'Amérique"
+        },
+        {
+          "text": "Les premiers pas sur la Lune",
+          "correct": true
+        },
+        {
+          "text": "La chute du mur de Berlin",
+          "correct": true
+        }
+      ],
+      "explication": "L'armistice de 1918, les premiers pas sur la Lune (1969) et la chute du mur (1989) sont du XXe siècle. Charlemagne : 800, Bastille : 1789, Amérique : 1492."
     },
     {
       "id": "hm55",
       "text": "En quelle année la chute de l'Empire romain d'Occident est-elle datée ?",
       "seconds": 20,
       "choices": [
-        {"text": "1204"},
-        {"text": "1066"},
-        {"text": "330"},
-        {"text": "476", "correct": true},
-        {"text": "962"},
-        {"text": "800"}
-      ]
+        {
+          "text": "1204"
+        },
+        {
+          "text": "1066"
+        },
+        {
+          "text": "330"
+        },
+        {
+          "text": "476",
+          "correct": true
+        },
+        {
+          "text": "962"
+        },
+        {
+          "text": "800"
+        }
+      ],
+      "explication": "En 476, le chef germanique Odoacre dépose Romulus Augustule, dernier empereur d'Occident, ce qui marque la fin de l'Empire romain d'Occident."
     },
     {
       "id": "hm56",
       "text": "Lesquels de ces monuments ont été construits par les Romains ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le Parthénon"},
-        {"text": "Le Colisée", "correct": true},
-        {"text": "L'Alhambra"},
-        {"text": "Le Panthéon de Rome", "correct": true},
-        {"text": "La pyramide de Khéops"},
-        {"text": "Le pont du Gard", "correct": true}
-      ]
+        {
+          "text": "Le Parthénon"
+        },
+        {
+          "text": "Le Colisée",
+          "correct": true
+        },
+        {
+          "text": "L'Alhambra"
+        },
+        {
+          "text": "Le Panthéon de Rome",
+          "correct": true
+        },
+        {
+          "text": "La pyramide de Khéops"
+        },
+        {
+          "text": "Le pont du Gard",
+          "correct": true
+        }
+      ],
+      "explication": "Le Colisée, le Panthéon de Rome et le pont du Gard sont romains. Le Parthénon est grec, l'Alhambra maure et la pyramide de Khéops égyptienne."
     },
     {
       "id": "hm57",
       "text": "Quelle bataille de 1066 a fait de Guillaume roi d'Angleterre ?",
       "seconds": 15,
       "choices": [
-        {"text": "Hastings", "correct": true},
-        {"text": "Azincourt"},
-        {"text": "Poitiers"},
-        {"text": "Crécy"}
-      ]
+        {
+          "text": "Hastings",
+          "correct": true
+        },
+        {
+          "text": "Azincourt"
+        },
+        {
+          "text": "Poitiers"
+        },
+        {
+          "text": "Crécy"
+        }
+      ],
+      "explication": "À Hastings, le 14 octobre 1066, Guillaume de Normandie bat le roi Harold II, puis est couronné à Noël : il devient Guillaume le Conquérant."
     },
     {
       "id": "hm58",
       "text": "Quel philosophe grec fut le précepteur d'Alexandre le Grand ?",
       "seconds": 15,
       "choices": [
-        {"text": "Aristote", "correct": true},
-        {"text": "Platon"},
-        {"text": "Socrate"},
-        {"text": "Diogène"}
-      ]
+        {
+          "text": "Aristote",
+          "correct": true
+        },
+        {
+          "text": "Platon"
+        },
+        {
+          "text": "Socrate"
+        },
+        {
+          "text": "Diogène"
+        }
+      ],
+      "explication": "Élève de Platon, Aristote est appelé vers 343 av. J.-C. par Philippe II de Macédoine pour éduquer son fils Alexandre, alors adolescent."
     },
     {
       "id": "hm59",
       "text": "Sur quel support les Sumériens écrivaient-ils en cunéiforme ?",
       "seconds": 20,
       "choices": [
-        {"text": "Du parchemin"},
-        {"text": "Des feuilles de bananier"},
-        {"text": "Des tablettes d'argile", "correct": true},
-        {"text": "Du papyrus"}
-      ]
+        {
+          "text": "Du parchemin"
+        },
+        {
+          "text": "Des feuilles de bananier"
+        },
+        {
+          "text": "Des tablettes d'argile",
+          "correct": true
+        },
+        {
+          "text": "Du papyrus"
+        }
+      ],
+      "explication": "Les Sumériens traçaient des signes en forme de coins dans l'argile fraîche avec un roseau, puis séchaient la tablette. L'argile abondait en Mésopotamie."
     },
     {
       "id": "hm60",
       "text": "Quel pays a vu naître la Renaissance au XVe siècle ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'Allemagne"},
-        {"text": "La Pologne"},
-        {"text": "L'Espagne"},
-        {"text": "L'Italie", "correct": true}
-      ]
+        {
+          "text": "L'Allemagne"
+        },
+        {
+          "text": "La Pologne"
+        },
+        {
+          "text": "L'Espagne"
+        },
+        {
+          "text": "L'Italie",
+          "correct": true
+        }
+      ],
+      "explication": "La Renaissance naît en Italie, d'abord à Florence, grâce au mécénat de riches familles comme les Médicis, avant de gagner toute l'Europe."
     },
     {
       "id": "hm61",
       "text": "Lesquelles de ces révolutions ont eu lieu au XVIIIe siècle ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le Printemps des peuples"},
-        {"text": "La révolution française", "correct": true},
-        {"text": "La révolution russe"},
-        {"text": "La révolution américaine", "correct": true}
-      ]
+        {
+          "text": "Le Printemps des peuples"
+        },
+        {
+          "text": "La révolution française",
+          "correct": true
+        },
+        {
+          "text": "La révolution russe"
+        },
+        {
+          "text": "La révolution américaine",
+          "correct": true
+        }
+      ],
+      "explication": "Les révolutions américaine (1775-1783) et française (1789) sont du XVIIIe siècle. Le Printemps des peuples date de 1848, la révolution russe de 1917."
     },
     {
       "id": "hm62",
       "text": "Lesquels de ces personnages sont des explorateurs ?",
       "seconds": 25,
       "choices": [
-        {"text": "Louis Pasteur"},
-        {"text": "James Cook", "correct": true},
-        {"text": "Gutenberg"},
-        {"text": "Machiavel"},
-        {"text": "Marco Polo", "correct": true},
-        {"text": "Jacques Cartier", "correct": true}
-      ]
+        {
+          "text": "Louis Pasteur"
+        },
+        {
+          "text": "James Cook",
+          "correct": true
+        },
+        {
+          "text": "Gutenberg"
+        },
+        {
+          "text": "Machiavel"
+        },
+        {
+          "text": "Marco Polo",
+          "correct": true
+        },
+        {
+          "text": "Jacques Cartier",
+          "correct": true
+        }
+      ],
+      "explication": "James Cook, Marco Polo et Jacques Cartier ont exploré des terres lointaines. Pasteur était biologiste, Gutenberg imprimeur et Machiavel penseur politique."
     },
     {
       "id": "hm63",
       "text": "Quel peintre a réalisé le plafond de la chapelle Sixtine ?",
       "seconds": 20,
       "choices": [
-        {"text": "Michel-Ange", "correct": true},
-        {"text": "Donatello"},
-        {"text": "Léonard de Vinci"},
-        {"text": "Raphaël"},
-        {"text": "Botticelli"},
-        {"text": "Titien"}
-      ]
+        {
+          "text": "Michel-Ange",
+          "correct": true
+        },
+        {
+          "text": "Donatello"
+        },
+        {
+          "text": "Léonard de Vinci"
+        },
+        {
+          "text": "Raphaël"
+        },
+        {
+          "text": "Botticelli"
+        },
+        {
+          "text": "Titien"
+        }
+      ],
+      "explication": "Michel-Ange peint la voûte de la chapelle Sixtine de 1508 à 1512, sur commande du pape Jules II. Elle montre des scènes de la Genèse."
     },
     {
       "id": "hm64",
@@ -661,480 +1285,2336 @@
       "image": "/quiz/histoire-monde/hm64.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Le Colisée"},
-        {"text": "Le Louvre"},
-        {"text": "Le Panthéon"},
-        {"text": "Le Parthénon", "correct": true}
-      ]
+        {
+          "text": "Le Colisée"
+        },
+        {
+          "text": "Le Louvre"
+        },
+        {
+          "text": "Le Panthéon"
+        },
+        {
+          "text": "Le Parthénon",
+          "correct": true
+        }
+      ],
+      "explication": "Le Parthénon, bâti sur l'Acropole de 447 à 432 av. J.-C. sous Périclès, abritait une grande statue d'Athéna, protectrice de la cité."
     },
     {
       "id": "hm65",
       "text": "Quel roi de France a été guillotiné en 1793 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Louis XVIII"},
-        {"text": "Charles X"},
-        {"text": "Louis XV"},
-        {"text": "Louis XVI", "correct": true}
-      ]
+        {
+          "text": "Louis XVIII"
+        },
+        {
+          "text": "Charles X"
+        },
+        {
+          "text": "Louis XV"
+        },
+        {
+          "text": "Louis XVI",
+          "correct": true
+        }
+      ],
+      "explication": "Condamné pour trahison, Louis XVI est guillotiné le 21 janvier 1793 à Paris, place de la Révolution. Louis XVIII et Charles X ont régné plus tard."
     },
     {
       "id": "hm66",
       "text": "En quelle année les États-Unis proclament-ils leur indépendance ?",
       "seconds": 15,
       "choices": [
-        {"text": "1776", "correct": true},
-        {"text": "1812"},
-        {"text": "1789"},
-        {"text": "1783"}
-      ]
+        {
+          "text": "1776",
+          "correct": true
+        },
+        {
+          "text": "1812"
+        },
+        {
+          "text": "1789"
+        },
+        {
+          "text": "1783"
+        }
+      ],
+      "explication": "La Déclaration d'indépendance est adoptée le 4 juillet 1776 à Philadelphie. 1783 est la reconnaissance par le traité de Paris, 1789 la Révolution française."
     },
     {
       "id": "hm67",
       "text": "Lesquels de ces mots désignent des périodes de la Préhistoire ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le Paléolithique", "correct": true},
-        {"text": "Le Mésolithique", "correct": true},
-        {"text": "Le Romantisme"},
-        {"text": "L'Antiquité"},
-        {"text": "Le Néolithique", "correct": true},
-        {"text": "La Renaissance"}
-      ]
+        {
+          "text": "Le Paléolithique",
+          "correct": true
+        },
+        {
+          "text": "Le Mésolithique",
+          "correct": true
+        },
+        {
+          "text": "Le Romantisme"
+        },
+        {
+          "text": "L'Antiquité"
+        },
+        {
+          "text": "Le Néolithique",
+          "correct": true
+        },
+        {
+          "text": "La Renaissance"
+        }
+      ],
+      "explication": "Paléolithique, Mésolithique et Néolithique sont les périodes de la Préhistoire, marquées par la pierre. L'Antiquité commence avec l'écriture."
     },
     {
       "id": "hm68",
       "text": "Qui est le premier homme à avoir marché sur la Lune, en 1969 ?",
       "seconds": 12,
       "choices": [
-        {"text": "Youri Gagarine"},
-        {"text": "Neil Armstrong", "correct": true},
-        {"text": "Buzz Aldrin"}
-      ]
+        {
+          "text": "Youri Gagarine"
+        },
+        {
+          "text": "Neil Armstrong",
+          "correct": true
+        },
+        {
+          "text": "Buzz Aldrin"
+        }
+      ],
+      "explication": "Le 21 juillet 1969 (UTC), Neil Armstrong pose le pied sur la Lune avec Apollo 11, avant Buzz Aldrin. Gagarine fut le premier homme dans l'espace, en 1961."
     },
     {
       "id": "hm69",
       "text": "Quelle ville fut ensevelie par l'éruption du Vésuve en 79 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Athènes"},
-        {"text": "Rome"},
-        {"text": "Carthage"},
-        {"text": "Pompéi", "correct": true}
-      ]
+        {
+          "text": "Athènes"
+        },
+        {
+          "text": "Rome"
+        },
+        {
+          "text": "Carthage"
+        },
+        {
+          "text": "Pompéi",
+          "correct": true
+        }
+      ],
+      "explication": "Pompéi est ensevelie sous les cendres et ponces du Vésuve en 79 apr. J.-C., avec Herculanum. On y a retrouvé des corps moulés dans les cendres."
     },
     {
       "id": "hm70",
       "text": "Lesquels de ces hommes ont été présidents des États-Unis ?",
       "seconds": 25,
       "choices": [
-        {"text": "Franklin Roosevelt", "correct": true},
-        {"text": "George Washington", "correct": true},
-        {"text": "Winston Churchill"},
-        {"text": "Charles de Gaulle"},
-        {"text": "Abraham Lincoln", "correct": true},
-        {"text": "Simón Bolívar"}
-      ]
+        {
+          "text": "Franklin Roosevelt",
+          "correct": true
+        },
+        {
+          "text": "George Washington",
+          "correct": true
+        },
+        {
+          "text": "Winston Churchill"
+        },
+        {
+          "text": "Charles de Gaulle"
+        },
+        {
+          "text": "Abraham Lincoln",
+          "correct": true
+        },
+        {
+          "text": "Simón Bolívar"
+        }
+      ],
+      "explication": "Washington, Lincoln et Roosevelt ont présidé les États-Unis. Churchill fut Premier ministre britannique, de Gaulle président français, Bolívar libérateur sud-américain."
     },
     {
       "id": "hm71",
       "text": "Lesquels formaient les trois ordres de l'Ancien Régime en France ?",
       "seconds": 25,
       "choices": [
-        {"text": "L'armée"},
-        {"text": "Les ministres"},
-        {"text": "Le clergé", "correct": true},
-        {"text": "Le roi"},
-        {"text": "Le tiers état", "correct": true},
-        {"text": "La noblesse", "correct": true}
-      ]
+        {
+          "text": "L'armée"
+        },
+        {
+          "text": "Les ministres"
+        },
+        {
+          "text": "Le clergé",
+          "correct": true
+        },
+        {
+          "text": "Le roi"
+        },
+        {
+          "text": "Le tiers état",
+          "correct": true
+        },
+        {
+          "text": "La noblesse",
+          "correct": true
+        }
+      ],
+      "explication": "Avant 1789, la société française se divise en trois ordres : clergé, noblesse et tiers état, qui regroupe environ 98 % de la population."
     },
     {
       "id": "hm72",
       "text": "Quel souverain fut couronné empereur à Rome en l'an 800 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Hugues Capet"},
-        {"text": "Clovis"},
-        {"text": "Napoléon"},
-        {"text": "Charlemagne", "correct": true}
-      ]
+        {
+          "text": "Hugues Capet"
+        },
+        {
+          "text": "Clovis"
+        },
+        {
+          "text": "Napoléon"
+        },
+        {
+          "text": "Charlemagne",
+          "correct": true
+        }
+      ],
+      "explication": "Le pape Léon III couronne Charlemagne empereur à Rome, à Noël 800. Clovis est antérieur (Ve siècle), Hugues Capet postérieur (987)."
     },
     {
       "id": "hm73",
       "text": "Quel événement débute en 1914 après l'attentat de Sarajevo ?",
       "seconds": 15,
       "choices": [
-        {"text": "La guerre de Sécession"},
-        {"text": "La guerre de Cent Ans"},
-        {"text": "La Première Guerre mondiale", "correct": true},
-        {"text": "La guerre de Crimée"}
-      ]
+        {
+          "text": "La guerre de Sécession"
+        },
+        {
+          "text": "La guerre de Cent Ans"
+        },
+        {
+          "text": "La Première Guerre mondiale",
+          "correct": true
+        },
+        {
+          "text": "La guerre de Crimée"
+        }
+      ],
+      "explication": "L'archiduc François-Ferdinand, héritier d'Autriche-Hongrie, est assassiné à Sarajevo le 28 juin 1914. Le jeu des alliances déclenche la guerre en un mois."
     },
     {
       "id": "hm74",
       "text": "Quel savant antique a défendu un modèle avec la Terre au centre de l'Univers ?",
       "seconds": 20,
       "choices": [
-        {"text": "Ptolémée", "correct": true},
-        {"text": "Copernic"},
-        {"text": "Pythagore"},
-        {"text": "Newton"}
-      ]
+        {
+          "text": "Ptolémée",
+          "correct": true
+        },
+        {
+          "text": "Copernic"
+        },
+        {
+          "text": "Pythagore"
+        },
+        {
+          "text": "Newton"
+        }
+      ],
+      "explication": "Au IIe siècle, Ptolémée expose dans l'Almageste un modèle géocentrique, qui domine l'astronomie jusqu'à Copernic, plus de 1 300 ans après."
     },
     {
       "id": "hm75",
       "text": "Le Titanic a coulé en 1912.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le Titanic heurte un iceberg dans la nuit du 14 au 15 avril 1912, lors de son premier voyage, et fait plus de 1 500 morts."
     },
     {
       "id": "hm76",
       "text": "L'Union soviétique a été dissoute en 1991.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "L'URSS cesse d'exister le 26 décembre 1991, après la démission de Gorbatchev : quinze républiques deviennent indépendantes."
     },
     {
       "id": "hm77",
       "text": "Nelson Mandela a été président de l'Afrique du Sud.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Libéré en 1990 après 27 ans de prison, Nelson Mandela est élu président en 1994, lors des premières élections multiraciales du pays."
     },
     {
       "id": "hm78",
       "text": "Cléopâtre VII appartenait à une dynastie d'origine grecque.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Cléopâtre VII descend de Ptolémée Ier, général macédonien d'Alexandre le Grand : la dynastie lagide règne sur l'Égypte de 305 à 30 av. J.-C."
     },
     {
       "id": "hm79",
       "text": "Les Aztèques vivaient en Amérique du Sud.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Les Aztèques vivaient au Mexique actuel, en Amérique centrale, avec pour capitale Tenochtitlan. Les Incas dominaient l'Amérique du Sud."
     },
     {
       "id": "hm80",
       "text": "Selon la légende, Rome a été fondée par Romulus.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "La légende veut que Romulus fonde Rome en 753 av. J.-C. après avoir tué son frère Rémus. La date est traditionnelle, non historique."
     },
     {
       "id": "hm81",
       "text": "Quel dirigeant soviétique a succédé à Lénine ?",
       "seconds": 15,
       "choices": [
-        {"text": "Léon Trotski"},
-        {"text": "Nikita Khrouchtchev"},
-        {"text": "Léonid Brejnev"},
-        {"text": "Joseph Staline", "correct": true}
-      ]
+        {
+          "text": "Léon Trotski"
+        },
+        {
+          "text": "Nikita Khrouchtchev"
+        },
+        {
+          "text": "Léonid Brejnev"
+        },
+        {
+          "text": "Joseph Staline",
+          "correct": true
+        }
+      ],
+      "explication": "Après la mort de Lénine en 1924, Staline écarte Trotski et s'impose à la tête de l'URSS à la fin des années 1920."
     },
     {
       "id": "hm82",
       "text": "Quel roi d'Angleterre a eu six épouses ?",
       "seconds": 15,
       "choices": [
-        {"text": "Édouard VI"},
-        {"text": "Richard III"},
-        {"text": "Henri VIII", "correct": true},
-        {"text": "Georges III"}
-      ]
+        {
+          "text": "Édouard VI"
+        },
+        {
+          "text": "Richard III"
+        },
+        {
+          "text": "Henri VIII",
+          "correct": true
+        },
+        {
+          "text": "Georges III"
+        }
+      ],
+      "explication": "Henri VIII se marie six fois, notamment pour obtenir un héritier. Il rompt avec Rome en 1534 pour divorcer et fonde l'Église anglicane."
     },
     {
       "id": "hm83",
       "text": "Quelle reine a régné sur le Royaume-Uni de 1837 à 1901 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Élisabeth Ire"},
-        {"text": "Victoria", "correct": true},
-        {"text": "Anne"},
-        {"text": "Marie Tudor"}
-      ]
+        {
+          "text": "Élisabeth Ire"
+        },
+        {
+          "text": "Victoria",
+          "correct": true
+        },
+        {
+          "text": "Anne"
+        },
+        {
+          "text": "Marie Tudor"
+        }
+      ],
+      "explication": "Victoria règne 63 ans, de 1837 à 1901. Cette ère victorienne correspond à l'apogée industriel et colonial de l'Empire britannique."
     },
     {
       "id": "hm84",
       "text": "Quel conquistador a vaincu l'Empire aztèque ?",
       "seconds": 15,
       "choices": [
-        {"text": "Hernán Cortés", "correct": true},
-        {"text": "Francisco Pizarro"},
-        {"text": "Vasco Núñez de Balboa"},
-        {"text": "Pedro de Alvarado"}
-      ]
+        {
+          "text": "Hernán Cortés",
+          "correct": true
+        },
+        {
+          "text": "Francisco Pizarro"
+        },
+        {
+          "text": "Vasco Núñez de Balboa"
+        },
+        {
+          "text": "Pedro de Alvarado"
+        }
+      ],
+      "explication": "Entre 1519 et 1521, Hernán Cortés, aidé d'alliés indigènes, prend Tenochtitlan et renverse l'Empire aztèque de Moctezuma II."
     },
     {
       "id": "hm85",
       "text": "Quel conquistador a mis fin à l'Empire inca ?",
       "seconds": 15,
       "choices": [
-        {"text": "Hernán Cortés"},
-        {"text": "Diego de Almagro"},
-        {"text": "Juan Ponce de León"},
-        {"text": "Francisco Pizarro", "correct": true}
-      ]
+        {
+          "text": "Hernán Cortés"
+        },
+        {
+          "text": "Diego de Almagro"
+        },
+        {
+          "text": "Juan Ponce de León"
+        },
+        {
+          "text": "Francisco Pizarro",
+          "correct": true
+        }
+      ],
+      "explication": "Francisco Pizarro capture l'empereur inca Atahualpa à Cajamarca en 1532 et prend Cuzco en 1533, ce qui met fin à l'Empire inca."
     },
     {
       "id": "hm86",
       "text": "Comment s'appelle la guerre civile américaine de 1861 à 1865 ?",
       "seconds": 15,
       "choices": [
-        {"text": "La guerre d'Indépendance"},
-        {"text": "La guerre de Corée"},
-        {"text": "La guerre de Sécession", "correct": true},
-        {"text": "La guerre de Sept Ans"}
-      ]
+        {
+          "text": "La guerre d'Indépendance"
+        },
+        {
+          "text": "La guerre de Corée"
+        },
+        {
+          "text": "La guerre de Sécession",
+          "correct": true
+        },
+        {
+          "text": "La guerre de Sept Ans"
+        }
+      ],
+      "explication": "La guerre de Sécession oppose l'Union (Nord) aux États confédérés du Sud, qui veulent faire sécession ; l'esclavage en est l'enjeu central."
     },
     {
       "id": "hm87",
       "text": "Quel événement boursier déclenche la crise économique de 1929 ?",
       "seconds": 15,
       "choices": [
-        {"text": "La faillite de Ford"},
-        {"text": "Le krach de Wall Street", "correct": true},
-        {"text": "L'abolition de l'or"},
-        {"text": "La crise du pétrole"}
-      ]
+        {
+          "text": "La faillite de Ford"
+        },
+        {
+          "text": "Le krach de Wall Street",
+          "correct": true
+        },
+        {
+          "text": "L'abolition de l'or"
+        },
+        {
+          "text": "La crise du pétrole"
+        }
+      ],
+      "explication": "Le 24 octobre 1929, le « jeudi noir », les cours s'effondrent à Wall Street. Ce krach précipite la Grande Dépression."
     },
     {
       "id": "hm88",
       "text": "Quelle ville japonaise a été frappée par la première bombe atomique en 1945 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Hiroshima", "correct": true},
-        {"text": "Nagasaki"},
-        {"text": "Tokyo"},
-        {"text": "Osaka"}
-      ]
+        {
+          "text": "Hiroshima",
+          "correct": true
+        },
+        {
+          "text": "Nagasaki"
+        },
+        {
+          "text": "Tokyo"
+        },
+        {
+          "text": "Osaka"
+        }
+      ],
+      "explication": "Le 6 août 1945, un bombardier américain largue la bombe « Little Boy » sur Hiroshima. Nagasaki sera frappée trois jours plus tard."
     },
     {
       "id": "hm89",
       "text": "Quel événement déclenche la Seconde Guerre mondiale en 1939 ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'attaque de Pearl Harbor"},
-        {"text": "L'annexion de l'Autriche"},
-        {"text": "Le siège de Stalingrad"},
-        {"text": "L'invasion de la Pologne", "correct": true}
-      ]
+        {
+          "text": "L'attaque de Pearl Harbor"
+        },
+        {
+          "text": "L'annexion de l'Autriche"
+        },
+        {
+          "text": "Le siège de Stalingrad"
+        },
+        {
+          "text": "L'invasion de la Pologne",
+          "correct": true
+        }
+      ],
+      "explication": "Le 1er septembre 1939, l'Allemagne nazie envahit la Pologne. La France et le Royaume-Uni lui déclarent la guerre deux jours plus tard."
     },
     {
       "id": "hm90",
       "text": "Quel nom de code désigne l'opération du Débarquement en Normandie ?",
       "seconds": 15,
       "choices": [
-        {"text": "Barbarossa"},
-        {"text": "Torch"},
-        {"text": "Overlord", "correct": true},
-        {"text": "Market Garden"}
-      ]
+        {
+          "text": "Barbarossa"
+        },
+        {
+          "text": "Torch"
+        },
+        {
+          "text": "Overlord",
+          "correct": true
+        },
+        {
+          "text": "Market Garden"
+        }
+      ],
+      "explication": "Overlord est l'opération du 6 juin 1944 : plus de 150 000 soldats alliés débarquent sur cinq plages normandes. Barbarossa désigne l'invasion de l'URSS."
     },
     {
       "id": "hm91",
       "text": "Quel empire était dirigé par Soliman le Magnifique ?",
       "seconds": 15,
       "choices": [
-        {"text": "L'Empire perse"},
-        {"text": "L'Empire ottoman", "correct": true},
-        {"text": "L'Empire byzantin"},
-        {"text": "L'Empire mongol"}
-      ]
+        {
+          "text": "L'Empire perse"
+        },
+        {
+          "text": "L'Empire ottoman",
+          "correct": true
+        },
+        {
+          "text": "L'Empire byzantin"
+        },
+        {
+          "text": "L'Empire mongol"
+        }
+      ],
+      "explication": "Soliman le Magnifique règne de 1520 à 1566 sur l'Empire ottoman, à son apogée, qui s'étend alors de la Hongrie à Bagdad."
     },
     {
       "id": "hm92",
       "text": "Quel empereur romain est traditionnellement associé à l'incendie de Rome en 64 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Néron", "correct": true},
-        {"text": "Caligula"},
-        {"text": "Commode"},
-        {"text": "Tibère"}
-      ]
+        {
+          "text": "Néron",
+          "correct": true
+        },
+        {
+          "text": "Caligula"
+        },
+        {
+          "text": "Commode"
+        },
+        {
+          "text": "Tibère"
+        }
+      ],
+      "explication": "Selon la tradition antique, Néron serait responsable de l'incendie de Rome en 64 : il en aurait accusé les chrétiens. Les historiens en doutent."
     },
     {
       "id": "hm93",
       "text": "Quel général romain a conquis la Gaule ?",
       "seconds": 15,
       "choices": [
-        {"text": "Pompée"},
-        {"text": "Marc Antoine"},
-        {"text": "Scipion"},
-        {"text": "Jules César", "correct": true}
-      ]
+        {
+          "text": "Pompée"
+        },
+        {
+          "text": "Marc Antoine"
+        },
+        {
+          "text": "Scipion"
+        },
+        {
+          "text": "Jules César",
+          "correct": true
+        }
+      ],
+      "explication": "Entre 58 et 51 av. J.-C., Jules César conquiert la Gaule, et bat Vercingétorix à Alésia en 52 av. J.-C."
     },
     {
       "id": "hm94",
       "text": "Quel philosophe grec a été condamné à boire la ciguë ?",
       "seconds": 15,
       "choices": [
-        {"text": "Platon"},
-        {"text": "Aristote"},
-        {"text": "Socrate", "correct": true},
-        {"text": "Diogène"}
-      ]
+        {
+          "text": "Platon"
+        },
+        {
+          "text": "Aristote"
+        },
+        {
+          "text": "Socrate",
+          "correct": true
+        },
+        {
+          "text": "Diogène"
+        }
+      ],
+      "explication": "Condamné à mort à Athènes en 399 av. J.-C. pour impiété et corruption de la jeunesse, Socrate boit la ciguë, comme le raconte Platon."
     },
     {
       "id": "hm95",
       "text": "Dans quelle cité grecque se tenaient les Jeux olympiques antiques ?",
       "seconds": 15,
       "choices": [
-        {"text": "Delphes"},
-        {"text": "Olympie", "correct": true},
-        {"text": "Corinthe"},
-        {"text": "Athènes"}
-      ]
+        {
+          "text": "Delphes"
+        },
+        {
+          "text": "Olympie",
+          "correct": true
+        },
+        {
+          "text": "Corinthe"
+        },
+        {
+          "text": "Athènes"
+        }
+      ],
+      "explication": "Les Jeux se tenaient tous les quatre ans à Olympie, dans le Péloponnèse, en l'honneur de Zeus, dès 776 av. J.-C. selon la tradition."
     },
     {
       "id": "hm96",
       "text": "Qui a dirigé la révolution bolchevique de 1917 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Lénine", "correct": true},
-        {"text": "Staline"},
-        {"text": "Trotski"},
-        {"text": "Kerenski"}
-      ]
+        {
+          "text": "Lénine",
+          "correct": true
+        },
+        {
+          "text": "Staline"
+        },
+        {
+          "text": "Trotski"
+        },
+        {
+          "text": "Kerenski"
+        }
+      ],
+      "explication": "Lénine, chef des bolcheviks, prend le pouvoir à Petrograd en octobre 1917 en renversant le gouvernement provisoire de Kerenski."
     },
     {
       "id": "hm97",
       "text": "Qui a proclamé la République populaire de Chine en 1949 ?",
       "seconds": 15,
       "choices": [
-        {"text": "Deng Xiaoping"},
-        {"text": "Sun Yat-sen"},
-        {"text": "Chiang Kai-shek"},
-        {"text": "Mao Zedong", "correct": true}
-      ]
+        {
+          "text": "Deng Xiaoping"
+        },
+        {
+          "text": "Sun Yat-sen"
+        },
+        {
+          "text": "Chiang Kai-shek"
+        },
+        {
+          "text": "Mao Zedong",
+          "correct": true
+        }
+      ],
+      "explication": "Le 1er octobre 1949, Mao Zedong proclame la République populaire de Chine à Pékin, après sa victoire sur Chiang Kai-shek, replié à Taïwan."
     },
     {
       "id": "hm98",
       "text": "Quelle épidémie a ravagé l'Europe au XIVe siècle ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le choléra"},
-        {"text": "La variole"},
-        {"text": "La peste noire", "correct": true},
-        {"text": "La grippe espagnole"}
-      ]
+        {
+          "text": "Le choléra"
+        },
+        {
+          "text": "La variole"
+        },
+        {
+          "text": "La peste noire",
+          "correct": true
+        },
+        {
+          "text": "La grippe espagnole"
+        }
+      ],
+      "explication": "La peste noire (1347-1352) tue environ un tiers des Européens. Elle arrive par des navires venus de la mer Noire. La grippe espagnole date de 1918."
     },
     {
       "id": "hm99",
       "text": "Quel chef des Huns a menacé l'Empire romain au Ve siècle ?",
       "seconds": 15,
       "choices": [
-        {"text": "Alaric"},
-        {"text": "Attila", "correct": true},
-        {"text": "Gengis Khan"},
-        {"text": "Clovis"}
-      ]
+        {
+          "text": "Alaric"
+        },
+        {
+          "text": "Attila",
+          "correct": true
+        },
+        {
+          "text": "Gengis Khan"
+        },
+        {
+          "text": "Clovis"
+        }
+      ],
+      "explication": "Attila, roi des Huns de 434 à 453, ravage les Balkans, la Gaule et l'Italie ; il est arrêté en 451 aux champs Catalauniques."
     },
     {
       "id": "hm100",
       "text": "Lesquels sont des pharaons d'Égypte ?",
       "seconds": 25,
       "choices": [
-        {"text": "Khéops", "correct": true},
-        {"text": "Nabuchodonosor"},
-        {"text": "Akhenaton", "correct": true},
-        {"text": "Hammourabi"},
-        {"text": "Ramsès II", "correct": true},
-        {"text": "Darius"}
-      ]
+        {
+          "text": "Khéops",
+          "correct": true
+        },
+        {
+          "text": "Nabuchodonosor"
+        },
+        {
+          "text": "Akhenaton",
+          "correct": true
+        },
+        {
+          "text": "Hammourabi"
+        },
+        {
+          "text": "Ramsès II",
+          "correct": true
+        },
+        {
+          "text": "Darius"
+        }
+      ],
+      "explication": "Khéops, Akhenaton et Ramsès II sont des pharaons. Nabuchodonosor et Hammourabi régnaient à Babylone, Darius sur l'Empire perse."
     },
     {
       "id": "hm101",
       "text": "Lesquels étaient des dirigeants alliés pendant la Seconde Guerre mondiale ?",
       "seconds": 25,
       "choices": [
-        {"text": "Bismarck"},
-        {"text": "Roosevelt", "correct": true},
-        {"text": "Clemenceau"},
-        {"text": "Churchill", "correct": true},
-        {"text": "Lénine"},
-        {"text": "Staline", "correct": true}
-      ]
+        {
+          "text": "Bismarck"
+        },
+        {
+          "text": "Roosevelt",
+          "correct": true
+        },
+        {
+          "text": "Clemenceau"
+        },
+        {
+          "text": "Churchill",
+          "correct": true
+        },
+        {
+          "text": "Lénine"
+        },
+        {
+          "text": "Staline",
+          "correct": true
+        }
+      ],
+      "explication": "Roosevelt, Churchill et Staline, les « Trois Grands », dirigent les Alliés. Bismarck est du XIXe siècle, Clemenceau de la Première Guerre, Lénine mort en 1924."
     },
     {
       "id": "hm102",
       "text": "Lesquelles sont des civilisations de Mésopotamie ?",
       "seconds": 25,
       "choices": [
-        {"text": "Les Mayas"},
-        {"text": "Sumer", "correct": true},
-        {"text": "Akkad", "correct": true},
-        {"text": "Carthage"},
-        {"text": "Les Incas"},
-        {"text": "Babylone", "correct": true}
-      ]
+        {
+          "text": "Les Mayas"
+        },
+        {
+          "text": "Sumer",
+          "correct": true
+        },
+        {
+          "text": "Akkad",
+          "correct": true
+        },
+        {
+          "text": "Carthage"
+        },
+        {
+          "text": "Les Incas"
+        },
+        {
+          "text": "Babylone",
+          "correct": true
+        }
+      ],
+      "explication": "Sumer, Akkad et Babylone se sont succédé en Mésopotamie, entre le Tigre et l'Euphrate. Mayas et Incas sont américains, Carthage nord-africaine."
     },
     {
       "id": "hm103",
       "text": "Lesquelles sont des inventions du XIXe siècle ?",
       "seconds": 25,
       "choices": [
-        {"text": "La poudre à canon"},
-        {"text": "L'ampoule électrique", "correct": true},
-        {"text": "L'imprimerie"},
-        {"text": "La photographie", "correct": true},
-        {"text": "La boussole"},
-        {"text": "Le téléphone", "correct": true}
-      ]
+        {
+          "text": "La poudre à canon"
+        },
+        {
+          "text": "L'ampoule électrique",
+          "correct": true
+        },
+        {
+          "text": "L'imprimerie"
+        },
+        {
+          "text": "La photographie",
+          "correct": true
+        },
+        {
+          "text": "La boussole"
+        },
+        {
+          "text": "Le téléphone",
+          "correct": true
+        }
+      ],
+      "explication": "L'ampoule (1879), la photographie (années 1820-1830) et le téléphone (1876) sont du XIXe siècle. Poudre, boussole et imprimerie sont bien plus anciennes."
     },
     {
       "id": "hm104",
       "text": "Lesquelles sont des guerres du XXe siècle ?",
       "seconds": 25,
       "choices": [
-        {"text": "La guerre de Trente Ans"},
-        {"text": "La guerre de Corée", "correct": true},
-        {"text": "La guerre du Vietnam", "correct": true},
-        {"text": "La guerre de Cent Ans"},
-        {"text": "La guerre de Sécession"},
-        {"text": "La guerre d'Algérie", "correct": true}
-      ]
+        {
+          "text": "La guerre de Trente Ans"
+        },
+        {
+          "text": "La guerre de Corée",
+          "correct": true
+        },
+        {
+          "text": "La guerre du Vietnam",
+          "correct": true
+        },
+        {
+          "text": "La guerre de Cent Ans"
+        },
+        {
+          "text": "La guerre de Sécession"
+        },
+        {
+          "text": "La guerre d'Algérie",
+          "correct": true
+        }
+      ],
+      "explication": "Corée (1950-1953), Vietnam (1955-1975) et Algérie (1954-1962) sont des guerres du XXe siècle. Trente Ans, Cent Ans et Sécession sont bien antérieures."
     },
     {
       "id": "hm105",
       "text": "Lesquels sont des navigateurs portugais ?",
       "seconds": 25,
       "choices": [
-        {"text": "Vasco de Gama", "correct": true},
-        {"text": "Bartolomeu Dias", "correct": true},
-        {"text": "Pedro Álvares Cabral", "correct": true},
-        {"text": "Jacques Cartier"},
-        {"text": "James Cook"},
-        {"text": "Christophe Colomb"}
-      ]
+        {
+          "text": "Vasco de Gama",
+          "correct": true
+        },
+        {
+          "text": "Bartolomeu Dias",
+          "correct": true
+        },
+        {
+          "text": "Pedro Álvares Cabral",
+          "correct": true
+        },
+        {
+          "text": "Jacques Cartier"
+        },
+        {
+          "text": "James Cook"
+        },
+        {
+          "text": "Christophe Colomb"
+        }
+      ],
+      "explication": "Vasco de Gama, Bartolomeu Dias et Pedro Álvares Cabral étaient portugais. Cartier est français, Cook britannique, Colomb génois au service de l'Espagne."
     },
     {
       "id": "hm106",
       "text": "Lesquels ont été Premiers ministres britanniques ?",
       "seconds": 25,
       "choices": [
-        {"text": "Ronald Reagan"},
-        {"text": "Tony Blair", "correct": true},
-        {"text": "Benjamin Disraeli", "correct": true},
-        {"text": "Margaret Thatcher", "correct": true},
-        {"text": "Helmut Kohl"},
-        {"text": "Angela Merkel"}
-      ]
+        {
+          "text": "Ronald Reagan"
+        },
+        {
+          "text": "Tony Blair",
+          "correct": true
+        },
+        {
+          "text": "Benjamin Disraeli",
+          "correct": true
+        },
+        {
+          "text": "Margaret Thatcher",
+          "correct": true
+        },
+        {
+          "text": "Helmut Kohl"
+        },
+        {
+          "text": "Angela Merkel"
+        }
+      ],
+      "explication": "Disraeli (XIXe siècle), Thatcher (1979-1990) et Blair (1997-2007) ont dirigé le gouvernement britannique. Reagan est américain, Kohl et Merkel allemands."
+    },
+    {
+      "id": "hm107",
+      "text": "Quel général romain a vaincu Hannibal à Zama en 202 av. J.-C. ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Crassus"
+        },
+        {
+          "text": "Jules César"
+        },
+        {
+          "text": "Fabius Maximus"
+        },
+        {
+          "text": "Marius"
+        },
+        {
+          "text": "Pompée"
+        },
+        {
+          "text": "Scipion l'Africain",
+          "correct": true
+        }
+      ],
+      "explication": "Scipion l'Africain bat Hannibal à Zama, en Afrique du Nord, ce qui met fin à la deuxième guerre punique et à la puissance de Carthage."
+    },
+    {
+      "id": "hm108",
+      "text": "Quel empereur a refondé Byzance sous le nom de Constantinople ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Constantin Ier",
+          "correct": true
+        },
+        {
+          "text": "Théodose"
+        },
+        {
+          "text": "Dioclétien"
+        },
+        {
+          "text": "Justinien"
+        }
+      ],
+      "explication": "Constantin inaugure en 330 sa « Nouvelle Rome » sur le Bosphore, site de Byzance, choisie pour sa position stratégique entre Europe et Asie."
+    },
+    {
+      "id": "hm109",
+      "text": "Quelle bataille de 480 av. J.-C. a vu 300 Spartiates tenir un défilé face aux Perses ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Salamine"
+        },
+        {
+          "text": "Issos"
+        },
+        {
+          "text": "Platées"
+        },
+        {
+          "text": "Mycale"
+        },
+        {
+          "text": "Les Thermopyles",
+          "correct": true
+        },
+        {
+          "text": "Marathon"
+        }
+      ],
+      "explication": "Le roi Léonidas et ses 300 Spartiates retardent l'armée de Xerxès aux Thermopyles, avant d'être pris à revers et massacrés."
+    },
+    {
+      "id": "hm110",
+      "text": "La bataille de Marathon a opposé les Grecs aux Perses.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "En 490 av. J.-C., les Athéniens battent l'armée perse de Darius Ier à Marathon, lors de la première guerre médique."
+    },
+    {
+      "id": "hm111",
+      "text": "Quel roi des Francs s'est converti au christianisme vers 496 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Dagobert"
+        },
+        {
+          "text": "Pépin le Bref"
+        },
+        {
+          "text": "Clovis",
+          "correct": true
+        },
+        {
+          "text": "Charles Martel"
+        }
+      ],
+      "explication": "Clovis est baptisé à Reims par l'évêque Remi vers 496, ce qui lui assure le soutien de l'Église et des populations gallo-romaines."
+    },
+    {
+      "id": "hm112",
+      "text": "Quelle œuvre brodée raconte la conquête de l'Angleterre en 1066 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Les Gobelins"
+        },
+        {
+          "text": "La Dame à la licorne"
+        },
+        {
+          "text": "La tapisserie de Bayeux",
+          "correct": true
+        },
+        {
+          "text": "L'Apocalypse d'Angers"
+        }
+      ],
+      "explication": "Longue de près de 70 m, la tapisserie de Bayeux (en réalité une broderie) retrace la conquête normande, de la promesse d'Harold à Hastings."
+    },
+    {
+      "id": "hm113",
+      "text": "Quelle bataille de 732 a arrêté une armée omeyyade entre Tours et Poitiers ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Poitiers",
+          "correct": true
+        },
+        {
+          "text": "Bouvines"
+        },
+        {
+          "text": "Roncevaux"
+        },
+        {
+          "text": "Tolbiac"
+        }
+      ],
+      "explication": "Charles Martel arrête l'armée omeyyade d'Abd al-Rahman en octobre 732, ce qui consolide la puissance des Carolingiens en Gaule."
+    },
+    {
+      "id": "hm114",
+      "text": "Quel roi de France a remporté la bataille de Bouvines en 1214 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Saint Louis"
+        },
+        {
+          "text": "Philippe Auguste",
+          "correct": true
+        },
+        {
+          "text": "Philippe le Bel"
+        },
+        {
+          "text": "Louis VI"
+        }
+      ],
+      "explication": "À Bouvines, Philippe Auguste bat une coalition formée de l'empereur Otton IV et du roi d'Angleterre Jean sans Terre, et renforce la monarchie."
+    },
+    {
+      "id": "hm115",
+      "text": "Quel roi de France est mort devant Tunis en 1270 pendant une croisade ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Louis VII"
+        },
+        {
+          "text": "Philippe IV"
+        },
+        {
+          "text": "Louis IX",
+          "correct": true
+        },
+        {
+          "text": "Charles V"
+        }
+      ],
+      "explication": "Louis IX, dit Saint Louis, meurt de maladie devant Tunis lors de la huitième croisade. Il sera canonisé en 1297."
+    },
+    {
+      "id": "hm116",
+      "text": "Quel roi a signé l'édit de Nantes en 1598 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Charles IX"
+        },
+        {
+          "text": "Henri IV",
+          "correct": true
+        },
+        {
+          "text": "Henri III"
+        },
+        {
+          "text": "Louis XIII"
+        }
+      ],
+      "explication": "Henri IV accorde par cet édit la liberté de culte aux protestants, mettant fin à près de quarante ans de guerres de Religion."
+    },
+    {
+      "id": "hm117",
+      "text": "Comment nomme-t-on le massacre de protestants à Paris en août 1572 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La Fronde"
+        },
+        {
+          "text": "Les Vêpres siciliennes"
+        },
+        {
+          "text": "La Saint-Barthélemy",
+          "correct": true
+        },
+        {
+          "text": "La nuit de Cristal"
+        }
+      ],
+      "explication": "Le massacre de la Saint-Barthélemy débute dans la nuit du 23 au 24 août 1572, lors du mariage d'Henri de Navarre avec Marguerite de Valois."
+    },
+    {
+      "id": "hm118",
+      "text": "Quel ministre de Louis XIV a réorganisé les finances et le commerce du royaume ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Colbert",
+          "correct": true
+        },
+        {
+          "text": "Necker"
+        },
+        {
+          "text": "Richelieu"
+        },
+        {
+          "text": "Mazarin"
+        }
+      ],
+      "explication": "Contrôleur général des finances à partir de 1665, Colbert développe les manufactures royales et le commerce, selon une politique dite mercantiliste."
+    },
+    {
+      "id": "hm119",
+      "text": "Dans quel château Louis XIV installe-t-il la cour en 1682 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Vincennes"
+        },
+        {
+          "text": "Chambord"
+        },
+        {
+          "text": "Fontainebleau"
+        },
+        {
+          "text": "Versailles",
+          "correct": true
+        }
+      ],
+      "explication": "Louis XIV fait de Versailles le siège du pouvoir et y rassemble la noblesse, ce qui lui permet de la surveiller. Le château reste capitale jusqu'en 1789."
+    },
+    {
+      "id": "hm120",
+      "text": "Quel texte adopté en août 1789 proclame que les hommes naissent libres et égaux en droits ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Serment du Jeu de paume"
+        },
+        {
+          "text": "Le Code civil"
+        },
+        {
+          "text": "Le Concordat"
+        },
+        {
+          "text": "La Déclaration des droits",
+          "correct": true
+        }
+      ],
+      "explication": "La Déclaration des droits de l'homme et du citoyen est adoptée le 26 août 1789 par l'Assemblée constituante : liberté, égalité, propriété, sûreté."
+    },
+    {
+      "id": "hm121",
+      "text": "Sur quelle île Napoléon est-il mort en 1821 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Sainte-Hélène",
+          "correct": true
+        },
+        {
+          "text": "L'île d'Elbe"
+        },
+        {
+          "text": "La Corse"
+        },
+        {
+          "text": "Malte"
+        }
+      ],
+      "explication": "Après Waterloo, les Britanniques exilent Napoléon à Sainte-Hélène, île de l'Atlantique Sud, où il meurt le 5 mai 1821. Il avait d'abord été exilé à l'île d'Elbe."
+    },
+    {
+      "id": "hm122",
+      "text": "Quelle campagne de 1812 a détruit la Grande Armée de Napoléon ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La campagne de Russie",
+          "correct": true
+        },
+        {
+          "text": "La campagne d'Égypte"
+        },
+        {
+          "text": "La campagne d'Espagne"
+        },
+        {
+          "text": "La campagne d'Italie"
+        }
+      ],
+      "explication": "Napoléon entre à Moscou en septembre 1812, mais l'incendie de la ville, le froid et la faim causent la perte de la quasi-totalité de ses 600 000 hommes."
+    },
+    {
+      "id": "hm123",
+      "text": "Quel pays a vendu la Louisiane aux États-Unis en 1803 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "L'Espagne"
+        },
+        {
+          "text": "Le Mexique"
+        },
+        {
+          "text": "Le Royaume-Uni"
+        },
+        {
+          "text": "La France",
+          "correct": true
+        }
+      ],
+      "explication": "Napoléon cède pour 15 millions de dollars ce vaste territoire, ce qui double à peu près la superficie des États-Unis."
+    },
+    {
+      "id": "hm124",
+      "text": "Quel président américain a proclamé l'émancipation des esclaves en 1863 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Andrew Jackson"
+        },
+        {
+          "text": "Thomas Jefferson"
+        },
+        {
+          "text": "Abraham Lincoln",
+          "correct": true
+        },
+        {
+          "text": "Ulysses Grant"
+        }
+      ],
+      "explication": "Lincoln signe l'Emancipation Proclamation le 1er janvier 1863, libérant les esclaves des États confédérés. L'abolition générale suit avec le 13e amendement (1865)."
+    },
+    {
+      "id": "hm125",
+      "text": "Quel canal reliant la Méditerranée à la mer Rouge est ouvert en 1869 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le canal de Kiel"
+        },
+        {
+          "text": "Le canal de Suez",
+          "correct": true
+        },
+        {
+          "text": "Le canal de Panama"
+        },
+        {
+          "text": "Le canal du Midi"
+        },
+        {
+          "text": "Le canal de Corinthe"
+        },
+        {
+          "text": "Le canal Érié"
+        }
+      ],
+      "explication": "Conçu par Ferdinand de Lesseps, le canal de Suez évite le tour de l'Afrique : il raccourcit d'environ 7 000 km la route Europe-Inde."
+    },
+    {
+      "id": "hm126",
+      "text": "Quelle conférence de 1884-1885 a organisé le partage de l'Afrique entre Européens ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La conférence de Yalta"
+        },
+        {
+          "text": "Le congrès de Vienne"
+        },
+        {
+          "text": "La conférence de Berlin",
+          "correct": true
+        },
+        {
+          "text": "La conférence d'Algésiras"
+        }
+      ],
+      "explication": "Réunies à Berlin autour de Bismarck, les puissances fixent les règles de la colonisation de l'Afrique, sans consulter aucun peuple africain."
+    },
+    {
+      "id": "hm127",
+      "text": "Qui a découvert la radioactivité en 1896 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Henri Becquerel",
+          "correct": true
+        },
+        {
+          "text": "Marie Curie"
+        },
+        {
+          "text": "Ernest Rutherford"
+        },
+        {
+          "text": "Albert Einstein"
+        }
+      ],
+      "explication": "Henri Becquerel observe en 1896 que l'uranium impressionne des plaques photographiques. Les Curie, avec lui, reçoivent le Nobel de physique en 1903."
+    },
+    {
+      "id": "hm128",
+      "text": "Quels frères ont réalisé le premier vol motorisé en 1903 ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Les frères Wright",
+          "correct": true
+        },
+        {
+          "text": "Les frères Lumière"
+        },
+        {
+          "text": "Les frères Montgolfier"
+        }
+      ],
+      "explication": "Le 17 décembre 1903, à Kitty Hawk (Caroline du Nord), Orville et Wilbur Wright font décoller leur Flyer : 12 secondes de vol, 37 mètres."
+    },
+    {
+      "id": "hm129",
+      "text": "Quelle bataille de 1916 s'est déroulée autour d'une place forte de la Meuse ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Verdun",
+          "correct": true
+        },
+        {
+          "text": "La Marne"
+        },
+        {
+          "text": "Le Chemin des Dames"
+        },
+        {
+          "text": "Ypres"
+        }
+      ],
+      "explication": "De février à décembre 1916, Verdun fait plus de 300 000 morts et disparus des deux côtés. Elle devient un symbole de la guerre des tranchées."
+    },
+    {
+      "id": "hm130",
+      "text": "Quel pays est le premier à accorder le droit de vote aux femmes, en 1893 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La Nouvelle-Zélande",
+          "correct": true
+        },
+        {
+          "text": "La France"
+        },
+        {
+          "text": "Le Royaume-Uni"
+        },
+        {
+          "text": "Les États-Unis"
+        }
+      ],
+      "explication": "Sous l'impulsion de Kate Sheppard, la Nouvelle-Zélande adopte en 1893 le suffrage féminin. La France n'attendra que 1944."
+    },
+    {
+      "id": "hm131",
+      "text": "Quel tsar a fondé Saint-Pétersbourg en 1703 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Pierre le Grand",
+          "correct": true
+        },
+        {
+          "text": "Catherine II"
+        },
+        {
+          "text": "Nicolas II"
+        },
+        {
+          "text": "Ivan le Terrible"
+        }
+      ],
+      "explication": "Pierre le Grand bâtit la ville sur les marais de la Neva pour ouvrir la Russie à l'Europe. Elle fut capitale de l'Empire jusqu'en 1918."
+    },
+    {
+      "id": "hm132",
+      "text": "Quel dictateur italien a pris le pouvoir après la marche sur Rome de 1922 ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Francisco Franco"
+        },
+        {
+          "text": "António Salazar"
+        },
+        {
+          "text": "Benito Mussolini",
+          "correct": true
+        }
+      ],
+      "explication": "Nommé chef du gouvernement par le roi en octobre 1922, Mussolini instaure le régime fasciste, qui dure jusqu'à sa destitution en 1943."
+    },
+    {
+      "id": "hm133",
+      "text": "Quelle bataille de 1942-1943 marque le tournant de la guerre sur le front de l'Est ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Stalingrad",
+          "correct": true
+        },
+        {
+          "text": "Leningrad"
+        },
+        {
+          "text": "Moscou"
+        },
+        {
+          "text": "Koursk"
+        }
+      ],
+      "explication": "La reddition du maréchal Paulus, le 2 février 1943, à Stalingrad, est la première grande défaite allemande : l'Armée rouge passe à l'offensive."
+    },
+    {
+      "id": "hm134",
+      "text": "En quelle année Adolf Hitler devient-il chancelier d'Allemagne ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "1945"
+        },
+        {
+          "text": "1923"
+        },
+        {
+          "text": "1933",
+          "correct": true
+        },
+        {
+          "text": "1929"
+        },
+        {
+          "text": "1936"
+        },
+        {
+          "text": "1939"
+        }
+      ],
+      "explication": "Le président Hindenburg nomme Hitler chancelier le 30 janvier 1933. En 1923, c'était le putsch de la Brasserie, raté."
+    },
+    {
+      "id": "hm135",
+      "text": "Quel traité de 1957 a créé la Communauté économique européenne ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le traité de Rome",
+          "correct": true
+        },
+        {
+          "text": "Le traité de Lisbonne"
+        },
+        {
+          "text": "Le traité de Maastricht"
+        },
+        {
+          "text": "Le traité de Paris"
+        }
+      ],
+      "explication": "Signé le 25 mars 1957 par six pays (France, RFA, Italie, Belgique, Pays-Bas, Luxembourg), le traité de Rome instaure un marché commun."
+    },
+    {
+      "id": "hm136",
+      "text": "Quelle crise de 1962 a failli déclencher une guerre nucléaire entre l'URSS et les États-Unis ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La guerre du Kippour"
+        },
+        {
+          "text": "La crise de Suez"
+        },
+        {
+          "text": "Le blocus de Berlin"
+        },
+        {
+          "text": "La crise des missiles de Cuba",
+          "correct": true
+        },
+        {
+          "text": "La crise de Koweït"
+        },
+        {
+          "text": "La guerre de Corée"
+        }
+      ],
+      "explication": "En octobre 1962, Kennedy exige le retrait des missiles soviétiques installés à Cuba. Khrouchtchev cède après treize jours de tension extrême."
+    },
+    {
+      "id": "hm137",
+      "text": "Quel président américain a été assassiné à Dallas en 1963 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Richard Nixon"
+        },
+        {
+          "text": "Abraham Lincoln"
+        },
+        {
+          "text": "John F. Kennedy",
+          "correct": true
+        },
+        {
+          "text": "Lyndon Johnson"
+        }
+      ],
+      "explication": "John F. Kennedy est tué le 22 novembre 1963 à Dallas. Lyndon Johnson, vice-président, prête serment le jour même dans l'avion présidentiel."
+    },
+    {
+      "id": "hm138",
+      "text": "Quel pays a lancé le premier satellite artificiel, Spoutnik, en 1957 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La France"
+        },
+        {
+          "text": "L'URSS",
+          "correct": true
+        },
+        {
+          "text": "Les États-Unis"
+        },
+        {
+          "text": "La Chine"
+        }
+      ],
+      "explication": "Spoutnik 1 est lancé le 4 octobre 1957 : cet exploit soviétique ouvre la course à l'espace et pousse les États-Unis à créer la NASA en 1958."
+    },
+    {
+      "id": "hm139",
+      "text": "Qui a prononcé en 1963 le discours « I have a dream » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Martin Luther King",
+          "correct": true
+        },
+        {
+          "text": "Malcolm X"
+        },
+        {
+          "text": "Rosa Parks"
+        },
+        {
+          "text": "Nelson Mandela"
+        }
+      ],
+      "explication": "Le 28 août 1963, devant le Lincoln Memorial à Washington, Martin Luther King réclame l'égalité des droits civiques pour les Noirs américains."
+    },
+    {
+      "id": "hm140",
+      "text": "Quel leader, surnommé le Mahatma, a prôné la non-violence pour libérer l'Inde ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Tagore"
+        },
+        {
+          "text": "Nehru"
+        },
+        {
+          "text": "Jinnah"
+        },
+        {
+          "text": "Gandhi",
+          "correct": true
+        }
+      ],
+      "explication": "« Mahatma » signifie « grande âme ». Gandhi mène la désobéissance civile (marche du sel, 1930) ; l'Inde devient indépendante en 1947."
+    },
+    {
+      "id": "hm141",
+      "text": "Quel empereur est enterré près de Xi'an avec une armée de soldats en terre cuite ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Puyi"
+        },
+        {
+          "text": "Qin Shi Huangdi",
+          "correct": true
+        },
+        {
+          "text": "Kubilai Khan"
+        },
+        {
+          "text": "Han Wudi"
+        }
+      ],
+      "explication": "Premier empereur de Chine, Qin Shi Huangdi unifie le pays en 221 av. J.-C. Son armée de plus de 6 000 soldats est découverte en 1974."
+    },
+    {
+      "id": "hm142",
+      "text": "La Grande Muraille de Chine est visible à l'œil nu depuis la Lune.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux",
+          "correct": true
+        },
+        {
+          "text": "Vrai"
+        }
+      ],
+      "explication": "C'est un mythe : la Muraille est longue mais trop étroite pour être distinguée à cette distance (384 000 km), comme l'ont confirmé les astronautes."
+    },
+    {
+      "id": "hm143",
+      "text": "Quelle ère japonaise débute en 1868 avec la modernisation du pays ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "L'ère Heian"
+        },
+        {
+          "text": "L'ère Edo"
+        },
+        {
+          "text": "L'ère Meiji",
+          "correct": true
+        },
+        {
+          "text": "L'ère Showa"
+        }
+      ],
+      "explication": "La restauration Meiji met fin au shogunat Tokugawa : le Japon s'industrialise et adopte des institutions inspirées de l'Occident."
+    },
+    {
+      "id": "hm144",
+      "text": "Quel empereur moghol a fait construire le Taj Mahal ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Akbar"
+        },
+        {
+          "text": "Babur"
+        },
+        {
+          "text": "Aurangzeb"
+        },
+        {
+          "text": "Shah Jahan",
+          "correct": true
+        }
+      ],
+      "explication": "Shah Jahan fait bâtir le Taj Mahal à Agra, à partir de 1632, comme mausolée pour son épouse Mumtaz Mahal, morte en couches."
+    },
+    {
+      "id": "hm145",
+      "text": "Quel empire d'Afrique de l'Ouest était dirigé par Mansa Moussa, célèbre pour son or ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "L'Empire du Ghana"
+        },
+        {
+          "text": "L'Empire du Mali",
+          "correct": true
+        },
+        {
+          "text": "L'Empire songhaï"
+        },
+        {
+          "text": "Le royaume d'Aksoum"
+        }
+      ],
+      "explication": "En 1324, Mansa Moussa fait un pèlerinage à La Mecque avec tant d'or que le cours du métal baisse en Égypte. Il est l'un des hommes les plus riches de l'histoire."
+    },
+    {
+      "id": "hm146",
+      "text": "Quel peuple a sculpté les statues moaï de l'île de Pâques ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Les Mayas"
+        },
+        {
+          "text": "Les Incas"
+        },
+        {
+          "text": "Les Rapa Nui",
+          "correct": true
+        },
+        {
+          "text": "Les Maoris"
+        }
+      ],
+      "explication": "Les Rapa Nui ont taillé près de 900 moaï dans le tuf volcanique du Rano Raraku, entre le XIIIe et le XVIe siècle environ."
+    },
+    {
+      "id": "hm147",
+      "text": "Quel navire a emmené les Pères pèlerins vers l'Amérique en 1620 ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "La Victoria"
+        },
+        {
+          "text": "La Santa Maria"
+        },
+        {
+          "text": "L'Endeavour"
+        },
+        {
+          "text": "Le Mayflower",
+          "correct": true
+        }
+      ],
+      "explication": "Le Mayflower quitte Plymouth (Angleterre) avec une centaine de passagers et fonde, en Nouvelle-Angleterre, la colonie de Plymouth."
+    },
+    {
+      "id": "hm148",
+      "text": "Quel roi de Babylone est connu pour son code de lois gravé sur une stèle vers 1750 av. J.-C. ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Nabuchodonosor"
+        },
+        {
+          "text": "Sargon"
+        },
+        {
+          "text": "Hammourabi",
+          "correct": true
+        },
+        {
+          "text": "Cyrus"
+        }
+      ],
+      "explication": "Le code de Hammourabi compte environ 280 articles et applique la loi du talion. Sa stèle de basalte est exposée au musée du Louvre."
+    },
+    {
+      "id": "hm149",
+      "text": "Qui a déchiffré les hiéroglyphes en 1822 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Jean-François Champollion",
+          "correct": true
+        },
+        {
+          "text": "Thomas Young"
+        },
+        {
+          "text": "Howard Carter"
+        },
+        {
+          "text": "Auguste Mariette"
+        }
+      ],
+      "explication": "En comparant les trois écritures de la pierre de Rosette (découverte en 1799), Champollion comprend que les hiéroglyphes notent à la fois des sons et des idées."
+    },
+    {
+      "id": "hm150",
+      "text": "Quel empereur romain a fait ériger un mur dans le nord de la Bretagne vers 122 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Claude"
+        },
+        {
+          "text": "Hadrien",
+          "correct": true
+        },
+        {
+          "text": "Marc Aurèle"
+        },
+        {
+          "text": "Trajan"
+        }
+      ],
+      "explication": "Long d'environ 117 km, le mur d'Hadrien protège la province de Bretagne des peuples du Nord. Il marque aussi la limite de l'Empire."
+    },
+    {
+      "id": "hm151",
+      "text": "Quel écrivain a publié « J'accuse » en 1898 dans l'affaire Dreyfus ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Victor Hugo"
+        },
+        {
+          "text": "Émile Zola",
+          "correct": true
+        },
+        {
+          "text": "Honoré de Balzac"
+        },
+        {
+          "text": "Jean Jaurès"
+        }
+      ],
+      "explication": "Zola publie le 13 janvier 1898 une lettre ouverte au président Félix Faure dans L'Aurore, accusant l'armée d'avoir couvert l'erreur judiciaire contre Dreyfus."
+    },
+    {
+      "id": "hm152",
+      "text": "Lesquels de ces peuples ont fondé des royaumes sur les terres de l'Empire romain d'Occident ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Les Sumériens"
+        },
+        {
+          "text": "Les Vandales",
+          "correct": true
+        },
+        {
+          "text": "Les Wisigoths",
+          "correct": true
+        },
+        {
+          "text": "Les Ostrogoths",
+          "correct": true
+        },
+        {
+          "text": "Les Phéniciens"
+        },
+        {
+          "text": "Les Incas"
+        }
+      ],
+      "explication": "Wisigoths (Espagne, Gaule), Vandales (Afrique du Nord) et Ostrogoths (Italie) s'installent aux Ve-VIe siècles. Les autres sont bien plus anciens ou lointains."
+    },
+    {
+      "id": "hm153",
+      "text": "Lesquels de ces monarques ont été rois ou reines d'Angleterre ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Richard Cœur de Lion",
+          "correct": true
+        },
+        {
+          "text": "Philippe Auguste"
+        },
+        {
+          "text": "Édouard III",
+          "correct": true
+        },
+        {
+          "text": "Saladin"
+        },
+        {
+          "text": "Élisabeth Ire",
+          "correct": true
+        },
+        {
+          "text": "Frédéric Barberousse"
+        }
+      ],
+      "explication": "Richard Cœur de Lion (1189), Élisabeth Ire (1558) et Édouard III (1327) ont régné sur l'Angleterre. Les trois autres étaient roi de France, sultan et empereur germanique."
+    },
+    {
+      "id": "hm154",
+      "text": "Lesquels de ces pays formaient la Triple-Entente en 1914 ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le Royaume-Uni",
+          "correct": true
+        },
+        {
+          "text": "La Russie",
+          "correct": true
+        },
+        {
+          "text": "La France",
+          "correct": true
+        },
+        {
+          "text": "L'Empire ottoman"
+        },
+        {
+          "text": "L'Allemagne"
+        },
+        {
+          "text": "L'Autriche-Hongrie"
+        }
+      ],
+      "explication": "La Triple-Entente unit France, Royaume-Uni et Russie face aux empires centraux : l'Allemagne et l'Autriche-Hongrie, rejointes par les Ottomans."
+    },
+    {
+      "id": "hm155",
+      "text": "Lesquels de ces pays étaient membres du pacte de Varsovie ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La Roumanie",
+          "correct": true
+        },
+        {
+          "text": "L'Italie"
+        },
+        {
+          "text": "La Hongrie",
+          "correct": true
+        },
+        {
+          "text": "L'Espagne"
+        },
+        {
+          "text": "La Pologne",
+          "correct": true
+        },
+        {
+          "text": "La France"
+        }
+      ],
+      "explication": "Créé en 1955 autour de l'URSS, le pacte de Varsovie réunit les pays communistes d'Europe de l'Est. France, Espagne et Italie étaient à l'Ouest."
+    },
+    {
+      "id": "hm156",
+      "text": "Lesquels de ces savants ont vécu au XVIIe siècle ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Isaac Newton",
+          "correct": true
+        },
+        {
+          "text": "Copernic"
+        },
+        {
+          "text": "Albert Einstein"
+        },
+        {
+          "text": "Charles Darwin"
+        },
+        {
+          "text": "Blaise Pascal",
+          "correct": true
+        },
+        {
+          "text": "Galilée",
+          "correct": true
+        }
+      ],
+      "explication": "Galilée (mort en 1642), Newton (né en 1643) et Pascal (1623-1662) sont du XVIIe siècle. Copernic est du XVIe, Darwin du XIXe, Einstein du XXe."
+    },
+    {
+      "id": "hm157",
+      "text": "Lesquels de ces empereurs romains appartenaient à la dynastie des Julio-Claudiens ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Tibère",
+          "correct": true
+        },
+        {
+          "text": "Claude",
+          "correct": true
+        },
+        {
+          "text": "Vespasien"
+        },
+        {
+          "text": "Néron",
+          "correct": true
+        },
+        {
+          "text": "Trajan"
+        },
+        {
+          "text": "Marc Aurèle"
+        }
+      ],
+      "explication": "Auguste, Tibère, Caligula, Claude et Néron composent la dynastie julio-claudienne (27 av. J.-C. – 68). Vespasien fonde ensuite la dynastie flavienne."
+    },
+    {
+      "id": "hm158",
+      "text": "Lesquelles de ces femmes ont dirigé un État ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Olympe de Gouges"
+        },
+        {
+          "text": "Marie Curie"
+        },
+        {
+          "text": "Élisabeth Ire",
+          "correct": true
+        },
+        {
+          "text": "Catherine II de Russie",
+          "correct": true
+        },
+        {
+          "text": "Cléopâtre VII",
+          "correct": true
+        },
+        {
+          "text": "Jeanne d'Arc"
+        }
+      ],
+      "explication": "Catherine II (impératrice, 1762-1796), Élisabeth Ire (reine d'Angleterre) et Cléopâtre VII (reine d'Égypte) ont régné. Les trois autres n'ont jamais détenu le pouvoir d'État."
+    },
+    {
+      "id": "hm159",
+      "text": "Lesquels de ces personnages ont été tsars de Russie ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Lénine"
+        },
+        {
+          "text": "Nicolas II",
+          "correct": true
+        },
+        {
+          "text": "Ivan le Terrible",
+          "correct": true
+        },
+        {
+          "text": "Alexandre II",
+          "correct": true
+        },
+        {
+          "text": "Kerenski"
+        },
+        {
+          "text": "Brejnev"
+        }
+      ],
+      "explication": "Ivan IV est le premier à se faire couronner tsar (1547), Alexandre II libère les serfs (1861) et Nicolas II est le dernier (1917). Les autres sont des dirigeants du XXe siècle."
+    },
+    {
+      "id": "hm160",
+      "text": "Lesquels de ces fleuves ont vu naître de grandes civilisations de l'Antiquité ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le Danube"
+        },
+        {
+          "text": "Le Nil",
+          "correct": true
+        },
+        {
+          "text": "L'Indus",
+          "correct": true
+        },
+        {
+          "text": "L'Euphrate",
+          "correct": true
+        },
+        {
+          "text": "L'Amazone"
+        },
+        {
+          "text": "Le Rhin"
+        }
+      ],
+      "explication": "L'Égypte s'est développée sur le Nil, la civilisation de l'Indus au Pakistan actuel et Sumer sur l'Euphrate, entre Tigre et Euphrate."
+    },
+    {
+      "id": "hm161",
+      "text": "Lesquels de ces explorateurs ont atteint l'Amérique avant 1550 ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Jacques Cartier",
+          "correct": true
+        },
+        {
+          "text": "Hernán Cortés",
+          "correct": true
+        },
+        {
+          "text": "Bartolomeu Dias"
+        },
+        {
+          "text": "Vasco de Gama"
+        },
+        {
+          "text": "Christophe Colomb",
+          "correct": true
+        },
+        {
+          "text": "Marco Polo"
+        }
+      ],
+      "explication": "Colomb (1492), Cartier (Canada, 1534) et Cortés (Mexique, 1519) ont atteint l'Amérique. Gama et Dias ont navigué vers l'Inde et Marco Polo a voyagé par voie de terre vers la Chine."
+    },
+    {
+      "id": "hm162",
+      "text": "Lesquels de ces philosophes ont vécu au siècle des Lumières ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Platon"
+        },
+        {
+          "text": "René Descartes"
+        },
+        {
+          "text": "Diderot",
+          "correct": true
+        },
+        {
+          "text": "Voltaire",
+          "correct": true
+        },
+        {
+          "text": "Montesquieu",
+          "correct": true
+        },
+        {
+          "text": "Friedrich Nietzsche"
+        }
+      ],
+      "explication": "Voltaire, Montesquieu et Diderot (qui dirige l'Encyclopédie) écrivent au XVIIIe siècle. Descartes est du XVIIe, Platon de l'Antiquité, Nietzsche du XIXe."
+    },
+    {
+      "id": "hm163",
+      "text": "Lesquels de ces pays ont possédé des colonies en Afrique ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La Norvège"
+        },
+        {
+          "text": "La France",
+          "correct": true
+        },
+        {
+          "text": "Le Portugal",
+          "correct": true
+        },
+        {
+          "text": "La Pologne"
+        },
+        {
+          "text": "La Belgique",
+          "correct": true
+        },
+        {
+          "text": "La Suisse"
+        }
+      ],
+      "explication": "La France (Algérie, Afrique-Occidentale), la Belgique (Congo) et le Portugal (Angola, Mozambique) ont colonisé l'Afrique. Suisse, Norvège et Pologne n'ont pas eu de colonies africaines."
+    },
+    {
+      "id": "hm164",
+      "text": "Lesquelles de ces dynasties ont régné sur la France ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Les Tudors"
+        },
+        {
+          "text": "Les Mérovingiens",
+          "correct": true
+        },
+        {
+          "text": "Les Bourbons",
+          "correct": true
+        },
+        {
+          "text": "Les Romanov"
+        },
+        {
+          "text": "Les Habsbourg"
+        },
+        {
+          "text": "Les Valois",
+          "correct": true
+        }
+      ],
+      "explication": "Mérovingiens (Ve-VIIIe siècles), Valois (1328-1589) et Bourbons (1589-1848) ont régné en France. Tudors : Angleterre, Habsbourg : Autriche, Romanov : Russie."
+    },
+    {
+      "id": "hm165",
+      "text": "Lesquelles de ces batailles ont été remportées par Alexandre le Grand ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le Granique",
+          "correct": true
+        },
+        {
+          "text": "Gaugamèles",
+          "correct": true
+        },
+        {
+          "text": "Cannes"
+        },
+        {
+          "text": "Marathon"
+        },
+        {
+          "text": "Actium"
+        },
+        {
+          "text": "Issos",
+          "correct": true
+        }
+      ],
+      "explication": "Alexandre bat les Perses au Granique (334 av. J.-C.), à Issos (333) et à Gaugamèles (331). Marathon, Cannes et Actium sont d'autres époques et d'autres chefs."
+    },
+    {
+      "id": "hm166",
+      "text": "Lesquels de ces dirigeants ont reçu le prix Nobel de la paix ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Joseph Staline"
+        },
+        {
+          "text": "Mikhaïl Gorbatchev",
+          "correct": true
+        },
+        {
+          "text": "Martin Luther King",
+          "correct": true
+        },
+        {
+          "text": "Nelson Mandela",
+          "correct": true
+        },
+        {
+          "text": "Mahatma Gandhi"
+        },
+        {
+          "text": "Winston Churchill"
+        }
+      ],
+      "explication": "Mandela (1993), King (1964) et Gorbatchev (1990) l'ont reçu. Gandhi, pourtant nommé plusieurs fois, ne l'a jamais obtenu, et Churchill a eu le Nobel de littérature."
     }
   ]
 }

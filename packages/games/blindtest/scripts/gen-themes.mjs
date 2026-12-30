@@ -52,7 +52,7 @@ function sourceOf(m, where) {
   return { type: "file", path: String(m.fichier).trim() };
 }
 
-const TRACK_KEYS = new Set(["titre", "info", "source", "ecoute", "question"]);
+const TRACK_KEYS = new Set(["titre", "info", "source", "ecoute", "question", "pochette"]);
 /** Morceau du fichier (objets : info, source, ecoute, question) → champs plats lus par le reste du générateur. */
 function flatTrack(m, where) {
   for (const k of Object.keys(m)) if (!TRACK_KEYS.has(k)) throw new Error(`${where} : champ inconnu « ${k} » (attendu : ${[...TRACK_KEYS].join(", ")})`);
@@ -81,7 +81,8 @@ function fromLibrary(entry, file) {
     const m = flatTrack(raw, where);
     const key = Object.keys(m).find((k) => !RESERVED.has(k));
     const second = key ? String(m[key]).trim() : "";
-    return { n, where, key, title: String(m.titre).trim(), second, source: sourceOf(m, where), start: timecode(m.debut, where), chorus: timecode(m.refrain, where), seconds: timecode(m.duree, where), question: m.question, demande: m.demande, reponse: m.reponse, fausses: m.fausses };
+    if (raw.pochette !== undefined && !/^https:\/\/[^\s]+$/i.test(String(raw.pochette))) throw new Error(`${where} : "pochette" doit être un lien https`);
+    return { n, where, cover: raw.pochette, key, title: String(m.titre).trim(), second, source: sourceOf(m, where), start: timecode(m.debut, where), chorus: timecode(m.refrain, where), seconds: timecode(m.duree, where), question: m.question, demande: m.demande, reponse: m.reponse, fausses: m.fausses };
   });
   const tracks = [];
   for (const it of items) {
@@ -122,7 +123,7 @@ function fromLibrary(entry, file) {
       id: `${id.slice(0, 3)}${String(it.n + 1).padStart(3, "0")}`,
       title: ask === "title" ? answer : it.title, artist: ask === "artist" ? answer : it.second || it.title, ask, // la bonne réponse écrite à la main est aussi ce qui s'affiche à la révélation
       choices: choices.map((text) => ({ text })), correct: [pos], seconds,
-      source: it.source, ...(start ? { start } : {}), ...(it.chorus !== undefined ? { chorus: it.chorus } : {}), ...(q ? { question: q } : {}), ...(ask === "artist" ? { kind: KINDS[it.key] ?? "la réponse" } : {}),
+      source: it.source, ...(it.cover ? { cover: String(it.cover) } : {}), ...(start ? { start } : {}), ...(it.chorus !== undefined ? { chorus: it.chorus } : {}), ...(q ? { question: q } : {}), ...(ask === "artist" ? { kind: KINDS[it.key] ?? "la réponse" } : {}),
     });
   }
   const hue = Number.isFinite(entry.hue) ? entry.hue : hash(name) % 360;

@@ -10,20 +10,36 @@
       "text": "Le mot « manga » désigne une bande dessinée japonaise.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "« Manga » vient de man (« au fil du pinceau ») et ga (« image ») : le terme, popularisé par Hokusai au XIXe siècle, désigne la bande dessinée japonaise."
     },
     {
       "id": "an02",
       "text": "Comment appelle-t-on l'auteur d'un manga ?",
       "seconds": 15,
       "choices": [
-        {"text": "Un cosplayeur"},
-        {"text": "Un sensei"},
-        {"text": "Un mangaka", "correct": true},
-        {"text": "Un otaku"}
-      ]
+        {
+          "text": "Un cosplayeur"
+        },
+        {
+          "text": "Un sensei"
+        },
+        {
+          "text": "Un mangaka",
+          "correct": true
+        },
+        {
+          "text": "Un otaku"
+        }
+      ],
+      "explication": "Mangaka = dessinateur de manga (manga + suffixe -ka, « celui qui pratique »). Le cosplayeur se déguise, l'otaku est un passionné, le sensei est un maître."
     },
     {
       "id": "an03",
@@ -31,56 +47,110 @@
       "image": "/quiz/animes/an03.jpg",
       "seconds": 17,
       "choices": [
-        {"text": "Une pagode"},
-        {"text": "Un dojo"},
-        {"text": "Un torii", "correct": true}
-      ]
+        {
+          "text": "Une pagode"
+        },
+        {
+          "text": "Un dojo"
+        },
+        {
+          "text": "Un torii",
+          "correct": true
+        }
+      ],
+      "explication": "Le torii marque l'entrée d'un sanctuaire shinto et symbolise le passage du monde profane au monde sacré. Une pagode est un temple à étages, un dojo une salle d'entraînement."
     },
     {
       "id": "an04",
       "text": "Lesquels de ces mots désignent un public visé par un manga ?",
       "seconds": 25,
       "choices": [
-        {"text": "Mecha"},
-        {"text": "Isekai"},
-        {"text": "Shonen", "correct": true},
-        {"text": "Slice of life"},
-        {"text": "Shojo", "correct": true},
-        {"text": "Seinen", "correct": true}
-      ]
+        {
+          "text": "Mecha"
+        },
+        {
+          "text": "Isekai"
+        },
+        {
+          "text": "Shonen",
+          "correct": true
+        },
+        {
+          "text": "Slice of life"
+        },
+        {
+          "text": "Shojo",
+          "correct": true
+        },
+        {
+          "text": "Seinen",
+          "correct": true
+        }
+      ],
+      "explication": "Shonen (garçons), shojo (filles) et seinen (hommes adultes) désignent un public visé. Mecha, isekai et slice of life sont des genres, pas des publics."
     },
     {
       "id": "an05",
       "text": "À quel public s'adresse traditionnellement un manga « shojo » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Aux adultes uniquement"},
-        {"text": "Aux tout-petits"},
-        {"text": "Aux jeunes filles", "correct": true},
-        {"text": "Aux jeunes garçons"}
-      ]
+        {
+          "text": "Aux adultes uniquement"
+        },
+        {
+          "text": "Aux tout-petits"
+        },
+        {
+          "text": "Aux jeunes filles",
+          "correct": true
+        },
+        {
+          "text": "Aux jeunes garçons"
+        }
+      ],
+      "explication": "Shojo signifie « jeune fille » : ces mangas, comme Sailor Moon ou Fruits Basket, visent un lectorat adolescent féminin, avec romance et émotions."
     },
     {
       "id": "an06",
       "text": "Quel auteur est surnommé « le dieu du manga » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Eiichiro Oda"},
-        {"text": "Osamu Tezuka", "correct": true},
-        {"text": "Hayao Miyazaki"},
-        {"text": "Akira Toriyama"}
-      ]
+        {
+          "text": "Eiichiro Oda"
+        },
+        {
+          "text": "Osamu Tezuka",
+          "correct": true
+        },
+        {
+          "text": "Hayao Miyazaki"
+        },
+        {
+          "text": "Akira Toriyama"
+        }
+      ],
+      "explication": "Osamu Tezuka (Astro Boy, Le Roi Léo) a fixé les codes du manga moderne après-guerre, avec ses grands yeux et son découpage cinématographique."
     },
     {
       "id": "an07",
       "text": "Quel studio a produit « Le Voyage de Chihiro » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Madhouse"},
-        {"text": "Toei Animation"},
-        {"text": "Sunrise"},
-        {"text": "Studio Ghibli", "correct": true}
-      ]
+        {
+          "text": "Madhouse"
+        },
+        {
+          "text": "Toei Animation"
+        },
+        {
+          "text": "Sunrise"
+        },
+        {
+          "text": "Studio Ghibli",
+          "correct": true
+        }
+      ],
+      "explication": "Le Voyage de Chihiro (2001) est réalisé par Hayao Miyazaki pour le Studio Ghibli. Madhouse, Toei Animation et Sunrise sont d'autres studios."
     },
     {
       "id": "an08",
@@ -88,151 +158,289 @@
       "image": "/quiz/animes/an08.jpg",
       "seconds": 17,
       "choices": [
-        {"text": "L'ikebana"},
-        {"text": "Le bonsaï"},
-        {"text": "L'origami", "correct": true}
-      ]
+        {
+          "text": "L'ikebana"
+        },
+        {
+          "text": "Le bonsaï"
+        },
+        {
+          "text": "L'origami",
+          "correct": true
+        }
+      ],
+      "explication": "L'origami est l'art de plier une feuille de papier, sans colle ni ciseaux, en grue ou en fleur. L'ikebana compose des bouquets, le bonsaï cultive des arbres nains."
     },
     {
       "id": "an09",
       "text": "« Dragon Ball » a été créé par Eiichiro Oda.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Dragon Ball est l'œuvre d'Akira Toriyama (1984). Eiichiro Oda est le créateur de One Piece."
     },
     {
       "id": "an10",
       "text": "Quel manga raconte l'histoire de Luffy, un pirate au corps élastique ?",
       "seconds": 20,
       "choices": [
-        {"text": "Bleach"},
-        {"text": "One Piece", "correct": true},
-        {"text": "Hunter x Hunter"},
-        {"text": "Fullmetal Alchemist"},
-        {"text": "Naruto"},
-        {"text": "Fairy Tail"}
-      ]
+        {
+          "text": "Bleach"
+        },
+        {
+          "text": "One Piece",
+          "correct": true
+        },
+        {
+          "text": "Hunter x Hunter"
+        },
+        {
+          "text": "Fullmetal Alchemist"
+        },
+        {
+          "text": "Naruto"
+        },
+        {
+          "text": "Fairy Tail"
+        }
+      ],
+      "explication": "Luffy a mangé le Fruit du Gum-Gum, qui rend son corps élastique. Il rêve de devenir le roi des pirates dans One Piece, d'Eiichiro Oda."
     },
     {
       "id": "an11",
       "text": "Lesquels de ces films ont été réalisés par Hayao Miyazaki ?",
       "seconds": 25,
       "choices": [
-        {"text": "Princesse Mononoké", "correct": true},
-        {"text": "Le Château ambulant", "correct": true},
-        {"text": "Your Name"},
-        {"text": "Le Tombeau des lucioles"},
-        {"text": "Les Enfants loups"},
-        {"text": "Mon voisin Totoro", "correct": true}
-      ]
+        {
+          "text": "Princesse Mononoké",
+          "correct": true
+        },
+        {
+          "text": "Le Château ambulant",
+          "correct": true
+        },
+        {
+          "text": "Your Name"
+        },
+        {
+          "text": "Le Tombeau des lucioles"
+        },
+        {
+          "text": "Les Enfants loups"
+        },
+        {
+          "text": "Mon voisin Totoro",
+          "correct": true
+        }
+      ],
+      "explication": "Miyazaki a réalisé Princesse Mononoké, Le Château ambulant et Mon voisin Totoro. Your Name est de Shinkai, Le Tombeau des lucioles de Takahata, Les Enfants loups de Hosoda."
     },
     {
       "id": "an12",
       "text": "Que désigne le mot « otaku » en France ?",
       "seconds": 12,
       "choices": [
-        {"text": "Un cuisinier de sushis"},
-        {"text": "Un fan de manga et d'anime", "correct": true},
-        {"text": "Un maître d'arts martiaux"}
-      ]
+        {
+          "text": "Un cuisinier de sushis"
+        },
+        {
+          "text": "Un fan de manga et d'anime",
+          "correct": true
+        },
+        {
+          "text": "Un maître d'arts martiaux"
+        }
+      ],
+      "explication": "En France, « otaku » désigne un passionné de manga et d'anime. Au Japon, le mot est plus péjoratif : il vise quelqu'un replié sur sa passion."
     },
     {
       "id": "an13",
       "text": "Dans quel sens lit-on un manga japonais traditionnel ?",
       "seconds": 17,
       "choices": [
-        {"text": "De droite à gauche", "correct": true},
-        {"text": "De bas en haut"},
-        {"text": "De gauche à droite"}
-      ]
+        {
+          "text": "De droite à gauche",
+          "correct": true
+        },
+        {
+          "text": "De bas en haut"
+        },
+        {
+          "text": "De gauche à droite"
+        }
+      ],
+      "explication": "Le japonais s'écrit en colonnes lues de droite à gauche : les mangas gardent ce sens, donc la couverture est de l'autre côté par rapport à un livre occidental."
     },
     {
       "id": "an14",
       "text": "Lesquels de ces mangas sont des shonen ?",
       "seconds": 25,
       "choices": [
-        {"text": "Sailor Moon"},
-        {"text": "Dragon Ball", "correct": true},
-        {"text": "Naruto", "correct": true},
-        {"text": "Bleach", "correct": true},
-        {"text": "Fruits Basket"},
-        {"text": "Candy Candy"}
-      ]
+        {
+          "text": "Sailor Moon"
+        },
+        {
+          "text": "Dragon Ball",
+          "correct": true
+        },
+        {
+          "text": "Naruto",
+          "correct": true
+        },
+        {
+          "text": "Bleach",
+          "correct": true
+        },
+        {
+          "text": "Fruits Basket"
+        },
+        {
+          "text": "Candy Candy"
+        }
+      ],
+      "explication": "Dragon Ball, Naruto et Bleach paraissent dans des magazines pour garçons (shonen). Sailor Moon, Fruits Basket et Candy Candy sont des shojo."
     },
     {
       "id": "an15",
       "text": "Dans quelle ville se trouve Akihabara, haut lieu de la culture otaku ?",
       "seconds": 15,
       "choices": [
-        {"text": "Osaka"},
-        {"text": "Tokyo", "correct": true},
-        {"text": "Kyoto"},
-        {"text": "Hiroshima"}
-      ]
+        {
+          "text": "Osaka"
+        },
+        {
+          "text": "Tokyo",
+          "correct": true
+        },
+        {
+          "text": "Kyoto"
+        },
+        {
+          "text": "Hiroshima"
+        }
+      ],
+      "explication": "Akihabara, à Tokyo, est le quartier de l'électronique, des animes, des mangas et des maid cafés ; on le surnomme « Electric Town »."
     },
     {
       "id": "an16",
       "text": "Que signifie la veine en croix qui apparaît sur le front d'un personnage de manga ?",
       "seconds": 20,
       "choices": [
-        {"text": "La colère", "correct": true},
-        {"text": "La fatigue"},
-        {"text": "La peur"},
-        {"text": "La joie"}
-      ]
+        {
+          "text": "La colère",
+          "correct": true
+        },
+        {
+          "text": "La fatigue"
+        },
+        {
+          "text": "La peur"
+        },
+        {
+          "text": "La joie"
+        }
+      ],
+      "explication": "Cette veine en croix est un symbole graphique propre au manga : elle apparaît sur la tête d'un personnage agacé ou furieux."
     },
     {
       "id": "an17",
       "text": "Comment appelle-t-on les fans qui se déguisent en personnages ?",
       "seconds": 12,
       "choices": [
-        {"text": "Des cosplayeurs", "correct": true},
-        {"text": "Des doubleurs"},
-        {"text": "Des mangakas"}
-      ]
+        {
+          "text": "Des cosplayeurs",
+          "correct": true
+        },
+        {
+          "text": "Des doubleurs"
+        },
+        {
+          "text": "Des mangakas"
+        }
+      ],
+      "explication": "Le cosplay (costume + play) consiste à se déguiser en personnage d'anime, de manga ou de jeu vidéo. Ceux qui le pratiquent sont des cosplayeurs."
     },
     {
       "id": "an18",
       "text": "Dans quel manga un lycéen trouve-t-il un cahier qui donne la mort ?",
       "seconds": 15,
       "choices": [
-        {"text": "Death Note", "correct": true},
-        {"text": "Bleach"},
-        {"text": "Black Clover"},
-        {"text": "Tokyo Ghoul"}
-      ]
+        {
+          "text": "Death Note",
+          "correct": true
+        },
+        {
+          "text": "Bleach"
+        },
+        {
+          "text": "Black Clover"
+        },
+        {
+          "text": "Tokyo Ghoul"
+        }
+      ],
+      "explication": "Dans Death Note (Tsugumi Ohba et Takeshi Obata), Light Yagami ramasse le cahier d'un shinigami : toute personne dont il écrit le nom y meurt."
     },
     {
       "id": "an20",
       "text": "Quel studio a produit « Dragon Ball », « One Piece » et « Sailor Moon » ?",
       "seconds": 12,
       "choices": [
-        {"text": "Kyoto Animation"},
-        {"text": "Toei Animation", "correct": true},
-        {"text": "Studio Ghibli"}
-      ]
+        {
+          "text": "Kyoto Animation"
+        },
+        {
+          "text": "Toei Animation",
+          "correct": true
+        },
+        {
+          "text": "Studio Ghibli"
+        }
+      ],
+      "explication": "Toei Animation est l'un des plus anciens studios japonais ; il a produit les adaptations télévisées de Dragon Ball, One Piece et Sailor Moon."
     },
     {
       "id": "an21",
       "text": "Le manga « Naruto » a été créé par Masashi Kishimoto.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Masashi Kishimoto a lancé Naruto en 1999 dans le Weekly Shōnen Jump ; la série compte 72 volumes."
     },
     {
       "id": "an22",
       "text": "Que signifie le mot japonais « kawaii » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Courageux"},
-        {"text": "Mignon", "correct": true},
-        {"text": "Effrayant"},
-        {"text": "Rapide"}
-      ]
+        {
+          "text": "Courageux"
+        },
+        {
+          "text": "Mignon",
+          "correct": true
+        },
+        {
+          "text": "Effrayant"
+        },
+        {
+          "text": "Rapide"
+        }
+      ],
+      "explication": "Kawaii signifie « mignon » : le mot décrit tout ce qui est adorable et irrigue la culture japonaise, de Hello Kitty aux personnages chibi."
     },
     {
       "id": "an23",
@@ -240,42 +448,79 @@
       "image": "/quiz/animes/an23.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Un nunchaku"},
-        {"text": "Un katana"},
-        {"text": "Un kunai"},
-        {"text": "Un shuriken", "correct": true}
-      ]
+        {
+          "text": "Un nunchaku"
+        },
+        {
+          "text": "Un katana"
+        },
+        {
+          "text": "Un kunai"
+        },
+        {
+          "text": "Un shuriken",
+          "correct": true
+        }
+      ],
+      "explication": "Le shuriken est une lame plate en étoile que le ninja lance. Le kunai est un poignard, le katana un sabre et le nunchaku deux bâtons reliés."
     },
     {
       "id": "an24",
       "text": "Lesquels de ces films ont été produits par le Studio Ghibli ?",
       "seconds": 25,
       "choices": [
-        {"text": "Ponyo sur la falaise", "correct": true},
-        {"text": "Kiki la petite sorcière", "correct": true},
-        {"text": "Akira"},
-        {"text": "Your Name"}
-      ]
+        {
+          "text": "Ponyo sur la falaise",
+          "correct": true
+        },
+        {
+          "text": "Kiki la petite sorcière",
+          "correct": true
+        },
+        {
+          "text": "Akira"
+        },
+        {
+          "text": "Your Name"
+        }
+      ],
+      "explication": "Kiki la petite sorcière (1989) et Ponyo sur la falaise (2008) sont des films Ghibli. Akira est de Katsuhiro Ōtomo et Your Name de Makoto Shinkai."
     },
     {
       "id": "an25",
       "text": "Comment appelle-t-on un doubleur de voix d'anime au Japon ?",
       "seconds": 15,
       "choices": [
-        {"text": "Un sensei"},
-        {"text": "Un seiyū", "correct": true},
-        {"text": "Un shogun"},
-        {"text": "Un mangaka"}
-      ]
+        {
+          "text": "Un sensei"
+        },
+        {
+          "text": "Un seiyū",
+          "correct": true
+        },
+        {
+          "text": "Un shogun"
+        },
+        {
+          "text": "Un mangaka"
+        }
+      ],
+      "explication": "Un seiyū est un comédien de doublage japonais ; ce métier est très populaire au Japon, certains seiyū sont de vraies vedettes."
     },
     {
       "id": "an26",
       "text": "Le dessin animé « Heidi » (1974) a été réalisé par un studio japonais.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Heidi (1974) est produit par le studio japonais Zuiyo Eizo (Nippon Animation). Isao Takahata et Hayao Miyazaki y ont travaillé avant Ghibli."
     },
     {
       "id": "an27",
@@ -283,55 +528,107 @@
       "image": "/quiz/animes/an27.jpg",
       "seconds": 17,
       "choices": [
-        {"text": "Le Sakurajima"},
-        {"text": "Le mont Fuji", "correct": true},
-        {"text": "Le mont Aso"}
-      ]
+        {
+          "text": "Le Sakurajima"
+        },
+        {
+          "text": "Le mont Fuji",
+          "correct": true
+        },
+        {
+          "text": "Le mont Aso"
+        }
+      ],
+      "explication": "Le mont Fuji culmine à 3 776 m : c'est le plus haut sommet du Japon. Ce volcan sacré est inscrit au patrimoine mondial de l'UNESCO depuis 2013."
     },
     {
       "id": "an28",
       "text": "Quel genre met en scène un héros transporté dans un autre monde ?",
       "seconds": 15,
       "choices": [
-        {"text": "Isekai", "correct": true},
-        {"text": "Yonkoma"},
-        {"text": "Mecha"},
-        {"text": "Kodomo"}
-      ]
+        {
+          "text": "Isekai",
+          "correct": true
+        },
+        {
+          "text": "Yonkoma"
+        },
+        {
+          "text": "Mecha"
+        },
+        {
+          "text": "Kodomo"
+        }
+      ],
+      "explication": "Isekai (« autre monde ») désigne un récit où le héros est transporté dans un monde parallèle, comme dans Sword Art Online ou Re:Zero."
     },
     {
       "id": "an29",
       "text": "Comment appelle-t-on un manga humoristique en quatre cases verticales ?",
       "seconds": 15,
       "choices": [
-        {"text": "Un doujinshi"},
-        {"text": "Un yonkoma", "correct": true},
-        {"text": "Un kamishibai"},
-        {"text": "Un tankōbon"}
-      ]
+        {
+          "text": "Un doujinshi"
+        },
+        {
+          "text": "Un yonkoma",
+          "correct": true
+        },
+        {
+          "text": "Un kamishibai"
+        },
+        {
+          "text": "Un tankōbon"
+        }
+      ],
+      "explication": "Le yonkoma (« quatre cases ») est un format vertical en quatre cases, souvent humoristique, avec une chute dans la dernière case."
     },
     {
       "id": "an30",
       "text": "Qu'est-ce qu'un « tankōbon » ?",
       "seconds": 12,
       "choices": [
-        {"text": "Le volume relié d'un manga", "correct": true},
-        {"text": "Un robot géant"},
-        {"text": "Un sabre de samouraï"}
-      ]
+        {
+          "text": "Le volume relié d'un manga",
+          "correct": true
+        },
+        {
+          "text": "Un robot géant"
+        },
+        {
+          "text": "Un sabre de samouraï"
+        }
+      ],
+      "explication": "Le tankōbon est le volume relié qui regroupe plusieurs chapitres d'un manga, d'abord parus dans un magazine de prépublication."
     },
     {
       "id": "an31",
       "text": "Lesquels de ces mots viennent du japonais ?",
       "seconds": 25,
       "choices": [
-        {"text": "Karaoké", "correct": true},
-        {"text": "Émoji", "correct": true},
-        {"text": "Tsunami", "correct": true},
-        {"text": "Boomerang"},
-        {"text": "Safari"},
-        {"text": "Pizza"}
-      ]
+        {
+          "text": "Karaoké",
+          "correct": true
+        },
+        {
+          "text": "Émoji",
+          "correct": true
+        },
+        {
+          "text": "Tsunami",
+          "correct": true
+        },
+        {
+          "text": "Boomerang"
+        },
+        {
+          "text": "Safari"
+        },
+        {
+          "text": "Pizza"
+        }
+      ],
+      "explication": "Karaoké (« orchestre vide »), émoji (« image-lettre ») et tsunami (« vague de port ») viennent du japonais. Boomerang est aborigène, safari swahili, pizza italien."
     },
     {
       "id": "an32",
@@ -339,77 +636,150 @@
       "image": "/quiz/animes/an32.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Un mochi"},
-        {"text": "Un onigiri", "correct": true},
-        {"text": "Un gyoza"},
-        {"text": "Un takoyaki"}
-      ]
+        {
+          "text": "Un mochi"
+        },
+        {
+          "text": "Un onigiri",
+          "correct": true
+        },
+        {
+          "text": "Un gyoza"
+        },
+        {
+          "text": "Un takoyaki"
+        }
+      ],
+      "explication": "L'onigiri est une boulette de riz triangulaire, souvent fourrée (prune, saumon) et enveloppée d'algue nori. Le mochi est une pâte de riz gluant."
     },
     {
       "id": "an33",
       "text": "Quel fruit adore le shinigami Ryuk dans « Death Note » ?",
       "seconds": 12,
       "choices": [
-        {"text": "La pomme", "correct": true},
-        {"text": "Le raisin"},
-        {"text": "La banane"}
-      ]
+        {
+          "text": "La pomme",
+          "correct": true
+        },
+        {
+          "text": "Le raisin"
+        },
+        {
+          "text": "La banane"
+        }
+      ],
+      "explication": "Ryuk, shinigami de Death Note, est accro aux pommes : il en réclame sans cesse à Light, dont il suit les agissements par ennui."
     },
     {
       "id": "an34",
       "text": "Combien de Dragon Balls faut-il réunir pour invoquer le dragon Shenron ?",
       "seconds": 15,
       "choices": [
-        {"text": "Cinq"},
-        {"text": "Sept", "correct": true},
-        {"text": "Neuf"},
-        {"text": "Douze"}
-      ]
+        {
+          "text": "Cinq"
+        },
+        {
+          "text": "Sept",
+          "correct": true
+        },
+        {
+          "text": "Neuf"
+        },
+        {
+          "text": "Douze"
+        }
+      ],
+      "explication": "Il faut réunir les sept Dragon Balls, dispersées sur Terre, pour invoquer le dragon Shenron et obtenir un vœu."
     },
     {
       "id": "an35",
       "text": "Lesquels de ces plats sont japonais ?",
       "seconds": 25,
       "choices": [
-        {"text": "Tempura", "correct": true},
-        {"text": "Takoyaki", "correct": true},
-        {"text": "Ramen", "correct": true},
-        {"text": "Paëlla"},
-        {"text": "Couscous"},
-        {"text": "Okonomiyaki", "correct": true}
-      ]
+        {
+          "text": "Tempura",
+          "correct": true
+        },
+        {
+          "text": "Takoyaki",
+          "correct": true
+        },
+        {
+          "text": "Ramen",
+          "correct": true
+        },
+        {
+          "text": "Paëlla"
+        },
+        {
+          "text": "Couscous"
+        },
+        {
+          "text": "Okonomiyaki",
+          "correct": true
+        }
+      ],
+      "explication": "Tempura (beignets), takoyaki (boulettes de poulpe), ramen (nouilles en bouillon) et okonomiyaki (crêpe garnie) sont japonais. La paëlla est espagnole, le couscous maghrébin."
     },
     {
       "id": "an36",
       "text": "Quel manga de sport met en scène des lycéens joueurs de volley-ball ?",
       "seconds": 15,
       "choices": [
-        {"text": "Slam Dunk"},
-        {"text": "Haikyū!!", "correct": true},
-        {"text": "Le Prince du tennis"},
-        {"text": "Captain Tsubasa"}
-      ]
+        {
+          "text": "Slam Dunk"
+        },
+        {
+          "text": "Haikyū!!",
+          "correct": true
+        },
+        {
+          "text": "Le Prince du tennis"
+        },
+        {
+          "text": "Captain Tsubasa"
+        }
+      ],
+      "explication": "Haikyū!! de Haruichi Furudate suit l'équipe de volley du lycée Karasuno. Slam Dunk parle de basket, Le Prince du tennis de tennis, Captain Tsubasa de football."
     },
     {
       "id": "an37",
       "text": "Quel sport pratique-t-on dans « Olive et Tom » ?",
       "seconds": 12,
       "choices": [
-        {"text": "Le basket"},
-        {"text": "Le football", "correct": true},
-        {"text": "Le baseball"}
-      ]
+        {
+          "text": "Le basket"
+        },
+        {
+          "text": "Le football",
+          "correct": true
+        },
+        {
+          "text": "Le baseball"
+        }
+      ],
+      "explication": "Olive et Tom (Captain Tsubasa en VO) suit Tsubasa Ozora, jeune prodige du football. Le manga de Yōichi Takahashi a fait naître des vocations chez de futurs pros."
     },
     {
       "id": "an38",
       "text": "Sur quelle chaîne était diffusé le « Club Dorothée » ?",
       "seconds": 15,
       "choices": [
-        {"text": "TF1", "correct": true},
-        {"text": "M6"},
-        {"text": "Antenne 2"},
-        {"text": "Canal+"}
-      ]
+        {
+          "text": "TF1",
+          "correct": true
+        },
+        {
+          "text": "M6"
+        },
+        {
+          "text": "Antenne 2"
+        },
+        {
+          "text": "Canal+"
+        }
+      ],
+      "explication": "Le Club Dorothée, présenté par Dorothée, a fait découvrir les animes aux enfants français sur TF1, de 1987 à 1997."
     },
     {
       "id": "an39",
@@ -417,53 +787,101 @@
       "image": "/quiz/animes/an39.jpg",
       "seconds": 17,
       "choices": [
-        {"text": "Le lotus"},
-        {"text": "La pivoine"},
-        {"text": "La fleur de cerisier", "correct": true}
-      ]
+        {
+          "text": "Le lotus"
+        },
+        {
+          "text": "La pivoine"
+        },
+        {
+          "text": "La fleur de cerisier",
+          "correct": true
+        }
+      ],
+      "explication": "Le sakura (cerisier) fleurit au printemps ; le hanami, pique-nique sous les cerisiers en fleurs, est une grande tradition japonaise."
     },
     {
       "id": "an40",
       "text": "Quel sport traditionnel oppose deux lutteurs dans un cercle de sable ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le karaté"},
-        {"text": "Le kendo"},
-        {"text": "Le sumo", "correct": true},
-        {"text": "Le judo"}
-      ]
+        {
+          "text": "Le karaté"
+        },
+        {
+          "text": "Le kendo"
+        },
+        {
+          "text": "Le sumo",
+          "correct": true
+        },
+        {
+          "text": "Le judo"
+        }
+      ],
+      "explication": "Le sumo oppose deux rikishi dans un cercle de sable (dohyō) ; celui qui sort du cercle ou touche le sol d'autre chose que ses pieds perd."
     },
     {
       "id": "an41",
       "text": "Lesquels de ces sports sont des arts martiaux japonais ?",
       "seconds": 25,
       "choices": [
-        {"text": "Aïkido", "correct": true},
-        {"text": "Capoeira"},
-        {"text": "Taekwondo"},
-        {"text": "Kung-fu"},
-        {"text": "Judo", "correct": true},
-        {"text": "Kendo", "correct": true}
-      ]
+        {
+          "text": "Aïkido",
+          "correct": true
+        },
+        {
+          "text": "Capoeira"
+        },
+        {
+          "text": "Taekwondo"
+        },
+        {
+          "text": "Kung-fu"
+        },
+        {
+          "text": "Judo",
+          "correct": true
+        },
+        {
+          "text": "Kendo",
+          "correct": true
+        }
+      ],
+      "explication": "Aïkido, judo et kendo sont des arts martiaux japonais. Capoeira (Brésil), taekwondo (Corée) et kung-fu (Chine) viennent d'ailleurs."
     },
     {
       "id": "an42",
       "text": "Comment appelle-t-on un manga amateur publié à compte d'auteur ?",
       "seconds": 12,
       "choices": [
-        {"text": "Un yonkoma"},
-        {"text": "Un doujinshi", "correct": true},
-        {"text": "Un tankōbon"}
-      ]
+        {
+          "text": "Un yonkoma"
+        },
+        {
+          "text": "Un doujinshi",
+          "correct": true
+        },
+        {
+          "text": "Un tankōbon"
+        }
+      ],
+      "explication": "Un doujinshi est un manga autoédité par des amateurs, souvent vendu lors de salons comme le Comiket de Tokyo."
     },
     {
       "id": "an43",
       "text": "Un épisode d'anime de série TV dure en général environ 24 minutes.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Un épisode d'anime TV dure environ 24 minutes : il tient dans un créneau de 30 minutes avec le générique et la publicité."
     },
     {
       "id": "an44",
@@ -471,69 +889,139 @@
       "image": "/quiz/animes/an44.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Kokeshi"},
-        {"text": "Maneki-neko", "correct": true},
-        {"text": "Tanuki"},
-        {"text": "Daruma"}
-      ]
+        {
+          "text": "Kokeshi"
+        },
+        {
+          "text": "Maneki-neko",
+          "correct": true
+        },
+        {
+          "text": "Tanuki"
+        },
+        {
+          "text": "Daruma"
+        }
+      ],
+      "explication": "Le maneki-neko (« chat qui invite ») attire la chance. Patte droite levée : l'argent ; patte gauche levée : les clients."
     },
     {
       "id": "an45",
       "text": "Quel film d'animation japonais a reçu l'Oscar du meilleur film d'animation en 2003 ?",
       "seconds": 12,
       "choices": [
-        {"text": "Le Voyage de Chihiro", "correct": true},
-        {"text": "Le Tombeau des lucioles"},
-        {"text": "Princesse Mononoké"}
-      ]
+        {
+          "text": "Le Voyage de Chihiro",
+          "correct": true
+        },
+        {
+          "text": "Le Tombeau des lucioles"
+        },
+        {
+          "text": "Princesse Mononoké"
+        }
+      ],
+      "explication": "Le Voyage de Chihiro, de Hayao Miyazaki, a reçu l'Oscar du meilleur film d'animation en 2003, après l'Ours d'or à Berlin en 2002."
     },
     {
       "id": "an46",
       "text": "Quel Pokémon accompagne Sacha dans l'anime ?",
       "seconds": 15,
       "choices": [
-        {"text": "Pikachu", "correct": true},
-        {"text": "Évoli"},
-        {"text": "Salamèche"},
-        {"text": "Rondoudou"}
-      ]
+        {
+          "text": "Pikachu",
+          "correct": true
+        },
+        {
+          "text": "Évoli"
+        },
+        {
+          "text": "Salamèche"
+        },
+        {
+          "text": "Rondoudou"
+        }
+      ],
+      "explication": "Dans l'anime Pokémon (1997), Sacha reçoit Pikachu du professeur Chen au lieu d'un des trois Pokémon de départ classiques, et le garde toujours près de lui."
     },
     {
       "id": "an47",
       "text": "Lesquelles de ces séries sont des animes de sport ?",
       "seconds": 25,
       "choices": [
-        {"text": "Slam Dunk", "correct": true},
-        {"text": "Le Prince du tennis", "correct": true},
-        {"text": "Olive et Tom", "correct": true},
-        {"text": "One Piece"},
-        {"text": "Death Note"},
-        {"text": "Naruto"}
-      ]
+        {
+          "text": "Slam Dunk",
+          "correct": true
+        },
+        {
+          "text": "Le Prince du tennis",
+          "correct": true
+        },
+        {
+          "text": "Olive et Tom",
+          "correct": true
+        },
+        {
+          "text": "One Piece"
+        },
+        {
+          "text": "Death Note"
+        },
+        {
+          "text": "Naruto"
+        }
+      ],
+      "explication": "Slam Dunk (basket), Le Prince du tennis (tennis) et Olive et Tom (football) sont des animes de sport. One Piece, Death Note et Naruto relèvent d'autres genres."
     },
     {
       "id": "an48",
       "text": "Lesquels de ces mots désignent des personnes ?",
       "seconds": 25,
       "choices": [
-        {"text": "Kōhai", "correct": true},
-        {"text": "Sensei", "correct": true},
-        {"text": "Onigiri"},
-        {"text": "Senpai", "correct": true},
-        {"text": "Tatami"},
-        {"text": "Sakura"}
-      ]
+        {
+          "text": "Kōhai",
+          "correct": true
+        },
+        {
+          "text": "Sensei",
+          "correct": true
+        },
+        {
+          "text": "Onigiri"
+        },
+        {
+          "text": "Senpai",
+          "correct": true
+        },
+        {
+          "text": "Tatami"
+        },
+        {
+          "text": "Sakura"
+        }
+      ],
+      "explication": "Kōhai (cadet), sensei (maître) et senpai (aîné) désignent des personnes. Onigiri, tatami et sakura sont un plat, un revêtement de sol et un arbre."
     },
     {
       "id": "an49",
       "text": "Comment appelle-t-on un robot géant piloté dans un anime ?",
       "seconds": 15,
       "choices": [
-        {"text": "Un ninja"},
-        {"text": "Un kaiju"},
-        {"text": "Un samouraï"},
-        {"text": "Un mecha", "correct": true}
-      ]
+        {
+          "text": "Un ninja"
+        },
+        {
+          "text": "Un kaiju"
+        },
+        {
+          "text": "Un samouraï"
+        },
+        {
+          "text": "Un mecha",
+          "correct": true
+        }
+      ],
+      "explication": "Un mecha est un robot géant piloté (Mobile Suit Gundam, Evangelion). Les kaiju sont des monstres géants, comme Godzilla."
     },
     {
       "id": "an50",
@@ -541,100 +1029,196 @@
       "image": "/quiz/animes/an50.png",
       "seconds": 17,
       "choices": [
-        {"text": "Pays du Matin calme"},
-        {"text": "Pays du Soleil-Levant", "correct": true},
-        {"text": "Pays du Soleil de minuit"}
-      ]
+        {
+          "text": "Pays du Matin calme"
+        },
+        {
+          "text": "Pays du Soleil-Levant",
+          "correct": true
+        },
+        {
+          "text": "Pays du Soleil de minuit"
+        }
+      ],
+      "explication": "Nihon (ou Nippon) signifie « origine du soleil », d'où le surnom de Pays du Soleil-Levant, rappelé par le disque rouge du drapeau. Le Matin calme est la Corée."
     },
     {
       "id": "an51",
       "text": "Quelle écriture japonaise sert surtout à écrire les mots d'origine étrangère ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le romaji"},
-        {"text": "Le katakana", "correct": true},
-        {"text": "Le cyrillique"},
-        {"text": "Le hiragana"}
-      ]
+        {
+          "text": "Le romaji"
+        },
+        {
+          "text": "Le katakana",
+          "correct": true
+        },
+        {
+          "text": "Le cyrillique"
+        },
+        {
+          "text": "Le hiragana"
+        }
+      ],
+      "explication": "Le katakana note les mots d'origine étrangère (« café » devient カフェ), les noms étrangers et les onomatopées. Le hiragana sert surtout à la grammaire."
     },
     {
       "id": "an52",
       "text": "Lesquels de ces systèmes d'écriture sont utilisés au Japon ?",
       "seconds": 25,
       "choices": [
-        {"text": "Hiragana", "correct": true},
-        {"text": "Hangul"},
-        {"text": "Cyrillique"},
-        {"text": "Katakana", "correct": true},
-        {"text": "Kanji", "correct": true},
-        {"text": "Devanagari"}
-      ]
+        {
+          "text": "Hiragana",
+          "correct": true
+        },
+        {
+          "text": "Hangul"
+        },
+        {
+          "text": "Cyrillique"
+        },
+        {
+          "text": "Katakana",
+          "correct": true
+        },
+        {
+          "text": "Kanji",
+          "correct": true
+        },
+        {
+          "text": "Devanagari"
+        }
+      ],
+      "explication": "Le japonais combine hiragana, katakana et kanji. Le hangul est coréen, le cyrillique russe et le devanagari indien."
     },
     {
       "id": "an53",
       "text": "Quel anime suit des chasseurs de primes de l'espace sur fond de jazz ?",
       "seconds": 12,
       "choices": [
-        {"text": "Cowboy Bebop", "correct": true},
-        {"text": "Naruto"},
-        {"text": "Bleach"}
-      ]
+        {
+          "text": "Cowboy Bebop",
+          "correct": true
+        },
+        {
+          "text": "Naruto"
+        },
+        {
+          "text": "Bleach"
+        }
+      ],
+      "explication": "Cowboy Bebop (1998) suit Spike, Jet et Faye, chasseurs de primes à bord du Bebop, sur une bande-son jazz de Yoko Kanno."
     },
     {
       "id": "an54",
       "text": "Quelle série met en scène les frères alchimistes Edward et Alphonse Elric ?",
       "seconds": 15,
       "choices": [
-        {"text": "Inuyasha"},
-        {"text": "Black Clover"},
-        {"text": "Soul Eater"},
-        {"text": "Fullmetal Alchemist", "correct": true}
-      ]
+        {
+          "text": "Inuyasha"
+        },
+        {
+          "text": "Black Clover"
+        },
+        {
+          "text": "Soul Eater"
+        },
+        {
+          "text": "Fullmetal Alchemist",
+          "correct": true
+        }
+      ],
+      "explication": "Dans Fullmetal Alchemist (Hiromu Arakawa), Edward et Alphonse tentent de ressusciter leur mère par l'alchimie : Ed y perd un bras et une jambe, Al tout son corps."
     },
     {
       "id": "an56",
       "text": "Dans « L'Attaque des Titans », qu'est-ce qui protège l'humanité au début ?",
       "seconds": 12,
       "choices": [
-        {"text": "Des murs", "correct": true},
-        {"text": "Des tours"},
-        {"text": "Des tunnels"}
-      ]
+        {
+          "text": "Des murs",
+          "correct": true
+        },
+        {
+          "text": "Des tours"
+        },
+        {
+          "text": "Des tunnels"
+        }
+      ],
+      "explication": "Dans L'Attaque des Titans, l'humanité vit derrière trois enceintes, les murs Maria, Rose et Sina, pour se protéger des Titans."
     },
     {
       "id": "an57",
       "text": "Qui a réalisé le film d'animation « Akira » (1988) ?",
       "seconds": 15,
       "choices": [
-        {"text": "Hayao Miyazaki"},
-        {"text": "Isao Takahata"},
-        {"text": "Katsuhiro Ōtomo", "correct": true},
-        {"text": "Akira Toriyama"}
-      ]
+        {
+          "text": "Hayao Miyazaki"
+        },
+        {
+          "text": "Isao Takahata"
+        },
+        {
+          "text": "Katsuhiro Ōtomo",
+          "correct": true
+        },
+        {
+          "text": "Akira Toriyama"
+        }
+      ],
+      "explication": "Katsuhiro Ōtomo a adapté lui-même son manga Akira en film (1988), un jalon qui a fait connaître l'animation japonaise dans le monde."
     },
     {
       "id": "an58",
       "text": "Comment appelle-t-on le style de dessin à grosse tête et petit corps, version mignonne ?",
       "seconds": 20,
       "choices": [
-        {"text": "Chibi", "correct": true},
-        {"text": "Kawaii"},
-        {"text": "Shonen"},
-        {"text": "Mecha"}
-      ]
+        {
+          "text": "Chibi",
+          "correct": true
+        },
+        {
+          "text": "Kawaii"
+        },
+        {
+          "text": "Shonen"
+        },
+        {
+          "text": "Mecha"
+        }
+      ],
+      "explication": "Chibi désigne un personnage déformé, à grosse tête et petit corps, utilisé pour l'humour ou la mignonnerie."
     },
     {
       "id": "an59",
       "text": "Lesquels de ces auteurs sont des mangaka japonais ?",
       "seconds": 25,
       "choices": [
-        {"text": "Peyo"},
-        {"text": "Rumiko Takahashi", "correct": true},
-        {"text": "Hergé"},
-        {"text": "Akira Toriyama", "correct": true},
-        {"text": "Uderzo"},
-        {"text": "Eiichiro Oda", "correct": true}
-      ]
+        {
+          "text": "Peyo"
+        },
+        {
+          "text": "Rumiko Takahashi",
+          "correct": true
+        },
+        {
+          "text": "Hergé"
+        },
+        {
+          "text": "Akira Toriyama",
+          "correct": true
+        },
+        {
+          "text": "Uderzo"
+        },
+        {
+          "text": "Eiichiro Oda",
+          "correct": true
+        }
+      ],
+      "explication": "Rumiko Takahashi (Ranma ½), Akira Toriyama (Dragon Ball) et Eiichiro Oda (One Piece) sont japonais. Peyo, Hergé et Uderzo sont des auteurs franco-belges."
     },
     {
       "id": "an60",
@@ -642,45 +1226,90 @@
       "image": "/quiz/animes/an60.jpg",
       "seconds": 17,
       "choices": [
-        {"text": "Un ramen", "correct": true},
-        {"text": "Un couscous"},
-        {"text": "Une paëlla"}
-      ]
+        {
+          "text": "Un ramen",
+          "correct": true
+        },
+        {
+          "text": "Un couscous"
+        },
+        {
+          "text": "Une paëlla"
+        }
+      ],
+      "explication": "Le ramen est un plat de nouilles de blé dans un bouillon, garni de porc, d'œuf et de ciboule. Le couscous vient du Maghreb, la paëlla d'Espagne."
     },
     {
       "id": "an61",
       "text": "Hayao Miyazaki a cofondé le Studio Ghibli.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Hayao Miyazaki a fondé le Studio Ghibli en 1985 avec Isao Takahata et Toshio Suzuki, avec le soutien de l'éditeur Yasuyoshi Tokuma."
     },
     {
       "id": "an62",
       "text": "Lesquelles de ces îles font partie des quatre grandes îles du Japon ?",
       "seconds": 25,
       "choices": [
-        {"text": "Shikoku", "correct": true},
-        {"text": "Hokkaidō", "correct": true},
-        {"text": "Okinawa"},
-        {"text": "Honshū", "correct": true},
-        {"text": "Kyūshū", "correct": true},
-        {"text": "Sakhaline"}
-      ]
+        {
+          "text": "Shikoku",
+          "correct": true
+        },
+        {
+          "text": "Hokkaidō",
+          "correct": true
+        },
+        {
+          "text": "Okinawa"
+        },
+        {
+          "text": "Honshū",
+          "correct": true
+        },
+        {
+          "text": "Kyūshū",
+          "correct": true
+        },
+        {
+          "text": "Sakhaline"
+        }
+      ],
+      "explication": "Les quatre grandes îles sont Honshū, Hokkaidō, Kyūshū et Shikoku. Okinawa est un archipel plus petit au sud, Sakhaline appartient à la Russie."
     },
     {
       "id": "an64",
       "text": "Quel personnage est un chat-robot venu du futur ?",
       "seconds": 20,
       "choices": [
-        {"text": "Totoro"},
-        {"text": "Hello Kitty"},
-        {"text": "Sailor Moon"},
-        {"text": "Astro Boy"},
-        {"text": "Kirby"},
-        {"text": "Doraemon", "correct": true}
-      ]
+        {
+          "text": "Totoro"
+        },
+        {
+          "text": "Hello Kitty"
+        },
+        {
+          "text": "Sailor Moon"
+        },
+        {
+          "text": "Astro Boy"
+        },
+        {
+          "text": "Kirby"
+        },
+        {
+          "text": "Doraemon",
+          "correct": true
+        }
+      ],
+      "explication": "Doraemon, chat-robot bleu venu du XXIIe siècle, aide le petit Nobita grâce aux gadgets de sa poche ; il est né en 1969 sous la plume de Fujiko F. Fujio."
     },
     {
       "id": "an65",
@@ -688,64 +1317,122 @@
       "image": "/quiz/animes/an65.jpg",
       "seconds": 17,
       "choices": [
-        {"text": "Le saumon"},
-        {"text": "La truite"},
-        {"text": "La carpe koï", "correct": true}
-      ]
+        {
+          "text": "Le saumon"
+        },
+        {
+          "text": "La truite"
+        },
+        {
+          "text": "La carpe koï",
+          "correct": true
+        }
+      ],
+      "explication": "La carpe koï symbolise la persévérance : selon la légende, celle qui remonte les rapides devient un dragon. On l'élève en bassin dans les jardins japonais."
     },
     {
       "id": "an66",
       "text": "Lesquelles de ces créatures viennent du folklore japonais ?",
       "seconds": 25,
       "choices": [
-        {"text": "Tanuki", "correct": true},
-        {"text": "Vampire"},
-        {"text": "Golem"},
-        {"text": "Licorne"},
-        {"text": "Kitsune", "correct": true},
-        {"text": "Kappa", "correct": true}
-      ]
+        {
+          "text": "Tanuki",
+          "correct": true
+        },
+        {
+          "text": "Vampire"
+        },
+        {
+          "text": "Golem"
+        },
+        {
+          "text": "Licorne"
+        },
+        {
+          "text": "Kitsune",
+          "correct": true
+        },
+        {
+          "text": "Kappa",
+          "correct": true
+        }
+      ],
+      "explication": "Tanuki (chien viverrin), kitsune (renard) et kappa (créature aquatique) sont des yōkai du folklore japonais. Vampire, golem et licorne viennent d'Europe."
     },
     {
       "id": "an67",
       "text": "Qui a réalisé « Your Name » (2016) ?",
       "seconds": 15,
       "choices": [
-        {"text": "Hayao Miyazaki"},
-        {"text": "Isao Takahata"},
-        {"text": "Makoto Shinkai", "correct": true},
-        {"text": "Mamoru Hosoda"}
-      ]
+        {
+          "text": "Hayao Miyazaki"
+        },
+        {
+          "text": "Isao Takahata"
+        },
+        {
+          "text": "Makoto Shinkai",
+          "correct": true
+        },
+        {
+          "text": "Mamoru Hosoda"
+        }
+      ],
+      "explication": "Makoto Shinkai a réalisé Your Name (Kimi no na wa, 2016), l'un des plus gros succès du cinéma japonais."
     },
     {
       "id": "an68",
       "text": "Comment s'appelle cet éventail pliant japonais ?",
       "seconds": 17,
       "choices": [
-        {"text": "Un sensu", "correct": true},
-        {"text": "Un obi"},
-        {"text": "Un geta"}
-      ]
+        {
+          "text": "Un sensu",
+          "correct": true
+        },
+        {
+          "text": "Un obi"
+        },
+        {
+          "text": "Un geta"
+        }
+      ],
+      "explication": "Le sensu est l'éventail pliant. L'obi est la large ceinture du kimono et les geta sont des sandales en bois."
     },
     {
       "id": "an69",
       "text": "Combien de syllabes (mores) compte un haïku classique japonais ?",
       "seconds": 15,
       "choices": [
-        {"text": "12"},
-        {"text": "14"},
-        {"text": "17", "correct": true},
-        {"text": "20"}
-      ]
+        {
+          "text": "12"
+        },
+        {
+          "text": "14"
+        },
+        {
+          "text": "17",
+          "correct": true
+        },
+        {
+          "text": "20"
+        }
+      ],
+      "explication": "Le haïku suit un schéma de 17 sons (5-7-5). Les mores sont des unités sonores proches de syllabes."
     },
     {
       "id": "an70",
       "text": "Au Japon, on enlève ses chaussures avant d'entrer dans une maison.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "On se déchausse dans le genkan, l'entrée, pour ne pas salir l'intérieur et les tatamis : c'est une règle de propreté et de respect."
     },
     {
       "id": "an71",
@@ -753,32 +1440,60 @@
       "image": "/quiz/animes/an71.jpg",
       "seconds": 20,
       "choices": [
-        {"text": "Un bento", "correct": true},
-        {"text": "Un tatami"},
-        {"text": "Un katana"},
-        {"text": "Un obi"}
-      ]
+        {
+          "text": "Un bento",
+          "correct": true
+        },
+        {
+          "text": "Un tatami"
+        },
+        {
+          "text": "Un katana"
+        },
+        {
+          "text": "Un obi"
+        }
+      ],
+      "explication": "Le bento est un repas en boîte à compartiments (riz, poisson, légumes). Le tatami est une natte, le katana un sabre, l'obi une ceinture."
     },
     {
       "id": "an72",
       "text": "Quelle héroïne se nomme Usagi et se transforme en guerrière lunaire ?",
       "seconds": 12,
       "choices": [
-        {"text": "Sailor Moon", "correct": true},
-        {"text": "Heidi"},
-        {"text": "Candy Candy"}
-      ]
+        {
+          "text": "Sailor Moon",
+          "correct": true
+        },
+        {
+          "text": "Heidi"
+        },
+        {
+          "text": "Candy Candy"
+        }
+      ],
+      "explication": "Dans Sailor Moon de Naoko Takeuchi, Usagi Tsukino se transforme en Sailor Moon, guerrière qui lutte au nom de la Lune."
     },
     {
       "id": "an73",
       "text": "Quel est le rêve de Naruto Uzumaki ?",
       "seconds": 15,
       "choices": [
-        {"text": "Devenir Hokage", "correct": true},
-        {"text": "Devenir roi des pirates"},
-        {"text": "Trouver les Dragon Balls"},
-        {"text": "Détruire les Titans"}
-      ]
+        {
+          "text": "Devenir Hokage",
+          "correct": true
+        },
+        {
+          "text": "Devenir roi des pirates"
+        },
+        {
+          "text": "Trouver les Dragon Balls"
+        },
+        {
+          "text": "Détruire les Titans"
+        }
+      ],
+      "explication": "Naruto veut devenir Hokage, chef de son village de Konoha, pour être enfin reconnu. Devenir roi des pirates est le rêve de Luffy."
     },
     {
       "id": "an74",
@@ -786,335 +1501,2008 @@
       "image": "/quiz/animes/an74.jpg",
       "seconds": 17,
       "choices": [
-        {"text": "Le mochi"},
-        {"text": "Le dorayaki", "correct": true},
-        {"text": "Le taiyaki"}
-      ]
+        {
+          "text": "Le mochi"
+        },
+        {
+          "text": "Le dorayaki",
+          "correct": true
+        },
+        {
+          "text": "Le taiyaki"
+        }
+      ],
+      "explication": "Le dorayaki associe deux petits pancakes à de la pâte de haricots rouges sucrée (anko). C'est la friandise préférée de Doraemon."
     },
     {
       "id": "an75",
       "text": "« Pokémon » a été créé par Satoshi Tajiri.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Satoshi Tajiri a créé Pokémon (1996) en s'inspirant de sa passion d'enfant pour la collecte d'insectes ; il a fondé le studio Game Freak."
     },
     {
       "id": "an76",
       "text": "« L'Attaque des Titans » est un manga de Hajime Isayama.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Hajime Isayama a lancé L'Attaque des Titans (Shingeki no Kyojin) en 2009 ; le manga compte 34 volumes."
     },
     {
       "id": "an77",
       "text": "« Sailor Moon » a été créé par Naoko Takeuchi.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Naoko Takeuchi a lancé Sailor Moon en 1991 dans le magazine Nakayoshi."
     },
     {
       "id": "an78",
       "text": "Le Studio Ghibli a été fondé dans les années 1980.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai", "correct": true},
-        {"text": "Faux"}
-      ]
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le Studio Ghibli est fondé en 1985, après le succès de Nausicaä de la vallée du vent (1984), de Hayao Miyazaki."
     },
     {
       "id": "an79",
       "text": "Le héros de « Dragon Ball » s'appelle Vegeta.",
       "seconds": 10,
       "choices": [
-        {"text": "Vrai"},
-        {"text": "Faux", "correct": true}
-      ]
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Le héros de Dragon Ball est Son Goku. Vegeta est le prince des Saiyans, d'abord ennemi puis allié et rival de Goku."
     },
     {
       "id": "an80",
       "text": "Quel manga suit Tanjiro Kamado, chasseur de démons ?",
       "seconds": 15,
       "choices": [
-        {"text": "Demon Slayer", "correct": true},
-        {"text": "Bleach"},
-        {"text": "Black Clover"},
-        {"text": "Fairy Tail"}
-      ]
+        {
+          "text": "Demon Slayer",
+          "correct": true
+        },
+        {
+          "text": "Bleach"
+        },
+        {
+          "text": "Black Clover"
+        },
+        {
+          "text": "Fairy Tail"
+        }
+      ],
+      "explication": "Dans Demon Slayer (Koyoharu Gotōge), Tanjiro devient chasseur de démons après le massacre de sa famille, pour sauver sa sœur transformée en démon."
     },
     {
       "id": "an81",
       "text": "Quel est le nom du lycéen qui trouve le cahier dans « Death Note » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Ryuk"},
-        {"text": "Near"},
-        {"text": "Mello"},
-        {"text": "Light Yagami", "correct": true}
-      ]
+        {
+          "text": "Ryuk"
+        },
+        {
+          "text": "Near"
+        },
+        {
+          "text": "Mello"
+        },
+        {
+          "text": "Light Yagami",
+          "correct": true
+        }
+      ],
+      "explication": "Light Yagami ramasse le Death Note et devient Kira. Ryuk est le shinigami propriétaire du cahier ; Near et Mello sont les successeurs de L."
     },
     {
       "id": "an82",
       "text": "Comment s'appelle le héros de « My Hero Academia » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Katsuki Bakugo"},
-        {"text": "Shoto Todoroki"},
-        {"text": "Izuku Midoriya", "correct": true},
-        {"text": "Tenya Iida"}
-      ]
+        {
+          "text": "Katsuki Bakugo"
+        },
+        {
+          "text": "Shoto Todoroki"
+        },
+        {
+          "text": "Izuku Midoriya",
+          "correct": true
+        },
+        {
+          "text": "Tenya Iida"
+        }
+      ],
+      "explication": "Izuku Midoriya, surnommé Deku, rêve de devenir un héros malgré sa naissance sans pouvoir, dans My Hero Academia de Kōhei Horikoshi."
     },
     {
       "id": "an83",
       "text": "Quel est le nom du renard à neuf queues scellé en Naruto ?",
       "seconds": 15,
       "choices": [
-        {"text": "Shukaku"},
-        {"text": "Kyūbi", "correct": true},
-        {"text": "Gyūki"},
-        {"text": "Matatabi"}
-      ]
+        {
+          "text": "Shukaku"
+        },
+        {
+          "text": "Kyūbi",
+          "correct": true
+        },
+        {
+          "text": "Gyūki"
+        },
+        {
+          "text": "Matatabi"
+        }
+      ],
+      "explication": "Le Kyūbi, renard à neuf queues, est scellé en Naruto à sa naissance. Shukaku, Gyūki et Matatabi sont d'autres bêtes à queues."
     },
     {
       "id": "an84",
       "text": "Comment appelle-t-on la transformation dorée de Goku ?",
       "seconds": 15,
       "choices": [
-        {"text": "Super Saiyan", "correct": true},
-        {"text": "Ultra Instinct"},
-        {"text": "Kaioken"},
-        {"text": "Mode Sage"}
-      ]
+        {
+          "text": "Super Saiyan",
+          "correct": true
+        },
+        {
+          "text": "Ultra Instinct"
+        },
+        {
+          "text": "Kaioken"
+        },
+        {
+          "text": "Mode Sage"
+        }
+      ],
+      "explication": "Goku devient Super Saiyan sous l'effet d'une colère extrême : ses cheveux deviennent dorés et sa puissance explose. Kaioken et Ultra Instinct sont d'autres techniques."
     },
     {
       "id": "an85",
       "text": "Comment s'appelle le chat noir qui accompagne Sailor Moon ?",
       "seconds": 15,
       "choices": [
-        {"text": "Artemis"},
-        {"text": "Salem"},
-        {"text": "Jiji"},
-        {"text": "Luna", "correct": true}
-      ]
+        {
+          "text": "Artemis"
+        },
+        {
+          "text": "Salem"
+        },
+        {
+          "text": "Jiji"
+        },
+        {
+          "text": "Luna",
+          "correct": true
+        }
+      ],
+      "explication": "Luna, chat noir au croissant de lune sur le front, guide Usagi. Artemis est le chat blanc de Minako, Jiji celui de Kiki la petite sorcière."
     },
     {
       "id": "an86",
       "text": "Quel est le héros de « Hunter x Hunter » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Killua Zoldyck"},
-        {"text": "Kurapika"},
-        {"text": "Gon Freecss", "correct": true},
-        {"text": "Leorio"}
-      ]
+        {
+          "text": "Killua Zoldyck"
+        },
+        {
+          "text": "Kurapika"
+        },
+        {
+          "text": "Gon Freecss",
+          "correct": true
+        },
+        {
+          "text": "Leorio"
+        }
+      ],
+      "explication": "Gon Freecss, 12 ans, devient Hunter pour retrouver son père Ging dans Hunter x Hunter, de Yoshihiro Togashi."
     },
     {
       "id": "an87",
       "text": "Quel film de Ghibli (1988) raconte l'histoire de deux orphelins pendant la guerre ?",
       "seconds": 15,
       "choices": [
-        {"text": "Porco Rosso"},
-        {"text": "Le Tombeau des lucioles", "correct": true},
-        {"text": "Ponyo"},
-        {"text": "Le Château dans le ciel"}
-      ]
+        {
+          "text": "Porco Rosso"
+        },
+        {
+          "text": "Le Tombeau des lucioles",
+          "correct": true
+        },
+        {
+          "text": "Ponyo"
+        },
+        {
+          "text": "Le Château dans le ciel"
+        }
+      ],
+      "explication": "Le Tombeau des lucioles (1988), d'Isao Takahata, suit le jeune Seita et sa petite sœur Setsuko dans le Japon de la fin de la Seconde Guerre mondiale."
     },
     {
       "id": "an88",
       "text": "Quel réalisateur a signé le thriller d'animation « Perfect Blue » ?",
       "seconds": 15,
       "choices": [
-        {"text": "Satoshi Kon", "correct": true},
-        {"text": "Mamoru Hosoda"},
-        {"text": "Isao Takahata"},
-        {"text": "Hideaki Anno"}
-      ]
+        {
+          "text": "Satoshi Kon",
+          "correct": true
+        },
+        {
+          "text": "Mamoru Hosoda"
+        },
+        {
+          "text": "Isao Takahata"
+        },
+        {
+          "text": "Hideaki Anno"
+        }
+      ],
+      "explication": "Satoshi Kon a réalisé Perfect Blue (1997), thriller psychologique sur une idole pop, avant Millennium Actress, Tokyo Godfathers et Paprika."
     },
     {
       "id": "an89",
       "text": "Quelle ancienne capitale impériale du Japon est célèbre pour ses temples ?",
       "seconds": 15,
       "choices": [
-        {"text": "Osaka"},
-        {"text": "Nagoya"},
-        {"text": "Sapporo"},
-        {"text": "Kyoto", "correct": true}
-      ]
+        {
+          "text": "Osaka"
+        },
+        {
+          "text": "Nagoya"
+        },
+        {
+          "text": "Sapporo"
+        },
+        {
+          "text": "Kyoto",
+          "correct": true
+        }
+      ],
+      "explication": "Kyoto fut la capitale impériale du Japon de 794 à 1868 et abrite des centaines de temples et sanctuaires, dont le Kiyomizu-dera."
     },
     {
       "id": "an90",
       "text": "Quelle boisson est au cœur de la cérémonie du thé japonaise ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le saké"},
-        {"text": "Le thé noir"},
-        {"text": "Le matcha", "correct": true},
-        {"text": "Le café"}
-      ]
+        {
+          "text": "Le saké"
+        },
+        {
+          "text": "Le thé noir"
+        },
+        {
+          "text": "Le matcha",
+          "correct": true
+        },
+        {
+          "text": "Le café"
+        }
+      ],
+      "explication": "La cérémonie du thé (chanoyu) repose sur le matcha, thé vert en poudre fouetté dans un bol avec un fouet en bambou."
     },
     {
       "id": "an91",
       "text": "Comment s'appelle le vêtement japonais d'été en coton léger ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le hakama"},
-        {"text": "Le yukata", "correct": true},
-        {"text": "L'obi"},
-        {"text": "Le geta"}
-      ]
+        {
+          "text": "Le hakama"
+        },
+        {
+          "text": "Le yukata",
+          "correct": true
+        },
+        {
+          "text": "L'obi"
+        },
+        {
+          "text": "Le geta"
+        }
+      ],
+      "explication": "Le yukata est un kimono d'été en coton léger, porté aux festivals et aux feux d'artifice. Le hakama est un pantalon plissé, le geta une sandale."
     },
     {
       "id": "an92",
       "text": "Quel jeu de plateau japonais ressemble aux échecs ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le shogi", "correct": true},
-        {"text": "Le go"},
-        {"text": "Le mahjong"},
-        {"text": "Le hanafuda"}
-      ]
+        {
+          "text": "Le shogi",
+          "correct": true
+        },
+        {
+          "text": "Le go"
+        },
+        {
+          "text": "Le mahjong"
+        },
+        {
+          "text": "Le hanafuda"
+        }
+      ],
+      "explication": "Le shogi est le jeu d'échecs japonais : les pièces capturées peuvent être reparachutées sur l'échiquier par celui qui les prend. Le go est un jeu de territoire."
     },
     {
       "id": "an93",
       "text": "Quelle est la monnaie du Japon ?",
       "seconds": 15,
       "choices": [
-        {"text": "Le won"},
-        {"text": "Le yuan"},
-        {"text": "Le baht"},
-        {"text": "Le yen", "correct": true}
-      ]
+        {
+          "text": "Le won"
+        },
+        {
+          "text": "Le yuan"
+        },
+        {
+          "text": "Le baht"
+        },
+        {
+          "text": "Le yen",
+          "correct": true
+        }
+      ],
+      "explication": "Le yen est la monnaie du Japon depuis 1871. Le won est coréen, le yuan chinois et le baht thaïlandais."
     },
     {
       "id": "an94",
       "text": "Quel anime met en scène des adolescents pilotes d'Eva ?",
       "seconds": 15,
       "choices": [
-        {"text": "Cowboy Bebop"},
-        {"text": "Bleach"},
-        {"text": "Neon Genesis Evangelion", "correct": true},
-        {"text": "Gundam Seed"}
-      ]
+        {
+          "text": "Cowboy Bebop"
+        },
+        {
+          "text": "Bleach"
+        },
+        {
+          "text": "Neon Genesis Evangelion",
+          "correct": true
+        },
+        {
+          "text": "Gundam Seed"
+        }
+      ],
+      "explication": "Dans Neon Genesis Evangelion (1995), de Hideaki Anno, des adolescents comme Shinji pilotent des Eva pour combattre les Anges."
     },
     {
       "id": "an95",
       "text": "En quoi évolue Salamèche ?",
       "seconds": 15,
       "choices": [
-        {"text": "Dracaufeu"},
-        {"text": "Reptincel", "correct": true},
-        {"text": "Carabaffe"},
-        {"text": "Herbizarre"}
-      ]
+        {
+          "text": "Dracaufeu"
+        },
+        {
+          "text": "Reptincel",
+          "correct": true
+        },
+        {
+          "text": "Carabaffe"
+        },
+        {
+          "text": "Herbizarre"
+        }
+      ],
+      "explication": "Salamèche évolue en Reptincel au niveau 16, puis en Dracaufeu au niveau 36."
     },
     {
       "id": "an96",
       "text": "Lesquels sont des personnages de « Dragon Ball » ?",
       "seconds": 25,
       "choices": [
-        {"text": "Krilin", "correct": true},
-        {"text": "Sasuke"},
-        {"text": "Zoro"},
-        {"text": "Light"},
-        {"text": "Vegeta", "correct": true},
-        {"text": "Piccolo", "correct": true}
-      ]
+        {
+          "text": "Krilin",
+          "correct": true
+        },
+        {
+          "text": "Sasuke"
+        },
+        {
+          "text": "Zoro"
+        },
+        {
+          "text": "Light"
+        },
+        {
+          "text": "Vegeta",
+          "correct": true
+        },
+        {
+          "text": "Piccolo",
+          "correct": true
+        }
+      ],
+      "explication": "Krilin, Vegeta et Piccolo sont des personnages de Dragon Ball. Sasuke vient de Naruto, Zoro de One Piece, Light de Death Note."
     },
     {
       "id": "an97",
       "text": "Lesquels sont des personnages de « Naruto » ?",
       "seconds": 25,
       "choices": [
-        {"text": "Sakura", "correct": true},
-        {"text": "Sasuke", "correct": true},
-        {"text": "Kakashi", "correct": true},
-        {"text": "Ryuk"},
-        {"text": "Vegeta"},
-        {"text": "Zoro"}
-      ]
+        {
+          "text": "Sakura",
+          "correct": true
+        },
+        {
+          "text": "Sasuke",
+          "correct": true
+        },
+        {
+          "text": "Kakashi",
+          "correct": true
+        },
+        {
+          "text": "Ryuk"
+        },
+        {
+          "text": "Vegeta"
+        },
+        {
+          "text": "Zoro"
+        }
+      ],
+      "explication": "Sakura, Sasuke et Kakashi forment l'équipe 7 de Naruto. Ryuk vient de Death Note, Vegeta de Dragon Ball, Zoro de One Piece."
     },
     {
       "id": "an98",
       "text": "Lesquels sont des personnages de « One Piece » ?",
       "seconds": 25,
       "choices": [
-        {"text": "Sanji", "correct": true},
-        {"text": "Zoro", "correct": true},
-        {"text": "Kakashi"},
-        {"text": "Krilin"},
-        {"text": "Nami", "correct": true},
-        {"text": "Ryuk"}
-      ]
+        {
+          "text": "Sanji",
+          "correct": true
+        },
+        {
+          "text": "Zoro",
+          "correct": true
+        },
+        {
+          "text": "Kakashi"
+        },
+        {
+          "text": "Krilin"
+        },
+        {
+          "text": "Nami",
+          "correct": true
+        },
+        {
+          "text": "Ryuk"
+        }
+      ],
+      "explication": "Sanji, Zoro et Nami sont de l'équipage de Luffy. Kakashi vient de Naruto, Krilin de Dragon Ball, Ryuk de Death Note."
     },
     {
       "id": "an99",
       "text": "Lesquels sont les Pokémon de départ de « Rouge » et « Bleu » ?",
       "seconds": 25,
       "choices": [
-        {"text": "Carapuce", "correct": true},
-        {"text": "Salamèche", "correct": true},
-        {"text": "Mew"},
-        {"text": "Évoli"},
-        {"text": "Bulbizarre", "correct": true},
-        {"text": "Pikachu"}
-      ]
+        {
+          "text": "Carapuce",
+          "correct": true
+        },
+        {
+          "text": "Salamèche",
+          "correct": true
+        },
+        {
+          "text": "Mew"
+        },
+        {
+          "text": "Évoli"
+        },
+        {
+          "text": "Bulbizarre",
+          "correct": true
+        },
+        {
+          "text": "Pikachu"
+        }
+      ],
+      "explication": "Dans Pokémon Rouge et Bleu (1996), on choisit entre Bulbizarre, Salamèche et Carapuce. Pikachu est le partenaire de la version Jaune, Mew et Évoli s'obtiennent autrement."
     },
     {
       "id": "an100",
       "text": "Lesquels sont des animes de robots géants ?",
       "seconds": 25,
       "choices": [
-        {"text": "Gurren Lagann", "correct": true},
-        {"text": "Death Note"},
-        {"text": "One Piece"},
-        {"text": "Naruto"},
-        {"text": "Mobile Suit Gundam", "correct": true},
-        {"text": "Evangelion", "correct": true}
-      ]
+        {
+          "text": "Gurren Lagann",
+          "correct": true
+        },
+        {
+          "text": "Death Note"
+        },
+        {
+          "text": "One Piece"
+        },
+        {
+          "text": "Naruto"
+        },
+        {
+          "text": "Mobile Suit Gundam",
+          "correct": true
+        },
+        {
+          "text": "Evangelion",
+          "correct": true
+        }
+      ],
+      "explication": "Gurren Lagann, Mobile Suit Gundam et Evangelion sont des animes de robots géants. Death Note, One Piece et Naruto n'en sont pas."
     },
     {
       "id": "an101",
       "text": "Lesquels sont des vêtements traditionnels japonais ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le kimono", "correct": true},
-        {"text": "Le sari"},
-        {"text": "Le qipao"},
-        {"text": "Le hanbok"},
-        {"text": "Le yukata", "correct": true},
-        {"text": "Le hakama", "correct": true}
-      ]
+        {
+          "text": "Le kimono",
+          "correct": true
+        },
+        {
+          "text": "Le sari"
+        },
+        {
+          "text": "Le qipao"
+        },
+        {
+          "text": "Le hanbok"
+        },
+        {
+          "text": "Le yukata",
+          "correct": true
+        },
+        {
+          "text": "Le hakama",
+          "correct": true
+        }
+      ],
+      "explication": "Kimono, yukata et hakama sont japonais. Le sari est indien, le qipao chinois, le hanbok coréen."
     },
     {
       "id": "an102",
       "text": "Lesquelles de ces villes sont japonaises ?",
       "seconds": 25,
       "choices": [
-        {"text": "Pékin"},
-        {"text": "Hiroshima", "correct": true},
-        {"text": "Kyoto", "correct": true},
-        {"text": "Bangkok"},
-        {"text": "Séoul"},
-        {"text": "Osaka", "correct": true}
-      ]
+        {
+          "text": "Pékin"
+        },
+        {
+          "text": "Hiroshima",
+          "correct": true
+        },
+        {
+          "text": "Kyoto",
+          "correct": true
+        },
+        {
+          "text": "Bangkok"
+        },
+        {
+          "text": "Séoul"
+        },
+        {
+          "text": "Osaka",
+          "correct": true
+        }
+      ],
+      "explication": "Hiroshima, Kyoto et Osaka sont des villes japonaises. Pékin est en Chine, Bangkok en Thaïlande, Séoul en Corée du Sud."
     },
     {
       "id": "an103",
       "text": "Lesquelles sont des boissons japonaises ?",
       "seconds": 25,
       "choices": [
-        {"text": "Le lassi"},
-        {"text": "L'ouzo"},
-        {"text": "Le saké", "correct": true},
-        {"text": "Le matcha", "correct": true},
-        {"text": "La ramune", "correct": true},
-        {"text": "Le maté"}
-      ]
+        {
+          "text": "Le lassi"
+        },
+        {
+          "text": "L'ouzo"
+        },
+        {
+          "text": "Le saké",
+          "correct": true
+        },
+        {
+          "text": "Le matcha",
+          "correct": true
+        },
+        {
+          "text": "La ramune",
+          "correct": true
+        },
+        {
+          "text": "Le maté"
+        }
+      ],
+      "explication": "Le saké (alcool de riz), le matcha (thé vert en poudre) et la ramune (limonade à bille) sont japonais. Lassi : Inde ; ouzo : Grèce ; maté : Amérique du Sud."
+    },
+    {
+      "id": "an104",
+      "text": "Qui a réalisé « Mon voisin Totoro » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Mamoru Hosoda"
+        },
+        {
+          "text": "Isao Takahata"
+        },
+        {
+          "text": "Makoto Shinkai"
+        },
+        {
+          "text": "Hayao Miyazaki",
+          "correct": true
+        }
+      ],
+      "explication": "Sorti en 1988, Mon voisin Totoro est signé Hayao Miyazaki. Il fut projeté en double programme avec Le Tombeau des lucioles."
+    },
+    {
+      "id": "an105",
+      "text": "Dans « Le Voyage de Chihiro », comment s'appelle la sœur jumelle de Yubaba ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Kamaji"
+        },
+        {
+          "text": "Haku"
+        },
+        {
+          "text": "Zeniba",
+          "correct": true
+        },
+        {
+          "text": "Lin"
+        }
+      ],
+      "explication": "Zeniba est la sorcière jumelle de Yubaba, qui vit au Fond-du-Marais. Contrairement à sa sœur, elle se montre bienveillante envers Chihiro."
+    },
+    {
+      "id": "an106",
+      "text": "Quel animal accompagne Kiki, la petite sorcière ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Un corbeau"
+        },
+        {
+          "text": "Une chouette blanche"
+        },
+        {
+          "text": "Un hibou"
+        },
+        {
+          "text": "Un chat noir",
+          "correct": true
+        }
+      ],
+      "explication": "Jiji, chat noir qui parle, suit Kiki dans sa ville d'adoption. Elle perd ensuite temporairement la capacité de le comprendre."
+    },
+    {
+      "id": "an107",
+      "text": "Quel est le vrai nom de Goku à sa naissance, dans « Dragon Ball » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Raditz"
+        },
+        {
+          "text": "Bardock"
+        },
+        {
+          "text": "Kakarot",
+          "correct": true
+        },
+        {
+          "text": "Nappa"
+        }
+      ],
+      "explication": "Goku est un Saiyan né sous le nom de Kakarot, fils de Bardock. Il est envoyé sur Terre bébé, où Grand-père Gohan le recueille."
+    },
+    {
+      "id": "an108",
+      "text": "Quel maître enseigne le Kamehameha à Goku et Krilin ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Maître Karin"
+        },
+        {
+          "text": "Baba la voyante"
+        },
+        {
+          "text": "Chaozu"
+        },
+        {
+          "text": "Tortue Géniale",
+          "correct": true
+        }
+      ],
+      "explication": "Tortue Géniale (Kame Sennin) est le maître qui entraîne Goku et Krilin ; le Kamehameha est sa technique signature."
+    },
+    {
+      "id": "an109",
+      "text": "Quel Fruit du Démon Luffy a-t-il mangé dans « One Piece » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Mera Mera no Mi"
+        },
+        {
+          "text": "Yami Yami no Mi"
+        },
+        {
+          "text": "Hana Hana no Mi"
+        },
+        {
+          "text": "Gomu Gomu no Mi",
+          "correct": true
+        }
+      ],
+      "explication": "Le Gomu Gomu no Mi rend le corps de Luffy élastique. Mera Mera est le fruit d'Ace, Hana Hana celui de Robin, Yami Yami celui de Barbe Noire."
+    },
+    {
+      "id": "an110",
+      "text": "Quel objet Shanks confie-t-il à Luffy enfant, dans « One Piece » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Son sabre"
+        },
+        {
+          "text": "Sa boussole"
+        },
+        {
+          "text": "Son chapeau de paille",
+          "correct": true
+        },
+        {
+          "text": "Un journal de bord"
+        }
+      ],
+      "explication": "Shanks le Roux lui confie son chapeau de paille en lui demandant de le lui rendre un jour, quand il sera devenu un grand pirate."
+    },
+    {
+      "id": "an111",
+      "text": "Quel membre de l'équipage de Luffy est un renne médecin ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Brook"
+        },
+        {
+          "text": "Usopp"
+        },
+        {
+          "text": "Chopper",
+          "correct": true
+        },
+        {
+          "text": "Franky"
+        }
+      ],
+      "explication": "Tony Tony Chopper a mangé le Fruit Hito Hito qui a fait de lui un renne doué de raison. Il devient le médecin de l'équipage."
+    },
+    {
+      "id": "an112",
+      "text": "Qui est le maître de Naruto, auteur de romans et l'un des trois Sannin ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Jiraiya",
+          "correct": true
+        },
+        {
+          "text": "Tsunade"
+        },
+        {
+          "text": "Orochimaru"
+        },
+        {
+          "text": "Kakashi"
+        }
+      ],
+      "explication": "Jiraiya, l'un des trois Sannin avec Orochimaru et Tsunade, forme Naruto et écrit des romans à succès, dont Icha Icha."
+    },
+    {
+      "id": "an113",
+      "text": "Quel clan de Naruto possède le Sharingan ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le clan Uzumaki"
+        },
+        {
+          "text": "Le clan Nara"
+        },
+        {
+          "text": "Le clan Uchiha",
+          "correct": true
+        },
+        {
+          "text": "Le clan Hyūga"
+        }
+      ],
+      "explication": "Le Sharingan est la technique oculaire des Uchiha, comme Sasuke et Itachi. Les Hyūga ont le Byakugan, les Nara manipulent les ombres."
+    },
+    {
+      "id": "an114",
+      "text": "Comment s'appelle le village de Naruto ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Suna"
+        },
+        {
+          "text": "Kiri"
+        },
+        {
+          "text": "Konoha",
+          "correct": true
+        }
+      ],
+      "explication": "Konoha, village caché de la Feuille, est celui de Naruto. Suna est le village du Sable, Kiri celui de la Brume, Iwa celui de la Roche."
+    },
+    {
+      "id": "an115",
+      "text": "De quel type est Pikachu ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Normal"
+        },
+        {
+          "text": "Vol"
+        },
+        {
+          "text": "Feu"
+        },
+        {
+          "text": "Eau"
+        },
+        {
+          "text": "Électrik",
+          "correct": true
+        },
+        {
+          "text": "Plante"
+        }
+      ],
+      "explication": "Pikachu est un Pokémon de type Électrik : il stocke l'électricité dans les poches de ses joues et la libère en attaque."
+    },
+    {
+      "id": "an116",
+      "text": "En quoi Pikachu évolue-t-il avec une Pierre Foudre ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Voltali"
+        },
+        {
+          "text": "Pichu"
+        },
+        {
+          "text": "Raikou"
+        },
+        {
+          "text": "Raichu",
+          "correct": true
+        }
+      ],
+      "explication": "Au contact d'une Pierre Foudre, Pikachu évolue en Raichu. Pichu est sa forme précédente, Raikou un Pokémon légendaire, Voltali une évolution d'Évoli."
+    },
+    {
+      "id": "an117",
+      "text": "Comment s'appelle l'équipe de méchants de Jessie et James ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Team Aqua"
+        },
+        {
+          "text": "Team Galaxie"
+        },
+        {
+          "text": "Team Magma"
+        },
+        {
+          "text": "Team Rocket",
+          "correct": true
+        }
+      ],
+      "explication": "Jessie, James et Miaouss sont des membres de la Team Rocket, dirigée par Giovanni : ils tentent toujours de voler Pikachu."
+    },
+    {
+      "id": "an118",
+      "text": "Comment appelle-t-on les ennemis géants d'Evangelion ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Les Anges",
+          "correct": true
+        },
+        {
+          "text": "Les Titans"
+        },
+        {
+          "text": "Les Hollows"
+        },
+        {
+          "text": "Les Kaijus"
+        }
+      ],
+      "explication": "Les Anges (Shito) sont les créatures géantes qui attaquent Tokyo-3 dans Neon Genesis Evangelion. Les Titans viennent d'une autre série."
+    },
+    {
+      "id": "an119",
+      "text": "Quel personnage de « L'Attaque des Titans » est surnommé le soldat le plus fort de l'humanité ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Jean Kirstein"
+        },
+        {
+          "text": "Livaï",
+          "correct": true
+        },
+        {
+          "text": "Erwin Smith"
+        },
+        {
+          "text": "Eren Jäger"
+        }
+      ],
+      "explication": "Livaï (Levi) Ackerman, capitaine du Bataillon d'exploration, est présenté comme le soldat le plus fort de l'humanité."
+    },
+    {
+      "id": "an120",
+      "text": "Comment s'appelle le détective qui traque Kira dans « Death Note » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Near"
+        },
+        {
+          "text": "Watari"
+        },
+        {
+          "text": "Mello"
+        },
+        {
+          "text": "L",
+          "correct": true
+        }
+      ],
+      "explication": "L, le détective de génie, mène l'enquête contre Kira. Near et Mello sont ses successeurs, Watari est son assistant."
+    },
+    {
+      "id": "an121",
+      "text": "Quel principe gouverne l'alchimie dans « Fullmetal Alchemist » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La loi du plus fort"
+        },
+        {
+          "text": "Le yin et le yang"
+        },
+        {
+          "text": "L'échange équivalent",
+          "correct": true
+        },
+        {
+          "text": "Le karma"
+        }
+      ],
+      "explication": "Pour obtenir quelque chose, il faut sacrifier l'équivalent : c'est la règle de l'échange équivalent, au cœur de l'histoire d'Edward et Alphonse."
+    },
+    {
+      "id": "an122",
+      "text": "De quelle race est Ein, le chien de « Cowboy Bebop » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Beagle"
+        },
+        {
+          "text": "Akita"
+        },
+        {
+          "text": "Shiba"
+        },
+        {
+          "text": "Corgi",
+          "correct": true
+        }
+      ],
+      "explication": "Ein est un corgi gallois de Pembroke, pourvu d'une intelligence de données (« Data Dog ») expérimentale."
+    },
+    {
+      "id": "an123",
+      "text": "Comment s'appelle la petite sœur de Tanjiro, transformée en démon ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Nezuko",
+          "correct": true
+        },
+        {
+          "text": "Kanao"
+        },
+        {
+          "text": "Shinobu"
+        },
+        {
+          "text": "Mitsuri"
+        }
+      ],
+      "explication": "Nezuko Kamado est la sœur de Tanjiro. Transformée en démon, elle garde sa conscience et voyage dans une boîte en bois."
+    },
+    {
+      "id": "an124",
+      "text": "Quel pouvoir All Might transmet-il à Izuku dans « My Hero Academia » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "One For All",
+          "correct": true
+        },
+        {
+          "text": "Explosion"
+        },
+        {
+          "text": "Mi-chaud mi-froid"
+        },
+        {
+          "text": "All For One"
+        }
+      ],
+      "explication": "One For All est un pouvoir qui se transmet de porteur en porteur. All For One est celui du grand méchant, Explosion celui de Bakugo."
+    },
+    {
+      "id": "an125",
+      "text": "Quel démon dont Yuji avale le doigt hante son corps dans « Jujutsu Kaisen » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Kento Nanami"
+        },
+        {
+          "text": "Satoru Gojo"
+        },
+        {
+          "text": "Toji Fushiguro"
+        },
+        {
+          "text": "Ryōmen Sukuna",
+          "correct": true
+        },
+        {
+          "text": "Suguru Geto"
+        },
+        {
+          "text": "Mahito"
+        }
+      ],
+      "explication": "Yuji Itadori avale un doigt de Ryōmen Sukuna, le « Roi des Malédictions », qui partage dès lors son corps. Gojo est son professeur."
+    },
+    {
+      "id": "an126",
+      "text": "Comment s'appelle l'île volante du « Château dans le ciel » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Utopia"
+        },
+        {
+          "text": "Atlantis"
+        },
+        {
+          "text": "Laputa",
+          "correct": true
+        },
+        {
+          "text": "Lilliput"
+        }
+      ],
+      "explication": "Laputa, île volante du film de Miyazaki (1986), emprunte son nom à une île des Voyages de Gulliver, de Jonathan Swift."
+    },
+    {
+      "id": "an127",
+      "text": "Dans quelle ville se trouve le musée Ghibli ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Osaka"
+        },
+        {
+          "text": "Mitaka",
+          "correct": true
+        },
+        {
+          "text": "Kyoto"
+        },
+        {
+          "text": "Nagoya"
+        }
+      ],
+      "explication": "Le musée Ghibli ouvre en 2001 à Mitaka, dans l'agglomération de Tokyo. Il propose des expositions, des courts-métrages exclusifs et une galerie."
+    },
+    {
+      "id": "an128",
+      "text": "Quel film Ghibli suit un pilote d'hydravion à tête de cochon ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Pompoko"
+        },
+        {
+          "text": "Kiki la petite sorcière"
+        },
+        {
+          "text": "Porco Rosso",
+          "correct": true
+        },
+        {
+          "text": "Ponyo"
+        }
+      ],
+      "explication": "Porco Rosso (1992), de Miyazaki, suit un ancien as de l'aviation transformé en cochon, dans l'Italie des années 1930."
+    },
+    {
+      "id": "an129",
+      "text": "Comment s'appelle le jeune prince de « Princesse Mononoké » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Sōsuke"
+        },
+        {
+          "text": "Kaito"
+        },
+        {
+          "text": "Haku"
+        },
+        {
+          "text": "Ashitaka",
+          "correct": true
+        }
+      ],
+      "explication": "Ashitaka, prince du peuple Emishi, quitte son village après avoir été maudit par un dieu sanglier et croise San, la princesse Mononoké."
+    },
+    {
+      "id": "an130",
+      "text": "Quel phénomène céleste est au cœur de « Your Name » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Une éclipse totale"
+        },
+        {
+          "text": "Une supernova"
+        },
+        {
+          "text": "Une comète",
+          "correct": true
+        },
+        {
+          "text": "Un trou noir"
+        }
+      ],
+      "explication": "Dans Your Name, une comète se fragmente et menace le village d'Itomori : Mitsuha et Taki tentent de prévenir la catastrophe."
+    },
+    {
+      "id": "an131",
+      "text": "Qui a réalisé « La Traversée du temps » et « Summer Wars » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Isao Takahata"
+        },
+        {
+          "text": "Makoto Shinkai"
+        },
+        {
+          "text": "Mamoru Hosoda",
+          "correct": true
+        },
+        {
+          "text": "Satoshi Kon"
+        }
+      ],
+      "explication": "Mamoru Hosoda a signé La Traversée du temps (2006) et Summer Wars (2009), puis Les Enfants loups (2012) et Belle (2021)."
+    },
+    {
+      "id": "an132",
+      "text": "Quel autre manga célèbre est l'œuvre d'Akira Toriyama ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Dr Slump",
+          "correct": true
+        },
+        {
+          "text": "Gintama"
+        },
+        {
+          "text": "Berserk"
+        },
+        {
+          "text": "Bleach"
+        }
+      ],
+      "explication": "Avant Dragon Ball, Akira Toriyama a connu le succès avec Dr Slump (1980), comédie d'Arale, petite robote espiègle."
+    },
+    {
+      "id": "an133",
+      "text": "Comment appelle-t-on le tapis de paille de riz tressée couvrant le sol japonais ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Un zabuton"
+        },
+        {
+          "text": "Un tatami",
+          "correct": true
+        },
+        {
+          "text": "Un shoji"
+        },
+        {
+          "text": "Un futon"
+        }
+      ],
+      "explication": "Le tatami est une natte de paille de riz tressée qui recouvre le sol des pièces traditionnelles. Le futon est un matelas, le shoji une cloison."
+    },
+    {
+      "id": "an134",
+      "text": "Comment s'appelle ce plat de poisson cru posé sur du riz vinaigré ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Un sushi",
+          "correct": true
+        },
+        {
+          "text": "Un udon"
+        },
+        {
+          "text": "Un yakitori"
+        },
+        {
+          "text": "Un sashimi"
+        }
+      ],
+      "explication": "Le sushi associe du riz vinaigré à du poisson cru ou d'autres garnitures. Le sashimi, lui, est du poisson cru servi sans riz."
+    },
+    {
+      "id": "an135",
+      "text": "Comment s'appelle le train à grande vitesse japonais ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Shinkansen",
+          "correct": true
+        },
+        {
+          "text": "Hyperloop"
+        },
+        {
+          "text": "Transrapid"
+        },
+        {
+          "text": "Yamanote"
+        }
+      ],
+      "explication": "Le Shinkansen, mis en service en 1964 entre Tokyo et Osaka, est le premier train à grande vitesse au monde. La ligne Yamanote est circulaire."
+    },
+    {
+      "id": "an136",
+      "text": "Comment dit-on « feu d'artifice » en japonais ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Hanami"
+        },
+        {
+          "text": "Sakura"
+        },
+        {
+          "text": "Hanabi",
+          "correct": true
+        },
+        {
+          "text": "Matsuri"
+        }
+      ],
+      "explication": "Hanabi vient de hana (fleur) et bi (feu) : les feux d'artifice égayent les festivals d'été. Hanami désigne l'observation des cerisiers."
+    },
+    {
+      "id": "an137",
+      "text": "Que signifie « baka » en japonais ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Maître"
+        },
+        {
+          "text": "Merci"
+        },
+        {
+          "text": "Idiot",
+          "correct": true
+        },
+        {
+          "text": "Fantôme"
+        }
+      ],
+      "explication": "Baka signifie « idiot » ; très courant dans les animes, il va de l'insulte légère à la taquinerie, selon le ton."
+    },
+    {
+      "id": "an138",
+      "text": "Quel mot japonais signifie « merci » ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Konnichiwa"
+        },
+        {
+          "text": "Sayōnara"
+        },
+        {
+          "text": "Itadakimasu"
+        },
+        {
+          "text": "Arigatō",
+          "correct": true
+        }
+      ],
+      "explication": "Arigatō veut dire « merci ». Konnichiwa signifie « bonjour », sayōnara « au revoir » et itadakimasu se dit avant de manger."
+    },
+    {
+      "id": "an139",
+      "text": "Quelle déesse protègent les « Chevaliers du Zodiaque » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Aphrodite"
+        },
+        {
+          "text": "Athéna",
+          "correct": true
+        },
+        {
+          "text": "Artémis"
+        },
+        {
+          "text": "Héra"
+        }
+      ],
+      "explication": "Les chevaliers de bronze protègent Athéna, réincarnée en Saori Kido. Le manga de Masami Kurumada puise dans la mythologie grecque."
+    },
+    {
+      "id": "an140",
+      "text": "Comment s'appelle le premier fils de Goku ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Gohan",
+          "correct": true
+        },
+        {
+          "text": "Trunks"
+        },
+        {
+          "text": "Goten"
+        },
+        {
+          "text": "Pan"
+        }
+      ],
+      "explication": "Gohan, fils aîné de Goku et Chichi, est nommé d'après le grand-père adoptif de Goku. Trunks est le fils de Vegeta, Goten le cadet."
+    },
+    {
+      "id": "an141",
+      "text": "Quel tyran de l'espace a détruit la planète Vegeta ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Cell"
+        },
+        {
+          "text": "Freezer",
+          "correct": true
+        },
+        {
+          "text": "Raditz"
+        },
+        {
+          "text": "Boo"
+        }
+      ],
+      "explication": "Freezer, tyran galactique, a anéanti la planète Vegeta et la plupart des Saiyans par crainte de leur puissance."
+    },
+    {
+      "id": "an142",
+      "text": "Le nom « Ghibli » vient d'un mot désignant un vent chaud du désert.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Ghibli vient de l'arabe libyen et désigne un vent chaud du Sahara ; Miyazaki l'a choisi à partir du nom d'un avion italien."
+    },
+    {
+      "id": "an143",
+      "text": "Pikachu porte le numéro 1 dans le Pokédex national.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Le numéro 1 du Pokédex est Bulbizarre ; Pikachu est le numéro 25."
+    },
+    {
+      "id": "an144",
+      "text": "Le Japon compte plus de 6 000 îles.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le Japon est composé de plus de 6 800 îles, dont quatre principales."
+    },
+    {
+      "id": "an145",
+      "text": "« One Piece » est paru pour la première fois en 1997.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "One Piece paraît dans le Weekly Shōnen Jump à partir de juillet 1997. Le manga est l'un des plus vendus au monde."
+    },
+    {
+      "id": "an146",
+      "text": "Les kanji sont des caractères d'origine chinoise.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Les kanji sont des caractères empruntés au chinois, adoptés au Japon dès les premiers siècles de notre ère."
+    },
+    {
+      "id": "an147",
+      "text": "Sasuke est le frère biologique de Naruto.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Sasuke est le frère d'Itachi et appartient au clan Uchiha ; Naruto, lui, est fils de Minato et Kushina."
+    },
+    {
+      "id": "an148",
+      "text": "Dans « Bleach », Ichigo devient shinigami remplaçant.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Dans Bleach, Ichigo Kurosaki reçoit les pouvoirs de la shinigami Rukia et devient shinigami remplaçant."
+    },
+    {
+      "id": "an149",
+      "text": "Lesquels de ces films sont réalisés par Isao Takahata ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Ponyo"
+        },
+        {
+          "text": "Le Tombeau des lucioles",
+          "correct": true
+        },
+        {
+          "text": "Porco Rosso"
+        },
+        {
+          "text": "La Princesse Kaguya",
+          "correct": true
+        },
+        {
+          "text": "Pompoko",
+          "correct": true
+        },
+        {
+          "text": "Kiki la petite sorcière"
+        }
+      ],
+      "explication": "Takahata a réalisé Le Tombeau des lucioles (1988), Pompoko (1994) et Le Conte de la princesse Kaguya (2013). Les autres sont de Miyazaki."
+    },
+    {
+      "id": "an150",
+      "text": "Lesquels de ces Pokémon sont de type Feu ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Racaillou"
+        },
+        {
+          "text": "Caninos",
+          "correct": true
+        },
+        {
+          "text": "Abra"
+        },
+        {
+          "text": "Carapuce"
+        },
+        {
+          "text": "Magmar",
+          "correct": true
+        },
+        {
+          "text": "Goupix",
+          "correct": true
+        }
+      ],
+      "explication": "Goupix, Caninos et Magmar sont de type Feu. Carapuce est de type Eau, Racaillou Roche et Sol, Abra Psy."
+    },
+    {
+      "id": "an151",
+      "text": "Lesquels sont des membres de l'Akatsuki dans « Naruto » ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Kakashi"
+        },
+        {
+          "text": "Rock Lee"
+        },
+        {
+          "text": "Jiraiya"
+        },
+        {
+          "text": "Kisame",
+          "correct": true
+        },
+        {
+          "text": "Deidara",
+          "correct": true
+        },
+        {
+          "text": "Itachi",
+          "correct": true
+        }
+      ],
+      "explication": "Itachi Uchiha, Kisame et Deidara font partie de l'Akatsuki, organisation de ninjas déserteurs. Kakashi, Jiraiya et Lee sont de Konoha."
+    },
+    {
+      "id": "an152",
+      "text": "Lesquels sont des ennemis de Goku dans « Dragon Ball Z » ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Bulma"
+        },
+        {
+          "text": "Krilin"
+        },
+        {
+          "text": "Freezer",
+          "correct": true
+        },
+        {
+          "text": "Cell",
+          "correct": true
+        },
+        {
+          "text": "Majin Boo",
+          "correct": true
+        },
+        {
+          "text": "Yamcha"
+        }
+      ],
+      "explication": "Freezer, Cell et Majin Boo sont les grands méchants de Dragon Ball Z. Krilin, Bulma et Yamcha sont des alliés de Goku."
+    },
+    {
+      "id": "an153",
+      "text": "Lesquels de ces mangas paraissent dans le Weekly Shōnen Jump ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "L'Attaque des Titans"
+        },
+        {
+          "text": "Fullmetal Alchemist"
+        },
+        {
+          "text": "Dragon Ball",
+          "correct": true
+        },
+        {
+          "text": "One Piece",
+          "correct": true
+        },
+        {
+          "text": "Berserk"
+        },
+        {
+          "text": "Naruto",
+          "correct": true
+        }
+      ],
+      "explication": "One Piece, Naruto et Dragon Ball sont des piliers du Weekly Shōnen Jump. L'Attaque des Titans, Berserk et FMA sont publiés par d'autres magazines."
+    },
+    {
+      "id": "an154",
+      "text": "Lesquelles sont des fêtes traditionnelles japonaises ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Ramadan"
+        },
+        {
+          "text": "Tanabata",
+          "correct": true
+        },
+        {
+          "text": "Obon",
+          "correct": true
+        },
+        {
+          "text": "Thanksgiving"
+        },
+        {
+          "text": "Hanami",
+          "correct": true
+        },
+        {
+          "text": "Diwali"
+        }
+      ],
+      "explication": "Hanami (cerisiers en fleurs), Obon (fête des ancêtres) et Tanabata (fête des étoiles) sont des traditions japonaises. Les autres viennent d'ailleurs."
+    },
+    {
+      "id": "an155",
+      "text": "Lesquels de ces films sont réalisés par Mamoru Hosoda ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Your Name"
+        },
+        {
+          "text": "Les Enfants du temps"
+        },
+        {
+          "text": "Belle",
+          "correct": true
+        },
+        {
+          "text": "Perfect Blue"
+        },
+        {
+          "text": "Summer Wars",
+          "correct": true
+        },
+        {
+          "text": "Les Enfants loups",
+          "correct": true
+        }
+      ],
+      "explication": "Hosoda a réalisé Summer Wars (2009), Les Enfants loups (2012) et Belle (2021). Your Name et Les Enfants du temps sont de Shinkai."
+    },
+    {
+      "id": "an156",
+      "text": "Lesquels de ces films sont réalisés par Makoto Shinkai ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Les Enfants du temps",
+          "correct": true
+        },
+        {
+          "text": "Akira"
+        },
+        {
+          "text": "Suzume",
+          "correct": true
+        },
+        {
+          "text": "Summer Wars"
+        },
+        {
+          "text": "Belle"
+        },
+        {
+          "text": "Your Name",
+          "correct": true
+        }
+      ],
+      "explication": "Shinkai a signé Your Name (2016), Les Enfants du temps (2019) et Suzume (2022). Belle et Summer Wars sont de Hosoda, Akira de Ōtomo."
+    },
+    {
+      "id": "an157",
+      "text": "Lesquels de ces Pokémon sont des évolutions d'Évoli ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Aquali",
+          "correct": true
+        },
+        {
+          "text": "Pyroli",
+          "correct": true
+        },
+        {
+          "text": "Ronflex"
+        },
+        {
+          "text": "Dracaufeu"
+        },
+        {
+          "text": "Raichu"
+        },
+        {
+          "text": "Voltali",
+          "correct": true
+        }
+      ],
+      "explication": "Aquali, Voltali et Pyroli sont les trois évolutions d'Évoli de la première génération. Raichu, Ronflex et Dracaufeu ont d'autres lignées."
+    },
+    {
+      "id": "an158",
+      "text": "Lesquels sont les trois oiseaux légendaires de Kanto ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Artikodin",
+          "correct": true
+        },
+        {
+          "text": "Roucool"
+        },
+        {
+          "text": "Sulfura",
+          "correct": true
+        },
+        {
+          "text": "Dodrio"
+        },
+        {
+          "text": "Mewtwo"
+        },
+        {
+          "text": "Électhor",
+          "correct": true
+        }
+      ],
+      "explication": "Artikodin, Électhor et Sulfura sont les trois oiseaux légendaires de Kanto. Roucool et Dodrio sont des oiseaux ordinaires, Mewtwo n'en est pas un."
+    },
+    {
+      "id": "an159",
+      "text": "Lesquels sont des pilotes d'Eva dans « Evangelion » ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Shinji Ikari",
+          "correct": true
+        },
+        {
+          "text": "Rei Ayanami",
+          "correct": true
+        },
+        {
+          "text": "Gendo Ikari"
+        },
+        {
+          "text": "Ritsuko Akagi"
+        },
+        {
+          "text": "Asuka",
+          "correct": true
+        },
+        {
+          "text": "Misato Katsuragi"
+        }
+      ],
+      "explication": "Shinji, Rei et Asuka pilotent les Eva. Misato est leur supérieure, Gendo le chef de la NERV et Ritsuko la scientifique en chef."
+    },
+    {
+      "id": "an160",
+      "text": "Lesquelles de ces armes sont japonaises ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Naginata",
+          "correct": true
+        },
+        {
+          "text": "Rapière"
+        },
+        {
+          "text": "Claymore"
+        },
+        {
+          "text": "Cimeterre"
+        },
+        {
+          "text": "Wakizashi",
+          "correct": true
+        },
+        {
+          "text": "Katana",
+          "correct": true
+        }
+      ],
+      "explication": "Le katana et le wakizashi sont des sabres, le naginata une lance à lame courbe. Rapière, cimeterre et claymore sont occidentaux ou orientaux."
+    },
+    {
+      "id": "an161",
+      "text": "Lesquelles de ces autrices sont des mangaka ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Masashi Kishimoto"
+        },
+        {
+          "text": "Hajime Isayama"
+        },
+        {
+          "text": "Natsuki Takaya",
+          "correct": true
+        },
+        {
+          "text": "Hiromu Arakawa",
+          "correct": true
+        },
+        {
+          "text": "Eiichiro Oda"
+        },
+        {
+          "text": "Naoko Takeuchi",
+          "correct": true
+        }
+      ],
+      "explication": "Takeuchi (Sailor Moon), Arakawa (Fullmetal Alchemist) et Takaya (Fruits Basket) sont des femmes. Kishimoto, Oda et Isayama sont des hommes."
+    },
+    {
+      "id": "an162",
+      "text": "Lesquels de ces mots sont des nombres en japonais ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Ni",
+          "correct": true
+        },
+        {
+          "text": "Roku",
+          "correct": true
+        },
+        {
+          "text": "Sensei"
+        },
+        {
+          "text": "Kawaii"
+        },
+        {
+          "text": "Baka"
+        },
+        {
+          "text": "Ichi",
+          "correct": true
+        }
+      ],
+      "explication": "Ichi (1), ni (2) et roku (6) sont des nombres. Sensei signifie maître, kawaii mignon et baka idiot."
+    },
+    {
+      "id": "an163",
+      "text": "Lesquels de ces animes datent des années 1990 ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Evangelion",
+          "correct": true
+        },
+        {
+          "text": "Death Note"
+        },
+        {
+          "text": "Demon Slayer"
+        },
+        {
+          "text": "L'Attaque des Titans"
+        },
+        {
+          "text": "Cowboy Bebop",
+          "correct": true
+        },
+        {
+          "text": "Sailor Moon",
+          "correct": true
+        }
+      ],
+      "explication": "Sailor Moon (1992), Evangelion (1995) et Cowboy Bebop (1998) sont des années 1990. Death Note (2006), AOT (2013) et Demon Slayer (2019) sont plus récents."
     }
   ]
 }

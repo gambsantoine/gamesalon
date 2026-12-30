@@ -12,7 +12,7 @@ import { useWwAudio } from "../ww/tv-audio";
 import { Screen } from "./index";
 import "./ww-tv.css";
 
-const AV = { lg: 96, md: 74, sm: 66, xs: 54 } as const;
+const AV = { lg: 96, md: 74, sm: 66, xs: 54, xxs: 44 } as const;
 const G = "\uFE0E"; // présentation texte (pas d'emoji coloré)
 
 /** Soleil ou lune (dessin simple, couleur du texte). */

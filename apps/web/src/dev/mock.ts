@@ -161,7 +161,7 @@ export function buildMock(scenario: Scenario, role: Role, seed: number, mode: Te
   const speeds = players.slice(0, 8).map((p) => ({ playerId: p.playerId, ms: r() < 0.15 ? null : Math.floor(1500 + r() * 15000), ok: r() > 0.3, gain: r() > 0.3 ? Math.floor(400 + r() * 600) : 0 }))
     .sort((x, y) => (x.ms ?? Infinity) - (y.ms ?? Infinity)); // le serveur classe du plus rapide au plus lent, sans réponse en dernier
   const common = {
-    index, total, question: { id: qd.q.id, text: qd.q.text, image: qd.q.image, choices: qd.q.choices, choiceCount: qd.q.choices.length, multiple: !!qd.q.multiple, correct: revealed ? qd.q.correct : undefined },
+    index, total, question: { id: qd.q.id, text: qd.q.text, image: qd.q.image, choices: qd.q.choices, choiceCount: qd.q.choices.length, multiple: !!qd.q.multiple, correct: revealed ? qd.q.correct : undefined, explication: revealed ? "Le texte d’une explication s’affiche ici, en une ou deux phrases, pour expliquer pourquoi c’est la bonne réponse." : undefined },
     answered, players: players.length, rights, finished: false, answeredIds: players.slice(0, answered).map((p) => p.playerId),
   };
 

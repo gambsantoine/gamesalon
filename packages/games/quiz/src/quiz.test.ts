@@ -218,3 +218,12 @@ describe("redémarrage du serveur", () => {
   });
 });
 
+
+describe("quiz : explication de la réponse", () => {
+  const q: Question = { id: "x", text: "Capitale du Canada ?", choices: [{ text: "Toronto" }, { text: "Ottawa" }], correct: [1] };
+  it("optionnelle, 1 à 220 caractères", () => {
+    expect(validateQuestion({ ...q, explication: "Ottawa est la capitale fédérale depuis 1866." })).toEqual([]);
+    expect(validateQuestion({ ...q, explication: "  " })).toHaveLength(1);
+    expect(validateQuestion({ ...q, explication: "x".repeat(221) })).toHaveLength(1);
+  });
+});
