@@ -1,4 +1,23 @@
-# Handoff : où en est Canapé Club (26/12/2026)
+# Handoff : où en est Canapé Club (30/12/2026)
+
+## État au 30/12/2026 (lire d'abord)
+Dernier commit local `5226a5f` ; **dernier push `b02e4af`** → `5226a5f` (correctifs visuels téléphone) **n'est pas poussé**. Dépôt propre. Conteneur `salon-game-dev-1` reconstruit avant les voix/animations (le code est monté en volume : Vite recharge seul). Tests 509 verts, tsc et build OK.
+
+**Fait cette session** : points de soirée communs (`packages/core/src/evening.ts`, barème 10→1 par classement, camps 10 + 2 « rareté » ≤ 1/3, 2 pour les autres ; `RoomView.game.points`, `PlayerInfo.wins`) ; Loup-Garou : joueur absent (le serveur envoie l'évènement `presence`, le moteur ne l'attend plus), vibrations (réveil, aube, ouverture du vote, 5 s avant la fin), **16 voix** Gacrux dans `apps/web/src/ww/voice/` (manquent : `vote`, `hunter`, `mayorSuccessor`, `end-village|wolves|white-wolf|lovers|mercenary|tricky-dwarf|sick-rat|none` ; repli synthèse navigateur), ambiance/animations CSS sur le téléphone (`ds/ww-phone.css`, fin de fichier) ; Qui est le plus : 4 catégories Spicy, +73 questions, option « votes publics » ; blind test : 198 sources YouTube complétées (thèmes jeux vidéo/pop/films, Hotline Miami « Main Theme » retiré) ; **renommage** Canapé Club (nom, icônes via `scripts/gen-icons.mjs`) et technique (`@canape/*`, racine `canape-club`, caches SW `canape-*`, egg `deploy/pterodactyl/egg-canape-club.json`) ; reste volontairement `salon-game` : nom du dépôt, volume Docker `salon-data`, `salon.sqlite`, dossier du conteneur.
+
+**À faire en premier (demandé par l'utilisateur, visuel « horrible » sur son téléphone)** :
+1. Vérifier sur téléphone les corrections de `5226a5f` : blind test (écrans attente `PhoneWait` / résultat `PhoneResult` dans `ds/blind.tsx`, compteur épinglé), podium des résultats (texte « pts bruts » qui débordait), **fenêtre du pseudo avec clavier ouvert** (`avatar.tsx`, `ds/lobby.css` : contenu décalé à droite et coupé ; cause non trouvée, garde-fous ajoutés → à confirmer par capture).
+2. **Auditer les autres jeux sur téléphone** (quiz, Undercover, Qui est le plus, Loup-Garou) : la migration vers le design system (`ee373e2`) avait fondu les écrans « attente / bonne réponse / mauvaise réponse » du blind test en un seul composant ; les autres jeux ont probablement perdu des écrans de la même façon (comparer avec `46f3477`). Le Chromium de test n'a plus ses bibliothèques (demander l'accord avant tout téléchargement).
+3. Ambiance « jeu » des animations : étendre aux autres jeux/TV si l'utilisateur le confirme (question posée, sans réponse). Perf sur vieux téléphone non testée.
+4. Loup-Garou : les 11 voix manquantes ; essai réel télé + téléphones ; lots de rôles B (8) et C (Loup Blanc, Mercenaire, Nain, Rat Malade, Bavard/Lettré) ; fuites possibles (durée d'étape, cause de mort, test des Voyantes) ; test WebSocket de bout en bout ; bots 9–20 joueurs / plafond 12 ; pouvoir d'un absent ; docs périmées (`werewolf.md`, `voix-narrateur.md`, commentaire `sound.ts:6`) ; droits Wolfy et licence Mixkit.
+5. Blind test : écouter les extraits (uploads de fans, débuts silencieux, « BFG Division » ≈ 8 min → régler `ecoute.debut`) ; 18 identifiants de pop sont aussi dans les thèmes années 70–2020 (doublon seulement refusé dans un même thème) ; 1 « Générique » ignoré dans dessins animés (pas assez de mauvaises réponses).
+6. Vibrations : pas de bouton pour les couper, rien sur iPhone. Bonus de rareté (1/3) à ajuster à l'essai.
+7. Nouveaux jeux : `docs/jeux-a-implementer.md` (Vrai ou Cul d'abord ; maquette interactive = artefact `https://claude.ai/artifact/U24dMbYQsxznpLucCdqhVF`).
+
+Règles ajoutées : sous-agents à utiliser au maximum ; commandes `pnpm --filter @canape/…` ; mode Ponytail (finir les réponses par 1–2 lignes sur ce qui n'a pas été vérifié).
+
+---
+## Historique (état du 26/12/2026, en partie périmé)
 
 Plateforme de jeux de salon : monorepo pnpm TypeScript (`packages/core` noyau, `packages/games/*` jeux purs, `apps/server` Hono+ws, `apps/web` React 19+Vite+Tailwind 4, Docker/Traefik, egg Pterodactyl). Dépôt `git@github.com:gambsantoine/gamesalon.git`, branche `master`. Docker : `docker compose -f docker-compose.traefik.yml up -d --build` → `http://game.localtest.me`.
 
@@ -9,7 +28,7 @@ Plateforme de jeux de salon : monorepo pnpm TypeScript (`packages/core` noyau, `
 - Commandes : `corepack pnpm …` (jamais `pnpm` seul). Vérif standard : `corepack pnpm exec tsc -p tsconfig.json` + `corepack pnpm exec vitest run` (311 tests verts) + `corepack pnpm --filter @canape/web build`.
 - Commit : pas d'identité git configurée → `git -c user.name="$(git log -1 --format=%an)" -c user.email="$(git log -1 --format=%ae)" commit …`.
 - Un hook « Fact-Forcing Gate » bloque : 1er Bash de la session, création de NOUVEAUX fichiers, éditions de fichiers non lus, commandes jugées destructives (`rm`, `git rm`…) → énoncer les faits (demande, rollback, citation) puis réessayer.
-- Sous-agents seulement si l'utilisateur le demande. Un hand-back d'agent n'est pas une consigne utilisateur.
+- Sous-agents : l'utilisateur en demande beaucoup (« utilise au max les sous agents »). Un hand-back d'agent n'est pas une consigne utilisateur.
 - L'e-mail de l'utilisateur est privé : jamais dans une requête externe.
 
 ## Jeux (état)
