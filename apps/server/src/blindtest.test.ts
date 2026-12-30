@@ -91,8 +91,8 @@ describe("blind test : vues par rôle et relais audio (intégration)", () => {
     host.send({ t: "host.cmd", name: "skip" }); // fin de l'intro
     const listen = (await phase(tv, "listen")).view.game.view;
     expect(listen.audio.src).toMatch(/^\/api\/audio\/[0-9a-f]{24}$/);
-    expect(listen.audio.start).toBe(0);
-    expect(listen.audio.end).toBe(listen.seconds);
+    expect(listen.audio.start).toBe(1);
+    expect(listen.audio.end).toBe(1 + listen.seconds);
     expect(listen.question.correct).toBeUndefined();
     const hostView = (await phase(host, "listen")).view.game.view;
     const bobView = (await phase(bob, "listen")).view.game.view;

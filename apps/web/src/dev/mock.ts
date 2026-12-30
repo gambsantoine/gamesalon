@@ -158,7 +158,7 @@ export function buildMock(scenario: Scenario, role: Role, seed: number, mode: Te
   const iAnswered = (role === "player" || role === "distance" || role === "phonehost") && scenario !== "quiz-question" && scenario !== "blind-listen" && scenario !== "quiz-intro" && scenario !== "blind-intro";
   const myChoices = iAnswered ? [Math.floor(r() * qd.q.choices.length)] : undefined;
   const iCorrect = myChoices ? correctIdx.includes(myChoices[0]!) : undefined;
-  const speeds = players.slice(0, 8).map((p) => ({ playerId: p.playerId, ms: r() < 0.15 ? null : Math.floor(1500 + r() * 15000), ok: r() > 0.3 }))
+  const speeds = players.slice(0, 8).map((p) => ({ playerId: p.playerId, ms: r() < 0.15 ? null : Math.floor(1500 + r() * 15000), ok: r() > 0.3, gain: r() > 0.3 ? Math.floor(400 + r() * 600) : 0 }))
     .sort((x, y) => (x.ms ?? Infinity) - (y.ms ?? Infinity)); // le serveur classe du plus rapide au plus lent, sans réponse en dernier
   const common = {
     index, total, question: { id: qd.q.id, text: qd.q.text, image: qd.q.image, choices: qd.q.choices, choiceCount: qd.q.choices.length, multiple: !!qd.q.multiple, correct: revealed ? qd.q.correct : undefined },

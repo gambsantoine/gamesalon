@@ -51,6 +51,7 @@ function Known({ ctx }: { ctx: Ctx }) {
     if (me.marks.lovers.length) lines.push(fill(P.loversMark, { names: names(me.marks.lovers) }));
     if (me.marks.infected.length) lines.push(fill(P.infectedMark, { names: names(me.marks.infected) }));
   }
+  if (me.hint) lines.push(me.hint === "good" ? P.hintGood : P.hintBad);
   if (me.word) lines.push(`${me.word.kind === "say" ? P.word : P.avoid} : ${me.word.text}`);
   if (!lines.length) return null;
   return <div className="wwph-known"><b>{P.known}</b>{lines.map((l, i) => <p key={i}>{l}</p>)}</div>;

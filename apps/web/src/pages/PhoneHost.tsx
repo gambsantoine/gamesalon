@@ -9,7 +9,7 @@ import { PlayerTiles } from "../ds/lobby";
 import { QuizSetup, themeLabel, useQuizOptions } from "./QuizView";
 import { BlindSetup, blindThemeLabel, useBlindOptions } from "./BlindTestView";
 import { WhoSetup, useWhoOptions } from "./WhoIsMostView";
-import { useChoosing, useDraftSync } from "../display";
+import { useChoosing, useDraftSync, useOpenCategory } from "../display";
 import { Button } from "../ds";
 import { Alert, GAMES, GameCard, Games, Hint, Wizard } from "../ds/form";
 import { FullscreenButton } from "../Install";
@@ -184,7 +184,7 @@ export function HostLobbyBody({ view, status }: { view: RoomView; status: string
 }
 
 /** Pied du lobby de l'hôte : « Choisir un jeu », verrouiller, clôturer (zone du pouce). */
-export function HostLobbyActions({ view, onPickGame, onClose }: { view: RoomView; onPickGame: () => void; onClose: () => void }) {
+export function HostLobbyActions({ view, onPickGame, onClose, children }: { view: RoomView; onPickGame: () => void; onClose: () => void; children?: React.ReactNode }) {
   return (
     <div className="grid gap-3 pb-1">
       <Button wide className="pk-cta" onClick={onPickGame}>Choisir un jeu ›</Button>
@@ -195,6 +195,7 @@ export function HostLobbyActions({ view, onPickGame, onClose }: { view: RoomView
         <Button variant="danger" className="flex-1" onClick={onClose}>
           <svg viewBox="0 0 24 24" width="20" height="20" {...stroke} aria-hidden><path d="M12 3v8M6.5 6.5a8 8 0 1 0 11 0" /></svg>Clôturer
         </Button>
+        {children}
       </div>
     </div>
   );
@@ -212,6 +213,7 @@ export function HostPicker({ view, step, setStep, error, status }: { view: RoomV
   const [pick, setPick] = useState(view.selectedGame && view.games.includes(view.selectedGame) ? view.selectedGame : GAMES.find((g) => view.games.includes(g.id))?.id ?? "");
   const isBlind = pick === "blindtest", isWho = pick === "whoismost", isUyw = pick === "uyw", isUc = pick === "undercover", isWw = pick === "werewolf";
   const dev = wwDev(view);
+  const [category, setCategory] = useOpenCategory(); // catégorie de thèmes ouverte : « Retour » revient à la liste des catégories
   const [wwStep, setWwStep] = useState<2 | 3 | 4>(dev && dev.step > 1 ? (dev.step as 2 | 3 | 4) : 2); // Loup-Garou : cartes → réglages → lancement (dans l'étape « theme »)
   const wwo = useWwOptions(groupSize, dev?.o);
   const wwCheck = checkPick(wwo.o.composition, groupSize);
@@ -239,7 +241,7 @@ export function HostPicker({ view, step, setStep, error, status }: { view: RoomV
       <Wizard inline skin="ww" steps={steps} now={wwStep - 1} title={[twp.cardsTitle, twp.settingsTitle, twp.recapTitle][wwStep - 2]!} onBack={() => (wwStep === 2 ? setStep("games") : setWwStep((wwStep - 1) as 2 | 3))}
         aside={wwStep === 2 ? <><WwTotal c={wwCheck} n={groupSize} /><WwCardsTools o={wwo.o} set={wwo.set} n={groupSize} /></> : undefined}
         note={wwStep === 2 ? wwCardsNote(wwCheck, groupSize) : wwStep === 3 ? twp.settingsNote : twp.recapNote}
-        next={<Button className={last ? "ww-launch" : undefined} disabled={launching || (wwStep === 2 && !wwCheck.ok)} aria-busy={launching} onClick={() => (last ? launch("werewolf") : setWwStep((wwStep + 1) as 3 | 4))}>{launching ? t.launching : last ? twp.launch : wwStep === 2 ? twp.next.settings : twp.next.recap}</Button>}>
+        next={<Button className={last ? "ww-launch" : undefined} disabled={launching || (wwStep === 2 && !wwCheck.ok)} aria-busy={launching} onClick={() => (last ? launch("werewolf") : setWwStep((wwStep + 1) as 3 | 4))}>{launching ? t.launching : last ? twp.launch : "Suivant ›"}</Button>}>
         {notice}
         {wwStep === 2 && <WwCards o={wwo.o} set={wwo.set} n={groupSize} edit />}
         {wwStep === 3 && <WwSettings o={wwo.o} set={wwo.set} />}
@@ -249,8 +251,8 @@ export function HostPicker({ view, step, setStep, error, status }: { view: RoomV
   }
   if (step === "theme") {
     return (
-      <Wizard inline steps={steps} now={1} title={isWho ? tw.chooseMode : isBlind ? tb.chooseTheme : "Quiz : choisis un thème"} onBack={() => setStep("games")}
-        next={<Button disabled={launching || (isWho && groupSize < 3)} aria-busy={launching} onClick={() => launch(isWho ? "whoismost" : isBlind ? "blindtest" : "quiz")}>{launching ? t.launching : isWho ? `${tw.launch} ›` : `Sélectionner ${isBlind ? blindThemeLabel(blind.themeId) : themeLabel(quiz.themeId)}`}</Button>}>
+      <Wizard inline steps={steps} now={1} title={isWho ? tw.chooseMode : isBlind ? tb.chooseTheme : "Quiz : choisis un thème"} onBack={category && !isWho ? () => setCategory(null) : () => setStep("games")}
+        next={<Button disabled={launching || (isWho && groupSize < 3)} aria-busy={launching} onClick={() => launch(isWho ? "whoismost" : isBlind ? "blindtest" : "quiz")}>{launching ? t.launching : "Lancer ›"}</Button>}>
         {notice}
         {isWho ? <WhoSetup o={who} full players={groupSize} /> : isBlind ? <BlindSetup o={blind} /> : <QuizSetup o={quiz} />}
         {isBlind && <Hint>{tb.startsOnValidate}</Hint>}
@@ -260,9 +262,9 @@ export function HostPicker({ view, step, setStep, error, status }: { view: RoomV
   return (
     <Wizard inline steps={steps} now={0} title="Choisis le jeu" onBack={() => setStep("lobby")}
       note={isWw ? (groupSize < 5 ? twp.tooFew(groupSize) : twp.playersIn(groupSize)) : undefined}
-      next={isWw ? <Button disabled={groupSize < 5} onClick={() => { setWwStep(2); setStep("theme"); }}>{twp.next.cards}</Button> : pick === "quiz" || isBlind || isWho
-        ? <Button onClick={() => setStep("theme")}>Sélectionner {isWho ? tw.gameName : isBlind ? tb.gameName : "Quiz"}</Button>
-        : <Button disabled={!pick || launching || ((isUyw && (groupSize < 3 || groupSize > 10)) || (isUc && (groupSize < 3 || groupSize > 12)))} aria-busy={launching} onClick={() => launch(pick)}>{launching ? t.launching : selected ? `Lancer ${selected.name} ›` : "Choisis un jeu"}</Button>}>
+      next={isWw ? <Button disabled={groupSize < 5} onClick={() => { setWwStep(2); setStep("theme"); }}>Suivant ›</Button> : pick === "quiz" || isBlind || isWho
+        ? <Button onClick={() => setStep("theme")}>Suivant ›</Button>
+        : <Button disabled={!pick || launching || ((isUyw && (groupSize < 3 || groupSize > 10)) || (isUc && (groupSize < 3 || groupSize > 12)))} aria-busy={launching} onClick={() => launch(pick)}>{launching ? t.launching : selected ? "Lancer ›" : "Choisis un jeu"}</Button>}>
       {notice}
       <Games>{GAMES.map((g) => <GameCard key={g.id} g={g} on={pick === g.id} ok={view.games.includes(g.id)} onPick={() => setPick(g.id)} />)}</Games>
     </Wizard>

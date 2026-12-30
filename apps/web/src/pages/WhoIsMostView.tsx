@@ -52,7 +52,8 @@ export function WhoIsMostView({ view, big }: { view: RoomView; big?: boolean; ti
   const g = dataOf(view);
   const me = view.you.playerId;
   const [sent, setSent] = useState<string | null>(null); // anti double-appui
-  useEffect(() => setSent(null), [g?.index]);
+  const [choice, setChoice] = useState<string | null>(null); // téléphone, 7 joueurs ou +: on choisit puis on confirme (évite le vote par erreur)
+  useEffect(() => { setSent(null); setChoice(null); }, [g?.index]);
   if (!g) return null;
   const wide = !!big;
   const canVote = g.phase === "vote" && g.iVoted === false && !sent;
@@ -60,6 +61,7 @@ export function WhoIsMostView({ view, big }: { view: RoomView; big?: boolean; ti
   const observer = g.iVoted === undefined;
   const targets = canVote ? g.candidates.filter((id) => g.selfVote || id !== me) : g.candidates;
   const vote = (id: string) => { setSent(id); buzz(); conn.send({ t: "play.act", name: "vote", data: { target: id } }); };
+  const confirm = !big && targets.length > 6;
   const skipBtn = canVote && g.allowSkip && (g.iSkipped
     ? <p className="ds-t-small" style={{ margin: 0, color: "var(--ds-soft)" }}>{tw.passed.replace("{n}", String(g.skips)).replace("{total}", String(g.total))}</p>
     : <Button variant="ghost" onClick={() => conn.send({ t: "play.act", name: "skip" })}>{tw.pass}</Button>);
@@ -96,9 +98,10 @@ export function WhoIsMostView({ view, big }: { view: RoomView; big?: boolean; ti
         <TileGrid n={targets.length} autoScroll={view.you.role === "display"} label={countLabel(g)}>
           {targets.map((id) => {
             const p = nameOf(view, id);
-            return <PlayerTile key={id} avatar={p?.avatar ?? id} name={p?.pseudo ?? "?"} tag={id === me ? tw.you : undefined} done={done.has(id)} dim={!!g.votedIds && !done.has(id)} onClick={canVote ? () => vote(id) : undefined} />;
+            return <PlayerTile key={id} avatar={p?.avatar ?? id} name={p?.pseudo ?? "?"} tag={id === me ? tw.you : undefined} done={done.has(id) || choice === id} dim={!!g.votedIds && !done.has(id)} onClick={canVote ? () => (confirm ? setChoice(id) : vote(id)) : undefined} />;
           })}
         </TileGrid>
+        {canVote && confirm && <Button disabled={!choice} onClick={() => choice && vote(choice)}>{tw.confirmVote}</Button>}
       </>
     );
   }

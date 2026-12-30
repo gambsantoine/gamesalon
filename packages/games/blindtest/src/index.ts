@@ -307,7 +307,7 @@ export const blindTestGame: GameModule<BlindConfig | undefined, BlindState> & { 
         : { src: `/api/audio/${state.tokens[state.index]}`, start: w.start, end: w.end } } : {};
     const speeds = revealed ? state.players.map((id) => {
       const a = state.answers[id];
-      return { playerId: id, ms: a ? Math.max(0, a.at - state.startedAt) : null, ok: state.result?.correct[id] ?? false };
+      return { playerId: id, ms: a ? Math.max(0, a.at - state.startedAt) : null, ok: state.result?.correct[id] ?? false, gain: state.result?.gain[id] ?? 0 };
     }).sort((x, y) => (x.ms ?? Infinity) - (y.ms ?? Infinity)) : undefined;
     const me = playerId && state.players.includes(playerId) ? {
       iAnswered: !!state.answers[playerId], myChoices: state.answers[playerId] ? [state.answers[playerId]!.choice] : [],

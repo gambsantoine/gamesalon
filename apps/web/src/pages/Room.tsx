@@ -76,7 +76,7 @@ export function Room({ id }: { id?: string }) {
     <>
       {icon
         ? <IconButton label={isHostRole ? t.closeRoom : t.leaveRoom} onClick={isHostRole ? () => setConfirmClose(true) : leave}>{isHostRole ? <PowerIcon color="var(--ds-pink-soft)" /> : <ExitIcon color="var(--ds-pink-soft)" />}</IconButton>
-        : <Button variant={isHostRole ? "danger" : "ghost"} onClick={isHostRole ? () => setConfirmClose(true) : leave}>{isHostRole ? t.closeRoom : t.leaveRoom}</Button>}
+        : <Button variant={isHostRole ? "danger" : "ghost"} onClick={isHostRole ? () => setConfirmClose(true) : leave}>{isHostRole ? t.closeRoom : t.leave}</Button>}
       {isHostRole && confirmClose && (
         <ConfirmModal title={t.closeRoomTitle} confirmLabel={t.closeRoomConfirm} cancelLabel={t.cancel} danger
           onConfirm={leave} onCancel={() => setConfirmClose(false)}>
@@ -132,6 +132,7 @@ export function Room({ id }: { id?: string }) {
   // Téléphone (quel que soit le mode) : maquettes « Tel* ».
   // Salon (TV) : le téléphone ne montre que les choix ; pleine hauteur (dvh), zones sûres, réactions en bas.
   const playing = view.phase === "playing";
+  const hideRanking = view.mode === "salon" || view.mode === "host"; // résultats : le classement est sur le grand écran
   const hostLobby = isHost && view.phase === "lobby";
   // « Le Grand Vote » choisi ou en cours de choix : chacun peut proposer des questions au lobby.
   const suggestBox = view.phase === "lobby" && !!view.you.playerId && (view.choosing?.game === "whoismost" || view.selectedGame === "whoismost") ? <SuggestBox view={view} /> : null;
@@ -150,12 +151,12 @@ export function Room({ id }: { id?: string }) {
   return wrap(
     <>
       {!playing && <PhoneNav profile={profile} onEdit={canEdit ? () => setEditing(true) : undefined} />}
-      <main className={`flex min-h-0 flex-1 flex-col overflow-x-hidden px-4 ${hostLobby ? "gap-[1.125rem] overflow-y-auto pt-1" : view.phase === "lobby" ? "gap-3.5 overflow-hidden pt-2" : "gap-3 overflow-y-auto pt-2"}`}>
+      <main className={`flex min-h-0 flex-1 flex-col overflow-x-hidden px-4 ${playing ? "" : "pb-3"} ${hostLobby ? "gap-[1.125rem] overflow-y-auto pt-1" : view.phase === "lobby" ? "gap-3.5 overflow-hidden pt-2" : "gap-3 overflow-y-auto pt-2"}`}>
         {playing && (
           <div className="sh-phonebar">
             <span className="sh-phonebar-id">
               <span className="sh-me"><Avatar seed={profile.avatar} size={44} /></span>
-              <span className="ds-chip-room">{t.roomLabel} {view.code}</span>
+              <span className="ds-chip-room"><span className="sh-rl">{t.roomLabel} </span>{view.code}</span>
             </span>
             <span className="sh-phonebar-tools">
               <FullscreenButton />
@@ -172,17 +173,17 @@ export function Room({ id }: { id?: string }) {
         {hostLobby ? <><HostLobbyBody view={view} status={status} />{suggestBox}</> : (
           <>
             {!playing && <PhaseBanner view={view} />}
-            <div className={`flex min-h-0 flex-1 flex-col gap-4 ${playing ? "" : "justify-start"} ${view.phase === "results" ? "!flex-none" : ""}`}>
+            <div className={`flex min-h-0 flex-1 flex-col gap-4 ${playing ? "" : view.phase === "results" && hideRanking ? "justify-center" : "justify-start"} ${view.phase === "results" && !hideRanking ? "!flex-none" : ""}`}>
               {view.phase === "lobby" && <PhoneLobbyGrid players={view.players} hostId={view.hostId} />}
               {playing && slot && <GameView view={view} timerSlot={slot} />}
-              {view.phase === "results" && <Results view={view} />}
+              {view.phase === "results" && <Results view={view} hideRanking={hideRanking} />}
             </div>
             {suggestBox}
             {isHost && !playing && <AdminPanel view={view} />}
-            {!playing && <div className="sh-row">{leaveButton()}<ReactionsMenu /></div>}
           </>
         )}
       </main>
+      {!playing && !hostLobby && <div className="sh-row sh-phone-foot">{leaveButton()}<ReactionsMenu /></div>}
       {sheet && isHost && playing && (
         <HostSheet quizPhase={view.game?.id === "quiz" ? quizPhase : view.game?.id === "blindtest" ? (blindPhase === "listen" ? "question" : blindPhase) : undefined} blind={view.game?.id === "blindtest"} onClose={() => setSheet(false)}
           controls={view.game?.id === "whoismost" ? <WhoHostControls view={view} /> : view.game?.id === "uyw" ? <UywHostControls view={view} /> : view.game?.id === "undercover" ? <UndercoverHostControls view={view} /> : null}
@@ -201,9 +202,8 @@ export function Room({ id }: { id?: string }) {
       )}
       {editor}
       {hostLobby && (
-        <div className="sh-phone-foot" style={{ paddingBottom: "max(.5rem, env(safe-area-inset-bottom))" }}>
-          <HostLobbyActions view={view} onPickGame={() => setHostStep("games")} onClose={() => setConfirmClose(true)} />
-          <ReactionsMenu />
+        <div className="sh-phone-foot">
+          <HostLobbyActions view={view} onPickGame={() => setHostStep("games")} onClose={() => setConfirmClose(true)}><ReactionsMenu /></HostLobbyActions>
         </div>
       )}
     </>,

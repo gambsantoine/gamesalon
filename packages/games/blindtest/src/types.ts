@@ -57,9 +57,10 @@ export interface BlindTheme {
   tracks: Track[];
 }
 
+export const DEFAULT_START = 1;
 /** Fenêtre d'écoute effective d'un morceau, en secondes dans l'extrait. */
 export function clipWindow(t: Pick<Track, "seconds" | "start" | "end"> & { source?: AudioSource }): { start: number; end: number } {
-  const start = t.start ?? 0;
+  const start = t.start ?? DEFAULT_START; // 1 s : évite le léger décalage / silence du tout début des fichiers
   // Un extrait iTunes dure 30 s ; un morceau entier (YouTube) n'a pas ce plafond.
   return { start, end: t.end ?? (t.source?.type === "youtube" ? start + t.seconds : Math.min(CLIP_MAX, start + t.seconds)) };
 }

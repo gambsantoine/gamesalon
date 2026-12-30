@@ -32,7 +32,7 @@
 
 /* Cases du code de room (5) ou d'association (6) : jamais sous 44 px de large, elles se serrent avant de déborder. */
 .en-code { display: flex; justify-content: center; gap: calc(6 * var(--s)); width: 100%; }
-.en-code input { flex: 1 1 0; min-width: var(--ds-tap); max-width: max(64px, calc(92 * var(--s))); height: max(56px, calc(84 * var(--s))); box-sizing: border-box; padding: 0; text-align: center; text-transform: uppercase; font-family: "Bricolage Grotesque", system-ui, sans-serif; font-size: max(24px, calc(40 * var(--s))); font-weight: 800; color: var(--ds-text); background: var(--ds-ink); border: 3px solid var(--ds-line); border-radius: calc(18 * var(--s)); }
+.en-code input { flex: 1 1 0; min-width: var(--ds-tap); max-width: max(64px, calc(92 * var(--s))); height: max(48px, calc(60 * var(--s))); box-sizing: border-box; padding: 0; text-align: center; text-transform: uppercase; font-family: "Bricolage Grotesque", system-ui, sans-serif; font-size: max(22px, calc(32 * var(--s))); font-weight: 800; color: var(--ds-text); background: var(--ds-ink); border: 3px solid var(--ds-line); border-radius: calc(18 * var(--s)); }
 .en-code input:focus { outline: none; border-color: var(--ds-lime); }
 .en-code input[aria-invalid="true"] { border-color: var(--ds-pink); }
 

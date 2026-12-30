@@ -55,7 +55,9 @@ div.dq-ans { cursor: default; }
 .dq-row[data-off="true"] { opacity: .6; }
 .dq-row b { font-family: "Bricolage Grotesque", system-ui, sans-serif; font-weight: 800; text-align: center; }
 .dq-row .dq-name { min-width: 0; overflow-wrap: anywhere; font-family: "Bricolage Grotesque", system-ui, sans-serif; font-weight: 800; }
-.dq-row .dq-val { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.dq-row .dq-val { display: flex; flex-direction: column; align-items: flex-end; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.dq-row .dq-gain { font-size: max(12px, .8em); font-weight: 800; color: var(--ds-lime); }
+.dq-row[data-first="true"] .dq-gain { color: var(--ds-ink); }
 .dq-ok { display: grid; place-items: center; width: max(24px, calc(36 * var(--s))); aspect-ratio: 1; border-radius: 50%; background: var(--ds-ink); color: var(--ds-lime); font-size: max(12px, calc(20 * var(--s))); }
 .dq-ok[data-ko="true"] { background: var(--ds-pink); color: var(--ds-ink); }
 

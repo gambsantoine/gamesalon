@@ -5,8 +5,8 @@
 .ds-sub { margin: 0; color: var(--ds-soft); font-weight: 600; max-width: 100%; }
 
 .ds-steps { flex: none; list-style: none; margin: 0; padding: 0; display: grid; gap: calc(8 * var(--s)); width: 100%; max-width: calc(900 * var(--s)); text-align: left; font-size: max(14px, calc(21 * var(--s))); line-height: 1.35; color: #E4DEFF; }
-.ds-steps li { display: flex; gap: calc(10 * var(--s)); }
-.ds-steps b { color: var(--ds-lime); flex: none; }
+.ds-steps li { display: flex; align-items: center; gap: calc(12 * var(--s)); box-sizing: border-box; padding: calc(8 * var(--s)) calc(14 * var(--s)); border-radius: calc(18 * var(--s)); background: var(--ds-card); }
+.ds-steps b { flex: none; display: grid; place-items: center; width: max(28px, calc(34 * var(--s))); aspect-ratio: 1; border-radius: 50%; background: var(--ds-lime); color: var(--ds-ink); font-family: "Bricolage Grotesque", system-ui, sans-serif; font-size: .9em; font-weight: 800; }
 
 .ds-rows { flex: 0 1 auto; min-height: 0; width: 100%; list-style: none; margin: 0; padding: 0; display: grid; gap: calc(10 * var(--s)); align-content: start; text-align: left; overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--ds-lime) var(--ds-card); grid-template-columns: repeat(auto-fit, minmax(min(100%, max(240px, calc(400 * var(--s)))), 1fr)); }
 .ds-row { display: flex; align-items: center; gap: calc(12 * var(--s)); width: 100%; height: 100%; box-sizing: border-box; min-height: var(--ds-tap); padding: calc(8 * var(--s)) calc(14 * var(--s)); border-radius: calc(20 * var(--s)); border: 2px solid var(--ds-line2); background: var(--ds-card); color: inherit; font: inherit; text-align: left; }

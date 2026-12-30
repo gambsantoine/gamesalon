@@ -73,18 +73,18 @@ for (const pg of withPages ? PAGES : []) for (const sz of PAGE_SIZES) if (!sizeF
 
 // Parcours de l'assistant de l'hôte (état local, donc pilotés au clic) : réglages quiz / blind test / Grand Vote, recherche active, catégorie dépliée.
 // Étapes : « radio:Nom » = carte de jeu, « fill:Libellé|texte » = saisie, sinon bouton dont le texte contient l'expression. Rôles : host (grand écran) et phonehost (téléphone).
-const PICK = ["Choisir un jeu", "radio:Blind test", "Sélectionner Blind"];
+const PICK = ["Choisir un jeu", "radio:Blind test", "Sélectionner Blind|Suivant ›"];
 const FLOWS = [
-  { id: "flow-quiz-theme", steps: ["Choisir un jeu", "Sélectionner Quiz"] },
-  { id: "flow-quiz-search", steps: ["Choisir un jeu", "Sélectionner Quiz", "fill:Rechercher un thème|ma"] },
-  { id: "flow-quiz-nomatch", steps: ["Choisir un jeu", "Sélectionner Quiz", "fill:Rechercher un thème|xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"] },
-  { id: "flow-quiz-more", steps: ["Choisir un jeu", "Sélectionner Quiz", "Voir tout"] },
+  { id: "flow-quiz-theme", steps: ["Choisir un jeu", "Sélectionner Quiz|Suivant ›"] },
+  { id: "flow-quiz-search", steps: ["Choisir un jeu", "Sélectionner Quiz|Suivant ›", "fill:Rechercher un thème|ma"] },
+  { id: "flow-quiz-nomatch", steps: ["Choisir un jeu", "Sélectionner Quiz|Suivant ›", "fill:Rechercher un thème|xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"] },
+  { id: "flow-quiz-more", steps: ["Choisir un jeu", "Sélectionner Quiz|Suivant ›", "Populaires|Décennies"] },
   { id: "flow-quiz-settings", steps: ["Choisir un jeu", "Sélectionner Quiz", "Sélectionner .*›"], wideOnly: true },
   { id: "flow-blind-theme", steps: PICK },
   { id: "flow-blind-search", steps: [...PICK, "fill:Rechercher une playlist|ma"] },
-  { id: "flow-blind-more", steps: [...PICK, "Voir tout"] },
-  { id: "flow-who-setup", steps: ["Choisir un jeu", "radio:Grand Vote", "Sélectionner Le Grand Vote"] },
-  { id: "flow-who-spicy", steps: ["Choisir un jeu", "radio:Grand Vote", "Sélectionner Le Grand Vote", "Spicy"] },
+  { id: "flow-blind-more", steps: [...PICK, "Décennies"] },
+  { id: "flow-who-setup", steps: ["Choisir un jeu", "radio:Grand Vote", "Sélectionner Le Grand Vote|Suivant ›"] },
+  { id: "flow-who-spicy", steps: ["Choisir un jeu", "radio:Grand Vote", "Sélectionner Le Grand Vote|Suivant ›", "Spicy"] },
 ].filter((f) => f.id.includes(only));
 for (const f of FLOWS) for (const role of ["host", "phonehost"]) for (const sz of SIZES_BY_ROLE[role]) {
   if (!roles.includes(role) || (sizeFilter && !sizeFilter.includes(sz)) || (f.wideOnly && role === "phonehost")) continue;

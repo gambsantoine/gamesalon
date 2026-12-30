@@ -10,7 +10,7 @@ export const P = {
   camp: { village: "Village", wolves: "Loups", solo: "Solitaire" },
   // nuit
   sleep: "Le village dort", sleepSub: "Ferme les yeux et pose ton téléphone.", sleepNote: "Quand c'est à toi de jouer, ton téléphone vibre.",
-  known: "Ce que tu sais",
+  known: "Ce que tu sais", hintGood: "Indice : le vote du village est plutôt bon.", hintBad: "Indice : le vote du village se trompe sans doute.",
   wolvesMark: "Tes loups : {names}", loversMark: "Amoureux : {names}", infectedMark: "Contaminés : {names}",
   mayorTag: "Maire",
   // invites

@@ -163,6 +163,17 @@ export function useDraftSync(game: string, options: object) {
   useEffect(() => { setChoosingDraft({ game, opts: flatOpts(options) }); }, [game, key]); // eslint-disable-line react-hooks/exhaustive-deps
 }
 
+/** Catégorie de thèmes ouverte par l'hôte (partagée avec le bouton « Retour » de l'assistant et recopiée sur la TV). */
+export function useOpenCategory(): [string | null, (name: string | null) => void] {
+  const [d, setD] = useState(draft);
+  useEffect(() => {
+    const f = () => setD(draft);
+    draftListeners.add(f); f();
+    return () => { draftListeners.delete(f); };
+  }, []);
+  return [d.more || null, (name) => setChoosingDraft({ more: name ?? "" })];
+}
+
 export function useChoosing(step: "game" | "theme" | "settings", theme?: string) {
   const skip = useRef(false);
   const last = useRef("");
@@ -230,7 +241,7 @@ function Choosing({ view }: { view: RoomView }) {
         ) : (
           <>
             {c.q && <p aria-label="Recherche" className="pk-query">🔍 {c.q}</p>}
-            <ThemeGallery rows={allRows} selectedId={themeId} expanded={c.more || null} expandAll={!!needle} windowRows={3} label={blind ? "Playlists" : tq.theme} emptyText={`Aucun thème ne correspond à « ${c.q} ».`} />
+            <ThemeGallery rows={allRows} selectedId={themeId} expanded={c.more || null} expandAll={!!needle} label={blind ? "Playlists" : tq.theme} emptyText={`Aucun thème ne correspond à « ${c.q} ».`} />
           </>
         )}
       </Wizard>

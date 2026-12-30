@@ -6,10 +6,10 @@ import { conn } from "../net";
 import { t, tb } from "../i18n";
 import { Timer } from "../Timer";
 import { ThemePicker } from "../ThemeGallery";
-import { fmtSec, SoundWarning } from "./QuizView";
-import { unlockAudio, useQuizSounds } from "../sound";
+import { fmtSec, tq } from "./QuizView";
+import { setMuted, unlockAudio, useQuizSounds, useSoundState } from "../sound";
 import { Button, Choices, ChoiceCard, PlayerList, Prompt, Screen, StatusBar, useAutoScroll, type ChoiceState } from "../ds";
-import { Cover, Equalizer, PhoneResult, PhoneWait, ResultRow, Verdict, Vinyl } from "../ds/blind";
+import { Cover, Equalizer, PhoneResult, PhoneWait, ResultRow, Vinyl } from "../ds/blind";
 
 /** Ce que le blind test envoie à chaque rôle (voir `blindTestGame.view`). L'audio n'est présent que sur l'écran principal, pendant l'écoute. */
 export interface BlindViewData {
@@ -23,7 +23,7 @@ export interface BlindViewData {
   loading?: boolean;
   track?: { title: string; artist: string; cover: string | null };
   answered: number; players: number; rights: Record<string, number>; finished: boolean;
-  counts?: number[]; speeds?: { playerId: string; ms: number | null; ok: boolean }[]; answeredIds?: string[];
+  counts?: number[]; speeds?: { playerId: string; ms: number | null; ok: boolean; gain?: number }[]; answeredIds?: string[];
   iAnswered?: boolean; myChoices?: number[]; correct?: boolean; gain?: number;
 }
 
@@ -81,7 +81,7 @@ function useAudioDeck(g: BlindViewData, enabled: boolean) {
     };
     const onTime = () => { if (el.currentTime >= to) { el.pause(); setPlaying(false); } };
     const onEnd = () => setPlaying(false);
-    const onErr = () => { if (live) { setFailed(true); setPlaying(false); } };
+    const onErr = () => { if (live) { console.error("[blindtest] musique introuvable ou illisible", { morceau: g.question.id, numero: g.index + 1, src }); setFailed(true); setPlaying(false); } };
     // Saut au refrain (même morceau déjà chargé) : on se replace sans recharger l'audio.
     const sameLoaded = el.dataset.src === src && el.readyState >= 1;
     if (sameLoaded) begin(); else el.addEventListener("loadedmetadata", begin, { once: true });
@@ -116,23 +116,20 @@ function useAudioDeck(g: BlindViewData, enabled: boolean) {
   return { element, blocked, playing, failed, muted, setMuted, unlocked, unlock };
 }
 
-/** Bouton « Activer le son » + coupure du son + annonces d'état, pour les écrans qui jouent l'audio. */
+/** Annonces d'état de l'audio (lecteurs d'écran) ; le message visible « son bloqué / coupé » est l'avertissement de l'en-tête (`DeckWarning`). */
 function SoundControls({ deck }: { deck: ReturnType<typeof useAudioDeck> }) {
-  const ref = useRef<HTMLDivElement>(null);
-  useEffect(() => { if (deck.blocked) ref.current?.querySelector("button")?.focus(); }, [deck.blocked]);
+  return <p role="status" aria-live="polite" className={deck.failed ? "ds-t-body bt-warn" : "sr-only"}>{deck.failed ? tb.audioError : deck.playing ? tb.listening : ""}</p>;
+}
+
+/** Avertissement en haut de l'écran qui joue la musique : son bloqué par le navigateur ou coupé ; un toucher/clic le règle. */
+function DeckWarning({ deck }: { deck: ReturnType<typeof useAudioDeck> }) {
+  const s = useSoundState();
+  const blocked = !deck.unlocked || deck.blocked || !s.unlocked;
+  if (!blocked && !deck.muted && !s.muted) return null;
   return (
-    <div ref={ref} className="bt-actions">
-      {(!deck.unlocked || deck.blocked) && (
-        <Button onClick={deck.unlock}>
-          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="M4 9v6h4l5 4V5L8 9zM16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" /></svg>
-          {tb.enableSound}
-        </Button>
-      )}
-      {deck.unlocked && !deck.blocked && <Button variant="ghost" aria-pressed={deck.muted} onClick={() => deck.setMuted(!deck.muted)}>{deck.muted ? tb.unmute : tb.mute}</Button>}
-      <p role="status" aria-live="polite" className={deck.blocked || deck.failed ? "ds-t-body bt-warn" : "sr-only"}>
-        {deck.failed ? tb.audioError : deck.blocked ? tb.soundBlocked : deck.playing ? tb.listening : ""}
-      </p>
-    </div>
+    <button type="button" className="snd-warn" role="status" onClick={() => { deck.unlock(); deck.setMuted(false); setMuted(false); }}>
+      <span aria-hidden>🔇</span> {blocked ? t.soundBlocked : t.soundMuted}
+    </button>
   );
 }
 
@@ -152,7 +149,7 @@ function SpeedSummary({ view, g, scroll }: { view: RoomView; g: BlindViewData; s
           const first = k === 0 && !none && r.ok;
           return (
             <ResultRow key={r.playerId} rank={none ? "–" : k + 1} avatar={p.avatar} name={p.pseudo} first={first} off={none} me={r.playerId === view.you.playerId}
-              meta={<>{first && <>⚡ {tb.firstShort} · </>}{none ? tb.noReply : fmtSec(r.ms!)}</>}
+              meta={<>{none ? tb.noReply : fmtSec(r.ms!)}{r.gain ? ` · +${r.gain} ${tq.points}` : ""}</>}
               pill={none ? undefined : <span aria-label={r.ok ? tb.right : tb.wrong}>{r.ok ? "✓" : "✗"}</span>} bad={!none && !r.ok} />
           );
         })}
@@ -230,15 +227,6 @@ function BlindScreen({ view, g, big, timerSlot }: { view: RoomView; g: BlindView
       })}
     </Choices>
   );
-  const verdict = isPlayer && afterQ && !summary && (
-    <Verdict ok={ok}>
-      <span>{ok ? tb.right : tb.wrong}</span>
-      {ok && rank === 0 && <span>⚡ {tb.first}</span>}
-      {me && (me.ms === null ? <span>{tb.noAnswer}</span> : <span>{fmtSec(me.ms)}</span>)}
-      <span>+{g.gain ?? 0} {tb.points}</span>
-    </Verdict>
-  );
-
   let body: ReactNode;
   if (summary && showAnswer) {
     body = <SpeedSummary view={view} g={g} scroll={big} />;
@@ -264,8 +252,6 @@ function BlindScreen({ view, g, big, timerSlot }: { view: RoomView; g: BlindView
             )}
           </div>
         </div>
-        {verdict}
-        {isPlayer && showAnswer && choices}
       </>
     );
   } else if (afterQ && isPlayer) {
@@ -312,7 +298,7 @@ function BlindScreen({ view, g, big, timerSlot }: { view: RoomView; g: BlindView
     return (
       <Screen code={view.code} roomLabel={t.roomLabel} title={`${theme} · ${counter}`}
         timer={timing ? <Timer {...timerProps} variant="ring" size="max(44px, calc(60 * var(--s)))" /> : undefined}
-        tools={plays ? <SoundWarning /> : undefined}>
+        tools={plays ? <DeckWarning deck={deck} /> : undefined}>
         {content}
       </Screen>
     );
@@ -320,7 +306,7 @@ function BlindScreen({ view, g, big, timerSlot }: { view: RoomView; g: BlindView
   const pill = timing ? <Timer {...timerProps} variant="pill" /> : null;
   return (
     <div className="ds-screen">
-      <div className="bt-meta"><span className="ds-t-small bt-soft">{counter}</span>{isPlayer && view.mode === "distance" && <SoundWarning />}{pill && (timerSlot ? createPortal(pill, timerSlot) : pill)}</div>
+      <div className="bt-meta"><span className="ds-t-small bt-soft">{counter}</span>{isPlayer && view.mode === "distance" && <DeckWarning deck={deck} />}{pill && (timerSlot ? createPortal(pill, timerSlot) : pill)}</div>
       <main className="ds-body">
         {content}
       </main>

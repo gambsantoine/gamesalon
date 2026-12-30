@@ -9,12 +9,12 @@ describe("sons du quiz", () => {
     expect(names(null, s())).toEqual([]);
     expect(names(s(), s())).toEqual([]);
   });
-  it("intro, go, résultat, récap", () => {
-    expect(names(s({ qkey: "q0#0", phase: "summary" }), s())).toEqual(["intro"]);
-    expect(names(s(), s({ phase: "question" }))).toEqual(["go"]);
+  it("ni intro ni « go », résultat, récap", () => {
+    expect(names(s({ qkey: "q0#0", phase: "summary" }), s())).toEqual([]);
+    expect(names(s(), s({ phase: "question" }))).toEqual([]);
     expect(names(s({ phase: "question" }), s({ phase: "reveal", verdict: "right" }))).toEqual(["timeUp", "right"]);
     expect(names(s({ phase: "question" }), s({ phase: "reveal", verdict: "wrong" }))).toEqual(["timeUp", "wrong"]);
-    expect(names(s({ phase: "question" }), s({ phase: "reveal", verdict: "right", first: true }))).toEqual(["timeUp", "right", "first"]);
+    expect(names(s({ phase: "question" }), s({ phase: "reveal", verdict: "right", first: true }))).toEqual(["timeUp", "right"]);
     expect(names(s({ phase: "reveal" }), s({ phase: "summary" }))).toEqual(["recap"]);
   });
   it("pas de rattrapage en arrivant en cours de partie", () => {
@@ -28,9 +28,9 @@ describe("sons du quiz", () => {
 
 describe("sons du blind test", () => {
   const b = (o: Partial<SoundSnap> = {}) => s({ kind: "blind", ...o });
-  it("pas de « go » : la musique démarre ; intro seulement au 1er morceau (depuis le salon)", () => {
+  it("pas de « go » : la musique démarre ; aucun son d’intro non plus au 1er morceau", () => {
     expect(names(b(), b({ phase: "question" }))).toEqual([]);
-    expect(names(s({ quiz: false, phase: "", qkey: "" }), b())).toEqual(["intro"]);
+    expect(names(s({ quiz: false, phase: "", qkey: "" }), b())).toEqual([]);
   });
   it("reveal → morceau suivant directement en écoute : aucun son d'intro", () => {
     expect(names(b({ phase: "reveal" }), b({ qkey: "q2#1", phase: "question" }))).toEqual([]);

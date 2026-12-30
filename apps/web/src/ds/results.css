@@ -1,6 +1,7 @@
 /* Résultats finaux : podium du Top 3 + liste du reste. Unité unique --s, planchers lisibles. */
 @media (min-width: 768px) { .res { padding-top: calc(56 * var(--s)); } } /* place du bandeau « activer le son » */
 .res { display: flex; flex-direction: column; flex: 1; min-height: 0; width: 100%; max-width: var(--ds-content); margin-inline: auto; gap: calc(14 * var(--s)); color: var(--ds-text); }
+.res[data-solo="true"] { justify-content: center; }
 .res ol { list-style: none; margin: 0; padding: 0; }
 .res-name { min-width: 0; overflow-wrap: anywhere; font-family: "Bricolage Grotesque", system-ui, sans-serif; font-weight: 800; line-height: 1.12; }
 

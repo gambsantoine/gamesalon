@@ -10,7 +10,7 @@ import { conn } from "./net";
 import { Button } from "./ds";
 import { GAMES, GameCard, Games, Hint, Wizard } from "./ds/form";
 import { Recap } from "./ds/pick";
-import { StageRoom, gameLabel, useChoosing, useDraftSync } from "./display";
+import { StageRoom, gameLabel, useChoosing, useDraftSync, useOpenCategory } from "./display";
 import { ConfirmModal, useDialog } from "./Modal";
 import { useLayout } from "./ds";
 import { Icon, IconButton } from "./ds/shell";
@@ -50,12 +50,13 @@ export function PhaseBanner({ view, text }: { view: RoomView; text?: string | nu
 }
 
 /** Fin de partie : points de la partie (locaux) et score global de la room. Podium + classement. */
-export function Results({ view }: { view: RoomView }) {
+/** `hideRanking` : téléphone avec une TV ou un animateur (le classement est sur le grand écran). */
+export function Results({ view, hideRanking }: { view: RoomView; hideRanking?: boolean }) {
   // « Qui est le plus… ? » ne compte pas de points : pas de classement à zéro.
   if (view.game?.id === "whoismost") return <p className="ds-t-title ds-display" style={{ margin: 0, textAlign: "center" }}>Partie terminée</p>;
   const qv = view.game?.view as QuizViewData | undefined;
   const end = undercoverEnd(view) ?? werewolfEnd(view);
-  return <FinalRanking rows={resultRows(view, qv?.rights, qv?.total).map((r) => ({ ...r, tag: end?.tags[r.id] }))} headline={end?.headline} />;
+  return <FinalRanking rows={resultRows(view, qv?.rights, qv?.total).map((r) => ({ ...r, tag: end?.tags[r.id] }))} headline={end?.headline} hideRanking={hideRanking} />;
 }
 
 /** Réactions flottantes affichées sur l'écran principal (TV ou écran unique). */
@@ -146,6 +147,7 @@ function WideWizard({ view, quiz, onClose }: { view: RoomView; quiz: ReturnType<
   const wwCheck = checkPick(wwo.o.composition, groupSize);
   const lobbyBlocked = (isWw && groupSize < 5) || (isUyw && (groupSize < 3 || groupSize > 10)) || (pick === "undercover" && (groupSize < 3 || groupSize > 12));
   const title = isWw && step > 1 ? [twp.cardsTitle, twp.settingsTitle, twp.recapTitle][step - 2]! : step === 1 ? "Choisis un jeu" : step === 3 ? (isBlind ? tb.settings : "Quiz : réglages") : isWho ? tw.chooseMode : isBlind ? "Blind test : choisis une playlist" : "Quiz : choisis un thème";
+  const [category, setCategory] = useOpenCategory(); // « Retour » dans une catégorie de thèmes : retour à la liste des catégories
   const wwNext = step === 4
     ? <Button className="ww-launch" onClick={launch}>{twp.launch}</Button>
     : <Button disabled={step === 1 ? lobbyBlocked : step === 2 && !wwCheck.ok} onClick={() => setStep((step + 1) as 2 | 3 | 4)}>{[twp.next.cards, twp.next.settings, twp.next.recap][step - 1]}</Button>;
@@ -155,7 +157,7 @@ function WideWizard({ view, quiz, onClose }: { view: RoomView; quiz: ReturnType<
       ? <Button disabled={isWho && groupSize < 3} onClick={() => (isBlind || isWho ? launch() : setStep(3))}>{isBlind ? `${tb.launch} ›` : isWho ? `${tw.launch} ›` : `Sélectionner ${themeName} ›`}</Button>
       : <Button onClick={launch}>{isBlind ? `${tb.launch} ›` : "Lancer le quiz ›"}</Button>;
   return (
-    <Wizard boxRef={box} steps={steps} now={step - 1} title={title} onClose={onClose} onBack={step === 1 ? onClose : () => setStep((step - 1) as 1 | 2 | 3)} next={next}
+    <Wizard boxRef={box} steps={steps} now={step - 1} title={title} onClose={onClose} onBack={step === 1 ? onClose : step === 2 && category && !isWho ? () => setCategory(null) : () => setStep((step - 1) as 1 | 2 | 3)} next={next}
       skin={isWw && step >= 2 ? "ww" : undefined} aside={isWw && step === 2 ? <><WwCardsTools o={wwo.o} set={wwo.set} n={groupSize} /><WwTotal c={wwCheck} n={groupSize} /></> : undefined}
       note={isWw ? (step === 1 ? (groupSize < 5 ? twp.tooFew(groupSize) : twp.playersIn(groupSize)) : step === 2 ? wwCardsNote(wwCheck, groupSize) : step === 3 ? twp.settingsNote : twp.recapNote) : undefined}>
       {step === 1 && <Games>{GAMES.filter((g) => view.games.includes(g.id)).map((g) => <GameCard key={g.id} g={g} on={pick === g.id} onPick={() => setPick(g.id)} />)}</Games>}
@@ -282,6 +284,16 @@ export const useWide = () => useLayout() === "wide";
  * Affichage principal plein écran : TV, écran de l'animateur (mode host) ou écran de chacun en distanciel.
  * `corners` = icônes d'angle (verrou, quitter), `children` = contrôles de la barre du bas.
  */
+/** Bannière du grand écran : l'hôte ne répond plus, la room va être fermée (compte à rebours). */
+const HOST_WARN_S = 15;
+function HostAwayBanner({ closeAt }: { closeAt: number }) {
+  const [, tick] = useState(0);
+  useEffect(() => { const id = setInterval(() => tick((n) => n + 1), 500); return () => clearInterval(id); }, []);
+  const left = Math.max(0, Math.ceil((closeAt - conn.serverNow()) / 1000));
+  if (left > HOST_WARN_S) return null; // l'avertissement n'apparaît que sur les dernières secondes
+  return <div className="host-away" role="alert">{t.hostAway.replace("{n}", String(left))}</div>;
+}
+
 export function DisplayRoom({ view, status, corners, children }: { view: RoomView; status: string; corners?: ReactNode; children?: ReactNode }) {
-  return (<><EmojiLayer players={view.players} /><StageRoom view={view} status={status} corners={corners}>{children}</StageRoom></>);
+  return (<>{view.hostCloseAt && view.you.role !== "host" && <HostAwayBanner closeAt={view.hostCloseAt} />}<EmojiLayer players={view.players} /><StageRoom view={view} status={status} corners={corners}>{children}</StageRoom></>);
 }

@@ -12,7 +12,7 @@ import { AnswerCard, AnswerGrid, QuizMeta, QuizNote, RankList, Verdict, WaitPane
 
 /** Ce que le quiz envoie à chaque rôle (voir `quizGame.view`). */
 export interface QuizViewData {
-  index: number; total: number; phase: "intro" | "question" | "reveal" | "summary" | "done"; summaryMs?: number; revealMs?: number; speeds?: { playerId: string; ms: number | null; ok: boolean }[]; seconds: number; introMs: number; startedAt: number; endsAt: number;
+  index: number; total: number; phase: "intro" | "question" | "reveal" | "summary" | "done"; summaryMs?: number; revealMs?: number; speeds?: { playerId: string; ms: number | null; ok: boolean; gain?: number }[]; seconds: number; introMs: number; startedAt: number; endsAt: number;
   question: { id: string; text: string; image?: string; choices: Choice[]; choiceCount: number; multiple: boolean; correct?: number[] };
   answered: number; players: number; rights: Record<string, number>; finished: boolean;
   counts?: number[]; answeredIds?: string[];
@@ -25,7 +25,7 @@ export const tq = {
   right: "Bonne réponse !", wrong: "Raté", partial: "Partiel", points: "pts", voters: "votes", multiple: "Plusieurs réponses possibles",
   skip: "Passer le minuteur", showOptions: "Afficher les options", reading: "Lis bien la question… les réponses arrivent", next: "Question suivante", seeResults: "Voir les résultats",
   theme: "Thème", allThemes: "Tous les thèmes", count: "Nombre de questions", seconds: "Temps par question",
-  rights: "Bonnes réponses", speedTitle: "Qui a répondu, et à quelle vitesse ?", noReply: "n'a pas répondu",
+  rights: "Bonnes réponses", speedTitle: "Les plus rapides", noReply: "n'a pas répondu",
 };
 
 /** Chrono du quiz : `head` = anneau (grand écran) ou pastille (téléphone), à mettre dans l'en-tête ; `bar` = barre fine. */
@@ -38,9 +38,12 @@ export function QuizTimer({ g, part = "head" }: { g: QuizViewData; part?: "head"
 }
 
 /** Avertissement visible seulement si le son est bloqué par le navigateur ou coupé ; un toucher/clic le règle. */
-export function SoundWarning() {
+export function SoundWarning({ toggle }: { toggle?: boolean }) {
   const { muted, unlocked } = useSoundState();
-  if (unlocked && !muted) return null;
+  if (unlocked && !muted) {
+    // `toggle` : en distanciel le téléphone est le seul écran, on garde un bouton pour couper le son.
+    return toggle ? <button type="button" className="snd-warn" data-on onClick={() => setMuted(true)} aria-label="Couper le son"><span aria-hidden>🔊</span></button> : null;
+  }
   return (
     <button type="button" className="snd-warn" role="status" onClick={() => { unlockAudio(); setMuted(false); }}>
       <span aria-hidden>🔇</span> {muted ? t.soundMuted : t.soundBlocked}
@@ -65,12 +68,12 @@ export function quizStatus(view: RoomView): string | null {
 export const fmtSec = (ms: number) => `${(ms / 1000).toFixed(1).replace(".", ",")} s`;
 
 /** Qui a répondu, et à quelle vitesse : même liste sur tous les écrans (`auto` = défilement automatique sur la TV). */
-export function SpeedBoard({ view, rows, title = tq.speedTitle, auto }: { view: RoomView; rows: { playerId: string; ms: number | null; ok: boolean }[]; title?: string; auto?: boolean }) {
+export function SpeedBoard({ view, rows, title = tq.speedTitle, auto }: { view: RoomView; rows: { playerId: string; ms: number | null; ok: boolean; gain?: number }[]; title?: string; auto?: boolean }) {
   const items = rows.flatMap((r, k) => {
     const p = view.players.find((x) => x.playerId === r.playerId);
     if (!p) return [];
     const none = r.ms === null;
-    return [{ id: r.playerId, rank: none ? "–" : String(k + 1), avatar: p.avatar, name: p.pseudo, value: none ? "—" : fmtSec(r.ms!), ok: none ? undefined : r.ok, first: k === 0 && !none, me: r.playerId === view.you.playerId, off: none }];
+    return [{ id: r.playerId, rank: none ? "–" : String(k + 1), avatar: p.avatar, name: p.pseudo, value: none ? "—" : fmtSec(r.ms!), gain: r.gain ? `+${r.gain} ${tq.points}` : undefined, ok: none ? undefined : r.ok, first: k === 0 && !none, me: r.playerId === view.you.playerId, off: none }];
   });
   return (
     <div className="dq-col">
@@ -141,7 +144,7 @@ function PhoneQuiz({ view, g, timerSlot }: { view: RoomView; g: QuizViewData; ti
   const title = ok ? tq.right : part ? tq.partial : tq.wrong;
   const counter = `${tq.question} ${g.index + 1}/${g.total}`;
   const mine = (g.speeds ?? []).find((x) => x.playerId === view.you.playerId);
-  const sound = !mainScreen && isPlayer ? <SoundWarning /> : null; // distanciel : ce téléphone est le seul écran
+  const sound = !mainScreen && isPlayer ? <SoundWarning toggle /> : null; // distanciel : ce téléphone est le seul écran
   const top = (
     <div className="flex shrink-0 items-center justify-between gap-2">
       <QuizMeta tag={q.multiple ? tq.multiple : undefined}>{counter}</QuizMeta>{sound}

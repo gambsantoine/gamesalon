@@ -16,7 +16,7 @@ export const Sub = ({ children, role }: { children: ReactNode; role?: "status" }
 
 /** Règles numérotées. */
 export const Steps = ({ items }: { items: readonly string[] }) => (
-  <ol className="ds-steps">{items.map((l, i) => <li key={i}><b>{i + 1}.</b><span>{l}</span></li>)}</ol>
+  <ol className="ds-steps">{items.map((l, i) => <li key={i}><b aria-hidden>{i + 1}</b><span>{l}</span></li>)}</ol>
 );
 
 export interface RowItem { id: string; avatar?: string; name: string; tags?: { text: string; tone?: "lime" | "pink" }[]; tick?: boolean; on?: boolean; dim?: boolean; onClick?: () => void }
@@ -63,10 +63,6 @@ export function TextArea({ value, onChange, onSubmit, placeholder, send, max, hi
       <div className="ds-entry-row"><span className="ds-t-small" style={{ color: "var(--ds-soft)" }}>{hint}</span><Button type="submit" disabled={!value.trim()}>{send}</Button></div>
     </form>
   );
-}
-
-export function SelectField({ value, onChange, label, children }: { value: string; onChange: (v: string) => void; label: string; children: ReactNode }) {
-  return <div className="ds-entry"><select className="ds-field" value={value} onChange={(e) => onChange(e.target.value)} aria-label={label} style={{ fontWeight: 700 }}>{children}</select></div>;
 }
 
 /** Zone de largeur bornée pour un composant plein-largeur (carte secrète…). */

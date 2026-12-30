@@ -222,7 +222,7 @@ export const quizGame: GameModule<QuizConfig | undefined, QuizState> & { start(s
     // Vitesse de réponse (ms après l'apparition des options), des plus rapides aux non-répondants ; à la révélation seulement.
     const speeds = revealed ? state.players.map((id) => {
       const a = state.answers[id];
-      return { playerId: id, ms: a ? Math.max(0, a.at - state.startedAt) : null, ok: state.result?.correct[id] ?? false };
+      return { playerId: id, ms: a ? Math.max(0, a.at - state.startedAt) : null, ok: state.result?.correct[id] ?? false, gain: state.result?.gain[id] ?? 0 };
     }).sort((x, y) => (x.ms ?? Infinity) - (y.ms ?? Infinity)) : undefined;
     const me = playerId && state.players.includes(playerId) ? {
       iAnswered: !!state.answers[playerId], myChoices: state.answers[playerId]?.choices ?? [],

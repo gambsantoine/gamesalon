@@ -80,7 +80,7 @@ export function WaitPanel({ title, sub }: { title: string; sub?: string }) {
   );
 }
 
-export interface RankItem { id: string; rank: string; avatar: string; name: string; value: string; ok?: boolean; first?: boolean; me?: boolean; off?: boolean }
+export interface RankItem { id: string; rank: string; avatar: string; name: string; value: string; gain?: string; ok?: boolean; first?: boolean; me?: boolean; off?: boolean }
 /** Classement : le pseudo passe à la ligne, la liste défile (`auto` = défilement automatique sur la TV). */
 export function RankList({ rows, auto }: { rows: RankItem[]; auto?: boolean }) {
   const ref = useRef<HTMLOListElement>(null);
@@ -90,7 +90,7 @@ export function RankList({ rows, auto }: { rows: RankItem[]; auto?: boolean }) {
       {rows.map((r) => (
         <li key={r.id} className="dq-row" data-first={r.first ? "true" : undefined} data-me={r.me ? "true" : undefined} data-off={r.off ? "true" : undefined}>
           <b>{r.rank}</b><Avatar seed={r.avatar} size={40} /><span className="dq-name">{r.name}</span>
-          <span className="dq-val">{r.value}</span>
+          <span className="dq-val">{r.value}{r.gain && <small className="dq-gain">{r.gain}</small>}</span>
           {r.ok === undefined ? <span /> : <span role="img" aria-label={r.ok ? "bonne réponse" : "mauvaise réponse"} className="dq-ok" data-ko={r.ok ? undefined : "true"}>{r.ok ? "✓" : "✗"}</span>}
         </li>
       ))}

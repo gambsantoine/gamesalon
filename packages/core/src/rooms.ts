@@ -7,9 +7,9 @@ import { PSEUDO_MAX, PSEUDO_MIN, SUGGEST_MAX_EACH, SUGGEST_MAX_LEN, SUGGEST_MAX_
 export const ROOM_TTL_MS = 30 * 60 * 1000;
 /** Un joueur sans signe de vie depuis ce délai est marqué « absent » (le serveur ping toutes les 3 s). */
 export const ABSENT_AFTER_MS = 10 * 1000;
-/** Hôte injoignable : la room est fermée après 30 s sans nouvelles (écran de l'hôte ou téléphone). */
-export const HOST_GRACE_HOST_MODE_MS = 30 * 1000;
-export const HOST_GRACE_MS = 30 * 1000;
+/** Hôte injoignable : la room est fermée après 45 s sans nouvelles (écran de l'hôte ou téléphone). */
+export const HOST_GRACE_HOST_MODE_MS = 45 * 1000;
+export const HOST_GRACE_MS = 45 * 1000;
 export const DEFAULT_CAPACITY = 24;
 
 /** Etat d'une room sérialisable (JSON) : base de la reprise après redémarrage du serveur (OPS-01). */
@@ -458,7 +458,10 @@ export class RoomManager {
       .filter((p) => this.isPlayer(room, p))
       .map(({ playerId, pseudo, avatar, score, wins, present }) => ({ playerId, pseudo, avatar, score, wins, present }));
     const effRole: Role = role === "player" && playerId && room.hostId === playerId ? "host" : role;
+    const host = room.hostId ? room.players.get(room.hostId) : undefined;
+    const hostCloseAt = host && !host.present ? host.lastSeen + (room.mode === "host" ? HOST_GRACE_HOST_MODE_MS : HOST_GRACE_MS) : undefined;
     return {
+      ...(hostCloseAt ? { hostCloseAt } : {}),
       roomId: room.roomId, code: room.code, mode: room.mode, phase: room.phase,
       locked: room.locked, hostId: room.hostId, selectedGame: room.selectedGame, choosing: room.choosing, players,
       ...(room.phase === "lobby" ? { suggest: { mine: playerId ? room.suggestions.get(playerId)?.length ?? 0 : 0, total: [...room.suggestions.values()].reduce((n, l) => n + l.length, 0), max: SUGGEST_MAX_EACH } } : {}),

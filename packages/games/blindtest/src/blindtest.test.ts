@@ -138,7 +138,7 @@ describe("blindtest : vues (anti-triche)", () => {
     const t = s.tracks[0]!;
     const d = g.view(s, "display") as { audio?: { src: string; start: number; end: number }; question: { choices: unknown[] } };
     expect(d.question.choices).toHaveLength(4);
-    expect(d.audio).toEqual({ src: `/api/audio/${s.tokens[0]}`, start: 0, end: t.seconds });
+    expect(d.audio).toEqual({ src: `/api/audio/${s.tokens[0]}`, start: 1, end: 1 + t.seconds });
     expect(d.audio!.src).not.toMatch(/https?:|itunes/);
     expect((g.view(s, "player", "a") as { audio?: unknown }).audio).toBeUndefined();
     expect((g.view(s, "host", "a") as { audio?: unknown }).audio).toBeUndefined();
@@ -167,8 +167,8 @@ describe("blindtest : vues (anti-triche)", () => {
       expect(v.question.correct).toEqual(t.correct);
       expect(v.track).toEqual({ title: t.title, artist: t.artist, cover: `/api/audio/${s.tokens[0]}/cover` });
       expect(v.counts.reduce((x, y) => x + y, 0)).toBe(1);
-      expect(v.speeds[0]).toEqual({ playerId: "a", ms: 800, ok: true });
-      expect(v.speeds[1]).toEqual({ playerId: "b", ms: null, ok: false });
+      expect(v.speeds[0]).toEqual({ playerId: "a", ms: 800, ok: true, gain: expect.any(Number) });
+      expect(v.speeds[1]).toEqual({ playerId: "b", ms: null, ok: false, gain: 0 });
       expect(JSON.stringify(v)).not.toContain("itunes");
     }
     expect((g.view(s, "player", "a") as { correct: boolean }).correct).toBe(true);

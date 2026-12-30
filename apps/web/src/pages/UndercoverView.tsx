@@ -1,11 +1,12 @@
 import { useEffect, useState } from "react";
+import { createPortal } from "react-dom";
 import type { RoomView } from "@canape/core";
 import { conn } from "../net";
 import { t, tx } from "../i18n";
 import { Avatar } from "../avatar";
 import { Timer } from "../Timer";
 import { Button, SecretCard, PlayerList, useLayout } from "../ds";
-import { Lead, Rows, Scene, SelectField, Slot, Steps, Sub, TextEntry, type RowItem } from "../ds/undercover";
+import { Lead, Rows, Scene, Slot, Steps, Sub, TextEntry, type RowItem } from "../ds/undercover";
 
 /**
  * « Undercover » : un mot secret par joueur, indices à tour de rôle, discussion, vote d'élimination.
@@ -44,7 +45,7 @@ export function undercoverStatus(view: RoomView): string | null {
 
 const header = (g: UndercoverViewData) => `🕵️ ${tx.gameName} · ${fill(tx.round, { n: g.round + 1 })}`;
 
-function PhaseTimer({ g, variant }: { g: UndercoverViewData; variant: "ring" | "bar" }) {
+function PhaseTimer({ g, variant }: { g: UndercoverViewData; variant: "ring" | "bar" | "pill" }) {
   if (g.endsAt <= 0) return null;
   return <Timer endsAt={g.endsAt} totalMs={Math.max(1, g.endsAt - g.startedAt)} size="max(3rem, calc(64 * var(--s)))" active tone={g.phase === "clues" || g.phase === "vote" ? "active" : "passive"} variant={variant} />;
 }
@@ -135,7 +136,7 @@ function Play({ view, g, remote }: { view: RoomView; g: UndercoverViewData; remo
   const count = (s: string) => !remote && <Sub>{s}</Sub>; // sur grand écran la barre d'état du bas donne déjà le compte
   let body: React.ReactNode = null;
   if (g.phase === "roles") body = <>
-    <Lead title={tx.look} tone="lime"><Sub>{tx.lookSub}</Sub></Lead>
+    <Sub>{tx.lookSub}</Sub>
     <Steps items={tx.intro} />
     {count(fill(tx.seenWait, { n: g.readyCount, total: g.total }))}
   </>;
@@ -153,10 +154,7 @@ function Play({ view, g, remote }: { view: RoomView; g: UndercoverViewData; remo
       {remote
         ? <Rows items={roster(view, g, candidates, { onPick: vote })} />
         : <>
-          <SelectField value={sel} onChange={setSel} label={tx.voteTitle}>
-            <option value="">{tx.votePick}</option>
-            {candidates.map((id) => <option key={id} value={id}>{player(view, id)?.pseudo ?? "?"}</option>)}
-          </SelectField>
+          <Rows items={roster(view, g, candidates, { focus: sel || null, onPick: setSel })} />
           <Button disabled={!sel} onClick={() => vote(sel)}>{tx.voteSend}</Button>
         </>}
     </>;
@@ -194,10 +192,11 @@ function Watch({ view, g }: { view: RoomView; g: UndercoverViewData }) {
 }
 
 /** `big` = écran principal (TV, PC, distanciel) ; sinon téléphone. */
-export function UndercoverView({ view, big }: { view: RoomView; big?: boolean; timerSlot?: HTMLElement | null }) {
+export function UndercoverView({ view, big, timerSlot }: { view: RoomView; big?: boolean; timerSlot?: HTMLElement | null }) {
   const g = dataOf(view);
   if (!g) return null;
-  if (!big) return <Play view={view} g={g} />;
+  // Téléphone : le chrono (secondes) va dans l'en-tête de la room, comme pour les autres jeux ; la barre reste sous le titre.
+  if (!big) return <><Play view={view} g={g} />{timerSlot && g.endsAt > 0 && createPortal(<PhaseTimer g={g} variant="pill" />, timerSlot)}</>;
   // Joueur sur grand écran (PC, tablette, distanciel, hôte qui joue) : il agit ici, sa TV ne montre aucun secret.
   const mustAct = g.me !== undefined && ((g.phase === "roles" && !g.iReady) || g.myTurn || (g.phase === "vote" && g.me.alive && !g.iVoted) || g.iGuess);
   return mustAct ? <Play view={view} g={g} remote /> : <Watch view={view} g={g} />;

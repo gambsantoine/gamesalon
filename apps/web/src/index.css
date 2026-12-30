@@ -120,5 +120,8 @@ html.room-lock input, html.room-lock textarea { -webkit-user-select: text; user-
 
 /* Avertissement son bloqué / coupé (remplace le bouton son). */
 .snd-warn { margin-inline-start: 10px; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 4px 12px; border: 2px solid #FFB43D; border-radius: 24px; line-height: 1.15; text-align: left; background: #271E5E; color: #FFB43D; font-weight: 800; font-size: max(13px, calc(15 * var(--s))); cursor: pointer; animation: timer-pulse 2s ease-in-out infinite; }
+.snd-warn[data-on] { border-color: var(--ds-line, #3A2E80); color: #fff; animation: none; padding-inline: 10px; }
+.host-away { position: fixed; top: calc(16 * var(--s)); left: 50%; transform: translateX(-50%); z-index: 60; padding: calc(10 * var(--s)) calc(24 * var(--s)); border: 3px solid #FFB43D; border-radius: 999px; background: #271E5E; color: #FFB43D; font-weight: 800; font-size: max(16px, calc(28 * var(--s))); text-align: center; animation: timer-pulse 1.5s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .host-away { animation: none; } }
 @media (prefers-reduced-motion: reduce) { .snd-warn { animation: none; } }
 .ds-head-left { flex-wrap: wrap; row-gap: 4px; } /* « Son bloqué » passe sous le code de room quand l’en-tête est étroit */

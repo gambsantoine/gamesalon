@@ -106,6 +106,8 @@ export interface RoomView {
   /** Étape du choix en cours chez l'hôte (null = aucun choix en cours) et thème survolé le cas échéant. Éphémère. */
   choosing: ChoosingState | null;
   players: PlayerInfo[];
+  /** Hôte injoignable : heure serveur (ms) où la room sera fermée s'il ne revient pas. Absent sinon. */
+  hostCloseAt?: number;
   /** Lobby : questions proposées par les joueurs (jamais leur auteur) ; `mine` = celles du destinataire. */
   suggest?: { mine: number; total: number; max: number };
   you: { role: "display" | "host" | "player"; playerId?: string };

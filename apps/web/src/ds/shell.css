@@ -35,11 +35,15 @@
 /* Téléphone, en partie : en-tête de la salle (avatar + code à gauche, outils à droite), puis le jeu en plein cadre. */
 .sh-phonebar { display: flex; flex: none; align-items: center; justify-content: space-between; gap: 4px 8px; min-height: var(--ds-tap); }
 .sh-phonebar-id, .sh-phonebar-tools { display: flex; align-items: center; gap: 8px; }
-.sh-phonebar-tools { gap: 2px; flex-wrap: wrap; justify-content: flex-end; }
+.sh-phonebar-tools { gap: 2px; flex-wrap: nowrap; flex: none; justify-content: flex-end; }
+.sh-phonebar-id { min-width: 0; }
+/* Une seule ligne : l'avatar (déjà dans l'en-tête hors partie) s'efface sous 430 px pour laisser la place au chrono et aux boutons. */
+@media (max-width: 430px) { .sh-phonebar .sh-me, .sh-phonebar .sh-rl { display: none; } } /* le code seul suffit : « Room » est déjà connu */
 .sh-me { display: inline-flex; flex: none; overflow: hidden; border-radius: 50%; line-height: 0; box-shadow: 0 0 0 3px var(--ds-lime); }
 /* Téléphone, hors partie : réactions (et actions du lobby de l'hôte) sous le contenu. */
-.sh-phone-foot { flex: none; display: grid; gap: 8px; padding: 6px 16px 0; border-top: 2px solid var(--ds-card); }
-.sh-phone-foot > .sh-anchor { justify-self: end; }
+.sh-phone-foot { flex: none; display: grid; grid-template-columns: minmax(0, 1fr); box-sizing: border-box; width: 100%; gap: 10px; padding: 10px 16px max(10px, env(safe-area-inset-bottom)); border-top: 2px solid var(--ds-card); }
+.sh-phone-foot .flex > .ds-btn, .sh-phone-foot .flex > button { min-width: 0; padding-inline: 10px; }
+.sh-phone-foot .sh-anchor { margin-left: auto; }
 .sh-row { display: flex; flex: none; align-items: center; justify-content: space-between; gap: 8px; }
 .sh-bar[data-solo="true"] { width: fit-content; margin-left: auto; padding-left: calc(14 * var(--s)); }
 @media (max-width: 359px) { .sh-me { display: none; } }

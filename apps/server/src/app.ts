@@ -136,6 +136,8 @@ export function createApp(opts: AppOptions) {
       }
     } catch (e) {
       const err = e instanceof AudioError ? e : new AudioError(502, "audio_unavailable");
+      // Morceau introuvable / illisible : on l'écrit en console pour pouvoir l'identifier et le corriger.
+      console.error(`[blindtest] ${cover ? "pochette" : "musique"} introuvable (${err.status} ${err.code}) : « ${found.title} » — ${found.artist}`, JSON.stringify(found.source));
       if (!cover && err.status !== 503) skipUnavailable(found.roomId, token); // le morceau est sauté proprement
       return fail(err.status as 413 | 502 | 503 | 504, err.code);
     }

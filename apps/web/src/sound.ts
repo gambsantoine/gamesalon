@@ -49,7 +49,7 @@ export function useSoundState() {
 }
 
 // ---- Effets ponctuels : durée plafonnée et coupure à chaque changement d'état ---------------------------------------
-const MAX_SFX_S = 3, FADE_S = 0.25;
+const MAX_SFX_S = 1.5, FADE_S = 0.25;
 interface Live { stop: () => void; gain: GainNode }
 const live = new Set<Live>();
 function track(s: AudioBufferSourceNode, gain: GainNode) {
@@ -211,13 +211,11 @@ export function soundsFor(prev: SoundSnap | null, next: SoundSnap): Cue[] {
   if (prev.quiz && next.roomPhase === "results" && prev.roomPhase !== "results") return [{ sound: "fanfare", delay: 0 }];
   if (!next.quiz) return [];
   if (next.phase === "done" && prev.phase !== "done") return [{ sound: "fanfare", delay: 0 }];
-  if (!prev.quiz) return next.phase === "intro" ? [{ sound: "intro", delay: 0 }] : []; // depuis le salon : intro du 1er morceau/question ; sinon pas de rattrapage
-  if (next.qkey !== prev.qkey) return next.phase === "intro" ? [{ sound: "intro", delay: 0 }] : [];
+  if (!prev.quiz || next.qkey !== prev.qkey) return []; // pas de son au début d'une question (lecture, avant les réponses) ni de rattrapage
   if (next.phase === prev.phase) return [];
-  if (prev.phase === "intro" && next.phase === "question") return next.kind === "blind" ? [] : [{ sound: "go", delay: 0 }]; // blind : la musique démarre
+  if (prev.phase === "intro" && next.phase === "question") return []; // pas de son quand les réponses apparaissent (blind : la musique démarre)
   if (prev.phase === "question" && next.phase === "reveal") {
     const cues: Cue[] = [{ sound: "timeUp", delay: 0 }, { sound: next.verdict === "wrong" ? "wrong" : "right", delay: 0.95 }];
-    if (next.first) cues.push({ sound: "first", delay: 1.7 });
     return cues;
   }
   if (prev.phase === "reveal" && next.phase === "summary") return [{ sound: "recap", delay: 0 }];
