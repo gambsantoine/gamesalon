@@ -65,7 +65,7 @@ function FlipCard({ ctx }: { ctx: Ctx }) {
   const hide = () => setHeld(false);
   return (
     <button type="button" className="wwph-flip" data-flipped={show || undefined} aria-pressed={show} aria-label={P.holdCard}
-      onPointerDown={() => setHeld(true)} onPointerUp={hide} onPointerLeave={hide} onPointerCancel={hide} onContextMenu={(e) => e.preventDefault()}>
+      onPointerDown={() => { setHeld(true); buzz([25]); }} onPointerUp={hide} onPointerLeave={hide} onPointerCancel={hide} onContextMenu={(e) => e.preventDefault()}>
       <span className="wwph-flip-in">
         <span className="wwph-face wwph-back"><span className="wwph-back-mark" aria-hidden /><span>{P.holdCard}</span></span>
         <span className="wwph-face wwph-front" data-camp={meta.camp} aria-hidden={!show}>
