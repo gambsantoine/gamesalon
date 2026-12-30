@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import type { WwView } from "@canape/game-werewolf";
 import { conn } from "../net";
-import { armUnlock, playWwSound, setAmbience, useSoundState } from "../sound";
+import { armUnlock, playWwSound, setAmbience, stopAllSounds, useSoundState } from "../sound";
 import { ambienceOf, snapOfWw, wwCues, type TvSnap } from "./tv-logic";
 import { onSpeaking, say, stopVoice } from "./voice";
 
@@ -24,6 +24,7 @@ export function useWwAudio(g: WwView, narration: string, enabled: boolean): void
     const snap = snapOfWw(g);
     const cues = music ? wwCues(prev.current, snap) : [];
     prev.current = snap;
+    stopAllSounds(); // changement d'état : l'effet précédent s'arrête
     cues.forEach((c) => playWwSound(c));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [g.phase, g.step, g.log.length]);
@@ -37,6 +38,7 @@ export function useWwAudio(g: WwView, narration: string, enabled: boolean): void
     const fresh = !first || conn.serverNow() - g.startedAt < 4000;
     if (!first && n <= lastN.current!) return;
     lastN.current = n;
+    stopVoice(); // nouvelle phrase = nouvel état : l'ancienne voix se tait
     if (fresh && voice && narration) say(narration, g.narration?.key);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [n]);

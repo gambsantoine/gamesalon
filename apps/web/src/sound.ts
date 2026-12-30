@@ -48,6 +48,26 @@ export function useSoundState() {
   return useSyncExternalStore((f) => { subs.add(f); return () => { subs.delete(f); }; }, () => state);
 }
 
+// ---- Effets ponctuels : durée plafonnée et coupure à chaque changement d'état ---------------------------------------
+const MAX_SFX_S = 3, FADE_S = 0.25;
+interface Live { stop: () => void; gain: GainNode }
+const live = new Set<Live>();
+function track(s: AudioBufferSourceNode, gain: GainNode) {
+  const l: Live = { stop: () => { try { s.stop(); } catch { /* déjà arrêté */ } }, gain };
+  live.add(l);
+  s.onended = () => { live.delete(l); gain.disconnect(); };
+}
+/** Coupe tout effet en cours ou programmé (fondu de 80 ms). À appeler quand la phase de jeu change, avant les nouveaux sons. L'ambiance de fond n'est pas touchée. */
+export function stopAllSounds(): void {
+  if (!ctx) return;
+  const t = ctx.currentTime;
+  for (const l of live) {
+    try { l.gain.gain.cancelScheduledValues(t); l.gain.gain.setTargetAtTime(0, t, 0.025); } catch { /* silence */ }
+    setTimeout(() => { l.stop(); try { l.gain.disconnect(); } catch { /* silence */ } }, 120);
+  }
+  live.clear();
+}
+
 // ---- Fichiers audio (mp3/ogg/wav déposés dans src/sfx/ : `<son>.mp3`) : prioritaires sur la synthèse, partout -------------
 const FILES = import.meta.glob("./sfx/*.{mp3,ogg,wav}", { eager: true, query: "?url", import: "default" }) as Record<string, string>;
 export const sfxUrl = (name: string): string | null => {
@@ -71,7 +91,11 @@ function playFile(name: string, delay = 0, rate = 1, vol = 1): boolean {
     const s = ctx.createBufferSource(), g = ctx.createGain();
     s.buffer = buf; s.playbackRate.value = rate; g.gain.value = vol;
     s.connect(g); g.connect(bus);
-    s.start(ctx.currentTime + delay + 0.02);
+    const at = ctx.currentTime + delay + 0.02, len = Math.min(buf.duration / rate, MAX_SFX_S);
+    // Jamais plus de MAX_SFX_S : fondu de sortie puis arrêt (les fichiers font parfois 5 à 70 s).
+    g.gain.setValueAtTime(vol, at + Math.max(0, len - FADE_S)); g.gain.linearRampToValueAtTime(0, at + len);
+    s.start(at); s.stop(at + len + 0.02);
+    track(s, g);
   });
   return true;
 }
@@ -79,7 +103,14 @@ function playFile(name: string, delay = 0, rate = 1, vol = 1): boolean {
 // ---- Synthèse (voir soundSynth.ts : bus maître + limiteur) ---------------------------------------------------------
 function play(notes: Note[], delay = 0, rate = 1, vol = 1) {
   if (!ctx || !bus || ctx.state !== "running" || state.muted) return;
-  try { scheduleNotes(ctx, bus, notes, ctx.currentTime + delay + 0.02, rate, vol); } catch { /* silence */ }
+  try {
+    const g = ctx.createGain(), at = ctx.currentTime + delay + 0.02;
+    g.connect(bus);
+    scheduleNotes(ctx, g, notes, at, rate, vol);
+    g.gain.setValueAtTime(1, at + MAX_SFX_S - FADE_S); g.gain.linearRampToValueAtTime(0, at + MAX_SFX_S);
+    live.add({ stop: () => undefined, gain: g });
+    setTimeout(() => { g.disconnect(); }, (delay + MAX_SFX_S + 0.5) * 1000);
+  } catch { /* silence */ }
 }
 /** Page /dev/sons : joue un son d'un autre style, ou le fond sonore proposé (renvoie de quoi l'arrêter). */
 export const previewSound = (pack: PackName, name: SoundName, delay = 0, rate = 1) => { if (pack === "plateau" && playFile(name, delay, rate)) return; play(PACKS[pack][name], delay, rate); };
@@ -204,6 +235,7 @@ export function useQuizSounds(view: RoomView, enabled: boolean): void {
     const before = prev.current;
     prev.current = snap;
     if (!enabled || (typeof document !== "undefined" && document.hidden)) return;
+    stopAllSounds(); // l'état a changé : les sons de l'état précédent s'arrêtent
     for (const c of soundsFor(before, snap)) {
       if (c.sound === "fanfare") { if (Date.now() - lastFanfare.current < 4000) continue; lastFanfare.current = Date.now(); }
       playSound(c.sound, c.delay);
