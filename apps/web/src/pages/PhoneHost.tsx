@@ -2,7 +2,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import QRCode from "qrcode";
 import type { PlayerInfo, RoomView } from "@canape/core";
 import { Avatar, type Profile } from "../avatar";
-import { conn } from "../net";
+import { conn, useLostText } from "../net";
 import { t, tb, tw } from "../i18n";
 import { ConfirmModal } from "../Modal";
 import { PlayerTiles } from "../ds/lobby";
@@ -206,6 +206,7 @@ export type HostStep = "lobby" | "games" | "theme";
 
 /** Assistant de l'hôte sur son téléphone : choix du jeu puis, selon le jeu, du thème / de la playlist / du mode. Lance la partie. */
 export function HostPicker({ view, step, setStep, error, status }: { view: RoomView; step: "games" | "theme"; setStep: (s: HostStep) => void; error?: string; status: string }) {
+  const lost = useLostText(t);
   const quiz = useQuizOptions();
   const blind = useBlindOptions();
   const who = useWhoOptions();
@@ -231,7 +232,7 @@ export function HostPicker({ view, step, setStep, error, status }: { view: RoomV
   const steps = isWw ? twp.steps : isWho ? ["Jeu", "Mode"] : isBlind ? ["Jeu", "Playlist"] : pick === "quiz" ? ["Jeu", "Thème"] : ["Jeu"];
   const notice = (
     <>
-      {status !== "open" && <Alert kind="warn">{t.reconnecting}</Alert>}
+      {status !== "open" && <Alert kind="warn">{lost}</Alert>}
       {error && <Alert kind="error">{error}</Alert>}
     </>
   );

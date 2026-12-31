@@ -67,6 +67,7 @@ export const fr = {
   forget: "Oublier cet appareil",
   retention: "Nous ne gardons que le nécessaire au jeu (pseudo, avatar, identifiant d'appareil), 48 h au plus.",
   reconnecting: "Connexion perdue, reconnexion…",
+  offline: "Pas de connexion internet : la partie reprendra dès son retour.",
   waitingHost: "En attente de l'hôte…",
   results: "Résultats",
   chooseModeTitle: "Comment veux-tu jouer ?",

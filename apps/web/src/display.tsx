@@ -2,7 +2,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import type { RoomView } from "@canape/core";
 import { THEMES } from "@canape/game-quiz";
 import { hueColor } from "./avatar";
-import { conn, useNet } from "./net";
+import { conn, useLostText, useNet } from "./net";
 import { t, tb, tw } from "./i18n";
 import { ThemeGallery } from "./ThemeGallery";
 import { QuizAnswers, QuizTimer, SoundWarning, SpeedBoard, quizStatus, tq, type QuizViewData } from "./pages/QuizView";
@@ -251,6 +251,7 @@ function Choosing({ view }: { view: RoomView }) {
 }
 
 export function StageRoom({ view, status, corners, children }: { view: RoomView; status: string; corners?: ReactNode; children?: ReactNode }) {
+  const lost = useLostText(t);
   const isHost = view.you.role === "host";
   const tv = view.you.role === "display";
   const quiz = view.game?.id === "quiz";
@@ -279,7 +280,7 @@ export function StageRoom({ view, status, corners, children }: { view: RoomView;
     <>
       <main className="sh-room" style={{ ["--sh-corners" as string]: cornerCount(view) }}>
         {corners && <div className="sh-corners">{corners}</div>}
-        {status !== "open" && <p role="status" className="sh-offline">{t.reconnecting}</p>}
+        {status !== "open" && <p role="status" className="sh-offline">{lost}</p>}
         {(quiz || blind || view.game?.id === "uyw" || view.game?.id === "whoismost") && <SoundDriver view={view} />}
         {view.phase === "lobby" && <WideLobby view={view} />}
         {view.phase === "playing" && (quiz ? <StageQuiz view={view} /> : <div style={{ flex: 1, minHeight: 0, display: "flex", justifyContent: "center" }}><GameView view={view} big /></div>)}

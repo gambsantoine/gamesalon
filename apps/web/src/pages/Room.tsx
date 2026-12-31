@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { conn, device, store, useNet } from "../net";
+import { conn, device, store, useLostText, useNet } from "../net";
 import { GameView } from "./GameView";
 import { Avatar, loadProfile, ProfileForm, saveProfile, type Profile } from "../avatar";
 import { NavBar } from "../NavBar";
@@ -22,6 +22,7 @@ import { HostLobbyActions, HostLobbyBody, HostPicker, PhoneLobbyGrid, PhoneNav, 
 /** /room/ID : la room en cours. Un appareil n'a qu'une room active ; l'adresse porte le roomId, jamais le code (ROOM-16). */
 export function Room({ id }: { id?: string }) {
   const { view, error, status } = useNet();
+  const lost = useLostText(t);
   const [profile, setProfile] = useState<Profile | null>(loadProfile());
   const [confirmClose, setConfirmClose] = useState(false);
   const [sheet, setSheet] = useState(false);
@@ -104,7 +105,7 @@ export function Room({ id }: { id?: string }) {
           </>
         ) : (
           <>
-            <p role="status">{t.reconnecting}</p>
+            <p role="status">{lost}</p>
             <OfflineExit />
           </>
         )}
@@ -166,7 +167,7 @@ export function Room({ id }: { id?: string }) {
             </span>
           </div>
         )}
-        {status !== "open" && <p role="status" className="shrink-0 rounded-2xl bg-amber/20 p-2 text-center font-bold text-amber">{t.reconnecting}</p>}
+        {status !== "open" && <p role="status" className="shrink-0 rounded-2xl bg-amber/20 p-2 text-center font-bold text-amber">{lost}</p>}
         {error && <p role="alert" className="shrink-0 rounded-2xl bg-pink/20 p-3 text-pink">{error.message}</p>}
         {hostLobby ? <HostLobbyBody view={view} status={status} /> : (
           <>

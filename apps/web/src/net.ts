@@ -30,10 +30,13 @@ export interface NetState {
   error: { code: string; message: string } | null;
   /** Code d'association à 6 chiffres affiché par la TV tant qu'elle n'a pas de room (ENTRY-11). */
   pairing: { code: string; expiresAt: number } | null;
+  /** Le navigateur se dit hors ligne (ou plus aucune nouvelle du serveur) : message « pas d'internet » plutôt que « reconnexion ». */
+  offline: boolean;
 }
 
 class Connection {
-  private state: NetState = { status: "connecting", view: null, error: null, pairing: null };
+  private state: NetState = { status: "connecting", view: null, error: null, pairing: null, offline: typeof navigator !== "undefined" && navigator.onLine === false };
+  private lastRx = 0;
   private listeners = new Set<() => void>();
   private ws: WebSocket | null = null;
   private hello: ClientMessage | null = null;
@@ -47,6 +50,34 @@ class Connection {
   private frozen: number | null = null;
   private retry: ReturnType<typeof setTimeout> | null = null;
   private emojiListeners = new Set<(e: { id: string; playerId: string; emoji: string }) => void>();
+
+  constructor() {
+    if (typeof window === "undefined") return;
+    // Vérification continue : le navigateur signale le réseau, et un silence du serveur (socket à moitié morte) est traité comme une coupure.
+    window.addEventListener("offline", () => { if (this.mocked) return; this.set({ offline: true }); this.drop(); });
+    window.addEventListener("online", () => { this.set({ offline: false }); this.reconnectNow(); });
+    document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") this.reconnectNow(); });
+  }
+  /** Reprise immédiate (retour du réseau ou de l'appli) : plus d'attente du délai exponentiel ; sinon un ping vérifie la socket. */
+  private reconnectNow() {
+    if (this.mocked || this.stopped) return;
+    if (!this.ws) { if (this.retry) { clearTimeout(this.retry); this.retry = null; } this.attempt = 0; this.open(); }
+    else this.ping();
+  }
+  /** Abandonne la socket (coupure détectée) et planifie la reconnexion. */
+  private drop() {
+    this.timers.forEach(clearInterval); this.timers = [];
+    const old = this.ws; this.ws = null;
+    try { old?.close(); } catch { /* déjà fermée */ }
+    if (this.mocked) return;
+    this.set({ status: "closed" });
+    if (!this.stopped) this.schedule();
+  }
+  private schedule() {
+    if (this.retry) return;
+    const delay = Math.min(10_000, 500 * 2 ** this.attempt++);
+    this.retry = setTimeout(() => { this.retry = null; if (!this.stopped && !this.ws) this.open(); }, delay);
+  }
 
   onEmoji(cb: (e: { id: string; playerId: string; emoji: string }) => void) { this.emojiListeners.add(cb); return () => { this.emojiListeners.delete(cb); }; }
   subscribe = (l: () => void) => { this.listeners.add(l); return () => this.listeners.delete(l); };
@@ -85,16 +116,20 @@ class Connection {
     this.ws = ws;
     ws.onopen = () => {
       if (this.ws !== ws) return;
-      this.attempt = 0; this.set({ status: "open" });
+      this.attempt = 0; this.lastRx = Date.now(); this.set({ status: "open", offline: false });
       if (this.hello) ws.send(JSON.stringify(this.hello)); // récupère la dernière vue (NET-02)
       this.offsets = [];
       for (let i = 0; i < 5; i++) setTimeout(() => this.ping(), i * 150);
       this.timers.push(setInterval(() => { this.offsets = []; for (let i = 0; i < 5; i++) setTimeout(() => this.ping(), i * 150); }, 30_000));
-      this.timers.push(setInterval(() => this.ping(), 10_000));
+      this.timers.push(setInterval(() => this.ping(), 5_000));
+      // 12 s sans aucun message (pong compris) : la connexion est morte même si le navigateur ne l'a pas encore vu.
+      this.timers.push(setInterval(() => { if (this.ws === ws && Date.now() - this.lastRx > 12_000) { this.set({ offline: navigator.onLine === false }); this.drop(); } }, 3_000));
     };
     ws.onmessage = (ev) => {
       if (this.ws !== ws) return;
-      const m = JSON.parse(ev.data) as ServerMessage;
+      this.lastRx = Date.now();
+      let m: ServerMessage;
+      try { m = JSON.parse(ev.data) as ServerMessage; } catch { return; }
       if (m.t === "view") this.set({ view: m.view, error: null, pairing: null });
       else if (m.t === "emoji") this.emojiListeners.forEach((cb) => cb(m))
       else if (m.t === "pairing") this.set({ pairing: { code: m.code, expiresAt: m.expiresAt } });
@@ -110,10 +145,8 @@ class Connection {
     ws.onclose = () => {
       if (this.ws !== ws) return;
       this.timers.forEach(clearInterval); this.timers = [];
-      this.ws = null; this.set({ status: "closed" });
-      if (this.stopped) return;
-      const delay = Math.min(10_000, 500 * 2 ** this.attempt++);
-      this.retry = setTimeout(() => { this.retry = null; if (!this.stopped && !this.ws) this.open(); }, delay);
+      this.ws = null; this.set({ status: "closed", offline: navigator.onLine === false });
+      if (!this.stopped) this.schedule();
     };
   }
   private ping() { this.send({ t: "sync.ping", clientTime: Date.now() }); }
@@ -121,6 +154,8 @@ class Connection {
 
 export const conn = new Connection();
 export const useNet = () => useSyncExternalStore(conn.subscribe, conn.getSnapshot);
+/** Texte de la bannière de connexion perdue : « pas d'internet » ou simple reconnexion. */
+export const useLostText = (t: { offline: string; reconnecting: string }) => (useNet().offline ? t.offline : t.reconnecting);
 
 /** Envoie un message isolé sur une connexion éphémère (ex. « oublier cet appareil »). */
 export function sendOnce(m: ClientMessage): Promise<void> {
