@@ -38,7 +38,7 @@ function promptOf(s: WwState, pid: string): WwPrompt | null {
     case "night": {
       const def = roleDef(s.roles[pid]!);
       const waiting = !s.night.done.includes(pid) || def?.revote;
-      return alive && def?.prompt && def.step === curStep(s) && waiting && (def.canAct?.(s, pid) ?? true) ? def.prompt(s, pid) : null;
+      return alive && !s.night.closing && def?.prompt && def.step === curStep(s) && waiting && (def.canAct?.(s, pid) ?? true) ? def.prompt(s, pid) : null;
     }
     case "mayor": return alive && s.votes[pid] === undefined ? { kind: "mayor", candidates: s.candidates, running: s.candidates.includes(pid) } : null;
     case "vote": return alive ? { kind: "vote", candidates: aliveIds(s).filter((p) => p !== pid), ...(s.votes[pid] !== undefined ? { revote: true } : {}) } : null;

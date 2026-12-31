@@ -15,7 +15,7 @@ import type { QuizViewData } from "./QuizView";
 import type { BlindViewData } from "./BlindTestView";
 import { UywHostControls } from "./UywView";
 import { UndercoverHostControls } from "./UndercoverView";
-import { SuggestBox, WhoHostControls } from "./WhoIsMostView";
+import { WhoHostControls } from "./WhoIsMostView";
 import { wwDev } from "../ds/ww-pick";
 import { HostLobbyActions, HostLobbyBody, HostPicker, PhoneLobbyGrid, PhoneNav, type HostStep } from "./PhoneHost";
 
@@ -134,8 +134,6 @@ export function Room({ id }: { id?: string }) {
   const playing = view.phase === "playing";
   const hideRanking = view.mode === "salon" || view.mode === "host"; // résultats : le classement est sur le grand écran
   const hostLobby = isHost && view.phase === "lobby";
-  // « Le Grand Vote » choisi ou en cours de choix : chacun peut proposer des questions au lobby.
-  const suggestBox = view.phase === "lobby" && !!view.you.playerId && (view.choosing?.game === "whoismost" || view.selectedGame === "whoismost") ? <SuggestBox view={view} /> : null;
   const quizPhase = (view.game?.view as QuizViewData | undefined)?.phase;
   const blindPhase = (view.game?.view as BlindViewData | undefined)?.phase;
   const wrap = (children: React.ReactNode) => (
@@ -170,7 +168,7 @@ export function Room({ id }: { id?: string }) {
         )}
         {status !== "open" && <p role="status" className="shrink-0 rounded-2xl bg-amber/20 p-2 text-center font-bold text-amber">{t.reconnecting}</p>}
         {error && <p role="alert" className="shrink-0 rounded-2xl bg-pink/20 p-3 text-pink">{error.message}</p>}
-        {hostLobby ? <><HostLobbyBody view={view} status={status} />{suggestBox}</> : (
+        {hostLobby ? <HostLobbyBody view={view} status={status} /> : (
           <>
             {!playing && <PhaseBanner view={view} />}
             <div className={`flex min-h-0 flex-1 flex-col gap-4 ${playing ? "" : view.phase === "results" && hideRanking ? "justify-center" : "justify-start"} ${view.phase === "results" && !hideRanking ? "!flex-none" : ""}`}>
@@ -178,7 +176,6 @@ export function Room({ id }: { id?: string }) {
               {playing && slot && <GameView view={view} timerSlot={slot} />}
               {view.phase === "results" && <Results view={view} hideRanking={hideRanking} />}
             </div>
-            {suggestBox}
             {isHost && !playing && <AdminPanel view={view} />}
           </>
         )}

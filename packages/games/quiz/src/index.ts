@@ -1,4 +1,4 @@
-import type { Ctx, Effect, GameModule, Player, Role } from "@canape/core";
+import { awayOf, presentDone, type Ctx, type Effect, type GameModule, type Player, type Role } from "@canape/core";
 import { THEMES } from "./themes.js";
 import type { Question, Theme } from "./types.js";
 
@@ -43,6 +43,8 @@ export interface QuizState {
   startedAt: number;
   endsAt: number;
   players: string[];
+  /** Joueurs absents (déconnectés) : ils ne retardent pas la fin anticipée d'une manche. */
+  away?: string[];
   answers: Record<string, Answer>;
   /** Détail du dernier tour, rempli à la révélation. */
   result: { correct: Record<string, boolean>; gain: Record<string, number> } | null;
@@ -155,6 +157,10 @@ export const quizGame: GameModule<QuizConfig | undefined, QuizState> & { start(s
 
   reduce(state, event, ctx) {
     if (state.finished) return { state, effects: [] };
+    if (event.from === "timer" && event.name === "presence") {
+      const next = { ...state, away: awayOf(event.data) };
+      return state.phase === "question" && presentDone(next.players, next.away, (p) => !!next.answers[p]) ? toReveal(next, ctx.now, [{ type: "cancelTimer", id: timerId(state.index) }]) : { state: next, effects: [] };
+    }
     const q = state.questions[state.index]!;
 
     if (event.from === "player" && event.name === "answer" && state.phase === "question" && event.playerId) {
@@ -166,7 +172,7 @@ export const quizGame: GameModule<QuizConfig | undefined, QuizState> & { start(s
       const a: Answer = { choices: picked, at: ctx.now };
       const next = { ...state, answers: { ...state.answers, [id]: a } };
       // Fin anticipée quand tous ont répondu (QZ-05).
-      if (state.players.every((p) => next.answers[p])) return toReveal(next, ctx.now, [{ type: "cancelTimer", id: timerId(state.index) }]);
+      if (presentDone(state.players, state.away, (p) => !!next.answers[p])) return toReveal(next, ctx.now, [{ type: "cancelTimer", id: timerId(state.index) }]);
       return { state: next, effects: [] };
     }
 

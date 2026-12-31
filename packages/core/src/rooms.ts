@@ -480,10 +480,10 @@ export class RoomManager {
   }
 
   /** Parties en cours d'un jeu (usage serveur : relais audio, jamais envoyé à un client). */
-  activeGames(gameId: string): { roomId: string; mode: RoomMode; state: unknown }[] {
+  activeGames(gameId?: string): { roomId: string; mode: RoomMode; state: unknown }[] {
     const out: { roomId: string; mode: RoomMode; state: unknown }[] = [];
     for (const r of this.rooms.values())
-      if (r.phase === "playing" && r.game?.module.id === gameId) out.push({ roomId: r.roomId, mode: r.mode, state: r.game.state });
+      if (r.phase === "playing" && r.game && (!gameId || r.game.module.id === gameId)) out.push({ roomId: r.roomId, mode: r.mode, state: r.game.state });
     return out;
   }
 

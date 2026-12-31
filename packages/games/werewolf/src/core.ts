@@ -380,7 +380,7 @@ function playerEvent(d: WwState, ctx: Ctx, pid: string, name: string, data: Reco
       // Passer son tour : même effet qu'une action « rien », sans cible. Quand tout le monde a joué, 2 s puis « se rendort ».
       if (d.phase !== "night" || d.night.closing || !canActNow(d, pid) || d.night.done.includes(pid)) return false;
       d.night.done.push(pid);
-      if (awaited(d).every((p) => d.night.done.includes(p))) d.due = Math.min(d.due || Infinity, ctx.now + SKIP_GRACE_MS);
+      if (awaited(d).every((p) => d.night.done.includes(p))) d.due = Math.min(d.endsAt || Infinity, Math.max(d.minAt, ctx.now + SKIP_GRACE_MS)); // jamais avant minAt : sinon « se rendort » trahit un rôle vivant
       return true;
     }
     case "run":

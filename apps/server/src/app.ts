@@ -477,13 +477,14 @@ export function createApp(opts: AppOptions) {
         return; // pas de nouvelle vue : rien n'a changé dans l'état de la room
       }
       case "host.start": {
-        cancelRoomTimers(roomId);
         let options = sanitizeOptions(msg.options);
         // Blind test : jetons forts et audio sur chaque écran en distanciel, décidés par le serveur seul.
         if (msg.game === "blindtest") options = { ...(options as object | undefined), selfPlay: rooms.modeOf(roomId) === "distance", tokenSeed: randomBytes(180).toString("hex"), waitAudio: true };
         // « Le Grand Vote » : les questions proposées au lobby, jamais fournies par le client lui-même.
         if (msg.game === "whoismost") options = { ...(options as object | undefined), custom: rooms.suggestionsOf(roomId) };
-        runEffects(roomId, rooms.startGame(roomId, needPlayer(), msg.game, options));
+        const started = rooms.startGame(roomId, needPlayer(), msg.game, options); // lève si invalide : les minuteurs en cours restent
+        cancelRoomTimers(roomId);
+        runEffects(roomId, started);
         break;
       }
       case "host.cmd": runEffects(roomId, rooms.dispatch(roomId, "host", needPlayer(), msg.name, msg.data)); break;
@@ -501,7 +502,8 @@ export function createApp(opts: AppOptions) {
       case "dev.bots": {
         if (!devToolsEnabled() || !rooms.isHost(roomId, needPlayer())) throw new RoomError("forbidden", "Outil de test désactivé");
         const ids = bots.get(roomId) ?? [];
-        for (let k = ids.length; k < ids.length + msg.n; k++) {
+        const from = ids.length;
+        for (let k = from; k < from + msg.n; k++) {
           const id = `bot-${randomId(6)}`;
           try { rooms.join(roomId, id, BOT_NAMES[k] ?? `Bot ${k + 1}`, BOT_AVATARS[k % BOT_AVATARS.length]!); ids.push(id); } catch { /* room pleine ou verrouillée */ }
         }
@@ -573,11 +575,11 @@ export function createApp(opts: AppOptions) {
       if (moved) broadcast(roomId);
     }
   };
-  /** Loup-Garou : le moteur ignore les absents (distribution, actions de nuit, votes) ; on lui transmet la liste quand elle change. */
+  /** Le moteur ignore les absents (distribution, actions de nuit, votes, fin anticipée des manches) ; on lui transmet la liste quand elle change. */
   const lastAway = new Map<string, string>();
   function watchPresence() {
     const live = new Set<string>();
-    for (const g of rooms.activeGames("werewolf")) {
+    for (const g of rooms.activeGames()) { // tous les jeux : les absents ne retardent pas la fin d'une manche
       live.add(g.roomId);
       const here = new Set(rooms.view(g.roomId, "display").players.filter((p) => p.present).map((p) => p.playerId));
       const away = (g.state as { players: string[] }).players.filter((p) => !here.has(p));

@@ -208,31 +208,3 @@ export function WhoHostControls({ view, wide }: { view: RoomView; wide?: boolean
     </>
   );
 }
-
-/** Lobby : chaque joueur peut proposer jusqu'à 2 questions, anonymes, posées pendant la partie. */
-export function SuggestBox({ view }: { view: RoomView }) {
-  const [text, setText] = useState("");
-  const s = view.suggest ?? { mine: 0, total: 0, max: 2 };
-  const left = Math.max(0, s.max - s.mine);
-  const send = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (text.trim().length < 8 || left === 0) return;
-    conn.send({ t: "suggest", text: text.trim() });
-    setText("");
-  };
-  const soft = { margin: 0, color: "var(--ds-soft)" };
-  return (
-    <section aria-label={tw.suggestTitle} className="who-card">
-      <p className="ds-t-sub" style={{ margin: 0 }}>💡 {tw.suggestTitle}</p>
-      <p className="ds-t-small" style={soft}>{tw.suggestSub}</p>
-      {left > 0 ? (
-        <form onSubmit={send} style={{ display: "flex", gap: 8 }}>
-          <TextField value={text} onChange={(e) => setText(e.target.value)} maxLength={100} minLength={8} placeholder={tw.suggestPlaceholder} aria-label={tw.suggestTitle} style={{ flex: 1 }} />
-          <Button type="submit" disabled={text.trim().length < 8}>{tw.suggestSend}</Button>
-        </form>
-      ) : <p className="ds-t-body" style={{ margin: 0, fontWeight: 700, color: "var(--ds-lime)" }}>{tw.suggestDone}</p>}
-      {left > 0 && s.mine > 0 && <p className="ds-t-small" style={soft}>{tw.suggestLeft.replace("{n}", String(left))}</p>}
-      {s.total > 0 && <p className="ds-t-small" style={soft}>{tw.suggestCount.replace("{n}", String(s.total))}</p>}
-    </section>
-  );
-}

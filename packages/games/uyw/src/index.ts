@@ -1,4 +1,4 @@
-import type { Ctx, Effect, GameModule, Player, Role } from "@canape/core";
+import { awayOf, presentDone, type Ctx, type Effect, type GameModule, type Player, type Role } from "@canape/core";
 import { gameById, sequence } from "./games/index.js";
 import type { MiniGame, Prompt } from "./minigame.js";
 
@@ -42,6 +42,8 @@ export interface UywState {
   gameIdx: number;
   round: number;
   players: string[];
+  /** Joueurs absents (déconnectés) : ils ne retardent pas la fin anticipée d'une manche. */
+  away?: string[];
   prompt: Prompt | null;
   /** Énoncés déjà posés, par jeu. */
   used: Record<string, string[]>;
@@ -182,6 +184,12 @@ export const uywGame: GameModule<{ rounds?: number } | undefined, UywState> = {
     const none: Res = { state: s, effects: [] };
     const pid = event.playerId;
 
+    if (event.from === "timer" && event.name === "presence") {
+      const next = { ...s, away: awayOf(event.data) };
+      if (s.phase === "action" && presentDone(next.players, next.away, (p) => next.answers[p] !== undefined)) return closeAction(next, ctx);
+      if (s.phase === "vote" && presentDone(next.players, next.away, (p) => next.votes[p] !== undefined)) return showResults(next, ctx);
+      return { state: next, effects: [] };
+    }
     if (event.from === "timer") return event.name === timerId(s.step) ? advance(s, ctx) : none;
 
     if (event.from === "player") {
@@ -190,13 +198,13 @@ export const uywGame: GameModule<{ rounds?: number } | undefined, UywState> = {
         const text = cleanAnswer((event.data as { text?: unknown } | undefined)?.text, def(s).maxAnswer);
         if (!text || s.answers[pid] !== undefined) return none; // une seule réponse par manche
         const next = { ...s, answers: { ...s.answers, [pid]: text } };
-        return Object.keys(next.answers).length >= s.players.length ? closeAction(next, ctx) : { state: next, effects: [] };
+        return presentDone(s.players, s.away, (p) => next.answers[p] !== undefined) ? closeAction(next, ctx) : { state: next, effects: [] };
       }
       if (event.name === "vote" && s.phase === "vote") {
         const card = s.cards.find((c) => c.id === (event.data as { card?: unknown } | undefined)?.card);
         if (!card || card.author === pid || s.votes[pid] !== undefined) return none; // jamais pour sa propre réponse
         const next = { ...s, votes: { ...s.votes, [pid]: card.id } };
-        return Object.keys(next.votes).length >= s.players.length ? showResults(next, ctx) : { state: next, effects: [] };
+        return presentDone(s.players, s.away, (p) => next.votes[p] !== undefined) ? showResults(next, ctx) : { state: next, effects: [] };
       }
       return none;
     }

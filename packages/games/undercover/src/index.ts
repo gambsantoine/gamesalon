@@ -1,4 +1,4 @@
-import type { Ctx, Effect, GameModule, Player, Role } from "@canape/core";
+import { awayOf, presentDone, type Ctx, type Effect, type GameModule, type Player, type Role } from "@canape/core";
 import words from "../content/words.json";
 
 export const MIN_PLAYERS = 3;
@@ -18,6 +18,8 @@ export interface UcState {
   /** Compteur de phases : un minuteur périmé (autre `step`) est ignoré. */
   step: number;
   players: string[];
+  /** Joueurs absents (déconnectés) : ils ne retardent pas la fin anticipée d'une manche. */
+  away?: string[];
   roles: Record<string, UcRole>;
   alive: string[];
   /** Les deux mots de la partie ; Mr White n'en a pas. */
@@ -180,6 +182,12 @@ export const undercoverGame: GameModule<undefined, UcState> = {
     const pid = event.playerId;
     const data = event.data as Record<string, unknown> | undefined;
 
+    if (event.from === "timer" && event.name === "presence") {
+      const next = { ...s, away: awayOf(event.data) };
+      if (s.phase === "roles" && presentDone(next.players, next.away, (p) => next.ready.includes(p))) return startRound(next, ctx, 0);
+      if (s.phase === "vote" && presentDone(next.alive, next.away, (p) => next.votes[p] !== undefined)) return closeVote(next, ctx);
+      return { state: next, effects: [] };
+    }
     if (event.from === "timer") return event.name === timerId(s.step) ? advance(s, ctx) : none;
 
     if (event.from === "player") {
@@ -187,7 +195,7 @@ export const undercoverGame: GameModule<undefined, UcState> = {
       if (event.name === "ready" && s.phase === "roles") {
         if (s.ready.includes(pid)) return none;
         const next = { ...s, ready: [...s.ready, pid] };
-        return next.ready.length >= s.players.length ? startRound(next, ctx, 0) : { state: next, effects: [] };
+        return presentDone(s.players, s.away, (p) => next.ready.includes(p)) ? startRound(next, ctx, 0) : { state: next, effects: [] };
       }
       if (event.name === "clue" && s.phase === "clues" && s.order[s.turn] === pid) {
         const clue = cleanClue(data?.text, s.words);
@@ -199,7 +207,7 @@ export const undercoverGame: GameModule<undefined, UcState> = {
         const target = data?.target;
         if (typeof target !== "string" || target === pid || !s.alive.includes(target) || (s.revote && !s.revote.includes(target)) || s.votes[pid] !== undefined) return none;
         const next = { ...s, votes: { ...s.votes, [pid]: target } };
-        return Object.keys(next.votes).length >= s.alive.length ? closeVote(next, ctx) : { state: next, effects: [] };
+        return presentDone(s.alive, s.away, (p) => next.votes[p] !== undefined) ? closeVote(next, ctx) : { state: next, effects: [] };
       }
       if (event.name === "guess" && s.phase === "guess" && pid === s.eliminated && typeof data?.text === "string") {
         const ok = norm(data.text) === norm(s.words.civil);

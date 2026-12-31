@@ -122,7 +122,8 @@ describe("Loup-Garou : déroulé", () => {
     let s = toStep(start(make(CAST)), "seer");
     s = as(s, "p1", "skip");
     expect(s.night.done).toEqual(["p1"]);
-    expect(s.due - clock()).toBe(2000);
+    expect(s.due).toBe(Math.max(s.minAt, clock() + 2000)); // jamais avant minAt (sinon « se rendort » trahit un rôle vivant)
+    expect(s.due).toBeGreaterThanOrEqual(s.minAt);
     expect(step(s)).toBe("seer");
     s = fire(s);
     expect(s.narration!.key).toBe("ww.say.sleep.seer");

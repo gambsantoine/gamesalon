@@ -1,4 +1,4 @@
-import type { Ctx, Effect, GameModule, Player, Role } from "@canape/core";
+import { awayOf, presentDone, type Ctx, type Effect, type GameModule, type Player, type Role } from "@canape/core";
 import kids from "../content/questions/kids.json";
 import normal from "../content/questions/normal.json";
 import spicy from "../content/questions/spicy.json";
@@ -46,6 +46,8 @@ export interface WhoState {
   /** Questions des joueurs pas encore posées. */
   custom: string[];
   players: string[];
+  /** Joueurs absents (déconnectés) : ils ne retardent pas la fin anticipée d'une manche. */
+  away?: string[];
   index: number;
   question: string;
   /** Questions déjà posées dans cette partie (pas de répétition tant qu'il en reste d'inédites). */
@@ -178,6 +180,10 @@ export const whoIsMostGame: GameModule<WhoConfig | undefined, WhoState> = {
     const i = state.index;
     const pid = event.playerId;
 
+    if (event.from === "timer" && event.name === "presence") {
+      const next = { ...state, away: awayOf(event.data) };
+      return state.phase === "vote" && presentDone(next.players, next.away, (p) => next.votes[p] !== undefined) ? closeVote(next, ctx) : { state: next, effects: [] };
+    }
     if (event.from === "timer") {
       if (event.name === voteId(i) && state.phase === "vote") return closeVote(state, ctx);
       if (event.name === resultsId(i) && state.phase === "results") return openQuestion(state, ctx, i + 1);
@@ -191,7 +197,7 @@ export const whoIsMostGame: GameModule<WhoConfig | undefined, WhoState> = {
         if (typeof target !== "string" || !state.players.includes(target) || (target === pid && !selfVote(state)) || state.votes[pid] !== undefined) return none;
         const votes = { ...state.votes, [pid]: target };
         const next = { ...state, votes };
-        return Object.keys(votes).length >= state.players.length ? closeVote(next, ctx) : { state: next, effects: [] };
+        return presentDone(state.players, state.away, (p) => votes[p] !== undefined) ? closeVote(next, ctx) : { state: next, effects: [] };
       }
       if (event.name === "skip" && state.allowSkip && !state.skips.includes(pid)) {
         const skips = [...state.skips, pid];

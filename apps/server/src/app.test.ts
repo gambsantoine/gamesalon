@@ -477,3 +477,21 @@ describe("outils de test /dev", () => {
     expect(devToolsEnabled({ SALON_DEV_TOOLS: "true" })).toBe(false);
   });
 });
+
+describe("dev.bots (outil de test)", () => {
+  it("ajoute exactement n bots à chaque demande, sans remplir la room", async () => {
+    const old = process.env.SALON_DEV_TOOLS;
+    process.env.SALON_DEV_TOOLS = "1";
+    try {
+      const { pairedRoom } = await boot();
+      const { tv, host } = await pairedRoom("tv2000000000000000", "dev-alice-000000001");
+      host.send({ t: "dev.bots", n: 2 });
+      await tv.until((m) => m.t === "view" && m.view.players.length === 3);
+      host.send({ t: "dev.bots", n: 1 });
+      const v = (await tv.until((m) => m.t === "view" && m.view.players.length === 4)).view;
+      expect(new Set(v.players.map((p: { pseudo: string }) => p.pseudo)).size).toBe(4); // pseudos distincts
+      await new Promise((r) => setTimeout(r, 100));
+      expect(tv.lastView().players.length).toBe(4);
+    } finally { if (old === undefined) delete process.env.SALON_DEV_TOOLS; else process.env.SALON_DEV_TOOLS = old; }
+  });
+});

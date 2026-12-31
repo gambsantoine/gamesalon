@@ -233,13 +233,6 @@ export const tw = {
   you: "toi",
   categories: "Catégories de questions",
   categoriesHint: "Décoche ce qui ne convient pas au groupe.",
-  suggestTitle: "Propose une question pour la soirée",
-  suggestSub: "Anonyme : personne ne saura qui l'a écrite. Elle sera posée pendant la partie.",
-  suggestPlaceholder: "Qui … ?",
-  suggestSend: "Proposer",
-  suggestLeft: "Il te reste {n} question(s) à proposer.",
-  suggestDone: "Merci, tes questions sont dans la partie.",
-  suggestCount: "{n} question(s) proposée(s) par le groupe",
   statusVote: "Vote en cours",
   statusResults: "Résultats",
 };

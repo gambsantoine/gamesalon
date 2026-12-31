@@ -50,3 +50,14 @@ export interface GameModule<Config = unknown, State = unknown> {
   /** Jeux de camps : joueurs gagnants (les autres perdent). Sans lui, le classement des `scores` décide. */
   winners?(state: State): string[];
 }
+
+/** Les joueurs présents ont-ils tous fini ? Les absents ne retardent pas la clôture anticipée ; si personne n'est présent, on attend le minuteur. */
+export function presentDone(players: string[], away: string[] | undefined, done: (p: string) => boolean): boolean {
+  const here = away?.length ? players.filter((p) => !away.includes(p)) : players;
+  return here.length > 0 && here.every(done);
+}
+/** Liste des absents d'un événement de présence (`{ away: string[] }`), envoyé par le serveur aux jeux en cours. */
+export const awayOf = (data: unknown): string[] => {
+  const a = (data as { away?: unknown } | undefined)?.away;
+  return Array.isArray(a) ? a.filter((x): x is string => typeof x === "string") : [];
+};

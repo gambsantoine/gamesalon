@@ -1,4 +1,4 @@
-import type { Ctx, Effect, GameModule, Player, Role } from "@canape/core";
+import { awayOf, presentDone, type Ctx, type Effect, type GameModule, type Player, type Role } from "@canape/core";
 import { THEMES } from "./themes.js";
 import { clipWindow, MAX_SECONDS, MIN_SECONDS, type AudioSource, type BlindTheme, type Track } from "./types.js";
 
@@ -58,6 +58,8 @@ export interface BlindState {
   startedAt: number;
   endsAt: number;
   players: string[];
+  /** Joueurs absents (déconnectés) : ils ne retardent pas la fin anticipée d'une manche. */
+  away?: string[];
   answers: Record<string, Answer>;
   result: { correct: Record<string, boolean>; gain: Record<string, number> } | null;
   totals: Record<string, number>;
@@ -207,6 +209,11 @@ export const blindTestGame: GameModule<BlindConfig | undefined, BlindState> & { 
     const t = state.tracks[state.index]!;
     const i = state.index;
 
+    if (event.from === "timer" && event.name === "presence") {
+      const next = { ...state, away: awayOf(event.data) };
+      return state.phase === "listen" && presentDone(next.players, next.away, (p) => !!next.answers[p]) ? toReveal(next, ctx.now, [{ type: "cancelTimer", id: listenId(i) }]) : { state: next, effects: [] };
+    }
+
     if (event.from === "player" && event.name === "answer" && state.phase === "listen" && event.playerId) {
       const id = event.playerId;
       if (!state.players.includes(id) || state.answers[id] || ctx.now > state.endsAt + 500) return { state, effects: [] };
@@ -215,7 +222,7 @@ export const blindTestGame: GameModule<BlindConfig | undefined, BlindState> & { 
       if (typeof picked !== "number" || !Number.isInteger(picked) || picked < 0 || picked >= t.choices.length) return { state, effects: [] };
       const next = { ...state, answers: { ...state.answers, [id]: { choice: picked, at: ctx.now } } };
       // Tout le monde a répondu, ou (saut automatique) quelqu'un a trouvé le morceau : résultat tout de suite.
-      if (state.players.every((p) => next.answers[p]) || (state.autoSkip && t.correct.includes(picked))) return toReveal(next, ctx.now, [{ type: "cancelTimer", id: listenId(i) }]);
+      if (presentDone(state.players, state.away, (p) => !!next.answers[p]) || (state.autoSkip && t.correct.includes(picked))) return toReveal(next, ctx.now, [{ type: "cancelTimer", id: listenId(i) }]);
       return { state: next, effects: [] };
     }
 

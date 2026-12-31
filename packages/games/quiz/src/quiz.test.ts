@@ -227,3 +227,20 @@ describe("quiz : explication de la réponse", () => {
     expect(validateQuestion({ ...q, explication: "x".repeat(221) })).toHaveLength(1);
   });
 });
+
+describe("présence : les absents ne retardent pas la manche", () => {
+  const answer = (s: QuizState, id: string) => quizGame.reduce(s, { from: "player", playerId: id, name: "answer", data: { choices: [0] } }, ctx(1100)).state;
+  const presence = (s: QuizState, away: string[]) => quizGame.reduce(s, { from: "timer", name: "presence", data: { away } }, ctx(1200)).state;
+  it("tous les présents ont répondu : la question se clôt dès que le dernier est déclaré absent", () => {
+    let s = start({ count: 1, themes: [{ ...theme, questions: [single] }] }); // une seule question à réponse unique
+    expect(cur(s).multiple).toBeFalsy();
+    s = answer(answer(s, "a"), "b");
+    expect(s.phase).toBe("question");
+    s = presence(s, ["c"]);
+    expect(s.phase).toBe("reveal");
+  });
+  it("tout le monde absent : on attend le minuteur", () => {
+    const s = presence(start({ count: 1 }), ["a", "b", "c"]);
+    expect(s.phase).toBe("question");
+  });
+});
