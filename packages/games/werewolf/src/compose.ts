@@ -1,7 +1,7 @@
 import { RoomError } from "@canape/core";
 import { campOf } from "./camps.js";
 import { roleDef } from "./roles/index.js";
-import { ROLE_IDS, VARIANT_OF, type Pace, type RoleId, type WwOptions } from "./types.js";
+import { ROLE_IDS, VARIANT_OF, VOICES, type Pace, type RoleId, type Voice, type WwOptions } from "./types.js";
 
 export type Composition = Partial<Record<RoleId, number>>;
 
@@ -85,9 +85,10 @@ export function parseOptions(raw: unknown, n: number): WwOptions {
     if (typeof o[k] !== "boolean") throw new RoomError("bad_message", `Réglage invalide : ${k}.`);
     return o[k] as boolean;
   };
+  if (o.voice !== undefined && !VOICES.includes(o.voice as Voice)) throw new RoomError("bad_message", "Voix invalide.");
   if (o.pace !== undefined && !PACES.includes(o.pace as Pace)) throw new RoomError("bad_message", "Rythme invalide.");
   if (o.decoyPenalty !== undefined && o.decoyPenalty !== "block" && o.decoyPenalty !== "none") throw new RoomError("bad_message", "Pénalité des leurres invalide.");
   const check = validateComposition(o.composition === undefined ? suggestComposition(n) : o.composition, n);
   if (!check.ok) throw new RoomError("bad_message", check.errors.join(" "));
-  return { composition: check.composition, revealDead: bool("revealDead", true), pace: (o.pace as Pace | undefined) ?? "normal", voice: bool("voice", true), music: bool("music", true), decoyPenalty: (o.decoyPenalty as "block" | "none" | undefined) ?? "block" };
+  return { composition: check.composition, revealDead: bool("revealDead", true), pace: (o.pace as Pace | undefined) ?? "normal", voice: (o.voice as Voice | undefined) ?? "long", music: bool("music", true), decoyPenalty: (o.decoyPenalty as "block" | "none" | undefined) ?? "block" };
 }

@@ -17,6 +17,6 @@ export function wwPickChoosing(s: WwPickScenario, n: number): NonNullable<RoomVi
   if (s === "ww-pick-cards-error") { const { seer: _s, ...rest } = composition; composition = { ...rest, "aura-seer": 1, "blue-hood": 1 }; }
   if (s === "ww-pick-settings") composition = { ...composition, wolf: Math.max(1, (composition.wolf ?? 1) - 1), "chatty-wolf": 1 }; // montre « Pénalité des leurres »
   const v: WwView = s === "ww-pick-settings" ? "settings" : s === "ww-pick-recap" ? "recap" : "cards";
-  const opts = { composition, revealDead: true, pace: "normal" as const, voice: true, music: true, decoyPenalty: "block" as const };
+  const opts = { composition, revealDead: true, pace: "normal" as const, voice: "long" as const, music: true, decoyPenalty: "block" as const };
   return s === "ww-pick-game" ? { step: "game", game: "werewolf" } : { step: s === "ww-pick-cards" || s === "ww-pick-cards-error" ? "theme" : "settings", game: "werewolf", theme: "", opts: wwFlat(opts, v) };
 }

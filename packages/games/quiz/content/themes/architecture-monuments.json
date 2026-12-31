@@ -1,0 +1,2644 @@
+{
+  "id": "architecture-monuments",
+  "name": "Architecture et monuments",
+  "emoji": "🏛️",
+  "hue": 20,
+  "category": "Culture et loisirs",
+  "questions": [
+    {
+      "id": "arc001",
+      "text": "Quel élément extérieur aide les cathédrales gothiques à tenir debout ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Les arcs-boutants",
+          "correct": true
+        },
+        {
+          "text": "Les linteaux"
+        },
+        {
+          "text": "Les gargouilles"
+        },
+        {
+          "text": "Les corniches"
+        }
+      ],
+      "explication": "Les arcs-boutants reportent la poussée de la voûte sur des contreforts extérieurs, ce qui permet de construire des murs percés de grandes verrières."
+    },
+    {
+      "id": "arc002",
+      "text": "Comment s'appelle l'architecte de la Tour Eiffel ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Hector Guimard"
+        },
+        {
+          "text": "Stephen Sauvestre",
+          "correct": true
+        },
+        {
+          "text": "Maurice Koechlin"
+        }
+      ],
+      "explication": "Stephen Sauvestre a dessiné l'architecture de la tour, calculée par Koechlin et Nouguier, ingénieurs de l'entreprise de Gustave Eiffel."
+    },
+    {
+      "id": "arc003",
+      "text": "Quel palais de Grenade est célèbre pour ses stucs et ses fontaines ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "L'Alhambra",
+          "correct": true
+        },
+        {
+          "text": "L'Alcazar"
+        },
+        {
+          "text": "L'Escorial"
+        }
+      ],
+      "explication": "L'Alhambra, ancien palais des émirs de Grenade, fait la fierté de l'art hispano-mauresque."
+    },
+    {
+      "id": "arc004",
+      "text": "Quel monument parisien réunit des grands hommes de la République ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le Sacré-Cœur"
+        },
+        {
+          "text": "Le Panthéon",
+          "correct": true
+        },
+        {
+          "text": "Les Invalides"
+        },
+        {
+          "text": "La Madeleine"
+        }
+      ],
+      "explication": "Le Panthéon, d'abord église Sainte-Geneviève, accueille depuis la Révolution des personnalités comme Voltaire, Victor Hugo, Marie Curie ou Simone Veil."
+    },
+    {
+      "id": "arc005",
+      "text": "Quel est le plus vieux pont de Paris ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Le Pont des Arts"
+        },
+        {
+          "text": "Le Pont Neuf",
+          "correct": true
+        }
+      ],
+      "explication": "Malgré son nom, le Pont Neuf, achevé en 1607, est le plus ancien pont de Paris encore debout."
+    },
+    {
+      "id": "arc006",
+      "text": "Quelle muraille a été construite pour protéger l'Empire chinois ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La muraille de Troie"
+        },
+        {
+          "text": "La muraille d'Hadrien"
+        },
+        {
+          "text": "La Grande Muraille",
+          "correct": true
+        },
+        {
+          "text": "Le mur d'Atlantique"
+        }
+      ],
+      "explication": "La Grande Muraille a été construite et reconstruite pendant plus de 2 000 ans, surtout sous la dynastie Ming."
+    },
+    {
+      "id": "arc007",
+      "text": "Quel château a été bâti sous Louis XIV, avec une galerie des Glaces ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Chambord"
+        },
+        {
+          "text": "Fontainebleau"
+        },
+        {
+          "text": "Versailles",
+          "correct": true
+        }
+      ],
+      "explication": "La galerie des Glaces mesure 73 m de long, avec 17 arcades de miroirs face aux fenêtres ; l'Empire allemand y est proclamé en 1871 et le traité de Versailles signé en 1919."
+    },
+    {
+      "id": "arc008",
+      "text": "Quel matériau domine le brutalisme ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le verre"
+        },
+        {
+          "text": "Le bois"
+        },
+        {
+          "text": "La brique"
+        },
+        {
+          "text": "Le béton brut",
+          "correct": true
+        }
+      ],
+      "explication": "Le brutalisme (années 1950-1970) laisse voir le béton non enduit, comme à la Cité radieuse de Le Corbusier."
+    },
+    {
+      "id": "arc009",
+      "text": "Quel matériau a surtout servi à construire la tour Eiffel ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le béton"
+        },
+        {
+          "text": "La pierre"
+        },
+        {
+          "text": "L'acier moderne"
+        },
+        {
+          "text": "Le fer puddlé",
+          "correct": true
+        }
+      ],
+      "explication": "La tour Eiffel est faite de fer puddlé : 18 038 pièces assemblées par plus de deux millions de rivets."
+    },
+    {
+      "id": "arc010",
+      "text": "Dans quel pays se trouve le temple de Borobudur ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La Birmanie"
+        },
+        {
+          "text": "La Thaïlande"
+        },
+        {
+          "text": "L'Indonésie",
+          "correct": true
+        },
+        {
+          "text": "Le Cambodge"
+        }
+      ],
+      "explication": "Borobudur, bâti au IXe siècle sur l'île de Java, est le plus grand temple bouddhiste du monde."
+    },
+    {
+      "id": "arc011",
+      "text": "Lesquels de ces architectes sont français ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Jean Nouvel",
+          "correct": true
+        },
+        {
+          "text": "Le Corbusier",
+          "correct": true
+        },
+        {
+          "text": "Auguste Perret",
+          "correct": true
+        },
+        {
+          "text": "Zaha Hadid"
+        },
+        {
+          "text": "Frank Lloyd Wright"
+        },
+        {
+          "text": "Renzo Piano"
+        }
+      ],
+      "explication": "Le Corbusier (d'origine suisse, naturalisé français), Jean Nouvel et Auguste Perret ont travaillé en France ; Zaha Hadid, Wright et Piano sont d'autres nationalités."
+    },
+    {
+      "id": "arc012",
+      "text": "Quel préfet a transformé Paris au XIXe siècle avec de grands boulevards ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Jean-Baptiste Colbert"
+        },
+        {
+          "text": "Georges-Eugène Haussmann",
+          "correct": true
+        },
+        {
+          "text": "Napoléon III"
+        },
+        {
+          "text": "Eugène Viollet-le-Duc"
+        }
+      ],
+      "explication": "Haussmann, sous Napoléon III, perce de larges avenues et uniformise les façades en pierre de taille, avec leurs balcons filants."
+    },
+    {
+      "id": "arc013",
+      "text": "Quelle cathédrale française est l'une des plus vastes par son volume intérieur ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Amiens",
+          "correct": true
+        },
+        {
+          "text": "Strasbourg"
+        },
+        {
+          "text": "Chartres"
+        },
+        {
+          "text": "Notre-Dame de Paris"
+        }
+      ],
+      "explication": "La cathédrale d'Amiens, construite au XIIIe siècle, abrite aussi le célèbre « Beau Dieu » du portail."
+    },
+    {
+      "id": "arc014",
+      "text": "Lesquels de ces édifices sont couverts par un dôme ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "La tour Eiffel"
+        },
+        {
+          "text": "Le Colisée"
+        },
+        {
+          "text": "Le Panthéon de Rome",
+          "correct": true
+        },
+        {
+          "text": "Sainte-Sophie",
+          "correct": true
+        },
+        {
+          "text": "Le Capitole des États-Unis",
+          "correct": true
+        },
+        {
+          "text": "Le viaduc de Millau"
+        }
+      ],
+      "explication": "Le Panthéon de Rome, Sainte-Sophie et le Capitole des États-Unis ont de grands dômes."
+    },
+    {
+      "id": "arc015",
+      "text": "Quel monument indien a été bâti en marbre blanc pour une épouse défunte ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le Fort rouge"
+        },
+        {
+          "text": "Le Palais des Vents"
+        },
+        {
+          "text": "Le Taj Mahal",
+          "correct": true
+        },
+        {
+          "text": "Le temple d'Or"
+        }
+      ],
+      "explication": "L'empereur moghol Shah Jahan l'a fait construire à partir de 1632 en l'honneur de son épouse Mumtaz Mahal."
+    },
+    {
+      "id": "arc016",
+      "text": "Quelle région est célèbre pour ses maisons à colombages et ses toits en pente ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La Corse"
+        },
+        {
+          "text": "L'Alsace",
+          "correct": true
+        },
+        {
+          "text": "La Bretagne"
+        },
+        {
+          "text": "La Provence"
+        }
+      ],
+      "explication": "Les maisons à colombages d'Alsace utilisent une ossature de bois dont les vides sont remplis de torchis ou de briques."
+    },
+    {
+      "id": "arc017",
+      "text": "Quelle ville a été reconstruite par Auguste Perret après la guerre ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Saint-Malo"
+        },
+        {
+          "text": "Caen"
+        },
+        {
+          "text": "Brest"
+        },
+        {
+          "text": "Le Havre",
+          "correct": true
+        }
+      ],
+      "explication": "Le centre du Havre, reconstruit en béton armé par Perret après les bombardements de 1944, est classé à l'Unesco depuis 2005."
+    },
+    {
+      "id": "arc018",
+      "text": "Quel palais est la résidence du président américain ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La Maison-Blanche",
+          "correct": true
+        },
+        {
+          "text": "Mount Vernon"
+        },
+        {
+          "text": "Le Pentagone"
+        },
+        {
+          "text": "Le Capitole"
+        }
+      ],
+      "explication": "La Maison-Blanche, de style néoclassique, est construite à partir de 1792 et repeinte en blanc après l'incendie de 1814."
+    },
+    {
+      "id": "arc019",
+      "text": "Comment appelle-t-on la partie arrondie d'une église derrière le chœur ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La nef"
+        },
+        {
+          "text": "Le narthex"
+        },
+        {
+          "text": "L'abside",
+          "correct": true
+        },
+        {
+          "text": "Le transept"
+        }
+      ],
+      "explication": "L'abside, souvent en demi-cercle, termine l'église vers l'est ; elle abrite parfois des chapelles rayonnantes."
+    },
+    {
+      "id": "arc020",
+      "text": "Quel monument londonien porte le nom de sa grosse cloche ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Buckingham Palace"
+        },
+        {
+          "text": "Tower Bridge"
+        },
+        {
+          "text": "Westminster Abbey"
+        },
+        {
+          "text": "Big Ben",
+          "correct": true
+        }
+      ],
+      "explication": "Big Ben désigne en réalité la cloche de 13 tonnes de la tour de l'Horloge, du palais de Westminster."
+    },
+    {
+      "id": "arc021",
+      "text": "Quel monument est entouré de cercles de pierres en Angleterre ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Stonehenge",
+          "correct": true
+        },
+        {
+          "text": "Carnac"
+        },
+        {
+          "text": "Newgrange"
+        },
+        {
+          "text": "Avebury"
+        }
+      ],
+      "explication": "Stonehenge, monument néolithique, est aligné sur le lever du soleil au solstice d'été."
+    },
+    {
+      "id": "arc022",
+      "text": "Lesquelles de ces constructions sont des ponts célèbres ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le pont du Gard",
+          "correct": true
+        },
+        {
+          "text": "L'Alhambra"
+        },
+        {
+          "text": "Le Golden Gate",
+          "correct": true
+        },
+        {
+          "text": "Le viaduc de Millau",
+          "correct": true
+        },
+        {
+          "text": "Les Invalides"
+        },
+        {
+          "text": "Le Panthéon"
+        }
+      ],
+      "explication": "Le pont du Gard (romain), le viaduc de Millau et le Golden Gate sont des ouvrages d'art ; les trois autres sont des bâtiments."
+    },
+    {
+      "id": "arc023",
+      "text": "Lesquels de ces monuments sont à Rome ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le Colisée",
+          "correct": true
+        },
+        {
+          "text": "Le Panthéon",
+          "correct": true
+        },
+        {
+          "text": "L'Alhambra"
+        },
+        {
+          "text": "Le Parthénon"
+        },
+        {
+          "text": "Le Forum",
+          "correct": true
+        },
+        {
+          "text": "La Giralda"
+        }
+      ],
+      "explication": "Le Colisée, le Panthéon et le Forum sont à Rome ; le Parthénon est à Athènes, la Giralda à Séville et l'Alhambra à Grenade."
+    },
+    {
+      "id": "arc024",
+      "text": "Lesquels de ces matériaux sont utilisés pour les vitraux ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le béton"
+        },
+        {
+          "text": "Le plomb",
+          "correct": true
+        },
+        {
+          "text": "Le verre coloré",
+          "correct": true
+        },
+        {
+          "text": "Le cuivre pur"
+        }
+      ],
+      "explication": "Les vitraux sont faits de morceaux de verre colorés sertis dans des baguettes de plomb."
+    },
+    {
+      "id": "arc025",
+      "text": "Qu'est-ce qu'un hôtel particulier ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Un petit hôtel de charme"
+        },
+        {
+          "text": "Une grande demeure en ville",
+          "correct": true
+        },
+        {
+          "text": "Une auberge de campagne"
+        },
+        {
+          "text": "Un palais royal"
+        }
+      ],
+      "explication": "Les hôtels particuliers, comme ceux du Marais à Paris, sont de grandes résidences de nobles ou de riches bourgeois construites entre cour et jardin."
+    },
+    {
+      "id": "arc026",
+      "text": "Quel monument mexicain est une pyramide à degrés des Mayas ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Tikal"
+        },
+        {
+          "text": "Machu Picchu"
+        },
+        {
+          "text": "Chichén Itzá",
+          "correct": true
+        },
+        {
+          "text": "Teotihuacán"
+        }
+      ],
+      "explication": "À Chichén Itzá, la pyramide de Kukulcán projette à l'équinoxe une ombre en forme de serpent."
+    },
+    {
+      "id": "arc027",
+      "text": "Quel système de proportions Le Corbusier a-t-il inventé ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Cadre blanc"
+        },
+        {
+          "text": "Le Modulor",
+          "correct": true
+        },
+        {
+          "text": "La Rotonde"
+        }
+      ],
+      "explication": "Le Modulor est une échelle de proportions fondée sur la taille humaine, appliquée dans la Cité radieuse."
+    },
+    {
+      "id": "arc028",
+      "text": "Quel style du XVIIe siècle se caractérise par des formes opulentes et des décors riches ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Le baroque",
+          "correct": true
+        },
+        {
+          "text": "Le minimalisme"
+        }
+      ],
+      "explication": "Le baroque, né à Rome au XVIIe siècle, se distingue par ses courbes, ses ornements et ses jeux d'ombre et de lumière."
+    },
+    {
+      "id": "arc029",
+      "text": "Quelle basilique blanche domine Montmartre ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Saint-Sulpice"
+        },
+        {
+          "text": "Le Sacré-Cœur",
+          "correct": true
+        },
+        {
+          "text": "Notre-Dame de Paris"
+        },
+        {
+          "text": "La Madeleine"
+        }
+      ],
+      "explication": "La basilique du Sacré-Cœur, de style romano-byzantin, est bâtie en pierre de Château-Landon qui blanchit avec la pluie."
+    },
+    {
+      "id": "arc030",
+      "text": "Comment s'appelle la pierre au sommet d'un arc, qui bloque les autres ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le linteau"
+        },
+        {
+          "text": "Le chapiteau"
+        },
+        {
+          "text": "La console"
+        },
+        {
+          "text": "La clef de voûte",
+          "correct": true
+        }
+      ],
+      "explication": "La clef de voûte est la dernière pierre posée au sommet d'un arc : elle verrouille l'ensemble."
+    },
+    {
+      "id": "arc031",
+      "text": "Quel est le plus ancien amphithéâtre romain de Gaule encore utilisé pour des spectacles ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Les arènes de Nîmes",
+          "correct": true
+        },
+        {
+          "text": "Les arènes de Lutèce"
+        },
+        {
+          "text": "Les arènes de Fréjus"
+        },
+        {
+          "text": "Les arènes de Saintes"
+        }
+      ],
+      "explication": "Les arènes de Nîmes, bâties vers 70 apr. J.-C., accueillent encore concerts et corridas."
+    },
+    {
+      "id": "arc032",
+      "text": "Quelle ouverture étroite permet de tirer à l'arc dans un mur de château ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La meurtrière",
+          "correct": true
+        },
+        {
+          "text": "La baie"
+        },
+        {
+          "text": "Le créneau"
+        },
+        {
+          "text": "La lucarne"
+        }
+      ],
+      "explication": "La meurtrière est une fente étroite : elle protège l'archer tout en lui laissant un angle de tir."
+    },
+    {
+      "id": "arc033",
+      "text": "Quel architecte danois a conçu l'Opéra de Sydney ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Arne Jacobsen"
+        },
+        {
+          "text": "Renzo Piano"
+        },
+        {
+          "text": "Alvar Aalto"
+        },
+        {
+          "text": "Jørn Utzon",
+          "correct": true
+        }
+      ],
+      "explication": "Les voiles de l'Opéra de Sydney sont inspirées d'une orange épluchée, selon Utzon ; le chantier a duré de 1959 à 1973."
+    },
+    {
+      "id": "arc034",
+      "text": "Quel monument américain a été sculpté dans le granit du Dakota du Sud ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le Lincoln Memorial"
+        },
+        {
+          "text": "Le mont Rushmore",
+          "correct": true
+        },
+        {
+          "text": "Le Golden Gate"
+        },
+        {
+          "text": "Le Capitole"
+        }
+      ],
+      "explication": "Quatre présidents américains y sont représentés : Washington, Jefferson, Theodore Roosevelt et Lincoln."
+    },
+    {
+      "id": "arc035",
+      "text": "Comment appelle-t-on les fossés qui entourent un château fort ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Les meurtrières"
+        },
+        {
+          "text": "Les créneaux"
+        },
+        {
+          "text": "Les douves",
+          "correct": true
+        },
+        {
+          "text": "Les mâchicoulis"
+        }
+      ],
+      "explication": "Les douves, souvent remplies d'eau, empêchent les assaillants d'atteindre les murs ; un pont-levis les franchit."
+    },
+    {
+      "id": "arc036",
+      "text": "Quelle cité fortifiée de Normandie est entourée par la marée ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Honfleur"
+        },
+        {
+          "text": "Le Mont-Saint-Michel",
+          "correct": true
+        },
+        {
+          "text": "Étretat"
+        },
+        {
+          "text": "Saint-Malo"
+        }
+      ],
+      "explication": "Le Mont-Saint-Michel est coiffé d'une abbaye dont la flèche est surmontée de la statue de l'archange saint Michel."
+    },
+    {
+      "id": "arc037",
+      "text": "Quel architecte danois a imaginé la Grande Arche de la Défense ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Johan Otto von Spreckelsen",
+          "correct": true
+        },
+        {
+          "text": "Dominique Perrault"
+        },
+        {
+          "text": "Jean Nouvel"
+        },
+        {
+          "text": "Ieoh Ming Pei"
+        }
+      ],
+      "explication": "La Grande Arche, inaugurée en 1989, est un cube creux dans lequel Notre-Dame de Paris pourrait tenir sous l'arche."
+    },
+    {
+      "id": "arc038",
+      "text": "Dans quelle ville française se trouvent les alignements mégalithiques les plus célèbres ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Quimper"
+        },
+        {
+          "text": "Vannes"
+        },
+        {
+          "text": "Carnac",
+          "correct": true
+        },
+        {
+          "text": "Rennes"
+        }
+      ],
+      "explication": "À Carnac, en Bretagne, des milliers de menhirs sont alignés depuis environ 6 500 ans."
+    },
+    {
+      "id": "arc039",
+      "text": "Quelle ville française est célèbre pour son château des ducs de Bretagne ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Vannes"
+        },
+        {
+          "text": "Rennes"
+        },
+        {
+          "text": "Brest"
+        },
+        {
+          "text": "Nantes",
+          "correct": true
+        }
+      ],
+      "explication": "Le château des ducs de Bretagne, à Nantes, est une forteresse de la fin du XVe siècle qui abrite aujourd'hui un musée."
+    },
+    {
+      "id": "arc040",
+      "text": "Lesquels de ces monuments sont des temples de l'Antiquité ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le Parthénon",
+          "correct": true
+        },
+        {
+          "text": "Le temple de Karnak",
+          "correct": true
+        },
+        {
+          "text": "Sainte-Sophie"
+        },
+        {
+          "text": "Le Panthéon de Rome",
+          "correct": true
+        },
+        {
+          "text": "La Sainte-Chapelle"
+        },
+        {
+          "text": "Notre-Dame"
+        }
+      ],
+      "explication": "Le Parthénon (Grèce), le Panthéon de Rome et le temple de Karnak (Égypte) sont des temples antiques."
+    },
+    {
+      "id": "arc041",
+      "text": "Quel pont londonien est composé de deux tours et d'un tablier basculant ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Millennium Bridge"
+        },
+        {
+          "text": "London Bridge"
+        },
+        {
+          "text": "Tower Bridge",
+          "correct": true
+        },
+        {
+          "text": "Westminster Bridge"
+        }
+      ],
+      "explication": "Tower Bridge, inauguré en 1894, relève ses deux ponts-levis pour laisser passer les navires."
+    },
+    {
+      "id": "arc042",
+      "text": "Dans quelle ville se trouve la cathédrale Saint-Basile, aux dômes colorés ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Varsovie"
+        },
+        {
+          "text": "Moscou",
+          "correct": true
+        },
+        {
+          "text": "Kiev"
+        },
+        {
+          "text": "Saint-Pétersbourg"
+        }
+      ],
+      "explication": "Construite au XVIe siècle sur la place Rouge sur ordre d'Ivan le Terrible, elle a neuf chapelles aux dômes en bulbe très colorés."
+    },
+    {
+      "id": "arc043",
+      "text": "Lesquels de ces mots désignent des parties d'une église ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le transept",
+          "correct": true
+        },
+        {
+          "text": "Les douves"
+        },
+        {
+          "text": "La nef",
+          "correct": true
+        },
+        {
+          "text": "Le chœur",
+          "correct": true
+        },
+        {
+          "text": "Le donjon"
+        },
+        {
+          "text": "Le beffroi"
+        }
+      ],
+      "explication": "Nef, chœur et transept sont des parties d'une église ; donjon et douves appartiennent aux châteaux forts, le beffroi à l'hôtel de ville."
+    },
+    {
+      "id": "arc044",
+      "text": "Quel architecte japonais a conçu le stade olympique de Tokyo 2020 ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Kenzo Tange"
+        },
+        {
+          "text": "Kengo Kuma",
+          "correct": true
+        }
+      ],
+      "explication": "Kengo Kuma a conçu le stade en utilisant beaucoup de bois de cèdre ; Kenzo Tange avait dessiné celui de 1964."
+    },
+    {
+      "id": "arc045",
+      "text": "Quel pont de New York relie Manhattan à Brooklyn depuis 1883 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le Queensboro Bridge"
+        },
+        {
+          "text": "Le Manhattan Bridge"
+        },
+        {
+          "text": "Le George Washington Bridge"
+        },
+        {
+          "text": "Le Brooklyn Bridge",
+          "correct": true
+        }
+      ],
+      "explication": "Le pont de Brooklyn est un pont suspendu en granit et en acier conçu par John Roebling, mort pendant les travaux."
+    },
+    {
+      "id": "arc046",
+      "text": "Lesquels de ces styles sont du Moyen Âge ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "L'Art déco"
+        },
+        {
+          "text": "Le Bauhaus"
+        },
+        {
+          "text": "Le gothique",
+          "correct": true
+        },
+        {
+          "text": "Le roman",
+          "correct": true
+        },
+        {
+          "text": "Le néoclassique"
+        },
+        {
+          "text": "Le baroque"
+        }
+      ],
+      "explication": "Les styles roman (XIe-XIIe) et gothique (XIIe-XVe) appartiennent au Moyen Âge ; les autres sont plus récents."
+    },
+    {
+      "id": "arc047",
+      "text": "Quel architecte italien a co-conçu le centre Pompidou avec Richard Rogers ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Renzo Piano",
+          "correct": true
+        },
+        {
+          "text": "Gae Aulenti"
+        },
+        {
+          "text": "Carlo Scarpa"
+        },
+        {
+          "text": "Aldo Rossi"
+        }
+      ],
+      "explication": "Ouvert en 1977 à Paris, le centre Pompidou affiche ses tuyaux, escaliers et structures à l'extérieur, en couleurs."
+    },
+    {
+      "id": "arc048",
+      "text": "Quelle basilique est considérée comme le premier monument gothique ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Notre-Dame de Paris"
+        },
+        {
+          "text": "Saint-Denis",
+          "correct": true
+        },
+        {
+          "text": "Cluny"
+        },
+        {
+          "text": "Chartres"
+        }
+      ],
+      "explication": "L'abbé Suger y fait appliquer vers 1140 les voûtes d'ogives et de grandes ouvertures : l'art gothique est né."
+    },
+    {
+      "id": "arc049",
+      "text": "Comment s'appelle l'habitat traditionnel mongol de tente ronde ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le tipi"
+        },
+        {
+          "text": "L'igloo"
+        },
+        {
+          "text": "Le chalet"
+        },
+        {
+          "text": "La yourte",
+          "correct": true
+        }
+      ],
+      "explication": "La yourte, tente à armature de bois couverte de feutre, se démonte facilement pour suivre les troupeaux nomades."
+    },
+    {
+      "id": "arc050",
+      "text": "Quel style architectural est associé à Notre-Dame de Paris ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le roman"
+        },
+        {
+          "text": "Le néoclassique"
+        },
+        {
+          "text": "Le gothique",
+          "correct": true
+        }
+      ],
+      "explication": "La construction commence en 1163 sous l'évêque Maurice de Sully et dure près de deux siècles, avec des arcs-boutants pour soutenir les murs."
+    },
+    {
+      "id": "arc051",
+      "text": "Quel facteur de campagne a construit un « Palais idéal » à Hauterives ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Raymond Isidore"
+        },
+        {
+          "text": "Henri Rousseau"
+        },
+        {
+          "text": "Ferdinand Cheval",
+          "correct": true
+        },
+        {
+          "text": "Marcel Duchamp"
+        }
+      ],
+      "explication": "Le facteur Cheval a bâti seul son palais, entre 1879 et 1912, à partir des cailloux ramassés sur ses tournées."
+    },
+    {
+      "id": "arc052",
+      "text": "Quel monument bruxellois reproduit un cristal de fer à l'échelle de 165 milliards ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "L'Atomium",
+          "correct": true
+        },
+        {
+          "text": "Le Palais de justice"
+        },
+        {
+          "text": "Le Berlaymont"
+        },
+        {
+          "text": "Le Manneken-Pis"
+        }
+      ],
+      "explication": "L'Atomium, construit pour l'Expo universelle de 1958, reproduit les neuf atomes d'un cristal de fer, agrandi 165 milliards de fois."
+    },
+    {
+      "id": "arc053",
+      "text": "Quel architecte du XVIIe siècle a donné son nom à un type de toit ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "François Mansart",
+          "correct": true
+        },
+        {
+          "text": "André Le Nôtre"
+        },
+        {
+          "text": "Louis Le Vau"
+        },
+        {
+          "text": "Jules Hardouin-Mansart"
+        }
+      ],
+      "explication": "Le toit à la Mansart a deux pentes, l'une plus raide : il permet d'aménager un étage sous les combles, la mansarde."
+    },
+    {
+      "id": "arc054",
+      "text": "Lesquels de ces monuments sont en Asie ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Teotihuacán"
+        },
+        {
+          "text": "La Grande Muraille",
+          "correct": true
+        },
+        {
+          "text": "Borobudur",
+          "correct": true
+        },
+        {
+          "text": "Chichén Itzá"
+        },
+        {
+          "text": "Stonehenge"
+        },
+        {
+          "text": "Le Taj Mahal",
+          "correct": true
+        }
+      ],
+      "explication": "Borobudur (Indonésie), le Taj Mahal (Inde) et la Grande Muraille (Chine) sont asiatiques ; Chichén Itzá et Teotihuacán sont au Mexique, Stonehenge en Angleterre."
+    },
+    {
+      "id": "arc055",
+      "text": "Quel monument romain a un dôme à ouverture centrale, l'oculus ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Panthéon de Rome",
+          "correct": true
+        },
+        {
+          "text": "Le Forum"
+        },
+        {
+          "text": "La basilique Saint-Pierre"
+        }
+      ],
+      "explication": "Le Panthéon de Rome, bâti sous Hadrien, a un dôme en béton non armé qui est resté le plus grand du monde pendant plus de mille ans."
+    },
+    {
+      "id": "arc056",
+      "text": "Quel architecte italien a donné son nom au style palladien ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Bramante"
+        },
+        {
+          "text": "Andrea Palladio",
+          "correct": true
+        },
+        {
+          "text": "Filippo Brunelleschi"
+        },
+        {
+          "text": "Léonard de Vinci"
+        }
+      ],
+      "explication": "Palladio, architecte vénitien du XVIe siècle, inspire des villas et des bâtiments dans le monde entier."
+    },
+    {
+      "id": "arc057",
+      "text": "Quelle basilique stambouliote fut d'abord église puis mosquée et musée ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le Grand Bazar"
+        },
+        {
+          "text": "Le Palais de Topkapi"
+        },
+        {
+          "text": "Sainte-Sophie",
+          "correct": true
+        },
+        {
+          "text": "La Mosquée Bleue"
+        }
+      ],
+      "explication": "Sainte-Sophie, bâtie au VIe siècle sous Justinien, fut église, puis mosquée à partir de 1453."
+    },
+    {
+      "id": "arc058",
+      "text": "Lesquels de ces châteaux sont situés dans la vallée de la Loire ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Chenonceau",
+          "correct": true
+        },
+        {
+          "text": "Chambord",
+          "correct": true
+        },
+        {
+          "text": "Versailles"
+        },
+        {
+          "text": "Amboise",
+          "correct": true
+        },
+        {
+          "text": "Vaux-le-Vicomte"
+        },
+        {
+          "text": "Fontainebleau"
+        }
+      ],
+      "explication": "Chambord, Chenonceau et Amboise sont des châteaux de la Loire ; Versailles, Fontainebleau et Vaux-le-Vicomte sont en Île-de-France."
+    },
+    {
+      "id": "arc059",
+      "text": "Quel artiste autrichien a conçu des immeubles colorés et sans lignes droites à Vienne ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Friedensreich Hundertwasser",
+          "correct": true
+        },
+        {
+          "text": "Egon Schiele"
+        }
+      ],
+      "explication": "Hundertwasser refusait la ligne droite, « inconnue de la nature » : ses immeubles ont des sols ondulés et des arbres sur les toits."
+    },
+    {
+      "id": "arc060",
+      "text": "Lesquels de ces mots sont des types de colonne ou de support ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Une cariatide",
+          "correct": true
+        },
+        {
+          "text": "Une colonne",
+          "correct": true
+        },
+        {
+          "text": "Un porche"
+        },
+        {
+          "text": "Un pilier",
+          "correct": true
+        },
+        {
+          "text": "Une corniche"
+        },
+        {
+          "text": "Une lucarne"
+        }
+      ],
+      "explication": "Un pilier, une colonne et une cariatide soutiennent ; la lucarne, la corniche et le porche ont d'autres fonctions."
+    },
+    {
+      "id": "arc061",
+      "text": "Quel style est caractérisé par des arcs en plein cintre et de gros murs ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Le roman",
+          "correct": true
+        },
+        {
+          "text": "Le baroque"
+        }
+      ],
+      "explication": "L'art roman (XIe-XIIe siècles), avec ses voûtes en berceau et ses murs épais, précède l'art gothique, plus élancé et lumineux."
+    },
+    {
+      "id": "arc062",
+      "text": "Quel architecte a imaginé la Cité radieuse de Marseille ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Oscar Niemeyer"
+        },
+        {
+          "text": "Renzo Piano"
+        },
+        {
+          "text": "Frank Gehry"
+        },
+        {
+          "text": "Le Corbusier",
+          "correct": true
+        }
+      ],
+      "explication": "La Cité radieuse (1952) est un immeuble d'habitation sur pilotis, conçu comme un petit village vertical avec commerces et école sur le toit."
+    },
+    {
+      "id": "arc063",
+      "text": "Lesquelles de ces œuvres sont de Gaudí ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le Guggenheim de Bilbao"
+        },
+        {
+          "text": "Le parc Güell",
+          "correct": true
+        },
+        {
+          "text": "La Casa Batlló",
+          "correct": true
+        },
+        {
+          "text": "La Cité radieuse"
+        },
+        {
+          "text": "La Sagrada Família",
+          "correct": true
+        },
+        {
+          "text": "La Villa Savoye"
+        }
+      ],
+      "explication": "Gaudí a signé la Sagrada Família, le parc Güell et la Casa Batlló, à Barcelone."
+    },
+    {
+      "id": "arc064",
+      "text": "Quel édifice parisien abrite le tombeau de Napoléon Ier ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La Madeleine"
+        },
+        {
+          "text": "Le Panthéon"
+        },
+        {
+          "text": "Les Invalides",
+          "correct": true
+        },
+        {
+          "text": "Notre-Dame"
+        }
+      ],
+      "explication": "Les cendres de Napoléon y sont rapportées en 1840 de Sainte-Hélène, sous le dôme doré de l'hôtel des Invalides."
+    },
+    {
+      "id": "arc065",
+      "text": "Quel ingénieur britannique est l'architecte du viaduc de Millau ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Gustave Eiffel"
+        },
+        {
+          "text": "Santiago Calatrava"
+        },
+        {
+          "text": "Richard Rogers"
+        },
+        {
+          "text": "Norman Foster",
+          "correct": true
+        }
+      ],
+      "explication": "Le viaduc de Millau, inauguré en 2004, est un pont haubané conçu avec l'ingénieur Michel Virlogeux."
+    },
+    {
+      "id": "arc066",
+      "text": "Quel ingénieur a bâti des places fortes dont certaines sont inscrites à l'Unesco ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Vauban",
+          "correct": true
+        },
+        {
+          "text": "Eiffel"
+        },
+        {
+          "text": "Colbert"
+        },
+        {
+          "text": "Haussmann"
+        }
+      ],
+      "explication": "Vauban, maréchal de Louis XIV, a fortifié des villes comme Besançon, Briançon ou Saint-Malo ; douze sites forment un bien Unesco."
+    },
+    {
+      "id": "arc067",
+      "text": "Dans quelle ville se trouve la tour de la Giralda, ancien minaret ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Grenade"
+        },
+        {
+          "text": "Séville",
+          "correct": true
+        },
+        {
+          "text": "Cordoue"
+        },
+        {
+          "text": "Valence"
+        }
+      ],
+      "explication": "La Giralda, ancien minaret de la grande mosquée, est devenue le clocher de la cathédrale de Séville après la Reconquista."
+    },
+    {
+      "id": "arc068",
+      "text": "Lesquels de ces ponts sont à San Francisco ou à New York ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le Pont Neuf"
+        },
+        {
+          "text": "Le Golden Gate",
+          "correct": true
+        },
+        {
+          "text": "Tower Bridge"
+        },
+        {
+          "text": "Le Brooklyn Bridge",
+          "correct": true
+        }
+      ],
+      "explication": "Le Golden Gate est à San Francisco, le Brooklyn Bridge à New York ; le Pont Neuf est à Paris et Tower Bridge à Londres."
+    },
+    {
+      "id": "arc069",
+      "text": "Quel pharaon a fait bâtir la Grande Pyramide de Gizeh ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Akhenaton"
+        },
+        {
+          "text": "Khéops",
+          "correct": true
+        }
+      ],
+      "explication": "Khéops, pharaon de la IVe dynastie, a fait bâtir cette pyramide vers 2560 av. J.-C. : elle comprend plus de deux millions de blocs."
+    },
+    {
+      "id": "arc070",
+      "text": "Quelle maison traditionnelle marocaine a une cour intérieure avec un jardin ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le riad",
+          "correct": true
+        },
+        {
+          "text": "Le chalet"
+        },
+        {
+          "text": "Le patio"
+        }
+      ],
+      "explication": "Le riad s'organise autour d'un jardin ou d'un patio avec une fontaine, à l'abri des regards de la rue."
+    },
+    {
+      "id": "arc071",
+      "text": "Comment appelle-t-on la partie principale d'une église, entre les piliers ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le chœur"
+        },
+        {
+          "text": "L'abside"
+        },
+        {
+          "text": "La nef",
+          "correct": true
+        },
+        {
+          "text": "Le transept"
+        }
+      ],
+      "explication": "La nef va de l'entrée au chœur ; le transept la croise, ce qui donne à l'église un plan en forme de croix."
+    },
+    {
+      "id": "arc072",
+      "text": "Quel château de la Loire est bâti sur le Cher ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Chambord"
+        },
+        {
+          "text": "Chenonceau",
+          "correct": true
+        },
+        {
+          "text": "Azay-le-Rideau"
+        },
+        {
+          "text": "Amboise"
+        }
+      ],
+      "explication": "Chenonceau enjambe le Cher grâce à une galerie bâtie sur un pont ; il fut le « château des Dames », du fait de ses châtelaines successives."
+    },
+    {
+      "id": "arc073",
+      "text": "Quel ordre grec a un chapiteau orné de feuilles d'acanthe ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le toscan"
+        },
+        {
+          "text": "Le dorique"
+        },
+        {
+          "text": "L'ionique"
+        },
+        {
+          "text": "Le corinthien",
+          "correct": true
+        }
+      ],
+      "explication": "Le corinthien est le plus orné des trois ordres grecs, très utilisé par les Romains."
+    },
+    {
+      "id": "arc074",
+      "text": "Comment s'appellent les cloisons coulissantes japonaises en papier ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Des shoji",
+          "correct": true
+        },
+        {
+          "text": "Des noren"
+        },
+        {
+          "text": "Des tokonoma"
+        },
+        {
+          "text": "Des tatamis"
+        }
+      ],
+      "explication": "Les shoji laissent passer une lumière douce ; les fusuma sont leurs cousins opaques. Les tatamis couvrent le sol."
+    },
+    {
+      "id": "arc075",
+      "text": "Lesquels de ces monuments ont une forme de pyramide ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "La Giralda"
+        },
+        {
+          "text": "La pyramide du Louvre",
+          "correct": true
+        },
+        {
+          "text": "Khéops",
+          "correct": true
+        },
+        {
+          "text": "Chichén Itzá",
+          "correct": true
+        },
+        {
+          "text": "Le Colisée"
+        },
+        {
+          "text": "Le Panthéon"
+        }
+      ],
+      "explication": "Khéops, Chichén Itzá et la pyramide du Louvre en verre ont une forme pyramidale."
+    },
+    {
+      "id": "arc076",
+      "text": "Quel dôme domine la cathédrale de Florence ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Celui de Palladio"
+        },
+        {
+          "text": "Celui de Vasari"
+        },
+        {
+          "text": "Celui de Brunelleschi",
+          "correct": true
+        },
+        {
+          "text": "Celui de Michel-Ange"
+        }
+      ],
+      "explication": "Brunelleschi a conçu en 1420-1436 cette coupole sans charpente, la plus grande en maçonnerie jamais construite."
+    },
+    {
+      "id": "arc077",
+      "text": "Quel style est celui du Chrysler Building de New York ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le brutalisme"
+        },
+        {
+          "text": "L'Art déco",
+          "correct": true
+        },
+        {
+          "text": "L'Art nouveau"
+        },
+        {
+          "text": "Le gothique"
+        }
+      ],
+      "explication": "Terminé en 1930, le Chrysler Building est couronné de pointes d'acier rappelant les enjoliveurs d'une voiture de la marque."
+    },
+    {
+      "id": "arc078",
+      "text": "Quelle ville italienne est bâtie sur des pilotis dans une lagune ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Venise",
+          "correct": true
+        },
+        {
+          "text": "Gênes"
+        },
+        {
+          "text": "Trieste"
+        },
+        {
+          "text": "Ravenne"
+        }
+      ],
+      "explication": "Venise repose sur des millions de pieux de bois enfoncés dans la vase de la lagune, qui se conservent grâce à l'absence d'oxygène."
+    },
+    {
+      "id": "arc079",
+      "text": "Qu'est-ce qu'un campanile ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Un minaret"
+        },
+        {
+          "text": "Un phare"
+        },
+        {
+          "text": "Un beffroi civil"
+        },
+        {
+          "text": "Un clocher isolé",
+          "correct": true
+        }
+      ],
+      "explication": "En Italie, le campanile est souvent séparé de l'église ; la tour de Pise est le campanile de la cathédrale."
+    },
+    {
+      "id": "arc080",
+      "text": "Lesquels de ces monuments ont été construits pour une exposition universelle ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La tour Eiffel",
+          "correct": true
+        },
+        {
+          "text": "Le Panthéon"
+        },
+        {
+          "text": "Le Colisée"
+        },
+        {
+          "text": "L'Atomium",
+          "correct": true
+        }
+      ],
+      "explication": "La tour Eiffel (Paris, 1889) et l'Atomium (Bruxelles, 1958) ont été construits pour une exposition universelle."
+    },
+    {
+      "id": "arc081",
+      "text": "Quelle forme a le Pentagone ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Un pentagone",
+          "correct": true
+        },
+        {
+          "text": "Un hexagone"
+        },
+        {
+          "text": "Un cercle"
+        },
+        {
+          "text": "Un octogone"
+        }
+      ],
+      "explication": "Le Pentagone, siège du ministère américain de la Défense, a été construit en 1941-1943 sur plan à cinq côtés."
+    },
+    {
+      "id": "arc082",
+      "text": "À quoi sert un minaret ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "À abriter les cloches"
+        },
+        {
+          "text": "À appeler à la prière",
+          "correct": true
+        },
+        {
+          "text": "À stocker de l'eau"
+        },
+        {
+          "text": "À observer les étoiles"
+        }
+      ],
+      "explication": "Le muezzin y appelle à la prière cinq fois par jour ; aujourd'hui, un haut-parleur le remplace dans bien des mosquées."
+    },
+    {
+      "id": "arc083",
+      "text": "Quel style a inspiré les bouches de métro parisiennes d'Hector Guimard ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le baroque"
+        },
+        {
+          "text": "L'Art déco"
+        },
+        {
+          "text": "Le gothique"
+        },
+        {
+          "text": "L'Art nouveau",
+          "correct": true
+        }
+      ],
+      "explication": "Les entrées de métro de Guimard, avec leurs tiges de fonte en forme de plantes, sont un exemple de l'Art nouveau vers 1900."
+    },
+    {
+      "id": "arc084",
+      "text": "Lesquels de ces ordres grecs existent ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Dorique",
+          "correct": true
+        },
+        {
+          "text": "Corinthien",
+          "correct": true
+        },
+        {
+          "text": "Roman"
+        },
+        {
+          "text": "Baroque"
+        },
+        {
+          "text": "Ionique",
+          "correct": true
+        },
+        {
+          "text": "Gothique"
+        }
+      ],
+      "explication": "Les trois ordres grecs classiques sont le dorique, l'ionique et le corinthien ; roman, gothique et baroque sont des styles médiévaux ou modernes."
+    },
+    {
+      "id": "arc085",
+      "text": "Quelle chapelle parisienne, aux vitraux immenses, a été bâtie pour Louis IX ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Saint-Sulpice"
+        },
+        {
+          "text": "Le Val-de-Grâce"
+        },
+        {
+          "text": "La Sainte-Chapelle",
+          "correct": true
+        },
+        {
+          "text": "La Madeleine"
+        }
+      ],
+      "explication": "La Sainte-Chapelle, achevée en 1248, abritait la couronne d'épines rapportée de Constantinople."
+    },
+    {
+      "id": "arc086",
+      "text": "Dans quelle ville a été bâti le premier gratte-ciel, en 1885 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Chicago",
+          "correct": true
+        },
+        {
+          "text": "New York"
+        },
+        {
+          "text": "Philadelphie"
+        },
+        {
+          "text": "Boston"
+        }
+      ],
+      "explication": "Le Home Insurance Building de Chicago avait dix étages et une ossature en acier : il ouvre l'ère des gratte-ciel."
+    },
+    {
+      "id": "arc087",
+      "text": "Comment appelle-t-on le triangle au-dessus de l'entrée d'un temple grec ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Un entablement"
+        },
+        {
+          "text": "Une frise"
+        },
+        {
+          "text": "Un chapiteau"
+        },
+        {
+          "text": "Un fronton",
+          "correct": true
+        }
+      ],
+      "explication": "Le fronton du Parthénon était orné de sculptures racontant la naissance d'Athéna."
+    },
+    {
+      "id": "arc088",
+      "text": "Quel temple japonais est recouvert de feuilles d'or ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Pavillon d'argent"
+        },
+        {
+          "text": "Le Sensō-ji"
+        },
+        {
+          "text": "Le Pavillon d'or",
+          "correct": true
+        },
+        {
+          "text": "Le Itsukushima"
+        }
+      ],
+      "explication": "Le Pavillon d'or (Kinkaku-ji), à Kyoto, est un temple zen dont les deux étages supérieurs sont couverts de feuilles d'or."
+    },
+    {
+      "id": "arc089",
+      "text": "Lesquels de ces mots désignent des éléments d'un château fort ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Les douves",
+          "correct": true
+        },
+        {
+          "text": "Le chœur"
+        },
+        {
+          "text": "Le pont-levis",
+          "correct": true
+        },
+        {
+          "text": "Le donjon",
+          "correct": true
+        },
+        {
+          "text": "Le transept"
+        },
+        {
+          "text": "La nef"
+        }
+      ],
+      "explication": "Douves, donjon et pont-levis sont des éléments de défense d'un château fort."
+    },
+    {
+      "id": "arc090",
+      "text": "Quel immeuble de New York a été construit en 410 jours environ ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Chrysler Building"
+        },
+        {
+          "text": "L'Empire State Building",
+          "correct": true
+        },
+        {
+          "text": "Le One World Trade Center"
+        },
+        {
+          "text": "Le Flatiron"
+        }
+      ],
+      "explication": "L'Empire State Building est terminé en 1931 ; il a été le plus haut du monde pendant près de quarante ans."
+    },
+    {
+      "id": "arc091",
+      "text": "Lesquels de ces peuples ont inventé un type d'habitat en tente ou en neige ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Les Suisses (chalet)"
+        },
+        {
+          "text": "Les Normands (colombage)"
+        },
+        {
+          "text": "Les Mongols (yourte)",
+          "correct": true
+        },
+        {
+          "text": "Les Maures (riad)"
+        },
+        {
+          "text": "Les Sioux (tipi)",
+          "correct": true
+        },
+        {
+          "text": "Les Inuits (igloo)",
+          "correct": true
+        }
+      ],
+      "explication": "Yourte, igloo et tipi sont des habitats mobiles ou temporaires ; les trois autres sont en dur."
+    },
+    {
+      "id": "arc092",
+      "text": "Lesquels de ces monuments sont des tours ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "La tour Eiffel",
+          "correct": true
+        },
+        {
+          "text": "Le Colisée"
+        },
+        {
+          "text": "La tour de Pise",
+          "correct": true
+        },
+        {
+          "text": "Le Taj Mahal"
+        },
+        {
+          "text": "L'Arc de triomphe"
+        },
+        {
+          "text": "Big Ben",
+          "correct": true
+        }
+      ],
+      "explication": "La tour Eiffel, la tour de Pise et la tour de l'Horloge (Big Ben) sont des tours ; les autres sont des arcs, un amphithéâtre ou un mausolée."
+    },
+    {
+      "id": "arc093",
+      "text": "Quel monument romain pouvait accueillir des dizaines de milliers de spectateurs ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Les Thermes de Caracalla"
+        },
+        {
+          "text": "Le Colisée",
+          "correct": true
+        },
+        {
+          "text": "Le Panthéon"
+        },
+        {
+          "text": "Le Forum"
+        }
+      ],
+      "explication": "Inauguré en 80 apr. J.-C., le Colisée accueillait des combats de gladiateurs, des chasses d'animaux et parfois des spectacles navals."
+    },
+    {
+      "id": "arc094",
+      "text": "Comment appelle-t-on la tour d'une ville qui sert de clocher civil ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Un minaret"
+        },
+        {
+          "text": "Un donjon"
+        },
+        {
+          "text": "Un campanile"
+        },
+        {
+          "text": "Un beffroi",
+          "correct": true
+        }
+      ],
+      "explication": "Les beffrois du nord de la France et de la Belgique symbolisent les libertés communales ; plusieurs sont inscrits à l'Unesco."
+    },
+    {
+      "id": "arc095",
+      "text": "De quoi le béton armé est-il renforcé ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "De fibres de verre"
+        },
+        {
+          "text": "De poutres de bois"
+        },
+        {
+          "text": "De barres d'acier",
+          "correct": true
+        },
+        {
+          "text": "De plaques de plomb"
+        }
+      ],
+      "explication": "Le béton armé associe la résistance du béton à la compression et celle de l'acier à la traction ; il révolutionne la construction au XXe siècle."
+    },
+    {
+      "id": "arc096",
+      "text": "Lesquels de ces monuments sont à Paris ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le Panthéon",
+          "correct": true
+        },
+        {
+          "text": "La Sainte-Chapelle",
+          "correct": true
+        },
+        {
+          "text": "Le Colisée"
+        },
+        {
+          "text": "La Giralda"
+        },
+        {
+          "text": "Chenonceau"
+        },
+        {
+          "text": "Les Invalides",
+          "correct": true
+        }
+      ],
+      "explication": "Le Panthéon, les Invalides et la Sainte-Chapelle sont à Paris ; le Colisée est à Rome, la Giralda à Séville et Chenonceau en Touraine."
+    },
+    {
+      "id": "arc097",
+      "text": "Quel monument a été construit à la gloire de la Grande Armée à Paris ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "L'Arc de triomphe",
+          "correct": true
+        },
+        {
+          "text": "L'Arc du Carrousel"
+        },
+        {
+          "text": "L'Obélisque"
+        },
+        {
+          "text": "La colonne Vendôme"
+        }
+      ],
+      "explication": "Napoléon commande l'Arc de triomphe en 1806 ; il est achevé en 1836 et abrite depuis 1921 la tombe du Soldat inconnu."
+    },
+    {
+      "id": "arc098",
+      "text": "Lesquels de ces monuments sont des tombeaux ou des mausolées ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Les Invalides",
+          "correct": true
+        },
+        {
+          "text": "Le Colisée"
+        },
+        {
+          "text": "Le Taj Mahal",
+          "correct": true
+        },
+        {
+          "text": "La pyramide de Khéops",
+          "correct": true
+        },
+        {
+          "text": "L'Opéra de Sydney"
+        },
+        {
+          "text": "La tour Eiffel"
+        }
+      ],
+      "explication": "Le Taj Mahal, la pyramide de Khéops et le dôme des Invalides abritent des tombes ; les autres ont d'autres usages."
+    },
+    {
+      "id": "arc099",
+      "text": "Quel peuple construit des igloos avec des blocs de neige ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Les Sioux"
+        },
+        {
+          "text": "Les Inuits",
+          "correct": true
+        },
+        {
+          "text": "Les Mongols"
+        },
+        {
+          "text": "Les Aborigènes"
+        }
+      ],
+      "explication": "L'igloo est un abri de chasse temporaire des Inuits du Canada ; les habitations d'hiver étaient souvent en terre ou en pierre."
+    },
+    {
+      "id": "arc100",
+      "text": "Lesquels de ces bâtiments sont de Le Corbusier ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "La Villa Savoye",
+          "correct": true
+        },
+        {
+          "text": "Le Guggenheim"
+        },
+        {
+          "text": "La Sagrada Família"
+        },
+        {
+          "text": "L'Opéra de Sydney"
+        },
+        {
+          "text": "La Cité radieuse",
+          "correct": true
+        },
+        {
+          "text": "La chapelle de Ronchamp",
+          "correct": true
+        }
+      ],
+      "explication": "La Villa Savoye, la Cité radieuse et la chapelle Notre-Dame-du-Haut à Ronchamp sont de Le Corbusier."
+    },
+    {
+      "id": "arc101",
+      "text": "Quel mouvement allemand de 1919 a fondé une école d'architecture et de design ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le Constructivisme"
+        },
+        {
+          "text": "Le Cubisme"
+        },
+        {
+          "text": "Le De Stijl"
+        },
+        {
+          "text": "Le Bauhaus",
+          "correct": true
+        }
+      ],
+      "explication": "Le Bauhaus, fondé par Walter Gropius à Weimar, prône l'union de l'art, de l'artisanat et de l'industrie."
+    },
+    {
+      "id": "arc102",
+      "text": "Lesquels de ces monuments se trouvent en Espagne ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le Colisée"
+        },
+        {
+          "text": "La Giralda",
+          "correct": true
+        },
+        {
+          "text": "La tour de Pise"
+        },
+        {
+          "text": "L'Alhambra",
+          "correct": true
+        },
+        {
+          "text": "La Sagrada Família",
+          "correct": true
+        },
+        {
+          "text": "Les Invalides"
+        }
+      ],
+      "explication": "L'Alhambra (Grenade), la Sagrada Família (Barcelone) et la Giralda (Séville) sont espagnols."
+    },
+    {
+      "id": "arc103",
+      "text": "Lesquels de ces éléments se trouvent dans une cathédrale gothique ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Une rosace",
+          "correct": true
+        },
+        {
+          "text": "Une flèche",
+          "correct": true
+        },
+        {
+          "text": "Un oculus"
+        },
+        {
+          "text": "Des arcs-boutants",
+          "correct": true
+        },
+        {
+          "text": "Des pilotis"
+        },
+        {
+          "text": "Un minaret"
+        }
+      ],
+      "explication": "Rosace, arcs-boutants et flèche sont gothiques ; l'oculus rappelle le Panthéon romain, les pilotis le Corbusier et le minaret l'architecture musulmane."
+    },
+    {
+      "id": "arc104",
+      "text": "Quel architecte a restauré la cité de Carcassonne au XIXe siècle ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Vauban"
+        },
+        {
+          "text": "Hector Guimard"
+        },
+        {
+          "text": "Eugène Viollet-le-Duc",
+          "correct": true
+        }
+      ],
+      "explication": "Viollet-le-Duc a aussi restauré Notre-Dame de Paris et imaginé sa flèche, qui a brûlé en 2019."
+    },
+    {
+      "id": "arc105",
+      "text": "Quelle cathédrale française est célèbre pour son labyrinthe et ses vitraux bleus ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Reims"
+        },
+        {
+          "text": "Strasbourg"
+        },
+        {
+          "text": "Chartres",
+          "correct": true
+        },
+        {
+          "text": "Amiens"
+        }
+      ],
+      "explication": "La cathédrale de Chartres conserve la plupart de ses vitraux du XIIIe siècle et un labyrinthe dessiné sur le sol de la nef."
+    },
+    {
+      "id": "arc106",
+      "text": "Que fut le Louvre avant d'être un musée ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Un palais royal",
+          "correct": true
+        },
+        {
+          "text": "Un opéra"
+        },
+        {
+          "text": "Une prison d'État"
+        },
+        {
+          "text": "Un hôpital"
+        }
+      ],
+      "explication": "Forteresse sous Philippe Auguste, puis résidence des rois, le Louvre devient un musée en 1793, pendant la Révolution."
+    },
+    {
+      "id": "arc107",
+      "text": "Quel peintre a rendu le palais Garnier célèbre avec le plafond de sa salle ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Marc Chagall",
+          "correct": true
+        },
+        {
+          "text": "Pablo Picasso"
+        },
+        {
+          "text": "Henri Matisse"
+        },
+        {
+          "text": "Claude Monet"
+        }
+      ],
+      "explication": "Le plafond de la salle de l'Opéra Garnier a été peint par Chagall en 1964, et il a fait polémique dans ce cadre du XIXe siècle."
+    },
+    {
+      "id": "arc108",
+      "text": "Quel monument de Jordanie est taillé dans la roche rose ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Persépolis"
+        },
+        {
+          "text": "Pétra",
+          "correct": true
+        },
+        {
+          "text": "Baalbek"
+        },
+        {
+          "text": "Palmyre"
+        }
+      ],
+      "explication": "Pétra, capitale des Nabatéens, est célèbre pour sa façade d'Al-Khazneh (le Trésor), sculptée dans le grès."
+    },
+    {
+      "id": "arc109",
+      "text": "Quel ordre grec porte des volutes sur son chapiteau ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "L'ordre corinthien"
+        },
+        {
+          "text": "L'ordre dorique"
+        },
+        {
+          "text": "L'ordre toscan"
+        },
+        {
+          "text": "L'ordre ionique",
+          "correct": true
+        }
+      ],
+      "explication": "L'ordre ionique a des chapiteaux à volutes ; le dorique est sobre ; le corinthien est orné de feuilles d'acanthe."
+    },
+    {
+      "id": "arc110",
+      "text": "Quel ingénieur français a dessiné le plan de Washington D.C. ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Gustave Eiffel"
+        },
+        {
+          "text": "Frédéric Bartholdi"
+        },
+        {
+          "text": "Pierre Charles L'Enfant",
+          "correct": true
+        },
+        {
+          "text": "Georges Haussmann"
+        }
+      ],
+      "explication": "Pierre Charles L'Enfant conçoit en 1791 un plan de larges avenues en diagonale autour du Capitole et de la future Maison-Blanche."
+    },
+    {
+      "id": "arc111",
+      "text": "Lesquels de ces architectes ont reçu le prix Pritzker ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Jean Nouvel",
+          "correct": true
+        },
+        {
+          "text": "Zaha Hadid",
+          "correct": true
+        },
+        {
+          "text": "Renzo Piano",
+          "correct": true
+        },
+        {
+          "text": "Le Corbusier"
+        },
+        {
+          "text": "Gustave Eiffel"
+        },
+        {
+          "text": "Antoni Gaudí"
+        }
+      ],
+      "explication": "Zaha Hadid (2004), Renzo Piano (1998) et Jean Nouvel (2008) ont reçu le Pritzker, créé en 1979 ; Le Corbusier, Eiffel et Gaudí étaient déjà morts."
+    },
+    {
+      "id": "arc112",
+      "text": "Quelle architecte irako-britannique a conçu des bâtiments aux courbes fluides ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Kazuyo Sejima"
+        },
+        {
+          "text": "Jeanne Gang"
+        },
+        {
+          "text": "Denise Scott Brown"
+        },
+        {
+          "text": "Zaha Hadid",
+          "correct": true
+        }
+      ],
+      "explication": "Zaha Hadid est la première femme à recevoir le prix Pritzker, en 2004. Elle a conçu le centre aquatique de Londres 2012."
+    },
+    {
+      "id": "arc113",
+      "text": "Quel architecte a conçu l'Institut du monde arabe, à Paris ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Dominique Perrault"
+        },
+        {
+          "text": "Paul Andreu"
+        },
+        {
+          "text": "Jean Nouvel",
+          "correct": true
+        },
+        {
+          "text": "Christian de Portzamparc"
+        }
+      ],
+      "explication": "Inauguré en 1987, l'Institut a une façade ornée de moucharabiehs, panneaux mécaniques qui s'ouvrent et se ferment selon la lumière."
+    },
+    {
+      "id": "arc114",
+      "text": "Qu'est-ce qu'une loggia ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Une galerie ouverte",
+          "correct": true
+        },
+        {
+          "text": "Une cave voûtée"
+        },
+        {
+          "text": "Une tour de guet"
+        },
+        {
+          "text": "Un clocher"
+        }
+      ],
+      "explication": "La loggia est une pièce ouverte d'un côté, souvent à l'étage, qui s'ouvre sur l'extérieur par des arcades ou des colonnes."
+    },
+    {
+      "id": "arc115",
+      "text": "Quel roi français a fait construire Chambord ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Henri IV"
+        },
+        {
+          "text": "François Ier",
+          "correct": true
+        },
+        {
+          "text": "Louis XIV"
+        }
+      ],
+      "explication": "François Ier lance le chantier en 1519 ; le château compte 426 pièces et un grand escalier à double révolution souvent associé à l'influence de Léonard de Vinci."
+    },
+    {
+      "id": "arc116",
+      "text": "Comment s'appelle le pont de San Francisco de couleur orange ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Brooklyn Bridge"
+        },
+        {
+          "text": "Le Golden Gate",
+          "correct": true
+        },
+        {
+          "text": "Le Bay Bridge"
+        },
+        {
+          "text": "Le Verrazzano"
+        }
+      ],
+      "explication": "Le Golden Gate (1937) est peint en « orange international » pour rester visible dans le brouillard."
+    },
+    {
+      "id": "arc117",
+      "text": "Quel architecte américain a bâti la Maison sur la cascade (Fallingwater) ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Frank Gehry"
+        },
+        {
+          "text": "Frank Lloyd Wright",
+          "correct": true
+        },
+        {
+          "text": "Philip Johnson"
+        },
+        {
+          "text": "Louis Sullivan"
+        }
+      ],
+      "explication": "Frank Lloyd Wright a construit cette villa de 1936 au-dessus d'une chute d'eau, en Pennsylvanie, dans l'esprit de l'architecture organique."
+    },
+    {
+      "id": "arc118",
+      "text": "Quel monument parisien est surnommé la « Dame de fer » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La tour Montparnasse"
+        },
+        {
+          "text": "L'Obélisque"
+        },
+        {
+          "text": "La tour Eiffel",
+          "correct": true
+        },
+        {
+          "text": "Le Sacré-Cœur"
+        }
+      ],
+      "explication": "Construite pour l'Exposition universelle de 1889, elle devait être démontée après vingt ans ; elle a été sauvée par ses antennes de TSF."
+    },
+    {
+      "id": "arc119",
+      "text": "Comment s'appelle une statue de femme servant de colonne ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Une cariatide",
+          "correct": true
+        },
+        {
+          "text": "Un pilastre"
+        },
+        {
+          "text": "Un atlante"
+        },
+        {
+          "text": "Un fronton"
+        }
+      ],
+      "explication": "Les cariatides de l'Érechthéion, sur l'Acropole d'Athènes, sont les plus célèbres. Leur équivalent masculin est un atlante."
+    },
+    {
+      "id": "arc120",
+      "text": "Quel architecte français a signé la Villa Savoye, à Poissy ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Jean Nouvel"
+        },
+        {
+          "text": "Hector Guimard"
+        },
+        {
+          "text": "Auguste Perret"
+        },
+        {
+          "text": "Le Corbusier",
+          "correct": true
+        }
+      ],
+      "explication": "Le Corbusier, architecte d'origine suisse, y applique ses « cinq points » : pilotis, toit-terrasse, plan libre, façade libre et fenêtres en longueur."
+    }
+  ]
+}

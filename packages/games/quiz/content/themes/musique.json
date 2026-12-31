@@ -7,18 +7,18 @@
   "questions": [
     {
       "id": "mu01",
-      "text": "Une guitare classique possède six cordes.",
+      "text": "Une guitare classique possède quatre cordes.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
+          "text": "Faux",
           "correct": true
         },
         {
-          "text": "Faux"
+          "text": "Vrai"
         }
       ],
-      "explication": "La guitare classique a six cordes, accordées mi, la, ré, sol, si, mi, comme la plupart des guitares."
+      "explication": "La guitare classique a six cordes, accordées mi, la, ré, sol, si, mi. C'est l'ukulélé qui en compte quatre."
     },
     {
       "id": "mu02",
@@ -115,11 +115,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Chaque touche actionne un marteau feutré qui frappe les cordes : le piano est classé parmi les cordes frappées."
@@ -309,11 +309,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Wolfgang Amadeus Mozart est né à Salzbourg, aujourd'hui en Autriche, le 27 janvier 1756."
@@ -458,15 +458,15 @@
     },
     {
       "id": "mu27",
-      "text": "Le violoncelle est plus grand que le violon.",
+      "text": "Le violoncelle est plus petit que le violon.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Vrai"
         },
         {
-          "text": "Faux"
+          "text": "Faux",
+          "correct": true
         }
       ],
       "explication": "Le violoncelle mesure environ 1,20 m et se joue assis, alors que le violon, bien plus petit, se tient sous le menton."
@@ -668,11 +668,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "La soprano est la voix féminine la plus aiguë, la basse la voix masculine la plus grave."
@@ -1093,11 +1093,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "Le tambour est une percussion que l'on frappe. Les cuivres, comme la trompette ou le trombone, se soufflent."
@@ -1466,11 +1466,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Imagine est le titre phare de l'album du même nom, sorti par John Lennon en 1971."
@@ -1481,11 +1481,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Jean-Sébastien Bach (1685-1750) est le grand maître de l'époque baroque, avant le classicisme."
@@ -1522,15 +1522,15 @@
     },
     {
       "id": "mu81",
-      "text": "Céline Dion est une chanteuse canadienne.",
+      "text": "Céline Dion est une chanteuse belge.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Vrai"
         },
         {
-          "text": "Faux"
+          "text": "Faux",
+          "correct": true
         }
       ],
       "explication": "Céline Dion est née en 1968 à Charlemagne, au Québec (Canada)."
@@ -1541,11 +1541,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "Le clavecin existe depuis le XVe siècle, alors que le piano a été inventé vers 1700 par Bartolomeo Cristofori."
@@ -2172,18 +2172,18 @@
     },
     {
       "id": "mu110",
-      "text": "Une croche vaut la moitié d'une noire.",
+      "text": "Une croche vaut le double d'une noire.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Vrai"
         },
         {
-          "text": "Faux"
+          "text": "Faux",
+          "correct": true
         }
       ],
-      "explication": "La noire dure un temps et la croche un demi-temps : deux croches valent une noire."
+      "explication": "La noire dure un temps et la croche un demi-temps : une croche vaut la moitié d'une noire."
     },
     {
       "id": "mu111",
@@ -2655,11 +2655,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Bien que classée parmi les bois, la flûte traversière moderne est le plus souvent en argent ou en maillechort."
@@ -2755,15 +2755,15 @@
     },
     {
       "id": "mu138",
-      "text": "Le mot « opéra » signifie « œuvre » en italien.",
+      "text": "Le mot « opéra » signifie « chanson » en italien.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Vrai"
         },
         {
-          "text": "Faux"
+          "text": "Faux",
+          "correct": true
         }
       ],
       "explication": "Opera est le pluriel latin d'opus, « œuvre » : l'opéra est une œuvre associant chant, musique et théâtre."

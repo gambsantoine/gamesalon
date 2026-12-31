@@ -112,9 +112,10 @@ function Answered({ view, g }: { view: RoomView; g: QuizViewData }) {
 
 /** Catégories « Netflix » regroupant les thèmes réels du quiz (assistant de l'hôte et écran principal). `""` = « Mélange » (tous les thèmes). */
 export const CATEGORIES: { name: string; ids: string[] }[] = [
-  { name: "Populaires", ids: ["culture-generale-plus", "films", "musique", "sport", ""] },
-  { name: "Culture et loisirs", ids: ["histoire-monde", "geographie-monde", "gastronomie", "jeux-video", "litterature", "histoire-france", "geographie", "langue-francaise", "mythologie", "art-peinture", "series", "animes", "annees-80-90-2000", "europe-capitales", "culture-pop"] },
-  { name: "Sciences et nature", ids: ["sciences-nature", "espace", "animaux-monde", "corps-humain", "tech-internet", "sciences", "animaux"] },
+  { name: "Populaires", ids: ["culture-generale-plus", "films", "musique", "sport", "vrai-ou-faux", ""] },
+  { name: "Culture et loisirs", ids: ["histoire-monde", "geographie-monde", "gastronomie", "jeux-video", "litterature", "histoire-france", "geographie", "langue-francaise", "mythologie", "art-peinture", "series", "animes", "annees-80-90-2000", "europe-capitales", "culture-pop", "disney-animation", "bd-franco-belge", "harry-potter-fantasy", "architecture-monuments"] },
+  { name: "Sciences et nature", ids: ["sciences-nature", "espace", "animaux-monde", "corps-humain", "tech-internet", "sciences", "animaux", "inventions-decouvertes", "mathematiques-logique"] },
+  { name: "Société et vie quotidienne", ids: ["voitures-transports", "geographie-france", "jeux-de-societe"] },
 ];
 export interface ThemeItem { id: string; name: string; emoji: string; color: string }
 /** Rangées de thèmes du quiz (la tuile « Mélange » est en dernier de « Populaires », comme la maquette) ; thèmes hors catégorie dans « Autres ». */

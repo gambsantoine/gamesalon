@@ -146,24 +146,24 @@
     },
     {
       "id": "an08",
-      "text": "Lequel de ces animaux est un marsupial ?",
+      "text": "Quel animal microscopique, surnommé « ourson d'eau », survit même dans l'espace ?",
       "seconds": 20,
       "choices": [
         {
-          "image": "/avatars/lapin.png"
-        },
-        {
-          "image": "/avatars/chat.png"
-        },
-        {
-          "image": "/avatars/chien.png"
-        },
-        {
-          "image": "/avatars/koala.png",
+          "text": "Le tardigrade",
           "correct": true
+        },
+        {
+          "text": "Le rotifère"
+        },
+        {
+          "text": "Le nématode"
+        },
+        {
+          "text": "Le plancton"
         }
       ],
-      "explication": "Le koala est un marsupial : son petit naît minuscule et achève son développement dans la poche ventrale de sa mère."
+      "explication": "Le tardigrade, long d'environ 1 mm, peut se dessécher et survivre à de très basses températures ; il a même résisté au vide spatial lors d'une expérience en orbite en 2007."
     },
     {
       "id": "an09",
@@ -385,11 +385,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Le têtard est la larve aquatique de la grenouille : il perd sa queue et développe des pattes et des poumons lors de sa métamorphose."
@@ -540,11 +540,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "Les araignées sont des arachnides : elles ont huit pattes et deux parties au corps, alors que les insectes ont six pattes et trois parties."
@@ -756,18 +756,18 @@
     },
     {
       "id": "an40",
-      "text": "Le koala est un marsupial.",
+      "text": "Le koala est un ours.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
+          "text": "Faux",
           "correct": true
         },
         {
-          "text": "Faux"
+          "text": "Vrai"
         }
       ],
-      "explication": "Le koala est un marsupial : son petit naît à peine formé et poursuit son développement dans la poche de sa mère."
+      "explication": "Le koala n'est pas un ours mais un marsupial : son petit naît à peine formé et poursuit son développement dans la poche de sa mère."
     },
     {
       "id": "an41",
@@ -927,7 +927,7 @@
           "text": "Le requin-baleine"
         }
       ],
-      "explication": "La baleine bleue peut atteindre 30 m et 150 tonnes : c'est le plus grand animal ayant jamais vécu, bien devant l'éléphant."
+      "explication": "La baleine bleue peut atteindre environ 30 m et 150 tonnes : c'est le plus grand animal ayant jamais vécu, bien devant l'éléphant."
     },
     {
       "id": "an49",
@@ -1309,11 +1309,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "Les manchots vivent dans l'hémisphère Sud (Antarctique, Afrique du Sud, Amérique du Sud). Il n'y en a aucun naturellement au pôle Nord."
@@ -1515,11 +1515,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "L'escargot est un mollusque gastéropode, pas un insecte : il n'a ni six pattes ni antennes d'insecte, et il porte une coquille."
@@ -2233,11 +2233,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "Les chauves-souris voient : certaines espèces ont même une très bonne vision. L'écholocation complète leur vue la nuit."
@@ -2248,11 +2248,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Le mâle garde l'œuf sur ses pattes pendant environ deux mois d'hiver, sans manger, pendant que la femelle part pêcher en mer."
@@ -2905,11 +2905,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Le panda géant appartient à la famille des ursidés, comme les ours brun et polaire, même s'il se nourrit surtout de bambou."
@@ -2920,11 +2920,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Le dauphin dort un hémisphère à la fois pour continuer à remonter respirer à la surface."

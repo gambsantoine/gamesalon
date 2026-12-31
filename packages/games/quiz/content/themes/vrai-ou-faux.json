@@ -1,0 +1,1984 @@
+{
+  "id": "vrai-ou-faux",
+  "name": "Vrai ou faux",
+  "emoji": "✅",
+  "hue": 175,
+  "category": "Populaires",
+  "questions": [
+    {
+      "id": "vf001",
+      "text": "Lesquelles de ces affirmations sont vraies ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Une guitare a huit cordes"
+        },
+        {
+          "text": "Une flûte a des cordes"
+        },
+        {
+          "text": "Un piano a des touches",
+          "correct": true
+        },
+        {
+          "text": "Un violon a quatre cordes",
+          "correct": true
+        }
+      ],
+      "explication": "Le violon a quatre cordes et le piano des touches ; la guitare classique en a six, la flûte est un instrument à vent."
+    },
+    {
+      "id": "vf002",
+      "text": "Lesquelles de ces affirmations sont vraies ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "L'Aconcagua est en Europe"
+        },
+        {
+          "text": "L'Everest est dans l'Himalaya",
+          "correct": true
+        },
+        {
+          "text": "Le Kilimandjaro : Tanzanie",
+          "correct": true
+        },
+        {
+          "text": "Le mont Blanc est en Asie"
+        }
+      ],
+      "explication": "L'Everest est dans l'Himalaya et le Kilimandjaro en Tanzanie ; le mont Blanc est dans les Alpes, l'Aconcagua en Argentine."
+    },
+    {
+      "id": "vf003",
+      "text": "Un match de rugby oppose deux équipes de 15 joueurs.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux"
+        },
+        {
+          "text": "Vrai",
+          "correct": true
+        }
+      ],
+      "explication": "Au rugby à XV, chaque équipe aligne quinze joueurs, contre sept au rugby à VII."
+    },
+    {
+      "id": "vf004",
+      "text": "La Seine traverse la ville de Lyon.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Lyon est traversée par le Rhône et la Saône ; la Seine passe à Paris et à Rouen."
+    },
+    {
+      "id": "vf005",
+      "text": "Le diamant est un cristal de carbone.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le diamant est du carbone pur, aux atomes arrangés en cristal très dur."
+    },
+    {
+      "id": "vf006",
+      "text": "Le sucre blanc est fabriqué uniquement à partir de la canne à sucre.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "On extrait aussi du sucre de la betterave sucrière, surtout en Europe, notamment en France."
+    },
+    {
+      "id": "vf007",
+      "text": "L'or est plus léger que l'aluminium.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux",
+          "correct": true
+        },
+        {
+          "text": "Vrai"
+        }
+      ],
+      "explication": "L'or est très dense, bien plus lourd que l'aluminium à volume égal."
+    },
+    {
+      "id": "vf008",
+      "text": "Lesquelles de ces affirmations sont vraies ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le thon est un poisson",
+          "correct": true
+        },
+        {
+          "text": "Le crabe est un poisson"
+        },
+        {
+          "text": "La grenouille est un reptile"
+        },
+        {
+          "text": "La tortue est un reptile",
+          "correct": true
+        }
+      ],
+      "explication": "Le thon est un poisson et la tortue un reptile ; la grenouille est un amphibien et le crabe un crustacé."
+    },
+    {
+      "id": "vf009",
+      "text": "Les crocodiles sont des reptiles.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux"
+        },
+        {
+          "text": "Vrai",
+          "correct": true
+        }
+      ],
+      "explication": "Les crocodiles, comme les lézards, les serpents et les tortues, sont des reptiles."
+    },
+    {
+      "id": "vf010",
+      "text": "Le TGV est un train à grande vitesse français.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux"
+        },
+        {
+          "text": "Vrai",
+          "correct": true
+        }
+      ],
+      "explication": "Le TGV, « train à grande vitesse », est mis en service en 1981 entre Paris et Lyon."
+    },
+    {
+      "id": "vf011",
+      "text": "Les montgolfières utilisent de l'air chaud.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux"
+        },
+        {
+          "text": "Vrai",
+          "correct": true
+        }
+      ],
+      "explication": "L'air chaud est moins dense que l'air froid : il fait s'élever le ballon."
+    },
+    {
+      "id": "vf012",
+      "text": "Lesquelles de ces affirmations sont vraies ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "On parle espagnol au Mexique",
+          "correct": true
+        },
+        {
+          "text": "On parle anglais au Brésil"
+        },
+        {
+          "text": "On parle allemand en Chine"
+        },
+        {
+          "text": "On parle français au Québec",
+          "correct": true
+        }
+      ],
+      "explication": "Le Québec est francophone et le Mexique hispanophone ; au Brésil on parle portugais."
+    },
+    {
+      "id": "vf013",
+      "text": "Les dinosaures ont vécu en même temps que les premiers humains.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux",
+          "correct": true
+        },
+        {
+          "text": "Vrai"
+        }
+      ],
+      "explication": "Les dinosaures non aviens ont disparu il y a environ 66 millions d'années, bien avant l'apparition d'Homo sapiens."
+    },
+    {
+      "id": "vf014",
+      "text": "La Statue de la Liberté se trouve à Los Angeles.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux",
+          "correct": true
+        },
+        {
+          "text": "Vrai"
+        }
+      ],
+      "explication": "Elle se trouve à New York, sur Liberty Island, à l'entrée du port."
+    },
+    {
+      "id": "vf015",
+      "text": "Wi-Fi veut dire « Wireless Fidelity » par définition officielle.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "« Wi-Fi » est un nom commercial ; l'expression « Wireless Fidelity » n'a jamais été sa définition officielle."
+    },
+    {
+      "id": "vf016",
+      "text": "Une pieuvre possède huit tentacules.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Elle a huit bras ; les seiches et calmars ont en plus deux tentacules."
+    },
+    {
+      "id": "vf017",
+      "text": "Saturne est entourée d'anneaux.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Les anneaux de Saturne sont faits de glace et de roches, mais Jupiter, Uranus et Neptune en ont aussi, de plus ténus."
+    },
+    {
+      "id": "vf018",
+      "text": "Les pommes de terre viennent d'Asie.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux",
+          "correct": true
+        },
+        {
+          "text": "Vrai"
+        }
+      ],
+      "explication": "La pomme de terre est originaire des Andes, en Amérique du Sud, et a été introduite en Europe au XVIe siècle."
+    },
+    {
+      "id": "vf019",
+      "text": "Lesquelles de ces affirmations sont vraies ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le pain se fait sans farine"
+        },
+        {
+          "text": "Le café contient de la caféine",
+          "correct": true
+        },
+        {
+          "text": "Le chocolat vient du cacao",
+          "correct": true
+        },
+        {
+          "text": "Le lait vient du soja"
+        }
+      ],
+      "explication": "Le café contient de la caféine et le chocolat se fait avec du cacao ; le lait de vache est animal, le pain se fait avec de la farine."
+    },
+    {
+      "id": "vf020",
+      "text": "Une tomate est un légume au sens botanique.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "En botanique, la tomate est un fruit, car elle contient des graines ; en cuisine, on la traite comme un légume."
+    },
+    {
+      "id": "vf021",
+      "text": "La devise de la France est « Liberté, Égalité, Fraternité ».",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux"
+        },
+        {
+          "text": "Vrai",
+          "correct": true
+        }
+      ],
+      "explication": "Cette devise date de la Révolution et est inscrite dans la Constitution."
+    },
+    {
+      "id": "vf022",
+      "text": "Marseille se trouve sur la côte atlantique.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux",
+          "correct": true
+        },
+        {
+          "text": "Vrai"
+        }
+      ],
+      "explication": "Marseille est sur la Méditerranée, dans le sud-est du pays."
+    },
+    {
+      "id": "vf023",
+      "text": "Homère est l'auteur de « L'Odyssée ».",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "L'Odyssée est attribuée à Homère, comme l'Iliade, dans la Grèce antique."
+    },
+    {
+      "id": "vf024",
+      "text": "L'Arc de triomphe est situé place de la Concorde.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Il est place Charles-de-Gaulle, au bout des Champs-Élysées ; la Concorde a l'obélisque."
+    },
+    {
+      "id": "vf025",
+      "text": "Un volcan en éruption rejette de la lave.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "La lave est du magma qui arrive à la surface lors d'une éruption."
+    },
+    {
+      "id": "vf026",
+      "text": "Usain Bolt détient le record du monde du 100 mètres.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Usain Bolt a couru le 100 m en 9 s 58 en 2009, et ce record tient toujours."
+    },
+    {
+      "id": "vf027",
+      "text": "Le tonnerre est la cause de l'éclair.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "C'est l'inverse : l'éclair est la décharge électrique, et le tonnerre est le bruit qui le suit."
+    },
+    {
+      "id": "vf028",
+      "text": "Lesquelles de ces affirmations sont vraies ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Un mètre vaut 10 cm"
+        },
+        {
+          "text": "Un litre vaut 10 millilitres"
+        },
+        {
+          "text": "Une heure vaut 60 minutes",
+          "correct": true
+        },
+        {
+          "text": "Un kilo vaut 1 000 grammes",
+          "correct": true
+        }
+      ],
+      "explication": "Un kilo = 1 000 g et une heure = 60 min ; un mètre fait 100 cm et un litre 1 000 mL."
+    },
+    {
+      "id": "vf029",
+      "text": "Le son se propage dans le vide.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux",
+          "correct": true
+        },
+        {
+          "text": "Vrai"
+        }
+      ],
+      "explication": "Le son a besoin d'un milieu matériel (air, eau, solide) pour se propager ; il n'existe pas dans le vide de l'espace."
+    },
+    {
+      "id": "vf030",
+      "text": "Lesquelles de ces affirmations sont vraies ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le riz est un légume"
+        },
+        {
+          "text": "La tomate est un fruit",
+          "correct": true
+        },
+        {
+          "text": "La carotte est un fruit"
+        },
+        {
+          "text": "Le blé est une céréale",
+          "correct": true
+        }
+      ],
+      "explication": "Botaniquement, la tomate est un fruit et le blé une céréale ; la carotte est une racine, le riz une céréale."
+    },
+    {
+      "id": "vf031",
+      "text": "L'aluminium est un métal que l'on peut recycler indéfiniment.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux"
+        },
+        {
+          "text": "Vrai",
+          "correct": true
+        }
+      ],
+      "explication": "L'aluminium peut être refondu sans perte de qualité, ce qui économise 95 % de l'énergie de production."
+    },
+    {
+      "id": "vf032",
+      "text": "Les éléphants sont les plus grands animaux terrestres.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux"
+        },
+        {
+          "text": "Vrai",
+          "correct": true
+        }
+      ],
+      "explication": "L'éléphant d'Afrique est le plus grand animal terrestre, avec jusqu'à 6 tonnes."
+    },
+    {
+      "id": "vf033",
+      "text": "Lesquelles de ces affirmations sont vraies ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Un hexagone a cinq côtés"
+        },
+        {
+          "text": "Un carré a quatre côtés",
+          "correct": true
+        },
+        {
+          "text": "Un cube a six faces",
+          "correct": true
+        },
+        {
+          "text": "Un cercle a des angles"
+        },
+        {
+          "text": "Un pentagone a huit côtés"
+        },
+        {
+          "text": "Un triangle a trois côtés",
+          "correct": true
+        }
+      ],
+      "explication": "Triangle, cube et carré sont corrects ; un hexagone a six côtés, un pentagone cinq et un cercle n'a pas d'angle."
+    },
+    {
+      "id": "vf034",
+      "text": "Le fromage de chèvre est fait avec du lait de vache.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux",
+          "correct": true
+        },
+        {
+          "text": "Vrai"
+        }
+      ],
+      "explication": "Le fromage de chèvre est fait avec du lait de chèvre, comme son nom l'indique."
+    },
+    {
+      "id": "vf035",
+      "text": "Un papillon passe par un stade de chenille.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le papillon est un insecte à métamorphose complète : œuf, chenille, chrysalide, adulte."
+    },
+    {
+      "id": "vf036",
+      "text": "Paris est la capitale de la France depuis toujours.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Paris n'a pas toujours été la capitale du royaume : par exemple, Versailles a accueilli la cour de 1682 à 1789."
+    },
+    {
+      "id": "vf037",
+      "text": "Lesquelles de ces affirmations sont vraies ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Les poumons servent à respirer",
+          "correct": true
+        },
+        {
+          "text": "Le foie pompe le sang"
+        },
+        {
+          "text": "Les reins servent à voir"
+        },
+        {
+          "text": "Le cœur pompe le sang",
+          "correct": true
+        }
+      ],
+      "explication": "Le cœur pompe le sang et les poumons assurent la respiration ; les reins filtrent le sang et le foie ne le pompe pas."
+    },
+    {
+      "id": "vf038",
+      "text": "La Corse est une île française.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux"
+        },
+        {
+          "text": "Vrai",
+          "correct": true
+        }
+      ],
+      "explication": "La Corse est une collectivité territoriale française de Méditerranée."
+    },
+    {
+      "id": "vf039",
+      "text": "La France compte plus de 60 millions d'habitants.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux"
+        },
+        {
+          "text": "Vrai",
+          "correct": true
+        }
+      ],
+      "explication": "La population française dépasse 68 millions d'habitants en France, outre-mer compris."
+    },
+    {
+      "id": "vf040",
+      "text": "Les gondoles sont des bateaux typiques de Venise.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Les gondoles, bateaux à fond plat, sillonnent les canaux de Venise."
+    },
+    {
+      "id": "vf041",
+      "text": "Le miel ne se périme pas.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux"
+        },
+        {
+          "text": "Vrai",
+          "correct": true
+        }
+      ],
+      "explication": "Le miel, très peu humide et acide, se conserve des années ; on en a retrouvé de comestible dans des tombes égyptiennes."
+    },
+    {
+      "id": "vf042",
+      "text": "La température de congélation de l'eau est de 100 °C.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "L'eau gèle à 0 °C et bout à 100 °C au niveau de la mer."
+    },
+    {
+      "id": "vf043",
+      "text": "Au Scrabble, un jeton joker remplace n'importe quelle lettre.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le joker (jeton blanc) peut prendre la valeur de n'importe quelle lettre mais ne rapporte aucun point."
+    },
+    {
+      "id": "vf044",
+      "text": "Les koalas sont des ours.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Le koala est un marsupial et non un ours, même s'il est souvent appelé « ours » en anglais."
+    },
+    {
+      "id": "vf045",
+      "text": "Les pâtes carbonara sont traditionnellement faites avec de la crème fraîche.",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "La recette traditionnelle romaine utilise des œufs, du pecorino et du guanciale, sans crème."
+    },
+    {
+      "id": "vf046",
+      "text": "La flûte traversière est un instrument à cordes.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux",
+          "correct": true
+        },
+        {
+          "text": "Vrai"
+        }
+      ],
+      "explication": "C'est un instrument à vent de la famille des bois."
+    },
+    {
+      "id": "vf047",
+      "text": "Lesquelles de ces affirmations sont vraies ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le verre est un métal"
+        },
+        {
+          "text": "Le fer est magnétique",
+          "correct": true
+        },
+        {
+          "text": "Le bois est un métal"
+        },
+        {
+          "text": "L'or est un métal",
+          "correct": true
+        }
+      ],
+      "explication": "L'or et le fer sont des métaux, et le fer est attiré par un aimant ; le verre et le bois n'en sont pas."
+    },
+    {
+      "id": "vf048",
+      "text": "Le Canada a pour capitale Toronto.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux",
+          "correct": true
+        },
+        {
+          "text": "Vrai"
+        }
+      ],
+      "explication": "La capitale du Canada est Ottawa ; Toronto est la plus grande ville du pays."
+    },
+    {
+      "id": "vf049",
+      "text": "Les poissons rouges ont une mémoire de trois secondes.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux",
+          "correct": true
+        },
+        {
+          "text": "Vrai"
+        }
+      ],
+      "explication": "C'est un mythe : des études montrent que les poissons rouges se souviennent d'événements pendant des mois."
+    },
+    {
+      "id": "vf050",
+      "text": "Lesquelles de ces affirmations sont vraies ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Picasso était peintre",
+          "correct": true
+        },
+        {
+          "text": "Beethoven était peintre"
+        },
+        {
+          "text": "Mozart était compositeur",
+          "correct": true
+        },
+        {
+          "text": "Molière était compositeur"
+        }
+      ],
+      "explication": "Mozart était compositeur et Picasso peintre ; Beethoven composait et Molière écrivait des pièces de théâtre."
+    },
+    {
+      "id": "vf051",
+      "text": "Napoléon était très petit pour son époque.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Napoléon mesurait environ 1,69 m, une taille tout à fait moyenne pour un Français de son époque ; le mythe vient d'une confusion entre unités."
+    },
+    {
+      "id": "vf052",
+      "text": "Les Vikings portaient des casques à cornes pendant les combats.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Aucune source archéologique ne prouve que les Vikings portaient des casques à cornes ; l'image date du XIXe siècle."
+    },
+    {
+      "id": "vf053",
+      "text": "Les humains n'utilisent que 10 % de leur cerveau.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "C'est un mythe : les imageries cérébrales montrent que toutes les zones du cerveau sont utilisées, même si ce n'est pas en même temps."
+    },
+    {
+      "id": "vf054",
+      "text": "« Les Trois Mousquetaires » est un roman de Victor Hugo.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Il est d'Alexandre Dumas, publié en 1844."
+    },
+    {
+      "id": "vf055",
+      "text": "Un orchestre symphonique se dirige sans chef.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "L'orchestre symphonique est mené par un chef d'orchestre, qui coordonne les musiciens."
+    },
+    {
+      "id": "vf056",
+      "text": "Les tomates viennent d'Amérique.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux"
+        },
+        {
+          "text": "Vrai",
+          "correct": true
+        }
+      ],
+      "explication": "La tomate est originaire d'Amérique, et fut introduite en Europe au XVIe siècle après la conquête espagnole."
+    },
+    {
+      "id": "vf057",
+      "text": "Un but au football peut être marqué de la main sans faute.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux",
+          "correct": true
+        },
+        {
+          "text": "Vrai"
+        }
+      ],
+      "explication": "Marquer de la main est interdit, sauf pour le gardien dans sa surface ; le but est annulé."
+    },
+    {
+      "id": "vf058",
+      "text": "Les 24 Heures du Mans sont une course de cyclisme.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux",
+          "correct": true
+        },
+        {
+          "text": "Vrai"
+        }
+      ],
+      "explication": "C'est une course d'endurance automobile qui se déroule dans la Sarthe."
+    },
+    {
+      "id": "vf059",
+      "text": "Une araignée a huit pattes.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Les araignées sont des arachnides et possèdent quatre paires de pattes."
+    },
+    {
+      "id": "vf060",
+      "text": "La tour Eiffel a été construite pour l'Exposition universelle de 1889.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux"
+        },
+        {
+          "text": "Vrai",
+          "correct": true
+        }
+      ],
+      "explication": "Gustave Eiffel l'a édifiée pour l'Exposition universelle de 1889, marquant le centenaire de la Révolution."
+    },
+    {
+      "id": "vf061",
+      "text": "Lesquelles de ces affirmations sont vraies ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Tintin est un reporter",
+          "correct": true
+        },
+        {
+          "text": "Lucky Luke est un pirate"
+        },
+        {
+          "text": "Mickey est un chat"
+        },
+        {
+          "text": "Astérix est un Gaulois",
+          "correct": true
+        }
+      ],
+      "explication": "Tintin est reporter, Astérix est gaulois ; Lucky Luke est un cow-boy et Mickey une souris."
+    },
+    {
+      "id": "vf062",
+      "text": "Lesquelles de ces affirmations sont vraies ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Madrid est en Espagne",
+          "correct": true
+        },
+        {
+          "text": "Lisbonne est au Portugal",
+          "correct": true
+        },
+        {
+          "text": "Rome est en France"
+        },
+        {
+          "text": "Berlin est en Autriche"
+        }
+      ],
+      "explication": "Madrid est la capitale de l'Espagne et Lisbonne celle du Portugal ; Rome est en Italie et Berlin en Allemagne."
+    },
+    {
+      "id": "vf063",
+      "text": "Le saxophone est un instrument à vent.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le saxophone est un instrument à vent à anche simple, inventé par Adolphe Sax."
+    },
+    {
+      "id": "vf064",
+      "text": "Le Danube traverse plusieurs capitales européennes.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le Danube passe à Vienne, Bratislava, Budapest et Belgrade, le fleuve qui traverse le plus de capitales."
+    },
+    {
+      "id": "vf065",
+      "text": "Lesquelles de ces affirmations sont vraies ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le tibia est dans le bras"
+        },
+        {
+          "text": "Un adulte a 20 dents"
+        },
+        {
+          "text": "Le fémur est dans la cuisse",
+          "correct": true
+        },
+        {
+          "text": "Un adulte a 32 dents",
+          "correct": true
+        }
+      ],
+      "explication": "Un adulte a 32 dents (dents de sagesse comprises) et le fémur est l'os de la cuisse ; le tibia est dans la jambe."
+    },
+    {
+      "id": "vf066",
+      "text": "Lesquelles de ces affirmations sont vraies ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le Danube est en Asie"
+        },
+        {
+          "text": "L'Amazone : Amérique du Sud",
+          "correct": true
+        },
+        {
+          "text": "Le Rhône est en Italie"
+        },
+        {
+          "text": "Le Nil est en Afrique",
+          "correct": true
+        }
+      ],
+      "explication": "Le Nil coule en Afrique et l'Amazone en Amérique du Sud ; le Danube est européen et le Rhône traverse la Suisse et la France."
+    },
+    {
+      "id": "vf067",
+      "text": "Cléopâtre vivait à l'époque de la construction des grandes pyramides de Gizeh.",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Faux",
+          "correct": true
+        },
+        {
+          "text": "Vrai"
+        }
+      ],
+      "explication": "Les pyramides de Gizeh datent d'environ 2500 av. J.-C. ; Cléopâtre a vécu vers 50 av. J.-C., plus près de nous que des pyramides."
+    },
+    {
+      "id": "vf068",
+      "text": "Shakespeare a écrit « Hamlet ».",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux"
+        },
+        {
+          "text": "Vrai",
+          "correct": true
+        }
+      ],
+      "explication": "« Hamlet » est une tragédie de William Shakespeare écrite vers 1600."
+    },
+    {
+      "id": "vf069",
+      "text": "Un avion a besoin d'air pour voler.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux"
+        },
+        {
+          "text": "Vrai",
+          "correct": true
+        }
+      ],
+      "explication": "Les ailes d'un avion créent de la portance grâce à l'air qui s'écoule autour d'elles."
+    },
+    {
+      "id": "vf070",
+      "text": "La mer Morte est la plus salée de toutes les mers du monde.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "La mer Morte, très salée, permet de flotter sans effort."
+    },
+    {
+      "id": "vf071",
+      "text": "Lesquelles de ces affirmations sont vraies ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La fourmi file la soie"
+        },
+        {
+          "text": "La coccinelle fait du miel"
+        },
+        {
+          "text": "Les abeilles font du miel",
+          "correct": true
+        },
+        {
+          "text": "Le ver à soie file la soie",
+          "correct": true
+        }
+      ],
+      "explication": "Les abeilles font le miel, les vers à soie la soie ; fourmis et coccinelles n'en produisent pas."
+    },
+    {
+      "id": "vf072",
+      "text": "L'eau est composée d'hydrogène et d'oxygène.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux"
+        },
+        {
+          "text": "Vrai",
+          "correct": true
+        }
+      ],
+      "explication": "Une molécule d'eau (H₂O) associe deux atomes d'hydrogène et un atome d'oxygène."
+    },
+    {
+      "id": "vf073",
+      "text": "Les baleines sont des poissons.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Les baleines sont des mammifères : elles respirent de l'air avec des poumons et allaitent leurs petits."
+    },
+    {
+      "id": "vf074",
+      "text": "Un tsunami est provoqué par le vent.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Un tsunami est généralement causé par un séisme sous-marin ou un glissement de terrain, pas par le vent."
+    },
+    {
+      "id": "vf075",
+      "text": "Le Japon est un archipel.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux"
+        },
+        {
+          "text": "Vrai",
+          "correct": true
+        }
+      ],
+      "explication": "Le Japon est formé de quatre grandes îles (Honshu, Hokkaido, Kyushu, Shikoku) et de milliers d'îlots."
+    },
+    {
+      "id": "vf076",
+      "text": "Le caméléon change de couleur uniquement pour se camoufler.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux",
+          "correct": true
+        },
+        {
+          "text": "Vrai"
+        }
+      ],
+      "explication": "Il change de couleur aussi en fonction de son humeur, de la température et pour communiquer."
+    },
+    {
+      "id": "vf077",
+      "text": "Lesquelles de ces affirmations sont vraies ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le Colisée est en Grèce"
+        },
+        {
+          "text": "La Grande Muraille : Chine",
+          "correct": true
+        },
+        {
+          "text": "Machu Picchu est au Mexique"
+        },
+        {
+          "text": "Gizeh est en Égypte",
+          "correct": true
+        }
+      ],
+      "explication": "Gizeh est en Égypte et la Grande Muraille en Chine ; le Colisée est à Rome et Machu Picchu au Pérou."
+    },
+    {
+      "id": "vf078",
+      "text": "Christophe Colomb est arrivé en Amérique en 1492.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Colomb débarque aux Bahamas le 12 octobre 1492, en cherchant une route vers les Indes."
+    },
+    {
+      "id": "vf079",
+      "text": "Les forêts produisent de l'oxygène grâce à la photosynthèse.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Les plantes absorbent du CO₂ et rejettent de l'oxygène lors de la photosynthèse."
+    },
+    {
+      "id": "vf080",
+      "text": "Léonard de Vinci a peint « La Nuit étoilée ».",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "« La Nuit étoilée » est de Vincent van Gogh, peinte en 1889 ; Léonard de Vinci est le peintre de La Joconde."
+    },
+    {
+      "id": "vf081",
+      "text": "La baguette est une spécialité de pain française.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux"
+        },
+        {
+          "text": "Vrai",
+          "correct": true
+        }
+      ],
+      "explication": "La baguette est devenue emblématique de la France et fait partie de son patrimoine immatériel Unesco depuis 2022."
+    },
+    {
+      "id": "vf082",
+      "text": "Le verre est fabriqué à partir de sable.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "On fabrique le verre en faisant fondre du sable (silice) avec d'autres matières à très haute température."
+    },
+    {
+      "id": "vf083",
+      "text": "Lesquelles de ces affirmations sont vraies ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Napoléon était empereur",
+          "correct": true
+        },
+        {
+          "text": "Louis XVI était empereur"
+        },
+        {
+          "text": "Louis XIV était roi",
+          "correct": true
+        },
+        {
+          "text": "Charlemagne était pharaon"
+        }
+      ],
+      "explication": "Napoléon fut empereur des Français et Louis XIV le Roi-Soleil ; Charlemagne était roi des Francs, Louis XVI roi de France."
+    },
+    {
+      "id": "vf084",
+      "text": "Le piano est un instrument à cordes frappées.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Les marteaux du piano frappent des cordes, d'où le classement parmi les instruments à cordes frappées."
+    },
+    {
+      "id": "vf085",
+      "text": "Le mont Everest est plus haut que le Kilimandjaro.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux"
+        },
+        {
+          "text": "Vrai",
+          "correct": true
+        }
+      ],
+      "explication": "L'Everest culmine à environ 8 850 m, le Kilimandjaro à environ 5 900 m."
+    },
+    {
+      "id": "vf086",
+      "text": "Les arcs-en-ciel apparaissent quand il pleut et que le soleil brille.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux"
+        },
+        {
+          "text": "Vrai",
+          "correct": true
+        }
+      ],
+      "explication": "Les gouttes de pluie décomposent la lumière blanche du soleil en ses couleurs."
+    },
+    {
+      "id": "vf087",
+      "text": "Une araignée est un insecte.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Les araignées sont des arachnides à huit pattes, alors que les insectes en ont six."
+    },
+    {
+      "id": "vf088",
+      "text": "Le papier est fabriqué à partir de fibres de bois.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux"
+        },
+        {
+          "text": "Vrai",
+          "correct": true
+        }
+      ],
+      "explication": "Le papier est le plus souvent fabriqué avec de la pâte de bois, mais aussi du papier recyclé."
+    },
+    {
+      "id": "vf089",
+      "text": "Un ballon de rugby est parfaitement sphérique.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Il est ovale, ce qui lui donne des rebonds irréguliers."
+    },
+    {
+      "id": "vf090",
+      "text": "Le cheval de Troie était un cadeau des Grecs aux Troyens.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Selon l'Iliade et l'Énéide, les Grecs ont offert un immense cheval de bois, qui cachait des soldats."
+    },
+    {
+      "id": "vf091",
+      "text": "La Bretagne est la région la plus à l'est de France.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux",
+          "correct": true
+        },
+        {
+          "text": "Vrai"
+        }
+      ],
+      "explication": "La Bretagne est à l'ouest ; la région la plus à l'est de France est l'Alsace."
+    },
+    {
+      "id": "vf092",
+      "text": "Londres est traversée par la Tamise.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "La Tamise traverse la capitale britannique d'ouest en est."
+    },
+    {
+      "id": "vf093",
+      "text": "Le piano a 88 touches.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Un piano standard compte 52 touches blanches et 36 noires, soit 88 touches."
+    },
+    {
+      "id": "vf094",
+      "text": "Les oiseaux descendent des dinosaures.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux"
+        },
+        {
+          "text": "Vrai",
+          "correct": true
+        }
+      ],
+      "explication": "Les oiseaux sont les descendants des dinosaures théropodes, une idée largement admise par les paléontologues."
+    },
+    {
+      "id": "vf095",
+      "text": "Un cheval dort uniquement allongé.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux",
+          "correct": true
+        },
+        {
+          "text": "Vrai"
+        }
+      ],
+      "explication": "Les chevaux peuvent dormir debout grâce à un système de blocage des articulations de leurs pattes."
+    },
+    {
+      "id": "vf096",
+      "text": "Un sous-marin ne peut pas descendre sous 10 mètres.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Les sous-marins militaires peuvent atteindre plusieurs centaines de mètres de profondeur."
+    },
+    {
+      "id": "vf097",
+      "text": "La lumière va plus vite que le son.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "La lumière voyage à environ 300 000 km/s, contre environ 340 m/s pour le son dans l'air ; d'où l'éclair avant le tonnerre."
+    },
+    {
+      "id": "vf098",
+      "text": "« Don Quichotte » est un roman espagnol.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le roman de Miguel de Cervantès a été publié en 1605 et 1615."
+    },
+    {
+      "id": "vf099",
+      "text": "Un hexagone a huit côtés.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux",
+          "correct": true
+        },
+        {
+          "text": "Vrai"
+        }
+      ],
+      "explication": "Un hexagone a six côtés ; un polygone à huit côtés est un octogone."
+    },
+    {
+      "id": "vf100",
+      "text": "La Marseillaise est l'hymne national de la France.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux"
+        },
+        {
+          "text": "Vrai",
+          "correct": true
+        }
+      ],
+      "explication": "La Marseillaise est l'hymne officiel, composé en 1792 par Rouget de Lisle."
+    },
+    {
+      "id": "vf101",
+      "text": "Lesquelles de ces affirmations sont vraies ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le lion est carnivore",
+          "correct": true
+        },
+        {
+          "text": "La girafe est herbivore",
+          "correct": true
+        },
+        {
+          "text": "Le lion est herbivore"
+        },
+        {
+          "text": "La vache est carnivore"
+        }
+      ],
+      "explication": "La girafe broute des feuilles, le lion mange de la viande ; la vache ne mange pas de viande."
+    },
+    {
+      "id": "vf102",
+      "text": "L'Italie a la forme d'une botte.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux"
+        },
+        {
+          "text": "Vrai",
+          "correct": true
+        }
+      ],
+      "explication": "La péninsule italienne ressemble à une botte, avec la Sicile comme « ballon »."
+    },
+    {
+      "id": "vf103",
+      "text": "Les échecs se jouent sur un plateau de 100 cases.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux",
+          "correct": true
+        },
+        {
+          "text": "Vrai"
+        }
+      ],
+      "explication": "L'échiquier compte 64 cases, 8 × 8 ; les dames internationales se jouent sur 100 cases."
+    },
+    {
+      "id": "vf104",
+      "text": "Lesquelles de ces affirmations sont vraies ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Mercure est la plus grande"
+        },
+        {
+          "text": "Jupiter est une géante gazeuse",
+          "correct": true
+        },
+        {
+          "text": "Vénus est une étoile"
+        },
+        {
+          "text": "Mars est une planète",
+          "correct": true
+        }
+      ],
+      "explication": "Mars est une planète tellurique et Jupiter une géante gazeuse ; Mercure est la plus petite, Vénus n'est pas une étoile."
+    },
+    {
+      "id": "vf105",
+      "text": "Les étoiles filantes sont des étoiles qui tombent.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux",
+          "correct": true
+        },
+        {
+          "text": "Vrai"
+        }
+      ],
+      "explication": "Ce sont des météoroïdes qui brûlent dans l'atmosphère ; les étoiles, elles, sont lointaines et immenses."
+    },
+    {
+      "id": "vf106",
+      "text": "La Voie lactée est notre galaxie.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le Système solaire est situé dans la Voie lactée, une galaxie spirale."
+    },
+    {
+      "id": "vf107",
+      "text": "La Russie est le pays le plus étendu du monde.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux"
+        },
+        {
+          "text": "Vrai",
+          "correct": true
+        }
+      ],
+      "explication": "Avec environ 17 millions de km², la Russie est le plus grand pays du monde par la superficie."
+    },
+    {
+      "id": "vf108",
+      "text": "Les voitures électriques n'ont pas de moteur thermique.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux"
+        },
+        {
+          "text": "Vrai",
+          "correct": true
+        }
+      ],
+      "explication": "Une voiture 100 % électrique a un moteur électrique, alimenté par une batterie, sans moteur à essence ou diesel."
+    },
+    {
+      "id": "vf109",
+      "text": "Lesquelles de ces affirmations sont vraies ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Internet est mondial",
+          "correct": true
+        },
+        {
+          "text": "Un clavier diffuse du son"
+        },
+        {
+          "text": "Le Wi-Fi nécessite un fil"
+        },
+        {
+          "text": "Un e-mail est un message",
+          "correct": true
+        }
+      ],
+      "explication": "Un e-mail est un message numérique et Internet un réseau mondial ; le Wi-Fi est sans fil, le clavier sert à saisir du texte."
+    },
+    {
+      "id": "vf110",
+      "text": "Un trou noir émet beaucoup de lumière.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux",
+          "correct": true
+        },
+        {
+          "text": "Vrai"
+        }
+      ],
+      "explication": "La gravité d'un trou noir est si forte que même la lumière ne peut s'en échapper."
+    },
+    {
+      "id": "vf111",
+      "text": "L'Égypte est traversée par le Nil.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai",
+          "correct": true
+        },
+        {
+          "text": "Faux"
+        }
+      ],
+      "explication": "Le Nil traverse l'Égypte du sud au nord jusqu'à la Méditerranée, où il forme un delta."
+    },
+    {
+      "id": "vf112",
+      "text": "Lesquelles de ces affirmations sont vraies ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le manchot vit au pôle Sud",
+          "correct": true
+        },
+        {
+          "text": "Le kangourou vit en Australie",
+          "correct": true
+        },
+        {
+          "text": "L'ours blanc vit au pôle Sud"
+        },
+        {
+          "text": "Le lion vit en Amazonie"
+        }
+      ],
+      "explication": "Les manchots vivent dans l'hémisphère Sud et les kangourous en Australie ; l'ours blanc est arctique et le lion africain."
+    },
+    {
+      "id": "vf113",
+      "text": "La foudre frappe toujours les mêmes endroits.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux",
+          "correct": true
+        },
+        {
+          "text": "Vrai"
+        }
+      ],
+      "explication": "Un même lieu peut être touché plusieurs fois, mais ce n'est pas une règle ; la foudre cherche les points hauts."
+    },
+    {
+      "id": "vf114",
+      "text": "Le ciel est bleu parce qu'il reflète la mer.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Le ciel est bleu parce que l'atmosphère diffuse davantage la lumière bleue du Soleil que les autres couleurs."
+    },
+    {
+      "id": "vf115",
+      "text": "Les poumons sont situés dans le ventre.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux",
+          "correct": true
+        },
+        {
+          "text": "Vrai"
+        }
+      ],
+      "explication": "Les poumons sont dans la cage thoracique, au-dessus du diaphragme, et non dans l'abdomen."
+    },
+    {
+      "id": "vf116",
+      "text": "Les carottes améliorent la vision nocturne de façon spectaculaire.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux",
+          "correct": true
+        },
+        {
+          "text": "Vrai"
+        }
+      ],
+      "explication": "La vitamine A est utile à la vue, mais manger des carottes ne donne pas une vision de nuit exceptionnelle ; le mythe date de la Seconde Guerre mondiale."
+    },
+    {
+      "id": "vf117",
+      "text": "Lesquelles de ces affirmations sont vraies ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le requin est un mammifère"
+        },
+        {
+          "text": "Le thon a des poumons"
+        },
+        {
+          "text": "La baleine est un mammifère",
+          "correct": true
+        },
+        {
+          "text": "Le dauphin respire de l'air",
+          "correct": true
+        }
+      ],
+      "explication": "Baleines et dauphins sont des mammifères marins qui respirent de l'air ; requins et thons sont des poissons à branchies."
+    },
+    {
+      "id": "vf118",
+      "text": "Il faut 365 jours à la Lune pour tourner autour de la Terre.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "Elle met environ 27 jours pour faire le tour de la Terre."
+    },
+    {
+      "id": "vf119",
+      "text": "Les autruches enfoncent la tête dans le sable quand elles ont peur.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Vrai"
+        },
+        {
+          "text": "Faux",
+          "correct": true
+        }
+      ],
+      "explication": "C'est un mythe : l'autruche couche parfois son cou au sol pour se camoufler, mais ne cache pas sa tête dans le sable."
+    },
+    {
+      "id": "vf120",
+      "text": "Lesquelles de ces affirmations sont vraies ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La Lune brille d'elle-même"
+        },
+        {
+          "text": "L'eau est faite d'H₂O",
+          "correct": true
+        },
+        {
+          "text": "Les araignées ont six pattes"
+        },
+        {
+          "text": "Le Soleil est une étoile",
+          "correct": true
+        }
+      ],
+      "explication": "Le Soleil est une étoile et la formule de l'eau est H₂O ; la Lune reflète la lumière du Soleil et les araignées ont huit pattes."
+    }
+  ]
+}

@@ -72,11 +72,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "Jupiter, Uranus et Neptune possèdent aussi des anneaux, bien plus fins et sombres que ceux, spectaculaires, de Saturne."
@@ -254,15 +254,15 @@
     },
     {
       "id": "es15",
-      "text": "Dans l'espace vide, le son ne se propage pas.",
+      "text": "Dans l'espace vide, le son se propage mieux que dans l'air.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Vrai"
         },
         {
-          "text": "Faux"
+          "text": "Faux",
+          "correct": true
         }
       ],
       "explication": "Le son a besoin d'un milieu (air, eau…) pour se propager ; dans le vide de l'espace, rien ne transmet les vibrations."
@@ -929,24 +929,24 @@
     },
     {
       "id": "es52",
-      "text": "Quelle est la plus grosse planète du système solaire ?",
-      "seconds": 20,
+      "text": "Quel événement marque le jour le plus long de l'année dans l'hémisphère nord ?",
+      "seconds": 15,
       "choices": [
         {
-          "text": "Saturne"
+          "text": "L'équinoxe de printemps"
         },
         {
-          "text": "Mars"
-        },
-        {
-          "text": "Vénus"
-        },
-        {
-          "text": "Jupiter",
+          "text": "Le solstice d'été",
           "correct": true
+        },
+        {
+          "text": "Le périhélie"
+        },
+        {
+          "text": "La nouvelle Lune"
         }
       ],
-      "explication": "Jupiter, avec environ 140 000 km de diamètre, est la plus grosse planète du système solaire, loin devant Saturne."
+      "explication": "Au solstice d'été, vers le 21 juin, le Soleil atteint sa hauteur maximale dans l'hémisphère nord : c'est le jour le plus long et la nuit la plus courte."
     },
     {
       "id": "es53",
@@ -1338,11 +1338,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "La Lune a un diamètre d'environ 3 475 km, soit un peu plus du quart de celui de la Terre (≈ 12 742 km)."
@@ -1480,15 +1480,15 @@
     },
     {
       "id": "es81",
-      "text": "Titan est une lune de Saturne.",
+      "text": "Titan est une lune de Jupiter.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
+          "text": "Faux",
           "correct": true
         },
         {
-          "text": "Faux"
+          "text": "Vrai"
         }
       ],
       "explication": "Titan est le plus gros satellite de Saturne, découvert par Christiaan Huygens en 1655."
@@ -1499,11 +1499,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "La Lune n'a pratiquement pas d'atmosphère (une exosphère extrêmement ténue), faute de gravité suffisante pour retenir les gaz."
@@ -2197,11 +2197,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Le Soleil pèse environ 330 000 fois la Terre ; tout le reste (planètes, lunes, astéroïdes) ne représente que 0,14 % de la masse."
@@ -3037,11 +3037,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "La densité moyenne de Saturne est d'environ 0,69 g/cm³, inférieure à celle de l'eau : elle flotterait dans un océan assez grand."
@@ -3148,29 +3148,29 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Au-delà de l'horizon des événements, la vitesse de libération dépasse celle de la lumière : rien ne peut en ressortir."
     },
     {
       "id": "es157",
-      "text": "La Lune montre toujours la même face à la Terre.",
+      "text": "La Lune montre successivement toutes ses faces à la Terre.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
+          "text": "Faux",
           "correct": true
         },
         {
-          "text": "Faux"
+          "text": "Vrai"
         }
       ],
-      "explication": "Sa rotation propre dure autant que sa révolution autour de la Terre (environ 27,3 jours) : on parle de rotation synchrone."
+      "explication": "Sa rotation propre dure autant que sa révolution autour de la Terre (environ 27,3 jours) : elle montre toujours la même face."
     },
     {
       "id": "es158",
@@ -3178,11 +3178,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Vénus tourne dans le sens rétrograde, à l'inverse de la plupart des planètes : le Soleil s'y lève à l'ouest et s'y couche à l'est."

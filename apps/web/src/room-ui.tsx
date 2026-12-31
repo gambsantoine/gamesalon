@@ -18,6 +18,7 @@ import { QuizSetup, tq, useQuizOptions, type QuizViewData } from "./pages/QuizVi
 import { WhoHostControls, WhoSetup, useWhoOptions } from "./pages/WhoIsMostView";
 import { UywHostControls } from "./pages/UywView";
 import { UndercoverHostControls } from "./pages/UndercoverView";
+import { WerewolfHostControls } from "./pages/WerewolfView";
 import { BlindHostControls, BlindSetup, blindThemeCount, blindThemeLabel, useBlindOptions } from "./pages/BlindTestView";
 import { t, tb, tw } from "./i18n";
 import { WW_STEP_VIEW, WwCards, WwCardsTools, WwRecap, WwSettings, WwTotal, wwCardsNote, wwDev, wwFlat, useWwOptions } from "./ds/ww-pick";
@@ -271,6 +272,7 @@ export function AdminPanel({ view, wide }: { view: RoomView; wide?: boolean }) {
       {view.phase === "playing" && view.game?.id === "whoismost" && <WhoHostControls view={view} wide />}
       {view.phase === "playing" && view.game?.id === "uyw" && <UywHostControls view={view} wide />}
       {view.phase === "playing" && undercover && <UndercoverHostControls view={view} wide />}
+      {view.phase === "playing" && view.game?.id === "werewolf" && <WerewolfHostControls view={view} wide />}
       {view.phase === "results" && undercover && replay}
       {view.phase === "results" && toLobby}
     </div>

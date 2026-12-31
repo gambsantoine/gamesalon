@@ -72,18 +72,18 @@
     },
     {
       "id": "hf04",
-      "text": "Napoléon Ier est né en Corse.",
+      "text": "Napoléon Ier est né à Paris.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Vrai"
         },
         {
-          "text": "Faux"
+          "text": "Faux",
+          "correct": true
         }
       ],
-      "explication": "Napoléon Bonaparte naît à Ajaccio le 15 août 1769, un an après le rattachement de la Corse à la France par le traité de Versailles."
+      "explication": "Napoléon Bonaparte naît à Ajaccio, en Corse, le 15 août 1769, un an après le rattachement de l'île à la France par le traité de Versailles."
     },
     {
       "id": "hf05",
@@ -91,11 +91,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Condamné par la Convention, Louis XVI est guillotiné place de la Révolution (aujourd'hui place de la Concorde) le 21 janvier 1793."
@@ -124,18 +124,18 @@
     },
     {
       "id": "hf07",
-      "text": "Jeanne d'Arc a été brûlée à Rouen.",
+      "text": "Jeanne d'Arc a été brûlée à Orléans.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
+          "text": "Faux",
           "correct": true
         },
         {
-          "text": "Faux"
+          "text": "Vrai"
         }
       ],
-      "explication": "Jeanne d'Arc, condamnée pour hérésie, est brûlée vive sur la place du Vieux-Marché de Rouen le 30 mai 1431. Elle avait environ 19 ans."
+      "explication": "Jeanne d'Arc, condamnée pour hérésie, est brûlée vive place du Vieux-Marché de Rouen le 30 mai 1431. Orléans est la ville qu'elle a délivrée en 1429."
     },
     {
       "id": "hf08",
@@ -202,11 +202,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "La guerre de Cent Ans est une suite de conflits entre France et Angleterre, de 1337 à 1453, soit 116 ans, avec de longues trêves."
@@ -1572,11 +1572,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Le 20 septembre 1792, l'armée française de Kellermann et Dumouriez arrête les Prussiens à Valmy. La République est proclamée le lendemain."
@@ -1587,11 +1587,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Charlemagne meurt à Aix-la-Chapelle le 28 janvier 814, après plus de quarante ans de règne. Son fils Louis le Pieux lui succède."
@@ -1628,18 +1628,18 @@
     },
     {
       "id": "hf80",
-      "text": "Henri IV est le premier roi de France de la dynastie des Bourbons.",
+      "text": "Henri IV est le premier roi de France de la dynastie des Capétiens.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
+          "text": "Faux",
           "correct": true
         },
         {
-          "text": "Faux"
+          "text": "Vrai"
         }
       ],
-      "explication": "Henri de Navarre devient Henri IV en 1589, premier roi de la branche des Bourbons, après l'assassinat d'Henri III, dernier Valois."
+      "explication": "Henri de Navarre devient Henri IV en 1589, premier roi de la branche des Bourbons. Les Capétiens règnent depuis Hugues Capet, en 987."
     },
     {
       "id": "hf81",
@@ -1828,7 +1828,7 @@
           "text": "François Mitterrand"
         }
       ],
-      "explication": "Valéry Giscard d'Estaing bat François Mitterrand au second tour en mai 1974 et devient, à 48 ans, le plus jeune président de la Ve."
+      "explication": "Valéry Giscard d'Estaing bat François Mitterrand au second tour en mai 1974 et devient, à 48 ans, alors le plus jeune président de la Ve République."
     },
     {
       "id": "hf90",

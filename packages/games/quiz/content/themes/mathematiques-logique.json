@@ -1,0 +1,2681 @@
+{
+  "id": "mathematiques-logique",
+  "name": "Maths et logique",
+  "emoji": "🧮",
+  "hue": 305,
+  "category": "Sciences et nature",
+  "questions": [
+    {
+      "id": "ml001",
+      "text": "Combien d'arêtes possède un cube ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "10"
+        },
+        {
+          "text": "12",
+          "correct": true
+        },
+        {
+          "text": "6"
+        },
+        {
+          "text": "8"
+        }
+      ],
+      "explication": "Un cube a 6 faces, 8 sommets et 12 arêtes."
+    },
+    {
+      "id": "ml002",
+      "text": "Combien y a-t-il de minutes dans une journée ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "2 400"
+        },
+        {
+          "text": "1 440",
+          "correct": true
+        },
+        {
+          "text": "1 840"
+        }
+      ],
+      "explication": "24 heures × 60 minutes = 1 440 minutes."
+    },
+    {
+      "id": "ml003",
+      "text": "Que vaut un nombre élevé à la puissance zéro (différent de zéro) ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "1",
+          "correct": true
+        },
+        {
+          "text": "0"
+        },
+        {
+          "text": "Impossible"
+        }
+      ],
+      "explication": "Par convention, a⁰ = 1 pour tout a différent de zéro, ce qui garde cohérentes les règles des puissances."
+    },
+    {
+      "id": "ml004",
+      "text": "Quel nombre est appelé « nombre d'or » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Environ 1,618",
+          "correct": true
+        },
+        {
+          "text": "Environ 1,414"
+        },
+        {
+          "text": "Environ 3,14"
+        },
+        {
+          "text": "Environ 2,718"
+        }
+      ],
+      "explication": "Le nombre d'or, noté φ, vaut (1 + √5) / 2, soit environ 1,618."
+    },
+    {
+      "id": "ml005",
+      "text": "Quel mathématicien français a donné son nom à un triangle de nombres ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Joseph Fourier"
+        },
+        {
+          "text": "Évariste Galois"
+        },
+        {
+          "text": "Blaise Pascal",
+          "correct": true
+        },
+        {
+          "text": "René Descartes"
+        }
+      ],
+      "explication": "Le triangle de Pascal, où chaque nombre est la somme des deux au-dessus, donne les coefficients du binôme."
+    },
+    {
+      "id": "ml006",
+      "text": "Quelle est la probabilité de tirer un as dans un jeu de 52 cartes ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "1/52"
+        },
+        {
+          "text": "1/26"
+        },
+        {
+          "text": "1/4"
+        },
+        {
+          "text": "1/13",
+          "correct": true
+        }
+      ],
+      "explication": "Il y a 4 as sur 52 cartes, soit 4/52 = 1/13."
+    },
+    {
+      "id": "ml007",
+      "text": "Comment s'appelle une droite qui touche un cercle en un seul point ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Un rayon"
+        },
+        {
+          "text": "Une corde"
+        },
+        {
+          "text": "Une tangente",
+          "correct": true
+        },
+        {
+          "text": "Une sécante"
+        }
+      ],
+      "explication": "Une tangente est perpendiculaire au rayon au point de contact."
+    },
+    {
+      "id": "ml008",
+      "text": "Quelle est l'aire d'un carré de 9 cm de côté ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "18 cm²"
+        },
+        {
+          "text": "81 cm²",
+          "correct": true
+        },
+        {
+          "text": "72 cm²"
+        },
+        {
+          "text": "36 cm²"
+        }
+      ],
+      "explication": "L'aire d'un carré est le côté au carré : 9 × 9 = 81 cm²."
+    },
+    {
+      "id": "ml009",
+      "text": "Comment écrit-on 14 en chiffres romains ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "IVX"
+        },
+        {
+          "text": "XIV",
+          "correct": true
+        }
+      ],
+      "explication": "XIV = X (10) + IV (4) = 14."
+    },
+    {
+      "id": "ml010",
+      "text": "Combien de zéros y a-t-il dans un milliard (en France) ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "12"
+        },
+        {
+          "text": "6"
+        },
+        {
+          "text": "8"
+        },
+        {
+          "text": "9",
+          "correct": true
+        }
+      ],
+      "explication": "Un milliard s'écrit 1 000 000 000, soit 1 suivi de neuf zéros."
+    },
+    {
+      "id": "ml011",
+      "text": "Lesquelles de ces formes sont des polygones ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le pentagone",
+          "correct": true
+        },
+        {
+          "text": "Le cercle"
+        },
+        {
+          "text": "Le cône"
+        },
+        {
+          "text": "La sphère"
+        },
+        {
+          "text": "Le triangle",
+          "correct": true
+        },
+        {
+          "text": "Le losange",
+          "correct": true
+        }
+      ],
+      "explication": "Triangle, pentagone et losange sont des polygones ; le cercle est une courbe, la sphère et le cône des solides."
+    },
+    {
+      "id": "ml012",
+      "text": "Quelle est la racine carrée de 144 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "12",
+          "correct": true
+        },
+        {
+          "text": "11"
+        },
+        {
+          "text": "16"
+        },
+        {
+          "text": "14"
+        }
+      ],
+      "explication": "12 × 12 = 144, donc la racine carrée de 144 est 12 (et non 11 ou 14)."
+    },
+    {
+      "id": "ml013",
+      "text": "Quel est le plus petit multiple commun de 4 et 6 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "12",
+          "correct": true
+        },
+        {
+          "text": "8"
+        },
+        {
+          "text": "24"
+        },
+        {
+          "text": "10"
+        }
+      ],
+      "explication": "Les multiples de 4 : 4, 8, 12… ; de 6 : 6, 12… Le premier commun est 12."
+    },
+    {
+      "id": "ml014",
+      "text": "Lesquels de ces nombres sont des nombres entiers ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "0",
+          "correct": true
+        },
+        {
+          "text": "7",
+          "correct": true
+        },
+        {
+          "text": "−3",
+          "correct": true
+        },
+        {
+          "text": "1/2"
+        },
+        {
+          "text": "0,5"
+        },
+        {
+          "text": "√2"
+        }
+      ],
+      "explication": "7, 0 et −3 sont des entiers relatifs ; 1/2, 0,5 sont des décimaux ; √2 est irrationnel."
+    },
+    {
+      "id": "ml015",
+      "text": "Quelle est la somme des points de deux faces opposées d'un dé classique ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "6"
+        },
+        {
+          "text": "7",
+          "correct": true
+        },
+        {
+          "text": "8"
+        },
+        {
+          "text": "9"
+        }
+      ],
+      "explication": "Sur un dé classique, les faces opposées totalisent toujours 7 : 1-6, 2-5, 3-4."
+    },
+    {
+      "id": "ml016",
+      "text": "Quelle base de numération utilisaient les Babyloniens ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La base 20"
+        },
+        {
+          "text": "La base 10"
+        },
+        {
+          "text": "La base 12"
+        },
+        {
+          "text": "La base 60",
+          "correct": true
+        }
+      ],
+      "explication": "Notre division du temps en 60 minutes et 60 secondes est un héritage de la numération sexagésimale babylonienne."
+    },
+    {
+      "id": "ml017",
+      "text": "Batte + balle = 1,10 euro, et la batte coûte 1 euro de plus. Prix de la balle ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "10 centimes"
+        },
+        {
+          "text": "1 centime"
+        },
+        {
+          "text": "5 centimes",
+          "correct": true
+        },
+        {
+          "text": "15 centimes"
+        }
+      ],
+      "explication": "Si la balle coûte 0,05 euro, la batte coûte 1,05 euro, soit 1,10 euro en tout. Beaucoup répondent à tort 10 centimes."
+    },
+    {
+      "id": "ml018",
+      "text": "Combien de faces colorées différentes a un Rubik's Cube classique ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "8 couleurs"
+        },
+        {
+          "text": "9 couleurs"
+        },
+        {
+          "text": "4 couleurs"
+        },
+        {
+          "text": "6 couleurs",
+          "correct": true
+        }
+      ],
+      "explication": "Un Rubik's Cube 3×3 a six faces, chacune d'une couleur (blanc, jaune, rouge, orange, bleu, vert)."
+    },
+    {
+      "id": "ml019",
+      "text": "Quelle est la formule de l'aire d'un disque de rayon r ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "2πr"
+        },
+        {
+          "text": "πr²",
+          "correct": true
+        },
+        {
+          "text": "πr"
+        },
+        {
+          "text": "2πr²"
+        }
+      ],
+      "explication": "L'aire d'un disque est π multiplié par le carré du rayon."
+    },
+    {
+      "id": "ml020",
+      "text": "Que signifie « moyenne » de 4, 8 et 12 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "8",
+          "correct": true
+        },
+        {
+          "text": "12"
+        },
+        {
+          "text": "6"
+        },
+        {
+          "text": "10"
+        }
+      ],
+      "explication": "La moyenne vaut (4 + 8 + 12) / 3 = 24 / 3 = 8."
+    },
+    {
+      "id": "ml021",
+      "text": "Quel symbole désigne l'infini en mathématiques ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "∅"
+        },
+        {
+          "text": "π"
+        },
+        {
+          "text": "∞",
+          "correct": true
+        },
+        {
+          "text": "Σ"
+        }
+      ],
+      "explication": "Le symbole ∞, introduit par John Wallis en 1655, ressemble à un huit couché."
+    },
+    {
+      "id": "ml022",
+      "text": "Lesquels de ces jeux demandent surtout de la logique ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "La roulette"
+        },
+        {
+          "text": "Le jeu de l'oie"
+        },
+        {
+          "text": "Le démineur",
+          "correct": true
+        },
+        {
+          "text": "Le loto"
+        },
+        {
+          "text": "Le sudoku",
+          "correct": true
+        },
+        {
+          "text": "Les échecs",
+          "correct": true
+        }
+      ],
+      "explication": "Sudoku, échecs et démineur reposent sur le raisonnement ; loto, roulette et jeu de l'oie dépendent surtout du hasard."
+    },
+    {
+      "id": "ml023",
+      "text": "Lesquels de ces triangles ont au moins deux côtés égaux ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Rectangle quelconque"
+        },
+        {
+          "text": "Scalène"
+        },
+        {
+          "text": "Équilatéral",
+          "correct": true
+        },
+        {
+          "text": "Isocèle",
+          "correct": true
+        }
+      ],
+      "explication": "Équilatéral et isocèle ont au moins deux côtés égaux ; scalène signifie que les trois côtés sont inégaux."
+    },
+    {
+      "id": "ml024",
+      "text": "Lesquelles de ces affirmations sur le triangle sont vraies ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Il a trois côtés",
+          "correct": true
+        },
+        {
+          "text": "Il a deux angles droits"
+        },
+        {
+          "text": "Il a quatre sommets"
+        },
+        {
+          "text": "Il a trois angles",
+          "correct": true
+        }
+      ],
+      "explication": "Un triangle plan a exactement trois côtés, trois sommets et trois angles ; il ne peut pas avoir deux angles droits."
+    },
+    {
+      "id": "ml025",
+      "text": "Combien de litres contient un cube de 10 cm de côté ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "10 litres"
+        },
+        {
+          "text": "0,1 litre"
+        },
+        {
+          "text": "1 litre",
+          "correct": true
+        }
+      ],
+      "explication": "Un cube de 10 cm de côté fait 1 000 cm³, soit exactement 1 litre."
+    },
+    {
+      "id": "ml026",
+      "text": "Combien font 5 factorielle (notée 5 !) ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "60"
+        },
+        {
+          "text": "120",
+          "correct": true
+        },
+        {
+          "text": "25"
+        }
+      ],
+      "explication": "5 ! = 5 × 4 × 3 × 2 × 1 = 120."
+    },
+    {
+      "id": "ml027",
+      "text": "Quel solide possède une base circulaire et un sommet unique ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Un cylindre"
+        },
+        {
+          "text": "Un cône",
+          "correct": true
+        },
+        {
+          "text": "Un prisme"
+        },
+        {
+          "text": "Une sphère"
+        }
+      ],
+      "explication": "Un cône a une base en disque et une surface qui converge vers un sommet."
+    },
+    {
+      "id": "ml028",
+      "text": "Quelle est l'aire d'un rectangle de 6 cm sur 4 cm ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "10 cm²"
+        },
+        {
+          "text": "48 cm²"
+        },
+        {
+          "text": "24 cm²",
+          "correct": true
+        },
+        {
+          "text": "20 cm²"
+        }
+      ],
+      "explication": "Aire = longueur × largeur = 6 × 4 = 24 cm²."
+    },
+    {
+      "id": "ml029",
+      "text": "Quel mathématicien grec est célèbre pour ses « Éléments » de géométrie ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Euclide",
+          "correct": true
+        },
+        {
+          "text": "Archimède"
+        },
+        {
+          "text": "Thalès"
+        },
+        {
+          "text": "Pythagore"
+        }
+      ],
+      "explication": "Euclide d'Alexandrie rédige les Éléments vers 300 av. J.-C., un traité de géométrie resté une référence durant plus de deux millénaires."
+    },
+    {
+      "id": "ml030",
+      "text": "Quelle est l'aire d'un triangle de base 10 cm et de hauteur 6 cm ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "16 cm²"
+        },
+        {
+          "text": "60 cm²"
+        },
+        {
+          "text": "36 cm²"
+        },
+        {
+          "text": "30 cm²",
+          "correct": true
+        }
+      ],
+      "explication": "Aire d'un triangle = base × hauteur / 2 = 10 × 6 / 2 = 30 cm²."
+    },
+    {
+      "id": "ml031",
+      "text": "Lesquelles de ces fractions sont égales à 1/2 ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "3/5"
+        },
+        {
+          "text": "2/4",
+          "correct": true
+        },
+        {
+          "text": "3/6",
+          "correct": true
+        },
+        {
+          "text": "50/100",
+          "correct": true
+        },
+        {
+          "text": "2/3"
+        },
+        {
+          "text": "4/10"
+        }
+      ],
+      "explication": "2/4, 3/6 et 50/100 se simplifient en 1/2 ; les autres non."
+    },
+    {
+      "id": "ml032",
+      "text": "Comment appelle-t-on un nombre qui n'a que deux diviseurs : 1 et lui-même ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Un nombre rationnel"
+        },
+        {
+          "text": "Un nombre pair"
+        },
+        {
+          "text": "Un nombre premier",
+          "correct": true
+        }
+      ],
+      "explication": "Un nombre premier est un entier supérieur à 1 divisible uniquement par 1 et par lui-même."
+    },
+    {
+      "id": "ml033",
+      "text": "Combien font 12 × 12 ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "144",
+          "correct": true
+        },
+        {
+          "text": "156"
+        }
+      ],
+      "explication": "12 × 12 = 144, une douzaine de douzaines, appelée aussi une grosse."
+    },
+    {
+      "id": "ml034",
+      "text": "Dans quel ordre est la suite A, C, E, G… (une lettre sur deux) ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "F"
+        },
+        {
+          "text": "H"
+        },
+        {
+          "text": "J"
+        },
+        {
+          "text": "I",
+          "correct": true
+        }
+      ],
+      "explication": "On saute une lettre à chaque fois : A, C, E, G, puis I."
+    },
+    {
+      "id": "ml035",
+      "text": "Quel nombre est divisible par 3 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "123",
+          "correct": true
+        },
+        {
+          "text": "127"
+        },
+        {
+          "text": "124"
+        }
+      ],
+      "explication": "La somme des chiffres de 123 vaut 6, multiple de 3 : le nombre est donc divisible par 3."
+    },
+    {
+      "id": "ml036",
+      "text": "Que représente le symbole ∅ en mathématiques ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "L'unité"
+        },
+        {
+          "text": "L'ensemble vide",
+          "correct": true
+        }
+      ],
+      "explication": "L'ensemble vide ∅ est l'ensemble qui ne contient aucun élément."
+    },
+    {
+      "id": "ml037",
+      "text": "Quelle fraction est égale à 0,25 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "1/4",
+          "correct": true
+        },
+        {
+          "text": "1/2"
+        },
+        {
+          "text": "2/5"
+        },
+        {
+          "text": "1/25"
+        }
+      ],
+      "explication": "0,25 vaut 25/100, soit en simplifiant 1/4."
+    },
+    {
+      "id": "ml038",
+      "text": "Que représente le symbole Σ en mathématiques ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Un produit"
+        },
+        {
+          "text": "Une somme",
+          "correct": true
+        },
+        {
+          "text": "Une différence"
+        },
+        {
+          "text": "Un quotient"
+        }
+      ],
+      "explication": "Le Σ majuscule grec, sigma, note la somme d'une suite de termes."
+    },
+    {
+      "id": "ml039",
+      "text": "Quel est le plus grand diviseur commun de 12 et 18 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "2"
+        },
+        {
+          "text": "3"
+        },
+        {
+          "text": "6",
+          "correct": true
+        },
+        {
+          "text": "9"
+        }
+      ],
+      "explication": "Les diviseurs communs de 12 et 18 sont 1, 2, 3 et 6 ; le plus grand est 6."
+    },
+    {
+      "id": "ml040",
+      "text": "Lesquels de ces nombres sont des diviseurs de 36 ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "5"
+        },
+        {
+          "text": "4",
+          "correct": true
+        },
+        {
+          "text": "9",
+          "correct": true
+        },
+        {
+          "text": "7"
+        },
+        {
+          "text": "8"
+        },
+        {
+          "text": "12",
+          "correct": true
+        }
+      ],
+      "explication": "36 = 4 × 9 = 3 × 12 ; 5, 7 et 8 ne divisent pas 36."
+    },
+    {
+      "id": "ml041",
+      "text": "Quelle est la médiane de 3, 7, 9, 12, 20 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "10"
+        },
+        {
+          "text": "9",
+          "correct": true
+        },
+        {
+          "text": "12"
+        },
+        {
+          "text": "7"
+        }
+      ],
+      "explication": "La médiane est la valeur centrale d'une série triée : ici la 3e valeur, soit 9."
+    },
+    {
+      "id": "ml042",
+      "text": "Si 3 ouvriers construisent un mur en 6 jours, combien de jours faut-il à 6 ouvriers ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "9 jours"
+        },
+        {
+          "text": "12 jours"
+        },
+        {
+          "text": "6 jours"
+        },
+        {
+          "text": "3 jours",
+          "correct": true
+        }
+      ],
+      "explication": "En doublant les ouvriers, on divise la durée par deux, à rythme égal : 3 jours."
+    },
+    {
+      "id": "ml043",
+      "text": "Lesquelles de ces unités mesurent des angles ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le mètre"
+        },
+        {
+          "text": "Le kilogramme"
+        },
+        {
+          "text": "Le degré",
+          "correct": true
+        },
+        {
+          "text": "Le grade",
+          "correct": true
+        },
+        {
+          "text": "Le litre"
+        },
+        {
+          "text": "Le radian",
+          "correct": true
+        }
+      ],
+      "explication": "Degré, radian et grade sont des unités d'angle ; litre, mètre et kilogramme mesurent d'autres grandeurs."
+    },
+    {
+      "id": "ml044",
+      "text": "Comment écrit-on 90 en chiffres romains ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "XC",
+          "correct": true
+        },
+        {
+          "text": "XL"
+        },
+        {
+          "text": "LXL"
+        },
+        {
+          "text": "CX"
+        }
+      ],
+      "explication": "XC s'obtient en retirant X (10) devant C (100) : 100 − 10 = 90."
+    },
+    {
+      "id": "ml045",
+      "text": "Quelle est la probabilité d'obtenir un 6 avec un dé équilibré à six faces ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "1/3"
+        },
+        {
+          "text": "1/12"
+        },
+        {
+          "text": "1/6",
+          "correct": true
+        },
+        {
+          "text": "1/2"
+        }
+      ],
+      "explication": "Chacune des six faces a la même probabilité : 1 chance sur 6."
+    },
+    {
+      "id": "ml046",
+      "text": "Lesquels de ces nombres sont pairs ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "18",
+          "correct": true
+        },
+        {
+          "text": "999"
+        },
+        {
+          "text": "17"
+        },
+        {
+          "text": "245"
+        },
+        {
+          "text": "246",
+          "correct": true
+        },
+        {
+          "text": "1 000",
+          "correct": true
+        }
+      ],
+      "explication": "Un nombre est pair si son dernier chiffre est 0, 2, 4, 6 ou 8."
+    },
+    {
+      "id": "ml047",
+      "text": "Quelle fraction est égale à 0,5 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "1/2",
+          "correct": true
+        },
+        {
+          "text": "5/1"
+        },
+        {
+          "text": "1/5"
+        },
+        {
+          "text": "2/5"
+        }
+      ],
+      "explication": "0,5 est la moitié de 1, soit 1/2 ou 5/10."
+    },
+    {
+      "id": "ml048",
+      "text": "Quelle est la valeur approchée du nombre e ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "1,618"
+        },
+        {
+          "text": "1,414"
+        },
+        {
+          "text": "2,718",
+          "correct": true
+        },
+        {
+          "text": "3,141"
+        }
+      ],
+      "explication": "Le nombre e, base du logarithme népérien, vaut environ 2,71828."
+    },
+    {
+      "id": "ml049",
+      "text": "Qui a construit le crible permettant de trouver les nombres premiers ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Pythagore"
+        },
+        {
+          "text": "Ératosthène",
+          "correct": true
+        },
+        {
+          "text": "Euclide"
+        },
+        {
+          "text": "Archimède"
+        }
+      ],
+      "explication": "Le crible d'Ératosthène (IIIe siècle av. J.-C.) élimine les multiples de chaque nombre premier pour garder les nombres premiers."
+    },
+    {
+      "id": "ml050",
+      "text": "Comment appelle-t-on le plus long côté d'un triangle rectangle ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le rayon"
+        },
+        {
+          "text": "La bissectrice"
+        },
+        {
+          "text": "La médiane"
+        },
+        {
+          "text": "L'hypoténuse",
+          "correct": true
+        }
+      ],
+      "explication": "L'hypoténuse est le côté opposé à l'angle droit ; elle est toujours le plus long côté d'un triangle rectangle."
+    },
+    {
+      "id": "ml051",
+      "text": "Quel est le terme suivant dans la suite 2, 4, 8, 16 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "32",
+          "correct": true
+        },
+        {
+          "text": "30"
+        },
+        {
+          "text": "20"
+        },
+        {
+          "text": "24"
+        }
+      ],
+      "explication": "Chaque nombre est le double du précédent : 16 × 2 = 32."
+    },
+    {
+      "id": "ml052",
+      "text": "Quel est le terme suivant dans la suite 1, 4, 9, 16 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "24"
+        },
+        {
+          "text": "25",
+          "correct": true
+        },
+        {
+          "text": "20"
+        },
+        {
+          "text": "32"
+        }
+      ],
+      "explication": "Ce sont les carrés des entiers : 1², 2², 3², 4², donc 5² = 25."
+    },
+    {
+      "id": "ml053",
+      "text": "Quel quadrilatère a quatre angles droits et des côtés opposés égaux ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le trapèze"
+        },
+        {
+          "text": "Le losange"
+        },
+        {
+          "text": "Le parallélogramme"
+        },
+        {
+          "text": "Le rectangle",
+          "correct": true
+        }
+      ],
+      "explication": "Le rectangle a quatre angles droits ; si de plus ses côtés sont tous égaux, c'est un carré."
+    },
+    {
+      "id": "ml054",
+      "text": "Lesquels de ces quadrilatères ont quatre côtés égaux ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le carré",
+          "correct": true
+        },
+        {
+          "text": "Le losange",
+          "correct": true
+        },
+        {
+          "text": "Le trapèze"
+        },
+        {
+          "text": "Le rectangle"
+        }
+      ],
+      "explication": "Carré et losange ont quatre côtés égaux ; le rectangle seulement deux paires de côtés égaux."
+    },
+    {
+      "id": "ml055",
+      "text": "Quel nombre manque dans 2, 3, 5, 7, 11, ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "15"
+        },
+        {
+          "text": "12"
+        },
+        {
+          "text": "13",
+          "correct": true
+        },
+        {
+          "text": "14"
+        }
+      ],
+      "explication": "Cette suite est celle des nombres premiers : le suivant est 13."
+    },
+    {
+      "id": "ml056",
+      "text": "Combien de coups minimum faut-il pour résoudre les tours de Hanoï avec 3 disques ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "5"
+        },
+        {
+          "text": "3"
+        },
+        {
+          "text": "9"
+        },
+        {
+          "text": "7",
+          "correct": true
+        }
+      ],
+      "explication": "2³ − 1 = 7 coups suffisent au minimum."
+    },
+    {
+      "id": "ml057",
+      "text": "Quel nombre est neutre pour la multiplication ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "10"
+        },
+        {
+          "text": "-1"
+        },
+        {
+          "text": "1",
+          "correct": true
+        },
+        {
+          "text": "0"
+        }
+      ],
+      "explication": "Multiplier par 1 ne change pas un nombre : c'est l'élément neutre de la multiplication."
+    },
+    {
+      "id": "ml058",
+      "text": "Lesquels de ces mathématiciens sont français ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Carl Gauss"
+        },
+        {
+          "text": "Blaise Pascal",
+          "correct": true
+        },
+        {
+          "text": "Euclide"
+        },
+        {
+          "text": "Leonhard Euler"
+        },
+        {
+          "text": "Pierre de Fermat",
+          "correct": true
+        },
+        {
+          "text": "Évariste Galois",
+          "correct": true
+        }
+      ],
+      "explication": "Pascal, Fermat et Galois sont français ; Euler est suisse, Gauss allemand et Euclide grec."
+    },
+    {
+      "id": "ml059",
+      "text": "Comment s'appelle un casse-tête où l'on doit remplir une grille 9×9 de chiffres de 1 à 9 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le sudoku",
+          "correct": true
+        },
+        {
+          "text": "Le kakuro"
+        },
+        {
+          "text": "Le nonogramme"
+        },
+        {
+          "text": "Le hanjie"
+        }
+      ],
+      "explication": "Le sudoku se joue sur une grille 9×9 : chaque ligne, colonne et bloc 3×3 doit contenir les chiffres de 1 à 9 une seule fois."
+    },
+    {
+      "id": "ml060",
+      "text": "Lesquels de ces symboles désignent une comparaison ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "∅"
+        },
+        {
+          "text": "=",
+          "correct": true
+        },
+        {
+          "text": ">",
+          "correct": true
+        },
+        {
+          "text": "π"
+        },
+        {
+          "text": "<",
+          "correct": true
+        },
+        {
+          "text": "Σ"
+        }
+      ],
+      "explication": "<, > et = comparent deux nombres ; Σ, π et ∅ ont d'autres usages."
+    },
+    {
+      "id": "ml061",
+      "text": "Que dit le théorème de Pythagore ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "a + b = c"
+        },
+        {
+          "text": "a² + b² = c²",
+          "correct": true
+        },
+        {
+          "text": "a × b = c²"
+        },
+        {
+          "text": "a² − b² = c"
+        }
+      ],
+      "explication": "Dans un triangle rectangle, le carré de l'hypoténuse c est égal à la somme des carrés des deux autres côtés."
+    },
+    {
+      "id": "ml062",
+      "text": "Combien font 7 × 8 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "48"
+        },
+        {
+          "text": "54"
+        },
+        {
+          "text": "56",
+          "correct": true
+        },
+        {
+          "text": "63"
+        }
+      ],
+      "explication": "7 × 8 = 56, un résultat que beaucoup d'élèves confondent avec 54 ou 63 en récitant les tables."
+    },
+    {
+      "id": "ml063",
+      "text": "Lesquels de ces nombres sont impairs ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "1 001",
+          "correct": true
+        },
+        {
+          "text": "301",
+          "correct": true
+        },
+        {
+          "text": "1 000"
+        },
+        {
+          "text": "19",
+          "correct": true
+        },
+        {
+          "text": "300"
+        },
+        {
+          "text": "20"
+        }
+      ],
+      "explication": "Un nombre est impair si son dernier chiffre est 1, 3, 5, 7 ou 9."
+    },
+    {
+      "id": "ml064",
+      "text": "Quelle est la valeur approchée de la racine carrée de 2 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "1,618"
+        },
+        {
+          "text": "1,414",
+          "correct": true
+        },
+        {
+          "text": "1,732"
+        },
+        {
+          "text": "2,236"
+        }
+      ],
+      "explication": "√2 ≈ 1,414 est la longueur de la diagonale d'un carré de côté 1."
+    },
+    {
+      "id": "ml065",
+      "text": "Quel est le résultat de 2 puissance 10 ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "1 024",
+          "correct": true
+        },
+        {
+          "text": "1 000"
+        }
+      ],
+      "explication": "2¹⁰ = 1 024, un nombre très utilisé en informatique."
+    },
+    {
+      "id": "ml066",
+      "text": "Combien y a-t-il de secondes dans une heure ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "3 600",
+          "correct": true
+        },
+        {
+          "text": "6 000"
+        },
+        {
+          "text": "360"
+        },
+        {
+          "text": "1 440"
+        }
+      ],
+      "explication": "60 secondes × 60 minutes = 3 600 secondes."
+    },
+    {
+      "id": "ml067",
+      "text": "Quel est le terme suivant dans la suite 3, 6, 9, 12 ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "14"
+        },
+        {
+          "text": "15",
+          "correct": true
+        }
+      ],
+      "explication": "Cette suite augmente de 3 à chaque terme : 12 + 3 = 15."
+    },
+    {
+      "id": "ml068",
+      "text": "Lesquels de ces nombres sont des puissances de 2 ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "100"
+        },
+        {
+          "text": "200"
+        },
+        {
+          "text": "64",
+          "correct": true
+        },
+        {
+          "text": "256",
+          "correct": true
+        },
+        {
+          "text": "12"
+        },
+        {
+          "text": "8",
+          "correct": true
+        }
+      ],
+      "explication": "8 = 2³, 64 = 2⁶ et 256 = 2⁸."
+    },
+    {
+      "id": "ml069",
+      "text": "Quel nom porte le nombre 10 puissance 100 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Un trillion"
+        },
+        {
+          "text": "Un million"
+        },
+        {
+          "text": "Un gogol"
+        },
+        {
+          "text": "Un googol",
+          "correct": true
+        }
+      ],
+      "explication": "Un googol vaut 10¹⁰⁰ ; le nom a inspiré celui de Google."
+    },
+    {
+      "id": "ml070",
+      "text": "Combien de chiffres différents utilise le système décimal ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "12"
+        },
+        {
+          "text": "9"
+        },
+        {
+          "text": "16"
+        },
+        {
+          "text": "10",
+          "correct": true
+        }
+      ],
+      "explication": "Le système décimal utilise les chiffres de 0 à 9, soit dix chiffres."
+    },
+    {
+      "id": "ml071",
+      "text": "Quelle est la formule du périmètre d'un cercle de rayon r ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "πr²"
+        },
+        {
+          "text": "2πr",
+          "correct": true
+        },
+        {
+          "text": "πr"
+        },
+        {
+          "text": "4πr"
+        }
+      ],
+      "explication": "La circonférence vaut 2 × π × r ; la formule πr² donne l'aire du disque."
+    },
+    {
+      "id": "ml072",
+      "text": "Comment appelle-t-on la ligne qui coupe un cercle en passant par son centre ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La tangente"
+        },
+        {
+          "text": "L'arc"
+        },
+        {
+          "text": "Le diamètre",
+          "correct": true
+        },
+        {
+          "text": "La corde"
+        }
+      ],
+      "explication": "Le diamètre est la plus grande corde d'un cercle ; sa longueur est le double du rayon."
+    },
+    {
+      "id": "ml073",
+      "text": "Combien de faces possède une pyramide à base carrée ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "5",
+          "correct": true
+        },
+        {
+          "text": "6"
+        },
+        {
+          "text": "8"
+        },
+        {
+          "text": "4"
+        }
+      ],
+      "explication": "Une pyramide à base carrée a une base et quatre faces triangulaires, soit cinq faces en tout."
+    },
+    {
+      "id": "ml074",
+      "text": "Quel est le volume d'un cube de 3 cm de côté ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "81 cm³"
+        },
+        {
+          "text": "27 cm³",
+          "correct": true
+        },
+        {
+          "text": "9 cm³"
+        },
+        {
+          "text": "18 cm³"
+        }
+      ],
+      "explication": "Le volume d'un cube est le côté au cube : 3 × 3 × 3 = 27 cm³."
+    },
+    {
+      "id": "ml075",
+      "text": "Lesquels de ces chiffres romains sont corrects ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "VX"
+        },
+        {
+          "text": "IV",
+          "correct": true
+        },
+        {
+          "text": "IX",
+          "correct": true
+        },
+        {
+          "text": "XL",
+          "correct": true
+        },
+        {
+          "text": "IIII"
+        },
+        {
+          "text": "IC"
+        }
+      ],
+      "explication": "IV = 4, IX = 9 et XL = 40 sont des écritures romaines standard ; les autres ne sont pas valides."
+    },
+    {
+      "id": "ml076",
+      "text": "Quel est le nom du jeu de logique où l'on doit déplacer les disques d'une tour à une autre ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le cube magique"
+        },
+        {
+          "text": "Le taquin"
+        },
+        {
+          "text": "Les tours de Hanoï",
+          "correct": true
+        },
+        {
+          "text": "Le solitaire"
+        }
+      ],
+      "explication": "Les tours de Hanoï, jeu inventé par Édouard Lucas en 1883, se résolvent en 2ⁿ − 1 coups pour n disques."
+    },
+    {
+      "id": "ml077",
+      "text": "Combien de degrés compte un tour complet ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "360",
+          "correct": true
+        },
+        {
+          "text": "270"
+        },
+        {
+          "text": "180"
+        },
+        {
+          "text": "400"
+        }
+      ],
+      "explication": "Un tour complet vaut 360 degrés, une division héritée de l'astronomie babylonienne."
+    },
+    {
+      "id": "ml078",
+      "text": "Quel est le terme suivant dans la suite 100, 90, 81, 73 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "64"
+        },
+        {
+          "text": "68"
+        },
+        {
+          "text": "65"
+        },
+        {
+          "text": "66",
+          "correct": true
+        }
+      ],
+      "explication": "On soustrait 10, puis 9, puis 8 : le prochain retrait est 7, donc 73 − 7 = 66."
+    },
+    {
+      "id": "ml079",
+      "text": "Lesquels de ces nombres sont des carrés parfaits ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "100",
+          "correct": true
+        },
+        {
+          "text": "99"
+        },
+        {
+          "text": "50"
+        },
+        {
+          "text": "150"
+        },
+        {
+          "text": "169",
+          "correct": true
+        },
+        {
+          "text": "49",
+          "correct": true
+        }
+      ],
+      "explication": "49 = 7², 100 = 10² et 169 = 13² ; les autres ne sont pas des carrés d'entiers."
+    },
+    {
+      "id": "ml080",
+      "text": "Lesquels de ces mots désignent des parties d'un cercle ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "L'arête"
+        },
+        {
+          "text": "L'arc",
+          "correct": true
+        },
+        {
+          "text": "La corde",
+          "correct": true
+        },
+        {
+          "text": "Le sommet"
+        },
+        {
+          "text": "L'hypoténuse"
+        },
+        {
+          "text": "Le rayon",
+          "correct": true
+        }
+      ],
+      "explication": "Rayon, corde et arc se rapportent au cercle ; hypoténuse, sommet et arête appartiennent à d'autres figures."
+    },
+    {
+      "id": "ml081",
+      "text": "Si tous les chats sont des mammifères et que Félix est un chat, que peut-on dire de Félix ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "On ne peut rien dire"
+        },
+        {
+          "text": "Il est un mammifère",
+          "correct": true
+        },
+        {
+          "text": "Il n'est pas un mammifère"
+        },
+        {
+          "text": "Il est un chien"
+        }
+      ],
+      "explication": "C'est un syllogisme : si tous les A sont B et que x est un A, alors x est un B."
+    },
+    {
+      "id": "ml082",
+      "text": "Lesquels de ces nombres sont des multiples de 7 ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "77",
+          "correct": true
+        },
+        {
+          "text": "45"
+        },
+        {
+          "text": "24"
+        },
+        {
+          "text": "42",
+          "correct": true
+        },
+        {
+          "text": "21",
+          "correct": true
+        },
+        {
+          "text": "80"
+        }
+      ],
+      "explication": "21 = 3 × 7, 42 = 6 × 7 et 77 = 11 × 7."
+    },
+    {
+      "id": "ml083",
+      "text": "Combien de degrés compte la somme des angles d'un triangle ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "360"
+        },
+        {
+          "text": "90"
+        },
+        {
+          "text": "180",
+          "correct": true
+        },
+        {
+          "text": "270"
+        }
+      ],
+      "explication": "Dans un triangle plan, la somme des trois angles est toujours de 180 degrés."
+    },
+    {
+      "id": "ml084",
+      "text": "Lesquelles de ces unités mesurent un volume ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le mètre cube",
+          "correct": true
+        },
+        {
+          "text": "Le gramme"
+        },
+        {
+          "text": "Le litre",
+          "correct": true
+        },
+        {
+          "text": "L'hectare"
+        },
+        {
+          "text": "Le mètre carré"
+        },
+        {
+          "text": "Le centilitre",
+          "correct": true
+        }
+      ],
+      "explication": "Litre, mètre cube et centilitre sont des unités de volume."
+    },
+    {
+      "id": "ml085",
+      "text": "Quel mathématicien suisse a donné son nom au nombre e, base des logarithmes népériens ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Leonhard Euler",
+          "correct": true
+        },
+        {
+          "text": "Isaac Newton"
+        },
+        {
+          "text": "Carl Gauss"
+        },
+        {
+          "text": "John Napier"
+        }
+      ],
+      "explication": "Euler a popularisé la notation e ; la constante vaut environ 2,718."
+    },
+    {
+      "id": "ml086",
+      "text": "Combien de fois par jour les aiguilles d'une horloge se superposent-elles ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "44 fois"
+        },
+        {
+          "text": "24 fois"
+        },
+        {
+          "text": "12 fois"
+        },
+        {
+          "text": "22 fois",
+          "correct": true
+        }
+      ],
+      "explication": "Les aiguilles se rejoignent 11 fois en 12 heures, soit 22 fois en 24 heures."
+    },
+    {
+      "id": "ml087",
+      "text": "Comment appelle-t-on un triangle qui a deux côtés égaux ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Équilatéral"
+        },
+        {
+          "text": "Isocèle",
+          "correct": true
+        },
+        {
+          "text": "Scalène"
+        },
+        {
+          "text": "Rectangle"
+        }
+      ],
+      "explication": "Un triangle isocèle a deux côtés de même longueur et deux angles égaux."
+    },
+    {
+      "id": "ml088",
+      "text": "Lesquels de ces nombres sont divisibles par 4 ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "16",
+          "correct": true
+        },
+        {
+          "text": "50"
+        },
+        {
+          "text": "100",
+          "correct": true
+        },
+        {
+          "text": "48",
+          "correct": true
+        },
+        {
+          "text": "102"
+        },
+        {
+          "text": "18"
+        }
+      ],
+      "explication": "Un nombre est divisible par 4 si ses deux derniers chiffres forment un multiple de 4 : 16, 48 et 100 le sont."
+    },
+    {
+      "id": "ml089",
+      "text": "Lesquelles de ces unités mesurent une aire ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le mètre carré",
+          "correct": true
+        },
+        {
+          "text": "Le mètre"
+        },
+        {
+          "text": "Le litre"
+        },
+        {
+          "text": "L'hectare",
+          "correct": true
+        },
+        {
+          "text": "Le mètre cube"
+        },
+        {
+          "text": "L'are",
+          "correct": true
+        }
+      ],
+      "explication": "Mètre carré, hectare et are sont des unités d'aire ; mètre cube et litre mesurent un volume."
+    },
+    {
+      "id": "ml090",
+      "text": "Combien de façons y a-t-il d'ordonner trois lettres A, B, C ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "6",
+          "correct": true
+        },
+        {
+          "text": "9"
+        },
+        {
+          "text": "8"
+        },
+        {
+          "text": "3"
+        }
+      ],
+      "explication": "Il y a 3 × 2 × 1 = 6 ordres : ABC, ACB, BAC, BCA, CAB, CBA."
+    },
+    {
+      "id": "ml091",
+      "text": "Lesquelles de ces suites sont des suites de nombres pairs ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "2, 4, 6, 8",
+          "correct": true
+        },
+        {
+          "text": "1, 3, 5, 7"
+        },
+        {
+          "text": "3, 6, 9, 12"
+        },
+        {
+          "text": "10, 20, 30, 40",
+          "correct": true
+        }
+      ],
+      "explication": "2, 4, 6, 8 et 10, 20, 30, 40 sont des nombres pairs ; 1, 3, 5, 7 impairs ; 3, 6, 9, 12 mélangent les deux."
+    },
+    {
+      "id": "ml092",
+      "text": "Lesquels de ces résultats sont égaux à 10 ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "5 + 5",
+          "correct": true
+        },
+        {
+          "text": "3 + 6"
+        },
+        {
+          "text": "20 − 5"
+        },
+        {
+          "text": "20 / 2",
+          "correct": true
+        },
+        {
+          "text": "5 × 5"
+        },
+        {
+          "text": "2 × 5",
+          "correct": true
+        }
+      ],
+      "explication": "5 + 5, 20 ÷ 2 et 2 × 5 valent 10 ; les autres 25, 15 et 9."
+    },
+    {
+      "id": "ml093",
+      "text": "Quel est le terme suivant dans la suite 1, 2, 4, 7, 11 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "18"
+        },
+        {
+          "text": "14"
+        },
+        {
+          "text": "16",
+          "correct": true
+        },
+        {
+          "text": "15"
+        }
+      ],
+      "explication": "On ajoute 1, 2, 3, 4 : le suivant est 11 + 5 = 16."
+    },
+    {
+      "id": "ml094",
+      "text": "Quel nombre est divisible par 9 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "730"
+        },
+        {
+          "text": "728"
+        },
+        {
+          "text": "732"
+        },
+        {
+          "text": "729",
+          "correct": true
+        }
+      ],
+      "explication": "La somme des chiffres de 729 vaut 18 : un nombre est divisible par 9 si cette somme l'est."
+    },
+    {
+      "id": "ml095",
+      "text": "Quel peuple a inventé le zéro comme nombre, utilisé en calcul ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Les Indiens",
+          "correct": true
+        },
+        {
+          "text": "Les Romains"
+        }
+      ],
+      "explication": "Les mathématiciens indiens, tels que Brahmagupta au VIIe siècle, ont formalisé le zéro comme nombre ; le mot « zéro » vient de l'arabe sifr."
+    },
+    {
+      "id": "ml096",
+      "text": "Lesquels de ces solides ont des faces planes uniquement ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le cube",
+          "correct": true
+        },
+        {
+          "text": "Le cylindre"
+        },
+        {
+          "text": "La sphère"
+        },
+        {
+          "text": "Le cône"
+        },
+        {
+          "text": "Le prisme",
+          "correct": true
+        },
+        {
+          "text": "Le tétraèdre",
+          "correct": true
+        }
+      ],
+      "explication": "Cube, tétraèdre et prisme n'ont que des faces planes (polyèdres) ; sphère, cône et cylindre ont une surface courbe."
+    },
+    {
+      "id": "ml097",
+      "text": "Quel philosophe et mathématicien français a inventé les coordonnées cartésiennes ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "René Descartes",
+          "correct": true
+        },
+        {
+          "text": "Blaise Pascal"
+        },
+        {
+          "text": "Pierre de Fermat"
+        },
+        {
+          "text": "Henri Poincaré"
+        }
+      ],
+      "explication": "Les coordonnées cartésiennes, utilisées pour repérer un point sur un plan, tirent leur nom de Descartes (Cartesius en latin)."
+    },
+    {
+      "id": "ml098",
+      "text": "Lesquelles de ces égalités sont vraies ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "6 × 7 = 42",
+          "correct": true
+        },
+        {
+          "text": "7 × 8 = 54"
+        },
+        {
+          "text": "8 × 8 = 64",
+          "correct": true
+        },
+        {
+          "text": "9 × 7 = 65"
+        },
+        {
+          "text": "9 × 9 = 81",
+          "correct": true
+        },
+        {
+          "text": "6 × 6 = 38"
+        }
+      ],
+      "explication": "6 × 7 = 42, 9 × 9 = 81 et 8 × 8 = 64 sont exactes ; les autres sont fausses (56, 36 et 63)."
+    },
+    {
+      "id": "ml099",
+      "text": "Dans le système binaire, quel nombre représente 1010 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "12"
+        },
+        {
+          "text": "10",
+          "correct": true
+        },
+        {
+          "text": "8"
+        },
+        {
+          "text": "5"
+        }
+      ],
+      "explication": "1010 en binaire = 8 + 2 = 10."
+    },
+    {
+      "id": "ml100",
+      "text": "Lesquels de ces nombres sont des multiples de 9 ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "27",
+          "correct": true
+        },
+        {
+          "text": "100"
+        },
+        {
+          "text": "28"
+        },
+        {
+          "text": "55"
+        },
+        {
+          "text": "99",
+          "correct": true
+        },
+        {
+          "text": "54",
+          "correct": true
+        }
+      ],
+      "explication": "Les multiples de 9 ont une somme de chiffres divisible par 9 : 27, 54 et 99."
+    },
+    {
+      "id": "ml101",
+      "text": "Quel est le périmètre d'un carré de 5 cm de côté ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "25 cm"
+        },
+        {
+          "text": "20 cm",
+          "correct": true
+        },
+        {
+          "text": "15 cm"
+        }
+      ],
+      "explication": "Périmètre = 4 × côté = 4 × 5 = 20 cm, alors que l'aire serait de 25 cm²."
+    },
+    {
+      "id": "ml102",
+      "text": "Lesquels de ces nombres sont des diviseurs de 24 ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "5"
+        },
+        {
+          "text": "12",
+          "correct": true
+        },
+        {
+          "text": "7"
+        },
+        {
+          "text": "3",
+          "correct": true
+        },
+        {
+          "text": "8",
+          "correct": true
+        },
+        {
+          "text": "9"
+        }
+      ],
+      "explication": "24 = 3 × 8 = 2 × 12 ; 5, 7 et 9 ne divisent pas 24."
+    },
+    {
+      "id": "ml103",
+      "text": "Lesquels de ces savants étaient grecs ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Archimède",
+          "correct": true
+        },
+        {
+          "text": "Pythagore",
+          "correct": true
+        },
+        {
+          "text": "René Descartes"
+        },
+        {
+          "text": "Euclide",
+          "correct": true
+        },
+        {
+          "text": "Isaac Newton"
+        },
+        {
+          "text": "Leonhard Euler"
+        }
+      ],
+      "explication": "Archimède, Euclide et Pythagore sont grecs ; Descartes est français, Newton anglais, Euler suisse."
+    },
+    {
+      "id": "ml104",
+      "text": "Quelle est la racine carrée de 81 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "7"
+        },
+        {
+          "text": "8"
+        },
+        {
+          "text": "11"
+        },
+        {
+          "text": "9",
+          "correct": true
+        }
+      ],
+      "explication": "9 × 9 = 81, donc la racine carrée de 81 est 9."
+    },
+    {
+      "id": "ml105",
+      "text": "Quel mathématicien allemand est surnommé le « prince des mathématiciens » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "David Hilbert"
+        },
+        {
+          "text": "Bernhard Riemann"
+        },
+        {
+          "text": "Carl Friedrich Gauss",
+          "correct": true
+        },
+        {
+          "text": "Leonhard Euler"
+        }
+      ],
+      "explication": "Gauss (1777-1855) a marqué l'arithmétique, l'algèbre, la géométrie et l'astronomie ; son surnom lui est donné de son vivant."
+    },
+    {
+      "id": "ml106",
+      "text": "Combien de pattes ont 5 chats et 3 oiseaux ensemble ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "30"
+        },
+        {
+          "text": "22"
+        },
+        {
+          "text": "16"
+        },
+        {
+          "text": "26",
+          "correct": true
+        }
+      ],
+      "explication": "5 chats × 4 pattes = 20 ; 3 oiseaux × 2 pattes = 6 ; 20 + 6 = 26."
+    },
+    {
+      "id": "ml107",
+      "text": "Quelle suite commence par 1, 1, 2, 3, 5, 8 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La suite de Fermat"
+        },
+        {
+          "text": "La suite de Fibonacci",
+          "correct": true
+        },
+        {
+          "text": "La suite de Collatz"
+        },
+        {
+          "text": "La suite de Pascal"
+        }
+      ],
+      "explication": "Chaque terme de la suite de Fibonacci est la somme des deux précédents ; elle apparaît dans la nature, par exemple dans les spirales de tournesols."
+    },
+    {
+      "id": "ml108",
+      "text": "Combien de carrés différents peut-on compter dans un damier d'échecs 8×8 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "204",
+          "correct": true
+        },
+        {
+          "text": "64"
+        },
+        {
+          "text": "128"
+        },
+        {
+          "text": "256"
+        }
+      ],
+      "explication": "On compte 64 + 49 + 36 + 25 + 16 + 9 + 4 + 1 = 204 carrés de toutes tailles."
+    },
+    {
+      "id": "ml109",
+      "text": "Combien de sommets possède un cube ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "4"
+        },
+        {
+          "text": "12"
+        },
+        {
+          "text": "8",
+          "correct": true
+        },
+        {
+          "text": "6"
+        }
+      ],
+      "explication": "Un cube compte 8 sommets, 12 arêtes et 6 faces carrées."
+    },
+    {
+      "id": "ml110",
+      "text": "Si un livre coûte 10 euros plus la moitié de son prix, combien coûte-t-il ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "15 euros"
+        },
+        {
+          "text": "25 euros"
+        },
+        {
+          "text": "10 euros"
+        },
+        {
+          "text": "20 euros",
+          "correct": true
+        }
+      ],
+      "explication": "x = 10 + x/2 donne x/2 = 10, donc x = 20 euros."
+    },
+    {
+      "id": "ml111",
+      "text": "Lesquels de ces nombres sont plus grands que 1 000 ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "100"
+        },
+        {
+          "text": "2 500",
+          "correct": true
+        },
+        {
+          "text": "1 001",
+          "correct": true
+        },
+        {
+          "text": "10 000",
+          "correct": true
+        },
+        {
+          "text": "999"
+        },
+        {
+          "text": "10"
+        }
+      ],
+      "explication": "Seuls 1 001, 2 500 et 10 000 dépassent 1 000."
+    },
+    {
+      "id": "ml112",
+      "text": "Combien font 25 % de 80 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "16"
+        },
+        {
+          "text": "20",
+          "correct": true
+        },
+        {
+          "text": "40"
+        },
+        {
+          "text": "25"
+        }
+      ],
+      "explication": "Un quart de 80 vaut 20 ; 25 % correspond à la fraction 1/4."
+    },
+    {
+      "id": "ml113",
+      "text": "Quel solide a deux bases circulaires parallèles et une surface latérale courbe ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Un cylindre",
+          "correct": true
+        },
+        {
+          "text": "Un cône"
+        },
+        {
+          "text": "Un prisme"
+        },
+        {
+          "text": "Une pyramide"
+        }
+      ],
+      "explication": "Une boîte de conserve est un exemple de cylindre."
+    },
+    {
+      "id": "ml114",
+      "text": "Lesquels de ces nombres sont des nombres premiers ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "21"
+        },
+        {
+          "text": "31",
+          "correct": true
+        },
+        {
+          "text": "27"
+        },
+        {
+          "text": "15"
+        },
+        {
+          "text": "17",
+          "correct": true
+        },
+        {
+          "text": "23",
+          "correct": true
+        }
+      ],
+      "explication": "17, 23 et 31 ne sont divisibles que par 1 et par eux-mêmes ; 15, 21 et 27 sont multiples de 3."
+    },
+    {
+      "id": "ml115",
+      "text": "Quel quadrilatère a seulement deux côtés parallèles ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le losange"
+        },
+        {
+          "text": "Le rectangle"
+        },
+        {
+          "text": "Le trapèze",
+          "correct": true
+        },
+        {
+          "text": "Le carré"
+        }
+      ],
+      "explication": "Un trapèze a une seule paire de côtés parallèles, appelés bases."
+    },
+    {
+      "id": "ml116",
+      "text": "Quelle est la probabilité d'obtenir pile avec une pièce équilibrée ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "1/3"
+        },
+        {
+          "text": "1/4"
+        },
+        {
+          "text": "1/2",
+          "correct": true
+        },
+        {
+          "text": "1"
+        }
+      ],
+      "explication": "Pile et face sont équiprobables : une chance sur deux."
+    },
+    {
+      "id": "ml117",
+      "text": "Combien font 15 % de 200 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "15"
+        },
+        {
+          "text": "20"
+        },
+        {
+          "text": "30",
+          "correct": true
+        }
+      ],
+      "explication": "15 % de 200, c'est 200 × 15 / 100 = 30."
+    },
+    {
+      "id": "ml118",
+      "text": "Un train part à 14 h et arrive à 16 h 30 : combien de temps dure son trajet ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "3 h"
+        },
+        {
+          "text": "2 h 30",
+          "correct": true
+        },
+        {
+          "text": "2 h 15"
+        },
+        {
+          "text": "2 h"
+        }
+      ],
+      "explication": "De 14 h à 16 h 30, il y a 2 heures et 30 minutes."
+    },
+    {
+      "id": "ml119",
+      "text": "Comment appelle-t-on un triangle dont les trois côtés sont égaux ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Rectangle"
+        },
+        {
+          "text": "Isocèle"
+        },
+        {
+          "text": "Scalène"
+        },
+        {
+          "text": "Équilatéral",
+          "correct": true
+        }
+      ],
+      "explication": "Un triangle équilatéral a trois côtés égaux et trois angles de 60 degrés."
+    },
+    {
+      "id": "ml120",
+      "text": "Quelle est la valeur approchée de pi, au centième près ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "3,14",
+          "correct": true
+        },
+        {
+          "text": "3,41"
+        },
+        {
+          "text": "2,72"
+        },
+        {
+          "text": "1,62"
+        }
+      ],
+      "explication": "Pi, rapport entre la circonférence d'un cercle et son diamètre, vaut environ 3,14159 ; il possède une infinité de décimales."
+    }
+  ]
+}

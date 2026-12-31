@@ -11,11 +11,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Le Danube traverse Vienne, qu'il longe au nord-est du centre historique, avec le Donaukanal, un bras du fleuve, tout près du cœur de la ville."
@@ -114,11 +114,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "La Suisse a quatre langues nationales : l'allemand, le français, l'italien et le romanche."
@@ -169,18 +169,18 @@
     },
     {
       "id": "eu09",
-      "text": "Le Tage traverse la ville de Lisbonne.",
+      "text": "Le Tage traverse la ville de Porto.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Vrai"
         },
         {
-          "text": "Faux"
+          "text": "Faux",
+          "correct": true
         }
       ],
-      "explication": "Le Tage se jette dans l'Atlantique par un large estuaire à Lisbonne, que la ville borde sur sa rive nord."
+      "explication": "Le Tage se jette dans l'Atlantique par un large estuaire à Lisbonne. Porto est bâtie sur le Douro."
     },
     {
       "id": "eu10",
@@ -212,15 +212,15 @@
     },
     {
       "id": "eu11",
-      "text": "L'Islande est située dans l'océan Atlantique.",
+      "text": "L'Islande est située dans l'océan Pacifique.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
+          "text": "Faux",
           "correct": true
         },
         {
-          "text": "Faux"
+          "text": "Vrai"
         }
       ],
       "explication": "L'Islande est une île volcanique du nord de l'océan Atlantique, sur la dorsale médio-atlantique."
@@ -1541,11 +1541,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "La Belgique a trois langues officielles : le néerlandais, le français et l'allemand."
@@ -1586,11 +1586,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "La Croatie a rejoint l'Union européenne en 2013, devenant son 28e membre, puis la zone euro en 2023."
@@ -1864,7 +1864,7 @@
     },
     {
       "id": "eu93",
-      "text": "Quel est le plus grand pays d'Europe par la superficie, Russie exceptée ?",
+      "text": "Quel est le plus grand pays d'Europe (territoire européen), Russie exclue ?",
       "seconds": 15,
       "choices": [
         {
@@ -1881,7 +1881,7 @@
           "text": "L'Allemagne"
         }
       ],
-      "explication": "L'Ukraine couvre environ 603 000 km², contre environ 551 000 km² pour la France métropolitaine."
+      "explication": "L'Ukraine couvre environ 603 000 km², contre environ 551 000 km² pour la France métropolitaine (territoire européen)."
     },
     {
       "id": "eu94",
@@ -3002,15 +3002,15 @@
     },
     {
       "id": "eu145",
-      "text": "Andorre a le catalan pour langue officielle.",
+      "text": "Andorre a l'espagnol pour seule langue officielle.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
+          "text": "Faux",
           "correct": true
         },
         {
-          "text": "Faux"
+          "text": "Vrai"
         }
       ],
       "explication": "Le catalan est la seule langue officielle d'Andorre, enclavée entre la France et l'Espagne."
@@ -3036,11 +3036,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Ce micro-État, l'un des plus anciens du monde, est une enclave en Italie, entre l'Émilie-Romagne et les Marches."
@@ -3051,11 +3051,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Entouré par la Suisse et l'Autriche, deux pays enclavés, le Liechtenstein est un des rares pays doublement enclavés."

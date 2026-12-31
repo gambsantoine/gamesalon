@@ -54,11 +54,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "Le wasabi est un raifort japonais, râpé en pâte verte piquante pour accompagner les sushis ; il n'a rien d'italien."
@@ -137,15 +137,15 @@
     },
     {
       "id": "ga07",
-      "text": "Le houmous est préparé à partir de pois chiches.",
+      "text": "Le houmous est préparé à partir de lentilles.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Vrai"
         },
         {
-          "text": "Faux"
+          "text": "Faux",
+          "correct": true
         }
       ],
       "explication": "Le houmous est une purée de pois chiches mixés avec du tahini (crème de sésame), du citron, de l'ail et de l'huile d'olive."
@@ -548,11 +548,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "Le tofu est du lait de soja caillé puis pressé : il est entièrement végétal et n'a aucun rapport avec le lait de vache."
@@ -1226,15 +1226,15 @@
     },
     {
       "id": "ga65",
-      "text": "Le roquefort est un fromage au lait de brebis.",
+      "text": "Le roquefort est un fromage au lait de chèvre.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
+          "text": "Faux",
           "correct": true
         },
         {
-          "text": "Faux"
+          "text": "Vrai"
         }
       ],
       "explication": "Le roquefort est fabriqué exclusivement avec du lait cru de brebis, comme l'impose son appellation d'origine protégée."
@@ -1331,11 +1331,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Le sirop d'érable s'obtient en faisant bouillir la sève de l'érable à sucre, notamment au Québec."
@@ -1436,11 +1436,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "La feta est un fromage grec en saumure, au lait de brebis ou de brebis et de chèvre, protégé par une AOP."
@@ -1466,11 +1466,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Le couscous, semoule de blé dur cuite à la vapeur, est un plat emblématique du Maghreb (Maroc, Algérie, Tunisie)."
@@ -1496,29 +1496,29 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Le chorizo est une charcuterie espagnole à base de porc, colorée et parfumée au paprika."
     },
     {
       "id": "ga81",
-      "text": "La tequila est fabriquée à partir d'agave.",
+      "text": "La tequila est fabriquée à partir de canne à sucre.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Vrai"
         },
         {
-          "text": "Faux"
+          "text": "Faux",
+          "correct": true
         }
       ],
-      "explication": "La tequila est distillée à partir du cœur cuit de l'agave bleu, surtout dans l'État de Jalisco, au Mexique."
+      "explication": "La tequila est distillée à partir du cœur cuit de l'agave bleu, surtout dans l'État de Jalisco, au Mexique. C'est le rhum qui vient de la canne à sucre."
     },
     {
       "id": "ga82",
@@ -2910,11 +2910,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Le barattage de la crème sépare la matière grasse (beurre) du babeurre, la partie liquide."
@@ -2925,11 +2925,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Issue de la fleur et contenant des graines, la tomate est un fruit au sens botanique, bien qu'on la traite en légume."
@@ -2955,11 +2955,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Faux",
-          "correct": true
+          "text": "Vrai"
         },
         {
-          "text": "Vrai"
+          "text": "Faux",
+          "correct": true
         }
       ],
       "explication": "Le cheddar est né en Angleterre, dans le village de Cheddar (Somerset)."
@@ -2985,11 +2985,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "Le brie est un fromage à pâte molle et croûte fleurie, alors que les pâtes dures cuites sont le comté ou le beaufort."
@@ -3015,11 +3015,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Faux"
-        },
-        {
           "text": "Vrai",
           "correct": true
+        },
+        {
+          "text": "Faux"
         }
       ],
       "explication": "Le saké japonais est brassé à partir de riz fermenté par le koji, ce qui le rapproche davantage de la bière que du vin."
@@ -3030,11 +3030,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "On extrait aussi du sucre de la betterave sucrière, qui fournit une grande part du sucre européen."

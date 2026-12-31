@@ -11,11 +11,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Faux",
-          "correct": true
+          "text": "Vrai"
         },
         {
-          "text": "Vrai"
+          "text": "Faux",
+          "correct": true
         }
       ],
       "explication": "Les pyramides de Gizeh datent de l'Ancien Empire, vers 2600-2500 av. J.-C., sous Khéops, Khéphren et Mykérinos : plus de 2 000 ans avant Rome."
@@ -215,11 +215,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Napoléon naît le 15 août 1769 à Ajaccio, un an après le rattachement de la Corse à la France par Gênes (traité de Versailles, 1768)."
@@ -484,15 +484,15 @@
     },
     {
       "id": "hm27",
-      "text": "La Première Guerre mondiale s'est terminée en 1918.",
+      "text": "La Première Guerre mondiale s'est terminée en 1916.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
+          "text": "Faux",
           "correct": true
         },
         {
-          "text": "Faux"
+          "text": "Vrai"
         }
       ],
       "explication": "L'armistice est signé le 11 novembre 1918 à Rethondes et met fin aux combats de la Première Guerre mondiale, commencée en 1914."
@@ -1553,29 +1553,29 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "L'URSS cesse d'exister le 26 décembre 1991, après la démission de Gorbatchev : quinze républiques deviennent indépendantes."
     },
     {
       "id": "hm77",
-      "text": "Nelson Mandela a été président de l'Afrique du Sud.",
+      "text": "Nelson Mandela a été président du Zimbabwe.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
+          "text": "Faux",
           "correct": true
         },
         {
-          "text": "Faux"
+          "text": "Vrai"
         }
       ],
-      "explication": "Libéré en 1990 après 27 ans de prison, Nelson Mandela est élu président en 1994, lors des premières élections multiraciales du pays."
+      "explication": "Libéré en 1990 après 27 ans de prison, Nelson Mandela est élu président de l'Afrique du Sud en 1994, lors des premières élections multiraciales du pays."
     },
     {
       "id": "hm78",
@@ -1613,11 +1613,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "La légende veut que Romulus fonde Rome en 753 av. J.-C. après avoir tué son frère Rémus. La date est traditionnelle, non historique."
@@ -2305,11 +2305,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "En 490 av. J.-C., les Athéniens battent l'armée perse de Darius Ier à Marathon, lors de la première guerre médique."
@@ -2983,11 +2983,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Faux",
-          "correct": true
+          "text": "Vrai"
         },
         {
-          "text": "Vrai"
+          "text": "Faux",
+          "correct": true
         }
       ],
       "explication": "C'est un mythe : la Muraille est longue mais trop étroite pour être distinguée à cette distance (384 000 km), comme l'ont confirmé les astronautes."

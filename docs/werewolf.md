@@ -59,7 +59,7 @@ Nuit résolue à l'aube : attaques des loups arrêtées par une protection (Gard
 Village : plus aucun loup (ni solitaire). Loups : plus aucun non-loup. Amoureux de camps opposés : seuls vivants. Tous morts : aucun vainqueur. Scores : **+100** au camp vainqueur (morts compris), **+50** par survivant.
 
 ## Composition et réglages (`WwOptions`)
-`composition` (rôle → nombre), `revealDead` (défaut `true`), `pace` (`fast|normal|long`, défaut `normal`), `voice`, `music` (défaut `true`).
+`composition` (rôle → nombre), `revealDead` (défaut `true`), `pace` (`fast|normal|long`, défaut `normal`), `voice` (`off|short|long`, défaut `long`), `music` (défaut `true`).
 - `suggestComposition(n)` : ≈ 1 loup pour 4, puis Voyante, Sorcière, Chasseur, Cupidon, Petite Fille, Garde, Chaperon Rouge, le reste en villageois (valide de 5 à 20 ; à 5 : Loup-Garou, Voyante, Sorcière, 2 Villageois).
 - `validateComposition(c, n)` → `{ ok, errors[], composition (ajouts compris), added }`. Règles : rôles connus et disponibles ; **une seule carte** de chaque rôle sauf Villageois et Loup-Garou ; **une seule variante par rôle de base** ; ajouts automatiques (Rouge ⇒ Chasseur, Bleu ⇒ +2 Villageois, Rose ⇒ Cupidon) ; somme = nombre de joueurs ; ≥ 1 loup et ≥ 1 non-loup.
 - `initialState` revalide tout (jamais confiance au client) et lève `RoomError("bad_message", …)`. Sans `composition`, la composition conseillée est prise.

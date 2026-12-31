@@ -5,13 +5,15 @@
 /** Phrases enregistrées : `ww/voice/<clé>.mp3|ogg|wav` (clé `ww.say.wake.seer` → `wake-seer`). Sans fichier, repli sur la synthèse du navigateur. */
 const FILES = import.meta.glob("./voice/*.{mp3,ogg,wav}", { eager: true, query: "?url", import: "default" }) as Record<string, string>;
 export const voiceFileName = (key: string) => key.replace(/^ww\.say\./, "").replace(/\./g, "-");
-export const voiceFile = (key?: string): string | null => {
+/** `short` : version rapide (`short-<clé>.mp3`). */
+export const voiceFile = (key?: string, short = false): string | null => {
   if (!key) return null;
-  const n = voiceFileName(key);
+  const n = (short ? "short-" : "") + voiceFileName(key);
   const hit = Object.keys(FILES).find((f) => f.replace(/^\.\/voice\//, "").replace(/\.(mp3|ogg|wav)$/, "") === n);
   return hit ? FILES[hit]! : null;
 };
 
+import { SHORT_SAY } from "./text";
 export interface VoiceLike { name: string; lang: string }
 
 const DEEP = /thomas|paul|henri|antoine|nicolas|claude|jean|daniel|bernard|male|homme|google français/i;
@@ -61,8 +63,9 @@ function next() {
 }
 
 /** Ajoute une phrase à dire (une fois). Sans API : rien. */
-export function say(text: string, key?: string) {
-  const url = voiceFile(key);
+export function say(text: string, key?: string, short = false) {
+  if (short && key) text = SHORT_SAY[voiceFileName(key)] ?? text;
+  const url = voiceFile(key, short);
   if ((!api() && !url) || !text) return;
   queue = enqueue(queue, { text, url });
   if (!busy) next();

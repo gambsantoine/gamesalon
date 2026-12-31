@@ -26,13 +26,16 @@ export const VARIANT_OF: Partial<Record<RoleId, RoleId>> = {
 
 // ── Options de lancement (envoyées par l'hôte, validées par `initialState`) ──
 export type Pace = "fast" | "normal" | "long";
+/** Narrateur : coupé, version rapide (moins de 2 s) ou version longue. */
+export type Voice = "off" | "short" | "long";
+export const VOICES: Voice[] = ["off", "short", "long"];
 export interface WwOptions {
   /** Cartes de la partie : rôle → nombre. La somme (après ajouts automatiques) doit égaler le nombre de joueurs. */
   composition: Partial<Record<RoleId, number>>;
   /** Le rôle d'un mort est dévoilé à tous (défaut : true). */
   revealDead: boolean;
   pace: Pace;
-  voice: boolean;
+  voice: Voice;
   music: boolean;
   /** Loup Bavard / Lettré : un leurre qui échoue voit son pouvoir bloqué la nuit suivante (défaut) ou rien. */
   decoyPenalty?: "block" | "none";

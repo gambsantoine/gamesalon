@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { TEXTS } from "./text";
+import { SHORT_SAY, TEXTS } from "./text";
 import { voiceFile, voiceFileName } from "./voice";
 
 describe("voix du narrateur", () => {
@@ -15,6 +15,7 @@ describe("voix du narrateur", () => {
   });
   it("la liste du guide couvre chaque phrase du narrateur", () => {
     const doc = readFileSync(new URL("../../../../docs/voix-narrateur.md", import.meta.url), "utf8");
+    for (const k of Object.keys(TEXTS).filter((k) => k.startsWith("ww.say."))) { expect(SHORT_SAY[voiceFileName(k)], k).toBeTruthy(); expect(doc).toContain(`\`short-${voiceFileName(k)}.mp3\``); }
     for (const k of Object.keys(TEXTS).filter((k) => k.startsWith("ww.say."))) expect(doc).toContain(`\`${voiceFileName(k)}.mp3\``);
   });
 });

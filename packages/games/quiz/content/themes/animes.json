@@ -11,11 +11,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "« Manga » vient de man (« au fil du pinceau ») et ga (« image ») : le terme, popularisé par Hokusai au XIXe siècle, désigne la bande dessinée japonaise."
@@ -177,11 +177,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "Dragon Ball est l'œuvre d'Akira Toriyama (1984). Eiichiro Oda est le créateur de One Piece."
@@ -408,18 +408,18 @@
     },
     {
       "id": "an21",
-      "text": "Le manga « Naruto » a été créé par Masashi Kishimoto.",
+      "text": "Le manga « Naruto » a été créé par Eiichiro Oda.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
+          "text": "Faux",
           "correct": true
         },
         {
-          "text": "Faux"
+          "text": "Vrai"
         }
       ],
-      "explication": "Masashi Kishimoto a lancé Naruto en 1999 dans le Weekly Shōnen Jump ; la série compte 72 volumes."
+      "explication": "Naruto est l'œuvre de Masashi Kishimoto (1999). Eiichiro Oda est l'auteur de One Piece."
     },
     {
       "id": "an22",
@@ -874,11 +874,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Un épisode d'anime TV dure environ 24 minutes : il tient dans un créneau de 30 minutes avec le générique et la publicité."
@@ -1245,11 +1245,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Hayao Miyazaki a fondé le Studio Ghibli en 1985 avec Isao Takahata et Toshio Suzuki, avec le soutien de l'éditeur Yasuyoshi Tokuma."
@@ -1425,11 +1425,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "On se déchausse dans le genkan, l'entrée, pour ne pas salir l'intérieur et les tatamis : c'est une règle de propreté et de respect."
@@ -1516,18 +1516,18 @@
     },
     {
       "id": "an75",
-      "text": "« Pokémon » a été créé par Satoshi Tajiri.",
+      "text": "« Pokémon » a été créé par Shigeru Miyamoto.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Vrai"
         },
         {
-          "text": "Faux"
+          "text": "Faux",
+          "correct": true
         }
       ],
-      "explication": "Satoshi Tajiri a créé Pokémon (1996) en s'inspirant de sa passion d'enfant pour la collecte d'insectes ; il a fondé le studio Game Freak."
+      "explication": "Pokémon (1996) a été créé par Satoshi Tajiri, qui a fondé le studio Game Freak. Miyamoto est le père de Mario et de Zelda."
     },
     {
       "id": "an76",
@@ -1565,11 +1565,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Le Studio Ghibli est fondé en 1985, après le succès de Nausicaä de la vallée du vent (1984), de Hayao Miyazaki."
@@ -2966,15 +2966,15 @@
     },
     {
       "id": "an142",
-      "text": "Le nom « Ghibli » vient d'un mot désignant un vent chaud du désert.",
+      "text": "Le nom « Ghibli » vient d'un mot japonais qui signifie « esprit ».",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
+          "text": "Faux",
           "correct": true
         },
         {
-          "text": "Faux"
+          "text": "Vrai"
         }
       ],
       "explication": "Ghibli vient de l'arabe libyen et désigne un vent chaud du Sahara ; Miyazaki l'a choisi à partir du nom d'un avion italien."
@@ -2996,52 +2996,7 @@
     },
     {
       "id": "an144",
-      "text": "Le Japon compte plus de 6 000 îles.",
-      "seconds": 10,
-      "choices": [
-        {
-          "text": "Vrai",
-          "correct": true
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "explication": "Le Japon est composé de plus de 6 800 îles, dont quatre principales."
-    },
-    {
-      "id": "an145",
-      "text": "« One Piece » est paru pour la première fois en 1997.",
-      "seconds": 10,
-      "choices": [
-        {
-          "text": "Vrai",
-          "correct": true
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "explication": "One Piece paraît dans le Weekly Shōnen Jump à partir de juillet 1997. Le manga est l'un des plus vendus au monde."
-    },
-    {
-      "id": "an146",
-      "text": "Les kanji sont des caractères d'origine chinoise.",
-      "seconds": 10,
-      "choices": [
-        {
-          "text": "Vrai",
-          "correct": true
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "explication": "Les kanji sont des caractères empruntés au chinois, adoptés au Japon dès les premiers siècles de notre ère."
-    },
-    {
-      "id": "an147",
-      "text": "Sasuke est le frère biologique de Naruto.",
+      "text": "Le Japon compte moins de 1 000 îles.",
       "seconds": 10,
       "choices": [
         {
@@ -3052,6 +3007,51 @@
           "correct": true
         }
       ],
+      "explication": "Le Japon est composé de plus de 6 800 îles, dont quatre principales : Honshū, Hokkaidō, Kyūshū et Shikoku."
+    },
+    {
+      "id": "an145",
+      "text": "« One Piece » est paru pour la première fois en 2007.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux",
+          "correct": true
+        },
+        {
+          "text": "Vrai"
+        }
+      ],
+      "explication": "One Piece paraît dans le Weekly Shōnen Jump dès juillet 1997, soit dix ans plus tôt. Le manga est l'un des plus vendus au monde."
+    },
+    {
+      "id": "an146",
+      "text": "Les kanji sont des caractères d'origine chinoise.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux"
+        },
+        {
+          "text": "Vrai",
+          "correct": true
+        }
+      ],
+      "explication": "Les kanji sont des caractères empruntés au chinois, adoptés au Japon dès les premiers siècles de notre ère."
+    },
+    {
+      "id": "an147",
+      "text": "Sasuke est le frère biologique de Naruto.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux",
+          "correct": true
+        },
+        {
+          "text": "Vrai"
+        }
+      ],
       "explication": "Sasuke est le frère d'Itachi et appartient au clan Uchiha ; Naruto, lui, est fils de Minato et Kushina."
     },
     {
@@ -3060,11 +3060,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Dans Bleach, Ichigo Kurosaki reçoit les pouvoirs de la shinigami Rukia et devient shinigami remplaçant."

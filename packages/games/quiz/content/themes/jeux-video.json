@@ -406,11 +406,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "Le Game Boy de 1989 avait un écran monochrome à quatre nuances de vert ; la couleur n'est arrivée qu'avec la Game Boy Color en 1998."
@@ -1299,15 +1299,15 @@
     },
     {
       "id": "jv64",
-      "text": "Doom est un jeu de tir à la première personne.",
+      "text": "Doom est un jeu de stratégie en temps réel.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
+          "text": "Faux",
           "correct": true
         },
         {
-          "text": "Faux"
+          "text": "Vrai"
         }
       ],
       "explication": "Doom (id Software, 1993) a popularisé le jeu de tir en vue subjective, où l'on voit par les yeux du personnage."
@@ -1552,11 +1552,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Dans Donkey Kong (1981), le héros « Jumpman », futur Mario, est charpentier ; il ne devient plombier que dans Mario Bros. en 1983."
@@ -1612,11 +1612,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "GTA V est sorti le 17 septembre 2013 sur PS3 et Xbox 360, et a rapporté plus d'un milliard de dollars en trois jours."
@@ -2327,22 +2327,7 @@
     },
     {
       "id": "jv112",
-      "text": "Sonic est un hérisson bleu.",
-      "seconds": 10,
-      "choices": [
-        {
-          "text": "Vrai",
-          "correct": true
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "explication": "Sonic the Hedgehog, créé par Yuji Naka, Naoto Ohshima et Hirokazu Yasuhara chez Sega en 1991, est bien un hérisson bleu ultra-rapide."
-    },
-    {
-      "id": "jv113",
-      "text": "La Nintendo 64 utilisait des CD-ROM.",
+      "text": "Sonic est un hérisson rouge.",
       "seconds": 10,
       "choices": [
         {
@@ -2351,6 +2336,21 @@
         {
           "text": "Faux",
           "correct": true
+        }
+      ],
+      "explication": "Sonic the Hedgehog, créé chez Sega en 1991 par Yuji Naka, Naoto Ohshima et Hirokazu Yasuhara, est un hérisson bleu ultra-rapide."
+    },
+    {
+      "id": "jv113",
+      "text": "La Nintendo 64 utilisait des CD-ROM.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux",
+          "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "La Nintendo 64 (1996) gardait des cartouches, plus rapides à charger mais moins spacieuses et plus chères que les CD de la PlayStation."
@@ -3009,11 +3009,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "La PlayStation 2 (2000) lisait aussi les DVD vidéo, ce qui a aidé son succès ; elle s'est vendue à plus de 150 millions d'exemplaires."

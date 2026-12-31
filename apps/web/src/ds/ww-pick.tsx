@@ -1,15 +1,15 @@
 import { useState, type ReactNode } from "react";
-import { roleDef, type Composition, type Pace, type RoleId } from "@canape/game-werewolf";
+import { roleDef, type Composition, type Pace, type RoleId, type Voice, VOICES } from "@canape/game-werewolf";
 import type { PlayerInfo, RoomView } from "@canape/core";
 import { Avatar } from "../avatar";
 import { Alert, Wizard } from "./form";
 import { CAMP_NAME, PICK_GROUPS, ROLE_DESC, roleCamp, roleName, roleReady } from "../ww/pick-roles";
-import { WW_MIN, addRole, checkPick, decodeComposition, describeComposition, encodeComposition, isMultiple, removeRole, replaced, suggestComposition, type PickCheck } from "../ww/pick-logic";
+import { WW_MIN, addRole, checkPick, decodeComposition, encodeComposition, isMultiple, removeRole, replaced, suggestComposition, type PickCheck } from "../ww/pick-logic";
 import { twp } from "../ww/pick-text";
 import "./ww-pick.css";
 
 /** Assistant de l'hôte de Loup-Garou : cartes (pastilles), réglages, récapitulatif ; les mêmes vues en lecture seule pour la TV (`edit` absent). */
-export interface WwOpts { composition: Composition; revealDead: boolean; pace: Pace; voice: boolean; music: boolean; decoyPenalty: "block" | "none" }
+export interface WwOpts { composition: Composition; revealDead: boolean; pace: Pace; voice: Voice; music: boolean; decoyPenalty: "block" | "none" }
 export type WwView = "cards" | "settings" | "recap";
 export const WW_STEP_VIEW: WwView[] = ["cards", "settings", "recap"];
 
@@ -21,7 +21,7 @@ export function wwDev(view: RoomView): { step: 1 | 2 | 3 | 4; o: WwOpts } | null
 }
 
 export function useWwOptions(n: number, init?: WwOpts) {
-  const [o, setO] = useState<WwOpts>(() => init ?? ({ composition: suggestComposition(Math.max(WW_MIN, n)), revealDead: true, pace: "normal", voice: true, music: true, decoyPenalty: "block" }));
+  const [o, setO] = useState<WwOpts>(() => init ?? ({ composition: suggestComposition(Math.max(WW_MIN, n)), revealDead: true, pace: "normal", voice: "long", music: true, decoyPenalty: "block" }));
   return { o, set: (p: Partial<WwOpts>) => setO((x) => ({ ...x, ...p })) };
 }
 /** Valeurs simples pour `host.choosing` (la TV recopie l'assistant) : composition codée sur ≤ 40 caractères. */
@@ -30,14 +30,14 @@ export function wwFromFlat(f: Record<string, string | number | boolean> | undefi
   const pace = f?.pace === "fast" || f?.pace === "long" ? f.pace : "normal";
   return {
     v: f?.v === "settings" || f?.v === "recap" ? f.v : "cards",
-    o: { composition: decodeComposition(String(f?.c ?? "")), revealDead: f?.rd !== false, pace, voice: f?.voice !== false, music: f?.music !== false, decoyPenalty: f?.decoy === "none" ? "none" : "block" },
+    o: { composition: decodeComposition(String(f?.c ?? "")), revealDead: f?.rd !== false, pace, voice: f?.voice === "off" || f?.voice === "short" ? f.voice : "long", music: f?.music !== false, decoyPenalty: f?.decoy === "none" ? "none" : "block" },
   };
 }
 export const wwHasDecoy = (c: Composition) => !!(c["chatty-wolf"] || c["letter-wolf"]);
 
-/** Pied de l'assistant : suggestion, ce qu'il manque ou déborde, ou l'erreur du moteur. */
+/** Pied de l'assistant : ce qu'il manque ou déborde, ou l'erreur du moteur (rien quand la composition est valide). */
 export function wwCardsNote(c: PickCheck, n: number): string {
-  if (c.ok) return twp.noteSuggest(describeComposition(suggestComposition(n)), n);
+  if (c.ok) return "";
   if (n < WW_MIN) return c.errors[0]!;
   return c.need < 0 ? twp.noteRemove(-c.need) : c.need > 0 ? twp.noteAdd(c.need) : twp.noteFix;
 }
@@ -162,7 +162,7 @@ export function WwSettings({ o, set }: { o: WwOpts; set?: (p: Partial<WwOpts>) =
     <div className="wws-grid" inert={!set || undefined}>
       <Block title={twp.revealTitle} hint={twp.revealHint}><Seg<boolean> label={twp.revealTitle} value={o.revealDead} items={yn} onChange={set && ((v) => set({ revealDead: v }))} /></Block>
       <Block title={twp.paceTitle} hint={twp.paceHint}><Seg<Pace> label={twp.paceTitle} value={o.pace} items={(["fast", "normal", "long"] as Pace[]).map((p): [Pace, string] => [p, twp.pace[p]])} onChange={set && ((v) => set({ pace: v }))} /></Block>
-      <Block title={twp.voiceTitle} hint={twp.voiceHint}><Seg<boolean> label={twp.voiceTitle} value={o.voice} items={yn} onChange={set && ((v) => set({ voice: v }))} /></Block>
+      <Block title={twp.voiceTitle} hint={twp.voiceHint}><Seg<Voice> label={twp.voiceTitle} value={o.voice} items={VOICES.map((v): [Voice, string] => [v, twp.voice[v]])} onChange={set && ((v) => set({ voice: v }))} /></Block>
       <Block title={twp.musicTitle} hint={twp.musicHint}><Seg<boolean> label={twp.musicTitle} value={o.music} items={yn} onChange={set && ((v) => set({ music: v }))} /></Block>
       {wwHasDecoy(o.composition) && (
         <Block title={twp.decoyTitle} hint={twp.decoyHint}><Seg<"block" | "none"> label={twp.decoyTitle} value={o.decoyPenalty} items={[["block", twp.decoy.block], ["none", twp.decoy.none]]} onChange={set && ((v) => set({ decoyPenalty: v }))} /></Block>
@@ -176,7 +176,7 @@ export function WwRecap({ o, n, players }: { o: WwOpts; n: number; players: Play
   const c = checkPick(o.composition, n);
   const rows: [string, string][] = [
     [twp.recapRows.reveal, o.revealDead ? twp.revealed : twp.hidden], [twp.recapRows.pace, twp.pace[o.pace]],
-    [twp.recapRows.voice, o.voice ? twp.on : twp.off], [twp.recapRows.music, o.music ? twp.on : twp.off],
+    [twp.recapRows.voice, twp.voice[o.voice]], [twp.recapRows.music, o.music ? twp.on : twp.off],
     ...(wwHasDecoy(o.composition) ? [[twp.recapRows.decoy, twp.decoy[o.decoyPenalty]] as [string, string]] : []),
   ];
   return (

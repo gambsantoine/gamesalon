@@ -54,11 +54,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Le rugby à XV se joue en deux mi-temps de 40 minutes, soit 80 minutes de temps de jeu, avec une courte pause à la mi-temps."
@@ -158,11 +158,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "Au volley-ball, le ballon doit être frappé : le garder ou l'accompagner dans les mains est une faute appelée « ballon retenu »."
@@ -369,18 +369,18 @@
     },
     {
       "id": "sp19",
-      "text": "Les premiers Jeux olympiques modernes ont eu lieu à Athènes, en 1896.",
+      "text": "Les premiers Jeux olympiques modernes ont eu lieu à Paris, en 1896.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
+          "text": "Faux",
           "correct": true
         },
         {
-          "text": "Faux"
+          "text": "Vrai"
         }
       ],
-      "explication": "Les premiers Jeux modernes se sont tenus à Athènes en avril 1896, à l'initiative de Pierre de Coubertin, avec 14 nations représentées."
+      "explication": "Les premiers Jeux modernes se sont tenus à Athènes en avril 1896, à l'initiative de Pierre de Coubertin. Paris les a accueillis en 1900."
     },
     {
       "id": "sp20",
@@ -463,30 +463,24 @@
     },
     {
       "id": "sp24",
-      "text": "Dans quel sport joue-t-on des mêlées ?",
+      "text": "Avec quel type de raquette joue-t-on au padel ?",
       "seconds": 20,
       "choices": [
         {
-          "text": "Le volley-ball"
-        },
-        {
-          "text": "Le handball"
-        },
-        {
-          "text": "Le football"
-        },
-        {
-          "text": "Le hockey sur glace"
-        },
-        {
-          "text": "Le rugby",
+          "text": "Une raquette pleine",
           "correct": true
         },
         {
-          "text": "Le basket-ball"
+          "text": "Une raquette à cordes"
+        },
+        {
+          "text": "Une raquette en bois à manche"
+        },
+        {
+          "text": "Une raquette à filet souple"
         }
       ],
-      "explication": "La mêlée est une phase du rugby où les packs s'affrontent pour récupérer le ballon après une faute mineure. Aucun autre de ces sports n'en comporte."
+      "explication": "Les raquettes de padel sont pleines et perforées, sans cordage. On joue en double, dans une piste fermée de vitres et de grillages, avec des rebonds sur les murs."
     },
     {
       "id": "sp25",
@@ -714,11 +708,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "Selon la règle de la passe au gardien, le gardien ne peut pas prendre à la main un ballon qu'un partenaire lui renvoie volontairement du pied. L'infraction donne un coup franc indirect."
@@ -955,11 +949,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Un hat-trick désigne trois buts marqués par un même joueur dans un match ; le terme vient du cricket, où l'on éliminait trois batteurs d'affilée."
@@ -1248,11 +1242,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "Le hockey sur glace se joue avec un palet de caoutchouc vulcanisé. On joue à la balle au hockey sur gazon ou au rink-hockey."
@@ -1546,26 +1540,26 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "La Coupe du monde masculine de la FIFA a lieu tous les quatre ans depuis 1930, sauf en 1942 et 1946, annulées à cause de la Seconde Guerre mondiale."
     },
     {
       "id": "sp79",
-      "text": "Pelé a remporté trois Coupes du monde de football avec le Brésil.",
+      "text": "Pelé a remporté deux Coupes du monde de football avec le Brésil.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Vrai"
         },
         {
-          "text": "Faux"
+          "text": "Faux",
+          "correct": true
         }
       ],
       "explication": "Pelé a gagné la Coupe du monde en 1958, 1962 et 1970 avec le Brésil : il reste le seul joueur à avoir été champion du monde trois fois."
@@ -1587,18 +1581,18 @@
     },
     {
       "id": "sp81",
-      "text": "Une équipe de rugby à XIII compte 13 joueurs sur le terrain.",
+      "text": "Une équipe de rugby à XIII compte 15 joueurs sur le terrain.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Vrai"
         },
         {
-          "text": "Faux"
+          "text": "Faux",
+          "correct": true
         }
       ],
-      "explication": "Au rugby à XIII, chaque équipe aligne 13 joueurs, contre 15 au rugby à XV. Les phases de jeu sont aussi limitées à six tenues."
+      "explication": "Au rugby à XIII, chaque équipe aligne 13 joueurs, contre 15 au rugby à XV."
     },
     {
       "id": "sp82",
@@ -2221,11 +2215,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Depuis 1975, la dernière étape arrive sur les Champs-Élysées, à Paris. En 2024, l'arrivée a exceptionnellement eu lieu à Nice, à cause des Jeux."
@@ -2521,11 +2515,12 @@
     },
     {
       "id": "sp124",
-      "text": "Quelle franchise NBA a remporté le plus de titres de champion ?",
-      "seconds": 15,
+      "text": "Lesquelles de ces franchises NBA ont gagné plus de 15 titres de champion ?",
+      "seconds": 20,
       "choices": [
         {
-          "text": "Les Lakers de Los Angeles"
+          "text": "Les Lakers de Los Angeles",
+          "correct": true
         },
         {
           "text": "Les Bulls de Chicago"
@@ -2538,7 +2533,7 @@
           "text": "Les Warriors de Golden State"
         }
       ],
-      "explication": "Les Celtics de Boston comptent 18 titres NBA (le dernier en 2024), devant les Lakers de Los Angeles avec 17."
+      "explication": "Les Celtics et les Lakers sont les deux franchises les plus titrées de la NBA, avec chacune plus de 15 bagues. Les Bulls en comptent 6, de 1991 à 1998."
     },
     {
       "id": "sp125",
@@ -2667,11 +2662,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Le saut à la perche féminin est entré aux Jeux à Sydney en 2000, avec la victoire de l'Américaine Stacy Dragila."
@@ -2923,7 +2918,7 @@
     },
     {
       "id": "sp142",
-      "text": "Quel perchiste suédois détient le record du monde, au-delà de 6,20 m ?",
+      "text": "Quel perchiste suédois a battu le record du monde à de nombreuses reprises depuis 2020 ?",
       "seconds": 20,
       "choices": [
         {
@@ -2940,7 +2935,7 @@
           "text": "Thiago Braz"
         }
       ],
-      "explication": "Armand « Mondo » Duplantis a amélioré à de nombreuses reprises le record du monde de la perche depuis 2020 et l'a porté au-delà de 6,20 m."
+      "explication": "Armand « Mondo » Duplantis a amélioré à de nombreuses reprises le record du monde de la perche depuis 2020, en battant son propre record centimètre par centimètre."
     },
     {
       "id": "sp143",
@@ -2995,24 +2990,24 @@
     },
     {
       "id": "sp145",
-      "text": "Combien de fois la France a-t-elle gagné la Coupe du monde masculine de football ?",
+      "text": "En quelle année la France a-t-elle gagné sa première Coupe du monde masculine de football ?",
       "seconds": 15,
       "choices": [
         {
-          "text": "1"
+          "text": "1982"
         },
         {
-          "text": "2",
+          "text": "1986"
+        },
+        {
+          "text": "1998",
           "correct": true
         },
         {
-          "text": "3"
-        },
-        {
-          "text": "4"
+          "text": "2006"
         }
       ],
-      "explication": "Les Bleus l'ont gagnée en 1998 à domicile puis en 2018 en Russie. Ils ont aussi été finalistes en 2006 et en 2022."
+      "explication": "Entraînés par Aimé Jacquet et menés par leur capitaine Didier Deschamps, les Bleus battent le Brésil 3-0 en finale, au Stade de France."
     },
     {
       "id": "sp146",
@@ -3171,11 +3166,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "Au rugby, le ballon ne peut être passé qu'en arrière ou latéralement ; une passe en avant est sanctionnée par une mêlée pour l'adversaire."
@@ -3195,7 +3190,7 @@
           "text": "3 000 m steeple"
         },
         {
-          "text": "Cross-country",
+          "text": "Cross-country (course à pied)",
           "correct": true
         },
         {

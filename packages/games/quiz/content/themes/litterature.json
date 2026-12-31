@@ -11,11 +11,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Victor Hugo a publié « Les Misérables » en 1862. Le roman suit notamment le forçat Jean Valjean, le policier Javert et la petite Cosette."
@@ -109,11 +109,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "« Le Petit Prince » (1943) est d'Antoine de Saint-Exupéry, aviateur et écrivain. Jules Verne, lui, est l'auteur des « Voyages extraordinaires »."
@@ -323,11 +323,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Un alexandrin compte douze syllabes, avec une coupe habituelle (la césure) après la sixième. Il est le vers classique de Racine et de Corneille."
@@ -551,11 +551,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "Le haïku, forme japonaise, compte seulement trois vers de 5, 7 et 5 syllabes, pas quatre."
@@ -926,11 +926,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Stendhal a publié « Le Rouge et le Noir » en 1830. Le roman suit l'ascension sociale de Julien Sorel."
@@ -1677,11 +1677,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Jules Verne est né le 8 février 1828 à Nantes, ville portuaire qui a nourri son goût pour les voyages et la mer."
@@ -2265,15 +2265,15 @@
     },
     {
       "id": "li107",
-      "text": "« Le Cid » est une pièce de Corneille.",
+      "text": "« Le Cid » est une pièce de Racine.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
+          "text": "Faux",
           "correct": true
         },
         {
-          "text": "Faux"
+          "text": "Vrai"
         }
       ],
       "explication": "Pierre Corneille a fait jouer « Le Cid » en 1637. Elle fut d'abord appelée tragi-comédie et déclencha la « querelle du Cid »."

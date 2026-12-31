@@ -956,11 +956,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "Le CD audio date de 1982 et le DVD de 1996-1997 : le DVD arrive donc une quinzaine d'années plus tard."
@@ -1179,11 +1179,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Le mur de Berlin tombe le 9 novembre 1989, ce qui ouvre la voie à la réunification de l'Allemagne en 1990."
@@ -1578,11 +1578,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Facebook est lancé en février 2004 et YouTube en février 2005 : Facebook arrive donc environ un an plus tôt."
@@ -1682,29 +1682,29 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "DreamWorks sort « Shrek » en 2001 ; le film remporte le premier Oscar du meilleur film d'animation, remis en 2002."
     },
     {
       "id": "ad79",
-      "text": "Windows 95 est sorti en 1995.",
+      "text": "Windows 95 est sorti en 1992.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Vrai"
         },
         {
-          "text": "Faux"
+          "text": "Faux",
+          "correct": true
         }
       ],
-      "explication": "Windows 95 sort le 24 août 1995 et introduit le menu Démarrer et la barre des tâches."
+      "explication": "Windows 95 sort le 24 août 1995 et introduit le menu Démarrer et la barre des tâches. Windows 3.1 datait de 1992."
     },
     {
       "id": "ad80",
@@ -1712,26 +1712,26 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Sony lance le Walkman en 1979 : ce petit lecteur de cassettes inaugure l'ère de la musique portable."
     },
     {
       "id": "ad81",
-      "text": "L'iPhone est sorti en 2007.",
+      "text": "L'iPhone est sorti en 2004.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Vrai"
         },
         {
-          "text": "Faux"
+          "text": "Faux",
+          "correct": true
         }
       ],
       "explication": "Steve Jobs présente l'iPhone en janvier 2007 ; il est commercialisé aux États-Unis en juin 2007."
@@ -1742,11 +1742,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "En 1998, c'est la France, et non le Brésil, qui gagne : elle bat le Brésil 3-0 en finale au Stade de France."
@@ -2317,7 +2317,7 @@
           "text": "Michael Bay"
         }
       ],
-      "explication": "James Cameron réalise « Titanic », qui remporte 11 Oscars en 1998 dont celui du meilleur film, un record égalé depuis par « Ben-Hur »."
+      "explication": "James Cameron réalise « Titanic », qui remporte 11 Oscars en 1998 dont celui du meilleur film : il égale ainsi le record détenu depuis 1959 par « Ben-Hur »."
     },
     {
       "id": "ad108",
@@ -2426,15 +2426,15 @@
     },
     {
       "id": "ad113",
-      "text": "Le premier film « Harry Potter » est sorti au cinéma en 2001.",
+      "text": "Le premier film « Harry Potter » est sorti au cinéma en 1998.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
+          "text": "Faux",
           "correct": true
         },
         {
-          "text": "Faux"
+          "text": "Vrai"
         }
       ],
       "explication": "« Harry Potter à l'école des sorciers » sort en novembre 2001, quatre ans après la publication du premier roman de J. K. Rowling au Royaume-Uni (1997)."

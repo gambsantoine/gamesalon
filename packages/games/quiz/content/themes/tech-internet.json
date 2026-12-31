@@ -11,11 +11,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "Internet est le réseau mondial de machines ; le Web n'est qu'un service qui y circule (pages en HTTP), comme le sont aussi l'e-mail ou la messagerie."
@@ -99,11 +99,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "Linux a été lancé en 1991 par Linus Torvalds, alors étudiant finlandais, et il est développé de façon collaborative, pas par Microsoft."
@@ -143,11 +143,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Le courrier électronique date de 1971 (Ray Tomlinson, sur ARPANET), alors que le Web a été inventé en 1989 au CERN."
@@ -158,11 +158,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Le HTTPS ajoute une couche de chiffrement (TLS) au HTTP : quelqu'un qui intercepte les échanges ne peut pas les lire."
@@ -1544,11 +1544,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Wikipédia, lancée en 2001, est rédigée et corrigée par des bénévoles : la plupart des articles peuvent être modifiés par n'importe quel internaute."
@@ -1559,11 +1559,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "Le Wi-Fi transmet les données par ondes radio, sans câble ; l'Ethernet est la technologie filaire."
@@ -1574,11 +1574,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "Un gigaoctet vaut environ mille mégaoctets : le méga est donc plus petit que le giga."
@@ -2194,11 +2194,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Faux",
-          "correct": true
+          "text": "Vrai"
         },
         {
-          "text": "Vrai"
+          "text": "Faux",
+          "correct": true
         }
       ],
       "explication": "Wi-Fi est un nom commercial inventé en 1999 par une agence de marque, en écho à « Hi-Fi » ; ce n'est pas officiellement une abréviation."
@@ -2886,15 +2886,15 @@
     },
     {
       "id": "te143",
-      "text": "Un téraoctet vaut environ mille gigaoctets.",
+      "text": "Un téraoctet vaut environ un million de gigaoctets.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Vrai"
         },
         {
-          "text": "Faux"
+          "text": "Faux",
+          "correct": true
         }
       ],
       "explication": "Téra signifie mille milliards, giga un milliard : 1 To correspond donc à environ 1 000 Go."

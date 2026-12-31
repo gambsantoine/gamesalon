@@ -11,11 +11,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Les six amis vivent à Manhattan, à New York ; la série a pourtant été tournée surtout en studio, en Californie."
@@ -123,18 +123,18 @@
     },
     {
       "id": "sr07",
-      "text": "Dans « Les Simpson », la famille habite à Springfield.",
+      "text": "Dans « Les Simpson », la famille habite à Shelbyville.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
+          "text": "Faux",
           "correct": true
         },
         {
-          "text": "Faux"
+          "text": "Vrai"
         }
       ],
-      "explication": "Springfield est la ville des Simpson. Matt Groening a choisi ce nom très courant aux États-Unis pour que l'on ne puisse pas la situer sur une carte."
+      "explication": "Les Simpson habitent à Springfield, nom très courant aux États-Unis choisi par Matt Groening pour qu'on ne puisse pas la situer. Shelbyville est la ville voisine."
     },
     {
       "id": "sr08",
@@ -207,11 +207,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "La série de France 3, lancée en 2004, se déroule dans le quartier fictif du Mistral, à Marseille, jusqu'en 2022."
@@ -1553,26 +1553,26 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "« Friends » a été diffusée de 1994 à 2004 sur NBC, pendant dix saisons et 236 épisodes."
     },
     {
       "id": "sr77",
-      "text": "« Kaamelott » a été créée par Alexandre Astier.",
+      "text": "« Kaamelott » a été créée par Kad Merad.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Vrai"
         },
         {
-          "text": "Faux"
+          "text": "Faux",
+          "correct": true
         }
       ],
       "explication": "Alexandre Astier a créé, écrit et réalisé « Kaamelott », où il joue aussi le rôle du roi Arthur."
@@ -1583,11 +1583,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "L'intrigue de « Stranger Things » commence en novembre 1983 ; musique, vêtements et références de la décennie sont partout dans la série."
@@ -1613,11 +1613,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "« Game of Thrones » est une production de HBO, diffusée de 2011 à 2019. Netflix n'en a jamais été le producteur."
@@ -2425,26 +2425,26 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Cette formule vient de la série elle-même : Jerry Seinfeld et Larry David ont construit des épisodes autour de petits riens du quotidien."
     },
     {
       "id": "sr118",
-      "text": "« Dallas » se déroule dans l'État du Texas.",
+      "text": "« Dallas » se déroule en Californie.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
+          "text": "Faux",
           "correct": true
         },
         {
-          "text": "Faux"
+          "text": "Vrai"
         }
       ],
       "explication": "La série suit la famille Ewing, qui possède le ranch de Southfork près de Dallas, au Texas, et s'appuie sur le commerce du pétrole."
@@ -2455,11 +2455,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Le premier épisode de la série britannique a été diffusé par la BBC en novembre 1963 ; elle est revenue en 2005 après une interruption."
@@ -2470,33 +2470,18 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Tim Burton a réalisé quatre épisodes de la première saison de la série Netflix et en est aussi producteur exécutif."
     },
     {
       "id": "sr121",
-      "text": "La série « Dark » compte trois saisons.",
-      "seconds": 10,
-      "choices": [
-        {
-          "text": "Vrai",
-          "correct": true
-        },
-        {
-          "text": "Faux"
-        }
-      ],
-      "explication": "« Dark » a été diffusée sur Netflix en trois saisons, de 2017 à 2020, avec une intrigue qui se termine à la fin de la troisième."
-    },
-    {
-      "id": "sr122",
-      "text": "« Breaking Bad » compte sept saisons.",
+      "text": "La série « Dark » compte cinq saisons.",
       "seconds": 10,
       "choices": [
         {
@@ -2507,6 +2492,21 @@
           "correct": true
         }
       ],
+      "explication": "« Dark » a été diffusée sur Netflix en trois saisons, de 2017 à 2020, et son intrigue se termine à la fin de la troisième."
+    },
+    {
+      "id": "sr122",
+      "text": "« Breaking Bad » compte sept saisons.",
+      "seconds": 10,
+      "choices": [
+        {
+          "text": "Faux",
+          "correct": true
+        },
+        {
+          "text": "Vrai"
+        }
+      ],
       "explication": "« Breaking Bad » s'est arrêtée à cinq saisons, de 2008 à 2013, soit 62 épisodes au total."
     },
     {
@@ -2515,11 +2515,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Cette série de super-héros cyniques, adaptée du comics de Garth Ennis et Darick Robertson, est produite par Amazon pour Prime Video depuis 2019."

@@ -11,11 +11,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "James Cameron a réalisé « Avatar » (2009), devenu à sa sortie le plus gros succès mondial de l'histoire du cinéma au box-office."
@@ -107,11 +107,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "Le Parrain (1972) est signé Francis Ford Coppola, d'après le roman de Mario Puzo ; Spielberg n'a rien à voir avec ce film."
@@ -162,15 +162,15 @@
     },
     {
       "id": "fi09",
-      "text": "« Gladiator » (2000) a été réalisé par Ridley Scott.",
+      "text": "« Gladiator » (2000) a été réalisé par Steven Spielberg.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Vrai"
         },
         {
-          "text": "Faux"
+          "text": "Faux",
+          "correct": true
         }
       ],
       "explication": "Ridley Scott a réalisé Gladiator (2000) avec Russell Crowe, couronné de cinq Oscars dont celui du meilleur film."
@@ -1551,15 +1551,15 @@
     },
     {
       "id": "fi78",
-      "text": "« Shrek » est un film d'animation du studio DreamWorks.",
+      "text": "« Shrek » est un film d'animation du studio Pixar.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Vrai"
         },
         {
-          "text": "Faux"
+          "text": "Faux",
+          "correct": true
         }
       ],
       "explication": "Shrek (2001) a été produit par DreamWorks Animation, qui a aussi créé Madagascar et Kung Fu Panda."
@@ -1570,11 +1570,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Jurassic Park (1993) adapte le roman de Michael Crichton publié en 1990, que Spielberg a porté à l'écran."
@@ -1585,11 +1585,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "Casablanca se déroule à Casablanca, au Maroc alors sous protectorat français ; Paris n'apparaît que dans les souvenirs de Rick et Ilsa."
@@ -3184,15 +3184,15 @@
     },
     {
       "id": "fi151",
-      "text": "Les films du « Seigneur des anneaux » ont été tournés en Nouvelle-Zélande.",
+      "text": "Les films du « Seigneur des anneaux » ont été tournés au Canada.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
+          "text": "Faux",
           "correct": true
         },
         {
-          "text": "Faux"
+          "text": "Vrai"
         }
       ],
       "explication": "Peter Jackson, néo-zélandais, a tourné la trilogie dans son pays natal, dont les paysages ont servi de décor à la Terre du Milieu."
@@ -3316,11 +3316,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Reno joue le chevalier Godefroy de Montmirail et Clavier son écuyer Jacquouille, projetés au XXe siècle ; plus de 13 millions d'entrées en France."
@@ -3389,15 +3389,15 @@
     },
     {
       "id": "fi161",
-      "text": "Le premier « Parrain » est sorti dans les années 1970.",
+      "text": "Le premier « Parrain » est sorti dans les années 1980.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
+          "text": "Faux",
           "correct": true
         },
         {
-          "text": "Faux"
+          "text": "Vrai"
         }
       ],
       "explication": "Le premier volet de Coppola date de 1972, la suite de 1974 ; les deux ont remporté l'Oscar du meilleur film."

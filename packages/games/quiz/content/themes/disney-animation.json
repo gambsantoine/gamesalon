@@ -1,0 +1,2664 @@
+{
+  "id": "disney-animation",
+  "name": "Disney et animation",
+  "emoji": "🏰",
+  "hue": 215,
+  "category": "Culture et loisirs",
+  "questions": [
+    {
+      "id": "dis001",
+      "text": "Comment s'appelle le grand monstre bleu à fourrure de « Monstres & Cie » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Sulli",
+          "correct": true
+        },
+        {
+          "text": "Boo"
+        },
+        {
+          "text": "Bob"
+        },
+        {
+          "text": "Randall"
+        }
+      ],
+      "explication": "Sulli et son ami Bob Razowski travaillent à l'usine Monstres & Cie, qui collecte les cris des enfants pour fournir de l'énergie."
+    },
+    {
+      "id": "dis002",
+      "text": "Quel demi-dieu aide Vaiana dans son voyage ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Tamatoa"
+        },
+        {
+          "text": "Maui",
+          "correct": true
+        },
+        {
+          "text": "Kekoa"
+        }
+      ],
+      "explication": "Maui est un demi-dieu polynésien capable de se transformer en animaux grâce à son hameçon magique. Le film se passe dans le Pacifique."
+    },
+    {
+      "id": "dis003",
+      "text": "Quel lapin dit « Quoi de neuf, docteur ? » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Bugs Bunny",
+          "correct": true
+        },
+        {
+          "text": "Roger Rabbit"
+        },
+        {
+          "text": "Panpan"
+        }
+      ],
+      "explication": "Bugs Bunny, star des Looney Tunes de la Warner, grignote une carotte en prononçant sa réplique fétiche face à Elmer Fudd."
+    },
+    {
+      "id": "dis004",
+      "text": "Quel château bavarois a inspiré celui de « La Belle au bois dormant » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Heidelberg"
+        },
+        {
+          "text": "Neuschwanstein",
+          "correct": true
+        },
+        {
+          "text": "Chambord"
+        },
+        {
+          "text": "Versailles"
+        }
+      ],
+      "explication": "Le château de Neuschwanstein, bâti par Louis II de Bavière, est souvent cité comme source d'inspiration du château Disney."
+    },
+    {
+      "id": "dis005",
+      "text": "Comment s'appelle le panda de « Kung Fu Panda » ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Tigresse"
+        },
+        {
+          "text": "Po",
+          "correct": true
+        }
+      ],
+      "explication": "Po, panda gourmand, devient le Guerrier Dragon. Son père adoptif est une oie qui tient un restaurant de nouilles."
+    },
+    {
+      "id": "dis006",
+      "text": "Quel animal est Meeko, ami de Pocahontas ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Un castor"
+        },
+        {
+          "text": "Un renard"
+        },
+        {
+          "text": "Un raton laveur",
+          "correct": true
+        },
+        {
+          "text": "Un écureuil"
+        }
+      ],
+      "explication": "Meeko est un raton laveur gourmand ; Flit est un colibri. Pocahontas s'inspire d'une jeune Amérindienne de Virginie au XVIIe siècle."
+    },
+    {
+      "id": "dis007",
+      "text": "Comment s'appellent les neveux de Donald ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Pif, Paf et Pouf"
+        },
+        {
+          "text": "Tic, Tac et Zip"
+        },
+        {
+          "text": "Riri, Fifi et Loulou",
+          "correct": true
+        }
+      ],
+      "explication": "Riri, Fifi et Loulou sont les neveux de Donald, créés en 1937 dans les bandes dessinées. Picsou est leur grand-oncle."
+    },
+    {
+      "id": "dis008",
+      "text": "Comment s'appelle le chat malicieux de Cendrillon ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Berlioz"
+        },
+        {
+          "text": "Figaro"
+        },
+        {
+          "text": "Tigrou"
+        },
+        {
+          "text": "Lucifer",
+          "correct": true
+        }
+      ],
+      "explication": "Lucifer est le chat de la belle-mère de Cendrillon. Figaro, lui, est le chat de Geppetto dans Pinocchio."
+    },
+    {
+      "id": "dis009",
+      "text": "Quel animal est Dante dans « Coco » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Un lézard"
+        },
+        {
+          "text": "Un cheval"
+        },
+        {
+          "text": "Un chat"
+        },
+        {
+          "text": "Un chien",
+          "correct": true
+        }
+      ],
+      "explication": "Dante est un chien nu du Mexique (xolo), race ancienne que les Aztèques disaient capable de guider les âmes dans l'au-delà."
+    },
+    {
+      "id": "dis010",
+      "text": "Quel est le nom du voleur séduisant de « Raiponce » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Hercule"
+        },
+        {
+          "text": "Eugene Cooper"
+        },
+        {
+          "text": "Flynn Rider",
+          "correct": true
+        },
+        {
+          "text": "Aladdin"
+        }
+      ],
+      "explication": "Il s'appelle en réalité Eugene Fitzherbert. Raiponce, enfermée dans une tour, a des cheveux magiques longs de plus de 20 mètres."
+    },
+    {
+      "id": "dis011",
+      "text": "Lesquelles de ces héroïnes sont des princesses Disney ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Belle",
+          "correct": true
+        },
+        {
+          "text": "Ariel",
+          "correct": true
+        },
+        {
+          "text": "Mulan",
+          "correct": true
+        },
+        {
+          "text": "Jasmine",
+          "correct": true
+        },
+        {
+          "text": "Maléfique"
+        },
+        {
+          "text": "Ursula"
+        }
+      ],
+      "explication": "Les princesses Disney comptent Ariel, Belle, Mulan et Jasmine ; Maléfique et Ursula sont des méchantes."
+    },
+    {
+      "id": "dis012",
+      "text": "Dans « Là-haut », avec quoi la maison de Carl s'envole-t-elle ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Des hélices"
+        },
+        {
+          "text": "Des ballons",
+          "correct": true
+        },
+        {
+          "text": "Des fusées"
+        },
+        {
+          "text": "Des parachutes"
+        }
+      ],
+      "explication": "Carl accroche des milliers de ballons à sa maison pour rejoindre les chutes du Paradis, en Amérique du Sud, rêve de sa défunte épouse Ellie."
+    },
+    {
+      "id": "dis013",
+      "text": "Quel oiseau conseille le roi dans « Le Roi Lion » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Un calao",
+          "correct": true
+        },
+        {
+          "text": "Un vautour"
+        },
+        {
+          "text": "Un flamant"
+        },
+        {
+          "text": "Une autruche"
+        }
+      ],
+      "explication": "Zazu, le majordome de Mufasa, est un calao à bec rouge. Il fait aussi le messager et le secrétaire du roi."
+    },
+    {
+      "id": "dis014",
+      "text": "Lesquels de ces films sont des suites de Disney/Pixar ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Soul"
+        },
+        {
+          "text": "Coco"
+        },
+        {
+          "text": "Toy Story 2",
+          "correct": true
+        },
+        {
+          "text": "Les Indestructibles 2",
+          "correct": true
+        },
+        {
+          "text": "Vice-versa 2",
+          "correct": true
+        },
+        {
+          "text": "Luca"
+        }
+      ],
+      "explication": "Toy Story 2, Les Indestructibles 2 et Vice-versa 2 sont des suites ; Coco, Soul et Luca sont des histoires originales."
+    },
+    {
+      "id": "dis015",
+      "text": "Dans quel archipel se déroule « Lilo & Stitch » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Les Fidji"
+        },
+        {
+          "text": "Tahiti"
+        },
+        {
+          "text": "Hawaï",
+          "correct": true
+        },
+        {
+          "text": "Les Bahamas"
+        }
+      ],
+      "explication": "Lilo adopte Stitch, extraterrestre en fuite, sur l'île de Kaua'i. Le mot « ohana » signifie « famille » en hawaïen."
+    },
+    {
+      "id": "dis016",
+      "text": "Comment s'appelle le chien de « Là-haut » qui parle ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Dingo"
+        },
+        {
+          "text": "Doug",
+          "correct": true
+        },
+        {
+          "text": "Max"
+        },
+        {
+          "text": "Rex"
+        }
+      ],
+      "explication": "Doug porte un collier qui traduit ses pensées. Il est facilement distrait, surtout dès qu'un écureuil passe, comme son célèbre « Écureuil ! »."
+    },
+    {
+      "id": "dis017",
+      "text": "Quel animal est Sven, compagnon de Kristoff ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Un loup"
+        },
+        {
+          "text": "Un élan"
+        },
+        {
+          "text": "Un cheval"
+        },
+        {
+          "text": "Un renne",
+          "correct": true
+        }
+      ],
+      "explication": "Kristoff vend de la glace avec Sven, qui adore les carottes. Le personnage est inspiré des rennes des peuples sames de Scandinavie."
+    },
+    {
+      "id": "dis018",
+      "text": "Comment s'appelle le lapin ami de Bambi ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Panpan",
+          "correct": true
+        },
+        {
+          "text": "Flocon"
+        },
+        {
+          "text": "Pif"
+        },
+        {
+          "text": "Fleur"
+        }
+      ],
+      "explication": "Panpan est un lapin qui tape du pied. Fleur est une mouffette, et Bambi est un jeune faon, héritier du Grand Prince de la forêt."
+    },
+    {
+      "id": "dis019",
+      "text": "Quel est le prénom de Mr Indestructible ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Jack"
+        },
+        {
+          "text": "Dash"
+        },
+        {
+          "text": "Bob",
+          "correct": true
+        },
+        {
+          "text": "Lucius"
+        }
+      ],
+      "explication": "Bob Parr, alias Mr Indestructible, est marié à Hélène (Elastigirl). Leur fils s'appelle Flèche (Dash) et leur fille Violette."
+    },
+    {
+      "id": "dis020",
+      "text": "Quel légume donne sa force à Popeye ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Les poireaux"
+        },
+        {
+          "text": "Les carottes"
+        },
+        {
+          "text": "Les brocolis"
+        },
+        {
+          "text": "Les épinards",
+          "correct": true
+        }
+      ],
+      "explication": "Popeye avale une boîte d'épinards pour gagner une force incroyable face à Brutus. Sa consommation d'épinards aurait même augmenté dans les années 1930."
+    },
+    {
+      "id": "dis021",
+      "text": "Quel robot gonflable est le héros de « Les Nouveaux Héros » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Baymax",
+          "correct": true
+        },
+        {
+          "text": "Eve"
+        },
+        {
+          "text": "Robby"
+        },
+        {
+          "text": "Wall-E"
+        }
+      ],
+      "explication": "Baymax est un robot soignant créé par le grand frère de Hiro. Le film se déroule dans la ville imaginaire de San Fransokyo."
+    },
+    {
+      "id": "dis022",
+      "text": "Lesquels de ces héros sont des animaux ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Dumbo",
+          "correct": true
+        },
+        {
+          "text": "Tarzan"
+        },
+        {
+          "text": "Simba",
+          "correct": true
+        },
+        {
+          "text": "Bambi",
+          "correct": true
+        },
+        {
+          "text": "Pinocchio"
+        },
+        {
+          "text": "Mowgli"
+        }
+      ],
+      "explication": "Dumbo est un éléphant, Bambi un faon, Simba un lion ; Pinocchio est une marionnette, Mowgli et Tarzan des humains."
+    },
+    {
+      "id": "dis023",
+      "text": "Lesquels de ces films ont été réalisés par Brad Bird ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Les Indestructibles",
+          "correct": true
+        },
+        {
+          "text": "Ratatouille",
+          "correct": true
+        },
+        {
+          "text": "Le Monde de Nemo"
+        },
+        {
+          "text": "Cars"
+        },
+        {
+          "text": "Le Géant de fer",
+          "correct": true
+        },
+        {
+          "text": "Toy Story"
+        }
+      ],
+      "explication": "Brad Bird a signé Le Géant de fer (1999), puis les deux grands succès de Pixar, Les Indestructibles et Ratatouille."
+    },
+    {
+      "id": "dis024",
+      "text": "Lesquels de ces films Disney contiennent un tigre ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le Livre de la jungle",
+          "correct": true
+        },
+        {
+          "text": "Pocahontas"
+        },
+        {
+          "text": "Le Roi Lion"
+        },
+        {
+          "text": "Mulan"
+        },
+        {
+          "text": "Aladdin",
+          "correct": true
+        },
+        {
+          "text": "Dumbo"
+        }
+      ],
+      "explication": "Shere Khan est un tigre dans Le Livre de la jungle, et le tigre Rajah protège Jasmine dans Aladdin."
+    },
+    {
+      "id": "dis025",
+      "text": "Comment appelle-t-on le découpage d'un film en dessins avant le tournage ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Un panoramique"
+        },
+        {
+          "text": "Un storyboard",
+          "correct": true
+        },
+        {
+          "text": "Un clap"
+        },
+        {
+          "text": "Un script"
+        }
+      ],
+      "explication": "Le storyboard, mis au point dans les studios Disney dans les années 1930, permet de visualiser chaque scène avant de l'animer."
+    },
+    {
+      "id": "dis026",
+      "text": "Quel duo a créé « Tom et Jerry » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Fleischer et Terry"
+        },
+        {
+          "text": "Jones et Freleng"
+        },
+        {
+          "text": "Hanna et Barbera",
+          "correct": true
+        },
+        {
+          "text": "Disney et Iwerks"
+        }
+      ],
+      "explication": "William Hanna et Joseph Barbera créent Tom et Jerry en 1940 puis fondent leur studio, à l'origine des Pierrafeu et de Scooby-Doo."
+    },
+    {
+      "id": "dis027",
+      "text": "Comment s'appelle l'île de Vaiana ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Tahiti"
+        },
+        {
+          "text": "Motunui",
+          "correct": true
+        },
+        {
+          "text": "Lalotai"
+        }
+      ],
+      "explication": "Motunui est une île imaginaire du Pacifique. Le film a été conçu avec des spécialistes de la culture océanienne."
+    },
+    {
+      "id": "dis028",
+      "text": "Quel musicien a composé les chansons de « Tarzan » (1999) ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Phil Collins",
+          "correct": true
+        },
+        {
+          "text": "Sting"
+        }
+      ],
+      "explication": "Phil Collins a écrit et chanté « Dans ses bras » et « Voyage à l'inconnu ». La chanson a remporté l'Oscar de la meilleure chanson originale."
+    },
+    {
+      "id": "dis029",
+      "text": "Quelle est la petite amie de Mickey ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Cruella"
+        },
+        {
+          "text": "Minnie",
+          "correct": true
+        },
+        {
+          "text": "Clarabelle"
+        },
+        {
+          "text": "Daisy"
+        }
+      ],
+      "explication": "Minnie Mouse est apparue dès 1928. Daisy est la compagne de Donald, et Clarabelle une vache amie de Mickey."
+    },
+    {
+      "id": "dis030",
+      "text": "Quel est le numéro de Flash McQueen dans « Cars » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "7"
+        },
+        {
+          "text": "52"
+        },
+        {
+          "text": "1"
+        },
+        {
+          "text": "95",
+          "correct": true
+        }
+      ],
+      "explication": "Le numéro 95 est un clin d'œil à l'année 1995, celle de la sortie de Toy Story, premier film de Pixar."
+    },
+    {
+      "id": "dis031",
+      "text": "Comment s'appelle le roi des mers, père d'Ariel ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Triton",
+          "correct": true
+        },
+        {
+          "text": "Neptune"
+        },
+        {
+          "text": "Poséidon"
+        },
+        {
+          "text": "Nérée"
+        }
+      ],
+      "explication": "Le roi Triton règne sur l'océan avec son trident, mais il ne veut pas que sa fille Ariel s'approche du monde des humains."
+    },
+    {
+      "id": "dis032",
+      "text": "Qu'est-ce qu'un « cel » dans l'animation classique ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Une feuille de celluloïd",
+          "correct": true
+        },
+        {
+          "text": "Un décor en carton"
+        },
+        {
+          "text": "Une caméra spéciale"
+        },
+        {
+          "text": "Un croquis préparatoire"
+        }
+      ],
+      "explication": "Le cel (celluloïd) est une feuille transparente sur laquelle on peint un personnage, ensuite posée sur le décor et filmée."
+    },
+    {
+      "id": "dis033",
+      "text": "Dans « La Reine des neiges », comment s'appelle la sœur d'Elsa ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Raiponce"
+        },
+        {
+          "text": "Vaiana"
+        },
+        {
+          "text": "Ariel"
+        },
+        {
+          "text": "Anna",
+          "correct": true
+        }
+      ],
+      "explication": "Anna part à la recherche d'Elsa avec Kristoff, son renne Sven et le bonhomme de neige Olaf, dans le royaume d'Arendelle."
+    },
+    {
+      "id": "dis034",
+      "text": "Quel est le nom du grillon de conscience de Pinocchio ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Gepetto"
+        },
+        {
+          "text": "Jiminy Cricket",
+          "correct": true
+        },
+        {
+          "text": "Sébastien"
+        },
+        {
+          "text": "Grillon"
+        }
+      ],
+      "explication": "Jiminy Cricket guide Pinocchio et chante « Quand on prie la bonne étoile ». La chanson est le symbole du studio Disney."
+    },
+    {
+      "id": "dis035",
+      "text": "Dans quel film Disney Mickey est-il l'apprenti sorcier ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Bambi"
+        },
+        {
+          "text": "Alice au pays des merveilles"
+        },
+        {
+          "text": "Fantasia",
+          "correct": true
+        },
+        {
+          "text": "Pinocchio"
+        }
+      ],
+      "explication": "Sorti en 1940, Fantasia met en images de la musique classique dirigée par Leopold Stokowski. Mickey y joue dans « L'Apprenti sorcier »."
+    },
+    {
+      "id": "dis036",
+      "text": "Quel instrument joue Joe Gardner dans « Soul » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le saxophone"
+        },
+        {
+          "text": "Le piano",
+          "correct": true
+        },
+        {
+          "text": "La trompette"
+        },
+        {
+          "text": "La guitare"
+        }
+      ],
+      "explication": "Joe, prof de musique, rêve de jouer dans un club de jazz. Le film s'est vu récompensé par l'Oscar du meilleur film d'animation en 2021."
+    },
+    {
+      "id": "dis037",
+      "text": "Comment s'appelle la fée de « Peter Pan » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Clochette",
+          "correct": true
+        },
+        {
+          "text": "Violette"
+        },
+        {
+          "text": "Pimprenelle"
+        },
+        {
+          "text": "Flore"
+        }
+      ],
+      "explication": "Clochette, petite fée jalouse et attachante, se déplace en laissant une poussière dorée qui permet de voler."
+    },
+    {
+      "id": "dis038",
+      "text": "Quelle est la profession de Ralph dans « Les Mondes de Ralph » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Plombier"
+        },
+        {
+          "text": "Pompier"
+        },
+        {
+          "text": "Casseur de bâtiments",
+          "correct": true
+        },
+        {
+          "text": "Bûcheron"
+        }
+      ],
+      "explication": "Ralph est le méchant du jeu d'arcade « Fix-It Felix Jr. » : il détruit un immeuble que le héros Félix répare."
+    },
+    {
+      "id": "dis039",
+      "text": "Dans quel pays se déroule « Luca » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "En Grèce"
+        },
+        {
+          "text": "En Espagne"
+        },
+        {
+          "text": "En France"
+        },
+        {
+          "text": "En Italie",
+          "correct": true
+        }
+      ],
+      "explication": "Luca, monstre marin, découvre la vie sur terre dans un village de la Riviera italienne. Le film rend hommage aux étés des années 1950."
+    },
+    {
+      "id": "dis040",
+      "text": "Lesquels de ces studios réalisent des films d'animation ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Lucasfilm"
+        },
+        {
+          "text": "Pixar",
+          "correct": true
+        },
+        {
+          "text": "Aardman",
+          "correct": true
+        },
+        {
+          "text": "Gaumont"
+        },
+        {
+          "text": "Marvel Studios"
+        },
+        {
+          "text": "DreamWorks",
+          "correct": true
+        }
+      ],
+      "explication": "Pixar, Aardman et DreamWorks sont des studios d'animation ; Gaumont, Lucasfilm et Marvel produisent surtout des films en prises de vues réelles."
+    },
+    {
+      "id": "dis041",
+      "text": "Quel objet est la mascotte du logo de Pixar ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Un robot"
+        },
+        {
+          "text": "Un ballon"
+        },
+        {
+          "text": "Une lampe de bureau",
+          "correct": true
+        },
+        {
+          "text": "Une horloge"
+        }
+      ],
+      "explication": "La lampe Luxo Jr. est la star d'un court métrage de 1986. Elle saute sur la lettre « I » du nom Pixar dans le générique du studio."
+    },
+    {
+      "id": "dis042",
+      "text": "Dans quel film chante-t-on « Un jour mon prince viendra » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Cendrillon"
+        },
+        {
+          "text": "Blanche-Neige",
+          "correct": true
+        },
+        {
+          "text": "Raiponce"
+        },
+        {
+          "text": "La Petite Sirène"
+        }
+      ],
+      "explication": "La chanson est chantée par Blanche-Neige. Le film de 1937 est le premier à avoir eu sa bande originale éditée sur disque."
+    },
+    {
+      "id": "dis043",
+      "text": "Lesquels de ces personnages sont des jouets dans « Toy Story » ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Stitch"
+        },
+        {
+          "text": "Sven"
+        },
+        {
+          "text": "Woody",
+          "correct": true
+        },
+        {
+          "text": "Olaf"
+        },
+        {
+          "text": "Buzz l'Éclair",
+          "correct": true
+        },
+        {
+          "text": "Rex",
+          "correct": true
+        }
+      ],
+      "explication": "Woody, Buzz et le dinosaure Rex vivent dans la chambre d'Andy ; Olaf et Sven viennent de La Reine des neiges, Stitch de Lilo & Stitch."
+    },
+    {
+      "id": "dis044",
+      "text": "Que dit Buzz l'Éclair en se lançant dans les airs ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Pour la Terre !"
+        },
+        {
+          "text": "Vers l'infini et au-delà !",
+          "correct": true
+        }
+      ],
+      "explication": "Cette réplique est devenue iconique de Toy Story. Buzz, qui se prend pour un vrai ranger de l'espace, ne sait pas qu'il est un jouet."
+    },
+    {
+      "id": "dis045",
+      "text": "Quel est le titre français de « Let It Go » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Je veux y croire"
+        },
+        {
+          "text": "Un monde idéal"
+        },
+        {
+          "text": "Je suis prête"
+        },
+        {
+          "text": "Libérée, délivrée",
+          "correct": true
+        }
+      ],
+      "explication": "La chanson chantée par Elsa est devenue un tube mondial, et l'Oscar de la meilleure chanson originale 2014 a récompensé sa version originale."
+    },
+    {
+      "id": "dis046",
+      "text": "Lesquels de ces films sont tournés en animation image par image ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Toy Story"
+        },
+        {
+          "text": "Chicken Run",
+          "correct": true
+        },
+        {
+          "text": "Vaiana"
+        },
+        {
+          "text": "Shrek"
+        },
+        {
+          "text": "Shaun le mouton",
+          "correct": true
+        },
+        {
+          "text": "Coraline",
+          "correct": true
+        }
+      ],
+      "explication": "Coraline, Chicken Run et Shaun le mouton utilisent des figurines animées image par image (stop motion) ; Toy Story, Shrek et Vaiana sont en images de synthèse."
+    },
+    {
+      "id": "dis047",
+      "text": "Quel animal est Dumbo, héros du film de 1941 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Un éléphant",
+          "correct": true
+        },
+        {
+          "text": "Un cheval"
+        },
+        {
+          "text": "Un rhinocéros"
+        },
+        {
+          "text": "Un hippopotame"
+        }
+      ],
+      "explication": "Dumbo est un éléphanteau aux immenses oreilles qui apprend à voler. Le film de 1941 est l'un des plus courts de Disney (environ 64 minutes)."
+    },
+    {
+      "id": "dis048",
+      "text": "De quelle couleur sont les Minions de « Moi, moche et méchant » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Bleue"
+        },
+        {
+          "text": "Jaune",
+          "correct": true
+        },
+        {
+          "text": "Verte"
+        },
+        {
+          "text": "Orange"
+        }
+      ],
+      "explication": "Les Minions, serviteurs de Gru, parlent un langage inventé mêlant plusieurs langues, dont le français et l'espagnol."
+    },
+    {
+      "id": "dis049",
+      "text": "Combien d'images par seconde le cinéma projette-t-il traditionnellement ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "60"
+        },
+        {
+          "text": "12"
+        },
+        {
+          "text": "30"
+        },
+        {
+          "text": "24",
+          "correct": true
+        }
+      ],
+      "explication": "L'animation sur « deux » dessine souvent une image toutes les deux images, soit 12 dessins par seconde dans un film à 24 images/s."
+    },
+    {
+      "id": "dis050",
+      "text": "Quel héros du film de 1996 vit dans la cathédrale Notre-Dame de Paris ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Gringoire"
+        },
+        {
+          "text": "Frollo"
+        },
+        {
+          "text": "Quasimodo",
+          "correct": true
+        }
+      ],
+      "explication": "Le film adapte librement le roman de Victor Hugo, mais y adoucit la fin : Quasimodo y devient l'ami du peuple de Paris."
+    },
+    {
+      "id": "dis051",
+      "text": "Quel aliment Wallace adore-t-il dans « Wallace et Gromit » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le poisson"
+        },
+        {
+          "text": "Les crêpes"
+        },
+        {
+          "text": "Le fromage",
+          "correct": true
+        },
+        {
+          "text": "Le chocolat"
+        }
+      ],
+      "explication": "Wallace voue une passion à son fromage préféré, le wensleydale, dont les ventes ont explosé après la sortie des films."
+    },
+    {
+      "id": "dis052",
+      "text": "Quel personnage est le roi d'Halloween Town dans « L'Étrange Noël de monsieur Jack » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Jack Skellington",
+          "correct": true
+        },
+        {
+          "text": "Sally"
+        },
+        {
+          "text": "Oogie Boogie"
+        },
+        {
+          "text": "Zéro"
+        }
+      ],
+      "explication": "Le film, produit par Tim Burton et réalisé par Henry Selick, est tourné en animation image par image avec des marionnettes."
+    },
+    {
+      "id": "dis053",
+      "text": "Quel est le nom de l'oncle de Simba, qui prend le pouvoir ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Scar",
+          "correct": true
+        },
+        {
+          "text": "Mufasa"
+        },
+        {
+          "text": "Rafiki"
+        },
+        {
+          "text": "Zazu"
+        }
+      ],
+      "explication": "Scar, frère de Mufasa, fait croire à Simba qu'il est responsable de la mort de son père. Simba s'exile alors, accueilli par Timon et Pumbaa."
+    },
+    {
+      "id": "dis054",
+      "text": "Lesquels de ces films d'animation sont français ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Zootopie"
+        },
+        {
+          "text": "Coco"
+        },
+        {
+          "text": "Les Triplettes de Belleville",
+          "correct": true
+        },
+        {
+          "text": "Persepolis",
+          "correct": true
+        },
+        {
+          "text": "Kirikou et la Sorcière",
+          "correct": true
+        },
+        {
+          "text": "Shrek"
+        }
+      ],
+      "explication": "Kirikou, Persepolis et Les Triplettes de Belleville sont français ; Coco et Zootopie viennent des États-Unis, comme Shrek."
+    },
+    {
+      "id": "dis055",
+      "text": "Quelle autrice a coréalisé « Persepolis » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Marjane Satrapi",
+          "correct": true
+        },
+        {
+          "text": "Riad Sattouf"
+        },
+        {
+          "text": "Joann Sfar"
+        }
+      ],
+      "explication": "Le film de 2007 adapte sa propre bande dessinée autobiographique sur son enfance en Iran. Il a été réalisé en noir et blanc."
+    },
+    {
+      "id": "dis056",
+      "text": "Comment s'appelle l'ennemi de Peter Pan ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Jack Sparrow"
+        },
+        {
+          "text": "Capitaine Crochet",
+          "correct": true
+        },
+        {
+          "text": "Barbe Noire"
+        },
+        {
+          "text": "Long John Silver"
+        }
+      ],
+      "explication": "Le capitaine Crochet a perdu une main, mangée par un crocodile qui a aussi avalé un réveil, qui tictaque pour l'annoncer."
+    },
+    {
+      "id": "dis057",
+      "text": "Quel animal est Célestine dans « Ernest et Célestine » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Un ours"
+        },
+        {
+          "text": "Un lapin"
+        },
+        {
+          "text": "Une souris",
+          "correct": true
+        },
+        {
+          "text": "Un hérisson"
+        }
+      ],
+      "explication": "Ce film de 2012, d'après les albums de Gabrielle Vincent, raconte l'amitié d'une petite souris et d'un gros ours musicien."
+    },
+    {
+      "id": "dis058",
+      "text": "Lesquels de ces personnages sont des méchants Disney ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Génie"
+        },
+        {
+          "text": "Jafar",
+          "correct": true
+        },
+        {
+          "text": "Ursula",
+          "correct": true
+        },
+        {
+          "text": "Scar",
+          "correct": true
+        },
+        {
+          "text": "Timon"
+        },
+        {
+          "text": "Baloo"
+        }
+      ],
+      "explication": "Scar (Le Roi Lion), Ursula (La Petite Sirène) et Jafar (Aladdin) sont des méchants ; Baloo, Timon et le Génie sont des alliés des héros."
+    },
+    {
+      "id": "dis059",
+      "text": "Qu'est-ce qui fait fondre la glace sur le visage d'Anna ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Un acte d'amour véritable",
+          "correct": true
+        },
+        {
+          "text": "Un baiser de prince"
+        }
+      ],
+      "explication": "Dans « La Reine des neiges », c'est le geste de sacrifice d'Anna pour sa sœur qui la sauve, pas le baiser d'un prince."
+    },
+    {
+      "id": "dis060",
+      "text": "Lesquels de ces chanteurs ont signé des chansons de films Disney ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Barry White"
+        },
+        {
+          "text": "Jimi Hendrix"
+        },
+        {
+          "text": "Lin-Manuel Miranda",
+          "correct": true
+        },
+        {
+          "text": "Bob Marley"
+        },
+        {
+          "text": "Phil Collins",
+          "correct": true
+        },
+        {
+          "text": "Elton John",
+          "correct": true
+        }
+      ],
+      "explication": "Phil Collins (Tarzan), Elton John (Le Roi Lion) et Lin-Manuel Miranda (Vaiana, Encanto) ont écrit des chansons pour Disney."
+    },
+    {
+      "id": "dis061",
+      "text": "Quel dieu est le méchant du film « Hercule » ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Hadès",
+          "correct": true
+        },
+        {
+          "text": "Arès"
+        }
+      ],
+      "explication": "Hadès, dieu des Enfers, veut renverser Zeus avec l'aide des Titans. Hercule est le fils de Zeus dans le film, et non d'Alcmène."
+    },
+    {
+      "id": "dis062",
+      "text": "Comment s'appelle le lionceau héros du « Roi Lion » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Scar"
+        },
+        {
+          "text": "Mufasa"
+        },
+        {
+          "text": "Kiara"
+        },
+        {
+          "text": "Simba",
+          "correct": true
+        }
+      ],
+      "explication": "Simba signifie « lion » en swahili. Le scénario s'inspire librement de l'intrigue de la pièce « Hamlet » de Shakespeare."
+    },
+    {
+      "id": "dis063",
+      "text": "Lesquels de ces personnages sont des canards ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Pluto"
+        },
+        {
+          "text": "Mickey"
+        },
+        {
+          "text": "Daisy",
+          "correct": true
+        },
+        {
+          "text": "Picsou",
+          "correct": true
+        },
+        {
+          "text": "Dingo"
+        },
+        {
+          "text": "Donald",
+          "correct": true
+        }
+      ],
+      "explication": "Donald, Daisy et Picsou sont des canards, apparus dans des dessins animés puis dans les bandes dessinées de Carl Barks."
+    },
+    {
+      "id": "dis064",
+      "text": "Dans quelle ville américaine Walt Disney est-il né ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Orlando"
+        },
+        {
+          "text": "New York"
+        },
+        {
+          "text": "Chicago",
+          "correct": true
+        },
+        {
+          "text": "Los Angeles"
+        }
+      ],
+      "explication": "Walt Disney est né à Chicago en 1901 et a passé son enfance dans le Missouri avant de fonder son studio à Los Angeles."
+    },
+    {
+      "id": "dis065",
+      "text": "Comment s'appelle le cowboy de « Toy Story » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Jessie"
+        },
+        {
+          "text": "Buzz"
+        },
+        {
+          "text": "Rex"
+        },
+        {
+          "text": "Woody",
+          "correct": true
+        }
+      ],
+      "explication": "Woody est le jouet préféré d'Andy ; sa voix originale est celle de Tom Hanks. Son rival devenu ami est Buzz l'Éclair."
+    },
+    {
+      "id": "dis066",
+      "text": "Dans quel pays se déroule « Coco » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Au Mexique",
+          "correct": true
+        },
+        {
+          "text": "En Espagne"
+        },
+        {
+          "text": "À Cuba"
+        },
+        {
+          "text": "En Colombie"
+        }
+      ],
+      "explication": "Le film s'inspire du Día de los Muertos, fête mexicaine où l'on honore les défunts avec des autels, des fleurs de souci et des offrandes."
+    },
+    {
+      "id": "dis067",
+      "text": "Dans « Coraline », que portent les « autres » à la place des yeux ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Des étoiles"
+        },
+        {
+          "text": "Des boutons",
+          "correct": true
+        },
+        {
+          "text": "Des clés"
+        },
+        {
+          "text": "Des pièces"
+        }
+      ],
+      "explication": "Les parents de remplacement de Coraline ont des boutons cousus à la place des yeux. Le film est tourné en stop motion par le studio Laika."
+    },
+    {
+      "id": "dis068",
+      "text": "Lesquels de ces films Disney ont des chansons d'Alan Menken ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Aladdin",
+          "correct": true
+        },
+        {
+          "text": "Le Roi Lion"
+        },
+        {
+          "text": "La Belle et la Bête",
+          "correct": true
+        },
+        {
+          "text": "Vaiana"
+        },
+        {
+          "text": "Coco"
+        },
+        {
+          "text": "La Petite Sirène",
+          "correct": true
+        }
+      ],
+      "explication": "Alan Menken a composé les musiques de La Petite Sirène, de La Belle et la Bête et d'Aladdin. Le Roi Lion est d'Elton John et Hans Zimmer."
+    },
+    {
+      "id": "dis069",
+      "text": "Dans quelle ville se déroule « La Princesse et la Grenouille » ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "San Francisco"
+        },
+        {
+          "text": "La Nouvelle-Orléans",
+          "correct": true
+        }
+      ],
+      "explication": "Le film de 2009 se passe dans la Louisiane des années 1920, au rythme du jazz, et marque le retour de Disney à l'animation traditionnelle."
+    },
+    {
+      "id": "dis070",
+      "text": "Comment s'appelle le monstre vert à un seul œil de « Monstres & Cie » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Bob Razowski",
+          "correct": true
+        },
+        {
+          "text": "Waternoose"
+        },
+        {
+          "text": "Randall Boggs"
+        }
+      ],
+      "explication": "Bob Razowski est le meilleur ami de Sulli. Sa voix originale est celle de Billy Crystal."
+    },
+    {
+      "id": "dis071",
+      "text": "Qui a réalisé « Toy Story » (1995) ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Pete Docter"
+        },
+        {
+          "text": "Brad Bird"
+        },
+        {
+          "text": "John Lasseter",
+          "correct": true
+        },
+        {
+          "text": "Andrew Stanton"
+        }
+      ],
+      "explication": "John Lasseter a réalisé le premier long métrage entièrement en images de synthèse. Il a plus tard dirigé Toy Story 2 et Cars."
+    },
+    {
+      "id": "dis072",
+      "text": "Comment s'appelle le chien de Mickey ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Milou"
+        },
+        {
+          "text": "Pluto",
+          "correct": true
+        },
+        {
+          "text": "Idéfix"
+        },
+        {
+          "text": "Dingo"
+        }
+      ],
+      "explication": "Pluto, apparu en 1930, est le seul grand personnage de Disney à ne pas parler. Dingo, lui, est un chien qui marche sur deux pattes."
+    },
+    {
+      "id": "dis073",
+      "text": "Quelle est la nationalité des personnages de « Encanto » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Mexicaine"
+        },
+        {
+          "text": "Espagnole"
+        },
+        {
+          "text": "Brésilienne"
+        },
+        {
+          "text": "Colombienne",
+          "correct": true
+        }
+      ],
+      "explication": "La famille Madrigal vit dans une maison magique nichée dans les montagnes de Colombie. La chanson « On ne parle pas de Bruno » a été un immense succès."
+    },
+    {
+      "id": "dis074",
+      "text": "Comment s'appelle la petite robote qui fascine WALL·E ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "ÈVE",
+          "correct": true
+        },
+        {
+          "text": "Mo"
+        },
+        {
+          "text": "Rosie"
+        },
+        {
+          "text": "Aria"
+        }
+      ],
+      "explication": "ÈVE, pour Extraterrestrial Vegetation Evaluator, cherche des signes de vie végétale sur la Terre abandonnée."
+    },
+    {
+      "id": "dis075",
+      "text": "Lesquels de ces personnages sont les compagnons comiques d'un héros ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Gaston"
+        },
+        {
+          "text": "Pascal",
+          "correct": true
+        },
+        {
+          "text": "Jafar"
+        },
+        {
+          "text": "Olaf",
+          "correct": true
+        },
+        {
+          "text": "Crochet"
+        },
+        {
+          "text": "Mushu",
+          "correct": true
+        }
+      ],
+      "explication": "Mushu aide Mulan, Olaf accompagne Anna, Pascal est le caméléon de Raiponce ; Gaston, Jafar et Crochet sont des méchants."
+    },
+    {
+      "id": "dis076",
+      "text": "Comment s'appelle le perroquet de Jafar dans « Aladdin » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Rajah"
+        },
+        {
+          "text": "Zazu"
+        },
+        {
+          "text": "Iago",
+          "correct": true
+        },
+        {
+          "text": "Abu"
+        }
+      ],
+      "explication": "Iago est un perroquet bavard doublé en version originale par Gilbert Gottfried. Abu, lui, est le singe voleur d'Aladdin."
+    },
+    {
+      "id": "dis077",
+      "text": "Quel dragon accompagne Mulan ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Draco"
+        },
+        {
+          "text": "Mushu",
+          "correct": true
+        },
+        {
+          "text": "Falkor"
+        },
+        {
+          "text": "Smaug"
+        }
+      ],
+      "explication": "Mushu est un minuscule dragon gardien de la famille Fa. Dans la version originale, sa voix est celle d'Eddie Murphy."
+    },
+    {
+      "id": "dis078",
+      "text": "Qui a réalisé « Les Triplettes de Belleville » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Sylvain Chomet",
+          "correct": true
+        },
+        {
+          "text": "Michel Ocelot"
+        },
+        {
+          "text": "Michel Gondry"
+        },
+        {
+          "text": "Jean-François Laguionie"
+        }
+      ],
+      "explication": "Sorti en 2003, ce film d'animation français, quasi muet, suit une vieille dame et son chien lancés dans le Tour de France."
+    },
+    {
+      "id": "dis079",
+      "text": "En quelle année les frères Disney ont-ils fondé leur studio ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "1955"
+        },
+        {
+          "text": "1928"
+        },
+        {
+          "text": "1937"
+        },
+        {
+          "text": "1923",
+          "correct": true
+        }
+      ],
+      "explication": "Walt et Roy Disney fondent leur studio à Los Angeles en 1923, bien avant le succès de Mickey ou de Blanche-Neige."
+    },
+    {
+      "id": "dis080",
+      "text": "Lesquels sont des objets animés dans « La Belle et la Bête » ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Madame Samovar",
+          "correct": true
+        },
+        {
+          "text": "Pascal"
+        },
+        {
+          "text": "Abu"
+        },
+        {
+          "text": "Big Ben",
+          "correct": true
+        },
+        {
+          "text": "Lumière",
+          "correct": true
+        },
+        {
+          "text": "Sébastien"
+        }
+      ],
+      "explication": "Dans le château, un chandelier (Lumière), une horloge (Big Ben) et une théière (Mme Samovar) sont vivants ; Abu, Pascal et Sébastien sont d'autres films."
+    },
+    {
+      "id": "dis081",
+      "text": "Quelle est la couleur de la robe de bal de Belle ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Jaune",
+          "correct": true
+        },
+        {
+          "text": "Rouge"
+        },
+        {
+          "text": "Rose"
+        },
+        {
+          "text": "Bleue"
+        }
+      ],
+      "explication": "Belle porte une robe jaune lors de la valse avec la Bête, une couleur peu courante pour les princesses de l'époque."
+    },
+    {
+      "id": "dis082",
+      "text": "Dans quelle ville californienne se trouve le premier parc Disneyland ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Burbank"
+        },
+        {
+          "text": "Anaheim",
+          "correct": true
+        },
+        {
+          "text": "Santa Monica"
+        },
+        {
+          "text": "San Diego"
+        }
+      ],
+      "explication": "Disneyland ouvre à Anaheim en juillet 1955, dans la banlieue de Los Angeles ; Walt Disney voulait un lieu où parents et enfants s'amusent ensemble."
+    },
+    {
+      "id": "dis083",
+      "text": "Comment s'appelle le crabe de « La Petite Sirène » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Flet"
+        },
+        {
+          "text": "Polochon"
+        },
+        {
+          "text": "Marcel"
+        },
+        {
+          "text": "Sébastien",
+          "correct": true
+        }
+      ],
+      "explication": "Sébastien est le conseiller musical du roi Triton ; il chante « Sous l'océan », chanson récompensée par l'Oscar de la meilleure chanson originale."
+    },
+    {
+      "id": "dis084",
+      "text": "Lesquels de ces films Disney s'inspirent d'un conte des frères Grimm ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Aladdin"
+        },
+        {
+          "text": "Vaiana"
+        },
+        {
+          "text": "Blanche-Neige",
+          "correct": true
+        },
+        {
+          "text": "Mulan"
+        },
+        {
+          "text": "Raiponce",
+          "correct": true
+        },
+        {
+          "text": "Le Roi Lion"
+        }
+      ],
+      "explication": "Blanche-Neige et Raiponce sont deux contes collectés par les frères Grimm. Le Roi Lion s'inspire de Hamlet, Mulan d'une légende chinoise."
+    },
+    {
+      "id": "dis085",
+      "text": "Que poursuit Scrat dans « L'Âge de glace » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Une noisette"
+        },
+        {
+          "text": "Une carotte"
+        },
+        {
+          "text": "Un gland",
+          "correct": true
+        },
+        {
+          "text": "Un os"
+        }
+      ],
+      "explication": "Scrat, écureuil à dents de sabre, poursuit sans succès son gland depuis le début de la série, une idée devenue le fil rouge des films."
+    },
+    {
+      "id": "dis086",
+      "text": "Comment s'appelle la méchante de « Raiponce » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Mère Gothel",
+          "correct": true
+        },
+        {
+          "text": "Maléfique"
+        },
+        {
+          "text": "Madame Mim"
+        },
+        {
+          "text": "Cruella"
+        }
+      ],
+      "explication": "Mère Gothel a enlevé Raiponce bébé pour garder la jeunesse que lui donnent ses cheveux magiques."
+    },
+    {
+      "id": "dis087",
+      "text": "Comment s'appelle la méchante des « 101 Dalmatiens » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Madame Mim"
+        },
+        {
+          "text": "Ursula"
+        },
+        {
+          "text": "Maléfique"
+        },
+        {
+          "text": "Cruella d'Enfer",
+          "correct": true
+        }
+      ],
+      "explication": "Cruella d'Enfer veut fabriquer un manteau avec la fourrure des chiots. Le film de 1961 utilise pour la première fois la xérographie pour copier les taches."
+    },
+    {
+      "id": "dis088",
+      "text": "Qui est le maître de Po dans « Kung Fu Panda » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Tai Lung"
+        },
+        {
+          "text": "Oogway"
+        },
+        {
+          "text": "Shifu",
+          "correct": true
+        },
+        {
+          "text": "Mantis"
+        }
+      ],
+      "explication": "Maître Shifu, petit panda roux, forme les Cinq Cyclones. La tortue Oogway est le vieux sage du vallon de la Paix."
+    },
+    {
+      "id": "dis089",
+      "text": "Lesquels de ces animaux apparaissent dans « Le Livre de la jungle » ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Rafiki"
+        },
+        {
+          "text": "Baloo",
+          "correct": true
+        },
+        {
+          "text": "Shere Khan",
+          "correct": true
+        },
+        {
+          "text": "Nala"
+        },
+        {
+          "text": "Bagheera",
+          "correct": true
+        },
+        {
+          "text": "Simba"
+        }
+      ],
+      "explication": "Baloo est un ours, Bagheera une panthère, Shere Khan un tigre. Simba, Nala et Rafiki vivent dans la savane du Roi Lion."
+    },
+    {
+      "id": "dis090",
+      "text": "De quelle race est Scooby-Doo ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Un labrador"
+        },
+        {
+          "text": "Un danois",
+          "correct": true
+        },
+        {
+          "text": "Un dalmatien"
+        },
+        {
+          "text": "Un bouledogue"
+        }
+      ],
+      "explication": "Scooby-Doo est un grand danois peureux et gourmand de biscuits, qui résout des mystères avec Sammy, Daphné, Véra et Fred."
+    },
+    {
+      "id": "dis091",
+      "text": "Lesquelles de ces émotions sont des personnages du premier « Vice-versa » ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Fierté"
+        },
+        {
+          "text": "Joie",
+          "correct": true
+        },
+        {
+          "text": "Colère",
+          "correct": true
+        },
+        {
+          "text": "Peur",
+          "correct": true
+        },
+        {
+          "text": "Honte"
+        },
+        {
+          "text": "Jalousie"
+        }
+      ],
+      "explication": "Joie, Tristesse, Peur, Colère et Dégoût sont les cinq émotions du film de 2015 ; Jalousie, Fierté et Honte n'y figurent pas."
+    },
+    {
+      "id": "dis092",
+      "text": "Lesquels de ces personnages sont des animaux de « L'Âge de glace » ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Manny",
+          "correct": true
+        },
+        {
+          "text": "Simba"
+        },
+        {
+          "text": "Bambi"
+        },
+        {
+          "text": "Sid",
+          "correct": true
+        },
+        {
+          "text": "Baloo"
+        },
+        {
+          "text": "Diego",
+          "correct": true
+        }
+      ],
+      "explication": "Manny (mammouth), Sid (paresseux) et Diego (tigre à dents de sabre) forment la bande du film."
+    },
+    {
+      "id": "dis093",
+      "text": "Qui est le réalisateur de « Kirikou et la Sorcière » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Marjane Satrapi"
+        },
+        {
+          "text": "Michel Ocelot",
+          "correct": true
+        },
+        {
+          "text": "Jacques Rémy"
+        },
+        {
+          "text": "Sylvain Chomet"
+        }
+      ],
+      "explication": "Ce film de 1998 s'inspire de contes d'Afrique de l'Ouest. Kirikou, minuscule garçon, y affronte la sorcière Karaba."
+    },
+    {
+      "id": "dis094",
+      "text": "Quel animal est Pumbaa ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Un sanglier"
+        },
+        {
+          "text": "Un hippopotame"
+        },
+        {
+          "text": "Un rhinocéros"
+        },
+        {
+          "text": "Un phacochère",
+          "correct": true
+        }
+      ],
+      "explication": "Pumbaa, grand ami de Timon le suricate, a un régime particulier : il mange des insectes. Ils ont leur série dérivée."
+    },
+    {
+      "id": "dis095",
+      "text": "Quel est l'ami imaginaire de Riley dans « Vice-versa » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Doug"
+        },
+        {
+          "text": "Gloop"
+        },
+        {
+          "text": "Bing Bong",
+          "correct": true
+        },
+        {
+          "text": "Le Grand Gus"
+        }
+      ],
+      "explication": "Bing Bong est un éléphant rose à trompe-queue de chat, fait de barbe à papa. Il pleure des bonbons et rêve de voyager sur la Lune."
+    },
+    {
+      "id": "dis096",
+      "text": "Lesquels de ces personnages sont des amis de Mickey ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Bugs Bunny"
+        },
+        {
+          "text": "Dingo",
+          "correct": true
+        },
+        {
+          "text": "Pluto",
+          "correct": true
+        },
+        {
+          "text": "Minnie",
+          "correct": true
+        },
+        {
+          "text": "Tom"
+        },
+        {
+          "text": "Titi"
+        }
+      ],
+      "explication": "Dingo, Pluto et Minnie font partie de la bande de Mickey ; Bugs Bunny est un personnage de la Warner et Tom du studio Hanna-Barbera."
+    },
+    {
+      "id": "dis097",
+      "text": "Comment s'appelle la princesse de « Shrek » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Fiona",
+          "correct": true
+        },
+        {
+          "text": "Raiponce"
+        },
+        {
+          "text": "Aurore"
+        },
+        {
+          "text": "Belle"
+        }
+      ],
+      "explication": "Fiona est maudite par un sort qui la transforme en ogresse la nuit. Le film s'amuse à détourner les contes de fées classiques."
+    },
+    {
+      "id": "dis098",
+      "text": "Lesquels de ces films ont été réalisés par John Lasseter ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Ratatouille"
+        },
+        {
+          "text": "Les Indestructibles"
+        },
+        {
+          "text": "1001 pattes",
+          "correct": true
+        },
+        {
+          "text": "Toy Story",
+          "correct": true
+        },
+        {
+          "text": "Cars",
+          "correct": true
+        },
+        {
+          "text": "WALL·E"
+        }
+      ],
+      "explication": "John Lasseter a réalisé Toy Story, 1001 pattes et Cars. Brad Bird a signé Ratatouille et Les Indestructibles, Andrew Stanton WALL·E."
+    },
+    {
+      "id": "dis099",
+      "text": "Comment s'appelle la styliste des super-héros dans « Les Indestructibles » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Violette Parr"
+        },
+        {
+          "text": "Edna Mode",
+          "correct": true
+        },
+        {
+          "text": "Frozone"
+        },
+        {
+          "text": "Syndrome"
+        }
+      ],
+      "explication": "Edna Mode, petite créatrice de costumes à lunettes, est célèbre pour sa réplique « Pas de cape ! ». Elle conçoit les tenues de la famille Parr."
+    },
+    {
+      "id": "dis100",
+      "text": "Lesquels de ces films se déroulent sous l'eau ou sur l'océan ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Ratatouille"
+        },
+        {
+          "text": "Cars"
+        },
+        {
+          "text": "Le Monde de Nemo",
+          "correct": true
+        },
+        {
+          "text": "La Petite Sirène",
+          "correct": true
+        },
+        {
+          "text": "Mulan"
+        },
+        {
+          "text": "Vaiana",
+          "correct": true
+        }
+      ],
+      "explication": "Nemo et La Petite Sirène se passent sous la mer, Vaiana traverse l'océan Pacifique ; Cars se passe sur route, Mulan en Chine, Ratatouille à Paris."
+    },
+    {
+      "id": "dis101",
+      "text": "Que perd Cendrillon en s'enfuyant du bal à minuit ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Un collier"
+        },
+        {
+          "text": "Un gant"
+        },
+        {
+          "text": "Un éventail"
+        },
+        {
+          "text": "Une pantoufle",
+          "correct": true
+        }
+      ],
+      "explication": "Le Prince utilise la pantoufle pour retrouver sa propriétaire. Chez Perrault, elle est de « vair » (fourrure), souvent confondu avec « verre »."
+    },
+    {
+      "id": "dis102",
+      "text": "Lesquels de ces personnages sont des animaux de compagnie de princesses ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Pascal",
+          "correct": true
+        },
+        {
+          "text": "Timon"
+        },
+        {
+          "text": "Meeko",
+          "correct": true
+        },
+        {
+          "text": "Zazu"
+        },
+        {
+          "text": "Abu",
+          "correct": true
+        },
+        {
+          "text": "Sven"
+        }
+      ],
+      "explication": "Pascal accompagne Raiponce, Abu Aladdin (avec Jasmine) et Meeko Pocahontas ; Timon, Zazu et Sven suivent d'autres héros."
+    },
+    {
+      "id": "dis103",
+      "text": "Lesquels sont des noms de nains dans « Blanche-Neige » ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Rêveur"
+        },
+        {
+          "text": "Atchoum",
+          "correct": true
+        },
+        {
+          "text": "Malin"
+        },
+        {
+          "text": "Colérique"
+        },
+        {
+          "text": "Grincheux",
+          "correct": true
+        },
+        {
+          "text": "Simplet",
+          "correct": true
+        }
+      ],
+      "explication": "Les sept nains sont Prof, Grincheux, Joyeux, Timide, Atchoum, Dormeur et Simplet."
+    },
+    {
+      "id": "dis104",
+      "text": "Quel animal est Rémy dans « Ratatouille » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Un hamster"
+        },
+        {
+          "text": "Un lapin"
+        },
+        {
+          "text": "Un rat",
+          "correct": true
+        }
+      ],
+      "explication": "Rémy rêve de devenir cuisinier à Paris, grâce au jeune Linguini et à la devise du chef Gusteau : « Tout le monde peut cuisiner »."
+    },
+    {
+      "id": "dis105",
+      "text": "Quel animal est Alex, héros de « Madagascar » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Un zèbre"
+        },
+        {
+          "text": "Un hippopotame"
+        },
+        {
+          "text": "Un lion",
+          "correct": true
+        },
+        {
+          "text": "Une girafe"
+        }
+      ],
+      "explication": "Alex le lion vit au zoo de Central Park, à New York. Ses amis sont Marty le zèbre, Melman la girafe et Gloria l'hippopotame."
+    },
+    {
+      "id": "dis106",
+      "text": "Comment s'appelle le singe d'Aladdin ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Abu",
+          "correct": true
+        },
+        {
+          "text": "Rajah"
+        },
+        {
+          "text": "Iago"
+        },
+        {
+          "text": "Sébastien"
+        }
+      ],
+      "explication": "Abu est un singe voleur et fidèle compagnon d'Aladdin. Il se transforme en éléphant lorsque le Génie exauce un de ses vœux."
+    },
+    {
+      "id": "dis107",
+      "text": "Quel studio britannique a créé « Wallace et Gromit » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Aardman",
+          "correct": true
+        },
+        {
+          "text": "Pixar"
+        },
+        {
+          "text": "Ghibli"
+        },
+        {
+          "text": "Laika"
+        }
+      ],
+      "explication": "Aardman, basé à Bristol, anime des figurines en pâte à modeler image par image : Nick Park a créé Wallace et Gromit, ainsi que Shaun le mouton."
+    },
+    {
+      "id": "dis108",
+      "text": "Dans quel pays se déroule « Mulan » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Au Japon"
+        },
+        {
+          "text": "En Chine",
+          "correct": true
+        },
+        {
+          "text": "En Corée"
+        },
+        {
+          "text": "En Mongolie"
+        }
+      ],
+      "explication": "Le film est inspiré d'une légende chinoise : une jeune femme prend la place de son père dans l'armée pour lutter contre les Huns."
+    },
+    {
+      "id": "dis109",
+      "text": "Quelle arme préfère Mérida, héroïne de « Rebelle » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "L'épée"
+        },
+        {
+          "text": "La lance"
+        },
+        {
+          "text": "La hache"
+        },
+        {
+          "text": "L'arc",
+          "correct": true
+        }
+      ],
+      "explication": "Mérida est une princesse écossaise experte en tir à l'arc qui refuse un mariage arrangé. Le film est le premier Pixar à avoir une héroïne."
+    },
+    {
+      "id": "dis110",
+      "text": "Qui est le chef cuisinier qui inspire Rémy dans « Ratatouille » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Colette"
+        },
+        {
+          "text": "Linguini"
+        },
+        {
+          "text": "Gusteau",
+          "correct": true
+        },
+        {
+          "text": "Skinner"
+        }
+      ],
+      "explication": "Gusteau, auteur du livre « Tout le monde peut cuisiner », apparaît à Rémy sous la forme d'un fantôme qui le conseille."
+    },
+    {
+      "id": "dis111",
+      "text": "Lesquels de ces objets apparaissent dans « La Belle au bois dormant » ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Un tapis"
+        },
+        {
+          "text": "Un rouet",
+          "correct": true
+        },
+        {
+          "text": "Un miroir magique"
+        },
+        {
+          "text": "Une pantoufle"
+        },
+        {
+          "text": "Une lampe"
+        },
+        {
+          "text": "Une rose",
+          "correct": true
+        }
+      ],
+      "explication": "Aurore se pique le doigt au rouet d'une tour ; la rose est la fleur du prince. Le miroir est celui de Blanche-Neige, la pantoufle celle de Cendrillon."
+    },
+    {
+      "id": "dis112",
+      "text": "Qui prête sa voix au Génie dans la version originale d'« Aladdin » (1992) ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Mike Myers"
+        },
+        {
+          "text": "Jim Carrey"
+        },
+        {
+          "text": "Eddie Murphy"
+        },
+        {
+          "text": "Robin Williams",
+          "correct": true
+        }
+      ],
+      "explication": "Robin Williams a improvisé une grande partie des répliques du Génie, ce qui a obligé les animateurs à dessiner autour de ses voix."
+    },
+    {
+      "id": "dis113",
+      "text": "Quel animal sot accompagne Vaiana dans son voyage ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Un cochon"
+        },
+        {
+          "text": "Un perroquet"
+        },
+        {
+          "text": "Un coq",
+          "correct": true
+        },
+        {
+          "text": "Un canard"
+        }
+      ],
+      "explication": "Hei Hei est un coq qui mange des cailloux, au grand désespoir de Vaiana, qui doit le surveiller tout au long du voyage."
+    },
+    {
+      "id": "dis114",
+      "text": "Comment appelle-t-on l'animation d'objets réels photographiés image par image ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le stop motion",
+          "correct": true
+        },
+        {
+          "text": "Le morphing"
+        },
+        {
+          "text": "La rotoscopie"
+        },
+        {
+          "text": "La capture de mouvement"
+        }
+      ],
+      "explication": "Wallace et Gromit, Chicken Run ou Coraline sont tournés ainsi : on déplace légèrement les figurines avant de photographier chaque image."
+    },
+    {
+      "id": "dis115",
+      "text": "Que signifie « Hakuna Matata » en swahili ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Bon voyage"
+        },
+        {
+          "text": "Pas de soucis",
+          "correct": true
+        },
+        {
+          "text": "Vive le roi"
+        }
+      ],
+      "explication": "Cette expression, devenue une chanson du « Roi Lion », est couramment utilisée en Afrique de l'Est pour dire « tout va bien »."
+    },
+    {
+      "id": "dis116",
+      "text": "Quel chanteur a composé les chansons du « Roi Lion » avec Tim Rice ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Billy Joel"
+        },
+        {
+          "text": "Elton John",
+          "correct": true
+        },
+        {
+          "text": "Phil Collins"
+        },
+        {
+          "text": "Lionel Richie"
+        }
+      ],
+      "explication": "Elton John et le parolier Tim Rice ont écrit « L'amour brille sous les étoiles », oscarisée. Hans Zimmer a composé la musique de fond."
+    },
+    {
+      "id": "dis117",
+      "text": "Quel animal est Baloo dans « Le Livre de la jungle » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Une panthère"
+        },
+        {
+          "text": "Un ours",
+          "correct": true
+        },
+        {
+          "text": "Un singe"
+        },
+        {
+          "text": "Un tigre"
+        }
+      ],
+      "explication": "Baloo est un ours paresseux qui chante « Il en faut peu pour être heureux » et apprend la vie de la jungle à Mowgli."
+    },
+    {
+      "id": "dis118",
+      "text": "Comment s'appelle la théière de « La Belle et la Bête » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Madame Bouilloire"
+        },
+        {
+          "text": "Madame Pot"
+        },
+        {
+          "text": "Madame Samovar",
+          "correct": true
+        },
+        {
+          "text": "Mademoiselle Tasse"
+        }
+      ],
+      "explication": "Son fils est Zip, la petite tasse ébréchée. Le film de 1991 est le premier dessin animé nommé à l'Oscar du meilleur film."
+    },
+    {
+      "id": "dis119",
+      "text": "Quel animal est l'héroïne de « Zootopie » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Une lapine",
+          "correct": true
+        },
+        {
+          "text": "Une renarde"
+        },
+        {
+          "text": "Une biche"
+        },
+        {
+          "text": "Une souris"
+        }
+      ],
+      "explication": "Judy Hopps, première lapine policière de Zootopie, enquête avec le renard Nick Wilde, escroc devenu son partenaire."
+    },
+    {
+      "id": "dis120",
+      "text": "Quelle souris est la mascotte de Walt Disney depuis 1928 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Speedy Gonzales"
+        },
+        {
+          "text": "Basil"
+        },
+        {
+          "text": "Jerry"
+        },
+        {
+          "text": "Mickey",
+          "correct": true
+        }
+      ],
+      "explication": "Mickey apparaît dans « Steamboat Willie » (1928), l'un des premiers dessins animés sonores. Walt Disney lui a d'abord prêté sa propre voix."
+    }
+  ]
+}

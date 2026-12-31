@@ -62,10 +62,11 @@
 .wwtv-dawn { position: absolute; inset: 8% 4%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: calc(22 * var(--s)); padding: calc(20 * var(--s)); border-radius: calc(36 * var(--s)); background: rgba(15,11,36,.9); border: 2px solid var(--ds-line2); animation: wwtv-in .7s ease both; overflow: hidden; }
 .wwtv-dawn-t { margin: 0; font-size: max(20px, calc(46 * var(--s))); line-height: 1.12; font-weight: 800; text-align: center; }
 .wwtv-dead { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: calc(18 * var(--s)); min-height: 0; }
-.wwtv-dead li { display: flex; flex-direction: column; align-items: center; gap: calc(6 * var(--s)); padding: calc(14 * var(--s)) calc(10 * var(--s)); min-width: 0; text-align: center; overflow-wrap: anywhere; max-width: min(calc(320 * var(--s)), 46%); box-sizing: border-box; border-radius: calc(26 * var(--s)); background: #1B1540; border: 2px solid var(--ds-pink-soft); font-size: max(12px, calc(19 * var(--s)));; font-weight: 700; }
+.wwtv-dead li { min-width: min(calc(260 * var(--s)), 46%); display: flex; flex-direction: column; align-items: center; gap: calc(6 * var(--s)); padding: calc(14 * var(--s)) calc(10 * var(--s)); text-align: center; overflow-wrap: anywhere; max-width: min(calc(320 * var(--s)), 46%); box-sizing: border-box; border-radius: calc(26 * var(--s)); background: #1B1540; border: 2px solid var(--ds-pink-soft); font-size: max(12px, calc(19 * var(--s)));; font-weight: 700; }
+.wwtv-dead li > * { flex: none; }
 .wwtv-dead b, .wwtv-dead span { max-width: 100%; overflow-wrap: anywhere; }
 .wwtv-dead b { font-size: max(16px, calc(34 * var(--s))); overflow-wrap: anywhere; }
-.wwtv-dead-av { display: inline-flex; filter: grayscale(.9); }
+.wwtv-dead-av { flex: none; display: inline-flex; filter: grayscale(.9); }
 
 /* Journal : le plus récent en haut, mis en évidence. */
 .wwtv-log { min-height: 0; display: flex; flex-direction: column; gap: calc(12 * var(--s)); box-sizing: border-box; padding: calc(22 * var(--s)); border-radius: calc(30 * var(--s)); background: rgba(27,21,64,.9); border: 2px solid var(--ds-line); margin-bottom: calc(6 * var(--s)); }

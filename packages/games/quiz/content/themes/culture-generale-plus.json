@@ -1071,11 +1071,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "Les araignées sont des arachnides : elles ont huit pattes et deux parties du corps, alors que les insectes ont six pattes et trois parties."
@@ -1370,7 +1370,7 @@
           "text": "La girafe"
         }
       ],
-      "explication": "La baleine bleue peut dépasser 25 m et 100 tonnes : c'est le plus grand animal connu ayant jamais vécu, bien plus que le requin-baleine."
+      "explication": "La baleine bleue peut atteindre environ 30 m et 150 tonnes : c'est le plus grand animal connu ayant jamais vécu, bien plus que le requin-baleine."
     },
     {
       "id": "cg72",
@@ -1421,15 +1421,15 @@
     },
     {
       "id": "cg74",
-      "text": "L'eau bout à 100 °C au niveau de la mer.",
+      "text": "L'eau bout à 90 °C au niveau de la mer.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Vrai"
         },
         {
-          "text": "Faux"
+          "text": "Faux",
+          "correct": true
         }
       ],
       "explication": "À la pression atmosphérique normale (au niveau de la mer), l'eau pure bout à 100 °C. En altitude, elle bout à une température plus basse."
@@ -1463,18 +1463,18 @@
     },
     {
       "id": "cg76",
-      "text": "Le mont Blanc est le plus haut sommet des Alpes.",
+      "text": "Le mont Blanc est le plus haut sommet des Pyrénées.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Vrai"
         },
         {
-          "text": "Faux"
+          "text": "Faux",
+          "correct": true
         }
       ],
-      "explication": "Le mont Blanc culmine à environ 4 806 m : c'est le plus haut sommet des Alpes et de l'Europe de l'Ouest."
+      "explication": "Le mont Blanc culmine à environ 4 806 m : c'est le plus haut sommet des Alpes et de l'Europe de l'Ouest. Les Pyrénées ne dépassent pas 3 400 m."
     },
     {
       "id": "cg77",
@@ -1497,26 +1497,26 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "La capitale de l'Australie est Canberra, choisie en 1908 comme compromis entre Sydney et Melbourne, les deux plus grandes villes."
     },
     {
       "id": "cg79",
-      "text": "Le diamant est composé de carbone.",
+      "text": "Le diamant est composé de silicium.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Vrai"
         },
         {
-          "text": "Faux"
+          "text": "Faux",
+          "correct": true
         }
       ],
       "explication": "Le diamant est du carbone pur dont les atomes sont disposés en réseau cristallin très rigide. Le graphite est aussi du carbone."
@@ -1527,26 +1527,26 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "Les baleines sont des mammifères : elles respirent de l'air avec des poumons et remontent à la surface par un évent."
     },
     {
       "id": "cg81",
-      "text": "L'or est plus dense que l'argent.",
+      "text": "L'argent est plus dense que l'or.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Vrai"
         },
         {
-          "text": "Faux"
+          "text": "Faux",
+          "correct": true
         }
       ],
       "explication": "L'or a une masse volumique d'environ 19,3 g/cm³, contre environ 10,5 pour l'argent : il est presque deux fois plus dense."
@@ -2290,11 +2290,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Les objets hauts et pointus attirent la foudre : l'Empire State Building est touché une vingtaine de fois par an."
@@ -2305,11 +2305,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "C'est un mythe : l'imagerie cérébrale montre que presque toutes les régions du cerveau servent, à des moments différents."
@@ -3040,11 +3040,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "Les requins sont des poissons cartilagineux : ils respirent par des branchies et pondent des œufs ou donnent naissance à des petits sans les allaiter."

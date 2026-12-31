@@ -376,11 +376,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Faux",
-          "correct": true
+          "text": "Vrai"
         },
         {
-          "text": "Vrai"
+          "text": "Faux",
+          "correct": true
         }
       ],
       "explication": "Les baleines sont des mammifères : elles respirent par des poumons, allaitent leurs petits et sont à sang chaud."
@@ -1518,11 +1518,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "Les champignons forment un règne à part : sans chlorophylle, ils se nourrissent de matière organique, un peu comme les animaux."
@@ -1533,11 +1533,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "Un virus n'a ni cellule ni métabolisme propre ; il ne se multiplie qu'en détournant la machinerie d'une cellule hôte."
@@ -1548,11 +1548,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Un sismographe enregistre les vibrations du sol lors d'un séisme ; la magnitude se calcule à partir de ces enregistrements."
@@ -1578,11 +1578,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "L'ozone de la stratosphère absorbe une grande partie des UV-B et UV-C, nocifs pour les êtres vivants (cancers de la peau, cataracte)."
@@ -2224,11 +2224,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Faux"
-        },
-        {
           "text": "Vrai",
           "correct": true
+        },
+        {
+          "text": "Faux"
         }
       ],
       "explication": "Une révolution complète dure environ 365,25 jours : d'où une année bissextile tous les quatre ans pour compenser."
@@ -2354,7 +2354,7 @@
           "text": "Le cachalot"
         }
       ],
-      "explication": "La baleine bleue peut dépasser 25 m et 150 tonnes : c'est le plus grand animal connu ayant jamais vécu."
+      "explication": "La baleine bleue peut atteindre environ 30 m et 150 tonnes : c'est le plus grand animal connu ayant jamais vécu."
     },
     {
       "id": "sn116",
@@ -2412,11 +2412,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "Elles ont huit pattes et deux parties du corps : ce sont des arachnides. Un insecte a six pattes et trois parties."
@@ -2965,35 +2965,35 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "Elles voient, parfois très bien ; beaucoup s'orientent en plus la nuit grâce à l'écholocation."
     },
     {
       "id": "sn145",
-      "text": "Lequel de ces animaux est un marsupial ?",
-      "seconds": 15,
+      "text": "Qu'est-ce qu'un lichen ?",
+      "seconds": 20,
       "choices": [
         {
-          "text": "Le lapin"
+          "text": "Une plante à fleurs"
         },
         {
-          "text": "L'écureuil"
-        },
-        {
-          "text": "Le hérisson"
-        },
-        {
-          "text": "Le kangourou",
+          "text": "Champignon + algue en symbiose",
           "correct": true
+        },
+        {
+          "text": "Une mousse"
+        },
+        {
+          "text": "Une algue brune"
         }
       ],
-      "explication": "Les marsupiaux comme le kangourou terminent le développement de leur petit dans une poche ventrale."
+      "explication": "Un lichen est une symbiose entre un champignon et une algue (ou une cyanobactérie) : le champignon abrite l'algue, qui fabrique des sucres par photosynthèse."
     },
     {
       "id": "sn146",
@@ -3346,11 +3346,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "Les stalactites pendent du plafond des grottes ; celles qui montent depuis le sol sont des stalagmites."

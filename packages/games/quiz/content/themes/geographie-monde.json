@@ -7,15 +7,15 @@
   "questions": [
     {
       "id": "gm01",
-      "text": "Le Nil se jette dans la mer Méditerranée.",
+      "text": "Le Nil se jette dans la mer Rouge.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Vrai"
         },
         {
-          "text": "Faux"
+          "text": "Faux",
+          "correct": true
         }
       ],
       "explication": "Le Nil coule vers le nord sur environ 6 650 km et se jette dans la Méditerranée en formant un vaste delta, près d'Alexandrie."
@@ -321,11 +321,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "La capitale turque est Ankara, choisie en 1923 par Atatürk. Istanbul est la plus grande ville mais n'est plus capitale depuis la fin de l'Empire ottoman."
@@ -1006,11 +1006,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Le Sahara couvre environ 9 millions de km². Seuls l'Antarctique et l'Arctique, deux déserts froids, sont plus vastes."
@@ -1698,11 +1698,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Le Canada couvre environ 9,98 millions de km², contre 9,83 millions pour les États-Unis, eaux intérieures comprises."
@@ -2798,11 +2798,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "L'Islande est à cheval sur la dorsale médio-atlantique, où les plaques s'écartent : d'où ses nombreux volcans et geysers."
@@ -2813,11 +2813,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "La Suisse n'est pas membre de l'UE. Elle est liée à elle par des accords bilatéraux et fait partie de l'espace Schengen."

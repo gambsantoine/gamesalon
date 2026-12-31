@@ -51,11 +51,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "C'est l'inverse : le Minotaure a une tête de taureau sur un corps d'homme. Il est né de l'union de Pasiphaé et d'un taureau."
@@ -131,11 +131,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Odin a sacrifié un œil à Mímir en échange d'une gorgée à sa source de sagesse. C'est pourquoi on le représente borgne."
@@ -175,11 +175,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "C'est l'inverse : lors de la Titanomachie, Zeus et les Olympiens battent les Titans, qui sont enfermés dans le Tartare."
@@ -1695,15 +1695,15 @@
     },
     {
       "id": "my79",
-      "text": "Dans la mythologie nordique, Thor est le fils d'Odin.",
+      "text": "Dans la mythologie nordique, Thor est le fils de Loki.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
+          "text": "Faux",
           "correct": true
         },
         {
-          "text": "Faux"
+          "text": "Vrai"
         }
       ],
       "explication": "Thor est le fils d'Odin et de la géante Jörd. Il protège les dieux et les hommes contre les géants."
@@ -2247,11 +2247,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Quand Persée décapite Méduse, le cheval ailé Pégase surgit de son cou, avec Chrysaor : leur père est Poséidon."
@@ -2341,11 +2341,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Loki a eu avec la géante Angrboda trois monstres : le loup Fenrir, le serpent Jörmungand et Hel, reine des morts."
@@ -2981,11 +2981,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "Héraclès est le nom grec du héros. Hercule en est la version romaine, comme Jupiter pour Zeus."
@@ -3067,11 +3067,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "Le Grand Sphinx a un corps de lion couché et une tête humaine. Il date d'environ 2500 av. J.-C., sous le règne de Khéphren."

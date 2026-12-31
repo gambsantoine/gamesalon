@@ -1,0 +1,2658 @@
+{
+  "id": "inventions-decouvertes",
+  "name": "Inventions et découvertes",
+  "emoji": "💡",
+  "hue": 90,
+  "category": "Sciences et nature",
+  "questions": [
+    {
+      "id": "inv001",
+      "text": "Qui a conçu le moteur qui porte son nom en 1893 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Rudolf Diesel",
+          "correct": true
+        },
+        {
+          "text": "Étienne Lenoir"
+        },
+        {
+          "text": "Nicolaus Otto"
+        },
+        {
+          "text": "Gottlieb Daimler"
+        }
+      ],
+      "explication": "Rudolf Diesel conçoit un moteur à combustion à allumage par compression, plus efficace que le moteur à essence."
+    },
+    {
+      "id": "inv002",
+      "text": "Quels animaux sont les premiers passagers d'une montgolfière en 1783 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Un chat et un chien"
+        },
+        {
+          "text": "Un singe et un perroquet"
+        },
+        {
+          "text": "Un mouton, un canard et un coq",
+          "correct": true
+        }
+      ],
+      "explication": "Le 19 septembre 1783, à Versailles, devant Louis XVI, le mouton, le canard et le coq s'élèvent pendant huit minutes."
+    },
+    {
+      "id": "inv003",
+      "text": "Quel avion de ligne supersonique a été développé par la France et le Royaume-Uni ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Boeing 747"
+        },
+        {
+          "text": "Le Concorde",
+          "correct": true
+        },
+        {
+          "text": "Le Tupolev Tu-144"
+        }
+      ],
+      "explication": "Le Concorde, en service de 1976 à 2003, traversait l'Atlantique en environ trois heures et demie à plus de deux fois la vitesse du son."
+    },
+    {
+      "id": "inv004",
+      "text": "Qui a inventé le téléphone portable en 1973 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Nokia"
+        },
+        {
+          "text": "Bill Gates"
+        },
+        {
+          "text": "Steve Jobs"
+        },
+        {
+          "text": "Martin Cooper, chez Motorola",
+          "correct": true
+        }
+      ],
+      "explication": "Martin Cooper passe le premier appel d'un portable depuis une rue de New York, en 1973."
+    },
+    {
+      "id": "inv005",
+      "text": "Quelle cité antique a fourni la pierre qui permit à Champollion de déchiffrer les hiéroglyphes ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Memphis"
+        },
+        {
+          "text": "Rosette",
+          "correct": true
+        },
+        {
+          "text": "Thèbes"
+        },
+        {
+          "text": "Alexandrie"
+        }
+      ],
+      "explication": "La pierre de Rosette, découverte en 1799, porte le même texte en trois écritures. Champollion déchiffre les hiéroglyphes en 1822."
+    },
+    {
+      "id": "inv006",
+      "text": "Quelle civilisation a inventé la roue vers 3500 av. J.-C. ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La Mésopotamie",
+          "correct": true
+        },
+        {
+          "text": "L'Égypte"
+        },
+        {
+          "text": "La Chine"
+        }
+      ],
+      "explication": "La roue est d'abord utilisée par les potiers puis par les chars en Mésopotamie ; elle n'est pas utilisée dans toutes les civilisations."
+    },
+    {
+      "id": "inv007",
+      "text": "Quel astronome américain a découvert Pluton en 1930 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Carl Sagan"
+        },
+        {
+          "text": "Percival Lowell"
+        },
+        {
+          "text": "Clyde Tombaugh",
+          "correct": true
+        },
+        {
+          "text": "Edwin Hubble"
+        }
+      ],
+      "explication": "Tombaugh a repéré Pluton sur des photos de l'observatoire Lowell. L'objet est reclassé en planète naine en 2006."
+    },
+    {
+      "id": "inv008",
+      "text": "Quel Français a inventé la conserve alimentaire ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Auguste Escoffier"
+        },
+        {
+          "text": "Louis Pasteur"
+        },
+        {
+          "text": "Nicolas Appert",
+          "correct": true
+        },
+        {
+          "text": "Denis Papin"
+        }
+      ],
+      "explication": "Appert, confiseur, met au point au début du XIXe siècle la conservation des aliments en bocaux chauffés, appelée « appertisation »."
+    },
+    {
+      "id": "inv009",
+      "text": "Quel mathématicien britannique a conçu la machine analytique au XIXe siècle ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Charles Babbage",
+          "correct": true
+        },
+        {
+          "text": "George Boole"
+        },
+        {
+          "text": "Isaac Newton"
+        },
+        {
+          "text": "Alan Turing"
+        }
+      ],
+      "explication": "Babbage a dessiné dès 1837 une machine à cartes perforées, ancêtre de l'ordinateur, que son époque n'a pas pu construire."
+    },
+    {
+      "id": "inv010",
+      "text": "Quelle entreprise d'armes a commercialisé la première machine à écrire en 1873 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Underwood"
+        },
+        {
+          "text": "Remington",
+          "correct": true
+        },
+        {
+          "text": "Singer"
+        },
+        {
+          "text": "Olivetti"
+        }
+      ],
+      "explication": "Remington, fabricant d'armes, a commercialisé la machine à écrire à clavier QWERTY en 1873 ; la disposition des lettres évitait que les barres ne se coincent."
+    },
+    {
+      "id": "inv011",
+      "text": "Lesquelles de ces réalisations sont dues à Pasteur ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le vaccin contre la rage",
+          "correct": true
+        },
+        {
+          "text": "La pasteurisation",
+          "correct": true
+        },
+        {
+          "text": "Le vaccin contre le charbon",
+          "correct": true
+        },
+        {
+          "text": "La pénicilline"
+        },
+        {
+          "text": "Les rayons X"
+        },
+        {
+          "text": "Le stéthoscope"
+        }
+      ],
+      "explication": "Pasteur a mis au point la pasteurisation et des vaccins contre la rage et le charbon ; Fleming a découvert la pénicilline."
+    },
+    {
+      "id": "inv012",
+      "text": "Quelle locomotive de Stephenson remporte les essais de Rainhill en 1829 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La Flèche"
+        },
+        {
+          "text": "La Locomotion"
+        },
+        {
+          "text": "Le Puffing Billy"
+        },
+        {
+          "text": "La Rocket",
+          "correct": true
+        }
+      ],
+      "explication": "La Rocket atteint environ 48 km/h et lance le chemin de fer en Grande-Bretagne."
+    },
+    {
+      "id": "inv013",
+      "text": "Quel mathématicien britannique est l'un des pères de l'informatique ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Isaac Newton"
+        },
+        {
+          "text": "Alan Turing",
+          "correct": true
+        },
+        {
+          "text": "Charles Babbage"
+        },
+        {
+          "text": "George Boole"
+        }
+      ],
+      "explication": "Turing propose en 1936 la « machine de Turing » et contribue à déchiffrer le code Enigma pendant la Seconde Guerre mondiale."
+    },
+    {
+      "id": "inv014",
+      "text": "Lesquels de ces moyens de transport utilisent la vapeur ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "La draisienne"
+        },
+        {
+          "text": "La locomotive",
+          "correct": true
+        },
+        {
+          "text": "Le fardier de Cugnot",
+          "correct": true
+        },
+        {
+          "text": "La montgolfière"
+        }
+      ],
+      "explication": "La locomotive et le fardier de Cugnot fonctionnent à la vapeur ; la draisienne se propulse à pied, la montgolfière à air chaud."
+    },
+    {
+      "id": "inv015",
+      "text": "Quel pape a instauré le calendrier utilisé aujourd'hui en 1582 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Grégoire XIII",
+          "correct": true
+        },
+        {
+          "text": "Léon X"
+        },
+        {
+          "text": "Pie XII"
+        },
+        {
+          "text": "Jules César"
+        }
+      ],
+      "explication": "Le calendrier grégorien corrige les erreurs du calendrier julien ; la France l'adopte dès décembre 1582, l'Angleterre en 1752."
+    },
+    {
+      "id": "inv016",
+      "text": "Quel pionnier brésilien a volé avec le 14-bis à Paris en 1906 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Louis Blériot"
+        },
+        {
+          "text": "Clément Ader"
+        },
+        {
+          "text": "Henri Farman"
+        },
+        {
+          "text": "Alberto Santos-Dumont",
+          "correct": true
+        }
+      ],
+      "explication": "Santos-Dumont décolle à Bagatelle le 23 octobre 1906 avec le 14-bis, premier vol d'un aéroplane homologué en Europe."
+    },
+    {
+      "id": "inv017",
+      "text": "Quel médecin allemand a découvert le bacille de la tuberculose en 1882 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Paul Ehrlich"
+        },
+        {
+          "text": "Wilhelm Röntgen"
+        },
+        {
+          "text": "Robert Koch",
+          "correct": true
+        },
+        {
+          "text": "Louis Pasteur"
+        }
+      ],
+      "explication": "Koch reçoit le Nobel de médecine en 1905. Il avait déjà identifié le bacille du charbon puis celui du choléra."
+    },
+    {
+      "id": "inv018",
+      "text": "Quel astronome suédois a donné son nom à une échelle de température ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "André Ampère"
+        },
+        {
+          "text": "Daniel Fahrenheit"
+        },
+        {
+          "text": "Anders Celsius",
+          "correct": true
+        },
+        {
+          "text": "Lord Kelvin"
+        }
+      ],
+      "explication": "Anders Celsius propose en 1742 une échelle centésimale ; il avait d'abord mis 100 pour la congélation et 0 pour l'ébullition."
+    },
+    {
+      "id": "inv019",
+      "text": "Quel baron allemand a inventé la draisienne en 1817 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Carl Benz"
+        },
+        {
+          "text": "Gottlieb Daimler"
+        },
+        {
+          "text": "Pierre Michaux"
+        },
+        {
+          "text": "Karl von Drais",
+          "correct": true
+        }
+      ],
+      "explication": "La draisienne, ancêtre du vélo, n'avait pas de pédales : le cycliste se propulsait en poussant sur le sol avec ses pieds."
+    },
+    {
+      "id": "inv020",
+      "text": "Que désigne le code « · · · – – – · · · » en morse ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "CQD"
+        },
+        {
+          "text": "SOS",
+          "correct": true
+        },
+        {
+          "text": "Mayday"
+        },
+        {
+          "text": "HELP"
+        }
+      ],
+      "explication": "SOS est adopté comme signal de détresse international en 1906 car il est facile à émettre et à reconnaître."
+    },
+    {
+      "id": "inv021",
+      "text": "Quel physicien français a inventé le cohéreur, détecteur d'ondes radio ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Édouard Branly",
+          "correct": true
+        },
+        {
+          "text": "Henri Becquerel"
+        },
+        {
+          "text": "Étienne-Jules Marey"
+        },
+        {
+          "text": "Gustave Eiffel"
+        }
+      ],
+      "explication": "Branly met au point en 1890 le cohéreur, détecteur d'ondes utilisé par Marconi : c'est une étape vers la radio."
+    },
+    {
+      "id": "inv022",
+      "text": "Lesquelles de ces inventions sont dues à des femmes ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le téléphone"
+        },
+        {
+          "text": "Le lave-vaisselle",
+          "correct": true
+        },
+        {
+          "text": "L'ampoule"
+        },
+        {
+          "text": "Le Kevlar",
+          "correct": true
+        },
+        {
+          "text": "La dynamite"
+        },
+        {
+          "text": "L'essuie-glace",
+          "correct": true
+        }
+      ],
+      "explication": "Josephine Cochrane (lave-vaisselle, 1886), Mary Anderson (essuie-glace, 1903) et Stephanie Kwolek (Kevlar, 1965) sont des inventrices."
+    },
+    {
+      "id": "inv023",
+      "text": "Lesquelles de ces inventions sont inspirées de la nature ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le Velcro",
+          "correct": true
+        },
+        {
+          "text": "La boussole"
+        },
+        {
+          "text": "Le Shinkansen",
+          "correct": true
+        },
+        {
+          "text": "Le paratonnerre"
+        }
+      ],
+      "explication": "Le Velcro s'inspire de la bardane, et le Shinkansen 500 du bec du martin-pêcheur."
+    },
+    {
+      "id": "inv024",
+      "text": "Lesquels de ces objets servent à s'orienter ou à se repérer en mer ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "La boussole",
+          "correct": true
+        },
+        {
+          "text": "Le sextant",
+          "correct": true
+        },
+        {
+          "text": "Le baromètre"
+        },
+        {
+          "text": "Le microscope"
+        },
+        {
+          "text": "Le stéthoscope"
+        },
+        {
+          "text": "Le chronomètre de marine",
+          "correct": true
+        }
+      ],
+      "explication": "Boussole, sextant et chronomètre de marine ont guidé les navigateurs ; le baromètre prévoit seulement le temps."
+    },
+    {
+      "id": "inv025",
+      "text": "Quel matériau, mis au point en 1907, est le premier plastique synthétique ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le téflon"
+        },
+        {
+          "text": "Le polystyrène"
+        },
+        {
+          "text": "La bakélite",
+          "correct": true
+        },
+        {
+          "text": "Le nylon"
+        }
+      ],
+      "explication": "Léo Baekeland invente la bakélite, plastique isolant utilisé pour les téléphones, les radios et de nombreux objets du quotidien."
+    },
+    {
+      "id": "inv026",
+      "text": "Quel Français a fabriqué la première machine à coudre en 1830 ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Nicolas Appert"
+        },
+        {
+          "text": "Barthélemy Thimonnier",
+          "correct": true
+        }
+      ],
+      "explication": "Thimonnier, tailleur de Saint-Étienne, conçoit une machine à coudre en bois ; ses ateliers sont détruits par des ouvriers qui craignent pour leur emploi."
+    },
+    {
+      "id": "inv027",
+      "text": "Que calcule le mécanisme d'Anticythère, retrouvé dans une épave grecque ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Les vents"
+        },
+        {
+          "text": "La position des astres",
+          "correct": true
+        },
+        {
+          "text": "Les distances sur mer"
+        }
+      ],
+      "explication": "Cet engrenage antique, daté d'environ 100 av. J.-C., prévoyait les éclipses et les positions de la Lune et du Soleil."
+    },
+    {
+      "id": "inv028",
+      "text": "Quel instrument inventé par Laennec écoute le cœur et les poumons ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le thermomètre"
+        },
+        {
+          "text": "Le microscope"
+        },
+        {
+          "text": "Le sphygmomanomètre"
+        },
+        {
+          "text": "Le stéthoscope",
+          "correct": true
+        }
+      ],
+      "explication": "René Laennec invente le stéthoscope en 1816 avec un simple cylindre de papier roulé, pour ausculter une patiente."
+    },
+    {
+      "id": "inv029",
+      "text": "Quel moine a étudié l'hérédité avec des pois ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Louis Pasteur"
+        },
+        {
+          "text": "Gregor Mendel",
+          "correct": true
+        },
+        {
+          "text": "Francis Crick"
+        },
+        {
+          "text": "Charles Darwin"
+        }
+      ],
+      "explication": "Mendel, moine augustin morave, croise des pois dans son jardin dès 1856. Ses lois sont redécouvertes vers 1900."
+    },
+    {
+      "id": "inv030",
+      "text": "Qui a fait breveter la première automobile à moteur à essence en 1886 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Karl Benz",
+          "correct": true
+        },
+        {
+          "text": "Henry Ford"
+        },
+        {
+          "text": "Louis Renault"
+        }
+      ],
+      "explication": "Benz dépose son brevet pour la Motorwagen en janvier 1886 ; sa femme Bertha effectue le premier long trajet en 1888."
+    },
+    {
+      "id": "inv031",
+      "text": "Lesquelles de ces inventions sont d'Edison ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "La dynamite"
+        },
+        {
+          "text": "Le kinétoscope",
+          "correct": true
+        },
+        {
+          "text": "Le paratonnerre"
+        },
+        {
+          "text": "Le téléphone"
+        },
+        {
+          "text": "Le phonographe",
+          "correct": true
+        },
+        {
+          "text": "L'ampoule perfectionnée",
+          "correct": true
+        }
+      ],
+      "explication": "Edison a perfectionné l'ampoule, inventé le phonographe et conçu un kinétoscope ; le téléphone est de Bell, la dynamite de Nobel, le paratonnerre de Franklin."
+    },
+    {
+      "id": "inv032",
+      "text": "Quelle chimiste a réalisé la célèbre « photo 51 » de l'ADN ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Rosalind Franklin",
+          "correct": true
+        },
+        {
+          "text": "Marie Curie"
+        },
+        {
+          "text": "Barbara McClintock"
+        },
+        {
+          "text": "Dorothy Hodgkin"
+        }
+      ],
+      "explication": "La photo 51, cliché de diffraction de rayons X de l'ADN, a aidé Watson et Crick à établir la structure en double hélice en 1953."
+    },
+    {
+      "id": "inv033",
+      "text": "Qui a déposé en 1876 le brevet du téléphone ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Samuel Morse"
+        },
+        {
+          "text": "Guglielmo Marconi"
+        },
+        {
+          "text": "Thomas Edison"
+        },
+        {
+          "text": "Alexander Graham Bell",
+          "correct": true
+        }
+      ],
+      "explication": "Bell a déposé son brevet en février 1876 ; sa première phrase fut : « Monsieur Watson, venez ici, j'ai besoin de vous »."
+    },
+    {
+      "id": "inv034",
+      "text": "Quel savant grec a calculé la circonférence de la Terre ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Ératosthène",
+          "correct": true
+        },
+        {
+          "text": "Euclide"
+        }
+      ],
+      "explication": "Vers 240 av. J.-C., Ératosthène compare l'ombre d'un bâton à Alexandrie et à Syène, et estime la circonférence de la Terre avec une bonne précision."
+    },
+    {
+      "id": "inv035",
+      "text": "Quel médecin a découvert l'importance de se laver les mains avant les accouchements ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Louis Pasteur"
+        },
+        {
+          "text": "Ignace Semmelweis",
+          "correct": true
+        },
+        {
+          "text": "Robert Koch"
+        },
+        {
+          "text": "Joseph Lister"
+        }
+      ],
+      "explication": "Semmelweis, médecin hongrois, fait baisser la mortalité des mères en imposant le lavage des mains dans son service en 1847."
+    },
+    {
+      "id": "inv036",
+      "text": "Quel inventeur a donné son nom à l'unité de champ magnétique ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Georg Ohm"
+        },
+        {
+          "text": "Thomas Edison"
+        },
+        {
+          "text": "Nikola Tesla",
+          "correct": true
+        },
+        {
+          "text": "Michael Faraday"
+        }
+      ],
+      "explication": "Le tesla mesure l'intensité d'un champ magnétique. Tesla a aussi contribué à développer le courant alternatif et le moteur à induction."
+    },
+    {
+      "id": "inv037",
+      "text": "Dans quel pays la boussole a-t-elle été inventée ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La Grèce"
+        },
+        {
+          "text": "L'Italie"
+        },
+        {
+          "text": "La Chine",
+          "correct": true
+        }
+      ],
+      "explication": "Les Chinois ont utilisé la boussole magnétique dès les premiers siècles, d'abord pour orienter les bâtiments puis pour naviguer."
+    },
+    {
+      "id": "inv038",
+      "text": "Quel savant a proposé que la Terre tourne autour du Soleil en 1543 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Nicolas Copernic",
+          "correct": true
+        },
+        {
+          "text": "Tycho Brahe"
+        },
+        {
+          "text": "Johannes Kepler"
+        },
+        {
+          "text": "Galilée"
+        }
+      ],
+      "explication": "Copernic publie « Des révolutions des orbes célestes » en 1543, année de sa mort : il place le Soleil au centre de l'Univers connu."
+    },
+    {
+      "id": "inv039",
+      "text": "Quel ingénieur allemand a construit en 1941 le premier ordinateur programmable ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Konrad Zuse",
+          "correct": true
+        },
+        {
+          "text": "John von Neumann"
+        },
+        {
+          "text": "Charles Babbage"
+        },
+        {
+          "text": "Alan Turing"
+        }
+      ],
+      "explication": "Konrad Zuse achève le Z3 en 1941 à Berlin ; il fonctionnait avec des relais électromécaniques et un programme sur bande perforée."
+    },
+    {
+      "id": "inv040",
+      "text": "Lesquels de ces scientifiques ont reçu deux prix Nobel ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Marie Curie",
+          "correct": true
+        },
+        {
+          "text": "Pierre Curie"
+        },
+        {
+          "text": "Frederick Sanger",
+          "correct": true
+        },
+        {
+          "text": "Linus Pauling",
+          "correct": true
+        },
+        {
+          "text": "Albert Einstein"
+        },
+        {
+          "text": "Alexander Fleming"
+        }
+      ],
+      "explication": "Marie Curie (physique et chimie), Linus Pauling (chimie et paix) et Frederick Sanger (deux Nobel de chimie) sont doublement récompensés."
+    },
+    {
+      "id": "inv041",
+      "text": "Quel inventeur a créé le télégraphe électrique et un code célèbre ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Thomas Edison"
+        },
+        {
+          "text": "Alexander Bell"
+        },
+        {
+          "text": "Guglielmo Marconi"
+        },
+        {
+          "text": "Samuel Morse",
+          "correct": true
+        }
+      ],
+      "explication": "Samuel Morse et Alfred Vail mettent au point un code de points et de traits, transmis par télégraphe en 1844."
+    },
+    {
+      "id": "inv042",
+      "text": "Quel biologiste a découvert les groupes sanguins A, B et O en 1901 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Jonas Salk"
+        },
+        {
+          "text": "Karl Landsteiner",
+          "correct": true
+        },
+        {
+          "text": "Louis Pasteur"
+        },
+        {
+          "text": "Ivan Pavlov"
+        }
+      ],
+      "explication": "Landsteiner reçoit le Nobel de médecine en 1930 ; sa découverte a rendu les transfusions sanguines beaucoup plus sûres."
+    },
+    {
+      "id": "inv043",
+      "text": "Lesquelles de ces inventions datent du XXe siècle ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le transistor",
+          "correct": true
+        },
+        {
+          "text": "La boussole"
+        },
+        {
+          "text": "Le radar",
+          "correct": true
+        },
+        {
+          "text": "Le phonographe"
+        },
+        {
+          "text": "La machine à vapeur"
+        },
+        {
+          "text": "Le laser",
+          "correct": true
+        }
+      ],
+      "explication": "Le transistor (1947), le laser (1960) et le radar (années 1930) sont du XXe siècle."
+    },
+    {
+      "id": "inv044",
+      "text": "Quel Hongrois a inventé le célèbre casse-tête cubique en 1974 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Béla Bartók"
+        },
+        {
+          "text": "László Bíró"
+        },
+        {
+          "text": "Ernő Rubik",
+          "correct": true
+        },
+        {
+          "text": "János Bolyai"
+        }
+      ],
+      "explication": "Rubik, professeur d'architecture, a créé le cube pour expliquer les volumes à ses élèves. Il a mis un mois à résoudre son propre cube."
+    },
+    {
+      "id": "inv045",
+      "text": "Qui a ouvert en 1863 le premier métro du monde ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "New York"
+        },
+        {
+          "text": "Paris"
+        },
+        {
+          "text": "Berlin"
+        },
+        {
+          "text": "Londres",
+          "correct": true
+        }
+      ],
+      "explication": "Le métro de Londres ouvre le 10 janvier 1863 avec des trains à vapeur. Le métro de Paris ouvre en 1900."
+    },
+    {
+      "id": "inv046",
+      "text": "Lesquels de ces savants sont britanniques ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Louis Pasteur"
+        },
+        {
+          "text": "Galilée"
+        },
+        {
+          "text": "Isaac Newton",
+          "correct": true
+        },
+        {
+          "text": "Michael Faraday",
+          "correct": true
+        },
+        {
+          "text": "Charles Darwin",
+          "correct": true
+        },
+        {
+          "text": "Alessandro Volta"
+        }
+      ],
+      "explication": "Newton, Darwin et Faraday sont britanniques ; Galilée et Volta sont italiens, Pasteur français."
+    },
+    {
+      "id": "inv047",
+      "text": "Quel médecin britannique a mis au point le vaccin contre la variole en 1796 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Edward Jenner",
+          "correct": true
+        },
+        {
+          "text": "Alexander Fleming"
+        },
+        {
+          "text": "Louis Pasteur"
+        },
+        {
+          "text": "Robert Koch"
+        }
+      ],
+      "explication": "Jenner a remarqué que les trayeuses ayant eu la vaccine étaient protégées de la variole ; « vaccin » vient de « vacca », la vache en latin."
+    },
+    {
+      "id": "inv048",
+      "text": "Quel navigateur portugais atteint les Indes par la mer en 1498 ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Magellan"
+        },
+        {
+          "text": "Vasco de Gama",
+          "correct": true
+        }
+      ],
+      "explication": "Vasco de Gama contourne l'Afrique et arrive à Calicut en 1498."
+    },
+    {
+      "id": "inv049",
+      "text": "Quel médecin canadien a découvert l'insuline avec Charles Best ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "William Osler"
+        },
+        {
+          "text": "Frederick Banting",
+          "correct": true
+        },
+        {
+          "text": "Alexander Fleming"
+        },
+        {
+          "text": "Jonas Salk"
+        }
+      ],
+      "explication": "Banting et Best isolent l'insuline en 1921 : Banting reçoit le Nobel de médecine en 1923 avec Macleod."
+    },
+    {
+      "id": "inv050",
+      "text": "Quel prix Nobel de physique 1909 récompense la télégraphie sans fil ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Nikola Tesla"
+        },
+        {
+          "text": "Édouard Branly"
+        },
+        {
+          "text": "Guglielmo Marconi",
+          "correct": true
+        },
+        {
+          "text": "Heinrich Hertz"
+        }
+      ],
+      "explication": "Marconi partage le Nobel de 1909 avec Karl Braun. Il réalise une première liaison transatlantique en 1901."
+    },
+    {
+      "id": "inv051",
+      "text": "Quel inventeur a eu l'idée du Velcro en observant des fruits ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Percy Spencer"
+        },
+        {
+          "text": "George de Mestral",
+          "correct": true
+        },
+        {
+          "text": "Spencer Silver"
+        },
+        {
+          "text": "Roy Plunkett"
+        }
+      ],
+      "explication": "De retour de promenade, de Mestral observe au microscope les petits crochets de la bardane qui accrochent les poils de son chien."
+    },
+    {
+      "id": "inv052",
+      "text": "Qui a créé par hasard le four à micro-ondes ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Alexander Fleming"
+        },
+        {
+          "text": "Charles Goodyear"
+        },
+        {
+          "text": "Thomas Edison"
+        },
+        {
+          "text": "Percy Spencer",
+          "correct": true
+        }
+      ],
+      "explication": "Spencer, ingénieur chez Raytheon, a remarqué en 1945 qu'une barre de chocolat avait fondu dans sa poche près d'un radar."
+    },
+    {
+      "id": "inv053",
+      "text": "Quelle découverte est associée à la chute d'une pomme ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "La gravitation universelle",
+          "correct": true
+        },
+        {
+          "text": "La relativité"
+        }
+      ],
+      "explication": "Selon l'anecdote, la chute d'une pomme aurait fait comprendre à Newton que la force qui retient la Lune est celle qui fait tomber les objets."
+    },
+    {
+      "id": "inv054",
+      "text": "Lesquelles de ces planètes ont été découvertes à l'époque moderne ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Mars"
+        },
+        {
+          "text": "Neptune",
+          "correct": true
+        },
+        {
+          "text": "Saturne"
+        },
+        {
+          "text": "Uranus",
+          "correct": true
+        }
+      ],
+      "explication": "Uranus (1781) et Neptune (1846) ont été découvertes grâce au télescope ; Mars et Saturne sont visibles à l'œil nu."
+    },
+    {
+      "id": "inv055",
+      "text": "Qui a effectué la première traversée de l'Atlantique en solitaire sans escale, en 1927 ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Louis Blériot"
+        },
+        {
+          "text": "Charles Lindbergh",
+          "correct": true
+        }
+      ],
+      "explication": "Lindbergh relie New York à Paris en 33 heures aux commandes du « Spirit of St. Louis »."
+    },
+    {
+      "id": "inv056",
+      "text": "Quelle cuisinière américaine a inventé le cookie aux pépites de chocolat en 1938 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Rachel Ray"
+        },
+        {
+          "text": "Betty Crocker"
+        },
+        {
+          "text": "Ruth Wakefield",
+          "correct": true
+        },
+        {
+          "text": "Julia Child"
+        }
+      ],
+      "explication": "Ruth Wakefield, qui tenait l'auberge Toll House, a ajouté du chocolat coupé en morceaux à sa pâte à biscuits."
+    },
+    {
+      "id": "inv057",
+      "text": "Comment s'appelle le premier satellite artificiel français, lancé en 1965 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Astérix",
+          "correct": true
+        },
+        {
+          "text": "Obélix"
+        },
+        {
+          "text": "Spoutnik"
+        },
+        {
+          "text": "Explorer"
+        }
+      ],
+      "explication": "Le satellite Astérix est lancé le 26 novembre 1965 depuis Hammaguir, en Algérie, par une fusée Diamant, qui fait de la France la troisième puissance spatiale."
+    },
+    {
+      "id": "inv058",
+      "text": "Lesquelles de ces machines ont été dessinées par Léonard de Vinci ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Un téléphone"
+        },
+        {
+          "text": "Une ampoule"
+        },
+        {
+          "text": "Une imprimerie"
+        },
+        {
+          "text": "Un parachute",
+          "correct": true
+        },
+        {
+          "text": "Un char d'assaut",
+          "correct": true
+        },
+        {
+          "text": "Un hélicoptère",
+          "correct": true
+        }
+      ],
+      "explication": "Léonard de Vinci a dessiné des machines volantes, un char blindé et un parachute pyramidal au XVe siècle ; le parachute a été testé avec succès en 2000."
+    },
+    {
+      "id": "inv059",
+      "text": "Quel jouet est né en 1943 d'un ressort tombé d'une étagère ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Rubik's Cube"
+        },
+        {
+          "text": "La toupie"
+        },
+        {
+          "text": "Le Slinky",
+          "correct": true
+        },
+        {
+          "text": "Le yo-yo"
+        }
+      ],
+      "explication": "Richard James, ingénieur naval, voit un ressort « marcher » en tombant d'une étagère et en fait un jouet en 1945."
+    },
+    {
+      "id": "inv060",
+      "text": "Lesquelles de ces unités portent le nom d'un inventeur ou savant ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le volt",
+          "correct": true
+        },
+        {
+          "text": "Le watt",
+          "correct": true
+        },
+        {
+          "text": "Le mètre"
+        },
+        {
+          "text": "L'ampère",
+          "correct": true
+        },
+        {
+          "text": "Le gramme"
+        },
+        {
+          "text": "Le litre"
+        }
+      ],
+      "explication": "Watt, volt (Volta) et ampère (Ampère) portent un nom de savant ; mètre, litre et gramme viennent de mots grecs ou latins."
+    },
+    {
+      "id": "inv061",
+      "text": "Quelle plus ancienne photographie conservée date des années 1820 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Celle de Louis Daguerre"
+        },
+        {
+          "text": "Celle de Nicéphore Niépce",
+          "correct": true
+        },
+        {
+          "text": "Celle des frères Lumière"
+        },
+        {
+          "text": "Celle de Kodak"
+        }
+      ],
+      "explication": "Niépce a réalisé « Point de vue du Gras » vers 1826-1827, avec une pose de plusieurs heures."
+    },
+    {
+      "id": "inv062",
+      "text": "Quelle machine d'Edison enregistre et reproduit le son en 1877 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le phonographe",
+          "correct": true
+        },
+        {
+          "text": "Le magnétophone"
+        },
+        {
+          "text": "Le téléphone"
+        },
+        {
+          "text": "Le gramophone"
+        }
+      ],
+      "explication": "Le phonographe grave les sons sur un cylindre ; le gramophone de Berliner, qui utilise un disque plat, arrive ensuite."
+    },
+    {
+      "id": "inv063",
+      "text": "Lesquelles de ces inventions concernent la lumière ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "La dynamite"
+        },
+        {
+          "text": "L'ampoule électrique",
+          "correct": true
+        },
+        {
+          "text": "La photographie",
+          "correct": true
+        },
+        {
+          "text": "Le laser",
+          "correct": true
+        },
+        {
+          "text": "Le phonographe"
+        },
+        {
+          "text": "Le stéthoscope"
+        }
+      ],
+      "explication": "Ampoule, laser et photographie exploitent la lumière ; le phonographe enregistre le son, la dynamite explose, le stéthoscope écoute le corps."
+    },
+    {
+      "id": "inv064",
+      "text": "Quel inventeur hongrois a mis au point le stylo à bille ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Lewis Waterman"
+        },
+        {
+          "text": "Marcel Bich"
+        },
+        {
+          "text": "Ernő Rubik"
+        },
+        {
+          "text": "László Bíró",
+          "correct": true
+        }
+      ],
+      "explication": "Bíró dépose son brevet en 1938 : il remplaçait les plumes à encre par une bille qui roule dans une encre épaisse."
+    },
+    {
+      "id": "inv065",
+      "text": "Dans quel pays le papier a-t-il été inventé ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "L'Égypte"
+        },
+        {
+          "text": "La Chine",
+          "correct": true
+        },
+        {
+          "text": "L'Inde"
+        },
+        {
+          "text": "La Perse"
+        }
+      ],
+      "explication": "Le papier est attribué à Cai Lun, fonctionnaire chinois, vers l'an 105 ; il se diffuse en Europe via le monde arabe."
+    },
+    {
+      "id": "inv066",
+      "text": "Qui a traversé la Manche en avion le 25 juillet 1909 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Louis Blériot",
+          "correct": true
+        },
+        {
+          "text": "Alberto Santos-Dumont"
+        },
+        {
+          "text": "Henri Farman"
+        },
+        {
+          "text": "Clément Ader"
+        }
+      ],
+      "explication": "Blériot relie Calais à Douvres en 37 minutes avec son monoplan Blériot XI, et remporte le prix du Daily Mail."
+    },
+    {
+      "id": "inv067",
+      "text": "Quelle entreprise a commercialisé les Post-it ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Xerox"
+        },
+        {
+          "text": "3M",
+          "correct": true
+        },
+        {
+          "text": "IBM"
+        }
+      ],
+      "explication": "Les Post-it sont nés d'une colle trop faible, mise au point par Spencer Silver ; Art Fry l'a utilisée pour garder sa place dans son recueil de chants."
+    },
+    {
+      "id": "inv068",
+      "text": "Lesquelles de ces inventions mesurent le temps ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le baromètre"
+        },
+        {
+          "text": "L'horloge à pendule",
+          "correct": true
+        },
+        {
+          "text": "Le chronomètre de marine",
+          "correct": true
+        },
+        {
+          "text": "La boussole"
+        },
+        {
+          "text": "Le sablier",
+          "correct": true
+        },
+        {
+          "text": "Le sextant"
+        }
+      ],
+      "explication": "L'horloge à pendule, le chronomètre de marine et le sablier mesurent le temps ; boussole, baromètre et sextant servent à s'orienter ou à mesurer la pression."
+    },
+    {
+      "id": "inv069",
+      "text": "Quel pionnier a inventé le basket-ball en 1891 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Walter Camp"
+        },
+        {
+          "text": "George Mikan"
+        },
+        {
+          "text": "James Naismith",
+          "correct": true
+        },
+        {
+          "text": "Michael Jordan"
+        }
+      ],
+      "explication": "Naismith, professeur d'éducation physique, a fixé deux paniers de pêches sur les balcons d'un gymnase pour occuper ses élèves en hiver."
+    },
+    {
+      "id": "inv070",
+      "text": "Quel comte allemand a donné son nom aux grands dirigeables rigides ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Alberto Santos-Dumont"
+        },
+        {
+          "text": "Gustave Eiffel"
+        },
+        {
+          "text": "Henri Giffard"
+        },
+        {
+          "text": "Ferdinand von Zeppelin",
+          "correct": true
+        }
+      ],
+      "explication": "Le premier Zeppelin vole en 1900 au-dessus du lac de Constance ; la catastrophe du Hindenburg, en 1937, met fin à l'aventure."
+    },
+    {
+      "id": "inv071",
+      "text": "Quel inventeur a perfectionné l'ascenseur avec un frein de sécurité en 1853 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Werner von Siemens"
+        },
+        {
+          "text": "Thomas Edison"
+        },
+        {
+          "text": "Gustave Eiffel"
+        },
+        {
+          "text": "Elisha Otis",
+          "correct": true
+        }
+      ],
+      "explication": "Otis démontre en 1854, devant la foule, que son frein bloque l'ascenseur même si le câble casse, ce qui rend possibles les gratte-ciel."
+    },
+    {
+      "id": "inv072",
+      "text": "Quelle planète a été découverte d'abord par le calcul ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Neptune",
+          "correct": true
+        },
+        {
+          "text": "Uranus"
+        },
+        {
+          "text": "Saturne"
+        },
+        {
+          "text": "Mars"
+        }
+      ],
+      "explication": "Urbain Le Verrier calcule la position de Neptune, observée en 1846 par Johann Galle à Berlin."
+    },
+    {
+      "id": "inv073",
+      "text": "Quel instrument Evangelista Torricelli a-t-il inventé en 1643 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le microscope"
+        },
+        {
+          "text": "Le thermomètre"
+        },
+        {
+          "text": "Le baromètre",
+          "correct": true
+        },
+        {
+          "text": "Le sismographe"
+        }
+      ],
+      "explication": "Torricelli montre que la pression de l'air fait monter le mercure dans un tube : il invente le baromètre à mercure."
+    },
+    {
+      "id": "inv074",
+      "text": "Quel physicien est associé à l'expérience d'un chat dans une boîte ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Max Planck"
+        },
+        {
+          "text": "Erwin Schrödinger",
+          "correct": true
+        },
+        {
+          "text": "Niels Bohr"
+        },
+        {
+          "text": "Albert Einstein"
+        }
+      ],
+      "explication": "Schrödinger imagine ce paradoxe en 1935 pour montrer les limites de l'interprétation de la mécanique quantique."
+    },
+    {
+      "id": "inv075",
+      "text": "Lesquelles de ces inventions viennent du Moyen Âge ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "L'horloge mécanique",
+          "correct": true
+        },
+        {
+          "text": "La photographie"
+        },
+        {
+          "text": "La machine à vapeur"
+        },
+        {
+          "text": "Les lunettes",
+          "correct": true
+        },
+        {
+          "text": "Le téléphone"
+        },
+        {
+          "text": "La pile électrique"
+        }
+      ],
+      "explication": "Les lunettes et les horloges mécaniques sont apparues en Europe au XIIIe siècle environ."
+    },
+    {
+      "id": "inv076",
+      "text": "Quel pharmacien d'Atlanta a inventé le Coca-Cola en 1886 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Louis Pasteur"
+        },
+        {
+          "text": "Milton Hershey"
+        },
+        {
+          "text": "Henry Heinz"
+        },
+        {
+          "text": "John Pemberton",
+          "correct": true
+        }
+      ],
+      "explication": "Pemberton a conçu son sirop comme un remède, puis le Coca-Cola est vendu comme boisson fraîche. Asa Candler rachète la formule."
+    },
+    {
+      "id": "inv077",
+      "text": "Quel industriel suédois a inventé la dynamite ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Alfred Nobel",
+          "correct": true
+        },
+        {
+          "text": "Anders Celsius"
+        }
+      ],
+      "explication": "Nobel brevète la dynamite en 1867 ; sa fortune a financé les prix Nobel, décernés depuis 1901."
+    },
+    {
+      "id": "inv078",
+      "text": "Quel oiseau a inspiré l'avant des trains Shinkansen japonais ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le faucon"
+        },
+        {
+          "text": "Le martin-pêcheur",
+          "correct": true
+        },
+        {
+          "text": "Le colibri"
+        },
+        {
+          "text": "L'aigle"
+        }
+      ],
+      "explication": "Le nez du Shinkansen 500 s'inspire du bec du martin-pêcheur, qui réduit le bruit et améliore la pénétration dans l'air."
+    },
+    {
+      "id": "inv079",
+      "text": "Quelle chienne a été le premier être vivant à orbiter autour de la Terre ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Pavlova"
+        },
+        {
+          "text": "Strelka"
+        },
+        {
+          "text": "Laïka",
+          "correct": true
+        },
+        {
+          "text": "Belka"
+        }
+      ],
+      "explication": "Laïka est envoyée à bord de Spoutnik 2 en novembre 1957. Elle ne devait pas revenir sur Terre."
+    },
+    {
+      "id": "inv080",
+      "text": "Lesquels de ces navigateurs sont associés aux grandes découvertes ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Neil Armstrong"
+        },
+        {
+          "text": "Christophe Colomb",
+          "correct": true
+        },
+        {
+          "text": "Magellan",
+          "correct": true
+        },
+        {
+          "text": "Youri Gagarine"
+        },
+        {
+          "text": "Vasco de Gama",
+          "correct": true
+        },
+        {
+          "text": "Jacques Cousteau"
+        }
+      ],
+      "explication": "Colomb, Magellan et Vasco de Gama ont exploré les océans au XVe-XVIe siècle ; Gagarine et Armstrong sont des astronautes, Cousteau un explorateur sous-marin."
+    },
+    {
+      "id": "inv081",
+      "text": "Quel astronome danois a observé précisément les planètes sans télescope ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Tycho Brahe",
+          "correct": true
+        },
+        {
+          "text": "Galilée"
+        },
+        {
+          "text": "Johannes Kepler"
+        },
+        {
+          "text": "Nicolas Copernic"
+        }
+      ],
+      "explication": "Les mesures de Tycho Brahe, très précises, ont permis à son assistant Kepler de formuler les lois du mouvement des planètes."
+    },
+    {
+      "id": "inv082",
+      "text": "Lesquelles de ces inventions sont chinoises ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "La poudre à canon",
+          "correct": true
+        },
+        {
+          "text": "Le papier",
+          "correct": true
+        },
+        {
+          "text": "L'horloge à balancier"
+        },
+        {
+          "text": "Le thermomètre"
+        },
+        {
+          "text": "Les lunettes"
+        },
+        {
+          "text": "La boussole",
+          "correct": true
+        }
+      ],
+      "explication": "Papier, boussole, poudre à canon et imprimerie sont les « quatre grandes inventions » chinoises ; les trois autres sont apparues en Europe."
+    },
+    {
+      "id": "inv083",
+      "text": "Qui a inventé le paratonnerre ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Alessandro Volta"
+        },
+        {
+          "text": "Michael Faraday"
+        },
+        {
+          "text": "Isaac Newton"
+        },
+        {
+          "text": "Benjamin Franklin",
+          "correct": true
+        }
+      ],
+      "explication": "Franklin propose le paratonnerre vers 1752 après avoir montré que la foudre est un phénomène électrique."
+    },
+    {
+      "id": "inv084",
+      "text": "Lesquels de ces savants sont italiens ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Galilée",
+          "correct": true
+        },
+        {
+          "text": "Evangelista Torricelli",
+          "correct": true
+        },
+        {
+          "text": "Isaac Newton"
+        },
+        {
+          "text": "Charles Darwin"
+        },
+        {
+          "text": "Alessandro Volta",
+          "correct": true
+        },
+        {
+          "text": "Michael Faraday"
+        }
+      ],
+      "explication": "Galilée, Volta et Torricelli sont italiens ; Newton, Darwin et Faraday sont britanniques."
+    },
+    {
+      "id": "inv085",
+      "text": "Quelle grotte a été découverte en 1940 par des adolescents en Dordogne ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Niaux"
+        },
+        {
+          "text": "Altamira"
+        },
+        {
+          "text": "Lascaux",
+          "correct": true
+        },
+        {
+          "text": "Chauvet"
+        }
+      ],
+      "explication": "Quatre adolescents découvrent par hasard les peintures de Lascaux, datées d'environ 17 000 ans, qui sont fermées au public depuis 1963."
+    },
+    {
+      "id": "inv086",
+      "text": "Quel pionnier français a fait décoller l'Éole en 1890 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Louis Blériot"
+        },
+        {
+          "text": "Henri Giffard"
+        },
+        {
+          "text": "Clément Ader",
+          "correct": true
+        }
+      ],
+      "explication": "Ader parcourt environ 50 mètres sur son Éole, un avion à vapeur en forme de chauve-souris, le 9 octobre 1890."
+    },
+    {
+      "id": "inv087",
+      "text": "Quel problème le chronomètre de marine de John Harrison résout-il ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le calcul de la vitesse"
+        },
+        {
+          "text": "Le calcul de la longitude",
+          "correct": true
+        },
+        {
+          "text": "La détection des icebergs"
+        },
+        {
+          "text": "La prévision du vent"
+        }
+      ],
+      "explication": "Un chronomètre précis permet de comparer l'heure locale à celle du port de départ, ce qui donne la longitude."
+    },
+    {
+      "id": "inv088",
+      "text": "Lesquelles de ces inventions sont françaises ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "La dynamite"
+        },
+        {
+          "text": "Le cinématographe",
+          "correct": true
+        },
+        {
+          "text": "Le téléphone"
+        },
+        {
+          "text": "La montgolfière",
+          "correct": true
+        },
+        {
+          "text": "Le scaphandre autonome",
+          "correct": true
+        },
+        {
+          "text": "Le phonographe"
+        }
+      ],
+      "explication": "Les frères Lumière, Cousteau/Gagnan et les Montgolfier sont français ; Bell, Edison et Nobel viennent d'ailleurs."
+    },
+    {
+      "id": "inv089",
+      "text": "Lesquels de ces inventeurs sont américains ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Alfred Nobel"
+        },
+        {
+          "text": "Thomas Edison",
+          "correct": true
+        },
+        {
+          "text": "Benjamin Franklin",
+          "correct": true
+        },
+        {
+          "text": "Louis Pasteur"
+        },
+        {
+          "text": "Les frères Wright",
+          "correct": true
+        },
+        {
+          "text": "Johannes Gutenberg"
+        }
+      ],
+      "explication": "Edison, les frères Wright et Franklin sont américains ; Gutenberg est allemand, Pasteur français, Nobel suédois."
+    },
+    {
+      "id": "inv090",
+      "text": "Quel Lyonnais a mis au point un métier à tisser à cartes perforées ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Joseph-Marie Jacquard",
+          "correct": true
+        },
+        {
+          "text": "Barthélemy Thimonnier"
+        },
+        {
+          "text": "Louis Lumière"
+        },
+        {
+          "text": "Étienne-Jules Marey"
+        }
+      ],
+      "explication": "Le métier Jacquard (1801), piloté par des cartes perforées, a inspiré les premiers ordinateurs."
+    },
+    {
+      "id": "inv091",
+      "text": "Lesquelles de ces inventions sont japonaises ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le Velcro"
+        },
+        {
+          "text": "Le Walkman",
+          "correct": true
+        },
+        {
+          "text": "Les nouilles instantanées",
+          "correct": true
+        },
+        {
+          "text": "Le Shinkansen",
+          "correct": true
+        },
+        {
+          "text": "Le Téflon"
+        },
+        {
+          "text": "Le Post-it"
+        }
+      ],
+      "explication": "Sony (Walkman), Shinkansen et Momofuku Ando (nouilles instantanées) viennent du Japon ; Post-it est américain, Velcro suisse, Téflon américain."
+    },
+    {
+      "id": "inv092",
+      "text": "Lesquels de ces instruments servent à observer ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le télescope",
+          "correct": true
+        },
+        {
+          "text": "Le baromètre"
+        },
+        {
+          "text": "Le sismographe"
+        },
+        {
+          "text": "Le microscope",
+          "correct": true
+        },
+        {
+          "text": "Le thermomètre"
+        },
+        {
+          "text": "Le périscope",
+          "correct": true
+        }
+      ],
+      "explication": "Télescope, microscope et périscope servent à voir ; le baromètre, le thermomètre et le sismographe mesurent."
+    },
+    {
+      "id": "inv093",
+      "text": "Quel Français a inventé le fardier à vapeur en 1769 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Clément Ader"
+        },
+        {
+          "text": "Louis Renault"
+        },
+        {
+          "text": "Denis Papin"
+        },
+        {
+          "text": "Nicolas Cugnot",
+          "correct": true
+        }
+      ],
+      "explication": "Le fardier de Cugnot, tracteur à vapeur destiné à l'artillerie, est considéré comme l'un des premiers véhicules automobiles."
+    },
+    {
+      "id": "inv094",
+      "text": "Qui a lancé la première fusée à propergol liquide en 1926 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Robert Goddard",
+          "correct": true
+        },
+        {
+          "text": "Wernher von Braun"
+        },
+        {
+          "text": "Sergueï Korolev"
+        },
+        {
+          "text": "Constantin Tsiolkovski"
+        }
+      ],
+      "explication": "Robert Goddard, physicien américain, lance sa fusée en Nouvelle-Angleterre le 16 mars 1926 ; elle monte à environ 12 mètres."
+    },
+    {
+      "id": "inv095",
+      "text": "Quel inventeur a perfectionné l'ampoule en utilisant un filament de carbone en 1879 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Joseph Swan"
+        },
+        {
+          "text": "Thomas Edison",
+          "correct": true
+        },
+        {
+          "text": "Nikola Tesla"
+        },
+        {
+          "text": "Humphry Davy"
+        }
+      ],
+      "explication": "Edison teste des centaines de matériaux, dont le bambou, pour trouver un filament durable ; Joseph Swan avait fait des ampoules similaires en Angleterre."
+    },
+    {
+      "id": "inv096",
+      "text": "Lesquels de ces savants sont français ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Newton"
+        },
+        {
+          "text": "Pasteur",
+          "correct": true
+        },
+        {
+          "text": "Lavoisier",
+          "correct": true
+        },
+        {
+          "text": "Becquerel",
+          "correct": true
+        },
+        {
+          "text": "Galilée"
+        },
+        {
+          "text": "Einstein"
+        }
+      ],
+      "explication": "Pasteur, Lavoisier et Becquerel sont français ; Newton est anglais, Galilée italien, Einstein allemand puis suisse et américain."
+    },
+    {
+      "id": "inv097",
+      "text": "Quel chimiste français est surnommé le père de la chimie moderne ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Louis Pasteur"
+        },
+        {
+          "text": "Antoine Lavoisier",
+          "correct": true
+        }
+      ],
+      "explication": "Lavoisier énonce que « rien ne se perd, rien ne se crée, tout se transforme » ; il est guillotiné en 1794."
+    },
+    {
+      "id": "inv098",
+      "text": "Lesquelles de ces découvertes sont dues au hasard ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Les Post-it",
+          "correct": true
+        },
+        {
+          "text": "La pénicilline",
+          "correct": true
+        },
+        {
+          "text": "Le four à micro-ondes",
+          "correct": true
+        },
+        {
+          "text": "La montgolfière"
+        },
+        {
+          "text": "L'imprimerie"
+        },
+        {
+          "text": "Le téléphone"
+        }
+      ],
+      "explication": "La pénicilline (Fleming, 1928), le four à micro-ondes (Spencer) et les Post-it (Silver et Fry) sont nés de hasards heureux."
+    },
+    {
+      "id": "inv099",
+      "text": "Quel inventeur a découvert la vulcanisation du caoutchouc en 1839 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Henry Ford"
+        },
+        {
+          "text": "Michelin"
+        },
+        {
+          "text": "Charles Goodyear",
+          "correct": true
+        },
+        {
+          "text": "John Dunlop"
+        }
+      ],
+      "explication": "La vulcanisation, qui consiste à chauffer le caoutchouc avec du soufre, le rend stable et élastique ; elle est essentielle aux pneus."
+    },
+    {
+      "id": "inv100",
+      "text": "Lesquelles de ces inventions servent à communiquer à distance ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le parachute"
+        },
+        {
+          "text": "Le télégraphe",
+          "correct": true
+        },
+        {
+          "text": "La radio",
+          "correct": true
+        },
+        {
+          "text": "Le téléphone",
+          "correct": true
+        },
+        {
+          "text": "La locomotive"
+        },
+        {
+          "text": "Le thermomètre"
+        }
+      ],
+      "explication": "Télégraphe, téléphone et radio transmettent des messages à distance ; les autres inventions n'ont pas cet usage."
+    },
+    {
+      "id": "inv101",
+      "text": "Qui a inventé un système d'écriture en relief pour les aveugles ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Jean-Baptiste Lamarck"
+        },
+        {
+          "text": "Louis Braille",
+          "correct": true
+        },
+        {
+          "text": "Charles Barbier"
+        },
+        {
+          "text": "Valentin Haüy"
+        }
+      ],
+      "explication": "Louis Braille, aveugle depuis l'enfance, met au point son système à 15 ans, en 1825, à partir d'un code militaire."
+    },
+    {
+      "id": "inv102",
+      "text": "Lesquelles de ces découvertes sont de Newton ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Les lois du mouvement",
+          "correct": true
+        },
+        {
+          "text": "La décomposition de la lumière",
+          "correct": true
+        },
+        {
+          "text": "La gravitation universelle",
+          "correct": true
+        },
+        {
+          "text": "L'évolution"
+        },
+        {
+          "text": "La radioactivité"
+        },
+        {
+          "text": "La relativité"
+        }
+      ],
+      "explication": "Newton publie ses lois du mouvement et la gravitation en 1687, et montre que la lumière blanche se décompose avec un prisme."
+    },
+    {
+      "id": "inv103",
+      "text": "Lesquelles de ces découvertes sont de Marie Curie ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le radium",
+          "correct": true
+        },
+        {
+          "text": "Le polonium",
+          "correct": true
+        },
+        {
+          "text": "Les rayons X"
+        },
+        {
+          "text": "La pénicilline"
+        }
+      ],
+      "explication": "Marie Curie découvre le polonium (nommé d'après la Pologne) et le radium avec Pierre en 1898."
+    },
+    {
+      "id": "inv104",
+      "text": "Qui a perfectionné la machine à vapeur à partir de 1769 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "James Watt",
+          "correct": true
+        },
+        {
+          "text": "Thomas Newcomen"
+        },
+        {
+          "text": "Denis Papin"
+        },
+        {
+          "text": "George Stephenson"
+        }
+      ],
+      "explication": "Watt ajoute un condenseur séparé qui rend la machine bien plus efficace ; l'unité de puissance porte son nom."
+    },
+    {
+      "id": "inv105",
+      "text": "Qui a découvert la tombe de Toutânkhamon en 1922 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Heinrich Schliemann"
+        },
+        {
+          "text": "Flinders Petrie"
+        },
+        {
+          "text": "Howard Carter",
+          "correct": true
+        },
+        {
+          "text": "Auguste Mariette"
+        }
+      ],
+      "explication": "Howard Carter, financé par lord Carnarvon, ouvre une tombe presque intacte dans la Vallée des Rois."
+    },
+    {
+      "id": "inv106",
+      "text": "Qui a donné le nom de « cellule » en observant du liège en 1665 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Antoni van Leeuwenhoek"
+        },
+        {
+          "text": "Gregor Mendel"
+        },
+        {
+          "text": "Charles Darwin"
+        },
+        {
+          "text": "Robert Hooke",
+          "correct": true
+        }
+      ],
+      "explication": "Robert Hooke observe de fines alvéoles dans du liège et les baptise « cellules », leur ressemblance avec les cellules d'un monastère."
+    },
+    {
+      "id": "inv107",
+      "text": "Quel ingénieur a créé le scaphandre autonome avec Émile Gagnan en 1943 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Jacques Piccard"
+        },
+        {
+          "text": "Jacques-Yves Cousteau",
+          "correct": true
+        },
+        {
+          "text": "Jean Painlevé"
+        },
+        {
+          "text": "Paul-Émile Victor"
+        }
+      ],
+      "explication": "Cousteau et Gagnan mettent au point l'Aqua-Lung, un détendeur qui rend la plongée autonome."
+    },
+    {
+      "id": "inv108",
+      "text": "Qui a créé le premier dessin animé de l'histoire en 1908, « Fantasmagorie » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Georges Méliès"
+        },
+        {
+          "text": "Louis Lumière"
+        },
+        {
+          "text": "Émile Cohl",
+          "correct": true
+        },
+        {
+          "text": "Walt Disney"
+        }
+      ],
+      "explication": "Émile Cohl, caricaturiste français, a dessiné quelque 700 images à la main, avec des figures qui se transforment sans cesse."
+    },
+    {
+      "id": "inv109",
+      "text": "Qui est considérée comme la première programmeuse de l'histoire ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Ada Lovelace",
+          "correct": true
+        },
+        {
+          "text": "Grace Hopper"
+        },
+        {
+          "text": "Hedy Lamarr"
+        },
+        {
+          "text": "Marie Curie"
+        }
+      ],
+      "explication": "Ada Lovelace écrit au XIXe siècle un programme pour la machine analytique de Charles Babbage, jamais construite de son vivant."
+    },
+    {
+      "id": "inv110",
+      "text": "Quel médecin britannique a décrit la circulation du sang en 1628 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Edward Jenner"
+        },
+        {
+          "text": "Joseph Lister"
+        },
+        {
+          "text": "Andreas Vésale"
+        },
+        {
+          "text": "William Harvey",
+          "correct": true
+        }
+      ],
+      "explication": "William Harvey montre que le cœur fait circuler le sang en circuit fermé, contredisant la théorie de Galien en vigueur depuis plus de mille ans."
+    },
+    {
+      "id": "inv111",
+      "text": "Lesquelles de ces inventions sont très anciennes ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "L'imprimerie"
+        },
+        {
+          "text": "Le papyrus",
+          "correct": true
+        },
+        {
+          "text": "La roue",
+          "correct": true
+        },
+        {
+          "text": "Le laser"
+        },
+        {
+          "text": "L'écriture",
+          "correct": true
+        },
+        {
+          "text": "Le téléphone"
+        }
+      ],
+      "explication": "La roue, l'écriture et le papyrus remontent à plus de 4 000 ans ; téléphone, imprimerie et laser sont bien plus récents."
+    },
+    {
+      "id": "inv112",
+      "text": "Quel savant français a inventé la pasteurisation ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Antoine Lavoisier"
+        },
+        {
+          "text": "Claude Bernard"
+        },
+        {
+          "text": "Henri Becquerel"
+        },
+        {
+          "text": "Louis Pasteur",
+          "correct": true
+        }
+      ],
+      "explication": "Pasteur a montré qu'en chauffant un liquide à une température modérée, on détruit les micro-organismes sans le détériorer."
+    },
+    {
+      "id": "inv113",
+      "text": "Comment s'appelle le procédé photographique présenté par Daguerre en 1839 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le polaroïd"
+        },
+        {
+          "text": "Le daguerréotype",
+          "correct": true
+        },
+        {
+          "text": "Le cinématographe"
+        },
+        {
+          "text": "Le calotype"
+        }
+      ],
+      "explication": "Le daguerréotype fixe une image directe sur une plaque d'argent ; il nécessitait quelques minutes de pose."
+    },
+    {
+      "id": "inv114",
+      "text": "Quel physicien a dirigé le premier réacteur nucléaire en 1942 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Enrico Fermi",
+          "correct": true
+        },
+        {
+          "text": "Robert Oppenheimer"
+        },
+        {
+          "text": "Albert Einstein"
+        },
+        {
+          "text": "Niels Bohr"
+        }
+      ],
+      "explication": "Enrico Fermi fait fonctionner la première pile atomique à Chicago le 2 décembre 1942, sous les gradins d'un stade."
+    },
+    {
+      "id": "inv115",
+      "text": "Que s'est écrié Archimède en sortant du bain, selon la légende ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Ça y est !"
+        },
+        {
+          "text": "Hourra !"
+        },
+        {
+          "text": "Eurêka !",
+          "correct": true
+        },
+        {
+          "text": "Trouvé !"
+        }
+      ],
+      "explication": "« Eurêka » signifie « j'ai trouvé » en grec ; il aurait compris le principe de la poussée en voyant l'eau déborder de son bain."
+    },
+    {
+      "id": "inv116",
+      "text": "Quel physicien britannique a découvert l'induction électromagnétique en 1831 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "James Maxwell"
+        },
+        {
+          "text": "Michael Faraday",
+          "correct": true
+        },
+        {
+          "text": "William Thomson"
+        },
+        {
+          "text": "Isaac Newton"
+        }
+      ],
+      "explication": "Faraday montre qu'un aimant en mouvement dans une bobine produit un courant : c'est le principe de la dynamo."
+    },
+    {
+      "id": "inv117",
+      "text": "Quels frères ont organisé la première projection publique payante de cinéma en 1895 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Les frères Lumière",
+          "correct": true
+        },
+        {
+          "text": "Les frères Montgolfier"
+        },
+        {
+          "text": "Les frères Wright"
+        },
+        {
+          "text": "Les frères Pathé"
+        }
+      ],
+      "explication": "Les frères Lumière projettent leurs films au Grand Café, à Paris, le 28 décembre 1895, avec le cinématographe."
+    },
+    {
+      "id": "inv118",
+      "text": "Qui a découvert les « animalcules » avec un microscope au XVIIe siècle ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Louis Pasteur"
+        },
+        {
+          "text": "Galilée"
+        },
+        {
+          "text": "Antoni van Leeuwenhoek",
+          "correct": true
+        },
+        {
+          "text": "Robert Hooke"
+        }
+      ],
+      "explication": "Ce drapier néerlandais fabrique des microscopes puissants et est le premier à observer bactéries et globules rouges."
+    },
+    {
+      "id": "inv119",
+      "text": "Quel savant néerlandais a perfectionné l'horloge à pendule en 1656 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Antoine Janssen"
+        },
+        {
+          "text": "Galilée"
+        },
+        {
+          "text": "Isaac Newton"
+        },
+        {
+          "text": "Christiaan Huygens",
+          "correct": true
+        }
+      ],
+      "explication": "Huygens utilise le pendule, étudié par Galilée, pour réguler une horloge ; l'erreur tombe à une quinzaine de secondes par jour."
+    },
+    {
+      "id": "inv120",
+      "text": "Quel inventeur américain est surnommé le « sorcier de Menlo Park » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Nikola Tesla"
+        },
+        {
+          "text": "Benjamin Franklin"
+        },
+        {
+          "text": "Thomas Edison",
+          "correct": true
+        },
+        {
+          "text": "Alexander Bell"
+        }
+      ],
+      "explication": "Edison avait installé son laboratoire à Menlo Park (New Jersey) ; il a déposé plus de mille brevets au cours de sa vie."
+    }
+  ]
+}

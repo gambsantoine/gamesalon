@@ -1,0 +1,2679 @@
+{
+  "id": "voitures-transports",
+  "name": "Voitures et transports",
+  "emoji": "🚗",
+  "hue": 5,
+  "category": "Société et vie quotidienne",
+  "questions": [
+    {
+      "id": "vt001",
+      "text": "Quel dispositif empêche les roues de se bloquer au freinage ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "L'ABS",
+          "correct": true
+        },
+        {
+          "text": "Le catalyseur"
+        },
+        {
+          "text": "Le turbo"
+        },
+        {
+          "text": "L'ESP"
+        }
+      ],
+      "explication": "L'ABS (antiblocage de sécurité) permet de garder le contrôle de la direction pendant un freinage appuyé."
+    },
+    {
+      "id": "vt002",
+      "text": "Quelle marque de voitures roumaine appartient au groupe Renault ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Dacia",
+          "correct": true
+        },
+        {
+          "text": "Lada"
+        },
+        {
+          "text": "Skoda"
+        }
+      ],
+      "explication": "Dacia, née en 1966 en Roumanie, est reprise par Renault en 1999. Ses modèles sont réputés pour leur prix accessible."
+    },
+    {
+      "id": "vt003",
+      "text": "Quelle gare parisienne dessert Lille et Londres ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La gare d'Austerlitz"
+        },
+        {
+          "text": "La gare du Nord",
+          "correct": true
+        },
+        {
+          "text": "La gare Saint-Lazare"
+        }
+      ],
+      "explication": "La gare du Nord, la plus fréquentée d'Europe, dessert le nord de la France, la Belgique et le Royaume-Uni."
+    },
+    {
+      "id": "vt004",
+      "text": "Quelle marque de voitures électriques fondée en Californie en 2003 porte le nom d'un inventeur ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Rivian"
+        },
+        {
+          "text": "Tesla",
+          "correct": true
+        },
+        {
+          "text": "Fisker"
+        },
+        {
+          "text": "Lucid"
+        }
+      ],
+      "explication": "Tesla porte le nom de Nikola Tesla. Fondée en 2003 par Martin Eberhard et Marc Tarpenning, elle est rejointe en 2004 par Elon Musk."
+    },
+    {
+      "id": "vt005",
+      "text": "Quel format ont les plaques d'immatriculation françaises récentes ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "1234 AB 56"
+        },
+        {
+          "text": "AB-1234"
+        },
+        {
+          "text": "123-ABC-75"
+        },
+        {
+          "text": "AA-123-AA",
+          "correct": true
+        }
+      ],
+      "explication": "Le format AA-123-AA est utilisé depuis 2009 pour les nouveaux véhicules ; il est attribué à vie et reste avec la voiture."
+    },
+    {
+      "id": "vt006",
+      "text": "Quel surnom porte le Boeing 747 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Super Guppy"
+        },
+        {
+          "text": "Dreamliner"
+        },
+        {
+          "text": "Jumbo Jet",
+          "correct": true
+        }
+      ],
+      "explication": "Le 747, avec sa bosse sur le nez, est le premier avion gros-porteur de l'aviation commerciale (1970)."
+    },
+    {
+      "id": "vt007",
+      "text": "Que signifie un feu orange fixe ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Passez vite"
+        },
+        {
+          "text": "Vous êtes prioritaire"
+        },
+        {
+          "text": "Prudence, arrêt si possible",
+          "correct": true
+        },
+        {
+          "text": "Accélérez"
+        }
+      ],
+      "explication": "Le feu orange ordonne de s'arrêter sauf si l'arrêt risque de créer un danger. Brûler le feu rouge est sévèrement sanctionné."
+    },
+    {
+      "id": "vt008",
+      "text": "Quelle entreprise de pneumatiques a pour mascotte le Bibendum ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Pirelli"
+        },
+        {
+          "text": "Dunlop"
+        },
+        {
+          "text": "Goodyear"
+        },
+        {
+          "text": "Michelin",
+          "correct": true
+        }
+      ],
+      "explication": "Le Bibendum, bonhomme blanc fait de pneus, est la mascotte de Michelin depuis 1898 ; l'entreprise est née à Clermont-Ferrand."
+    },
+    {
+      "id": "vt009",
+      "text": "Comment appelle-t-on la position de départ en tête d'une course de F1 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le stand"
+        },
+        {
+          "text": "La pole position",
+          "correct": true
+        },
+        {
+          "text": "Le paddock"
+        },
+        {
+          "text": "Le podium"
+        }
+      ],
+      "explication": "La pole position revient au pilote le plus rapide aux qualifications ; le mot vient des courses de chevaux."
+    },
+    {
+      "id": "vt010",
+      "text": "De quel côté se trouve bâbord sur un bateau ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "À gauche",
+          "correct": true
+        },
+        {
+          "text": "À droite"
+        },
+        {
+          "text": "À l'avant"
+        },
+        {
+          "text": "À l'arrière"
+        }
+      ],
+      "explication": "Bâbord est le côté gauche du navire lorsqu'on regarde vers l'avant (la proue) ; tribord est le côté droit."
+    },
+    {
+      "id": "vt011",
+      "text": "Lesquelles de ces marques sont italiennes ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Ferrari",
+          "correct": true
+        },
+        {
+          "text": "Fiat",
+          "correct": true
+        },
+        {
+          "text": "Lamborghini",
+          "correct": true
+        },
+        {
+          "text": "Porsche"
+        },
+        {
+          "text": "Seat"
+        },
+        {
+          "text": "Mini"
+        }
+      ],
+      "explication": "Ferrari, Lamborghini et Fiat sont italiennes ; Porsche est allemande, Seat espagnole et Mini britannique."
+    },
+    {
+      "id": "vt012",
+      "text": "Quel constructeur a lancé la Ford T en 1908 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Chevrolet"
+        },
+        {
+          "text": "Cadillac"
+        },
+        {
+          "text": "Ford",
+          "correct": true
+        },
+        {
+          "text": "Buick"
+        }
+      ],
+      "explication": "Henry Ford démocratise l'automobile avec la Ford T, produite à la chaîne à partir de 1913, ce qui abaisse son prix."
+    },
+    {
+      "id": "vt013",
+      "text": "De quel pays vient la marque de motos Ducati ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le Royaume-Uni"
+        },
+        {
+          "text": "L'Italie",
+          "correct": true
+        },
+        {
+          "text": "L'Allemagne"
+        },
+        {
+          "text": "Le Japon"
+        }
+      ],
+      "explication": "Ducati, fondée à Bologne en 1926, fabrique des motos de sport reconnaissables à leur moteur bicylindre en V."
+    },
+    {
+      "id": "vt014",
+      "text": "Lesquels de ces transports naviguent sur l'eau ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le tramway"
+        },
+        {
+          "text": "Le métro"
+        },
+        {
+          "text": "Le ferry",
+          "correct": true
+        },
+        {
+          "text": "Le voilier",
+          "correct": true
+        },
+        {
+          "text": "La péniche",
+          "correct": true
+        },
+        {
+          "text": "Le funiculaire"
+        }
+      ],
+      "explication": "Voilier, péniche et ferry naviguent ; funiculaire, métro et tramway circulent sur terre."
+    },
+    {
+      "id": "vt015",
+      "text": "Quel code à trois lettres désigne l'aéroport de Roissy-Charles-de-Gaulle ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "RCG"
+        },
+        {
+          "text": "ORY"
+        },
+        {
+          "text": "CDG",
+          "correct": true
+        },
+        {
+          "text": "PAR"
+        }
+      ],
+      "explication": "Les codes IATA des aéroports ont trois lettres : ORY pour Orly, JFK pour New York-John F. Kennedy, LHR pour Londres-Heathrow."
+    },
+    {
+      "id": "vt016",
+      "text": "Quel dispositif de libre-service de vélos a été lancé à Paris en 2007 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Vélib'",
+          "correct": true
+        },
+        {
+          "text": "V'lille"
+        },
+        {
+          "text": "Vélo'v"
+        },
+        {
+          "text": "Bicloo"
+        }
+      ],
+      "explication": "Vélib' (mot-valise de « vélo » et « liberté ») est un des plus grands systèmes de vélos en libre-service d'Europe."
+    },
+    {
+      "id": "vt017",
+      "text": "Quelle voiture britannique est le véhicule de James Bond ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "La Lotus"
+        },
+        {
+          "text": "L'Aston Martin",
+          "correct": true
+        }
+      ],
+      "explication": "L'Aston Martin DB5 apparaît dans « Goldfinger » (1964), équipée de gadgets comme le siège éjectable."
+    },
+    {
+      "id": "vt018",
+      "text": "Comment s'appelle le premier avion à avoir franchi le mur du son en 1947 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le Spirit of St. Louis"
+        },
+        {
+          "text": "Le Mirage III"
+        },
+        {
+          "text": "Le Concorde"
+        },
+        {
+          "text": "Le Bell X-1",
+          "correct": true
+        }
+      ],
+      "explication": "Chuck Yeager franchit le mur du son à bord du Bell X-1 le 14 octobre 1947."
+    },
+    {
+      "id": "vt019",
+      "text": "Combien de temps comptent les 24 Heures du Mans ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Douze heures"
+        },
+        {
+          "text": "Quarante-huit heures"
+        },
+        {
+          "text": "Six heures"
+        },
+        {
+          "text": "Vingt-quatre heures",
+          "correct": true
+        }
+      ],
+      "explication": "Cette course d'endurance se déroule dans la Sarthe depuis 1923, avec une partie sur des routes ouvertes."
+    },
+    {
+      "id": "vt020",
+      "text": "Dans quelle ville américaine est né le constructeur Boeing ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Seattle",
+          "correct": true
+        },
+        {
+          "text": "Houston"
+        },
+        {
+          "text": "Los Angeles"
+        },
+        {
+          "text": "Chicago"
+        }
+      ],
+      "explication": "Boeing est fondé en 1916 à Seattle, dans l'État de Washington, par William Boeing."
+    },
+    {
+      "id": "vt021",
+      "text": "Dans quelle ville le Titanic a-t-il été construit ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Liverpool"
+        },
+        {
+          "text": "Belfast",
+          "correct": true
+        },
+        {
+          "text": "Glasgow"
+        },
+        {
+          "text": "Southampton"
+        }
+      ],
+      "explication": "Le Titanic a été construit à Belfast, en Irlande du Nord, par les chantiers Harland and Wolff, pour la compagnie White Star Line."
+    },
+    {
+      "id": "vt022",
+      "text": "Lesquels de ces mots désignent des parties d'un avion ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Poupe"
+        },
+        {
+          "text": "Fuselage",
+          "correct": true
+        },
+        {
+          "text": "Aile",
+          "correct": true
+        },
+        {
+          "text": "Ancre"
+        },
+        {
+          "text": "Quille"
+        },
+        {
+          "text": "Train d'atterrissage",
+          "correct": true
+        }
+      ],
+      "explication": "Aile, fuselage et train d'atterrissage sont des parties d'avion ; quille, poupe et ancre sont des termes de marine."
+    },
+    {
+      "id": "vt023",
+      "text": "Lesquels de ces lieux sont des aéroports ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Orly",
+          "correct": true
+        },
+        {
+          "text": "Austerlitz"
+        },
+        {
+          "text": "JFK",
+          "correct": true
+        },
+        {
+          "text": "Heathrow",
+          "correct": true
+        },
+        {
+          "text": "Atocha"
+        },
+        {
+          "text": "Waterloo"
+        }
+      ],
+      "explication": "Orly, Heathrow et JFK sont des aéroports ; Waterloo, Austerlitz et Atocha sont des gares."
+    },
+    {
+      "id": "vt024",
+      "text": "Lesquelles de ces entreprises construisent des avions ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Airbus",
+          "correct": true
+        },
+        {
+          "text": "Michelin"
+        },
+        {
+          "text": "Dassault",
+          "correct": true
+        },
+        {
+          "text": "Boeing",
+          "correct": true
+        },
+        {
+          "text": "Renault"
+        },
+        {
+          "text": "Peugeot"
+        }
+      ],
+      "explication": "Airbus, Boeing et Dassault construisent des avions ; Michelin fabrique des pneus, Renault et Peugeot des voitures."
+    },
+    {
+      "id": "vt025",
+      "text": "Que signifie « 4x4 » pour un véhicule ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Quatre portes"
+        },
+        {
+          "text": "Quatre cylindres"
+        },
+        {
+          "text": "Quatre roues motrices",
+          "correct": true
+        },
+        {
+          "text": "Quatre vitesses"
+        }
+      ],
+      "explication": "Un 4x4 est un véhicule dont les quatre roues sont motrices, ce qui améliore l'adhérence sur terrain difficile."
+    },
+    {
+      "id": "vt026",
+      "text": "Quel aéroport parisien porte le nom d'un général ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Charles-de-Gaulle",
+          "correct": true
+        },
+        {
+          "text": "Le Bourget"
+        }
+      ],
+      "explication": "L'aéroport de Roissy, ouvert en 1974, a été rebaptisé Charles-de-Gaulle ; le premier terminal, tout rond, est un exemple d'architecture."
+    },
+    {
+      "id": "vt027",
+      "text": "De quelle couleur sont les célèbres taxis de New York ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Verte"
+        },
+        {
+          "text": "Jaune",
+          "correct": true
+        },
+        {
+          "text": "Blanche"
+        },
+        {
+          "text": "Noire"
+        }
+      ],
+      "explication": "Les yellow cabs ont été peints en jaune en 1907 par un entrepreneur qui avait lu qu'il s'agit de la couleur la plus visible de loin."
+    },
+    {
+      "id": "vt028",
+      "text": "Quel constructeur britannique a lancé la Mini en 1959 ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Rolls-Royce"
+        },
+        {
+          "text": "BMC (Austin/Morris)",
+          "correct": true
+        }
+      ],
+      "explication": "La Mini, dessinée par Alec Issigonis, est une petite voiture dont le moteur est placé en travers, ce qui laisse beaucoup de place."
+    },
+    {
+      "id": "vt029",
+      "text": "Quel équipement est obligatoire à bord d'une voiture en France ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Des chaînes à neige"
+        },
+        {
+          "text": "Un extincteur"
+        },
+        {
+          "text": "Une trousse de secours"
+        },
+        {
+          "text": "Un gilet de sécurité",
+          "correct": true
+        }
+      ],
+      "explication": "Le gilet rétroréfléchissant et le triangle de présignalisation sont obligatoires ; ni extincteur ni trousse de secours ne le sont pour une voiture particulière."
+    },
+    {
+      "id": "vt030",
+      "text": "Quel est le premier temps d'un moteur à quatre temps ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "L'admission",
+          "correct": true
+        },
+        {
+          "text": "L'échappement"
+        },
+        {
+          "text": "La combustion"
+        },
+        {
+          "text": "La compression"
+        }
+      ],
+      "explication": "Les quatre temps sont l'admission du mélange, sa compression, la combustion qui repousse le piston puis l'échappement des gaz."
+    },
+    {
+      "id": "vt031",
+      "text": "Lesquelles de ces marques sont allemandes ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Audi",
+          "correct": true
+        },
+        {
+          "text": "BMW",
+          "correct": true
+        },
+        {
+          "text": "Porsche",
+          "correct": true
+        },
+        {
+          "text": "Volvo"
+        },
+        {
+          "text": "Toyota"
+        },
+        {
+          "text": "Fiat"
+        }
+      ],
+      "explication": "BMW, Audi et Porsche sont allemandes ; Volvo est suédoise, Fiat italienne et Toyota japonaise."
+    },
+    {
+      "id": "vt032",
+      "text": "Quel moyen de transport thaïlandais est un taxi à trois roues ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le dromadaire"
+        },
+        {
+          "text": "Le rickshaw"
+        },
+        {
+          "text": "Le tuk-tuk",
+          "correct": true
+        },
+        {
+          "text": "Le gondolier"
+        }
+      ],
+      "explication": "Le tuk-tuk doit son nom au bruit de son moteur. On en trouve aussi dans plusieurs pays d'Asie du Sud et du Sud-Est."
+    },
+    {
+      "id": "vt033",
+      "text": "Que représente le logo de Citroën ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Deux chevrons",
+          "correct": true
+        },
+        {
+          "text": "Deux étoiles"
+        },
+        {
+          "text": "Un lion"
+        },
+        {
+          "text": "Un cercle bleu"
+        }
+      ],
+      "explication": "Les chevrons viennent des engrenages à denture en chevrons qu'André Citroën fabriquait avant de se lancer dans l'automobile."
+    },
+    {
+      "id": "vt034",
+      "text": "Dans quel pays circule le Transrapid, train à sustentation magnétique de Shanghai ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "En Allemagne"
+        },
+        {
+          "text": "En Chine",
+          "correct": true
+        },
+        {
+          "text": "Au Japon"
+        }
+      ],
+      "explication": "Le Transrapid de Shanghai, mis en service en 2004, relie l'aéroport au centre ; sa technologie est allemande."
+    },
+    {
+      "id": "vt035",
+      "text": "De quel pays est originaire le scooter Vespa ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "L'Italie",
+          "correct": true
+        },
+        {
+          "text": "La France"
+        }
+      ],
+      "explication": "La Vespa (« guêpe » en italien) est lancée par Piaggio en 1946. Elle doit son nom au bruit de son moteur."
+    },
+    {
+      "id": "vt036",
+      "text": "Quel porte-avions français est à propulsion nucléaire ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Clemenceau"
+        },
+        {
+          "text": "Le Jeanne d'Arc"
+        },
+        {
+          "text": "Le Charles de Gaulle",
+          "correct": true
+        },
+        {
+          "text": "Le Foch"
+        }
+      ],
+      "explication": "Le Charles de Gaulle, en service depuis 2001, est l'un des rares porte-avions nucléaires au monde."
+    },
+    {
+      "id": "vt037",
+      "text": "Combien d'anneaux compte le logo d'Audi ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Six"
+        },
+        {
+          "text": "Quatre",
+          "correct": true
+        },
+        {
+          "text": "Trois"
+        },
+        {
+          "text": "Cinq"
+        }
+      ],
+      "explication": "Les quatre anneaux rappellent la fusion de quatre constructeurs allemands dans l'Auto Union en 1932."
+    },
+    {
+      "id": "vt038",
+      "text": "Quel navigateur français a remporté la Transat anglaise en 1964 puis 1976 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Michel Desjoyeaux"
+        },
+        {
+          "text": "Alain Colas"
+        },
+        {
+          "text": "Olivier de Kersauson"
+        },
+        {
+          "text": "Éric Tabarly",
+          "correct": true
+        }
+      ],
+      "explication": "Éric Tabarly (1931-1998), marin de la Marine nationale, a popularisé la course au large en France."
+    },
+    {
+      "id": "vt039",
+      "text": "Quel véhicule glisse sur un coussin d'air entre Calais et Douvres autrefois ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "L'aéroglisseur",
+          "correct": true
+        },
+        {
+          "text": "L'hydravion"
+        },
+        {
+          "text": "Le catamaran"
+        },
+        {
+          "text": "Le ferry"
+        }
+      ],
+      "explication": "Les aéroglisseurs ont assuré la traversée de la Manche jusqu'en 2000. Ils flottent sur un coussin d'air créé par des turbines."
+    },
+    {
+      "id": "vt040",
+      "text": "Lesquels de ces transports circulent sur des rails ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le train",
+          "correct": true
+        },
+        {
+          "text": "Le funiculaire",
+          "correct": true
+        },
+        {
+          "text": "Le téléphérique"
+        },
+        {
+          "text": "Le tramway",
+          "correct": true
+        },
+        {
+          "text": "Le bus"
+        },
+        {
+          "text": "Le trolleybus"
+        }
+      ],
+      "explication": "Train, tramway et funiculaire roulent sur des rails ; le bus et le trolleybus sur route, le téléphérique sur un câble."
+    },
+    {
+      "id": "vt041",
+      "text": "Quelle est la couleur d'une « boîte noire » d'avion ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Jaune"
+        },
+        {
+          "text": "Orange",
+          "correct": true
+        },
+        {
+          "text": "Noire"
+        },
+        {
+          "text": "Rouge"
+        }
+      ],
+      "explication": "Les enregistreurs de vol sont peints en orange vif pour être retrouvés plus facilement dans les débris."
+    },
+    {
+      "id": "vt042",
+      "text": "Que signifie SUV pour une voiture ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Super Urban Vehicle"
+        },
+        {
+          "text": "Sport Urban Voiture"
+        },
+        {
+          "text": "Sport Utility Vehicle",
+          "correct": true
+        }
+      ],
+      "explication": "Un SUV (véhicule utilitaire sport) est une voiture haute, au style de tout-terrain, mais le plus souvent à deux roues motrices."
+    },
+    {
+      "id": "vt043",
+      "text": "Lesquels de ces trains sont à grande vitesse ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le Concorde"
+        },
+        {
+          "text": "Le TGV",
+          "correct": true
+        },
+        {
+          "text": "Le Shinkansen",
+          "correct": true
+        },
+        {
+          "text": "Le Zodiac"
+        },
+        {
+          "text": "La Vespa"
+        },
+        {
+          "text": "L'Eurostar",
+          "correct": true
+        }
+      ],
+      "explication": "TGV, Shinkansen et Eurostar sont des trains à grande vitesse ; les autres ne sont pas des trains."
+    },
+    {
+      "id": "vt044",
+      "text": "Quelle principauté accueille un célèbre Grand Prix de F1 sur un circuit urbain ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Liechtenstein"
+        },
+        {
+          "text": "Andorre"
+        },
+        {
+          "text": "Saint-Marin"
+        },
+        {
+          "text": "Monaco",
+          "correct": true
+        }
+      ],
+      "explication": "Le Grand Prix de Monaco se déroule dans les rues de Monte-Carlo depuis 1929, avec un tracé très étroit."
+    },
+    {
+      "id": "vt045",
+      "text": "Quel avion de ligne à deux ponts a été construit par Airbus ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le 747"
+        },
+        {
+          "text": "L'A320"
+        },
+        {
+          "text": "L'A380",
+          "correct": true
+        },
+        {
+          "text": "Le Concorde"
+        }
+      ],
+      "explication": "L'Airbus A380 est un avion à deux ponts, pouvant transporter plus de 800 passagers en configuration très dense."
+    },
+    {
+      "id": "vt046",
+      "text": "Lesquels de ces transports circulent en ville ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "L'avion"
+        },
+        {
+          "text": "Le drakkar"
+        },
+        {
+          "text": "Le bus",
+          "correct": true
+        },
+        {
+          "text": "Le tramway",
+          "correct": true
+        },
+        {
+          "text": "Le métro",
+          "correct": true
+        },
+        {
+          "text": "Le paquebot"
+        }
+      ],
+      "explication": "Métro, tramway et bus assurent les trajets urbains ; avion, paquebot et drakkar relèvent d'autres modes de transport."
+    },
+    {
+      "id": "vt047",
+      "text": "Combien de branches compte l'étoile de Mercedes-Benz ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Cinq"
+        },
+        {
+          "text": "Quatre"
+        },
+        {
+          "text": "Six"
+        },
+        {
+          "text": "Trois",
+          "correct": true
+        }
+      ],
+      "explication": "Les trois branches symbolisent la domination du moteur sur la terre, la mer et les airs, selon les fondateurs."
+    },
+    {
+      "id": "vt048",
+      "text": "Quelle source d'énergie alimente un moteur électrique de voiture ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Un réservoir d'essence"
+        },
+        {
+          "text": "Un tuyau de gaz"
+        },
+        {
+          "text": "Une batterie",
+          "correct": true
+        },
+        {
+          "text": "Une chaudière"
+        }
+      ],
+      "explication": "Le moteur électrique est alimenté par une batterie rechargeable, souvent au lithium-ion, que l'on recharge sur une prise."
+    },
+    {
+      "id": "vt049",
+      "text": "Quel transport urbain vénitien est une barque à rame ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La gondole",
+          "correct": true
+        },
+        {
+          "text": "Le canot"
+        },
+        {
+          "text": "Le vaporetto"
+        },
+        {
+          "text": "Le sandolo"
+        }
+      ],
+      "explication": "La gondole, noire et asymétrique, est manœuvrée par un gondolier debout. Le vaporetto est le bus fluvial de Venise."
+    },
+    {
+      "id": "vt050",
+      "text": "Quelle voiture de Citroën fut la première à proposer la traction avant en série ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La Dyane"
+        },
+        {
+          "text": "La Traction Avant",
+          "correct": true
+        },
+        {
+          "text": "La 2 CV"
+        },
+        {
+          "text": "La DS"
+        }
+      ],
+      "explication": "La Traction Avant, lancée en 1934, est la première voiture de grande série à moteur et roues avant, avec une caisse autoporteuse."
+    },
+    {
+      "id": "vt051",
+      "text": "Quel train célèbre reliait Paris à Istanbul ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Train bleu"
+        },
+        {
+          "text": "Le Thalys"
+        },
+        {
+          "text": "L'Orient-Express",
+          "correct": true
+        },
+        {
+          "text": "Le Transsibérien"
+        }
+      ],
+      "explication": "L'Orient-Express est inauguré en 1883, et Agatha Christie en a tiré un célèbre roman policier."
+    },
+    {
+      "id": "vt052",
+      "text": "Quelle ville est le point de départ du Transsibérien ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Pékin"
+        },
+        {
+          "text": "Moscou",
+          "correct": true
+        }
+      ],
+      "explication": "Le Transsibérien relie Moscou à Vladivostok sur environ 9 300 km, soit plus de sept jours de voyage."
+    },
+    {
+      "id": "vt053",
+      "text": "Quelle forme a un panneau STOP ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Un carré"
+        },
+        {
+          "text": "Un octogone",
+          "correct": true
+        },
+        {
+          "text": "Un cercle"
+        },
+        {
+          "text": "Un triangle"
+        }
+      ],
+      "explication": "L'octogone rouge à bordure blanche est le seul panneau à cette forme, ce qui le rend reconnaissable même de dos ou couvert de neige."
+    },
+    {
+      "id": "vt054",
+      "text": "Lesquelles de ces gares sont parisiennes ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Beauvais"
+        },
+        {
+          "text": "Gare Montparnasse",
+          "correct": true
+        },
+        {
+          "text": "Gare du Nord",
+          "correct": true
+        },
+        {
+          "text": "Orly"
+        },
+        {
+          "text": "Roissy"
+        },
+        {
+          "text": "Gare de Lyon",
+          "correct": true
+        }
+      ],
+      "explication": "Gare du Nord, gare de Lyon et gare Montparnasse sont des gares de Paris ; Orly, Roissy et Beauvais sont des aéroports."
+    },
+    {
+      "id": "vt055",
+      "text": "Quelle ville américaine est célèbre pour ses tramways à câble ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "San Francisco",
+          "correct": true
+        },
+        {
+          "text": "Chicago"
+        },
+        {
+          "text": "Boston"
+        },
+        {
+          "text": "Seattle"
+        }
+      ],
+      "explication": "Les cable cars de San Francisco, mis en service en 1873, grimpent les pentes raides de la ville grâce à un câble souterrain."
+    },
+    {
+      "id": "vt056",
+      "text": "Quelle ceinture a été inventée par Volvo en 1959 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La ceinture à trois points",
+          "correct": true
+        },
+        {
+          "text": "La ceinture à deux points"
+        },
+        {
+          "text": "La ceinture ventrale"
+        }
+      ],
+      "explication": "Nils Bohlin a conçu la ceinture à trois points ; Volvo en a offert le brevet aux autres constructeurs."
+    },
+    {
+      "id": "vt057",
+      "text": "Quelle gare parisienne dessert Lyon et Marseille ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La gare de l'Est"
+        },
+        {
+          "text": "La gare Montparnasse"
+        },
+        {
+          "text": "La gare du Nord"
+        },
+        {
+          "text": "La gare de Lyon",
+          "correct": true
+        }
+      ],
+      "explication": "La gare de Lyon dessert le sud-est de la France ; elle abrite le restaurant Le Train Bleu, inauguré en 1901."
+    },
+    {
+      "id": "vt058",
+      "text": "Lesquelles de ces marques fabriquent des motos ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Ducati",
+          "correct": true
+        },
+        {
+          "text": "Harley-Davidson",
+          "correct": true
+        },
+        {
+          "text": "Boeing"
+        },
+        {
+          "text": "Yamaha",
+          "correct": true
+        },
+        {
+          "text": "Cessna"
+        },
+        {
+          "text": "Airbus"
+        }
+      ],
+      "explication": "Harley-Davidson, Ducati et Yamaha sont des constructeurs de motos ; Boeing, Airbus et Cessna construisent des avions."
+    },
+    {
+      "id": "vt059",
+      "text": "Quelle équipe de F1 court traditionnellement en rouge ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "McLaren"
+        },
+        {
+          "text": "Mercedes"
+        },
+        {
+          "text": "Red Bull"
+        },
+        {
+          "text": "Ferrari",
+          "correct": true
+        }
+      ],
+      "explication": "Le rouge « Rosso Corsa » est la couleur nationale italienne des voitures de course dans les premiers temps des compétitions internationales."
+    },
+    {
+      "id": "vt060",
+      "text": "Lesquels de ces circuits de course sont célèbres ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Flushing Meadows"
+        },
+        {
+          "text": "Wimbledon"
+        },
+        {
+          "text": "Indianapolis",
+          "correct": true
+        },
+        {
+          "text": "Roland-Garros"
+        },
+        {
+          "text": "Le Mans",
+          "correct": true
+        },
+        {
+          "text": "Monaco",
+          "correct": true
+        }
+      ],
+      "explication": "Le Mans, Monaco et Indianapolis sont des courses automobiles ; les trois autres sont des tournois de tennis."
+    },
+    {
+      "id": "vt061",
+      "text": "Quelle petite voiture italienne est née à Turin en 1957 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La Mini"
+        },
+        {
+          "text": "La Fiat 500",
+          "correct": true
+        },
+        {
+          "text": "La Vespa"
+        },
+        {
+          "text": "L'Alfa Romeo"
+        }
+      ],
+      "explication": "La Fiat 500 « Nuova », voiture de ville de 3 mètres de long, accompagne le boom économique italien."
+    },
+    {
+      "id": "vt062",
+      "text": "Quelle forme a le logo de Renault ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Un rectangle"
+        },
+        {
+          "text": "Un triangle"
+        },
+        {
+          "text": "Un losange",
+          "correct": true
+        },
+        {
+          "text": "Un cercle"
+        }
+      ],
+      "explication": "Le losange apparaît dès 1925 ; il a été redessiné plusieurs fois depuis, mais conserve sa forme."
+    },
+    {
+      "id": "vt063",
+      "text": "Lesquels de ces dispositifs servent à la sécurité routière ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "L'embrayage"
+        },
+        {
+          "text": "Le turbo"
+        },
+        {
+          "text": "La ceinture",
+          "correct": true
+        },
+        {
+          "text": "L'airbag",
+          "correct": true
+        },
+        {
+          "text": "L'ABS",
+          "correct": true
+        },
+        {
+          "text": "La boîte de vitesses"
+        }
+      ],
+      "explication": "Ceinture, airbag et ABS protègent les occupants ; turbo, boîte de vitesses et embrayage servent surtout à la conduite."
+    },
+    {
+      "id": "vt064",
+      "text": "Quel train à grande vitesse relie Paris à Londres ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "L'Eurostar",
+          "correct": true
+        },
+        {
+          "text": "L'ICE"
+        },
+        {
+          "text": "Le Thalys"
+        },
+        {
+          "text": "Le TGV Atlantique"
+        }
+      ],
+      "explication": "L'Eurostar emprunte le tunnel sous la Manche, ouvert en 1994, et relie Paris à Londres en un peu plus de deux heures."
+    },
+    {
+      "id": "vt065",
+      "text": "Dans quelle ville est basé le constructeur Porsche ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Munich"
+        },
+        {
+          "text": "Stuttgart",
+          "correct": true
+        },
+        {
+          "text": "Berlin"
+        },
+        {
+          "text": "Hambourg"
+        }
+      ],
+      "explication": "Porsche a son siège à Stuttgart-Zuffenhausen, où se fabrique la célèbre 911, dessinée dans les années 1960."
+    },
+    {
+      "id": "vt066",
+      "text": "Quel pays est le berceau de Volvo ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "L'Allemagne"
+        },
+        {
+          "text": "La Finlande"
+        },
+        {
+          "text": "La Suède",
+          "correct": true
+        },
+        {
+          "text": "La Norvège"
+        }
+      ],
+      "explication": "Volvo, qui signifie « je roule » en latin, a inventé en 1959 la ceinture de sécurité à trois points, mise à disposition de tous les constructeurs."
+    },
+    {
+      "id": "vt067",
+      "text": "Quelle compagnie française assure le transport ferroviaire national ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Air France"
+        },
+        {
+          "text": "La Poste"
+        },
+        {
+          "text": "La SNCF",
+          "correct": true
+        }
+      ],
+      "explication": "La SNCF (Société nationale des chemins de fer français) est créée en 1938 par la nationalisation des compagnies privées."
+    },
+    {
+      "id": "vt068",
+      "text": "Lesquelles de ces villes ont un métro ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Venise"
+        },
+        {
+          "text": "Reykjavik"
+        },
+        {
+          "text": "Moscou",
+          "correct": true
+        },
+        {
+          "text": "Paris",
+          "correct": true
+        },
+        {
+          "text": "Monaco"
+        },
+        {
+          "text": "Londres",
+          "correct": true
+        }
+      ],
+      "explication": "Paris, Londres et Moscou ont un métro ; Venise, Reykjavik et Monaco n'en ont pas."
+    },
+    {
+      "id": "vt069",
+      "text": "Comment s'appelle l'avant d'un bateau ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "La proue",
+          "correct": true
+        },
+        {
+          "text": "La quille"
+        }
+      ],
+      "explication": "La proue est l'avant, la poupe l'arrière ; la quille est la pièce longitudinale qui forme la « colonne vertébrale » de la coque."
+    },
+    {
+      "id": "vt070",
+      "text": "Quelle appli française de covoiturage est célèbre ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "BlaBlaCar",
+          "correct": true
+        },
+        {
+          "text": "Waze"
+        },
+        {
+          "text": "Uber"
+        },
+        {
+          "text": "Lyft"
+        }
+      ],
+      "explication": "BlaBlaCar, fondée en France, met en relation conducteurs et passagers qui partagent des trajets longue distance."
+    },
+    {
+      "id": "vt071",
+      "text": "Dans quelle ville est née l'entreprise Michelin ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Montbéliard"
+        },
+        {
+          "text": "Toulouse"
+        },
+        {
+          "text": "Lyon"
+        },
+        {
+          "text": "Clermont-Ferrand",
+          "correct": true
+        }
+      ],
+      "explication": "Michelin est fondée à Clermont-Ferrand en 1889 ; le guide du même nom, destiné aux automobilistes, date de 1900."
+    },
+    {
+      "id": "vt072",
+      "text": "Quelle priorité s'applique par défaut à un carrefour sans panneau en France ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La priorité à gauche"
+        },
+        {
+          "text": "La priorité à droite",
+          "correct": true
+        },
+        {
+          "text": "La priorité au plus rapide"
+        },
+        {
+          "text": "La priorité à l'aîné"
+        }
+      ],
+      "explication": "Sans signalisation, on laisse passer le véhicule venant de droite ; certains ronds-points adoptent la règle inverse."
+    },
+    {
+      "id": "vt073",
+      "text": "À quel âge peut-on commencer la conduite accompagnée en France ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "17 ans"
+        },
+        {
+          "text": "14 ans"
+        },
+        {
+          "text": "15 ans",
+          "correct": true
+        },
+        {
+          "text": "16 ans"
+        }
+      ],
+      "explication": "La conduite accompagnée est accessible dès 15 ans, avec un accompagnateur expérimenté, ce qui permet de passer le permis dès 17 ans."
+    },
+    {
+      "id": "vt074",
+      "text": "Quel autre nom donne-t-on au carburant « diesel » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le gazole",
+          "correct": true
+        },
+        {
+          "text": "Le GPL"
+        },
+        {
+          "text": "L'éthanol"
+        },
+        {
+          "text": "Le super sans plomb"
+        }
+      ],
+      "explication": "Le gazole est le carburant des moteurs Diesel, inventés en 1893 par Rudolf Diesel."
+    },
+    {
+      "id": "vt075",
+      "text": "Lesquels de ces modèles sont des Citroën ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "La DS",
+          "correct": true
+        },
+        {
+          "text": "La Coccinelle"
+        },
+        {
+          "text": "La 205"
+        },
+        {
+          "text": "La Twingo"
+        },
+        {
+          "text": "La 2 CV",
+          "correct": true
+        },
+        {
+          "text": "La Traction",
+          "correct": true
+        }
+      ],
+      "explication": "2 CV, DS et Traction sont des Citroën ; la 205 est une Peugeot, la Twingo une Renault, la Coccinelle une Volkswagen."
+    },
+    {
+      "id": "vt076",
+      "text": "Quel rallye relie Paris à Dakar à l'origine ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Rallye Monte-Carlo"
+        },
+        {
+          "text": "Le Tour de Corse"
+        },
+        {
+          "text": "Le Safari Rally"
+        },
+        {
+          "text": "Le Paris-Dakar",
+          "correct": true
+        }
+      ],
+      "explication": "Le Paris-Dakar est créé par Thierry Sabine en 1978 ; il se déroule depuis 2009 en Amérique du Sud puis en Arabie saoudite."
+    },
+    {
+      "id": "vt077",
+      "text": "Quelle Citroën de 1955 est célèbre pour sa suspension hydropneumatique ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La 2 CV"
+        },
+        {
+          "text": "La DS",
+          "correct": true
+        },
+        {
+          "text": "La Méhari"
+        },
+        {
+          "text": "La Traction"
+        }
+      ],
+      "explication": "La DS, surnommée « la Déesse », surprend par sa ligne et sa suspension qui lui permet de rouler sur trois roues."
+    },
+    {
+      "id": "vt078",
+      "text": "Quelle compagnie gère le métro et les bus de Paris ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La RATP",
+          "correct": true
+        },
+        {
+          "text": "Keolis"
+        },
+        {
+          "text": "La SNCF"
+        },
+        {
+          "text": "Transdev"
+        }
+      ],
+      "explication": "La RATP (Régie autonome des transports parisiens) est créée en 1949 et gère les lignes de métro, de RER (en partie), de tramway et de bus."
+    },
+    {
+      "id": "vt079",
+      "text": "À quoi sert le catalyseur d'une voiture ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Refroidir le moteur"
+        },
+        {
+          "text": "Augmenter la puissance"
+        },
+        {
+          "text": "Réduire les gaz polluants",
+          "correct": true
+        },
+        {
+          "text": "Éclairer la route"
+        }
+      ],
+      "explication": "Le pot catalytique transforme une partie des gaz toxiques d'échappement (monoxyde de carbone, oxydes d'azote) en gaz moins nocifs."
+    },
+    {
+      "id": "vt080",
+      "text": "Lesquels de ces mots désignent des éléments d'un bateau ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Gouvernail",
+          "correct": true
+        },
+        {
+          "text": "Proue",
+          "correct": true
+        },
+        {
+          "text": "Pare-brise"
+        },
+        {
+          "text": "Pédalier"
+        },
+        {
+          "text": "Volant"
+        },
+        {
+          "text": "Poupe",
+          "correct": true
+        }
+      ],
+      "explication": "Proue, poupe et gouvernail sont des éléments de bateau ; volant, pare-brise et pédalier appartiennent aux véhicules terrestres."
+    },
+    {
+      "id": "vt081",
+      "text": "Quel transport circule sur les voies du RER ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Un tramway"
+        },
+        {
+          "text": "Un tram-train"
+        },
+        {
+          "text": "Un trolleybus"
+        },
+        {
+          "text": "Un train de banlieue",
+          "correct": true
+        }
+      ],
+      "explication": "Le RER (Réseau express régional) est un réseau de trains de banlieue qui traverse Paris en souterrain."
+    },
+    {
+      "id": "vt082",
+      "text": "Quelle femme a réalisé en 1888 le premier long trajet en automobile ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Bertha Benz",
+          "correct": true
+        },
+        {
+          "text": "Amelia Earhart"
+        },
+        {
+          "text": "Marie Curie"
+        },
+        {
+          "text": "Jeanne Barret"
+        }
+      ],
+      "explication": "Bertha Benz conduit la Motorwagen sur environ 100 km, de Mannheim à Pforzheim, sans en informer son mari, et prouve la fiabilité de la machine."
+    },
+    {
+      "id": "vt083",
+      "text": "Quel est le surnom de la Citroën 2 CV ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le petit pois"
+        },
+        {
+          "text": "La deudeuche",
+          "correct": true
+        },
+        {
+          "text": "La caisse à savon"
+        },
+        {
+          "text": "La baleine"
+        }
+      ],
+      "explication": "La 2 CV (1948) devait, selon le cahier des charges, transporter deux paysans en sabots et un panier d'œufs sans en casser un."
+    },
+    {
+      "id": "vt084",
+      "text": "Lesquels de ces véhicules ont deux roues ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Un vélo",
+          "correct": true
+        },
+        {
+          "text": "Un tramway"
+        },
+        {
+          "text": "Une trottinette",
+          "correct": true
+        },
+        {
+          "text": "Une voiture"
+        },
+        {
+          "text": "Une moto",
+          "correct": true
+        },
+        {
+          "text": "Un bateau"
+        }
+      ],
+      "explication": "Vélo, moto et trottinette ont deux roues ; voiture et tramway en ont davantage, et le bateau aucune."
+    },
+    {
+      "id": "vt085",
+      "text": "Que désigne le « CV » d'une voiture ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le cylindre vertical"
+        },
+        {
+          "text": "Le coefficient de vitesse"
+        },
+        {
+          "text": "Le couple variable"
+        },
+        {
+          "text": "Le cheval fiscal",
+          "correct": true
+        }
+      ],
+      "explication": "Le cheval fiscal est une mesure administrative qui sert à calculer la taxe d'immatriculation : elle n'équivaut pas à la puissance du moteur."
+    },
+    {
+      "id": "vt086",
+      "text": "Dans quel pays européen roule-t-on à gauche ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "L'Espagne"
+        },
+        {
+          "text": "L'Allemagne"
+        },
+        {
+          "text": "Le Royaume-Uni",
+          "correct": true
+        },
+        {
+          "text": "La France"
+        }
+      ],
+      "explication": "Le Royaume-Uni, l'Irlande, Malte et Chypre roulent à gauche en Europe, comme le Japon, l'Inde et l'Australie ailleurs dans le monde."
+    },
+    {
+      "id": "vt087",
+      "text": "Quelle est la vitesse maximale sur autoroute par temps sec en France ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "120 km/h"
+        },
+        {
+          "text": "110 km/h"
+        },
+        {
+          "text": "150 km/h"
+        },
+        {
+          "text": "130 km/h",
+          "correct": true
+        }
+      ],
+      "explication": "Elle est limitée à 130 km/h par temps sec, 110 km/h en cas de pluie."
+    },
+    {
+      "id": "vt088",
+      "text": "Lesquelles de ces marques sont françaises ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Seat"
+        },
+        {
+          "text": "Peugeot",
+          "correct": true
+        },
+        {
+          "text": "Citroën",
+          "correct": true
+        },
+        {
+          "text": "Skoda"
+        },
+        {
+          "text": "Renault",
+          "correct": true
+        },
+        {
+          "text": "Fiat"
+        }
+      ],
+      "explication": "Peugeot, Renault et Citroën sont françaises ; Fiat est italienne, Skoda tchèque et Seat espagnole."
+    },
+    {
+      "id": "vt089",
+      "text": "Lesquels de ces noms désignent des navires ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "L'Hindenburg"
+        },
+        {
+          "text": "Le Titanic",
+          "correct": true
+        },
+        {
+          "text": "L'Orient-Express"
+        },
+        {
+          "text": "Le Charles de Gaulle",
+          "correct": true
+        },
+        {
+          "text": "Le Queen Mary",
+          "correct": true
+        },
+        {
+          "text": "Le Concorde"
+        }
+      ],
+      "explication": "Titanic, Queen Mary et Charles de Gaulle (porte-avions) sont des navires ; l'Orient-Express est un train, le Concorde un avion, l'Hindenburg un dirigeable."
+    },
+    {
+      "id": "vt090",
+      "text": "Dans quelle ville est basé le constructeur Airbus ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Hambourg"
+        },
+        {
+          "text": "Toulouse",
+          "correct": true
+        },
+        {
+          "text": "Seattle"
+        },
+        {
+          "text": "Londres"
+        }
+      ],
+      "explication": "Airbus a son siège à Toulouse (Blagnac), et assemble aussi ses avions à Hambourg."
+    },
+    {
+      "id": "vt091",
+      "text": "Lesquels de ces mots désignent des éléments d'un vélo ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Guidon",
+          "correct": true
+        },
+        {
+          "text": "Embrayage"
+        },
+        {
+          "text": "Hélice"
+        },
+        {
+          "text": "Pédalier",
+          "correct": true
+        },
+        {
+          "text": "Gouvernail"
+        },
+        {
+          "text": "Dérailleur",
+          "correct": true
+        }
+      ],
+      "explication": "Guidon, pédalier et dérailleur appartiennent au vélo ; l'embrayage est d'une voiture, le gouvernail d'un bateau, l'hélice d'un navire ou d'un avion."
+    },
+    {
+      "id": "vt092",
+      "text": "Lesquels de ces véhicules peuvent voler ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "L'avion",
+          "correct": true
+        },
+        {
+          "text": "La montgolfière",
+          "correct": true
+        },
+        {
+          "text": "L'aéroglisseur"
+        },
+        {
+          "text": "Le tramway"
+        },
+        {
+          "text": "Le scooter"
+        },
+        {
+          "text": "L'hélicoptère",
+          "correct": true
+        }
+      ],
+      "explication": "Avion, hélicoptère et montgolfière volent ; l'aéroglisseur flotte sur un coussin d'air mais ne vole pas."
+    },
+    {
+      "id": "vt093",
+      "text": "En quelle année a ouvert le métro de Paris ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "1900",
+          "correct": true
+        },
+        {
+          "text": "1880"
+        },
+        {
+          "text": "1950"
+        },
+        {
+          "text": "1925"
+        }
+      ],
+      "explication": "La ligne 1, de Porte de Vincennes à Porte Maillot, ouvre le 19 juillet 1900, avant l'Exposition universelle."
+    },
+    {
+      "id": "vt094",
+      "text": "De quelle ville américaine est issue la marque Harley-Davidson ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Detroit"
+        },
+        {
+          "text": "Chicago"
+        },
+        {
+          "text": "Milwaukee",
+          "correct": true
+        },
+        {
+          "text": "Austin"
+        }
+      ],
+      "explication": "Harley-Davidson est fondée à Milwaukee en 1903 ; ses grosses cylindrées bicylindres en V sont devenues emblématiques."
+    },
+    {
+      "id": "vt095",
+      "text": "Quelle pièce du vélo transmet le mouvement des pédales à la roue ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le cadre"
+        },
+        {
+          "text": "Le guidon"
+        },
+        {
+          "text": "La selle"
+        },
+        {
+          "text": "La chaîne",
+          "correct": true
+        }
+      ],
+      "explication": "La chaîne relie le pédalier à la roue arrière via un pignon ; le dérailleur change de vitesse en la déplaçant."
+    },
+    {
+      "id": "vt096",
+      "text": "Lesquelles de ces marques sont japonaises ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Mazda",
+          "correct": true
+        },
+        {
+          "text": "Toyota",
+          "correct": true
+        },
+        {
+          "text": "Honda",
+          "correct": true
+        },
+        {
+          "text": "Dacia"
+        },
+        {
+          "text": "Hyundai"
+        },
+        {
+          "text": "Kia"
+        }
+      ],
+      "explication": "Toyota, Honda et Mazda sont japonaises ; Hyundai et Kia sont coréennes, Dacia roumaine."
+    },
+    {
+      "id": "vt097",
+      "text": "Tous les combien un contrôle technique est-il exigé pour une voiture de plus de quatre ans ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Tous les cinq ans"
+        },
+        {
+          "text": "Tous les deux ans",
+          "correct": true
+        }
+      ],
+      "explication": "Le premier contrôle technique est exigé quatre ans après la mise en circulation, puis tous les deux ans."
+    },
+    {
+      "id": "vt098",
+      "text": "Lesquels de ces ouvrages sont des canaux ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Magellan"
+        },
+        {
+          "text": "Suez",
+          "correct": true
+        },
+        {
+          "text": "Panama",
+          "correct": true
+        },
+        {
+          "text": "Gibraltar"
+        },
+        {
+          "text": "Bosphore"
+        },
+        {
+          "text": "Corinthe",
+          "correct": true
+        }
+      ],
+      "explication": "Suez, Panama et Corinthe sont des canaux creusés par l'homme ; Gibraltar, Magellan et le Bosphore sont des détroits naturels."
+    },
+    {
+      "id": "vt099",
+      "text": "Quelle ville possède le funiculaire qui monte vers le Sacré-Cœur ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Marseille"
+        },
+        {
+          "text": "Paris",
+          "correct": true
+        },
+        {
+          "text": "Lille"
+        }
+      ],
+      "explication": "Le funiculaire de Montmartre, inauguré en 1900, relie le bas de la butte au Sacré-Cœur."
+    },
+    {
+      "id": "vt100",
+      "text": "Lesquels sont des feux de signalisation tricolores en France ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Violet"
+        },
+        {
+          "text": "Rose"
+        },
+        {
+          "text": "Bleu"
+        },
+        {
+          "text": "Vert",
+          "correct": true
+        },
+        {
+          "text": "Rouge",
+          "correct": true
+        },
+        {
+          "text": "Orange",
+          "correct": true
+        }
+      ],
+      "explication": "Un feu tricolore français est rouge, orange et vert."
+    },
+    {
+      "id": "vt101",
+      "text": "Quelle petite citadine Renault de 1993 a une banquette coulissante ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La Mégane"
+        },
+        {
+          "text": "La Twingo",
+          "correct": true
+        },
+        {
+          "text": "La Clio"
+        },
+        {
+          "text": "La Super 5"
+        }
+      ],
+      "explication": "La Twingo, lancée en 1993, est une petite citadine monovolume à la banquette coulissante ; elle a été produite à plusieurs millions d'exemplaires."
+    },
+    {
+      "id": "vt102",
+      "text": "Lesquels de ces modèles sont des Peugeot ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "La 206",
+          "correct": true
+        },
+        {
+          "text": "La Twingo"
+        },
+        {
+          "text": "La 205",
+          "correct": true
+        },
+        {
+          "text": "La Mégane"
+        },
+        {
+          "text": "La Clio"
+        },
+        {
+          "text": "La 504",
+          "correct": true
+        }
+      ],
+      "explication": "205, 206 et 504 sont des Peugeot ; Clio, Mégane et Twingo sont des Renault."
+    },
+    {
+      "id": "vt103",
+      "text": "Lesquels de ces appareils sont des avions ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le Shinkansen"
+        },
+        {
+          "text": "L'Airbus A320",
+          "correct": true
+        },
+        {
+          "text": "L'Orient-Express"
+        },
+        {
+          "text": "Le Concorde",
+          "correct": true
+        },
+        {
+          "text": "Le Boeing 747",
+          "correct": true
+        },
+        {
+          "text": "Le Titanic"
+        }
+      ],
+      "explication": "Concorde, Boeing 747 et A320 sont des avions ; l'Orient-Express et le Shinkansen sont des trains, le Titanic un paquebot."
+    },
+    {
+      "id": "vt104",
+      "text": "Dans quel pays est née la Coccinelle de Volkswagen ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "L'Allemagne",
+          "correct": true
+        },
+        {
+          "text": "L'Autriche"
+        },
+        {
+          "text": "La Suisse"
+        },
+        {
+          "text": "Les États-Unis"
+        }
+      ],
+      "explication": "Volkswagen signifie « voiture du peuple ». La Coccinelle, imaginée dans les années 1930 par Ferdinand Porsche, a dépassé les 20 millions d'exemplaires."
+    },
+    {
+      "id": "vt105",
+      "text": "Quelle unité mesure la consommation d'une voiture en Europe ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Les kilos par heure"
+        },
+        {
+          "text": "Les chevaux fiscaux"
+        },
+        {
+          "text": "Les litres aux 100 km",
+          "correct": true
+        },
+        {
+          "text": "Les kilomètres par litre"
+        }
+      ],
+      "explication": "La consommation s'exprime en litres pour 100 kilomètres, une mesure que les Américains remplacent par les « miles per gallon »."
+    },
+    {
+      "id": "vt106",
+      "text": "Quel est le pays de naissance de la voiture Toyota ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La Corée du Sud"
+        },
+        {
+          "text": "L'Inde"
+        },
+        {
+          "text": "Le Japon",
+          "correct": true
+        },
+        {
+          "text": "La Chine"
+        }
+      ],
+      "explication": "Toyota est fondée en 1937 à partir d'une entreprise de métiers à tisser, par Kiichiro Toyoda."
+    },
+    {
+      "id": "vt107",
+      "text": "Quel pays a mis en service le Shinkansen en 1964 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La Chine"
+        },
+        {
+          "text": "Le Japon",
+          "correct": true
+        },
+        {
+          "text": "La France"
+        },
+        {
+          "text": "L'Allemagne"
+        }
+      ],
+      "explication": "Le premier Shinkansen relie Tokyo à Osaka le 1er octobre 1964, juste avant les Jeux olympiques de Tokyo."
+    },
+    {
+      "id": "vt108",
+      "text": "Quelle unité de vitesse est utilisée pour les bateaux ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le tonneau"
+        },
+        {
+          "text": "Le mille"
+        },
+        {
+          "text": "La brasse"
+        },
+        {
+          "text": "Le nœud",
+          "correct": true
+        }
+      ],
+      "explication": "Un nœud vaut un mille marin par heure, soit environ 1,85 km/h."
+    },
+    {
+      "id": "vt109",
+      "text": "Quel équipement gonfle lors d'un choc pour protéger les occupants ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "L'airbag",
+          "correct": true
+        },
+        {
+          "text": "Le pare-chocs"
+        },
+        {
+          "text": "L'embrayage"
+        },
+        {
+          "text": "L'appui-tête"
+        }
+      ],
+      "explication": "L'airbag se déploie en quelques millisecondes ; il complète la ceinture de sécurité, qui doit toujours être bouclée."
+    },
+    {
+      "id": "vt110",
+      "text": "Quelle marque de voitures utilise une mascotte appelée « Spirit of Ecstasy » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Rolls-Royce",
+          "correct": true
+        },
+        {
+          "text": "Bentley"
+        },
+        {
+          "text": "Cadillac"
+        },
+        {
+          "text": "Jaguar"
+        }
+      ],
+      "explication": "La petite statuette en forme de femme penchée au vent orne le capot des Rolls-Royce depuis 1911."
+    },
+    {
+      "id": "vt111",
+      "text": "Lesquels de ces modèles sont des Renault ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "La 2 CV"
+        },
+        {
+          "text": "La 205"
+        },
+        {
+          "text": "La Clio",
+          "correct": true
+        },
+        {
+          "text": "La 4L",
+          "correct": true
+        },
+        {
+          "text": "La Twingo",
+          "correct": true
+        },
+        {
+          "text": "La Panda"
+        }
+      ],
+      "explication": "4L, Twingo et Clio sont des Renault ; 205 est une Peugeot, 2 CV une Citroën, Panda une Fiat."
+    },
+    {
+      "id": "vt112",
+      "text": "Quel animal est le symbole de Lamborghini ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Un cheval"
+        },
+        {
+          "text": "Un lion"
+        },
+        {
+          "text": "Un taureau",
+          "correct": true
+        },
+        {
+          "text": "Un loup"
+        }
+      ],
+      "explication": "Ferruccio Lamborghini, né sous le signe du Taureau, a choisi cet animal ; plusieurs modèles portent des noms de taureaux de corrida."
+    },
+    {
+      "id": "vt113",
+      "text": "Quel instrument du tableau de bord indique la vitesse du moteur ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le compteur kilométrique"
+        },
+        {
+          "text": "Le thermomètre"
+        },
+        {
+          "text": "La jauge à essence"
+        },
+        {
+          "text": "Le compte-tours",
+          "correct": true
+        }
+      ],
+      "explication": "Le compte-tours indique la vitesse de rotation du moteur en tours par minute, qu'on garde dans la zone verte."
+    },
+    {
+      "id": "vt114",
+      "text": "Quelle ville est célèbre pour ses « black cabs » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Édimbourg"
+        },
+        {
+          "text": "Londres",
+          "correct": true
+        },
+        {
+          "text": "Manchester"
+        },
+        {
+          "text": "Dublin"
+        }
+      ],
+      "explication": "Les black cabs londoniens sont conduits par des chauffeurs qui ont passé « The Knowledge », une épreuve de mémoire sur les rues de la ville."
+    },
+    {
+      "id": "vt115",
+      "text": "Quelle forme a un panneau « Cédez le passage » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Un cercle"
+        },
+        {
+          "text": "Un losange"
+        },
+        {
+          "text": "Un triangle pointe en bas",
+          "correct": true
+        },
+        {
+          "text": "Un triangle pointe en haut"
+        }
+      ],
+      "explication": "Le triangle pointe en bas à bordure rouge indique qu'il faut laisser passer les véhicules prioritaires."
+    },
+    {
+      "id": "vt116",
+      "text": "Quel mot est le signal de détresse radio d'un avion ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Mayday",
+          "correct": true
+        },
+        {
+          "text": "Stop"
+        },
+        {
+          "text": "Alerte"
+        },
+        {
+          "text": "Help"
+        }
+      ],
+      "explication": "« Mayday » vient du français « m'aider » ; il est répété trois fois en cas de détresse grave."
+    },
+    {
+      "id": "vt117",
+      "text": "Quel animal est le symbole de Ferrari ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Un taureau"
+        },
+        {
+          "text": "Un cheval cabré",
+          "correct": true
+        },
+        {
+          "text": "Un lion"
+        },
+        {
+          "text": "Un aigle"
+        }
+      ],
+      "explication": "Le cheval cabré (« cavallino rampante ») était l'emblème de l'aviateur Francesco Baracca, dont la mère l'a offert à Enzo Ferrari."
+    },
+    {
+      "id": "vt118",
+      "text": "Que signifie TGV ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Train grand voyageur"
+        },
+        {
+          "text": "Trajet grande vitesse"
+        },
+        {
+          "text": "Transport grande vitesse"
+        },
+        {
+          "text": "Train à grande vitesse",
+          "correct": true
+        }
+      ],
+      "explication": "Le TGV est mis en service en 1981 entre Paris et Lyon, et son nom est repris pour les lignes LGV."
+    },
+    {
+      "id": "vt119",
+      "text": "Quelle est la vitesse maximale autorisée en agglomération en France, en général ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "90 km/h"
+        },
+        {
+          "text": "50 km/h",
+          "correct": true
+        },
+        {
+          "text": "70 km/h"
+        },
+        {
+          "text": "30 km/h"
+        }
+      ],
+      "explication": "Elle est en général de 50 km/h en agglomération, mais de nombreuses communes sont passées à 30 km/h."
+    },
+    {
+      "id": "vt120",
+      "text": "Quel animal figure sur le logo de Peugeot ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Un léopard"
+        },
+        {
+          "text": "Un taureau"
+        },
+        {
+          "text": "Un cheval"
+        },
+        {
+          "text": "Un lion",
+          "correct": true
+        }
+      ],
+      "explication": "Le lion de Peugeot, apparu au XIXe siècle, rappelait à l'origine la solidité des lames de scies fabriquées par la famille."
+    }
+  ]
+}

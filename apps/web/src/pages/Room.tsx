@@ -15,6 +15,7 @@ import type { QuizViewData } from "./QuizView";
 import type { BlindViewData } from "./BlindTestView";
 import { UywHostControls } from "./UywView";
 import { UndercoverHostControls } from "./UndercoverView";
+import { WerewolfHostControls } from "./WerewolfView";
 import { WhoHostControls } from "./WhoIsMostView";
 import { wwDev } from "../ds/ww-pick";
 import { HostLobbyActions, HostLobbyBody, HostPicker, PhoneLobbyGrid, PhoneNav, type HostStep } from "./PhoneHost";
@@ -184,7 +185,7 @@ export function Room({ id }: { id?: string }) {
       {!playing && !hostLobby && <div className="sh-row sh-phone-foot">{leaveButton()}<ReactionsMenu /></div>}
       {sheet && isHost && playing && (
         <HostSheet quizPhase={view.game?.id === "quiz" ? quizPhase : view.game?.id === "blindtest" ? (blindPhase === "listen" ? "question" : blindPhase) : undefined} blind={view.game?.id === "blindtest"} onClose={() => setSheet(false)}
-          controls={view.game?.id === "whoismost" ? <WhoHostControls view={view} /> : view.game?.id === "uyw" ? <UywHostControls view={view} /> : view.game?.id === "undercover" ? <UndercoverHostControls view={view} /> : null}
+          controls={view.game?.id === "whoismost" ? <WhoHostControls view={view} /> : view.game?.id === "uyw" ? <UywHostControls view={view} /> : view.game?.id === "undercover" ? <UndercoverHostControls view={view} /> : view.game?.id === "werewolf" ? <WerewolfHostControls view={view} /> : null}
           onSkip={() => conn.send({ t: "host.cmd", name: "skip" })} onQuit={() => setConfirmQuit(true)} onCloseRoom={() => setConfirmClose(true)} />
       )}
       {confirmClose && (playing || hostLobby) && (

@@ -71,7 +71,7 @@ button.wwph-row { cursor: pointer; }
 .wwph-count { align-self: flex-end; font-size: 12px; font-weight: 800; color: var(--ds-soft); }
 
 /* règles */
-.wwph-card { position: relative; display: grid; gap: 10px; width: 100%; box-sizing: border-box; padding: 14px; border-radius: 22px; border: 2px solid #5B4FA8; background: rgb(27 21 64 / .92); color: var(--ds-text); font: inherit; text-align: left; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; touch-action: none; }
+.wwph-card { flex: none; position: relative; display: grid; gap: 10px; width: 100%; box-sizing: border-box; padding: 14px; border-radius: 22px; border: 2px solid #5B4FA8; background: rgb(27 21 64 / .92); color: var(--ds-text); font: inherit; text-align: left; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; touch-action: none; }
 .wwph-card[data-hidden="true"] .wwph-card-main, .wwph-card[data-hidden="true"] .wwph-card-desc { filter: blur(9px); }
 .wwph-card-main { display: flex; align-items: center; gap: 12px; }
 .wwph-card-main img { border-radius: 50%; background: #3A2B86; }
@@ -194,9 +194,10 @@ button.wwph-row { cursor: pointer; }
 /* Carte : halo du camp, reflet qui traverse, éclat à la révélation, dos qui respire. */
 .wwph-flip::after { content: ""; position: absolute; inset: 0; border-radius: 20px; pointer-events: none; opacity: 0; }
 .wwph-flip[data-flipped]::after { animation: wwph-burst .7s ease-out; }
-.wwph-flip[data-flipped] .wwph-flip-in { filter: drop-shadow(0 0 22px rgb(91 180 255 / .55)); }
-.wwph-flip[data-flipped]:has(.wwph-front[data-camp="wolves"]) .wwph-flip-in { filter: drop-shadow(0 0 24px rgb(255 60 60 / .65)); }
-.wwph-flip[data-flipped]:has(.wwph-front[data-camp="solo"]) .wwph-flip-in { filter: drop-shadow(0 0 24px rgb(197 139 255 / .65)); }
+/* Le halo va sur le parent : un filter sur .wwph-flip-in (preserve-3d) aplatit la 3D et la face avant disparaît. */
+.wwph-flip[data-flipped] { filter: drop-shadow(0 0 22px rgb(91 180 255 / .55)); }
+.wwph-flip[data-flipped]:has(.wwph-front[data-camp="wolves"]) { filter: drop-shadow(0 0 24px rgb(255 60 60 / .65)); }
+.wwph-flip[data-flipped]:has(.wwph-front[data-camp="solo"]) { filter: drop-shadow(0 0 24px rgb(197 139 255 / .65)); }
 .wwph-back { animation: wwph-aura 2.6s ease-in-out infinite; }
 .wwph-back-mark { animation: wwph-spin 8s linear infinite; }
 .wwph-front { overflow: hidden; }

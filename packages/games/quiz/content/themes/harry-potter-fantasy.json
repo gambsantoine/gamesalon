@@ -1,0 +1,2674 @@
+{
+  "id": "harry-potter-fantasy",
+  "name": "Harry Potter et fantasy",
+  "emoji": "🧙",
+  "hue": 275,
+  "category": "Culture et loisirs",
+  "questions": [
+    {
+      "id": "hp001",
+      "text": "Quel objet attribue les élèves à une maison ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le Choixpeau magique",
+          "correct": true
+        },
+        {
+          "text": "La Pensine"
+        },
+        {
+          "text": "La Coupe de feu"
+        },
+        {
+          "text": "Le Miroir du Riséd"
+        }
+      ],
+      "explication": "Le Choixpeau magique, ancien chapeau de Godric Gryffondor, analyse le caractère de chaque nouvel élève."
+    },
+    {
+      "id": "hp002",
+      "text": "Quelle balle l'attrapeur doit-il capturer au Quidditch ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Vif d'or",
+          "correct": true
+        },
+        {
+          "text": "Le Vif argenté"
+        },
+        {
+          "text": "Le Souafle"
+        }
+      ],
+      "explication": "Le Vif d'or est une petite balle dorée très rapide : l'attraper met fin au match et rapporte 150 points à l'équipe."
+    },
+    {
+      "id": "hp003",
+      "text": "Quel personnage est un archer elfe de la Communauté ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Boromir"
+        },
+        {
+          "text": "Legolas",
+          "correct": true
+        },
+        {
+          "text": "Gimli"
+        }
+      ],
+      "explication": "Legolas, prince elfe de la Forêt noire, est un archer très précis et ami du nain Gimli."
+    },
+    {
+      "id": "hp004",
+      "text": "Qui est la meilleure amie de Harry et de Ron ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Luna Lovegood"
+        },
+        {
+          "text": "Hermione Granger",
+          "correct": true
+        },
+        {
+          "text": "Cho Chang"
+        },
+        {
+          "text": "Ginny Weasley"
+        }
+      ],
+      "explication": "Hermione, née de parents moldus, est la meilleure élève de sa promotion et cumule de nombreuses options de cours."
+    },
+    {
+      "id": "hp005",
+      "text": "Quelle boisson sucrée est célèbre à Pré-au-Lard ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le Polynectar"
+        },
+        {
+          "text": "Le Felix Felicis"
+        },
+        {
+          "text": "Le Veritaserum"
+        },
+        {
+          "text": "La Bièraubeurre",
+          "correct": true
+        }
+      ],
+      "explication": "La Bièraubeurre se sert chaude au pub des Trois Balais, à Pré-au-Lard, seul village entièrement peuplé de sorciers de Grande-Bretagne."
+    },
+    {
+      "id": "hp006",
+      "text": "Quel lion règne sur le monde de Narnia ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Mufasa"
+        },
+        {
+          "text": "Simba"
+        },
+        {
+          "text": "Aslan",
+          "correct": true
+        }
+      ],
+      "explication": "Aslan, lion qui meurt et ressuscite, rappelle un symbole chrétien. C.S. Lewis avait imaginé son Narnia en 1950."
+    },
+    {
+      "id": "hp007",
+      "text": "Quel tournoi a lieu dans « La Coupe de feu » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Bal d'Hiver"
+        },
+        {
+          "text": "Le Duel des Mages"
+        },
+        {
+          "text": "Le Tournoi des Trois Sorciers",
+          "correct": true
+        },
+        {
+          "text": "Le Tournoi de Quidditch"
+        }
+      ],
+      "explication": "Trois écoles de magie (Poudlard, Beauxbâtons, Durmstrang) s'y affrontent, chacune avec un champion. Harry s'y retrouve engagé malgré lui."
+    },
+    {
+      "id": "hp008",
+      "text": "Quelle maison est symbolisée par le serpent ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Serdaigle"
+        },
+        {
+          "text": "Poufsouffle"
+        },
+        {
+          "text": "Gryffondor"
+        },
+        {
+          "text": "Serpentard",
+          "correct": true
+        }
+      ],
+      "explication": "Serpentard, fondée par Salazar Serpentard, a pour couleurs le vert et l'argent. Beaucoup de mages noirs en sont issus."
+    },
+    {
+      "id": "hp009",
+      "text": "Quel animal fabuleux renaît de ses cendres ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le griffon"
+        },
+        {
+          "text": "Le phénix",
+          "correct": true
+        },
+        {
+          "text": "Le dragon"
+        },
+        {
+          "text": "La licorne"
+        }
+      ],
+      "explication": "Fumseck, le phénix de Dumbledore, ressuscite en brûlant ; ses larmes soignent les blessures."
+    },
+    {
+      "id": "hp010",
+      "text": "Quelle devise est celle de la maison Stark ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "L'hiver vient",
+          "correct": true
+        },
+        {
+          "text": "Nous ne semons pas"
+        },
+        {
+          "text": "Entendez-moi rugir"
+        },
+        {
+          "text": "Feu et sang"
+        }
+      ],
+      "explication": "« L'hiver vient » annonce l'arrivée d'une longue saison très froide, annonçant aussi les Marcheurs blancs."
+    },
+    {
+      "id": "hp011",
+      "text": "Lesquels de ces élèves sont à Gryffondor ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Harry Potter",
+          "correct": true
+        },
+        {
+          "text": "Hermione Granger",
+          "correct": true
+        },
+        {
+          "text": "Ron Weasley",
+          "correct": true
+        },
+        {
+          "text": "Draco Malefoy"
+        },
+        {
+          "text": "Luna Lovegood"
+        },
+        {
+          "text": "Cédric Diggory"
+        }
+      ],
+      "explication": "Harry, Ron et Hermione sont à Gryffondor ; Draco est à Serpentard, Luna à Serdaigle, Cédric à Poufsouffle."
+    },
+    {
+      "id": "hp012",
+      "text": "Quel sport se pratique sur des balais volants ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Gobstones"
+        },
+        {
+          "text": "Le Boulabalais"
+        },
+        {
+          "text": "Le Quidditch",
+          "correct": true
+        },
+        {
+          "text": "Le Poudlardball"
+        }
+      ],
+      "explication": "Le Quidditch se joue à sept joueurs par équipe ; l'objectif principal est d'attraper le Vif d'or, qui rapporte 150 points."
+    },
+    {
+      "id": "hp013",
+      "text": "De quel dieu est fils Percy Jackson ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Arès"
+        },
+        {
+          "text": "Poséidon",
+          "correct": true
+        },
+        {
+          "text": "Hadès"
+        },
+        {
+          "text": "Zeus"
+        }
+      ],
+      "explication": "Percy Jackson est le fils de Poséidon et d'une mortelle ; la saga de Rick Riordan mêle mythologie et aventure."
+    },
+    {
+      "id": "hp014",
+      "text": "Lesquels de ces films sont adaptés de romans de fantasy ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Avatar"
+        },
+        {
+          "text": "Matrix"
+        },
+        {
+          "text": "Le Hobbit",
+          "correct": true
+        },
+        {
+          "text": "Le Monde de Narnia",
+          "correct": true
+        },
+        {
+          "text": "Eragon",
+          "correct": true
+        },
+        {
+          "text": "Star Wars"
+        }
+      ],
+      "explication": "Narnia, Eragon et Le Hobbit sont adaptés de romans de fantasy ; les autres sont des films de science-fiction."
+    },
+    {
+      "id": "hp015",
+      "text": "Comment les enfants accèdent-ils à Narnia dans le premier tome ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Par un puits"
+        },
+        {
+          "text": "Par un miroir"
+        },
+        {
+          "text": "Par une armoire",
+          "correct": true
+        },
+        {
+          "text": "Par un tableau"
+        }
+      ],
+      "explication": "Lucy découvre un monde enneigé de l'autre côté du fond d'une armoire."
+    },
+    {
+      "id": "hp016",
+      "text": "Quel est le nom de l'épée du roi Arthur ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Excalibur",
+          "correct": true
+        },
+        {
+          "text": "Andúril"
+        },
+        {
+          "text": "Glaive"
+        },
+        {
+          "text": "Durandal"
+        }
+      ],
+      "explication": "Excalibur est l'épée du roi Arthur ; Durandal est celle de Roland, et Andúril celle d'Aragorn, dans « Le Seigneur des anneaux »."
+    },
+    {
+      "id": "hp017",
+      "text": "Quel acteur joue Gandalf dans les films de Peter Jackson ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Orlando Bloom"
+        },
+        {
+          "text": "Ian McKellen",
+          "correct": true
+        }
+      ],
+      "explication": "Ian McKellen interprète Gandalf le Gris puis le Blanc, dans la trilogie du « Seigneur des anneaux »."
+    },
+    {
+      "id": "hp018",
+      "text": "Quel est le titre du dernier tome de la saga « Harry Potter » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "L'Ordre du phénix"
+        },
+        {
+          "text": "La Coupe de feu"
+        },
+        {
+          "text": "Le Prince de Sang-Mêlé"
+        },
+        {
+          "text": "Les Reliques de la Mort",
+          "correct": true
+        }
+      ],
+      "explication": "Le septième et dernier tome, paru en 2007, est divisé en deux films pour le cinéma."
+    },
+    {
+      "id": "hp019",
+      "text": "Quel animal représente la maison Poufsouffle ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Un hibou"
+        },
+        {
+          "text": "Un renard"
+        },
+        {
+          "text": "Un dragon"
+        },
+        {
+          "text": "Un blaireau",
+          "correct": true
+        }
+      ],
+      "explication": "Poufsouffle valorise la loyauté, le travail et la justice. Son emblème est le blaireau jaune et noir."
+    },
+    {
+      "id": "hp020",
+      "text": "Qui est le seigneur maléfique du « Seigneur des anneaux » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Sauron",
+          "correct": true
+        },
+        {
+          "text": "Smaug"
+        },
+        {
+          "text": "Saroumane"
+        },
+        {
+          "text": "Morgoth"
+        }
+      ],
+      "explication": "Sauron forge l'Anneau unique pour dominer tous les peuples de la Terre du Milieu."
+    },
+    {
+      "id": "hp021",
+      "text": "Quelle maison a pour emblème un loup ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Greyjoy"
+        },
+        {
+          "text": "Stark",
+          "correct": true
+        },
+        {
+          "text": "Tyrell"
+        },
+        {
+          "text": "Lannister"
+        }
+      ],
+      "explication": "Les Stark règnent sur le Nord depuis Winterfell et ont pour emblème un loup-garou gris."
+    },
+    {
+      "id": "hp022",
+      "text": "Lesquelles de ces matières sont enseignées à Poudlard ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Mathématiques"
+        },
+        {
+          "text": "Métamorphose",
+          "correct": true
+        },
+        {
+          "text": "Potions",
+          "correct": true
+        },
+        {
+          "text": "Droit"
+        },
+        {
+          "text": "Alchimie"
+        },
+        {
+          "text": "Sortilèges",
+          "correct": true
+        }
+      ],
+      "explication": "Les élèves de Poudlard étudient Potions, Métamorphose et Sortilèges, entre autres cours."
+    },
+    {
+      "id": "hp023",
+      "text": "Lesquelles de ces créatures sont des dragons célèbres ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Smaug",
+          "correct": true
+        },
+        {
+          "text": "Gollum"
+        },
+        {
+          "text": "Drogon",
+          "correct": true
+        },
+        {
+          "text": "Saphira",
+          "correct": true
+        },
+        {
+          "text": "Fumseck"
+        },
+        {
+          "text": "Aslan"
+        }
+      ],
+      "explication": "Smaug (Le Hobbit), Saphira (Eragon) et Drogon (Game of Thrones) sont des dragons ; Aslan est un lion, Gollum un hobbit et Fumseck un phénix."
+    },
+    {
+      "id": "hp024",
+      "text": "Lesquels de ces jeux sont inventés dans la fiction ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le Gobstones",
+          "correct": true
+        },
+        {
+          "text": "Le Quidditch",
+          "correct": true
+        },
+        {
+          "text": "Le Lacrosse"
+        },
+        {
+          "text": "Le Squash"
+        }
+      ],
+      "explication": "Le Quidditch et les Gobstones viennent de l'univers de Harry Potter ; le lacrosse et le squash sont de vrais sports."
+    },
+    {
+      "id": "hp025",
+      "text": "Quel professeur de défense contre les forces du mal est un loup-garou ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Gilderoy Lockhart"
+        },
+        {
+          "text": "Quirinus Quirrell"
+        },
+        {
+          "text": "Remus Lupin",
+          "correct": true
+        },
+        {
+          "text": "Alastor Maugrey"
+        }
+      ],
+      "explication": "Remus Lupin, professeur dans le troisième tome, se transforme à chaque pleine lune et prend la potion Tue-Loup pour se contrôler."
+    },
+    {
+      "id": "hp026",
+      "text": "Quelle créature est Gimli ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Un nain",
+          "correct": true
+        },
+        {
+          "text": "Un hobbit"
+        }
+      ],
+      "explication": "Gimli, fils de Glóin, est un guerrier nain à la hache et l'ami d'un elfe, Legolas, ce qui est exceptionnel pour deux peuples en conflit."
+    },
+    {
+      "id": "hp027",
+      "text": "Quelle langue est parlée par les Dothraki dans « Game of Thrones » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le sindarin"
+        },
+        {
+          "text": "Le dothraki",
+          "correct": true
+        },
+        {
+          "text": "Le klingon"
+        },
+        {
+          "text": "Le valyrien"
+        }
+      ],
+      "explication": "Le dothraki a été créé par le linguiste David Peterson pour la série, tout comme le haut valyrien."
+    },
+    {
+      "id": "hp028",
+      "text": "Quel animal prend la forme du Patronus de Harry ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Un aigle"
+        },
+        {
+          "text": "Un cerf",
+          "correct": true
+        }
+      ],
+      "explication": "Le Patronus de Harry a la forme d'un cerf, comme l'animagus de son père James. Le Patronus de Rogue est une biche."
+    },
+    {
+      "id": "hp029",
+      "text": "Quel est le nom du pays de l'école Beauxbâtons ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La Belgique"
+        },
+        {
+          "text": "Le Canada"
+        },
+        {
+          "text": "L'Italie"
+        },
+        {
+          "text": "La France",
+          "correct": true
+        }
+      ],
+      "explication": "Dans la saga, l'académie de magie Beauxbâtons est située en France. Durmstrang, elle, est dans le nord de l'Europe."
+    },
+    {
+      "id": "hp030",
+      "text": "Qui a fondé la maison Gryffondor ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Godric Gryffondor",
+          "correct": true
+        },
+        {
+          "text": "Rowena Serdaigle"
+        },
+        {
+          "text": "Salazar Serpentard"
+        },
+        {
+          "text": "Helga Poufsouffle"
+        }
+      ],
+      "explication": "Godric Gryffondor est l'un des quatre fondateurs. Son épée apparaît dans la Chambre des secrets."
+    },
+    {
+      "id": "hp031",
+      "text": "Lesquels de ces personnages sont des professeurs de Poudlard ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Ginny Weasley"
+        },
+        {
+          "text": "Severus Rogue",
+          "correct": true
+        },
+        {
+          "text": "Filius Flitwick",
+          "correct": true
+        },
+        {
+          "text": "Neville Londubat"
+        },
+        {
+          "text": "Draco Malefoy"
+        },
+        {
+          "text": "Minerva McGonagall",
+          "correct": true
+        }
+      ],
+      "explication": "McGonagall, Rogue et Flitwick enseignent ; Draco, Neville et Ginny sont des élèves."
+    },
+    {
+      "id": "hp032",
+      "text": "Quelle auteure québécoise a écrit « Les Chevaliers d'émeraude » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Pierre Pevel"
+        },
+        {
+          "text": "Pierre Bottero"
+        },
+        {
+          "text": "Anne Robillard",
+          "correct": true
+        },
+        {
+          "text": "Erik L'Homme"
+        }
+      ],
+      "explication": "Anne Robillard est l'auteure d'une saga de fantasy très populaire en francophonie, publiée à partir de 2003."
+    },
+    {
+      "id": "hp033",
+      "text": "Quel est l'animal de compagnie de Harry Potter ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Une chouette",
+          "correct": true
+        },
+        {
+          "text": "Un chat"
+        },
+        {
+          "text": "Un crapaud"
+        },
+        {
+          "text": "Un rat"
+        }
+      ],
+      "explication": "Hedwige, chouette blanche offerte par Hagrid pour son onzième anniversaire, porte aussi le courrier de Harry."
+    },
+    {
+      "id": "hp034",
+      "text": "Qui interprète Harry Potter dans les films ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Rupert Grint"
+        },
+        {
+          "text": "Daniel Radcliffe",
+          "correct": true
+        },
+        {
+          "text": "Tom Felton"
+        }
+      ],
+      "explication": "Daniel Radcliffe a tenu le rôle pendant dix ans et huit films, de 2001 à 2011."
+    },
+    {
+      "id": "hp035",
+      "text": "Quel monstre vit dans la Chambre des secrets ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Un basilic",
+          "correct": true
+        },
+        {
+          "text": "Un hippogriffe"
+        }
+      ],
+      "explication": "Le basilic pétrifie ses victimes d'un regard ; Harry le tue avec l'épée de Gryffondor, mais se fait mordre par un de ses crochets."
+    },
+    {
+      "id": "hp036",
+      "text": "Quel héros de roman est un jeune dragonnier ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Harry Potter"
+        },
+        {
+          "text": "Percy Jackson"
+        },
+        {
+          "text": "Eragon",
+          "correct": true
+        },
+        {
+          "text": "Perceval"
+        }
+      ],
+      "explication": "Eragon, héros du livre de Christopher Paolini, trouve un œuf de dragon et devient dragonnier ; sa dragonne se nomme Saphira."
+    },
+    {
+      "id": "hp037",
+      "text": "Quel professeur enseigne les potions à Poudlard dans les premiers tomes ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Gilderoy Lockhart"
+        },
+        {
+          "text": "Severus Rogue",
+          "correct": true
+        },
+        {
+          "text": "Remus Lupin"
+        },
+        {
+          "text": "Dolores Ombrage"
+        }
+      ],
+      "explication": "Severus Rogue (Snape en anglais) enseigne les potions, avant de devenir professeur de défense contre les forces du mal."
+    },
+    {
+      "id": "hp038",
+      "text": "Quel héros est le sorceleur des romans d'Andrzej Sapkowski ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Merlin"
+        },
+        {
+          "text": "Eragon"
+        },
+        {
+          "text": "Aragorn"
+        },
+        {
+          "text": "Geralt de Riv",
+          "correct": true
+        }
+      ],
+      "explication": "Geralt de Riv, chasseur de monstres aux yeux de chat, est le héros de la saga « The Witcher », adaptée en jeux vidéo et en série."
+    },
+    {
+      "id": "hp039",
+      "text": "Quel est le nom du dragon d'Eragon ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Saphira",
+          "correct": true
+        },
+        {
+          "text": "Toothless"
+        },
+        {
+          "text": "Drogon"
+        },
+        {
+          "text": "Smaug"
+        }
+      ],
+      "explication": "Saphira, dragonne bleue, est la compagne d'Eragon. Elle est liée à lui par la pensée."
+    },
+    {
+      "id": "hp040",
+      "text": "Lesquels de ces personnages se rattachent à la légende du roi Arthur ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Legolas"
+        },
+        {
+          "text": "Merlin",
+          "correct": true
+        },
+        {
+          "text": "Morgane",
+          "correct": true
+        },
+        {
+          "text": "Frodon"
+        },
+        {
+          "text": "Lancelot",
+          "correct": true
+        },
+        {
+          "text": "Dumbledore"
+        }
+      ],
+      "explication": "Merlin, Lancelot et Morgane appartiennent à la légende ; les autres viennent de romans de fantasy modernes."
+    },
+    {
+      "id": "hp041",
+      "text": "Quel personnage possède l'Anneau avant Bilbon ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Frodon"
+        },
+        {
+          "text": "Gollum",
+          "correct": true
+        },
+        {
+          "text": "Isildur"
+        },
+        {
+          "text": "Sauron"
+        }
+      ],
+      "explication": "Gollum, ancien hobbit nommé Sméagol, a perdu l'Anneau qu'il appelait « mon précieux » avant que Bilbon ne le trouve."
+    },
+    {
+      "id": "hp042",
+      "text": "Quel acteur joue Aragorn dans « Le Seigneur des anneaux » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Orlando Bloom"
+        },
+        {
+          "text": "Sean Bean"
+        },
+        {
+          "text": "Viggo Mortensen",
+          "correct": true
+        }
+      ],
+      "explication": "Viggo Mortensen joue Aragorn, héritier d'Isildur. L'acteur est aussi peintre et poète."
+    },
+    {
+      "id": "hp043",
+      "text": "Lesquels de ces objets sont des Horcruxes ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le journal de Tom Jedusor",
+          "correct": true
+        },
+        {
+          "text": "Le Vif d'or"
+        },
+        {
+          "text": "Le diadème de Serdaigle",
+          "correct": true
+        },
+        {
+          "text": "Le Choixpeau"
+        },
+        {
+          "text": "La Carte du Maraudeur"
+        },
+        {
+          "text": "La bague de Gaunt",
+          "correct": true
+        }
+      ],
+      "explication": "Voldemort a caché des fragments de son âme dans plusieurs objets : le journal, la bague des Gaunt et le diadème, notamment."
+    },
+    {
+      "id": "hp044",
+      "text": "Quel mot désigne un enfant de sorcier sans pouvoirs magiques ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Un cognard"
+        },
+        {
+          "text": "Un moldu"
+        },
+        {
+          "text": "Un animagus"
+        },
+        {
+          "text": "Un cracmol",
+          "correct": true
+        }
+      ],
+      "explication": "Argus Rusard, concierge de Poudlard, est un cracmol : il connaît le monde de la magie sans pouvoir l'utiliser."
+    },
+    {
+      "id": "hp045",
+      "text": "Quel dragon garde le trésor dans « Le Hobbit » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Norbert"
+        },
+        {
+          "text": "Drogon"
+        },
+        {
+          "text": "Smaug",
+          "correct": true
+        },
+        {
+          "text": "Saphira"
+        }
+      ],
+      "explication": "Smaug occupe la Montagne Solitaire et son trésor de nains, jusqu'à ce que Bard l'archer le tue."
+    },
+    {
+      "id": "hp046",
+      "text": "Lesquels de ces animaux peut devenir un animagus ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Un phénix"
+        },
+        {
+          "text": "Un dragon"
+        },
+        {
+          "text": "Un chien",
+          "correct": true
+        },
+        {
+          "text": "Un rat",
+          "correct": true
+        },
+        {
+          "text": "Un chat",
+          "correct": true
+        },
+        {
+          "text": "Un troll"
+        }
+      ],
+      "explication": "Sirius (chien), McGonagall (chat) et Peter Pettigrow (rat) sont des animagi. Un animagus se transforme en animal réel ; les créatures fabuleuses ne sont pas possibles."
+    },
+    {
+      "id": "hp047",
+      "text": "Comment s'appelle le directeur de Poudlard dans les premiers tomes ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Minerva McGonagall"
+        },
+        {
+          "text": "Severus Rogue"
+        },
+        {
+          "text": "Rubeus Hagrid"
+        },
+        {
+          "text": "Albus Dumbledore",
+          "correct": true
+        }
+      ],
+      "explication": "Dumbledore, directeur de Poudlard, est aussi un grand sorcier, vainqueur du mage noir Grindelwald."
+    },
+    {
+      "id": "hp048",
+      "text": "Quel mot désigne un enfant né de parents moldus qui est sorcier ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Un sang-pur"
+        },
+        {
+          "text": "Un cracmol"
+        },
+        {
+          "text": "Un né-moldu",
+          "correct": true
+        },
+        {
+          "text": "Un animagus"
+        }
+      ],
+      "explication": "Hermione est née de parents moldus. Un cracmol est au contraire un enfant de sorcier sans pouvoirs magiques."
+    },
+    {
+      "id": "hp049",
+      "text": "Quel mythe celtique associe un roi et une épée dans le roc ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le roi Arthur",
+          "correct": true
+        },
+        {
+          "text": "Lancelot"
+        },
+        {
+          "text": "Roland"
+        },
+        {
+          "text": "Tristan"
+        }
+      ],
+      "explication": "Arthur, seul capable de tirer l'épée du rocher, est couronné roi. Merlin est son conseiller et magicien."
+    },
+    {
+      "id": "hp050",
+      "text": "Quel sort permet d'ouvrir une porte ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Expecto Patronum"
+        },
+        {
+          "text": "Alohomora",
+          "correct": true
+        },
+        {
+          "text": "Lumos"
+        },
+        {
+          "text": "Reparo"
+        }
+      ],
+      "explication": "« Alohomora » déverrouille les portes. Hermione l'utilise dès le premier tome pour ouvrir une porte fermée."
+    },
+    {
+      "id": "hp051",
+      "text": "Quel est le prénom de J.K. Rowling ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Janet"
+        },
+        {
+          "text": "Julia"
+        },
+        {
+          "text": "Joanne",
+          "correct": true
+        },
+        {
+          "text": "Jessica"
+        }
+      ],
+      "explication": "Joanne Rowling a pris le « K » de sa grand-mère Kathleen, car l'éditeur craignait que des jeunes garçons ne lisent pas un livre écrit par une femme."
+    },
+    {
+      "id": "hp052",
+      "text": "Quel est le roman de Rowling pour adultes sorti en 2012 ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Cormoran Strike"
+        },
+        {
+          "text": "Une place à prendre",
+          "correct": true
+        }
+      ],
+      "explication": "Rowling a publié « Une place à prendre » en 2012 et signé des polars sous le pseudonyme de Robert Galbraith."
+    },
+    {
+      "id": "hp053",
+      "text": "Quel est le vrai nom de Voldemort ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Albus Dumbledore"
+        },
+        {
+          "text": "Tom Elvis Jedusor",
+          "correct": true
+        },
+        {
+          "text": "Sirius Black"
+        },
+        {
+          "text": "Gellert Grindelwald"
+        }
+      ],
+      "explication": "Voldemort est l'anagramme de « Tom Elvis Jedusor » : « Je suis Voldemort » (« I am Lord Voldemort » en anglais)."
+    },
+    {
+      "id": "hp054",
+      "text": "Lesquels de ces auteurs ont écrit de la fantasy ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "J.R.R. Tolkien",
+          "correct": true
+        },
+        {
+          "text": "Jules Verne"
+        },
+        {
+          "text": "Terry Pratchett",
+          "correct": true
+        },
+        {
+          "text": "Émile Zola"
+        },
+        {
+          "text": "C.S. Lewis",
+          "correct": true
+        },
+        {
+          "text": "Agatha Christie"
+        }
+      ],
+      "explication": "Tolkien, Lewis et Pratchett sont des auteurs majeurs de fantasy ; Christie écrit des polars, Zola est naturaliste, Verne est un pionnier de la science-fiction."
+    },
+    {
+      "id": "hp055",
+      "text": "Dans quel volcan l'Anneau doit-il être détruit ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La Montagne du Destin",
+          "correct": true
+        },
+        {
+          "text": "Le mont Fuji"
+        },
+        {
+          "text": "La Moria"
+        },
+        {
+          "text": "Le Mordor"
+        }
+      ],
+      "explication": "L'Anneau a été forgé dans les flammes de la Montagne du Destin, et seul son feu peut le détruire."
+    },
+    {
+      "id": "hp056",
+      "text": "Quel livre est le troisième de la saga « Harry Potter » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Prisonnier d'Azkaban",
+          "correct": true
+        },
+        {
+          "text": "Le Prince de Sang-Mêlé"
+        },
+        {
+          "text": "La Chambre des secrets"
+        }
+      ],
+      "explication": "Harry y découvre son parrain Sirius Black, évadé de la prison d'Azkaban."
+    },
+    {
+      "id": "hp057",
+      "text": "Quel est le nom du magicien gris qui guide la Communauté de l'Anneau ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Dumbledore"
+        },
+        {
+          "text": "Saroumane"
+        },
+        {
+          "text": "Radagast"
+        },
+        {
+          "text": "Gandalf",
+          "correct": true
+        }
+      ],
+      "explication": "Gandalf le Gris revient plus puissant sous le nom de Gandalf le Blanc après son combat contre le Balrog."
+    },
+    {
+      "id": "hp058",
+      "text": "Lesquelles de ces créatures existent dans la saga Harry Potter ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Les orques"
+        },
+        {
+          "text": "Les gobelins",
+          "correct": true
+        },
+        {
+          "text": "Les hobbits"
+        },
+        {
+          "text": "Les Ents"
+        },
+        {
+          "text": "Les centaures",
+          "correct": true
+        },
+        {
+          "text": "Les elfes de maison",
+          "correct": true
+        }
+      ],
+      "explication": "Les elfes de maison, les gobelins et les centaures peuplent le monde de Harry Potter ; hobbits, Ents et orques viennent de la Terre du Milieu."
+    },
+    {
+      "id": "hp059",
+      "text": "Quelle créature mi-cheval mi-aigle Hagrid présente-t-il aux élèves ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Un centaure"
+        },
+        {
+          "text": "Un griffon"
+        },
+        {
+          "text": "Un sphinx"
+        },
+        {
+          "text": "Un hippogriffe",
+          "correct": true
+        }
+      ],
+      "explication": "Buck, l'hippogriffe de Hagrid, est un animal fier qu'on doit saluer par une révérence avant de s'en approcher."
+    },
+    {
+      "id": "hp060",
+      "text": "Lesquels de ces mots désignent des créatures du folklore ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Une licorne",
+          "correct": true
+        },
+        {
+          "text": "Un gobelin",
+          "correct": true
+        },
+        {
+          "text": "Un cracmol"
+        },
+        {
+          "text": "Un troll",
+          "correct": true
+        },
+        {
+          "text": "Un hobbit"
+        },
+        {
+          "text": "Un moldu"
+        }
+      ],
+      "explication": "Troll, gobelin et licorne viennent du folklore ; « moldu » et « cracmol » ont été inventés par Rowling, « hobbit » par Tolkien."
+    },
+    {
+      "id": "hp061",
+      "text": "Quel sort invoque un Patronus ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Accio Patronus"
+        },
+        {
+          "text": "Spero Patronum",
+          "correct": true
+        },
+        {
+          "text": "Expecto Patronum"
+        },
+        {
+          "text": "Lumos Maxima"
+        }
+      ],
+      "explication": "« Expecto Patronum » invoque une protection contre les Détraqueurs, à partir d'un souvenir heureux. Celui de Harry prend la forme d'un cerf."
+    },
+    {
+      "id": "hp062",
+      "text": "Quelle voie permet d'accéder au Poudlard Express ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La voie 13"
+        },
+        {
+          "text": "La voie 7"
+        },
+        {
+          "text": "La voie 9 ¾",
+          "correct": true
+        },
+        {
+          "text": "La voie 12 ½"
+        }
+      ],
+      "explication": "On y accède en traversant le mur entre les voies 9 et 10 de la gare de King's Cross, à Londres."
+    },
+    {
+      "id": "hp063",
+      "text": "Lesquels de ces personnages appartiennent à la Communauté de l'Anneau ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Saroumane"
+        },
+        {
+          "text": "Sauron"
+        },
+        {
+          "text": "Gimli",
+          "correct": true
+        },
+        {
+          "text": "Legolas",
+          "correct": true
+        },
+        {
+          "text": "Boromir",
+          "correct": true
+        },
+        {
+          "text": "Aragorn",
+          "correct": true
+        }
+      ],
+      "explication": "La Communauté compte neuf membres : quatre hobbits, Gandalf, Aragorn, Legolas, Gimli et Boromir. Saroumane et Sauron sont leurs ennemis."
+    },
+    {
+      "id": "hp064",
+      "text": "Quel objet permet à Hermione de suivre plusieurs cours en même temps ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Un Retourneur de temps",
+          "correct": true
+        },
+        {
+          "text": "Un Portoloin"
+        },
+        {
+          "text": "Un Miroir du Riséd"
+        },
+        {
+          "text": "Une Pensine"
+        }
+      ],
+      "explication": "Le Retourneur de temps permet de revenir de quelques heures en arrière ; Hermione l'utilise en troisième année."
+    },
+    {
+      "id": "hp065",
+      "text": "Quel est le métier de Rubeus Hagrid à Poudlard ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Professeur de sortilèges"
+        },
+        {
+          "text": "Garde-chasse",
+          "correct": true
+        },
+        {
+          "text": "Concierge"
+        },
+        {
+          "text": "Infirmier"
+        }
+      ],
+      "explication": "Hagrid, mi-géant, s'occupe aussi de la Forêt interdite et enseigne plus tard les soins aux créatures magiques."
+    },
+    {
+      "id": "hp066",
+      "text": "Combien de joueurs une équipe de Quidditch compte-t-elle sur le terrain ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Quatre"
+        },
+        {
+          "text": "Onze"
+        },
+        {
+          "text": "Sept",
+          "correct": true
+        },
+        {
+          "text": "Quinze"
+        }
+      ],
+      "explication": "Une équipe comprend trois poursuiveurs, deux batteurs, un gardien et un attrapeur."
+    },
+    {
+      "id": "hp067",
+      "text": "Quel pseudonyme Rowling utilise-t-elle pour ses romans policiers ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "John Doe"
+        },
+        {
+          "text": "Albus Black"
+        },
+        {
+          "text": "Robert Galbraith",
+          "correct": true
+        }
+      ],
+      "explication": "Les enquêtes du détective Cormoran Strike sont signées Robert Galbraith, nom dévoilé en 2013."
+    },
+    {
+      "id": "hp068",
+      "text": "Lesquels de ces livres sont de J.R.R. Tolkien ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le Trône de fer"
+        },
+        {
+          "text": "Le Sorceleur"
+        },
+        {
+          "text": "Eragon"
+        },
+        {
+          "text": "Le Hobbit",
+          "correct": true
+        },
+        {
+          "text": "Le Silmarillion",
+          "correct": true
+        },
+        {
+          "text": "Les Deux Tours",
+          "correct": true
+        }
+      ],
+      "explication": "Le Hobbit, Le Silmarillion et Les Deux Tours sont de Tolkien ; les trois autres viennent d'autres auteurs."
+    },
+    {
+      "id": "hp069",
+      "text": "Quelle maison a pour emblème un lion ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Lannister",
+          "correct": true
+        },
+        {
+          "text": "Targaryen"
+        }
+      ],
+      "explication": "La maison Lannister, très riche, a un lion d'or sur fond rouge, et la devise « Un Lannister paie toujours ses dettes »."
+    },
+    {
+      "id": "hp070",
+      "text": "Quelle table réunit les chevaliers du roi Arthur ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La Table ronde",
+          "correct": true
+        },
+        {
+          "text": "La Table carrée"
+        },
+        {
+          "text": "La Table d'or"
+        },
+        {
+          "text": "La Table des Rois"
+        }
+      ],
+      "explication": "La Table ronde évite les querelles de préséance, car personne n'y est placé plus haut qu'un autre."
+    },
+    {
+      "id": "hp071",
+      "text": "Quel animal représente la maison Serdaigle ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Un serpent"
+        },
+        {
+          "text": "Un lion"
+        },
+        {
+          "text": "Un blaireau"
+        },
+        {
+          "text": "Un aigle",
+          "correct": true
+        }
+      ],
+      "explication": "Serdaigle accueille les plus intelligents, et son emblème est un aigle bleu et bronze. Luna Lovegood en est issue."
+    },
+    {
+      "id": "hp072",
+      "text": "Quelle créature Hagrid élève-t-il dans le premier tome ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Un phénix"
+        },
+        {
+          "text": "Un dragon",
+          "correct": true
+        },
+        {
+          "text": "Un griffon"
+        },
+        {
+          "text": "Un hippogriffe"
+        }
+      ],
+      "explication": "Norbert, un dragon, est un œuf gagné par Hagrid. Harry et ses amis l'aident à l'envoyer en Roumanie."
+    },
+    {
+      "id": "hp073",
+      "text": "Comment s'appelle la prison des sorciers ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Gringotts"
+        },
+        {
+          "text": "Pré-au-Lard"
+        },
+        {
+          "text": "Azkaban",
+          "correct": true
+        },
+        {
+          "text": "Durmstrang"
+        }
+      ],
+      "explication": "Azkaban, forteresse située sur une île de la mer du Nord, est gardée par des Détraqueurs."
+    },
+    {
+      "id": "hp074",
+      "text": "Comment s'appelle le chat d'Hermione ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Pattenrond",
+          "correct": true
+        },
+        {
+          "text": "Croûtard"
+        },
+        {
+          "text": "Miss Teigne"
+        },
+        {
+          "text": "Mistigri"
+        }
+      ],
+      "explication": "Pattenrond, chat roux à la tête aplatie, est un demi-fléreur très intelligent qui reconnaît Peter Pettigrow transformé en rat."
+    },
+    {
+      "id": "hp075",
+      "text": "Lesquels de ces personnages sont des elfes dans Tolkien ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Gimli"
+        },
+        {
+          "text": "Galadriel",
+          "correct": true
+        },
+        {
+          "text": "Gollum"
+        },
+        {
+          "text": "Elrond",
+          "correct": true
+        },
+        {
+          "text": "Boromir"
+        },
+        {
+          "text": "Legolas",
+          "correct": true
+        }
+      ],
+      "explication": "Legolas, Elrond et Galadriel sont des elfes ; Gimli est un nain, Gollum un hobbit et Boromir un homme."
+    },
+    {
+      "id": "hp076",
+      "text": "Quel livre est le deuxième de la saga « Harry Potter » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La Coupe de feu"
+        },
+        {
+          "text": "L'Ordre du phénix"
+        },
+        {
+          "text": "Le Prisonnier d'Azkaban"
+        },
+        {
+          "text": "La Chambre des secrets",
+          "correct": true
+        }
+      ],
+      "explication": "Le deuxième tome est paru en 1998 ; la chambre contient un monstre qui menace les élèves nés de parents moldus."
+    },
+    {
+      "id": "hp077",
+      "text": "Quel sort permet d'allumer le bout de sa baguette ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Nox"
+        },
+        {
+          "text": "Lumos",
+          "correct": true
+        },
+        {
+          "text": "Accio"
+        },
+        {
+          "text": "Impero"
+        }
+      ],
+      "explication": "« Lumos » fait de la lumière et « Nox » l'éteint. Accio, lui, fait venir un objet à soi."
+    },
+    {
+      "id": "hp078",
+      "text": "Qui est l'auteur du « Seigneur des anneaux » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "J.R.R. Tolkien",
+          "correct": true
+        },
+        {
+          "text": "C.S. Lewis"
+        },
+        {
+          "text": "Philip Pullman"
+        },
+        {
+          "text": "Terry Pratchett"
+        }
+      ],
+      "explication": "John Ronald Reuel Tolkien, professeur à Oxford et spécialiste de langues anciennes, y a inventé plusieurs langues elfiques."
+    },
+    {
+      "id": "hp079",
+      "text": "Quel est le nom de l'hôpital des sorciers à Londres ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Terrier"
+        },
+        {
+          "text": "Gringotts"
+        },
+        {
+          "text": "Sainte-Mangouste",
+          "correct": true
+        },
+        {
+          "text": "Azkaban"
+        }
+      ],
+      "explication": "L'hôpital Sainte-Mangouste soigne les maladies et accidents magiques. Neville Londubat y rend visite à ses parents."
+    },
+    {
+      "id": "hp080",
+      "text": "Lesquels de ces objets magiques appartiennent à Harry ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Une cape d'invisibilité",
+          "correct": true
+        },
+        {
+          "text": "Le Choixpeau"
+        },
+        {
+          "text": "Un Retourneur de temps"
+        },
+        {
+          "text": "Un Éclair de feu",
+          "correct": true
+        },
+        {
+          "text": "La Carte du Maraudeur",
+          "correct": true
+        },
+        {
+          "text": "La Pensine"
+        }
+      ],
+      "explication": "La Carte du Maraudeur, l'Éclair de feu et la cape sont à Harry ; le Retourneur appartient à Hermione, et la Pensine à Dumbledore."
+    },
+    {
+      "id": "hp081",
+      "text": "Quel acteur interprète Ron Weasley au cinéma ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Matthew Lewis"
+        },
+        {
+          "text": "Daniel Radcliffe"
+        },
+        {
+          "text": "Tom Felton"
+        },
+        {
+          "text": "Rupert Grint",
+          "correct": true
+        }
+      ],
+      "explication": "Rupert Grint a joué Ron dans les huit films ; il a aussi joué dans la série « Servant »."
+    },
+    {
+      "id": "hp082",
+      "text": "Comment s'appellent les arbres vivants et parlants dans Tolkien ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Les Ents",
+          "correct": true
+        },
+        {
+          "text": "Les Orques"
+        },
+        {
+          "text": "Les Nazgûl"
+        },
+        {
+          "text": "Les Trolls"
+        }
+      ],
+      "explication": "Les Ents, dont le plus connu est Sylvebarbe, gardent les forêts de la Terre du Milieu et marchent à la guerre contre Saroumane."
+    },
+    {
+      "id": "hp083",
+      "text": "Quel sort sert à désarmer un adversaire ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Accio"
+        },
+        {
+          "text": "Expelliarmus",
+          "correct": true
+        },
+        {
+          "text": "Lumos"
+        },
+        {
+          "text": "Alohomora"
+        }
+      ],
+      "explication": "« Expelliarmus » est le sortilège de désarmement favori de Harry ; il l'utilise lors de son dernier duel contre Voldemort."
+    },
+    {
+      "id": "hp084",
+      "text": "Lesquelles de ces écoles de magie sont dans le Tournoi des Trois Sorciers ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Salem"
+        },
+        {
+          "text": "Gryffondor"
+        },
+        {
+          "text": "Poudlard",
+          "correct": true
+        },
+        {
+          "text": "Ilvermorny"
+        },
+        {
+          "text": "Beauxbâtons",
+          "correct": true
+        },
+        {
+          "text": "Durmstrang",
+          "correct": true
+        }
+      ],
+      "explication": "Trois écoles participent au Tournoi des Trois Sorciers ; Ilvermorny est l'école américaine."
+    },
+    {
+      "id": "hp085",
+      "text": "Comment s'appelle la potion de chance ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Veritaserum"
+        },
+        {
+          "text": "Polynectar"
+        },
+        {
+          "text": "Amortentia"
+        },
+        {
+          "text": "Felix Felicis",
+          "correct": true
+        }
+      ],
+      "explication": "Felix Felicis est un élixir de chance très rare, que Harry reçoit d'Horace Slughorn en cours de potions."
+    },
+    {
+      "id": "hp086",
+      "text": "Quelle langue Tolkien a-t-il inventée pour les elfes ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le klingon"
+        },
+        {
+          "text": "Le valyrien"
+        },
+        {
+          "text": "Le sindarin",
+          "correct": true
+        },
+        {
+          "text": "Le dothraki"
+        }
+      ],
+      "explication": "Tolkien a créé l'elfique, dont le quenya et le sindarin. Le dothraki et le valyrien viennent de Game of Thrones."
+    },
+    {
+      "id": "hp087",
+      "text": "Qui est le parrain de Harry Potter ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Arthur Weasley"
+        },
+        {
+          "text": "Rubeus Hagrid"
+        },
+        {
+          "text": "Remus Lupin"
+        },
+        {
+          "text": "Sirius Black",
+          "correct": true
+        }
+      ],
+      "explication": "Sirius Black, ami de James Potter et animagus (un chien noir), est faussement accusé du meurtre de ses amis."
+    },
+    {
+      "id": "hp088",
+      "text": "Lesquelles de ces maisons existent à Poudlard ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Serdaigle",
+          "correct": true
+        },
+        {
+          "text": "Durmstrang"
+        },
+        {
+          "text": "Gryffondor",
+          "correct": true
+        },
+        {
+          "text": "Ilvermorny"
+        },
+        {
+          "text": "Poufsouffle",
+          "correct": true
+        },
+        {
+          "text": "Beauxbâtons"
+        }
+      ],
+      "explication": "Poudlard compte quatre maisons : Gryffondor, Serdaigle, Poufsouffle et Serpentard. Durmstrang et Beauxbâtons sont d'autres écoles."
+    },
+    {
+      "id": "hp089",
+      "text": "Lesquels de ces personnages sont des Weasley ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Luna"
+        },
+        {
+          "text": "Harry"
+        },
+        {
+          "text": "Ginny",
+          "correct": true
+        },
+        {
+          "text": "Fred",
+          "correct": true
+        },
+        {
+          "text": "Ron",
+          "correct": true
+        },
+        {
+          "text": "Neville"
+        }
+      ],
+      "explication": "Ron, Ginny et Fred sont des Weasley ; Harry Potter épousera Ginny dans l'épilogue."
+    },
+    {
+      "id": "hp090",
+      "text": "Comment appelle-t-on la contrée paisible des hobbits ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Rohan"
+        },
+        {
+          "text": "La Comté",
+          "correct": true
+        },
+        {
+          "text": "Fondcombe"
+        },
+        {
+          "text": "Le Gondor"
+        }
+      ],
+      "explication": "La Comté, aux collines verdoyantes, est un pays de fermiers et de fêtards où règnent les bons repas."
+    },
+    {
+      "id": "hp091",
+      "text": "Lesquels de ces personnages sont des Mangemorts ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Sirius Black"
+        },
+        {
+          "text": "Bellatrix Lestrange",
+          "correct": true
+        },
+        {
+          "text": "Arthur Weasley"
+        },
+        {
+          "text": "Lucius Malefoy",
+          "correct": true
+        },
+        {
+          "text": "Peter Pettigrow",
+          "correct": true
+        },
+        {
+          "text": "Remus Lupin"
+        }
+      ],
+      "explication": "Bellatrix, Lucius et Pettigrow servent Voldemort ; Sirius, Remus et Arthur appartiennent à l'Ordre du Phénix."
+    },
+    {
+      "id": "hp092",
+      "text": "Lesquels de ces aliments sont mentionnés dans la saga Harry Potter ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Les Chocogrenouilles",
+          "correct": true
+        },
+        {
+          "text": "Le jus de citrouille",
+          "correct": true
+        },
+        {
+          "text": "Les cookies enchantés"
+        },
+        {
+          "text": "Les dragées surprises",
+          "correct": true
+        },
+        {
+          "text": "Le soda de dragon"
+        },
+        {
+          "text": "Les pizzas volantes"
+        }
+      ],
+      "explication": "Les dragées Bertie Crochue, les Chocogrenouilles et le jus de citrouille sont des classiques du monde des sorciers."
+    },
+    {
+      "id": "hp093",
+      "text": "Quel est le nom du porteur de l'Anneau unique ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Frodon Sacquet",
+          "correct": true
+        },
+        {
+          "text": "Bilbon Sacquet"
+        },
+        {
+          "text": "Peregrin Touque"
+        },
+        {
+          "text": "Samsagace Gamegie"
+        }
+      ],
+      "explication": "Frodon, jeune hobbit de la Comté, hérite de l'Anneau de son oncle Bilbon et doit le détruire."
+    },
+    {
+      "id": "hp094",
+      "text": "Quel roman de fantasy met en scène un sorcier du nom de Rincevent ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le Cycle de Terremer"
+        },
+        {
+          "text": "L'Épée de vérité"
+        },
+        {
+          "text": "Les Annales du Disque-monde",
+          "correct": true
+        },
+        {
+          "text": "La Belgariade"
+        }
+      ],
+      "explication": "Rincevent, magicien raté, est un personnage de Terry Pratchett, dans la série humoristique « Les Annales du Disque-monde »."
+    },
+    {
+      "id": "hp095",
+      "text": "Quel mot désigne une créature mi-humaine mi-cheval ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Un faune"
+        },
+        {
+          "text": "Un minotaure"
+        },
+        {
+          "text": "Un satyre"
+        },
+        {
+          "text": "Un centaure",
+          "correct": true
+        }
+      ],
+      "explication": "Les centaures vivent dans la Forêt interdite de Poudlard, et aussi dans la mythologie grecque."
+    },
+    {
+      "id": "hp096",
+      "text": "Lesquels de ces sorts sont des sortilèges impardonnables ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Avada Kedavra",
+          "correct": true
+        },
+        {
+          "text": "Accio"
+        },
+        {
+          "text": "Lumos"
+        },
+        {
+          "text": "Expelliarmus"
+        },
+        {
+          "text": "Endoloris",
+          "correct": true
+        },
+        {
+          "text": "Imperium",
+          "correct": true
+        }
+      ],
+      "explication": "Les trois sortilèges impardonnables sont Avada Kedavra (qui tue), Endoloris (qui torture) et Imperium (qui contrôle) ; leur usage est puni de prison."
+    },
+    {
+      "id": "hp097",
+      "text": "Quelle Relique de la Mort est la plus puissante des trois ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "La Cape d'invisibilité"
+        },
+        {
+          "text": "La Baguette de Sureau",
+          "correct": true
+        }
+      ],
+      "explication": "La Baguette de Sureau est la baguette la plus puissante qui soit. Les trois Reliques réunies font de leur propriétaire le « maître de la Mort »."
+    },
+    {
+      "id": "hp098",
+      "text": "Lesquels de ces enfants sont dans « Le Monde de Narnia » ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Peter",
+          "correct": true
+        },
+        {
+          "text": "Hermione"
+        },
+        {
+          "text": "Lucy",
+          "correct": true
+        },
+        {
+          "text": "Harry"
+        },
+        {
+          "text": "Susan",
+          "correct": true
+        },
+        {
+          "text": "Edmund",
+          "correct": true
+        }
+      ],
+      "explication": "Peter, Susan, Edmund et Lucy Pevensie découvrent Narnia, alors que Harry et Hermione appartiennent à une autre saga."
+    },
+    {
+      "id": "hp099",
+      "text": "Quel enchanteur conseille le roi Arthur ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Morgane"
+        },
+        {
+          "text": "Merlin",
+          "correct": true
+        },
+        {
+          "text": "Mordred"
+        }
+      ],
+      "explication": "Dans la légende arthurienne, Merlin est un sage conseiller ; la sorcière Morgane est la demi-sœur d'Arthur."
+    },
+    {
+      "id": "hp100",
+      "text": "Lesquels de ces peuples vivent dans la Terre du Milieu ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Les moldus"
+        },
+        {
+          "text": "Les centaures"
+        },
+        {
+          "text": "Les hobbits",
+          "correct": true
+        },
+        {
+          "text": "Les elfes",
+          "correct": true
+        },
+        {
+          "text": "Les gobelins de Gringotts"
+        },
+        {
+          "text": "Les nains",
+          "correct": true
+        }
+      ],
+      "explication": "La Terre du Milieu est peuplée de hobbits, d'elfes, de nains, d'hommes et d'orques."
+    },
+    {
+      "id": "hp101",
+      "text": "Comment s'appelle l'elfe de maison libéré par Harry ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Kreattur"
+        },
+        {
+          "text": "Dobby",
+          "correct": true
+        },
+        {
+          "text": "Winky"
+        },
+        {
+          "text": "Hokey"
+        }
+      ],
+      "explication": "Harry libère Dobby en lui offrant une chaussette. L'elfe retrouvera Harry à plusieurs reprises avant de mourir en héros."
+    },
+    {
+      "id": "hp102",
+      "text": "Lesquelles de ces sagas sont des sagas de fantasy ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le Seigneur des anneaux",
+          "correct": true
+        },
+        {
+          "text": "Star Wars"
+        },
+        {
+          "text": "Le Trône de fer",
+          "correct": true
+        },
+        {
+          "text": "Dune"
+        },
+        {
+          "text": "Harry Potter",
+          "correct": true
+        },
+        {
+          "text": "Alien"
+        }
+      ],
+      "explication": "Le Seigneur des anneaux, Harry Potter et Le Trône de fer sont de la fantasy ; Star Wars, Dune et Alien relèvent de la science-fiction."
+    },
+    {
+      "id": "hp103",
+      "text": "Lesquelles de ces Reliques de la Mort existent ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le Retourneur de temps"
+        },
+        {
+          "text": "La Cape d'invisibilité",
+          "correct": true
+        },
+        {
+          "text": "La Pensine"
+        },
+        {
+          "text": "L'Épée de Gryffondor"
+        },
+        {
+          "text": "La Pierre de Résurrection",
+          "correct": true
+        },
+        {
+          "text": "La Baguette de Sureau",
+          "correct": true
+        }
+      ],
+      "explication": "Selon le conte des trois frères, la Baguette de Sureau, la Pierre de Résurrection et la Cape d'invisibilité forment les Reliques de la Mort."
+    },
+    {
+      "id": "hp104",
+      "text": "Comment s'appelle le meilleur ami de Harry ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Ron Weasley",
+          "correct": true
+        },
+        {
+          "text": "Neville Londubat"
+        },
+        {
+          "text": "Seamus Finnigan"
+        },
+        {
+          "text": "Draco Malefoy"
+        }
+      ],
+      "explication": "Ron, membre d'une grande famille de sorciers roux, rencontre Harry dans le Poudlard Express."
+    },
+    {
+      "id": "hp105",
+      "text": "Quel est le nom de la potion qui permet de prendre l'apparence d'un autre ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le Veritaserum"
+        },
+        {
+          "text": "Le Felix Felicis"
+        },
+        {
+          "text": "Le Polynectar",
+          "correct": true
+        },
+        {
+          "text": "L'Amortentia"
+        }
+      ],
+      "explication": "Le Polynectar permet d'adopter l'apparence d'une autre personne pendant une heure, à condition d'avoir un de ses cheveux."
+    },
+    {
+      "id": "hp106",
+      "text": "Quelle actrice joue la professeure McGonagall ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Julie Walters"
+        },
+        {
+          "text": "Emma Thompson"
+        },
+        {
+          "text": "Maggie Smith",
+          "correct": true
+        },
+        {
+          "text": "Helena Bonham Carter"
+        }
+      ],
+      "explication": "Maggie Smith joue la directrice de Gryffondor ; l'actrice britannique est aussi connue pour « Downton Abbey »."
+    },
+    {
+      "id": "hp107",
+      "text": "Quelle est la nationalité de l'autrice J.K. Rowling ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Irlandaise"
+        },
+        {
+          "text": "Britannique",
+          "correct": true
+        },
+        {
+          "text": "Canadienne"
+        },
+        {
+          "text": "Américaine"
+        }
+      ],
+      "explication": "J.K. Rowling est née en Angleterre ; elle a rédigé une grande partie du premier tome dans des cafés d'Édimbourg."
+    },
+    {
+      "id": "hp108",
+      "text": "Quelle sorcière règne sur Narnia dans le premier tome ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La Sorcière verte"
+        },
+        {
+          "text": "La Reine rouge"
+        },
+        {
+          "text": "La Méchante Sorcière"
+        },
+        {
+          "text": "La Sorcière blanche",
+          "correct": true
+        }
+      ],
+      "explication": "La Sorcière blanche maintient Narnia dans un hiver éternel, sans jamais voir arriver Noël."
+    },
+    {
+      "id": "hp109",
+      "text": "Quelle banque est gérée par des gobelins dans le monde des sorciers ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Gringotts",
+          "correct": true
+        },
+        {
+          "text": "Ollivander"
+        },
+        {
+          "text": "Poudlard"
+        },
+        {
+          "text": "Azkaban"
+        }
+      ],
+      "explication": "La banque Gringotts, située sur le Chemin de Traverse, garde les coffres des sorciers ; ses sous-sols sont protégés par un dragon."
+    },
+    {
+      "id": "hp110",
+      "text": "Quel acteur a joué Severus Rogue au cinéma ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Alan Rickman",
+          "correct": true
+        },
+        {
+          "text": "Richard Harris"
+        },
+        {
+          "text": "Ian McKellen"
+        },
+        {
+          "text": "Michael Gambon"
+        }
+      ],
+      "explication": "Alan Rickman joue Rogue dans les huit films, rôle qu'il a tenu jusqu'au bout sans connaître toute la fin de l'histoire."
+    },
+    {
+      "id": "hp111",
+      "text": "Lesquels de ces films sont réalisés par Peter Jackson ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Les Deux Tours",
+          "correct": true
+        },
+        {
+          "text": "Alice au pays des merveilles"
+        },
+        {
+          "text": "Le Retour du roi",
+          "correct": true
+        },
+        {
+          "text": "Le Monde de Narnia"
+        },
+        {
+          "text": "Eragon"
+        },
+        {
+          "text": "Un voyage inattendu",
+          "correct": true
+        }
+      ],
+      "explication": "Peter Jackson a réalisé les trilogies du « Seigneur des anneaux » et du « Hobbit »."
+    },
+    {
+      "id": "hp112",
+      "text": "Dans quelle maison est réparti Harry Potter ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Serdaigle"
+        },
+        {
+          "text": "Serpentard"
+        },
+        {
+          "text": "Gryffondor",
+          "correct": true
+        },
+        {
+          "text": "Poufsouffle"
+        }
+      ],
+      "explication": "Le Choixpeau a failli l'envoyer à Serpentard, mais Harry a demandé à ne pas y aller."
+    },
+    {
+      "id": "hp113",
+      "text": "Quel est le prénom de Snow, le « bâtard » de Winterfell ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Rob"
+        },
+        {
+          "text": "Ned"
+        },
+        {
+          "text": "Bran"
+        },
+        {
+          "text": "Jon",
+          "correct": true
+        }
+      ],
+      "explication": "Jon Snow est élevé à Winterfell par Ned Stark, qui lui donne son nom de bâtard « Snow »."
+    },
+    {
+      "id": "hp114",
+      "text": "Comment appellent les sorciers les humains sans pouvoirs magiques ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Les Cracmols"
+        },
+        {
+          "text": "Les Moldus",
+          "correct": true
+        },
+        {
+          "text": "Les Hobbits"
+        },
+        {
+          "text": "Les Fléreurs"
+        }
+      ],
+      "explication": "Le mot « Moldu » vient de l'anglais « Muggle » et désigne les humains sans pouvoirs : la famille Dursley en est l'exemple."
+    },
+    {
+      "id": "hp115",
+      "text": "Quel objet Harry reçoit-il à Noël dans le premier tome ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Une Carte du Maraudeur"
+        },
+        {
+          "text": "Un Éclair de feu"
+        },
+        {
+          "text": "Une cape d'invisibilité",
+          "correct": true
+        },
+        {
+          "text": "Un vif d'or"
+        }
+      ],
+      "explication": "La cape d'invisibilité, ayant appartenu à son père, est l'une des trois Reliques de la Mort."
+    },
+    {
+      "id": "hp116",
+      "text": "Quel est le titre du roman qui précède « Le Seigneur des anneaux » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le Hobbit",
+          "correct": true
+        },
+        {
+          "text": "Le Livre perdu"
+        },
+        {
+          "text": "Les Contes inachevés"
+        },
+        {
+          "text": "Le Silmarillion"
+        }
+      ],
+      "explication": "« Le Hobbit » (1937) raconte les aventures de Bilbon qui découvre l'Anneau en rencontrant Gollum."
+    },
+    {
+      "id": "hp117",
+      "text": "Quelle forme a la cicatrice de Harry Potter ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Un cercle"
+        },
+        {
+          "text": "Un éclair",
+          "correct": true
+        },
+        {
+          "text": "Une étoile"
+        },
+        {
+          "text": "Un serpent"
+        }
+      ],
+      "explication": "Harry a gardé cette cicatrice en forme d'éclair du sortilège que Voldemort lui a jeté quand il était bébé."
+    },
+    {
+      "id": "hp118",
+      "text": "Quel acteur interprète Draco Malefoy ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Daniel Radcliffe"
+        },
+        {
+          "text": "Rupert Grint"
+        },
+        {
+          "text": "Matthew Lewis"
+        },
+        {
+          "text": "Tom Felton",
+          "correct": true
+        }
+      ],
+      "explication": "Tom Felton joue Draco, l'ennemi de Harry. Il a gardé son rôle dans les huit films."
+    },
+    {
+      "id": "hp119",
+      "text": "Quelle créature garde la prison d'Azkaban ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Les Dragons"
+        },
+        {
+          "text": "Les Détraqueurs",
+          "correct": true
+        },
+        {
+          "text": "Les Trolls"
+        },
+        {
+          "text": "Les Gobelins"
+        }
+      ],
+      "explication": "Les Détraqueurs se nourrissent des souvenirs heureux et aspirent le bonheur autour d'eux."
+    },
+    {
+      "id": "hp120",
+      "text": "Combien de tomes compte la série « Harry Potter » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Huit"
+        },
+        {
+          "text": "Six"
+        },
+        {
+          "text": "Cinq"
+        },
+        {
+          "text": "Sept",
+          "correct": true
+        }
+      ],
+      "explication": "Les sept romans suivent les sept années d'études de Harry à Poudlard, de l'âge de 11 à 17 ans."
+    }
+  ]
+}

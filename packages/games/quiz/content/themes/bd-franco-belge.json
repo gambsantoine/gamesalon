@@ -1,0 +1,2669 @@
+{
+  "id": "bd-franco-belge",
+  "name": "BD franco-belges",
+  "emoji": "💬",
+  "hue": 45,
+  "category": "Culture et loisirs",
+  "questions": [
+    {
+      "id": "bd001",
+      "text": "Quel est le métier de Gaston Lagaffe ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Garçon de bureau",
+          "correct": true
+        },
+        {
+          "text": "Journaliste"
+        },
+        {
+          "text": "Dessinateur"
+        },
+        {
+          "text": "Comptable"
+        }
+      ],
+      "explication": "Gaston travaille à la rédaction du journal Spirou, où ses inventions farfelues causent des ennuis au rédacteur en chef Fantasio."
+    },
+    {
+      "id": "bd002",
+      "text": "Quel druide prépare la potion magique ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Abraracourcix"
+        },
+        {
+          "text": "Panoramix",
+          "correct": true
+        },
+        {
+          "text": "Assurancetourix"
+        }
+      ],
+      "explication": "Panoramix cueille du gui avec une serpe d'or dans la forêt. Son nom est un jeu de mots avec « panorama »."
+    },
+    {
+      "id": "bd003",
+      "text": "Quel album de Tintin se passe en grande partie en Chine ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Tintin au Tibet"
+        },
+        {
+          "text": "Le Sceptre d'Ottokar"
+        },
+        {
+          "text": "Le Lotus bleu",
+          "correct": true
+        }
+      ],
+      "explication": "Hergé s'est documenté avec son ami chinois Tchang Tchong-jen pour « Le Lotus bleu » (1936). Ce dernier est devenu Tchang dans « Tintin au Tibet »."
+    },
+    {
+      "id": "bd004",
+      "text": "Quel animal est le héros de la série « Blacksad » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Un lion"
+        },
+        {
+          "text": "Un corbeau"
+        },
+        {
+          "text": "Un chat noir",
+          "correct": true
+        },
+        {
+          "text": "Un loup"
+        }
+      ],
+      "explication": "Blacksad est un détective chat noir dans l'Amérique des années 1950. La série est dessinée par l'Espagnol Juanjo Guarnido."
+    },
+    {
+      "id": "bd005",
+      "text": "Dans quelle ville française se tient le grand festival de la bande dessinée ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Lille"
+        },
+        {
+          "text": "Rennes"
+        },
+        {
+          "text": "Lyon"
+        },
+        {
+          "text": "Angoulême",
+          "correct": true
+        }
+      ],
+      "explication": "Le Festival international de la bande dessinée d'Angoulême se déroule chaque année en janvier et décerne le Fauve d'or."
+    },
+    {
+      "id": "bd006",
+      "text": "Quelle est la couleur de la peau des Schtroumpfs ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Bleue",
+          "correct": true
+        },
+        {
+          "text": "Rouge"
+        },
+        {
+          "text": "Rose"
+        }
+      ],
+      "explication": "Les Schtroumpfs sont bleus. Gargamel, leur ennemi, veut les transformer en or pour s'enrichir."
+    },
+    {
+      "id": "bd007",
+      "text": "Comment s'appelle l'ennemi juré de Blake et Mortimer ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Gargamel"
+        },
+        {
+          "text": "Olrik",
+          "correct": true
+        },
+        {
+          "text": "Dupont"
+        },
+        {
+          "text": "Rackham"
+        }
+      ],
+      "explication": "Le colonel Olrik, ennemi de Blake et Mortimer, apparaît dès « Le Secret de l'Espadon ». Edgar P. Jacobs en est le créateur."
+    },
+    {
+      "id": "bd008",
+      "text": "Que chante Lucky Luke en partant au soleil couchant ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "I'm a poor lonesome cowboy",
+          "correct": true
+        },
+        {
+          "text": "Home on the Range"
+        },
+        {
+          "text": "Yankee Doodle"
+        },
+        {
+          "text": "Camptown Races"
+        }
+      ],
+      "explication": "Chaque album se termine ainsi, avec le cow-boy solitaire qui s'éloigne sur Jolly Jumper, la cigarette ou la brindille aux lèvres."
+    },
+    {
+      "id": "bd009",
+      "text": "Comment s'appelle la seule fille du village des Schtroumpfs au début ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Schtroumpflette"
+        },
+        {
+          "text": "La Schtroumpfette",
+          "correct": true
+        },
+        {
+          "text": "Mamie Schtroumpf"
+        },
+        {
+          "text": "Schtroumpf Rose"
+        }
+      ],
+      "explication": "Gargamel a conçu la Schtroumpfette pour semer la discorde ; le Grand Schtroumpf l'a ensuite transformée en une vraie Schtroumpfette blonde."
+    },
+    {
+      "id": "bd010",
+      "text": "Quel dessinateur a créé « Boule et Bill » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Peyo"
+        },
+        {
+          "text": "Franquin"
+        },
+        {
+          "text": "Roba",
+          "correct": true
+        },
+        {
+          "text": "Morris"
+        }
+      ],
+      "explication": "Jean Roba a créé la série en 1959, puis l'a fait paraître dans le journal Spirou. Il l'a dessinée jusqu'en 1980."
+    },
+    {
+      "id": "bd011",
+      "text": "Lesquels de ces personnages sont dans « Lucky Luke » ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Gaston"
+        },
+        {
+          "text": "Obélix"
+        },
+        {
+          "text": "Joe Dalton",
+          "correct": true
+        },
+        {
+          "text": "Milou"
+        },
+        {
+          "text": "Rantanplan",
+          "correct": true
+        },
+        {
+          "text": "Jolly Jumper",
+          "correct": true
+        }
+      ],
+      "explication": "Jolly Jumper, Rantanplan et Joe Dalton sont les compagnons ou ennemis de Lucky Luke, héros solitaire du Far West."
+    },
+    {
+      "id": "bd012",
+      "text": "Comment s'appelle le chef du village d'Astérix ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Panoramix"
+        },
+        {
+          "text": "Agecanonix"
+        },
+        {
+          "text": "Cétautomatix"
+        },
+        {
+          "text": "Abraracourcix",
+          "correct": true
+        }
+      ],
+      "explication": "Abraracourcix, que l'on porte sur un bouclier, redoute seulement que le ciel lui tombe sur la tête."
+    },
+    {
+      "id": "bd013",
+      "text": "Quel est le métier d'Ordralfabétix ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Boulanger"
+        },
+        {
+          "text": "Forgeron"
+        },
+        {
+          "text": "Bûcheron"
+        },
+        {
+          "text": "Poissonnier",
+          "correct": true
+        }
+      ],
+      "explication": "Ordralfabétix vend du poisson pas toujours frais, ce qui provoque régulièrement des bagarres dans le village."
+    },
+    {
+      "id": "bd014",
+      "text": "Lesquels sont des personnages de la série « Les Tuniques bleues » ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Chesterfield",
+          "correct": true
+        },
+        {
+          "text": "Blutch",
+          "correct": true
+        },
+        {
+          "text": "Lucky Luke"
+        },
+        {
+          "text": "Gaston"
+        }
+      ],
+      "explication": "Chesterfield et Blutch sont les deux héros de la série, qui se déroule pendant la guerre de Sécession."
+    },
+    {
+      "id": "bd015",
+      "text": "Qui est le meilleur ami de Spirou ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Haddock"
+        },
+        {
+          "text": "Tintin"
+        },
+        {
+          "text": "Fantasio",
+          "correct": true
+        },
+        {
+          "text": "Gaston"
+        }
+      ],
+      "explication": "Fantasio, journaliste, est le compagnon de Spirou. Ils ont de nombreuses aventures avec le comte de Champignac."
+    },
+    {
+      "id": "bd016",
+      "text": "Qui est le plus grand des frères Dalton ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Jack"
+        },
+        {
+          "text": "Averell",
+          "correct": true
+        },
+        {
+          "text": "Joe"
+        },
+        {
+          "text": "William"
+        }
+      ],
+      "explication": "Averell Dalton, le plus grand et le plus bête, est aussi le plus gourmand ; Joe est le plus petit et le plus nerveux."
+    },
+    {
+      "id": "bd017",
+      "text": "Qu'est-ce qu'un « strip » en BD ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Une courte bande de cases",
+          "correct": true
+        },
+        {
+          "text": "Un titre"
+        },
+        {
+          "text": "Une bulle de texte"
+        },
+        {
+          "text": "Un album entier"
+        }
+      ],
+      "explication": "Un strip tient souvent sur une seule ligne et raconte une petite histoire avec une chute, comme dans les journaux."
+    },
+    {
+      "id": "bd018",
+      "text": "Quel héros de BD est l'héritier d'un empire financier ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Corto Maltese"
+        },
+        {
+          "text": "Thorgal"
+        },
+        {
+          "text": "Largo Winch",
+          "correct": true
+        },
+        {
+          "text": "XIII"
+        }
+      ],
+      "explication": "Largo Winch, orphelin d'origine yougoslave, hérite d'un groupe mondial. La série est écrite par Jean Van Hamme et dessinée par Philippe Francq."
+    },
+    {
+      "id": "bd019",
+      "text": "Quel animal accompagne Spirou ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Un chat"
+        },
+        {
+          "text": "Un écureuil",
+          "correct": true
+        },
+        {
+          "text": "Un perroquet"
+        },
+        {
+          "text": "Un chien"
+        }
+      ],
+      "explication": "Spip est un écureuil intelligent qui sait parler à l'oreille de Spirou, à qui il donne des conseils malicieux."
+    },
+    {
+      "id": "bd020",
+      "text": "Quelle maison d'édition publie les albums de Tintin ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Glénat"
+        },
+        {
+          "text": "Dupuis"
+        },
+        {
+          "text": "Dargaud"
+        },
+        {
+          "text": "Casterman",
+          "correct": true
+        }
+      ],
+      "explication": "Casterman, éditeur belge, publie les aventures de Tintin depuis 1934, sous forme d'albums couleur à partir des années 1940."
+    },
+    {
+      "id": "bd021",
+      "text": "Comment s'appelle le forgeron du village d'Astérix ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Cétautomatix",
+          "correct": true
+        },
+        {
+          "text": "Abraracourcix"
+        },
+        {
+          "text": "Agecanonix"
+        },
+        {
+          "text": "Ordralfabétix"
+        }
+      ],
+      "explication": "Cétautomatix, le forgeron, est constamment en dispute avec Ordralfabétix, le poissonnier. Leur nom est un jeu de mots."
+    },
+    {
+      "id": "bd022",
+      "text": "Lesquels de ces personnages de Tintin sont policiers ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Haddock"
+        },
+        {
+          "text": "Dupond",
+          "correct": true
+        },
+        {
+          "text": "Dupont",
+          "correct": true
+        },
+        {
+          "text": "Tournesol"
+        }
+      ],
+      "explication": "Dupond et Dupont sont deux détectives presque identiques : on les distingue à leurs moustaches, leurs cannes et leurs chapeaux melon."
+    },
+    {
+      "id": "bd023",
+      "text": "Lesquels de ces personnages sont des méchants ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Haddock"
+        },
+        {
+          "text": "Panoramix"
+        },
+        {
+          "text": "Iznogoud",
+          "correct": true
+        },
+        {
+          "text": "Spip"
+        },
+        {
+          "text": "Olrik",
+          "correct": true
+        },
+        {
+          "text": "Gargamel",
+          "correct": true
+        }
+      ],
+      "explication": "Gargamel, Olrik et Iznogoud sont des vilains récurrents ; Panoramix, Spip et Haddock sont du côté des gentils."
+    },
+    {
+      "id": "bd024",
+      "text": "Lesquels de ces personnages ont un chapeau melon ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Dupond",
+          "correct": true
+        },
+        {
+          "text": "Haddock"
+        },
+        {
+          "text": "Tintin"
+        },
+        {
+          "text": "Dupont",
+          "correct": true
+        }
+      ],
+      "explication": "Dupond et Dupont portent un chapeau melon et une canne ; Tintin a un blouson et sa houppette, Haddock une casquette de marin."
+    },
+    {
+      "id": "bd025",
+      "text": "Quel personnage est l'assureur insupportable dans « Tintin » ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Séraphin Lampion",
+          "correct": true
+        },
+        {
+          "text": "Allan"
+        }
+      ],
+      "explication": "Séraphin Lampion, agent d'assurances collant, s'installe à Moulinsart dans « Les Bijoux de la Castafiore »."
+    },
+    {
+      "id": "bd026",
+      "text": "Quel trésor recherchent Tintin et Haddock dans « Le Secret de La Licorne » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Celui de Rackham le Rouge",
+          "correct": true
+        },
+        {
+          "text": "Celui d'Alcazar"
+        },
+        {
+          "text": "Celui d'Ottokar"
+        }
+      ],
+      "explication": "Rackham le Rouge est un pirate dont le trésor est caché grâce à trois parchemins ; Haddock descend d'un chevalier de Hadoque."
+    },
+    {
+      "id": "bd027",
+      "text": "Combien de pages compte traditionnellement un album franco-belge ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "24"
+        },
+        {
+          "text": "48",
+          "correct": true
+        }
+      ],
+      "explication": "Le format de 48 pages cartonnées est devenu le standard de l'album franco-belge à partir des années 1950."
+    },
+    {
+      "id": "bd028",
+      "text": "Comment s'appelle le cheval de Lucky Luke ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Silver"
+        },
+        {
+          "text": "Calamity"
+        },
+        {
+          "text": "Jolly Jumper",
+          "correct": true
+        },
+        {
+          "text": "Tornado"
+        }
+      ],
+      "explication": "Jolly Jumper est un cheval malin qui parle avec Lucky Luke ; son maître tire plus vite que son ombre."
+    },
+    {
+      "id": "bd029",
+      "text": "Quel héros de BD veut « être calife à la place du calife » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Aladin"
+        },
+        {
+          "text": "Haroun"
+        },
+        {
+          "text": "Karim"
+        },
+        {
+          "text": "Iznogoud",
+          "correct": true
+        }
+      ],
+      "explication": "Iznogoud, grand vizir, ourdit des complots pour devenir calife à la place du calife, mais ses plans échouent toujours."
+    },
+    {
+      "id": "bd030",
+      "text": "Quel dessinateur a créé « Gaston Lagaffe » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Franquin",
+          "correct": true
+        },
+        {
+          "text": "Roba"
+        },
+        {
+          "text": "Peyo"
+        },
+        {
+          "text": "Zep"
+        }
+      ],
+      "explication": "André Franquin a créé Gaston en 1957 dans le journal de Spirou. Le personnage est célèbre pour son cadre de bureau désordonné."
+    },
+    {
+      "id": "bd031",
+      "text": "Lesquels de ces personnages sont dans « Astérix » ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Spip"
+        },
+        {
+          "text": "Panoramix",
+          "correct": true
+        },
+        {
+          "text": "Idéfix",
+          "correct": true
+        },
+        {
+          "text": "Assurancetourix",
+          "correct": true
+        },
+        {
+          "text": "Rantanplan"
+        },
+        {
+          "text": "Azraël"
+        }
+      ],
+      "explication": "Panoramix, Idéfix et Assurancetourix vivent au village gaulois ; Rantanplan est de Lucky Luke, Spip de Spirou, Azraël des Schtroumpfs."
+    },
+    {
+      "id": "bd032",
+      "text": "Quel est le premier album de Tintin ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Les Cigares du pharaon"
+        },
+        {
+          "text": "Tintin au pays des Soviets",
+          "correct": true
+        },
+        {
+          "text": "Tintin en Amérique"
+        },
+        {
+          "text": "Tintin au Congo"
+        }
+      ],
+      "explication": "Paru en 1930, cet album en noir et blanc raconte le voyage de Tintin en Union soviétique. Hergé ne l'a jamais refait en couleur."
+    },
+    {
+      "id": "bd033",
+      "text": "Quel est le métier de Tintin ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Professeur"
+        },
+        {
+          "text": "Reporter",
+          "correct": true
+        },
+        {
+          "text": "Marin"
+        }
+      ],
+      "explication": "Tintin est reporter au « Petit Vingtième », le supplément du journal belge où il est apparu pour la première fois en 1929."
+    },
+    {
+      "id": "bd034",
+      "text": "Quel sport pratique Michel Vaillant ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le tennis"
+        },
+        {
+          "text": "Le football"
+        },
+        {
+          "text": "La course automobile",
+          "correct": true
+        },
+        {
+          "text": "Le cyclisme"
+        }
+      ],
+      "explication": "Michel Vaillant est un pilote de course créé par Jean Graton en 1957 ; la série fait découvrir les 24 Heures du Mans."
+    },
+    {
+      "id": "bd035",
+      "text": "Comment s'appelle le navire où Tintin rencontre Haddock ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La Licorne"
+        },
+        {
+          "text": "Le Karaboudjan",
+          "correct": true
+        },
+        {
+          "text": "Le Pourquoi-Pas ?"
+        },
+        {
+          "text": "L'Aurore"
+        }
+      ],
+      "explication": "Dans « Le Crabe aux pinces d'or », Haddock est capitaine du Karaboudjan, cargo dont l'équipage trafique de l'opium à son insu."
+    },
+    {
+      "id": "bd036",
+      "text": "Dans quel journal paraissent les premières aventures de Tintin ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Spirou"
+        },
+        {
+          "text": "Le Soir Illustré"
+        },
+        {
+          "text": "Le Petit Vingtième",
+          "correct": true
+        }
+      ],
+      "explication": "Le supplément pour la jeunesse du quotidien belge Le Vingtième Siècle a publié Tintin à partir du 10 janvier 1929."
+    },
+    {
+      "id": "bd037",
+      "text": "Comment s'appelle le château d'Haddock ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Beaufort"
+        },
+        {
+          "text": "Moulinsart",
+          "correct": true
+        }
+      ],
+      "explication": "Moulinsart (Marlinspike en anglais) est un château imaginaire inspiré du château de Cheverny, dans le Loir-et-Cher."
+    },
+    {
+      "id": "bd038",
+      "text": "Qui invente le sous-marin en forme de requin dans « Tintin » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Dupond"
+        },
+        {
+          "text": "Haddock"
+        },
+        {
+          "text": "Rastapopoulos"
+        },
+        {
+          "text": "Tournesol",
+          "correct": true
+        }
+      ],
+      "explication": "Tournesol construit le sous-marin requin dans « Le Trésor de Rackham le Rouge » pour explorer le fond de la mer."
+    },
+    {
+      "id": "bd039",
+      "text": "Quel magazine français a publié les premiers Astérix ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Pilote",
+          "correct": true
+        },
+        {
+          "text": "Fluide Glacial"
+        },
+        {
+          "text": "Spirou"
+        },
+        {
+          "text": "Tintin"
+        }
+      ],
+      "explication": "Pilote est créé en 1959 par Goscinny, Uderzo et Charlier. Astérix y paraît dès le premier numéro, le 29 octobre 1959."
+    },
+    {
+      "id": "bd040",
+      "text": "Lesquelles de ces BD ont été créées en Belgique ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Les Passagers du vent"
+        },
+        {
+          "text": "Les Schtroumpfs",
+          "correct": true
+        },
+        {
+          "text": "Tintin",
+          "correct": true
+        },
+        {
+          "text": "Spirou",
+          "correct": true
+        },
+        {
+          "text": "Astérix"
+        },
+        {
+          "text": "Titeuf"
+        }
+      ],
+      "explication": "Tintin, Spirou et Les Schtroumpfs sont nés en Belgique, Astérix en France et Titeuf en Suisse."
+    },
+    {
+      "id": "bd041",
+      "text": "Quel animal est Idéfix ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Un chien",
+          "correct": true
+        },
+        {
+          "text": "Un perroquet"
+        },
+        {
+          "text": "Un chat"
+        },
+        {
+          "text": "Un sanglier"
+        }
+      ],
+      "explication": "Idéfix est le petit chien d'Obélix, qui n'accepte pas qu'on abatte un arbre. Il est un des seuls personnages à avoir un sens écologique."
+    },
+    {
+      "id": "bd042",
+      "text": "Comment appelle-t-on l'espace blanc entre deux cases ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le phylactère"
+        },
+        {
+          "text": "La marge"
+        },
+        {
+          "text": "Le cartouche"
+        },
+        {
+          "text": "La gouttière",
+          "correct": true
+        }
+      ],
+      "explication": "La gouttière sépare les cases : le lecteur y reconstitue mentalement l'action entre deux images."
+    },
+    {
+      "id": "bd043",
+      "text": "Lesquelles de ces séries sont écrites par Goscinny ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Les Schtroumpfs"
+        },
+        {
+          "text": "Astérix",
+          "correct": true
+        },
+        {
+          "text": "Iznogoud",
+          "correct": true
+        },
+        {
+          "text": "Tintin"
+        },
+        {
+          "text": "Lucky Luke",
+          "correct": true
+        },
+        {
+          "text": "Gaston"
+        }
+      ],
+      "explication": "Goscinny a écrit Astérix, Lucky Luke et Iznogoud ; Tintin est d'Hergé, Gaston de Franquin, les Schtroumpfs de Peyo."
+    },
+    {
+      "id": "bd044",
+      "text": "Quel Schtroumpf est célèbre pour râler contre tout ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Schtroumpf farceur"
+        },
+        {
+          "text": "Le Schtroumpf grognon",
+          "correct": true
+        },
+        {
+          "text": "Le Schtroumpf bricoleur"
+        },
+        {
+          "text": "Le Schtroumpf costaud"
+        }
+      ],
+      "explication": "Le Schtroumpf grognon déteste tout ; son expression favorite est « Je déteste ça ! ». Le Farceur offre des cadeaux piégés."
+    },
+    {
+      "id": "bd045",
+      "text": "Comment s'appelle l'homme d'affaires toujours furieux dans « Gaston » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "M. Fantasio"
+        },
+        {
+          "text": "M. Prunelle"
+        },
+        {
+          "text": "M. de Mesmaeker",
+          "correct": true
+        },
+        {
+          "text": "M. Boulier"
+        }
+      ],
+      "explication": "Monsieur de Mesmaeker, homme d'affaires toujours prêt à signer un contrat, finit par exploser de colère à cause de Gaston."
+    },
+    {
+      "id": "bd046",
+      "text": "Lesquels de ces auteurs sont belges ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Goscinny"
+        },
+        {
+          "text": "Hergé",
+          "correct": true
+        },
+        {
+          "text": "Peyo",
+          "correct": true
+        },
+        {
+          "text": "Uderzo"
+        },
+        {
+          "text": "Zep"
+        },
+        {
+          "text": "Franquin",
+          "correct": true
+        }
+      ],
+      "explication": "Hergé, Peyo et Franquin sont belges, tandis qu'Uderzo et Goscinny sont français et Zep suisse."
+    },
+    {
+      "id": "bd047",
+      "text": "Quel est le métier de Bianca Castafiore ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Journaliste"
+        },
+        {
+          "text": "Cantatrice",
+          "correct": true
+        },
+        {
+          "text": "Pianiste"
+        },
+        {
+          "text": "Actrice"
+        }
+      ],
+      "explication": "La Castafiore est la célèbre « rossignol milanais » ; elle chante l'air des bijoux de « Faust » à tout propos, au grand dam du capitaine."
+    },
+    {
+      "id": "bd048",
+      "text": "Quel est le titre de la BD de Riad Sattouf sur son enfance ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "L'Arabe du futur",
+          "correct": true
+        },
+        {
+          "text": "Les Cahiers d'Esther"
+        },
+        {
+          "text": "Persépolis"
+        },
+        {
+          "text": "Le Petit Prince"
+        }
+      ],
+      "explication": "Riad Sattouf y raconte son enfance entre la Libye, la Syrie et la France, dans une série en plusieurs tomes."
+    },
+    {
+      "id": "bd049",
+      "text": "Quel album d'Astérix se déroule en Égypte ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Astérix chez les Belges"
+        },
+        {
+          "text": "Le Devin"
+        },
+        {
+          "text": "Astérix et Cléopâtre",
+          "correct": true
+        },
+        {
+          "text": "Astérix légionnaire"
+        }
+      ],
+      "explication": "Astérix et Cléopâtre est paru en 1965. Il a été adapté en dessin animé en 1968 et en film en 2002."
+    },
+    {
+      "id": "bd050",
+      "text": "Comment s'appelle le barde du village gaulois ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Cétautomatix"
+        },
+        {
+          "text": "Idéfix"
+        },
+        {
+          "text": "Ordralfabétix"
+        },
+        {
+          "text": "Assurancetourix",
+          "correct": true
+        }
+      ],
+      "explication": "Assurancetourix chante faux et finit toujours le repas final bâillonné et attaché dans un arbre."
+    },
+    {
+      "id": "bd051",
+      "text": "Quelle est la profession de Yoko Tsuno ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Médecin"
+        },
+        {
+          "text": "Pilote"
+        },
+        {
+          "text": "Électronicienne",
+          "correct": true
+        },
+        {
+          "text": "Archéologue"
+        }
+      ],
+      "explication": "Yoko Tsuno, d'origine japonaise, mêle science-fiction et enquêtes avec ses amis Vic et Pol. Roger Leloup est son auteur."
+    },
+    {
+      "id": "bd052",
+      "text": "Quel humoriste belge a créé « Le Chat » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Franquin"
+        },
+        {
+          "text": "Philippe Geluck",
+          "correct": true
+        },
+        {
+          "text": "Zep"
+        },
+        {
+          "text": "Peyo"
+        }
+      ],
+      "explication": "Le Chat de Geluck est un grand félin à l'allure sérieuse, auteur de répliques absurdes comme « Si vous voyez un chat, c'est un chat »."
+    },
+    {
+      "id": "bd053",
+      "text": "Quelle est la taille d'un Schtroumpf ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Une pomme"
+        },
+        {
+          "text": "Cent pommes"
+        },
+        {
+          "text": "Dix pommes"
+        },
+        {
+          "text": "Trois pommes",
+          "correct": true
+        }
+      ],
+      "explication": "Les Schtroumpfs mesurent « trois pommes de haut ». Ils vivent dans un village de maisons-champignons."
+    },
+    {
+      "id": "bd054",
+      "text": "Lesquels de ces mots désignent des éléments d'une BD ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Case",
+          "correct": true
+        },
+        {
+          "text": "Strophe"
+        },
+        {
+          "text": "Sonnet"
+        },
+        {
+          "text": "Phylactère",
+          "correct": true
+        },
+        {
+          "text": "Onomatopée",
+          "correct": true
+        },
+        {
+          "text": "Alinéa"
+        }
+      ],
+      "explication": "Le phylactère est la bulle, la case est le cadre d'une image, l'onomatopée un bruit écrit (« Boum ! »). Strophe, alinéa et sonnet sont des termes de poésie et d'écriture."
+    },
+    {
+      "id": "bd055",
+      "text": "Comment s'appelle la tortue de Boule et Bill ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Caroline",
+          "correct": true
+        },
+        {
+          "text": "Gaétan"
+        },
+        {
+          "text": "Mirabelle"
+        },
+        {
+          "text": "Cornélius"
+        }
+      ],
+      "explication": "Caroline, la tortue de Boule, vit dans le jardin de la famille. Roba a créé la série en 1959 dans le journal Spirou."
+    },
+    {
+      "id": "bd056",
+      "text": "Quel est le point commun du héros de « XIII » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Il est immortel"
+        },
+        {
+          "text": "Il a perdu la mémoire",
+          "correct": true
+        },
+        {
+          "text": "Il est sourd"
+        },
+        {
+          "text": "Il est aveugle"
+        }
+      ],
+      "explication": "XIII porte sur la clavicule un tatouage du chiffre romain XIII et cherche son identité, sous la plume de Jean Van Hamme et le trait de William Vance."
+    },
+    {
+      "id": "bd057",
+      "text": "Dans quel pays est né Tintin ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "En France"
+        },
+        {
+          "text": "En Suisse"
+        },
+        {
+          "text": "Au Luxembourg"
+        },
+        {
+          "text": "En Belgique",
+          "correct": true
+        }
+      ],
+      "explication": "Hergé était belge, et Tintin est un reporter belge. Le Musée Hergé est situé à Louvain-la-Neuve, en Belgique."
+    },
+    {
+      "id": "bd058",
+      "text": "Lesquels de ces personnages sont dans « Spirou » ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Titeuf"
+        },
+        {
+          "text": "Milou"
+        },
+        {
+          "text": "Bill"
+        },
+        {
+          "text": "Le Marsupilami",
+          "correct": true
+        },
+        {
+          "text": "Fantasio",
+          "correct": true
+        },
+        {
+          "text": "Spip",
+          "correct": true
+        }
+      ],
+      "explication": "Spip, Fantasio et le Marsupilami sont des compagnons de Spirou ; Titeuf, Bill et Milou viennent d'autres séries."
+    },
+    {
+      "id": "bd059",
+      "text": "Qui a créé « Blake et Mortimer » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Jean Van Hamme"
+        },
+        {
+          "text": "Peyo"
+        },
+        {
+          "text": "Edgar P. Jacobs",
+          "correct": true
+        },
+        {
+          "text": "Hergé"
+        }
+      ],
+      "explication": "Edgar P. Jacobs, ancien chanteur d'opéra, a créé la série en 1946 ; elle est ensuite poursuivie par d'autres auteurs après sa mort."
+    },
+    {
+      "id": "bd060",
+      "text": "Lesquels de ces objets appartiennent à Obélix ou à Panoramix ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Un menhir",
+          "correct": true
+        },
+        {
+          "text": "Une serpe d'or",
+          "correct": true
+        },
+        {
+          "text": "Un chapeau melon"
+        },
+        {
+          "text": "Une marmite",
+          "correct": true
+        },
+        {
+          "text": "Un sablier"
+        },
+        {
+          "text": "Un lasso"
+        }
+      ],
+      "explication": "La serpe d'or sert à cueillir le gui, le menhir est le fardeau d'Obélix et la marmite contient la potion magique."
+    },
+    {
+      "id": "bd061",
+      "text": "Qui a créé « Lucky Luke » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Morris",
+          "correct": true
+        },
+        {
+          "text": "Peyo"
+        },
+        {
+          "text": "Hergé"
+        },
+        {
+          "text": "Uderzo"
+        }
+      ],
+      "explication": "Le Belge Maurice De Bevere, dit Morris, crée Lucky Luke en 1946 dans le journal Spirou. René Goscinny l'a ensuite scénarisé."
+    },
+    {
+      "id": "bd062",
+      "text": "Comment s'appelle le chien de Tintin ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Milou",
+          "correct": true
+        },
+        {
+          "text": "Rantanplan"
+        },
+        {
+          "text": "Spip"
+        },
+        {
+          "text": "Idéfix"
+        }
+      ],
+      "explication": "Milou est un fox-terrier blanc, fidèle compagnon de Tintin depuis le premier album ; il s'appelle Snowy en anglais."
+    },
+    {
+      "id": "bd063",
+      "text": "Lesquels de ces albums sont des aventures de Tintin ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Les Dalton se rachètent"
+        },
+        {
+          "text": "Le Lotus bleu",
+          "correct": true
+        },
+        {
+          "text": "Objectif Lune",
+          "correct": true
+        },
+        {
+          "text": "L'Île noire",
+          "correct": true
+        },
+        {
+          "text": "La Zizanie"
+        },
+        {
+          "text": "Le Secret de l'Espadon"
+        }
+      ],
+      "explication": "« Le Lotus bleu », « L'Île noire » et « Objectif Lune » sont des albums de Tintin ; « La Zizanie » est un Astérix, « Les Dalton se rachètent » un Lucky Luke."
+    },
+    {
+      "id": "bd064",
+      "text": "Dans quelle guerre se déroulent « Les Tuniques bleues » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La guerre de Cent Ans"
+        },
+        {
+          "text": "La guerre de Sécession",
+          "correct": true
+        },
+        {
+          "text": "La Première Guerre mondiale"
+        },
+        {
+          "text": "La guerre d'indépendance"
+        }
+      ],
+      "explication": "Le sergent Chesterfield et le caporal Blutch, soldats nordistes, vivent des aventures comiques pendant la guerre de Sécession américaine."
+    },
+    {
+      "id": "bd065",
+      "text": "Quel peuple Astérix et ses amis affrontent-ils ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Les Romains",
+          "correct": true
+        },
+        {
+          "text": "Les Égyptiens"
+        }
+      ],
+      "explication": "Le village gaulois résiste à l'occupant romain grâce à la potion magique, en 50 av. J.-C., au temps de Jules César."
+    },
+    {
+      "id": "bd066",
+      "text": "Quel est le métier d'Obélix ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Forgeron"
+        },
+        {
+          "text": "Poissonnier"
+        },
+        {
+          "text": "Livreur de menhirs",
+          "correct": true
+        },
+        {
+          "text": "Soldat"
+        }
+      ],
+      "explication": "Obélix taille et livre des menhirs, qu'il porte sur son dos. Enfant, il est tombé dans la marmite de potion magique."
+    },
+    {
+      "id": "bd067",
+      "text": "Quel auteur suisse a créé « Titeuf » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Sattouf"
+        },
+        {
+          "text": "Roba"
+        },
+        {
+          "text": "Geluck"
+        },
+        {
+          "text": "Zep",
+          "correct": true
+        }
+      ],
+      "explication": "Titeuf, gamin à la mèche blonde, est né sous le crayon de Zep en 1992, et ses albums se sont vendus à plusieurs millions d'exemplaires."
+    },
+    {
+      "id": "bd068",
+      "text": "Lesquelles de ces séries sont de Peyo ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Les Schtroumpfs",
+          "correct": true
+        },
+        {
+          "text": "Gaston"
+        },
+        {
+          "text": "Benoît Brisefer",
+          "correct": true
+        },
+        {
+          "text": "Johan et Pirlouit",
+          "correct": true
+        },
+        {
+          "text": "Boule et Bill"
+        },
+        {
+          "text": "Spirou"
+        }
+      ],
+      "explication": "Peyo a créé Les Schtroumpfs, Johan et Pirlouit et Benoît Brisefer, le petit garçon très fort mais enrhumé."
+    },
+    {
+      "id": "bd069",
+      "text": "Quel capitaine pirate voit son navire couler à chaque rencontre avec Astérix ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Capitaine Crochet"
+        },
+        {
+          "text": "Long John Silver"
+        },
+        {
+          "text": "Barbe-Rouge",
+          "correct": true
+        },
+        {
+          "text": "Rackham le Rouge"
+        }
+      ],
+      "explication": "Les pirates de Barbe-Rouge sont de véritables habitués des naufrages : à chaque rencontre avec les Gaulois, leur navire finit par le fond."
+    },
+    {
+      "id": "bd070",
+      "text": "Que redoute Abraracourcix ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Les sangliers"
+        },
+        {
+          "text": "Les pirates"
+        },
+        {
+          "text": "Les Romains"
+        },
+        {
+          "text": "Que le ciel lui tombe dessus",
+          "correct": true
+        }
+      ],
+      "explication": "Les Gaulois craignent que le ciel leur tombe sur la tête, expression attribuée dans les récits antiques aux Celtes."
+    },
+    {
+      "id": "bd071",
+      "text": "Que fait Spirou à ses débuts ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Il est groom",
+          "correct": true
+        },
+        {
+          "text": "Il est cuisinier"
+        },
+        {
+          "text": "Il est pompier"
+        },
+        {
+          "text": "Il est journaliste"
+        }
+      ],
+      "explication": "Spirou est un groom d'hôtel rouge à la veste galonnée. Il est créé en 1938 par Rob-Vel, avant d'être repris par Franquin."
+    },
+    {
+      "id": "bd072",
+      "text": "De quelle couleur est le bonnet du Grand Schtroumpf ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Blanc"
+        },
+        {
+          "text": "Rouge",
+          "correct": true
+        },
+        {
+          "text": "Bleu"
+        },
+        {
+          "text": "Jaune"
+        }
+      ],
+      "explication": "Le Grand Schtroumpf porte un bonnet rouge, un pantalon rouge et une barbe blanche ; il est le chef et le sage du village."
+    },
+    {
+      "id": "bd073",
+      "text": "Quel cri pousse le Marsupilami ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Youpi !"
+        },
+        {
+          "text": "Hiha !"
+        },
+        {
+          "text": "Houba !",
+          "correct": true
+        },
+        {
+          "text": "Hopla !"
+        }
+      ],
+      "explication": "Le Marsupilami a une queue immensément longue et un pelage jaune tacheté ; il vit en Palombie, pays imaginaire d'Amérique du Sud."
+    },
+    {
+      "id": "bd074",
+      "text": "Que fait Lucky Luke plus vite que son ombre ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Courir"
+        },
+        {
+          "text": "Tirer",
+          "correct": true
+        },
+        {
+          "text": "Dessiner"
+        }
+      ],
+      "explication": "Le héros de Morris « tire plus vite que son ombre », ce qui lui permet de neutraliser les Dalton sans jamais viser pour tuer."
+    },
+    {
+      "id": "bd075",
+      "text": "Lesquels de ces personnages habitent le village d'Astérix ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Agecanonix",
+          "correct": true
+        },
+        {
+          "text": "Brutus"
+        },
+        {
+          "text": "Ordralfabétix",
+          "correct": true
+        },
+        {
+          "text": "Jules César"
+        },
+        {
+          "text": "Barbe-Rouge"
+        },
+        {
+          "text": "Cétautomatix",
+          "correct": true
+        }
+      ],
+      "explication": "Cétautomatix, Ordralfabétix et Agecanonix vivent au village ; César est romain, Barbe-Rouge un pirate, Brutus le fils adoptif de César."
+    },
+    {
+      "id": "bd076",
+      "text": "Quel est le premier album de « Blake et Mortimer » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Piège diabolique"
+        },
+        {
+          "text": "Le Secret de l'Espadon",
+          "correct": true
+        },
+        {
+          "text": "S.O.S. Météores"
+        },
+        {
+          "text": "La Marque jaune"
+        }
+      ],
+      "explication": "« Le Secret de l'Espadon » paraît à partir de 1946 dans le journal Tintin, et raconte la lutte contre l'Empire jaune."
+    },
+    {
+      "id": "bd077",
+      "text": "Quel est le plat préféré d'Obélix ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le pain"
+        },
+        {
+          "text": "Le poisson"
+        },
+        {
+          "text": "Le fromage"
+        },
+        {
+          "text": "Le sanglier",
+          "correct": true
+        }
+      ],
+      "explication": "Obélix dévore des sangliers rôtis, alors qu'Ordralfabétix vend du poisson pas très frais."
+    },
+    {
+      "id": "bd078",
+      "text": "Quelle race est Bill, dans « Boule et Bill » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Un cocker",
+          "correct": true
+        },
+        {
+          "text": "Un caniche"
+        },
+        {
+          "text": "Un dalmatien"
+        },
+        {
+          "text": "Un labrador"
+        }
+      ],
+      "explication": "Le dessinateur Roba a créé en 1959 Bill, le cocker, et son jeune maître Boule. Leur tortue s'appelle Caroline."
+    },
+    {
+      "id": "bd079",
+      "text": "Lesquels sont les frères Dalton ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Jesse"
+        },
+        {
+          "text": "Jack",
+          "correct": true
+        },
+        {
+          "text": "William",
+          "correct": true
+        },
+        {
+          "text": "Billy"
+        },
+        {
+          "text": "Averell",
+          "correct": true
+        },
+        {
+          "text": "Joe",
+          "correct": true
+        }
+      ],
+      "explication": "Les quatre Dalton sont, du plus petit au plus grand, Joe, William, Jack et Averell. Les vrais frères Dalton étaient d'ailleurs aussi des hors-la-loi américains."
+    },
+    {
+      "id": "bd080",
+      "text": "Lesquels de ces auteurs sont français ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Peyo"
+        },
+        {
+          "text": "Moebius",
+          "correct": true
+        },
+        {
+          "text": "Uderzo",
+          "correct": true
+        },
+        {
+          "text": "Franquin"
+        },
+        {
+          "text": "Goscinny",
+          "correct": true
+        },
+        {
+          "text": "Hergé"
+        }
+      ],
+      "explication": "Uderzo, Goscinny et Moebius sont français, alors que Hergé, Peyo et Franquin sont belges."
+    },
+    {
+      "id": "bd081",
+      "text": "Quel est le métier de Valérian ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Astronome"
+        },
+        {
+          "text": "Pilote de ligne"
+        },
+        {
+          "text": "Agent spatio-temporel",
+          "correct": true
+        },
+        {
+          "text": "Archéologue"
+        }
+      ],
+      "explication": "Valérian et Laureline, agents du Service spatio-temporel, parcourent les époques et les planètes ; le film de Luc Besson (2017) s'en est inspiré."
+    },
+    {
+      "id": "bd082",
+      "text": "Lesquels de ces jurons sont du capitaine Haddock ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Mille sabords !",
+          "correct": true
+        },
+        {
+          "text": "Tonnerre de Brest !",
+          "correct": true
+        },
+        {
+          "text": "Diantre !"
+        },
+        {
+          "text": "Palsambleu !"
+        },
+        {
+          "text": "Bachi-bouzouk !",
+          "correct": true
+        },
+        {
+          "text": "Par Toutatis !"
+        }
+      ],
+      "explication": "Haddock a un vocabulaire coloré : « Mille sabords ! », « Bachi-bouzouk ! » ou « Tonnerre de Brest ! »."
+    },
+    {
+      "id": "bd083",
+      "text": "Dans quelle région de la Gaule vit Astérix ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La Narbonnaise"
+        },
+        {
+          "text": "L'Armorique",
+          "correct": true
+        },
+        {
+          "text": "La Belgique"
+        },
+        {
+          "text": "L'Aquitaine"
+        }
+      ],
+      "explication": "L'Armorique correspond à la Bretagne actuelle. Le village se situe en bord de mer, quelque part en Bretagne."
+    },
+    {
+      "id": "bd084",
+      "text": "Lesquelles de ces séries sont de Franquin ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Gaston",
+          "correct": true
+        },
+        {
+          "text": "Tintin"
+        },
+        {
+          "text": "Boule et Bill"
+        },
+        {
+          "text": "Marsupilami",
+          "correct": true
+        },
+        {
+          "text": "Lucky Luke"
+        },
+        {
+          "text": "Modeste et Pompon",
+          "correct": true
+        }
+      ],
+      "explication": "Franquin a créé Gaston, le Marsupilami et Modeste et Pompon. Il a aussi dessiné Spirou et Fantasio."
+    },
+    {
+      "id": "bd085",
+      "text": "Quel nom donne-t-on à la bande dessinée comme art ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le neuvième art",
+          "correct": true
+        },
+        {
+          "text": "Le septième art"
+        },
+        {
+          "text": "Le huitième art"
+        },
+        {
+          "text": "Le sixième art"
+        }
+      ],
+      "explication": "L'expression « neuvième art », popularisée dans les années 1960, place la BD après l'architecture, la sculpture, la peinture, la musique, la danse, la littérature, le cinéma et la télévision."
+    },
+    {
+      "id": "bd086",
+      "text": "Que désigne un « one shot » en BD ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Un strip"
+        },
+        {
+          "text": "Une série infinie"
+        },
+        {
+          "text": "Une bande-annonce"
+        },
+        {
+          "text": "Un album à histoire unique",
+          "correct": true
+        }
+      ],
+      "explication": "Un one shot raconte une histoire complète en un seul album, alors qu'une série se prolonge sur plusieurs tomes."
+    },
+    {
+      "id": "bd087",
+      "text": "Dans quelle série les Schtroumpfs sont-ils apparus pour la première fois ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Johan et Pirlouit",
+          "correct": true
+        },
+        {
+          "text": "Boule et Bill"
+        },
+        {
+          "text": "Spirou et Fantasio"
+        },
+        {
+          "text": "Benoît Brisefer"
+        }
+      ],
+      "explication": "Dans « La Flûte à six trous » (1958), Johan et Pirlouit rencontrent ces petits êtres bleus qui parlent en « schtroumpfant »."
+    },
+    {
+      "id": "bd088",
+      "text": "Lesquels de ces personnages sont dans « Tintin » ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Milou",
+          "correct": true
+        },
+        {
+          "text": "Fantasio"
+        },
+        {
+          "text": "Spirou"
+        },
+        {
+          "text": "Tournesol",
+          "correct": true
+        },
+        {
+          "text": "Gargamel"
+        },
+        {
+          "text": "Castafiore",
+          "correct": true
+        }
+      ],
+      "explication": "Milou, Tournesol et Castafiore font partie de l'univers de Tintin ; Gargamel vient des Schtroumpfs, Spirou et Fantasio de la série du même nom."
+    },
+    {
+      "id": "bd089",
+      "text": "Lesquelles de ces séries sont d'Hergé ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Lucky Luke"
+        },
+        {
+          "text": "Jo, Zette et Jocko",
+          "correct": true
+        },
+        {
+          "text": "Gaston"
+        },
+        {
+          "text": "Quick et Flupke",
+          "correct": true
+        },
+        {
+          "text": "Spirou"
+        },
+        {
+          "text": "Tintin",
+          "correct": true
+        }
+      ],
+      "explication": "Hergé a signé Tintin, Quick et Flupke, ainsi que Jo, Zette et Jocko. Spirou, Gaston et Lucky Luke sont d'autres auteurs."
+    },
+    {
+      "id": "bd090",
+      "text": "Quelle maison d'édition belge publie le magazine Spirou ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Casterman"
+        },
+        {
+          "text": "Dupuis",
+          "correct": true
+        },
+        {
+          "text": "Delcourt"
+        },
+        {
+          "text": "Dargaud"
+        }
+      ],
+      "explication": "Dupuis publie le journal de Spirou depuis 1938, alors que Casterman publie Tintin et Dargaud Astérix."
+    },
+    {
+      "id": "bd091",
+      "text": "Lesquelles de ces séries se déroulent dans l'Ouest américain ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Gaston"
+        },
+        {
+          "text": "Tintin"
+        },
+        {
+          "text": "Lucky Luke",
+          "correct": true
+        },
+        {
+          "text": "Astérix"
+        },
+        {
+          "text": "Blueberry",
+          "correct": true
+        },
+        {
+          "text": "Les Tuniques bleues",
+          "correct": true
+        }
+      ],
+      "explication": "Lucky Luke, Blueberry et Les Tuniques bleues se déroulent aux États-Unis, au XIXe siècle."
+    },
+    {
+      "id": "bd092",
+      "text": "Lesquels de ces festivals ou lieux sont consacrés à la BD ?",
+      "seconds": 25,
+      "choices": [
+        {
+          "text": "Le Musée Hergé",
+          "correct": true
+        },
+        {
+          "text": "Cannes"
+        },
+        {
+          "text": "Angoulême",
+          "correct": true
+        },
+        {
+          "text": "Avignon"
+        }
+      ],
+      "explication": "Le festival d'Angoulême et le Musée Hergé sont dédiés à la bande dessinée ; Cannes est lié au cinéma, Avignon au théâtre."
+    },
+    {
+      "id": "bd093",
+      "text": "Quel peuple est celui de Thorgal, héros de BD ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Les Gaulois"
+        },
+        {
+          "text": "Les Aztèques"
+        },
+        {
+          "text": "Les Romains"
+        },
+        {
+          "text": "Les Vikings",
+          "correct": true
+        }
+      ],
+      "explication": "Thorgal, « fils des étoiles », est élevé par des Vikings. La série est écrite par Jean Van Hamme et dessinée par Grzegorz Rosiński."
+    },
+    {
+      "id": "bd094",
+      "text": "Quel est le prénom du capitaine Haddock ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Tryphon"
+        },
+        {
+          "text": "Séraphin"
+        },
+        {
+          "text": "Archibald",
+          "correct": true
+        },
+        {
+          "text": "Nestor"
+        }
+      ],
+      "explication": "Archibald Haddock, ancien marin ivrogne, découvre son prénom dans « Le Secret de La Licorne ». Son nom signifie « églefin » en anglais."
+    },
+    {
+      "id": "bd095",
+      "text": "Quel comte est inventeur dans « Spirou et Fantasio » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le comte de Champignac",
+          "correct": true
+        },
+        {
+          "text": "Le comte de Moulinsart"
+        },
+        {
+          "text": "Le comte Rackham"
+        },
+        {
+          "text": "Le comte de Monte-Cristo"
+        }
+      ],
+      "explication": "Le comte de Champignac, savant, invente des substances et des machines extraordinaires que Spirou et Fantasio testent."
+    },
+    {
+      "id": "bd096",
+      "text": "Lesquels de ces personnages sont dans « Gaston » ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Prunelle",
+          "correct": true
+        },
+        {
+          "text": "Haddock"
+        },
+        {
+          "text": "De Mesmaeker",
+          "correct": true
+        },
+        {
+          "text": "Blutch"
+        },
+        {
+          "text": "Mlle Jeanne",
+          "correct": true
+        },
+        {
+          "text": "Obélix"
+        }
+      ],
+      "explication": "Prunelle, Mlle Jeanne et de Mesmaeker entourent Gaston à la rédaction ; Haddock, Obélix et Blutch viennent d'autres séries."
+    },
+    {
+      "id": "bd097",
+      "text": "Quel scénariste a écrit Astérix, Lucky Luke et Iznogoud ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Greg"
+        },
+        {
+          "text": "Jean Van Hamme"
+        },
+        {
+          "text": "Charlier"
+        },
+        {
+          "text": "René Goscinny",
+          "correct": true
+        }
+      ],
+      "explication": "René Goscinny, mort en 1977, a aussi été un des fondateurs du magazine Pilote. Il a travaillé avec Uderzo, Morris et Tabary."
+    },
+    {
+      "id": "bd098",
+      "text": "Lesquels de ces personnages sont des animaux ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Milou",
+          "correct": true
+        },
+        {
+          "text": "Gaston"
+        },
+        {
+          "text": "Obélix"
+        },
+        {
+          "text": "Tintin"
+        },
+        {
+          "text": "Rantanplan",
+          "correct": true
+        },
+        {
+          "text": "Idéfix",
+          "correct": true
+        }
+      ],
+      "explication": "Milou, Idéfix et Rantanplan sont des chiens ; Obélix, Tintin et Gaston sont des humains, même si Obélix mange pour dix."
+    },
+    {
+      "id": "bd099",
+      "text": "Quelle réplique est celle d'Obélix ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Mille sabords !"
+        },
+        {
+          "text": "Je suis un pauvre cow-boy"
+        },
+        {
+          "text": "Ils sont fous, ces Romains !",
+          "correct": true
+        },
+        {
+          "text": "Vers l'infini et au-delà !"
+        }
+      ],
+      "explication": "« Ils sont fous, ces Romains ! » est devenu l'expression favorite du livreur de menhirs, qui précise parfois « les Romains sont fous ! »."
+    },
+    {
+      "id": "bd100",
+      "text": "Lesquels de ces albums sont des aventures d'Astérix ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "L'Île noire"
+        },
+        {
+          "text": "Le Secret de l'Espadon"
+        },
+        {
+          "text": "Le Lotus bleu"
+        },
+        {
+          "text": "Le Tour de Gaule",
+          "correct": true
+        },
+        {
+          "text": "La Zizanie",
+          "correct": true
+        },
+        {
+          "text": "Astérix chez les Bretons",
+          "correct": true
+        }
+      ],
+      "explication": "« La Zizanie », « Astérix chez les Bretons » et « Le Tour de Gaule d'Astérix » sont des Astérix ; les autres viennent de Tintin et de Blake et Mortimer."
+    },
+    {
+      "id": "bd101",
+      "text": "Quel chien est réputé pour sa bêtise dans la série « Lucky Luke » ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Idéfix"
+        },
+        {
+          "text": "Rantanplan",
+          "correct": true
+        }
+      ],
+      "explication": "Rantanplan, gardien des frères Dalton, est incapable de les surveiller ; il est même devenu le héros de sa propre série."
+    },
+    {
+      "id": "bd102",
+      "text": "Lesquels de ces héros ont un animal compagnon ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Tintin",
+          "correct": true
+        },
+        {
+          "text": "Astérix",
+          "correct": true
+        },
+        {
+          "text": "Spirou",
+          "correct": true
+        },
+        {
+          "text": "Titeuf"
+        },
+        {
+          "text": "Lucky Luke",
+          "correct": true
+        },
+        {
+          "text": "Gaston"
+        }
+      ],
+      "explication": "Tintin a Milou, Lucky Luke Jolly Jumper, Spirou Spip, Astérix Idéfix (qui est surtout le chien d'Obélix)."
+    },
+    {
+      "id": "bd103",
+      "text": "Lesquels de ces personnages sont dans « Les Schtroumpfs » ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Rantanplan"
+        },
+        {
+          "text": "Le Grand Schtroumpf",
+          "correct": true
+        },
+        {
+          "text": "Idéfix"
+        },
+        {
+          "text": "Olrik"
+        },
+        {
+          "text": "Azraël",
+          "correct": true
+        },
+        {
+          "text": "Gargamel",
+          "correct": true
+        }
+      ],
+      "explication": "Gargamel, son chat Azraël et le Grand Schtroumpf sont les figures de la série ; Olrik, Rantanplan et Idéfix viennent d'ailleurs."
+    },
+    {
+      "id": "bd104",
+      "text": "Qui a créé « Astérix » avec Goscinny ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Morris"
+        },
+        {
+          "text": "Uderzo",
+          "correct": true
+        },
+        {
+          "text": "Franquin"
+        },
+        {
+          "text": "Hergé"
+        }
+      ],
+      "explication": "Albert Uderzo a dessiné Astérix et, après la mort de Goscinny en 1977, a écrit et dessiné seul plusieurs albums."
+    },
+    {
+      "id": "bd105",
+      "text": "Comment appelle-t-on la bulle de texte d'une BD ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Un cartouche"
+        },
+        {
+          "text": "Un phylactère",
+          "correct": true
+        },
+        {
+          "text": "Un gaufrier"
+        },
+        {
+          "text": "Une vignette"
+        }
+      ],
+      "explication": "Le phylactère contient les paroles des personnages ; sa queue pointe vers celui qui parle. Le cartouche, lui, est une case de texte pour le narrateur."
+    },
+    {
+      "id": "bd106",
+      "text": "Quel auteur italien a créé « Corto Maltese » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Moebius"
+        },
+        {
+          "text": "Hergé"
+        },
+        {
+          "text": "Milo Manara"
+        },
+        {
+          "text": "Hugo Pratt",
+          "correct": true
+        }
+      ],
+      "explication": "Hugo Pratt a créé ce marin aventurier en 1967. La série est publiée en France chez Casterman."
+    },
+    {
+      "id": "bd107",
+      "text": "Comment s'appelle le caporal râleur des « Tuniques bleues » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Chesterfield"
+        },
+        {
+          "text": "Cornelius"
+        },
+        {
+          "text": "Blutch",
+          "correct": true
+        },
+        {
+          "text": "Rantanplan"
+        }
+      ],
+      "explication": "Blutch et Chesterfield forment un duo comique : Blutch déteste l'armée, tandis que Chesterfield est un gradé rigide."
+    },
+    {
+      "id": "bd108",
+      "text": "Comment s'appelle le cow-boy qui est l'ennemi favori de Lucky Luke ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Joe Dalton",
+          "correct": true
+        },
+        {
+          "text": "Billy the Kid"
+        },
+        {
+          "text": "Jesse James"
+        },
+        {
+          "text": "Calamity Jane"
+        }
+      ],
+      "explication": "Joe, le plus petit et le plus rageur des Dalton, mène la bande de ses frères, dont Averell, le plus grand."
+    },
+    {
+      "id": "bd109",
+      "text": "Quelle voiture conduit Gaston Lagaffe ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Une Peugeot 203"
+        },
+        {
+          "text": "Une Fiat 509",
+          "correct": true
+        },
+        {
+          "text": "Une Citroën 2 CV"
+        },
+        {
+          "text": "Une Renault 4"
+        }
+      ],
+      "explication": "La vieille Fiat 509 de Gaston est un monument de la BD : elle crache de la fumée et du feu et provoque des catastrophes."
+    },
+    {
+      "id": "bd110",
+      "text": "Comment appelle-t-on une page de bande dessinée ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Une vignette"
+        },
+        {
+          "text": "Un strip"
+        },
+        {
+          "text": "Un gaufrier"
+        },
+        {
+          "text": "Une planche",
+          "correct": true
+        }
+      ],
+      "explication": "Une planche regroupe plusieurs cases. Le strip est une bande de plusieurs cases en une ligne, typique des journaux américains."
+    },
+    {
+      "id": "bd111",
+      "text": "Lesquels de ces héros sont des enfants ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Titeuf",
+          "correct": true
+        },
+        {
+          "text": "Obélix"
+        },
+        {
+          "text": "Boule",
+          "correct": true
+        },
+        {
+          "text": "Haddock"
+        },
+        {
+          "text": "Lucky Luke"
+        },
+        {
+          "text": "Cédric",
+          "correct": true
+        }
+      ],
+      "explication": "Boule, Titeuf et Cédric sont des jeunes garçons ; Haddock, Lucky Luke et Obélix sont des adultes (même si Obélix a des réflexes enfantins)."
+    },
+    {
+      "id": "bd112",
+      "text": "Comment s'appelle le professeur un peu sourd de la série « Tintin » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Castafiore"
+        },
+        {
+          "text": "Haddock"
+        },
+        {
+          "text": "Tournesol",
+          "correct": true
+        },
+        {
+          "text": "Séraphin Lampion"
+        }
+      ],
+      "explication": "Tryphon Tournesol, inventeur génial, est dur d'oreille, ce qui provoque beaucoup de quiproquos avec le capitaine Haddock."
+    },
+    {
+      "id": "bd113",
+      "text": "Quelle ville est surnommée la capitale de la BD ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Bruxelles",
+          "correct": true
+        },
+        {
+          "text": "Paris"
+        },
+        {
+          "text": "Anvers"
+        },
+        {
+          "text": "Angoulême"
+        }
+      ],
+      "explication": "Bruxelles compte un parcours de fresques murales BD, un centre belge de la bande dessinée et la statue de Tintin et Milou."
+    },
+    {
+      "id": "bd114",
+      "text": "Quel album de Tintin se passe en Égypte ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Les Cigares du pharaon",
+          "correct": true
+        },
+        {
+          "text": "L'Affaire Tournesol"
+        }
+      ],
+      "explication": "Dans « Les Cigares du pharaon », Tintin croise Dupond et Dupont, découvre un trafic d'opium et rencontre pour la première fois Rastapopoulos."
+    },
+    {
+      "id": "bd115",
+      "text": "Comment s'appelle le chat de Gargamel ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Garfield"
+        },
+        {
+          "text": "Félix"
+        },
+        {
+          "text": "Azraël",
+          "correct": true
+        }
+      ],
+      "explication": "Azraël, chat roux malicieux, aide son maître Gargamel à poursuivre les Schtroumpfs sans jamais les attraper."
+    },
+    {
+      "id": "bd116",
+      "text": "Quel oiseau est l'un des animaux de compagnie de Gaston ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Une mouette rieuse",
+          "correct": true
+        },
+        {
+          "text": "Un perroquet"
+        },
+        {
+          "text": "Un corbeau"
+        },
+        {
+          "text": "Un pigeon"
+        }
+      ],
+      "explication": "Gaston a aussi un chat, une mouette rieuse et un cactus, que Franquin avait désignés comme animaux de compagnie."
+    },
+    {
+      "id": "bd117",
+      "text": "Quel album de Tintin se déroule sur la Lune ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Vol 714 pour Sydney"
+        },
+        {
+          "text": "On a marché sur la Lune",
+          "correct": true
+        },
+        {
+          "text": "Les Cigares du pharaon"
+        },
+        {
+          "text": "Objectif Lune"
+        }
+      ],
+      "explication": "Objectif Lune prépare le voyage, et « On a marché sur la Lune » le raconte, avec 15 ans d'avance sur Apollo 11 !"
+    },
+    {
+      "id": "bd118",
+      "text": "Quel dessinateur français est aussi connu sous le nom de Moebius ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Jacques Tardi"
+        },
+        {
+          "text": "Enki Bilal"
+        },
+        {
+          "text": "Philippe Druillet"
+        },
+        {
+          "text": "Jean Giraud",
+          "correct": true
+        }
+      ],
+      "explication": "Jean Giraud signe Gir pour ses westerns (Blueberry) et Moebius pour ses univers de science-fiction (« L'Incal », avec Jodorowsky)."
+    },
+    {
+      "id": "bd119",
+      "text": "Quel auteur belge a créé les Schtroumpfs ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Morris"
+        },
+        {
+          "text": "Roba"
+        },
+        {
+          "text": "Peyo",
+          "correct": true
+        },
+        {
+          "text": "Franquin"
+        }
+      ],
+      "explication": "Peyo, de son vrai nom Pierre Culliford, a imaginé les Schtroumpfs en 1958, dans une aventure de Johan et Pirlouit."
+    },
+    {
+      "id": "bd120",
+      "text": "Quel est le vrai nom d'Hergé ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Maurice De Bevere"
+        },
+        {
+          "text": "Georges Remi",
+          "correct": true
+        }
+      ],
+      "explication": "Georges Remi a inversé ses initiales (G. R.) pour former « R. G. », soit Hergé. Il est né à Bruxelles en 1907."
+    }
+  ]
+}

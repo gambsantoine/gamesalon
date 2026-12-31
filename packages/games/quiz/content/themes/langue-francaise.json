@@ -476,11 +476,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "« Quatre-vingts » prend un s seulement s'il termine le nombre ; suivi d'un autre nombre, il reste invariable."
@@ -628,11 +628,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "« Alphabet » vient d'alpha et bêta, les deux premières lettres de l'alphabet grec."
@@ -910,11 +910,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "L'euphémisme adoucit une réalité pénible (dire « malvoyant » pour aveugle) ; c'est l'hyperbole qui exagère."
@@ -1077,26 +1077,26 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "« Oiseau » est écrit o-i-s-e-a-u : on y trouve bien a, e, i, o et u."
     },
     {
       "id": "lf54",
-      "text": "Le mot « hippopotame » s'écrit avec trois p.",
+      "text": "Le mot « hippopotame » s'écrit avec quatre p.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
+          "text": "Faux",
           "correct": true
         },
         {
-          "text": "Faux"
+          "text": "Vrai"
         }
       ],
       "explication": "Du grec hippos (cheval) et potamos (fleuve), « cheval de rivière » : hippopotame s'écrit avec trois p."
@@ -1505,7 +1505,7 @@
           "text": "Peintre"
         },
         {
-          "text": "Général"
+          "text": "Ministre des finances"
         },
         {
           "text": "Tailleur"
@@ -1678,11 +1678,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "« Œil » a un pluriel irrégulier : « yeux ». C'est l'un des rares noms à changer ainsi de radical."
@@ -1708,11 +1708,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "« Bonhomme » associe « bon » et « homme » et les deux s'accordent : des bonshommes, prononcé [bɔ̃zɔm]."
@@ -1723,11 +1723,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Homophones : mots prononcés de la même façon mais écrits différemment, comme mer, mère et maire."
@@ -2520,18 +2520,18 @@
     },
     {
       "id": "lf121",
-      "text": "Le tréma de « Noël » se place sur le e.",
+      "text": "Le tréma de « Noël » se place sur le o.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Vrai"
         },
         {
-          "text": "Faux"
+          "text": "Faux",
+          "correct": true
         }
       ],
-      "explication": "Le tréma indique que le e se prononce séparément du o : No-ël."
+      "explication": "Le tréma se place sur le e et indique qu'il se prononce séparément du o : No-ël."
     },
     {
       "id": "lf122",
@@ -3192,11 +3192,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "La bure, tissu de laine, couvrait les tables de travail ; le mot a ensuite désigné la table, puis la pièce."

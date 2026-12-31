@@ -99,7 +99,7 @@ export function WwTv({ view, g }: { view: RoomView; g: WwView; big?: boolean }) 
             </ul>
             <div className="wwtv-center">
               <span className="wwtv-astre" data-night={night ? "true" : "false"}><Astre night={night} size={1} /></span>
-              {g.options.voice && <span className="wwtv-narrator"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden><path d="M4 9v6h4l5 4V5L8 9z" /><path d="M16.5 8.5a5 5 0 0 1 0 7" /></svg>Narrateur</span>}
+              {g.options.voice !== "off" && <span className="wwtv-narrator"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden><path d="M4 9v6h4l5 4V5L8 9z" /><path d="M16.5 8.5a5 5 0 0 1 0 7" /></svg>Narrateur</span>}
               <h1 className="wwtv-say ds-display ds-balance" key={g.narration?.n ?? g.phase}>{sentence}</h1>
               {hintText(g.phase) && <p className="wwtv-hint ds-balance">{hintText(g.phase)}</p>}
             </div>

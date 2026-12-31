@@ -7,18 +7,18 @@
   "questions": [
     {
       "id": "ap01",
-      "text": "La Joconde est exposée au musée du Louvre.",
+      "text": "La Joconde est exposée au musée d'Orsay.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
+          "text": "Faux",
           "correct": true
         },
         {
-          "text": "Faux"
+          "text": "Vrai"
         }
       ],
-      "explication": "Acquise par François Ier, elle est passée dans les collections nationales et se trouve au Louvre, salle des États, derrière une vitre blindée."
+      "explication": "La Joconde est au Louvre, salle des États, derrière une vitre blindée. Le musée d'Orsay est consacré à l'art de 1848 à 1914."
     },
     {
       "id": "ap02",
@@ -258,15 +258,15 @@
     },
     {
       "id": "ap14",
-      "text": "Vincent van Gogh était un peintre néerlandais.",
+      "text": "Vincent van Gogh était un peintre belge.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
+          "text": "Faux",
           "correct": true
         },
         {
-          "text": "Faux"
+          "text": "Vrai"
         }
       ],
       "explication": "Né en 1853 à Zundert, aux Pays-Bas, Van Gogh est néerlandais, même s'il a surtout travaillé en France."
@@ -1050,15 +1050,15 @@
     },
     {
       "id": "ap51",
-      "text": "La statue de la Liberté a été offerte aux États-Unis par la France.",
+      "text": "La statue de la Liberté a été offerte aux États-Unis par le Royaume-Uni.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
+          "text": "Faux",
           "correct": true
         },
         {
-          "text": "Faux"
+          "text": "Vrai"
         }
       ],
       "explication": "Inaugurée en 1886 à New York, la statue a été offerte par la France, en partie financée par souscription publique."
@@ -1657,18 +1657,18 @@
     },
     {
       "id": "ap78",
-      "text": "Michel-Ange a sculpté le « David » de Florence.",
+      "text": "Auguste Rodin a sculpté le « David » de Florence.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
+          "text": "Faux",
           "correct": true
         },
         {
-          "text": "Faux"
+          "text": "Vrai"
         }
       ],
-      "explication": "Michel-Ange a sculpté le David entre 1501 et 1504 dans un seul bloc de marbre ; il est à la galerie de l'Académie de Florence."
+      "explication": "Le David de Florence est de Michel-Ange, sculpté entre 1501 et 1504 dans un seul bloc de marbre. Rodin est l'auteur du Penseur."
     },
     {
       "id": "ap79",
@@ -1676,11 +1676,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Avec ses sérigraphies de Marilyn et de boîtes de soupe, Warhol est la figure centrale du pop art américain."
@@ -2232,11 +2232,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Il accueille 8 à 9 millions de visiteurs par an, devant le Vatican et le British Museum."
@@ -2247,11 +2247,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "C'est Léonard de Vinci qui l'a peinte ; Michel-Ange est connu pour la Sixtine, le David et la Pietà."
@@ -2262,11 +2262,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Il y a vécu de 1883 à sa mort en 1926 et y a créé son célèbre jardin d'eau."
@@ -2318,18 +2318,18 @@
     },
     {
       "id": "ap109",
-      "text": "Rubens est un peintre flamand.",
+      "text": "Rubens est un peintre espagnol.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Vrai"
         },
         {
-          "text": "Faux"
+          "text": "Faux",
+          "correct": true
         }
       ],
-      "explication": "Installé à Anvers, Rubens domine la peinture baroque flamande du XVIIe siècle."
+      "explication": "Installé à Anvers, Rubens est un peintre flamand qui domine la peinture baroque du XVIIe siècle."
     },
     {
       "id": "ap110",
@@ -2337,11 +2337,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "On brûle des baguettes de saule ou de fusain sans air : il reste un charbon tendre qui laisse un trait noir."
@@ -2352,11 +2352,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Munch en a réalisé plusieurs versions, en peinture, au pastel et en lithographie, entre 1893 et 1910 environ."
@@ -2367,11 +2367,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "Il apparaît dans les années 1950 en Grande-Bretagne, puis aux États-Unis avec Warhol et Lichtenstein."
@@ -2382,11 +2382,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "La statue est privée de ses bras ; elle a été découverte en 1820 sur l'île de Milos, déjà mutilée."
@@ -2397,11 +2397,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "L'aquarelle se dilue à l'eau, d'où son nom ; c'est la peinture à l'huile qui utilise un solvant gras."
@@ -2412,11 +2412,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Ses carnets contiennent des plans de machines volantes, de ponts et d'armes, bien avant leur réalisation."

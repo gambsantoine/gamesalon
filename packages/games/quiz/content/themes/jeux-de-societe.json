@@ -1,0 +1,2658 @@
+{
+  "id": "jeux-de-societe",
+  "name": "Jeux de société",
+  "emoji": "🎲",
+  "hue": 330,
+  "category": "Société et vie quotidienne",
+  "questions": [
+    {
+      "id": "js001",
+      "text": "Quel jeu de société allemand de 1995 demande de coloniser l'île de Catane ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Puerto Rico"
+        },
+        {
+          "text": "Carcassonne"
+        },
+        {
+          "text": "Les Colons de Catane",
+          "correct": true
+        },
+        {
+          "text": "Dixit"
+        }
+      ],
+      "explication": "Les Colons de Catane, de Klaus Teuber, se joue autour de ressources comme le bois, le blé, l'argile, la laine et le minerai."
+    },
+    {
+      "id": "js002",
+      "text": "Dans quel jeu de société faut-il aligner quatre pions de sa couleur dans une grille verticale ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Othello"
+        },
+        {
+          "text": "Puissance 4",
+          "correct": true
+        },
+        {
+          "text": "Bataille navale"
+        }
+      ],
+      "explication": "Dans Puissance 4, on laisse tomber des jetons dans une grille de sept colonnes pour en aligner quatre."
+    },
+    {
+      "id": "js003",
+      "text": "Combien de pions chaque joueur a-t-il aux petits chevaux ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "2"
+        },
+        {
+          "text": "6"
+        },
+        {
+          "text": "4",
+          "correct": true
+        }
+      ],
+      "explication": "Chaque joueur dispose de quatre chevaux à ramener au centre du plateau."
+    },
+    {
+      "id": "js004",
+      "text": "Quelle valeur vaut une figure (valet, dame, roi) au blackjack ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "10",
+          "correct": true
+        },
+        {
+          "text": "12"
+        },
+        {
+          "text": "13"
+        }
+      ],
+      "explication": "Valet, dame et roi valent 10 points ; l'as vaut 1 ou 11 selon le plus favorable."
+    },
+    {
+      "id": "js005",
+      "text": "Comment appelle-t-on la meilleure main au poker avec une suite de la même couleur de l'as au dix ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La quinte flush royale",
+          "correct": true
+        },
+        {
+          "text": "Le full"
+        },
+        {
+          "text": "Le carré"
+        },
+        {
+          "text": "La paire"
+        }
+      ],
+      "explication": "La quinte flush royale est la main la plus rare et la plus forte : 10-valet-dame-roi-as dans une même couleur."
+    },
+    {
+      "id": "js006",
+      "text": "Quel jeu se joue avec des tuiles chiffrées de couleur à aligner en suites ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le Scrabble"
+        },
+        {
+          "text": "Le Rummikub",
+          "correct": true
+        },
+        {
+          "text": "Le Mah-jong"
+        },
+        {
+          "text": "Les dominos"
+        }
+      ],
+      "explication": "Le Rummikub compte 106 tuiles et se joue en formant des suites ou des brelans de couleurs."
+    },
+    {
+      "id": "js007",
+      "text": "Combien de cartes compte un jeu de belote ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "40"
+        },
+        {
+          "text": "36"
+        },
+        {
+          "text": "32",
+          "correct": true
+        }
+      ],
+      "explication": "La belote se joue avec 32 cartes, du 7 à l'as, dans les quatre couleurs."
+    },
+    {
+      "id": "js008",
+      "text": "Quel jeu consiste à faire deviner un mot en dessinant ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Taboo"
+        },
+        {
+          "text": "Le Dixit"
+        },
+        {
+          "text": "Le Time's Up"
+        },
+        {
+          "text": "Le Pictionary",
+          "correct": true
+        }
+      ],
+      "explication": "Au Pictionary, un joueur dessine un mot tandis que son équipe tente de le deviner avant la fin du sablier."
+    },
+    {
+      "id": "js009",
+      "text": "Comment appelle-t-on au Scrabble le fait de poser tous ses sept lettres en un tour ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Un bingo"
+        },
+        {
+          "text": "Un scrabble",
+          "correct": true
+        },
+        {
+          "text": "Un tarot"
+        },
+        {
+          "text": "Un yams"
+        }
+      ],
+      "explication": "Poser ses sept lettres d'un coup rapporte 50 points de bonus, appelé « scrabble » en France."
+    },
+    {
+      "id": "js010",
+      "text": "Quel jeu utilise des cartes illustrées pour deviner celle du conteur ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Dixit",
+          "correct": true
+        },
+        {
+          "text": "Uno"
+        },
+        {
+          "text": "Mille Bornes"
+        },
+        {
+          "text": "Time's Up"
+        }
+      ],
+      "explication": "Dixit, créé par Jean-Louis Roubira, a remporté le prix « Spiel des Jahres » en 2010."
+    },
+    {
+      "id": "js011",
+      "text": "Quel jeu de société a été inventé par Elizabeth Magie en 1904 sous le nom de The Landlord's Game ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Le Cluedo"
+        },
+        {
+          "text": "Le Monopoly",
+          "correct": true
+        }
+      ],
+      "explication": "Elizabeth Magie crée en 1904 The Landlord's Game, ancêtre du Monopoly, pour dénoncer les effets de la propriété foncière."
+    },
+    {
+      "id": "js012",
+      "text": "Quel jeu se joue avec des pions et un plateau en croix, où l'on retire des pions en sautant ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le jeu de l'oie"
+        },
+        {
+          "text": "Le Mikado"
+        },
+        {
+          "text": "Le puissance 4"
+        },
+        {
+          "text": "Le solitaire",
+          "correct": true
+        }
+      ],
+      "explication": "Le solitaire se joue seul : on saute par-dessus un pion pour le retirer, jusqu'à n'en laisser qu'un."
+    },
+    {
+      "id": "js013",
+      "text": "Quel jeu se joue avec des pierres que l'on place aux intersections d'un plateau ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Les échecs"
+        },
+        {
+          "text": "Les dames"
+        },
+        {
+          "text": "Le go",
+          "correct": true
+        },
+        {
+          "text": "Les dominos"
+        }
+      ],
+      "explication": "Au go, on place des pierres sur les intersections d'un plateau de 19 × 19 lignes."
+    },
+    {
+      "id": "js014",
+      "text": "Lesquelles de ces pièces sont au Monopoly classique ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le robot"
+        },
+        {
+          "text": "Le dragon"
+        },
+        {
+          "text": "Le chapeau",
+          "correct": true
+        },
+        {
+          "text": "Le chien",
+          "correct": true
+        },
+        {
+          "text": "La voiture",
+          "correct": true
+        },
+        {
+          "text": "La fusée"
+        }
+      ],
+      "explication": "Chapeau, chien et voiture font partie des pions classiques ; dragon, robot et fusée non."
+    },
+    {
+      "id": "js015",
+      "text": "Dans quel jeu fait-on deviner des mots sans prononcer certains mots interdits ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Pictionary"
+        },
+        {
+          "text": "Mastermind"
+        },
+        {
+          "text": "Taboo",
+          "correct": true
+        },
+        {
+          "text": "Dixit"
+        }
+      ],
+      "explication": "Le jeu Taboo interdit de dire le mot cible et plusieurs mots proches inscrits sur la carte."
+    },
+    {
+      "id": "js016",
+      "text": "Qui est l'inventeur du Rubik's Cube ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Alfred Butts"
+        },
+        {
+          "text": "Klaus Teuber"
+        },
+        {
+          "text": "Albert Lamorisse"
+        },
+        {
+          "text": "Ernő Rubik",
+          "correct": true
+        }
+      ],
+      "explication": "Le Hongrois Ernő Rubik invente son « cube magique » en 1974, d'abord comme outil pédagogique."
+    },
+    {
+      "id": "js017",
+      "text": "Comment appelle-t-on la somme des mises au poker ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le flop"
+        },
+        {
+          "text": "Le pot",
+          "correct": true
+        },
+        {
+          "text": "Le brelan"
+        },
+        {
+          "text": "Le bluff"
+        }
+      ],
+      "explication": "Le pot est la somme des mises, remportée par le gagnant ; le « flop » désigne les trois premières cartes communes."
+    },
+    {
+      "id": "js018",
+      "text": "Combien de numéros compte une roulette européenne, zéro compris ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "37",
+          "correct": true
+        },
+        {
+          "text": "40"
+        },
+        {
+          "text": "38"
+        },
+        {
+          "text": "36"
+        }
+      ],
+      "explication": "La roulette européenne compte 37 cases (de 0 à 36) ; la roulette américaine possède un double zéro."
+    },
+    {
+      "id": "js019",
+      "text": "Quel jeu de société a pour but la conquête du monde avec des armées ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Stratego"
+        },
+        {
+          "text": "Catane"
+        },
+        {
+          "text": "Risk",
+          "correct": true
+        },
+        {
+          "text": "Carcassonne"
+        }
+      ],
+      "explication": "Dans Risk, créé en France par Albert Lamorisse sous le nom de « La Conquête du monde », on déplace des armées sur une carte."
+    },
+    {
+      "id": "js020",
+      "text": "Quel jeu de cartes se joue avec 78 cartes dont des « atouts » numérotés ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le bridge"
+        },
+        {
+          "text": "La belote"
+        },
+        {
+          "text": "Le poker"
+        },
+        {
+          "text": "Le tarot",
+          "correct": true
+        }
+      ],
+      "explication": "Le tarot français compte 78 cartes : 56 cartes de couleur, 21 atouts et l'excuse."
+    },
+    {
+      "id": "js021",
+      "text": "Quel jeu de société demande d'attraper un totem avant ses adversaires ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Uno"
+        },
+        {
+          "text": "Jungle Speed",
+          "correct": true
+        },
+        {
+          "text": "Skyjo"
+        },
+        {
+          "text": "Dobble"
+        }
+      ],
+      "explication": "À Jungle Speed, on attrape le totem quand deux cartes identiques apparaissent ; le jeu est français et date de 1991."
+    },
+    {
+      "id": "js022",
+      "text": "Lesquelles de ces actions sont possibles aux échecs ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Roquer",
+          "correct": true
+        },
+        {
+          "text": "Annoncer belote"
+        },
+        {
+          "text": "Promouvoir",
+          "correct": true
+        },
+        {
+          "text": "Prendre en passant",
+          "correct": true
+        },
+        {
+          "text": "Se coucher"
+        },
+        {
+          "text": "Relancer"
+        }
+      ],
+      "explication": "Roque, prise en passant et promotion sont des règles d'échecs ; les trois autres viennent d'autres jeux."
+    },
+    {
+      "id": "js023",
+      "text": "Lesquelles de ces armes existent dans le Cluedo ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le chandelier",
+          "correct": true
+        },
+        {
+          "text": "Le revolver",
+          "correct": true
+        },
+        {
+          "text": "Le marteau d'or"
+        },
+        {
+          "text": "Le sabre laser"
+        },
+        {
+          "text": "La corde",
+          "correct": true
+        },
+        {
+          "text": "L'arbalète"
+        }
+      ],
+      "explication": "Chandelier, revolver et corde font partie des armes du jeu classique."
+    },
+    {
+      "id": "js024",
+      "text": "Lesquelles de ces actions sont possibles à Catane ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Construire une route",
+          "correct": true
+        },
+        {
+          "text": "Annoncer échec"
+        },
+        {
+          "text": "Bâtir une colonie",
+          "correct": true
+        },
+        {
+          "text": "Lancer un sort"
+        },
+        {
+          "text": "Échanger des ressources",
+          "correct": true
+        },
+        {
+          "text": "Piocher un atout"
+        }
+      ],
+      "explication": "Dans Catane, on construit routes et colonies et on commerce des ressources ; les trois autres sont des mécaniques d'autres jeux."
+    },
+    {
+      "id": "js025",
+      "text": "Combien de catégories de questions y a-t-il dans la version classique du Trivial Pursuit ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "6",
+          "correct": true
+        },
+        {
+          "text": "10"
+        },
+        {
+          "text": "4"
+        },
+        {
+          "text": "8"
+        }
+      ],
+      "explication": "Six catégories, chacune d'une couleur, correspondent aux six quartiers du pion."
+    },
+    {
+      "id": "js026",
+      "text": "Quel jeu de cartes, très populaire en France, se joue avec « atout » et « dix de der » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le poker"
+        },
+        {
+          "text": "Le bridge"
+        },
+        {
+          "text": "Le tarot"
+        },
+        {
+          "text": "La belote",
+          "correct": true
+        }
+      ],
+      "explication": "À la belote, le dernier pli rapporte dix points de plus : le « dix de der »."
+    },
+    {
+      "id": "js027",
+      "text": "Combien de dés lance-t-on au jeu du Yams ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "2"
+        },
+        {
+          "text": "5",
+          "correct": true
+        },
+        {
+          "text": "6"
+        }
+      ],
+      "explication": "On lance cinq dés, jusqu'à trois fois par tour, pour former la meilleure combinaison."
+    },
+    {
+      "id": "js028",
+      "text": "Dans quel jeu les joueurs posent-ils des lettres sur une grille pour former des mots ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Le Scrabble",
+          "correct": true
+        },
+        {
+          "text": "Le Pictionary"
+        }
+      ],
+      "explication": "Le Scrabble, inventé par Alfred Butts dans les années 1930, associe lettres, cases bonus et score."
+    },
+    {
+      "id": "js029",
+      "text": "Combien de couleurs compte un jeu de cartes classique ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "6"
+        },
+        {
+          "text": "4",
+          "correct": true
+        },
+        {
+          "text": "3"
+        },
+        {
+          "text": "2"
+        }
+      ],
+      "explication": "Il y a quatre couleurs : pique, cœur, carreau et trèfle."
+    },
+    {
+      "id": "js030",
+      "text": "Quel Français est l'inventeur du jeu La Conquête du monde, devenu Risk ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Jean Piaget"
+        },
+        {
+          "text": "Louis Pasteur"
+        },
+        {
+          "text": "Albert Lamorisse",
+          "correct": true
+        },
+        {
+          "text": "Jules Verne"
+        }
+      ],
+      "explication": "Albert Lamorisse, également réalisateur du « Ballon rouge », a créé ce jeu en 1957."
+    },
+    {
+      "id": "js031",
+      "text": "Quel jeu de société se joue avec un plateau en forme de ville, des immeubles et des cartes Chance ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le Monopoly",
+          "correct": true
+        },
+        {
+          "text": "Le Cluedo"
+        },
+        {
+          "text": "Le Risk"
+        },
+        {
+          "text": "Dixit"
+        }
+      ],
+      "explication": "Au Monopoly, on achète des propriétés, on construit des maisons et on pioche des cartes Chance et Caisse de communauté."
+    },
+    {
+      "id": "js032",
+      "text": "Combien de pions possède chaque joueur au début d'une partie d'échecs ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "8",
+          "correct": true
+        },
+        {
+          "text": "10"
+        },
+        {
+          "text": "12"
+        },
+        {
+          "text": "6"
+        }
+      ],
+      "explication": "Chaque joueur place huit pions sur la deuxième rangée de son côté."
+    },
+    {
+      "id": "js033",
+      "text": "Comment appelle-t-on la situation où le roi est menacé sans issue aux échecs ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Pat"
+        },
+        {
+          "text": "Gambit"
+        },
+        {
+          "text": "Roque"
+        },
+        {
+          "text": "Échec et mat",
+          "correct": true
+        }
+      ],
+      "explication": "Échec et mat vient de l'arabe-persan « shah mat », le roi est mort : la partie est terminée."
+    },
+    {
+      "id": "js034",
+      "text": "Quel jeu se joue avec une boule et des quilles que l'on renverse ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Le bowling",
+          "correct": true
+        },
+        {
+          "text": "Le golf"
+        }
+      ],
+      "explication": "Au bowling, le but est de faire tomber les dix quilles avec une boule, en un ou deux lancers."
+    },
+    {
+      "id": "js035",
+      "text": "Quelle pièce d'échecs se déplace en ligne droite, horizontalement ou verticalement ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La dame"
+        },
+        {
+          "text": "La tour",
+          "correct": true
+        },
+        {
+          "text": "Le fou"
+        },
+        {
+          "text": "Le cavalier"
+        }
+      ],
+      "explication": "La tour se déplace en lignes ou en colonnes ; elle participe aussi au roque avec le roi."
+    },
+    {
+      "id": "js036",
+      "text": "Combien de joueurs peuvent jouer à Puissance 4 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "3"
+        },
+        {
+          "text": "4"
+        },
+        {
+          "text": "2",
+          "correct": true
+        },
+        {
+          "text": "1"
+        }
+      ],
+      "explication": "Puissance 4 oppose exactement deux joueurs, l'un avec les jetons jaunes, l'autre avec les rouges."
+    },
+    {
+      "id": "js037",
+      "text": "Quel est le nom de la rue la plus chère du Monopoly français classique ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La rue Lecourbe"
+        },
+        {
+          "text": "Les Champs-Élysées"
+        },
+        {
+          "text": "Le boulevard Haussmann"
+        },
+        {
+          "text": "La rue de la Paix",
+          "correct": true
+        }
+      ],
+      "explication": "La rue de la Paix et l'avenue des Champs-Élysées sont les deux cases bleues les plus chères de la version parisienne."
+    },
+    {
+      "id": "js038",
+      "text": "Quel pion trouve-t-on au Monopoly ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le chapeau",
+          "correct": true
+        },
+        {
+          "text": "La fusée"
+        },
+        {
+          "text": "Le robot"
+        },
+        {
+          "text": "Le dragon"
+        }
+      ],
+      "explication": "Le chapeau, le chien, la voiture et le bateau figurent parmi les pions les plus connus."
+    },
+    {
+      "id": "js039",
+      "text": "Quelle forme ont les cases du plateau de Catane ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Des triangles"
+        },
+        {
+          "text": "Des hexagones",
+          "correct": true
+        },
+        {
+          "text": "Des carrés"
+        },
+        {
+          "text": "Des ronds"
+        }
+      ],
+      "explication": "Le plateau de Catane est un assemblage d'hexagones représentant des terrains qui fournissent des ressources."
+    },
+    {
+      "id": "js040",
+      "text": "Lesquels de ces mots appartiennent au vocabulaire des échecs ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le gambit",
+          "correct": true
+        },
+        {
+          "text": "Le pat",
+          "correct": true
+        },
+        {
+          "text": "La quinte"
+        },
+        {
+          "text": "Le roque",
+          "correct": true
+        },
+        {
+          "text": "Le brelan"
+        },
+        {
+          "text": "Le full"
+        }
+      ],
+      "explication": "Gambit, roque et pat sont des termes d'échecs ; brelan, full et quinte appartiennent au poker."
+    },
+    {
+      "id": "js041",
+      "text": "Quel jeu de cartes oppose deux joueurs qui posent chacun la carte du dessus de leur paquet ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le poker"
+        },
+        {
+          "text": "La belote"
+        },
+        {
+          "text": "La bataille",
+          "correct": true
+        },
+        {
+          "text": "Le rami"
+        }
+      ],
+      "explication": "À la bataille, le joueur qui pose la carte la plus forte ramasse le pli ; l'égalité déclenche une « bataille »."
+    },
+    {
+      "id": "js042",
+      "text": "Quel jeu de société oppose des armées sur une carte du monde divisée en territoires ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Mastermind"
+        },
+        {
+          "text": "Risk",
+          "correct": true
+        },
+        {
+          "text": "Catane"
+        },
+        {
+          "text": "Dixit"
+        }
+      ],
+      "explication": "Dans Risk, on lance des dés pour résoudre les batailles et conquérir les territoires de l'adversaire."
+    },
+    {
+      "id": "js043",
+      "text": "Lesquels de ces jeux se jouent avec des cartes ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le poker",
+          "correct": true
+        },
+        {
+          "text": "Le backgammon"
+        },
+        {
+          "text": "La belote",
+          "correct": true
+        },
+        {
+          "text": "Le tarot",
+          "correct": true
+        },
+        {
+          "text": "Le go"
+        },
+        {
+          "text": "Le Mikado"
+        }
+      ],
+      "explication": "Belote, tarot et poker se jouent avec des cartes ; go, backgammon et Mikado non."
+    },
+    {
+      "id": "js044",
+      "text": "Combien de lettres un joueur de Scrabble a-t-il sur son chevalet ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "10"
+        },
+        {
+          "text": "9"
+        },
+        {
+          "text": "5"
+        },
+        {
+          "text": "7",
+          "correct": true
+        }
+      ],
+      "explication": "Le chevalet contient sept lettres, que l'on complète après chaque tour."
+    },
+    {
+      "id": "js045",
+      "text": "Quel jeu d'adresse se joue avec de fines baguettes qu'on ramasse une à une ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le Jenga"
+        },
+        {
+          "text": "Le Scrabble"
+        },
+        {
+          "text": "Le Mikado",
+          "correct": true
+        },
+        {
+          "text": "Le Kapla"
+        }
+      ],
+      "explication": "Au Mikado, il faut retirer les baguettes sans faire bouger les autres, avec pour but d'en ramasser le plus possible."
+    },
+    {
+      "id": "js046",
+      "text": "Lesquels de ces jeux sont des jeux de plateau ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le poker"
+        },
+        {
+          "text": "Le Cluedo",
+          "correct": true
+        },
+        {
+          "text": "La belote"
+        },
+        {
+          "text": "Le Yams"
+        },
+        {
+          "text": "Le Risk",
+          "correct": true
+        },
+        {
+          "text": "Le Monopoly",
+          "correct": true
+        }
+      ],
+      "explication": "Monopoly, Cluedo et Risk utilisent un plateau ; les autres se jouent avec des cartes ou des dés."
+    },
+    {
+      "id": "js047",
+      "text": "Combien de cases compte le plateau classique du Monopoly ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "40",
+          "correct": true
+        },
+        {
+          "text": "32"
+        },
+        {
+          "text": "52"
+        },
+        {
+          "text": "36"
+        }
+      ],
+      "explication": "Le plateau compte 40 cases, avec la case « Départ » et la prison dans les coins."
+    },
+    {
+      "id": "js048",
+      "text": "Quel total ne faut-il pas dépasser au blackjack ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "18"
+        },
+        {
+          "text": "20"
+        },
+        {
+          "text": "21",
+          "correct": true
+        },
+        {
+          "text": "25"
+        }
+      ],
+      "explication": "Au blackjack, il faut s'approcher de 21 sans le dépasser ; au-delà, on perd tout de suite."
+    },
+    {
+      "id": "js049",
+      "text": "Quel pion peut se transformer en dame en atteignant la dernière rangée aux échecs ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La tour"
+        },
+        {
+          "text": "Le pion",
+          "correct": true
+        },
+        {
+          "text": "Le fou"
+        },
+        {
+          "text": "Le cavalier"
+        }
+      ],
+      "explication": "Un pion qui atteint la dernière rangée est promu, le plus souvent en dame."
+    },
+    {
+      "id": "js050",
+      "text": "Quel jeu de plateau consiste à couler les navires de l'adversaire sur une grille ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La bataille navale",
+          "correct": true
+        },
+        {
+          "text": "Le Stratego"
+        },
+        {
+          "text": "Le Risk"
+        }
+      ],
+      "explication": "On annonce des coordonnées comme « B4 » : l'adversaire répond « touché » ou « coulé »."
+    },
+    {
+      "id": "js051",
+      "text": "Quel jeu de dés consiste à réaliser des combinaisons comme un « full » ou une « grande suite » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le Yams",
+          "correct": true
+        },
+        {
+          "text": "Le Rummikub"
+        },
+        {
+          "text": "Le Mille Bornes"
+        },
+        {
+          "text": "Le Backgammon"
+        }
+      ],
+      "explication": "Le Yams, aussi connu sous le nom de Yahtzee, se joue avec cinq dés et une feuille de score."
+    },
+    {
+      "id": "js052",
+      "text": "Combien de dés utilise-t-on au Yams ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "6"
+        },
+        {
+          "text": "2"
+        },
+        {
+          "text": "3"
+        },
+        {
+          "text": "5",
+          "correct": true
+        }
+      ],
+      "explication": "On lance jusqu'à trois fois cinq dés pour former des combinaisons."
+    },
+    {
+      "id": "js053",
+      "text": "Quel jeu de société demande de relier des villes avec des wagons colorés ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Splendor"
+        },
+        {
+          "text": "Les Aventuriers du rail",
+          "correct": true
+        },
+        {
+          "text": "Carcassonne"
+        },
+        {
+          "text": "Catane"
+        }
+      ],
+      "explication": "Dans Les Aventuriers du rail, on relie des villes avec des wagons pour accomplir des missions."
+    },
+    {
+      "id": "js054",
+      "text": "Lesquels de ces jeux sont d'origine asiatique ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Les échecs modernes"
+        },
+        {
+          "text": "Le backgammon"
+        },
+        {
+          "text": "Le mah-jong",
+          "correct": true
+        },
+        {
+          "text": "Le shogi",
+          "correct": true
+        },
+        {
+          "text": "Le go",
+          "correct": true
+        },
+        {
+          "text": "Les dames"
+        }
+      ],
+      "explication": "Go, shogi et mah-jong viennent d'Asie ; backgammon, échecs modernes et dames se sont développés ailleurs."
+    },
+    {
+      "id": "js055",
+      "text": "Quel jeu consiste à retirer des blocs de bois d'une tour pour les poser au sommet ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Jenga",
+          "correct": true
+        },
+        {
+          "text": "Le Tetris"
+        },
+        {
+          "text": "Le Kapla"
+        }
+      ],
+      "explication": "Au Jenga, on retire un bloc à la fois pour le replacer en haut, jusqu'à ce que la tour s'écroule."
+    },
+    {
+      "id": "js056",
+      "text": "Quelle couleur est appelée « atout » à la belote ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Celle choisie à la donne",
+          "correct": true
+        },
+        {
+          "text": "Toujours le cœur"
+        },
+        {
+          "text": "Toujours le trèfle"
+        },
+        {
+          "text": "Toujours le pique"
+        }
+      ],
+      "explication": "À chaque donne, l'atout est déterminé en proposant la carte retournée ou en choisissant une couleur."
+    },
+    {
+      "id": "js057",
+      "text": "Dans quel jeu fait-on avancer des pions selon la couleur d'un dé jusqu'à son écurie ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le jeu de l'oie"
+        },
+        {
+          "text": "Le Monopoly"
+        },
+        {
+          "text": "Les petits chevaux",
+          "correct": true
+        },
+        {
+          "text": "Le backgammon"
+        }
+      ],
+      "explication": "Aux petits chevaux, on doit sortir un 6 pour quitter l'écurie, puis faire le tour du plateau pour atteindre son escalier."
+    },
+    {
+      "id": "js058",
+      "text": "Lesquels de ces jeux se jouent sur un damier ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Les dominos"
+        },
+        {
+          "text": "Othello",
+          "correct": true
+        },
+        {
+          "text": "Les dames",
+          "correct": true
+        },
+        {
+          "text": "Les échecs",
+          "correct": true
+        },
+        {
+          "text": "Le Mikado"
+        },
+        {
+          "text": "Le Scrabble"
+        }
+      ],
+      "explication": "Échecs et dames se jouent sur un damier ; Scrabble, Mikado et dominos s'organisent autrement."
+    },
+    {
+      "id": "js059",
+      "text": "Quel est le jeu qui consiste à placer des X et des O sur une grille de 9 cases ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Le Mastermind"
+        },
+        {
+          "text": "Le morpion",
+          "correct": true
+        }
+      ],
+      "explication": "Dans le jeu du morpion, aligner trois X ou trois O gagne la partie."
+    },
+    {
+      "id": "js060",
+      "text": "Lesquels de ces joueurs ont été champions du monde d'échecs ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Michael Jordan"
+        },
+        {
+          "text": "Roger Federer"
+        },
+        {
+          "text": "Bobby Fischer",
+          "correct": true
+        },
+        {
+          "text": "Zinedine Zidane"
+        },
+        {
+          "text": "Garry Kasparov",
+          "correct": true
+        },
+        {
+          "text": "Magnus Carlsen",
+          "correct": true
+        }
+      ],
+      "explication": "Kasparov, Carlsen et Fischer ont été champions du monde ; les trois autres sont des sportifs d'autres disciplines."
+    },
+    {
+      "id": "js061",
+      "text": "Dans quel jeu de société cherche-t-on le meurtrier, l'arme et le lieu du crime ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Monopoly"
+        },
+        {
+          "text": "Mastermind"
+        },
+        {
+          "text": "Scrabble"
+        },
+        {
+          "text": "Cluedo",
+          "correct": true
+        }
+      ],
+      "explication": "Dans Cluedo, il s'agit de découvrir qui a tué le docteur Lenoir, avec quelle arme et dans quelle pièce du manoir."
+    },
+    {
+      "id": "js062",
+      "text": "Quelle pièce du jeu d'échecs ne peut se déplacer qu'en « L » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le pion"
+        },
+        {
+          "text": "La tour"
+        },
+        {
+          "text": "Le fou"
+        },
+        {
+          "text": "Le cavalier",
+          "correct": true
+        }
+      ],
+      "explication": "Le cavalier se déplace de deux cases dans une direction puis d'une perpendiculairement, et peut sauter par-dessus les pièces."
+    },
+    {
+      "id": "js063",
+      "text": "Lesquels de ces jeux sont des jeux de lettres ou de mots ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le Yams"
+        },
+        {
+          "text": "Le Risk"
+        },
+        {
+          "text": "Le Scrabble",
+          "correct": true
+        },
+        {
+          "text": "Le Boggle",
+          "correct": true
+        },
+        {
+          "text": "Le Taboo",
+          "correct": true
+        },
+        {
+          "text": "Le go"
+        }
+      ],
+      "explication": "Scrabble, Boggle et Taboo reposent sur le vocabulaire ; Risk, go et Yams non."
+    },
+    {
+      "id": "js064",
+      "text": "Combien de cases compte un tableau classique de sudoku ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "81",
+          "correct": true
+        },
+        {
+          "text": "100"
+        },
+        {
+          "text": "64"
+        },
+        {
+          "text": "36"
+        }
+      ],
+      "explication": "Un sudoku classique se joue sur une grille de 9 × 9, soit 81 cases."
+    },
+    {
+      "id": "js065",
+      "text": "Combien de dés lance-t-on dans une partie normale de Monopoly ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "1"
+        },
+        {
+          "text": "3"
+        },
+        {
+          "text": "2",
+          "correct": true
+        },
+        {
+          "text": "4"
+        }
+      ],
+      "explication": "On lance deux dés à six faces et on avance du total ; un double permet de rejouer."
+    },
+    {
+      "id": "js066",
+      "text": "Combien de cases compte le plateau du jeu de l'oie ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "64"
+        },
+        {
+          "text": "63",
+          "correct": true
+        },
+        {
+          "text": "100"
+        },
+        {
+          "text": "52"
+        }
+      ],
+      "explication": "Le jeu de l'oie compte 63 cases en spirale ; il faut arriver pile sur la dernière."
+    },
+    {
+      "id": "js067",
+      "text": "Quel jeu de plateau très ancien se joue avec des dés et 15 pions par joueur ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le solitaire"
+        },
+        {
+          "text": "Les dames"
+        },
+        {
+          "text": "Le go"
+        },
+        {
+          "text": "Le backgammon",
+          "correct": true
+        }
+      ],
+      "explication": "Le backgammon est l'un des plus anciens jeux de société connus, joué avec 15 pions et deux dés."
+    },
+    {
+      "id": "js068",
+      "text": "Lesquelles de ces cases existent au Monopoly ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Aéroport"
+        },
+        {
+          "text": "Hôpital"
+        },
+        {
+          "text": "Parc gratuit",
+          "correct": true
+        },
+        {
+          "text": "Château"
+        },
+        {
+          "text": "Prison",
+          "correct": true
+        },
+        {
+          "text": "Gare",
+          "correct": true
+        }
+      ],
+      "explication": "La prison, le parc gratuit et les gares existent sur le plateau ; château, aéroport et hôpital non."
+    },
+    {
+      "id": "js069",
+      "text": "Quel jeu de réflexion se joue à deux sur un damier de 100 cases avec 20 pions chacun ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Les dominos"
+        },
+        {
+          "text": "Les échecs"
+        },
+        {
+          "text": "Les dames internationales",
+          "correct": true
+        }
+      ],
+      "explication": "Les dames internationales se jouent sur un damier de 10 × 10 ; en dames anglaises on a 12 pions."
+    },
+    {
+      "id": "js070",
+      "text": "Quel jeu se joue avec deux équipes qui font deviner des mots en trois manches ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Taboo"
+        },
+        {
+          "text": "Time's Up",
+          "correct": true
+        },
+        {
+          "text": "Dixit"
+        },
+        {
+          "text": "Pictionary"
+        }
+      ],
+      "explication": "Dans Time's Up, on fait d'abord deviner avec des mots, puis un seul mot, puis par mimes."
+    },
+    {
+      "id": "js071",
+      "text": "Quel jeu de questions est célèbre pour ses petits camemberts de couleur ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Cluedo"
+        },
+        {
+          "text": "Risk"
+        },
+        {
+          "text": "Trivial Pursuit",
+          "correct": true
+        },
+        {
+          "text": "Pictionary"
+        }
+      ],
+      "explication": "Dans Trivial Pursuit, on gagne des quartiers de fromage en répondant à des questions de différentes catégories."
+    },
+    {
+      "id": "js072",
+      "text": "Combien y a-t-il de cartes dans un jeu classique ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "52",
+          "correct": true
+        },
+        {
+          "text": "48"
+        },
+        {
+          "text": "32"
+        },
+        {
+          "text": "54"
+        }
+      ],
+      "explication": "Un jeu classique compte 52 cartes, plus deux jokers pour certains jeux, soit 54."
+    },
+    {
+      "id": "js073",
+      "text": "Quel jeu de société repose sur des cartes à jouer avec des « bornes » kilométriques ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La Belote"
+        },
+        {
+          "text": "Le Poker"
+        },
+        {
+          "text": "Le Tarot"
+        },
+        {
+          "text": "Le Mille Bornes",
+          "correct": true
+        }
+      ],
+      "explication": "Mille Bornes est un jeu de cartes français créé en 1954, où l'on parcourt 1 000 km en évitant pannes et accidents."
+    },
+    {
+      "id": "js074",
+      "text": "Comment s'appelle le jeu de cartes où l'on cherche des paires identiques retournées face cachée ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le poker"
+        },
+        {
+          "text": "Le Pouilleux"
+        },
+        {
+          "text": "Le Memory",
+          "correct": true
+        },
+        {
+          "text": "La bataille"
+        }
+      ],
+      "explication": "Au Memory, il faut retrouver des paires de cartes identiques en se souvenant de leur place."
+    },
+    {
+      "id": "js075",
+      "text": "Lesquels de ces jeux sont des jeux de cartes ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Puissance 4"
+        },
+        {
+          "text": "Mikado"
+        },
+        {
+          "text": "6 qui prend !",
+          "correct": true
+        },
+        {
+          "text": "Jenga"
+        },
+        {
+          "text": "Uno",
+          "correct": true
+        },
+        {
+          "text": "Dobble",
+          "correct": true
+        }
+      ],
+      "explication": "Uno, Dobble et 6 qui prend ! sont des jeux de cartes ; les autres sont des jeux de pions ou d'adresse."
+    },
+    {
+      "id": "js076",
+      "text": "Combien de joueurs peuvent jouer à la belote classique ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "2"
+        },
+        {
+          "text": "4",
+          "correct": true
+        },
+        {
+          "text": "8"
+        },
+        {
+          "text": "6"
+        }
+      ],
+      "explication": "La belote se joue à quatre, en deux équipes de deux joueurs."
+    },
+    {
+      "id": "js077",
+      "text": "Quel jeu consiste à deviner un code de couleurs caché ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Mastermind",
+          "correct": true
+        },
+        {
+          "text": "Risk"
+        },
+        {
+          "text": "Cluedo"
+        },
+        {
+          "text": "Scrabble"
+        }
+      ],
+      "explication": "Dans Mastermind, inventé dans les années 1970, un joueur cache un code de pions colorés que l'autre doit trouver."
+    },
+    {
+      "id": "js078",
+      "text": "Quel jeu de plateau oriental se joue avec des pierres noires et blanches sur un goban ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le mah-jong"
+        },
+        {
+          "text": "Le shogi"
+        },
+        {
+          "text": "Les dames"
+        },
+        {
+          "text": "Le go",
+          "correct": true
+        }
+      ],
+      "explication": "Le go est un jeu stratégique chinois vieux de plus de 2 500 ans, où l'on encercle des territoires avec des pierres."
+    },
+    {
+      "id": "js079",
+      "text": "Combien de pièces blanches et noires compte-t-on au total sur un échiquier au départ ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "32",
+          "correct": true
+        },
+        {
+          "text": "64"
+        },
+        {
+          "text": "24"
+        },
+        {
+          "text": "16"
+        }
+      ],
+      "explication": "Chaque camp aligne 16 pièces, soit 32 au total avant le premier coup."
+    },
+    {
+      "id": "js080",
+      "text": "Lesquels de ces jeux sont des jeux de société français ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le Mille Bornes",
+          "correct": true
+        },
+        {
+          "text": "Catane"
+        },
+        {
+          "text": "Monopoly"
+        },
+        {
+          "text": "Dobble",
+          "correct": true
+        },
+        {
+          "text": "Risk 2210"
+        },
+        {
+          "text": "Time's Up",
+          "correct": true
+        }
+      ],
+      "explication": "Mille Bornes, Dobble et Time's Up sont français ; les trois autres viennent des États-Unis ou d'Allemagne."
+    },
+    {
+      "id": "js081",
+      "text": "Quel jeu de boules se joue avec un cochonnet ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le billard"
+        },
+        {
+          "text": "La pétanque",
+          "correct": true
+        },
+        {
+          "text": "Le bowling"
+        },
+        {
+          "text": "Le curling"
+        }
+      ],
+      "explication": "À la pétanque, il faut lancer ses boules le plus près possible du cochonnet, le cochonnet étant le petit but."
+    },
+    {
+      "id": "js082",
+      "text": "Comment s'appelle le premier coup d'une partie d'échecs jouée avec les blancs ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Une promotion"
+        },
+        {
+          "text": "Un mat"
+        },
+        {
+          "text": "Une ouverture",
+          "correct": true
+        },
+        {
+          "text": "Un roque"
+        }
+      ],
+      "explication": "Les ouvertures, comme la défense sicilienne ou le gambit dame, sont étudiées par les joueurs de haut niveau."
+    },
+    {
+      "id": "js083",
+      "text": "Quel jeu se joue avec des pions noirs et blancs retournés comme des galettes ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Dames"
+        },
+        {
+          "text": "Othello",
+          "correct": true
+        },
+        {
+          "text": "Puissance 4"
+        },
+        {
+          "text": "Backgammon"
+        }
+      ],
+      "explication": "À Othello, on retourne les pions adverses encadrés entre deux pions de sa couleur ; il se joue sur un plateau de 8 × 8."
+    },
+    {
+      "id": "js084",
+      "text": "Lesquelles de ces couleurs existent dans un jeu de cartes classique ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Pique",
+          "correct": true
+        },
+        {
+          "text": "Carreau",
+          "correct": true
+        },
+        {
+          "text": "Cœur",
+          "correct": true
+        },
+        {
+          "text": "Étoile"
+        },
+        {
+          "text": "Lune"
+        },
+        {
+          "text": "Soleil"
+        }
+      ],
+      "explication": "Pique, cœur, carreau et trèfle sont les quatre couleurs du jeu français."
+    },
+    {
+      "id": "js085",
+      "text": "Combien de cartes reçoit chaque joueur au début d'une partie de Texas Hold'em ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "2",
+          "correct": true
+        },
+        {
+          "text": "7"
+        },
+        {
+          "text": "5"
+        },
+        {
+          "text": "3"
+        }
+      ],
+      "explication": "Chaque joueur reçoit deux cartes privées, puis cinq cartes communes sont retournées au centre."
+    },
+    {
+      "id": "js086",
+      "text": "Quel jeu de rôle sur table, né en 1974, utilise des dés à vingt faces ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Risk"
+        },
+        {
+          "text": "Cluedo"
+        },
+        {
+          "text": "Donjons et Dragons",
+          "correct": true
+        },
+        {
+          "text": "Catane"
+        }
+      ],
+      "explication": "Donjons et Dragons, créé par Gary Gygax et Dave Arneson, est le jeu de rôle sur table le plus célèbre."
+    },
+    {
+      "id": "js087",
+      "text": "Dans quel jeu les joueurs doivent-ils deviner qui est le loup-garou ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Loups-garous de Thiercelieux",
+          "correct": true
+        },
+        {
+          "text": "Dixit"
+        }
+      ],
+      "explication": "Ce jeu d'ambiance se joue avec des cartes de rôle ; le village élimine un joueur chaque jour."
+    },
+    {
+      "id": "js088",
+      "text": "Quel jeu de cartes se joue avec des cartes numérotées de -2 à 12 et des colonnes retournées ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La belote"
+        },
+        {
+          "text": "Uno"
+        },
+        {
+          "text": "Dobble"
+        },
+        {
+          "text": "Skyjo",
+          "correct": true
+        }
+      ],
+      "explication": "À Skyjo, les cartes vont de -2 à 12 ; on cherche à avoir le moins de points possible."
+    },
+    {
+      "id": "js089",
+      "text": "Lesquelles de ces cartes sont des figures dans un jeu classique ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "La dame",
+          "correct": true
+        },
+        {
+          "text": "L'as"
+        },
+        {
+          "text": "Le deux"
+        },
+        {
+          "text": "Le valet",
+          "correct": true
+        },
+        {
+          "text": "Le dix"
+        },
+        {
+          "text": "Le roi",
+          "correct": true
+        }
+      ],
+      "explication": "Valet, dame et roi sont les figures ; l'as, le dix et le deux sont des cartes numérales."
+    },
+    {
+      "id": "js090",
+      "text": "Comment appelle-t-on la carte la plus forte à la belote en atout ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "L'as"
+        },
+        {
+          "text": "Le valet",
+          "correct": true
+        },
+        {
+          "text": "Le neuf"
+        },
+        {
+          "text": "Le roi"
+        }
+      ],
+      "explication": "À l'atout, le valet vaut 20 points et le neuf 14 ; ce sont les deux cartes les plus fortes."
+    },
+    {
+      "id": "js091",
+      "text": "Lesquelles de ces actions sont possibles au poker ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Se coucher",
+          "correct": true
+        },
+        {
+          "text": "Promouvoir"
+        },
+        {
+          "text": "Capturer"
+        },
+        {
+          "text": "Relancer",
+          "correct": true
+        },
+        {
+          "text": "Roquer"
+        },
+        {
+          "text": "Suivre",
+          "correct": true
+        }
+      ],
+      "explication": "Se coucher, relancer et suivre sont des actions de poker ; roquer, capturer et promouvoir appartiennent aux échecs ou aux dames."
+    },
+    {
+      "id": "js092",
+      "text": "Lesquels de ces mots appartiennent au vocabulaire du poker ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le pat"
+        },
+        {
+          "text": "La quinte",
+          "correct": true
+        },
+        {
+          "text": "Le brelan",
+          "correct": true
+        },
+        {
+          "text": "Le roque"
+        },
+        {
+          "text": "Le gambit"
+        },
+        {
+          "text": "Le full",
+          "correct": true
+        }
+      ],
+      "explication": "Brelan, full et quinte sont des combinaisons de poker."
+    },
+    {
+      "id": "js093",
+      "text": "Quel jeu chinois se joue avec des tuiles gravées de symboles et de bambous ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le go"
+        },
+        {
+          "text": "Les dominos"
+        },
+        {
+          "text": "Le mah-jong",
+          "correct": true
+        },
+        {
+          "text": "Le shogi"
+        }
+      ],
+      "explication": "Le mah-jong se joue à quatre avec 144 tuiles, et ressemble par certains aspects au rami."
+    },
+    {
+      "id": "js094",
+      "text": "Quelle pièce d'échecs peut se déplacer en diagonale seulement ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le fou",
+          "correct": true
+        },
+        {
+          "text": "La tour"
+        },
+        {
+          "text": "Le cavalier"
+        },
+        {
+          "text": "Le roi"
+        }
+      ],
+      "explication": "Le fou se déplace en diagonale d'autant de cases qu'il veut, mais reste sur la même couleur de case."
+    },
+    {
+      "id": "js095",
+      "text": "Comment appelle-t-on, au poker, le fait de faire croire qu'on a une meilleure main ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Relancer"
+        },
+        {
+          "text": "Se coucher"
+        },
+        {
+          "text": "Suivre"
+        },
+        {
+          "text": "Bluffer",
+          "correct": true
+        }
+      ],
+      "explication": "Le bluff consiste à miser comme si l'on avait une main forte alors qu'on en a une faible."
+    },
+    {
+      "id": "js096",
+      "text": "Lesquelles de ces pièces existent aux échecs ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "La tour",
+          "correct": true
+        },
+        {
+          "text": "Le dragon"
+        },
+        {
+          "text": "La dame",
+          "correct": true
+        },
+        {
+          "text": "Le mage"
+        },
+        {
+          "text": "Le fou",
+          "correct": true
+        },
+        {
+          "text": "Le chevalier noir"
+        }
+      ],
+      "explication": "Les pièces sont roi, dame, tour, fou, cavalier et pion ; les autres n'existent pas."
+    },
+    {
+      "id": "js097",
+      "text": "Quelle carte est la plus forte au poker ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La dame"
+        },
+        {
+          "text": "Le roi"
+        },
+        {
+          "text": "Le valet"
+        },
+        {
+          "text": "L'as",
+          "correct": true
+        }
+      ],
+      "explication": "L'as est la plus forte carte au poker, même s'il peut aussi servir de plus faible dans une suite A-2-3-4-5."
+    },
+    {
+      "id": "js098",
+      "text": "Lesquels de ces personnages sont des suspects de Cluedo ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Mlle Rose",
+          "correct": true
+        },
+        {
+          "text": "Arsène Lupin"
+        },
+        {
+          "text": "Sherlock Holmes"
+        },
+        {
+          "text": "Hercule Poirot"
+        },
+        {
+          "text": "Professeur Violet",
+          "correct": true
+        },
+        {
+          "text": "Colonel Moutarde",
+          "correct": true
+        }
+      ],
+      "explication": "Rose, Moutarde et Violet sont des suspects de Cluedo ; les trois autres sont des détectives ou un voleur de roman."
+    },
+    {
+      "id": "js099",
+      "text": "Quel jeu de cartes se joue à quatre, en deux équipes, avec des enchères ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le poker"
+        },
+        {
+          "text": "Le bridge",
+          "correct": true
+        },
+        {
+          "text": "Le Uno"
+        },
+        {
+          "text": "La bataille"
+        }
+      ],
+      "explication": "Le bridge se joue à quatre, en deux équipes, avec 52 cartes et un système d'enchères."
+    },
+    {
+      "id": "js100",
+      "text": "Lesquels de ces jeux se jouent à deux seulement ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le Cluedo"
+        },
+        {
+          "text": "Le Pictionary"
+        },
+        {
+          "text": "Le Monopoly"
+        },
+        {
+          "text": "Le Puissance 4",
+          "correct": true
+        },
+        {
+          "text": "Les échecs",
+          "correct": true
+        },
+        {
+          "text": "Le go",
+          "correct": true
+        }
+      ],
+      "explication": "Échecs, go et Puissance 4 opposent exactement deux joueurs ; les autres se jouent à plusieurs."
+    },
+    {
+      "id": "js101",
+      "text": "Combien de jetons-lettres contient le jeu de Scrabble en français ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "102",
+          "correct": true
+        },
+        {
+          "text": "100"
+        },
+        {
+          "text": "88"
+        },
+        {
+          "text": "120"
+        }
+      ],
+      "explication": "Le Scrabble français compte 102 jetons, dont 2 jokers."
+    },
+    {
+      "id": "js102",
+      "text": "Lesquels de ces mots appartiennent au vocabulaire du Scrabble ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le mot compte triple",
+          "correct": true
+        },
+        {
+          "text": "Gambit"
+        },
+        {
+          "text": "Le mot compte double",
+          "correct": true
+        },
+        {
+          "text": "Brelan"
+        },
+        {
+          "text": "Échec et mat"
+        },
+        {
+          "text": "Le jeton joker",
+          "correct": true
+        }
+      ],
+      "explication": "Mot compte double, mot compte triple et jeton joker sont du Scrabble ; les trois autres sont d'autres jeux."
+    },
+    {
+      "id": "js103",
+      "text": "Lesquels de ces jeux se jouent avec des dés ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "La belote"
+        },
+        {
+          "text": "Les petits chevaux",
+          "correct": true
+        },
+        {
+          "text": "Le Pouilleux"
+        },
+        {
+          "text": "Le Yams",
+          "correct": true
+        },
+        {
+          "text": "Le backgammon",
+          "correct": true
+        },
+        {
+          "text": "Le tarot"
+        }
+      ],
+      "explication": "Yams, backgammon et petits chevaux utilisent des dés ; les trois autres sont des jeux de cartes."
+    },
+    {
+      "id": "js104",
+      "text": "Combien de pions chaque joueur possède-t-il au jeu de dames internationales ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "12"
+        },
+        {
+          "text": "20",
+          "correct": true
+        }
+      ],
+      "explication": "Les dames internationales se jouent sur un plateau de 10 × 10 avec 20 pions par joueur ; en dames anglaises, on en a 12."
+    },
+    {
+      "id": "js105",
+      "text": "Comment appelle-t-on, au poker, trois cartes de même valeur et deux autres de même valeur ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Une quinte"
+        },
+        {
+          "text": "Un carré"
+        },
+        {
+          "text": "Un full",
+          "correct": true
+        },
+        {
+          "text": "Une double paire"
+        }
+      ],
+      "explication": "Un full, par exemple 3-3-3-9-9, associe un brelan et une paire."
+    },
+    {
+      "id": "js106",
+      "text": "Quel jeu de cartes consiste à avoir le moins de points à la fin, avec des cartes face cachée ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La bataille"
+        },
+        {
+          "text": "Skyjo",
+          "correct": true
+        },
+        {
+          "text": "Dobble"
+        },
+        {
+          "text": "Uno"
+        }
+      ],
+      "explication": "À Skyjo, on retourne des cartes pour obtenir le plus petit total de points."
+    },
+    {
+      "id": "js107",
+      "text": "Quel jeu de société se joue avec 28 petites plaques ornées de points ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Les dominos",
+          "correct": true
+        },
+        {
+          "text": "Le mah-jong"
+        },
+        {
+          "text": "Le Yams"
+        },
+        {
+          "text": "Le Rummikub"
+        }
+      ],
+      "explication": "Un jeu de dominos classique compte 28 pièces, du double-blanc au double-six."
+    },
+    {
+      "id": "js108",
+      "text": "Dans quel jeu pose-t-on des questions fermées pour deviner un personnage ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Cluedo"
+        },
+        {
+          "text": "Mastermind"
+        },
+        {
+          "text": "Qui est-ce ?",
+          "correct": true
+        },
+        {
+          "text": "Taboo"
+        }
+      ],
+      "explication": "Au jeu « Qui est-ce ? », on pose des questions auxquelles on répond par oui ou non pour identifier le personnage de l'adversaire."
+    },
+    {
+      "id": "js109",
+      "text": "Quel jeu de pose de tuiles porte le nom d'une cité fortifiée de l'Aude ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Splendor"
+        },
+        {
+          "text": "Catane"
+        },
+        {
+          "text": "Azul"
+        },
+        {
+          "text": "Carcassonne",
+          "correct": true
+        }
+      ],
+      "explication": "Dans Carcassonne, créé en 2000, on construit routes, villes et abbayes avec des tuiles."
+    },
+    {
+      "id": "js110",
+      "text": "Quel est le but du jeu de l'oie ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Former une suite"
+        },
+        {
+          "text": "Capturer tous les pions"
+        },
+        {
+          "text": "Arriver sur la dernière case",
+          "correct": true
+        },
+        {
+          "text": "Éliminer le roi"
+        }
+      ],
+      "explication": "On avance selon les dés et il faut arriver pile sur la case 63."
+    },
+    {
+      "id": "js111",
+      "text": "Lesquels de ces jeux sont des jeux d'adresse ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le Mikado",
+          "correct": true
+        },
+        {
+          "text": "Le poker"
+        },
+        {
+          "text": "Le Jenga",
+          "correct": true
+        },
+        {
+          "text": "Le Cluedo"
+        },
+        {
+          "text": "Le go"
+        },
+        {
+          "text": "Le baby-foot",
+          "correct": true
+        }
+      ],
+      "explication": "Jenga, Mikado et baby-foot demandent de la dextérité ; les trois autres demandent de la réflexion."
+    },
+    {
+      "id": "js112",
+      "text": "Quel Russe a été champion du monde d'échecs entre 1985 et 2000 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Bobby Fischer"
+        },
+        {
+          "text": "Garry Kasparov",
+          "correct": true
+        },
+        {
+          "text": "Anatoli Karpov"
+        },
+        {
+          "text": "Boris Spassky"
+        }
+      ],
+      "explication": "Garry Kasparov est champion du monde de 1985 à 2000 et perd en 1997 contre l'ordinateur Deep Blue."
+    },
+    {
+      "id": "js113",
+      "text": "Quelle couleur de jetons le premier joueur possède-t-il à Puissance 4 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Noir ou blanc"
+        },
+        {
+          "text": "Orange ou violet"
+        },
+        {
+          "text": "Bleu ou vert"
+        },
+        {
+          "text": "Jaune ou rouge",
+          "correct": true
+        }
+      ],
+      "explication": "Les jetons de Puissance 4 sont rouges et jaunes."
+    },
+    {
+      "id": "js114",
+      "text": "Combien de cartes distribue-t-on à chaque joueur de belote au début ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "8",
+          "correct": true
+        },
+        {
+          "text": "5"
+        },
+        {
+          "text": "10"
+        },
+        {
+          "text": "7"
+        }
+      ],
+      "explication": "Les 32 cartes sont réparties entre 4 joueurs, soit 8 chacun, en deux tours de distribution."
+    },
+    {
+      "id": "js115",
+      "text": "Quel jeu de cartes oblige à éviter de ramasser des têtes de bœuf ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Dobble"
+        },
+        {
+          "text": "Uno"
+        },
+        {
+          "text": "6 qui prend !",
+          "correct": true
+        },
+        {
+          "text": "Skyjo"
+        }
+      ],
+      "explication": "À « 6 qui prend ! », on évite de ramasser des têtes de bœuf, qui représentent des points de pénalité."
+    },
+    {
+      "id": "js116",
+      "text": "Quel jeu de cartes se gagne en se débarrassant de ses cartes en disant « Uno ! » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Mille Bornes"
+        },
+        {
+          "text": "Uno",
+          "correct": true
+        },
+        {
+          "text": "Skyjo"
+        }
+      ],
+      "explication": "Dans Uno, il faut annoncer « Uno » quand il ne reste qu'une carte en main, sinon on pioche des cartes de pénalité."
+    },
+    {
+      "id": "js117",
+      "text": "Quelle pièce est la plus puissante aux échecs ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le fou"
+        },
+        {
+          "text": "La dame",
+          "correct": true
+        },
+        {
+          "text": "Le roi"
+        },
+        {
+          "text": "La tour"
+        }
+      ],
+      "explication": "La dame combine les déplacements de la tour et du fou ; elle vaut environ neuf pions."
+    },
+    {
+      "id": "js118",
+      "text": "Quel jeu de cartes oblige à poser des cartes dans l'ordre croissant sur des piles, sans se parler ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Dobble"
+        },
+        {
+          "text": "Skyjo"
+        },
+        {
+          "text": "Uno"
+        },
+        {
+          "text": "The Mind",
+          "correct": true
+        }
+      ],
+      "explication": "À The Mind, jeu coopératif, il faut jouer ses cartes dans le bon ordre sans communiquer."
+    },
+    {
+      "id": "js119",
+      "text": "Quel jeu de société demande de repérer le symbole commun entre deux cartes ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Dobble",
+          "correct": true
+        },
+        {
+          "text": "Skyjo"
+        },
+        {
+          "text": "Uno"
+        },
+        {
+          "text": "Time's Up"
+        }
+      ],
+      "explication": "Dans Dobble, deux cartes ont toujours exactement un symbole en commun, à trouver et nommer le plus vite possible."
+    },
+    {
+      "id": "js120",
+      "text": "Combien de pièces chaque joueur possède-t-il au début d'une partie d'échecs ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "32"
+        },
+        {
+          "text": "12"
+        },
+        {
+          "text": "20"
+        },
+        {
+          "text": "16",
+          "correct": true
+        }
+      ],
+      "explication": "Chaque camp a huit pions, deux tours, deux cavaliers, deux fous, une dame et un roi, soit 16 pièces."
+    }
+  ]
+}

@@ -165,25 +165,25 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "an08",
-        "text": "Lequel de ces animaux est un marsupial ?",
+        "text": "Quel animal microscopique, surnommé « ourson d'eau », survit même dans l'espace ?",
         "seconds": 20,
-        "explication": "Le koala est un marsupial : son petit naît minuscule et achève son développement dans la poche ventrale de sa mère.",
+        "explication": "Le tardigrade, long d'environ 1 mm, peut se dessécher et survivre à de très basses températures ; il a même résisté au vide spatial lors d'une expérience en orbite en 2007.",
         "choices": [
           {
-            "image": "/avatars/lapin.png"
+            "text": "Le tardigrade"
           },
           {
-            "image": "/avatars/chat.png"
+            "text": "Le rotifère"
           },
           {
-            "image": "/avatars/chien.png"
+            "text": "Le nématode"
           },
           {
-            "image": "/avatars/koala.png"
+            "text": "Le plancton"
           }
         ],
         "correct": [
-          3
+          0
         ]
       },
       {
@@ -428,14 +428,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Le têtard est la larve aquatique de la grenouille : il perd sa queue et développe des pattes et des poumons lors de sa métamorphose.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -598,14 +598,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Les araignées sont des arachnides : elles ont huit pattes et deux parties au corps, alors que les insectes ont six pattes et trois parties.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -836,15 +836,15 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "an40",
-        "text": "Le koala est un marsupial.",
+        "text": "Le koala est un ours.",
         "seconds": 10,
-        "explication": "Le koala est un marsupial : son petit naît à peine formé et poursuit son développement dans la poche de sa mère.",
+        "explication": "Le koala n'est pas un ours mais un marsupial : son petit naît à peine formé et poursuit son développement dans la poche de sa mère.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
@@ -1008,7 +1008,7 @@ export const GENERATED_THEMES: Theme[] = [
         "id": "an48",
         "text": "Quel est le plus grand animal de la planète ?",
         "seconds": 15,
-        "explication": "La baleine bleue peut atteindre 30 m et 150 tonnes : c'est le plus grand animal ayant jamais vécu, bien devant l'éléphant.",
+        "explication": "La baleine bleue peut atteindre environ 30 m et 150 tonnes : c'est le plus grand animal ayant jamais vécu, bien devant l'éléphant.",
         "choices": [
           {
             "text": "L'éléphant"
@@ -1446,14 +1446,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Les manchots vivent dans l'hémisphère Sud (Antarctique, Afrique du Sud, Amérique du Sud). Il n'y en a aucun naturellement au pôle Nord.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -1675,14 +1675,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "L'escargot est un mollusque gastéropode, pas un insecte : il n'a ni six pattes ni antennes d'insecte, et il porte une coquille.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -2465,14 +2465,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Les chauves-souris voient : certaines espèces ont même une très bonne vision. L'écholocation complète leur vue la nuit.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -2482,14 +2482,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Le mâle garde l'œuf sur ses pattes pendant environ deux mois d'hiver, sans manger, pendant que la femelle part pêcher en mer.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -3203,14 +3203,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Le panda géant appartient à la famille des ursidés, comme les ours brun et polaire, même s'il se nourrit surtout de bambou.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -3220,14 +3220,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Le dauphin dort un hémisphère à la fois pour continuer à remonter respirer à la surface.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -3865,14 +3865,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "« Manga » vient de man (« au fil du pinceau ») et ga (« image ») : le terme, popularisé par Hokusai au XIXe siècle, désigne la bande dessinée japonaise.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -4048,14 +4048,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Dragon Ball est l'œuvre d'Akira Toriyama (1984). Eiichiro Oda est le créateur de One Piece.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -4302,15 +4302,15 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "an21",
-        "text": "Le manga « Naruto » a été créé par Masashi Kishimoto.",
+        "text": "Le manga « Naruto » a été créé par Eiichiro Oda.",
         "seconds": 10,
-        "explication": "Masashi Kishimoto a lancé Naruto en 1999 dans le Weekly Shōnen Jump ; la série compte 72 volumes.",
+        "explication": "Naruto est l'œuvre de Masashi Kishimoto (1999). Eiichiro Oda est l'auteur de One Piece.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
@@ -4817,14 +4817,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Un épisode d'anime TV dure environ 24 minutes : il tient dans un créneau de 30 minutes avec le générique et la publicité.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -5226,14 +5226,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Hayao Miyazaki a fondé le Studio Ghibli en 1985 avec Isao Takahata et Toshio Suzuki, avec le soutien de l'éditeur Yasuyoshi Tokuma.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -5424,14 +5424,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "On se déchausse dans le genkan, l'entrée, pour ne pas salir l'intérieur et les tatamis : c'est une règle de propreté et de respect.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -5524,9 +5524,9 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "an75",
-        "text": "« Pokémon » a été créé par Satoshi Tajiri.",
+        "text": "« Pokémon » a été créé par Shigeru Miyamoto.",
         "seconds": 10,
-        "explication": "Satoshi Tajiri a créé Pokémon (1996) en s'inspirant de sa passion d'enfant pour la collecte d'insectes ; il a fondé le studio Game Freak.",
+        "explication": "Pokémon (1996) a été créé par Satoshi Tajiri, qui a fondé le studio Game Freak. Miyamoto est le père de Mario et de Zelda.",
         "choices": [
           {
             "text": "Vrai"
@@ -5536,7 +5536,7 @@ export const GENERATED_THEMES: Theme[] = [
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -5580,14 +5580,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Le Studio Ghibli est fondé en 1985, après le succès de Nausicaä de la vallée du vent (1984), de Hayao Miyazaki.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -7116,15 +7116,15 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "an142",
-        "text": "Le nom « Ghibli » vient d'un mot désignant un vent chaud du désert.",
+        "text": "Le nom « Ghibli » vient d'un mot japonais qui signifie « esprit ».",
         "seconds": 10,
         "explication": "Ghibli vient de l'arabe libyen et désigne un vent chaud du Sahara ; Miyazaki l'a choisi à partir du nom d'un avion italien.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
@@ -7150,60 +7150,9 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "an144",
-        "text": "Le Japon compte plus de 6 000 îles.",
+        "text": "Le Japon compte moins de 1 000 îles.",
         "seconds": 10,
-        "explication": "Le Japon est composé de plus de 6 800 îles, dont quatre principales.",
-        "choices": [
-          {
-            "text": "Vrai"
-          },
-          {
-            "text": "Faux"
-          }
-        ],
-        "correct": [
-          0
-        ]
-      },
-      {
-        "id": "an145",
-        "text": "« One Piece » est paru pour la première fois en 1997.",
-        "seconds": 10,
-        "explication": "One Piece paraît dans le Weekly Shōnen Jump à partir de juillet 1997. Le manga est l'un des plus vendus au monde.",
-        "choices": [
-          {
-            "text": "Vrai"
-          },
-          {
-            "text": "Faux"
-          }
-        ],
-        "correct": [
-          0
-        ]
-      },
-      {
-        "id": "an146",
-        "text": "Les kanji sont des caractères d'origine chinoise.",
-        "seconds": 10,
-        "explication": "Les kanji sont des caractères empruntés au chinois, adoptés au Japon dès les premiers siècles de notre ère.",
-        "choices": [
-          {
-            "text": "Vrai"
-          },
-          {
-            "text": "Faux"
-          }
-        ],
-        "correct": [
-          0
-        ]
-      },
-      {
-        "id": "an147",
-        "text": "Sasuke est le frère biologique de Naruto.",
-        "seconds": 10,
-        "explication": "Sasuke est le frère d'Itachi et appartient au clan Uchiha ; Naruto, lui, est fils de Minato et Kushina.",
+        "explication": "Le Japon est composé de plus de 6 800 îles, dont quatre principales : Honshū, Hokkaidō, Kyūshū et Shikoku.",
         "choices": [
           {
             "text": "Vrai"
@@ -7217,20 +7166,71 @@ export const GENERATED_THEMES: Theme[] = [
         ]
       },
       {
+        "id": "an145",
+        "text": "« One Piece » est paru pour la première fois en 2007.",
+        "seconds": 10,
+        "explication": "One Piece paraît dans le Weekly Shōnen Jump dès juillet 1997, soit dix ans plus tôt. Le manga est l'un des plus vendus au monde.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "an146",
+        "text": "Les kanji sont des caractères d'origine chinoise.",
+        "seconds": 10,
+        "explication": "Les kanji sont des caractères empruntés au chinois, adoptés au Japon dès les premiers siècles de notre ère.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "an147",
+        "text": "Sasuke est le frère biologique de Naruto.",
+        "seconds": 10,
+        "explication": "Sasuke est le frère d'Itachi et appartient au clan Uchiha ; Naruto, lui, est fils de Minato et Kushina.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
         "id": "an148",
         "text": "Dans « Bleach », Ichigo devient shinigami remplaçant.",
         "seconds": 10,
         "explication": "Dans Bleach, Ichigo Kurosaki reçoit les pouvoirs de la shinigami Rukia et devient shinigami remplaçant.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -8766,14 +8766,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Le CD audio date de 1982 et le DVD de 1996-1997 : le DVD arrive donc une quinzaine d'années plus tard.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -9011,14 +9011,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Le mur de Berlin tombe le 9 novembre 1989, ce qui ouvre la voie à la réunification de l'Allemagne en 1990.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -9449,14 +9449,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Facebook est lancé en février 2004 et YouTube en février 2005 : Facebook arrive donc environ un an plus tôt.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -9564,21 +9564,21 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "DreamWorks sort « Shrek » en 2001 ; le film remporte le premier Oscar du meilleur film d'animation, remis en 2002.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
         "id": "ad79",
-        "text": "Windows 95 est sorti en 1995.",
+        "text": "Windows 95 est sorti en 1992.",
         "seconds": 10,
-        "explication": "Windows 95 sort le 24 août 1995 et introduit le menu Démarrer et la barre des tâches.",
+        "explication": "Windows 95 sort le 24 août 1995 et introduit le menu Démarrer et la barre des tâches. Windows 3.1 datait de 1992.",
         "choices": [
           {
             "text": "Vrai"
@@ -9588,7 +9588,7 @@ export const GENERATED_THEMES: Theme[] = [
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -9598,19 +9598,19 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Sony lance le Walkman en 1979 : ce petit lecteur de cassettes inaugure l'ère de la musique portable.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
         "id": "ad81",
-        "text": "L'iPhone est sorti en 2007.",
+        "text": "L'iPhone est sorti en 2004.",
         "seconds": 10,
         "explication": "Steve Jobs présente l'iPhone en janvier 2007 ; il est commercialisé aux États-Unis en juin 2007.",
         "choices": [
@@ -9622,7 +9622,7 @@ export const GENERATED_THEMES: Theme[] = [
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -9632,14 +9632,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "En 1998, c'est la France, et non le Brésil, qui gagne : elle bat le Brésil 3-0 en finale au Stade de France.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -10246,7 +10246,7 @@ export const GENERATED_THEMES: Theme[] = [
         "id": "ad107",
         "text": "Qui a réalisé « Titanic » (1997) ?",
         "seconds": 15,
-        "explication": "James Cameron réalise « Titanic », qui remporte 11 Oscars en 1998 dont celui du meilleur film, un record égalé depuis par « Ben-Hur ».",
+        "explication": "James Cameron réalise « Titanic », qui remporte 11 Oscars en 1998 dont celui du meilleur film : il égale ainsi le record détenu depuis 1959 par « Ben-Hur ».",
         "choices": [
           {
             "text": "Steven Spielberg"
@@ -10382,15 +10382,15 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "ad113",
-        "text": "Le premier film « Harry Potter » est sorti au cinéma en 2001.",
+        "text": "Le premier film « Harry Potter » est sorti au cinéma en 1998.",
         "seconds": 10,
         "explication": "« Harry Potter à l'école des sorciers » sort en novembre 2001, quatre ans après la publication du premier roman de J. K. Rowling au Royaume-Uni (1997).",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
@@ -11688,6 +11688,2915 @@ export const GENERATED_THEMES: Theme[] = [
     ]
   },
   {
+    "id": "architecture-monuments",
+    "name": "Architecture et monuments",
+    "emoji": "🏛️",
+    "hue": 20,
+    "category": "Culture et loisirs",
+    "questions": [
+      {
+        "id": "arc001",
+        "text": "Quel élément extérieur aide les cathédrales gothiques à tenir debout ?",
+        "seconds": 20,
+        "explication": "Les arcs-boutants reportent la poussée de la voûte sur des contreforts extérieurs, ce qui permet de construire des murs percés de grandes verrières.",
+        "choices": [
+          {
+            "text": "Les arcs-boutants"
+          },
+          {
+            "text": "Les linteaux"
+          },
+          {
+            "text": "Les gargouilles"
+          },
+          {
+            "text": "Les corniches"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "arc002",
+        "text": "Comment s'appelle l'architecte de la Tour Eiffel ?",
+        "seconds": 15,
+        "explication": "Stephen Sauvestre a dessiné l'architecture de la tour, calculée par Koechlin et Nouguier, ingénieurs de l'entreprise de Gustave Eiffel.",
+        "choices": [
+          {
+            "text": "Hector Guimard"
+          },
+          {
+            "text": "Stephen Sauvestre"
+          },
+          {
+            "text": "Maurice Koechlin"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "arc003",
+        "text": "Quel palais de Grenade est célèbre pour ses stucs et ses fontaines ?",
+        "seconds": 15,
+        "explication": "L'Alhambra, ancien palais des émirs de Grenade, fait la fierté de l'art hispano-mauresque.",
+        "choices": [
+          {
+            "text": "L'Alhambra"
+          },
+          {
+            "text": "L'Alcazar"
+          },
+          {
+            "text": "L'Escorial"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "arc004",
+        "text": "Quel monument parisien réunit des grands hommes de la République ?",
+        "seconds": 20,
+        "explication": "Le Panthéon, d'abord église Sainte-Geneviève, accueille depuis la Révolution des personnalités comme Voltaire, Victor Hugo, Marie Curie ou Simone Veil.",
+        "choices": [
+          {
+            "text": "Le Sacré-Cœur"
+          },
+          {
+            "text": "Le Panthéon"
+          },
+          {
+            "text": "Les Invalides"
+          },
+          {
+            "text": "La Madeleine"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "arc005",
+        "text": "Quel est le plus vieux pont de Paris ?",
+        "seconds": 12,
+        "explication": "Malgré son nom, le Pont Neuf, achevé en 1607, est le plus ancien pont de Paris encore debout.",
+        "choices": [
+          {
+            "text": "Le Pont des Arts"
+          },
+          {
+            "text": "Le Pont Neuf"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "arc006",
+        "text": "Quelle muraille a été construite pour protéger l'Empire chinois ?",
+        "seconds": 15,
+        "explication": "La Grande Muraille a été construite et reconstruite pendant plus de 2 000 ans, surtout sous la dynastie Ming.",
+        "choices": [
+          {
+            "text": "La muraille de Troie"
+          },
+          {
+            "text": "La muraille d'Hadrien"
+          },
+          {
+            "text": "La Grande Muraille"
+          },
+          {
+            "text": "Le mur d'Atlantique"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "arc007",
+        "text": "Quel château a été bâti sous Louis XIV, avec une galerie des Glaces ?",
+        "seconds": 15,
+        "explication": "La galerie des Glaces mesure 73 m de long, avec 17 arcades de miroirs face aux fenêtres ; l'Empire allemand y est proclamé en 1871 et le traité de Versailles signé en 1919.",
+        "choices": [
+          {
+            "text": "Chambord"
+          },
+          {
+            "text": "Fontainebleau"
+          },
+          {
+            "text": "Versailles"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "arc008",
+        "text": "Quel matériau domine le brutalisme ?",
+        "seconds": 15,
+        "explication": "Le brutalisme (années 1950-1970) laisse voir le béton non enduit, comme à la Cité radieuse de Le Corbusier.",
+        "choices": [
+          {
+            "text": "Le verre"
+          },
+          {
+            "text": "Le bois"
+          },
+          {
+            "text": "La brique"
+          },
+          {
+            "text": "Le béton brut"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "arc009",
+        "text": "Quel matériau a surtout servi à construire la tour Eiffel ?",
+        "seconds": 20,
+        "explication": "La tour Eiffel est faite de fer puddlé : 18 038 pièces assemblées par plus de deux millions de rivets.",
+        "choices": [
+          {
+            "text": "Le béton"
+          },
+          {
+            "text": "La pierre"
+          },
+          {
+            "text": "L'acier moderne"
+          },
+          {
+            "text": "Le fer puddlé"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "arc010",
+        "text": "Dans quel pays se trouve le temple de Borobudur ?",
+        "seconds": 15,
+        "explication": "Borobudur, bâti au IXe siècle sur l'île de Java, est le plus grand temple bouddhiste du monde.",
+        "choices": [
+          {
+            "text": "La Birmanie"
+          },
+          {
+            "text": "La Thaïlande"
+          },
+          {
+            "text": "L'Indonésie"
+          },
+          {
+            "text": "Le Cambodge"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "arc011",
+        "text": "Lesquels de ces architectes sont français ?",
+        "seconds": 30,
+        "explication": "Le Corbusier (d'origine suisse, naturalisé français), Jean Nouvel et Auguste Perret ont travaillé en France ; Zaha Hadid, Wright et Piano sont d'autres nationalités.",
+        "choices": [
+          {
+            "text": "Jean Nouvel"
+          },
+          {
+            "text": "Le Corbusier"
+          },
+          {
+            "text": "Auguste Perret"
+          },
+          {
+            "text": "Zaha Hadid"
+          },
+          {
+            "text": "Frank Lloyd Wright"
+          },
+          {
+            "text": "Renzo Piano"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "multiple": true
+      },
+      {
+        "id": "arc012",
+        "text": "Quel préfet a transformé Paris au XIXe siècle avec de grands boulevards ?",
+        "seconds": 20,
+        "explication": "Haussmann, sous Napoléon III, perce de larges avenues et uniformise les façades en pierre de taille, avec leurs balcons filants.",
+        "choices": [
+          {
+            "text": "Jean-Baptiste Colbert"
+          },
+          {
+            "text": "Georges-Eugène Haussmann"
+          },
+          {
+            "text": "Napoléon III"
+          },
+          {
+            "text": "Eugène Viollet-le-Duc"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "arc013",
+        "text": "Quelle cathédrale française est l'une des plus vastes par son volume intérieur ?",
+        "seconds": 20,
+        "explication": "La cathédrale d'Amiens, construite au XIIIe siècle, abrite aussi le célèbre « Beau Dieu » du portail.",
+        "choices": [
+          {
+            "text": "Amiens"
+          },
+          {
+            "text": "Strasbourg"
+          },
+          {
+            "text": "Chartres"
+          },
+          {
+            "text": "Notre-Dame de Paris"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "arc014",
+        "text": "Lesquels de ces édifices sont couverts par un dôme ?",
+        "seconds": 30,
+        "explication": "Le Panthéon de Rome, Sainte-Sophie et le Capitole des États-Unis ont de grands dômes.",
+        "choices": [
+          {
+            "text": "La tour Eiffel"
+          },
+          {
+            "text": "Le Colisée"
+          },
+          {
+            "text": "Le Panthéon de Rome"
+          },
+          {
+            "text": "Sainte-Sophie"
+          },
+          {
+            "text": "Le Capitole des États-Unis"
+          },
+          {
+            "text": "Le viaduc de Millau"
+          }
+        ],
+        "correct": [
+          2,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "arc015",
+        "text": "Quel monument indien a été bâti en marbre blanc pour une épouse défunte ?",
+        "seconds": 20,
+        "explication": "L'empereur moghol Shah Jahan l'a fait construire à partir de 1632 en l'honneur de son épouse Mumtaz Mahal.",
+        "choices": [
+          {
+            "text": "Le Fort rouge"
+          },
+          {
+            "text": "Le Palais des Vents"
+          },
+          {
+            "text": "Le Taj Mahal"
+          },
+          {
+            "text": "Le temple d'Or"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "arc016",
+        "text": "Quelle région est célèbre pour ses maisons à colombages et ses toits en pente ?",
+        "seconds": 20,
+        "explication": "Les maisons à colombages d'Alsace utilisent une ossature de bois dont les vides sont remplis de torchis ou de briques.",
+        "choices": [
+          {
+            "text": "La Corse"
+          },
+          {
+            "text": "L'Alsace"
+          },
+          {
+            "text": "La Bretagne"
+          },
+          {
+            "text": "La Provence"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "arc017",
+        "text": "Quelle ville a été reconstruite par Auguste Perret après la guerre ?",
+        "seconds": 20,
+        "explication": "Le centre du Havre, reconstruit en béton armé par Perret après les bombardements de 1944, est classé à l'Unesco depuis 2005.",
+        "choices": [
+          {
+            "text": "Saint-Malo"
+          },
+          {
+            "text": "Caen"
+          },
+          {
+            "text": "Brest"
+          },
+          {
+            "text": "Le Havre"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "arc018",
+        "text": "Quel palais est la résidence du président américain ?",
+        "seconds": 15,
+        "explication": "La Maison-Blanche, de style néoclassique, est construite à partir de 1792 et repeinte en blanc après l'incendie de 1814.",
+        "choices": [
+          {
+            "text": "La Maison-Blanche"
+          },
+          {
+            "text": "Mount Vernon"
+          },
+          {
+            "text": "Le Pentagone"
+          },
+          {
+            "text": "Le Capitole"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "arc019",
+        "text": "Comment appelle-t-on la partie arrondie d'une église derrière le chœur ?",
+        "seconds": 20,
+        "explication": "L'abside, souvent en demi-cercle, termine l'église vers l'est ; elle abrite parfois des chapelles rayonnantes.",
+        "choices": [
+          {
+            "text": "La nef"
+          },
+          {
+            "text": "Le narthex"
+          },
+          {
+            "text": "L'abside"
+          },
+          {
+            "text": "Le transept"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "arc020",
+        "text": "Quel monument londonien porte le nom de sa grosse cloche ?",
+        "seconds": 15,
+        "explication": "Big Ben désigne en réalité la cloche de 13 tonnes de la tour de l'Horloge, du palais de Westminster.",
+        "choices": [
+          {
+            "text": "Buckingham Palace"
+          },
+          {
+            "text": "Tower Bridge"
+          },
+          {
+            "text": "Westminster Abbey"
+          },
+          {
+            "text": "Big Ben"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "arc021",
+        "text": "Quel monument est entouré de cercles de pierres en Angleterre ?",
+        "seconds": 20,
+        "explication": "Stonehenge, monument néolithique, est aligné sur le lever du soleil au solstice d'été.",
+        "choices": [
+          {
+            "text": "Stonehenge"
+          },
+          {
+            "text": "Carnac"
+          },
+          {
+            "text": "Newgrange"
+          },
+          {
+            "text": "Avebury"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "arc022",
+        "text": "Lesquelles de ces constructions sont des ponts célèbres ?",
+        "seconds": 30,
+        "explication": "Le pont du Gard (romain), le viaduc de Millau et le Golden Gate sont des ouvrages d'art ; les trois autres sont des bâtiments.",
+        "choices": [
+          {
+            "text": "Le pont du Gard"
+          },
+          {
+            "text": "L'Alhambra"
+          },
+          {
+            "text": "Le Golden Gate"
+          },
+          {
+            "text": "Le viaduc de Millau"
+          },
+          {
+            "text": "Les Invalides"
+          },
+          {
+            "text": "Le Panthéon"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "arc023",
+        "text": "Lesquels de ces monuments sont à Rome ?",
+        "seconds": 30,
+        "explication": "Le Colisée, le Panthéon et le Forum sont à Rome ; le Parthénon est à Athènes, la Giralda à Séville et l'Alhambra à Grenade.",
+        "choices": [
+          {
+            "text": "Le Colisée"
+          },
+          {
+            "text": "Le Panthéon"
+          },
+          {
+            "text": "L'Alhambra"
+          },
+          {
+            "text": "Le Parthénon"
+          },
+          {
+            "text": "Le Forum"
+          },
+          {
+            "text": "La Giralda"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "arc024",
+        "text": "Lesquels de ces matériaux sont utilisés pour les vitraux ?",
+        "seconds": 25,
+        "explication": "Les vitraux sont faits de morceaux de verre colorés sertis dans des baguettes de plomb.",
+        "choices": [
+          {
+            "text": "Le béton"
+          },
+          {
+            "text": "Le plomb"
+          },
+          {
+            "text": "Le verre coloré"
+          },
+          {
+            "text": "Le cuivre pur"
+          }
+        ],
+        "correct": [
+          1,
+          2
+        ],
+        "multiple": true
+      },
+      {
+        "id": "arc025",
+        "text": "Qu'est-ce qu'un hôtel particulier ?",
+        "seconds": 20,
+        "explication": "Les hôtels particuliers, comme ceux du Marais à Paris, sont de grandes résidences de nobles ou de riches bourgeois construites entre cour et jardin.",
+        "choices": [
+          {
+            "text": "Un petit hôtel de charme"
+          },
+          {
+            "text": "Une grande demeure en ville"
+          },
+          {
+            "text": "Une auberge de campagne"
+          },
+          {
+            "text": "Un palais royal"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "arc026",
+        "text": "Quel monument mexicain est une pyramide à degrés des Mayas ?",
+        "seconds": 15,
+        "explication": "À Chichén Itzá, la pyramide de Kukulcán projette à l'équinoxe une ombre en forme de serpent.",
+        "choices": [
+          {
+            "text": "Tikal"
+          },
+          {
+            "text": "Machu Picchu"
+          },
+          {
+            "text": "Chichén Itzá"
+          },
+          {
+            "text": "Teotihuacán"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "arc027",
+        "text": "Quel système de proportions Le Corbusier a-t-il inventé ?",
+        "seconds": 15,
+        "explication": "Le Modulor est une échelle de proportions fondée sur la taille humaine, appliquée dans la Cité radieuse.",
+        "choices": [
+          {
+            "text": "Le Cadre blanc"
+          },
+          {
+            "text": "Le Modulor"
+          },
+          {
+            "text": "La Rotonde"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "arc028",
+        "text": "Quel style du XVIIe siècle se caractérise par des formes opulentes et des décors riches ?",
+        "seconds": 12,
+        "explication": "Le baroque, né à Rome au XVIIe siècle, se distingue par ses courbes, ses ornements et ses jeux d'ombre et de lumière.",
+        "choices": [
+          {
+            "text": "Le baroque"
+          },
+          {
+            "text": "Le minimalisme"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "arc029",
+        "text": "Quelle basilique blanche domine Montmartre ?",
+        "seconds": 20,
+        "explication": "La basilique du Sacré-Cœur, de style romano-byzantin, est bâtie en pierre de Château-Landon qui blanchit avec la pluie.",
+        "choices": [
+          {
+            "text": "Saint-Sulpice"
+          },
+          {
+            "text": "Le Sacré-Cœur"
+          },
+          {
+            "text": "Notre-Dame de Paris"
+          },
+          {
+            "text": "La Madeleine"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "arc030",
+        "text": "Comment s'appelle la pierre au sommet d'un arc, qui bloque les autres ?",
+        "seconds": 20,
+        "explication": "La clef de voûte est la dernière pierre posée au sommet d'un arc : elle verrouille l'ensemble.",
+        "choices": [
+          {
+            "text": "Le linteau"
+          },
+          {
+            "text": "Le chapiteau"
+          },
+          {
+            "text": "La console"
+          },
+          {
+            "text": "La clef de voûte"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "arc031",
+        "text": "Quel est le plus ancien amphithéâtre romain de Gaule encore utilisé pour des spectacles ?",
+        "seconds": 20,
+        "explication": "Les arènes de Nîmes, bâties vers 70 apr. J.-C., accueillent encore concerts et corridas.",
+        "choices": [
+          {
+            "text": "Les arènes de Nîmes"
+          },
+          {
+            "text": "Les arènes de Lutèce"
+          },
+          {
+            "text": "Les arènes de Fréjus"
+          },
+          {
+            "text": "Les arènes de Saintes"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "arc032",
+        "text": "Quelle ouverture étroite permet de tirer à l'arc dans un mur de château ?",
+        "seconds": 20,
+        "explication": "La meurtrière est une fente étroite : elle protège l'archer tout en lui laissant un angle de tir.",
+        "choices": [
+          {
+            "text": "La meurtrière"
+          },
+          {
+            "text": "La baie"
+          },
+          {
+            "text": "Le créneau"
+          },
+          {
+            "text": "La lucarne"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "arc033",
+        "text": "Quel architecte danois a conçu l'Opéra de Sydney ?",
+        "seconds": 20,
+        "explication": "Les voiles de l'Opéra de Sydney sont inspirées d'une orange épluchée, selon Utzon ; le chantier a duré de 1959 à 1973.",
+        "choices": [
+          {
+            "text": "Arne Jacobsen"
+          },
+          {
+            "text": "Renzo Piano"
+          },
+          {
+            "text": "Alvar Aalto"
+          },
+          {
+            "text": "Jørn Utzon"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "arc034",
+        "text": "Quel monument américain a été sculpté dans le granit du Dakota du Sud ?",
+        "seconds": 20,
+        "explication": "Quatre présidents américains y sont représentés : Washington, Jefferson, Theodore Roosevelt et Lincoln.",
+        "choices": [
+          {
+            "text": "Le Lincoln Memorial"
+          },
+          {
+            "text": "Le mont Rushmore"
+          },
+          {
+            "text": "Le Golden Gate"
+          },
+          {
+            "text": "Le Capitole"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "arc035",
+        "text": "Comment appelle-t-on les fossés qui entourent un château fort ?",
+        "seconds": 15,
+        "explication": "Les douves, souvent remplies d'eau, empêchent les assaillants d'atteindre les murs ; un pont-levis les franchit.",
+        "choices": [
+          {
+            "text": "Les meurtrières"
+          },
+          {
+            "text": "Les créneaux"
+          },
+          {
+            "text": "Les douves"
+          },
+          {
+            "text": "Les mâchicoulis"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "arc036",
+        "text": "Quelle cité fortifiée de Normandie est entourée par la marée ?",
+        "seconds": 15,
+        "explication": "Le Mont-Saint-Michel est coiffé d'une abbaye dont la flèche est surmontée de la statue de l'archange saint Michel.",
+        "choices": [
+          {
+            "text": "Honfleur"
+          },
+          {
+            "text": "Le Mont-Saint-Michel"
+          },
+          {
+            "text": "Étretat"
+          },
+          {
+            "text": "Saint-Malo"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "arc037",
+        "text": "Quel architecte danois a imaginé la Grande Arche de la Défense ?",
+        "seconds": 20,
+        "explication": "La Grande Arche, inaugurée en 1989, est un cube creux dans lequel Notre-Dame de Paris pourrait tenir sous l'arche.",
+        "choices": [
+          {
+            "text": "Johan Otto von Spreckelsen"
+          },
+          {
+            "text": "Dominique Perrault"
+          },
+          {
+            "text": "Jean Nouvel"
+          },
+          {
+            "text": "Ieoh Ming Pei"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "arc038",
+        "text": "Dans quelle ville française se trouvent les alignements mégalithiques les plus célèbres ?",
+        "seconds": 20,
+        "explication": "À Carnac, en Bretagne, des milliers de menhirs sont alignés depuis environ 6 500 ans.",
+        "choices": [
+          {
+            "text": "Quimper"
+          },
+          {
+            "text": "Vannes"
+          },
+          {
+            "text": "Carnac"
+          },
+          {
+            "text": "Rennes"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "arc039",
+        "text": "Quelle ville française est célèbre pour son château des ducs de Bretagne ?",
+        "seconds": 20,
+        "explication": "Le château des ducs de Bretagne, à Nantes, est une forteresse de la fin du XVe siècle qui abrite aujourd'hui un musée.",
+        "choices": [
+          {
+            "text": "Vannes"
+          },
+          {
+            "text": "Rennes"
+          },
+          {
+            "text": "Brest"
+          },
+          {
+            "text": "Nantes"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "arc040",
+        "text": "Lesquels de ces monuments sont des temples de l'Antiquité ?",
+        "seconds": 30,
+        "explication": "Le Parthénon (Grèce), le Panthéon de Rome et le temple de Karnak (Égypte) sont des temples antiques.",
+        "choices": [
+          {
+            "text": "Le Parthénon"
+          },
+          {
+            "text": "Le temple de Karnak"
+          },
+          {
+            "text": "Sainte-Sophie"
+          },
+          {
+            "text": "Le Panthéon de Rome"
+          },
+          {
+            "text": "La Sainte-Chapelle"
+          },
+          {
+            "text": "Notre-Dame"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "arc041",
+        "text": "Quel pont londonien est composé de deux tours et d'un tablier basculant ?",
+        "seconds": 20,
+        "explication": "Tower Bridge, inauguré en 1894, relève ses deux ponts-levis pour laisser passer les navires.",
+        "choices": [
+          {
+            "text": "Millennium Bridge"
+          },
+          {
+            "text": "London Bridge"
+          },
+          {
+            "text": "Tower Bridge"
+          },
+          {
+            "text": "Westminster Bridge"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "arc042",
+        "text": "Dans quelle ville se trouve la cathédrale Saint-Basile, aux dômes colorés ?",
+        "seconds": 20,
+        "explication": "Construite au XVIe siècle sur la place Rouge sur ordre d'Ivan le Terrible, elle a neuf chapelles aux dômes en bulbe très colorés.",
+        "choices": [
+          {
+            "text": "Varsovie"
+          },
+          {
+            "text": "Moscou"
+          },
+          {
+            "text": "Kiev"
+          },
+          {
+            "text": "Saint-Pétersbourg"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "arc043",
+        "text": "Lesquels de ces mots désignent des parties d'une église ?",
+        "seconds": 30,
+        "explication": "Nef, chœur et transept sont des parties d'une église ; donjon et douves appartiennent aux châteaux forts, le beffroi à l'hôtel de ville.",
+        "choices": [
+          {
+            "text": "Le transept"
+          },
+          {
+            "text": "Les douves"
+          },
+          {
+            "text": "La nef"
+          },
+          {
+            "text": "Le chœur"
+          },
+          {
+            "text": "Le donjon"
+          },
+          {
+            "text": "Le beffroi"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "arc044",
+        "text": "Quel architecte japonais a conçu le stade olympique de Tokyo 2020 ?",
+        "seconds": 12,
+        "explication": "Kengo Kuma a conçu le stade en utilisant beaucoup de bois de cèdre ; Kenzo Tange avait dessiné celui de 1964.",
+        "choices": [
+          {
+            "text": "Kenzo Tange"
+          },
+          {
+            "text": "Kengo Kuma"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "arc045",
+        "text": "Quel pont de New York relie Manhattan à Brooklyn depuis 1883 ?",
+        "seconds": 20,
+        "explication": "Le pont de Brooklyn est un pont suspendu en granit et en acier conçu par John Roebling, mort pendant les travaux.",
+        "choices": [
+          {
+            "text": "Le Queensboro Bridge"
+          },
+          {
+            "text": "Le Manhattan Bridge"
+          },
+          {
+            "text": "Le George Washington Bridge"
+          },
+          {
+            "text": "Le Brooklyn Bridge"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "arc046",
+        "text": "Lesquels de ces styles sont du Moyen Âge ?",
+        "seconds": 30,
+        "explication": "Les styles roman (XIe-XIIe) et gothique (XIIe-XVe) appartiennent au Moyen Âge ; les autres sont plus récents.",
+        "choices": [
+          {
+            "text": "L'Art déco"
+          },
+          {
+            "text": "Le Bauhaus"
+          },
+          {
+            "text": "Le gothique"
+          },
+          {
+            "text": "Le roman"
+          },
+          {
+            "text": "Le néoclassique"
+          },
+          {
+            "text": "Le baroque"
+          }
+        ],
+        "correct": [
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "arc047",
+        "text": "Quel architecte italien a co-conçu le centre Pompidou avec Richard Rogers ?",
+        "seconds": 20,
+        "explication": "Ouvert en 1977 à Paris, le centre Pompidou affiche ses tuyaux, escaliers et structures à l'extérieur, en couleurs.",
+        "choices": [
+          {
+            "text": "Renzo Piano"
+          },
+          {
+            "text": "Gae Aulenti"
+          },
+          {
+            "text": "Carlo Scarpa"
+          },
+          {
+            "text": "Aldo Rossi"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "arc048",
+        "text": "Quelle basilique est considérée comme le premier monument gothique ?",
+        "seconds": 20,
+        "explication": "L'abbé Suger y fait appliquer vers 1140 les voûtes d'ogives et de grandes ouvertures : l'art gothique est né.",
+        "choices": [
+          {
+            "text": "Notre-Dame de Paris"
+          },
+          {
+            "text": "Saint-Denis"
+          },
+          {
+            "text": "Cluny"
+          },
+          {
+            "text": "Chartres"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "arc049",
+        "text": "Comment s'appelle l'habitat traditionnel mongol de tente ronde ?",
+        "seconds": 20,
+        "explication": "La yourte, tente à armature de bois couverte de feutre, se démonte facilement pour suivre les troupeaux nomades.",
+        "choices": [
+          {
+            "text": "Le tipi"
+          },
+          {
+            "text": "L'igloo"
+          },
+          {
+            "text": "Le chalet"
+          },
+          {
+            "text": "La yourte"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "arc050",
+        "text": "Quel style architectural est associé à Notre-Dame de Paris ?",
+        "seconds": 15,
+        "explication": "La construction commence en 1163 sous l'évêque Maurice de Sully et dure près de deux siècles, avec des arcs-boutants pour soutenir les murs.",
+        "choices": [
+          {
+            "text": "Le roman"
+          },
+          {
+            "text": "Le néoclassique"
+          },
+          {
+            "text": "Le gothique"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "arc051",
+        "text": "Quel facteur de campagne a construit un « Palais idéal » à Hauterives ?",
+        "seconds": 20,
+        "explication": "Le facteur Cheval a bâti seul son palais, entre 1879 et 1912, à partir des cailloux ramassés sur ses tournées.",
+        "choices": [
+          {
+            "text": "Raymond Isidore"
+          },
+          {
+            "text": "Henri Rousseau"
+          },
+          {
+            "text": "Ferdinand Cheval"
+          },
+          {
+            "text": "Marcel Duchamp"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "arc052",
+        "text": "Quel monument bruxellois reproduit un cristal de fer à l'échelle de 165 milliards ?",
+        "seconds": 20,
+        "explication": "L'Atomium, construit pour l'Expo universelle de 1958, reproduit les neuf atomes d'un cristal de fer, agrandi 165 milliards de fois.",
+        "choices": [
+          {
+            "text": "L'Atomium"
+          },
+          {
+            "text": "Le Palais de justice"
+          },
+          {
+            "text": "Le Berlaymont"
+          },
+          {
+            "text": "Le Manneken-Pis"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "arc053",
+        "text": "Quel architecte du XVIIe siècle a donné son nom à un type de toit ?",
+        "seconds": 20,
+        "explication": "Le toit à la Mansart a deux pentes, l'une plus raide : il permet d'aménager un étage sous les combles, la mansarde.",
+        "choices": [
+          {
+            "text": "François Mansart"
+          },
+          {
+            "text": "André Le Nôtre"
+          },
+          {
+            "text": "Louis Le Vau"
+          },
+          {
+            "text": "Jules Hardouin-Mansart"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "arc054",
+        "text": "Lesquels de ces monuments sont en Asie ?",
+        "seconds": 30,
+        "explication": "Borobudur (Indonésie), le Taj Mahal (Inde) et la Grande Muraille (Chine) sont asiatiques ; Chichén Itzá et Teotihuacán sont au Mexique, Stonehenge en Angleterre.",
+        "choices": [
+          {
+            "text": "Teotihuacán"
+          },
+          {
+            "text": "La Grande Muraille"
+          },
+          {
+            "text": "Borobudur"
+          },
+          {
+            "text": "Chichén Itzá"
+          },
+          {
+            "text": "Stonehenge"
+          },
+          {
+            "text": "Le Taj Mahal"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "arc055",
+        "text": "Quel monument romain a un dôme à ouverture centrale, l'oculus ?",
+        "seconds": 15,
+        "explication": "Le Panthéon de Rome, bâti sous Hadrien, a un dôme en béton non armé qui est resté le plus grand du monde pendant plus de mille ans.",
+        "choices": [
+          {
+            "text": "Le Panthéon de Rome"
+          },
+          {
+            "text": "Le Forum"
+          },
+          {
+            "text": "La basilique Saint-Pierre"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "arc056",
+        "text": "Quel architecte italien a donné son nom au style palladien ?",
+        "seconds": 15,
+        "explication": "Palladio, architecte vénitien du XVIe siècle, inspire des villas et des bâtiments dans le monde entier.",
+        "choices": [
+          {
+            "text": "Bramante"
+          },
+          {
+            "text": "Andrea Palladio"
+          },
+          {
+            "text": "Filippo Brunelleschi"
+          },
+          {
+            "text": "Léonard de Vinci"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "arc057",
+        "text": "Quelle basilique stambouliote fut d'abord église puis mosquée et musée ?",
+        "seconds": 20,
+        "explication": "Sainte-Sophie, bâtie au VIe siècle sous Justinien, fut église, puis mosquée à partir de 1453.",
+        "choices": [
+          {
+            "text": "Le Grand Bazar"
+          },
+          {
+            "text": "Le Palais de Topkapi"
+          },
+          {
+            "text": "Sainte-Sophie"
+          },
+          {
+            "text": "La Mosquée Bleue"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "arc058",
+        "text": "Lesquels de ces châteaux sont situés dans la vallée de la Loire ?",
+        "seconds": 30,
+        "explication": "Chambord, Chenonceau et Amboise sont des châteaux de la Loire ; Versailles, Fontainebleau et Vaux-le-Vicomte sont en Île-de-France.",
+        "choices": [
+          {
+            "text": "Chenonceau"
+          },
+          {
+            "text": "Chambord"
+          },
+          {
+            "text": "Versailles"
+          },
+          {
+            "text": "Amboise"
+          },
+          {
+            "text": "Vaux-le-Vicomte"
+          },
+          {
+            "text": "Fontainebleau"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "arc059",
+        "text": "Quel artiste autrichien a conçu des immeubles colorés et sans lignes droites à Vienne ?",
+        "seconds": 12,
+        "explication": "Hundertwasser refusait la ligne droite, « inconnue de la nature » : ses immeubles ont des sols ondulés et des arbres sur les toits.",
+        "choices": [
+          {
+            "text": "Friedensreich Hundertwasser"
+          },
+          {
+            "text": "Egon Schiele"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "arc060",
+        "text": "Lesquels de ces mots sont des types de colonne ou de support ?",
+        "seconds": 30,
+        "explication": "Un pilier, une colonne et une cariatide soutiennent ; la lucarne, la corniche et le porche ont d'autres fonctions.",
+        "choices": [
+          {
+            "text": "Une cariatide"
+          },
+          {
+            "text": "Une colonne"
+          },
+          {
+            "text": "Un porche"
+          },
+          {
+            "text": "Un pilier"
+          },
+          {
+            "text": "Une corniche"
+          },
+          {
+            "text": "Une lucarne"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "arc061",
+        "text": "Quel style est caractérisé par des arcs en plein cintre et de gros murs ?",
+        "seconds": 12,
+        "explication": "L'art roman (XIe-XIIe siècles), avec ses voûtes en berceau et ses murs épais, précède l'art gothique, plus élancé et lumineux.",
+        "choices": [
+          {
+            "text": "Le roman"
+          },
+          {
+            "text": "Le baroque"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "arc062",
+        "text": "Quel architecte a imaginé la Cité radieuse de Marseille ?",
+        "seconds": 15,
+        "explication": "La Cité radieuse (1952) est un immeuble d'habitation sur pilotis, conçu comme un petit village vertical avec commerces et école sur le toit.",
+        "choices": [
+          {
+            "text": "Oscar Niemeyer"
+          },
+          {
+            "text": "Renzo Piano"
+          },
+          {
+            "text": "Frank Gehry"
+          },
+          {
+            "text": "Le Corbusier"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "arc063",
+        "text": "Lesquelles de ces œuvres sont de Gaudí ?",
+        "seconds": 30,
+        "explication": "Gaudí a signé la Sagrada Família, le parc Güell et la Casa Batlló, à Barcelone.",
+        "choices": [
+          {
+            "text": "Le Guggenheim de Bilbao"
+          },
+          {
+            "text": "Le parc Güell"
+          },
+          {
+            "text": "La Casa Batlló"
+          },
+          {
+            "text": "La Cité radieuse"
+          },
+          {
+            "text": "La Sagrada Família"
+          },
+          {
+            "text": "La Villa Savoye"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "arc064",
+        "text": "Quel édifice parisien abrite le tombeau de Napoléon Ier ?",
+        "seconds": 15,
+        "explication": "Les cendres de Napoléon y sont rapportées en 1840 de Sainte-Hélène, sous le dôme doré de l'hôtel des Invalides.",
+        "choices": [
+          {
+            "text": "La Madeleine"
+          },
+          {
+            "text": "Le Panthéon"
+          },
+          {
+            "text": "Les Invalides"
+          },
+          {
+            "text": "Notre-Dame"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "arc065",
+        "text": "Quel ingénieur britannique est l'architecte du viaduc de Millau ?",
+        "seconds": 20,
+        "explication": "Le viaduc de Millau, inauguré en 2004, est un pont haubané conçu avec l'ingénieur Michel Virlogeux.",
+        "choices": [
+          {
+            "text": "Gustave Eiffel"
+          },
+          {
+            "text": "Santiago Calatrava"
+          },
+          {
+            "text": "Richard Rogers"
+          },
+          {
+            "text": "Norman Foster"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "arc066",
+        "text": "Quel ingénieur a bâti des places fortes dont certaines sont inscrites à l'Unesco ?",
+        "seconds": 20,
+        "explication": "Vauban, maréchal de Louis XIV, a fortifié des villes comme Besançon, Briançon ou Saint-Malo ; douze sites forment un bien Unesco.",
+        "choices": [
+          {
+            "text": "Vauban"
+          },
+          {
+            "text": "Eiffel"
+          },
+          {
+            "text": "Colbert"
+          },
+          {
+            "text": "Haussmann"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "arc067",
+        "text": "Dans quelle ville se trouve la tour de la Giralda, ancien minaret ?",
+        "seconds": 20,
+        "explication": "La Giralda, ancien minaret de la grande mosquée, est devenue le clocher de la cathédrale de Séville après la Reconquista.",
+        "choices": [
+          {
+            "text": "Grenade"
+          },
+          {
+            "text": "Séville"
+          },
+          {
+            "text": "Cordoue"
+          },
+          {
+            "text": "Valence"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "arc068",
+        "text": "Lesquels de ces ponts sont à San Francisco ou à New York ?",
+        "seconds": 25,
+        "explication": "Le Golden Gate est à San Francisco, le Brooklyn Bridge à New York ; le Pont Neuf est à Paris et Tower Bridge à Londres.",
+        "choices": [
+          {
+            "text": "Le Pont Neuf"
+          },
+          {
+            "text": "Le Golden Gate"
+          },
+          {
+            "text": "Tower Bridge"
+          },
+          {
+            "text": "Le Brooklyn Bridge"
+          }
+        ],
+        "correct": [
+          1,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "arc069",
+        "text": "Quel pharaon a fait bâtir la Grande Pyramide de Gizeh ?",
+        "seconds": 12,
+        "explication": "Khéops, pharaon de la IVe dynastie, a fait bâtir cette pyramide vers 2560 av. J.-C. : elle comprend plus de deux millions de blocs.",
+        "choices": [
+          {
+            "text": "Akhenaton"
+          },
+          {
+            "text": "Khéops"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "arc070",
+        "text": "Quelle maison traditionnelle marocaine a une cour intérieure avec un jardin ?",
+        "seconds": 15,
+        "explication": "Le riad s'organise autour d'un jardin ou d'un patio avec une fontaine, à l'abri des regards de la rue.",
+        "choices": [
+          {
+            "text": "Le riad"
+          },
+          {
+            "text": "Le chalet"
+          },
+          {
+            "text": "Le patio"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "arc071",
+        "text": "Comment appelle-t-on la partie principale d'une église, entre les piliers ?",
+        "seconds": 20,
+        "explication": "La nef va de l'entrée au chœur ; le transept la croise, ce qui donne à l'église un plan en forme de croix.",
+        "choices": [
+          {
+            "text": "Le chœur"
+          },
+          {
+            "text": "L'abside"
+          },
+          {
+            "text": "La nef"
+          },
+          {
+            "text": "Le transept"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "arc072",
+        "text": "Quel château de la Loire est bâti sur le Cher ?",
+        "seconds": 15,
+        "explication": "Chenonceau enjambe le Cher grâce à une galerie bâtie sur un pont ; il fut le « château des Dames », du fait de ses châtelaines successives.",
+        "choices": [
+          {
+            "text": "Chambord"
+          },
+          {
+            "text": "Chenonceau"
+          },
+          {
+            "text": "Azay-le-Rideau"
+          },
+          {
+            "text": "Amboise"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "arc073",
+        "text": "Quel ordre grec a un chapiteau orné de feuilles d'acanthe ?",
+        "seconds": 20,
+        "explication": "Le corinthien est le plus orné des trois ordres grecs, très utilisé par les Romains.",
+        "choices": [
+          {
+            "text": "Le toscan"
+          },
+          {
+            "text": "Le dorique"
+          },
+          {
+            "text": "L'ionique"
+          },
+          {
+            "text": "Le corinthien"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "arc074",
+        "text": "Comment s'appellent les cloisons coulissantes japonaises en papier ?",
+        "seconds": 20,
+        "explication": "Les shoji laissent passer une lumière douce ; les fusuma sont leurs cousins opaques. Les tatamis couvrent le sol.",
+        "choices": [
+          {
+            "text": "Des shoji"
+          },
+          {
+            "text": "Des noren"
+          },
+          {
+            "text": "Des tokonoma"
+          },
+          {
+            "text": "Des tatamis"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "arc075",
+        "text": "Lesquels de ces monuments ont une forme de pyramide ?",
+        "seconds": 30,
+        "explication": "Khéops, Chichén Itzá et la pyramide du Louvre en verre ont une forme pyramidale.",
+        "choices": [
+          {
+            "text": "La Giralda"
+          },
+          {
+            "text": "La pyramide du Louvre"
+          },
+          {
+            "text": "Khéops"
+          },
+          {
+            "text": "Chichén Itzá"
+          },
+          {
+            "text": "Le Colisée"
+          },
+          {
+            "text": "Le Panthéon"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "arc076",
+        "text": "Quel dôme domine la cathédrale de Florence ?",
+        "seconds": 15,
+        "explication": "Brunelleschi a conçu en 1420-1436 cette coupole sans charpente, la plus grande en maçonnerie jamais construite.",
+        "choices": [
+          {
+            "text": "Celui de Palladio"
+          },
+          {
+            "text": "Celui de Vasari"
+          },
+          {
+            "text": "Celui de Brunelleschi"
+          },
+          {
+            "text": "Celui de Michel-Ange"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "arc077",
+        "text": "Quel style est celui du Chrysler Building de New York ?",
+        "seconds": 20,
+        "explication": "Terminé en 1930, le Chrysler Building est couronné de pointes d'acier rappelant les enjoliveurs d'une voiture de la marque.",
+        "choices": [
+          {
+            "text": "Le brutalisme"
+          },
+          {
+            "text": "L'Art déco"
+          },
+          {
+            "text": "L'Art nouveau"
+          },
+          {
+            "text": "Le gothique"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "arc078",
+        "text": "Quelle ville italienne est bâtie sur des pilotis dans une lagune ?",
+        "seconds": 20,
+        "explication": "Venise repose sur des millions de pieux de bois enfoncés dans la vase de la lagune, qui se conservent grâce à l'absence d'oxygène.",
+        "choices": [
+          {
+            "text": "Venise"
+          },
+          {
+            "text": "Gênes"
+          },
+          {
+            "text": "Trieste"
+          },
+          {
+            "text": "Ravenne"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "arc079",
+        "text": "Qu'est-ce qu'un campanile ?",
+        "seconds": 15,
+        "explication": "En Italie, le campanile est souvent séparé de l'église ; la tour de Pise est le campanile de la cathédrale.",
+        "choices": [
+          {
+            "text": "Un minaret"
+          },
+          {
+            "text": "Un phare"
+          },
+          {
+            "text": "Un beffroi civil"
+          },
+          {
+            "text": "Un clocher isolé"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "arc080",
+        "text": "Lesquels de ces monuments ont été construits pour une exposition universelle ?",
+        "seconds": 25,
+        "explication": "La tour Eiffel (Paris, 1889) et l'Atomium (Bruxelles, 1958) ont été construits pour une exposition universelle.",
+        "choices": [
+          {
+            "text": "La tour Eiffel"
+          },
+          {
+            "text": "Le Panthéon"
+          },
+          {
+            "text": "Le Colisée"
+          },
+          {
+            "text": "L'Atomium"
+          }
+        ],
+        "correct": [
+          0,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "arc081",
+        "text": "Quelle forme a le Pentagone ?",
+        "seconds": 20,
+        "explication": "Le Pentagone, siège du ministère américain de la Défense, a été construit en 1941-1943 sur plan à cinq côtés.",
+        "choices": [
+          {
+            "text": "Un pentagone"
+          },
+          {
+            "text": "Un hexagone"
+          },
+          {
+            "text": "Un cercle"
+          },
+          {
+            "text": "Un octogone"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "arc082",
+        "text": "À quoi sert un minaret ?",
+        "seconds": 15,
+        "explication": "Le muezzin y appelle à la prière cinq fois par jour ; aujourd'hui, un haut-parleur le remplace dans bien des mosquées.",
+        "choices": [
+          {
+            "text": "À abriter les cloches"
+          },
+          {
+            "text": "À appeler à la prière"
+          },
+          {
+            "text": "À stocker de l'eau"
+          },
+          {
+            "text": "À observer les étoiles"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "arc083",
+        "text": "Quel style a inspiré les bouches de métro parisiennes d'Hector Guimard ?",
+        "seconds": 20,
+        "explication": "Les entrées de métro de Guimard, avec leurs tiges de fonte en forme de plantes, sont un exemple de l'Art nouveau vers 1900.",
+        "choices": [
+          {
+            "text": "Le baroque"
+          },
+          {
+            "text": "L'Art déco"
+          },
+          {
+            "text": "Le gothique"
+          },
+          {
+            "text": "L'Art nouveau"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "arc084",
+        "text": "Lesquels de ces ordres grecs existent ?",
+        "seconds": 30,
+        "explication": "Les trois ordres grecs classiques sont le dorique, l'ionique et le corinthien ; roman, gothique et baroque sont des styles médiévaux ou modernes.",
+        "choices": [
+          {
+            "text": "Dorique"
+          },
+          {
+            "text": "Corinthien"
+          },
+          {
+            "text": "Roman"
+          },
+          {
+            "text": "Baroque"
+          },
+          {
+            "text": "Ionique"
+          },
+          {
+            "text": "Gothique"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "arc085",
+        "text": "Quelle chapelle parisienne, aux vitraux immenses, a été bâtie pour Louis IX ?",
+        "seconds": 20,
+        "explication": "La Sainte-Chapelle, achevée en 1248, abritait la couronne d'épines rapportée de Constantinople.",
+        "choices": [
+          {
+            "text": "Saint-Sulpice"
+          },
+          {
+            "text": "Le Val-de-Grâce"
+          },
+          {
+            "text": "La Sainte-Chapelle"
+          },
+          {
+            "text": "La Madeleine"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "arc086",
+        "text": "Dans quelle ville a été bâti le premier gratte-ciel, en 1885 ?",
+        "seconds": 15,
+        "explication": "Le Home Insurance Building de Chicago avait dix étages et une ossature en acier : il ouvre l'ère des gratte-ciel.",
+        "choices": [
+          {
+            "text": "Chicago"
+          },
+          {
+            "text": "New York"
+          },
+          {
+            "text": "Philadelphie"
+          },
+          {
+            "text": "Boston"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "arc087",
+        "text": "Comment appelle-t-on le triangle au-dessus de l'entrée d'un temple grec ?",
+        "seconds": 20,
+        "explication": "Le fronton du Parthénon était orné de sculptures racontant la naissance d'Athéna.",
+        "choices": [
+          {
+            "text": "Un entablement"
+          },
+          {
+            "text": "Une frise"
+          },
+          {
+            "text": "Un chapiteau"
+          },
+          {
+            "text": "Un fronton"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "arc088",
+        "text": "Quel temple japonais est recouvert de feuilles d'or ?",
+        "seconds": 15,
+        "explication": "Le Pavillon d'or (Kinkaku-ji), à Kyoto, est un temple zen dont les deux étages supérieurs sont couverts de feuilles d'or.",
+        "choices": [
+          {
+            "text": "Le Pavillon d'argent"
+          },
+          {
+            "text": "Le Sensō-ji"
+          },
+          {
+            "text": "Le Pavillon d'or"
+          },
+          {
+            "text": "Le Itsukushima"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "arc089",
+        "text": "Lesquels de ces mots désignent des éléments d'un château fort ?",
+        "seconds": 30,
+        "explication": "Douves, donjon et pont-levis sont des éléments de défense d'un château fort.",
+        "choices": [
+          {
+            "text": "Les douves"
+          },
+          {
+            "text": "Le chœur"
+          },
+          {
+            "text": "Le pont-levis"
+          },
+          {
+            "text": "Le donjon"
+          },
+          {
+            "text": "Le transept"
+          },
+          {
+            "text": "La nef"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "arc090",
+        "text": "Quel immeuble de New York a été construit en 410 jours environ ?",
+        "seconds": 15,
+        "explication": "L'Empire State Building est terminé en 1931 ; il a été le plus haut du monde pendant près de quarante ans.",
+        "choices": [
+          {
+            "text": "Le Chrysler Building"
+          },
+          {
+            "text": "L'Empire State Building"
+          },
+          {
+            "text": "Le One World Trade Center"
+          },
+          {
+            "text": "Le Flatiron"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "arc091",
+        "text": "Lesquels de ces peuples ont inventé un type d'habitat en tente ou en neige ?",
+        "seconds": 30,
+        "explication": "Yourte, igloo et tipi sont des habitats mobiles ou temporaires ; les trois autres sont en dur.",
+        "choices": [
+          {
+            "text": "Les Suisses (chalet)"
+          },
+          {
+            "text": "Les Normands (colombage)"
+          },
+          {
+            "text": "Les Mongols (yourte)"
+          },
+          {
+            "text": "Les Maures (riad)"
+          },
+          {
+            "text": "Les Sioux (tipi)"
+          },
+          {
+            "text": "Les Inuits (igloo)"
+          }
+        ],
+        "correct": [
+          2,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "arc092",
+        "text": "Lesquels de ces monuments sont des tours ?",
+        "seconds": 30,
+        "explication": "La tour Eiffel, la tour de Pise et la tour de l'Horloge (Big Ben) sont des tours ; les autres sont des arcs, un amphithéâtre ou un mausolée.",
+        "choices": [
+          {
+            "text": "La tour Eiffel"
+          },
+          {
+            "text": "Le Colisée"
+          },
+          {
+            "text": "La tour de Pise"
+          },
+          {
+            "text": "Le Taj Mahal"
+          },
+          {
+            "text": "L'Arc de triomphe"
+          },
+          {
+            "text": "Big Ben"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "arc093",
+        "text": "Quel monument romain pouvait accueillir des dizaines de milliers de spectateurs ?",
+        "seconds": 20,
+        "explication": "Inauguré en 80 apr. J.-C., le Colisée accueillait des combats de gladiateurs, des chasses d'animaux et parfois des spectacles navals.",
+        "choices": [
+          {
+            "text": "Les Thermes de Caracalla"
+          },
+          {
+            "text": "Le Colisée"
+          },
+          {
+            "text": "Le Panthéon"
+          },
+          {
+            "text": "Le Forum"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "arc094",
+        "text": "Comment appelle-t-on la tour d'une ville qui sert de clocher civil ?",
+        "seconds": 20,
+        "explication": "Les beffrois du nord de la France et de la Belgique symbolisent les libertés communales ; plusieurs sont inscrits à l'Unesco.",
+        "choices": [
+          {
+            "text": "Un minaret"
+          },
+          {
+            "text": "Un donjon"
+          },
+          {
+            "text": "Un campanile"
+          },
+          {
+            "text": "Un beffroi"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "arc095",
+        "text": "De quoi le béton armé est-il renforcé ?",
+        "seconds": 15,
+        "explication": "Le béton armé associe la résistance du béton à la compression et celle de l'acier à la traction ; il révolutionne la construction au XXe siècle.",
+        "choices": [
+          {
+            "text": "De fibres de verre"
+          },
+          {
+            "text": "De poutres de bois"
+          },
+          {
+            "text": "De barres d'acier"
+          },
+          {
+            "text": "De plaques de plomb"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "arc096",
+        "text": "Lesquels de ces monuments sont à Paris ?",
+        "seconds": 30,
+        "explication": "Le Panthéon, les Invalides et la Sainte-Chapelle sont à Paris ; le Colisée est à Rome, la Giralda à Séville et Chenonceau en Touraine.",
+        "choices": [
+          {
+            "text": "Le Panthéon"
+          },
+          {
+            "text": "La Sainte-Chapelle"
+          },
+          {
+            "text": "Le Colisée"
+          },
+          {
+            "text": "La Giralda"
+          },
+          {
+            "text": "Chenonceau"
+          },
+          {
+            "text": "Les Invalides"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "arc097",
+        "text": "Quel monument a été construit à la gloire de la Grande Armée à Paris ?",
+        "seconds": 20,
+        "explication": "Napoléon commande l'Arc de triomphe en 1806 ; il est achevé en 1836 et abrite depuis 1921 la tombe du Soldat inconnu.",
+        "choices": [
+          {
+            "text": "L'Arc de triomphe"
+          },
+          {
+            "text": "L'Arc du Carrousel"
+          },
+          {
+            "text": "L'Obélisque"
+          },
+          {
+            "text": "La colonne Vendôme"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "arc098",
+        "text": "Lesquels de ces monuments sont des tombeaux ou des mausolées ?",
+        "seconds": 30,
+        "explication": "Le Taj Mahal, la pyramide de Khéops et le dôme des Invalides abritent des tombes ; les autres ont d'autres usages.",
+        "choices": [
+          {
+            "text": "Les Invalides"
+          },
+          {
+            "text": "Le Colisée"
+          },
+          {
+            "text": "Le Taj Mahal"
+          },
+          {
+            "text": "La pyramide de Khéops"
+          },
+          {
+            "text": "L'Opéra de Sydney"
+          },
+          {
+            "text": "La tour Eiffel"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "arc099",
+        "text": "Quel peuple construit des igloos avec des blocs de neige ?",
+        "seconds": 15,
+        "explication": "L'igloo est un abri de chasse temporaire des Inuits du Canada ; les habitations d'hiver étaient souvent en terre ou en pierre.",
+        "choices": [
+          {
+            "text": "Les Sioux"
+          },
+          {
+            "text": "Les Inuits"
+          },
+          {
+            "text": "Les Mongols"
+          },
+          {
+            "text": "Les Aborigènes"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "arc100",
+        "text": "Lesquels de ces bâtiments sont de Le Corbusier ?",
+        "seconds": 30,
+        "explication": "La Villa Savoye, la Cité radieuse et la chapelle Notre-Dame-du-Haut à Ronchamp sont de Le Corbusier.",
+        "choices": [
+          {
+            "text": "La Villa Savoye"
+          },
+          {
+            "text": "Le Guggenheim"
+          },
+          {
+            "text": "La Sagrada Família"
+          },
+          {
+            "text": "L'Opéra de Sydney"
+          },
+          {
+            "text": "La Cité radieuse"
+          },
+          {
+            "text": "La chapelle de Ronchamp"
+          }
+        ],
+        "correct": [
+          0,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "arc101",
+        "text": "Quel mouvement allemand de 1919 a fondé une école d'architecture et de design ?",
+        "seconds": 20,
+        "explication": "Le Bauhaus, fondé par Walter Gropius à Weimar, prône l'union de l'art, de l'artisanat et de l'industrie.",
+        "choices": [
+          {
+            "text": "Le Constructivisme"
+          },
+          {
+            "text": "Le Cubisme"
+          },
+          {
+            "text": "Le De Stijl"
+          },
+          {
+            "text": "Le Bauhaus"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "arc102",
+        "text": "Lesquels de ces monuments se trouvent en Espagne ?",
+        "seconds": 30,
+        "explication": "L'Alhambra (Grenade), la Sagrada Família (Barcelone) et la Giralda (Séville) sont espagnols.",
+        "choices": [
+          {
+            "text": "Le Colisée"
+          },
+          {
+            "text": "La Giralda"
+          },
+          {
+            "text": "La tour de Pise"
+          },
+          {
+            "text": "L'Alhambra"
+          },
+          {
+            "text": "La Sagrada Família"
+          },
+          {
+            "text": "Les Invalides"
+          }
+        ],
+        "correct": [
+          1,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "arc103",
+        "text": "Lesquels de ces éléments se trouvent dans une cathédrale gothique ?",
+        "seconds": 30,
+        "explication": "Rosace, arcs-boutants et flèche sont gothiques ; l'oculus rappelle le Panthéon romain, les pilotis le Corbusier et le minaret l'architecture musulmane.",
+        "choices": [
+          {
+            "text": "Une rosace"
+          },
+          {
+            "text": "Une flèche"
+          },
+          {
+            "text": "Un oculus"
+          },
+          {
+            "text": "Des arcs-boutants"
+          },
+          {
+            "text": "Des pilotis"
+          },
+          {
+            "text": "Un minaret"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "arc104",
+        "text": "Quel architecte a restauré la cité de Carcassonne au XIXe siècle ?",
+        "seconds": 15,
+        "explication": "Viollet-le-Duc a aussi restauré Notre-Dame de Paris et imaginé sa flèche, qui a brûlé en 2019.",
+        "choices": [
+          {
+            "text": "Vauban"
+          },
+          {
+            "text": "Hector Guimard"
+          },
+          {
+            "text": "Eugène Viollet-le-Duc"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "arc105",
+        "text": "Quelle cathédrale française est célèbre pour son labyrinthe et ses vitraux bleus ?",
+        "seconds": 20,
+        "explication": "La cathédrale de Chartres conserve la plupart de ses vitraux du XIIIe siècle et un labyrinthe dessiné sur le sol de la nef.",
+        "choices": [
+          {
+            "text": "Reims"
+          },
+          {
+            "text": "Strasbourg"
+          },
+          {
+            "text": "Chartres"
+          },
+          {
+            "text": "Amiens"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "arc106",
+        "text": "Que fut le Louvre avant d'être un musée ?",
+        "seconds": 15,
+        "explication": "Forteresse sous Philippe Auguste, puis résidence des rois, le Louvre devient un musée en 1793, pendant la Révolution.",
+        "choices": [
+          {
+            "text": "Un palais royal"
+          },
+          {
+            "text": "Un opéra"
+          },
+          {
+            "text": "Une prison d'État"
+          },
+          {
+            "text": "Un hôpital"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "arc107",
+        "text": "Quel peintre a rendu le palais Garnier célèbre avec le plafond de sa salle ?",
+        "seconds": 20,
+        "explication": "Le plafond de la salle de l'Opéra Garnier a été peint par Chagall en 1964, et il a fait polémique dans ce cadre du XIXe siècle.",
+        "choices": [
+          {
+            "text": "Marc Chagall"
+          },
+          {
+            "text": "Pablo Picasso"
+          },
+          {
+            "text": "Henri Matisse"
+          },
+          {
+            "text": "Claude Monet"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "arc108",
+        "text": "Quel monument de Jordanie est taillé dans la roche rose ?",
+        "seconds": 15,
+        "explication": "Pétra, capitale des Nabatéens, est célèbre pour sa façade d'Al-Khazneh (le Trésor), sculptée dans le grès.",
+        "choices": [
+          {
+            "text": "Persépolis"
+          },
+          {
+            "text": "Pétra"
+          },
+          {
+            "text": "Baalbek"
+          },
+          {
+            "text": "Palmyre"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "arc109",
+        "text": "Quel ordre grec porte des volutes sur son chapiteau ?",
+        "seconds": 20,
+        "explication": "L'ordre ionique a des chapiteaux à volutes ; le dorique est sobre ; le corinthien est orné de feuilles d'acanthe.",
+        "choices": [
+          {
+            "text": "L'ordre corinthien"
+          },
+          {
+            "text": "L'ordre dorique"
+          },
+          {
+            "text": "L'ordre toscan"
+          },
+          {
+            "text": "L'ordre ionique"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "arc110",
+        "text": "Quel ingénieur français a dessiné le plan de Washington D.C. ?",
+        "seconds": 15,
+        "explication": "Pierre Charles L'Enfant conçoit en 1791 un plan de larges avenues en diagonale autour du Capitole et de la future Maison-Blanche.",
+        "choices": [
+          {
+            "text": "Gustave Eiffel"
+          },
+          {
+            "text": "Frédéric Bartholdi"
+          },
+          {
+            "text": "Pierre Charles L'Enfant"
+          },
+          {
+            "text": "Georges Haussmann"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "arc111",
+        "text": "Lesquels de ces architectes ont reçu le prix Pritzker ?",
+        "seconds": 30,
+        "explication": "Zaha Hadid (2004), Renzo Piano (1998) et Jean Nouvel (2008) ont reçu le Pritzker, créé en 1979 ; Le Corbusier, Eiffel et Gaudí étaient déjà morts.",
+        "choices": [
+          {
+            "text": "Jean Nouvel"
+          },
+          {
+            "text": "Zaha Hadid"
+          },
+          {
+            "text": "Renzo Piano"
+          },
+          {
+            "text": "Le Corbusier"
+          },
+          {
+            "text": "Gustave Eiffel"
+          },
+          {
+            "text": "Antoni Gaudí"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "multiple": true
+      },
+      {
+        "id": "arc112",
+        "text": "Quelle architecte irako-britannique a conçu des bâtiments aux courbes fluides ?",
+        "seconds": 20,
+        "explication": "Zaha Hadid est la première femme à recevoir le prix Pritzker, en 2004. Elle a conçu le centre aquatique de Londres 2012.",
+        "choices": [
+          {
+            "text": "Kazuyo Sejima"
+          },
+          {
+            "text": "Jeanne Gang"
+          },
+          {
+            "text": "Denise Scott Brown"
+          },
+          {
+            "text": "Zaha Hadid"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "arc113",
+        "text": "Quel architecte a conçu l'Institut du monde arabe, à Paris ?",
+        "seconds": 20,
+        "explication": "Inauguré en 1987, l'Institut a une façade ornée de moucharabiehs, panneaux mécaniques qui s'ouvrent et se ferment selon la lumière.",
+        "choices": [
+          {
+            "text": "Dominique Perrault"
+          },
+          {
+            "text": "Paul Andreu"
+          },
+          {
+            "text": "Jean Nouvel"
+          },
+          {
+            "text": "Christian de Portzamparc"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "arc114",
+        "text": "Qu'est-ce qu'une loggia ?",
+        "seconds": 15,
+        "explication": "La loggia est une pièce ouverte d'un côté, souvent à l'étage, qui s'ouvre sur l'extérieur par des arcades ou des colonnes.",
+        "choices": [
+          {
+            "text": "Une galerie ouverte"
+          },
+          {
+            "text": "Une cave voûtée"
+          },
+          {
+            "text": "Une tour de guet"
+          },
+          {
+            "text": "Un clocher"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "arc115",
+        "text": "Quel roi français a fait construire Chambord ?",
+        "seconds": 15,
+        "explication": "François Ier lance le chantier en 1519 ; le château compte 426 pièces et un grand escalier à double révolution souvent associé à l'influence de Léonard de Vinci.",
+        "choices": [
+          {
+            "text": "Henri IV"
+          },
+          {
+            "text": "François Ier"
+          },
+          {
+            "text": "Louis XIV"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "arc116",
+        "text": "Comment s'appelle le pont de San Francisco de couleur orange ?",
+        "seconds": 15,
+        "explication": "Le Golden Gate (1937) est peint en « orange international » pour rester visible dans le brouillard.",
+        "choices": [
+          {
+            "text": "Le Brooklyn Bridge"
+          },
+          {
+            "text": "Le Golden Gate"
+          },
+          {
+            "text": "Le Bay Bridge"
+          },
+          {
+            "text": "Le Verrazzano"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "arc117",
+        "text": "Quel architecte américain a bâti la Maison sur la cascade (Fallingwater) ?",
+        "seconds": 20,
+        "explication": "Frank Lloyd Wright a construit cette villa de 1936 au-dessus d'une chute d'eau, en Pennsylvanie, dans l'esprit de l'architecture organique.",
+        "choices": [
+          {
+            "text": "Frank Gehry"
+          },
+          {
+            "text": "Frank Lloyd Wright"
+          },
+          {
+            "text": "Philip Johnson"
+          },
+          {
+            "text": "Louis Sullivan"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "arc118",
+        "text": "Quel monument parisien est surnommé la « Dame de fer » ?",
+        "seconds": 15,
+        "explication": "Construite pour l'Exposition universelle de 1889, elle devait être démontée après vingt ans ; elle a été sauvée par ses antennes de TSF.",
+        "choices": [
+          {
+            "text": "La tour Montparnasse"
+          },
+          {
+            "text": "L'Obélisque"
+          },
+          {
+            "text": "La tour Eiffel"
+          },
+          {
+            "text": "Le Sacré-Cœur"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "arc119",
+        "text": "Comment s'appelle une statue de femme servant de colonne ?",
+        "seconds": 15,
+        "explication": "Les cariatides de l'Érechthéion, sur l'Acropole d'Athènes, sont les plus célèbres. Leur équivalent masculin est un atlante.",
+        "choices": [
+          {
+            "text": "Une cariatide"
+          },
+          {
+            "text": "Un pilastre"
+          },
+          {
+            "text": "Un atlante"
+          },
+          {
+            "text": "Un fronton"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "arc120",
+        "text": "Quel architecte français a signé la Villa Savoye, à Poissy ?",
+        "seconds": 15,
+        "explication": "Le Corbusier, architecte d'origine suisse, y applique ses « cinq points » : pilotis, toit-terrasse, plan libre, façade libre et fenêtres en longueur.",
+        "choices": [
+          {
+            "text": "Jean Nouvel"
+          },
+          {
+            "text": "Hector Guimard"
+          },
+          {
+            "text": "Auguste Perret"
+          },
+          {
+            "text": "Le Corbusier"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      }
+    ]
+  },
+  {
     "id": "art-peinture",
     "name": "Art et peinture",
     "emoji": "🎨",
@@ -11696,15 +14605,15 @@ export const GENERATED_THEMES: Theme[] = [
     "questions": [
       {
         "id": "ap01",
-        "text": "La Joconde est exposée au musée du Louvre.",
+        "text": "La Joconde est exposée au musée d'Orsay.",
         "seconds": 10,
-        "explication": "Acquise par François Ier, elle est passée dans les collections nationales et se trouve au Louvre, salle des États, derrière une vitre blindée.",
+        "explication": "La Joconde est au Louvre, salle des États, derrière une vitre blindée. Le musée d'Orsay est consacré à l'art de 1848 à 1914.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
@@ -11973,15 +14882,15 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "ap14",
-        "text": "Vincent van Gogh était un peintre néerlandais.",
+        "text": "Vincent van Gogh était un peintre belge.",
         "seconds": 10,
         "explication": "Né en 1853 à Zundert, aux Pays-Bas, Van Gogh est néerlandais, même s'il a surtout travaillé en France.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
@@ -12844,15 +15753,15 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "ap51",
-        "text": "La statue de la Liberté a été offerte aux États-Unis par la France.",
+        "text": "La statue de la Liberté a été offerte aux États-Unis par le Royaume-Uni.",
         "seconds": 10,
         "explication": "Inaugurée en 1886 à New York, la statue a été offerte par la France, en partie financée par souscription publique.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
@@ -13511,15 +16420,15 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "ap78",
-        "text": "Michel-Ange a sculpté le « David » de Florence.",
+        "text": "Auguste Rodin a sculpté le « David » de Florence.",
         "seconds": 10,
-        "explication": "Michel-Ange a sculpté le David entre 1501 et 1504 dans un seul bloc de marbre ; il est à la galerie de l'Académie de Florence.",
+        "explication": "Le David de Florence est de Michel-Ange, sculpté entre 1501 et 1504 dans un seul bloc de marbre. Rodin est l'auteur du Penseur.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
@@ -13533,14 +16442,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Avec ses sérigraphies de Marilyn et de boîtes de soupe, Warhol est la figure centrale du pop art américain.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -14145,14 +17054,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Il accueille 8 à 9 millions de visiteurs par an, devant le Vatican et le British Museum.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -14162,14 +17071,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "C'est Léonard de Vinci qui l'a peinte ; Michel-Ange est connu pour la Sixtine, le David et la Pietà.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -14179,14 +17088,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Il y a vécu de 1883 à sa mort en 1926 et y a créé son célèbre jardin d'eau.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -14242,9 +17151,9 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "ap109",
-        "text": "Rubens est un peintre flamand.",
+        "text": "Rubens est un peintre espagnol.",
         "seconds": 10,
-        "explication": "Installé à Anvers, Rubens domine la peinture baroque flamande du XVIIe siècle.",
+        "explication": "Installé à Anvers, Rubens est un peintre flamand qui domine la peinture baroque du XVIIe siècle.",
         "choices": [
           {
             "text": "Vrai"
@@ -14254,7 +17163,7 @@ export const GENERATED_THEMES: Theme[] = [
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -14264,14 +17173,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "On brûle des baguettes de saule ou de fusain sans air : il reste un charbon tendre qui laisse un trait noir.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -14281,14 +17190,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Munch en a réalisé plusieurs versions, en peinture, au pastel et en lithographie, entre 1893 et 1910 environ.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -14298,14 +17207,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Il apparaît dans les années 1950 en Grande-Bretagne, puis aux États-Unis avec Warhol et Lichtenstein.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -14315,14 +17224,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "La statue est privée de ses bras ; elle a été découverte en 1820 sur l'île de Milos, déjà mutilée.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -14332,14 +17241,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "L'aquarelle se dilue à l'eau, d'où son nom ; c'est la peinture à l'huile qui utilise un solvant gras.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -14349,14 +17258,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Ses carnets contiennent des plans de machines volantes, de ponts et d'armes, bien avant leur réalisation.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -15560,6 +18469,2944 @@ export const GENERATED_THEMES: Theme[] = [
     ]
   },
   {
+    "id": "bd-franco-belge",
+    "name": "BD franco-belges",
+    "emoji": "💬",
+    "hue": 45,
+    "category": "Culture et loisirs",
+    "questions": [
+      {
+        "id": "bd001",
+        "text": "Quel est le métier de Gaston Lagaffe ?",
+        "seconds": 20,
+        "explication": "Gaston travaille à la rédaction du journal Spirou, où ses inventions farfelues causent des ennuis au rédacteur en chef Fantasio.",
+        "choices": [
+          {
+            "text": "Garçon de bureau"
+          },
+          {
+            "text": "Journaliste"
+          },
+          {
+            "text": "Dessinateur"
+          },
+          {
+            "text": "Comptable"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "bd002",
+        "text": "Quel druide prépare la potion magique ?",
+        "seconds": 15,
+        "explication": "Panoramix cueille du gui avec une serpe d'or dans la forêt. Son nom est un jeu de mots avec « panorama ».",
+        "choices": [
+          {
+            "text": "Abraracourcix"
+          },
+          {
+            "text": "Panoramix"
+          },
+          {
+            "text": "Assurancetourix"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "bd003",
+        "text": "Quel album de Tintin se passe en grande partie en Chine ?",
+        "seconds": 15,
+        "explication": "Hergé s'est documenté avec son ami chinois Tchang Tchong-jen pour « Le Lotus bleu » (1936). Ce dernier est devenu Tchang dans « Tintin au Tibet ».",
+        "choices": [
+          {
+            "text": "Tintin au Tibet"
+          },
+          {
+            "text": "Le Sceptre d'Ottokar"
+          },
+          {
+            "text": "Le Lotus bleu"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "bd004",
+        "text": "Quel animal est le héros de la série « Blacksad » ?",
+        "seconds": 15,
+        "explication": "Blacksad est un détective chat noir dans l'Amérique des années 1950. La série est dessinée par l'Espagnol Juanjo Guarnido.",
+        "choices": [
+          {
+            "text": "Un lion"
+          },
+          {
+            "text": "Un corbeau"
+          },
+          {
+            "text": "Un chat noir"
+          },
+          {
+            "text": "Un loup"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "bd005",
+        "text": "Dans quelle ville française se tient le grand festival de la bande dessinée ?",
+        "seconds": 20,
+        "explication": "Le Festival international de la bande dessinée d'Angoulême se déroule chaque année en janvier et décerne le Fauve d'or.",
+        "choices": [
+          {
+            "text": "Lille"
+          },
+          {
+            "text": "Rennes"
+          },
+          {
+            "text": "Lyon"
+          },
+          {
+            "text": "Angoulême"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "bd006",
+        "text": "Quelle est la couleur de la peau des Schtroumpfs ?",
+        "seconds": 15,
+        "explication": "Les Schtroumpfs sont bleus. Gargamel, leur ennemi, veut les transformer en or pour s'enrichir.",
+        "choices": [
+          {
+            "text": "Bleue"
+          },
+          {
+            "text": "Rouge"
+          },
+          {
+            "text": "Rose"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "bd007",
+        "text": "Comment s'appelle l'ennemi juré de Blake et Mortimer ?",
+        "seconds": 15,
+        "explication": "Le colonel Olrik, ennemi de Blake et Mortimer, apparaît dès « Le Secret de l'Espadon ». Edgar P. Jacobs en est le créateur.",
+        "choices": [
+          {
+            "text": "Gargamel"
+          },
+          {
+            "text": "Olrik"
+          },
+          {
+            "text": "Dupont"
+          },
+          {
+            "text": "Rackham"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "bd008",
+        "text": "Que chante Lucky Luke en partant au soleil couchant ?",
+        "seconds": 15,
+        "explication": "Chaque album se termine ainsi, avec le cow-boy solitaire qui s'éloigne sur Jolly Jumper, la cigarette ou la brindille aux lèvres.",
+        "choices": [
+          {
+            "text": "I'm a poor lonesome cowboy"
+          },
+          {
+            "text": "Home on the Range"
+          },
+          {
+            "text": "Yankee Doodle"
+          },
+          {
+            "text": "Camptown Races"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "bd009",
+        "text": "Comment s'appelle la seule fille du village des Schtroumpfs au début ?",
+        "seconds": 20,
+        "explication": "Gargamel a conçu la Schtroumpfette pour semer la discorde ; le Grand Schtroumpf l'a ensuite transformée en une vraie Schtroumpfette blonde.",
+        "choices": [
+          {
+            "text": "Schtroumpflette"
+          },
+          {
+            "text": "La Schtroumpfette"
+          },
+          {
+            "text": "Mamie Schtroumpf"
+          },
+          {
+            "text": "Schtroumpf Rose"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "bd010",
+        "text": "Quel dessinateur a créé « Boule et Bill » ?",
+        "seconds": 15,
+        "explication": "Jean Roba a créé la série en 1959, puis l'a fait paraître dans le journal Spirou. Il l'a dessinée jusqu'en 1980.",
+        "choices": [
+          {
+            "text": "Peyo"
+          },
+          {
+            "text": "Franquin"
+          },
+          {
+            "text": "Roba"
+          },
+          {
+            "text": "Morris"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "bd011",
+        "text": "Lesquels de ces personnages sont dans « Lucky Luke » ?",
+        "seconds": 30,
+        "explication": "Jolly Jumper, Rantanplan et Joe Dalton sont les compagnons ou ennemis de Lucky Luke, héros solitaire du Far West.",
+        "choices": [
+          {
+            "text": "Gaston"
+          },
+          {
+            "text": "Obélix"
+          },
+          {
+            "text": "Joe Dalton"
+          },
+          {
+            "text": "Milou"
+          },
+          {
+            "text": "Rantanplan"
+          },
+          {
+            "text": "Jolly Jumper"
+          }
+        ],
+        "correct": [
+          2,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "bd012",
+        "text": "Comment s'appelle le chef du village d'Astérix ?",
+        "seconds": 15,
+        "explication": "Abraracourcix, que l'on porte sur un bouclier, redoute seulement que le ciel lui tombe sur la tête.",
+        "choices": [
+          {
+            "text": "Panoramix"
+          },
+          {
+            "text": "Agecanonix"
+          },
+          {
+            "text": "Cétautomatix"
+          },
+          {
+            "text": "Abraracourcix"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "bd013",
+        "text": "Quel est le métier d'Ordralfabétix ?",
+        "seconds": 20,
+        "explication": "Ordralfabétix vend du poisson pas toujours frais, ce qui provoque régulièrement des bagarres dans le village.",
+        "choices": [
+          {
+            "text": "Boulanger"
+          },
+          {
+            "text": "Forgeron"
+          },
+          {
+            "text": "Bûcheron"
+          },
+          {
+            "text": "Poissonnier"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "bd014",
+        "text": "Lesquels sont des personnages de la série « Les Tuniques bleues » ?",
+        "seconds": 25,
+        "explication": "Chesterfield et Blutch sont les deux héros de la série, qui se déroule pendant la guerre de Sécession.",
+        "choices": [
+          {
+            "text": "Chesterfield"
+          },
+          {
+            "text": "Blutch"
+          },
+          {
+            "text": "Lucky Luke"
+          },
+          {
+            "text": "Gaston"
+          }
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "multiple": true
+      },
+      {
+        "id": "bd015",
+        "text": "Qui est le meilleur ami de Spirou ?",
+        "seconds": 15,
+        "explication": "Fantasio, journaliste, est le compagnon de Spirou. Ils ont de nombreuses aventures avec le comte de Champignac.",
+        "choices": [
+          {
+            "text": "Haddock"
+          },
+          {
+            "text": "Tintin"
+          },
+          {
+            "text": "Fantasio"
+          },
+          {
+            "text": "Gaston"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "bd016",
+        "text": "Qui est le plus grand des frères Dalton ?",
+        "seconds": 15,
+        "explication": "Averell Dalton, le plus grand et le plus bête, est aussi le plus gourmand ; Joe est le plus petit et le plus nerveux.",
+        "choices": [
+          {
+            "text": "Jack"
+          },
+          {
+            "text": "Averell"
+          },
+          {
+            "text": "Joe"
+          },
+          {
+            "text": "William"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "bd017",
+        "text": "Qu'est-ce qu'un « strip » en BD ?",
+        "seconds": 20,
+        "explication": "Un strip tient souvent sur une seule ligne et raconte une petite histoire avec une chute, comme dans les journaux.",
+        "choices": [
+          {
+            "text": "Une courte bande de cases"
+          },
+          {
+            "text": "Un titre"
+          },
+          {
+            "text": "Une bulle de texte"
+          },
+          {
+            "text": "Un album entier"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "bd018",
+        "text": "Quel héros de BD est l'héritier d'un empire financier ?",
+        "seconds": 15,
+        "explication": "Largo Winch, orphelin d'origine yougoslave, hérite d'un groupe mondial. La série est écrite par Jean Van Hamme et dessinée par Philippe Francq.",
+        "choices": [
+          {
+            "text": "Corto Maltese"
+          },
+          {
+            "text": "Thorgal"
+          },
+          {
+            "text": "Largo Winch"
+          },
+          {
+            "text": "XIII"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "bd019",
+        "text": "Quel animal accompagne Spirou ?",
+        "seconds": 15,
+        "explication": "Spip est un écureuil intelligent qui sait parler à l'oreille de Spirou, à qui il donne des conseils malicieux.",
+        "choices": [
+          {
+            "text": "Un chat"
+          },
+          {
+            "text": "Un écureuil"
+          },
+          {
+            "text": "Un perroquet"
+          },
+          {
+            "text": "Un chien"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "bd020",
+        "text": "Quelle maison d'édition publie les albums de Tintin ?",
+        "seconds": 15,
+        "explication": "Casterman, éditeur belge, publie les aventures de Tintin depuis 1934, sous forme d'albums couleur à partir des années 1940.",
+        "choices": [
+          {
+            "text": "Glénat"
+          },
+          {
+            "text": "Dupuis"
+          },
+          {
+            "text": "Dargaud"
+          },
+          {
+            "text": "Casterman"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "bd021",
+        "text": "Comment s'appelle le forgeron du village d'Astérix ?",
+        "seconds": 20,
+        "explication": "Cétautomatix, le forgeron, est constamment en dispute avec Ordralfabétix, le poissonnier. Leur nom est un jeu de mots.",
+        "choices": [
+          {
+            "text": "Cétautomatix"
+          },
+          {
+            "text": "Abraracourcix"
+          },
+          {
+            "text": "Agecanonix"
+          },
+          {
+            "text": "Ordralfabétix"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "bd022",
+        "text": "Lesquels de ces personnages de Tintin sont policiers ?",
+        "seconds": 25,
+        "explication": "Dupond et Dupont sont deux détectives presque identiques : on les distingue à leurs moustaches, leurs cannes et leurs chapeaux melon.",
+        "choices": [
+          {
+            "text": "Haddock"
+          },
+          {
+            "text": "Dupond"
+          },
+          {
+            "text": "Dupont"
+          },
+          {
+            "text": "Tournesol"
+          }
+        ],
+        "correct": [
+          1,
+          2
+        ],
+        "multiple": true
+      },
+      {
+        "id": "bd023",
+        "text": "Lesquels de ces personnages sont des méchants ?",
+        "seconds": 30,
+        "explication": "Gargamel, Olrik et Iznogoud sont des vilains récurrents ; Panoramix, Spip et Haddock sont du côté des gentils.",
+        "choices": [
+          {
+            "text": "Haddock"
+          },
+          {
+            "text": "Panoramix"
+          },
+          {
+            "text": "Iznogoud"
+          },
+          {
+            "text": "Spip"
+          },
+          {
+            "text": "Olrik"
+          },
+          {
+            "text": "Gargamel"
+          }
+        ],
+        "correct": [
+          2,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "bd024",
+        "text": "Lesquels de ces personnages ont un chapeau melon ?",
+        "seconds": 25,
+        "explication": "Dupond et Dupont portent un chapeau melon et une canne ; Tintin a un blouson et sa houppette, Haddock une casquette de marin.",
+        "choices": [
+          {
+            "text": "Dupond"
+          },
+          {
+            "text": "Haddock"
+          },
+          {
+            "text": "Tintin"
+          },
+          {
+            "text": "Dupont"
+          }
+        ],
+        "correct": [
+          0,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "bd025",
+        "text": "Quel personnage est l'assureur insupportable dans « Tintin » ?",
+        "seconds": 12,
+        "explication": "Séraphin Lampion, agent d'assurances collant, s'installe à Moulinsart dans « Les Bijoux de la Castafiore ».",
+        "choices": [
+          {
+            "text": "Séraphin Lampion"
+          },
+          {
+            "text": "Allan"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "bd026",
+        "text": "Quel trésor recherchent Tintin et Haddock dans « Le Secret de La Licorne » ?",
+        "seconds": 15,
+        "explication": "Rackham le Rouge est un pirate dont le trésor est caché grâce à trois parchemins ; Haddock descend d'un chevalier de Hadoque.",
+        "choices": [
+          {
+            "text": "Celui de Rackham le Rouge"
+          },
+          {
+            "text": "Celui d'Alcazar"
+          },
+          {
+            "text": "Celui d'Ottokar"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "bd027",
+        "text": "Combien de pages compte traditionnellement un album franco-belge ?",
+        "seconds": 12,
+        "explication": "Le format de 48 pages cartonnées est devenu le standard de l'album franco-belge à partir des années 1950.",
+        "choices": [
+          {
+            "text": "24"
+          },
+          {
+            "text": "48"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "bd028",
+        "text": "Comment s'appelle le cheval de Lucky Luke ?",
+        "seconds": 15,
+        "explication": "Jolly Jumper est un cheval malin qui parle avec Lucky Luke ; son maître tire plus vite que son ombre.",
+        "choices": [
+          {
+            "text": "Silver"
+          },
+          {
+            "text": "Calamity"
+          },
+          {
+            "text": "Jolly Jumper"
+          },
+          {
+            "text": "Tornado"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "bd029",
+        "text": "Quel héros de BD veut « être calife à la place du calife » ?",
+        "seconds": 20,
+        "explication": "Iznogoud, grand vizir, ourdit des complots pour devenir calife à la place du calife, mais ses plans échouent toujours.",
+        "choices": [
+          {
+            "text": "Aladin"
+          },
+          {
+            "text": "Haroun"
+          },
+          {
+            "text": "Karim"
+          },
+          {
+            "text": "Iznogoud"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "bd030",
+        "text": "Quel dessinateur a créé « Gaston Lagaffe » ?",
+        "seconds": 15,
+        "explication": "André Franquin a créé Gaston en 1957 dans le journal de Spirou. Le personnage est célèbre pour son cadre de bureau désordonné.",
+        "choices": [
+          {
+            "text": "Franquin"
+          },
+          {
+            "text": "Roba"
+          },
+          {
+            "text": "Peyo"
+          },
+          {
+            "text": "Zep"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "bd031",
+        "text": "Lesquels de ces personnages sont dans « Astérix » ?",
+        "seconds": 30,
+        "explication": "Panoramix, Idéfix et Assurancetourix vivent au village gaulois ; Rantanplan est de Lucky Luke, Spip de Spirou, Azraël des Schtroumpfs.",
+        "choices": [
+          {
+            "text": "Spip"
+          },
+          {
+            "text": "Panoramix"
+          },
+          {
+            "text": "Idéfix"
+          },
+          {
+            "text": "Assurancetourix"
+          },
+          {
+            "text": "Rantanplan"
+          },
+          {
+            "text": "Azraël"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "bd032",
+        "text": "Quel est le premier album de Tintin ?",
+        "seconds": 15,
+        "explication": "Paru en 1930, cet album en noir et blanc raconte le voyage de Tintin en Union soviétique. Hergé ne l'a jamais refait en couleur.",
+        "choices": [
+          {
+            "text": "Les Cigares du pharaon"
+          },
+          {
+            "text": "Tintin au pays des Soviets"
+          },
+          {
+            "text": "Tintin en Amérique"
+          },
+          {
+            "text": "Tintin au Congo"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "bd033",
+        "text": "Quel est le métier de Tintin ?",
+        "seconds": 15,
+        "explication": "Tintin est reporter au « Petit Vingtième », le supplément du journal belge où il est apparu pour la première fois en 1929.",
+        "choices": [
+          {
+            "text": "Professeur"
+          },
+          {
+            "text": "Reporter"
+          },
+          {
+            "text": "Marin"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "bd034",
+        "text": "Quel sport pratique Michel Vaillant ?",
+        "seconds": 15,
+        "explication": "Michel Vaillant est un pilote de course créé par Jean Graton en 1957 ; la série fait découvrir les 24 Heures du Mans.",
+        "choices": [
+          {
+            "text": "Le tennis"
+          },
+          {
+            "text": "Le football"
+          },
+          {
+            "text": "La course automobile"
+          },
+          {
+            "text": "Le cyclisme"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "bd035",
+        "text": "Comment s'appelle le navire où Tintin rencontre Haddock ?",
+        "seconds": 15,
+        "explication": "Dans « Le Crabe aux pinces d'or », Haddock est capitaine du Karaboudjan, cargo dont l'équipage trafique de l'opium à son insu.",
+        "choices": [
+          {
+            "text": "La Licorne"
+          },
+          {
+            "text": "Le Karaboudjan"
+          },
+          {
+            "text": "Le Pourquoi-Pas ?"
+          },
+          {
+            "text": "L'Aurore"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "bd036",
+        "text": "Dans quel journal paraissent les premières aventures de Tintin ?",
+        "seconds": 15,
+        "explication": "Le supplément pour la jeunesse du quotidien belge Le Vingtième Siècle a publié Tintin à partir du 10 janvier 1929.",
+        "choices": [
+          {
+            "text": "Spirou"
+          },
+          {
+            "text": "Le Soir Illustré"
+          },
+          {
+            "text": "Le Petit Vingtième"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "bd037",
+        "text": "Comment s'appelle le château d'Haddock ?",
+        "seconds": 12,
+        "explication": "Moulinsart (Marlinspike en anglais) est un château imaginaire inspiré du château de Cheverny, dans le Loir-et-Cher.",
+        "choices": [
+          {
+            "text": "Beaufort"
+          },
+          {
+            "text": "Moulinsart"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "bd038",
+        "text": "Qui invente le sous-marin en forme de requin dans « Tintin » ?",
+        "seconds": 15,
+        "explication": "Tournesol construit le sous-marin requin dans « Le Trésor de Rackham le Rouge » pour explorer le fond de la mer.",
+        "choices": [
+          {
+            "text": "Dupond"
+          },
+          {
+            "text": "Haddock"
+          },
+          {
+            "text": "Rastapopoulos"
+          },
+          {
+            "text": "Tournesol"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "bd039",
+        "text": "Quel magazine français a publié les premiers Astérix ?",
+        "seconds": 15,
+        "explication": "Pilote est créé en 1959 par Goscinny, Uderzo et Charlier. Astérix y paraît dès le premier numéro, le 29 octobre 1959.",
+        "choices": [
+          {
+            "text": "Pilote"
+          },
+          {
+            "text": "Fluide Glacial"
+          },
+          {
+            "text": "Spirou"
+          },
+          {
+            "text": "Tintin"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "bd040",
+        "text": "Lesquelles de ces BD ont été créées en Belgique ?",
+        "seconds": 30,
+        "explication": "Tintin, Spirou et Les Schtroumpfs sont nés en Belgique, Astérix en France et Titeuf en Suisse.",
+        "choices": [
+          {
+            "text": "Les Passagers du vent"
+          },
+          {
+            "text": "Les Schtroumpfs"
+          },
+          {
+            "text": "Tintin"
+          },
+          {
+            "text": "Spirou"
+          },
+          {
+            "text": "Astérix"
+          },
+          {
+            "text": "Titeuf"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "bd041",
+        "text": "Quel animal est Idéfix ?",
+        "seconds": 20,
+        "explication": "Idéfix est le petit chien d'Obélix, qui n'accepte pas qu'on abatte un arbre. Il est un des seuls personnages à avoir un sens écologique.",
+        "choices": [
+          {
+            "text": "Un chien"
+          },
+          {
+            "text": "Un perroquet"
+          },
+          {
+            "text": "Un chat"
+          },
+          {
+            "text": "Un sanglier"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "bd042",
+        "text": "Comment appelle-t-on l'espace blanc entre deux cases ?",
+        "seconds": 15,
+        "explication": "La gouttière sépare les cases : le lecteur y reconstitue mentalement l'action entre deux images.",
+        "choices": [
+          {
+            "text": "Le phylactère"
+          },
+          {
+            "text": "La marge"
+          },
+          {
+            "text": "Le cartouche"
+          },
+          {
+            "text": "La gouttière"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "bd043",
+        "text": "Lesquelles de ces séries sont écrites par Goscinny ?",
+        "seconds": 30,
+        "explication": "Goscinny a écrit Astérix, Lucky Luke et Iznogoud ; Tintin est d'Hergé, Gaston de Franquin, les Schtroumpfs de Peyo.",
+        "choices": [
+          {
+            "text": "Les Schtroumpfs"
+          },
+          {
+            "text": "Astérix"
+          },
+          {
+            "text": "Iznogoud"
+          },
+          {
+            "text": "Tintin"
+          },
+          {
+            "text": "Lucky Luke"
+          },
+          {
+            "text": "Gaston"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "bd044",
+        "text": "Quel Schtroumpf est célèbre pour râler contre tout ?",
+        "seconds": 15,
+        "explication": "Le Schtroumpf grognon déteste tout ; son expression favorite est « Je déteste ça ! ». Le Farceur offre des cadeaux piégés.",
+        "choices": [
+          {
+            "text": "Le Schtroumpf farceur"
+          },
+          {
+            "text": "Le Schtroumpf grognon"
+          },
+          {
+            "text": "Le Schtroumpf bricoleur"
+          },
+          {
+            "text": "Le Schtroumpf costaud"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "bd045",
+        "text": "Comment s'appelle l'homme d'affaires toujours furieux dans « Gaston » ?",
+        "seconds": 20,
+        "explication": "Monsieur de Mesmaeker, homme d'affaires toujours prêt à signer un contrat, finit par exploser de colère à cause de Gaston.",
+        "choices": [
+          {
+            "text": "M. Fantasio"
+          },
+          {
+            "text": "M. Prunelle"
+          },
+          {
+            "text": "M. de Mesmaeker"
+          },
+          {
+            "text": "M. Boulier"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "bd046",
+        "text": "Lesquels de ces auteurs sont belges ?",
+        "seconds": 30,
+        "explication": "Hergé, Peyo et Franquin sont belges, tandis qu'Uderzo et Goscinny sont français et Zep suisse.",
+        "choices": [
+          {
+            "text": "Goscinny"
+          },
+          {
+            "text": "Hergé"
+          },
+          {
+            "text": "Peyo"
+          },
+          {
+            "text": "Uderzo"
+          },
+          {
+            "text": "Zep"
+          },
+          {
+            "text": "Franquin"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "bd047",
+        "text": "Quel est le métier de Bianca Castafiore ?",
+        "seconds": 15,
+        "explication": "La Castafiore est la célèbre « rossignol milanais » ; elle chante l'air des bijoux de « Faust » à tout propos, au grand dam du capitaine.",
+        "choices": [
+          {
+            "text": "Journaliste"
+          },
+          {
+            "text": "Cantatrice"
+          },
+          {
+            "text": "Pianiste"
+          },
+          {
+            "text": "Actrice"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "bd048",
+        "text": "Quel est le titre de la BD de Riad Sattouf sur son enfance ?",
+        "seconds": 15,
+        "explication": "Riad Sattouf y raconte son enfance entre la Libye, la Syrie et la France, dans une série en plusieurs tomes.",
+        "choices": [
+          {
+            "text": "L'Arabe du futur"
+          },
+          {
+            "text": "Les Cahiers d'Esther"
+          },
+          {
+            "text": "Persépolis"
+          },
+          {
+            "text": "Le Petit Prince"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "bd049",
+        "text": "Quel album d'Astérix se déroule en Égypte ?",
+        "seconds": 20,
+        "explication": "Astérix et Cléopâtre est paru en 1965. Il a été adapté en dessin animé en 1968 et en film en 2002.",
+        "choices": [
+          {
+            "text": "Astérix chez les Belges"
+          },
+          {
+            "text": "Le Devin"
+          },
+          {
+            "text": "Astérix et Cléopâtre"
+          },
+          {
+            "text": "Astérix légionnaire"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "bd050",
+        "text": "Comment s'appelle le barde du village gaulois ?",
+        "seconds": 15,
+        "explication": "Assurancetourix chante faux et finit toujours le repas final bâillonné et attaché dans un arbre.",
+        "choices": [
+          {
+            "text": "Cétautomatix"
+          },
+          {
+            "text": "Idéfix"
+          },
+          {
+            "text": "Ordralfabétix"
+          },
+          {
+            "text": "Assurancetourix"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "bd051",
+        "text": "Quelle est la profession de Yoko Tsuno ?",
+        "seconds": 15,
+        "explication": "Yoko Tsuno, d'origine japonaise, mêle science-fiction et enquêtes avec ses amis Vic et Pol. Roger Leloup est son auteur.",
+        "choices": [
+          {
+            "text": "Médecin"
+          },
+          {
+            "text": "Pilote"
+          },
+          {
+            "text": "Électronicienne"
+          },
+          {
+            "text": "Archéologue"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "bd052",
+        "text": "Quel humoriste belge a créé « Le Chat » ?",
+        "seconds": 15,
+        "explication": "Le Chat de Geluck est un grand félin à l'allure sérieuse, auteur de répliques absurdes comme « Si vous voyez un chat, c'est un chat ».",
+        "choices": [
+          {
+            "text": "Franquin"
+          },
+          {
+            "text": "Philippe Geluck"
+          },
+          {
+            "text": "Zep"
+          },
+          {
+            "text": "Peyo"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "bd053",
+        "text": "Quelle est la taille d'un Schtroumpf ?",
+        "seconds": 20,
+        "explication": "Les Schtroumpfs mesurent « trois pommes de haut ». Ils vivent dans un village de maisons-champignons.",
+        "choices": [
+          {
+            "text": "Une pomme"
+          },
+          {
+            "text": "Cent pommes"
+          },
+          {
+            "text": "Dix pommes"
+          },
+          {
+            "text": "Trois pommes"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "bd054",
+        "text": "Lesquels de ces mots désignent des éléments d'une BD ?",
+        "seconds": 30,
+        "explication": "Le phylactère est la bulle, la case est le cadre d'une image, l'onomatopée un bruit écrit (« Boum ! »). Strophe, alinéa et sonnet sont des termes de poésie et d'écriture.",
+        "choices": [
+          {
+            "text": "Case"
+          },
+          {
+            "text": "Strophe"
+          },
+          {
+            "text": "Sonnet"
+          },
+          {
+            "text": "Phylactère"
+          },
+          {
+            "text": "Onomatopée"
+          },
+          {
+            "text": "Alinéa"
+          }
+        ],
+        "correct": [
+          0,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "bd055",
+        "text": "Comment s'appelle la tortue de Boule et Bill ?",
+        "seconds": 15,
+        "explication": "Caroline, la tortue de Boule, vit dans le jardin de la famille. Roba a créé la série en 1959 dans le journal Spirou.",
+        "choices": [
+          {
+            "text": "Caroline"
+          },
+          {
+            "text": "Gaétan"
+          },
+          {
+            "text": "Mirabelle"
+          },
+          {
+            "text": "Cornélius"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "bd056",
+        "text": "Quel est le point commun du héros de « XIII » ?",
+        "seconds": 15,
+        "explication": "XIII porte sur la clavicule un tatouage du chiffre romain XIII et cherche son identité, sous la plume de Jean Van Hamme et le trait de William Vance.",
+        "choices": [
+          {
+            "text": "Il est immortel"
+          },
+          {
+            "text": "Il a perdu la mémoire"
+          },
+          {
+            "text": "Il est sourd"
+          },
+          {
+            "text": "Il est aveugle"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "bd057",
+        "text": "Dans quel pays est né Tintin ?",
+        "seconds": 20,
+        "explication": "Hergé était belge, et Tintin est un reporter belge. Le Musée Hergé est situé à Louvain-la-Neuve, en Belgique.",
+        "choices": [
+          {
+            "text": "En France"
+          },
+          {
+            "text": "En Suisse"
+          },
+          {
+            "text": "Au Luxembourg"
+          },
+          {
+            "text": "En Belgique"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "bd058",
+        "text": "Lesquels de ces personnages sont dans « Spirou » ?",
+        "seconds": 30,
+        "explication": "Spip, Fantasio et le Marsupilami sont des compagnons de Spirou ; Titeuf, Bill et Milou viennent d'autres séries.",
+        "choices": [
+          {
+            "text": "Titeuf"
+          },
+          {
+            "text": "Milou"
+          },
+          {
+            "text": "Bill"
+          },
+          {
+            "text": "Le Marsupilami"
+          },
+          {
+            "text": "Fantasio"
+          },
+          {
+            "text": "Spip"
+          }
+        ],
+        "correct": [
+          3,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "bd059",
+        "text": "Qui a créé « Blake et Mortimer » ?",
+        "seconds": 15,
+        "explication": "Edgar P. Jacobs, ancien chanteur d'opéra, a créé la série en 1946 ; elle est ensuite poursuivie par d'autres auteurs après sa mort.",
+        "choices": [
+          {
+            "text": "Jean Van Hamme"
+          },
+          {
+            "text": "Peyo"
+          },
+          {
+            "text": "Edgar P. Jacobs"
+          },
+          {
+            "text": "Hergé"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "bd060",
+        "text": "Lesquels de ces objets appartiennent à Obélix ou à Panoramix ?",
+        "seconds": 30,
+        "explication": "La serpe d'or sert à cueillir le gui, le menhir est le fardeau d'Obélix et la marmite contient la potion magique.",
+        "choices": [
+          {
+            "text": "Un menhir"
+          },
+          {
+            "text": "Une serpe d'or"
+          },
+          {
+            "text": "Un chapeau melon"
+          },
+          {
+            "text": "Une marmite"
+          },
+          {
+            "text": "Un sablier"
+          },
+          {
+            "text": "Un lasso"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "bd061",
+        "text": "Qui a créé « Lucky Luke » ?",
+        "seconds": 20,
+        "explication": "Le Belge Maurice De Bevere, dit Morris, crée Lucky Luke en 1946 dans le journal Spirou. René Goscinny l'a ensuite scénarisé.",
+        "choices": [
+          {
+            "text": "Morris"
+          },
+          {
+            "text": "Peyo"
+          },
+          {
+            "text": "Hergé"
+          },
+          {
+            "text": "Uderzo"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "bd062",
+        "text": "Comment s'appelle le chien de Tintin ?",
+        "seconds": 15,
+        "explication": "Milou est un fox-terrier blanc, fidèle compagnon de Tintin depuis le premier album ; il s'appelle Snowy en anglais.",
+        "choices": [
+          {
+            "text": "Milou"
+          },
+          {
+            "text": "Rantanplan"
+          },
+          {
+            "text": "Spip"
+          },
+          {
+            "text": "Idéfix"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "bd063",
+        "text": "Lesquels de ces albums sont des aventures de Tintin ?",
+        "seconds": 30,
+        "explication": "« Le Lotus bleu », « L'Île noire » et « Objectif Lune » sont des albums de Tintin ; « La Zizanie » est un Astérix, « Les Dalton se rachètent » un Lucky Luke.",
+        "choices": [
+          {
+            "text": "Les Dalton se rachètent"
+          },
+          {
+            "text": "Le Lotus bleu"
+          },
+          {
+            "text": "Objectif Lune"
+          },
+          {
+            "text": "L'Île noire"
+          },
+          {
+            "text": "La Zizanie"
+          },
+          {
+            "text": "Le Secret de l'Espadon"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "bd064",
+        "text": "Dans quelle guerre se déroulent « Les Tuniques bleues » ?",
+        "seconds": 15,
+        "explication": "Le sergent Chesterfield et le caporal Blutch, soldats nordistes, vivent des aventures comiques pendant la guerre de Sécession américaine.",
+        "choices": [
+          {
+            "text": "La guerre de Cent Ans"
+          },
+          {
+            "text": "La guerre de Sécession"
+          },
+          {
+            "text": "La Première Guerre mondiale"
+          },
+          {
+            "text": "La guerre d'indépendance"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "bd065",
+        "text": "Quel peuple Astérix et ses amis affrontent-ils ?",
+        "seconds": 12,
+        "explication": "Le village gaulois résiste à l'occupant romain grâce à la potion magique, en 50 av. J.-C., au temps de Jules César.",
+        "choices": [
+          {
+            "text": "Les Romains"
+          },
+          {
+            "text": "Les Égyptiens"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "bd066",
+        "text": "Quel est le métier d'Obélix ?",
+        "seconds": 15,
+        "explication": "Obélix taille et livre des menhirs, qu'il porte sur son dos. Enfant, il est tombé dans la marmite de potion magique.",
+        "choices": [
+          {
+            "text": "Forgeron"
+          },
+          {
+            "text": "Poissonnier"
+          },
+          {
+            "text": "Livreur de menhirs"
+          },
+          {
+            "text": "Soldat"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "bd067",
+        "text": "Quel auteur suisse a créé « Titeuf » ?",
+        "seconds": 15,
+        "explication": "Titeuf, gamin à la mèche blonde, est né sous le crayon de Zep en 1992, et ses albums se sont vendus à plusieurs millions d'exemplaires.",
+        "choices": [
+          {
+            "text": "Sattouf"
+          },
+          {
+            "text": "Roba"
+          },
+          {
+            "text": "Geluck"
+          },
+          {
+            "text": "Zep"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "bd068",
+        "text": "Lesquelles de ces séries sont de Peyo ?",
+        "seconds": 30,
+        "explication": "Peyo a créé Les Schtroumpfs, Johan et Pirlouit et Benoît Brisefer, le petit garçon très fort mais enrhumé.",
+        "choices": [
+          {
+            "text": "Les Schtroumpfs"
+          },
+          {
+            "text": "Gaston"
+          },
+          {
+            "text": "Benoît Brisefer"
+          },
+          {
+            "text": "Johan et Pirlouit"
+          },
+          {
+            "text": "Boule et Bill"
+          },
+          {
+            "text": "Spirou"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "bd069",
+        "text": "Quel capitaine pirate voit son navire couler à chaque rencontre avec Astérix ?",
+        "seconds": 20,
+        "explication": "Les pirates de Barbe-Rouge sont de véritables habitués des naufrages : à chaque rencontre avec les Gaulois, leur navire finit par le fond.",
+        "choices": [
+          {
+            "text": "Capitaine Crochet"
+          },
+          {
+            "text": "Long John Silver"
+          },
+          {
+            "text": "Barbe-Rouge"
+          },
+          {
+            "text": "Rackham le Rouge"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "bd070",
+        "text": "Que redoute Abraracourcix ?",
+        "seconds": 15,
+        "explication": "Les Gaulois craignent que le ciel leur tombe sur la tête, expression attribuée dans les récits antiques aux Celtes.",
+        "choices": [
+          {
+            "text": "Les sangliers"
+          },
+          {
+            "text": "Les pirates"
+          },
+          {
+            "text": "Les Romains"
+          },
+          {
+            "text": "Que le ciel lui tombe dessus"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "bd071",
+        "text": "Que fait Spirou à ses débuts ?",
+        "seconds": 15,
+        "explication": "Spirou est un groom d'hôtel rouge à la veste galonnée. Il est créé en 1938 par Rob-Vel, avant d'être repris par Franquin.",
+        "choices": [
+          {
+            "text": "Il est groom"
+          },
+          {
+            "text": "Il est cuisinier"
+          },
+          {
+            "text": "Il est pompier"
+          },
+          {
+            "text": "Il est journaliste"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "bd072",
+        "text": "De quelle couleur est le bonnet du Grand Schtroumpf ?",
+        "seconds": 15,
+        "explication": "Le Grand Schtroumpf porte un bonnet rouge, un pantalon rouge et une barbe blanche ; il est le chef et le sage du village.",
+        "choices": [
+          {
+            "text": "Blanc"
+          },
+          {
+            "text": "Rouge"
+          },
+          {
+            "text": "Bleu"
+          },
+          {
+            "text": "Jaune"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "bd073",
+        "text": "Quel cri pousse le Marsupilami ?",
+        "seconds": 20,
+        "explication": "Le Marsupilami a une queue immensément longue et un pelage jaune tacheté ; il vit en Palombie, pays imaginaire d'Amérique du Sud.",
+        "choices": [
+          {
+            "text": "Youpi !"
+          },
+          {
+            "text": "Hiha !"
+          },
+          {
+            "text": "Houba !"
+          },
+          {
+            "text": "Hopla !"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "bd074",
+        "text": "Que fait Lucky Luke plus vite que son ombre ?",
+        "seconds": 15,
+        "explication": "Le héros de Morris « tire plus vite que son ombre », ce qui lui permet de neutraliser les Dalton sans jamais viser pour tuer.",
+        "choices": [
+          {
+            "text": "Courir"
+          },
+          {
+            "text": "Tirer"
+          },
+          {
+            "text": "Dessiner"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "bd075",
+        "text": "Lesquels de ces personnages habitent le village d'Astérix ?",
+        "seconds": 30,
+        "explication": "Cétautomatix, Ordralfabétix et Agecanonix vivent au village ; César est romain, Barbe-Rouge un pirate, Brutus le fils adoptif de César.",
+        "choices": [
+          {
+            "text": "Agecanonix"
+          },
+          {
+            "text": "Brutus"
+          },
+          {
+            "text": "Ordralfabétix"
+          },
+          {
+            "text": "Jules César"
+          },
+          {
+            "text": "Barbe-Rouge"
+          },
+          {
+            "text": "Cétautomatix"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "bd076",
+        "text": "Quel est le premier album de « Blake et Mortimer » ?",
+        "seconds": 15,
+        "explication": "« Le Secret de l'Espadon » paraît à partir de 1946 dans le journal Tintin, et raconte la lutte contre l'Empire jaune.",
+        "choices": [
+          {
+            "text": "Le Piège diabolique"
+          },
+          {
+            "text": "Le Secret de l'Espadon"
+          },
+          {
+            "text": "S.O.S. Météores"
+          },
+          {
+            "text": "La Marque jaune"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "bd077",
+        "text": "Quel est le plat préféré d'Obélix ?",
+        "seconds": 20,
+        "explication": "Obélix dévore des sangliers rôtis, alors qu'Ordralfabétix vend du poisson pas très frais.",
+        "choices": [
+          {
+            "text": "Le pain"
+          },
+          {
+            "text": "Le poisson"
+          },
+          {
+            "text": "Le fromage"
+          },
+          {
+            "text": "Le sanglier"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "bd078",
+        "text": "Quelle race est Bill, dans « Boule et Bill » ?",
+        "seconds": 15,
+        "explication": "Le dessinateur Roba a créé en 1959 Bill, le cocker, et son jeune maître Boule. Leur tortue s'appelle Caroline.",
+        "choices": [
+          {
+            "text": "Un cocker"
+          },
+          {
+            "text": "Un caniche"
+          },
+          {
+            "text": "Un dalmatien"
+          },
+          {
+            "text": "Un labrador"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "bd079",
+        "text": "Lesquels sont les frères Dalton ?",
+        "seconds": 30,
+        "explication": "Les quatre Dalton sont, du plus petit au plus grand, Joe, William, Jack et Averell. Les vrais frères Dalton étaient d'ailleurs aussi des hors-la-loi américains.",
+        "choices": [
+          {
+            "text": "Jesse"
+          },
+          {
+            "text": "Jack"
+          },
+          {
+            "text": "William"
+          },
+          {
+            "text": "Billy"
+          },
+          {
+            "text": "Averell"
+          },
+          {
+            "text": "Joe"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "bd080",
+        "text": "Lesquels de ces auteurs sont français ?",
+        "seconds": 30,
+        "explication": "Uderzo, Goscinny et Moebius sont français, alors que Hergé, Peyo et Franquin sont belges.",
+        "choices": [
+          {
+            "text": "Peyo"
+          },
+          {
+            "text": "Moebius"
+          },
+          {
+            "text": "Uderzo"
+          },
+          {
+            "text": "Franquin"
+          },
+          {
+            "text": "Goscinny"
+          },
+          {
+            "text": "Hergé"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "bd081",
+        "text": "Quel est le métier de Valérian ?",
+        "seconds": 20,
+        "explication": "Valérian et Laureline, agents du Service spatio-temporel, parcourent les époques et les planètes ; le film de Luc Besson (2017) s'en est inspiré.",
+        "choices": [
+          {
+            "text": "Astronome"
+          },
+          {
+            "text": "Pilote de ligne"
+          },
+          {
+            "text": "Agent spatio-temporel"
+          },
+          {
+            "text": "Archéologue"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "bd082",
+        "text": "Lesquels de ces jurons sont du capitaine Haddock ?",
+        "seconds": 30,
+        "explication": "Haddock a un vocabulaire coloré : « Mille sabords ! », « Bachi-bouzouk ! » ou « Tonnerre de Brest ! ».",
+        "choices": [
+          {
+            "text": "Mille sabords !"
+          },
+          {
+            "text": "Tonnerre de Brest !"
+          },
+          {
+            "text": "Diantre !"
+          },
+          {
+            "text": "Palsambleu !"
+          },
+          {
+            "text": "Bachi-bouzouk !"
+          },
+          {
+            "text": "Par Toutatis !"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "bd083",
+        "text": "Dans quelle région de la Gaule vit Astérix ?",
+        "seconds": 15,
+        "explication": "L'Armorique correspond à la Bretagne actuelle. Le village se situe en bord de mer, quelque part en Bretagne.",
+        "choices": [
+          {
+            "text": "La Narbonnaise"
+          },
+          {
+            "text": "L'Armorique"
+          },
+          {
+            "text": "La Belgique"
+          },
+          {
+            "text": "L'Aquitaine"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "bd084",
+        "text": "Lesquelles de ces séries sont de Franquin ?",
+        "seconds": 30,
+        "explication": "Franquin a créé Gaston, le Marsupilami et Modeste et Pompon. Il a aussi dessiné Spirou et Fantasio.",
+        "choices": [
+          {
+            "text": "Gaston"
+          },
+          {
+            "text": "Tintin"
+          },
+          {
+            "text": "Boule et Bill"
+          },
+          {
+            "text": "Marsupilami"
+          },
+          {
+            "text": "Lucky Luke"
+          },
+          {
+            "text": "Modeste et Pompon"
+          }
+        ],
+        "correct": [
+          0,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "bd085",
+        "text": "Quel nom donne-t-on à la bande dessinée comme art ?",
+        "seconds": 20,
+        "explication": "L'expression « neuvième art », popularisée dans les années 1960, place la BD après l'architecture, la sculpture, la peinture, la musique, la danse, la littérature, le cinéma et la télévision.",
+        "choices": [
+          {
+            "text": "Le neuvième art"
+          },
+          {
+            "text": "Le septième art"
+          },
+          {
+            "text": "Le huitième art"
+          },
+          {
+            "text": "Le sixième art"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "bd086",
+        "text": "Que désigne un « one shot » en BD ?",
+        "seconds": 15,
+        "explication": "Un one shot raconte une histoire complète en un seul album, alors qu'une série se prolonge sur plusieurs tomes.",
+        "choices": [
+          {
+            "text": "Un strip"
+          },
+          {
+            "text": "Une série infinie"
+          },
+          {
+            "text": "Une bande-annonce"
+          },
+          {
+            "text": "Un album à histoire unique"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "bd087",
+        "text": "Dans quelle série les Schtroumpfs sont-ils apparus pour la première fois ?",
+        "seconds": 20,
+        "explication": "Dans « La Flûte à six trous » (1958), Johan et Pirlouit rencontrent ces petits êtres bleus qui parlent en « schtroumpfant ».",
+        "choices": [
+          {
+            "text": "Johan et Pirlouit"
+          },
+          {
+            "text": "Boule et Bill"
+          },
+          {
+            "text": "Spirou et Fantasio"
+          },
+          {
+            "text": "Benoît Brisefer"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "bd088",
+        "text": "Lesquels de ces personnages sont dans « Tintin » ?",
+        "seconds": 30,
+        "explication": "Milou, Tournesol et Castafiore font partie de l'univers de Tintin ; Gargamel vient des Schtroumpfs, Spirou et Fantasio de la série du même nom.",
+        "choices": [
+          {
+            "text": "Milou"
+          },
+          {
+            "text": "Fantasio"
+          },
+          {
+            "text": "Spirou"
+          },
+          {
+            "text": "Tournesol"
+          },
+          {
+            "text": "Gargamel"
+          },
+          {
+            "text": "Castafiore"
+          }
+        ],
+        "correct": [
+          0,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "bd089",
+        "text": "Lesquelles de ces séries sont d'Hergé ?",
+        "seconds": 30,
+        "explication": "Hergé a signé Tintin, Quick et Flupke, ainsi que Jo, Zette et Jocko. Spirou, Gaston et Lucky Luke sont d'autres auteurs.",
+        "choices": [
+          {
+            "text": "Lucky Luke"
+          },
+          {
+            "text": "Jo, Zette et Jocko"
+          },
+          {
+            "text": "Gaston"
+          },
+          {
+            "text": "Quick et Flupke"
+          },
+          {
+            "text": "Spirou"
+          },
+          {
+            "text": "Tintin"
+          }
+        ],
+        "correct": [
+          1,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "bd090",
+        "text": "Quelle maison d'édition belge publie le magazine Spirou ?",
+        "seconds": 15,
+        "explication": "Dupuis publie le journal de Spirou depuis 1938, alors que Casterman publie Tintin et Dargaud Astérix.",
+        "choices": [
+          {
+            "text": "Casterman"
+          },
+          {
+            "text": "Dupuis"
+          },
+          {
+            "text": "Delcourt"
+          },
+          {
+            "text": "Dargaud"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "bd091",
+        "text": "Lesquelles de ces séries se déroulent dans l'Ouest américain ?",
+        "seconds": 30,
+        "explication": "Lucky Luke, Blueberry et Les Tuniques bleues se déroulent aux États-Unis, au XIXe siècle.",
+        "choices": [
+          {
+            "text": "Gaston"
+          },
+          {
+            "text": "Tintin"
+          },
+          {
+            "text": "Lucky Luke"
+          },
+          {
+            "text": "Astérix"
+          },
+          {
+            "text": "Blueberry"
+          },
+          {
+            "text": "Les Tuniques bleues"
+          }
+        ],
+        "correct": [
+          2,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "bd092",
+        "text": "Lesquels de ces festivals ou lieux sont consacrés à la BD ?",
+        "seconds": 25,
+        "explication": "Le festival d'Angoulême et le Musée Hergé sont dédiés à la bande dessinée ; Cannes est lié au cinéma, Avignon au théâtre.",
+        "choices": [
+          {
+            "text": "Le Musée Hergé"
+          },
+          {
+            "text": "Cannes"
+          },
+          {
+            "text": "Angoulême"
+          },
+          {
+            "text": "Avignon"
+          }
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "multiple": true
+      },
+      {
+        "id": "bd093",
+        "text": "Quel peuple est celui de Thorgal, héros de BD ?",
+        "seconds": 20,
+        "explication": "Thorgal, « fils des étoiles », est élevé par des Vikings. La série est écrite par Jean Van Hamme et dessinée par Grzegorz Rosiński.",
+        "choices": [
+          {
+            "text": "Les Gaulois"
+          },
+          {
+            "text": "Les Aztèques"
+          },
+          {
+            "text": "Les Romains"
+          },
+          {
+            "text": "Les Vikings"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "bd094",
+        "text": "Quel est le prénom du capitaine Haddock ?",
+        "seconds": 15,
+        "explication": "Archibald Haddock, ancien marin ivrogne, découvre son prénom dans « Le Secret de La Licorne ». Son nom signifie « églefin » en anglais.",
+        "choices": [
+          {
+            "text": "Tryphon"
+          },
+          {
+            "text": "Séraphin"
+          },
+          {
+            "text": "Archibald"
+          },
+          {
+            "text": "Nestor"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "bd095",
+        "text": "Quel comte est inventeur dans « Spirou et Fantasio » ?",
+        "seconds": 15,
+        "explication": "Le comte de Champignac, savant, invente des substances et des machines extraordinaires que Spirou et Fantasio testent.",
+        "choices": [
+          {
+            "text": "Le comte de Champignac"
+          },
+          {
+            "text": "Le comte de Moulinsart"
+          },
+          {
+            "text": "Le comte Rackham"
+          },
+          {
+            "text": "Le comte de Monte-Cristo"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "bd096",
+        "text": "Lesquels de ces personnages sont dans « Gaston » ?",
+        "seconds": 30,
+        "explication": "Prunelle, Mlle Jeanne et de Mesmaeker entourent Gaston à la rédaction ; Haddock, Obélix et Blutch viennent d'autres séries.",
+        "choices": [
+          {
+            "text": "Prunelle"
+          },
+          {
+            "text": "Haddock"
+          },
+          {
+            "text": "De Mesmaeker"
+          },
+          {
+            "text": "Blutch"
+          },
+          {
+            "text": "Mlle Jeanne"
+          },
+          {
+            "text": "Obélix"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "bd097",
+        "text": "Quel scénariste a écrit Astérix, Lucky Luke et Iznogoud ?",
+        "seconds": 20,
+        "explication": "René Goscinny, mort en 1977, a aussi été un des fondateurs du magazine Pilote. Il a travaillé avec Uderzo, Morris et Tabary.",
+        "choices": [
+          {
+            "text": "Greg"
+          },
+          {
+            "text": "Jean Van Hamme"
+          },
+          {
+            "text": "Charlier"
+          },
+          {
+            "text": "René Goscinny"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "bd098",
+        "text": "Lesquels de ces personnages sont des animaux ?",
+        "seconds": 30,
+        "explication": "Milou, Idéfix et Rantanplan sont des chiens ; Obélix, Tintin et Gaston sont des humains, même si Obélix mange pour dix.",
+        "choices": [
+          {
+            "text": "Milou"
+          },
+          {
+            "text": "Gaston"
+          },
+          {
+            "text": "Obélix"
+          },
+          {
+            "text": "Tintin"
+          },
+          {
+            "text": "Rantanplan"
+          },
+          {
+            "text": "Idéfix"
+          }
+        ],
+        "correct": [
+          0,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "bd099",
+        "text": "Quelle réplique est celle d'Obélix ?",
+        "seconds": 15,
+        "explication": "« Ils sont fous, ces Romains ! » est devenu l'expression favorite du livreur de menhirs, qui précise parfois « les Romains sont fous ! ».",
+        "choices": [
+          {
+            "text": "Mille sabords !"
+          },
+          {
+            "text": "Je suis un pauvre cow-boy"
+          },
+          {
+            "text": "Ils sont fous, ces Romains !"
+          },
+          {
+            "text": "Vers l'infini et au-delà !"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "bd100",
+        "text": "Lesquels de ces albums sont des aventures d'Astérix ?",
+        "seconds": 30,
+        "explication": "« La Zizanie », « Astérix chez les Bretons » et « Le Tour de Gaule d'Astérix » sont des Astérix ; les autres viennent de Tintin et de Blake et Mortimer.",
+        "choices": [
+          {
+            "text": "L'Île noire"
+          },
+          {
+            "text": "Le Secret de l'Espadon"
+          },
+          {
+            "text": "Le Lotus bleu"
+          },
+          {
+            "text": "Le Tour de Gaule"
+          },
+          {
+            "text": "La Zizanie"
+          },
+          {
+            "text": "Astérix chez les Bretons"
+          }
+        ],
+        "correct": [
+          3,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "bd101",
+        "text": "Quel chien est réputé pour sa bêtise dans la série « Lucky Luke » ?",
+        "seconds": 12,
+        "explication": "Rantanplan, gardien des frères Dalton, est incapable de les surveiller ; il est même devenu le héros de sa propre série.",
+        "choices": [
+          {
+            "text": "Idéfix"
+          },
+          {
+            "text": "Rantanplan"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "bd102",
+        "text": "Lesquels de ces héros ont un animal compagnon ?",
+        "seconds": 30,
+        "explication": "Tintin a Milou, Lucky Luke Jolly Jumper, Spirou Spip, Astérix Idéfix (qui est surtout le chien d'Obélix).",
+        "choices": [
+          {
+            "text": "Tintin"
+          },
+          {
+            "text": "Astérix"
+          },
+          {
+            "text": "Spirou"
+          },
+          {
+            "text": "Titeuf"
+          },
+          {
+            "text": "Lucky Luke"
+          },
+          {
+            "text": "Gaston"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "bd103",
+        "text": "Lesquels de ces personnages sont dans « Les Schtroumpfs » ?",
+        "seconds": 30,
+        "explication": "Gargamel, son chat Azraël et le Grand Schtroumpf sont les figures de la série ; Olrik, Rantanplan et Idéfix viennent d'ailleurs.",
+        "choices": [
+          {
+            "text": "Rantanplan"
+          },
+          {
+            "text": "Le Grand Schtroumpf"
+          },
+          {
+            "text": "Idéfix"
+          },
+          {
+            "text": "Olrik"
+          },
+          {
+            "text": "Azraël"
+          },
+          {
+            "text": "Gargamel"
+          }
+        ],
+        "correct": [
+          1,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "bd104",
+        "text": "Qui a créé « Astérix » avec Goscinny ?",
+        "seconds": 15,
+        "explication": "Albert Uderzo a dessiné Astérix et, après la mort de Goscinny en 1977, a écrit et dessiné seul plusieurs albums.",
+        "choices": [
+          {
+            "text": "Morris"
+          },
+          {
+            "text": "Uderzo"
+          },
+          {
+            "text": "Franquin"
+          },
+          {
+            "text": "Hergé"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "bd105",
+        "text": "Comment appelle-t-on la bulle de texte d'une BD ?",
+        "seconds": 20,
+        "explication": "Le phylactère contient les paroles des personnages ; sa queue pointe vers celui qui parle. Le cartouche, lui, est une case de texte pour le narrateur.",
+        "choices": [
+          {
+            "text": "Un cartouche"
+          },
+          {
+            "text": "Un phylactère"
+          },
+          {
+            "text": "Un gaufrier"
+          },
+          {
+            "text": "Une vignette"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "bd106",
+        "text": "Quel auteur italien a créé « Corto Maltese » ?",
+        "seconds": 15,
+        "explication": "Hugo Pratt a créé ce marin aventurier en 1967. La série est publiée en France chez Casterman.",
+        "choices": [
+          {
+            "text": "Moebius"
+          },
+          {
+            "text": "Hergé"
+          },
+          {
+            "text": "Milo Manara"
+          },
+          {
+            "text": "Hugo Pratt"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "bd107",
+        "text": "Comment s'appelle le caporal râleur des « Tuniques bleues » ?",
+        "seconds": 15,
+        "explication": "Blutch et Chesterfield forment un duo comique : Blutch déteste l'armée, tandis que Chesterfield est un gradé rigide.",
+        "choices": [
+          {
+            "text": "Chesterfield"
+          },
+          {
+            "text": "Cornelius"
+          },
+          {
+            "text": "Blutch"
+          },
+          {
+            "text": "Rantanplan"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "bd108",
+        "text": "Comment s'appelle le cow-boy qui est l'ennemi favori de Lucky Luke ?",
+        "seconds": 20,
+        "explication": "Joe, le plus petit et le plus rageur des Dalton, mène la bande de ses frères, dont Averell, le plus grand.",
+        "choices": [
+          {
+            "text": "Joe Dalton"
+          },
+          {
+            "text": "Billy the Kid"
+          },
+          {
+            "text": "Jesse James"
+          },
+          {
+            "text": "Calamity Jane"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "bd109",
+        "text": "Quelle voiture conduit Gaston Lagaffe ?",
+        "seconds": 20,
+        "explication": "La vieille Fiat 509 de Gaston est un monument de la BD : elle crache de la fumée et du feu et provoque des catastrophes.",
+        "choices": [
+          {
+            "text": "Une Peugeot 203"
+          },
+          {
+            "text": "Une Fiat 509"
+          },
+          {
+            "text": "Une Citroën 2 CV"
+          },
+          {
+            "text": "Une Renault 4"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "bd110",
+        "text": "Comment appelle-t-on une page de bande dessinée ?",
+        "seconds": 15,
+        "explication": "Une planche regroupe plusieurs cases. Le strip est une bande de plusieurs cases en une ligne, typique des journaux américains.",
+        "choices": [
+          {
+            "text": "Une vignette"
+          },
+          {
+            "text": "Un strip"
+          },
+          {
+            "text": "Un gaufrier"
+          },
+          {
+            "text": "Une planche"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "bd111",
+        "text": "Lesquels de ces héros sont des enfants ?",
+        "seconds": 30,
+        "explication": "Boule, Titeuf et Cédric sont des jeunes garçons ; Haddock, Lucky Luke et Obélix sont des adultes (même si Obélix a des réflexes enfantins).",
+        "choices": [
+          {
+            "text": "Titeuf"
+          },
+          {
+            "text": "Obélix"
+          },
+          {
+            "text": "Boule"
+          },
+          {
+            "text": "Haddock"
+          },
+          {
+            "text": "Lucky Luke"
+          },
+          {
+            "text": "Cédric"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "bd112",
+        "text": "Comment s'appelle le professeur un peu sourd de la série « Tintin » ?",
+        "seconds": 20,
+        "explication": "Tryphon Tournesol, inventeur génial, est dur d'oreille, ce qui provoque beaucoup de quiproquos avec le capitaine Haddock.",
+        "choices": [
+          {
+            "text": "Castafiore"
+          },
+          {
+            "text": "Haddock"
+          },
+          {
+            "text": "Tournesol"
+          },
+          {
+            "text": "Séraphin Lampion"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "bd113",
+        "text": "Quelle ville est surnommée la capitale de la BD ?",
+        "seconds": 20,
+        "explication": "Bruxelles compte un parcours de fresques murales BD, un centre belge de la bande dessinée et la statue de Tintin et Milou.",
+        "choices": [
+          {
+            "text": "Bruxelles"
+          },
+          {
+            "text": "Paris"
+          },
+          {
+            "text": "Anvers"
+          },
+          {
+            "text": "Angoulême"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "bd114",
+        "text": "Quel album de Tintin se passe en Égypte ?",
+        "seconds": 12,
+        "explication": "Dans « Les Cigares du pharaon », Tintin croise Dupond et Dupont, découvre un trafic d'opium et rencontre pour la première fois Rastapopoulos.",
+        "choices": [
+          {
+            "text": "Les Cigares du pharaon"
+          },
+          {
+            "text": "L'Affaire Tournesol"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "bd115",
+        "text": "Comment s'appelle le chat de Gargamel ?",
+        "seconds": 15,
+        "explication": "Azraël, chat roux malicieux, aide son maître Gargamel à poursuivre les Schtroumpfs sans jamais les attraper.",
+        "choices": [
+          {
+            "text": "Garfield"
+          },
+          {
+            "text": "Félix"
+          },
+          {
+            "text": "Azraël"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "bd116",
+        "text": "Quel oiseau est l'un des animaux de compagnie de Gaston ?",
+        "seconds": 15,
+        "explication": "Gaston a aussi un chat, une mouette rieuse et un cactus, que Franquin avait désignés comme animaux de compagnie.",
+        "choices": [
+          {
+            "text": "Une mouette rieuse"
+          },
+          {
+            "text": "Un perroquet"
+          },
+          {
+            "text": "Un corbeau"
+          },
+          {
+            "text": "Un pigeon"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "bd117",
+        "text": "Quel album de Tintin se déroule sur la Lune ?",
+        "seconds": 20,
+        "explication": "Objectif Lune prépare le voyage, et « On a marché sur la Lune » le raconte, avec 15 ans d'avance sur Apollo 11 !",
+        "choices": [
+          {
+            "text": "Vol 714 pour Sydney"
+          },
+          {
+            "text": "On a marché sur la Lune"
+          },
+          {
+            "text": "Les Cigares du pharaon"
+          },
+          {
+            "text": "Objectif Lune"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "bd118",
+        "text": "Quel dessinateur français est aussi connu sous le nom de Moebius ?",
+        "seconds": 20,
+        "explication": "Jean Giraud signe Gir pour ses westerns (Blueberry) et Moebius pour ses univers de science-fiction (« L'Incal », avec Jodorowsky).",
+        "choices": [
+          {
+            "text": "Jacques Tardi"
+          },
+          {
+            "text": "Enki Bilal"
+          },
+          {
+            "text": "Philippe Druillet"
+          },
+          {
+            "text": "Jean Giraud"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "bd119",
+        "text": "Quel auteur belge a créé les Schtroumpfs ?",
+        "seconds": 15,
+        "explication": "Peyo, de son vrai nom Pierre Culliford, a imaginé les Schtroumpfs en 1958, dans une aventure de Johan et Pirlouit.",
+        "choices": [
+          {
+            "text": "Morris"
+          },
+          {
+            "text": "Roba"
+          },
+          {
+            "text": "Peyo"
+          },
+          {
+            "text": "Franquin"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "bd120",
+        "text": "Quel est le vrai nom d'Hergé ?",
+        "seconds": 12,
+        "explication": "Georges Remi a inversé ses initiales (G. R.) pour former « R. G. », soit Hergé. Il est né à Bruxelles en 1907.",
+        "choices": [
+          {
+            "text": "Maurice De Bevere"
+          },
+          {
+            "text": "Georges Remi"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      }
+    ]
+  },
+  {
     "id": "corps-humain",
     "name": "Corps humain",
     "emoji": "🫀",
@@ -15717,14 +21564,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Faux : l'imagerie cérébrale montre que presque toutes les zones du cerveau servent au fil d'une journée. Ce mythe ne repose sur aucune donnée scientifique.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -15872,15 +21719,15 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "ch15",
-        "text": "Les globules rouges transportent l'oxygène dans le sang.",
+        "text": "Les globules blancs transportent l'oxygène dans le sang.",
         "seconds": 10,
-        "explication": "L'hémoglobine des globules rouges fixe l'oxygène dans les poumons et le distribue aux tissus. Elle ramène aussi un peu de gaz carbonique.",
+        "explication": "L'oxygène est transporté par l'hémoglobine des globules rouges. Les globules blancs, eux, défendent l'organisme contre les infections.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
@@ -16007,15 +21854,15 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "ch22",
-        "text": "Le système ABO distingue quatre groupes sanguins : A, B, AB et O.",
+        "text": "Le système ABO distingue six groupes sanguins.",
         "seconds": 10,
-        "explication": "Les groupes A, B, AB et O dépendent des antigènes présents sur les globules rouges. S'y ajoute le facteur Rhésus, positif ou négatif.",
+        "explication": "Le système ABO distingue quatre groupes : A, B, AB et O, selon les antigènes des globules rouges. S'y ajoute le facteur Rhésus, positif ou négatif.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
@@ -17241,15 +23088,15 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "ch77",
-        "text": "Un nouveau-né a plus d'os qu'un adulte.",
+        "text": "Un nouveau-né a moins d'os qu'un adulte.",
         "seconds": 10,
         "explication": "Un nouveau-né a près de 300 os, dont beaucoup en cartilage, qui se soudent peu à peu pour donner 206 os chez l'adulte.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
@@ -17263,14 +23110,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Faux : l'insuline est fabriquée par le pancréas. Le foie, lui, stocke le glucose sous forme de glycogène.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -17297,14 +23144,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Le cœur est constitué d'un muscle strié particulier, le myocarde, qui se contracte sans qu'on y pense.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -18232,14 +24079,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Un cheveu pousse en moyenne de 1 à 1,3 cm par mois. Il en tombe normalement 50 à 100 par jour.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -18833,15 +24680,15 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "ch142",
-        "text": "On peut vivre normalement avec un seul rein.",
+        "text": "On ne peut pas vivre normalement avec un seul rein.",
         "seconds": 10,
         "explication": "Un seul rein, qui grossit pour compenser, suffit à filtrer le sang. C'est ce qui permet le don d'un rein de son vivant.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
@@ -19277,27 +25124,27 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "On dénombre plus de 600 muscles squelettiques, qui assurent les mouvements volontaires et le maintien du corps.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
         "id": "ch161",
-        "text": "Les ongles des mains poussent plus vite que ceux des pieds.",
+        "text": "Les ongles des pieds poussent plus vite que ceux des mains.",
         "seconds": 10,
         "explication": "Les ongles des mains poussent d'environ 3 mm par mois, soit deux à trois fois plus vite que ceux des orteils.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
@@ -19385,14 +25232,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Le tissu osseux se remodèle en permanence : des cellules détruisent le vieil os et d'autres en fabriquent. Le squelette se renouvelle en 10 ans environ.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       }
     ]
@@ -20580,14 +26427,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Les araignées sont des arachnides : elles ont huit pattes et deux parties du corps, alors que les insectes ont six pattes et trois parties.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -20894,7 +26741,7 @@ export const GENERATED_THEMES: Theme[] = [
         "id": "cg71",
         "text": "Quel est le plus grand animal du monde ?",
         "seconds": 15,
-        "explication": "La baleine bleue peut dépasser 25 m et 100 tonnes : c'est le plus grand animal connu ayant jamais vécu, bien plus que le requin-baleine.",
+        "explication": "La baleine bleue peut atteindre environ 30 m et 150 tonnes : c'est le plus grand animal connu ayant jamais vécu, bien plus que le requin-baleine.",
         "choices": [
           {
             "text": "La baleine bleue"
@@ -20967,7 +26814,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "cg74",
-        "text": "L'eau bout à 100 °C au niveau de la mer.",
+        "text": "L'eau bout à 90 °C au niveau de la mer.",
         "seconds": 10,
         "explication": "À la pression atmosphérique normale (au niveau de la mer), l'eau pure bout à 100 °C. En altitude, elle bout à une température plus basse.",
         "choices": [
@@ -20979,7 +26826,7 @@ export const GENERATED_THEMES: Theme[] = [
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -21013,9 +26860,9 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "cg76",
-        "text": "Le mont Blanc est le plus haut sommet des Alpes.",
+        "text": "Le mont Blanc est le plus haut sommet des Pyrénées.",
         "seconds": 10,
-        "explication": "Le mont Blanc culmine à environ 4 806 m : c'est le plus haut sommet des Alpes et de l'Europe de l'Ouest.",
+        "explication": "Le mont Blanc culmine à environ 4 806 m : c'est le plus haut sommet des Alpes et de l'Europe de l'Ouest. Les Pyrénées ne dépassent pas 3 400 m.",
         "choices": [
           {
             "text": "Vrai"
@@ -21025,7 +26872,7 @@ export const GENERATED_THEMES: Theme[] = [
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -21052,19 +26899,19 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "La capitale de l'Australie est Canberra, choisie en 1908 comme compromis entre Sydney et Melbourne, les deux plus grandes villes.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
         "id": "cg79",
-        "text": "Le diamant est composé de carbone.",
+        "text": "Le diamant est composé de silicium.",
         "seconds": 10,
         "explication": "Le diamant est du carbone pur dont les atomes sont disposés en réseau cristallin très rigide. Le graphite est aussi du carbone.",
         "choices": [
@@ -21076,7 +26923,7 @@ export const GENERATED_THEMES: Theme[] = [
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -21086,19 +26933,19 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Les baleines sont des mammifères : elles respirent de l'air avec des poumons et remontent à la surface par un évent.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
         "id": "cg81",
-        "text": "L'or est plus dense que l'argent.",
+        "text": "L'argent est plus dense que l'or.",
         "seconds": 10,
         "explication": "L'or a une masse volumique d'environ 19,3 g/cm³, contre environ 10,5 pour l'argent : il est presque deux fois plus dense.",
         "choices": [
@@ -21110,7 +26957,7 @@ export const GENERATED_THEMES: Theme[] = [
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -21925,14 +27772,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Les objets hauts et pointus attirent la foudre : l'Empire State Building est touché une vingtaine de fois par an.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -21942,14 +27789,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "C'est un mythe : l'imagerie cérébrale montre que presque toutes les régions du cerveau servent, à des moments différents.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -22749,14 +28596,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Les requins sont des poissons cartilagineux : ils respirent par des branchies et pondent des œufs ou donnent naissance à des petits sans les allaiter.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -23255,6 +29102,2935 @@ export const GENERATED_THEMES: Theme[] = [
     ]
   },
   {
+    "id": "disney-animation",
+    "name": "Disney et animation",
+    "emoji": "🏰",
+    "hue": 215,
+    "category": "Culture et loisirs",
+    "questions": [
+      {
+        "id": "dis001",
+        "text": "Comment s'appelle le grand monstre bleu à fourrure de « Monstres & Cie » ?",
+        "seconds": 20,
+        "explication": "Sulli et son ami Bob Razowski travaillent à l'usine Monstres & Cie, qui collecte les cris des enfants pour fournir de l'énergie.",
+        "choices": [
+          {
+            "text": "Sulli"
+          },
+          {
+            "text": "Boo"
+          },
+          {
+            "text": "Bob"
+          },
+          {
+            "text": "Randall"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "dis002",
+        "text": "Quel demi-dieu aide Vaiana dans son voyage ?",
+        "seconds": 15,
+        "explication": "Maui est un demi-dieu polynésien capable de se transformer en animaux grâce à son hameçon magique. Le film se passe dans le Pacifique.",
+        "choices": [
+          {
+            "text": "Tamatoa"
+          },
+          {
+            "text": "Maui"
+          },
+          {
+            "text": "Kekoa"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "dis003",
+        "text": "Quel lapin dit « Quoi de neuf, docteur ? » ?",
+        "seconds": 15,
+        "explication": "Bugs Bunny, star des Looney Tunes de la Warner, grignote une carotte en prononçant sa réplique fétiche face à Elmer Fudd.",
+        "choices": [
+          {
+            "text": "Bugs Bunny"
+          },
+          {
+            "text": "Roger Rabbit"
+          },
+          {
+            "text": "Panpan"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "dis004",
+        "text": "Quel château bavarois a inspiré celui de « La Belle au bois dormant » ?",
+        "seconds": 20,
+        "explication": "Le château de Neuschwanstein, bâti par Louis II de Bavière, est souvent cité comme source d'inspiration du château Disney.",
+        "choices": [
+          {
+            "text": "Heidelberg"
+          },
+          {
+            "text": "Neuschwanstein"
+          },
+          {
+            "text": "Chambord"
+          },
+          {
+            "text": "Versailles"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "dis005",
+        "text": "Comment s'appelle le panda de « Kung Fu Panda » ?",
+        "seconds": 12,
+        "explication": "Po, panda gourmand, devient le Guerrier Dragon. Son père adoptif est une oie qui tient un restaurant de nouilles.",
+        "choices": [
+          {
+            "text": "Tigresse"
+          },
+          {
+            "text": "Po"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "dis006",
+        "text": "Quel animal est Meeko, ami de Pocahontas ?",
+        "seconds": 15,
+        "explication": "Meeko est un raton laveur gourmand ; Flit est un colibri. Pocahontas s'inspire d'une jeune Amérindienne de Virginie au XVIIe siècle.",
+        "choices": [
+          {
+            "text": "Un castor"
+          },
+          {
+            "text": "Un renard"
+          },
+          {
+            "text": "Un raton laveur"
+          },
+          {
+            "text": "Un écureuil"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "dis007",
+        "text": "Comment s'appellent les neveux de Donald ?",
+        "seconds": 15,
+        "explication": "Riri, Fifi et Loulou sont les neveux de Donald, créés en 1937 dans les bandes dessinées. Picsou est leur grand-oncle.",
+        "choices": [
+          {
+            "text": "Pif, Paf et Pouf"
+          },
+          {
+            "text": "Tic, Tac et Zip"
+          },
+          {
+            "text": "Riri, Fifi et Loulou"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "dis008",
+        "text": "Comment s'appelle le chat malicieux de Cendrillon ?",
+        "seconds": 15,
+        "explication": "Lucifer est le chat de la belle-mère de Cendrillon. Figaro, lui, est le chat de Geppetto dans Pinocchio.",
+        "choices": [
+          {
+            "text": "Berlioz"
+          },
+          {
+            "text": "Figaro"
+          },
+          {
+            "text": "Tigrou"
+          },
+          {
+            "text": "Lucifer"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "dis009",
+        "text": "Quel animal est Dante dans « Coco » ?",
+        "seconds": 20,
+        "explication": "Dante est un chien nu du Mexique (xolo), race ancienne que les Aztèques disaient capable de guider les âmes dans l'au-delà.",
+        "choices": [
+          {
+            "text": "Un lézard"
+          },
+          {
+            "text": "Un cheval"
+          },
+          {
+            "text": "Un chat"
+          },
+          {
+            "text": "Un chien"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "dis010",
+        "text": "Quel est le nom du voleur séduisant de « Raiponce » ?",
+        "seconds": 15,
+        "explication": "Il s'appelle en réalité Eugene Fitzherbert. Raiponce, enfermée dans une tour, a des cheveux magiques longs de plus de 20 mètres.",
+        "choices": [
+          {
+            "text": "Hercule"
+          },
+          {
+            "text": "Eugene Cooper"
+          },
+          {
+            "text": "Flynn Rider"
+          },
+          {
+            "text": "Aladdin"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "dis011",
+        "text": "Lesquelles de ces héroïnes sont des princesses Disney ?",
+        "seconds": 30,
+        "explication": "Les princesses Disney comptent Ariel, Belle, Mulan et Jasmine ; Maléfique et Ursula sont des méchantes.",
+        "choices": [
+          {
+            "text": "Belle"
+          },
+          {
+            "text": "Ariel"
+          },
+          {
+            "text": "Mulan"
+          },
+          {
+            "text": "Jasmine"
+          },
+          {
+            "text": "Maléfique"
+          },
+          {
+            "text": "Ursula"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "dis012",
+        "text": "Dans « Là-haut », avec quoi la maison de Carl s'envole-t-elle ?",
+        "seconds": 15,
+        "explication": "Carl accroche des milliers de ballons à sa maison pour rejoindre les chutes du Paradis, en Amérique du Sud, rêve de sa défunte épouse Ellie.",
+        "choices": [
+          {
+            "text": "Des hélices"
+          },
+          {
+            "text": "Des ballons"
+          },
+          {
+            "text": "Des fusées"
+          },
+          {
+            "text": "Des parachutes"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "dis013",
+        "text": "Quel oiseau conseille le roi dans « Le Roi Lion » ?",
+        "seconds": 20,
+        "explication": "Zazu, le majordome de Mufasa, est un calao à bec rouge. Il fait aussi le messager et le secrétaire du roi.",
+        "choices": [
+          {
+            "text": "Un calao"
+          },
+          {
+            "text": "Un vautour"
+          },
+          {
+            "text": "Un flamant"
+          },
+          {
+            "text": "Une autruche"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "dis014",
+        "text": "Lesquels de ces films sont des suites de Disney/Pixar ?",
+        "seconds": 30,
+        "explication": "Toy Story 2, Les Indestructibles 2 et Vice-versa 2 sont des suites ; Coco, Soul et Luca sont des histoires originales.",
+        "choices": [
+          {
+            "text": "Soul"
+          },
+          {
+            "text": "Coco"
+          },
+          {
+            "text": "Toy Story 2"
+          },
+          {
+            "text": "Les Indestructibles 2"
+          },
+          {
+            "text": "Vice-versa 2"
+          },
+          {
+            "text": "Luca"
+          }
+        ],
+        "correct": [
+          2,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "dis015",
+        "text": "Dans quel archipel se déroule « Lilo & Stitch » ?",
+        "seconds": 15,
+        "explication": "Lilo adopte Stitch, extraterrestre en fuite, sur l'île de Kaua'i. Le mot « ohana » signifie « famille » en hawaïen.",
+        "choices": [
+          {
+            "text": "Les Fidji"
+          },
+          {
+            "text": "Tahiti"
+          },
+          {
+            "text": "Hawaï"
+          },
+          {
+            "text": "Les Bahamas"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "dis016",
+        "text": "Comment s'appelle le chien de « Là-haut » qui parle ?",
+        "seconds": 15,
+        "explication": "Doug porte un collier qui traduit ses pensées. Il est facilement distrait, surtout dès qu'un écureuil passe, comme son célèbre « Écureuil ! ».",
+        "choices": [
+          {
+            "text": "Dingo"
+          },
+          {
+            "text": "Doug"
+          },
+          {
+            "text": "Max"
+          },
+          {
+            "text": "Rex"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "dis017",
+        "text": "Quel animal est Sven, compagnon de Kristoff ?",
+        "seconds": 20,
+        "explication": "Kristoff vend de la glace avec Sven, qui adore les carottes. Le personnage est inspiré des rennes des peuples sames de Scandinavie.",
+        "choices": [
+          {
+            "text": "Un loup"
+          },
+          {
+            "text": "Un élan"
+          },
+          {
+            "text": "Un cheval"
+          },
+          {
+            "text": "Un renne"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "dis018",
+        "text": "Comment s'appelle le lapin ami de Bambi ?",
+        "seconds": 15,
+        "explication": "Panpan est un lapin qui tape du pied. Fleur est une mouffette, et Bambi est un jeune faon, héritier du Grand Prince de la forêt.",
+        "choices": [
+          {
+            "text": "Panpan"
+          },
+          {
+            "text": "Flocon"
+          },
+          {
+            "text": "Pif"
+          },
+          {
+            "text": "Fleur"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "dis019",
+        "text": "Quel est le prénom de Mr Indestructible ?",
+        "seconds": 15,
+        "explication": "Bob Parr, alias Mr Indestructible, est marié à Hélène (Elastigirl). Leur fils s'appelle Flèche (Dash) et leur fille Violette.",
+        "choices": [
+          {
+            "text": "Jack"
+          },
+          {
+            "text": "Dash"
+          },
+          {
+            "text": "Bob"
+          },
+          {
+            "text": "Lucius"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "dis020",
+        "text": "Quel légume donne sa force à Popeye ?",
+        "seconds": 15,
+        "explication": "Popeye avale une boîte d'épinards pour gagner une force incroyable face à Brutus. Sa consommation d'épinards aurait même augmenté dans les années 1930.",
+        "choices": [
+          {
+            "text": "Les poireaux"
+          },
+          {
+            "text": "Les carottes"
+          },
+          {
+            "text": "Les brocolis"
+          },
+          {
+            "text": "Les épinards"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "dis021",
+        "text": "Quel robot gonflable est le héros de « Les Nouveaux Héros » ?",
+        "seconds": 20,
+        "explication": "Baymax est un robot soignant créé par le grand frère de Hiro. Le film se déroule dans la ville imaginaire de San Fransokyo.",
+        "choices": [
+          {
+            "text": "Baymax"
+          },
+          {
+            "text": "Eve"
+          },
+          {
+            "text": "Robby"
+          },
+          {
+            "text": "Wall-E"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "dis022",
+        "text": "Lesquels de ces héros sont des animaux ?",
+        "seconds": 30,
+        "explication": "Dumbo est un éléphant, Bambi un faon, Simba un lion ; Pinocchio est une marionnette, Mowgli et Tarzan des humains.",
+        "choices": [
+          {
+            "text": "Dumbo"
+          },
+          {
+            "text": "Tarzan"
+          },
+          {
+            "text": "Simba"
+          },
+          {
+            "text": "Bambi"
+          },
+          {
+            "text": "Pinocchio"
+          },
+          {
+            "text": "Mowgli"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "dis023",
+        "text": "Lesquels de ces films ont été réalisés par Brad Bird ?",
+        "seconds": 30,
+        "explication": "Brad Bird a signé Le Géant de fer (1999), puis les deux grands succès de Pixar, Les Indestructibles et Ratatouille.",
+        "choices": [
+          {
+            "text": "Les Indestructibles"
+          },
+          {
+            "text": "Ratatouille"
+          },
+          {
+            "text": "Le Monde de Nemo"
+          },
+          {
+            "text": "Cars"
+          },
+          {
+            "text": "Le Géant de fer"
+          },
+          {
+            "text": "Toy Story"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "dis024",
+        "text": "Lesquels de ces films Disney contiennent un tigre ?",
+        "seconds": 30,
+        "explication": "Shere Khan est un tigre dans Le Livre de la jungle, et le tigre Rajah protège Jasmine dans Aladdin.",
+        "choices": [
+          {
+            "text": "Le Livre de la jungle"
+          },
+          {
+            "text": "Pocahontas"
+          },
+          {
+            "text": "Le Roi Lion"
+          },
+          {
+            "text": "Mulan"
+          },
+          {
+            "text": "Aladdin"
+          },
+          {
+            "text": "Dumbo"
+          }
+        ],
+        "correct": [
+          0,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "dis025",
+        "text": "Comment appelle-t-on le découpage d'un film en dessins avant le tournage ?",
+        "seconds": 20,
+        "explication": "Le storyboard, mis au point dans les studios Disney dans les années 1930, permet de visualiser chaque scène avant de l'animer.",
+        "choices": [
+          {
+            "text": "Un panoramique"
+          },
+          {
+            "text": "Un storyboard"
+          },
+          {
+            "text": "Un clap"
+          },
+          {
+            "text": "Un script"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "dis026",
+        "text": "Quel duo a créé « Tom et Jerry » ?",
+        "seconds": 15,
+        "explication": "William Hanna et Joseph Barbera créent Tom et Jerry en 1940 puis fondent leur studio, à l'origine des Pierrafeu et de Scooby-Doo.",
+        "choices": [
+          {
+            "text": "Fleischer et Terry"
+          },
+          {
+            "text": "Jones et Freleng"
+          },
+          {
+            "text": "Hanna et Barbera"
+          },
+          {
+            "text": "Disney et Iwerks"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "dis027",
+        "text": "Comment s'appelle l'île de Vaiana ?",
+        "seconds": 15,
+        "explication": "Motunui est une île imaginaire du Pacifique. Le film a été conçu avec des spécialistes de la culture océanienne.",
+        "choices": [
+          {
+            "text": "Tahiti"
+          },
+          {
+            "text": "Motunui"
+          },
+          {
+            "text": "Lalotai"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "dis028",
+        "text": "Quel musicien a composé les chansons de « Tarzan » (1999) ?",
+        "seconds": 12,
+        "explication": "Phil Collins a écrit et chanté « Dans ses bras » et « Voyage à l'inconnu ». La chanson a remporté l'Oscar de la meilleure chanson originale.",
+        "choices": [
+          {
+            "text": "Phil Collins"
+          },
+          {
+            "text": "Sting"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "dis029",
+        "text": "Quelle est la petite amie de Mickey ?",
+        "seconds": 20,
+        "explication": "Minnie Mouse est apparue dès 1928. Daisy est la compagne de Donald, et Clarabelle une vache amie de Mickey.",
+        "choices": [
+          {
+            "text": "Cruella"
+          },
+          {
+            "text": "Minnie"
+          },
+          {
+            "text": "Clarabelle"
+          },
+          {
+            "text": "Daisy"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "dis030",
+        "text": "Quel est le numéro de Flash McQueen dans « Cars » ?",
+        "seconds": 15,
+        "explication": "Le numéro 95 est un clin d'œil à l'année 1995, celle de la sortie de Toy Story, premier film de Pixar.",
+        "choices": [
+          {
+            "text": "7"
+          },
+          {
+            "text": "52"
+          },
+          {
+            "text": "1"
+          },
+          {
+            "text": "95"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "dis031",
+        "text": "Comment s'appelle le roi des mers, père d'Ariel ?",
+        "seconds": 15,
+        "explication": "Le roi Triton règne sur l'océan avec son trident, mais il ne veut pas que sa fille Ariel s'approche du monde des humains.",
+        "choices": [
+          {
+            "text": "Triton"
+          },
+          {
+            "text": "Neptune"
+          },
+          {
+            "text": "Poséidon"
+          },
+          {
+            "text": "Nérée"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "dis032",
+        "text": "Qu'est-ce qu'un « cel » dans l'animation classique ?",
+        "seconds": 15,
+        "explication": "Le cel (celluloïd) est une feuille transparente sur laquelle on peint un personnage, ensuite posée sur le décor et filmée.",
+        "choices": [
+          {
+            "text": "Une feuille de celluloïd"
+          },
+          {
+            "text": "Un décor en carton"
+          },
+          {
+            "text": "Une caméra spéciale"
+          },
+          {
+            "text": "Un croquis préparatoire"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "dis033",
+        "text": "Dans « La Reine des neiges », comment s'appelle la sœur d'Elsa ?",
+        "seconds": 20,
+        "explication": "Anna part à la recherche d'Elsa avec Kristoff, son renne Sven et le bonhomme de neige Olaf, dans le royaume d'Arendelle.",
+        "choices": [
+          {
+            "text": "Raiponce"
+          },
+          {
+            "text": "Vaiana"
+          },
+          {
+            "text": "Ariel"
+          },
+          {
+            "text": "Anna"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "dis034",
+        "text": "Quel est le nom du grillon de conscience de Pinocchio ?",
+        "seconds": 15,
+        "explication": "Jiminy Cricket guide Pinocchio et chante « Quand on prie la bonne étoile ». La chanson est le symbole du studio Disney.",
+        "choices": [
+          {
+            "text": "Gepetto"
+          },
+          {
+            "text": "Jiminy Cricket"
+          },
+          {
+            "text": "Sébastien"
+          },
+          {
+            "text": "Grillon"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "dis035",
+        "text": "Dans quel film Disney Mickey est-il l'apprenti sorcier ?",
+        "seconds": 15,
+        "explication": "Sorti en 1940, Fantasia met en images de la musique classique dirigée par Leopold Stokowski. Mickey y joue dans « L'Apprenti sorcier ».",
+        "choices": [
+          {
+            "text": "Bambi"
+          },
+          {
+            "text": "Alice au pays des merveilles"
+          },
+          {
+            "text": "Fantasia"
+          },
+          {
+            "text": "Pinocchio"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "dis036",
+        "text": "Quel instrument joue Joe Gardner dans « Soul » ?",
+        "seconds": 15,
+        "explication": "Joe, prof de musique, rêve de jouer dans un club de jazz. Le film s'est vu récompensé par l'Oscar du meilleur film d'animation en 2021.",
+        "choices": [
+          {
+            "text": "Le saxophone"
+          },
+          {
+            "text": "Le piano"
+          },
+          {
+            "text": "La trompette"
+          },
+          {
+            "text": "La guitare"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "dis037",
+        "text": "Comment s'appelle la fée de « Peter Pan » ?",
+        "seconds": 20,
+        "explication": "Clochette, petite fée jalouse et attachante, se déplace en laissant une poussière dorée qui permet de voler.",
+        "choices": [
+          {
+            "text": "Clochette"
+          },
+          {
+            "text": "Violette"
+          },
+          {
+            "text": "Pimprenelle"
+          },
+          {
+            "text": "Flore"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "dis038",
+        "text": "Quelle est la profession de Ralph dans « Les Mondes de Ralph » ?",
+        "seconds": 15,
+        "explication": "Ralph est le méchant du jeu d'arcade « Fix-It Felix Jr. » : il détruit un immeuble que le héros Félix répare.",
+        "choices": [
+          {
+            "text": "Plombier"
+          },
+          {
+            "text": "Pompier"
+          },
+          {
+            "text": "Casseur de bâtiments"
+          },
+          {
+            "text": "Bûcheron"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "dis039",
+        "text": "Dans quel pays se déroule « Luca » ?",
+        "seconds": 15,
+        "explication": "Luca, monstre marin, découvre la vie sur terre dans un village de la Riviera italienne. Le film rend hommage aux étés des années 1950.",
+        "choices": [
+          {
+            "text": "En Grèce"
+          },
+          {
+            "text": "En Espagne"
+          },
+          {
+            "text": "En France"
+          },
+          {
+            "text": "En Italie"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "dis040",
+        "text": "Lesquels de ces studios réalisent des films d'animation ?",
+        "seconds": 30,
+        "explication": "Pixar, Aardman et DreamWorks sont des studios d'animation ; Gaumont, Lucasfilm et Marvel produisent surtout des films en prises de vues réelles.",
+        "choices": [
+          {
+            "text": "Lucasfilm"
+          },
+          {
+            "text": "Pixar"
+          },
+          {
+            "text": "Aardman"
+          },
+          {
+            "text": "Gaumont"
+          },
+          {
+            "text": "Marvel Studios"
+          },
+          {
+            "text": "DreamWorks"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "dis041",
+        "text": "Quel objet est la mascotte du logo de Pixar ?",
+        "seconds": 20,
+        "explication": "La lampe Luxo Jr. est la star d'un court métrage de 1986. Elle saute sur la lettre « I » du nom Pixar dans le générique du studio.",
+        "choices": [
+          {
+            "text": "Un robot"
+          },
+          {
+            "text": "Un ballon"
+          },
+          {
+            "text": "Une lampe de bureau"
+          },
+          {
+            "text": "Une horloge"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "dis042",
+        "text": "Dans quel film chante-t-on « Un jour mon prince viendra » ?",
+        "seconds": 15,
+        "explication": "La chanson est chantée par Blanche-Neige. Le film de 1937 est le premier à avoir eu sa bande originale éditée sur disque.",
+        "choices": [
+          {
+            "text": "Cendrillon"
+          },
+          {
+            "text": "Blanche-Neige"
+          },
+          {
+            "text": "Raiponce"
+          },
+          {
+            "text": "La Petite Sirène"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "dis043",
+        "text": "Lesquels de ces personnages sont des jouets dans « Toy Story » ?",
+        "seconds": 30,
+        "explication": "Woody, Buzz et le dinosaure Rex vivent dans la chambre d'Andy ; Olaf et Sven viennent de La Reine des neiges, Stitch de Lilo & Stitch.",
+        "choices": [
+          {
+            "text": "Stitch"
+          },
+          {
+            "text": "Sven"
+          },
+          {
+            "text": "Woody"
+          },
+          {
+            "text": "Olaf"
+          },
+          {
+            "text": "Buzz l'Éclair"
+          },
+          {
+            "text": "Rex"
+          }
+        ],
+        "correct": [
+          2,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "dis044",
+        "text": "Que dit Buzz l'Éclair en se lançant dans les airs ?",
+        "seconds": 12,
+        "explication": "Cette réplique est devenue iconique de Toy Story. Buzz, qui se prend pour un vrai ranger de l'espace, ne sait pas qu'il est un jouet.",
+        "choices": [
+          {
+            "text": "Pour la Terre !"
+          },
+          {
+            "text": "Vers l'infini et au-delà !"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "dis045",
+        "text": "Quel est le titre français de « Let It Go » ?",
+        "seconds": 20,
+        "explication": "La chanson chantée par Elsa est devenue un tube mondial, et l'Oscar de la meilleure chanson originale 2014 a récompensé sa version originale.",
+        "choices": [
+          {
+            "text": "Je veux y croire"
+          },
+          {
+            "text": "Un monde idéal"
+          },
+          {
+            "text": "Je suis prête"
+          },
+          {
+            "text": "Libérée, délivrée"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "dis046",
+        "text": "Lesquels de ces films sont tournés en animation image par image ?",
+        "seconds": 30,
+        "explication": "Coraline, Chicken Run et Shaun le mouton utilisent des figurines animées image par image (stop motion) ; Toy Story, Shrek et Vaiana sont en images de synthèse.",
+        "choices": [
+          {
+            "text": "Toy Story"
+          },
+          {
+            "text": "Chicken Run"
+          },
+          {
+            "text": "Vaiana"
+          },
+          {
+            "text": "Shrek"
+          },
+          {
+            "text": "Shaun le mouton"
+          },
+          {
+            "text": "Coraline"
+          }
+        ],
+        "correct": [
+          1,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "dis047",
+        "text": "Quel animal est Dumbo, héros du film de 1941 ?",
+        "seconds": 15,
+        "explication": "Dumbo est un éléphanteau aux immenses oreilles qui apprend à voler. Le film de 1941 est l'un des plus courts de Disney (environ 64 minutes).",
+        "choices": [
+          {
+            "text": "Un éléphant"
+          },
+          {
+            "text": "Un cheval"
+          },
+          {
+            "text": "Un rhinocéros"
+          },
+          {
+            "text": "Un hippopotame"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "dis048",
+        "text": "De quelle couleur sont les Minions de « Moi, moche et méchant » ?",
+        "seconds": 15,
+        "explication": "Les Minions, serviteurs de Gru, parlent un langage inventé mêlant plusieurs langues, dont le français et l'espagnol.",
+        "choices": [
+          {
+            "text": "Bleue"
+          },
+          {
+            "text": "Jaune"
+          },
+          {
+            "text": "Verte"
+          },
+          {
+            "text": "Orange"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "dis049",
+        "text": "Combien d'images par seconde le cinéma projette-t-il traditionnellement ?",
+        "seconds": 20,
+        "explication": "L'animation sur « deux » dessine souvent une image toutes les deux images, soit 12 dessins par seconde dans un film à 24 images/s.",
+        "choices": [
+          {
+            "text": "60"
+          },
+          {
+            "text": "12"
+          },
+          {
+            "text": "30"
+          },
+          {
+            "text": "24"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "dis050",
+        "text": "Quel héros du film de 1996 vit dans la cathédrale Notre-Dame de Paris ?",
+        "seconds": 15,
+        "explication": "Le film adapte librement le roman de Victor Hugo, mais y adoucit la fin : Quasimodo y devient l'ami du peuple de Paris.",
+        "choices": [
+          {
+            "text": "Gringoire"
+          },
+          {
+            "text": "Frollo"
+          },
+          {
+            "text": "Quasimodo"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "dis051",
+        "text": "Quel aliment Wallace adore-t-il dans « Wallace et Gromit » ?",
+        "seconds": 15,
+        "explication": "Wallace voue une passion à son fromage préféré, le wensleydale, dont les ventes ont explosé après la sortie des films.",
+        "choices": [
+          {
+            "text": "Le poisson"
+          },
+          {
+            "text": "Les crêpes"
+          },
+          {
+            "text": "Le fromage"
+          },
+          {
+            "text": "Le chocolat"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "dis052",
+        "text": "Quel personnage est le roi d'Halloween Town dans « L'Étrange Noël de monsieur Jack » ?",
+        "seconds": 20,
+        "explication": "Le film, produit par Tim Burton et réalisé par Henry Selick, est tourné en animation image par image avec des marionnettes.",
+        "choices": [
+          {
+            "text": "Jack Skellington"
+          },
+          {
+            "text": "Sally"
+          },
+          {
+            "text": "Oogie Boogie"
+          },
+          {
+            "text": "Zéro"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "dis053",
+        "text": "Quel est le nom de l'oncle de Simba, qui prend le pouvoir ?",
+        "seconds": 20,
+        "explication": "Scar, frère de Mufasa, fait croire à Simba qu'il est responsable de la mort de son père. Simba s'exile alors, accueilli par Timon et Pumbaa.",
+        "choices": [
+          {
+            "text": "Scar"
+          },
+          {
+            "text": "Mufasa"
+          },
+          {
+            "text": "Rafiki"
+          },
+          {
+            "text": "Zazu"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "dis054",
+        "text": "Lesquels de ces films d'animation sont français ?",
+        "seconds": 30,
+        "explication": "Kirikou, Persepolis et Les Triplettes de Belleville sont français ; Coco et Zootopie viennent des États-Unis, comme Shrek.",
+        "choices": [
+          {
+            "text": "Zootopie"
+          },
+          {
+            "text": "Coco"
+          },
+          {
+            "text": "Les Triplettes de Belleville"
+          },
+          {
+            "text": "Persepolis"
+          },
+          {
+            "text": "Kirikou et la Sorcière"
+          },
+          {
+            "text": "Shrek"
+          }
+        ],
+        "correct": [
+          2,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "dis055",
+        "text": "Quelle autrice a coréalisé « Persepolis » ?",
+        "seconds": 15,
+        "explication": "Le film de 2007 adapte sa propre bande dessinée autobiographique sur son enfance en Iran. Il a été réalisé en noir et blanc.",
+        "choices": [
+          {
+            "text": "Marjane Satrapi"
+          },
+          {
+            "text": "Riad Sattouf"
+          },
+          {
+            "text": "Joann Sfar"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "dis056",
+        "text": "Comment s'appelle l'ennemi de Peter Pan ?",
+        "seconds": 15,
+        "explication": "Le capitaine Crochet a perdu une main, mangée par un crocodile qui a aussi avalé un réveil, qui tictaque pour l'annoncer.",
+        "choices": [
+          {
+            "text": "Jack Sparrow"
+          },
+          {
+            "text": "Capitaine Crochet"
+          },
+          {
+            "text": "Barbe Noire"
+          },
+          {
+            "text": "Long John Silver"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "dis057",
+        "text": "Quel animal est Célestine dans « Ernest et Célestine » ?",
+        "seconds": 20,
+        "explication": "Ce film de 2012, d'après les albums de Gabrielle Vincent, raconte l'amitié d'une petite souris et d'un gros ours musicien.",
+        "choices": [
+          {
+            "text": "Un ours"
+          },
+          {
+            "text": "Un lapin"
+          },
+          {
+            "text": "Une souris"
+          },
+          {
+            "text": "Un hérisson"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "dis058",
+        "text": "Lesquels de ces personnages sont des méchants Disney ?",
+        "seconds": 30,
+        "explication": "Scar (Le Roi Lion), Ursula (La Petite Sirène) et Jafar (Aladdin) sont des méchants ; Baloo, Timon et le Génie sont des alliés des héros.",
+        "choices": [
+          {
+            "text": "Génie"
+          },
+          {
+            "text": "Jafar"
+          },
+          {
+            "text": "Ursula"
+          },
+          {
+            "text": "Scar"
+          },
+          {
+            "text": "Timon"
+          },
+          {
+            "text": "Baloo"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "dis059",
+        "text": "Qu'est-ce qui fait fondre la glace sur le visage d'Anna ?",
+        "seconds": 12,
+        "explication": "Dans « La Reine des neiges », c'est le geste de sacrifice d'Anna pour sa sœur qui la sauve, pas le baiser d'un prince.",
+        "choices": [
+          {
+            "text": "Un acte d'amour véritable"
+          },
+          {
+            "text": "Un baiser de prince"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "dis060",
+        "text": "Lesquels de ces chanteurs ont signé des chansons de films Disney ?",
+        "seconds": 30,
+        "explication": "Phil Collins (Tarzan), Elton John (Le Roi Lion) et Lin-Manuel Miranda (Vaiana, Encanto) ont écrit des chansons pour Disney.",
+        "choices": [
+          {
+            "text": "Barry White"
+          },
+          {
+            "text": "Jimi Hendrix"
+          },
+          {
+            "text": "Lin-Manuel Miranda"
+          },
+          {
+            "text": "Bob Marley"
+          },
+          {
+            "text": "Phil Collins"
+          },
+          {
+            "text": "Elton John"
+          }
+        ],
+        "correct": [
+          2,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "dis061",
+        "text": "Quel dieu est le méchant du film « Hercule » ?",
+        "seconds": 12,
+        "explication": "Hadès, dieu des Enfers, veut renverser Zeus avec l'aide des Titans. Hercule est le fils de Zeus dans le film, et non d'Alcmène.",
+        "choices": [
+          {
+            "text": "Hadès"
+          },
+          {
+            "text": "Arès"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "dis062",
+        "text": "Comment s'appelle le lionceau héros du « Roi Lion » ?",
+        "seconds": 15,
+        "explication": "Simba signifie « lion » en swahili. Le scénario s'inspire librement de l'intrigue de la pièce « Hamlet » de Shakespeare.",
+        "choices": [
+          {
+            "text": "Scar"
+          },
+          {
+            "text": "Mufasa"
+          },
+          {
+            "text": "Kiara"
+          },
+          {
+            "text": "Simba"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "dis063",
+        "text": "Lesquels de ces personnages sont des canards ?",
+        "seconds": 30,
+        "explication": "Donald, Daisy et Picsou sont des canards, apparus dans des dessins animés puis dans les bandes dessinées de Carl Barks.",
+        "choices": [
+          {
+            "text": "Pluto"
+          },
+          {
+            "text": "Mickey"
+          },
+          {
+            "text": "Daisy"
+          },
+          {
+            "text": "Picsou"
+          },
+          {
+            "text": "Dingo"
+          },
+          {
+            "text": "Donald"
+          }
+        ],
+        "correct": [
+          2,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "dis064",
+        "text": "Dans quelle ville américaine Walt Disney est-il né ?",
+        "seconds": 15,
+        "explication": "Walt Disney est né à Chicago en 1901 et a passé son enfance dans le Missouri avant de fonder son studio à Los Angeles.",
+        "choices": [
+          {
+            "text": "Orlando"
+          },
+          {
+            "text": "New York"
+          },
+          {
+            "text": "Chicago"
+          },
+          {
+            "text": "Los Angeles"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "dis065",
+        "text": "Comment s'appelle le cowboy de « Toy Story » ?",
+        "seconds": 20,
+        "explication": "Woody est le jouet préféré d'Andy ; sa voix originale est celle de Tom Hanks. Son rival devenu ami est Buzz l'Éclair.",
+        "choices": [
+          {
+            "text": "Jessie"
+          },
+          {
+            "text": "Buzz"
+          },
+          {
+            "text": "Rex"
+          },
+          {
+            "text": "Woody"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "dis066",
+        "text": "Dans quel pays se déroule « Coco » ?",
+        "seconds": 15,
+        "explication": "Le film s'inspire du Día de los Muertos, fête mexicaine où l'on honore les défunts avec des autels, des fleurs de souci et des offrandes.",
+        "choices": [
+          {
+            "text": "Au Mexique"
+          },
+          {
+            "text": "En Espagne"
+          },
+          {
+            "text": "À Cuba"
+          },
+          {
+            "text": "En Colombie"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "dis067",
+        "text": "Dans « Coraline », que portent les « autres » à la place des yeux ?",
+        "seconds": 20,
+        "explication": "Les parents de remplacement de Coraline ont des boutons cousus à la place des yeux. Le film est tourné en stop motion par le studio Laika.",
+        "choices": [
+          {
+            "text": "Des étoiles"
+          },
+          {
+            "text": "Des boutons"
+          },
+          {
+            "text": "Des clés"
+          },
+          {
+            "text": "Des pièces"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "dis068",
+        "text": "Lesquels de ces films Disney ont des chansons d'Alan Menken ?",
+        "seconds": 30,
+        "explication": "Alan Menken a composé les musiques de La Petite Sirène, de La Belle et la Bête et d'Aladdin. Le Roi Lion est d'Elton John et Hans Zimmer.",
+        "choices": [
+          {
+            "text": "Aladdin"
+          },
+          {
+            "text": "Le Roi Lion"
+          },
+          {
+            "text": "La Belle et la Bête"
+          },
+          {
+            "text": "Vaiana"
+          },
+          {
+            "text": "Coco"
+          },
+          {
+            "text": "La Petite Sirène"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "dis069",
+        "text": "Dans quelle ville se déroule « La Princesse et la Grenouille » ?",
+        "seconds": 12,
+        "explication": "Le film de 2009 se passe dans la Louisiane des années 1920, au rythme du jazz, et marque le retour de Disney à l'animation traditionnelle.",
+        "choices": [
+          {
+            "text": "San Francisco"
+          },
+          {
+            "text": "La Nouvelle-Orléans"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "dis070",
+        "text": "Comment s'appelle le monstre vert à un seul œil de « Monstres & Cie » ?",
+        "seconds": 15,
+        "explication": "Bob Razowski est le meilleur ami de Sulli. Sa voix originale est celle de Billy Crystal.",
+        "choices": [
+          {
+            "text": "Bob Razowski"
+          },
+          {
+            "text": "Waternoose"
+          },
+          {
+            "text": "Randall Boggs"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "dis071",
+        "text": "Qui a réalisé « Toy Story » (1995) ?",
+        "seconds": 15,
+        "explication": "John Lasseter a réalisé le premier long métrage entièrement en images de synthèse. Il a plus tard dirigé Toy Story 2 et Cars.",
+        "choices": [
+          {
+            "text": "Pete Docter"
+          },
+          {
+            "text": "Brad Bird"
+          },
+          {
+            "text": "John Lasseter"
+          },
+          {
+            "text": "Andrew Stanton"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "dis072",
+        "text": "Comment s'appelle le chien de Mickey ?",
+        "seconds": 15,
+        "explication": "Pluto, apparu en 1930, est le seul grand personnage de Disney à ne pas parler. Dingo, lui, est un chien qui marche sur deux pattes.",
+        "choices": [
+          {
+            "text": "Milou"
+          },
+          {
+            "text": "Pluto"
+          },
+          {
+            "text": "Idéfix"
+          },
+          {
+            "text": "Dingo"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "dis073",
+        "text": "Quelle est la nationalité des personnages de « Encanto » ?",
+        "seconds": 20,
+        "explication": "La famille Madrigal vit dans une maison magique nichée dans les montagnes de Colombie. La chanson « On ne parle pas de Bruno » a été un immense succès.",
+        "choices": [
+          {
+            "text": "Mexicaine"
+          },
+          {
+            "text": "Espagnole"
+          },
+          {
+            "text": "Brésilienne"
+          },
+          {
+            "text": "Colombienne"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "dis074",
+        "text": "Comment s'appelle la petite robote qui fascine WALL·E ?",
+        "seconds": 15,
+        "explication": "ÈVE, pour Extraterrestrial Vegetation Evaluator, cherche des signes de vie végétale sur la Terre abandonnée.",
+        "choices": [
+          {
+            "text": "ÈVE"
+          },
+          {
+            "text": "Mo"
+          },
+          {
+            "text": "Rosie"
+          },
+          {
+            "text": "Aria"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "dis075",
+        "text": "Lesquels de ces personnages sont les compagnons comiques d'un héros ?",
+        "seconds": 30,
+        "explication": "Mushu aide Mulan, Olaf accompagne Anna, Pascal est le caméléon de Raiponce ; Gaston, Jafar et Crochet sont des méchants.",
+        "choices": [
+          {
+            "text": "Gaston"
+          },
+          {
+            "text": "Pascal"
+          },
+          {
+            "text": "Jafar"
+          },
+          {
+            "text": "Olaf"
+          },
+          {
+            "text": "Crochet"
+          },
+          {
+            "text": "Mushu"
+          }
+        ],
+        "correct": [
+          1,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "dis076",
+        "text": "Comment s'appelle le perroquet de Jafar dans « Aladdin » ?",
+        "seconds": 15,
+        "explication": "Iago est un perroquet bavard doublé en version originale par Gilbert Gottfried. Abu, lui, est le singe voleur d'Aladdin.",
+        "choices": [
+          {
+            "text": "Rajah"
+          },
+          {
+            "text": "Zazu"
+          },
+          {
+            "text": "Iago"
+          },
+          {
+            "text": "Abu"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "dis077",
+        "text": "Quel dragon accompagne Mulan ?",
+        "seconds": 20,
+        "explication": "Mushu est un minuscule dragon gardien de la famille Fa. Dans la version originale, sa voix est celle d'Eddie Murphy.",
+        "choices": [
+          {
+            "text": "Draco"
+          },
+          {
+            "text": "Mushu"
+          },
+          {
+            "text": "Falkor"
+          },
+          {
+            "text": "Smaug"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "dis078",
+        "text": "Qui a réalisé « Les Triplettes de Belleville » ?",
+        "seconds": 15,
+        "explication": "Sorti en 2003, ce film d'animation français, quasi muet, suit une vieille dame et son chien lancés dans le Tour de France.",
+        "choices": [
+          {
+            "text": "Sylvain Chomet"
+          },
+          {
+            "text": "Michel Ocelot"
+          },
+          {
+            "text": "Michel Gondry"
+          },
+          {
+            "text": "Jean-François Laguionie"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "dis079",
+        "text": "En quelle année les frères Disney ont-ils fondé leur studio ?",
+        "seconds": 15,
+        "explication": "Walt et Roy Disney fondent leur studio à Los Angeles en 1923, bien avant le succès de Mickey ou de Blanche-Neige.",
+        "choices": [
+          {
+            "text": "1955"
+          },
+          {
+            "text": "1928"
+          },
+          {
+            "text": "1937"
+          },
+          {
+            "text": "1923"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "dis080",
+        "text": "Lesquels sont des objets animés dans « La Belle et la Bête » ?",
+        "seconds": 30,
+        "explication": "Dans le château, un chandelier (Lumière), une horloge (Big Ben) et une théière (Mme Samovar) sont vivants ; Abu, Pascal et Sébastien sont d'autres films.",
+        "choices": [
+          {
+            "text": "Madame Samovar"
+          },
+          {
+            "text": "Pascal"
+          },
+          {
+            "text": "Abu"
+          },
+          {
+            "text": "Big Ben"
+          },
+          {
+            "text": "Lumière"
+          },
+          {
+            "text": "Sébastien"
+          }
+        ],
+        "correct": [
+          0,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "dis081",
+        "text": "Quelle est la couleur de la robe de bal de Belle ?",
+        "seconds": 20,
+        "explication": "Belle porte une robe jaune lors de la valse avec la Bête, une couleur peu courante pour les princesses de l'époque.",
+        "choices": [
+          {
+            "text": "Jaune"
+          },
+          {
+            "text": "Rouge"
+          },
+          {
+            "text": "Rose"
+          },
+          {
+            "text": "Bleue"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "dis082",
+        "text": "Dans quelle ville californienne se trouve le premier parc Disneyland ?",
+        "seconds": 20,
+        "explication": "Disneyland ouvre à Anaheim en juillet 1955, dans la banlieue de Los Angeles ; Walt Disney voulait un lieu où parents et enfants s'amusent ensemble.",
+        "choices": [
+          {
+            "text": "Burbank"
+          },
+          {
+            "text": "Anaheim"
+          },
+          {
+            "text": "Santa Monica"
+          },
+          {
+            "text": "San Diego"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "dis083",
+        "text": "Comment s'appelle le crabe de « La Petite Sirène » ?",
+        "seconds": 15,
+        "explication": "Sébastien est le conseiller musical du roi Triton ; il chante « Sous l'océan », chanson récompensée par l'Oscar de la meilleure chanson originale.",
+        "choices": [
+          {
+            "text": "Flet"
+          },
+          {
+            "text": "Polochon"
+          },
+          {
+            "text": "Marcel"
+          },
+          {
+            "text": "Sébastien"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "dis084",
+        "text": "Lesquels de ces films Disney s'inspirent d'un conte des frères Grimm ?",
+        "seconds": 30,
+        "explication": "Blanche-Neige et Raiponce sont deux contes collectés par les frères Grimm. Le Roi Lion s'inspire de Hamlet, Mulan d'une légende chinoise.",
+        "choices": [
+          {
+            "text": "Aladdin"
+          },
+          {
+            "text": "Vaiana"
+          },
+          {
+            "text": "Blanche-Neige"
+          },
+          {
+            "text": "Mulan"
+          },
+          {
+            "text": "Raiponce"
+          },
+          {
+            "text": "Le Roi Lion"
+          }
+        ],
+        "correct": [
+          2,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "dis085",
+        "text": "Que poursuit Scrat dans « L'Âge de glace » ?",
+        "seconds": 20,
+        "explication": "Scrat, écureuil à dents de sabre, poursuit sans succès son gland depuis le début de la série, une idée devenue le fil rouge des films.",
+        "choices": [
+          {
+            "text": "Une noisette"
+          },
+          {
+            "text": "Une carotte"
+          },
+          {
+            "text": "Un gland"
+          },
+          {
+            "text": "Un os"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "dis086",
+        "text": "Comment s'appelle la méchante de « Raiponce » ?",
+        "seconds": 15,
+        "explication": "Mère Gothel a enlevé Raiponce bébé pour garder la jeunesse que lui donnent ses cheveux magiques.",
+        "choices": [
+          {
+            "text": "Mère Gothel"
+          },
+          {
+            "text": "Maléfique"
+          },
+          {
+            "text": "Madame Mim"
+          },
+          {
+            "text": "Cruella"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "dis087",
+        "text": "Comment s'appelle la méchante des « 101 Dalmatiens » ?",
+        "seconds": 15,
+        "explication": "Cruella d'Enfer veut fabriquer un manteau avec la fourrure des chiots. Le film de 1961 utilise pour la première fois la xérographie pour copier les taches.",
+        "choices": [
+          {
+            "text": "Madame Mim"
+          },
+          {
+            "text": "Ursula"
+          },
+          {
+            "text": "Maléfique"
+          },
+          {
+            "text": "Cruella d'Enfer"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "dis088",
+        "text": "Qui est le maître de Po dans « Kung Fu Panda » ?",
+        "seconds": 15,
+        "explication": "Maître Shifu, petit panda roux, forme les Cinq Cyclones. La tortue Oogway est le vieux sage du vallon de la Paix.",
+        "choices": [
+          {
+            "text": "Tai Lung"
+          },
+          {
+            "text": "Oogway"
+          },
+          {
+            "text": "Shifu"
+          },
+          {
+            "text": "Mantis"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "dis089",
+        "text": "Lesquels de ces animaux apparaissent dans « Le Livre de la jungle » ?",
+        "seconds": 30,
+        "explication": "Baloo est un ours, Bagheera une panthère, Shere Khan un tigre. Simba, Nala et Rafiki vivent dans la savane du Roi Lion.",
+        "choices": [
+          {
+            "text": "Rafiki"
+          },
+          {
+            "text": "Baloo"
+          },
+          {
+            "text": "Shere Khan"
+          },
+          {
+            "text": "Nala"
+          },
+          {
+            "text": "Bagheera"
+          },
+          {
+            "text": "Simba"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "dis090",
+        "text": "De quelle race est Scooby-Doo ?",
+        "seconds": 15,
+        "explication": "Scooby-Doo est un grand danois peureux et gourmand de biscuits, qui résout des mystères avec Sammy, Daphné, Véra et Fred.",
+        "choices": [
+          {
+            "text": "Un labrador"
+          },
+          {
+            "text": "Un danois"
+          },
+          {
+            "text": "Un dalmatien"
+          },
+          {
+            "text": "Un bouledogue"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "dis091",
+        "text": "Lesquelles de ces émotions sont des personnages du premier « Vice-versa » ?",
+        "seconds": 30,
+        "explication": "Joie, Tristesse, Peur, Colère et Dégoût sont les cinq émotions du film de 2015 ; Jalousie, Fierté et Honte n'y figurent pas.",
+        "choices": [
+          {
+            "text": "Fierté"
+          },
+          {
+            "text": "Joie"
+          },
+          {
+            "text": "Colère"
+          },
+          {
+            "text": "Peur"
+          },
+          {
+            "text": "Honte"
+          },
+          {
+            "text": "Jalousie"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "dis092",
+        "text": "Lesquels de ces personnages sont des animaux de « L'Âge de glace » ?",
+        "seconds": 30,
+        "explication": "Manny (mammouth), Sid (paresseux) et Diego (tigre à dents de sabre) forment la bande du film.",
+        "choices": [
+          {
+            "text": "Manny"
+          },
+          {
+            "text": "Simba"
+          },
+          {
+            "text": "Bambi"
+          },
+          {
+            "text": "Sid"
+          },
+          {
+            "text": "Baloo"
+          },
+          {
+            "text": "Diego"
+          }
+        ],
+        "correct": [
+          0,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "dis093",
+        "text": "Qui est le réalisateur de « Kirikou et la Sorcière » ?",
+        "seconds": 20,
+        "explication": "Ce film de 1998 s'inspire de contes d'Afrique de l'Ouest. Kirikou, minuscule garçon, y affronte la sorcière Karaba.",
+        "choices": [
+          {
+            "text": "Marjane Satrapi"
+          },
+          {
+            "text": "Michel Ocelot"
+          },
+          {
+            "text": "Jacques Rémy"
+          },
+          {
+            "text": "Sylvain Chomet"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "dis094",
+        "text": "Quel animal est Pumbaa ?",
+        "seconds": 15,
+        "explication": "Pumbaa, grand ami de Timon le suricate, a un régime particulier : il mange des insectes. Ils ont leur série dérivée.",
+        "choices": [
+          {
+            "text": "Un sanglier"
+          },
+          {
+            "text": "Un hippopotame"
+          },
+          {
+            "text": "Un rhinocéros"
+          },
+          {
+            "text": "Un phacochère"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "dis095",
+        "text": "Quel est l'ami imaginaire de Riley dans « Vice-versa » ?",
+        "seconds": 15,
+        "explication": "Bing Bong est un éléphant rose à trompe-queue de chat, fait de barbe à papa. Il pleure des bonbons et rêve de voyager sur la Lune.",
+        "choices": [
+          {
+            "text": "Doug"
+          },
+          {
+            "text": "Gloop"
+          },
+          {
+            "text": "Bing Bong"
+          },
+          {
+            "text": "Le Grand Gus"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "dis096",
+        "text": "Lesquels de ces personnages sont des amis de Mickey ?",
+        "seconds": 30,
+        "explication": "Dingo, Pluto et Minnie font partie de la bande de Mickey ; Bugs Bunny est un personnage de la Warner et Tom du studio Hanna-Barbera.",
+        "choices": [
+          {
+            "text": "Bugs Bunny"
+          },
+          {
+            "text": "Dingo"
+          },
+          {
+            "text": "Pluto"
+          },
+          {
+            "text": "Minnie"
+          },
+          {
+            "text": "Tom"
+          },
+          {
+            "text": "Titi"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "dis097",
+        "text": "Comment s'appelle la princesse de « Shrek » ?",
+        "seconds": 20,
+        "explication": "Fiona est maudite par un sort qui la transforme en ogresse la nuit. Le film s'amuse à détourner les contes de fées classiques.",
+        "choices": [
+          {
+            "text": "Fiona"
+          },
+          {
+            "text": "Raiponce"
+          },
+          {
+            "text": "Aurore"
+          },
+          {
+            "text": "Belle"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "dis098",
+        "text": "Lesquels de ces films ont été réalisés par John Lasseter ?",
+        "seconds": 30,
+        "explication": "John Lasseter a réalisé Toy Story, 1001 pattes et Cars. Brad Bird a signé Ratatouille et Les Indestructibles, Andrew Stanton WALL·E.",
+        "choices": [
+          {
+            "text": "Ratatouille"
+          },
+          {
+            "text": "Les Indestructibles"
+          },
+          {
+            "text": "1001 pattes"
+          },
+          {
+            "text": "Toy Story"
+          },
+          {
+            "text": "Cars"
+          },
+          {
+            "text": "WALL·E"
+          }
+        ],
+        "correct": [
+          2,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "dis099",
+        "text": "Comment s'appelle la styliste des super-héros dans « Les Indestructibles » ?",
+        "seconds": 20,
+        "explication": "Edna Mode, petite créatrice de costumes à lunettes, est célèbre pour sa réplique « Pas de cape ! ». Elle conçoit les tenues de la famille Parr.",
+        "choices": [
+          {
+            "text": "Violette Parr"
+          },
+          {
+            "text": "Edna Mode"
+          },
+          {
+            "text": "Frozone"
+          },
+          {
+            "text": "Syndrome"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "dis100",
+        "text": "Lesquels de ces films se déroulent sous l'eau ou sur l'océan ?",
+        "seconds": 30,
+        "explication": "Nemo et La Petite Sirène se passent sous la mer, Vaiana traverse l'océan Pacifique ; Cars se passe sur route, Mulan en Chine, Ratatouille à Paris.",
+        "choices": [
+          {
+            "text": "Ratatouille"
+          },
+          {
+            "text": "Cars"
+          },
+          {
+            "text": "Le Monde de Nemo"
+          },
+          {
+            "text": "La Petite Sirène"
+          },
+          {
+            "text": "Mulan"
+          },
+          {
+            "text": "Vaiana"
+          }
+        ],
+        "correct": [
+          2,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "dis101",
+        "text": "Que perd Cendrillon en s'enfuyant du bal à minuit ?",
+        "seconds": 20,
+        "explication": "Le Prince utilise la pantoufle pour retrouver sa propriétaire. Chez Perrault, elle est de « vair » (fourrure), souvent confondu avec « verre ».",
+        "choices": [
+          {
+            "text": "Un collier"
+          },
+          {
+            "text": "Un gant"
+          },
+          {
+            "text": "Un éventail"
+          },
+          {
+            "text": "Une pantoufle"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "dis102",
+        "text": "Lesquels de ces personnages sont des animaux de compagnie de princesses ?",
+        "seconds": 30,
+        "explication": "Pascal accompagne Raiponce, Abu Aladdin (avec Jasmine) et Meeko Pocahontas ; Timon, Zazu et Sven suivent d'autres héros.",
+        "choices": [
+          {
+            "text": "Pascal"
+          },
+          {
+            "text": "Timon"
+          },
+          {
+            "text": "Meeko"
+          },
+          {
+            "text": "Zazu"
+          },
+          {
+            "text": "Abu"
+          },
+          {
+            "text": "Sven"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "dis103",
+        "text": "Lesquels sont des noms de nains dans « Blanche-Neige » ?",
+        "seconds": 30,
+        "explication": "Les sept nains sont Prof, Grincheux, Joyeux, Timide, Atchoum, Dormeur et Simplet.",
+        "choices": [
+          {
+            "text": "Rêveur"
+          },
+          {
+            "text": "Atchoum"
+          },
+          {
+            "text": "Malin"
+          },
+          {
+            "text": "Colérique"
+          },
+          {
+            "text": "Grincheux"
+          },
+          {
+            "text": "Simplet"
+          }
+        ],
+        "correct": [
+          1,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "dis104",
+        "text": "Quel animal est Rémy dans « Ratatouille » ?",
+        "seconds": 15,
+        "explication": "Rémy rêve de devenir cuisinier à Paris, grâce au jeune Linguini et à la devise du chef Gusteau : « Tout le monde peut cuisiner ».",
+        "choices": [
+          {
+            "text": "Un hamster"
+          },
+          {
+            "text": "Un lapin"
+          },
+          {
+            "text": "Un rat"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "dis105",
+        "text": "Quel animal est Alex, héros de « Madagascar » ?",
+        "seconds": 20,
+        "explication": "Alex le lion vit au zoo de Central Park, à New York. Ses amis sont Marty le zèbre, Melman la girafe et Gloria l'hippopotame.",
+        "choices": [
+          {
+            "text": "Un zèbre"
+          },
+          {
+            "text": "Un hippopotame"
+          },
+          {
+            "text": "Un lion"
+          },
+          {
+            "text": "Une girafe"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "dis106",
+        "text": "Comment s'appelle le singe d'Aladdin ?",
+        "seconds": 15,
+        "explication": "Abu est un singe voleur et fidèle compagnon d'Aladdin. Il se transforme en éléphant lorsque le Génie exauce un de ses vœux.",
+        "choices": [
+          {
+            "text": "Abu"
+          },
+          {
+            "text": "Rajah"
+          },
+          {
+            "text": "Iago"
+          },
+          {
+            "text": "Sébastien"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "dis107",
+        "text": "Quel studio britannique a créé « Wallace et Gromit » ?",
+        "seconds": 15,
+        "explication": "Aardman, basé à Bristol, anime des figurines en pâte à modeler image par image : Nick Park a créé Wallace et Gromit, ainsi que Shaun le mouton.",
+        "choices": [
+          {
+            "text": "Aardman"
+          },
+          {
+            "text": "Pixar"
+          },
+          {
+            "text": "Ghibli"
+          },
+          {
+            "text": "Laika"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "dis108",
+        "text": "Dans quel pays se déroule « Mulan » ?",
+        "seconds": 15,
+        "explication": "Le film est inspiré d'une légende chinoise : une jeune femme prend la place de son père dans l'armée pour lutter contre les Huns.",
+        "choices": [
+          {
+            "text": "Au Japon"
+          },
+          {
+            "text": "En Chine"
+          },
+          {
+            "text": "En Corée"
+          },
+          {
+            "text": "En Mongolie"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "dis109",
+        "text": "Quelle arme préfère Mérida, héroïne de « Rebelle » ?",
+        "seconds": 20,
+        "explication": "Mérida est une princesse écossaise experte en tir à l'arc qui refuse un mariage arrangé. Le film est le premier Pixar à avoir une héroïne.",
+        "choices": [
+          {
+            "text": "L'épée"
+          },
+          {
+            "text": "La lance"
+          },
+          {
+            "text": "La hache"
+          },
+          {
+            "text": "L'arc"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "dis110",
+        "text": "Qui est le chef cuisinier qui inspire Rémy dans « Ratatouille » ?",
+        "seconds": 15,
+        "explication": "Gusteau, auteur du livre « Tout le monde peut cuisiner », apparaît à Rémy sous la forme d'un fantôme qui le conseille.",
+        "choices": [
+          {
+            "text": "Colette"
+          },
+          {
+            "text": "Linguini"
+          },
+          {
+            "text": "Gusteau"
+          },
+          {
+            "text": "Skinner"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "dis111",
+        "text": "Lesquels de ces objets apparaissent dans « La Belle au bois dormant » ?",
+        "seconds": 30,
+        "explication": "Aurore se pique le doigt au rouet d'une tour ; la rose est la fleur du prince. Le miroir est celui de Blanche-Neige, la pantoufle celle de Cendrillon.",
+        "choices": [
+          {
+            "text": "Un tapis"
+          },
+          {
+            "text": "Un rouet"
+          },
+          {
+            "text": "Un miroir magique"
+          },
+          {
+            "text": "Une pantoufle"
+          },
+          {
+            "text": "Une lampe"
+          },
+          {
+            "text": "Une rose"
+          }
+        ],
+        "correct": [
+          1,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "dis112",
+        "text": "Qui prête sa voix au Génie dans la version originale d'« Aladdin » (1992) ?",
+        "seconds": 20,
+        "explication": "Robin Williams a improvisé une grande partie des répliques du Génie, ce qui a obligé les animateurs à dessiner autour de ses voix.",
+        "choices": [
+          {
+            "text": "Mike Myers"
+          },
+          {
+            "text": "Jim Carrey"
+          },
+          {
+            "text": "Eddie Murphy"
+          },
+          {
+            "text": "Robin Williams"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "dis113",
+        "text": "Quel animal sot accompagne Vaiana dans son voyage ?",
+        "seconds": 20,
+        "explication": "Hei Hei est un coq qui mange des cailloux, au grand désespoir de Vaiana, qui doit le surveiller tout au long du voyage.",
+        "choices": [
+          {
+            "text": "Un cochon"
+          },
+          {
+            "text": "Un perroquet"
+          },
+          {
+            "text": "Un coq"
+          },
+          {
+            "text": "Un canard"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "dis114",
+        "text": "Comment appelle-t-on l'animation d'objets réels photographiés image par image ?",
+        "seconds": 20,
+        "explication": "Wallace et Gromit, Chicken Run ou Coraline sont tournés ainsi : on déplace légèrement les figurines avant de photographier chaque image.",
+        "choices": [
+          {
+            "text": "Le stop motion"
+          },
+          {
+            "text": "Le morphing"
+          },
+          {
+            "text": "La rotoscopie"
+          },
+          {
+            "text": "La capture de mouvement"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "dis115",
+        "text": "Que signifie « Hakuna Matata » en swahili ?",
+        "seconds": 15,
+        "explication": "Cette expression, devenue une chanson du « Roi Lion », est couramment utilisée en Afrique de l'Est pour dire « tout va bien ».",
+        "choices": [
+          {
+            "text": "Bon voyage"
+          },
+          {
+            "text": "Pas de soucis"
+          },
+          {
+            "text": "Vive le roi"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "dis116",
+        "text": "Quel chanteur a composé les chansons du « Roi Lion » avec Tim Rice ?",
+        "seconds": 20,
+        "explication": "Elton John et le parolier Tim Rice ont écrit « L'amour brille sous les étoiles », oscarisée. Hans Zimmer a composé la musique de fond.",
+        "choices": [
+          {
+            "text": "Billy Joel"
+          },
+          {
+            "text": "Elton John"
+          },
+          {
+            "text": "Phil Collins"
+          },
+          {
+            "text": "Lionel Richie"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "dis117",
+        "text": "Quel animal est Baloo dans « Le Livre de la jungle » ?",
+        "seconds": 20,
+        "explication": "Baloo est un ours paresseux qui chante « Il en faut peu pour être heureux » et apprend la vie de la jungle à Mowgli.",
+        "choices": [
+          {
+            "text": "Une panthère"
+          },
+          {
+            "text": "Un ours"
+          },
+          {
+            "text": "Un singe"
+          },
+          {
+            "text": "Un tigre"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "dis118",
+        "text": "Comment s'appelle la théière de « La Belle et la Bête » ?",
+        "seconds": 15,
+        "explication": "Son fils est Zip, la petite tasse ébréchée. Le film de 1991 est le premier dessin animé nommé à l'Oscar du meilleur film.",
+        "choices": [
+          {
+            "text": "Madame Bouilloire"
+          },
+          {
+            "text": "Madame Pot"
+          },
+          {
+            "text": "Madame Samovar"
+          },
+          {
+            "text": "Mademoiselle Tasse"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "dis119",
+        "text": "Quel animal est l'héroïne de « Zootopie » ?",
+        "seconds": 15,
+        "explication": "Judy Hopps, première lapine policière de Zootopie, enquête avec le renard Nick Wilde, escroc devenu son partenaire.",
+        "choices": [
+          {
+            "text": "Une lapine"
+          },
+          {
+            "text": "Une renarde"
+          },
+          {
+            "text": "Une biche"
+          },
+          {
+            "text": "Une souris"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "dis120",
+        "text": "Quelle souris est la mascotte de Walt Disney depuis 1928 ?",
+        "seconds": 15,
+        "explication": "Mickey apparaît dans « Steamboat Willie » (1928), l'un des premiers dessins animés sonores. Walt Disney lui a d'abord prêté sa propre voix.",
+        "choices": [
+          {
+            "text": "Speedy Gonzales"
+          },
+          {
+            "text": "Basil"
+          },
+          {
+            "text": "Jerry"
+          },
+          {
+            "text": "Mickey"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      }
+    ]
+  },
+  {
     "id": "espace",
     "name": "Espace et astronomie",
     "emoji": "🚀",
@@ -23335,14 +32111,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Jupiter, Uranus et Neptune possèdent aussi des anneaux, bien plus fins et sombres que ceux, spectaculaires, de Saturne.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -23536,7 +32312,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "es15",
-        "text": "Dans l'espace vide, le son ne se propage pas.",
+        "text": "Dans l'espace vide, le son se propage mieux que dans l'air.",
         "seconds": 10,
         "explication": "Le son a besoin d'un milieu (air, eau…) pour se propager ; dans le vide de l'espace, rien ne transmet les vibrations.",
         "choices": [
@@ -23548,7 +32324,7 @@ export const GENERATED_THEMES: Theme[] = [
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -24281,25 +33057,25 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "es52",
-        "text": "Quelle est la plus grosse planète du système solaire ?",
-        "seconds": 20,
-        "explication": "Jupiter, avec environ 140 000 km de diamètre, est la plus grosse planète du système solaire, loin devant Saturne.",
+        "text": "Quel événement marque le jour le plus long de l'année dans l'hémisphère nord ?",
+        "seconds": 15,
+        "explication": "Au solstice d'été, vers le 21 juin, le Soleil atteint sa hauteur maximale dans l'hémisphère nord : c'est le jour le plus long et la nuit la plus courte.",
         "choices": [
           {
-            "text": "Saturne"
+            "text": "L'équinoxe de printemps"
           },
           {
-            "text": "Mars"
+            "text": "Le solstice d'été"
           },
           {
-            "text": "Vénus"
+            "text": "Le périhélie"
           },
           {
-            "text": "Jupiter"
+            "text": "La nouvelle Lune"
           }
         ],
         "correct": [
-          3
+          1
         ]
       },
       {
@@ -24732,14 +33508,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "La Lune a un diamètre d'environ 3 475 km, soit un peu plus du quart de celui de la Terre (≈ 12 742 km).",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -24890,15 +33666,15 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "es81",
-        "text": "Titan est une lune de Saturne.",
+        "text": "Titan est une lune de Jupiter.",
         "seconds": 10,
         "explication": "Titan est le plus gros satellite de Saturne, découvert par Christiaan Huygens en 1655.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
@@ -24912,14 +33688,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "La Lune n'a pratiquement pas d'atmosphère (une exosphère extrêmement ténue), faute de gravité suffisante pour retenir les gaz.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -25679,14 +34455,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Le Soleil pèse environ 330 000 fois la Terre ; tout le reste (planètes, lunes, astéroïdes) ne représente que 0,14 % de la masse.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -26609,14 +35385,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "La densité moyenne de Saturne est d'environ 0,69 g/cm³, inférieure à celle de l'eau : elle flotterait dans un océan assez grand.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -26732,27 +35508,27 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Au-delà de l'horizon des événements, la vitesse de libération dépasse celle de la lumière : rien ne peut en ressortir.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
         "id": "es157",
-        "text": "La Lune montre toujours la même face à la Terre.",
+        "text": "La Lune montre successivement toutes ses faces à la Terre.",
         "seconds": 10,
-        "explication": "Sa rotation propre dure autant que sa révolution autour de la Terre (environ 27,3 jours) : on parle de rotation synchrone.",
+        "explication": "Sa rotation propre dure autant que sa révolution autour de la Terre (environ 27,3 jours) : elle montre toujours la même face.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
@@ -26766,14 +35542,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Vénus tourne dans le sens rétrograde, à l'inverse de la plupart des planètes : le Soleil s'y lève à l'ouest et s'y couche à l'est.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -27036,14 +35812,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Le Danube traverse Vienne, qu'il longe au nord-est du centre historique, avec le Donaukanal, un bras du fleuve, tout près du cœur de la ville.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -27150,14 +35926,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "La Suisse a quatre langues nationales : l'allemand, le français, l'italien et le romanche.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -27211,9 +35987,9 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "eu09",
-        "text": "Le Tage traverse la ville de Lisbonne.",
+        "text": "Le Tage traverse la ville de Porto.",
         "seconds": 10,
-        "explication": "Le Tage se jette dans l'Atlantique par un large estuaire à Lisbonne, que la ville borde sur sa rive nord.",
+        "explication": "Le Tage se jette dans l'Atlantique par un large estuaire à Lisbonne. Porto est bâtie sur le Douro.",
         "choices": [
           {
             "text": "Vrai"
@@ -27223,7 +35999,7 @@ export const GENERATED_THEMES: Theme[] = [
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -27258,15 +36034,15 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "eu11",
-        "text": "L'Islande est située dans l'océan Atlantique.",
+        "text": "L'Islande est située dans l'océan Pacifique.",
         "seconds": 10,
         "explication": "L'Islande est une île volcanique du nord de l'océan Atlantique, sur la dorsale médio-atlantique.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
@@ -28720,14 +37496,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "La Belgique a trois langues officielles : le néerlandais, le français et l'allemand.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -28771,14 +37547,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "La Croatie a rejoint l'Union européenne en 2013, devenant son 28e membre, puis la zone euro en 2023.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -29076,9 +37852,9 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "eu93",
-        "text": "Quel est le plus grand pays d'Europe par la superficie, Russie exceptée ?",
+        "text": "Quel est le plus grand pays d'Europe (territoire européen), Russie exclue ?",
         "seconds": 15,
-        "explication": "L'Ukraine couvre environ 603 000 km², contre environ 551 000 km² pour la France métropolitaine.",
+        "explication": "L'Ukraine couvre environ 603 000 km², contre environ 551 000 km² pour la France métropolitaine (territoire européen).",
         "choices": [
           {
             "text": "L'Ukraine"
@@ -30326,15 +39102,15 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "eu145",
-        "text": "Andorre a le catalan pour langue officielle.",
+        "text": "Andorre a l'espagnol pour seule langue officielle.",
         "seconds": 10,
         "explication": "Le catalan est la seule langue officielle d'Andorre, enclavée entre la France et l'Espagne.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
@@ -30365,14 +39141,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Ce micro-État, l'un des plus anciens du monde, est une enclave en Italie, entre l'Émilie-Romagne et les Marches.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -30382,14 +39158,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Entouré par la Suisse et l'Autriche, deux pays enclavés, le Liechtenstein est un des rares pays doublement enclavés.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -30920,14 +39696,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "James Cameron a réalisé « Avatar » (2009), devenu à sa sortie le plus gros succès mondial de l'histoire du cinéma au box-office.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -31027,14 +39803,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Le Parrain (1972) est signé Francis Ford Coppola, d'après le roman de Mario Puzo ; Spielberg n'a rien à voir avec ce film.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -31088,7 +39864,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "fi09",
-        "text": "« Gladiator » (2000) a été réalisé par Ridley Scott.",
+        "text": "« Gladiator » (2000) a été réalisé par Steven Spielberg.",
         "seconds": 10,
         "explication": "Ridley Scott a réalisé Gladiator (2000) avec Russell Crowe, couronné de cinq Oscars dont celui du meilleur film.",
         "choices": [
@@ -31100,7 +39876,7 @@ export const GENERATED_THEMES: Theme[] = [
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -32617,7 +41393,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "fi78",
-        "text": "« Shrek » est un film d'animation du studio DreamWorks.",
+        "text": "« Shrek » est un film d'animation du studio Pixar.",
         "seconds": 10,
         "explication": "Shrek (2001) a été produit par DreamWorks Animation, qui a aussi créé Madagascar et Kung Fu Panda.",
         "choices": [
@@ -32629,7 +41405,7 @@ export const GENERATED_THEMES: Theme[] = [
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -32639,14 +41415,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Jurassic Park (1993) adapte le roman de Michael Crichton publié en 1990, que Spielberg a porté à l'écran.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -32656,14 +41432,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Casablanca se déroule à Casablanca, au Maroc alors sous protectorat français ; Paris n'apparaît que dans les souvenirs de Rick et Ilsa.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -34417,15 +43193,15 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "fi151",
-        "text": "Les films du « Seigneur des anneaux » ont été tournés en Nouvelle-Zélande.",
+        "text": "Les films du « Seigneur des anneaux » ont été tournés au Canada.",
         "seconds": 10,
         "explication": "Peter Jackson, néo-zélandais, a tourné la trilogie dans son pays natal, dont les paysages ont servi de décor à la Terre du Milieu.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
@@ -34563,14 +43339,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Reno joue le chevalier Godefroy de Montmirail et Clavier son écuyer Jacquouille, projetés au XXe siècle ; plus de 13 millions d'entrées en France.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -34644,15 +43420,15 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "fi161",
-        "text": "Le premier « Parrain » est sorti dans les années 1970.",
+        "text": "Le premier « Parrain » est sorti dans les années 1980.",
         "seconds": 10,
         "explication": "Le premier volet de Coppola date de 1972, la suite de 1974 ; les deux ont remporté l'Oscar du meilleur film.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
@@ -34808,14 +43584,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Le wasabi est un raifort japonais, râpé en pâte verte piquante pour accompagner les sushis ; il n'a rien d'italien.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -34899,7 +43675,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "ga07",
-        "text": "Le houmous est préparé à partir de pois chiches.",
+        "text": "Le houmous est préparé à partir de lentilles.",
         "seconds": 10,
         "explication": "Le houmous est une purée de pois chiches mixés avec du tahini (crème de sésame), du citron, de l'ail et de l'huile d'olive.",
         "choices": [
@@ -34911,7 +43687,7 @@ export const GENERATED_THEMES: Theme[] = [
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -35353,14 +44129,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Le tofu est du lait de soja caillé puis pressé : il est entièrement végétal et n'a aucun rapport avec le lait de vache.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -36100,15 +44876,15 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "ga65",
-        "text": "Le roquefort est un fromage au lait de brebis.",
+        "text": "Le roquefort est un fromage au lait de chèvre.",
         "seconds": 10,
         "explication": "Le roquefort est fabriqué exclusivement avec du lait cru de brebis, comme l'impose son appellation d'origine protégée.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
@@ -36217,14 +44993,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Le sirop d'érable s'obtient en faisant bouillir la sève de l'érable à sucre, notamment au Québec.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -36333,14 +45109,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "La feta est un fromage grec en saumure, au lait de brebis ou de brebis et de chèvre, protégé par une AOP.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -36367,14 +45143,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Le couscous, semoule de blé dur cuite à la vapeur, est un plat emblématique du Maghreb (Maroc, Algérie, Tunisie).",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -36401,21 +45177,21 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Le chorizo est une charcuterie espagnole à base de porc, colorée et parfumée au paprika.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
         "id": "ga81",
-        "text": "La tequila est fabriquée à partir d'agave.",
+        "text": "La tequila est fabriquée à partir de canne à sucre.",
         "seconds": 10,
-        "explication": "La tequila est distillée à partir du cœur cuit de l'agave bleu, surtout dans l'État de Jalisco, au Mexique.",
+        "explication": "La tequila est distillée à partir du cœur cuit de l'agave bleu, surtout dans l'État de Jalisco, au Mexique. C'est le rhum qui vient de la canne à sucre.",
         "choices": [
           {
             "text": "Vrai"
@@ -36425,7 +45201,7 @@ export const GENERATED_THEMES: Theme[] = [
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -37951,14 +46727,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Le barattage de la crème sépare la matière grasse (beurre) du babeurre, la partie liquide.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -37968,14 +46744,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Issue de la fleur et contenant des graines, la tomate est un fruit au sens botanique, bien qu'on la traite en légume.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -38002,14 +46778,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Le cheddar est né en Angleterre, dans le village de Cheddar (Somerset).",
         "choices": [
           {
-            "text": "Faux"
+            "text": "Vrai"
           },
           {
-            "text": "Vrai"
+            "text": "Faux"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -38036,14 +46812,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Le brie est un fromage à pâte molle et croûte fleurie, alors que les pâtes dures cuites sont le comté ou le beaufort.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -38070,14 +46846,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Le saké japonais est brassé à partir de riz fermenté par le koji, ce qui le rapproche davantage de la bière que du vin.",
         "choices": [
           {
-            "text": "Faux"
+            "text": "Vrai"
           },
           {
-            "text": "Vrai"
+            "text": "Faux"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -38087,14 +46863,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "On extrait aussi du sucre de la betterave sucrière, qui fournit une grande part du sucre européen.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -38590,6 +47366,2951 @@ export const GENERATED_THEMES: Theme[] = [
     ]
   },
   {
+    "id": "geographie-france",
+    "name": "Géographie de la France",
+    "emoji": "🗺️",
+    "hue": 140,
+    "category": "Société et vie quotidienne",
+    "questions": [
+      {
+        "id": "gf001",
+        "text": "Quelle ville possède une cité médiévale fortifiée à double enceinte, dans l'Aude ?",
+        "seconds": 20,
+        "explication": "La Cité de Carcassonne a 52 tours et 3 km de remparts ; elle est restaurée au XIXe siècle par Viollet-le-Duc.",
+        "choices": [
+          {
+            "text": "Carcassonne"
+          },
+          {
+            "text": "Foix"
+          },
+          {
+            "text": "Narbonne"
+          },
+          {
+            "text": "Albi"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "gf002",
+        "text": "Quelle région de France porte le nom d'une chaîne de volcans éteints ?",
+        "seconds": 15,
+        "explication": "La chaîne des Puys, en Auvergne, compte plus de 80 volcans éteints ; elle est inscrite au patrimoine mondial.",
+        "choices": [
+          {
+            "text": "L'Auvergne"
+          },
+          {
+            "text": "La Normandie"
+          },
+          {
+            "text": "La Bretagne"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "gf003",
+        "text": "Un numéro de département qui commence par 97 désigne quoi ?",
+        "seconds": 15,
+        "explication": "Les départements d'outre-mer ont des numéros à trois chiffres qui commencent par 97, comme la Guadeloupe (971) ou La Réunion (974).",
+        "choices": [
+          {
+            "text": "Un canton alpin"
+          },
+          {
+            "text": "Un département d'outre-mer"
+          },
+          {
+            "text": "Un arrondissement de Paris"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "gf004",
+        "text": "Quelle ville est la préfecture de la Sarthe ?",
+        "seconds": 15,
+        "explication": "Le Mans est célèbre pour ses 24 Heures, une course d'endurance automobile organisée sur un circuit de la Sarthe.",
+        "choices": [
+          {
+            "text": "Alençon"
+          },
+          {
+            "text": "Le Mans"
+          },
+          {
+            "text": "Angers"
+          },
+          {
+            "text": "Laval"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "gf005",
+        "text": "Quelle ville est la préfecture de la Haute-Savoie ?",
+        "seconds": 20,
+        "explication": "Annecy, entre lac et montagne, est surnommée la « Venise des Alpes » pour ses canaux.",
+        "choices": [
+          {
+            "text": "Thonon"
+          },
+          {
+            "text": "Chamonix"
+          },
+          {
+            "text": "Chambéry"
+          },
+          {
+            "text": "Annecy"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "gf006",
+        "text": "Quelle collectivité d'outre-mer est connue pour son nickel ?",
+        "seconds": 15,
+        "explication": "La Nouvelle-Calédonie possède de grandes réserves de nickel et un lagon inscrit au patrimoine mondial de l'Unesco.",
+        "choices": [
+          {
+            "text": "Saint-Barthélemy"
+          },
+          {
+            "text": "La Polynésie"
+          },
+          {
+            "text": "La Nouvelle-Calédonie"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "gf007",
+        "text": "Quelle ville est la préfecture de la Corse ?",
+        "seconds": 15,
+        "explication": "Ajaccio, ville natale de Napoléon, est la préfecture de la Corse-du-Sud et le siège de la collectivité de Corse.",
+        "choices": [
+          {
+            "text": "Calvi"
+          },
+          {
+            "text": "Corte"
+          },
+          {
+            "text": "Ajaccio"
+          },
+          {
+            "text": "Bastia"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "gf008",
+        "text": "Quelle ville française est connue pour son festival du film en mai ?",
+        "seconds": 20,
+        "explication": "Le Festival de Cannes se tient chaque année en mai et décerne la Palme d'or.",
+        "choices": [
+          {
+            "text": "Deauville"
+          },
+          {
+            "text": "Toulon"
+          },
+          {
+            "text": "Nice"
+          },
+          {
+            "text": "Cannes"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "gf009",
+        "text": "Combien d'arrondissements compte la ville de Paris ?",
+        "seconds": 20,
+        "explication": "Paris est divisée en 20 arrondissements, disposés en escargot à partir du centre ; le 1er est au cœur de la capitale.",
+        "choices": [
+          {
+            "text": "16"
+          },
+          {
+            "text": "20"
+          },
+          {
+            "text": "24"
+          },
+          {
+            "text": "12"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "gf010",
+        "text": "Quelles falaises normandes ont été peintes par Monet ?",
+        "seconds": 15,
+        "explication": "Les falaises d'Étretat, avec leurs arches naturelles et l'Aiguille creuse, ont inspiré Monet, Courbet et Maurice Leblanc.",
+        "choices": [
+          {
+            "text": "Celles d'Étretat"
+          },
+          {
+            "text": "Celles de Douvres"
+          },
+          {
+            "text": "Celles de Moher"
+          },
+          {
+            "text": "Celles de Fécamp"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "gf011",
+        "text": "Lesquels de ces fleuves traversent la France ?",
+        "seconds": 30,
+        "explication": "Seine, Loire et Garonne sont des fleuves français ; le Danube, le Tage et l'Elbe coulent ailleurs en Europe.",
+        "choices": [
+          {
+            "text": "La Seine"
+          },
+          {
+            "text": "La Garonne"
+          },
+          {
+            "text": "La Loire"
+          },
+          {
+            "text": "Le Danube"
+          },
+          {
+            "text": "Le Tage"
+          },
+          {
+            "text": "L'Elbe"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "multiple": true
+      },
+      {
+        "id": "gf012",
+        "text": "Quel massif occupe l'est de l'Alsace ?",
+        "seconds": 15,
+        "explication": "Le massif des Vosges borde la plaine d'Alsace ; son sommet est le Grand Ballon, à 1 424 m.",
+        "choices": [
+          {
+            "text": "Le Jura"
+          },
+          {
+            "text": "Les Ardennes"
+          },
+          {
+            "text": "Les Vosges"
+          },
+          {
+            "text": "Le Morvan"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "gf013",
+        "text": "Quel est le surnom du Mont Ventoux ?",
+        "seconds": 20,
+        "explication": "Le mont Ventoux, 1 900 m environ, est célèbre pour son sommet pelé et ses montées du Tour de France.",
+        "choices": [
+          {
+            "text": "Le Toit du Massif central"
+          },
+          {
+            "text": "Le Géant de Provence"
+          },
+          {
+            "text": "La Reine des Alpes"
+          },
+          {
+            "text": "La Dent du Midi"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "gf014",
+        "text": "Lesquels de ces départements bordent la Méditerranée ?",
+        "seconds": 30,
+        "explication": "Bouches-du-Rhône, Hérault et Var bordent la Méditerranée ; la Drôme, le Vaucluse et l'Aveyron sont à l'intérieur des terres.",
+        "choices": [
+          {
+            "text": "L'Aveyron"
+          },
+          {
+            "text": "Le Vaucluse"
+          },
+          {
+            "text": "Le Var"
+          },
+          {
+            "text": "Les Bouches-du-Rhône"
+          },
+          {
+            "text": "L'Hérault"
+          },
+          {
+            "text": "La Drôme"
+          }
+        ],
+        "correct": [
+          2,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "gf015",
+        "text": "Quelle région française est célèbre pour ses chevaux blancs et ses flamants roses ?",
+        "seconds": 20,
+        "explication": "La Camargue, delta du Rhône, est une zone humide où vivent des chevaux, des taureaux noirs et des flamants roses.",
+        "choices": [
+          {
+            "text": "La Dombes"
+          },
+          {
+            "text": "La Sologne"
+          },
+          {
+            "text": "La Camargue"
+          },
+          {
+            "text": "La Brenne"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "gf016",
+        "text": "Quelle cité-État est enclavée dans les Alpes-Maritimes ?",
+        "seconds": 15,
+        "explication": "Monaco est la deuxième plus petite principauté du monde après le Vatican, enclavée dans le département des Alpes-Maritimes.",
+        "choices": [
+          {
+            "text": "Monaco"
+          },
+          {
+            "text": "Liechtenstein"
+          },
+          {
+            "text": "Malte"
+          },
+          {
+            "text": "Andorre"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "gf017",
+        "text": "Dans quelle région se situe le Futuroscope ?",
+        "seconds": 12,
+        "explication": "Le Futuroscope est un parc à thème près de Poitiers, dans la Vienne, ouvert en 1987.",
+        "choices": [
+          {
+            "text": "La Bretagne"
+          },
+          {
+            "text": "La Nouvelle-Aquitaine"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "gf018",
+        "text": "Quelle voie parisienne s'étend de la place de la Concorde à l'Arc de triomphe ?",
+        "seconds": 20,
+        "explication": "Les Champs-Élysées font environ 1,9 km de long et sont surnommés « la plus belle avenue du monde ».",
+        "choices": [
+          {
+            "text": "L'avenue Montaigne"
+          },
+          {
+            "text": "Le boulevard Haussmann"
+          },
+          {
+            "text": "Le boulevard Saint-Germain"
+          },
+          {
+            "text": "Les Champs-Élysées"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "gf019",
+        "text": "Quelle ville est célèbre pour sa porcelaine ?",
+        "seconds": 15,
+        "explication": "La porcelaine de Limoges est célèbre grâce à ses gisements de kaolin, découverts au XVIIIe siècle.",
+        "choices": [
+          {
+            "text": "Vichy"
+          },
+          {
+            "text": "Sèvres"
+          },
+          {
+            "text": "Quimper"
+          },
+          {
+            "text": "Limoges"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "gf020",
+        "text": "Dans quelle mer se trouve la Martinique ?",
+        "seconds": 15,
+        "explication": "La Martinique, île volcanique des Antilles, est dominée par la montagne Pelée, dont l'éruption détruit Saint-Pierre en 1902.",
+        "choices": [
+          {
+            "text": "La mer des Caraïbes"
+          },
+          {
+            "text": "La Méditerranée"
+          },
+          {
+            "text": "L'océan Indien"
+          },
+          {
+            "text": "La mer de Corail"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "gf021",
+        "text": "Quel département possède les célèbres gorges du Tarn ?",
+        "seconds": 20,
+        "explication": "Les gorges du Tarn, dans les Causses, sont surtout en Lozère ; elles sont inscrites à l'Unesco avec les Causses.",
+        "choices": [
+          {
+            "text": "Le Cantal"
+          },
+          {
+            "text": "La Lozère"
+          },
+          {
+            "text": "L'Aveyron"
+          },
+          {
+            "text": "L'Ardèche"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "gf022",
+        "text": "Lesquels de ces départements sont d'Île-de-France ?",
+        "seconds": 30,
+        "explication": "Yvelines, Essonne et Val-d'Oise sont d'Île-de-France ; Loiret, Oise et Aube sont limitrophes mais n'en font pas partie.",
+        "choices": [
+          {
+            "text": "L'Oise"
+          },
+          {
+            "text": "L'Essonne"
+          },
+          {
+            "text": "Les Yvelines"
+          },
+          {
+            "text": "L'Aube"
+          },
+          {
+            "text": "Le Loiret"
+          },
+          {
+            "text": "Le Val-d'Oise"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "gf023",
+        "text": "Lesquels de ces monuments sont à Paris ?",
+        "seconds": 30,
+        "explication": "Sacré-Cœur, Invalides et Panthéon sont à Paris ; les trois autres sont ailleurs en France.",
+        "choices": [
+          {
+            "text": "Le Sacré-Cœur"
+          },
+          {
+            "text": "Chenonceau"
+          },
+          {
+            "text": "Le Panthéon"
+          },
+          {
+            "text": "Les Invalides"
+          },
+          {
+            "text": "Le palais des Papes"
+          },
+          {
+            "text": "Le Mont-Saint-Michel"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "gf024",
+        "text": "Lesquelles de ces célèbres dunes ou plages sont en France ?",
+        "seconds": 30,
+        "explication": "La dune du Pilat, la baie de Somme et les plages du Débarquement sont françaises ; Copacabana, Miami Beach et Waikiki sont étrangères.",
+        "choices": [
+          {
+            "text": "La dune du Pilat"
+          },
+          {
+            "text": "Copacabana"
+          },
+          {
+            "text": "Les plages du Débarquement"
+          },
+          {
+            "text": "La baie de Somme"
+          },
+          {
+            "text": "Miami Beach"
+          },
+          {
+            "text": "Waikiki"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "gf025",
+        "text": "Quelle ville est le chef-lieu des Hauts-de-Seine ?",
+        "seconds": 20,
+        "explication": "Nanterre est la préfecture des Hauts-de-Seine (92), département dont la Défense est un quartier d'affaires.",
+        "choices": [
+          {
+            "text": "Boulogne-Billancourt"
+          },
+          {
+            "text": "Puteaux"
+          },
+          {
+            "text": "Nanterre"
+          },
+          {
+            "text": "Courbevoie"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "gf026",
+        "text": "Quel département porte le numéro 974 ?",
+        "seconds": 12,
+        "explication": "La Réunion (974), île de l'océan Indien, est un département depuis 1946 ; son volcan, le piton de la Fournaise, est très actif.",
+        "choices": [
+          {
+            "text": "La Réunion"
+          },
+          {
+            "text": "La Martinique"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "gf027",
+        "text": "Quelle région est la plus au nord de France ?",
+        "seconds": 15,
+        "explication": "Les Hauts-de-France, avec Lille et Dunkerque, bordent la Belgique, la Manche et la mer du Nord.",
+        "choices": [
+          {
+            "text": "Le Grand Est"
+          },
+          {
+            "text": "Hauts-de-France"
+          },
+          {
+            "text": "La Bretagne"
+          },
+          {
+            "text": "La Normandie"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "gf028",
+        "text": "Quelle ville est surnommée la « Petite Venise », en Alsace ?",
+        "seconds": 12,
+        "explication": "À Colmar, le quartier de la Petite Venise, le long de la Lauch, aligne ses maisons à colombages au bord de l'eau.",
+        "choices": [
+          {
+            "text": "Mulhouse"
+          },
+          {
+            "text": "Colmar"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "gf029",
+        "text": "Quelle ville est la capitale des Pays de la Loire ?",
+        "seconds": 20,
+        "explication": "Nantes, préfecture de la Loire-Atlantique et de la région, était la capitale historique des ducs de Bretagne.",
+        "choices": [
+          {
+            "text": "La Roche-sur-Yon"
+          },
+          {
+            "text": "Angers"
+          },
+          {
+            "text": "Le Mans"
+          },
+          {
+            "text": "Nantes"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "gf030",
+        "text": "Quelle ville française est surnommée la « Cité des Papes » ?",
+        "seconds": 15,
+        "explication": "Le palais des Papes d'Avignon, bâti au XIVe siècle, rappelle que sept papes y ont résidé de 1309 à 1377.",
+        "choices": [
+          {
+            "text": "Avignon"
+          },
+          {
+            "text": "Nîmes"
+          },
+          {
+            "text": "Orange"
+          },
+          {
+            "text": "Rome"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "gf031",
+        "text": "Lesquels de ces territoires sont d'outre-mer ?",
+        "seconds": 30,
+        "explication": "Guadeloupe, La Réunion et Mayotte sont des départements d'outre-mer ; Corse, Bretagne et Alsace sont en métropole.",
+        "choices": [
+          {
+            "text": "La Réunion"
+          },
+          {
+            "text": "La Guadeloupe"
+          },
+          {
+            "text": "Mayotte"
+          },
+          {
+            "text": "La Corse"
+          },
+          {
+            "text": "L'Alsace"
+          },
+          {
+            "text": "La Bretagne"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "multiple": true
+      },
+      {
+        "id": "gf032",
+        "text": "Quelle île de Charente-Maritime est reliée au continent par un pont ?",
+        "seconds": 20,
+        "explication": "L'île de Ré est reliée à La Rochelle depuis 1988 par un pont à péage ; elle est célèbre pour ses marais salants.",
+        "choices": [
+          {
+            "text": "L'île de Noirmoutier"
+          },
+          {
+            "text": "L'île d'Oléron"
+          },
+          {
+            "text": "L'île de Ré"
+          },
+          {
+            "text": "L'île d'Aix"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "gf033",
+        "text": "Dans quelle mer la Seine se jette-t-elle ?",
+        "seconds": 20,
+        "explication": "La Seine traverse Paris et Rouen avant de rejoindre la Manche au Havre et à Honfleur, par un estuaire.",
+        "choices": [
+          {
+            "text": "La Manche"
+          },
+          {
+            "text": "La mer du Nord"
+          },
+          {
+            "text": "L'océan Atlantique"
+          },
+          {
+            "text": "La Méditerranée"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "gf034",
+        "text": "Quelle île de la Seine est le berceau historique de Paris ?",
+        "seconds": 15,
+        "explication": "Les Parisii s'y installent vers 250 av. J.-C. ; Notre-Dame et la Sainte-Chapelle s'y trouvent aujourd'hui.",
+        "choices": [
+          {
+            "text": "L'île des Cygnes"
+          },
+          {
+            "text": "L'île de la Cité"
+          },
+          {
+            "text": "L'île Saint-Louis"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "gf035",
+        "text": "Quelle île bretonne est la plus grande de la région ?",
+        "seconds": 12,
+        "explication": "Belle-Île-en-Mer, dans le Morbihan, est la plus grande île bretonne ; Sarah Bernhardt y avait une résidence.",
+        "choices": [
+          {
+            "text": "Belle-Île"
+          },
+          {
+            "text": "Bréhat"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "gf036",
+        "text": "Quel est le premier parc national français, créé en 1963 ?",
+        "seconds": 15,
+        "explication": "Le parc national de la Vanoise, dans les Alpes de Savoie, protège les bouquetins, les chamois et les gypaètes barbus.",
+        "choices": [
+          {
+            "text": "Le Mercantour"
+          },
+          {
+            "text": "Les Cévennes"
+          },
+          {
+            "text": "La Vanoise"
+          },
+          {
+            "text": "Les Écrins"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "gf037",
+        "text": "Quel est le plus haut sommet de France métropolitaine ?",
+        "seconds": 20,
+        "explication": "Le mont Blanc culmine à environ 4 800 m, à la frontière avec l'Italie ; sa hauteur exacte est mesurée régulièrement.",
+        "choices": [
+          {
+            "text": "Le Vignemale"
+          },
+          {
+            "text": "Le mont Blanc"
+          },
+          {
+            "text": "La Meije"
+          },
+          {
+            "text": "La Barre des Écrins"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "gf038",
+        "text": "Quel parc national protège les calanques entre Marseille et Cassis ?",
+        "seconds": 20,
+        "explication": "Les calanques de Marseille et de Cassis, falaises blanches plongeant dans la mer, forment un parc national depuis 2012.",
+        "choices": [
+          {
+            "text": "Le parc de Port-Cros"
+          },
+          {
+            "text": "Le parc des Écrins"
+          },
+          {
+            "text": "Le parc du Mercantour"
+          },
+          {
+            "text": "Le parc des Calanques"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "gf039",
+        "text": "Quel lac est le plus grand lac naturel entièrement en France ?",
+        "seconds": 15,
+        "explication": "Le lac du Bourget, en Savoie, est le plus grand lac naturel entièrement français ; Lamartine l'a chanté dans « Le Lac ».",
+        "choices": [
+          {
+            "text": "Le lac du Bourget"
+          },
+          {
+            "text": "Le lac Léman"
+          },
+          {
+            "text": "Le lac d'Annecy"
+          },
+          {
+            "text": "Le lac de Serre-Ponçon"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "gf040",
+        "text": "Lesquelles de ces villes sont de la région Grand Est ?",
+        "seconds": 30,
+        "explication": "Strasbourg, Metz et Reims sont dans le Grand Est ; Dijon est en Bourgogne-Franche-Comté, Lille en Hauts-de-France, Rennes en Bretagne.",
+        "choices": [
+          {
+            "text": "Strasbourg"
+          },
+          {
+            "text": "Reims"
+          },
+          {
+            "text": "Rennes"
+          },
+          {
+            "text": "Metz"
+          },
+          {
+            "text": "Dijon"
+          },
+          {
+            "text": "Lille"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "gf041",
+        "text": "Dans quel océan se trouve Mayotte ?",
+        "seconds": 20,
+        "explication": "Mayotte est un département français d'outre-mer depuis 2011, au nord-ouest de Madagascar, dans l'archipel des Comores.",
+        "choices": [
+          {
+            "text": "La mer des Caraïbes"
+          },
+          {
+            "text": "L'océan Indien"
+          },
+          {
+            "text": "L'océan Pacifique"
+          },
+          {
+            "text": "L'océan Atlantique"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "gf042",
+        "text": "Quelle région est célèbre pour les châteaux de la Loire ?",
+        "seconds": 15,
+        "explication": "Chambord, Chenonceau et Amboise se trouvent en Centre-Val de Loire, région qui s'étire autour de la Loire.",
+        "choices": [
+          {
+            "text": "L'Occitanie"
+          },
+          {
+            "text": "Hauts-de-France"
+          },
+          {
+            "text": "Le Centre-Val de Loire"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "gf043",
+        "text": "Lesquelles de ces villes sont des préfectures ?",
+        "seconds": 30,
+        "explication": "Rennes, Toulouse et Bordeaux sont des préfectures ; Roubaix, Mulhouse et Boulogne-Billancourt, bien que grandes, n'en sont pas.",
+        "choices": [
+          {
+            "text": "Roubaix"
+          },
+          {
+            "text": "Rennes"
+          },
+          {
+            "text": "Toulouse"
+          },
+          {
+            "text": "Boulogne-Billancourt"
+          },
+          {
+            "text": "Mulhouse"
+          },
+          {
+            "text": "Bordeaux"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "gf044",
+        "text": "Quel arrondissement parisien abrite la butte Montmartre ?",
+        "seconds": 15,
+        "explication": "Montmartre, sur sa butte, appartient au 18e arrondissement ; le Sacré-Cœur en occupe le sommet.",
+        "choices": [
+          {
+            "text": "Le 7e"
+          },
+          {
+            "text": "Le 5e"
+          },
+          {
+            "text": "Le 12e"
+          },
+          {
+            "text": "Le 18e"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "gf045",
+        "text": "Quel archipel français est situé près de Terre-Neuve, au Canada ?",
+        "seconds": 20,
+        "explication": "Saint-Pierre-et-Miquelon est le dernier territoire français d'Amérique du Nord, à environ 25 km de Terre-Neuve.",
+        "choices": [
+          {
+            "text": "Kerguelen"
+          },
+          {
+            "text": "Wallis-et-Futuna"
+          },
+          {
+            "text": "Saint-Pierre-et-Miquelon"
+          },
+          {
+            "text": "Clipperton"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "gf046",
+        "text": "Lesquels de ces lacs sont en France ?",
+        "seconds": 30,
+        "explication": "Annecy, le Bourget et Serre-Ponçon sont français ; Garde, Majeur et Côme sont des lacs italiens.",
+        "choices": [
+          {
+            "text": "Garde"
+          },
+          {
+            "text": "Côme"
+          },
+          {
+            "text": "Serre-Ponçon"
+          },
+          {
+            "text": "Le Bourget"
+          },
+          {
+            "text": "Annecy"
+          },
+          {
+            "text": "Majeur"
+          }
+        ],
+        "correct": [
+          2,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "gf047",
+        "text": "Quel fleuve traverse Metz ?",
+        "seconds": 15,
+        "explication": "La Moselle, affluent du Rhin, naît dans les Vosges ; elle traverse Épinal, Toul et Metz, puis arrive en Allemagne.",
+        "choices": [
+          {
+            "text": "La Marne"
+          },
+          {
+            "text": "La Meuse"
+          },
+          {
+            "text": "La Sarre"
+          },
+          {
+            "text": "La Moselle"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "gf048",
+        "text": "Quelle ville est la préfecture du Var ?",
+        "seconds": 15,
+        "explication": "Toulon est la préfecture du Var depuis 1974, après Draguignan ; c'est le premier port militaire de France.",
+        "choices": [
+          {
+            "text": "Draguignan"
+          },
+          {
+            "text": "Hyères"
+          },
+          {
+            "text": "Toulon"
+          },
+          {
+            "text": "Fréjus"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "gf049",
+        "text": "Quel pays est voisin de la France au nord-est, après la Belgique ?",
+        "seconds": 20,
+        "explication": "La France partage 73 km de frontière avec le Luxembourg, entre la Moselle et la Meurthe-et-Moselle.",
+        "choices": [
+          {
+            "text": "Le Luxembourg"
+          },
+          {
+            "text": "L'Italie"
+          },
+          {
+            "text": "La Suisse"
+          },
+          {
+            "text": "Les Pays-Bas"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "gf050",
+        "text": "Quelle ville est surnommée la « Ville rose » ?",
+        "seconds": 15,
+        "explication": "Toulouse doit ce surnom à ses bâtiments en brique de terre cuite, rosée au soleil.",
+        "choices": [
+          {
+            "text": "Bordeaux"
+          },
+          {
+            "text": "Toulouse"
+          },
+          {
+            "text": "Montpellier"
+          },
+          {
+            "text": "Albi"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "gf051",
+        "text": "Quel numéro de département correspond au Rhône ?",
+        "seconds": 15,
+        "explication": "Le 69 correspond au Rhône. Sa préfecture est Lyon, et il compte aussi la métropole de Lyon.",
+        "choices": [
+          {
+            "text": "33"
+          },
+          {
+            "text": "31"
+          },
+          {
+            "text": "69"
+          },
+          {
+            "text": "13"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "gf052",
+        "text": "Quel numéro de département correspond aux Bouches-du-Rhône ?",
+        "seconds": 12,
+        "explication": "Le 13, avec Marseille pour préfecture, est l'un des départements les plus peuplés du sud de la France.",
+        "choices": [
+          {
+            "text": "83"
+          },
+          {
+            "text": "13"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "gf053",
+        "text": "Quelle ville est le chef-lieu de la région Nouvelle-Aquitaine ?",
+        "seconds": 20,
+        "explication": "Bordeaux, port de la Lune, est la préfecture de la Gironde et de la Nouvelle-Aquitaine, la plus grande région de France métropolitaine.",
+        "choices": [
+          {
+            "text": "La Rochelle"
+          },
+          {
+            "text": "Bordeaux"
+          },
+          {
+            "text": "Limoges"
+          },
+          {
+            "text": "Poitiers"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "gf054",
+        "text": "Lesquelles de ces fêtes ou événements ont lieu en France ?",
+        "seconds": 30,
+        "explication": "Cannes, le Tour de France et les 24 Heures du Mans sont français ; l'Oktoberfest, le Carnaval de Rio et la Tomatina sont ailleurs.",
+        "choices": [
+          {
+            "text": "La Tomatina"
+          },
+          {
+            "text": "Les 24 Heures du Mans"
+          },
+          {
+            "text": "Le Festival de Cannes"
+          },
+          {
+            "text": "L'Oktoberfest"
+          },
+          {
+            "text": "Le Carnaval de Rio"
+          },
+          {
+            "text": "Le Tour de France"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "gf055",
+        "text": "Quel département porte le numéro 06 ?",
+        "seconds": 15,
+        "explication": "Les Alpes-Maritimes (06), dont la préfecture est Nice, regroupent la Côte d'Azur orientale et l'arrière-pays alpin.",
+        "choices": [
+          {
+            "text": "Les Alpes-Maritimes"
+          },
+          {
+            "text": "Le Var"
+          },
+          {
+            "text": "Les Alpes-de-Haute-Provence"
+          },
+          {
+            "text": "Les Hautes-Alpes"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "gf056",
+        "text": "Quel quartier d'affaires se situe à l'ouest de Paris ?",
+        "seconds": 15,
+        "explication": "Le quartier de La Défense, bâti dans les années 1960, accueille la Grande Arche et de nombreuses tours.",
+        "choices": [
+          {
+            "text": "La Défense"
+          },
+          {
+            "text": "Bercy"
+          },
+          {
+            "text": "Montparnasse"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "gf057",
+        "text": "Que désigne le code 2A, dans les départements français ?",
+        "seconds": 20,
+        "explication": "La Corse-du-Sud porte le 2A et la Haute-Corse le 2B ; le 20 a été scindé en 1976.",
+        "choices": [
+          {
+            "text": "La Savoie"
+          },
+          {
+            "text": "La Gironde"
+          },
+          {
+            "text": "La Haute-Corse"
+          },
+          {
+            "text": "La Corse-du-Sud"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "gf058",
+        "text": "Lesquelles de ces villes sont traversées par la Garonne ?",
+        "seconds": 30,
+        "explication": "La Garonne traverse Toulouse et Bordeaux ; Nantes est sur la Loire, Lyon sur le Rhône, Strasbourg près du Rhin.",
+        "choices": [
+          {
+            "text": "Bordeaux"
+          },
+          {
+            "text": "Toulouse"
+          },
+          {
+            "text": "Lyon"
+          },
+          {
+            "text": "Nantes"
+          },
+          {
+            "text": "Lille"
+          },
+          {
+            "text": "Strasbourg"
+          }
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "multiple": true
+      },
+      {
+        "id": "gf059",
+        "text": "Quel quartier parisien est dédié aux étudiants et aux universités ?",
+        "seconds": 20,
+        "explication": "Le Quartier latin doit son nom à l'usage du latin, qui y était la langue des étudiants au Moyen Âge. La Sorbonne y est installée.",
+        "choices": [
+          {
+            "text": "Le Marais"
+          },
+          {
+            "text": "Belleville"
+          },
+          {
+            "text": "La Défense"
+          },
+          {
+            "text": "Le Quartier latin"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "gf060",
+        "text": "Lesquelles de ces villes sont capitales de région ?",
+        "seconds": 30,
+        "explication": "Toulouse, Dijon et Orléans sont préfectures de région ; Nîmes, Reims et Le Mans sont d'importantes villes mais pas des capitales régionales.",
+        "choices": [
+          {
+            "text": "Le Mans"
+          },
+          {
+            "text": "Reims"
+          },
+          {
+            "text": "Orléans"
+          },
+          {
+            "text": "Nîmes"
+          },
+          {
+            "text": "Toulouse"
+          },
+          {
+            "text": "Dijon"
+          }
+        ],
+        "correct": [
+          2,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "gf061",
+        "text": "Quelle ville est surnommée la « Cité phocéenne » ?",
+        "seconds": 20,
+        "explication": "Marseille a été fondée vers 600 av. J.-C. par des Grecs de Phocée, d'où son surnom ; c'est la plus ancienne ville de France.",
+        "choices": [
+          {
+            "text": "Toulon"
+          },
+          {
+            "text": "Marseille"
+          },
+          {
+            "text": "Nice"
+          },
+          {
+            "text": "Montpellier"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "gf062",
+        "text": "Dans quel département la Loire prend-elle sa source ?",
+        "seconds": 15,
+        "explication": "Elle prend sa source au pied du mont Gerbier-de-Jonc, un ancien volcan, avant de traverser plusieurs départements.",
+        "choices": [
+          {
+            "text": "La Loire"
+          },
+          {
+            "text": "Le Cantal"
+          },
+          {
+            "text": "L'Ardèche"
+          },
+          {
+            "text": "La Lozère"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "gf063",
+        "text": "Lesquels de ces vents soufflent en France ?",
+        "seconds": 30,
+        "explication": "Le mistral, la tramontane et la bise sont des vents régionaux français ; sirocco, harmattan et mousson touchent d'autres régions.",
+        "choices": [
+          {
+            "text": "Le monsoon"
+          },
+          {
+            "text": "Le sirocco"
+          },
+          {
+            "text": "Le mistral"
+          },
+          {
+            "text": "La tramontane"
+          },
+          {
+            "text": "La bise"
+          },
+          {
+            "text": "Le harmattan"
+          }
+        ],
+        "correct": [
+          2,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "gf064",
+        "text": "Quelle ville est la préfecture de la Seine-Maritime ?",
+        "seconds": 15,
+        "explication": "Rouen est la préfecture de la Seine-Maritime ; Le Havre est le plus grand port du département.",
+        "choices": [
+          {
+            "text": "Rouen"
+          },
+          {
+            "text": "Dieppe"
+          },
+          {
+            "text": "Le Havre"
+          },
+          {
+            "text": "Caen"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "gf065",
+        "text": "Quel est le plus haut sommet du Massif central ?",
+        "seconds": 20,
+        "explication": "Le puy de Sancy culmine à 1 886 m, dans le massif des Monts-Dore, en Auvergne.",
+        "choices": [
+          {
+            "text": "Le puy de Dôme"
+          },
+          {
+            "text": "Le puy de Sancy"
+          },
+          {
+            "text": "Le Mont Mézenc"
+          },
+          {
+            "text": "Le Cantal"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "gf066",
+        "text": "Quelle île est surnommée « l'Île de Beauté » ?",
+        "seconds": 15,
+        "explication": "La Corse est la plus grande île de la France métropolitaine ; son point culminant est le Monte Cinto.",
+        "choices": [
+          {
+            "text": "Belle-Île"
+          },
+          {
+            "text": "Porquerolles"
+          },
+          {
+            "text": "La Corse"
+          },
+          {
+            "text": "La Sardaigne"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "gf067",
+        "text": "Quel département porte le numéro 33 ?",
+        "seconds": 15,
+        "explication": "La Gironde (33), région du vin de Bordeaux, est le plus grand département de France métropolitaine par sa superficie.",
+        "choices": [
+          {
+            "text": "Les Landes"
+          },
+          {
+            "text": "Le Lot"
+          },
+          {
+            "text": "La Gironde"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "gf068",
+        "text": "Lesquelles de ces villes sont dans le Nord de la France ?",
+        "seconds": 30,
+        "explication": "Lille, Dunkerque et Roubaix sont dans le Nord ; Perpignan, Nice et Ajaccio sont dans le Sud.",
+        "choices": [
+          {
+            "text": "Perpignan"
+          },
+          {
+            "text": "Nice"
+          },
+          {
+            "text": "Roubaix"
+          },
+          {
+            "text": "Lille"
+          },
+          {
+            "text": "Ajaccio"
+          },
+          {
+            "text": "Dunkerque"
+          }
+        ],
+        "correct": [
+          2,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "gf069",
+        "text": "Quel est le nom des gorges les plus célèbres de Provence ?",
+        "seconds": 12,
+        "explication": "Le Verdon, dans les Alpes-de-Haute-Provence, a creusé un canyon de calcaire jusqu'à 700 m de profondeur.",
+        "choices": [
+          {
+            "text": "Les gorges du Verdon"
+          },
+          {
+            "text": "Les gorges de l'Ardèche"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "gf070",
+        "text": "Quel pays minuscule est enclavé entre la France et l'Espagne ?",
+        "seconds": 15,
+        "explication": "La principauté d'Andorre, dans les Pyrénées, a deux coprinces : l'évêque d'Urgell et le président français.",
+        "choices": [
+          {
+            "text": "Andorre"
+          },
+          {
+            "text": "Liechtenstein"
+          },
+          {
+            "text": "Monaco"
+          },
+          {
+            "text": "Saint-Marin"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "gf071",
+        "text": "Quelle ville française est connue pour ses parfums ?",
+        "seconds": 15,
+        "explication": "Grasse est la capitale mondiale du parfum depuis le XVIIIe siècle, grâce à ses cultures de fleurs (jasmin, rose de mai).",
+        "choices": [
+          {
+            "text": "Albi"
+          },
+          {
+            "text": "Pau"
+          },
+          {
+            "text": "Nîmes"
+          },
+          {
+            "text": "Grasse"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "gf072",
+        "text": "Quelle ville est la capitale de Provence-Alpes-Côte d'Azur ?",
+        "seconds": 15,
+        "explication": "Marseille est la préfecture de la région PACA et du département des Bouches-du-Rhône.",
+        "choices": [
+          {
+            "text": "Nice"
+          },
+          {
+            "text": "Marseille"
+          },
+          {
+            "text": "Toulon"
+          },
+          {
+            "text": "Avignon"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "gf073",
+        "text": "Quelle est la capitale de la Normandie ?",
+        "seconds": 20,
+        "explication": "Rouen, capitale régionale, est célèbre pour son Gros-Horloge, sa cathédrale peinte par Monet et le souvenir de Jeanne d'Arc.",
+        "choices": [
+          {
+            "text": "Cherbourg"
+          },
+          {
+            "text": "Caen"
+          },
+          {
+            "text": "Rouen"
+          },
+          {
+            "text": "Le Havre"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "gf074",
+        "text": "Quel département compte la tour Eiffel et l'Arc de triomphe ?",
+        "seconds": 15,
+        "explication": "Paris est à la fois une ville, un département (75) et une collectivité à statut particulier.",
+        "choices": [
+          {
+            "text": "Paris"
+          },
+          {
+            "text": "Les Yvelines"
+          },
+          {
+            "text": "Le Val-de-Marne"
+          },
+          {
+            "text": "Les Hauts-de-Seine"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "gf075",
+        "text": "Lesquelles de ces régions bordent la Manche ?",
+        "seconds": 30,
+        "explication": "Normandie, Hauts-de-France et Bretagne ont une façade sur la Manche.",
+        "choices": [
+          {
+            "text": "Les Hauts-de-France"
+          },
+          {
+            "text": "L'Auvergne-Rhône-Alpes"
+          },
+          {
+            "text": "La Corse"
+          },
+          {
+            "text": "L'Occitanie"
+          },
+          {
+            "text": "La Normandie"
+          },
+          {
+            "text": "La Bretagne"
+          }
+        ],
+        "correct": [
+          0,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "gf076",
+        "text": "Dans quel quartier parisien se trouve la place des Vosges ?",
+        "seconds": 15,
+        "explication": "La place des Vosges, la plus ancienne place de Paris, a été inaugurée en 1612 ; Victor Hugo y a habité.",
+        "choices": [
+          {
+            "text": "Montmartre"
+          },
+          {
+            "text": "Le Quartier latin"
+          },
+          {
+            "text": "La Bastille"
+          },
+          {
+            "text": "Le Marais"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "gf077",
+        "text": "Quel vent souffle en Languedoc et en Roussillon ?",
+        "seconds": 20,
+        "explication": "La tramontane, qui descend des Pyrénées, souffle du nord-ouest vers la Méditerranée.",
+        "choices": [
+          {
+            "text": "Le mistral"
+          },
+          {
+            "text": "La tramontane"
+          },
+          {
+            "text": "La bise"
+          },
+          {
+            "text": "Le sirocco"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "gf078",
+        "text": "Quel département porte le numéro 59 ?",
+        "seconds": 15,
+        "explication": "Le Nord (59) est l'un des départements les plus peuplés de métropole ; sa préfecture est Lille.",
+        "choices": [
+          {
+            "text": "Le Nord"
+          },
+          {
+            "text": "L'Aisne"
+          },
+          {
+            "text": "Le Pas-de-Calais"
+          },
+          {
+            "text": "La Somme"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "gf079",
+        "text": "Quel ingénieur a creusé le canal du Midi au XVIIe siècle ?",
+        "seconds": 15,
+        "explication": "Le canal du Midi, relie la Garonne à la Méditerranée ; il est inscrit à l'Unesco depuis 1996.",
+        "choices": [
+          {
+            "text": "Colbert"
+          },
+          {
+            "text": "Vauban"
+          },
+          {
+            "text": "Pierre-Paul Riquet"
+          },
+          {
+            "text": "Gustave Eiffel"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "gf080",
+        "text": "Lesquelles de ces villes sont des ports ?",
+        "seconds": 30,
+        "explication": "Marseille, Le Havre et Dunkerque sont des ports ; Dijon, Limoges et Clermont-Ferrand sont à l'intérieur des terres.",
+        "choices": [
+          {
+            "text": "Dunkerque"
+          },
+          {
+            "text": "Marseille"
+          },
+          {
+            "text": "Limoges"
+          },
+          {
+            "text": "Clermont-Ferrand"
+          },
+          {
+            "text": "Dijon"
+          },
+          {
+            "text": "Le Havre"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "gf081",
+        "text": "Quelle ville française est le plus grand port de la Méditerranée ?",
+        "seconds": 20,
+        "explication": "Marseille-Fos est le premier port de France pour le trafic total de marchandises, avec les installations de Fos-sur-Mer.",
+        "choices": [
+          {
+            "text": "Toulon"
+          },
+          {
+            "text": "Nice"
+          },
+          {
+            "text": "Sète"
+          },
+          {
+            "text": "Marseille"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "gf082",
+        "text": "Dans quelle région se trouve le pont du Gard ?",
+        "seconds": 15,
+        "explication": "Le pont du Gard, haut de 49 m, a été construit au Ier siècle pour amener l'eau à Nîmes ; il est dans le Gard, en Occitanie.",
+        "choices": [
+          {
+            "text": "L'Occitanie"
+          },
+          {
+            "text": "La Corse"
+          },
+          {
+            "text": "La Provence"
+          },
+          {
+            "text": "La Bretagne"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "gf083",
+        "text": "Quel vent froid et sec souffle dans la vallée du Rhône ?",
+        "seconds": 15,
+        "explication": "Le mistral peut dépasser les 100 km/h en Provence ; il est connu pour son ciel dégagé et sa fraîcheur.",
+        "choices": [
+          {
+            "text": "Le foehn"
+          },
+          {
+            "text": "Le mistral"
+          },
+          {
+            "text": "La tramontane"
+          },
+          {
+            "text": "Le sirocco"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "gf084",
+        "text": "Lesquelles de ces îles sont françaises ?",
+        "seconds": 30,
+        "explication": "Ouessant, Porquerolles et Ré sont françaises ; Capri est italienne, Majorque espagnole, l'île d'Elbe italienne.",
+        "choices": [
+          {
+            "text": "Ouessant"
+          },
+          {
+            "text": "Majorque"
+          },
+          {
+            "text": "Ré"
+          },
+          {
+            "text": "Capri"
+          },
+          {
+            "text": "Porquerolles"
+          },
+          {
+            "text": "Elbe"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "gf085",
+        "text": "Quelle ville est la préfecture de la Marne ?",
+        "seconds": 20,
+        "explication": "Reims est la plus grande ville de la Marne, mais la préfecture est Châlons-en-Champagne.",
+        "choices": [
+          {
+            "text": "Reims"
+          },
+          {
+            "text": "Troyes"
+          },
+          {
+            "text": "Épernay"
+          },
+          {
+            "text": "Châlons-en-Champagne"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "gf086",
+        "text": "Dans quelle région se trouvent Dijon et Beaune, capitales du vin ?",
+        "seconds": 20,
+        "explication": "Dijon et Beaune sont au cœur des vignobles de Bourgogne ; Beaune organise chaque année la célèbre vente des vins des Hospices.",
+        "choices": [
+          {
+            "text": "Hauts-de-France"
+          },
+          {
+            "text": "La Bretagne"
+          },
+          {
+            "text": "La Bourgogne-Franche-Comté"
+          },
+          {
+            "text": "La Normandie"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "gf087",
+        "text": "Quelle ville est la capitale de la région Occitanie ?",
+        "seconds": 15,
+        "explication": "Toulouse, préfecture de la région Occitanie, est la capitale de l'aéronautique avec Airbus.",
+        "choices": [
+          {
+            "text": "Perpignan"
+          },
+          {
+            "text": "Montpellier"
+          },
+          {
+            "text": "Nîmes"
+          },
+          {
+            "text": "Toulouse"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "gf088",
+        "text": "Lesquelles de ces régions sont en France métropolitaine ?",
+        "seconds": 30,
+        "explication": "Bretagne, Normandie et Corse sont des régions de métropole ; Guyane, La Réunion et Martinique sont d'outre-mer.",
+        "choices": [
+          {
+            "text": "La Martinique"
+          },
+          {
+            "text": "La Bretagne"
+          },
+          {
+            "text": "La Corse"
+          },
+          {
+            "text": "La Réunion"
+          },
+          {
+            "text": "La Normandie"
+          },
+          {
+            "text": "La Guyane"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "gf089",
+        "text": "Lesquels de ces massifs sont en France ?",
+        "seconds": 30,
+        "explication": "Alpes, Pyrénées et Vosges sont des massifs français ; Carpates, Apennins et Balkans sont ailleurs en Europe.",
+        "choices": [
+          {
+            "text": "Les Balkans"
+          },
+          {
+            "text": "Les Alpes"
+          },
+          {
+            "text": "Les Carpates"
+          },
+          {
+            "text": "Les Vosges"
+          },
+          {
+            "text": "Les Pyrénées"
+          },
+          {
+            "text": "Les Apennins"
+          }
+        ],
+        "correct": [
+          1,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "gf090",
+        "text": "Quel département d'outre-mer se trouve en Amérique du Sud ?",
+        "seconds": 15,
+        "explication": "La Guyane est située au nord du Brésil ; elle abrite le Centre spatial guyanais de Kourou, d'où partent les fusées européennes.",
+        "choices": [
+          {
+            "text": "La Guadeloupe"
+          },
+          {
+            "text": "La Guyane"
+          },
+          {
+            "text": "La Martinique"
+          },
+          {
+            "text": "Mayotte"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "gf091",
+        "text": "Lesquels de ces volcans sont en France ?",
+        "seconds": 30,
+        "explication": "Puy de Dôme, montagne Pelée et piton de la Fournaise sont français ; l'Etna, le Vésuve et le Stromboli sont italiens.",
+        "choices": [
+          {
+            "text": "Le puy de Dôme"
+          },
+          {
+            "text": "L'Etna"
+          },
+          {
+            "text": "Le Stromboli"
+          },
+          {
+            "text": "La montagne Pelée"
+          },
+          {
+            "text": "Le Vésuve"
+          },
+          {
+            "text": "Le piton de la Fournaise"
+          }
+        ],
+        "correct": [
+          0,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "gf092",
+        "text": "Lesquels de ces sites sont inscrits au patrimoine mondial de l'Unesco en France ?",
+        "seconds": 30,
+        "explication": "Mont-Saint-Michel, canal du Midi et Cité de Carcassonne sont à l'Unesco ; les trois autres sont à l'étranger.",
+        "choices": [
+          {
+            "text": "Le Mont-Saint-Michel"
+          },
+          {
+            "text": "La Cité de Carcassonne"
+          },
+          {
+            "text": "Le Colisée"
+          },
+          {
+            "text": "L'Alhambra"
+          },
+          {
+            "text": "Stonehenge"
+          },
+          {
+            "text": "Le canal du Midi"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "gf093",
+        "text": "Quel département porte le numéro 29 ?",
+        "seconds": 20,
+        "explication": "Le Finistère, dont le nom vient du latin « finis terrae » (fin de la terre), est le département le plus à l'ouest.",
+        "choices": [
+          {
+            "text": "Le Finistère"
+          },
+          {
+            "text": "Le Morbihan"
+          },
+          {
+            "text": "L'Ille-et-Vilaine"
+          },
+          {
+            "text": "Les Côtes-d'Armor"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "gf094",
+        "text": "Quel gouffre vertigineux se trouve dans le Lot ?",
+        "seconds": 15,
+        "explication": "Le gouffre de Padirac a 75 m de profondeur ; on y parcourt en barque une rivière souterraine.",
+        "choices": [
+          {
+            "text": "Le gouffre de Lombrives"
+          },
+          {
+            "text": "La grotte de Lascaux"
+          },
+          {
+            "text": "Le gouffre de Padirac"
+          },
+          {
+            "text": "Les grottes de Bétharram"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "gf095",
+        "text": "Quel lieu est le point de départ du 0 km des routes de France ?",
+        "seconds": 15,
+        "explication": "Une plaque de bronze sur le parvis de Notre-Dame, à Paris, indique le « point zéro » des routes de France.",
+        "choices": [
+          {
+            "text": "La place de la République"
+          },
+          {
+            "text": "L'Arc de triomphe"
+          },
+          {
+            "text": "La tour Eiffel"
+          },
+          {
+            "text": "Le parvis de Notre-Dame"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "gf096",
+        "text": "Lesquelles de ces villes sont traversées par la Loire ?",
+        "seconds": 30,
+        "explication": "La Loire traverse Nantes, Orléans et Tours ; Lyon est sur le Rhône, Bordeaux et Toulouse sur la Garonne.",
+        "choices": [
+          {
+            "text": "Tours"
+          },
+          {
+            "text": "Nantes"
+          },
+          {
+            "text": "Orléans"
+          },
+          {
+            "text": "Toulouse"
+          },
+          {
+            "text": "Lyon"
+          },
+          {
+            "text": "Bordeaux"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "multiple": true
+      },
+      {
+        "id": "gf097",
+        "text": "Quelle ville est la préfecture de l'Isère ?",
+        "seconds": 12,
+        "explication": "Grenoble, au pied du Vercors et de la Chartreuse, est surnommée la « capitale des Alpes ».",
+        "choices": [
+          {
+            "text": "Annecy"
+          },
+          {
+            "text": "Grenoble"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "gf098",
+        "text": "Lesquelles de ces villes sont dans le Sud de la France ?",
+        "seconds": 30,
+        "explication": "Perpignan, Nice et Montpellier sont dans le Sud ; Lille, Rouen et Amiens sont dans le nord du pays.",
+        "choices": [
+          {
+            "text": "Rouen"
+          },
+          {
+            "text": "Perpignan"
+          },
+          {
+            "text": "Nice"
+          },
+          {
+            "text": "Lille"
+          },
+          {
+            "text": "Amiens"
+          },
+          {
+            "text": "Montpellier"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "gf099",
+        "text": "Quel pays est voisin de la France au sud-est, au-delà des Alpes ?",
+        "seconds": 15,
+        "explication": "La frontière franco-italienne suit la crête des Alpes ; le tunnel du Fréjus et celui du Mont-Blanc relient les deux pays.",
+        "choices": [
+          {
+            "text": "La Slovénie"
+          },
+          {
+            "text": "L'Italie"
+          },
+          {
+            "text": "Monaco"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "gf100",
+        "text": "Lesquels de ces climats existent en France métropolitaine ?",
+        "seconds": 30,
+        "explication": "Les climats océanique, méditerranéen, continental et montagnard se partagent la métropole ; les climats équatorial, désertique et polaire n'existent pas.",
+        "choices": [
+          {
+            "text": "Désertique"
+          },
+          {
+            "text": "Polaire"
+          },
+          {
+            "text": "Équatorial"
+          },
+          {
+            "text": "Montagnard"
+          },
+          {
+            "text": "Océanique"
+          },
+          {
+            "text": "Méditerranéen"
+          }
+        ],
+        "correct": [
+          3,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "gf101",
+        "text": "Quelle ville est la capitale des Gaules ?",
+        "seconds": 20,
+        "explication": "Fondée en 43 av. J.-C. sous le nom de Lugdunum, Lyon était la capitale des Trois Gaules à l'époque romaine.",
+        "choices": [
+          {
+            "text": "Marseille"
+          },
+          {
+            "text": "Lyon"
+          },
+          {
+            "text": "Paris"
+          },
+          {
+            "text": "Bordeaux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "gf102",
+        "text": "Lesquels de ces mots désignent des types de paysage de France ?",
+        "seconds": 30,
+        "explication": "Causses, garrigue et bocage sont des paysages français ; toundra, savane et fjord sont ailleurs.",
+        "choices": [
+          {
+            "text": "Une garrigue"
+          },
+          {
+            "text": "Un fjord"
+          },
+          {
+            "text": "Un causse"
+          },
+          {
+            "text": "Une savane"
+          },
+          {
+            "text": "Une toundra"
+          },
+          {
+            "text": "Un bocage"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "gf103",
+        "text": "Lesquelles de ces villes sont sur la côte méditerranéenne ?",
+        "seconds": 30,
+        "explication": "Marseille, Nice et Toulon sont sur la Méditerranée ; Bordeaux et Nantes touchent l'Atlantique de loin, Lille est dans le Nord.",
+        "choices": [
+          {
+            "text": "Lille"
+          },
+          {
+            "text": "Toulon"
+          },
+          {
+            "text": "Bordeaux"
+          },
+          {
+            "text": "Marseille"
+          },
+          {
+            "text": "Nice"
+          },
+          {
+            "text": "Nantes"
+          }
+        ],
+        "correct": [
+          1,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "gf104",
+        "text": "Quel massif sépare la France de la Suisse, au nord de Genève ?",
+        "seconds": 15,
+        "explication": "Le Jura, qui a donné son nom à une période géologique, est une chaîne de moyenne montagne couverte de forêts de sapins.",
+        "choices": [
+          {
+            "text": "Le Jura"
+          },
+          {
+            "text": "Les Vosges"
+          },
+          {
+            "text": "Le Massif central"
+          },
+          {
+            "text": "Les Alpes"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "gf105",
+        "text": "Quelle ville est la préfecture du Finistère ?",
+        "seconds": 20,
+        "explication": "Quimper est la préfecture du Finistère ; Brest, plus grande, n'est pas la préfecture.",
+        "choices": [
+          {
+            "text": "Lorient"
+          },
+          {
+            "text": "Morlaix"
+          },
+          {
+            "text": "Quimper"
+          },
+          {
+            "text": "Brest"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "gf106",
+        "text": "Dans quelle mer se trouve Dunkerque ?",
+        "seconds": 15,
+        "explication": "Dunkerque est un port de la mer du Nord, à quelques kilomètres de la frontière belge.",
+        "choices": [
+          {
+            "text": "La Manche"
+          },
+          {
+            "text": "La Baltique"
+          },
+          {
+            "text": "La mer du Nord"
+          },
+          {
+            "text": "L'océan Atlantique"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "gf107",
+        "text": "Quel numéro de département correspond à Paris ?",
+        "seconds": 15,
+        "explication": "Le 75 est le numéro de Paris. À l'origine, les numéros suivent l'ordre alphabétique des départements.",
+        "choices": [
+          {
+            "text": "13"
+          },
+          {
+            "text": "75"
+          },
+          {
+            "text": "69"
+          },
+          {
+            "text": "92"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "gf108",
+        "text": "Quelle dune est l'une des plus hautes d'Europe, près d'Arcachon ?",
+        "seconds": 15,
+        "explication": "La dune du Pilat, haute de plus de 100 m, avance lentement vers les terres en déplaçant du sable chaque année.",
+        "choices": [
+          {
+            "text": "La dune de Wissant"
+          },
+          {
+            "text": "La dune de Nida"
+          },
+          {
+            "text": "La dune de Merlimont"
+          },
+          {
+            "text": "La dune du Pilat"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "gf109",
+        "text": "Quelle est la préfecture de la Bretagne ?",
+        "seconds": 20,
+        "explication": "Rennes est la capitale de la région Bretagne et la préfecture d'Ille-et-Vilaine.",
+        "choices": [
+          {
+            "text": "Rennes"
+          },
+          {
+            "text": "Nantes"
+          },
+          {
+            "text": "Brest"
+          },
+          {
+            "text": "Quimper"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "gf110",
+        "text": "Quelles îles françaises sont situées dans la Manche, près de la Normandie ?",
+        "seconds": 20,
+        "explication": "L'archipel de Chausey, entre Granville et Jersey, est célèbre pour son granit et ses grandes marées.",
+        "choices": [
+          {
+            "text": "Les îles Chausey"
+          },
+          {
+            "text": "Les îles de Lérins"
+          },
+          {
+            "text": "Les îles Glénan"
+          },
+          {
+            "text": "Les îles d'Hyères"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "gf111",
+        "text": "Lesquelles de ces régions n'ont pas de façade maritime ?",
+        "seconds": 30,
+        "explication": "Auvergne-Rhône-Alpes, Bourgogne-Franche-Comté et Centre-Val de Loire sont à l'intérieur des terres.",
+        "choices": [
+          {
+            "text": "Corse"
+          },
+          {
+            "text": "Bretagne"
+          },
+          {
+            "text": "Centre-Val de Loire"
+          },
+          {
+            "text": "Auvergne-Rhône-Alpes"
+          },
+          {
+            "text": "Bourgogne-Franche-Comté"
+          },
+          {
+            "text": "Normandie"
+          }
+        ],
+        "correct": [
+          2,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "gf112",
+        "text": "Quel fleuve forme une partie de la frontière entre la France et l'Allemagne ?",
+        "seconds": 20,
+        "explication": "Le Rhin sépare l'Alsace du pays de Bade, et Strasbourg est la grande ville française de la rive gauche.",
+        "choices": [
+          {
+            "text": "Le Danube"
+          },
+          {
+            "text": "La Moselle"
+          },
+          {
+            "text": "Le Rhin"
+          },
+          {
+            "text": "La Meuse"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "gf113",
+        "text": "Dans quelle région se trouve Strasbourg ?",
+        "seconds": 20,
+        "explication": "Strasbourg est la capitale du Grand Est, région née en 2016 de la fusion de l'Alsace, de la Lorraine et de Champagne-Ardenne.",
+        "choices": [
+          {
+            "text": "Bourgogne-Franche-Comté"
+          },
+          {
+            "text": "Île-de-France"
+          },
+          {
+            "text": "Hauts-de-France"
+          },
+          {
+            "text": "Grand Est"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "gf114",
+        "text": "Quel est le plus petit département de France métropolitaine par la superficie ?",
+        "seconds": 20,
+        "explication": "Paris (105 km²) est le plus petit département de la métropole, devant les Hauts-de-Seine.",
+        "choices": [
+          {
+            "text": "Le Val-de-Marne"
+          },
+          {
+            "text": "Paris"
+          },
+          {
+            "text": "Les Hauts-de-Seine"
+          },
+          {
+            "text": "Le Territoire de Belfort"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "gf115",
+        "text": "Quelle ville est le chef-lieu de la région Auvergne-Rhône-Alpes ?",
+        "seconds": 15,
+        "explication": "Lyon est la préfecture du Rhône et de la région.",
+        "choices": [
+          {
+            "text": "Clermont-Ferrand"
+          },
+          {
+            "text": "Saint-Étienne"
+          },
+          {
+            "text": "Lyon"
+          },
+          {
+            "text": "Grenoble"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "gf116",
+        "text": "Dans quel océan se trouve la Polynésie française ?",
+        "seconds": 15,
+        "explication": "La Polynésie française regroupe plus de cent îles, dont Tahiti, Bora-Bora et les Marquises.",
+        "choices": [
+          {
+            "text": "L'océan Pacifique"
+          },
+          {
+            "text": "L'océan Arctique"
+          },
+          {
+            "text": "L'océan Indien"
+          },
+          {
+            "text": "L'océan Atlantique"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "gf117",
+        "text": "Quel fleuve traverse Toulouse et Bordeaux ?",
+        "seconds": 20,
+        "explication": "La Garonne, issue des Pyrénées, forme à Bec d'Ambès la Gironde en rejoignant la Dordogne.",
+        "choices": [
+          {
+            "text": "La Dordogne"
+          },
+          {
+            "text": "La Garonne"
+          },
+          {
+            "text": "La Loire"
+          },
+          {
+            "text": "La Charente"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "gf118",
+        "text": "Quel port est le premier de France pour les conteneurs, sur la Manche ?",
+        "seconds": 20,
+        "explication": "Le Havre, à l'embouchure de la Seine, est le premier port français pour les conteneurs ; sa reconstruction est due à Auguste Perret.",
+        "choices": [
+          {
+            "text": "Calais"
+          },
+          {
+            "text": "Cherbourg"
+          },
+          {
+            "text": "Dunkerque"
+          },
+          {
+            "text": "Le Havre"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "gf119",
+        "text": "Quelle ville est la capitale de la région Hauts-de-France ?",
+        "seconds": 15,
+        "explication": "Lille est la préfecture du Nord et de la région Hauts-de-France ; la vieille ville a conservé de nombreux bâtiments flamands.",
+        "choices": [
+          {
+            "text": "Calais"
+          },
+          {
+            "text": "Lille"
+          },
+          {
+            "text": "Roubaix"
+          },
+          {
+            "text": "Amiens"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "gf120",
+        "text": "Pourquoi surnomme-t-on la France métropolitaine « l'Hexagone » ?",
+        "seconds": 15,
+        "explication": "Le contour de la France métropolitaine évoque grossièrement un polygone à six côtés : trois côtés maritimes et trois frontières terrestres.",
+        "choices": [
+          {
+            "text": "Pour ses six fleuves"
+          },
+          {
+            "text": "Pour ses six pays voisins"
+          },
+          {
+            "text": "Pour ses six régions"
+          },
+          {
+            "text": "Pour sa forme"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      }
+    ]
+  },
+  {
     "id": "geographie-monde",
     "name": "Géographie du monde",
     "emoji": "🌍",
@@ -38598,7 +50319,7 @@ export const GENERATED_THEMES: Theme[] = [
     "questions": [
       {
         "id": "gm01",
-        "text": "Le Nil se jette dans la mer Méditerranée.",
+        "text": "Le Nil se jette dans la mer Rouge.",
         "seconds": 10,
         "explication": "Le Nil coule vers le nord sur environ 6 650 km et se jette dans la Méditerranée en formant un vaste delta, près d'Alexandrie.",
         "choices": [
@@ -38610,7 +50331,7 @@ export const GENERATED_THEMES: Theme[] = [
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -38944,14 +50665,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "La capitale turque est Ankara, choisie en 1923 par Atatürk. Istanbul est la plus grande ville mais n'est plus capitale depuis la fin de l'Empire ottoman.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -39697,14 +51418,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Le Sahara couvre environ 9 millions de km². Seuls l'Antarctique et l'Arctique, deux déserts froids, sont plus vastes.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -40459,14 +52180,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Le Canada couvre environ 9,98 millions de km², contre 9,83 millions pour les États-Unis, eaux intérieures comprises.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -41665,14 +53386,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "L'Islande est à cheval sur la dorsale médio-atlantique, où les plaques s'écartent : d'où ses nombreux volcans et geysers.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -41682,14 +53403,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "La Suisse n'est pas membre de l'UE. Elle est liée à elle par des accords bilatéraux et fait partie de l'espace Schengen.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -42473,6 +54194,2947 @@ export const GENERATED_THEMES: Theme[] = [
     ]
   },
   {
+    "id": "harry-potter-fantasy",
+    "name": "Harry Potter et fantasy",
+    "emoji": "🧙",
+    "hue": 275,
+    "category": "Culture et loisirs",
+    "questions": [
+      {
+        "id": "hp001",
+        "text": "Quel objet attribue les élèves à une maison ?",
+        "seconds": 20,
+        "explication": "Le Choixpeau magique, ancien chapeau de Godric Gryffondor, analyse le caractère de chaque nouvel élève.",
+        "choices": [
+          {
+            "text": "Le Choixpeau magique"
+          },
+          {
+            "text": "La Pensine"
+          },
+          {
+            "text": "La Coupe de feu"
+          },
+          {
+            "text": "Le Miroir du Riséd"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hp002",
+        "text": "Quelle balle l'attrapeur doit-il capturer au Quidditch ?",
+        "seconds": 15,
+        "explication": "Le Vif d'or est une petite balle dorée très rapide : l'attraper met fin au match et rapporte 150 points à l'équipe.",
+        "choices": [
+          {
+            "text": "Le Vif d'or"
+          },
+          {
+            "text": "Le Vif argenté"
+          },
+          {
+            "text": "Le Souafle"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hp003",
+        "text": "Quel personnage est un archer elfe de la Communauté ?",
+        "seconds": 15,
+        "explication": "Legolas, prince elfe de la Forêt noire, est un archer très précis et ami du nain Gimli.",
+        "choices": [
+          {
+            "text": "Boromir"
+          },
+          {
+            "text": "Legolas"
+          },
+          {
+            "text": "Gimli"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "hp004",
+        "text": "Qui est la meilleure amie de Harry et de Ron ?",
+        "seconds": 15,
+        "explication": "Hermione, née de parents moldus, est la meilleure élève de sa promotion et cumule de nombreuses options de cours.",
+        "choices": [
+          {
+            "text": "Luna Lovegood"
+          },
+          {
+            "text": "Hermione Granger"
+          },
+          {
+            "text": "Cho Chang"
+          },
+          {
+            "text": "Ginny Weasley"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "hp005",
+        "text": "Quelle boisson sucrée est célèbre à Pré-au-Lard ?",
+        "seconds": 20,
+        "explication": "La Bièraubeurre se sert chaude au pub des Trois Balais, à Pré-au-Lard, seul village entièrement peuplé de sorciers de Grande-Bretagne.",
+        "choices": [
+          {
+            "text": "Le Polynectar"
+          },
+          {
+            "text": "Le Felix Felicis"
+          },
+          {
+            "text": "Le Veritaserum"
+          },
+          {
+            "text": "La Bièraubeurre"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "hp006",
+        "text": "Quel lion règne sur le monde de Narnia ?",
+        "seconds": 15,
+        "explication": "Aslan, lion qui meurt et ressuscite, rappelle un symbole chrétien. C.S. Lewis avait imaginé son Narnia en 1950.",
+        "choices": [
+          {
+            "text": "Mufasa"
+          },
+          {
+            "text": "Simba"
+          },
+          {
+            "text": "Aslan"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "hp007",
+        "text": "Quel tournoi a lieu dans « La Coupe de feu » ?",
+        "seconds": 15,
+        "explication": "Trois écoles de magie (Poudlard, Beauxbâtons, Durmstrang) s'y affrontent, chacune avec un champion. Harry s'y retrouve engagé malgré lui.",
+        "choices": [
+          {
+            "text": "Le Bal d'Hiver"
+          },
+          {
+            "text": "Le Duel des Mages"
+          },
+          {
+            "text": "Le Tournoi des Trois Sorciers"
+          },
+          {
+            "text": "Le Tournoi de Quidditch"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "hp008",
+        "text": "Quelle maison est symbolisée par le serpent ?",
+        "seconds": 15,
+        "explication": "Serpentard, fondée par Salazar Serpentard, a pour couleurs le vert et l'argent. Beaucoup de mages noirs en sont issus.",
+        "choices": [
+          {
+            "text": "Serdaigle"
+          },
+          {
+            "text": "Poufsouffle"
+          },
+          {
+            "text": "Gryffondor"
+          },
+          {
+            "text": "Serpentard"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "hp009",
+        "text": "Quel animal fabuleux renaît de ses cendres ?",
+        "seconds": 20,
+        "explication": "Fumseck, le phénix de Dumbledore, ressuscite en brûlant ; ses larmes soignent les blessures.",
+        "choices": [
+          {
+            "text": "Le griffon"
+          },
+          {
+            "text": "Le phénix"
+          },
+          {
+            "text": "Le dragon"
+          },
+          {
+            "text": "La licorne"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "hp010",
+        "text": "Quelle devise est celle de la maison Stark ?",
+        "seconds": 15,
+        "explication": "« L'hiver vient » annonce l'arrivée d'une longue saison très froide, annonçant aussi les Marcheurs blancs.",
+        "choices": [
+          {
+            "text": "L'hiver vient"
+          },
+          {
+            "text": "Nous ne semons pas"
+          },
+          {
+            "text": "Entendez-moi rugir"
+          },
+          {
+            "text": "Feu et sang"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hp011",
+        "text": "Lesquels de ces élèves sont à Gryffondor ?",
+        "seconds": 30,
+        "explication": "Harry, Ron et Hermione sont à Gryffondor ; Draco est à Serpentard, Luna à Serdaigle, Cédric à Poufsouffle.",
+        "choices": [
+          {
+            "text": "Harry Potter"
+          },
+          {
+            "text": "Hermione Granger"
+          },
+          {
+            "text": "Ron Weasley"
+          },
+          {
+            "text": "Draco Malefoy"
+          },
+          {
+            "text": "Luna Lovegood"
+          },
+          {
+            "text": "Cédric Diggory"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "multiple": true
+      },
+      {
+        "id": "hp012",
+        "text": "Quel sport se pratique sur des balais volants ?",
+        "seconds": 15,
+        "explication": "Le Quidditch se joue à sept joueurs par équipe ; l'objectif principal est d'attraper le Vif d'or, qui rapporte 150 points.",
+        "choices": [
+          {
+            "text": "Le Gobstones"
+          },
+          {
+            "text": "Le Boulabalais"
+          },
+          {
+            "text": "Le Quidditch"
+          },
+          {
+            "text": "Le Poudlardball"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "hp013",
+        "text": "De quel dieu est fils Percy Jackson ?",
+        "seconds": 20,
+        "explication": "Percy Jackson est le fils de Poséidon et d'une mortelle ; la saga de Rick Riordan mêle mythologie et aventure.",
+        "choices": [
+          {
+            "text": "Arès"
+          },
+          {
+            "text": "Poséidon"
+          },
+          {
+            "text": "Hadès"
+          },
+          {
+            "text": "Zeus"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "hp014",
+        "text": "Lesquels de ces films sont adaptés de romans de fantasy ?",
+        "seconds": 30,
+        "explication": "Narnia, Eragon et Le Hobbit sont adaptés de romans de fantasy ; les autres sont des films de science-fiction.",
+        "choices": [
+          {
+            "text": "Avatar"
+          },
+          {
+            "text": "Matrix"
+          },
+          {
+            "text": "Le Hobbit"
+          },
+          {
+            "text": "Le Monde de Narnia"
+          },
+          {
+            "text": "Eragon"
+          },
+          {
+            "text": "Star Wars"
+          }
+        ],
+        "correct": [
+          2,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "hp015",
+        "text": "Comment les enfants accèdent-ils à Narnia dans le premier tome ?",
+        "seconds": 15,
+        "explication": "Lucy découvre un monde enneigé de l'autre côté du fond d'une armoire.",
+        "choices": [
+          {
+            "text": "Par un puits"
+          },
+          {
+            "text": "Par un miroir"
+          },
+          {
+            "text": "Par une armoire"
+          },
+          {
+            "text": "Par un tableau"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "hp016",
+        "text": "Quel est le nom de l'épée du roi Arthur ?",
+        "seconds": 15,
+        "explication": "Excalibur est l'épée du roi Arthur ; Durandal est celle de Roland, et Andúril celle d'Aragorn, dans « Le Seigneur des anneaux ».",
+        "choices": [
+          {
+            "text": "Excalibur"
+          },
+          {
+            "text": "Andúril"
+          },
+          {
+            "text": "Glaive"
+          },
+          {
+            "text": "Durandal"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hp017",
+        "text": "Quel acteur joue Gandalf dans les films de Peter Jackson ?",
+        "seconds": 12,
+        "explication": "Ian McKellen interprète Gandalf le Gris puis le Blanc, dans la trilogie du « Seigneur des anneaux ».",
+        "choices": [
+          {
+            "text": "Orlando Bloom"
+          },
+          {
+            "text": "Ian McKellen"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "hp018",
+        "text": "Quel est le titre du dernier tome de la saga « Harry Potter » ?",
+        "seconds": 15,
+        "explication": "Le septième et dernier tome, paru en 2007, est divisé en deux films pour le cinéma.",
+        "choices": [
+          {
+            "text": "L'Ordre du phénix"
+          },
+          {
+            "text": "La Coupe de feu"
+          },
+          {
+            "text": "Le Prince de Sang-Mêlé"
+          },
+          {
+            "text": "Les Reliques de la Mort"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "hp019",
+        "text": "Quel animal représente la maison Poufsouffle ?",
+        "seconds": 15,
+        "explication": "Poufsouffle valorise la loyauté, le travail et la justice. Son emblème est le blaireau jaune et noir.",
+        "choices": [
+          {
+            "text": "Un hibou"
+          },
+          {
+            "text": "Un renard"
+          },
+          {
+            "text": "Un dragon"
+          },
+          {
+            "text": "Un blaireau"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "hp020",
+        "text": "Qui est le seigneur maléfique du « Seigneur des anneaux » ?",
+        "seconds": 15,
+        "explication": "Sauron forge l'Anneau unique pour dominer tous les peuples de la Terre du Milieu.",
+        "choices": [
+          {
+            "text": "Sauron"
+          },
+          {
+            "text": "Smaug"
+          },
+          {
+            "text": "Saroumane"
+          },
+          {
+            "text": "Morgoth"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hp021",
+        "text": "Quelle maison a pour emblème un loup ?",
+        "seconds": 20,
+        "explication": "Les Stark règnent sur le Nord depuis Winterfell et ont pour emblème un loup-garou gris.",
+        "choices": [
+          {
+            "text": "Greyjoy"
+          },
+          {
+            "text": "Stark"
+          },
+          {
+            "text": "Tyrell"
+          },
+          {
+            "text": "Lannister"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "hp022",
+        "text": "Lesquelles de ces matières sont enseignées à Poudlard ?",
+        "seconds": 30,
+        "explication": "Les élèves de Poudlard étudient Potions, Métamorphose et Sortilèges, entre autres cours.",
+        "choices": [
+          {
+            "text": "Mathématiques"
+          },
+          {
+            "text": "Métamorphose"
+          },
+          {
+            "text": "Potions"
+          },
+          {
+            "text": "Droit"
+          },
+          {
+            "text": "Alchimie"
+          },
+          {
+            "text": "Sortilèges"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "hp023",
+        "text": "Lesquelles de ces créatures sont des dragons célèbres ?",
+        "seconds": 30,
+        "explication": "Smaug (Le Hobbit), Saphira (Eragon) et Drogon (Game of Thrones) sont des dragons ; Aslan est un lion, Gollum un hobbit et Fumseck un phénix.",
+        "choices": [
+          {
+            "text": "Smaug"
+          },
+          {
+            "text": "Gollum"
+          },
+          {
+            "text": "Drogon"
+          },
+          {
+            "text": "Saphira"
+          },
+          {
+            "text": "Fumseck"
+          },
+          {
+            "text": "Aslan"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "hp024",
+        "text": "Lesquels de ces jeux sont inventés dans la fiction ?",
+        "seconds": 25,
+        "explication": "Le Quidditch et les Gobstones viennent de l'univers de Harry Potter ; le lacrosse et le squash sont de vrais sports.",
+        "choices": [
+          {
+            "text": "Le Gobstones"
+          },
+          {
+            "text": "Le Quidditch"
+          },
+          {
+            "text": "Le Lacrosse"
+          },
+          {
+            "text": "Le Squash"
+          }
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "multiple": true
+      },
+      {
+        "id": "hp025",
+        "text": "Quel professeur de défense contre les forces du mal est un loup-garou ?",
+        "seconds": 20,
+        "explication": "Remus Lupin, professeur dans le troisième tome, se transforme à chaque pleine lune et prend la potion Tue-Loup pour se contrôler.",
+        "choices": [
+          {
+            "text": "Gilderoy Lockhart"
+          },
+          {
+            "text": "Quirinus Quirrell"
+          },
+          {
+            "text": "Remus Lupin"
+          },
+          {
+            "text": "Alastor Maugrey"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "hp026",
+        "text": "Quelle créature est Gimli ?",
+        "seconds": 12,
+        "explication": "Gimli, fils de Glóin, est un guerrier nain à la hache et l'ami d'un elfe, Legolas, ce qui est exceptionnel pour deux peuples en conflit.",
+        "choices": [
+          {
+            "text": "Un nain"
+          },
+          {
+            "text": "Un hobbit"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hp027",
+        "text": "Quelle langue est parlée par les Dothraki dans « Game of Thrones » ?",
+        "seconds": 20,
+        "explication": "Le dothraki a été créé par le linguiste David Peterson pour la série, tout comme le haut valyrien.",
+        "choices": [
+          {
+            "text": "Le sindarin"
+          },
+          {
+            "text": "Le dothraki"
+          },
+          {
+            "text": "Le klingon"
+          },
+          {
+            "text": "Le valyrien"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "hp028",
+        "text": "Quel animal prend la forme du Patronus de Harry ?",
+        "seconds": 12,
+        "explication": "Le Patronus de Harry a la forme d'un cerf, comme l'animagus de son père James. Le Patronus de Rogue est une biche.",
+        "choices": [
+          {
+            "text": "Un aigle"
+          },
+          {
+            "text": "Un cerf"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "hp029",
+        "text": "Quel est le nom du pays de l'école Beauxbâtons ?",
+        "seconds": 20,
+        "explication": "Dans la saga, l'académie de magie Beauxbâtons est située en France. Durmstrang, elle, est dans le nord de l'Europe.",
+        "choices": [
+          {
+            "text": "La Belgique"
+          },
+          {
+            "text": "Le Canada"
+          },
+          {
+            "text": "L'Italie"
+          },
+          {
+            "text": "La France"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "hp030",
+        "text": "Qui a fondé la maison Gryffondor ?",
+        "seconds": 15,
+        "explication": "Godric Gryffondor est l'un des quatre fondateurs. Son épée apparaît dans la Chambre des secrets.",
+        "choices": [
+          {
+            "text": "Godric Gryffondor"
+          },
+          {
+            "text": "Rowena Serdaigle"
+          },
+          {
+            "text": "Salazar Serpentard"
+          },
+          {
+            "text": "Helga Poufsouffle"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hp031",
+        "text": "Lesquels de ces personnages sont des professeurs de Poudlard ?",
+        "seconds": 30,
+        "explication": "McGonagall, Rogue et Flitwick enseignent ; Draco, Neville et Ginny sont des élèves.",
+        "choices": [
+          {
+            "text": "Ginny Weasley"
+          },
+          {
+            "text": "Severus Rogue"
+          },
+          {
+            "text": "Filius Flitwick"
+          },
+          {
+            "text": "Neville Londubat"
+          },
+          {
+            "text": "Draco Malefoy"
+          },
+          {
+            "text": "Minerva McGonagall"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "hp032",
+        "text": "Quelle auteure québécoise a écrit « Les Chevaliers d'émeraude » ?",
+        "seconds": 15,
+        "explication": "Anne Robillard est l'auteure d'une saga de fantasy très populaire en francophonie, publiée à partir de 2003.",
+        "choices": [
+          {
+            "text": "Pierre Pevel"
+          },
+          {
+            "text": "Pierre Bottero"
+          },
+          {
+            "text": "Anne Robillard"
+          },
+          {
+            "text": "Erik L'Homme"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "hp033",
+        "text": "Quel est l'animal de compagnie de Harry Potter ?",
+        "seconds": 20,
+        "explication": "Hedwige, chouette blanche offerte par Hagrid pour son onzième anniversaire, porte aussi le courrier de Harry.",
+        "choices": [
+          {
+            "text": "Une chouette"
+          },
+          {
+            "text": "Un chat"
+          },
+          {
+            "text": "Un crapaud"
+          },
+          {
+            "text": "Un rat"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hp034",
+        "text": "Qui interprète Harry Potter dans les films ?",
+        "seconds": 15,
+        "explication": "Daniel Radcliffe a tenu le rôle pendant dix ans et huit films, de 2001 à 2011.",
+        "choices": [
+          {
+            "text": "Rupert Grint"
+          },
+          {
+            "text": "Daniel Radcliffe"
+          },
+          {
+            "text": "Tom Felton"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "hp035",
+        "text": "Quel monstre vit dans la Chambre des secrets ?",
+        "seconds": 12,
+        "explication": "Le basilic pétrifie ses victimes d'un regard ; Harry le tue avec l'épée de Gryffondor, mais se fait mordre par un de ses crochets.",
+        "choices": [
+          {
+            "text": "Un basilic"
+          },
+          {
+            "text": "Un hippogriffe"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hp036",
+        "text": "Quel héros de roman est un jeune dragonnier ?",
+        "seconds": 15,
+        "explication": "Eragon, héros du livre de Christopher Paolini, trouve un œuf de dragon et devient dragonnier ; sa dragonne se nomme Saphira.",
+        "choices": [
+          {
+            "text": "Harry Potter"
+          },
+          {
+            "text": "Percy Jackson"
+          },
+          {
+            "text": "Eragon"
+          },
+          {
+            "text": "Perceval"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "hp037",
+        "text": "Quel professeur enseigne les potions à Poudlard dans les premiers tomes ?",
+        "seconds": 20,
+        "explication": "Severus Rogue (Snape en anglais) enseigne les potions, avant de devenir professeur de défense contre les forces du mal.",
+        "choices": [
+          {
+            "text": "Gilderoy Lockhart"
+          },
+          {
+            "text": "Severus Rogue"
+          },
+          {
+            "text": "Remus Lupin"
+          },
+          {
+            "text": "Dolores Ombrage"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "hp038",
+        "text": "Quel héros est le sorceleur des romans d'Andrzej Sapkowski ?",
+        "seconds": 15,
+        "explication": "Geralt de Riv, chasseur de monstres aux yeux de chat, est le héros de la saga « The Witcher », adaptée en jeux vidéo et en série.",
+        "choices": [
+          {
+            "text": "Merlin"
+          },
+          {
+            "text": "Eragon"
+          },
+          {
+            "text": "Aragorn"
+          },
+          {
+            "text": "Geralt de Riv"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "hp039",
+        "text": "Quel est le nom du dragon d'Eragon ?",
+        "seconds": 15,
+        "explication": "Saphira, dragonne bleue, est la compagne d'Eragon. Elle est liée à lui par la pensée.",
+        "choices": [
+          {
+            "text": "Saphira"
+          },
+          {
+            "text": "Toothless"
+          },
+          {
+            "text": "Drogon"
+          },
+          {
+            "text": "Smaug"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hp040",
+        "text": "Lesquels de ces personnages se rattachent à la légende du roi Arthur ?",
+        "seconds": 30,
+        "explication": "Merlin, Lancelot et Morgane appartiennent à la légende ; les autres viennent de romans de fantasy modernes.",
+        "choices": [
+          {
+            "text": "Legolas"
+          },
+          {
+            "text": "Merlin"
+          },
+          {
+            "text": "Morgane"
+          },
+          {
+            "text": "Frodon"
+          },
+          {
+            "text": "Lancelot"
+          },
+          {
+            "text": "Dumbledore"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "hp041",
+        "text": "Quel personnage possède l'Anneau avant Bilbon ?",
+        "seconds": 20,
+        "explication": "Gollum, ancien hobbit nommé Sméagol, a perdu l'Anneau qu'il appelait « mon précieux » avant que Bilbon ne le trouve.",
+        "choices": [
+          {
+            "text": "Frodon"
+          },
+          {
+            "text": "Gollum"
+          },
+          {
+            "text": "Isildur"
+          },
+          {
+            "text": "Sauron"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "hp042",
+        "text": "Quel acteur joue Aragorn dans « Le Seigneur des anneaux » ?",
+        "seconds": 15,
+        "explication": "Viggo Mortensen joue Aragorn, héritier d'Isildur. L'acteur est aussi peintre et poète.",
+        "choices": [
+          {
+            "text": "Orlando Bloom"
+          },
+          {
+            "text": "Sean Bean"
+          },
+          {
+            "text": "Viggo Mortensen"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "hp043",
+        "text": "Lesquels de ces objets sont des Horcruxes ?",
+        "seconds": 30,
+        "explication": "Voldemort a caché des fragments de son âme dans plusieurs objets : le journal, la bague des Gaunt et le diadème, notamment.",
+        "choices": [
+          {
+            "text": "Le journal de Tom Jedusor"
+          },
+          {
+            "text": "Le Vif d'or"
+          },
+          {
+            "text": "Le diadème de Serdaigle"
+          },
+          {
+            "text": "Le Choixpeau"
+          },
+          {
+            "text": "La Carte du Maraudeur"
+          },
+          {
+            "text": "La bague de Gaunt"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "hp044",
+        "text": "Quel mot désigne un enfant de sorcier sans pouvoirs magiques ?",
+        "seconds": 15,
+        "explication": "Argus Rusard, concierge de Poudlard, est un cracmol : il connaît le monde de la magie sans pouvoir l'utiliser.",
+        "choices": [
+          {
+            "text": "Un cognard"
+          },
+          {
+            "text": "Un moldu"
+          },
+          {
+            "text": "Un animagus"
+          },
+          {
+            "text": "Un cracmol"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "hp045",
+        "text": "Quel dragon garde le trésor dans « Le Hobbit » ?",
+        "seconds": 20,
+        "explication": "Smaug occupe la Montagne Solitaire et son trésor de nains, jusqu'à ce que Bard l'archer le tue.",
+        "choices": [
+          {
+            "text": "Norbert"
+          },
+          {
+            "text": "Drogon"
+          },
+          {
+            "text": "Smaug"
+          },
+          {
+            "text": "Saphira"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "hp046",
+        "text": "Lesquels de ces animaux peut devenir un animagus ?",
+        "seconds": 30,
+        "explication": "Sirius (chien), McGonagall (chat) et Peter Pettigrow (rat) sont des animagi. Un animagus se transforme en animal réel ; les créatures fabuleuses ne sont pas possibles.",
+        "choices": [
+          {
+            "text": "Un phénix"
+          },
+          {
+            "text": "Un dragon"
+          },
+          {
+            "text": "Un chien"
+          },
+          {
+            "text": "Un rat"
+          },
+          {
+            "text": "Un chat"
+          },
+          {
+            "text": "Un troll"
+          }
+        ],
+        "correct": [
+          2,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "hp047",
+        "text": "Comment s'appelle le directeur de Poudlard dans les premiers tomes ?",
+        "seconds": 20,
+        "explication": "Dumbledore, directeur de Poudlard, est aussi un grand sorcier, vainqueur du mage noir Grindelwald.",
+        "choices": [
+          {
+            "text": "Minerva McGonagall"
+          },
+          {
+            "text": "Severus Rogue"
+          },
+          {
+            "text": "Rubeus Hagrid"
+          },
+          {
+            "text": "Albus Dumbledore"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "hp048",
+        "text": "Quel mot désigne un enfant né de parents moldus qui est sorcier ?",
+        "seconds": 15,
+        "explication": "Hermione est née de parents moldus. Un cracmol est au contraire un enfant de sorcier sans pouvoirs magiques.",
+        "choices": [
+          {
+            "text": "Un sang-pur"
+          },
+          {
+            "text": "Un cracmol"
+          },
+          {
+            "text": "Un né-moldu"
+          },
+          {
+            "text": "Un animagus"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "hp049",
+        "text": "Quel mythe celtique associe un roi et une épée dans le roc ?",
+        "seconds": 20,
+        "explication": "Arthur, seul capable de tirer l'épée du rocher, est couronné roi. Merlin est son conseiller et magicien.",
+        "choices": [
+          {
+            "text": "Le roi Arthur"
+          },
+          {
+            "text": "Lancelot"
+          },
+          {
+            "text": "Roland"
+          },
+          {
+            "text": "Tristan"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hp050",
+        "text": "Quel sort permet d'ouvrir une porte ?",
+        "seconds": 15,
+        "explication": "« Alohomora » déverrouille les portes. Hermione l'utilise dès le premier tome pour ouvrir une porte fermée.",
+        "choices": [
+          {
+            "text": "Expecto Patronum"
+          },
+          {
+            "text": "Alohomora"
+          },
+          {
+            "text": "Lumos"
+          },
+          {
+            "text": "Reparo"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "hp051",
+        "text": "Quel est le prénom de J.K. Rowling ?",
+        "seconds": 15,
+        "explication": "Joanne Rowling a pris le « K » de sa grand-mère Kathleen, car l'éditeur craignait que des jeunes garçons ne lisent pas un livre écrit par une femme.",
+        "choices": [
+          {
+            "text": "Janet"
+          },
+          {
+            "text": "Julia"
+          },
+          {
+            "text": "Joanne"
+          },
+          {
+            "text": "Jessica"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "hp052",
+        "text": "Quel est le roman de Rowling pour adultes sorti en 2012 ?",
+        "seconds": 12,
+        "explication": "Rowling a publié « Une place à prendre » en 2012 et signé des polars sous le pseudonyme de Robert Galbraith.",
+        "choices": [
+          {
+            "text": "Cormoran Strike"
+          },
+          {
+            "text": "Une place à prendre"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "hp053",
+        "text": "Quel est le vrai nom de Voldemort ?",
+        "seconds": 20,
+        "explication": "Voldemort est l'anagramme de « Tom Elvis Jedusor » : « Je suis Voldemort » (« I am Lord Voldemort » en anglais).",
+        "choices": [
+          {
+            "text": "Albus Dumbledore"
+          },
+          {
+            "text": "Tom Elvis Jedusor"
+          },
+          {
+            "text": "Sirius Black"
+          },
+          {
+            "text": "Gellert Grindelwald"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "hp054",
+        "text": "Lesquels de ces auteurs ont écrit de la fantasy ?",
+        "seconds": 30,
+        "explication": "Tolkien, Lewis et Pratchett sont des auteurs majeurs de fantasy ; Christie écrit des polars, Zola est naturaliste, Verne est un pionnier de la science-fiction.",
+        "choices": [
+          {
+            "text": "J.R.R. Tolkien"
+          },
+          {
+            "text": "Jules Verne"
+          },
+          {
+            "text": "Terry Pratchett"
+          },
+          {
+            "text": "Émile Zola"
+          },
+          {
+            "text": "C.S. Lewis"
+          },
+          {
+            "text": "Agatha Christie"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "hp055",
+        "text": "Dans quel volcan l'Anneau doit-il être détruit ?",
+        "seconds": 15,
+        "explication": "L'Anneau a été forgé dans les flammes de la Montagne du Destin, et seul son feu peut le détruire.",
+        "choices": [
+          {
+            "text": "La Montagne du Destin"
+          },
+          {
+            "text": "Le mont Fuji"
+          },
+          {
+            "text": "La Moria"
+          },
+          {
+            "text": "Le Mordor"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hp056",
+        "text": "Quel livre est le troisième de la saga « Harry Potter » ?",
+        "seconds": 15,
+        "explication": "Harry y découvre son parrain Sirius Black, évadé de la prison d'Azkaban.",
+        "choices": [
+          {
+            "text": "Le Prisonnier d'Azkaban"
+          },
+          {
+            "text": "Le Prince de Sang-Mêlé"
+          },
+          {
+            "text": "La Chambre des secrets"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hp057",
+        "text": "Quel est le nom du magicien gris qui guide la Communauté de l'Anneau ?",
+        "seconds": 20,
+        "explication": "Gandalf le Gris revient plus puissant sous le nom de Gandalf le Blanc après son combat contre le Balrog.",
+        "choices": [
+          {
+            "text": "Dumbledore"
+          },
+          {
+            "text": "Saroumane"
+          },
+          {
+            "text": "Radagast"
+          },
+          {
+            "text": "Gandalf"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "hp058",
+        "text": "Lesquelles de ces créatures existent dans la saga Harry Potter ?",
+        "seconds": 30,
+        "explication": "Les elfes de maison, les gobelins et les centaures peuplent le monde de Harry Potter ; hobbits, Ents et orques viennent de la Terre du Milieu.",
+        "choices": [
+          {
+            "text": "Les orques"
+          },
+          {
+            "text": "Les gobelins"
+          },
+          {
+            "text": "Les hobbits"
+          },
+          {
+            "text": "Les Ents"
+          },
+          {
+            "text": "Les centaures"
+          },
+          {
+            "text": "Les elfes de maison"
+          }
+        ],
+        "correct": [
+          1,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "hp059",
+        "text": "Quelle créature mi-cheval mi-aigle Hagrid présente-t-il aux élèves ?",
+        "seconds": 20,
+        "explication": "Buck, l'hippogriffe de Hagrid, est un animal fier qu'on doit saluer par une révérence avant de s'en approcher.",
+        "choices": [
+          {
+            "text": "Un centaure"
+          },
+          {
+            "text": "Un griffon"
+          },
+          {
+            "text": "Un sphinx"
+          },
+          {
+            "text": "Un hippogriffe"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "hp060",
+        "text": "Lesquels de ces mots désignent des créatures du folklore ?",
+        "seconds": 30,
+        "explication": "Troll, gobelin et licorne viennent du folklore ; « moldu » et « cracmol » ont été inventés par Rowling, « hobbit » par Tolkien.",
+        "choices": [
+          {
+            "text": "Une licorne"
+          },
+          {
+            "text": "Un gobelin"
+          },
+          {
+            "text": "Un cracmol"
+          },
+          {
+            "text": "Un troll"
+          },
+          {
+            "text": "Un hobbit"
+          },
+          {
+            "text": "Un moldu"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "hp061",
+        "text": "Quel sort invoque un Patronus ?",
+        "seconds": 20,
+        "explication": "« Expecto Patronum » invoque une protection contre les Détraqueurs, à partir d'un souvenir heureux. Celui de Harry prend la forme d'un cerf.",
+        "choices": [
+          {
+            "text": "Accio Patronus"
+          },
+          {
+            "text": "Spero Patronum"
+          },
+          {
+            "text": "Expecto Patronum"
+          },
+          {
+            "text": "Lumos Maxima"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "hp062",
+        "text": "Quelle voie permet d'accéder au Poudlard Express ?",
+        "seconds": 15,
+        "explication": "On y accède en traversant le mur entre les voies 9 et 10 de la gare de King's Cross, à Londres.",
+        "choices": [
+          {
+            "text": "La voie 13"
+          },
+          {
+            "text": "La voie 7"
+          },
+          {
+            "text": "La voie 9 ¾"
+          },
+          {
+            "text": "La voie 12 ½"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "hp063",
+        "text": "Lesquels de ces personnages appartiennent à la Communauté de l'Anneau ?",
+        "seconds": 30,
+        "explication": "La Communauté compte neuf membres : quatre hobbits, Gandalf, Aragorn, Legolas, Gimli et Boromir. Saroumane et Sauron sont leurs ennemis.",
+        "choices": [
+          {
+            "text": "Saroumane"
+          },
+          {
+            "text": "Sauron"
+          },
+          {
+            "text": "Gimli"
+          },
+          {
+            "text": "Legolas"
+          },
+          {
+            "text": "Boromir"
+          },
+          {
+            "text": "Aragorn"
+          }
+        ],
+        "correct": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "hp064",
+        "text": "Quel objet permet à Hermione de suivre plusieurs cours en même temps ?",
+        "seconds": 20,
+        "explication": "Le Retourneur de temps permet de revenir de quelques heures en arrière ; Hermione l'utilise en troisième année.",
+        "choices": [
+          {
+            "text": "Un Retourneur de temps"
+          },
+          {
+            "text": "Un Portoloin"
+          },
+          {
+            "text": "Un Miroir du Riséd"
+          },
+          {
+            "text": "Une Pensine"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hp065",
+        "text": "Quel est le métier de Rubeus Hagrid à Poudlard ?",
+        "seconds": 20,
+        "explication": "Hagrid, mi-géant, s'occupe aussi de la Forêt interdite et enseigne plus tard les soins aux créatures magiques.",
+        "choices": [
+          {
+            "text": "Professeur de sortilèges"
+          },
+          {
+            "text": "Garde-chasse"
+          },
+          {
+            "text": "Concierge"
+          },
+          {
+            "text": "Infirmier"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "hp066",
+        "text": "Combien de joueurs une équipe de Quidditch compte-t-elle sur le terrain ?",
+        "seconds": 20,
+        "explication": "Une équipe comprend trois poursuiveurs, deux batteurs, un gardien et un attrapeur.",
+        "choices": [
+          {
+            "text": "Quatre"
+          },
+          {
+            "text": "Onze"
+          },
+          {
+            "text": "Sept"
+          },
+          {
+            "text": "Quinze"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "hp067",
+        "text": "Quel pseudonyme Rowling utilise-t-elle pour ses romans policiers ?",
+        "seconds": 15,
+        "explication": "Les enquêtes du détective Cormoran Strike sont signées Robert Galbraith, nom dévoilé en 2013.",
+        "choices": [
+          {
+            "text": "John Doe"
+          },
+          {
+            "text": "Albus Black"
+          },
+          {
+            "text": "Robert Galbraith"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "hp068",
+        "text": "Lesquels de ces livres sont de J.R.R. Tolkien ?",
+        "seconds": 30,
+        "explication": "Le Hobbit, Le Silmarillion et Les Deux Tours sont de Tolkien ; les trois autres viennent d'autres auteurs.",
+        "choices": [
+          {
+            "text": "Le Trône de fer"
+          },
+          {
+            "text": "Le Sorceleur"
+          },
+          {
+            "text": "Eragon"
+          },
+          {
+            "text": "Le Hobbit"
+          },
+          {
+            "text": "Le Silmarillion"
+          },
+          {
+            "text": "Les Deux Tours"
+          }
+        ],
+        "correct": [
+          3,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "hp069",
+        "text": "Quelle maison a pour emblème un lion ?",
+        "seconds": 12,
+        "explication": "La maison Lannister, très riche, a un lion d'or sur fond rouge, et la devise « Un Lannister paie toujours ses dettes ».",
+        "choices": [
+          {
+            "text": "Lannister"
+          },
+          {
+            "text": "Targaryen"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hp070",
+        "text": "Quelle table réunit les chevaliers du roi Arthur ?",
+        "seconds": 15,
+        "explication": "La Table ronde évite les querelles de préséance, car personne n'y est placé plus haut qu'un autre.",
+        "choices": [
+          {
+            "text": "La Table ronde"
+          },
+          {
+            "text": "La Table carrée"
+          },
+          {
+            "text": "La Table d'or"
+          },
+          {
+            "text": "La Table des Rois"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hp071",
+        "text": "Quel animal représente la maison Serdaigle ?",
+        "seconds": 15,
+        "explication": "Serdaigle accueille les plus intelligents, et son emblème est un aigle bleu et bronze. Luna Lovegood en est issue.",
+        "choices": [
+          {
+            "text": "Un serpent"
+          },
+          {
+            "text": "Un lion"
+          },
+          {
+            "text": "Un blaireau"
+          },
+          {
+            "text": "Un aigle"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "hp072",
+        "text": "Quelle créature Hagrid élève-t-il dans le premier tome ?",
+        "seconds": 15,
+        "explication": "Norbert, un dragon, est un œuf gagné par Hagrid. Harry et ses amis l'aident à l'envoyer en Roumanie.",
+        "choices": [
+          {
+            "text": "Un phénix"
+          },
+          {
+            "text": "Un dragon"
+          },
+          {
+            "text": "Un griffon"
+          },
+          {
+            "text": "Un hippogriffe"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "hp073",
+        "text": "Comment s'appelle la prison des sorciers ?",
+        "seconds": 20,
+        "explication": "Azkaban, forteresse située sur une île de la mer du Nord, est gardée par des Détraqueurs.",
+        "choices": [
+          {
+            "text": "Gringotts"
+          },
+          {
+            "text": "Pré-au-Lard"
+          },
+          {
+            "text": "Azkaban"
+          },
+          {
+            "text": "Durmstrang"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "hp074",
+        "text": "Comment s'appelle le chat d'Hermione ?",
+        "seconds": 15,
+        "explication": "Pattenrond, chat roux à la tête aplatie, est un demi-fléreur très intelligent qui reconnaît Peter Pettigrow transformé en rat.",
+        "choices": [
+          {
+            "text": "Pattenrond"
+          },
+          {
+            "text": "Croûtard"
+          },
+          {
+            "text": "Miss Teigne"
+          },
+          {
+            "text": "Mistigri"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hp075",
+        "text": "Lesquels de ces personnages sont des elfes dans Tolkien ?",
+        "seconds": 30,
+        "explication": "Legolas, Elrond et Galadriel sont des elfes ; Gimli est un nain, Gollum un hobbit et Boromir un homme.",
+        "choices": [
+          {
+            "text": "Gimli"
+          },
+          {
+            "text": "Galadriel"
+          },
+          {
+            "text": "Gollum"
+          },
+          {
+            "text": "Elrond"
+          },
+          {
+            "text": "Boromir"
+          },
+          {
+            "text": "Legolas"
+          }
+        ],
+        "correct": [
+          1,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "hp076",
+        "text": "Quel livre est le deuxième de la saga « Harry Potter » ?",
+        "seconds": 15,
+        "explication": "Le deuxième tome est paru en 1998 ; la chambre contient un monstre qui menace les élèves nés de parents moldus.",
+        "choices": [
+          {
+            "text": "La Coupe de feu"
+          },
+          {
+            "text": "L'Ordre du phénix"
+          },
+          {
+            "text": "Le Prisonnier d'Azkaban"
+          },
+          {
+            "text": "La Chambre des secrets"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "hp077",
+        "text": "Quel sort permet d'allumer le bout de sa baguette ?",
+        "seconds": 20,
+        "explication": "« Lumos » fait de la lumière et « Nox » l'éteint. Accio, lui, fait venir un objet à soi.",
+        "choices": [
+          {
+            "text": "Nox"
+          },
+          {
+            "text": "Lumos"
+          },
+          {
+            "text": "Accio"
+          },
+          {
+            "text": "Impero"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "hp078",
+        "text": "Qui est l'auteur du « Seigneur des anneaux » ?",
+        "seconds": 15,
+        "explication": "John Ronald Reuel Tolkien, professeur à Oxford et spécialiste de langues anciennes, y a inventé plusieurs langues elfiques.",
+        "choices": [
+          {
+            "text": "J.R.R. Tolkien"
+          },
+          {
+            "text": "C.S. Lewis"
+          },
+          {
+            "text": "Philip Pullman"
+          },
+          {
+            "text": "Terry Pratchett"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hp079",
+        "text": "Quel est le nom de l'hôpital des sorciers à Londres ?",
+        "seconds": 15,
+        "explication": "L'hôpital Sainte-Mangouste soigne les maladies et accidents magiques. Neville Londubat y rend visite à ses parents.",
+        "choices": [
+          {
+            "text": "Le Terrier"
+          },
+          {
+            "text": "Gringotts"
+          },
+          {
+            "text": "Sainte-Mangouste"
+          },
+          {
+            "text": "Azkaban"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "hp080",
+        "text": "Lesquels de ces objets magiques appartiennent à Harry ?",
+        "seconds": 30,
+        "explication": "La Carte du Maraudeur, l'Éclair de feu et la cape sont à Harry ; le Retourneur appartient à Hermione, et la Pensine à Dumbledore.",
+        "choices": [
+          {
+            "text": "Une cape d'invisibilité"
+          },
+          {
+            "text": "Le Choixpeau"
+          },
+          {
+            "text": "Un Retourneur de temps"
+          },
+          {
+            "text": "Un Éclair de feu"
+          },
+          {
+            "text": "La Carte du Maraudeur"
+          },
+          {
+            "text": "La Pensine"
+          }
+        ],
+        "correct": [
+          0,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "hp081",
+        "text": "Quel acteur interprète Ron Weasley au cinéma ?",
+        "seconds": 20,
+        "explication": "Rupert Grint a joué Ron dans les huit films ; il a aussi joué dans la série « Servant ».",
+        "choices": [
+          {
+            "text": "Matthew Lewis"
+          },
+          {
+            "text": "Daniel Radcliffe"
+          },
+          {
+            "text": "Tom Felton"
+          },
+          {
+            "text": "Rupert Grint"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "hp082",
+        "text": "Comment s'appellent les arbres vivants et parlants dans Tolkien ?",
+        "seconds": 15,
+        "explication": "Les Ents, dont le plus connu est Sylvebarbe, gardent les forêts de la Terre du Milieu et marchent à la guerre contre Saroumane.",
+        "choices": [
+          {
+            "text": "Les Ents"
+          },
+          {
+            "text": "Les Orques"
+          },
+          {
+            "text": "Les Nazgûl"
+          },
+          {
+            "text": "Les Trolls"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hp083",
+        "text": "Quel sort sert à désarmer un adversaire ?",
+        "seconds": 15,
+        "explication": "« Expelliarmus » est le sortilège de désarmement favori de Harry ; il l'utilise lors de son dernier duel contre Voldemort.",
+        "choices": [
+          {
+            "text": "Accio"
+          },
+          {
+            "text": "Expelliarmus"
+          },
+          {
+            "text": "Lumos"
+          },
+          {
+            "text": "Alohomora"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "hp084",
+        "text": "Lesquelles de ces écoles de magie sont dans le Tournoi des Trois Sorciers ?",
+        "seconds": 30,
+        "explication": "Trois écoles participent au Tournoi des Trois Sorciers ; Ilvermorny est l'école américaine.",
+        "choices": [
+          {
+            "text": "Salem"
+          },
+          {
+            "text": "Gryffondor"
+          },
+          {
+            "text": "Poudlard"
+          },
+          {
+            "text": "Ilvermorny"
+          },
+          {
+            "text": "Beauxbâtons"
+          },
+          {
+            "text": "Durmstrang"
+          }
+        ],
+        "correct": [
+          2,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "hp085",
+        "text": "Comment s'appelle la potion de chance ?",
+        "seconds": 20,
+        "explication": "Felix Felicis est un élixir de chance très rare, que Harry reçoit d'Horace Slughorn en cours de potions.",
+        "choices": [
+          {
+            "text": "Veritaserum"
+          },
+          {
+            "text": "Polynectar"
+          },
+          {
+            "text": "Amortentia"
+          },
+          {
+            "text": "Felix Felicis"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "hp086",
+        "text": "Quelle langue Tolkien a-t-il inventée pour les elfes ?",
+        "seconds": 15,
+        "explication": "Tolkien a créé l'elfique, dont le quenya et le sindarin. Le dothraki et le valyrien viennent de Game of Thrones.",
+        "choices": [
+          {
+            "text": "Le klingon"
+          },
+          {
+            "text": "Le valyrien"
+          },
+          {
+            "text": "Le sindarin"
+          },
+          {
+            "text": "Le dothraki"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "hp087",
+        "text": "Qui est le parrain de Harry Potter ?",
+        "seconds": 15,
+        "explication": "Sirius Black, ami de James Potter et animagus (un chien noir), est faussement accusé du meurtre de ses amis.",
+        "choices": [
+          {
+            "text": "Arthur Weasley"
+          },
+          {
+            "text": "Rubeus Hagrid"
+          },
+          {
+            "text": "Remus Lupin"
+          },
+          {
+            "text": "Sirius Black"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "hp088",
+        "text": "Lesquelles de ces maisons existent à Poudlard ?",
+        "seconds": 30,
+        "explication": "Poudlard compte quatre maisons : Gryffondor, Serdaigle, Poufsouffle et Serpentard. Durmstrang et Beauxbâtons sont d'autres écoles.",
+        "choices": [
+          {
+            "text": "Serdaigle"
+          },
+          {
+            "text": "Durmstrang"
+          },
+          {
+            "text": "Gryffondor"
+          },
+          {
+            "text": "Ilvermorny"
+          },
+          {
+            "text": "Poufsouffle"
+          },
+          {
+            "text": "Beauxbâtons"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "hp089",
+        "text": "Lesquels de ces personnages sont des Weasley ?",
+        "seconds": 30,
+        "explication": "Ron, Ginny et Fred sont des Weasley ; Harry Potter épousera Ginny dans l'épilogue.",
+        "choices": [
+          {
+            "text": "Luna"
+          },
+          {
+            "text": "Harry"
+          },
+          {
+            "text": "Ginny"
+          },
+          {
+            "text": "Fred"
+          },
+          {
+            "text": "Ron"
+          },
+          {
+            "text": "Neville"
+          }
+        ],
+        "correct": [
+          2,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "hp090",
+        "text": "Comment appelle-t-on la contrée paisible des hobbits ?",
+        "seconds": 15,
+        "explication": "La Comté, aux collines verdoyantes, est un pays de fermiers et de fêtards où règnent les bons repas.",
+        "choices": [
+          {
+            "text": "Le Rohan"
+          },
+          {
+            "text": "La Comté"
+          },
+          {
+            "text": "Fondcombe"
+          },
+          {
+            "text": "Le Gondor"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "hp091",
+        "text": "Lesquels de ces personnages sont des Mangemorts ?",
+        "seconds": 30,
+        "explication": "Bellatrix, Lucius et Pettigrow servent Voldemort ; Sirius, Remus et Arthur appartiennent à l'Ordre du Phénix.",
+        "choices": [
+          {
+            "text": "Sirius Black"
+          },
+          {
+            "text": "Bellatrix Lestrange"
+          },
+          {
+            "text": "Arthur Weasley"
+          },
+          {
+            "text": "Lucius Malefoy"
+          },
+          {
+            "text": "Peter Pettigrow"
+          },
+          {
+            "text": "Remus Lupin"
+          }
+        ],
+        "correct": [
+          1,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "hp092",
+        "text": "Lesquels de ces aliments sont mentionnés dans la saga Harry Potter ?",
+        "seconds": 30,
+        "explication": "Les dragées Bertie Crochue, les Chocogrenouilles et le jus de citrouille sont des classiques du monde des sorciers.",
+        "choices": [
+          {
+            "text": "Les Chocogrenouilles"
+          },
+          {
+            "text": "Le jus de citrouille"
+          },
+          {
+            "text": "Les cookies enchantés"
+          },
+          {
+            "text": "Les dragées surprises"
+          },
+          {
+            "text": "Le soda de dragon"
+          },
+          {
+            "text": "Les pizzas volantes"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "hp093",
+        "text": "Quel est le nom du porteur de l'Anneau unique ?",
+        "seconds": 20,
+        "explication": "Frodon, jeune hobbit de la Comté, hérite de l'Anneau de son oncle Bilbon et doit le détruire.",
+        "choices": [
+          {
+            "text": "Frodon Sacquet"
+          },
+          {
+            "text": "Bilbon Sacquet"
+          },
+          {
+            "text": "Peregrin Touque"
+          },
+          {
+            "text": "Samsagace Gamegie"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hp094",
+        "text": "Quel roman de fantasy met en scène un sorcier du nom de Rincevent ?",
+        "seconds": 20,
+        "explication": "Rincevent, magicien raté, est un personnage de Terry Pratchett, dans la série humoristique « Les Annales du Disque-monde ».",
+        "choices": [
+          {
+            "text": "Le Cycle de Terremer"
+          },
+          {
+            "text": "L'Épée de vérité"
+          },
+          {
+            "text": "Les Annales du Disque-monde"
+          },
+          {
+            "text": "La Belgariade"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "hp095",
+        "text": "Quel mot désigne une créature mi-humaine mi-cheval ?",
+        "seconds": 15,
+        "explication": "Les centaures vivent dans la Forêt interdite de Poudlard, et aussi dans la mythologie grecque.",
+        "choices": [
+          {
+            "text": "Un faune"
+          },
+          {
+            "text": "Un minotaure"
+          },
+          {
+            "text": "Un satyre"
+          },
+          {
+            "text": "Un centaure"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "hp096",
+        "text": "Lesquels de ces sorts sont des sortilèges impardonnables ?",
+        "seconds": 30,
+        "explication": "Les trois sortilèges impardonnables sont Avada Kedavra (qui tue), Endoloris (qui torture) et Imperium (qui contrôle) ; leur usage est puni de prison.",
+        "choices": [
+          {
+            "text": "Avada Kedavra"
+          },
+          {
+            "text": "Accio"
+          },
+          {
+            "text": "Lumos"
+          },
+          {
+            "text": "Expelliarmus"
+          },
+          {
+            "text": "Endoloris"
+          },
+          {
+            "text": "Imperium"
+          }
+        ],
+        "correct": [
+          0,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "hp097",
+        "text": "Quelle Relique de la Mort est la plus puissante des trois ?",
+        "seconds": 12,
+        "explication": "La Baguette de Sureau est la baguette la plus puissante qui soit. Les trois Reliques réunies font de leur propriétaire le « maître de la Mort ».",
+        "choices": [
+          {
+            "text": "La Cape d'invisibilité"
+          },
+          {
+            "text": "La Baguette de Sureau"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "hp098",
+        "text": "Lesquels de ces enfants sont dans « Le Monde de Narnia » ?",
+        "seconds": 30,
+        "explication": "Peter, Susan, Edmund et Lucy Pevensie découvrent Narnia, alors que Harry et Hermione appartiennent à une autre saga.",
+        "choices": [
+          {
+            "text": "Peter"
+          },
+          {
+            "text": "Hermione"
+          },
+          {
+            "text": "Lucy"
+          },
+          {
+            "text": "Harry"
+          },
+          {
+            "text": "Susan"
+          },
+          {
+            "text": "Edmund"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "hp099",
+        "text": "Quel enchanteur conseille le roi Arthur ?",
+        "seconds": 15,
+        "explication": "Dans la légende arthurienne, Merlin est un sage conseiller ; la sorcière Morgane est la demi-sœur d'Arthur.",
+        "choices": [
+          {
+            "text": "Morgane"
+          },
+          {
+            "text": "Merlin"
+          },
+          {
+            "text": "Mordred"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "hp100",
+        "text": "Lesquels de ces peuples vivent dans la Terre du Milieu ?",
+        "seconds": 30,
+        "explication": "La Terre du Milieu est peuplée de hobbits, d'elfes, de nains, d'hommes et d'orques.",
+        "choices": [
+          {
+            "text": "Les moldus"
+          },
+          {
+            "text": "Les centaures"
+          },
+          {
+            "text": "Les hobbits"
+          },
+          {
+            "text": "Les elfes"
+          },
+          {
+            "text": "Les gobelins de Gringotts"
+          },
+          {
+            "text": "Les nains"
+          }
+        ],
+        "correct": [
+          2,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "hp101",
+        "text": "Comment s'appelle l'elfe de maison libéré par Harry ?",
+        "seconds": 20,
+        "explication": "Harry libère Dobby en lui offrant une chaussette. L'elfe retrouvera Harry à plusieurs reprises avant de mourir en héros.",
+        "choices": [
+          {
+            "text": "Kreattur"
+          },
+          {
+            "text": "Dobby"
+          },
+          {
+            "text": "Winky"
+          },
+          {
+            "text": "Hokey"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "hp102",
+        "text": "Lesquelles de ces sagas sont des sagas de fantasy ?",
+        "seconds": 30,
+        "explication": "Le Seigneur des anneaux, Harry Potter et Le Trône de fer sont de la fantasy ; Star Wars, Dune et Alien relèvent de la science-fiction.",
+        "choices": [
+          {
+            "text": "Le Seigneur des anneaux"
+          },
+          {
+            "text": "Star Wars"
+          },
+          {
+            "text": "Le Trône de fer"
+          },
+          {
+            "text": "Dune"
+          },
+          {
+            "text": "Harry Potter"
+          },
+          {
+            "text": "Alien"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "hp103",
+        "text": "Lesquelles de ces Reliques de la Mort existent ?",
+        "seconds": 30,
+        "explication": "Selon le conte des trois frères, la Baguette de Sureau, la Pierre de Résurrection et la Cape d'invisibilité forment les Reliques de la Mort.",
+        "choices": [
+          {
+            "text": "Le Retourneur de temps"
+          },
+          {
+            "text": "La Cape d'invisibilité"
+          },
+          {
+            "text": "La Pensine"
+          },
+          {
+            "text": "L'Épée de Gryffondor"
+          },
+          {
+            "text": "La Pierre de Résurrection"
+          },
+          {
+            "text": "La Baguette de Sureau"
+          }
+        ],
+        "correct": [
+          1,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "hp104",
+        "text": "Comment s'appelle le meilleur ami de Harry ?",
+        "seconds": 15,
+        "explication": "Ron, membre d'une grande famille de sorciers roux, rencontre Harry dans le Poudlard Express.",
+        "choices": [
+          {
+            "text": "Ron Weasley"
+          },
+          {
+            "text": "Neville Londubat"
+          },
+          {
+            "text": "Seamus Finnigan"
+          },
+          {
+            "text": "Draco Malefoy"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hp105",
+        "text": "Quel est le nom de la potion qui permet de prendre l'apparence d'un autre ?",
+        "seconds": 20,
+        "explication": "Le Polynectar permet d'adopter l'apparence d'une autre personne pendant une heure, à condition d'avoir un de ses cheveux.",
+        "choices": [
+          {
+            "text": "Le Veritaserum"
+          },
+          {
+            "text": "Le Felix Felicis"
+          },
+          {
+            "text": "Le Polynectar"
+          },
+          {
+            "text": "L'Amortentia"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "hp106",
+        "text": "Quelle actrice joue la professeure McGonagall ?",
+        "seconds": 15,
+        "explication": "Maggie Smith joue la directrice de Gryffondor ; l'actrice britannique est aussi connue pour « Downton Abbey ».",
+        "choices": [
+          {
+            "text": "Julie Walters"
+          },
+          {
+            "text": "Emma Thompson"
+          },
+          {
+            "text": "Maggie Smith"
+          },
+          {
+            "text": "Helena Bonham Carter"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "hp107",
+        "text": "Quelle est la nationalité de l'autrice J.K. Rowling ?",
+        "seconds": 15,
+        "explication": "J.K. Rowling est née en Angleterre ; elle a rédigé une grande partie du premier tome dans des cafés d'Édimbourg.",
+        "choices": [
+          {
+            "text": "Irlandaise"
+          },
+          {
+            "text": "Britannique"
+          },
+          {
+            "text": "Canadienne"
+          },
+          {
+            "text": "Américaine"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "hp108",
+        "text": "Quelle sorcière règne sur Narnia dans le premier tome ?",
+        "seconds": 15,
+        "explication": "La Sorcière blanche maintient Narnia dans un hiver éternel, sans jamais voir arriver Noël.",
+        "choices": [
+          {
+            "text": "La Sorcière verte"
+          },
+          {
+            "text": "La Reine rouge"
+          },
+          {
+            "text": "La Méchante Sorcière"
+          },
+          {
+            "text": "La Sorcière blanche"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "hp109",
+        "text": "Quelle banque est gérée par des gobelins dans le monde des sorciers ?",
+        "seconds": 20,
+        "explication": "La banque Gringotts, située sur le Chemin de Traverse, garde les coffres des sorciers ; ses sous-sols sont protégés par un dragon.",
+        "choices": [
+          {
+            "text": "Gringotts"
+          },
+          {
+            "text": "Ollivander"
+          },
+          {
+            "text": "Poudlard"
+          },
+          {
+            "text": "Azkaban"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hp110",
+        "text": "Quel acteur a joué Severus Rogue au cinéma ?",
+        "seconds": 15,
+        "explication": "Alan Rickman joue Rogue dans les huit films, rôle qu'il a tenu jusqu'au bout sans connaître toute la fin de l'histoire.",
+        "choices": [
+          {
+            "text": "Alan Rickman"
+          },
+          {
+            "text": "Richard Harris"
+          },
+          {
+            "text": "Ian McKellen"
+          },
+          {
+            "text": "Michael Gambon"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hp111",
+        "text": "Lesquels de ces films sont réalisés par Peter Jackson ?",
+        "seconds": 30,
+        "explication": "Peter Jackson a réalisé les trilogies du « Seigneur des anneaux » et du « Hobbit ».",
+        "choices": [
+          {
+            "text": "Les Deux Tours"
+          },
+          {
+            "text": "Alice au pays des merveilles"
+          },
+          {
+            "text": "Le Retour du roi"
+          },
+          {
+            "text": "Le Monde de Narnia"
+          },
+          {
+            "text": "Eragon"
+          },
+          {
+            "text": "Un voyage inattendu"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "hp112",
+        "text": "Dans quelle maison est réparti Harry Potter ?",
+        "seconds": 15,
+        "explication": "Le Choixpeau a failli l'envoyer à Serpentard, mais Harry a demandé à ne pas y aller.",
+        "choices": [
+          {
+            "text": "Serdaigle"
+          },
+          {
+            "text": "Serpentard"
+          },
+          {
+            "text": "Gryffondor"
+          },
+          {
+            "text": "Poufsouffle"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "hp113",
+        "text": "Quel est le prénom de Snow, le « bâtard » de Winterfell ?",
+        "seconds": 20,
+        "explication": "Jon Snow est élevé à Winterfell par Ned Stark, qui lui donne son nom de bâtard « Snow ».",
+        "choices": [
+          {
+            "text": "Rob"
+          },
+          {
+            "text": "Ned"
+          },
+          {
+            "text": "Bran"
+          },
+          {
+            "text": "Jon"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "hp114",
+        "text": "Comment appellent les sorciers les humains sans pouvoirs magiques ?",
+        "seconds": 20,
+        "explication": "Le mot « Moldu » vient de l'anglais « Muggle » et désigne les humains sans pouvoirs : la famille Dursley en est l'exemple.",
+        "choices": [
+          {
+            "text": "Les Cracmols"
+          },
+          {
+            "text": "Les Moldus"
+          },
+          {
+            "text": "Les Hobbits"
+          },
+          {
+            "text": "Les Fléreurs"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "hp115",
+        "text": "Quel objet Harry reçoit-il à Noël dans le premier tome ?",
+        "seconds": 15,
+        "explication": "La cape d'invisibilité, ayant appartenu à son père, est l'une des trois Reliques de la Mort.",
+        "choices": [
+          {
+            "text": "Une Carte du Maraudeur"
+          },
+          {
+            "text": "Un Éclair de feu"
+          },
+          {
+            "text": "Une cape d'invisibilité"
+          },
+          {
+            "text": "Un vif d'or"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "hp116",
+        "text": "Quel est le titre du roman qui précède « Le Seigneur des anneaux » ?",
+        "seconds": 20,
+        "explication": "« Le Hobbit » (1937) raconte les aventures de Bilbon qui découvre l'Anneau en rencontrant Gollum.",
+        "choices": [
+          {
+            "text": "Le Hobbit"
+          },
+          {
+            "text": "Le Livre perdu"
+          },
+          {
+            "text": "Les Contes inachevés"
+          },
+          {
+            "text": "Le Silmarillion"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "hp117",
+        "text": "Quelle forme a la cicatrice de Harry Potter ?",
+        "seconds": 20,
+        "explication": "Harry a gardé cette cicatrice en forme d'éclair du sortilège que Voldemort lui a jeté quand il était bébé.",
+        "choices": [
+          {
+            "text": "Un cercle"
+          },
+          {
+            "text": "Un éclair"
+          },
+          {
+            "text": "Une étoile"
+          },
+          {
+            "text": "Un serpent"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "hp118",
+        "text": "Quel acteur interprète Draco Malefoy ?",
+        "seconds": 15,
+        "explication": "Tom Felton joue Draco, l'ennemi de Harry. Il a gardé son rôle dans les huit films.",
+        "choices": [
+          {
+            "text": "Daniel Radcliffe"
+          },
+          {
+            "text": "Rupert Grint"
+          },
+          {
+            "text": "Matthew Lewis"
+          },
+          {
+            "text": "Tom Felton"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "hp119",
+        "text": "Quelle créature garde la prison d'Azkaban ?",
+        "seconds": 15,
+        "explication": "Les Détraqueurs se nourrissent des souvenirs heureux et aspirent le bonheur autour d'eux.",
+        "choices": [
+          {
+            "text": "Les Dragons"
+          },
+          {
+            "text": "Les Détraqueurs"
+          },
+          {
+            "text": "Les Trolls"
+          },
+          {
+            "text": "Les Gobelins"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "hp120",
+        "text": "Combien de tomes compte la série « Harry Potter » ?",
+        "seconds": 15,
+        "explication": "Les sept romans suivent les sept années d'études de Harry à Poudlard, de l'âge de 11 à 17 ans.",
+        "choices": [
+          {
+            "text": "Huit"
+          },
+          {
+            "text": "Six"
+          },
+          {
+            "text": "Cinq"
+          },
+          {
+            "text": "Sept"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      }
+    ]
+  },
+  {
     "id": "histoire-france",
     "name": "Histoire de France",
     "emoji": "🏰",
@@ -42553,9 +57215,9 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "hf04",
-        "text": "Napoléon Ier est né en Corse.",
+        "text": "Napoléon Ier est né à Paris.",
         "seconds": 10,
-        "explication": "Napoléon Bonaparte naît à Ajaccio le 15 août 1769, un an après le rattachement de la Corse à la France par le traité de Versailles.",
+        "explication": "Napoléon Bonaparte naît à Ajaccio, en Corse, le 15 août 1769, un an après le rattachement de l'île à la France par le traité de Versailles.",
         "choices": [
           {
             "text": "Vrai"
@@ -42565,7 +57227,7 @@ export const GENERATED_THEMES: Theme[] = [
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -42575,14 +57237,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Condamné par la Convention, Louis XVI est guillotiné place de la Révolution (aujourd'hui place de la Concorde) le 21 janvier 1793.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -42611,15 +57273,15 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "hf07",
-        "text": "Jeanne d'Arc a été brûlée à Rouen.",
+        "text": "Jeanne d'Arc a été brûlée à Orléans.",
         "seconds": 10,
-        "explication": "Jeanne d'Arc, condamnée pour hérésie, est brûlée vive sur la place du Vieux-Marché de Rouen le 30 mai 1431. Elle avait environ 19 ans.",
+        "explication": "Jeanne d'Arc, condamnée pour hérésie, est brûlée vive place du Vieux-Marché de Rouen le 30 mai 1431. Orléans est la ville qu'elle a délivrée en 1429.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
@@ -42699,14 +57361,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "La guerre de Cent Ans est une suite de conflits entre France et Angleterre, de 1337 à 1453, soit 116 ans, avec de longues trêves.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -44206,14 +58868,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Le 20 septembre 1792, l'armée française de Kellermann et Dumouriez arrête les Prussiens à Valmy. La République est proclamée le lendemain.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -44223,14 +58885,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Charlemagne meurt à Aix-la-Chapelle le 28 janvier 814, après plus de quarante ans de règne. Son fils Louis le Pieux lui succède.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -44269,15 +58931,15 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "hf80",
-        "text": "Henri IV est le premier roi de France de la dynastie des Bourbons.",
+        "text": "Henri IV est le premier roi de France de la dynastie des Capétiens.",
         "seconds": 10,
-        "explication": "Henri de Navarre devient Henri IV en 1589, premier roi de la branche des Bourbons, après l'assassinat d'Henri III, dernier Valois.",
+        "explication": "Henri de Navarre devient Henri IV en 1589, premier roi de la branche des Bourbons. Les Capétiens règnent depuis Hugues Capet, en 987.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
@@ -44472,7 +59134,7 @@ export const GENERATED_THEMES: Theme[] = [
         "id": "hf89",
         "text": "Quel président a été élu en 1974 ?",
         "seconds": 15,
-        "explication": "Valéry Giscard d'Estaing bat François Mitterrand au second tour en mai 1974 et devient, à 48 ans, le plus jeune président de la Ve.",
+        "explication": "Valéry Giscard d'Estaing bat François Mitterrand au second tour en mai 1974 et devient, à 48 ans, alors le plus jeune président de la Ve République.",
         "choices": [
           {
             "text": "Valéry Giscard d'Estaing"
@@ -46310,14 +60972,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Les pyramides de Gizeh datent de l'Ancien Empire, vers 2600-2500 av. J.-C., sous Khéops, Khéphren et Mykérinos : plus de 2 000 ans avant Rome.",
         "choices": [
           {
-            "text": "Faux"
+            "text": "Vrai"
           },
           {
-            "text": "Vrai"
+            "text": "Faux"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -46535,14 +61197,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Napoléon naît le 15 août 1769 à Ajaccio, un an après le rattachement de la Corse à la France par Gênes (traité de Versailles, 1768).",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -46831,15 +61493,15 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "hm27",
-        "text": "La Première Guerre mondiale s'est terminée en 1918.",
+        "text": "La Première Guerre mondiale s'est terminée en 1916.",
         "seconds": 10,
         "explication": "L'armistice est signé le 11 novembre 1918 à Rethondes et met fin aux combats de la Première Guerre mondiale, commencée en 1914.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
@@ -48006,27 +62668,27 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "L'URSS cesse d'exister le 26 décembre 1991, après la démission de Gorbatchev : quinze républiques deviennent indépendantes.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
         "id": "hm77",
-        "text": "Nelson Mandela a été président de l'Afrique du Sud.",
+        "text": "Nelson Mandela a été président du Zimbabwe.",
         "seconds": 10,
-        "explication": "Libéré en 1990 après 27 ans de prison, Nelson Mandela est élu président en 1994, lors des premières élections multiraciales du pays.",
+        "explication": "Libéré en 1990 après 27 ans de prison, Nelson Mandela est élu président de l'Afrique du Sud en 1994, lors des premières élections multiraciales du pays.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
@@ -48074,14 +62736,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "La légende veut que Romulus fonde Rome en 753 av. J.-C. après avoir tué son frère Rémus. La date est traditionnelle, non historique.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -48833,14 +63495,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "En 490 av. J.-C., les Athéniens battent l'armée perse de Darius Ier à Marathon, lors de la première guerre médique.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -49575,14 +64237,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "C'est un mythe : la Muraille est longue mais trop étroite pour être distinguée à cette distance (384 000 km), comme l'ont confirmé les astronautes.",
         "choices": [
           {
-            "text": "Faux"
+            "text": "Vrai"
           },
           {
-            "text": "Vrai"
+            "text": "Faux"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -50275,6 +64937,5854 @@ export const GENERATED_THEMES: Theme[] = [
     ]
   },
   {
+    "id": "inventions-decouvertes",
+    "name": "Inventions et découvertes",
+    "emoji": "💡",
+    "hue": 90,
+    "category": "Sciences et nature",
+    "questions": [
+      {
+        "id": "inv001",
+        "text": "Qui a conçu le moteur qui porte son nom en 1893 ?",
+        "seconds": 20,
+        "explication": "Rudolf Diesel conçoit un moteur à combustion à allumage par compression, plus efficace que le moteur à essence.",
+        "choices": [
+          {
+            "text": "Rudolf Diesel"
+          },
+          {
+            "text": "Étienne Lenoir"
+          },
+          {
+            "text": "Nicolaus Otto"
+          },
+          {
+            "text": "Gottlieb Daimler"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "inv002",
+        "text": "Quels animaux sont les premiers passagers d'une montgolfière en 1783 ?",
+        "seconds": 15,
+        "explication": "Le 19 septembre 1783, à Versailles, devant Louis XVI, le mouton, le canard et le coq s'élèvent pendant huit minutes.",
+        "choices": [
+          {
+            "text": "Un chat et un chien"
+          },
+          {
+            "text": "Un singe et un perroquet"
+          },
+          {
+            "text": "Un mouton, un canard et un coq"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "inv003",
+        "text": "Quel avion de ligne supersonique a été développé par la France et le Royaume-Uni ?",
+        "seconds": 15,
+        "explication": "Le Concorde, en service de 1976 à 2003, traversait l'Atlantique en environ trois heures et demie à plus de deux fois la vitesse du son.",
+        "choices": [
+          {
+            "text": "Le Boeing 747"
+          },
+          {
+            "text": "Le Concorde"
+          },
+          {
+            "text": "Le Tupolev Tu-144"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "inv004",
+        "text": "Qui a inventé le téléphone portable en 1973 ?",
+        "seconds": 15,
+        "explication": "Martin Cooper passe le premier appel d'un portable depuis une rue de New York, en 1973.",
+        "choices": [
+          {
+            "text": "Nokia"
+          },
+          {
+            "text": "Bill Gates"
+          },
+          {
+            "text": "Steve Jobs"
+          },
+          {
+            "text": "Martin Cooper, chez Motorola"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "inv005",
+        "text": "Quelle cité antique a fourni la pierre qui permit à Champollion de déchiffrer les hiéroglyphes ?",
+        "seconds": 20,
+        "explication": "La pierre de Rosette, découverte en 1799, porte le même texte en trois écritures. Champollion déchiffre les hiéroglyphes en 1822.",
+        "choices": [
+          {
+            "text": "Memphis"
+          },
+          {
+            "text": "Rosette"
+          },
+          {
+            "text": "Thèbes"
+          },
+          {
+            "text": "Alexandrie"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "inv006",
+        "text": "Quelle civilisation a inventé la roue vers 3500 av. J.-C. ?",
+        "seconds": 15,
+        "explication": "La roue est d'abord utilisée par les potiers puis par les chars en Mésopotamie ; elle n'est pas utilisée dans toutes les civilisations.",
+        "choices": [
+          {
+            "text": "La Mésopotamie"
+          },
+          {
+            "text": "L'Égypte"
+          },
+          {
+            "text": "La Chine"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "inv007",
+        "text": "Quel astronome américain a découvert Pluton en 1930 ?",
+        "seconds": 15,
+        "explication": "Tombaugh a repéré Pluton sur des photos de l'observatoire Lowell. L'objet est reclassé en planète naine en 2006.",
+        "choices": [
+          {
+            "text": "Carl Sagan"
+          },
+          {
+            "text": "Percival Lowell"
+          },
+          {
+            "text": "Clyde Tombaugh"
+          },
+          {
+            "text": "Edwin Hubble"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "inv008",
+        "text": "Quel Français a inventé la conserve alimentaire ?",
+        "seconds": 15,
+        "explication": "Appert, confiseur, met au point au début du XIXe siècle la conservation des aliments en bocaux chauffés, appelée « appertisation ».",
+        "choices": [
+          {
+            "text": "Auguste Escoffier"
+          },
+          {
+            "text": "Louis Pasteur"
+          },
+          {
+            "text": "Nicolas Appert"
+          },
+          {
+            "text": "Denis Papin"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "inv009",
+        "text": "Quel mathématicien britannique a conçu la machine analytique au XIXe siècle ?",
+        "seconds": 20,
+        "explication": "Babbage a dessiné dès 1837 une machine à cartes perforées, ancêtre de l'ordinateur, que son époque n'a pas pu construire.",
+        "choices": [
+          {
+            "text": "Charles Babbage"
+          },
+          {
+            "text": "George Boole"
+          },
+          {
+            "text": "Isaac Newton"
+          },
+          {
+            "text": "Alan Turing"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "inv010",
+        "text": "Quelle entreprise d'armes a commercialisé la première machine à écrire en 1873 ?",
+        "seconds": 20,
+        "explication": "Remington, fabricant d'armes, a commercialisé la machine à écrire à clavier QWERTY en 1873 ; la disposition des lettres évitait que les barres ne se coincent.",
+        "choices": [
+          {
+            "text": "Underwood"
+          },
+          {
+            "text": "Remington"
+          },
+          {
+            "text": "Singer"
+          },
+          {
+            "text": "Olivetti"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "inv011",
+        "text": "Lesquelles de ces réalisations sont dues à Pasteur ?",
+        "seconds": 30,
+        "explication": "Pasteur a mis au point la pasteurisation et des vaccins contre la rage et le charbon ; Fleming a découvert la pénicilline.",
+        "choices": [
+          {
+            "text": "Le vaccin contre la rage"
+          },
+          {
+            "text": "La pasteurisation"
+          },
+          {
+            "text": "Le vaccin contre le charbon"
+          },
+          {
+            "text": "La pénicilline"
+          },
+          {
+            "text": "Les rayons X"
+          },
+          {
+            "text": "Le stéthoscope"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "multiple": true
+      },
+      {
+        "id": "inv012",
+        "text": "Quelle locomotive de Stephenson remporte les essais de Rainhill en 1829 ?",
+        "seconds": 20,
+        "explication": "La Rocket atteint environ 48 km/h et lance le chemin de fer en Grande-Bretagne.",
+        "choices": [
+          {
+            "text": "La Flèche"
+          },
+          {
+            "text": "La Locomotion"
+          },
+          {
+            "text": "Le Puffing Billy"
+          },
+          {
+            "text": "La Rocket"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "inv013",
+        "text": "Quel mathématicien britannique est l'un des pères de l'informatique ?",
+        "seconds": 20,
+        "explication": "Turing propose en 1936 la « machine de Turing » et contribue à déchiffrer le code Enigma pendant la Seconde Guerre mondiale.",
+        "choices": [
+          {
+            "text": "Isaac Newton"
+          },
+          {
+            "text": "Alan Turing"
+          },
+          {
+            "text": "Charles Babbage"
+          },
+          {
+            "text": "George Boole"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "inv014",
+        "text": "Lesquels de ces moyens de transport utilisent la vapeur ?",
+        "seconds": 25,
+        "explication": "La locomotive et le fardier de Cugnot fonctionnent à la vapeur ; la draisienne se propulse à pied, la montgolfière à air chaud.",
+        "choices": [
+          {
+            "text": "La draisienne"
+          },
+          {
+            "text": "La locomotive"
+          },
+          {
+            "text": "Le fardier de Cugnot"
+          },
+          {
+            "text": "La montgolfière"
+          }
+        ],
+        "correct": [
+          1,
+          2
+        ],
+        "multiple": true
+      },
+      {
+        "id": "inv015",
+        "text": "Quel pape a instauré le calendrier utilisé aujourd'hui en 1582 ?",
+        "seconds": 15,
+        "explication": "Le calendrier grégorien corrige les erreurs du calendrier julien ; la France l'adopte dès décembre 1582, l'Angleterre en 1752.",
+        "choices": [
+          {
+            "text": "Grégoire XIII"
+          },
+          {
+            "text": "Léon X"
+          },
+          {
+            "text": "Pie XII"
+          },
+          {
+            "text": "Jules César"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "inv016",
+        "text": "Quel pionnier brésilien a volé avec le 14-bis à Paris en 1906 ?",
+        "seconds": 15,
+        "explication": "Santos-Dumont décolle à Bagatelle le 23 octobre 1906 avec le 14-bis, premier vol d'un aéroplane homologué en Europe.",
+        "choices": [
+          {
+            "text": "Louis Blériot"
+          },
+          {
+            "text": "Clément Ader"
+          },
+          {
+            "text": "Henri Farman"
+          },
+          {
+            "text": "Alberto Santos-Dumont"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "inv017",
+        "text": "Quel médecin allemand a découvert le bacille de la tuberculose en 1882 ?",
+        "seconds": 20,
+        "explication": "Koch reçoit le Nobel de médecine en 1905. Il avait déjà identifié le bacille du charbon puis celui du choléra.",
+        "choices": [
+          {
+            "text": "Paul Ehrlich"
+          },
+          {
+            "text": "Wilhelm Röntgen"
+          },
+          {
+            "text": "Robert Koch"
+          },
+          {
+            "text": "Louis Pasteur"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "inv018",
+        "text": "Quel astronome suédois a donné son nom à une échelle de température ?",
+        "seconds": 20,
+        "explication": "Anders Celsius propose en 1742 une échelle centésimale ; il avait d'abord mis 100 pour la congélation et 0 pour l'ébullition.",
+        "choices": [
+          {
+            "text": "André Ampère"
+          },
+          {
+            "text": "Daniel Fahrenheit"
+          },
+          {
+            "text": "Anders Celsius"
+          },
+          {
+            "text": "Lord Kelvin"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "inv019",
+        "text": "Quel baron allemand a inventé la draisienne en 1817 ?",
+        "seconds": 15,
+        "explication": "La draisienne, ancêtre du vélo, n'avait pas de pédales : le cycliste se propulsait en poussant sur le sol avec ses pieds.",
+        "choices": [
+          {
+            "text": "Carl Benz"
+          },
+          {
+            "text": "Gottlieb Daimler"
+          },
+          {
+            "text": "Pierre Michaux"
+          },
+          {
+            "text": "Karl von Drais"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "inv020",
+        "text": "Que désigne le code « · · · – – – · · · » en morse ?",
+        "seconds": 15,
+        "explication": "SOS est adopté comme signal de détresse international en 1906 car il est facile à émettre et à reconnaître.",
+        "choices": [
+          {
+            "text": "CQD"
+          },
+          {
+            "text": "SOS"
+          },
+          {
+            "text": "Mayday"
+          },
+          {
+            "text": "HELP"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "inv021",
+        "text": "Quel physicien français a inventé le cohéreur, détecteur d'ondes radio ?",
+        "seconds": 20,
+        "explication": "Branly met au point en 1890 le cohéreur, détecteur d'ondes utilisé par Marconi : c'est une étape vers la radio.",
+        "choices": [
+          {
+            "text": "Édouard Branly"
+          },
+          {
+            "text": "Henri Becquerel"
+          },
+          {
+            "text": "Étienne-Jules Marey"
+          },
+          {
+            "text": "Gustave Eiffel"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "inv022",
+        "text": "Lesquelles de ces inventions sont dues à des femmes ?",
+        "seconds": 30,
+        "explication": "Josephine Cochrane (lave-vaisselle, 1886), Mary Anderson (essuie-glace, 1903) et Stephanie Kwolek (Kevlar, 1965) sont des inventrices.",
+        "choices": [
+          {
+            "text": "Le téléphone"
+          },
+          {
+            "text": "Le lave-vaisselle"
+          },
+          {
+            "text": "L'ampoule"
+          },
+          {
+            "text": "Le Kevlar"
+          },
+          {
+            "text": "La dynamite"
+          },
+          {
+            "text": "L'essuie-glace"
+          }
+        ],
+        "correct": [
+          1,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "inv023",
+        "text": "Lesquelles de ces inventions sont inspirées de la nature ?",
+        "seconds": 25,
+        "explication": "Le Velcro s'inspire de la bardane, et le Shinkansen 500 du bec du martin-pêcheur.",
+        "choices": [
+          {
+            "text": "Le Velcro"
+          },
+          {
+            "text": "La boussole"
+          },
+          {
+            "text": "Le Shinkansen"
+          },
+          {
+            "text": "Le paratonnerre"
+          }
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "multiple": true
+      },
+      {
+        "id": "inv024",
+        "text": "Lesquels de ces objets servent à s'orienter ou à se repérer en mer ?",
+        "seconds": 30,
+        "explication": "Boussole, sextant et chronomètre de marine ont guidé les navigateurs ; le baromètre prévoit seulement le temps.",
+        "choices": [
+          {
+            "text": "La boussole"
+          },
+          {
+            "text": "Le sextant"
+          },
+          {
+            "text": "Le baromètre"
+          },
+          {
+            "text": "Le microscope"
+          },
+          {
+            "text": "Le stéthoscope"
+          },
+          {
+            "text": "Le chronomètre de marine"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "inv025",
+        "text": "Quel matériau, mis au point en 1907, est le premier plastique synthétique ?",
+        "seconds": 20,
+        "explication": "Léo Baekeland invente la bakélite, plastique isolant utilisé pour les téléphones, les radios et de nombreux objets du quotidien.",
+        "choices": [
+          {
+            "text": "Le téflon"
+          },
+          {
+            "text": "Le polystyrène"
+          },
+          {
+            "text": "La bakélite"
+          },
+          {
+            "text": "Le nylon"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "inv026",
+        "text": "Quel Français a fabriqué la première machine à coudre en 1830 ?",
+        "seconds": 12,
+        "explication": "Thimonnier, tailleur de Saint-Étienne, conçoit une machine à coudre en bois ; ses ateliers sont détruits par des ouvriers qui craignent pour leur emploi.",
+        "choices": [
+          {
+            "text": "Nicolas Appert"
+          },
+          {
+            "text": "Barthélemy Thimonnier"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "inv027",
+        "text": "Que calcule le mécanisme d'Anticythère, retrouvé dans une épave grecque ?",
+        "seconds": 15,
+        "explication": "Cet engrenage antique, daté d'environ 100 av. J.-C., prévoyait les éclipses et les positions de la Lune et du Soleil.",
+        "choices": [
+          {
+            "text": "Les vents"
+          },
+          {
+            "text": "La position des astres"
+          },
+          {
+            "text": "Les distances sur mer"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "inv028",
+        "text": "Quel instrument inventé par Laennec écoute le cœur et les poumons ?",
+        "seconds": 20,
+        "explication": "René Laennec invente le stéthoscope en 1816 avec un simple cylindre de papier roulé, pour ausculter une patiente.",
+        "choices": [
+          {
+            "text": "Le thermomètre"
+          },
+          {
+            "text": "Le microscope"
+          },
+          {
+            "text": "Le sphygmomanomètre"
+          },
+          {
+            "text": "Le stéthoscope"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "inv029",
+        "text": "Quel moine a étudié l'hérédité avec des pois ?",
+        "seconds": 20,
+        "explication": "Mendel, moine augustin morave, croise des pois dans son jardin dès 1856. Ses lois sont redécouvertes vers 1900.",
+        "choices": [
+          {
+            "text": "Louis Pasteur"
+          },
+          {
+            "text": "Gregor Mendel"
+          },
+          {
+            "text": "Francis Crick"
+          },
+          {
+            "text": "Charles Darwin"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "inv030",
+        "text": "Qui a fait breveter la première automobile à moteur à essence en 1886 ?",
+        "seconds": 15,
+        "explication": "Benz dépose son brevet pour la Motorwagen en janvier 1886 ; sa femme Bertha effectue le premier long trajet en 1888.",
+        "choices": [
+          {
+            "text": "Karl Benz"
+          },
+          {
+            "text": "Henry Ford"
+          },
+          {
+            "text": "Louis Renault"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "inv031",
+        "text": "Lesquelles de ces inventions sont d'Edison ?",
+        "seconds": 30,
+        "explication": "Edison a perfectionné l'ampoule, inventé le phonographe et conçu un kinétoscope ; le téléphone est de Bell, la dynamite de Nobel, le paratonnerre de Franklin.",
+        "choices": [
+          {
+            "text": "La dynamite"
+          },
+          {
+            "text": "Le kinétoscope"
+          },
+          {
+            "text": "Le paratonnerre"
+          },
+          {
+            "text": "Le téléphone"
+          },
+          {
+            "text": "Le phonographe"
+          },
+          {
+            "text": "L'ampoule perfectionnée"
+          }
+        ],
+        "correct": [
+          1,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "inv032",
+        "text": "Quelle chimiste a réalisé la célèbre « photo 51 » de l'ADN ?",
+        "seconds": 15,
+        "explication": "La photo 51, cliché de diffraction de rayons X de l'ADN, a aidé Watson et Crick à établir la structure en double hélice en 1953.",
+        "choices": [
+          {
+            "text": "Rosalind Franklin"
+          },
+          {
+            "text": "Marie Curie"
+          },
+          {
+            "text": "Barbara McClintock"
+          },
+          {
+            "text": "Dorothy Hodgkin"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "inv033",
+        "text": "Qui a déposé en 1876 le brevet du téléphone ?",
+        "seconds": 20,
+        "explication": "Bell a déposé son brevet en février 1876 ; sa première phrase fut : « Monsieur Watson, venez ici, j'ai besoin de vous ».",
+        "choices": [
+          {
+            "text": "Samuel Morse"
+          },
+          {
+            "text": "Guglielmo Marconi"
+          },
+          {
+            "text": "Thomas Edison"
+          },
+          {
+            "text": "Alexander Graham Bell"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "inv034",
+        "text": "Quel savant grec a calculé la circonférence de la Terre ?",
+        "seconds": 12,
+        "explication": "Vers 240 av. J.-C., Ératosthène compare l'ombre d'un bâton à Alexandrie et à Syène, et estime la circonférence de la Terre avec une bonne précision.",
+        "choices": [
+          {
+            "text": "Ératosthène"
+          },
+          {
+            "text": "Euclide"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "inv035",
+        "text": "Quel médecin a découvert l'importance de se laver les mains avant les accouchements ?",
+        "seconds": 20,
+        "explication": "Semmelweis, médecin hongrois, fait baisser la mortalité des mères en imposant le lavage des mains dans son service en 1847.",
+        "choices": [
+          {
+            "text": "Louis Pasteur"
+          },
+          {
+            "text": "Ignace Semmelweis"
+          },
+          {
+            "text": "Robert Koch"
+          },
+          {
+            "text": "Joseph Lister"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "inv036",
+        "text": "Quel inventeur a donné son nom à l'unité de champ magnétique ?",
+        "seconds": 15,
+        "explication": "Le tesla mesure l'intensité d'un champ magnétique. Tesla a aussi contribué à développer le courant alternatif et le moteur à induction.",
+        "choices": [
+          {
+            "text": "Georg Ohm"
+          },
+          {
+            "text": "Thomas Edison"
+          },
+          {
+            "text": "Nikola Tesla"
+          },
+          {
+            "text": "Michael Faraday"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "inv037",
+        "text": "Dans quel pays la boussole a-t-elle été inventée ?",
+        "seconds": 15,
+        "explication": "Les Chinois ont utilisé la boussole magnétique dès les premiers siècles, d'abord pour orienter les bâtiments puis pour naviguer.",
+        "choices": [
+          {
+            "text": "La Grèce"
+          },
+          {
+            "text": "L'Italie"
+          },
+          {
+            "text": "La Chine"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "inv038",
+        "text": "Quel savant a proposé que la Terre tourne autour du Soleil en 1543 ?",
+        "seconds": 20,
+        "explication": "Copernic publie « Des révolutions des orbes célestes » en 1543, année de sa mort : il place le Soleil au centre de l'Univers connu.",
+        "choices": [
+          {
+            "text": "Nicolas Copernic"
+          },
+          {
+            "text": "Tycho Brahe"
+          },
+          {
+            "text": "Johannes Kepler"
+          },
+          {
+            "text": "Galilée"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "inv039",
+        "text": "Quel ingénieur allemand a construit en 1941 le premier ordinateur programmable ?",
+        "seconds": 20,
+        "explication": "Konrad Zuse achève le Z3 en 1941 à Berlin ; il fonctionnait avec des relais électromécaniques et un programme sur bande perforée.",
+        "choices": [
+          {
+            "text": "Konrad Zuse"
+          },
+          {
+            "text": "John von Neumann"
+          },
+          {
+            "text": "Charles Babbage"
+          },
+          {
+            "text": "Alan Turing"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "inv040",
+        "text": "Lesquels de ces scientifiques ont reçu deux prix Nobel ?",
+        "seconds": 30,
+        "explication": "Marie Curie (physique et chimie), Linus Pauling (chimie et paix) et Frederick Sanger (deux Nobel de chimie) sont doublement récompensés.",
+        "choices": [
+          {
+            "text": "Marie Curie"
+          },
+          {
+            "text": "Pierre Curie"
+          },
+          {
+            "text": "Frederick Sanger"
+          },
+          {
+            "text": "Linus Pauling"
+          },
+          {
+            "text": "Albert Einstein"
+          },
+          {
+            "text": "Alexander Fleming"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "inv041",
+        "text": "Quel inventeur a créé le télégraphe électrique et un code célèbre ?",
+        "seconds": 20,
+        "explication": "Samuel Morse et Alfred Vail mettent au point un code de points et de traits, transmis par télégraphe en 1844.",
+        "choices": [
+          {
+            "text": "Thomas Edison"
+          },
+          {
+            "text": "Alexander Bell"
+          },
+          {
+            "text": "Guglielmo Marconi"
+          },
+          {
+            "text": "Samuel Morse"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "inv042",
+        "text": "Quel biologiste a découvert les groupes sanguins A, B et O en 1901 ?",
+        "seconds": 20,
+        "explication": "Landsteiner reçoit le Nobel de médecine en 1930 ; sa découverte a rendu les transfusions sanguines beaucoup plus sûres.",
+        "choices": [
+          {
+            "text": "Jonas Salk"
+          },
+          {
+            "text": "Karl Landsteiner"
+          },
+          {
+            "text": "Louis Pasteur"
+          },
+          {
+            "text": "Ivan Pavlov"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "inv043",
+        "text": "Lesquelles de ces inventions datent du XXe siècle ?",
+        "seconds": 30,
+        "explication": "Le transistor (1947), le laser (1960) et le radar (années 1930) sont du XXe siècle.",
+        "choices": [
+          {
+            "text": "Le transistor"
+          },
+          {
+            "text": "La boussole"
+          },
+          {
+            "text": "Le radar"
+          },
+          {
+            "text": "Le phonographe"
+          },
+          {
+            "text": "La machine à vapeur"
+          },
+          {
+            "text": "Le laser"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "inv044",
+        "text": "Quel Hongrois a inventé le célèbre casse-tête cubique en 1974 ?",
+        "seconds": 15,
+        "explication": "Rubik, professeur d'architecture, a créé le cube pour expliquer les volumes à ses élèves. Il a mis un mois à résoudre son propre cube.",
+        "choices": [
+          {
+            "text": "Béla Bartók"
+          },
+          {
+            "text": "László Bíró"
+          },
+          {
+            "text": "Ernő Rubik"
+          },
+          {
+            "text": "János Bolyai"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "inv045",
+        "text": "Qui a ouvert en 1863 le premier métro du monde ?",
+        "seconds": 20,
+        "explication": "Le métro de Londres ouvre le 10 janvier 1863 avec des trains à vapeur. Le métro de Paris ouvre en 1900.",
+        "choices": [
+          {
+            "text": "New York"
+          },
+          {
+            "text": "Paris"
+          },
+          {
+            "text": "Berlin"
+          },
+          {
+            "text": "Londres"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "inv046",
+        "text": "Lesquels de ces savants sont britanniques ?",
+        "seconds": 30,
+        "explication": "Newton, Darwin et Faraday sont britanniques ; Galilée et Volta sont italiens, Pasteur français.",
+        "choices": [
+          {
+            "text": "Louis Pasteur"
+          },
+          {
+            "text": "Galilée"
+          },
+          {
+            "text": "Isaac Newton"
+          },
+          {
+            "text": "Michael Faraday"
+          },
+          {
+            "text": "Charles Darwin"
+          },
+          {
+            "text": "Alessandro Volta"
+          }
+        ],
+        "correct": [
+          2,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "inv047",
+        "text": "Quel médecin britannique a mis au point le vaccin contre la variole en 1796 ?",
+        "seconds": 20,
+        "explication": "Jenner a remarqué que les trayeuses ayant eu la vaccine étaient protégées de la variole ; « vaccin » vient de « vacca », la vache en latin.",
+        "choices": [
+          {
+            "text": "Edward Jenner"
+          },
+          {
+            "text": "Alexander Fleming"
+          },
+          {
+            "text": "Louis Pasteur"
+          },
+          {
+            "text": "Robert Koch"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "inv048",
+        "text": "Quel navigateur portugais atteint les Indes par la mer en 1498 ?",
+        "seconds": 12,
+        "explication": "Vasco de Gama contourne l'Afrique et arrive à Calicut en 1498.",
+        "choices": [
+          {
+            "text": "Magellan"
+          },
+          {
+            "text": "Vasco de Gama"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "inv049",
+        "text": "Quel médecin canadien a découvert l'insuline avec Charles Best ?",
+        "seconds": 20,
+        "explication": "Banting et Best isolent l'insuline en 1921 : Banting reçoit le Nobel de médecine en 1923 avec Macleod.",
+        "choices": [
+          {
+            "text": "William Osler"
+          },
+          {
+            "text": "Frederick Banting"
+          },
+          {
+            "text": "Alexander Fleming"
+          },
+          {
+            "text": "Jonas Salk"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "inv050",
+        "text": "Quel prix Nobel de physique 1909 récompense la télégraphie sans fil ?",
+        "seconds": 20,
+        "explication": "Marconi partage le Nobel de 1909 avec Karl Braun. Il réalise une première liaison transatlantique en 1901.",
+        "choices": [
+          {
+            "text": "Nikola Tesla"
+          },
+          {
+            "text": "Édouard Branly"
+          },
+          {
+            "text": "Guglielmo Marconi"
+          },
+          {
+            "text": "Heinrich Hertz"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "inv051",
+        "text": "Quel inventeur a eu l'idée du Velcro en observant des fruits ?",
+        "seconds": 15,
+        "explication": "De retour de promenade, de Mestral observe au microscope les petits crochets de la bardane qui accrochent les poils de son chien.",
+        "choices": [
+          {
+            "text": "Percy Spencer"
+          },
+          {
+            "text": "George de Mestral"
+          },
+          {
+            "text": "Spencer Silver"
+          },
+          {
+            "text": "Roy Plunkett"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "inv052",
+        "text": "Qui a créé par hasard le four à micro-ondes ?",
+        "seconds": 15,
+        "explication": "Spencer, ingénieur chez Raytheon, a remarqué en 1945 qu'une barre de chocolat avait fondu dans sa poche près d'un radar.",
+        "choices": [
+          {
+            "text": "Alexander Fleming"
+          },
+          {
+            "text": "Charles Goodyear"
+          },
+          {
+            "text": "Thomas Edison"
+          },
+          {
+            "text": "Percy Spencer"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "inv053",
+        "text": "Quelle découverte est associée à la chute d'une pomme ?",
+        "seconds": 12,
+        "explication": "Selon l'anecdote, la chute d'une pomme aurait fait comprendre à Newton que la force qui retient la Lune est celle qui fait tomber les objets.",
+        "choices": [
+          {
+            "text": "La gravitation universelle"
+          },
+          {
+            "text": "La relativité"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "inv054",
+        "text": "Lesquelles de ces planètes ont été découvertes à l'époque moderne ?",
+        "seconds": 25,
+        "explication": "Uranus (1781) et Neptune (1846) ont été découvertes grâce au télescope ; Mars et Saturne sont visibles à l'œil nu.",
+        "choices": [
+          {
+            "text": "Mars"
+          },
+          {
+            "text": "Neptune"
+          },
+          {
+            "text": "Saturne"
+          },
+          {
+            "text": "Uranus"
+          }
+        ],
+        "correct": [
+          1,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "inv055",
+        "text": "Qui a effectué la première traversée de l'Atlantique en solitaire sans escale, en 1927 ?",
+        "seconds": 12,
+        "explication": "Lindbergh relie New York à Paris en 33 heures aux commandes du « Spirit of St. Louis ».",
+        "choices": [
+          {
+            "text": "Louis Blériot"
+          },
+          {
+            "text": "Charles Lindbergh"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "inv056",
+        "text": "Quelle cuisinière américaine a inventé le cookie aux pépites de chocolat en 1938 ?",
+        "seconds": 20,
+        "explication": "Ruth Wakefield, qui tenait l'auberge Toll House, a ajouté du chocolat coupé en morceaux à sa pâte à biscuits.",
+        "choices": [
+          {
+            "text": "Rachel Ray"
+          },
+          {
+            "text": "Betty Crocker"
+          },
+          {
+            "text": "Ruth Wakefield"
+          },
+          {
+            "text": "Julia Child"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "inv057",
+        "text": "Comment s'appelle le premier satellite artificiel français, lancé en 1965 ?",
+        "seconds": 20,
+        "explication": "Le satellite Astérix est lancé le 26 novembre 1965 depuis Hammaguir, en Algérie, par une fusée Diamant, qui fait de la France la troisième puissance spatiale.",
+        "choices": [
+          {
+            "text": "Astérix"
+          },
+          {
+            "text": "Obélix"
+          },
+          {
+            "text": "Spoutnik"
+          },
+          {
+            "text": "Explorer"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "inv058",
+        "text": "Lesquelles de ces machines ont été dessinées par Léonard de Vinci ?",
+        "seconds": 30,
+        "explication": "Léonard de Vinci a dessiné des machines volantes, un char blindé et un parachute pyramidal au XVe siècle ; le parachute a été testé avec succès en 2000.",
+        "choices": [
+          {
+            "text": "Un téléphone"
+          },
+          {
+            "text": "Une ampoule"
+          },
+          {
+            "text": "Une imprimerie"
+          },
+          {
+            "text": "Un parachute"
+          },
+          {
+            "text": "Un char d'assaut"
+          },
+          {
+            "text": "Un hélicoptère"
+          }
+        ],
+        "correct": [
+          3,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "inv059",
+        "text": "Quel jouet est né en 1943 d'un ressort tombé d'une étagère ?",
+        "seconds": 15,
+        "explication": "Richard James, ingénieur naval, voit un ressort « marcher » en tombant d'une étagère et en fait un jouet en 1945.",
+        "choices": [
+          {
+            "text": "Le Rubik's Cube"
+          },
+          {
+            "text": "La toupie"
+          },
+          {
+            "text": "Le Slinky"
+          },
+          {
+            "text": "Le yo-yo"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "inv060",
+        "text": "Lesquelles de ces unités portent le nom d'un inventeur ou savant ?",
+        "seconds": 30,
+        "explication": "Watt, volt (Volta) et ampère (Ampère) portent un nom de savant ; mètre, litre et gramme viennent de mots grecs ou latins.",
+        "choices": [
+          {
+            "text": "Le volt"
+          },
+          {
+            "text": "Le watt"
+          },
+          {
+            "text": "Le mètre"
+          },
+          {
+            "text": "L'ampère"
+          },
+          {
+            "text": "Le gramme"
+          },
+          {
+            "text": "Le litre"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "inv061",
+        "text": "Quelle plus ancienne photographie conservée date des années 1820 ?",
+        "seconds": 20,
+        "explication": "Niépce a réalisé « Point de vue du Gras » vers 1826-1827, avec une pose de plusieurs heures.",
+        "choices": [
+          {
+            "text": "Celle de Louis Daguerre"
+          },
+          {
+            "text": "Celle de Nicéphore Niépce"
+          },
+          {
+            "text": "Celle des frères Lumière"
+          },
+          {
+            "text": "Celle de Kodak"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "inv062",
+        "text": "Quelle machine d'Edison enregistre et reproduit le son en 1877 ?",
+        "seconds": 15,
+        "explication": "Le phonographe grave les sons sur un cylindre ; le gramophone de Berliner, qui utilise un disque plat, arrive ensuite.",
+        "choices": [
+          {
+            "text": "Le phonographe"
+          },
+          {
+            "text": "Le magnétophone"
+          },
+          {
+            "text": "Le téléphone"
+          },
+          {
+            "text": "Le gramophone"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "inv063",
+        "text": "Lesquelles de ces inventions concernent la lumière ?",
+        "seconds": 30,
+        "explication": "Ampoule, laser et photographie exploitent la lumière ; le phonographe enregistre le son, la dynamite explose, le stéthoscope écoute le corps.",
+        "choices": [
+          {
+            "text": "La dynamite"
+          },
+          {
+            "text": "L'ampoule électrique"
+          },
+          {
+            "text": "La photographie"
+          },
+          {
+            "text": "Le laser"
+          },
+          {
+            "text": "Le phonographe"
+          },
+          {
+            "text": "Le stéthoscope"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "inv064",
+        "text": "Quel inventeur hongrois a mis au point le stylo à bille ?",
+        "seconds": 15,
+        "explication": "Bíró dépose son brevet en 1938 : il remplaçait les plumes à encre par une bille qui roule dans une encre épaisse.",
+        "choices": [
+          {
+            "text": "Lewis Waterman"
+          },
+          {
+            "text": "Marcel Bich"
+          },
+          {
+            "text": "Ernő Rubik"
+          },
+          {
+            "text": "László Bíró"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "inv065",
+        "text": "Dans quel pays le papier a-t-il été inventé ?",
+        "seconds": 20,
+        "explication": "Le papier est attribué à Cai Lun, fonctionnaire chinois, vers l'an 105 ; il se diffuse en Europe via le monde arabe.",
+        "choices": [
+          {
+            "text": "L'Égypte"
+          },
+          {
+            "text": "La Chine"
+          },
+          {
+            "text": "L'Inde"
+          },
+          {
+            "text": "La Perse"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "inv066",
+        "text": "Qui a traversé la Manche en avion le 25 juillet 1909 ?",
+        "seconds": 15,
+        "explication": "Blériot relie Calais à Douvres en 37 minutes avec son monoplan Blériot XI, et remporte le prix du Daily Mail.",
+        "choices": [
+          {
+            "text": "Louis Blériot"
+          },
+          {
+            "text": "Alberto Santos-Dumont"
+          },
+          {
+            "text": "Henri Farman"
+          },
+          {
+            "text": "Clément Ader"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "inv067",
+        "text": "Quelle entreprise a commercialisé les Post-it ?",
+        "seconds": 15,
+        "explication": "Les Post-it sont nés d'une colle trop faible, mise au point par Spencer Silver ; Art Fry l'a utilisée pour garder sa place dans son recueil de chants.",
+        "choices": [
+          {
+            "text": "Xerox"
+          },
+          {
+            "text": "3M"
+          },
+          {
+            "text": "IBM"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "inv068",
+        "text": "Lesquelles de ces inventions mesurent le temps ?",
+        "seconds": 30,
+        "explication": "L'horloge à pendule, le chronomètre de marine et le sablier mesurent le temps ; boussole, baromètre et sextant servent à s'orienter ou à mesurer la pression.",
+        "choices": [
+          {
+            "text": "Le baromètre"
+          },
+          {
+            "text": "L'horloge à pendule"
+          },
+          {
+            "text": "Le chronomètre de marine"
+          },
+          {
+            "text": "La boussole"
+          },
+          {
+            "text": "Le sablier"
+          },
+          {
+            "text": "Le sextant"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "inv069",
+        "text": "Quel pionnier a inventé le basket-ball en 1891 ?",
+        "seconds": 20,
+        "explication": "Naismith, professeur d'éducation physique, a fixé deux paniers de pêches sur les balcons d'un gymnase pour occuper ses élèves en hiver.",
+        "choices": [
+          {
+            "text": "Walter Camp"
+          },
+          {
+            "text": "George Mikan"
+          },
+          {
+            "text": "James Naismith"
+          },
+          {
+            "text": "Michael Jordan"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "inv070",
+        "text": "Quel comte allemand a donné son nom aux grands dirigeables rigides ?",
+        "seconds": 20,
+        "explication": "Le premier Zeppelin vole en 1900 au-dessus du lac de Constance ; la catastrophe du Hindenburg, en 1937, met fin à l'aventure.",
+        "choices": [
+          {
+            "text": "Alberto Santos-Dumont"
+          },
+          {
+            "text": "Gustave Eiffel"
+          },
+          {
+            "text": "Henri Giffard"
+          },
+          {
+            "text": "Ferdinand von Zeppelin"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "inv071",
+        "text": "Quel inventeur a perfectionné l'ascenseur avec un frein de sécurité en 1853 ?",
+        "seconds": 20,
+        "explication": "Otis démontre en 1854, devant la foule, que son frein bloque l'ascenseur même si le câble casse, ce qui rend possibles les gratte-ciel.",
+        "choices": [
+          {
+            "text": "Werner von Siemens"
+          },
+          {
+            "text": "Thomas Edison"
+          },
+          {
+            "text": "Gustave Eiffel"
+          },
+          {
+            "text": "Elisha Otis"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "inv072",
+        "text": "Quelle planète a été découverte d'abord par le calcul ?",
+        "seconds": 15,
+        "explication": "Urbain Le Verrier calcule la position de Neptune, observée en 1846 par Johann Galle à Berlin.",
+        "choices": [
+          {
+            "text": "Neptune"
+          },
+          {
+            "text": "Uranus"
+          },
+          {
+            "text": "Saturne"
+          },
+          {
+            "text": "Mars"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "inv073",
+        "text": "Quel instrument Evangelista Torricelli a-t-il inventé en 1643 ?",
+        "seconds": 20,
+        "explication": "Torricelli montre que la pression de l'air fait monter le mercure dans un tube : il invente le baromètre à mercure.",
+        "choices": [
+          {
+            "text": "Le microscope"
+          },
+          {
+            "text": "Le thermomètre"
+          },
+          {
+            "text": "Le baromètre"
+          },
+          {
+            "text": "Le sismographe"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "inv074",
+        "text": "Quel physicien est associé à l'expérience d'un chat dans une boîte ?",
+        "seconds": 20,
+        "explication": "Schrödinger imagine ce paradoxe en 1935 pour montrer les limites de l'interprétation de la mécanique quantique.",
+        "choices": [
+          {
+            "text": "Max Planck"
+          },
+          {
+            "text": "Erwin Schrödinger"
+          },
+          {
+            "text": "Niels Bohr"
+          },
+          {
+            "text": "Albert Einstein"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "inv075",
+        "text": "Lesquelles de ces inventions viennent du Moyen Âge ?",
+        "seconds": 30,
+        "explication": "Les lunettes et les horloges mécaniques sont apparues en Europe au XIIIe siècle environ.",
+        "choices": [
+          {
+            "text": "L'horloge mécanique"
+          },
+          {
+            "text": "La photographie"
+          },
+          {
+            "text": "La machine à vapeur"
+          },
+          {
+            "text": "Les lunettes"
+          },
+          {
+            "text": "Le téléphone"
+          },
+          {
+            "text": "La pile électrique"
+          }
+        ],
+        "correct": [
+          0,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "inv076",
+        "text": "Quel pharmacien d'Atlanta a inventé le Coca-Cola en 1886 ?",
+        "seconds": 15,
+        "explication": "Pemberton a conçu son sirop comme un remède, puis le Coca-Cola est vendu comme boisson fraîche. Asa Candler rachète la formule.",
+        "choices": [
+          {
+            "text": "Louis Pasteur"
+          },
+          {
+            "text": "Milton Hershey"
+          },
+          {
+            "text": "Henry Heinz"
+          },
+          {
+            "text": "John Pemberton"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "inv077",
+        "text": "Quel industriel suédois a inventé la dynamite ?",
+        "seconds": 12,
+        "explication": "Nobel brevète la dynamite en 1867 ; sa fortune a financé les prix Nobel, décernés depuis 1901.",
+        "choices": [
+          {
+            "text": "Alfred Nobel"
+          },
+          {
+            "text": "Anders Celsius"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "inv078",
+        "text": "Quel oiseau a inspiré l'avant des trains Shinkansen japonais ?",
+        "seconds": 15,
+        "explication": "Le nez du Shinkansen 500 s'inspire du bec du martin-pêcheur, qui réduit le bruit et améliore la pénétration dans l'air.",
+        "choices": [
+          {
+            "text": "Le faucon"
+          },
+          {
+            "text": "Le martin-pêcheur"
+          },
+          {
+            "text": "Le colibri"
+          },
+          {
+            "text": "L'aigle"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "inv079",
+        "text": "Quelle chienne a été le premier être vivant à orbiter autour de la Terre ?",
+        "seconds": 20,
+        "explication": "Laïka est envoyée à bord de Spoutnik 2 en novembre 1957. Elle ne devait pas revenir sur Terre.",
+        "choices": [
+          {
+            "text": "Pavlova"
+          },
+          {
+            "text": "Strelka"
+          },
+          {
+            "text": "Laïka"
+          },
+          {
+            "text": "Belka"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "inv080",
+        "text": "Lesquels de ces navigateurs sont associés aux grandes découvertes ?",
+        "seconds": 30,
+        "explication": "Colomb, Magellan et Vasco de Gama ont exploré les océans au XVe-XVIe siècle ; Gagarine et Armstrong sont des astronautes, Cousteau un explorateur sous-marin.",
+        "choices": [
+          {
+            "text": "Neil Armstrong"
+          },
+          {
+            "text": "Christophe Colomb"
+          },
+          {
+            "text": "Magellan"
+          },
+          {
+            "text": "Youri Gagarine"
+          },
+          {
+            "text": "Vasco de Gama"
+          },
+          {
+            "text": "Jacques Cousteau"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "inv081",
+        "text": "Quel astronome danois a observé précisément les planètes sans télescope ?",
+        "seconds": 20,
+        "explication": "Les mesures de Tycho Brahe, très précises, ont permis à son assistant Kepler de formuler les lois du mouvement des planètes.",
+        "choices": [
+          {
+            "text": "Tycho Brahe"
+          },
+          {
+            "text": "Galilée"
+          },
+          {
+            "text": "Johannes Kepler"
+          },
+          {
+            "text": "Nicolas Copernic"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "inv082",
+        "text": "Lesquelles de ces inventions sont chinoises ?",
+        "seconds": 30,
+        "explication": "Papier, boussole, poudre à canon et imprimerie sont les « quatre grandes inventions » chinoises ; les trois autres sont apparues en Europe.",
+        "choices": [
+          {
+            "text": "La poudre à canon"
+          },
+          {
+            "text": "Le papier"
+          },
+          {
+            "text": "L'horloge à balancier"
+          },
+          {
+            "text": "Le thermomètre"
+          },
+          {
+            "text": "Les lunettes"
+          },
+          {
+            "text": "La boussole"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "inv083",
+        "text": "Qui a inventé le paratonnerre ?",
+        "seconds": 15,
+        "explication": "Franklin propose le paratonnerre vers 1752 après avoir montré que la foudre est un phénomène électrique.",
+        "choices": [
+          {
+            "text": "Alessandro Volta"
+          },
+          {
+            "text": "Michael Faraday"
+          },
+          {
+            "text": "Isaac Newton"
+          },
+          {
+            "text": "Benjamin Franklin"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "inv084",
+        "text": "Lesquels de ces savants sont italiens ?",
+        "seconds": 30,
+        "explication": "Galilée, Volta et Torricelli sont italiens ; Newton, Darwin et Faraday sont britanniques.",
+        "choices": [
+          {
+            "text": "Galilée"
+          },
+          {
+            "text": "Evangelista Torricelli"
+          },
+          {
+            "text": "Isaac Newton"
+          },
+          {
+            "text": "Charles Darwin"
+          },
+          {
+            "text": "Alessandro Volta"
+          },
+          {
+            "text": "Michael Faraday"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "inv085",
+        "text": "Quelle grotte a été découverte en 1940 par des adolescents en Dordogne ?",
+        "seconds": 20,
+        "explication": "Quatre adolescents découvrent par hasard les peintures de Lascaux, datées d'environ 17 000 ans, qui sont fermées au public depuis 1963.",
+        "choices": [
+          {
+            "text": "Niaux"
+          },
+          {
+            "text": "Altamira"
+          },
+          {
+            "text": "Lascaux"
+          },
+          {
+            "text": "Chauvet"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "inv086",
+        "text": "Quel pionnier français a fait décoller l'Éole en 1890 ?",
+        "seconds": 15,
+        "explication": "Ader parcourt environ 50 mètres sur son Éole, un avion à vapeur en forme de chauve-souris, le 9 octobre 1890.",
+        "choices": [
+          {
+            "text": "Louis Blériot"
+          },
+          {
+            "text": "Henri Giffard"
+          },
+          {
+            "text": "Clément Ader"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "inv087",
+        "text": "Quel problème le chronomètre de marine de John Harrison résout-il ?",
+        "seconds": 20,
+        "explication": "Un chronomètre précis permet de comparer l'heure locale à celle du port de départ, ce qui donne la longitude.",
+        "choices": [
+          {
+            "text": "Le calcul de la vitesse"
+          },
+          {
+            "text": "Le calcul de la longitude"
+          },
+          {
+            "text": "La détection des icebergs"
+          },
+          {
+            "text": "La prévision du vent"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "inv088",
+        "text": "Lesquelles de ces inventions sont françaises ?",
+        "seconds": 30,
+        "explication": "Les frères Lumière, Cousteau/Gagnan et les Montgolfier sont français ; Bell, Edison et Nobel viennent d'ailleurs.",
+        "choices": [
+          {
+            "text": "La dynamite"
+          },
+          {
+            "text": "Le cinématographe"
+          },
+          {
+            "text": "Le téléphone"
+          },
+          {
+            "text": "La montgolfière"
+          },
+          {
+            "text": "Le scaphandre autonome"
+          },
+          {
+            "text": "Le phonographe"
+          }
+        ],
+        "correct": [
+          1,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "inv089",
+        "text": "Lesquels de ces inventeurs sont américains ?",
+        "seconds": 30,
+        "explication": "Edison, les frères Wright et Franklin sont américains ; Gutenberg est allemand, Pasteur français, Nobel suédois.",
+        "choices": [
+          {
+            "text": "Alfred Nobel"
+          },
+          {
+            "text": "Thomas Edison"
+          },
+          {
+            "text": "Benjamin Franklin"
+          },
+          {
+            "text": "Louis Pasteur"
+          },
+          {
+            "text": "Les frères Wright"
+          },
+          {
+            "text": "Johannes Gutenberg"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "inv090",
+        "text": "Quel Lyonnais a mis au point un métier à tisser à cartes perforées ?",
+        "seconds": 20,
+        "explication": "Le métier Jacquard (1801), piloté par des cartes perforées, a inspiré les premiers ordinateurs.",
+        "choices": [
+          {
+            "text": "Joseph-Marie Jacquard"
+          },
+          {
+            "text": "Barthélemy Thimonnier"
+          },
+          {
+            "text": "Louis Lumière"
+          },
+          {
+            "text": "Étienne-Jules Marey"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "inv091",
+        "text": "Lesquelles de ces inventions sont japonaises ?",
+        "seconds": 30,
+        "explication": "Sony (Walkman), Shinkansen et Momofuku Ando (nouilles instantanées) viennent du Japon ; Post-it est américain, Velcro suisse, Téflon américain.",
+        "choices": [
+          {
+            "text": "Le Velcro"
+          },
+          {
+            "text": "Le Walkman"
+          },
+          {
+            "text": "Les nouilles instantanées"
+          },
+          {
+            "text": "Le Shinkansen"
+          },
+          {
+            "text": "Le Téflon"
+          },
+          {
+            "text": "Le Post-it"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "inv092",
+        "text": "Lesquels de ces instruments servent à observer ?",
+        "seconds": 30,
+        "explication": "Télescope, microscope et périscope servent à voir ; le baromètre, le thermomètre et le sismographe mesurent.",
+        "choices": [
+          {
+            "text": "Le télescope"
+          },
+          {
+            "text": "Le baromètre"
+          },
+          {
+            "text": "Le sismographe"
+          },
+          {
+            "text": "Le microscope"
+          },
+          {
+            "text": "Le thermomètre"
+          },
+          {
+            "text": "Le périscope"
+          }
+        ],
+        "correct": [
+          0,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "inv093",
+        "text": "Quel Français a inventé le fardier à vapeur en 1769 ?",
+        "seconds": 20,
+        "explication": "Le fardier de Cugnot, tracteur à vapeur destiné à l'artillerie, est considéré comme l'un des premiers véhicules automobiles.",
+        "choices": [
+          {
+            "text": "Clément Ader"
+          },
+          {
+            "text": "Louis Renault"
+          },
+          {
+            "text": "Denis Papin"
+          },
+          {
+            "text": "Nicolas Cugnot"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "inv094",
+        "text": "Qui a lancé la première fusée à propergol liquide en 1926 ?",
+        "seconds": 15,
+        "explication": "Robert Goddard, physicien américain, lance sa fusée en Nouvelle-Angleterre le 16 mars 1926 ; elle monte à environ 12 mètres.",
+        "choices": [
+          {
+            "text": "Robert Goddard"
+          },
+          {
+            "text": "Wernher von Braun"
+          },
+          {
+            "text": "Sergueï Korolev"
+          },
+          {
+            "text": "Constantin Tsiolkovski"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "inv095",
+        "text": "Quel inventeur a perfectionné l'ampoule en utilisant un filament de carbone en 1879 ?",
+        "seconds": 20,
+        "explication": "Edison teste des centaines de matériaux, dont le bambou, pour trouver un filament durable ; Joseph Swan avait fait des ampoules similaires en Angleterre.",
+        "choices": [
+          {
+            "text": "Joseph Swan"
+          },
+          {
+            "text": "Thomas Edison"
+          },
+          {
+            "text": "Nikola Tesla"
+          },
+          {
+            "text": "Humphry Davy"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "inv096",
+        "text": "Lesquels de ces savants sont français ?",
+        "seconds": 30,
+        "explication": "Pasteur, Lavoisier et Becquerel sont français ; Newton est anglais, Galilée italien, Einstein allemand puis suisse et américain.",
+        "choices": [
+          {
+            "text": "Newton"
+          },
+          {
+            "text": "Pasteur"
+          },
+          {
+            "text": "Lavoisier"
+          },
+          {
+            "text": "Becquerel"
+          },
+          {
+            "text": "Galilée"
+          },
+          {
+            "text": "Einstein"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "inv097",
+        "text": "Quel chimiste français est surnommé le père de la chimie moderne ?",
+        "seconds": 12,
+        "explication": "Lavoisier énonce que « rien ne se perd, rien ne se crée, tout se transforme » ; il est guillotiné en 1794.",
+        "choices": [
+          {
+            "text": "Louis Pasteur"
+          },
+          {
+            "text": "Antoine Lavoisier"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "inv098",
+        "text": "Lesquelles de ces découvertes sont dues au hasard ?",
+        "seconds": 30,
+        "explication": "La pénicilline (Fleming, 1928), le four à micro-ondes (Spencer) et les Post-it (Silver et Fry) sont nés de hasards heureux.",
+        "choices": [
+          {
+            "text": "Les Post-it"
+          },
+          {
+            "text": "La pénicilline"
+          },
+          {
+            "text": "Le four à micro-ondes"
+          },
+          {
+            "text": "La montgolfière"
+          },
+          {
+            "text": "L'imprimerie"
+          },
+          {
+            "text": "Le téléphone"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "multiple": true
+      },
+      {
+        "id": "inv099",
+        "text": "Quel inventeur a découvert la vulcanisation du caoutchouc en 1839 ?",
+        "seconds": 20,
+        "explication": "La vulcanisation, qui consiste à chauffer le caoutchouc avec du soufre, le rend stable et élastique ; elle est essentielle aux pneus.",
+        "choices": [
+          {
+            "text": "Henry Ford"
+          },
+          {
+            "text": "Michelin"
+          },
+          {
+            "text": "Charles Goodyear"
+          },
+          {
+            "text": "John Dunlop"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "inv100",
+        "text": "Lesquelles de ces inventions servent à communiquer à distance ?",
+        "seconds": 30,
+        "explication": "Télégraphe, téléphone et radio transmettent des messages à distance ; les autres inventions n'ont pas cet usage.",
+        "choices": [
+          {
+            "text": "Le parachute"
+          },
+          {
+            "text": "Le télégraphe"
+          },
+          {
+            "text": "La radio"
+          },
+          {
+            "text": "Le téléphone"
+          },
+          {
+            "text": "La locomotive"
+          },
+          {
+            "text": "Le thermomètre"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "inv101",
+        "text": "Qui a inventé un système d'écriture en relief pour les aveugles ?",
+        "seconds": 20,
+        "explication": "Louis Braille, aveugle depuis l'enfance, met au point son système à 15 ans, en 1825, à partir d'un code militaire.",
+        "choices": [
+          {
+            "text": "Jean-Baptiste Lamarck"
+          },
+          {
+            "text": "Louis Braille"
+          },
+          {
+            "text": "Charles Barbier"
+          },
+          {
+            "text": "Valentin Haüy"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "inv102",
+        "text": "Lesquelles de ces découvertes sont de Newton ?",
+        "seconds": 30,
+        "explication": "Newton publie ses lois du mouvement et la gravitation en 1687, et montre que la lumière blanche se décompose avec un prisme.",
+        "choices": [
+          {
+            "text": "Les lois du mouvement"
+          },
+          {
+            "text": "La décomposition de la lumière"
+          },
+          {
+            "text": "La gravitation universelle"
+          },
+          {
+            "text": "L'évolution"
+          },
+          {
+            "text": "La radioactivité"
+          },
+          {
+            "text": "La relativité"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "multiple": true
+      },
+      {
+        "id": "inv103",
+        "text": "Lesquelles de ces découvertes sont de Marie Curie ?",
+        "seconds": 25,
+        "explication": "Marie Curie découvre le polonium (nommé d'après la Pologne) et le radium avec Pierre en 1898.",
+        "choices": [
+          {
+            "text": "Le radium"
+          },
+          {
+            "text": "Le polonium"
+          },
+          {
+            "text": "Les rayons X"
+          },
+          {
+            "text": "La pénicilline"
+          }
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "multiple": true
+      },
+      {
+        "id": "inv104",
+        "text": "Qui a perfectionné la machine à vapeur à partir de 1769 ?",
+        "seconds": 15,
+        "explication": "Watt ajoute un condenseur séparé qui rend la machine bien plus efficace ; l'unité de puissance porte son nom.",
+        "choices": [
+          {
+            "text": "James Watt"
+          },
+          {
+            "text": "Thomas Newcomen"
+          },
+          {
+            "text": "Denis Papin"
+          },
+          {
+            "text": "George Stephenson"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "inv105",
+        "text": "Qui a découvert la tombe de Toutânkhamon en 1922 ?",
+        "seconds": 20,
+        "explication": "Howard Carter, financé par lord Carnarvon, ouvre une tombe presque intacte dans la Vallée des Rois.",
+        "choices": [
+          {
+            "text": "Heinrich Schliemann"
+          },
+          {
+            "text": "Flinders Petrie"
+          },
+          {
+            "text": "Howard Carter"
+          },
+          {
+            "text": "Auguste Mariette"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "inv106",
+        "text": "Qui a donné le nom de « cellule » en observant du liège en 1665 ?",
+        "seconds": 15,
+        "explication": "Robert Hooke observe de fines alvéoles dans du liège et les baptise « cellules », leur ressemblance avec les cellules d'un monastère.",
+        "choices": [
+          {
+            "text": "Antoni van Leeuwenhoek"
+          },
+          {
+            "text": "Gregor Mendel"
+          },
+          {
+            "text": "Charles Darwin"
+          },
+          {
+            "text": "Robert Hooke"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "inv107",
+        "text": "Quel ingénieur a créé le scaphandre autonome avec Émile Gagnan en 1943 ?",
+        "seconds": 20,
+        "explication": "Cousteau et Gagnan mettent au point l'Aqua-Lung, un détendeur qui rend la plongée autonome.",
+        "choices": [
+          {
+            "text": "Jacques Piccard"
+          },
+          {
+            "text": "Jacques-Yves Cousteau"
+          },
+          {
+            "text": "Jean Painlevé"
+          },
+          {
+            "text": "Paul-Émile Victor"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "inv108",
+        "text": "Qui a créé le premier dessin animé de l'histoire en 1908, « Fantasmagorie » ?",
+        "seconds": 20,
+        "explication": "Émile Cohl, caricaturiste français, a dessiné quelque 700 images à la main, avec des figures qui se transforment sans cesse.",
+        "choices": [
+          {
+            "text": "Georges Méliès"
+          },
+          {
+            "text": "Louis Lumière"
+          },
+          {
+            "text": "Émile Cohl"
+          },
+          {
+            "text": "Walt Disney"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "inv109",
+        "text": "Qui est considérée comme la première programmeuse de l'histoire ?",
+        "seconds": 20,
+        "explication": "Ada Lovelace écrit au XIXe siècle un programme pour la machine analytique de Charles Babbage, jamais construite de son vivant.",
+        "choices": [
+          {
+            "text": "Ada Lovelace"
+          },
+          {
+            "text": "Grace Hopper"
+          },
+          {
+            "text": "Hedy Lamarr"
+          },
+          {
+            "text": "Marie Curie"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "inv110",
+        "text": "Quel médecin britannique a décrit la circulation du sang en 1628 ?",
+        "seconds": 20,
+        "explication": "William Harvey montre que le cœur fait circuler le sang en circuit fermé, contredisant la théorie de Galien en vigueur depuis plus de mille ans.",
+        "choices": [
+          {
+            "text": "Edward Jenner"
+          },
+          {
+            "text": "Joseph Lister"
+          },
+          {
+            "text": "Andreas Vésale"
+          },
+          {
+            "text": "William Harvey"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "inv111",
+        "text": "Lesquelles de ces inventions sont très anciennes ?",
+        "seconds": 30,
+        "explication": "La roue, l'écriture et le papyrus remontent à plus de 4 000 ans ; téléphone, imprimerie et laser sont bien plus récents.",
+        "choices": [
+          {
+            "text": "L'imprimerie"
+          },
+          {
+            "text": "Le papyrus"
+          },
+          {
+            "text": "La roue"
+          },
+          {
+            "text": "Le laser"
+          },
+          {
+            "text": "L'écriture"
+          },
+          {
+            "text": "Le téléphone"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "inv112",
+        "text": "Quel savant français a inventé la pasteurisation ?",
+        "seconds": 15,
+        "explication": "Pasteur a montré qu'en chauffant un liquide à une température modérée, on détruit les micro-organismes sans le détériorer.",
+        "choices": [
+          {
+            "text": "Antoine Lavoisier"
+          },
+          {
+            "text": "Claude Bernard"
+          },
+          {
+            "text": "Henri Becquerel"
+          },
+          {
+            "text": "Louis Pasteur"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "inv113",
+        "text": "Comment s'appelle le procédé photographique présenté par Daguerre en 1839 ?",
+        "seconds": 20,
+        "explication": "Le daguerréotype fixe une image directe sur une plaque d'argent ; il nécessitait quelques minutes de pose.",
+        "choices": [
+          {
+            "text": "Le polaroïd"
+          },
+          {
+            "text": "Le daguerréotype"
+          },
+          {
+            "text": "Le cinématographe"
+          },
+          {
+            "text": "Le calotype"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "inv114",
+        "text": "Quel physicien a dirigé le premier réacteur nucléaire en 1942 ?",
+        "seconds": 15,
+        "explication": "Enrico Fermi fait fonctionner la première pile atomique à Chicago le 2 décembre 1942, sous les gradins d'un stade.",
+        "choices": [
+          {
+            "text": "Enrico Fermi"
+          },
+          {
+            "text": "Robert Oppenheimer"
+          },
+          {
+            "text": "Albert Einstein"
+          },
+          {
+            "text": "Niels Bohr"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "inv115",
+        "text": "Que s'est écrié Archimède en sortant du bain, selon la légende ?",
+        "seconds": 15,
+        "explication": "« Eurêka » signifie « j'ai trouvé » en grec ; il aurait compris le principe de la poussée en voyant l'eau déborder de son bain.",
+        "choices": [
+          {
+            "text": "Ça y est !"
+          },
+          {
+            "text": "Hourra !"
+          },
+          {
+            "text": "Eurêka !"
+          },
+          {
+            "text": "Trouvé !"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "inv116",
+        "text": "Quel physicien britannique a découvert l'induction électromagnétique en 1831 ?",
+        "seconds": 20,
+        "explication": "Faraday montre qu'un aimant en mouvement dans une bobine produit un courant : c'est le principe de la dynamo.",
+        "choices": [
+          {
+            "text": "James Maxwell"
+          },
+          {
+            "text": "Michael Faraday"
+          },
+          {
+            "text": "William Thomson"
+          },
+          {
+            "text": "Isaac Newton"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "inv117",
+        "text": "Quels frères ont organisé la première projection publique payante de cinéma en 1895 ?",
+        "seconds": 20,
+        "explication": "Les frères Lumière projettent leurs films au Grand Café, à Paris, le 28 décembre 1895, avec le cinématographe.",
+        "choices": [
+          {
+            "text": "Les frères Lumière"
+          },
+          {
+            "text": "Les frères Montgolfier"
+          },
+          {
+            "text": "Les frères Wright"
+          },
+          {
+            "text": "Les frères Pathé"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "inv118",
+        "text": "Qui a découvert les « animalcules » avec un microscope au XVIIe siècle ?",
+        "seconds": 20,
+        "explication": "Ce drapier néerlandais fabrique des microscopes puissants et est le premier à observer bactéries et globules rouges.",
+        "choices": [
+          {
+            "text": "Louis Pasteur"
+          },
+          {
+            "text": "Galilée"
+          },
+          {
+            "text": "Antoni van Leeuwenhoek"
+          },
+          {
+            "text": "Robert Hooke"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "inv119",
+        "text": "Quel savant néerlandais a perfectionné l'horloge à pendule en 1656 ?",
+        "seconds": 20,
+        "explication": "Huygens utilise le pendule, étudié par Galilée, pour réguler une horloge ; l'erreur tombe à une quinzaine de secondes par jour.",
+        "choices": [
+          {
+            "text": "Antoine Janssen"
+          },
+          {
+            "text": "Galilée"
+          },
+          {
+            "text": "Isaac Newton"
+          },
+          {
+            "text": "Christiaan Huygens"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "inv120",
+        "text": "Quel inventeur américain est surnommé le « sorcier de Menlo Park » ?",
+        "seconds": 20,
+        "explication": "Edison avait installé son laboratoire à Menlo Park (New Jersey) ; il a déposé plus de mille brevets au cours de sa vie.",
+        "choices": [
+          {
+            "text": "Nikola Tesla"
+          },
+          {
+            "text": "Benjamin Franklin"
+          },
+          {
+            "text": "Thomas Edison"
+          },
+          {
+            "text": "Alexander Bell"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jeux-de-societe",
+    "name": "Jeux de société",
+    "emoji": "🎲",
+    "hue": 330,
+    "category": "Société et vie quotidienne",
+    "questions": [
+      {
+        "id": "js001",
+        "text": "Quel jeu de société allemand de 1995 demande de coloniser l'île de Catane ?",
+        "seconds": 20,
+        "explication": "Les Colons de Catane, de Klaus Teuber, se joue autour de ressources comme le bois, le blé, l'argile, la laine et le minerai.",
+        "choices": [
+          {
+            "text": "Puerto Rico"
+          },
+          {
+            "text": "Carcassonne"
+          },
+          {
+            "text": "Les Colons de Catane"
+          },
+          {
+            "text": "Dixit"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "js002",
+        "text": "Dans quel jeu de société faut-il aligner quatre pions de sa couleur dans une grille verticale ?",
+        "seconds": 15,
+        "explication": "Dans Puissance 4, on laisse tomber des jetons dans une grille de sept colonnes pour en aligner quatre.",
+        "choices": [
+          {
+            "text": "Othello"
+          },
+          {
+            "text": "Puissance 4"
+          },
+          {
+            "text": "Bataille navale"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "js003",
+        "text": "Combien de pions chaque joueur a-t-il aux petits chevaux ?",
+        "seconds": 15,
+        "explication": "Chaque joueur dispose de quatre chevaux à ramener au centre du plateau.",
+        "choices": [
+          {
+            "text": "2"
+          },
+          {
+            "text": "6"
+          },
+          {
+            "text": "4"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "js004",
+        "text": "Quelle valeur vaut une figure (valet, dame, roi) au blackjack ?",
+        "seconds": 15,
+        "explication": "Valet, dame et roi valent 10 points ; l'as vaut 1 ou 11 selon le plus favorable.",
+        "choices": [
+          {
+            "text": "10"
+          },
+          {
+            "text": "12"
+          },
+          {
+            "text": "13"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "js005",
+        "text": "Comment appelle-t-on la meilleure main au poker avec une suite de la même couleur de l'as au dix ?",
+        "seconds": 20,
+        "explication": "La quinte flush royale est la main la plus rare et la plus forte : 10-valet-dame-roi-as dans une même couleur.",
+        "choices": [
+          {
+            "text": "La quinte flush royale"
+          },
+          {
+            "text": "Le full"
+          },
+          {
+            "text": "Le carré"
+          },
+          {
+            "text": "La paire"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "js006",
+        "text": "Quel jeu se joue avec des tuiles chiffrées de couleur à aligner en suites ?",
+        "seconds": 20,
+        "explication": "Le Rummikub compte 106 tuiles et se joue en formant des suites ou des brelans de couleurs.",
+        "choices": [
+          {
+            "text": "Le Scrabble"
+          },
+          {
+            "text": "Le Rummikub"
+          },
+          {
+            "text": "Le Mah-jong"
+          },
+          {
+            "text": "Les dominos"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "js007",
+        "text": "Combien de cartes compte un jeu de belote ?",
+        "seconds": 15,
+        "explication": "La belote se joue avec 32 cartes, du 7 à l'as, dans les quatre couleurs.",
+        "choices": [
+          {
+            "text": "40"
+          },
+          {
+            "text": "36"
+          },
+          {
+            "text": "32"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "js008",
+        "text": "Quel jeu consiste à faire deviner un mot en dessinant ?",
+        "seconds": 15,
+        "explication": "Au Pictionary, un joueur dessine un mot tandis que son équipe tente de le deviner avant la fin du sablier.",
+        "choices": [
+          {
+            "text": "Le Taboo"
+          },
+          {
+            "text": "Le Dixit"
+          },
+          {
+            "text": "Le Time's Up"
+          },
+          {
+            "text": "Le Pictionary"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "js009",
+        "text": "Comment appelle-t-on au Scrabble le fait de poser tous ses sept lettres en un tour ?",
+        "seconds": 20,
+        "explication": "Poser ses sept lettres d'un coup rapporte 50 points de bonus, appelé « scrabble » en France.",
+        "choices": [
+          {
+            "text": "Un bingo"
+          },
+          {
+            "text": "Un scrabble"
+          },
+          {
+            "text": "Un tarot"
+          },
+          {
+            "text": "Un yams"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "js010",
+        "text": "Quel jeu utilise des cartes illustrées pour deviner celle du conteur ?",
+        "seconds": 20,
+        "explication": "Dixit, créé par Jean-Louis Roubira, a remporté le prix « Spiel des Jahres » en 2010.",
+        "choices": [
+          {
+            "text": "Dixit"
+          },
+          {
+            "text": "Uno"
+          },
+          {
+            "text": "Mille Bornes"
+          },
+          {
+            "text": "Time's Up"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "js011",
+        "text": "Quel jeu de société a été inventé par Elizabeth Magie en 1904 sous le nom de The Landlord's Game ?",
+        "seconds": 12,
+        "explication": "Elizabeth Magie crée en 1904 The Landlord's Game, ancêtre du Monopoly, pour dénoncer les effets de la propriété foncière.",
+        "choices": [
+          {
+            "text": "Le Cluedo"
+          },
+          {
+            "text": "Le Monopoly"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "js012",
+        "text": "Quel jeu se joue avec des pions et un plateau en croix, où l'on retire des pions en sautant ?",
+        "seconds": 20,
+        "explication": "Le solitaire se joue seul : on saute par-dessus un pion pour le retirer, jusqu'à n'en laisser qu'un.",
+        "choices": [
+          {
+            "text": "Le jeu de l'oie"
+          },
+          {
+            "text": "Le Mikado"
+          },
+          {
+            "text": "Le puissance 4"
+          },
+          {
+            "text": "Le solitaire"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "js013",
+        "text": "Quel jeu se joue avec des pierres que l'on place aux intersections d'un plateau ?",
+        "seconds": 20,
+        "explication": "Au go, on place des pierres sur les intersections d'un plateau de 19 × 19 lignes.",
+        "choices": [
+          {
+            "text": "Les échecs"
+          },
+          {
+            "text": "Les dames"
+          },
+          {
+            "text": "Le go"
+          },
+          {
+            "text": "Les dominos"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "js014",
+        "text": "Lesquelles de ces pièces sont au Monopoly classique ?",
+        "seconds": 30,
+        "explication": "Chapeau, chien et voiture font partie des pions classiques ; dragon, robot et fusée non.",
+        "choices": [
+          {
+            "text": "Le robot"
+          },
+          {
+            "text": "Le dragon"
+          },
+          {
+            "text": "Le chapeau"
+          },
+          {
+            "text": "Le chien"
+          },
+          {
+            "text": "La voiture"
+          },
+          {
+            "text": "La fusée"
+          }
+        ],
+        "correct": [
+          2,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "js015",
+        "text": "Dans quel jeu fait-on deviner des mots sans prononcer certains mots interdits ?",
+        "seconds": 20,
+        "explication": "Le jeu Taboo interdit de dire le mot cible et plusieurs mots proches inscrits sur la carte.",
+        "choices": [
+          {
+            "text": "Pictionary"
+          },
+          {
+            "text": "Mastermind"
+          },
+          {
+            "text": "Taboo"
+          },
+          {
+            "text": "Dixit"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "js016",
+        "text": "Qui est l'inventeur du Rubik's Cube ?",
+        "seconds": 15,
+        "explication": "Le Hongrois Ernő Rubik invente son « cube magique » en 1974, d'abord comme outil pédagogique.",
+        "choices": [
+          {
+            "text": "Alfred Butts"
+          },
+          {
+            "text": "Klaus Teuber"
+          },
+          {
+            "text": "Albert Lamorisse"
+          },
+          {
+            "text": "Ernő Rubik"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "js017",
+        "text": "Comment appelle-t-on la somme des mises au poker ?",
+        "seconds": 20,
+        "explication": "Le pot est la somme des mises, remportée par le gagnant ; le « flop » désigne les trois premières cartes communes.",
+        "choices": [
+          {
+            "text": "Le flop"
+          },
+          {
+            "text": "Le pot"
+          },
+          {
+            "text": "Le brelan"
+          },
+          {
+            "text": "Le bluff"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "js018",
+        "text": "Combien de numéros compte une roulette européenne, zéro compris ?",
+        "seconds": 15,
+        "explication": "La roulette européenne compte 37 cases (de 0 à 36) ; la roulette américaine possède un double zéro.",
+        "choices": [
+          {
+            "text": "37"
+          },
+          {
+            "text": "40"
+          },
+          {
+            "text": "38"
+          },
+          {
+            "text": "36"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "js019",
+        "text": "Quel jeu de société a pour but la conquête du monde avec des armées ?",
+        "seconds": 20,
+        "explication": "Dans Risk, créé en France par Albert Lamorisse sous le nom de « La Conquête du monde », on déplace des armées sur une carte.",
+        "choices": [
+          {
+            "text": "Stratego"
+          },
+          {
+            "text": "Catane"
+          },
+          {
+            "text": "Risk"
+          },
+          {
+            "text": "Carcassonne"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "js020",
+        "text": "Quel jeu de cartes se joue avec 78 cartes dont des « atouts » numérotés ?",
+        "seconds": 20,
+        "explication": "Le tarot français compte 78 cartes : 56 cartes de couleur, 21 atouts et l'excuse.",
+        "choices": [
+          {
+            "text": "Le bridge"
+          },
+          {
+            "text": "La belote"
+          },
+          {
+            "text": "Le poker"
+          },
+          {
+            "text": "Le tarot"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "js021",
+        "text": "Quel jeu de société demande d'attraper un totem avant ses adversaires ?",
+        "seconds": 20,
+        "explication": "À Jungle Speed, on attrape le totem quand deux cartes identiques apparaissent ; le jeu est français et date de 1991.",
+        "choices": [
+          {
+            "text": "Uno"
+          },
+          {
+            "text": "Jungle Speed"
+          },
+          {
+            "text": "Skyjo"
+          },
+          {
+            "text": "Dobble"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "js022",
+        "text": "Lesquelles de ces actions sont possibles aux échecs ?",
+        "seconds": 30,
+        "explication": "Roque, prise en passant et promotion sont des règles d'échecs ; les trois autres viennent d'autres jeux.",
+        "choices": [
+          {
+            "text": "Roquer"
+          },
+          {
+            "text": "Annoncer belote"
+          },
+          {
+            "text": "Promouvoir"
+          },
+          {
+            "text": "Prendre en passant"
+          },
+          {
+            "text": "Se coucher"
+          },
+          {
+            "text": "Relancer"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "js023",
+        "text": "Lesquelles de ces armes existent dans le Cluedo ?",
+        "seconds": 30,
+        "explication": "Chandelier, revolver et corde font partie des armes du jeu classique.",
+        "choices": [
+          {
+            "text": "Le chandelier"
+          },
+          {
+            "text": "Le revolver"
+          },
+          {
+            "text": "Le marteau d'or"
+          },
+          {
+            "text": "Le sabre laser"
+          },
+          {
+            "text": "La corde"
+          },
+          {
+            "text": "L'arbalète"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "js024",
+        "text": "Lesquelles de ces actions sont possibles à Catane ?",
+        "seconds": 30,
+        "explication": "Dans Catane, on construit routes et colonies et on commerce des ressources ; les trois autres sont des mécaniques d'autres jeux.",
+        "choices": [
+          {
+            "text": "Construire une route"
+          },
+          {
+            "text": "Annoncer échec"
+          },
+          {
+            "text": "Bâtir une colonie"
+          },
+          {
+            "text": "Lancer un sort"
+          },
+          {
+            "text": "Échanger des ressources"
+          },
+          {
+            "text": "Piocher un atout"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "js025",
+        "text": "Combien de catégories de questions y a-t-il dans la version classique du Trivial Pursuit ?",
+        "seconds": 20,
+        "explication": "Six catégories, chacune d'une couleur, correspondent aux six quartiers du pion.",
+        "choices": [
+          {
+            "text": "6"
+          },
+          {
+            "text": "10"
+          },
+          {
+            "text": "4"
+          },
+          {
+            "text": "8"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "js026",
+        "text": "Quel jeu de cartes, très populaire en France, se joue avec « atout » et « dix de der » ?",
+        "seconds": 20,
+        "explication": "À la belote, le dernier pli rapporte dix points de plus : le « dix de der ».",
+        "choices": [
+          {
+            "text": "Le poker"
+          },
+          {
+            "text": "Le bridge"
+          },
+          {
+            "text": "Le tarot"
+          },
+          {
+            "text": "La belote"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "js027",
+        "text": "Combien de dés lance-t-on au jeu du Yams ?",
+        "seconds": 15,
+        "explication": "On lance cinq dés, jusqu'à trois fois par tour, pour former la meilleure combinaison.",
+        "choices": [
+          {
+            "text": "2"
+          },
+          {
+            "text": "5"
+          },
+          {
+            "text": "6"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "js028",
+        "text": "Dans quel jeu les joueurs posent-ils des lettres sur une grille pour former des mots ?",
+        "seconds": 12,
+        "explication": "Le Scrabble, inventé par Alfred Butts dans les années 1930, associe lettres, cases bonus et score.",
+        "choices": [
+          {
+            "text": "Le Scrabble"
+          },
+          {
+            "text": "Le Pictionary"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "js029",
+        "text": "Combien de couleurs compte un jeu de cartes classique ?",
+        "seconds": 20,
+        "explication": "Il y a quatre couleurs : pique, cœur, carreau et trèfle.",
+        "choices": [
+          {
+            "text": "6"
+          },
+          {
+            "text": "4"
+          },
+          {
+            "text": "3"
+          },
+          {
+            "text": "2"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "js030",
+        "text": "Quel Français est l'inventeur du jeu La Conquête du monde, devenu Risk ?",
+        "seconds": 20,
+        "explication": "Albert Lamorisse, également réalisateur du « Ballon rouge », a créé ce jeu en 1957.",
+        "choices": [
+          {
+            "text": "Jean Piaget"
+          },
+          {
+            "text": "Louis Pasteur"
+          },
+          {
+            "text": "Albert Lamorisse"
+          },
+          {
+            "text": "Jules Verne"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "js031",
+        "text": "Quel jeu de société se joue avec un plateau en forme de ville, des immeubles et des cartes Chance ?",
+        "seconds": 20,
+        "explication": "Au Monopoly, on achète des propriétés, on construit des maisons et on pioche des cartes Chance et Caisse de communauté.",
+        "choices": [
+          {
+            "text": "Le Monopoly"
+          },
+          {
+            "text": "Le Cluedo"
+          },
+          {
+            "text": "Le Risk"
+          },
+          {
+            "text": "Dixit"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "js032",
+        "text": "Combien de pions possède chaque joueur au début d'une partie d'échecs ?",
+        "seconds": 20,
+        "explication": "Chaque joueur place huit pions sur la deuxième rangée de son côté.",
+        "choices": [
+          {
+            "text": "8"
+          },
+          {
+            "text": "10"
+          },
+          {
+            "text": "12"
+          },
+          {
+            "text": "6"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "js033",
+        "text": "Comment appelle-t-on la situation où le roi est menacé sans issue aux échecs ?",
+        "seconds": 20,
+        "explication": "Échec et mat vient de l'arabe-persan « shah mat », le roi est mort : la partie est terminée.",
+        "choices": [
+          {
+            "text": "Pat"
+          },
+          {
+            "text": "Gambit"
+          },
+          {
+            "text": "Roque"
+          },
+          {
+            "text": "Échec et mat"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "js034",
+        "text": "Quel jeu se joue avec une boule et des quilles que l'on renverse ?",
+        "seconds": 12,
+        "explication": "Au bowling, le but est de faire tomber les dix quilles avec une boule, en un ou deux lancers.",
+        "choices": [
+          {
+            "text": "Le bowling"
+          },
+          {
+            "text": "Le golf"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "js035",
+        "text": "Quelle pièce d'échecs se déplace en ligne droite, horizontalement ou verticalement ?",
+        "seconds": 20,
+        "explication": "La tour se déplace en lignes ou en colonnes ; elle participe aussi au roque avec le roi.",
+        "choices": [
+          {
+            "text": "La dame"
+          },
+          {
+            "text": "La tour"
+          },
+          {
+            "text": "Le fou"
+          },
+          {
+            "text": "Le cavalier"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "js036",
+        "text": "Combien de joueurs peuvent jouer à Puissance 4 ?",
+        "seconds": 15,
+        "explication": "Puissance 4 oppose exactement deux joueurs, l'un avec les jetons jaunes, l'autre avec les rouges.",
+        "choices": [
+          {
+            "text": "3"
+          },
+          {
+            "text": "4"
+          },
+          {
+            "text": "2"
+          },
+          {
+            "text": "1"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "js037",
+        "text": "Quel est le nom de la rue la plus chère du Monopoly français classique ?",
+        "seconds": 20,
+        "explication": "La rue de la Paix et l'avenue des Champs-Élysées sont les deux cases bleues les plus chères de la version parisienne.",
+        "choices": [
+          {
+            "text": "La rue Lecourbe"
+          },
+          {
+            "text": "Les Champs-Élysées"
+          },
+          {
+            "text": "Le boulevard Haussmann"
+          },
+          {
+            "text": "La rue de la Paix"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "js038",
+        "text": "Quel pion trouve-t-on au Monopoly ?",
+        "seconds": 15,
+        "explication": "Le chapeau, le chien, la voiture et le bateau figurent parmi les pions les plus connus.",
+        "choices": [
+          {
+            "text": "Le chapeau"
+          },
+          {
+            "text": "La fusée"
+          },
+          {
+            "text": "Le robot"
+          },
+          {
+            "text": "Le dragon"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "js039",
+        "text": "Quelle forme ont les cases du plateau de Catane ?",
+        "seconds": 15,
+        "explication": "Le plateau de Catane est un assemblage d'hexagones représentant des terrains qui fournissent des ressources.",
+        "choices": [
+          {
+            "text": "Des triangles"
+          },
+          {
+            "text": "Des hexagones"
+          },
+          {
+            "text": "Des carrés"
+          },
+          {
+            "text": "Des ronds"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "js040",
+        "text": "Lesquels de ces mots appartiennent au vocabulaire des échecs ?",
+        "seconds": 30,
+        "explication": "Gambit, roque et pat sont des termes d'échecs ; brelan, full et quinte appartiennent au poker.",
+        "choices": [
+          {
+            "text": "Le gambit"
+          },
+          {
+            "text": "Le pat"
+          },
+          {
+            "text": "La quinte"
+          },
+          {
+            "text": "Le roque"
+          },
+          {
+            "text": "Le brelan"
+          },
+          {
+            "text": "Le full"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "js041",
+        "text": "Quel jeu de cartes oppose deux joueurs qui posent chacun la carte du dessus de leur paquet ?",
+        "seconds": 20,
+        "explication": "À la bataille, le joueur qui pose la carte la plus forte ramasse le pli ; l'égalité déclenche une « bataille ».",
+        "choices": [
+          {
+            "text": "Le poker"
+          },
+          {
+            "text": "La belote"
+          },
+          {
+            "text": "La bataille"
+          },
+          {
+            "text": "Le rami"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "js042",
+        "text": "Quel jeu de société oppose des armées sur une carte du monde divisée en territoires ?",
+        "seconds": 20,
+        "explication": "Dans Risk, on lance des dés pour résoudre les batailles et conquérir les territoires de l'adversaire.",
+        "choices": [
+          {
+            "text": "Mastermind"
+          },
+          {
+            "text": "Risk"
+          },
+          {
+            "text": "Catane"
+          },
+          {
+            "text": "Dixit"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "js043",
+        "text": "Lesquels de ces jeux se jouent avec des cartes ?",
+        "seconds": 30,
+        "explication": "Belote, tarot et poker se jouent avec des cartes ; go, backgammon et Mikado non.",
+        "choices": [
+          {
+            "text": "Le poker"
+          },
+          {
+            "text": "Le backgammon"
+          },
+          {
+            "text": "La belote"
+          },
+          {
+            "text": "Le tarot"
+          },
+          {
+            "text": "Le go"
+          },
+          {
+            "text": "Le Mikado"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "js044",
+        "text": "Combien de lettres un joueur de Scrabble a-t-il sur son chevalet ?",
+        "seconds": 20,
+        "explication": "Le chevalet contient sept lettres, que l'on complète après chaque tour.",
+        "choices": [
+          {
+            "text": "10"
+          },
+          {
+            "text": "9"
+          },
+          {
+            "text": "5"
+          },
+          {
+            "text": "7"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "js045",
+        "text": "Quel jeu d'adresse se joue avec de fines baguettes qu'on ramasse une à une ?",
+        "seconds": 20,
+        "explication": "Au Mikado, il faut retirer les baguettes sans faire bouger les autres, avec pour but d'en ramasser le plus possible.",
+        "choices": [
+          {
+            "text": "Le Jenga"
+          },
+          {
+            "text": "Le Scrabble"
+          },
+          {
+            "text": "Le Mikado"
+          },
+          {
+            "text": "Le Kapla"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "js046",
+        "text": "Lesquels de ces jeux sont des jeux de plateau ?",
+        "seconds": 30,
+        "explication": "Monopoly, Cluedo et Risk utilisent un plateau ; les autres se jouent avec des cartes ou des dés.",
+        "choices": [
+          {
+            "text": "Le poker"
+          },
+          {
+            "text": "Le Cluedo"
+          },
+          {
+            "text": "La belote"
+          },
+          {
+            "text": "Le Yams"
+          },
+          {
+            "text": "Le Risk"
+          },
+          {
+            "text": "Le Monopoly"
+          }
+        ],
+        "correct": [
+          1,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "js047",
+        "text": "Combien de cases compte le plateau classique du Monopoly ?",
+        "seconds": 15,
+        "explication": "Le plateau compte 40 cases, avec la case « Départ » et la prison dans les coins.",
+        "choices": [
+          {
+            "text": "40"
+          },
+          {
+            "text": "32"
+          },
+          {
+            "text": "52"
+          },
+          {
+            "text": "36"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "js048",
+        "text": "Quel total ne faut-il pas dépasser au blackjack ?",
+        "seconds": 15,
+        "explication": "Au blackjack, il faut s'approcher de 21 sans le dépasser ; au-delà, on perd tout de suite.",
+        "choices": [
+          {
+            "text": "18"
+          },
+          {
+            "text": "20"
+          },
+          {
+            "text": "21"
+          },
+          {
+            "text": "25"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "js049",
+        "text": "Quel pion peut se transformer en dame en atteignant la dernière rangée aux échecs ?",
+        "seconds": 20,
+        "explication": "Un pion qui atteint la dernière rangée est promu, le plus souvent en dame.",
+        "choices": [
+          {
+            "text": "La tour"
+          },
+          {
+            "text": "Le pion"
+          },
+          {
+            "text": "Le fou"
+          },
+          {
+            "text": "Le cavalier"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "js050",
+        "text": "Quel jeu de plateau consiste à couler les navires de l'adversaire sur une grille ?",
+        "seconds": 15,
+        "explication": "On annonce des coordonnées comme « B4 » : l'adversaire répond « touché » ou « coulé ».",
+        "choices": [
+          {
+            "text": "La bataille navale"
+          },
+          {
+            "text": "Le Stratego"
+          },
+          {
+            "text": "Le Risk"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "js051",
+        "text": "Quel jeu de dés consiste à réaliser des combinaisons comme un « full » ou une « grande suite » ?",
+        "seconds": 20,
+        "explication": "Le Yams, aussi connu sous le nom de Yahtzee, se joue avec cinq dés et une feuille de score.",
+        "choices": [
+          {
+            "text": "Le Yams"
+          },
+          {
+            "text": "Le Rummikub"
+          },
+          {
+            "text": "Le Mille Bornes"
+          },
+          {
+            "text": "Le Backgammon"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "js052",
+        "text": "Combien de dés utilise-t-on au Yams ?",
+        "seconds": 15,
+        "explication": "On lance jusqu'à trois fois cinq dés pour former des combinaisons.",
+        "choices": [
+          {
+            "text": "6"
+          },
+          {
+            "text": "2"
+          },
+          {
+            "text": "3"
+          },
+          {
+            "text": "5"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "js053",
+        "text": "Quel jeu de société demande de relier des villes avec des wagons colorés ?",
+        "seconds": 20,
+        "explication": "Dans Les Aventuriers du rail, on relie des villes avec des wagons pour accomplir des missions.",
+        "choices": [
+          {
+            "text": "Splendor"
+          },
+          {
+            "text": "Les Aventuriers du rail"
+          },
+          {
+            "text": "Carcassonne"
+          },
+          {
+            "text": "Catane"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "js054",
+        "text": "Lesquels de ces jeux sont d'origine asiatique ?",
+        "seconds": 30,
+        "explication": "Go, shogi et mah-jong viennent d'Asie ; backgammon, échecs modernes et dames se sont développés ailleurs.",
+        "choices": [
+          {
+            "text": "Les échecs modernes"
+          },
+          {
+            "text": "Le backgammon"
+          },
+          {
+            "text": "Le mah-jong"
+          },
+          {
+            "text": "Le shogi"
+          },
+          {
+            "text": "Le go"
+          },
+          {
+            "text": "Les dames"
+          }
+        ],
+        "correct": [
+          2,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "js055",
+        "text": "Quel jeu consiste à retirer des blocs de bois d'une tour pour les poser au sommet ?",
+        "seconds": 15,
+        "explication": "Au Jenga, on retire un bloc à la fois pour le replacer en haut, jusqu'à ce que la tour s'écroule.",
+        "choices": [
+          {
+            "text": "Le Jenga"
+          },
+          {
+            "text": "Le Tetris"
+          },
+          {
+            "text": "Le Kapla"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "js056",
+        "text": "Quelle couleur est appelée « atout » à la belote ?",
+        "seconds": 15,
+        "explication": "À chaque donne, l'atout est déterminé en proposant la carte retournée ou en choisissant une couleur.",
+        "choices": [
+          {
+            "text": "Celle choisie à la donne"
+          },
+          {
+            "text": "Toujours le cœur"
+          },
+          {
+            "text": "Toujours le trèfle"
+          },
+          {
+            "text": "Toujours le pique"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "js057",
+        "text": "Dans quel jeu fait-on avancer des pions selon la couleur d'un dé jusqu'à son écurie ?",
+        "seconds": 20,
+        "explication": "Aux petits chevaux, on doit sortir un 6 pour quitter l'écurie, puis faire le tour du plateau pour atteindre son escalier.",
+        "choices": [
+          {
+            "text": "Le jeu de l'oie"
+          },
+          {
+            "text": "Le Monopoly"
+          },
+          {
+            "text": "Les petits chevaux"
+          },
+          {
+            "text": "Le backgammon"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "js058",
+        "text": "Lesquels de ces jeux se jouent sur un damier ?",
+        "seconds": 30,
+        "explication": "Échecs et dames se jouent sur un damier ; Scrabble, Mikado et dominos s'organisent autrement.",
+        "choices": [
+          {
+            "text": "Les dominos"
+          },
+          {
+            "text": "Othello"
+          },
+          {
+            "text": "Les dames"
+          },
+          {
+            "text": "Les échecs"
+          },
+          {
+            "text": "Le Mikado"
+          },
+          {
+            "text": "Le Scrabble"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "js059",
+        "text": "Quel est le jeu qui consiste à placer des X et des O sur une grille de 9 cases ?",
+        "seconds": 12,
+        "explication": "Dans le jeu du morpion, aligner trois X ou trois O gagne la partie.",
+        "choices": [
+          {
+            "text": "Le Mastermind"
+          },
+          {
+            "text": "Le morpion"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "js060",
+        "text": "Lesquels de ces joueurs ont été champions du monde d'échecs ?",
+        "seconds": 30,
+        "explication": "Kasparov, Carlsen et Fischer ont été champions du monde ; les trois autres sont des sportifs d'autres disciplines.",
+        "choices": [
+          {
+            "text": "Michael Jordan"
+          },
+          {
+            "text": "Roger Federer"
+          },
+          {
+            "text": "Bobby Fischer"
+          },
+          {
+            "text": "Zinedine Zidane"
+          },
+          {
+            "text": "Garry Kasparov"
+          },
+          {
+            "text": "Magnus Carlsen"
+          }
+        ],
+        "correct": [
+          2,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "js061",
+        "text": "Dans quel jeu de société cherche-t-on le meurtrier, l'arme et le lieu du crime ?",
+        "seconds": 20,
+        "explication": "Dans Cluedo, il s'agit de découvrir qui a tué le docteur Lenoir, avec quelle arme et dans quelle pièce du manoir.",
+        "choices": [
+          {
+            "text": "Monopoly"
+          },
+          {
+            "text": "Mastermind"
+          },
+          {
+            "text": "Scrabble"
+          },
+          {
+            "text": "Cluedo"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "js062",
+        "text": "Quelle pièce du jeu d'échecs ne peut se déplacer qu'en « L » ?",
+        "seconds": 15,
+        "explication": "Le cavalier se déplace de deux cases dans une direction puis d'une perpendiculairement, et peut sauter par-dessus les pièces.",
+        "choices": [
+          {
+            "text": "Le pion"
+          },
+          {
+            "text": "La tour"
+          },
+          {
+            "text": "Le fou"
+          },
+          {
+            "text": "Le cavalier"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "js063",
+        "text": "Lesquels de ces jeux sont des jeux de lettres ou de mots ?",
+        "seconds": 30,
+        "explication": "Scrabble, Boggle et Taboo reposent sur le vocabulaire ; Risk, go et Yams non.",
+        "choices": [
+          {
+            "text": "Le Yams"
+          },
+          {
+            "text": "Le Risk"
+          },
+          {
+            "text": "Le Scrabble"
+          },
+          {
+            "text": "Le Boggle"
+          },
+          {
+            "text": "Le Taboo"
+          },
+          {
+            "text": "Le go"
+          }
+        ],
+        "correct": [
+          2,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "js064",
+        "text": "Combien de cases compte un tableau classique de sudoku ?",
+        "seconds": 15,
+        "explication": "Un sudoku classique se joue sur une grille de 9 × 9, soit 81 cases.",
+        "choices": [
+          {
+            "text": "81"
+          },
+          {
+            "text": "100"
+          },
+          {
+            "text": "64"
+          },
+          {
+            "text": "36"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "js065",
+        "text": "Combien de dés lance-t-on dans une partie normale de Monopoly ?",
+        "seconds": 20,
+        "explication": "On lance deux dés à six faces et on avance du total ; un double permet de rejouer.",
+        "choices": [
+          {
+            "text": "1"
+          },
+          {
+            "text": "3"
+          },
+          {
+            "text": "2"
+          },
+          {
+            "text": "4"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "js066",
+        "text": "Combien de cases compte le plateau du jeu de l'oie ?",
+        "seconds": 15,
+        "explication": "Le jeu de l'oie compte 63 cases en spirale ; il faut arriver pile sur la dernière.",
+        "choices": [
+          {
+            "text": "64"
+          },
+          {
+            "text": "63"
+          },
+          {
+            "text": "100"
+          },
+          {
+            "text": "52"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "js067",
+        "text": "Quel jeu de plateau très ancien se joue avec des dés et 15 pions par joueur ?",
+        "seconds": 20,
+        "explication": "Le backgammon est l'un des plus anciens jeux de société connus, joué avec 15 pions et deux dés.",
+        "choices": [
+          {
+            "text": "Le solitaire"
+          },
+          {
+            "text": "Les dames"
+          },
+          {
+            "text": "Le go"
+          },
+          {
+            "text": "Le backgammon"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "js068",
+        "text": "Lesquelles de ces cases existent au Monopoly ?",
+        "seconds": 30,
+        "explication": "La prison, le parc gratuit et les gares existent sur le plateau ; château, aéroport et hôpital non.",
+        "choices": [
+          {
+            "text": "Aéroport"
+          },
+          {
+            "text": "Hôpital"
+          },
+          {
+            "text": "Parc gratuit"
+          },
+          {
+            "text": "Château"
+          },
+          {
+            "text": "Prison"
+          },
+          {
+            "text": "Gare"
+          }
+        ],
+        "correct": [
+          2,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "js069",
+        "text": "Quel jeu de réflexion se joue à deux sur un damier de 100 cases avec 20 pions chacun ?",
+        "seconds": 15,
+        "explication": "Les dames internationales se jouent sur un damier de 10 × 10 ; en dames anglaises on a 12 pions.",
+        "choices": [
+          {
+            "text": "Les dominos"
+          },
+          {
+            "text": "Les échecs"
+          },
+          {
+            "text": "Les dames internationales"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "js070",
+        "text": "Quel jeu se joue avec deux équipes qui font deviner des mots en trois manches ?",
+        "seconds": 20,
+        "explication": "Dans Time's Up, on fait d'abord deviner avec des mots, puis un seul mot, puis par mimes.",
+        "choices": [
+          {
+            "text": "Taboo"
+          },
+          {
+            "text": "Time's Up"
+          },
+          {
+            "text": "Dixit"
+          },
+          {
+            "text": "Pictionary"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "js071",
+        "text": "Quel jeu de questions est célèbre pour ses petits camemberts de couleur ?",
+        "seconds": 20,
+        "explication": "Dans Trivial Pursuit, on gagne des quartiers de fromage en répondant à des questions de différentes catégories.",
+        "choices": [
+          {
+            "text": "Cluedo"
+          },
+          {
+            "text": "Risk"
+          },
+          {
+            "text": "Trivial Pursuit"
+          },
+          {
+            "text": "Pictionary"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "js072",
+        "text": "Combien y a-t-il de cartes dans un jeu classique ?",
+        "seconds": 15,
+        "explication": "Un jeu classique compte 52 cartes, plus deux jokers pour certains jeux, soit 54.",
+        "choices": [
+          {
+            "text": "52"
+          },
+          {
+            "text": "48"
+          },
+          {
+            "text": "32"
+          },
+          {
+            "text": "54"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "js073",
+        "text": "Quel jeu de société repose sur des cartes à jouer avec des « bornes » kilométriques ?",
+        "seconds": 20,
+        "explication": "Mille Bornes est un jeu de cartes français créé en 1954, où l'on parcourt 1 000 km en évitant pannes et accidents.",
+        "choices": [
+          {
+            "text": "La Belote"
+          },
+          {
+            "text": "Le Poker"
+          },
+          {
+            "text": "Le Tarot"
+          },
+          {
+            "text": "Le Mille Bornes"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "js074",
+        "text": "Comment s'appelle le jeu de cartes où l'on cherche des paires identiques retournées face cachée ?",
+        "seconds": 20,
+        "explication": "Au Memory, il faut retrouver des paires de cartes identiques en se souvenant de leur place.",
+        "choices": [
+          {
+            "text": "Le poker"
+          },
+          {
+            "text": "Le Pouilleux"
+          },
+          {
+            "text": "Le Memory"
+          },
+          {
+            "text": "La bataille"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "js075",
+        "text": "Lesquels de ces jeux sont des jeux de cartes ?",
+        "seconds": 30,
+        "explication": "Uno, Dobble et 6 qui prend ! sont des jeux de cartes ; les autres sont des jeux de pions ou d'adresse.",
+        "choices": [
+          {
+            "text": "Puissance 4"
+          },
+          {
+            "text": "Mikado"
+          },
+          {
+            "text": "6 qui prend !"
+          },
+          {
+            "text": "Jenga"
+          },
+          {
+            "text": "Uno"
+          },
+          {
+            "text": "Dobble"
+          }
+        ],
+        "correct": [
+          2,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "js076",
+        "text": "Combien de joueurs peuvent jouer à la belote classique ?",
+        "seconds": 15,
+        "explication": "La belote se joue à quatre, en deux équipes de deux joueurs.",
+        "choices": [
+          {
+            "text": "2"
+          },
+          {
+            "text": "4"
+          },
+          {
+            "text": "8"
+          },
+          {
+            "text": "6"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "js077",
+        "text": "Quel jeu consiste à deviner un code de couleurs caché ?",
+        "seconds": 20,
+        "explication": "Dans Mastermind, inventé dans les années 1970, un joueur cache un code de pions colorés que l'autre doit trouver.",
+        "choices": [
+          {
+            "text": "Mastermind"
+          },
+          {
+            "text": "Risk"
+          },
+          {
+            "text": "Cluedo"
+          },
+          {
+            "text": "Scrabble"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "js078",
+        "text": "Quel jeu de plateau oriental se joue avec des pierres noires et blanches sur un goban ?",
+        "seconds": 20,
+        "explication": "Le go est un jeu stratégique chinois vieux de plus de 2 500 ans, où l'on encercle des territoires avec des pierres.",
+        "choices": [
+          {
+            "text": "Le mah-jong"
+          },
+          {
+            "text": "Le shogi"
+          },
+          {
+            "text": "Les dames"
+          },
+          {
+            "text": "Le go"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "js079",
+        "text": "Combien de pièces blanches et noires compte-t-on au total sur un échiquier au départ ?",
+        "seconds": 20,
+        "explication": "Chaque camp aligne 16 pièces, soit 32 au total avant le premier coup.",
+        "choices": [
+          {
+            "text": "32"
+          },
+          {
+            "text": "64"
+          },
+          {
+            "text": "24"
+          },
+          {
+            "text": "16"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "js080",
+        "text": "Lesquels de ces jeux sont des jeux de société français ?",
+        "seconds": 30,
+        "explication": "Mille Bornes, Dobble et Time's Up sont français ; les trois autres viennent des États-Unis ou d'Allemagne.",
+        "choices": [
+          {
+            "text": "Le Mille Bornes"
+          },
+          {
+            "text": "Catane"
+          },
+          {
+            "text": "Monopoly"
+          },
+          {
+            "text": "Dobble"
+          },
+          {
+            "text": "Risk 2210"
+          },
+          {
+            "text": "Time's Up"
+          }
+        ],
+        "correct": [
+          0,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "js081",
+        "text": "Quel jeu de boules se joue avec un cochonnet ?",
+        "seconds": 20,
+        "explication": "À la pétanque, il faut lancer ses boules le plus près possible du cochonnet, le cochonnet étant le petit but.",
+        "choices": [
+          {
+            "text": "Le billard"
+          },
+          {
+            "text": "La pétanque"
+          },
+          {
+            "text": "Le bowling"
+          },
+          {
+            "text": "Le curling"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "js082",
+        "text": "Comment s'appelle le premier coup d'une partie d'échecs jouée avec les blancs ?",
+        "seconds": 20,
+        "explication": "Les ouvertures, comme la défense sicilienne ou le gambit dame, sont étudiées par les joueurs de haut niveau.",
+        "choices": [
+          {
+            "text": "Une promotion"
+          },
+          {
+            "text": "Un mat"
+          },
+          {
+            "text": "Une ouverture"
+          },
+          {
+            "text": "Un roque"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "js083",
+        "text": "Quel jeu se joue avec des pions noirs et blancs retournés comme des galettes ?",
+        "seconds": 20,
+        "explication": "À Othello, on retourne les pions adverses encadrés entre deux pions de sa couleur ; il se joue sur un plateau de 8 × 8.",
+        "choices": [
+          {
+            "text": "Dames"
+          },
+          {
+            "text": "Othello"
+          },
+          {
+            "text": "Puissance 4"
+          },
+          {
+            "text": "Backgammon"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "js084",
+        "text": "Lesquelles de ces couleurs existent dans un jeu de cartes classique ?",
+        "seconds": 30,
+        "explication": "Pique, cœur, carreau et trèfle sont les quatre couleurs du jeu français.",
+        "choices": [
+          {
+            "text": "Pique"
+          },
+          {
+            "text": "Carreau"
+          },
+          {
+            "text": "Cœur"
+          },
+          {
+            "text": "Étoile"
+          },
+          {
+            "text": "Lune"
+          },
+          {
+            "text": "Soleil"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "multiple": true
+      },
+      {
+        "id": "js085",
+        "text": "Combien de cartes reçoit chaque joueur au début d'une partie de Texas Hold'em ?",
+        "seconds": 20,
+        "explication": "Chaque joueur reçoit deux cartes privées, puis cinq cartes communes sont retournées au centre.",
+        "choices": [
+          {
+            "text": "2"
+          },
+          {
+            "text": "7"
+          },
+          {
+            "text": "5"
+          },
+          {
+            "text": "3"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "js086",
+        "text": "Quel jeu de rôle sur table, né en 1974, utilise des dés à vingt faces ?",
+        "seconds": 20,
+        "explication": "Donjons et Dragons, créé par Gary Gygax et Dave Arneson, est le jeu de rôle sur table le plus célèbre.",
+        "choices": [
+          {
+            "text": "Risk"
+          },
+          {
+            "text": "Cluedo"
+          },
+          {
+            "text": "Donjons et Dragons"
+          },
+          {
+            "text": "Catane"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "js087",
+        "text": "Dans quel jeu les joueurs doivent-ils deviner qui est le loup-garou ?",
+        "seconds": 12,
+        "explication": "Ce jeu d'ambiance se joue avec des cartes de rôle ; le village élimine un joueur chaque jour.",
+        "choices": [
+          {
+            "text": "Loups-garous de Thiercelieux"
+          },
+          {
+            "text": "Dixit"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "js088",
+        "text": "Quel jeu de cartes se joue avec des cartes numérotées de -2 à 12 et des colonnes retournées ?",
+        "seconds": 20,
+        "explication": "À Skyjo, les cartes vont de -2 à 12 ; on cherche à avoir le moins de points possible.",
+        "choices": [
+          {
+            "text": "La belote"
+          },
+          {
+            "text": "Uno"
+          },
+          {
+            "text": "Dobble"
+          },
+          {
+            "text": "Skyjo"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "js089",
+        "text": "Lesquelles de ces cartes sont des figures dans un jeu classique ?",
+        "seconds": 30,
+        "explication": "Valet, dame et roi sont les figures ; l'as, le dix et le deux sont des cartes numérales.",
+        "choices": [
+          {
+            "text": "La dame"
+          },
+          {
+            "text": "L'as"
+          },
+          {
+            "text": "Le deux"
+          },
+          {
+            "text": "Le valet"
+          },
+          {
+            "text": "Le dix"
+          },
+          {
+            "text": "Le roi"
+          }
+        ],
+        "correct": [
+          0,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "js090",
+        "text": "Comment appelle-t-on la carte la plus forte à la belote en atout ?",
+        "seconds": 20,
+        "explication": "À l'atout, le valet vaut 20 points et le neuf 14 ; ce sont les deux cartes les plus fortes.",
+        "choices": [
+          {
+            "text": "L'as"
+          },
+          {
+            "text": "Le valet"
+          },
+          {
+            "text": "Le neuf"
+          },
+          {
+            "text": "Le roi"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "js091",
+        "text": "Lesquelles de ces actions sont possibles au poker ?",
+        "seconds": 30,
+        "explication": "Se coucher, relancer et suivre sont des actions de poker ; roquer, capturer et promouvoir appartiennent aux échecs ou aux dames.",
+        "choices": [
+          {
+            "text": "Se coucher"
+          },
+          {
+            "text": "Promouvoir"
+          },
+          {
+            "text": "Capturer"
+          },
+          {
+            "text": "Relancer"
+          },
+          {
+            "text": "Roquer"
+          },
+          {
+            "text": "Suivre"
+          }
+        ],
+        "correct": [
+          0,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "js092",
+        "text": "Lesquels de ces mots appartiennent au vocabulaire du poker ?",
+        "seconds": 30,
+        "explication": "Brelan, full et quinte sont des combinaisons de poker.",
+        "choices": [
+          {
+            "text": "Le pat"
+          },
+          {
+            "text": "La quinte"
+          },
+          {
+            "text": "Le brelan"
+          },
+          {
+            "text": "Le roque"
+          },
+          {
+            "text": "Le gambit"
+          },
+          {
+            "text": "Le full"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "js093",
+        "text": "Quel jeu chinois se joue avec des tuiles gravées de symboles et de bambous ?",
+        "seconds": 20,
+        "explication": "Le mah-jong se joue à quatre avec 144 tuiles, et ressemble par certains aspects au rami.",
+        "choices": [
+          {
+            "text": "Le go"
+          },
+          {
+            "text": "Les dominos"
+          },
+          {
+            "text": "Le mah-jong"
+          },
+          {
+            "text": "Le shogi"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "js094",
+        "text": "Quelle pièce d'échecs peut se déplacer en diagonale seulement ?",
+        "seconds": 15,
+        "explication": "Le fou se déplace en diagonale d'autant de cases qu'il veut, mais reste sur la même couleur de case.",
+        "choices": [
+          {
+            "text": "Le fou"
+          },
+          {
+            "text": "La tour"
+          },
+          {
+            "text": "Le cavalier"
+          },
+          {
+            "text": "Le roi"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "js095",
+        "text": "Comment appelle-t-on, au poker, le fait de faire croire qu'on a une meilleure main ?",
+        "seconds": 20,
+        "explication": "Le bluff consiste à miser comme si l'on avait une main forte alors qu'on en a une faible.",
+        "choices": [
+          {
+            "text": "Relancer"
+          },
+          {
+            "text": "Se coucher"
+          },
+          {
+            "text": "Suivre"
+          },
+          {
+            "text": "Bluffer"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "js096",
+        "text": "Lesquelles de ces pièces existent aux échecs ?",
+        "seconds": 30,
+        "explication": "Les pièces sont roi, dame, tour, fou, cavalier et pion ; les autres n'existent pas.",
+        "choices": [
+          {
+            "text": "La tour"
+          },
+          {
+            "text": "Le dragon"
+          },
+          {
+            "text": "La dame"
+          },
+          {
+            "text": "Le mage"
+          },
+          {
+            "text": "Le fou"
+          },
+          {
+            "text": "Le chevalier noir"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "js097",
+        "text": "Quelle carte est la plus forte au poker ?",
+        "seconds": 20,
+        "explication": "L'as est la plus forte carte au poker, même s'il peut aussi servir de plus faible dans une suite A-2-3-4-5.",
+        "choices": [
+          {
+            "text": "La dame"
+          },
+          {
+            "text": "Le roi"
+          },
+          {
+            "text": "Le valet"
+          },
+          {
+            "text": "L'as"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "js098",
+        "text": "Lesquels de ces personnages sont des suspects de Cluedo ?",
+        "seconds": 30,
+        "explication": "Rose, Moutarde et Violet sont des suspects de Cluedo ; les trois autres sont des détectives ou un voleur de roman.",
+        "choices": [
+          {
+            "text": "Mlle Rose"
+          },
+          {
+            "text": "Arsène Lupin"
+          },
+          {
+            "text": "Sherlock Holmes"
+          },
+          {
+            "text": "Hercule Poirot"
+          },
+          {
+            "text": "Professeur Violet"
+          },
+          {
+            "text": "Colonel Moutarde"
+          }
+        ],
+        "correct": [
+          0,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "js099",
+        "text": "Quel jeu de cartes se joue à quatre, en deux équipes, avec des enchères ?",
+        "seconds": 20,
+        "explication": "Le bridge se joue à quatre, en deux équipes, avec 52 cartes et un système d'enchères.",
+        "choices": [
+          {
+            "text": "Le poker"
+          },
+          {
+            "text": "Le bridge"
+          },
+          {
+            "text": "Le Uno"
+          },
+          {
+            "text": "La bataille"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "js100",
+        "text": "Lesquels de ces jeux se jouent à deux seulement ?",
+        "seconds": 30,
+        "explication": "Échecs, go et Puissance 4 opposent exactement deux joueurs ; les autres se jouent à plusieurs.",
+        "choices": [
+          {
+            "text": "Le Cluedo"
+          },
+          {
+            "text": "Le Pictionary"
+          },
+          {
+            "text": "Le Monopoly"
+          },
+          {
+            "text": "Le Puissance 4"
+          },
+          {
+            "text": "Les échecs"
+          },
+          {
+            "text": "Le go"
+          }
+        ],
+        "correct": [
+          3,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "js101",
+        "text": "Combien de jetons-lettres contient le jeu de Scrabble en français ?",
+        "seconds": 20,
+        "explication": "Le Scrabble français compte 102 jetons, dont 2 jokers.",
+        "choices": [
+          {
+            "text": "102"
+          },
+          {
+            "text": "100"
+          },
+          {
+            "text": "88"
+          },
+          {
+            "text": "120"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "js102",
+        "text": "Lesquels de ces mots appartiennent au vocabulaire du Scrabble ?",
+        "seconds": 30,
+        "explication": "Mot compte double, mot compte triple et jeton joker sont du Scrabble ; les trois autres sont d'autres jeux.",
+        "choices": [
+          {
+            "text": "Le mot compte triple"
+          },
+          {
+            "text": "Gambit"
+          },
+          {
+            "text": "Le mot compte double"
+          },
+          {
+            "text": "Brelan"
+          },
+          {
+            "text": "Échec et mat"
+          },
+          {
+            "text": "Le jeton joker"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "js103",
+        "text": "Lesquels de ces jeux se jouent avec des dés ?",
+        "seconds": 30,
+        "explication": "Yams, backgammon et petits chevaux utilisent des dés ; les trois autres sont des jeux de cartes.",
+        "choices": [
+          {
+            "text": "La belote"
+          },
+          {
+            "text": "Les petits chevaux"
+          },
+          {
+            "text": "Le Pouilleux"
+          },
+          {
+            "text": "Le Yams"
+          },
+          {
+            "text": "Le backgammon"
+          },
+          {
+            "text": "Le tarot"
+          }
+        ],
+        "correct": [
+          1,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "js104",
+        "text": "Combien de pions chaque joueur possède-t-il au jeu de dames internationales ?",
+        "seconds": 12,
+        "explication": "Les dames internationales se jouent sur un plateau de 10 × 10 avec 20 pions par joueur ; en dames anglaises, on en a 12.",
+        "choices": [
+          {
+            "text": "12"
+          },
+          {
+            "text": "20"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "js105",
+        "text": "Comment appelle-t-on, au poker, trois cartes de même valeur et deux autres de même valeur ?",
+        "seconds": 20,
+        "explication": "Un full, par exemple 3-3-3-9-9, associe un brelan et une paire.",
+        "choices": [
+          {
+            "text": "Une quinte"
+          },
+          {
+            "text": "Un carré"
+          },
+          {
+            "text": "Un full"
+          },
+          {
+            "text": "Une double paire"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "js106",
+        "text": "Quel jeu de cartes consiste à avoir le moins de points à la fin, avec des cartes face cachée ?",
+        "seconds": 20,
+        "explication": "À Skyjo, on retourne des cartes pour obtenir le plus petit total de points.",
+        "choices": [
+          {
+            "text": "La bataille"
+          },
+          {
+            "text": "Skyjo"
+          },
+          {
+            "text": "Dobble"
+          },
+          {
+            "text": "Uno"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "js107",
+        "text": "Quel jeu de société se joue avec 28 petites plaques ornées de points ?",
+        "seconds": 20,
+        "explication": "Un jeu de dominos classique compte 28 pièces, du double-blanc au double-six.",
+        "choices": [
+          {
+            "text": "Les dominos"
+          },
+          {
+            "text": "Le mah-jong"
+          },
+          {
+            "text": "Le Yams"
+          },
+          {
+            "text": "Le Rummikub"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "js108",
+        "text": "Dans quel jeu pose-t-on des questions fermées pour deviner un personnage ?",
+        "seconds": 20,
+        "explication": "Au jeu « Qui est-ce ? », on pose des questions auxquelles on répond par oui ou non pour identifier le personnage de l'adversaire.",
+        "choices": [
+          {
+            "text": "Cluedo"
+          },
+          {
+            "text": "Mastermind"
+          },
+          {
+            "text": "Qui est-ce ?"
+          },
+          {
+            "text": "Taboo"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "js109",
+        "text": "Quel jeu de pose de tuiles porte le nom d'une cité fortifiée de l'Aude ?",
+        "seconds": 20,
+        "explication": "Dans Carcassonne, créé en 2000, on construit routes, villes et abbayes avec des tuiles.",
+        "choices": [
+          {
+            "text": "Splendor"
+          },
+          {
+            "text": "Catane"
+          },
+          {
+            "text": "Azul"
+          },
+          {
+            "text": "Carcassonne"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "js110",
+        "text": "Quel est le but du jeu de l'oie ?",
+        "seconds": 15,
+        "explication": "On avance selon les dés et il faut arriver pile sur la case 63.",
+        "choices": [
+          {
+            "text": "Former une suite"
+          },
+          {
+            "text": "Capturer tous les pions"
+          },
+          {
+            "text": "Arriver sur la dernière case"
+          },
+          {
+            "text": "Éliminer le roi"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "js111",
+        "text": "Lesquels de ces jeux sont des jeux d'adresse ?",
+        "seconds": 30,
+        "explication": "Jenga, Mikado et baby-foot demandent de la dextérité ; les trois autres demandent de la réflexion.",
+        "choices": [
+          {
+            "text": "Le Mikado"
+          },
+          {
+            "text": "Le poker"
+          },
+          {
+            "text": "Le Jenga"
+          },
+          {
+            "text": "Le Cluedo"
+          },
+          {
+            "text": "Le go"
+          },
+          {
+            "text": "Le baby-foot"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "js112",
+        "text": "Quel Russe a été champion du monde d'échecs entre 1985 et 2000 ?",
+        "seconds": 15,
+        "explication": "Garry Kasparov est champion du monde de 1985 à 2000 et perd en 1997 contre l'ordinateur Deep Blue.",
+        "choices": [
+          {
+            "text": "Bobby Fischer"
+          },
+          {
+            "text": "Garry Kasparov"
+          },
+          {
+            "text": "Anatoli Karpov"
+          },
+          {
+            "text": "Boris Spassky"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "js113",
+        "text": "Quelle couleur de jetons le premier joueur possède-t-il à Puissance 4 ?",
+        "seconds": 20,
+        "explication": "Les jetons de Puissance 4 sont rouges et jaunes.",
+        "choices": [
+          {
+            "text": "Noir ou blanc"
+          },
+          {
+            "text": "Orange ou violet"
+          },
+          {
+            "text": "Bleu ou vert"
+          },
+          {
+            "text": "Jaune ou rouge"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "js114",
+        "text": "Combien de cartes distribue-t-on à chaque joueur de belote au début ?",
+        "seconds": 20,
+        "explication": "Les 32 cartes sont réparties entre 4 joueurs, soit 8 chacun, en deux tours de distribution.",
+        "choices": [
+          {
+            "text": "8"
+          },
+          {
+            "text": "5"
+          },
+          {
+            "text": "10"
+          },
+          {
+            "text": "7"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "js115",
+        "text": "Quel jeu de cartes oblige à éviter de ramasser des têtes de bœuf ?",
+        "seconds": 20,
+        "explication": "À « 6 qui prend ! », on évite de ramasser des têtes de bœuf, qui représentent des points de pénalité.",
+        "choices": [
+          {
+            "text": "Dobble"
+          },
+          {
+            "text": "Uno"
+          },
+          {
+            "text": "6 qui prend !"
+          },
+          {
+            "text": "Skyjo"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "js116",
+        "text": "Quel jeu de cartes se gagne en se débarrassant de ses cartes en disant « Uno ! » ?",
+        "seconds": 15,
+        "explication": "Dans Uno, il faut annoncer « Uno » quand il ne reste qu'une carte en main, sinon on pioche des cartes de pénalité.",
+        "choices": [
+          {
+            "text": "Mille Bornes"
+          },
+          {
+            "text": "Uno"
+          },
+          {
+            "text": "Skyjo"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "js117",
+        "text": "Quelle pièce est la plus puissante aux échecs ?",
+        "seconds": 20,
+        "explication": "La dame combine les déplacements de la tour et du fou ; elle vaut environ neuf pions.",
+        "choices": [
+          {
+            "text": "Le fou"
+          },
+          {
+            "text": "La dame"
+          },
+          {
+            "text": "Le roi"
+          },
+          {
+            "text": "La tour"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "js118",
+        "text": "Quel jeu de cartes oblige à poser des cartes dans l'ordre croissant sur des piles, sans se parler ?",
+        "seconds": 20,
+        "explication": "À The Mind, jeu coopératif, il faut jouer ses cartes dans le bon ordre sans communiquer.",
+        "choices": [
+          {
+            "text": "Dobble"
+          },
+          {
+            "text": "Skyjo"
+          },
+          {
+            "text": "Uno"
+          },
+          {
+            "text": "The Mind"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "js119",
+        "text": "Quel jeu de société demande de repérer le symbole commun entre deux cartes ?",
+        "seconds": 20,
+        "explication": "Dans Dobble, deux cartes ont toujours exactement un symbole en commun, à trouver et nommer le plus vite possible.",
+        "choices": [
+          {
+            "text": "Dobble"
+          },
+          {
+            "text": "Skyjo"
+          },
+          {
+            "text": "Uno"
+          },
+          {
+            "text": "Time's Up"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "js120",
+        "text": "Combien de pièces chaque joueur possède-t-il au début d'une partie d'échecs ?",
+        "seconds": 20,
+        "explication": "Chaque camp a huit pions, deux tours, deux cavaliers, deux fous, une dame et un roi, soit 16 pièces.",
+        "choices": [
+          {
+            "text": "32"
+          },
+          {
+            "text": "12"
+          },
+          {
+            "text": "20"
+          },
+          {
+            "text": "16"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      }
+    ]
+  },
+  {
     "id": "jeux-video",
     "name": "Jeux vidéo",
     "emoji": "🎮",
@@ -50725,14 +71235,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Le Game Boy de 1989 avait un écran monochrome à quatre nuances de vert ; la couleur n'est arrivée qu'avec la Game Boy Color en 1998.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -51704,15 +72214,15 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "jv64",
-        "text": "Doom est un jeu de tir à la première personne.",
+        "text": "Doom est un jeu de stratégie en temps réel.",
         "seconds": 10,
         "explication": "Doom (id Software, 1993) a popularisé le jeu de tir en vue subjective, où l'on voit par les yeux du personnage.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
@@ -51984,14 +72494,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Dans Donkey Kong (1981), le héros « Jumpman », futur Mario, est charpentier ; il ne devient plombier que dans Mario Bros. en 1983.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -52052,14 +72562,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "GTA V est sorti le 17 septembre 2013 sur PS3 et Xbox 360, et a rapporté plus d'un milliard de dollars en trois jours.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -52837,26 +73347,9 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "jv112",
-        "text": "Sonic est un hérisson bleu.",
+        "text": "Sonic est un hérisson rouge.",
         "seconds": 10,
-        "explication": "Sonic the Hedgehog, créé par Yuji Naka, Naoto Ohshima et Hirokazu Yasuhara chez Sega en 1991, est bien un hérisson bleu ultra-rapide.",
-        "choices": [
-          {
-            "text": "Vrai"
-          },
-          {
-            "text": "Faux"
-          }
-        ],
-        "correct": [
-          0
-        ]
-      },
-      {
-        "id": "jv113",
-        "text": "La Nintendo 64 utilisait des CD-ROM.",
-        "seconds": 10,
-        "explication": "La Nintendo 64 (1996) gardait des cartouches, plus rapides à charger mais moins spacieuses et plus chères que les CD de la PlayStation.",
+        "explication": "Sonic the Hedgehog, créé chez Sega en 1991 par Yuji Naka, Naoto Ohshima et Hirokazu Yasuhara, est un hérisson bleu ultra-rapide.",
         "choices": [
           {
             "text": "Vrai"
@@ -52867,6 +73360,23 @@ export const GENERATED_THEMES: Theme[] = [
         ],
         "correct": [
           1
+        ]
+      },
+      {
+        "id": "jv113",
+        "text": "La Nintendo 64 utilisait des CD-ROM.",
+        "seconds": 10,
+        "explication": "La Nintendo 64 (1996) gardait des cartouches, plus rapides à charger mais moins spacieuses et plus chères que les CD de la PlayStation.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          0
         ]
       },
       {
@@ -53588,14 +74098,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "La PlayStation 2 (2000) lisait aussi les DVD vidéo, ce qui a aidé son succès ; elle s'est vendue à plus de 150 millions d'exemplaires.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -54679,14 +75189,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "« Quatre-vingts » prend un s seulement s'il termine le nombre ; suivi d'un autre nombre, il reste invariable.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -54846,14 +75356,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "« Alphabet » vient d'alpha et bêta, les deux premières lettres de l'alphabet grec.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -55157,14 +75667,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "L'euphémisme adoucit une réalité pénible (dire « malvoyant » pour aveugle) ; c'est l'hyperbole qui exagère.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -55341,27 +75851,27 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "« Oiseau » est écrit o-i-s-e-a-u : on y trouve bien a, e, i, o et u.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
         "id": "lf54",
-        "text": "Le mot « hippopotame » s'écrit avec trois p.",
+        "text": "Le mot « hippopotame » s'écrit avec quatre p.",
         "seconds": 10,
         "explication": "Du grec hippos (cheval) et potamos (fleuve), « cheval de rivière » : hippopotame s'écrit avec trois p.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
@@ -55811,7 +76321,7 @@ export const GENERATED_THEMES: Theme[] = [
             "text": "Peintre"
           },
           {
-            "text": "Général"
+            "text": "Ministre des finances"
           },
           {
             "text": "Tailleur"
@@ -56001,14 +76511,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "« Œil » a un pluriel irrégulier : « yeux ». C'est l'un des rares noms à changer ainsi de radical.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -56035,14 +76545,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "« Bonhomme » associe « bon » et « homme » et les deux s'accordent : des bonshommes, prononcé [bɔ̃zɔm].",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -56052,14 +76562,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Homophones : mots prononcés de la même façon mais écrits différemment, comme mer, mère et maire.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -56929,9 +77439,9 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "lf121",
-        "text": "Le tréma de « Noël » se place sur le e.",
+        "text": "Le tréma de « Noël » se place sur le o.",
         "seconds": 10,
-        "explication": "Le tréma indique que le e se prononce séparément du o : No-ël.",
+        "explication": "Le tréma se place sur le e et indique qu'il se prononce séparément du o : No-ël.",
         "choices": [
           {
             "text": "Vrai"
@@ -56941,7 +77451,7 @@ export const GENERATED_THEMES: Theme[] = [
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -57671,14 +78181,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "La bure, tissu de laine, couvrait les tables de travail ; le mot a ensuite désigné la table, puis la pièce.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -57995,14 +78505,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Victor Hugo a publié « Les Misérables » en 1862. Le roman suit notamment le forçat Jean Valjean, le policier Javert et la petite Cosette.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -58104,14 +78614,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "« Le Petit Prince » (1943) est d'Antoine de Saint-Exupéry, aviateur et écrivain. Jules Verne, lui, est l'auteur des « Voyages extraordinaires ».",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -58340,14 +78850,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Un alexandrin compte douze syllabes, avec une coupe habituelle (la césure) après la sixième. Il est le vers classique de Racine et de Corneille.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -58592,14 +79102,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Le haïku, forme japonaise, compte seulement trois vers de 5, 7 et 5 syllabes, pas quatre.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -59006,14 +79516,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Stendhal a publié « Le Rouge et le Noir » en 1830. Le roman suit l'ascension sociale de Julien Sorel.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -59833,14 +80343,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Jules Verne est né le 8 février 1828 à Nantes, ville portuaire qui a nourri son goût pour les voyages et la mer.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -60479,15 +80989,15 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "li107",
-        "text": "« Le Cid » est une pièce de Corneille.",
+        "text": "« Le Cid » est une pièce de Racine.",
         "seconds": 10,
         "explication": "Pierre Corneille a fait jouer « Le Cid » en 1637. Elle fut d'abord appelée tragi-comédie et déclencha la « querelle du Cid ».",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
@@ -61876,6 +82386,2957 @@ export const GENERATED_THEMES: Theme[] = [
     ]
   },
   {
+    "id": "mathematiques-logique",
+    "name": "Maths et logique",
+    "emoji": "🧮",
+    "hue": 305,
+    "category": "Sciences et nature",
+    "questions": [
+      {
+        "id": "ml001",
+        "text": "Combien d'arêtes possède un cube ?",
+        "seconds": 20,
+        "explication": "Un cube a 6 faces, 8 sommets et 12 arêtes.",
+        "choices": [
+          {
+            "text": "10"
+          },
+          {
+            "text": "12"
+          },
+          {
+            "text": "6"
+          },
+          {
+            "text": "8"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ml002",
+        "text": "Combien y a-t-il de minutes dans une journée ?",
+        "seconds": 15,
+        "explication": "24 heures × 60 minutes = 1 440 minutes.",
+        "choices": [
+          {
+            "text": "2 400"
+          },
+          {
+            "text": "1 440"
+          },
+          {
+            "text": "1 840"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ml003",
+        "text": "Que vaut un nombre élevé à la puissance zéro (différent de zéro) ?",
+        "seconds": 15,
+        "explication": "Par convention, a⁰ = 1 pour tout a différent de zéro, ce qui garde cohérentes les règles des puissances.",
+        "choices": [
+          {
+            "text": "1"
+          },
+          {
+            "text": "0"
+          },
+          {
+            "text": "Impossible"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ml004",
+        "text": "Quel nombre est appelé « nombre d'or » ?",
+        "seconds": 15,
+        "explication": "Le nombre d'or, noté φ, vaut (1 + √5) / 2, soit environ 1,618.",
+        "choices": [
+          {
+            "text": "Environ 1,618"
+          },
+          {
+            "text": "Environ 1,414"
+          },
+          {
+            "text": "Environ 3,14"
+          },
+          {
+            "text": "Environ 2,718"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ml005",
+        "text": "Quel mathématicien français a donné son nom à un triangle de nombres ?",
+        "seconds": 20,
+        "explication": "Le triangle de Pascal, où chaque nombre est la somme des deux au-dessus, donne les coefficients du binôme.",
+        "choices": [
+          {
+            "text": "Joseph Fourier"
+          },
+          {
+            "text": "Évariste Galois"
+          },
+          {
+            "text": "Blaise Pascal"
+          },
+          {
+            "text": "René Descartes"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "ml006",
+        "text": "Quelle est la probabilité de tirer un as dans un jeu de 52 cartes ?",
+        "seconds": 20,
+        "explication": "Il y a 4 as sur 52 cartes, soit 4/52 = 1/13.",
+        "choices": [
+          {
+            "text": "1/52"
+          },
+          {
+            "text": "1/26"
+          },
+          {
+            "text": "1/4"
+          },
+          {
+            "text": "1/13"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "ml007",
+        "text": "Comment s'appelle une droite qui touche un cercle en un seul point ?",
+        "seconds": 20,
+        "explication": "Une tangente est perpendiculaire au rayon au point de contact.",
+        "choices": [
+          {
+            "text": "Un rayon"
+          },
+          {
+            "text": "Une corde"
+          },
+          {
+            "text": "Une tangente"
+          },
+          {
+            "text": "Une sécante"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "ml008",
+        "text": "Quelle est l'aire d'un carré de 9 cm de côté ?",
+        "seconds": 15,
+        "explication": "L'aire d'un carré est le côté au carré : 9 × 9 = 81 cm².",
+        "choices": [
+          {
+            "text": "18 cm²"
+          },
+          {
+            "text": "81 cm²"
+          },
+          {
+            "text": "72 cm²"
+          },
+          {
+            "text": "36 cm²"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ml009",
+        "text": "Comment écrit-on 14 en chiffres romains ?",
+        "seconds": 12,
+        "explication": "XIV = X (10) + IV (4) = 14.",
+        "choices": [
+          {
+            "text": "IVX"
+          },
+          {
+            "text": "XIV"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ml010",
+        "text": "Combien de zéros y a-t-il dans un milliard (en France) ?",
+        "seconds": 15,
+        "explication": "Un milliard s'écrit 1 000 000 000, soit 1 suivi de neuf zéros.",
+        "choices": [
+          {
+            "text": "12"
+          },
+          {
+            "text": "6"
+          },
+          {
+            "text": "8"
+          },
+          {
+            "text": "9"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "ml011",
+        "text": "Lesquelles de ces formes sont des polygones ?",
+        "seconds": 30,
+        "explication": "Triangle, pentagone et losange sont des polygones ; le cercle est une courbe, la sphère et le cône des solides.",
+        "choices": [
+          {
+            "text": "Le pentagone"
+          },
+          {
+            "text": "Le cercle"
+          },
+          {
+            "text": "Le cône"
+          },
+          {
+            "text": "La sphère"
+          },
+          {
+            "text": "Le triangle"
+          },
+          {
+            "text": "Le losange"
+          }
+        ],
+        "correct": [
+          0,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ml012",
+        "text": "Quelle est la racine carrée de 144 ?",
+        "seconds": 15,
+        "explication": "12 × 12 = 144, donc la racine carrée de 144 est 12 (et non 11 ou 14).",
+        "choices": [
+          {
+            "text": "12"
+          },
+          {
+            "text": "11"
+          },
+          {
+            "text": "16"
+          },
+          {
+            "text": "14"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ml013",
+        "text": "Quel est le plus petit multiple commun de 4 et 6 ?",
+        "seconds": 20,
+        "explication": "Les multiples de 4 : 4, 8, 12… ; de 6 : 6, 12… Le premier commun est 12.",
+        "choices": [
+          {
+            "text": "12"
+          },
+          {
+            "text": "8"
+          },
+          {
+            "text": "24"
+          },
+          {
+            "text": "10"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ml014",
+        "text": "Lesquels de ces nombres sont des nombres entiers ?",
+        "seconds": 30,
+        "explication": "7, 0 et −3 sont des entiers relatifs ; 1/2, 0,5 sont des décimaux ; √2 est irrationnel.",
+        "choices": [
+          {
+            "text": "0"
+          },
+          {
+            "text": "7"
+          },
+          {
+            "text": "−3"
+          },
+          {
+            "text": "1/2"
+          },
+          {
+            "text": "0,5"
+          },
+          {
+            "text": "√2"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ml015",
+        "text": "Quelle est la somme des points de deux faces opposées d'un dé classique ?",
+        "seconds": 20,
+        "explication": "Sur un dé classique, les faces opposées totalisent toujours 7 : 1-6, 2-5, 3-4.",
+        "choices": [
+          {
+            "text": "6"
+          },
+          {
+            "text": "7"
+          },
+          {
+            "text": "8"
+          },
+          {
+            "text": "9"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ml016",
+        "text": "Quelle base de numération utilisaient les Babyloniens ?",
+        "seconds": 15,
+        "explication": "Notre division du temps en 60 minutes et 60 secondes est un héritage de la numération sexagésimale babylonienne.",
+        "choices": [
+          {
+            "text": "La base 20"
+          },
+          {
+            "text": "La base 10"
+          },
+          {
+            "text": "La base 12"
+          },
+          {
+            "text": "La base 60"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "ml017",
+        "text": "Batte + balle = 1,10 euro, et la batte coûte 1 euro de plus. Prix de la balle ?",
+        "seconds": 20,
+        "explication": "Si la balle coûte 0,05 euro, la batte coûte 1,05 euro, soit 1,10 euro en tout. Beaucoup répondent à tort 10 centimes.",
+        "choices": [
+          {
+            "text": "10 centimes"
+          },
+          {
+            "text": "1 centime"
+          },
+          {
+            "text": "5 centimes"
+          },
+          {
+            "text": "15 centimes"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "ml018",
+        "text": "Combien de faces colorées différentes a un Rubik's Cube classique ?",
+        "seconds": 20,
+        "explication": "Un Rubik's Cube 3×3 a six faces, chacune d'une couleur (blanc, jaune, rouge, orange, bleu, vert).",
+        "choices": [
+          {
+            "text": "8 couleurs"
+          },
+          {
+            "text": "9 couleurs"
+          },
+          {
+            "text": "4 couleurs"
+          },
+          {
+            "text": "6 couleurs"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "ml019",
+        "text": "Quelle est la formule de l'aire d'un disque de rayon r ?",
+        "seconds": 15,
+        "explication": "L'aire d'un disque est π multiplié par le carré du rayon.",
+        "choices": [
+          {
+            "text": "2πr"
+          },
+          {
+            "text": "πr²"
+          },
+          {
+            "text": "πr"
+          },
+          {
+            "text": "2πr²"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ml020",
+        "text": "Que signifie « moyenne » de 4, 8 et 12 ?",
+        "seconds": 15,
+        "explication": "La moyenne vaut (4 + 8 + 12) / 3 = 24 / 3 = 8.",
+        "choices": [
+          {
+            "text": "8"
+          },
+          {
+            "text": "12"
+          },
+          {
+            "text": "6"
+          },
+          {
+            "text": "10"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ml021",
+        "text": "Quel symbole désigne l'infini en mathématiques ?",
+        "seconds": 20,
+        "explication": "Le symbole ∞, introduit par John Wallis en 1655, ressemble à un huit couché.",
+        "choices": [
+          {
+            "text": "∅"
+          },
+          {
+            "text": "π"
+          },
+          {
+            "text": "∞"
+          },
+          {
+            "text": "Σ"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "ml022",
+        "text": "Lesquels de ces jeux demandent surtout de la logique ?",
+        "seconds": 30,
+        "explication": "Sudoku, échecs et démineur reposent sur le raisonnement ; loto, roulette et jeu de l'oie dépendent surtout du hasard.",
+        "choices": [
+          {
+            "text": "La roulette"
+          },
+          {
+            "text": "Le jeu de l'oie"
+          },
+          {
+            "text": "Le démineur"
+          },
+          {
+            "text": "Le loto"
+          },
+          {
+            "text": "Le sudoku"
+          },
+          {
+            "text": "Les échecs"
+          }
+        ],
+        "correct": [
+          2,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ml023",
+        "text": "Lesquels de ces triangles ont au moins deux côtés égaux ?",
+        "seconds": 25,
+        "explication": "Équilatéral et isocèle ont au moins deux côtés égaux ; scalène signifie que les trois côtés sont inégaux.",
+        "choices": [
+          {
+            "text": "Rectangle quelconque"
+          },
+          {
+            "text": "Scalène"
+          },
+          {
+            "text": "Équilatéral"
+          },
+          {
+            "text": "Isocèle"
+          }
+        ],
+        "correct": [
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ml024",
+        "text": "Lesquelles de ces affirmations sur le triangle sont vraies ?",
+        "seconds": 25,
+        "explication": "Un triangle plan a exactement trois côtés, trois sommets et trois angles ; il ne peut pas avoir deux angles droits.",
+        "choices": [
+          {
+            "text": "Il a trois côtés"
+          },
+          {
+            "text": "Il a deux angles droits"
+          },
+          {
+            "text": "Il a quatre sommets"
+          },
+          {
+            "text": "Il a trois angles"
+          }
+        ],
+        "correct": [
+          0,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ml025",
+        "text": "Combien de litres contient un cube de 10 cm de côté ?",
+        "seconds": 15,
+        "explication": "Un cube de 10 cm de côté fait 1 000 cm³, soit exactement 1 litre.",
+        "choices": [
+          {
+            "text": "10 litres"
+          },
+          {
+            "text": "0,1 litre"
+          },
+          {
+            "text": "1 litre"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "ml026",
+        "text": "Combien font 5 factorielle (notée 5 !) ?",
+        "seconds": 15,
+        "explication": "5 ! = 5 × 4 × 3 × 2 × 1 = 120.",
+        "choices": [
+          {
+            "text": "60"
+          },
+          {
+            "text": "120"
+          },
+          {
+            "text": "25"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ml027",
+        "text": "Quel solide possède une base circulaire et un sommet unique ?",
+        "seconds": 15,
+        "explication": "Un cône a une base en disque et une surface qui converge vers un sommet.",
+        "choices": [
+          {
+            "text": "Un cylindre"
+          },
+          {
+            "text": "Un cône"
+          },
+          {
+            "text": "Un prisme"
+          },
+          {
+            "text": "Une sphère"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ml028",
+        "text": "Quelle est l'aire d'un rectangle de 6 cm sur 4 cm ?",
+        "seconds": 15,
+        "explication": "Aire = longueur × largeur = 6 × 4 = 24 cm².",
+        "choices": [
+          {
+            "text": "10 cm²"
+          },
+          {
+            "text": "48 cm²"
+          },
+          {
+            "text": "24 cm²"
+          },
+          {
+            "text": "20 cm²"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "ml029",
+        "text": "Quel mathématicien grec est célèbre pour ses « Éléments » de géométrie ?",
+        "seconds": 20,
+        "explication": "Euclide d'Alexandrie rédige les Éléments vers 300 av. J.-C., un traité de géométrie resté une référence durant plus de deux millénaires.",
+        "choices": [
+          {
+            "text": "Euclide"
+          },
+          {
+            "text": "Archimède"
+          },
+          {
+            "text": "Thalès"
+          },
+          {
+            "text": "Pythagore"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ml030",
+        "text": "Quelle est l'aire d'un triangle de base 10 cm et de hauteur 6 cm ?",
+        "seconds": 20,
+        "explication": "Aire d'un triangle = base × hauteur / 2 = 10 × 6 / 2 = 30 cm².",
+        "choices": [
+          {
+            "text": "16 cm²"
+          },
+          {
+            "text": "60 cm²"
+          },
+          {
+            "text": "36 cm²"
+          },
+          {
+            "text": "30 cm²"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "ml031",
+        "text": "Lesquelles de ces fractions sont égales à 1/2 ?",
+        "seconds": 30,
+        "explication": "2/4, 3/6 et 50/100 se simplifient en 1/2 ; les autres non.",
+        "choices": [
+          {
+            "text": "3/5"
+          },
+          {
+            "text": "2/4"
+          },
+          {
+            "text": "3/6"
+          },
+          {
+            "text": "50/100"
+          },
+          {
+            "text": "2/3"
+          },
+          {
+            "text": "4/10"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ml032",
+        "text": "Comment appelle-t-on un nombre qui n'a que deux diviseurs : 1 et lui-même ?",
+        "seconds": 15,
+        "explication": "Un nombre premier est un entier supérieur à 1 divisible uniquement par 1 et par lui-même.",
+        "choices": [
+          {
+            "text": "Un nombre rationnel"
+          },
+          {
+            "text": "Un nombre pair"
+          },
+          {
+            "text": "Un nombre premier"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "ml033",
+        "text": "Combien font 12 × 12 ?",
+        "seconds": 12,
+        "explication": "12 × 12 = 144, une douzaine de douzaines, appelée aussi une grosse.",
+        "choices": [
+          {
+            "text": "144"
+          },
+          {
+            "text": "156"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ml034",
+        "text": "Dans quel ordre est la suite A, C, E, G… (une lettre sur deux) ?",
+        "seconds": 15,
+        "explication": "On saute une lettre à chaque fois : A, C, E, G, puis I.",
+        "choices": [
+          {
+            "text": "F"
+          },
+          {
+            "text": "H"
+          },
+          {
+            "text": "J"
+          },
+          {
+            "text": "I"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "ml035",
+        "text": "Quel nombre est divisible par 3 ?",
+        "seconds": 15,
+        "explication": "La somme des chiffres de 123 vaut 6, multiple de 3 : le nombre est donc divisible par 3.",
+        "choices": [
+          {
+            "text": "123"
+          },
+          {
+            "text": "127"
+          },
+          {
+            "text": "124"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ml036",
+        "text": "Que représente le symbole ∅ en mathématiques ?",
+        "seconds": 12,
+        "explication": "L'ensemble vide ∅ est l'ensemble qui ne contient aucun élément.",
+        "choices": [
+          {
+            "text": "L'unité"
+          },
+          {
+            "text": "L'ensemble vide"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ml037",
+        "text": "Quelle fraction est égale à 0,25 ?",
+        "seconds": 20,
+        "explication": "0,25 vaut 25/100, soit en simplifiant 1/4.",
+        "choices": [
+          {
+            "text": "1/4"
+          },
+          {
+            "text": "1/2"
+          },
+          {
+            "text": "2/5"
+          },
+          {
+            "text": "1/25"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ml038",
+        "text": "Que représente le symbole Σ en mathématiques ?",
+        "seconds": 15,
+        "explication": "Le Σ majuscule grec, sigma, note la somme d'une suite de termes.",
+        "choices": [
+          {
+            "text": "Un produit"
+          },
+          {
+            "text": "Une somme"
+          },
+          {
+            "text": "Une différence"
+          },
+          {
+            "text": "Un quotient"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ml039",
+        "text": "Quel est le plus grand diviseur commun de 12 et 18 ?",
+        "seconds": 15,
+        "explication": "Les diviseurs communs de 12 et 18 sont 1, 2, 3 et 6 ; le plus grand est 6.",
+        "choices": [
+          {
+            "text": "2"
+          },
+          {
+            "text": "3"
+          },
+          {
+            "text": "6"
+          },
+          {
+            "text": "9"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "ml040",
+        "text": "Lesquels de ces nombres sont des diviseurs de 36 ?",
+        "seconds": 30,
+        "explication": "36 = 4 × 9 = 3 × 12 ; 5, 7 et 8 ne divisent pas 36.",
+        "choices": [
+          {
+            "text": "5"
+          },
+          {
+            "text": "4"
+          },
+          {
+            "text": "9"
+          },
+          {
+            "text": "7"
+          },
+          {
+            "text": "8"
+          },
+          {
+            "text": "12"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ml041",
+        "text": "Quelle est la médiane de 3, 7, 9, 12, 20 ?",
+        "seconds": 20,
+        "explication": "La médiane est la valeur centrale d'une série triée : ici la 3e valeur, soit 9.",
+        "choices": [
+          {
+            "text": "10"
+          },
+          {
+            "text": "9"
+          },
+          {
+            "text": "12"
+          },
+          {
+            "text": "7"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ml042",
+        "text": "Si 3 ouvriers construisent un mur en 6 jours, combien de jours faut-il à 6 ouvriers ?",
+        "seconds": 20,
+        "explication": "En doublant les ouvriers, on divise la durée par deux, à rythme égal : 3 jours.",
+        "choices": [
+          {
+            "text": "9 jours"
+          },
+          {
+            "text": "12 jours"
+          },
+          {
+            "text": "6 jours"
+          },
+          {
+            "text": "3 jours"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "ml043",
+        "text": "Lesquelles de ces unités mesurent des angles ?",
+        "seconds": 30,
+        "explication": "Degré, radian et grade sont des unités d'angle ; litre, mètre et kilogramme mesurent d'autres grandeurs.",
+        "choices": [
+          {
+            "text": "Le mètre"
+          },
+          {
+            "text": "Le kilogramme"
+          },
+          {
+            "text": "Le degré"
+          },
+          {
+            "text": "Le grade"
+          },
+          {
+            "text": "Le litre"
+          },
+          {
+            "text": "Le radian"
+          }
+        ],
+        "correct": [
+          2,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ml044",
+        "text": "Comment écrit-on 90 en chiffres romains ?",
+        "seconds": 15,
+        "explication": "XC s'obtient en retirant X (10) devant C (100) : 100 − 10 = 90.",
+        "choices": [
+          {
+            "text": "XC"
+          },
+          {
+            "text": "XL"
+          },
+          {
+            "text": "LXL"
+          },
+          {
+            "text": "CX"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ml045",
+        "text": "Quelle est la probabilité d'obtenir un 6 avec un dé équilibré à six faces ?",
+        "seconds": 20,
+        "explication": "Chacune des six faces a la même probabilité : 1 chance sur 6.",
+        "choices": [
+          {
+            "text": "1/3"
+          },
+          {
+            "text": "1/12"
+          },
+          {
+            "text": "1/6"
+          },
+          {
+            "text": "1/2"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "ml046",
+        "text": "Lesquels de ces nombres sont pairs ?",
+        "seconds": 30,
+        "explication": "Un nombre est pair si son dernier chiffre est 0, 2, 4, 6 ou 8.",
+        "choices": [
+          {
+            "text": "18"
+          },
+          {
+            "text": "999"
+          },
+          {
+            "text": "17"
+          },
+          {
+            "text": "245"
+          },
+          {
+            "text": "246"
+          },
+          {
+            "text": "1 000"
+          }
+        ],
+        "correct": [
+          0,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ml047",
+        "text": "Quelle fraction est égale à 0,5 ?",
+        "seconds": 15,
+        "explication": "0,5 est la moitié de 1, soit 1/2 ou 5/10.",
+        "choices": [
+          {
+            "text": "1/2"
+          },
+          {
+            "text": "5/1"
+          },
+          {
+            "text": "1/5"
+          },
+          {
+            "text": "2/5"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ml048",
+        "text": "Quelle est la valeur approchée du nombre e ?",
+        "seconds": 15,
+        "explication": "Le nombre e, base du logarithme népérien, vaut environ 2,71828.",
+        "choices": [
+          {
+            "text": "1,618"
+          },
+          {
+            "text": "1,414"
+          },
+          {
+            "text": "2,718"
+          },
+          {
+            "text": "3,141"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "ml049",
+        "text": "Qui a construit le crible permettant de trouver les nombres premiers ?",
+        "seconds": 20,
+        "explication": "Le crible d'Ératosthène (IIIe siècle av. J.-C.) élimine les multiples de chaque nombre premier pour garder les nombres premiers.",
+        "choices": [
+          {
+            "text": "Pythagore"
+          },
+          {
+            "text": "Ératosthène"
+          },
+          {
+            "text": "Euclide"
+          },
+          {
+            "text": "Archimède"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ml050",
+        "text": "Comment appelle-t-on le plus long côté d'un triangle rectangle ?",
+        "seconds": 15,
+        "explication": "L'hypoténuse est le côté opposé à l'angle droit ; elle est toujours le plus long côté d'un triangle rectangle.",
+        "choices": [
+          {
+            "text": "Le rayon"
+          },
+          {
+            "text": "La bissectrice"
+          },
+          {
+            "text": "La médiane"
+          },
+          {
+            "text": "L'hypoténuse"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "ml051",
+        "text": "Quel est le terme suivant dans la suite 2, 4, 8, 16 ?",
+        "seconds": 15,
+        "explication": "Chaque nombre est le double du précédent : 16 × 2 = 32.",
+        "choices": [
+          {
+            "text": "32"
+          },
+          {
+            "text": "30"
+          },
+          {
+            "text": "20"
+          },
+          {
+            "text": "24"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ml052",
+        "text": "Quel est le terme suivant dans la suite 1, 4, 9, 16 ?",
+        "seconds": 15,
+        "explication": "Ce sont les carrés des entiers : 1², 2², 3², 4², donc 5² = 25.",
+        "choices": [
+          {
+            "text": "24"
+          },
+          {
+            "text": "25"
+          },
+          {
+            "text": "20"
+          },
+          {
+            "text": "32"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ml053",
+        "text": "Quel quadrilatère a quatre angles droits et des côtés opposés égaux ?",
+        "seconds": 20,
+        "explication": "Le rectangle a quatre angles droits ; si de plus ses côtés sont tous égaux, c'est un carré.",
+        "choices": [
+          {
+            "text": "Le trapèze"
+          },
+          {
+            "text": "Le losange"
+          },
+          {
+            "text": "Le parallélogramme"
+          },
+          {
+            "text": "Le rectangle"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "ml054",
+        "text": "Lesquels de ces quadrilatères ont quatre côtés égaux ?",
+        "seconds": 25,
+        "explication": "Carré et losange ont quatre côtés égaux ; le rectangle seulement deux paires de côtés égaux.",
+        "choices": [
+          {
+            "text": "Le carré"
+          },
+          {
+            "text": "Le losange"
+          },
+          {
+            "text": "Le trapèze"
+          },
+          {
+            "text": "Le rectangle"
+          }
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ml055",
+        "text": "Quel nombre manque dans 2, 3, 5, 7, 11, ?",
+        "seconds": 15,
+        "explication": "Cette suite est celle des nombres premiers : le suivant est 13.",
+        "choices": [
+          {
+            "text": "15"
+          },
+          {
+            "text": "12"
+          },
+          {
+            "text": "13"
+          },
+          {
+            "text": "14"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "ml056",
+        "text": "Combien de coups minimum faut-il pour résoudre les tours de Hanoï avec 3 disques ?",
+        "seconds": 20,
+        "explication": "2³ − 1 = 7 coups suffisent au minimum.",
+        "choices": [
+          {
+            "text": "5"
+          },
+          {
+            "text": "3"
+          },
+          {
+            "text": "9"
+          },
+          {
+            "text": "7"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "ml057",
+        "text": "Quel nombre est neutre pour la multiplication ?",
+        "seconds": 20,
+        "explication": "Multiplier par 1 ne change pas un nombre : c'est l'élément neutre de la multiplication.",
+        "choices": [
+          {
+            "text": "10"
+          },
+          {
+            "text": "-1"
+          },
+          {
+            "text": "1"
+          },
+          {
+            "text": "0"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "ml058",
+        "text": "Lesquels de ces mathématiciens sont français ?",
+        "seconds": 30,
+        "explication": "Pascal, Fermat et Galois sont français ; Euler est suisse, Gauss allemand et Euclide grec.",
+        "choices": [
+          {
+            "text": "Carl Gauss"
+          },
+          {
+            "text": "Blaise Pascal"
+          },
+          {
+            "text": "Euclide"
+          },
+          {
+            "text": "Leonhard Euler"
+          },
+          {
+            "text": "Pierre de Fermat"
+          },
+          {
+            "text": "Évariste Galois"
+          }
+        ],
+        "correct": [
+          1,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ml059",
+        "text": "Comment s'appelle un casse-tête où l'on doit remplir une grille 9×9 de chiffres de 1 à 9 ?",
+        "seconds": 20,
+        "explication": "Le sudoku se joue sur une grille 9×9 : chaque ligne, colonne et bloc 3×3 doit contenir les chiffres de 1 à 9 une seule fois.",
+        "choices": [
+          {
+            "text": "Le sudoku"
+          },
+          {
+            "text": "Le kakuro"
+          },
+          {
+            "text": "Le nonogramme"
+          },
+          {
+            "text": "Le hanjie"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ml060",
+        "text": "Lesquels de ces symboles désignent une comparaison ?",
+        "seconds": 30,
+        "explication": "<, > et = comparent deux nombres ; Σ, π et ∅ ont d'autres usages.",
+        "choices": [
+          {
+            "text": "∅"
+          },
+          {
+            "text": "="
+          },
+          {
+            "text": ">"
+          },
+          {
+            "text": "π"
+          },
+          {
+            "text": "<"
+          },
+          {
+            "text": "Σ"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ml061",
+        "text": "Que dit le théorème de Pythagore ?",
+        "seconds": 20,
+        "explication": "Dans un triangle rectangle, le carré de l'hypoténuse c est égal à la somme des carrés des deux autres côtés.",
+        "choices": [
+          {
+            "text": "a + b = c"
+          },
+          {
+            "text": "a² + b² = c²"
+          },
+          {
+            "text": "a × b = c²"
+          },
+          {
+            "text": "a² − b² = c"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ml062",
+        "text": "Combien font 7 × 8 ?",
+        "seconds": 15,
+        "explication": "7 × 8 = 56, un résultat que beaucoup d'élèves confondent avec 54 ou 63 en récitant les tables.",
+        "choices": [
+          {
+            "text": "48"
+          },
+          {
+            "text": "54"
+          },
+          {
+            "text": "56"
+          },
+          {
+            "text": "63"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "ml063",
+        "text": "Lesquels de ces nombres sont impairs ?",
+        "seconds": 30,
+        "explication": "Un nombre est impair si son dernier chiffre est 1, 3, 5, 7 ou 9.",
+        "choices": [
+          {
+            "text": "1 001"
+          },
+          {
+            "text": "301"
+          },
+          {
+            "text": "1 000"
+          },
+          {
+            "text": "19"
+          },
+          {
+            "text": "300"
+          },
+          {
+            "text": "20"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ml064",
+        "text": "Quelle est la valeur approchée de la racine carrée de 2 ?",
+        "seconds": 15,
+        "explication": "√2 ≈ 1,414 est la longueur de la diagonale d'un carré de côté 1.",
+        "choices": [
+          {
+            "text": "1,618"
+          },
+          {
+            "text": "1,414"
+          },
+          {
+            "text": "1,732"
+          },
+          {
+            "text": "2,236"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ml065",
+        "text": "Quel est le résultat de 2 puissance 10 ?",
+        "seconds": 12,
+        "explication": "2¹⁰ = 1 024, un nombre très utilisé en informatique.",
+        "choices": [
+          {
+            "text": "1 024"
+          },
+          {
+            "text": "1 000"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ml066",
+        "text": "Combien y a-t-il de secondes dans une heure ?",
+        "seconds": 15,
+        "explication": "60 secondes × 60 minutes = 3 600 secondes.",
+        "choices": [
+          {
+            "text": "3 600"
+          },
+          {
+            "text": "6 000"
+          },
+          {
+            "text": "360"
+          },
+          {
+            "text": "1 440"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ml067",
+        "text": "Quel est le terme suivant dans la suite 3, 6, 9, 12 ?",
+        "seconds": 12,
+        "explication": "Cette suite augmente de 3 à chaque terme : 12 + 3 = 15.",
+        "choices": [
+          {
+            "text": "14"
+          },
+          {
+            "text": "15"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ml068",
+        "text": "Lesquels de ces nombres sont des puissances de 2 ?",
+        "seconds": 30,
+        "explication": "8 = 2³, 64 = 2⁶ et 256 = 2⁸.",
+        "choices": [
+          {
+            "text": "100"
+          },
+          {
+            "text": "200"
+          },
+          {
+            "text": "64"
+          },
+          {
+            "text": "256"
+          },
+          {
+            "text": "12"
+          },
+          {
+            "text": "8"
+          }
+        ],
+        "correct": [
+          2,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ml069",
+        "text": "Quel nom porte le nombre 10 puissance 100 ?",
+        "seconds": 20,
+        "explication": "Un googol vaut 10¹⁰⁰ ; le nom a inspiré celui de Google.",
+        "choices": [
+          {
+            "text": "Un trillion"
+          },
+          {
+            "text": "Un million"
+          },
+          {
+            "text": "Un gogol"
+          },
+          {
+            "text": "Un googol"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "ml070",
+        "text": "Combien de chiffres différents utilise le système décimal ?",
+        "seconds": 15,
+        "explication": "Le système décimal utilise les chiffres de 0 à 9, soit dix chiffres.",
+        "choices": [
+          {
+            "text": "12"
+          },
+          {
+            "text": "9"
+          },
+          {
+            "text": "16"
+          },
+          {
+            "text": "10"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "ml071",
+        "text": "Quelle est la formule du périmètre d'un cercle de rayon r ?",
+        "seconds": 15,
+        "explication": "La circonférence vaut 2 × π × r ; la formule πr² donne l'aire du disque.",
+        "choices": [
+          {
+            "text": "πr²"
+          },
+          {
+            "text": "2πr"
+          },
+          {
+            "text": "πr"
+          },
+          {
+            "text": "4πr"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ml072",
+        "text": "Comment appelle-t-on la ligne qui coupe un cercle en passant par son centre ?",
+        "seconds": 20,
+        "explication": "Le diamètre est la plus grande corde d'un cercle ; sa longueur est le double du rayon.",
+        "choices": [
+          {
+            "text": "La tangente"
+          },
+          {
+            "text": "L'arc"
+          },
+          {
+            "text": "Le diamètre"
+          },
+          {
+            "text": "La corde"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "ml073",
+        "text": "Combien de faces possède une pyramide à base carrée ?",
+        "seconds": 20,
+        "explication": "Une pyramide à base carrée a une base et quatre faces triangulaires, soit cinq faces en tout.",
+        "choices": [
+          {
+            "text": "5"
+          },
+          {
+            "text": "6"
+          },
+          {
+            "text": "8"
+          },
+          {
+            "text": "4"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ml074",
+        "text": "Quel est le volume d'un cube de 3 cm de côté ?",
+        "seconds": 15,
+        "explication": "Le volume d'un cube est le côté au cube : 3 × 3 × 3 = 27 cm³.",
+        "choices": [
+          {
+            "text": "81 cm³"
+          },
+          {
+            "text": "27 cm³"
+          },
+          {
+            "text": "9 cm³"
+          },
+          {
+            "text": "18 cm³"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ml075",
+        "text": "Lesquels de ces chiffres romains sont corrects ?",
+        "seconds": 30,
+        "explication": "IV = 4, IX = 9 et XL = 40 sont des écritures romaines standard ; les autres ne sont pas valides.",
+        "choices": [
+          {
+            "text": "VX"
+          },
+          {
+            "text": "IV"
+          },
+          {
+            "text": "IX"
+          },
+          {
+            "text": "XL"
+          },
+          {
+            "text": "IIII"
+          },
+          {
+            "text": "IC"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ml076",
+        "text": "Quel est le nom du jeu de logique où l'on doit déplacer les disques d'une tour à une autre ?",
+        "seconds": 20,
+        "explication": "Les tours de Hanoï, jeu inventé par Édouard Lucas en 1883, se résolvent en 2ⁿ − 1 coups pour n disques.",
+        "choices": [
+          {
+            "text": "Le cube magique"
+          },
+          {
+            "text": "Le taquin"
+          },
+          {
+            "text": "Les tours de Hanoï"
+          },
+          {
+            "text": "Le solitaire"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "ml077",
+        "text": "Combien de degrés compte un tour complet ?",
+        "seconds": 20,
+        "explication": "Un tour complet vaut 360 degrés, une division héritée de l'astronomie babylonienne.",
+        "choices": [
+          {
+            "text": "360"
+          },
+          {
+            "text": "270"
+          },
+          {
+            "text": "180"
+          },
+          {
+            "text": "400"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ml078",
+        "text": "Quel est le terme suivant dans la suite 100, 90, 81, 73 ?",
+        "seconds": 15,
+        "explication": "On soustrait 10, puis 9, puis 8 : le prochain retrait est 7, donc 73 − 7 = 66.",
+        "choices": [
+          {
+            "text": "64"
+          },
+          {
+            "text": "68"
+          },
+          {
+            "text": "65"
+          },
+          {
+            "text": "66"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "ml079",
+        "text": "Lesquels de ces nombres sont des carrés parfaits ?",
+        "seconds": 30,
+        "explication": "49 = 7², 100 = 10² et 169 = 13² ; les autres ne sont pas des carrés d'entiers.",
+        "choices": [
+          {
+            "text": "100"
+          },
+          {
+            "text": "99"
+          },
+          {
+            "text": "50"
+          },
+          {
+            "text": "150"
+          },
+          {
+            "text": "169"
+          },
+          {
+            "text": "49"
+          }
+        ],
+        "correct": [
+          0,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ml080",
+        "text": "Lesquels de ces mots désignent des parties d'un cercle ?",
+        "seconds": 30,
+        "explication": "Rayon, corde et arc se rapportent au cercle ; hypoténuse, sommet et arête appartiennent à d'autres figures.",
+        "choices": [
+          {
+            "text": "L'arête"
+          },
+          {
+            "text": "L'arc"
+          },
+          {
+            "text": "La corde"
+          },
+          {
+            "text": "Le sommet"
+          },
+          {
+            "text": "L'hypoténuse"
+          },
+          {
+            "text": "Le rayon"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ml081",
+        "text": "Si tous les chats sont des mammifères et que Félix est un chat, que peut-on dire de Félix ?",
+        "seconds": 20,
+        "explication": "C'est un syllogisme : si tous les A sont B et que x est un A, alors x est un B.",
+        "choices": [
+          {
+            "text": "On ne peut rien dire"
+          },
+          {
+            "text": "Il est un mammifère"
+          },
+          {
+            "text": "Il n'est pas un mammifère"
+          },
+          {
+            "text": "Il est un chien"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ml082",
+        "text": "Lesquels de ces nombres sont des multiples de 7 ?",
+        "seconds": 30,
+        "explication": "21 = 3 × 7, 42 = 6 × 7 et 77 = 11 × 7.",
+        "choices": [
+          {
+            "text": "77"
+          },
+          {
+            "text": "45"
+          },
+          {
+            "text": "24"
+          },
+          {
+            "text": "42"
+          },
+          {
+            "text": "21"
+          },
+          {
+            "text": "80"
+          }
+        ],
+        "correct": [
+          0,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ml083",
+        "text": "Combien de degrés compte la somme des angles d'un triangle ?",
+        "seconds": 15,
+        "explication": "Dans un triangle plan, la somme des trois angles est toujours de 180 degrés.",
+        "choices": [
+          {
+            "text": "360"
+          },
+          {
+            "text": "90"
+          },
+          {
+            "text": "180"
+          },
+          {
+            "text": "270"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "ml084",
+        "text": "Lesquelles de ces unités mesurent un volume ?",
+        "seconds": 30,
+        "explication": "Litre, mètre cube et centilitre sont des unités de volume.",
+        "choices": [
+          {
+            "text": "Le mètre cube"
+          },
+          {
+            "text": "Le gramme"
+          },
+          {
+            "text": "Le litre"
+          },
+          {
+            "text": "L'hectare"
+          },
+          {
+            "text": "Le mètre carré"
+          },
+          {
+            "text": "Le centilitre"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ml085",
+        "text": "Quel mathématicien suisse a donné son nom au nombre e, base des logarithmes népériens ?",
+        "seconds": 20,
+        "explication": "Euler a popularisé la notation e ; la constante vaut environ 2,718.",
+        "choices": [
+          {
+            "text": "Leonhard Euler"
+          },
+          {
+            "text": "Isaac Newton"
+          },
+          {
+            "text": "Carl Gauss"
+          },
+          {
+            "text": "John Napier"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ml086",
+        "text": "Combien de fois par jour les aiguilles d'une horloge se superposent-elles ?",
+        "seconds": 20,
+        "explication": "Les aiguilles se rejoignent 11 fois en 12 heures, soit 22 fois en 24 heures.",
+        "choices": [
+          {
+            "text": "44 fois"
+          },
+          {
+            "text": "24 fois"
+          },
+          {
+            "text": "12 fois"
+          },
+          {
+            "text": "22 fois"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "ml087",
+        "text": "Comment appelle-t-on un triangle qui a deux côtés égaux ?",
+        "seconds": 15,
+        "explication": "Un triangle isocèle a deux côtés de même longueur et deux angles égaux.",
+        "choices": [
+          {
+            "text": "Équilatéral"
+          },
+          {
+            "text": "Isocèle"
+          },
+          {
+            "text": "Scalène"
+          },
+          {
+            "text": "Rectangle"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ml088",
+        "text": "Lesquels de ces nombres sont divisibles par 4 ?",
+        "seconds": 30,
+        "explication": "Un nombre est divisible par 4 si ses deux derniers chiffres forment un multiple de 4 : 16, 48 et 100 le sont.",
+        "choices": [
+          {
+            "text": "16"
+          },
+          {
+            "text": "50"
+          },
+          {
+            "text": "100"
+          },
+          {
+            "text": "48"
+          },
+          {
+            "text": "102"
+          },
+          {
+            "text": "18"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ml089",
+        "text": "Lesquelles de ces unités mesurent une aire ?",
+        "seconds": 30,
+        "explication": "Mètre carré, hectare et are sont des unités d'aire ; mètre cube et litre mesurent un volume.",
+        "choices": [
+          {
+            "text": "Le mètre carré"
+          },
+          {
+            "text": "Le mètre"
+          },
+          {
+            "text": "Le litre"
+          },
+          {
+            "text": "L'hectare"
+          },
+          {
+            "text": "Le mètre cube"
+          },
+          {
+            "text": "L'are"
+          }
+        ],
+        "correct": [
+          0,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ml090",
+        "text": "Combien de façons y a-t-il d'ordonner trois lettres A, B, C ?",
+        "seconds": 15,
+        "explication": "Il y a 3 × 2 × 1 = 6 ordres : ABC, ACB, BAC, BCA, CAB, CBA.",
+        "choices": [
+          {
+            "text": "6"
+          },
+          {
+            "text": "9"
+          },
+          {
+            "text": "8"
+          },
+          {
+            "text": "3"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ml091",
+        "text": "Lesquelles de ces suites sont des suites de nombres pairs ?",
+        "seconds": 25,
+        "explication": "2, 4, 6, 8 et 10, 20, 30, 40 sont des nombres pairs ; 1, 3, 5, 7 impairs ; 3, 6, 9, 12 mélangent les deux.",
+        "choices": [
+          {
+            "text": "2, 4, 6, 8"
+          },
+          {
+            "text": "1, 3, 5, 7"
+          },
+          {
+            "text": "3, 6, 9, 12"
+          },
+          {
+            "text": "10, 20, 30, 40"
+          }
+        ],
+        "correct": [
+          0,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ml092",
+        "text": "Lesquels de ces résultats sont égaux à 10 ?",
+        "seconds": 30,
+        "explication": "5 + 5, 20 ÷ 2 et 2 × 5 valent 10 ; les autres 25, 15 et 9.",
+        "choices": [
+          {
+            "text": "5 + 5"
+          },
+          {
+            "text": "3 + 6"
+          },
+          {
+            "text": "20 − 5"
+          },
+          {
+            "text": "20 / 2"
+          },
+          {
+            "text": "5 × 5"
+          },
+          {
+            "text": "2 × 5"
+          }
+        ],
+        "correct": [
+          0,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ml093",
+        "text": "Quel est le terme suivant dans la suite 1, 2, 4, 7, 11 ?",
+        "seconds": 20,
+        "explication": "On ajoute 1, 2, 3, 4 : le suivant est 11 + 5 = 16.",
+        "choices": [
+          {
+            "text": "18"
+          },
+          {
+            "text": "14"
+          },
+          {
+            "text": "16"
+          },
+          {
+            "text": "15"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "ml094",
+        "text": "Quel nombre est divisible par 9 ?",
+        "seconds": 15,
+        "explication": "La somme des chiffres de 729 vaut 18 : un nombre est divisible par 9 si cette somme l'est.",
+        "choices": [
+          {
+            "text": "730"
+          },
+          {
+            "text": "728"
+          },
+          {
+            "text": "732"
+          },
+          {
+            "text": "729"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "ml095",
+        "text": "Quel peuple a inventé le zéro comme nombre, utilisé en calcul ?",
+        "seconds": 12,
+        "explication": "Les mathématiciens indiens, tels que Brahmagupta au VIIe siècle, ont formalisé le zéro comme nombre ; le mot « zéro » vient de l'arabe sifr.",
+        "choices": [
+          {
+            "text": "Les Indiens"
+          },
+          {
+            "text": "Les Romains"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ml096",
+        "text": "Lesquels de ces solides ont des faces planes uniquement ?",
+        "seconds": 30,
+        "explication": "Cube, tétraèdre et prisme n'ont que des faces planes (polyèdres) ; sphère, cône et cylindre ont une surface courbe.",
+        "choices": [
+          {
+            "text": "Le cube"
+          },
+          {
+            "text": "Le cylindre"
+          },
+          {
+            "text": "La sphère"
+          },
+          {
+            "text": "Le cône"
+          },
+          {
+            "text": "Le prisme"
+          },
+          {
+            "text": "Le tétraèdre"
+          }
+        ],
+        "correct": [
+          0,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ml097",
+        "text": "Quel philosophe et mathématicien français a inventé les coordonnées cartésiennes ?",
+        "seconds": 20,
+        "explication": "Les coordonnées cartésiennes, utilisées pour repérer un point sur un plan, tirent leur nom de Descartes (Cartesius en latin).",
+        "choices": [
+          {
+            "text": "René Descartes"
+          },
+          {
+            "text": "Blaise Pascal"
+          },
+          {
+            "text": "Pierre de Fermat"
+          },
+          {
+            "text": "Henri Poincaré"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ml098",
+        "text": "Lesquelles de ces égalités sont vraies ?",
+        "seconds": 30,
+        "explication": "6 × 7 = 42, 9 × 9 = 81 et 8 × 8 = 64 sont exactes ; les autres sont fausses (56, 36 et 63).",
+        "choices": [
+          {
+            "text": "6 × 7 = 42"
+          },
+          {
+            "text": "7 × 8 = 54"
+          },
+          {
+            "text": "8 × 8 = 64"
+          },
+          {
+            "text": "9 × 7 = 65"
+          },
+          {
+            "text": "9 × 9 = 81"
+          },
+          {
+            "text": "6 × 6 = 38"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ml099",
+        "text": "Dans le système binaire, quel nombre représente 1010 ?",
+        "seconds": 15,
+        "explication": "1010 en binaire = 8 + 2 = 10.",
+        "choices": [
+          {
+            "text": "12"
+          },
+          {
+            "text": "10"
+          },
+          {
+            "text": "8"
+          },
+          {
+            "text": "5"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ml100",
+        "text": "Lesquels de ces nombres sont des multiples de 9 ?",
+        "seconds": 30,
+        "explication": "Les multiples de 9 ont une somme de chiffres divisible par 9 : 27, 54 et 99.",
+        "choices": [
+          {
+            "text": "27"
+          },
+          {
+            "text": "100"
+          },
+          {
+            "text": "28"
+          },
+          {
+            "text": "55"
+          },
+          {
+            "text": "99"
+          },
+          {
+            "text": "54"
+          }
+        ],
+        "correct": [
+          0,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ml101",
+        "text": "Quel est le périmètre d'un carré de 5 cm de côté ?",
+        "seconds": 15,
+        "explication": "Périmètre = 4 × côté = 4 × 5 = 20 cm, alors que l'aire serait de 25 cm².",
+        "choices": [
+          {
+            "text": "25 cm"
+          },
+          {
+            "text": "20 cm"
+          },
+          {
+            "text": "15 cm"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ml102",
+        "text": "Lesquels de ces nombres sont des diviseurs de 24 ?",
+        "seconds": 30,
+        "explication": "24 = 3 × 8 = 2 × 12 ; 5, 7 et 9 ne divisent pas 24.",
+        "choices": [
+          {
+            "text": "5"
+          },
+          {
+            "text": "12"
+          },
+          {
+            "text": "7"
+          },
+          {
+            "text": "3"
+          },
+          {
+            "text": "8"
+          },
+          {
+            "text": "9"
+          }
+        ],
+        "correct": [
+          1,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ml103",
+        "text": "Lesquels de ces savants étaient grecs ?",
+        "seconds": 30,
+        "explication": "Archimède, Euclide et Pythagore sont grecs ; Descartes est français, Newton anglais, Euler suisse.",
+        "choices": [
+          {
+            "text": "Archimède"
+          },
+          {
+            "text": "Pythagore"
+          },
+          {
+            "text": "René Descartes"
+          },
+          {
+            "text": "Euclide"
+          },
+          {
+            "text": "Isaac Newton"
+          },
+          {
+            "text": "Leonhard Euler"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ml104",
+        "text": "Quelle est la racine carrée de 81 ?",
+        "seconds": 15,
+        "explication": "9 × 9 = 81, donc la racine carrée de 81 est 9.",
+        "choices": [
+          {
+            "text": "7"
+          },
+          {
+            "text": "8"
+          },
+          {
+            "text": "11"
+          },
+          {
+            "text": "9"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "ml105",
+        "text": "Quel mathématicien allemand est surnommé le « prince des mathématiciens » ?",
+        "seconds": 20,
+        "explication": "Gauss (1777-1855) a marqué l'arithmétique, l'algèbre, la géométrie et l'astronomie ; son surnom lui est donné de son vivant.",
+        "choices": [
+          {
+            "text": "David Hilbert"
+          },
+          {
+            "text": "Bernhard Riemann"
+          },
+          {
+            "text": "Carl Friedrich Gauss"
+          },
+          {
+            "text": "Leonhard Euler"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "ml106",
+        "text": "Combien de pattes ont 5 chats et 3 oiseaux ensemble ?",
+        "seconds": 15,
+        "explication": "5 chats × 4 pattes = 20 ; 3 oiseaux × 2 pattes = 6 ; 20 + 6 = 26.",
+        "choices": [
+          {
+            "text": "30"
+          },
+          {
+            "text": "22"
+          },
+          {
+            "text": "16"
+          },
+          {
+            "text": "26"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "ml107",
+        "text": "Quelle suite commence par 1, 1, 2, 3, 5, 8 ?",
+        "seconds": 15,
+        "explication": "Chaque terme de la suite de Fibonacci est la somme des deux précédents ; elle apparaît dans la nature, par exemple dans les spirales de tournesols.",
+        "choices": [
+          {
+            "text": "La suite de Fermat"
+          },
+          {
+            "text": "La suite de Fibonacci"
+          },
+          {
+            "text": "La suite de Collatz"
+          },
+          {
+            "text": "La suite de Pascal"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ml108",
+        "text": "Combien de carrés différents peut-on compter dans un damier d'échecs 8×8 ?",
+        "seconds": 20,
+        "explication": "On compte 64 + 49 + 36 + 25 + 16 + 9 + 4 + 1 = 204 carrés de toutes tailles.",
+        "choices": [
+          {
+            "text": "204"
+          },
+          {
+            "text": "64"
+          },
+          {
+            "text": "128"
+          },
+          {
+            "text": "256"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ml109",
+        "text": "Combien de sommets possède un cube ?",
+        "seconds": 20,
+        "explication": "Un cube compte 8 sommets, 12 arêtes et 6 faces carrées.",
+        "choices": [
+          {
+            "text": "4"
+          },
+          {
+            "text": "12"
+          },
+          {
+            "text": "8"
+          },
+          {
+            "text": "6"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "ml110",
+        "text": "Si un livre coûte 10 euros plus la moitié de son prix, combien coûte-t-il ?",
+        "seconds": 20,
+        "explication": "x = 10 + x/2 donne x/2 = 10, donc x = 20 euros.",
+        "choices": [
+          {
+            "text": "15 euros"
+          },
+          {
+            "text": "25 euros"
+          },
+          {
+            "text": "10 euros"
+          },
+          {
+            "text": "20 euros"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "ml111",
+        "text": "Lesquels de ces nombres sont plus grands que 1 000 ?",
+        "seconds": 30,
+        "explication": "Seuls 1 001, 2 500 et 10 000 dépassent 1 000.",
+        "choices": [
+          {
+            "text": "100"
+          },
+          {
+            "text": "2 500"
+          },
+          {
+            "text": "1 001"
+          },
+          {
+            "text": "10 000"
+          },
+          {
+            "text": "999"
+          },
+          {
+            "text": "10"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ml112",
+        "text": "Combien font 25 % de 80 ?",
+        "seconds": 15,
+        "explication": "Un quart de 80 vaut 20 ; 25 % correspond à la fraction 1/4.",
+        "choices": [
+          {
+            "text": "16"
+          },
+          {
+            "text": "20"
+          },
+          {
+            "text": "40"
+          },
+          {
+            "text": "25"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ml113",
+        "text": "Quel solide a deux bases circulaires parallèles et une surface latérale courbe ?",
+        "seconds": 20,
+        "explication": "Une boîte de conserve est un exemple de cylindre.",
+        "choices": [
+          {
+            "text": "Un cylindre"
+          },
+          {
+            "text": "Un cône"
+          },
+          {
+            "text": "Un prisme"
+          },
+          {
+            "text": "Une pyramide"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "ml114",
+        "text": "Lesquels de ces nombres sont des nombres premiers ?",
+        "seconds": 30,
+        "explication": "17, 23 et 31 ne sont divisibles que par 1 et par eux-mêmes ; 15, 21 et 27 sont multiples de 3.",
+        "choices": [
+          {
+            "text": "21"
+          },
+          {
+            "text": "31"
+          },
+          {
+            "text": "27"
+          },
+          {
+            "text": "15"
+          },
+          {
+            "text": "17"
+          },
+          {
+            "text": "23"
+          }
+        ],
+        "correct": [
+          1,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "ml115",
+        "text": "Quel quadrilatère a seulement deux côtés parallèles ?",
+        "seconds": 15,
+        "explication": "Un trapèze a une seule paire de côtés parallèles, appelés bases.",
+        "choices": [
+          {
+            "text": "Le losange"
+          },
+          {
+            "text": "Le rectangle"
+          },
+          {
+            "text": "Le trapèze"
+          },
+          {
+            "text": "Le carré"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "ml116",
+        "text": "Quelle est la probabilité d'obtenir pile avec une pièce équilibrée ?",
+        "seconds": 20,
+        "explication": "Pile et face sont équiprobables : une chance sur deux.",
+        "choices": [
+          {
+            "text": "1/3"
+          },
+          {
+            "text": "1/4"
+          },
+          {
+            "text": "1/2"
+          },
+          {
+            "text": "1"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "ml117",
+        "text": "Combien font 15 % de 200 ?",
+        "seconds": 15,
+        "explication": "15 % de 200, c'est 200 × 15 / 100 = 30.",
+        "choices": [
+          {
+            "text": "15"
+          },
+          {
+            "text": "20"
+          },
+          {
+            "text": "30"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "ml118",
+        "text": "Un train part à 14 h et arrive à 16 h 30 : combien de temps dure son trajet ?",
+        "seconds": 20,
+        "explication": "De 14 h à 16 h 30, il y a 2 heures et 30 minutes.",
+        "choices": [
+          {
+            "text": "3 h"
+          },
+          {
+            "text": "2 h 30"
+          },
+          {
+            "text": "2 h 15"
+          },
+          {
+            "text": "2 h"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "ml119",
+        "text": "Comment appelle-t-on un triangle dont les trois côtés sont égaux ?",
+        "seconds": 20,
+        "explication": "Un triangle équilatéral a trois côtés égaux et trois angles de 60 degrés.",
+        "choices": [
+          {
+            "text": "Rectangle"
+          },
+          {
+            "text": "Isocèle"
+          },
+          {
+            "text": "Scalène"
+          },
+          {
+            "text": "Équilatéral"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "ml120",
+        "text": "Quelle est la valeur approchée de pi, au centième près ?",
+        "seconds": 15,
+        "explication": "Pi, rapport entre la circonférence d'un cercle et son diamètre, vaut environ 3,14159 ; il possède une infinité de décimales.",
+        "choices": [
+          {
+            "text": "3,14"
+          },
+          {
+            "text": "3,41"
+          },
+          {
+            "text": "2,72"
+          },
+          {
+            "text": "1,62"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      }
+    ]
+  },
+  {
     "id": "musique",
     "name": "Musique",
     "emoji": "🎵",
@@ -61884,15 +85345,15 @@ export const GENERATED_THEMES: Theme[] = [
     "questions": [
       {
         "id": "mu01",
-        "text": "Une guitare classique possède six cordes.",
+        "text": "Une guitare classique possède quatre cordes.",
         "seconds": 10,
-        "explication": "La guitare classique a six cordes, accordées mi, la, ré, sol, si, mi, comme la plupart des guitares.",
+        "explication": "La guitare classique a six cordes, accordées mi, la, ré, sol, si, mi. C'est l'ukulélé qui en compte quatre.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
@@ -62004,14 +85465,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Chaque touche actionne un marteau feutré qui frappe les cordes : le piano est classé parmi les cordes frappées.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -62218,14 +85679,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Wolfgang Amadeus Mozart est né à Salzbourg, aujourd'hui en Autriche, le 27 janvier 1756.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -62382,7 +85843,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "mu27",
-        "text": "Le violoncelle est plus grand que le violon.",
+        "text": "Le violoncelle est plus petit que le violon.",
         "seconds": 10,
         "explication": "Le violoncelle mesure environ 1,20 m et se joue assis, alors que le violon, bien plus petit, se tient sous le menton.",
         "choices": [
@@ -62394,7 +85855,7 @@ export const GENERATED_THEMES: Theme[] = [
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -62615,14 +86076,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "La soprano est la voix féminine la plus aiguë, la basse la voix masculine la plus grave.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -63085,14 +86546,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Le tambour est une percussion que l'on frappe. Les cuivres, comme la trompette ou le trombone, se soufflent.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -63498,14 +86959,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Imagine est le titre phare de l'album du même nom, sorti par John Lennon en 1971.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -63515,14 +86976,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Jean-Sébastien Bach (1685-1750) est le grand maître de l'époque baroque, avant le classicisme.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -63561,7 +87022,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "mu81",
-        "text": "Céline Dion est une chanteuse canadienne.",
+        "text": "Céline Dion est une chanteuse belge.",
         "seconds": 10,
         "explication": "Céline Dion est née en 1968 à Charlemagne, au Québec (Canada).",
         "choices": [
@@ -63573,7 +87034,7 @@ export const GENERATED_THEMES: Theme[] = [
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -63583,14 +87044,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Le clavecin existe depuis le XVe siècle, alors que le piano a été inventé vers 1700 par Bartolomeo Cristofori.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -64276,9 +87737,9 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "mu110",
-        "text": "Une croche vaut la moitié d'une noire.",
+        "text": "Une croche vaut le double d'une noire.",
         "seconds": 10,
-        "explication": "La noire dure un temps et la croche un demi-temps : deux croches valent une noire.",
+        "explication": "La noire dure un temps et la croche un demi-temps : une croche vaut la moitié d'une noire.",
         "choices": [
           {
             "text": "Vrai"
@@ -64288,7 +87749,7 @@ export const GENERATED_THEMES: Theme[] = [
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -64810,14 +88271,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Bien que classée parmi les bois, la flûte traversière moderne est le plus souvent en argent ou en maillechort.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -64920,7 +88381,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "mu138",
-        "text": "Le mot « opéra » signifie « œuvre » en italien.",
+        "text": "Le mot « opéra » signifie « chanson » en italien.",
         "seconds": 10,
         "explication": "Opera est le pluriel latin d'opus, « œuvre » : l'opéra est une œuvre associant chant, musique et théâtre.",
         "choices": [
@@ -64932,7 +88393,7 @@ export const GENERATED_THEMES: Theme[] = [
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -65717,14 +89178,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "C'est l'inverse : le Minotaure a une tête de taureau sur un corps d'homme. Il est né de l'union de Pasiphaé et d'un taureau.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -65806,14 +89267,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Odin a sacrifié un œil à Mímir en échange d'une gorgée à sa source de sagesse. C'est pourquoi on le représente borgne.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -65855,14 +89316,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "C'est l'inverse : lors de la Titanomachie, Zeus et les Olympiens battent les Titans, qui sont enfermés dans le Tartare.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -67527,15 +90988,15 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "my79",
-        "text": "Dans la mythologie nordique, Thor est le fils d'Odin.",
+        "text": "Dans la mythologie nordique, Thor est le fils de Loki.",
         "seconds": 10,
         "explication": "Thor est le fils d'Odin et de la géante Jörd. Il protège les dieux et les hommes contre les géants.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
@@ -68134,14 +91595,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Quand Persée décapite Méduse, le cheval ailé Pégase surgit de son cou, avec Chrysaor : leur père est Poséidon.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -68238,14 +91699,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Loki a eu avec la géante Angrboda trois monstres : le loup Fenrir, le serpent Jörmungand et Hel, reine des morts.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -68942,14 +92403,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Héraclès est le nom grec du héros. Hercule en est la version romaine, comme Jupiter pour Zeus.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -69037,14 +92498,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Le Grand Sphinx a un corps de lion couché et une tête humaine. Il date d'environ 2500 av. J.-C., sous le règne de Khéphren.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -69971,14 +93432,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Les baleines sont des mammifères : elles respirent par des poumons, allaitent leurs petits et sont à sang chaud.",
         "choices": [
           {
-            "text": "Faux"
+            "text": "Vrai"
           },
           {
-            "text": "Vrai"
+            "text": "Faux"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -71228,14 +94689,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Les champignons forment un règne à part : sans chlorophylle, ils se nourrissent de matière organique, un peu comme les animaux.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -71245,14 +94706,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Un virus n'a ni cellule ni métabolisme propre ; il ne se multiplie qu'en détournant la machinerie d'une cellule hôte.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -71262,14 +94723,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Un sismographe enregistre les vibrations du sol lors d'un séisme ; la magnitude se calcule à partir de ces enregistrements.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -71296,14 +94757,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "L'ozone de la stratosphère absorbe une grande partie des UV-B et UV-C, nocifs pour les êtres vivants (cancers de la peau, cataracte).",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -72006,14 +95467,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Une révolution complète dure environ 365,25 jours : d'où une année bissextile tous les quatre ans pour compenser.",
         "choices": [
           {
-            "text": "Faux"
+            "text": "Vrai"
           },
           {
-            "text": "Vrai"
+            "text": "Faux"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -72132,7 +95593,7 @@ export const GENERATED_THEMES: Theme[] = [
         "id": "sn115",
         "text": "Quel est le plus grand animal de la planète ?",
         "seconds": 15,
-        "explication": "La baleine bleue peut dépasser 25 m et 150 tonnes : c'est le plus grand animal connu ayant jamais vécu.",
+        "explication": "La baleine bleue peut atteindre environ 30 m et 150 tonnes : c'est le plus grand animal connu ayant jamais vécu.",
         "choices": [
           {
             "text": "L'éléphant d'Afrique"
@@ -72213,14 +95674,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Elles ont huit pattes et deux parties du corps : ce sont des arachnides. Un insecte a six pattes et trois parties.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -72821,37 +96282,37 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Elles voient, parfois très bien ; beaucoup s'orientent en plus la nuit grâce à l'écholocation.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
         "id": "sn145",
-        "text": "Lequel de ces animaux est un marsupial ?",
-        "seconds": 15,
-        "explication": "Les marsupiaux comme le kangourou terminent le développement de leur petit dans une poche ventrale.",
+        "text": "Qu'est-ce qu'un lichen ?",
+        "seconds": 20,
+        "explication": "Un lichen est une symbiose entre un champignon et une algue (ou une cyanobactérie) : le champignon abrite l'algue, qui fabrique des sucres par photosynthèse.",
         "choices": [
           {
-            "text": "Le lapin"
+            "text": "Une plante à fleurs"
           },
           {
-            "text": "L'écureuil"
+            "text": "Champignon + algue en symbiose"
           },
           {
-            "text": "Le hérisson"
+            "text": "Une mousse"
           },
           {
-            "text": "Le kangourou"
+            "text": "Une algue brune"
           }
         ],
         "correct": [
-          3
+          1
         ]
       },
       {
@@ -73241,14 +96702,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Les stalactites pendent du plafond des grottes ; celles qui montent depuis le sol sont des stalagmites.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -73452,14 +96913,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Les six amis vivent à Manhattan, à New York ; la série a pourtant été tournée surtout en studio, en Californie.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -73576,15 +97037,15 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "sr07",
-        "text": "Dans « Les Simpson », la famille habite à Springfield.",
+        "text": "Dans « Les Simpson », la famille habite à Shelbyville.",
         "seconds": 10,
-        "explication": "Springfield est la ville des Simpson. Matt Groening a choisi ce nom très courant aux États-Unis pour que l'on ne puisse pas la situer sur une carte.",
+        "explication": "Les Simpson habitent à Springfield, nom très courant aux États-Unis choisi par Matt Groening pour qu'on ne puisse pas la situer. Shelbyville est la ville voisine.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
@@ -73670,14 +97131,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "La série de France 3, lancée en 2004, se déroule dans le quartier fictif du Mistral, à Marseille, jusqu'en 2022.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -75150,19 +98611,19 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "« Friends » a été diffusée de 1994 à 2004 sur NBC, pendant dix saisons et 236 épisodes.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
         "id": "sr77",
-        "text": "« Kaamelott » a été créée par Alexandre Astier.",
+        "text": "« Kaamelott » a été créée par Kad Merad.",
         "seconds": 10,
         "explication": "Alexandre Astier a créé, écrit et réalisé « Kaamelott », où il joue aussi le rôle du roi Arthur.",
         "choices": [
@@ -75174,7 +98635,7 @@ export const GENERATED_THEMES: Theme[] = [
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -75184,14 +98645,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "L'intrigue de « Stranger Things » commence en novembre 1983 ; musique, vêtements et références de la décennie sont partout dans la série.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -75218,14 +98679,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "« Game of Thrones » est une production de HBO, diffusée de 2011 à 2019. Netflix n'en a jamais été le producteur.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -76111,27 +99572,27 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Cette formule vient de la série elle-même : Jerry Seinfeld et Larry David ont construit des épisodes autour de petits riens du quotidien.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
         "id": "sr118",
-        "text": "« Dallas » se déroule dans l'État du Texas.",
+        "text": "« Dallas » se déroule en Californie.",
         "seconds": 10,
         "explication": "La série suit la famille Ewing, qui possède le ranch de Southfork près de Dallas, au Texas, et s'appuie sur le commerce du pétrole.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
@@ -76145,14 +99606,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Le premier épisode de la série britannique a été diffusé par la BBC en novembre 1963 ; elle est revenue en 2005 après une interruption.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -76162,38 +99623,21 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Tim Burton a réalisé quatre épisodes de la première saison de la série Netflix et en est aussi producteur exécutif.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
         "id": "sr121",
-        "text": "La série « Dark » compte trois saisons.",
+        "text": "La série « Dark » compte cinq saisons.",
         "seconds": 10,
-        "explication": "« Dark » a été diffusée sur Netflix en trois saisons, de 2017 à 2020, avec une intrigue qui se termine à la fin de la troisième.",
-        "choices": [
-          {
-            "text": "Vrai"
-          },
-          {
-            "text": "Faux"
-          }
-        ],
-        "correct": [
-          0
-        ]
-      },
-      {
-        "id": "sr122",
-        "text": "« Breaking Bad » compte sept saisons.",
-        "seconds": 10,
-        "explication": "« Breaking Bad » s'est arrêtée à cinq saisons, de 2008 à 2013, soit 62 épisodes au total.",
+        "explication": "« Dark » a été diffusée sur Netflix en trois saisons, de 2017 à 2020, et son intrigue se termine à la fin de la troisième.",
         "choices": [
           {
             "text": "Vrai"
@@ -76207,20 +99651,37 @@ export const GENERATED_THEMES: Theme[] = [
         ]
       },
       {
+        "id": "sr122",
+        "text": "« Breaking Bad » compte sept saisons.",
+        "seconds": 10,
+        "explication": "« Breaking Bad » s'est arrêtée à cinq saisons, de 2008 à 2013, soit 62 épisodes au total.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
         "id": "sr123",
         "text": "« The Boys » est diffusée sur Prime Video.",
         "seconds": 10,
         "explication": "Cette série de super-héros cyniques, adaptée du comics de Garth Ennis et Darick Robertson, est produite par Amazon pour Prime Video depuis 2019.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -77319,14 +100780,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Le rugby à XV se joue en deux mi-temps de 40 minutes, soit 80 minutes de temps de jeu, avec une courte pause à la mi-temps.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -77434,14 +100895,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Au volley-ball, le ballon doit être frappé : le garder ou l'accompagner dans les mains est une faute appelée « ballon retenu ».",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -77666,15 +101127,15 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "sp19",
-        "text": "Les premiers Jeux olympiques modernes ont eu lieu à Athènes, en 1896.",
+        "text": "Les premiers Jeux olympiques modernes ont eu lieu à Paris, en 1896.",
         "seconds": 10,
-        "explication": "Les premiers Jeux modernes se sont tenus à Athènes en avril 1896, à l'initiative de Pierre de Coubertin, avec 14 nations représentées.",
+        "explication": "Les premiers Jeux modernes se sont tenus à Athènes en avril 1896, à l'initiative de Pierre de Coubertin. Paris les a accueillis en 1900.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
@@ -77771,31 +101232,25 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "sp24",
-        "text": "Dans quel sport joue-t-on des mêlées ?",
+        "text": "Avec quel type de raquette joue-t-on au padel ?",
         "seconds": 20,
-        "explication": "La mêlée est une phase du rugby où les packs s'affrontent pour récupérer le ballon après une faute mineure. Aucun autre de ces sports n'en comporte.",
+        "explication": "Les raquettes de padel sont pleines et perforées, sans cordage. On joue en double, dans une piste fermée de vitres et de grillages, avec des rebonds sur les murs.",
         "choices": [
           {
-            "text": "Le volley-ball"
+            "text": "Une raquette pleine"
           },
           {
-            "text": "Le handball"
+            "text": "Une raquette à cordes"
           },
           {
-            "text": "Le football"
+            "text": "Une raquette en bois à manche"
           },
           {
-            "text": "Le hockey sur glace"
-          },
-          {
-            "text": "Le rugby"
-          },
-          {
-            "text": "Le basket-ball"
+            "text": "Une raquette à filet souple"
           }
         ],
         "correct": [
-          4
+          0
         ]
       },
       {
@@ -78047,14 +101502,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Selon la règle de la passe au gardien, le gardien ne peut pas prendre à la main un ballon qu'un partenaire lui renvoie volontairement du pied. L'infraction donne un coup franc indirect.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -78314,14 +101769,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Un hat-trick désigne trois buts marqués par un même joueur dans un match ; le terme vient du cricket, où l'on éliminait trois batteurs d'affilée.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -78638,14 +102093,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Le hockey sur glace se joue avec un palet de caoutchouc vulcanisé. On joue à la balle au hockey sur gazon ou au rink-hockey.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -78966,19 +102421,19 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "La Coupe du monde masculine de la FIFA a lieu tous les quatre ans depuis 1930, sauf en 1942 et 1946, annulées à cause de la Seconde Guerre mondiale.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
         "id": "sp79",
-        "text": "Pelé a remporté trois Coupes du monde de football avec le Brésil.",
+        "text": "Pelé a remporté deux Coupes du monde de football avec le Brésil.",
         "seconds": 10,
         "explication": "Pelé a gagné la Coupe du monde en 1958, 1962 et 1970 avec le Brésil : il reste le seul joueur à avoir été champion du monde trois fois.",
         "choices": [
@@ -78990,7 +102445,7 @@ export const GENERATED_THEMES: Theme[] = [
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -79012,9 +102467,9 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "sp81",
-        "text": "Une équipe de rugby à XIII compte 13 joueurs sur le terrain.",
+        "text": "Une équipe de rugby à XIII compte 15 joueurs sur le terrain.",
         "seconds": 10,
-        "explication": "Au rugby à XIII, chaque équipe aligne 13 joueurs, contre 15 au rugby à XV. Les phases de jeu sont aussi limitées à six tenues.",
+        "explication": "Au rugby à XIII, chaque équipe aligne 13 joueurs, contre 15 au rugby à XV.",
         "choices": [
           {
             "text": "Vrai"
@@ -79024,7 +102479,7 @@ export const GENERATED_THEMES: Theme[] = [
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -79709,14 +103164,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Depuis 1975, la dernière étape arrive sur les Champs-Élysées, à Paris. En 2024, l'arrivée a exceptionnellement eu lieu à Nice, à cause des Jeux.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -80040,9 +103495,9 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "sp124",
-        "text": "Quelle franchise NBA a remporté le plus de titres de champion ?",
-        "seconds": 15,
-        "explication": "Les Celtics de Boston comptent 18 titres NBA (le dernier en 2024), devant les Lakers de Los Angeles avec 17.",
+        "text": "Lesquelles de ces franchises NBA ont gagné plus de 15 titres de champion ?",
+        "seconds": 20,
+        "explication": "Les Celtics et les Lakers sont les deux franchises les plus titrées de la NBA, avec chacune plus de 15 bagues. Les Bulls en comptent 6, de 1991 à 1998.",
         "choices": [
           {
             "text": "Les Lakers de Los Angeles"
@@ -80058,8 +103513,10 @@ export const GENERATED_THEMES: Theme[] = [
           }
         ],
         "correct": [
+          0,
           2
-        ]
+        ],
+        "multiple": true
       },
       {
         "id": "sp125",
@@ -80201,14 +103658,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Le saut à la perche féminin est entré aux Jeux à Sydney en 2000, avec la victoire de l'Américaine Stacy Dragila.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -80484,9 +103941,9 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "sp142",
-        "text": "Quel perchiste suédois détient le record du monde, au-delà de 6,20 m ?",
+        "text": "Quel perchiste suédois a battu le record du monde à de nombreuses reprises depuis 2020 ?",
         "seconds": 20,
-        "explication": "Armand « Mondo » Duplantis a amélioré à de nombreuses reprises le record du monde de la perche depuis 2020 et l'a porté au-delà de 6,20 m.",
+        "explication": "Armand « Mondo » Duplantis a amélioré à de nombreuses reprises le record du monde de la perche depuis 2020, en battant son propre record centimètre par centimètre.",
         "choices": [
           {
             "text": "Renaud Lavillenie"
@@ -80563,25 +104020,25 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "sp145",
-        "text": "Combien de fois la France a-t-elle gagné la Coupe du monde masculine de football ?",
+        "text": "En quelle année la France a-t-elle gagné sa première Coupe du monde masculine de football ?",
         "seconds": 15,
-        "explication": "Les Bleus l'ont gagnée en 1998 à domicile puis en 2018 en Russie. Ils ont aussi été finalistes en 2006 et en 2022.",
+        "explication": "Entraînés par Aimé Jacquet et menés par leur capitaine Didier Deschamps, les Bleus battent le Brésil 3-0 en finale, au Stade de France.",
         "choices": [
           {
-            "text": "1"
+            "text": "1982"
           },
           {
-            "text": "2"
+            "text": "1986"
           },
           {
-            "text": "3"
+            "text": "1998"
           },
           {
-            "text": "4"
+            "text": "2006"
           }
         ],
         "correct": [
-          1
+          2
         ]
       },
       {
@@ -80758,14 +104215,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Au rugby, le ballon ne peut être passé qu'en arrière ou latéralement ; une passe en avant est sanctionnée par une mêlée pour l'adversaire.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -80784,7 +104241,7 @@ export const GENERATED_THEMES: Theme[] = [
             "text": "3 000 m steeple"
           },
           {
-            "text": "Cross-country"
+            "text": "Cross-country (course à pied)"
           },
           {
             "text": "Plongeon de haut vol"
@@ -81063,14 +104520,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Internet est le réseau mondial de machines ; le Web n'est qu'un service qui y circule (pages en HTTP), comme le sont aussi l'e-mail ou la messagerie.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -81162,14 +104619,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Linux a été lancé en 1991 par Linus Torvalds, alors étudiant finlandais, et il est développé de façon collaborative, pas par Microsoft.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -81211,14 +104668,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Le courrier électronique date de 1971 (Ray Tomlinson, sur ARPANET), alors que le Web a été inventé en 1989 au CERN.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -81228,14 +104685,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Le HTTPS ajoute une couche de chiffrement (TLS) au HTTP : quelqu'un qui intercepte les échanges ne peut pas les lire.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -82751,14 +106208,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Wikipédia, lancée en 2001, est rédigée et corrigée par des bénévoles : la plupart des articles peuvent être modifiés par n'importe quel internaute.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -82768,14 +106225,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Le Wi-Fi transmet les données par ondes radio, sans câble ; l'Ethernet est la technologie filaire.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -82785,14 +106242,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Un gigaoctet vaut environ mille mégaoctets : le méga est donc plus petit que le giga.",
         "choices": [
           {
-            "text": "Vrai"
+            "text": "Faux"
           },
           {
-            "text": "Faux"
+            "text": "Vrai"
           }
         ],
         "correct": [
-          1
+          0
         ]
       },
       {
@@ -83468,14 +106925,14 @@ export const GENERATED_THEMES: Theme[] = [
         "explication": "Wi-Fi est un nom commercial inventé en 1999 par une agence de marque, en écho à « Hi-Fi » ; ce n'est pas officiellement une abréviation.",
         "choices": [
           {
-            "text": "Faux"
+            "text": "Vrai"
           },
           {
-            "text": "Vrai"
+            "text": "Faux"
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -84229,7 +107686,7 @@ export const GENERATED_THEMES: Theme[] = [
       },
       {
         "id": "te143",
-        "text": "Un téraoctet vaut environ mille gigaoctets.",
+        "text": "Un téraoctet vaut environ un million de gigaoctets.",
         "seconds": 10,
         "explication": "Téra signifie mille milliards, giga un milliard : 1 To correspond donc à environ 1 000 Go.",
         "choices": [
@@ -84241,7 +107698,7 @@ export const GENERATED_THEMES: Theme[] = [
           }
         ],
         "correct": [
-          0
+          1
         ]
       },
       {
@@ -84916,6 +108373,5200 @@ export const GENERATED_THEMES: Theme[] = [
           1,
           2,
           5
+        ],
+        "multiple": true
+      }
+    ]
+  },
+  {
+    "id": "voitures-transports",
+    "name": "Voitures et transports",
+    "emoji": "🚗",
+    "hue": 5,
+    "category": "Société et vie quotidienne",
+    "questions": [
+      {
+        "id": "vt001",
+        "text": "Quel dispositif empêche les roues de se bloquer au freinage ?",
+        "seconds": 20,
+        "explication": "L'ABS (antiblocage de sécurité) permet de garder le contrôle de la direction pendant un freinage appuyé.",
+        "choices": [
+          {
+            "text": "L'ABS"
+          },
+          {
+            "text": "Le catalyseur"
+          },
+          {
+            "text": "Le turbo"
+          },
+          {
+            "text": "L'ESP"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vt002",
+        "text": "Quelle marque de voitures roumaine appartient au groupe Renault ?",
+        "seconds": 15,
+        "explication": "Dacia, née en 1966 en Roumanie, est reprise par Renault en 1999. Ses modèles sont réputés pour leur prix accessible.",
+        "choices": [
+          {
+            "text": "Dacia"
+          },
+          {
+            "text": "Lada"
+          },
+          {
+            "text": "Skoda"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vt003",
+        "text": "Quelle gare parisienne dessert Lille et Londres ?",
+        "seconds": 15,
+        "explication": "La gare du Nord, la plus fréquentée d'Europe, dessert le nord de la France, la Belgique et le Royaume-Uni.",
+        "choices": [
+          {
+            "text": "La gare d'Austerlitz"
+          },
+          {
+            "text": "La gare du Nord"
+          },
+          {
+            "text": "La gare Saint-Lazare"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vt004",
+        "text": "Quelle marque de voitures électriques fondée en Californie en 2003 porte le nom d'un inventeur ?",
+        "seconds": 20,
+        "explication": "Tesla porte le nom de Nikola Tesla. Fondée en 2003 par Martin Eberhard et Marc Tarpenning, elle est rejointe en 2004 par Elon Musk.",
+        "choices": [
+          {
+            "text": "Rivian"
+          },
+          {
+            "text": "Tesla"
+          },
+          {
+            "text": "Fisker"
+          },
+          {
+            "text": "Lucid"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vt005",
+        "text": "Quel format ont les plaques d'immatriculation françaises récentes ?",
+        "seconds": 20,
+        "explication": "Le format AA-123-AA est utilisé depuis 2009 pour les nouveaux véhicules ; il est attribué à vie et reste avec la voiture.",
+        "choices": [
+          {
+            "text": "1234 AB 56"
+          },
+          {
+            "text": "AB-1234"
+          },
+          {
+            "text": "123-ABC-75"
+          },
+          {
+            "text": "AA-123-AA"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "vt006",
+        "text": "Quel surnom porte le Boeing 747 ?",
+        "seconds": 15,
+        "explication": "Le 747, avec sa bosse sur le nez, est le premier avion gros-porteur de l'aviation commerciale (1970).",
+        "choices": [
+          {
+            "text": "Super Guppy"
+          },
+          {
+            "text": "Dreamliner"
+          },
+          {
+            "text": "Jumbo Jet"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "vt007",
+        "text": "Que signifie un feu orange fixe ?",
+        "seconds": 15,
+        "explication": "Le feu orange ordonne de s'arrêter sauf si l'arrêt risque de créer un danger. Brûler le feu rouge est sévèrement sanctionné.",
+        "choices": [
+          {
+            "text": "Passez vite"
+          },
+          {
+            "text": "Vous êtes prioritaire"
+          },
+          {
+            "text": "Prudence, arrêt si possible"
+          },
+          {
+            "text": "Accélérez"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "vt008",
+        "text": "Quelle entreprise de pneumatiques a pour mascotte le Bibendum ?",
+        "seconds": 15,
+        "explication": "Le Bibendum, bonhomme blanc fait de pneus, est la mascotte de Michelin depuis 1898 ; l'entreprise est née à Clermont-Ferrand.",
+        "choices": [
+          {
+            "text": "Pirelli"
+          },
+          {
+            "text": "Dunlop"
+          },
+          {
+            "text": "Goodyear"
+          },
+          {
+            "text": "Michelin"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "vt009",
+        "text": "Comment appelle-t-on la position de départ en tête d'une course de F1 ?",
+        "seconds": 20,
+        "explication": "La pole position revient au pilote le plus rapide aux qualifications ; le mot vient des courses de chevaux.",
+        "choices": [
+          {
+            "text": "Le stand"
+          },
+          {
+            "text": "La pole position"
+          },
+          {
+            "text": "Le paddock"
+          },
+          {
+            "text": "Le podium"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vt010",
+        "text": "De quel côté se trouve bâbord sur un bateau ?",
+        "seconds": 15,
+        "explication": "Bâbord est le côté gauche du navire lorsqu'on regarde vers l'avant (la proue) ; tribord est le côté droit.",
+        "choices": [
+          {
+            "text": "À gauche"
+          },
+          {
+            "text": "À droite"
+          },
+          {
+            "text": "À l'avant"
+          },
+          {
+            "text": "À l'arrière"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vt011",
+        "text": "Lesquelles de ces marques sont italiennes ?",
+        "seconds": 30,
+        "explication": "Ferrari, Lamborghini et Fiat sont italiennes ; Porsche est allemande, Seat espagnole et Mini britannique.",
+        "choices": [
+          {
+            "text": "Ferrari"
+          },
+          {
+            "text": "Fiat"
+          },
+          {
+            "text": "Lamborghini"
+          },
+          {
+            "text": "Porsche"
+          },
+          {
+            "text": "Seat"
+          },
+          {
+            "text": "Mini"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vt012",
+        "text": "Quel constructeur a lancé la Ford T en 1908 ?",
+        "seconds": 15,
+        "explication": "Henry Ford démocratise l'automobile avec la Ford T, produite à la chaîne à partir de 1913, ce qui abaisse son prix.",
+        "choices": [
+          {
+            "text": "Chevrolet"
+          },
+          {
+            "text": "Cadillac"
+          },
+          {
+            "text": "Ford"
+          },
+          {
+            "text": "Buick"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "vt013",
+        "text": "De quel pays vient la marque de motos Ducati ?",
+        "seconds": 20,
+        "explication": "Ducati, fondée à Bologne en 1926, fabrique des motos de sport reconnaissables à leur moteur bicylindre en V.",
+        "choices": [
+          {
+            "text": "Le Royaume-Uni"
+          },
+          {
+            "text": "L'Italie"
+          },
+          {
+            "text": "L'Allemagne"
+          },
+          {
+            "text": "Le Japon"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vt014",
+        "text": "Lesquels de ces transports naviguent sur l'eau ?",
+        "seconds": 30,
+        "explication": "Voilier, péniche et ferry naviguent ; funiculaire, métro et tramway circulent sur terre.",
+        "choices": [
+          {
+            "text": "Le tramway"
+          },
+          {
+            "text": "Le métro"
+          },
+          {
+            "text": "Le ferry"
+          },
+          {
+            "text": "Le voilier"
+          },
+          {
+            "text": "La péniche"
+          },
+          {
+            "text": "Le funiculaire"
+          }
+        ],
+        "correct": [
+          2,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vt015",
+        "text": "Quel code à trois lettres désigne l'aéroport de Roissy-Charles-de-Gaulle ?",
+        "seconds": 20,
+        "explication": "Les codes IATA des aéroports ont trois lettres : ORY pour Orly, JFK pour New York-John F. Kennedy, LHR pour Londres-Heathrow.",
+        "choices": [
+          {
+            "text": "RCG"
+          },
+          {
+            "text": "ORY"
+          },
+          {
+            "text": "CDG"
+          },
+          {
+            "text": "PAR"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "vt016",
+        "text": "Quel dispositif de libre-service de vélos a été lancé à Paris en 2007 ?",
+        "seconds": 20,
+        "explication": "Vélib' (mot-valise de « vélo » et « liberté ») est un des plus grands systèmes de vélos en libre-service d'Europe.",
+        "choices": [
+          {
+            "text": "Vélib'"
+          },
+          {
+            "text": "V'lille"
+          },
+          {
+            "text": "Vélo'v"
+          },
+          {
+            "text": "Bicloo"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vt017",
+        "text": "Quelle voiture britannique est le véhicule de James Bond ?",
+        "seconds": 12,
+        "explication": "L'Aston Martin DB5 apparaît dans « Goldfinger » (1964), équipée de gadgets comme le siège éjectable.",
+        "choices": [
+          {
+            "text": "La Lotus"
+          },
+          {
+            "text": "L'Aston Martin"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vt018",
+        "text": "Comment s'appelle le premier avion à avoir franchi le mur du son en 1947 ?",
+        "seconds": 20,
+        "explication": "Chuck Yeager franchit le mur du son à bord du Bell X-1 le 14 octobre 1947.",
+        "choices": [
+          {
+            "text": "Le Spirit of St. Louis"
+          },
+          {
+            "text": "Le Mirage III"
+          },
+          {
+            "text": "Le Concorde"
+          },
+          {
+            "text": "Le Bell X-1"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "vt019",
+        "text": "Combien de temps comptent les 24 Heures du Mans ?",
+        "seconds": 15,
+        "explication": "Cette course d'endurance se déroule dans la Sarthe depuis 1923, avec une partie sur des routes ouvertes.",
+        "choices": [
+          {
+            "text": "Douze heures"
+          },
+          {
+            "text": "Quarante-huit heures"
+          },
+          {
+            "text": "Six heures"
+          },
+          {
+            "text": "Vingt-quatre heures"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "vt020",
+        "text": "Dans quelle ville américaine est né le constructeur Boeing ?",
+        "seconds": 15,
+        "explication": "Boeing est fondé en 1916 à Seattle, dans l'État de Washington, par William Boeing.",
+        "choices": [
+          {
+            "text": "Seattle"
+          },
+          {
+            "text": "Houston"
+          },
+          {
+            "text": "Los Angeles"
+          },
+          {
+            "text": "Chicago"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vt021",
+        "text": "Dans quelle ville le Titanic a-t-il été construit ?",
+        "seconds": 20,
+        "explication": "Le Titanic a été construit à Belfast, en Irlande du Nord, par les chantiers Harland and Wolff, pour la compagnie White Star Line.",
+        "choices": [
+          {
+            "text": "Liverpool"
+          },
+          {
+            "text": "Belfast"
+          },
+          {
+            "text": "Glasgow"
+          },
+          {
+            "text": "Southampton"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vt022",
+        "text": "Lesquels de ces mots désignent des parties d'un avion ?",
+        "seconds": 30,
+        "explication": "Aile, fuselage et train d'atterrissage sont des parties d'avion ; quille, poupe et ancre sont des termes de marine.",
+        "choices": [
+          {
+            "text": "Poupe"
+          },
+          {
+            "text": "Fuselage"
+          },
+          {
+            "text": "Aile"
+          },
+          {
+            "text": "Ancre"
+          },
+          {
+            "text": "Quille"
+          },
+          {
+            "text": "Train d'atterrissage"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vt023",
+        "text": "Lesquels de ces lieux sont des aéroports ?",
+        "seconds": 30,
+        "explication": "Orly, Heathrow et JFK sont des aéroports ; Waterloo, Austerlitz et Atocha sont des gares.",
+        "choices": [
+          {
+            "text": "Orly"
+          },
+          {
+            "text": "Austerlitz"
+          },
+          {
+            "text": "JFK"
+          },
+          {
+            "text": "Heathrow"
+          },
+          {
+            "text": "Atocha"
+          },
+          {
+            "text": "Waterloo"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vt024",
+        "text": "Lesquelles de ces entreprises construisent des avions ?",
+        "seconds": 30,
+        "explication": "Airbus, Boeing et Dassault construisent des avions ; Michelin fabrique des pneus, Renault et Peugeot des voitures.",
+        "choices": [
+          {
+            "text": "Airbus"
+          },
+          {
+            "text": "Michelin"
+          },
+          {
+            "text": "Dassault"
+          },
+          {
+            "text": "Boeing"
+          },
+          {
+            "text": "Renault"
+          },
+          {
+            "text": "Peugeot"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vt025",
+        "text": "Que signifie « 4x4 » pour un véhicule ?",
+        "seconds": 20,
+        "explication": "Un 4x4 est un véhicule dont les quatre roues sont motrices, ce qui améliore l'adhérence sur terrain difficile.",
+        "choices": [
+          {
+            "text": "Quatre portes"
+          },
+          {
+            "text": "Quatre cylindres"
+          },
+          {
+            "text": "Quatre roues motrices"
+          },
+          {
+            "text": "Quatre vitesses"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "vt026",
+        "text": "Quel aéroport parisien porte le nom d'un général ?",
+        "seconds": 12,
+        "explication": "L'aéroport de Roissy, ouvert en 1974, a été rebaptisé Charles-de-Gaulle ; le premier terminal, tout rond, est un exemple d'architecture.",
+        "choices": [
+          {
+            "text": "Charles-de-Gaulle"
+          },
+          {
+            "text": "Le Bourget"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vt027",
+        "text": "De quelle couleur sont les célèbres taxis de New York ?",
+        "seconds": 15,
+        "explication": "Les yellow cabs ont été peints en jaune en 1907 par un entrepreneur qui avait lu qu'il s'agit de la couleur la plus visible de loin.",
+        "choices": [
+          {
+            "text": "Verte"
+          },
+          {
+            "text": "Jaune"
+          },
+          {
+            "text": "Blanche"
+          },
+          {
+            "text": "Noire"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vt028",
+        "text": "Quel constructeur britannique a lancé la Mini en 1959 ?",
+        "seconds": 12,
+        "explication": "La Mini, dessinée par Alec Issigonis, est une petite voiture dont le moteur est placé en travers, ce qui laisse beaucoup de place.",
+        "choices": [
+          {
+            "text": "Rolls-Royce"
+          },
+          {
+            "text": "BMC (Austin/Morris)"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vt029",
+        "text": "Quel équipement est obligatoire à bord d'une voiture en France ?",
+        "seconds": 20,
+        "explication": "Le gilet rétroréfléchissant et le triangle de présignalisation sont obligatoires ; ni extincteur ni trousse de secours ne le sont pour une voiture particulière.",
+        "choices": [
+          {
+            "text": "Des chaînes à neige"
+          },
+          {
+            "text": "Un extincteur"
+          },
+          {
+            "text": "Une trousse de secours"
+          },
+          {
+            "text": "Un gilet de sécurité"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "vt030",
+        "text": "Quel est le premier temps d'un moteur à quatre temps ?",
+        "seconds": 15,
+        "explication": "Les quatre temps sont l'admission du mélange, sa compression, la combustion qui repousse le piston puis l'échappement des gaz.",
+        "choices": [
+          {
+            "text": "L'admission"
+          },
+          {
+            "text": "L'échappement"
+          },
+          {
+            "text": "La combustion"
+          },
+          {
+            "text": "La compression"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vt031",
+        "text": "Lesquelles de ces marques sont allemandes ?",
+        "seconds": 30,
+        "explication": "BMW, Audi et Porsche sont allemandes ; Volvo est suédoise, Fiat italienne et Toyota japonaise.",
+        "choices": [
+          {
+            "text": "Audi"
+          },
+          {
+            "text": "BMW"
+          },
+          {
+            "text": "Porsche"
+          },
+          {
+            "text": "Volvo"
+          },
+          {
+            "text": "Toyota"
+          },
+          {
+            "text": "Fiat"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vt032",
+        "text": "Quel moyen de transport thaïlandais est un taxi à trois roues ?",
+        "seconds": 15,
+        "explication": "Le tuk-tuk doit son nom au bruit de son moteur. On en trouve aussi dans plusieurs pays d'Asie du Sud et du Sud-Est.",
+        "choices": [
+          {
+            "text": "Le dromadaire"
+          },
+          {
+            "text": "Le rickshaw"
+          },
+          {
+            "text": "Le tuk-tuk"
+          },
+          {
+            "text": "Le gondolier"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "vt033",
+        "text": "Que représente le logo de Citroën ?",
+        "seconds": 20,
+        "explication": "Les chevrons viennent des engrenages à denture en chevrons qu'André Citroën fabriquait avant de se lancer dans l'automobile.",
+        "choices": [
+          {
+            "text": "Deux chevrons"
+          },
+          {
+            "text": "Deux étoiles"
+          },
+          {
+            "text": "Un lion"
+          },
+          {
+            "text": "Un cercle bleu"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vt034",
+        "text": "Dans quel pays circule le Transrapid, train à sustentation magnétique de Shanghai ?",
+        "seconds": 15,
+        "explication": "Le Transrapid de Shanghai, mis en service en 2004, relie l'aéroport au centre ; sa technologie est allemande.",
+        "choices": [
+          {
+            "text": "En Allemagne"
+          },
+          {
+            "text": "En Chine"
+          },
+          {
+            "text": "Au Japon"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vt035",
+        "text": "De quel pays est originaire le scooter Vespa ?",
+        "seconds": 12,
+        "explication": "La Vespa (« guêpe » en italien) est lancée par Piaggio en 1946. Elle doit son nom au bruit de son moteur.",
+        "choices": [
+          {
+            "text": "L'Italie"
+          },
+          {
+            "text": "La France"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vt036",
+        "text": "Quel porte-avions français est à propulsion nucléaire ?",
+        "seconds": 15,
+        "explication": "Le Charles de Gaulle, en service depuis 2001, est l'un des rares porte-avions nucléaires au monde.",
+        "choices": [
+          {
+            "text": "Le Clemenceau"
+          },
+          {
+            "text": "Le Jeanne d'Arc"
+          },
+          {
+            "text": "Le Charles de Gaulle"
+          },
+          {
+            "text": "Le Foch"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "vt037",
+        "text": "Combien d'anneaux compte le logo d'Audi ?",
+        "seconds": 20,
+        "explication": "Les quatre anneaux rappellent la fusion de quatre constructeurs allemands dans l'Auto Union en 1932.",
+        "choices": [
+          {
+            "text": "Six"
+          },
+          {
+            "text": "Quatre"
+          },
+          {
+            "text": "Trois"
+          },
+          {
+            "text": "Cinq"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vt038",
+        "text": "Quel navigateur français a remporté la Transat anglaise en 1964 puis 1976 ?",
+        "seconds": 20,
+        "explication": "Éric Tabarly (1931-1998), marin de la Marine nationale, a popularisé la course au large en France.",
+        "choices": [
+          {
+            "text": "Michel Desjoyeaux"
+          },
+          {
+            "text": "Alain Colas"
+          },
+          {
+            "text": "Olivier de Kersauson"
+          },
+          {
+            "text": "Éric Tabarly"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "vt039",
+        "text": "Quel véhicule glisse sur un coussin d'air entre Calais et Douvres autrefois ?",
+        "seconds": 20,
+        "explication": "Les aéroglisseurs ont assuré la traversée de la Manche jusqu'en 2000. Ils flottent sur un coussin d'air créé par des turbines.",
+        "choices": [
+          {
+            "text": "L'aéroglisseur"
+          },
+          {
+            "text": "L'hydravion"
+          },
+          {
+            "text": "Le catamaran"
+          },
+          {
+            "text": "Le ferry"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vt040",
+        "text": "Lesquels de ces transports circulent sur des rails ?",
+        "seconds": 30,
+        "explication": "Train, tramway et funiculaire roulent sur des rails ; le bus et le trolleybus sur route, le téléphérique sur un câble.",
+        "choices": [
+          {
+            "text": "Le train"
+          },
+          {
+            "text": "Le funiculaire"
+          },
+          {
+            "text": "Le téléphérique"
+          },
+          {
+            "text": "Le tramway"
+          },
+          {
+            "text": "Le bus"
+          },
+          {
+            "text": "Le trolleybus"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vt041",
+        "text": "Quelle est la couleur d'une « boîte noire » d'avion ?",
+        "seconds": 20,
+        "explication": "Les enregistreurs de vol sont peints en orange vif pour être retrouvés plus facilement dans les débris.",
+        "choices": [
+          {
+            "text": "Jaune"
+          },
+          {
+            "text": "Orange"
+          },
+          {
+            "text": "Noire"
+          },
+          {
+            "text": "Rouge"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vt042",
+        "text": "Que signifie SUV pour une voiture ?",
+        "seconds": 15,
+        "explication": "Un SUV (véhicule utilitaire sport) est une voiture haute, au style de tout-terrain, mais le plus souvent à deux roues motrices.",
+        "choices": [
+          {
+            "text": "Super Urban Vehicle"
+          },
+          {
+            "text": "Sport Urban Voiture"
+          },
+          {
+            "text": "Sport Utility Vehicle"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "vt043",
+        "text": "Lesquels de ces trains sont à grande vitesse ?",
+        "seconds": 30,
+        "explication": "TGV, Shinkansen et Eurostar sont des trains à grande vitesse ; les autres ne sont pas des trains.",
+        "choices": [
+          {
+            "text": "Le Concorde"
+          },
+          {
+            "text": "Le TGV"
+          },
+          {
+            "text": "Le Shinkansen"
+          },
+          {
+            "text": "Le Zodiac"
+          },
+          {
+            "text": "La Vespa"
+          },
+          {
+            "text": "L'Eurostar"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vt044",
+        "text": "Quelle principauté accueille un célèbre Grand Prix de F1 sur un circuit urbain ?",
+        "seconds": 20,
+        "explication": "Le Grand Prix de Monaco se déroule dans les rues de Monte-Carlo depuis 1929, avec un tracé très étroit.",
+        "choices": [
+          {
+            "text": "Liechtenstein"
+          },
+          {
+            "text": "Andorre"
+          },
+          {
+            "text": "Saint-Marin"
+          },
+          {
+            "text": "Monaco"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "vt045",
+        "text": "Quel avion de ligne à deux ponts a été construit par Airbus ?",
+        "seconds": 20,
+        "explication": "L'Airbus A380 est un avion à deux ponts, pouvant transporter plus de 800 passagers en configuration très dense.",
+        "choices": [
+          {
+            "text": "Le 747"
+          },
+          {
+            "text": "L'A320"
+          },
+          {
+            "text": "L'A380"
+          },
+          {
+            "text": "Le Concorde"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "vt046",
+        "text": "Lesquels de ces transports circulent en ville ?",
+        "seconds": 30,
+        "explication": "Métro, tramway et bus assurent les trajets urbains ; avion, paquebot et drakkar relèvent d'autres modes de transport.",
+        "choices": [
+          {
+            "text": "L'avion"
+          },
+          {
+            "text": "Le drakkar"
+          },
+          {
+            "text": "Le bus"
+          },
+          {
+            "text": "Le tramway"
+          },
+          {
+            "text": "Le métro"
+          },
+          {
+            "text": "Le paquebot"
+          }
+        ],
+        "correct": [
+          2,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vt047",
+        "text": "Combien de branches compte l'étoile de Mercedes-Benz ?",
+        "seconds": 15,
+        "explication": "Les trois branches symbolisent la domination du moteur sur la terre, la mer et les airs, selon les fondateurs.",
+        "choices": [
+          {
+            "text": "Cinq"
+          },
+          {
+            "text": "Quatre"
+          },
+          {
+            "text": "Six"
+          },
+          {
+            "text": "Trois"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "vt048",
+        "text": "Quelle source d'énergie alimente un moteur électrique de voiture ?",
+        "seconds": 20,
+        "explication": "Le moteur électrique est alimenté par une batterie rechargeable, souvent au lithium-ion, que l'on recharge sur une prise.",
+        "choices": [
+          {
+            "text": "Un réservoir d'essence"
+          },
+          {
+            "text": "Un tuyau de gaz"
+          },
+          {
+            "text": "Une batterie"
+          },
+          {
+            "text": "Une chaudière"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "vt049",
+        "text": "Quel transport urbain vénitien est une barque à rame ?",
+        "seconds": 20,
+        "explication": "La gondole, noire et asymétrique, est manœuvrée par un gondolier debout. Le vaporetto est le bus fluvial de Venise.",
+        "choices": [
+          {
+            "text": "La gondole"
+          },
+          {
+            "text": "Le canot"
+          },
+          {
+            "text": "Le vaporetto"
+          },
+          {
+            "text": "Le sandolo"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vt050",
+        "text": "Quelle voiture de Citroën fut la première à proposer la traction avant en série ?",
+        "seconds": 20,
+        "explication": "La Traction Avant, lancée en 1934, est la première voiture de grande série à moteur et roues avant, avec une caisse autoporteuse.",
+        "choices": [
+          {
+            "text": "La Dyane"
+          },
+          {
+            "text": "La Traction Avant"
+          },
+          {
+            "text": "La 2 CV"
+          },
+          {
+            "text": "La DS"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vt051",
+        "text": "Quel train célèbre reliait Paris à Istanbul ?",
+        "seconds": 15,
+        "explication": "L'Orient-Express est inauguré en 1883, et Agatha Christie en a tiré un célèbre roman policier.",
+        "choices": [
+          {
+            "text": "Le Train bleu"
+          },
+          {
+            "text": "Le Thalys"
+          },
+          {
+            "text": "L'Orient-Express"
+          },
+          {
+            "text": "Le Transsibérien"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "vt052",
+        "text": "Quelle ville est le point de départ du Transsibérien ?",
+        "seconds": 12,
+        "explication": "Le Transsibérien relie Moscou à Vladivostok sur environ 9 300 km, soit plus de sept jours de voyage.",
+        "choices": [
+          {
+            "text": "Pékin"
+          },
+          {
+            "text": "Moscou"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vt053",
+        "text": "Quelle forme a un panneau STOP ?",
+        "seconds": 20,
+        "explication": "L'octogone rouge à bordure blanche est le seul panneau à cette forme, ce qui le rend reconnaissable même de dos ou couvert de neige.",
+        "choices": [
+          {
+            "text": "Un carré"
+          },
+          {
+            "text": "Un octogone"
+          },
+          {
+            "text": "Un cercle"
+          },
+          {
+            "text": "Un triangle"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vt054",
+        "text": "Lesquelles de ces gares sont parisiennes ?",
+        "seconds": 30,
+        "explication": "Gare du Nord, gare de Lyon et gare Montparnasse sont des gares de Paris ; Orly, Roissy et Beauvais sont des aéroports.",
+        "choices": [
+          {
+            "text": "Beauvais"
+          },
+          {
+            "text": "Gare Montparnasse"
+          },
+          {
+            "text": "Gare du Nord"
+          },
+          {
+            "text": "Orly"
+          },
+          {
+            "text": "Roissy"
+          },
+          {
+            "text": "Gare de Lyon"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vt055",
+        "text": "Quelle ville américaine est célèbre pour ses tramways à câble ?",
+        "seconds": 15,
+        "explication": "Les cable cars de San Francisco, mis en service en 1873, grimpent les pentes raides de la ville grâce à un câble souterrain.",
+        "choices": [
+          {
+            "text": "San Francisco"
+          },
+          {
+            "text": "Chicago"
+          },
+          {
+            "text": "Boston"
+          },
+          {
+            "text": "Seattle"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vt056",
+        "text": "Quelle ceinture a été inventée par Volvo en 1959 ?",
+        "seconds": 15,
+        "explication": "Nils Bohlin a conçu la ceinture à trois points ; Volvo en a offert le brevet aux autres constructeurs.",
+        "choices": [
+          {
+            "text": "La ceinture à trois points"
+          },
+          {
+            "text": "La ceinture à deux points"
+          },
+          {
+            "text": "La ceinture ventrale"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vt057",
+        "text": "Quelle gare parisienne dessert Lyon et Marseille ?",
+        "seconds": 20,
+        "explication": "La gare de Lyon dessert le sud-est de la France ; elle abrite le restaurant Le Train Bleu, inauguré en 1901.",
+        "choices": [
+          {
+            "text": "La gare de l'Est"
+          },
+          {
+            "text": "La gare Montparnasse"
+          },
+          {
+            "text": "La gare du Nord"
+          },
+          {
+            "text": "La gare de Lyon"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "vt058",
+        "text": "Lesquelles de ces marques fabriquent des motos ?",
+        "seconds": 30,
+        "explication": "Harley-Davidson, Ducati et Yamaha sont des constructeurs de motos ; Boeing, Airbus et Cessna construisent des avions.",
+        "choices": [
+          {
+            "text": "Ducati"
+          },
+          {
+            "text": "Harley-Davidson"
+          },
+          {
+            "text": "Boeing"
+          },
+          {
+            "text": "Yamaha"
+          },
+          {
+            "text": "Cessna"
+          },
+          {
+            "text": "Airbus"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vt059",
+        "text": "Quelle équipe de F1 court traditionnellement en rouge ?",
+        "seconds": 15,
+        "explication": "Le rouge « Rosso Corsa » est la couleur nationale italienne des voitures de course dans les premiers temps des compétitions internationales.",
+        "choices": [
+          {
+            "text": "McLaren"
+          },
+          {
+            "text": "Mercedes"
+          },
+          {
+            "text": "Red Bull"
+          },
+          {
+            "text": "Ferrari"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "vt060",
+        "text": "Lesquels de ces circuits de course sont célèbres ?",
+        "seconds": 30,
+        "explication": "Le Mans, Monaco et Indianapolis sont des courses automobiles ; les trois autres sont des tournois de tennis.",
+        "choices": [
+          {
+            "text": "Flushing Meadows"
+          },
+          {
+            "text": "Wimbledon"
+          },
+          {
+            "text": "Indianapolis"
+          },
+          {
+            "text": "Roland-Garros"
+          },
+          {
+            "text": "Le Mans"
+          },
+          {
+            "text": "Monaco"
+          }
+        ],
+        "correct": [
+          2,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vt061",
+        "text": "Quelle petite voiture italienne est née à Turin en 1957 ?",
+        "seconds": 20,
+        "explication": "La Fiat 500 « Nuova », voiture de ville de 3 mètres de long, accompagne le boom économique italien.",
+        "choices": [
+          {
+            "text": "La Mini"
+          },
+          {
+            "text": "La Fiat 500"
+          },
+          {
+            "text": "La Vespa"
+          },
+          {
+            "text": "L'Alfa Romeo"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vt062",
+        "text": "Quelle forme a le logo de Renault ?",
+        "seconds": 15,
+        "explication": "Le losange apparaît dès 1925 ; il a été redessiné plusieurs fois depuis, mais conserve sa forme.",
+        "choices": [
+          {
+            "text": "Un rectangle"
+          },
+          {
+            "text": "Un triangle"
+          },
+          {
+            "text": "Un losange"
+          },
+          {
+            "text": "Un cercle"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "vt063",
+        "text": "Lesquels de ces dispositifs servent à la sécurité routière ?",
+        "seconds": 30,
+        "explication": "Ceinture, airbag et ABS protègent les occupants ; turbo, boîte de vitesses et embrayage servent surtout à la conduite.",
+        "choices": [
+          {
+            "text": "L'embrayage"
+          },
+          {
+            "text": "Le turbo"
+          },
+          {
+            "text": "La ceinture"
+          },
+          {
+            "text": "L'airbag"
+          },
+          {
+            "text": "L'ABS"
+          },
+          {
+            "text": "La boîte de vitesses"
+          }
+        ],
+        "correct": [
+          2,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vt064",
+        "text": "Quel train à grande vitesse relie Paris à Londres ?",
+        "seconds": 15,
+        "explication": "L'Eurostar emprunte le tunnel sous la Manche, ouvert en 1994, et relie Paris à Londres en un peu plus de deux heures.",
+        "choices": [
+          {
+            "text": "L'Eurostar"
+          },
+          {
+            "text": "L'ICE"
+          },
+          {
+            "text": "Le Thalys"
+          },
+          {
+            "text": "Le TGV Atlantique"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vt065",
+        "text": "Dans quelle ville est basé le constructeur Porsche ?",
+        "seconds": 20,
+        "explication": "Porsche a son siège à Stuttgart-Zuffenhausen, où se fabrique la célèbre 911, dessinée dans les années 1960.",
+        "choices": [
+          {
+            "text": "Munich"
+          },
+          {
+            "text": "Stuttgart"
+          },
+          {
+            "text": "Berlin"
+          },
+          {
+            "text": "Hambourg"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vt066",
+        "text": "Quel pays est le berceau de Volvo ?",
+        "seconds": 15,
+        "explication": "Volvo, qui signifie « je roule » en latin, a inventé en 1959 la ceinture de sécurité à trois points, mise à disposition de tous les constructeurs.",
+        "choices": [
+          {
+            "text": "L'Allemagne"
+          },
+          {
+            "text": "La Finlande"
+          },
+          {
+            "text": "La Suède"
+          },
+          {
+            "text": "La Norvège"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "vt067",
+        "text": "Quelle compagnie française assure le transport ferroviaire national ?",
+        "seconds": 15,
+        "explication": "La SNCF (Société nationale des chemins de fer français) est créée en 1938 par la nationalisation des compagnies privées.",
+        "choices": [
+          {
+            "text": "Air France"
+          },
+          {
+            "text": "La Poste"
+          },
+          {
+            "text": "La SNCF"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "vt068",
+        "text": "Lesquelles de ces villes ont un métro ?",
+        "seconds": 30,
+        "explication": "Paris, Londres et Moscou ont un métro ; Venise, Reykjavik et Monaco n'en ont pas.",
+        "choices": [
+          {
+            "text": "Venise"
+          },
+          {
+            "text": "Reykjavik"
+          },
+          {
+            "text": "Moscou"
+          },
+          {
+            "text": "Paris"
+          },
+          {
+            "text": "Monaco"
+          },
+          {
+            "text": "Londres"
+          }
+        ],
+        "correct": [
+          2,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vt069",
+        "text": "Comment s'appelle l'avant d'un bateau ?",
+        "seconds": 12,
+        "explication": "La proue est l'avant, la poupe l'arrière ; la quille est la pièce longitudinale qui forme la « colonne vertébrale » de la coque.",
+        "choices": [
+          {
+            "text": "La proue"
+          },
+          {
+            "text": "La quille"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vt070",
+        "text": "Quelle appli française de covoiturage est célèbre ?",
+        "seconds": 15,
+        "explication": "BlaBlaCar, fondée en France, met en relation conducteurs et passagers qui partagent des trajets longue distance.",
+        "choices": [
+          {
+            "text": "BlaBlaCar"
+          },
+          {
+            "text": "Waze"
+          },
+          {
+            "text": "Uber"
+          },
+          {
+            "text": "Lyft"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vt071",
+        "text": "Dans quelle ville est née l'entreprise Michelin ?",
+        "seconds": 15,
+        "explication": "Michelin est fondée à Clermont-Ferrand en 1889 ; le guide du même nom, destiné aux automobilistes, date de 1900.",
+        "choices": [
+          {
+            "text": "Montbéliard"
+          },
+          {
+            "text": "Toulouse"
+          },
+          {
+            "text": "Lyon"
+          },
+          {
+            "text": "Clermont-Ferrand"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "vt072",
+        "text": "Quelle priorité s'applique par défaut à un carrefour sans panneau en France ?",
+        "seconds": 20,
+        "explication": "Sans signalisation, on laisse passer le véhicule venant de droite ; certains ronds-points adoptent la règle inverse.",
+        "choices": [
+          {
+            "text": "La priorité à gauche"
+          },
+          {
+            "text": "La priorité à droite"
+          },
+          {
+            "text": "La priorité au plus rapide"
+          },
+          {
+            "text": "La priorité à l'aîné"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vt073",
+        "text": "À quel âge peut-on commencer la conduite accompagnée en France ?",
+        "seconds": 20,
+        "explication": "La conduite accompagnée est accessible dès 15 ans, avec un accompagnateur expérimenté, ce qui permet de passer le permis dès 17 ans.",
+        "choices": [
+          {
+            "text": "17 ans"
+          },
+          {
+            "text": "14 ans"
+          },
+          {
+            "text": "15 ans"
+          },
+          {
+            "text": "16 ans"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "vt074",
+        "text": "Quel autre nom donne-t-on au carburant « diesel » ?",
+        "seconds": 15,
+        "explication": "Le gazole est le carburant des moteurs Diesel, inventés en 1893 par Rudolf Diesel.",
+        "choices": [
+          {
+            "text": "Le gazole"
+          },
+          {
+            "text": "Le GPL"
+          },
+          {
+            "text": "L'éthanol"
+          },
+          {
+            "text": "Le super sans plomb"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vt075",
+        "text": "Lesquels de ces modèles sont des Citroën ?",
+        "seconds": 30,
+        "explication": "2 CV, DS et Traction sont des Citroën ; la 205 est une Peugeot, la Twingo une Renault, la Coccinelle une Volkswagen.",
+        "choices": [
+          {
+            "text": "La DS"
+          },
+          {
+            "text": "La Coccinelle"
+          },
+          {
+            "text": "La 205"
+          },
+          {
+            "text": "La Twingo"
+          },
+          {
+            "text": "La 2 CV"
+          },
+          {
+            "text": "La Traction"
+          }
+        ],
+        "correct": [
+          0,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vt076",
+        "text": "Quel rallye relie Paris à Dakar à l'origine ?",
+        "seconds": 15,
+        "explication": "Le Paris-Dakar est créé par Thierry Sabine en 1978 ; il se déroule depuis 2009 en Amérique du Sud puis en Arabie saoudite.",
+        "choices": [
+          {
+            "text": "Le Rallye Monte-Carlo"
+          },
+          {
+            "text": "Le Tour de Corse"
+          },
+          {
+            "text": "Le Safari Rally"
+          },
+          {
+            "text": "Le Paris-Dakar"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "vt077",
+        "text": "Quelle Citroën de 1955 est célèbre pour sa suspension hydropneumatique ?",
+        "seconds": 20,
+        "explication": "La DS, surnommée « la Déesse », surprend par sa ligne et sa suspension qui lui permet de rouler sur trois roues.",
+        "choices": [
+          {
+            "text": "La 2 CV"
+          },
+          {
+            "text": "La DS"
+          },
+          {
+            "text": "La Méhari"
+          },
+          {
+            "text": "La Traction"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vt078",
+        "text": "Quelle compagnie gère le métro et les bus de Paris ?",
+        "seconds": 15,
+        "explication": "La RATP (Régie autonome des transports parisiens) est créée en 1949 et gère les lignes de métro, de RER (en partie), de tramway et de bus.",
+        "choices": [
+          {
+            "text": "La RATP"
+          },
+          {
+            "text": "Keolis"
+          },
+          {
+            "text": "La SNCF"
+          },
+          {
+            "text": "Transdev"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vt079",
+        "text": "À quoi sert le catalyseur d'une voiture ?",
+        "seconds": 15,
+        "explication": "Le pot catalytique transforme une partie des gaz toxiques d'échappement (monoxyde de carbone, oxydes d'azote) en gaz moins nocifs.",
+        "choices": [
+          {
+            "text": "Refroidir le moteur"
+          },
+          {
+            "text": "Augmenter la puissance"
+          },
+          {
+            "text": "Réduire les gaz polluants"
+          },
+          {
+            "text": "Éclairer la route"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "vt080",
+        "text": "Lesquels de ces mots désignent des éléments d'un bateau ?",
+        "seconds": 30,
+        "explication": "Proue, poupe et gouvernail sont des éléments de bateau ; volant, pare-brise et pédalier appartiennent aux véhicules terrestres.",
+        "choices": [
+          {
+            "text": "Gouvernail"
+          },
+          {
+            "text": "Proue"
+          },
+          {
+            "text": "Pare-brise"
+          },
+          {
+            "text": "Pédalier"
+          },
+          {
+            "text": "Volant"
+          },
+          {
+            "text": "Poupe"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vt081",
+        "text": "Quel transport circule sur les voies du RER ?",
+        "seconds": 20,
+        "explication": "Le RER (Réseau express régional) est un réseau de trains de banlieue qui traverse Paris en souterrain.",
+        "choices": [
+          {
+            "text": "Un tramway"
+          },
+          {
+            "text": "Un tram-train"
+          },
+          {
+            "text": "Un trolleybus"
+          },
+          {
+            "text": "Un train de banlieue"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "vt082",
+        "text": "Quelle femme a réalisé en 1888 le premier long trajet en automobile ?",
+        "seconds": 20,
+        "explication": "Bertha Benz conduit la Motorwagen sur environ 100 km, de Mannheim à Pforzheim, sans en informer son mari, et prouve la fiabilité de la machine.",
+        "choices": [
+          {
+            "text": "Bertha Benz"
+          },
+          {
+            "text": "Amelia Earhart"
+          },
+          {
+            "text": "Marie Curie"
+          },
+          {
+            "text": "Jeanne Barret"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vt083",
+        "text": "Quel est le surnom de la Citroën 2 CV ?",
+        "seconds": 15,
+        "explication": "La 2 CV (1948) devait, selon le cahier des charges, transporter deux paysans en sabots et un panier d'œufs sans en casser un.",
+        "choices": [
+          {
+            "text": "Le petit pois"
+          },
+          {
+            "text": "La deudeuche"
+          },
+          {
+            "text": "La caisse à savon"
+          },
+          {
+            "text": "La baleine"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vt084",
+        "text": "Lesquels de ces véhicules ont deux roues ?",
+        "seconds": 30,
+        "explication": "Vélo, moto et trottinette ont deux roues ; voiture et tramway en ont davantage, et le bateau aucune.",
+        "choices": [
+          {
+            "text": "Un vélo"
+          },
+          {
+            "text": "Un tramway"
+          },
+          {
+            "text": "Une trottinette"
+          },
+          {
+            "text": "Une voiture"
+          },
+          {
+            "text": "Une moto"
+          },
+          {
+            "text": "Un bateau"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vt085",
+        "text": "Que désigne le « CV » d'une voiture ?",
+        "seconds": 20,
+        "explication": "Le cheval fiscal est une mesure administrative qui sert à calculer la taxe d'immatriculation : elle n'équivaut pas à la puissance du moteur.",
+        "choices": [
+          {
+            "text": "Le cylindre vertical"
+          },
+          {
+            "text": "Le coefficient de vitesse"
+          },
+          {
+            "text": "Le couple variable"
+          },
+          {
+            "text": "Le cheval fiscal"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "vt086",
+        "text": "Dans quel pays européen roule-t-on à gauche ?",
+        "seconds": 15,
+        "explication": "Le Royaume-Uni, l'Irlande, Malte et Chypre roulent à gauche en Europe, comme le Japon, l'Inde et l'Australie ailleurs dans le monde.",
+        "choices": [
+          {
+            "text": "L'Espagne"
+          },
+          {
+            "text": "L'Allemagne"
+          },
+          {
+            "text": "Le Royaume-Uni"
+          },
+          {
+            "text": "La France"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "vt087",
+        "text": "Quelle est la vitesse maximale sur autoroute par temps sec en France ?",
+        "seconds": 20,
+        "explication": "Elle est limitée à 130 km/h par temps sec, 110 km/h en cas de pluie.",
+        "choices": [
+          {
+            "text": "120 km/h"
+          },
+          {
+            "text": "110 km/h"
+          },
+          {
+            "text": "150 km/h"
+          },
+          {
+            "text": "130 km/h"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "vt088",
+        "text": "Lesquelles de ces marques sont françaises ?",
+        "seconds": 30,
+        "explication": "Peugeot, Renault et Citroën sont françaises ; Fiat est italienne, Skoda tchèque et Seat espagnole.",
+        "choices": [
+          {
+            "text": "Seat"
+          },
+          {
+            "text": "Peugeot"
+          },
+          {
+            "text": "Citroën"
+          },
+          {
+            "text": "Skoda"
+          },
+          {
+            "text": "Renault"
+          },
+          {
+            "text": "Fiat"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vt089",
+        "text": "Lesquels de ces noms désignent des navires ?",
+        "seconds": 30,
+        "explication": "Titanic, Queen Mary et Charles de Gaulle (porte-avions) sont des navires ; l'Orient-Express est un train, le Concorde un avion, l'Hindenburg un dirigeable.",
+        "choices": [
+          {
+            "text": "L'Hindenburg"
+          },
+          {
+            "text": "Le Titanic"
+          },
+          {
+            "text": "L'Orient-Express"
+          },
+          {
+            "text": "Le Charles de Gaulle"
+          },
+          {
+            "text": "Le Queen Mary"
+          },
+          {
+            "text": "Le Concorde"
+          }
+        ],
+        "correct": [
+          1,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vt090",
+        "text": "Dans quelle ville est basé le constructeur Airbus ?",
+        "seconds": 15,
+        "explication": "Airbus a son siège à Toulouse (Blagnac), et assemble aussi ses avions à Hambourg.",
+        "choices": [
+          {
+            "text": "Hambourg"
+          },
+          {
+            "text": "Toulouse"
+          },
+          {
+            "text": "Seattle"
+          },
+          {
+            "text": "Londres"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vt091",
+        "text": "Lesquels de ces mots désignent des éléments d'un vélo ?",
+        "seconds": 30,
+        "explication": "Guidon, pédalier et dérailleur appartiennent au vélo ; l'embrayage est d'une voiture, le gouvernail d'un bateau, l'hélice d'un navire ou d'un avion.",
+        "choices": [
+          {
+            "text": "Guidon"
+          },
+          {
+            "text": "Embrayage"
+          },
+          {
+            "text": "Hélice"
+          },
+          {
+            "text": "Pédalier"
+          },
+          {
+            "text": "Gouvernail"
+          },
+          {
+            "text": "Dérailleur"
+          }
+        ],
+        "correct": [
+          0,
+          3,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vt092",
+        "text": "Lesquels de ces véhicules peuvent voler ?",
+        "seconds": 30,
+        "explication": "Avion, hélicoptère et montgolfière volent ; l'aéroglisseur flotte sur un coussin d'air mais ne vole pas.",
+        "choices": [
+          {
+            "text": "L'avion"
+          },
+          {
+            "text": "La montgolfière"
+          },
+          {
+            "text": "L'aéroglisseur"
+          },
+          {
+            "text": "Le tramway"
+          },
+          {
+            "text": "Le scooter"
+          },
+          {
+            "text": "L'hélicoptère"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vt093",
+        "text": "En quelle année a ouvert le métro de Paris ?",
+        "seconds": 20,
+        "explication": "La ligne 1, de Porte de Vincennes à Porte Maillot, ouvre le 19 juillet 1900, avant l'Exposition universelle.",
+        "choices": [
+          {
+            "text": "1900"
+          },
+          {
+            "text": "1880"
+          },
+          {
+            "text": "1950"
+          },
+          {
+            "text": "1925"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vt094",
+        "text": "De quelle ville américaine est issue la marque Harley-Davidson ?",
+        "seconds": 15,
+        "explication": "Harley-Davidson est fondée à Milwaukee en 1903 ; ses grosses cylindrées bicylindres en V sont devenues emblématiques.",
+        "choices": [
+          {
+            "text": "Detroit"
+          },
+          {
+            "text": "Chicago"
+          },
+          {
+            "text": "Milwaukee"
+          },
+          {
+            "text": "Austin"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "vt095",
+        "text": "Quelle pièce du vélo transmet le mouvement des pédales à la roue ?",
+        "seconds": 20,
+        "explication": "La chaîne relie le pédalier à la roue arrière via un pignon ; le dérailleur change de vitesse en la déplaçant.",
+        "choices": [
+          {
+            "text": "Le cadre"
+          },
+          {
+            "text": "Le guidon"
+          },
+          {
+            "text": "La selle"
+          },
+          {
+            "text": "La chaîne"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "vt096",
+        "text": "Lesquelles de ces marques sont japonaises ?",
+        "seconds": 30,
+        "explication": "Toyota, Honda et Mazda sont japonaises ; Hyundai et Kia sont coréennes, Dacia roumaine.",
+        "choices": [
+          {
+            "text": "Mazda"
+          },
+          {
+            "text": "Toyota"
+          },
+          {
+            "text": "Honda"
+          },
+          {
+            "text": "Dacia"
+          },
+          {
+            "text": "Hyundai"
+          },
+          {
+            "text": "Kia"
+          }
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vt097",
+        "text": "Tous les combien un contrôle technique est-il exigé pour une voiture de plus de quatre ans ?",
+        "seconds": 12,
+        "explication": "Le premier contrôle technique est exigé quatre ans après la mise en circulation, puis tous les deux ans.",
+        "choices": [
+          {
+            "text": "Tous les cinq ans"
+          },
+          {
+            "text": "Tous les deux ans"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vt098",
+        "text": "Lesquels de ces ouvrages sont des canaux ?",
+        "seconds": 30,
+        "explication": "Suez, Panama et Corinthe sont des canaux creusés par l'homme ; Gibraltar, Magellan et le Bosphore sont des détroits naturels.",
+        "choices": [
+          {
+            "text": "Magellan"
+          },
+          {
+            "text": "Suez"
+          },
+          {
+            "text": "Panama"
+          },
+          {
+            "text": "Gibraltar"
+          },
+          {
+            "text": "Bosphore"
+          },
+          {
+            "text": "Corinthe"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vt099",
+        "text": "Quelle ville possède le funiculaire qui monte vers le Sacré-Cœur ?",
+        "seconds": 15,
+        "explication": "Le funiculaire de Montmartre, inauguré en 1900, relie le bas de la butte au Sacré-Cœur.",
+        "choices": [
+          {
+            "text": "Marseille"
+          },
+          {
+            "text": "Paris"
+          },
+          {
+            "text": "Lille"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vt100",
+        "text": "Lesquels sont des feux de signalisation tricolores en France ?",
+        "seconds": 30,
+        "explication": "Un feu tricolore français est rouge, orange et vert.",
+        "choices": [
+          {
+            "text": "Violet"
+          },
+          {
+            "text": "Rose"
+          },
+          {
+            "text": "Bleu"
+          },
+          {
+            "text": "Vert"
+          },
+          {
+            "text": "Rouge"
+          },
+          {
+            "text": "Orange"
+          }
+        ],
+        "correct": [
+          3,
+          4,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vt101",
+        "text": "Quelle petite citadine Renault de 1993 a une banquette coulissante ?",
+        "seconds": 20,
+        "explication": "La Twingo, lancée en 1993, est une petite citadine monovolume à la banquette coulissante ; elle a été produite à plusieurs millions d'exemplaires.",
+        "choices": [
+          {
+            "text": "La Mégane"
+          },
+          {
+            "text": "La Twingo"
+          },
+          {
+            "text": "La Clio"
+          },
+          {
+            "text": "La Super 5"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vt102",
+        "text": "Lesquels de ces modèles sont des Peugeot ?",
+        "seconds": 30,
+        "explication": "205, 206 et 504 sont des Peugeot ; Clio, Mégane et Twingo sont des Renault.",
+        "choices": [
+          {
+            "text": "La 206"
+          },
+          {
+            "text": "La Twingo"
+          },
+          {
+            "text": "La 205"
+          },
+          {
+            "text": "La Mégane"
+          },
+          {
+            "text": "La Clio"
+          },
+          {
+            "text": "La 504"
+          }
+        ],
+        "correct": [
+          0,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vt103",
+        "text": "Lesquels de ces appareils sont des avions ?",
+        "seconds": 30,
+        "explication": "Concorde, Boeing 747 et A320 sont des avions ; l'Orient-Express et le Shinkansen sont des trains, le Titanic un paquebot.",
+        "choices": [
+          {
+            "text": "Le Shinkansen"
+          },
+          {
+            "text": "L'Airbus A320"
+          },
+          {
+            "text": "L'Orient-Express"
+          },
+          {
+            "text": "Le Concorde"
+          },
+          {
+            "text": "Le Boeing 747"
+          },
+          {
+            "text": "Le Titanic"
+          }
+        ],
+        "correct": [
+          1,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vt104",
+        "text": "Dans quel pays est née la Coccinelle de Volkswagen ?",
+        "seconds": 15,
+        "explication": "Volkswagen signifie « voiture du peuple ». La Coccinelle, imaginée dans les années 1930 par Ferdinand Porsche, a dépassé les 20 millions d'exemplaires.",
+        "choices": [
+          {
+            "text": "L'Allemagne"
+          },
+          {
+            "text": "L'Autriche"
+          },
+          {
+            "text": "La Suisse"
+          },
+          {
+            "text": "Les États-Unis"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vt105",
+        "text": "Quelle unité mesure la consommation d'une voiture en Europe ?",
+        "seconds": 20,
+        "explication": "La consommation s'exprime en litres pour 100 kilomètres, une mesure que les Américains remplacent par les « miles per gallon ».",
+        "choices": [
+          {
+            "text": "Les kilos par heure"
+          },
+          {
+            "text": "Les chevaux fiscaux"
+          },
+          {
+            "text": "Les litres aux 100 km"
+          },
+          {
+            "text": "Les kilomètres par litre"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "vt106",
+        "text": "Quel est le pays de naissance de la voiture Toyota ?",
+        "seconds": 15,
+        "explication": "Toyota est fondée en 1937 à partir d'une entreprise de métiers à tisser, par Kiichiro Toyoda.",
+        "choices": [
+          {
+            "text": "La Corée du Sud"
+          },
+          {
+            "text": "L'Inde"
+          },
+          {
+            "text": "Le Japon"
+          },
+          {
+            "text": "La Chine"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "vt107",
+        "text": "Quel pays a mis en service le Shinkansen en 1964 ?",
+        "seconds": 15,
+        "explication": "Le premier Shinkansen relie Tokyo à Osaka le 1er octobre 1964, juste avant les Jeux olympiques de Tokyo.",
+        "choices": [
+          {
+            "text": "La Chine"
+          },
+          {
+            "text": "Le Japon"
+          },
+          {
+            "text": "La France"
+          },
+          {
+            "text": "L'Allemagne"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vt108",
+        "text": "Quelle unité de vitesse est utilisée pour les bateaux ?",
+        "seconds": 15,
+        "explication": "Un nœud vaut un mille marin par heure, soit environ 1,85 km/h.",
+        "choices": [
+          {
+            "text": "Le tonneau"
+          },
+          {
+            "text": "Le mille"
+          },
+          {
+            "text": "La brasse"
+          },
+          {
+            "text": "Le nœud"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "vt109",
+        "text": "Quel équipement gonfle lors d'un choc pour protéger les occupants ?",
+        "seconds": 20,
+        "explication": "L'airbag se déploie en quelques millisecondes ; il complète la ceinture de sécurité, qui doit toujours être bouclée.",
+        "choices": [
+          {
+            "text": "L'airbag"
+          },
+          {
+            "text": "Le pare-chocs"
+          },
+          {
+            "text": "L'embrayage"
+          },
+          {
+            "text": "L'appui-tête"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vt110",
+        "text": "Quelle marque de voitures utilise une mascotte appelée « Spirit of Ecstasy » ?",
+        "seconds": 20,
+        "explication": "La petite statuette en forme de femme penchée au vent orne le capot des Rolls-Royce depuis 1911.",
+        "choices": [
+          {
+            "text": "Rolls-Royce"
+          },
+          {
+            "text": "Bentley"
+          },
+          {
+            "text": "Cadillac"
+          },
+          {
+            "text": "Jaguar"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vt111",
+        "text": "Lesquels de ces modèles sont des Renault ?",
+        "seconds": 30,
+        "explication": "4L, Twingo et Clio sont des Renault ; 205 est une Peugeot, 2 CV une Citroën, Panda une Fiat.",
+        "choices": [
+          {
+            "text": "La 2 CV"
+          },
+          {
+            "text": "La 205"
+          },
+          {
+            "text": "La Clio"
+          },
+          {
+            "text": "La 4L"
+          },
+          {
+            "text": "La Twingo"
+          },
+          {
+            "text": "La Panda"
+          }
+        ],
+        "correct": [
+          2,
+          3,
+          4
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vt112",
+        "text": "Quel animal est le symbole de Lamborghini ?",
+        "seconds": 15,
+        "explication": "Ferruccio Lamborghini, né sous le signe du Taureau, a choisi cet animal ; plusieurs modèles portent des noms de taureaux de corrida.",
+        "choices": [
+          {
+            "text": "Un cheval"
+          },
+          {
+            "text": "Un lion"
+          },
+          {
+            "text": "Un taureau"
+          },
+          {
+            "text": "Un loup"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "vt113",
+        "text": "Quel instrument du tableau de bord indique la vitesse du moteur ?",
+        "seconds": 20,
+        "explication": "Le compte-tours indique la vitesse de rotation du moteur en tours par minute, qu'on garde dans la zone verte.",
+        "choices": [
+          {
+            "text": "Le compteur kilométrique"
+          },
+          {
+            "text": "Le thermomètre"
+          },
+          {
+            "text": "La jauge à essence"
+          },
+          {
+            "text": "Le compte-tours"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "vt114",
+        "text": "Quelle ville est célèbre pour ses « black cabs » ?",
+        "seconds": 15,
+        "explication": "Les black cabs londoniens sont conduits par des chauffeurs qui ont passé « The Knowledge », une épreuve de mémoire sur les rues de la ville.",
+        "choices": [
+          {
+            "text": "Édimbourg"
+          },
+          {
+            "text": "Londres"
+          },
+          {
+            "text": "Manchester"
+          },
+          {
+            "text": "Dublin"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vt115",
+        "text": "Quelle forme a un panneau « Cédez le passage » ?",
+        "seconds": 15,
+        "explication": "Le triangle pointe en bas à bordure rouge indique qu'il faut laisser passer les véhicules prioritaires.",
+        "choices": [
+          {
+            "text": "Un cercle"
+          },
+          {
+            "text": "Un losange"
+          },
+          {
+            "text": "Un triangle pointe en bas"
+          },
+          {
+            "text": "Un triangle pointe en haut"
+          }
+        ],
+        "correct": [
+          2
+        ]
+      },
+      {
+        "id": "vt116",
+        "text": "Quel mot est le signal de détresse radio d'un avion ?",
+        "seconds": 15,
+        "explication": "« Mayday » vient du français « m'aider » ; il est répété trois fois en cas de détresse grave.",
+        "choices": [
+          {
+            "text": "Mayday"
+          },
+          {
+            "text": "Stop"
+          },
+          {
+            "text": "Alerte"
+          },
+          {
+            "text": "Help"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vt117",
+        "text": "Quel animal est le symbole de Ferrari ?",
+        "seconds": 20,
+        "explication": "Le cheval cabré (« cavallino rampante ») était l'emblème de l'aviateur Francesco Baracca, dont la mère l'a offert à Enzo Ferrari.",
+        "choices": [
+          {
+            "text": "Un taureau"
+          },
+          {
+            "text": "Un cheval cabré"
+          },
+          {
+            "text": "Un lion"
+          },
+          {
+            "text": "Un aigle"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vt118",
+        "text": "Que signifie TGV ?",
+        "seconds": 15,
+        "explication": "Le TGV est mis en service en 1981 entre Paris et Lyon, et son nom est repris pour les lignes LGV.",
+        "choices": [
+          {
+            "text": "Train grand voyageur"
+          },
+          {
+            "text": "Trajet grande vitesse"
+          },
+          {
+            "text": "Transport grande vitesse"
+          },
+          {
+            "text": "Train à grande vitesse"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      },
+      {
+        "id": "vt119",
+        "text": "Quelle est la vitesse maximale autorisée en agglomération en France, en général ?",
+        "seconds": 20,
+        "explication": "Elle est en général de 50 km/h en agglomération, mais de nombreuses communes sont passées à 30 km/h.",
+        "choices": [
+          {
+            "text": "90 km/h"
+          },
+          {
+            "text": "50 km/h"
+          },
+          {
+            "text": "70 km/h"
+          },
+          {
+            "text": "30 km/h"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vt120",
+        "text": "Quel animal figure sur le logo de Peugeot ?",
+        "seconds": 15,
+        "explication": "Le lion de Peugeot, apparu au XIXe siècle, rappelait à l'origine la solidité des lames de scies fabriquées par la famille.",
+        "choices": [
+          {
+            "text": "Un léopard"
+          },
+          {
+            "text": "Un taureau"
+          },
+          {
+            "text": "Un cheval"
+          },
+          {
+            "text": "Un lion"
+          }
+        ],
+        "correct": [
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vrai-ou-faux",
+    "name": "Vrai ou faux",
+    "emoji": "✅",
+    "hue": 175,
+    "category": "Populaires",
+    "questions": [
+      {
+        "id": "vf001",
+        "text": "Lesquelles de ces affirmations sont vraies ?",
+        "seconds": 25,
+        "explication": "Le violon a quatre cordes et le piano des touches ; la guitare classique en a six, la flûte est un instrument à vent.",
+        "choices": [
+          {
+            "text": "Une guitare a huit cordes"
+          },
+          {
+            "text": "Une flûte a des cordes"
+          },
+          {
+            "text": "Un piano a des touches"
+          },
+          {
+            "text": "Un violon a quatre cordes"
+          }
+        ],
+        "correct": [
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vf002",
+        "text": "Lesquelles de ces affirmations sont vraies ?",
+        "seconds": 25,
+        "explication": "L'Everest est dans l'Himalaya et le Kilimandjaro en Tanzanie ; le mont Blanc est dans les Alpes, l'Aconcagua en Argentine.",
+        "choices": [
+          {
+            "text": "L'Aconcagua est en Europe"
+          },
+          {
+            "text": "L'Everest est dans l'Himalaya"
+          },
+          {
+            "text": "Le Kilimandjaro : Tanzanie"
+          },
+          {
+            "text": "Le mont Blanc est en Asie"
+          }
+        ],
+        "correct": [
+          1,
+          2
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vf003",
+        "text": "Un match de rugby oppose deux équipes de 15 joueurs.",
+        "seconds": 10,
+        "explication": "Au rugby à XV, chaque équipe aligne quinze joueurs, contre sept au rugby à VII.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf004",
+        "text": "La Seine traverse la ville de Lyon.",
+        "seconds": 10,
+        "explication": "Lyon est traversée par le Rhône et la Saône ; la Seine passe à Paris et à Rouen.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf005",
+        "text": "Le diamant est un cristal de carbone.",
+        "seconds": 10,
+        "explication": "Le diamant est du carbone pur, aux atomes arrangés en cristal très dur.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf006",
+        "text": "Le sucre blanc est fabriqué uniquement à partir de la canne à sucre.",
+        "seconds": 10,
+        "explication": "On extrait aussi du sucre de la betterave sucrière, surtout en Europe, notamment en France.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf007",
+        "text": "L'or est plus léger que l'aluminium.",
+        "seconds": 10,
+        "explication": "L'or est très dense, bien plus lourd que l'aluminium à volume égal.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf008",
+        "text": "Lesquelles de ces affirmations sont vraies ?",
+        "seconds": 25,
+        "explication": "Le thon est un poisson et la tortue un reptile ; la grenouille est un amphibien et le crabe un crustacé.",
+        "choices": [
+          {
+            "text": "Le thon est un poisson"
+          },
+          {
+            "text": "Le crabe est un poisson"
+          },
+          {
+            "text": "La grenouille est un reptile"
+          },
+          {
+            "text": "La tortue est un reptile"
+          }
+        ],
+        "correct": [
+          0,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vf009",
+        "text": "Les crocodiles sont des reptiles.",
+        "seconds": 10,
+        "explication": "Les crocodiles, comme les lézards, les serpents et les tortues, sont des reptiles.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf010",
+        "text": "Le TGV est un train à grande vitesse français.",
+        "seconds": 10,
+        "explication": "Le TGV, « train à grande vitesse », est mis en service en 1981 entre Paris et Lyon.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf011",
+        "text": "Les montgolfières utilisent de l'air chaud.",
+        "seconds": 10,
+        "explication": "L'air chaud est moins dense que l'air froid : il fait s'élever le ballon.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf012",
+        "text": "Lesquelles de ces affirmations sont vraies ?",
+        "seconds": 25,
+        "explication": "Le Québec est francophone et le Mexique hispanophone ; au Brésil on parle portugais.",
+        "choices": [
+          {
+            "text": "On parle espagnol au Mexique"
+          },
+          {
+            "text": "On parle anglais au Brésil"
+          },
+          {
+            "text": "On parle allemand en Chine"
+          },
+          {
+            "text": "On parle français au Québec"
+          }
+        ],
+        "correct": [
+          0,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vf013",
+        "text": "Les dinosaures ont vécu en même temps que les premiers humains.",
+        "seconds": 10,
+        "explication": "Les dinosaures non aviens ont disparu il y a environ 66 millions d'années, bien avant l'apparition d'Homo sapiens.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf014",
+        "text": "La Statue de la Liberté se trouve à Los Angeles.",
+        "seconds": 10,
+        "explication": "Elle se trouve à New York, sur Liberty Island, à l'entrée du port.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf015",
+        "text": "Wi-Fi veut dire « Wireless Fidelity » par définition officielle.",
+        "seconds": 10,
+        "explication": "« Wi-Fi » est un nom commercial ; l'expression « Wireless Fidelity » n'a jamais été sa définition officielle.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf016",
+        "text": "Une pieuvre possède huit tentacules.",
+        "seconds": 10,
+        "explication": "Elle a huit bras ; les seiches et calmars ont en plus deux tentacules.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf017",
+        "text": "Saturne est entourée d'anneaux.",
+        "seconds": 10,
+        "explication": "Les anneaux de Saturne sont faits de glace et de roches, mais Jupiter, Uranus et Neptune en ont aussi, de plus ténus.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf018",
+        "text": "Les pommes de terre viennent d'Asie.",
+        "seconds": 10,
+        "explication": "La pomme de terre est originaire des Andes, en Amérique du Sud, et a été introduite en Europe au XVIe siècle.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf019",
+        "text": "Lesquelles de ces affirmations sont vraies ?",
+        "seconds": 25,
+        "explication": "Le café contient de la caféine et le chocolat se fait avec du cacao ; le lait de vache est animal, le pain se fait avec de la farine.",
+        "choices": [
+          {
+            "text": "Le pain se fait sans farine"
+          },
+          {
+            "text": "Le café contient de la caféine"
+          },
+          {
+            "text": "Le chocolat vient du cacao"
+          },
+          {
+            "text": "Le lait vient du soja"
+          }
+        ],
+        "correct": [
+          1,
+          2
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vf020",
+        "text": "Une tomate est un légume au sens botanique.",
+        "seconds": 10,
+        "explication": "En botanique, la tomate est un fruit, car elle contient des graines ; en cuisine, on la traite comme un légume.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf021",
+        "text": "La devise de la France est « Liberté, Égalité, Fraternité ».",
+        "seconds": 10,
+        "explication": "Cette devise date de la Révolution et est inscrite dans la Constitution.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf022",
+        "text": "Marseille se trouve sur la côte atlantique.",
+        "seconds": 10,
+        "explication": "Marseille est sur la Méditerranée, dans le sud-est du pays.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf023",
+        "text": "Homère est l'auteur de « L'Odyssée ».",
+        "seconds": 10,
+        "explication": "L'Odyssée est attribuée à Homère, comme l'Iliade, dans la Grèce antique.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf024",
+        "text": "L'Arc de triomphe est situé place de la Concorde.",
+        "seconds": 10,
+        "explication": "Il est place Charles-de-Gaulle, au bout des Champs-Élysées ; la Concorde a l'obélisque.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf025",
+        "text": "Un volcan en éruption rejette de la lave.",
+        "seconds": 10,
+        "explication": "La lave est du magma qui arrive à la surface lors d'une éruption.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf026",
+        "text": "Usain Bolt détient le record du monde du 100 mètres.",
+        "seconds": 10,
+        "explication": "Usain Bolt a couru le 100 m en 9 s 58 en 2009, et ce record tient toujours.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf027",
+        "text": "Le tonnerre est la cause de l'éclair.",
+        "seconds": 10,
+        "explication": "C'est l'inverse : l'éclair est la décharge électrique, et le tonnerre est le bruit qui le suit.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf028",
+        "text": "Lesquelles de ces affirmations sont vraies ?",
+        "seconds": 25,
+        "explication": "Un kilo = 1 000 g et une heure = 60 min ; un mètre fait 100 cm et un litre 1 000 mL.",
+        "choices": [
+          {
+            "text": "Un mètre vaut 10 cm"
+          },
+          {
+            "text": "Un litre vaut 10 millilitres"
+          },
+          {
+            "text": "Une heure vaut 60 minutes"
+          },
+          {
+            "text": "Un kilo vaut 1 000 grammes"
+          }
+        ],
+        "correct": [
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vf029",
+        "text": "Le son se propage dans le vide.",
+        "seconds": 10,
+        "explication": "Le son a besoin d'un milieu matériel (air, eau, solide) pour se propager ; il n'existe pas dans le vide de l'espace.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf030",
+        "text": "Lesquelles de ces affirmations sont vraies ?",
+        "seconds": 25,
+        "explication": "Botaniquement, la tomate est un fruit et le blé une céréale ; la carotte est une racine, le riz une céréale.",
+        "choices": [
+          {
+            "text": "Le riz est un légume"
+          },
+          {
+            "text": "La tomate est un fruit"
+          },
+          {
+            "text": "La carotte est un fruit"
+          },
+          {
+            "text": "Le blé est une céréale"
+          }
+        ],
+        "correct": [
+          1,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vf031",
+        "text": "L'aluminium est un métal que l'on peut recycler indéfiniment.",
+        "seconds": 10,
+        "explication": "L'aluminium peut être refondu sans perte de qualité, ce qui économise 95 % de l'énergie de production.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf032",
+        "text": "Les éléphants sont les plus grands animaux terrestres.",
+        "seconds": 10,
+        "explication": "L'éléphant d'Afrique est le plus grand animal terrestre, avec jusqu'à 6 tonnes.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf033",
+        "text": "Lesquelles de ces affirmations sont vraies ?",
+        "seconds": 30,
+        "explication": "Triangle, cube et carré sont corrects ; un hexagone a six côtés, un pentagone cinq et un cercle n'a pas d'angle.",
+        "choices": [
+          {
+            "text": "Un hexagone a cinq côtés"
+          },
+          {
+            "text": "Un carré a quatre côtés"
+          },
+          {
+            "text": "Un cube a six faces"
+          },
+          {
+            "text": "Un cercle a des angles"
+          },
+          {
+            "text": "Un pentagone a huit côtés"
+          },
+          {
+            "text": "Un triangle a trois côtés"
+          }
+        ],
+        "correct": [
+          1,
+          2,
+          5
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vf034",
+        "text": "Le fromage de chèvre est fait avec du lait de vache.",
+        "seconds": 10,
+        "explication": "Le fromage de chèvre est fait avec du lait de chèvre, comme son nom l'indique.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf035",
+        "text": "Un papillon passe par un stade de chenille.",
+        "seconds": 10,
+        "explication": "Le papillon est un insecte à métamorphose complète : œuf, chenille, chrysalide, adulte.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf036",
+        "text": "Paris est la capitale de la France depuis toujours.",
+        "seconds": 10,
+        "explication": "Paris n'a pas toujours été la capitale du royaume : par exemple, Versailles a accueilli la cour de 1682 à 1789.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf037",
+        "text": "Lesquelles de ces affirmations sont vraies ?",
+        "seconds": 25,
+        "explication": "Le cœur pompe le sang et les poumons assurent la respiration ; les reins filtrent le sang et le foie ne le pompe pas.",
+        "choices": [
+          {
+            "text": "Les poumons servent à respirer"
+          },
+          {
+            "text": "Le foie pompe le sang"
+          },
+          {
+            "text": "Les reins servent à voir"
+          },
+          {
+            "text": "Le cœur pompe le sang"
+          }
+        ],
+        "correct": [
+          0,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vf038",
+        "text": "La Corse est une île française.",
+        "seconds": 10,
+        "explication": "La Corse est une collectivité territoriale française de Méditerranée.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf039",
+        "text": "La France compte plus de 60 millions d'habitants.",
+        "seconds": 10,
+        "explication": "La population française dépasse 68 millions d'habitants en France, outre-mer compris.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf040",
+        "text": "Les gondoles sont des bateaux typiques de Venise.",
+        "seconds": 10,
+        "explication": "Les gondoles, bateaux à fond plat, sillonnent les canaux de Venise.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf041",
+        "text": "Le miel ne se périme pas.",
+        "seconds": 10,
+        "explication": "Le miel, très peu humide et acide, se conserve des années ; on en a retrouvé de comestible dans des tombes égyptiennes.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf042",
+        "text": "La température de congélation de l'eau est de 100 °C.",
+        "seconds": 10,
+        "explication": "L'eau gèle à 0 °C et bout à 100 °C au niveau de la mer.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf043",
+        "text": "Au Scrabble, un jeton joker remplace n'importe quelle lettre.",
+        "seconds": 10,
+        "explication": "Le joker (jeton blanc) peut prendre la valeur de n'importe quelle lettre mais ne rapporte aucun point.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf044",
+        "text": "Les koalas sont des ours.",
+        "seconds": 10,
+        "explication": "Le koala est un marsupial et non un ours, même s'il est souvent appelé « ours » en anglais.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf045",
+        "text": "Les pâtes carbonara sont traditionnellement faites avec de la crème fraîche.",
+        "seconds": 12,
+        "explication": "La recette traditionnelle romaine utilise des œufs, du pecorino et du guanciale, sans crème.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf046",
+        "text": "La flûte traversière est un instrument à cordes.",
+        "seconds": 10,
+        "explication": "C'est un instrument à vent de la famille des bois.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf047",
+        "text": "Lesquelles de ces affirmations sont vraies ?",
+        "seconds": 25,
+        "explication": "L'or et le fer sont des métaux, et le fer est attiré par un aimant ; le verre et le bois n'en sont pas.",
+        "choices": [
+          {
+            "text": "Le verre est un métal"
+          },
+          {
+            "text": "Le fer est magnétique"
+          },
+          {
+            "text": "Le bois est un métal"
+          },
+          {
+            "text": "L'or est un métal"
+          }
+        ],
+        "correct": [
+          1,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vf048",
+        "text": "Le Canada a pour capitale Toronto.",
+        "seconds": 10,
+        "explication": "La capitale du Canada est Ottawa ; Toronto est la plus grande ville du pays.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf049",
+        "text": "Les poissons rouges ont une mémoire de trois secondes.",
+        "seconds": 10,
+        "explication": "C'est un mythe : des études montrent que les poissons rouges se souviennent d'événements pendant des mois.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf050",
+        "text": "Lesquelles de ces affirmations sont vraies ?",
+        "seconds": 25,
+        "explication": "Mozart était compositeur et Picasso peintre ; Beethoven composait et Molière écrivait des pièces de théâtre.",
+        "choices": [
+          {
+            "text": "Picasso était peintre"
+          },
+          {
+            "text": "Beethoven était peintre"
+          },
+          {
+            "text": "Mozart était compositeur"
+          },
+          {
+            "text": "Molière était compositeur"
+          }
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vf051",
+        "text": "Napoléon était très petit pour son époque.",
+        "seconds": 10,
+        "explication": "Napoléon mesurait environ 1,69 m, une taille tout à fait moyenne pour un Français de son époque ; le mythe vient d'une confusion entre unités.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf052",
+        "text": "Les Vikings portaient des casques à cornes pendant les combats.",
+        "seconds": 10,
+        "explication": "Aucune source archéologique ne prouve que les Vikings portaient des casques à cornes ; l'image date du XIXe siècle.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf053",
+        "text": "Les humains n'utilisent que 10 % de leur cerveau.",
+        "seconds": 10,
+        "explication": "C'est un mythe : les imageries cérébrales montrent que toutes les zones du cerveau sont utilisées, même si ce n'est pas en même temps.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf054",
+        "text": "« Les Trois Mousquetaires » est un roman de Victor Hugo.",
+        "seconds": 10,
+        "explication": "Il est d'Alexandre Dumas, publié en 1844.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf055",
+        "text": "Un orchestre symphonique se dirige sans chef.",
+        "seconds": 10,
+        "explication": "L'orchestre symphonique est mené par un chef d'orchestre, qui coordonne les musiciens.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf056",
+        "text": "Les tomates viennent d'Amérique.",
+        "seconds": 10,
+        "explication": "La tomate est originaire d'Amérique, et fut introduite en Europe au XVIe siècle après la conquête espagnole.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf057",
+        "text": "Un but au football peut être marqué de la main sans faute.",
+        "seconds": 10,
+        "explication": "Marquer de la main est interdit, sauf pour le gardien dans sa surface ; le but est annulé.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf058",
+        "text": "Les 24 Heures du Mans sont une course de cyclisme.",
+        "seconds": 10,
+        "explication": "C'est une course d'endurance automobile qui se déroule dans la Sarthe.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf059",
+        "text": "Une araignée a huit pattes.",
+        "seconds": 10,
+        "explication": "Les araignées sont des arachnides et possèdent quatre paires de pattes.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf060",
+        "text": "La tour Eiffel a été construite pour l'Exposition universelle de 1889.",
+        "seconds": 10,
+        "explication": "Gustave Eiffel l'a édifiée pour l'Exposition universelle de 1889, marquant le centenaire de la Révolution.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf061",
+        "text": "Lesquelles de ces affirmations sont vraies ?",
+        "seconds": 25,
+        "explication": "Tintin est reporter, Astérix est gaulois ; Lucky Luke est un cow-boy et Mickey une souris.",
+        "choices": [
+          {
+            "text": "Tintin est un reporter"
+          },
+          {
+            "text": "Lucky Luke est un pirate"
+          },
+          {
+            "text": "Mickey est un chat"
+          },
+          {
+            "text": "Astérix est un Gaulois"
+          }
+        ],
+        "correct": [
+          0,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vf062",
+        "text": "Lesquelles de ces affirmations sont vraies ?",
+        "seconds": 25,
+        "explication": "Madrid est la capitale de l'Espagne et Lisbonne celle du Portugal ; Rome est en Italie et Berlin en Allemagne.",
+        "choices": [
+          {
+            "text": "Madrid est en Espagne"
+          },
+          {
+            "text": "Lisbonne est au Portugal"
+          },
+          {
+            "text": "Rome est en France"
+          },
+          {
+            "text": "Berlin est en Autriche"
+          }
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vf063",
+        "text": "Le saxophone est un instrument à vent.",
+        "seconds": 10,
+        "explication": "Le saxophone est un instrument à vent à anche simple, inventé par Adolphe Sax.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf064",
+        "text": "Le Danube traverse plusieurs capitales européennes.",
+        "seconds": 10,
+        "explication": "Le Danube passe à Vienne, Bratislava, Budapest et Belgrade, le fleuve qui traverse le plus de capitales.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf065",
+        "text": "Lesquelles de ces affirmations sont vraies ?",
+        "seconds": 25,
+        "explication": "Un adulte a 32 dents (dents de sagesse comprises) et le fémur est l'os de la cuisse ; le tibia est dans la jambe.",
+        "choices": [
+          {
+            "text": "Le tibia est dans le bras"
+          },
+          {
+            "text": "Un adulte a 20 dents"
+          },
+          {
+            "text": "Le fémur est dans la cuisse"
+          },
+          {
+            "text": "Un adulte a 32 dents"
+          }
+        ],
+        "correct": [
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vf066",
+        "text": "Lesquelles de ces affirmations sont vraies ?",
+        "seconds": 25,
+        "explication": "Le Nil coule en Afrique et l'Amazone en Amérique du Sud ; le Danube est européen et le Rhône traverse la Suisse et la France.",
+        "choices": [
+          {
+            "text": "Le Danube est en Asie"
+          },
+          {
+            "text": "L'Amazone : Amérique du Sud"
+          },
+          {
+            "text": "Le Rhône est en Italie"
+          },
+          {
+            "text": "Le Nil est en Afrique"
+          }
+        ],
+        "correct": [
+          1,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vf067",
+        "text": "Cléopâtre vivait à l'époque de la construction des grandes pyramides de Gizeh.",
+        "seconds": 12,
+        "explication": "Les pyramides de Gizeh datent d'environ 2500 av. J.-C. ; Cléopâtre a vécu vers 50 av. J.-C., plus près de nous que des pyramides.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf068",
+        "text": "Shakespeare a écrit « Hamlet ».",
+        "seconds": 10,
+        "explication": "« Hamlet » est une tragédie de William Shakespeare écrite vers 1600.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf069",
+        "text": "Un avion a besoin d'air pour voler.",
+        "seconds": 10,
+        "explication": "Les ailes d'un avion créent de la portance grâce à l'air qui s'écoule autour d'elles.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf070",
+        "text": "La mer Morte est la plus salée de toutes les mers du monde.",
+        "seconds": 10,
+        "explication": "La mer Morte, très salée, permet de flotter sans effort.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf071",
+        "text": "Lesquelles de ces affirmations sont vraies ?",
+        "seconds": 25,
+        "explication": "Les abeilles font le miel, les vers à soie la soie ; fourmis et coccinelles n'en produisent pas.",
+        "choices": [
+          {
+            "text": "La fourmi file la soie"
+          },
+          {
+            "text": "La coccinelle fait du miel"
+          },
+          {
+            "text": "Les abeilles font du miel"
+          },
+          {
+            "text": "Le ver à soie file la soie"
+          }
+        ],
+        "correct": [
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vf072",
+        "text": "L'eau est composée d'hydrogène et d'oxygène.",
+        "seconds": 10,
+        "explication": "Une molécule d'eau (H₂O) associe deux atomes d'hydrogène et un atome d'oxygène.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf073",
+        "text": "Les baleines sont des poissons.",
+        "seconds": 10,
+        "explication": "Les baleines sont des mammifères : elles respirent de l'air avec des poumons et allaitent leurs petits.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf074",
+        "text": "Un tsunami est provoqué par le vent.",
+        "seconds": 10,
+        "explication": "Un tsunami est généralement causé par un séisme sous-marin ou un glissement de terrain, pas par le vent.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf075",
+        "text": "Le Japon est un archipel.",
+        "seconds": 10,
+        "explication": "Le Japon est formé de quatre grandes îles (Honshu, Hokkaido, Kyushu, Shikoku) et de milliers d'îlots.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf076",
+        "text": "Le caméléon change de couleur uniquement pour se camoufler.",
+        "seconds": 10,
+        "explication": "Il change de couleur aussi en fonction de son humeur, de la température et pour communiquer.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf077",
+        "text": "Lesquelles de ces affirmations sont vraies ?",
+        "seconds": 25,
+        "explication": "Gizeh est en Égypte et la Grande Muraille en Chine ; le Colisée est à Rome et Machu Picchu au Pérou.",
+        "choices": [
+          {
+            "text": "Le Colisée est en Grèce"
+          },
+          {
+            "text": "La Grande Muraille : Chine"
+          },
+          {
+            "text": "Machu Picchu est au Mexique"
+          },
+          {
+            "text": "Gizeh est en Égypte"
+          }
+        ],
+        "correct": [
+          1,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vf078",
+        "text": "Christophe Colomb est arrivé en Amérique en 1492.",
+        "seconds": 10,
+        "explication": "Colomb débarque aux Bahamas le 12 octobre 1492, en cherchant une route vers les Indes.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf079",
+        "text": "Les forêts produisent de l'oxygène grâce à la photosynthèse.",
+        "seconds": 10,
+        "explication": "Les plantes absorbent du CO₂ et rejettent de l'oxygène lors de la photosynthèse.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf080",
+        "text": "Léonard de Vinci a peint « La Nuit étoilée ».",
+        "seconds": 10,
+        "explication": "« La Nuit étoilée » est de Vincent van Gogh, peinte en 1889 ; Léonard de Vinci est le peintre de La Joconde.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf081",
+        "text": "La baguette est une spécialité de pain française.",
+        "seconds": 10,
+        "explication": "La baguette est devenue emblématique de la France et fait partie de son patrimoine immatériel Unesco depuis 2022.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf082",
+        "text": "Le verre est fabriqué à partir de sable.",
+        "seconds": 10,
+        "explication": "On fabrique le verre en faisant fondre du sable (silice) avec d'autres matières à très haute température.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf083",
+        "text": "Lesquelles de ces affirmations sont vraies ?",
+        "seconds": 25,
+        "explication": "Napoléon fut empereur des Français et Louis XIV le Roi-Soleil ; Charlemagne était roi des Francs, Louis XVI roi de France.",
+        "choices": [
+          {
+            "text": "Napoléon était empereur"
+          },
+          {
+            "text": "Louis XVI était empereur"
+          },
+          {
+            "text": "Louis XIV était roi"
+          },
+          {
+            "text": "Charlemagne était pharaon"
+          }
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vf084",
+        "text": "Le piano est un instrument à cordes frappées.",
+        "seconds": 10,
+        "explication": "Les marteaux du piano frappent des cordes, d'où le classement parmi les instruments à cordes frappées.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf085",
+        "text": "Le mont Everest est plus haut que le Kilimandjaro.",
+        "seconds": 10,
+        "explication": "L'Everest culmine à environ 8 850 m, le Kilimandjaro à environ 5 900 m.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf086",
+        "text": "Les arcs-en-ciel apparaissent quand il pleut et que le soleil brille.",
+        "seconds": 10,
+        "explication": "Les gouttes de pluie décomposent la lumière blanche du soleil en ses couleurs.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf087",
+        "text": "Une araignée est un insecte.",
+        "seconds": 10,
+        "explication": "Les araignées sont des arachnides à huit pattes, alors que les insectes en ont six.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf088",
+        "text": "Le papier est fabriqué à partir de fibres de bois.",
+        "seconds": 10,
+        "explication": "Le papier est le plus souvent fabriqué avec de la pâte de bois, mais aussi du papier recyclé.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf089",
+        "text": "Un ballon de rugby est parfaitement sphérique.",
+        "seconds": 10,
+        "explication": "Il est ovale, ce qui lui donne des rebonds irréguliers.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf090",
+        "text": "Le cheval de Troie était un cadeau des Grecs aux Troyens.",
+        "seconds": 10,
+        "explication": "Selon l'Iliade et l'Énéide, les Grecs ont offert un immense cheval de bois, qui cachait des soldats.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf091",
+        "text": "La Bretagne est la région la plus à l'est de France.",
+        "seconds": 10,
+        "explication": "La Bretagne est à l'ouest ; la région la plus à l'est de France est l'Alsace.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf092",
+        "text": "Londres est traversée par la Tamise.",
+        "seconds": 10,
+        "explication": "La Tamise traverse la capitale britannique d'ouest en est.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf093",
+        "text": "Le piano a 88 touches.",
+        "seconds": 10,
+        "explication": "Un piano standard compte 52 touches blanches et 36 noires, soit 88 touches.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf094",
+        "text": "Les oiseaux descendent des dinosaures.",
+        "seconds": 10,
+        "explication": "Les oiseaux sont les descendants des dinosaures théropodes, une idée largement admise par les paléontologues.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf095",
+        "text": "Un cheval dort uniquement allongé.",
+        "seconds": 10,
+        "explication": "Les chevaux peuvent dormir debout grâce à un système de blocage des articulations de leurs pattes.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf096",
+        "text": "Un sous-marin ne peut pas descendre sous 10 mètres.",
+        "seconds": 10,
+        "explication": "Les sous-marins militaires peuvent atteindre plusieurs centaines de mètres de profondeur.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf097",
+        "text": "La lumière va plus vite que le son.",
+        "seconds": 10,
+        "explication": "La lumière voyage à environ 300 000 km/s, contre environ 340 m/s pour le son dans l'air ; d'où l'éclair avant le tonnerre.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf098",
+        "text": "« Don Quichotte » est un roman espagnol.",
+        "seconds": 10,
+        "explication": "Le roman de Miguel de Cervantès a été publié en 1605 et 1615.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf099",
+        "text": "Un hexagone a huit côtés.",
+        "seconds": 10,
+        "explication": "Un hexagone a six côtés ; un polygone à huit côtés est un octogone.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf100",
+        "text": "La Marseillaise est l'hymne national de la France.",
+        "seconds": 10,
+        "explication": "La Marseillaise est l'hymne officiel, composé en 1792 par Rouget de Lisle.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf101",
+        "text": "Lesquelles de ces affirmations sont vraies ?",
+        "seconds": 25,
+        "explication": "La girafe broute des feuilles, le lion mange de la viande ; la vache ne mange pas de viande.",
+        "choices": [
+          {
+            "text": "Le lion est carnivore"
+          },
+          {
+            "text": "La girafe est herbivore"
+          },
+          {
+            "text": "Le lion est herbivore"
+          },
+          {
+            "text": "La vache est carnivore"
+          }
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vf102",
+        "text": "L'Italie a la forme d'une botte.",
+        "seconds": 10,
+        "explication": "La péninsule italienne ressemble à une botte, avec la Sicile comme « ballon ».",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf103",
+        "text": "Les échecs se jouent sur un plateau de 100 cases.",
+        "seconds": 10,
+        "explication": "L'échiquier compte 64 cases, 8 × 8 ; les dames internationales se jouent sur 100 cases.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf104",
+        "text": "Lesquelles de ces affirmations sont vraies ?",
+        "seconds": 25,
+        "explication": "Mars est une planète tellurique et Jupiter une géante gazeuse ; Mercure est la plus petite, Vénus n'est pas une étoile.",
+        "choices": [
+          {
+            "text": "Mercure est la plus grande"
+          },
+          {
+            "text": "Jupiter est une géante gazeuse"
+          },
+          {
+            "text": "Vénus est une étoile"
+          },
+          {
+            "text": "Mars est une planète"
+          }
+        ],
+        "correct": [
+          1,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vf105",
+        "text": "Les étoiles filantes sont des étoiles qui tombent.",
+        "seconds": 10,
+        "explication": "Ce sont des météoroïdes qui brûlent dans l'atmosphère ; les étoiles, elles, sont lointaines et immenses.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf106",
+        "text": "La Voie lactée est notre galaxie.",
+        "seconds": 10,
+        "explication": "Le Système solaire est situé dans la Voie lactée, une galaxie spirale.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf107",
+        "text": "La Russie est le pays le plus étendu du monde.",
+        "seconds": 10,
+        "explication": "Avec environ 17 millions de km², la Russie est le plus grand pays du monde par la superficie.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf108",
+        "text": "Les voitures électriques n'ont pas de moteur thermique.",
+        "seconds": 10,
+        "explication": "Une voiture 100 % électrique a un moteur électrique, alimenté par une batterie, sans moteur à essence ou diesel.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf109",
+        "text": "Lesquelles de ces affirmations sont vraies ?",
+        "seconds": 25,
+        "explication": "Un e-mail est un message numérique et Internet un réseau mondial ; le Wi-Fi est sans fil, le clavier sert à saisir du texte.",
+        "choices": [
+          {
+            "text": "Internet est mondial"
+          },
+          {
+            "text": "Un clavier diffuse du son"
+          },
+          {
+            "text": "Le Wi-Fi nécessite un fil"
+          },
+          {
+            "text": "Un e-mail est un message"
+          }
+        ],
+        "correct": [
+          0,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vf110",
+        "text": "Un trou noir émet beaucoup de lumière.",
+        "seconds": 10,
+        "explication": "La gravité d'un trou noir est si forte que même la lumière ne peut s'en échapper.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf111",
+        "text": "L'Égypte est traversée par le Nil.",
+        "seconds": 10,
+        "explication": "Le Nil traverse l'Égypte du sud au nord jusqu'à la Méditerranée, où il forme un delta.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf112",
+        "text": "Lesquelles de ces affirmations sont vraies ?",
+        "seconds": 25,
+        "explication": "Les manchots vivent dans l'hémisphère Sud et les kangourous en Australie ; l'ours blanc est arctique et le lion africain.",
+        "choices": [
+          {
+            "text": "Le manchot vit au pôle Sud"
+          },
+          {
+            "text": "Le kangourou vit en Australie"
+          },
+          {
+            "text": "L'ours blanc vit au pôle Sud"
+          },
+          {
+            "text": "Le lion vit en Amazonie"
+          }
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vf113",
+        "text": "La foudre frappe toujours les mêmes endroits.",
+        "seconds": 10,
+        "explication": "Un même lieu peut être touché plusieurs fois, mais ce n'est pas une règle ; la foudre cherche les points hauts.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf114",
+        "text": "Le ciel est bleu parce qu'il reflète la mer.",
+        "seconds": 10,
+        "explication": "Le ciel est bleu parce que l'atmosphère diffuse davantage la lumière bleue du Soleil que les autres couleurs.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf115",
+        "text": "Les poumons sont situés dans le ventre.",
+        "seconds": 10,
+        "explication": "Les poumons sont dans la cage thoracique, au-dessus du diaphragme, et non dans l'abdomen.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf116",
+        "text": "Les carottes améliorent la vision nocturne de façon spectaculaire.",
+        "seconds": 10,
+        "explication": "La vitamine A est utile à la vue, mais manger des carottes ne donne pas une vision de nuit exceptionnelle ; le mythe date de la Seconde Guerre mondiale.",
+        "choices": [
+          {
+            "text": "Faux"
+          },
+          {
+            "text": "Vrai"
+          }
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "id": "vf117",
+        "text": "Lesquelles de ces affirmations sont vraies ?",
+        "seconds": 25,
+        "explication": "Baleines et dauphins sont des mammifères marins qui respirent de l'air ; requins et thons sont des poissons à branchies.",
+        "choices": [
+          {
+            "text": "Le requin est un mammifère"
+          },
+          {
+            "text": "Le thon a des poumons"
+          },
+          {
+            "text": "La baleine est un mammifère"
+          },
+          {
+            "text": "Le dauphin respire de l'air"
+          }
+        ],
+        "correct": [
+          2,
+          3
+        ],
+        "multiple": true
+      },
+      {
+        "id": "vf118",
+        "text": "Il faut 365 jours à la Lune pour tourner autour de la Terre.",
+        "seconds": 10,
+        "explication": "Elle met environ 27 jours pour faire le tour de la Terre.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf119",
+        "text": "Les autruches enfoncent la tête dans le sable quand elles ont peur.",
+        "seconds": 10,
+        "explication": "C'est un mythe : l'autruche couche parfois son cou au sol pour se camoufler, mais ne cache pas sa tête dans le sable.",
+        "choices": [
+          {
+            "text": "Vrai"
+          },
+          {
+            "text": "Faux"
+          }
+        ],
+        "correct": [
+          1
+        ]
+      },
+      {
+        "id": "vf120",
+        "text": "Lesquelles de ces affirmations sont vraies ?",
+        "seconds": 25,
+        "explication": "Le Soleil est une étoile et la formule de l'eau est H₂O ; la Lune reflète la lumière du Soleil et les araignées ont huit pattes.",
+        "choices": [
+          {
+            "text": "La Lune brille d'elle-même"
+          },
+          {
+            "text": "L'eau est faite d'H₂O"
+          },
+          {
+            "text": "Les araignées ont six pattes"
+          },
+          {
+            "text": "Le Soleil est une étoile"
+          }
+        ],
+        "correct": [
+          1,
+          3
         ],
         "multiple": true
       }

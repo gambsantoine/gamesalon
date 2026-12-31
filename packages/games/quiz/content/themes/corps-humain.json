@@ -142,11 +142,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "Faux : l'imagerie cérébrale montre que presque toutes les zones du cerveau servent au fil d'une journée. Ce mythe ne repose sur aucune donnée scientifique."
@@ -282,18 +282,18 @@
     },
     {
       "id": "ch15",
-      "text": "Les globules rouges transportent l'oxygène dans le sang.",
+      "text": "Les globules blancs transportent l'oxygène dans le sang.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
+          "text": "Faux",
           "correct": true
         },
         {
-          "text": "Faux"
+          "text": "Vrai"
         }
       ],
-      "explication": "L'hémoglobine des globules rouges fixe l'oxygène dans les poumons et le distribue aux tissus. Elle ramène aussi un peu de gaz carbonique."
+      "explication": "L'oxygène est transporté par l'hémoglobine des globules rouges. Les globules blancs, eux, défendent l'organisme contre les infections."
     },
     {
       "id": "ch16",
@@ -404,18 +404,18 @@
     },
     {
       "id": "ch22",
-      "text": "Le système ABO distingue quatre groupes sanguins : A, B, AB et O.",
+      "text": "Le système ABO distingue six groupes sanguins.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
+          "text": "Faux",
           "correct": true
         },
         {
-          "text": "Faux"
+          "text": "Vrai"
         }
       ],
-      "explication": "Les groupes A, B, AB et O dépendent des antigènes présents sur les globules rouges. S'y ajoute le facteur Rhésus, positif ou négatif."
+      "explication": "Le système ABO distingue quatre groupes : A, B, AB et O, selon les antigènes des globules rouges. S'y ajoute le facteur Rhésus, positif ou négatif."
     },
     {
       "id": "ch23",
@@ -1524,15 +1524,15 @@
     },
     {
       "id": "ch77",
-      "text": "Un nouveau-né a plus d'os qu'un adulte.",
+      "text": "Un nouveau-né a moins d'os qu'un adulte.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
+          "text": "Faux",
           "correct": true
         },
         {
-          "text": "Faux"
+          "text": "Vrai"
         }
       ],
       "explication": "Un nouveau-né a près de 300 os, dont beaucoup en cartilage, qui se soudent peu à peu pour donner 206 os chez l'adulte."
@@ -1543,11 +1543,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai"
-        },
-        {
           "text": "Faux",
           "correct": true
+        },
+        {
+          "text": "Vrai"
         }
       ],
       "explication": "Faux : l'insuline est fabriquée par le pancréas. Le foie, lui, stocke le glucose sous forme de glycogène."
@@ -1573,11 +1573,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Le cœur est constitué d'un muscle strié particulier, le myocarde, qui se contracte sans qu'on y pense."
@@ -2424,11 +2424,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Un cheveu pousse en moyenne de 1 à 1,3 cm par mois. Il en tombe normalement 50 à 100 par jour."
@@ -2969,15 +2969,15 @@
     },
     {
       "id": "ch142",
-      "text": "On peut vivre normalement avec un seul rein.",
+      "text": "On ne peut pas vivre normalement avec un seul rein.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
+          "text": "Faux",
           "correct": true
         },
         {
-          "text": "Faux"
+          "text": "Vrai"
         }
       ],
       "explication": "Un seul rein, qui grossit pour compenser, suffit à filtrer le sang. C'est ce qui permet le don d'un rein de son vivant."
@@ -3371,26 +3371,26 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "On dénombre plus de 600 muscles squelettiques, qui assurent les mouvements volontaires et le maintien du corps."
     },
     {
       "id": "ch161",
-      "text": "Les ongles des mains poussent plus vite que ceux des pieds.",
+      "text": "Les ongles des pieds poussent plus vite que ceux des mains.",
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
+          "text": "Faux",
           "correct": true
         },
         {
-          "text": "Faux"
+          "text": "Vrai"
         }
       ],
       "explication": "Les ongles des mains poussent d'environ 3 mm par mois, soit deux à trois fois plus vite que ceux des orteils."
@@ -3467,11 +3467,11 @@
       "seconds": 10,
       "choices": [
         {
-          "text": "Vrai",
-          "correct": true
+          "text": "Faux"
         },
         {
-          "text": "Faux"
+          "text": "Vrai",
+          "correct": true
         }
       ],
       "explication": "Le tissu osseux se remodèle en permanence : des cellules détruisent le vieil os et d'autres en fabriquent. Le squelette se renouvelle en 10 ans environ."

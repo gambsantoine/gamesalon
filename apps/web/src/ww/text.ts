@@ -2,6 +2,15 @@ import { ROLE_LABELS, type RoleId } from "@canape/game-werewolf";
 
 /** Tous les textes français partagés de Loup-Garou (journal, narration, informations privées, raisons, chats). Une clé inconnue s'affiche telle quelle. */
 const wake = (who: string, what: string) => `${who} se réveille${what ? ` ${what}` : ""}.`;
+/** Voix « rapide » : moins de 2 s de parole. Clé = nom de fichier sans extension (`short-<clé>.mp3`) ; sert aussi de texte à la synthèse du navigateur. */
+const ROLES_SHORT: [string, string][] = [["heir", "L'Héritier"], ["cupid", "Cupidon"], ["sick-rat", "Le Rat Malade"], ["tricky-dwarf", "Le Nain Tracassin"], ["guard", "Le Garde"], ["seer", "La Voyante"], ["pyromancer", "Le Pyromancien"], ["witch", "La Sorcière"], ["white-wolf", "Le Loup Blanc"], ["necromancer", "Le Nécromancien"]];
+export const SHORT_SAY: Record<string, string> = {
+  deal: "Voyez votre carte.", night: "La nuit tombe.", dawn: "Le jour se lève.", day: "Débattez.", mayor: "Élisez un Maire.", vote: "Votez !",
+  hunter: "Le Chasseur tire.", mayorSuccessor: "Un successeur.", "wake-wolves": "Les loups se réveillent.", "sleep-wolves": "Les loups dorment.",
+  "end-village": "Victoire du village.", "end-wolves": "Victoire des loups.", "end-white-wolf": "Le Loup Blanc gagne.", "end-lovers": "Victoire des amoureux.",
+  "end-mercenary": "Le Mercenaire gagne.", "end-tricky-dwarf": "Le Nain Tracassin gagne.", "end-sick-rat": "Le Rat Malade gagne.", "end-none": "Personne ne gagne.",
+  ...Object.fromEntries(ROLES_SHORT.flatMap(([k, n]) => [[`wake-${k}`, `${n} se réveille.`], [`sleep-${k}`, `${n} dort.`]])),
+};
 export const TEXTS: Record<string, string> = {
   // journal public
   "ww.log.night": "La nuit {n} tombe sur le village.",

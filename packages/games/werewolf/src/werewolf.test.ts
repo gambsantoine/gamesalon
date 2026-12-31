@@ -49,7 +49,7 @@ describe("Loup-Garou : composition", () => {
     expect(() => g.initialState({ pace: "turbo" } as never, players(6), ctx())).toThrow(/Rythme/);
     expect(() => g.initialState({ revealDead: "oui" } as never, players(6), ctx())).toThrow(/Réglage invalide/);
     const s = g.initialState(undefined as never, players(8), ctx()); // sans option : composition conseillée, réglages par défaut
-    expect(s.options).toMatchObject({ revealDead: true, pace: "normal", voice: true, music: true });
+    expect(s.options).toMatchObject({ revealDead: true, pace: "normal", voice: "long", music: true });
     expect(Object.values(s.options.composition).reduce((a, b) => a + b, 0)).toBe(8);
   });
 

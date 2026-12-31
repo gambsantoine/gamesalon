@@ -1,6 +1,6 @@
 # Voix du narrateur de Loup-Garou (à produire avec Gemini)
 
-La télé lit chaque phrase du narrateur **une fois** quand elle apparaît. Si un fichier audio existe, il est joué ; sinon la synthèse vocale du navigateur prend le relais (voix plus robotique). Il y a **27 phrases**, toutes publiques (aucun secret, aucun pseudo de joueur : les noms ne peuvent pas être pré-enregistrés).
+La télé lit chaque phrase du narrateur **une fois** quand elle apparaît. Si un fichier audio existe, il est joué ; sinon la synthèse vocale du navigateur prend le relais (voix plus robotique). Il y a **38 phrases** (version longue ci-dessous, version rapide en section 5), toutes publiques (aucun secret, aucun pseudo de joueur : les noms ne peuvent pas être pré-enregistrés).
 
 ## 1. Où mettre les fichiers
 - Dossier : `apps/web/src/ww/voice/`
@@ -11,7 +11,7 @@ La télé lit chaque phrase du narrateur **une fois** quand elle apparaît. Si u
 ## 2. Réglages Gemini (Google AI Studio → « Generate speech » / TTS)
 - Modèle : le modèle TTS Gemini le plus récent (Flash pour tester, Pro pour la version finale).
 - Mode : **un seul locuteur**. Langue : français.
-- **Même voix et même consigne de style pour les 27 phrases** (cohérence), phrase par phrase (un fichier par phrase).
+- **Même voix et même consigne de style pour les 38 phrases** (cohérence), phrase par phrase (un fichier par phrase).
 - Voix suggérées (essaie 2 ou 3 sur la phrase n° 2) : *Charon* (grave, informatif), *Algenib* (rauque), *Gacrux* (mûre), *Orus* (ferme). Prends la plus grave et la plus posée.
 
 ### Consigne de style à coller AVANT chaque phrase
@@ -82,3 +82,50 @@ Les textes de la colonne « Texte à faire dire » peuvent être modifiés libre
 ## 5. Ensuite (optionnel)
 - Variantes : tu peux enregistrer plusieurs prises, mais seul le fichier au nom exact est joué (une variante au hasard viendra plus tard si tu en veux).
 - La musique d'ambiance et les effets restent synthétisés par le site (réglage « Musique » de l'assistant) ; la voix baisse automatiquement la musique pendant qu'elle parle.
+
+
+## 5. Version rapide (narrateur « Rapide », moins de 2 s)
+Le narrateur a trois réglages : **Coupée**, **Rapide** et **Longue**. Les 38 fichiers des sections 1 à 4 sont la version **longue**. La version rapide a ses propres fichiers `short-<nom>.mp3`, dans le même dossier (`apps/web/src/ww/voice/`). Sans fichier rapide, la télé lit le texte court avec la synthèse du navigateur.
+- Même voix (Gacrux) et même consigne de style que la version longue, mais **débit rapide, aucun silence avant ni après**, une seule phrase par fichier, **moins de 2 secondes**.
+- Même traitement Audacity ; coupe le silence au plus près (≈ 0,1 s).
+
+| # | Fichier | Texte à faire dire |
+|---|---|---|
+| 1 | `short-dawn.mp3` | Le jour se lève. |
+| 2 | `short-day.mp3` | Débattez. |
+| 3 | `short-deal.mp3` | Voyez votre carte. |
+| 4 | `short-end-lovers.mp3` | Victoire des amoureux. |
+| 5 | `short-end-mercenary.mp3` | Le Mercenaire gagne. |
+| 6 | `short-end-none.mp3` | Personne ne gagne. |
+| 7 | `short-end-sick-rat.mp3` | Le Rat Malade gagne. |
+| 8 | `short-end-tricky-dwarf.mp3` | Le Nain Tracassin gagne. |
+| 9 | `short-end-village.mp3` | Victoire du village. |
+| 10 | `short-end-white-wolf.mp3` | Le Loup Blanc gagne. |
+| 11 | `short-end-wolves.mp3` | Victoire des loups. |
+| 12 | `short-hunter.mp3` | Le Chasseur tire. |
+| 13 | `short-mayor.mp3` | Élisez un Maire. |
+| 14 | `short-mayorSuccessor.mp3` | Un successeur. |
+| 15 | `short-night.mp3` | La nuit tombe. |
+| 16 | `short-sleep-cupid.mp3` | Cupidon dort. |
+| 17 | `short-sleep-guard.mp3` | Le Garde dort. |
+| 18 | `short-sleep-heir.mp3` | L'Héritier dort. |
+| 19 | `short-sleep-necromancer.mp3` | Le Nécromancien dort. |
+| 20 | `short-sleep-pyromancer.mp3` | Le Pyromancien dort. |
+| 21 | `short-sleep-seer.mp3` | La Voyante dort. |
+| 22 | `short-sleep-sick-rat.mp3` | Le Rat Malade dort. |
+| 23 | `short-sleep-tricky-dwarf.mp3` | Le Nain Tracassin dort. |
+| 24 | `short-sleep-white-wolf.mp3` | Le Loup Blanc dort. |
+| 25 | `short-sleep-witch.mp3` | La Sorcière dort. |
+| 26 | `short-sleep-wolves.mp3` | Les loups dorment. |
+| 27 | `short-vote.mp3` | Votez ! |
+| 28 | `short-wake-cupid.mp3` | Cupidon se réveille. |
+| 29 | `short-wake-guard.mp3` | Le Garde se réveille. |
+| 30 | `short-wake-heir.mp3` | L'Héritier se réveille. |
+| 31 | `short-wake-necromancer.mp3` | Le Nécromancien se réveille. |
+| 32 | `short-wake-pyromancer.mp3` | Le Pyromancien se réveille. |
+| 33 | `short-wake-seer.mp3` | La Voyante se réveille. |
+| 34 | `short-wake-sick-rat.mp3` | Le Rat Malade se réveille. |
+| 35 | `short-wake-tricky-dwarf.mp3` | Le Nain Tracassin se réveille. |
+| 36 | `short-wake-white-wolf.mp3` | Le Loup Blanc se réveille. |
+| 37 | `short-wake-witch.mp3` | La Sorcière se réveille. |
+| 38 | `short-wake-wolves.mp3` | Les loups se réveillent. |

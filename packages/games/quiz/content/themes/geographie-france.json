@@ -1,0 +1,2678 @@
+{
+  "id": "geographie-france",
+  "name": "Géographie de la France",
+  "emoji": "🗺️",
+  "hue": 140,
+  "category": "Société et vie quotidienne",
+  "questions": [
+    {
+      "id": "gf001",
+      "text": "Quelle ville possède une cité médiévale fortifiée à double enceinte, dans l'Aude ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Carcassonne",
+          "correct": true
+        },
+        {
+          "text": "Foix"
+        },
+        {
+          "text": "Narbonne"
+        },
+        {
+          "text": "Albi"
+        }
+      ],
+      "explication": "La Cité de Carcassonne a 52 tours et 3 km de remparts ; elle est restaurée au XIXe siècle par Viollet-le-Duc."
+    },
+    {
+      "id": "gf002",
+      "text": "Quelle région de France porte le nom d'une chaîne de volcans éteints ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "L'Auvergne",
+          "correct": true
+        },
+        {
+          "text": "La Normandie"
+        },
+        {
+          "text": "La Bretagne"
+        }
+      ],
+      "explication": "La chaîne des Puys, en Auvergne, compte plus de 80 volcans éteints ; elle est inscrite au patrimoine mondial."
+    },
+    {
+      "id": "gf003",
+      "text": "Un numéro de département qui commence par 97 désigne quoi ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Un canton alpin"
+        },
+        {
+          "text": "Un département d'outre-mer",
+          "correct": true
+        },
+        {
+          "text": "Un arrondissement de Paris"
+        }
+      ],
+      "explication": "Les départements d'outre-mer ont des numéros à trois chiffres qui commencent par 97, comme la Guadeloupe (971) ou La Réunion (974)."
+    },
+    {
+      "id": "gf004",
+      "text": "Quelle ville est la préfecture de la Sarthe ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Alençon"
+        },
+        {
+          "text": "Le Mans",
+          "correct": true
+        },
+        {
+          "text": "Angers"
+        },
+        {
+          "text": "Laval"
+        }
+      ],
+      "explication": "Le Mans est célèbre pour ses 24 Heures, une course d'endurance automobile organisée sur un circuit de la Sarthe."
+    },
+    {
+      "id": "gf005",
+      "text": "Quelle ville est la préfecture de la Haute-Savoie ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Thonon"
+        },
+        {
+          "text": "Chamonix"
+        },
+        {
+          "text": "Chambéry"
+        },
+        {
+          "text": "Annecy",
+          "correct": true
+        }
+      ],
+      "explication": "Annecy, entre lac et montagne, est surnommée la « Venise des Alpes » pour ses canaux."
+    },
+    {
+      "id": "gf006",
+      "text": "Quelle collectivité d'outre-mer est connue pour son nickel ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Saint-Barthélemy"
+        },
+        {
+          "text": "La Polynésie"
+        },
+        {
+          "text": "La Nouvelle-Calédonie",
+          "correct": true
+        }
+      ],
+      "explication": "La Nouvelle-Calédonie possède de grandes réserves de nickel et un lagon inscrit au patrimoine mondial de l'Unesco."
+    },
+    {
+      "id": "gf007",
+      "text": "Quelle ville est la préfecture de la Corse ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Calvi"
+        },
+        {
+          "text": "Corte"
+        },
+        {
+          "text": "Ajaccio",
+          "correct": true
+        },
+        {
+          "text": "Bastia"
+        }
+      ],
+      "explication": "Ajaccio, ville natale de Napoléon, est la préfecture de la Corse-du-Sud et le siège de la collectivité de Corse."
+    },
+    {
+      "id": "gf008",
+      "text": "Quelle ville française est connue pour son festival du film en mai ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Deauville"
+        },
+        {
+          "text": "Toulon"
+        },
+        {
+          "text": "Nice"
+        },
+        {
+          "text": "Cannes",
+          "correct": true
+        }
+      ],
+      "explication": "Le Festival de Cannes se tient chaque année en mai et décerne la Palme d'or."
+    },
+    {
+      "id": "gf009",
+      "text": "Combien d'arrondissements compte la ville de Paris ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "16"
+        },
+        {
+          "text": "20",
+          "correct": true
+        },
+        {
+          "text": "24"
+        },
+        {
+          "text": "12"
+        }
+      ],
+      "explication": "Paris est divisée en 20 arrondissements, disposés en escargot à partir du centre ; le 1er est au cœur de la capitale."
+    },
+    {
+      "id": "gf010",
+      "text": "Quelles falaises normandes ont été peintes par Monet ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Celles d'Étretat",
+          "correct": true
+        },
+        {
+          "text": "Celles de Douvres"
+        },
+        {
+          "text": "Celles de Moher"
+        },
+        {
+          "text": "Celles de Fécamp"
+        }
+      ],
+      "explication": "Les falaises d'Étretat, avec leurs arches naturelles et l'Aiguille creuse, ont inspiré Monet, Courbet et Maurice Leblanc."
+    },
+    {
+      "id": "gf011",
+      "text": "Lesquels de ces fleuves traversent la France ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "La Seine",
+          "correct": true
+        },
+        {
+          "text": "La Garonne",
+          "correct": true
+        },
+        {
+          "text": "La Loire",
+          "correct": true
+        },
+        {
+          "text": "Le Danube"
+        },
+        {
+          "text": "Le Tage"
+        },
+        {
+          "text": "L'Elbe"
+        }
+      ],
+      "explication": "Seine, Loire et Garonne sont des fleuves français ; le Danube, le Tage et l'Elbe coulent ailleurs en Europe."
+    },
+    {
+      "id": "gf012",
+      "text": "Quel massif occupe l'est de l'Alsace ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Jura"
+        },
+        {
+          "text": "Les Ardennes"
+        },
+        {
+          "text": "Les Vosges",
+          "correct": true
+        },
+        {
+          "text": "Le Morvan"
+        }
+      ],
+      "explication": "Le massif des Vosges borde la plaine d'Alsace ; son sommet est le Grand Ballon, à 1 424 m."
+    },
+    {
+      "id": "gf013",
+      "text": "Quel est le surnom du Mont Ventoux ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le Toit du Massif central"
+        },
+        {
+          "text": "Le Géant de Provence",
+          "correct": true
+        },
+        {
+          "text": "La Reine des Alpes"
+        },
+        {
+          "text": "La Dent du Midi"
+        }
+      ],
+      "explication": "Le mont Ventoux, 1 900 m environ, est célèbre pour son sommet pelé et ses montées du Tour de France."
+    },
+    {
+      "id": "gf014",
+      "text": "Lesquels de ces départements bordent la Méditerranée ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "L'Aveyron"
+        },
+        {
+          "text": "Le Vaucluse"
+        },
+        {
+          "text": "Le Var",
+          "correct": true
+        },
+        {
+          "text": "Les Bouches-du-Rhône",
+          "correct": true
+        },
+        {
+          "text": "L'Hérault",
+          "correct": true
+        },
+        {
+          "text": "La Drôme"
+        }
+      ],
+      "explication": "Bouches-du-Rhône, Hérault et Var bordent la Méditerranée ; la Drôme, le Vaucluse et l'Aveyron sont à l'intérieur des terres."
+    },
+    {
+      "id": "gf015",
+      "text": "Quelle région française est célèbre pour ses chevaux blancs et ses flamants roses ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La Dombes"
+        },
+        {
+          "text": "La Sologne"
+        },
+        {
+          "text": "La Camargue",
+          "correct": true
+        },
+        {
+          "text": "La Brenne"
+        }
+      ],
+      "explication": "La Camargue, delta du Rhône, est une zone humide où vivent des chevaux, des taureaux noirs et des flamants roses."
+    },
+    {
+      "id": "gf016",
+      "text": "Quelle cité-État est enclavée dans les Alpes-Maritimes ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Monaco",
+          "correct": true
+        },
+        {
+          "text": "Liechtenstein"
+        },
+        {
+          "text": "Malte"
+        },
+        {
+          "text": "Andorre"
+        }
+      ],
+      "explication": "Monaco est la deuxième plus petite principauté du monde après le Vatican, enclavée dans le département des Alpes-Maritimes."
+    },
+    {
+      "id": "gf017",
+      "text": "Dans quelle région se situe le Futuroscope ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "La Bretagne"
+        },
+        {
+          "text": "La Nouvelle-Aquitaine",
+          "correct": true
+        }
+      ],
+      "explication": "Le Futuroscope est un parc à thème près de Poitiers, dans la Vienne, ouvert en 1987."
+    },
+    {
+      "id": "gf018",
+      "text": "Quelle voie parisienne s'étend de la place de la Concorde à l'Arc de triomphe ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "L'avenue Montaigne"
+        },
+        {
+          "text": "Le boulevard Haussmann"
+        },
+        {
+          "text": "Le boulevard Saint-Germain"
+        },
+        {
+          "text": "Les Champs-Élysées",
+          "correct": true
+        }
+      ],
+      "explication": "Les Champs-Élysées font environ 1,9 km de long et sont surnommés « la plus belle avenue du monde »."
+    },
+    {
+      "id": "gf019",
+      "text": "Quelle ville est célèbre pour sa porcelaine ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Vichy"
+        },
+        {
+          "text": "Sèvres"
+        },
+        {
+          "text": "Quimper"
+        },
+        {
+          "text": "Limoges",
+          "correct": true
+        }
+      ],
+      "explication": "La porcelaine de Limoges est célèbre grâce à ses gisements de kaolin, découverts au XVIIIe siècle."
+    },
+    {
+      "id": "gf020",
+      "text": "Dans quelle mer se trouve la Martinique ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La mer des Caraïbes",
+          "correct": true
+        },
+        {
+          "text": "La Méditerranée"
+        },
+        {
+          "text": "L'océan Indien"
+        },
+        {
+          "text": "La mer de Corail"
+        }
+      ],
+      "explication": "La Martinique, île volcanique des Antilles, est dominée par la montagne Pelée, dont l'éruption détruit Saint-Pierre en 1902."
+    },
+    {
+      "id": "gf021",
+      "text": "Quel département possède les célèbres gorges du Tarn ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le Cantal"
+        },
+        {
+          "text": "La Lozère",
+          "correct": true
+        },
+        {
+          "text": "L'Aveyron"
+        },
+        {
+          "text": "L'Ardèche"
+        }
+      ],
+      "explication": "Les gorges du Tarn, dans les Causses, sont surtout en Lozère ; elles sont inscrites à l'Unesco avec les Causses."
+    },
+    {
+      "id": "gf022",
+      "text": "Lesquels de ces départements sont d'Île-de-France ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "L'Oise"
+        },
+        {
+          "text": "L'Essonne",
+          "correct": true
+        },
+        {
+          "text": "Les Yvelines",
+          "correct": true
+        },
+        {
+          "text": "L'Aube"
+        },
+        {
+          "text": "Le Loiret"
+        },
+        {
+          "text": "Le Val-d'Oise",
+          "correct": true
+        }
+      ],
+      "explication": "Yvelines, Essonne et Val-d'Oise sont d'Île-de-France ; Loiret, Oise et Aube sont limitrophes mais n'en font pas partie."
+    },
+    {
+      "id": "gf023",
+      "text": "Lesquels de ces monuments sont à Paris ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le Sacré-Cœur",
+          "correct": true
+        },
+        {
+          "text": "Chenonceau"
+        },
+        {
+          "text": "Le Panthéon",
+          "correct": true
+        },
+        {
+          "text": "Les Invalides",
+          "correct": true
+        },
+        {
+          "text": "Le palais des Papes"
+        },
+        {
+          "text": "Le Mont-Saint-Michel"
+        }
+      ],
+      "explication": "Sacré-Cœur, Invalides et Panthéon sont à Paris ; les trois autres sont ailleurs en France."
+    },
+    {
+      "id": "gf024",
+      "text": "Lesquelles de ces célèbres dunes ou plages sont en France ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "La dune du Pilat",
+          "correct": true
+        },
+        {
+          "text": "Copacabana"
+        },
+        {
+          "text": "Les plages du Débarquement",
+          "correct": true
+        },
+        {
+          "text": "La baie de Somme",
+          "correct": true
+        },
+        {
+          "text": "Miami Beach"
+        },
+        {
+          "text": "Waikiki"
+        }
+      ],
+      "explication": "La dune du Pilat, la baie de Somme et les plages du Débarquement sont françaises ; Copacabana, Miami Beach et Waikiki sont étrangères."
+    },
+    {
+      "id": "gf025",
+      "text": "Quelle ville est le chef-lieu des Hauts-de-Seine ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Boulogne-Billancourt"
+        },
+        {
+          "text": "Puteaux"
+        },
+        {
+          "text": "Nanterre",
+          "correct": true
+        },
+        {
+          "text": "Courbevoie"
+        }
+      ],
+      "explication": "Nanterre est la préfecture des Hauts-de-Seine (92), département dont la Défense est un quartier d'affaires."
+    },
+    {
+      "id": "gf026",
+      "text": "Quel département porte le numéro 974 ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "La Réunion",
+          "correct": true
+        },
+        {
+          "text": "La Martinique"
+        }
+      ],
+      "explication": "La Réunion (974), île de l'océan Indien, est un département depuis 1946 ; son volcan, le piton de la Fournaise, est très actif."
+    },
+    {
+      "id": "gf027",
+      "text": "Quelle région est la plus au nord de France ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Grand Est"
+        },
+        {
+          "text": "Hauts-de-France",
+          "correct": true
+        },
+        {
+          "text": "La Bretagne"
+        },
+        {
+          "text": "La Normandie"
+        }
+      ],
+      "explication": "Les Hauts-de-France, avec Lille et Dunkerque, bordent la Belgique, la Manche et la mer du Nord."
+    },
+    {
+      "id": "gf028",
+      "text": "Quelle ville est surnommée la « Petite Venise », en Alsace ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Mulhouse"
+        },
+        {
+          "text": "Colmar",
+          "correct": true
+        }
+      ],
+      "explication": "À Colmar, le quartier de la Petite Venise, le long de la Lauch, aligne ses maisons à colombages au bord de l'eau."
+    },
+    {
+      "id": "gf029",
+      "text": "Quelle ville est la capitale des Pays de la Loire ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La Roche-sur-Yon"
+        },
+        {
+          "text": "Angers"
+        },
+        {
+          "text": "Le Mans"
+        },
+        {
+          "text": "Nantes",
+          "correct": true
+        }
+      ],
+      "explication": "Nantes, préfecture de la Loire-Atlantique et de la région, était la capitale historique des ducs de Bretagne."
+    },
+    {
+      "id": "gf030",
+      "text": "Quelle ville française est surnommée la « Cité des Papes » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Avignon",
+          "correct": true
+        },
+        {
+          "text": "Nîmes"
+        },
+        {
+          "text": "Orange"
+        },
+        {
+          "text": "Rome"
+        }
+      ],
+      "explication": "Le palais des Papes d'Avignon, bâti au XIVe siècle, rappelle que sept papes y ont résidé de 1309 à 1377."
+    },
+    {
+      "id": "gf031",
+      "text": "Lesquels de ces territoires sont d'outre-mer ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "La Réunion",
+          "correct": true
+        },
+        {
+          "text": "La Guadeloupe",
+          "correct": true
+        },
+        {
+          "text": "Mayotte",
+          "correct": true
+        },
+        {
+          "text": "La Corse"
+        },
+        {
+          "text": "L'Alsace"
+        },
+        {
+          "text": "La Bretagne"
+        }
+      ],
+      "explication": "Guadeloupe, La Réunion et Mayotte sont des départements d'outre-mer ; Corse, Bretagne et Alsace sont en métropole."
+    },
+    {
+      "id": "gf032",
+      "text": "Quelle île de Charente-Maritime est reliée au continent par un pont ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "L'île de Noirmoutier"
+        },
+        {
+          "text": "L'île d'Oléron"
+        },
+        {
+          "text": "L'île de Ré",
+          "correct": true
+        },
+        {
+          "text": "L'île d'Aix"
+        }
+      ],
+      "explication": "L'île de Ré est reliée à La Rochelle depuis 1988 par un pont à péage ; elle est célèbre pour ses marais salants."
+    },
+    {
+      "id": "gf033",
+      "text": "Dans quelle mer la Seine se jette-t-elle ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La Manche",
+          "correct": true
+        },
+        {
+          "text": "La mer du Nord"
+        },
+        {
+          "text": "L'océan Atlantique"
+        },
+        {
+          "text": "La Méditerranée"
+        }
+      ],
+      "explication": "La Seine traverse Paris et Rouen avant de rejoindre la Manche au Havre et à Honfleur, par un estuaire."
+    },
+    {
+      "id": "gf034",
+      "text": "Quelle île de la Seine est le berceau historique de Paris ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "L'île des Cygnes"
+        },
+        {
+          "text": "L'île de la Cité",
+          "correct": true
+        },
+        {
+          "text": "L'île Saint-Louis"
+        }
+      ],
+      "explication": "Les Parisii s'y installent vers 250 av. J.-C. ; Notre-Dame et la Sainte-Chapelle s'y trouvent aujourd'hui."
+    },
+    {
+      "id": "gf035",
+      "text": "Quelle île bretonne est la plus grande de la région ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Belle-Île",
+          "correct": true
+        },
+        {
+          "text": "Bréhat"
+        }
+      ],
+      "explication": "Belle-Île-en-Mer, dans le Morbihan, est la plus grande île bretonne ; Sarah Bernhardt y avait une résidence."
+    },
+    {
+      "id": "gf036",
+      "text": "Quel est le premier parc national français, créé en 1963 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Mercantour"
+        },
+        {
+          "text": "Les Cévennes"
+        },
+        {
+          "text": "La Vanoise",
+          "correct": true
+        },
+        {
+          "text": "Les Écrins"
+        }
+      ],
+      "explication": "Le parc national de la Vanoise, dans les Alpes de Savoie, protège les bouquetins, les chamois et les gypaètes barbus."
+    },
+    {
+      "id": "gf037",
+      "text": "Quel est le plus haut sommet de France métropolitaine ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le Vignemale"
+        },
+        {
+          "text": "Le mont Blanc",
+          "correct": true
+        },
+        {
+          "text": "La Meije"
+        },
+        {
+          "text": "La Barre des Écrins"
+        }
+      ],
+      "explication": "Le mont Blanc culmine à environ 4 800 m, à la frontière avec l'Italie ; sa hauteur exacte est mesurée régulièrement."
+    },
+    {
+      "id": "gf038",
+      "text": "Quel parc national protège les calanques entre Marseille et Cassis ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le parc de Port-Cros"
+        },
+        {
+          "text": "Le parc des Écrins"
+        },
+        {
+          "text": "Le parc du Mercantour"
+        },
+        {
+          "text": "Le parc des Calanques",
+          "correct": true
+        }
+      ],
+      "explication": "Les calanques de Marseille et de Cassis, falaises blanches plongeant dans la mer, forment un parc national depuis 2012."
+    },
+    {
+      "id": "gf039",
+      "text": "Quel lac est le plus grand lac naturel entièrement en France ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le lac du Bourget",
+          "correct": true
+        },
+        {
+          "text": "Le lac Léman"
+        },
+        {
+          "text": "Le lac d'Annecy"
+        },
+        {
+          "text": "Le lac de Serre-Ponçon"
+        }
+      ],
+      "explication": "Le lac du Bourget, en Savoie, est le plus grand lac naturel entièrement français ; Lamartine l'a chanté dans « Le Lac »."
+    },
+    {
+      "id": "gf040",
+      "text": "Lesquelles de ces villes sont de la région Grand Est ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Strasbourg",
+          "correct": true
+        },
+        {
+          "text": "Reims",
+          "correct": true
+        },
+        {
+          "text": "Rennes"
+        },
+        {
+          "text": "Metz",
+          "correct": true
+        },
+        {
+          "text": "Dijon"
+        },
+        {
+          "text": "Lille"
+        }
+      ],
+      "explication": "Strasbourg, Metz et Reims sont dans le Grand Est ; Dijon est en Bourgogne-Franche-Comté, Lille en Hauts-de-France, Rennes en Bretagne."
+    },
+    {
+      "id": "gf041",
+      "text": "Dans quel océan se trouve Mayotte ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La mer des Caraïbes"
+        },
+        {
+          "text": "L'océan Indien",
+          "correct": true
+        },
+        {
+          "text": "L'océan Pacifique"
+        },
+        {
+          "text": "L'océan Atlantique"
+        }
+      ],
+      "explication": "Mayotte est un département français d'outre-mer depuis 2011, au nord-ouest de Madagascar, dans l'archipel des Comores."
+    },
+    {
+      "id": "gf042",
+      "text": "Quelle région est célèbre pour les châteaux de la Loire ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "L'Occitanie"
+        },
+        {
+          "text": "Hauts-de-France"
+        },
+        {
+          "text": "Le Centre-Val de Loire",
+          "correct": true
+        }
+      ],
+      "explication": "Chambord, Chenonceau et Amboise se trouvent en Centre-Val de Loire, région qui s'étire autour de la Loire."
+    },
+    {
+      "id": "gf043",
+      "text": "Lesquelles de ces villes sont des préfectures ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Roubaix"
+        },
+        {
+          "text": "Rennes",
+          "correct": true
+        },
+        {
+          "text": "Toulouse",
+          "correct": true
+        },
+        {
+          "text": "Boulogne-Billancourt"
+        },
+        {
+          "text": "Mulhouse"
+        },
+        {
+          "text": "Bordeaux",
+          "correct": true
+        }
+      ],
+      "explication": "Rennes, Toulouse et Bordeaux sont des préfectures ; Roubaix, Mulhouse et Boulogne-Billancourt, bien que grandes, n'en sont pas."
+    },
+    {
+      "id": "gf044",
+      "text": "Quel arrondissement parisien abrite la butte Montmartre ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le 7e"
+        },
+        {
+          "text": "Le 5e"
+        },
+        {
+          "text": "Le 12e"
+        },
+        {
+          "text": "Le 18e",
+          "correct": true
+        }
+      ],
+      "explication": "Montmartre, sur sa butte, appartient au 18e arrondissement ; le Sacré-Cœur en occupe le sommet."
+    },
+    {
+      "id": "gf045",
+      "text": "Quel archipel français est situé près de Terre-Neuve, au Canada ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Kerguelen"
+        },
+        {
+          "text": "Wallis-et-Futuna"
+        },
+        {
+          "text": "Saint-Pierre-et-Miquelon",
+          "correct": true
+        },
+        {
+          "text": "Clipperton"
+        }
+      ],
+      "explication": "Saint-Pierre-et-Miquelon est le dernier territoire français d'Amérique du Nord, à environ 25 km de Terre-Neuve."
+    },
+    {
+      "id": "gf046",
+      "text": "Lesquels de ces lacs sont en France ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Garde"
+        },
+        {
+          "text": "Côme"
+        },
+        {
+          "text": "Serre-Ponçon",
+          "correct": true
+        },
+        {
+          "text": "Le Bourget",
+          "correct": true
+        },
+        {
+          "text": "Annecy",
+          "correct": true
+        },
+        {
+          "text": "Majeur"
+        }
+      ],
+      "explication": "Annecy, le Bourget et Serre-Ponçon sont français ; Garde, Majeur et Côme sont des lacs italiens."
+    },
+    {
+      "id": "gf047",
+      "text": "Quel fleuve traverse Metz ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La Marne"
+        },
+        {
+          "text": "La Meuse"
+        },
+        {
+          "text": "La Sarre"
+        },
+        {
+          "text": "La Moselle",
+          "correct": true
+        }
+      ],
+      "explication": "La Moselle, affluent du Rhin, naît dans les Vosges ; elle traverse Épinal, Toul et Metz, puis arrive en Allemagne."
+    },
+    {
+      "id": "gf048",
+      "text": "Quelle ville est la préfecture du Var ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Draguignan"
+        },
+        {
+          "text": "Hyères"
+        },
+        {
+          "text": "Toulon",
+          "correct": true
+        },
+        {
+          "text": "Fréjus"
+        }
+      ],
+      "explication": "Toulon est la préfecture du Var depuis 1974, après Draguignan ; c'est le premier port militaire de France."
+    },
+    {
+      "id": "gf049",
+      "text": "Quel pays est voisin de la France au nord-est, après la Belgique ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le Luxembourg",
+          "correct": true
+        },
+        {
+          "text": "L'Italie"
+        },
+        {
+          "text": "La Suisse"
+        },
+        {
+          "text": "Les Pays-Bas"
+        }
+      ],
+      "explication": "La France partage 73 km de frontière avec le Luxembourg, entre la Moselle et la Meurthe-et-Moselle."
+    },
+    {
+      "id": "gf050",
+      "text": "Quelle ville est surnommée la « Ville rose » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Bordeaux"
+        },
+        {
+          "text": "Toulouse",
+          "correct": true
+        },
+        {
+          "text": "Montpellier"
+        },
+        {
+          "text": "Albi"
+        }
+      ],
+      "explication": "Toulouse doit ce surnom à ses bâtiments en brique de terre cuite, rosée au soleil."
+    },
+    {
+      "id": "gf051",
+      "text": "Quel numéro de département correspond au Rhône ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "33"
+        },
+        {
+          "text": "31"
+        },
+        {
+          "text": "69",
+          "correct": true
+        },
+        {
+          "text": "13"
+        }
+      ],
+      "explication": "Le 69 correspond au Rhône. Sa préfecture est Lyon, et il compte aussi la métropole de Lyon."
+    },
+    {
+      "id": "gf052",
+      "text": "Quel numéro de département correspond aux Bouches-du-Rhône ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "83"
+        },
+        {
+          "text": "13",
+          "correct": true
+        }
+      ],
+      "explication": "Le 13, avec Marseille pour préfecture, est l'un des départements les plus peuplés du sud de la France."
+    },
+    {
+      "id": "gf053",
+      "text": "Quelle ville est le chef-lieu de la région Nouvelle-Aquitaine ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La Rochelle"
+        },
+        {
+          "text": "Bordeaux",
+          "correct": true
+        },
+        {
+          "text": "Limoges"
+        },
+        {
+          "text": "Poitiers"
+        }
+      ],
+      "explication": "Bordeaux, port de la Lune, est la préfecture de la Gironde et de la Nouvelle-Aquitaine, la plus grande région de France métropolitaine."
+    },
+    {
+      "id": "gf054",
+      "text": "Lesquelles de ces fêtes ou événements ont lieu en France ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "La Tomatina"
+        },
+        {
+          "text": "Les 24 Heures du Mans",
+          "correct": true
+        },
+        {
+          "text": "Le Festival de Cannes",
+          "correct": true
+        },
+        {
+          "text": "L'Oktoberfest"
+        },
+        {
+          "text": "Le Carnaval de Rio"
+        },
+        {
+          "text": "Le Tour de France",
+          "correct": true
+        }
+      ],
+      "explication": "Cannes, le Tour de France et les 24 Heures du Mans sont français ; l'Oktoberfest, le Carnaval de Rio et la Tomatina sont ailleurs."
+    },
+    {
+      "id": "gf055",
+      "text": "Quel département porte le numéro 06 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Les Alpes-Maritimes",
+          "correct": true
+        },
+        {
+          "text": "Le Var"
+        },
+        {
+          "text": "Les Alpes-de-Haute-Provence"
+        },
+        {
+          "text": "Les Hautes-Alpes"
+        }
+      ],
+      "explication": "Les Alpes-Maritimes (06), dont la préfecture est Nice, regroupent la Côte d'Azur orientale et l'arrière-pays alpin."
+    },
+    {
+      "id": "gf056",
+      "text": "Quel quartier d'affaires se situe à l'ouest de Paris ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La Défense",
+          "correct": true
+        },
+        {
+          "text": "Bercy"
+        },
+        {
+          "text": "Montparnasse"
+        }
+      ],
+      "explication": "Le quartier de La Défense, bâti dans les années 1960, accueille la Grande Arche et de nombreuses tours."
+    },
+    {
+      "id": "gf057",
+      "text": "Que désigne le code 2A, dans les départements français ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La Savoie"
+        },
+        {
+          "text": "La Gironde"
+        },
+        {
+          "text": "La Haute-Corse"
+        },
+        {
+          "text": "La Corse-du-Sud",
+          "correct": true
+        }
+      ],
+      "explication": "La Corse-du-Sud porte le 2A et la Haute-Corse le 2B ; le 20 a été scindé en 1976."
+    },
+    {
+      "id": "gf058",
+      "text": "Lesquelles de ces villes sont traversées par la Garonne ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Bordeaux",
+          "correct": true
+        },
+        {
+          "text": "Toulouse",
+          "correct": true
+        },
+        {
+          "text": "Lyon"
+        },
+        {
+          "text": "Nantes"
+        },
+        {
+          "text": "Lille"
+        },
+        {
+          "text": "Strasbourg"
+        }
+      ],
+      "explication": "La Garonne traverse Toulouse et Bordeaux ; Nantes est sur la Loire, Lyon sur le Rhône, Strasbourg près du Rhin."
+    },
+    {
+      "id": "gf059",
+      "text": "Quel quartier parisien est dédié aux étudiants et aux universités ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le Marais"
+        },
+        {
+          "text": "Belleville"
+        },
+        {
+          "text": "La Défense"
+        },
+        {
+          "text": "Le Quartier latin",
+          "correct": true
+        }
+      ],
+      "explication": "Le Quartier latin doit son nom à l'usage du latin, qui y était la langue des étudiants au Moyen Âge. La Sorbonne y est installée."
+    },
+    {
+      "id": "gf060",
+      "text": "Lesquelles de ces villes sont capitales de région ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le Mans"
+        },
+        {
+          "text": "Reims"
+        },
+        {
+          "text": "Orléans",
+          "correct": true
+        },
+        {
+          "text": "Nîmes"
+        },
+        {
+          "text": "Toulouse",
+          "correct": true
+        },
+        {
+          "text": "Dijon",
+          "correct": true
+        }
+      ],
+      "explication": "Toulouse, Dijon et Orléans sont préfectures de région ; Nîmes, Reims et Le Mans sont d'importantes villes mais pas des capitales régionales."
+    },
+    {
+      "id": "gf061",
+      "text": "Quelle ville est surnommée la « Cité phocéenne » ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Toulon"
+        },
+        {
+          "text": "Marseille",
+          "correct": true
+        },
+        {
+          "text": "Nice"
+        },
+        {
+          "text": "Montpellier"
+        }
+      ],
+      "explication": "Marseille a été fondée vers 600 av. J.-C. par des Grecs de Phocée, d'où son surnom ; c'est la plus ancienne ville de France."
+    },
+    {
+      "id": "gf062",
+      "text": "Dans quel département la Loire prend-elle sa source ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La Loire"
+        },
+        {
+          "text": "Le Cantal"
+        },
+        {
+          "text": "L'Ardèche",
+          "correct": true
+        },
+        {
+          "text": "La Lozère"
+        }
+      ],
+      "explication": "Elle prend sa source au pied du mont Gerbier-de-Jonc, un ancien volcan, avant de traverser plusieurs départements."
+    },
+    {
+      "id": "gf063",
+      "text": "Lesquels de ces vents soufflent en France ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le monsoon"
+        },
+        {
+          "text": "Le sirocco"
+        },
+        {
+          "text": "Le mistral",
+          "correct": true
+        },
+        {
+          "text": "La tramontane",
+          "correct": true
+        },
+        {
+          "text": "La bise",
+          "correct": true
+        },
+        {
+          "text": "Le harmattan"
+        }
+      ],
+      "explication": "Le mistral, la tramontane et la bise sont des vents régionaux français ; sirocco, harmattan et mousson touchent d'autres régions."
+    },
+    {
+      "id": "gf064",
+      "text": "Quelle ville est la préfecture de la Seine-Maritime ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Rouen",
+          "correct": true
+        },
+        {
+          "text": "Dieppe"
+        },
+        {
+          "text": "Le Havre"
+        },
+        {
+          "text": "Caen"
+        }
+      ],
+      "explication": "Rouen est la préfecture de la Seine-Maritime ; Le Havre est le plus grand port du département."
+    },
+    {
+      "id": "gf065",
+      "text": "Quel est le plus haut sommet du Massif central ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le puy de Dôme"
+        },
+        {
+          "text": "Le puy de Sancy",
+          "correct": true
+        },
+        {
+          "text": "Le Mont Mézenc"
+        },
+        {
+          "text": "Le Cantal"
+        }
+      ],
+      "explication": "Le puy de Sancy culmine à 1 886 m, dans le massif des Monts-Dore, en Auvergne."
+    },
+    {
+      "id": "gf066",
+      "text": "Quelle île est surnommée « l'Île de Beauté » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Belle-Île"
+        },
+        {
+          "text": "Porquerolles"
+        },
+        {
+          "text": "La Corse",
+          "correct": true
+        },
+        {
+          "text": "La Sardaigne"
+        }
+      ],
+      "explication": "La Corse est la plus grande île de la France métropolitaine ; son point culminant est le Monte Cinto."
+    },
+    {
+      "id": "gf067",
+      "text": "Quel département porte le numéro 33 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Les Landes"
+        },
+        {
+          "text": "Le Lot"
+        },
+        {
+          "text": "La Gironde",
+          "correct": true
+        }
+      ],
+      "explication": "La Gironde (33), région du vin de Bordeaux, est le plus grand département de France métropolitaine par sa superficie."
+    },
+    {
+      "id": "gf068",
+      "text": "Lesquelles de ces villes sont dans le Nord de la France ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Perpignan"
+        },
+        {
+          "text": "Nice"
+        },
+        {
+          "text": "Roubaix",
+          "correct": true
+        },
+        {
+          "text": "Lille",
+          "correct": true
+        },
+        {
+          "text": "Ajaccio"
+        },
+        {
+          "text": "Dunkerque",
+          "correct": true
+        }
+      ],
+      "explication": "Lille, Dunkerque et Roubaix sont dans le Nord ; Perpignan, Nice et Ajaccio sont dans le Sud."
+    },
+    {
+      "id": "gf069",
+      "text": "Quel est le nom des gorges les plus célèbres de Provence ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Les gorges du Verdon",
+          "correct": true
+        },
+        {
+          "text": "Les gorges de l'Ardèche"
+        }
+      ],
+      "explication": "Le Verdon, dans les Alpes-de-Haute-Provence, a creusé un canyon de calcaire jusqu'à 700 m de profondeur."
+    },
+    {
+      "id": "gf070",
+      "text": "Quel pays minuscule est enclavé entre la France et l'Espagne ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Andorre",
+          "correct": true
+        },
+        {
+          "text": "Liechtenstein"
+        },
+        {
+          "text": "Monaco"
+        },
+        {
+          "text": "Saint-Marin"
+        }
+      ],
+      "explication": "La principauté d'Andorre, dans les Pyrénées, a deux coprinces : l'évêque d'Urgell et le président français."
+    },
+    {
+      "id": "gf071",
+      "text": "Quelle ville française est connue pour ses parfums ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Albi"
+        },
+        {
+          "text": "Pau"
+        },
+        {
+          "text": "Nîmes"
+        },
+        {
+          "text": "Grasse",
+          "correct": true
+        }
+      ],
+      "explication": "Grasse est la capitale mondiale du parfum depuis le XVIIIe siècle, grâce à ses cultures de fleurs (jasmin, rose de mai)."
+    },
+    {
+      "id": "gf072",
+      "text": "Quelle ville est la capitale de Provence-Alpes-Côte d'Azur ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Nice"
+        },
+        {
+          "text": "Marseille",
+          "correct": true
+        },
+        {
+          "text": "Toulon"
+        },
+        {
+          "text": "Avignon"
+        }
+      ],
+      "explication": "Marseille est la préfecture de la région PACA et du département des Bouches-du-Rhône."
+    },
+    {
+      "id": "gf073",
+      "text": "Quelle est la capitale de la Normandie ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Cherbourg"
+        },
+        {
+          "text": "Caen"
+        },
+        {
+          "text": "Rouen",
+          "correct": true
+        },
+        {
+          "text": "Le Havre"
+        }
+      ],
+      "explication": "Rouen, capitale régionale, est célèbre pour son Gros-Horloge, sa cathédrale peinte par Monet et le souvenir de Jeanne d'Arc."
+    },
+    {
+      "id": "gf074",
+      "text": "Quel département compte la tour Eiffel et l'Arc de triomphe ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Paris",
+          "correct": true
+        },
+        {
+          "text": "Les Yvelines"
+        },
+        {
+          "text": "Le Val-de-Marne"
+        },
+        {
+          "text": "Les Hauts-de-Seine"
+        }
+      ],
+      "explication": "Paris est à la fois une ville, un département (75) et une collectivité à statut particulier."
+    },
+    {
+      "id": "gf075",
+      "text": "Lesquelles de ces régions bordent la Manche ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Les Hauts-de-France",
+          "correct": true
+        },
+        {
+          "text": "L'Auvergne-Rhône-Alpes"
+        },
+        {
+          "text": "La Corse"
+        },
+        {
+          "text": "L'Occitanie"
+        },
+        {
+          "text": "La Normandie",
+          "correct": true
+        },
+        {
+          "text": "La Bretagne",
+          "correct": true
+        }
+      ],
+      "explication": "Normandie, Hauts-de-France et Bretagne ont une façade sur la Manche."
+    },
+    {
+      "id": "gf076",
+      "text": "Dans quel quartier parisien se trouve la place des Vosges ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Montmartre"
+        },
+        {
+          "text": "Le Quartier latin"
+        },
+        {
+          "text": "La Bastille"
+        },
+        {
+          "text": "Le Marais",
+          "correct": true
+        }
+      ],
+      "explication": "La place des Vosges, la plus ancienne place de Paris, a été inaugurée en 1612 ; Victor Hugo y a habité."
+    },
+    {
+      "id": "gf077",
+      "text": "Quel vent souffle en Languedoc et en Roussillon ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le mistral"
+        },
+        {
+          "text": "La tramontane",
+          "correct": true
+        },
+        {
+          "text": "La bise"
+        },
+        {
+          "text": "Le sirocco"
+        }
+      ],
+      "explication": "La tramontane, qui descend des Pyrénées, souffle du nord-ouest vers la Méditerranée."
+    },
+    {
+      "id": "gf078",
+      "text": "Quel département porte le numéro 59 ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Nord",
+          "correct": true
+        },
+        {
+          "text": "L'Aisne"
+        },
+        {
+          "text": "Le Pas-de-Calais"
+        },
+        {
+          "text": "La Somme"
+        }
+      ],
+      "explication": "Le Nord (59) est l'un des départements les plus peuplés de métropole ; sa préfecture est Lille."
+    },
+    {
+      "id": "gf079",
+      "text": "Quel ingénieur a creusé le canal du Midi au XVIIe siècle ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Colbert"
+        },
+        {
+          "text": "Vauban"
+        },
+        {
+          "text": "Pierre-Paul Riquet",
+          "correct": true
+        },
+        {
+          "text": "Gustave Eiffel"
+        }
+      ],
+      "explication": "Le canal du Midi, relie la Garonne à la Méditerranée ; il est inscrit à l'Unesco depuis 1996."
+    },
+    {
+      "id": "gf080",
+      "text": "Lesquelles de ces villes sont des ports ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Dunkerque",
+          "correct": true
+        },
+        {
+          "text": "Marseille",
+          "correct": true
+        },
+        {
+          "text": "Limoges"
+        },
+        {
+          "text": "Clermont-Ferrand"
+        },
+        {
+          "text": "Dijon"
+        },
+        {
+          "text": "Le Havre",
+          "correct": true
+        }
+      ],
+      "explication": "Marseille, Le Havre et Dunkerque sont des ports ; Dijon, Limoges et Clermont-Ferrand sont à l'intérieur des terres."
+    },
+    {
+      "id": "gf081",
+      "text": "Quelle ville française est le plus grand port de la Méditerranée ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Toulon"
+        },
+        {
+          "text": "Nice"
+        },
+        {
+          "text": "Sète"
+        },
+        {
+          "text": "Marseille",
+          "correct": true
+        }
+      ],
+      "explication": "Marseille-Fos est le premier port de France pour le trafic total de marchandises, avec les installations de Fos-sur-Mer."
+    },
+    {
+      "id": "gf082",
+      "text": "Dans quelle région se trouve le pont du Gard ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "L'Occitanie",
+          "correct": true
+        },
+        {
+          "text": "La Corse"
+        },
+        {
+          "text": "La Provence"
+        },
+        {
+          "text": "La Bretagne"
+        }
+      ],
+      "explication": "Le pont du Gard, haut de 49 m, a été construit au Ier siècle pour amener l'eau à Nîmes ; il est dans le Gard, en Occitanie."
+    },
+    {
+      "id": "gf083",
+      "text": "Quel vent froid et sec souffle dans la vallée du Rhône ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le foehn"
+        },
+        {
+          "text": "Le mistral",
+          "correct": true
+        },
+        {
+          "text": "La tramontane"
+        },
+        {
+          "text": "Le sirocco"
+        }
+      ],
+      "explication": "Le mistral peut dépasser les 100 km/h en Provence ; il est connu pour son ciel dégagé et sa fraîcheur."
+    },
+    {
+      "id": "gf084",
+      "text": "Lesquelles de ces îles sont françaises ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Ouessant",
+          "correct": true
+        },
+        {
+          "text": "Majorque"
+        },
+        {
+          "text": "Ré",
+          "correct": true
+        },
+        {
+          "text": "Capri"
+        },
+        {
+          "text": "Porquerolles",
+          "correct": true
+        },
+        {
+          "text": "Elbe"
+        }
+      ],
+      "explication": "Ouessant, Porquerolles et Ré sont françaises ; Capri est italienne, Majorque espagnole, l'île d'Elbe italienne."
+    },
+    {
+      "id": "gf085",
+      "text": "Quelle ville est la préfecture de la Marne ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Reims"
+        },
+        {
+          "text": "Troyes"
+        },
+        {
+          "text": "Épernay"
+        },
+        {
+          "text": "Châlons-en-Champagne",
+          "correct": true
+        }
+      ],
+      "explication": "Reims est la plus grande ville de la Marne, mais la préfecture est Châlons-en-Champagne."
+    },
+    {
+      "id": "gf086",
+      "text": "Dans quelle région se trouvent Dijon et Beaune, capitales du vin ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Hauts-de-France"
+        },
+        {
+          "text": "La Bretagne"
+        },
+        {
+          "text": "La Bourgogne-Franche-Comté",
+          "correct": true
+        },
+        {
+          "text": "La Normandie"
+        }
+      ],
+      "explication": "Dijon et Beaune sont au cœur des vignobles de Bourgogne ; Beaune organise chaque année la célèbre vente des vins des Hospices."
+    },
+    {
+      "id": "gf087",
+      "text": "Quelle ville est la capitale de la région Occitanie ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Perpignan"
+        },
+        {
+          "text": "Montpellier"
+        },
+        {
+          "text": "Nîmes"
+        },
+        {
+          "text": "Toulouse",
+          "correct": true
+        }
+      ],
+      "explication": "Toulouse, préfecture de la région Occitanie, est la capitale de l'aéronautique avec Airbus."
+    },
+    {
+      "id": "gf088",
+      "text": "Lesquelles de ces régions sont en France métropolitaine ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "La Martinique"
+        },
+        {
+          "text": "La Bretagne",
+          "correct": true
+        },
+        {
+          "text": "La Corse",
+          "correct": true
+        },
+        {
+          "text": "La Réunion"
+        },
+        {
+          "text": "La Normandie",
+          "correct": true
+        },
+        {
+          "text": "La Guyane"
+        }
+      ],
+      "explication": "Bretagne, Normandie et Corse sont des régions de métropole ; Guyane, La Réunion et Martinique sont d'outre-mer."
+    },
+    {
+      "id": "gf089",
+      "text": "Lesquels de ces massifs sont en France ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Les Balkans"
+        },
+        {
+          "text": "Les Alpes",
+          "correct": true
+        },
+        {
+          "text": "Les Carpates"
+        },
+        {
+          "text": "Les Vosges",
+          "correct": true
+        },
+        {
+          "text": "Les Pyrénées",
+          "correct": true
+        },
+        {
+          "text": "Les Apennins"
+        }
+      ],
+      "explication": "Alpes, Pyrénées et Vosges sont des massifs français ; Carpates, Apennins et Balkans sont ailleurs en Europe."
+    },
+    {
+      "id": "gf090",
+      "text": "Quel département d'outre-mer se trouve en Amérique du Sud ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La Guadeloupe"
+        },
+        {
+          "text": "La Guyane",
+          "correct": true
+        },
+        {
+          "text": "La Martinique"
+        },
+        {
+          "text": "Mayotte"
+        }
+      ],
+      "explication": "La Guyane est située au nord du Brésil ; elle abrite le Centre spatial guyanais de Kourou, d'où partent les fusées européennes."
+    },
+    {
+      "id": "gf091",
+      "text": "Lesquels de ces volcans sont en France ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le puy de Dôme",
+          "correct": true
+        },
+        {
+          "text": "L'Etna"
+        },
+        {
+          "text": "Le Stromboli"
+        },
+        {
+          "text": "La montagne Pelée",
+          "correct": true
+        },
+        {
+          "text": "Le Vésuve"
+        },
+        {
+          "text": "Le piton de la Fournaise",
+          "correct": true
+        }
+      ],
+      "explication": "Puy de Dôme, montagne Pelée et piton de la Fournaise sont français ; l'Etna, le Vésuve et le Stromboli sont italiens."
+    },
+    {
+      "id": "gf092",
+      "text": "Lesquels de ces sites sont inscrits au patrimoine mondial de l'Unesco en France ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Le Mont-Saint-Michel",
+          "correct": true
+        },
+        {
+          "text": "La Cité de Carcassonne",
+          "correct": true
+        },
+        {
+          "text": "Le Colisée"
+        },
+        {
+          "text": "L'Alhambra"
+        },
+        {
+          "text": "Stonehenge"
+        },
+        {
+          "text": "Le canal du Midi",
+          "correct": true
+        }
+      ],
+      "explication": "Mont-Saint-Michel, canal du Midi et Cité de Carcassonne sont à l'Unesco ; les trois autres sont à l'étranger."
+    },
+    {
+      "id": "gf093",
+      "text": "Quel département porte le numéro 29 ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le Finistère",
+          "correct": true
+        },
+        {
+          "text": "Le Morbihan"
+        },
+        {
+          "text": "L'Ille-et-Vilaine"
+        },
+        {
+          "text": "Les Côtes-d'Armor"
+        }
+      ],
+      "explication": "Le Finistère, dont le nom vient du latin « finis terrae » (fin de la terre), est le département le plus à l'ouest."
+    },
+    {
+      "id": "gf094",
+      "text": "Quel gouffre vertigineux se trouve dans le Lot ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le gouffre de Lombrives"
+        },
+        {
+          "text": "La grotte de Lascaux"
+        },
+        {
+          "text": "Le gouffre de Padirac",
+          "correct": true
+        },
+        {
+          "text": "Les grottes de Bétharram"
+        }
+      ],
+      "explication": "Le gouffre de Padirac a 75 m de profondeur ; on y parcourt en barque une rivière souterraine."
+    },
+    {
+      "id": "gf095",
+      "text": "Quel lieu est le point de départ du 0 km des routes de France ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La place de la République"
+        },
+        {
+          "text": "L'Arc de triomphe"
+        },
+        {
+          "text": "La tour Eiffel"
+        },
+        {
+          "text": "Le parvis de Notre-Dame",
+          "correct": true
+        }
+      ],
+      "explication": "Une plaque de bronze sur le parvis de Notre-Dame, à Paris, indique le « point zéro » des routes de France."
+    },
+    {
+      "id": "gf096",
+      "text": "Lesquelles de ces villes sont traversées par la Loire ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Tours",
+          "correct": true
+        },
+        {
+          "text": "Nantes",
+          "correct": true
+        },
+        {
+          "text": "Orléans",
+          "correct": true
+        },
+        {
+          "text": "Toulouse"
+        },
+        {
+          "text": "Lyon"
+        },
+        {
+          "text": "Bordeaux"
+        }
+      ],
+      "explication": "La Loire traverse Nantes, Orléans et Tours ; Lyon est sur le Rhône, Bordeaux et Toulouse sur la Garonne."
+    },
+    {
+      "id": "gf097",
+      "text": "Quelle ville est la préfecture de l'Isère ?",
+      "seconds": 12,
+      "choices": [
+        {
+          "text": "Annecy"
+        },
+        {
+          "text": "Grenoble",
+          "correct": true
+        }
+      ],
+      "explication": "Grenoble, au pied du Vercors et de la Chartreuse, est surnommée la « capitale des Alpes »."
+    },
+    {
+      "id": "gf098",
+      "text": "Lesquelles de ces villes sont dans le Sud de la France ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Rouen"
+        },
+        {
+          "text": "Perpignan",
+          "correct": true
+        },
+        {
+          "text": "Nice",
+          "correct": true
+        },
+        {
+          "text": "Lille"
+        },
+        {
+          "text": "Amiens"
+        },
+        {
+          "text": "Montpellier",
+          "correct": true
+        }
+      ],
+      "explication": "Perpignan, Nice et Montpellier sont dans le Sud ; Lille, Rouen et Amiens sont dans le nord du pays."
+    },
+    {
+      "id": "gf099",
+      "text": "Quel pays est voisin de la France au sud-est, au-delà des Alpes ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La Slovénie"
+        },
+        {
+          "text": "L'Italie",
+          "correct": true
+        },
+        {
+          "text": "Monaco"
+        }
+      ],
+      "explication": "La frontière franco-italienne suit la crête des Alpes ; le tunnel du Fréjus et celui du Mont-Blanc relient les deux pays."
+    },
+    {
+      "id": "gf100",
+      "text": "Lesquels de ces climats existent en France métropolitaine ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Désertique"
+        },
+        {
+          "text": "Polaire"
+        },
+        {
+          "text": "Équatorial"
+        },
+        {
+          "text": "Montagnard",
+          "correct": true
+        },
+        {
+          "text": "Océanique",
+          "correct": true
+        },
+        {
+          "text": "Méditerranéen",
+          "correct": true
+        }
+      ],
+      "explication": "Les climats océanique, méditerranéen, continental et montagnard se partagent la métropole ; les climats équatorial, désertique et polaire n'existent pas."
+    },
+    {
+      "id": "gf101",
+      "text": "Quelle ville est la capitale des Gaules ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Marseille"
+        },
+        {
+          "text": "Lyon",
+          "correct": true
+        },
+        {
+          "text": "Paris"
+        },
+        {
+          "text": "Bordeaux"
+        }
+      ],
+      "explication": "Fondée en 43 av. J.-C. sous le nom de Lugdunum, Lyon était la capitale des Trois Gaules à l'époque romaine."
+    },
+    {
+      "id": "gf102",
+      "text": "Lesquels de ces mots désignent des types de paysage de France ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Une garrigue",
+          "correct": true
+        },
+        {
+          "text": "Un fjord"
+        },
+        {
+          "text": "Un causse",
+          "correct": true
+        },
+        {
+          "text": "Une savane"
+        },
+        {
+          "text": "Une toundra"
+        },
+        {
+          "text": "Un bocage",
+          "correct": true
+        }
+      ],
+      "explication": "Causses, garrigue et bocage sont des paysages français ; toundra, savane et fjord sont ailleurs."
+    },
+    {
+      "id": "gf103",
+      "text": "Lesquelles de ces villes sont sur la côte méditerranéenne ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Lille"
+        },
+        {
+          "text": "Toulon",
+          "correct": true
+        },
+        {
+          "text": "Bordeaux"
+        },
+        {
+          "text": "Marseille",
+          "correct": true
+        },
+        {
+          "text": "Nice",
+          "correct": true
+        },
+        {
+          "text": "Nantes"
+        }
+      ],
+      "explication": "Marseille, Nice et Toulon sont sur la Méditerranée ; Bordeaux et Nantes touchent l'Atlantique de loin, Lille est dans le Nord."
+    },
+    {
+      "id": "gf104",
+      "text": "Quel massif sépare la France de la Suisse, au nord de Genève ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Le Jura",
+          "correct": true
+        },
+        {
+          "text": "Les Vosges"
+        },
+        {
+          "text": "Le Massif central"
+        },
+        {
+          "text": "Les Alpes"
+        }
+      ],
+      "explication": "Le Jura, qui a donné son nom à une période géologique, est une chaîne de moyenne montagne couverte de forêts de sapins."
+    },
+    {
+      "id": "gf105",
+      "text": "Quelle ville est la préfecture du Finistère ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Lorient"
+        },
+        {
+          "text": "Morlaix"
+        },
+        {
+          "text": "Quimper",
+          "correct": true
+        },
+        {
+          "text": "Brest"
+        }
+      ],
+      "explication": "Quimper est la préfecture du Finistère ; Brest, plus grande, n'est pas la préfecture."
+    },
+    {
+      "id": "gf106",
+      "text": "Dans quelle mer se trouve Dunkerque ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La Manche"
+        },
+        {
+          "text": "La Baltique"
+        },
+        {
+          "text": "La mer du Nord",
+          "correct": true
+        },
+        {
+          "text": "L'océan Atlantique"
+        }
+      ],
+      "explication": "Dunkerque est un port de la mer du Nord, à quelques kilomètres de la frontière belge."
+    },
+    {
+      "id": "gf107",
+      "text": "Quel numéro de département correspond à Paris ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "13"
+        },
+        {
+          "text": "75",
+          "correct": true
+        },
+        {
+          "text": "69"
+        },
+        {
+          "text": "92"
+        }
+      ],
+      "explication": "Le 75 est le numéro de Paris. À l'origine, les numéros suivent l'ordre alphabétique des départements."
+    },
+    {
+      "id": "gf108",
+      "text": "Quelle dune est l'une des plus hautes d'Europe, près d'Arcachon ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "La dune de Wissant"
+        },
+        {
+          "text": "La dune de Nida"
+        },
+        {
+          "text": "La dune de Merlimont"
+        },
+        {
+          "text": "La dune du Pilat",
+          "correct": true
+        }
+      ],
+      "explication": "La dune du Pilat, haute de plus de 100 m, avance lentement vers les terres en déplaçant du sable chaque année."
+    },
+    {
+      "id": "gf109",
+      "text": "Quelle est la préfecture de la Bretagne ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Rennes",
+          "correct": true
+        },
+        {
+          "text": "Nantes"
+        },
+        {
+          "text": "Brest"
+        },
+        {
+          "text": "Quimper"
+        }
+      ],
+      "explication": "Rennes est la capitale de la région Bretagne et la préfecture d'Ille-et-Vilaine."
+    },
+    {
+      "id": "gf110",
+      "text": "Quelles îles françaises sont situées dans la Manche, près de la Normandie ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Les îles Chausey",
+          "correct": true
+        },
+        {
+          "text": "Les îles de Lérins"
+        },
+        {
+          "text": "Les îles Glénan"
+        },
+        {
+          "text": "Les îles d'Hyères"
+        }
+      ],
+      "explication": "L'archipel de Chausey, entre Granville et Jersey, est célèbre pour son granit et ses grandes marées."
+    },
+    {
+      "id": "gf111",
+      "text": "Lesquelles de ces régions n'ont pas de façade maritime ?",
+      "seconds": 30,
+      "choices": [
+        {
+          "text": "Corse"
+        },
+        {
+          "text": "Bretagne"
+        },
+        {
+          "text": "Centre-Val de Loire",
+          "correct": true
+        },
+        {
+          "text": "Auvergne-Rhône-Alpes",
+          "correct": true
+        },
+        {
+          "text": "Bourgogne-Franche-Comté",
+          "correct": true
+        },
+        {
+          "text": "Normandie"
+        }
+      ],
+      "explication": "Auvergne-Rhône-Alpes, Bourgogne-Franche-Comté et Centre-Val de Loire sont à l'intérieur des terres."
+    },
+    {
+      "id": "gf112",
+      "text": "Quel fleuve forme une partie de la frontière entre la France et l'Allemagne ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le Danube"
+        },
+        {
+          "text": "La Moselle"
+        },
+        {
+          "text": "Le Rhin",
+          "correct": true
+        },
+        {
+          "text": "La Meuse"
+        }
+      ],
+      "explication": "Le Rhin sépare l'Alsace du pays de Bade, et Strasbourg est la grande ville française de la rive gauche."
+    },
+    {
+      "id": "gf113",
+      "text": "Dans quelle région se trouve Strasbourg ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Bourgogne-Franche-Comté"
+        },
+        {
+          "text": "Île-de-France"
+        },
+        {
+          "text": "Hauts-de-France"
+        },
+        {
+          "text": "Grand Est",
+          "correct": true
+        }
+      ],
+      "explication": "Strasbourg est la capitale du Grand Est, région née en 2016 de la fusion de l'Alsace, de la Lorraine et de Champagne-Ardenne."
+    },
+    {
+      "id": "gf114",
+      "text": "Quel est le plus petit département de France métropolitaine par la superficie ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Le Val-de-Marne"
+        },
+        {
+          "text": "Paris",
+          "correct": true
+        },
+        {
+          "text": "Les Hauts-de-Seine"
+        },
+        {
+          "text": "Le Territoire de Belfort"
+        }
+      ],
+      "explication": "Paris (105 km²) est le plus petit département de la métropole, devant les Hauts-de-Seine."
+    },
+    {
+      "id": "gf115",
+      "text": "Quelle ville est le chef-lieu de la région Auvergne-Rhône-Alpes ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Clermont-Ferrand"
+        },
+        {
+          "text": "Saint-Étienne"
+        },
+        {
+          "text": "Lyon",
+          "correct": true
+        },
+        {
+          "text": "Grenoble"
+        }
+      ],
+      "explication": "Lyon est la préfecture du Rhône et de la région."
+    },
+    {
+      "id": "gf116",
+      "text": "Dans quel océan se trouve la Polynésie française ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "L'océan Pacifique",
+          "correct": true
+        },
+        {
+          "text": "L'océan Arctique"
+        },
+        {
+          "text": "L'océan Indien"
+        },
+        {
+          "text": "L'océan Atlantique"
+        }
+      ],
+      "explication": "La Polynésie française regroupe plus de cent îles, dont Tahiti, Bora-Bora et les Marquises."
+    },
+    {
+      "id": "gf117",
+      "text": "Quel fleuve traverse Toulouse et Bordeaux ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "La Dordogne"
+        },
+        {
+          "text": "La Garonne",
+          "correct": true
+        },
+        {
+          "text": "La Loire"
+        },
+        {
+          "text": "La Charente"
+        }
+      ],
+      "explication": "La Garonne, issue des Pyrénées, forme à Bec d'Ambès la Gironde en rejoignant la Dordogne."
+    },
+    {
+      "id": "gf118",
+      "text": "Quel port est le premier de France pour les conteneurs, sur la Manche ?",
+      "seconds": 20,
+      "choices": [
+        {
+          "text": "Calais"
+        },
+        {
+          "text": "Cherbourg"
+        },
+        {
+          "text": "Dunkerque"
+        },
+        {
+          "text": "Le Havre",
+          "correct": true
+        }
+      ],
+      "explication": "Le Havre, à l'embouchure de la Seine, est le premier port français pour les conteneurs ; sa reconstruction est due à Auguste Perret."
+    },
+    {
+      "id": "gf119",
+      "text": "Quelle ville est la capitale de la région Hauts-de-France ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Calais"
+        },
+        {
+          "text": "Lille",
+          "correct": true
+        },
+        {
+          "text": "Roubaix"
+        },
+        {
+          "text": "Amiens"
+        }
+      ],
+      "explication": "Lille est la préfecture du Nord et de la région Hauts-de-France ; la vieille ville a conservé de nombreux bâtiments flamands."
+    },
+    {
+      "id": "gf120",
+      "text": "Pourquoi surnomme-t-on la France métropolitaine « l'Hexagone » ?",
+      "seconds": 15,
+      "choices": [
+        {
+          "text": "Pour ses six fleuves"
+        },
+        {
+          "text": "Pour ses six pays voisins"
+        },
+        {
+          "text": "Pour ses six régions"
+        },
+        {
+          "text": "Pour sa forme",
+          "correct": true
+        }
+      ],
+      "explication": "Le contour de la France métropolitaine évoque grossièrement un polygone à six côtés : trois côtés maritimes et trois frontières terrestres."
+    }
+  ]
+}
