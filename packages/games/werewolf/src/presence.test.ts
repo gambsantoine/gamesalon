@@ -33,6 +33,7 @@ describe("Loup-Garou : joueurs hors-ligne", () => {
     expect(s.due).toBe(s.minAt); // comme une étape sans acteur
     expect(s.endsAt).toBeGreaterThan(s.minAt); // la durée affichée ne bouge pas
     const seq = s.seq;
+    s = fire(s); // « se rendort », puis l'étape suivante
     s = fire(s);
     expect(s.seq).not.toBe(seq);
     expect(s.dead).toEqual([]);

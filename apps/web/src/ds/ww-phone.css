@@ -94,7 +94,7 @@ button.wwph-row { cursor: pointer; }
 .wwph-note-row { display: flex; align-items: flex-start; gap: 12px; text-align: left; }
 .wwph-note-ico { font-size: 22px; line-height: 1; }
 .wwph-target { display: grid; gap: 8px; }
-.wwph-target > button { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 48px; padding: 6px 16px; border-radius: 16px; border: 2px solid #FF5D5D; background: rgb(255 93 93 / .12); color: var(--ds-text); font: 800 16px "Bricolage Grotesque", system-ui, sans-serif; text-align: left; cursor: pointer; }
+.wwph-target > select { width: 100%; box-sizing: border-box; color-scheme: dark; min-height: 48px; padding: 6px 16px; border-radius: 16px; border: 2px solid #FF5D5D; background: rgb(255 93 93 / .12); color: var(--ds-text); font: 800 16px "Bricolage Grotesque", system-ui, sans-serif; text-align: left; cursor: pointer; }
 .wwph-tabs { flex: none; width: 100%; display: flex; gap: 8px; }
 .wwph-tabs button { flex: 1; min-height: 44px; border-radius: 999px; border: 2px solid #5B4FA8; background: transparent; color: var(--ds-text); font: 800 14px "Bricolage Grotesque", system-ui, sans-serif; cursor: pointer; }
 .wwph-tabs button[aria-selected="true"] { background: #3A2B86; border-color: var(--or); }
@@ -207,3 +207,7 @@ button.wwph-row { cursor: pointer; }
 @keyframes wwph-aura { 0%, 100% { box-shadow: 0 0 14px rgb(123 97 240 / .35); } 50% { box-shadow: 0 0 34px rgb(185 168 255 / .7); } }
 @keyframes wwph-spin { to { transform: rotate(360deg); } }
 @keyframes wwph-shine { to { transform: translateX(120%); } }
+
+/* Passer son tour de nuit : discret, sous la barre de temps. */
+.wwph-skipturn { flex: none; align-self: flex-end; min-height: 44px; padding: 0 16px; border: 2px solid #5B4FA8; border-radius: 999px; background: transparent; color: var(--ds-soft); font: 800 14px "Bricolage Grotesque", system-ui, sans-serif; cursor: pointer; }
+.wwph-skipturn:active { transform: scale(.96); }

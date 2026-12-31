@@ -13,12 +13,16 @@ export const PACE: Record<Pace, { step: number; day: number; vote: number; mayor
 export const DEAL_MS = 60000, DAWN_MS = 8000, REVEAL_MS = 8000;
 /** Fin anticipée d'une étape de nuit : entre 25 % et 45 % de sa durée (tiré au sort à chaque étape, rôle présent ou non). */
 export const EARLY_MIN = 0.25, EARLY_SPAN = 0.2;
+/** Quand tous les acteurs d'une étape ont passé leur tour : attente avant « se rendort » ; puis durée de cette annonce avant l'étape suivante. */
+export const SKIP_GRACE_MS = 2000, SLEEP_MS = 1800;
 export const CHAT_MAX = 80, CHAT_GAP_MS = 1500, CHAT_PER_NIGHT = 60, CHAT_KEEP = 100;
 export const QUICK = ["ww.quick.agree", "ww.quick.disagree", "ww.quick.hurry", "ww.quick.silent", "ww.quick.unsure"];
 
 export interface WwNight {
   /** Joueurs ayant agi à l'étape en cours. */
   done: string[];
+  /** « Se rendort » annoncé : l'étape ne prend plus d'action et la suivante démarre à l'échéance. */
+  closing?: boolean;
   wolfVotes: Record<string, string>;
   victim: string | null;
   /** Attaques de la nuit : les loups peuvent être arrêtés (protection, immunité), les autres non. */
@@ -67,7 +71,7 @@ export interface WwState {
   candidates: string[];
   powers: Power[];
   then: "day" | "night";
-  chats: { wolves: WwChatLine[]; lovers: WwChatLine[]; dead: WwChatLine[] };
+  chats: { wolves: WwChatLine[]; dead: WwChatLine[] };
   chatId: number;
   chatAt: Record<string, number>;
   chatCount: Record<string, number>;

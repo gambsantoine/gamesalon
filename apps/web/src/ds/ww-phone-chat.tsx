@@ -35,7 +35,6 @@ export function WwChatView({ channel, chat, me, who, title, sub, icon, targets, 
       </div>
       {chat.canWrite ? (
         <>
-          {chat.quick.length > 0 && <div className="wwph-quick">{chat.quick.map((q) => <button key={q} type="button" className="wwph-pill" onClick={() => send("quick", { channel, id: q })}>{ww(q)}</button>)}</div>}
           <form className="wwph-write" onSubmit={(e) => { e.preventDefault(); submit(); }}>
             <input className="wwph-input" value={text} maxLength={80} placeholder={P.writeTo[channel]} aria-label={P.writeTo[channel]} onChange={(e) => setText(e.target.value)} enterKeyHint="send" />
             <button type="submit" className="wwph-send" aria-label={P.send} disabled={!text.trim()}>➤</button>

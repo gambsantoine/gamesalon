@@ -3,7 +3,7 @@ import { campOf, STEP_ROLES } from "./camps.js";
 import { parseOptions } from "./compose.js";
 import { roleDef, ROLES, STEP_END } from "./roles/index.js";
 import {
-  aliveIds, allPresentVoted, CHAT_GAP_MS, CHAT_KEEP, CHAT_MAX, CHAT_PER_NIGHT, DAWN_MS, DEAL_MS, EARLY_MIN, EARLY_SPAN, freshNight, isAlive, isAway, PACE, QUICK, REVEAL_MS,
+  aliveIds, allPresentVoted, CHAT_GAP_MS, CHAT_KEEP, CHAT_MAX, CHAT_PER_NIGHT, DAWN_MS, DEAL_MS, EARLY_MIN, EARLY_SPAN, freshNight, SKIP_GRACE_MS, SLEEP_MS, isAlive, isAway, PACE, QUICK, REVEAL_MS,
   type Line, type Winner, type WwState,
 } from "./state.js";
 import { NIGHT_STEPS, REASON_MAX, VOTE_REASONS, type ChatChannel, type NightStep, type RoleId, type WwLogEntry, type WwOptions } from "./types.js";
@@ -53,7 +53,7 @@ export function newState(config: unknown, players: Player[], ctx: Ctx): WwState 
     options, players: ids, roles: Object.fromEntries(ids.map((p, i) => [p, shuffled[i]!])), dead: [], mayor: null, lovers: null,
     phase: "deal", day: 0, plan: NIGHT_STEPS.filter((st) => STEP_ROLES[st] === "always" || (STEP_ROLES[st] as RoleId[]).some((r) => options.composition[r])), idx: -1, seq: 0, startedAt: ctx.now, endsAt: 0, due: 0, minAt: 0, night: freshNight(), guardLast: null,
     potions: {}, infos: {}, ready: [], away: [], votes: {}, lastVotes: {}, candidates: [], powers: [], then: "day",
-    chats: { wolves: [], lovers: [], dead: [] }, chatId: 0, chatAt: {}, chatCount: {},
+    chats: { wolves: [], dead: [] }, chatId: 0, chatAt: {}, chatCount: {},
     alias: Object.fromEntries(shuffle(ids, ctx.random).map((p, i) => [p, `anon${i + 1}`])),
     log: [], logId: 0, narration: null, winner: null, finished: false,
   };
@@ -66,7 +66,7 @@ export function newState(config: unknown, players: Player[], ctx: Ctx): WwState 
 // ── Nuit ─────────────────────────────────────────────────────────────────────
 function startNight(d: WwState, ctx: Ctx): void {
   d.day++; d.idx = -1; d.night = freshNight();
-  d.chats.wolves = []; d.chats.lovers = []; d.chatCount = {}; d.votes = {};
+  d.chats.wolves = []; d.chatCount = {}; d.votes = {};
   log(d, "phase", "ww.log.night", { n: String(d.day) });
   say(d, "ww.say.night");
   nextStep(d, ctx);
@@ -74,6 +74,11 @@ function startNight(d: WwState, ctx: Ctx): void {
 
 /** L'Héritier et Cupidon n'agissent que la première nuit : leur étape saute ensuite (règle connue, rien à cacher). */
 const stepActive = (d: WwState, step: NightStep) => (step === "heir" || step === "cupid" ? d.day === 1 : true);
+/** Une étape dont tous les détenteurs sont morts (rôles révélés à leur mort, donc rien à cacher) n'est pas jouée. Sans révélation, elle dure comme les autres. */
+const stepHasLiving = (d: WwState, step: NightStep) => {
+  const roles = STEP_ROLES[step];
+  return !d.options.revealDead || roles === "always" || d.players.some((p) => isAlive(d, p) && roles.includes(d.roles[p]!));
+};
 
 /**
  * Anti-fuite : chaque étape dure `PACE.step`, que le rôle existe, soit mort ou n'ait plus rien à faire.
@@ -81,14 +86,21 @@ const stepActive = (d: WwState, step: NightStep) => (step === "heir" || step ===
  * une étape sans acteur dure donc exactement comme une étape où tout le monde a joué vite.
  */
 function nextStep(d: WwState, ctx: Ctx): void {
-  do d.idx++; while (d.idx < NIGHT_STEPS.length && !(d.plan.includes(NIGHT_STEPS[d.idx]!) && stepActive(d, NIGHT_STEPS[d.idx]!)));
+  do d.idx++; while (d.idx < NIGHT_STEPS.length && !(d.plan.includes(NIGHT_STEPS[d.idx]!) && stepActive(d, NIGHT_STEPS[d.idx]!) && stepHasLiving(d, NIGHT_STEPS[d.idx]!)));
   if (d.idx >= NIGHT_STEPS.length) return dawn(d, ctx);
   const ms = PACE[d.options.pace].step;
   enter(d, ctx, "night", ms);
   d.minAt = ctx.now + Math.floor(ms * (EARLY_MIN + EARLY_SPAN * ctx.random()));
-  d.night.done = [];
+  d.night.done = []; d.night.closing = false;
   say(d, `ww.say.wake.${NIGHT_STEPS[d.idx]!}`);
   d.due = awaited(d).length ? d.endsAt : d.minAt;
+}
+
+/** Annonce la fin du tour du rôle (« se rendort »), puis l'étape suivante démarre après SLEEP_MS. */
+function closeStep(d: WwState, ctx: Ctx): void {
+  d.night.closing = true;
+  d.due = ctx.now + SLEEP_MS;
+  say(d, `ww.say.sleep.${curStep(d)!}`);
 }
 
 function endStep(d: WwState, ctx: Ctx): void {
@@ -98,7 +110,7 @@ function endStep(d: WwState, ctx: Ctx): void {
 
 function afterAct(d: WwState, ctx: Ctx): void {
   if (!awaited(d).every((p) => d.night.done.includes(p))) return;
-  if (ctx.now >= d.minAt) endStep(d, ctx);
+  if (ctx.now >= d.minAt) closeStep(d, ctx);
   else d.due = d.minAt;
 }
 
@@ -254,12 +266,11 @@ export function canWrite(d: WwState, pid: string, ch: ChatChannel): boolean {
   if (!d.players.includes(pid)) return false;
   const alive = isAlive(d, pid);
   if (ch === "dead") return !alive;
-  if (ch === "lovers") return alive && !!d.lovers?.includes(pid) && d.phase === "night";
   return alive && campOf(d.roles[pid]!) === "wolves" && curStep(d) === "wolves";
 }
 
 function chat(d: WwState, ctx: Ctx, pid: string, ch: unknown, text: string | null): boolean {
-  if ((ch !== "wolves" && ch !== "lovers" && ch !== "dead") || !text || !canWrite(d, pid, ch)) return false;
+  if ((ch !== "wolves" && ch !== "dead") || !text || !canWrite(d, pid, ch)) return false;
   const last = d.chatAt[pid];
   if ((last !== undefined && ctx.now - last < CHAT_GAP_MS) || (d.chatCount[pid] ?? 0) >= CHAT_PER_NIGHT) return false;
   d.chats[ch].push({ id: ++d.chatId, from: pid, text, at: ctx.now });
@@ -272,7 +283,7 @@ function chat(d: WwState, ctx: Ctx, pid: string, ch: unknown, text: string | nul
 function advance(d: WwState, ctx: Ctx): void {
   switch (d.phase) {
     case "deal": return startNight(d, ctx);
-    case "night": return endStep(d, ctx);
+    case "night": return d.night.closing ? endStep(d, ctx) : closeStep(d, ctx);
     case "dawn": case "reveal": return settle(d, ctx);
     case "mayor": return closeMayor(d, ctx);
     case "day": return startVote(d, ctx);
@@ -326,8 +337,9 @@ function presence(d: WwState, ctx: Ctx, data: unknown): boolean {
     case "deal": if (allReady(d)) startNight(d, ctx); break;
     case "night": {
       const all = awaited(d).every((p) => d.night.done.includes(p));
+      if (d.night.closing) break;
       if (!all) d.due = d.endsAt;
-      else if (ctx.now >= d.minAt) endStep(d, ctx);
+      else if (ctx.now >= d.minAt) closeStep(d, ctx);
       else d.due = d.minAt;
       break;
     }
@@ -358,10 +370,17 @@ function playerEvent(d: WwState, ctx: Ctx, pid: string, name: string, data: Reco
       }
       const step = curStep(d);
       const def = roleDef(d.roles[pid]!);
-      if (!step || !def?.act || data?.id !== step || !canActNow(d, pid) || (d.night.done.includes(pid) && !def.revote)) return false;
+      if (!step || d.night.closing || !def?.act || data?.id !== step || !canActNow(d, pid) || (d.night.done.includes(pid) && !def.revote)) return false;
       if (!def.act(d, pid, data, ctx)) return false;
       if (!d.night.done.includes(pid)) d.night.done.push(pid);
       afterAct(d, ctx);
+      return true;
+    }
+    case "skip": {
+      // Passer son tour : même effet qu'une action « rien », sans cible. Quand tout le monde a joué, 2 s puis « se rendort ».
+      if (d.phase !== "night" || d.night.closing || !canActNow(d, pid) || d.night.done.includes(pid)) return false;
+      d.night.done.push(pid);
+      if (awaited(d).every((p) => d.night.done.includes(p))) d.due = Math.min(d.due || Infinity, ctx.now + SKIP_GRACE_MS);
       return true;
     }
     case "run":

@@ -50,13 +50,12 @@ function promptOf(s: WwState, pid: string): WwPrompt | null {
 function chatsOf(s: WwState, pid: string, role: RoleId): WwMe["chats"] {
   const alive = isAlive(s, pid);
   const out: WwMe["chats"] = {};
-  const mk = (ch: "wolves" | "lovers" | "dead", lines = s.chats[ch]): WwChat => ({ lines, quick: QUICK, canWrite: canWrite(s, pid, ch) });
+  const mk = (ch: "wolves" | "dead", lines = s.chats[ch]): WwChat => ({ lines, quick: QUICK, canWrite: canWrite(s, pid, ch) });
   if (!alive) out.dead = mk("dead");
   if (s.phase === "night") {
     if (campOf(role) === "wolves") out.wolves = mk("wolves");
     else if (alive && roleDef(role)?.spiesWolves && curStep(s) === "wolves")
       out.wolves = { lines: s.chats.wolves.map((l) => ({ ...l, from: s.alias[l.from] ?? "anon" })), quick: [], canWrite: false };
-    if (alive && s.lovers?.includes(pid)) out.lovers = mk("lovers");
   }
   return out;
 }

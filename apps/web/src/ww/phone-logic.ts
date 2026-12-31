@@ -4,7 +4,7 @@ import { REASON_MAX, type ChatChannel, type VoteReason, type WwMe, type WwView }
 export type PhoneScreen = "none" | "done" | "deal" | "dealWait" | "pick" | "potions" | "guess" | "power" | "vote" | "mayor" | "chat" | "dead" | "night" | "dawn" | "day" | "reveal" | "wait";
 
 /** Canaux de chat ouverts pour ce joueur, dans l'ordre d'affichage. */
-export const channelsOf = (me: WwMe): ChatChannel[] => (["wolves", "lovers", "dead"] as const).filter((c) => !!me.chats[c]);
+export const channelsOf = (me: WwMe): ChatChannel[] => (["wolves", "dead"] as const).filter((c) => !!me.chats[c]);
 
 export function screenOf(g: WwView): PhoneScreen {
   const me = g.me;
@@ -52,6 +52,7 @@ export const ev = {
   act: (id: string, targets: string[], choice?: string) => ({ name: "act", data: { id, targets, ...(choice ? { choice } : {}) } }),
   vote: (target: string | null, reason?: string | null) => ({ name: "vote", data: { target, ...(reason ? { reason } : {}) } }),
   run: () => ({ name: "run" }),
+  skip: () => ({ name: "skip" }),
   chat: (channel: ChatChannel, text: string) => ({ name: "chat", data: { channel, text } }),
   quick: (channel: ChatChannel, id: string) => ({ name: "quick", data: { channel, id } }),
 };

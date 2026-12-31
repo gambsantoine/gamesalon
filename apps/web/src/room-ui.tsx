@@ -232,7 +232,7 @@ function MoreMenu({ view }: { view: RoomView }) {
 function BotsButton() {
   const [ok, setOk] = useState(false);
   useEffect(() => { fetch("/api/dev/enabled").then((r) => r.json()).then((j: { enabled?: boolean }) => setOk(j.enabled === true), () => {}); }, []);
-  return ok ? <Button variant="ghost" onClick={() => conn.send({ t: "dev.bots", n: 4 })}>+ 4 bots</Button> : null;
+  return ok ? <>{[4, 12].map((n) => <Button key={n} variant="ghost" onClick={() => conn.send({ t: "dev.bots", n })}>+ {n} bots</Button>)}</> : null;
 }
 
 /**

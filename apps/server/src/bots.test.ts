@@ -58,3 +58,12 @@ describe("botMove", () => {
     }
   });
 });
+
+describe("bots : passer son tour au Loup-Garou", () => {
+  const v = { me: { prompt: { kind: "pick", id: "seer", count: 1, candidates: ["a", "b"] } } };
+  it("passe parfois son tour (jamais pour les loups), sinon agit", () => {
+    expect(botMove("werewolf", v, "x", () => 0.1)).toEqual({ name: "skip" });
+    expect(botMove("werewolf", v, "x", () => 0.5)?.name).toBe("act");
+    expect(botMove("werewolf", { me: { prompt: { ...v.me.prompt, id: "wolves" } } }, "x", () => 0.1)?.name).toBe("act");
+  });
+});

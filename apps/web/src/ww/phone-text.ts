@@ -14,7 +14,7 @@ export const P = {
   wolvesMark: "Tes loups : {names}", loversMark: "Amoureux : {names}", infectedMark: "Contaminés : {names}",
   mayorTag: "Maire",
   // invites
-  chosen: "{n}/{total} choisis.", pass: "Passer", wait: "Un instant…",
+  chosen: "{n}/{total} choisis.", pass: "Passer", skipTurn: "Passer mon tour", wait: "Un instant…",
   pick: {
     cupid: { title: "Désigne deux amoureux", sub: "Tu peux te choisir.", note: "Si l'un meurt, l'autre le suit.", send: "Lier {a} et {b}", step: "Cupidon" },
     seer: { title: "Qui veux-tu sonder ?", sub: "Tu découvres son rôle.", send: "Sonder {a}", step: "Voyante" },
@@ -43,12 +43,11 @@ export const P = {
   // fin
   over: "Partie terminée", winners: "{who} gagne !", winnersPlural: "{who} gagnent !", youWere: "Tu étais {role}", won: "camp gagnant", lost: "camp perdant", nobody: "Personne n'a gagné.",
   // chat
-  chat: { wolves: "Meute", lovers: "Amoureux", dead: "Morts" }, wolfTitle: "Meute : {names}", wolfSub: "Seuls les loups lisent ce chat. Fermé au lever du jour, historique effacé.",
+  chat: { wolves: "Meute", dead: "Morts" }, wolfTitle: "Meute : {names}", wolfSub: "Seuls les loups lisent ce chat. Fermé au lever du jour, historique effacé.",
   spyTitle: "Tu espionnes les loups", spySub: "Pseudos tirés au hasard à chaque message. Fermé au lever du jour, historique effacé.", spyRead: "Lecture seule : tu ne peux pas écrire. Chut…",
-  loverTitle: "Toi et {a}", loverSub: "Chat actif la nuit seulement. Fermé au lever du jour, historique effacé.",
   deadTitle: "Chat des morts", deadChatSub: "Les morts se parlent ici. Ne dévoile rien aux vivants.",
   anon: "Loup anonyme {n}", wolfTag: "{name} (loup)", deadTag: "{name} (mort)", you: "Toi", aims: "vise {a}",
-  target: "Cible : {a} · {n} voix", noTarget: "Choisis une cible", write: "Écris ici…", writeTo: { wolves: "Écris à la meute…", lovers: "Écris à ton amoureux…", dead: "Écris aux morts…" }, send: "Envoyer", closed: "Chat fermé pour l'instant.",
+  target: "Cible : {a} · {n} voix", noTarget: "Choisis une cible", write: "Écris ici…", writeTo: { wolves: "Écris à la meute…", dead: "Écris aux morts…" }, send: "Envoyer", closed: "Chat fermé pour l'instant.",
   // pouvoirs bloqués / mots (lot C) : n'apparaissent que si le moteur les envoie
   word: "Ton mot du jour", wordSub: "Place-le dans la discussion.", avoid: "Lettre interdite", blocked: "Ton pouvoir est bloqué cette nuit.",
 } as const;

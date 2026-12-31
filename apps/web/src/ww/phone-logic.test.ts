@@ -13,7 +13,7 @@ describe("écran choisi par la vue", () => {
     const want: Record<string, string> = {
       "ww-deal": "deal", "ww-night-wait": "night", "ww-night-cupid": "pick", "ww-night-seer": "pick", "ww-night-guard": "pick", "ww-night-witch": "potions",
       "ww-night-wolves": "chat", "ww-night-littlegirl": "chat", "ww-dawn": "dawn", "ww-day": "day", "ww-vote": "vote", "ww-hunter": "power", "ww-dead": "dead", "ww-done": "done",
-      "ww-chat-lovers": "chat", "ww-vote-mine": "vote", "ww-mayor-run": "mayor",
+      "ww-vote-mine": "vote", "ww-mayor-run": "mayor",
     };
     for (const [sc, screen] of Object.entries(want)) expect(screenOf(view(sc)), sc).toBe(screen);
   });
@@ -26,7 +26,7 @@ describe("écran choisi par la vue", () => {
     expect(me.alive).toBe(false); expect(me.info).toEqual([]); expect(channelsOf(me)).toEqual(["dead"]);
   });
   it("sans `me` (télé) : aucun écran de téléphone", () => { expect(screenOf({ phase: "day" } as WwView)).toBe("none"); });
-  it("canaux", () => { expect(channelsOf({ chats: { wolves: {}, lovers: {} } } as unknown as WwMe)).toEqual(["wolves", "lovers"]); });
+  it("canaux", () => { expect(channelsOf({ chats: { wolves: {}, dead: {} } } as unknown as WwMe)).toEqual(["wolves", "dead"]); });
 });
 
 describe("cibles, raisons et événements", () => {
@@ -58,7 +58,7 @@ describe("cibles, raisons et événements", () => {
     expect(ev.vote(null)).toEqual({ name: "vote", data: { target: null } });
     expect(ev.vote("a", "silent")).toEqual({ name: "vote", data: { target: "a", reason: "silent" } });
     expect(ev.chat("wolves", "salut")).toEqual({ name: "chat", data: { channel: "wolves", text: "salut" } });
-    expect(ev.quick("lovers", "ww.quick.agree")).toEqual({ name: "quick", data: { channel: "lovers", id: "ww.quick.agree" } });
+    expect(ev.quick("dead", "ww.quick.agree")).toEqual({ name: "quick", data: { channel: "dead", id: "ww.quick.agree" } });
     expect(ev.run()).toEqual({ name: "run" });
   });
 });

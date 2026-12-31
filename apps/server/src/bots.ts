@@ -45,6 +45,7 @@ export function botMove(gameId: string, v: V, me: string, rnd: () => number = Ma
       switch (p.kind) {
         case "ready": return { name: "ready" };
         case "pick": {
+          if (p.id !== "wolves" && rnd() < 0.15) return { name: "skip" }; // passer son tour, comme un humain
           const c: string[] = [...p.candidates];
           if (c.length < p.count) return null;
           const targets: string[] = [];

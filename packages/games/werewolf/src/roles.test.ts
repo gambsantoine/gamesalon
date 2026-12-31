@@ -192,16 +192,11 @@ describe("Loup-Garou : Cupidon et amoureux", () => {
     expect(tv(t).winner!.camp).toBe("village");
   });
 
-  it("chat des amoureux : eux seuls, la nuit", () => {
+  it("pas de chat des amoureux : le canal est refusé", () => {
     let s = night(make(CAST), { cupid: link });
     s = toPhase(s, "night");
-    expect(me(s, "p3").chats.lovers).toMatchObject({ canWrite: true });
-    expect(me(s, "p0").chats.lovers).toBeUndefined();
-    expect(me(s, "p5").chats.lovers).toBeUndefined(); // Cupidon connaît le couple mais n'y écrit pas
-    s = as(s, "p3", "chat", { channel: "lovers", text: "mon cœur" });
-    expect(me(s, "p8").chats.lovers!.lines.map((l) => [l.from, l.text])).toEqual([["p3", "mon cœur"]]);
-    expect(JSON.stringify(pv(s, "p0"))).not.toContain("mon cœur");
-    expect(as(s, "p0", "chat", { channel: "lovers", text: "intrus" })).toBe(s);
+    expect(me(s, "p3").chats).toEqual({});
+    expect(as(s, "p3", "chat", { channel: "lovers", text: "mon cœur" })).toBe(s);
   });
 });
 

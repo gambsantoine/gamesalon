@@ -2,9 +2,9 @@ import type { GameEvent, PlayerInfo, RoomView } from "@canape/core";
 import { ROLES, werewolfGame as g, type RoleId, type WwState, type WwView } from "@canape/game-werewolf";
 
 /** Scénarios supplémentaires des téléphones de Loup-Garou, joués par le vrai moteur (mêmes principes que `mock-ww.ts`). */
-export type WwPhoneScenario = "ww-mayor-run" | "ww-chat-lovers" | "ww-vote-mine" | "ww-night-wolves-pick";
+export type WwPhoneScenario = "ww-mayor-run" | "ww-vote-mine" | "ww-night-wolves-pick";
 export const WWP_SCENARIOS: { id: WwPhoneScenario; label: string }[] = [
-  { id: "ww-mayor-run", label: "Loup-Garou · Maire (candidatures)" }, { id: "ww-chat-lovers", label: "Loup-Garou · chat des amoureux (nuit)" },
+  { id: "ww-mayor-run", label: "Loup-Garou · Maire (candidatures)" },
   { id: "ww-vote-mine", label: "Loup-Garou · vote (mon vote posé)" }, { id: "ww-night-wolves-pick", label: "Loup-Garou · loups (liste des cibles)" },
 ];
 export const isWwPhone = (s: string): s is WwPhoneScenario => WWP_SCENARIOS.some((x) => x.id === s);
@@ -22,7 +22,7 @@ export function buildWwPhone(a: { scenario: WwPhoneScenario; players: PlayerInfo
   roles.length = n;
   const who = (r: RoleId, k = 0) => ids.filter((_, i) => roles[i] === r)[k]!;
   const wolves = ids.filter((_, i) => roles[i] === "wolf");
-  const me = sc === "ww-night-wolves-pick" ? wolves[0]! : sc === "ww-chat-lovers" ? who("villager", 0) : sc === "ww-vote-mine" ? who("villager", 0) : who("guard");
+  const me = sc === "ww-night-wolves-pick" ? wolves[0]! : sc === "ww-vote-mine" ? who("villager", 0) : who("guard");
   const ev = (s: WwState, e: GameEvent) => g.reduce(s, e, ctx()).state;
   const as = (s: WwState, p: string, name: string, data?: unknown) => ev(s, { from: "player", playerId: p, name, data } as GameEvent);
   const skip = (s: WwState) => { clk += 1500; return ev(s, { from: "host", name: "skip" }); };
@@ -38,13 +38,6 @@ export function buildWwPhone(a: { scenario: WwPhoneScenario; players: PlayerInfo
   const chat = (x: WwState, p: string, channel: string, text: string) => { clk += 2000; return as(x, p, "chat", { channel, text }); };
 
   if (sc === "ww-night-wolves-pick") s = toStep(s, "wolves");
-  if (sc === "ww-chat-lovers") {
-    const mate = who("villager", 1) ?? who("guard");
-    s = as(toStep(s, "cupid"), who("cupid"), "act", { id: "cupid", targets: [me, mate] });
-    s = toStep(s, "wolves");
-    s = chat(s, mate, "lovers", "Je pense que " + (a.players.find((p) => p.playerId === wolves[0])?.pseudo ?? "lui") + " est un loup.");
-    s = chat(s, me, "lovers", "Pareil. On vote pour lui ?");
-  }
   if (sc === "ww-mayor-run") {
     s = until(s, (x) => x.phase === "mayor");
     for (const p of alive(s).filter((x) => x !== me).slice(0, 2)) s = as(s, p, "run");

@@ -193,21 +193,21 @@ function ChatScreen({ ctx, village, prompt }: { ctx: Ctx; village?: ReactNode; p
   const tabs: (ChatChannel | "village")[] = [...(village ? ["village" as const] : []), ...channels];
   const [tab, setTab] = useState<ChatChannel | "village">(tabs[0]!);
   const cur = tabs.includes(tab) ? tab : tabs[0]!;
-  const [pick, setPick] = useState(false);
   const label = (c: ChatChannel | "village") => (c === "village" ? P.villageTab : P.chat[c]);
   const tabRow = tabs.length > 1 && <div className="wwph-tabs" role="tablist">{tabs.map((c) => <button key={c} type="button" role="tab" aria-selected={c === cur} onClick={() => setTab(c)}>{label(c)}</button>)}</div>;
   if (cur === "village") return <Page top>{tabRow}{village}</Page>;
   const chat = me.chats[cur]!;
   const others = me.marks.wolves.filter((w) => w !== ctx.id).map(who.name);
   const wolfTitle = fill(P.wolfTitle, { names: [...others, P.you.toLowerCase()].join(", ").replace(/, ([^,]*)$/, " et $1") });
-  const lover = me.marks.lovers.find((l) => l !== ctx.id);
   const spy = cur === "wolves" && me.role === "little-girl";
-  const [title, sub, icon] = cur === "wolves" ? (spy ? [P.spyTitle, P.spySub, "👁"] : [wolfTitle, P.wolfSub, "🐾"]) : cur === "lovers" ? [fill(P.loverTitle, { a: lover ? who.name(lover) : "" }), P.loverSub, "💜"] : [P.deadTitle, P.deadChatSub, "💀"];
+  const [title, sub, icon] = cur === "wolves" ? (spy ? [P.spyTitle, P.spySub, "👁"] : [wolfTitle, P.wolfSub, "🐾"]) : [P.deadTitle, P.deadChatSub, "💀"];
   const mine = me.wolfTargets?.[ctx.id], tally = mine ? Object.values(me.wolfTargets ?? {}).filter((t) => t === mine).length : 0;
   const top = cur === "wolves" && prompt && (
     <div className="wwph-target">
-      <button type="button" aria-expanded={pick} onClick={() => setPick(!pick)}>{mine ? fill(P.target, { a: who.name(mine), n: tally }) : P.noTarget}<span aria-hidden>▾</span></button>
-      {pick && <Chips ids={prompt.candidates} ctx={ctx} sel={mine ? [mine] : []} onPick={(c) => { send(ev.act("wolves", [c])); setPick(false); }} />}
+      <select aria-label={P.noTarget} value={mine ?? ""} onChange={(e) => e.target.value && send(ev.act("wolves", [e.target.value]))}>
+        <option value="" disabled>{P.noTarget}</option>
+        {prompt.candidates.map((c) => <option key={c} value={c}>{c === mine ? fill(P.target, { a: who.name(c), n: tally }) : who.name(c)}</option>)}
+      </select>
     </div>
   );
   return (
@@ -398,6 +398,9 @@ export function WwPhone({ view, g }: { view: RoomView; g: WwView; big?: boolean;
         {g.phase !== "done" && <button type="button" className="wwph-rules" aria-pressed={rules} onClick={() => setRules(!rules)}><img src="/ww/bg/book.svg" alt="" width={18} height={17} />{P.rules}</button>}
       </header>
       {timed && <Timer endsAt={g.endsAt} totalMs={Math.max(1, g.endsAt - g.startedAt)} active tone={p ? "active" : "passive"} variant="bar" />}
+      {g.phase === "night" && !rules && (p?.kind === "potions" || p?.kind === "guess" || (p?.kind === "pick" && !p.optional)) && (
+        <button type="button" className="wwph-skipturn" onClick={() => send(ev.skip())}>{P.skipTurn}</button>
+      )}
       <div className="wwph-main">{rules ? <Rules ctx={ctx} close={() => setRules(false)} /> : body}</div>
     </div>
   );

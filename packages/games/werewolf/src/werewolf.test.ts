@@ -87,14 +87,14 @@ describe("Loup-Garou : déroulé", () => {
     let s = start(make(CAST));
     expect(tv(s).nightPlan).toEqual(["cupid", "guard", "seer", "wolves", "witch"]);
     const seen: (string | null)[] = [];
-    while (s.phase === "night") { seen.push(step(s)); s = fire(s); }
+    while (s.phase === "night") { if (step(s) !== seen.at(-1)) seen.push(step(s)); s = fire(s); }
     expect(seen).toEqual(["cupid", "guard", "seer", "wolves", "witch"]);
     expect(s.phase).toBe("dawn");
     expect(log(s, "ww.log.noDeath")).toHaveLength(1); // aucune action : personne ne meurt
     s = toPhase(s, "day");
     s = toPhase(s, "night");
     const second: (string | null)[] = [];
-    while (s.phase === "night") { second.push(step(s)); s = fire(s); }
+    while (s.phase === "night") { if (step(s) !== second.at(-1)) second.push(step(s)); s = fire(s); }
     expect(second).toEqual(["guard", "seer", "wolves", "witch"]);
   });
 
@@ -104,19 +104,32 @@ describe("Loup-Garou : déroulé", () => {
     let s = start(small);
     const narrated: string[] = [];
     while (s.phase === "night") { narrated.push(s.narration!.key); s = fire(s); }
+    expect(narrated).toEqual(["ww.say.wake.wolves", "ww.say.sleep.wolves"]); // réveil puis « se rendort »
+    narrated.length = 1;
     expect(narrated).toEqual(["ww.say.wake.wolves"]);
     const long = start(make(CAST));
     const total = (x: WwState) => { let t = 0; while (x.phase === "night") { t += x.endsAt - x.startedAt; x = fire(x); } return t; };
     expect(total(small.phase === "deal" ? start(small) : small)).toBeLessThan(total(long));
   });
 
-  it("la composition de départ décide, pas les vivants : un rôle mort garde son étape", () => {
-    const s = start({ ...make(CAST), dead: ["p1", "p4"] }); // Voyante et Garde morts
-    expect(tv(s).nightPlan).toEqual(["cupid", "guard", "seer", "wolves", "witch"]);
-    let x = s;
-    const seen: (string | null)[] = [];
-    while (x.phase === "night") { seen.push(step(x)); x = fire(x); }
-    expect(seen).toEqual(["cupid", "guard", "seer", "wolves", "witch"]);
+  it("un rôle dont tous les détenteurs sont morts n'a pas de tour (rôles révélés à la mort) ; sans révélation, il garde son étape", () => {
+    const run = (x: WwState) => { const seen: (string | null)[] = []; while (x.phase === "night") { if (step(x) !== seen.at(-1)) seen.push(step(x)); x = fire(x); } return seen; };
+    expect(run(start({ ...make(CAST), dead: ["p1", "p4"] }))).toEqual(["cupid", "wolves", "witch"]); // Voyante et Garde morts
+    expect(run(start({ ...make(CAST, { revealDead: false }), dead: ["p1", "p4"] }))).toEqual(["cupid", "guard", "seer", "wolves", "witch"]);
+  });
+
+  it("passer son tour : 2 s après le dernier, « se rendort » puis l'étape suivante", () => {
+    let s = toStep(start(make(CAST)), "seer");
+    s = as(s, "p1", "skip");
+    expect(s.night.done).toEqual(["p1"]);
+    expect(s.due - clock()).toBe(2000);
+    expect(step(s)).toBe("seer");
+    s = fire(s);
+    expect(s.narration!.key).toBe("ww.say.sleep.seer");
+    expect(as(s, "p1", "act", { id: "seer", targets: ["p0"] })).toBe(s); // plus d'action une fois endormie
+    s = fire(s);
+    expect(step(s)).toBe("wolves");
+    expect(as(s, "p2", "skip")).toBe(s); // pas son étape
   });
 
   it("partie complète : nuit, aube, vote, jusqu'à la victoire du village", () => {
@@ -211,7 +224,7 @@ describe("Loup-Garou : anti-fuite (durée des étapes)", () => {
   it("la durée affichée est la même pour toutes les étapes, rôle présent, mort ou absent", () => {
     const withAll = stepTimes(make(CAST));
     const without = stepTimes(make(["wolf", "villager", "villager", "villager", "villager", "villager"]));
-    const deadHolders = stepTimes({ ...make(CAST), dead: ["p1", "p2", "p4", "p5"] }); // rôles sélectionnés mais morts
+    const deadHolders = stepTimes({ ...make(CAST, { revealDead: false }), dead: ["p1", "p2", "p4", "p5"] }); // rôles sélectionnés mais morts
     const shown = new Set([...Object.values(withAll), ...Object.values(without), ...Object.values(deadHolders)].map((x) => x.shown));
     expect([...shown]).toEqual([25000]);
     expect(Object.keys(withAll)).toEqual(["cupid", "guard", "seer", "wolves", "witch"]);
@@ -222,7 +235,7 @@ describe("Loup-Garou : anti-fuite (durée des étapes)", () => {
       guard: (s) => as(s, "p4", "act", { id: "guard", targets: ["p1"] }),
       seer: (s) => as(s, "p1", "act", { id: "seer", targets: ["p0"] }),
     });
-    const empty = stepTimes({ ...make(CAST), dead: ["p1", "p4"] }); // Voyante et Garde morts : mêmes étapes, sans acteur
+    const empty = stepTimes({ ...make(CAST, { revealDead: false }), dead: ["p1", "p4"] }); // Voyante et Garde morts : mêmes étapes, sans acteur
     expect(quick.guard!.real).toBe(empty.guard!.real);
     expect(quick.seer!.real).toBe(empty.seer!.real);
     expect(quick.guard!.real).toBeLessThan(25000); // en avance, mais jamais avant le délai minimal

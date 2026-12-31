@@ -501,9 +501,9 @@ export function createApp(opts: AppOptions) {
       case "dev.bots": {
         if (!devToolsEnabled() || !rooms.isHost(roomId, needPlayer())) throw new RoomError("forbidden", "Outil de test désactivé");
         const ids = bots.get(roomId) ?? [];
-        for (const name of BOT_NAMES.slice(0, Math.min(msg.n, 12))) {
+        for (let k = ids.length; k < ids.length + msg.n; k++) {
           const id = `bot-${randomId(6)}`;
-          try { rooms.join(roomId, id, name, BOT_AVATARS[ids.length % BOT_AVATARS.length]!); ids.push(id); } catch { /* pseudo déjà pris, room pleine ou verrouillée */ }
+          try { rooms.join(roomId, id, BOT_NAMES[k] ?? `Bot ${k + 1}`, BOT_AVATARS[k % BOT_AVATARS.length]!); ids.push(id); } catch { /* room pleine ou verrouillée */ }
         }
         bots.set(roomId, ids);
         break;

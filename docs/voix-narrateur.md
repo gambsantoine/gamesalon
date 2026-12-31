@@ -65,6 +65,17 @@ Applique la **même chaîne d'effets à tous les fichiers** (Audacity : « Outil
 | 25 | `end-tricky-dwarf.mp3` | Le Nain Tracassin a gagné. Il rigole, il ricane : il n'a laissé personne debout. | Le Nain Tracassin a gagné ! |
 | 26 | `end-sick-rat.mp3` | Le Rat Malade a gagné. Tout le village tousse, et c'est lui qui a gagné la partie. | Le Rat Malade a gagné ! |
 | 27 | `end-none.mp3` | Personne n'a gagné. Même les loups ont fini par se dévorer entre eux. | Personne n'a gagné. |
+| 28 | `sleep-heir.mp3` | L'Héritier se rendort, le sourire en coin. | L'Héritier se rendort. |
+| 29 | `sleep-cupid.mp3` | Cupidon range son arc et se rendort. | Cupidon se rendort. |
+| 30 | `sleep-sick-rat.mp3` | Le Rat Malade se rendort, toujours en train de renifler. | Le Rat Malade se rendort. |
+| 31 | `sleep-tricky-dwarf.mp3` | Le Nain Tracassin se rendort en ricanant. | Le Nain Tracassin se rendort. |
+| 32 | `sleep-guard.mp3` | Le Garde baisse son bouclier et se rendort. | Le Garde se rendort. |
+| 33 | `sleep-seer.mp3` | La Voyante éteint sa boule de cristal et se rendort. | La Voyante se rendort. |
+| 34 | `sleep-pyromancer.mp3` | Le Pyromancien souffle ses allumettes et se rendort. | Le Pyromancien se rendort. |
+| 35 | `sleep-wolves.mp3` | Les loups-garous se rendorment, repus… ou pas. | Les loups se rendorment. |
+| 36 | `sleep-witch.mp3` | La Sorcière couvre son chaudron et se rendort. | La Sorcière se rendort. |
+| 37 | `sleep-white-wolf.mp3` | Le Loup Blanc se rendort, seul dans son coin. | Le Loup Blanc se rendort. |
+| 38 | `sleep-necromancer.mp3` | Le Nécromancien se rendort, les morts se taisent. | Le Nécromancien se rendort. |
 
 Les textes de la colonne « Texte à faire dire » peuvent être modifiés librement tant qu'ils ne contiennent **aucun nom de joueur ni information secrète** ; le nom du fichier ne change pas.
 
