@@ -3,7 +3,7 @@
 Code : `apps/web/src/ds/` (`tokens.css`, `index.tsx`, `useLayout.ts`). Catalogue visuel : `/dev/ds` (dev seulement). Contrôle automatique : `corepack pnpm visual:check`.
 
 ## Deux dispositions, pas plus
-- **phone** : largeur < 768 px, **portrait uniquement**. En paysage (téléphone, `pointer: coarse`, hauteur ≤ 500 px) `RotateOverlay` couvre tout (« Tourne ton téléphone »). `manifest.webmanifest` : `orientation: portrait`.
+- **phone** : largeur < 768 px, **portrait uniquement**. En paysage `RotateOverlay` couvre tout (« Tourne ton téléphone ») : détecté en JS (`phoneInLandscape` : écran tactile dont le petit côté < 600 px, orientation de l'écran, jamais la hauteur de la fenêtre, sinon le clavier ouvert déclenche l'écran). `manifest.webmanifest` : `orientation: portrait`.
 - **wide** : TV, PC, tablette. Fluide, contenu centré et borné (`--ds-content`), pas de mode extra-large.
 - `useLayout()` est le SEUL endroit qui décide. Le **rôle** (tv / hôte / joueur / distanciel) décide *quoi* afficher, la disposition décide *comment*. Plus de `big`, `ScaleCtx`, `unitPx`, `stagePx`, `.u-host`, `zoom`.
 

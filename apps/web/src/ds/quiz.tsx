@@ -21,6 +21,24 @@ export const QuizMeta = ({ children, tag }: { children: ReactNode; tag?: string 
   <span className="dq-meta">{children}{tag && <span className="dq-tag">{tag}</span>}</span>
 );
 /** Consigne ou information de phase, sous la question. */
+/** Chiffres du joueur sous le verdict : temps, rang, points (trois pastilles, même rendu dans tous les jeux à réponses). */
+export function VerdictStats({ items }: { items: { label: string; value: string; tone?: "gain" }[] }) {
+  return (
+    <dl className="dq-stats">
+      {items.map((s) => <div key={s.label} data-tone={s.tone}><dd>{s.value}</dd><dt>{s.label}</dt></div>)}
+    </dl>
+  );
+}
+/** Temps / rang / points d'un joueur à partir de ses lignes de vitesse (rang = position parmi ceux qui ont répondu). */
+export function myStats(mine: { ms: number | null } | undefined, rank: number, gain: number, fmt: (ms: number) => string, txt: { time: string; rank: string; points: string; none: string }) {
+  const answered = mine?.ms != null;
+  return [
+    { label: txt.time, value: answered ? fmt(mine!.ms!) : txt.none },
+    ...(answered && rank >= 0 ? [{ label: txt.rank, value: rank === 0 ? "1er" : `${rank + 1}e` }] : []),
+    { label: txt.points, value: `+${gain}`, tone: "gain" as const },
+  ];
+}
+
 export const QuizNote = ({ children }: { children: ReactNode }) => <p className="dq-note">{children}</p>;
 export const QuizImage = ({ src }: { src: string }) => <img className="dq-img" src={src} alt="" draggable={false} />;
 
@@ -96,7 +114,7 @@ export function RankList({ rows, auto }: { rows: RankItem[]; auto?: boolean }) {
       {rows.map((r) => (
         <li key={r.id} className="dq-row" data-first={r.first ? "true" : undefined} data-me={r.me ? "true" : undefined} data-off={r.off ? "true" : undefined}>
           <b>{r.rank}</b><Avatar seed={r.avatar} size={40} /><span className="dq-name">{r.name}</span>
-          <span className="dq-val">{r.value}{r.gain && <small className="dq-gain">{r.gain}</small>}</span>
+          <span className="dq-meta"><span className="dq-val">{r.value}</span><span className="dq-gain">{r.gain}</span></span>
           {r.ok === undefined ? <span /> : <span role="img" aria-label={r.ok ? "bonne réponse" : "mauvaise réponse"} className="dq-ok" data-ko={r.ok ? undefined : "true"}>{r.ok ? "✓" : "✗"}</span>}
         </li>
       ))}

@@ -5,8 +5,6 @@
 .pk-back[data-skin="ww"][data-wide="true"] .pk-panel { width: min(max(calc(1300 * var(--s)), 1000px), 100%); }
 @media (max-width: 767px) { .pk-back[data-skin="ww"][data-wide="true"] .pk-panel { width: 100%; } }
 .pk-game[data-ww] { background: var(--ds-card); color: var(--ds-text); }
-.pk-game-tag { display: inline-flex; align-items: center; gap: 6px; justify-self: start; margin-top: 6px; padding: 5px 14px; line-height: 1.2; border-radius: 999px; background: var(--ww-orange); color: var(--ds-ink); font-size: max(12px, calc(16 * var(--s))); font-weight: 800; }
-.pk-game[data-ww] .pk-game-txt .pk-game-tag { opacity: 1; }
 .ww-launch { background: var(--ww-orange); }
 .pk-body > .wwp-msgs { flex: none; }
 

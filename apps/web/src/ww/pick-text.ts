@@ -2,7 +2,6 @@
 export const twp = {
   game: "Loup-Garou",
   steps: ["Jeu", "Cartes", "Réglages", "Lancement"],
-  tvOnly: "Écran partagé obligatoire",
   gameNote: "Loup-Garou se joue devant la télé : la TV affiche le village, chaque téléphone sert de carte secrète.",
   tooFew: (n: number) => `Loup-Garou se joue à partir de 5 joueurs (${n} dans le salon).`,
   playersIn: (n: number) => `${n} joueur${n > 1 ? "s" : ""} dans le salon`,

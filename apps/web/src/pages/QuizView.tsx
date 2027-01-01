@@ -8,7 +8,7 @@ import { setMuted, unlockAudio, useQuizSounds, useSoundState, useVibrateOnOpen }
 import { Button, Prompt } from "../ds";
 import { ThemePicker } from "../ThemeGallery";
 import { PhaseTimer } from "../ds/phase";
-import { AnswerCard, AnswerGrid, Explain, QuizMeta, QuizNote, RankList, Verdict, WaitPanel, type AnswerState } from "../ds/quiz";
+import { AnswerCard, AnswerGrid, Explain, QuizMeta, QuizNote, RankList, Verdict, VerdictStats, WaitPanel, myStats, type AnswerState } from "../ds/quiz";
 
 /** Ce que le quiz envoie à chaque rôle (voir `quizGame.view`). */
 export interface QuizViewData {
@@ -26,6 +26,7 @@ export const tq = {
   showOptions: "Afficher les options", reading: "Lis bien la question… les réponses arrivent",
   theme: "Thème", allThemes: "Tous les thèmes", count: "Nombre de questions", seconds: "Temps par question",
   rights: "Bonnes réponses", speedTitle: "Les plus rapides", noReply: "n'a pas répondu",
+  statTime: "Temps", statRank: "Rang", statPoints: "Points", noAnswerShort: "—",
 };
 
 /** Chrono du quiz : durée selon la phase, rendu commun (`PhaseTimer`). */
@@ -62,6 +63,7 @@ export function quizStatus(view: RoomView): string | null {
   return null;
 }
 
+export const STAT_TXT = { time: tq.statTime, rank: tq.statRank, points: tq.statPoints, none: tq.noAnswerShort };
 export const fmtSec = (ms: number) => `${(ms / 1000).toFixed(1).replace(".", ",")} s`;
 
 /** Qui a répondu, et à quelle vitesse : même liste sur tous les écrans (`auto` = défilement automatique sur la TV). */
@@ -173,7 +175,7 @@ function PhoneQuiz({ view, g, timerSlot }: { view: RoomView; g: QuizViewData; ti
     body = (
       <>
         <Verdict row kind={kind} title={title}>
-          <p className="dq-note">{[mine?.ms != null ? fmtSec(mine.ms) : mine ? "Pas de réponse" : "", `+${gain} ${tq.points}`].filter(Boolean).join(" · ")}</p>
+          <VerdictStats items={myStats(mine, -1, gain, fmtSec, STAT_TXT)} />
         </Verdict>
         {top}<Prompt as="h2" text={q.text} />{answers("reveal")}<Explain text={q.explication} />
       </>
@@ -182,11 +184,10 @@ function PhoneQuiz({ view, g, timerSlot }: { view: RoomView; g: QuizViewData; ti
     // Résultat seul : la bonne réponse s'affiche sur l'écran principal.
     const sp = g.speeds ?? [];
     const rank = sp.filter((x) => x.ms !== null).findIndex((x) => x.playerId === view.you.playerId);
-    const detail = [mine ? (mine.ms === null ? "Pas de réponse" : fmtSec(mine.ms)) : "", mine?.ms != null && rank >= 0 ? (rank === 0 ? "1er à répondre" : `${rank + 1}e à répondre`) : "", `+${gain} ${tq.points}`].filter(Boolean).join(" · ");
     announce = title;
     body = (
       <div className="dq-center">
-        <Verdict kind={kind} title={title}><p className="dq-note">{detail}</p></Verdict>
+        <Verdict kind={kind} title={title}><VerdictStats items={myStats(mine, rank, gain, fmtSec, STAT_TXT)} /></Verdict>
         <p className="ds-t-body" style={{ margin: 0, color: "var(--ds-soft)" }}>{g.phase === "reveal" ? "La bonne réponse est sur l’écran principal." : "La réponse s’affiche sur l’écran à la fin du chrono."}</p>
       </div>
     );

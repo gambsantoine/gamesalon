@@ -90,7 +90,7 @@ Pour ne pas être limité par le nombre de générations audio, colle **tout le 
 - Limite inconnue : la durée maximale d'une génération Gemini. Si elle coupe, générer par groupes de lignes et adapter le fichier de noms.
 
 ## 4 ter. État des fichiers
-Présents (27) : `deal, night, dawn, day, mayor, vote, hunter, mayorSuccessor`, les 11 `wake-*`, les 8 `end-*`. **Manquants** : les 11 `sleep-*.mp3` (longue) et les 38 `short-*.mp3` (rapide) ; la synthèse du navigateur les remplace.
+Présents (38) : toute la version longue, `sleep-*` compris. **Manquants** : les 38 `short-*.mp3` (rapide) ; la synthèse du navigateur les remplace.
 
 ## 5 bis. Ensuite (optionnel)
 - Variantes : tu peux enregistrer plusieurs prises, mais seul le fichier au nom exact est joué (une variante au hasard viendra plus tard si tu en veux).

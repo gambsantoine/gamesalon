@@ -1,14 +1,35 @@
-import { useRef, useState, type ButtonHTMLAttributes, type ReactNode } from "react";
+import { useEffect, useRef, useState, type ButtonHTMLAttributes, type ReactNode } from "react";
 import { Avatar } from "../avatar";
 import { useAutoScroll } from "./useLayout";
 import "./tokens.css";
 
 export { useLayout, useAutoScroll, type Layout } from "./useLayout";
 
-/** Écran « Tourne ton téléphone » : affiché par CSS seulement quand un téléphone est en paysage. À monter une fois à la racine. */
+/** Vrai quand un téléphone est réellement tenu en paysage. On lit l'orientation de l'appareil, pas la taille de la fenêtre :
+ *  clavier ouvert (Android), la fenêtre rétrécit et paraît « en paysage » alors que le téléphone est en portrait. */
+function phoneInLandscape(): boolean {
+  if (!matchMedia("(pointer: coarse)").matches || Math.min(screen.width, screen.height) >= 600) return false; // tablette, PC : jamais
+  const type = screen.orientation?.type;
+  if (type) return type.startsWith("landscape");
+  const legacy = (window as { orientation?: number }).orientation; // Safari iOS ancien : 0/180 portrait, ±90 paysage, insensible au clavier
+  if (typeof legacy === "number") return Math.abs(legacy) === 90;
+  const typing = /^(INPUT|TEXTAREA)$/.test(document.activeElement?.tagName ?? ""); // repli (Safari iOS) : fenêtre paysage, sauf pendant la saisie
+  return innerWidth > innerHeight && !typing;
+}
+
+/** Écran « Tourne ton téléphone » : affiché quand un téléphone est en paysage. À monter une fois à la racine. */
 export function RotateOverlay() {
+  const [show, setShow] = useState(false);
+  useEffect(() => {
+    const update = () => setShow(phoneInLandscape());
+    update();
+    const ev = ["resize", "orientationchange", "focusin", "focusout"] as const;
+    ev.forEach((e) => addEventListener(e, update));
+    screen.orientation?.addEventListener("change", update);
+    return () => { ev.forEach((e) => removeEventListener(e, update)); screen.orientation?.removeEventListener("change", update); };
+  }, []);
   return (
-    <div className="ds-rotate" role="alert">
+    <div className="ds-rotate" role="alert" data-show={show ? "true" : undefined}>
       <svg viewBox="0 0 24 24" fill="none" stroke="#C6FF3D" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden><rect x="7" y="2" width="10" height="20" rx="2" /><path d="M11 18h2" /></svg>
       <p className="ds-t-title" style={{ margin: 0 }}>Tourne ton téléphone</p>
       <p className="ds-t-body" style={{ margin: 0, color: "var(--ds-soft)" }}>Canapé Club se joue en portrait.</p>

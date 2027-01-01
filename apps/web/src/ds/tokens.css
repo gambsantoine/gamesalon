@@ -81,5 +81,5 @@
 .ds-rotate svg { width: 56px; height: 56px; animation: ds-rot 2.4s ease-in-out infinite; }
 @keyframes ds-rot { 0%, 20% { transform: rotate(-90deg); } 60%, 100% { transform: rotate(0); } }
 @media (prefers-reduced-motion: reduce) { .ds-rotate svg { animation: none; } }
-@media (orientation: landscape) and (max-height: 500px) and (pointer: coarse) { .ds-rotate { display: flex; } }
+.ds-rotate[data-show="true"] { display: flex; }
 .ds-swap { display: inline-grid; justify-items: center; } .ds-swap > span { grid-area: 1 / 1; }

@@ -6,11 +6,11 @@ import { conn } from "../net";
 import { t, tb } from "../i18n";
 import { Timer } from "../Timer";
 import { ThemePicker } from "../ThemeGallery";
-import { QuizAnswers, QuizTimer, SpeedBoard, fmtSec, tq } from "./QuizView";
+import { QuizAnswers, QuizTimer, SpeedBoard, STAT_TXT, fmtSec, tq } from "./QuizView";
 import { setMuted, unlockAudio, useQuizSounds, useSoundState } from "../sound";
 import { Prompt, Screen } from "../ds";
 import { HostBtn, hostCmd } from "../ds/host";
-import { AnsweredStack, Verdict, WaitPanel, QuizMeta, QuizNote, RankList } from "../ds/quiz";
+import { AnsweredStack, Verdict, VerdictStats, WaitPanel, QuizMeta, QuizNote, RankList, myStats } from "../ds/quiz";
 import { Cover, Equalizer, Vinyl } from "../ds/blind";
 
 /** Ce que le blind test envoie à chaque rôle (voir `blindTestGame.view`). L'audio n'est présent que sur l'écran principal, pendant l'écoute. */
@@ -183,7 +183,6 @@ function BlindScreen({ view, g, big, timerSlot }: { view: RoomView; g: BlindView
   const ok = !!g.correct, gain = g.gain ?? 0;
   const mine = (g.speeds ?? []).find((x) => x.playerId === view.you.playerId);
   const rank = (g.speeds ?? []).filter((x) => x.ms !== null).findIndex((x) => x.playerId === view.you.playerId);
-  const detail = [mine ? (mine.ms === null ? tb.noAnswer : fmtSec(mine.ms)) : "", mine?.ms != null && rank >= 0 ? (rank === 0 ? "1er à répondre" : `${rank + 1}e à répondre`) : "", `+${gain} ${tq.points}`].filter(Boolean).join(" · ");
   const hear = plays ? tb.listenHere : tb.listenOnScreen;
   const answeredAvatars = (g.answeredIds ?? []).slice(0, 6).flatMap((id) => view.players.find((p) => p.playerId === id)?.avatar ?? []);
 
@@ -213,7 +212,7 @@ function BlindScreen({ view, g, big, timerSlot }: { view: RoomView; g: BlindView
     return p ? [{ id: r.playerId, rank: String(k + 1), avatar: p.avatar, name: p.pseudo, value: fmtSec(r.ms!), gain: r.gain ? `+${r.gain} ${tq.points}` : undefined, ok: true, first: k === 0, me: r.playerId === view.you.playerId }] : [];
   });
   const verdict = isPlayer && afterQ
-    ? <Verdict row={big} kind={ok ? "ok" : "ko"} title={ok ? tb.right : tb.wrong}><p className="dq-note">{detail}</p></Verdict> : null;
+    ? <Verdict row={big} kind={ok ? "ok" : "ko"} title={ok ? tb.right : tb.wrong}><VerdictStats items={myStats(mine, rank, gain, fmtSec, STAT_TXT)} /></Verdict> : null;
 
   let body: ReactNode;
   if (summary && (big || view.mode === "distance")) {
