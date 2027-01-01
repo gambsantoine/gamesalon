@@ -1,6 +1,6 @@
 # Voix du narrateur de Loup-Garou (à produire avec Gemini)
 
-La télé lit chaque phrase du narrateur **une fois** quand elle apparaît. Si un fichier audio existe, il est joué ; sinon la synthèse vocale du navigateur prend le relais (voix plus robotique). Il y a **38 phrases** (version longue ci-dessous, version rapide en section 5), toutes publiques (aucun secret, aucun pseudo de joueur : les noms ne peuvent pas être pré-enregistrés).
+La télé lit chaque phrase du narrateur **une fois** quand elle apparaît. Si un fichier audio existe, il est joué ; sinon la synthèse vocale du navigateur prend le relais (voix plus robotique). Il y a **38 phrases** (version longue ci-dessous, version rapide en section 6), toutes publiques (aucun secret, aucun pseudo de joueur : les noms ne peuvent pas être pré-enregistrés).
 
 ## 1. Où mettre les fichiers
 - Dossier : `apps/web/src/ww/voice/`
@@ -82,12 +82,22 @@ Applique la **même chaîne d'effets à tous les fichiers** (Audacity : « Outil
 
 Les textes de la colonne « Texte à faire dire » peuvent être modifiés librement tant qu'ils ne contiennent **aucun nom de joueur ni information secrète** ; le nom du fichier ne change pas.
 
-## 5. Ensuite (optionnel)
+## 4 bis. Tout générer en UNE génération
+Pour ne pas être limité par le nombre de générations audio, colle **tout le fichier** dans Gemini (voix Gacrux, un seul locuteur), puis découpe le résultat :
+- `docs/voix/generation-longue.txt` : consigne + les 38 phrases longues, une par ligne, silence ≥ 3 s entre deux ; `generation-longue-noms.txt` : le nom de fichier de chaque phrase, dans le même ordre.
+- `docs/voix/generation-rapide.txt` / `generation-rapide-noms.txt` : idem pour les 38 phrases rapides (`short-*.mp3`, ordre alphabétique).
+- Découpage : `python3 scripts/split-voice.py <audio.wav> docs/voix/generation-longue-noms.txt` (nécessite `ffmpeg` ; détection des silences, marge 0,15 s, mp3 mono 112 kbps écrits dans `apps/web/src/ww/voice/`). Le script refuse d'écrire si le nombre de phrases trouvées ≠ nombre de noms : régler `--gap` / `--noise`. **Jamais exécuté** (pas de ffmpeg dans l'environnement de développement) ; il n'applique pas les effets Audacity de la section 3.
+- Limite inconnue : la durée maximale d'une génération Gemini. Si elle coupe, générer par groupes de lignes et adapter le fichier de noms.
+
+## 4 ter. État des fichiers
+Présents (27) : `deal, night, dawn, day, mayor, vote, hunter, mayorSuccessor`, les 11 `wake-*`, les 8 `end-*`. **Manquants** : les 11 `sleep-*.mp3` (longue) et les 38 `short-*.mp3` (rapide) ; la synthèse du navigateur les remplace.
+
+## 5 bis. Ensuite (optionnel)
 - Variantes : tu peux enregistrer plusieurs prises, mais seul le fichier au nom exact est joué (une variante au hasard viendra plus tard si tu en veux).
-- La musique d'ambiance et les effets restent synthétisés par le site (réglage « Musique » de l'assistant) ; la voix baisse automatiquement la musique pendant qu'elle parle.
+- Il n'y a plus de musique de fond : seuls des effets courts (réglage « Effets sonores » de l'assistant) accompagnent la voix.
 
 
-## 5. Version rapide (narrateur « Rapide », moins de 2 s)
+## 6. Version rapide (narrateur « Rapide », moins de 2 s)
 Le narrateur a trois réglages : **Coupée**, **Rapide** et **Longue**. Les 38 fichiers des sections 1 à 4 sont la version **longue**. La version rapide a ses propres fichiers `short-<nom>.mp3`, dans le même dossier (`apps/web/src/ww/voice/`). Sans fichier rapide, la télé lit le texte court avec la synthèse du navigateur.
 - Même voix (Gacrux) et même consigne de style que la version longue, mais **débit rapide, aucun silence avant ni après**, une seule phrase par fichier, **moins de 2 secondes**.
 - Même traitement Audacity ; coupe le silence au plus près (≈ 0,1 s).
