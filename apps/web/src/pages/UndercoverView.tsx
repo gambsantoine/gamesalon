@@ -1,11 +1,12 @@
 import { useEffect, useState } from "react";
-import { createPortal } from "react-dom";
 import type { RoomView } from "@canape/core";
 import { conn } from "../net";
 import { t, tx } from "../i18n";
 import { Avatar } from "../avatar";
-import { Timer } from "../Timer";
 import { Button, SecretCard, PlayerList, useLayout } from "../ds";
+import { WaitPanel } from "../ds/quiz";
+import { HostActions } from "../ds/host";
+import { PhaseTimer as Chrono } from "../ds/phase";
 import { Lead, Rows, Scene, Slot, Steps, Sub, TextEntry, type RowItem } from "../ds/undercover";
 
 /**
@@ -45,9 +46,9 @@ export function undercoverStatus(view: RoomView): string | null {
 
 const header = (g: UndercoverViewData) => `🕵️ ${tx.gameName} · ${fill(tx.round, { n: g.round + 1 })}`;
 
-function PhaseTimer({ g, variant }: { g: UndercoverViewData; variant: "ring" | "bar" | "pill" }) {
+function PhaseTimer({ g, part }: { g: UndercoverViewData; part?: "head" | "bar" }) {
   if (g.endsAt <= 0) return null;
-  return <Timer endsAt={g.endsAt} totalMs={Math.max(1, g.endsAt - g.startedAt)} size="max(3rem, calc(64 * var(--s)))" active tone={g.phase === "clues" || g.phase === "vote" ? "active" : "passive"} variant={variant} />;
+  return <Chrono endsAt={g.endsAt} totalMs={g.endsAt - g.startedAt} tone={g.phase === "clues" || g.phase === "vote" ? "active" : "passive"} part={part} />;
 }
 
 /** Les indices d'un joueur, tous tours confondus. */
@@ -81,13 +82,11 @@ function Reveal({ view, g }: { view: RoomView; g: UndercoverViewData }) {
   );
 }
 
-/** Fin de partie pour le classement commun : vainqueur, mots et rôle de chacun (le jeu passe en « résultats » dès qu'il se termine). */
-export function undercoverEnd(view: RoomView): { headline: React.ReactNode; tags: Record<string, string> } | null {
-  const g = view.game?.view as UndercoverViewData | undefined;
-  if (view.game?.id !== "undercover" || !g?.roles) return null;
-  const title = g.winner === "civils" ? tx.winCivils : g.winner === "infiltres" ? tx.winInf : g.winner === "white" ? tx.winWhite : tx.winNone;
-  const tags = Object.fromEntries(Object.entries(g.roles).map(([id, r]) => [id, roleName(r)]));
-  return { headline: <><b className="ds-display" style={{ color: g.winner === "civils" ? "var(--ds-lime)" : "var(--ds-pink-soft)" }}>{title}</b>{g.words && <span>{fill(tx.words, { a: g.words.civil, b: g.words.undercover })}</span>}</>, tags };
+/** Fin de partie : le camp vainqueur (civils, undercover ou Mister White) et le rôle de chacun, sans classement. */
+export function UndercoverResults({ view, tv }: { view: RoomView; tv?: boolean }) {
+  const g = dataOf(view);
+  if (!g?.roles) return null;
+  return <section className="res" data-solo="true"><Done view={view} g={g} tv={tv} /></section>;
 }
 
 function Done({ view, g, tv }: { view: RoomView; g: UndercoverViewData; tv?: boolean }) {
@@ -105,7 +104,7 @@ function Done({ view, g, tv }: { view: RoomView; g: UndercoverViewData; tv?: boo
 function OneShot({ name, placeholder, max = 24, retry }: { name: string; placeholder: string; max?: number; retry?: boolean }) {
   const [text, setText] = useState("");
   const [sent, setSent] = useState(false);
-  if (sent) return <Sub role="status">{tx.voted}</Sub>;
+  if (sent) return <WaitPanel title={t.sent} sub={t.waitOthers} />;
   const submit = () => {
     if (!text.trim()) return;
     if (!retry) setSent(true); // indice : l'écran change au tour suivant ; refusé par le serveur (ex. mot secret), il reste modifiable
@@ -116,16 +115,16 @@ function OneShot({ name, placeholder, max = 24, retry }: { name: string; placeho
 }
 
 /** Cadre commun : `Screen` (grand écran) ou scène téléphone ; même contenu dedans. */
-function Frame({ view, g, screen, foot, children }: { view: RoomView; g: UndercoverViewData; screen: boolean; foot?: React.ReactNode; children: React.ReactNode }) {
+function Frame({ view, g, screen, foot, slot, children }: { view: RoomView; g: UndercoverViewData; screen: boolean; foot?: React.ReactNode; slot?: HTMLElement | null; children: React.ReactNode }) {
   const done = g.phase === "done";
   return (
     <Scene screen={screen} code={view.code} roomLabel={t.roomLabel} title={done ? (screen ? tx.gameOver : undefined) : header(g)} corners={view.you.role === "host" ? 2 : 1} foot={foot}
-      ring={done ? undefined : <PhaseTimer g={g} variant="ring" />} bar={g.phase === "clues" || g.phase === "vote" ? <PhaseTimer g={g} variant="bar" /> : undefined}>{children}</Scene>
+      slot={slot} timer={done ? undefined : <PhaseTimer g={g} />} bar={g.phase === "clues" || g.phase === "vote" ? <PhaseTimer g={g} part="bar" /> : undefined}>{children}</Scene>
   );
 }
 
 /** Joueur qui agit : téléphone, ou PC / distanciel quand c'est son tour (`remote`). Seul lui voit son mot. */
-function Play({ view, g, remote }: { view: RoomView; g: UndercoverViewData; remote?: boolean }) {
+function Play({ view, g, remote, slot }: { view: RoomView; g: UndercoverViewData; remote?: boolean; slot?: HTMLElement | null }) {
   const [pick, setPick] = useState<string | null>(null);
   const [sel, setSel] = useState("");
   useEffect(() => { setPick(null); setSel(""); }, [g.round, g.candidates?.length]);
@@ -148,9 +147,9 @@ function Play({ view, g, remote }: { view: RoomView; g: UndercoverViewData; remo
   </>;
   else if (g.phase === "discussion") body = <><Lead title={tx.discuss} tone="lime"><Sub>{tx.discussSub}</Sub></Lead>{hasClues(g) && <Rows items={roster(view, g, g.order)} />}</>;
   else if (g.phase === "vote") body = !alive ? <Lead title={tx.spectator} /> : (g.iVoted || pick)
-    ? <Lead title={tx.voted} tone="lime">{count(fill(tx.voteCount, { n: g.voted, total: g.alive.length }))}</Lead>
+    ? <WaitPanel title={t.voteSent} sub={[t.voteWait, !remote && fill(t.votedCount, { n: g.voted, total: g.alive.length })].filter(Boolean).join(" ")} />
     : <>
-      <Lead title={tx.voteTitle}>{g.candidates && <Sub>{tx.revote}</Sub>}<Sub>{tx.voteAnon}</Sub></Lead>
+      <Lead title={tx.voteTitle}>{g.candidates && <Sub>{tx.revote}</Sub>}<Sub>{t.voteAnon}</Sub></Lead>
       {remote
         ? <Rows items={roster(view, g, candidates, { onPick: vote })} />
         : <>
@@ -168,7 +167,7 @@ function Play({ view, g, remote }: { view: RoomView; g: UndercoverViewData; remo
     {g.phase === "roles" && g.me && !g.iReady && <Button onClick={() => conn.send({ t: "play.act", name: "ready" })}>{tx.seen}</Button>}
     {g.me && g.phase !== "done" && <Slot><SecretCard hold={tx.hold} label={tx.yourWord} value={g.me.word ?? tx.noWord} sub={g.me.word ? undefined : tx.noWordSub} /></Slot>}
   </>;
-  return <Frame view={view} g={g} screen={!!remote} foot={foot}>{body}</Frame>;
+  return <Frame view={view} g={g} screen={!!remote} foot={foot} slot={slot}>{body}</Frame>;
 }
 
 /** Écran principal : TV, ou PC / distanciel quand ce n'est pas à lui d'agir. Aucun mot ni rôle avant la révélation. */
@@ -185,7 +184,7 @@ function Watch({ view, g }: { view: RoomView; g: UndercoverViewData }) {
     </>;
   } else if (g.phase === "clues") body = <><Lead title={g.speaker ? fill(tx.turnOf, { name: player(view, g.speaker)?.pseudo ?? "?" }) : ""} /><Rows items={roster(view, g, g.order, { focus: g.speaker })} autoScroll={tv} /></>;
   else if (g.phase === "discussion") body = <><Lead title={tx.discuss}><Sub>{tx.discussSub}</Sub></Lead><Rows items={roster(view, g, g.order)} autoScroll={tv} /></>;
-  else if (g.phase === "vote") body = <><Lead title={tx.voteTitle}>{g.candidates && <Sub>{tx.revote}</Sub>}<Sub>{tx.voteAnon}</Sub></Lead><Rows items={roster(view, g, g.candidates ?? g.alive, { mark: who(g.votedIds) })} autoScroll={tv} /></>;
+  else if (g.phase === "vote") body = <><Lead title={tx.voteTitle}>{g.candidates && <Sub>{tx.revote}</Sub>}<Sub>{t.voteAnon}</Sub></Lead><Rows items={roster(view, g, g.candidates ?? g.alive, { mark: who(g.votedIds) })} autoScroll={tv} /></>;
   else if (g.phase === "reveal" || g.phase === "guess") body = <Reveal view={view} g={g} />;
   else body = <Done view={view} g={g} tv={tv} />;
   return <Frame view={view} g={g} screen>{body}</Frame>;
@@ -196,7 +195,7 @@ export function UndercoverView({ view, big, timerSlot }: { view: RoomView; big?:
   const g = dataOf(view);
   if (!g) return null;
   // Téléphone : le chrono (secondes) va dans l'en-tête de la room, comme pour les autres jeux ; la barre reste sous le titre.
-  if (!big) return <><Play view={view} g={g} />{timerSlot && g.endsAt > 0 && createPortal(<PhaseTimer g={g} variant="pill" />, timerSlot)}</>;
+  if (!big) return <Play view={view} g={g} slot={timerSlot} />;
   // Joueur sur grand écran (PC, tablette, distanciel, hôte qui joue) : il agit ici, sa TV ne montre aucun secret.
   const mustAct = g.me !== undefined && ((g.phase === "roles" && !g.iReady) || g.myTurn || (g.phase === "vote" && g.me.alive && !g.iVoted) || g.iGuess);
   return mustAct ? <Play view={view} g={g} remote /> : <Watch view={view} g={g} />;
@@ -206,12 +205,5 @@ export function UndercoverView({ view, big, timerSlot }: { view: RoomView; big?:
 export function UndercoverHostControls({ view, wide }: { view: RoomView; wide?: boolean }) {
   const g = dataOf(view);
   if (!g || g.phase === "done") return null;
-  const order = wide ? { order: 1 } : undefined;
-  const cmd = (name: string) => () => conn.send({ t: "host.cmd", name });
-  return (
-    <>
-      <Button onClick={cmd("skip")} style={order}>{g.phase === "roles" ? tx.skipRoles : tx.skip} ›</Button>
-      <Button variant="ghost" onClick={cmd("end")} style={order}>{tx.endGame}</Button>
-    </>
-  );
+  return <HostActions wide={wide} skip={g.phase === "roles" ? tx.skipRoles : t.skip} />;
 }

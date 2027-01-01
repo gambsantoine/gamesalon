@@ -74,13 +74,13 @@ export function Explain({ text }: { text?: string }) {
 }
 
 /** Rien à faire pour le moment : sablier, titre, détail. */
-export function WaitPanel({ title, sub }: { title: string; sub?: string }) {
+export function WaitPanel({ title, sub, as: Tag = "h1" }: { title: string; sub?: string; as?: "h1" | "h2" }) {
   return (
     <div className="dq-center">
       <span aria-hidden className="dq-hourglass">
         <svg viewBox="0 0 24 24" fill="none" stroke="#C6FF3D" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M6 3h12M6 21h12M7 3v3.5a5 5 0 0 0 2 4L12 12l-3 1.5a5 5 0 0 0-2 4V21M17 3v3.5a5 5 0 0 1-2 4L12 12l3 1.5a5 5 0 0 1 2 4V21" /></svg>
       </span>
-      <h1 className="ds-t-title" style={{ margin: 0 }}>{title}</h1>
+      <Tag className="ds-t-title" style={{ margin: 0 }}>{title}</Tag>
       {sub && <p className="ds-t-body" style={{ margin: 0, color: "var(--ds-soft)" }}>{sub}</p>}
     </div>
   );

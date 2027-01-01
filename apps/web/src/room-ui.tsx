@@ -5,8 +5,9 @@ import { BLIND_THEMES } from "@canape/game-blindtest/meta";
 import { Avatar } from "./avatar";
 import { FinalRanking, resultRows } from "./ds/results";
 import { werewolfEnd } from "./ww/end";
-import { undercoverEnd } from "./pages/UndercoverView";
+import { UndercoverResults } from "./pages/UndercoverView";
 import { conn } from "./net";
+import { HostBtn, hostCmd } from "./ds/host";
 import { Button } from "./ds";
 import { GAMES, GameCard, Games, Hint, Wizard } from "./ds/form";
 import { Recap } from "./ds/pick";
@@ -55,8 +56,9 @@ export function PhaseBanner({ view, text }: { view: RoomView; text?: string | nu
 export function Results({ view, hideRanking }: { view: RoomView; hideRanking?: boolean }) {
   // « Qui est le plus… ? » ne compte pas de points : pas de classement à zéro.
   if (view.game?.id === "whoismost") return <p className="ds-t-title ds-display" style={{ margin: 0, textAlign: "center" }}>Partie terminée</p>;
+  if (view.game?.id === "undercover") return <UndercoverResults view={view} />;
   const qv = view.game?.view as QuizViewData | undefined;
-  const end = undercoverEnd(view) ?? werewolfEnd(view);
+  const end = werewolfEnd(view);
   return <FinalRanking rows={resultRows(view, qv?.rights, qv?.total).map((r) => ({ ...r, tag: end?.tags[r.id] }))} headline={end?.headline} hideRanking={hideRanking} />;
 }
 
@@ -178,15 +180,13 @@ function WideWizard({ view, quiz, onClose }: { view: RoomView; quiz: ReturnType<
 }
 
 /** Boutons de l'animateur pendant le quiz sur grand écran (HostLecture / HostQuestion / HostReveal). */
-function HostQuizControls({ view }: { view: RoomView }) {
+function HostQuizControls({ view, wide }: { view: RoomView; wide?: boolean }) {
   const g = view.game?.view as QuizViewData | undefined;
   if (!g || g.phase === "done") return null;
-  const send = () => conn.send({ t: "host.cmd", name: "skip" });
-  if (g.phase === "summary") return <Button variant="ghost" onClick={send}>Passer les résultats</Button>;
-  if (g.phase === "intro") return <Button onClick={send}>{tq.showOptions} ›</Button>;
-  if (g.phase === "question") return <Button variant="ghost" onClick={send}>{tq.skip}</Button>;
-  const last = g.index + 1 >= g.total;
-  return <Button onClick={() => conn.send({ t: "host.cmd", name: "next" })}>{last ? tq.seeResults : tq.next} ›</Button>;
+  if (g.phase === "summary") return <HostBtn wide={wide} variant="ghost" onClick={hostCmd("skip")}>{t.skipResults}</HostBtn>;
+  if (g.phase === "intro") return <HostBtn wide={wide} onClick={hostCmd("skip")}>{tq.showOptions} ›</HostBtn>;
+  if (g.phase === "question") return <HostBtn wide={wide} variant="ghost" onClick={hostCmd("skip")}>{t.skipTimer}</HostBtn>;
+  return <HostBtn wide={wide} onClick={hostCmd("next")}>{g.index + 1 >= g.total ? t.seeResults : t.next} ›</HostBtn>;
 }
 
 /** Menu « … » de la barre du bas (en partie et aux résultats) : exclure un joueur, avec confirmation. */
@@ -267,7 +267,7 @@ export function AdminPanel({ view, wide }: { view: RoomView; wide?: boolean }) {
       {view.phase === "playing" && (
         <IconButton label={t.backToLobby} onClick={lobby}><Icon><path d="M4 11l8-7 8 7" /><path d="M6 10v10h12V10" /></Icon></IconButton>
       )}
-      {view.phase === "playing" && view.game?.id === "quiz" && <HostQuizControls view={view} />}
+      {view.phase === "playing" && view.game?.id === "quiz" && <HostQuizControls view={view} wide />}
       {view.phase === "playing" && view.game?.id === "blindtest" && <BlindHostControls view={view} wide />}
       {view.phase === "playing" && view.game?.id === "whoismost" && <WhoHostControls view={view} wide />}
       {view.phase === "playing" && view.game?.id === "uyw" && <UywHostControls view={view} wide />}

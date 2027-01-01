@@ -26,6 +26,9 @@ Dis exactement le texte suivant, sans rien ajouter :
 ```
 Puis colle le texte de la colonne « Texte à faire dire » (il peut être un peu plus riche que le texte affiché).
 
+## 2 bis. Savoir quelles phrases manquent
+La console du navigateur de la télé (F12) journalise chaque phrase dite : `[voix] longue ww.say.wake.seer → fichier wake-seer : « … »` (enregistrée) ou, en avertissement, `→ PAS d'enregistrement (short-wake-seer.mp3), synthèse du navigateur` (fichier manquant). Côté serveur, le journal est dans `data/logs/server.log` (voir `LOG_DIR`), avec rotation (2 Mo par fichier, 5 fichiers).
+
 ## 3. Traitement après génération (Audacity, gratuit)
 1. Ouvre le WAV de Gemini (24 kHz, mono).
 2. Coupe le silence au début et à la fin (garde ≈ 0,2 s à la fin).

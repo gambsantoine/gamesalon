@@ -2,12 +2,12 @@ import { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
 import type { RoomView } from "@canape/core";
 import { THEMES, type Choice } from "@canape/game-quiz";
-import { Timer } from "../Timer";
 import { conn } from "../net";
 import { t } from "../i18n";
 import { setMuted, unlockAudio, useQuizSounds, useSoundState, useVibrateOnOpen } from "../sound";
-import { Button, Prompt, useLayout } from "../ds";
+import { Button, Prompt } from "../ds";
 import { ThemePicker } from "../ThemeGallery";
+import { PhaseTimer } from "../ds/phase";
 import { AnswerCard, AnswerGrid, Explain, QuizMeta, QuizNote, RankList, Verdict, WaitPanel, type AnswerState } from "../ds/quiz";
 
 /** Ce que le quiz envoie à chaque rôle (voir `quizGame.view`). */
@@ -20,21 +20,18 @@ export interface QuizViewData {
 }
 
 export const tq = {
-  question: "Question", answers: "ont répondu", yourAnswer: "Réponse envoyée", waitOthers: "En attente des autres joueurs…",
+  question: "Question", answers: "ont répondu",
   validate: "Valider", pickOne: "Choisis une réponse", pickMany: "Coche une ou plusieurs réponses, puis valide",
   right: "Bonne réponse !", wrong: "Raté", partial: "Partiel", points: "pts", voters: "votes", multiple: "Plusieurs réponses possibles",
-  skip: "Passer le minuteur", showOptions: "Afficher les options", reading: "Lis bien la question… les réponses arrivent", next: "Question suivante", seeResults: "Voir les résultats",
+  showOptions: "Afficher les options", reading: "Lis bien la question… les réponses arrivent",
   theme: "Thème", allThemes: "Tous les thèmes", count: "Nombre de questions", seconds: "Temps par question",
   rights: "Bonnes réponses", speedTitle: "Les plus rapides", noReply: "n'a pas répondu",
 };
 
-/** Chrono du quiz : `head` = anneau (grand écran) ou pastille (téléphone), à mettre dans l'en-tête ; `bar` = barre fine. */
-export function QuizTimer({ g, part = "head" }: { g: QuizViewData; part?: "head" | "bar" }) {
-  const layout = useLayout();
+/** Chrono du quiz : durée selon la phase, rendu commun (`PhaseTimer`). */
+export function QuizTimer({ g, part = "head" }: { g: Pick<QuizViewData, "endsAt" | "introMs" | "summaryMs" | "revealMs" | "seconds"> & { phase: QuizViewData["phase"] | "listen" }; part?: "head" | "bar" }) {
   const total = g.phase === "intro" ? g.introMs : g.phase === "summary" ? (g.summaryMs ?? 3000) : g.phase === "reveal" ? (g.revealMs ?? 5000) : g.seconds * 1000;
-  const tp = { endsAt: g.endsAt, totalMs: total, active: g.phase !== "done", tone: g.phase === "question" ? "active" : "passive" } as const;
-  if (part === "bar") return <div className="dq-bar" aria-hidden><Timer {...tp} variant="bar" className="!h-2" /></div>;
-  return <Timer {...tp} variant={layout === "wide" ? "ring" : "pill"} size="max(3.5rem, calc(72 * var(--s)))" />;
+  return <PhaseTimer endsAt={g.endsAt} totalMs={total} active={g.phase !== "done"} tone={g.phase === "question" || g.phase === "listen" ? "active" : "passive"} part={part} />;
 }
 
 /** Avertissement visible seulement si le son est bloqué par le navigateur ou coupé ; un toucher/clic le règle. */
@@ -195,8 +192,8 @@ function PhoneQuiz({ view, g, timerSlot }: { view: RoomView; g: QuizViewData; ti
     );
   } else if (g.iAnswered || sent) {
     // Réponse envoyée : on ne dit rien de la justesse (le serveur ne la révèle pas avant la fin).
-    announce = `${tq.yourAnswer}. ${tq.waitOthers} ${g.answered}/${g.players}`;
-    body = <PhoneWait title={tq.yourAnswer} sub={`${tq.waitOthers} ${g.answered}/${g.players}`} />;
+    announce = `${t.sent}. ${t.waitOthers} ${g.answered}/${g.players}`;
+    body = <PhoneWait title={t.sent} sub={`${t.waitOthers} ${g.answered}/${g.players}`} />;
   } else {
     announce = intro ? `${counter}. Lecture de la question.` : `${counter}. Choisis ta réponse.`;
     // Pas d'image de question sur téléphone : elle mange la place des réponses (elle reste sur l'écran principal).
@@ -214,10 +211,9 @@ function PhoneQuiz({ view, g, timerSlot }: { view: RoomView; g: QuizViewData; ti
     );
   }
 
-  const waiting = isPlayer && g.phase === "question" && (g.iAnswered || sent);
   const watching = isPlayer || viewerIsDisplay;
-  const showBar = watching && !waiting && (intro || g.phase === "question" || g.phase === "reveal" || (g.phase === "summary" && (!mainScreen || viewerIsDisplay)));
-  const pill = watching && !waiting && (intro || g.phase === "question" || (g.phase === "reveal" && !mainScreen)) ? <QuizTimer g={g} /> : null;
+  const showBar = watching && (intro || g.phase === "question" || g.phase === "reveal" || (g.phase === "summary" && (!mainScreen || viewerIsDisplay)));
+  const pill = watching && (intro || g.phase === "question" || (g.phase === "reveal" && !mainScreen)) ? <QuizTimer g={g} /> : null;
   return (
     <div className="flex min-h-full w-full flex-1 flex-col gap-3 pb-[max(.75rem,env(safe-area-inset-bottom))]">
       <p className="sr-only" role="status" aria-live="polite">{announce}</p>

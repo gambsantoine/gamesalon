@@ -24,7 +24,7 @@ import { blindStatus } from "./pages/BlindTestView";
 import { WhoSetup, whoStatus } from "./pages/WhoIsMostView";
 import { uywStatus } from "./pages/UywView";
 import { werewolfEnd } from "./ww/end";
-import { undercoverEnd, undercoverStatus } from "./pages/UndercoverView";
+import { UndercoverResults, undercoverStatus } from "./pages/UndercoverView";
 
 /** Noms affichables des jeux ; un jeu inconnu s'affiche par son identifiant. */
 const GAME_LABELS: Record<string, string> = { quiz: "Quiz", blindtest: "Blind test", whoismost: "Le Grand Vote", uyw: "Use Your Words", undercover: "Undercover", werewolf: "Loup-Garou" };
@@ -75,7 +75,7 @@ function StageQuiz({ view }: { view: RoomView }) {
   let foot: ReactNode = null;
   if (canAnswer && q.multiple) foot = <><span className="dq-note">{tq.pickMany}</span><Button disabled={picked.length === 0} onClick={() => send(picked)}>{tq.validate}{picked.length > 0 ? ` (${picked.length})` : ""}</Button></>;
   else if (canAnswer) foot = <QuizNote>{tq.pickOne}</QuizNote>;
-  else if (isPlayer && g.phase === "question") foot = <QuizNote>{tq.yourAnswer} · {tq.waitOthers}</QuizNote>;
+  else if (isPlayer && g.phase === "question") foot = <QuizNote>{t.sent} · {t.waitOthers}</QuizNote>;
   else if (isPlayer && g.phase === "reveal") foot = <Verdict row kind={g.correct ? "ok" : gain > 0 ? "part" : "ko"} title={g.correct ? tq.right : gain > 0 ? tq.partial : tq.wrong}><p className="dq-note">+{gain} {tq.points}</p></Verdict>;
   else if (tv && g.phase === "question") foot = <Answered view={view} g={g} />; // la barre du bas n'existe pas sur la TV
   return (
@@ -99,13 +99,14 @@ function StageQuiz({ view }: { view: RoomView }) {
 function StageResults({ view }: { view: RoomView }) {
   // « Qui est le plus… ? » ne compte pas de points : pas de classement à zéro.
   if (view.game?.id === "whoismost") return <Screen code={view.code} roomLabel={t.roomLabel}><Prompt text="Partie terminée" /><p className="ds-t-sub">L’hôte peut relancer un jeu depuis son écran.</p></Screen>;
+  if (view.game?.id === "undercover") return <UndercoverResults view={view} tv />;
   const qv = view.game?.view as QuizViewData | undefined;
-  const end = undercoverEnd(view) ?? werewolfEnd(view);
+  const end = werewolfEnd(view);
   return <FinalRanking rows={resultRows(view, qv?.rights, qv?.total).map((r) => ({ ...r, tag: end?.tags[r.id] }))} auto headline={end?.headline} />;
 }
 
 /** Ceux qui ont déjà répondu (barre du bas de l'hôte, pied de la TV). */
-function Answered({ view, g }: { view: RoomView; g: QuizViewData }) {
+function Answered({ view, g }: { view: RoomView; g: Pick<QuizViewData, "answeredIds" | "answered" | "players"> }) {
   const avatars = (g.answeredIds ?? []).slice(0, 6).flatMap((id) => view.players.find((x) => x.playerId === id)?.avatar ?? []);
   return <AnsweredStack avatars={avatars} label={`${g.answered}/${g.players} ${tq.answers}`} />;
 }

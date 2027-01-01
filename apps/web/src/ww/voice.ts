@@ -66,6 +66,10 @@ function next() {
 export function say(text: string, key?: string, short = false) {
   if (short && key) text = SHORT_SAY[voiceFileName(key)] ?? text;
   const url = voiceFile(key, short);
+  // Journal console : repérer d'un coup d'œil les phrases sans enregistrement (lues par la synthèse du navigateur).
+  const tag = `[voix] ${short ? "rapide" : "longue"} ${key ?? "?"}`;
+  if (url) console.info(`${tag} → fichier ${voiceFileName(key!)}${short ? " (short-)" : ""} : « ${text} »`);
+  else console.warn(`${tag} → PAS d'enregistrement${key ? ` (${short ? "short-" : ""}${voiceFileName(key)}.mp3)` : ""}, synthèse du navigateur : « ${text} »`);
   if ((!api() && !url) || !text) return;
   queue = enqueue(queue, { text, url });
   if (!busy) next();

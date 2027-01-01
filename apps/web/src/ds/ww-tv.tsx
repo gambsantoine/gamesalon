@@ -2,7 +2,7 @@ import { useEffect, useRef, type CSSProperties } from "react";
 import type { RoomView } from "@canape/core";
 import type { RoleId, WwLogEntry, WwView } from "@canape/game-werewolf";
 import { Avatar } from "../avatar";
-import { Timer } from "../Timer";
+import { PhaseTimer } from "./phase";
 import { t } from "../i18n";
 import { SoundWarning } from "../pages/QuizView";
 import { ROLE_META } from "../ww/roles";
@@ -63,7 +63,7 @@ export function WwTv({ view, g }: { view: RoomView; g: WwView; big?: boolean }) 
       <Screen code={view.code} roomLabel={t.roomLabel} corners={view.you.role === "host" ? 2 : 1}
         title={<span className="wwtv-title"><Astre night={night} />{headTitle(g)}</span>}
         tools={<SoundWarning />}
-        timer={timed ? <Timer endsAt={g.endsAt} totalMs={total} active tone={g.phase === "day" || g.phase === "vote" || g.phase === "mayor" ? "active" : "passive"} variant="ring" size="max(4rem, calc(88 * var(--s)))" /> : undefined}
+        timer={timed ? <PhaseTimer endsAt={g.endsAt} totalMs={total} tone={g.phase === "day" || g.phase === "vote" || g.phase === "mayor" ? "active" : "passive"} /> : undefined}
         foot={<p className="wwtv-status" role="status" aria-live="polite">{statusLine(g, pseudo)}</p>}>
         <div className="wwtv-main">
           <section className="wwtv-village" aria-label="Village" style={{ ["--au" as string]: "var(--s)" }}>
@@ -110,9 +110,11 @@ export function WwTv({ view, g }: { view: RoomView; g: WwView; big?: boolean }) 
                   {deaths.map((d) => (
                     <li key={d.id}>
                       <span className="wwtv-dead-av"><Avatar seed={avatar(d.id)} size={96} /></span>
-                      <b className="ds-display">{pseudo(d.id)}</b>
-                      <span>est mort cette nuit</span>
-                      {d.role && <RoleTag role={d.role} />}
+                      <span className="wwtv-dead-txt">
+                        <b className="ds-display">{pseudo(d.id)}</b>
+                        <span>est mort cette nuit</span>
+                        {d.role && <RoleTag role={d.role} />}
+                      </span>
                     </li>
                   ))}
                 </ul>

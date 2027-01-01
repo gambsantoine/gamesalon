@@ -4,7 +4,7 @@ import type { WwView } from "@canape/game-werewolf";
 import { ROLE_META } from "./roles";
 import { ww } from "./text";
 
-/** Fin de partie pour le classement commun (comme `undercoverEnd`) : camp vainqueur et rôle de chacun. */
+/** Fin de partie pour le classement commun : camp vainqueur et rôle de chacun. */
 export function werewolfEnd(view: RoomView): { headline: ReactNode; tags: Record<string, string> } | null {
   const g = view.game?.view as WwView | undefined;
   if (view.game?.id !== "werewolf" || !g?.finalRoles) return null;

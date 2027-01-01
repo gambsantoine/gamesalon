@@ -2,9 +2,11 @@ import { useEffect, useState } from "react";
 import type { RoomView } from "@canape/core";
 import { conn } from "../net";
 import { t, tw } from "../i18n";
-import { Avatar } from "../avatar";
-import { Timer } from "../Timer";
-import { Button, Prompt, Screen } from "../ds";
+import { Button, Prompt } from "../ds";
+import { HostActions, HostBtn, hostCmd } from "../ds/host";
+import { PhaseTimer } from "../ds/phase";
+import { WaitPanel } from "../ds/quiz";
+import { Scene } from "../ds/undercover";
 import { OptionCard, OptionCards, Pill, Pills, TextField } from "../ds/form";
 import { PlayerTile, RankList, RankRow, TileGrid } from "../ds/who";
 import { PhoneWait } from "./QuizView";
@@ -25,7 +27,7 @@ const dataOf = (view: RoomView) => view.game?.view as WhoViewData | undefined;
 const MEDAL = ["#FFD23D", "#C9D1E8", "#E49B5B"];
 const nameOf = (view: RoomView, id: string) => view.players.find((p) => p.playerId === id);
 const votesLabel = (n: number) => (n === 1 ? tw.votesOne : tw.votesMany).replace("{n}", String(n));
-const countLabel = (g: WhoViewData) => tw.waitVotes.replace("{n}", String(g.voted)).replace("{total}", String(g.total));
+const countLabel = (g: WhoViewData) => t.votedCount.replace("{n}", String(g.voted)).replace("{total}", String(g.total));
 const buzz = (ms = 25) => { try { navigator.vibrate?.(ms); } catch { /* non supporté */ } };
 
 /** Texte d'état (barre du bas de l'écran principal, annonces). */
@@ -38,17 +40,17 @@ export function whoStatus(view: RoomView): string | null {
 }
 
 /** Chrono du vote (rien si sans limite de temps) ou du résultat. */
-function WhoTimer({ g, variant }: { g: WhoViewData; variant: "ring" | "bar" }) {
+function WhoTimer({ g, part }: { g: WhoViewData; part?: "head" | "bar" }) {
   if (g.phase === "done" || (g.phase === "vote" && g.endsAt <= 0)) return null;
-  const total = g.phase === "results" ? Math.max(1, g.endsAt - g.startedAt) : g.voteSeconds * 1000;
-  return <Timer endsAt={g.endsAt} totalMs={total} active tone={g.phase === "vote" ? "active" : "passive"} variant={variant} size="max(44px, calc(64 * var(--s)))" />;
+  const total = g.phase === "results" ? g.endsAt - g.startedAt : g.voteSeconds * 1000;
+  return <PhaseTimer endsAt={g.endsAt} totalMs={total} tone={g.phase === "vote" ? "active" : "passive"} part={part} />;
 }
 
 /**
  * Tous les écrans du vote, tous les rôles : le rôle décide quoi montrer (voter, observer, résultats), la disposition comment.
  * Grand écran (`big`) : cadre `Screen` (code, chrono, repère) ; téléphone : le cadre est celui de l'application.
  */
-export function WhoIsMostView({ view, big }: { view: RoomView; big?: boolean; timerSlot?: HTMLElement | null }) {
+export function WhoIsMostView({ view, big, timerSlot }: { view: RoomView; big?: boolean; timerSlot?: HTMLElement | null }) {
   const g = dataOf(view);
   const me = view.you.playerId;
   const [sent, setSent] = useState<string | null>(null); // anti double-appui
@@ -79,22 +81,15 @@ export function WhoIsMostView({ view, big }: { view: RoomView; big?: boolean; ti
       </RankList>
     );
   } else if (hasVoted) {
-    announce = tw.voted;
-    body = (
-      <div className="who-done">
-        <Avatar seed={nameOf(view, g.myVote ?? sent ?? "")?.avatar ?? "x"} size={72} />
-        <h2 className="ds-t-title" style={{ margin: 0, color: "var(--ds-lime)" }}>{tw.voted}</h2>
-        <p className="ds-t-body" style={{ margin: 0, color: "var(--ds-soft)" }}>{tw.votedSub}</p>
-        {!wide && <p className="ds-t-body" style={{ margin: 0, fontWeight: 700 }}>{countLabel(g)}</p>}
-      </div>
-    );
+    announce = t.voteSent;
+    body = <WaitPanel as={wide ? "h2" : "h1"} title={t.voteSent} sub={[t.voteWait, !wide && countLabel(g)].filter(Boolean).join(" ")} />;
   } else if (observer && !wide) {
     body = <PhoneWait />;
   } else if (g.phase === "vote") {
     const done = new Set(g.votedIds ?? []);
     body = (
       <>
-        <p className="ds-t-sub" style={{ margin: 0, color: canVote ? "var(--ds-lime)" : "var(--ds-soft)" }}>{canVote ? tw.voteFor : tw.anonymous}</p>
+        <p className="ds-t-sub" style={{ margin: 0, color: canVote ? "var(--ds-lime)" : "var(--ds-soft)" }}>{canVote ? tw.voteFor : t.voteAnon}</p>
         <TileGrid n={targets.length} autoScroll={view.you.role === "display"} label={countLabel(g)}>
           {targets.map((id) => {
             const p = nameOf(view, id);
@@ -108,18 +103,17 @@ export function WhoIsMostView({ view, big }: { view: RoomView; big?: boolean; ti
   const content = (
     <>
       <p className="sr-only" role="status" aria-live="polite">{announce}</p>
-      {!wide && canVote && <WhoTimer g={g} variant="bar" />}
-      {!wide && <p className="ds-t-small" style={{ margin: 0, color: "var(--ds-soft)", fontWeight: 700 }}>{tw.question} {g.index + 1}</p>}
-      <Prompt text={g.question} />
+      {!(hasVoted && !wide) && <Prompt text={g.question} />}
       {body}
       {skipBtn}
     </>
   );
-  if (!wide) return <div className="ds-screen"><main className="ds-body">{content}</main></div>;
+  const title = `${tw.question} ${g.index + 1}${wide ? ` · ${whoModeLabel(g.mode)}` : ""}`;
   return (
-    <Screen code={view.code} roomLabel={t.roomLabel} title={`${tw.question} ${g.index + 1} · ${whoModeLabel(g.mode)}`} timer={<WhoTimer g={g} variant="ring" />}>
+    <Scene screen={wide} code={view.code} roomLabel={t.roomLabel} title={title} corners={view.you.role === "host" ? 2 : 1} slot={timerSlot}
+      timer={<WhoTimer g={g} />} bar={g.phase === "vote" ? <WhoTimer g={g} part="bar" /> : undefined}>
       {content}
-    </Screen>
+    </Scene>
   );
 }
 
@@ -194,17 +188,10 @@ export function WhoSetup({ o, full, players }: { o: ReturnType<typeof useWhoOpti
   );
 }
 
-/** Boutons de l'hôte pendant la partie : clore le vote, autre question, question suivante, terminer. */
+/** Boutons de l'hôte pendant la partie : clore le vote / suivant, autre question, terminer. */
 export function WhoHostControls({ view, wide }: { view: RoomView; wide?: boolean }) {
   const g = dataOf(view);
   if (!g || g.phase === "done") return null;
-  const order = wide ? { order: 1 } : undefined;
-  const cmd = (name: string) => () => conn.send({ t: "host.cmd", name });
-  return (
-    <>
-      <Button style={order} onClick={cmd("skip")}>{g.phase === "vote" ? tw.closeVote : tw.nextQuestion} ›</Button>
-      {g.phase === "vote" && <Button variant="ghost" style={order} onClick={cmd("newquestion")}>{tw.otherQuestion}</Button>}
-      <Button variant="ghost" style={order} onClick={cmd("end")}>{tw.endGame}</Button>
-    </>
-  );
+  return <HostActions wide={wide} skip={g.phase === "vote" ? t.closeVote : t.next}
+    after={g.phase === "vote" && <HostBtn wide={wide} variant="ghost" onClick={hostCmd("newquestion")}>{tw.otherQuestion}</HostBtn>} />;
 }

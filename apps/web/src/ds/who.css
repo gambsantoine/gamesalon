@@ -20,7 +20,6 @@ button.who-tile:active { transform: scale(.98); }
 .who-rank .who-name { flex: 1; }
 .who-votes { flex: none; color: var(--ds-lime); white-space: nowrap; font-size: .85em; }
 
-.who-done { display: flex; flex-direction: column; align-items: center; gap: calc(10 * var(--s)); }
 
 .who-setup { display: grid; gap: calc(16 * var(--s)); width: 100%; max-width: calc(900 * var(--s)); min-width: min(100%, 300px); text-align: left; }
 .who-setup[data-full="true"] { flex: 1; min-height: 0; overflow-y: auto; align-content: start; max-width: none; }

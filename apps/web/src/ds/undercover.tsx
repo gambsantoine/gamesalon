@@ -1,6 +1,8 @@
 import { useRef, type FormEvent, type ReactNode } from "react";
+import { createPortal } from "react-dom";
 import { Avatar } from "../avatar";
 import { Button, Prompt, Screen, useAutoScroll, useLayout } from "./index";
+import { QuizMeta } from "./quiz";
 import "./undercover.css";
 
 /** Titre (taille selon la longueur) + sous-titres : la même hiérarchie sur TV, PC et téléphone. */
@@ -68,21 +70,22 @@ export function TextArea({ value, onChange, onSubmit, placeholder, send, max, hi
 /** Zone de largeur bornée pour un composant plein-largeur (carte secrète…). */
 export const Slot = ({ children }: { children: ReactNode }) => <div className="ds-slot">{children}</div>;
 
-/** Scène téléphone : repère, chrono, contenu défilant, pied. Même contenu que `Screen` (grand écran). */
-export function PhoneFrame({ head, timer, foot, children }: { head?: ReactNode; timer?: ReactNode; foot?: ReactNode; children: ReactNode }) {
+/** Scène téléphone : repère, chrono (pastille dans l'en-tête de la page via `slot`, sinon ici + barre), contenu défilant, pied. Même contenu que `Screen` (grand écran). */
+export function PhoneFrame({ head, timer, bar, slot, foot, children }: { head?: ReactNode; timer?: ReactNode; bar?: ReactNode; slot?: HTMLElement | null; foot?: ReactNode; children: ReactNode }) {
   return (
     <div className="ds-phone">
-      {head && <p className="ds-head-title" style={{ margin: 0, textAlign: "left" }}>{head}</p>}
-      {timer}
+      {timer && (slot ? createPortal(timer, slot) : <div className="self-end">{timer}</div>)}
+      {bar}
+      {head && <QuizMeta>{head}</QuizMeta>}
       <div className="ds-body">{children}</div>
       {foot && <div className="ds-foot">{foot}</div>}
     </div>
   );
 }
 
-/** Cadre d'une étape de jeu : `Screen` en grand écran (code, chrono en anneau, titre, coins) ou scène téléphone (repère, chrono en barre). */
-export function Scene({ screen, code, roomLabel, title, ring, bar, corners, foot, children }: { screen: boolean; code: string; roomLabel: string; title?: ReactNode; ring?: ReactNode; bar?: ReactNode; corners?: number; foot?: ReactNode; children: ReactNode }) {
+/** Cadre d'une étape de jeu : `Screen` en grand écran (code, chrono en anneau, titre, coins) ou scène téléphone (repère, chrono en pastille + barre). `timer` = chrono d'en-tête (`PhaseTimer`), `bar` = barre fine. */
+export function Scene({ screen, code, roomLabel, title, timer, bar, slot, corners, foot, children }: { screen: boolean; code: string; roomLabel: string; title?: ReactNode; timer?: ReactNode; bar?: ReactNode; slot?: HTMLElement | null; corners?: number; foot?: ReactNode; children: ReactNode }) {
   return screen
-    ? <Screen code={code} roomLabel={roomLabel} title={title} timer={ring} corners={corners} foot={foot}>{children}</Screen>
-    : <PhoneFrame head={title} timer={bar} foot={foot}>{children}</PhoneFrame>;
+    ? <Screen code={code} roomLabel={roomLabel} title={title ? <QuizMeta>{title}</QuizMeta> : undefined} timer={timer} corners={corners} foot={foot}>{children}</Screen>
+    : <PhoneFrame head={title} timer={timer} bar={bar} slot={slot} foot={foot}>{children}</PhoneFrame>;
 }

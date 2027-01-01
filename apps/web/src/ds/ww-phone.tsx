@@ -4,7 +4,8 @@ import type { RoomView } from "@canape/core";
 import { Avatar } from "../avatar";
 import { conn } from "../net";
 import { vibrationEnabled } from "../sound";
-import { Timer } from "../Timer";
+import { createPortal } from "react-dom";
+import { PhaseTimer } from "./phase";
 import { Button } from "./index";
 import { WwChatView, type Who } from "./ww-phone-chat";
 import { channelsOf, ev, lastCallDelay, myVote, needsReason, pickReady, reasonOf, reasonOk, recentLog, screenOf, togglePick } from "../ww/phone-logic";
@@ -347,7 +348,7 @@ function titleOf(g: WwView, me: WwMe): string {
 }
 
 /** Téléphone d'un joueur (ou hôte qui joue). L'invite (`me.prompt`) décide de l'écran ; le moteur n'envoie rien de plus. */
-export function WwPhone({ view, g }: { view: RoomView; g: WwView; big?: boolean; timerSlot?: HTMLElement | null }) {
+export function WwPhone({ view, g, timerSlot }: { view: RoomView; g: WwView; big?: boolean; timerSlot?: HTMLElement | null }) {
   const me = g.me!;
   const [rules, setRules] = useState(false);
   const last = useRef<string | null>(null);
@@ -397,7 +398,8 @@ export function WwPhone({ view, g }: { view: RoomView; g: WwView; big?: boolean;
         <span className="wwph-title">{night ? <Moon /> : <Sun />}<span>{titleOf(g, me)}</span></span>
         {g.phase !== "done" && <button type="button" className="wwph-rules" aria-pressed={rules} onClick={() => setRules(!rules)}><img src="/ww/bg/book.svg" alt="" width={18} height={17} />{P.rules}</button>}
       </header>
-      {timed && <Timer endsAt={g.endsAt} totalMs={Math.max(1, g.endsAt - g.startedAt)} active tone={p ? "active" : "passive"} variant="bar" />}
+      {timed && timerSlot && createPortal(<PhaseTimer endsAt={g.endsAt} totalMs={g.endsAt - g.startedAt} tone={p ? "active" : "passive"} />, timerSlot)}
+      {timed && <PhaseTimer endsAt={g.endsAt} totalMs={g.endsAt - g.startedAt} tone={p ? "active" : "passive"} part="bar" />}
       {g.phase === "night" && !rules && (p?.kind === "potions" || p?.kind === "guess" || (p?.kind === "pick" && !p.optional)) && (
         <button type="button" className="wwph-skipturn" onClick={() => send(ev.skip())}>{P.skipTurn}</button>
       )}

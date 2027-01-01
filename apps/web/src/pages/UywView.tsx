@@ -2,9 +2,11 @@ import { useEffect, useState } from "react";
 import type { RoomView } from "@canape/core";
 import { conn } from "../net";
 import { t, tu } from "../i18n";
-import { Timer } from "../Timer";
-import { Button, ChoiceCard, Choices, PlayerList } from "../ds";
+import { ChoiceCard, Choices, PlayerList } from "../ds";
 import { Lead, Rows, Scene, Steps, Sub, TextArea, type RowItem } from "../ds/undercover";
+import { HostActions } from "../ds/host";
+import { WaitPanel } from "../ds/quiz";
+import { PhaseTimer as Chrono } from "../ds/phase";
 import { FinalRanking, resultRows } from "../ds/results";
 import { Answers, SceneClip, Split, letter } from "../ds/uyw";
 
@@ -49,10 +51,9 @@ export function uywStatus(view: RoomView): string | null {
 
 const header = (g: UywViewData) => g.game ? `${g.game.emoji} ${g.game.name} · ${fill(tu.round, { n: g.round + 1, total: g.rounds })}` : "";
 
-function PhaseTimer({ g, variant }: { g: UywViewData; variant: "ring" | "pill" | "bar" }) {
+function PhaseTimer({ g, part }: { g: UywViewData; part?: "head" | "bar" }) {
   if (g.endsAt <= 0) return null;
-  const acting = g.phase === "action" || g.phase === "vote";
-  return <Timer endsAt={g.endsAt} totalMs={Math.max(1, g.endsAt - g.startedAt)} size="max(3rem, calc(64 * var(--s)))" active tone={acting ? "active" : "passive"} variant={variant} />;
+  return <Chrono endsAt={g.endsAt} totalMs={g.endsAt - g.startedAt} tone={g.phase === "action" || g.phase === "vote" ? "active" : "passive"} part={part} />;
 }
 
 const Scene_ = ({ g }: { g: UywViewData }) => g.prompt ? <SceneClip src={g.prompt.video} poster={g.prompt.poster} label={g.prompt.text} /> : null;
@@ -79,7 +80,7 @@ function Writing({ g, remote }: { g: UywViewData; remote?: boolean }) {
   const [sent, setSent] = useState(false);
   const max = g.game?.maxAnswer ?? 80;
   useEffect(() => { setText(""); setSent(false); }, [g.gameIdx, g.round]); // nouvelle manche : on repart de zéro
-  if (g.iAnswered || sent) return <Lead title={tu.sent} tone="lime"><Sub role="status">{tu.sentSub}</Sub>{!remote && <Sub>{fill(tu.wrote, { n: g.answered, total: g.total })}</Sub>}</Lead>;
+  if (g.iAnswered || sent) return <WaitPanel title={t.sent} sub={[t.waitOthers, !remote && fill(tu.wrote, { n: g.answered, total: g.total })].filter(Boolean).join(" ")} />;
   const submit = () => {
     if (!text.trim()) return;
     setSent(true); buzz();
@@ -104,9 +105,9 @@ function Voting({ g, read, onPick, picked, tv, remote }: { g: UywViewData; read?
   const done = !!picked;
   return (
     <>
-      {done ? <Lead title={tu.voted} tone="lime"><Sub role="status">{tu.votedSub}</Sub>{!remote && <Sub>{fill(tu.hasVoted, { n: g.voted, total: g.total })}</Sub>}</Lead>
-        : <Lead title={read ? tu.readTitle : tu.voteTitle} tone="lime"><Sub>{read ? tu.readSub : onPick ? tu.voteHint : fill(tu.hasVoted, { n: g.voted, total: g.total })}</Sub></Lead>}
-      <Split><Scene_ g={g} /><Answers items={g.cards ?? []} mine={g.mine} picked={picked} onPick={onPick} ownLabel={tu.yours} auto={tv} /></Split>
+      {done ? <WaitPanel title={t.voteSent} sub={[t.voteWait, !remote && fill(t.votedCount, { n: g.voted, total: g.total })].filter(Boolean).join(" ")} />
+        : <><Lead title={read ? tu.readTitle : tu.voteTitle} tone="lime"><Sub>{read ? tu.readSub : onPick ? tu.voteHint : fill(t.votedCount, { n: g.voted, total: g.total })}</Sub></Lead>
+      <Split><Scene_ g={g} /><Answers items={g.cards ?? []} mine={g.mine} picked={picked} onPick={onPick} ownLabel={tu.yours} auto={tv} /></Split></>}
     </>
   );
 }
@@ -142,12 +143,12 @@ function Results({ view, g, tv, mine }: { view: RoomView; g: UywViewData; tv: bo
 }
 
 /** Cadre commun : `Screen` (grand écran) ou scène téléphone ; même contenu dedans. */
-function Frame({ view, g, screen, children }: { view: RoomView; g: UywViewData; screen: boolean; children: React.ReactNode }) {
+function Frame({ view, g, screen, slot, children }: { view: RoomView; g: UywViewData; screen: boolean; slot?: HTMLElement | null; children: React.ReactNode }) {
   const done = g.phase === "done";
   const barOn = (g.phase === "action" && !g.iAnswered) || g.phase === "vote";
   return (
     <Scene screen={screen} code={view.code} roomLabel={t.roomLabel} title={done ? (screen ? tu.finalRanking : undefined) : header(g) || tu.gameName} corners={view.you.role === "host" ? 2 : 1}
-      ring={done ? undefined : <PhaseTimer g={g} variant="ring" />} bar={barOn ? <PhaseTimer g={g} variant="bar" /> : undefined}>
+      slot={slot} timer={done ? undefined : <PhaseTimer g={g} />} bar={barOn ? <PhaseTimer g={g} part="bar" /> : undefined}>
       <p className="sr-only" role="status" aria-live="polite">{g.prompt?.text ?? g.game?.name}</p>
       {children}
     </Scene>
@@ -155,7 +156,7 @@ function Frame({ view, g, screen, children }: { view: RoomView; g: UywViewData; 
 }
 
 /** Joueur qui agit : téléphone, ou PC / distanciel (`remote`) quand c'est à lui d'écrire ou de voter. */
-function Play({ view, g, remote }: { view: RoomView; g: UywViewData; remote?: boolean }) {
+function Play({ view, g, remote, slot }: { view: RoomView; g: UywViewData; remote?: boolean; slot?: HTMLElement | null }) {
   const isPlayer = g.iAnswered !== undefined;
   const [pick, setPick] = useState<string | null>(null);
   useEffect(() => setPick(null), [g.gameIdx, g.round]);
@@ -168,7 +169,7 @@ function Play({ view, g, remote }: { view: RoomView; g: UywViewData; remote?: bo
   else if (g.phase === "vote") body = <Voting g={g} onPick={isPlayer && !g.iVoted ? choose : undefined} picked={g.myVote ?? pick} remote={remote} />;
   else if (g.phase === "results") body = <Results view={view} g={g} tv={false} mine />;
   else body = <FinalRanking rows={resultRows(view)} />;
-  return <Frame view={view} g={g} screen={!!remote}>{body}</Frame>;
+  return <Frame view={view} g={g} screen={!!remote} slot={slot}>{body}</Frame>;
 }
 
 /** Écran principal : TV, ou PC / distanciel quand ce n'est pas à lui d'agir. */
@@ -186,10 +187,10 @@ function Watch({ view, g }: { view: RoomView; g: UywViewData }) {
 }
 
 /** `big` = écran principal (TV, PC, distanciel) ; sinon téléphone. */
-export function UywView({ view, big }: { view: RoomView; big?: boolean; timerSlot?: HTMLElement | null }) {
+export function UywView({ view, big, timerSlot }: { view: RoomView; big?: boolean; timerSlot?: HTMLElement | null }) {
   const g = dataOf(view);
   if (!g) return null;
-  if (!big) return <Play view={view} g={g} />;
+  if (!big) return <Play view={view} g={g} slot={timerSlot} />;
   // Joueur sur grand écran (PC, tablette, distanciel) : il écrit et vote ici.
   const mustAct = view.you.role !== "display" && g.iAnswered !== undefined && ((g.phase === "action" && !g.iAnswered) || (g.phase === "vote" && !g.iVoted));
   return mustAct ? <Play view={view} g={g} remote /> : <Watch view={view} g={g} />;
@@ -199,13 +200,5 @@ export function UywView({ view, big }: { view: RoomView; big?: boolean; timerSlo
 export function UywHostControls({ view, wide }: { view: RoomView; wide?: boolean }) {
   const g = dataOf(view);
   if (!g || g.phase === "done") return null;
-  const order = wide ? { order: 1 } : undefined;
-  const cmd = (name: string) => () => conn.send({ t: "host.cmd", name });
-  const label = { intro: tu.startNow, prompt: tu.skip, action: tu.closeWrite, answers: tu.toVote, vote: tu.closeVote, results: tu.next }[g.phase];
-  return (
-    <>
-      <Button onClick={cmd("skip")} style={order}>{label} ›</Button>
-      <Button variant="ghost" onClick={cmd("end")} style={order}>{tu.endGame}</Button>
-    </>
-  );
+  return <HostActions wide={wide} skip={{ intro: tu.startNow, prompt: t.skip, action: tu.closeWrite, answers: tu.toVote, vote: t.closeVote, results: t.next }[g.phase]} />;
 }

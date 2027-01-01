@@ -6,10 +6,12 @@ import { conn } from "../net";
 import { t, tb } from "../i18n";
 import { Timer } from "../Timer";
 import { ThemePicker } from "../ThemeGallery";
-import { fmtSec, tq } from "./QuizView";
+import { QuizAnswers, QuizTimer, SpeedBoard, fmtSec, tq } from "./QuizView";
 import { setMuted, unlockAudio, useQuizSounds, useSoundState } from "../sound";
-import { Button, Choices, ChoiceCard, PlayerList, Prompt, Screen, StatusBar, useAutoScroll, type ChoiceState } from "../ds";
-import { Cover, Equalizer, PhoneResult, PhoneWait, ResultRow, Vinyl } from "../ds/blind";
+import { Prompt, Screen } from "../ds";
+import { HostBtn, hostCmd } from "../ds/host";
+import { AnsweredStack, Verdict, WaitPanel, QuizMeta, QuizNote, RankList } from "../ds/quiz";
+import { Cover, Equalizer, Vinyl } from "../ds/blind";
 
 /** Ce que le blind test envoie à chaque rôle (voir `blindTestGame.view`). L'audio n'est présent que sur l'écran principal, pendant l'écoute. */
 export interface BlindViewData {
@@ -133,31 +135,6 @@ function DeckWarning({ deck }: { deck: ReturnType<typeof useAudioDeck> }) {
   );
 }
 
-/** Récapitulatif de fin de morceau (3 s) : qui a répondu, à quelle vitesse ; le premier répondant porte un badge texte. */
-function SpeedSummary({ view, g, scroll }: { view: RoomView; g: BlindViewData; scroll: boolean }) {
-  const rows = g.speeds ?? [];
-  const ref = useRef<HTMLOListElement>(null);
-  useAutoScroll(ref, scroll, rows.length);
-  return (
-    <>
-      <Prompt as="h2" text={tb.speedTitle} />
-      <ol ref={ref} className="bt-rows">
-        {rows.map((r, k) => {
-          const p = view.players.find((x) => x.playerId === r.playerId);
-          if (!p) return null;
-          const none = r.ms === null;
-          const first = k === 0 && !none && r.ok;
-          return (
-            <ResultRow key={r.playerId} rank={none ? "–" : k + 1} avatar={p.avatar} name={p.pseudo} first={first} off={none} me={r.playerId === view.you.playerId}
-              meta={<>{none ? tb.noReply : fmtSec(r.ms!)}{r.gain ? ` · +${r.gain} ${tq.points}` : ""}</>}
-              pill={none ? undefined : <span aria-label={r.ok ? tb.right : tb.wrong}>{r.ok ? "✓" : "✗"}</span>} bad={!none && !r.ok} />
-          );
-        })}
-      </ol>
-    </>
-  );
-}
-
 const buzz = (ms = 25) => { try { navigator.vibrate?.(ms); } catch { /* non supporté */ } };
 const PICK_PHONE = "Choisis sur ton téléphone. Le plus rapide gagne le plus de points.";
 const PICK_BELOW = "Choisis ci-dessous. Le plus rapide gagne le plus de points.";
@@ -174,17 +151,18 @@ function useSeconds(endsAt: number, on: boolean): number {
 }
 
 /**
- * Tous les écrans du blind test, pour tous les rôles. Le rôle décide quoi montrer (écoute, choix, révélation), la disposition comment :
- * grand écran = cadre `Screen` (code, chrono, titre) ; téléphone = le cadre de la salle fournit déjà le code, on ne répète pas.
+ * Tous les écrans du blind test, pour tous les rôles, bâtis sur les blocs partagés du quiz (`ds/quiz`, `QuizView`) :
+ * grand écran = cadre `Screen` ; téléphone = même colonne que `PhoneQuiz` (repère, chrono en pastille + barre, contenu).
+ * Propres au blind test : vinyle, pochette, équaliseur.
  */
 function BlindScreen({ view, g, big, timerSlot }: { view: RoomView; g: BlindViewData; big: boolean; timerSlot?: HTMLElement | null }) {
   const q = g.question;
   const deck = useAudioDeck(g, playsAudio(view));
   const plays = playsAudio(view);
-  const isPlayer = view.you.role !== "display" && g.iAnswered !== undefined;
+  const tv = view.you.role === "display";
+  const isPlayer = !tv && g.iAnswered !== undefined;
   const intro = g.phase === "intro", listen = g.phase === "listen", reveal = g.phase === "reveal", summary = g.phase === "summary";
   const afterQ = reveal || summary || g.phase === "done";
-  const showAnswer = big || view.mode === "distance"; // un téléphone du salon ne voit jamais la bonne réponse : elle est sur l'écran principal
   const [sent, setSent] = useState<number | null>(null); // anti double-appui
   useEffect(() => setSent(null), [q.id, g.index]);
   useEffect(() => {
@@ -192,96 +170,82 @@ function BlindScreen({ view, g, big, timerSlot }: { view: RoomView; g: BlindView
     const id = setTimeout(() => setSent(null), 3000); // réponse jamais confirmée : on rouvre la saisie
     return () => clearTimeout(id);
   }, [sent, g.iAnswered]);
-  const mine = g.myChoices?.[0] ?? sent;
   const open = isPlayer && listen && !g.iAnswered && sent === null;
   const headRef = useRef<HTMLDivElement>(null);
   // Focus sur le titre à chaque nouveau morceau : lecteurs d'écran et clavier suivent le déroulé.
   useEffect(() => { headRef.current?.focus({ preventScroll: true }); }, [g.index]);
   const secs = useSeconds(g.endsAt, intro);
 
-  const total = intro ? g.introMs : summary ? (g.summaryMs ?? 3000) : reveal ? (g.revealMs ?? 5000) : g.seconds * 1000;
   const timing = !g.loading && (intro || listen || reveal || summary);
-  const timerProps = { endsAt: g.endsAt, totalMs: total, active: true, tone: listen ? "active" : "passive" } as const;
   const theme = g.themeId ? (BLIND_THEMES.find((x) => x.id === g.themeId)?.name ?? tb.mix) : tb.mix;
   const counter = `${tb.track} ${g.index + 1}/${g.total}`;
   const finders = (g.speeds ?? []).filter((r) => r.ok && r.ms !== null);
-  const gains = (g as BlindViewData & { gains?: Record<string, number> }).gains ?? {};
-  const answeredPlayers = (g.answeredIds ?? []).map((id) => view.players.find((p) => p.playerId === id)).filter((p): p is NonNullable<typeof p> => !!p);
-  const ok = !!g.correct;
-  const me = (g.speeds ?? []).find((x) => x.playerId === view.you.playerId);
+  const ok = !!g.correct, gain = g.gain ?? 0;
+  const mine = (g.speeds ?? []).find((x) => x.playerId === view.you.playerId);
   const rank = (g.speeds ?? []).filter((x) => x.ms !== null).findIndex((x) => x.playerId === view.you.playerId);
+  const detail = [mine ? (mine.ms === null ? tb.noAnswer : fmtSec(mine.ms)) : "", mine?.ms != null && rank >= 0 ? (rank === 0 ? "1er à répondre" : `${rank + 1}e à répondre`) : "", `+${gain} ${tq.points}`].filter(Boolean).join(" · ");
   const hear = plays ? tb.listenHere : tb.listenOnScreen;
+  const answeredAvatars = (g.answeredIds ?? []).slice(0, 6).flatMap((id) => view.players.find((p) => p.playerId === id)?.avatar ?? []);
 
   const heading = intro ? (g.loading ? tb.loading : tb.listen) : q.text;
   const sub = intro ? (g.loading ? tb.loadingSub : `${tb.listenSub} ${secs} s`) : listen ? (!isPlayer ? (big ? PICK_PHONE : hear) : plays ? PICK_BELOW : tb.listenOnScreen) : "";
   const announce = intro ? `${counter}. ${tb.listen}` : listen ? `${q.text} ${isPlayer ? tb.pickOne : ""}` : reveal && g.track ? `${tb.correctAnswer} : ${g.track.title}, ${g.track.artist}` : "";
 
-  const stateOf = (i: number): ChoiceState => afterQ ? (q.correct?.includes(i) ? "right" : mine === i ? "picked" : "wrong") : mine === i ? "picked" : "idle";
-  const choices = (
-    <Choices>
-      {q.choices.map((c, i) => {
-        const n = g.counts?.[i];
-        const badge = afterQ && (n || mine === i) ? <span className="bt-pill">{mine === i ? "Toi" : ""}{mine === i && n ? " · " : ""}{n || ""}</span> : undefined;
-        return <ChoiceCard key={i} text={c.text ?? ""} state={stateOf(i)} badge={badge}
-          onClick={open ? () => { setSent(i); buzz(); conn.send({ t: "play.act", name: "answer", data: { choices: [i] } }); } : undefined} />;
-      })}
-    </Choices>
+  const answers = (state: "open" | "locked" | "reveal") => (
+    <div className="flex min-h-0 flex-1 flex-col overflow-y-auto [justify-content:safe_flex-end]">
+      <QuizAnswers g={{ question: q, counts: g.counts, myChoices: g.myChoices?.length ? g.myChoices : sent !== null ? [sent] : [] }} state={state} picked={sent !== null ? [sent] : []}
+        onPick={open ? (i) => { setSent(i); buzz(); conn.send({ t: "play.act", name: "answer", data: { choices: [i] } }); } : undefined} />
+    </div>
   );
+  /** Révélation : pochette, titre, artiste ; le titre n'existe que dans cette phase (jamais avant côté serveur). */
+  const found = (gt: NonNullable<BlindViewData["track"]>) => (
+    <div className="bt-stage">
+      <Cover src={gt.cover} alt={`${tb.cover} : ${gt.title}`} noneLabel={tb.coverNone} />
+      <div className="bt-text">
+        <span className="bt-badge" data-ok={finders.length > 0 ? "true" : undefined}>{finders.length ? "Trouvé !" : "Personne n’a trouvé"}</span>
+        <div ref={headRef} tabIndex={-1} style={{ outline: "none" }}><Prompt as="h2" text={gt.title} /></div>
+        <p className="ds-t-sub bt-pink ds-balance">{gt.artist}</p>
+      </div>
+    </div>
+  );
+  const finderRows = finders.slice(0, 3).flatMap((r, k) => {
+    const p = view.players.find((x) => x.playerId === r.playerId);
+    return p ? [{ id: r.playerId, rank: String(k + 1), avatar: p.avatar, name: p.pseudo, value: fmtSec(r.ms!), gain: r.gain ? `+${r.gain} ${tq.points}` : undefined, ok: true, first: k === 0, me: r.playerId === view.you.playerId }] : [];
+  });
+  const verdict = isPlayer && afterQ
+    ? <Verdict row={big} kind={ok ? "ok" : "ko"} title={ok ? tb.right : tb.wrong}><p className="dq-note">{detail}</p></Verdict> : null;
+
   let body: ReactNode;
-  if (summary && showAnswer) {
-    body = <SpeedSummary view={view} g={g} scroll={big} />;
-  } else if (afterQ && g.track && (showAnswer || !isPlayer)) {
-    const gt = g.track;
+  if (summary && (big || view.mode === "distance")) {
+    body = <SpeedBoard view={view} rows={g.speeds ?? []} auto={tv} />;
+  } else if (afterQ && g.track) {
+    // Même écran partout : verdict (joueur), pochette + titre + artiste, puis les premiers à avoir trouvé (grand écran).
     body = (
       <>
-        <div className="bt-stage">
-          <Cover src={gt.cover} alt={`${tb.cover} : ${gt.title}`} noneLabel={tb.coverNone} />
-          <div className="bt-text">
-            <span className="bt-badge" data-ok={finders.length > 0 ? "true" : undefined}>{finders.length ? "Trouvé !" : "Personne n’a trouvé"}</span>
-            <p className="ds-t-body bt-soft">C’était…</p>
-            <div ref={headRef} tabIndex={-1} style={{ outline: "none" }}><Prompt as="h2" text={gt.title} /></div>
-            <p className="ds-t-sub bt-pink ds-balance">{gt.artist}</p>
-            {finders.length > 0 && (
-              <ol aria-label="Ceux qui ont trouvé" className="bt-rows" style={{ overflow: "visible" }}>
-                {finders.slice(0, 3).map((r) => {
-                  const p = view.players.find((x) => x.playerId === r.playerId);
-                  return p && <ResultRow key={r.playerId} avatar={p.avatar} name={p.pseudo} meta={`en ${fmtSec(r.ms!)}`} pill={`+${gains[r.playerId] ?? 0}`} />;
-                })}
-                {finders.length > 3 && <li className="ds-t-body bt-soft">+ {finders.length - 3} autre{finders.length - 3 > 1 ? "s" : ""}</li>}
-              </ol>
-            )}
-          </div>
-        </div>
+        {!big && verdict}
+        {found(g.track)}
+        {big && finderRows.length > 0 && <RankList rows={finderRows} />}
       </>
     );
-  } else if (afterQ && isPlayer) {
-    body = reveal ? (
-      <PhoneResult ok={ok} title={ok ? tb.right : tb.wrong} badge={ok && rank === 0 ? `⚡ ${tb.first}` : undefined} hint={tb.answerOnScreen}
-        stats={<>{me && (me.ms === null ? <span>{tb.noAnswer}</span> : <span>{fmtSec(me.ms)}{rank >= 0 && <i> · {rank === 0 ? "1er" : `${rank + 1}e`}</i>}</span>)}<span>+{g.gain ?? 0} {tb.points}</span></>} />
-    ) : <p className="ds-t-body bt-soft" style={{ margin: 0 }}>{tb.answerAtEnd}</p>;
+  } else if (afterQ) {
+    body = <div className="dq-center"><p className="ds-t-body bt-soft" style={{ margin: 0 }}>{tb.answerAtEnd}</p></div>;
   } else if (!big && listen && isPlayer && (g.iAnswered || sent !== null)) {
-    body = <PhoneWait title={tb.yourAnswer} sub={tb.waitOthers} count={`${g.answered}/${g.players}`} />;
+    body = <WaitPanel title={t.sent} sub={`${t.waitOthers} ${g.answered}/${g.players}`} />;
   } else {
     const art = big || plays; // le téléphone d'un joueur du salon n'entend rien : pas de vinyle
     body = (
       <>
+        {!big && <QuizMeta>{counter}</QuizMeta>}
         <div className="bt-stage">
           {art && <Vinyl spin={listen && (deck.playing || !plays)} />}
           <div className="bt-text">
             <div ref={headRef} tabIndex={-1} style={{ outline: "none" }}><Prompt as="h2" text={heading} /></div>
-            {sub && <p className="ds-t-body bt-soft">{sub}</p>}
+            {sub && <QuizNote>{sub}</QuizNote>}
             {plays && <SoundControls deck={deck} />}
           </div>
         </div>
-        {listen && isPlayer && choices}
-        {listen && !isPlayer && big && (
-          <div className="bt-answers">
-            <Equalizer on={deck.playing || !plays} label={plays ? tb.listening : tb.listenOnScreen} />
-            <p className="ds-t-body bt-soft" style={{ margin: 0 }}>{answeredPlayers.length === 0 ? "Personne n’a encore répondu" : `${g.answered}/${g.players} ${tb.answers}`}</p>
-            <PlayerList players={answeredPlayers} autoScroll />
-          </div>
-        )}
-        {listen && isPlayer && g.iAnswered && <StatusBar>✓ {tb.yourAnswer} · {tb.waitOthers}</StatusBar>}
+        {listen && isPlayer && answers(open ? "open" : "locked")}
+        {listen && !isPlayer && big && <Equalizer on={deck.playing || !plays} label={plays ? tb.listening : tb.listenOnScreen} />}
       </>
     );
   }
@@ -294,22 +258,27 @@ function BlindScreen({ view, g, big, timerSlot }: { view: RoomView; g: BlindView
       {body}
     </>
   );
+  // Le chrono du quiz (anneau grand écran, pastille téléphone, barre fine) : mêmes tailles et places.
+  const timerData = g;
   if (big) {
+    let foot: ReactNode = null;
+    if (listen && isPlayer && !open && (g.iAnswered || sent !== null)) foot = <QuizNote>{t.sent} · {t.waitOthers}</QuizNote>;
+    else if (listen && tv) foot = <AnsweredStack avatars={answeredAvatars} label={`${g.answered}/${g.players} ${tb.answers}`} />;
+    else if (verdict) foot = verdict;
     return (
-      <Screen code={view.code} roomLabel={t.roomLabel} title={`${theme} · ${counter}`}
-        timer={timing ? <Timer {...timerProps} variant="ring" size="max(44px, calc(60 * var(--s)))" /> : undefined}
-        tools={plays ? <DeckWarning deck={deck} /> : undefined}>
+      <Screen code={view.code} roomLabel={t.roomLabel} title={<QuizMeta>{theme} · {counter}</QuizMeta>} foot={foot}
+        timer={timing ? <QuizTimer g={timerData} /> : undefined} tools={plays ? <DeckWarning deck={deck} /> : undefined}>
         {content}
       </Screen>
     );
   }
-  const pill = timing ? <Timer {...timerProps} variant="pill" /> : null;
+  const pill = timing ? <QuizTimer g={timerData} /> : null;
   return (
-    <div className="ds-screen">
-      <div className="bt-meta"><span className="ds-t-small bt-soft">{counter}</span>{isPlayer && view.mode === "distance" && <DeckWarning deck={deck} />}{pill && (timerSlot ? createPortal(pill, timerSlot) : pill)}</div>
-      <main className="ds-body">
-        {content}
-      </main>
+    <div className="flex min-h-full w-full flex-1 flex-col gap-3 pb-[max(.75rem,env(safe-area-inset-bottom))]">
+      {isPlayer && view.mode === "distance" && <DeckWarning deck={deck} />}
+      {pill && (timerSlot ? createPortal(pill, timerSlot) : <div className="self-end">{pill}</div>)}
+      {pill && <QuizTimer g={timerData} part="bar" />}
+      {content}
     </div>
   );
 }
@@ -341,29 +310,25 @@ export function BlindSetup({ o }: { o: ReturnType<typeof useBlindOptions> }) {
   return <ThemePicker blind o={o} label={tb.theme} />;
 }
 
-/** Boutons de l'hôte pendant le blind test (petits écrans) : passer, suivant, passer les résultats. */
+/** Boutons de l'hôte pendant le blind test : passer, suivant, refrain, saut automatique. */
 export function BlindHostControls({ view, wide }: { view: RoomView; wide?: boolean }) {
   const g = dataOf(view);
   if (!g || g.phase === "done") return null;
-  const order = wide ? { order: 1 } : undefined;
-  const cmd = (name: string) => () => conn.send({ t: "host.cmd", name });
   // Saut automatique dès que le morceau est trouvé, ou saut à la main : réglage de l'hôte, valable pour toute la partie.
   const toggle = (
-    <Button key="auto" variant="ghost" role="switch" aria-checked={!!g.autoSkip} onClick={() => conn.send({ t: "host.cmd", name: "autoskip", data: { on: !g.autoSkip } })} style={order}>
+    <HostBtn key="auto" wide={wide} variant="ghost" role="switch" aria-checked={!!g.autoSkip} onClick={hostCmd("autoskip", { on: !g.autoSkip })}>
       {g.autoSkip ? tb.autoSkipOn : tb.autoSkipOff}
-    </Button>
+    </HostBtn>
   );
-  const chorus = g.phase === "listen" && g.hasChorus
-    ? <Button key="chorus" onClick={cmd("chorus")} style={order}>{tb.chorus}</Button> : null;
-  if (g.phase === "summary") return <Button variant="ghost" onClick={cmd("skip")} style={order}>{tb.skipResults}</Button>;
-  if (g.phase === "intro") return <><Button onClick={cmd("skip")} style={order}>{tb.skipIntro} ›</Button>{toggle}</>;
-  if (g.phase === "listen") return <>{chorus}<Button variant="ghost" onClick={cmd("skip")} style={order}>{tb.skipTimer}</Button>{toggle}</>;
-  const last = g.index + 1 >= g.total;
+  const chorus = g.phase === "listen" && g.hasChorus ? <HostBtn key="chorus" wide={wide} onClick={hostCmd("chorus")}>{tb.chorus}</HostBtn> : null;
+  if (g.phase === "summary") return <HostBtn wide={wide} variant="ghost" onClick={hostCmd("skip")}>{t.skipResults}</HostBtn>;
+  if (g.phase === "intro") return <><HostBtn wide={wide} onClick={hostCmd("skip")}>{tb.skipIntro} ›</HostBtn>{toggle}</>;
+  if (g.phase === "listen") return <>{chorus}<HostBtn wide={wide} variant="ghost" onClick={hostCmd("skip")}>{t.skipTimer}</HostBtn>{toggle}</>;
   return (
     <>
       {toggle}
-      <Button variant="ghost" onClick={cmd("skip")} style={order}>{tb.skipResults}</Button>
-      <Button onClick={cmd("next")} style={order}>{last ? tb.seeResults : tb.next} ›</Button>
+      <HostBtn wide={wide} variant="ghost" onClick={hostCmd("skip")}>{t.skipResults}</HostBtn>
+      <HostBtn wide={wide} onClick={hostCmd("next")}>{g.index + 1 >= g.total ? t.seeResults : t.next} ›</HostBtn>
     </>
   );
 }

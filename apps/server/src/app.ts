@@ -18,6 +18,7 @@ import { resolveYoutube, youtubeId, ytdlpVersion, YtError } from "./devyt.js";
 import { Devices } from "./devices.js";
 import { BOT_AVATARS, BOT_NAMES, botMove } from "./bots.js";
 import { RateLimiter } from "./ratelimit.js";
+import { log } from "./logger.js";
 
 const MAX_INVALID = 10;
 const PAIRING_TTL_MS = 10 * 60 * 1000;
@@ -322,6 +323,7 @@ export function createApp(opts: AppOptions) {
   /** Ferme la room et déconnecte tout le monde : les clients reçoivent `room_closed`, les TV redemandent un code. */
   function shutdownRoom(roomId: string, message: string) {
     rooms.closeRoom(roomId);
+    log("info", `room fermée ${roomId} : ${message}`);
     for (const [key, timer] of timers) if (key.startsWith(`${roomId}:`)) { clearTimeout(timer); timers.delete(key); }
     for (const c of conns) {
       if (c.roomId !== roomId) continue;
@@ -379,6 +381,7 @@ export function createApp(opts: AppOptions) {
         const old = devices.get(msg.deviceId)?.roomId;
         if (old) leaveOld(old, playerId);
         const { roomId } = rooms.createRoom("salon");
+        log("info", `room créée ${roomId} (salon)`);
         rooms.join(roomId, playerId, msg.pseudo, msg.avatar);
         rooms.claimHost(roomId, playerId);
         devices.setProfile(msg.deviceId, msg.pseudo, msg.avatar);
@@ -421,6 +424,7 @@ export function createApp(opts: AppOptions) {
         const old = devices.get(msg.deviceId)?.roomId;
         if (old) leaveOld(old, pidOf(msg.deviceId));
         const { roomId } = rooms.createRoom(msg.mode ?? "distance");
+        log("info", `room créée ${roomId} (${msg.mode ?? "distance"})`);
         const playerId = pidOf(msg.deviceId);
         rooms.join(roomId, playerId, msg.pseudo, msg.avatar);
         rooms.claimHost(roomId, playerId);
@@ -483,6 +487,7 @@ export function createApp(opts: AppOptions) {
         // « Le Grand Vote » : les questions proposées au lobby, jamais fournies par le client lui-même.
         if (msg.game === "whoismost") options = { ...(options as object | undefined), custom: rooms.suggestionsOf(roomId) };
         const started = rooms.startGame(roomId, needPlayer(), msg.game, options); // lève si invalide : les minuteurs en cours restent
+        log("info", `partie lancée : ${msg.game} (room ${roomId})`);
         cancelRoomTimers(roomId);
         runEffects(roomId, started);
         break;
@@ -530,7 +535,7 @@ export function createApp(opts: AppOptions) {
     ws.on("pong", () => { c.alive = true; if (c.roomId && c.playerId) rooms.heartbeat(c.roomId, c.playerId); });
     ws.on("message", (raw) => {
       if (c.roomId && c.playerId) rooms.heartbeat(c.roomId, c.playerId);
-      if (!msgLimit.allow(key)) return fail(c, "rate_limited", "Trop de messages");
+      if (!msgLimit.allow(key)) { log("warn", `limite de messages atteinte (${key})`); return fail(c, "rate_limited", "Trop de messages"); }
       let parsed;
       try { parsed = clientMessage.safeParse(JSON.parse(raw.toString())); } catch { parsed = { success: false as const }; }
       if (!parsed.success) {
@@ -540,7 +545,7 @@ export function createApp(opts: AppOptions) {
       try { handle(c, parsed.data); }
       catch (e) {
         if (e instanceof RoomError) fail(c, e.code, e.message);
-        else { console.error(e); fail(c, "bad_message", "Erreur interne"); }
+        else { log("error", `erreur interne (${parsed.data.t}) : ${(e as Error).stack ?? e}`); fail(c, "bad_message", "Erreur interne"); }
       }
     });
     ws.on("close", () => {
